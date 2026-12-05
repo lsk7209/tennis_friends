@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { copyNtrpSharePayload } from '../src/lib/ntrp-share-clipboard.ts';
 import { buildNtrpShareText, buildNtrpShareUrl, NTRP_RESULT_ORIGIN_LABELS, parseNtrpResultParams, resolveNtrpResultOrigin } from '../src/lib/ntrp-result-contract.ts';
 
 const parse = (query) => parseNtrpResultParams(new URLSearchParams(query));
@@ -35,4 +36,12 @@ assert.doesNotMatch(shareText, /completion|q13/);
 assert.deepEqual([...new URL(url).searchParams.keys()].sort(), ['mode', 'questionnaire', 'score', 'scoring', 'style', 'v']);
 // Existing legacy links keep rendering (not bulk-blocked).
 for (const query of ['score=15', 'score=75&q13=%EC%98%AC%EB%9D%BC%EC%9A%B4%EB%8D%94']) assert.equal(parse(query).kind, 'displayable');
+// Manual copying is offered unless the browser actually completes a write.
+const clipboardText = `${shareText}\n${url}`;
+let captured;
+assert.equal(await copyNtrpSharePayload(clipboardText, { writeText: async (value) => { captured = value; } }), true);
+assert.equal(captured, clipboardText);
+assert.equal(await copyNtrpSharePayload(clipboardText, undefined), false);
+assert.equal(await copyNtrpSharePayload(clipboardText, { writeText: () => { throw new Error('Clipboard not available'); } }), false);
+assert.equal(await copyNtrpSharePayload(clipboardText, { writeText: async () => { throw new Error('Clipboard denied'); } }), false);
 console.log('NTRP result contract audit passed.');

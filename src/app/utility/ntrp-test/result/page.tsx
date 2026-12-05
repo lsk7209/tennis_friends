@@ -21,6 +21,7 @@ import {
   resolveNtrpResultOrigin,
 } from '@/lib/ntrp-result-contract';
 import NaverCafeLink from '@/components/NaverCafeLink';
+import { copyNtrpSharePayload } from '@/lib/ntrp-share-clipboard';
 
 interface LevelDetail {
   color: string;
@@ -85,6 +86,8 @@ function ResultContent() {
   const [showShareModal, setShowShareModal] = useState(false);
   // The dialog has two openers and no DialogTrigger, so remember which one to refocus on close.
   const shareOpenerRef = useRef<HTMLElement | null>(null);
+  const shareLinkRef = useRef<HTMLInputElement>(null);
+  const shareTextRef = useRef<HTMLTextAreaElement>(null);
   const openShareModal = (event: React.MouseEvent<HTMLElement>) => {
     shareOpenerRef.current = event.currentTarget;
     setShowShareModal(true);
@@ -121,27 +124,29 @@ function ResultContent() {
   const shareUrl = () => buildNtrpShareUrl(window.location.href, score, q13 || null);
   const shareText = buildNtrpShareText(level, shareStyle);
 
-  const copyToClipboard = async () => {
-    try {
-      await navigator.clipboard.writeText(shareUrl());
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
-    } catch {
-      toast.error('자동 복사에 실패했습니다. 아래 링크를 직접 선택해 복사해 주세요.');
+  const copyShareContent = async (kind: 'link' | 'text') => {
+    const url = shareUrl();
+    const payload = kind === 'link' ? url : `${shareText}\n${url}`;
+    if (await copyNtrpSharePayload(payload, navigator.clipboard)) {
+      if (kind === 'link') {
+        setCopied(true);
+        setTimeout(() => setCopied(false), 2000);
+      } else {
+        toast.success('공유할 내용이 복사되었습니다.');
+      }
+      return;
     }
-  };
-
-  const copyShareText = () => {
-    navigator.clipboard.writeText(`${shareText}\n${shareUrl()}`)
-      .then(() => toast.success('공유할 내용이 복사되었습니다.'))
-      .catch(() => toast.error('자동 복사에 실패했습니다. 아래 링크를 직접 선택해 복사해 주세요.'));
+    const field = kind === 'link' ? shareLinkRef.current : shareTextRef.current;
+    field?.focus();
+    field?.select();
+    toast.info(`자동 복사를 사용할 수 없습니다. 아래 ${kind === 'link' ? '링크' : '문구와 링크'}를 직접 복사해 주세요.`);
   };
 
   const shareToSocial = (platform: 'twitter' | 'facebook' | 'instagram') => {
     const url = shareUrl();
     if (platform === 'instagram') {
       // Instagram has no web share URL; copy the text and link instead.
-      copyShareText();
+      void copyShareContent('text');
       return;
     }
     const shareUrls = {
@@ -151,16 +156,17 @@ function ResultContent() {
     window.open(shareUrls[platform], '_blank', 'noopener,noreferrer');
   };
 
-  const shareNative = () => {
-    const url = shareUrl();
-    if (typeof navigator.share !== 'function') {
-      copyShareText();
-      return;
+  const shareNative = async () => {
+    if (typeof navigator.share === 'function') {
+      try {
+        await navigator.share({ title: 'NTRP 비공식 자가점검 결과', text: shareText, url: shareUrl() });
+        return;
+      } catch (error) {
+        // Dismissing the share sheet is neither an error nor a success.
+        if ((error as { name?: string } | null)?.name === 'AbortError') return;
+      }
     }
-    navigator.share({ title: 'NTRP 비공식 자가점검 결과', text: shareText, url }).catch((error) => {
-      // Dismissing the share sheet is neither an error nor a success.
-      if (error?.name !== 'AbortError') toast.error('공유에 실패했습니다. 링크 복사를 이용해 주세요.');
-    });
+    await copyShareContent('text');
   };
 
   if (parsed.kind !== 'displayable') return (
@@ -348,13 +354,16 @@ function ResultContent() {
                     <Instagram className="mr-2 h-5 w-5" aria-hidden="true" />
                     인스타그램용 문구 복사
                   </Button>
-                  <Button onClick={copyToClipboard} className="w-full bg-gray-700 py-3 text-white hover:bg-gray-800">
+                  <Button onClick={() => void copyShareContent('link')} className="w-full bg-gray-700 py-3 text-white hover:bg-gray-800">
                     {copied ? <CheckCircle className="mr-2 h-5 w-5" aria-hidden="true" /> : <Copy className="mr-2 h-5 w-5" aria-hidden="true" />}
                     {copied ? '복사됨!' : '링크 복사'}
                   </Button>
                 </div>
                 <label className="mb-4 block text-sm text-gray-700">공유 링크
-                  <input readOnly onFocus={(event) => event.currentTarget.select()} value={typeof window === 'undefined' ? '' : shareUrl()} className="mt-1 w-full rounded border border-gray-300 p-2 text-xs" />
+                  <input ref={shareLinkRef} readOnly onFocus={(event) => event.currentTarget.select()} value={typeof window === 'undefined' ? '' : shareUrl()} className="mt-1 w-full rounded border border-gray-300 p-2 text-xs" />
+                </label>
+                <label className="mb-4 block text-sm text-gray-700">공유 문구와 링크
+                  <textarea ref={shareTextRef} readOnly rows={3} onFocus={(event) => event.currentTarget.select()} value={typeof window === 'undefined' ? '' : `${shareText}\n${shareUrl()}`} className="mt-1 w-full rounded border border-gray-300 p-2 text-xs" />
                 </label>
 
                 <Button onClick={() => setShowShareModal(false)} variant="outline" className="w-full">
