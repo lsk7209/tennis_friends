@@ -71,8 +71,11 @@ export default function Page() {
                 </div>
               ))}
             </div>
+            <p id="ntrp-assessment-note" className="text-sm leading-6 text-muted-foreground">
+              결과는 공식 NTRP 등급이 아닙니다. 플레이 성향이나 다른 운동 경험도 점수에 반영되므로 참고용으로만 활용하세요.
+            </p>
             <div className="flex flex-wrap gap-3">
-              <Button asChild className="bg-emerald-600 hover:bg-emerald-700"><Link href="/utility/ntrp-test/test">
+              <Button asChild className="bg-emerald-600 hover:bg-emerald-700"><Link href="/utility/ntrp-test/test" aria-describedby="ntrp-assessment-note">
                   <BarChart3 className="mr-2 h-4 w-4" />
                   테스트 시작
                 </Link></Button>
