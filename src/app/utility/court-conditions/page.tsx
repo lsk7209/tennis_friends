@@ -3,7 +3,7 @@
 import { useMemo, useState } from 'react';
 import { AlertTriangle, CheckCircle2, Cloud, Eye, MapPin, Thermometer, Wind } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
-import { Button } from '@/components/ui/button';
+import { readCourtWeatherInput } from "@/lib/court-weather-input";
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
@@ -16,13 +16,20 @@ type Condition = 'excellent' | 'good' | 'fair' | 'poor';
 export default function CourtConditionsPage() {
   const [surface, setSurface] = useState<Surface>('hard');
   const [condition, setCondition] = useState<Condition>('good');
-  const [temperature, setTemperature] = useState(22);
-  const [humidity, setHumidity] = useState(55);
-  const [wind, setWind] = useState(5);
+  const [temperatureInput, setTemperature] = useState("");
+  const [humidityInput, setHumidity] = useState("");
+  const [windInput, setWind] = useState("");
   const [lighting, setLighting] = useState('good');
-  const inputsValid = Number.isFinite(temperature) && temperature >= -30 && temperature <= 50 && Number.isFinite(humidity) && humidity >= 0 && humidity <= 100 && Number.isFinite(wind) && wind >= 0 && wind <= 100;
+  const weather = readCourtWeatherInput({
+    temperature: temperatureInput, humidity: humidityInput, wind: windInput,
+  });
+  const temperature = weather?.temperature;
+  const humidity = weather?.humidity;
+  const wind = weather?.wind;
+  const allWeatherFieldsFilled = [temperatureInput, humidityInput, windInput].every((value) => value.trim() !== "");
 
   const analysis = useMemo(() => {
+    if (temperature === undefined || humidity === undefined || wind === undefined) return null;
     let score = 100;
     const tips: string[] = [];
     const risks: string[] = [];
@@ -60,20 +67,17 @@ export default function CourtConditionsPage() {
     if (surface === 'grass') tips.push('잔디에서는 낮고 빠른 바운드를 대비해 준비 자세를 낮추는 편이 좋습니다.');
     if (surface === 'hard') tips.push('하드코트는 무릎과 발목 부담이 크므로 워밍업을 길게 잡으세요.');
     if (surface === 'indoor') tips.push('실내 코트는 바람 변수는 적지만 리듬이 빨라질 수 있습니다.');
-    if (score >= 70) tips.push('현재 조건에서는 평소 패턴을 유지해도 무리가 크지 않습니다.');
-    else tips.push('무리한 위닝샷보다 안전한 전개와 풋워크 안정이 먼저입니다.');
-
-    return { score: inputsValid ? Math.min(100, Math.max(0, score)) : 0, tips, risks };
-  }, [condition, humidity, inputsValid, lighting, surface, temperature, wind]);
+    return { score: Math.min(100, Math.max(0, score)), tips, risks };
+  }, [condition, humidity, lighting, surface, temperature, wind]);
 
   return (
     <div className="min-h-screen bg-[linear-gradient(180deg,_#ecfdf5_0%,_#ffffff_34%,_#f8fafc_100%)]">
       <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
         <section className="rounded-[32px] bg-gradient-to-r from-emerald-600 to-green-500 px-8 py-10 text-white shadow-xl">
-          <Badge className="bg-white/15 text-white hover:bg-white/15">코트 상태 체크</Badge>
-          <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">오늘 코트 환경에서 어떻게 플레이할지 판단하기</h1>
+          <Badge className="bg-white/15 text-white hover:bg-white/15">직접 입력 · 참고용</Badge>
+          <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">코트 환경 자가점검</h1>
           <p className="mt-4 max-w-3xl text-lg leading-8 text-emerald-50">
-            코트 표면과 날씨가 바뀌면 평소와 같은 전술이 잘 안 통할 수 있습니다. 직접 확인한 환경 조건을 넣어 로컬 규칙 기반 적합도를 확인하세요. 실제 코트나 기상 데이터를 조회하지 않습니다.
+            직접 확인한 코트 표면과 날씨를 입력하면 로컬 규칙으로 계산한 참고 점수와 주의 항목을 보여줍니다. 실제 코트나 기상 데이터를 조회하지 않습니다. 시설 운영이나 예약 상태는 운영처에서 확인하세요.
           </p>
         </section>
 
@@ -111,9 +115,9 @@ export default function CourtConditionsPage() {
                 </Select>
               </div>
               <div className="grid grid-cols-2 gap-3">
-                <div><Label htmlFor="temp">기온 (°C)</Label><Input id="temp" type="number" min="-30" max="50" value={temperature} onChange={(e) => setTemperature(Number(e.target.value))} /></div>
-                <div><Label htmlFor="humidity">습도 (%)</Label><Input id="humidity" type="number" min="0" max="100" value={humidity} onChange={(e) => setHumidity(Number(e.target.value))} /></div>
-                <div><Label htmlFor="wind">바람 (km/h)</Label><Input id="wind" type="number" min="0" max="100" value={wind} onChange={(e) => setWind(Number(e.target.value))} /></div>
+                <div><Label htmlFor="temp">기온 (°C)</Label><Input id="temp" type="number" min="-30" max="50" value={temperatureInput} onChange={(e) => setTemperature(e.target.value)} /></div>
+                <div><Label htmlFor="humidity">습도 (%)</Label><Input id="humidity" type="number" min="0" max="100" value={humidityInput} onChange={(e) => setHumidity(e.target.value)} /></div>
+                <div><Label htmlFor="wind">바람 (km/h)</Label><Input id="wind" type="number" min="0" max="100" value={windInput} onChange={(e) => setWind(e.target.value)} /></div>
                 <div>
                   <Label className="mb-2 block">조명</Label>
                   <Select value={lighting} onValueChange={setLighting}>
@@ -127,13 +131,17 @@ export default function CourtConditionsPage() {
                   </Select>
                 </div>
               </div>
-              {!inputsValid && <p role="alert" className="text-sm font-semibold text-red-700">기온·습도·바람을 허용 범위 안에서 입력하세요.</p>}
+              <p className="text-sm leading-6 text-slate-600">표면·조명은 현재 상태로 선택하고 기온·습도·바람은 직접 입력하세요. 저장 기능 미제공.</p>
+              {allWeatherFieldsFilled && !weather && (
+                <p role="alert" className="text-sm font-semibold text-red-700">기온 -30~50°C, 습도 0~100%, 바람 0~100km/h 범위로 입력하세요.</p>
+              )}
             </CardContent>
           </Card>
 
+          {analysis ? (
           <div className="space-y-6">
             <div className="grid gap-4 md:grid-cols-3">
-              <Card className="border-slate-200 bg-white shadow-sm"><CardContent className="p-5"><p className="text-sm text-slate-500">적합 점수</p><p className="mt-2 text-2xl font-bold text-emerald-700">{analysis.score}점</p></CardContent></Card>
+              <Card className="border-slate-200 bg-white shadow-sm"><CardContent className="p-5"><p className="text-sm text-slate-500">참고 점수</p><p className="mt-2 text-2xl font-bold text-emerald-700">{analysis.score}점</p></CardContent></Card>
               <Card className="border-slate-200 bg-white shadow-sm"><CardContent className="p-5"><p className="text-sm text-slate-500">코트</p><p className="mt-2 text-2xl font-bold text-slate-900">{surface}</p></CardContent></Card>
               <Card className="border-slate-200 bg-white shadow-sm"><CardContent className="p-5"><p className="text-sm text-slate-500">표면 상태</p><p className="mt-2 text-2xl font-bold text-slate-900">{condition}</p></CardContent></Card>
             </div>
@@ -178,7 +186,7 @@ export default function CourtConditionsPage() {
               </CardHeader>
               <CardContent className="space-y-3">
                 {analysis.risks.length === 0 ? (
-                  <div className="rounded-2xl bg-slate-50 p-4 text-sm text-slate-600">현재 조건에서 큰 위험 신호는 많지 않습니다.</div>
+                  <div className="rounded-2xl bg-slate-50 p-4 text-sm text-slate-600">입력값이 이 도구의 경고 조건에 해당하지 않습니다. 실제 안전 여부를 확인한 결과는 아닙니다.</div>
                 ) : (
                   analysis.risks.map((risk) => (
                     <div key={risk} className="rounded-2xl bg-amber-50 p-4 text-sm leading-6 text-amber-900">
@@ -189,10 +197,13 @@ export default function CourtConditionsPage() {
               </CardContent>
             </Card>
 
-            <div>
-              <Button disabled aria-disabled="true" title="저장 기능은 제공되지 않습니다" className="bg-emerald-600 text-white hover:bg-emerald-700">저장 기능 미제공</Button>
-            </div>
+            <p className="text-sm leading-6 text-slate-600">참고 점수로 경기의 안전 여부를 판단하지 마세요. 현장과 운영처 안내를 확인하세요.</p>
           </div>
+          ) : (
+            <p className="rounded-3xl border border-dashed border-slate-300 bg-white p-6 text-sm text-slate-700">
+              기온·습도·바람이 모두 입력되고 허용 범위 안에 있으면 참고 결과를 보여줍니다.
+            </p>
+          )}
         </section>
       </div>
     </div>

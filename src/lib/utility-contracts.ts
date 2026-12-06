@@ -20,6 +20,7 @@ const STATIC_REFERENCE_TOOLS = new Set([
   "tennis-dictionary",
   "tennis-rules-quiz",
   "tournament-schedule",
+  "coaching-match",
 ]);
 const SIMULATION_TOOLS = new Set(["court-booking", "ranking-calculator", "utr-calculator"]);
 
@@ -31,6 +32,7 @@ export const VERIFIED_UTILITY_TESTS: Readonly<Record<string, string>> = {
   "string-tension": "audit:utility-boundaries",
   "match-analyzer": "audit:utility-boundaries",
   "training-planner": "audit:utility-boundaries",
+  "court-conditions": "audit:court-coaching-scope",
   "equipment-recommendation": "audit:utility-boundaries",
   "calorie-calculator": "audit:utility-boundaries",
   "hydration-planner": "audit:utility-boundaries",
