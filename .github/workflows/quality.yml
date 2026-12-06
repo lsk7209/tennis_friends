@@ -30,6 +30,19 @@ jobs:
       - name: Check NTRP score bounds, links and clipboard fallback
         run: npm run audit:ntrp-result-contract
 
+  tournament-organizer-links:
+    name: Tournament organizer links
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/audit-tournament-organizer-links.mjs
+
   verify:
     runs-on: ubuntu-latest
     timeout-minutes: 30

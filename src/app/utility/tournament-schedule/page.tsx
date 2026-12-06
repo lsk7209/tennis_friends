@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
 import { generatePageMetadata } from "@/lib/seo/metadata-helpers";
-import TournamentScheduleClient from "./TournamentScheduleClient";
+import TournamentOrganizerGuide from "./TournamentScheduleClient";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "테니스 대회 일정 보드",
+  title: "테니스 대회 공식 일정·참가 안내",
   description:
-    "지역, 수준, 코트 종류에 따라 참가 가능한 테니스 대회 일정을 정리해 보는 일정 보드입니다.",
+    "KTA·KATO·KATA 공식 일정에서 참가 부문, 자격, 접수 방법을 확인하세요.",
   path: "/utility/tournament-schedule",
   type: "website",
-  tags: ["테니스 대회", "대회 일정", "테니스 일정 보드"],
+  tags: ["테니스 대회", "대회 일정", "동호인 테니스 대회"],
 });
 
 export default function TournamentSchedulePage() {
-  return <TournamentScheduleClient />;
+  return <TournamentOrganizerGuide />;
 }
