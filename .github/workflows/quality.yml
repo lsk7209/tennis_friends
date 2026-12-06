@@ -14,6 +14,22 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  ntrp-result-contract:
+    name: NTRP result and share contract
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check NTRP score bounds, links and clipboard fallback
+        run: npm run audit:ntrp-result-contract
+
   verify:
     runs-on: ubuntu-latest
     timeout-minutes: 30
