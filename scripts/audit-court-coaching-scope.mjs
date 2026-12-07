@@ -21,6 +21,9 @@ assert.match(court, /저장 기능 미제공/);
 assert.doesNotMatch(court, /fetch\s*\(|저장 기능 미제공<\/Button>|무리가 크지 않습니다/);
 assert.match(read("src/app/utility/court-conditions/layout.tsx"), /실시간 코트·날씨·예약 정보는 조회하지 않습니다/);
 
+const windPage = readFileSync(new URL("../src/app/utility/court-conditions/page.tsx", import.meta.url), "utf8");
+assert.match(windPage, /aria-describedby="wind-unit-help"/);
+assert.match(windPage, /5 m\/s = 18 km\/h/);
 const weather = { temperature: "0", humidity: "45", wind: "0" };
 assert.deepEqual(readCourtWeatherInput(weather), { temperature: 0, humidity: 45, wind: 0 });
 for (const next of [

@@ -117,7 +117,7 @@ export default function CourtConditionsPage() {
               <div className="grid grid-cols-2 gap-3">
                 <div><Label htmlFor="temp">기온 (°C)</Label><Input id="temp" type="number" min="-30" max="50" value={temperatureInput} onChange={(e) => setTemperature(e.target.value)} /></div>
                 <div><Label htmlFor="humidity">습도 (%)</Label><Input id="humidity" type="number" min="0" max="100" value={humidityInput} onChange={(e) => setHumidity(e.target.value)} /></div>
-                <div><Label htmlFor="wind">바람 (km/h)</Label><Input id="wind" type="number" min="0" max="100" value={windInput} onChange={(e) => setWind(e.target.value)} /></div>
+                <div><Label htmlFor="wind">바람 (km/h)</Label><Input id="wind" type="number" min="0" max="100" value={windInput} aria-describedby="wind-unit-help" onChange={(e) => setWind(e.target.value)} /><p id="wind-unit-help" className="mt-1 text-xs text-slate-600">예보가 m/s로 표시되면 3.6을 곱해 입력하세요. 예: 5 m/s = 18 km/h.</p></div>
                 <div>
                   <Label className="mb-2 block">조명</Label>
                   <Select value={lighting} onValueChange={setLighting}>
