@@ -80,6 +80,7 @@
     "audit:blog-quality": "node scripts/audit-blog-quality.mjs",
     "ai-index": "node scripts/generate-ai-index.js",
     "audit:docs11-governance": "node scripts/audit-docs11-governance.mjs",
+    "audit:court-coaching-scope": "node --experimental-strip-types scripts/audit-court-coaching-scope.mjs",
     "audit:utility-boundaries": "node --experimental-strip-types scripts/audit-utility-boundaries.mjs",
     "audit:ntrp-storage": "node --experimental-strip-types scripts/audit-ntrp-storage.mjs",
     "audit:utility-contracts": "node --experimental-strip-types scripts/audit-utility-contracts.mjs",
