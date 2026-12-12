@@ -50,3 +50,6 @@ __pycache__/
 *.pyo
 *.pyd
 .Python
+
+# Local dev server logs
+tmp-*.log
