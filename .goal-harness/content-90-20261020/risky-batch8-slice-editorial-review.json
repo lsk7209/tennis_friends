@@ -1,0 +1,639 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-14T03:40:00+09:00",
+  "reviewStage": "risky_batch8_integrated_source",
+  "scope": "/blog/aw2-266-backhand-slice-spin-beginner-checklist, /blog/aw2-267-backhand-slice-spin-twenty-min-routine, /blog/aw2-268-backhand-slice-spin-level-gap, /blog/aw2-269-backhand-slice-spin-match-record, /blog/aw2-270-backhand-slice-spin-common-mistakes",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: USTA Tennis 101 The Backhand(Pettit, 2017-01-01), USTA Karl Davies 슬라이스 팁(2018-07-09), USTA 슬라이스 영상 안내 페이지(작성일 없음, 영상 자체는 보지 않음), Tennis Australia Technical Fundamentals 2013 PDF(백핸드 슬라이스 #14·#25·#36, 전술 항목 8 D-N-O·10 Changing Gears, 그립 번호·분리 각도·공 단계 설명 여부), AAOS OrthoInfo Tennis Elbow, AAOS Tennis Injury Prevention, NHS Tennis elbow(2024-05-31 검토), NHS Elbow and arm pain(2024-01-26 검토, 도움 단계 목록 전체). tennis.com.au는 셸 curl이 프록시에 막혀 PDF는 WebFetch 결과로만 확인했습니다. 내부 링크와 발행 순서는 저장소의 part25 overrides(scheduledAt)와 blog-posts.js/blog-content index 병합 순서로 확인했습니다.",
+  "items": [
+    {
+      "route": "/blog/aw2-266-backhand-slice-spin-beginner-checklist",
+      "contentHash": "23b1d74faaa525dc0859bf6db0c19269c92837a89ead25d6a997f004c71aea17",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 페팃 글의 단계 구분(슬라이스=중급, 언더스핀 12시→6시, 보통 한 손이지만 늘 그렇지는 않음)과 '많은 장점, 특히 리듬 바꾸기·낮은 공' 인용이 원문과 일치합니다.",
+        "테니스 오스트레일리아 PDF의 주황·초록·노랑 공 단계 그립(#1 Eastern backhand → #2 Continental, #2 Continental), 준비 항목, 'high to low' 궤적과 데이비스의 'high to level'을 정확히 대비하고 하나를 정답으로 고르지 않았습니다.",
+        "NHS Elbow and arm pain의 일반의 1·NHS 111 2·응급 진료소/A&E 3·999 1 항목이 원문 목록 전체와 일치하고, 999 항목의 심장마비 경고까지 옮겼습니다.",
+        "AAOS 테니스 엘보 페이지의 '잘못된 스트로크 기술·장비가 위험 요인일 수 있음', 장비 점검 권유, 서서히 생기는 증상 설명이 정확하며 '슬라이스를 배운다고 통증이 낫지 않는다'고 선을 그어 치료 약속이 없습니다.",
+        "편집부 정리·권고·국내 적용을 문장마다 구분해 표시했고, 표에 caption과 th scope가 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "스윙 길: 자료마다 표현이 다릅니다 (둘째 단락)",
+          "reason": "'세 자료 모두 라켓이 공보다 높은 곳에서 출발한다는 점은 같다'고 하지만 페팃 글은 공을 문지르는 방향(12시→6시)만 설명하고 라켓 출발 높이는 말하지 않습니다. 본문도 바로 앞에서 그렇게 설명해 스스로 어긋납니다.",
+          "fix": "'테니스 오스트레일리아와 데이비스 글은 모두 라켓이 공(네트)보다 높은 곳에서 출발한다고 적고, 페팃 글은 문지르는 방향만 설명한다'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "시작 전 확인할 6가지 표 3행, FAQ 2",
+          "reason": "페팃 글의 '가장 편하고 가장 잘 다룰 수 있는 그립'은 입문 단계 백핸드 그립 전반에 대한 문장인데 슬라이스 그립 근거처럼 쓰였고 맥락 표시가 없습니다. 또 '노랑 공 단계는 성인이 쓰는 일반 공에 해당'이라는 설명은 테니스 오스트레일리아 PDF에 없는 내용입니다(자료는 공 종류·코트 크기를 설명하지 않음). 일반적으로 맞는 상식이지만 출처 없이 자료 설명에 붙어 있습니다.",
+          "fix": "페팃 문장 뒤에 '(입문 단계 백핸드 그립 전반에 대한 설명)'을 붙이고, 해당 구절을 '(노랑 공은 일반 정규 공, 편집부 설명)'처럼 편집부 설명으로 표시하거나 ITF 등 공 단계를 설명하는 공식 자료를 함께 인용하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "시작 전 확인할 6가지 표 5행",
+          "reason": "'맞히는 동안 면이 세워진 채 오래 지나가는지'처럼 동호인이 혼자 확인하기 어려운 항목에 스스로 확인하는 방법(영상 각도, 파트너가 볼 지점)이 없어 대부분 '코치와 확인'으로 끝납니다.",
+          "fix": "5행에 '옆에서 휴대전화로 찍어 맞히는 순간 면 각도를 본다'처럼 혼자 할 수 있는 확인 방법을 한 가지 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "슬라이스는 어떤 샷인가 / 표 아래 단락",
+          "reason": "테니스 오스트레일리아 자료의 공 단계는 나이대가 붙은 주니어 육성 단계(자료 머리글: Red 5–8 yrs, Orange 8–10 yrs, Green 9+ yrs)인데, 본문은 이를 밝히지 않고 성인 동호인 연습 기준으로 옮깁니다.",
+          "fix": "자료 소개 문장에 '어린 선수 육성용 공 단계(빨강 5~8세, 주황 8~10세, 초록 9세 이상)를 기준으로 쓴 지도자 자료'라는 한 줄을 넣어 성인 적용이 편집부 해석임을 분명히 하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "한 문장 안에 기관명·자료명·편집부 표시가 겹쳐 문장이 길고, '편집부 정리/권고/적용' 괄호가 잦아 읽는 흐름이 끊깁니다.",
+          "fix": "출처 표시는 표와 '참고한 자료'로 모으고 본문 문장은 2문장으로 나누는 등 짧게 다듬으세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "팔꿈치나 아래팔이 아프면 이것부터",
+          "reason": "시작 전 체크리스트 글인데 영국 NHS 단계별 진료 기준과 국내 적용이 본문의 약 3분의 1을 차지해 슬라이스 점검이라는 검색 의도보다 무게가 큽니다.",
+          "fix": "진료 기준은 유지하되 요약 표(단계·신호·국내 연락처) 하나로 압축해 슬라이스 점검 내용이 중심이 되게 하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-101",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--backhand.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "Elliott Pettit, USTA Player Development, 2017-01-01",
+            "입문: 공을 코트 안에 넣는 것이 최우선",
+            "중급: 언더스핀(슬라이스) 12시→6시, 탑스핀 6시→12시",
+            "슬라이스 백핸드는 보통 한 손이지만 늘 그렇지는 않음",
+            "가장 편하고 가장 잘 다룰 수 있는 그립(입문 단계 그립 단락)"
+          ]
+        },
+        {
+          "id": "usta-video",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "'Developing a slice backhand has many advantages. In particular, it helps you change the rhythm and hit low shots'",
+            "작성일 표시 없음"
+          ]
+        },
+        {
+          "id": "usta-davies",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "Karl Davies, USTA National Campus, 2018-07-09",
+            "high to low는 흔한 오해, 찍어 치기→네트",
+            "high to level"
+          ]
+        },
+        {
+          "id": "ta-2013",
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "주황(#14)·초록(#25)·노랑(#36) 백핸드 슬라이스 그립·준비·궤적·라켓 면 항목",
+            "빨강 단계에는 백핸드 슬라이스 항목 없음",
+            "그립 번호 설명 없음",
+            "Changing Gears: 성공률에 따라 전술·리듬 변경, 'Use of the slice backhand' 등 8가지"
+          ]
+        },
+        {
+          "id": "aaos-te",
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "라켓 종목의 잘못된 스트로크 기술·장비가 위험 요인일 수 있음",
+            "장비 점검 권유",
+            "증상은 서서히, 라켓 쥐기 등 아래팔 활동으로 악화",
+            "검토일 표시 없음"
+          ]
+        },
+        {
+          "id": "nhs-te",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "손목·아래팔 반복 비틀기, 테니스 예시",
+            "악화시키는 활동 피하거나 줄이기",
+            "적어도 2주 자가 관리 뒤에도 아프면 GP",
+            "2024-05-31 검토"
+          ]
+        },
+        {
+          "id": "nhs-arm",
+          "url": "https://www.nhs.uk/symptoms/elbow-and-arm-pain/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "GP 1, NHS 111 2, 응급 진료소/A&E 3, 999 1 항목 전체와 심장마비 경고",
+            "2024-01-26 검토"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/blog/aw2-267-backhand-slice-spin-twenty-min-routine",
+      "contentHash": "31bc13d9a0f61710fe03d765721047dc4d3dee11c20b52c5abf377d3aaf88c99",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 영상 안내 페이지의 세 활동 이름(Net Tape Drill, Self-Slice Backhands, Slice Backhand Rallies and Depth Drills)과 '혼자 또는 파트너와' 설명이 원문과 일치하고, 방법은 영상에만 있어 편집부 구성이라고 정직하게 밝혔습니다.",
+        "데이비스의 네트 따라 미끄러뜨리기 연습(네트 위에서 시작, 몸 앞과 옆에서 끝, 라켓 길 통제)을 정확히 옮겼습니다.",
+        "AAOS 부상 예방 페이지의 3~5분 몸 데우기(팔 벌려 뛰기·실내 자전거·제자리 달리기/걷기)와 30초 스트레칭 인용이 정확하고, 몸 데우기를 20분 밖에 두었습니다.",
+        "구간마다 볼 것·넘어갈 신호·되돌아갈 구간이 있어 바로 따라 할 수 있고, 시간 배분과 기준이 공식 처방이 아님을 표 제목과 본문에 밝혔습니다.",
+        "NHS 응급 진료소/A&E 세 항목을 정확히 옮기고 전체 목록은 먼저 발행된 첫 글로 연결했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "순서를 정한 근거 셋째 항목",
+          "reason": "'노랑 공 단계는 성인이 쓰는 일반 공에 해당'이라는 설명은 테니스 오스트레일리아 PDF에 없는 내용입니다(자료는 공 종류·코트 크기를 설명하지 않음). 일반적으로 맞는 상식이지만 출처 없이 자료 설명에 붙어 있습니다.",
+          "fix": "해당 구절을 '(노랑 공은 일반 정규 공, 편집부 설명)'처럼 편집부 설명으로 표시하거나 ITF 등 공 단계를 설명하는 공식 자료를 함께 인용하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "20분 연습 예시 표 7~11분·11~15분 행",
+          "reason": "'열 개 가운데 대부분', '네트에 걸리는 공이 드묾' 같은 넘어갈 신호가 숫자 없이 모호해 스스로 판단하기 어렵습니다.",
+          "fix": "편집부 예시임을 유지하면서 '열 개 중 7개 이상'처럼 숫자 기준 하나를 예로 제시하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "순서를 정한 근거 셋째 항목",
+          "reason": "테니스 오스트레일리아 자료의 공 단계는 나이대가 붙은 주니어 육성 단계(자료 머리글: Red 5–8 yrs, Orange 8–10 yrs, Green 9+ yrs)인데, 본문은 이를 밝히지 않고 성인 동호인 연습 기준으로 옮깁니다.",
+          "fix": "자료 소개 문장에 '어린 선수 육성용 공 단계(빨강 5~8세, 주황 8~10세, 초록 9세 이상)를 기준으로 쓴 지도자 자료'라는 한 줄을 넣어 성인 적용이 편집부 해석임을 분명히 하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "20분 연습 예시 표",
+          "reason": "표 칸 안 문장이 길고 괄호 속 출처 설명이 겹쳐 모바일에서 읽기 무겁습니다.",
+          "fix": "표 칸은 동작만 짧게 두고 출처 설명은 표 아래 각주로 옮기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-video",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "세 활동 이름",
+            "혼자 또는 파트너와 할 수 있음",
+            "작성일 표시 없음"
+          ]
+        },
+        {
+          "id": "usta-davies",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "네트 따라 라켓 미끄러뜨리기, 몸 앞과 옆에서 끝내기, 라켓 길 통제",
+            "찍어 치기→네트",
+            "2018-07-09"
+          ]
+        },
+        {
+          "id": "ta-2013",
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "치지 않는 손이 라켓 목 받치고 그립 바꿔 쥐기 시작, 옆으로 돌기, 라켓과 손이 공보다 위, 튀기 전 백스윙 완료, 몸 앞쪽 옆 타점, 열린 면·세워진 면, high to low"
+          ]
+        },
+        {
+          "id": "usta-101",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--backhand.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "맞히는 순간 라켓 면이 향하는 곳으로 공이 감"
+          ]
+        },
+        {
+          "id": "aaos-ip",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "3~5분 몸 데우기, 한 자세 30초 스트레칭",
+            "검토일 표시 없음"
+          ]
+        },
+        {
+          "id": "nhs-te",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "악화시키는 활동 피하거나 줄이기"
+          ]
+        },
+        {
+          "id": "nhs-arm",
+          "url": "https://www.nhs.uk/symptoms/elbow-and-arm-pain/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "응급 진료소/A&E 세 항목"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/blog/aw2-268-backhand-slice-spin-level-gap",
+      "contentHash": "0059ba87041128d29e0e1471629b16576c2fda9f6e9012ccd123b5cb57580bc3",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "페팃 글의 입문·중급·상급 요점(공을 코트 안에, 10 가운데 3으로 쥐기, 발을 가볍게, 회전별 라켓 면 각도, 좋아하는 샷을 상대가 싫어하는 쪽으로)이 원문과 일치합니다.",
+        "테니스 오스트레일리아 PDF의 주황·초록·노랑 공 단계 차이(그립, 스퀘어 스탠스로 앞으로 디디기, 노랑 단계의 뒷다리 체중·leg drive·회복을 위해 엉덩이 살짝 열기)를 정확히 표로 옮겼고, 빨강 단계에 항목이 없다는 점과 '분리 각도 30도'를 해석하지 않은 점도 정확합니다.",
+        "자료가 동호인 등급과 짝짓지 않았다는 점을 밝히고 두 단계 구분이 편집부 정리임을 표마다 표시했습니다.",
+        "Changing Gears를 슬라이스만의 답이 아니라 여러 선택지 가운데 하나로 정확히 소개했습니다.",
+        "내부 링크(266·267·263)가 모두 존재하고 이 글(04-23 15:00)보다 먼저 발행됐습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "메타데이터 excerpt",
+          "reason": "'공 단계가 올라갈수록 앞으로 디디기, 뒷다리 체중, 회복 동작을 더합니다'는 원문과 다릅니다. '앞으로 디디기(Step forward into shot with a square stance)'는 슬라이스 항목이 처음 나오는 주황 단계부터 있고, 노랑 단계에서는 오히려 이 문장이 빠지고 뒷다리 체중·leg drive로 바뀝니다. 본문 표는 맞게 적었는데 excerpt만 틀렸습니다.",
+          "fix": "excerpt를 '주황·초록 공 단계의 앞으로 디디기가 노랑 공 단계에서는 뒷다리 체중과 다리로 밀기, 회복 동작으로 바뀝니다'처럼 고치세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "자료 2 표 아래 '세 단계에 공통으로 있는 항목은 …입니다'",
+          "reason": "공통 항목을 단정형으로 나열하면서 원문 세 단계 모두의 첫 항목 'Assume a basic athletic ready position'을 빠뜨렸습니다.",
+          "fix": "목록에 '기본 준비 자세 취하기'를 더하거나 '주요 공통 항목은'으로 표현을 바꾸세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "자료 2 첫 단락",
+          "reason": "'노랑 공 단계는 성인이 쓰는 일반 공에 해당'이라는 설명은 테니스 오스트레일리아 PDF에 없는 내용입니다(자료는 공 종류·코트 크기를 설명하지 않음). 일반적으로 맞는 상식이지만 출처 없이 자료 설명 바로 뒤에 단정 문장으로 붙어 있습니다.",
+          "fix": "해당 구절을 '(노랑 공은 일반 정규 공, 편집부 설명)'처럼 편집부 설명으로 표시하거나 ITF 등 공 단계를 설명하는 공식 자료를 함께 인용하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "두 자료를 동호인 단계로 옮겨 보기",
+          "reason": "테니스 오스트레일리아 자료의 공 단계는 나이대가 붙은 주니어 육성 단계(자료 머리글: Red 5–8 yrs, Orange 8–10 yrs, Green 9+ yrs)인데, 본문은 이를 밝히지 않고 성인 동호인 연습 기준으로 옮깁니다. 이 글은 그 단계를 성인 단계 구분의 핵심 근거로 쓰므로 영향이 큽니다.",
+          "fix": "자료 소개 문장에 '어린 선수 육성용 공 단계(빨강 5~8세, 주황 8~10세, 초록 9세 이상)를 기준으로 쓴 지도자 자료'라는 한 줄을 넣어 성인 적용이 편집부 해석임을 분명히 하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "두 자료를 동호인 단계로 옮겨 보기 표",
+          "reason": "처음 배우는 단계에서 랠리에 섞는 단계로 넘어가는 기준이 '대체로 넘어간다'는 한 문장뿐이라, 단계를 비교하는 글의 핵심인 전환 시점 설명이 얕습니다.",
+          "fix": "20분 연습 예시의 기록(쳐 준 공 구간의 네트 비율, 깊이 개수)을 전환 기준 예시로 연결하세요(편집부 예시로 표시)."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "FAQ '내가 어느 단계인지 어떻게 판단하나요?'",
+          "reason": "판단 기준이 질적 표현뿐이라 독자가 스스로 단계를 정하기 어렵습니다.",
+          "fix": "위 전환 기준 예시를 FAQ에도 한 줄로 넣으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "자료 2 표 아래 단락",
+          "reason": "공통 항목 11개를 한 문장에 쉼표로 늘어놓아 읽기 어렵습니다.",
+          "fix": "목록(ul)으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "자료 1 표",
+          "reason": "USTA 표의 입문·상급 행은 슬라이스를 다루지 않는다고 스스로 밝히는 내용이라, 슬라이스 단계 차이를 찾는 독자에게 비중이 큽니다.",
+          "fix": "입문·상급 행은 슬라이스와 관련된 부분(공을 코트 안에, 회전 능숙)만 남기고 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-101",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--backhand.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "입문·중급·상급 요점 전체",
+            "슬라이스는 중급 단락에만 등장"
+          ]
+        },
+        {
+          "id": "ta-2013",
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "주황·초록·노랑 백핸드 슬라이스 항목 문장 전체(그립, 스탠스, 뒷다리, leg drive, 엉덩이 열기, 분리 각도 30도)",
+            "빨강 단계 항목 없음",
+            "Changing Gears 목록",
+            "단계 머리글의 나이대(Red 5–8, Orange 8–10, Green 9+)"
+          ]
+        },
+        {
+          "id": "usta-video",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "리듬 바꾸기, 낮은 공 보내기"
+          ]
+        },
+        {
+          "id": "usta-davies",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "high to low→찍어 치기→네트, high to level"
+          ]
+        },
+        {
+          "id": "nhs-te",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "악화시키는 활동 피하거나 줄이기, 2주 뒤에도 아프면 GP"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/blog/aw2-269-backhand-slice-spin-match-record",
+      "contentHash": "795f2635caf0de0e451b94ad2984248de8706174b53093ccc2298c1ae1541f45",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "테니스 오스트레일리아 PDF의 Changing Gears('depending on their current success rate', 슬라이스 백핸드 사용 등 선택지)와 D-N-O(베이스라인 뒤=수비, 위=중립, 안=공격) 정의를 정확히 옮겨 기록 칸의 근거로 썼습니다.",
+        "다섯 칸 양식, 그대로 옮겨 쓰는 빈 양식, 가상 예시와 그 해석이 서로 맞고(장면 1·2·5와 3·4 집계 정확), 표본이 작아 단정할 수 없다고 밝혔습니다.",
+        "판단 규칙의 기준선이 편집부가 정한 것이며 기관 기준이 아니라고 명시했고, 통증이 적힌 날은 경기 수와 상관없이 진료 기준을 먼저 보게 했습니다.",
+        "내부 링크(266·267·268·264)가 모두 존재하고 이 글(04-23 20:00)보다 먼저 발행됐습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "장면 하나에 적을 다섯 칸",
+          "reason": "복식에서 쓴 슬라이스(파트너 위치, 네트 앞 상대)를 어떻게 적을지 안내가 없어 복식 위주 동호인이 바로 쓰기 어렵습니다.",
+          "fix": "'복식이면 위치 칸에 파트너 위치를 함께 적는다' 같은 편집부 안내 한 줄을 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "기록을 읽고 다음 연습 정하기",
+          "reason": "D-N-O 위치별로 슬라이스의 목적이 어떻게 달라지는지(수비 위치의 시간 벌기 등)는 자료 근거가 없어 다루지 않았지만, 위치 칸을 해석하는 규칙이 '짧게 들어감' 한 가지뿐이라 위치 칸 활용이 얕습니다.",
+          "fix": "위치별 결과를 따로 세는 예시 규칙을 하나 더하세요(편집부 규칙으로 표시)."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'편집부 양식/규칙/권고' 표시가 문단마다 반복되어 읽는 흐름이 끊깁니다.",
+          "fix": "글머리에서 한 번 밝히고 표 제목에만 남기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta-2013",
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "Changing Gears 제목·본문·8가지 선택지",
+            "D-N-O 위치 정의"
+          ]
+        },
+        {
+          "id": "usta-video",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "리듬 바꾸기, 낮은 공 보내기"
+          ]
+        },
+        {
+          "id": "usta-davies",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "찍어 치면 네트에 걸릴 수 있음"
+          ]
+        },
+        {
+          "id": "usta-101",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--backhand.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "라켓 면이 향하는 곳으로 공이 감"
+          ]
+        },
+        {
+          "id": "nhs-te",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "악화시키는 활동 피하거나 줄이기, 2주 뒤에도 아프면 GP"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/blog/aw2-270-backhand-slice-spin-common-mistakes",
+      "contentHash": "0c102ff920ed855d0e0def2c3c83ee47e607fed527affa558e590a50fd7e4c77",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "여덟 가지 실수가 자료를 뒤집어 만든 편집부 정리이고 흔한 정도를 조사한 자료가 아니라고 밝혔습니다.",
+        "페팃 글의 '10 가운데 3으로 쥐기'가 백핸드 전반의 기준이지 슬라이스 전용 숫자가 아니라고 정확히 구분했습니다.",
+        "테니스 오스트레일리아 PDF의 준비·타점·엉덩이와 어깨 옆으로 유지·노랑 단계 회복 동작, 그립 단계별 차이를 정확히 옮겼습니다.",
+        "AAOS·NHS 인용이 정확하고 '기술 교정은 통증을 낫게 하는 방법이 아니다'라고 밝혀 치료 약속이 없습니다.",
+        "내부 링크(266~269, 265)가 모두 존재하고 이 글(04-24 01:00)보다 먼저 발행됐습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "highlight, '1. 위에서 아래로 찍어 치기' 둘째 단락",
+          "reason": "'라켓이 내려가는 것 자체가 실수라기보다 가파른 찍어 치기가 실수라고 보는 편이 두 자료에 모두 맞다'는 해석은 데이비스 원문과 맞지 않습니다. 데이비스는 high to low 경로 자체를 오해로 꼽고 라켓이 내려가지 말고 high to level로 가야 한다고 합니다. 편집부 해석 표시는 있지만 '두 자료에 모두 맞다'는 단정이 데이비스의 주장을 바꿔 전달하고, 그 해석이 highlight로 올라가 있습니다.",
+          "fix": "266처럼 두 표현이 다르다는 사실만 적고 '공이 네트에 걸리면 찍어 치기인지 코치와 확인'으로 바꾸세요. highlight에서도 해석 문장을 빼세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "한눈에 보기 표 2·6·7행, 본문 2·6",
+          "reason": "대신 할 것이 '영상으로 확인'에서 끝나는 항목이 많아, 확인 뒤 무엇을 바꿀지(예: 준비를 앞당기는 연습)가 부족합니다.",
+          "fix": "각 항목에 20분 연습 예시의 어느 구간으로 돌아갈지 한 줄씩 연결하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "5~7번 항목",
+          "reason": "테니스 오스트레일리아 자료의 공 단계는 나이대가 붙은 주니어 육성 단계(자료 머리글: Red 5–8 yrs, Orange 8–10 yrs, Green 9+ yrs)인데, 본문은 이를 밝히지 않고 성인 동호인 연습 기준으로 옮깁니다.",
+          "fix": "자료 소개 문장에 '어린 선수 육성용 공 단계(빨강 5~8세, 주황 8~10세, 초록 9세 이상)를 기준으로 쓴 지도자 자료'라는 한 줄을 넣어 성인 적용이 편집부 해석임을 분명히 하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "항목마다 자료명·기관명·단계명을 반복해 문장이 길고 비슷한 구조가 이어집니다.",
+          "fix": "출처는 '참고한 자료'로 모으고 항목 본문은 신호→원인→대신 할 것 순으로 짧게 쓰세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "메타데이터 tags",
+          "reason": "'테니스 엘보' 태그는 글의 주제(슬라이스 기술 실수)보다 부상 검색 의도를 끌어올 수 있는데, 본문은 진료 기준을 첫 글로 넘깁니다.",
+          "fix": "태그를 '슬라이스 교정' 등 기술 중심 태그로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-davies",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "high to low는 흔한 오해, 찍어 치기→네트, high to level, 네트 따라 미끄러뜨리기"
+          ]
+        },
+        {
+          "id": "usta-101",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--backhand.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "라켓 면 방향",
+            "입문: 공을 코트 안에",
+            "10 가운데 3 쥐기(입문 그립 단락)",
+            "슬라이스는 중급"
+          ]
+        },
+        {
+          "id": "ta-2013",
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "주황·초록·노랑 슬라이스 항목(그립, 준비, 궤적, 라켓 면, 몸 앞쪽 옆 타점, 엉덩이와 어깨 옆으로 유지, 노랑 단계 회복)",
+            "Changing Gears"
+          ]
+        },
+        {
+          "id": "usta-video",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "리듬 바꾸기, 낮은 공 보내기"
+          ]
+        },
+        {
+          "id": "aaos-te",
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "라켓 종목의 잘못된 기술·장비가 위험 요인일 수 있음"
+          ]
+        },
+        {
+          "id": "nhs-te",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "악화시키는 활동 피하거나 줄이기, 2주 뒤에도 아프면 GP"
+          ]
+        }
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-14T03:40:00+09:00",
+  "postReviewEdits": [
+    {
+      "route": "/blog/aw2-268-backhand-slice-spin-level-gap",
+      "change": "검수자 지적대로 요약의 공 단계 설명을 자료 표(주황·초록의 앞으로 디디기가 노랑에서 뒷다리 체중·다리로 밀기로 바뀌고 회복 동작이 더해짐)에 맞추고, 본문의 '공통 항목'을 '공통 주요 항목'으로, 노랑 공=일반 공 문장에 편집부 설명 표시를 붙임",
+      "note": "사실 근거를 더 좁힌 문구 수정이며 점수와 감점은 그대로 둠"
+    },
+    {
+      "route": "/blog/aw2-270-backhand-slice-spin-common-mistakes",
+      "change": "검수자 지적대로 강조 문구와 실수 1의 둘째 문단에서 두 자료를 하나로 맞춘 편집부 해석을 지우고, 두 자료 표현이 다르다는 사실과 네트에 걸리면 찍어 치기인지 코치와 확인하라는 권고만 남김(aw2-266과 같은 방식)",
+      "note": "사실 근거를 더 좁힌 문구 수정이며 점수와 감점은 그대로 둠"
+    }
+  ]
+}
