@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T09:32:12.254Z",
+  "updatedAt": "2026-12-14T10:33:19.231Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -38847,9 +38847,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 7 tournament-apply author (executor)",
+      "readerQuestion": "첫 주말 동호인 대회에 신청하기 전에 요강에서 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d8bbb78ecaf313023689de74df2c4e2787e06b2af79689f57ee9a8e439fd63c8",
@@ -38859,18 +38859,77 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "22acc9cbe35d729c34d2aa254bc0160b10ba1bc9257ee5dde349003cb957af9c",
-        "scores": {},
-        "score": null,
+        "contentHash": "a082d697a5ba093843d49577a539202aeea645796a6a60d64722aee93a6f5289",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://join.kortennis.or.kr/sportsForAll/sportsForAllRellyInfo.do?_code=10079",
+          "checkedAt": "2026-12-14T19:31:26+09:00",
+          "claims": [
+            "신청 단계(대회 검색/선택, 참가신청등록, 참가신청 결제)",
+            "개나리부 공통사항 5문장 전부(만20세이상(2006년생), 우승자(타 단체 포함) 참가 불가, 2015년 8월 1일 이후 준우승 3회·3위 6회, KATA 불인정·'두단체 간 우승만 인정 공유함', 'KATA(한국동호인테니스협회) 개나리부 우승자 분리출전')",
+            "국화부 '파트너 합산 10.0 이하', 5.0 칸 원문, 공통사항 지도자 활동 문장",
+            "예선·본선 경기방법과 같은 클럽 단서, 시간 지연 페널티(5분~30분 6:0), 신분증 원본, 환불정책 4문장, '※ 2023년 5월 15일 개정', 연령 계산 문장"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://kato.kr/katoRules",
+          "checkedAt": "2026-12-14T19:31:26+09:00",
+          "claims": [
+            "선수윤리규정 제3조 ① 입금·불참 단서, ② 5분 입장·10분 실격 가능",
+            "10-15 원칙과 기상 악조건 단서",
+            "부칙 '2016. 8. 1. 부터 시행', 개정일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://kato.kr/openList",
+          "checkedAt": "2026-12-14T19:31:26+09:00",
+          "claims": [
+            "대회별 부문(챌린저부·마스터스부·국화부·개나리부), 기간, 접수 상태; 목록에 신청기간·참가비 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://kata-tennis.com/tournaments",
+          "checkedAt": "2026-12-14T19:31:26+09:00",
+          "claims": [
+            "'KATA 공식 대회 참가신청은 베이스라인 테니스대회 앱에서 진행됩니다.', 운영 단체 '사단법인 한국테니스진흥협회', 부서 자격·환불 설명 없음 (WebFetch 저장본 2026-12-13 20:46 UTC)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T19:31:26+09:00",
+          "claims": [
+            "제5조 b, 제29조 e, 부록 VI 'may be used' (둘째 글로 안내하는 용어 정의; WebFetch 저장본 2026-12-14 06:43 UTC)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T19:31:26+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json",
+        "contentHash": "a082d697a5ba093843d49577a539202aeea645796a6a60d64722aee93a6f5289"
       },
       "checks": [],
       "deployment": {
@@ -38884,7 +38943,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -38898,9 +38957,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 7 tournament-apply author (executor)",
+      "readerQuestion": "대회 요강을 빠뜨리지 않고 읽고 신청까지 마치려면 어떤 순서로 하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "fc69501958d411945e3acc1020f00019dbbb8ac97bd763799fad8c08b7b2c528",
@@ -38910,18 +38969,69 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f59887e2cedef2318c0b30f077a6bf4f5d465e407569e35ea5bf1e767b2e6e2d",
-        "scores": {},
-        "score": null,
+        "contentHash": "e25851f9bd243c8ceefe8352850ff3d072c6dbfcbe535015be8bf7a147b76a41",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T19:17:40+09:00",
+          "claims": [
+            "Rule 5 b",
+            "Rule 29 e 워밍업 최대 5분",
+            "Appendix VI 'may be used', No-Ad, Short Sets(sanctioning body 재량 3:3), Match tie-break (WebFetch가 2026-12-14 06:43 UTC 저장본 제공)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://join.kortennis.or.kr/sportsForAll/sportsForAllRellyInfo.do?_code=10079",
+          "checkedAt": "2026-12-14T19:17:40+09:00",
+          "claims": [
+            "대회 선택→참가신청 등록→결제",
+            "연령 계산 문장",
+            "예선 '노-에드', 본선 '본선 토너먼트 : 노-애드, 5:5 타이브레이크 시스템 적용한다.'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://kato.kr/katoRules",
+          "checkedAt": "2026-12-14T19:17:40+09:00",
+          "claims": [
+            "10-15 원문과 단서",
+            "제3조 ① 입금 기한, ② 5분 입장·10분 실격 가능",
+            "부칙 2016. 8. 1. 시행"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://kata-tennis.com/tournaments",
+          "checkedAt": "2026-12-14T19:17:40+09:00",
+          "claims": [
+            "베이스라인 앱 신청"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T19:31:26+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json",
+        "contentHash": "e25851f9bd243c8ceefe8352850ff3d072c6dbfcbe535015be8bf7a147b76a41"
       },
       "checks": [],
       "deployment": {
@@ -38935,7 +39045,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -38949,9 +39059,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 7 tournament-apply author (executor)",
+      "readerQuestion": "내 실력이나 파트너와의 실력 차이를 생각할 때 어느 부서에 신청해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "cdfa019023f6aae1e8360ec1851855638f55d23a7ee61d68d1679fe1d1d8ee07",
@@ -38961,18 +39071,69 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "133ae0f23a8ea4ef943fe8dec510b570318468fdc4b3ed2eded8e38491c822ab",
-        "scores": {},
-        "score": null,
+        "contentHash": "f73569600027579bd60595721c5ca6eb025de68104ee200e1f2669a879055dad",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://join.kortennis.or.kr/sportsForAll/sportsForAllRellyInfo.do?_code=10079",
+          "checkedAt": "2026-12-14T19:31:26+09:00",
+          "claims": [
+            "국화부 등급표 9행 원문과 공통사항 10문장 전부(문장부호 포함) 재대조",
+            "개나리부 공통사항 5문장(마지막 줄 'KATA(한국동호인테니스협회) 개나리부 우승자 분리출전' 포함)",
+            "남자부서 나이표, 남자오픈부 10.0·5.0·2.0·1.0 행과 공통사항 14줄('만 60세 이상자는 1등급 하향 조정 됨. 단 슈퍼급끼리 페어 불가')",
+            "'※ 2023년 5월 15일 개정', 연령 계산 문장"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://kato.kr/katoRules",
+          "checkedAt": "2026-12-14T19:31:26+09:00",
+          "claims": [
+            "8-2 부서 목록",
+            "9-1 우승자 칸 8줄 전부(선수출신·일반지도자·아르바이트 지도자, KATO·KATA·KTFS, 2회 이상 산정, 타단체 우승자 신인부 불가, 위너스부, 만 55세 이상 베테랑부 아르바이트 지도자, 만 3년 연도해제, '남녀동일적용. 단, 개나리부 및 챌린저부 우승은 연도해제 없음')",
+            "9-12 원문과 우천 연기 단서",
+            "부칙 '2016. 8. 1. 부터 시행', 개정일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://kata-tennis.com/tournaments",
+          "checkedAt": "2026-12-14T19:31:26+09:00",
+          "claims": [
+            "대회명에 개나리부·국화부·신인부·오픈부, 부서별 자격 설명 없음, 운영 단체 '사단법인 한국테니스진흥협회' (WebFetch 저장본 2026-12-13 20:46 UTC)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/play/adult-tennis/programs/national/usta-ntrp-ratings-faqs.html",
+          "checkedAt": "2026-12-14T19:31:26+09:00",
+          "claims": [
+            "'As of November 17, 2026', 1.5(beginner)~7.0(touring pro) 0.5 단위, 컴퓨터 등급 없으면 self-rate, 'at least three strikes will result in a Dynamic Disqualification', 'USTA League rule enforcement', 'Sanctioned NTRP tournament results do not generate strikes'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T19:31:26+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json",
+        "contentHash": "f73569600027579bd60595721c5ca6eb025de68104ee200e1f2669a879055dad"
       },
       "checks": [],
       "deployment": {
@@ -38986,7 +39147,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -39000,9 +39161,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 7 tournament-apply author (executor)",
+      "readerQuestion": "주말 대회에 나간 뒤 무엇을 기록해 두면 다음 신청에 도움이 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "ad9e9ff2865df228bbcb39f18372445f42463c29c2860656301aec30e99d2447",
@@ -39012,18 +39173,53 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "abb957bbbb4859215d78926fdd56e753827b632572de42bcc6f394107416bbca",
-        "scores": {},
-        "score": null,
+        "contentHash": "2e8acddd197a957e21c85758c51f9fe5aa6b948597a1a78e4e2164d6df8460b6",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://kato.kr/katoRules",
+          "checkedAt": "2026-12-14T19:31:26+09:00",
+          "claims": [
+            "9-12 원문과 우천 연기 단서",
+            "9-1 만 3년 연도해제 + '남녀동일적용. 단, 개나리부 및 챌린저부 우승은 연도해제 없음'",
+            "10-15 원칙과 단서",
+            "제3조 ① '반드시 대회 개최1일전까지 입금'",
+            "부칙 2016. 8. 1. 시행, 개정일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://join.kortennis.or.kr/sportsForAll/sportsForAllRellyInfo.do?_code=10079",
+          "checkedAt": "2026-12-14T19:31:26+09:00",
+          "claims": [
+            "환불정책 '1. 신용카드는 1일 이내이면서 신청기간에만 가능합니다.', '2. 계좌이체는 당일에만 ...', '예선 대진표 발표 이후에는 참가비를 환불하지 않으며 참가상품으로 지급한다.'",
+            "'노-에드/노-애드, 5:5 타이브레이크'",
+            "국화부 입상 4회 문장, KATA 불인정·'우승 및 입상만 인정 공유함', '1.0, 2.0, 3.0의 입상횟수는 2018년 1월 1일부터 계산함'",
+            "개나리부 '우승자(타 단체 포함) 는 참가할 수 없다.'·'두단체 간 우승만 인정 공유함'",
+            "신분증 원본·실격·'(사본, 사진촬영본 불가)'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T19:31:26+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json",
+        "contentHash": "2e8acddd197a957e21c85758c51f9fe5aa6b948597a1a78e4e2164d6df8460b6"
       },
       "checks": [],
       "deployment": {
@@ -39037,7 +39233,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -39051,9 +39247,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 7 tournament-apply author (executor)",
+      "readerQuestion": "주말 대회를 신청하고 나가기까지 어떤 실수를 피해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "5f7e4b0c4fa432dd123a46571b250ca45e7a8f62acd7dfed71e32d808b3861ad",
@@ -39063,18 +39259,54 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "fce230acf2c7fc4010fecde5d705474dd7a9a71e1a1cf3bccc2c5d0a6217212d",
-        "scores": {},
-        "score": null,
+        "contentHash": "8235051eb443a6f8fb138efba7f78c3cecec842f8157c85d9f48c863caed10a5",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://join.kortennis.or.kr/sportsForAll/sportsForAllRellyInfo.do?_code=10079",
+          "checkedAt": "2026-12-14T19:17:40+09:00",
+          "claims": [
+            "예선·본선 경기방법 원문과 표기 혼용",
+            "시간 지연 페널티 5분~30분 6:0, '본선 호명 10분 후'",
+            "개나리부 '우승자(타 단체 포함)'·'두단체 간 우승만 인정 공유함'",
+            "신분증 원본·실격",
+            "환불정책과 예선 대진표 발표 이후 환불 불가",
+            "'2023년 5월 15일 개정'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://kato.kr/katoRules",
+          "checkedAt": "2026-12-14T19:17:40+09:00",
+          "claims": [
+            "10-15 원문과 단서",
+            "9-12 원문과 우천 단서",
+            "제3조 ① 입금 기한·불참 징계와 '단, 개최 하루전에 통보할 경우에는 제외한다.', ② 입장 시한",
+            "제17조(포인트 박탈 및 상품 반환) 원문",
+            "부칙 2016. 8. 1. 시행"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T19:31:26+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-tournament-editorial-review.json",
+        "contentHash": "8235051eb443a6f8fb138efba7f78c3cecec842f8157c85d9f48c863caed10a5"
       },
       "checks": [],
       "deployment": {
@@ -39088,7 +39320,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -39102,9 +39334,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 7 forehand-grip author (executor)",
+      "readerQuestion": "이스턴에서 세미웨스턴처럼 포핸드 그립을 바꾸기 전에, 무엇을 확인하고 언제 시작을 미뤄야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "aa4153629ea45e723bac49c8be17b8f308660a0dafc3caa896bb55717eb8b7c3",
@@ -39114,18 +39346,111 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "54cc2881a352b440a4cbecc4ee99cab597a187d8152496f8e121299f86f2c7aa",
-        "scores": {},
-        "score": null,
+        "contentHash": "6101ce97bbdcbe16550175a0730acf5a46c148a43a0b56715fc8fcb4e41d0c20",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114384_Technique_Stroke_Fundamentals/",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "콘티넨탈·이스턴·세미웨스턴·웨스턴과 장단점(손·손목 힘과 움직임, 타점, 회전), 경기 스타일·전술 영향",
+            "이스턴·세미웨스턴·웨스턴의 손 위치·라켓 면·타점 구역",
+            "고성능 선수는 포핸드 그라운드스트로크에 콘티넨탈을 쓰지 않음",
+            "그립과 발 위치가 타점에 영향",
+            "High Performance Coaching Program Study Guide에서 가져옴, 날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "Elliott Pettit of USTA Player Development, 2017년 1월 1일",
+            "그립이 라켓 면 방향으로 이어지며 라켓 면을 다룰 수 있다면 그립 종류는 덜 중요"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "'September 2021' 섹션, 61세 3.5 독자 'I've changed my grip and swing to hit topspin forehand and backhand one-handed'",
+            "Dave Colby, Associate Head Pro: 가치 여부는 본인과 코치가 답할 문제, a couple of lessons로 안 됨, 몇 주간 오픈 플레이에서 빠지기, reliability 일부 포기, 사람마다 걸리는 시간 다름"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "빨강·주황·초록·노랑 모든 포핸드 단계 'Grip: #3 Eastern forehand grip to a #4 Semi-western forehand grip', 번호 뜻 설명 없음, 2013"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "Pro:Direct 파트너 글, 표준 이스턴 그립 상태에서 반대 손 검지 테스트",
+            "작음: fingertips press into your palm or the racket moves in your hand / 큼: 감싸기 어렵거나 빨리 바꿔 쥐기 어려움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "'In racquet sports like tennis, improper stroke technique and improper equipment may be risk factors'",
+            "의사가 장비 점검을 권할 수 있음, 검토일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "일반의 7개, NHS 111 7개 항목 전체 일치",
+            "stop or cut down activities, do not grip anything too tightly, do not try to diagnose the cause yourself",
+            "2025년 11월 5일 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "repeatedly twisting your wrist and forearm, tennis 예시",
+            "적어도 2주 휴식·자가 관리 뒤에도 아프면 일반의",
+            "2024년 5월 31일 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T21:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json",
+        "contentHash": "6101ce97bbdcbe16550175a0730acf5a46c148a43a0b56715fc8fcb4e41d0c20"
       },
       "checks": [],
       "deployment": {
@@ -39139,7 +39464,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -39153,9 +39478,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 7 forehand-grip author (executor)",
+      "readerQuestion": "포핸드 그립을 바꾸는 중일 때, 파트너와 20분 동안 어떤 순서로 연습하면 되나?",
       "differentiation": null,
       "before": {
         "contentHash": "c48b86d9c47fed509ff223888b5d290b1988f274ae3d51d9a9f35c79831e7b0b",
@@ -39165,18 +39490,100 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c2e20aa36c9da2ddadfa1ddc01ccaf6e538db6e15ecc4158ba7812c64822457a",
-        "scores": {},
-        "score": null,
+        "contentHash": "6cff21d4199f9128b8fa92f9738a674bbc67fa49e622d236d8a4298741db2967",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "3P(patience, progressions, practice)",
+            "progressions: close to the net, maybe green dot balls, controlled setting",
+            "practice: coach, friend feeding, backboard, ball machine; practice more than you compete",
+            "weekend warriors compete too soon and automatically go back to original form, several weeks out of open play"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "jumping jacks, stationary cycling, running or walking in place 3~5분",
+            "slowly and gently stretch, holding each stretch for 30 seconds",
+            "검토일 없음, 그립 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "치지 않는 손이 라켓 목을 받치고 그립 전환 시작: 주황·초록·노랑(빨강 없음)",
+            "공이 튀기 전 백스윙 완료: 주황·초록·노랑",
+            "몸 앞·옆 타점"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "grip at about a 3 (10 = tightest)",
+            "오른손잡이는 조금 오른쪽, 조금 앞, 몸 바로 앞 아님",
+            "2017년 1월 1일"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114384_Technique_Stroke_Fundamentals/",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "세미웨스턴은 손을 뒤로 돌려 라켓 면을 닫을 수 있음(4~7분 단계 설명)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "Green - Stage 1: '25% slower than a Yellow ball*', '*estimated ball speed', Tennis10s 섹션"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "stop or cut down activities",
+            "NHS 111 항목 중 심한 통증·움직이거나 쥘 수 없음·소리·감각 상실, 일반의 항목 중 2주·저림 인용이 원문과 일치하고 '일부' 표기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T21:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json",
+        "contentHash": "6cff21d4199f9128b8fa92f9738a674bbc67fa49e622d236d8a4298741db2967"
       },
       "checks": [],
       "deployment": {
@@ -39190,7 +39597,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -39204,9 +39611,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 7 forehand-grip author (executor)",
+      "readerQuestion": "막 배우는 사람과 몇 년째 같은 포핸드로 게임해 온 사람은 그립 전환에 어떻게 다르게 접근해야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "1d32acf188d1dcef4137e6808f06de783d009dfbcf6890d3c4e47998a9d8b658",
@@ -39216,18 +39623,108 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5dddeac882e274797e99885ea11a761aae8756530555536e78bf8c7d5d2b573c",
-        "scores": {},
-        "score": null,
+        "contentHash": "0424d8ac9fa03087ecb34901618948c506e5cf509475924e71df7eef73e4d3a5",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "빨강·주황·초록·노랑 모든 포핸드 단계 그립 #3 이스턴~#4 세미웨스턴",
+            "빨강 5~8세, 주황 8~10세, 초록 9세 이상, 노랑은 별도 연령 표기 없음",
+            "그립을 라켓 면보다 뒤로 둔다는 서술 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/es/content/dam/usta/sections/eastern/article/Transition_Red_Orange_Green.pdf",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "빨강·주황·초록 'Grip: Eastern to semi-western', 날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://itfcoachingreview.com/index.php/journal/article/download/405/1421/2129",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "Hopper·Rhoades, Issue 91, December 2023",
+            "Adapted from Tennis Canada (2019) instructor course",
+            "GRIP(Basic) 칸: 'Grip changes as the player develops.' 아래 Eastern forehand, Continental, Eastern Backhand",
+            "서론: five skill fundamental phases for novice to advanced players"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-a-tennis-forehand/",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "LTA expert coach Matt Smith, 날짜 없음",
+            "처음엔 그립을 너무 걱정하지 말고 편하게, 악수하듯"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "Beginners often struggle with racquet-face control and then lose control of the ball",
+            "라켓 면을 다룰 수 있다면 그립 종류는 덜 중요"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "61세 독자, grip and swing 변경",
+            "worth it은 본인과 코치, closed 연습 부족·너무 빨리 경쟁, 몇 주간 오픈 플레이에서 빠지기, reliability 일부 포기, 3P와 progressions 예시, 사람마다 다른 시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114384_Technique_Stroke_Fundamentals/",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "그립이 경기 스타일·전술에 영향",
+            "세미웨스턴: 세미오픈·오픈 스탠스 탑스핀, 타점 구역 이스턴과 웨스턴 사이"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "라켓 종목에서 잘못된 스트로크 기술과 장비가 위험 요인일 수 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T21:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json",
+        "contentHash": "0424d8ac9fa03087ecb34901618948c506e5cf509475924e71df7eef73e4d3a5"
       },
       "checks": [],
       "deployment": {
@@ -39241,7 +39738,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -39255,9 +39752,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 7 forehand-grip author (executor)",
+      "readerQuestion": "게임만 하면 예전 포핸드 그립으로 돌아갈 때, 경기 뒤 무엇을 적어야 다음 연습 주제를 정할 수 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "1107a45ae0b18390af494ed990b32fa0b4af2dd8b715a9b53c3c007fca5327c4",
@@ -39267,18 +39764,87 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "eea85eb2f1e1a7bd400ea74fe2ee46d4295a72b86bf9fc82e6f5bf1bb1c808b0",
-        "scores": {},
-        "score": null,
+        "contentHash": "fe46b00936271f4fa0ef31544d7edd289e43fef6825a061d9ef2fa223aedb7af",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "grip changes and major stroke changes with the weekend warriors, compete too soon, automatically go back to original form",
+            "closed practice"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114384_Technique_Stroke_Fundamentals/",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "그립별 타점 구역",
+            "grip and foot position both influence where the ball is impacted in groundstrokes"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-a-tennis-forehand/",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "best point: ball has bounced and is roughly between knee and waist height",
+            "ball will generally go in the direction the strings point",
+            "Matt Smith, 날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "치지 않는 손이 그립 전환 시작, 공이 튀기 전 백스윙 완료: 둘 다 주황·초록·노랑"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "Do not try to diagnose the cause yourself, stop or cut down activities",
+            "2025년 11월 5일 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "적어도 2주 휴식·자가 관리 뒤에도 아프면 일반의",
+            "2024년 5월 31일 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T21:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json",
+        "contentHash": "fe46b00936271f4fa0ef31544d7edd289e43fef6825a061d9ef2fa223aedb7af"
       },
       "checks": [],
       "deployment": {
@@ -39292,7 +39858,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -39306,9 +39872,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 7 forehand-grip author (executor)",
+      "readerQuestion": "포핸드 그립을 바꾸는 중에 피해야 할 행동은 무엇이고, 대신 무엇을 해야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "1cee79eec89bf0c93242fca96c9f3b4e46305bc77df39eb8e722de8a000227ec",
@@ -39318,18 +39884,98 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c7373bc5f182a97f82b37859fd68cb245b16048acdeae92c6b99c59894a21b2f",
-        "scores": {},
-        "score": null,
+        "contentHash": "875ff4b758da92d8408471456db38a888e6f08e41d923f69564fe2a47b280582",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "closed 연습 부족, 너무 빨리 경쟁해 원래 폼으로, 몇 주간 오픈 플레이에서 빠지기, practice more than you compete, worth it 질문"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114384_Technique_Stroke_Fundamentals/",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "그립별 타점 구역, 그립과 발 위치가 타점에 영향",
+            "각 그립의 손·손목 힘과 움직임에 따른 장단점, 경기 스타일·전술 영향",
+            "임팩트 5~8밀리초로 쥐는 힘의 공 속도 영향 제한, 서브·그라운드스트로크는 임팩트 근처에서 가장 커지는 중간 정도 쥐는 힘, 그라운드스트로크 연구에서 최대의 약 절반, 발리는 더 큰 힘 필요"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "The most important thing ... aren't trying to choke the life out of it",
+            "about a 3 (10 = tightest), 초보 섹션",
+            "라켓 면을 다룰 수 있다면 그립 종류는 덜 중요"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "치지 않는 손이 그립 전환 시작, 공이 튀기 전 백스윙 완료: 둘 다 주황·초록·노랑"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "작음: fingertips press into your palm or the racket moves in your hand",
+            "큼: struggle to wrap fingers or difficult to change grips quickly",
+            "Pro:Direct 파트너 글"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "Do not try to diagnose the cause yourself, stop or cut down activities, do not grip anything too tightly",
+            "NHS 111 항목 중 심한 통증·움직이거나 쥘 수 없음·감각 상실, 일반의 2주 항목이 원문과 일치하고 '일부' 표기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "improper stroke technique and improper equipment may be risk factors",
+            "doctor may encourage you to have your equipment checked for proper fit"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T21:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch7-grip-editorial-review.json",
+        "contentHash": "875ff4b758da92d8408471456db38a888e6f08e41d923f69564fe2a47b280582"
       },
       "checks": [],
       "deployment": {
@@ -39343,7 +39989,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
