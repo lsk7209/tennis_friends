@@ -97,6 +97,7 @@
     "audit:public-checks": "node --test scripts/audit-public-checks.test.mjs",
     "audit:blog-availability": "node scripts/audit-blog-availability.mjs",
     "audit:content-review": "node scripts/editorial/audit-content-review.mjs",
+    "test:match-records": "node --test scripts/match-records.test.mjs",
     "test:content-review": "node --test scripts/editorial/audit-content-review.test.mjs scripts/editorial/build-existing-content-inventory.test.mjs",
     "audit:editorial": "node --experimental-strip-types scripts/audit-editorial-operations.mjs",
     "audit:november-editorial": "node scripts/audit-november-editorial.mjs"
