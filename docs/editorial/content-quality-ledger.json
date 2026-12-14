@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:33:19.231Z",
+  "updatedAt": "2026-12-14T11:27:17.308Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -27600,9 +27600,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part21-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 8 equipment author (executor)",
+      "readerQuestion": "메인과 크로스에 다른 줄을 맨 라켓을 처음 치는 날, 20분 동안 무엇을 어떤 순서로 해 보고 무엇을 적어 두면 되나?",
       "differentiation": null,
       "before": {
         "contentHash": "c323f5fcb76d8ee29023592492d8f7fc88291b85540d1431700407a48a2948de",
@@ -27612,18 +27612,99 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "bbc1aa90fa1a460af6a3eb08fd06bfda79bede6a52074ac53399185cce59a62d",
-        "scores": {},
-        "score": null,
+        "contentHash": "43bf675a5b99318cc8fb7f35c2bcdabe94a76db387840e346afb76987c14ec17",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "규칙 4 사례 1(줄 패턴 하나), 사례 3(댐프너는 교차 패턴 바깥)",
+            "부록 II(b) 평평·교차·균일·가운데가 덜 촘촘하지 않음",
+            "텐션·그립 사이즈 규정 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/2175/rackets-and-strings-strings.pdf",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "2019년 11월 자료",
+            "줄은 크리프로 시간이 지나며 장력을 잃음",
+            "두 줄로 매면 하이브리드 조합 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "프로크스 2022-03: 하이브리드 정의, 성능·느낌이 주된 이유, 폴리+부드러운 줄은 각각 장단점",
+            "프로크스 2021-12: 분명한 답 없음, 같은 줄이면 거의 항상 같은 텐션, 폴리 메인은 2~3lb 낮게, 부드러운 메인은 2~3lb 높게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "3~5분 몸 데우기(팔 벌려 뛰기·실내 자전거·제자리 달리기/걷기), 30초 스트레칭"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "잘못된 스트로크 기술과 장비가 위험 요인일 수 있음",
+            "의사가 장비 점검을 권할 수 있음, 더 단단한 라켓·느슨한 줄이 아래팔 부담을 줄이는 경우가 많음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "악화 활동 피하거나 줄이기",
+            "적어도 2주 자가 관리 후에도 통증이면 GP",
+            "검토일 2024-05-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/elbow-and-arm-pain/",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "999·UTC/A&E·111·GP 목록 일치",
+            "다음 검토 2027-01-26"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T16:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json",
+        "contentHash": "43bf675a5b99318cc8fb7f35c2bcdabe94a76db387840e346afb76987c14ec17"
       },
       "checks": [],
       "deployment": {
@@ -27637,7 +27718,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -27855,9 +27936,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part21-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 8 equipment author (executor)",
+      "readerQuestion": "그립이 조금 얇은 것 같을 때, 손잡이를 바꾸기 전에 20분 동안 어떻게 비교해 보면 되나?",
       "differentiation": null,
       "before": {
         "contentHash": "0c784ad00a72a857e0e2bbe3416865b506b0e0c91b5377e85bd6a6003a245f34",
@@ -27867,18 +27948,95 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c3654df41bba8b3773b00656cc4162cfea03ac901f3e1072c513209794aa2255",
-        "scores": {},
-        "score": null,
+        "contentHash": "97e227a443d5c46fb5522fa54bb701ea9e1d43636701f14dd4900ce4d66b4a3e",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "Pro:Direct 파트너 글",
+            "손바닥 주름~약지 끝 측정, 이스턴 그립 검지 테스트(손끝과 손잡이 손바닥 쪽 사이)",
+            "사이 값이면 작은 쪽+오버그립, 오버그립은 사이즈를 slightly 늘림",
+            "작다/크다 신호"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "빈 스윙이 편하고 손가락과 손바닥이 닿지 않으면 맞는 사이즈"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "자이서 2021-11: 손목밴드, 팔에서 흐르는 땀, 임팩트 전 과하게 쥐면 맞을 때 풀림"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "3~5분 몸 데우기, 30초 스트레칭, 물집 예방 위해 손잡이 자주 말리기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "의사가 장비 점검을 권할 수 있음(그립 사이즈 언급 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "활동 멈추거나 줄이기, 너무 세게 쥐지 않기",
+            "111 목록 7개, GP 목록 7개 일치",
+            "검토일 2025-11-05"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "적어도 2주 자가 관리 후 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T16:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json",
+        "contentHash": "97e227a443d5c46fb5522fa54bb701ea9e1d43636701f14dd4900ce4d66b4a3e"
       },
       "checks": [],
       "deployment": {
@@ -27892,7 +28050,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -27906,9 +28064,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part21-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 8 equipment author (executor)",
+      "readerQuestion": "그립 사이즈를 고를 때 입문자와 구력이 쌓인 동호인은 무엇을 다르게 확인해야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "32dc9b20ca957697b8a1dc10b5a55961e4eb45ddacc968f90afdf4d50e8ed827",
@@ -27918,18 +28076,94 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "dadf774c85f315f2f4b7a3f399ac36b071b1b3b67ee854ed742b2176aeb4dfeb",
-        "scores": {},
-        "score": null,
+        "contentHash": "94ced821c086481d42de628cf57a84b686003ccf8f1704cccac5a25ed1ad52c0",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "0~6 사이즈표와 Typical user 칸, 6은 Specialty sizes",
+            "사이 값이면 작은 쪽+오버그립, 작다/크다 신호, 오버그립은 사이즈를 slightly 늘림"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "1~4 = 4 1/8~4 1/2인치",
+            "빈 스윙 확인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116192_Technique_Racket_Selection/",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "High Performance Coaching Program Study Guide에서 가져오거나 고쳐 옮김",
+            "too small 그립은 maneuverable하지만 아래팔·손 근육이 very hard 일함, 큰 그립은 근육 부담 덜하나 손·손목 덜 움직임",
+            "테니스 엘보 선수는 더 큰 그립으로 바꿀 수 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "부록 II(a) 손잡이 정의, 그립 사이즈 규정 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "의사가 장비 점검을 권할 수 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "악화 활동 줄이기, 2주 후 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "111 목록 예시(심한 통증, 뚝·갈림·터짐 소리, 움직이거나 쥘 수 없음, 감각 소실)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T16:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json",
+        "contentHash": "94ced821c086481d42de628cf57a84b686003ccf8f1704cccac5a25ed1ad52c0"
       },
       "checks": [],
       "deployment": {
@@ -27943,7 +28177,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -28110,9 +28344,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part21-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 8 equipment author (executor)",
+      "readerQuestion": "오버그립은 언제 바꾸고, 연습 시작 20분 안에 상태 확인부터 새로 감고 첫 랠리 점검까지 어떻게 하면 되나?",
       "differentiation": null,
       "before": {
         "contentHash": "1f2f799e68e9b2d74f792a5d728064abb2d5cc432946ea22b16f8c5ff4b29521",
@@ -28122,18 +28356,69 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a4db30d736ebda59c2a779aa6b26ec1fc652a8072ed646e0b1c4a1d28dbf70e0",
-        "scores": {},
-        "score": null,
+        "contentHash": "45ce43387a10ed0f38ff387bbf7d1f175c31e924de4ea73c0b9a2fb15584b670",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "교체 신호 4가지",
+            "흡수형·접착형",
+            "주기 숫자 없이 Regularly changing"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "프로크스(Fromuth Tennis) 2021-06: 대부분 충분히 자주 바꾸지 않음, 주 1회 1시간이면 월 1회, 주 여러 번이면 1~2주, 기본 그립은 자국·해짐이면 교체, warmer climates 더 자주",
+            "2021-05: 두 시간~한 달, 플로리다 vs 뉴욕, 로진·끈적이 수건은 수명을 늘리지 않음",
+            "자이서 2021-11: 손목밴드, 팔에서 흐르는 땀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "3~5분 몸 데우기, 30초 스트레칭, 물집 예방 위해 손잡이 자주 말리기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/blisters/",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "터뜨리지 않기·껍질 벗기지 않기·씻어 두드려 말리기·부드러운 반창고, 원인 장비는 나을 때까지 쓰지 않기",
+            "111 목록 6개",
+            "검토일 2023-11-22"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T16:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json",
+        "contentHash": "45ce43387a10ed0f38ff387bbf7d1f175c31e924de4ea73c0b9a2fb15584b670"
       },
       "checks": [],
       "deployment": {
@@ -28147,7 +28432,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -28365,9 +28650,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part21-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 8 equipment author (executor)",
+      "readerQuestion": "새 테니스화를 처음 신고 코트에 나간 날, 20분 동안 발과 밑창을 어떤 순서로 확인하면 되나?",
       "differentiation": null,
       "before": {
         "contentHash": "225d0b09eeb2dec8fd35c6562ca68ffe1674cbffcdc742c4083f1e77e5be6b97",
@@ -28377,18 +28662,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "451316f8bd6c66ef52d354a502a9792251979c03fa5d9c62f147bd6e62500260",
-        "scores": {},
-        "score": null,
+        "contentHash": "d8a240c9482d9de04d1ea4fe5f5efcce6c2d06576b6e5f91771902d5cf190d64",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/en/staying-healthy/athletic-shoes/",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "10가지 맞춤 팁(하루 끝, 같은 종류 양말, 힐 카운터, 1/2인치, 토박스, 끈, 양쪽·평평한 곳 확인 등)",
+            "코트화에 테니스화 포함",
+            "교체 거리는 러닝화 항목에만 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "지지력 있는 테니스화로 발목 부상 예방, 양말 두 켤레나 패드 양말",
+            "3~5분 몸 데우기, 30초 스트레칭"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://prod.lta.org.uk/play/tennis-tips-and-techniques/hard-clay-grass-and-astroturf-tennis-court-surface-guide/",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "클레이용 더 큰 헤링본, 잔디용 돌기(pimples)",
+            "하드 코트는 클레이·잔디·인조잔디보다 접지가 좋아 밀어내고 방향 바꾸기 쉬움",
+            "인조잔디용 신발 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/blisters/",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "'물집이 자주 생기면' 새 신발은 편해질 때까지 짧게",
+            "처치 해야 할 일/하지 말 일, 111 목록"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "첫 2~3일 PRICE, 얼음 최대 20분 2~3시간마다, 열·술·마사지 피하기",
+            "2주 후 대부분 나아짐, 격한 운동 최대 8주 피하기",
+            "111 목록 6개, 999/A&E 목록 4개, A&E에 직접 운전하지 말 것",
+            "검토일 2024-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T16:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-equipment-editorial-review.json",
+        "contentHash": "d8a240c9482d9de04d1ea4fe5f5efcce6c2d06576b6e5f91771902d5cf190d64"
       },
       "checks": [],
       "deployment": {
@@ -28402,7 +28750,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -40003,9 +40351,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 8 backhand-slice author (executor)",
+      "readerQuestion": "백핸드 슬라이스를 배우기 전에 그립, 준비 자세, 스윙 길, 팔 상태 중 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "a9a96e8d88119e50b1887d817af5d0e9db8dfc1c086c9a1b8414eb0b234b7f7a",
@@ -40015,18 +40363,107 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2753fc35df7120585934a661f3a571abfac938454ca200abe6f2a93d146e73e9",
-        "scores": {},
-        "score": null,
+        "contentHash": "23b1d74faaa525dc0859bf6db0c19269c92837a89ead25d6a997f004c71aea17",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--backhand.html",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "Elliott Pettit, USTA Player Development, 2017-01-01",
+            "입문: 공을 코트 안에 넣는 것이 최우선",
+            "중급: 언더스핀(슬라이스) 12시→6시, 탑스핀 6시→12시",
+            "슬라이스 백핸드는 보통 한 손이지만 늘 그렇지는 않음",
+            "가장 편하고 가장 잘 다룰 수 있는 그립(입문 단계 그립 단락)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "'Developing a slice backhand has many advantages. In particular, it helps you change the rhythm and hit low shots'",
+            "작성일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "Karl Davies, USTA National Campus, 2018-07-09",
+            "high to low는 흔한 오해, 찍어 치기→네트",
+            "high to level"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "주황(#14)·초록(#25)·노랑(#36) 백핸드 슬라이스 그립·준비·궤적·라켓 면 항목",
+            "빨강 단계에는 백핸드 슬라이스 항목 없음",
+            "그립 번호 설명 없음",
+            "Changing Gears: 성공률에 따라 전술·리듬 변경, 'Use of the slice backhand' 등 8가지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "라켓 종목의 잘못된 스트로크 기술·장비가 위험 요인일 수 있음",
+            "장비 점검 권유",
+            "증상은 서서히, 라켓 쥐기 등 아래팔 활동으로 악화",
+            "검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "손목·아래팔 반복 비틀기, 테니스 예시",
+            "악화시키는 활동 피하거나 줄이기",
+            "적어도 2주 자가 관리 뒤에도 아프면 GP",
+            "2024-05-31 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/elbow-and-arm-pain/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "GP 1, NHS 111 2, 응급 진료소/A&E 3, 999 1 항목 전체와 심장마비 경고",
+            "2024-01-26 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T03:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json",
+        "contentHash": "23b1d74faaa525dc0859bf6db0c19269c92837a89ead25d6a997f004c71aea17"
       },
       "checks": [],
       "deployment": {
@@ -40040,7 +40477,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -40054,9 +40491,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 8 backhand-slice author (executor)",
+      "readerQuestion": "백핸드 슬라이스를 20분 동안 어떤 순서로 연습하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "46379fd91664e78dc95d848a28b269944d3e9ef7bab7f2cabedd56d865400525",
@@ -40066,18 +40503,95 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "9fe75359f904af9d4acb5da9e5ad3225f481a84d8d9be1ef8f932dd369a3b555",
-        "scores": {},
-        "score": null,
+        "contentHash": "31bc13d9a0f61710fe03d765721047dc4d3dee11c20b52c5abf377d3aaf88c99",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "세 활동 이름",
+            "혼자 또는 파트너와 할 수 있음",
+            "작성일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "네트 따라 라켓 미끄러뜨리기, 몸 앞과 옆에서 끝내기, 라켓 길 통제",
+            "찍어 치기→네트",
+            "2018-07-09"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "치지 않는 손이 라켓 목 받치고 그립 바꿔 쥐기 시작, 옆으로 돌기, 라켓과 손이 공보다 위, 튀기 전 백스윙 완료, 몸 앞쪽 옆 타점, 열린 면·세워진 면, high to low"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--backhand.html",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "맞히는 순간 라켓 면이 향하는 곳으로 공이 감"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "3~5분 몸 데우기, 한 자세 30초 스트레칭",
+            "검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "악화시키는 활동 피하거나 줄이기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/elbow-and-arm-pain/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "응급 진료소/A&E 세 항목"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T03:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json",
+        "contentHash": "31bc13d9a0f61710fe03d765721047dc4d3dee11c20b52c5abf377d3aaf88c99"
       },
       "checks": [],
       "deployment": {
@@ -40091,7 +40605,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -40105,9 +40619,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 8 backhand-slice author (executor)",
+      "readerQuestion": "백핸드 슬라이스를 처음 배우는 단계와 랠리에서 섞어 쓰는 단계는 연습에서 무엇을 다르게 봐야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "5b713927f16c7fe4b597cd647e318ce5714a6cc196e6c6b9563cccd4418cbb03",
@@ -40117,18 +40631,76 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a583b0e16e378ce32965042d5a7ce05d60b663e1d48fb593f9dc16194f9ec01c",
-        "scores": {},
-        "score": null,
+        "contentHash": "0059ba87041128d29e0e1471629b16576c2fda9f6e9012ccd123b5cb57580bc3",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--backhand.html",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "입문·중급·상급 요점 전체",
+            "슬라이스는 중급 단락에만 등장"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "주황·초록·노랑 백핸드 슬라이스 항목 문장 전체(그립, 스탠스, 뒷다리, leg drive, 엉덩이 열기, 분리 각도 30도)",
+            "빨강 단계 항목 없음",
+            "Changing Gears 목록",
+            "단계 머리글의 나이대(Red 5–8, Orange 8–10, Green 9+)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "리듬 바꾸기, 낮은 공 보내기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "high to low→찍어 치기→네트, high to level"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "악화시키는 활동 피하거나 줄이기, 2주 뒤에도 아프면 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T03:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json",
+        "contentHash": "0059ba87041128d29e0e1471629b16576c2fda9f6e9012ccd123b5cb57580bc3"
       },
       "checks": [],
       "deployment": {
@@ -40142,7 +40714,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -40156,9 +40728,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 8 backhand-slice author (executor)",
+      "readerQuestion": "경기에서 백핸드 슬라이스를 쓴 장면을 어떻게 기록하고 다음 연습에 반영하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "b415beea6aea5034e612204c37339acf70c77cea9e46ba68c74562129c7be9d3",
@@ -40168,18 +40740,73 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "11b8976b82adfc5368dce58680eec6d8c6d80ac1ed7bf7a06cc1b3b74f57a726",
-        "scores": {},
-        "score": null,
+        "contentHash": "795f2635caf0de0e451b94ad2984248de8706174b53093ccc2298c1ae1541f45",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "Changing Gears 제목·본문·8가지 선택지",
+            "D-N-O 위치 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "리듬 바꾸기, 낮은 공 보내기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "찍어 치면 네트에 걸릴 수 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--backhand.html",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "라켓 면이 향하는 곳으로 공이 감"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "악화시키는 활동 피하거나 줄이기, 2주 뒤에도 아프면 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T03:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json",
+        "contentHash": "795f2635caf0de0e451b94ad2984248de8706174b53093ccc2298c1ae1541f45"
       },
       "checks": [],
       "deployment": {
@@ -40193,7 +40820,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -40207,9 +40834,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 8 backhand-slice author (executor)",
+      "readerQuestion": "백핸드 슬라이스를 배우면서 피해야 할 실수와 대신 할 것은 무엇인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "a4cf9e6cb13204bacf4645184ef3e0608ba2d74b23a54d9ac6bd7062c07a27be",
@@ -40219,18 +40846,85 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "fab62945a1329f9d2bcf72d2087a36303a6d6a491f01887a80025b12658662f3",
-        "scores": {},
-        "score": null,
+        "contentHash": "0c102ff920ed855d0e0def2c3c83ee47e607fed527affa558e590a50fd7e4c77",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "high to low는 흔한 오해, 찍어 치기→네트, high to level, 네트 따라 미끄러뜨리기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--backhand.html",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "라켓 면 방향",
+            "입문: 공을 코트 안에",
+            "10 가운데 3 쥐기(입문 그립 단락)",
+            "슬라이스는 중급"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "주황·초록·노랑 슬라이스 항목(그립, 준비, 궤적, 라켓 면, 몸 앞쪽 옆 타점, 엉덩이와 어깨 옆으로 유지, 노랑 단계 회복)",
+            "Changing Gears"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "리듬 바꾸기, 낮은 공 보내기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "라켓 종목의 잘못된 기술·장비가 위험 요인일 수 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "악화시키는 활동 피하거나 줄이기, 2주 뒤에도 아프면 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T03:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch8-slice-editorial-review.json",
+        "contentHash": "0c102ff920ed855d0e0def2c3c83ee47e607fed527affa558e590a50fd7e4c77"
       },
       "checks": [],
       "deployment": {
@@ -40244,7 +40938,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
