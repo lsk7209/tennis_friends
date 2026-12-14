@@ -1,0 +1,575 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-14T03:40:00+09:00",
+  "reviewStage": "risky_batch3_integrated_source",
+  "scope": "/blog/oct26-tennis-journal, /blog/nov26-racket-lead-tape-customization, /blog/nov26-string-use-history, /blog/nov26-clay-to-indoor-shoe-transition, /blog/nov26-lob-defense-overhead-scissor-kick — 2차 검토(작업 트리: part32-october-2026.ts, part33-november-2026.ts, blog-posts-october-2026.js, blog-posts-november-2026.js). 1차 지적(review-mixed-r1.json)은 참고만 하고 현재 본문을 처음부터 다시 채점함.",
+  "sourceAccess": "WebFetch로 직접 재확인(2026-12-14 KST): ITF 2026 Rules of Tennis PDF(제4조 본문·사례 4, 부록 II(b)(d)), HEAD 라켓 고르기 10단계, HEAD 클레이화 안내, Gamma 납 테이프 제품 페이지, Babolat 고객센터 스트링 안내, Wilson 재스트링 블로그, ASICS Guide to tennis shoes(se), ASICS Choosing the right tennis shoes(ch, 신규 인용), Tennis Warehouse 커스터마이즈 안내, Tennis Warehouse Racquet and string terms(신규 인용), TWU Weight·Balance·Swingweight, EPA 납 노출 행동, AAOS OrthoInfo(테니스 엘보, 테니스 부상 예방, 운동화), NHS(테니스 엘보, 염좌·근육 손상, 어깨 통증), USTA Lauer 칼럼, USTA Net Generation 선수 일지 PDF, USTA 오버헤드 팁(Ben Zaiser), Tennis.com 시저스 킥·바운드 오버헤드 기사, Human Kinetics 오버헤드 발췌. 모두 열람됨(일부는 WebFetch 저장 사본, retrieved_at 2026-12-12~13 표기). 열지 못한 자료 없음. repo 확인: src/data/blog-content 전체 '{L(' 0건, 5개 글의 내부 링크 17개(블로그 14·utility 3) 모두 존재.",
+  "items": [
+    {
+      "route": "/blog/oct26-tennis-journal",
+      "contentHash": "d77b27a4f0a101989618c7c135c1f119a82562b92ba5dc290780e4785d32b91a",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 지적 5건이 모두 반영됐습니다. FAQ 2는 USTA 원문('coaching your players on being open to feedback')대로 고쳐졌고, 건강 안내에 NHS 염좌·근육 손상 출처가 붙었으며, 비문도 바로잡혔습니다.",
+        "새로 넣은 '다시 읽기 완성 예시'는 가상 기록 다섯 줄에서 세컨드 서브 장면 3회(10월 3·15·29일)를 골라 다음 달 주제를 정하는 과정이 본문의 '한 달에 세 번쯤' 기준과 맞물려 실제로 따라 하기 쉽습니다.",
+        "Lauer 칼럼(2017-01-13)의 의도·실행·되돌아보기, 일기 쓰기, 10~15분 되짚기, 외면·자책 금지, SMART 목표와 의욕, Net Generation 일지(© 2018) 항목이 원문과 일치합니다.",
+        "자료가 선수·코치용과 어린이용이라 성인 동호인용 변형은 편집부 판단이라는 한계를 도입부에서 밝혔고, 표 caption·scope와 '영문, 새 창' 표기가 갖춰져 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'일지가 알려 주지 못하는 것 > 몸 상태 판단' 및 FAQ 3",
+          "reason": "NHS 염좌 페이지의 서둘러 진료 신호 6개 중 '통증·붓기·멍이 심하거나 심해짐' 두 가지만 옮겨, 체중을 싣지 못함·매우 뻣뻣함·자가 관리로 나아지지 않음·고열 같은 다른 신호가 기준에서 빠진 것처럼 읽힐 수 있습니다(완전 목록이라고 주장하지는 않음).",
+          "fix": "'예를 들어'를 붙여 일부 신호임을 밝히거나, 체중을 싣지 못하거나 걷기 어려울 때를 한 항목 더 넣고 '전체 기준은 링크한 NHS 페이지 참고'를 덧붙입니다."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "전체",
+          "reason": "근거가 여전히 USTA 자료 두 건(선수 육성 칼럼·어린이 양식)뿐이라 성인 동호인용 기록 시간·항목은 편집부 판단에만 기댑니다. 한계는 밝혔지만 보강은 없습니다.",
+          "fix": "성인 동호인 대상 공식 코칭 자료(USTA 성인 프로그램, LTA 등)를 한 건 더 확인해 공통점만 보강합니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-lauer",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/habits_for_tennis_success_enhance_self-awareness_and_learning_",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "Dr. Larry Lauer, 2017-01-13",
+            "의도 설정·계획 실행·되돌아보기",
+            "가장 큰 배움은 되돌아볼 때",
+            "일기 쓰기는 생각 정리에 좋은 방법",
+            "하루 마지막 10~15분 되짚기",
+            "외면·자책은 도움 안 됨",
+            "SMART, 효과적 목표는 의욕↑·비효과적 목표는 의욕↓",
+            "코치가 선수에게 피드백에 열린 태도를 가르치기"
+          ]
+        },
+        {
+          "id": "usta-netgen-journal",
+          "url": "https://www.usta.com/content/dam/netgen/summer-challenge/NetGeneration_Player_Journal.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "세션 유형(누구와·경기/연습)",
+            "배우거나 나아진 것, 기억에 남는 샷·순간",
+            "다음에 연습할 것",
+            "에너지 상태",
+            "© 2018 USTA/NetGeneration"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "PRICE 처음 2~3일, 얼음 최대 20분·2~3시간마다",
+            "처음 며칠 열·음주·마사지 피하기",
+            "약 2주, 달리기 등 격한 운동 최대 8주 피하기",
+            "111 서둘러 진료 6항목",
+            "999·A&E 4항목(피부색 변화 '또는' 차가움), A&E에 직접 운전 금지",
+            "2024-04-23 검토"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/blog/nov26-racket-lead-tape-customization",
+      "contentHash": "5f5561c6fbffcdf760db6157fdece06f3db5f8e0f712bd5c3ba7df16dbf35253",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 지적이 모두 반영됐습니다. '일반적인 방법' 단정이 Tennis Warehouse 안내 출처로 바뀌었고, 10시·2시와 3시·9시 행에 '덜 헤드라이트 쪽' 방향이 들어갔으며, excerpt의 편집 과정 문장도 빠졌습니다.",
+        "새로 넣은 Tennis Warehouse 용어 설명 인용(밸런스 1포인트=1/8인치, 27인치 라켓·12.5인치 밸런스=8포인트 헤드라이트, 3시·9시 무게로 트위스트웨이트 증가와 빗맞은 공 안정성)을 원문에서 확인했고, 0.75포인트≈2.4mm 환산을 편집부 환산으로 표시해 헤드의 mm 기준과 연결했습니다.",
+        "ITF 2026 부록 II(d)의 '프레임에 한한 무게 분배' 예외·적절한 크기와 위치·포인트 중 성질 변경 금지, 헤드(330·350mm, 270~340), 감마(0.25g/inch, Prop 65), Tennis Warehouse 위치별 예시값(3g·SW 10, 3g·7~8·3/4pt, 6g·10~12·1pt, 가죽 그립 6~11g·1~2.5pt, 텅스텐 8인치 2.8g·무연)이 모두 원문과 일치합니다.",
+        "판매사 자료를 본문 첫 언급과 참고 목록에서 모두 '판매사 안내, 비공식'으로 구분했고, 무게 테이프의 부상 예방 효과를 주장하지 않으며 NHS·AAOS 기준으로 멈춤과 진료를 안내합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "'붙이는 위치에 따라 바뀌는 방향' 표 아래 문단",
+          "reason": "새로 추가된 문단 하나에 포인트 단위 정의, mm 환산, 스윙웨이트 단위 구분, 트위스트웨이트 설명, 시험값 아님 경고, 감마 제품 설명까지 여섯 가지가 이어져 있어 읽기 무겁습니다.",
+          "fix": "'밸런스 포인트 읽는 법'과 '3시·9시가 비틀림을 줄이는 이유'를 별도 문단(또는 작은 소제목)으로 나누고, 감마 설명은 다음 문단으로 옮깁니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "제4조: 라켓은 부록 II 기준 준수",
+            "부록 II(d): 부착물·돌출물·장치 제한, 마모·진동 및 '프레임에 한한 무게 분배' 예외, 크기·위치의 적절성, 포인트 중 성능 영향 성질 변경 금지",
+            "무게 한도·위치 기준 없음"
+          ]
+        },
+        {
+          "id": "head-10steps",
+          "url": "https://www.head.com/en_US/tennis/how-tos/how-to-choose-a-tennis-racquet-in-10-steps",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "납 테이프로 무게 추가 가능, 감량은 거의 불가능",
+            "무게는 줄 없이 g·온스로 측정",
+            "무거운 라켓은 힘·안정감↑, 충격↓",
+            "밸런스 >350mm 헤드헤비, <330mm 헤드라이트, 330~350 이븐",
+            "스윙웨이트 270~340, 높을수록 힘·안정감↑ 긴 경기에서 더 지침"
+          ]
+        },
+        {
+          "id": "gamma-lead",
+          "url": "https://gammasports.com/products/lead-tape-0-25-x-72",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "1/4인치 폭, 0.25g/inch",
+            "12시 파워·스윙웨이트, 3·9시 안정감·스위트스폿, 손잡이 컨트롤·밸런스",
+            "Prop 65 납 경고"
+          ]
+        },
+        {
+          "id": "tw-customize",
+          "url": "https://www.tennis-warehouse.com/learning_center/how_to/customize_your_tennis_racquet.html",
+          "official": false,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "위치별 예시값과 '덜 헤드라이트' 방향, 10·2시와 3·9시 모두 빗맞은 공의 프레임 비틀림 감소",
+            "텅스텐 테이프 8인치 2.8g·무연, 0.1g 저울, 밸런스 보드, 그로밋 가까이, 범퍼 아래 피하기, 헤드헤비 보정, 제거 가능 — 판매사 자료(비공식)"
+          ]
+        },
+        {
+          "id": "tw-glossary",
+          "url": "https://www.tennis-warehouse.com/learning_center/gear_guides/racquet_and_string_terms.html",
+          "official": false,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "밸런스 1포인트=1/8인치",
+            "27인치·12.5인치 밸런스=1인치(8포인트) 헤드라이트",
+            "3·9시 무게로 극관성모멘트(트위스트웨이트) 증가, 빗맞은 공 안정성·비틀림 저항 — 판매사 용어 설명(비공식)"
+          ]
+        },
+        {
+          "id": "twu-swingweight",
+          "url": "https://twu.tennis-warehouse.com/learning_center/wtbalswt.php",
+          "official": false,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "Crawford Lindsey: 낮은 SW는 가속·스윙 속도↑ 충격↑, 높은 SW는 충격↓ 가속↓ — 판매사 교육 자료"
+          ]
+        },
+        {
+          "id": "epa-lead",
+          "url": "https://epa.gov/lead/actions",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "납 접촉 가능 활동 뒤 어른도 손 씻기",
+            "어린이 성장기 몸은 납 피해에 특히 취약"
+          ]
+        },
+        {
+          "id": "aaos-te",
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "라켓 스포츠의 잘못된 스트로크 기술·장비가 위험 요인일 수 있음",
+            "의사가 장비 점검을 권할 수 있음"
+          ]
+        },
+        {
+          "id": "nhs-te",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "증상을 심하게 하는 활동 피하기·줄이기",
+            "자가 관리 2주 이상에도 아프면 GP",
+            "집에서 6주 뒤 물리치료",
+            "2024-05-31 검토"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/blog/nov26-string-use-history",
+      "contentHash": "41ef9370d6cbcdf38594da93923f818ca614a8383e18d4c88e92949eafcf0dc0",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 지적 3건이 반영됐습니다. '공이 길게 나간 장면'은 편집부 예시이며 윌슨 신호가 아니라고 밝혔고, 줄 밀림 관찰에 대해 기준을 찾지 못했으니 사진으로 작업자에게 보여 주라는 설명을 붙였으며, 폴리 줄 텐션 저하를 보강했습니다.",
+        "새로 넣은 '폴리 줄이 대체로 멀티필라멘트보다 텐션을 빨리 잃는다'와 '특히 폴리에서 컨트롤·탑스핀 손실'을 윌슨 원문(2023-02-15)에서 확인했습니다.",
+        "바볼랏의 3개월 권장(큰 텐션 저하·계절·기온 영향 회피, 2024-11-27 표기), 윌슨의 경험칙 비판·기계에서 내려온 순간부터 저하·예비 라켓도 느리게 저하·노칭·보풀·탄력 설명, ITF 제4조 사례 4가 모두 원문과 맞습니다.",
+        "가상 기록표와 관찰·추측을 나눈 상담 문장 예시가 실제로 쓰기 좋고, 근거 없는 하루당 저하율을 쓰지 않으며 팔 통증은 NHS 기준으로 진료에 연결합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "FAQ 3 '폴리 줄은 보풀이 없는데 언제 바꾸나요?'",
+          "reason": "본문에는 '폴리 줄이 멀티필라멘트보다 텐션을 빨리 잃는다'는 윌슨 설명을 새로 넣었는데, 바로 그 질문을 다루는 FAQ 3에는 이 핵심 근거가 빠져 있어 폴리 사용자에게 가장 필요한 답이 얕습니다.",
+          "fix": "FAQ 3에 '윌슨은 폴리 줄이 대체로 멀티필라멘트보다 텐션을 빨리 잃는다고 설명하므로, 보풀이 없어도 텐션·탄력 신호와 사용 기간을 더 자주 보세요'를 한 문장 추가합니다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "'라켓 한 자루마다 작업의 출발점을 따로 둡니다' 첫 문단",
+          "reason": "\"매장 표기의 '23kg'를\"은 kg(킬로그램)을 받는 조사가 맞지 않습니다.",
+          "fix": "\"매장 표기의 '23kg'을\"로 고칩니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "babolat-help",
+          "url": "https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "3개월에 한 번 다시 매기 권장(큰 텐션 저하·계절·기온 변화 영향 회피)",
+            "2024-11-27 Updated 표기"
+          ]
+        },
+        {
+          "id": "wilson-restring",
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "주당 횟수=연간 횟수 경험칙과 한계(주 1회 미만 미고려, 충분히 자주 아님)",
+            "기계에서 내려온 순간부터 텐션 저하",
+            "폴리는 대체로 멀티보다 텐션을 빨리 잃음",
+            "여러 자루면 다른 라켓도 느리게 텐션·탄력 저하",
+            "텐션 저하 시 컨트롤·탑스핀 손실(특히 폴리)",
+            "노칭",
+            "거트·멀티 보풀, 폴리는 보풀 없음",
+            "탄력 상실·딱딱하거나 죽은 느낌·팔에 거침",
+            "줄 밀림 언급 없음",
+            "2023-02-15"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "제4조 사례 4: 주최 측이 금지하지 않는 한 줄 끊어진 라켓으로 계속 경기 가능"
+          ]
+        },
+        {
+          "id": "nhs-te",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "증상을 심하게 하는 활동 피하기·줄이기",
+            "자가 관리 2주 이상에도 아프면 GP",
+            "집에서 6주 뒤 물리치료",
+            "2024-05-31 검토"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/blog/nov26-clay-to-indoor-shoe-transition",
+      "contentHash": "88ca08e73bbed5df9cdecfda52717f8b41cecde662939360871cff9d775e5533",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 FAIL 사유였던 원시 코드 '({L(AAOST, ...)})'·'({L(AAOSS, ...)})'가 '(영문, 새 창)' 표기를 갖춘 실제 AAOS 링크로 바뀌었고, part32·part33을 포함한 blog-content 전체에서 '{L(' 문자열이 0건임을 grep으로 확인했습니다.",
+        "출처 없던 실내 바닥 종류 설명을 지우고 '바닥 종류도 시설마다 다를 수 있으니 확인'으로 줄였으며, 아식스 'Choosing the right tennis shoes'(2022-04-21)의 '실내 테니스화는 자국을 남기지 않도록 밑창이 완전히 매끈함'을 원문에서 확인했고 어떤 실내 바닥인지 밝히지 않는다는 한계까지 정확히 적었습니다.",
+        "헤드(헤링본·라켓으로 흙 털기·하드 코트에서 빨리 닳음·표면별 한 켤레·붉은 흙+열·습기로 메시 약화), 아식스 가이드(2022-01-08), AAOS(잘 받쳐 주는 테니스화·3~5분 워밍업·테니스 매장 구입·쿠션 효과 저하), NHS 염좌(PRICE·2주·8주·111 6항목·운전 금지)가 원문과 맞습니다.",
+        "접지력·교체 개월 수 같은 근거 없는 숫자를 쓰지 않고, 시설 규정은 확인하라고만 해 단정하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'미끄러져 발목을 접질렸다면' 응급(NHS 기준) 항목",
+          "reason": "NHS 원문은 '피부색이 파랗거나 잿빛으로 변했거나, 또는 만졌을 때 차가울 때'(or)인데 본문은 '피부가 파랗거나 잿빛이고 차가울 때'로 써서 두 조건이 함께 있어야 응급인 것처럼 기준을 좁혔습니다.",
+          "fix": "'다친 부위 주변 피부가 파랗거나 잿빛으로 변했거나, 만졌을 때 차가울 때'로 고칩니다."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'흙 낀 밑창으로 실내 코트에 들어가면' 둘째 문단·점검표 마지막 행",
+          "reason": "아식스 실내화 설명을 보강했지만, 국내 실내 코트에서 흔한 모래 인조잔디·카펫용 밑창 기준은 여전히 다루지 못해 '시설이나 매장에 물어보라'로 끝납니다(한계 표시는 정직함).",
+          "fix": "제조사(아식스·헤드·요넥스 등)의 옴니·인조잔디·카펫 코트용 밑창 안내를 찾으면 출처와 함께 한 줄 보탭니다. 찾지 못하면 현재 문장을 유지합니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "head-clay",
+          "url": "https://www.head.com/en/tennis/all-about-tennis/everything-you-need-to-know-about-clay-court-tennis-shoes",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "헤링본 밑창: 접지·흙이 빠져나가게 함",
+            "라켓으로 밑창을 두드려 흙 털기",
+            "클레이화 밑창은 하드코트화만큼 내구성 없어 하드 코트에서 빨리 닳음",
+            "두 표면이면 한 켤레씩",
+            "정기 세척, 붉은 흙+열·습기로 메시 약화",
+            "날짜 표기 없음"
+          ]
+        },
+        {
+          "id": "asics-guide",
+          "url": "https://www.asics.com/se/en-se/tennis-advice/guide-to-tennis-shoes/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "클레이화: 홈에서 흙 배출·자국 없음",
+            "하드코트화: 하드 코트의 부담을 견디는 튼튼한(tough) 밑창",
+            "2022-01-08"
+          ]
+        },
+        {
+          "id": "asics-choosing",
+          "url": "https://www.asics.com/ch/en-ch/tennis-advice/choosing-the-right-tennis-shoes/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "실내 테니스화는 자국을 남기지 않도록 완전히 매끈한 밑창",
+            "카펫·인조잔디·모래·옴니 언급 없음",
+            "2022-04-21"
+          ]
+        },
+        {
+          "id": "aaos-prevention",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "발목 부상 예방에 잘 받쳐 주는 테니스화",
+            "팔벌려뛰기·제자리 달리기 등 3~5분 워밍업 뒤 스트레칭",
+            "서브·오버헤드에서 불필요하게 허리 젖히지 않기, 무릎 굽히고 뒤꿈치 들기",
+            "발 앞부분(볼) 착지는 아킬레스건 부상 위험"
+          ]
+        },
+        {
+          "id": "aaos-shoes",
+          "url": "https://www.orthoinfo.org/en/staying-healthy/athletic-shoes/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "테니스 선수는 테니스 매장에서 구입",
+            "쿠션은 쓰지 않아도 시간이 지나면 효과 저하",
+            "교체 기준은 러닝화(마일)만"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "PRICE 처음 2~3일, 얼음 최대 20분·2~3시간마다",
+            "처음 며칠 열·음주·마사지 피하기",
+            "약 2주, 달리기 등 격한 운동 최대 8주 피하기",
+            "111 서둘러 진료 6항목",
+            "999·A&E 4항목(피부색 변화 '또는' 차가움), A&E에 직접 운전 금지",
+            "2024-04-23 검토"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/blog/nov26-lob-defense-overhead-scissor-kick",
+      "contentHash": "5e08defc2af8da7a292fbc2c7fece9259d595a4d0407806fca775a247d64d1f7",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 FAIL 사유였던 NHS 어깨 통증 서둘러 진료 목록이 이제 9항목 전부(갑작스럽거나 매우 심한 통증, 팔을 못 움직임, 모양 변화·심한 부기, 사라지지 않는 저림, 감각 없음, 만지면 뜨겁거나 차가움, 부상·사고 뒤 통증, 양쪽 어깨 심한 통증, 열·몸이 안 좋음)와 GP 2항목, '부드럽게 움직이되 악화시키는 일은 하지 않기', 별도 999 목록 없음, 검토일(2023-05-22·다음 예정 2026-05-22 경과)까지 원문과 일치합니다.",
+        "'머리 앞 타점을 지키기 어려워 시저스 킥이 대안'이라는 연결을 편집부 해석이며 원문 설명이 아니라고 밝히고, 라이브가 실제로 말한 근거(뒤로 향하는 흐름, 점프가 스윙에 힘을 보탬)를 따로 적었습니다. 도입부의 빈도 주장도 조건문으로 바뀌었습니다.",
+        "Tennis.com을 도입부·결정 표 근거 열·본문·FAQ·참고 목록 모두에서 '테니스 매체 기사(비공식)'로 표시했고, 발 순서가 2013년 기사 한 건에만 기댄다는 한계를 섹션 첫머리에 밝혔습니다.",
+        "라이브(2013-01-15)의 발 순서·다리 동작·왼다리 착지·바깥쪽 3분의 1, McGrogan(2009-07-17) 바운드 판단, USTA 자이저의 머리 앞 타점·손으로 막고 잡기 연습, Human Kinetics의 옆 펜스 회전·팔꿈치→손가락 가리키기, AAOS 착지·허리 수칙이 모두 원문과 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'멈추고 진료를 받아야 할 신호' 첫 문단(NHS 염좌 응급 신호)",
+          "reason": "NHS 원문은 '피부색이 파랗거나 잿빛으로 변했거나, 또는 만졌을 때 차가울 때'(or)인데 본문은 '피부가 파랗거나 잿빛이고 차가우면'으로 써서 응급 기준을 좁혔습니다.",
+          "fix": "'피부가 파랗거나 잿빛으로 변했거나 만졌을 때 차가우면'으로 고칩니다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'시저스 킥 오버헤드의 발 순서' 섹션",
+          "reason": "글의 핵심 기술 근거가 공식 코칭 기관이 아닌 테니스 매체에 실린 2013년 지도자 기사 한 건입니다. 비공식 표시와 한계 문장은 정확하지만 공식·교차 출처는 여전히 없습니다.",
+          "fix": "USTA·LTA·ITF 코칭 자료나 공인 지도서에서 시저스 킥 발 순서를 한 건 더 찾아 공통 요소만 남기고, 차이가 있으면 표시합니다."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'착지와 몸을 지키는 수칙'",
+          "reason": "AAOS의 '발 앞부분 착지 피하기'를 옮겼지만, 이 글의 핵심인 점프 뒤 한 발(왼다리) 착지에 그 원칙을 어떻게 적용하는지(발 어느 부분으로, 무릎을 어떻게) 연결이 없어 독자가 라이브의 착지 설명과 AAOS 수칙을 함께 실행하기 어렵습니다.",
+          "fix": "확인한 자료 범위에서 '왼다리로 착지할 때 무릎을 굽혀 받고, 발 앞부분으로만 내려앉지 않기'처럼 두 자료를 잇는 문장을 편집부 적용으로 표시해 덧붙입니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "tennis-com-scissor",
+          "url": "https://www.tennis.com/news/articles/how-to-hit-a-scissor-kick-overhead",
+          "official": false,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "2013-01-15, 조이 라이브(전 ATP 선수·지도자)",
+            "옆으로 서기·오른다리 뒤·반대 손으로 공 가리키기",
+            "드롭스텝→크로스오버→드롭스텝, 깊으면 크로스오버 추가·셔플",
+            "점프 시 흐름은 뒤로, 점프가 스윙에 힘을 보탬",
+            "오른다리 튀어 오름·왼다리 앞으로 차기, 왼다리 착지",
+            "바깥쪽 3분의 1·꽤 깊게",
+            "익히기 어려운 샷 — 매체 기사(비공식)"
+          ]
+        },
+        {
+          "id": "tennis-com-bounce",
+          "url": "https://www.tennis.com/news/articles/how-to-hit-a-bounce-overhead",
+          "official": false,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "Ed McGrogan, 2009-07-17",
+            "타이밍이 어렵게 높은 로브·해·바람이면 바운드",
+            "대개 네트에서 멀리서 침 — 매체 기사(비공식)"
+          ]
+        },
+        {
+          "id": "usta-overhead",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "Ben Zaiser, USTA 내셔널 캠퍼스 헤드 프로",
+            "머리 위가 아니라 머리 앞에서 치기",
+            "반대 손바닥으로 머리 위·몸 약간 앞에서 막기→손가락 위로 잡기, 위치·풋워크 향상",
+            "날짜 표기 없음"
+          ]
+        },
+        {
+          "id": "hk-overhead",
+          "url": "https://us.humankinetics.com/blogs/excerpt/how-to-execute-a-perfect-overhead-smash",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "Championship Tennis(Giampaolo·Levey)",
+            "발·무릎·배꼽·어깨를 옆 펜스로 돌리기",
+            "팔꿈치 먼저, 팔을 펴 손가락으로 공 가리키기",
+            "시저스 킥 미언급"
+          ]
+        },
+        {
+          "id": "aaos-prevention",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "발목 부상 예방에 잘 받쳐 주는 테니스화",
+            "팔벌려뛰기·제자리 달리기 등 3~5분 워밍업 뒤 스트레칭",
+            "서브·오버헤드에서 불필요하게 허리 젖히지 않기, 무릎 굽히고 뒤꿈치 들기",
+            "발 앞부분(볼) 착지는 아킬레스건 부상 위험"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "PRICE 처음 2~3일, 얼음 최대 20분·2~3시간마다",
+            "처음 며칠 열·음주·마사지 피하기",
+            "약 2주, 달리기 등 격한 운동 최대 8주 피하기",
+            "111 서둘러 진료 6항목",
+            "999·A&E 4항목(피부색 변화 '또는' 차가움), A&E에 직접 운전 금지",
+            "2024-04-23 검토"
+          ]
+        },
+        {
+          "id": "nhs-shoulder",
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "부드럽게 움직이기, 완전히 쓰지 않기 금지, 악화시키는 일 하지 않기",
+            "GP: 2주 지나도 안 낫거나 악화, 움직이기 매우 어려움",
+            "서둘러 진료 9항목 전체",
+            "A&E·999 목록 없음",
+            "2023-05-22 검토, 다음 예정 2026-05-22"
+          ]
+        }
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-14T03:40:00+09:00",
+  "postReviewEdits": [
+    {
+      "route": "/blog/nov26-clay-to-indoor-shoe-transition",
+      "change": "NHS 응급 항목 문구를 검수자 fix 문장대로 '다친 부위 주변 피부가 파랗거나 잿빛으로 변했거나, 만졌을 때 차가울 때'로 고침. 점수와 감점은 그대로 둠."
+    },
+    {
+      "route": "/blog/nov26-lob-defense-overhead-scissor-kick",
+      "change": "NHS 응급 항목 문구를 검수자 fix 문장대로 '피부가 파랗거나 잿빛으로 변했거나 만졌을 때 차가우면'으로 고침. 점수와 감점은 그대로 둠."
+    },
+    {
+      "route": "/blog/nov26-string-use-history",
+      "change": "조사 '23kg'를 → '23kg'을 (검수자 fix 문장대로). 점수와 감점은 그대로 둠."
+    }
+  ]
+}
