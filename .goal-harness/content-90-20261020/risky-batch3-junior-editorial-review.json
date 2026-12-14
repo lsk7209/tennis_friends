@@ -1,0 +1,549 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-14T03:39:34+09:00",
+  "reviewStage": "risky_batch3_integrated_source",
+  "scope": "2차 검토: /blog/aw2-221-junior-starting-age-beginner-checklist, /blog/aw2-222-junior-starting-age-twenty-min-routine, /blog/aw2-223-junior-starting-age-level-gap, /blog/aw2-224-junior-starting-age-match-record, /blog/aw2-225-junior-starting-age-common-mistakes (본문·요약·하이라이트·FAQ는 src/data/blog-content/part24-quality-rewrites.ts, 제목·요약문·태그는 src/data/blog-posts-part24-overrides.js. blog-content/index.ts에서 PART24가 PART12 뒤에 펼쳐지고 blog-posts.js가 part24 오버라이드를 applyPostOverride로 적용함을 확인했으며, 다른 파일에는 이 슬러그의 콘텐츠 오버라이드가 없음). 1차 검토(review-junior-r1.json)의 지적 사항을 하나씩 대조했고, 점수는 현재 텍스트 기준으로 새로 매김.",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ITF 2026 Rules of Tennis PDF(부록 VIII), ITF Tennis Play and Stay(속도 각주 'estimated ball speed' 포함), LTA Youth, LTA 'Help your child improve', USTA The Perfect Fit, USTA Midwest Youth Progression, AAP 2024-01-22 보도자료(Brenner 발언·권고 목록·정신건강 전문가 문장), AAP HealthyChildren Preventing Overuse Injuries, AAP HealthyChildren After a Sports Injury: When to See the Doctor, AAOS OrthoInfo Guide to Safety for Young Athletes(과사용 신호 도입 문장·뇌진탕 문장 원문), Jayanthi 외 2019 JAT(PMC6805065, Pasulka·USTA 540명 대목 원문), 호주 ASMC 전문화 입장문 PDF(10.b~10.f, 7번 성명), 질병관리청 국가건강정보포털 신체활동, NHS 5~18세 신체활동 지침. 열지 못한 출처 없음. 내부 링크(/blog/aw2-221~224)는 모두 저장소에 존재하고 링크하는 글보다 먼저 게시되며, 223번은 뒤에 게시되는 225번을 링크 없이 언급함.",
+  "items": [
+    {
+      "route": "/blog/aw2-221-junior-starting-age-beginner-checklist",
+      "contentHash": "d694ee0f89bc5c76f3a4232c838883a53dea1848494564f70b97ccece5b681ed",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 지적이 모두 반영되었습니다. 첫 문장이 '공식 자료에는 테니스 시작 최소 나이가 없습니다'로 짧아졌고, 국내 협회 기준을 확인하지 못했다고 정직하게 밝혔으며, 부상 대응 절차 확인 항목과 AAP 응급실 신호가 추가되었습니다.",
+        "추가된 AAP 응급 신호 세 가지는 원문 7개 목록의 문구와 일치하고, '일곱 가지'라는 개수와 2024년 1월 17일 갱신일도 맞으며, 119 연락을 편집부의 국내 적용으로 분리해 표시했습니다.",
+        "ITF 부록 VIII의 공 단계 나이·코트 크기·라켓 길이(인치·cm 환산 포함)를 원문 PDF와 다시 대조한 결과 모두 일치하고, '대회 규정이지 시작 나이 기준이 아니다'라는 범위 한정도 정확합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "수업 쪽 체크 표 '노란 공과 비교한 속도' 열(및 FAQ '성인용 노란 공')",
+          "reason": "ITF 플레이 앤 스테이 페이지의 75·50·25% 수치에는 각 공 아래 'estimated ball speed(추정 공 속도)'라는 각주 표시가 붙어 있는데, 표는 '75% 느림'처럼 확정값으로 적어 출처의 단서가 빠졌습니다. 같은 문장은 222번 본문·FAQ에도 있습니다.",
+          "fix": "표 열 제목을 '노란 공과 비교한 속도(ITF 추정치)'로 바꾸거나 값에 '약'을 붙이고, 222번의 같은 문장에도 '추정'을 넣으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "체험 수업 날 확인할 것 → '수업 중 다쳤을 때' 소제목",
+          "reason": "응급 신호 h3가 '체험 수업 날 확인할 것 (편집부 권고)' h2 아래, 그것도 '다음 글에서 이어서 다룹니다'라는 마무리 문단 뒤에 붙어 흐름이 끊기고, AAP 출처 내용이 '편집부 권고' 제목 아래 놓입니다. 마지막 문장 '코치가 보호자에게 어떻게 연락하는지도 물어보세요'는 체크리스트 6번과 중복입니다.",
+          "fix": "응급 신호 부분을 독립된 h2(예: '수업 중 다쳤을 때')로 올리고 마무리 문단을 그 뒤로 옮기며, 중복 문장은 '체크리스트 6번 참고' 정도로 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf_rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "ITF 2026 규칙 부록 VIII: 10세 이하 대회는 부록 I의 다른 공 사용 불가, 빨간 공 8세까지·주황 8~10세·초록 9~10세 상급 선수 권장, 빨간 코트 10.97~12.80m×4.27~6.10m, 주황 코트 17.68~18.29m×6.10~8.23m, 라켓 23인치(58.4cm) 이하/23~25인치/25~26인치(66.0cm), 초록은 정규 코트, 매치 타이브레이크 한 번·짧은 세트 등 짧은 경기 방식 허용"
+          ]
+        },
+        {
+          "id": "itf_pas",
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "첫 레슨부터 서브·랠리·점수, 처음 배우는 선수와 함께하는 코치의 느린 공 사용이 핵심, Tennis10s=10세 이하·작은 코트·느린 빨강·주황·초록 공, 빨강 75%·주황 50%·초록 25% 느림(각주 'estimated ball speed'), 일반 시작 나이 없음"
+          ]
+        },
+        {
+          "id": "lta_youth",
+          "url": "https://lta.org.uk/play-compete/lta-youth",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "4~18세 프로그램, 블루 4-6, 레드 6-8, 오렌지 8-9, 그린 9-10, 옐로 10+"
+          ]
+        },
+        {
+          "id": "usta_fit",
+          "url": "https://www.usta.com/en/home/play/get-kids-involved-in-tennis/perfect-match.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "폼·펠트 빨간 공으로 시작, 주니어 라켓은 아이 체격에 맞게 여러 길이"
+          ]
+        },
+        {
+          "id": "aap_news",
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "2024-01-22 발표, Brenner 박사는 보고서 저자 중 한 명, '일부 청소년이 부모·코치 등에게서 결과로만 성공을 재라는 압박을 느낄 수 있다', 번아웃 위험요인=과도한 훈련량·과잉 일정, 권고: 자율성·내적 동기, 참여와 노력으로 성공 재기, 부모·코치·또래와 긍정적 경험, 나이에 맞는 게임으로 재미, 과훈련 동반 신호(지속 피로·수면 장애·기분 변화), 신호 시 원인 요소 수정과 필요시 정신건강 전문가"
+          ]
+        },
+        {
+          "id": "aaos",
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "워밍업, 수분, 보호 장비·신발, 장비 바르게 쓰기, 통증 참고 계속하게 하지 않기, 지속·경기력 영향 증상은 진찰, 1년 내내 한 종목 금지·휴식과 다른 종목, 비현실적 기대→경고 신호 무시, '부모와 코치가 알아야 할' 과사용 신호 4가지(활동할수록 심해지는 통증·붓기·자세나 기술 변화·연습 흥미 저하), 뇌진탕 증상 6가지와 '많은 뇌진탕은 의식 소실과 무관', 머리·목 큰 충격은 orthopaedic specialist 평가, 의료 전문가 허락 전 복귀 금지"
+          ]
+        },
+        {
+          "id": "aap_whendoc",
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "응급실 신호 7가지(호흡 곤란, 세게 부딪히거나 넘어진 뒤 의식 없음·혼란·힘 빠짐, 심한 출혈·피 섞인 기침, 뼈·치아·관절 손상 징후, 어느 쪽 다리로도 체중을 못 싣거나 아프지 않게 못 걸음, 저림·따끔거림·힘 빠짐·차가운 느낌, 가라앉지 않는 빠른 심장박동), 2024-01-17 갱신"
+          ]
+        },
+        {
+          "id": "kdca",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6251",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "만 3~5세 매일 다양한 신체활동; 만 6~18세 매일 총 60분 이상 유산소, 고강도 유산소·뼈 성장·근력 각 주 3일 이상(2026-07-27 업데이트)"
+          ]
+        },
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-children-and-young-people/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "5~18세 주간 평균 하루 60분 이상 중·고강도, 여러 종류·강도의 활동, 중강도 예로 축구·테니스(2024-10-23 검토)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-222-junior-starting-age-twenty-min-routine",
+      "contentHash": "f043355d51c930f0e346bbfdf4116b017d7dbb68f1947c3f8bdf98aed191d29c",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 지적이 모두 반영되었습니다. AAP HealthyChildren의 응급실 신호 7가지를 원문 순서와 문구 그대로 옮겼고(갱신일 2024년 1월 17일 일치), AAOS의 뇌진탕 증상 6가지·의식 소실 없는 뇌진탕·'정형외과 전문의 평가(원문 표현)'·의료 전문가 허락 전 복귀 금지도 원문과 정확히 맞습니다.",
+        "'얼마나 자주' 단락이 질병관리청 매일 60분 권고를 여러 활동의 합으로 바로잡고 AAP의 주 5~6일 상한을 함께 제시해, 매일 테니스를 해도 된다고 읽힐 여지를 없앴습니다.",
+        "20분 배분·나이별 변형·119 연락을 모두 편집부 예시나 국내 적용으로 분리 표기했고, 표 각 단계의 '이럴 땐 줄이거나 멈춤' 열이 부모가 현장에서 바로 쓸 수 있는 형태입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "아이 나이에 따라 바꿔 보기 (편집부 예시)",
+          "reason": "LTA 구간을 근거로 든다고 했지만 변형은 '대략 4~6세'와 '대략 8~10세'만 있고, 가장 흔한 첫 등록 연령대일 수 있는 6~8세(LTA 레드 구간)는 빠져 있어 기본 20분이 어느 나이 기준인지 독자가 추론해야 합니다.",
+          "fix": "'기본 20분 예시는 대략 6~8세(빨간 공) 기준'이라는 한 문장을 넣거나 6~8세 변형을 한 줄 추가하세요(편집부 예시로 표시)."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "멈추거나 쉬어야 할 때 – 네 번째 항목",
+          "reason": "'며칠씩 계속 피곤해하고…'의 '며칠씩'은 AAP 원문(persistent fatigue)에 없는 기간 기준인데 편집부 표시 없이 AAP 인용 문장 앞에 붙어 있어, 기간 기준까지 AAP가 정한 것처럼 읽힐 수 있습니다.",
+          "fix": "'계속 피곤해하고…'로 고치거나 '며칠씩'에 '(편집부 기준)'을 붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos",
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "워밍업, 수분, 보호 장비·신발, 장비 바르게 쓰기, 통증 참고 계속하게 하지 않기, 지속·경기력 영향 증상은 진찰, 1년 내내 한 종목 금지·휴식과 다른 종목, 비현실적 기대→경고 신호 무시, '부모와 코치가 알아야 할' 과사용 신호 4가지(활동할수록 심해지는 통증·붓기·자세나 기술 변화·연습 흥미 저하), 뇌진탕 증상 6가지와 '많은 뇌진탕은 의식 소실과 무관', 머리·목 큰 충격은 orthopaedic specialist 평가, 의료 전문가 허락 전 복귀 금지"
+          ]
+        },
+        {
+          "id": "itf_pas",
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "첫 레슨부터 서브·랠리·점수, 처음 배우는 선수와 함께하는 코치의 느린 공 사용이 핵심, Tennis10s=10세 이하·작은 코트·느린 빨강·주황·초록 공, 빨강 75%·주황 50%·초록 25% 느림(각주 'estimated ball speed'), 일반 시작 나이 없음"
+          ]
+        },
+        {
+          "id": "usta_fit",
+          "url": "https://www.usta.com/en/home/play/get-kids-involved-in-tennis/perfect-match.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "폼·펠트 빨간 공으로 시작, 주니어 라켓은 아이 체격에 맞게 여러 길이"
+          ]
+        },
+        {
+          "id": "aap_news",
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "2024-01-22 발표, Brenner 박사는 보고서 저자 중 한 명, '일부 청소년이 부모·코치 등에게서 결과로만 성공을 재라는 압박을 느낄 수 있다', 번아웃 위험요인=과도한 훈련량·과잉 일정, 권고: 자율성·내적 동기, 참여와 노력으로 성공 재기, 부모·코치·또래와 긍정적 경험, 나이에 맞는 게임으로 재미, 과훈련 동반 신호(지속 피로·수면 장애·기분 변화), 신호 시 원인 요소 수정과 필요시 정신건강 전문가"
+          ]
+        },
+        {
+          "id": "aap_overuse",
+          "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/pages/Preventing-Overuse-Injuries.aspx",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "과사용 4단계(1단계 운동 뒤 특정 부위 통증~4단계 쉬어도 아픈 만성 통증), 붓기·멍이 없을 수 있음, 주 5~6일 넘게 요구하지 않기, 해당 종목에서 연 적어도 2~3개월 쉬기, 학생 선수 주간 부하 10~20% 넘게 늘리지 않기(하루 1시간 농구 선수→12분 예), 시즌당 1팀, 2024-01-22 갱신"
+          ]
+        },
+        {
+          "id": "aap_whendoc",
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "응급실 신호 7가지(호흡 곤란, 세게 부딪히거나 넘어진 뒤 의식 없음·혼란·힘 빠짐, 심한 출혈·피 섞인 기침, 뼈·치아·관절 손상 징후, 어느 쪽 다리로도 체중을 못 싣거나 아프지 않게 못 걸음, 저림·따끔거림·힘 빠짐·차가운 느낌, 가라앉지 않는 빠른 심장박동), 2024-01-17 갱신"
+          ]
+        },
+        {
+          "id": "lta_youth",
+          "url": "https://lta.org.uk/play-compete/lta-youth",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "4~18세 프로그램, 블루 4-6, 레드 6-8, 오렌지 8-9, 그린 9-10, 옐로 10+"
+          ]
+        },
+        {
+          "id": "kdca",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6251",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "만 3~5세 매일 다양한 신체활동; 만 6~18세 매일 총 60분 이상 유산소, 고강도 유산소·뼈 성장·근력 각 주 3일 이상(2026-07-27 업데이트)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-223-junior-starting-age-level-gap",
+      "contentHash": "b3aa41809652fc91790d90040e5573accd802d53dd8b060480af46ae8e79da10",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 지적이 모두 반영되었습니다. USTA 미드웨스트의 주황→초록 이동을 '세 가지 선택지 가운데 하나'로 바로잡았고 9세·포인트 1,000점(10회 참가)·7~8세 코치 평가 85%가 원문과 일치하며, 출처 설명도 '다른 지부 적용 여부는 확인하지 못함'으로 고쳤습니다.",
+        "AAP 결과 압박 대목을 'Brenner 박사가 일부 청소년이 느낄 수 있다고 우려'로 정확히 낮추고, 참고 자료에 번아웃 위험요인은 과도한 훈련량과 과잉 일정이라고 분리해 밝혔습니다.",
+        "새로 넣은 JAT 리뷰의 테니스 관련 내용(Pasulka 환자-대조군의 개인 기술 종목 조기 전문화, USTA 주니어 540명 연구와 전문화 나이 보정 뒤 관련성 소실, 리뷰의 훈련량 해석)을 원문과 대조한 결과 정확하며, 코치에게 물을 질문 세 개가 편집부 권고로 추가되어 실용성이 좋아졌습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "일찍 시작한 아이 – JAT 리뷰 목록 항목",
+          "reason": "새로 추가된 테니스 관련 두 연구 설명이 첫 번째 목록 항목 하나 안에 다섯 문장으로 이어져, 목록 형식인데도 한 항목이 지나치게 길고 핵심(위험 나이 미상, 테니스 관련 연구 두 가지)이 묻힙니다.",
+          "fix": "테니스 관련 두 연구를 별도 하위 목록이나 이어지는 문단으로 분리하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf_rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "ITF 2026 규칙 부록 VIII: 10세 이하 대회는 부록 I의 다른 공 사용 불가, 빨간 공 8세까지·주황 8~10세·초록 9~10세 상급 선수 권장, 빨간 코트 10.97~12.80m×4.27~6.10m, 주황 코트 17.68~18.29m×6.10~8.23m, 라켓 23인치(58.4cm) 이하/23~25인치/25~26인치(66.0cm), 초록은 정규 코트, 매치 타이브레이크 한 번·짧은 세트 등 짧은 경기 방식 허용"
+          ]
+        },
+        {
+          "id": "itf_pas",
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "첫 레슨부터 서브·랠리·점수, 처음 배우는 선수와 함께하는 코치의 느린 공 사용이 핵심, Tennis10s=10세 이하·작은 코트·느린 빨강·주황·초록 공, 빨강 75%·주황 50%·초록 25% 느림(각주 'estimated ball speed'), 일반 시작 나이 없음"
+          ]
+        },
+        {
+          "id": "lta_youth",
+          "url": "https://lta.org.uk/play-compete/lta-youth",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "4~18세 프로그램, 블루 4-6, 레드 6-8, 오렌지 8-9, 그린 9-10, 옐로 10+"
+          ]
+        },
+        {
+          "id": "usta_mw",
+          "url": "https://www.usta.com/en/home/play/youth-tennis/programs/midwest/youth-progression.html",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "주황→초록 이동 선택지: 9세가 됨 / 주황 플레이 포인트 1,000점(주황 공 이벤트 10회 참가) / 코치 평가 85%(7~8세만); 미드웨스트 한정이라는 말 없이 ADM과 정렬된다고만 설명"
+          ]
+        },
+        {
+          "id": "jat",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6805065",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "Jayanthi 외 2019 JAT 54(10): AAP·AMSSM·AOSSM 전문화를 청소년기 후반까지 지연 지지, 청소년기 전 전문화의 과사용·번아웃 위험 합의, 위험 나이 미상, Pasulka 환자-대조군(무용·체조·테니스 등 개인 기술 종목이 팀 종목보다 어린 나이 고도 전문화 가능성 높음), USTA 주니어 540명(전년 부상·연습량↔의학적 기권, 전문화 나이 보정 시 관련성 사라짐→훈련량과 밀접), 다양한 종목 경험이 장기 성공·즐거움에 도움으로 여겨짐"
+          ]
+        },
+        {
+          "id": "ais",
+          "url": "https://www.ais.gov.au/__data/assets/pdf_file/0005/716747/Sport-Specialisation-in-Young-Athletes-Position-Statement.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "ASMC(AIS·AMA·ACSEP·SMA) 입장문: 12세 미만 다양한 활동, 전문화 12세 이후, 자유 놀이 인정, 조직 운동 주당 시간≤나이(예: 10세 모든 종목 합쳐 주 10시간), 전체 주 16시간 이하, 조직 운동:자유 놀이 2:1 '초과 금지', 성인기 정점 종목에서 리듬체조 외 조기 전문화의 엘리트 이점 근거 없음, 본문에 테니스 언급 없음, 발행 연도 미표기·'For review 2022'"
+          ]
+        },
+        {
+          "id": "aaos",
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "워밍업, 수분, 보호 장비·신발, 장비 바르게 쓰기, 통증 참고 계속하게 하지 않기, 지속·경기력 영향 증상은 진찰, 1년 내내 한 종목 금지·휴식과 다른 종목, 비현실적 기대→경고 신호 무시, '부모와 코치가 알아야 할' 과사용 신호 4가지(활동할수록 심해지는 통증·붓기·자세나 기술 변화·연습 흥미 저하), 뇌진탕 증상 6가지와 '많은 뇌진탕은 의식 소실과 무관', 머리·목 큰 충격은 orthopaedic specialist 평가, 의료 전문가 허락 전 복귀 금지"
+          ]
+        },
+        {
+          "id": "aap_news",
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "2024-01-22 발표, Brenner 박사는 보고서 저자 중 한 명, '일부 청소년이 부모·코치 등에게서 결과로만 성공을 재라는 압박을 느낄 수 있다', 번아웃 위험요인=과도한 훈련량·과잉 일정, 권고: 자율성·내적 동기, 참여와 노력으로 성공 재기, 부모·코치·또래와 긍정적 경험, 나이에 맞는 게임으로 재미, 과훈련 동반 신호(지속 피로·수면 장애·기분 변화), 신호 시 원인 요소 수정과 필요시 정신건강 전문가"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-224-junior-starting-age-match-record",
+      "contentHash": "809ba66fd96df7c4f71205b2248838c17ce45a740d61bcf721d11a70ff1ed021",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 지적이 모두 반영되었습니다. FAQ와 본문의 AAP 대목이 'Brenner 박사가 일부 청소년이 결과 압박을 느낄 수 있다고 우려'로 단서를 살렸고, AAOS가 '부모와 코치가 알아야 할' 과사용 흔한 신호 네 가지(활동할수록 심해지는 통증, 붓기, 자세·기술 변화, 연습 흥미 저하)를 원문 그대로 몸 상태 칸과 연결했습니다.",
+        "응급 신호는 핵심 두 가지만 원문대로 소개하고 전체 목록은 222번 글로 연결해 중복을 피했으며, 대회에 나가기 시작한 뒤 더할 칸(대회 형식, 경기 수와 쉰 시간, 대회 전후 기분)을 편집부 권고로 추가해 다음 단계로 이어집니다.",
+        "가상 기록 세 번에서 다음 목표(아이가 고른 위로 던지는 서브)가 논리적으로 도출되고, 예시·양식·'같은 부위 통증 두 번 이상' 기준이 모두 편집부 권고로 표시되어 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "아이의 첫 미니게임은 어떤 모습일까",
+          "reason": "1차의 빈도 표현은 고쳤지만, 대신 쓴 'ITF가 목표로 하는 첫 경기는 정식 세트가 아니라 작은 코트에서 느린 공으로 서브를 넣고 몇 포인트를 주고받으며 점수를 세어 보는 모습입니다'는 ITF가 '첫 경기'의 모습을 직접 정한 것처럼 읽힙니다. 원문은 '첫 레슨부터 서브·랠리·점수를 할 수 있게'라는 목표와 느린 공 사용만 말합니다.",
+          "fix": "'ITF의 목표에 비추어 보면 첫 미니게임은 … 모습이 될 수 있습니다(편집부 해석)'처럼 해석임을 표시하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf_pas",
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "첫 레슨부터 서브·랠리·점수, 처음 배우는 선수와 함께하는 코치의 느린 공 사용이 핵심, Tennis10s=10세 이하·작은 코트·느린 빨강·주황·초록 공, 빨강 75%·주황 50%·초록 25% 느림(각주 'estimated ball speed'), 일반 시작 나이 없음"
+          ]
+        },
+        {
+          "id": "itf_rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "ITF 2026 규칙 부록 VIII: 10세 이하 대회는 부록 I의 다른 공 사용 불가, 빨간 공 8세까지·주황 8~10세·초록 9~10세 상급 선수 권장, 빨간 코트 10.97~12.80m×4.27~6.10m, 주황 코트 17.68~18.29m×6.10~8.23m, 라켓 23인치(58.4cm) 이하/23~25인치/25~26인치(66.0cm), 초록은 정규 코트, 매치 타이브레이크 한 번·짧은 세트 등 짧은 경기 방식 허용"
+          ]
+        },
+        {
+          "id": "lta_parents",
+          "url": "https://www.lta.org.uk/play/parents-area/help-your-child-improve/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "LTA Youth Matchplay: 10세 이하 아이를 위한 짧은(quick) 대회 소개"
+          ]
+        },
+        {
+          "id": "aap_news",
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "2024-01-22 발표, Brenner 박사는 보고서 저자 중 한 명, '일부 청소년이 부모·코치 등에게서 결과로만 성공을 재라는 압박을 느낄 수 있다', 번아웃 위험요인=과도한 훈련량·과잉 일정, 권고: 자율성·내적 동기, 참여와 노력으로 성공 재기, 부모·코치·또래와 긍정적 경험, 나이에 맞는 게임으로 재미, 과훈련 동반 신호(지속 피로·수면 장애·기분 변화), 신호 시 원인 요소 수정과 필요시 정신건강 전문가"
+          ]
+        },
+        {
+          "id": "aaos",
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "워밍업, 수분, 보호 장비·신발, 장비 바르게 쓰기, 통증 참고 계속하게 하지 않기, 지속·경기력 영향 증상은 진찰, 1년 내내 한 종목 금지·휴식과 다른 종목, 비현실적 기대→경고 신호 무시, '부모와 코치가 알아야 할' 과사용 신호 4가지(활동할수록 심해지는 통증·붓기·자세나 기술 변화·연습 흥미 저하), 뇌진탕 증상 6가지와 '많은 뇌진탕은 의식 소실과 무관', 머리·목 큰 충격은 orthopaedic specialist 평가, 의료 전문가 허락 전 복귀 금지"
+          ]
+        },
+        {
+          "id": "aap_overuse",
+          "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/pages/Preventing-Overuse-Injuries.aspx",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "과사용 4단계(1단계 운동 뒤 특정 부위 통증~4단계 쉬어도 아픈 만성 통증), 붓기·멍이 없을 수 있음, 주 5~6일 넘게 요구하지 않기, 해당 종목에서 연 적어도 2~3개월 쉬기, 학생 선수 주간 부하 10~20% 넘게 늘리지 않기(하루 1시간 농구 선수→12분 예), 시즌당 1팀, 2024-01-22 갱신"
+          ]
+        },
+        {
+          "id": "aap_whendoc",
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "응급실 신호 7가지(호흡 곤란, 세게 부딪히거나 넘어진 뒤 의식 없음·혼란·힘 빠짐, 심한 출혈·피 섞인 기침, 뼈·치아·관절 손상 징후, 어느 쪽 다리로도 체중을 못 싣거나 아프지 않게 못 걸음, 저림·따끔거림·힘 빠짐·차가운 느낌, 가라앉지 않는 빠른 심장박동), 2024-01-17 갱신"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-225-junior-starting-age-common-mistakes",
+      "contentHash": "27eb4cf3422c9558bec5155ca399f55eed59663466143eb18ca7a7918992530d",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 지적이 모두 반영되었습니다. 호주 입장문은 '자유 놀이 시간의 2배를 넘지 않게', '입장문이 든 예: 10세 모든 종목 합쳐 주 10시간 이하'로 원문(10.f.ii·10.f.iii)과 일치하고, 요약·표·FAQ의 AAP 휴식 권고에 '적어도'와 '해당 종목에서(다른 활동은 계속)' 단서가 모두 들어갔습니다.",
+        "AAP 10~20% 권고를 '학생 선수' 대상으로 한정하고 원문의 하루 1시간 농구 선수·12분 예를 정확히 옮긴 뒤, 주 2시간 레슨에 대한 12~24분 적용 예를 계산이 맞게 편집부 적용으로 분리했습니다.",
+        "통증 대목에 AAOS 과사용 흔한 신호 네 가지와 AAP 응급 신호 예시를 원문대로 넣고 전체 목록은 222번으로 연결했으며, 도입의 빈도 표현도 '좋은 뜻에서 나옵니다'로 고쳐졌습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "실수 2 / 참고한 자료 – ITF Tennis Play and Stay",
+          "reason": "'10세 이하 대회는 규칙상 빨간·주황·초록 공으로만 합니다'와 표의 근거 '규칙 부록 VIII'은 ITF 2026 테니스 규칙 PDF가 근거인데, 이 글에는 규칙 PDF 링크가 없고 참고 자료 목록은 이 규정을 Play and Stay 페이지에 귀속시킵니다. Play and Stay 페이지는 Tennis10s가 느린 공으로 한다고 설명할 뿐 대회 공 사용 제한 규정은 담고 있지 않습니다.",
+          "fix": "실수 2 문장에 ITF 2026 규칙 PDF 링크를 걸고, 참고 자료에 'ITF, 2026 Rules of Tennis (부록 VIII): 10세 이하 대회는 빨간·주황·초록 공만'을 추가하며 Play and Stay 항목에서는 이 규정을 빼세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf_pas",
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "첫 레슨부터 서브·랠리·점수, 처음 배우는 선수와 함께하는 코치의 느린 공 사용이 핵심, Tennis10s=10세 이하·작은 코트·느린 빨강·주황·초록 공, 빨강 75%·주황 50%·초록 25% 느림(각주 'estimated ball speed'), 일반 시작 나이 없음"
+          ]
+        },
+        {
+          "id": "itf_rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "ITF 2026 규칙 부록 VIII: 10세 이하 대회는 부록 I의 다른 공 사용 불가, 빨간 공 8세까지·주황 8~10세·초록 9~10세 상급 선수 권장, 빨간 코트 10.97~12.80m×4.27~6.10m, 주황 코트 17.68~18.29m×6.10~8.23m, 라켓 23인치(58.4cm) 이하/23~25인치/25~26인치(66.0cm), 초록은 정규 코트, 매치 타이브레이크 한 번·짧은 세트 등 짧은 경기 방식 허용"
+          ]
+        },
+        {
+          "id": "aap_overuse",
+          "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/pages/Preventing-Overuse-Injuries.aspx",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "과사용 4단계(1단계 운동 뒤 특정 부위 통증~4단계 쉬어도 아픈 만성 통증), 붓기·멍이 없을 수 있음, 주 5~6일 넘게 요구하지 않기, 해당 종목에서 연 적어도 2~3개월 쉬기, 학생 선수 주간 부하 10~20% 넘게 늘리지 않기(하루 1시간 농구 선수→12분 예), 시즌당 1팀, 2024-01-22 갱신"
+          ]
+        },
+        {
+          "id": "ais",
+          "url": "https://www.ais.gov.au/__data/assets/pdf_file/0005/716747/Sport-Specialisation-in-Young-Athletes-Position-Statement.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "ASMC(AIS·AMA·ACSEP·SMA) 입장문: 12세 미만 다양한 활동, 전문화 12세 이후, 자유 놀이 인정, 조직 운동 주당 시간≤나이(예: 10세 모든 종목 합쳐 주 10시간), 전체 주 16시간 이하, 조직 운동:자유 놀이 2:1 '초과 금지', 성인기 정점 종목에서 리듬체조 외 조기 전문화의 엘리트 이점 근거 없음, 본문에 테니스 언급 없음, 발행 연도 미표기·'For review 2022'"
+          ]
+        },
+        {
+          "id": "aaos",
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "워밍업, 수분, 보호 장비·신발, 장비 바르게 쓰기, 통증 참고 계속하게 하지 않기, 지속·경기력 영향 증상은 진찰, 1년 내내 한 종목 금지·휴식과 다른 종목, 비현실적 기대→경고 신호 무시, '부모와 코치가 알아야 할' 과사용 신호 4가지(활동할수록 심해지는 통증·붓기·자세나 기술 변화·연습 흥미 저하), 뇌진탕 증상 6가지와 '많은 뇌진탕은 의식 소실과 무관', 머리·목 큰 충격은 orthopaedic specialist 평가, 의료 전문가 허락 전 복귀 금지"
+          ]
+        },
+        {
+          "id": "aap_whendoc",
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "응급실 신호 7가지(호흡 곤란, 세게 부딪히거나 넘어진 뒤 의식 없음·혼란·힘 빠짐, 심한 출혈·피 섞인 기침, 뼈·치아·관절 손상 징후, 어느 쪽 다리로도 체중을 못 싣거나 아프지 않게 못 걸음, 저림·따끔거림·힘 빠짐·차가운 느낌, 가라앉지 않는 빠른 심장박동), 2024-01-17 갱신"
+          ]
+        },
+        {
+          "id": "kdca",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6251",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "만 3~5세 매일 다양한 신체활동; 만 6~18세 매일 총 60분 이상 유산소, 고강도 유산소·뼈 성장·근력 각 주 3일 이상(2026-07-27 업데이트)"
+          ]
+        },
+        {
+          "id": "aap_news",
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "official": true,
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "2024-01-22 발표, Brenner 박사는 보고서 저자 중 한 명, '일부 청소년이 부모·코치 등에게서 결과로만 성공을 재라는 압박을 느낄 수 있다', 번아웃 위험요인=과도한 훈련량·과잉 일정, 권고: 자율성·내적 동기, 참여와 노력으로 성공 재기, 부모·코치·또래와 긍정적 경험, 나이에 맞는 게임으로 재미, 과훈련 동반 신호(지속 피로·수면 장애·기분 변화), 신호 시 원인 요소 수정과 필요시 정신건강 전문가"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-14T03:39:34+09:00"
+}
