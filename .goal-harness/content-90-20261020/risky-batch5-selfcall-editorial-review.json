@@ -331,7 +331,7 @@
     },
     {
       "route": "/blog/aw2-249-self-call-disputes-match-record",
-      "contentHash": "2b1d8ace07ccc73bce2c3f2b30edd92f0611f783da3420954419420401e7399c",
+      "contentHash": "275860d7d1b7a5968a5d6778ae842c0ec4476003db345367abf3fb0ff0f331b3",
       "scores": {
         "facts": 24,
         "sources": 14,
@@ -542,5 +542,11 @@
       "requiredFixes": []
     }
   ],
-  "checkedAt": "2026-12-14T13:20:00+09:00"
+  "checkedAt": "2026-12-14T13:20:00+09:00",
+  "postReviewEdits": [
+    {
+      "route": "/blog/aw2-249-self-call-disputes-match-record",
+      "change": "경기 기록기(/utility/match-recorder)에 기록을 모을 수 있다는 문장을 지움. 이 도구는 입력을 저장하지 않으므로(코드 확인, 6차 검수에서 발견) 종이 수첩이나 휴대폰 메모에 모으라는 안내로 바꿈. 점수와 감점은 그대로 둠."
+    }
+  ]
 }
