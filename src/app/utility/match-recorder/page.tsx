@@ -4,13 +4,12 @@ import Link from 'next/link';
 import { BarChart3, Calendar, CheckCircle2, MapPin, Plus, Target, Trophy, Users } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import SavedMatchRecords from '@/components/match-recorder/SavedMatchRecords';
 
 const features = [
   {
     icon: <Plus className="h-5 w-5 text-amber-600" />,
     title: '경기 기록',
-    description: '상대, 스코어, 코트 종류, 메모를 이 브라우저에 저장해 두고 다음 복기 때 다시 볼 수 있습니다.',
+    description: '상대, 스코어, 코트 종류, 메모를 한 번에 남겨 다음 복기에 바로 활용할 수 있습니다.',
   },
   {
     icon: <BarChart3 className="h-5 w-5 text-sky-600" />,
@@ -73,16 +72,6 @@ export default function MatchRecorderPage() {
             <div><p className="text-sm text-slate-300">환경</p><p className="mt-2 font-semibold">코트 종류, 날씨, 시간대</p></div>
             <div><p className="text-sm text-slate-300">내용</p><p className="mt-2 font-semibold">서브, 리턴, 랠리 패턴</p></div>
             <div><p className="text-sm text-slate-300">후속 액션</p><p className="mt-2 font-semibold">다음 연습에서 확인할 과제 1개</p></div>
-          </div>
-        </section>
-
-        <section className="mt-10">
-          <div className="flex items-center gap-2">
-            <Trophy className="h-5 w-5 text-amber-600" />
-            <h2 className="text-2xl font-semibold text-slate-900">내 경기 기록</h2>
-          </div>
-          <div className="mt-6">
-            <SavedMatchRecords emptyText="아직 이 브라우저에 저장된 경기 기록이 없습니다. 위의 경기 기록 시작으로 첫 기록을 남겨 보세요." />
           </div>
         </section>
 

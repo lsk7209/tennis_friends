@@ -254,6 +254,13 @@ export default function MatchRecorderTest() {
           </Card>
         )}
 
+        {currentStep === 1 && (
+          <section className="mt-10">
+            <h2 className="text-xl font-semibold text-gray-900 dark:text-white mb-4">내 경기 기록</h2>
+            <SavedMatchRecords emptyText="아직 이 브라우저에 저장된 경기 기록이 없습니다. 위 단계를 따라 첫 기록을 남겨 보세요." />
+          </section>
+        )}
+
         {/* Step 2: Score Recording */}
         {currentStep === 2 && (
           <Card className="bg-white dark:bg-gray-800 border-gray-200 dark:border-gray-700">
