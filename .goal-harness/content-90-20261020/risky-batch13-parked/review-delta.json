@@ -1,0 +1,497 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-16T22:30:00+09:00",
+ "reviewStage": "risky_batch13_delta",
+ "scope": "Delta re-review of /players/aryna-sabalenka, /players/madison-keys, /players/mirra-andreeva, /players/emma-navarro, /players/jasmine-paolini, /players/qinwen-zheng against round-1 review-wtaA.json/review-wtaB.json. Working tree /home/claude/tennis_friends, branch content/risky-batch-13, uncommitted. Effective objects: new-30.ts (sabalenka L22, paolini L134, navarro L146, andreeva L158, keys L182) and female.ts qinwen-zheng (L518).",
+ "sourceAccess": "git diff 확인: src/data/players/new-30.ts 5줄, female.ts 1줄(qinwen-zheng)만 내용 변경. public/images/players/*.svg 5개는 git diff에 잡히지만 --ignore-cr-at-eol로 보면 변경 0(CRLF/LF 줄끝 차이만) — 6개 경로와 무관. 변경 내용: (1) 키스 signatureMatch 1981 문장, (2) 사발렌카 fanAppeal ‘큰 결승에서 여러 번 만난 상대’, (3) ‘이가 스비옹텍’→‘이가 시비옹테크’ 일괄 치환. 다른 텍스트 변경 없음. WebFetch로 다시 연 자료: ausopen.com 키스 결승 분석 기사(how-keys-stunned-sabalenka-her-first-grand-slam-title) — ‘tied at 5-5, 30-30’ 및 ‘the first Australian Open women's singles final to go this deep into a third set since 1981’ 확인. 그 외 사실 확인은 round 1 출처를 그대로 사용. 발견: 치환이 ‘이가 ’ 접두가 붙은 경우만 바꿔 파올리니 3곳·정친원 1곳에 ‘스비옹텍’이 남았고, 받침 차이로 조사 오류 2건(파올리니 ‘시비옹테크</a>과’, 정친원 ‘시비옹테크을’)이 새로 생김. /players/iga-swiatek 자체의 ‘스비옹텍’ 병기 안내(female.ts L15)는 의도된 표기라 범위 밖.",
+ "items": [
+  {
+   "route": "/players/aryna-sabalenka",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 20,
+    "depth": 14,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 95,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "메이저 우승 4회·준우승 5회, 첫 1위 날짜(2023-09-11), 누적 71주, 2026 결승 스코어가 WTA 프로필·기사·기록집과 모두 일치합니다.",
+    "2022년 더블폴트 문제와 서브 개선 과정을 호주오픈 공식 기사 수치(18개·21개)로 설명해 맥락이 분명합니다.",
+    "WTA 프로필에 2026 타이틀이 있어 현역 표시(‘현역 선수’)가 맞습니다. 프로필의 ‘Inactive’는 사이트 공통 라벨로 확인했습니다.",
+    "수정 반영: fanAppeal의 리바키나 설명이 ‘큰 결승에서 여러 번 만난 상대’로 바뀌어, 본문이 드는 2023·2026 호주오픈, 2026 인디언웰스, 2026 US오픈 결승 네 번(round 1에서 공식 기사로 확인)과 맞습니다. 근거 없던 ‘가장 자주’ 단정이 사라졌습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory 표 ‘2026년 9월’ 행, FAQ ‘언제 세계 1위였나요’",
+     "reason": "‘US오픈 결승 패배. 1위 자리도 리바키나에게 넘어감’은 결승 결과로 1위가 바뀐 것처럼 읽힙니다. WTA 결승 기사는 리바키나가 결승 며칠 전 이미 99주 1위를 끝냈다고 쓰고, 공식 변경일은 9월 14일입니다.",
+     "fix": "‘US오픈 기간 중 리바키나가 1위를 확정했고(공식 9월 14일), 결승에서도 패배’로 순서를 바로잡으세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "playStyle ‘서브는 처음부터 강점이었나’",
+     "reason": "호주오픈 기사는 테이크백·체중 이동 타이밍·손목 각도를 고쳐 토스가 안정됐다고 설명합니다. ‘팔 동작의 타이밍’은 기사 표현과 다르고 손목 각도는 빠졌습니다.",
+     "fix": "‘테이크백을 체중 이동과 맞추고 손목 각도를 중립으로 바꿔 토스가 낮고 안정됐다’로 기사 내용에 맞추세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "fanAppeal 라이벌 절",
+     "reason": "리바키나·고프·페굴라와의 결승을 나열하지만 통산 상대 전적 숫자가 없어 라이벌 구도의 깊이가 부족합니다.",
+     "fix": "WTA head-to-head 페이지의 전적을 확인 날짜와 함께 추가하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "signatureMatch·관전 기록표 각 절",
+     "reason": "‘이 수는 이 페이지가 계산한 값이 아니라 독자가 기록할 항목입니다’, ‘이는 관찰 방법의 제안이며…’ 같은 면책 문장이 절마다 반복돼 읽는 흐름이 끊깁니다.",
+     "fix": "면책 문장을 페이지 하단 한 곳으로 모으고 각 절에서는 삭제하세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "메타 title(buildPlayerSeoTitle)",
+     "reason": "실제 렌더되는 메타 제목은 ‘아리나 사발렌카(Aryna Sabalenka) 프로필 | WTA 플레이스타일·강점’으로, 페이지의 핵심인 메이저 기록·세계 1위·2026 시즌을 담지 못합니다(player-search-seo.ts의 title은 메타에 쓰이지 않음). 설명문 앞부분도 ‘주요 강점과 경기 흐름을 정리했습니다’라는 범용 문구입니다.",
+     "fix": "SEARCH_METADATA_OVERRIDES에 이 선수를 추가하거나 buildPlayerSeoTitle이 PLAYER_SEARCH_SEO.title을 우선 쓰도록 연결하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-profile-sabalenka",
+     "url": "https://www.wtatennis.com/players/320760/aryna-sabalenka",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "생년월일·출생지·1.82m·오른손, 현재 3위, 메이저 우승 4·준우승 5, 2026 타이틀 보유(현역)"
+     ]
+    },
+    {
+     "id": "wta-rank-2023-09",
+     "url": "https://www.wtatennis.com/news/3679827/rankings-watch-sabalenka-gauff-pegula-duo-headline-historic-shakeup",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "사발렌카 2023-09-11 첫 1위, 시비옹테크 75주 연속 1위 종료, 고프 단식 3위, 고프·페굴라 복식 공동 1위"
+     ]
+    },
+    {
+     "id": "wta-recordbook-2026",
+     "url": "https://wtafiles.wtatennis.com/pdf/publications/2026MG/WTAMG26_WTARecordBook.pdf",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "1위 누적 주수: 사발렌카 71주, 시비옹테크 125주, 시비옹테크 첫 1위 2022-04-04"
+     ]
+    },
+    {
+     "id": "wta-miami26",
+     "url": "https://www.wtatennis.com/news/4478182/sabalenka-wins-miami-title-to-become-first-to-complete-sunshine-double-since-2022",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "2026-03-28 마이애미 결승 6-2, 4-6, 6-3 대 고프, 통산 24번째 단식 타이틀, 2022 시비옹테크 이후 첫 선샤인 더블"
+     ]
+    },
+    {
+     "id": "wta-iw26",
+     "url": "https://www.wtatennis.com/news/4469923/aryna-sabalenka-solves-elena-rybakina-to-win-first-indian-wells-23rd-wta-title",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "2026 인디언웰스 결승 3-6, 6-3, 7-6(6), 리바키나 챔피언십 포인트 무산"
+     ]
+    },
+    {
+     "id": "ao-2026-final",
+     "url": "https://ausopen.com/articles/news/resilient-rybakina-beats-sabalenka-ao-2026-title",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "2026 호주오픈 결승 6-4, 4-6, 6-4, 1월 31일, 5번 시드 대 1번 시드, 2시간 18분, 에이스로 종료"
+     ]
+    },
+    {
+     "id": "wta-uso26-final",
+     "url": "https://www.wtatennis.com/news/4575707/rybakina-halts-sabalenkas-three-peat-bid-to-capture-first-us-open-title",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "2026 US오픈 결승 6-4, 5-7, 6-2(2026-09-12), 1세트 첫 서브 27%, 결승 전 이미 99주 1위 종료, 세 번째 메이저·커리어 그랜드슬램까지 롤랑가로스만 남음"
+     ]
+    },
+    {
+     "id": "wta-ye2026",
+     "url": "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "2026 연말 순위(리바키나 1·사발렌카 3·고프 4·페굴라 5·시비옹테크 9)와 전년 순위, 2026 우승·준우승 목록, 리바키나 9월 14일 30번째 1위·카자흐스탄 최초"
+     ]
+    },
+    {
+     "id": "wta-uso25",
+     "url": "https://www.wtatennis.com/news/4358030/theres-no-stopping-the-world-no-1-sabalenka-wins-second-straight-us-open-title",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "2025 US오픈 결승 6-3, 7-6(3), 2014 세리나 이후 첫 타이틀 방어"
+     ]
+    },
+    {
+     "id": "wta-uso24-takeaways",
+     "url": "https://www.wtatennis.com/news/4108834/takeaways-how-a-year-of-growth-led-to-sabalenkas-us-open-championship",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "위너 40·범실 34, 네트 23포인트 중 18, 드롭샷 세트포인트, 인용문 2개, 2023 결승 뒤 라켓"
+     ]
+    },
+    {
+     "id": "ao-serve-2024",
+     "url": "https://ausopen.com/articles/news/story-when-aryna-sabalenka-slayed-her-serving-demons",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "2022 애들레이드 더블폴트 18·21개, 2022년 중반 맥밀런 합류, 개선 내용"
+     ]
+    },
+    {
+     "id": "ao-2023-final",
+     "url": "https://ausopen.com/articles/match-report/report-sabalenka-stands-tall-win-maiden-major",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "2023-01-28 결승 4-6, 6-3, 6-4, 네 번째 매치포인트, 위너 51·범실 28, 시즌 무실세트"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/madison-keys",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 25,
+    "sources": 15,
+    "usefulness": 20,
+    "depth": 14,
+    "language": 10,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 98,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "생년월일·출생지·키·현재 19위·최고 5위(2025년 2월 첫 톱5)·단식 타이틀 11개 목록이 WTA 공식 프로필과 일치한다.",
+    "2025 호주오픈 결승 수치(1세트 첫 서브 22개 중 19개, 에이스 6·더블폴트 0, 3세트 첫 서브 득점 85%·브레이크 포인트 0·범실 7, 포핸드 평균 127→133km/h)를 호주오픈 공식 기사로 확인했다.",
+    "서브 동작 변경(프라탄젤로, 2024년 가을, 어깨·햄스트링 부상 계기)과 발언을 2025-01-14 WTA 기사로 확인했다.",
+    "2026 이스트본(6월 27일, 마리아 7-5 6-4, 세 번째 이스트본·잔디 4번째)과 2027 호주오픈 명단 제외(12월 9일, 톱20 중 유일, 35승 15패, 이유 미공개)를 추측 없이 옮겼다.",
+    "명단 제외에도 복귀 의사를 밝힌 기사대로 현역 표기가 타당하다.",
+    "수정 반영: signatureMatch 문장이 ‘3세트가 5-5, 30-30까지 이어져 1981년 이후 호주오픈 여자 단식 결승 가운데 가장 늦은 시점까지 승부가 갈리지 않았다’로 바뀌었고, 호주오픈 분석 기사 원문(‘tied at 5-5, 30-30 … the first Australian Open women's singles final to go this deep into a third set since 1981’)과 일치함을 다시 열어 확인했습니다. 같은 기사의 첫 서브 22개 중 19개, 에이스 6개, 더블폴트 0, 3세트 첫 서브 득점 85%, 브레이크 포인트 허용 0, 3세트 범실 7개, 마지막 포핸드 위너도 재확인했습니다.",
+    "수정 반영: 본문의 ‘이가 스비옹텍’ 네 곳이 모두 ‘이가 시비옹테크’로 바뀌었고 뒤 조사(‘도’, 쉼표)도 자연스럽습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "2026 시즌이 이스트본·US오픈 위주이고 시즌 중반 이후 성적 흐름 설명이 얕다.",
+     "fix": "WTA 프로필의 2026 주요 결과(찰스턴 4강, 신시내티 8강 등)를 시기 순서로 한두 줄 보강."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "메타 제목·설명(buildPlayerSeoTitle/buildPlayerSeoDescription)",
+     "reason": "렌더되는 메타 제목이 '프로필 | WTA 플레이스타일·강점', 설명이 '주요 강점과 경기 흐름을 정리했습니다'인데 본문은 공식 기록·관찰 질문 중심이라 검색 의도와 약간 어긋남. player-search-seo.ts의 새 title/description은 메타에 쓰이지 않음.",
+     "fix": "SEARCH_METADATA_OVERRIDES(또는 page.tsx의 metadataOverride)에 이 슬러그의 기록 중심 제목·설명을 넣거나, 템플릿 문구를 '주요 기록'으로 바꿈."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-profile-keys",
+     "url": "https://www.wtatennis.com/players/316959/madison-keys",
+     "official": true,
+     "checkedAt": "2026-12-16T21:10:00+09:00",
+     "claims": [
+      "1995-02-17 록아일랜드, 1.78m, 오른손, 19위, 최고 5위(2025년 2월 첫 톱5)",
+      "타이틀 11개 목록, 2017 US오픈 준우승, 2026 찰스턴 4강·신시내티 8강·파리 WTA 125 준우승, 2024 윔블던 왼쪽 허벅지 부상 기권"
+     ]
+    },
+    {
+     "id": "wta-rank",
+     "url": "https://www.wtatennis.com/rankings/singles",
+     "official": true,
+     "checkedAt": "2026-12-16T21:10:00+09:00",
+     "claims": [
+      "2026년 12월 랭킹: 안드레예바 2위, 파올리니 35위, 정친원 22위, 키스 19위, 나바로 27위(발표 주 표기 없음, 'December 2026')"
+     ]
+    },
+    {
+     "id": "ao-keys-analysis",
+     "url": "https://ausopen.com/articles/news/how-keys-stunned-sabalenka-her-first-grand-slam-title",
+     "official": true,
+     "checkedAt": "2026-12-16T22:30:00+09:00",
+     "claims": [
+      "1세트 19/22 첫 서브, 에이스 6, 더블폴트 0, 3세트 85%·BP 0·범실 7, 포핸드 127→133km/h, 1981 이후 가장 깊은 3세트(5-5 30-30), 마지막 포핸드 위너",
+      "3세트 5-5, 30-30: 1981년 이후 이 깊이까지 간 첫 호주오픈 여자 단식 결승(delta 재확인)"
+     ]
+    },
+    {
+     "id": "wta-keys-serve",
+     "url": "https://www.wtatennis.com/news/4198394/with-age-against-her-madison-keys-rips-it-up-and-starts-again",
+     "official": true,
+     "checkedAt": "2026-12-16T21:10:00+09:00",
+     "claims": [
+      "2025-01-14 발언, 프라탄젤로와 서브 교정, 어깨·햄스트링 부상, 첫 서브 과감하게"
+     ]
+    },
+    {
+     "id": "wta-eastbourne-2026",
+     "url": "https://www.wtatennis.com/news/4527670/keys-joins-evert-navratilova-as-three-time-eastbourne-champion",
+     "official": true,
+     "checkedAt": "2026-12-16T21:10:00+09:00",
+     "claims": [
+      "2026-06-27 마리아 7-5 6-4, 세 번째 이스트본, 잔디 4번째, 2025 호주오픈 이후 첫 타이틀, 에버트·나브라틸로바"
+     ]
+    },
+    {
+     "id": "wta-keys-ao2027",
+     "url": "https://www.wtatennis.com/news/4621266/madison-keys-to-miss-australian-open-says-shell-be-back-on-court-soon",
+     "official": true,
+     "checkedAt": "2026-12-16T21:10:00+09:00",
+     "claims": [
+      "2026-12-09 2027 호주오픈 명단 제외, 톱20 중 유일, 35승 15패, 인스타그램, 이유 미기재"
+     ]
+    },
+    {
+     "id": "wta-uso-keys-2026",
+     "url": "https://www.wtatennis.com/news/4572496/zheng-saves-match-point-rallies-from-5-0-down-in-third-set-to-stun-keys-at-us-open",
+     "official": true,
+     "checkedAt": "2026-12-16T21:10:00+09:00",
+     "claims": [
+      "US오픈 3회전 정친원에게 6-1 6-7(3) 5-7 패, 3세트 5-0 리드·매치 포인트, ‘테니스가 정말 힘들다’ 발언"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/mirra-andreeva",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 20,
+    "depth": 14,
+    "language": 10,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 96,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "생년월일·출생지·키·코치·단식 타이틀 7개·현재/최고 2위가 WTA 공식 프로필과 일치함을 확인했다.",
+    "2026 롤랑가로스 결승(6월 6일, 6-3 6-2, 114위 예선 통과자 흐발린스카, 1992 셀레스 이후 최연소)과 WTA 파이널스(인디언웰스, 10세트 무실, 61-26, 2004 샤라포바 이후 최연소)를 공식 기사로 확인했다.",
+    "베이징 결승 5-7 4-6 패, 10월 12일 첫 3위, 연말 2위·55승 16패·타이틀 4·준우승 2가 WTA 기사와 일치한다.",
+    "‘Inactive’ 문구를 현역 근거로 쓰지 않았고 2026 시즌 기록상 현역이 맞다.",
+    "표에 caption·scope가 있고 관찰 질문·기록표가 동호인에게 실용적이다.",
+    "수정 반영: 본문의 ‘이가 스비옹텍’이 모두 ‘이가 시비옹테크’로 바뀌어 /players/iga-swiatek 표기와 통일됐고, 바뀐 자리의 조사도 맞습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "playStyle 첫 문단(인디언웰스 결승 뒤 발언)",
+     "reason": "‘사발렌카보다 더 세게 칠 수 있는 사람은 없다’는 취지의 발언 인용을 검수자가 원문에서 확인하지 못했다(기사 링크는 유효).",
+     "fix": "원문 영어 문장을 확인해 그대로 옮기거나, 확인되지 않으면 해당 인용을 빼고 경기 결과만 남김."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "growthStory·FAQ(2024 올림픽 복식 은메달·AIN 표기)",
+     "reason": "근거로 든 olympics.com 기사는 검수 환경에서 열리지 않았고, 링크 제목도 에라니·파올리니 금메달 기사라 ‘AIN 표기’ 근거로 바로 읽히지 않는다.",
+     "fix": "WTA 또는 ITF의 2024 올림픽 복식 결과 페이지를 함께 링크."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "playStyle",
+     "reason": "경기 방식 설명이 기사 두 건의 요약에 머물러 서브·리턴 등 공식 통계가 없다.",
+     "fix": "WTA 스탯 페이지의 2026 시즌 서브·리턴 지표 한두 개를 날짜와 함께 추가."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "메타 제목·설명(buildPlayerSeoTitle/buildPlayerSeoDescription)",
+     "reason": "렌더되는 메타 제목이 '프로필 | WTA 플레이스타일·강점', 설명이 '주요 강점과 경기 흐름을 정리했습니다'인데 본문은 공식 기록·관찰 질문 중심이라 검색 의도와 약간 어긋남. player-search-seo.ts의 새 title/description은 메타에 쓰이지 않음.",
+     "fix": "SEARCH_METADATA_OVERRIDES(또는 page.tsx의 metadataOverride)에 이 슬러그의 기록 중심 제목·설명을 넣거나, 템플릿 문구를 '주요 기록'으로 바꿈."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-profile-andreeva",
+     "url": "https://www.wtatennis.com/players/331809/mirra-andreeva",
+     "official": true,
+     "checkedAt": "2026-12-16T21:10:00+09:00",
+     "claims": [
+      "2007-04-29 크라스노야르스크, 1.75m, 오른손, 코치 콘치타 마르티네스",
+      "단식 타이틀 7개(2024 이아시, 2025 두바이·인디언웰스, 2026 애들레이드·린츠·롤랑가로스·WTA 파이널스)",
+      "현재·커리어 최고 2위, 2026 베이징·마드리드 준우승, 2026 로마 복식 우승"
+     ]
+    },
+    {
+     "id": "wta-rank",
+     "url": "https://www.wtatennis.com/rankings/singles",
+     "official": true,
+     "checkedAt": "2026-12-16T21:10:00+09:00",
+     "claims": [
+      "2026년 12월 랭킹: 안드레예바 2위, 파올리니 35위, 정친원 22위, 키스 19위, 나바로 27위(발표 주 표기 없음, 'December 2026')"
+     ]
+    },
+    {
+     "id": "rg-2026-final",
+     "url": "https://www.rolandgarros.com/en-us/article/2026-edition-final-andreeva-chwalinska",
+     "official": true,
+     "checkedAt": "2026-12-16T21:10:00+09:00",
+     "claims": [
+      "2026-06-06 결승 6-3 6-2, 19세, 1992 셀레스 이후 최연소, 흐발린스카 114위 예선 통과자",
+      "첫 게임 브레이크, 1세트 4-3 드롭샷·로브 발리, 2세트 5-0"
+     ]
+    },
+    {
+     "id": "wta-finals-2026",
+     "url": "https://www.wtatennis.com/news/4609591/where-andreevas-perfect-week-ranks-among-the-most-dominant-fage-wta-finals-title-runs",
+     "official": true,
+     "checkedAt": "2026-12-16T21:10:00+09:00",
+     "claims": [
+      "2026-11-16, 인디언웰스 개최, 조별 스비톨리나·사발렌카·슈나이더, 4강 페굴라, 결승 스비톨리나 7-5 6-3, 10세트 무실, 61-26, 2004 샤라포바 이후 최연소, 첫 출전"
+     ]
+    },
+    {
+     "id": "wta-beijing-2026",
+     "url": "https://www.wtatennis.com/news/4590546/zheng-qinwen-makes-history-with-china-open-wta-1000-title",
+     "official": true,
+     "checkedAt": "2026-12-16T21:10:00+09:00",
+     "claims": [
+      "2026-10-11 베이징 결승 정친원 7-5 6-4 승(안드레예바 패)"
+     ]
+    },
+    {
+     "id": "wta-rank-oct2026",
+     "url": "https://www.wtatennis.com/news/4591059/rankings-watch-zheng-returns-to-top-30-andreeva-makes-top-3-debut",
+     "official": true,
+     "checkedAt": "2026-12-16T21:10:00+09:00",
+     "claims": [
+      "2026-10-12 랭킹 안드레예바 5위→3위 첫 톱3"
+     ]
+    },
+    {
+     "id": "wta-yearend-2026",
+     "url": "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more",
+     "official": true,
+     "checkedAt": "2026-12-16T21:10:00+09:00",
+     "claims": [
+      "2026-11-19 연말 2위(9위에서 +6), 타이틀 4, 준우승 2(마드리드·베이징), 55승 16패"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/emma-navarro",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 15,
+    "usefulness": 18,
+    "depth": 14,
+    "language": 10,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 95,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "생년월일·출생지·성장지·키·코치(피터 에이어스)·최고 8위·타이틀 3개·현재 27위가 WTA 공식 프로필·랭킹과 일치한다.",
+    "NCAA 2021 단식 우승, 2019 롤랑가로스 주니어 복식 우승·단식 준우승, 2024 연말 8위·기량발전상을 프로필로 확인했다.",
+    "2026 스트라스부르 결승(5월 23일, 음보코 6-0 5-7 6-2, 15개월 만, 첫 클레이, 두 번째 WTA 500)을 공식 기사로 확인했다.",
+    "예시 메모가 실제 분석이 아님을 밝히고 관찰 질문이 구체적이다.",
+    "수정 반영: 본문의 ‘이가 스비옹텍’이 모두 ‘이가 시비옹테크’로 바뀌어 /players/iga-swiatek 표기와 통일됐고, 바뀐 자리의 조사도 맞습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "recentForm·growthStory 2026 행",
+     "reason": "WTA 공식 프로필에는 2026 US오픈 8강(페굴라에게 패, 두 번째 US오픈 8강 이상)이 있는데 2026 시즌 서술이 노팅엄 준우승에서 끝나 시즌 기록이 불완전하게 보인다.",
+     "fix": "2026 US오픈 8강(페굴라에게 패)을 공식 출처와 함께 표·recentForm에 추가."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "recentForm(독자 질문 ‘2026년 스트라스부르 우승 전후 시즌’)",
+     "reason": "독자 질문이 2026 시즌 전반인데 하반기(US오픈 8강, 이후 결과)가 빠져 답이 반쪽이다.",
+     "fix": "US오픈 8강과 시즌 마감 상황(2026년 12월 27위)을 시기 순서로 보강."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "playStyle",
+     "reason": "2024 US오픈 4강 기사 한 문장과 인터뷰 한 건에 기대어 경기 방식 근거가 얇다.",
+     "fix": "2024 윔블던 8강 또는 2026 US오픈 기사에서 경기 묘사 한 건을 더 인용."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "메타 제목·설명(buildPlayerSeoTitle/buildPlayerSeoDescription)",
+     "reason": "렌더되는 메타 제목이 '프로필 | WTA 플레이스타일·강점', 설명이 '주요 강점과 경기 흐름을 정리했습니다'인데 본문은 공식 기록·관찰 질문 중심이라 검색 의도와 약간 어긋남. player-search-seo.ts의 새 title/description은 메타에 쓰이지 않음.",
+     "fix": "SEARCH_METADATA_OVERRIDES(또는 page.tsx의 metadataOverride)에 이 슬러그의 기록 중심 제목·설명을 넣거나, 템플릿 문구를 '주요 기록'으로 바꿈."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-profile-navarro",
+     "url": "https://www.wtatennis.com/players/325410/emma-navarro",
+     "official": true,
+     "checkedAt": "2026-12-16T21:10:00+09:00",
+     "claims": [
+      "2001-05-18 뉴욕 출생, 찰스턴 성장, 1.70m, 오른손, 코치 피터 에이어스, 27위, 최고 8위",
+      "타이틀 2024 호바트·2025 메리다·2026 스트라스부르, 2026 노팅엄 준우승(부즈코바)",
+      "2021 NCAA 단식 우승·US오픈 와일드카드 1회전, 2019 RG 주니어 복식 우승·단식 준우승, 2024 연말 8위·기량발전상",
+      "2025 호주오픈 8강(스비옹텍), 2026 US오픈 8강(페굴라) — 본문 누락"
+     ]
+    },
+    {
+     "id": "wta-rank",
+     "url": "https://www.wtatennis.com/rankings/singles",
+     "official": true,
+     "checkedAt": "2026-12-16T21:10:00+09:00",
+     "claims": [
+      "2026년 12월 랭킹: 안드레예바 2위, 파올리니 35위, 정친원 22위, 키스 19위, 나바로 27위(발표 주 표기 없음, 'December 2026')"
+     ]
+    },
+    {
+     "id": "wta-strasbourg-2026",
+     "url": "https://www.wtatennis.com/news/4508488/emma-navarro-upsets-victoria-mboko-for-first-title-in-15-months-at-strasbourg",
+     "official": true,
+     "checkedAt": "2026-12-16T21:10:00+09:00",
+     "claims": [
+      "2026-05-23 음보코(1번 시드, 9위) 6-0 5-7 6-2, 세 번째 타이틀, 두 번째 WTA 500, 첫 클레이, 15개월 만, ‘rocky year and a half’ 발언"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  }
+ ]
+}

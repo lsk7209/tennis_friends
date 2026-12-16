@@ -1,0 +1,549 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-16T10:36:43+09:00",
+  "reviewStage": "risky_batch12_integrated_source",
+  "scope": "/players/richard-gasquet, /players/diego-schwartzman, /players/fabio-fognini, /players/milos-raonic (effective objects: new-30.ts for gasquet/schwartzman/fognini, male.ts for raonic; player-search-seo.ts entries; [slug]/page.tsx SEARCH_METADATA_OVERRIDES and RETIRED_PLAYER_STATUS for these four slugs). No static folders exist for these slugs. Repo content matches proposal-veterans.json newValues exactly. Integrator code check: RETIRED_PLAYER_STATUS 라벨(가스케 '은퇴 (2025 롤랑가로스)', 슈바르츠만 '은퇴 (2025 아르헨티나 오픈)', 포니니 '은퇴 (2025년 7월 발표)', 라오니치 '은퇴 (2026년 1월 발표)')과 SEARCH_METADATA_OVERRIDES 4건의 title/description 수치는 모두 확인한 공식 기록과 일치. 다만 본문에 남은 \"화면 위쪽의 '상태' 칸과 관계없이 이 선수는 현역이 아닙니다.\" 문장은 이 코드 변경 뒤 낡은 문장이 됨. 스마트 태그 계산 결과: 가스케 One-Handed BH·Title Winner, 슈바르츠만 Title Winner, 포니니 Clay Specialist·Title Winner, 라오니치 Big Server·Title Winner — 근거와 어긋나는 태그 없음. 내부 링크 8개 선수 슬러그와 유틸리티 4개 경로 모두 존재. (round 2 for failed routes)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: 롤랑가로스 기사 4건(fr 은퇴 경기, en 2025 프리뷰, 2020 8강·4강), ATP 기사 다수(가스케 헌정·반응·dewiki 바이오, 2025 은퇴 결산 part1·part2, 슈바르츠만 에세이·스페인어 헌정·부에노스아이레스 목요일 기사, 포니니 은퇴 발표·헌정·윔블던 경기·반응·테네리페, 라오니치 은퇴 발표·2024 호주오픈 기사 2건), ATP 미디어 가이드 PDF 2건(2015 R-Z, 2017 E-K; 각각 앞 100,000자 범위에서 해당 선수 항목 확인), 윔블던 출전 기록 PDF 2건(페더러·머리), ITF(world.tennis) 런던 2012 기사, 몬테카를로 마스터스 기사 2건, 호주오픈 남자 복식 역대 우승자, 테니스캐나다 헌정 기사. 윔블던 2007 대진표 PDF는 열지 않았고(페더러 출전 기록으로 4강 점수 확인), olympics.com은 사용하지 않음. 일부 페이지는 WebFetch 저장 사본(stored copy)으로 반환됨. | Round 2 (/players/diego-schwartzman): WebFetch로 직접 다시 읽음: 롤랑가로스 2020 4강·8강 기사, ATP 스페인어 은퇴 헌정 기사, ATP 부에노스아이레스 2025 목요일 기사, ATP 은퇴 에세이(My Point), ATP 2025 은퇴 결산 part 1, 2015 ATP 미디어 가이드 R-Z PDF(앞 100,000자 범위에서 슈바르츠만 항목 확인). 일부 atptour.com 페이지는 WebFetch 저장 사본으로 반환됨. 에세이는 마지막 우승 연도를 '이듬해 3월'로만 적으며 2021년은 스페인어 기사로 확인.",
+  "items": [
+    {
+      "route": "/players/richard-gasquet",
+      "contentHash": "PENDING_HASH",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "은퇴 경기 날짜·라운드·스코어·경기 시간(2025년 5월 29일, 3-6 0-6 4-6, 1시간 57분)이 롤랑가로스 공식 기사와 정확히 일치합니다.",
+        "최고 7위(2007년 7월 9일), 16회 우승, 메이저 4강 3회와 8강 상대, 마스터스 1000 결승 3회, 나달 상대 18전 전패가 ATP 자료와 모두 일치합니다.",
+        "610승과 609승이 엇갈리는 점을 밝히고 숫자를 쓰지 않은 처리가 정직합니다.",
+        "근거 없는 최상급 평가와 육각형 능력치를 걷어 내고 관전 기록표로 독자 행동을 제시했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "fanAppeal 첫 문단",
+          "reason": "'테니스 클럽을 운영하던 아버지'는 2017 ATP 미디어 가이드에 있는 내용인데 'ATP 공식 선수 소개에 따르면'으로 출처를 잘못 붙임(ATP 바이오는 '4살 때 아버지 Francis와 시작'만 적음).",
+          "fix": "\"ATP 공식 선수 소개와 2017 ATP 미디어 가이드에 따르면 그는 4살 때 테니스 클럽을 운영하던 아버지에게 테니스를 배웠고\"로 출처를 둘 다 표기."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 둘째 문단 끝",
+          "reason": "page.tsx의 RETIRED_PLAYER_STATUS로 '상태' 칸이 이미 은퇴 라벨을 보여 주는데, 본문은 아직 \"화면 위쪽의 '상태' 칸과 관계없이 이 선수는 현역이 아닙니다.\"라고 적어 화면과 어긋난 낡은 문장이 됨.",
+          "fix": "이 문장을 삭제하거나 \"화면 위쪽 '상태' 칸에도 은퇴로 표시됩니다.\"로 바꿀 것."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "growthStory 연도별 표",
+          "reason": "'2005년 4월 18일~2024년 1월 14일' 행이 2016년 행 뒤에 놓여 연대순 표의 읽기 순서가 깨짐(스크린리더 사용자에게 특히 혼란).",
+          "fix": "이 행을 2004년 행 다음(2007년 행 앞)으로 옮기고 시기 칸을 '2005년 4월 18일부터'로 시작."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-fr-final",
+          "url": "https://www.rolandgarros.com/fr-fr/article/deuxieme-tour-2025-jannik-sinner-victoire-richard-gasquet-retraite-carriere",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "2025년 5월 29일 2회전 시너 6-3 6-0 6-4, 1시간 57분, 시너 세계 1위, 커리어 종료",
+            "'가장 아름다운 코트' 발언"
+          ]
+        },
+        {
+          "id": "atp-tribute",
+          "url": "https://www.atptour.com/en/news/richard-gasquet-retirement-tribute-2025",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "마스터스 1000 결승 3회, 메이저 4강 3회",
+            "나달 18전 전패, 조코비치·페더러 승리",
+            "마지막 우승 오클랜드(2023)",
+            "오픈 시대 롤랑가로스 본선 최다 출전 기록",
+            "백핸드 'most feared shots', 체인지오버 그립 교체, 스킬라리 'very complete player'"
+          ]
+        },
+        {
+          "id": "atp-reaction",
+          "url": "https://www.atptour.com/en/news/gasquet-reaction-roland-garros-2025",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "프랑스 선수 최다 투어 레벨 승리(610)",
+            "15세 최연소 투어 경기 승리",
+            "22번째 본선",
+            "'perfect end', 'very calm about the decision to stop... very happy to stop today on this court'"
+          ]
+        },
+        {
+          "id": "atp-bio",
+          "url": "https://www.atptour.com/en/players/dewiki/G628/bio",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "최고 7위(2007), 16회 우승",
+            "2007 윔블던(로딕)·2013 US오픈(페레르)·2015 윔블던(바브린카) 4강",
+            "2007·2013 ATP 파이널스",
+            "4살 시작, 1996년 2월 잡지 표지, 2008 재단, 2022 책"
+          ]
+        },
+        {
+          "id": "atp-mg-2017",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2017/2017-atp-media-guide-player-bios-e-to-k.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "1986년 6월 18일 베지에, 1.85m, 오른손·원핸드",
+            "최고 7위 2007년 7월 9일",
+            "아버지가 세리냥에서 테니스 클럽 운영"
+          ]
+        },
+        {
+          "id": "atp-best2025-2",
+          "url": "https://www.atptour.com/en/news/best-of-2025-retirements-part-2",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "2003년 9월 29일 첫 100위권",
+            "2005년 4월 18일~2024년 1월 14일 연속 100위권",
+            "2002 몬테카를로 15세 데뷔 승리",
+            "609승, 롤랑가로스 은퇴"
+          ]
+        },
+        {
+          "id": "rg-preview",
+          "url": "https://www.rolandgarros.com/en-us/article/rg2025-gasquet-grateful-for-fitting-home-finale",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "'paintbrush single-handed backhand'",
+            "2002 와일드카드 데뷔, 2년 뒤 혼합복식 우승(골로빈)",
+            "2016 8강, 22번째 롤랑가로스"
+          ]
+        },
+        {
+          "id": "itf-london2012",
+          "url": "https://www.world.tennis/en/news-and-media/articles/benneteau-and-gasquet-win-doubles-bronze-at-london-2012",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "2012년 8월 4일 동메달 결정전 페레르·로페스에 7-6(4) 6-2"
+          ]
+        },
+        {
+          "id": "wimbledon-federer",
+          "url": "https://assets.wimbledon.com/archive/draws/pdfs/players/46b4b837-fdf7-4dbc-8f13-ec874d127e3b_MS.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "2007 윔블던 4강 페더러 7/5 6/3 6/4 승(가스케 12번 시드)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/diego-schwartzman",
+      "contentHash": "PENDING_HASH",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 베토 사유였던 상대 전적이 '이 4강 전까지 … 나달 기준 9승 1패'로 고쳐져 롤랑가로스 공식 기사('Nadal led their head-to-head 9-1', 경기 전 맥락)와 일치하고, 4강 뒤 10승 1패라는 계산도 맞습니다.",
+        "은퇴 경기(2025년 2월 13일 아르헨티나 오픈 16강, 페드로 마르티네스에게 2-6 2-6), 1회전 7번 시드 하리 3세트 승리, 매치 포인트 세이브와 관중 노래, 헌정 영상이 ATP 영어·스페인어 기사와 모두 맞습니다.",
+        "투어 4회 우승(이스탄불 2016·리우 2018·로스카보스 2019·부에노스아이레스 2021), 최고 8위, 2020 런던 파이널스, 메이저 36회 연속·마스터스 52회 연속 출전이 공식 기사와 일치합니다.",
+        "2020 롤랑가로스 8강 티엠전 스코어·5시간 8분·12번 시드·2020년 10월 6일, 4강 나달전 3-6 3-6 6-7(0), 2015 ATP 미디어 가이드의 생년월일·1.70m·2010 프로 전향이 원문과 같습니다.",
+        "화면 '상태' 칸과 어긋나던 낡은 문장이 삭제됐고, 은퇴 라벨 '은퇴 (2025 아르헨티나 오픈)'와 메타 제목·설명이 공식 기록과 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "growthStory '2020년 가을: 커리어의 정점' 문단 둘째 문장",
+          "reason": "'같은 기사는 … 9승 1패로 적었고(이 4강으로 10승 1패)'처럼 편집부 계산값이 기사 인용 문장 안 괄호에 들어가 있어, 기사가 10승 1패까지 적은 것처럼 읽힐 수 있다. 사실은 맞지만 출처와 편집부 계산의 경계가 흐리다.",
+          "fix": "'같은 기사는 이 4강 전까지 두 선수의 상대 전적을 나달 기준 9승 1패로 적었습니다. 이 4강 결과를 더하면 10승 1패입니다. 슈바르츠만의 1승은 한 달 전 로마에서 나왔습니다.'로 문장을 나눌 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-sf-2020",
+          "url": "https://www.rolandgarros.com/en-us/article/schwartzman-draws-only-positives-in-defeat-rg2020",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "4강 나달에 3-6 3-6 6-7(0)",
+            "'Nadal led their head-to-head 9-1'(경기 전 전적)",
+            "지난달 로마에서 나달 승리, 첫 마스터스 1000 결승, 조코비치에 패",
+            "'I like to play five sets'",
+            "2020-10-09 기사"
+          ]
+        },
+        {
+          "id": "rg-qf-2020",
+          "url": "https://www.rolandgarros.com/en-us/article/schwartzman-beats-thiem-roland-garros-2020-quarter-final",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "2020-10-06 8강 7-6(1) 5-7 6-7(6) 7-6(5) 6-2, 5시간 8분",
+            "12번 시드, 처음 그랜드슬램 4강, 메이저 여덟 번째 도전에서 첫 톱5 승"
+          ]
+        },
+        {
+          "id": "atp-es-tribute",
+          "url": "https://www.atptour.com/es/news/buenos-aires-2025-tributo-schwartzman-retiro",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "2025-02-13 octavos 마르티네스에게 6-2 6-2 패",
+            "투어 4회 우승(이스탄불 2016, 리우 2018, 로스카보스 2019, 부에노스아이레스 2021)",
+            "최고 8위, 2020 RG 4강, 2020 런던 파이널스",
+            "13살 때 1.70m 예측"
+          ]
+        },
+        {
+          "id": "atp-bsas-thu",
+          "url": "https://www.atptour.com/en/news/fonseca-coria-buenos-aires-2025-thursday",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "마지막 경기 6-2 6-2 패",
+            "1회전 7번 시드 하리 3세트 승",
+            "매치 포인트 세이브·관중 노래",
+            "센터 코트 인사·헌정 영상"
+          ]
+        },
+        {
+          "id": "atp-my-point",
+          "url": "https://www.atptour.com/en/news/diego-schwartzman-retirement-my-point",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "'my height, 170 centimetres'",
+            "50% 이상 코트 밖",
+            "'crack my opponent'",
+            "작은 몸이 역사상 가장 큰 선수들에게 힘든 순간",
+            "라파·놀레에게 2주 차 7패",
+            "이듬해 3월 부에노스아이레스 네 번째·마지막 우승",
+            "최고 8위, 아르헨티나 톱10 12명 중 한 명"
+          ]
+        },
+        {
+          "id": "atp-best2025-1",
+          "url": "https://www.atptour.com/en/news/best-of-2025-retirements-part-1",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "2014 RG부터 메이저 36회 연속",
+            "마스터스 1000 본선 52회 연속",
+            "2월 부에노스아이레스 ATP 250 은퇴",
+            "2025-12-07 기사"
+          ]
+        },
+        {
+          "id": "atp-mg-2015",
+          "url": "https://www.atptour.com/~/media/files/media-guide/2015/2015_player_bios_r_to_z_birthdays.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "1992년 8월 16일 부에노스아이레스, 5'7\"(1.70m), 오른손·투핸드, 2010년 프로 전향(앞 100,000자 범위에서 확인)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/fabio-fognini",
+      "contentHash": "PENDING_HASH",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "최고 9위, 투어 9회 우승, 유일한 마스터스 1000(2019 몬테카를로), 톱10 상대 17승, 426승 396패가 ATP 은퇴 발표 기사와 일치합니다.",
+        "2019 몬테카를로 4강 나달 승리·결승 라요비치 6-3 6-4, 9개 중 8개 클레이 우승이 대회 공식 사이트와 일치합니다.",
+        "2025 윔블던 알카라스전 스코어·4시간 37분·10연패 뒤 경기, 7월 9일 은퇴 발표가 ATP 기사와 일치합니다.",
+        "'나달 킬러' 같은 근거 없는 별칭을 빼고 기사 필자의 관찰은 관찰로 표시했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "recentForm 둘째 문단",
+          "reason": "출처 ATP 기사(2026년 2월 17일)는 'Dancing With The Stars'에 출연했다고만 적고 '이탈리아 TV 프로그램'이라고 밝히지 않음. 확인한 공식 자료로 뒷받침되지 않는 수식어.",
+          "fix": "\"이탈리아 TV 프로그램 '댄싱 위드 더 스타즈'에도 출연했다고\"를 \"'댄싱 위드 더 스타즈'(Dancing With The Stars)에 출연했다고\"로 수정."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "signatureMatch 출처 링크",
+          "reason": "렌더러가 sourceUrl을 '대회 공식 경기 기록 보기'로 표시하는데, 이 선수의 sourceUrl은 대회 기록이 아니라 ATP 뉴스 기사라 링크 라벨과 실제 출처가 어긋남.",
+          "fix": "signatureMatch.description 끝에 \"(출처: ATP 경기 기사)\"를 붙이거나, 렌더러 라벨을 '공식 경기 기사·기록 보기'로 바꿀 것."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 둘째 문단 끝",
+          "reason": "page.tsx의 RETIRED_PLAYER_STATUS로 '상태' 칸이 이미 은퇴 라벨을 보여 주는데, 본문은 아직 \"화면 위쪽의 '상태' 칸과 관계없이 이 선수는 현역이 아닙니다.\"라고 적어 화면과 어긋난 낡은 문장이 됨.",
+          "fix": "이 문장을 삭제하거나 \"화면 위쪽 '상태' 칸에도 은퇴로 표시됩니다.\"로 바꿀 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-retire",
+          "url": "https://www.atptour.com/en/news/fognini-retirement-announcement-2025",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "2025년 7월 9일 윔블던에서 은퇴 발표",
+            "최고 9위, 9회 우승, 유일한 마스터스 1000 2019 몬테카를로",
+            "톱10 상대 17승, 426-396",
+            "2015 US오픈 나달 5세트 역전승",
+            "로마 전 12개월 내 은퇴 계획, 알카라스전 뒤 앞당김"
+          ]
+        },
+        {
+          "id": "atp-alcaraz-wim",
+          "url": "https://www.atptour.com/en/news/alcaraz-fognini-wimbledon-2025-monday",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "2025년 6월 30일 센터 코트 7-5 6-7(5) 7-5 2-6 6-1, 4시간 37분, 38세"
+          ]
+        },
+        {
+          "id": "atp-wim-reaction",
+          "url": "https://www.atptour.com/en/news/fognini-wimbledon-2025-reaction",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "'I cried in the locker room'",
+            "'To finish here, I can't ask a better way'",
+            "10연패 중 출전"
+          ]
+        },
+        {
+          "id": "atp-tribute",
+          "url": "https://www.atptour.com/en/news/fognini-retirement-tribute-2025",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "2025년 7월 11일 로버트 데이비스",
+            "마술사 손감각+번개 같은 한 방",
+            "폭발적 첫 발, 포핸드 관찰",
+            "내면과의 싸움",
+            "'Sinner or saint, rebel or renegade'",
+            "피스톨레시 발언"
+          ]
+        },
+        {
+          "id": "mc-champions",
+          "url": "https://montecarlotennismasters.com/en/looking-back-at-the-past-champions/",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "2019 첫 마스터스 1000, 4강 나달·결승 라요비치",
+            "9개 중 8개 클레이"
+          ]
+        },
+        {
+          "id": "mc-lajovic",
+          "url": "https://montecarlotennismasters.com/en/lajovic-reflects-on-dream-week/",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "결승 6-3 6-4",
+            "전날 나달 스트레이트 승",
+            "커리어 최고 12위로 상승"
+          ]
+        },
+        {
+          "id": "ao-doubles",
+          "url": "https://ausopen.com/history/honour-roll/mens-doubles",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "2015 호주오픈 남자 복식 볼렐리·포니니, 에르베르·마위에 6-4 6-4"
+          ]
+        },
+        {
+          "id": "atp-best2025-2",
+          "url": "https://www.atptour.com/en/news/best-of-2025-retirements-part-2",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "2006 부에노스아이레스 투어 데뷔",
+            "2017 로마 세계 1위 머리 승리",
+            "'Winning a Slam for me was impossible.'"
+          ]
+        },
+        {
+          "id": "atp-tenerife",
+          "url": "https://www.atptour.com/en/news/fognini-tenerife-challenger-2026-feature",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "2026년 2월 17일 기사, 테네리페 챌린저 특별 방문·시범 경기",
+            "Dancing With The Stars 출연"
+          ]
+        },
+        {
+          "id": "atp-mg-2017",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2017/2017-atp-media-guide-player-bios-e-to-k.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "1987년 5월 24일 산레모, 1.78m, 오른손·투핸드"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/milos-raonic",
+      "contentHash": "PENDING_HASH",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "기존의 '아직 은퇴하지 않았다'는 오류를 2026년 1월 11일 은퇴 발표(ATP·테니스캐나다)로 바로잡았습니다.",
+        "2016 윔블던 4강 페더러전(6-3 6-7(3) 4-6 7-5 6-3, 6번 시드)과 결승 머리전(4-6 6-7(3) 6-7(2)), 2014 4강 패배가 윔블던 공식 출전 기록 PDF와 일치합니다.",
+        "캐나다 기록(8회 우승 타이, GS 8강 이상 10회, 데이비스컵 단식 17승 라로와 타이, 에이스 8,445개 역대 9위)이 테니스캐나다 기사와 일치합니다.",
+        "부상은 공식 기사 범위만 적고 진단·치료를 다루지 않는다고 명시했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory 표 '2024년 1월' 행",
+          "reason": "\"2년 가까운 부상 공백 뒤 복귀해 호주오픈에 출전했으나\"는 호주오픈이 복귀 무대였던 것처럼 읽히지만, ATP 기사는 그 경기가 복귀 뒤 '10번째 투어 레벨 경기'였다고 적음(아래 부상 섹션은 바르게 씀).",
+          "fix": "\"2년 가까운 부상 공백 뒤 복귀한 이후 투어 레벨 10번째 경기였던 호주오픈 1회전 도중 부상으로 기권\"으로 수정."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 둘째 문단 끝",
+          "reason": "page.tsx의 RETIRED_PLAYER_STATUS로 '상태' 칸이 이미 은퇴 라벨을 보여 주는데, 본문은 아직 \"화면 위쪽의 '상태' 칸과 관계없이 이 선수는 현역이 아닙니다.\"라고 적어 화면과 어긋난 낡은 문장이 됨.",
+          "fix": "이 문장을 삭제하거나 \"화면 위쪽 '상태' 칸에도 은퇴로 표시됩니다.\"로 바꿀 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-retire",
+          "url": "https://www.atptour.com/en/news/raonic-retirement-announcement-2026",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "2026년 1월 11일 X 게시 'The time has come, I am retiring from tennis'(기사 1월 12일)",
+            "8회 우승, 최고 3위·2016년 3위 마감",
+            "2016 호주오픈 4강·인디언웰스 결승·윔블던 결승·ATP 파이널스 4강",
+            "마지막 경기 2024 파리 올림픽 1회전 쾨퍼 7-6(2) 6-7(5) 6-7(1) 패",
+            "8살에 시작"
+          ]
+        },
+        {
+          "id": "tennis-canada",
+          "url": "https://www.tenniscanada.com/news/pro-tennis/2026/tennis-canada-pays-tribute-to-canadian-tennis-icon-milos-raonic-following-his-retirement-announcement",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "캐나다 남자 유일한 GS 단식 결승",
+            "캐나다 최고 단식 순위 기록",
+            "8회 우승 오제알리아심과 타이",
+            "GS 8강 이상 10회",
+            "2016 ATP 파이널스 4강 캐나다 최초",
+            "데이비스컵 단식 17승 라로와 타이",
+            "2012·2024 올림픽",
+            "'Standing at 6'5”... one of the best servers of all time'",
+            "에이스 8,445개 역대 9위",
+            "2007 국립 테니스 센터",
+            "가빈 지브 CEO 발언"
+          ]
+        },
+        {
+          "id": "wimbledon-federer",
+          "url": "https://assets.wimbledon.com/archive/draws/pdfs/players/46b4b837-fdf7-4dbc-8f13-ec874d127e3b_MS.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "2014 4강 페더러 6/4 6/4 6/4(라오니치 8번 시드)",
+            "2016 4강 페더러 3/6 7/6(3) 6/4 5/7 3/6 패(라오니치 6번 시드)"
+          ]
+        },
+        {
+          "id": "wimbledon-murray",
+          "url": "https://assets.wimbledon.com/archive/draws/pdfs/players/8f26f4bd-e448-4e10-bdc9-076cb4682324_MS.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "2016 결승 머리 6/4 7/6(3) 7/6(2) 승"
+          ]
+        },
+        {
+          "id": "atp-ao2024",
+          "url": "https://www.atptour.com/en/news/de-minaur-raonic-australian-open-2024-monday",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "2024년 1월 15일 기사, 1회전 부상 기권",
+            "near-two-year injury layoff, 복귀 뒤 10번째 투어 레벨 경기"
+          ]
+        },
+        {
+          "id": "atp-ao2024-feature",
+          "url": "https://www.atptour.com/en/news/raonic-australian-open-2024-feature",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "'I've learned now from many injuries not to rush coming back'(2024년 1월 14일)"
+          ]
+        },
+        {
+          "id": "atp-mg-2015",
+          "url": "https://www.atptour.com/~/media/files/media-guide/2015/2015_player_bios_r_to_z_birthdays.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T10:31:25+09:00",
+          "claims": [
+            "1990년 12월 27일 포드고리차, 6'5\"(1.96m), 오른손·투핸드, 2008년 프로 전향"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ]
+}

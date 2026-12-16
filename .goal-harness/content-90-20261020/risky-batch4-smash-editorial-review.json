@@ -1,0 +1,746 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-14T08:35:50+09:00",
+  "reviewStage": "risky_batch4_integrated_source",
+  "scope": "/blog/aw2-276-smash-backpedal-beginner-checklist, /blog/aw2-277-smash-backpedal-twenty-min-routine, /blog/aw2-278-smash-backpedal-level-gap, /blog/aw2-279-smash-backpedal-match-record, /blog/aw2-280-smash-backpedal-common-mistakes (round 2; content read from src/data/blog-posts-part25-overrides.js and src/data/blog-content/part25-quality-rewrites.ts in the current working tree)",
+  "sourceAccess": "Re-read myself with WebFetch on 2026-12-14 KST: NHS head injury and concussion (all 999/111/GP bullets, minor-injury care, review date 29 May 2025), NHS sprains and strains (999/A&E, 111, GP, PRICE, recovery, review 23 Apr 2024), NHS shoulder pain (GP 2, urgent 9, Do/Don't, no 999 box, review 22 May 2023, next due 22 May 2026), AAOS OrthoInfo tennis injury prevention (no review date shown), AAP HealthyChildren After a Sports Injury (updated 1/17/2024, 7 ER signs), tennis.com.au four-steps-to-the-perfect-smash (Australian Tennis Magazine 31 May 2013, no author; served from stored copy, retrieval date unknown), Tennis.com Master every stroke: Overhead (Tennis.com byline, 10 Feb 2011; checked which sentences are Rolley's), Human Kinetics Championship Tennis excerpt, USTA Ben Zaiser overhead tips, ActiveSG overhead page (Sport Singapore, author Laura Chan, no date), LTA footwork tips (Matt Smith), LTA coach-hub Kovacs iTPA movement PDF. Several fetches were stored copies. Internal /blog links checked in repo (all exist). Nothing could not be opened. No vetoes found: every list called complete matches the source in count and or/and structure except one word-level softening in the AAP list (276), no 2013 article is called official, Tennis.com is labelled non-official at every mention.",
+  "items": [
+    {
+      "route": "/blog/aw2-276-smash-backpedal-beginner-checklist",
+      "contentHash": "4d8427183496a7a093a70fa4a04f542ddc32d7c5199d6db62fba61a3620c7372",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 지적 사항(염좌 111 마지막 항목의 'or', summary의 조건, AAOS 문구, '적어도 24시간', H2의 '공식')이 모두 원문과 맞게 고쳐졌음을 확인했습니다.",
+        "NHS 머리 부상 999 14개·111 5개·GP 2개, 염좌 999 4개·111 6개·GP 1개, AAP 7개 목록을 원문과 하나씩 대조했고 개수와 '또는' 구조가 맞습니다.",
+        "999 목록 앞에 코트에서 먼저 볼 신호를 편집부 선택으로 표시해 요약하고, 스텝 비교 방법을 편집부 권고로 추가해 실용성이 좋아졌습니다.",
+        "2013년 잡지 기사, 저자 표기 없음, 휴먼 키네틱스·LTA 자료가 다루지 않는 범위까지 참고 자료에 정직하게 적었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "넘어졌거나 발목을 접질렸을 때 > 아이가 이 연습을 한다면(AAP 목록)",
+          "reason": "'빠짐없이 옮긴' 목록인데 AAP 원문 'Showing signs of broken bones, teeth or joints'를 '뼈나 치아, 관절이 다친 징후'로 옮겨 broken(부러짐)을 '다친'으로 넓혔습니다. 응급실 신호의 문턱이 원문과 달라집니다.",
+          "fix": "'뼈나 치아가 부러졌거나 관절이 다친(빠진) 징후가 있을 때'처럼 broken의 의미를 살려 옮기세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "H2 '테니스 오스트레일리아 사이트 기사와 지도서가 말하는 기본' 및 참고한 자료",
+          "reason": "핵심 기술 원칙(뒷걸음 금지, 스킵·크로스오버, 바운드 판단)의 주 근거가 저자 표기 없는 2013년 잡지 기사 하나입니다. 본문은 이를 정확히 밝혔고 '공식'이라 부르지 않지만, 같은 원칙을 현행 협회 코칭 자료로 교차 확인한 출처는 없습니다(USTA·LTA·ActiveSG는 일부만 겹침).",
+          "fix": "가능하면 현행 협회 코칭 자료(예: Tennis Australia·LTA 코치 자료)로 옆으로 돌아 물러나기 원칙을 한 번 더 확인해 출처를 보강하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "넘어졌거나 발목을 접질렸을 때 전체",
+          "reason": "초보자 기술 체크리스트 글인데 안전 섹션(999 14개 목록, 111·GP, 염좌, PRICE, AAP)이 본문의 절반 가까이를 차지해 기술 체크리스트를 다시 찾기 어렵습니다. 요약은 있으나 목록이 접혀 있지 않습니다.",
+          "fix": "전체 목록을 섹션 끝으로 두고 '코트에서 먼저 볼 신호' 요약을 표나 짧은 목록으로 섹션 첫머리에 두거나, 전체 목록을 details 요소 등으로 접으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "첫날 목표는 세 가지면 충분합니다",
+          "reason": "첫날 목표 세 가지에 '언제 다음 목표로 넘어갈지' 기준이 없고 20분 글로 넘깁니다. 체크리스트 글만 읽은 독자는 짧은 로브로 넘어가도 되는지 판단 근거가 없습니다.",
+          "fix": "각 목표 옆에 한 줄씩 편집부 권고로 넘어갈 신호(예: 콜 뒤 먼저 옆으로 돌아 있음)를 적거나 20분 글의 해당 신호를 요약하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "아이가 이 연습을 한다면, 발목을 접질렸다면",
+          "reason": "AAP 응급실 신호 7개와 NHS 염좌 111 신호 6개가 목록이 아니라 한 문장 안에 쉼표로 이어져 있어 읽고 대조하기 어렵습니다(머리 부상 999 목록은 목록으로 되어 있어 형식도 일관되지 않음).",
+          "fix": "AAP 7개와 염좌 111 6개를 머리 부상 999 목록처럼 ul 목록으로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta-2013",
+          "url": "https://tennis.com.au/news/2013/05/31/four-steps-to-the-perfect-smash",
+          "official": false,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Australian Tennis Magazine 2013-05-31, 저자 표기 없음(공식 지도 기준 아님)",
+            "옆으로 선 자세·라켓 어깨 높이",
+            "옆 스킵 또는 crossover scissors, 가장 편한 움직임",
+            "뒤로 뛰지 말기(공 뒤로 못 들어감, 오픈 스탠스로 크로스코트)",
+            "로브 난이도 읽기, 깊으면 네트로 다가가지 않기",
+            "extremely high or deep이 아니면 generally 바운드 없이",
+            "몸 앞 접촉, 서브처럼 빼지 않기, 조급해하지 않기, 라인 가까이 겨냥 금지",
+            "점프 시 뒷발 이륙·앞발 착지"
+          ]
+        },
+        {
+          "id": "hk-excerpt",
+          "url": "https://us.humankinetics.com/blogs/excerpt/how-to-execute-a-perfect-overhead-smash",
+          "official": false,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Championship Tennis(Giampaolo·Levey) 발췌",
+            "발·무릎·배꼽·어깨가 옆 펜스로 quick pivot",
+            "팔꿈치 먼저, 이어 손가락으로 공 가리키기",
+            "반대 팔은 coiling을 도움",
+            "물러나는 스텝·점프·접촉 위치는 다루지 않음"
+          ]
+        },
+        {
+          "id": "activesg",
+          "url": "https://www.activesgcircle.gov.sg/learn/tennis/how-to-execute-a-tennis-overhead",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Sport Singapore ActiveSG Circle, 날짜 없음",
+            "어깨를 옆으로 돌려 왼쪽 어깨가 네트를 향하게"
+          ]
+        },
+        {
+          "id": "lta-footwork",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/improve-your-tennis-footwork-on-court-with-these-simple-tips/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "LTA 코치 Matt Smith",
+            "sidesteps, cross-over, run 세 가지 기본 움직임",
+            "오버헤드·스매시 언급 없음"
+          ]
+        },
+        {
+          "id": "usta-zaiser",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus head tennis professional, 날짜 없음",
+            "공 뒤에 자리 잡기",
+            "반대 손 손바닥으로 머리 위·몸보다 살짝 앞에서 막기, 이후 손가락 위로 잡기",
+            "위치 잡기·풋워크 향상, 머리 위가 아니라 머리 앞에서 치기",
+            "라켓 준비·체중 이동·점프는 다루지 않음"
+          ]
+        },
+        {
+          "id": "aaos",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "cold muscles more prone to injury",
+            "jumping jacks, stationary cycling, running or walking in place 3~5분, 30초 스트레칭",
+            "good support tennis shoes to prevent ankle injuries",
+            "ball of foot 착지 피하기(아킬레스건)",
+            "서브·오버헤드에서 허리 불필요하게 젖히지 말고 무릎 굽히기",
+            "검토일 표기 없음, 코트 위 공 언급 없음"
+          ]
+        },
+        {
+          "id": "nhs-head",
+          "url": "https://www.nhs.uk/conditions/head-injury-and-concussion/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "2025-05-29 검토",
+            "999 목록 14개(원문 대조)",
+            "111 목록 5개, GP 2개",
+            "usually look after at home, adult at least first 24 hours",
+            "A&E에 직접 운전해 가지 않기"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "2024-04-23 검토",
+            "999 or A&E 4개와 Do not drive",
+            "111 목록 6개(마지막: very high temperature, or feel hot, cold or shivery)",
+            "GP 1개",
+            "PRICE 2~3일, ice up to 20 min every 2~3 h",
+            "2주, 최대 8주 격한 운동 피하기, 심하면 몇 달"
+          ]
+        },
+        {
+          "id": "aap-healthychildren",
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "2024-01-17 갱신, AAP Council on Sports Medicine and Fitness",
+            "응급실 신호 7개(Showing signs of broken bones, teeth or joints 포함)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-277-smash-backpedal-twenty-min-routine",
+      "contentHash": "de6e2ff29c43020d54db14278d7ac33d7230a38c841c33202b0785caf55589be",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 지적 사항(FAQ의 '대체로'와 편집부 해석 표시, 11~16분 행 근거 분리, '몸이 먼저 옆으로 돌아갑니다' 표현)이 모두 반영됐음을 확인했습니다.",
+        "각 H3 구간마다 '이런 모습이면 앞 구간으로'를 편집부 권고로 덧붙여 되돌아갈 기준이 생겼습니다.",
+        "AAOS 데우기(점핑잭·실내 자전거·제자리 걷기·달리기 3~5분, 30초 스트레칭)와 TA 기사(조급해하지 않기 제외한 핵심), USTA 자이저 코치 연습 설명이 원문과 일치합니다.",
+        "시간 배분과 신호가 편집부 예시임을 표 캡션과 끝 문단에서 분명히 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "highlight, FAQ '깊은 로브 구간에서 자꾸 몸이 뒤로 쏠립니다'",
+          "reason": "highlight의 '콜을 듣자마자 몸이 옆으로 돌 때 공을 쳐도 늦지 않습니다'와 FAQ 첫 문장 '그 로브는 한 번 튀긴 뒤 치는 쪽을 고르세요', 마지막 문장 '첫 스텝을 더 일찍 떼는 데 집중하세요'는 출처에 없는 판단인데 편집부 표시 없이 단정형으로 쓰여 출처의 말처럼 읽힙니다.",
+          "fix": "highlight와 해당 FAQ 문장 끝에 '(편집부 권고)'를 붙이거나 '편집부는 ...를 권합니다'로 바꾸세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "도입부, 구간별 놓치기 쉬운 점 전반",
+          "reason": "핵심 기술 원칙(뒷걸음 금지, 스킵·크로스오버, 바운드 판단)의 주 근거가 저자 표기 없는 2013년 잡지 기사 하나입니다. 본문은 이를 정확히 밝혔고 '공식'이라 부르지 않지만, 같은 원칙을 현행 협회 코칭 자료로 교차 확인한 출처는 없습니다(USTA·LTA·ActiveSG는 일부만 겹침).",
+          "fix": "가능하면 현행 협회 코칭 자료(예: Tennis Australia·LTA 코치 자료)로 옆으로 돌아 물러나기 원칙을 한 번 더 확인해 출처를 보강하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "짧은 로브와 깊은 로브: 세기보다 자리 (새로 추가된 바운드 선택 단서)",
+          "reason": "새 단서 '공이 머리 위나 뒤로 넘어갈 것 같을 때 바운드를 고르세요'는 같은 TA 기사의 '로브가 몸 뒤로 넘어가면 뒷발로 뛰어 앞발로 착지'와 상황이 겹칩니다. 이 글에서는 점프를 다루지 않는다는 전제가 적혀 있지 않아 독자가 두 지시 중 무엇을 따를지 헷갈릴 수 있습니다.",
+          "fix": "'이 20분 연습에서는 점프를 하지 않으므로(편집부 권고) 뒤로 넘어갈 공은 바운드를 고르고, 점프는 단계별 글을 보세요'처럼 전제와 링크를 한 줄 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "20분 연습 예시 표",
+          "reason": "구간별로 로브를 몇 개 받고 언제 쉬는지(공 공급 간격, 휴식) 예시가 없어 파트너가 실제 운영할 때 속도를 정하기 어렵습니다.",
+          "fix": "편집부 예시로 '로브 5~6개마다 짧게 쉬기'처럼 공급 간격과 휴식 예시를 표 아래 한 줄로 덧붙이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "공 없이 물러나기: 이동 방법은 하나만",
+          "reason": "276에서는 '다리를 엇갈려 딛는 크로스오버 스텝(원문 표현은 scissors)'으로 풀었는데 이 글은 여전히 '크로스오버 가위 스텝'이라는 직역을 써 시리즈 안에서 용어가 통일되지 않습니다.",
+          "fix": "'크로스오버 스텝'으로 통일하고 필요하면 276과 같은 풀이를 쓰세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta-2013",
+          "url": "https://tennis.com.au/news/2013/05/31/four-steps-to-the-perfect-smash",
+          "official": false,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Australian Tennis Magazine 2013-05-31, 저자 표기 없음(공식 지도 기준 아님)",
+            "옆으로 선 자세·라켓 어깨 높이",
+            "옆 스킵 또는 crossover scissors, 가장 편한 움직임",
+            "뒤로 뛰지 말기(공 뒤로 못 들어감, 오픈 스탠스로 크로스코트)",
+            "로브 난이도 읽기, 깊으면 네트로 다가가지 않기",
+            "extremely high or deep이 아니면 generally 바운드 없이",
+            "몸 앞 접촉, 서브처럼 빼지 않기, 조급해하지 않기, 라인 가까이 겨냥 금지",
+            "점프 시 뒷발 이륙·앞발 착지"
+          ]
+        },
+        {
+          "id": "usta-zaiser",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus head tennis professional, 날짜 없음",
+            "공 뒤에 자리 잡기",
+            "반대 손 손바닥으로 머리 위·몸보다 살짝 앞에서 막기, 이후 손가락 위로 잡기",
+            "위치 잡기·풋워크 향상, 머리 위가 아니라 머리 앞에서 치기",
+            "라켓 준비·체중 이동·점프는 다루지 않음"
+          ]
+        },
+        {
+          "id": "aaos",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "cold muscles more prone to injury",
+            "jumping jacks, stationary cycling, running or walking in place 3~5분, 30초 스트레칭",
+            "good support tennis shoes to prevent ankle injuries",
+            "ball of foot 착지 피하기(아킬레스건)",
+            "서브·오버헤드에서 허리 불필요하게 젖히지 말고 무릎 굽히기",
+            "검토일 표기 없음, 코트 위 공 언급 없음"
+          ]
+        },
+        {
+          "id": "nhs-head",
+          "url": "https://www.nhs.uk/conditions/head-injury-and-concussion/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "2025-05-29 검토",
+            "999 목록 14개(원문 대조)",
+            "111 목록 5개, GP 2개",
+            "usually look after at home, adult at least first 24 hours",
+            "A&E에 직접 운전해 가지 않기"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "2024-04-23 검토",
+            "999 or A&E 4개와 Do not drive",
+            "111 목록 6개(마지막: very high temperature, or feel hot, cold or shivery)",
+            "GP 1개",
+            "PRICE 2~3일, ice up to 20 min every 2~3 h",
+            "2주, 최대 8주 격한 운동 피하기, 심하면 몇 달"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-278-smash-backpedal-level-gap",
+      "contentHash": "644abfd81f7268c05861979225a6c16fd67677420e4641e08aaf58db7138c53f",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Tennis.com 문장을 기사 서술로 바르게 귀속하고, 표·본문·참고 자료 모두에서 비공식 매체 기사임을 밝혔음을 원문과 대조해 확인했습니다.",
+        "Kovacs 슬라이드의 드롭스텝 정의('greater room to setup' 포함)와 감속 문구, 오버헤드를 다루지 않는 한계를 정확히 옮기고 적용은 편집부 적용으로 표시했습니다.",
+        "판정 방법(파트너·코치 관찰, 두세 번의 연습)과 멈추기·재진입 3단계 순서가 편집부 권고로 추가되어 1차 지적이 해소됐습니다.",
+        "착지에 관한 공식 지도가 없다는 점을 밝히고 코치 확인을 권해 근거의 범위를 넘지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "비교 표 '첫 동작' 행",
+          "reason": "익숙해진 단계 칸의 '공이 뜨는 순간 콜 없이도 옆으로 돌아 있습니다'는 단계 구분에 따른 편집부 판단인데, 근거 열이 'TA 기사, 휴먼 키네틱스 발췌'만 적혀 두 자료가 이 진행을 말하는 것처럼 읽힙니다(두 자료는 옆으로 돌기·quick pivot만 말함). '점프' 행처럼 편집부 표시가 필요합니다.",
+          "fix": "근거 열을 '테니스 오스트레일리아 기사·휴먼 키네틱스 발췌(옆으로 돌기), 단계별 차이는 편집부 권고'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "처음 배우는 단계, 비교 표 근거 열",
+          "reason": "핵심 기술 원칙(뒷걸음 금지, 스킵·크로스오버, 바운드 판단)의 주 근거가 저자 표기 없는 2013년 잡지 기사 하나입니다. 본문은 이를 정확히 밝혔고 '공식'이라 부르지 않지만, 같은 원칙을 현행 협회 코칭 자료로 교차 확인한 출처는 없습니다(USTA·LTA·ActiveSG는 일부만 겹침).",
+          "fix": "가능하면 현행 협회 코칭 자료(예: Tennis Australia·LTA 코치 자료)로 옆으로 돌아 물러나기 원칙을 한 번 더 확인해 출처를 보강하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "다음 단계로 넘어가도 될까",
+          "reason": "판정 기준이 '대부분의 공에서'로 남아 있어 파트너가 무엇을 기준으로 '된다'고 말할지 여전히 모호합니다.",
+          "fix": "편집부 예시로 '10개 중 7~8개'처럼 숫자 예시를 주고 공식 기준이 아님을 함께 밝히세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "익숙해진 단계: 드롭스텝과 크로스오버",
+          "reason": "로브 깊이에 따라 드롭스텝과 크로스오버를 어떻게 고르는지(어느 깊이부터 드롭스텝인지) 관찰 단서가 없어 표의 '깊이에 따라 고릅니다'가 구체화되지 않습니다.",
+          "fix": "편집부 권고로 '두세 걸음 이상 물러나야 하는 로브는 드롭스텝으로 시작' 같은 판단 단서를 한 줄 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "비교 표 '물러나는 방법' 행 근거 열",
+          "reason": "근거 칸 한 셀에 세 출처와 해석 범위가 괄호로 이어져 표 셀이 길고 읽기 어렵습니다.",
+          "fix": "표에는 짧은 출처 약칭만 두고 '드롭스텝의 오버헤드 적용은 편집부'라는 설명은 캡션이나 본문으로 옮기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta-2013",
+          "url": "https://tennis.com.au/news/2013/05/31/four-steps-to-the-perfect-smash",
+          "official": false,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Australian Tennis Magazine 2013-05-31, 저자 표기 없음(공식 지도 기준 아님)",
+            "옆으로 선 자세·라켓 어깨 높이",
+            "옆 스킵 또는 crossover scissors, 가장 편한 움직임",
+            "뒤로 뛰지 말기(공 뒤로 못 들어감, 오픈 스탠스로 크로스코트)",
+            "로브 난이도 읽기, 깊으면 네트로 다가가지 않기",
+            "extremely high or deep이 아니면 generally 바운드 없이",
+            "몸 앞 접촉, 서브처럼 빼지 않기, 조급해하지 않기, 라인 가까이 겨냥 금지",
+            "점프 시 뒷발 이륙·앞발 착지"
+          ]
+        },
+        {
+          "id": "hk-excerpt",
+          "url": "https://us.humankinetics.com/blogs/excerpt/how-to-execute-a-perfect-overhead-smash",
+          "official": false,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Championship Tennis(Giampaolo·Levey) 발췌",
+            "발·무릎·배꼽·어깨가 옆 펜스로 quick pivot",
+            "팔꿈치 먼저, 이어 손가락으로 공 가리키기",
+            "반대 팔은 coiling을 도움",
+            "물러나는 스텝·점프·접촉 위치는 다루지 않음"
+          ]
+        },
+        {
+          "id": "usta-zaiser",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus head tennis professional, 날짜 없음",
+            "공 뒤에 자리 잡기",
+            "반대 손 손바닥으로 머리 위·몸보다 살짝 앞에서 막기, 이후 손가락 위로 잡기",
+            "위치 잡기·풋워크 향상, 머리 위가 아니라 머리 앞에서 치기",
+            "라켓 준비·체중 이동·점프는 다루지 않음"
+          ]
+        },
+        {
+          "id": "lta-kovacs",
+          "url": "https://www.lta.org.uk/siteassets/coach-hub/resources/off-court/mark-kovacs-movement.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "iTPA 브랜딩, Mark Kovacs, 날짜 없음",
+            "드롭스텝 정의(dominant leg behind, hip turn, arc, greater room to setup)",
+            "감속: groundstrokes·volleys 준비·회복, 서브 착지; Poor deceleration = increased chance of injury",
+            "오버헤드·로브 언급 없음"
+          ]
+        },
+        {
+          "id": "tenniscom-2011",
+          "url": "https://www.tennis.com/news/articles/master-every-stroke-overhead",
+          "official": false,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Tennis.com 바이라인, 2011-02-10",
+            "크로스오버로 자리 잡고 step into the shot(기사 서술)",
+            "스윙 때 체중 앞으로(기사 서술)",
+            "라켓을 등 뒤로 늘어뜨린 채 뛰지 말기(기사 서술)",
+            "어깨를 너무 일찍 열지 말기(기사 서술)",
+            "상대가 등을 조금 보게(롤리 귀속)"
+          ]
+        },
+        {
+          "id": "aaos",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "cold muscles more prone to injury",
+            "jumping jacks, stationary cycling, running or walking in place 3~5분, 30초 스트레칭",
+            "good support tennis shoes to prevent ankle injuries",
+            "ball of foot 착지 피하기(아킬레스건)",
+            "서브·오버헤드에서 허리 불필요하게 젖히지 말고 무릎 굽히기",
+            "검토일 표기 없음, 코트 위 공 언급 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-279-smash-backpedal-match-record",
+      "contentHash": "982cd38a23a631537b07d2fdf3240500f0a100412d45dfc243ba554e431ba77b",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 어깨 통증 GP 2개·urgent 9개 목록을 원문과 대조했고, FAQ와 summary의 '갑자기 또는 매우 심하게'가 원문 'sudden or very bad'와 맞게 고쳐졌습니다.",
+        "NHS 어깨 페이지의 다음 검토 예정일(2026-05-22)이 지났다는 점과 999 목록이 없다는 점을 정직하게 밝혔습니다.",
+        "복사용 한 줄 양식과 몸 상태 칸 범위 한정(무릎·허리·발목은 판단하지 말고 상담)을 추가해 1차 지적을 해소했습니다.",
+        "가상 예시를 실제 통계가 아니라고 밝히고, 결론을 먼저 쓰고 한계를 따로 적어 과잉 해석을 막았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입부 첫 문단",
+          "reason": "'테니스 오스트레일리아 사이트의 스매시 기사와 USTA 코치 팁은 ... 옆으로 돌아 물러나고, 아주 높거나 깊은 로브는 바운드시킬 수 있으며, 머리 앞에서 맞히라고 설명합니다'는 두 자료를 한데 묶어, USTA 팁도 옆으로 돌기·바운드를 말하는 것처럼 읽힙니다(USTA는 공 뒤에 자리 잡기와 머리 앞 타점만 다룸). 다음 문단에서 나눠 설명하지만 첫 문장의 귀속이 넓습니다.",
+          "fix": "'테니스 오스트레일리아 사이트 기사는 옆으로 돌아 물러나고 아주 높거나 깊으면 바운드를, USTA 코치 팁은 머리 앞에서 치기를 말합니다'로 나누세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "기록표 '왜 이 칸인가' 열과 도입부",
+          "reason": "핵심 기술 원칙(뒷걸음 금지, 스킵·크로스오버, 바운드 판단)의 주 근거가 저자 표기 없는 2013년 잡지 기사 하나입니다. 본문은 이를 정확히 밝혔고 '공식'이라 부르지 않지만, 같은 원칙을 현행 협회 코칭 자료로 교차 확인한 출처는 없습니다(USTA·LTA·ActiveSG는 일부만 겹침).",
+          "fix": "가능하면 현행 협회 코칭 자료(예: Tennis Australia·LTA 코치 자료)로 옆으로 돌아 물러나기 원칙을 한 번 더 확인해 출처를 보강하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "기록을 다음 연습으로 바꾸는 규칙 1번",
+          "reason": "'같은 패턴이 다음 경기에도 나오는지 먼저 봅니다'라고만 해 몇 경기, 몇 줄이면 패턴으로 볼지 판단 기준이 없습니다.",
+          "fix": "편집부 예시로 '두 경기 이상에서 같은 칸 값이 두 번 이상'처럼 기준을 한 줄 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "한 줄 양식",
+          "reason": "새로 추가한 양식의 '결과: ____'는 기록표의 결과 선택지(득점/랠리 이어짐/네트/아웃)를 반영하지 않고, 몸 상태 칸도 빈칸이라 위 표와 값이 달라질 수 있습니다.",
+          "fix": "양식의 결과·몸 상태 칸에도 표와 같은 선택지를 넣으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "기록표 caption",
+          "reason": "캡션은 '근거 열에 출처 표시'라고 하지만 실제 열 이름은 '왜 이 칸인가'여서 캡션과 표 구조가 어긋납니다.",
+          "fix": "캡션을 '왜 이 칸인가 열에 출처 표시'로 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta-2013",
+          "url": "https://tennis.com.au/news/2013/05/31/four-steps-to-the-perfect-smash",
+          "official": false,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Australian Tennis Magazine 2013-05-31, 저자 표기 없음(공식 지도 기준 아님)",
+            "옆으로 선 자세·라켓 어깨 높이",
+            "옆 스킵 또는 crossover scissors, 가장 편한 움직임",
+            "뒤로 뛰지 말기(공 뒤로 못 들어감, 오픈 스탠스로 크로스코트)",
+            "로브 난이도 읽기, 깊으면 네트로 다가가지 않기",
+            "extremely high or deep이 아니면 generally 바운드 없이",
+            "몸 앞 접촉, 서브처럼 빼지 않기, 조급해하지 않기, 라인 가까이 겨냥 금지",
+            "점프 시 뒷발 이륙·앞발 착지"
+          ]
+        },
+        {
+          "id": "usta-zaiser",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus head tennis professional, 날짜 없음",
+            "공 뒤에 자리 잡기",
+            "반대 손 손바닥으로 머리 위·몸보다 살짝 앞에서 막기, 이후 손가락 위로 잡기",
+            "위치 잡기·풋워크 향상, 머리 위가 아니라 머리 앞에서 치기",
+            "라켓 준비·체중 이동·점프는 다루지 않음"
+          ]
+        },
+        {
+          "id": "nhs-shoulder",
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "2023-05-22 검토, 다음 검토 2026-05-22(경과)",
+            "GP 2개",
+            "urgent GP/111 9개(sudden or very bad 등)",
+            "Do/Don't 목록",
+            "999 박스 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-280-smash-backpedal-common-mistakes",
+      "contentHash": "039ac626d5a5284591068453078b4b18f90619d20189835521850a89e955a40c",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Tennis.com 문장 귀속(롤리의 말은 '등을 조금 보게'뿐, 나머지는 기사 서술)이 3번·6번·참고 자료에서 원문과 맞게 고쳐졌고 비공식 매체임이 모든 곳에 표시됐습니다.",
+        "도입부에서 근거 범위를 정확히 밝혀(저자 표기 없는 잡지 기사, 6번은 매체 기사만 근거) 1차 지적을 해소했습니다.",
+        "TA 기사의 '포인트를 끝내는 것이 우선이라도 조급해하지 말라'를 원문에서 확인했고, 휴먼 키네틱스의 반대 팔 coiling 역할도 정확히 추가됐습니다.",
+        "9번을 머리·발목·어깨 세 항목 목록으로 나눠 읽기 쉬워졌습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "치기 직전 6번 마지막 문장",
+          "reason": "'매체 기사의 지도자 설명이므로'라고 해 6번 전체(어깨를 일찍 열지 말라 포함)를 지도자 롤리의 설명으로 다시 묶었습니다. 원문에서 롤리에게 귀속된 것은 '상대가 등을 조금 보게'뿐이고 '어깨를 너무 일찍 열지 말라'는 기사 서술입니다.",
+          "fix": "'매체 기사의 설명이므로 내 동작에 맞는지는 코치에게 확인받으세요'로 고치세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "한눈에 보는 표 8번 '바로잡는 법'",
+          "reason": "AAOS 원문은 'Avoid landing on the ball of your foot'인데 표는 '발 앞부분으로만 착지하지 않습니다'로 '만'을 넣어 지시를 약하게 바꿨습니다(본문 8번은 '피하라'로 정확).",
+          "fix": "'발 앞부분(볼)으로 착지하지 않습니다'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "excerpt(메타데이터), 참고한 자료",
+          "reason": "핵심 근거가 저자 표기 없는 2013년 잡지 기사이고, excerpt는 'Tennis Australia·USTA·AAOS·NHS 자료로'라고만 써 잡지 기사를 협회 자료처럼 읽히게 하며 휴먼 키네틱스·비공식 Tennis.com 사용은 드러내지 않습니다.",
+          "fix": "excerpt를 '테니스 오스트레일리아 사이트 기사·USTA·AAOS·NHS 등'으로 바꾸고, 가능하면 현행 협회 코칭 자료로 교차 확인하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "한눈에 보는 표 9번 '스스로 알아챌 신호'",
+          "reason": "'기록표 몸 상태 칸에 넘어짐이 적혀 있습니다'는 넘어진 뒤 계속 치는 실수를 그 자리에서 알아챌 신호가 아니라 사후 기록이어서 자기 진단 신호로 쓸 수 없습니다.",
+          "fix": "'넘어진 뒤 아프지 않다며 바로 다음 공을 기다리고 있다'처럼 그 자리에서 알아챌 신호로 바꾸세요(편집부 권고)."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "몸을 지키는 판단 8번",
+          "reason": "'아주 높거나 깊은 로브'를 그 자리에서 어떻게 알아볼지 관찰 단서가 없습니다(20분 글에는 단서가 있음).",
+          "fix": "20분 글의 단서(물러나도 공이 머리 앞에 오지 않을 것 같으면 바운드, 편집부 권고)를 한 줄 옮기거나 링크하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "한눈에 보는 표 caption",
+          "reason": "캡션 괄호 안에 묶음·순서·신호·근거 열 설명이 길게 이어져 표 제목이 무겁고, 본문 '몸을 감는(꼬는)'처럼 괄호 병기가 반복됩니다.",
+          "fix": "캡션은 짧게 두고 편집부·출처 구분 설명은 표 아래 한 문장으로 옮기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta-2013",
+          "url": "https://tennis.com.au/news/2013/05/31/four-steps-to-the-perfect-smash",
+          "official": false,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Australian Tennis Magazine 2013-05-31, 저자 표기 없음(공식 지도 기준 아님)",
+            "옆으로 선 자세·라켓 어깨 높이",
+            "옆 스킵 또는 crossover scissors, 가장 편한 움직임",
+            "뒤로 뛰지 말기(공 뒤로 못 들어감, 오픈 스탠스로 크로스코트)",
+            "로브 난이도 읽기, 깊으면 네트로 다가가지 않기",
+            "extremely high or deep이 아니면 generally 바운드 없이",
+            "몸 앞 접촉, 서브처럼 빼지 않기, 조급해하지 않기, 라인 가까이 겨냥 금지",
+            "점프 시 뒷발 이륙·앞발 착지"
+          ]
+        },
+        {
+          "id": "tenniscom-2011",
+          "url": "https://www.tennis.com/news/articles/master-every-stroke-overhead",
+          "official": false,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Tennis.com 바이라인, 2011-02-10",
+            "크로스오버로 자리 잡고 step into the shot(기사 서술)",
+            "스윙 때 체중 앞으로(기사 서술)",
+            "라켓을 등 뒤로 늘어뜨린 채 뛰지 말기(기사 서술)",
+            "어깨를 너무 일찍 열지 말기(기사 서술)",
+            "상대가 등을 조금 보게(롤리 귀속)"
+          ]
+        },
+        {
+          "id": "hk-excerpt",
+          "url": "https://us.humankinetics.com/blogs/excerpt/how-to-execute-a-perfect-overhead-smash",
+          "official": false,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Championship Tennis(Giampaolo·Levey) 발췌",
+            "발·무릎·배꼽·어깨가 옆 펜스로 quick pivot",
+            "팔꿈치 먼저, 이어 손가락으로 공 가리키기",
+            "반대 팔은 coiling을 도움",
+            "물러나는 스텝·점프·접촉 위치는 다루지 않음"
+          ]
+        },
+        {
+          "id": "usta-zaiser",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus head tennis professional, 날짜 없음",
+            "공 뒤에 자리 잡기",
+            "반대 손 손바닥으로 머리 위·몸보다 살짝 앞에서 막기, 이후 손가락 위로 잡기",
+            "위치 잡기·풋워크 향상, 머리 위가 아니라 머리 앞에서 치기",
+            "라켓 준비·체중 이동·점프는 다루지 않음"
+          ]
+        },
+        {
+          "id": "aaos",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "cold muscles more prone to injury",
+            "jumping jacks, stationary cycling, running or walking in place 3~5분, 30초 스트레칭",
+            "good support tennis shoes to prevent ankle injuries",
+            "ball of foot 착지 피하기(아킬레스건)",
+            "서브·오버헤드에서 허리 불필요하게 젖히지 말고 무릎 굽히기",
+            "검토일 표기 없음, 코트 위 공 언급 없음"
+          ]
+        },
+        {
+          "id": "nhs-head",
+          "url": "https://www.nhs.uk/conditions/head-injury-and-concussion/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "2025-05-29 검토",
+            "999 목록 14개(원문 대조)",
+            "111 목록 5개, GP 2개",
+            "usually look after at home, adult at least first 24 hours",
+            "A&E에 직접 운전해 가지 않기"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "2024-04-23 검토",
+            "999 or A&E 4개와 Do not drive",
+            "111 목록 6개(마지막: very high temperature, or feel hot, cold or shivery)",
+            "GP 1개",
+            "PRICE 2~3일, ice up to 20 min every 2~3 h",
+            "2주, 최대 8주 격한 운동 피하기, 심하면 몇 달"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-14T08:35:50+09:00",
+  "postReviewEdits": [
+    {
+      "route": "/blog/aw2-276-smash-backpedal-beginner-checklist",
+      "change": "AAP 응급실 목록의 'signs of broken bones, teeth or joints' 번역을 검수자 지적대로 '다친'에서 '부러진'으로 고침. 점수와 감점은 그대로 둠."
+    },
+    {
+      "route": "/blog/aw2-280-smash-backpedal-common-mistakes",
+      "change": "8번 행 '발 앞부분으로만 착지하지 않습니다'에서 검수자 지적대로 '만'을 빼 AAOS 'avoid landing on the ball of your foot'에 맞춤. 점수와 감점은 그대로 둠."
+    },
+    {
+      "route": "/blog/aw2-278-smash-backpedal-level-gap",
+      "change": "같은 AAOS 착지 문장에서 '발 앞부분으로만 내려앉지'의 '만'을 빼 280과 같은 기준으로 맞춤(검수자가 280에서 지적한 것과 같은 문제). 점수와 감점은 그대로 둠."
+    }
+  ]
+}

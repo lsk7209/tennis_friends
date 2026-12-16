@@ -1,0 +1,579 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-14T08:35:00+09:00",
+  "reviewStage": "risky_batch4_integrated_source",
+  "scope": "2차 검토(수정본): /blog/aw2-271-volley-wrist-fix-beginner-checklist, /blog/aw2-272-volley-wrist-fix-twenty-min-routine, /blog/aw2-273-volley-wrist-fix-level-gap, /blog/aw2-274-volley-wrist-fix-match-record, /blog/aw2-275-volley-wrist-fix-common-mistakes (src/data/blog-posts-part25-overrides.js 메타데이터, src/data/blog-content/part25-quality-rewrites.ts 본문·summary·highlight·faq)",
+  "sourceAccess": "2026-12-14(KST) WebFetch로 직접 다시 읽음: NHS Wrist pain(5 Nov 2025 검토, GP 7항목·111 7항목·자가관리·자가진단 금지 문장 대조), NHS Tennis elbow(31 May 2024 검토, 응급 섹션 없음), AAOS Wrist Sprains·Tennis Elbow·Tennis Injury Prevention(세 페이지 모두 검토일 표시 없음), Better Health Tennis - preventing injury(30-08-2013 검토), USTA Tennis 101 Perfecting the Volley(Elliott Pettit of USTA Player Development, 2017-01-01), USTA Florida Mastering The Volley(Jaret Kappelman, 2022-09-30, 역할·소개 없음), LTA How to improve your tennis volleys(LTA expert coach Matt Smith, continental 단어 없음), Tennis Australia Coach Development Technical Fundamentals 2013 PDF(빨강·주황·초록·노랑 단계별 포·백핸드 발리 항목 전부), ITF CSSR 91 Hopper & Rhoades 2023(Table 1 발리 항목과 본문 jab/chop·타점 높이 문장), USTA Player Development Technique: Stroke Fundamentals. 모두 열림. 일부는 캐시 사본으로 제공됨. 내부 링크(/blog/aw2-271~274)는 저장소 part12와 part25 overrides에 존재하며 링크하는 글보다 앞선 scheduledAt을 가짐. 표는 모두 caption과 th scope를 갖춤.",
+  "items": [
+    {
+      "route": "/blog/aw2-271-volley-wrist-fix-beginner-checklist",
+      "contentHash": "d8fef979edb3a64fc705d533110f41ffeb2c96c6a582bfd5f2fd1118646ca719",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 손목 통증 GP 7항목과 NHS 111 7항목을 원문과 하나씩 대조했고, '또는' 구조와 '골절이나 감염의 신호' 문장까지 빠짐없이 옮겼습니다.",
+        "1차 지적(주황·초록 단계 구분, 장작 패는 그립 해석 표시, AAOS 검토일 표시 없음, 우선순위 순서, 항목별 손목 영향)이 모두 반영됐고 새 문장도 편집부 해석으로 표시됐습니다.",
+        "USTA 페팃의 squeeze and freeze와 USTA 플로리다의 relaxed grip을 '기다릴 때와 맞는 순간'으로 나눠 읽은 정리가 원문과 맞고, 직접 인용도 원문 그대로입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "참고한 자료 Tennis Australia 항목",
+          "reason": "'콘티넨탈 그립은 모든 단계'라고 요약했지만, 빨간 공 단계 원문은 'Grip: #3 Eastern forehand grip to a #2 Continental grip'(백핸드는 #1 Eastern backhand에서)로 이스턴 그립에서 콘티넨탈로 옮겨 가는 목표입니다. 273번 글은 이를 정확히 적었는데 이 글의 요약은 넓습니다.",
+          "fix": "'콘티넨탈 그립(빨간 공은 이스턴에서 콘티넨탈로 옮겨 가기, 주황 공부터 콘티넨탈)'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 USTA Florida 항목",
+          "reason": "USTA 플로리다 글을 'USTA 지부의 코치 기고 글'로 소개했지만, 원문 바이라인은 'Jaret Kappelman | September 30, 2022'뿐이고 글쓴이의 코치 역할이나 소개 문구가 없습니다. 본문은 글쓴이가 주니어 선수로서 배운 경험을 말할 뿐입니다. 출처 성격 규정이 확인되지 않습니다.",
+          "fix": "'USTA 플로리다 지부 웹사이트 게재 글(글쓴이 역할 표시 없음)'으로 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "'손목 고정'은… 둘째 문단, 표 1행",
+          "reason": "수정으로 정확도는 올라갔지만 출처·영문 병기·편집부 해석 표시가 한 문장에 겹쳐 둘째 문단과 표 1행이 여전히 길고 무겁습니다.",
+          "fix": "영문 원문 병기는 한 번만 두고, 표 1행의 'LTA는 콘티넨탈이라는 말을 쓰지 않습니다…' 두 문장은 표 아래 각주로 옮기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta",
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "주황·초록 단계 Wrist and forearm remain stable·Racquet head above the wrist, 노랑 단계 Wrist and forearm stable만",
+            "빨간 공 블록 발리·Step forward·이스턴→콘티넨탈",
+            "Racquet face is vertical through the contact zone"
+          ]
+        },
+        {
+          "id": "usta",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--volleys.html",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "콘티넨탈 그립, 몸 옆에서 맞히기, fly swatter, squeeze and freeze, trying to do too much"
+          ]
+        },
+        {
+          "id": "ustafl",
+          "url": "https://www.usta.com/en/home/stay-current/florida/inside-florida-tennis--mastering-the-volley.html",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "As junior players… soft hands, relaxed grip, and no white knuckles",
+            "손가락으로만 쥐기",
+            "네트 가까이에서 10개, 한 걸음씩 물러나 서비스 라인까지",
+            "작성자 역할 표기 없음"
+          ]
+        },
+        {
+          "id": "lta",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-improve-your-tennis-volleys/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "chopper grip V자, 같은 그립으로 양쪽 발리, continental 단어 없음",
+            "가슴 앞 높이, no swing·block·punch·high-five, 몸 앞, strings always facing target, 네트 거리"
+          ]
+        },
+        {
+          "id": "nhsw",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "GP 7항목·111 7항목 전체와 or 표현",
+            "골절·감염 신호 문장",
+            "자가관리(얼음 20분/2~3시간, 2~3일 열 피하기, 세게 쥐지 않기)",
+            "Do not try to diagnose the cause yourself"
+          ]
+        },
+        {
+          "id": "nhse",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "팔꿈치 바깥 통증, 쥐거나 손목 움직일 때 악화, 손목·아래팔 반복 비틀기와 테니스",
+            "적어도 2주 뒤 GP, 응급 섹션 없음"
+          ]
+        },
+        {
+          "id": "aaosw",
+          "url": "https://www.orthoinfo.org/diseases--conditions/wrist-sprains",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "뻗은 손으로 넘어짐, 48시간(2 full days), 심한 부상 의심 시 빠른 진료, 날짜 표시 없음"
+          ]
+        },
+        {
+          "id": "aaose",
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "라켓 종목 기술·장비 위험 요인, 장비 점검 권유, 날짜 표시 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-272-volley-wrist-fix-twenty-min-routine",
+      "contentHash": "3d6a74ddc58016d51f55483a525ec8fdad2a040667bfa80bc94548683d5122bb",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "손목 응급 신호와 GP 기준 일부를 '예를 들어', '7가지 가운데 일부'로 표시해 부분 목록임을 분명히 했고, 국내 적용은 원문에 없는 편집부 권고로 구분했습니다.",
+        "회차 간 진행 기준(앞 두 단계가 이어지고 다음 날 통증이 없으면 8~13분 단계부터)이 편집부 예시로 추가돼 반복 연습에 바로 쓸 수 있습니다.",
+        "AAOS 워밍업·30초 스트레칭, Better Health의 '즉시 멈추고 완전히 회복할 때까지 치지 않기'를 원문대로 옮겼고, Better Health 검토일이 오래됐다는 점도 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "순서를 정한 기준 세 가지 셋째 항목",
+          "reason": "'막는 발리에서 한 걸음 내딛는 발리로 넘어갑니다'를 테니스 오스트레일리아 순서로 제시했지만, 원문 빨간 공 단계에도 이미 'Step forward into the volley'가 블록 발리와 함께 들어 있습니다. 블록 다음에 내딛기라는 순서는 자료가 정한 것이 아니라 편집부 배열입니다(도입부는 '단계의 순서는 공식 자료에서 가져왔다'고 함).",
+          "fix": "'빨간 공 단계부터 블록 발리와 앞으로 한 걸음을 함께 두고, 주황 공 단계부터 반대발로 공 쪽에 내딛기를 더합니다. 표에서 내딛는 발리를 뒤에 둔 것은 편집부 배열입니다'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 USTA Florida 항목",
+          "reason": "USTA 플로리다 글을 'USTA 지부의 코치 기고 글'로 소개했지만, 원문 바이라인은 'Jaret Kappelman | September 30, 2022'뿐이고 글쓴이의 코치 역할이나 소개 문구가 없습니다. 본문은 글쓴이가 주니어 선수로서 배운 경험을 말할 뿐입니다. 출처 성격 규정이 확인되지 않습니다.",
+          "fix": "'USTA 플로리다 지부 웹사이트 게재 글(글쓴이 역할 표시 없음)'으로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ustafl",
+          "url": "https://www.usta.com/en/home/stay-current/florida/inside-florida-tennis--mastering-the-volley.html",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "네트 가까이 시작, 10개 넘기면 백핸드, 한 걸음씩 물러나 서비스 라인",
+            "작성자 역할 표기 없음"
+          ]
+        },
+        {
+          "id": "ta",
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "빨간 공 블록 발리와 Step forward 동시 포함",
+            "주황 공 반대발 내딛기·손목과 아래팔 안정·헤드 손목 위"
+          ]
+        },
+        {
+          "id": "usta",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--volleys.html",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "trying to do too much, squeeze and freeze, 몸 옆에서 맞히기"
+          ]
+        },
+        {
+          "id": "aaosp",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "Always take time to warm up and stretch, 30초 유지, 날짜 없음"
+          ]
+        },
+        {
+          "id": "bh",
+          "url": "https://www.betterhealth.vic.gov.au/health/HealthyLiving/tennis-preventing-injury",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "correct serving and stroke action… particularly to the elbow and wrist",
+            "Stop playing immediately… don't resume until completely recovered",
+            "검토 30-08-2013"
+          ]
+        },
+        {
+          "id": "nhsw",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "stop or cut down activities",
+            "111 항목(심한 통증, 움직이거나 쥘 수 없음, snap 소리, 감각 소실)과 GP 항목 일부"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-273-volley-wrist-fix-level-gap",
+      "contentHash": "02b0ec1c5ea8523f0cd846fa4966ff82461ecbe6ea49e14b0a6ff6a2fce073cf",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "excerpt와 summary의 1차 지적(손목 범위 단정, '작은' 손목 동작)이 '편집부 해석'과 '라켓 면 각도에 맞춘 손목 chop 동작'으로 정확히 고쳐졌습니다.",
+        "테니스 캐나다 체크리스트의 'from the wrist, use chop action based on the angle of the racket face'와 본문 jab/chop 설명, 가슴 높이 이상·무릎~머리 범위를 원문대로 옮기고 수준 구분이 없다는 점을 밝혔습니다.",
+        "주니어 공 단계(주황 8~10세, 초록·노랑 9세 이상)를 성인 중급에 옮긴 편집부 정리라는 전제와, 판단 기준별로 272번 글의 단계명을 짝지은 점이 실용적입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "중급 섹션 셋째 항목, 표 아래 '표의 근거', 참고한 자료 TA 항목",
+          "reason": "'목표 쪽으로 진행(Racquet follows a path towards the target)'의 단계를 본문·참고 목록은 '초록·노랑', 표의 근거는 '주황·초록'으로 서로 다르게 적었습니다. 원문에는 주황·초록·노랑 모두에 있습니다. 또 'Racquet face behind the ball'은 노란 공 단계에서 포핸드 발리에만 있고 백핸드에는 없습니다. 단계 표기를 엄격히 확인하라는 기준에서 불일치입니다.",
+          "fix": "'목표 쪽 진행은 주황·초록·노랑 모두, 라켓 면이 공 뒤에서 만나기는 초록 공(양쪽)과 노란 공 포핸드 발리'로 세 곳을 같게 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 USTA Florida 항목",
+          "reason": "USTA 플로리다 글을 'USTA 지부의 코치 기고 글'로 소개했지만, 원문 바이라인은 'Jaret Kappelman | September 30, 2022'뿐이고 글쓴이의 코치 역할이나 소개 문구가 없습니다. 본문은 글쓴이가 주니어 선수로서 배운 경험을 말할 뿐입니다. 출처 성격 규정이 확인되지 않습니다.",
+          "fix": "'USTA 플로리다 지부 웹사이트 게재 글(글쓴이 역할 표시 없음)'으로 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "초보와 중급, 한눈에 비교 아래 '표의 근거' 문단",
+          "reason": "표 셀은 짧아졌지만 근거 문단 하나에 출처 네 개와 단계명이 연달아 나열돼 읽기 무겁습니다.",
+          "fix": "근거를 행별 짧은 목록(그립: TA 빨간 공 / 손목: TA 주황·초록, USTA 페팃 …)으로 나누세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--volleys.html",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "beginners/intermediate/advanced 구분, fly swatter, squeeze and freeze, steps into the ball more, step size로 방향·깊이, harder you step and squeeze the farther"
+          ]
+        },
+        {
+          "id": "ta",
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "빨간 공 이스턴→콘티넨탈, 블록, Step forward",
+            "주황·초록·노랑 shoulder turn backswing, 라켓 목 받치기, 반대발 내딛기(노랑은 contact point 쪽)",
+            "헤드 손목 위는 주황·초록, 손목·아래팔 안정은 주황·초록·노랑",
+            "Racquet follows a path towards the target 주황·초록·노랑",
+            "노랑 slight descending… backspin",
+            "연령 표기"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://itfcoachingreview.com/index.php/journal/article/download/405/1421/2129",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "체크리스트 Hitting zone의 catching·stable racquet face·wrist chop",
+            "본문 jab or chop",
+            "impact point ideally around chest height, knee to head, legs bending",
+            "novice to advanced, 단계 구분 없음"
+          ]
+        },
+        {
+          "id": "ustafl",
+          "url": "https://www.usta.com/en/home/stay-current/florida/inside-florida-tennis--mastering-the-volley.html",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "10개 넘기기 연습 기준",
+            "작성자 역할 표기 없음"
+          ]
+        },
+        {
+          "id": "aaose",
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "라켓 종목 기술·장비 위험 요인, 날짜 표시 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-274-volley-wrist-fix-match-record",
+      "contentHash": "c7e4c49889a1247d6387ca4d2aaf1bee944fbac20fe75a4bc0e4a84d361169f8",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "두 번째 가상 경기 기록이 추가돼 '서비스 라인 근처·멈춰 있었음·무릎 아래·네트' 조합이 3회와 2회 반복되는 계산이 표와 정확히 맞고, 한 번만 나온 장면은 보류하는 규칙을 실제로 보여 줍니다.",
+        "USTA 플로리다의 'bottom of the net… stand in one place and reach', '휘두르면 아웃', USTA 선수육성부의 'little racket motion require greater grip forces' 등 근거가 원문과 일치합니다.",
+        "손목 응급 신호 일부를 '예를 들어'로 표시해 넣고 국내 적용과 전체 목록 링크를 구분해, 기록법 글에서도 멈출 기준을 바로 볼 수 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 USTA Florida 항목",
+          "reason": "USTA 플로리다 글을 'USTA 지부의 코치 기고 글'로 소개했지만, 원문 바이라인은 'Jaret Kappelman | September 30, 2022'뿐이고 글쓴이의 코치 역할이나 소개 문구가 없습니다. 본문은 글쓴이가 주니어 선수로서 배운 경험을 말할 뿐입니다. 출처 성격 규정이 확인되지 않습니다.",
+          "fix": "'USTA 플로리다 지부 웹사이트 게재 글(글쓴이 역할 표시 없음)'으로 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "장면별로 어디를 확인할까",
+          "reason": "'확인할 것:'으로 시작하도록 고쳐졌지만 넷째·다섯째 항목은 근거에 출처 두 개와 링크가 이어져 여전히 길어 모바일에서 읽기 무겁습니다.",
+          "fix": "넷째·다섯째 항목의 근거를 하위 목록 두 줄로 나누세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ustafl",
+          "url": "https://www.usta.com/en/home/stay-current/florida/inside-florida-tennis--mastering-the-volley.html",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "constantly hitting into the bottom of the net… Don't wait… stand in one place and reach",
+            "If you swing your racket, the ball will likely go out of bounds",
+            "작성자 역할 표기 없음"
+          ]
+        },
+        {
+          "id": "usta",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--volleys.html",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "harder you step and squeeze the farther, fly swatter, squeeze and freeze"
+          ]
+        },
+        {
+          "id": "uspd",
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114384_Technique_Stroke_Fundamentals/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "Volleys with little racket motion require greater grip forces",
+            "HPCP Study Guide 발췌, 작성자·날짜 없음"
+          ]
+        },
+        {
+          "id": "lta",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-improve-your-tennis-volleys/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "너무 멀면 발밑·패싱 공에 취약"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://itfcoachingreview.com/index.php/journal/article/download/405/1421/2129",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "가슴 높이 이상, 무릎~머리, 다리 굽혀 높이 맞추기"
+          ]
+        },
+        {
+          "id": "nhse",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "쥐거나 손목 움직일 때 악화, 적어도 2주 뒤 GP"
+          ]
+        },
+        {
+          "id": "nhsw",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "111 항목 일부(심한 통증, 움직이거나 쥘 수 없음, 감각 소실)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-275-volley-wrist-fix-common-mistakes",
+      "contentHash": "693d2e09efb1adb7589b93488aca2259189d0aaf933275410e2c8abd14b419fb",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 지적이 모두 반영됐습니다. 표 3행에 해석 표시가 붙었고, 실수 7은 NHS가 아래팔 밴드·손목·팔꿈치 보호대를 약국에서 살 수 있는 자가관리로 든다는 원문과 '계속 치라는 뜻은 아니다'라는 편집부 권고를 분리했습니다.",
+        "USTA 플로리다 인용을 원문 'soft hands, relaxed grip, and no white knuckles'와 주니어 맥락으로 고쳤고, '손가락으로만 쥐면 라켓 헤드가 더 잘 움직이고 팔 긴장이 준다'는 설명도 원문과 일치합니다.",
+        "실수 3·6에 영상으로 확인하는 방법이 추가되고, 테니스 캐나다 체크리스트의 '이스턴 백핸드는 시간이 있을 때'를 들어 그립 변경을 선택지로 둔 균형이 좋습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 USTA Florida 항목",
+          "reason": "USTA 플로리다 글을 'USTA 지부의 코치 기고 글'로 소개했지만, 원문 바이라인은 'Jaret Kappelman | September 30, 2022'뿐이고 글쓴이의 코치 역할이나 소개 문구가 없습니다. 본문은 글쓴이가 주니어 선수로서 배운 경험을 말할 뿐입니다. 출처 성격 규정이 확인되지 않습니다.",
+          "fix": "'USTA 플로리다 지부 웹사이트 게재 글(글쓴이 역할 표시 없음)'으로 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "한눈에 보기 표 3행·7행",
+          "reason": "해석 표시와 권고가 표 셀 안에 괄호로 들어가 3행과 7행 셀이 다른 행보다 두세 배 길어 표의 훑어보기 기능이 약합니다.",
+          "fix": "3행은 '그립 하나로 양쪽 막기부터*', 7행은 '연습 멈추기, 장비는 상의 후*'로 줄이고 해석 표시는 표 아래 각주로 옮기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ustafl",
+          "url": "https://www.usta.com/en/home/stay-current/florida/inside-florida-tennis--mastering-the-volley.html",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "soft hands, relaxed grip, and no white knuckles(주니어 맥락)",
+            "손가락으로 쥐면 more mobility of the racquet head, less tension",
+            "휘두르면 아웃, 네트 아래 실수 시 기다리거나 팔만 뻗지 않기",
+            "작성자 역할 표기 없음"
+          ]
+        },
+        {
+          "id": "usta",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--volleys.html",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "Elliott Pettit of USTA Player Development, squeeze and freeze, step·squeeze와 거리"
+          ]
+        },
+        {
+          "id": "uspd",
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114384_Technique_Stroke_Fundamentals/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "little racket motion require greater grip forces"
+          ]
+        },
+        {
+          "id": "lta",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-improve-your-tennis-volleys/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "chopper grip 양쪽 같은 그립, no swing·block·punch, continental 단어 없음"
+          ]
+        },
+        {
+          "id": "ta",
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "콘티넨탈 그립, 라켓 목 받치기(주황·초록·노랑), 빨간 공 한 걸음, 주황부터 반대발 내딛기, 헤드 손목 위(주황·초록), 손목·아래팔 안정"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://itfcoachingreview.com/index.php/journal/article/download/405/1421/2129",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "Grip: Continental, Eastern backhand if time for grip change",
+            "knee to head, legs bending and flexing"
+          ]
+        },
+        {
+          "id": "nhse",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "활동 피하거나 줄이기, forearm strap or wrist or elbow brace from pharmacies, 적어도 2주 뒤 GP"
+          ]
+        },
+        {
+          "id": "aaose",
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "기술·장비 위험 요인, 장비 점검 권유, 날짜 없음"
+          ]
+        },
+        {
+          "id": "nhsw",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "111 항목 일부(심한 통증, 움직이거나 쥘 수 없음, snap 소리, 감각 소실)"
+          ]
+        },
+        {
+          "id": "bh",
+          "url": "https://www.betterhealth.vic.gov.au/health/HealthyLiving/tennis-preventing-injury",
+          "official": true,
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "즉시 멈추고 완전히 회복할 때까지 치지 않기, 검토 2013"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-14T08:35:00+09:00"
+}
