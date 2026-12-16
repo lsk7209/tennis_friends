@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:03:59.166Z",
+  "updatedAt": "2026-12-16T12:08:58.892Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -83296,9 +83296,9 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "7d1ca61d3ca0f06c726e61f49be028ec7113680f94bec4b18d6064db51e0ea86",
+        "contentHash": "4e5f8dbdb2b8e113050eca972dab640dc13c750c6e21069ebbed197ca4572970",
         "scores": {
-          "facts": 23,
+          "facts": 24,
           "sources": 14,
           "usefulness": 20,
           "depth": 14,
@@ -83306,7 +83306,7 @@
           "intent": 9,
           "accessibility": 5
         },
-        "score": 94,
+        "score": 95,
         "vetoes": []
       },
       "sources": [
@@ -83317,7 +83317,7 @@
           "claims": [
             "생년월일·출생지·1.82m·오른손, 현재 3위, 메이저 우승 4·준우승 5, 2026 타이틀 보유(현역)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -83326,7 +83326,7 @@
           "claims": [
             "사발렌카 2023-09-11 첫 1위, 시비옹테크 75주 연속 1위 종료, 고프 단식 3위, 고프·페굴라 복식 공동 1위"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -83335,7 +83335,7 @@
           "claims": [
             "1위 누적 주수: 사발렌카 71주, 시비옹테크 125주, 시비옹테크 첫 1위 2022-04-04"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -83344,7 +83344,7 @@
           "claims": [
             "2026-03-28 마이애미 결승 6-2, 4-6, 6-3 대 고프, 통산 24번째 단식 타이틀, 2022 시비옹테크 이후 첫 선샤인 더블"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -83353,7 +83353,7 @@
           "claims": [
             "2026 인디언웰스 결승 3-6, 6-3, 7-6(6), 리바키나 챔피언십 포인트 무산"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -83362,7 +83362,7 @@
           "claims": [
             "2026 호주오픈 결승 6-4, 4-6, 6-4, 1월 31일, 5번 시드 대 1번 시드, 2시간 18분, 에이스로 종료"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -83371,7 +83371,7 @@
           "claims": [
             "2026 US오픈 결승 6-4, 5-7, 6-2(2026-09-12), 1세트 첫 서브 27%, 결승 전 이미 99주 1위 종료, 세 번째 메이저·커리어 그랜드슬램까지 롤랑가로스만 남음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -83380,7 +83380,7 @@
           "claims": [
             "2026 연말 순위(리바키나 1·사발렌카 3·고프 4·페굴라 5·시비옹테크 9)와 전년 순위, 2026 우승·준우승 목록, 리바키나 9월 14일 30번째 1위·카자흐스탄 최초"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -83389,7 +83389,7 @@
           "claims": [
             "2025 US오픈 결승 6-3, 7-6(3), 2014 세리나 이후 첫 타이틀 방어"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -83398,7 +83398,7 @@
           "claims": [
             "위너 40·범실 34, 네트 23포인트 중 18, 드롭샷 세트포인트, 인용문 2개, 2023 결승 뒤 라켓"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -83407,7 +83407,7 @@
           "claims": [
             "2022 애들레이드 더블폴트 18·21개, 2022년 중반 맥밀런 합류, 개선 내용"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -83416,15 +83416,15 @@
           "claims": [
             "2023-01-28 결승 4-6, 6-3, 6-4, 네 번째 매치포인트, 위너 51·범실 28, 시즌 무실세트"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-16T13:05:00+09:00",
+        "reviewedAt": "2026-12-16T22:30:00+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json",
-        "contentHash": "7d1ca61d3ca0f06c726e61f49be028ec7113680f94bec4b18d6064db51e0ea86"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json",
+        "contentHash": "4e5f8dbdb2b8e113050eca972dab640dc13c750c6e21069ebbed197ca4572970"
       },
       "checks": [],
       "deployment": {
@@ -86680,7 +86680,7 @@
         "src/lib/player-search-seo.ts"
       ],
       "status": "approved",
-      "author": "Risky batch 13 WTA contenders author (executor)",
+      "author": "Risky batch 13 top-WTA author (executor)",
       "readerQuestion": "엠마 나바로는 대학 테니스에서 어떻게 톱10까지 올라왔고, 2026년 스트라스부르 우승 전후 시즌은 어땠나?",
       "differentiation": null,
       "before": {
@@ -86692,17 +86692,17 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "650bcb820715f67a1498e89847aa6a35f9778d0dd63805a1ea0761197ff0e37a",
+        "contentHash": "2731bfa3b1a3a3773e58f5060f524f0436b673adef7cd37186748c288c895294",
         "scores": {
           "facts": 24,
           "sources": 15,
           "usefulness": 18,
           "depth": 14,
-          "language": 9,
+          "language": 10,
           "intent": 9,
           "accessibility": 5
         },
-        "score": 94,
+        "score": 95,
         "vetoes": []
       },
       "sources": [
@@ -86716,7 +86716,7 @@
             "2021 NCAA 단식 우승·US오픈 와일드카드 1회전, 2019 RG 주니어 복식 우승·단식 준우승, 2024 연말 8위·기량발전상",
             "2025 호주오픈 8강(스비옹텍), 2026 US오픈 8강(페굴라) — 본문 누락"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -86725,7 +86725,7 @@
           "claims": [
             "2026년 12월 랭킹: 안드레예바 2위, 파올리니 35위, 정친원 22위, 키스 19위, 나바로 27위(발표 주 표기 없음, 'December 2026')"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -86734,15 +86734,15 @@
           "claims": [
             "2026-05-23 음보코(1번 시드, 9위) 6-0 5-7 6-2, 세 번째 타이틀, 두 번째 WTA 500, 첫 클레이, 15개월 만, ‘rocky year and a half’ 발언"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-16T21:10:00+09:00",
+        "reviewedAt": "2026-12-16T22:30:00+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json",
-        "contentHash": "650bcb820715f67a1498e89847aa6a35f9778d0dd63805a1ea0761197ff0e37a"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json",
+        "contentHash": "2731bfa3b1a3a3773e58f5060f524f0436b673adef7cd37186748c288c895294"
       },
       "checks": [],
       "deployment": {
@@ -88829,7 +88829,7 @@
         "src/lib/player-search-seo.ts"
       ],
       "status": "approved",
-      "author": "Risky batch 13 WTA contenders author (executor)",
+      "author": "Risky batch 13 top-WTA author (executor)",
       "readerQuestion": "자스민 파올리니는 2024년 두 번의 메이저 결승과 올림픽 복식 금메달 이후 어떤 기록을 냈고, 2026년 12월 현재 어디에 있나?",
       "differentiation": null,
       "before": {
@@ -88841,17 +88841,17 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "7d48a807cec68c4ce84e3c5f5e40b80ffbe74d7b16a0999c83b3a3a5a3ab7358",
+        "contentHash": "443fe5bfa7e60c3723d8ab63dc23e8d7d693532ee0c36e6c62bf77359ac6f512",
         "scores": {
           "facts": 24,
           "sources": 14,
           "usefulness": 20,
           "depth": 14,
-          "language": 9,
+          "language": 10,
           "intent": 9,
           "accessibility": 5
         },
-        "score": 95,
+        "score": 96,
         "vetoes": []
       },
       "sources": [
@@ -88864,7 +88864,7 @@
             "단식 타이틀 2021 포르토로즈·2024 두바이·2025 로마, 준우승 6회",
             "복식 타이틀 11개(2021 함부르크 타이히만, 나머지 에라니)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
         },
         {
           "official": true,
@@ -88873,7 +88873,7 @@
           "claims": [
             "2026년 12월 랭킹: 안드레예바 2위, 파올리니 35위, 정친원 22위, 키스 19위, 나바로 27위(발표 주 표기 없음, 'December 2026')"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
         },
         {
           "official": true,
@@ -88882,7 +88882,7 @@
           "claims": [
             "2025-05-17 결승 6-4 6-2, 6번 vs 4번 시드, 1시간 29분, 40년 만, 두 번째 WTA 1000, 세 번째 타이틀, 첫 클레이, 4위 복귀 예상"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
         },
         {
           "official": true,
@@ -88891,7 +88891,7 @@
           "claims": [
             "2026-07-06 이알라 6-4 4-6 6-3, 시즌 첫 4연승, 이탈리아 여자 첫 윔블던 8강 2회, 무구루사 2020 이후"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
         },
         {
           "official": true,
@@ -88900,15 +88900,15 @@
           "claims": [
             "2026-08-08 왼발 부상, 워싱턴·토론토 기권, 신시내티 불참, 15위"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-16T21:10:00+09:00",
+        "reviewedAt": "2026-12-16T23:00:00+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json",
-        "contentHash": "7d48a807cec68c4ce84e3c5f5e40b80ffbe74d7b16a0999c83b3a3a5a3ab7358"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json",
+        "contentHash": "443fe5bfa7e60c3723d8ab63dc23e8d7d693532ee0c36e6c62bf77359ac6f512"
       },
       "checks": [],
       "deployment": {
@@ -91006,7 +91006,7 @@
         "src/lib/player-search-seo.ts"
       ],
       "status": "approved",
-      "author": "Risky batch 13 WTA contenders author (executor)",
+      "author": "Risky batch 13 top-WTA author (executor)",
       "readerQuestion": "매디슨 키스는 2025 호주오픈에서 어떻게 첫 메이저 우승을 했고, 2026년 시즌과 2027 호주오픈 불참은 어떤 상황인가?",
       "differentiation": null,
       "before": {
@@ -91018,17 +91018,17 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "21e0509f71aa35ea7d132d7740a030ca159008758f72a4215019a9c25cace21d",
+        "contentHash": "d75293c0692938fa3fc739c9f21af3c0490044bc0350bde9a081387653a02682",
         "scores": {
-          "facts": 24,
+          "facts": 25,
           "sources": 15,
           "usefulness": 20,
           "depth": 14,
-          "language": 9,
+          "language": 10,
           "intent": 9,
           "accessibility": 5
         },
-        "score": 96,
+        "score": 98,
         "vetoes": []
       },
       "sources": [
@@ -91040,7 +91040,7 @@
             "1995-02-17 록아일랜드, 1.78m, 오른손, 19위, 최고 5위(2025년 2월 첫 톱5)",
             "타이틀 11개 목록, 2017 US오픈 준우승, 2026 찰스턴 4강·신시내티 8강·파리 WTA 125 준우승, 2024 윔블던 왼쪽 허벅지 부상 기권"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -91049,16 +91049,17 @@
           "claims": [
             "2026년 12월 랭킹: 안드레예바 2위, 파올리니 35위, 정친원 22위, 키스 19위, 나바로 27위(발표 주 표기 없음, 'December 2026')"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://ausopen.com/articles/news/how-keys-stunned-sabalenka-her-first-grand-slam-title",
-          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "checkedAt": "2026-12-16T22:30:00+09:00",
           "claims": [
-            "1세트 19/22 첫 서브, 에이스 6, 더블폴트 0, 3세트 85%·BP 0·범실 7, 포핸드 127→133km/h, 1981 이후 가장 깊은 3세트(5-5 30-30), 마지막 포핸드 위너"
+            "1세트 19/22 첫 서브, 에이스 6, 더블폴트 0, 3세트 85%·BP 0·범실 7, 포핸드 127→133km/h, 1981 이후 가장 깊은 3세트(5-5 30-30), 마지막 포핸드 위너",
+            "3세트 5-5, 30-30: 1981년 이후 이 깊이까지 간 첫 호주오픈 여자 단식 결승(delta 재확인)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -91067,7 +91068,7 @@
           "claims": [
             "2025-01-14 발언, 프라탄젤로와 서브 교정, 어깨·햄스트링 부상, 첫 서브 과감하게"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -91076,7 +91077,7 @@
           "claims": [
             "2026-06-27 마리아 7-5 6-4, 세 번째 이스트본, 잔디 4번째, 2025 호주오픈 이후 첫 타이틀, 에버트·나브라틸로바"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -91085,7 +91086,7 @@
           "claims": [
             "2026-12-09 2027 호주오픈 명단 제외, 톱20 중 유일, 35승 15패, 인스타그램, 이유 미기재"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -91094,15 +91095,15 @@
           "claims": [
             "US오픈 3회전 정친원에게 6-1 6-7(3) 5-7 패, 3세트 5-0 리드·매치 포인트, ‘테니스가 정말 힘들다’ 발언"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-16T21:10:00+09:00",
+        "reviewedAt": "2026-12-16T22:30:00+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json",
-        "contentHash": "21e0509f71aa35ea7d132d7740a030ca159008758f72a4215019a9c25cace21d"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json",
+        "contentHash": "d75293c0692938fa3fc739c9f21af3c0490044bc0350bde9a081387653a02682"
       },
       "checks": [],
       "deployment": {
@@ -92212,7 +92213,7 @@
         "src/lib/player-search-seo.ts"
       ],
       "status": "approved",
-      "author": "Risky batch 13 WTA contenders author (executor)",
+      "author": "Risky batch 13 top-WTA author (executor)",
       "readerQuestion": "미라 안드레바는 어떤 대회에서 우승했고, 2026년 롤랑가로스·WTA 파이널스 우승까지 어떻게 올라왔나?",
       "differentiation": null,
       "before": {
@@ -92224,17 +92225,17 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "619835d96b42b4a5c7b05a389521e45c69988da5909442ed9cc125fffa6aaa4e",
+        "contentHash": "ee50f01756aefcc9ea74264a1a39d07e91b6003f74a4c1c314bbbeb85756ccf3",
         "scores": {
           "facts": 24,
           "sources": 14,
           "usefulness": 20,
           "depth": 14,
-          "language": 9,
+          "language": 10,
           "intent": 9,
           "accessibility": 5
         },
-        "score": 95,
+        "score": 96,
         "vetoes": []
       },
       "sources": [
@@ -92247,7 +92248,7 @@
             "단식 타이틀 7개(2024 이아시, 2025 두바이·인디언웰스, 2026 애들레이드·린츠·롤랑가로스·WTA 파이널스)",
             "현재·커리어 최고 2위, 2026 베이징·마드리드 준우승, 2026 로마 복식 우승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -92256,7 +92257,7 @@
           "claims": [
             "2026년 12월 랭킹: 안드레예바 2위, 파올리니 35위, 정친원 22위, 키스 19위, 나바로 27위(발표 주 표기 없음, 'December 2026')"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -92266,7 +92267,7 @@
             "2026-06-06 결승 6-3 6-2, 19세, 1992 셀레스 이후 최연소, 흐발린스카 114위 예선 통과자",
             "첫 게임 브레이크, 1세트 4-3 드롭샷·로브 발리, 2세트 5-0"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -92275,7 +92276,7 @@
           "claims": [
             "2026-11-16, 인디언웰스 개최, 조별 스비톨리나·사발렌카·슈나이더, 4강 페굴라, 결승 스비톨리나 7-5 6-3, 10세트 무실, 61-26, 2004 샤라포바 이후 최연소, 첫 출전"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -92284,7 +92285,7 @@
           "claims": [
             "2026-10-11 베이징 결승 정친원 7-5 6-4 승(안드레예바 패)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -92293,7 +92294,7 @@
           "claims": [
             "2026-10-12 랭킹 안드레예바 5위→3위 첫 톱3"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         },
         {
           "official": true,
@@ -92302,15 +92303,15 @@
           "claims": [
             "2026-11-19 연말 2위(9위에서 +6), 타이틀 4, 준우승 2(마드리드·베이징), 55승 16패"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-16T21:10:00+09:00",
+        "reviewedAt": "2026-12-16T22:30:00+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json",
-        "contentHash": "619835d96b42b4a5c7b05a389521e45c69988da5909442ed9cc125fffa6aaa4e"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json",
+        "contentHash": "ee50f01756aefcc9ea74264a1a39d07e91b6003f74a4c1c314bbbeb85756ccf3"
       },
       "checks": [],
       "deployment": {
@@ -93489,7 +93490,7 @@
         "src/lib/player-search-seo.ts"
       ],
       "status": "approved",
-      "author": "Risky batch 13 WTA contenders author (executor)",
+      "author": "Risky batch 13 top-WTA author (executor)",
       "readerQuestion": "정친원은 2024 파리 올림픽 금메달 이후 부상과 복귀를 거쳐 2026년에 어떤 결과를 냈나?",
       "differentiation": null,
       "before": {
@@ -93501,17 +93502,17 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "02a68ce1cad361803142fc4aed1439ced85a4d8351c6e8cb818c181493bd3a1c",
+        "contentHash": "7b8d3cac5297126318eaf9382f437c5dcc73c0f4a1d3588d77735b7f44c43fa4",
         "scores": {
           "facts": 25,
           "sources": 15,
           "usefulness": 20,
           "depth": 14,
-          "language": 9,
+          "language": 10,
           "intent": 9,
           "accessibility": 5
         },
-        "score": 97,
+        "score": 98,
         "vetoes": []
       },
       "sources": [
@@ -93524,7 +93525,7 @@
             "타이틀 2026 베이징, 2024 올림픽·도쿄·팔레르모, 2023 팔레르모·정저우; 준우승 2024 WTA 파이널스·우한·호주오픈 등",
             "US오픈 8강 2023·2026(121위 예선 통과), 롤랑가로스 8강 2025, 2025년 7월 팔꿈치 수술"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
         },
         {
           "official": true,
@@ -93533,7 +93534,7 @@
           "claims": [
             "2026년 12월 랭킹: 안드레예바 2위, 파올리니 35위, 정친원 22위, 키스 19위, 나바로 27위(발표 주 표기 없음, 'December 2026')"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
         },
         {
           "official": true,
@@ -93542,7 +93543,7 @@
           "claims": [
             "2025-06-16 커리어 최고 4위"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
         },
         {
           "official": true,
@@ -93551,7 +93552,7 @@
           "claims": [
             "2024-10-30 에이스 406개 1위, 첫 서브 득점률 75.9% 1위"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
         },
         {
           "official": true,
@@ -93560,7 +93561,7 @@
           "claims": [
             "2026-02-09 케닌 4-6 6-1 6-2, 에이스 20, 위너 43, 회복 기간 발언, 2025 중국 오픈 2회전 기권"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
         },
         {
           "official": true,
@@ -93569,7 +93570,7 @@
           "claims": [
             "2026-09-07 11승 13패, 121위, 토론토 예선, 신시내티 불참, IMG·리바, 가장 힘든 훈련 기간"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
         },
         {
           "official": true,
@@ -93578,7 +93579,7 @@
           "claims": [
             "US오픈 3회전 키스 상대 1-6 7-6(3) 7-5, 0-5에서 매치 포인트 막음, 다음 상대 스비옹텍"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
         },
         {
           "official": true,
@@ -93587,7 +93588,7 @@
           "claims": [
             "2026-10-11 7-5 6-4, 54위 와일드카드, 2004 이후 첫 와일드카드 우승, 중국 여자 첫 우승, 여섯 번째 타이틀, 첫 WTA 1000, 발언 2건"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
         },
         {
           "official": true,
@@ -93596,7 +93597,7 @@
           "claims": [
             "2026-10-12 54위→23위"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
         },
         {
           "official": true,
@@ -93605,15 +93606,15 @@
           "claims": [
             "2026-12-14 올해의 재기상"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-16T21:10:00+09:00",
+        "reviewedAt": "2026-12-16T23:00:00+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaB-editorial-review.json",
-        "contentHash": "02a68ce1cad361803142fc4aed1439ced85a4d8351c6e8cb818c181493bd3a1c"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json",
+        "contentHash": "7b8d3cac5297126318eaf9382f437c5dcc73c0f4a1d3588d77735b7f44c43fa4"
       },
       "checks": [],
       "deployment": {
