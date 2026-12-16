@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-27T00:23:55.415Z",
+  "updatedAt": "2026-12-16T11:13:30.305Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -78667,17 +78667,17 @@
         "searchSeoHash": "ea2cf8219bf551d0e300b915b0ed87547fbd1a0805ebaa30e11dae2ab2274093"
       },
       "after": {
-        "contentHash": "7ca877e3844164bb35725ca9b0c32816734ea2855e9e1d34540ed1897b9f2a99",
+        "contentHash": "f0d3bed0dabbc3817e91f835d68597349fb150e0dd084be9255342c97282b704",
         "scores": {
-          "facts": 25,
-          "sources": 15,
+          "facts": 24,
+          "sources": 14,
           "usefulness": 19,
-          "depth": 14,
-          "language": 8,
+          "depth": 13,
+          "language": 9,
           "intent": 9,
           "accessibility": 5
         },
-        "score": 95,
+        "score": 93,
         "vetoes": []
       },
       "sources": [
@@ -78719,11 +78719,11 @@
         }
       ],
       "review": {
-        "reviewer": "Independent AI editorial reviewer (critic)",
-        "reviewedAt": "2026-10-20T16:34:07+09:00",
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T20:14:00+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/pilot-editorial-review.json",
-        "contentHash": "7ca877e3844164bb35725ca9b0c32816734ea2855e9e1d34540ed1897b9f2a99"
+        "evidencePath": ".goal-harness/content-90-20261020/player-renderer-refresh-hurkacz-editorial-review.json",
+        "contentHash": "f0d3bed0dabbc3817e91f835d68597349fb150e0dd084be9255342c97282b704"
       },
       "reviewHistory": [
         {
