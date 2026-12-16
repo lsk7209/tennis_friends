@@ -1,0 +1,500 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-14T18:35:00+09:00",
+  "reviewStage": "risky_batch6_integrated_source",
+  "scope": "2차 검토: /blog/aw2-241-club-first-visit-beginner-checklist, /blog/aw2-242-club-first-visit-twenty-min-routine, /blog/aw2-243-club-first-visit-level-gap, /blog/aw2-244-club-first-visit-match-record, /blog/aw2-245-club-first-visit-common-mistakes. 현재 작업 트리의 src/data/blog-content/part24-quality-rewrites.ts(본문·tags·summary·highlight·faq)와 src/data/blog-posts-part24-overrides.js(제목·발췌·태그)를 처음부터 다시 읽음. part25/26 overrides에 해당 slug 없음, 5개 slug 모두 src/lib/blog-quality.ts에 있음, 다른 content 파일에는 part12 원본만 존재함을 재확인. 1차 검토(review-club-r1.json)의 감점·거부 사유 16건을 항목별로 대조함.",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: USTA The Code 지역 판본(usta.com/es/.../2023-league/TheCode.pdf; 1·3·5·12·18·31·32·42번 원문, 3번의 'ten minutes if there are no ballpersons', 연도 표시 없음), USTA Friend at Court 2026(2026 Edition, Part 2 목차 1·3·5·12·18·31·32·42번 제목; 0~100000자는 목차·규칙, 100000~120000자는 ITF 규칙 부록이라 The Code 본문은 변환본에서 확인 불가 — 글들이 이 한계를 참고 자료에 명시함), USTA NTRP 자가 평가 지침 2025년 3월(2.5·3.0·3.5 최소 기준, 'other sports' 안내 문장이 각주 기호 없이 표 위에 있음, 1.5·2.0 설명 없음; 저장 사본 2026-10-22), USTA Understanding NTRP Ratings(저장 사본 2026-12-12), USTA NTRP FAQs print(SR1), USTA Sportsmanship Matters(저장 사본 2026-12-08), USTA Introduction to Tennis for Adults(© 2011), Tennis Australia rules-regulations(© 2026 표기), ITF 2026 Rules of Tennis 제12조·제29조 (e)항(저장 사본 2026-12-14), NHS How to warm up(2026-06-24 검토, 저장 사본 2026-12-14), NHS inform warm-up(2022-12-01 갱신). 레포 코드로 확인: /utility/matchday-packing-checklist(기본·더움·추움·비 예보, 단식·복식), /utility/ntrp-test(15문항, src/lib/questions.ts), /tennis-rules-quiz(pickQuestions 12문항), 내부 블로그 링크 aw2-227·aw2-234·aw2-241~245 존재. part24 파일에 /utility/match-recorder 링크가 더 이상 없음을 확인. 2026판 The Code 본문은 열지 못함.",
+  "items": [
+    {
+      "route": "/blog/aw2-241-club-first-visit-beginner-checklist",
+      "contentHash": "6e17eb4b952e34883d2144b0d6060d1fc43cd8560b115f6e8137392a0d5ce8d8",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 지적 네 가지가 모두 고쳐졌습니다. 소제목이 '해외 테니스 단체 자료가 말하는 기본 코트 매너'로 근거 범위에 맞게 바뀌었고, 국내 모임 전반에 통한다는 자료는 보지 못했다고 본문에 밝혔습니다.",
+        "경기일 준비물 도구 설명이 실제 코드의 선택지(기본·더움·추움·비 예보, 단식·복식)와 정확히 일치합니다.",
+        "가방 목록을 'USTA 안내서가 권하는 것'과 '편집부가 덧붙인 것(편집부 권고)'으로 나눠, 라켓을 포함한 편집부 항목이 자료 항목과 섞이지 않습니다.",
+        "코트 매너 표의 각 행(The Code 3·5·31·42번, 호주테니스협회 세 문장, ITF 제12조, USTA 스포츠맨십 인사)이 리뷰어가 다시 읽은 원문과 일치하며 나라 표기가 붙어 있습니다.",
+        "참가비·게스트·복장·우천을 국내 관행으로 단정하지 않고 질문 표로 돌렸고, 호주테니스협회의 복장 문장이 대회 기준임을 밝혔습니다.",
+        "The Code 본문 문구가 연도 미표기 지역 판본 기준이고 2026판은 목차만 대조했다는 한계를 참고 자료에 그대로 적었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "summary(요약문)",
+          "reason": "요약문이 '옆 코트 공 처리, 워밍업, 콜, 스코어, 인사 같은 코트 매너는 USTA The Code(미국)와 호주테니스협회 안내로 확인할 수 있다'고 적지만, 인사 항목의 근거는 The Code나 호주테니스협회가 아니라 USTA Sportsmanship Matters 페이지이고, 라인에 닿은 공은 ITF 제12조입니다. 본문 표의 근거 표기와 요약문의 출처 귀속이 어긋납니다.",
+          "fix": "요약문을 '...코트 매너는 USTA The Code·스포츠맨십 안내(미국)와 호주테니스협회 안내로 확인할 수 있습니다'처럼 인사의 실제 출처를 넣어 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-friend-at-court-2026",
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "2026 Edition 확인",
+            "Part 2 The Code 목차: 1 Courtesy is expected / 3 Warm-up is not practice / 5 Player makes calls on own side of net / 12 Out calls reversed / 18 Let called when ball rolls on court / 31 Server announces score / 32 Disputes / 42 Retrieving stray balls",
+            "본문은 변환본 0~120000자 전 범위에서 확인되지 않음(100000자 이후는 ITF 규칙 부록). 글은 이 한계를 참고 자료에 명시함"
+          ]
+        },
+        {
+          "id": "usta-code-regional",
+          "url": "https://www.usta.com/es/content/dam/usta/sections/midwest/pdfs/mid-south-illinois/2023-league/TheCode.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "1 Courtesy is expected",
+            "3 Warm-up is not practice / Each player should make a special effort to hit shots directly to the opponent",
+            "5 A player calls all shots landing on, or aimed at, the player's side of the net",
+            "31 The server shall announce the game score before the first point of a game and the point score before each subsequent point",
+            "42 shall not go behind an adjacent court to retrieve a ball or ask a player on an adjacent court to return a ball while a point is in play; wait until the point is over ... return it directly to one of the players, preferably the server",
+            "'This edition of The Code is an adaptation of the original', 연도 표시 없음"
+          ]
+        },
+        {
+          "id": "tennis-australia-rules",
+          "url": "https://www.tennis.com.au/play/discover-tennis/rules-regulations",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Wait for your turn and avoid disrupting ongoing matches",
+            "Announce the score before each serve to avoid confusion",
+            "If unsure, always give your opponent the benefit of the doubt",
+            "Players must wear approved attire based on competition guidelines (대회 기준)"
+          ]
+        },
+        {
+          "id": "usta-sportsmanship",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-sportsmanship.html",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Say hello to your opponent and shake hands",
+            "Walk to the net ... tap racquets, shake hands or bump fists; say 'good match' or something positive"
+          ]
+        },
+        {
+          "id": "usta-intro-adults-2011",
+          "url": "https://ustageorgia.com/wp-content/uploads/2023/12/introduction_to_tennis_for_adults.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Wear tennis sneakers that provide good support",
+            "Use sweatproof sunscreen and wear a hat when appropriate",
+            "drink plenty of water and/or sports drinks leading up to and during your match",
+            "© 2011 by the United States Tennis Association"
+          ]
+        },
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Rule 12: If a ball touches a line, it is regarded as touching the court bounded by that line"
+          ]
+        },
+        {
+          "id": "repo-utility-code",
+          "url": "repo:src/app/utility/matchday-packing-checklist/MatchdayPackingChecklistClient.tsx; src/app/utility/ntrp-test/page.tsx; src/lib/questions.ts",
+          "official": false,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "준비물 도구: 날씨 기본·더움·추움·비 예보, 단식·복식 선택",
+            "NTRP 테스트: 15문항 비공식 자가점검(questions 15개), 공식 등급 아님 명시"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-242-club-first-visit-twenty-min-routine",
+      "contentHash": "23645d6a32237285b5a0ed6a42be1f660b4bf3d49a66ea1808efe74a6207c035",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 지적 다섯 가지가 모두 고쳐졌습니다. highlight와 표의 근거가 '진행 중인 경기 방해하지 않기'는 호주테니스협회, 공 회수는 The Code 42번으로 정확히 나뉘었습니다.",
+        "FAQ와 표에 The Code 3번의 '5분, 볼퍼슨이 없으면 10분'이 함께 적혔고, 표의 4분이 그보다 짧은 편집부 예시라는 점을 표 아래에서 밝혔습니다. 리뷰어가 지역 판본에서 'ten minutes if there are no ballpersons' 문구를 다시 확인했습니다.",
+        "NHS 루틴(제자리 걷기 3분, 발뒤꿈치 내딛기, 무릎 들기, 어깨 돌리기, 무릎 굽히기, 적어도 6분, 필요하면 더 길게)과 NHS inform의 '가벼운 활동에도 10분 정도'를 대조해 6분이 최소치임을 설명했습니다.",
+        "ITF 2026 규칙 제29조 (e)항(최대 5분, 주최 측이 달리 정할 수 있음)과 The Code 18번 렛 규정이 원문과 일치합니다.",
+        "통증 시 즉시 중단, 111이 영국 번호라는 점, 국내 적용(의료기관·119)을 편집부 적용으로 분리해 의료 판단을 대신하지 않았고, '볼퍼슨'을 처음 나올 때 풀어 썼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "20분 표 '5~10분 진행 방식 관찰' 행",
+          "reason": "'점수 방식(예: 노애드, 타이브레이크)'에서 '노애드'는 첫 방문 입문자에게 낯선 용어인데 풀이가 없습니다. 아래 목록의 '듀스를 하는지'가 간접적으로만 설명합니다.",
+          "fix": "'노애드(듀스 없이 40-40에서 한 포인트로 게임을 끝내는 방식)'처럼 처음 나올 때 풀어 쓰세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-warm-up",
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Warm up properly before exercising to prevent injury and make your workouts more effective",
+            "March on the spot 3 minutes; heel digs; knee lifts; shoulder rolls; knee bends",
+            "This warm-up routine should take at least 6 minutes",
+            "Stop the exercise immediately if you feel any pain or become unwell",
+            "get help from 111 online or call 111",
+            "Page last reviewed: 24 June 2026"
+          ]
+        },
+        {
+          "id": "nhs-inform-warm-up",
+          "url": "https://nhsinform.scot/healthy-living/keeping-active/warm-up-and-cool-down-activities",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "A warm-up for light physical activity will take around 10 minutes",
+            "light aerobic activity and some dynamic stretching movements appropriate for the activity",
+            "Last updated 01 December 2022"
+          ]
+        },
+        {
+          "id": "usta-code-regional",
+          "url": "https://www.usta.com/es/content/dam/usta/sections/midwest/pdfs/mid-south-illinois/2023-league/TheCode.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "3: provide the opponent a 5-minute warm-up (ten minutes if there are no ballpersons); Warm-up is not practice; hit shots directly to the opponent",
+            "18: any player on the court affected may call a let as soon as the player becomes aware of the ball; loses the right if unreasonably delays",
+            "42: not go behind an adjacent court ... while a point is in play; wait until the point is over; return directly, preferably the server",
+            "연도 표시 없음(글에 명시됨)"
+          ]
+        },
+        {
+          "id": "usta-friend-at-court-2026",
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "2026 Edition 확인",
+            "Part 2 The Code 목차: 1 Courtesy is expected / 3 Warm-up is not practice / 5 Player makes calls on own side of net / 12 Out calls reversed / 18 Let called when ball rolls on court / 31 Server announces score / 32 Disputes / 42 Retrieving stray balls",
+            "본문은 변환본 0~120000자 전 범위에서 확인되지 않음(100000자 이후는 ITF 규칙 부록). 글은 이 한계를 참고 자료에 명시함"
+          ]
+        },
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Rule 29(e): The warm-up time shall be a maximum of five (5) minutes, unless otherwise decided by the event organisers"
+          ]
+        },
+        {
+          "id": "tennis-australia-rules",
+          "url": "https://www.tennis.com.au/play/discover-tennis/rules-regulations",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Wait for your turn and avoid disrupting ongoing matches"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-243-club-first-visit-level-gap",
+      "contentHash": "5d1eefa31c476673e256903864dd9923a74f53ff2850bc4f122dad80b33216ac",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 100,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 지적 세 가지가 모두 고쳐졌습니다. '각주'가 '안내 문장'으로 바뀌어 지침의 문서 구조(각주 기호 없이 최소 기준 표 위에 놓인 문장)와 맞습니다.",
+        "지침의 단계 설명이 2.5부터 시작하고 1.5·2.0 설명이 없다는 점, NTRP 범위는 1.5부터라는 점을 밝혀 완전 입문자가 2.5를 최저로 오해하지 않게 했습니다.",
+        "USTA 2025년 3월 지침의 2.5·3.0·3.5 최소 기준 문장과 'other sports' 안내(3.0 아래로 평가하지 말 것)를 원문대로 옮겼고, NTRP 범위(1.5~7.0, 0.5 단위)와 '컴퓨터 등급이 없으면 리그 전 자가 평가'도 USTA 원문과 일치합니다.",
+        "USTA 스포츠맨십 페이지의 인내심 문장이 부모·친구·관중·코치 대상 항목임을 정확히 밝혔고, The Code 1번 본문 판본의 한계와 Friend at Court 2026 목차 대조를 참고 자료에 적었습니다.",
+        "말하기 예시와 약한 쪽·강한 쪽 행동 표가 모두 편집부 예시·권고로 표시돼 있고, 사이트 NTRP 테스트를 실제 코드와 같은 '15문항 비공식 자가점검'으로 소개했습니다."
+      ],
+      "deductions": [],
+      "sources": [
+        {
+          "id": "usta-understanding-ntrp",
+          "url": "https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "from 1.5 (beginner) through 7.0 (touring pro), in 0.5 increments"
+          ]
+        },
+        {
+          "id": "usta-ntrp-faq",
+          "url": "https://www.usta.com/en/home/play/adult-tennis/programs/national/usta-ntrp-ratings-faqs.print.html",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "SR1: If a player does not have a computer rating, the player must self-rate before entering a USTA League program"
+          ]
+        },
+        {
+          "id": "usta-ntrp-guidelines-2025",
+          "url": "https://www.usta.com/content/dam/usta/2025-pdfs/general-experience-player-guidelines-3-5-25-.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Updated March 2025",
+            "2.5: primarily working on getting the ball in play and have limited or no match experience",
+            "3.0: can only sustain short rallies and have participated in some organized match play",
+            "3.5: fairly consistent in maintaining rallies with moderately paced shots; several years of organized match play",
+            "Players new to tennis who have had competitive experience in other sports ... not rate below 3.0 (각주 기호 없는 안내 문장)",
+            "1.5·2.0 레크리에이션 설명 없음"
+          ]
+        },
+        {
+          "id": "usta-code-regional",
+          "url": "https://www.usta.com/es/content/dam/usta/sections/midwest/pdfs/mid-south-illinois/2023-league/TheCode.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "1: Courtesy is expected. Tennis is a game that requires cooperation and courtesy"
+          ]
+        },
+        {
+          "id": "usta-friend-at-court-2026",
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "2026 Edition 확인",
+            "Part 2 The Code 목차: 1 Courtesy is expected / 3 Warm-up is not practice / 5 Player makes calls on own side of net / 12 Out calls reversed / 18 Let called when ball rolls on court / 31 Server announces score / 32 Disputes / 42 Retrieving stray balls",
+            "본문은 변환본 0~120000자 전 범위에서 확인되지 않음(100000자 이후는 ITF 규칙 부록). 글은 이 한계를 참고 자료에 명시함"
+          ]
+        },
+        {
+          "id": "usta-sportsmanship",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-sportsmanship.html",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "For Parents, Friends, Spectators and Coaches: Be understanding and patient with new players as they learn the game"
+          ]
+        },
+        {
+          "id": "repo-ntrp-test",
+          "url": "repo:src/app/utility/ntrp-test/page.tsx; src/lib/questions.ts",
+          "official": false,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "15문항 비공식 자가점검, 공식 등급 아님"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-244-club-first-visit-match-record",
+      "contentHash": "3aa8c9aaf359b041fb7f2cfd5abb9be984b71c0ee0c307605d9e8a87b1f7e26b",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 100,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 거부 사유가 해소됐습니다. 저장 기능이 없는 /utility/match-recorder 링크와 '기록을 남길 수 있다'는 문장이 본문·FAQ·요약 어디에도 남아 있지 않고(리뷰어가 part24 파일 전체에서 match-recorder 문자열이 없음을 확인), 대신 종이 수첩·휴대폰 메모 앱·개인 스프레드시트처럼 실제로 기록이 남는 수단을 권합니다.",
+        "두세 번의 기록을 비교하려면 여섯 칸을 옮긴 양식을 하나 만들어 방문마다 한 줄씩 더하라는 구체적인 방법을 제시해, 1차의 유용성 감점 원인(기록 유실)을 직접 해결했습니다.",
+        "가상 예시 표가 4열로 줄었고, 빠진 두 칸(진행 방식·몸 상태)은 표 앞 문장으로 옮겨 모바일 가독성 문제를 해결했습니다. 표의 수치(A 2/2·2/3 큰 차이, B 2/2·2/3 맞음)와 본문의 해석이 서로 맞습니다.",
+        "The Code 31번(게임 첫 포인트 전 게임 스코어, 이후 매 포인트 전 포인트 스코어)과 32번의 세 가지 해결 방법이 원문 순서와 일치하고, 호주테니스협회·NHS 인용도 원문과 같습니다.",
+        "통증 기록을 '진단이 아니라 진료 때 설명을 돕는 메모'로 한정하고 111이 영국 번호임을 밝혔으며, 다른 회원의 실명·연락처를 적지 말라는 개인정보 권고가 구체적입니다."
+      ],
+      "deductions": [],
+      "sources": [
+        {
+          "id": "usta-code-regional",
+          "url": "https://www.usta.com/es/content/dam/usta/sections/midwest/pdfs/mid-south-illinois/2023-league/TheCode.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "31: The server shall announce the game score before the first point of a game and the point score before each subsequent point of the game",
+            "32: Count all points and games agreed upon ... replay only disputed points or games; Play from a score mutually agreeable to all players; Spin a racket or toss a coin (order of preference)"
+          ]
+        },
+        {
+          "id": "usta-friend-at-court-2026",
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "2026 Edition 확인",
+            "Part 2 The Code 목차: 1 Courtesy is expected / 3 Warm-up is not practice / 5 Player makes calls on own side of net / 12 Out calls reversed / 18 Let called when ball rolls on court / 31 Server announces score / 32 Disputes / 42 Retrieving stray balls",
+            "본문은 변환본 0~120000자 전 범위에서 확인되지 않음(100000자 이후는 ITF 규칙 부록). 글은 이 한계를 참고 자료에 명시함"
+          ]
+        },
+        {
+          "id": "tennis-australia-rules",
+          "url": "https://www.tennis.com.au/play/discover-tennis/rules-regulations",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Announce the score before each serve to avoid confusion"
+          ]
+        },
+        {
+          "id": "nhs-warm-up",
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Stop the exercise immediately if you feel any pain or become unwell",
+            "If you are concerned about any symptoms, or they do not go away, get help from 111"
+          ]
+        },
+        {
+          "id": "repo-match-recorder",
+          "url": "repo:src/data/blog-content/part24-quality-rewrites.ts (aw2-244 항목 전체)",
+          "official": false,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "/utility/match-recorder 링크·소개 문장 제거 확인",
+            "내부 링크 /blog/aw2-234-women-shoulder-care-match-record, aw2-241·243·245 존재 확인"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-245-club-first-visit-common-mistakes",
+      "contentHash": "b5c87814963cd7772d2ab226ced3095a698cb47d526b45dc55a00fc09f758776",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 지적 세 가지가 모두 고쳐졌습니다. 참고 자료에 18번이 추가돼 FAQ 인용과 맞고, 7번 '대신 할 일'에 구체적인 질문 문장이 들어갔으며, 2번과 7번 상황에도 바로잡는 말 예시가 생겼습니다.",
+        "일곱 행의 근거(The Code 3·5·31·42번, 호주테니스협회 세 문장, NHS, ITF 제12조)가 리뷰어가 다시 읽은 원문과 일치하고 모든 근거에 나라 표기가 붙어 있습니다.",
+        "5번 상황 예시를 The Code 32번 첫 번째 방법(동의한 포인트·게임은 세고 다툼만 다시 하기)과 연결해, 편집부 예시가 규범과 어떻게 맞닿는지 보여 줍니다.",
+        "빈도 자료가 없음을 밝히고 순서를 '코트에서 마주치는 순서'로 정해 근거 없는 '흔한 실수 순위'를 만들지 않았습니다.",
+        "규칙 퀴즈를 실제 코드(pickQuestions가 12문항 선택)와 같은 '12문항'으로 소개했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "6번 말 예시와 FAQ '애매한 공을 아웃이라고 했는데 자신이 없어요'",
+          "reason": "아웃 콜을 인으로 바꾸라고만 하고 그 포인트가 어떻게 되는지는 말하지 않습니다. 이 글이 근거로 쓰는 The Code 12번은 아웃 콜을 뒤집으면 포인트가 상대에게 가고 다시 하지 않는다고 적습니다(서브 폴트 콜 예외). 또 '바로잡는 순서' 2단계는 상대에게 되돌릴 방법을 묻고 따르라고 해, 미국 규범이 이미 결과를 정한 상황에서 독자가 포인트를 다시 하자고 제안할 여지를 남깁니다.",
+          "fix": "6번 예시나 FAQ에 'The Code 12번(미국 기준)은 아웃 콜을 뒤집으면 그 포인트를 상대에게 주고 다시 하지 않는다고 적습니다'를 덧붙이고, 참고 자료의 The Code 항목 번호에 12번을 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-code-regional",
+          "url": "https://www.usta.com/es/content/dam/usta/sections/midwest/pdfs/mid-south-illinois/2023-league/TheCode.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "3: Warm-up is not practice; hit shots directly to the opponent",
+            "5: A player calls all shots landing on, or aimed at, the player's side of the net",
+            "12: Out calls reversed ... The point goes to the opponent and is not replayed (글에서 다루지 않음)",
+            "18: any player on the court affected may call a let as soon as the player becomes aware of the ball",
+            "31: Server announces score",
+            "32: dispute methods in order of preference",
+            "42: not go behind an adjacent court while a point is in play; return after the point is over, preferably to the server"
+          ]
+        },
+        {
+          "id": "usta-friend-at-court-2026",
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "2026 Edition 확인",
+            "Part 2 The Code 목차: 1 Courtesy is expected / 3 Warm-up is not practice / 5 Player makes calls on own side of net / 12 Out calls reversed / 18 Let called when ball rolls on court / 31 Server announces score / 32 Disputes / 42 Retrieving stray balls",
+            "본문은 변환본 0~120000자 전 범위에서 확인되지 않음(100000자 이후는 ITF 규칙 부록). 글은 이 한계를 참고 자료에 명시함"
+          ]
+        },
+        {
+          "id": "tennis-australia-rules",
+          "url": "https://www.tennis.com.au/play/discover-tennis/rules-regulations",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Wait for your turn and avoid disrupting ongoing matches",
+            "Announce the score before each serve",
+            "If unsure, always give your opponent the benefit of the doubt"
+          ]
+        },
+        {
+          "id": "nhs-warm-up",
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Warm up properly before exercising",
+            "Stop the exercise immediately if you feel any pain or become unwell",
+            "111 advice"
+          ]
+        },
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Rule 12: ball touching a line is regarded as touching the court"
+          ]
+        },
+        {
+          "id": "repo-rules-quiz",
+          "url": "repo:src/app/tennis-rules-quiz/page.tsx; src/lib/tennisQuiz.ts",
+          "official": false,
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "pickQuestions가 12문항을 고름, 페이지 설명도 12문항"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-14T18:35:00+09:00"
+}
