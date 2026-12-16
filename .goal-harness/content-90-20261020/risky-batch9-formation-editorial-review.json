@@ -1,0 +1,639 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-16T08:45:00+09:00",
+  "reviewStage": "risky_batch9_integrated_source",
+  "scope": "/blog/aw2-049-doubles-poaching-cue-match-record, /blog/aw2-050-doubles-poaching-cue-common-mistakes, /blog/aw2-056-doubles-i-formation-beginner-checklist, /blog/aw2-057-doubles-i-formation-twenty-min-routine, /blog/aw2-058-doubles-i-formation-level-gap",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ITF 2026 Rules of Tennis PDF(규칙 14·15·16·17·19(d)·24(a)(g)(h)(l)·26 사례 5 원문), USTA The Code 텍사스 지부 PDF(19·34·35항 원문, 문서 전체에 발행 연도·판 날짜 표시 없음 확인), USTA Friend at Court 2025 PDF(목차의 Code 19·34·35 번호·제목만 텍스트로 확인, 본문 텍스트는 두 구간 모두 추출되지 않아 텍사스본과의 문구 일치는 확인 불가), USTA What's the Call 'Poaching peril'(날짜 표시 없음)·'Hitting my doubles partner with a serve'(2020-02-20), USTA 자이저 'Poaching in Doubles'(2019-12-06)·'Defeating the I-Formation'(2019-09-20), USTA Texas 브라텍 칼럼(2024-11-24, CMPC), USTA School Team Tennis Manual PDF(Poach·I Formation 용어 정의, Week 3 Day 1 드릴; 연습 계획 페이지에 © 2018 표기만 있음), LTA Matt Smith 신호 글(작성일 없음), LTA 카이에 인터뷰(작성일 없음), NHS Sprains and strains(2024-04-23 검토, 111·999 박스). 일부 WebFetch 결과는 도구의 저장본(retrieved_at 2026-09~12)이었음. 내부 링크 aw2-246·271·274·275·049·050·056·057은 저장소의 part24/25/21 파일에 실재하고, 이 5개 슬러그는 part22~26 override·content 파일에 없어 part21 항목이 렌더링됨을 확인.",
+  "items": [
+    {
+      "route": "/blog/aw2-049-doubles-poaching-cue-match-record",
+      "contentHash": "b9fcec16a4000cfbb5155ec2ade487c4400d7079fbff0b2c711de58cbcf50e83",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 규칙 15·24(g)(h)(l), USTA The Code 19항, USTA 'Poaching peril'의 인용이 원문과 정확히 일치하며, The Code를 'USTA 텍사스 지부가 올린 판, 발행 연도 표시 없음'으로 본문과 참고 자료 양쪽에 한계를 밝혔습니다.",
+        "여섯 칸 양식마다 '왜 적나' 근거를 LTA 스미스·카이에, USTA 자이저 자료에 연결했고, 편집부 해석·권고를 구분해 표시했습니다.",
+        "가상 기록 예시와 그 읽는 법이 표 내용과 논리적으로 맞고(1·3번 와이드 약속 포칭 → 커버 확인), '한 경기로 결론 내지 않는다'는 규칙까지 이어져 실제로 쓸 수 있습니다.",
+        "자이저 기사 날짜(2019-12-06), 브라텍 칼럼(2024-11-24, CMPC) 등 출처 메타데이터가 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "excerpt(요약문)",
+          "reason": "요약문이 '포칭하다 네트를 넘겨 친 공을 누가 콜하는지(ITF 규칙·USTA The Code)'라고 적어 ITF 규칙이 콜 주체를 정하는 것처럼 읽힙니다. ITF 규칙 24(h)는 실점만 정하고 콜 주체는 The Code 19항이 정합니다.",
+          "fix": "'네트를 넘겨 친 공은 실점(ITF 규칙 24(h))이고, 심판 없는 경기에서 누가 콜하는지는 USTA The Code를 참고해 정리했습니다'처럼 두 출처의 역할을 나눠 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'기록을 다음 경기 약속으로 바꾸는 규칙' 끝 문단",
+          "reason": "'손목이나 팔꿈치가 아프다면' 발리 손목 체크리스트(aw2-271)의 NHS 기준을 보라고 하지만, 그 글의 NHS 기준은 손목 통증 기준이라 팔꿈치 통증에는 맞는 진료 기준이 아닙니다.",
+          "fix": "'손목이 아프다면'으로 범위를 좁히거나, 팔꿈치는 해당 기준이 있는 글·자료로 따로 안내하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'경기 뒤 적을 여섯 칸' 4번 칸",
+          "reason": "'상대가 친 위치'를 베이스라인 뒤/코트 안쪽 두 칸으로만 나누고, 출처에 세부 기준이 없다고 밝힌 뒤 해석 지침이 '같은 조합이 반복되는지 본다'에 그쳐 다른 칸보다 분석이 얕습니다.",
+          "fix": "이 칸을 어떻게 읽을지(예: 코트 안쪽 공에서 반응 포칭이 실수로 끝나면 다음 경기 약속을 어떻게 바꿀지) 편집부 권고로 한두 문장 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "title(제목)",
+          "reason": "제목이 '서브 코스·신호·포칭 종류·결과·커버'로 다섯 항목만 나열해 본문의 여섯 칸(상대가 친 위치 누락)과 어긋납니다.",
+          "fix": "제목에 '상대 위치'를 넣거나 '여섯 칸으로 적기'처럼 칸 수와 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "규칙 15: 리턴 뒤 두 선수 누구나 칠 수 있음",
+            "규칙 24(g)(h)(l) 원문"
+          ]
+        },
+        {
+          "id": "code-tx",
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "The Code 19항: 선수가 포인트 인정, 상대는 콜 자격 없음",
+            "PDF에 발행 연도·판 표시 없음 확인"
+          ]
+        },
+        {
+          "id": "fac2025",
+          "url": "https://www.usta.com/content/dam/usta/2025-pdfs/2025-friend-at-court.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "목차에 Code 19 같은 제목(본문 텍스트는 추출 불가)"
+          ]
+        },
+        {
+          "id": "lta-signals",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "Matt Smith, 서브마다 보통 적어도 두 신호, 새끼손가락·검지·엄지, 펼친 손·주먹",
+            "작성일 표시 없음"
+          ]
+        },
+        {
+          "id": "lta-cayer",
+          "url": "https://www.lta.org.uk/advantage-home/content/how-to-improve-your-doubles-skills-your-questions-answered-by-expert-lta-coach-louis-cayer/",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "반응·예측·약속 포칭",
+            "와이드면 가운데까지, T면 두 발이 센터라인을 살짝 넘김",
+            "약속 포칭 때 서버가 다운더라인 커버",
+            "일반·I 포메이션 모두 포칭 가능",
+            "랠리 중 포칭"
+          ]
+        },
+        {
+          "id": "zaiser-poach",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-game--poaching-in-doubles.html",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "벤 자이저 직함, 2019-12-06, 상대가 어디서 치는지 보고 공격 시점 결정"
+          ]
+        },
+        {
+          "id": "bratek",
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "CMPC, 2024-11-24, 서브하는 파트너에게 포칭 계획 알림, 포인트·체인지오버 사이 의논"
+          ]
+        },
+        {
+          "id": "poaching-peril",
+          "url": "https://www.usta.com/en/home/improve/tennis-rules/national/what-s-the-call--poaching-peril.html",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "넘어오기 전에 친 공은 친 선수가 콜, 상대는 물어볼 수 있음, Code 19 근거, 날짜 표시 없음"
+          ]
+        },
+        {
+          "id": "netgen",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-High-School-Team-Tennis-Manual.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "Poach 용어 정의"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-050-doubles-poaching-cue-common-mistakes",
+      "contentHash": "e08bfcedda1836086c69d752a3f106c0d832e3fe015cf384ceff3be0e76f5b9f",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "The Code 19·34·35항과 ITF 규칙 24(g)(h)(l)·26 사례 5의 요지가 원문과 정확히 일치하며, 실수 4에서 'USTA 텍사스 지부 게시본, 발행 연도 표시 없음'과 미국 지침이라는 한계를 밝혔습니다.",
+        "일곱 가지 실수마다 '대신 할 것'과 근거를 짝지어 독자가 바로 약속으로 옮길 수 있고, 한눈에 보기 표가 본문과 일치합니다.",
+        "몸 페인트는 허용, 방해만을 위한 팔·라켓 흔들기는 불허라는 경계를 정확히 짚어 동호인 분쟁을 줄이는 데 실용적입니다.",
+        "기존 글의 근거 없는 빈도 기준(한 세트 두세 번 등)을 걷어내고 편집부 권고로 표시한 절차만 남겼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "summary(요약)",
+          "reason": "'포칭 실수는 발리 기술보다 약속과 규칙에서 먼저 생깁니다'는 원인의 선후를 단정하는 비교 주장인데 근거 자료가 없습니다(작성자가 삭제한 '대부분 기술이 아니라 소통 방식에서 비롯됩니다'와 같은 유형).",
+          "fix": "'이 글은 발리 기술보다 약속과 규칙에서 생기는 포칭 실수를 다룹니다'처럼 범위 설명으로 바꾸세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "첫 문단 첫 문장",
+          "reason": "'포칭을 몇 번 해 본 조합이라도 같은 장면에서 점수를 내주곤 합니다'는 출처 없는 일반화입니다.",
+          "fix": "'같은 장면에서 점수를 내준다면 아래 일곱 가지를 점검해 보세요'처럼 조건문으로 바꾸세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'참고한 자료' 단락",
+          "reason": "참고 자료가 이름만 나열하고 주소·작성일 한계(LTA 두 글 작성일 표시 없음 등)는 049 글로 넘겨, 이 글만 읽는 독자는 LTA 자료의 성격과 날짜 한계를 확인할 수 없습니다.",
+          "fix": "본문에 이미 링크한 자료라도 참고 자료 단락에 LTA 두 글의 '작성일 표시 없음'과 The Code '발행 연도 표시 없음'을 한 줄씩 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "끝 문단 손목 통증 안내",
+          "reason": "'발리 손목 고정 실수 글과 그 시리즈 첫 글의 진료 기준'으로 두 번 이동하게 해, 진료 기준이 실제로 있는 aw2-271로 바로 가는 링크가 없습니다.",
+          "fix": "진료 기준 문구에 /blog/aw2-271-volley-wrist-fix-beginner-checklist 링크를 직접 거세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "실수 6",
+          "reason": "약속 포칭인데 리턴이 두 사람 사이 가운데로 오는 경우처럼 '건너간 사람이 친다'로 정리되지 않는 장면을 다루지 않아, 두 사람이 겹치는 원인 분석이 짧습니다.",
+          "fix": "가운데·로브 리턴처럼 건너간 사람이 닿지 못하는 공은 누가 맡을지 편집부 권고로 한 줄 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "규칙 15, 24(g)(h)(l)",
+            "규칙 26 사례 5: 파트너는 자기 쪽 어디든, 방해 시 방해 규칙"
+          ]
+        },
+        {
+          "id": "code-tx",
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "19항 스스로 인정",
+            "34항 파트너 간 말하기",
+            "35항 몸 페인트·자리 바꾸기 허용, 방해만을 위한 움직임·소리 불허",
+            "발행 연도 표시 없음 확인"
+          ]
+        },
+        {
+          "id": "fac2025",
+          "url": "https://www.usta.com/content/dam/usta/2025-pdfs/2025-friend-at-court.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "목차의 Code 19·34·35 번호와 제목"
+          ]
+        },
+        {
+          "id": "lta-signals",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "펼친 손·주먹, 서브 코스 신호",
+            "Change it up(편해지지 않게, 방향·스핀·전술)",
+            "건너가는 척이 상대의 위험 감수·실수 유발"
+          ]
+        },
+        {
+          "id": "lta-cayer",
+          "url": "https://www.lta.org.uk/advantage-home/content/how-to-improve-your-doubles-skills-your-questions-answered-by-expert-lta-coach-louis-cayer/",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "약속 포칭 때 서버의 다운더라인 커버",
+            "와이드/T 서브별 거리",
+            "랠리 중 포칭"
+          ]
+        },
+        {
+          "id": "bratek",
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "서브하는 파트너에게 포칭 계획 알림"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-056-doubles-i-formation-beginner-checklist",
+      "contentHash": "319d89821b880c29c32ca0e3d14522cf4af72bce87d4dbf50ef7258a15297a8d",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "I 포메이션 정의를 USTA 매뉴얼 용어 설명 원문(서버는 센터 마크 가까이, 파트너는 센터 서비스 라인 위에 웅크림)과 정확히 일치시켰습니다.",
+        "ITF 규칙 14·15·16·17·19(d)·24(a)(l)·26 사례 5와 USTA 'What's the call'(2020-02-20) 내용이 모두 원문과 맞고, 규칙이 정한 것과 편집부 권고를 표로 구분했습니다.",
+        "The Code를 'USTA 텍사스 지부 게시본', '발행 연도 표시 없음', 미국 비심판 경기 지침으로 표시해 출처 한계를 밝혔습니다.",
+        "펼친 손·주먹 신호를 I 포메이션 방향 신호로 그대로 쓰면 오독될 수 있다는 실무적 주의가 유용합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "highlight(하이라이트)",
+          "reason": "'두 번 연속 폴트면 포인트를 잃습니다'까지 'ITF 규칙 19'로만 출처를 달았지만, 실점 규정은 규칙 24(a)입니다(FAQ에서는 바르게 표기).",
+          "fix": "하이라이트 출처를 'ITF 규칙 19(d)·24(a)'로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "체크리스트 2번",
+          "reason": "방향 신호를 '따로 정하라'고만 하고 예시(예: 손가락으로 오른쪽·왼쪽 가리키기 등 편집부 예시)가 없어 처음 쓰는 조합이 바로 정하기 어렵습니다.",
+          "fix": "편집부 예시로 방향 신호 한 가지를 제시하고, 둘이 같은 뜻으로 읽는지 확인하는 방법을 한 줄 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'처음 쓰기 전 체크리스트' 3~5번",
+          "reason": "서브 코스(T/와이드)와 전위가 갈라지는 방향의 관계를 다루지 않아, LTA 서브 코스 신호를 소개하고도 I 포메이션에서 어떻게 연결할지가 빠져 있습니다.",
+          "fix": "서브 코스와 갈라질 방향을 어떻게 짝지을지 편집부 권고로 한 문단 보강하세요(근거 자료가 없다면 그 사실도 밝힐 것)."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "규칙 14·15 순서, 리턴 뒤 누구나 칠 수 있음",
+            "규칙 16 서버 위치, 17 번갈아 섬",
+            "규칙 19(d), 24(a)(l)",
+            "규칙 26 사례 5(파트너 위치·방해)"
+          ]
+        },
+        {
+          "id": "netgen",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-High-School-Team-Tennis-Manual.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "I Formation 용어 정의"
+          ]
+        },
+        {
+          "id": "zaiser-i",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--defeating-the-i-formation.html",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "2019-09-20, 리시버의 망설임·샷 선택 실수, 대체로 안전하게 가운데로"
+          ]
+        },
+        {
+          "id": "hit-partner",
+          "url": "https://www.usta.com/en/home/improve/tennis-rules/national/what-s-the-call--hitting-my-doubles-partner-with-a-serve.html",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "2020-02-20, I 포메이션 첫 서브가 파트너에 맞으면 폴트, 다시 서브, ITF 규칙 19"
+          ]
+        },
+        {
+          "id": "code-tx",
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "35항 페인트·자리 바꾸기 허용, 방해만을 위한 움직임 불허",
+            "발행 연도 표시 없음 확인"
+          ]
+        },
+        {
+          "id": "fac2025",
+          "url": "https://www.usta.com/content/dam/usta/2025-pdfs/2025-friend-at-court.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "목차의 Code 35 'Body movement'"
+          ]
+        },
+        {
+          "id": "lta-signals",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "서브마다 보통 적어도 두 신호"
+          ]
+        },
+        {
+          "id": "lta-cayer",
+          "url": "https://www.lta.org.uk/advantage-home/content/how-to-improve-your-doubles-skills-your-questions-answered-by-expert-lta-coach-louis-cayer/",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "일반·I 포메이션 모두 포칭 가능, I는 두 사람이 가운데에 있어 어느 쪽으로든 이동",
+            "약속 포칭 때 서버 다운더라인 커버"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-057-doubles-i-formation-twenty-min-routine",
+      "contentHash": "6411c9b7da2961620cb67310a298ccc0c3a86ee40ef825b6284dd330b2c70b9f",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 매뉴얼 3주차 1일 드릴('I formation with underhand feed, play point first from deuce side, then from ad side')을 정확히 옮기고, 미국 중고등학교 팀용 자료이며 시간·인원·기준은 편집부 예시라고 밝혔습니다.",
+        "단계마다 '다음 단계로 넘어갈 신호'와 멈출 기준을 둬, 20분을 완성 약속이 아닌 점검 시간으로 설계했습니다.",
+        "NHS 염좌 안내(2024-04-23 검토)의 111·999 기준을 원문과 맞게 인용하고 '예를 들어'로 일부 인용임을 밝혔으며, 국내 적용은 편집부 적용으로 표시했습니다.",
+        "3인 연습 배치 등 동호인 현실에 맞춘 변형이 유용합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'이럴 땐 멈추거나 앞 단계로' 아래 NHS 문단",
+          "reason": "NHS 111(긴급 상담) 기준을 '그날 정형외과 진료'로 옮겼는데, 원문은 상담 창구 연락을 말하므로 진료 수준이 달라집니다. 편집부 적용으로 표시는 했지만 '그날 정형외과'라는 구체 처방은 근거 없이 좁혀졌습니다.",
+          "fix": "'그날 의료기관(정형외과 등)에 문의하거나 진료를 받으세요'처럼 원문 수준에 맞게 완화하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "20분 구성 표 13~18분 행",
+          "reason": "넘어갈 신호가 '(마지막 단계) 속도를 올리기 전에 위 신호들이 실제 서브에서도 유지되는지'로 숫자 기준 없이 모호해, 다른 단계와 달리 판정이 어렵습니다.",
+          "fix": "앞 단계와 같은 형식으로 '실제 서브 열 번 중 여덟 번 이상 약속대로 갈라짐' 같은 편집부 기준을 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "20분 구성 표 전반",
+          "reason": "LTA 신호 설명이 서브 코스 신호를 첫 신호로 든다고 소개하면서도 루틴에는 서브 코스 신호를 맞추는 단계가 없어 방향 신호 한 가지만 연습합니다.",
+          "fix": "13~18분 단계에 서브 코스 신호를 한 가지 더하거나, 첫날은 코스 신호를 빼는 이유를 편집부 권고로 밝히세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "netgen",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-High-School-Team-Tennis-Manual.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "I Formation 정의",
+            "Week 3 Day 1 드릴 원문"
+          ]
+        },
+        {
+          "id": "lta-signals",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "서브마다 보통 적어도 두 신호"
+          ]
+        },
+        {
+          "id": "zaiser-i",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--defeating-the-i-formation.html",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "2019-09-20, 리시버에게 가운데로 받아넘기라는 조언(대체로 안전)"
+          ]
+        },
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "규칙 19(d)",
+            "규칙 24(l)"
+          ]
+        },
+        {
+          "id": "hit-partner",
+          "url": "https://www.usta.com/en/home/improve/tennis-rules/national/what-s-the-call--hitting-my-doubles-partner-with-a-serve.html",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "I 포메이션 첫 서브가 파트너에 맞으면 폴트, 다시 서브"
+          ]
+        },
+        {
+          "id": "nhs-sprain",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "NHS 111 연락 기준(매우 아프거나 악화, 붓기·멍이 크거나 악화, 체중을 싣지 못하거나 몇 걸음 넘게 걷지 못함)",
+            "999/A&E 네 가지 기준",
+            "2024-04-23 검토"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-058-doubles-i-formation-level-gap",
+      "contentHash": "2c671bf913bccdaa96dcac4575a0bedebcbe029fee6fa434cd95fcc68de13b7e",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "실력(NTRP)별 기준 자료가 없다는 점을 첫 문단·표 캡션·FAQ에서 반복해 밝히고, '함께 써 본 경험' 기준의 편집부 단계라고 정직하게 표시했습니다.",
+        "단계 판단 질문 세 개와 판정 규칙이 서로 모순 없이 맞고, 057의 넘어갈 신호 숫자와도 일치합니다.",
+        "LTA 스미스·카이에, USTA 자이저, The Code 35항 인용이 원문과 일치하며 익숙한 조합 단계에서 상대의 가운데 리턴 대응을 약속에 넣게 한 논리가 설득력 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'익숙한 조합: 상대도 적응한다' 첫 문장",
+          "reason": "자이저 원문은 I 포메이션이 리시버의 망설임이나 샷 선택 실수로 '이어질 수 있다(can lead to)'고 하는데, 본문은 '망설이기 쉽지만'으로 경향을 더 강하게 표현했습니다(056·057은 '~할 수 있다'로 정확히 옮김).",
+          "fix": "'어느 쪽으로 움직일지 몰라 망설이거나 샷 선택을 잘못할 수 있지만'으로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'익숙한 조합' 본문 The Code 인용과 '참고한 자료' 단락",
+          "reason": "The Code를 'USTA 텍사스 지부 게시본'으로만 적고 '발행 연도 표시 없음' 한계는 이 글에 없으며(056으로 넘김), FAQ에서 인용한 ITF 규칙 26 사례 5가 참고 자료 목록에서 빠졌습니다.",
+          "fix": "본문 또는 참고 자료에 'The Code는 발행 연도 표시 없음'을 적고, 참고 자료 목록에 ITF 규칙 26 사례 5를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'몇 번 써 본 조합' 마지막 문장",
+          "reason": "'약속한 방향과 반응 포칭이 겹칠 때 누가 우선인지 정해 둡니다'라고만 하고 어떤 기준으로 정할지 예시가 없어 실행하기 어렵습니다.",
+          "fix": "편집부 권고로 우선순위 예시 한 가지(예: 신호로 약속한 방향이 우선, 반응 포칭은 자리 지킴 신호일 때만)를 제시하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "단계별 점검 표 '서브 코스' 행(익숙한 조합)",
+          "reason": "카이에의 '와이드면 가운데까지, T면 두 발이 센터라인을 살짝 넘김'은 일반적인 전위 위치 기준인데, 이미 센터 서비스 라인 위에서 출발하는 I 포메이션에 그대로 옮겨 적어 I 포메이션에서 이 기준이 어떻게 바뀌는지 설명이 없습니다.",
+          "fix": "카이에 기준은 일반 대형 기준임을 밝히고, I 포메이션에서는 갈라진 뒤 어디까지 갈지 편집부 해석으로 따로 적으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-signals",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "두 신호(서브 코스, 서버 파트너 움직임 — 원문 'after the point')",
+            "Change it up",
+            "건너가는 척"
+          ]
+        },
+        {
+          "id": "lta-cayer",
+          "url": "https://www.lta.org.uk/advantage-home/content/how-to-improve-your-doubles-skills-your-questions-answered-by-expert-lta-coach-louis-cayer/",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "반응·예측 포칭, 랠리 중 포칭",
+            "와이드/T 서브별 갈 거리"
+          ]
+        },
+        {
+          "id": "zaiser-i",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--defeating-the-i-formation.html",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "2019-09-20, 'can lead to indecisiveness or making a poor shot selection', 대체로 안전하게 가운데로"
+          ]
+        },
+        {
+          "id": "code-tx",
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "35항 페인트·자리 바꾸기 허용, 방해만을 위한 움직임 불허"
+          ]
+        },
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T08:45:00+09:00",
+          "claims": [
+            "규칙 19(d)",
+            "규칙 24(l)",
+            "규칙 26 사례 5"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-16T08:45:00+09:00",
+  "postReviewEdits": [
+    {
+      "route": "/blog/aw2-049-doubles-poaching-cue-match-record",
+      "change": "검수자 지적대로 요약문에서 네트 넘겨 치기 실점은 ITF 규칙 24(h), 누가 콜하는지는 USTA The Code로 두 출처의 역할을 나눔",
+      "note": "점수와 감점은 그대로 둠"
+    },
+    {
+      "route": "/blog/aw2-050-doubles-poaching-cue-common-mistakes",
+      "change": "검수자 지적대로 요약문 첫 문장을 근거 없는 일반화 대신 글의 범위 설명으로, 첫 문단 첫 문장을 조건문으로 바꿈",
+      "note": "점수와 감점은 그대로 둠"
+    },
+    {
+      "route": "/blog/aw2-056-doubles-i-formation-beginner-checklist",
+      "change": "검수자 지적대로 하이라이트 출처를 ITF 규칙 19(d)와 24(a)로 나눠 표시함",
+      "note": "점수와 감점은 그대로 둠"
+    },
+    {
+      "route": "/blog/aw2-057-doubles-i-formation-twenty-min-routine",
+      "change": "검수자 지적대로 NHS 111 기준의 국내 적용을 그날 의료기관(정형외과 등)에 문의하거나 진료를 받는 것으로 완화함",
+      "note": "점수와 감점은 그대로 둠"
+    },
+    {
+      "route": "/blog/aw2-058-doubles-i-formation-level-gap",
+      "change": "검수자 지적대로 리시버 설명을 원문의 가능성 표현으로 고치고, The Code 게시본에 발행 연도 표시 없음을 적고, 참고 자료에 ITF 규칙 26조 사례 5를 더함",
+      "note": "점수와 감점은 그대로 둠"
+    }
+  ]
+}

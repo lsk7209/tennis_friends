@@ -713,7 +713,7 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
       "description": "후르카츠가 6-3, 3-6, 7-6(8)로 이긴 결승입니다. <a href=\"https://en.rolexshanghaimasters.com/en/media/news/hurkacz-delayed-title-defence\" target=\"_blank\" rel=\"noopener noreferrer\">상하이 마스터스 공식 회고</a>는 그가 상대의 매치 포인트 한 번을 막아낸 뒤 두 번째 마스터스 1000 타이틀을 얻었다고 기록합니다. 첫 두 세트를 한 세트씩 나눈 뒤의 결승이라는 점과, 매치 포인트를 막아낸 사실을 함께 읽을 수 있습니다. 최종 승리만으로 경기 내내 우세했다고 해석하지 않도록 돕는 사례입니다."
     },
     "fanAppeal": "<p>두 결승에서 서로 다른 전환 장면을 비교해 보는 관람 노트를 제안합니다. 마이애미에서는 첫 세트 5-6 리턴 게임, 상하이에서는 상대 매치 포인트가 있던 장면을 기준으로 잡습니다. 먼저 공식 기록으로 상황을 확인하고 영상에서 직접 본 선택만 적습니다.</p><p>노트 형식: 대회·연도 / 세트·게임 점수 / 서브 또는 리턴 / 다음 타구의 위치 / 포인트 결과 / 다시 확인할 질문. 가상 메모: “마이애미 첫 세트 5-6의 리턴 게임을 다시 보고, 리턴이 들어간 뒤 준비 위치를 확인하겠다.” 이 문장은 실제 분석 결과를 채운 것이 아니라 관찰할 질문의 예입니다. 하이라이트에 그 장면이 없으면 관찰하지 못한 것으로 남기세요.</p><p>패배 직전 장면에서 이겼다는 결과만으로 개인의 성격이나 다른 경기의 승부를 예측하기보다, 실제 포인트를 함께 보는 데 의미를 둡니다.</p>",
-    "recentForm": "<p><strong>자료 확인: 2026년 10월 20일. 경기 기록의 연도: 2021·2023년.</strong></p><p>마이애미 결승 보도와 윔블던 대진표는 2021년 기록입니다. 상하이 자료는 2026년에 게시된 글에서 2023년 결승을 회고하는 부분을 사용했습니다. 게시일과 경기 연도를 구분해 읽으세요.</p><p>현재 순위·부상 상태·출전 일정은 이 기록으로 판단할 수 없습니다. 이후 결과와 현재 정보를 확인하려면 <a href=\"https://www.atptour.com/en/players/hubert-hurkacz/hb71/overview\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 선수 프로필</a>을 따로 대조하세요. 이 링크는 최신 정보 확인 경로이며 위 역사 사실은 실제 읽은 대회 자료를 근거로 삼았습니다.</p>",
+    "recentForm": "<p><strong>자료 확인: 2026년 12월 12일. 경기 기록의 연도: 2021·2023년. 2024년 이후 흐름은 게시일이 있는 공식 자료 기준입니다.</strong></p><p>마이애미 결승 보도와 윔블던 대진표는 2021년 기록입니다. 상하이 자료는 2026년 10월 7일에 게시된 글에서 2023년 결승을 회고하는 부분을 사용했습니다. 게시일과 경기 연도를 구분해 읽으세요.</p><h3>공식 프로필의 기본 정보</h3><p>키는 공식 자료마다 1cm 차이가 납니다. <a href=\"https://ausopen.com/players/poland/hubert-hurkacz\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 프로필</a>은 196cm, <a href=\"https://www.rolandgarros.com/en-us/players/31976-h.hurkacz\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>은 1.95m로 적습니다. 두 프로필 모두 폴란드 브로츠와프 출생, 오른손잡이, 단식 최고 순위 6위로 표기합니다. 호주오픈 프로필이 2026년 12월 9일(멜버른 시간) 갱신 기준으로 표기한 단식 순위는 30위입니다.</p><h3>2023년 상하이 우승 이후</h3><p><a href=\"https://en.rolexshanghaimasters.com/en/media/news/hurkacz-delayed-title-defence\" target=\"_blank\" rel=\"noopener noreferrer\">상하이 마스터스의 2026년 10월 7일 기사</a>에 따르면 2023년 상하이 이후 그의 단식 타이틀은 2024년 에스토릴 오픈 하나입니다. 같은 기사는 그가 2024년 윔블던에서 처음 다친 오른쪽 무릎 때문에 2025년 7월 수술을 받았다고 전합니다. 2026년에는 폴란드의 유나이티드컵 우승에 힘을 보탰고, 기사 게시 시점에는 청두 결승과 베이징 4강을 거쳐 2025년 4월 이후 처음으로 톱30 복귀를 앞두고 있었습니다.</p><p>이 내용은 게시일이 있는 기사와 갱신일이 있는 프로필을 옮긴 것이며, 현재 몸 상태나 다음 대회 출전 여부를 뜻하지 않습니다. 이후 결과와 현재 정보는 <a href=\"https://www.atptour.com/en/players/hubert-hurkacz/hb71/overview\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 선수 프로필</a>에서 따로 확인하세요. 이 링크는 최신 정보 확인 경로이며, 위 사실은 실제로 읽은 대회 자료와 그랜드슬램 대회 프로필을 근거로 삼았습니다.</p>",
     "faq": [
       {
         "question": "후르카츠의 마스터스 우승과 윔블던 성적은 어떻게 다른가요?",
@@ -5815,62 +5815,10 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
         }
     },
     'milos-raonic': {
+        careerStatus: "은퇴 (2026년 1월 발표)",
         name: '밀로스 라오니치', nameEn: 'Milos Raonic', country: 'Canada', countryFlag: '🇨🇦', image: '/images/players/milos-raonic.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '캐나다의 미사일맨. 윔블던 결승에 진출했던 최초의 캐나다 남성 선수로, 스마트한 경기 운영과 강력한 서브의 조화가 돋보입니다.',
-        detailedProfile: {
-            oneLineSummary: '"캐나다산 미사일", 스마트한 경기 운영과 강력한 서브의 조화.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🍁 "캐나다 테니스의 개척자"</div>
-                    <p>밀로스 라오니치는 캐나다 남자 선수 최초로 그랜드슬램(2016 윔블던) 결승에 진출하며 캐나다 테니스의 황금기를 연 선구자입니다. 항상 냉철하고 분석적인 태도로 경기에 임해 '교수님' 같은 느낌을 주기도 합니다.</p>
-                </div>
-            `,
-            playStyle: `
-                <p><strong>"서브 앤 포핸드 (Serve & Forehand)"</strong></p>
-                <p>전형적인 빅 서버이지만, 단순히 힘으로만 밀어붙이지 않고 다양한 구질과 코스를 활용하는 스마트한 플레이를 합니다. 네트 플레이도 수준급입니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>서브:</strong> 투어 역사상 최고 수준의 서브를 가졌습니다. 속도뿐만 아니라 코너를 찌르는 정확도가 예술입니다.</li>
-                    <li><strong>인사이드-아웃 포핸드:</strong> 서브 후 돌아서서 치는 역크로스 포핸드는 그의 주요 득점원입니다.</li>
-                    <li><strong>유리 몸:</strong> 잦은 부상이 항상 그의 발목을 잡았습니다. 건강할 때의 라오니치는 Top 5 레벨입니다.</li>
-                </ul>
-            `,
-            hexagonStats: [
-                { name: '서브 (Serve)', score: 10, description: '설명이 필요 없는 월드 클래스.' },
-                { name: '포핸드 (Forehand)', score: 9, description: '파괴력 발군.' },
-                { name: '네트 (Net)', score: 8, description: '발리 감각이 좋음.' },
-                { name: '스피드 (Speed)', score: 6, description: '큰 덩치치고는 기민함.' },
-                { name: '내구성을 (Durability)', score: 4, description: '부상이 너무 많음.' },
-                { name: '지능 (IQ)', score: 9, description: '철저한 분석과 전략.' }
-            ],
-            growthStory: `
-                <p>몬테네그로에서 태어나 3세 때 캐나다로 이민 왔습니다. 수학에 재능이 있어 대학 진학을 고려했으나 프로 테니스 선수의 길을 택했습니다. 2010년대 중반 세계 랭킹 3위까지 오르며 전성기를 구가했습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2016 윔블던 4강 vs 로저 페더러',
-                date: '2016. 07. 08',
-                description: '황제 페더러를 윔블던 센터 코트에서 꺾은 역사적인 날. 5세트 접전 끝에 페더러의 꿈을 저지하고 결승에 진출했습니다. 그의 서브와 멘탈이 빛을 발한 최고의 명승부였습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">😐 "무표정의 미학"</div>
-                    <p>경기 중 감정 표현이 거의 없고, 한쪽 팔에만 착용하는 암 슬리브가 트레이드마크입니다. 냉철한 승부사의 모습이 매력적입니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"간헐적 출전"</strong></p>
-                <p>은퇴설이 돌았으나 2023-2024년 틈틈이 대회에 출전하고 있습니다. 몸 상태가 온전치 않아 연속 출전은 어렵지만, 나오면 여전히 위협적인 서브를 보여줍니다.</p>
-            `,
-            faq: [
-                {
-                    question: '라오니치의 최고 랭킹은?',
-                    answer: '세계 랭킹 3위(2016년)까지 올랐었습니다.'
-                },
-                {
-                    question: '라오니치는 은퇴했나요?',
-                    answer: '아직 공식 은퇴하지 않았습니다. 부상 관리 차원에서 선택적으로 대회에 출전하고 있습니다.'
-                }
-            ]
-        }
+        longBio: "캐나다의 전 ATP 선수입니다. 1990년 12월 27일 몬테네그로 포드고리차에서 태어났고, 키 1.96m에 오른손잡이·투핸드 백핸드였습니다. 2016년 윔블던 결승에 올라 앤디 머리에게 졌고, 그해를 커리어 최고 3위로 마쳤습니다. ATP 투어 단식 8회 우승했으며, 2024 파리 올림픽 1회전이 마지막 경기였고 2026년 1월 11일 은퇴를 발표했습니다.",
+        detailedProfile: {"oneLineSummary":"2016 윔블던 준우승, 그해 최고 3위, 투어 단식 8회 우승. 2026년 1월 은퇴를 발표한 캐나다 선수.","whyNotable":"<p>밀로스 라오니치(Milos Raonic)는 캐나다 국적의 전 ATP 선수입니다. <a href=\"https://www.atptour.com/~/media/files/media-guide/2015/2015_player_bios_r_to_z_birthdays.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2015년 ATP 미디어 가이드 선수 정보</a>에 따르면 1990년 12월 27일 몬테네그로 포드고리차에서 태어났고, 키는 1.96m(6피트 5인치), 오른손잡이에 투핸드 백핸드를 씁니다. 같은 자료는 2008년에 프로로 전향했다고 적고 있습니다.</p><p>그는 2026년 1월 11일 소셜미디어에 '때가 왔다, 나는 테니스에서 은퇴한다'고 올리며 은퇴를 발표했습니다(<a href=\"https://www.atptour.com/en/news/raonic-retirement-announcement-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 마지막 경기는 2024 파리 올림픽 1회전이었습니다. 은퇴한 선수이므로 이 페이지는 현재 순위를 적지 않습니다.</p><p><a href=\"https://www.tenniscanada.com/news/pro-tennis/2026/tennis-canada-pays-tribute-to-canadian-tennis-icon-milos-raonic-following-his-retirement-announcement\" target=\"_blank\" rel=\"noopener noreferrer\">테니스캐나다의 은퇴 헌정 기사</a>(2026년 1월 12일)가 정리한 캐나다 테니스 속 기록은 다음과 같습니다.</p><ul><li>그랜드슬램 단식 결승에 오른 유일한 캐나다 남자 선수(2016 윔블던)</li><li>캐나다 선수 최고 단식 순위 기록 보유(2016년 시즌을 세계 3위로 마감)</li><li>ATP 단식 타이틀 8개, <a href=\"/players/felix-auger-aliassime\">펠릭스 오제알리아심</a>과 함께 캐나다 선수 최다 타이</li><li>그랜드슬램 8강 이상 10회</li><li>2016년 ATP 파이널스 단식 4강, 캐나다 선수 최초</li><li>데이비스컵 단식 17승(세바스티앙 라로와 함께 캐나다 선수 최다 타이), 2012 런던·2024 파리 올림픽 출전</li></ul><p>외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>라오니치를 이야기할 때 빠지지 않는 것은 서브입니다. 테니스캐나다는 헌정 기사에서 '6피트 5인치의 라오니치는 역대 최고의 서버 가운데 한 명으로 인정받는다'고 평가했고, 그가 통산 에이스 8,445개로 역대 에이스 순위 9위에 오른 채 커리어를 마쳤다고 밝혔습니다(<a href=\"https://www.tenniscanada.com/news/pro-tennis/2026/tennis-canada-pays-tribute-to-canadian-tennis-icon-milos-raonic-following-his-retirement-announcement\" target=\"_blank\" rel=\"noopener noreferrer\">테니스캐나다 기사</a>). 에이스 순위는 테니스캐나다가 기사에 적은 값을 옮긴 것입니다.</p><p>이 페이지는 최고 서브 속도 같은 수치를 적지 않습니다. 확인한 공식 자료에서 그 기록을 찾지 못했기 때문입니다. 능력치 점수도 매기지 않습니다.</p><h3>경기 영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>듀스 코트와 애드 코트에서 첫 서브를 주로 어느 쪽(바깥·몸쪽·가운데)으로 넣는가?</li><li>서브 다음 첫 공을 포핸드로 치기 위해 어느 쪽으로 움직이는가?</li><li>브레이크 포인트에서 서브 방향이 평소와 달라지는가?</li></ul><p>동호회 경기에 옮겨 볼 점이 있다면, 자기 첫 서브의 방향과 득점을 코트별로 나눠 적어 보는 것입니다. <a href=\"/utility/serve-placement-mapper\">서브 코스 매핑 가이드</a>에서 듀스·애드 코트 구분을 참고할 수 있습니다. 이는 관찰 방법의 제안이며 라오니치의 기술을 분석한 결과가 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"라오니치 연도별 주요 기록\" tabindex=\"0\"><table><caption>라오니치 연도별 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1990년 12월 27일</th><td>몬테네그로 포드고리차 출생</td><td>2015 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">8살</th><td>테니스를 시작</td><td>ATP 은퇴 기사</td></tr><tr><th scope=\"row\">2007년</th><td>테니스캐나다 국립 테니스 센터에 초기 선수로 합류</td><td>테니스캐나다 기사</td></tr><tr><th scope=\"row\">2008년</th><td>프로 전향</td><td>2015 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2012년</th><td>런던 올림픽 출전</td><td>테니스캐나다 기사</td></tr><tr><th scope=\"row\">2014년</th><td>윔블던 4강, 로저 페더러에게 4-6, 4-6, 4-6 패</td><td>윔블던 공식 기록(페더러 출전 기록)</td></tr><tr><th scope=\"row\">2016년</th><td>호주오픈 4강, 인디언웰스 결승, 윔블던 결승, ATP 파이널스 4강, 시즌을 커리어 최고 3위로 마감</td><td>ATP 은퇴 기사, 테니스캐나다 기사</td></tr><tr><th scope=\"row\">2016년 윔블던</th><td>윔블던 4강에서 페더러에게 6-3, 6-7(3), 4-6, 7-5, 6-3 승. 결승에서 앤디 머리에게 4-6, 6-7(3), 6-7(2) 패</td><td>윔블던 공식 기록(페더러·머리 출전 기록)</td></tr><tr><th scope=\"row\">2024년 1월</th><td>2년 가까운 부상 공백 뒤 복귀한 이후 투어 레벨 10번째 경기였던 호주오픈 1회전 도중 부상으로 기권</td><td>ATP 2024년 1월 기사</td></tr><tr><th scope=\"row\">2024년 파리 올림픽</th><td>1회전에서 도미니크 쾨퍼에게 7-6(2), 6-7(5), 6-7(1) 패, 마지막 경기</td><td>ATP 은퇴 기사</td></tr><tr><th scope=\"row\">2026년 1월 11일</th><td>소셜미디어로 은퇴 발표</td><td>ATP 은퇴 기사, 테니스캐나다 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.atptour.com/~/media/files/media-guide/2015/2015_player_bios_r_to_z_birthdays.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2015 ATP 미디어 가이드(PDF)</a>, <a href=\"https://www.atptour.com/en/news/raonic-retirement-announcement-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 기사</a>, <a href=\"https://www.tenniscanada.com/news/pro-tennis/2026/tennis-canada-pays-tribute-to-canadian-tennis-icon-milos-raonic-following-his-retirement-announcement\" target=\"_blank\" rel=\"noopener noreferrer\">테니스캐나다 헌정 기사</a>, <a href=\"https://assets.wimbledon.com/archive/draws/pdfs/players/46b4b837-fdf7-4dbc-8f13-ec874d127e3b_MS.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">윔블던 공식 기록: 페더러 출전 기록(PDF)</a>, <a href=\"https://assets.wimbledon.com/archive/draws/pdfs/players/8f26f4bd-e448-4e10-bdc9-076cb4682324_MS.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">윔블던 공식 기록: 머리 출전 기록(PDF)</a>, <a href=\"https://www.atptour.com/en/news/de-minaur-raonic-australian-open-2024-monday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024 호주오픈 기사</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p><h3>부상과 공백: 공식 기사에 적힌 범위</h3><p>ATP는 2024년 1월 15일 기사에서 라오니치가 '2년 가까운 부상 공백' 뒤 복귀해 투어 레벨 10번째 경기를 치르던 중 호주오픈 1회전에서 기권했다고 전했습니다(<a href=\"https://www.atptour.com/en/news/de-minaur-raonic-australian-open-2024-monday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 하루 앞선 특집 기사에서 그는 '여러 부상을 겪으며 서둘러 복귀하지 않는 법을 배웠다'고 말했습니다(<a href=\"https://www.atptour.com/en/news/raonic-australian-open-2024-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 이 페이지는 부상의 진단명이나 치료 내용은 다루지 않습니다.</p>","signatureMatch":{"title":"2016 윔블던 4강 vs 로저 페더러","date":"2016년 윔블던 대회","description":"라오니치가 로저 페더러를 5세트 끝에 이긴 준결승입니다. 윔블던 공식 기록(페더러 출전 기록)에 따르면 점수는 라오니치 기준 6-3, 6-7(3), 4-6, 7-5, 6-3이었고, 라오니치는 6번 시드였습니다. 2년 전 2014년 윔블던 4강에서는 페더러에게 4-6, 4-6, 4-6으로 졌습니다. 테니스캐나다는 이 승리로 그가 윔블던 결승에 올랐다고 정리했고, 결승에서는 앤디 머리에게 4-6, 6-7(3), 6-7(2)로 졌습니다(윔블던 공식 기록). 영상을 볼 때는 4세트 이후 그의 첫 서브 방향을 직접 세어 보세요. 이 횟수는 이 페이지가 계산한 값이 아니라 독자가 기록할 항목입니다.","sourceUrl":"https://assets.wimbledon.com/archive/draws/pdfs/players/46b4b837-fdf7-4dbc-8f13-ec874d127e3b_MS.pdf"},"fanAppeal":"<p>캐나다 팬에게 라오니치는 기록의 출발점입니다. 테니스캐나다 기사에 따르면 그는 2007년 국립 테니스 센터에 처음 합류한 선수들 가운데 한 명이었고, 데이비스컵과 올림픽에서 캐나다 대표로 뛰었습니다. 테니스캐나다의 가빈 지브 대표는 '밀로스는 이 나라가 배출한 가장 위대한 운동선수 가운데 한 명'이라고 말했습니다(<a href=\"https://www.tenniscanada.com/news/pro-tennis/2026/tennis-canada-pays-tribute-to-canadian-tennis-icon-milos-raonic-following-his-retirement-announcement\" target=\"_blank\" rel=\"noopener noreferrer\">테니스캐나다 기사</a>).</p><p>2016년 윔블던 결승 상대는 <a href=\"/players/andy-murray\">앤디 머리</a>였고, 4강에서 이긴 상대는 <a href=\"/players/roger-federer\">로저 페더러</a>였습니다. 두 경기 기록은 윔블던 공식 출전 기록 PDF에서 확인할 수 있습니다.</p><h3>서브 관전 기록표 예시</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"라오니치 서브 관전 기록표\" tabindex=\"0\"><table><caption>첫 서브 방향 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">듀스 코트</th><td>첫 서브 방향(바깥·몸쪽·가운데)과 득실</td><td>“가운데 3회, 2득점”</td></tr><tr><th scope=\"row\">애드 코트</th><td>첫 서브 방향과 득실</td><td>“바깥 2회, 2득점”</td></tr><tr><th scope=\"row\">서브 다음 첫 공</th><td>포핸드로 돌아서 쳤는지</td><td>“포핸드 역크로스”</td></tr><tr><th scope=\"row\">중요한 포인트</th><td>브레이크 포인트에서 고른 방향</td><td>“몸쪽”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 16일. 라오니치는 은퇴한 선수입니다.</strong></p><p>라오니치는 2026년 1월 11일 은퇴를 발표했습니다. 마지막 경기는 2024년 파리 올림픽 1회전으로, 도미니크 쾨퍼에게 7-6(2), 6-7(5), 6-7(1)로 졌습니다(<a href=\"https://www.atptour.com/en/news/raonic-retirement-announcement-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 테니스캐나다는 다음 날인 1월 12일 헌정 기사를 냈습니다(<a href=\"https://www.tenniscanada.com/news/pro-tennis/2026/tennis-canada-pays-tribute-to-canadian-tennis-icon-milos-raonic-following-his-retirement-announcement\" target=\"_blank\" rel=\"noopener noreferrer\">테니스캐나다 기사</a>).</p><p>은퇴 뒤의 새 역할은 이 페이지가 공식 자료로 확인하지 못해 적지 않았습니다. 은퇴 선수이므로 순위 정보도 싣지 않습니다.</p>","faq":[{"question":"라오니치는 은퇴했나요?","answer":"네. 2026년 1월 11일 소셜미디어로 은퇴를 발표했습니다. 마지막 경기는 2024년 파리 올림픽 1회전에서 도미니크 쾨퍼에게 7-6(2), 6-7(5), 6-7(1)로 진 경기입니다(ATP 기사)."},{"question":"라오니치의 최고 랭킹은?","answer":"단식 3위입니다. ATP와 테니스캐나다는 그가 2016년 시즌을 커리어 최고인 세계 3위로 마쳤다고 밝혔고, 테니스캐나다는 이것이 지금도 캐나다 선수 최고 단식 순위 기록이라고 적었습니다."},{"question":"2016년 윔블던 결승 결과는?","answer":"앤디 머리에게 4-6, 6-7(3), 6-7(2)로 졌습니다. 4강에서는 로저 페더러를 6-3, 6-7(3), 4-6, 7-5, 6-3으로 이겼습니다(윔블던 공식 기록)."},{"question":"라오니치의 서브 최고 속도는?","answer":"이 페이지가 확인한 공식 자료에서 최고 서브 속도 기록을 찾지 못해 적지 않았습니다. 테니스캐나다는 그가 통산 에이스 8,445개로 역대 에이스 순위 9위에 오른 채 커리어를 마쳤다고 밝혔습니다."},{"question":"라오니치는 어디에서 태어났나요?","answer":"2015 ATP 미디어 가이드에 따르면 1990년 12월 27일 몬테네그로 포드고리차에서 태어났습니다. 선수로서는 캐나다를 대표했고, 2007년 테니스캐나다 국립 테니스 센터에 합류했습니다."}]}
     },
     'nick-kyrgios': {
         name: '닉 키리오스', nameEn: 'Nick Kyrgios', country: 'Australia', countryFlag: '🇦🇺', image: '/images/players/nick-kyrgios.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
@@ -6465,58 +6413,10 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
 
     // --- New Additions (Batch 3) ---
     'andy-roddick': {
+        careerStatus: "은퇴 (2012 US오픈)",
         name: '앤디 로딕', nameEn: 'Andy Roddick', country: 'United States', countryFlag: '🇺🇸', image: '/images/players/andy-roddick.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '광속 서브의 대명사. 시속 240km가 넘는 강서브를 앞세워 세계 1위에 올랐던 미국의 마지막 자존심입니다. 페더러라는 벽에 막혀 아쉽게 2인자에 머문 비운의 스타이기도 합니다.',
-        detailedProfile: {
-            oneLineSummary: '미국 남자 테니스의 마지막 1위, 페더러의 그늘에 가려진 "광속 서버".',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🚀 "Mr. Serve"</div>
-                    <p>한때 세계에서 가장 빠른 서브 기록(249.4km/h)을 보유했었습니다. 2003년 US 오픈 우승자이자 세계 랭킹 1위였으나, 커리어 내내 '천적' 로저 페더러에게 막혀 4번의 그랜드슬램 준우승을 기록했습니다. 하지만 그의 유머와 열정은 많은 사랑을 받았습니다.</p>
-                </div>
-            `,
-            playStyle: `
-                <p><strong>"빅 서버 + 포핸드"</strong></p>
-                <p>서브로 압박하고 포핸드로 끝내는 단순하지만 강력한 패턴을 구사했습니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>서브:</strong> 짧고 폭발적인 모션에서 나오는 서브는 알고도 못 막는 수준이었습니다.</li>
-                    <li><strong>포핸드:</strong> 엄청난 톱스핀을 건 포핸드 역크로스가 주무기였습니다.</li>
-                    <li><strong>네트:</strong> 코치 래리 스테판키를 만난 후 발리 능력을 보완하여 올라운더 면모를 갖췄습니다.</li>
-                </ul>
-            `,
-            hexagonStats: [
-                { name: '서브 (Serve)', score: 10, description: '전설적.' },
-                { name: '파워 (Power)', score: 9.5, description: '강력함.' },
-                { name: '포핸드 (Forehand)', score: 9.5, description: '해머.' },
-                { name: '멘탈 (Mental)', score: 9, description: '열정.' },
-                { name: '이동 (Movement)', score: 7, description: '평범.' },
-                { name: '백핸드 (Backhand)', score: 7, description: '약점.' }
-            ],
-            growthStory: `
-                <p>미국 텍사스 오스틴에 거주하고 있습니다. 주니어 시절부터 미국의 차세대 스타로 주목받았습니다. 은퇴 날, "개(반려견)를 산책시키고 싶다"는 소감을 남겨 화제가 되었습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2009 윔블던 결승 vs 로저 페더러',
-                date: '2009. 07. 05',
-                description: '가장 위대한 패배. 4시간 17분의 혈투, 마지막 5세트 스코어 14-16. 자신의 서브 게임을 딱 한 번 브레이크 당했는데 그것이 우승을 결정지은 순간이었습니다. 경기 후 "로저, 너 그거 알고 있니? 나 오늘 서브 딱 한 번 졌어"라는 농담 섞인 인터뷰로 관중을 울렸습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎙️ "입담꾼"</div>
-                    <p>기자회견실의 아이돌이었습니다. 유머러스하고 솔직한 인터뷰로 인기가 많았으며, 은퇴 후 방송 해설가로도 성공했습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"팟캐스트 스타"</strong></p>
-                <p>개인 팟캐스트를 운영하며 활발히 소통하고 있습니다. 현역 시절 못지않은 분석력과 입담을 자랑합니다.</p>
-            `,
-            faq: [
-                {
-                    question: '페더러와의 상대 전적?',
-                    answer: '3승 21패. 압도적인 열세였지만, 로딕은 "나는 그를 이기려고 노력하는 것을 멈추지 않았다"며 존중을 표했습니다.'
-                }
-            ]
-        }
+        longBio: "미국의 전 ATP 선수입니다(1982년 8월 30일 네브래스카주 오마하 출생). 2003년 US오픈에서 우승하고 그해 11월 세계 랭킹 1위에 올라 13주를 지켰습니다. 그랜드슬램 단식 결승에 다섯 번 올라 네 번은 로저 페더러에게 졌고, 2012년 US오픈을 끝으로 은퇴했습니다. 2017년 국제테니스 명예의 전당에 헌액됐습니다.",
+        detailedProfile: {"oneLineSummary":"2003 US오픈 우승과 세계 랭킹 1위(13주), 그랜드슬램 결승 5회를 기록하고 2012 US오픈에서 은퇴한 미국 선수.","whyNotable":"<p>앤디 로딕(Andy Roddick)은 미국 국적의 전 ATP 선수입니다. <a href=\"https://www.tennisfame.com/hall-of-famers/inductees/andy-roddick\" target=\"_blank\" rel=\"noopener noreferrer\">국제테니스 명예의 전당 소개 페이지</a>에 따르면 1982년 8월 30일 네브래스카주 오마하에서 태어났고, 오른손잡이에 투핸드 백핸드를 썼습니다. 2012년에 은퇴했으므로 이 페이지는 현재 순위를 다루지 않습니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p><p><a href=\"https://www.atptour.com/en/news/roddick-number-one-profile\" target=\"_blank\" rel=\"noopener noreferrer\">ATP의 2020년 9월 18일 세계 1위 선수 소개 기사</a>가 정리한 핵심 기록은 다음과 같습니다.</p><ul><li>2003 US오픈 우승. 결승에서 후안 카를로스 페레로를 6-3, 7-6(2), 6-3으로 이겼고, 이것이 그의 유일한 그랜드슬램 우승입니다.</li><li>2003년 11월 3일 세계 랭킹 1위(당시 21세 2개월), 통산 13주</li><li>2003년 연말 세계 1위. 1999년 안드레 애거시 이후 첫 미국인 연말 1위</li><li>투어 레벨 32회 우승(결승 기록 32승 20패)</li><li>그랜드슬램 결승 5회 중 4회 준우승, 모두 로저 페더러에게 패(윔블던 2004·2005·2009, US오픈 2006)</li></ul><p><a href=\"https://www.atptour.com/en/news/murray-number-one-profile\" target=\"_blank\" rel=\"noopener noreferrer\">ATP의 2020년 앤디 머리 소개 기사</a>는 2016년 머리가 연말 1위를 확정하기 전까지 ‘빅3’ 밖에서 연말 1위를 차지한 마지막 남자 선수가 2003년의 로딕이었다고 적습니다. 명예의 전당은 그가 2007년 미국의 데이비스컵 우승 멤버였다고 기록합니다. 아래 표는 그랜드슬램 주요 성적을 대회별로 모은 것입니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"로딕 그랜드슬램 주요 성적\" tabindex=\"0\"><table><caption>로딕의 그랜드슬램 주요 성적(국제테니스 명예의 전당 소개 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">우승·준우승</th><th scope=\"col\">4강</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>없음</td><td>2003, 2005, 2007, 2009</td></tr><tr><th scope=\"row\">윔블던</th><td>준우승 2004, 2005, 2009</td><td>2003</td></tr><tr><th scope=\"row\">US오픈</th><td>우승 2003, 준우승 2006</td><td>해당 없음(우승·준우승)</td></tr></tbody></table></div><p>롤랑가로스는 명예의 전당 소개 페이지에 4강 이상 기록이 없어 표에서 뺐습니다.</p>","playStyle":"<p>로딕을 설명할 때 공식 자료가 가장 먼저 꺼내는 단어는 서브입니다. 다만 이 페이지는 특정 시속 기록을 싣지 않고, 확인한 표현만 옮깁니다.</p><ul><li><a href=\"https://www.atptour.com/en/news/roddick-number-one-profile\" target=\"_blank\" rel=\"noopener noreferrer\">ATP의 2020년 9월 18일 기사</a>는 그의 ‘우렁찬 서브’와 ‘독특하게 짧게 줄인 서브 동작’을 특징으로 꼽고, 전성기에 시속 140마일(편집부 환산 약 225km)이 넘는 첫 서브를 넣었다고 썼습니다.</li><li>같은 기사에 따르면 로딕은 통산 9,068개의 에이스를 기록해, 기사 작성 시점(2020년 9월)에 9,000개를 넘긴 여섯 명 가운데 한 명이었습니다.</li><li>ATP는 그의 경기를 강한 포핸드를 앞세운 ‘강하게 때리는 경기’로 묘사했습니다.</li></ul><p>정리하면 서브로 포인트를 시작하고 포핸드로 마무리하는 흐름이 공식 기사에 반복해서 나옵니다. 상대 선수와 비교한 ‘가장 빠른’ 같은 판단은 이 페이지가 하지 않습니다.</p><h3>경기 영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>듀스 코트와 애드 코트에서 첫 서브를 어느 방향(와이드, 몸쪽, T)으로 넣는가?</li><li>첫 서브가 들어간 포인트에서 세 번째 타구가 포핸드인 경우는 몇 번인가?</li><li>브레이크 포인트에서 첫 서브 방향이 평소와 달라지는가?</li></ul><p>서브 방향을 직접 기록해 보고 싶다면 <a href=\"/utility/serve-placement-mapper\">서브 코스 기록 도구</a>를 함께 쓰세요. 이 질문은 관찰 기준의 예시이며 로딕의 경기를 분석한 결과가 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"로딕 연도별 주요 기록\" tabindex=\"0\"><table><caption>로딕 연도별 주요 기록(2026-12-16 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2000년</th><td>US오픈 주니어 우승</td><td>US오픈 공식 사이트</td></tr><tr><th scope=\"row\">2003년</th><td>US오픈 우승, 11월 3일 세계 1위, 연말 1위</td><td>ATP 기사</td></tr><tr><th scope=\"row\">2004~2005년</th><td>윔블던 결승 2년 연속 준우승(상대 로저 페더러)</td><td>ATP 기사·명예의 전당</td></tr><tr><th scope=\"row\">2006년</th><td>US오픈 준우승(상대 페더러)</td><td>ATP 기사·명예의 전당</td></tr><tr><th scope=\"row\">2007년</th><td>미국 대표로 데이비스컵 우승</td><td>명예의 전당</td></tr><tr><th scope=\"row\">2009년</th><td>윔블던 결승에서 페더러에게 5-7, 7-6(6), 7-6(5), 3-6, 16-14로 패</td><td>ATP 기사</td></tr><tr><th scope=\"row\">2012년</th><td>8월 30일(30번째 생일) 은퇴 예고, US오픈 4회전에서 후안 마르틴 델 포트로에게 진 경기가 마지막</td><td>US오픈 공식 사이트</td></tr><tr><th scope=\"row\">2017년</th><td>국제테니스 명예의 전당 헌액</td><td>명예의 전당</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.tennisfame.com/hall-of-famers/inductees/andy-roddick\" target=\"_blank\" rel=\"noopener noreferrer\">국제테니스 명예의 전당 소개 페이지</a>, <a href=\"https://www.atptour.com/en/news/roddick-number-one-profile\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 세계 1위 선수 소개 기사</a>, <a href=\"https://www.atptour.com/en/news/federer-retirement-memorable-matches\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 페더러 명경기 기사</a>, <a href=\"https://www.usopen.org/amp/en_US/news/articles/2017-08-28/2017-08-18_arthur_ashe_stadium_20_moments_for_20_years.html\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 공식 사이트 아서 애시 스타디움 20년 기사</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p><h3>2003년: 1년 안에 메이저 우승과 세계 1위</h3><p><a href=\"https://www.usopen.org/amp/en_US/news/articles/2017-08-28/2017-08-18_arthur_ashe_stadium_20_moments_for_20_years.html\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 공식 사이트</a>는 로딕이 2000년 이 대회 주니어 부문에서 우승한 뒤 3년 만에 남자 단식 정상에 올랐다고 소개합니다. <a href=\"https://www.atptour.com/en/news/roddick-number-one-profile\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>에 따르면 그해 US오픈 우승 두 달 뒤인 11월 3일, 파리 마스터스 4강 진출로 세계 1위에 올랐습니다.</p><h3>2004~2009년: 페더러와 만난 네 번의 결승</h3><p>로딕이 준우승한 그랜드슬램 결승 네 번의 상대는 모두 페더러였습니다. 같은 선수에게 결승에서 반복해서 졌다는 사실은 기록이지만, 이를 두고 어느 쪽이 ‘천적’인지 같은 평가는 이 페이지가 하지 않습니다.</p>","signatureMatch":{"title":"2009 윔블던 결승 vs 로저 페더러","date":"2009년 7월","description":"페더러가 로딕을 5-7, 7-6(6), 7-6(5), 3-6, 16-14로 이긴 결승입니다. ATP 기사에 따르면 경기 시간은 4시간 16분, 총 77게임이었고, ATP는 2022년 기사 작성 시점 기준으로 이 경기를 게임 수(77게임) 기준 가장 긴 남자 그랜드슬램 결승으로 기록했습니다. 로딕이 1세트를 먼저 따내고 5세트를 16-14까지 끌고 간 경기입니다. 영상을 볼 때는 5세트에서 로딕의 서브 게임이 듀스까지 간 횟수를 직접 세어 보세요. 이 수치는 이 페이지의 통계가 아니라 독자가 기록할 항목입니다.","sourceUrl":"https://www.atptour.com/en/news/federer-retirement-memorable-matches"},"fanAppeal":"<p><a href=\"https://www.atptour.com/en/news/roddick-number-one-profile\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>는 로딕을 강한 서브 못지않게 재치 있는 입담과 끈질긴 승부욕으로 기억되는 선수로 소개합니다. <a href=\"https://www.tennisfame.com/hall-of-famers/inductees/andy-roddick\" target=\"_blank\" rel=\"noopener noreferrer\">국제테니스 명예의 전당</a>은 그의 이름을 딴 앤디 로딕 재단(Andy Roddick Foundation)도 함께 소개합니다.</p><p>2012년 US오픈 마지막 경기 뒤 로딕은 관중에게 “매 순간을 사랑했다”고 말했습니다(<a href=\"https://www.usopen.org/amp/en_US/news/articles/2017-08-28/2017-08-18_arthur_ashe_stadium_20_moments_for_20_years.html\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 공식 사이트</a>).</p><h3>관전 기록표 예시</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"로딕 경기 관전 기록표\" tabindex=\"0\"><table><caption>로딕 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기·날짜</th><td>공식 기록에서 대회, 라운드, 날짜 확인</td><td>“2009 윔블던 결승”</td></tr><tr><th scope=\"row\">첫 서브 방향</th><td>듀스·애드 코트별로 와이드, 몸쪽, T 표시</td><td>“듀스 T 4, 와이드 2”</td></tr><tr><th scope=\"row\">세 번째 타구</th><td>첫 서브가 들어간 포인트의 세 번째 타구 종류</td><td>“포핸드 5, 백핸드 1”</td></tr><tr><th scope=\"row\">압박 상황</th><td>브레이크 포인트에서 서브 방향 변화</td><td>“평소와 같음/바뀜”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 영상을 보며 메모를 남길 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다. 그랜드슬램 결승 상대였던 선수의 기록은 <a href=\"/players/roger-federer\">로저 페더러</a> 프로필에서 볼 수 있습니다.</p>","recentForm":"<p><strong>자료 확인: 2026-12-16. 로딕은 은퇴 선수이므로 현재 순위나 출전 전망은 다루지 않습니다.</strong></p><p><a href=\"https://www.usopen.org/amp/en_US/news/articles/2017-08-28/2017-08-18_arthur_ashe_stadium_20_moments_for_20_years.html\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 공식 사이트</a>에 따르면 로딕은 30번째 생일인 2012년 8월 30일, 그해 US오픈을 마지막 대회로 삼겠다고 발표했습니다. 마지막 경기는 같은 대회 4회전으로, 후안 마르틴 델 포트로에게 7-6, 6-7, 2-6, 4-6으로 졌습니다.</p><p>은퇴 뒤 공식 기록으로 확인되는 일은 2017년 국제테니스 명예의 전당 헌액입니다(<a href=\"https://www.tennisfame.com/hall-of-famers/inductees/andy-roddick\" target=\"_blank\" rel=\"noopener noreferrer\">명예의 전당 소개 페이지</a>). 방송·팟캐스트 등 은퇴 이후 활동은 이 페이지가 공식 자료로 확인한 범위가 아니므로 다루지 않았습니다.</p>","faq":[{"question":"로딕은 언제 은퇴했나요?","answer":"2012년 8월 30일 30번째 생일에 은퇴를 예고했고, 2012년 US오픈 4회전에서 후안 마르틴 델 포트로에게 진 경기가 마지막이었습니다(US오픈 공식 사이트)."},{"question":"세계 1위는 언제, 얼마나 지켰나요?","answer":"ATP 기사에 따르면 2003년 11월 3일 세계 1위에 올랐고 통산 13주를 지켰습니다. 2003년을 연말 세계 1위로 마쳤습니다."},{"question":"그랜드슬램 결승 기록은 어떻게 되나요?","answer":"결승에 다섯 번 올라 2003 US오픈에서 우승했고, 나머지 네 번(윔블던 2004·2005·2009, US오픈 2006)은 모두 로저 페더러에게 졌습니다."},{"question":"로딕의 서브 속도 기록은 몇 km/h인가요?","answer":"이 페이지는 특정 최고 속도 기록을 싣지 않습니다. 공식 자료로 날짜와 측정 조건을 함께 확인하지 못했기 때문입니다. ATP 기사는 전성기에 시속 140마일(약 225km)이 넘는 첫 서브를 넣었고 통산 에이스가 9,068개라고 적고 있습니다. 국제테니스 명예의 전당 소개 페이지는 그랜드슬램 대회 최고 서브를 152마일(편집부 환산 약 245km)로 적고 있지만, 측정 대회와 날짜는 그 페이지에 없습니다."},{"question":"페더러와의 상대 전적은 몇 승 몇 패인가요?","answer":"ATP 상대 전적 페이지를 이 페이지 작성 시점에 확인하지 못해 숫자를 싣지 않았습니다. 확인된 사실은 그랜드슬램 결승 네 번에서 모두 페더러에게 졌다는 점입니다. 정확한 전적은 ATP 공식 사이트의 상대 전적 페이지에서 확인하세요."}]}
     },
     'lleyton-hewitt': {
         name: '레이튼 휴이트', nameEn: 'Lleyton Hewitt', country: 'Australia', countryFlag: '🇦🇺', image: '/images/players/lleyton-hewitt.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',

@@ -1,0 +1,520 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-16T13:05:00+09:00",
+ "reviewStage": "risky_batch14_integrated_source",
+ "scope": "/players/amanda-anisimova, /players/elina-svitolina, /players/emma-raducanu, /players/barbora-krejcikova, /players/daria-kasatkina (effective objects: new-30.ts for anisimova/krejcikova/kasatkina, female.ts for svitolina/raducanu; no static route folders; player-search-seo.ts entries for svitolina/krejcikova/kasatkina, builder output for anisimova/raducanu)",
+ "sourceAccess": "WebFetch로 직접 열람: WTA 선수 프로필 5건(아니시모바 프로필은 2026-10-29 저장본, 카사트키나는 2026-12-02 저장본), 아니시모바 WTA 경기 기록(앞 100,000자), WTA 기사 4건(라두카누 2021 US오픈, 2026 퀸스클럽 결승, 크레이치코바 2021 롤랑가로스 결승, 스비톨리나 도쿄 동메달), 롤랑가로스 2022 4강 기사. 열지 못함/미열람: usopen.org 2025 결승 기사(메타 태그만 반환), 윔블던 2024 대진표 PDF, WTA 2018 파이널스 결승 기사, 롤랑가로스 카사트키나 인터뷰 기사(시간 제한).",
+ "items": [
+  {
+   "route": "/players/amanda-anisimova",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 20,
+    "sources": 13,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 8,
+    "accessibility": 5
+   },
+   "total": 86,
+   "verdict": "FAIL",
+   "vetoes": [
+    "2026 도하 성적을 '4강'으로 적었으나 WTA 공식 경기 기록은 2026 도하 32강(2회전)에서 K. 플리스코바에게 5-7 7-6(3) 4-1(기권)으로 진 것으로 기록 — 공식 기록과 다른 선수 성적(whyNotable 2026 문단, growthStory 표 2026 행)."
+   ],
+   "strengths": [
+    "2025 윔블던(시비옹테크 0-6 0-6)·US오픈(사발렌카 3-6 6-7(3)) 결승 패와 도하(오스타펜코)·베이징(노스코바) 우승이 WTA 공식 경기 기록과 일치합니다.",
+    "2026 윔블던 32강(키스)과 퀸스클럽 8강(요비치)을 경기 기록으로 바로잡은 점이 좋습니다.",
+    "출생지 표기가 엇갈린다는 점을 밝히고 단정하지 않은 신중함이 돋보입니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 3,
+     "location": "whyNotable 2026 문단·growthStory 2026 행",
+     "reason": "'도하 4강'은 WTA 공식 경기 기록(2026 도하 32강 패, 상대 K. 플리스코바)과 어긋납니다.",
+     "fix": "'도하 4강'을 삭제하거나 '도하 32강 패'로 고치세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "oneLineSummary·longBio·FAQ1·growthStory '2026년 1월 5일 커리어 최고 3위'",
+     "reason": "WTA 프로필에는 'Career High 3'만 있고 날짜가 없으며, 같은 프로필 2025 요약은 '커리어 최고 4위로 시즌 종료'라고 적어 날짜를 확인할 수 없습니다.",
+     "fix": "날짜를 빼고 '커리어 최고 3위(WTA 프로필 표기)'로 쓰거나 날짜를 보여 주는 공식 순위 기사를 출처로 붙이세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "선수 기본 정보(backhand 필드)",
+     "reason": "'Two-handed' 백핸드 표기를 공식 출처에서 확인하지 못했습니다(WTA 프로필에 표기 없음, 저자도 미확인이라고 적음).",
+     "fix": "WTA 특집 기사 등 공식 출처로 백핸드 유형을 확인하거나 필드를 비워 두세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "whyNotable·growthStory US오픈 공식 기사 링크",
+     "reason": "usopen.org 기사가 WebFetch에서 본문 없이 열려 결승 스코어를 그 기사로 확인할 수 없었습니다(같은 내용은 WTA 경기 기록에서 확인됨).",
+     "fix": "스코어 근거를 WTA 공식 경기 기록으로 표기하거나 본문이 열리는 공식 기사로 바꾸세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "FAQ1·growthStory 근거 열",
+     "reason": "'2026년 1월 5일 3위'의 근거를 WTA 공식 프로필로 표기했지만 프로필에 그 날짜가 없습니다.",
+     "fix": "실제로 날짜가 적힌 출처를 인용하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "playStyle",
+     "reason": "플레이 스타일 분석이 없고 모든 선수에 같은 범용 관전 질문만 있어 이 선수 고유의 정보 가치가 낮습니다.",
+     "fix": "공식 기사·인터뷰 근거의 플레이 특징 2~3개를 출처와 함께 추가하세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "whyNotable·growthStory",
+     "reason": "2019~2024 경력(2022 롤랑가로스 8강 등 그랜드슬램 성적, 복귀 과정)이 거의 없고 2026 US오픈 32강 탈락(포타포바)도 빠져 맥락이 얕습니다.",
+     "fix": "공식 프로필의 연도별 요약에서 대표 그랜드슬램 성적과 2026 US오픈 결과를 보강하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable 끝·playStyle",
+     "reason": "'순위는 매주 바뀌므로…', '외부 출처 링크는 새 창에서…' 등 다섯 선수 공통 상투 문구가 반복돼 글이 기계적으로 읽힙니다.",
+     "fix": "공통 안내문은 한 번만 짧게 두고 선수별 문장으로 바꾸세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 2,
+     "location": "메타 title/description(buildPlayerSeoTitle/Description, PLAYER_SEARCH_SEO 항목 없음)",
+     "reason": "빌더가 '플레이스타일·강점', '주요 강점과 경기 흐름을 정리했습니다'를 렌더하지만 본문은 스타일 분석을 하지 않는다고 밝혀 검색 의도와 어긋납니다.",
+     "fix": "player-search-seo.ts에 이 선수 전용 title/description을 추가해 실제 본문(그랜드슬램 결승·WTA 1000 우승)을 반영하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-anisimova-profile",
+     "url": "https://www.wtatennis.com/players/326384/-amanda-anisimova-",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "2001년 8월 31일생, 1.80m, 오른손잡이",
+      "단식 4회 우승(2019 보고타, 2022 멜버른, 2025 도하·베이징)",
+      "2023년 4월 마드리드 뒤 휴식",
+      "Career High 3(날짜 없음, 2025 요약은 4위)",
+      "손목 부상으로 시즌 종료"
+     ]
+    },
+    {
+     "id": "wta-anisimova-record",
+     "url": "https://www.wtatennis.com/players/326384/amanda-anisimova/record",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "2025 윔블던 결승 0-6 0-6, US오픈 결승 3-6 6-7(3)",
+      "2026 호주오픈 8강(페굴라), 도하 32강(플리스코바), 퀸스클럽 8강(요비치), 윔블던 32강(키스), US오픈 32강(포타포바)"
+     ]
+    },
+    {
+     "id": "usopen-2025-final",
+     "url": "https://www.usopen.org/en_US/news/articles/2025-09-06/aryna_sabalenka_wins_second_straight_title_at_2025_us_open.html",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "열람 실패(메타 태그만 반환) — 어떤 주장도 확인하지 못함"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "'도하 4강'을 WTA 공식 경기 기록대로 삭제하거나 '도하 32강 패'로 고치세요(whyNotable, growthStory).",
+    "'2026년 1월 5일' 날짜를 근거가 있는 출처로 확인하거나 삭제하세요(oneLineSummary 제외 시에도 longBio·FAQ·표 모두).",
+    "이 선수 전용 PLAYER_SEARCH_SEO 항목을 추가해 '플레이스타일·강점' 문구를 없애세요.",
+    "US오픈 스코어 근거를 열리는 공식 출처(WTA 경기 기록)로 표기하세요."
+   ]
+  },
+  {
+   "route": "/players/elina-svitolina",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 92,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "커리어 최고 3위(2017년 9월 11일), 2018 WTA 파이널스 13번째 타이틀, 통산 20회 우승, 2026 오클랜드·로마 우승이 WTA 공식 프로필과 일치합니다.",
+    "도쿄 올림픽 동메달 스코어(1-6 7-6(5) 6-4)와 '우크라이나 첫 올림픽 테니스 메달'이 WTA 기사와 일치합니다.",
+    "출처 없는 수식어와 개인사 별칭을 걷어 내 신뢰도가 높아졌습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "선수 기본 정보(backhand 필드)",
+     "reason": "'Two-handed' 백핸드 표기를 공식 출처에서 확인하지 못했습니다(WTA 프로필에 표기 없음, 저자도 미확인이라고 적음).",
+     "fix": "WTA 특집 기사 등 공식 출처로 백핸드 유형을 확인하거나 필드를 비워 두세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "whyNotable·growthStory 2018 파이널스 스코어",
+     "reason": "WTA 2018 파이널스 결승 기사를 리뷰어가 직접 열지 못해 3-6 6-2 6-2 스코어는 기사로 재확인하지 못했습니다(결승 상대·13번째 타이틀은 프로필로 확인).",
+     "fix": "프로필에서 확인되는 범위로 근거를 표기하거나 스코어가 적힌 공식 결과 페이지를 함께 인용하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "playStyle",
+     "reason": "플레이 스타일 분석이 없고 모든 선수에 같은 범용 관전 질문만 있어 이 선수 고유의 정보 가치가 낮습니다.",
+     "fix": "공식 기사·인터뷰 근거의 플레이 특징 2~3개를 출처와 함께 추가하세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory 표",
+     "reason": "공식 프로필에 있는 2023 윔블던 4강(출산 후 복귀, 우승자 본드로우쇼바에게 패)이 빠져 경력의 핵심 전환점이 누락됐습니다.",
+     "fix": "2023 윔블던 4강을 공식 프로필 근거로 표에 추가하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable 끝·playStyle",
+     "reason": "'순위는 매주 바뀌므로…', '외부 출처 링크는 새 창에서…' 등 다섯 선수 공통 상투 문구가 반복돼 글이 기계적으로 읽힙니다.",
+     "fix": "공통 안내문은 한 번만 짧게 두고 선수별 문장으로 바꾸세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "FAQ '지금도 현역인가요?'",
+     "reason": "현역 판단을 본문 없는 뉴스 헤드라인(2027 오클랜드 출전)에 기대고 있습니다.",
+     "fix": "2026 로마 우승 등 날짜가 있는 경기 기록을 근거로 답하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-svitolina-profile",
+     "url": "https://www.wtatennis.com/players/316738/Elina-Svitolina",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "1994년 9월 12일 오데사, 1.74m, 오른손잡이",
+      "2017년 9월 11일 최고 3위",
+      "2018 WTA 파이널스 13번째 타이틀(결승 스티븐스)",
+      "2019 윔블던·US오픈 4강, 2025 호주오픈·롤랑가로스 8강",
+      "통산 20회, 2026 오클랜드(19번째)·로마(20번째) 우승"
+     ]
+    },
+    {
+     "id": "wta-tokyo-bronze",
+     "url": "https://www.wtatennis.com/news/2202795/tokyo-2020-svitolina-seals-bronze-medal-with-gritty-comeback-win-over-rybakina",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "동메달 결정전 리바키나 1-6 7-6(5) 6-4",
+      "우크라이나 첫 올림픽 테니스 메달"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/emma-raducanu",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 8,
+    "accessibility": 5
+   },
+   "total": 91,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "2021 US오픈 결승 페르난데스 6-4 6-3, 20세트 전승, 오픈 시대 첫 예선 통과 메이저 챔피언이 WTA 기사와 일치합니다.",
+    "2026 퀸스클럽 결승(6월 14일, 베키치에게 0-6 6-7(6))과 6월 런던 뒤 부상 시즌 종료가 공식 자료와 일치합니다.",
+    "부상 진단명을 단정하지 않아 의료 관련 위험을 피했습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "선수 기본 정보(backhand 필드)",
+     "reason": "'Two-handed' 백핸드 표기를 공식 출처에서 확인하지 못했습니다(WTA 프로필에 표기 없음, 저자도 미확인이라고 적음).",
+     "fix": "WTA 특집 기사 등 공식 출처로 백핸드 유형을 확인하거나 필드를 비워 두세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "whyNotable·growthStory 2021 US오픈 기사 링크",
+     "reason": "링크 주소가 'raducanu-xxx'로 끝나 임시 주소처럼 보입니다(실제로는 WTA 기사로 열림).",
+     "fix": "기사 제목('The improbable run of US Open champion Emma Raducanu')을 링크 텍스트·근거에 밝히고 정식 주소를 쓰세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "playStyle",
+     "reason": "플레이 스타일 분석이 없고 모든 선수에 같은 범용 관전 질문만 있어 이 선수 고유의 정보 가치가 낮습니다.",
+     "fix": "공식 기사·인터뷰 근거의 플레이 특징 2~3개를 출처와 함께 추가하세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory 표",
+     "reason": "2022~2025년 경력(2022년 7월 커리어 최고 10위 도달 등)이 비어 있어 2021과 2026 사이 맥락이 없습니다.",
+     "fix": "공식 프로필에서 2022~2025 대표 성적을 2~3줄 보강하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable 끝·playStyle",
+     "reason": "'순위는 매주 바뀌므로…', '외부 출처 링크는 새 창에서…' 등 다섯 선수 공통 상투 문구가 반복돼 글이 기계적으로 읽힙니다.",
+     "fix": "공통 안내문은 한 번만 짧게 두고 선수별 문장으로 바꾸세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 2,
+     "location": "메타 title/description(PLAYER_SEARCH_SEO 항목 없음)",
+     "reason": "빌더가 '플레이스타일·강점', '주요 강점과 경기 흐름을 정리했습니다'를 렌더해 본문 내용과 어긋납니다.",
+     "fix": "player-search-seo.ts에 US오픈 우승·2026 시즌 중심의 전용 title/description을 추가하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-raducanu-profile",
+     "url": "https://www.wtatennis.com/players/328366/emma-raducanu",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "2002년 11월 13일 토론토, 1.75m, 오른손잡이",
+      "Career High 10(날짜 없음)",
+      "2026 클루지나포카(치르스테아)·런던(베키치) 준우승",
+      "2026년 6월 런던 뒤 부상으로 시즌 종료"
+     ]
+    },
+    {
+     "id": "wta-raducanu-2021",
+     "url": "https://www.wtatennis.com/news/2252363/raducanu-xxx",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "결승 페르난데스 6-4 6-3",
+      "20세트 전승(10승)",
+      "오픈 시대 첫 예선 통과 메이저 챔피언"
+     ]
+    },
+    {
+     "id": "wta-queens-2026",
+     "url": "https://www.wtatennis.com/news/4519072/vekic-sweeps-past-raducanu-at-queens-for-first-wta-500-crown-first-title-since-2024",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "2026년 6월 14일 퀸스클럽 WTA 500 결승 베키치 6-0 7-6(6)"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/barbora-krejcikova",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 91,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "복식 그랜드슬램 7회, 2022 US오픈 커리어 그랜드슬램, 2018년 10월 22일 복식 1위, 2023·2024 연말 10위가 WTA 공식 프로필과 정확히 일치합니다.",
+    "2021 롤랑가로스 결승(6월 12일, 시드 없이 31번 시드 파블류첸코바에게 6-1 2-6 6-4)이 WTA 기사와 일치합니다.",
+    "표기가 모호한 'Career High 2'를 단식 최고 순위로 단정하지 않은 점이 신중합니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "선수 기본 정보(backhand 필드)",
+     "reason": "'Two-handed' 백핸드 표기를 공식 출처에서 확인하지 못했습니다(WTA 프로필에 표기 없음, 저자도 미확인이라고 적음).",
+     "fix": "WTA 특집 기사 등 공식 출처로 백핸드 유형을 확인하거나 필드를 비워 두세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "whyNotable 마지막 문단·growthStory 2026 행",
+     "reason": "2026 스헤르토헨보스 '준우승'은 공식 프로필상 몽고메리에게 기권(w/o) 패로, 결승을 치르지 않은 사실이 빠져 오해 소지가 있습니다.",
+     "fix": "'결승 기권으로 준우승'처럼 기권 사실을 밝히세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "whyNotable·growthStory 윔블던 2024 대진표 PDF",
+     "reason": "윔블던 2024 대진표 PDF를 리뷰어가 직접 열어 확인하지 못했습니다(우승·결승 상대 파올리니는 WTA 프로필로 확인).",
+     "fix": "윔블던 공식 결과 기사 등 텍스트로 열리는 공식 출처를 함께 인용하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "playStyle",
+     "reason": "플레이 스타일 분석이 없고 모든 선수에 같은 범용 관전 질문만 있어 이 선수 고유의 정보 가치가 낮습니다.",
+     "fix": "공식 기사·인터뷰 근거의 플레이 특징 2~3개를 출처와 함께 추가하세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory 표",
+     "reason": "2021~2023 단식 타이틀 흐름과 단식 커리어 최고 순위가 없어 단식 경력의 크기가 잘 드러나지 않습니다.",
+     "fix": "공식 자료로 단식 최고 순위와 날짜를 확인해 추가하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable 끝·playStyle",
+     "reason": "'순위는 매주 바뀌므로…', '외부 출처 링크는 새 창에서…' 등 다섯 선수 공통 상투 문구가 반복돼 글이 기계적으로 읽힙니다.",
+     "fix": "공통 안내문은 한 번만 짧게 두고 선수별 문장으로 바꾸세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "메타 focus·FAQ3",
+     "reason": "'부상 뒤 복귀 과정'을 내세웠지만 2025 복귀 뒤 성적은 거의 없습니다.",
+     "fix": "2025 복귀 후 대표 성적을 한두 줄 보강하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-krejcikova-profile",
+     "url": "https://www.wtatennis.com/players/318314/barbora-krejcikova",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "1995년 12월 18일 브르노, 1.78m, 오른손잡이",
+      "복식 그랜드슬램 7회, 2022 US오픈 커리어 그랜드슬램, 2018년 10월 22일 복식 1위",
+      "도쿄 올림픽 복식 금(시니아코바)",
+      "2023·2024 연말 10위, 2024 WTA 파이널스 4강(정친원)",
+      "2025 첫 5개월 허리 부상, 5월 스트라스부르 복귀",
+      "2026 아테네 9번째 우승(사카리), 스헤르토헨보스 준우승(기권)"
+     ]
+    },
+    {
+     "id": "wta-rg2021-final",
+     "url": "https://www.wtatennis.com/news/2170577/krejcikova-edges-pavlyuchenkova-to-win-french-open-title",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "2021년 6월 12일 결승 6-1 2-6 6-4",
+      "시드 없음, 상대 31번 시드"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/daria-kasatkina",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 92,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "2025년 3월 호주 대표 전환, 8개 타이틀 목록, 2018년 10월 22일 첫 톱10, 2025 베이징 뒤 정신 건강 휴식, 2026 라비스발 WTA 125 우승이 WTA 공식 프로필과 일치합니다.",
+    "2022 롤랑가로스 4강(20번 시드, 무실세트로 4강, 시비옹테크에게 2-6 1-6)이 롤랑가로스 공식 기사와 일치합니다.",
+    "국적 표기를 러시아에서 호주로 바로잡고 WTA 125 우승을 통산 수에서 구분한 점이 정확합니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "선수 기본 정보(backhand 필드)",
+     "reason": "'Two-handed' 백핸드 표기를 공식 출처에서 확인하지 못했습니다(WTA 프로필에 표기 없음, 저자도 미확인이라고 적음).",
+     "fix": "WTA 특집 기사 등 공식 출처로 백핸드 유형을 확인하거나 필드를 비워 두세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "whyNotable 롤랑가로스 인터뷰 기사 링크",
+     "reason": "인터뷰 기사(첫 그랜드슬램 4강 발언)는 리뷰어가 직접 열지 못했습니다(같은 사실은 WTA 프로필 'maiden Grand Slam semifinal'로 확인).",
+     "fix": "WTA 공식 프로필도 근거로 함께 표기하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "playStyle",
+     "reason": "플레이 스타일 분석이 없고 모든 선수에 같은 범용 관전 질문만 있어 이 선수 고유의 정보 가치가 낮습니다.",
+     "fix": "공식 기사·인터뷰 근거의 플레이 특징 2~3개를 출처와 함께 추가하세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory 표",
+     "reason": "2018 롤랑가로스·윔블던 8강 외 그랜드슬램 흐름, 2025 호주오픈·롤랑가로스 16강, 2026 연말 순위 등 공식 프로필의 맥락이 빠져 있습니다.",
+     "fix": "공식 프로필의 2025·2026 요약을 한두 줄 보강하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable·growthStory·longBio '라비스발'",
+     "reason": "'La Bisbal d’Empordà'를 '라비스발'로 줄여 써 독자가 대회를 찾기 어렵습니다.",
+     "fix": "'라 비스발 담포르다(La Bisbal d’Empordà)'처럼 원어를 병기하세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "FAQ",
+     "reason": "제목 질문인 '왜 호주 국적인가'에 대한 답이 영주권 사실 한 줄뿐이고 전환 이후 시즌 성과 연결이 약합니다.",
+     "fix": "호주 대표 전환 뒤 주요 성적을 FAQ 답에 연결하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-kasatkina-profile",
+     "url": "https://www.wtatennis.com/players/322082/daria-kasatkina",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "1997년 5월 7일 톨리아티, 1.70m, 오른손잡이, AUS",
+      "2025년 3월 호주 대표",
+      "타이틀 8개 목록",
+      "Career High 8, 2018년 10월 22일 첫 톱10",
+      "2018 롤랑가로스·윔블던 8강, 2022 롤랑가로스 첫 4강",
+      "2025 베이징 뒤 정신 건강 휴식",
+      "2026 라비스발 WTA 125 우승(코르파치), 스트라스부르 8강"
+     ]
+    },
+    {
+     "id": "rg2022-sf",
+     "url": "https://www.rolandgarros.com/en-us/article/rg2022-swiatek-kasatkina-semi-final-report",
+     "official": true,
+     "checkedAt": "2026-12-16T13:05:00+09:00",
+     "claims": [
+      "시비옹테크 6-2 6-1",
+      "20번 시드, 4강까지 무실세트"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  }
+ ]
+}
