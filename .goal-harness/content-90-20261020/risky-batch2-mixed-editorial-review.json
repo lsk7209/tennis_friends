@@ -1,0 +1,448 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-13T16:55:00+09:00",
+  "reviewStage": "risky_batch2_integrated_source",
+  "scope": "재검토: /blog/oct26-adult-beginner-injury-habits, /blog/oct26-back-to-back-weekend (src/data/blog-posts-october-2026.js + src/data/blog-content/part32-october-2026.ts), /blog/nov26-cold-weather-tennis-balls (src/data/blog-posts-november-2026.js + src/data/blog-content/part33-november-2026.ts) — 저장소 작업 트리의 현재 summary·highlight·tags·content·faq와 title·excerpt·updatedAt(2026-12-13)를 직접 읽고, 이전 리뷰(2026-12-13T16:45)의 감점 13건 반영 여부와 새 문장을 검토",
+  "sourceAccess": "이번 재검토에서 WebFetch로 직접 다시 연 출처: ITF 2026 Rules of Tennis PDF(부록 I 주석 1~3·(e), 제3조 사례 1, 제27조 i; 254cm·시험 온도·압력구 압력 수치 부재 재확인), ITF 2023 technical booklet(20±2℃·60±5%·24시간·이유 문장·254±0.3cm·코트 속도 10~30℃), arXiv 2202.03034 PDF(무압구 문장·-22~80℃ 측정·고무 성질 온도 무관 가정·저자 소속), HEAD 테니스공 가이드(젖은 공·밀봉 캔·무압구·교체 신호), NHS back pain·shoulder pain·tennis elbow, AAOS OrthoInfo tennis injury prevention. 일부는 프록시 저장 사본(retrieved 2026-10~12)으로 응답됨. 바뀌지 않은 문장의 출처(ACSM 회복 PDF, Mayo Clinic 2건, CDC 수면, NHS sprains·heart attack, LTA 겨울 팁, ITF 2026 공 승인 절차)는 이전 리뷰(같은 날)의 확인 결과를 그대로 썼고 이번에 다시 열지 않음. 열지 못한 출처 없음. 내부 링크(/utility/warmup-routine-builder, injury-risk, sleep-readiness-check, weather-check, /blog/aw2-227-…, /blog/nov26-winter-warmup-routine 2026-11-24 published, 형제글 2건)는 저장소 파일로 존재를 확인함(렌더링은 실행하지 않음).",
+  "items": [
+    {
+      "route": "/blog/oct26-adult-beginner-injury-habits",
+      "contentHash": "74e5108ac5e0314553685ab63d1bdb101c0b08b6fa9e30aabd4559c43e74c147",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 지적 4건이 모두 반영됐습니다. summary와 점검 목록이 '팔꿈치·어깨 통증 2주, 붓기 증가·사라지지 않는 저림은 서둘러 진료'로 표와 같은 기준이 됐고, 허리 행은 NHS 원문대로 '항문·생식기 주변'으로 고쳐졌습니다.",
+        "습관 4에 AAOS 원문(양말 두 겹·패드 양말, 하드 코트 뒤꿈치 깔창, 서브 때 무릎 굽히기)을 정확히 보탰고, 신발 점검 항목은 'AAOS는 교체 기준을 주지 않는다'고 밝힌 뒤 편집부 권고로 구분했습니다.",
+        "습관 3의 대체 연습 예시(서비스 라인 안쪽 짧은 랠리, 풋워크 위주)를 편집부 판단과 '아파지면 멈춤' 조건으로 묶어 입문자가 레슨에서 바로 쓸 수 있습니다.",
+        "어깨 행의 긴급 신호(팔을 전혀 못 움직임, 사라지지 않는 저림, 넘어진 뒤 통증)가 NHS 원문과 일치하고, 표에 caption과 scope가 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'부위별로 멈추고 진료를 받아야 할 신호' 표 허리 행",
+          "reason": "'갑자기 심해지거나 열이 나면 서둘러 진료'라고 썼지만 NHS 허리 통증 페이지의 긴급 기준은 '몸이 뜨겁거나 춥거나 오한이 들거나 전반적으로 몸이 안 좋을 때'이며 '열'이라는 말은 없습니다. '열이 나면'으로 좁히면 오한·전신 불편만 있는 경우를 놓칠 수 있습니다.",
+          "fix": "'갑자기 심하게 아프기 시작했거나 빠르게 심해질 때, 몸이 뜨겁거나 으슬으슬하거나 전반적으로 몸이 안 좋을 때는 서둘러 진료'로 원문 범위대로 고칩니다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "습관 1 '코트 시간은 조금씩 늘립니다'",
+          "reason": "Mayo Clinic의 '주 10% 이내'를 소개한 뒤 실전 원칙을 '갑자기 두 배로 늘리지 않는다'로 바꿔, 10%보다 훨씬 느슨한 기준(최대 100% 증가)이 허용되는 것처럼 읽힙니다. 독자가 실제로 쓸 증가 폭의 감이 흐려집니다.",
+          "fix": "'예: 이번 주 4시간이었다면 다음 주는 4시간 반 안팎'처럼 10%에 가까운 예시를 들거나, '두 배'를 '레슨이나 게임을 한꺼번에 하나 이상 더하지 않는다'처럼 10% 취지에 맞는 표현으로 바꿉니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-tennis",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "항상 워밍업, 차가운 근육이 부상에 더 취약하다는 연구",
+            "팔벌려뛰기·고정식 자전거·제자리 달리기/걷기 3~5분 뒤 천천히 부드럽게 스트레칭(30초 유지)",
+            "발목 부상 예방에 잘 받쳐 주는 신발",
+            "더 받쳐 주려면 양말 두 겹 또는 패드 있는 테니스 양말",
+            "하드 코트에서 허리 부상 예방용 충격 흡수 뒤꿈치 깔창",
+            "발볼 착지 피하기(아킬레스건)",
+            "서브·스매시 때 불필요하게 허리 젖히지 않기, 무릎 굽히고 뒤꿈치 들기",
+            "신발 교체 기준 없음, 글 날짜 표기 없음"
+          ]
+        },
+        {
+          "id": "mayo-fitness",
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/fitness/art-20048269",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "천천히 시작, 주 10% 이내 증가를 목표",
+            "세션 사이 회복 시간",
+            "너무 길게·세게 하다 통증·부상으로 그만둠",
+            "통증·숨참·어지러움·메스꺼움 시 휴식",
+            "부상·지병 시 의료진·운동 전문가와 상의",
+            "쉬운 걷기로 마무리(2023-12-05)"
+          ]
+        },
+        {
+          "id": "mayo-stretching",
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "스트레칭은 워밍업이 아님, 차가운 근육 스트레칭은 다칠 수 있음",
+            "5~10분 저강도 워밍업",
+            "운동 뒤 따뜻할 때, 반동 없이, 아프면 너무 간 것(2023-11-18)"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "힘줄 염증, 무언가를 쥐고 손목·아래팔을 반복해서 비트는 활동",
+            "악화 활동 줄이기, 2~3시간마다 최대 20분 온·냉찜질",
+            "2주 자가 관리 뒤에도 아프면 GP, 6주 뒤 물리치료",
+            "전완 스트랩·보호대는 자가 관리 선택지, 예방 섹션 없음(검토 2024-05-31)"
+          ]
+        },
+        {
+          "id": "nhs-shoulder",
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "완전히 쓰지 않으면 낫는 것을 막을 수 있음, 부드럽게 계속 움직이고 악화 동작 피하기",
+            "악화되거나 2주 뒤 호전 없음, 팔·어깨 움직이기 매우 어려움 시 GP",
+            "팔을 못 움직임·사라지지 않는 저림·부상이나 넘어진 뒤 시작된 통증은 긴급(111)",
+            "999 안내 없음. 검토 2023-05-22, 다음 검토 예정 2026-05-22(지남)"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "처음 2~3일 PRICE",
+            "2주 뒤 대부분 호전, 격한 운동은 최대 8주 피하기",
+            "체중 못 실음·몇 걸음 못 걸음·통증·붓기·멍 악화 시 111",
+            "crack 소리·모양 변화·저림·피부색 변화는 999/A&E, 직접 운전 금지",
+            "테이핑 언급 없음(검토 2024-04-23)"
+          ]
+        },
+        {
+          "id": "nhs-back-pain",
+          "url": "https://www.nhs.uk/conditions/back-pain/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "누워만 있지 말고 일상 활동 지속",
+            "몇 주 집에서 관리해도 호전 없음·일상 지장 시 GP",
+            "갑자기 시작된 심한 통증·빠른 악화, 몸이 뜨겁거나 춥거나 오한·전신 불편 시 긴급(111)",
+            "생식기·항문 주변 감각 소실, 대소변 변화, 가슴 통증은 999(검토 2026-03-05)"
+          ]
+        },
+        {
+          "id": "nhs-heart-attack",
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "조이는 가슴 통증, 팔·목·턱으로 퍼지는 통증, 말을 잇기 힘든 호흡 곤란, 창백·파란 입술/피부 시 999(검토 2026-03-31)"
+          ]
+        },
+        {
+          "id": "cdc-sleep",
+          "url": "https://www.cdc.gov/sleep/about/index.html",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "18~60세 7시간 이상, 61~64세 7~9시간, 65세 이상 7~8시간(2024-05-15)"
+          ]
+        },
+        {
+          "id": "acsm-recovery",
+          "url": "https://www.acsm.org/docs/default-source/files-for-resource-library/a-road-map-to-effective-muscle-recovery.pdf?sfvrsn=",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "운동 뒤 24~48시간 내 근육통 흔함",
+            "같은 근육군 고강도 운동 사이 최소 48시간",
+            "5~10분 쉬운 걷기·자전거 마무리, 가벼운 요가·관절 가동 운동",
+            "운동 뒤 수분 보충, 체중 2% 넘게 줄지 않게, 탄수화물·단백질",
+            "매일 8시간 이상 수면",
+            "통증을 부르는 운동은 멈추고 즉시 의료 전문가와 상의(2019)"
+          ]
+        },
+        {
+          "id": "internal-links",
+          "url": "repo: src/app/utility/{warmup-routine-builder,injury-risk}, src/data/blog-posts-part24-overrides.js(aw2-227, 2026-04-15)",
+          "official": false,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "/utility/warmup-routine-builder, /utility/injury-risk 존재(도구 FAQ에 '진단 대체 아님·개인 위험 예측 안 함' 명시)",
+            "/blog/aw2-227-senior-onboarding-safety-twenty-min-routine 2026-04-15 게시로 이 글(2026-10-28)보다 앞섬"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/oct26-back-to-back-weekend",
+      "contentHash": "1667718221281d3efef1f01eacc4da1ac1ca7d78a643d50c3bfe2a2d774fc61f",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 지적 3건이 모두 반영됐습니다. summary가 '관절 붓기·체중 싣기 어려움은 진료, 가슴 통증·심한 호흡 곤란은 바로 119'로 나뉘었고, 어깨 행을 따로 떼어 NHS 어깨 통증 안내(완전히 쉬지 말고 부드럽게 움직이기, 2주, 긴급 신호)를 따랐습니다.",
+        "PRICE 행을 '발목·무릎 같은 관절'로 한정해 NHS 염좌 안내 범위와 맞췄습니다.",
+        "부위별로 뺄 동작 예시를 ACSM 원칙과 NHS 테니스 엘보 원인 설명에 묶고 '편집부 예시'로 표시해 근거와 판단을 구분했습니다.",
+        "아침 상태별 표에 근거 열·caption·scope가 있어 출처 확인과 접근성이 좋습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'둘째 날 아침 점검표' 어깨 행",
+          "reason": "행의 조건이 '팔을 머리 위로 들기 어렵다'인데 진료 시점을 '2주가 지나도 나아지지 않으면'으로 두었습니다. NHS 어깨 통증 페이지는 '팔이나 어깨를 움직이기 매우 어려울 때'도 2주를 기다리라는 단서 없이 GP 상담 대상으로 둡니다.",
+          "fix": "'팔이나 어깨를 움직이기 매우 어렵다면 2주를 기다리지 말고 진료를 받습니다'를 덧붙입니다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'둘째 날 아침 점검표' 안내 문장과 행 순서",
+          "reason": "'여러 줄에 해당하면 더 아래쪽(더 조심스러운) 줄을 따르세요'라고 했지만, 새로 넣은 어깨 행(아픈 동작만 빼고 칠 수 있음)이 '잠을 못 자고 어지럽거나 메스껍다'(쉬기) 행보다 아래에 있습니다. 두 상태가 겹친 독자가 안내대로 아래 줄을 따르면 쉬라는 권고를 놓칩니다.",
+          "fix": "어지러움·메스꺼움 행을 어깨 행 아래로 옮기거나, 안내 문장을 '해당하는 줄의 조치를 모두 따르되, 가장 조심스러운 조치를 우선합니다'로 바꿉니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "acsm-recovery",
+          "url": "https://www.acsm.org/docs/default-source/files-for-resource-library/a-road-map-to-effective-muscle-recovery.pdf?sfvrsn=",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "운동 뒤 24~48시간 내 근육통 흔함",
+            "같은 근육군 고강도 운동 사이 최소 48시간",
+            "5~10분 쉬운 걷기·자전거 마무리, 가벼운 요가·관절 가동 운동",
+            "운동 뒤 수분 보충, 체중 2% 넘게 줄지 않게, 탄수화물·단백질",
+            "매일 8시간 이상 수면",
+            "통증을 부르는 운동은 멈추고 즉시 의료 전문가와 상의(2019)"
+          ]
+        },
+        {
+          "id": "mayo-fitness",
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/fitness/art-20048269",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "천천히 시작, 주 10% 이내 증가를 목표",
+            "세션 사이 회복 시간",
+            "너무 길게·세게 하다 통증·부상으로 그만둠",
+            "통증·숨참·어지러움·메스꺼움 시 휴식",
+            "부상·지병 시 의료진·운동 전문가와 상의",
+            "쉬운 걷기로 마무리(2023-12-05)"
+          ]
+        },
+        {
+          "id": "mayo-stretching",
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "스트레칭은 워밍업이 아님, 차가운 근육 스트레칭은 다칠 수 있음",
+            "5~10분 저강도 워밍업",
+            "운동 뒤 따뜻할 때, 반동 없이, 아프면 너무 간 것(2023-11-18)"
+          ]
+        },
+        {
+          "id": "cdc-sleep",
+          "url": "https://www.cdc.gov/sleep/about/index.html",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "18~60세 7시간 이상, 61~64세 7~9시간, 65세 이상 7~8시간(2024-05-15)"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "처음 2~3일 PRICE",
+            "2주 뒤 대부분 호전, 격한 운동은 최대 8주 피하기",
+            "체중 못 실음·몇 걸음 못 걸음·통증·붓기·멍 악화 시 111",
+            "crack 소리·모양 변화·저림·피부색 변화는 999/A&E, 직접 운전 금지",
+            "테이핑 언급 없음(검토 2024-04-23)"
+          ]
+        },
+        {
+          "id": "nhs-heart-attack",
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "조이는 가슴 통증, 팔·목·턱으로 퍼지는 통증, 말을 잇기 힘든 호흡 곤란, 창백·파란 입술/피부 시 999(검토 2026-03-31)"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "무언가를 쥐고 손목·아래팔을 반복해서 비트는 활동에서 생길 수 있음(검토 2024-05-31)"
+          ]
+        },
+        {
+          "id": "nhs-shoulder",
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "완전히 쓰지 않으면 낫는 것을 막을 수 있음, 부드럽게 계속 움직이고 악화 동작 피하기",
+            "악화되거나 2주 뒤 호전 없음, 팔·어깨 움직이기 매우 어려움 시 GP",
+            "팔을 못 움직임·사라지지 않는 저림·부상이나 넘어진 뒤 시작된 통증은 긴급(111)",
+            "검토 2023-05-22, 다음 검토 예정 2026-05-22(지남)"
+          ]
+        },
+        {
+          "id": "internal-links",
+          "url": "repo: src/app/utility/{sleep-readiness-check,warmup-routine-builder}, src/data/blog-posts-october-2026.js(oct26-28, 2026-10-28)",
+          "official": false,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "/utility/sleep-readiness-check, /utility/warmup-routine-builder 존재",
+            "/blog/oct26-adult-beginner-injury-habits 2026-10-28 게시로 이 글(2026-10-29)보다 앞섬 — 같은 배치 형제글이므로 함께 반영해야 함"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/nov26-cold-weather-tennis-balls",
+      "contentHash": "7f225030f17fff881a0b3f454ebac5fcdcef7b8d328e49f748026584833159b5",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 지적 6건이 모두 반영됐습니다. 고지대 항목이 부록 I 주석 1~3(고지대용 공은 1,219m 이상 전용 압력구, 타입 3 추가 권장, 60일 적응한 무압 타입 2)과 정확히 일치하고, Allen & Allen 인용은 '훨씬' 없이 방향만 남겼습니다.",
+        "표 머리글을 '바운드 높이'로 바꾸고 254cm 낙하 높이가 2026 규칙이 아니라 2023 시험 안내서에 있다고 표 아래에 밝혀 출처 귀속이 정확해졌습니다(2026 규칙 PDF에 254cm·시험 온도가 없음을 재확인).",
+        "압력구와 무압구 차이를 논문의 '무압구에는 모델이 맞지 않을 것' 문장으로 뒷받침하고, 이어지는 추론은 편집부 판단이라고 표시했습니다. HEAD 원문도 무압구가 공기압 대신 고무 구조에 의존한다고 적어 방향이 맞습니다.",
+        "HEAD의 '젖은 공으로 치지 말고 자연 건조' 안내를 본문 4번과 FAQ 3에 넣었고, 편집 이력 문장을 지워 흐름이 자연스러워졌습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "summary 첫 문장",
+          "reason": "'추운 날 공이 덜 튀는 것은 ITF가 밝히듯 고무 코어와 내부 기체의 성질이 온도에 따라 달라지기 때문'이라고 써서 ITF가 추위와 낮은 바운드의 인과를 밝힌 것처럼 읽힙니다. ITF 안내서는 '성질이 온도의 영향을 받기 때문에 20℃에서 시험한다'고만 하며, 추울 때 덜 튄다는 방향은 Allen & Allen 측정에서 나온 것입니다(본문은 이 둘을 올바르게 나눠 씀).",
+          "fix": "'ITF는 고무 코어와 내부 기체의 성질이 온도의 영향을 받는다고 밝히고 있고, 연구 측정에서도 차가운 공이 덜 튀었지만, 기온별로 몇 % 줄어드는지 정한 공식 수치는 없습니다'처럼 출처별로 나눕니다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "'ITF는 왜 공을 20℃에서 시험할까' 둘째 문단",
+          "reason": "'따뜻한 실내에서 하루 이상 적응시킨 공'이라고 썼지만 시험 안내서는 '통제된 환경(20±2℃, 습도 60±5%)'이라고만 하며 '실내'라는 말은 없습니다. 원문보다 구체적인 표현을 사실처럼 덧붙였습니다.",
+          "fix": "'기온 20℃ 안팎, 습도를 맞춘 통제된 환경에서 하루 이상 적응시킨 공'으로 원문 표현에 맞춥니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "제3조: 부록 I 준수, 공 개수 2·3·4·6, 교체 방침, 홀수 게임/세트 시작 교체, 터진 공 재경기, 사례 1 물렁한 공(터지지 않음)은 재경기 안 함",
+            "제27조 i: 게임 중 공 교체 금지",
+            "부록 I 표: 타입1 138–151, 타입2 135–147, 타입3 135–147(지름 7.00–7.30), 고지대 122–135cm, 무게 56.0–59.4g",
+            "주석1: 타입2 압력/무압, 무압 7kPa(1psi) 이하, 고지대 사용 시 해당 대회 고도에서 60일 이상 적응; 주석2: 타입3 고지대 추가 권장; 주석3: 고지대용 공은 압력구이며 1,219m 이상 전용",
+            "(e): 시험은 'ITF Approved Tennis Balls…' 최신판에 따름. 254cm·100인치·시험 온도·압력구 내부 압력 수치는 없음"
+          ]
+        },
+        {
+          "id": "itf-booklet-2023",
+          "url": "https://www.itftennis.com/media/4420/2023-technical-booklet.pdf",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "20±2℃, 습도 60±5%, 최소 24시간 적응(통제된 환경)",
+            "고무 코어와 내부 기체 성질이 온도 영향을 받기 때문",
+            "254±0.3cm(100±0.1인치) 낙하, 매끄럽고 단단한 수평 고질량 블록",
+            "코트 속도 시험은 시험 공 평균 온도 10~30℃ 유지 불가 시 하지 않음"
+          ]
+        },
+        {
+          "id": "itf-ball-approval-2026",
+          "url": "https://www.world.tennis/media/14859/2026-itf-ball-approval-procedures.pdf",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "시험 방법을 안내서 최신판에 위임",
+            "무압 7kPa·60일 적응",
+            "시험 온도·낙하 높이 없음"
+          ]
+        },
+        {
+          "id": "head-ball-guide",
+          "url": "https://www.head.com/en_AU/rs/stories/how-to-choose-a-tennis-ball",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "압력구는 개봉 전까지 성능 유지를 위해 밀봉 캔",
+            "압력구는 쓸수록 서서히 압력 손실",
+            "무압구는 공기압 대신 고무 구조에 의존, 훨씬 오래가지만 더 단단하거나 무겁게 느껴질 수 있음",
+            "교체 신호: 바운드 손실, 무르거나 납작함, 펠트 마모, 죽은 타구감",
+            "젖은 공으로 치는 것은 피하고 젖으면 자연 건조 후 사용. 기온·겨울 언급 없음"
+          ]
+        },
+        {
+          "id": "lta-winter",
+          "url": "https://www.lta.org.uk/news/top-five-tips-for-playing-tennis-in-winter/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "젖은 공은 무거워지고 치기 어려우며 빨리 닳음",
+            "새 그립과 공 챙기기(2025-11-11), 추위와 바운드 언급 없음"
+          ]
+        },
+        {
+          "id": "allen-arxiv",
+          "url": "https://arxiv.org/pdf/2202.03034",
+          "official": false,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "저자 소속: St Andrews 컴퓨터과학, 막스플랑크 중력물리학연구소",
+            "테니스공 -22℃~80℃ 7개 온도에서 각 3회 측정과 모델 비교 — 방향만 인용 가능",
+            "고무 성질(손실계수)은 온도 무관으로 가정",
+            "무압구는 구형 고무 코어에서 반발을 얻어 모델이 적용되지 않을 것",
+            "심사 전 원고"
+          ]
+        },
+        {
+          "id": "internal-links",
+          "url": "repo: src/app/utility/weather-check, src/data/blog-posts-november-2026.js(nov26-winter-warmup-routine 2026-11-24)",
+          "official": false,
+          "checkedAt": "2026-12-13T16:55:00+09:00",
+          "claims": [
+            "/utility/weather-check 존재",
+            "/blog/nov26-winter-warmup-routine 2026-11-24 published로 이 글(2026-11-25)보다 앞섬"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-13T16:55:00+09:00"
+}
