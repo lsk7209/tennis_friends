@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:54:15.179Z",
+  "updatedAt": "2026-12-16T11:13:00.627Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -87705,7 +87705,7 @@
         "searchSeoHash": "ea2cf8219bf551d0e300b915b0ed87547fbd1a0805ebaa30e11dae2ab2274093"
       },
       "after": {
-        "contentHash": "08506c606d99481c1e07fc0b8fa11e7b1f56ea7fbaa00a38a53587daebfe121e",
+        "contentHash": "5acc3b4aec15424f9104217e749067c1521359328f86079d7922717fd89437dc",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -87786,10 +87786,10 @@
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-12T19:50:00+09:00",
+        "reviewedAt": "2026-12-16T20:14:00+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch1-players-editorial-review.json",
-        "contentHash": "08506c606d99481c1e07fc0b8fa11e7b1f56ea7fbaa00a38a53587daebfe121e"
+        "evidencePath": ".goal-harness/content-90-20261020/player-renderer-refresh-editorial-review.json",
+        "contentHash": "5acc3b4aec15424f9104217e749067c1521359328f86079d7922717fd89437dc"
       },
       "reviewHistory": [
         {
@@ -89026,7 +89026,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "d44d336d36467287aa8490bb7e8b21ff38c322c823a8e3183a2b20f052e1bb31",
+        "contentHash": "66d78be1da29bbdd06d78d472842986f8b7dccce8834c0a48c244e40c2a5eb47",
         "scores": {
           "facts": 25,
           "sources": 14,
@@ -89185,10 +89185,10 @@
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-12T19:50:00+09:00",
+        "reviewedAt": "2026-12-16T20:14:00+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch1-players-editorial-review.json",
-        "contentHash": "d44d336d36467287aa8490bb7e8b21ff38c322c823a8e3183a2b20f052e1bb31"
+        "evidencePath": ".goal-harness/content-90-20261020/player-renderer-refresh-editorial-review.json",
+        "contentHash": "66d78be1da29bbdd06d78d472842986f8b7dccce8834c0a48c244e40c2a5eb47"
       },
       "checks": [],
       "deployment": {
@@ -92187,7 +92187,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "84230325f47fa140f14aea5f986276b4bab9003ade5e6fcfbaab148151af6996",
+        "contentHash": "3ff4b9d48c4bd07a113c382af2feeb78c4fe69a24268571bbeda3635087c830e",
         "scores": {
           "facts": 25,
           "sources": 14,
@@ -92312,10 +92312,10 @@
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-12T19:50:00+09:00",
+        "reviewedAt": "2026-12-16T20:14:00+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch1-players-editorial-review.json",
-        "contentHash": "84230325f47fa140f14aea5f986276b4bab9003ade5e6fcfbaab148151af6996"
+        "evidencePath": ".goal-harness/content-90-20261020/player-renderer-refresh-editorial-review.json",
+        "contentHash": "3ff4b9d48c4bd07a113c382af2feeb78c4fe69a24268571bbeda3635087c830e"
       },
       "checks": [],
       "deployment": {
