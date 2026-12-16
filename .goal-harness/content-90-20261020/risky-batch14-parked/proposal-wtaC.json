@@ -1,0 +1,405 @@
+{
+  "author": "Risky batch 14 WTA author (executor)",
+  "createdAt": "2026-12-16T00:00:00+09:00",
+  "items": [
+    {
+      "route": "/players/amanda-anisimova",
+      "readerQuestion": "아만다 아니시모바는 어떤 기록을 가진 선수이고, 2025~2026년에는 어땠나?",
+      "changes": [
+        {
+          "file": "src/data/players/new-30.ts",
+          "key": "amanda-anisimova",
+          "field": "longBio",
+          "newValue": "미국의 WTA 선수입니다. 2025년 윔블던과 US오픈에서 준우승했고, 같은 해 도하와 베이징에서 WTA 1000 우승을 차지했습니다. 2026년 1월 5일 커리어 최고 3위에 올랐고, 2026년 US오픈 뒤 손목 부상으로 시즌을 마쳤습니다."
+        },
+        {
+          "file": "src/data/players/new-30.ts",
+          "key": "amanda-anisimova",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2025 윔블던·US오픈 준우승, 도하·베이징 WTA 1000 우승의 미국 선수, 최고 3위.",
+            "whyNotable": "<p>아만다 아니시모바(Amanda Anisimova)는 미국 국적의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/326384/-amanda-anisimova-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2001년 8월 31일생이고, 키는 1.80m, 오른손잡이입니다(프로필은 출생지를 마이애미비치로 표기하면서 본문에는 뉴저지 출생으로도 적고 있어, 이 페이지는 출생지를 적지 않았습니다).</p><ul><li>2025년 윔블던·US오픈 준우승.</li><li>2025년 도하·베이징 WTA 1000 우승. 단식 타이틀은 2019 보고타, 2022 멜버른을 포함해 4회.</li><li>2026년 1월 5일 커리어 최고 3위.</li><li>2023년 4월 마드리드 대회 뒤 투어를 잠시 떠났다가 돌아왔습니다(공식 프로필).</li></ul><p>2026년에는 호주오픈과 윔블던 8강, 도하 4강에 올랐고, 공식 프로필은 US오픈 뒤 손목 부상으로 시즌을 마쳤다고 적었습니다. 순위는 매주 바뀌므로 이 페이지에는 현재 순위를 적지 않았습니다. 경기를 보기 전에 WTA 공식 프로필에서 확인하세요. 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "playStyle": "<p>이번 개정에서는 이 선수의 플레이 스타일을 설명한 공식 특집 기사를 확인하지 못해, 스타일 평가와 기술 수치를 싣지 않았습니다. 아래는 중계를 볼 때 쓸 수 있는 관찰 질문입니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>첫 서브가 들어간 포인트와 세컨드 서브 포인트에서 랠리 길이가 어떻게 달라지는가?</li><li>밀리는 게임에서 공의 높이나 속도를 바꾸는가, 같은 패턴을 유지하는가?</li><li>브레이크 포인트에서 먼저 공격하는가, 상대 실수를 기다리는가?</li></ul><p>위 질문은 편집부가 만든 관전 체크리스트이며, 이 선수의 기술을 분석하거나 평가한 결과가 아닙니다. 동호회 경기에서도 같은 질문으로 자기 경기를 한두 세트 기록해 보면 패턴을 찾는 데 도움이 됩니다.</p>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"아니시모바 주요 기록(2026년 12월 16일 확인)\" tabindex=\"0\"><table><caption>아니시모바 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2019년</th><td>보고타 우승(첫 WTA 타이틀)</td><td>WTA 공식 프로필 기록</td></tr><tr><th scope=\"row\">2022년</th><td>멜버른 우승</td><td>WTA 공식 프로필 기록</td></tr><tr><th scope=\"row\">2023년 4월</th><td>마드리드 뒤 투어 휴식</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2025년</th><td>도하·베이징 WTA 1000 우승, 윔블던·US오픈 준우승</td><td>WTA 공식 프로필 기록</td></tr><tr><th scope=\"row\">2026년 1월 5일</th><td>커리어 최고 3위</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2026년</th><td>호주오픈·윔블던 8강, 도하 4강, US오픈 뒤 손목 부상으로 시즌 종료</td><td>WTA 공식 프로필</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/326384/-amanda-anisimova-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 16일 확인). 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p>",
+            "faq": [
+              {
+                "question": "아니시모바의 커리어 최고 순위는?",
+                "answer": "WTA 공식 프로필 기준 2026년 1월 5일 3위입니다."
+              },
+              {
+                "question": "그랜드슬램 결승에 오른 적이 있나요?",
+                "answer": "2025년 윔블던과 US오픈에서 준우승했습니다(WTA 공식 프로필)."
+              },
+              {
+                "question": "2026년 시즌은 어떻게 끝났나요?",
+                "answer": "WTA 공식 프로필은 2026년 US오픈 뒤 손목 부상으로 시즌을 마쳤다고 적고 있습니다."
+              }
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326384/-amanda-anisimova-",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "2001년 8월 31일생, 1.80m, 오른손잡이",
+            "2025 윔블던·US오픈 준우승",
+            "2019 보고타, 2022 멜버른, 2025 도하·베이징 우승",
+            "2026년 1월 5일 커리어 최고 3위",
+            "2023년 4월 마드리드 뒤 휴식",
+            "2026 호주오픈 8강·도하 4강, US오픈 뒤 손목 부상으로 시즌 종료"
+          ],
+          "limitations": "2026 윔블던 8강은 프로필이 \"London\"으로만 표기한 것을 윔블던으로 읽었음(통합 전 재확인 권장). 백핸드 유형, 결승 상대·스코어는 확인하지 않음."
+        }
+      ],
+      "removedClaims": [
+        "출처 없는 플레이 스타일 평가와 수치",
+        "출생지 단정(공식 프로필 내 표기가 엇갈림)",
+        "날짜 없는 현재 순위"
+      ],
+      "notes": "Renders from src/data/players/new-30.ts (no static folder under src/app/players/amanda-anisimova). hexagonStats intentionally omitted; signatureMatch/fanAppeal/recentForm omitted (no per-match official article opened under the 13-minute limit). careerStatus left unset: player is active per the dated 2026 results on the official profile; the profile photo caption \"Inactive\" appears on every WTA profile template and was not treated as status. Existing backhand field \"Two-handed\" was NOT verified (WTA profile does not state it) - integrator may want to check. Time-limited pass: playStyle is a neutral watching guide rather than a sourced style analysis. No entry for this slug exists in src/lib/player-search-seo.ts, so no seo changes were proposed (meta title/description come from buildPlayerSeo* + oneLineSummary). PARTIAL CHECK: \"London\" in the 2026 profile summary was interpreted as Wimbledon QF - reviewer should confirm."
+    },
+    {
+      "route": "/players/elina-svitolina",
+      "readerQuestion": "엘리나 스비톨리나는 어떤 기록을 가진 선수이고, 2026년 시즌은 어땠나?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "elina-svitolina",
+          "field": "longBio",
+          "newValue": "우크라이나의 WTA 선수입니다. 2018년 WTA 파이널스에서 우승했고, 2021년 도쿄 올림픽 단식 동메달을 땄습니다. 2017년 9월 11일 커리어 최고 3위에 올랐고, WTA 공식 프로필 기준 통산 단식 20회 우승을 기록했습니다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "elina-svitolina",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2018 WTA 파이널스 우승·도쿄 올림픽 동메달, 커리어 최고 3위의 우크라이나 선수.",
+            "whyNotable": "<p>엘리나 스비톨리나(Elina Svitolina)는 우크라이나 국적의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/316738/Elina-Svitolina\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1994년 9월 12일 우크라이나 오데사에서 태어났고, 키는 1.74m, 오른손잡이입니다.</p><ul><li>2018년 WTA 파이널스 우승(결승 상대 슬론 스티븐스). 공식 프로필은 이를 13번째 타이틀이라고 적었습니다.</li><li>2021년 도쿄 올림픽 단식 동메달.</li><li>2017년 9월 11일 커리어 최고 3위.</li><li>2019년 윔블던·US오픈 4강(본인 첫 메이저 4강 두 번).</li><li>공식 프로필의 경력 요약 기준 통산 단식 20회 우승. 2026년에는 오클랜드와 로마에서 우승했습니다.</li></ul><p>순위는 매주 바뀌므로 이 페이지에는 현재 순위를 적지 않았습니다. 경기를 보기 전에 WTA 공식 프로필에서 확인하세요. 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "playStyle": "<p>이번 개정에서는 이 선수의 플레이 스타일을 설명한 공식 특집 기사를 확인하지 못해, 스타일 평가와 기술 수치를 싣지 않았습니다. 아래는 중계를 볼 때 쓸 수 있는 관찰 질문입니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>첫 서브가 들어간 포인트와 세컨드 서브 포인트에서 랠리 길이가 어떻게 달라지는가?</li><li>밀리는 게임에서 공의 높이나 속도를 바꾸는가, 같은 패턴을 유지하는가?</li><li>브레이크 포인트에서 먼저 공격하는가, 상대 실수를 기다리는가?</li></ul><p>위 질문은 편집부가 만든 관전 체크리스트이며, 이 선수의 기술을 분석하거나 평가한 결과가 아닙니다. 동호회 경기에서도 같은 질문으로 자기 경기를 한두 세트 기록해 보면 패턴을 찾는 데 도움이 됩니다.</p>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"스비톨리나 주요 기록(2026년 12월 16일 확인)\" tabindex=\"0\"><table><caption>스비톨리나 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2017년 9월</th><td>커리어 최고 3위(9월 11일)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2018년</th><td>WTA 파이널스 우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2019년</th><td>윔블던·US오픈 4강, 호주오픈 8강</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2021년</th><td>도쿄 올림픽 단식 동메달</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2025년</th><td>호주오픈·롤랑가로스 8강</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2026년</th><td>오클랜드·로마 우승</td><td>WTA 공식 프로필</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/316738/Elina-Svitolina\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 16일 확인). 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p>",
+            "faq": [
+              {
+                "question": "스비톨리나의 커리어 최고 순위는 몇 위인가요?",
+                "answer": "WTA 공식 프로필에 따르면 2017년 9월 11일 3위입니다."
+              },
+              {
+                "question": "올림픽 메달이 있나요?",
+                "answer": "2021년 도쿄 올림픽 단식 동메달이 있습니다(WTA 공식 프로필)."
+              },
+              {
+                "question": "지금도 현역인가요?",
+                "answer": "2026년 12월 확인한 WTA 공식 프로필은 2026년 오클랜드·로마 우승과 2027년 시즌을 오클랜드에서 시작한다는 내용을 담고 있어, 현역으로 활동 중인 것으로 보았습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "elina-svitolina",
+          "field": "title",
+          "newValue": "엘리나 스비톨리나 프로필 | 2018 WTA 파이널스 우승·도쿄 올림픽 동메달"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "elina-svitolina",
+          "field": "description",
+          "newValue": "엘리나 스비톨리나(Elina Svitolina) WTA 프로필. 2018 WTA 파이널스 우승, 2021 도쿄 올림픽 단식 동메달, 2017년 커리어 최고 3위, 2026 오클랜드·로마 우승을 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "elina-svitolina",
+          "field": "aliases",
+          "newValue": [
+            "엘리나 스비톨리나",
+            "스비톨리나",
+            "Elina Svitolina",
+            "Svitolina"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "elina-svitolina",
+          "field": "focus",
+          "newValue": "2018 WTA 파이널스 우승, 도쿄 올림픽 동메달, 날짜를 밝힌 커리어 최고 순위와 2026 시즌"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/316738/Elina-Svitolina",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "1994년 9월 12일 오데사 출생, 1.74m, 오른손잡이",
+            "2017년 9월 11일 커리어 최고 3위",
+            "2018 WTA 파이널스 우승(결승 스티븐스), 13번째 타이틀",
+            "도쿄 올림픽 동메달",
+            "2019 윔블던·US오픈 4강",
+            "통산 단식 20회 우승, 2026 오클랜드·로마 우승",
+            "2025 호주오픈·롤랑가로스 8강"
+          ],
+          "limitations": "백핸드 유형, 플레이 스타일 평가, 출산·복귀 관련 세부 사항은 이번에 확인하지 않음. 프로필 사진 옆 \"Inactive\" 표기는 페이지 템플릿 문구로 보이며 은퇴를 뜻하지 않는 것으로 판단(본문에 2026 우승 기록)."
+        }
+      ],
+      "removedClaims": [
+        "출산 후 윔블던 4강 복귀를 \"기적\"으로 표현한 문구(이번에 출처를 열지 못해 삭제)",
+        "\"지치지 않는 체력·환상적인 카운터 펀치·철벽 수비\" 등 평가형 표현",
+        "\"우크라이나 테니스의 상징/심장\" 같은 출처 없는 수식어",
+        "검색 별칭 \"엘리나 스비톨리나 몽피스\"(개인사 별칭, 본문 근거 없음)"
+      ],
+      "notes": "Renders from src/data/players/female.ts (no static folder under src/app/players/elina-svitolina). hexagonStats intentionally omitted; signatureMatch/fanAppeal/recentForm omitted (no per-match official article opened under the 13-minute limit). careerStatus left unset: player is active per the dated 2026 results on the official profile; the profile photo caption \"Inactive\" appears on every WTA profile template and was not treated as status. Existing backhand field \"Two-handed\" was NOT verified (WTA profile does not state it) - integrator may want to check. Time-limited pass: playStyle is a neutral watching guide rather than a sourced style analysis."
+    },
+    {
+      "route": "/players/emma-raducanu",
+      "readerQuestion": "엠마 라두카누는 어떻게 US오픈을 우승했고, 2026년 시즌은 어땠나?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "emma-raducanu",
+          "field": "longBio",
+          "newValue": "영국의 WTA 선수입니다. 2021년 US오픈에서 예선 통과 선수로 한 세트도 내주지 않고 우승했습니다. WTA 공식 프로필 기준 커리어 최고 순위는 10위이며, 2026년에는 클루지나포카와 런던에서 준우승한 뒤 6월 부상으로 시즌을 마쳤습니다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "emma-raducanu",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2021 US오픈을 예선 통과 선수로 무실세트 우승한 영국 선수, 커리어 최고 10위.",
+            "whyNotable": "<p>엠마 라두카누(Emma Raducanu)는 영국 국적의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/328366/emma-raducanu\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2002년 11월 13일 캐나다 토론토에서 태어났고, 오른손잡이이며 키는 1.75m입니다.</p><ul><li>2021년 US오픈 우승. 예선부터 한 세트도 내주지 않았고, 공식 프로필은 예선 통과 선수로는 처음 메이저 단식 타이틀을 들었다고 적었습니다. 결승 상대는 같은 10대였던 레일라 페르난데스였습니다.</li><li>커리어 최고 순위 10위(공식 프로필, 날짜 표기 없음).</li><li>2026년 클루지나포카(상대 소라나 치르스테아)와 런던(상대 도나 베키치) 결승에서 준우승.</li></ul><p>공식 프로필은 2026년 6월 런던 대회 뒤 부상으로 시즌을 마쳤다고 적었습니다. 부상의 세부 내용과 복귀 일정은 이 페이지에서 단정하지 않습니다. 순위는 매주 바뀌므로 이 페이지에는 현재 순위를 적지 않았습니다. 경기를 보기 전에 WTA 공식 프로필에서 확인하세요. 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "playStyle": "<p>이번 개정에서는 이 선수의 플레이 스타일을 설명한 공식 특집 기사를 확인하지 못해, 스타일 평가와 기술 수치를 싣지 않았습니다. 아래는 중계를 볼 때 쓸 수 있는 관찰 질문입니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>첫 서브가 들어간 포인트와 세컨드 서브 포인트에서 랠리 길이가 어떻게 달라지는가?</li><li>밀리는 게임에서 공의 높이나 속도를 바꾸는가, 같은 패턴을 유지하는가?</li><li>브레이크 포인트에서 먼저 공격하는가, 상대 실수를 기다리는가?</li></ul><p>위 질문은 편집부가 만든 관전 체크리스트이며, 이 선수의 기술을 분석하거나 평가한 결과가 아닙니다. 동호회 경기에서도 같은 질문으로 자기 경기를 한두 세트 기록해 보면 패턴을 찾는 데 도움이 됩니다.</p>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"라두카누 주요 기록(2026년 12월 16일 확인)\" tabindex=\"0\"><table><caption>라두카누 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2021년 9월</th><td>US오픈 우승(예선 통과, 무실세트, 결승 페르난데스)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2026년</th><td>클루지나포카 준우승(결승 치르스테아)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2026년 6월</th><td>런던 준우승(결승 베키치), 이후 부상으로 시즌 종료</td><td>WTA 공식 프로필</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/328366/emma-raducanu\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 16일 확인). 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p>",
+            "faq": [
+              {
+                "question": "라두카누는 예선부터 US오픈을 우승했나요?",
+                "answer": "네. WTA 공식 프로필은 2021년 US오픈에서 예선 통과 선수로 한 세트도 내주지 않고 우승했다고 적고 있습니다."
+              },
+              {
+                "question": "커리어 최고 순위는 몇 위인가요?",
+                "answer": "WTA 공식 프로필 기준 10위입니다. 프로필에 도달 날짜는 나와 있지 않습니다."
+              },
+              {
+                "question": "2026년 하반기에 경기를 했나요?",
+                "answer": "WTA 공식 프로필은 2026년 6월 런던 대회 뒤 부상으로 시즌을 마쳤다고 적고 있습니다. 2027년 복귀 일정은 공식 발표를 확인하세요."
+              }
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/328366/emma-raducanu",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "2002년 11월 13일 토론토 출생, 오른손잡이, 1.75m",
+            "2021 US오픈 우승, 무실세트, 예선 통과 선수 최초 메이저 우승, 결승 페르난데스",
+            "커리어 최고 10위",
+            "2026 클루지나포카(치르스테아)·런던(베키치) 준우승",
+            "2026년 6월 런던 뒤 부상으로 시즌 종료"
+          ],
+          "limitations": "커리어 최고 10위의 날짜, 백핸드 유형, 부상의 정확한 진단명은 공식 프로필에 없거나 확인하지 않음. 프로필의 \"Wimbledon withdraw with stress fracture\" 헤드라인은 기사 날짜를 확인하지 못해 본문에 쓰지 않음."
+        }
+      ],
+      "removedClaims": [
+        "출처를 열지 못한 서브 속도·기술 평가",
+        "날짜 없는 현재 순위 표기",
+        "출처 없는 부상·코치 변경 세부 사항(이번 확인 범위 밖)"
+      ],
+      "notes": "Renders from src/data/players/female.ts (no static folder under src/app/players/emma-raducanu). hexagonStats intentionally omitted; signatureMatch/fanAppeal/recentForm omitted (no per-match official article opened under the 13-minute limit). careerStatus left unset: player is active per the dated 2026 results on the official profile; the profile photo caption \"Inactive\" appears on every WTA profile template and was not treated as status. Existing backhand field \"Two-handed\" was NOT verified (WTA profile does not state it) - integrator may want to check. Time-limited pass: playStyle is a neutral watching guide rather than a sourced style analysis. No entry for this slug exists in src/lib/player-search-seo.ts, so no seo changes were proposed (meta title/description come from buildPlayerSeo* + oneLineSummary)."
+    },
+    {
+      "route": "/players/barbora-krejcikova",
+      "readerQuestion": "바르보라 크레이치코바는 단식·복식에서 어떤 기록을 남겼고, 부상 뒤 2025~2026년은 어땠나?",
+      "changes": [
+        {
+          "file": "src/data/players/new-30.ts",
+          "key": "barbora-krejcikova",
+          "field": "longBio",
+          "newValue": "체코의 WTA 선수입니다. 2021년 롤랑가로스와 2024년 윔블던 단식을 우승했고, 복식에서는 그랜드슬램 7회 우승과 2021년 도쿄 올림픽 금메달(카테리나 시니아코바와)을 기록했습니다. 2025년 초 허리 부상으로 5개월을 쉬었고, 2026년 아테네에서 통산 9번째 단식 타이틀을 땄습니다."
+        },
+        {
+          "file": "src/data/players/new-30.ts",
+          "key": "barbora-krejcikova",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2021 롤랑가로스·2024 윔블던 단식 우승, 복식 메이저 7회·도쿄 올림픽 금메달의 체코 선수.",
+            "whyNotable": "<p>바르보라 크레이치코바(Barbora Krejcikova)는 체코 국적의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/318314/barbora-krejcikova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1995년 12월 18일 체코 브르노에서 태어났고, 키는 1.78m, 오른손잡이입니다.</p><ul><li>단식 그랜드슬램 2회: 2021년 롤랑가로스(같은 대회 복식도 우승), 2024년 윔블던(결승 상대 자스민 파올리니).</li><li>복식 그랜드슬램 7회, 2022년 US오픈 우승으로 복식 커리어 그랜드슬램 완성. 2018년 10월 22일 복식 세계 1위.</li><li>2021년 도쿄 올림픽 복식 금메달(시니아코바와).</li><li>2023년과 2024년 연말 단식 순위 10위, 2024년 WTA 파이널스 4강.</li></ul><p>공식 프로필은 2025년 첫 5개월을 허리 부상으로 쉬고 5월 스트라스부르에서 복귀했다고 적었습니다. 2026년에는 아테네에서 통산 9번째 단식 타이틀을 땄고 스헤르토헨보스에서 준우승했습니다. 순위는 매주 바뀌므로 이 페이지에는 현재 순위를 적지 않았습니다. 경기를 보기 전에 WTA 공식 프로필에서 확인하세요. 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "playStyle": "<p>이번 개정에서는 이 선수의 플레이 스타일을 설명한 공식 특집 기사를 확인하지 못해, 스타일 평가와 기술 수치를 싣지 않았습니다. 아래는 중계를 볼 때 쓸 수 있는 관찰 질문입니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>첫 서브가 들어간 포인트와 세컨드 서브 포인트에서 랠리 길이가 어떻게 달라지는가?</li><li>밀리는 게임에서 공의 높이나 속도를 바꾸는가, 같은 패턴을 유지하는가?</li><li>브레이크 포인트에서 먼저 공격하는가, 상대 실수를 기다리는가?</li></ul><p>위 질문은 편집부가 만든 관전 체크리스트이며, 이 선수의 기술을 분석하거나 평가한 결과가 아닙니다. 동호회 경기에서도 같은 질문으로 자기 경기를 한두 세트 기록해 보면 패턴을 찾는 데 도움이 됩니다.</p>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"크레이치코바 주요 기록(2026년 12월 16일 확인)\" tabindex=\"0\"><table><caption>크레이치코바 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2018년</th><td>롤랑가로스·윔블던 복식 우승, 10월 22일 복식 세계 1위</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2021년</th><td>롤랑가로스 단식·복식 동시 우승, 도쿄 올림픽 복식 금메달</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2022년</th><td>윔블던·US오픈·호주오픈 복식 우승(복식 커리어 그랜드슬램)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2023~2024년</th><td>연말 단식 순위 10위(2년 연속)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2024년</th><td>윔블던 단식 우승(결승 파올리니), WTA 파이널스 4강</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2025년</th><td>허리 부상으로 첫 5개월 결장, 5월 스트라스부르 복귀</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2026년</th><td>아테네 우승(통산 9번째, 결승 사카리), 스헤르토헨보스 준우승</td><td>WTA 공식 프로필</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/318314/barbora-krejcikova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 16일 확인). 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p>",
+            "faq": [
+              {
+                "question": "크레이치코바는 단식 그랜드슬램을 몇 번 우승했나요?",
+                "answer": "두 번입니다. 2021년 롤랑가로스와 2024년 윔블던입니다(WTA 공식 프로필)."
+              },
+              {
+                "question": "복식 기록은 어느 정도인가요?",
+                "answer": "WTA 공식 프로필 기준 복식 그랜드슬램 7회 우승, 2021년 도쿄 올림픽 복식 금메달, 2018년 복식 세계 1위입니다."
+              },
+              {
+                "question": "부상 뒤 복귀했나요?",
+                "answer": "공식 프로필은 2025년 허리 부상으로 첫 5개월을 쉬고 5월에 복귀했으며, 2026년 아테네에서 우승했다고 적고 있습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "barbora-krejcikova",
+          "field": "title",
+          "newValue": "바르보라 크레이치코바 프로필 | 롤랑가로스·윔블던 단식 우승, 도쿄 올림픽 복식 금"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "barbora-krejcikova",
+          "field": "description",
+          "newValue": "바르보라 크레이치코바(Barbora Krejcikova) WTA 프로필. 2021 롤랑가로스·2024 윔블던 단식 우승, 복식 그랜드슬램 7회, 도쿄 올림픽 복식 금메달, 2025 허리 부상과 2026 아테네 우승을 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "barbora-krejcikova",
+          "field": "aliases",
+          "newValue": [
+            "바르보라 크레이치코바",
+            "크레이치코바",
+            "크레이치꼬바",
+            "Barbora Krejcikova",
+            "Barbora Krejčíková",
+            "Krejcikova"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "barbora-krejcikova",
+          "field": "focus",
+          "newValue": "단식 그랜드슬램 2회, 복식 그랜드슬램 7회와 올림픽 금메달, 2025 부상 이후 복귀 과정"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/318314/barbora-krejcikova",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "1995년 12월 18일 브르노 출생, 1.78m, 오른손잡이",
+            "2021 롤랑가로스 단식·복식 우승, 2024 윔블던 우승(결승 파올리니)",
+            "복식 그랜드슬램 7회, 2022 US오픈으로 커리어 그랜드슬램",
+            "2018년 10월 22일 복식 1위",
+            "도쿄 올림픽 복식 금메달(시니아코바)",
+            "2023·2024 연말 10위, 2024 WTA 파이널스 4강(정친원에게 패)",
+            "2025 첫 5개월 허리 부상, 5월 스트라스부르 복귀",
+            "2026 아테네 우승(9번째, 결승 사카리), 스헤르토헨보스 준우승"
+          ],
+          "limitations": "단식 커리어 최고 순위와 날짜, 백핸드 유형, 2021 롤랑가로스 결승 상대는 확인하지 못함. 혼합복식 기록은 프로필 내 표기가 엇갈려 쓰지 않음."
+        }
+      ],
+      "removedClaims": [
+        "단식 커리어 최고 순위 숫자(공식 프로필의 \"Career High 2\"가 단식인지 복식인지 표기되지 않아 삭제)",
+        "출처 없는 스타일 평가와 수식어"
+      ],
+      "notes": "Renders from src/data/players/new-30.ts (no static folder under src/app/players/barbora-krejcikova). hexagonStats intentionally omitted; signatureMatch/fanAppeal/recentForm omitted (no per-match official article opened under the 13-minute limit). careerStatus left unset: player is active per the dated 2026 results on the official profile; the profile photo caption \"Inactive\" appears on every WTA profile template and was not treated as status. Existing backhand field \"Two-handed\" was NOT verified (WTA profile does not state it) - integrator may want to check. Time-limited pass: playStyle is a neutral watching guide rather than a sourced style analysis. Slug also exists in female.ts, but new-30.ts replaces it at runtime; change new-30.ts only."
+    },
+    {
+      "route": "/players/daria-kasatkina",
+      "readerQuestion": "다리아 카사트키나는 어떤 기록을 가진 선수이고, 왜 지금은 호주 국적으로 나오나?",
+      "changes": [
+        {
+          "file": "src/data/players/new-30.ts",
+          "key": "daria-kasatkina",
+          "field": "longBio",
+          "newValue": "러시아 톨리아티 출신으로 2025년 3월부터 호주를 대표하는 WTA 선수입니다. 2022년 롤랑가로스 4강에 올랐고, WTA 단식 8회 우승과 커리어 최고 8위를 기록했습니다. 2025년 베이징 대회 뒤 정신 건강을 위해 시즌을 일찍 마쳤고, 2026년에는 WTA 125 라비스발 대회에서 우승했습니다."
+        },
+        {
+          "file": "src/data/players/new-30.ts",
+          "key": "daria-kasatkina",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2022 롤랑가로스 4강, WTA 단식 8회 우승, 2025년부터 호주 대표로 뛰는 선수.",
+            "whyNotable": "<p>다리아 카사트키나(Daria Kasatkina)는 1997년 5월 7일 러시아 톨리아티에서 태어났습니다. <a href=\"https://www.wtatennis.com/players/322082/daria-kasatkina\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2025년 3월 호주 영주권을 받은 뒤 앞으로 모든 대회에서 호주를 대표한다고 밝혔고, 현재 프로필 국적은 호주(AUS)입니다. 키는 1.70m, 오른손잡이입니다.</p><ul><li>2022년 롤랑가로스 4강(우승자 이가 시비옹테크에게 패), 본인 첫 메이저 4강.</li><li>WTA 단식 8회 우승: 2017 찰스턴, 2018 모스크바, 2021 멜버른·상트페테르부르크, 2022 산호세·그랜비, 2024 닝보·이스트본.</li><li>커리어 최고 8위(공식 프로필, 날짜 표기 없음). 2018년 10월 22일 처음 톱10 진입.</li></ul><p>공식 프로필은 2025년 베이징 대회 뒤 정신 건강을 위해 휴식하며 시즌을 일찍 마쳤다고 적었습니다. 2026년에는 WTA 125 라비스발 우승과 스트라스부르 8강이 주요 성적입니다. 순위는 매주 바뀌므로 이 페이지에는 현재 순위를 적지 않았습니다. 경기를 보기 전에 WTA 공식 프로필에서 확인하세요. 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "playStyle": "<p>이번 개정에서는 이 선수의 플레이 스타일을 설명한 공식 특집 기사를 확인하지 못해, 스타일 평가와 기술 수치를 싣지 않았습니다. 아래는 중계를 볼 때 쓸 수 있는 관찰 질문입니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>첫 서브가 들어간 포인트와 세컨드 서브 포인트에서 랠리 길이가 어떻게 달라지는가?</li><li>밀리는 게임에서 공의 높이나 속도를 바꾸는가, 같은 패턴을 유지하는가?</li><li>브레이크 포인트에서 먼저 공격하는가, 상대 실수를 기다리는가?</li></ul><p>위 질문은 편집부가 만든 관전 체크리스트이며, 이 선수의 기술을 분석하거나 평가한 결과가 아닙니다. 동호회 경기에서도 같은 질문으로 자기 경기를 한두 세트 기록해 보면 패턴을 찾는 데 도움이 됩니다.</p>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"카사트키나 주요 기록(2026년 12월 16일 확인)\" tabindex=\"0\"><table><caption>카사트키나 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2017년</th><td>찰스턴 우승(첫 WTA 타이틀)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2018년</th><td>롤랑가로스·윔블던 8강, 모스크바 우승, 10월 22일 첫 톱10</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2021~2022년</th><td>멜버른·상트페테르부르크·산호세·그랜비 우승, 2022 롤랑가로스 4강</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2024년</th><td>닝보·이스트본 우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2025년 3월</th><td>호주 대표로 국적 변경 발표</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2025년</th><td>베이징 뒤 정신 건강을 위한 휴식으로 시즌 조기 종료</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2026년</th><td>WTA 125 라비스발 우승, 스트라스부르 8강</td><td>WTA 공식 프로필</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/322082/daria-kasatkina\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 16일 확인). 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p>",
+            "faq": [
+              {
+                "question": "카사트키나는 러시아 선수인가요, 호주 선수인가요?",
+                "answer": "러시아 톨리아티에서 태어났고, WTA 공식 프로필에 따르면 2025년 3월 호주 영주권을 받은 뒤 호주를 대표하고 있습니다."
+              },
+              {
+                "question": "그랜드슬램 최고 성적은?",
+                "answer": "2022년 롤랑가로스 4강입니다(우승자 시비옹테크에게 패)."
+              },
+              {
+                "question": "WTA 단식 타이틀은 몇 개인가요?",
+                "answer": "공식 프로필 기준 8개입니다. 2026년 라비스발 우승은 WTA 125 대회라 이 숫자에 포함되지 않습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/data/players/new-30.ts",
+          "key": "daria-kasatkina",
+          "field": "country",
+          "newValue": "Australia"
+        },
+        {
+          "file": "src/data/players/new-30.ts",
+          "key": "daria-kasatkina",
+          "field": "countryFlag",
+          "newValue": "🇦🇺"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "daria-kasatkina",
+          "field": "title",
+          "newValue": "다리아 카사트키나 프로필 | 2022 롤랑가로스 4강·WTA 8회 우승, 호주 대표"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "daria-kasatkina",
+          "field": "description",
+          "newValue": "다리아 카사트키나(Daria Kasatkina) WTA 프로필. 2022 롤랑가로스 4강, WTA 단식 8회 우승, 커리어 최고 8위, 2025년 호주 국적 전환과 휴식, 2026 시즌을 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "daria-kasatkina",
+          "field": "aliases",
+          "newValue": [
+            "다리아 카사트키나",
+            "카사트키나",
+            "다리야 카사트키나",
+            "Daria Kasatkina",
+            "Kasatkina"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "daria-kasatkina",
+          "field": "focus",
+          "newValue": "2022 롤랑가로스 4강, WTA 단식 8회 우승, 2025년 호주 대표 전환과 이후 시즌"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/322082/daria-kasatkina",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "1997년 5월 7일 톨리아티 출생, 1.70m, 오른손잡이",
+            "2025년 3월 호주 영주권 뒤 호주 대표",
+            "2022 롤랑가로스 4강(시비옹테크에게 패)",
+            "WTA 단식 8회 우승 목록",
+            "커리어 최고 8위, 2018년 10월 22일 첫 톱10",
+            "2025 베이징 뒤 정신 건강 휴식으로 시즌 조기 종료",
+            "2026 WTA 125 라비스발 우승(결승 코르파치), 스트라스부르 8강"
+          ],
+          "limitations": "커리어 최고 8위의 날짜, 백핸드 유형, 빌리진킹컵 기록은 확인하지 못함. WebFetch가 2026-12-02 저장본을 반환함."
+        }
+      ],
+      "removedClaims": [
+        "국적 \"러시아\" 표기(2025년 3월부터 호주 대표, 공식 프로필 AUS)",
+        "출처 없는 스타일 평가와 수치"
+      ],
+      "notes": "Renders from src/data/players/new-30.ts (no static folder under src/app/players/daria-kasatkina). hexagonStats intentionally omitted; signatureMatch/fanAppeal/recentForm omitted (no per-match official article opened under the 13-minute limit). careerStatus left unset: player is active per the dated 2026 results on the official profile; the profile photo caption \"Inactive\" appears on every WTA profile template and was not treated as status. Existing backhand field \"Two-handed\" was NOT verified (WTA profile does not state it) - integrator may want to check. Time-limited pass: playStyle is a neutral watching guide rather than a sourced style analysis. Slug also exists in female.ts, but new-30.ts replaces it at runtime; change new-30.ts only."
+    }
+  ]
+}
