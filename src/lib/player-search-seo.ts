@@ -1309,19 +1309,12 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
       "단식 그랜드슬램 2회, 복식 그랜드슬램 7회와 올림픽 금메달, 2025 부상 이후 복귀 과정",
   },
   "danielle-collins": {
-    title: "다니엘 콜린스 프로필 | 2024 마이애미 오픈 우승·호주오픈 준우승·Danimal 백핸드 거포",
+    title: "다니엘 콜린스 프로필 | 커리어 최고 7위·2027년 복귀 계획",
     description:
-      "미국의 열정적인 파이터 다니엘 콜린스(Danielle Collins) 프로필. 2024 마이애미 오픈 우승, 2022 호주오픈 단식 준우승, 투어 최고 수준의 다운더라인 백핸드 강타와 'Danimal'의 불꽃 공격 본능을 확인하세요.",
-    aliases: [
-      "다니엘 콜린스",
-      "콜린스",
-      "Danielle Collins",
-      "Collins",
-      "Danimal",
-      "콜린스 백핸드",
-    ],
+      "다니엘 콜린스(Danielle Collins)의 WTA 공식 기록을 정리했습니다. 커리어 최고 7위(2022년 7월), WTA 단식 4회 우승, 2026년 12월 11일 WTA 기사로 전해진 2027년 복귀 계획을 날짜와 출처로 안내합니다.",
+    aliases: ["다니엘 콜린스","콜린스","Danielle Collins","Collins"],
     focus:
-      "2024 WTA 마이애미 오픈 우승, 2022 호주오픈 준우승, 강력한 백핸드 공격과 투지 넘치는 베이스라인 파이터",
+      "WTA 공식 기준 커리어 최고 7위, 단식 4회 우승, 2026년 12월 11일 WTA 기사의 2027년 복귀 계획",
   },
   "reilly-opelka": {
     title: "라일리 오펠카 프로필 | 211cm 최장신 서브 폭격기·ATP 4회 우승 거인",

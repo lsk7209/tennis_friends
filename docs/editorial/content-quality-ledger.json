@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:32:00.579Z",
+  "updatedAt": "2026-12-16T12:36:20.667Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -82364,9 +82364,9 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "batch14-fix-author",
+      "readerQuestion": "아만다 아니시모바는 어떤 기록을 가진 선수이고, 2025~2026년에는 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "90dd4517328312cc44a0fc92e2946c791839e4f351212cde997d066624e1b8b1",
@@ -82377,18 +82377,51 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "0882cbe06b01e3dcb3805dd72ae3fff0c02998e9b8fbc22130bd97567111b856",
-        "scores": {},
-        "score": null,
+        "contentHash": "57f3f7b3818448e2ffb4bad050fbea9894f30eeb019d9800a760a08c5240ccf4",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326384/amanda-anisimova/record",
+          "checkedAt": "2026-12-16T23:55:00+09:00",
+          "claims": [
+            "2026 도하 32강 K. 플리스코바 5-7 7-6(3) 4-1(미완료)",
+            "2026 호주오픈 8강 페굴라, 퀸스클럽 8강 요비치, 윔블던 32강 키스, US오픈 32강 포타포바"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-fix-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326384/-amanda-anisimova-",
+          "checkedAt": "2026-12-16T23:55:00+09:00",
+          "claims": [
+            "2001-08-31생, 1.80m, 오른손잡이",
+            "Career High 3(날짜 없음)",
+            "단식 4회(2019 보고타, 2022 멜버른, 2025 도하·베이징)",
+            "2023년 4월 마드리드 뒤 휴식",
+            "손목 부상으로 시즌 종료 기사 헤드라인(본문 미열람)",
+            "백핸드 유형 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-fix-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T23:55:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-fix-editorial-review.json",
+        "contentHash": "57f3f7b3818448e2ffb4bad050fbea9894f30eeb019d9800a760a08c5240ccf4"
       },
       "checks": [],
       "deployment": {
@@ -82402,7 +82435,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85314,9 +85347,9 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "batch14-fix-author",
+      "readerQuestion": "다니엘 콜린스는 2026년 12월 현재 투어에서 뛰고 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "9c646287decd0d8da76c375476901a3d1c0df7c70fcbb11307548dfca36a5dec",
@@ -85327,18 +85360,63 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "74feefa5902149182c5e2b640f214cafda6c0e60112dfd1213d82dc8438d731d",
-        "scores": {},
-        "score": null,
+        "contentHash": "80f7919fa688294d0da3140176d14cc08f9d8dc4b588b7158d8875834bf2b04a",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4622539/collins-eyes-2027-return-with-passion-energy-and-a-little-bit-of-sass",
+          "checkedAt": "2026-12-16T23:55:00+09:00",
+          "claims": [
+            "2026-12-11 게재, WTA Staff",
+            "2025 US오픈이 마지막 출전",
+            "허리 부상 회복·난자 동결 시술로 휴식",
+            "인스타그램으로 2027년 복귀 발표, 대회·날짜 미기재",
+            "2022 최고 7위, 2024 마이애미·찰스턴 우승, 은퇴 계획 번복"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-fix-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/3884449/collins-reflects-on-retirement-decision-ready-for-the-next-chapter",
+          "checkedAt": "2026-12-16T23:55:00+09:00",
+          "claims": [
+            "2024-02-06 게재",
+            "2024년을 마지막 시즌으로 삼겠다고 밝힘"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-fix-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/316925/danielle-collins",
+          "checkedAt": "2026-12-16T23:55:00+09:00",
+          "claims": [
+            "헤더 'Inactive' 표시",
+            "1993-12-13생, 1.78m, 오른손",
+            "최고 7위(2022-07-11)",
+            "단식 4회",
+            "백핸드 유형 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-fix-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T23:55:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-fix-editorial-review.json",
+        "contentHash": "80f7919fa688294d0da3140176d14cc08f9d8dc4b588b7158d8875834bf2b04a"
       },
       "checks": [],
       "deployment": {
@@ -85352,7 +85430,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
