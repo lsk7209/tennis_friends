@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:26:46.076Z",
+  "updatedAt": "2026-12-17T12:30:37.589Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -83661,9 +83661,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 17 veteran players B author (executor)",
+      "readerQuestion": "아슬란 카라체프는 2021 호주오픈에서 무엇을 했고, 어떤 기록을 가진 선수인가?",
       "differentiation": null,
       "before": {
         "contentHash": "30c7e53aad0100edfed5376df8876e7d8d323aacf92c781faca514a5edd38d58",
@@ -83674,18 +83674,49 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "aa41dd576ab346d51096447d66d0af9d60d0f1f8c8f648b0648e2a52246599d8",
-        "scores": {},
-        "score": null,
+        "contentHash": "a0235e95a0861e03e06b637fd484905ce6dc0d593c2ce0fd93737f3d8209cc84",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/wikidata/kc56/bio",
+          "checkedAt": "2026-12-17T21:31:00+09:00",
+          "claims": [
+            "마지막 갱신 2024-05-23(careerStatus 문구와 일치)",
+            "두바이·모스크바 2021, 시드니 2022 우승, 최고 14위, 2023 마드리드 4강",
+            "백핸드·주손·키·출생일 기재 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch17-fixB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/articles/match-report/karatsev-makes-history-run-semis",
+          "checkedAt": "2026-12-17T21:31:00+09:00",
+          "claims": [
+            "2021 호주오픈 114위로 4강",
+            "8강 디미트로프 2-6 6-4 6-1 6-2",
+            "오픈 시대 첫 그랜드슬램 본선 데뷔 4강"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch17-fixB-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:31:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch17-fixB-editorial-review.json",
+        "contentHash": "a0235e95a0861e03e06b637fd484905ce6dc0d593c2ce0fd93737f3d8209cc84"
       },
       "checks": [],
       "deployment": {
@@ -83699,7 +83730,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -97601,9 +97632,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 17 veteran players B author (executor)",
+      "readerQuestion": "코키나키스는 어떤 기록을 남겼고 2026년에는 어떤 상황인가?",
       "differentiation": null,
       "before": {
         "contentHash": "1bf8d14ed1eca12906b5e045ac8dfbc66777b38ebad1606c97a83fe456b99a29",
@@ -97614,18 +97645,75 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "2f6bac230d504a18a1fc189589ba6af7e0bf9334bd0970d1754ad1fab189b995",
-        "scores": {},
-        "score": null,
+        "contentHash": "fcc4363021741c56af08f281bab7c7dc0bb412b7ff1955c36b5f302207f1ff32",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/adelaide-international/news/2022/01/kokkinakis-completes-adelaide-fairytale",
+          "checkedAt": "2026-12-17T21:31:00+09:00",
+          "claims": [
+            "2022-01-15 애들레이드 인터내셔널 2 단식 우승, 첫 ATP 타이틀",
+            "결승 린데르크네슈 6-7(6) 7-6(5) 6-3"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch17-fixB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/korda-kokkinakis-adelaide-2026-monday",
+          "checkedAt": "2026-12-17T21:31:00+09:00",
+          "claims": [
+            "ATP 투어 타이틀 1회(2022 애들레이드), 기사 날짜 2026-01-12"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch17-fixB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/articles/match-report/mens-doubles-kokkinakis-kyrgios-finish-wild-ride-title",
+          "checkedAt": "2026-12-17T21:31:00+09:00",
+          "claims": [
+            "2022-01-29 결승 에브덴·퍼셀 7-5 6-3",
+            "오픈 시대 첫 와일드카드 팀 우승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch17-fixB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/fan-zone/news/2026/07/10/kokkinakis-eager-for-american-singles-return",
+          "checkedAt": "2026-12-17T21:31:00+09:00",
+          "claims": [
+            "2026 윔블던 복식 4강(코바체비치)",
+            "단식 1회전 부블리크에게 5세트 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch17-fixB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/es/news/us-open-2026-primera-ronda-cambio-rival-jodar",
+          "checkedAt": "2026-12-17T21:31:00+09:00",
+          "claims": [
+            "2026-09-01 부상 기권, 현역 상태 뒷받침"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch17-fixB-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:31:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch17-fixB-editorial-review.json",
+        "contentHash": "fcc4363021741c56af08f281bab7c7dc0bb412b7ff1955c36b5f302207f1ff32"
       },
       "checks": [],
       "deployment": {
@@ -97639,7 +97727,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
