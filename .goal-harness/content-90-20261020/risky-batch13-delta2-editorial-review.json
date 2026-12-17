@@ -1,0 +1,251 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-16T23:00:00+09:00",
+  "reviewStage": "risky_batch13_delta2",
+  "scope": "Delta re-review 2 of /players/jasmine-paolini (src/data/players/new-30.ts L134) and /players/qinwen-zheng (src/data/players/female.ts L518) against review-delta.json. Working tree /home/claude/tennis_friends, branch content/risky-batch-13, uncommitted. Only the language deductions from review-delta.json were re-checked; all other scores and deductions are carried over unchanged.",
+  "sourceAccess": "git diff(HEAD 대비) 확인: 내용 변경은 여전히 new-30.ts 5줄(L22·134·146·158·182)과 female.ts 1줄(L518)뿐이며, public/images/players/*.svg 5개는 --ignore-cr-at-eol 기준 변경 0(줄끝 차이만). 문자 단위 비교로 HEAD 대비 모든 변경을 나열해 보니 직전 delta에서 확인한 키스 1981 문장·사발렌카 fanAppeal 문구 외에는 전부 ‘스비옹텍’→‘시비옹테크’ 표기 치환과 그에 따른 조사 조정(을→를, 과→와, 에게·의·도·쉼표 유지)뿐이고 다른 텍스트 변경은 없습니다. 파올리니 L134: 시비옹테크 7곳, 스비옹텍 0곳, 조사 ‘에게·를·에게·에게·</a>(쉼표 없이 이어짐)·</a>와·에게’ 모두 맞음. 정친원 L518: 시비옹테크 4곳(를·의·</a>·</a>도), 스비옹텍 0곳. 두 파일 전체에서 ‘시비옹테크’ 뒤 을/과/이/은/으로 오류 0건. new-30.ts의 ‘스비옹텍’ 0건, female.ts는 /players/iga-swiatek 항목(L15)의 의도된 병기 안내만 남음(범위 밖). 두 줄의 detailedProfile JSON이 정상 파싱됨을 확인. 사실 확인용 외부 자료는 새로 열지 않았고 출처 목록은 review-delta.json에서 그대로 옮김.",
+  "items": [
+    {
+      "route": "/players/jasmine-paolini",
+      "contentHash": "443fe5bfa7e60c3723d8ab63dc23e8d7d693532ee0c36e6c62bf77359ac6f512",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "생년월일·출생지·키·단식 타이틀 3개·준우승 6회·복식 타이틀 11개(에라니와 10개)가 WTA 공식 프로필과 일치한다.",
+        "2025 로마 결승(5월 17일, 6번 시드로 4번 시드 가우프에 6-4 6-2, 1시간 29분, 40년 만의 이탈리아 여자 우승, 두 번째 WTA 1000·첫 클레이 타이틀)을 공식 기사로 확인했다.",
+        "2026 윔블던 16강(7월 6일, 이알라 6-4 4-6 6-3, 시즌 첫 4연승, 무구루사 2020 이후 기록)과 8월 8일 왼발 부상 불참(당시 15위)이 기사와 일치한다.",
+        "현재 단식 35위를 날짜와 함께 밝히고 순위 하락 이유를 단정하지 않았다.",
+        "부상 진단·치료를 다루지 않는다는 한계를 명시했다.",
+        "수정 반영(delta2): 남아 있던 ‘스비옹텍’ 세 곳이 ‘시비옹테크를’(우한 8강)·‘시비옹테크에게’(2024년 6월 표 행)·‘시비옹테크에게’(2025년 신시내티 표 행)로 바뀌었고, fanAppeal 링크 뒤 조사도 ‘시비옹테크</a>와 바르보라 크레이치코바’로 맞게 고쳐졌습니다. 이 항목 안의 시비옹테크 표기 7곳이 모두 통일됐고 조사 오류는 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "playStyle 첫 문단(가우프 발언)",
+          "reason": "‘파올리니는 이기려고 경기했고 이길 자격이 있었다’는 취지의 발언을 검수자가 확인한 로마 결승 기사 발췌에서 찾지 못했다(기사의 가우프 인용은 ‘[Paolini] forced me to play that way’).",
+          "fix": "기사 원문의 가우프 인용을 그대로 옮기거나 해당 문장을 삭제."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory(2024 롤랑가로스 복식 준우승, 올림픽 복식 결승 점수)",
+          "reason": "2024 롤랑가로스 복식 준우승은 검수자가 연 WTA 프로필 응답에서 확인되지 않았고, olympics.com 기사는 검수 환경에서 열리지 않았다.",
+          "fix": "롤랑가로스 공식 대진표 또는 WTA 기사, ITF 올림픽 결과 페이지를 추가로 링크."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "경기 방식이 필진 의견·한 경기 기록 위주이고 시즌 통계가 없다.",
+          "fix": "WTA 스탯의 2025·2026 리턴 게임 승률 등 공식 지표를 날짜와 함께 추가."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "메타 제목·설명(buildPlayerSeoTitle/buildPlayerSeoDescription)",
+          "reason": "렌더되는 메타 제목이 '프로필 | WTA 플레이스타일·강점', 설명이 '주요 강점과 경기 흐름을 정리했습니다'인데 본문은 공식 기록·관찰 질문 중심이라 검색 의도와 약간 어긋남. player-search-seo.ts의 새 title/description은 메타에 쓰이지 않음.",
+          "fix": "SEARCH_METADATA_OVERRIDES(또는 page.tsx의 metadataOverride)에 이 슬러그의 기록 중심 제목·설명을 넣거나, 템플릿 문구를 '주요 기록'으로 바꿈."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile-paolini",
+          "url": "https://www.wtatennis.com/players/319280/jasmine-paolini",
+          "official": true,
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "1996-01-04 카스텔누오보 디 가르파냐나, 1.63m, 오른손, 커리어 최고 4위, 복식 16위",
+            "단식 타이틀 2021 포르토로즈·2024 두바이·2025 로마, 준우승 6회",
+            "복식 타이틀 11개(2021 함부르크 타이히만, 나머지 에라니)"
+          ]
+        },
+        {
+          "id": "wta-rank",
+          "url": "https://www.wtatennis.com/rankings/singles",
+          "official": true,
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026년 12월 랭킹: 안드레예바 2위, 파올리니 35위, 정친원 22위, 키스 19위, 나바로 27위(발표 주 표기 없음, 'December 2026')"
+          ]
+        },
+        {
+          "id": "wta-rome-2025",
+          "url": "https://www.wtatennis.com/news/4267267/top-italian-paolini-cruises-past-gauff-to-claim-historic-rome-title",
+          "official": true,
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2025-05-17 결승 6-4 6-2, 6번 vs 4번 시드, 1시간 29분, 40년 만, 두 번째 WTA 1000, 세 번째 타이틀, 첫 클레이, 4위 복귀 예상"
+          ]
+        },
+        {
+          "id": "wta-wimb-2026-r16",
+          "url": "https://www.wtatennis.com/news/4531622/paolini-pips-eala-becomes-first-italian-woman-with-multiple-wimbledon-quarterfinals",
+          "official": true,
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-07-06 이알라 6-4 4-6 6-3, 시즌 첫 4연승, 이탈리아 여자 첫 윔블던 8강 2회, 무구루사 2020 이후"
+          ]
+        },
+        {
+          "id": "wta-cincy-2026-wd",
+          "url": "https://www.wtatennis.com/news/4556337/karolina-muchova-2025-finalist-jasmine-paolini-to-miss-cincinnati-open-with-injuries",
+          "official": true,
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-08-08 왼발 부상, 워싱턴·토론토 기권, 신시내티 불참, 15위"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/qinwen-zheng",
+      "contentHash": "7b8d3cac5297126318eaf9382f437c5dcc73c0f4a1d3588d77735b7f44c43fa4",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "생년월일·출생지·키·코치(페레 리바)·현재 22위·최고 4위가 WTA 공식 프로필과 일치하고, 최고 4위 도달(2025-06-16)도 랭킹 기사로 확인했다.",
+        "2024 에이스 406개·첫 서브 득점률 75.9%(2024-10-30 기사), 2026 도하 복귀전(케닌 4-6 6-1 6-2, 에이스 20·위너 43)을 공식 기사로 확인했다.",
+        "US오픈 직전 11승 13패·121위, 토론토 예선(2023년 1월 이후 첫 예선 출전), IMG 훈련 서술이 9월 7일 기사와 정확히 일치한다.",
+        "베이징 우승(10월 11일, 54위 와일드카드, 2004년 재편 이후 첫 와일드카드 우승, 중국 여자 첫 우승, 여섯 번째 타이틀), 10월 12일 23위, 12월 14일 올해의 재기상을 확인했다.",
+        "‘아시아 최초’ 같은 근거 없는 표현을 ‘첫 중국 선수’로 바로잡았고 부상 진단을 다루지 않는다.",
+        "수정 반영: 본문의 링크 텍스트 ‘이가 시비옹테크</a>도’는 표기·조사가 맞습니다.",
+        "수정 반영(delta2): signatureMatch 문장이 ‘세계 1위 이가 시비옹테크를 이겼는데 … 시비옹테크의 클레이 20연승을 끊은 경기’로 바뀌어 조사 오류와 한 문장 안의 표기 혼용이 모두 해소됐습니다. 이 항목 안의 시비옹테크 표기 4곳이 모두 통일됐습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "서브 수치는 2024 시즌·한 경기 기록이고 2026 시즌 통계가 없다.",
+          "fix": "WTA 스탯의 2026 에이스·첫 서브 득점률을 날짜와 함께 추가."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "메타 제목·설명 및 중복 슬러그",
+          "reason": "렌더되는 메타가 ‘플레이스타일·강점/주요 강점과 경기 흐름’ 템플릿이라 기록 중심 본문과 어긋나고, 같은 선수의 /players/zheng-qinwen 페이지가 별도로 존재해 검색 의도가 분산된다.",
+          "fix": "SEARCH_METADATA_OVERRIDES에 기록 중심 메타를 넣고, /players/zheng-qinwen을 이 경로로 리다이렉트하거나 내용을 통일."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile-zheng",
+          "url": "https://www.wtatennis.com/players/328120/qinwen-zheng",
+          "official": true,
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2002-10-08 스옌, 1.78m, 오른손, 코치 페레 리바, 22위, 최고 4위",
+            "타이틀 2026 베이징, 2024 올림픽·도쿄·팔레르모, 2023 팔레르모·정저우; 준우승 2024 WTA 파이널스·우한·호주오픈 등",
+            "US오픈 8강 2023·2026(121위 예선 통과), 롤랑가로스 8강 2025, 2025년 7월 팔꿈치 수술"
+          ]
+        },
+        {
+          "id": "wta-rank",
+          "url": "https://www.wtatennis.com/rankings/singles",
+          "official": true,
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026년 12월 랭킹: 안드레예바 2위, 파올리니 35위, 정친원 22위, 키스 19위, 나바로 27위(발표 주 표기 없음, 'December 2026')"
+          ]
+        },
+        {
+          "id": "wta-rank-jun2025",
+          "url": "https://www.wtatennis.com/news/4287926/rankings-watch-maria-returns-to-top-50-jovic-breaks-top-100",
+          "official": true,
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2025-06-16 커리어 최고 4위"
+          ]
+        },
+        {
+          "id": "wta-2024-season",
+          "url": "https://www.wtatennis.com/news/4158811/road-to-the-wta-finals-zheng-qinwen-secures-gold-and-a-spot-among-the-best",
+          "official": true,
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2024-10-30 에이스 406개 1위, 첫 서브 득점률 75.9% 1위"
+          ]
+        },
+        {
+          "id": "wta-doha-2026",
+          "url": "https://www.wtatennis.com/news/4447178/i-want-to-come-back-really-strong-with-20-aces-qinwen-zheng-makes-potent-return-in-doha",
+          "official": true,
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-02-09 케닌 4-6 6-1 6-2, 에이스 20, 위너 43, 회복 기간 발언, 2025 중국 오픈 2회전 기권"
+          ]
+        },
+        {
+          "id": "wta-training-2026",
+          "url": "https://www.wtatennis.com/news/4573453/how-one-training-block-allowed-zheng-qinwen-to-rediscover-her-game-ahead-of-us-open-quarter-run",
+          "official": true,
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-09-07 11승 13패, 121위, 토론토 예선, 신시내티 불참, IMG·리바, 가장 힘든 훈련 기간"
+          ]
+        },
+        {
+          "id": "wta-uso-keys-2026",
+          "url": "https://www.wtatennis.com/news/4572496/zheng-saves-match-point-rallies-from-5-0-down-in-third-set-to-stun-keys-at-us-open",
+          "official": true,
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "US오픈 3회전 키스 상대 1-6 7-6(3) 7-5, 0-5에서 매치 포인트 막음, 다음 상대 스비옹텍"
+          ]
+        },
+        {
+          "id": "wta-beijing-2026",
+          "url": "https://www.wtatennis.com/news/4590546/zheng-qinwen-makes-history-with-china-open-wta-1000-title",
+          "official": true,
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-10-11 7-5 6-4, 54위 와일드카드, 2004 이후 첫 와일드카드 우승, 중국 여자 첫 우승, 여섯 번째 타이틀, 첫 WTA 1000, 발언 2건"
+          ]
+        },
+        {
+          "id": "wta-rank-oct2026",
+          "url": "https://www.wtatennis.com/news/4591059/rankings-watch-zheng-returns-to-top-30-andreeva-makes-top-3-debut",
+          "official": true,
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-10-12 54위→23위"
+          ]
+        },
+        {
+          "id": "wta-awards-2026",
+          "url": "https://www.wtatennis.com/news/4623261/wta-tour-2026-player-awards-rybakina-siniakova-townsend-kostyuk-zheng-chwalinska",
+          "official": true,
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-12-14 올해의 재기상"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-16T23:00:00+09:00",
+  "postReviewEdits": []
+}

@@ -1,0 +1,568 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-14T21:30:00+09:00",
+  "reviewStage": "risky_batch7_integrated_source",
+  "scope": "/blog/aw2-261-forehand-grip-switch-beginner-checklist, /blog/aw2-262-forehand-grip-switch-twenty-min-routine, /blog/aw2-263-forehand-grip-switch-level-gap, /blog/aw2-264-forehand-grip-switch-match-record, /blog/aw2-265-forehand-grip-switch-common-mistakes (2차 독립 검토, 현재 작업 트리 기준 처음부터 재검토). 본문·요약·하이라이트·FAQ는 src/data/blog-content/part25-quality-rewrites.ts, 제목·excerpt·태그는 src/data/blog-posts-part25-overrides.js에서 읽음. part26 overrides·quality-rewrites에 다섯 슬러그 없음(0건)을 다시 확인해 part25가 렌더링됨. 내부 링크 /blog/aw2-236-no-sport-first-racket-beginner-checklist(part24 덮어쓰기, 그립 사이즈 검지 테스트 내용 포함)와 시리즈 aw2-261~265 모두 src/data에 존재. 다섯 글에 /utility·/players 링크 없음. 라운드 1 감점 19건(261: 3, 262: 5, 263: 4, 264: 4, 265: 4)은 모두 반영됐음을 원문 대조로 확인했고, 새로 생긴 사실 오류는 없음. 남은 감점은 메타데이터 귀속 표현과 시리즈 내 용어 일치 같은 경미한 항목.",
+  "sourceAccess": "2026-12-14에 WebFetch로 직접 다시 읽음: USTA Player Development 'Technique: Stroke Fundamentals'(그립 설명, 5~8밀리초, moderate grip forces that peak near impact, about half of maximum grip, 손·손목 장단점, 출처 교재·날짜 없음), USTA 'Tennis 101: The Forehand'(Elliott Pettit, 2017-01-01, 초보 섹션의 about a 3·racquet-face control), USTA The AD-Inbox 2021년 9월(61세 3.5 독자 'changed my grip and swing', Dave Colby Associate Head Pro, 3P·progressions·weekend warriors·reliability), Tennis Australia Coach Development Technical Fundamentals 2013 PDF(빨강~노랑 모든 단계 #3~#4, 치지 않는 손·백스윙 완료 문장은 주황·초록·노랑만, 번호 설명 없음), USTA 이스턴 지부 Transition Red-Orange-Green PDF, ITF CSSR 91호 Hopper·Rhoades PDF(서론의 novice to advanced, 표 1 GRIP(Basic) 칸 순서), LTA forehand(Matt Smith), LTA 게재 Pro:Direct 그립 사이즈 가이드, AAOS Tennis Elbow, AAOS Tennis Injury Prevention, NHS Wrist pain(2025-11-05 검토, 일반의 7·NHS 111 7 전체 대조), NHS Tennis elbow(2024-05-31 검토), ITF Tennis Play and Stay(초록 공 25%·estimated ball speed·Tennis10s). 열지 못한 자료 없음. 일부 응답은 WebFetch 캐시본이며 PDF는 텍스트 추출본, 일부 긴 인용은 도구 제한으로 부분 인용으로 확인함.",
+  "items": [
+    {
+      "route": "/blog/aw2-261-forehand-grip-switch-beginner-checklist",
+      "contentHash": "6101ce97bbdcbe16550175a0730acf5a46c148a43a0b56715fc8fcb4e41d0c20",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "라운드 1의 세 가지 지적이 모두 반영됐습니다. 베벨 문단은 테니스 오스트레일리아 2013 자료의 '#3 Eastern ... #4 Semi-western' 표기를 원문 그대로 인용하고 번호의 뜻은 설명되지 않는다고 사실대로 고쳤으며, PDF에서 빨강·주황·초록·노랑 모든 단계에 이 문구가 있음을 직접 확인했습니다.",
+        "그립 사이즈 문구가 '라켓이 손 안에서 움직인다면'으로 바뀌어 Pro:Direct 원문('the racket moves in your hand')과 265번 글에 일치합니다.",
+        "USTA 선수육성 페이지의 이스턴·세미웨스턴·웨스턴 설명(고전적 이스턴은 모든 회전·스탠스, 타점 구역이 콘티넨탈·웨스턴보다 조금 앞 / 세미웨스턴은 세미오픈·오픈 스탠스 탑스핀, 타점 구역은 사이 / 웨스턴은 손이 손잡이 아래, 더 높고 몸에 가까운 타점)과 고성능 선수의 포핸드 콘티넨탈 미사용 문장이 원문과 일치합니다.",
+        "NHS Wrist pain의 일반의 7개·NHS 111 7개 항목을 2025년 11월 5일 검토판과 다시 대조해 모두 빠짐없이 옮겼음을 확인했고, '스스로 진단하지 말 것'도 원문('Do not try to diagnose the cause of the pain yourself')과 맞습니다. 국내 적용은 편집부 적용으로 구분돼 있습니다.",
+        "콜비 답변(2021년 9월, Associate Head Pro, 61세 3.5 독자의 'changed my grip and swing' 질문, 레슨 몇 번으로 안 됨, 몇 주간 오픈 플레이에서 빠지기, reliability 일부 포기)의 범위와 표현이 정확합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "메타데이터 excerpt(blog-posts-part25-overrides.js)",
+          "reason": "excerpt가 '손목·팔꿈치가 아플 때 NHS·AAOS 진료 기준도 함께 정리했습니다'라고 쓰지만, 본문이 인용한 AAOS Tennis Elbow 페이지는 진료 기준이 아니라 '잘못된 스트로크 기술과 장비가 위험 요인일 수 있음', '의사가 장비 점검을 권할 수 있음'만 담고 있습니다. 진료 기준은 NHS 두 페이지뿐이라 AAOS에 진료 기준을 귀속한 표현입니다.",
+          "fix": "'손목·팔꿈치가 아플 때 볼 NHS 진료 기준과 AAOS의 위험 요인 설명도 함께 정리했습니다'처럼 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "바꾸기 전에 확인할 7가지 – 2. 지금 그립",
+          "reason": "라운드 1 지적에 따라 관찰 포인트가 추가됐지만 '준비 자세의 라켓 면이 바닥 쪽으로 닫혀 보이는지'를 기준으로 삼았습니다. USTA 선수육성 페이지는 세미웨스턴이 라켓 면을 '닫을 수 있게 한다'고 설명할 뿐 준비 자세의 면 방향을 판별 기준으로 제시하지 않으며, 준비 자세에서는 라켓 헤드를 세우고 치지 않는 손으로 받치므로 면 방향이 그립을 잘 드러내지 않습니다. 편집부 권고 표시는 있으나 혼자 판별할 때 오판 여지가 있습니다.",
+          "fix": "관찰 시점을 '백스윙 끝이나 임팩트 직전 옆에서 찍은 영상'으로 바꾸고, 손바닥이 손잡이 뒤쪽·아래쪽 어디에 놓였는지를 주 기준으로 두세요(편집부 권고 표시 유지)."
+        }
+      ],
+      "sources": [
+        {
+          "id": "pd",
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114384_Technique_Stroke_Fundamentals/",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "콘티넨탈·이스턴·세미웨스턴·웨스턴과 장단점(손·손목 힘과 움직임, 타점, 회전), 경기 스타일·전술 영향",
+            "이스턴·세미웨스턴·웨스턴의 손 위치·라켓 면·타점 구역",
+            "고성능 선수는 포핸드 그라운드스트로크에 콘티넨탈을 쓰지 않음",
+            "그립과 발 위치가 타점에 영향",
+            "High Performance Coaching Program Study Guide에서 가져옴, 날짜 없음"
+          ]
+        },
+        {
+          "id": "pet",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "Elliott Pettit of USTA Player Development, 2017년 1월 1일",
+            "그립이 라켓 면 방향으로 이어지며 라켓 면을 다룰 수 있다면 그립 종류는 덜 중요"
+          ]
+        },
+        {
+          "id": "colby",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "'September 2021' 섹션, 61세 3.5 독자 'I've changed my grip and swing to hit topspin forehand and backhand one-handed'",
+            "Dave Colby, Associate Head Pro: 가치 여부는 본인과 코치가 답할 문제, a couple of lessons로 안 됨, 몇 주간 오픈 플레이에서 빠지기, reliability 일부 포기, 사람마다 걸리는 시간 다름"
+          ]
+        },
+        {
+          "id": "ta",
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "빨강·주황·초록·노랑 모든 포핸드 단계 'Grip: #3 Eastern forehand grip to a #4 Semi-western forehand grip', 번호 뜻 설명 없음, 2013"
+          ]
+        },
+        {
+          "id": "ltagrip",
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "Pro:Direct 파트너 글, 표준 이스턴 그립 상태에서 반대 손 검지 테스트",
+            "작음: fingertips press into your palm or the racket moves in your hand / 큼: 감싸기 어렵거나 빨리 바꿔 쥐기 어려움"
+          ]
+        },
+        {
+          "id": "aaose",
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "'In racquet sports like tennis, improper stroke technique and improper equipment may be risk factors'",
+            "의사가 장비 점검을 권할 수 있음, 검토일 없음"
+          ]
+        },
+        {
+          "id": "nhsw",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "일반의 7개, NHS 111 7개 항목 전체 일치",
+            "stop or cut down activities, do not grip anything too tightly, do not try to diagnose the cause yourself",
+            "2025년 11월 5일 검토"
+          ]
+        },
+        {
+          "id": "nhse",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "repeatedly twisting your wrist and forearm, tennis 예시",
+            "적어도 2주 휴식·자가 관리 뒤에도 아프면 일반의",
+            "2024년 5월 31일 검토"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-262-forehand-grip-switch-twenty-min-routine",
+      "contentHash": "6cff21d4199f9128b8fa92f9738a674bbc67fa49e622d236d8a4298741db2967",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "라운드 1의 다섯 가지 지적이 모두 반영됐습니다. FAQ 3은 테니스 오스트레일리아 원문대로 '바꿔 쥐기를 시작해 공이 튀기 전에 백스윙을 마치는지'로 고쳤고, 본문은 '튀기 전 새 그립으로 백스윙을 마친다'를 두 문장을 이은 편집부 해석으로 명시했습니다.",
+        "PDF를 다시 열어 'Non-hitting hand supports the throat of the racquet and initiates the grip change'와 'Backswing is completed by the time the ball bounces'가 주황·초록·노랑 세 단계에 모두 있고 빨강에는 없음을 확인했으며, 본문의 '주황·초록·노랑' 표기가 이와 정확히 맞습니다.",
+        "FAQ 1의 뻐근함 관련 조언에 '(편집부 권고)'가 붙어 NHS의 '활동 멈추거나 줄이기'와 구분됩니다.",
+        "AAOS 3~5분 데우기·30초 스트레칭과 표의 4분이 맞지 않는다는 점을 표 아래에서 직접 밝히고 20분 밖에서 먼저 데우라는 대안을 줬으며, 4~7분 단계에 USTA 선수육성 페이지의 세미웨스턴 손 위치 설명과 첫 글 표 링크를 연결했습니다.",
+        "콜비의 3P와 progressions 예시('close to the net, maybe hitting with some green dot balls'), 친구 피딩·backboard·ball machine, 'automatically just go back to their original form', 페팃의 '10 가운데 3', ITF의 '25% slower than a Yellow ball*'(추정 공 속도, Tennis10s) 모두 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "여러 번 이어서 할 때 – 마지막 문단",
+          "reason": "협력 랠리에서 그립이 유지된 뒤 '점수를 내는 게임'으로 넘어가는 시점만 말하고, 실제 연습 경기로 옮긴 뒤 무엇을 보고 다시 이 루틴으로 돌아올지는 다루지 않습니다. 같은 시리즈의 264번 경기 기록법이 정확히 그 연결 고리인데 이 글에는 링크가 없어 연습→경기→연습 순환이 끊깁니다.",
+          "fix": "마지막 문단에 '연습 경기에 가져간 뒤에는 포핸드 그립 전환 뒤 경기 기록법(/blog/aw2-264-forehand-grip-switch-match-record)으로 예전 그립 장면을 세어 다음 연습 단계를 정하세요(편집부 권고)'를 덧붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "colby",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "3P(patience, progressions, practice)",
+            "progressions: close to the net, maybe green dot balls, controlled setting",
+            "practice: coach, friend feeding, backboard, ball machine; practice more than you compete",
+            "weekend warriors compete too soon and automatically go back to original form, several weeks out of open play"
+          ]
+        },
+        {
+          "id": "aaosp",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "jumping jacks, stationary cycling, running or walking in place 3~5분",
+            "slowly and gently stretch, holding each stretch for 30 seconds",
+            "검토일 없음, 그립 언급 없음"
+          ]
+        },
+        {
+          "id": "ta",
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "치지 않는 손이 라켓 목을 받치고 그립 전환 시작: 주황·초록·노랑(빨강 없음)",
+            "공이 튀기 전 백스윙 완료: 주황·초록·노랑",
+            "몸 앞·옆 타점"
+          ]
+        },
+        {
+          "id": "pet",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "grip at about a 3 (10 = tightest)",
+            "오른손잡이는 조금 오른쪽, 조금 앞, 몸 바로 앞 아님",
+            "2017년 1월 1일"
+          ]
+        },
+        {
+          "id": "pd",
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114384_Technique_Stroke_Fundamentals/",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "세미웨스턴은 손을 뒤로 돌려 라켓 면을 닫을 수 있음(4~7분 단계 설명)"
+          ]
+        },
+        {
+          "id": "pas",
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "Green - Stage 1: '25% slower than a Yellow ball*', '*estimated ball speed', Tennis10s 섹션"
+          ]
+        },
+        {
+          "id": "nhsw",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "stop or cut down activities",
+            "NHS 111 항목 중 심한 통증·움직이거나 쥘 수 없음·소리·감각 상실, 일반의 항목 중 2주·저림 인용이 원문과 일치하고 '일부' 표기"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-263-forehand-grip-switch-level-gap",
+      "contentHash": "0424d8ac9fa03087ecb34901618948c506e5cf509475924e71df7eef73e4d3a5",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "라운드 1의 네 가지 지적이 모두 반영됐습니다. Hopper·Rhoades 문장은 원문 서론('unpack the biomechanical principles that inform Tennis Canada's five skill fundamental phases for novice to advanced players')대로 '다섯 기본기 단계를 초보부터 상급까지를 대상으로 설명'으로 고쳐졌습니다.",
+        "테니스 캐나다 체크리스트 그립 칸을 다시 확인한 결과 'Grip changes as the player develops.' 아래에 Eastern forehand, Continental, Eastern Backhand가 차례로 있어, 본문의 '문장 아래에 이스턴 포핸드를 콘티넨탈, 이스턴 백핸드와 함께 적는다'는 서술과 정확히 일치하고, 해석 부분은 편집부 해석으로 표시했습니다.",
+        "콜비의 progressions(네트 가까이, 초록 점 공) 예시와 20분 연습 글 링크가 구력 있는 동호인 단락에 추가됐고, 레슨 없는 성인 입문자를 위한 대안도 편집부 권고로 들어갔습니다.",
+        "LTA 매트 스미스('Don't worry too much about how you hold your grip to start with', 악수하듯 쥐기), 페팃('Beginners often struggle with racquet-face control'), USTA 전환 자료('Grip: Eastern to semi-western', 빨강·주황·초록) 인용이 원문과 일치합니다.",
+        "비교표 아래에 칸별 근거를 밝히고 '경기에 가져갈 때' 줄을 편집부 권고로 분리했으며, 입문자/구력 있는 동호인 구분이 공식 급수가 아니라고 반복해 밝혀 범위를 과장하지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입 문단과 메타데이터 excerpt",
+          "reason": "'공식 지도 자료를 나란히 놓고 보면 입문 단계의 자료는 그립 이름보다 라켓 면 다루기를 앞세우고'(본문), 'LTA·USTA·테니스 오스트레일리아 자료는 입문 단계에서 그립 이름보다 라켓 면 다루기를 앞세우고'(excerpt)라고 묶었지만, 테니스 오스트레일리아 2013 자료는 오히려 모든 단계에서 그립을 '#3 Eastern ~ #4 Semi-western'이라는 이름과 번호로 지정할 뿐 라켓 면을 그립보다 앞세운다는 내용이 없습니다. 그 주장은 LTA(스미스)와 USTA 페팃 글에만 해당합니다.",
+          "fix": "excerpt를 'LTA와 USTA 페팃 글은 입문 단계에서 그립 이름보다 라켓 면 다루기와 편하게 쥐기를 앞세우고, 테니스 오스트레일리아 자료는 그립 범위를 이스턴~세미웨스턴으로 둡니다'처럼 자료별로 나눠 쓰세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "먼저 알아둘 점 – 첫 문장, FAQ 1",
+          "reason": "'빨강·주황·초록·노랑이라는 주니어 공 단계'라고 써서 노랑(일반) 공까지 주니어 공으로 표현했습니다. 같은 시리즈 262·265번 글은 '성인이 쓰는 일반 공에 해당하는 노랑 공 단계'라고 적어 시리즈 안에서 용어가 어긋납니다. 자료가 주니어 선수 육성용이라는 뜻이라면 공이 아니라 대상이 주니어라고 써야 정확합니다.",
+          "fix": "'주니어 선수 육성 단계(빨강·주황·초록·노랑 공, 노랑은 일반 공)'처럼 고치고 FAQ 1의 '주니어 공 단계 기준'도 '주니어 선수 대상 자료'로 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta",
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "빨강·주황·초록·노랑 모든 포핸드 단계 그립 #3 이스턴~#4 세미웨스턴",
+            "빨강 5~8세, 주황 8~10세, 초록 9세 이상, 노랑은 별도 연령 표기 없음",
+            "그립을 라켓 면보다 뒤로 둔다는 서술 없음"
+          ]
+        },
+        {
+          "id": "trans",
+          "url": "https://www.usta.com/es/content/dam/usta/sections/eastern/article/Transition_Red_Orange_Green.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "빨강·주황·초록 'Grip: Eastern to semi-western', 날짜 없음"
+          ]
+        },
+        {
+          "id": "itfcr",
+          "url": "https://itfcoachingreview.com/index.php/journal/article/download/405/1421/2129",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "Hopper·Rhoades, Issue 91, December 2023",
+            "Adapted from Tennis Canada (2019) instructor course",
+            "GRIP(Basic) 칸: 'Grip changes as the player develops.' 아래 Eastern forehand, Continental, Eastern Backhand",
+            "서론: five skill fundamental phases for novice to advanced players"
+          ]
+        },
+        {
+          "id": "lta",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-a-tennis-forehand/",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "LTA expert coach Matt Smith, 날짜 없음",
+            "처음엔 그립을 너무 걱정하지 말고 편하게, 악수하듯"
+          ]
+        },
+        {
+          "id": "pet",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "Beginners often struggle with racquet-face control and then lose control of the ball",
+            "라켓 면을 다룰 수 있다면 그립 종류는 덜 중요"
+          ]
+        },
+        {
+          "id": "colby",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "61세 독자, grip and swing 변경",
+            "worth it은 본인과 코치, closed 연습 부족·너무 빨리 경쟁, 몇 주간 오픈 플레이에서 빠지기, reliability 일부 포기, 3P와 progressions 예시, 사람마다 다른 시간"
+          ]
+        },
+        {
+          "id": "pd",
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114384_Technique_Stroke_Fundamentals/",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "그립이 경기 스타일·전술에 영향",
+            "세미웨스턴: 세미오픈·오픈 스탠스 탑스핀, 타점 구역 이스턴과 웨스턴 사이"
+          ]
+        },
+        {
+          "id": "aaose",
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "라켓 종목에서 잘못된 스트로크 기술과 장비가 위험 요인일 수 있음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-264-forehand-grip-switch-match-record",
+      "contentHash": "fe46b00936271f4fa0ef31544d7edd289e43fef6825a061d9ef2fa223aedb7af",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "라운드 1의 네 가지 지적이 모두 반영됐습니다. 준비 칸의 '튀기 전에 끝내는 것을 제때로 보는 기준'을 테니스 오스트레일리아 두 문장을 이은 편집부 해석으로 표시했고, 단계 표기도 PDF와 맞는 '주황·초록·노랑'으로 고쳤습니다.",
+        "가상 예시 표에 몸 상태 열이 추가돼 다섯 칸 양식과 일치하고, 본문이 '여섯 장면 모두 없음이라 통증 단락은 해당하지 않는다'고 읽는 법까지 보여 줍니다.",
+        "가상 예시 데이터와 서술을 다시 대조했습니다. 예전 그립 장면(2·4)은 모두 허리 위·늦음, 무릎~허리 세 장면(1·3·5)은 모두 튀기 전·새 그립, 결과와 그립이 어긋나는 장면 3·6의 서술이 표와 정확히 일치합니다.",
+        "판단 규칙에 '두세 경기에서 반복될 때' 적용한다는 누적 기준과 '통증은 경기 수와 상관없이 그날 바로'라는 예외를 함께 두어, 기록 규칙이 건강 판단을 늦추지 않게 했습니다.",
+        "LTA의 'roughly between knee and waist height', 'the ball will generally go in the direction the strings point', 콜비의 'automatically just go back to their original form', NHS 두 페이지 인용이 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "기록을 읽고 다음 연습 정하기 (편집부 규칙)",
+          "reason": "누적 기준(두세 경기)은 추가됐지만, 반대로 기록을 언제 멈추거나 전환이 자리 잡았다고 볼지(예: 연속 몇 경기에서 예전 그립 장면이 거의 없을 때)의 종료 기준이 없어, 독자가 기록을 계속할지 다음 단계로 넘어갈지 판단할 근거가 비어 있습니다.",
+          "fix": "'두세 경기 연속으로 예전 그립 장면이 거의 없고 준비가 제때라면 기록 간격을 늘리고 코치와 다음 목표를 정한다'처럼 종료·완화 기준을 편집부 규칙으로 한 줄 덧붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "colby",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "grip changes and major stroke changes with the weekend warriors, compete too soon, automatically go back to original form",
+            "closed practice"
+          ]
+        },
+        {
+          "id": "pd",
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114384_Technique_Stroke_Fundamentals/",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "그립별 타점 구역",
+            "grip and foot position both influence where the ball is impacted in groundstrokes"
+          ]
+        },
+        {
+          "id": "lta",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-a-tennis-forehand/",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "best point: ball has bounced and is roughly between knee and waist height",
+            "ball will generally go in the direction the strings point",
+            "Matt Smith, 날짜 없음"
+          ]
+        },
+        {
+          "id": "ta",
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "치지 않는 손이 그립 전환 시작, 공이 튀기 전 백스윙 완료: 둘 다 주황·초록·노랑"
+          ]
+        },
+        {
+          "id": "nhsw",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "Do not try to diagnose the cause yourself, stop or cut down activities",
+            "2025년 11월 5일 검토"
+          ]
+        },
+        {
+          "id": "nhse",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "적어도 2주 휴식·자가 관리 뒤에도 아프면 일반의",
+            "2024년 5월 31일 검토"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-265-forehand-grip-switch-common-mistakes",
+      "contentHash": "875ff4b758da92d8408471456db38a888e6f08e41d923f69564fe2a47b280582",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "라운드 1의 쥐는 힘 지적이 정확히 반영됐습니다. USTA 선수육성 페이지를 다시 열어 'five to eight milliseconds', 'moderate grip forces that peak near impact', 그라운드스트로크 연구의 'about half of the player's maximum grip'을 확인했고, 본문은 페팃의 '3'(초보 섹션의 쥐는 느낌)과 '약 절반'(임팩트 근처 최고값)이 다른 것을 잰 값이라고 편집부 해석으로 구분했습니다. 페팃 글에서 쥐는 힘 조언이 초보 섹션에 있다는 점도 확인했습니다.",
+        "테니스 오스트레일리아 단계 표기가 PDF와 맞는 '주황·초록·노랑'으로 고쳐졌고, 실수 6에 선수육성 페이지의 'advantages and disadvantages relative to hand/wrist strength and motion'이 추가돼 따라 하기의 위험을 근거로 설명합니다.",
+        "콜비의 'Practice more than you compete', 몇 주간 오픈 플레이에서 빠지기, 페팃의 'not trying to choke the life out of it'(가장 중요한 것), Pro:Direct의 그립 크기 신호, AAOS의 위험 요인과 장비 점검 문장이 원문과 일치합니다.",
+        "아플 때 그립이나 장비만 바꾸고 계속 치지 말라는 권고를 편집부 권고로 표시하고, NHS·AAOS가 특정 그립을 통증 원인으로 설명하지 않는다는 한계를 본문과 FAQ에 모두 밝혀 의료적 약속을 피했습니다.",
+        "표마다 caption·th scope가 있고 '알아챌 신호' 열 제목에 (편집부)를 붙여 출처와 편집부 판단이 한눈에 구분됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "2. 그립만 바꾸고 타점은 예전 그대로 두기 – 마지막 문장, 한눈에 보기 표 2행",
+          "reason": "코치 없는 독자를 위한 대안이 추가됐지만 '무릎~허리 높이 공과 허리 높이 공을 번갈아'라고 해 두 범주가 겹칩니다(허리 높이는 무릎~허리 범위의 위 끝). 같은 시리즈 264번 기록 양식은 '무릎 아래 / 무릎~허리 / 허리 위'로 나누므로, 이대로면 비교할 두 높이가 분명히 갈리지 않고 시리즈 기록과도 맞지 않습니다.",
+          "fix": "'무릎~허리 높이 공과 허리 위 높이 공을 번갈아'로 고쳐 264번 기록 칸과 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "colby",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "closed 연습 부족, 너무 빨리 경쟁해 원래 폼으로, 몇 주간 오픈 플레이에서 빠지기, practice more than you compete, worth it 질문"
+          ]
+        },
+        {
+          "id": "pd",
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114384_Technique_Stroke_Fundamentals/",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "그립별 타점 구역, 그립과 발 위치가 타점에 영향",
+            "각 그립의 손·손목 힘과 움직임에 따른 장단점, 경기 스타일·전술 영향",
+            "임팩트 5~8밀리초로 쥐는 힘의 공 속도 영향 제한, 서브·그라운드스트로크는 임팩트 근처에서 가장 커지는 중간 정도 쥐는 힘, 그라운드스트로크 연구에서 최대의 약 절반, 발리는 더 큰 힘 필요"
+          ]
+        },
+        {
+          "id": "pet",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "The most important thing ... aren't trying to choke the life out of it",
+            "about a 3 (10 = tightest), 초보 섹션",
+            "라켓 면을 다룰 수 있다면 그립 종류는 덜 중요"
+          ]
+        },
+        {
+          "id": "ta",
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "치지 않는 손이 그립 전환 시작, 공이 튀기 전 백스윙 완료: 둘 다 주황·초록·노랑"
+          ]
+        },
+        {
+          "id": "ltagrip",
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "작음: fingertips press into your palm or the racket moves in your hand",
+            "큼: struggle to wrap fingers or difficult to change grips quickly",
+            "Pro:Direct 파트너 글"
+          ]
+        },
+        {
+          "id": "nhsw",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "Do not try to diagnose the cause yourself, stop or cut down activities, do not grip anything too tightly",
+            "NHS 111 항목 중 심한 통증·움직이거나 쥘 수 없음·감각 상실, 일반의 2주 항목이 원문과 일치하고 '일부' 표기"
+          ]
+        },
+        {
+          "id": "aaose",
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "official": true,
+          "checkedAt": "2026-12-14T21:30:00+09:00",
+          "claims": [
+            "improper stroke technique and improper equipment may be risk factors",
+            "doctor may encourage you to have your equipment checked for proper fit"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-14T21:30:00+09:00"
+}

@@ -1,0 +1,535 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-13T16:58:00+09:00",
+  "reviewStage": "risky_batch2_integrated_source",
+  "scope": "/blog/aw2-228-senior-onboarding-safety-level-gap, /blog/aw2-229-senior-onboarding-safety-match-record, /blog/aw2-230-senior-onboarding-safety-common-mistakes (재검토: 저자 수정 반영 후)",
+  "sourceAccess": "이번 재검토에서 WebFetch로 직접 다시 읽음: ACSM 2017 소책자 PDF, 질병관리청 국가건강정보포털 노인 운동(cntnts_sn=6758), NHS 고령자 신체활동 지침, NHS 심장마비, NHS 염좌·좌상, CDC measuring, CDC adding-older-adults, NIA 활동 팁, NIA 만성질환, NIA 야외 운동 안전, NIA 낙상·골절, BHF 심폐소생술, AHA 목표 심박수, MSD 매뉴얼 고령자 운동(2026년 4월 전면 검토), ITF Tennis Play and Stay. 일부 응답은 도구 저장본(retrieved_at 2026-11-09~2026-12-13)이었음. 열지 못한 자료 없음. 본문은 src/data/blog-content/part24-quality-rewrites.ts, 제목·발췌·태그는 src/data/blog-posts-part24-overrides.js의 현재 작업 트리 기준. 내부 링크(aw2-226~229, /utility/match-recorder)가 저장소에 있음을 확인. 지난 검토(16:38)의 감점 항목이 모두 반영되었는지 대조했고, 새 문장(ITF Tennis Xpress, NHS 75분 고강도 조건, NHS 염좌 피할 것·8주, NIA 카페인·술·비상 연락처 신분증, 결정 예시)을 원문과 대조함.",
+  "items": [
+    {
+      "route": "/blog/aw2-228-senior-onboarding-safety-level-gap",
+      "contentHash": "aaf0001495804333fb50d9478a33e82439f15ae98de6eb6e7836aaca1bef2dee",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "지난 검토의 여섯 가지 감점(ITF '나이와 관계없이' 과장, FAQ의 ACSM 두 번째 조건 누락, ACSM 자료 성격 미표시, 규칙적 운동 기준 부재, 단식 전환 기준 부재, 긴 인용 문장)이 모두 반영되었습니다.",
+        "ACSM 안내문의 네 가지 분기와 '최근 12개월 안 의료진 확인 및 증상 변화 없음' 조건, 새 경고 신호 시 즉시 중단을 원문대로 옮겼고, 본문 표와 FAQ가 서로 일치합니다.",
+        "ITF Tennis Play and Stay를 '처음 치는 사람을 가르치는 코치의 느린 공', 성인용 Tennis Xpress의 '첫 시간부터 서브·랠리·점수' 목표로 정확히 옮기고, 페이지에 효과 자료가 없다는 한계까지 밝혔습니다.",
+        "단식 전환을 기간이 아닌 세 가지 신호(말 이어 가기, 다음 날 새 통증 없음, 경고 신호 없음)로 정하고 편집부 기준임을 표시해 활동적인 독자에게 다음 단계가 생겼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "운동을 쉬던 경우 > 느린 공으로 시작할 수 있는지 물어봅니다",
+          "reason": "'레슨이나 동호회에 주황색·초록색 단계 공이 있는지 물어보세요'로 끝나, 느린 공을 쓰는 곳이 없을 때 시니어가 할 수 있는 대안(서비스 라인 안 짧은 랠리, 압력이 낮은 공 구입 등)이 연결되지 않습니다.",
+          "fix": "느린 공을 구할 수 없을 때의 편집부 대안 한 줄(예: 일반 공으로 서비스 라인 안에서 천천히 주고받기, aw2-227 첫 20분 표 참고)을 덧붙이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "먼저 답해 볼 세 가지 질문 아래 질병관리청 문단, 본문 전반",
+          "reason": "PAR-Q 문항 다섯 가지를 한 문장에 나열한 문장이 길고, '(편집부 권고)'·'(편집부 예시)' 꼬리표가 짧은 간격으로 반복돼 시니어 독자의 읽기 흐름이 끊깁니다.",
+          "fix": "PAR-Q 문항은 목록으로 바꾸고, 편집부 표시는 단락 첫머리에 한 번 '아래는 편집부 예시입니다'처럼 묶어 주세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "본문 외부 링크 전체",
+          "reason": "외부 링크 20개 이상이 모두 target=_blank로 새 창에서 열리고 대부분 영어 자료인데, 본문 앵커가 '65세 이상 신체활동 지침'처럼 한국어로만 되어 있어 시니어 독자가 새 창·영문임을 미리 알 수 없습니다(같은 시리즈 어깨 글은 '(영문, 새 창)' 표시를 이미 붙였습니다).",
+          "fix": "질병관리청 링크를 뺀 외부 링크 앵커에 '(영문, 새 창)'을 붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "acsm",
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/cpi-who-needs-a-stress-test-before-exercising-brochure.pdf",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "2017년 일반 성인 대상 안내문",
+            "규칙적 운동의 정의 없음",
+            "질환 3종과 경고 신호 목록",
+            "네 가지 분기별 권고, 12개월 내 확인 및 증상 무변화 조건",
+            "운동 중 새 증상 시 중단과 즉시 확인"
+          ]
+        },
+        {
+          "id": "kdca",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6758",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "PAR-Q 7문항과 '예' 시 상담",
+            "대화 기준 강도",
+            "근력 주 2회·균형 주 3회"
+          ]
+        },
+        {
+          "id": "nhs-older",
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "시작 전 GP 상담",
+            "주 150분 중간 강도 또는 이미 활동적이면 75분 고강도",
+            "근력·균형·유연성 주 2일"
+          ]
+        },
+        {
+          "id": "cdc-measure",
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "복식 중간 강도·단식 고강도",
+            "대화 기준",
+            "0~10 척도 5~6, 7~8"
+          ]
+        },
+        {
+          "id": "cdc-older",
+          "url": "https://www.cdc.gov/physical-activity-basics/adding-older-adults",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "의사와 능력에 맞는 계획",
+            "비활동 시 조깅 같은 고강도 전 상담"
+          ]
+        },
+        {
+          "id": "nia-active",
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/tips-getting-and-staying-active-you-age",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "낮은 강도로 시작해 빈도·강도·시간 늘리기"
+          ]
+        },
+        {
+          "id": "nia-chronic",
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/exercising-chronic-conditions",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "혈압약 조절",
+            "당뇨병 혈당 확인·발 보호"
+          ]
+        },
+        {
+          "id": "aha-thr",
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "일부 약이 최대 심박수와 목표 구간을 낮춤, 의료진에게 문의"
+          ]
+        },
+        {
+          "id": "msd",
+          "url": "https://www.msdmanuals.com/home/fundamentals/exercise-and-fitness/exercise-in-older-adults",
+          "official": false,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "활동이 적던 고령자 일부는 유산소 전 근력 운동 필요",
+            "2026년 4월 전면 검토"
+          ]
+        },
+        {
+          "id": "itf-pas",
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "코치의 느린 공 사용이 캠페인의 핵심",
+            "Tennis Xpress 성인 과정, 첫 시간부터 서브·랠리·점수",
+            "효과 통계 미게재",
+            "레드·오렌지·그린 공"
+          ]
+        },
+        {
+          "id": "nhs-heart",
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "즉시 999 연락 증상"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-229-senior-onboarding-safety-match-record",
+      "contentHash": "625e04614817b0b582248510e582600876de33cdf30797f189881fadb95137cb",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 111을 '편집부 적용'으로 표시하고 NIA 문장을 '다른 부위에 집중하거나 하루이틀 쉬라'로 원문대로 고쳐 지난 사실 감점 두 가지가 해소되었습니다.",
+        "CDC 고강도 상담 인용을 '운동을 쉬다가 시작한 사람'에 맞춰 옮기고 줄이기 규칙은 편집부 권고로 분리해 근거와 판단이 구분됩니다.",
+        "기록 한 줄 예시와 세 번의 기록 비교 표를 넣어 처음 기록하는 시니어가 따라 쓰기 쉬워졌고, 응급 표의 행 머리도 짧게 정리되었습니다.",
+        "NHS 염좌 기준(체중을 싣지 못함, 몇 걸음 이상 걷기 어려움은 111, 뚝 소리·감각 이상·피부색 변화는 응급, 2주 뒤 대부분 호전)을 원문과 일치하게 옮겼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "세 가지 기록으로 본 결정 예시 > 표 아래 해석 문단",
+          "reason": "둘째 날에는 시간을 40분에서 50분으로 늘린 것과 로브 추격이 함께 일어났으므로 '한 번에 한 가지만 바꿨기 때문에 시간을 늘린 날이 아니라 로브를 쫓은 날부터라는 구분이 가능하다'는 결론이 예시 자체와 맞지 않습니다. 셋째 날 로브 없이도 무릎 통증이 다시 적혀 오히려 원인을 가르기 어렵다는 점을 보여 줍니다. 독자가 잘못된 추론 방식을 배울 수 있습니다.",
+          "fix": "둘째 날을 '시간은 40분 그대로, 로브 추격 랠리가 있었음'으로 바꾸거나, 해석 문단을 '둘째 날은 두 가지가 겹쳐 원인을 가를 수 없으므로 셋째 날은 둘 다 되돌린다'처럼 예시와 맞게 고치세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "기록이 상담이나 119로 바뀌는 순간 표",
+          "reason": "심장마비 즉시 신호·심폐소생술·염좌 응급 기준이 aw2-227, 228, 230에도 거의 같은 출처로 반복되어(229-230 4-gram 겹침 약 14%) 이 글만의 깊이인 '기록을 계획으로 바꾸는 규칙' 비중이 상대적으로 작습니다.",
+          "fix": "응급 표는 이 글에만 두고 다른 시리즈 글은 이 표로 링크하도록 정리하거나, 이 글에서는 기록과 직접 연결되는 행(새 경고 신호, 심해지는 통증, 나아지지 않음)만 남기세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "기록표 아래 한 줄 예시, 응급 표 '동료가 쓰러져 반응 없음' 행",
+          "reason": "빗금으로 여덟 칸을 한 줄에 이은 예시와 세 문장이 들어간 표 칸이 휴대전화에서 읽기 무겁습니다.",
+          "fix": "한 줄 예시는 항목명: 값 형태의 짧은 목록으로, 심폐소생술 칸은 '119·AED 요청 → 심폐소생술 → 기기 안내 따르기'처럼 단계로 줄이세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "본문 외부 링크 전체",
+          "reason": "외부 링크 20개 이상이 모두 target=_blank로 새 창에서 열리고 대부분 영어 자료인데, 본문 앵커가 '65세 이상 신체활동 지침'처럼 한국어로만 되어 있어 시니어 독자가 새 창·영문임을 미리 알 수 없습니다(같은 시리즈 어깨 글은 '(영문, 새 창)' 표시를 이미 붙였습니다).",
+          "fix": "질병관리청 링크를 뺀 외부 링크 앵커에 '(영문, 새 창)'을 붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nia-active",
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/tips-getting-and-staying-active-you-age",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "걸음 수 측정기나 기록으로 진행 확인",
+            "빈도·강도·시간 점진 증가"
+          ]
+        },
+        {
+          "id": "kdca",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6758",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "신체활동 기록으로 변화 추적",
+            "대화 기준 강도",
+            "운동 중 통증 시 전문가 조언"
+          ]
+        },
+        {
+          "id": "cdc-measure",
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "복식·단식 강도 분류",
+            "대화 기준",
+            "0~10 척도"
+          ]
+        },
+        {
+          "id": "cdc-older",
+          "url": "https://www.cdc.gov/physical-activity-basics/adding-older-adults",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "비활동 시 고강도 전 상담",
+            "쉬었다 다시 시작할 때 낮은 수준부터"
+          ]
+        },
+        {
+          "id": "acsm",
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/cpi-who-needs-a-stress-test-before-exercising-brochure.pdf",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "새 경고 신호 시 운동 중단과 즉시 의료진 확인"
+          ]
+        },
+        {
+          "id": "nia-outdoor",
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/safety-tips-exercising-outdoors-older-adults",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "날씨, 고르지 않은 바닥, 물, 수분 제한"
+          ]
+        },
+        {
+          "id": "nia-chronic",
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/exercising-chronic-conditions",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "아프거나 부은 부위는 다른 부위 집중 또는 하루이틀 휴식",
+            "좋은 날 무리하지 않기",
+            "혈압약 조절"
+          ]
+        },
+        {
+          "id": "nia-falls",
+          "url": "https://www.nia.nih.gov/health/falls-and-falls-prevention/falls-and-fractures-older-adults-causes-and-prevention",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "어지럼을 일으키는 약 알리기",
+            "급하게 일어나지 말고 다쳤는지 확인",
+            "넘어졌으면 아프지 않아도 의사에게 알리기"
+          ]
+        },
+        {
+          "id": "nhs-sprain",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "체중을 싣지 못함",
+            "처음 2~3일 운동 중단",
+            "111 기준과 응급 기준",
+            "2주 뒤 대부분 호전"
+          ]
+        },
+        {
+          "id": "nhs-heart",
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "즉시 999 연락 증상"
+          ]
+        },
+        {
+          "id": "bhf-cpr",
+          "url": "https://www.bhf.org.uk/how-you-can-help/how-to-save-a-life/how-to-do-cpr",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "의식이 없고 정상 호흡이 없으면 심폐소생술",
+            "999와 제세동기 요청",
+            "기다리는 동안 전화 안내",
+            "기기 안내 따르기"
+          ]
+        },
+        {
+          "id": "aha-thr",
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "약과 심박수"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-230-senior-onboarding-safety-common-mistakes",
+      "contentHash": "49e3d888f4bf6773ba5169b8ed00c6c468e2950cfae96866cee4edb30e99a217",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제목을 '놓치기 쉬운 안전 습관 8가지'로 바꾸고 도입·표 캡션·참고 자료 끝에 '실수 선정은 편집부 판단'을 밝혀 빈도 주장과 근거 수준의 불일치가 해소되었습니다.",
+        "AED 위치 확인, 테니스와 별도 근력·균형 시간 등 자료에 없는 내용을 '코트에서 바로 쓰기(편집부 권고)'로 분리해 기관 권고로 오해할 여지가 없어졌습니다.",
+        "로브 약속, 복식 위치, 바닥 점검, 끝낼 시간 미리 말하기, 휴대전화 위치처럼 테니스 고유의 실행 요령이 실수마다 붙어 지난 검토의 깊이 감점이 해소되었습니다.",
+        "NHS 염좌 관리(처음 2~3일, 열·음주·마사지 피하기, 격한 운동 최대 8주)와 NIA 야외 운동(카페인·술 피하기, 비상 연락처 신분증과 휴대전화) 등 새로 넣은 문장이 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "실수 5, 실수 7",
+          "reason": "실수 1·4는 aw2-228·229로 링크해 줄였지만, 실수 5의 경고 신호·심장마비 신호와 실수 7의 날씨·물·약 내용은 aw2-227·229와 같은 출처·같은 내용을 다시 설명합니다(229-230 4-gram 겹침 약 14%).",
+          "fix": "실수 5는 두세 줄로 줄이고 aw2-229 응급 표로 링크하며, 실수 7은 aw2-227의 물·날씨 문단으로 연결하고 '약이 바뀐 주' 같은 이 글만의 코트 요령을 앞세우세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "summary 필드",
+          "reason": "요약이 여덟 가지 실수를 한 문장에 쉼표로 늘어놓아 검색 결과나 카드에서 핵심 행동이 보이지 않습니다.",
+          "fix": "요약은 '가장 중요한 세 가지(상담 먼저, 아프면 그날 멈춤, 가슴 불편은 즉시 중단·119)'와 '나머지는 본문 표'처럼 줄이세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "본문 외부 링크 전체",
+          "reason": "외부 링크 20개 이상이 모두 target=_blank로 새 창에서 열리고 대부분 영어 자료인데, 본문 앵커가 '65세 이상 신체활동 지침'처럼 한국어로만 되어 있어 시니어 독자가 새 창·영문임을 미리 알 수 없습니다(같은 시리즈 어깨 글은 '(영문, 새 창)' 표시를 이미 붙였습니다).",
+          "fix": "질병관리청 링크를 뺀 외부 링크 앵커에 '(영문, 새 창)'을 붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-older",
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "시작 전 상담",
+            "근력·균형·유연성 주 2일"
+          ]
+        },
+        {
+          "id": "kdca",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6758",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "PAR-Q와 상담",
+            "가벼운 스트레칭부터",
+            "운동 중 통증 시 전문가 조언",
+            "근력 주 2회·균형 주 3회"
+          ]
+        },
+        {
+          "id": "nia-active",
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/tips-getting-and-staying-active-you-age",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "낮은 강도로 시작",
+            "워밍업·쿨다운",
+            "미끄럼 방지 밑창 신발"
+          ]
+        },
+        {
+          "id": "nia-outdoor",
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/safety-tips-exercising-outdoors-older-adults",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "날씨",
+            "물, 카페인·술 피하기, 수분 제한",
+            "고르지 않은 바닥",
+            "행선지 알리기, 비상 연락처 신분증과 휴대전화"
+          ]
+        },
+        {
+          "id": "nia-chronic",
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/exercising-chronic-conditions",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "좋은 날 무리하지 않기"
+          ]
+        },
+        {
+          "id": "nia-falls",
+          "url": "https://www.nia.nih.gov/health/falls-and-falls-prevention/falls-and-fractures-older-adults-causes-and-prevention",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "어지럼을 일으키는 약",
+            "넘어진 뒤 확인과 의사에게 알리기"
+          ]
+        },
+        {
+          "id": "cdc-measure",
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "복식·단식 강도"
+          ]
+        },
+        {
+          "id": "cdc-older",
+          "url": "https://www.cdc.gov/physical-activity-basics/adding-older-adults",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "쉬었다 다시 시작할 때 낮은 수준부터"
+          ]
+        },
+        {
+          "id": "nhs-sprain",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "처음 2~3일 관리",
+            "열·음주·마사지 피하기",
+            "격한 운동 최대 8주"
+          ]
+        },
+        {
+          "id": "acsm",
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/cpi-who-needs-a-stress-test-before-exercising-brochure.pdf",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "경고 신호와 운동 중단"
+          ]
+        },
+        {
+          "id": "nhs-heart",
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "즉시 999 연락 증상"
+          ]
+        },
+        {
+          "id": "bhf-cpr",
+          "url": "https://www.bhf.org.uk/how-you-can-help/how-to-save-a-life/how-to-do-cpr",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "999, 제세동기 요청, 심폐소생술"
+          ]
+        },
+        {
+          "id": "aha-thr",
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates",
+          "official": true,
+          "checkedAt": "2026-12-13T16:58:00+09:00",
+          "claims": [
+            "약과 심박수"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-13T16:58:00+09:00",
+  "postReviewEdits": [
+    {
+      "route": "/blog/aw2-229-senior-onboarding-safety-match-record",
+      "change": "경기 기록기(/utility/match-recorder)를 쓰면 기록을 남길 수 있다는 문장을 지움. 이 도구는 입력을 저장하지 않으므로(코드 확인, 6차 검수에서 발견) 종이 수첩이나 휴대폰 메모에 적으라는 안내로 바꿈. 점수와 감점은 그대로 둠."
+    }
+  ]
+}
