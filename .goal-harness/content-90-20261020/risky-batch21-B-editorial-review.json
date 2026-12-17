@@ -1,0 +1,487 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-17T23:41:17+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/olga-danilovic, /players/peyton-stearns, /players/robin-montgomery, /players/sonay-kartal, /players/yulia-putintseva (src/data/players/female.ts, src/lib/player-search-seo.ts, src/app/players/[slug]/page.tsx; 정적 폴더·new-30.ts·scheduled-20.ts 항목 없음 확인)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: WTA 공식 프로필 5개와 /record 페이지 5개(다닐로비치·푸틴체바 기록 페이지는 2026-12-17 갱신본, 스턴스 기록 10-25·몽고메리 기록 11-03·카르탈 기록 10-16 저장본, 스턴스·몽고메리 프로필 11-29, 카르탈 12-14, 푸틴체바 12-02 저장본), 2026 오스틴 WTA 매치노트 PDF. 어떤 출처에도 백핸드 형태가 없어 5명 모두 백핸드는 미확인. 다닐로비치·스턴스·푸틴체바 기록 페이지의 뒷부분(100,000자 이후)은 읽지 않았으나 그랜드슬램 최고 성적 섹션은 앞부분에서 확인됨. 본문 내부 링크(/blog, /players, /utility)는 다섯 페이지 모두 없음.",
+  "items": [
+    {
+      "route": "/players/olga-danilovic",
+      "contentHash": "07ab83f211a557629748d119b8688effab0095f64f53fb50ceada114b035354c",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 단식 최고 성적 4개(호주오픈 2025 16강, 롤랑가로스 2024 16강, 윔블던 2025 64강, US오픈 2021 64강)가 WTA 기록 페이지(2026년 12월 17일 갱신)와 정확히 일치합니다.",
+        "생년월일·출생지·키·주손과 단식 우승 2회(2018 모스크바, 2024 광저우), 준우승(2022 로잔, 2025 루앙), WTA 125 우승이 WTA 공식 프로필과 일치합니다.",
+        "Inactive 표시를 해석하지 않고 그대로 전하며, 출처가 주지 않는 정보(2026년 요약, 커리어 최고 도달일)를 없다고 밝힌 점이 정직합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스 '백핸드' 칸 및 개요 탭 Play Style 카드(템플릿)",
+          "reason": "저장된 backhand 'Two-handed' 때문에 '투핸드'와 '안정적인 투핸드 백핸드를 구사합니다'가 사실처럼 표시되지만, WTA 프로필·기록 페이지 어디에도 백핸드 형태가 없고 본문은 '공식 확인된 사실로 다루지 않는다'고 적어 서로 모순됩니다.",
+          "fix": "Grand Slam 선수 페이지·WTA 기사·olympics.com 등 공식 출처로 두 손 백핸드를 확인해 본문에 출처를 달거나, 확인 전에는 템플릿 Play Style 문장이 백핸드를 단정하지 않도록 처리하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "상단 스마트 태그(page.tsx getSmartTags)",
+          "reason": "편집부 관전 질문 속 단어('서브', '클레이', '공격')가 자동 태그 규칙에 걸려 'Big Server'·'Clay Specialist'·'Aggressive' 태그가 선수 특성처럼 표시됩니다. 공식 출처가 뒷받침하지 않는 플레이 스타일 단정입니다.",
+          "fix": "playStyle의 관전 질문에서 해당 단어를 다른 표현으로 바꾸거나(예: '서브' → '첫 공 배급') 태그가 나오지 않도록 하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "playStyle / 프로필 박스",
+          "reason": "WTA 프로필·기록 페이지만으로는 화면에 표시되는 백핸드 값을 뒷받침할 공식 출처가 없습니다.",
+          "fix": "백핸드 형태를 적은 공식 출처(그랜드슬램 선수 페이지, WTA 기사, 매치노트) 하나를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle 본문 vs 개요 탭 Play Style 카드",
+          "reason": "본문은 백핸드를 미확인이라 하고, 같은 페이지 카드와 프로필 박스는 '투핸드'라고 단정해 독자가 어느 쪽을 믿을지 혼란스럽습니다.",
+          "fix": "백핸드 확인 후 한쪽으로 통일하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "WTA 기록 페이지의 현재 단식 순위 403위와 2026년 활동이 거의 없다는 점이 빠져, '지금 어떤 상태인가'라는 독자 질문에 답이 약합니다. 상태 칸은 '현역 선수'로 나옵니다.",
+          "fix": "확인 날짜와 함께 현재 순위(403위, 2026년 12월 17일 WTA 기록 페이지)를 적고, 2026년 확인된 경기(호주오픈 1회전 승리, 클루지나포카 8강)를 사실대로 정리하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 연도별 표",
+          "reason": "2026년 행이 없고 커리어 최고 순위 칸(32위)과 같은 프로필 본문의 '2024년 12월 51위 커리어 최고' 서술이 다른 점을 독자에게 설명하지 않습니다.",
+          "fix": "2026년 행을 추가하고, 32위는 프로필 칸 값이며 날짜가 공개되지 않았다는 점을 표 아래에 명시하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "선수 고유 정보가 주손뿐이라 내용이 얕습니다.",
+          "fix": "WTA 기사 등 공식 출처에서 확인되는 경기 특징을 한두 문장 보태세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle 첫 두 단락",
+          "reason": "'이 페이지는 별도의 기술 분석이나 수치 평가를 하지 않습니다', '이 페이지는 백핸드 형태를 공식 확인된 사실로 다루지 않습니다' 같은 제작 방침 문장이 독자 본문에 반복돼 편집 메모처럼 읽힙니다.",
+          "fix": "한 문장으로 줄여 '공식 프로필에는 주손만 적혀 있다' 정도로 사실만 전달하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "검색 의도(현재 상태·순위)에 대한 답이 '공식 요약을 확인하지 못했다'로 끝납니다.",
+          "fix": "현재 순위와 마지막 확인된 대회 결과를 날짜와 함께 제시하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-danilovic-profile",
+          "url": "https://www.wtatennis.com/players/324934/olga-danilovic",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "생년월일·출생지·키 1.82m·왼손잡이·SRB",
+            "단식 우승 2018 모스크바·2024 광저우, 준우승 2022 로잔·2025 루앙, WTA 125 2025 안탈리아 2·2023 보스타드, 복식 2018 타슈켄트·2022 로잔",
+            "2023 롤랑가로스 3회전(자베르), 2024 롤랑가로스 16강, 2025 호주오픈 16강(바도사), 루앙 결승(스비톨리나)",
+            "Career High 칸 32(날짜 없음), Inactive 표시"
+          ]
+        },
+        {
+          "id": "wta-danilovic-record",
+          "url": "https://www.wtatennis.com/players/324934/olga-danilovic/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "그랜드슬램 단식 최고: AO R16 2025, RG R16 2024, W R64 2025, USO R64 2021",
+            "현재 단식 순위 403(2026-12-17 갱신)"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/peyton-stearns",
+      "contentHash": "3839c2868aa3ac7dafd8f2af498a138fe72b80c984cec68ae0f43a449c8282a7",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 단식 최고 성적 4개(호주오픈 2026 32강, 롤랑가로스 2023·2024·2026 32강, 윔블던 128강, US오픈 2023 16강)가 WTA 기록 페이지와 일치합니다.",
+        "커리어 최고 28위(2025년 5월 19일), 라바트·오스틴 우승, 보고타·과달라하라 준우승, 로마 WTA 1000 4강, 정친원·키스 상대 첫 톱10 승리가 WTA 프로필과 일치합니다.",
+        "오스틴 결승 상대의 전체 이름을 WTA 공식 매치노트로 교차 확인했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스 '백핸드' 칸 및 개요 탭 Play Style 카드(템플릿)",
+          "reason": "저장된 backhand 'Two-handed' 때문에 '투핸드'와 '안정적인 투핸드 백핸드를 구사합니다'가 사실처럼 표시되지만, WTA 프로필·기록 페이지 어디에도 백핸드 형태가 없고 본문은 '공식 확인된 사실로 다루지 않는다'고 적어 서로 모순됩니다.",
+          "fix": "Grand Slam 선수 페이지·WTA 기사·olympics.com 등 공식 출처로 두 손 백핸드를 확인해 본문에 출처를 달거나, 확인 전에는 템플릿 Play Style 문장이 백핸드를 단정하지 않도록 처리하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "상단 스마트 태그(page.tsx getSmartTags)",
+          "reason": "편집부 관전 질문 속 단어('서브', '클레이', '공격')가 자동 태그 규칙에 걸려 'Big Server'·'Clay Specialist'·'Aggressive' 태그가 선수 특성처럼 표시됩니다. 공식 출처가 뒷받침하지 않는 플레이 스타일 단정입니다.",
+          "fix": "playStyle의 관전 질문에서 해당 단어를 다른 표현으로 바꾸거나(예: '서브' → '첫 공 배급') 태그가 나오지 않도록 하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "playStyle / 프로필 박스",
+          "reason": "WTA 프로필·기록 페이지만으로는 화면에 표시되는 백핸드 값을 뒷받침할 공식 출처가 없습니다.",
+          "fix": "백핸드 형태를 적은 공식 출처(그랜드슬램 선수 페이지, WTA 기사, 매치노트) 하나를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle 본문 vs 개요 탭 Play Style 카드",
+          "reason": "본문은 백핸드를 미확인이라 하고, 같은 페이지 카드와 프로필 박스는 '투핸드'라고 단정해 독자가 어느 쪽을 믿을지 혼란스럽습니다.",
+          "fix": "백핸드 확인 후 한쪽으로 통일하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "선수 고유 정보가 주손뿐이라 경기 특징 설명이 얕습니다.",
+          "fix": "공식 기사에서 확인되는 경기 특징을 보태세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle 첫 두 단락",
+          "reason": "'이 페이지는 별도의 기술 분석이나 수치 평가를 하지 않습니다', '이 페이지는 백핸드 형태를 공식 확인된 사실로 다루지 않습니다' 같은 제작 방침 문장이 독자 본문에 반복돼 편집 메모처럼 읽힙니다.",
+          "fix": "한 문장으로 줄여 '공식 프로필에는 주손만 적혀 있다' 정도로 사실만 전달하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-stearns-profile",
+          "url": "https://www.wtatennis.com/players/327573/peyton-stearns",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "2001-10-08 신시내티, 1.73m, 오른손잡이, USA, Inactive",
+            "우승 2024 라바트·2026 오스틴, 준우승 2023 보고타·2026 과달라하라",
+            "2025 로마 4강, 커리어 최고 28위 5월 19일, 두바이 정친원·로마 키스 승리",
+            "2024 톱50 마감(48위), 2023 US오픈 16강, 2026 멤피스 8강·호주오픈 3회전"
+          ]
+        },
+        {
+          "id": "wta-stearns-record",
+          "url": "https://www.wtatennis.com/players/327573/peyton-stearns/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "그랜드슬램 단식 최고 4개 대회, WTA 1000 최고 4강(2025); 갱신 2026-10-25 저장본"
+          ]
+        },
+        {
+          "id": "wta-matchnotes-austin-2026",
+          "url": "https://wtafiles.wtatennis.com/pdf/matchnotes/2026/2082_F.pdf",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "오른손잡이, 1.73m, 2001-10-08, 결승 상대 Taylor Townsend; 백핸드 미기재"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/robin-montgomery",
+      "contentHash": "0d1df8cc413e2b214d816d39d21548c321cc6b58dc9e3ff38edc70fd912575da",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 8,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 단식 최고 성적(호주오픈 출전 없음, 롤랑가로스 2025·윔블던 2024 64강, US오픈 2020·2023·2026 128강)과 2026 US오픈 복식 결승이 WTA 기록 페이지와 일치합니다.",
+        "생년월일·키·왼손잡이, 출생지 미기재, 2026 스헤르토헨보스 우승, 2025 오클랜드 4강(타우손), 윔블던 이후 부상 공백이 WTA 프로필과 일치합니다.",
+        "커리어 최고 칸(95)이 단식·복식 구분과 날짜가 없어 쓰지 않은 판단이 신중합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스 '백핸드' 칸 및 개요 탭 Play Style 카드(템플릿)",
+          "reason": "저장된 backhand 'Two-handed' 때문에 '투핸드'와 '안정적인 투핸드 백핸드를 구사합니다'가 사실처럼 표시되지만, WTA 프로필·기록 페이지 어디에도 백핸드 형태가 없고 본문은 '공식 확인된 사실로 다루지 않는다'고 적어 서로 모순됩니다.",
+          "fix": "Grand Slam 선수 페이지·WTA 기사·olympics.com 등 공식 출처로 두 손 백핸드를 확인해 본문에 출처를 달거나, 확인 전에는 템플릿 Play Style 문장이 백핸드를 단정하지 않도록 처리하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "상단 스마트 태그(page.tsx getSmartTags)",
+          "reason": "편집부 관전 질문 속 단어('서브', '네트')가 자동 태그 규칙에 걸려 'Big Server'·'Net Player' 태그가 선수 특성처럼 표시됩니다. 공식 출처가 뒷받침하지 않는 플레이 스타일 단정입니다.",
+          "fix": "playStyle의 관전 질문에서 해당 단어를 다른 표현으로 바꾸거나(예: '서브' → '첫 공 배급') 태그가 나오지 않도록 하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "playStyle / 프로필 박스",
+          "reason": "WTA 프로필·기록 페이지만으로는 화면에 표시되는 백핸드 값을 뒷받침할 공식 출처가 없습니다.",
+          "fix": "백핸드 형태를 적은 공식 출처(그랜드슬램 선수 페이지, WTA 기사, 매치노트) 하나를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle 본문 vs 개요 탭 Play Style 카드",
+          "reason": "본문은 백핸드를 미확인이라 하고, 같은 페이지 카드와 프로필 박스는 '투핸드'라고 단정해 독자가 어느 쪽을 믿을지 혼란스럽습니다.",
+          "fix": "백핸드 확인 후 한쪽으로 통일하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2025년 부상 이후 복귀 시점과 현재 단식 순위를 다루지 않아 근황 설명이 짧습니다.",
+          "fix": "공식 출처로 복귀 대회와 현재 순위를 날짜와 함께 보태세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle 첫 두 단락",
+          "reason": "'이 페이지는 별도의 기술 분석이나 수치 평가를 하지 않습니다', '이 페이지는 백핸드 형태를 공식 확인된 사실로 다루지 않습니다' 같은 제작 방침 문장이 독자 본문에 반복돼 편집 메모처럼 읽힙니다.",
+          "fix": "한 문장으로 줄여 '공식 프로필에는 주손만 적혀 있다' 정도로 사실만 전달하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "growthStory 첫 표 아래 '근거' 문단",
+          "reason": "'…WTA 공식 기록(Record) 페이지</a> 같은 페이지의…'처럼 문장 사이 마침표가 빠져 두 문장이 붙어 읽힙니다.",
+          "fix": "링크 뒤에 마침표를 넣고 '같은 페이지의 그랜드슬램 복식 최고 성적은…'을 새 문장으로 시작하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-montgomery-profile",
+          "url": "https://www.wtatennis.com/players/329408/robin-montgomery",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "2004-09-05, 1.78m, 왼손잡이, USA, 출생지 '-', Inactive, Career High 95(날짜 없음)",
+            "2026 스헤르토헨보스 우승, 2026 US오픈 복식 준우승(Krueger)",
+            "2019 카슨 데뷔 8강, 2021 W25 라스베이거스, 2023 마이애미 2회전, 2024 마드리드·윔블던, 2025 오클랜드 4강·부상"
+          ]
+        },
+        {
+          "id": "wta-montgomery-record",
+          "url": "https://www.wtatennis.com/players/329408/robin-montgomery/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "그랜드슬램 단식 최고 4개 대회, 복식 US오픈 결승 2026; 갱신 2026-11-03 저장본"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/sonay-kartal",
+      "contentHash": "c8a24ff61c5aaffd678787da4f313bb57997cb52bfad29324feb200df886168b",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 8,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 단식 최고 성적 4개(호주오픈 128강, 롤랑가로스 2025 64강, 윔블던 2025 16강, US오픈 2025 128강)가 WTA 기록 페이지와 일치합니다.",
+        "커리어 최고 44위(2025년 7월 14일), 모나스티르 우승, 2026 허리 부상·9월 복귀·우한 WTA 1000 준우승(흐발린스카)이 WTA 프로필(12월 14일 저장본)과 일치합니다.",
+        "기록 페이지와 프로필의 갱신 시차를 숨기지 않고 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스 '백핸드' 칸 및 개요 탭 Play Style 카드(템플릿)",
+          "reason": "저장된 backhand 'Two-handed' 때문에 '투핸드'와 '안정적인 투핸드 백핸드를 구사합니다'가 사실처럼 표시되지만, WTA 프로필·기록 페이지 어디에도 백핸드 형태가 없고 본문은 '공식 확인된 사실로 다루지 않는다'고 적어 서로 모순됩니다.",
+          "fix": "Grand Slam 선수 페이지·WTA 기사·olympics.com 등 공식 출처로 두 손 백핸드를 확인해 본문에 출처를 달거나, 확인 전에는 템플릿 Play Style 문장이 백핸드를 단정하지 않도록 처리하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "playStyle / 프로필 박스",
+          "reason": "WTA 프로필·기록 페이지만으로는 화면에 표시되는 백핸드 값을 뒷받침할 공식 출처가 없습니다.",
+          "fix": "백핸드 형태를 적은 공식 출처(그랜드슬램 선수 페이지, WTA 기사, 매치노트) 하나를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle 본문 vs 개요 탭 Play Style 카드",
+          "reason": "본문은 백핸드를 미확인이라 하고, 같은 페이지 카드와 프로필 박스는 '투핸드'라고 단정해 독자가 어느 쪽을 믿을지 혼란스럽습니다.",
+          "fix": "백핸드 확인 후 한쪽으로 통일하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "선수 고유 정보가 주손뿐이라 경기 특징 설명이 얕습니다.",
+          "fix": "공식 기사에서 확인되는 경기 특징을 보태세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle 첫 두 단락",
+          "reason": "'이 페이지는 별도의 기술 분석이나 수치 평가를 하지 않습니다', '이 페이지는 백핸드 형태를 공식 확인된 사실로 다루지 않습니다' 같은 제작 방침 문장이 독자 본문에 반복돼 편집 메모처럼 읽힙니다.",
+          "fix": "한 문장으로 줄여 '공식 프로필에는 주손만 적혀 있다' 정도로 사실만 전달하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "recentForm 첫 단락 끝",
+          "reason": "'기록 페이지(…갱신본)는 아직 WTA 1000 최고 성적을 8강으로 적고 있어, 우한 결승은 프로필 본문을 근거로 했습니다'는 출처 조정 과정을 설명하는 편집 메모에 가깝습니다.",
+          "fix": "독자용 문장으로 바꾸거나(예: '우한 결승은 WTA 공식 프로필 기준') 각주로 옮기세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "근황 단락의 상당 부분이 출처 간 차이 설명에 쓰여 독자가 원하는 근황 정보가 묻힙니다.",
+          "fix": "근황을 먼저, 출처 차이는 짧은 각주로 정리하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-kartal-profile",
+          "url": "https://www.wtatennis.com/players/329918/sonay-kartal",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "2001-10-28 시드컵, 1.63m, 오른손잡이, GBR, Inactive",
+            "커리어 최고 44위 2025-07-14",
+            "2024 모나스티르 우승, 2025 윔블던 16강(파블류첸코바), 베이징 8강(노스코바), 2026 허리 부상 6개월·9월 복귀·우한 결승(Chwalinska)"
+          ]
+        },
+        {
+          "id": "wta-kartal-record",
+          "url": "https://www.wtatennis.com/players/329918/sonay-kartal/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "그랜드슬램 단식 최고 4개 대회; 갱신 2026-10-16 저장본"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/yulia-putintseva",
+      "contentHash": "bebbd4e1b3a369f910aefbb1bf8c0c510d18229fcf19b5c4d3fb12ab22d56c6a",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 단식 최고 성적 4개(호주오픈 2026 16강, 롤랑가로스 2016·2018 8강, 윔블던 2024 16강, US오픈 2020 8강)가 WTA 기록 페이지(12월 17일 갱신)와 일치합니다.",
+        "단식 우승 3회·준우승 3회, 2012년 5월 국적 변경, 커리어 최고 20위(2025년 1월 27일), 2024 윔블던 시비옹테크전, 12년 연속 톱75가 WTA 프로필과 일치합니다.",
+        "FAQ가 국적 변경처럼 독자가 실제로 궁금해할 질문을 공식 근거로 답합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스 '백핸드' 칸 및 개요 탭 Play Style 카드(템플릿)",
+          "reason": "저장된 backhand 'Two-handed' 때문에 '투핸드'와 '안정적인 투핸드 백핸드를 구사합니다'가 사실처럼 표시되지만, WTA 프로필·기록 페이지 어디에도 백핸드 형태가 없고 본문은 '공식 확인된 사실로 다루지 않는다'고 적어 서로 모순됩니다.",
+          "fix": "Grand Slam 선수 페이지·WTA 기사·olympics.com 등 공식 출처로 두 손 백핸드를 확인해 본문에 출처를 달거나, 확인 전에는 템플릿 Play Style 문장이 백핸드를 단정하지 않도록 처리하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "playStyle / 프로필 박스",
+          "reason": "WTA 프로필·기록 페이지만으로는 화면에 표시되는 백핸드 값을 뒷받침할 공식 출처가 없습니다.",
+          "fix": "백핸드 형태를 적은 공식 출처(그랜드슬램 선수 페이지, WTA 기사, 매치노트) 하나를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle 본문 vs 개요 탭 Play Style 카드",
+          "reason": "본문은 백핸드를 미확인이라 하고, 같은 페이지 카드와 프로필 박스는 '투핸드'라고 단정해 독자가 어느 쪽을 믿을지 혼란스럽습니다.",
+          "fix": "백핸드 확인 후 한쪽으로 통일하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory",
+          "reason": "복식 기록(2024 신시내티·2023 오사카 복식 준우승)과 WTA 1000 최고 성적(8강 4회)이 빠져 있습니다.",
+          "fix": "기록 페이지의 WTA 1000 8강 4회와 프로필의 복식 결승 2회를 연도별 표에 보태세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle 첫 두 단락",
+          "reason": "'이 페이지는 별도의 기술 분석이나 수치 평가를 하지 않습니다', '이 페이지는 백핸드 형태를 공식 확인된 사실로 다루지 않습니다' 같은 제작 방침 문장이 독자 본문에 반복돼 편집 메모처럼 읽힙니다.",
+          "fix": "한 문장으로 줄여 '공식 프로필에는 주손만 적혀 있다' 정도로 사실만 전달하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-putintseva-profile",
+          "url": "https://www.wtatennis.com/players/317683/yulia-putintseva",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "1995-01-07 모스크바, 2012년 5월 카자흐스탄 전환, 1.63m, 오른손잡이, KAZ, Inactive",
+            "우승 2024 버밍엄·2021 부다페스트·2019 뉘른베르크, 준우승 2021 누르술탄·2018 광저우·2017 상트페테르부르크",
+            "2020 US오픈 8강(카자흐 여자 최초)·로마 8강, 2024 윔블던 시비옹테크전, 2025-01-27 20위, 애들레이드 4강, 2026 호주오픈 16강·이아시 8강·보스타드 4강, 12년 연속 톱75"
+          ]
+        },
+        {
+          "id": "wta-putintseva-record",
+          "url": "https://www.wtatennis.com/players/317683/yulia-putintseva/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "그랜드슬램 단식 최고 4개 대회, WTA 1000 최고 8강; 갱신 2026-12-17"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewedAtNote": "Set by the integrator to the time the review file was written (2026-12-17T23:41:17+09:00); the reviewer wrote 2026-12-17T23:55:00+09:00.",
+  "checkedAt": "2026-12-17T23:41:17+09:00",
+  "postReviewEdits": []
+}

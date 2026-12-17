@@ -1,0 +1,558 @@
+{
+  "author": "Risky batch 21 WTA author B (executor)",
+  "createdAt": "2026-12-17T23:35:51+09:00",
+  "items": [
+    {
+      "route": "/players/olga-danilovic",
+      "readerQuestion": "올가 다닐로비치는 어떤 기록을 가진 선수이고, 그랜드슬램 최고 성적은 무엇인가?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "olga-danilovic",
+          "field": "longBio",
+          "newValue": "세르비아의 WTA 선수 올가 다닐로비치. 2001년 1월 23일 베오그라드 출생, 키 1.82m, 왼손잡이. WTA 단식 우승 2회(2018 모스크바, 2024 광저우), 그랜드슬램 최고 성적은 2024 롤랑가로스·2025 호주오픈 16강(WTA 공식 프로필 기준)."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "olga-danilovic",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2018년 모스크바와 2024년 광저우에서 WTA 단식 우승을 기록한 세르비아의 왼손잡이 선수 올가 다닐로비치 프로필입니다.",
+            "whyNotable": "<p>올가 다닐로비치(Olga Danilovic)는 세르비아의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/324934/olga-danilovic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 17일 확인)에 따르면 2001년 1월 23일 세르비아 베오그라드에서 태어났고, 키는 1.82m, 왼손잡이입니다.</p><p>프로필의 경력 하이라이트에 정리된 주요 기록은 다음과 같습니다.</p><ul><li>WTA 단식 우승 2회: 2018년 모스크바(River Cup), 2024년 광저우.</li><li>WTA 단식 준우승 2회: 2022년 로잔, 2025년 루앙.</li><li>WTA 125 단식 우승: 2025년 안탈리아 2.</li><li>WTA 복식 우승 2회: 2018년 타슈켄트, 2022년 로잔.</li></ul><p>프로필의 커리어 최고 순위 칸은 32위로 표기되어 있으며, 도달 날짜는 적혀 있지 않습니다.</p>",
+            "playStyle": "<p>WTA 공식 프로필이 확인해 주는 경기 관련 정보는 왼손잡이라는 점입니다. 이 페이지는 별도의 기술 분석이나 수치 평가를 하지 않습니다.</p><p>WTA 공식 프로필에는 오른손/왼손 여부만 적혀 있고 백핸드 형태(한 손/두 손)는 적혀 있지 않습니다. 이 페이지는 백핸드 형태를 공식 확인된 사실로 다루지 않습니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>왼손 서브가 듀스 코트와 애드 코트에서 어느 방향으로 많이 가는가?</li><li>클레이와 하드코트에서 랠리 길이나 공격 시점이 달라 보이는가?</li><li>예선부터 치른 대회에서 본선 후반까지 체력이 유지되는가?</li></ul>",
+            "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><table><caption>올가 다닐로비치 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4회전(16강)</td><td>2025년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4회전(16강)</td><td>2024년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전(64강)</td><td>2025년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전(64강)</td><td>2021년</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/324934/olga-danilovic/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a></p><h3>연도별 주요 기록</h3><table><caption>올가 다닐로비치 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2018년</th><td>모스크바(River Cup) 우승, 타슈켄트 복식 우승</td></tr><tr><th scope=\"row\">2022년</th><td>로잔 예선 통과 후 단식 준우승, 같은 대회 크리스티나 믈라데노비치와 복식 우승</td></tr><tr><th scope=\"row\">2023년</th><td>롤랑가로스 예선 통과 후 3회전(온스 자베르에게 패배), WTA 125 보스타드 우승</td></tr><tr><th scope=\"row\">2024년</th><td>롤랑가로스 예선 통과 후 첫 그랜드슬램 16강, 광저우 우승(첫 하드코트 타이틀)</td></tr><tr><th scope=\"row\">2025년</th><td>호주오픈 16강(파울라 바도사에게 패배), 루앙 준우승(스비톨리나에게 패배), WTA 125 안탈리아 2 우승</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/324934/olga-danilovic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>.</p>",
+            "signatureMatch": {
+              "title": "2024 광저우 우승",
+              "date": "2024",
+              "description": "WTA 공식 프로필은 2024년을 다닐로비치의 가장 좋은 시즌으로 정리하며, 이해 광저우 우승을 첫 하드코트 타이틀로 기록합니다. 같은 해 롤랑가로스에서는 예선 통과 후 첫 그랜드슬램 16강에 올랐습니다.",
+              "sourceUrl": "https://www.wtatennis.com/players/324934/olga-danilovic"
+            },
+            "fanAppeal": "<p>예선을 거쳐 그랜드슬램 본선 깊이 올라간 기록(2023·2024년 롤랑가로스)이 여러 번 있어, 본선 대진뿐 아니라 예선 결과부터 챙겨 볼 만한 선수입니다(편집부 정리).</p>",
+            "recentForm": "<p><a href=\"https://www.wtatennis.com/players/324934/olga-danilovic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 17일 확인)의 연도별 소개에는 2026년 단락이 아직 없습니다. 같은 페이지의 뉴스 목록에는 2026년 호주오픈 1회전에서 비너스 윌리엄스를 이긴 경기와 클루지나포카 8강 소식이 올라 있습니다. 2026년 시즌을 한 줄로 정리할 만큼의 공식 요약은 확인하지 못했습니다.</p><p>프로필 사진 옆에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 설명되어 있지 않고, 부상·휴식·은퇴에 대한 공식 발표도 확인되지 않았습니다. 순위와 출전 상태는 매주 바뀌므로 WTA 공식 프로필에서 다시 확인하세요.</p>",
+            "faq": [
+              {
+                "question": "올가 다닐로비치의 그랜드슬램 최고 성적은?",
+                "answer": "WTA 공식 기록 페이지 기준 4회전(16강)으로, 2024년 롤랑가로스와 2025년 호주오픈에서 기록했습니다. 윔블던은 2025년, US오픈은 2021년 2회전이 최고 성적입니다."
+              },
+              {
+                "question": "다닐로비치는 WTA 단식 우승이 몇 번인가요?",
+                "answer": "WTA 공식 프로필의 경력 하이라이트에는 2018년 모스크바와 2024년 광저우, 두 번의 WTA 단식 우승이 적혀 있습니다. 2025년 안탈리아 2 우승은 WTA 125 대회입니다."
+              },
+              {
+                "question": "다닐로비치는 오른손잡이인가요, 왼손잡이인가요?",
+                "answer": "WTA 공식 프로필에는 왼손잡이로 적혀 있습니다. 백핸드 형태는 공식 프로필에 적혀 있지 않습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "olga-danilovic",
+          "field": "title",
+          "newValue": "올가 다닐로비치 프로필 | 2024 광저우 우승·그랜드슬램 16강 기록"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "olga-danilovic",
+          "field": "description",
+          "newValue": "올가 다닐로비치(Olga Danilovic) WTA 프로필. 2018 모스크바·2024 광저우 우승, 2024 롤랑가로스와 2025 호주오픈 16강, 연도별 기록을 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "olga-danilovic",
+          "field": "aliases",
+          "newValue": [
+            "올가 다닐로비치",
+            "올가 다닐로비치 테니스",
+            "Olga Danilovic",
+            "Olga Danilović",
+            "Danilovic"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "olga-danilovic",
+          "field": "focus",
+          "newValue": "2018 모스크바·2024 광저우 WTA 우승, 2024 롤랑가로스·2025 호주오픈 16강, WTA 공식 프로필 기준 연도별 기록"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/324934/olga-danilovic",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2001년 1월 23일 베오그라드 출생, 키 1.82m, 왼손잡이, 세르비아(SRB)",
+            "WTA 단식 우승 2018 모스크바(River Cup)·2024 광저우, 준우승 2022 로잔·2025 루앙",
+            "WTA 125 단식 우승 2025 안탈리아 2, 2023 보스타드",
+            "WTA 복식 우승 2018 타슈켄트·2022 로잔(믈라데노비치와)",
+            "커리어 최고 순위 칸 32위",
+            "2023 롤랑가로스 예선 통과 후 3회전(자베르에게 패배), 2024 롤랑가로스 첫 그랜드슬램 16강, 2025 호주오픈 16강(바도사에게 패배), 2025 루앙 결승(스비톨리나에게 패배)",
+            "2024년 광저우 우승이 첫 하드코트 타이틀, 2024년이 가장 좋은 시즌",
+            "뉴스 목록: 2026 호주오픈 1회전 비너스 윌리엄스전 승리, 클루지나포카 8강",
+            "Inactive 표시"
+          ],
+          "limitations": "커리어 최고 순위 칸(32위)에 날짜가 없고, 본문은 2024년 12월 51위를 '새 커리어 최고'로 적어 두 수치가 다름(본문에는 칸의 32위만 날짜 없이 사용). 통계 박스의 타이틀 수 '0'은 하이라이트의 우승 2회와 맞지 않음. 백핸드 형태, 2026년 시즌 요약, Inactive의 의미는 나오지 않음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/324934/olga-danilovic/record",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "그랜드슬램 단식 최고 성적: 호주오픈 16강(2025), 롤랑가로스 16강(2024), 윔블던 64강(2025), US오픈 64강(2021)"
+          ],
+          "limitations": "페이지 'Last Updated: 17 Dec 2026'. 올림픽 성적은 확인하지 못함."
+        }
+      ],
+      "removedClaims": [
+        "hexagonStats 6개 능력치 점수(서브·포핸드·백핸드·움직임·리턴·멘탈 수치) 전부 — 출처 없는 수치 평가",
+        "'서브 이후 첫 두세 번의 볼 교환에서 주도권을 잡는 장면이 자주 나온다' 등 출처 없는 플레이 스타일 단정",
+        "출처 없는 2024년 '대표 경기'(signatureMatch) 서술",
+        "'한 번 흐름을 잡으면 상대를 몰아붙이는 능력이 좋다', '왼손 파워와 과감한 패턴 전환' 등 출처 없는 평가",
+        "'투어 무대에서 경쟁력을 넓혀가고 있다'는 현재형 단정(Inactive 표시와 충돌 가능)"
+      ],
+      "notes": "렌더링: src/data/players/female.ts 항목(정적 폴더 없음, new-30.ts·scheduled-20.ts에 없음). detailedProfile은 hexagonStats 키를 뺀 전체 객체로 교체. plays/country는 WTA 프로필과 일치해 바꾸지 않음. backhand 필드는 공식 출처로 확인하지 못해 그대로 둠(본문에 미확인이라고 표기). careerStatus는 설정하지 않음(은퇴·공식 휴식 발표 미확인). player-search-seo.ts에 항목이 없으므로 통합 시 스텁 생성 필요. 현재 순위 숫자는 날짜 확인이 어려워 본문에 넣지 않음. 다닐로비치 프로필의 커리어 최고 순위 칸(32위)과 본문(2024년 12월 51위)이 다름: 현재 프로필 칸 값만 날짜 없이 사용. 상대 이름 중 '스비톨리나'는 출처가 성만 적어 성만 표기."
+    },
+    {
+      "route": "/players/peyton-stearns",
+      "readerQuestion": "페이턴 스턴스는 어떤 우승과 그랜드슬램 성적을 가진 선수인가?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "peyton-stearns",
+          "field": "longBio",
+          "newValue": "미국의 WTA 선수 페이턴 스턴스. 2001년 10월 8일 신시내티 출생, 키 1.73m, 오른손잡이. WTA 단식 우승 2회(2024 라바트, 2026 오스틴), 2025 로마 WTA 1000 4강, 그랜드슬램 최고 성적은 2023 US오픈 16강, 커리어 최고 28위(2025년 5월 19일, WTA 공식 프로필 기준)."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "peyton-stearns",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "라바트(2024)·오스틴(2026) 우승과 로마 WTA 1000 4강(2025)을 기록한 미국의 페이턴 스턴스 프로필입니다.",
+            "whyNotable": "<p>페이턴 스턴스(Peyton Stearns)는 미국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/327573/peyton-stearns\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 11월 29일 저장본 확인)에 따르면 2001년 10월 8일 오하이오주 신시내티에서 태어났고, 키는 1.73m, 오른손잡이입니다.</p><ul><li>WTA 단식 우승 2회: 2024년 라바트(첫 우승), 2026년 오스틴(결승에서 테일러 타운센드에게 승리).</li><li>WTA 단식 준우승 2회: 2023년 보고타, 2026년 과달라하라(첫 WTA 500 결승).</li><li>2025년 로마에서 첫 WTA 1000 4강.</li><li>커리어 최고 단식 순위 28위(2025년 5월 19일).</li></ul>",
+            "playStyle": "<p>WTA 공식 프로필과 2026년 오스틴 대회 공식 매치노트(<a href=\"https://wtafiles.wtatennis.com/pdf/matchnotes/2026/2082_F.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 매치노트 PDF</a>)는 스턴스를 오른손잡이로 적고 있습니다. 이 페이지는 별도의 기술 분석이나 수치 평가를 하지 않습니다.</p><p>WTA 공식 프로필에는 오른손/왼손 여부만 적혀 있고 백핸드 형태(한 손/두 손)는 적혀 있지 않습니다. 이 페이지는 백핸드 형태를 공식 확인된 사실로 다루지 않습니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>클레이(로마·라바트)와 하드코트(오스틴)에서 공격 시점이 어떻게 다른가?</li><li>톱10 상대와의 경기에서 첫 서브 뒤 첫 공을 어떻게 처리하는가?</li></ul>",
+            "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><table><caption>페이턴 스턴스 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 10월 25일 갱신본)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전(32강)</td><td>2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전(32강)</td><td>2023·2024·2026년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전(128강)</td><td>2023~2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>4회전(16강)</td><td>2023년</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/327573/peyton-stearns/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a></p><h3>연도별 주요 기록</h3><table><caption>페이턴 스턴스 연도별 주요 기록 (WTA 공식 프로필)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2023년</th><td>보고타에서 첫 WTA 단식 결승(마리아에게 패배), US오픈 16강, 이후 첫 톱50 진입</td></tr><tr><th scope=\"row\">2024년</th><td>라바트에서 첫 WTA 단식 우승, 롤랑가로스·US오픈 3회전, 첫 톱50 시즌 마감(48위)</td></tr><tr><th scope=\"row\">2025년</th><td>두바이에서 정친원, 로마에서 키스를 이겨 첫 톱10 승리, 로마 WTA 1000 4강, 5월 19일 커리어 최고 28위</td></tr><tr><th scope=\"row\">2026년</th><td>오스틴 우승(결승 테일러 타운센드전 승리), 과달라하라 준우승(첫 WTA 500 결승), 멤피스 8강, 호주오픈 3회전</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/327573/peyton-stearns\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>.</p>",
+            "signatureMatch": {
+              "title": "2026 오스틴 결승 테일러 타운센드전 승리",
+              "date": "2026",
+              "description": "WTA 공식 프로필이 투어 두 번째 단식 우승으로 기록한 경기입니다. 첫 우승은 2024년 라바트였습니다.",
+              "sourceUrl": "https://www.wtatennis.com/players/327573/peyton-stearns"
+            },
+            "fanAppeal": "<p>클레이(라바트·로마)와 하드코트(오스틴) 양쪽에서 결승 또는 4강 기록이 있다는 점이 눈여겨볼 부분입니다(편집부 정리).</p>",
+            "recentForm": "<p><a href=\"https://www.wtatennis.com/players/327573/peyton-stearns\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 11월 29일 저장본)의 2026년 소개를 한 줄로 줄이면, 두 번 결승에 올라 오스틴에서 우승하고 과달라하라에서 준우승했으며 호주오픈에서 커리어 최고인 3회전에 오른 시즌입니다.</p><p>프로필 사진 옆에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 설명되어 있지 않고, 부상·휴식·은퇴에 대한 공식 발표도 확인되지 않았습니다. 순위와 출전 상태는 매주 바뀌므로 WTA 공식 프로필에서 다시 확인하세요.</p>",
+            "faq": [
+              {
+                "question": "페이턴 스턴스의 그랜드슬램 최고 성적은?",
+                "answer": "WTA 공식 기록 페이지 기준 2023년 US오픈 4회전(16강)입니다. 호주오픈은 2026년, 롤랑가로스는 2023·2024·2026년 3회전, 윔블던은 1회전이 최고 성적입니다."
+              },
+              {
+                "question": "스턴스의 WTA 단식 우승은 몇 번인가요?",
+                "answer": "WTA 공식 프로필의 경력 하이라이트 기준 2024년 라바트와 2026년 오스틴, 두 번입니다."
+              },
+              {
+                "question": "스턴스의 커리어 최고 순위는?",
+                "answer": "WTA 공식 프로필 기준 단식 28위이며, 2025년 5월 19일에 도달했다고 적혀 있습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "peyton-stearns",
+          "field": "title",
+          "newValue": "페이턴 스턴스 프로필 | 라바트·오스틴 우승과 2023 US오픈 16강"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "peyton-stearns",
+          "field": "description",
+          "newValue": "페이턴 스턴스(Peyton Stearns) WTA 프로필. 2024 라바트·2026 오스틴 우승, 2025 로마 WTA 1000 4강, 2023 US오픈 16강과 연도별 기록을 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "peyton-stearns",
+          "field": "aliases",
+          "newValue": [
+            "페이턴 스턴스",
+            "페이튼 스턴스",
+            "Peyton Stearns",
+            "Stearns"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "peyton-stearns",
+          "field": "focus",
+          "newValue": "2024 라바트·2026 오스틴 WTA 우승, 2025 로마 WTA 1000 4강, 2023 US오픈 16강, 커리어 최고 28위(2025년 5월 19일)"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/327573/peyton-stearns",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2001년 10월 8일 신시내티 출생, 키 1.73m, 오른손잡이, 미국",
+            "WTA 단식 우승 2024 라바트·2026 오스틴(결승 타운센드전 승리), 준우승 2023 보고타(마리아에게 패배)·2026 과달라하라(첫 WTA 500 결승)",
+            "2025 로마 첫 WTA 1000 4강, 두바이 정친원·로마 키스 상대 첫 톱10 승리, 2025년 5월 19일 커리어 최고 28위",
+            "2024 롤랑가로스·US오픈 3회전, 2024 첫 톱50 시즌 마감(48위), 2023 US오픈 16강",
+            "2026 멤피스 8강, 호주오픈 커리어 최고 3회전",
+            "Inactive 표시"
+          ],
+          "limitations": "WebFetch가 준 것은 2026-11-29 저장본. 통계 박스의 타이틀 수 '1'은 하이라이트의 우승 2회와 맞지 않음(하이라이트·본문 사용). 백핸드 형태와 Inactive의 의미는 나오지 않음. 대학 테니스 경력은 이 출처로 확인하지 않아 본문에서 사실로 쓰지 않음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/327573/peyton-stearns/record",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "그랜드슬램 단식 최고 성적: 호주오픈 32강(2026), 롤랑가로스 32강(2026·2024·2023), 윔블던 128강(2023~2026), US오픈 16강(2023)",
+            "WTA 1000 최고 4강(2025)"
+          ],
+          "limitations": "페이지 'Last Updated: 25 Oct 2026' 저장본. 2026년 그랜드슬램은 모두 그 전에 끝났지만 이후 갱신 여부는 확인하지 못함."
+        },
+        {
+          "official": true,
+          "url": "https://wtafiles.wtatennis.com/pdf/matchnotes/2026/2082_F.pdf",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2026 ATX 오픈(오스틴) 공식 매치노트: Plays Right-Handed, 1.73m, 2001-10-08",
+            "결승 상대 테일러 타운센드의 이름"
+          ],
+          "limitations": "스턴스의 백핸드 형태는 적혀 있지 않음."
+        }
+      ],
+      "removedClaims": [
+        "hexagonStats 6개 능력치 점수(서브·포핸드·백핸드·움직임·리턴·멘탈 수치) 전부 — 출처 없는 수치 평가",
+        "'서브 이후 첫 두세 번의 볼 교환에서 주도권을 잡는 장면이 자주 나온다' 등 출처 없는 플레이 스타일 단정",
+        "출처 없는 2024년 '대표 경기'(signatureMatch) 서술",
+        "'긴 경기에서 경쟁력이 좋은 베이스라이너로 평가된다', '묵직한 랠리와 체력 기반 압박' 등 출처 없는 평가"
+      ],
+      "notes": "렌더링: src/data/players/female.ts 항목(정적 폴더 없음, new-30.ts·scheduled-20.ts에 없음). detailedProfile은 hexagonStats 키를 뺀 전체 객체로 교체. plays/country는 WTA 프로필과 일치해 바꾸지 않음. backhand 필드는 공식 출처로 확인하지 못해 그대로 둠(본문에 미확인이라고 표기). careerStatus는 설정하지 않음(은퇴·공식 휴식 발표 미확인). player-search-seo.ts에 항목이 없으므로 통합 시 스텁 생성 필요. 현재 순위 숫자는 날짜 확인이 어려워 본문에 넣지 않음. 통계 박스 타이틀 수(1)와 하이라이트(우승 2회)가 다름: 하이라이트와 2026년 본문('second career Tour-level title')을 따름."
+    },
+    {
+      "route": "/players/robin-montgomery",
+      "readerQuestion": "로빈 몽고메리는 어떤 성적을 낸 선수이고 지금 어떤 상황인가?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "robin-montgomery",
+          "field": "longBio",
+          "newValue": "미국의 WTA 선수 로빈 몽고메리. 2004년 9월 5일생, 키 1.78m, 왼손잡이. 2026년 스헤르토헨보스 WTA 단식 우승과 US오픈 복식 준우승, 2025년 윔블던 이후 부상 공백(WTA 공식 프로필 기준)."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "robin-montgomery",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2026년 스헤르토헨보스에서 WTA 단식 첫 우승, 같은 해 US오픈 복식 준우승을 기록한 미국 왼손잡이 로빈 몽고메리 프로필입니다.",
+            "whyNotable": "<p>로빈 몽고메리(Robin Montgomery)는 미국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/329408/robin-montgomery\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 11월 29일 저장본 확인)에 따르면 2004년 9월 5일생, 키 1.78m, 왼손잡이입니다(출생지는 프로필에 적혀 있지 않습니다).</p><ul><li>2026년 스헤르토헨보스 WTA 단식 우승(기록 페이지 분류: WTA 250).</li><li>2026년 US오픈 복식 준우승(크루거와 조).</li><li>2025년 오클랜드에서 첫 투어 4강(클라라 타우손에게 패배).</li><li>2024년 윔블던에서 그랜드슬램 본선 첫 승.</li></ul>",
+            "playStyle": "<p>WTA 공식 프로필이 확인해 주는 경기 관련 정보는 왼손잡이라는 점입니다. 단식과 복식을 함께 뛰며 2026년 두 종목 모두에서 큰 결과를 냈습니다. 이 페이지는 별도의 기술 분석이나 수치 평가를 하지 않습니다.</p><p>WTA 공식 프로필에는 오른손/왼손 여부만 적혀 있고 백핸드 형태(한 손/두 손)는 적혀 있지 않습니다. 이 페이지는 백핸드 형태를 공식 확인된 사실로 다루지 않습니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>잔디(스헤르토헨보스)에서 왼손 서브 뒤 첫 공을 어떻게 이어 가는가?</li><li>복식에서 네트 앞 플레이가 단식 경기 운영에도 나타나는가?</li></ul>",
+            "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><table><caption>로빈 몽고메리 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 11월 3일 갱신본)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>본선 출전 기록 없음</td><td>-</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전(64강)</td><td>2025년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전(64강)</td><td>2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전(128강)</td><td>2020·2023·2026년</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/329408/robin-montgomery/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a> 같은 페이지의 그랜드슬램 복식 최고 성적은 2026년 US오픈 결승입니다.</p><h3>연도별 주요 기록</h3><table><caption>로빈 몽고메리 연도별 주요 기록 (WTA 공식 프로필)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2019년</th><td>3월 미국 카슨 ITF 대회에서 프로 데뷔, 예선 통과 후 8강</td></tr><tr><th scope=\"row\">2021년</th><td>W25 라스베이거스에서 첫 ITF 단식 우승</td></tr><tr><th scope=\"row\">2023년</th><td>마이애미 2회전(키스에게 패배)</td></tr><tr><th scope=\"row\">2024년</th><td>마드리드에서 처음으로 투어 본선 2연승, 윔블던에서 그랜드슬램 본선 첫 승</td></tr><tr><th scope=\"row\">2025년</th><td>오클랜드 첫 투어 4강, 인디언웰스·롤랑가로스 2회전, 윔블던 이후 부상으로 코트를 떠남</td></tr><tr><th scope=\"row\">2026년</th><td>스헤르토헨보스 단식 우승, US오픈 복식 준우승(크루거와 조)</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/329408/robin-montgomery\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>.</p>",
+            "signatureMatch": {
+              "title": "2026 스헤르토헨보스 단식 우승",
+              "date": "2026",
+              "description": "WTA 공식 프로필의 경력 하이라이트에 첫 WTA 단식 우승으로 올라 있는 대회입니다. 프로필은 2025년 윔블던 이후 부상으로 코트를 떠났다고 적고 있어, 복귀 뒤 거둔 결과입니다.",
+              "sourceUrl": "https://www.wtatennis.com/players/329408/robin-montgomery"
+            },
+            "fanAppeal": "<p>단식과 복식을 함께 챙기는 선수라, 대회 결과를 볼 때 두 종목 대진을 모두 확인하면 흐름을 더 잘 읽을 수 있습니다(편집부 정리).</p>",
+            "recentForm": "<p><a href=\"https://www.wtatennis.com/players/329408/robin-montgomery\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 11월 29일 저장본)는 2025년 윔블던 이후 부상으로 코트를 떠났다고 적고 있고, 복귀 시점은 따로 적지 않습니다. 2026년 시즌은 스헤르토헨보스 단식 우승과 US오픈 복식 준우승으로 요약됩니다(경력 하이라이트 기준).</p><p>프로필 사진 옆에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 설명되어 있지 않고, 은퇴 발표도 확인되지 않았습니다. 순위와 출전 상태는 매주 바뀌므로 WTA 공식 프로필에서 다시 확인하세요.</p>",
+            "faq": [
+              {
+                "question": "로빈 몽고메리의 그랜드슬램 최고 성적은?",
+                "answer": "WTA 공식 기록 페이지 기준 단식은 2024년 윔블던과 2025년 롤랑가로스 2회전, US오픈은 1회전이며 호주오픈 본선 출전 기록은 없습니다. 복식에서는 2026년 US오픈 결승에 올랐습니다."
+              },
+              {
+                "question": "몽고메리의 첫 WTA 단식 우승은 언제인가요?",
+                "answer": "WTA 공식 프로필의 경력 하이라이트 기준 2026년 스헤르토헨보스입니다."
+              },
+              {
+                "question": "몽고메리는 왼손잡이인가요?",
+                "answer": "네, WTA 공식 프로필에 왼손잡이로 적혀 있습니다. 백핸드 형태는 프로필에 적혀 있지 않습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "robin-montgomery",
+          "field": "title",
+          "newValue": "로빈 몽고메리 프로필 | 2026 스헤르토헨보스 우승·US오픈 복식 준우승"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "robin-montgomery",
+          "field": "description",
+          "newValue": "로빈 몽고메리(Robin Montgomery) WTA 프로필. 2026 스헤르토헨보스 단식 우승, 2026 US오픈 복식 준우승, 2025년 부상 공백과 그랜드슬램 성적을 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "robin-montgomery",
+          "field": "aliases",
+          "newValue": [
+            "로빈 몽고메리",
+            "Robin Montgomery",
+            "Montgomery",
+            "로빈 몽고메리 테니스"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "robin-montgomery",
+          "field": "focus",
+          "newValue": "2026 스헤르토헨보스 WTA 단식 우승, 2026 US오픈 복식 준우승, 2025 윔블던 이후 부상 공백, WTA 공식 기록 기준 그랜드슬램 성적"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329408/robin-montgomery",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2004년 9월 5일생, 키 1.78m, 왼손잡이, 미국, 출생지 미기재",
+            "경력 하이라이트: 2026 스헤르토헨보스 단식 우승, 2026 US오픈 복식 준우승(크루거와)",
+            "2025 오클랜드 첫 투어 4강(타우손에게 패배), 인디언웰스·롤랑가로스 2회전, 윔블던 이후 부상으로 코트를 떠남",
+            "2024 마드리드 첫 투어 본선 2연승, 윔블던 그랜드슬램 본선 첫 승",
+            "2023 마이애미 2회전(키스에게 패배), 2021 W25 라스베이거스 첫 ITF 단식 우승, 2019년 3월 카슨 ITF 프로 데뷔(예선 통과 후 8강)",
+            "Inactive 표시"
+          ],
+          "limitations": "WebFetch가 준 것은 2026-11-29 저장본. 커리어 최고 순위 칸 '95'는 단식/복식 구분과 날짜가 없어 본문에 쓰지 않음. 복귀 시점, 백핸드 형태, Inactive의 의미는 나오지 않음. 복식 파트너는 성(Krueger)만 적혀 있음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329408/robin-montgomery/record",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "그랜드슬램 단식 최고 성적: 호주오픈 출전 없음, 롤랑가로스 64강(2025), 윔블던 64강(2024), US오픈 128강(2026·2023·2020)",
+            "그랜드슬램 복식 최고 성적: US오픈 결승(2026)",
+            "2026년 WTA 250 우승"
+          ],
+          "limitations": "페이지 'Last Updated: 03 Nov 2026' 저장본."
+        }
+      ],
+      "removedClaims": [
+        "hexagonStats 6개 능력치 점수(서브·포핸드·백핸드·움직임·리턴·멘탈 수치) 전부 — 출처 없는 수치 평가",
+        "'서브 이후 첫 두세 번의 볼 교환에서 주도권을 잡는 장면이 자주 나온다' 등 출처 없는 플레이 스타일 단정",
+        "출처 없는 2024년 '대표 경기'(signatureMatch) 서술",
+        "'미국의 차세대 왼손 유망주로 주목받는 이름', '왼손 패턴과 전방 압박의 조합' 등 출처 없는 평가"
+      ],
+      "notes": "렌더링: src/data/players/female.ts 항목(정적 폴더 없음, new-30.ts·scheduled-20.ts에 없음). detailedProfile은 hexagonStats 키를 뺀 전체 객체로 교체. plays/country는 WTA 프로필과 일치해 바꾸지 않음. backhand 필드는 공식 출처로 확인하지 못해 그대로 둠(본문에 미확인이라고 표기). careerStatus는 설정하지 않음(은퇴·공식 휴식 발표 미확인). player-search-seo.ts에 항목이 없으므로 통합 시 스텁 생성 필요. 현재 순위 숫자는 날짜 확인이 어려워 본문에 넣지 않음. 복식 파트너는 출처가 성(Krueger)만 적어 '크루거'로만 표기. 커리어 최고 순위는 프로필 칸에 구분·날짜가 없어 생략."
+    },
+    {
+      "route": "/players/sonay-kartal",
+      "readerQuestion": "소나이 카르탈은 어떤 성적을 냈고, 2026년 부상 뒤 어떻게 돌아왔나?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "sonay-kartal",
+          "field": "longBio",
+          "newValue": "영국의 WTA 선수 소나이 카르탈. 2001년 10월 28일 시드컵 출생, 키 1.63m, 오른손잡이. 2024 모나스티르 우승, 2025 윔블던 16강, 2026년 허리 부상 복귀 뒤 우한 WTA 1000 준우승, 커리어 최고 44위(2025년 7월 14일, WTA 공식 프로필 기준)."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "sonay-kartal",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2025년 윔블던 16강과 2026년 우한 WTA 1000 준우승을 기록한 영국 선수 소나이 카르탈 프로필입니다.",
+            "whyNotable": "<p>소나이 카르탈(Sonay Kartal)은 영국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/329918/sonay-kartal\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 14일 저장본 확인)에 따르면 2001년 10월 28일 영국 시드컵에서 태어났고, 키는 1.63m, 오른손잡이입니다.</p><ul><li>2024년 모나스티르에서 첫 WTA 단식 우승.</li><li>2025년 홈 대회 윔블던에서 첫 그랜드슬램 16강(파블류첸코바에게 패배).</li><li>2025년 베이징에서 첫 WTA 1000 8강(노스코바에게 패배).</li><li>2026년 우한에서 첫 WTA 1000 결승(흐발린스카에게 패배).</li><li>커리어 최고 단식 순위 44위(2025년 7월 14일).</li></ul>",
+            "playStyle": "<p>WTA 공식 프로필이 확인해 주는 경기 관련 정보는 오른손잡이라는 점입니다. 이 페이지는 별도의 기술 분석이나 수치 평가를 하지 않습니다.</p><p>WTA 공식 프로필에는 오른손/왼손 여부만 적혀 있고 백핸드 형태(한 손/두 손)는 적혀 있지 않습니다. 이 페이지는 백핸드 형태를 공식 확인된 사실로 다루지 않습니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>허리 부상 복귀 뒤 긴 랠리와 연속 경기에서 움직임이 유지되는가?</li><li>잔디(윔블던)와 하드코트(우한·베이징)에서 경기 운영이 달라 보이는가?</li></ul>",
+            "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><table><caption>소나이 카르탈 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 10월 16일 갱신본)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전(128강)</td><td>2025·2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전(64강)</td><td>2025년</td></tr><tr><th scope=\"row\">윔블던</th><td>4회전(16강)</td><td>2025년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전(128강)</td><td>2025년</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/329918/sonay-kartal/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a></p><h3>연도별 주요 기록</h3><table><caption>소나이 카르탈 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 14일 저장본)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2022년</th><td>노팅엄·윔블던 잔디 대회에서 첫 WTA 본선 경기</td></tr><tr><th scope=\"row\">2023년</th><td>노팅엄 예선 통과 후 본선 진출</td></tr><tr><th scope=\"row\">2024년</th><td>모나스티르 첫 우승, 윔블던 예선 통과 후 3회전</td></tr><tr><th scope=\"row\">2025년</th><td>윔블던 16강(파블류첸코바에게 패배), 7월 14일 커리어 최고 44위, 베이징 WTA 1000 8강(노스코바에게 패배)</td></tr><tr><th scope=\"row\">2026년</th><td>오클랜드·아부다비 8강, 허리 부상으로 약 6개월 결장 후 9월 복귀, 우한 WTA 1000 준우승(흐발린스카에게 패배)</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/329918/sonay-kartal\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>.</p>",
+            "signatureMatch": {
+              "title": "2026 우한 WTA 1000 결승 진출",
+              "date": "2026",
+              "description": "WTA 공식 프로필은 카르탈이 허리 부상으로 약 6개월을 쉬고 9월에 복귀한 뒤, 시즌을 우한에서 커리어 첫 WTA 1000 결승으로 마쳤다고 적고 있습니다. 결승에서는 흐발린스카에게 졌습니다.",
+              "sourceUrl": "https://www.wtatennis.com/players/329918/sonay-kartal"
+            },
+            "fanAppeal": "<p>예선 통과(2024년 윔블던 3회전)부터 WTA 1000 결승(2026년 우한)까지 단계별 기록이 공식 프로필에 차례로 남아 있어, 영국 선수의 성장 과정을 따라가기 좋은 선수입니다(편집부 정리).</p>",
+            "recentForm": "<p><a href=\"https://www.wtatennis.com/players/329918/sonay-kartal\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 14일 저장본)의 2026년 요약: 오클랜드와 아부다비에서 8강에 오른 뒤 허리 부상으로 약 6개월을 쉬었고, 9월에 복귀해 우한에서 첫 WTA 1000 결승에 올랐습니다. 기록 페이지(2026년 10월 16일 갱신본)는 아직 WTA 1000 최고 성적을 8강으로 적고 있어, 우한 결승은 프로필 본문을 근거로 했습니다.</p><p>프로필 상단에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 설명되어 있지 않고, 은퇴 발표도 확인되지 않았습니다. 순위와 출전 상태는 매주 바뀌므로 WTA 공식 프로필에서 다시 확인하세요.</p>",
+            "faq": [
+              {
+                "question": "소나이 카르탈의 그랜드슬램 최고 성적은?",
+                "answer": "WTA 공식 기록 페이지 기준 2025년 윔블던 4회전(16강)입니다. 롤랑가로스는 2025년 2회전, 호주오픈과 US오픈은 1회전이 최고 성적입니다."
+              },
+              {
+                "question": "카르탈은 2026년에 부상이 있었나요?",
+                "answer": "WTA 공식 프로필은 2026년에 허리 부상으로 약 6개월을 결장하고 9월에 복귀했다고 적고 있습니다. 복귀 뒤 우한 WTA 1000에서 준우승했습니다."
+              },
+              {
+                "question": "카르탈의 커리어 최고 순위는?",
+                "answer": "WTA 공식 프로필 기준 단식 44위이며, 2025년 7월 14일에 도달했다고 적혀 있습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "sonay-kartal",
+          "field": "title",
+          "newValue": "소나이 카르탈 프로필 | 2025 윔블던 16강·2026 우한 준우승"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "sonay-kartal",
+          "field": "description",
+          "newValue": "소나이 카르탈(Sonay Kartal) WTA 프로필. 2024 모나스티르 우승, 2025 윔블던 16강, 2026년 허리 부상 복귀 뒤 우한 WTA 1000 준우승을 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "sonay-kartal",
+          "field": "aliases",
+          "newValue": [
+            "소나이 카르탈",
+            "소네이 카르탈",
+            "Sonay Kartal",
+            "Kartal"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "sonay-kartal",
+          "field": "focus",
+          "newValue": "2024 모나스티르 우승, 2025 윔블던 16강, 2026 우한 WTA 1000 준우승과 허리 부상 복귀, 커리어 최고 44위(2025년 7월 14일)"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329918/sonay-kartal",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2001년 10월 28일 시드컵 출생, 키 1.63m, 오른손잡이, 영국(GBR)",
+            "2024 모나스티르 우승, 윔블던 예선 통과 후 3회전",
+            "2025 윔블던 첫 그랜드슬램 16강(파블류첸코바에게 패배), 베이징 첫 WTA 1000 8강(노스코바에게 패배), 2025년 7월 14일 커리어 최고 44위",
+            "2026 오클랜드·아부다비 8강, 허리 부상으로 6개월 결장, 9월 복귀, 우한 첫 WTA 1000 결승(흐발린스카에게 패배)",
+            "2022 노팅엄·윔블던 첫 WTA 본선, 2023 노팅엄 예선 통과",
+            "Inactive 표시"
+          ],
+          "limitations": "WebFetch가 준 것은 2026-12-14 저장본. 백핸드 형태, Inactive의 의미는 나오지 않음. 상대 이름은 성만 적혀 있어 성만 표기."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329918/sonay-kartal/record",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "그랜드슬램 단식 최고 성적: 호주오픈 128강(2026·2025), 롤랑가로스 64강(2025), 윔블던 16강(2025), US오픈 128강(2025)"
+          ],
+          "limitations": "페이지 'Last Updated: 16 Oct 2026' 저장본이라 WTA 1000 최고 성적이 8강으로 남아 있음(우한 결승 이전)."
+        }
+      ],
+      "removedClaims": [
+        "hexagonStats 6개 능력치 점수(서브·포핸드·백핸드·움직임·리턴·멘탈 수치) 전부 — 출처 없는 수치 평가",
+        "'서브 이후 첫 두세 번의 볼 교환에서 주도권을 잡는 장면이 자주 나온다' 등 출처 없는 플레이 스타일 단정",
+        "출처 없는 2024년 '대표 경기'(signatureMatch) 서술",
+        "'규율 있는 랠리와 흔들림 적은 템포' 등 출처 없는 평가",
+        "'소나이 카르탈는' 조사 오류 문장"
+      ],
+      "notes": "렌더링: src/data/players/female.ts 항목(정적 폴더 없음, new-30.ts·scheduled-20.ts에 없음). detailedProfile은 hexagonStats 키를 뺀 전체 객체로 교체. plays/country는 WTA 프로필과 일치해 바꾸지 않음. backhand 필드는 공식 출처로 확인하지 못해 그대로 둠(본문에 미확인이라고 표기). careerStatus는 설정하지 않음(은퇴·공식 휴식 발표 미확인). player-search-seo.ts에 항목이 없으므로 통합 시 스텁 생성 필요. 현재 순위 숫자는 날짜 확인이 어려워 본문에 넣지 않음. 기록 페이지(10월 16일 갱신)와 프로필(12월 14일 저장본)의 WTA 1000 최고 성적이 다름: 더 늦은 프로필 본문(우한 결승)을 따르고 본문에 그 사실을 밝힘."
+    },
+    {
+      "route": "/players/yulia-putintseva",
+      "readerQuestion": "율리야 푸틴체바는 어떤 우승과 그랜드슬램 성적을 가진 선수인가?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "yulia-putintseva",
+          "field": "longBio",
+          "newValue": "카자흐스탄의 WTA 선수 율리야 푸틴체바. 1995년 1월 7일 모스크바 출생, 2012년 5월 카자흐스탄으로 국적 변경, 키 1.63m, 오른손잡이. WTA 단식 우승 3회(2019 뉘른베르크, 2021 부다페스트, 2024 버밍엄), 그랜드슬램 8강 3회, 커리어 최고 20위(2025년 1월 27일, WTA 공식 프로필 기준)."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "yulia-putintseva",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "WTA 단식 우승 3회와 그랜드슬램 8강 3회를 기록한 카자흐스탄 선수 율리야 푸틴체바 프로필입니다.",
+            "whyNotable": "<p>율리야 푸틴체바(Yulia Putintseva)는 카자흐스탄의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/317683/yulia-putintseva\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 2일 저장본 확인)에 따르면 1995년 1월 7일 러시아 모스크바에서 태어났고, 2012년 5월 러시아에서 카자흐스탄으로 국적을 바꿨습니다. 키는 1.63m, 오른손잡이입니다.</p><ul><li>WTA 단식 우승 3회: 2019년 뉘른베르크, 2021년 부다페스트, 2024년 버밍엄.</li><li>WTA 단식 준우승 3회: 2017년 상트페테르부르크, 2018년 광저우, 2021년 누르술탄.</li><li>그랜드슬램 8강 3회: 2016·2018년 롤랑가로스, 2020년 US오픈(카자흐스탄 여자 선수 최초의 US오픈 8강).</li><li>커리어 최고 단식 순위 20위(2025년 1월 27일).</li></ul>",
+            "playStyle": "<p>WTA 공식 프로필이 확인해 주는 경기 관련 정보는 오른손잡이라는 점입니다. 이 페이지는 별도의 기술 분석이나 수치 평가를 하지 않습니다.</p><p>WTA 공식 프로필에는 오른손/왼손 여부만 적혀 있고 백핸드 형태(한 손/두 손)는 적혀 있지 않습니다. 이 페이지는 백핸드 형태를 공식 확인된 사실로 다루지 않습니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>클레이(롤랑가로스 8강 2회)와 잔디(버밍엄 우승)에서 랠리 길이가 어떻게 달라지는가?</li><li>상위 랭커를 상대로 한 긴 랠리에서 실수 없이 버티는 구간이 얼마나 이어지는가?</li></ul>",
+            "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><table><caption>율리야 푸틴체바 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4회전(16강)</td><td>2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>8강</td><td>2016·2018년</td></tr><tr><th scope=\"row\">윔블던</th><td>4회전(16강)</td><td>2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>8강</td><td>2020년</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/317683/yulia-putintseva/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a></p><h3>연도별 주요 기록</h3><table><caption>율리야 푸틴체바 연도별 주요 기록 (WTA 공식 프로필)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2016년</th><td>롤랑가로스 8강(첫 그랜드슬램 8강)</td></tr><tr><th scope=\"row\">2017년</th><td>상트페테르부르크에서 첫 WTA 결승</td></tr><tr><th scope=\"row\">2018년</th><td>롤랑가로스 8강, 광저우 준우승</td></tr><tr><th scope=\"row\">2019년</th><td>뉘른베르크 첫 WTA 단식 우승</td></tr><tr><th scope=\"row\">2020년</th><td>US오픈 8강, 로마 8강</td></tr><tr><th scope=\"row\">2021년</th><td>부다페스트 우승</td></tr><tr><th scope=\"row\">2024년</th><td>버밍엄 우승, 윔블던 3회전에서 당시 세계 1위 시비옹테크를 꺾고 16강</td></tr><tr><th scope=\"row\">2025년</th><td>1월 27일 커리어 최고 20위로 첫 톱20 진입, 애들레이드 4강</td></tr><tr><th scope=\"row\">2026년</th><td>호주오픈 첫 16강, 이아시 8강, WTA 125 보스타드 4강, 12년 연속 톱75로 시즌 마감</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/317683/yulia-putintseva\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>.</p>",
+            "signatureMatch": {
+              "title": "2024 윔블던 3회전 시비옹테크전 승리",
+              "date": "2024",
+              "description": "WTA 공식 프로필은 푸틴체바가 2024년 윔블던 3회전에서 당시 세계 1위 시비옹테크를 꺾고 16강에 올랐다고 적고 있습니다. 같은 해 버밍엄에서 세 번째 WTA 단식 우승도 거뒀습니다.",
+              "sourceUrl": "https://www.wtatennis.com/players/317683/yulia-putintseva"
+            },
+            "fanAppeal": "<p>2012년 국적 변경 이후 10년 넘게 투어 상위권을 지켜 온 선수로, 공식 프로필은 2026년까지 12년 연속 톱75로 시즌을 마쳤다고 적고 있습니다. 긴 커리어 동안 클레이·하드·잔디에서 모두 굵직한 결과가 있다는 점이 볼거리입니다(편집부 정리).</p>",
+            "recentForm": "<p><a href=\"https://www.wtatennis.com/players/317683/yulia-putintseva\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 2일 저장본)의 2026년 요약: 1월 호주오픈에서 커리어 처음으로 16강에 올랐고, 이아시 8강과 WTA 125 보스타드 4강을 더해 12년 연속 톱75로 시즌을 마쳤습니다.</p><p>프로필 사진 옆에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 설명되어 있지 않고, 은퇴 발표도 확인되지 않았습니다. 순위와 출전 상태는 매주 바뀌므로 WTA 공식 프로필에서 다시 확인하세요.</p>",
+            "faq": [
+              {
+                "question": "율리야 푸틴체바의 그랜드슬램 최고 성적은?",
+                "answer": "WTA 공식 기록 페이지 기준 8강으로, 2016·2018년 롤랑가로스와 2020년 US오픈에서 기록했습니다. 윔블던은 2024년, 호주오픈은 2026년 16강이 최고 성적입니다."
+              },
+              {
+                "question": "푸틴체바는 왜 카자흐스탄 국적인가요?",
+                "answer": "WTA 공식 프로필에 따르면 모스크바에서 태어났고 2012년 5월 러시아에서 카자흐스탄으로 대표 국가를 바꿨습니다."
+              },
+              {
+                "question": "푸틴체바의 WTA 단식 우승은 몇 번인가요?",
+                "answer": "WTA 공식 프로필의 경력 하이라이트 기준 2019년 뉘른베르크, 2021년 부다페스트, 2024년 버밍엄, 세 번입니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "yulia-putintseva",
+          "field": "title",
+          "newValue": "율리야 푸틴체바 프로필 | WTA 우승 3회·그랜드슬램 8강 3회"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "yulia-putintseva",
+          "field": "description",
+          "newValue": "율리야 푸틴체바(Yulia Putintseva) WTA 프로필. 뉘른베르크·부다페스트·버밍엄 우승, 롤랑가로스·US오픈 8강, 2024 윔블던 시비옹테크전 승리를 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "yulia-putintseva",
+          "field": "aliases",
+          "newValue": [
+            "율리야 푸틴체바",
+            "율리아 푸틴체바",
+            "Yulia Putintseva",
+            "Putintseva"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "yulia-putintseva",
+          "field": "focus",
+          "newValue": "WTA 단식 우승 3회(2019 뉘른베르크·2021 부다페스트·2024 버밍엄), 그랜드슬램 8강 3회, 2026 호주오픈 16강, 커리어 최고 20위(2025년 1월 27일)"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/317683/yulia-putintseva",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "1995년 1월 7일 모스크바 출생, 2012년 5월 러시아에서 카자흐스탄으로 국적 변경, 키 1.63m, 오른손잡이, KAZ",
+            "WTA 단식 우승 2019 뉘른베르크·2021 부다페스트·2024 버밍엄, 준우승 2017 상트페테르부르크·2018 광저우·2021 누르술탄",
+            "2016 롤랑가로스 첫 그랜드슬램 8강, 2018 롤랑가로스 8강, 2020 US오픈 8강(카자흐스탄 여자 선수 최초)·로마 8강",
+            "2024 윔블던 3회전 당시 세계 1위 시비옹테크 상대 승리 후 16강",
+            "2025년 1월 27일 커리어 최고 20위(첫 톱20), 애들레이드 4강",
+            "2026 호주오픈 첫 16강, 이아시 8강, WTA 125 보스타드 4강, 12년 연속 톱75 시즌 마감",
+            "Inactive 표시"
+          ],
+          "limitations": "WebFetch가 준 것은 2026-12-02 저장본. 통계 박스의 타이틀 수 '0'은 하이라이트의 우승 3회와 맞지 않음(하이라이트 사용). 백핸드 형태, Inactive의 의미는 나오지 않음. 상대 이름은 성만 적혀 있음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/317683/yulia-putintseva/record",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "그랜드슬램 단식 최고 성적: 호주오픈 16강(2026), 롤랑가로스 8강(2018·2016), 윔블던 16강(2024), US오픈 8강(2020)",
+            "WTA 1000 최고 8강"
+          ],
+          "limitations": "페이지 'Last Updated: 17 Dec 2026'. 올림픽 성적은 확인하지 못함."
+        }
+      ],
+      "removedClaims": [
+        "hexagonStats 6개 능력치 점수(서브·포핸드·백핸드·움직임·리턴·멘탈 수치) 전부 — 출처 없는 수치 평가",
+        "'서브 이후 첫 두세 번의 볼 교환에서 주도권을 잡는 장면이 자주 나온다' 등 출처 없는 플레이 스타일 단정",
+        "출처 없는 2024년 '대표 경기'(signatureMatch) 서술",
+        "'상대 입장에서 매우 불편한 투쟁형 선수로 통한다', '감정선이 분명하고 악착같은' 등 출처 없는 평가",
+        "'투어 레벨 경험을 쌓으면서 ... 끌어올리는 단계'(2012년부터 투어에서 뛴 선수에게 맞지 않는 서술)"
+      ],
+      "notes": "렌더링: src/data/players/female.ts 항목(정적 폴더 없음, new-30.ts·scheduled-20.ts에 없음). detailedProfile은 hexagonStats 키를 뺀 전체 객체로 교체. plays/country는 WTA 프로필과 일치해 바꾸지 않음. backhand 필드는 공식 출처로 확인하지 못해 그대로 둠(본문에 미확인이라고 표기). careerStatus는 설정하지 않음(은퇴·공식 휴식 발표 미확인). player-search-seo.ts에 항목이 없으므로 통합 시 스텁 생성 필요. 현재 순위 숫자는 날짜 확인이 어려워 본문에 넣지 않음. 통계 박스 타이틀 수(0)와 하이라이트(우승 3회)가 다름: 하이라이트를 따름."
+    }
+  ]
+}
