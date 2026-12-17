@@ -1,0 +1,347 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-17T21:08:00+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/roberto-bautista-agut, /players/kei-nishikori, /players/nick-kyrgios, /players/hyeon-chung, /players/borna-coric (male.ts 항목 + player-search-seo.ts; 정적 폴더 없음, 저장소 detailedProfile이 제안서와 동일함을 확인)",
+  "sourceAccess": "WebFetch로 직접 확인: ATP RBA 은퇴 기사 2건, 2020 ATP 미디어 가이드 A~D·L~Q, ATP 니시코리 은퇴 발표·헌정 기사, Tennis TV 도쿄 2026 1회전 페이지, 테니스 오스트레일리아 키리오스 프로필·2026-06-10·2026-06-29 기사, ATP 키리오스·정현·초리치 공식 소개, ATP 정현 활동 페이지(빈 템플릿), ATP 2017 밀라노 결승 기사, 호주오픈 정현 선수 페이지, 신시내티 오픈 2022 우승 기사, ATP 2022 컴백 선수 기사. 열지 못함/미확인: 테니스 오스트레일리아 2026-06-22 마요르카 기사, ATP 2026-12 넥스트젠 역대 우승자 기사, 키리오스·정현 백핸드를 적은 공식 자료(2016 미디어 가이드 E~K는 해당 항목을 읽지 못함). 니시코리 마지막 경기 날짜(10월 1일)는 비공식 점수 사이트 검색 결과로만 교차 확인.",
+  "items": [
+    {
+      "route": "/players/roberto-bautista-agut",
+      "contentHash": "e10f8a95721e64f60dca9167bf05de087c1e39d34d9db92fa8420065d175209d",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "12회 우승·결승 11회, 최고 9위(2019년 11월 4일), 2012년 8월 13일 첫 100위 진입, 436승 302패, 상대 전적(조코비치 3-9, 페더러 0-9, 나달 0-3)이 ATP 기사·2020 미디어 가이드와 모두 일치합니다.",
+        "은퇴 시점(2026년 7월 14일 기사, 38세)과 마지막 경기(6월 29일 윔블던 1회전 폰세카전)가 ATP 기사로 확인되며 상태 상자 문구와도 맞습니다.",
+        "2018년 복근 파열·윔블던 결장은 ATP 기사 속 본인 말('tore my abdominal muscle and missed Wimbledon')로 확인되고, 진단·치료 서술은 피했습니다.",
+        "프로필 상자의 오른손잡이·투핸드·스페인은 2020 ATP 미디어 가이드와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "whyNotable 목록 마지막 항목",
+          "reason": "'약 10년 동안 20위권'은 ATP 기사 속 본인 발언인데 본문은 ATP가 적은 사실처럼 표현했습니다.",
+          "fix": "'그는 ATP 기사에서 약 10년 동안 20위 안에 있었다고 말했습니다'처럼 본인 발언으로 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle 관전 기록표",
+          "reason": "관전 기록표가 다섯 선수 페이지에 거의 같은 문구로 반복되어 선수별 정보 가치가 낮습니다.",
+          "fix": "선수별 실제 경기 특징(공식 자료로 확인된 범위)에 맞춘 관찰 항목으로 바꾸거나 표를 줄이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "공식 자료 한계로 기술·전술 설명이 짧아 깊이가 제한됩니다.",
+          "fix": "공식 경기 기사·대회 리포트에서 확인되는 전술 서술을 1~2문단 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'이 페이지는 ~을 공식 자료로 확인하지 못해 적지 않았습니다' 같은 메타 문장이 반복되어 읽기 흐름을 끊습니다.",
+          "fix": "출처 한계 문구를 한 곳(근거 자료 문단)으로 모으세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm·faq",
+          "reason": "독자 질문에 대한 답은 충분하지만 일부 섹션이 같은 사실을 되풀이합니다.",
+          "fix": "whyNotable·growthStory·faq의 중복 서술을 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-rba-feature",
+          "url": "https://www.atptour.com/en/news/roberto-bautista-agut-retirement-2026-feature",
+          "official": true,
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "2026-07-14 기사, 38세 은퇴",
+            "12회 우승·결승 11회, 2014 스헤르토헨보스~2024 안트베르펜",
+            "최고 9위(2019)",
+            "2012-08-13 첫 100위",
+            "436-302, 700경기 이상, 2009 발렌시아",
+            "2019 윔블던 4강 조코비치 4세트 패",
+            "상대 전적, 발언 인용, 스페인 12회 이상 우승자 15명"
+          ]
+        },
+        {
+          "id": "atp-rba-retire",
+          "url": "https://www.atptour.com/en/news/roberto-bautista-agut-retirement-2026-",
+          "official": true,
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "마지막 경기 6월 29일 윔블던 1회전 폰세카전",
+            "2018 할레 초리치전 부상 기권, 복근 파열과 윔블던 결장(본인 발언)",
+            "10년간 톱20(본인 발언)"
+          ]
+        },
+        {
+          "id": "atp-mg-2020-ad",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-a-to-d.pdf",
+          "official": true,
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "1988-04-14 카스테욘 출생, 1.83m, 오른손·투핸드",
+            "최고 9위 2019-11-04",
+            "2018 두바이 = 9개 타이틀 중 최대",
+            "2019 윔블던 첫 그랜드슬램 4강"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/hyeon-chung",
+      "contentHash": "75ef28b72f9d46a08dd1a666c0f71a880000da0dc3b196e91f170ae4562b927f",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2018 호주오픈 4강(4번 시드 즈베레프·조코비치 승), 최고 19위(2018년 4월 2일), 챌린저 9회(2019 청두), 2013 윔블던 주니어 결승 경로, 연도별 부상 부위, 좋아하는 코트·샷·대회가 ATP 공식 소개와 일치합니다.",
+        "2017 넥스트젠 결승 점수(3-4(5), 4-3(2), 4-2, 4-2), 11월 11일, 6번 시드·21세, 5전 전승, 이형택 2003 시드니 이후 첫 우승이 ATP 기사와 일치합니다.",
+        "ATP 소개의 '2020 롤랑가로스 이후 단식 경기 없음' 문장이 오래됐을 수 있다고 독자에게 밝힌 점이 정직합니다.",
+        "호주오픈 공식 선수 페이지가 오른손잡이를 확인합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자 '백핸드: 투핸드'",
+          "reason": "ATP 소개·호주오픈 선수 페이지 모두 백핸드 항목이 없어 공식 출처로 확인되지 않습니다. 사실과 어긋난다는 근거는 없어 거부권은 적용하지 않았습니다.",
+          "fix": "ATP 미디어 가이드(2018 또는 2019)에서 정현 항목의 'two-handed backhand'를 확인해 근거로 남기세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자 '상태: 현역 선수'",
+          "reason": "페이지가 인용한 유일한 최근 공식 자료(ATP 소개)는 2020년 이후 단식 경기가 없다고 적고, ATP 활동 페이지는 빈 템플릿이라 '현역' 표시를 뒷받침하는 공식 자료가 없습니다. 본문은 이를 밝히지만 상태 상자는 단정적으로 보입니다.",
+          "fix": "ITF 공식 선수 페이지 등으로 2023~2026년 출전을 확인해 recentForm에 적거나, careerStatus를 '현역(공식 최근 출전 기록 미확인)'처럼 확인 범위에 맞게 설정하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm·whyNotable 근거",
+          "reason": "핵심 근거인 ATP 공식 소개는 성과 항목이 2019년 9월 5일 갱신이고 순위 칸이 템플릿 상태라 최신성이 낮습니다. 2026년 12월 넥스트젠 역대 우승자 기사는 검토자가 열지 못했습니다.",
+          "fix": "ITF·대한테니스협회 등 최근 공식 자료를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle 관전 기록표",
+          "reason": "관전 기록표가 다섯 선수 페이지에 거의 같은 문구로 반복되어 선수별 정보 가치가 낮습니다.",
+          "fix": "선수별 실제 경기 특징(공식 자료로 확인된 범위)에 맞춘 관찰 항목으로 바꾸거나 표를 줄이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "공식 자료 한계로 기술·전술 설명이 짧아 깊이가 제한됩니다.",
+          "fix": "공식 경기 기사·대회 리포트에서 확인되는 전술 서술을 1~2문단 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'이 페이지는 ~을 공식 자료로 확인하지 못해 적지 않았습니다' 같은 메타 문장이 반복되어 읽기 흐름을 끊습니다.",
+          "fix": "출처 한계 문구를 한 곳(근거 자료 문단)으로 모으세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm·faq",
+          "reason": "독자 질문에 대한 답은 충분하지만 일부 섹션이 같은 사실을 되풀이합니다.",
+          "fix": "whyNotable·growthStory·faq의 중복 서술을 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-chung-bio",
+          "url": "https://www.atptour.com/en/players/hyeon-chung/ch27/bio",
+          "official": true,
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "최고 19위 2018-04-02",
+            "2018 호주오픈 4강, 즈베레프·조코비치 승",
+            "넥스트젠 5-0, 루블레프 2승",
+            "챌린저 9회, 2019 청두",
+            "2013 윔블던 주니어 결승 경로",
+            "부상 연도·부위",
+            "2020 롤랑가로스 이후 단식 없음(성과 항목 2019-09-05 갱신)",
+            "좋아하는 코트·샷·대회, 6세 시작"
+          ]
+        },
+        {
+          "id": "atp-milan-2017",
+          "url": "https://www.atptour.com/en/news/milan-final-2017-chung-wins",
+          "official": true,
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "결승 점수와 날짜",
+            "6번 시드·21세, 첫 투어 타이틀",
+            "이형택 2003 시드니 이후 첫 한국 선수 우승",
+            "5-0"
+          ]
+        },
+        {
+          "id": "ao-chung",
+          "url": "https://ausopen.com/players/south-korea/hyeon-chung",
+          "official": true,
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "오른손잡이, 188cm(백핸드 항목 없음)"
+          ]
+        },
+        {
+          "id": "atp-chung-activity",
+          "url": "https://www.atptour.com/en/players/hyeon-chung/ch27/player-activity",
+          "official": true,
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "빈 템플릿 - 최근 출전 확인 불가"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/borna-coric",
+      "contentHash": "3cbef2221378fbcbaa97187a81c7e9e319b8c514fd9fbfa0a381bed204bd3f7c",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2022 신시내티 우승(8월 21일, 치치파스전 7-6(0) 6-2, 152위, 1973년 이후 최저 순위 우승자, 나달·오제알리아심·치치파스 격파, 29위로 상승)이 대회 공식 기사와 일치합니다.",
+        "2016년 9월 오른쪽 무릎 수술, 2017 마라케시 매치 포인트 5개 세이브, 2018 할레 페더러전 우승, 2018 데이비스컵, 2021년 5월 어깨 수술과 12개월 공백이 ATP 공식 소개와 일치합니다.",
+        "2022 올해의 컴백 선수(278위 하락, 이탈리아 챌린저 우승, 연말 26위, 발언)가 ATP 기사와 일치합니다.",
+        "생년월일·키·오른손·투핸드·최고 12위(2018년 11월 5일)가 2020 미디어 가이드와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자 '상태: 현역 선수'",
+          "reason": "ATP 소개 마지막 갱신이 2025년 8월 23일이고 2026년 출전은 공식 자료로 확인되지 않아 현역 표시의 근거가 2025년에 머뭅니다. 본문은 이를 밝힙니다.",
+          "fix": "2026년 출전 또는 복귀 일정을 공식 자료로 확인해 recentForm에 확인 날짜와 함께 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2024~2026년 공식 자료가 없어 최근 상태 근거가 비어 있습니다.",
+          "fix": "데이비스컵·대회 공식 기사 등 2025~2026년 공식 자료를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle 관전 기록표",
+          "reason": "관전 기록표가 다섯 선수 페이지에 거의 같은 문구로 반복되어 선수별 정보 가치가 낮습니다.",
+          "fix": "선수별 실제 경기 특징(공식 자료로 확인된 범위)에 맞춘 관찰 항목으로 바꾸거나 표를 줄이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "공식 자료 한계로 기술·전술 설명이 짧아 깊이가 제한됩니다.",
+          "fix": "공식 경기 기사·대회 리포트에서 확인되는 전술 서술을 1~2문단 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'이 페이지는 ~을 공식 자료로 확인하지 못해 적지 않았습니다' 같은 메타 문장이 반복되어 읽기 흐름을 끊습니다.",
+          "fix": "출처 한계 문구를 한 곳(근거 자료 문단)으로 모으세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm·faq",
+          "reason": "독자 질문에 대한 답은 충분하지만 일부 섹션이 같은 사실을 되풀이합니다.",
+          "fix": "whyNotable·growthStory·faq의 중복 서술을 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cincy-2022",
+          "url": "https://cincinnatiopen.com/news/mens-champion-2022/",
+          "official": true,
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "2022-08-21 결승 7-6(0) 6-2",
+            "152위, 최저 순위 우승자",
+            "나달·오제알리아심·치치파스 격파",
+            "123계단 상승 29위"
+          ]
+        },
+        {
+          "id": "atp-coric-bio",
+          "url": "https://www.atptour.com/en/players/borna-coric/cg80/bio",
+          "official": true,
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "2016-09 오른쪽 무릎 수술",
+            "2017 마라케시 MP 5개 세이브",
+            "2018 할레 페더러 격파",
+            "2018 데이비스컵",
+            "2021-05 어깨 수술, 12개월 공백",
+            "2025-08-23 갱신"
+          ]
+        },
+        {
+          "id": "atp-coric-comeback",
+          "url": "https://www.atptour.com/en/news/coric-atp-awards-2022-comeback-player-of-the-year",
+          "official": true,
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "올해의 컴백 선수, 278위, 이탈리아 챌린저, 연말 26위, 발언"
+          ]
+        },
+        {
+          "id": "atp-mg-2020-ad",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-a-to-d.pdf",
+          "official": true,
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "1996-11-14 자그레브, 1.88m, 오른손·투핸드, 최고 12위 2018-11-05"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "reviewedAt set by the integrator to the time the review run finished (reviewer wrote 2026-12-17T17:20:00+09:00); source checkedAt aligned to it, all sources opened the same day during this review cycle.",
+  "checkedAt": "2026-12-17T21:08:00+09:00",
+  "postReviewEdits": []
+}

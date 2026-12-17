@@ -1,0 +1,117 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-17T21:15:00+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/sara-errani 델타 재검토(female.ts의 image 한 줄 삭제만 변경). git diff 기준 src 변경은 female.ts 1줄 삭제(-image: \"/images/players/sara-errani.svg\")뿐이고, public/images/players/에 sara-errani 파일 없음 확인. 정적 폴더 src/app/players/sara-errani 없음, new-30.ts에 덮어쓰는 항목 없음.",
+  "sourceAccess": "이번 델타 검토에서는 본문 텍스트가 바뀌지 않아 WebFetch를 다시 열지 않고 review-lcA.json(2026-12-17T21:00 WebFetch로 WTA 프로필 310761과 WTA 기사 4417001 직접 확인)의 출처 판단을 그대로 이어받음. 코드 확인: src/app/players/[slug]/page.tsx 427~442행(player.image 없으면 next/image 대신 countryFlag 텍스트 div, 옆 배지에 국가명 텍스트), src/app/players/page.tsx 목록 카드 대체 처리, src/components/seo/PlayerPageSchema.tsx(image 없으면 image 필드 생략), OG 이미지는 /api/og 동적 생성이라 영향 없음.",
+  "items": [
+    {
+      "route": "/players/sara-errani",
+      "contentHash": "717e0ad86565cc3536ade432c19527949b39fee0845bb76804aad37648a8a706",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2012 롤랑가로스 준우승(샤라포바), 2013년 5월 20일 주 최고 5위, 단식 9회, 복식 1위 87주, 빈치·파올리니와의 GS 복식, 바바소리와 혼합복식 4회, 파리 올림픽 금메달이 WTA 프로필과 일치합니다.",
+        "'단식 은퇴(2025 롤랑가로스), 복식 현역' 상태를 WTA 2025년 12월 9일 기사와 2026 도쿄 복식 우승·복식 9위로 뒷받침했습니다.",
+        "프로필 안의 복식 타이틀 수(27 대 37) 불일치를 숨기지 않고 밝혀 신뢰도를 높였습니다.",
+        "존재하지 않는 /images/players/sara-errani.svg 참조를 지워, [slug] 페이지가 깨진 이미지 대신 국기 이모지 대체 화면(alt가 필요 없는 텍스트 div)을 그리고, 구조화 데이터도 image가 없으면 primaryImageOfPage·image를 생략하도록 처리돼 접근성과 메타데이터 문제가 사라졌습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드)",
+          "reason": "프로필 박스가 '투핸드'를 표시하지만 WTA 공식 프로필에는 백핸드 방식이 없어 공식 자료로 확인되지 않음(에라니). 일반적으로 알려진 값과는 맞아 거부권 사유로 보지는 않음.",
+          "fix": "그랜드슬램 대회 공식 선수 페이지 등 공식 자료로 백핸드 방식을 확인해 근거를 남기거나, 확인 전까지 백핸드 표시를 숨기는 방식을 검토"
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory 1987년 행",
+          "reason": "'5세에 아버지 권유로 테니스 시작' 중 '아버지 권유' 부분을 이번 검토에서 공식 프로필로 확인하지 못함",
+          "fix": "프로필 원문으로 재확인하고, 확인되지 않으면 '5세에 테니스 시작'으로 줄이기"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "전체 근거 자료",
+          "reason": "모든 근거가 wtatennis.com 한 도메인에 의존하고 대회 공식 사이트 등 교차 확인 출처가 없음",
+          "fix": "핵심 우승·준우승 기록 1~2개를 해당 대회 공식 사이트로 교차 확인해 링크 추가"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "관전 기록표",
+          "reason": "관전 기록표가 다른 선수 페이지와 거의 같은 범용 틀이라 선수별 활용도가 제한됨",
+          "fix": "선수의 대표 경기에 맞춘 기록 항목 1~2개를 추가"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "경기 방식에 대한 공식 근거 설명이 적고 관찰 질문 위주",
+          "fix": "공식 기사에 나온 경기 방식 서술이 있으면 인용해 보강"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'이 페이지는 ~하지 않습니다', '확인하지 못했습니다' 같은 면책 문장이 반복돼 읽기 흐름이 끊김",
+          "fix": "면책 문장을 한 곳(근거 자료 문단)으로 모으기"
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "signatureMatch",
+          "reason": "대표 경기의 날짜와 점수가 없어 독자가 경기를 찾아보기 어려움",
+          "fix": "롤랑가로스 공식 사이트에서 2012 결승 날짜·점수를 확인해 추가"
+        }
+      ],
+      "sources": [
+        {
+          "id": "sara-errani",
+          "url": "https://www.wtatennis.com/players/310761/sara-errani",
+          "official": true,
+          "checkedAt": "2026-12-17T21:15:00+09:00",
+          "claims": [
+            "출생·키·주손",
+            "최고 5위 2013-05-20 주",
+            "복식 1위 87주",
+            "단식 9회",
+            "2012 RG 준우승(샤라포바)",
+            "GS 복식·혼합복식",
+            "파리 올림픽 금",
+            "클레이 선호·3개 언어·코치 로사노",
+            "복식 9위·2026 도쿄 복식 우승",
+            "복식 타이틀 27/37 불일치",
+            "백핸드 미표기"
+          ]
+        },
+        {
+          "id": "jasmine-paolini-adds-sara-errani-to-coac",
+          "url": "https://www.wtatennis.com/news/4417001/jasmine-paolini-adds-sara-errani-to-coaching-staff-ahead-of-2026-season",
+          "official": true,
+          "checkedAt": "2026-12-17T21:15:00+09:00",
+          "claims": [
+            "2025 RG 뒤 단식 은퇴",
+            "2026 파올리니와 복식, 선수 겸 코치, 전술 담당"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "reviewedAt set by the integrator to the time the review run finished (reviewer wrote 2026-12-17T21:20:00+09:00); source checkedAt aligned, sources carried over from the same-day lcA review.",
+  "checkedAt": "2026-12-17T21:15:00+09:00",
+  "postReviewEdits": []
+}

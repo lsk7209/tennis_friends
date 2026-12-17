@@ -6967,7 +6967,6 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     nameEn: "Sara Errani",
     country: "이탈리아",
     countryFlag: "🇮🇹",
-    image: "/images/players/sara-errani.svg",
     gender: "female",
     plays: "Right-handed",
     backhand: "Two-handed",

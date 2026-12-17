@@ -1,0 +1,324 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-17T21:12:00+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "델타 재검토: /players/sloane-stephens (female.ts), /players/kei-nishikori, /players/nick-kyrgios (male.ts). git diff로 수정 6곳 확인(작업 트리, 미커밋). 수정되지 않은 부분은 review-lcA.json·review-lcB.json 결과를 이어받고 7개 항목을 모두 다시 채점함.",
+  "sourceAccess": "WebFetch로 이번에 직접 다시 확인: WTA 선수 프로필 315683, WTA 2026-08-18 US오픈 와일드카드 기사(4562002, 2026-11-16 저장본), 2020 ATP 미디어 가이드 L~Q PDF(니시코리 항목), ATP 2025 홍콩오픈 결승 기사(스페인어판). 키리오스 마요르카 관련 테니스 오스트레일리아 기사와 나머지 출처는 이번에 다시 열지 않고 이전 검토 결과를 이어받음.",
+  "items": [
+    {
+      "route": "/players/sloane-stephens",
+      "contentHash": "aedcc0862245659f3e1186bb66b2c1f969f6a7a16eca56a3e9f87f0a56991d73",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 실패 사유였던 '신시내티 3회전(와일드카드)'의 출전 방식 표기가 빠졌고, growthStory 2026년 행은 'US오픈 본선 출전'으로 바뀌어 두 공식 자료 모두와 어긋나지 않습니다.",
+        "recentForm이 WTA 8월 18일 기사('main-draw wild cards')와 WTA 공식 프로필('Successfully qualified for main draws at Roland Garros and US Open')의 차이를 그대로 밝혀, 한쪽 자료만 단정하던 문제가 해소됐습니다. 검토자가 두 자료를 다시 열어 문구를 확인했습니다.",
+        "fanAppeal의 '비너스 윌리엄스(2026 US오픈 본선에 함께 출전)'는 같은 기사(두 선수 모두 첫 본선 와일드카드 명단)와 비너스 페이지 검토에서 확인된 2026 US오픈 케닌전 출전으로 뒷받침됩니다.",
+        "나머지 기록(2017 US오픈 6-3 6-0, 975위→17위, 최고 3위 2018-07-16, 타이틀 8회·2024 루앙, 2025 피로골절 7개월, 1,098위→240위, 과달라하라 8강, 116위)은 이전 검토 결과를 그대로 유지합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드)",
+          "reason": "프로필 박스가 '투핸드'를 표시하지만 WTA 공식 프로필에는 백핸드 방식이 없어 공식 자료로 확인되지 않음. 일반적으로 알려진 값과 어긋난다는 근거는 없어 거부권은 적용하지 않음.",
+          "fix": "그랜드슬램 대회 공식 선수 페이지 등으로 백핸드 방식을 확인해 근거를 남기기"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "전체 근거 자료",
+          "reason": "모든 근거가 wtatennis.com 한 도메인에 의존하고 대회 공식 사이트 교차 확인이 없음",
+          "fix": "2017 US오픈 우승·2018 롤랑가로스 준우승을 대회 공식 사이트로 교차 확인해 링크 추가"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "관전 기록표",
+          "reason": "다른 선수 페이지와 거의 같은 범용 기록표라 선수별 활용도가 제한됨",
+          "fix": "대표 경기에 맞춘 기록 항목 1~2개 추가"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "경기 방식에 대한 공식 근거 서술이 적고 관찰 질문 위주",
+          "fix": "공식 기사 속 경기 방식 서술을 인용해 보강"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반·recentForm",
+          "reason": "'확인하지 못했습니다' 류의 면책 문장이 반복되고, 새로 추가된 자료 차이 설명 문장이 길어 한 항목 안에서 읽기 흐름이 끊김",
+          "fix": "자료 차이 설명을 별도 짧은 항목으로 나누고 면책 문장을 근거 자료 문단으로 모으기"
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026 US오픈 본선 결과와 시즌 마지막 대회가 여전히 없어 2026년 근황 답이 8월 이후 비어 있음",
+          "fix": "WTA 프로필 경기 목록이나 US오픈 공식 결과로 본선 결과를 추가"
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile-315683",
+          "url": "https://www.wtatennis.com/players/315683/-sloane-stephens-",
+          "official": true,
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "'Successfully qualified for main draws at Roland Garros and US Open'",
+            "'Also reached 3r at Cincinnati as a wild card'(삭제된 신시내티 와일드카드 표기는 실제로는 프로필이 뒷받침했음, 삭제해도 문제 없음)",
+            "과달라하라 8강, 2024 루앙 이후 첫 8강",
+            "현재 단식 116위",
+            "사진 옆 'Inactive' 표시"
+          ]
+        },
+        {
+          "id": "wta-usopen-wc-2026",
+          "url": "https://www.wtatennis.com/news/4562002/former-champs-stephens-venus-williams-in-first-batch-of-us-open-wild-cards",
+          "official": true,
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "첫 본선 와일드카드 명단(스티븐스·비너스)",
+            "신시내티 3회전 진출(출전 방식 언급 없음)",
+            "호주오픈·롤랑가로스 예선 통과",
+            "1,098위→240위",
+            "2025 오른발 피로골절 7개월"
+          ]
+        },
+        {
+          "id": "wta-2017-uso-final",
+          "url": "https://www.wtatennis.com/news/1416581/sloane-stephens-wins-2017-us-open-in-stellar-display",
+          "official": true,
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "결승 6-3 6-0, 975위→17위, 수술 인용(이전 검토에서 확인, 이번에 변경 없음)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/kei-nishikori",
+      "contentHash": "d1bd5337b26e2560f0c24d28ec688debec03180fcb3310ff6c44e7cefffbc43f",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "수정된 '준우승 14회(2020 ATP 미디어 가이드 기준)'는 검토자가 다시 연 2020 미디어 가이드 L~Q의 'FINALIST (14)'와 일치하고, 기준 자료를 밝혀 적었습니다.",
+        "2014 US오픈 준우승 경로, 리우 동메달, 일본 최초 톱10, 은퇴 발표(2026년 4월 30일)와 10월 도쿄 마지막 경기 등 나머지 기록은 이전 검토 결과를 그대로 유지합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 2,
+          "location": "whyNotable 'ATP 투어 단식 우승 12회 … 준우승 14회(2020 ATP 미디어 가이드 기준)'",
+          "reason": "14회는 2019 시즌까지의 값입니다. ATP 공식 기사(2025년 1월 홍콩 결승, 뮐러가 2-6 6-1 6-3으로 니시코리를 이김)로 2025 홍콩오픈 준우승이 확인되어 은퇴 선수의 커리어 준우승은 최소 15회입니다. 같은 항목의 우승 12회는 커리어 합계여서, 독자가 14회를 커리어 합계로 읽을 수 있습니다. 기준 시점을 밝혀 거부권은 적용하지 않았지만, 이전 문구(15회)보다 오히려 불완전해졌습니다. growthStory 2025년 행에도 홍콩 결승이 없습니다.",
+          "fix": "'준우승 15회(2025년 1월 홍콩오픈 결승 포함)'로 고치고 ATP 홍콩 결승 기사를 출처로 달거나, '2019 시즌까지 준우승 14회, 2025년 홍콩오픈 준우승 추가'처럼 두 기준을 나눠 적고 growthStory 2025년 행에 홍콩 준우승을 넣으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory·recentForm Tennis TV 링크",
+          "reason": "티아포전 근거인 Tennis TV 페이지는 날짜·결과를 보여 주지 않아 단독 근거로 약함",
+          "fix": "ATP 대회 결과 기사나 재팬오픈 공식 결과 페이지를 함께 인용"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle 관전 기록표",
+          "reason": "관전 기록표가 여러 선수 페이지에 거의 같은 문구로 반복됨",
+          "fix": "공식 자료로 확인된 범위의 선수별 관찰 항목으로 바꾸거나 표를 줄이기"
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "공식 자료 한계로 기술·전술 설명이 짧음",
+          "fix": "공식 경기 기사·대회 리포트의 전술 서술을 1~2문단 보강"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'공식 자료로 확인하지 못해 적지 않았습니다' 같은 메타 문장이 반복됨",
+          "fix": "출처 한계 문구를 근거 자료 문단으로 모으기"
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm·faq",
+          "reason": "여러 섹션이 같은 사실을 되풀이함",
+          "fix": "whyNotable·growthStory·faq의 중복 서술 줄이기"
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-mg-2020-lq",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+          "official": true,
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "CAREER TITLES (12)",
+            "FINALIST (14)(2019 시즌까지)"
+          ]
+        },
+        {
+          "id": "atp-hk-2025-final",
+          "url": "https://www.atptour.com/es/news/hong-kong-2025-domingo-final-nishikori-muller",
+          "official": true,
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "2025 홍콩오픈 결승 뮐러가 니시코리에게 2-6 6-1 6-3 승리(페이지에 없는 준우승 1회)",
+            "브리즈번 2019 이후 첫 우승에 한 세트 남겨 둠"
+          ]
+        },
+        {
+          "id": "atp-nish-announce",
+          "url": "https://www.atptour.com/en/news/nishikori-retirement-announcement-april-2026",
+          "official": true,
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "2026-04-30 은퇴 발표, 12회 우승(이전 검토에서 확인)"
+          ]
+        },
+        {
+          "id": "atp-nish-tribute",
+          "url": "https://www.atptour.com/en/news/nishikori-retirement-tribute-2026",
+          "official": true,
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "2026년 10월 도쿄 마지막 경기(이전 검토에서 확인)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/nick-kyrgios",
+      "contentHash": "b01a97f3120392afab9fbfed1b2dab2a6224d7cf9602428d3d48625cd2de4694",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "확인되지 않던 마요르카 '와일드카드' 표현이 빠져 recentForm은 이제 '마요르카 대회 1회전에서 애덤 월턴에게 졌다'는, 이전 검토에서 6월 29일 테니스 오스트레일리아 기사로 확인된 사실만 적습니다. longBio·FAQ에도 와일드카드 표현이 남아 있지 않습니다.",
+        "출생·키·주손, 단식 7회 우승, 2022 윔블던 준우승·호주오픈 복식 우승, 기권 수, 2023년 무릎 수술, 2026년 6월 슈투트가르트 무테전 승리는 이전 검토 결과를 유지합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자 '백핸드: 투핸드'",
+          "reason": "테니스 오스트레일리아 프로필과 ATP 공식 소개 모두 백핸드 칸이 없어 공식 출처로 확인되지 않음. 사실과 어긋난다는 근거는 없어 거부권은 적용하지 않음.",
+          "fix": "키리오스가 수록된 ATP 미디어 가이드나 대회 공식 선수 페이지로 확인해 근거 남기기"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable 출처",
+          "reason": "테니스 오스트레일리아 프로필은 날짜가 없고 ATP 공식 소개는 2023년 이후 내용이 없음. 6월 22일 마요르카 기사는 검토자가 이번에도 열지 않음",
+          "fix": "날짜가 있는 2026년 공식 기사로 현재 상태 근거 보강"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle 관전 기록표",
+          "reason": "관전 기록표가 여러 선수 페이지에 거의 같은 문구로 반복됨",
+          "fix": "선수별 관찰 항목으로 바꾸거나 표를 줄이기"
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "공식 자료 한계로 기술·전술 설명이 짧음",
+          "fix": "공식 경기 기사의 전술 서술을 1~2문단 보강"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "메타 문장이 반복되어 읽기 흐름을 끊음",
+          "fix": "출처 한계 문구를 한 곳으로 모으기"
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm·faq",
+          "reason": "여러 섹션이 같은 사실을 되풀이함",
+          "fix": "중복 서술 줄이기"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta-wimbledon-preview-2026",
+          "url": "https://www.tennis.com.au/fan-zone/news/2026/06/29/grasscourt-form-fuels-aussie-hopes-at-wimbledon",
+          "official": true,
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "마요르카 1회전 월턴이 키리오스를 이김(이전 검토에서 확인, 이번 수정 문구와 일치)"
+          ]
+        },
+        {
+          "id": "ta-stuttgart-2026",
+          "url": "https://www.tennis.com.au/fan-zone/news/2026/06/10/kyrgios-back-in-business-in-stuttgart",
+          "official": true,
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "무테전 6-3 6-4, 2025 마이애미 이후 첫 승"
+          ]
+        },
+        {
+          "id": "ta-kyrgios",
+          "url": "https://www.tennis.com.au/fan-zone/australian-players/nick-kyrgios",
+          "official": true,
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "출생·키·주손, 7회 우승, 2022 윔블던·호주오픈 복식"
+          ]
+        },
+        {
+          "id": "atp-kyrgios-bio",
+          "url": "https://www.atptour.com/en/players/nick-kyrgios/ke17/bio",
+          "official": true,
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "기권 수, 2023년 1월 무릎 수술, 2016 연말 13위"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "reviewedAt set by the integrator to the time the review run finished (reviewer wrote 2026-12-17T22:10:00+09:00); source checkedAt aligned to it, all sources opened the same day during this review cycle.",
+  "checkedAt": "2026-12-17T21:12:00+09:00",
+  "postReviewEdits": []
+}

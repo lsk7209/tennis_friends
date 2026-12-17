@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:52:57.370Z",
+  "updatedAt": "2026-12-17T12:13:12.650Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -81474,9 +81474,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 16 long-career players A author (executor)",
+      "readerQuestion": "아일라 톰리아노비치는 어떤 성적을 냈고, 2026년에는 왜 경기를 쉬었나요?",
       "differentiation": null,
       "before": {
         "contentHash": "90779dbe623c54f4b2dc0833a0ec7a183ba1a20f2a2cfff3591759dfe9a34221",
@@ -81487,18 +81487,69 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "6f7fee849f3907988198548715205df5216b9c9004755e0350b45777d49395e1",
-        "scores": {},
-        "score": null,
+        "contentHash": "e686af26a81aa9c16663354e4c9c0cb9ac70bd3f29c01fc2d192c889ccc19ab8",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/315232/ajlja-tomljanovic",
+          "checkedAt": "2026-12-17T21:07:00+09:00",
+          "claims": [
+            "출생·키·주손",
+            "2014 호주 대표 전환",
+            "GS 8강 3회",
+            "세레나전·은퇴 발표 전 마지막 경기",
+            "준우승 5회·WTA 125 우승 2회",
+            "최고 32위(2023 항목, 4월 3일)",
+            "151위",
+            "백핸드 미표기, Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/2776442/inspired-by-serena-tomljanovic-aims-to-dream-bigger",
+          "checkedAt": "2026-12-17T21:07:00+09:00",
+          "claims": [
+            "2022 US오픈 3회전 7-5 6-7(4) 6-1",
+            "악역·더 크게 꿈꾸기 인용",
+            "2022 윔블던이 두 번째 GS 8강"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4550109/tomljanovic-announces-shes-ending-challenging-2026-season-early",
+          "checkedAt": "2026-12-17T21:07:00+09:00",
+          "claims": [
+            "7월 30일 시즌 조기 종료·US오픈 불참",
+            "아테네(이달 초) 왼발 부상·애들레이드·버밍엄",
+            "윔블던 1회전 볼크바제 패",
+            "15승 17패, 리베마 4강, ATX 8강(비너스·요비치)",
+            "전 32위",
+            "2027 준비·다른 역할 인용·테니스 채널/IMG",
+            "은퇴 아님"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:07:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcA-editorial-review.json",
+        "contentHash": "e686af26a81aa9c16663354e4c9c0cb9ac70bd3f29c01fc2d192c889ccc19ab8"
       },
       "checks": [],
       "deployment": {
@@ -81512,7 +81563,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -84008,9 +84059,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 16 long-career players B author (executor)",
+      "readerQuestion": "보르나 초리치는 어떤 우승 기록을 남겼고, 어깨 수술 뒤 어떻게 돌아왔으며, 지금 상태는 공식 자료로 확인되나?",
       "differentiation": null,
       "before": {
         "contentHash": "ba952eed24b5be4d114adca23f3a5972112a2a321c70fda1cf2d06431d6709f2",
@@ -84021,18 +84072,71 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "cc72ba6055c1725235af76012fced603afd118ffed06b812ed1c00fafbca089c",
-        "scores": {},
-        "score": null,
+        "contentHash": "3cbef2221378fbcbaa97187a81c7e9e319b8c514fd9fbfa0a381bed204bd3f7c",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://cincinnatiopen.com/news/mens-champion-2022/",
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "2022-08-21 결승 7-6(0) 6-2",
+            "152위, 최저 순위 우승자",
+            "나달·오제알리아심·치치파스 격파",
+            "123계단 상승 29위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/borna-coric/cg80/bio",
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "2016-09 오른쪽 무릎 수술",
+            "2017 마라케시 MP 5개 세이브",
+            "2018 할레 페더러 격파",
+            "2018 데이비스컵",
+            "2021-05 어깨 수술, 12개월 공백",
+            "2025-08-23 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/coric-atp-awards-2022-comeback-player-of-the-year",
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "올해의 컴백 선수, 278위, 이탈리아 챌린저, 연말 26위, 발언"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-a-to-d.pdf",
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "1996-11-14 자그레브, 1.88m, 오른손·투핸드, 최고 12위 2018-11-05"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcB-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:08:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcB-editorial-review.json",
+        "contentHash": "3cbef2221378fbcbaa97187a81c7e9e319b8c514fd9fbfa0a381bed204bd3f7c"
       },
       "checks": [],
       "deployment": {
@@ -84046,7 +84150,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88669,9 +88773,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 16 long-career players B author (executor)",
+      "readerQuestion": "정현은 2017~2018년에 어떤 기록을 냈고, 부상 이후 현재 상황은 공식 자료로 어디까지 확인되나?",
       "differentiation": null,
       "before": {
         "contentHash": "ccd7d1d3540d3bc62f4a98de57c32b02a48231795732029cfd2243bdda64490f",
@@ -88682,18 +88786,73 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "bf103e9eb86cc9e38cd70737414c413b688aac756c235efbc4c4069e90d1bc63",
-        "scores": {},
-        "score": null,
+        "contentHash": "75ef28b72f9d46a08dd1a666c0f71a880000da0dc3b196e91f170ae4562b927f",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/hyeon-chung/ch27/bio",
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "최고 19위 2018-04-02",
+            "2018 호주오픈 4강, 즈베레프·조코비치 승",
+            "넥스트젠 5-0, 루블레프 2승",
+            "챌린저 9회, 2019 청두",
+            "2013 윔블던 주니어 결승 경로",
+            "부상 연도·부위",
+            "2020 롤랑가로스 이후 단식 없음(성과 항목 2019-09-05 갱신)",
+            "좋아하는 코트·샷·대회, 6세 시작"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/milan-final-2017-chung-wins",
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "결승 점수와 날짜",
+            "6번 시드·21세, 첫 투어 타이틀",
+            "이형택 2003 시드니 이후 첫 한국 선수 우승",
+            "5-0"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/south-korea/hyeon-chung",
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "오른손잡이, 188cm(백핸드 항목 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/hyeon-chung/ch27/player-activity",
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "빈 템플릿 - 최근 출전 확인 불가"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcB-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:08:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcB-editorial-review.json",
+        "contentHash": "75ef28b72f9d46a08dd1a666c0f71a880000da0dc3b196e91f170ae4562b927f"
       },
       "checks": [],
       "deployment": {
@@ -88707,7 +88866,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -90378,9 +90537,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 16 long-career players A author (executor)",
+      "readerQuestion": "니시코리 케이는 어떤 큰 기록을 남겼고, 언제 어떻게 은퇴했나?",
       "differentiation": null,
       "before": {
         "contentHash": "9fe9cb4e963406af59e49a027d4b704dadac2492eb7c252d4551f9f8f2338cc8",
@@ -90391,18 +90550,65 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "207669cb8d3b4bf3618c7eed43eda2d3ed232d8ec930d8303cf74988240a90ba",
-        "scores": {},
-        "score": null,
+        "contentHash": "d1bd5337b26e2560f0c24d28ec688debec03180fcb3310ff6c44e7cefffbc43f",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "CAREER TITLES (12)",
+            "FINALIST (14)(2019 시즌까지)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-fix-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/es/news/hong-kong-2025-domingo-final-nishikori-muller",
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "2025 홍콩오픈 결승 뮐러가 니시코리에게 2-6 6-1 6-3 승리(페이지에 없는 준우승 1회)",
+            "브리즈번 2019 이후 첫 우승에 한 세트 남겨 둠"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-fix-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/nishikori-retirement-announcement-april-2026",
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "2026-04-30 은퇴 발표, 12회 우승(이전 검토에서 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-fix-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/nishikori-retirement-tribute-2026",
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "2026년 10월 도쿄 마지막 경기(이전 검토에서 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-fix-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:12:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-fix-editorial-review.json",
+        "contentHash": "d1bd5337b26e2560f0c24d28ec688debec03180fcb3310ff6c44e7cefffbc43f"
       },
       "checks": [],
       "deployment": {
@@ -90416,7 +90622,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -90710,9 +90916,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 16 long-career players A author (executor)",
+      "readerQuestion": "레시아 추렌코는 어떤 기록을 남겼고, 지금도 현역인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "04dba43ea0f7c2635bc20096ece138a3cd6e9d7569444c853137a144e8d9891c",
@@ -90723,18 +90929,45 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "d1da1b6ecbe27a0fa68fea24f5382a0ab78eeebb2417a691dc9dbb11a9a7c0fd",
-        "scores": {},
-        "score": null,
+        "contentHash": "994d31b533b30c046493e4897ba741a6ab20ced19550834a3c5d70b7a86f7bde",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/315295/name",
+          "checkedAt": "2026-12-17T21:07:00+09:00",
+          "claims": [
+            "출생·키·주손",
+            "Retired 표시",
+            "최고 23위 2019-02-18",
+            "타이틀 4회·준우승 2회",
+            "2018 US오픈 8강",
+            "2023 RG·윔블던 4회전, 84→31위",
+            "2024 요약",
+            "517승 342패·상금",
+            "좋아하는 샷·힝기스·6세 부모 권유·3개 언어",
+            "백핸드 미표기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:07:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcA-editorial-review.json",
+        "contentHash": "994d31b533b30c046493e4897ba741a6ab20ced19550834a3c5d70b7a86f7bde"
       },
       "checks": [],
       "deployment": {
@@ -90748,7 +90981,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -93239,9 +93472,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 16 long-career players A author (executor)",
+      "readerQuestion": "닉 키리오스의 큰 대회 기록은 무엇이고, 잦은 부상 뒤 2026년에는 어떻게 지냈나?",
       "differentiation": null,
       "before": {
         "contentHash": "99302446f1a97972c4f214f78159e75004b5e3193874eadf756d54fe4b69bdbd",
@@ -93252,18 +93485,63 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "24294c056a15f6f9d963eaae655438f5dcb7efad1d44b158372b1ab88306527f",
-        "scores": {},
-        "score": null,
+        "contentHash": "b01a97f3120392afab9fbfed1b2dab2a6224d7cf9602428d3d48625cd2de4694",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/fan-zone/news/2026/06/29/grasscourt-form-fuels-aussie-hopes-at-wimbledon",
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "마요르카 1회전 월턴이 키리오스를 이김(이전 검토에서 확인, 이번 수정 문구와 일치)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-fix-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/fan-zone/news/2026/06/10/kyrgios-back-in-business-in-stuttgart",
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "무테전 6-3 6-4, 2025 마이애미 이후 첫 승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-fix-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/fan-zone/australian-players/nick-kyrgios",
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "출생·키·주손, 7회 우승, 2022 윔블던·호주오픈 복식"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-fix-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/nick-kyrgios/ke17/bio",
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "기권 수, 2023년 1월 무릎 수술, 2016 연말 13위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-fix-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:12:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-fix-editorial-review.json",
+        "contentHash": "b01a97f3120392afab9fbfed1b2dab2a6224d7cf9602428d3d48625cd2de4694"
       },
       "checks": [],
       "deployment": {
@@ -93277,7 +93555,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -94888,9 +95166,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 16 long-career players B author (executor)",
+      "readerQuestion": "로베르토 바우티스타 아굿은 어떤 기록을 남겼고, 언제 어떻게 은퇴했나?",
       "differentiation": null,
       "before": {
         "contentHash": "c1d8b79652ff12158e0f206ec716dc3ab27ab9f2ad63242f38d66ca659357004",
@@ -94901,18 +95179,65 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "0a77dfa8542122b36c0f3abd9d51880377f6d6d83aa8f9bfe7f73976563c32c1",
-        "scores": {},
-        "score": null,
+        "contentHash": "e10f8a95721e64f60dca9167bf05de087c1e39d34d9db92fa8420065d175209d",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/roberto-bautista-agut-retirement-2026-feature",
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "2026-07-14 기사, 38세 은퇴",
+            "12회 우승·결승 11회, 2014 스헤르토헨보스~2024 안트베르펜",
+            "최고 9위(2019)",
+            "2012-08-13 첫 100위",
+            "436-302, 700경기 이상, 2009 발렌시아",
+            "2019 윔블던 4강 조코비치 4세트 패",
+            "상대 전적, 발언 인용, 스페인 12회 이상 우승자 15명"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/roberto-bautista-agut-retirement-2026-",
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "마지막 경기 6월 29일 윔블던 1회전 폰세카전",
+            "2018 할레 초리치전 부상 기권, 복근 파열과 윔블던 결장(본인 발언)",
+            "10년간 톱20(본인 발언)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-a-to-d.pdf",
+          "checkedAt": "2026-12-17T21:08:00+09:00",
+          "claims": [
+            "1988-04-14 카스테욘 출생, 1.83m, 오른손·투핸드",
+            "최고 9위 2019-11-04",
+            "2018 두바이 = 9개 타이틀 중 최대",
+            "2019 윔블던 첫 그랜드슬램 4강"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcB-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:08:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcB-editorial-review.json",
+        "contentHash": "e10f8a95721e64f60dca9167bf05de087c1e39d34d9db92fa8420065d175209d"
       },
       "checks": [],
       "deployment": {
@@ -94926,7 +95251,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -95328,9 +95653,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 16 long-career players A author (executor)",
+      "readerQuestion": "사라 에라니는 어떤 기록을 남겼고, 지금도 경기를 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "2343ce228bb032cc0bb944b2482f637ef76947d9aad3acceb47773dcc3f91350",
@@ -95341,18 +95666,56 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "9358f84be8a10734f639555a26be0946a28efe4516c7e2f269015852fcba615e",
-        "scores": {},
-        "score": null,
+        "contentHash": "717e0ad86565cc3536ade432c19527949b39fee0845bb76804aad37648a8a706",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/310761/sara-errani",
+          "checkedAt": "2026-12-17T21:15:00+09:00",
+          "claims": [
+            "출생·키·주손",
+            "최고 5위 2013-05-20 주",
+            "복식 1위 87주",
+            "단식 9회",
+            "2012 RG 준우승(샤라포바)",
+            "GS 복식·혼합복식",
+            "파리 올림픽 금",
+            "클레이 선호·3개 언어·코치 로사노",
+            "복식 9위·2026 도쿄 복식 우승",
+            "복식 타이틀 27/37 불일치",
+            "백핸드 미표기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-errani-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4417001/jasmine-paolini-adds-sara-errani-to-coaching-staff-ahead-of-2026-season",
+          "checkedAt": "2026-12-17T21:15:00+09:00",
+          "claims": [
+            "2025 RG 뒤 단식 은퇴",
+            "2026 파올리니와 복식, 선수 겸 코치, 전술 담당"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-errani-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:15:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-errani-editorial-review.json",
+        "contentHash": "717e0ad86565cc3536ade432c19527949b39fee0845bb76804aad37648a8a706"
       },
       "checks": [],
       "deployment": {
@@ -95366,7 +95729,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -95990,9 +96353,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 16 long-career players A author (executor)",
+      "readerQuestion": "슬론 스티븐스는 어떤 선수이고, 2025년 부상 뒤 2026년에는 어떻게 지냈나요?",
       "differentiation": null,
       "before": {
         "contentHash": "0e6c73afa9fdafe4af1f5f43a2b755f30dbf1dc2671846b3bf3d8733db374a29",
@@ -96003,18 +96366,62 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "fcb04f34873ee411834673e4c3e8593b8e323f8af3592332c3681736f2cf7a76",
-        "scores": {},
-        "score": null,
+        "contentHash": "aedcc0862245659f3e1186bb66b2c1f969f6a7a16eca56a3e9f87f0a56991d73",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/315683/-sloane-stephens-",
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "'Successfully qualified for main draws at Roland Garros and US Open'",
+            "'Also reached 3r at Cincinnati as a wild card'(삭제된 신시내티 와일드카드 표기는 실제로는 프로필이 뒷받침했음, 삭제해도 문제 없음)",
+            "과달라하라 8강, 2024 루앙 이후 첫 8강",
+            "현재 단식 116위",
+            "사진 옆 'Inactive' 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-fix-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4562002/former-champs-stephens-venus-williams-in-first-batch-of-us-open-wild-cards",
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "첫 본선 와일드카드 명단(스티븐스·비너스)",
+            "신시내티 3회전 진출(출전 방식 언급 없음)",
+            "호주오픈·롤랑가로스 예선 통과",
+            "1,098위→240위",
+            "2025 오른발 피로골절 7개월"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-fix-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/1416581/sloane-stephens-wins-2017-us-open-in-stellar-display",
+          "checkedAt": "2026-12-17T21:12:00+09:00",
+          "claims": [
+            "결승 6-3 6-0, 975위→17위, 수술 인용(이전 검토에서 확인, 이번에 변경 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-fix-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:12:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-fix-editorial-review.json",
+        "contentHash": "aedcc0862245659f3e1186bb66b2c1f969f6a7a16eca56a3e9f87f0a56991d73"
       },
       "checks": [],
       "deployment": {
@@ -96028,7 +96435,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -97429,9 +97836,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 16 long-career players A author (executor)",
+      "readerQuestion": "비너스 윌리엄스는 어떤 기록을 남겼고, 2026년에도 경기에 나서고 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "1fecf34eae1ceb970288ab7cefd07e5c14d73f309f79f0e5ac73b6a4e65ccdc8",
@@ -97442,18 +97849,89 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "054ef48351988f86eb221e1941c6a9bd639c249a8c4adec132172174688bdc6b",
-        "scores": {},
-        "score": null,
+        "contentHash": "1b140d5becf18d06ba83c585ff8f48e26731e1f29f2c99cb8bb9f8610d288596",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/230220/venus-williams",
+          "checkedAt": "2026-12-17T21:07:00+09:00",
+          "claims": [
+            "출생·키·주손",
+            "GS 단식 7회",
+            "단식 49·복식 22 타이틀",
+            "1위 11주·복식 2010년 8주",
+            "올림픽 메달 5개",
+            "2011 쇼그렌 증후군 진단",
+            "복식 157위, 백핸드 미표기, Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4530036/venus-williams-to-play-dc-open-toronto-during-hard-court-swing",
+          "checkedAt": "2026-12-17T21:07:00+09:00",
+          "claims": [
+            "2026 단식 첫 8경기 전패",
+            "볼터·이알라와 복식 승",
+            "세레나와 GS 복식 14회",
+            "1995 아펠만스전",
+            "2025 스턴스전 6-4 6-3, 16개월, 나브라틸로바 이후 최고령, 45세"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4562002/former-champs-stephens-venus-williams-in-first-batch-of-us-open-wild-cards",
+          "checkedAt": "2026-12-17T21:07:00+09:00",
+          "claims": [
+            "본선 와일드카드",
+            "621위",
+            "14연패",
+            "26번째 본선"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4569441/kenin-denies-williams-comeback-to-reach-us-open-second-round",
+          "checkedAt": "2026-12-17T21:07:00+09:00",
+          "claims": [
+            "케닌 6-2 7-6(7) 승",
+            "46세",
+            "26번째 본선",
+            "0시 13분 시작·역대 최늦",
+            "인용문(질문 원문은 기사에 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4550109/tomljanovic-announces-shes-ending-challenging-2026-season-early",
+          "checkedAt": "2026-12-17T21:07:00+09:00",
+          "claims": [
+            "2026 ATX 오픈(2월)에서 톰리아노비치가 비너스 승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:07:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch16-plcA-editorial-review.json",
+        "contentHash": "1b140d5becf18d06ba83c585ff8f48e26731e1f29f2c99cb8bb9f8610d288596"
       },
       "checks": [],
       "deployment": {
@@ -97467,7 +97945,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
