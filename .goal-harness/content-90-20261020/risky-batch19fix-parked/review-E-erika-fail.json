@@ -1,0 +1,44 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-17T23:20:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/erika-andreeva",
+ "sourceAccess": "WebFetch로 WTA 공식 프로필(https://www.wtatennis.com/players/330151/erika-andreeva)을 두 번 직접 열어 문장을 인용 확인함. 시간 제한(4분)으로 롤랑가로스 선수 카드와 WTA 기록(/record) 페이지는 다시 열지 못함. 저장소: public/images/players/placeholder-tennis-player.svg 실제 존재(유효한 SVG, 작업 트리에서 줄바꿈 변경만 있음), female.ts만 이 슬러그를 정의(new-30.ts·scheduled-20.ts에 없음), 정적 폴더 없음, 내부 링크 /players/mirra-andreeva 존재.",
+ "items": [ {
+  "route": "/players/erika-andreeva",
+  "contentHash": "PENDING_HASH",
+  "scores": {"facts":13,"sources":12,"usefulness":15,"depth":12,"language":10,"intent":8,"accessibility":5},
+  "total": 75,
+  "verdict": "FAIL",
+  "vetoes": [
+   "WTA 공식 프로필은 2024년 10월 21일 최고 65위를 기록했다고 적는데, 페이지 recentForm은 '연도별 최고 순위 표에서 가장 높은 값은 2024년의 99위'라고 적어 공식 기록과 다름.",
+   "WTA 공식 프로필은 2025년 호주오픈 2회전(하다드 마이아에게 패배), 2024년 윔블던·US오픈 본선 첫 승을 적는데, 페이지는 '호주오픈과 윔블던 본선 기록은 없다', 그랜드슬램은 2022 US오픈·2023 롤랑가로스 1회전뿐이라고 적어 그랜드슬램 기록이 공식 기록과 어긋나고 최고 성적이 빠짐."
+  ],
+  "strengths": [
+   "이미지 경로가 public/ 안의 실제 공용 플레이스홀더 SVG를 가리켜 깨진 이미지 문제는 해결됐습니다.",
+   "2021 롤랑가로스 주니어 준우승(노스코바), 2022년 5월 16일 톱200 진입, 2022 US오픈 예선 통과 후 크비토바전 패배, 2023 WTA 125 루앙·안도라 준우승은 WTA 프로필과 일치합니다.",
+   "근거를 문장마다 밝히고 확인하지 못한 백핸드 형태를 FAQ에서 솔직히 밝혔습니다."
+  ],
+  "deductions": [
+   {"dimension":"facts","points":4,"location":"recentForm (연도별 최고 순위 99위)","reason":"WTA 프로필은 2024년 10월 21일 커리어 최고 65위와 첫 톱100 진입을 명시함. 99위는 틀림.","fix":"'2024년 10월 21일 커리어 최고 65위(첫 톱100 진입)'로 고치고 현재 순위(확인 시점 225위)를 날짜와 함께 적기"},
+   {"dimension":"facts","points":5,"location":"growthStory 표·하단 문단, FAQ '그랜드슬램 기록'","reason":"2025 호주오픈 2회전, 2024 윔블던·US오픈 본선 첫 승이 빠지고 '호주오픈·윔블던 본선 기록 없음'이라고 잘못 적음. 2023 롤랑가로스 1회전은 리뷰어가 프로필 본문에서 확인하지 못함.","fix":"WTA 기록 페이지에서 4대 메이저 최고 라운드를 다시 확인해 표·FAQ·oneLineSummary에 반영(최소 AO 2025 2회전, W·USO 2024 본선 승리)"},
+   {"dimension":"facts","points":1,"location":"whyNotable 'ITF 투어 단식 3회 우승'","reason":"프로필은 2025 W75 함부르크가 '4번째 ITF 타이틀', 2026 W75 자그레브 우승도 적음. 3회는 낡은 수치.","fix":"ITF 단식 우승 수를 최신 기록으로 고치고 함부르크·자그레브 추가"},
+   {"dimension":"facts","points":1,"location":"recentForm 현재 상태","reason":"프로필에 'Inactive' 표시와 2026 WTA 125 아다나 4강, W75 자그레브 우승 기사가 있는데 페이지는 '올해 경기 결과가 표시되지 않았다'고만 적음.","fix":"2026 활동(아다나 4강, 자그레브 우승)과 프로필의 Inactive 표시를 함께 서술"},
+   {"dimension":"facts","points":1,"location":"프로필 박스(backhand)","reason":"'투핸드'가 공식 출처로 확인되지 않음(WTA 프로필 미기재).","fix":"공식 근거를 찾거나 통합 담당자가 표시 방식을 결정"},
+   {"dimension":"sources","points":3,"location":"whyNotable·growthStory·recentForm의 WTA 프로필 인용","reason":"'WTA 공식 프로필(2026년 12월 확인)'이라고 근거를 달았지만 실제 프로필 내용(65위, AO·W·USO 기록, 4번째 ITF 타이틀)과 다른 내용을 그 출처에 귀속함.","fix":"프로필을 다시 읽고 인용 문장마다 실제 내용과 맞추기"},
+   {"dimension":"usefulness","points":5,"location":"recentForm·whyNotable","reason":"커리어 최고 순위와 2024~2026 성과가 빠져 독자가 선수 수준을 잘못 이해함.","fix":"톱100 진입·최고 65위, 2024~2026 주요 결과 추가"},
+   {"dimension":"depth","points":3,"location":"growthStory","reason":"2024~2026 경력(톱100 진입, 메이저 본선 승리, ITF 우승, 코치 엘레니 코르돌라이미)이 표에 없음.","fix":"표에 2024·2025·2026 행 추가"},
+   {"dimension":"intent","points":2,"location":"oneLineSummary·FAQ","reason":"선수 프로필 검색 의도(현재 순위·최고 성적)에 비해 2021~2023 기록에 머묾.","fix":"요약에 최고 65위와 메이저 최고 라운드 반영"}
+  ],
+  "sources": [
+   {"id":"wta-profile","url":"https://www.wtatennis.com/players/330151/erika-andreeva","official":true,"checkedAt":"2026-12-17T23:18:00+09:00","claims":["2004-06-24 크라스노야르스크 출생, 오른손","2021 RG 주니어 준우승(노스코바)","2022-05-16 톱200 진입","2022 US오픈 예선 통과·크비토바전 패배","2023 WTA 125 루앙·안도라 준우승","커리어 최고 65위(2024-10-21) — 페이지와 불일치","2024 윔블던·US오픈 본선 첫 승, 2025 AO 2회전 — 페이지에 없음","2025 W75 함부르크 4번째 ITF 타이틀, 2026 W75 자그레브 우승","Inactive 표시, 동생 미라, 모스크바 이주"]}
+  ],
+  "requiredFixes": [
+   "recentForm의 '2024년 최고 99위'를 WTA 기록대로 '2024년 10월 21일 커리어 최고 65위'로 고칠 것.",
+   "growthStory 표·문단·FAQ·oneLineSummary에 2025 호주오픈 2회전, 2024 윔블던·US오픈 본선 승리를 넣고 '호주오픈·윔블던 본선 기록 없음' 문장을 삭제할 것. 2023 롤랑가로스 1회전은 WTA 기록 페이지로 다시 확인할 것.",
+   "ITF 단식 우승 수를 최신화(2025 함부르크=4번째, 2026 자그레브)할 것.",
+   "recentForm에 2026 활동과 WTA 프로필의 Inactive 표시를 정확히 적을 것.",
+   "백핸드 표시는 공식 근거를 찾거나 통합 담당자 결정을 받을 것."
+  ]
+ } ]
+}

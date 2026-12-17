@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:09:31.619Z",
+  "updatedAt": "2026-12-17T14:14:08.187Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -88152,8 +88152,8 @@
         "src/lib/player-search-seo.ts"
       ],
       "status": "approved",
-      "author": "Risky batch 19 WTA authors C1-C4 (executor)",
-      "readerQuestion": "에리카 안드레예바는 누구이고 미라 안드레예바와 어떤 관계이며, 공식 기록은 무엇인가?",
+      "author": "Risky batch 19 fix author E (executor)",
+      "readerQuestion": "에리카 안드레예바는 누구이고 미라 안드레예바와 어떤 관계이며, 공식 기록(최고 순위·그랜드슬램 성적)은 무엇인가?",
       "differentiation": null,
       "before": {
         "contentHash": "d8f4009dd99b129db367eab1435e7d5d7f125e5e827a67704442bf9a52702ee5",
@@ -88164,7 +88164,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "d2e8bfce1f6a455886c627e27b93cfca381d962c7ffc0ca2f86de48b53560adf",
+        "contentHash": "52c6f92afe1ba62f4fac295ffded727eb21813bf4b7e0232df5ba4becd4902e3",
         "scores": {
           "facts": 23,
           "sources": 14,
@@ -88181,25 +88181,35 @@
         {
           "official": true,
           "url": "https://www.wtatennis.com/players/330151/erika-andreeva",
-          "checkedAt": "2026-12-17T21:56:05+09:00",
+          "checkedAt": "2026-12-17T23:13:51+09:00",
           "claims": [
-            "크라스노야르스크·모스크바·미라",
-            "2021 RG 주니어 준우승",
-            "2022 USO·2023 RG 1회전",
-            "2023 WTA 125 결승 2회",
-            "ITF 3/1",
-            "톱200 2022-05-16",
-            "연도별 최고 99위(2024)"
+            "2004-06-24 크라스노야르스크 출생, 오른손, 백핸드 미기재",
+            "커리어 최고 65위(2024-10-21), 현재 225위, Inactive 표시",
+            "코치 엘레니 코르돌라이미, 동생 미라",
+            "2021 RG 주니어 준우승(노스코바), 2022-05-16 톱200",
+            "2022 US오픈 예선 통과·크비토바전 패배",
+            "2024 윔블던·US오픈 본선 첫 승, 2025 AO 2회전(하다드 마이아)",
+            "2023 WTA 125 루앙(골루비치)·안도라(바솔스 리베라) 준우승",
+            "2025 W75 함부르크=4번째 ITF 타이틀, 2026 W75 자그레브(클레이) 우승, 2026 WTA 125 아다나 4강(부아송)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cB-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-E2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/330151/erika-andreeva/record",
+          "checkedAt": "2026-12-17T23:13:51+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적: AO 64강 2025(1-1), RG 128강 2023·2024·2025(0-3), 윔블던 64강 2024(1-1), US오픈 64강 2024(1-2)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-E2-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-17T21:56:05+09:00",
+        "reviewedAt": "2026-12-17T23:13:51+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cB-editorial-review.json",
-        "contentHash": "d2e8bfce1f6a455886c627e27b93cfca381d962c7ffc0ca2f86de48b53560adf"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-E2-editorial-review.json",
+        "contentHash": "52c6f92afe1ba62f4fac295ffded727eb21813bf4b7e0232df5ba4becd4902e3"
       },
       "checks": [],
       "deployment": {
