@@ -1,0 +1,724 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-14T16:30:00+09:00",
+  "reviewStage": "risky_batch8_integrated_source",
+  "scope": "/blog/aw2-082-hybrid-string-setup-twenty-min-routine, /blog/aw2-087-grip-size-choice-twenty-min-routine, /blog/aw2-088-grip-size-choice-level-gap, /blog/aw2-092-overgrip-replacement-cue-twenty-min-routine, /blog/aw2-097-tennis-shoe-outsole-twenty-min-routine",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ITF 2026 Rules of Tennis PDF(규칙 4 사례, 부록 II, 규칙 29(b)), ITF Strings(2019-11) PDF, USTA The AD-Inbox(프로크스 2021-05·06·12, 2022-03, 자이서 2021-11), USTA 선수육성 Technique: Racket Selection, LTA 그립·오버그립 가이드(Pro:Direct), LTA 코트 표면 가이드, Tennis Australia 라켓 고르기, AAOS OrthoInfo 테니스 부상 예방·테니스 엘보·운동화, NHS 테니스 엘보·팔꿈치와 팔 통증·손목 통증·물집·염좌와 좌상, HEAD 그립 사이즈 측정·오버그립 교체·클레이 코트화, Wilson 오버그립 교체, ASICS 테니스화 가이드. 일부 페이지는 WebFetch 저장본(2026-11-01~12-14 수집)으로 열림. 열지 못한 출처 없음. 내부 링크는 저장소에서 존재·게시일·색인 대상 여부를 직접 확인함(aw2-236/237은 part24 override로 2026-04-16/17 게시).",
+  "items": [
+    {
+      "route": "/blog/aw2-082-hybrid-string-setup-twenty-min-routine",
+      "contentHash": "43bf675a5b99318cc8fb7f35c2bcdabe94a76db387840e346afb76987c14ec17",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 2026 규칙 4 사례 1·3과 부록 II(b), ITF Strings(2019-11)의 크리프·하이브리드 설명을 원문대로 옮겼고 텐션 규정이 없다는 점을 정확히 밝혔습니다.",
+        "프로크스의 2021-12 답변(분명한 답 없음, 같은 줄이면 같은 텐션, 하이브리드 2~3lb 사례)을 날짜와 함께 정확히 인용하고 '처방이 아니다'라고 명시해 텐션 권고를 피했습니다.",
+        "AAOS의 '느슨하게 맨 줄' 설명을 치료 맥락으로 한정하고 스스로 텐션을 낮춰 실험하지 말라고 막아 부상 예방 약속을 피했습니다.",
+        "NHS 팔꿈치·팔 통증 999/A&E/111/GP 구분을 원문과 일치하게 옮기고 국내 적용을 편집부 적용으로 구분했습니다.",
+        "기록 칸과 '한 번에 하나만 바꾸기' 판단 순서가 실제로 쓸모 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "excerpt·highlight('USTA 스트링 담당자')",
+          "reason": "원문에서 숀 프로크스의 직함은 'Operations Manager, Racquet Bar and USTA National Campus Pro Shop'(2022-03), 'Operational Manager, The Racquet Bar at the USTA National Campus'(2021-12)입니다. 'USTA 스트링 담당자'는 USTA 직원·스트링 전담자로 읽힐 수 있어 직함이 부정확합니다. 본문의 'USTA 내셔널 캠퍼스 라켓 바의 숀 프로크스'는 정확합니다.",
+          "fix": "excerpt와 highlight를 'USTA 내셔널 캠퍼스 라켓 바(프로숍) 운영 매니저의 답변'으로 바꾸세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "먼저 알아 둘 사실·텐션 문단",
+          "reason": "메인·크로스 텐션 관계의 유일한 근거가 한 프로숍 운영 매니저의 Q&A 답변(2021~2022)입니다. 출처 성격은 정직하게 밝혔지만 독립적인 2차 근거(ITF 기술 자료 등)가 없습니다.",
+          "fix": "가능하면 ITF Technical Centre 등 비상업 자료로 하이브리드 텐션 관행을 보강하거나, 현재처럼 '한 매장 사례' 표기를 유지하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "20분 연습 예시",
+          "reason": "14~17분 발리 단계가 '파트너가 쳐 준 공'을 전제로 하고, 몸 데우기+스트레칭이 5분을 넘길 수 있어 20분 밖에서 하라고 해 20분 구성이 스스로 흔들립니다.",
+          "fix": "파트너가 없을 때의 대체 단계(벽치기 등)를 한 줄 추가하고, 스트레칭 포함 시간 배분을 표 안에서 정리하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "첫날 메모를 읽는 법",
+          "reason": "폴리에스터 메인/부드러운 크로스처럼 흔한 조합에서 무엇을 주로 비교해야 하는지(예: 공 깊이·감각 중 어떤 항목이 조합 차이를 드러내는지)는 다루지 않고 일반적 기록법에 머뭅니다.",
+          "fix": "출처 범위 안에서 '각 줄에 장점과 단점이 따로 있다'는 프로크스 설명을 기록 항목과 연결해 한두 문장 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "규칙·NHS 문단",
+          "reason": "한 문장에 출처·조건·예외를 겹쳐 넣은 긴 문장이 많아 읽기 부담이 큽니다.",
+          "fix": "규칙 문단과 NHS 단계 설명을 짧은 문장으로 나누세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "규칙 4 사례 1(줄 패턴 하나), 사례 3(댐프너는 교차 패턴 바깥)",
+            "부록 II(b) 평평·교차·균일·가운데가 덜 촘촘하지 않음",
+            "텐션·그립 사이즈 규정 없음"
+          ]
+        },
+        {
+          "id": "itf-strings-2019",
+          "url": "https://www.world.tennis/media/2175/rackets-and-strings-strings.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "2019년 11월 자료",
+            "줄은 크리프로 시간이 지나며 장력을 잃음",
+            "두 줄로 매면 하이브리드 조합 가능"
+          ]
+        },
+        {
+          "id": "usta-ad-inbox",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "프로크스 2022-03: 하이브리드 정의, 성능·느낌이 주된 이유, 폴리+부드러운 줄은 각각 장단점",
+            "프로크스 2021-12: 분명한 답 없음, 같은 줄이면 거의 항상 같은 텐션, 폴리 메인은 2~3lb 낮게, 부드러운 메인은 2~3lb 높게"
+          ]
+        },
+        {
+          "id": "aaos-tennis-injury-prevention",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "3~5분 몸 데우기(팔 벌려 뛰기·실내 자전거·제자리 달리기/걷기), 30초 스트레칭"
+          ]
+        },
+        {
+          "id": "aaos-tennis-elbow",
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "잘못된 스트로크 기술과 장비가 위험 요인일 수 있음",
+            "의사가 장비 점검을 권할 수 있음, 더 단단한 라켓·느슨한 줄이 아래팔 부담을 줄이는 경우가 많음"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "악화 활동 피하거나 줄이기",
+            "적어도 2주 자가 관리 후에도 통증이면 GP",
+            "검토일 2024-05-31"
+          ]
+        },
+        {
+          "id": "nhs-elbow-arm-pain",
+          "url": "https://www.nhs.uk/symptoms/elbow-and-arm-pain/",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "999·UTC/A&E·111·GP 목록 일치",
+            "다음 검토 2027-01-26"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-087-grip-size-choice-twenty-min-routine",
+      "contentHash": "97e227a443d5c46fb5522fa54bb701ea9e1d43636701f14dd4900ce4d66b4a3e",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 게재 가이드의 측정법·검지 테스트·'작다/크다' 신호, HEAD의 측정법·'일반 규칙으로 작은 쪽'·'줄이지 말 것', Tennis Australia의 빈 스윙 확인을 원문과 일치하게 구분해 옮겼습니다.",
+        "오버그립으로는 '조금 더 굵게'만 시험할 수 있다는 한계를 출처로 정확히 짚고, 오버그립 두께 숫자가 없다는 점을 정직하게 밝혔습니다.",
+        "자이서(2021-11)의 손목밴드·팔에서 흐르는 땀·과하게 쥐기 답변을 정확히 인용해 땀 미끄러짐과 사이즈 문제를 구분하게 했습니다.",
+        "그립 두께 변경이 통증 치료가 아니라고 명시하고 NHS 손목 통증 111·GP 7개 목록을 원문대로 옮겨 진단·치료 약속을 피했습니다.",
+        "A·B 기록표와 2~3회 반복 후 판단 원칙이 실용적이며 특정 사이즈를 처방하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "이 비교로 알 수 있는 것과 없는 것·코트에 가기 전",
+          "reason": "그립 사이즈 판단의 핵심 근거가 LTA 사이트에 실린 판매업체(Pro:Direct) 파트너 글과 제조사(HEAD) 안내입니다. 출처 성격은 밝혔지만 비상업 1차 자료는 Tennis Australia 하나뿐입니다.",
+          "fix": "USTA 선수육성 Racket Selection 같은 비상업 자료를 '작다·크다' 신호의 보조 근거로 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "준비(A와 B 만들기)",
+          "reason": "같은 모델 라켓이 두 자루가 아니면 'A로 하루, B로 하루'가 되어 제목의 '20분 번갈아 비교'가 성립하지 않습니다. 라켓이 한 자루인 독자가 다수일 가능성이 큽니다.",
+          "fix": "한 자루일 때의 20분 구성(예: 전반 A, 중간에 오버그립 감기, 후반 B)을 별도 표나 문단으로 제시하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "메모를 읽는 법",
+          "reason": "'조금 더 굵게'를 만드는 다른 수단(기본 그립 교체, 오버그립 겹치는 폭 조정)과 그 한계를 다루지 않아 판단 뒤 선택지가 좁습니다.",
+          "fix": "HEAD 오버그립 안내의 '겹치는 폭을 넓히면 굵어짐'을 한 줄로 연결하고, 기본 그립 교체는 매장과 상의할 일로 안내하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "아플 때는 비교를 멈춥니다",
+          "reason": "NHS 111·GP 목록 14개 항목을 콜론과 쉼표로 한 문단에 이어 써서 읽고 찾기 어렵습니다.",
+          "fix": "111 목록과 GP 목록을 각각 글머리표 목록으로 나누세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-grip-overgrip",
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "Pro:Direct 파트너 글",
+            "손바닥 주름~약지 끝 측정, 이스턴 그립 검지 테스트(손끝과 손잡이 손바닥 쪽 사이)",
+            "사이 값이면 작은 쪽+오버그립, 오버그립은 사이즈를 slightly 늘림",
+            "작다/크다 신호"
+          ]
+        },
+        {
+          "id": "head-grip-size",
+          "url": "https://www.head.com/en_US/tennis/how-tos/how-to-measure-your-tennis-grip-size",
+          "official": false,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "반대 손 검지가 손가락과 엄지 사이에 들어가는지",
+            "As a general rule 작은 쪽, 오버그립으로 키움, 줄이는 것은 권하지 않음",
+            "나에게 맞는 사이즈"
+          ]
+        },
+        {
+          "id": "tennis-australia-racquet",
+          "url": "https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "빈 스윙이 편하고 손가락과 손바닥이 닿지 않으면 맞는 사이즈"
+          ]
+        },
+        {
+          "id": "usta-ad-inbox",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "자이서 2021-11: 손목밴드, 팔에서 흐르는 땀, 임팩트 전 과하게 쥐면 맞을 때 풀림"
+          ]
+        },
+        {
+          "id": "aaos-tennis-injury-prevention",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "3~5분 몸 데우기, 30초 스트레칭, 물집 예방 위해 손잡이 자주 말리기"
+          ]
+        },
+        {
+          "id": "aaos-tennis-elbow",
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "의사가 장비 점검을 권할 수 있음(그립 사이즈 언급 없음)"
+          ]
+        },
+        {
+          "id": "nhs-wrist-pain",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "활동 멈추거나 줄이기, 너무 세게 쥐지 않기",
+            "111 목록 7개, GP 목록 7개 일치",
+            "검토일 2025-11-05"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "적어도 2주 자가 관리 후 GP"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-088-grip-size-choice-level-gap",
+      "contentHash": "94ced821c086481d42de628cf57a84b686003ccf8f1704cccac5a25ed1ad52c0",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 게재 표(0~6, 4~4 3/4인치, 6은 Specialty sizes)와 Tennis Australia 1~4 사이즈 값을 정확히 옮겼고 mm 환산(101.6~120.7)이 모두 맞습니다.",
+        "LTA 표의 '대표 사용자(성별·손 크기)' 칸을 의도적으로 옮기지 않아 실력·성별별 사이즈 처방을 피했습니다.",
+        "ITF 2026 규칙 부록 II(a)의 손잡이 정의를 정확히 인용하고 그립 사이즈 규정이 없다고 밝혔습니다.",
+        "USTA 선수육성 자료의 작은/큰 그립 맞바꿈과 테니스 엘보 예시를 원문대로 옮기되 '치료 지침이 아니다', '아픈데 혼자 굵게 바꿔 시험하지 말라'고 명시해 부상 예방·치료 약속을 피했습니다.",
+        "HEAD의 '입문자는 이스턴 그립을 모든 샷에' 설명과 오버그립 겹침 폭 설명을 정확히 인용했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "highlight",
+          "reason": "원문은 'A grip that is too small'(너무 작은 그립)이 아래팔·손 근육을 'very hard' 일하게 한다고 하는데, highlight는 '작은 그립은 다루기 쉽지만 쥐는 근육이 더 일하고'로 '너무'를 빼 일반화했습니다. 본문은 '너무 작은 그립'으로 정확합니다.",
+          "fix": "highlight를 '너무 작은 그립은 다루기 쉽지만 쥐는 근육이 아주 많이 일하고'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "모든 단계에 공통인 것·구력이 쌓이면",
+          "reason": "단계별 차이의 근거가 판매업체 파트너 글(LTA 게재), 제조사(HEAD), 작성자·작성일 없는 USTA 선수육성 교재 발췌뿐이며 실력 단계와 그립 사이즈를 직접 연결한 출처는 없습니다(본문이 이를 밝힘).",
+          "fix": "현재처럼 출처 한계를 명시하되, 단계 구분이 편집부 정리라는 점을 표 캡션뿐 아니라 '구력이 쌓이면' 소제목 근처에도 표시하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "구력이 쌓이면 더 보는 것·단계별 표",
+          "reason": "구력 단계 항목 다섯 개 중 세 개(그립 바꿔 쥐기, 여러 라켓 맞추기, 그립 종류를 바꿨을 때)가 편집부 해석·권고이고, '그립 종류를 바꿔도 미리 사이즈를 바꾸지 말라'는 출처가 없음을 밝힌 뒤 내린 권고라 실질적 근거가 약합니다. 표의 '오래 쳤을 때 쥐는 힘이 더 드는지'도 측정 방법이 없습니다.",
+          "fix": "'그립 종류를 바꿨을 때'는 권고 대신 '확인할 신호'로만 표현하고, '쥐는 힘' 항목은 087의 기록표 항목(고쳐 쥔 횟수 등)처럼 관찰 가능한 기준으로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "입문 단계에서 볼 것",
+          "reason": "입문 단계 항목이 측정·편안함·신호로 087·aw2-236과 상당 부분 겹치고, 입문자가 흔히 겪는 '두 사이즈 사이' 상황의 실제 선택 과정은 FAQ 한 줄로만 다룹니다.",
+          "fix": "중복 설명은 링크로 넘기고, 사이 값일 때 매장에서 두 사이즈를 쥐어 보는 순서를 출처 범위 안에서 구체화하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "구력이 쌓이면 더 보는 것",
+          "reason": "USTA 선수육성 자료 소개 문장이 출처 설명·내용·해석을 한 문장에 담아 길고 복잡합니다.",
+          "fix": "출처 설명과 내용을 두 문장으로 나누세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "도입·FAQ 1",
+          "reason": "독자는 '레벨별로 무엇을 다르게 볼지'를 묻는데, 자료에 레벨 기준이 없어 상당 부분이 '같다'와 편집부 해석으로 채워져 질문에 대한 답이 다소 약합니다.",
+          "fix": "도입에 '레벨이 달라도 사이즈 기준은 같고, 달라지는 것은 확인 장면'이라는 결론을 한 문장으로 먼저 제시하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-grip-overgrip",
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "0~6 사이즈표와 Typical user 칸, 6은 Specialty sizes",
+            "사이 값이면 작은 쪽+오버그립, 작다/크다 신호, 오버그립은 사이즈를 slightly 늘림"
+          ]
+        },
+        {
+          "id": "head-grip-size",
+          "url": "https://www.head.com/en_US/tennis/how-tos/how-to-measure-your-tennis-grip-size",
+          "official": false,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "1~5 사이즈, 수치는 이미지",
+            "As a general rule 작은 쪽, 줄이지 말 것, 나에게 맞는 사이즈",
+            "입문자는 이스턴 그립을 모든 샷에"
+          ]
+        },
+        {
+          "id": "head-overgrip",
+          "url": "https://www.head.com/rs/stories/how-to-change-your-tennis-overgrip",
+          "official": false,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "더 굵게 하려면 겹침을 크게"
+          ]
+        },
+        {
+          "id": "tennis-australia-racquet",
+          "url": "https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "1~4 = 4 1/8~4 1/2인치",
+            "빈 스윙 확인"
+          ]
+        },
+        {
+          "id": "usta-pd-racket-selection",
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116192_Technique_Racket_Selection/",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "High Performance Coaching Program Study Guide에서 가져오거나 고쳐 옮김",
+            "too small 그립은 maneuverable하지만 아래팔·손 근육이 very hard 일함, 큰 그립은 근육 부담 덜하나 손·손목 덜 움직임",
+            "테니스 엘보 선수는 더 큰 그립으로 바꿀 수 있음"
+          ]
+        },
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "부록 II(a) 손잡이 정의, 그립 사이즈 규정 없음"
+          ]
+        },
+        {
+          "id": "aaos-tennis-elbow",
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "의사가 장비 점검을 권할 수 있음"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "악화 활동 줄이기, 2주 후 GP"
+          ]
+        },
+        {
+          "id": "nhs-wrist-pain",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "111 목록 예시(심한 통증, 뚝·갈림·터짐 소리, 움직이거나 쥘 수 없음, 감각 소실)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-092-overgrip-replacement-cue-twenty-min-routine",
+      "contentHash": "45ce43387a10ed0f38ff387bbf7d1f175c31e924de4ea73c0b9a2fb15584b670",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 게재 가이드의 교체 신호 네 가지(끈적임 감소, 보이는 마모, 땀 흡수 후 효과 저하, 딱딱해짐·납작해짐과 물집)를 원문대로 정확히 옮겼습니다.",
+        "교체 주기를 하나의 권고로 합치지 않고 HEAD·윌슨(2023-09-19)·USTA 답변(2021-05·06)을 출처별 표로 나눠 '어림 기준'임을 분명히 했습니다.",
+        "프로크스의 직함을 2021년 답변 당시 'Fromuth Tennis 운영 매니저'로 정확히 구분해 적었습니다.",
+        "HEAD와 윌슨의 감는 법 차이(겹침 1/8~1/4인치, 당기는 힘, 방향)를 비교하고 제품 포장 안내를 우선하라고 해 제조사 설명을 처방으로 만들지 않았습니다.",
+        "NHS 물집 처치와 111 목록 6개를 원문과 일치하게 옮기고 국내 적용을 구분했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "감는 법: 제조사 설명·FAQ 3",
+          "reason": "윌슨 글은 'from left to right'라고만 적고 왼손잡이 여부를 전혀 언급하지 않는데, 본문과 FAQ가 '윌슨은 손잡이와 관계없이 왼쪽에서 오른쪽으로 감는다'고 써서 윌슨이 손잡이(handedness)와 무관하다고 말한 것처럼 옮겼습니다.",
+          "fix": "'윌슨은 왼쪽에서 오른쪽으로 감는다고 적고, 왼손잡이에 대한 설명은 따로 없습니다'로 고치세요(본문·FAQ 모두)."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "얼마나 자주 표",
+          "reason": "윌슨은 주 2회면 'at least twice a month'(적어도 두 번)인데 '약 2번'으로 옮겼고, 프로크스 2021-05 답변은 플로리다와 뉴욕을, 2021-06 답변은 'warmer climates'를 비교할 뿐 '습한'이라는 말은 없는데 '덥고 습한 지역'으로 옮겼습니다.",
+          "fix": "'한 달에 적어도 2번', '더운 지역(예: 플로리다)에서는 더 자주'로 원문에 맞추세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "얼마나 자주 표",
+          "reason": "교체 주기 근거가 제조사 블로그 2개와 장비 유통업체 운영 매니저의 2021년 Q&A로, 모두 상업적·개인 의견 성격입니다. 출처 성격 표기는 충실합니다.",
+          "fix": "현재의 출처별 분리 표기를 유지하고, LTA 게재 가이드의 '숫자 없이 정기적으로' 입장을 표 안에 한 행으로 넣어 균형을 맞추세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "20분 루틴 예시 3~8분",
+          "reason": "새로 감기 단계에 가위·여분 오버그립·마감 테이프 같은 준비물이 빠져 있어 코트에서 바로 따라 하기 어렵습니다.",
+          "fix": "표 위에 준비물(새 오버그립, 가위, 마감 테이프, 수건)을 한 줄로 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "감는 법",
+          "reason": "오버그립을 여러 겹 겹쳐 감는 경우나 기본 그립 상태 점검 방법(프로크스의 '자국·해짐')을 20분 루틴 안에서 어떻게 확인할지 연결하지 않았습니다.",
+          "fix": "0~3분 상태 보기 단계에 '오버그립을 벗겼을 때 기본 그립에 해짐이 있는지'를 확인 항목으로 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "감는 법·FAQ 3",
+          "reason": "'손잡이와 관계없이'의 '손잡이'가 라켓 손잡이(handle)로 읽혀 '어느 손잡이든'처럼 혼동됩니다. 같은 글에서 '손잡이'를 handle 의미로 계속 쓰기 때문입니다.",
+          "fix": "'오른손잡이·왼손잡이 구분 없이'처럼 분명한 표현을 쓰거나, 위 facts 수정대로 문장을 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-grip-overgrip",
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "교체 신호 4가지",
+            "흡수형·접착형",
+            "주기 숫자 없이 Regularly changing"
+          ]
+        },
+        {
+          "id": "head-overgrip",
+          "url": "https://www.head.com/rs/stories/how-to-change-your-tennis-overgrip",
+          "official": false,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "닳고 지치고 흡수력을 잃으면 교체, 보고 만져 보면 앎, 아주 높은 수준이 아니면 매 경기 전 교체 불필요",
+            "기본 그립 유지, 아래에서 시작, 작고 고른 겹침, 너무 세게 당기지 않기, 오른손잡이 시계·왼손잡이 반시계, 비스듬히 자르고 마감 테이프"
+          ]
+        },
+        {
+          "id": "wilson-overgrip",
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-change-your-tennis-overgrip",
+          "official": false,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "Updated September 19, 2023",
+            "아래에서 시작, 겹침 1/8~1/4인치, 주름 없게 당김, from left to right(왼손잡이 언급 없음)",
+            "주 횟수만큼 월 교체, 주 2회면 at least twice a month"
+          ]
+        },
+        {
+          "id": "usta-ad-inbox",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "프로크스(Fromuth Tennis) 2021-06: 대부분 충분히 자주 바꾸지 않음, 주 1회 1시간이면 월 1회, 주 여러 번이면 1~2주, 기본 그립은 자국·해짐이면 교체, warmer climates 더 자주",
+            "2021-05: 두 시간~한 달, 플로리다 vs 뉴욕, 로진·끈적이 수건은 수명을 늘리지 않음",
+            "자이서 2021-11: 손목밴드, 팔에서 흐르는 땀"
+          ]
+        },
+        {
+          "id": "aaos-tennis-injury-prevention",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "3~5분 몸 데우기, 30초 스트레칭, 물집 예방 위해 손잡이 자주 말리기"
+          ]
+        },
+        {
+          "id": "nhs-blisters",
+          "url": "https://www.nhs.uk/conditions/blisters/",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "터뜨리지 않기·껍질 벗기지 않기·씻어 두드려 말리기·부드러운 반창고, 원인 장비는 나을 때까지 쓰지 않기",
+            "111 목록 6개",
+            "검토일 2023-11-22"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-097-tennis-shoe-outsole-twenty-min-routine",
+      "contentHash": "d8a240c9482d9de04d1ea4fe5f5efcce6c2d06576b6e5f91771902d5cf190d64",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "AAOS 운동화 안내의 10가지 맞춤 팁 중 신어 보며 다시 확인할 7가지와 사는 단계 3가지를 정확히 나눴고, 1/2인치(약 1.3cm) 환산도 맞습니다.",
+        "AAOS의 '발목 부상 예방을 위한 지지력 있는 테니스화' 문구를 옮기면서 '신발로 부상을 막는다고 보장하지 않는다'고 명시해 부상 예방 약속을 피했습니다.",
+        "ASICS(2022-01-08)·HEAD·LTA의 표면별 밑창 설명을 원문과 일치하게 옮기고 특정 모델·브랜드를 권하지 않았으며, 인조잔디 밑창은 출처가 없다고 정직하게 밝혔습니다.",
+        "NHS 물집 예방('물집이 자주 생기면 새 신발은 편해질 때까지 짧게')의 적용 범위를 정확히 밝혔고, NHS 염좌 PRICE·회복 기간·111·999/A&E·운전 금지 목록이 원문과 일치합니다.",
+        "AAOS 러닝화 교체 거리 기준을 테니스화에 끌어오지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "밑창이 오늘 코트에 맞는지 표(클레이 행)",
+          "reason": "'클레이용 밑창은 하드코트화만큼 내구성이 높지 않아 하드 코트에서 신으면 빨리 닳을 수 있음'은 HEAD만의 설명인데 행 안에 출처 표기가 없고 출처 칸이 'ASICS, HEAD, LTA'로 묶여 있어 세 곳 모두의 설명처럼 읽힙니다.",
+          "fix": "해당 문장 끝에 '(HEAD)'를 붙이세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "밑창이 오늘 코트에 맞는지",
+          "reason": "표면별 밑창 설명의 근거 셋 중 둘이 제조사 페이지(ASICS 영국 2022-01-08, HEAD 작성일 없음)이고, 협회 자료(LTA)는 신발에 관해 두 문장뿐입니다.",
+          "fix": "현재의 '제조사·협회의 일반 설명이며 성능 보증이 아님' 표기를 유지하고, 가능하면 ITF·협회의 코트 표면 자료를 하나 더 보강하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "밑창이 오늘 코트에 맞는지·FAQ 2",
+          "reason": "국내에서 흔한 모래 인조잔디(옴니) 코트에 대한 밑창 안내가 없고(출처 부재를 정직하게 밝힘), FAQ 2는 HEAD의 '두 켤레 갖추기' 제조사 권유가 답의 중심이 되어 독자 행동 기준으로는 약합니다.",
+          "fix": "FAQ 2에 '하드 코트에서 클레이화를 신으면 밑창이 빨리 닳을 수 있으니 마모를 aw-028 기록법으로 확인하라'는 관찰 기준을 먼저 두고, HEAD의 두 켤레 제안은 '제조사 제안'으로 뒤에 두세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "20분 예시·다음 연습부터",
+          "reason": "첫날 이후 밑창 상태를 언제 어떻게 다시 보는지(예: 몇 번 신은 뒤 마모 위치 확인)와 연결이 약하고, 링크한 마모 기록 글로 넘기는 문장도 없습니다.",
+          "fix": "'다음 연습부터'에 밑창 마모 확인은 aw-028 글의 방법으로 이어 가라는 한 문장을 넣으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "물집이나 발목 통증이 생기면",
+          "reason": "NHS 염좌 안내를 한 문단에 PRICE·회피 사항·회복 기간까지 몰아 써서 문장이 길고 촘촘합니다.",
+          "fix": "PRICE 다섯 단계를 목록으로 나누세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-athletic-shoes",
+          "url": "https://www.orthoinfo.org/en/staying-healthy/athletic-shoes/",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "10가지 맞춤 팁(하루 끝, 같은 종류 양말, 힐 카운터, 1/2인치, 토박스, 끈, 양쪽·평평한 곳 확인 등)",
+            "코트화에 테니스화 포함",
+            "교체 거리는 러닝화 항목에만 있음"
+          ]
+        },
+        {
+          "id": "aaos-tennis-injury-prevention",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "지지력 있는 테니스화로 발목 부상 예방, 양말 두 켤레나 패드 양말",
+            "3~5분 몸 데우기, 30초 스트레칭"
+          ]
+        },
+        {
+          "id": "asics-tennis-shoes",
+          "url": "https://www.asics.com/gb/en-gb/tennis-advice/guide-to-tennis-shoes/",
+          "official": false,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "2022-01-08",
+            "하드: 질긴 밑창, 클레이: 홈에서 흙이 빠지고 자국 없음·튼튼한 옆면, 잔디: 평평한 밑창·접지",
+            "인조잔디 언급 없음"
+          ]
+        },
+        {
+          "id": "head-clay-shoes",
+          "url": "https://www.head.com/en/tennis/all-about-tennis/everything-you-need-to-know-about-clay-court-tennis-shoes",
+          "official": false,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "헤링본 경향·흙이 잘 떨어짐, 라켓으로 밑창 두드리기, 하드 코트에서 덜 질김, 두 표면이면 두 켤레"
+          ]
+        },
+        {
+          "id": "lta-court-surfaces",
+          "url": "https://prod.lta.org.uk/play/tennis-tips-and-techniques/hard-clay-grass-and-astroturf-tennis-court-surface-guide/",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "클레이용 더 큰 헤링본, 잔디용 돌기(pimples)",
+            "하드 코트는 클레이·잔디·인조잔디보다 접지가 좋아 밀어내고 방향 바꾸기 쉬움",
+            "인조잔디용 신발 언급 없음"
+          ]
+        },
+        {
+          "id": "nhs-blisters",
+          "url": "https://www.nhs.uk/conditions/blisters/",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "'물집이 자주 생기면' 새 신발은 편해질 때까지 짧게",
+            "처치 해야 할 일/하지 말 일, 111 목록"
+          ]
+        },
+        {
+          "id": "nhs-sprains-strains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-14T16:30:00+09:00",
+          "claims": [
+            "첫 2~3일 PRICE, 얼음 최대 20분 2~3시간마다, 열·술·마사지 피하기",
+            "2주 후 대부분 나아짐, 격한 운동 최대 8주 피하기",
+            "111 목록 6개, 999/A&E 목록 4개, A&E에 직접 운전하지 말 것",
+            "검토일 2024-04-23"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-14T16:30:00+09:00",
+  "postReviewEdits": [
+    {
+      "route": "/blog/aw2-082-hybrid-string-setup-twenty-min-routine",
+      "change": "검수자 지적대로 요약과 강조 문구의 'USTA 스트링 담당자'를 원문 직함인 'USTA 내셔널 캠퍼스 라켓 바(프로숍) 운영 매니저'로 바꿈",
+      "note": "점수와 감점은 그대로 둠"
+    },
+    {
+      "route": "/blog/aw2-092-overgrip-replacement-cue-twenty-min-routine",
+      "change": "검수자 지적대로 윌슨 감는 방향을 '왼쪽에서 오른쪽, 왼손잡이 설명은 따로 없음'으로, 교체 주기 표를 '한 달에 적어도 2번'과 '더운 지역(예: 플로리다)'로 원문에 맞춤",
+      "note": "점수와 감점은 그대로 둠"
+    },
+    {
+      "route": "/blog/aw2-097-tennis-shoe-outsole-twenty-min-routine",
+      "change": "검수자 지적대로 표면 표의 클레이 밑창 내구성 문장에 출처(HEAD) 표시를 붙임",
+      "note": "점수와 감점은 그대로 둠"
+    }
+  ]
+}
