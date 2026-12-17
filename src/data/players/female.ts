@@ -3255,60 +3255,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "One-handed",
     longBio:
-      "WTA 투어에서 보기 드문 원핸드 백핸드 구사자. 우아한 폼과 클래식한 테니스 스타일로 주목받는 프랑스의 유망주입니다.",
-    detailedProfile: {
-      oneLineSummary:
-        'WTA 투어의 희귀종 "원핸드 백핸더", 프랑스의 우아함을 담은 테니스.',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🦢 "클래식의 부활"</div>
-                    <p>여자 테니스에서 거의 멸종 위기인 <strong>'원핸드 백핸드'</strong>를 구사하는 젊은 선수입니다. 쥐스틴 에넹, 아멜리에 모레스모를 연상시키는 우아한 폼과 슬라이스 활용 능력으로 "테니스의 낭만"을 보여줍니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"클래식 & 버라이어티"</strong></p>
-                <p>파워보다는 회전과 코스를 이용합니다. 특히 클레이 코트에서 강점을 보입니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>백핸드:</strong> 원핸드 백핸드를 사용하며, 깊은 슬라이스와 강한 탑스핀 드라이브를 섞어 씁니다.</li>
-                    <li><strong>포핸드:</strong> 헤비 탑스핀이 많이 걸려 바운드가 높게 튑니다.</li>
-                    <li><strong>서브:</strong> 킥 서브를 즐겨 사용합니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "기술 (Technique)", score: 9.5, description: "희소성." },
-        { name: "우아함 (Elegance)", score: 10, description: "클래식함." },
-        { name: "클레이 (Clay)", score: 9, description: "선호함." },
-        { name: "파워 (Power)", score: 6.5, description: "약한 편." },
-        { name: "스피드 (Speed)", score: 7, description: "보통." },
-        { name: "서브 (Serve)", score: 7, description: "킥 서브." },
-      ],
-      growthStory: `
-                <p>프랑스 니스 출신입니다. 어릴 때부터 아멜리에 모레스모(전 세계 1위, 원핸드 백핸더)를 보며 꿈을 키웠습니다. 2019년 16세의 나이로 프랑스 오픈 본선에서 승리하며 혜성처럼 등장했습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2022 프랑스 오픈 1회전 vs 바르보라 크레이치코바",
-        date: "2022. 05. 23",
-        description:
-          "디펜딩 챔피언 격파. 전년도 우승자이자 세계 2위인 크레이치코바를 상대로 홈 관중의 열광적인 응원 속에 역전승을 거두는 대이변을 만들었습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎨 "예술 점수 100점"</div>
-                    <p>백핸드 칠 때의 폼이 너무 아름다워서, 승패와 상관없이 그녀의 경기를 찾아보는 팬들이 많습니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"Top 50 안착"</strong></p>
-                <p>2024년 6월 노팅엄 오픈 4강에 오르는 등 클레이 외의 코트에서도 적응력을 높이고 있습니다. 꾸준히 50위권을 유지 중입니다.</p>
-            `,
-      faq: [
-        {
-          question: "왜 원핸드를 쓰나요?",
-          answer:
-            "어릴 때 로저 페더러의 경기를 보고 반해서 따라 하기 시작했다고 합니다.",
-        },
-      ],
-    },
+      "프랑스 니스 출신의 WTA 선수입니다. 2002년 9월 1일생 오른손잡이로 원핸드 백핸드를 써 왔고, 2026년 몬테레이에서 첫 WTA 투어 단식 우승, 롤랑가로스 16강, 9월 14일 최고 랭킹 30위를 기록했습니다.",
+    detailedProfile: {"oneLineSummary":"프랑스 니스 출신 WTA 선수로, 2026년 몬테레이에서 첫 WTA 투어 단식 우승을 거뒀습니다.","whyNotable":"<p>디안 파리(Diane Parry)는 2002년 9월 1일 프랑스 니스에서 태어난 오른손잡이 선수입니다. <a href=\"https://www.wtatennis.com/players/327077/name\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 17일 확인)에 따르면 2026년 WTA 500 몬테레이에서 메르텐스를 결승에서 꺾고 첫 WTA 투어 단식 타이틀을 땄고, 2026년 9월 14일 단식 최고 랭킹 30위를 기록했습니다.</p><table><caption>WTA 공식 프로필에 적힌 그랜드슬램 최고 성적 (2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2024</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>16강(4회전)</td><td>2026</td></tr><tr><th scope=\"row\">윔블던</th><td>3회전(예선 통과)</td><td>2025</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2025</td></tr></tbody></table>","playStyle":"<p>파리는 원핸드 백핸드로 알려진 선수입니다. <a href=\"https://www.wtatennis.com/news/4025815/parry\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사(2024년 5월 22일)</a>에 따르면 처음에는 투핸드로 배웠지만, 12세 때 원핸드를 치던 코치 발레리 베르네-르 드로프의 권유로 한 손 백핸드로 바꿨습니다.</p><p>다만 <a href=\"https://www.wtatennis.com/news/4511680/parry-stuns-anisimova-at-roland-garros-to-break-grand-slam-third-round-jinx\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사(2026년 5월 30일)</a>는 파리가 최근 투핸드 백핸드를 더했고, 본인은 아직 적응 중이라고 전합니다. 파리는 상대 서브 유형과 조건에 따라 리턴에서 투핸드를 쓴다고 말했습니다. 즉 2026년 기준으로는 기본은 원핸드, 상황에 따라 투핸드를 섞는다고 보는 것이 정확합니다(편집부 정리).</p>","growthStory":"<p><a href=\"https://www.wtatennis.com/players/327077/name\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 프로필</a>에 따르면 파리는 2017년 르아브르의 W15 ITF 대회에서 프로 데뷔했고, 2018년 롤랑가로스에서 처음 그랜드슬램 예선에 나섰습니다. 2019년 롤랑가로스에서 투어 본선에 처음 나서 2회전까지 올랐습니다. <a href=\"https://www.wtatennis.com/news/4025815/parry\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>에서 파리는 쥐스틴 에넹, 아멜리 모레스모, 로저 페더러의 경기를 보며 자랐다고 말했습니다. 프로필의 코치는 토마스 회그스테트와 쥘리 쿠앵입니다.</p>","signatureMatch":{"title":"2026 롤랑가로스 3회전 vs 어맨다 아니시모바","date":"2026년 5월 30일 기사","description":"6-3, 4-6, 7-6으로 이겨 처음으로 그랜드슬램 16강에 올랐습니다. 2022년 롤랑가로스 1회전에서는 디펜딩 챔피언 크레이치코바를 꺾은 기록도 있습니다.","sourceUrl":"https://www.wtatennis.com/news/4511680/parry-stuns-anisimova-at-roland-garros-to-break-grand-slam-third-round-jinx"},"fanAppeal":"<p>여자 투어에서 원핸드 백핸드를 쓰는 선수는 많지 않아, 한 손 백핸드를 연습하는 동호인이라면 파리의 경기를 참고 자료로 볼 만합니다. 다만 본인도 2026년에는 리턴에서 투핸드를 섞고 있다고 말했으니, 어느 쪽 백핸드를 썼는지 확인하며 보면 좋습니다(편집부 정리). 2023년 로잔 복식 우승은 <a href=\"/players/anna-bondar\">안나 본다르</a>와 함께 거뒀습니다.</p>","recentForm":"<p><a href=\"https://www.wtatennis.com/players/327077/name\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>(2026년 12월 17일 확인) 기준 단식 랭킹은 34위, 최고 랭킹은 2026년 9월 14일의 30위입니다. 2026년에는 몬테레이 우승과 롤랑가로스 16강을 기록했습니다.</p><p>프로필 사진 옆에 'Inactive' 표시가 보이지만 페이지는 그 의미를 설명하지 않고 은퇴 발표도 없어, 이 페이지는 은퇴로 보지 않습니다.</p>","faq":[{"question":"디안 파리는 지금도 원핸드 백핸드를 쓰나요?","answer":"기본은 원핸드입니다. 다만 2026년 5월 30일 WTA 기사에 따르면 최근 투핸드 백핸드를 더해 상대 서브와 조건에 따라 리턴 등에서 섞어 쓰고 있고, 본인은 아직 적응 중이라고 말했습니다."},{"question":"왜 원핸드 백핸드를 치게 됐나요?","answer":"2024년 5월 22일 WTA 기사에 따르면 처음엔 투핸드로 배웠지만 12세 때 원핸드를 치던 코치의 권유로 바꿨습니다. 에넹, 모레스모, 페더러의 경기를 보며 자랐다고도 말했습니다."},{"question":"WTA 투어 단식 우승이 있나요?","answer":"2026년 WTA 500 몬테레이에서 메르텐스를 결승에서 꺾고 첫 WTA 투어 단식 우승을 했습니다(WTA 공식 프로필 기준)."}]},
   },
   "clara-burel": {
     name: "클라라 뷔렐",
@@ -3319,59 +3267,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "프랑스의 영 건. 주니어 세계 1위 출신으로, 안정적인 경기 운영과 영리한 플레이로 성인 무대에서도 두각을 나타내고 있습니다.",
-    detailedProfile: {
-      oneLineSummary: '주니어 세계 1위 출신, 작지만 매운 "프랑스 차세대 기수".',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">👶 "주니어 랭킹 1위"</div>
-                    <p>2018년 주니어 세계 랭킹 1위를 기록했던 특급 유망주 출신입니다. 2020년 롤랑가로스에서 19세의 나이로 3회전에 진출하며 성인 무대 신고식을 치렀습니다. 작은 체구지만 영리한 경기 운영이 돋보입니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"전술적인 카운터 펀처"</strong></p>
-                <p>힘으로 맞불을 놓기보다는 상대의 템포를 뺏고 코트를 넓게 사용합니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>드롭샷:</strong> 기가 막힌 타이밍에 드롭샷을 구사합니다.</li>
-                    <li><strong>백핸드:</strong> 안정적이고 실수가 적습니다.</li>
-                    <li><strong>서브:</strong> 키(176cm)에 비해 서브 파워는 다소 아쉽지만 코석 공략이 좋습니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "전술 (Tactics)", score: 9, description: "영리함." },
-        { name: "잠재력 (Potential)", score: 8.5, description: "성장 중." },
-        { name: "이동 (Movement)", score: 8.5, description: "빠름." },
-        { name: "파워 (Power)", score: 6.5, description: "보완 필요." },
-        { name: "멘탈 (Mental)", score: 7.5, description: "침착함." },
-        { name: "서브 (Serve)", score: 6, description: "더블 폴트 주의." },
-      ],
-      growthStory: `
-                <p>프랑스 렌 출신입니다. 주니어 시절 유스 올림픽 은메달, US 오픈 주니어 준우승 등 화려한 성적을 냈습니다. 프로 전향 후 손목 부상으로 고전했으나 잘 극복했습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2024 호주 오픈 2회전 vs 제시카 페굴라",
-        date: "2024. 01. 18",
-        description:
-          "거물 사냥. 세계 랭킹 5위 제시카 페굴라를 2-0(6-4, 6-2)으로 완파하며 생애 최고의 승리를 거뒀습니다. 수비와 역습이 완벽했습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇫🇷 "프랑스의 희망"</div>
-                    <p>가르시아, 파리와 함께 프랑스 테니스의 미래를 짊어질 재목으로 기대를 한 몸에 받고 있습니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"Top 50 진입"</strong></p>
-                <p>페굴라를 꺾은 기세를 몰아 랭킹을 40위권까지 끌어올렸습니다. 투어 결승에도 두 차례(로잔 등) 진출했습니다.</p>
-            `,
-      faq: [
-        {
-          question: "좋아하는 코트는?",
-          answer:
-            "주니어 시절에는 하드 코트 성적이 좋았으나, 프로에서는 클레이 코트에서도 강한 모습을 보입니다.",
-        },
-      ],
-    },
+      "프랑스의 WTA 선수 클라라 뷔렐. 2001년 3월 24일 렌 출생, 키 1.76m, 오른손잡이. 2018년 주니어 세계 1위, 2024년 6월 커리어 최고 42위, 메이저 최고 성적은 3회전.",
+    detailedProfile: {"oneLineSummary":"2018년 주니어 세계 1위에 올랐던 프랑스 선수로, 2024년 6월 커리어 최고 단식 42위를 기록했습니다.","whyNotable":"<p>클라라 뷔렐(Clara Burel)은 프랑스의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/325320/clara-burel\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2001년 3월 24일 프랑스 렌에서 태어났고, 키는 1.76m, 오른손잡이입니다. 6살에 테니스를 시작했고, 좋아하는 코트는 하드코트, 좋아하는 샷은 포핸드라고 프로필에 적혀 있습니다.</p><p>주니어 시절 기록이 뚜렷합니다. 같은 프로필에 따르면 2018년 호주오픈과 US오픈 주니어 결승에 올랐고, 2018년 부에노스아이레스 유스올림픽에서 은메달을 땄으며, 2018년 10월 29일 주니어 세계 1위가 됐습니다.</p><p>성인 무대에서는 2024년 6월 커리어 최고 단식 42위에 올랐습니다(WTA 프로필 경력 요약). 순위는 매주 바뀌므로 현재 순위는 WTA 공식 프로필에서 확인하세요. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>WTA 공식 프로필은 뷔렐의 경기 방식을 따로 평가하지 않고, 본인이 꼽은 좋아하는 샷이 포핸드, 좋아하는 코트가 하드코트라는 점만 적고 있습니다. 이 페이지는 그 이상의 스타일 평가나 능력치 점수를 싣지 않았습니다.</p><h3>경기를 볼 때 확인할 질문(편집부 정리)</h3><ul><li>첫 서브가 들어간 포인트와 세컨드 서브 포인트에서 랠리 길이가 어떻게 달라지는가?</li><li>먼저 공격을 시작하는 공은 포핸드인가, 백핸드인가?</li><li>한 세트를 내준 뒤 2세트 첫 게임들에서 경기 방식을 바꾸는가?</li></ul><p>위 질문은 관전 기록을 위한 편집부 제안이며, 이 선수의 기술을 분석한 결과가 아닙니다.</p>","growthStory":"<p><a href=\"https://www.wtatennis.com/players/325320/clara-burel\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에 따르면 뷔렐은 2019년 5월 손목 수술을 받았습니다. 2020년 롤랑가로스에서는 와일드카드로 3회전에 올랐습니다. 프로필은 WTA 125 단식 우승 세 번(2023년 앙제, 2026년 발렌시아, 2026년 리스본)을 기록하고 있으며, WTA 투어 단식 타이틀은 0으로 표시합니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"뷔렐 메이저 대회 최고 성적\" tabindex=\"0\"><table><caption>클라라 뷔렐 메이저 대회 단식 최고 성적(WTA 공식 기록 페이지, 2026년 12월 17일 갱신본)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2024년(오세안 도댕에게 패)</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2020년(와일드카드)</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2021년, 2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2022년, 2023년(두 번 모두 아리나 사발렌카에게 패)</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/325320/clara-burel/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(메이저 대회별 연도 성적)</a>, 패배 상대는 WTA 공식 프로필 경력 요약.</p>","signatureMatch":{"title":"2024년 호주오픈 3회전 진출","date":"2024","description":"WTA 공식 기록에 나오는 호주오픈 최고 성적입니다. 3회전에서 같은 프랑스의 오세안 도댕에게 졌습니다.","sourceUrl":"https://www.wtatennis.com/players/325320/clara-burel/record"},"fanAppeal":"<p>주니어 세계 1위와 유스올림픽 은메달을 거쳐 성인 무대로 올라온 과정, 손목 수술 뒤의 복귀, 2026년 WTA 125 대회 두 차례 우승까지 경력의 굴곡을 공식 기록으로 따라갈 수 있는 선수입니다(편집부 정리).</p>","recentForm":"<p>2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/325320/clara-burel\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 2026년 발렌시아와 리스본 WTA 125 대회 우승을 기록합니다. <a href=\"https://www.wtatennis.com/players/325320/clara-burel/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록</a>에서 2026년 메이저 본선 출전은 롤랑가로스 1회전 한 번입니다. 공식 프로필에 은퇴나 휴식 발표는 없어 현역 선수로 표기했습니다.</p>","faq":[{"question":"클라라 뷔렐의 메이저 대회 최고 성적은?","answer":"WTA 공식 기록 기준 호주오픈 3회전(2024), 롤랑가로스 3회전(2020), 윔블던 2회전(2021, 2024), US오픈 3회전(2022, 2023)입니다."},{"question":"주니어 시절 기록은?","answer":"WTA 공식 프로필에 따르면 2018년 호주오픈과 US오픈 주니어 결승에 올랐고, 2018년 유스올림픽 은메달을 땄으며, 2018년 10월 29일 주니어 세계 1위가 됐습니다."},{"question":"커리어 최고 순위는?","answer":"WTA 공식 프로필 경력 요약에 따르면 2024년 6월 단식 42위입니다. 현재 순위는 매주 바뀌므로 공식 프로필에서 확인하세요."}]},
   },
   "varvara-gracheva": {
     name: "바르바라 그라체바",
@@ -3761,66 +3658,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "클라라 타우손는 덴마크 출신의 여자 프로 테니스 선수다. WTA에서 파워 테니스의 존재감을 보여주는 선수다. 강한 볼 스피드와 직선적인 선공을 앞세워 투어 무대에서 경쟁력을 넓혀가고 있다.",
-    detailedProfile: {
-      oneLineSummary:
-        "덴마크 출신의 여자 프로 선수로, 강한 볼 스피드와 직선적인 선공이 돋보이는 투어 자원이다.",
-      whyNotable: `<p>클라라 타우손는 WTA에서 파워 테니스의 존재감을 보여주는 선수다. 폭발적인 하이라이트 한 장면만으로 설명되기보다, 자신의 장점을 반복 가능한 패턴으로 연결해 경기의 흐름을 만들어 간다는 점에서 가치가 크다.</p>`,
-      playStyle: `<p>클라라 타우손의 플레이는 강한 볼 스피드와 직선적인 선공을 앞세운 전개로 정리할 수 있다. 오른손 플레이어답게 코스 선택과 타점 조절이 분명하며, 서브 이후 첫 두세 번의 볼 교환에서 주도권을 잡는 장면이 자주 나온다.</p>`,
-      growthStory: `<p>클라라 타우손는 투어 레벨 경험을 쌓으면서 경기 운영의 완성도를 끌어올리는 단계에 있다. 단기적인 이변보다 시즌 전체를 통해 랭킹과 매치 경쟁력을 높여 가는 성장 곡선이 더 중요한 선수다.</p>`,
-      signatureMatch: {
-        title: "2024 실내 하드코트 강타전",
-        date: "2024",
-        description:
-          "강한 초구와 빠른 전환으로 코트를 짧게 쓰며 화력을 증명한 경기였다.",
-      },
-      hexagonStats: [
-        {
-          name: "서브",
-          score: 8.3,
-          description: "첫 서브의 안정감과 무료 포인트 생산력.",
-        },
-        {
-          name: "포핸드",
-          score: 8.5,
-          description: "주도권을 잡는 핵심 공격 수단.",
-        },
-        {
-          name: "백핸드",
-          score: 8.0,
-          description: "랠리 균형과 방향 전환 완성도.",
-        },
-        {
-          name: "움직임",
-          score: 7.3,
-          description: "코트 커버와 타점 진입 속도.",
-        },
-        {
-          name: "리턴",
-          score: 7.5,
-          description: "상대 서브를 중립 이상으로 돌려놓는 능력.",
-        },
-        {
-          name: "멘탈",
-          score: 7.8,
-          description: "접전 상황에서의 선택과 집중력.",
-        },
-      ],
-      fanAppeal: `<p>파워 히팅이 분명해서 공격 성향 WTA 경기를 선호하는 팬에게 매력이 크다.</p>`,
-      recentForm: `<p>최근 흐름에서는 랠리 안정감과 패턴 선택의 일관성이 핵심 지표다. 일정이 누적되는 구간에서 기본기가 유지되면 상위권 선수와의 경기에서도 충분히 변수로 작용할 수 있다.</p>`,
-      faq: [
-        {
-          question: "클라라 타우손의 가장 큰 강점은 무엇인가요?",
-          answer:
-            "강한 볼 스피드와 직선적인 선공이 가장 큰 강점이다. 무리한 변칙보다 자신이 잘하는 전개를 반복해 상대를 흔드는 방식에서 강점이 분명하다.",
-        },
-        {
-          question: "클라라 타우손를 볼 때 체크할 포인트는 무엇인가요?",
-          answer:
-            "오른손 플레이어로서의 코스 선택, 서브 다음 볼의 연결, 그리고 위기 상황에서도 템포를 유지하는지를 보면 이 선수의 경기 수준을 빠르게 파악할 수 있다.",
-        },
-      ],
-    },
+      "클라라 타우손은 덴마크의 WTA 선수다. 2002년 12월 21일 코펜하겐에서 태어났고, 2019년 호주오픈 주니어 단식에서 우승했다. 2021년 리옹·룩셈부르크, 2025년 오클랜드에서 WTA 단식 우승을 했고, 2025년 두바이 WTA 1000 결승에 올랐다.",
+    detailedProfile: {"oneLineSummary":"덴마크의 WTA 선수로, 2019 호주오픈 주니어 우승과 WTA 단식 3회 우승 기록을 가졌다. 2025년 두바이 WTA 1000 결승에 올랐다.","whyNotable":"<p>클라라 타우손(Clara Tauson)은 덴마크 국적의 WTA 선수다. <a href=\"https://www.wtatennis.com/players/327793/clara-tauson\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2002년 12월 21일 덴마크 코펜하겐에서 태어났고, 키는 1.82m, 오른손잡이다.</p><p>프로필의 경력 요약에서 확인되는 주요 기록은 다음과 같다.</p><ul><li>2019년 호주오픈 여자 주니어 단식 우승(결승 상대 레일라 페르난데스)</li><li>WTA 단식 우승 3회: 2021년 리옹·룩셈부르크, 2025년 오클랜드</li><li>2025년 두바이에서 첫 WTA 1000 결승 진출</li><li>그랜드슬램 최고 성적: 2024년 롤랑가로스 16강</li></ul><p>2026년 12월 기준 WTA 공식 프로필은 단식 순위를 56위, 커리어 최고 순위를 12위로 표기한다. 프로필은 2025년을 연말 순위 12위(당시 커리어 최고)로 마쳤다고 적고 있다. 순위는 매주 바뀌므로 경기 전에 프로필에서 다시 확인하자.</p>","playStyle":"<p>WTA 공식 프로필은 타우손의 경기 방식을 수치나 평가로 설명하지 않는다. 그래서 이 페이지는 타우손의 능력치 점수나 구속 같은 수치를 싣지 않는다. 확인된 사실은 오른손잡이라는 점, 그리고 하드코트 대회(오클랜드, 두바이)와 실내 대회(리옹, 룩셈부르크)에서 결과를 냈다는 점이다(<a href=\"https://www.wtatennis.com/players/327793/clara-tauson\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>).</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>첫 두세 번의 볼에서 누가 먼저 코트 안쪽으로 들어오는가?</li><li>세트를 먼저 내준 뒤 랠리 길이나 코스 선택이 달라지는가?</li><li>동호회 경기라면, 내가 이긴 포인트가 몇 번째 볼에서 끝났는지 기록해 보면 내 경기 흐름을 보는 데 도움이 된다.</li></ul><p>위 질문은 관전과 기록을 위한 편집부 제안이며, 선수의 기술을 분석한 결과가 아니다.</p>","growthStory":"<table><caption>클라라 타우손 주요 기록(2026년 12월 WTA 공식 프로필 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">WTA 공식 프로필에 적힌 기록</th></tr></thead><tbody><tr><th scope=\"row\">2019년</th><td>호주오픈 주니어 단식 우승(결승 레일라 페르난데스)</td></tr><tr><th scope=\"row\">2020년</th><td>롤랑가로스 예선 통과, 2회전</td></tr><tr><th scope=\"row\">2021년</th><td>리옹·룩셈부르크에서 WTA 단식 우승, 시카고 WTA 125 우승</td></tr><tr><th scope=\"row\">2023년</th><td>롤랑가로스 예선 통과, 3회전</td></tr><tr><th scope=\"row\">2024년</th><td>롤랑가로스 16강(본인 그랜드슬램 최고 성적)</td></tr><tr><th scope=\"row\">2025년</th><td>오클랜드 우승(2021년 이후 첫 투어 우승), 두바이 WTA 1000 준우승, 연말 순위 12위</td></tr><tr><th scope=\"row\">2026년</th><td>아부다비·아테네 4강</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/327793/clara-tauson\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>. 프로필에 실린 그랜드슬램 기록은 롤랑가로스뿐이어서 다른 메이저 대회 성적은 적지 않았다.</p>","signatureMatch":{"title":"2025 두바이 WTA 1000 결승 진출","date":"2025","description":"WTA 공식 프로필에 따르면 타우손은 2025년 두바이에서 커리어 첫 WTA 1000 결승에 올랐다. 같은 해 오클랜드에서 2021년 이후 첫 투어 우승도 했다.","sourceUrl":"https://www.wtatennis.com/players/327793/clara-tauson"},"fanAppeal":"<p>주니어 메이저 우승자가 투어에서 어떻게 자리를 잡아 가는지 따라가 보고 싶은 팬에게 볼거리가 있는 선수다. 2021년 첫 우승, 2025년 WTA 1000 결승처럼 기록이 시기별로 분명하게 남아 있어 흐름을 따라가기 쉽다(편집부 정리).</p>","recentForm":"<p>2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/327793/clara-tauson\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 2026년 하이라이트로 아부다비와 아테네 4강을 꼽고, 현재 단식 순위를 56위로 표기한다. 2025년 연말 12위보다 낮은 위치다. 최신 순위와 경기 결과는 프로필의 경기 기록 탭에서 확인하자.</p>","faq":[{"question":"클라라 타우손은 그랜드슬램에서 어디까지 올라갔나요?","answer":"WTA 공식 프로필 기준 그랜드슬램 단식 최고 성적은 2024년 롤랑가로스 16강입니다. 주니어 시절인 2019년에는 호주오픈 여자 주니어 단식에서 우승했습니다."},{"question":"클라라 타우손은 WTA 단식 우승이 몇 번인가요?","answer":"WTA 공식 프로필 경력 요약에는 2021년 리옹, 2021년 룩셈부르크, 2025년 오클랜드까지 WTA 단식 우승 3회가 적혀 있습니다(2026년 12월 확인). 이와 별도로 2021년 시카고 WTA 125 우승이 있습니다."},{"question":"현재 순위는 몇 위인가요?","answer":"2026년 12월 기준 WTA 공식 프로필은 단식 56위, 커리어 최고 12위로 표기합니다. 순위는 매주 바뀌므로 WTA 공식 프로필에서 최신 값을 확인하세요."}]},
   },
   "lulu-sun": {
     name: "룰루 선",
@@ -3974,66 +3813,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "애슐린 크루거는 미국 출신의 여자 프로 테니스 선수다. 미국 차세대 자원으로 꾸준히 거론되는 이름이다. 운동 능력과 파워가 살아 있는 현대적 공격형을 앞세워 투어 무대에서 경쟁력을 넓혀가고 있다.",
-    detailedProfile: {
-      oneLineSummary:
-        "미국 출신의 여자 프로 선수로, 운동 능력과 파워가 살아 있는 현대적 공격형이 돋보이는 투어 자원이다.",
-      whyNotable: `<p>애슐린 크루거는 미국 차세대 자원으로 꾸준히 거론되는 이름이다. 폭발적인 하이라이트 한 장면만으로 설명되기보다, 자신의 장점을 반복 가능한 패턴으로 연결해 경기의 흐름을 만들어 간다는 점에서 가치가 크다.</p>`,
-      playStyle: `<p>애슐린 크루거의 플레이는 운동 능력과 파워가 살아 있는 현대적 공격형을 앞세운 전개로 정리할 수 있다. 오른손 플레이어답게 코스 선택과 타점 조절이 분명하며, 서브 이후 첫 두세 번의 볼 교환에서 주도권을 잡는 장면이 자주 나온다.</p>`,
-      growthStory: `<p>애슐린 크루거는 투어 레벨 경험을 쌓으면서 경기 운영의 완성도를 끌어올리는 단계에 있다. 단기적인 이변보다 시즌 전체를 통해 랭킹과 매치 경쟁력을 높여 가는 성장 곡선이 더 중요한 선수다.</p>`,
-      signatureMatch: {
-        title: "2024 상위권 상대로 만든 업셋",
-        date: "2024",
-        description:
-          "강한 공과 적극적인 코트 포지션으로 상위 랭커를 흔들며 잠재력을 입증한 경기였다.",
-      },
-      hexagonStats: [
-        {
-          name: "서브",
-          score: 8.1,
-          description: "첫 서브의 안정감과 무료 포인트 생산력.",
-        },
-        {
-          name: "포핸드",
-          score: 8.2,
-          description: "주도권을 잡는 핵심 공격 수단.",
-        },
-        {
-          name: "백핸드",
-          score: 7.6,
-          description: "랠리 균형과 방향 전환 완성도.",
-        },
-        {
-          name: "움직임",
-          score: 7.8,
-          description: "코트 커버와 타점 진입 속도.",
-        },
-        {
-          name: "리턴",
-          score: 7.3,
-          description: "상대 서브를 중립 이상으로 돌려놓는 능력.",
-        },
-        {
-          name: "멘탈",
-          score: 7.7,
-          description: "접전 상황에서의 선택과 집중력.",
-        },
-      ],
-      fanAppeal: `<p>피지컬과 공격성이 분명해 차세대 파워 테니스 흐름을 보여주는 선수로 소비된다.</p>`,
-      recentForm: `<p>최근 흐름에서는 랠리 안정감과 패턴 선택의 일관성이 핵심 지표다. 일정이 누적되는 구간에서 기본기가 유지되면 상위권 선수와의 경기에서도 충분히 변수로 작용할 수 있다.</p>`,
-      faq: [
-        {
-          question: "애슐린 크루거의 가장 큰 강점은 무엇인가요?",
-          answer:
-            "운동 능력과 파워가 살아 있는 현대적 공격형이 가장 큰 강점이다. 무리한 변칙보다 자신이 잘하는 전개를 반복해 상대를 흔드는 방식에서 강점이 분명하다.",
-        },
-        {
-          question: "애슐린 크루거를 볼 때 체크할 포인트는 무엇인가요?",
-          answer:
-            "오른손 플레이어로서의 코스 선택, 서브 다음 볼의 연결, 그리고 위기 상황에서도 템포를 유지하는지를 보면 이 선수의 경기 수준을 빠르게 파악할 수 있다.",
-        },
-      ],
-    },
+      "애슐린 크루거는 미국의 WTA 선수다. 2004년 5월 7일 미주리주 스프링필드에서 태어났다. 2023년 오사카에서 첫 WTA 단식 우승을 했고, 2026년 윔블던 16강과 US오픈 여자 복식 준우승을 기록했다.",
+    detailedProfile: {"oneLineSummary":"미국의 WTA 선수로, 2023 오사카 단식 우승과 2026 윔블던 16강, 2026 US오픈 여자 복식 준우승 기록을 가졌다.","whyNotable":"<p>애슐린 크루거(Ashlyn Krueger)는 미국의 WTA 선수다. <a href=\"https://www.wtatennis.com/players/329409/ashlyn-krueger\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2004년 5월 7일 미주리주 스프링필드에서 태어났고, 키는 1.85m, 오른손잡이다.</p><ul><li>2023년 오사카에서 커리어 첫 WTA 단식 우승. 한 세트도 내주지 않았다.</li><li>2026년 윔블던에서 예선 통과 후 커리어 첫 그랜드슬램 16강.</li><li>2026년 US오픈 여자 복식 준우승(몽고메리와 조), 첫 그랜드슬램 결승.</li></ul><p>2026년 12월 기준 WTA 공식 프로필은 단식 순위를 41위, 커리어 최고 순위를 29위(2025년 7월 14일)로 표기한다. 순위는 매주 바뀌므로 경기 전에 다시 확인하자.</p>","playStyle":"<p>WTA 공식 프로필이 확인해 주는 것은 오른손잡이, 키 1.85m라는 신체 정보다(<a href=\"https://www.wtatennis.com/players/329409/ashlyn-krueger\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>). 이 페이지는 구속이나 능력치 점수처럼 공식 근거가 없는 수치는 싣지 않는다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>첫 두세 번의 볼에서 누가 먼저 코트 안쪽으로 들어오는가?</li><li>세트를 먼저 내준 뒤 랠리 길이나 코스 선택이 달라지는가?</li><li>동호회 경기라면, 내가 이긴 포인트가 몇 번째 볼에서 끝났는지 기록해 보면 내 경기 흐름을 보는 데 도움이 된다.</li></ul><p>위 질문은 관전과 기록을 위한 편집부 제안이며, 선수의 기술을 분석한 결과가 아니다.</p>","growthStory":"<table><caption>애슐린 크루거 주요 기록(2026년 12월 WTA 공식 프로필 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">WTA 공식 프로필에 적힌 기록</th></tr></thead><tbody><tr><th scope=\"row\">2023년</th><td>오사카 우승(커리어 첫 WTA 단식 우승, 무실세트), 가이바 WTA 125 우승</td></tr><tr><th scope=\"row\">2024년</th><td>US오픈 3회전(류드밀라 삼소노바에게 패), 찰스턴 복식 우승(슬론 스티븐스와 조)</td></tr><tr><th scope=\"row\">2025년</th><td>7월 14일 커리어 최고 29위</td></tr><tr><th scope=\"row\">2026년</th><td>오사카 준우승(결승 카테리나 시니아코바에게 패), 오스틴 4강, 일클리 WTA 125 우승, 윔블던 예선 통과 후 첫 그랜드슬램 16강, US오픈 복식 준우승(몽고메리와 조)</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/329409/ashlyn-krueger\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>. 프로필 경력 요약에 나온 그랜드슬램 단식 기록은 2024 US오픈 3회전과 2026 윔블던 16강이다.</p>","signatureMatch":{"title":"2023 오사카 우승","date":"2023","description":"WTA 공식 프로필에 따르면 크루거는 2023년 오사카에서 한 세트도 내주지 않고 커리어 첫 WTA 단식 우승을 했다.","sourceUrl":"https://www.wtatennis.com/players/329409/ashlyn-krueger"},"fanAppeal":"<p>단식과 복식을 함께 뛰며 두 종목 모두에서 그랜드슬램 기록을 쌓아 가는 미국 선수를 따라가고 싶은 팬에게 볼거리가 있다(편집부 정리).</p>","recentForm":"<p>2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/329409/ashlyn-krueger\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에 따르면 크루거는 2026년 오사카 준우승, 오스틴 4강, 일클리 WTA 125 우승, 윔블던 16강(예선 통과), US오픈 복식 준우승을 기록했다. 현재 단식 순위는 41위로 표기돼 있다.</p>","faq":[{"question":"애슐린 크루거의 그랜드슬램 최고 성적은?","answer":"WTA 공식 프로필 기준 단식은 2026년 윔블던 16강(예선 통과)입니다. 그 전 최고는 2024년 US오픈 3회전이었습니다. 복식에서는 2026년 US오픈 여자 복식 준우승이 있습니다."},{"question":"WTA 단식 우승이 있나요?","answer":"2023년 오사카에서 첫 WTA 단식 우승을 했습니다. 이와 별도로 2023년 가이바, 2026년 일클리 WTA 125 우승이 있습니다(WTA 공식 프로필, 2026년 12월 확인)."},{"question":"현재 순위는 몇 위인가요?","answer":"2026년 12월 기준 WTA 공식 프로필은 단식 41위, 커리어 최고 29위(2025년 7월 14일)로 표기합니다. 순위는 매주 바뀌므로 WTA 공식 프로필에서 최신 값을 확인하세요."}]},
   },
   "peyton-stearns": {
     name: "페이턴 스턴스",
@@ -4116,66 +3897,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "알리시아 파크스는 미국 출신의 여자 프로 테니스 선수다. 서비스 게임의 파괴력이 매우 눈에 띄는 유형이다. 강서브와 빠른 마무리를 앞세워 투어 무대에서 경쟁력을 넓혀가고 있다.",
-    detailedProfile: {
-      oneLineSummary:
-        "미국 출신의 여자 프로 선수로, 강서브와 빠른 마무리가 돋보이는 투어 자원이다.",
-      whyNotable: `<p>알리시아 파크스는 서비스 게임의 파괴력이 매우 눈에 띄는 유형이다. 폭발적인 하이라이트 한 장면만으로 설명되기보다, 자신의 장점을 반복 가능한 패턴으로 연결해 경기의 흐름을 만들어 간다는 점에서 가치가 크다.</p>`,
-      playStyle: `<p>알리시아 파크스의 플레이는 강서브와 빠른 마무리를 앞세운 전개로 정리할 수 있다. 오른손 플레이어답게 코스 선택과 타점 조절이 분명하며, 서브 이후 첫 두세 번의 볼 교환에서 주도권을 잡는 장면이 자주 나온다.</p>`,
-      growthStory: `<p>알리시아 파크스는 투어 레벨 경험을 쌓으면서 경기 운영의 완성도를 끌어올리는 단계에 있다. 단기적인 이변보다 시즌 전체를 통해 랭킹과 매치 경쟁력을 높여 가는 성장 곡선이 더 중요한 선수다.</p>`,
-      signatureMatch: {
-        title: "2024 서브 지배 경기",
-        date: "2024",
-        description:
-          "에이스와 첫 볼 마무리 비중이 높게 나오며 서비스 무기를 극대화한 경기로 남았다.",
-      },
-      hexagonStats: [
-        {
-          name: "서브",
-          score: 9.0,
-          description: "첫 서브의 안정감과 무료 포인트 생산력.",
-        },
-        {
-          name: "포핸드",
-          score: 8.0,
-          description: "주도권을 잡는 핵심 공격 수단.",
-        },
-        {
-          name: "백핸드",
-          score: 7.2,
-          description: "랠리 균형과 방향 전환 완성도.",
-        },
-        {
-          name: "움직임",
-          score: 7.1,
-          description: "코트 커버와 타점 진입 속도.",
-        },
-        {
-          name: "리턴",
-          score: 6.9,
-          description: "상대 서브를 중립 이상으로 돌려놓는 능력.",
-        },
-        {
-          name: "멘탈",
-          score: 7.5,
-          description: "접전 상황에서의 선택과 집중력.",
-        },
-      ],
-      fanAppeal: `<p>강한 서브를 앞세운 쇼트 포인트 성향이라 전개가 빠르고 인상적인 장면이 많다.</p>`,
-      recentForm: `<p>최근 흐름에서는 랠리 안정감과 패턴 선택의 일관성이 핵심 지표다. 일정이 누적되는 구간에서 기본기가 유지되면 상위권 선수와의 경기에서도 충분히 변수로 작용할 수 있다.</p>`,
-      faq: [
-        {
-          question: "알리시아 파크스의 가장 큰 강점은 무엇인가요?",
-          answer:
-            "강서브와 빠른 마무리가 가장 큰 강점이다. 무리한 변칙보다 자신이 잘하는 전개를 반복해 상대를 흔드는 방식에서 강점이 분명하다.",
-        },
-        {
-          question: "알리시아 파크스를 볼 때 체크할 포인트는 무엇인가요?",
-          answer:
-            "오른손 플레이어로서의 코스 선택, 서브 다음 볼의 연결, 그리고 위기 상황에서도 템포를 유지하는지를 보면 이 선수의 경기 수준을 빠르게 파악할 수 있다.",
-        },
-      ],
-    },
+      "미국의 WTA 선수 알리시아 파크스. 2000년 12월 31일 애틀랜타 출생, 키 1.85m, 오른손잡이. 2023년 리옹 우승(WTA 프로필 경력 하이라이트), 메이저 최고 성적은 2024년 호주오픈 3회전.",
+    detailedProfile: {"oneLineSummary":"2023년 리옹에서 WTA 투어 단식 우승을 기록한 미국 선수로, 2024년 호주오픈 3회전이 메이저 최고 성적입니다.","whyNotable":"<p>알리시아 파크스(Alycia Parks)는 미국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/326007/alycia-parks\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2000년 12월 31일 미국 조지아주 애틀랜타에서 태어났고, 키는 1.85m, 오른손잡이입니다. 아버지 마이클 파크스에게 어릴 때부터 지도를 받았고, 7살에 테니스를 시작했다고 프로필은 적고 있습니다.</p><p>같은 프로필의 경력 하이라이트는 2023년 리옹 대회 우승을 WTA 단식 우승 1회로 기록합니다. 다만 같은 페이지의 통계 상자는 단식 타이틀을 0으로 표시해 두 표기가 맞지 않으니, 우승 횟수를 인용할 때는 프로필을 직접 확인하세요. 커리어 최고 단식 순위는 프로필에 40위로 나오며, 달성 날짜는 표기되어 있지 않습니다.</p><p>순위는 매주 바뀌므로 이 페이지에는 현재 순위를 적지 않았습니다. 최신 순위는 WTA 공식 프로필에서 확인하세요. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>WTA 공식 프로필은 파크스의 경기 방식을 따로 평가하지 않습니다. 프로필에서 확인되는 것은 키 1.85m의 오른손잡이라는 기본 정보뿐이어서, 이 페이지는 서브 속도나 능력치 같은 수치를 싣지 않았습니다. 2024년 호주오픈 데뷔 무대에 대한 <a href=\"https://www.wtatennis.com/news/3856980/my-heart-was-racing-parks-wows-the-crowd-in-australian-open-debut\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>처럼 공식 기사에서 경기 장면 묘사를 직접 읽어 보는 것을 권합니다.</p><h3>경기를 볼 때 확인할 질문(편집부 정리)</h3><ul><li>첫 서브가 들어간 포인트와 세컨드 서브 포인트에서 랠리 길이가 어떻게 달라지는가?</li><li>먼저 공격을 시작하는 공은 포핸드인가, 백핸드인가?</li><li>한 세트를 내준 뒤 2세트 첫 게임들에서 경기 방식을 바꾸는가?</li></ul><p>위 질문은 관전 기록을 위한 편집부 제안이며, 이 선수의 기술을 분석한 결과가 아닙니다.</p>","growthStory":"<p><a href=\"https://www.wtatennis.com/players/326007/alycia-parks\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에 따르면 파크스는 2017년 3월 미국 올랜도의 1만5천 달러 ITF 대회에서 프로 서킷에 데뷔했고, 2019년 고교 졸업 뒤 대학 장학금 제안을 거절하고 프로 테니스를 택했습니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"파크스 메이저 대회 최고 성적\" tabindex=\"0\"><table><caption>알리시아 파크스 메이저 대회 단식 최고 성적(WTA 공식 기록 페이지, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2024년(코코 고프에게 패)</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2025년, 2026년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2023년, 2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>2021년, 2023년, 2025년, 2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/326007/alycia-parks/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(메이저 대회별 연도 성적)</a>. 2024년 호주오픈 3회전 패배 상대(코코 고프)는 WTA 공식 프로필 경력 요약에 나옵니다.</p>","signatureMatch":{"title":"2023년 리옹 대회 우승","date":"2023","description":"WTA 공식 프로필의 경력 하이라이트가 기록한 WTA 투어 단식 우승입니다. 같은 페이지 통계 상자는 타이틀을 0으로 표시하므로 프로필을 함께 확인하세요.","sourceUrl":"https://www.wtatennis.com/players/326007/alycia-parks"},"fanAppeal":"<p>2024년 호주오픈 3회전처럼 큰 무대에서 이름을 알린 경기가 있고, 2023년에는 WTA 투어 대회 우승도 기록했습니다. 메이저 대회 결과는 아래 표처럼 대회마다 편차가 있어, 한 경기 결과보다 시즌 전체 흐름을 보는 편이 좋습니다(편집부 정리).</p>","recentForm":"<p>2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/326007/alycia-parks/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록</a>에 따르면 파크스는 2026년 네 개 메이저 대회 본선에 모두 나갔습니다. 호주오픈·롤랑가로스·윔블던은 2회전, US오픈은 1회전에서 마쳤습니다. 공식 프로필에 은퇴나 휴식 발표는 없어 현역 선수로 표기했습니다.</p>","faq":[{"question":"알리시아 파크스의 메이저 대회 최고 성적은?","answer":"WTA 공식 기록 기준으로 2024년 호주오픈 3회전입니다. 롤랑가로스와 윔블던은 2회전, US오픈은 1회전이 최고 성적입니다(2026년 12월 확인)."},{"question":"키와 주 사용 손은?","answer":"WTA 공식 프로필에 키 1.85m, 오른손잡이로 나옵니다. 백핸드 형태(한 손 또는 두 손)는 프로필에 적혀 있지 않습니다."},{"question":"현재 순위는 몇 위인가요?","answer":"순위는 매주 바뀌므로 이 페이지에 적지 않았습니다. WTA 공식 프로필에서 최신 순위를 확인하세요. 커리어 최고 순위는 프로필에 40위로 나옵니다."}]},
   },
   "sonay-kartal": {
     name: "소나이 카르탈",
@@ -4613,66 +4336,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "에바 리스는 독일 출신의 여자 프로 테니스 선수다. 젊은 세대 가운데 성장 흐름이 뚜렷한 선수다. 공격 전환 타이밍과 스트로크 완성도를 앞세워 투어 무대에서 경쟁력을 넓혀가고 있다.",
-    detailedProfile: {
-      oneLineSummary:
-        "독일 출신의 여자 프로 선수로, 공격 전환 타이밍과 스트로크 완성도가 돋보이는 투어 자원이다.",
-      whyNotable: `<p>에바 리스는 젊은 세대 가운데 성장 흐름이 뚜렷한 선수다. 폭발적인 하이라이트 한 장면만으로 설명되기보다, 자신의 장점을 반복 가능한 패턴으로 연결해 경기의 흐름을 만들어 간다는 점에서 가치가 크다.</p>`,
-      playStyle: `<p>에바 리스의 플레이는 공격 전환 타이밍과 스트로크 완성도를 앞세운 전개로 정리할 수 있다. 오른손 플레이어답게 코스 선택과 타점 조절이 분명하며, 서브 이후 첫 두세 번의 볼 교환에서 주도권을 잡는 장면이 자주 나온다.</p>`,
-      growthStory: `<p>에바 리스는 투어 레벨 경험을 쌓으면서 경기 운영의 완성도를 끌어올리는 단계에 있다. 단기적인 이변보다 시즌 전체를 통해 랭킹과 매치 경쟁력을 높여 가는 성장 곡선이 더 중요한 선수다.</p>`,
-      signatureMatch: {
-        title: "2024 유럽 실내 하드코트 경기",
-        date: "2024",
-        description:
-          "수비에서 공격으로 넘어가는 속도가 좋아 차세대 자원으로서의 장점을 보여준 경기였다.",
-      },
-      hexagonStats: [
-        {
-          name: "서브",
-          score: 7.3,
-          description: "첫 서브의 안정감과 무료 포인트 생산력.",
-        },
-        {
-          name: "포핸드",
-          score: 7.8,
-          description: "주도권을 잡는 핵심 공격 수단.",
-        },
-        {
-          name: "백핸드",
-          score: 7.8,
-          description: "랠리 균형과 방향 전환 완성도.",
-        },
-        {
-          name: "움직임",
-          score: 7.7,
-          description: "코트 커버와 타점 진입 속도.",
-        },
-        {
-          name: "리턴",
-          score: 7.5,
-          description: "상대 서브를 중립 이상으로 돌려놓는 능력.",
-        },
-        {
-          name: "멘탈",
-          score: 7.8,
-          description: "접전 상황에서의 선택과 집중력.",
-        },
-      ],
-      fanAppeal: `<p>또래 대비 경기 완성도가 빠르게 올라와 성장 곡선에 대한 기대감이 크다.</p>`,
-      recentForm: `<p>최근 흐름에서는 랠리 안정감과 패턴 선택의 일관성이 핵심 지표다. 일정이 누적되는 구간에서 기본기가 유지되면 상위권 선수와의 경기에서도 충분히 변수로 작용할 수 있다.</p>`,
-      faq: [
-        {
-          question: "에바 리스의 가장 큰 강점은 무엇인가요?",
-          answer:
-            "공격 전환 타이밍과 스트로크 완성도가 가장 큰 강점이다. 무리한 변칙보다 자신이 잘하는 전개를 반복해 상대를 흔드는 방식에서 강점이 분명하다.",
-        },
-        {
-          question: "에바 리스를 볼 때 체크할 포인트는 무엇인가요?",
-          answer:
-            "오른손 플레이어로서의 코스 선택, 서브 다음 볼의 연결, 그리고 위기 상황에서도 템포를 유지하는지를 보면 이 선수의 경기 수준을 빠르게 파악할 수 있다.",
-        },
-      ],
-    },
+      "에바 리스는 2002년 키이우에서 태어나 독일에서 자란 WTA 선수입니다. 2025년 호주오픈 16강(럭키 루저)과 베이징 WTA 1000 8강이 대표 기록이며, WTA 공식 프로필 기준 커리어 최고 단식 순위는 39위입니다.",
+    detailedProfile: {"oneLineSummary":"2025 호주오픈 16강(럭키 루저)과 베이징 WTA 1000 8강을 기록한 독일의 에바 리스 프로필.","whyNotable":"<p>에바 리스(Eva Lys)는 독일 국기로 표시되는 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/325826/eva-lys\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 확인)에 따르면 2002년 1월 12일 우크라이나 키이우에서 태어났고, 두 살 때 가족이 독일로 이주했습니다. 키는 1.65m, 오른손잡이이며 함부르크를 기반으로 아버지 블라디미르 리스에게 지도를 받습니다.</p><p>프로필이 정리한 주요 기록은 다음과 같습니다.</p><ul><li>2025년 호주오픈 4회전(16강) 진출: 럭키 루저로 본선에 들어가 거둔 커리어 최고 그랜드슬램 성적.</li><li>2025년 베이징(WTA 1000) 첫 8강 진출, 8강에서 코코 고프에게 패배.</li><li>같은 대회 3회전에서 당시 10위 엘레나 리바키나를 꺾은 커리어 첫 톱10 승리.</li><li>2025년을 당시 커리어 최고 40위로 마감.</li></ul><p>WTA 단식 타이틀은 아직 없습니다(같은 프로필 기준).</p>","playStyle":"<p>WTA 공식 프로필의 선수 소개에는 본인이 꼽은 강점으로 자기 리듬대로 경기하는 것, 공을 일찍 잡아 치는 것, 투지가 적혀 있습니다. 이 페이지는 별도의 기술 분석이나 수치 평가를 하지 않으며, 위 설명은 선수 소개 문구를 옮긴 것입니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>랠리 초반에 베이스라인 안쪽으로 들어와 공을 일찍 잡는 장면이 얼마나 나오는가?</li><li>긴 랠리에서 템포를 바꾸지 않고 자기 리듬을 유지하는가?</li><li>세트가 길어질 때 첫 서브 뒤 첫 공의 선택이 달라지는가?</li></ul><p>WTA 프로필은 백핸드 형태를 따로 적지 않습니다.</p>","growthStory":"<table><caption>에바 리스 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2016년</th><td>미국 ITF 대회에서 프로 데뷔</td></tr><tr><th scope=\"row\">2020년</th><td>독일 알텐키르헨 W25에서 첫 ITF 우승</td></tr><tr><th scope=\"row\">2022년</th><td>슈투트가르트에서 WTA 본선 데뷔, 예선 통과 후 2회전 진출</td></tr><tr><th scope=\"row\">2023년</th><td>호주오픈 예선 통과로 그랜드슬램 본선 데뷔, US오픈 예선 통과 후 2회전, 클루지나포카에서 첫 WTA 4강</td></tr><tr><th scope=\"row\">2024년</th><td>부다페스트·모나스티르 4강, 오사카 8강, 9월 당시 커리어 최고 105위</td></tr><tr><th scope=\"row\">2025년</th><td>호주오픈 16강(럭키 루저), 베이징 WTA 1000 8강, 리바키나 상대 첫 톱10 승리, 연말 40위</td></tr><tr><th scope=\"row\">2026년</th><td>투어 대회 17개 출전, 슈투트가르트·베를린·상파울루 16강, 연말 177위</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/325826/eva-lys\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>.</p>","signatureMatch":{"title":"2025 베이징 3회전 엘레나 리바키나전 승리","date":"2025","description":"WTA 공식 프로필이 커리어 첫 톱10 승리로 기록한 경기입니다. 리스는 이 대회에서 처음으로 WTA 1000 8강에 올랐고, 8강에서 코코 고프에게 졌습니다.","sourceUrl":"https://www.wtatennis.com/players/325826/eva-lys"},"fanAppeal":"<p>키이우에서 태어나 독일에서 자란 선수로, 아버지와 함께 커리어를 만들어 왔다는 점이 WTA 프로필 소개에 담겨 있습니다. 예선과 럭키 루저로 큰 무대에 올라 결과를 낸 기록이 많아, 본선 대진만이 아니라 예선부터 지켜볼 만한 선수입니다(편집부 정리).</p>","recentForm":"<p><a href=\"https://www.wtatennis.com/players/325826/eva-lys\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>(2026년 12월 확인)은 2026년 커리어 최고 39위에 올랐다고 적고 있으며, 2026년 시즌을 177위로 마쳤다고 정리합니다. 2026년 최고 성적은 슈투트가르트·베를린(WTA 500)과 상파울루(WTA 250) 16강입니다. 같은 페이지 영상 제목은 슈투트가르트 승리를 '어려운 부상 복귀 뒤'의 승리로 소개합니다.</p><p>프로필 사진 옆에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 설명되어 있지 않고, 은퇴 발표도 확인되지 않았습니다. 순위와 출전 상태는 매주 바뀌므로 WTA 공식 프로필에서 다시 확인하세요.</p>","faq":[{"question":"에바 리스의 그랜드슬램 최고 성적은?","answer":"WTA 공식 프로필 기준 2025년 호주오픈 4회전(16강)입니다. 럭키 루저로 본선에 들어가 거둔 성적입니다. US오픈은 2023년 2회전이 최고 성적으로 적혀 있습니다."},{"question":"에바 리스는 어느 나라 선수인가요?","answer":"WTA 프로필에는 독일 국기가 표시됩니다. 2002년 우크라이나 키이우에서 태어나 두 살 때 독일로 이주했습니다."},{"question":"에바 리스의 커리어 최고 순위는?","answer":"WTA 공식 프로필은 커리어 최고 단식 순위를 39위로 표기합니다(2026년 12월 확인). 프로필 본문에는 2026년 1월에 도달한 것으로 적혀 있습니다."}]},
   },
   "robin-montgomery": {
     name: "로빈 몽고메리",
@@ -5008,7 +4673,7 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     },
   },
   "diana-shnaider": {
-    name: "다이아나 슈나이더",
+    name: "디아나 슈나이데르",
     nameEn: "Diana Shnaider",
     country: "Russia",
     countryFlag: "🇷🇺",
@@ -5017,94 +4682,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Left-handed",
     backhand: "Two-handed",
     longBio:
-      "다이아나 슈나이더는 강력한 좌완 스트로크로 WTA 투어에서 급부상하고 있는 러시아의 신예입니다. 왼손잡이 특유의 각도 있는 서브와 공격적인 포핸드로 상대를 압도하며, 빠른 속도로 랭킹을 끌어올리고 있습니다.",
-    detailedProfile: {
-      oneLineSummary:
-        "강력한 좌완 스트로크로 WTA 투어를 휩쓸고 있는 러시아의 떠오르는 강자.",
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🔥 WTA 급부상 좌완 파워 플레이어</div>
-                    <p>2024시즌 WTA 투어에서 복수의 타이틀을 획득하며 급격한 랭킹 상승을 이뤘습니다. 왼손잡이 특유의 독특한 각도와 강력한 파워는 투어의 모든 선수에게 위협적인 존재로 자리잡았습니다.</p>
-                </div>
-                <p>20대 초반의 나이에 이미 WTA 투어 다승을 기록하며 러시아 테니스의 새로운 세대를 대표하고 있습니다.</p>
-            `,
-      playStyle: `
-                <p><strong>"좌완의 파워하우스 (The Left-Handed Powerhouse)"</strong></p>
-                <p>슈나이더의 최대 강점은 왼손잡이 특유의 각도를 살린 강력한 스트로크입니다. 특히 포핸드의 파워가 뛰어나며, 서브에서도 왼손잡이 특유의 슬라이스로 상대의 리턴을 무력화시킵니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">⚡ 핵심 강점</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>좌완 서브:</strong> 독특한 각도의 슬라이스 서브로 에이스 양산</li>
-                        <li><strong>강력한 포핸드:</strong> 왼손잡이 포핸드의 파워와 각도</li>
-                        <li><strong>공격적 성향:</strong> 주도권을 잡으면 놓지 않는 적극적 플레이</li>
-                    </ul>
-                </div>
-            `,
-      hexagonStats: [
-        {
-          name: "포핸드 (Forehand)",
-          score: 9,
-          description: "좌완 포핸드의 파워와 각도가 최대 무기.",
-        },
-        {
-          name: "서브 (Serve)",
-          score: 8.5,
-          description: "왼손잡이 특유의 각도 있는 서브.",
-        },
-        {
-          name: "공격성 (Aggression)",
-          score: 8.5,
-          description: "주도적으로 경기를 이끄는 공격 성향.",
-        },
-        {
-          name: "백핸드 (Backhand)",
-          score: 8,
-          description: "양손 백핸드로 안정적인 랠리 유지.",
-        },
-        {
-          name: "체력 (Fitness)",
-          score: 8,
-          description: "젊은 나이답게 뛰어난 체력과 활동량.",
-        },
-        {
-          name: "수비 (Defense)",
-          score: 7,
-          description: "공격에 비해 수비 전환이 발전 중.",
-        },
-      ],
-      growthStory: `
-                <p>러시아 모스크바 출신으로 어린 시절부터 테니스에 재능을 보였습니다. 주니어 시절 우수한 성적을 거둔 뒤 프로 전향하여 빠르게 WTA 투어에 안착했습니다.</p>
-                <p>2024시즌 폭발적인 성장을 이루며 여러 대회에서 우승을 차지했고, 이를 통해 톱 30 안에 진입하는 데 성공했습니다. 왼손잡이라는 독특한 강점을 최대한 활용하며 계속 발전하고 있습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2024 바드 홈부르크 오픈 결승",
-        date: "2024. 06. 22",
-        description:
-          "잔디 코트에서의 결승전에서 우승을 차지하며 다양한 서피스에서 경쟁할 수 있는 능력을 증명했습니다. 좌완의 강력한 서브와 포핸드가 잔디 위에서 더욱 빛을 발한 대회였습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">💪 좌완의 매력</div>
-                    <p>왼손잡이 특유의 독특한 볼 궤적은 관전의 재미를 더합니다. 공격적이고 적극적인 플레이 스타일은 관중들에게 흥미진진한 경기를 선사하며, 젊은 에너지와 자신감이 코트 위에서 빛나는 선수입니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"멈추지 않는 상승세"</strong></p>
-                <p>매 시즌 눈에 띄는 성장을 보여주며, WTA 투어에서 입지를 다져가고 있습니다. 복수의 타이틀을 획득하며 톱 20 진입을 목표로 하고 있습니다.</p>
-            `,
-      faq: [
-        {
-          question: "슈나이더 선수가 왼손잡이인 것이 어떤 장점이 있나요?",
-          answer:
-            "왼손잡이 선수는 오른손잡이가 다수인 투어에서 상대에게 익숙하지 않은 각도와 스핀을 제공합니다. 특히 서브에서 애드 코트 와이드 서브의 각도가 독특하고, 포핸드 크로스코트의 궤적이 일반적인 것과 달라 상대에게 큰 위협이 됩니다.",
-        },
-        {
-          question: "슈나이더의 2024시즌 성적은?",
-          answer:
-            "2024시즌 여러 WTA 대회에서 우승하며 급격한 랭킹 상승을 이뤘고, 톱 30에 진입하는 브레이크스루 시즌을 보냈습니다.",
-        },
-      ],
-    },
+      "디아나 슈나이데르는 러시아 출신 왼손잡이 WTA 선수다. 2004년 4월 2일 지굴룝스크에서 태어났다. WTA 단식 6회 우승, 2024 파리 올림픽 여자 복식 은메달, 2026 롤랑가로스 4강 기록이 있다.",
+    detailedProfile: {"oneLineSummary":"러시아 출신 왼손잡이 WTA 선수로, 2026 롤랑가로스 4강과 2024 파리 올림픽 여자 복식 은메달 기록을 가졌다.","whyNotable":"<p>디아나 슈나이데르(Diana Shnaider)는 러시아 출신의 WTA 선수다. 국내에서는 '다이아나 슈나이더'로도 표기한다. <a href=\"https://www.wtatennis.com/players/330482/diana-shnaider\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2004년 4월 2일 러시아 지굴룝스크에서 태어났고, 키는 1.70m, 왼손잡이다. 2022~23년 미국 노스캐롤라이나 주립대에서 대학 테니스를 한 뒤 프로로 전향했다.</p><ul><li>2026년 롤랑가로스 4강: 커리어 첫 그랜드슬램 4강. 8강에서 아리나 사발렌카에게 3-6, 7-5, 6-0으로 이겼다(<a href=\"https://www.wtatennis.com/news/4513532/from-6-3-4-1-down-shnaider-stuns-sabalenka-to-make-first-slam-semifinal\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>).</li><li>2024년 파리 올림픽 여자 복식 은메달(미라 안드레예바와 조).</li><li>WTA 단식 우승 6회: 2024년 화힌·바트홈부르크·부다페스트·홍콩, 2025년 몬테레이, 2026년 도쿄.</li></ul><p>2026년 12월 기준 WTA 공식 프로필은 단식 순위를 11위, 커리어 최고 순위도 11위로 표기하고, 2026 시즌을 커리어 최고 11위로 마쳤다고 적는다. 순위는 매주 바뀌므로 경기 전에 다시 확인하자.</p>","playStyle":"<p>확인된 사실은 왼손잡이라는 점이다(<a href=\"https://www.wtatennis.com/players/330482/diana-shnaider\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>). 이 페이지는 구속이나 능력치 점수처럼 공식 근거가 없는 수치는 싣지 않는다. 2026년 롤랑가로스 8강에서는 첫 세트를 내주고 두 브레이크 뒤진 상황에서 역전했다고 <a href=\"https://www.wtatennis.com/news/4513532/from-6-3-4-1-down-shnaider-stuns-sabalenka-to-make-first-slam-semifinal\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>가 전한다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>첫 두세 번의 볼에서 누가 먼저 코트 안쪽으로 들어오는가?</li><li>세트를 먼저 내준 뒤 랠리 길이나 코스 선택이 달라지는가?</li><li>동호회 경기라면, 내가 이긴 포인트가 몇 번째 볼에서 끝났는지 기록해 보면 내 경기 흐름을 보는 데 도움이 된다.</li></ul><p>위 질문은 관전과 기록을 위한 편집부 제안이며, 선수의 기술을 분석한 결과가 아니다.</p>","growthStory":"<table><caption>디아나 슈나이데르 주요 기록(2026년 12월 WTA 공식 프로필 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">WTA 공식 프로필에 적힌 기록</th></tr></thead><tbody><tr><th scope=\"row\">2021~2022년</th><td>주니어로 2021 롤랑가로스, 2022 US오픈 4강</td></tr><tr><th scope=\"row\">2022~2023년</th><td>노스캐롤라이나 주립대 대학 테니스</td></tr><tr><th scope=\"row\">2023년</th><td>호주오픈 본선 데뷔(예선 통과, 2회전에서 마리아 사카리에게 패)</td></tr><tr><th scope=\"row\">2024년</th><td>화힌·바트홈부르크·부다페스트·홍콩 우승, 8월 12일 첫 20위권 진입, 파리 올림픽 여자 복식 은메달, 연말 13위</td></tr><tr><th scope=\"row\">2025년</th><td>몬테레이 우승, 브리즈번·마이애미 복식 우승(안드레예바와 조)</td></tr><tr><th scope=\"row\">2026년</th><td>도쿄 우승(결승 상대 페르난데스), 롤랑가로스 첫 그랜드슬램 4강, 로마 WTA 1000 복식 우승, WTA 파이널스 대체 선수로 1경기, 연말 커리어 최고 11위</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/330482/diana-shnaider\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/4513532/from-6-3-4-1-down-shnaider-stuns-sabalenka-to-make-first-slam-semifinal\" target=\"_blank\" rel=\"noopener noreferrer\">2026 롤랑가로스 8강 WTA 기사</a>. 프로필 경력 요약에 나온 그랜드슬램 성인 단식 기록은 2023 호주오픈 2회전과 2026 롤랑가로스 4강이다.</p>","signatureMatch":{"title":"2026 롤랑가로스 8강 아리나 사발렌카전","date":"2026-06-03","description":"첫 세트를 내주고 2세트 4-1까지 뒤졌지만 3-6, 7-5, 6-0으로 이겨 커리어 첫 그랜드슬램 4강에 올랐다(WTA 기사 기준).","sourceUrl":"https://www.wtatennis.com/news/4513532/from-6-3-4-1-down-shnaider-stuns-sabalenka-to-make-first-slam-semifinal"},"fanAppeal":"<p>단식과 복식에서 모두 결과를 낸 왼손잡이 선수를 보고 싶은 팬에게 볼거리가 있다. 대학 테니스를 거쳐 투어로 온 경로도 흔치 않다(편집부 정리).</p>","recentForm":"<p>2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/330482/diana-shnaider\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에 따르면 슈나이데르는 2026년 도쿄에서 통산 여섯 번째 투어 단식 우승을 했고, 롤랑가로스에서 첫 그랜드슬램 4강에 올랐다. WTA 파이널스에는 대체 선수로 1경기를 치렀고, 시즌을 커리어 최고 11위로 마쳤다.</p>","faq":[{"question":"디아나 슈나이데르의 그랜드슬램 최고 성적은?","answer":"WTA 공식 프로필 기준 2026년 롤랑가로스 4강이 그랜드슬램 단식 최고 성적입니다. 8강에서 아리나 사발렌카를 3-6, 7-5, 6-0으로 이겼습니다."},{"question":"올림픽 메달이 있나요?","answer":"2024년 파리 올림픽 여자 복식에서 미라 안드레예바와 함께 은메달을 땄습니다(WTA 공식 프로필)."},{"question":"현재 순위는 몇 위인가요?","answer":"2026년 12월 기준 WTA 공식 프로필은 단식 11위, 커리어 최고 11위로 표기합니다. 순위는 매주 바뀌므로 WTA 공식 프로필에서 최신 값을 확인하세요."}]},
   },
   "linda-noskova": {
     name: "린다 노스코바",
@@ -6103,7 +5682,7 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     },
   },
   "erika-andreeva": {
-    name: "에리카 안드레에바",
+    name: "에리카 안드레예바",
     nameEn: "Erika Andreeva",
     country: "러시아",
     countryFlag: "🇷🇺",
@@ -6111,73 +5690,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     gender: "female",
     plays: "Right-handed",
     backhand: "Two-handed",
-    longBio: "미르라의 언니, 또 다른 재능",
-    detailedProfile: {
-      oneLineSummary: "미르라의 언니, 또 다른 재능",
-      whyNotable: `<p>Erika Andreeva(에리카 안드레에바) 선수는 러시아 출신의 프로 테니스 선수로, 안정적 스트로크와 경기 운영이 특징입니다.</p>
-        <div class="highlight-box">
-          <div class="highlight-box-title">🎾 주목 포인트</div>
-          <p>미르라의 언니, 또 다른 재능. WTA 투어에서 꾸준한 성장세를 보이며 팬들의 기대를 모으고 있습니다.</p>
-        </div>`,
-      playStyle: `<p>에리카 안드레에바 선수의 플레이 스타일은 안정적 스트로크와 경기 운영입니다. 안정적인 오른손 스트로크를 기반으로 경기를 운영합니다. 투핸드 백핸드로 안정적인 수비와 공격을 병행합니다.</p>
-        <p><strong>시그니처 기술:</strong></p>
-        <ul>
-          <li><strong>스트로크:</strong> 안정적 스트로크와 경기 운영</li>
-          <li><strong>서브:</strong> 경기 흐름을 주도하는 서비스 게임</li>
-          <li><strong>전술:</strong> 상황에 맞는 유연한 경기 운영</li>
-        </ul>`,
-      hexagonStats: [
-        {
-          name: "서브력",
-          score: 8,
-          description: "서비스 게임의 안정성과 파괴력",
-        },
-        { name: "리턴력", score: 8, description: "상대 서브에 대한 대응 능력" },
-        {
-          name: "스트로크",
-          score: 7,
-          description: "베이스라인에서의 스트로크 능력",
-        },
-        {
-          name: "네트플레이",
-          score: 4,
-          description: "네트 앞에서의 터치와 판단력",
-        },
-        { name: "체력/멘탈", score: 8, description: "체력과 정신력의 조화" },
-        {
-          name: "경기운영",
-          score: 6,
-          description: "전술적 판단과 경기 흐름 제어",
-        },
-      ],
-      growthStory: `<p>에리카 안드레에바(Erika Andreeva) 선수는 러시아에서 태어나 어린 시절부터 테니스에 재능을 보였습니다. 주니어 시절부터 국제 대회에서 두각을 나타내며 프로 전향 후에도 꾸준한 성장세를 이어가고 있습니다.</p>
-        <p>WTA 투어에서 경험을 쌓으며 자신만의 플레이 스타일을 확립해 나가고 있으며, 앞으로의 성장이 기대되는 선수입니다.</p>`,
-      signatureMatch: {
-        title: "Erika Andreeva의 커리어 베스트 매치",
-        date: "2025",
-        description:
-          "투어 대회에서 상위 랭커를 꺾으며 잠재력을 증명한 경기. 안정적 스트로크와 경기 운영을 유감없이 발휘하며 승리를 거머쥐었습니다.",
-      },
-      fanAppeal: `<div class="highlight-box">
-        <div class="highlight-box-title">💫 팬 어필 포인트</div>
-        <p>에리카 안드레에바 선수는 코트 위에서의 안정적 스트로크와 경기 운영뿐만 아니라, 코트 밖에서의 겸손하고 성실한 모습으로 팬들의 사랑을 받고 있습니다.</p>
-      </div>`,
-      recentForm: `<p>에리카 안드레에바 선수는 최근 시즌에서 꾸준한 경기력을 보여주고 있습니다. WTA 투어 대회에서 안정적인 성적을 거두며 랭킹 상승을 노리고 있습니다. 특히 안정적 스트로크와 경기 운영이 더욱 발전하면서 향후 더 큰 무대에서의 활약이 기대됩니다.</p>`,
-      faq: [
-        {
-          question: "에리카 안드레에바의 국적은?",
-          answer: "러시아 출신의 프로 테니스 선수입니다.",
-        },
-        {
-          question: "에리카 안드레에바의 플레이 스타일은?",
-          answer: "안정적 스트로크와 경기 운영이 특징인 WTA 투어 선수입니다.",
-        },
-        {
-          question: "에리카 안드레에바의 주손은?",
-          answer: "오른손잡이이며, 투핸드 백핸드를 사용합니다.",
-        },
-      ],
-    },
+    longBio: "에리카 안드레예바는 크라스노야르스크 출신 WTA 선수로 미라 안드레예바의 언니입니다. 2021년 롤랑가로스 주니어 여자 단식에서 준우승했고, 2023년 WTA 125 대회 결승에 두 번 올랐습니다.",
+    detailedProfile: {"oneLineSummary":"2021 롤랑가로스 주니어 여자 단식 준우승, 2023년 WTA 125 결승 2회를 기록한 에리카 안드레예바.","whyNotable":"<p>에리카 안드레예바(Erika Andreeva)는 크라스노야르스크 출신으로 코칭을 위해 모스크바로 옮긴 선수입니다. 동생 <a href=\"/players/mirra-andreeva\">미라 안드레예바</a>도 테니스 선수입니다. 이 내용은 <a href=\"https://www.wtatennis.com/players/330151/erika-andreeva\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 확인)에 적혀 있습니다.</p><p>프로필이 정리한 주요 기록은 다음과 같습니다.</p><ul><li>2021년 롤랑가로스 주니어 여자 단식 준우승(결승에서 린다 노스코바에게 패배).</li><li>2022년 US오픈에서 예선을 통과해 그랜드슬램 본선 데뷔, 1회전에서 페트라 크비토바에게 패배.</li><li>2023년 WTA 125 대회 결승 2회: 루앙(비크토리야 골루비치에게 패배), 안도라(마리나 바솔스 리베라에게 패배).</li><li>ITF 투어 단식 3회, 복식 1회 우승.</li></ul><p><a href=\"https://www.rolandgarros.com/en-us/players/45689-e.andreeva\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 카드</a>에는 출생지가 러시아 크라스노야르스크, 주로 쓰는 손이 오른손으로 표기되어 있습니다.</p>","playStyle":"<p>WTA 공식 프로필과 롤랑가로스 선수 카드는 경기 스타일을 따로 설명하지 않습니다. 그래서 이 페이지는 스타일 평가를 하지 않고, 확인된 기록만 정리합니다. 롤랑가로스 선수 카드는 오른손잡이로 표기하지만 백핸드 형태는 적지 않습니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>클레이 코트에서 랠리 길이가 길어질 때 공의 높이와 깊이를 어떻게 바꾸는가?</li><li>예선부터 치르는 대회에서 경기 수가 쌓일수록 서브 게임 운영이 달라지는가?</li></ul>","growthStory":"<table><caption>에리카 안드레예바 주요 기록 (WTA 공식 프로필, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2021년</th><td>롤랑가로스 주니어 여자 단식 준우승(린다 노스코바에게 패배)</td></tr><tr><th scope=\"row\">2022년 5월 16일</th><td>처음으로 단식 200위 안에 진입</td></tr><tr><th scope=\"row\">2022년</th><td>US오픈 예선 통과, 본선 1회전에서 페트라 크비토바에게 패배</td></tr><tr><th scope=\"row\">2023년</th><td>롤랑가로스 본선 1회전, WTA 125 루앙·안도라 결승 진출(모두 준우승)</td></tr></tbody></table><p>WTA 프로필의 그랜드슬램 기록에는 롤랑가로스(2023)와 US오픈(2022)의 1회전만 있고, 호주오픈과 윔블던 본선 기록은 없습니다. 근거: <a href=\"https://www.wtatennis.com/players/330151/erika-andreeva\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>.</p>","signatureMatch":{"title":"2021 롤랑가로스 주니어 여자 단식 결승","date":"2021","description":"WTA 공식 프로필이 주요 경력으로 적은 경기입니다. 안드레예바는 결승에서 린다 노스코바에게 져 준우승했습니다.","sourceUrl":"https://www.wtatennis.com/players/330151/erika-andreeva"},"fanAppeal":"<p>자매가 함께 투어에서 뛰는 집안이라는 점에서 관심을 받는 선수입니다. 동생 미라 안드레예바의 기록은 <a href=\"/players/mirra-andreeva\">미라 안드레예바 프로필</a>에서 따로 볼 수 있습니다.</p>","recentForm":"<p>2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/330151/erika-andreeva\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에는 올해 경기 결과가 표시되지 않았습니다. 프로필의 연도별 최고 순위 표에서 가장 높은 값은 2024년의 99위입니다. 은퇴 발표는 확인되지 않았으므로 이 페이지는 은퇴로 표기하지 않습니다. 최근 출전 여부와 현재 순위는 WTA 공식 프로필에서 다시 확인하세요.</p>","faq":[{"question":"에리카 안드레예바와 미라 안드레예바는 어떤 관계인가요?","answer":"자매입니다. WTA 공식 프로필에 동생 미라도 테니스 선수라고 적혀 있습니다."},{"question":"에리카 안드레예바의 그랜드슬램 기록은?","answer":"WTA 공식 프로필 기준 2022년 US오픈(예선 통과)과 2023년 롤랑가로스에서 본선 1회전에 출전했습니다. 주니어로는 2021년 롤랑가로스 여자 단식에서 준우승했습니다."},{"question":"에리카 안드레예바는 오른손잡이인가요?","answer":"롤랑가로스 공식 선수 카드에는 오른손으로 표기되어 있습니다. 백핸드 형태는 공식 자료에서 확인하지 못했습니다."}]},
   },
   "brenda-fruhvirtova": {
     name: "브렌다 프루비르토바",
@@ -6887,79 +6401,14 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
   "hailey-baptiste": {
     name: "헤일리 밥티스트",
     nameEn: "Hailey Baptiste",
-    country: "미국",
+    country: "USA",
     countryFlag: "🇺🇸",
     image: "/images/players/hailey-baptiste.svg",
     gender: "female",
     plays: "Right-handed",
     backhand: "Two-handed",
-    longBio: "미국 여자 테니스의 신예",
-    detailedProfile: {
-      oneLineSummary: "미국 여자 테니스의 신예",
-      whyNotable: `<p>Hailey Baptiste(헤일리 밥티스트) 선수는 미국 출신의 프로 테니스 선수로, 빠른 스윙과 공격적 리턴이 특징입니다.</p>
-        <div class="highlight-box">
-          <div class="highlight-box-title">🎾 주목 포인트</div>
-          <p>미국 여자 테니스의 신예. WTA 투어에서 꾸준한 성장세를 보이며 팬들의 기대를 모으고 있습니다.</p>
-        </div>`,
-      playStyle: `<p>헤일리 밥티스트 선수의 플레이 스타일은 빠른 스윙과 공격적 리턴입니다. 안정적인 오른손 스트로크를 기반으로 경기를 운영합니다. 투핸드 백핸드로 안정적인 수비와 공격을 병행합니다.</p>
-        <p><strong>시그니처 기술:</strong></p>
-        <ul>
-          <li><strong>스트로크:</strong> 빠른 스윙과 공격적 리턴</li>
-          <li><strong>서브:</strong> 경기 흐름을 주도하는 서비스 게임</li>
-          <li><strong>전술:</strong> 상황에 맞는 유연한 경기 운영</li>
-        </ul>`,
-      hexagonStats: [
-        {
-          name: "서브력",
-          score: 6,
-          description: "서비스 게임의 안정성과 파괴력",
-        },
-        { name: "리턴력", score: 6, description: "상대 서브에 대한 대응 능력" },
-        {
-          name: "스트로크",
-          score: 7,
-          description: "베이스라인에서의 스트로크 능력",
-        },
-        {
-          name: "네트플레이",
-          score: 4,
-          description: "네트 앞에서의 터치와 판단력",
-        },
-        { name: "체력/멘탈", score: 7, description: "체력과 정신력의 조화" },
-        {
-          name: "경기운영",
-          score: 6,
-          description: "전술적 판단과 경기 흐름 제어",
-        },
-      ],
-      growthStory: `<p>헤일리 밥티스트(Hailey Baptiste) 선수는 미국에서 태어나 어린 시절부터 테니스에 재능을 보였습니다. 주니어 시절부터 국제 대회에서 두각을 나타내며 프로 전향 후에도 꾸준한 성장세를 이어가고 있습니다.</p>
-        <p>WTA 투어에서 경험을 쌓으며 자신만의 플레이 스타일을 확립해 나가고 있으며, 앞으로의 성장이 기대되는 선수입니다.</p>`,
-      signatureMatch: {
-        title: "Hailey Baptiste의 커리어 베스트 매치",
-        date: "2025",
-        description:
-          "투어 대회에서 상위 랭커를 꺾으며 잠재력을 증명한 경기. 빠른 스윙과 공격적 리턴을 유감없이 발휘하며 승리를 거머쥐었습니다.",
-      },
-      fanAppeal: `<div class="highlight-box">
-        <div class="highlight-box-title">💫 팬 어필 포인트</div>
-        <p>헤일리 밥티스트 선수는 코트 위에서의 빠른 스윙과 공격적 리턴뿐만 아니라, 코트 밖에서의 겸손하고 성실한 모습으로 팬들의 사랑을 받고 있습니다.</p>
-      </div>`,
-      recentForm: `<p>헤일리 밥티스트 선수는 최근 시즌에서 꾸준한 경기력을 보여주고 있습니다. WTA 투어 대회에서 안정적인 성적을 거두며 랭킹 상승을 노리고 있습니다. 특히 빠른 스윙과 공격적 리턴이 더욱 발전하면서 향후 더 큰 무대에서의 활약이 기대됩니다.</p>`,
-      faq: [
-        {
-          question: "헤일리 밥티스트의 국적은?",
-          answer: "미국 출신의 프로 테니스 선수입니다.",
-        },
-        {
-          question: "헤일리 밥티스트의 플레이 스타일은?",
-          answer: "빠른 스윙과 공격적 리턴이 특징인 WTA 투어 선수입니다.",
-        },
-        {
-          question: "헤일리 밥티스트의 주손은?",
-          answer: "오른손잡이이며, 투핸드 백핸드를 사용합니다.",
-        },
-      ],
-    },
+    longBio: "미국의 WTA 선수 헤일리 밥티스트. 2001년 11월 3일 워싱턴 DC 출생, 키 1.72m, 오른손잡이. 메이저 최고 성적은 2025년 롤랑가로스 4회전, WTA 프로필의 커리어 최고 순위는 25위.",
+    detailedProfile: {"oneLineSummary":"2025년 롤랑가로스 16강에 오른 미국 선수로, WTA 공식 프로필의 커리어 최고 단식 순위는 25위입니다.","whyNotable":"<p>헤일리 밥티스트(Hailey Baptiste)는 미국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/327101/hailey-baptiste\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2001년 11월 3일 미국 워싱턴 DC에서 태어났고, 키는 1.72m, 오른손잡이입니다. 2017년 미국 플로리다에서 ITF 서킷에 데뷔했습니다.</p><p>메이저 최고 성적은 2025년 롤랑가로스 4회전(16강)이며, 같은 해 윔블던 3회전, 2026년 호주오픈 3회전에도 올랐습니다(WTA 공식 기록). 커리어 최고 단식 순위는 공식 프로필에 25위로 나오고 날짜는 적혀 있지 않습니다. 같은 프로필의 2025년 경력 요약은 그해 8월 25일 당시 커리어 최고 47위를 적고 있어, 이후 순위가 더 올랐다는 뜻으로 읽힙니다.</p><p>WTA 투어 단식 타이틀은 프로필에 0으로 나옵니다. 순위는 매주 바뀌므로 현재 순위는 WTA 공식 프로필에서 확인하세요. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>WTA 공식 프로필은 밥티스트의 경기 방식을 따로 평가하지 않아, 이 페이지는 스타일 평가나 능력치 점수를 싣지 않았습니다. 경기 장면은 2026년 롤랑가로스에서 매치포인트를 막고 바르보라 크레이치코바를 이긴 경기를 다룬 <a href=\"https://www.wtatennis.com/news/4509022/baptiste-outlasts-krejcikova-after-saving-match-points-at-roland-garros\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>처럼 공식 기사로 직접 확인하는 것을 권합니다.</p><h3>경기를 볼 때 확인할 질문(편집부 정리)</h3><ul><li>첫 서브가 들어간 포인트와 세컨드 서브 포인트에서 랠리 길이가 어떻게 달라지는가?</li><li>먼저 공격을 시작하는 공은 포핸드인가, 백핸드인가?</li><li>한 세트를 내준 뒤 2세트 첫 게임들에서 경기 방식을 바꾸는가?</li></ul><p>위 질문은 관전 기록을 위한 편집부 제안이며, 이 선수의 기술을 분석한 결과가 아닙니다.</p>","growthStory":"<p><a href=\"https://www.wtatennis.com/players/327101/hailey-baptiste\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에 따르면 밥티스트는 미국 올랜도의 USTA 내셔널 캠퍼스에서 피터 루카센에게 지도를 받았고, 어릴 때 월드팀테니스 경기에 온 윌리엄스 자매와 함께 공을 친 적이 있습니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"밥티스트 메이저 대회 최고 성적\" tabindex=\"0\"><table><caption>헤일리 밥티스트 메이저 대회 단식 최고 성적(WTA 공식 기록 페이지, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2026년(코코 고프에게 패)</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4회전(16강)</td><td>2025년(매디슨 키스에게 패)</td></tr><tr><th scope=\"row\">윔블던</th><td>3회전</td><td>2025년(미라 안드레예바에게 패)</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2025년(오사카 나오미에게 패)</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/327101/hailey-baptiste/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(메이저 대회별 연도 성적)</a>. 표의 패배 상대도 같은 기록 페이지에 나옵니다.</p>","signatureMatch":{"title":"2025년 롤랑가로스 4회전(16강) 진출","date":"2025","description":"WTA 공식 기록에 나오는 메이저 대회 최고 성적입니다. 16강에서 매디슨 키스에게 졌습니다.","sourceUrl":"https://www.wtatennis.com/players/327101/hailey-baptiste/record"},"fanAppeal":"<p>2025년부터 네 개 메이저 대회 가운데 세 곳에서 3회전 이상에 오르며 메이저 성적이 눈에 띄게 올라간 선수입니다. 대회별 최고 성적과 상대를 표로 확인할 수 있습니다(편집부 정리).</p>","recentForm":"<p>2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/327101/hailey-baptiste/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록</a>에 따르면 밥티스트는 2026년 호주오픈 3회전(코코 고프에게 패), 롤랑가로스 2회전에 올랐습니다. 공식 프로필에 은퇴나 휴식 발표는 없어 현역 선수로 표기했습니다.</p>","faq":[{"question":"헤일리 밥티스트의 메이저 대회 최고 성적은?","answer":"WTA 공식 기록 기준 2025년 롤랑가로스 4회전(16강)입니다. 윔블던은 2025년 3회전, 호주오픈은 2026년 3회전, US오픈은 2025년 2회전이 최고 성적입니다."},{"question":"커리어 최고 순위는?","answer":"WTA 공식 프로필에 25위로 나오며 날짜는 표기되어 있지 않습니다. 현재 순위는 매주 바뀌므로 공식 프로필에서 확인하세요."},{"question":"키와 주 사용 손은?","answer":"WTA 공식 프로필에 키 1.72m, 오른손잡이로 나옵니다. 백핸드 형태는 프로필에 적혀 있지 않습니다."}]},
   },
   "marina-stakusic": {
     name: "마리나 스타쿠식",
@@ -7290,36 +6739,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     gender: "female",
     plays: "Right-handed",
     backhand: "Two-handed",
-    longBio: "헝가리의 끈질긴 올라운더",
-    detailedProfile: {
-      oneLineSummary: "헝가리의 끈질긴 올라운더",
-      whyNotable: `<p>Anna Bondar(안나 본다르) 선수는 헝가리 출신으로 수비적 안정성과 정확한 스트로크이 특징입니다.</p><div class="highlight-box"><div class="highlight-box-title">🎾 주목 포인트</div><p>헝가리의 끈질긴 올라운더. WTA 투어에서 성장세를 보이고 있습니다.</p></div>`,
-      playStyle: `<p>안나 본다르 선수의 스타일은 수비적 안정성과 정확한 스트로크입니다. 안정적인 오른손 스트로크를 기반으로 합니다.</p><ul><li><strong>스트로크:</strong> 수비적 안정성과 정확한 스트로크</li><li><strong>서브:</strong> 경기 흐름을 주도하는 서비스 게임</li><li><strong>전술:</strong> 유연한 경기 운영</li></ul>`,
-      hexagonStats: [
-        { name: "서브력", score: 8, description: "서비스 게임 능력" },
-        { name: "리턴력", score: 7, description: "리턴 대응 능력" },
-        { name: "스트로크", score: 8, description: "스트로크 능력" },
-        { name: "네트플레이", score: 6, description: "네트 플레이 능력" },
-        { name: "체력/멘탈", score: 7, description: "체력과 정신력" },
-        { name: "경기운영", score: 7, description: "전술적 경기 운영" },
-      ],
-      growthStory: `<p>안나 본다르(Anna Bondar) 선수는 헝가리에서 성장하며 테니스에 재능을 보였습니다. 프로 전향 후 꾸준한 성장세를 이어가고 있습니다.</p>`,
-      signatureMatch: {
-        title: "Anna Bondar의 베스트 매치",
-        date: "2025",
-        description: "상위 랭커를 꺾으며 잠재력을 증명한 경기.",
-      },
-      fanAppeal: `<div class="highlight-box"><div class="highlight-box-title">💫 팬 어필</div><p>안나 본다르 선수는 코트 안팎에서 성실한 모습으로 팬들의 사랑을 받고 있습니다.</p></div>`,
-      recentForm: `<p>최근 시즌에서 안정적인 경기력을 보이며 랭킹 상승을 노리고 있습니다.</p>`,
-      faq: [
-        { question: "안나 본다르의 국적은?", answer: "헝가리 출신입니다." },
-        {
-          question: "안나 본다르의 플레이 스타일은?",
-          answer: "수비적 안정성과 정확한 스트로크이 특징입니다.",
-        },
-        { question: "안나 본다르의 주손은?", answer: "오른손잡이입니다." },
-      ],
-    },
+    longBio: "헝가리의 WTA 선수입니다. 1997년 5월 27일생으로 오른손잡이이며, WTA 125 단식에서 2021년 부에노스아이레스와 2024년 함부르크를 우승했고 2026년 함부르크에서 준우승했습니다.",
+    detailedProfile: {"oneLineSummary":"헝가리의 WTA 선수로, 2026년 함부르크 준우승과 WTA 125 단식 2회 우승 기록이 있습니다.","whyNotable":"<p>안나 본다르(Anna Bondar)는 1997년 5월 27일 헝가리 세갈롬(Szeghalom)에서 태어난 오른손잡이 선수입니다. 아래 내용은 <a href=\"https://www.wtatennis.com/players/322942/-anna-bondar-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 17일 확인)을 기준으로 정리했습니다.</p><ul><li>단식 최고 랭킹: 50위(프로필에 날짜 표기 없음)</li><li>2026년 12월 17일 확인 시 프로필 단식 랭킹: 74위</li><li>WTA 투어 단식 우승: 0회, WTA 125 단식 우승 2회(2021 부에노스아이레스, 2024 함부르크)</li><li>WTA 투어 복식 우승: 2022 팔레르모(지머만과 조), 2023 로잔</li></ul>","playStyle":"<p>WTA 공식 프로필은 본다르를 오른손잡이로 적고 있지만, 백핸드 형태(원핸드·투핸드)나 경기 스타일 평가는 적어 두지 않았습니다. 그래서 이 페이지에서는 능력치 점수나 스타일 평가를 싣지 않습니다(편집부 정리).</p><p>직접 확인하고 싶다면 <a href=\"https://www.wtatennis.com/players/322942/-anna-bondar-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 프로필</a>의 경기 기록(Matches) 탭에서 최근 경기 상대와 스코어를 보는 방법이 가장 정확합니다.</p>","growthStory":"<p><a href=\"https://www.wtatennis.com/players/322942/-anna-bondar-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 프로필</a>에 따르면 본다르는 2014년 ITF 서킷에서 프로 데뷔했고, 2019년 윔블던에서 처음 그랜드슬램 예선에 나섰습니다. 2023년 호주오픈 1회전에서 보그단을 꺾고 그랜드슬램 본선 첫 승을 거뒀습니다. 2025년에는 4대 메이저 본선에 모두 출전해 롤랑가로스와 US오픈에서 1회전을 이겼고, US오픈 1회전 상대는 15번 시드 스비톨리나였습니다. 코치는 페테르 너지(Peter Nagy)로 적혀 있습니다.</p>","signatureMatch":{"title":"2025 US오픈 1회전 vs 엘리나 스비톨리나","date":"2025년 US오픈","description":"WTA 공식 프로필이 2025년 하이라이트로 적은 경기입니다. 15번 시드 스비톨리나를 1회전에서 꺾었습니다(스코어는 프로필에 없어 싣지 않음).","sourceUrl":"https://www.wtatennis.com/players/322942/-anna-bondar-"},"fanAppeal":"<p>본다르는 단식과 복식을 함께 뛰는 선수입니다. 2023년 로잔 복식 우승은 프랑스의 디안 파리와 함께 거둔 것이라, <a href=\"/players/diane-parry\">디안 파리 페이지</a>와 함께 보면 두 선수의 이력을 이어서 볼 수 있습니다.</p>","recentForm":"<p><a href=\"https://www.wtatennis.com/players/322942/-anna-bondar-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>(2026년 12월 17일 확인)은 2026년 하이라이트로 함부르크 결승 진출(결승에서 코르파치에게 패배)을 적고 있습니다. 같은 해 복식에서는 찰스턴에서 프레흐와 함께 결승에 올랐습니다.</p><p>프로필 사진 옆에 'Inactive'라는 표시가 보이지만, 페이지는 그 의미를 설명하지 않고 은퇴 발표도 없습니다. 그래서 이 페이지는 은퇴로 보지 않습니다.</p>","faq":[{"question":"안나 본다르는 어느 나라 선수인가요?","answer":"헝가리 선수입니다. WTA 공식 프로필에는 1997년 5월 27일 헝가리 세갈롬 출생, 키 1.75m, 오른손잡이로 적혀 있습니다."},{"question":"WTA 투어 단식 우승이 있나요?","answer":"2026년 12월 17일 확인한 WTA 프로필 기준 WTA 투어 단식 우승은 없습니다. WTA 125 대회에서는 2021년 부에노스아이레스와 2024년 함부르크에서 우승했습니다."},{"question":"백핸드는 원핸드인가요, 투핸드인가요?","answer":"WTA 공식 프로필에는 백핸드 형태가 적혀 있지 않아 이 페이지에서는 확인된 사실로 쓰지 않습니다."}]},
   },
   "hugo-dellien": {
     name: "우고 델리엔",
