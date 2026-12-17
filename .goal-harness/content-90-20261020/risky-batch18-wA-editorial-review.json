@@ -1,0 +1,449 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-17T21:46:00+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/bianca-andreescu, /players/belinda-bencic, /players/elise-mertens, /players/anastasia-potapova, /players/anna-kalinskaya (proposal-wA1.json, proposal-wA2.json)",
+  "sourceAccess": "WebFetch로 직접 다시 연 자료: WTA 선수 프로필 5개(325088 안드레스쿠, 319001 벤치치, 317964 메르텐스, 323942 칼린스카야, 325601 포타포바), WTA 기사 4609878(안드레스쿠 순위), 4432527(유나이티드컵), 4557859(토론토 기권), 4598982(도쿄 기권), 4616876(메르텐스·칼린스카야 약혼), 4586072(베이징 칼린스카야 기권), 4586609(포타포바 시즌 종료). 열지 못한/열지 않은 자료: WTA 린츠 영상 4484129, 백핸드 유형을 적은 공식 자료(5명 모두 WTA 프로필에 백핸드 미기재). 렌더링: 다섯 slug 모두 female.ts에서만 정의되고 new-30.ts·정적 폴더 없음, careerStatus 미설정이라 상태 박스는 '현역 선수'. 내부 링크(/players/coco-gauff, mirra-andreeva, sorana-cirstea, paula-badosa, belinda-bencic, elise-mertens, bianca-andreescu)는 모두 저장소에 있음.",
+  "items": [
+    {
+      "route": "/players/bianca-andreescu",
+      "contentHash": "205a3c6908547f210e276e004140f12a82ae6edcf52fa6e10b336ba49aade553",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "생년월일·출생지·키·우승 3개(2019 인디언웰스·토론토·US오픈)·커리어 최고 4위·2019 연말 5위가 WTA 공식 프로필과 일치합니다.",
+        "2026년 로베레토 우승·오스틴 준우승, 11월 16일 77위(2023년 10월 이후 최고)·2025년 연말 227위·최근 5주 결승 4회 우승 3회가 WTA 기사와 정확히 맞습니다.",
+        "순위에 날짜를 붙이고 공식 프로필 재확인을 안내해 시점 오류를 피했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드: 투핸드)",
+          "reason": "안드레스쿠의 WTA 공식 프로필에 백핸드 유형이 없어 '투핸드' 표시를 공식 자료로 확인하지 못했습니다.",
+          "fix": "백핸드를 명시한 공식 자료(대회·연맹 선수 프로필)를 찾아 근거로 남기거나, 확인 전까지 백핸드 항목을 숨기도록 처리하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "프로필 박스(백핸드)",
+          "reason": "백핸드 표시를 받치는 출처가 페이지와 제안서 어디에도 없습니다.",
+          "fix": "백핸드 근거 출처를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "경기 스타일 섹션이 다른 선수 페이지와 같은 일반 체크리스트라 안드레스쿠만의 정보가 없습니다.",
+          "fix": "공식 특집 기사나 대회 기사에서 확인되는 경기 특징을 한두 가지 근거와 함께 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 준우승 목록",
+          "reason": "WTA 프로필의 투어 결승 목록에 있는 2019년 오클랜드 준우승이 빠져 결승 이력이 불완전합니다.",
+          "fix": "2019년 오클랜드 준우승을 목록에 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "signatureMatch",
+          "reason": "2019 US오픈 결승 상대·스코어 등 경기 자체 정보가 없습니다.",
+          "fix": "US오픈 공식 기록을 열어 결승 상대와 스코어를 근거와 함께 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle·recentForm",
+          "reason": "'공식 자료에서 확인한 것은…' 같은 템플릿 문장이 반복돼 읽는 흐름이 다소 기계적입니다.",
+          "fix": "반복 문장을 줄이고 선수별 문장으로 다듬으세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "검색 의도(부상 공백과 2026년 성적)에는 답하지만 결론 한 줄 요약이 본문 아래쪽에 있습니다.",
+          "fix": "recentForm 첫 문단에 핵심 답을 한 문장으로 먼저 두세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-andreescu",
+          "url": "https://www.wtatennis.com/players/325088/bianca-andreescu",
+          "official": true,
+          "checkedAt": "2026-12-17T21:46:00+09:00",
+          "claims": [
+            "생년월일·출생지·키·오른손",
+            "2019 타이틀 3개",
+            "커리어 최고 4위·2019 연말 5위",
+            "2020·2024 부상 공백",
+            "신인상·파이널스 0-2",
+            "2021 마이애미·2022 바트홈부르크·2024 스헤르토헨보스 준우승",
+            "2023 RG 혼합복식 준우승",
+            "2026 로베레토 우승·오스틴 준우승",
+            "Inactive 표시 없음"
+          ]
+        },
+        {
+          "id": "wta-rankings-1116",
+          "url": "https://www.wtatennis.com/news/4609878/rankings-watch-andreeva-ends-year-at-no-2-andreescu-continues-resurgence",
+          "official": true,
+          "checkedAt": "2026-12-17T21:46:00+09:00",
+          "claims": [
+            "소포 WTA 125(클레이) 우승",
+            "77위, 2023년 10월 이후 최고",
+            "2025년 연말 227위",
+            "최근 5주 결승 4회 우승 3회"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/belinda-bencic",
+      "contentHash": "d878c5e6e4583f139e102d66cbb9421587f821c6b4bb66450fdb52c20072945f",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "투어 단식 타이틀 10개의 대회·연도, 올림픽 단식 금·복식 은, 메이저 4강 2회가 WTA 공식 프로필과 정확히 일치합니다.",
+        "출산 휴가(2023 샌디에이고 뒤)와 2024년 10월 복귀, 2025년 421위→11위 흐름을 공식 기록대로 정리했습니다.",
+        "2026년 토론토(고관절)·도쿄(오른쪽 발목) 기권을 날짜를 밝힌 WTA 기사로 받쳤고 부상 정도는 추측하지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드: 투핸드)",
+          "reason": "벤치치의 WTA 공식 프로필에 백핸드 유형이 없어 '투핸드' 표시를 공식 자료로 확인하지 못했습니다.",
+          "fix": "백핸드를 명시한 공식 자료(대회·연맹 선수 프로필)를 찾아 근거로 남기거나, 확인 전까지 백핸드 항목을 숨기도록 처리하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "recentForm 2026년 1월 항목",
+          "reason": "WTA 1월 11일 기사는 벤치치가 이미 톱10에 들어갔다고(moving her into the Top 10) 적는데, 페이지는 '복귀할 것으로 전해졌습니다'라고 예상처럼 적었습니다.",
+          "fix": "'이 결과로 톱10에 복귀했습니다(WTA 기사, 2026-01-11)'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "프로필 박스(백핸드)",
+          "reason": "백핸드 표시를 받치는 출처가 페이지와 제안서 어디에도 없습니다.",
+          "fix": "백핸드 근거 출처를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "경기 스타일 섹션이 다른 선수 페이지와 같은 일반 체크리스트라 벤치치만의 정보가 없습니다.",
+          "fix": "공식 특집 기사나 대회 기사에서 확인되는 경기 특징을 한두 가지 근거와 함께 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "signatureMatch",
+          "reason": "WTA 프로필에 올림픽 결승 상대(본드로우쇼바)가 나와 있는데 '공식 경기 기록을 열지 못해 적지 않았다'고만 했습니다.",
+          "fix": "WTA 프로필 근거로 결승 상대 마르케타 본드로우쇼바를 적고, 스코어는 올림픽 공식 기록을 확인한 뒤 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle·recentForm",
+          "reason": "'공식 자료에서 확인한 것은…' 같은 템플릿 문장이 반복돼 읽는 흐름이 다소 기계적입니다.",
+          "fix": "반복 문장을 줄이고 선수별 문장으로 다듬으세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "검색 의도(올림픽·출산 복귀·2026 부상)에는 답하지만 결론 한 줄 요약이 본문 아래쪽에 있습니다.",
+          "fix": "recentForm 첫 문단에 핵심 답을 한 문장으로 먼저 두세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-bencic",
+          "url": "https://www.wtatennis.com/players/319001/belinda-bencic",
+          "official": true,
+          "checkedAt": "2026-12-17T21:46:00+09:00",
+          "claims": [
+            "생년월일·출생지·키·오른손",
+            "투어 단식 타이틀 10개",
+            "올림픽 금·은(골루비치)",
+            "커리어 최고 4위",
+            "메이저 4강 2019 US오픈·2025 윔블던",
+            "주니어 2013 RG·윔블던, ITF 주니어 챔피언",
+            "2014 신인상, 2017 손목 수술 5개월, 2019 컴백상",
+            "2022 BJK컵 우승",
+            "출산 휴가·2024년 10월 복귀",
+            "2025년 421위→11위",
+            "2015 토론토 세레나 승리",
+            "Inactive 표시 없음"
+          ]
+        },
+        {
+          "id": "wta-unitedcup",
+          "url": "https://www.wtatennis.com/news/4432527/united-cup-2026-takeaways-belinda-bencic-back-in-top-10-iga-swiatek-to-focus-on-recovery",
+          "official": true,
+          "checkedAt": "2026-12-17T21:46:00+09:00",
+          "claims": [
+            "9승 1패, 결승에서 폴란드에 패",
+            "톱10 진입(이미 진입으로 서술)"
+          ]
+        },
+        {
+          "id": "wta-toronto",
+          "url": "https://www.wtatennis.com/news/4557859/bencic-withdraws-from-toronto-quarterfinal-with-injury-gauff-advances-to-final-4",
+          "official": true,
+          "checkedAt": "2026-12-17T21:46:00+09:00",
+          "claims": [
+            "2026-08-11 토론토 8강 고관절 부상 기권"
+          ]
+        },
+        {
+          "id": "wta-tokyo",
+          "url": "https://www.wtatennis.com/news/4598982/eala-passes-stojsavljevic-test-in-tokyo-chwalinska-bencic-withdraw",
+          "official": true,
+          "checkedAt": "2026-12-17T21:46:00+09:00",
+          "claims": [
+            "2026-10-26 도쿄 4번 시드·디펜딩 챔피언, 오른쪽 발목 부상 기권"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/elise-mertens",
+      "contentHash": "aecb1de358b398e8cdcdf072f70d3178d7f30e014394c7110c002b3d2b8a15ac",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 복식 6회(연도·대회)와 단식 10개·복식 24개 타이틀, 2018 호주오픈 4강이 WTA 공식 프로필과 일치합니다.",
+        "2026년 몬테레이 준우승·베이징 4강·윔블던 8강·단식 14위 마감을 공식 프로필 그대로 옮겼습니다.",
+        "프로필의 'Inactive' 표시와 11월 30일 WTA 기사(약혼, 은퇴 언급 없음)를 함께 보여 주며 은퇴로 단정하지 않아 상태 설명이 공식 자료와 어긋나지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드: 투핸드)",
+          "reason": "메르텐스의 WTA 공식 프로필에 백핸드 유형이 없어 '투핸드' 표시를 공식 자료로 확인하지 못했습니다.",
+          "fix": "백핸드를 명시한 공식 자료(대회·연맹 선수 프로필)를 찾아 근거로 남기거나, 확인 전까지 백핸드 항목을 숨기도록 처리하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory 2017년 항목",
+          "reason": "'처음 연말 50위 안에 들었습니다'는 WTA 프로필에 없는 해석입니다(프로필은 2017년 35위 마감만 적음).",
+          "fix": "'그해를 35위로 마쳤습니다'까지만 적거나, 이전 연말 순위를 공식 자료로 확인해 근거를 다세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "프로필 박스(백핸드)",
+          "reason": "백핸드 표시를 받치는 출처가 페이지와 제안서 어디에도 없습니다.",
+          "fix": "백핸드 근거 출처를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "경기 스타일 섹션이 다른 선수 페이지와 같은 일반 체크리스트라 메르텐스만의 정보가 없습니다.",
+          "fix": "공식 특집 기사나 대회 기사에서 확인되는 경기 특징을 한두 가지 근거와 함께 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "FAQ 복식 파트너",
+          "reason": "파트너 목록에서 셰쑤웨이(2021 윔블던·2024 호주오픈)와 2021 호주오픈 사발렌카가 빠져 6회 우승의 파트너 구성이 불완전합니다.",
+          "fix": "6회 우승 전부의 파트너를 WTA 프로필 기준으로 적으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle·recentForm",
+          "reason": "'공식 자료에서 확인한 것은…' 같은 템플릿 문장이 반복돼 읽는 흐름이 다소 기계적입니다.",
+          "fix": "반복 문장을 줄이고 선수별 문장으로 다듬으세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "검색 의도(복식 6회 우승과 2026 시즌)에는 답하지만 결론 한 줄 요약이 본문 아래쪽에 있습니다.",
+          "fix": "recentForm 첫 문단에 핵심 답을 한 문장으로 먼저 두세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-mertens",
+          "url": "https://www.wtatennis.com/players/317964/elise-mertens",
+          "official": true,
+          "checkedAt": "2026-12-17T21:46:00+09:00",
+          "claims": [
+            "생년월일·출생지·키·오른손",
+            "Inactive 표시",
+            "단식 10·복식 24 타이틀",
+            "GS 복식 6회와 파트너",
+            "2025 파이널스 복식 우승",
+            "2018 AO 4강",
+            "2017 호바트 첫 우승·35위",
+            "2019 US오픈 복식 우승·단식 8강",
+            "2025 스헤르토헨보스·싱가포르",
+            "2026 몬테레이 준우승·베이징 4강·윔블던 8강·14위"
+          ]
+        },
+        {
+          "id": "wta-wedding",
+          "url": "https://www.wtatennis.com/news/4616876/wedding-bells-on-the-way-for-anna-kalinskaya-elise-mertens",
+          "official": true,
+          "checkedAt": "2026-12-17T21:46:00+09:00",
+          "claims": [
+            "2026-11-30 약혼 발표",
+            "단·복식 톱15 마감",
+            "2026 AO 복식(장솨이) 여섯 번째 GS 복식 타이틀",
+            "은퇴·휴식 언급 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/anna-kalinskaya",
+      "contentHash": "c700f3ce19e5df5a7e2474592035f044f2eee5946ad6b7590d050d738c93a18b",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "생년월일·출생지·키·오른손, 부모의 배드민턴 경력, 커리어 최고 11위(2024-10-28), 단식 26위, 'Inactive' 표시가 WTA 공식 프로필과 일치합니다.",
+        "단식 결승 3회(2024 두바이·베를린, 2025 워싱턴DC 페르난데스에게 패), 2023 미들랜드 WTA 125 우승, 복식 우승 4회, GS 8강 2회, 주니어 기록, 코치 타라비니가 모두 공식 기록과 맞습니다.",
+        "베이징 2회전 정친원전 6-7(4) 6-4 0-3 질병 기권을 WTA 기사대로 적고, Inactive 표시를 은퇴로 단정하지 않았습니다.",
+        "표에 caption·scope·aria-label을 갖춰 접근성이 좋습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드: 투핸드)",
+          "reason": "칼린스카야의 WTA 공식 프로필에 백핸드 유형이 없어 '투핸드' 표시를 공식 자료로 확인하지 못했습니다.",
+          "fix": "백핸드를 명시한 공식 자료(대회·연맹 선수 프로필)를 찾아 근거로 남기거나, 확인 전까지 백핸드 항목을 숨기도록 처리하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "프로필 박스(백핸드)",
+          "reason": "백핸드 표시를 받치는 출처가 페이지와 제안서 어디에도 없습니다.",
+          "fix": "백핸드 근거 출처를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "recentForm",
+          "reason": "2026년 11월 30일 WTA 기사(시즌을 26위로 마감, 은퇴·휴식 언급 없음)를 쓰지 않아 'Inactive' 표시에 대한 최신 공식 맥락이 빠졌습니다. playStyle도 질문 목록뿐입니다.",
+          "fix": "11월 30일 WTA 기사를 근거로 '시즌을 26위로 마쳤고 은퇴·휴식 발표는 없다'는 문장을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 2026년 행",
+          "reason": "WTA 프로필이 적은 2026 롤랑가로스 8강 상대(결승 진출자 흐발린스카)가 빠졌습니다.",
+          "fix": "8강 상대를 프로필 근거로 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle·recentForm",
+          "reason": "'공식 자료에서 확인한 것은…' 같은 템플릿 문장이 반복돼 읽는 흐름이 다소 기계적입니다.",
+          "fix": "반복 문장을 줄이고 선수별 문장으로 다듬으세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "검색 의도(커리어 하이와 현재 상태)에는 답하지만 결론 한 줄 요약이 본문 아래쪽에 있습니다.",
+          "fix": "recentForm 첫 문단에 핵심 답을 한 문장으로 먼저 두세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-kalinskaya",
+          "url": "https://www.wtatennis.com/players/323942/anna-kalinskaya",
+          "official": true,
+          "checkedAt": "2026-12-17T21:46:00+09:00",
+          "claims": [
+            "생년월일·출생지·키·오른손",
+            "부모 배드민턴",
+            "단식 26위·최고 11위(2024-10-28)",
+            "Inactive 표시",
+            "코치 타라비니",
+            "단식 결승 3회",
+            "미들랜드 2023",
+            "복식 우승 4회와 파트너",
+            "GS 8강 2024 AO·2026 RG, 2024 윔블던 16강",
+            "주니어 2015 RG 준우승(바도사)·2016 AO 복식 우승"
+          ]
+        },
+        {
+          "id": "wta-beijing",
+          "url": "https://www.wtatennis.com/news/4586072/sun-16-upsets-bucsa-in-beijing-zheng-advances-after-kalinskaya-retires",
+          "official": true,
+          "checkedAt": "2026-12-17T21:46:00+09:00",
+          "claims": [
+            "2026-10-03 베이징 2회전 정친원전 6-7(4) 6-4 0-3 질병 기권"
+          ]
+        },
+        {
+          "id": "wta-wedding",
+          "url": "https://www.wtatennis.com/news/4616876/wedding-bells-on-the-way-for-anna-kalinskaya-elise-mertens",
+          "official": true,
+          "checkedAt": "2026-12-17T21:46:00+09:00",
+          "claims": [
+            "2026-11-30 시즌 26위 마감, 은퇴·휴식 언급 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "Reviewer wrote reviewedAt 2026-12-17T21:45:00+09:00; set to the time the review actually finished, and every source checkedAt aligned to it, by the integrator.",
+  "checkedAt": "2026-12-17T21:46:00+09:00",
+  "postReviewEdits": []
+}

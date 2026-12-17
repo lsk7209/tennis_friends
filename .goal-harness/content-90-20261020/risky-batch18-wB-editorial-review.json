@@ -1,0 +1,546 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-17T21:47:00+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/donna-vekic, /players/beatriz-haddad-maia, /players/anhelina-kalinina, /players/dayana-yastremska, /players/ekaterina-alexandrova (렌더 객체: vekic·haddad-maia는 new-30.ts, 나머지는 female.ts; player-search-seo.ts 항목 포함, 정적 폴더 없음 확인)",
+  "sourceAccess": "WebFetch로 직접 재확인: WTA 선수 프로필 5개(318516, 318176, 320567, 324261, 319007), WTA 기사 6개(올림픽 결승 4074958, 하다드 마이아 휴식 4556449, 로마 2023 3447362, 야스트렘스카 3866132, 알렉산드로바 톱10 4381136, 서울 2022 2801629), 호주오픈 노스코바전 기사, 롤랑가로스 칼리니나 페이지. 하다드 마이아 2024 US오픈 상대(보즈니아키·무호바)는 wtatennis.com·usopen.org 공식 검색 결과 제목과 스코어 페이지 목록으로 확인(본문은 열지 않음). 다섯 선수 모두 백핸드를 명시한 공식 페이지는 찾지 못함(WTA·롤랑가로스 페이지에 항목 없음). wimbledon.com·olympics.com은 시간 제한으로 열지 않음.",
+  "items": [
+    {
+      "route": "/players/donna-vekic",
+      "contentHash": "93446143741966424dc7a93d625447dbe8d94eff25481836dad95f75410881cf",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "생년월일·출생지·키·오른손잡이, 커리어 최고 17위(2025년 1월 27일), 현재 39위, 투어 단식 5승과 2026 런던 우승(럭키 루저, 결승 라두카누)이 WTA 공식 프로필과 일치합니다.",
+        "2024 파리 올림픽 결승 날짜·점수·장소, 크로아티아 첫 올림픽 여자 단식 메달, 고프전 승리와 코스튜크전 매치 포인트 세이브가 WTA 결승 기사와 일치합니다.",
+        "'Inactive' 표시와 2026년 순위·경기 기록이 함께 있다는 사실을 숨기지 않고 설명해 상태 표기가 공식 자료와 어긋나지 않습니다.",
+        "표에 caption·scope가 있고 외부 링크가 새 창으로 열림을 알려 접근성이 좋습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스 백핸드(backhand: Two-handed → '투핸드')",
+          "reason": "WTA 공식 프로필에 백핸드 항목이 없어 '투핸드' 표기를 공식 출처로 확인하지 못했습니다. 일반적으로 알려진 사실과 어긋나지는 않아 거부권 대신 감점합니다.",
+          "fix": "백핸드를 명시한 공식 출처(대회·투어 페이지)를 찾아 근거로 남기거나, 확인 전까지 프로필 박스에 '공식 자료 미표기' 등으로 처리할 수 있게 하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "playStyle·signatureMatch(올림픽 결승 장면)·fanAppeal",
+          "reason": "WTA 기사는 브레이크 포인트 3개를 막은 게임을 '4-3' 게임으로만 적고 누가 서브했는지 밝히지 않으며, 고프를 '세계 2위'로 적을 뿐 '2번 시드'라고 하지 않습니다. 또 fanAppeal의 '2023년 2019년 이후 처음 톱20 복귀'는 이번 재확인에서 프로필 문구로 확인되지 않았습니다.",
+          "fix": "'3-4 상황'을 '기사가 4-3으로 적은 긴 게임'으로, '2번 시드'를 '세계 2위'로 고치고, 톱20 복귀 문장은 프로필 문구를 다시 확인해 그대로 옮기거나 빼세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "전체 근거",
+          "reason": "근거가 WTA 프로필과 기사 1건뿐이고 윔블던 4강·올림픽 등 대회 측 공식 페이지는 쓰지 않았습니다.",
+          "fix": "2024 윔블던 4강은 wimbledon.com, 올림픽 은메달은 olympics.com 결과 페이지를 함께 링크하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle '영상을 볼 때 확인할 질문'",
+          "reason": "질문이 어느 선수에게나 쓸 수 있는 일반 문항이라 이 선수만의 관전 포인트가 약합니다.",
+          "fix": "올림픽 결승 기사의 브레이크 포인트 수치처럼 출처 있는 장면과 질문을 연결하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "공식 근거 부족으로 경기 스타일 분석이 거의 없습니다.",
+          "fix": "WTA·대회 공식 매치 리포트에서 서브·리턴 통계를 한두 개 더 인용하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "fanAppeal 관전 기록표 예시",
+          "reason": "다른 선수 페이지와 똑같은 예시 메모 표가 반복돼 선수별 문장으로 읽히지 않습니다.",
+          "fix": "표의 예시 항목 하나라도 이 선수의 실제 기록(출처 있는 장면)에 맞춰 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm 'Inactive' 설명",
+          "reason": "'은퇴로 보지 않는다'는 판단은 공식 발표가 아니라 편집부 추론입니다.",
+          "fix": "'WTA 프로필의 Inactive 표시 사유는 공식 자료에 나와 있지 않다'고 분명히 적으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-vekic",
+          "url": "https://www.wtatennis.com/players/318516/donna-vekic",
+          "official": true,
+          "checkedAt": "2026-12-17T21:47:00+09:00",
+          "claims": [
+            "출생 1996-06-28 오시예크, 1.79m, 오른손잡이",
+            "현재 39위, 최고 17위(2025-01-27)",
+            "단식 5승: 2014 쿠알라룸푸르, 2017 노팅엄, 2021 쿠르마예르, 2023 몬테레이, 2026 런던(럭키 루저, 결승 라두카누)",
+            "2018 윔블던 16강(괴르게스), 2019 US오픈 8강(벤치치)·연말 19위, 2021 무릎 수술, 2022 족저근막·무릎·발 부상과 샌디에이고 준우승(시비옹테크), 2023 호주오픈 8강(사발렌카), 2024 바트홈부르크 준우승·윔블던 4강(파올리니)",
+            "최근: 베이징 시비옹테크전 역전패, 싱가포르 8번 시드로 왕신위에게 패",
+            "Inactive 표시, 백핸드 미표기"
+          ]
+        },
+        {
+          "id": "wta-olympic-final",
+          "url": "https://www.wtatennis.com/news/4074958/zheng-holds-off-vekic-in-olympic-gold-medal-final",
+          "official": true,
+          "checkedAt": "2026-12-17T21:47:00+09:00",
+          "claims": [
+            "2024-08-03 필립 샤트리에, 정친원 6-2 6-3",
+            "크로아티아 첫 올림픽 여자 단식 메달",
+            "브레이크 포인트 1/4, '4-3' 게임에서 BP 3개 세이브",
+            "16강 세계 2위 고프 승, 8강 코스튜크전 매치 포인트 세이브"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/beatriz-haddad-maia",
+      "contentHash": "10c8d59a7bdbcd7d840a087521af1f08bf2212a2412cae00e61af98a915d552c",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "생년월일·출생지·키·왼손잡이, 커리어 최고 10위(2023년 6월), 단식 타이틀 4개가 WTA 공식 프로필과 일치합니다.",
+        "2026년 8월 8일 휴식 발표(남은 시즌 휴식, 2027년 보호 랭킹 복귀), 4승 19패·윔블던 예선 티모피바전 패배·5월 톱100 이탈이 WTA 기사와 정확히 일치하고, 상태 박스 '휴식 중'이 공식 자료와 맞습니다.",
+        "1968년 부에노 이후 첫 브라질 여자 메이저 4강, 오픈 시대 브라질 여자 첫 톱10, 단식 4·복식 8 타이틀, 2022 호주오픈 복식 준우승이 기사와 일치합니다.",
+        "2024 US오픈 16강 보즈니아키, 8강 무호바 상대는 WTA·US오픈 공식 기사 제목과 스코어 페이지로 확인됐습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스 백핸드(backhand: Two-handed → '투핸드')",
+          "reason": "WTA 공식 프로필에 백핸드 항목이 없어 '투핸드' 표기를 공식 출처로 확인하지 못했습니다. 일반적으로 알려진 사실과 어긋나지는 않아 거부권 대신 감점합니다.",
+          "fix": "백핸드를 명시한 공식 출처(대회·투어 페이지)를 찾아 근거로 남기거나, 확인 전까지 프로필 박스에 '공식 자료 미표기' 등으로 처리할 수 있게 하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "fanAppeal 관련 선수 링크(2024 US오픈 상대)",
+          "reason": "보즈니아키·무호바를 2024 US오픈 상대로 적었지만 본문에 그 근거 링크가 없습니다(검토자가 공식 기사로 확인함).",
+          "fix": "US오픈 공식 기사 또는 WTA 기사 'Haddad Maia tops Wozniacki' 링크를 해당 문장에 붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle 왼손잡이 질문",
+          "reason": "관전 질문이 일반적인 왼손잡이 관찰법이라 이 선수 고유 정보가 적습니다.",
+          "fix": "출처 있는 경기 통계나 장면과 연결한 질문으로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "signatureMatch",
+          "reason": "대표 경기가 2023 롤랑가로스 '대회 전체'로 되어 있어 개별 경기 내용이 없습니다.",
+          "fix": "2023 롤랑가로스 8강 등 한 경기를 골라 공식 매치 리포트로 점수와 장면을 적으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "fanAppeal 관전 기록표 예시",
+          "reason": "다른 선수 페이지와 똑같은 예시 메모 표가 반복돼 선수별 문장으로 읽히지 않습니다.",
+          "fix": "표의 예시 항목 하나라도 이 선수의 실제 기록(출처 있는 장면)에 맞춰 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "현재 단식 순위를 적지 않아 '지금 어디쯤인가'라는 독자 질문에 대한 답이 비어 있습니다.",
+          "fix": "WTA 프로필에 단식 순위가 표기되지 않는다는 점을 명시하거나 공식 순위 페이지 수치를 날짜와 함께 적으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-bhm",
+          "url": "https://www.wtatennis.com/players/318176/beatriz-haddad-maia",
+          "official": true,
+          "checkedAt": "2026-12-17T21:47:00+09:00",
+          "claims": [
+            "1996-05-30 상파울루, 1.85m, 왼손잡이",
+            "최고 10위, 2023년 6월 톱10",
+            "단식 타이틀 2022 노팅엄·버밍엄, 2023 엘리트 트로피, 2024 서울",
+            "2015 어깨 수술, 2017 윔블던 첫 본선 승리, 2019 아카풀코 스티븐스전 첫 톱10 승리, 2022 토론토 결승(할렙)·호주오픈 복식 결승, 2024 US오픈 8강",
+            "Inactive 표시, 2026 시즌 6월 종료, 백핸드 미표기"
+          ]
+        },
+        {
+          "id": "wta-bhm-break",
+          "url": "https://www.wtatennis.com/news/4556449/haddad-maia-announces-break-from-tennis-it-hasnt-been-easy",
+          "official": true,
+          "checkedAt": "2026-12-17T21:47:00+09:00",
+          "claims": [
+            "2026-08-08 휴식 발표, 2027 보호 랭킹 복귀",
+            "4-19, 티모피바에게 윔블던 예선 1회전 패, 8연패, 5월 톱100 이탈",
+            "부에노 1968 이후 첫 브라질 여자 메이저 4강, 오픈 시대 첫 톱10, 단식 4·복식 8",
+            "2025 시즌 조기 종료, 포르투갈어 영상"
+          ]
+        },
+        {
+          "id": "wta-uso24-wozniacki",
+          "url": "https://www.wtatennis.com/news/4106141/haddad-maia-tops-wozniacki-first-brazilian-in-us-open-quarters-since-1968",
+          "official": true,
+          "checkedAt": "2026-12-17T21:47:00+09:00",
+          "claims": [
+            "2024 US오픈 16강 보즈니아키전 승리(공식 검색 결과 제목으로 확인)"
+          ]
+        },
+        {
+          "id": "wta-uso24-muchova",
+          "url": "https://www.wtatennis.com/tournaments/905/us-open/2024/scores/52766959",
+          "official": true,
+          "checkedAt": "2026-12-17T21:47:00+09:00",
+          "claims": [
+            "2024 US오픈 8강 무호바전(공식 검색 결과로 확인)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/anhelina-kalinina",
+      "contentHash": "ffea21a5c5b5295e848195027f4bce0b3f0a8c7801ac3a8ff427cae0be10eea5",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "생년월일·출생지·키·오른손잡이, 최고 25위(2023년 5월 22일), 현재 55위, 투어 결승 3번 모두 준우승, WTA 125 타이틀 4개가 WTA 공식 프로필과 일치합니다.",
+        "2023 로마 결승(5월 20일, 4-6 0-1 기권, 왼쪽 허벅지, 30번 시드)이 WTA 결승 기사와 정확히 맞습니다.",
+        "롤랑가로스 공식 페이지로 '클레이 스페셜리스트' 일반화를 바로잡은 점이 좋습니다.",
+        "내부 링크(리바키나·부즈코바·파올리니)가 모두 저장소에 존재합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스 백핸드(backhand: Two-handed → '투핸드')",
+          "reason": "WTA 공식 프로필에 백핸드 항목이 없어 '투핸드' 표기를 공식 출처로 확인하지 못했습니다. 일반적으로 알려진 사실과 어긋나지는 않아 거부권 대신 감점합니다.",
+          "fix": "백핸드를 명시한 공식 출처(대회·투어 페이지)를 찾아 근거로 남기거나, 확인 전까지 프로필 박스에 '공식 자료 미표기' 등으로 처리할 수 있게 하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "recentForm '라바트에서 준우승(결승 페타 마르친코에게 패)'",
+          "reason": "WTA 프로필의 상대는 Marcinko(페트라 마르친코)인데 이름이 '페타'로 잘못 적혀 있습니다.",
+          "fix": "'페트라 마르친코'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory·recentForm '2026년 40승 23패'",
+          "reason": "WTA 프로필의 40/23 수치는 'YTD 2026/Career' 전환 표시 옆에 있어 범위가 페이지 사본에서 명확히 드러나지 않습니다.",
+          "fix": "'WTA 프로필의 2026년(YTD) 기록'처럼 범위를 밝히거나 WTA 125 포함 여부를 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle 질문",
+          "reason": "관전 질문이 일반적입니다.",
+          "fix": "로마 결승 등 출처 있는 장면과 연결하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "스타일 분석이 코트별 결과 정리에 그칩니다.",
+          "fix": "공식 매치 리포트에서 경기 내용 한두 가지를 인용하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "fanAppeal 관전 기록표 예시",
+          "reason": "다른 선수 페이지와 똑같은 예시 메모 표가 반복돼 선수별 문장으로 읽히지 않습니다.",
+          "fix": "표의 예시 항목 하나라도 이 선수의 실제 기록(출처 있는 장면)에 맞춰 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm 'Inactive' 설명",
+          "reason": "은퇴가 아니라는 판단은 편집부 추론입니다.",
+          "fix": "Inactive 표시 사유가 공식 자료에 없다는 점을 명시하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-kalinina",
+          "url": "https://www.wtatennis.com/players/320567/anhelina-kalinina",
+          "official": true,
+          "checkedAt": "2026-12-17T21:47:00+09:00",
+          "claims": [
+            "1997-02-07 노바 카호프카, 1.80m, 오른손잡이",
+            "현재 55위, 최고 25위(2023-05-22)",
+            "투어 결승: 2021 부다페스트(푸틴체바), 2023 로마(리바키나), 2026 라바트(Marcinko)",
+            "WTA 125: 2022·2025 리모주, 2026 안탈리아 2·3",
+            "2023 호주오픈 3회전(크레이치코바), 2014 US오픈 주니어 준우승(부즈코바), 2014 호주오픈 주니어 복식 우승",
+            "2015 어깨 10개월, 2025 약 6개월 공백",
+            "최근 닝보 파올리니전 패, Inactive 표시, 백핸드 미표기"
+          ]
+        },
+        {
+          "id": "wta-rome23",
+          "url": "https://www.wtatennis.com/news/3447362/rybakina-takes-rome-title-over-injured-kalinina",
+          "official": true,
+          "checkedAt": "2026-12-17T21:47:00+09:00",
+          "claims": [
+            "2023-05-20 리바키나 6-4 1-0 기권승, 왼쪽 허벅지, 칼리니나 30번 시드"
+          ]
+        },
+        {
+          "id": "rg-kalinina",
+          "url": "https://www.rolandgarros.com/en-us/players/31276-a.kalinina",
+          "official": true,
+          "checkedAt": "2026-12-17T21:47:00+09:00",
+          "claims": [
+            "롤랑가로스 최고 2회전(2021·2022·2025), 오른손잡이, 백핸드 미표기"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/dayana-yastremska",
+      "contentHash": "3799da8932a85ced02eb89af405efa4116401ce39be270e1f663a2db21289c19",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "생년월일·출생지·키·오른손잡이, 최고 21위, 현재 100위, 투어 3승과 WTA 125 2승이 WTA 공식 프로필과 일치합니다.",
+        "2024 호주오픈 8강 노스코바전 6-3 6-4, 1978년 이후 첫 예선 통과자 4강, 우크라이나 세 번째 메이저 4강이 호주오픈 공식 기사와 일치합니다.",
+        "예선 3경기 모두 3세트, 본선 상대 네 명, 2021년 잠정 정지와 '과실 없음' 해제가 WTA 기사와 일치하고 표현도 절제돼 있습니다.",
+        "2026년 가을 광저우·홍콩 출전 기록으로 현역 표기를 뒷받침했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스 백핸드(backhand: Two-handed → '투핸드')",
+          "reason": "WTA 공식 프로필에 백핸드 항목이 없어 '투핸드' 표기를 공식 출처로 확인하지 못했습니다. 일반적으로 알려진 사실과 어긋나지는 않아 거부권 대신 감점합니다.",
+          "fix": "백핸드를 명시한 공식 출처(대회·투어 페이지)를 찾아 근거로 남기거나, 확인 전까지 프로필 박스에 '공식 자료 미표기' 등으로 처리할 수 있게 하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "growthStory·signatureMatch",
+          "reason": "독자가 가장 궁금해할 2024 호주오픈 4강 결과(상대·점수)가 빠져 있습니다.",
+          "fix": "호주오픈 공식 4강 기사로 상대와 점수를 확인해 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle 질문",
+          "reason": "관전 질문이 일반적입니다.",
+          "fix": "호주오픈 기사 속 장면과 연결하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory",
+          "reason": "2024 호주오픈 4강 이후 2024~2025년 흐름이 비어 있습니다.",
+          "fix": "WTA 프로필의 2024~2025년 주요 결과를 한두 줄 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "스타일 분석이 없습니다.",
+          "fix": "공식 매치 리포트의 수치를 인용하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "fanAppeal 인용",
+          "reason": "WTA 기사는 그가 8강 뒤 '썼다(wrote)'고 하는데 본문은 '말했고'로 옮겼습니다.",
+          "fix": "'8강 승리 뒤 \"싸우는 우리 국민이 자랑스럽다\"고 적었고'로 고치세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "WTA 프로필의 'Inactive' 표시를 언급하지 않아 공식 프로필을 연 독자가 혼란을 느낄 수 있습니다.",
+          "fix": "Inactive 표시가 있으나 2026년 가을 경기 기록이 있다는 점을 함께 적으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-yastremska",
+          "url": "https://www.wtatennis.com/players/324261/dayana-yastremska",
+          "official": true,
+          "checkedAt": "2026-12-17T21:47:00+09:00",
+          "claims": [
+            "2000-05-15 오데사, 1.75m, 오른손잡이",
+            "현재 100위, 최고 21위(날짜 없음)",
+            "투어: 2018 홍콩, 2019 후아힌·스트라스부르; WTA 125: 2023 코제르키, 2026 파르마",
+            "2019 윔블던 16강, 2024 호주오픈 예선 통과 4강, 5세 시작·이스탄불 훈련",
+            "최근 광저우·홍콩, Inactive 표시, 백핸드 미표기"
+          ]
+        },
+        {
+          "id": "ao-noskova",
+          "url": "https://ausopen.com/articles/news/qualifier-yastremska-dismisses-noskova-head-semis",
+          "official": true,
+          "checkedAt": "2026-12-17T21:47:00+09:00",
+          "claims": [
+            "2024-01-24 노스코바 6-3 6-4",
+            "1978년 도리 이후 첫 예선 통과자 4강",
+            "스비톨리나·안드레이 메드베데프에 이은 세 번째 우크라이나 메이저 4강"
+          ]
+        },
+        {
+          "id": "wta-yastremska-ao24",
+          "url": "https://www.wtatennis.com/news/3866132/yastremska",
+          "official": true,
+          "checkedAt": "2026-12-17T21:47:00+09:00",
+          "claims": [
+            "예선 3경기 모두 3세트",
+            "본선 본드로우쇼바·나바로·아자렌카·노스코바, 노스코바의 시비옹테크전 승리",
+            "2021-01 ITF 잠정 정지, 약 6개월 뒤 과실 없음으로 해제",
+            "2018 2000년대생 첫 톱100",
+            "\"I'm proud of our fighting people\"(wrote), \"my mission\""
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/ekaterina-alexandrova",
+      "contentHash": "ea92d554dbf88512693a7825241a5e061af5efd0a3b8471cceb2087482ab2841",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "생년월일·출생지·키·오른손잡이, 코치·좋아하는 샷과 코트, 현재 32위·최고 10위, 단식 5승과 리모주 WTA 125 3승이 WTA 공식 프로필과 일치합니다.",
+        "2022 서울 결승(9월 25일, 1번 시드 오스타펜코 7-6(4) 6-0, 통산 3번째)이 WTA 기사와 일치합니다.",
+        "2025년 10월 13일 30세 11개월 첫 톱10, 역대 세 번째 고령 첫 진입, 2025년 메이저 3회 연속 16강이 WTA 순위 기사와 일치합니다.",
+        "한국 독자에게 서울 대회 인연을 공식 근거로 연결해 검색 의도에 잘 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스 백핸드(backhand: Two-handed → '투핸드')",
+          "reason": "WTA 공식 프로필에 백핸드 항목이 없어 '투핸드' 표기를 공식 출처로 확인하지 못했습니다. 일반적으로 알려진 사실과 어긋나지는 않아 거부권 대신 감점합니다.",
+          "fix": "백핸드를 명시한 공식 출처(대회·투어 페이지)를 찾아 근거로 남기거나, 확인 전까지 프로필 박스에 '공식 자료 미표기' 등으로 처리할 수 있게 하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle 질문",
+          "reason": "관전 질문이 일반적입니다.",
+          "fix": "서울 결승 기사 장면과 연결하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 2025년 행",
+          "reason": "WTA 프로필·기사는 2025년 린츠 우승 외 500 결승을 세 번(닝보·서울·몬테레이)으로 적는데 표는 두 번만 적었습니다.",
+          "fix": "2025년 칸에 닝보 결승을 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle 인용",
+          "reason": "WTA 기사 원문은 'more lethal player off the ground'인데 따옴표 안에 '더 위협적인 선수'로 옮겨 직접 인용처럼 보입니다.",
+          "fix": "'그라운드 스트로크에서 더 치명적인 선수'로 원문에 가깝게 옮기거나 따옴표를 빼고 요약임을 밝히세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "WTA 프로필의 'Inactive' 표시를 언급하지 않았고, 2026년 그랜드슬램 결과가 프로필에 없어 '최고 성적 16강' 답이 언제 기준인지 밝히지 않았습니다.",
+          "fix": "Inactive 표시와 확인 날짜를 적고, FAQ 그랜드슬램 답에 '2026년 12월 WTA 프로필 기준'을 붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-alexandrova",
+          "url": "https://www.wtatennis.com/players/319007/ekaterina-alexandrova",
+          "official": true,
+          "checkedAt": "2026-12-17T21:47:00+09:00",
+          "claims": [
+            "1994-11-15 첼랴빈스크, 1.75m, 오른손잡이, 코치 이고르 안드레예프, 포핸드·하드",
+            "현재 32위, 최고 10위(2025-10-13)",
+            "단식: 2020 선전, 2022 스헤르토헨보스·서울, 2023 스헤르토헨보스, 2025 린츠; WTA 125 리모주 2016·2018·2019",
+            "2026 아부다비 준우승(Bejlek), 2026 복식 아부다비·베를린",
+            "2023 윔블던 16강(사발렌카)을 메이저 최고 성적으로 표기",
+            "최근 닝보·도쿄, Inactive 표시, 백핸드 미표기"
+          ]
+        },
+        {
+          "id": "wta-top10",
+          "url": "https://www.wtatennis.com/news/4381136/rankings-watch-alexandrova-makes-top-10-debut-bejlek-cracks-top-100",
+          "official": true,
+          "checkedAt": "2026-12-17T21:47:00+09:00",
+          "claims": [
+            "2025-10-13 첫 톱10(10위), 30세 11개월, 역대 세 번째 고령",
+            "2025 롤랑가로스·윔블던·US오픈 16강",
+            "린츠 첫 500 우승, 몬테레이·서울 결승"
+          ]
+        },
+        {
+          "id": "wta-seoul22",
+          "url": "https://www.wtatennis.com/news/2801629/alexandrova-defeats-ostapenko-in-seoul-to-capture-third-title",
+          "official": true,
+          "checkedAt": "2026-12-17T21:47:00+09:00",
+          "claims": [
+            "2022-09-25 1번 시드 오스타펜코 7-6(4) 6-0",
+            "2022년 두 번째·통산 세 번째 타이틀",
+            "'more lethal player off the ground', 'quickness around the court proved key'"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "Reviewer wrote reviewedAt 2026-12-17T21:46:00+09:00; set to the time the review actually finished, and every source checkedAt aligned to it, by the integrator.",
+  "checkedAt": "2026-12-17T21:47:00+09:00",
+  "postReviewEdits": []
+}

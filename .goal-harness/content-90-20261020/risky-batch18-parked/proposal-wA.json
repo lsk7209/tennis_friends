@@ -1,0 +1,492 @@
+{
+  "author": "Risky batch 18 WTA authors A1/A2 (executor)",
+  "items": [
+    {
+      "route": "/players/bianca-andreescu",
+      "readerQuestion": "비앙카 안드레스쿠는 2019년 US오픈 우승 뒤 어떤 부상 공백을 겪었고, 2026년에는 어떤 성적을 냈나?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "bianca-andreescu",
+          "field": "longBio",
+          "newValue": "캐나다의 WTA 선수입니다. 2019년 US오픈 단식에서 우승했고, 같은 해 인디언웰스와 토론토에서도 우승했습니다. 2020년과 2024년 부상 공백을 거쳤고, 2026년 WTA 125 대회 우승으로 11월 순위를 77위까지 올렸습니다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "bianca-andreescu",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2019년 US오픈 단식 우승자인 캐나다 선수. 부상 공백 뒤 2026년 WTA 125 대회 우승으로 순위를 다시 끌어올렸습니다.",
+            "whyNotable": "<p>비앙카 안드레스쿠(Bianca Andreescu)는 캐나다의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/325088/bianca-andreescu\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2000년 6월 16일 캐나다 온타리오주 미시소거에서 태어났고, 키는 1.70m, 오른손잡이입니다.</p><ul><li>2019년 US오픈 단식 우승. WTA 프로필은 이를 오픈 시대 캐나다 여자 선수의 첫 메이저 단식 우승으로 적고 있습니다.</li><li>같은 2019년에 인디언웰스와 토론토에서도 우승해, WTA 투어 단식 타이틀은 모두 2019년에 나온 3개입니다.</li><li>WTA 프로필의 커리어 최고 단식 순위는 4위입니다(날짜는 프로필에 없음). 2019년은 5위로 마쳤습니다.</li></ul><p>그 뒤로는 부상이 길었습니다. 프로필은 2020년 시즌을 부상으로 통째로 쉬었고, 2024년에는 허리 부상으로 약 9개월을 쉰 뒤 돌아와 스헤르토헨보스 결승에 올랐다고 적고 있습니다.</p>",
+            "playStyle": "<p>이 페이지는 안드레스쿠의 경기 스타일을 점수로 매기지 않습니다. 공식 자료에서 확인한 사실은 오른손잡이라는 것까지이고, 구질이나 전술에 대한 평가는 공식 특집 기사로 확인하지 못해 싣지 않았습니다.</p><h3>경기 볼 때 적어 둘 것 (편집부 정리)</h3><ul><li>날짜와 대회 이름, 라운드</li><li>그날 WTA 공식 프로필에 적힌 순위</li><li>세트 스코어와, 직접 본 장면 한두 개(예: 어떤 공으로 포인트를 끝냈는지)</li></ul><p>숫자는 이 페이지가 아니라 경기 당일 공식 프로필과 대회 기록에서 확인하세요. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "growthStory": "<p><a href=\"https://www.wtatennis.com/players/325088/bianca-andreescu\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 프로필</a> 기준 주요 흐름입니다.</p><ul><li>2019년 1월 28일 처음 100위 안에 들었고, 같은 해 8월 12일 20위 안에 들었습니다.</li><li>2019년 WTA 신인상(Newcomer of the Year)을 받았고, WTA 파이널스에 한 번 출전해 조별리그 2패를 기록했습니다.</li><li>2021년 마이애미, 2022년 바트홈부르크, 2024년 스헤르토헨보스에서 준우승했습니다.</li><li>2023년 롤랑가로스 혼합복식에서 준우승했습니다.</li></ul>",
+            "signatureMatch": {
+              "title": "2019 US오픈 여자 단식 우승",
+              "date": "2019년 9월",
+              "description": "WTA 공식 프로필은 이 우승을 오픈 시대 캐나다 여자 선수의 첫 메이저 단식 우승으로 기록합니다. 같은 해 인디언웰스와 토론토 우승에 이어 나온 세 번째 투어 타이틀이며, 지금까지 안드레스쿠의 유일한 메이저 단식 타이틀입니다.",
+              "sourceUrl": "https://www.wtatennis.com/players/325088/bianca-andreescu"
+            },
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 17일. 현역 선수입니다.</strong></p><p>2026년에는 WTA 125 대회에서 결과가 나왔습니다. <a href=\"https://www.wtatennis.com/players/325088/bianca-andreescu\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 프로필</a>에는 2026년 로베레토 우승과 오스틴 준우승이 올라 있습니다. 2026년 11월 16일자 <a href=\"https://www.wtatennis.com/news/4609878/rankings-watch-andreeva-ends-year-at-no-2-andreescu-continues-resurgence\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 순위 기사</a>는 안드레스쿠가 콜롬비아 소포 WTA 125 대회(클레이)에서 우승해 그 주 순위가 77위가 됐고, 이는 2023년 10월 이후 가장 높은 순위라고 전했습니다. 같은 기사에 따르면 2025년을 227위로 마쳤고, 기사 시점 기준 최근 5주 동안 결승 4번에 올라 3번 우승했습니다.</p><p>순위는 매주 바뀝니다. 지금 순위는 경기 전에 WTA 공식 프로필에서 다시 확인하세요. 비교해 볼 다른 선수: <a href=\"/players/belinda-bencic\">벨린다 벤치치</a>, <a href=\"/players/elise-mertens\">엘리스 메르텐스</a>.</p>",
+            "faq": [
+              {
+                "question": "안드레스쿠는 지금도 현역인가요?",
+                "answer": "네. WTA 공식 프로필과 2026년 11월 16일자 WTA 기사에 2026년 대회 결과가 올라 있습니다. 은퇴 발표는 확인되지 않았습니다."
+              },
+              {
+                "question": "그랜드슬램 우승은 몇 번인가요?",
+                "answer": "단식 우승은 2019년 US오픈 한 번입니다. 2023년 롤랑가로스 혼합복식에서는 준우승했습니다(WTA 프로필 기준)."
+              },
+              {
+                "question": "왜 순위가 한동안 낮았나요?",
+                "answer": "WTA 프로필에 따르면 2020년 시즌 전체를 부상으로 쉬었고, 2024년에도 허리 부상으로 약 9개월을 쉬었습니다. 2026년 하반기 WTA 125 대회 우승으로 순위를 다시 올렸습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "bianca-andreescu",
+          "field": "title",
+          "newValue": "비앙카 안드레스쿠 프로필 | 2019 US오픈 우승, 부상 공백과 2026년 복귀 기록"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "bianca-andreescu",
+          "field": "description",
+          "newValue": "비앙카 안드레스쿠(Bianca Andreescu) WTA 프로필. 2019년 US오픈·인디언웰스·토론토 우승, 2020·2024년 부상 공백, 2026년 WTA 125 우승과 11월 순위를 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "bianca-andreescu",
+          "field": "aliases",
+          "newValue": [
+            "비앙카 안드레스쿠",
+            "안드레스쿠",
+            "Bianca Andreescu",
+            "Andreescu",
+            "안드레스쿠 US오픈"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "bianca-andreescu",
+          "field": "focus",
+          "newValue": "2019년 US오픈 단식 우승과 같은 해 투어 타이틀 3개, 부상 공백, 2026년 WTA 125 대회 결과와 날짜를 밝힌 순위"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/325088/bianca-andreescu",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2000-06-16 미시소거 출생, 1.70m(5'7\"), 오른손잡이",
+            "커리어 최고 4위(날짜 없음)",
+            "투어 단식 타이틀 3개: 2019 인디언웰스·토론토·US오픈",
+            "2019 US오픈: 오픈 시대 캐나다 여자 선수 첫 메이저 단식 우승",
+            "2019년 5위로 마감, 신인상, WTA 파이널스 0-2",
+            "2019-01-28 톱100, 2019-08-12 톱20",
+            "2020년 부상으로 시즌 결장; 2024년 허리 부상 9개월 공백 뒤 스헤르토헨보스 결승",
+            "준우승: 2021 마이애미, 2022 바트홈부르크, 2024 스헤르토헨보스; 2023 롤랑가로스 혼합복식 준우승",
+            "2026 로베레토 WTA 125 우승, 오스틴 WTA 125 준우승"
+          ],
+          "limitations": "WebFetch 저장본(수집일 불명). 백핸드 형태는 프로필에 없음. 현재 순위와 갱신 날짜가 표시되지 않음. 2019 US오픈 결승 상대·스코어는 이 페이지에서 확인하지 못함."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4609878/rankings-watch-andreeva-ends-year-at-no-2-andreescu-continues-resurgence",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2026-11-16 기사: 소포 WTA 125(콜롬비아, 클레이) 우승, 결승 만들릭 6-3 6-3",
+            "그 주 순위 77위, 2023년 10월 이후 최고",
+            "2025년 227위로 마감",
+            "최근 5주 결승 4회, 우승 3회"
+          ],
+          "limitations": "기사의 '13계단 상승(100→77)'은 계산이 맞지 않아 인용하지 않음. 12월 현재 순위는 아님."
+        }
+      ],
+      "removedClaims": [
+        "결승에서 세레나 윌리엄스를 2-0으로 이겼다는 서술과 '2만 관중' (이번 확인에서 공식 출처를 열지 못해 삭제)",
+        "'캐나다인 최초의 그랜드슬램 단식 우승자' 무조건 표현 → WTA 프로필 표현('오픈 시대 캐나다 여자 선수 첫 메이저 단식 우승')으로 한정",
+        "'150위권 밖에서 연말 Top 5' 중 시작 순위",
+        "루마니아 이민자 가정·루마니아에서 테니스 시작",
+        "반려견 '코코', 명상 루틴",
+        "'파워·기술·멘탈 완성형', '드라마 퀸', 변칙 플레이 등 평가",
+        "hexagonStats 능력치 점수 전체",
+        "'최근 투어 복귀', '언제든 우승권' 등 날짜 없는 현재형"
+      ],
+      "notes": "렌더: 정적 폴더 없음 → src/app/players/[slug]/page.tsx. 이 슬러그는 female.ts에만 있어 female.ts 항목을 바꾼다. detailedProfile 전체 교체, hexagonStats 키는 의도적으로 제외. signatureMatch.description·faq.answer는 일반 텍스트. careerStatus는 현역이라 설정하지 않음. backhand는 'Two-handed'로 저장돼 있으나 열어 본 WTA 공식 프로필에 백핸드 항목이 없어 공식 확인 못 함 — 변경하지 않았음(검토자 확인 필요). 생년월일·키 필드는 저장돼 있지 않아 본문에만 적음. oneLineSummary 앞 70자: '2019년 US오픈 단식 우승자인 캐나다 선수. 부상 공백 뒤 2026년 WTA 125 대회 우승으로 순위를' — 완결된 사실 문장으로 끊김."
+    },
+    {
+      "route": "/players/belinda-bencic",
+      "readerQuestion": "벨린다 벤치치는 올림픽 금메달 뒤 출산과 복귀를 거쳐 2025~2026년에 어떤 성적을 냈나?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "belinda-bencic",
+          "field": "longBio",
+          "newValue": "스위스의 WTA 선수입니다. 2020 도쿄 올림픽(2021년 개최) 여자 단식 금메달과 복식 은메달을 땄고, WTA 투어 단식 타이틀은 10개입니다. 출산 뒤 2024년 10월 복귀해 2025년 도쿄·아부다비에서 우승했습니다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "belinda-bencic",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2021년 열린 도쿄 올림픽 여자 단식 금메달리스트인 스위스 선수. 출산 뒤 2024년 10월 복귀했습니다.",
+            "whyNotable": "<p>벨린다 벤치치(Belinda Bencic)는 스위스의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/319001/belinda-bencic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1997년 3월 10일 스위스 플라빌에서 태어났고, 키는 1.75m, 오른손잡이입니다.</p><ul><li>2020 도쿄 올림픽(2021년 개최) 여자 단식 금메달, 비크토리야 골루비치와 함께 복식 은메달.</li><li>WTA 투어 단식 타이틀 10개(2015 이스트본·토론토, 2019 두바이·모스크바, 2021 올림픽, 2022 찰스턴, 2023 애들레이드 2·아부다비, 2025 도쿄·아부다비).</li><li>커리어 최고 단식 순위 4위(프로필에 날짜 없음). 메이저 단식 최고 성적은 4강으로, 2019년 US오픈과 2025년 윔블던입니다.</li></ul><p>2015년 토론토 우승 때 당시 세계 1위 세레나 윌리엄스를 이겼고, 2022년에는 스위스의 빌리 진 킹 컵 우승에 힘을 보탰습니다(WTA 프로필).</p>",
+            "playStyle": "<p>이 페이지는 벤치치의 경기 스타일을 점수로 매기지 않습니다. 공식 자료에서 확인한 것은 오른손잡이라는 사실까지이며, 타이밍이나 전술에 대한 평가는 공식 특집 기사로 확인하지 못해 싣지 않았습니다.</p><h3>경기 볼 때 적어 둘 것 (편집부 정리)</h3><ul><li>날짜와 대회 이름, 라운드</li><li>그날 WTA 공식 프로필에 적힌 순위</li><li>세트 스코어와, 직접 본 장면 한두 개(예: 어떤 공으로 포인트를 끝냈는지)</li></ul><p>숫자는 이 페이지가 아니라 경기 당일 공식 프로필과 대회 기록에서 확인하세요. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "growthStory": "<p><a href=\"https://www.wtatennis.com/players/319001/belinda-bencic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 프로필</a>에 적힌 흐름입니다.</p><ul><li>2013년 롤랑가로스·윔블던 주니어 단식 우승, ITF 주니어 세계 챔피언.</li><li>2014년 WTA 신인상, 2015년 첫 투어 타이틀 2개.</li><li>2017년 손목 수술로 5개월을 쉬었고, 2019년 WTA 컴백 선수상을 받았습니다.</li><li>2023년 샌디에이고 대회를 마지막으로 출산 휴가에 들어갔고, 2024년 10월 복귀했습니다.</li><li>2025년 1월 421위에서 시작해 그해를 11위로 마쳤습니다.</li></ul>",
+            "signatureMatch": {
+              "title": "2020 도쿄 올림픽 여자 단식 금메달",
+              "date": "2021년 (대회는 2021년 개최)",
+              "description": "WTA 공식 프로필은 2021년 항목에 올림픽 단식 금메달과 골루비치와의 복식 은메달을 함께 적고 있습니다. 결승 상대와 스코어는 이번 확인에서 공식 경기 기록을 열지 못해 적지 않았습니다.",
+              "sourceUrl": "https://www.wtatennis.com/players/319001/belinda-bencic"
+            },
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 17일. 현역 선수입니다.</strong></p><ul><li>2026년 1월: 유나이티드컵에서 9승 1패로 스위스의 준우승을 이끌었고, 이 결과로 톱10에 복귀할 것으로 전해졌습니다(<a href=\"https://www.wtatennis.com/news/4432527/united-cup-2026-takeaways-belinda-bencic-back-in-top-10-iga-swiatek-to-focus-on-recovery\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사, 2026-01-11</a>).</li><li>2026년 8월: 토론토 대회 8강을 앞두고 엉덩이(고관절) 부상으로 기권했습니다(<a href=\"https://www.wtatennis.com/news/4557859/bencic-withdraws-from-toronto-quarterfinal-with-injury-gauff-advances-to-final-4\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사, 2026-08-11</a>).</li><li>2026년 10월: 도쿄 대회에 4번 시드이자 디펜딩 챔피언으로 나섰다가 오른쪽 발목 부상으로 기권했습니다(<a href=\"https://www.wtatennis.com/news/4598982/eala-passes-stojsavljevic-test-in-tokyo-chwalinska-bencic-withdraw\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사, 2026-10-26</a>).</li></ul><p>이번에 열어 본 공식 자료에는 2026년 단식 타이틀이나 12월 현재 순위가 나오지 않습니다. 지금 순위는 WTA 공식 프로필에서 확인하세요. 비교해 볼 다른 선수: <a href=\"/players/elise-mertens\">엘리스 메르텐스</a>, <a href=\"/players/bianca-andreescu\">비앙카 안드레스쿠</a>.</p>",
+            "faq": [
+              {
+                "question": "벤치치는 출산 뒤 언제 복귀했나요?",
+                "answer": "WTA 공식 프로필에 따르면 2023년 샌디에이고 대회 뒤 출산 휴가에 들어갔고 2024년 10월 복귀했습니다. 2025년에는 도쿄와 아부다비에서 우승했습니다."
+              },
+              {
+                "question": "올림픽 메달은 무엇인가요?",
+                "answer": "2021년에 열린 2020 도쿄 올림픽에서 여자 단식 금메달, 비크토리야 골루비치와 함께 여자 복식 은메달을 땄습니다(WTA 프로필 기준)."
+              },
+              {
+                "question": "2026년 하반기에 부상이 있었나요?",
+                "answer": "WTA 기사에 따르면 2026년 8월 토론토 8강을 앞두고 고관절 부상으로, 10월 도쿄 대회에서는 오른쪽 발목 부상으로 기권했습니다. 부상 정도나 회복 기간은 공식 기사에 나오지 않습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "belinda-bencic",
+          "field": "title",
+          "newValue": "벨린다 벤치치 프로필 | 도쿄 올림픽 단식 금메달, 출산 뒤 복귀와 2026년 기록"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "belinda-bencic",
+          "field": "description",
+          "newValue": "벨린다 벤치치(Belinda Bencic) WTA 프로필. 2020 도쿄 올림픽 단식 금메달, 투어 단식 타이틀 10개, 출산 뒤 2024년 복귀, 2026년 유나이티드컵과 부상 기권 소식을 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "belinda-bencic",
+          "field": "aliases",
+          "newValue": [
+            "벨린다 벤치치",
+            "벤치치",
+            "Belinda Bencic",
+            "Bencic",
+            "벤치치 올림픽"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "belinda-bencic",
+          "field": "focus",
+          "newValue": "2020 도쿄 올림픽 단식 금메달·복식 은메달, 커리어 최고 4위, 출산 뒤 복귀와 2026년 날짜별 기록"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/319001/belinda-bencic",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "1997-03-10 플라빌 출생, 1.75m(5'9\"), 오른손잡이",
+            "커리어 최고 4위(날짜 없음)",
+            "투어 단식 타이틀 10개와 연도별 목록",
+            "2021 올림픽 단식 금·골루비치와 복식 은",
+            "2019 US오픈 4강, 2025 윔블던 4강(두 번째 메이저 4강)",
+            "2015 토론토에서 세계 1위 세레나 이김",
+            "2022 빌리 진 킹 컵 우승 기여",
+            "2013 롤랑가로스·윔블던 주니어 우승, ITF 주니어 세계 챔피언; 2014 신인상; 2017 손목 수술 5개월; 2019 컴백 선수상",
+            "2023 샌디에이고 뒤 출산 휴가, 2024년 10월 복귀",
+            "2025년 1월 421위 → 연말 11위"
+          ],
+          "limitations": "WebFetch 저장본(수집일 불명, 2025 시즌 리뷰까지 반영). 백핸드 형태와 2026년 결과, 현재 순위는 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4432527/united-cup-2026-takeaways-belinda-bencic-back-in-top-10-iga-swiatek-to-focus-on-recovery",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2026-01-11 기사: 유나이티드컵 9승 1패, 스위스 준우승(결승에서 폴란드에 패)",
+            "유나이티드컵 결과로 톱10 진입"
+          ],
+          "limitations": "새 순위 숫자와 적용 날짜는 기사에 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4557859/bencic-withdraws-from-toronto-quarterfinal-with-injury-gauff-advances-to-final-4",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2026-08-11 토론토 8강 고관절(hip) 부상 기권"
+          ],
+          "limitations": "부상 정도·회복 기간 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4598982/eala-passes-stojsavljevic-test-in-tokyo-chwalinska-bencic-withdraw",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2026-10-26 도쿄 4번 시드·디펜딩 챔피언, 오른쪽 발목 부상으로 기권"
+          ],
+          "limitations": "이후 출전 여부 없음."
+        }
+      ],
+      "removedClaims": [
+        "결승에서 마르케타 본드로우쇼바를 2-1로 이겼다는 서술과 결승 날짜 2021-07-31(이번에 공식 경기 기록을 열지 못해 삭제)",
+        "'스위스 첫 금메달' 서술",
+        "힝기스 어머니 멜라니 몰리터에게 4살부터 지도·'제2의 힝기스'·슬로바키아계 이민자 가정",
+        "힝기스와 복식 우승 FAQ",
+        "'주니어 세계 1위' 표현 → 프로필의 'ITF 주니어 세계 챔피언'으로 교체",
+        "'스위스 요정', '천재적 타이밍', '라이징 샷', '미소 천사·인싸' 등 평가",
+        "hexagonStats 점수 전체",
+        "'2024년 4월 딸 출산, 복귀 준비 중'(낡은 현재형)"
+      ],
+      "notes": "렌더: 정적 폴더 없음 → [slug]. female.ts에만 있어 female.ts 항목 변경. hexagonStats 제외, careerStatus 미설정(현역: 2026년 10월 대회 출전 기사). backhand 'Two-handed' 저장값은 공식 프로필에 백핸드 항목이 없어 확인 못 함 — 변경 안 함. oneLineSummary 앞 70자는 '2021년 열린 도쿄 올림픽 여자 단식 금메달리스트인 스위스 선수. 출산 뒤 2024년 10월 복귀했습니다.'로 완결."
+    },
+    {
+      "route": "/players/elise-mertens",
+      "readerQuestion": "엘리스 메르텐스는 단식과 복식에서 어떤 큰 대회 기록을 냈고, 2026년 시즌은 어땠나?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "elise-mertens",
+          "field": "longBio",
+          "newValue": "벨기에의 WTA 선수입니다. 그랜드슬램 여자 복식에서 6번 우승했고(최근 2026년 호주오픈), WTA 투어 단식 타이틀은 10개입니다. 단식 최고 메이저 성적은 2018년 호주오픈 4강이며, 2026년 단식을 14위로 마쳤습니다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "elise-mertens",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "그랜드슬램 여자 복식 6회 우승, 투어 단식 타이틀 10개를 가진 벨기에 선수. 2026년 호주오픈 복식에서 우승했습니다.",
+            "whyNotable": "<p>엘리스 메르텐스(Elise Mertens)는 벨기에의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/317964/elise-mertens\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1995년 11월 17일 벨기에 뢰번에서 태어났고, 키는 1.79m, 오른손잡이입니다.</p><p>단식과 복식을 함께 뛰며 두 부문 모두에서 결과를 낸 선수입니다.</p><ul><li>그랜드슬램 여자 복식 우승 6회: 2019 US오픈, 2021 호주오픈·윔블던, 2024 호주오픈, 2025 윔블던, 2026 호주오픈.</li><li>2025년 WTA 파이널스 복식 우승(베로니카 쿠데르메토바와).</li><li>WTA 투어 단식 타이틀 10개, 복식 타이틀 24개(프로필 기준).</li><li>그랜드슬램 단식 최고 성적은 2018년 호주오픈 4강입니다.</li></ul>",
+            "playStyle": "<p>이 페이지는 메르텐스의 경기 스타일을 점수로 매기지 않습니다. 공식 자료에서 확인한 것은 오른손잡이라는 사실과 단식·복식을 병행한다는 점까지이며, 수비나 서브에 대한 평가는 공식 특집 기사로 확인하지 못해 싣지 않았습니다.</p><h3>경기 볼 때 적어 둘 것 (편집부 정리)</h3><ul><li>날짜와 대회 이름, 라운드</li><li>그날 WTA 공식 프로필에 적힌 순위</li><li>세트 스코어와, 직접 본 장면 한두 개(예: 어떤 공으로 포인트를 끝냈는지)</li></ul><p>숫자는 이 페이지가 아니라 경기 당일 공식 프로필과 대회 기록에서 확인하세요. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "growthStory": "<p><a href=\"https://www.wtatennis.com/players/317964/elise-mertens\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 프로필</a>에 적힌 흐름입니다.</p><ul><li>2017년 호바트에서 첫 투어 단식 타이틀을 땄고, 그해를 35위로 마쳐 처음 연말 50위 안에 들었습니다.</li><li>2018년 호주오픈에서 첫 그랜드슬램 단식 4강에 올랐습니다.</li><li>2019년 US오픈에서 아리나 사발렌카와 첫 메이저 복식 우승을 했고, 같은 대회 단식에서 처음 8강에 올랐습니다.</li><li>2025년 스헤르토헨보스와 싱가포르에서 단식 우승을 추가했습니다.</li></ul>",
+            "signatureMatch": {
+              "title": "2026 호주오픈 여자 복식 우승 (장솨이와)",
+              "date": "2026년 1월",
+              "description": "WTA 공식 프로필과 2026년 11월 30일자 WTA 기사가 모두 이 우승을 메르텐스의 여섯 번째 그랜드슬램 복식 타이틀로 기록합니다. 파트너는 중국의 장솨이였습니다.",
+              "sourceUrl": "https://www.wtatennis.com/players/317964/elise-mertens"
+            },
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 17일.</strong></p><p><a href=\"https://www.wtatennis.com/players/317964/elise-mertens\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 프로필</a>의 2026년 정리에 따르면 메르텐스는 몬테레이에서 단식 준우승, 베이징(WTA 1000) 4강, 윔블던 8강(2020년 US오픈 이후 첫 메이저 단식 8강)을 기록했고, 단식을 14위로 마쳤습니다. 2026년 11월 30일자 <a href=\"https://www.wtatennis.com/news/4616876/wedding-bells-on-the-way-for-anna-kalinskaya-elise-mertens\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>는 그가 단식과 복식 모두 15위 안에서 시즌을 마쳤고, 오프시즌을 시작하며 약혼을 발표했다고 전했습니다.</p><p>참고: 2026년 12월 확인한 WTA 프로필에는 'Inactive' 표시가 보였지만, 같은 시기 WTA 기사에는 은퇴나 휴식 발표가 없습니다. 이 페이지는 은퇴로 적지 않았습니다. 2027년 시즌 출전 여부는 공식 발표를 확인하세요. 비교해 볼 다른 선수: <a href=\"/players/belinda-bencic\">벨린다 벤치치</a>, <a href=\"/players/bianca-andreescu\">비앙카 안드레스쿠</a>.</p>",
+            "faq": [
+              {
+                "question": "메르텐스는 그랜드슬램에서 몇 번 우승했나요?",
+                "answer": "여자 복식에서 6번 우승했습니다(2019 US오픈, 2021 호주오픈·윔블던, 2024 호주오픈, 2025 윔블던, 2026 호주오픈). 단식 최고 성적은 2018년 호주오픈 4강입니다(WTA 프로필 기준)."
+              },
+              {
+                "question": "복식 파트너는 누구였나요?",
+                "answer": "WTA 프로필에 따르면 2019년 US오픈은 아리나 사발렌카, 2025년 윔블던과 WTA 파이널스는 베로니카 쿠데르메토바, 2026년 호주오픈은 장솨이와 우승했습니다."
+              },
+              {
+                "question": "은퇴했나요?",
+                "answer": "공식 은퇴 발표는 확인되지 않았습니다. 2026년 11월 30일자 WTA 기사는 오프시즌을 시작하며 약혼을 발표했다고만 전합니다. WTA 프로필의 'Inactive' 표시는 시점에 따라 바뀔 수 있으니 공식 프로필을 다시 확인하세요."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "elise-mertens",
+          "field": "title",
+          "newValue": "엘리스 메르텐스 프로필 | 그랜드슬램 복식 6회 우승, 단식 타이틀 10개"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "elise-mertens",
+          "field": "description",
+          "newValue": "엘리스 메르텐스(Elise Mertens) WTA 프로필. 그랜드슬램 여자 복식 6회 우승, 투어 단식 타이틀 10개, 2018 호주오픈 단식 4강, 2026년 시즌 기록을 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "elise-mertens",
+          "field": "aliases",
+          "newValue": [
+            "엘리스 메르텐스",
+            "메르텐스",
+            "Elise Mertens",
+            "Mertens",
+            "메르텐스 테니스",
+            "엘리즈 메르텐스"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "elise-mertens",
+          "field": "focus",
+          "newValue": "그랜드슬램 여자 복식 6회 우승과 파트너, 투어 단식 타이틀 10개, 2026년 호주오픈 복식 우승과 날짜를 밝힌 시즌 기록"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/317964/elise-mertens",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "1995-11-17 뢰번 출생, 1.79m(5'10\"), 오른손잡이",
+            "단식 타이틀 10개(2017 호바트 … 2025 스헤르토헨보스·싱가포르), 복식 타이틀 24개",
+            "그랜드슬램 복식 6회: 2019 US오픈, 2021 호주오픈·윔블던, 2024 호주오픈, 2025 윔블던, 2026 호주오픈(장솨이)",
+            "2025 WTA 파이널스·윔블던 복식 우승(쿠데르메토바)",
+            "2019 US오픈 복식 우승(사발렌카), 같은 대회 단식 첫 8강",
+            "2018 호주오픈 첫 메이저 단식 4강",
+            "2017년 35위 마감(첫 연말 톱50)",
+            "2026: 몬테레이 준우승, 베이징 4강, 윔블던 8강(2020 US오픈 이후 첫 메이저 8강), 단식 14위 마감",
+            "상태 표시 'Inactive'"
+          ],
+          "limitations": "WebFetch 저장본 2026-12-03 수집. 백핸드 형태 없음. 'Career high 12'는 단식/복식 구분과 날짜가 없어 사용하지 않음. 복식 세계 1위 주수는 추출 결과가 모호해 사용하지 않음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4616876/wedding-bells-on-the-way-for-anna-kalinskaya-elise-mertens",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2026-11-30 기사: 오프시즌 시작과 함께 약혼 발표",
+            "2026년 단식·복식 모두 톱15 마감, 호주오픈에서 장솨이와 여섯 번째 메이저 복식 우승, 차이나오픈 4강"
+          ],
+          "limitations": "결혼 날짜, 휴식·은퇴, 2027 일정은 언급 없음."
+        }
+      ],
+      "removedClaims": [
+        "'그랜드슬램 4회 우승(호주 2, 윔블던 1, US 1)' → 공식 프로필 기준 6회로 수정",
+        "'복식 세계 1위' 및 주수(이번 확인에서 명확한 공식 문구를 확보하지 못해 본문에서 제외)",
+        "2018 호주오픈 8강 스비톨리나전 6-4 6-0, 날짜 2018-01-23, '당시 Top 5'",
+        "킴 클리스터스 아카데미 출신·멘토, 홈스쿨링",
+        "개 4마리·새 사육",
+        "'꾸준히 Top 30 유지', '단식 30위를 굳건히'(낡은 현재형)",
+        "사발렌카·셰쑤웨이·장솨이 '누구와 짝을 이뤄도 우승' 및 2024 호주오픈 파트너 셰쑤웨이(이번에 공식 확인 못 함)",
+        "'무결점 플레이어', '테니스 지능 천재', '세계 최강' 등 평가와 hexagonStats 점수"
+      ],
+      "notes": "렌더: 정적 폴더 없음 → [slug]. female.ts에만 있어 female.ts 항목 변경. hexagonStats 제외. careerStatus는 설정하지 않음: WTA 프로필(2026-12-03 저장본)에 'Inactive' 표시가 있으나 2026-11-30 WTA 기사에는 은퇴·휴식 발표가 없고 오프시즌 약혼 소식뿐이라, 본문 recentForm에 두 출처의 차이를 그대로 밝혔다(상태 박스는 기본값 '현역 선수'). 통합 담당자/검토자가 'Inactive'를 공식 휴식으로 본다면 careerStatus 설정 여부를 판단 필요. backhand 'Two-handed' 저장값은 공식 프로필에 백핸드 항목이 없어 확인 못 함 — 변경 안 함. 2024 호주오픈 복식 파트너는 출처 미확인이라 FAQ에서 뺐다. oneLineSummary 앞 70자는 '그랜드슬램 여자 복식 6회 우승, 투어 단식 타이틀 10개를 가진 벨기에 선수. 2026년 호주오픈 복식에서'로 끊기며 사실관계는 참."
+    },
+    {
+      "route": "/players/anna-kalinskaya",
+      "readerQuestion": "칼린스카야는 어떤 선수이고, 주요 기록과 2026년 현재 상태는 어떤가요?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "anna-kalinskaya",
+          "field": "longBio",
+          "newValue": "1998년 모스크바에서 태어난 러시아 WTA 선수입니다. 커리어 최고 단식 11위(2024년 10월 28일), 그랜드슬램 단식 8강 2회(2024 호주오픈, 2026 롤랑가로스), WTA 단식 준우승 3회와 복식 우승 4회를 기록했습니다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "anna-kalinskaya",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2024년 호주오픈 8강, 커리어 최고 11위를 기록한 러시아 선수. WTA 단식 결승에 세 번 올랐다.",
+            "whyNotable": "<p>안나 칼린스카야(Anna Kalinskaya)는 <a href=\"https://www.wtatennis.com/players/323942/anna-kalinskaya\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1998년 12월 2일 러시아 모스크바에서 태어났고, 키는 1.75m, 오른손잡이입니다. 부모 모두 전직 프로 배드민턴 선수입니다.</p><ul><li>커리어 최고 단식 순위: 11위(2024년 10월 28일)</li><li>WTA 투어 단식 결승 3회: 2024년 두바이, 2024년 베를린, 2025년 워싱턴DC(모두 준우승). 투어 단식 우승은 아직 없고, 2023년 미들랜드(WTA 125) 단식 우승이 있습니다.</li><li>WTA 복식 우승 4회: 2019년 프라하, 2021년 포르토로즈, 2022년 상트페테르부르크, 2025년 마드리드</li><li>그랜드슬램 단식 8강 2회: 2024년 호주오픈, 2026년 롤랑가로스</li></ul><p>이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "playStyle": "<p>이 페이지는 칼린스카야의 기술을 점수로 평가하지 않습니다. 공식 프로필에는 샷별 분석이 없으므로, 아래는 경기를 볼 때 직접 확인해 볼 질문입니다(편집부 정리).</p><h3>영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>2024년 두바이·베를린, 2025년 워싱턴DC 결승처럼 큰 경기에서 첫 서브 게임을 어떻게 풀어 가는가?</li><li>클레이(2026년 롤랑가로스)와 잔디(2024년 베를린)에서 득점이 끝나는 랠리 길이가 달라지는가?</li><li>리턴 게임에서 첫 두 포인트의 득실을 세트마다 따로 세면 어떤 흐름이 보이는가?</li></ul><p>동호회 경기에 옮긴다면, 리턴 게임 첫 두 포인트의 득실만 따로 적어 보는 방법이 있습니다. 이는 기록 방법의 제안이며 선수 분석 결과가 아닙니다.</p>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"칼린스카야 주요 기록\" tabindex=\"0\"><table><caption>칼린스카야 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2015년</th><td>롤랑가로스 주니어 단식 준우승(결승 파울라 바도사에게 패)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2016년</th><td>호주오픈 주니어 복식 우승(미할리코바와 조)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2023년</th><td>미들랜드(WTA 125) 단식 우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2024년</th><td>호주오픈 8강(첫 메이저 8강), 윔블던 16강, 두바이·베를린 준우승, 10월 28일 커리어 최고 11위</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2025년</th><td>워싱턴DC 준우승(결승 레일라 페르난데스에게 패), 마드리드 복식 우승(크르스테아와 조)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2026년</th><td>롤랑가로스 8강(두 번째 메이저 8강). 10월 3일 베이징 2회전에서 질병으로 기권</td><td>WTA 공식 프로필·2026년 10월 3일 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/323942/anna-kalinskaya\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/4586072/sun-16-upsets-bucsa-in-beijing-zheng-advances-after-kalinskaya-retires\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 베이징 기사(2026년 10월 3일)</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p>",
+            "signatureMatch": {
+              "title": "2024 두바이 챔피언십 결승 진출",
+              "date": "2024년 2월",
+              "description": "WTA 공식 프로필은 2024년 두바이를 칼린스카야의 투어 단식 결승 기록에 올려 두고 있습니다(준우승). 그해 칼린스카야는 베를린 결승에도 올랐고, 10월 28일 커리어 최고 11위에 올랐습니다. 영상을 볼 때는 결승까지 가는 경기에서 첫 서브 게임을 지켰는지를 경기마다 적어 보세요. 이 항목은 독자가 기록할 내용이며 이 페이지가 계산한 값이 아닙니다.",
+              "sourceUrl": "https://www.wtatennis.com/players/323942/anna-kalinskaya"
+            },
+            "fanAppeal": "<p>칼린스카야는 단식과 복식을 함께 뛰는 선수입니다. <a href=\"https://www.wtatennis.com/players/323942/anna-kalinskaya\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에 따르면 2025년 마드리드에서는 <a href=\"/players/sorana-cirstea\">소라나 크르스테아</a>와 짝을 이뤄 복식 우승을 차지했고, 주니어 시절 롤랑가로스 결승에서는 <a href=\"/players/paula-badosa\">파울라 바도사</a>와 맞붙었습니다. 현재 코치는 파트리시아 타라비니입니다.</p>",
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 17일. 은퇴 발표는 확인되지 않았습니다.</strong></p><p><a href=\"https://www.wtatennis.com/news/4586072/sun-16-upsets-bucsa-in-beijing-zheng-advances-after-kalinskaya-retires\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 10월 3일 기사</a>에 따르면 칼린스카야는 베이징(차이나 오픈) 2회전에서 정친원을 상대로 3세트 0-3으로 뒤진 상황에서 질병으로 기권했습니다. 이 페이지가 확인한 공식 자료 가운데 마지막 출전 기록입니다. 2026년 12월 17일 확인한 <a href=\"https://www.wtatennis.com/players/323942/anna-kalinskaya\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 단식 순위 26위를 표시하며, 사진 옆에 설명 없는 ‘비활동(Inactive)’ 표시가 있습니다. 은퇴나 공식 휴식 발표는 찾지 못했습니다.</p>",
+            "faq": [
+              {
+                "question": "칼린스카야의 커리어 최고 순위는?",
+                "answer": "WTA 공식 프로필 기준 단식 11위이며, 2024년 10월 28일에 올랐습니다."
+              },
+              {
+                "question": "WTA 단식 우승이 있나요?",
+                "answer": "WTA 투어 단식 우승은 없습니다. 2024년 두바이, 2024년 베를린, 2025년 워싱턴DC에서 준우승했고, 2023년 미들랜드(WTA 125) 단식에서 우승했습니다. 복식에서는 WTA 우승이 4회 있습니다."
+              },
+              {
+                "question": "그랜드슬램 최고 성적은요?",
+                "answer": "단식 8강입니다. 2024년 호주오픈과 2026년 롤랑가로스에서 8강에 올랐습니다."
+              },
+              {
+                "question": "칼린스카야는 은퇴했나요?",
+                "answer": "2026년 12월 17일까지 은퇴 발표는 확인되지 않았습니다. 공식 자료로 확인한 마지막 출전은 2026년 10월 3일 베이징 2회전이며, 질병으로 기권했습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "anna-kalinskaya",
+          "field": "title",
+          "newValue": "안나 칼린스카야 프로필 | 커리어 최고 11위·2024 호주오픈 8강·2026 롤랑가로스 8강"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "anna-kalinskaya",
+          "field": "description",
+          "newValue": "안나 칼린스카야(Anna Kalinskaya) 프로필. 커리어 최고 11위, 2024 호주오픈·2026 롤랑가로스 8강, 두바이·베를린·워싱턴DC 준우승과 복식 우승 4회를 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "anna-kalinskaya",
+          "field": "aliases",
+          "newValue": [
+            "안나 칼린스카야",
+            "칼린스카야",
+            "Anna Kalinskaya",
+            "Kalinskaya",
+            "칼린스카야 테니스"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "anna-kalinskaya",
+          "field": "focus",
+          "newValue": "커리어 최고 11위(2024년 10월), 2024 호주오픈 8강·2026 롤랑가로스 8강, WTA 단식 준우승 3회(2024 두바이·베를린, 2025 워싱턴DC), 복식 우승 4회"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/323942/anna-kalinskaya",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "1998년 12월 2일 모스크바 출생",
+            "키 1.75m",
+            "오른손잡이",
+            "커리어 최고 11위(2024년 10월 28일)",
+            "투어 단식 우승 0, 2023 미들랜드 WTA 125 우승",
+            "단식 결승 2024 두바이, 2024 베를린, 2025 워싱턴DC",
+            "복식 우승 2019 프라하, 2021 포르토로즈, 2022 상트페테르부르크, 2025 마드리드(크르스테아)",
+            "2024 호주오픈 8강(첫 메이저 8강), 윔블던 16강",
+            "2026 롤랑가로스 8강(두 번째 메이저 8강)",
+            "2025 워싱턴DC 결승 페르난데스에게 패",
+            "2015 롤랑가로스 주니어 단식 준우승(바도사에게 패)",
+            "2016 호주오픈 주니어 복식 우승(미할리코바)",
+            "부모 모두 전직 프로 배드민턴 선수",
+            "코치 파트리시아 타라비니",
+            "단식 순위 26위, Inactive 표시"
+          ],
+          "limitations": "백핸드 형태를 적지 않음. 결승 상대·스코어(2024 두바이·베를린)와 시비옹테크전 결과는 없음. Inactive 표시 이유 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4586072/sun-16-upsets-bucsa-in-beijing-zheng-advances-after-kalinskaya-retires",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2026년 10월 3일 베이징 2회전 정친원전 3세트 0-3으로 뒤진 상황에서 질병으로 기권"
+          ],
+          "limitations": "이후 일정이나 2026 시즌 종료 여부는 다루지 않음."
+        }
+      ],
+      "removedClaims": [
+        "야닉 시너와의 연인 관계, 시너 2026년 9월 ATP 1위 — 공식 선수 자료에 없는 사생활·타 선수 순위",
+        "2024 두바이 4강 시비옹테크 6-4 6-4, '세계 1위·3위·9위 연파' 순위 수치 — 미확인",
+        "'러시아의 얼음공주', '테니스 여신', '미모' 등 외모·별명 서술",
+        "'25세 2024년 Top 20 진입' — 미확인",
+        "'Top 10 진입 목표', '메이저 4강 가능' 등 근거 없는 전망",
+        "hexagonStats 수치 평가 전체(미모 항목 포함)",
+        "라이징 볼·카운터 펀처 등 출처 없는 스타일 단정"
+      ],
+      "notes": "female.ts의 anna-kalinskaya 항목이 렌더됨(new-30.ts 등 다른 파일에 같은 slug 없음, 정적 폴더 없음). detailedProfile 통째 교체, hexagonStats 제외. careerStatus 미설정: WTA 프로필에 Inactive 표시가 있으나 은퇴·공식 휴식 발표를 찾지 못해 recentForm에 마지막 확인 출전(2026년 10월 3일 베이징 기권)과 함께 적음. 백핸드 저장값 Two-handed 유지했으나 공식 출처로 확인하지 못함 — 리뷰어 확인 필요. 내부 링크 /players/sorana-cirstea, /players/paula-badosa는 데이터 존재(batch 1·16 대상). WTA 기사의 세트 스코어(6-7(4), 6-4, 3-0)는 어느 선수 기준인지 불분명해 3세트 0-3 열세만 적음."
+    }
+  ]
+}

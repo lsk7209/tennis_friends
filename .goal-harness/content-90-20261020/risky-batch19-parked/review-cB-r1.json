@@ -1,0 +1,483 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-17T21:58:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/hailey-baptiste, /players/anna-bondar, /players/diane-parry, /players/erika-andreeva, /players/eva-lys",
+ "sourceAccess": "WebFetch로 직접 확인: WTA 프로필(밥티스트 327101, 본다르 322942, 파리 327077, 에리카 안드레예바 330151, 에바 리스 325826), WTA 기록 페이지(밥티스트, 본다르), WTA 기사(밥티스트 2026 RG 크레이치코바전, 파리 2024-05-22). 확인 못 함(시간 제한): 롤랑가로스 에리카 안드레예바 선수 카드, 파리 2026-05-30 기사, 밥티스트 부상 기사 본문(제목만 프로필에서 확인). 5명 모두 백핸드 형태는 공식 출처 미기재.",
+ "items": [
+  {
+   "route": "/players/hailey-baptiste",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 20,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 88,
+   "verdict": "FAIL",
+   "vetoes": [
+    "부상 사실 불일치: WTA 공식 프로필은 'Inactive' 표시와 함께 2026년 롤랑가로스 부상으로 시즌을 마쳤다고 확인한 기사 제목을 싣고 있으나, 페이지 recentForm은 '은퇴나 휴식 발표는 없어 현역 선수로 표기'라고 적고 부상을 전혀 언급하지 않음(선수 부상 사실이 공식 기록과 불일치)."
+   ],
+   "strengths": [
+    "메이저 4개 대회 최고 성적(호주오픈 2026 3회전, 롤랑가로스 2025 16강, 윔블던 2025 3회전, US오픈 2025 2회전)과 패배 상대가 WTA 기록 페이지와 모두 일치합니다.",
+    "커리어 최고 순위 25위와 2025년 요약의 47위가 충돌한다는 점을 숨기지 않고 설명했습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 3,
+     "location": "recentForm",
+     "reason": "WTA 프로필의 'Inactive' 표시와 롤랑가로스 부상으로 시즌 종료를 확인한 기사 제목을 반영하지 않고 '휴식 발표 없음'이라고 씀",
+     "fix": "2026년 롤랑가로스(1회전 크레이치코바 승리, 2회전) 이후 부상으로 시즌을 마쳤다는 WTA 공식 기사를 확인해 recentForm에 쓰고, '휴식 발표 없음' 문장을 삭제"
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스(backhand)",
+     "reason": "저장된 Two-handed가 어떤 공식 출처로도 확인되지 않은 채 박스에 '투핸드'로 표시됨",
+     "fix": "공식 출처로 확인하거나, 확인 불가임을 본문에 이미 쓴 만큼 박스 표기 방식을 통합 담당자가 결정"
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "whyNotable 커리어 최고 25위",
+     "reason": "프로필 상단 25위와 2025년 요약 47위가 충돌하고 현재 순위 46위라 25위 수치 자체의 신뢰도가 낮음",
+     "fix": "'프로필 상단 표기 기준'임을 유지하되 25위 도달 시점을 공식 순위 기록으로 확인되면 보강"
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "출처",
+     "reason": "부상·시즌 종료를 다룬 WTA 공식 기사를 출처 목록에 넣지 않음",
+     "fix": "해당 WTA 기사 추가"
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "recentForm",
+     "reason": "독자가 가장 궁금해할 현재 출전 상태(부상으로 시즌 종료)가 빠짐",
+     "fix": "현재 상태 한 문단 추가"
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "전체",
+     "reason": "2025 오클랜드 첫 투어 8강, 2019 워싱턴 WTA 본선 데뷔에서 키스 승리, 2020 US오픈 그랜드슬램 본선 데뷔 등 프로필에 있는 이력이 빠짐",
+     "fix": "growthStory에 해당 이력 추가"
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable",
+     "reason": "'이후 순위가 더 올랐다는 뜻으로 읽힙니다' 같은 추론 문장이 사실 문장과 섞임",
+     "fix": "추론임을 명확히 하거나 삭제"
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "'현역 선수' 판단 근거가 공식 기록과 어긋나 독자 질문(지금 어떤 선수인가)에 정확히 답하지 못함",
+     "fix": "상태 표기 수정"
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-profile",
+     "url": "https://www.wtatennis.com/players/327101/hailey-baptiste",
+     "official": true,
+     "checkedAt": "2026-12-17T21:58:00+09:00",
+     "claims": [
+      "출생·키·오른손",
+      "25위/47위",
+      "타이틀 0",
+      "루카센·윌리엄스 자매",
+      "Inactive 및 부상 시즌 종료 기사 제목"
+     ]
+    },
+    {
+     "id": "wta-record",
+     "url": "https://www.wtatennis.com/players/327101/hailey-baptiste/record",
+     "official": true,
+     "checkedAt": "2026-12-17T21:58:00+09:00",
+     "claims": [
+      "메이저 대회별 최고 성적과 상대"
+     ]
+    },
+    {
+     "id": "wta-news-rg2026",
+     "url": "https://www.wtatennis.com/news/4509022/baptiste-outlasts-krejcikova-after-saving-match-points-at-roland-garros",
+     "official": true,
+     "checkedAt": "2026-12-17T21:58:00+09:00",
+     "claims": [
+      "2026년 5월 24일, 롤랑가로스 1회전 크레이치코바 승리"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "recentForm에서 '은퇴나 휴식 발표는 없어 현역 선수로 표기했습니다'를 삭제하고, WTA 공식 기사로 확인한 '2026년 롤랑가로스 부상으로 시즌 종료' 사실을 출처 링크와 함께 기재",
+    "부상 시즌 종료를 반영해 careerStatus 설정 여부(예: '부상으로 2026 시즌 종료')를 결정",
+    "WTA 부상 기사를 sources에 추가",
+    "growthStory에 2019 워싱턴 본선 데뷔(키스 승리), 2020 US오픈 본선 데뷔, 2025 오클랜드 첫 투어 8강 보강"
+   ]
+  },
+  {
+   "route": "/players/anna-bondar",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 21,
+    "sources": 14,
+    "usefulness": 17,
+    "depth": 12,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 87,
+   "verdict": "FAIL",
+   "vetoes": [
+    "WTA 기록 페이지의 그랜드슬램 최고 성적이 페이지에 빠짐: 윔블던 1회전(2022·2023·2025·2026)이 없고, 호주오픈 2회전(2023·2026), US오픈 2회전(2024·2025·2026) 중 2026 호주오픈, 2024·2026 US오픈 기록이 누락(배치 18 기준 누락은 거부 사유)."
+   ],
+   "strengths": [
+    "생년월일·출생지·키·코치·WTA 125 우승 2회·복식 우승(지머만, 파리) 등 기본 사실이 WTA 프로필과 일치합니다.",
+    "Inactive 표시를 숨기지 않고 의미가 설명되지 않았다고 정직하게 적었습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "growthStory",
+     "reason": "메이저 기록을 2023 호주오픈·2025 롤랑가로스/US오픈만 적어 2026 호주오픈 2회전, 2024·2026 US오픈 2회전, 윔블던 최고 1회전이 빠짐",
+     "fix": "WTA 기록 페이지 기준 4대 메이저 최고 성적 표 추가"
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스(backhand)",
+     "reason": "Two-handed가 공식 출처로 미확인인데 박스에 '투핸드' 표시",
+     "fix": "공식 출처 확인 또는 통합 담당자 결정"
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "2026년 경기 기록(호주오픈·US오픈·윔블던 출전, 함부르크 결승)이 있어 Inactive 의미 해석이 부족",
+     "fix": "2026년 출전 기록을 근거로 현역 표기 근거 명시"
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "출처",
+     "reason": "WTA 기록(record) 페이지를 출처로 쓰지 않음",
+     "fix": "https://www.wtatennis.com/players/322942/-anna-bondar-/record 추가"
+    },
+    {
+     "dimension": "usefulness",
+     "points": 3,
+     "location": "전체",
+     "reason": "메이저 최고 성적 표가 없어 독자가 대회별 성적을 바로 볼 수 없음",
+     "fix": "메이저 최고 성적 표 추가"
+    },
+    {
+     "dimension": "depth",
+     "points": 3,
+     "location": "growthStory",
+     "reason": "2026 시즌 메이저 결과와 WTA 125 이력 설명이 얕음",
+     "fix": "2026 메이저 결과와 125 결승 과정 보강"
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "'프레흐' 표기는 Fręch의 일반 표기(프레흐/프레치) 혼용 가능성, 전체 이름 없이 성만 씀",
+     "fix": "'마그달레나 프레흐'처럼 전체 이름 표기"
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "전체",
+     "reason": "'공식 기록 주요 성적' 질문에 메이저 성적 표가 빠져 답이 불완전",
+     "fix": "표 추가"
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-profile",
+     "url": "https://www.wtatennis.com/players/322942/-anna-bondar-",
+     "official": true,
+     "checkedAt": "2026-12-17T21:58:00+09:00",
+     "claims": [
+      "출생·키·오른손",
+      "최고 50위·현재 74위",
+      "WTA 125 우승 2회",
+      "복식 우승",
+      "2026 함부르크 준우승·찰스턴 복식 결승(Frech)",
+      "코치 Peter Nagy",
+      "Inactive 표시"
+     ]
+    },
+    {
+     "id": "wta-record",
+     "url": "https://www.wtatennis.com/players/322942/-anna-bondar-/record",
+     "official": true,
+     "checkedAt": "2026-12-17T21:58:00+09:00",
+     "claims": [
+      "메이저 대회별 최고 성적: AO R64(2023·2026), RG R64(2025), W R128, USO R64(2024·2025·2026)"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "4대 메이저 최고 성적 표 추가: 호주오픈 2회전(2023·2026), 롤랑가로스 2회전(2025), 윔블던 1회전(2022·2023·2025·2026), US오픈 2회전(2024·2025·2026) — WTA 기록 페이지 근거 링크 포함",
+    "WTA record 페이지를 sources에 추가",
+    "찰스턴 복식 파트너를 전체 이름으로 표기"
+   ]
+  },
+  {
+   "route": "/players/diane-parry",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 9,
+    "intent": 10,
+    "accessibility": 5
+   },
+   "total": 95,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "4대 메이저 최고 성적(AO 3R 2024, RG 16강 2026, W 3R 2025 예선 통과, USO 3R 2025)과 몬테레이 우승·최고 30위(9월 14일)가 WTA 프로필과 정확히 일치합니다.",
+    "원핸드 백핸드 배경을 2024년 WTA 기사로 뒷받침하고 2026년 투핸드 병행까지 균형 있게 다뤘습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "playStyle 코치 이름",
+     "reason": "WTA 기사 표기는 Valérie Vernet-Le Droff로, 한국어 '발레리 베르네-르 드로프'는 통용 가능하나 '페더러 경기를 보며 자랐다'는 기사가 영감으로만 언급",
+     "fix": "'에넹·모레스모를 보며 배우려 했고 페더러에게서 영감을 받았다'로 정밀화"
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "출처",
+     "reason": "2026년 5월 30일 투핸드 병행 기사를 리뷰어가 직접 다시 열지 못함",
+     "fix": "통합 전 해당 기사 재확인"
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "whyNotable",
+     "reason": "WTA 125 단식 우승 3회(2021 몬테비데오, 2023·2026 파리)가 빠짐",
+     "fix": "한 줄 추가"
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "growthStory",
+     "reason": "WTA 125 이력 누락",
+     "fix": "추가"
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "이름 표기",
+     "reason": "'디안 파리'는 Paris 도시명과 혼동 소지가 있음",
+     "fix": "첫 등장 시 '디안 파리(Diane Parry, 파리 시와 무관)' 같은 보조 표기 고려"
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-profile",
+     "url": "https://www.wtatennis.com/players/327077/name",
+     "official": true,
+     "checkedAt": "2026-12-17T21:58:00+09:00",
+     "claims": [
+      "출생·오른손·키",
+      "몬테레이 우승(메르텐스)",
+      "최고 30위 2026-09-14, 현재 34위",
+      "메이저 최고 성적",
+      "데뷔·코치·로잔 복식(본다르)"
+     ]
+    },
+    {
+     "id": "wta-news-2024",
+     "url": "https://www.wtatennis.com/news/4025815/parry",
+     "official": true,
+     "checkedAt": "2026-12-17T21:58:00+09:00",
+     "claims": [
+      "2024-05-22, 12세 원핸드 전환 권유, 에넹·모레스모·페더러"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/erika-andreeva",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 91,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "WTA 프로필의 그랜드슬램 기록(RG 2023 1회전, USO 2022 1회전, AO·윔블던 0)을 빠짐없이 반영했습니다.",
+    "2021 롤랑가로스 주니어 준우승, 2023 WTA 125 결승 2회, 톱200 진입일 등이 프로필과 일치합니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스(backhand)",
+     "reason": "Two-handed가 공식 출처로 미확인인데 박스에 '투핸드' 표시",
+     "fix": "공식 출처 확인 또는 통합 담당자 결정"
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "country",
+     "reason": "'러시아'는 롤랑가로스 카드의 출생지 기준이며 국적 표기 근거가 아님(리뷰어는 롤랑가로스 카드를 직접 열지 못함)",
+     "fix": "국적 표기 근거를 명시하거나 '러시아 출생'으로 서술"
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "출처",
+     "reason": "롤랑가로스 선수 카드를 리뷰어가 재확인하지 못함(시간 제한)",
+     "fix": "통합 전 재확인"
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "recentForm",
+     "reason": "2025·2026년 활동이 전혀 확인되지 않아 현재 상태 정보가 부족",
+     "fix": "최근 출전 여부를 WTA 기록 페이지로 확인해 보강"
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory",
+     "reason": "2024년 최고 99위 도달 과정이 비어 있음",
+     "fix": "2024년 주요 결과 보강"
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "oneLineSummary",
+     "reason": "문장이 이름으로 끝나는 명사형이라 어색함",
+     "fix": "서술형 문장으로 정리"
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "현재 활동 여부 질문에 답이 약함",
+     "fix": "보강"
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-profile",
+     "url": "https://www.wtatennis.com/players/330151/erika-andreeva",
+     "official": true,
+     "checkedAt": "2026-12-17T21:58:00+09:00",
+     "claims": [
+      "크라스노야르스크·모스크바·미라",
+      "2021 RG 주니어 준우승",
+      "2022 USO·2023 RG 1회전",
+      "2023 WTA 125 결승 2회",
+      "ITF 3/1",
+      "톱200 2022-05-16",
+      "연도별 최고 99위(2024)"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/eva-lys",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 9,
+    "intent": 10,
+    "accessibility": 5
+   },
+   "total": 95,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "출생·이주·코치·2025 호주오픈 16강(럭키 루저)·베이징 8강·리바키나전 첫 톱10 승리·최고 39위(2026년 1월)·2026 연말 177위가 모두 WTA 프로필과 일치합니다.",
+    "Inactive 표시와 '부상 복귀' 영상 제목을 숨기지 않고 정리했습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스(backhand)",
+     "reason": "Two-handed가 공식 출처로 미확인인데 박스에 '투핸드' 표시",
+     "fix": "공식 출처 확인 또는 통합 담당자 결정"
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "출처",
+     "reason": "WTA 기록(record) 페이지로 메이저 대회별 성적을 교차 확인하지 않음",
+     "fix": "record 페이지 추가"
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "faq",
+     "reason": "윔블던·롤랑가로스 본선 기록이 없다는 점을 표로 명시하지 않음",
+     "fix": "메이저 최고 성적 표에 윔블던(예선)·롤랑가로스(기록 없음) 명시"
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "2026년 부상 내용이 영상 제목 인용에 그침",
+     "fix": "공식 기사로 부상 경위 확인 시 보강"
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable",
+     "reason": "'독일 국기로 표시되는 선수'는 국적을 우회적으로 표현해 어색함",
+     "fix": "'독일 선수'로 간결화"
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-profile",
+     "url": "https://www.wtatennis.com/players/325826/eva-lys",
+     "official": true,
+     "checkedAt": "2026-12-17T21:58:00+09:00",
+     "claims": [
+      "출생·이주·키·오른손·코치",
+      "2025 AO 4R(LL)·베이징 8강·리바키나 승리",
+      "최고 39위(2026-01)·연말 40/177위",
+      "연도별 이력·강점",
+      "Inactive·부상 복귀 영상 제목"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  }
+ ]
+}

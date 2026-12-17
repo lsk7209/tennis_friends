@@ -1,0 +1,439 @@
+{
+ "author": "Risky batch 14 status-check author (executor)",
+ "createdAt": "2026-12-16T22:00:00+09:00",
+ "items": [
+  {
+   "route": "/players/ashleigh-barty",
+   "readerQuestion": "애슐리 바티는 지금도 현역인가, 언제 은퇴했고 어떤 기록을 남겼나?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "ashleigh-barty",
+     "field": "careerStatus",
+     "newValue": "은퇴 (2022년 3월 발표)"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "ashleigh-barty",
+     "field": "longBio",
+     "newValue": "호주의 전 WTA 선수입니다. 2019 롤랑가로스, 2021 윔블던, 2022 호주오픈에서 단식 우승했고, 세계 1위였던 2022년 3월 25세로 은퇴를 발표했습니다. 단식 15회·복식 12회 우승 기록을 남겼습니다."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "ashleigh-barty",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "롤랑가로스·윔블던·호주오픈 단식 우승, 세계 1위였던 2022년 3월 은퇴한 호주 선수.",
+      "whyNotable": "<p>애슐리 바티(Ashleigh Barty)는 호주의 전 WTA 선수입니다. <a href=\"https://www.wtatennis.com/news/2546898/ashleigh-barty\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 기사</a>에 따르면 그는 세계 1위였던 2022년 3월, 25세에 은퇴를 발표했습니다. 은퇴한 선수이므로 이 페이지는 현재 순위를 적지 않습니다.</p><ul><li>그랜드슬램 단식 3회 우승: 2019 프랑스오픈(롤랑가로스), 2021 윔블던, 2022 호주오픈</li><li>통산 단식 15회, 복식 12회 우승</li><li>은퇴 발표 당시 114주 연속 세계 1위였고, 1위 기간은 통산 121주</li></ul><p>위 기록은 모두 같은 WTA 기사에 나온 내용입니다. 키, 출생일, 다른 종목 경력 등은 이번에 공식 자료로 다시 확인하지 못해 싣지 않았습니다.</p>",
+      "playStyle": "<p>이 페이지는 바티의 기술을 점수나 수치로 평가하지 않습니다. 확인한 공식 자료(<a href=\"https://www.wtatennis.com/news/2546898/ashleigh-barty\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 기사</a>)는 경기 스타일을 수치로 설명하지 않기 때문입니다.</p><p>영상으로 직접 보고 싶다면 아래 기록 항목을 활용해 보세요. 세 메이저 우승이 클레이(롤랑가로스), 잔디(윔블던), 하드(호주오픈)로 서로 다른 코트에서 나왔다는 점은 기록으로 확인되므로, 코트별로 비교해 보는 것도 방법입니다(편집부 정리).</p><h3>경기 영상 볼 때 기록할 것(편집부 정리)</h3><ul><li>서브 뒤 첫 공을 포핸드로 치는지 백핸드로 치는지</li><li>랠리 중 슬라이스나 높은 공으로 템포를 바꾸는 횟수</li><li>중요한 포인트(브레이크 포인트, 타이브레이크)에서 선택이 달라지는지</li></ul><p>이 목록은 관찰 방법의 제안이며, 선수 기술을 수치로 평가한 결과가 아닙니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"바티 주요 기록\" tabindex=\"0\"><table><caption>바티 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2019년</th><td>프랑스오픈(롤랑가로스) 단식 우승</td><td>WTA 은퇴 기사</td></tr><tr><th scope=\"row\">2021년</th><td>윔블던 단식 우승</td><td>WTA 은퇴 기사</td></tr><tr><th scope=\"row\">2022년 1월</th><td>호주오픈 단식 우승</td><td>WTA 은퇴 기사</td></tr><tr><th scope=\"row\">2022년 3월</th><td>세계 1위 상태에서 25세에 은퇴 발표(114주 연속 1위, 통산 121주)</td><td>WTA 은퇴 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/news/2546898/ashleigh-barty\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 기사</a>. 통산 우승은 단식 15회, 복식 12회입니다. 표는 대표 기록만 고른 것입니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 16일. 바티는 은퇴한 선수입니다.</strong></p><p><a href=\"https://www.wtatennis.com/news/2546898/ashleigh-barty\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>에 따르면 바티는 2022년 3월 은퇴를 발표했습니다. 은퇴 이후 활동은 이번에 공식 자료로 확인하지 못해 적지 않았습니다.</p>",
+      "faq": [
+       {
+        "question": "바티는 언제 은퇴했나요?",
+        "answer": "2022년 3월, 세계 1위였던 25세에 은퇴를 발표했습니다(WTA 기사)."
+       },
+       {
+        "question": "메이저 대회에서 몇 번 우승했나요?",
+        "answer": "단식 3회입니다. 2019 프랑스오픈, 2021 윔블던, 2022 호주오픈에서 우승했습니다."
+       },
+       {
+        "question": "세계 1위는 얼마나 지켰나요?",
+        "answer": "WTA 기사에 따르면 은퇴 발표 당시 114주 연속 1위였고, 통산 1위 기간은 121주입니다."
+       },
+       {
+        "question": "통산 우승은 몇 번인가요?",
+        "answer": "단식 15회, 복식 12회입니다(WTA 기사)."
+       }
+      ]
+     }
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/2546898/ashleigh-barty",
+     "checkedAt": "2026-12-16",
+     "claims": [
+      "2022년 3월(화요일) 은퇴 발표, 당시 25세",
+      "단식 메이저 3회: 2019 프랑스오픈, 2021 윔블던, 2022 호주오픈",
+      "단식 15회·복식 12회 우승",
+      "발표 당시 114주 연속 1위, 통산 121주"
+     ],
+     "limitations": "WebFetch가 2026-12-11 저장본을 반환. 기사 표현은 'on Tuesday'로 정확한 날짜(현지 2022-03-23, 한국 기준과 다를 수 있음)는 기사 날짜와 대조 필요. 플레이 스타일·키·크리켓 경력은 이 출처로 확인하지 않음."
+    }
+   ],
+   "removedClaims": [
+    "'44년 만에 호주 오픈을 제패한 호주 선수'(longBio 대상 아님, detailedProfile.whyNotable에 남아 있음 — 미검증)",
+    "detailedProfile 전체(능력치 차트, 미검증 현재형·스타일 서술)"
+   ],
+   "notes": "detailedProfile은 통째로 교체(hexagonStats 키 없음). player-search-seo.ts에 이 slug 항목이 없어 추가하지 않음. new-30.ts에 이 slug가 없어 female.ts가 렌더링됨."
+  },
+  {
+   "route": "/players/dominic-thiem",
+   "readerQuestion": "도미니크 티엠(팀)은 어떤 기록을 남겼고, 언제 왜 은퇴했나?",
+   "changes": [
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "dominic-thiem",
+     "field": "careerStatus",
+     "newValue": "은퇴 (2024 빈 에르스테 뱅크 오픈)"
+    },
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "dominic-thiem",
+     "field": "longBio",
+     "newValue": "오스트리아의 전 ATP 선수입니다. 2020 US오픈 결승에서 알렉산더 즈베레프에게 두 세트를 먼저 내준 뒤 역전해 첫 메이저 단식 우승을 했고, 커리어 최고 3위와 ATP 단식 17회 우승을 기록했습니다. 2020년 이후 반복된 손목 부상 끝에 2024년 10월 빈 에르스테 뱅크 오픈을 마지막으로 은퇴했습니다."
+    },
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "dominic-thiem",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2020 US오픈 단식 우승, 커리어 최고 3위를 기록하고 2024년 10월 빈에서 은퇴한 오스트리아 선수.",
+      "whyNotable": "<p>도미니크 티엠(Dominic Thiem)은 오스트리아의 전 ATP 선수입니다. 국내에서는 ‘도미니크 팀’으로도 표기하며 같은 선수입니다. 은퇴한 선수이므로 이 페이지는 현재 순위를 적지 않습니다.</p><ul><li>2020년 9월 13일 US오픈 결승에서 알렉산더 즈베레프를 2-6, 4-6, 6-4, 6-3, 7-6(6)으로 이기고 첫 메이저 단식 우승을 했습니다(<a href=\"https://www.atptour.com/en/news/thiem-zverev-us-open-2020-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</li><li>ATP는 이 우승으로 그가 1995 롤랑가로스의 토마스 무스터와 함께 메이저 단식을 우승한 단 두 명의 오스트리아 남자 선수가 됐다고 적었습니다. 또 오픈 시대 US오픈 결승에서 두 세트를 먼저 잃고 역전한 첫 선수였고, 5세트 타이브레이크로 끝난 첫 US오픈 결승이었습니다(<a href=\"https://www.atptour.com/en/news/thiem-zverev-us-open-2020-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</li><li>US오픈 공식 기사에 따르면 커리어 최고 순위는 3위, ATP 단식 우승은 통산 17회입니다. 2018·2019 프랑스오픈 결승에서는 라파엘 나달에게 졌고, US오픈 우승 전까지 메이저 결승에서 세 번 졌습니다(<a href=\"https://www.usopen.org/amp/en_US/news/articles/2024-05-10/2020_us_open_champion_dominic_thiem_to_retire_at_end_of_2024_season.html\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 공식 기사</a>).</li><li>2019 BNP 파리바 오픈(인디언웰스) 결승에서 로저 페더러를 이긴 것이 유일한 마스터스 1000 우승입니다(<a href=\"https://www.atptour.com/en/news/federer-nadal-thiem-retirement-reaction\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 반응 기사</a>).</li></ul>",
+      "playStyle": "<p>이 페이지는 티엠의 기술을 점수나 수치로 평가하지 않습니다. 확인한 공식 자료는 스트로크 속도 같은 수치를 제시하지 않습니다.</p><p>US오픈 공식 기사(<a href=\"https://www.usopen.org/amp/en_US/news/articles/2024-05-10/2020_us_open_champion_dominic_thiem_to_retire_at_end_of_2024_season.html\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 기사</a>)는 2020 US오픈 우승 직후부터 반복된 손목 부상이 경력에 영향을 주기 시작했고, 이것이 은퇴 결정의 중심에 있었다고 설명합니다. 그래서 영상을 볼 때는 2020년 이전과 이후 경기를 나눠 보는 것이 도움이 됩니다(편집부 정리).</p><h3>경기 영상 볼 때 기록할 것(편집부 정리)</h3><ul><li>서브 뒤 첫 공을 포핸드로 치는지 백핸드로 치는지</li><li>랠리 중 슬라이스나 높은 공으로 템포를 바꾸는 횟수</li><li>중요한 포인트(브레이크 포인트, 타이브레이크)에서 선택이 달라지는지</li></ul><p>이 목록은 관찰 방법의 제안이며, 선수 기술을 수치로 평가한 결과가 아닙니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"티엠 주요 기록\" tabindex=\"0\"><table><caption>티엠 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2018년·2019년</th><td>프랑스오픈 결승, 두 번 모두 나달에게 패</td><td>US오픈 공식 기사</td></tr><tr><th scope=\"row\">2019년 3월</th><td>인디언웰스(BNP 파리바 오픈) 결승에서 페더러를 이기고 유일한 마스터스 1000 우승</td><td>ATP 은퇴 반응 기사</td></tr><tr><th scope=\"row\">2020년 9월 13일</th><td>US오픈 결승에서 즈베레프에게 두 세트를 먼저 내준 뒤 역전승, 첫 메이저 우승</td><td>ATP 결승 기사</td></tr><tr><th scope=\"row\">2020년 US오픈 이후</th><td>반복된 손목 부상이 경력에 영향</td><td>US오픈 공식 기사</td></tr><tr><th scope=\"row\">2024년 5월</th><td>2024 시즌을 마지막으로 은퇴하겠다고 발표</td><td>US오픈 공식 기사</td></tr><tr><th scope=\"row\">2024년 10월 22일</th><td>빈 에르스테 뱅크 오픈에서 패하며 선수 생활 마감</td><td>ATP 은퇴 반응 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.atptour.com/en/news/thiem-zverev-us-open-2020-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2020 US오픈 결승 기사</a>, <a href=\"https://www.usopen.org/amp/en_US/news/articles/2024-05-10/2020_us_open_champion_dominic_thiem_to_retire_at_end_of_2024_season.html\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 공식 은퇴 예고 기사(2024년 5월 10일)</a>, <a href=\"https://www.atptour.com/en/news/federer-nadal-thiem-retirement-reaction\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 반응 기사</a>. 커리어 최고 3위에 오른 날짜는 확인한 자료에 없어 적지 않았습니다.</p>",
+      "signatureMatch": {
+       "title": "2020 US오픈 결승 vs 알렉산더 즈베레프",
+       "date": "2020년 9월 13일",
+       "description": "티엠이 2-6, 4-6, 6-4, 6-3, 7-6(6)으로 이긴 결승입니다. ATP 기사에 따르면 오픈 시대 US오픈 결승에서 두 세트를 먼저 잃고 역전한 첫 사례이자, 5세트 타이브레이크로 결정된 첫 US오픈 결승이었습니다. 영상을 볼 때는 3세트부터 리턴 위치와 첫 공 선택이 달라지는지 직접 기록해 보세요. 이 관찰 항목은 편집부 제안입니다.",
+       "sourceUrl": "https://www.atptour.com/en/news/thiem-zverev-us-open-2020-final"
+      },
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 16일. 티엠은 은퇴한 선수입니다.</strong></p><p>그는 2024년 5월 그 시즌을 마지막으로 은퇴하겠다고 밝혔고(<a href=\"https://www.usopen.org/amp/en_US/news/articles/2024-05-10/2020_us_open_champion_dominic_thiem_to_retire_at_end_of_2024_season.html\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 공식 기사</a>), 2024년 10월 22일 빈 에르스테 뱅크 오픈 경기를 마지막으로 선수 생활을 마쳤습니다(<a href=\"https://www.atptour.com/en/news/federer-nadal-thiem-retirement-reaction\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 은퇴 이후 활동은 공식 자료로 확인하지 못해 적지 않았습니다.</p>",
+      "faq": [
+       {
+        "question": "티엠은 언제 은퇴했나요?",
+        "answer": "2024년 10월 22일 오스트리아 빈에서 열린 에르스테 뱅크 오픈 경기를 마지막으로 은퇴했습니다(ATP 기사)."
+       },
+       {
+        "question": "은퇴 이유는 무엇인가요?",
+        "answer": "US오픈 공식 기사는 2020 US오픈 우승 직후부터 반복된 손목 부상이 은퇴 결정의 중심에 있었다고 설명합니다."
+       },
+       {
+        "question": "메이저 대회에서 우승한 적이 있나요?",
+        "answer": "2020 US오픈 단식에서 우승했습니다. 결승에서 즈베레프에게 두 세트를 먼저 내준 뒤 역전했습니다. 2018·2019 프랑스오픈에서는 준우승했습니다."
+       },
+       {
+        "question": "도미니크 팀과 도미니크 티엠은 같은 선수인가요?",
+        "answer": "네. 둘 다 오스트리아의 Dominic Thiem을 한글로 옮긴 표기입니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "dominic-thiem",
+     "field": "title",
+     "newValue": "도미니크 티엠·팀 프로필 | 2020 US오픈 우승·2024년 은퇴"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "dominic-thiem",
+     "field": "description",
+     "newValue": "도미니크 티엠(도미니크 팀)의 2020 US오픈 역전 우승, 2018·2019 프랑스오픈 준우승, 커리어 최고 3위, 손목 부상과 2024년 10월 빈 은퇴를 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "dominic-thiem",
+     "field": "aliases",
+     "newValue": [
+      "도미니크 티엠",
+      "도미니크 팀",
+      "Dominic Thiem",
+      "티엠"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "dominic-thiem",
+     "field": "focus",
+     "newValue": "2020 US오픈 결승 역전 우승, 2019 인디언웰스 우승, 손목 부상과 2024년 빈 은퇴"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/federer-nadal-thiem-retirement-reaction",
+     "checkedAt": "2026-12-16",
+     "claims": [
+      "2024년 10월 22일(화) 빈 에르스테 뱅크 오픈 경기 패배로 선수 생활을 마침",
+      "2019 BNP 파리바 오픈(인디언웰스)에서 페더러를 꺾고 유일한 마스터스 1000 우승"
+     ],
+     "limitations": "패배 상대 이름, 2020 US오픈 우승, 커리어 최고 순위는 이 기사에 없음. 2020 US오픈 우승은 공식 출처(ITF/world.tennis 기사)를 열지 못해 이번 제안에서 근거 미확보."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/thiem-zverev-us-open-2020-final",
+     "checkedAt": "2026-12-16",
+     "claims": [
+      "2020년 9월 13일 US오픈 결승 즈베레프에게 2-6, 4-6, 6-4, 6-3, 7-6(6) 승",
+      "토마스 무스터(1995 롤랑가로스)와 함께 메이저 단식 우승한 단 두 명의 오스트리아 남자 선수",
+      "오픈 시대 US오픈 결승에서 두 세트를 먼저 잃고 역전한 첫 선수",
+      "5세트 타이브레이크로 결정된 첫 US오픈 결승"
+     ],
+     "limitations": "커리어 최고 순위, 은퇴 정보는 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.usopen.org/amp/en_US/news/articles/2024-05-10/2020_us_open_champion_dominic_thiem_to_retire_at_end_of_2024_season.html",
+     "checkedAt": "2026-12-16",
+     "claims": [
+      "2020 US오픈 우승(2-6, 4-6, 6-4, 6-3, 7-6(6))",
+      "2020 US오픈 우승 직후부터 반복된 손목 부상이 경력에 영향, 은퇴 결정의 중심",
+      "커리어 최고 3위",
+      "ATP 단식 통산 17회 우승",
+      "2018·2019 프랑스오픈 결승에서 나달에게 패",
+      "US오픈 우승 전 메이저 결승 3번 패배",
+      "2024 시즌을 마지막으로 은퇴하겠다고 발표, 마지막 대회는 10월 빈"
+     ],
+     "limitations": "커리어 최고 3위 달성 날짜, 출생일·키는 없음. AMP 판 기사."
+    }
+   ],
+   "removedClaims": [
+    "'원핸드 백핸드 세대의 대표 주자'(longBio·SEO, 공식 출처 미확인)",
+    "SEO focus '클레이 코트 전성기' 및 alias '팀'(단독 표기)",
+    "detailedProfile 전체(능력치 차트, 미검증 서술)"
+   ],
+   "notes": "new-30.ts의 dominic-thiem이 male.ts 항목을 통째로 대체하므로 new-30.ts에 careerStatus·longBio·detailedProfile을 제안함. player-search-seo.ts의 dominic-thiem 항목 4개 필드 교체. '손목 부상' 은퇴 사유는 US오픈 공식 기사로 확인됨. backhand 필드('One-handed')는 이번에 공식 확인하지 못했으나 변경하지 않음."
+  },
+  {
+   "route": "/players/camila-giorgi",
+   "readerQuestion": "카밀라 조르지는 현역인가, 언제 은퇴했나?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "camila-giorgi",
+     "field": "careerStatus",
+     "newValue": "은퇴 (2024년 5월 발표)"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "camila-giorgi",
+     "field": "longBio",
+     "newValue": "이탈리아의 전 WTA 선수입니다. 단식 4회 우승(2015 스헤르토헨보스, 2018 린츠, 2021 몬트리올, 2023 메리다)과 커리어 최고 26위(2018년)를 기록했고, 2024년 5월 은퇴를 발표했습니다. 마지막 경기는 2024년 3월 마이애미 오픈입니다."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "camila-giorgi",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "WTA 단식 4회 우승, 2018 윔블던 8강, 2024년 5월 은퇴를 발표한 이탈리아 선수.",
+      "whyNotable": "<p>카밀라 조르지(Camila Giorgi)는 이탈리아의 전 WTA 선수입니다. <a href=\"https://www.wtatennis.com/news/3998462/___giorgi-retirement-draft\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 기사</a>에 따르면 그는 2024년 5월 은퇴를 발표했습니다. 은퇴한 선수이므로 이 페이지는 현재 순위를 적지 않습니다.</p><ul><li>WTA 단식 4회 우승: 2015 스헤르토헨보스, 2018 린츠, 2021 몬트리올(WTA 1000), 2023 메리다</li><li>커리어 최고 순위 26위(2018년)</li><li>메이저 최고 성적: 2018 윔블던 8강</li><li>마지막 경기: 2024 마이애미 오픈, 이가 시비옹테크에게 패</li></ul><p>모두 같은 WTA 기사에 나온 내용입니다. 출생일, 키 등은 이번에 공식 자료로 다시 확인하지 못해 싣지 않았습니다.</p>",
+      "playStyle": "<p>이 페이지는 조르지의 기술을 점수나 수치로 평가하지 않습니다. 확인한 공식 자료(<a href=\"https://www.wtatennis.com/news/3998462/___giorgi-retirement-draft\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>)는 스트로크 속도 같은 수치를 제시하지 않습니다.</p><h3>경기 영상 볼 때 기록할 것(편집부 정리)</h3><ul><li>서브 뒤 첫 공을 포핸드로 치는지 백핸드로 치는지</li><li>랠리 중 슬라이스나 높은 공으로 템포를 바꾸는 횟수</li><li>중요한 포인트(브레이크 포인트, 타이브레이크)에서 선택이 달라지는지</li></ul><p>이 목록은 관찰 방법의 제안이며, 선수 기술을 수치로 평가한 결과가 아닙니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"조르지 주요 기록\" tabindex=\"0\"><table><caption>조르지 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2015년</th><td>스헤르토헨보스에서 첫 WTA 단식 우승</td><td>WTA 은퇴 기사</td></tr><tr><th scope=\"row\">2018년</th><td>린츠 우승, 윔블던 8강, 커리어 최고 26위</td><td>WTA 은퇴 기사</td></tr><tr><th scope=\"row\">2021년</th><td>몬트리올(WTA 1000) 우승</td><td>WTA 은퇴 기사</td></tr><tr><th scope=\"row\">2023년</th><td>메리다 우승</td><td>WTA 은퇴 기사</td></tr><tr><th scope=\"row\">2024년 3월</th><td>마이애미 오픈에서 시비옹테크에게 패한 경기가 마지막 경기</td><td>WTA 은퇴 기사</td></tr><tr><th scope=\"row\">2024년 5월</th><td>은퇴 발표</td><td>WTA 은퇴 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/news/3998462/___giorgi-retirement-draft\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 기사</a>. 표는 대표 기록만 고른 것입니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 16일. 조르지는 은퇴한 선수입니다.</strong></p><p><a href=\"https://www.wtatennis.com/news/3998462/___giorgi-retirement-draft\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>에 따르면 2024년 5월 은퇴를 발표했고, 마지막 경기는 2024년 3월 마이애미 오픈이었습니다. 은퇴 이후 활동은 공식 자료로 확인하지 못해 적지 않았습니다.</p>",
+      "faq": [
+       {
+        "question": "조르지는 은퇴했나요?",
+        "answer": "네. WTA 기사에 따르면 2024년 5월 은퇴를 발표했습니다. 마지막 경기는 2024년 3월 마이애미 오픈이었습니다."
+       },
+       {
+        "question": "WTA 단식 우승은 몇 번인가요?",
+        "answer": "4회입니다. 2015 스헤르토헨보스, 2018 린츠, 2021 몬트리올, 2023 메리다입니다."
+       },
+       {
+        "question": "메이저 최고 성적은 무엇인가요?",
+        "answer": "2018 윔블던 8강입니다(WTA 기사)."
+       }
+      ]
+     }
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/3998462/___giorgi-retirement-draft",
+     "checkedAt": "2026-12-16",
+     "claims": [
+      "2024년 5월(기사일 5월 12일, '토요일') 은퇴 발표",
+      "단식 4회 우승: 2015 스헤르토헨보스, 2018 린츠, 2021 몬트리올(WTA 1000), 2023 메리다",
+      "커리어 최고 26위(2018)",
+      "최고 메이저 성적 2018 윔블던 8강",
+      "마지막 경기 2024 마이애미 오픈 시비옹테크전 패배"
+     ],
+     "limitations": "URL에 'draft'가 들어간 WTA 기사로 저장본 날짜 불명. 정확한 발표 날짜(5월 11일 추정)는 기사에 숫자로 없음. 패션·'Giomila' 브랜드·플레이 스타일 평가는 이 출처로 확인하지 않음. WTA 선수 프로필은 'Inactive'로 검색 결과에 표시됨(열람은 하지 않음)."
+    }
+   ],
+   "removedClaims": [
+    "'스트로크 파워는 투어 최고 수준'(longBio)",
+    "detailedProfile 전체(능력치 차트, 미검증 현재형·스타일 서술)"
+   ],
+   "notes": "detailedProfile은 통째로 교체(hexagonStats 키 없음). player-search-seo.ts에 이 slug 항목이 없어 추가하지 않음. new-30.ts에 이 slug가 없어 female.ts가 렌더링됨."
+  },
+  {
+   "route": "/players/caroline-garcia",
+   "readerQuestion": "카롤린 가르시아는 현역인가, 언제 마지막 경기를 치렀나?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "caroline-garcia",
+     "field": "careerStatus",
+     "newValue": "은퇴 (2025 US오픈)"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "caroline-garcia",
+     "field": "longBio",
+     "newValue": "프랑스의 전 WTA 선수입니다. 단식 11회 우승(결승 16회)과 커리어 최고 4위(2018년 9월 10일)를 기록했고, 가장 큰 타이틀은 포트워스 WTA 파이널스 우승입니다. 복식에서는 크리스티나 믈라데노비치와 롤랑가로스를 2016·2022년 우승했습니다. 2025년 8월 25일 US오픈 1회전에서 카밀라 라히모바에게 패한 경기가 마지막 경기였습니다."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "caroline-garcia",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "WTA 파이널스 포함 단식 11회 우승, 커리어 최고 4위를 남기고 2025 US오픈에서 은퇴한 프랑스 선수.",
+      "whyNotable": "<p>카롤린 가르시아(Caroline Garcia)는 프랑스의 전 WTA 선수입니다. <a href=\"https://www.wtatennis.com/news/4349953/11-time-singles-champion-garcia-plays-final-match-after-us-open-defeat\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>에 따르면 2025년 8월 25일 US오픈 1회전에서 카밀라 라히모바에게 6-4, 4-6, 6-3으로 진 경기가 프로 마지막 경기였습니다. 은퇴한 선수이므로 이 페이지는 현재 순위를 적지 않습니다.</p><ul><li>WTA 단식 11회 우승, 결승 16회</li><li>가장 큰 타이틀: 포트워스 WTA 파이널스 우승(결승 상대 아리나 사발렌카)</li><li>커리어 최고 4위(2018년 9월 10일)</li><li>복식: 크리스티나 믈라데노비치와 롤랑가로스 2016·2022년 우승</li></ul><p>모두 같은 WTA 기사에 나온 내용입니다. 백핸드 방식, 키 등은 이번에 공식 자료로 확인하지 못해 싣지 않았습니다.</p>",
+      "playStyle": "<p>이 페이지는 가르시아의 기술을 점수나 수치로 평가하지 않습니다. 확인한 공식 자료(<a href=\"https://www.wtatennis.com/news/4349953/11-time-singles-champion-garcia-plays-final-match-after-us-open-defeat\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>)는 스트로크 속도 같은 수치를 제시하지 않습니다. 단식과 복식 모두에서 큰 타이틀을 땄다는 점은 기록으로 확인되므로, 영상을 볼 때 네트 쪽으로 나오는 장면을 따로 세어 보는 것도 방법입니다(편집부 정리).</p><h3>경기 영상 볼 때 기록할 것(편집부 정리)</h3><ul><li>서브 뒤 첫 공을 포핸드로 치는지 백핸드로 치는지</li><li>랠리 중 슬라이스나 높은 공으로 템포를 바꾸는 횟수</li><li>중요한 포인트(브레이크 포인트, 타이브레이크)에서 선택이 달라지는지</li></ul><p>이 목록은 관찰 방법의 제안이며, 선수 기술을 수치로 평가한 결과가 아닙니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"가르시아 주요 기록\" tabindex=\"0\"><table><caption>가르시아 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2016년</th><td>믈라데노비치와 롤랑가로스 복식 우승</td><td>WTA 기사</td></tr><tr><th scope=\"row\">2018년 9월 10일</th><td>커리어 최고 단식 4위</td><td>WTA 기사</td></tr><tr><th scope=\"row\">2022년</th><td>믈라데노비치와 롤랑가로스 복식 우승</td><td>WTA 기사</td></tr><tr><th scope=\"row\">2025년 8월 25일</th><td>US오픈 1회전에서 라히모바에게 패, 마지막 경기</td><td>WTA 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/news/4349953/11-time-singles-champion-garcia-plays-final-match-after-us-open-defeat\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>. 포트워스 WTA 파이널스 우승은 기사에 개최 연도가 숫자로 나오지 않아 표에 넣지 않았습니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 16일. 가르시아는 은퇴한 선수입니다.</strong></p><p><a href=\"https://www.wtatennis.com/news/4349953/11-time-singles-champion-garcia-plays-final-match-after-us-open-defeat\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>에 따르면 2025년 8월 25일 US오픈 1회전 패배가 프로 마지막 경기였습니다. 은퇴 이후 활동은 공식 자료로 확인하지 못해 적지 않았습니다.</p>",
+      "faq": [
+       {
+        "question": "가르시아는 은퇴했나요?",
+        "answer": "네. 2025년 8월 25일 US오픈 1회전에서 카밀라 라히모바에게 진 경기가 프로 마지막 경기였습니다(WTA 기사)."
+       },
+       {
+        "question": "가장 큰 우승은 무엇인가요?",
+        "answer": "WTA 기사는 포트워스 WTA 파이널스 우승을 가장 큰 타이틀로 적었습니다. 결승 상대는 아리나 사발렌카였습니다."
+       },
+       {
+        "question": "커리어 최고 순위는 몇 위인가요?",
+        "answer": "2018년 9월 10일 기록한 단식 4위입니다."
+       },
+       {
+        "question": "복식 메이저 우승도 있나요?",
+        "answer": "크리스티나 믈라데노비치와 함께 2016년과 2022년 롤랑가로스 복식에서 우승했습니다."
+       }
+      ]
+     }
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/4349953/11-time-singles-champion-garcia-plays-final-match-after-us-open-defeat",
+     "checkedAt": "2026-12-16",
+     "claims": [
+      "2025년 8월 25일(월) US오픈 1회전 라히모바에게 6-4, 4-6, 6-3 패배, 프로 마지막 경기",
+      "단식 11회 우승, 결승 16회",
+      "커리어 최고 4위, 2018년 9월 10일",
+      "가장 큰 타이틀은 포트워스 WTA 파이널스(결승 사발렌카)",
+      "롤랑가로스 복식 2016·2022 우승(믈라데노비치와)"
+     ],
+     "limitations": "WebFetch 저장본(2026-12-14). 백핸드 종류(한 손/양손)는 확인하지 않음 — 기존 caroline-garcia 항목은 'One-handed', legacy 항목은 'Two-handed'로 서로 다르므로 WTA 프로필로 재확인 필요."
+    }
+   ],
+   "removedClaims": [
+    "'한 손 백핸드와 공격적인 네트 플레이가 돋보이는 올코트 플레이어'(longBio, 미검증)",
+    "detailedProfile 전체(현재형 서술, 능력치 차트, 미검증 백핸드·스타일 서술)"
+   ],
+   "notes": "female.ts에 'caroline-garcia'(약 7147행)와 'caroline-garcia-legacy'(약 3267행) 두 키가 있음; /players/caroline-garcia는 'caroline-garcia' 키를 렌더링하는 것으로 보고 그 키에만 제안(통합자 재확인 요망). backhand 필드 불일치(One-handed vs Two-handed)는 공식 확인 못 해 본문에서 언급하지 않음. player-search-seo.ts에 caroline-garcia 항목 없음."
+  },
+  {
+   "route": "/players/danielle-collins",
+   "readerQuestion": "다니엘 콜린스는 2026년 12월 현재 투어에서 뛰고 있나?",
+   "changes": [
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "danielle-collins",
+     "field": "careerStatus",
+     "newValue": "WTA 프로필상 비활동"
+    },
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "danielle-collins",
+     "field": "longBio",
+     "newValue": "미국의 WTA 선수입니다. 1993년 12월 13일생, 키 1.78m, 오른손잡이이며 커리어 최고 7위(2022년 7월 11일)와 WTA 단식 4회 우승을 기록했습니다. WTA 공식 프로필은 2026년 12월 확인 기준 'Inactive'(비활동)로 표시하며, 공식 은퇴 발표는 확인되지 않았습니다."
+    },
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "danielle-collins",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "커리어 최고 7위(2022년 7월), WTA 단식 4회 우승의 미국 선수. WTA 프로필은 현재 비활동 표시.",
+      "whyNotable": "<p>다니엘 콜린스(Danielle Collins)는 미국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/316925/danielle-collins\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1993년 12월 13일생, 키 1.78m의 오른손잡이이고, 커리어 최고 순위는 7위(2022년 7월 11일), WTA 단식 타이틀은 4회입니다.</p><p>2026년 12월 16일 확인한 같은 프로필은 그를 ‘Inactive’(비활동)로 표시합니다. 프로필은 그 이유나 은퇴 여부를 설명하지 않으며, 이 페이지도 공식 은퇴 발표를 확인하지 못했습니다. 그래서 현재 순위와 복귀 시점은 적지 않습니다.</p>",
+      "playStyle": "<p>이 페이지는 콜린스의 기술을 점수나 수치로 평가하지 않습니다. <a href=\"https://www.wtatennis.com/players/316925/danielle-collins\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 기본 정보와 기록만 제공하고 스트로크 속도 같은 수치는 제시하지 않습니다.</p><h3>경기 영상 볼 때 기록할 것(편집부 정리)</h3><ul><li>서브 뒤 첫 공을 포핸드로 치는지 백핸드로 치는지</li><li>랠리 중 슬라이스나 높은 공으로 템포를 바꾸는 횟수</li><li>중요한 포인트(브레이크 포인트, 타이브레이크)에서 선택이 달라지는지</li></ul><p>이 목록은 관찰 방법의 제안이며, 선수 기술을 수치로 평가한 결과가 아닙니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"콜린스 기본 기록\" tabindex=\"0\"><table><caption>콜린스 기본 기록(2026년 12월 16일 WTA 프로필 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1993년 12월 13일</th><td>출생</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2022년 7월 11일</th><td>커리어 최고 단식 7위</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">통산</th><td>WTA 단식 타이틀 4회</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2026년 12월 확인</th><td>프로필에 ‘Inactive’ 표시</td><td>WTA 공식 프로필</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/316925/danielle-collins\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>. 개별 우승 대회 이름은 이번에 공식 자료로 다시 열어 보지 못해 표에 넣지 않았습니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 16일.</strong></p><p><a href=\"https://www.wtatennis.com/players/316925/danielle-collins\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 콜린스를 ‘Inactive’로 표시합니다. 이 표시는 은퇴 발표와 같은 뜻이 아니며, 프로필은 사유를 설명하지 않습니다. 복귀나 은퇴 소식은 WTA 공식 프로필과 WTA 뉴스에서 직접 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "콜린스는 은퇴했나요?",
+        "answer": "2026년 12월 16일 확인한 WTA 공식 프로필은 ‘Inactive’(비활동)로 표시하지만, 이 페이지는 공식 은퇴 발표를 확인하지 못했습니다."
+       },
+       {
+        "question": "커리어 최고 순위는 몇 위인가요?",
+        "answer": "2022년 7월 11일 기록한 단식 7위입니다(WTA 공식 프로필)."
+       },
+       {
+        "question": "WTA 단식 우승은 몇 번인가요?",
+        "answer": "WTA 공식 프로필 기준 4회입니다."
+       },
+       {
+        "question": "키와 주로 쓰는 손은요?",
+        "answer": "WTA 공식 프로필에 따르면 키 1.78m, 오른손잡이입니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "danielle-collins",
+     "field": "title",
+     "newValue": "다니엘 콜린스 프로필 | 커리어 최고 7위·WTA 비활동 표시"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "danielle-collins",
+     "field": "description",
+     "newValue": "다니엘 콜린스(Danielle Collins)의 WTA 공식 프로필 기록을 정리했습니다. 커리어 최고 7위(2022년 7월), WTA 단식 4회 우승, 2026년 12월 확인 기준 'Inactive' 표시를 날짜와 함께 안내합니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "danielle-collins",
+     "field": "aliases",
+     "newValue": [
+      "다니엘 콜린스",
+      "콜린스",
+      "Danielle Collins",
+      "Collins"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "danielle-collins",
+     "field": "focus",
+     "newValue": "WTA 공식 프로필 기준 커리어 최고 7위, 단식 4회 우승, 2026년 12월 비활동 표시"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/316925/danielle-collins",
+     "checkedAt": "2026-12-16",
+     "claims": [
+      "프로필 상단 'Inactive' 표시",
+      "1993-12-13생, 1.78m, 오른손잡이",
+      "커리어 최고 7위(2022-07-11)",
+      "단식 타이틀 4회(Career Stats)"
+     ],
+     "limitations": "WebFetch 저장본(2026-11-29). 'Inactive'의 사유나 은퇴 여부는 설명하지 않음. 2024 마이애미·찰스턴 우승, 2022 호주오픈 준우승은 이번에 공식 출처로 열지 못함."
+    },
+    {
+     "official": false,
+     "url": "https://www.tennis.com/news/articles/a-born-entertainer-danielle-collins-adds-a-new-stage-to-her-repertoire-in-2026",
+     "checkedAt": "2026-12-16",
+     "claims": [
+      "2025년 12월 27일 기사: 2026 시즌 전반기를 쉬고, 은퇴를 발표한 것은 아님"
+     ],
+     "limitations": "언론 기사(비공식). 2026년 하반기 상태는 다루지 않음. 본문 주장 근거로는 쓰지 않고 상태 판단 보조로만 사용."
+    }
+   ],
+   "removedClaims": [
+    "'2024년 마이애미·찰스턴 우승으로 커리어 후반기 전성기'(longBio, 공식 출처 미확인 — 사실 자체는 틀렸다고 판단한 것 아님)",
+    "SEO의 '2024 마이애미 오픈 우승', '2022 호주오픈 준우승', '투어 최고 수준의 다운더라인 백핸드', 'Danimal' 별칭(이번에 공식 출처 미확인)",
+    "detailedProfile 전체(현재형 '계속 활동 중' FAQ, 능력치 차트)"
+   ],
+   "notes": "은퇴가 아니라 WTA 프로필 'Inactive'이므로 careerStatus 'WTA 프로필상 비활동'. new-30.ts 항목이 female.ts 항목을 대체하므로 new-30.ts에 제안. player-search-seo.ts의 danielle-collins 항목 4개 필드 교체. tennis.com 기사는 비공식으로 본문 근거로 쓰지 않음."
+  }
+ ]
+}

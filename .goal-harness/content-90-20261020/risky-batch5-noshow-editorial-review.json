@@ -1,0 +1,387 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-14T13:25:00+09:00",
+  "reviewStage": "risky_batch5_integrated_source",
+  "scope": "/blog/aw2-251-court-noshow-rules-beginner-checklist, /blog/aw2-252-court-noshow-rules-twenty-min-routine, /blog/aw2-253-court-noshow-rules-level-gap, /blog/aw2-254-court-noshow-rules-match-record, /blog/aw2-255-court-noshow-rules-common-mistakes (metadata: src/data/blog-posts-part25-overrides.js; content: src/data/blog-content/part25-quality-rewrites.ts, both later than part12 in the merge order; no part26 override for these slugs)",
+  "sourceAccess": "Re-read with WebFetch: yeyak.seoul.go.kr A코트 page S251222165235004651 (WebFetch served a stored copy retrieved 2026-09-25 UTC; showed 이용기간 2026.01.01~2026.09.30, 예약마감), yeyak.seoul.go.kr B코트 page S211228114752595461 (stored copy retrieved 2026-10-31 UTC; 서비스종료, 이용기간 2022.01.01~2025.11.26), mediahub.seoul.go.kr/archives/2000926 (2021-03-19 article), ITF 2026 Rules of Tennis PDF (Rule 29(e)), USTA 2026 Adult and Family Tournament Regulations PDF (VIII.B, amended through 2025-12-31). Direct shell curl to yeyak/mediahub was refused by the proxy, so live (non-cached) copies of the Seoul pages could not be opened; the facility wording was checked against WebFetch's stored copies. Internal links (/blog/aw2-251..254) exist in src/data/blog-posts-aw-part12.js.",
+  "items": [
+    {
+      "route": "/blog/aw2-251-court-noshow-rules-beginner-checklist",
+      "contentHash": "82c39be0cdfd2fff800692a0461ffc84a122d575ce1bbae8a56f391b618274c1",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "표의 A코트 예시 7개 항목(취소기한 '이용기간시작일 1일 전까지', 7일 전·예약당일 전액, 6~3일 전 10%, 2~1일 전 30% 공제, 2시간 내 입금, 변경 불가, 우천 당일 취소·2시간 전 강수량·예보 사전 취소 없음, 타인 명의·양도·대리 이용 불허, 예약자 본인 당일 확인·불참 시 대관 취소)이 서울시 공공서비스예약 원문과 일치합니다.",
+        "A코트 안내를 '2026년 1~9월 이용분, 확인 당시 예약 마감'으로 날짜를 박고, 현재·전국 규정이 아니라 한 시설의 예시라고 본문·표 캡션·발췌에서 반복해 밝혀 시설 규정 오인 위험을 잘 통제했습니다.",
+        "2021년 3월 19일 서울시 기사 인용(산하기관·25개 자치구, 체육시설 축구장·테니스장)이 정확하고 '2021년 개편 당시 기사'라는 시점 표시도 있습니다.",
+        "'예약당일'을 원문 표현이라고 밝히고 해석을 단정하지 않은 점, 지각 분 단위·노쇼 횟수 기준을 '찾지 못했다'로 쓴 점이 정직합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "표 아래 문단·FAQ 2번·highlight(B코트 '10일 전까지')",
+          "reason": "B코트 이전 안내의 취소기간 칸은 '이용기간시작일 10일 전까지'지만 같은 페이지 본문은 '7일전 30%, 2일전 80% 공제 후 환불가능, 하루전과 당일은 취소 불가'로 2일 전까지 취소를 허용합니다. '10일 전까지'만 취소 기한으로 제시해 B코트 규정을 실제보다 엄격하게 보이게 합니다.",
+          "fix": "B코트는 '취소기간 칸에는 10일 전까지로, 본문에는 2일 전까지 공제 후 환불로 적혀 안내 안에서도 표현이 엇갈렸다'고 함께 적거나, 비교 근거를 공제율 차이(A 10%/30% vs B 30%/80%)로 바꾸세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ 1번 '몇 분 늦으면 노쇼로 처리되나요?'",
+          "reason": "'정해진 공통 기준은 없습니다'는 확인할 수 없는 단정입니다. 본문은 '찾지 못했다'로 썼는데 FAQ는 부재를 사실로 단언합니다.",
+          "fix": "'편집부가 찾은 자료에서는 공통 기준을 보지 못했습니다'처럼 본문과 같은 수준으로 낮추세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "FAQ 2번 '취소 수수료는 어느 테니스장이나 같나요?'",
+          "reason": "질문은 수수료인데 답은 취소기한(1일 전 vs 10일 전)만 비교해 질문에 직접 답하지 않습니다.",
+          "fix": "A코트 10%/30% 공제와 B코트 이전 안내 30%/80% 공제를 함께 들어 답하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "본문 전체(내부 링크)",
+          "reason": "시리즈 허브 성격의 글인데 252~255(당일 20분 순서, 신입·운영진, 기록, 실수) 글로 가는 내부 링크가 하나도 없어 다음 행동으로 이어지지 않습니다.",
+          "fix": "'동호회가 잡아 둔 코트라면' 절이나 체크리스트 끝에 252·253·255 링크를 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "6. 양도·대리 이용 / 노쇼와 지각 항목",
+          "reason": "A코트 원문의 '위 사항 위반 시 예약 취소 및 향후 시설 이용 제한 등 조치', '입금자명·신청자명·이용자명 모두 동일해야 하며 다르면 예약 취소될 수 있음'이 빠져, 노쇼·명의 문제의 실제 불이익 범위를 덜 보여 줍니다.",
+          "fix": "표 6번 예시 칸에 위반 시 향후 이용 제한 가능 문구와 명의 일치 요건을 원문대로 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "seoul-yeyak-A",
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251222165235004651",
+          "official": true,
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "A코트 취소기한·환불 공제율·2시간 입금·변경 불가·우천 규정·양도 금지·예약자 본인 확인",
+            "이용기간 2026.01.01~2026.09.30, 예약마감 표시"
+          ]
+        },
+        {
+          "id": "seoul-yeyak-B",
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S211228114752595461",
+          "official": true,
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "B코트 서비스종료, 취소기간 '이용기간시작일 10일 전까지'(본문은 7일 전 30%·2일 전 80% 공제, 하루 전·당일 불가)"
+          ]
+        },
+        {
+          "id": "seoul-mediahub-2021",
+          "url": "https://mediahub.seoul.go.kr/archives/2000926",
+          "official": true,
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "2021-03-19 기사: 서울시 산하기관·25개 자치구 공공서비스 온라인 예약·결제, 체육시설(축구장, 테니스장 등)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-252-court-noshow-rules-twenty-min-routine",
+      "contentHash": "0e4213121c90e2be352341961ec4fafc416e834a59608b178ee74842cd431fd6",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 2026 규칙 29조 (e)항 '워밍업 최대 5분, 주최 측이 달리 정할 수 있음'을 정확히 옮기고, 규칙 본문에 지각 조항이 없다는 점도 원문과 일치합니다.",
+        "USTA 성인·가족 대회 규정(2025년 12월 31일까지 개정분) VIII.B의 20~30분 시간제 경기 지각 벌칙 4단계와 Table 16 참조가 원문과 정확히 일치하고, '미국 규정이며 한국 동호인 대회에 그대로 적용되지 않는다'고 분명히 표시했습니다.",
+        "20분 점검 순서·연락 문장을 모두 편집부 예시로 표시하고, A코트 규정 인용에는 이용분·마감 상태를 붙여 현재 규정으로 오인되지 않게 했습니다.",
+        "연락 문장에 이름·상황·도착 시각·다음 연락 시각을 넣게 한 예시가 바로 쓸 수 있을 만큼 구체적입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ 1번 답변",
+          "reason": "원문 '이용기간시작일 1일 전까지'를 '이용 1일 전까지'로 바꿔 써, 시즌 단위 서비스에서 기준일이 개별 이용일인지 이용기간 시작일인지 불분명한 원문을 해석해 단정했습니다(본문은 원문 그대로 인용).",
+          "fix": "FAQ에서도 원문 표현 '이용기간시작일 1일 전까지'를 그대로 쓰세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'늦게 도착하면 경기 시간은 어떻게 되나' 절",
+          "reason": "국내 대회의 지각·불참 처리 예시가 없고 미국 USTA 기준만 제시해, 국내 독자가 요강에서 무엇을 찾을지(예: 몇 분 뒤 기권 처리 조항) 구체성이 약합니다.",
+          "fix": "국내 대회 요강에서 확인할 항목(지각 허용 시간, 기권 처리, 연락처)을 짧은 목록으로 덧붙이세요. 특정 대회 수치를 넣는다면 출처와 날짜를 함께 적으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "seoul-yeyak-A",
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251222165235004651",
+          "official": true,
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "취소기한 이용기간시작일 1일 전까지, 우천 당일 취소·2시간 전 강수량, 예약자 본인 확인·불참 시 대관 취소, 타인 명의·양도·대리 이용 불허, 2026년 1~9월 이용분·예약마감"
+          ]
+        },
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "29조 (e)항: 워밍업 최대 5분, 대회 주최 측이 달리 정할 수 있음",
+            "규칙 본문에 지각 처리 조항 없음"
+          ]
+        },
+        {
+          "id": "usta-adult-family-regs",
+          "url": "https://www.usta.com/content/dam/usta/2026-pdfs/2026-adult-tournament-and-family-regulations-final.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "amended through December 31, 2025",
+            "VIII.B 20~30분 시간제(게임 방식) 경기: 5분 이하 loss of toss+1게임, 5:01~10분 +1게임 2포인트, 10:01~15분 +2게임, 15분 초과 default",
+            "다른 경기 방식은 Table 16"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-253-court-noshow-rules-level-gap",
+      "contentHash": "a470893bbda4c076c26306206eda2043133cc85b36ec944275dd71b84639793f",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "시설 칸의 인용(예약자 본인 당일 확인·불참 시 대관 취소, 타인 명의·양도·대리 이용 불허, 6~3일 전 10%·2~1일 전 30% 공제)이 A코트 원문과 일치하고, 표 캡션에 '한 시설 안내의 예시'라고 밝혔습니다.",
+        "동호회 노쇼 규칙에 공식 기준이 없다는 전제를 처음과 끝에 밝히고 모임 칸·안내문·처리 방법을 모두 편집부 권고로 구분했습니다.",
+        "신입이 물어볼 5가지와 운영진 안내문 예시가 서로 대응해 양쪽 독자 모두 바로 쓸 수 있습니다.",
+        "모임 마감 시각을 시설 취소 기한보다 앞에 두라는 권고처럼 두 겹 규칙을 실제 운영으로 연결한 조언이 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료",
+          "reason": "인용 출처가 A코트 안내 하나뿐이라 '시설 규칙 vs 모임 규칙' 구도의 시설 측 근거가 한 시설에 의존합니다.",
+          "fix": "B코트 이전 안내(양도·양수 불가, 발견 시 이후 예약 전부 취소)를 두 번째 예시로 함께 인용하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "신입 회원 안내문 예시 1번·4번",
+          "reason": "예시 안내문에 '시설 규정상 예약자가 당일 확인을 받아야 합니다', '시설 규정상 안 되는 경우가 있습니다'가 확정 문장으로 들어 있어 그대로 복사한 모임이 자기 시설에 없는 규정을 회원에게 안내할 수 있습니다.",
+          "fix": "해당 문장을 '[우리 시설 규정을 확인해 적으세요: 예약자 당일 확인 여부]'처럼 빈칸 형태로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'예약자 한 사람이 빠지면' 행",
+          "reason": "예약자가 못 오게 됐을 때 운영진이 실제로 할 수 있는 선택지(취소 기한 안 취소·재예약, 변경 불가 시설에서의 처리)를 다루지 않아 가장 위험한 경우의 대응이 비어 있습니다.",
+          "fix": "A코트 원문의 '변경 불가, 취소 후 다시 예약'을 근거로 예약자 교체가 필요할 때의 절차와 기한 고려를 한 단락 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "seoul-yeyak-A",
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251222165235004651",
+          "official": true,
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "예약자 본인 당일 확인·불참 시 대관 취소, 타인 명의·양도·대리 이용 불허, 6~3일 전 10%·2~1일 전 30% 공제, 2026년 1~9월 이용분·예약마감"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-254-court-noshow-rules-match-record",
+      "contentHash": "8d2557e95122dd4faec88943608b215446cad1e1330a9f1924d8d3f78dbada1a",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "A코트 환불 기준(7일 전까지 또는 예약당일 전액, 6~3일 전 10%, 2~1일 전 30% 공제)을 원문대로 옮기고 이용분·예약마감 시점을 표시했습니다.",
+        "'3시간' 기준과 회원·시각을 '지어낸 예시'라고 명시했고, 계산이 모두 맞습니다(19:00 시작 기준 13:10 연락=5시간 50분 전, 17:45 연락=1시간 15분 전, 19:12 도착=지각 12분).",
+        "구분을 연락 시각만으로 정해지게 숫자로 적으라는 조언과, 시설 쪽 취소 시각 화면을 정산 근거로 먼저 챙기라는 순서가 실용적입니다.",
+        "건강·가족 사정 세부 미기재, 운영진만 열람, 기간 후 삭제 등 기록의 공개 범위를 구체적으로 제시했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료",
+          "reason": "시설 쪽 근거가 A코트 안내 하나뿐이고, 회원 개인 기록 보관에 관한 근거 자료가 없습니다.",
+          "fix": "개인정보 보관·삭제 권고에 대해 개인정보보호위원회 등 공식 안내를 하나 확인해 인용하거나, 편집부 권고 범위임을 유지하되 출처 필요성을 줄이도록 문장을 다듬으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'적지 않는 것과 공개 범위' 절",
+          "reason": "회원 이름·연락 시각을 모아 두는 기록인데 수집 전 동의·보관 장소(개인 휴대폰 vs 공용 문서)·운영진 교체 시 인계 같은 관리 문제를 다루지 않습니다.",
+          "fix": "기록 시작 전 회원 공지·동의, 보관 위치, 운영진 교체 시 처리 방법을 2~3줄 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "seoul-yeyak-A",
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251222165235004651",
+          "official": true,
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "사용일 7일 전까지(또는 예약당일) 전액, 6~3일 전 10%, 2~1일 전 30% 공제, 2026년 1~9월 이용분·예약마감"
+          ]
+        },
+        {
+          "id": "usta-adult-family-regs",
+          "url": "https://www.usta.com/content/dam/usta/2026-pdfs/2026-adult-tournament-and-family-regulations-final.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "amended through December 31, 2025",
+            "VIII.B 20~30분 시간제(게임 방식) 경기: 5분 이하 loss of toss+1게임, 5:01~10분 +1게임 2포인트, 10:01~15분 +2게임, 15분 초과 default",
+            "다른 경기 방식은 Table 16"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-255-court-noshow-rules-common-mistakes",
+      "contentHash": "f2abb9bcee2999326c522ea665f69058d05d40379a4a16aad56f7f2d7e5b8f5d",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "A코트와 B코트 이전 안내를 나란히 인용한 내용(우천 당일 취소·예보 사전 취소 없음, 2시간 내 입금·미입금 시 취소, 변경 불가, 양도·양수 불가, 공제율)이 두 원문과 일치하고, 두 안내 모두 '현재 규정이 아닌 예시'라고 명시했습니다.",
+        "실수의 빈도 통계를 찾지 못했으므로 순서는 빈도가 아니라 흐름 순이라고 밝혀 근거 없는 빈도 주장을 피했습니다.",
+        "USTA VIII.B 지각 벌칙(5분 이하 토스 선택권 상실+1게임, 15분 초과 실격패)을 미국 규정으로 정확히 표시했습니다.",
+        "실수마다 '대신 할 일'을 짝지어 주고 마지막에 표로 요약해 실행으로 옮기기 쉽습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "1번 실수 본문·한눈에 보기 표 1행·highlight",
+          "reason": "B코트 이전 안내는 취소기간 칸 '10일 전까지'와 본문 '7일 전 30%, 2일 전 80% 공제 후 환불, 하루 전·당일 불가'가 서로 엇갈리는데, 글은 두 내용을 나란히 적으면서 모순을 설명하지 않아 독자가 B코트 취소 기한을 혼동할 수 있습니다(원문 '예약 당일 및 10일 전 전액 환불'도 누락).",
+          "fix": "'B코트 안내는 취소기간 칸에는 10일 전까지, 본문에는 2일 전까지 공제 후 환불로 적혀 안내 안에서도 표현이 달랐다'고 밝히고, 비교 근거를 공제율 차이 중심으로 정리하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ 3번 '같은 실수를 반복하면'",
+          "reason": "'정해진 공통 기준은 없습니다'는 검증할 수 없는 단정입니다.",
+          "fix": "'편집부가 찾은 자료에서는 공통 기준을 보지 못했습니다'로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3번 실수·FAQ 3번",
+          "reason": "A코트 원문의 '위반 시 예약 취소 및 향후 시설 이용 제한 등 조치', B코트의 '발견 시 이용 불가 및 이후 예약 전부 취소'가 있는데도 반복·위반 시 결과를 '각 안내에 적힌 조치'로만 뭉뚱그려 핵심 불이익을 보여 주지 않습니다.",
+          "fix": "3번 실수 본문과 FAQ 3번에 두 원문의 위반 시 조치 문구를 예시로 인용하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 끝 내부 링크 문장",
+          "reason": "'노쇼가 생겼을 때 운영진이 남길 기록를 참고하세요'에서 조사 오류(기록를 → 기록을)가 있습니다.",
+          "fix": "'기록을 참고하세요'로 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "seoul-yeyak-A",
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251222165235004651",
+          "official": true,
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "A코트 취소기한·공제율·우천 규정·양도 금지·예약자 확인·2시간 입금·변경 불가, 2026년 1~9월 이용분·예약마감"
+          ]
+        },
+        {
+          "id": "seoul-yeyak-B",
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S211228114752595461",
+          "official": true,
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "B코트 서비스종료(이용기간 2022.01.01~2025.11.26), 취소기간 10일 전까지, 7일 전 30%·2일 전 80% 공제, 하루 전·당일 불가, 우천 당일 취소·예보 사전 취소 없음, 양도·양수 불가, 2시간 내 입금, 변경 불가"
+          ]
+        },
+        {
+          "id": "usta-adult-family-regs",
+          "url": "https://www.usta.com/content/dam/usta/2026-pdfs/2026-adult-tournament-and-family-regulations-final.pdf",
+          "official": true,
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "amended through December 31, 2025",
+            "VIII.B 20~30분 시간제(게임 방식) 경기: 5분 이하 loss of toss+1게임, 5:01~10분 +1게임 2포인트, 10:01~15분 +2게임, 15분 초과 default",
+            "다른 경기 방식은 Table 16"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-14T13:25:00+09:00",
+  "postReviewEdits": [
+    {
+      "route": "/blog/aw2-255-court-noshow-rules-common-mistakes",
+      "change": "본문 끝 내부 링크 문장의 조사 오류를 검수자 지적대로 '기록를'에서 '기록을'로 고침. 점수와 감점은 그대로 둠."
+    },
+    {
+      "route": "/blog/aw2-251-court-noshow-rules-beginner-checklist",
+      "change": "FAQ 1번의 단정 '정해진 공통 기준은 없습니다'를 검수자 제안대로 '편집부가 찾은 자료에서는 공통 기준을 보지 못했습니다'로 낮춤. 점수와 감점은 그대로 둠."
+    },
+    {
+      "route": "/blog/aw2-255-court-noshow-rules-common-mistakes",
+      "change": "FAQ 3번의 같은 단정을 같은 문장으로 낮춤. 점수와 감점은 그대로 둠."
+    }
+  ]
+}
