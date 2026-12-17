@@ -1,0 +1,391 @@
+{
+ "author": "Risky batch 18 WTA author B1 (executor)",
+ "createdAt": "2026-12-17T13:55:00+09:00",
+ "items": [
+  {
+   "route": "/players/donna-vekic",
+   "readerQuestion": "도나 베키치는 어떤 큰 대회 기록을 가졌고 2026년에는 어떻게 지냈나?",
+   "changes": [
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "donna-vekic",
+     "field": "longBio",
+     "newValue": "크로아티아의 WTA 선수입니다. 2024년 파리 올림픽 여자 단식 은메달과 윔블던 4강을 기록했고, 커리어 최고 순위는 2025년 1월 27일 17위입니다. 2026년 런던 대회에서 투어 단식 5번째 타이틀을 땄습니다."
+    },
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "donna-vekic",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2024 파리 올림픽 여자 단식 은메달, 2024 윔블던 4강에 오른 크로아티아 WTA 선수.",
+      "whyNotable": "<p>도나 베키치(Donna Vekić)는 크로아티아의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/318516/donna-vekic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1996년 6월 28일 크로아티아 오시예크에서 태어났고, 키는 1.79m, 오른손잡이입니다.</p><p>공식 자료로 확인한 핵심 기록은 다음과 같습니다.</p><ul><li>2024년 8월 3일 파리 올림픽 여자 단식 결승에서 정친원에게 2-6, 3-6으로 져 은메달을 땄습니다. WTA는 크로아티아 선수가 따낸 첫 올림픽 여자 단식 메달이라고 적었습니다(<a href=\"https://www.wtatennis.com/news/4074958/zheng-holds-off-vekic-in-olympic-gold-medal-final\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 결승 기사</a>).</li><li>2024년 윔블던 4강(재스민 파올리니에게 패).</li><li>2025년 1월 27일 커리어 최고 순위 17위.</li><li>WTA 프로필 기준 투어 단식 타이틀 5개. 가장 최근은 2026년 런던 대회로, 럭키 루저로 들어가 결승에서 에마 라두카누를 이겼습니다.</li></ul><p>2026년 12월 17일 확인한 WTA 공식 프로필은 단식 순위를 39위로 표기합니다. 순위는 매주 바뀌므로 경기를 보기 전에 프로필에서 다시 확인하세요. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>",
+      "playStyle": "<p>WTA 공식 자료에서 베키치의 경기 스타일을 자세히 분석한 글은 이번에 찾지 못했습니다. 그래서 이 페이지는 서브 속도나 능력치를 적지 않고, 공식 기사에 남은 장면만 옮깁니다.</p><p><a href=\"https://www.wtatennis.com/news/4074958/zheng-holds-off-vekic-in-olympic-gold-medal-final\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 올림픽 결승 기사(2024년 8월 3일)</a>는 베키치가 2세트에서 끈질기게 서브 게임을 지켜 2-2를 만들었고, 3-4 상황의 긴 게임에서 브레이크 포인트 세 개를 막았지만 경기 전체 브레이크 포인트는 4번 중 1번만 살렸다고 적었습니다. 같은 기사에 따르면 그는 이 대회 16강에서 2번 시드 코코 고프를 이겼고, 8강에서는 마르타 코스튜크를 상대로 매치 포인트를 막고 이겼습니다.</p><h3>영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>브레이크 포인트에서 첫 서브를 넣는가, 두 번째 서브로 가는가?</li><li>긴 듀스 게임에서 먼저 공격하는 쪽은 누구인가?</li><li>세트 초반과 후반에 랠리 길이가 달라지는가?</li></ul>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"베키치 연도별 주요 기록\" tabindex=\"0\"><table><caption>베키치 연도별 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2018년</th><td>윔블던 16강, 첫 그랜드슬램 16강(율리아 괴르게스에게 패)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2019년</th><td>US오픈 8강(벨린다 벤치치에게 패), 연말 순위 19위</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2021년 초</th><td>무릎 수술</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2022년</th><td>샌디에이고 준우승(예선 통과, 이가 시비옹테크에게 패)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2023년</th><td>호주오픈 8강(우승자 아리나 사발렌카에게 패)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2024년</th><td>바트홈부르크 준우승, 윔블던 4강, 파리 올림픽 은메달</td><td>WTA 공식 프로필·올림픽 결승 기사</td></tr><tr><th scope=\"row\">2025년 1월 27일</th><td>커리어 최고 17위</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2026년</th><td>런던 우승(럭키 루저, 결승 에마 라두카누), 투어 단식 5번째 타이틀</td><td>WTA 공식 프로필</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/318516/donna-vekic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/4074958/zheng-holds-off-vekic-in-olympic-gold-medal-final\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2024 올림픽 결승 기사</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다. 부상 내용은 공식 프로필의 표현을 옮긴 것이며, 이 페이지는 부상의 진단이나 치료를 다루지 않습니다.</p>",
+      "signatureMatch": {
+       "title": "2024 파리 올림픽 여자 단식 결승 vs 정친원",
+       "date": "2024년 8월 3일",
+       "description": "롤랑가로스 필립 샤트리에 코트에서 열린 결승입니다. 베키치는 정친원에게 2-6, 3-6으로 졌지만 은메달을 땄고, WTA는 크로아티아 선수의 첫 올림픽 여자 단식 메달이라고 적었습니다. 이 대회에서 그는 16강에서 2번 시드 코코 고프를 이겼고, 8강에서는 마르타 코스튜크를 상대로 매치 포인트를 막았습니다. 영상을 볼 때는 2세트 3-4 상황의 긴 게임에서 베키치가 브레이크 포인트를 어떻게 막는지 직접 세어 보세요.",
+       "sourceUrl": "https://www.wtatennis.com/news/4074958/zheng-holds-off-vekic-in-olympic-gold-medal-final"
+      },
+      "fanAppeal": "<p>베키치의 경력에는 부상 뒤 복귀가 여러 번 있습니다. WTA 공식 프로필은 2021년 초 무릎 수술, 2022년 봄 족저근막 파열과 무릎·발 부상을 적고, 2023년 2019년 이후 처음 톱20에 돌아왔다고 정리했습니다. 그다음 해인 2024년에 윔블던 4강과 올림픽 은메달이 나왔습니다.</p><p>관련 선수 프로필도 함께 보세요: <a href=\"/players/coco-gauff\">코코 고프</a>, <a href=\"/players/aryna-sabalenka\">아리나 사발렌카</a>, <a href=\"/players/iga-swiatek\">이가 시비옹테크</a>.</p><h3>관전 기록표 예시(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"베키치 경기 관전 기록표\" tabindex=\"0\"><table><caption>베키치 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">브레이크 포인트</th><td>세트마다 잡은 기회와 성공 수</td><td>“1세트 1/4”</td></tr><tr><th scope=\"row\">범실 위치</th><td>포핸드·백핸드 범실을 나눠 세기</td><td>“포 3, 백 2”</td></tr><tr><th scope=\"row\">긴 게임</th><td>듀스가 두 번 이상 나온 게임의 결과</td><td>“4-3 서브 게임 지킴”</td></tr></tbody></table></div><p>예시 메모는 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 동호회 경기에서도 같은 표로 한 세트를 기록해 보면 어느 쪽에서 점수를 잃는지 정리하기 쉽습니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 17일.</strong></p><p>2026년 12월 17일 확인한 <a href=\"https://www.wtatennis.com/players/318516/donna-vekic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 단식 순위를 39위로 표기하고, 2026년 런던 우승을 경력 기록에 넣었습니다. 프로필의 최근 경기 소식은 2026년 가을 베이징 대회(이가 시비옹테크에게 역전패)와 싱가포르 대회(8번 시드로 출전해 왕신위에게 패)입니다. 프로필 사진 옆에 ‘Inactive’라는 표시가 보이지만, 같은 프로필이 2026년 순위와 경기 기록을 싣고 있어 이 페이지는 은퇴로 보지 않습니다. 은퇴나 휴식 발표가 나오면 WTA 프로필에서 먼저 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "베키치의 올림픽 결승 상대는 누구였나요?",
+        "answer": "2024년 8월 3일 파리 올림픽 여자 단식 결승에서 중국의 정친원에게 2-6, 3-6으로 져 은메달을 땄습니다. WTA는 크로아티아 선수의 첫 올림픽 여자 단식 메달이라고 적었습니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은 무엇인가요?",
+        "answer": "WTA 공식 프로필 기준 2024년 윔블던 4강입니다. 4강에서 재스민 파올리니에게 졌습니다."
+       },
+       {
+        "question": "커리어 최고 순위는 몇 위인가요?",
+        "answer": "WTA 공식 프로필에 따르면 2025년 1월 27일 17위입니다."
+       },
+       {
+        "question": "지금도 현역인가요?",
+        "answer": "2026년 12월 17일 확인한 WTA 공식 프로필은 단식 39위를 표기하고 2026년 경기 기록을 싣고 있습니다. 은퇴 발표는 찾지 못했습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "donna-vekic",
+     "field": "title",
+     "newValue": "도나 베키치 프로필 | 2024 파리 올림픽 은메달·윔블던 4강·최고 17위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "donna-vekic",
+     "field": "description",
+     "newValue": "도나 베키치(Donna Vekic) 프로필. 2024 파리 올림픽 여자 단식 은메달, 2024 윔블던 4강, 2025년 1월 커리어 최고 17위, 2026 런던 우승을 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "donna-vekic",
+     "field": "aliases",
+     "newValue": [
+      "도나 베키치",
+      "베키치",
+      "도나 베키크",
+      "Donna Vekic",
+      "Donna Vekić",
+      "Vekic"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "donna-vekic",
+     "field": "focus",
+     "newValue": "2024 파리 올림픽 결승과 은메달, 2024 윔블던 4강, 부상 뒤 복귀 과정, 2026 런던 우승"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/318516/donna-vekic",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "1996년 6월 28일 오시예크 출생, 1.79m, 오른손잡이",
+      "2025년 1월 27일 커리어 최고 17위",
+      "2026년 12월 단식 39위",
+      "투어 단식 타이틀 5개, 2026 런던 우승(럭키 루저, 결승 라두카누)",
+      "2018 윔블던 16강(괴르게스), 2019 US오픈 8강(벤치치), 2019 연말 19위",
+      "2021년 초 무릎 수술, 2022년 봄 족저근막 파열·무릎·발 부상",
+      "2022 샌디에이고 준우승(예선 통과, 시비옹테크)",
+      "2023 호주오픈 8강(사발렌카), 2023 톱20 복귀",
+      "2024 바트홈부르크 준우승(시나이데르), 2024 윔블던 4강(파올리니)",
+      "2026 베이징 시비옹테크에게 패, 싱가포르 8번 시드로 왕신위에게 패"
+     ],
+     "limitations": "백핸드 형태는 프로필에 없음. 프로필 사진 옆 'Inactive' 표시와 2026년 순위·경기 기록이 함께 있음. 경기 스타일 분석 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/4074958/zheng-holds-off-vekic-in-olympic-gold-medal-final",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "2024년 8월 3일 올림픽 결승 정친원에게 2-6, 3-6 패",
+      "크로아티아 선수의 첫 올림픽 여자 단식 메달",
+      "16강 고프 승리, 8강 코스튜크전 매치 포인트 극복",
+      "2세트 2-2 서브 게임, 3-4에서 브레이크 포인트 3개 방어, 브레이크 포인트 4번 중 1번 성공"
+     ],
+     "limitations": "경기 스타일 전반이나 서브 수치는 다루지 않음."
+    }
+   ],
+   "removedClaims": [
+    "장신(183cm) — WTA 프로필은 1.79m",
+    "큰 서브·공격적 베이스라인 스트로크가 무기, 범실 비율 2024년 크게 개선(근거 없음)",
+    "'크로아티아 여자 테니스의 얼굴'(평가 표현)",
+    "hexagonStats 능력치 전부"
+   ],
+   "notes": "donna-vekic는 female.ts(5697행)와 new-30.ts(246행)에 모두 있음. new-30.ts가 렌더되므로 그 항목만 변경. female.ts의 'donna-vekic-legacy'는 별도 slug로 이번 범위 밖. detailedProfile 전체 교체로 hexagonStats는 제거됨. player-search-seo.ts에 donna-vekic 항목이 없어 integrator가 스텁 생성 필요. backhand 'Two-handed'는 WTA 프로필에 백핸드 정보가 없어 공식 확인 불가 — 변경하지 않음(검토 필요). plays Right-handed는 프로필과 일치. careerStatus 미설정(2026 순위·경기 기록 있음)."
+  },
+  {
+   "route": "/players/beatriz-haddad-maia",
+   "readerQuestion": "베아트리스 하다드 마이아는 어떤 기록을 남겼고 2026년에는 왜 투어에서 보이지 않나?",
+   "changes": [
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "beatriz-haddad-maia",
+     "field": "name",
+     "newValue": "베아트리스 하다드 마이아"
+    },
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "beatriz-haddad-maia",
+     "field": "careerStatus",
+     "newValue": "휴식 중 (2026년 8월 발표, 2027년 복귀 계획)"
+    },
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "beatriz-haddad-maia",
+     "field": "longBio",
+     "newValue": "브라질의 왼손잡이 WTA 선수입니다. 2023년 롤랑가로스 4강으로 오픈 시대 브라질 여자 선수 처음 WTA 톱10(최고 10위)에 들었습니다. 2026년 8월 남은 시즌을 쉬고 2027년 복귀하겠다고 발표했습니다."
+    },
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "beatriz-haddad-maia",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2023 롤랑가로스 4강, 오픈 시대 브라질 여자 선수 첫 WTA 톱10에 오른 왼손잡이 선수.",
+      "whyNotable": "<p>베아트리스 하다드 마이아(Beatriz Haddad Maia)는 브라질의 WTA 선수입니다. 국내에서는 ‘아다드 마이아’로도 표기되며 같은 선수입니다. <a href=\"https://www.wtatennis.com/players/318176/beatriz-haddad-maia\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1996년 5월 30일 브라질 상파울루에서 태어났고, 키는 1.85m, 왼손잡이입니다.</p><p>공식 자료로 확인한 핵심 기록은 다음과 같습니다.</p><ul><li>2023년 롤랑가로스 4강. <a href=\"https://www.wtatennis.com/news/4556449/haddad-maia-announces-break-from-tennis-it-hasnt-been-easy\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 8월 8일 기사</a>는 1968년 마리아 부에노 이후 처음으로 그랜드슬램 4강에 오른 브라질 여자 선수라고 적었습니다.</li><li>같은 기사에 따르면 이 대회로 오픈 시대 브라질 여자 선수 처음으로 WTA 톱10에 들었습니다. WTA 프로필은 2023년 6월 톱10 진입, 커리어 최고 10위로 표기합니다.</li><li>WTA 단식 타이틀 4개, 복식 타이틀 8개(2026년 8월 WTA 기사 기준).</li><li>2022년 호주오픈 복식 준우승(안나 다닐리나와 조), 2024년 US오픈 단식 8강.</li></ul><p>그는 2026년 8월 남은 시즌을 쉬겠다고 발표했습니다. 자세한 내용은 아래 최근 소식에 있습니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>",
+      "playStyle": "<p>WTA 공식 자료에서 하다드 마이아의 경기 스타일을 자세히 분석한 글은 이번에 찾지 못했습니다. 공식 프로필로 확인되는 사실은 왼손잡이이고 키가 1.85m라는 점입니다. 이 페이지는 서브 속도나 능력치를 적지 않습니다.</p><h3>왼손잡이 상대를 볼 때 확인할 질문(편집부 정리)</h3><ul><li>듀스 코트와 애드 코트에서 첫 서브가 주로 어느 방향으로 가는가?</li><li>오른손잡이 상대의 백핸드 쪽으로 가는 크로스 랠리가 얼마나 이어지는가?</li><li>상대가 랠리 방향을 바꾸는 타이밍은 언제인가?</li></ul><p>동호회에서 왼손잡이 상대를 만난다면, 첫 몇 게임 동안 서브가 어느 쪽으로 오는지 기록해 보는 방법이 있습니다. 이는 관찰 방법의 제안이며 하다드 마이아의 기술을 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"하다드 마이아 연도별 주요 기록\" tabindex=\"0\"><table><caption>하다드 마이아 연도별 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2015년 7월</th><td>팬아메리칸게임(토론토)에서 어깨 부상, 수술 뒤 남은 시즌 결장</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2017년</th><td>윔블던에서 첫 그랜드슬램 본선 승리</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2019년</th><td>아카풀코에서 4위 슬론 스티븐스를 이기고 첫 톱10 상대 승리</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2022년</th><td>호주오픈 복식 준우승(안나 다닐리나와 조), 토론토 첫 WTA 1000 결승(시모나 할렙에게 패)</td><td>WTA 공식 프로필·2026년 8월 기사</td></tr><tr><th scope=\"row\">2023년 6월</th><td>롤랑가로스 4강, 톱10 진입</td><td>WTA 공식 프로필·2026년 8월 기사</td></tr><tr><th scope=\"row\">2024년</th><td>US오픈 단식 8강</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2025년</th><td>시즌을 일찍 마침</td><td>WTA 2026년 8월 기사</td></tr><tr><th scope=\"row\">2026년 8월 8일</th><td>남은 2026 시즌 휴식 발표, 2027년 보호 랭킹으로 복귀 계획</td><td>WTA 2026년 8월 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/318176/beatriz-haddad-maia\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/4556449/haddad-maia-announces-break-from-tennis-it-hasnt-been-easy\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 8월 8일 휴식 발표 기사</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p>",
+      "signatureMatch": {
+       "title": "2023 롤랑가로스 4강 진출",
+       "date": "2023년 6월",
+       "description": "하다드 마이아는 2023년 롤랑가로스에서 4강에 올랐습니다. WTA 2026년 8월 기사는 1968년 마리아 부에노 이후 처음으로 그랜드슬램 4강에 오른 브라질 여자 선수이며, 이 대회로 오픈 시대 브라질 여자 선수 처음 톱10에 들었다고 적었습니다. 이 페이지는 개별 경기 점수를 공식 자료로 확인하지 못해 적지 않습니다. 영상을 볼 때는 왼손 서브가 듀스 코트와 애드 코트에서 어느 방향으로 가는지 세어 보세요.",
+       "sourceUrl": "https://www.wtatennis.com/news/4556449/haddad-maia-announces-break-from-tennis-it-hasnt-been-easy"
+      },
+      "fanAppeal": "<p>하다드 마이아의 경력에는 단식과 복식 기록이 함께 있습니다. WTA 기사 기준 단식 4개, 복식 8개 타이틀을 땄고, 2022년 호주오픈에서는 복식 결승에 올랐습니다.</p><p>2026년 8월 휴식 발표에서 그는 포르투갈어 영상으로 “쉽지 않았다”, “테니스와의 관계가 쉽지 않았다”고 말했습니다. 이 페이지는 본인의 말을 옮길 뿐이며 건강 상태를 판단하지 않습니다.</p><p>관련 선수 프로필도 함께 보세요: <a href=\"/players/caroline-wozniacki\">캐롤라인 보즈니아키</a>(2024 US오픈 16강 상대), <a href=\"/players/karolina-muchova\">카롤리나 무호바</a>(2024 US오픈 8강 상대), <a href=\"/players/simona-halep\">시모나 할렙</a>(2022 토론토 결승 상대).</p><h3>관전 기록표 예시(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"하다드 마이아 경기 관전 기록표\" tabindex=\"0\"><table><caption>하다드 마이아 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">브레이크 포인트</th><td>세트마다 잡은 기회와 성공 수</td><td>“1세트 1/4”</td></tr><tr><th scope=\"row\">범실 위치</th><td>포핸드·백핸드 범실을 나눠 세기</td><td>“포 3, 백 2”</td></tr><tr><th scope=\"row\">긴 게임</th><td>듀스가 두 번 이상 나온 게임의 결과</td><td>“4-3 서브 게임 지킴”</td></tr></tbody></table></div><p>예시 메모는 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 동호회 경기에서도 같은 표로 한 세트를 기록해 보면 어느 쪽에서 점수를 잃는지 정리하기 쉽습니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 17일. 현재 단식 순위는 적지 않습니다.</strong></p><p><a href=\"https://www.wtatennis.com/news/4556449/haddad-maia-announces-break-from-tennis-it-hasnt-been-easy\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 8월 8일 기사</a>에 따르면 하다드 마이아는 2026년 남은 시즌을 쉬고 2027년 보호 랭킹으로 돌아올 계획이라고 밝혔습니다. 마지막 경기는 윔블던 예선 1회전으로 마리아 티모피바에게 졌고, 기사 시점 기준 8연패, 시즌 4승 19패였습니다. 기사는 그가 2026년 5월 5년 만에 처음 톱100 밖으로 밀렸다고 적었습니다.</p><p>2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/318176/beatriz-haddad-maia\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 ‘Inactive’로 표시하고 2026 시즌을 6월에 마쳤다고 적었습니다. 은퇴 발표는 아니며, 복귀 일정은 WTA 프로필에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "하다드 마이아는 은퇴했나요?",
+        "answer": "아닙니다. WTA 2026년 8월 8일 기사에 따르면 남은 2026 시즌을 쉬고 2027년 보호 랭킹으로 복귀할 계획이라고 밝혔습니다. 2026년 12월 확인한 WTA 프로필은 ‘Inactive’로 표시합니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은 무엇인가요?",
+        "answer": "단식은 2023년 롤랑가로스 4강입니다. 복식에서는 2022년 호주오픈에서 안나 다닐리나와 준우승했습니다."
+       },
+       {
+        "question": "브라질 테니스에서 어떤 기록을 세웠나요?",
+        "answer": "WTA 기사에 따르면 2023년 롤랑가로스 4강으로 1968년 마리아 부에노 이후 첫 브라질 여자 그랜드슬램 4강, 오픈 시대 브라질 여자 선수 첫 톱10을 기록했습니다."
+       },
+       {
+        "question": "하다드 마이아와 아다드 마이아는 같은 선수인가요?",
+        "answer": "네, 둘 다 브라질의 Beatriz Haddad Maia를 가리킵니다. 이 페이지는 ‘베아트리스 하다드 마이아’로 적습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "beatriz-haddad-maia",
+     "field": "title",
+     "newValue": "베아트리스 하다드 마이아 프로필 | 2023 롤랑가로스 4강·최고 10위·2026 휴식"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "beatriz-haddad-maia",
+     "field": "description",
+     "newValue": "베아트리스 하다드 마이아(아다드 마이아, Beatriz Haddad Maia) 프로필. 2023 롤랑가로스 4강과 오픈 시대 브라질 여자 첫 톱10, 단식 4회·복식 8회 우승, 2026년 8월 휴식 발표를 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "beatriz-haddad-maia",
+     "field": "aliases",
+     "newValue": [
+      "베아트리스 하다드 마이아",
+      "하다드 마이아",
+      "하다드마이아",
+      "아다드 마이아",
+      "비아 하다드",
+      "Beatriz Haddad Maia",
+      "Haddad Maia",
+      "Bia Haddad"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "beatriz-haddad-maia",
+     "field": "focus",
+     "newValue": "2023 롤랑가로스 4강과 브라질 여자 첫 톱10, 2022 호주오픈 복식 준우승, 2026년 8월 휴식 발표와 2027 복귀 계획"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/318176/beatriz-haddad-maia",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "1996년 5월 30일 상파울루 출생, 1.85m, 왼손잡이",
+      "커리어 최고 10위, 2023년 6월 톱10 진입",
+      "2023 롤랑가로스 4강, 2024 US오픈 8강",
+      "2022 호주오픈 복식 결승(다닐리나), 2022 토론토 첫 WTA 1000 결승(할렙에게 패)",
+      "2019 아카풀코 4위 스티븐스 상대 첫 톱10 승리",
+      "2017 윔블던 첫 그랜드슬램 본선 승리",
+      "2015년 7월 팬아메리칸게임 어깨 부상·수술",
+      "'Inactive' 표시, 2026 시즌 6월 종료"
+     ],
+     "limitations": "현재 단식 순위 미표기, 커리어 최고 순위 날짜 없음, 백핸드 형태 없음, 경기 스타일 분석 없음. 2024 US오픈 16강·8강 상대는 다른 배치 페이지(보즈니아키·무호바) 출처 기준이며 이 프로필에서 상대 이름은 확인하지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/4556449/haddad-maia-announces-break-from-tennis-it-hasnt-been-easy",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "2026년 8월 8일 남은 시즌 휴식 발표, 2027년 보호 랭킹 복귀 계획",
+      "'It hasn't been easy', 'my relationship with tennis hasn't been easy' 발언(포르투갈어 영상)",
+      "마지막 경기 윔블던 예선 1회전 티모피바에게 패, 8연패, 시즌 4승 19패",
+      "2026년 5월 5년 만에 톱100 밖",
+      "2025 시즌 조기 종료",
+      "1968년 마리아 부에노 이후 첫 브라질 여자 그랜드슬램 4강(2023 롤랑가로스), 오픈 시대 브라질 여자 첫 톱10",
+      "단식 4개·복식 8개 타이틀",
+      "2022 호주오픈 복식 결승(다닐리나)"
+     ],
+     "limitations": "휴식의 의학적 이유는 다루지 않으며 이 페이지도 다루지 않음."
+    }
+   ],
+   "removedClaims": [
+    "'왼손잡이 빅서버', '강력한 서브', 슬라이스 서브가 주 무기 등 스타일 단정(근거 없음)",
+    "'브라질 테니스 최고 기록 보유'(범위 불명확)",
+    "왼손잡이 이점 FAQ의 일반화 주장",
+    "hexagonStats 능력치 전부",
+    "SEO의 '브라질 여자 테니스의 자존심', '묵직한 포핸드 파워' 표현"
+   ],
+   "notes": "beatriz-haddad-maia는 female.ts(1255행)와 new-30.ts(290행)에 모두 있음. new-30.ts가 렌더되므로 그 항목만 변경. careerStatus는 2026년 8월 WTA 공식 휴식 발표(브리프의 '공식 발표된 휴식' 기준)에 근거해 설정 — 통합 담당이 기준에 맞지 않는다고 보면 제거 가능. 이름을 '하다드 마이아'로 통일(SEO 및 보즈니아키 페이지의 내부 링크 표기와 일치). plays Left-handed는 프로필과 일치. backhand 'Two-handed'는 WTA 프로필에 정보가 없어 공식 확인 불가 — 변경하지 않음(검토 필요). 링크한 /players/caroline-wozniacki, karolina-muchova, simona-halep 데이터 존재 여부는 통합 시 확인 권장."
+  },
+  {
+   "route": "/players/anhelina-kalinina",
+   "readerQuestion": "안헬리나 칼리니나는 어떤 기록을 가진 선수이고 2026년 시즌은 어땠나?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "anhelina-kalinina",
+     "field": "longBio",
+     "newValue": "우크라이나의 WTA 선수입니다. 2023년 로마 WTA 1000 대회에서 준우승했고(결승 기권), 2023년 5월 22일 커리어 최고 25위에 올랐습니다. 2026년에는 라바트에서 준우승하고 WTA 125 대회 두 개를 우승했습니다."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "anhelina-kalinina",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2023 로마 WTA 1000 준우승, 커리어 최고 25위(2023년 5월 22일)를 기록한 우크라이나 선수.",
+      "whyNotable": "<p>안헬리나 칼리니나(Anhelina Kalinina)는 우크라이나의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/320567/anhelina-kalinina\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1997년 2월 7일 우크라이나 노바 카호프카에서 태어났고, 키는 1.80m, 오른손잡이입니다.</p><p>공식 자료로 확인한 핵심 기록은 다음과 같습니다.</p><ul><li>2023년 5월 20일 로마 대회 결승에서 엘레나 리바키나에게 4-6, 0-1로 뒤진 상황에서 왼쪽 허벅지 부상으로 기권해 준우승했습니다(<a href=\"https://www.wtatennis.com/news/3447362/rybakina-takes-rome-title-over-injured-kalinina\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 결승 기사</a>).</li><li>2023년 5월 22일 커리어 최고 25위(WTA 프로필).</li><li>투어 단식 결승 3번(2021 부다페스트, 2023 로마, 2026 라바트), 모두 준우승. WTA 125 단식 타이틀 4개.</li><li>그랜드슬램 최고 성적은 2023년 호주오픈 3회전.</li><li>주니어 시절 2014년 US오픈 여자 단식 준우승, 2014년 호주오픈 여자 복식 우승.</li></ul><p>2026년 12월 확인한 WTA 공식 프로필은 단식 순위를 55위로 표기합니다. 순위는 매주 바뀌므로 다시 확인하세요. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>",
+      "playStyle": "<p>WTA 공식 자료에서 칼리니나의 경기 스타일을 자세히 분석한 글은 이번에 찾지 못했습니다. 그래서 이 페이지는 ‘클레이 스페셜리스트’ 같은 단정이나 능력치를 적지 않습니다.</p><p>코트별 결과로 확인되는 부분만 옮기면, 투어 결승 세 번 가운데 로마(2023)와 라바트(2026)는 클레이 대회입니다. 다만 <a href=\"https://www.rolandgarros.com/en-us/players/31276-a.kalinina\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>에 따르면 롤랑가로스 단식 최고 성적은 2회전(2021·2022·2025년)입니다. 클레이에서 늘 강하다고 일반화하기는 어렵습니다(편집부 정리).</p><h3>영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>긴 랠리에서 먼저 방향을 바꾸는 쪽은 누구인가?</li><li>세 번째 세트에 들어가면 첫 서브 확률이 달라지는가?</li><li>코트 바깥으로 밀린 뒤 높은 공으로 시간을 버는가, 바로 반격하는가?</li></ul>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"칼리니나 연도별 주요 기록\" tabindex=\"0\"><table><caption>칼리니나 연도별 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2014년</th><td>주니어 US오픈 단식 준우승(마리 부즈코바에게 패), 주니어 호주오픈 복식 우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2015년 말</th><td>어깨 부상으로 10개월 결장</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2021년</th><td>부다페스트 준우승(율리아 푸틴체바에게 패)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2022년</th><td>리모주 WTA 125 우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2023년</th><td>호주오픈 3회전(바르보라 크레이치코바에게 패), 로마 준우승, 5월 22일 최고 25위</td><td>WTA 공식 프로필·로마 결승 기사</td></tr><tr><th scope=\"row\">2025년</th><td>부상으로 약 6개월 쉰 뒤 12월 리모주 WTA 125 우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2026년</th><td>안탈리아 WTA 125 두 대회 우승, 라바트 준우승, WTA 프로필 기준 시즌 40승 23패</td><td>WTA 공식 프로필</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/320567/anhelina-kalinina\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/3447362/rybakina-takes-rome-title-over-injured-kalinina\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2023 로마 결승 기사</a>, <a href=\"https://www.rolandgarros.com/en-us/players/31276-a.kalinina\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다. 부상 내용은 공식 자료의 표현을 옮긴 것이며, 이 페이지는 부상의 진단이나 치료를 다루지 않습니다.</p>",
+      "signatureMatch": {
+       "title": "2023 로마 결승 vs 엘레나 리바키나",
+       "date": "2023년 5월 20일",
+       "description": "30번 시드로 출전한 칼리니나가 로마 WTA 1000 결승에 오른 경기입니다. WTA 기사에 따르면 리바키나에게 4-6, 0-1로 뒤진 상황에서 왼쪽 허벅지 부상으로 기권했습니다. 이 결과로 준우승했고, WTA 프로필에 따르면 이틀 뒤인 5월 22일 커리어 최고 25위에 올랐습니다. 영상을 볼 때는 1세트에서 서브 게임을 어떻게 지키는지 직접 세어 보세요.",
+       "sourceUrl": "https://www.wtatennis.com/news/3447362/rybakina-takes-rome-title-over-injured-kalinina"
+      },
+      "fanAppeal": "<p>칼리니나의 경력은 부상 공백 뒤 복귀가 반복된 기록입니다. WTA 공식 프로필은 2015년 말 어깨 부상으로 10개월, 2025년 부상으로 약 6개월 투어를 떠났다고 적었고, 두 번 모두 돌아와 WTA 125 우승이나 투어 결승을 기록했습니다. 2026년에는 프로필 기준 40승 23패로 시즌을 보냈습니다.</p><p>관련 선수 프로필도 함께 보세요: <a href=\"/players/elena-rybakina\">엘레나 리바키나</a>(2023 로마 결승 상대), <a href=\"/players/marie-bouzkova\">마리 부즈코바</a>(2014 US오픈 주니어 결승 상대), <a href=\"/players/jasmine-paolini\">재스민 파올리니</a>.</p><h3>관전 기록표 예시(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"칼리니나 경기 관전 기록표\" tabindex=\"0\"><table><caption>칼리니나 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">브레이크 포인트</th><td>세트마다 잡은 기회와 성공 수</td><td>“1세트 1/4”</td></tr><tr><th scope=\"row\">범실 위치</th><td>포핸드·백핸드 범실을 나눠 세기</td><td>“포 3, 백 2”</td></tr><tr><th scope=\"row\">긴 게임</th><td>듀스가 두 번 이상 나온 게임의 결과</td><td>“4-3 서브 게임 지킴”</td></tr></tbody></table></div><p>예시 메모는 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 동호회 경기에서도 같은 표로 한 세트를 기록해 보면 어느 쪽에서 점수를 잃는지 정리하기 쉽습니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 17일.</strong></p><p>2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/320567/anhelina-kalinina\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 단식 순위를 55위, 2026년 기록을 40승 23패로 표기합니다. 2026년에는 안탈리아 WTA 125 대회 두 개를 우승하고 라바트에서 준우승(결승 페타 마르친코에게 패)했습니다. 프로필의 최근 경기 소식은 2026년 가을 닝보 대회 1회전에서 재스민 파올리니에게 진 경기입니다. 프로필 사진 옆에 ‘Inactive’ 표시가 보이지만 같은 프로필에 2026년 순위와 경기 기록이 있어 이 페이지는 은퇴로 보지 않습니다.</p>",
+      "faq": [
+       {
+        "question": "칼리니나의 가장 큰 결승은 무엇인가요?",
+        "answer": "2023년 5월 로마 WTA 1000 결승입니다. 엘레나 리바키나에게 4-6, 0-1로 뒤진 상황에서 왼쪽 허벅지 부상으로 기권해 준우승했습니다."
+       },
+       {
+        "question": "커리어 최고 순위는 몇 위인가요?",
+        "answer": "WTA 공식 프로필에 따르면 2023년 5월 22일 25위입니다."
+       },
+       {
+        "question": "투어 단식 우승이 있나요?",
+        "answer": "2026년 12월 WTA 프로필 기준 투어 단식 타이틀은 없고, 결승 세 번(2021 부다페스트, 2023 로마, 2026 라바트) 모두 준우승했습니다. WTA 125 단식 타이틀은 4개입니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "2023년 호주오픈 3회전입니다. 바르보라 크레이치코바에게 졌습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "anhelina-kalinina",
+     "field": "title",
+     "newValue": "안헬리나 칼리니나 프로필 | 2023 로마 준우승·최고 25위·우크라이나"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "anhelina-kalinina",
+     "field": "description",
+     "newValue": "안헬리나 칼리니나(Anhelina Kalinina) 프로필. 2023 로마 WTA 1000 준우승, 2023년 5월 커리어 최고 25위, 2026 라바트 준우승과 WTA 125 우승을 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "anhelina-kalinina",
+     "field": "aliases",
+     "newValue": [
+      "안헬리나 칼리니나",
+      "칼리니나",
+      "앙헬리나 칼리니나",
+      "Anhelina Kalinina",
+      "Kalinina"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "anhelina-kalinina",
+     "field": "focus",
+     "newValue": "2023 로마 결승과 기권, 커리어 최고 25위, 부상 공백 뒤 복귀, 2026 라바트 준우승"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/320567/anhelina-kalinina",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "1997년 2월 7일 노바 카호프카 출생, 1.80m, 오른손잡이",
+      "커리어 최고 25위, 2023년 5월 22일",
+      "2026년 12월 단식 55위, 2026년 40승 23패",
+      "투어 단식 타이틀 0, 결승 2021 부다페스트(푸틴체바)·2023 로마(리바키나, 왼쪽 다리 부상 기권)·2026 라바트(마르친코)",
+      "WTA 125 단식 4개: 2022 리모주, 2025 리모주, 2026 안탈리아 2·3",
+      "2023 호주오픈 3회전(크레이치코바) 그랜드슬램 최고",
+      "2014 주니어 US오픈 준우승(부즈코바), 2014 주니어 호주오픈 복식 우승",
+      "2015년 말 어깨 부상 10개월, 2025년 부상으로 6개월 공백",
+      "2026 닝보 1회전 파올리니에게 패"
+     ],
+     "limitations": "백핸드 형태 없음. 프로필 안에 2021년 '커리어 최고 52위'라는 표현이 함께 있으나 Career High 필드는 25위이고 2023년 5월 22일로 명시 — 25위를 사용. 'Inactive' 표시와 2026 기록이 함께 있음. 스타일 분석 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/3447362/rybakina-takes-rome-title-over-injured-kalinina",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "2023년 5월 20일 로마 결승 리바키나 6-4, 1-0 기권승",
+      "칼리니나 왼쪽 허벅지 부상 기권",
+      "30번 시드"
+     ],
+     "limitations": "4강 상대·경기 내용, 첫 WTA 1000 결승 여부는 다루지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/31276-a.kalinina",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "롤랑가로스 단식 최고 2회전(2021·2022·2025)",
+      "오른손, 1.8m"
+     ],
+     "limitations": "백핸드 정보 없음."
+    }
+   ],
+   "removedClaims": [
+    "2023 로마 4강 vs 베로니카 쿠데르메토바, '3시간 가까운 접전', '눈물을 흘리며' 등 미확인 서술",
+    "'클레이 코트 스페셜리스트 & 카운터 펀처', '강철 체력', '애국심 버프' 등 평가",
+    "'2022년부터 세계 랭킹 25위권' 시점 오류",
+    "'Top 30~50위권 유지', '2024년 스트라스부르·루앙 준수한 성적'(미확인)",
+    "FAQ의 가족 거주지·상금 송금 및 '칼린스카야' 오기",
+    "'경기장 밖에서 평화를 호소'(출처 없음)",
+    "hexagonStats 능력치 전부",
+    "highlight-box div와 이모지"
+   ],
+   "notes": "anhelina-kalinina는 female.ts(3065행)에만 있음 — 그 항목을 변경. player-search-seo.ts에 항목이 없어 통합 담당이 스텁 생성 필요(브리프 지시). detailedProfile 전체 교체로 hexagonStats 제거. plays Right-handed는 WTA·롤랑가로스와 일치. backhand 'Two-handed'는 WTA·롤랑가로스 공식 페이지 모두 백핸드 정보가 없어 확인 불가 — 변경하지 않음(검토 필요). 내부 링크 /players/elena-rybakina, marie-bouzkova(정적 폴더 있음), jasmine-paolini 존재 여부는 통합 시 확인 권장. careerStatus 미설정."
+  }
+ ]
+}

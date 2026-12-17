@@ -1,0 +1,128 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-17T21:49:30+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/anastasia-potapova (2차 재검토, female.ts + src/lib/player-search-seo.ts)",
+  "sourceAccess": "WebFetch로 직접 다시 연 자료: WTA 선수 프로필 325601(포타포바, 두 번 열어 2026 US오픈·주니어 1위 문구 추가 확인), WTA 영상 4484129(린츠 'newly minted Austrian' 문구 확인, 게시일은 페이지에 없음), WTA 기사 4586609(2026-10-05 시즌 조기 종료). 열지 못한/찾지 못한 자료: 백핸드 유형을 적은 공식 자료(WTA 프로필에 백핸드 미기재). 렌더링: slug는 female.ts에만 있고 new-30.ts·scheduled-20.ts·정적 폴더 없음. 내부 링크 /players/coco-gauff, /players/mirra-andreeva 모두 저장소에 있음.",
+  "items": [
+    {
+      "route": "/players/anastasia-potapova",
+      "contentHash": "4394e350e7f6169d9e096e94d48db441421711d3d3f263d9a5ff56566f715855",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 검토의 거부 사유였던 그랜드슬램 최고 성적이 '16강(롤랑가로스 2024·2026, US오픈 2026)'으로 고쳐졌고, WTA 프로필의 2026 US오픈 R16 안드레예바전 패배 기록과 일치합니다. whyNotable·표·FAQ·player-search-seo.ts focus가 모두 같은 내용으로 맞춰졌습니다.",
+        "생년월일(2001-03-30)·출생지(사라토프)·키 1.75m·오른손·AUT·단식 28위·커리어 최고 21위·우승 3회(2022 이스탄불·2023 린츠·2025 클루지나포카)·2016 윔블던 주니어 우승과 주니어 1위·2017 윔블던 1회전 패가 WTA 공식 프로필과 일치합니다.",
+        "2026 린츠 준우승(안드레예바에게 패)과 마드리드 첫 WTA 1000 4강(우승자 코스튜크에게 패, 럭키 루저)이 WTA 프로필·시즌 종료 기사와 맞습니다.",
+        "'newly minted Austrian' 인용은 WTA 린츠 영상 페이지 설명문에 그대로 있음을 직접 확인했습니다.",
+        "시즌 종료 기사(베이징 크라우스전 오른쪽 어깨 기권, US오픈 왼쪽 무릎, 고프전 4-6 7-6(1) 6-4, 97위→25위, 'See you in 2027!')를 정확히 옮겼고 은퇴로 단정하지 않았습니다.",
+        "표에 caption·scope·aria-label·tabindex를 갖춰 접근성이 좋습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드: 투핸드)",
+          "reason": "WTA 공식 프로필에 백핸드 유형이 없어 '투핸드' 표시를 공식 자료로 확인하지 못했습니다.",
+          "fix": "백핸드를 명시한 공식 자료(대회·연맹 선수 프로필)를 찾아 근거로 남기거나, 확인 전까지 백핸드 항목을 숨기세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "recentForm Inactive 설명",
+          "reason": "'이 표시는 시즌을 일찍 마친 상태와 맞물린 것으로 보이며'는 공식 자료가 설명하지 않은 편집부 추정입니다.",
+          "fix": "'WTA는 이 표시의 이유를 설명하지 않으며, 10월 5일 기사로 시즌 조기 종료가 확인됩니다'처럼 확인된 사실만 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "프로필 박스(백핸드)",
+          "reason": "백핸드 표시를 받치는 출처가 페이지와 제안서 어디에도 없습니다.",
+          "fix": "백핸드 근거 출처를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "경기 스타일 섹션이 공식 근거 없는 관전 질문 목록이라 포타포바만의 경기 특징 정보가 없습니다.",
+          "fix": "WTA 특집·대회 기사에서 확인되는 경기 특징을 한두 가지 근거와 함께 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory 2026년 행",
+          "reason": "WTA 프로필에 있는 2026 클레이 시즌 17승 5패, 마드리드 2위 리바키나 승리, US오픈 아니시모바 승리 등 시즌 맥락이 빠졌습니다.",
+          "fix": "프로필 근거로 클레이 17-5 기록과 톱10 승리(리바키나·고프), US오픈 3회전 아니시모바 승리를 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle·signatureMatch",
+          "reason": "'편집부 정리', '이 페이지가 계산한 값이 아닙니다' 같은 면책 문장이 반복돼 흐름이 다소 기계적입니다.",
+          "fix": "반복 면책 문장을 한 번으로 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-potapova",
+          "url": "https://www.wtatennis.com/players/325601/anastasia-potapova",
+          "official": true,
+          "checkedAt": "2026-12-17T21:49:30+09:00",
+          "claims": [
+            "생년월일·출생지·키·오른손",
+            "AUT 표시",
+            "단식 28위·커리어 최고 21위(2023-06-19)",
+            "Inactive 표시",
+            "단식 우승 3회·2026 린츠 준우승(안드레예바에게 패)",
+            "2016 윔블던 주니어 우승·주니어 1위",
+            "2017 윔블던 본선 데뷔 1회전 패",
+            "2024 롤랑가로스 16강",
+            "2026 마드리드 첫 WTA 1000 4강(우승자 코스튜크에게 패)",
+            "2026 롤랑가로스 고프 승리",
+            "2026 US오픈 R16 안드레예바에게 패(아니시모바 꺾고 진출)",
+            "백핸드 유형 미기재"
+          ]
+        },
+        {
+          "id": "wta-linz-video",
+          "url": "https://www.wtatennis.com/videos/4484129/former-champion-potapova-wins-first-match-in-linz-as-an-austrian",
+          "official": true,
+          "checkedAt": "2026-12-17T21:49:30+09:00",
+          "claims": [
+            "린츠 복귀 시 'newly minted Austrian' 전 챔피언으로 소개",
+            "장솨이 상대 첫 경기 승리"
+          ]
+        },
+        {
+          "id": "wta-potapova-season",
+          "url": "https://wtatennis.com/news/4586609/anastasia-potapova-shuts-down-2026-season-after-beijing-retirement",
+          "official": true,
+          "checkedAt": "2026-12-17T21:49:30+09:00",
+          "claims": [
+            "2026-10-05 시즌 조기 종료",
+            "베이징 크라우스전 오른쪽 어깨 기권",
+            "US오픈 안드레예바 포핸드 쫓다 왼쪽 무릎 부상",
+            "RG 3회전 고프 4-6 7-6(1) 6-4",
+            "린츠 전 97위→시즌 최고 25위",
+            "See you in 2027!",
+            "린츠 결승·마드리드 4강(럭키 루저)·로마 4회전"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "Reviewer wrote reviewedAt 2026-12-17T22:10:00+09:00; set to the time the review actually finished, and every source checkedAt aligned to it, by the integrator.",
+  "checkedAt": "2026-12-17T21:49:30+09:00",
+  "postReviewEdits": []
+}
