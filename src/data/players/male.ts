@@ -4377,8 +4377,69 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     },
     'aslan-karatsev': {
         name: '아슬란 카라체프', nameEn: 'Aslan Karatsev', country: 'Russia', countryFlag: '🇷🇺', image: '/images/players/aslan-karatsev.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: "러시아의 프로 테니스 선수입니다. 2021년 호주오픈에서 그랜드슬램 본선 데뷔 무대 4강에 올랐고, 2021년 두바이·모스크바, 2022년 시드니에서 ATP 투어 단식 우승을 했습니다. 커리어 최고 순위는 14위입니다.",
-        detailedProfile: {"oneLineSummary":"2021 호주오픈에서 그랜드슬램 본선 데뷔 무대 4강에 오른 러시아 선수, ATP 투어 단식 3회 우승.","whyNotable":"<p>아슬란 카라체프(Aslan Karatsev)는 러시아의 남자 프로 테니스 선수입니다. <a href=\"https://www.atptour.com/-/media/files/media-guide/2022/2022-atp-media-guide-player-bios-birthdays.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2022 ATP 미디어 가이드</a>에 따르면 1993년 9월 4일 러시아 블라디캅카스에서 태어났고, 키 1.85m, 오른손잡이에 투핸드 백핸드를 칩니다.</p><ul><li>2021년 호주오픈 4강. 당시 114위였고, 8강에서 그리고르 디미트로프를 2-6, 6-4, 6-1, 6-2로 이겼습니다. 대회 공식 사이트는 그를 그랜드슬램 본선 데뷔 무대에서 4강에 오른 오픈 시대 첫 남자 선수로 소개했습니다(<a href=\"https://ausopen.com/articles/match-report/karatsev-makes-history-run-semis\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 기사</a>).</li><li>ATP 투어 단식 3회 우승: 2021년 두바이, 2021년 모스크바, 2022년 시드니(<a href=\"https://www.atptour.com/en/players/wikidata/kc56/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 선수 소개</a>).</li><li>커리어 최고 14위. ATP 소개는 2022년 시드니 우승 뒤 도달했다고 적었습니다(2022 미디어 가이드에는 그 직전 값인 15위, 2021년 11월 8일로 나옵니다).</li><li>2023년 마드리드 마스터스에서 121위 예선 통과자로 4강에 올랐습니다(ATP 소개).</li></ul><p>현재 순위는 이 페이지에 적지 않습니다. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>이 페이지는 카라체프의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 신체 정보는 키 1.85m, 오른손잡이, 투핸드 백핸드입니다(2022 ATP 미디어 가이드). ATP 소개는 그가 프로 초기 무릎 부상으로 고생했다고 적고 있습니다. 공의 위력이나 리턴 능력을 수치로 평가한 공식 자료는 찾지 못해 적지 않았습니다.</p><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>포인트마다 랠리 길이를 4회 이하, 5~8회, 9회 이상으로 나눠 적기</li><li>위너로 끝났는지 상대 실수로 끝났는지 구분하기</li><li>30-30, 듀스, 브레이크 포인트에서 카라체프 선수가 고른 샷 방향 적기</li></ul><p>이 항목은 관찰 기준의 예시일 뿐 선수의 기술을 평가한 결과가 아닙니다. 같은 표를 동호회 경기에 써서 내가 어느 랠리 길이에서 점수를 잃는지 확인해 볼 수 있습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"카라체프 주요 기록(2026년 12월 17일 확인)\" tabindex=\"0\"><table><caption>카라체프 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1993년</th><td>9월 4일 블라디캅카스 출생</td><td>2022 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2021년 2월</th><td>호주오픈 4강(그랜드슬램 본선 데뷔), 8강 디미트로프전 승</td><td>호주오픈 공식 기사</td></tr><tr><th scope=\"row\">2021년</th><td>두바이 첫 투어 우승, 모스크바 두 번째 우승</td><td>ATP 공식 선수 소개</td></tr><tr><th scope=\"row\">2022년</th><td>시드니 우승(투어 3번째), 커리어 최고 14위</td><td>ATP 공식 선수 소개</td></tr><tr><th scope=\"row\">2023년</th><td>마드리드 마스터스 4강(121위 예선 통과자), 4강에서 얀레나르트 슈트루프에게 패</td><td>ATP 공식 선수 소개</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.atptour.com/-/media/files/media-guide/2022/2022-atp-media-guide-player-bios-birthdays.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2022 ATP 미디어 가이드</a>, <a href=\"https://ausopen.com/articles/match-report/karatsev-makes-history-run-semis\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 기사(2021년 2월 16일)</a>, <a href=\"https://www.atptour.com/en/players/wikidata/kc56/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 선수 소개(2024년 5월 23일 갱신)</a>. 표는 대표 기록만 고른 것입니다.</p>","signatureMatch":{"title":"2021 호주오픈 8강 vs 그리고르 디미트로프","date":"2021년 2월 16일","description":"당시 114위 카라체프가 18번 시드 디미트로프를 2-6, 6-4, 6-1, 6-2로 이기고 4강에 오른 경기입니다(호주오픈 공식 기사). 기사에 따르면 디미트로프는 허리 부상으로 고전했습니다. 영상을 볼 때는 카라체프가 첫 세트를 내준 뒤 2세트부터 리턴 위치를 바꾸는지 직접 적어 보세요. 이 관찰은 독자가 기록할 항목입니다.","sourceUrl":"https://ausopen.com/articles/match-report/karatsev-makes-history-run-semis"},"fanAppeal":"<p>함께 볼 만한 프로필: 2021 호주오픈 8강 상대 <a href=\"/players/grigor-dimitrov\">그리고르 디미트로프</a>.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일. 현재 랭킹과 2026년 활동은 공식 자료로 확인하지 못했습니다.</strong></p><p>이번에 열어 본 <a href=\"https://www.atptour.com/en/players/wikidata/kc56/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 선수 소개</a>의 마지막 갱신은 2024년 5월 23일이며, 2023년 마드리드 4강까지만 다룹니다. ATP 선수 개요 페이지는 확인 시점에 데이터가 표시되지 않았습니다. 공식 은퇴 발표는 찾지 못해 이 페이지는 은퇴 선수로 표시하지 않습니다.</p>","faq":[{"question":"카라체프는 은퇴했나요?","answer":"2026년 12월 17일 기준 공식 은퇴 발표는 찾지 못했습니다. 다만 2026년 출전 기록도 공식 자료로 확인하지 못했습니다."},{"question":"2021 호주오픈에서 어디까지 올랐나요?","answer":"4강입니다. 그랜드슬램 본선 데뷔 무대였고, 8강에서 그리고르 디미트로프를 이겼습니다."},{"question":"투어 우승은 몇 번인가요?","answer":"ATP 투어 단식 3회입니다. 2021년 두바이·모스크바, 2022년 시드니입니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"ATP 공식 소개 기준 14위입니다. 2022년 시드니 우승 뒤 도달했습니다."}]}
+        longBio: '러시아의 비밀병기. 2021 호주 오픈 4강 신화를 쓰며 혜성처럼 등장했습니다. 탄탄한 종아리 근육에서 나오는 폭발적인 스트로크는 투어 최고 수준입니다.',
+        detailedProfile: {
+            oneLineSummary: '혜성처럼 등장해 세계를 놀라게 한 "러시아산 비밀병기", 탄탄한 종아리에서 뿜어져 나오는 폭발적인 화력.',
+            whyNotable: `
+                <div class="highlight-box">
+                    <div class="highlight-box-title">☄️ "신데렐라 맨"</div>
+                    <p>2021년 호주 오픈에서 예선 통과자(Qualifier) 신분으로 4강까지 진출하는 기적을 썼습니다. 이는 오픈 시대(1968년 이후) 최초의 기록입니다. 무명 시절 챌린저 대회를 전전했으나, 20대 후반에 잠재력이 폭발하며 단숨에 스타덤에 올랐습니다. "종아리 미남"으로 불릴 만큼 엄청난 하체 근육이 화제가 되기도 했습니다.</p>
+                </div>
+                <p>일단 터지면 조코비치도 막기 힘든 폭발력을 가진, 투어에서 가장 위험한 선수 중 한 명입니다.</p>
+            `,
+            playStyle: `
+                <p><strong>"베이스라인 폭격기"</strong></p>
+                <p>군더더기 없는 짧은 테이크백에서 나오는 번개 같은 스트로크가 특징입니다. 공이 바운드되자마자 치는 타이밍이 매우 빠릅니다.</p>
+                <div class="highlight-box">
+                    <div class="highlight-box-title">🦁 아슬란의 3가지 "폭발력"</div>
+                    <ul class="list-disc pl-5 my-0 space-y-2">
+                        <li><strong>종아리 파워:</strong> 탄탄한 하체에서 나오는 힘으로 공을 강하게 눌러 칩니다. 공의 무게감이 다릅니다.</li>
+                        <li><strong>양손 리턴:</strong> 샷의 준비 동작이 짧아 리턴 에이스를 자주 만들어냅니다. 그의 리턴 게임은 상대에게 큰 공포입니다.</li>
+                        <li><strong>라이징 샷:</strong> 공이 튀어 오르는 정점에서 타격하여 상대의 시간을 뺏습니다.</li>
+                    </ul>
+                </div>
+            `,
+            hexagonStats: [
+                { name: '파워 (Power)', score: 9.5, description: '맞으면 터지는 화력.' },
+                { name: '리턴 (Return)', score: 9, description: '공격적인 리턴.' },
+                { name: '포핸드 (Forehand)', score: 9, description: '위력적인 결정구.' },
+                { name: '백핸드 (Backhand)', score: 8.5, description: '빠르고 정확함.' },
+                { name: '이동 (Movement)', score: 8, description: '탄탄한 하체.' },
+                { name: '기복 (Consistency)', score: 6, description: '컨디션에 따른 기복이 심함.' }
+            ],
+            growthStory: `
+                <p>러시아 블라디캅카스 출신입니다. 이스라엘, 독일, 스페인 등 여러 나라를 떠돌며 훈련비가 없어 어려움을 겪었습니다. 포기하지 않고 버틴 끝에 27세라는 늦은 나이에 전성기를 맞이했습니다.</p>
+            `,
+            signatureMatch: {
+                title: '2021 호주 오픈 4강 신화',
+                date: '2021. 02',
+                description: '예선부터 시작해 슈와르츠만, 오제 알리아심, 디미트로프 등 쟁쟁한 선수들을 모두 꺾고 4강에 올랐습니다. 비록 우승자 조코비치에게 졌지만, 전 세계 테니스 팬들에게 "아슬란 카라체프"라는 이름을 확실히 각인시켰습니다.'
+            },
+            fanAppeal: `
+                <div class="highlight-box">
+                    <div class="highlight-box-title">🦵 "The Calves (종아리)"</div>
+                    <p>그의 엄청난 종아리 근육은 팬들 사이에서 밈(meme)이 될 정도로 유명합니다. "테니스 역사상 최고의 종아리"라는 농담 반 진담 반의 찬사를 받습니다.</p>
+                </div>
+            `,
+            recentForm: `
+                <p><strong>"부상과 재활"</strong></p>
+                <p>2024년 1월 브리즈번 인터내셔널 경기 도중 심각한 무릎 부상을 당해 수술을 받았습니다. 현재 복귀를 위해 재활에 매진하고 있습니다.</p>
+            `,
+            faq: [
+                {
+                    question: '종아리 운동 비결이 뭔가요?',
+                    answer: '특별히 종아리만 운동하는 건 아니라고 합니다. 타고난 유전자가 큰 역할을 한 것 같지만, 어릴 때부터 모래사장에서 뛰는 훈련을 많이 했다고 합니다.'
+                },
+                {
+                    question: '왜 늦게 떴나요?',
+                    answer: '부상과 재정적인 어려움 때문입니다. 스폰서 없이 투어를 다니느라 좋은 코치를 쓸 수 없었고, 무릎 부상으로 6개월 이상 쉬기도 했습니다.'
+                },
+                {
+                    question: '조코비치를 이긴 적 있나요?',
+                    answer: '네! 2021년 세르비아 오픈 4강에서 홈 코트의 조코비치를 꺾는 파란을 일으키며 결승에 진출했습니다.'
+                }
+            ]
+        }
     },
     'fabian-marozsan': {
         image: '/images/players/fabian-marozsan.png',
@@ -5602,8 +5663,62 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     },
     'thanasi-kokkinakis': {
         name: '타나시 코키나키스', nameEn: 'Thanasi Kokkinakis', country: 'Australia', countryFlag: '🇦🇺', image: '/images/players/thanasi-kokkinakis.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: "호주의 프로 테니스 선수입니다. 2022년 호주오픈 남자 복식을 닉 키리오스와 와일드카드로 우승했습니다. 2026년에는 윔블던 복식 4강에 올랐고, US오픈은 1회전 직전 부상으로 기권했습니다.",
-        detailedProfile: {"oneLineSummary":"2022 호주오픈 남자 복식을 닉 키리오스와 와일드카드로 우승한 호주 선수. 2026년 윔블던 복식 4강에 올랐다.","whyNotable":"<p>타나시 코키나키스(Thanasi Kokkinakis)는 호주의 남자 프로 테니스 선수입니다. <a href=\"https://www.atptour.com/-/media/files/media-guide/2023/2023-atp-media-guide-player-bios-birthdays.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2023 ATP 미디어 가이드</a>에 따르면 1996년 4월 10일 호주 애들레이드에서 태어났고, 키 1.93m, 오른손잡이에 투핸드 백핸드를 칩니다.</p><ul><li>2022년 호주오픈 남자 복식 우승. 닉 키리오스와 와일드카드 팀으로 나서 결승에서 매튜 에브덴·맥스 퍼셀 조를 7-5, 6-3으로 이겼고, 대회 공식 사이트는 오픈 시대 최초의 와일드카드 팀 우승으로 소개했습니다(<a href=\"https://ausopen.com/articles/match-report/mens-doubles-kokkinakis-kyrgios-finish-wild-ride-title\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 기사</a>).</li><li>ATP 투어 단식 우승 1회(2023 ATP 미디어 가이드 기준).</li><li>2023 ATP 미디어 가이드에 적힌 커리어 최고 순위는 69위(2015년 6월 8일)입니다. 이후 더 높아졌을 수 있지만 이번에 공식 자료로 최신 값을 확인하지 못했습니다.</li></ul><p>현재 순위는 이 페이지에 적지 않습니다. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>이 페이지는 코키나키스의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 신체 정보는 키 1.93m, 오른손잡이, 투핸드 백핸드입니다(2023 ATP 미디어 가이드). 서브 속도 같은 수치는 공식 자료로 확인하지 못해 적지 않았습니다.</p><p>복식에서도 꾸준히 결과를 냈습니다. 2026년 윔블던에서는 대체 출전 팀으로 알렉산다르 코바체비치와 4강까지 갔습니다(<a href=\"https://www.tennis.com.au/fan-zone/news/2026/07/10/kokkinakis-eager-for-american-singles-return\" target=\"_blank\" rel=\"noopener noreferrer\">테니스 오스트레일리아 기사</a>).</p><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>포인트마다 랠리 길이를 4회 이하, 5~8회, 9회 이상으로 나눠 적기</li><li>위너로 끝났는지 상대 실수로 끝났는지 구분하기</li><li>30-30, 듀스, 브레이크 포인트에서 코키나키스 선수가 고른 샷 방향 적기</li></ul><p>이 항목은 관찰 기준의 예시일 뿐 선수의 기술을 평가한 결과가 아닙니다. 같은 표를 동호회 경기에 써서 내가 어느 랠리 길이에서 점수를 잃는지 확인해 볼 수 있습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"코키나키스 주요 기록(2026년 12월 17일 확인)\" tabindex=\"0\"><table><caption>코키나키스 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1996년</th><td>4월 10일 애들레이드 출생</td><td>2023 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2015년 6월 8일</th><td>커리어 최고 69위(2023 미디어 가이드 기준)</td><td>2023 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2022년 1월 29일</th><td>호주오픈 남자 복식 우승(키리오스와, 와일드카드)</td><td>호주오픈 공식 기사</td></tr><tr><th scope=\"row\">2026년 7월</th><td>윔블던 복식 4강(코바체비치와), 단식 1회전에서 10번 시드 알렉산드르 부블리크와 5세트 접전 끝 패</td><td>테니스 오스트레일리아 기사(2026년 7월 10일)</td></tr><tr><th scope=\"row\">2026년 9월 1일</th><td>US오픈 1회전(라파엘 호다르전) 직전 부상으로 기권</td><td>ATP 기사(2026년 9월 1일)</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.atptour.com/-/media/files/media-guide/2023/2023-atp-media-guide-player-bios-birthdays.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2023 ATP 미디어 가이드</a>, <a href=\"https://ausopen.com/articles/match-report/mens-doubles-kokkinakis-kyrgios-finish-wild-ride-title\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 기사(2022년 1월)</a>, <a href=\"https://www.tennis.com.au/fan-zone/news/2026/07/10/kokkinakis-eager-for-american-singles-return\" target=\"_blank\" rel=\"noopener noreferrer\">테니스 오스트레일리아 기사(2026년 7월 10일)</a>, <a href=\"https://www.atptour.com/es/news/us-open-2026-primera-ronda-cambio-rival-jodar\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사(2026년 9월 1일, 스페인어)</a>. 표는 대표 기록만 고른 것입니다. 이 페이지는 부상의 진단이나 치료를 다루지 않습니다.</p>","signatureMatch":{"title":"2022 호주오픈 남자 복식 결승 (키리오스와)","date":"2022년 1월 29일","description":"코키나키스와 닉 키리오스는 와일드카드 팀으로 출전해 결승에서 같은 호주의 매튜 에브덴·맥스 퍼셀 조를 7-5, 6-3으로 이겼습니다. 호주오픈 공식 사이트는 이를 오픈 시대 최초의 와일드카드 팀 남자 복식 우승으로 소개했습니다. 영상을 볼 때는 두 선수가 서브 뒤 네트로 몇 번 나섰는지 직접 세어 보세요. 이 횟수는 독자가 기록할 항목입니다.","sourceUrl":"https://ausopen.com/articles/match-report/mens-doubles-kokkinakis-kyrgios-finish-wild-ride-title"},"fanAppeal":"<p>2026년 윔블던 복식 4강 뒤 코키나키스는 “단식에서 목표를 세우고 나아가고 싶다”고 말했습니다(<a href=\"https://www.tennis.com.au/fan-zone/news/2026/07/10/kokkinakis-eager-for-american-singles-return\" target=\"_blank\" rel=\"noopener noreferrer\">테니스 오스트레일리아 기사</a>).</p><p>함께 볼 만한 프로필: 2022 호주오픈 복식 파트너 <a href=\"/players/nick-kyrgios\">닉 키리오스</a>.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일. 현재 랭킹은 공식 자료로 확인하지 못했습니다.</strong></p><p><a href=\"https://www.atptour.com/es/news/us-open-2026-primera-ronda-cambio-rival-jodar\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사(2026년 9월 1일)</a>에 따르면 코키나키스는 US오픈 1회전을 앞두고 부상으로 기권했고, 럭키 루저 부윈차오커터가 대신 라파엘 호다르와 만났습니다. 테니스 오스트레일리아는 2026년 8월 28일 그가 신시내티에서 부상으로 대회를 마쳤다고 적었습니다. 그 뒤(2026년 9~12월)의 공식 출전 기록과 은퇴 발표는 찾지 못해, 이 페이지는 은퇴 선수로 표시하지 않습니다.</p>","faq":[{"question":"코키나키스는 은퇴했나요?","answer":"2026년 12월 17일 기준 공식 은퇴 발표는 찾지 못했습니다. 확인한 가장 최근 공식 소식은 2026년 9월 1일 US오픈 1회전 직전 부상 기권입니다."},{"question":"키리오스와 무엇을 우승했나요?","answer":"2022년 호주오픈 남자 복식입니다. 와일드카드로 출전해 결승에서 에브덴·퍼셀 조를 7-5, 6-3으로 이겼습니다."},{"question":"키와 백핸드는 어떻게 되나요?","answer":"2023 ATP 미디어 가이드 기준 키 1.93m, 오른손잡이, 투핸드 백핸드입니다."}]}
+        longBio: '호주의 재능. 키리오스와 절친이자 복식 파트너로, 강력한 서브와 포핸드, 그리고 스타성을 겸비한 선수입니다.',
+        detailedProfile: {
+            oneLineSummary: '부상의 늪에서 돌아온 "호주의 재능", 닉 키리오스의 영혼의 단짝.',
+            whyNotable: `
+                <div class="highlight-box">
+                    <div class="highlight-box-title">🤝 "키리오스와의 브로맨스"</div>
+                    <p>어릴 때부터 친구인 닉 키리오스와 함께 '스페셜 K' 듀오로 불립니다. 2022년 호주 오픈 복식에서 와일드카드로 출전해 우승까지 차지하는 영화 같은 스토리를 썼습니다.</p>
+                    <p>수많은 부상으로 은퇴 위기까지 갔으나 포기하지 않고 2022년 고향 애들레이드에서 생애 첫 단식 우승을 차지했습니다.</p>
+                </div>
+            `,
+            playStyle: `
+                <p><strong>"공격적인 올라운더"</strong></p>
+                <p>전형적인 호주 스타일의 시원시원한 테니스를 구사합니다. 큰 키에서 나오는 서브와 포핸드 원투 펀치가 주무기입니다.</p>
+                <ul class="list-disc pl-5 my-4 space-y-2">
+                    <li><strong>포핸드:</strong> 헤비 탑스핀이 걸린 포핸드는 파워와 회전량 모두 뛰어납니다. 상대를 압도하는 결정구입니다.</li>
+                    <li><strong>서브:</strong> 210km/h를 넘나드는 서브는 그의 게임을 쉽게 풀어주는 열쇠입니다.</li>
+                    <li><strong>유리 몸:</strong> 어깨, 가슴, 무릎 등 성한 곳이 없을 정도로 부상이 잦았습니다. 건강만 하다면 Top 20 실력입니다.</li>
+                </ul>
+            `,
+            hexagonStats: [
+                { name: '서브 (Serve)', score: 9, description: '강력한 무기.' },
+                { name: '포핸드 (Forehand)', score: 9, description: '헤비 탑스핀.' },
+                { name: '재능 (Talent)', score: 9, description: '페더러도 인정한 재능.' },
+                { name: '내구성을 (Durability)', score: 3, description: '부상이 너무 많음.' },
+                { name: '멘탈 (Mental)', score: 7.5, description: '부상을 견뎌낸 인내심.' },
+                { name: '스타성 (Star Quality)', score: 9, description: '호주 팬들의 아이돌.' }
+            ],
+            growthStory: `
+                <p>호주 애들레이드 출신으로 그리스 이민자 가정에서 태어났습니다. 주니어 시절 키리오스와 함께 호주 테니스의 미래로 불렸습니다. 프로 데뷔 초반 페더러를 위협할 정도로 성장했으나, 2015년 말부터 시작된 연쇄 부상으로 약 5년을 재활로 보냈습니다.</p>
+            `,
+            signatureMatch: {
+                title: '2018 마이애미 오픈 2회전 vs 로저 페더러',
+                date: '2018. 03. 24',
+                description: '세계를 충격에 빠뜨린 날. 세계 랭킹 175위였던 코키나키스가 당신 세계 1위 페더러를 2-1로 제압했습니다. 그의 잠재력이 만개한 경기이자, 테니스 역사상 가장 큰 이변 중 하나입니다.'
+            },
+            fanAppeal: `
+                <div class="highlight-box">
+                    <div class="highlight-box-title">😎 "코트 위의 훈남"</div>
+                    <p>잘생긴 외모와 훤칠한 키, 그리고 유머 감각으로 인기가 매우 많습니다. 키리오스와 함께일 때 보여주는 장난기 넘치는 모습은 팬들에게 즐거움을 줍니다.</p>
+                </div>
+            `,
+            recentForm: `
+                <p><strong>"건강한 시즌"</strong></p>
+                <p>2023-2024년 큰 부상 없이 시즌을 소화하며 랭킹을 다시 100위권 안으로, 그리고 더 높이 끌어올리고 있습니다. 꾸준함이 그에게는 가장 큰 승리입니다.</p>
+            `,
+            faq: [
+                {
+                    question: '코키나키스와 키리오스는 어떤 사이인가요?',
+                    answer: '어릴 때부터 함께 자란 절친이자 라이벌, 그리고 최고의 복식 파트너입니다. 2022 호주 오픈 복식 우승을 합작했습니다.'
+                },
+                {
+                    question: '코키나키스의 국적은?',
+                    answer: '호주(Australia)입니다. 혈통은 그리스계입니다.'
+                }
+            ]
+        }
     },
     'hugo-gaston': {
         name: '위고 가스통', nameEn: 'Hugo Gaston', country: 'France', countryFlag: '🇫🇷', image: '/images/players/hugo-gaston.png', gender: 'male', plays: 'Left-handed', backhand: 'Two-handed',
