@@ -1515,22 +1515,6 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     focus:
       "2024 파리 올림픽 결승과 은메달, 2024 윔블던 4강, 부상 뒤 복귀 과정, 2026 런던 우승",
   },
-  "clara-tauson": {
-    title: "클라라 타우손 프로필 | 2019 호주오픈 주니어 우승, WTA 단식 3회 우승",
-    description:
-      "클라라 타우손(Clara Tauson) WTA 프로필. 2019 호주오픈 주니어 우승, 2021 리옹·룩셈부르크와 2025 오클랜드 우승, 2025 두바이 WTA 1000 결승, 2024 롤랑가로스 16강을 WTA 공식 자료로 정리했습니다.",
-    aliases: ["클라라 타우손","타우손","클라라 타우슨","Clara Tauson","Tauson"],
-    focus:
-      "주니어 메이저 우승 이후의 투어 기록, 2025 두바이 결승, 날짜를 밝힌 2026년 순위",
-  },
-  "diana-shnaider": {
-    title: "디아나 슈나이데르 프로필 | 2026 롤랑가로스 4강, 파리 올림픽 복식 은메달",
-    description:
-      "디아나 슈나이데르(다이아나 슈나이더, Diana Shnaider) WTA 프로필. 2026 롤랑가로스 4강, 2024 파리 올림픽 여자 복식 은메달, WTA 단식 6회 우승 기록을 WTA 공식 자료로 정리했습니다.",
-    aliases: ["디아나 슈나이데르","다이아나 슈나이더","슈나이더","슈나이데르","Diana Shnaider","Shnaider"],
-    focus:
-      "2026 롤랑가로스 4강, 단식·복식 기록, 날짜를 밝힌 2026년 순위",
-  },
   "ashlyn-krueger": {
     title: "애슐린 크루거 프로필 | 2023 오사카 우승, 2026 윔블던 16강",
     description:
@@ -1554,22 +1538,6 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     aliases: ["클라라 뷔렐","뷔렐","클라라 부렐","Clara Burel","Burel"],
     focus:
       "WTA 공식 프로필 기준 기본 정보, 주니어 경력, 메이저 대회별 최고 성적과 2026년 WTA 125 우승",
-  },
-  "hailey-baptiste": {
-    title: "헤일리 밥티스트 프로필 | 2025 롤랑가로스 16강, 메이저 대회 기록",
-    description:
-      "헤일리 밥티스트(Hailey Baptiste) WTA 프로필. 출생·키·주 사용 손, 2025년 롤랑가로스 16강 등 메이저 대회별 최고 성적과 커리어 최고 순위를 WTA 공식 자료로 정리했습니다.",
-    aliases: ["헤일리 밥티스트","밥티스트","헤일리 뱁티스트","Hailey Baptiste","Baptiste"],
-    focus:
-      "WTA 공식 프로필 기준 기본 정보, 2025년 롤랑가로스 16강을 포함한 메이저 대회별 최고 성적과 2026년 기록",
-  },
-  "anna-bondar": {
-    title: "안나 본다르 프로필 | 헝가리 WTA 선수, WTA 125 우승과 2026 함부르크 준우승",
-    description:
-      "안나 본다르(Anna Bondar) WTA 프로필. 1997년생 헝가리 선수의 WTA 125 단식 우승, 2026 함부르크 준우승, 그랜드슬램 본선 승리 기록을 WTA 공식 자료로 정리했습니다.",
-    aliases: ["안나 본다르","본다르","Anna Bondar","Bondar"],
-    focus:
-      "WTA 125 단식 우승 2회, 2026년 함부르크 준우승, 2025년 US오픈 스비톨리나전 승리 등 WTA 공식 프로필로 확인한 기록",
   },
   "diane-parry": {
     title: "디안 파리 프로필 | 원핸드 백핸드, 2026 몬테레이 우승·롤랑가로스 16강",
