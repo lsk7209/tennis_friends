@@ -1,0 +1,236 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-17T23:01:15+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/anna-bondar, /players/hailey-baptiste (fix round; content read from src/data/players/female.ts lines 6734-6745 and 6401-6413, and src/lib/player-search-seo.ts; no static folder for either slug; neither slug is in new-30.ts or scheduled-20)",
+  "sourceAccess": "Re-read with WebFetch: WTA profile and /record pages for Bondar (322942) and Baptiste (327101), WTA article 4511342 (Baptiste season over), Charleston Open official article on the 2026 doubles final. The Baptiste profile came back as a stored copy dated 2026-11-29 08:33 UTC. Both /record pages were read for the first 100,000 of 120,000 characters; the Grand Slam tables and per-slam summaries were inside the part read. No official page states either player's backhand type.",
+  "items": [
+    {
+      "route": "/players/anna-bondar",
+      "contentHash": "bd6b526bb69ae737d0d5d602c5ff53e16f903ea08d1720d3f83876204db83051",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "r1의 거부 사유였던 메이저 최고 성적 표가 추가됐고, 호주오픈 2회전(2023·2026), 롤랑가로스 2회전(2025), 윔블던 1회전(2022·2023·2025·2026), US오픈 2회전(2024·2025·2026), 대회별 승패와 통산 6승 16패가 WTA 기록 페이지와 모두 일치합니다.",
+        "출생일·출생지·키·오른손·최고 50위·현재 74위·WTA 125 우승 2회·복식 우승 2회(팔레르모 지머만, 로잔 파리)·코치 페테르 너지·2021년 11월 첫 100위 진입이 WTA 프로필과 일치합니다.",
+        "찰스턴 복식 결승 파트너를 마그달레나 프레흐 전체 이름으로 적었고, 날짜(2026년 4월 5일)와 스코어(3-6, 2-6)가 대회 공식 기사와 일치합니다.",
+        "출처 없는 스타일 평가와 능력치 점수를 지웠고, 백핸드가 공식 자료에 없다는 점을 FAQ에서 솔직히 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand)",
+          "reason": "저장값 Two-handed 때문에 박스에 '투핸드'가 표시되지만 WTA 프로필에는 백핸드 형태가 없어 공식 출처로 확인되지 않습니다. 본문 FAQ는 '확인된 사실로 쓰지 않는다'고 해 박스와 본문이 어긋납니다.",
+          "fix": "공식 출처(그랜드슬램 선수 프로필 등)로 확인하거나, 확인 전에는 박스 표기 방식을 통합 담당자가 결정"
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "상태 박스('현역 선수') / recentForm",
+          "reason": "WTA 프로필에 'Inactive' 표시가 있는데 상태 박스는 '현역 선수'입니다. 2026년 US오픈·서울 출전 기록과 현재 74위로 현역 판단 근거는 있지만, 마지막 확인 출전 시점이 본문에 날짜로 적혀 있지 않습니다.",
+          "fix": "recentForm에 '2026년 9월 서울 4강까지 출전 기록 확인' 같은 마지막 출전 시점을 날짜로 명시"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "signatureMatch",
+          "reason": "2025 US오픈 1회전 스비톨리나전의 출처를 선수 프로필 요약으로만 달았고 경기 스코어·날짜가 없습니다.",
+          "fix": "US오픈 공식 경기 기록 또는 WTA 기록 페이지를 sourceUrl로 쓰고 스코어·날짜 추가"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "경기 스타일 섹션이 '자료가 없어 싣지 않는다'와 WTA 탭 안내뿐이라 독자가 얻을 정보가 거의 없습니다.",
+          "fix": "WTA 기사나 대회 공식 기사에서 확인 가능한 경기 내용(예: 2025 함부르크 1번 시드 알렉산드로바 승리)을 인용해 보강"
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory",
+          "reason": "WTA 프로필에 있는 2025 지난·바리 WTA 125 결승, 2025 함부르크 1번 시드 알렉산드로바 승리, 2023 로마 예선 통과 3회전, 2022 라바트 4강(어깨 부상 기권), WTA 125 복식 우승 4회가 빠졌습니다.",
+          "fix": "위 이력을 growthStory에 한두 문장씩 추가"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 출생지",
+          "reason": "Szeghalom의 헝가리어 표기는 '세그할롬'에 가깝고 '세갈롬'은 발음과 다릅니다.",
+          "fix": "'세그할롬(Szeghalom)'으로 수정"
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "'Inactive' 표시와 현역 표기의 관계를 독자가 판단할 수 있는 날짜 근거가 약해 '지금 뛰는 선수인가'에 대한 답이 완전하지 않습니다.",
+          "fix": "마지막 출전 대회·날짜를 한 줄로 명시"
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile-bondar",
+          "url": "https://www.wtatennis.com/players/322942/-anna-bondar-",
+          "official": true,
+          "checkedAt": "2026-12-17T23:01:15+09:00",
+          "claims": [
+            "1997년 5월 27일 세갈롬 출생, 1.75m, 오른손, 백핸드 미표기",
+            "최고 50위(날짜 없음), 현재 74위",
+            "WTA 125 단식 우승 2021 부에노스아이레스·2024 함부르크, 투어 단식 우승 0",
+            "복식 우승 2022 팔레르모(지머만)·2023 로잔(파리)",
+            "2025 함부르크 첫 투어 결승(부아송에 패), 2026 함부르크 결승(코르파치에 패), 2026 서울 4강, 라바트·루앙·호바트 8강, 찰스턴 복식 결승(프레흐)",
+            "2025 US오픈 1회전 15번 시드 스비톨리나 승리, 2023 호주오픈 보그단 상대 그랜드슬램 첫 승",
+            "2014 ITF 데뷔, 2019 윔블던 예선 데뷔, 2021년 11월 15일 첫 100위",
+            "코치 Peter Nagy, 'Inactive' 표시"
+          ]
+        },
+        {
+          "id": "wta-record-bondar",
+          "url": "https://www.wtatennis.com/players/322942/-anna-bondar-/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:01:15+09:00",
+          "claims": [
+            "AO 최고 R64(2023·2026) 2/4, RG 최고 R64(2025) 1/4, W 최고 R128(2022·2023·2025·2026) 0/4, USO 최고 R64(2024·2025·2026) 3/4, 통산 6/16",
+            "마지막 상대 Ostapenko·Sonmez·Svitolina·Kalinskaya·Sakkari·Keys"
+          ]
+        },
+        {
+          "id": "charleston-2026-doubles",
+          "url": "https://www.creditonecharlestonopen.com/articles/mcnally-krawczyk-back-in-charleston-winners-circle/",
+          "official": true,
+          "checkedAt": "2026-12-17T23:01:15+09:00",
+          "claims": [
+            "2026년 4월 5일 복식 결승 본다르(헝가리)·프레흐(폴란드) 조 3-6, 2-6 패"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/hailey-baptiste",
+      "contentHash": "bf9df0ce239b0de6ccb717d23237b45ad33bfbf71f97feefc5d1d62fe4115600",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "r1 거부 사유였던 '휴식 발표 없어 현역' 문장이 삭제됐고, careerStatus '부상으로 2026 시즌 종료 (2026 롤랑가로스)'가 WTA 기사(2026년 5월 29일: 왕시위와의 2회전 1세트, 왼쪽 무릎, 휠체어 퇴장, 본인 시즌 종료 확인)와 일치합니다.",
+        "진단명이 기사에 없다는 점을 밝히고 다른 매체의 진단을 옮기지 않아 의료 사실을 과장하지 않았습니다.",
+        "메이저 최고 성적(호주오픈 2026 3회전 고프, 롤랑가로스 2025 16강 키스, 윔블던 2025 3회전 안드레예바, US오픈 2025 2회전 오사카)과 통산 12승 12패가 WTA 기록 페이지와 모두 일치합니다.",
+        "2019 워싱턴 본선 데뷔(17위 키스 승리, 믈라데노비치 패), 2020 US오픈 와일드카드 데뷔, 2025 오클랜드 첫 8강이 r1 요구대로 추가됐고 WTA 프로필과 일치합니다.",
+        "표에 caption·scope·region 라벨이 있어 접근성이 좋습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand)",
+          "reason": "저장값 Two-handed로 박스에 '투핸드'가 표시되지만 WTA 프로필에는 백핸드 형태가 없고, FAQ는 '프로필에 적혀 있지 않다'고 해 박스와 본문이 어긋납니다.",
+          "fix": "공식 출처로 확인하거나 박스 표기 방식을 통합 담당자가 결정"
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "whyNotable·FAQ 커리어 최고 순위",
+          "reason": "프로필 상단 25위와 2025년 요약의 47위(2025년 8월 25일)가 충돌한 채 남아 있습니다. 투명하게 밝힌 점은 좋지만 25위 도달 시점을 확인하지 못했습니다.",
+          "fix": "WTA 순위 기록이나 2026년 기사로 25위 도달 시점을 확인해 한 숫자로 정리"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "상태 판단이 2026년 5월 29일 기사 한 건에 의존하고, 프로필 조회본이 2026-11-29 저장본이라 이후 회복·복귀 소식 확인 여부가 불분명합니다.",
+          "fix": "2026년 하반기 WTA 뉴스나 프로필 최신본으로 복귀 일정 유무를 재확인하고 확인 날짜 명시"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "상태 박스",
+          "reason": "'2026 시즌 종료' 표기는 2027 시즌이 시작되면 곧 낡은 정보가 됩니다.",
+          "fix": "2027 시즌 개막 전후 상태 재확인 일정을 잡고 표기 갱신"
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory",
+          "reason": "WTA 프로필에 있는 2021 롤랑가로스 예선 통과 2회전, 2021 찰스턴 첫 WTA 복식 우승(맥널리와 조), 2024년 10월 첫 100위 진입(80위)이 빠졌습니다.",
+          "fix": "growthStory 연도 목록에 해당 이력 추가"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "경기 스타일 섹션에 크레이치코바전 결과 문장이 섞여 있어 섹션 주제와 문장이 어긋납니다.",
+          "fix": "크레이치코바전 문장을 recentForm으로 옮기기"
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "'어떤 선수인가'에 대한 경기 방식 정보가 관전 질문 목록뿐이라 실제 플레이 특징을 알 수 없습니다.",
+          "fix": "WTA·대회 공식 기사에서 확인 가능한 경기 내용 인용 추가"
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile-baptiste",
+          "url": "https://www.wtatennis.com/players/327101/hailey-baptiste",
+          "official": true,
+          "checkedAt": "2026-12-17T23:01:15+09:00",
+          "claims": [
+            "2001년 11월 3일 워싱턴 DC 출생, 1.72m, 오른손, 백핸드 미표기",
+            "최고 25위 표기(날짜 없음)와 2025년 8월 25일 커리어 최고 47위 요약 충돌, 현재 46위(저장본)",
+            "단식 타이틀 0, 피터 루카센 지도, 윌리엄스 자매와 랠리",
+            "2019 워싱턴 키스 승리·믈라데노비치 패, 2020 US오픈 와일드카드 데뷔, 2025 오클랜드 8강·롤랑가로스 16강·첫 50위",
+            "'Inactive' 표시, 시즌 종료 기사 제목 노출"
+          ]
+        },
+        {
+          "id": "wta-record-baptiste",
+          "url": "https://www.wtatennis.com/players/327101/hailey-baptiste/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:01:15+09:00",
+          "claims": [
+            "AO 최고 R32 2026(Gauff) 3/3, RG 최고 R16 2025(Keys) 6/5, W 최고 R32 2025(Andreeva) 2/1, USO 최고 R64 2025(Osaka) 1/3, 통산 12/12",
+            "2026 롤랑가로스 R64 X. Wang"
+          ]
+        },
+        {
+          "id": "wta-news-season-over",
+          "url": "https://www.wtatennis.com/news/4511342/hailey-baptiste-confirms-season-is-over-after-devastating-injury-at-roland-garros",
+          "official": true,
+          "checkedAt": "2026-12-17T23:01:15+09:00",
+          "claims": [
+            "2026년 5월 29일 기사",
+            "롤랑가로스 2회전 왕시위전 1세트 왼쪽 무릎 부상, 휠체어 퇴장",
+            "인스타그램으로 시즌 종료 확인, 인용문",
+            "1회전 크레이치코바 상대 매치포인트 2개 막고 역전승",
+            "진단명 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "Set by the integrator to the time the reviewer finished writing this file (reviewer wrote 2026-12-17T23:01:00+09:00); source checkedAt values aligned to it.",
+  "checkedAt": "2026-12-17T23:01:15+09:00",
+  "postReviewEdits": []
+}

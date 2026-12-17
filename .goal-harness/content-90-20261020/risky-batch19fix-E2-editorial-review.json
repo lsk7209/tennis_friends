@@ -1,0 +1,114 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-17T23:13:51+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/erika-andreeva",
+  "sourceAccess": "WebFetch로 WTA 공식 프로필(https://www.wtatennis.com/players/330151/erika-andreeva)과 WTA 기록 페이지(/record)를 직접 열어 확인함. 둘 다 정상 열림. 저장소: 브랜치 content/risky-batch-19-fix, female.ts만 이 슬러그 정의(new-30.ts·scheduled-20.ts·male.ts에 없음), src/app/players/ 아래 erika-andreeva 정적 폴더 없음, public/images/players/placeholder-tennis-player.svg 존재(유효 SVG 3349바이트), player-search-seo.ts 1550행 항목 존재, 내부 링크 /players/mirra-andreeva는 female.ts·new-30.ts에 존재.",
+  "items": [
+    {
+      "route": "/players/erika-andreeva",
+      "contentHash": "52c6f92afe1ba62f4fac295ffded727eb21813bf4b7e0232df5ba4becd4902e3",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 거부 사유 두 가지가 모두 고쳐졌습니다. 커리어 최고 순위는 WTA 프로필대로 '2024년 10월 21일 65위'로 바뀌었고, 99위 문장은 없어졌습니다.",
+        "그랜드슬램 대회별 최고 성적 표(호주오픈 2025 64강, 롤랑가로스 2023·2024·2025 128강, 윔블던 2024 64강, US오픈 2024 64강)가 WTA 기록 페이지와 정확히 일치하고, '호주오픈·윔블던 본선 기록 없음' 문장은 삭제됐습니다.",
+        "ITF 우승(함부르크=4번째, 2026 W75 자그레브), 2026 WTA 125 아다나 4강(부아송), 코치 엘레니 코르돌라이미, 현재 225위와 Inactive 표시가 모두 WTA 프로필 문장과 맞습니다.",
+        "근거 없는 스타일 평가·헥사곤 수치·이모지를 걷어내고 확인되지 않은 백핸드를 본문과 FAQ에서 솔직히 밝혔습니다.",
+        "표에 caption과 scope가 있어 접근성이 좋고, 공용 플레이스홀더 이미지가 실제로 존재합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand '투핸드')",
+          "reason": "저장된 backhand 'Two-handed'가 프로필 박스에 '투핸드'로 표시되지만 WTA 프로필·기록 페이지에 백핸드 형태가 없음. 본문은 '확인되지 않음'이라고 적어 박스와 본문이 어긋남(반대 근거는 없어 거부 사유는 아님).",
+          "fix": "공식 근거를 찾거나 통합 담당자가 박스 표시 방식을 결정"
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "상태 박스('현역 선수', careerStatus 미설정)",
+          "reason": "WTA 프로필에 'Inactive' 표시가 있는데 상태 박스는 기본값 '현역 선수'를 보여 줌. 2026년 우승 기록이 있어 은퇴로 볼 근거는 없지만 공식 표시와 문구가 다름.",
+          "fix": "careerStatus에 근거 있는 표현(예: 'WTA 프로필 Inactive 표시, 2026년 W75 자그레브 우승')을 넣거나 통합 담당자가 결정"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable ITF 타이틀 항목",
+          "reason": "프로필은 함부르크 우승을 2025년으로 적는데 페이지는 연도를 빼고 'W75 함부르크'만 적어 출처 대조가 덜 정확함.",
+          "fix": "'2025년 W75 함부르크 우승(프로필 기준 4번째 ITF 단식 타이틀)'로 연도 명시"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "recentForm",
+          "reason": "Inactive 표시를 해석하지 않는 것은 정직하지만 독자가 현재 출전 상황을 알기 어렵고, 마지막 확인된 경기 시점이 없음.",
+          "fix": "WTA 기록에서 마지막 출전 대회와 날짜를 확인해 추가"
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "공식 자료가 없어 스타일 서술이 비어 있고 관전 질문 두 개뿐이라 선수 이해에 주는 깊이가 얕음.",
+          "fix": "WTA 기록의 표면별 성적(클레이 결승·우승 위주 등) 같은 확인 가능한 수치로 보강"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 2023 WTA 125 루앙",
+          "reason": "Viktorija Golubic의 한국어 표기 '비크토리야 골루비치'는 통상 표기 '빅토리야 골루비치'와 다름.",
+          "fix": "'빅토리야 골루비치'로 통일"
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "oneLineSummary·recentForm",
+          "reason": "요약이 최고 순위·메이저 기록에 집중되어 '현재 순위·현재 상태'를 찾는 검색 의도에는 덜 답함.",
+          "fix": "요약이나 첫 문단에 현재 225위(2026-12-17 확인)를 함께 표기"
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile",
+          "url": "https://www.wtatennis.com/players/330151/erika-andreeva",
+          "official": true,
+          "checkedAt": "2026-12-17T23:13:51+09:00",
+          "claims": [
+            "2004-06-24 크라스노야르스크 출생, 오른손, 백핸드 미기재",
+            "커리어 최고 65위(2024-10-21), 현재 225위, Inactive 표시",
+            "코치 엘레니 코르돌라이미, 동생 미라",
+            "2021 RG 주니어 준우승(노스코바), 2022-05-16 톱200",
+            "2022 US오픈 예선 통과·크비토바전 패배",
+            "2024 윔블던·US오픈 본선 첫 승, 2025 AO 2회전(하다드 마이아)",
+            "2023 WTA 125 루앙(골루비치)·안도라(바솔스 리베라) 준우승",
+            "2025 W75 함부르크=4번째 ITF 타이틀, 2026 W75 자그레브(클레이) 우승, 2026 WTA 125 아다나 4강(부아송)"
+          ]
+        },
+        {
+          "id": "wta-record",
+          "url": "https://www.wtatennis.com/players/330151/erika-andreeva/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:13:51+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적: AO 64강 2025(1-1), RG 128강 2023·2024·2025(0-3), 윔블던 64강 2024(1-1), US오픈 64강 2024(1-2)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "Set by the integrator to the time the reviewer finished writing this file (reviewer wrote 2026-12-17T23:40:00+09:00); source checkedAt values aligned to it.",
+  "checkedAt": "2026-12-17T23:13:51+09:00",
+  "postReviewEdits": []
+}
