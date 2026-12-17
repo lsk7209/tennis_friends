@@ -1599,6 +1599,86 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     focus:
       "2026 시즌 마드리드 우승과 메이저 4강, 4대 메이저 최고 성적, 날짜를 밝힌 순위",
   },
+  "katie-boulter": {
+    title: "케이티 볼터 프로필 | 단식 4회 우승·커리어 최고 23위",
+    description:
+      "케이티 볼터(Katie Boulter) WTA 프로필. 오른손·투핸드 백핸드, 커리어 최고 23위, 노팅엄 2회·샌디에이고·2026 오스트라바 우승, 4대 메이저 최고 성적을 WTA 공식 자료로 정리했습니다.",
+    aliases: ["케이티 볼터","볼터","Katie Boulter","Boulter"],
+    focus:
+      "커리어 최고 순위와 날짜, 단식 타이틀 목록, 4대 메이저 최고 성적, 2026 시즌 주요 결과",
+  },
+  "leylah-fernandez": {
+    title: "레일라 페르난데스 프로필 | 2021 US오픈 준우승·단식 6회 우승",
+    description:
+      "레일라 페르난데스(Leylah Fernandez) WTA 프로필. 왼손·투핸드 백핸드, 2021 US오픈 준우승, 2022 롤랑가로스 8강, 단식 6회 우승과 2026 싱가포르 우승을 WTA 공식 자료로 정리했습니다.",
+    aliases: ["레일라 페르난데스","레일라 페르난데즈","페르난데스","Leylah Fernandez","Leylah Annie Fernandez"],
+    focus:
+      "4대 메이저 최고 성적, 단식 타이틀 목록, 백핸드 종류, 2026 시즌 주요 결과",
+  },
+  "lulu-sun": {
+    title: "룰루 선 프로필 | 2024 윔블던 8강·커리어 최고 39위",
+    description:
+      "룰루 선(Lulu Sun) WTA 프로필. 뉴질랜드 왼손잡이, 2024 윔블던 예선 통과 8강, 커리어 최고 39위, 4대 메이저 최고 성적과 2026 시즌 결과를 WTA 공식 자료로 정리했습니다.",
+    aliases: ["룰루 선","룰루 쑨","Lulu Sun","Sun Lulu"],
+    focus:
+      "2024 윔블던 8강, 국적 변경, 4대 메이저 최고 성적, 2026 시즌과 현재 순위",
+  },
+  "mccartney-kessler": {
+    title: "매카트니 케슬러 프로필 | 단식 3회 우승·커리어 최고 30위",
+    description:
+      "매카트니 케슬러(McCartney Kessler) WTA 프로필. 2024 클리블랜드, 2025 호바트·노팅엄 우승, 커리어 최고 30위, 2025 몬트리올 복식 우승과 4대 메이저 최고 성적을 WTA 공식 자료로 정리했습니다.",
+    aliases: ["매카트니 케슬러","맥카트니 케슬러","케슬러","McCartney Kessler","Kessler"],
+    focus:
+      "단식 타이틀 목록, 커리어 최고 순위, 4대 메이저 최고 성적, 2026 시즌 주요 결과",
+  },
+  "moyuka-uchijima": {
+    title: "우치지마 모유카 프로필 | 커리어 최고 47위·2026 WTA 125 2회 우승",
+    description:
+      "우치지마 모유카(Moyuka Uchijima) WTA 프로필. 일본 오른손잡이, 커리어 최고 47위, 2026 안탈리아·생말로 WTA 125 우승, 4대 메이저 최고 성적을 WTA 공식 자료로 정리했습니다.",
+    aliases: ["우치지마 모유카","모유카 우치지마","우치지마","Moyuka Uchijima","内島萌夏"],
+    focus:
+      "커리어 최고 순위, 4대 메이저 최고 성적, 2026 WTA 125 우승과 시즌 결과",
+  },
+  "olga-danilovic": {
+    title: "올가 다닐로비치 프로필 | 2024 광저우 우승·그랜드슬램 16강 기록",
+    description:
+      "올가 다닐로비치(Olga Danilovic) WTA 프로필. 2018 모스크바·2024 광저우 우승, 2024 롤랑가로스와 2025 호주오픈 16강, 연도별 기록을 WTA 공식 자료로 정리했습니다.",
+    aliases: ["올가 다닐로비치","올가 다닐로비치 테니스","Olga Danilovic","Olga Danilović","Danilovic"],
+    focus:
+      "2018 모스크바·2024 광저우 WTA 우승, 2024 롤랑가로스·2025 호주오픈 16강, WTA 공식 프로필 기준 연도별 기록",
+  },
+  "peyton-stearns": {
+    title: "페이턴 스턴스 프로필 | 라바트·오스틴 우승과 2023 US오픈 16강",
+    description:
+      "페이턴 스턴스(Peyton Stearns) WTA 프로필. 2024 라바트·2026 오스틴 우승, 2025 로마 WTA 1000 4강, 2023 US오픈 16강과 연도별 기록을 WTA 공식 자료로 정리했습니다.",
+    aliases: ["페이턴 스턴스","페이튼 스턴스","Peyton Stearns","Stearns"],
+    focus:
+      "2024 라바트·2026 오스틴 WTA 우승, 2025 로마 WTA 1000 4강, 2023 US오픈 16강, 커리어 최고 28위(2025년 5월 19일)",
+  },
+  "robin-montgomery": {
+    title: "로빈 몽고메리 프로필 | 2026 스헤르토헨보스 우승·US오픈 복식 준우승",
+    description:
+      "로빈 몽고메리(Robin Montgomery) WTA 프로필. 2026 스헤르토헨보스 단식 우승, 2026 US오픈 복식 준우승, 2025년 부상 공백과 그랜드슬램 성적을 WTA 공식 자료로 정리했습니다.",
+    aliases: ["로빈 몽고메리","Robin Montgomery","Montgomery","로빈 몽고메리 테니스"],
+    focus:
+      "2026 스헤르토헨보스 WTA 단식 우승, 2026 US오픈 복식 준우승, 2025 윔블던 이후 부상 공백, WTA 공식 기록 기준 그랜드슬램 성적",
+  },
+  "sonay-kartal": {
+    title: "소나이 카르탈 프로필 | 2025 윔블던 16강·2026 우한 준우승",
+    description:
+      "소나이 카르탈(Sonay Kartal) WTA 프로필. 2024 모나스티르 우승, 2025 윔블던 16강, 2026년 허리 부상 복귀 뒤 우한 WTA 1000 준우승을 WTA 공식 자료로 정리했습니다.",
+    aliases: ["소나이 카르탈","소네이 카르탈","Sonay Kartal","Kartal"],
+    focus:
+      "2024 모나스티르 우승, 2025 윔블던 16강, 2026 우한 WTA 1000 준우승과 허리 부상 복귀, 커리어 최고 44위(2025년 7월 14일)",
+  },
+  "yulia-putintseva": {
+    title: "율리야 푸틴체바 프로필 | WTA 우승 3회·그랜드슬램 8강 3회",
+    description:
+      "율리야 푸틴체바(Yulia Putintseva) WTA 프로필. 뉘른베르크·부다페스트·버밍엄 우승, 롤랑가로스·US오픈 8강, 2024 윔블던 시비옹테크전 승리를 WTA 공식 자료로 정리했습니다.",
+    aliases: ["율리야 푸틴체바","율리아 푸틴체바","Yulia Putintseva","Putintseva"],
+    focus:
+      "WTA 단식 우승 3회(2019 뉘른베르크·2021 부다페스트·2024 버밍엄), 그랜드슬램 8강 3회, 2026 호주오픈 16강, 커리어 최고 20위(2025년 1월 27일)",
+  },
   "madison-keys": {
     title: "매디슨 키스 프로필 | 2025 호주오픈 우승·2017 US오픈 준우승·투어 11회 우승",
     description:
