@@ -1,0 +1,207 @@
+{
+ "author": "batch14-fix-author",
+ "createdAt": "2026-12-16",
+ "items": [
+  {
+   "route": "/players/amanda-anisimova",
+   "readerQuestion": "아만다 아니시모바는 어떤 기록을 가진 선수이고, 2025~2026년에는 어땠나?",
+   "changes": [
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "amanda-anisimova",
+     "field": "longBio",
+     "newValue": "미국의 WTA 선수입니다. 2025년 윔블던(이가 시비옹테크에게 0-6 0-6)과 US오픈(아리나 사발렌카에게 3-6 6-7)에서 준우승했고, 같은 해 도하와 베이징에서 WTA 1000 우승을 차지했습니다. WTA 공식 프로필의 커리어 최고 순위는 3위이며, 2026년 US오픈 뒤 손목 부상으로 시즌을 마쳤습니다."
+    },
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "amanda-anisimova",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2025 윔블던·US오픈 준우승, 도하·베이징 WTA 1000 우승의 미국 선수(커리어 최고 3위).",
+      "whyNotable": "<p>아만다 아니시모바(Amanda Anisimova)는 미국 국적의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/326384/-amanda-anisimova-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2001년 8월 31일생이고, 키는 1.80m, 오른손잡이입니다(프로필은 출생지를 마이애미비치로 표기하면서 본문에는 뉴저지 출생으로도 적고 있어, 이 페이지는 출생지를 적지 않았습니다).</p><ul><li>2025년 윔블던·US오픈 준우승. <a href=\"https://www.wtatennis.com/players/326384/amanda-anisimova/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 경기 기록</a>에 따르면 윔블던 결승에서 이가 시비옹테크에게 0-6, 0-6으로, US오픈 결승에서 아리나 사발렌카에게 3-6, 6-7(3)으로 졌습니다.</li><li>2025년 도하·베이징 WTA 1000 우승. 단식 타이틀은 2019 보고타, 2022 멜버른을 포함해 4회.</li><li>커리어 최고 단식 3위(WTA 공식 프로필 표기).</li><li>2023년 4월 마드리드 대회 뒤 투어를 잠시 떠났다가 돌아왔습니다(공식 프로필).</li></ul><p>2026년에는 호주오픈 8강(제시카 페굴라에게 패), 런던 퀸스클럽 대회 8강에 올랐고, 도하에서는 32강에서 카롤리나 플리스코바에게 졌습니다. 윔블던에서는 3회전(32강)에서 매디슨 키스에게, US오픈에서는 32강에서 아나스타샤 포타포바에게 졌습니다(<a href=\"https://www.wtatennis.com/players/326384/amanda-anisimova/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 경기 기록</a>). 공식 프로필은 US오픈 뒤 손목 부상으로 시즌을 마쳤다고 적었습니다. 순위는 매주 바뀌므로 이 페이지에는 현재 순위를 적지 않았습니다. 경기를 보기 전에 WTA 공식 프로필에서 확인하세요. 외부 출처 링크는 새 창에서 열립니다.</p>",
+      "playStyle": "<p>이번 개정에서는 이 선수의 플레이 스타일을 설명한 공식 특집 기사를 확인하지 못해, 스타일 평가와 기술 수치를 싣지 않았습니다. 아래는 중계를 볼 때 쓸 수 있는 관찰 질문입니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>첫 서브가 들어간 포인트와 세컨드 서브 포인트에서 랠리 길이가 어떻게 달라지는가?</li><li>밀리는 게임에서 공의 높이나 속도를 바꾸는가, 같은 패턴을 유지하는가?</li><li>브레이크 포인트에서 먼저 공격하는가, 상대 실수를 기다리는가?</li></ul><p>위 질문은 편집부가 만든 관전 체크리스트이며, 이 선수의 기술을 분석하거나 평가한 결과가 아닙니다. 동호회 경기에서도 같은 질문으로 자기 경기를 한두 세트 기록해 보면 패턴을 찾는 데 도움이 됩니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"아니시모바 주요 기록(2026년 12월 16일 확인)\" tabindex=\"0\"><table><caption>아니시모바 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2019년</th><td>보고타 우승(첫 WTA 타이틀)</td><td>WTA 공식 프로필 기록</td></tr><tr><th scope=\"row\">2022년</th><td>멜버른 우승</td><td>WTA 공식 프로필 기록</td></tr><tr><th scope=\"row\">2023년 4월</th><td>마드리드 뒤 투어 휴식</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2025년</th><td>도하·베이징 WTA 1000 우승, 윔블던·US오픈 준우승(결승 상대 시비옹테크·사발렌카)</td><td>WTA 공식 경기 기록</td></tr><tr><th scope=\"row\">통산</th><td>커리어 최고 단식 3위(달성 날짜는 프로필에 표기 없음)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2026년</th><td>호주오픈 8강, 도하 32강 패(플리스코바), 퀸스클럽 8강, 윔블던 3회전(32강), US오픈 32강 패(포타포바), 이후 손목 부상으로 시즌 종료</td><td>WTA 공식 경기 기록·프로필</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/326384/-amanda-anisimova-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/players/326384/amanda-anisimova/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 경기 기록</a>(2026년 12월 16일 확인). 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p>",
+      "faq": [
+       {
+        "question": "아니시모바의 커리어 최고 순위는?",
+        "answer": "WTA 공식 프로필 표기 기준 단식 3위입니다. 프로필에는 달성 날짜가 적혀 있지 않습니다."
+       },
+       {
+        "question": "그랜드슬램 결승에 오른 적이 있나요?",
+        "answer": "2025년 윔블던(결승에서 시비옹테크에게 0-6, 0-6)과 US오픈(결승에서 사발렌카에게 3-6, 6-7)에서 준우승했습니다(WTA 공식 경기 기록)."
+       },
+       {
+        "question": "2026년 시즌은 어떻게 끝났나요?",
+        "answer": "WTA 공식 경기 기록상 2026년 US오픈 32강에서 포타포바에게 졌고, WTA 공식 프로필은 그 뒤 손목 부상으로 시즌을 마쳤다고 적고 있습니다."
+       }
+      ]
+     }
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/326384/-amanda-anisimova-",
+     "checkedAt": "2026-12-16",
+     "claims": [
+      "2001년 8월 31일생, 1.80m, 오른손잡이",
+      "2025 윔블던·US오픈 준우승",
+      "2019 보고타, 2022 멜버른, 2025 도하·베이징 우승",
+      "커리어 최고 3위(Career High 3, 날짜 표기 없음)",
+      "2023년 4월 마드리드 뒤 휴식",
+      "2026 호주오픈 8강, US오픈 뒤 손목 부상으로 시즌 종료"
+     ],
+     "limitations": "커리어 최고 3위의 달성 날짜는 프로필에 없어 적지 않음. 프로필 2026 요약의 \"London\" 8강은 경기 기록상 퀸스클럽 대회. 백핸드 유형은 확인하지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/326384/amanda-anisimova/record",
+     "checkedAt": "2026-12-16",
+     "claims": [
+      "2025 윔블던 결승 시비옹테크에게 0-6 0-6 패, 2025 US오픈 결승 사발렌카에게 3-6 7-6(3) 패",
+      "2025 도하(결승 오스타펜코)·베이징(결승 노스코바) 우승",
+      "2026 호주오픈 8강(페굴라에게 패)",
+      "2026 도하 32강(K. 플리스코바에게 패)",
+      "2026 퀸스클럽(런던) 8강(요비치에게 패)",
+      "2026 윔블던 32강(3회전)에서 키스에게 패",
+      "2026 US오픈 32강(A. 포타포바에게 패)"
+     ],
+     "limitations": "페이지가 매우 길어 앞부분 100,000자까지만 읽음. 2026 도하 경기 스코어는 기록 표기가 불완전해 적지 않음."
+    }
+   ],
+   "removedClaims": [
+    "출처 없는 플레이 스타일 평가와 수치",
+    "출생지 단정(공식 프로필 내 표기가 엇갈림)",
+    "날짜 없는 현재 순위",
+    "2026 윔블던 8강(실제로는 3회전 탈락, 프로필의 \"London\" 8강은 퀸스클럽)",
+    "2026 도하 4강(WTA 경기 기록상 32강에서 K. 플리스코바에게 패)",
+    "커리어 최고 3위 달성일 '2026년 1월 5일'(공식 프로필에 날짜 없음)",
+    "usopen.org 기사 인용(본문이 열리지 않아 결승 스코어 근거를 WTA 경기 기록으로 변경)"
+   ],
+   "notes": "Fix pass 2026-12-16 for review-wtaC requiredFixes: Doha 2026 corrected to R32 loss to K. Pliskova (WTA record page re-opened 2026-12-16); '2026-01-05' career-high date removed everywhere (longBio, oneLineSummary, whyNotable, table, FAQ); US Open final score now credited to the WTA match record; 2026 US Open R32 loss to Potapova and AO QF loss to Pegula added from the same record page. Per the caller's instruction, no new player-search-seo.ts key was added (reviewer's SEO-key fix intentionally NOT applied). Renders from src/data/players/new-30.ts. hexagonStats omitted. Existing backhand field 'Two-handed' still unverified - integrator may hide it."
+  },
+  {
+   "route": "/players/danielle-collins",
+   "readerQuestion": "다니엘 콜린스는 2026년 12월 현재 투어에서 뛰고 있나?",
+   "changes": [
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "danielle-collins",
+     "field": "careerStatus",
+     "newValue": "투어 휴식 중(2027년 복귀 예정, WTA 2026년 12월 11일 기사)"
+    },
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "danielle-collins",
+     "field": "longBio",
+     "newValue": "미국의 WTA 선수입니다. 1993년 12월 13일생, 키 1.78m, 오른손잡이이며 커리어 최고 7위(2022년 7월 11일)와 WTA 단식 4회 우승을 기록했습니다. 2025년 US오픈 이후 투어를 쉬었고, WTA가 2026년 12월 11일 전한 기사에 따르면 2027년 복귀 계획을 밝혔습니다."
+    },
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "danielle-collins",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "커리어 최고 7위(2022년 7월), WTA 단식 4회 우승의 미국 선수. 2026년 12월 2027년 복귀 계획 발표.",
+      "whyNotable": "<p>다니엘 콜린스(Danielle Collins)는 미국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/316925/danielle-collins\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1993년 12월 13일생, 키 1.78m의 오른손잡이이고, 커리어 최고 순위는 7위(2022년 7월 11일), WTA 단식 타이틀은 4회입니다.</p><p>콜린스는 2024년 2월 6일 WTA 기사에서 2024년을 마지막 시즌으로 삼겠다고 말했지만(<a href=\"https://www.wtatennis.com/news/3884449/collins-reflects-on-retirement-decision-ready-for-the-next-chapter\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>), 이후에도 투어에서 계속 뛰었습니다. <a href=\"https://www.wtatennis.com/news/4622539/collins-eyes-2027-return-with-passion-energy-and-a-little-bit-of-sass\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사(2026년 12월 11일)</a>에 따르면 콜린스는 2025년 US오픈을 마지막으로 허리 부상 회복 등을 위해 투어를 떠났고, 2026년 12월 인스타그램을 통해 2027년에 복귀하겠다고 밝혔습니다. 2026년 12월 16일 확인한 WTA 프로필에는 아직 ‘Inactive’(비활동) 표시가 남아 있습니다.</p>",
+      "playStyle": "<p>이 페이지는 콜린스의 기술을 점수나 수치로 평가하지 않습니다. <a href=\"https://www.wtatennis.com/players/316925/danielle-collins\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 기본 정보와 기록만 제공하고 스트로크 속도 같은 수치는 제시하지 않습니다.</p><h3>경기 영상 볼 때 기록할 것(편집부 정리)</h3><ul><li>서브 뒤 첫 공을 포핸드로 치는지 백핸드로 치는지</li><li>랠리 중 슬라이스나 높은 공으로 템포를 바꾸는 횟수</li><li>중요한 포인트(브레이크 포인트, 타이브레이크)에서 선택이 달라지는지</li></ul><p>이 목록은 관찰 방법의 제안이며, 선수 기술을 수치로 평가한 결과가 아닙니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"콜린스 주요 기록\" tabindex=\"0\"><table><caption>콜린스 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1993년 12월 13일</th><td>출생</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2022년 7월 11일</th><td>커리어 최고 단식 7위</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">통산</th><td>WTA 단식 타이틀 4회</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2024년 2월</th><td>2024년을 마지막 시즌으로 삼겠다고 밝힘(이후에도 계속 출전)</td><td>WTA 기사(2024년 2월 6일)</td></tr><tr><th scope=\"row\">2025년 US오픈 이후</th><td>허리 부상 회복 등으로 투어 휴식</td><td>WTA 기사(2026년 12월 11일)</td></tr><tr><th scope=\"row\">2026년 12월</th><td>2027년 복귀 계획 발표, 프로필은 12월 16일 기준 ‘Inactive’ 표시</td><td>WTA 기사, WTA 공식 프로필</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/316925/danielle-collins\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/3884449/collins-reflects-on-retirement-decision-ready-for-the-next-chapter\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사(2024년 2월 6일)</a>, <a href=\"https://www.wtatennis.com/news/4622539/collins-eyes-2027-return-with-passion-energy-and-a-little-bit-of-sass\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사(2026년 12월 11일)</a>. 개별 우승 대회 이름은 이번에 공식 자료로 다시 열어 보지 못해 표에 넣지 않았습니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 16일.</strong></p><p><a href=\"https://www.wtatennis.com/news/4622539/collins-eyes-2027-return-with-passion-energy-and-a-little-bit-of-sass\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사(2026년 12월 11일, WTA Staff)</a>에 따르면 콜린스는 2025년 US오픈 이후 경기에 나서지 않았고, 2026년 12월 인스타그램에서 2027년 투어 복귀 계획을 밝혔습니다. 기사는 복귀 대회나 날짜는 적지 않았습니다. <a href=\"https://www.wtatennis.com/players/316925/danielle-collins\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 12월 16일 확인 시점에 ‘Inactive’로 표시되어 있으므로, 첫 출전 대회는 WTA 공식 프로필과 대회 엔트리에서 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "콜린스는 은퇴했나요?",
+        "answer": "아닙니다. 2024년을 마지막 시즌으로 삼겠다고 말한 적이 있지만 이후에도 계속 뛰었고, 2025년 US오픈 뒤 투어를 쉬다가 2026년 12월 2027년 복귀 계획을 밝혔습니다(WTA 기사 2024년 2월 6일, 2026년 12월 11일)."
+       },
+       {
+        "question": "언제 복귀하나요?",
+        "answer": "WTA가 2026년 12월 11일 전한 기사에 따르면 2027년 복귀 계획을 밝혔습니다. 구체적인 대회와 날짜는 기사에 없으며, WTA 공식 프로필은 12월 16일 기준 아직 ‘Inactive’로 표시합니다."
+       },
+       {
+        "question": "커리어 최고 순위는 몇 위인가요?",
+        "answer": "2022년 7월 11일 기록한 단식 7위입니다(WTA 공식 프로필)."
+       },
+       {
+        "question": "WTA 단식 우승은 몇 번인가요?",
+        "answer": "WTA 공식 프로필 기준 4회입니다."
+       },
+       {
+        "question": "키와 주로 쓰는 손은요?",
+        "answer": "WTA 공식 프로필에 따르면 키 1.78m, 오른손잡이입니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "danielle-collins",
+     "field": "title",
+     "newValue": "다니엘 콜린스 프로필 | 커리어 최고 7위·2027년 복귀 계획"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "danielle-collins",
+     "field": "description",
+     "newValue": "다니엘 콜린스(Danielle Collins)의 WTA 공식 기록을 정리했습니다. 커리어 최고 7위(2022년 7월), WTA 단식 4회 우승, 2026년 12월 11일 WTA 기사로 전해진 2027년 복귀 계획을 날짜와 출처로 안내합니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "danielle-collins",
+     "field": "aliases",
+     "newValue": [
+      "다니엘 콜린스",
+      "콜린스",
+      "Danielle Collins",
+      "Collins"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "danielle-collins",
+     "field": "focus",
+     "newValue": "WTA 공식 기준 커리어 최고 7위, 단식 4회 우승, 2026년 12월 11일 WTA 기사의 2027년 복귀 계획"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/316925/danielle-collins",
+     "checkedAt": "2026-12-16",
+     "claims": [
+      "프로필 상단 'Inactive' 표시(2026-12-16 확인)",
+      "1993-12-13생, 1.78m, 오른손잡이",
+      "커리어 최고 7위(2022-07-11)",
+      "단식 타이틀 4회(Career Stats)"
+     ],
+     "limitations": "'Inactive' 표시의 사유는 설명하지 않음. 개별 우승 대회명은 이번에 공식 출처로 열지 못함."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/4622539/collins-eyes-2027-return-with-passion-energy-and-a-little-bit-of-sass",
+     "checkedAt": "2026-12-16",
+     "claims": [
+      "2026년 12월 11일 WTA Staff 기사",
+      "2025년 US오픈 이후 허리 부상 회복 등으로 투어를 떠남",
+      "인스타그램으로 2027년 복귀 계획을 밝힘"
+     ],
+     "limitations": "복귀 대회·날짜는 적혀 있지 않음. 기사 속 다른 개인 건강 사유는 본문에 옮기지 않음(최소 필요 원칙)."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/3884449/collins-reflects-on-retirement-decision-ready-for-the-next-chapter",
+     "checkedAt": "2026-12-16",
+     "claims": [
+      "2024년 2월 6일 기사: 콜린스가 2024년을 마지막 시즌으로 삼겠다고 말함"
+     ],
+     "limitations": "이후 계속 출전한 사실은 2026년 12월 11일 WTA 기사(이전 은퇴 계획을 번복)와 WTA 프로필 2025 기록으로 확인. 'collins-to-return-in-2025' WTA 기사는 열리지 않아 인용하지 않음."
+    }
+   ],
+   "removedClaims": [
+    "'2024년 마이애미·찰스턴 우승으로 커리어 후반기 전성기'(longBio, 공식 출처 미확인 — 사실 자체는 틀렸다고 판단한 것 아님)",
+    "SEO의 '2024 마이애미 오픈 우승', '2022 호주오픈 준우승', '투어 최고 수준의 다운더라인 백핸드', 'Danimal' 별칭(이번에 공식 출처 미확인)",
+    "detailedProfile 전체(현재형 '계속 활동 중' FAQ, 능력치 차트)",
+    "'공식 은퇴 발표를 확인하지 못했다'는 문장(WTA 2024년 2월 기사·2026년 12월 기사로 경위 확인 후 교체)",
+    "비공식 tennis.com 출처(공식 WTA 기사로 대체)"
+   ],
+   "notes": "Fix pass 2026-12-16 for review-status requiredFixes: opened WTA 'Collins eyes 2027 return' (2026-12-11) and added the 2027 return plan with date and source to recentForm, a new FAQ, whyNotable, table and the existing player-search-seo.ts entry (title/description/focus); careerStatus changed from 'WTA 프로필상 비활동' to a dated return-plan status; 2024 last-season statement confirmed via WTA article 2024-02-06 and added; 'no announcement found' sentence removed; '그를' phrasing removed. Health detail limited to the back injury the article names. Backhand field still unverified - integrator may hide it. hexagonStats omitted."
+  }
+ ]
+}

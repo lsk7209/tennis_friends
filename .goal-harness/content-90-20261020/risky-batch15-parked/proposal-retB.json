@@ -1,0 +1,1004 @@
+{
+  "author": "Risky batch 15 retired-players B author (executor)",
+  "createdAt": "2026-12-16T21:00:00+09:00",
+  "items": [
+    {
+      "route": "/players/serena-williams",
+      "readerQuestion": "세레나 윌리엄스는 어떤 기록을 남겼고, 2022년 투어를 떠난 뒤 2026년 복귀는 어떻게 진행됐나?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "serena-williams",
+          "field": "longBio",
+          "newValue": "미국의 WTA 선수입니다. 그랜드슬램 단식 23회 우승(오픈 시대 여자 최다), 통산 319주 WTA 랭킹 1위, 2012 런던 올림픽 단식 금메달을 기록했습니다. 2022년 8월 테니스에서 멀어지겠다고 밝히고 그해 US오픈 3회전을 끝으로 투어를 떠났다가, 2026년 6월 복식으로 투어에 복귀했습니다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "serena-williams",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "그랜드슬램 단식 23회 우승·WTA 랭킹 1위 319주, 2022년 투어를 떠났다가 2026년 복식으로 돌아온 미국 선수.",
+            "whyNotable": "<p>세레나 윌리엄스(Serena Williams)는 미국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/230234/serena-williams/\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1981년 9월 26일 미국 미시간주 새기노에서 태어났고, 키는 1.75m, 오른손잡이입니다. 2022년 US오픈 뒤 투어를 떠났지만 2026년 6월 복식으로 다시 코트에 섰기 때문에, 이 페이지는 은퇴 선수로 적지 않고 현재 랭킹도 적지 않습니다. 복귀 이후 흐름은 아래 ‘최근 흐름과 전망’에 날짜와 함께 정리했습니다.</p><p>WTA 공식 프로필과 2026년 4월 게시된 <a href=\"https://www.wtatennis.com/news/4487583/legend-bio-serena-williams\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 선수 소개 글</a>로 확인한 핵심 기록은 다음과 같습니다.</p><ul><li>그랜드슬램 우승 23회(단식): 호주오픈 7회(2003·2005·2007·2009·2010·2015·2017), 윔블던 7회(2002·2003·2009·2010·2012·2015·2016), US오픈 6회(1999·2002·2008·2012·2013·2014), 롤랑가로스 3회(2002·2013·2015). WTA는 이를 오픈 시대 여자 선수 최다로 적습니다.</li><li>2002년 20세에 처음 랭킹 1위에 올랐고 통산 319주 동안 1위를 지켰습니다. 그중 186주 연속 기록은 슈테피 그라프의 최장 연속 기록과 같습니다. 마지막 1위는 2017년 5월(35세 230일)로, WTA 역사상 최고령 1위입니다.</li><li>단식 타이틀 73개(WTA 파이널스 5회 포함), 단식 통산 858승 156패.</li><li>언니 <a href=\"/players/venus-williams\">비너스 윌리엄스</a>와 그랜드슬램 복식 14회 우승, 올림픽 복식 금메달 3개(2000·2008·2012).</li><li>2012 런던 올림픽 단식 금메달로 커리어 골든 슬램을 완성했습니다.</li></ul><p>이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "playStyle": "<p>세레나의 경기 방식을 점수로 매기지 않고, 공식 기사에 남은 숫자와 표현만 옮깁니다.</p><h3>서브: 대회 기록으로 남은 에이스</h3><p>호주 테니스협회(Tennis Australia)의 <a href=\"https://tennis.com.au/news/2012/07/08/serena-wins-fifth-wimbledon-title\" target=\"_blank\" rel=\"noopener noreferrer\">2012년 윔블던 결승 기사</a>에 따르면 세레나는 아그니에슈카 라드반스카와의 결승(6-1, 5-7, 6-2)에서 에이스 17개를 넣었고, 대회 전체로는 102개를 기록했습니다. 기사는 이것이 2010년 윔블던에서 자신이 세운 여자 그랜드슬램 기록 89개보다 14개 많다고 적었습니다. 이 숫자는 2012년 윔블던 한 대회의 기록입니다.</p><p>2026년 복귀 뒤에도 WTA는 <a href=\"https://www.wtatennis.com/news/4517543/serena-williams-to-play-with-karolina-muchova-in-berlin-could-meet-jessica-pegula-and-coco-gauff-in-semis\" target=\"_blank\" rel=\"noopener noreferrer\">6월 13일 기사</a>에서 퀸스 복식 경기의 마지막 서비스 게임을 두고, 연속 에이스 뒤 시속 113마일(약 182km) 서브로 경기를 끝냈다고 전했습니다. 이 숫자는 복식 한 경기의 한 포인트입니다.</p><h3>한 시즌의 지배력</h3><p>WTA 은퇴 선수 소개 글은 2013년 시즌을 78승 4패, 11개 우승으로 정리합니다. 결승 승률은 74.5%로 적혀 있습니다.</p><h3>영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>2012년 윔블던 결승에서 세레나가 에이스를 넣은 포인트는 듀스 코트와 애드 코트 중 어느 쪽이 많은가?</li><li>브레이크 포인트에 몰린 서비스 게임에서 첫 서브가 들어간 비율은 그 세트 전체와 비교해 어떤가?</li><li>2017년 호주오픈 결승처럼 같은 상대(비너스 윌리엄스)를 만났을 때, 랠리가 길어지기 전에 끝난 포인트는 몇 개인가?</li></ul><p>동호회 경기에 옮긴다면, 한 세트 동안 내 서브 게임에서 ‘첫 서브로 끝난 포인트’를 따로 세어 보는 방법이 있습니다. 세레나의 서브를 따라 하라는 뜻이 아니라, 서브가 득점에 얼마나 직접 연결되는지 기록해 보자는 제안입니다.</p>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"세레나 윌리엄스 연도별 주요 기록\" tabindex=\"0\"><table><caption>세레나 윌리엄스 연도별 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1999년</th><td>US오픈 단식 우승, 첫 그랜드슬램 단식 타이틀</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2000년</th><td>시드니 올림픽 복식 금메달(비너스 윌리엄스와)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2002년</th><td>롤랑가로스·윔블던·US오픈 우승, 20세에 처음 랭킹 1위</td><td>WTA 공식 프로필·은퇴 선수 소개 글</td></tr><tr><th scope=\"row\">2012년</th><td>윔블던 우승(대회 에이스 102개), 런던 올림픽 단식·복식 금메달</td><td>Tennis Australia 기사·WTA 공식 프로필</td></tr><tr><th scope=\"row\">2013년</th><td>78승 4패, 11개 우승</td><td>WTA 은퇴 선수 소개 글</td></tr><tr><th scope=\"row\">2017년 1월 28일</th><td>호주오픈 결승에서 비너스 윌리엄스를 6-4, 6-4로 이기고 23번째 그랜드슬램 단식 우승</td><td>USTA 기사</td></tr><tr><th scope=\"row\">2017년 5월</th><td>마지막으로 랭킹 1위(35세 230일, WTA 최고령 1위)</td><td>WTA 은퇴 선수 소개 글</td></tr><tr><th scope=\"row\">2022년 8월 9일</th><td>보그(Vogue) 기고로 ‘테니스에서 멀어지고 있다(evolving away from tennis)’고 발표</td><td>ITF 기사</td></tr><tr><th scope=\"row\">2022년 9월 2일</th><td>US오픈 3회전에서 아일라 톰리아노비치에게 5-7, 7-6(4), 1-6으로 패</td><td>올림픽 공식 사이트·WTA 기사</td></tr><tr><th scope=\"row\">2026년 6월</th><td>복식으로 투어 복귀(퀸스 1회전 승리)</td><td>호주오픈·LTA 기사</td></tr><tr><th scope=\"row\">2026년 6~9월</th><td>윔블던 단식 1회전 패, 신시내티·US오픈 복식 1회전 패</td><td>WTA 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/230234/serena-williams/\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/4487583/legend-bio-serena-williams\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 선수 소개 글</a>, <a href=\"https://tennis.com.au/news/2012/07/08/serena-wins-fifth-wimbledon-title\" target=\"_blank\" rel=\"noopener noreferrer\">Tennis Australia 2012 윔블던 결승 기사</a>, <a href=\"https://www.usta.com/en/home/pro/pro-media---news/serena-tops-venus-for-record-23rd-major-title.html\" target=\"_blank\" rel=\"noopener noreferrer\">USTA 2017 호주오픈 결승 기사</a>, <a href=\"https://www.world.tennis/en/news-and-media/articles/serena-i-m-here-to-tell-you-that-i-m-evolving-away-from-tennis/\" target=\"_blank\" rel=\"noopener noreferrer\">ITF 2022년 8월 기사</a>, <a href=\"https://olympics.com/en/news/serena-williams-2022-us-open-tennis-goodbye\" target=\"_blank\" rel=\"noopener noreferrer\">올림픽 공식 사이트 2022 US오픈 기사</a>, <a href=\"https://www.wtatennis.com/news/2776442/inspired-by-serena-tomljanovic-aims-to-dream-bigger\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2022 US오픈 3회전 기사</a>, <a href=\"https://ausopen.com/articles/news/serena-williams-confirms-comeback-tennis\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 2026년 6월 복귀 기사</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p><h3>2022년의 ‘은퇴’ 표현</h3><p><a href=\"https://www.world.tennis/en/news-and-media/articles/serena-i-m-here-to-tell-you-that-i-m-evolving-away-from-tennis/\" target=\"_blank\" rel=\"noopener noreferrer\">ITF 기사(2022년 8월 9일)</a>에 따르면 세레나는 보그 기고에서 “은퇴라는 말을 좋아한 적이 없다”며 “테니스에서 멀어져, 나에게 중요한 다른 일들로 나아가고 있다”고 썼습니다. 같은 글에서 벤처캐피털 회사 세레나 벤처스를 몇 해 전 조용히 시작했다고 밝혔습니다. 이 기고에는 마지막 대회 날짜가 적혀 있지 않았고, 실제 마지막 경기는 그해 US오픈 3회전이었습니다.</p>",
+            "signatureMatch": {
+              "title": "2017 호주오픈 결승 vs 비너스 윌리엄스",
+              "date": "2017년 1월 28일",
+              "description": "세레나가 언니 비너스 윌리엄스를 6-4, 6-4로 이기고 23번째 그랜드슬램 단식 타이틀을 딴 결승입니다. USTA 기사에 따르면 경기는 1시간 22분 걸렸고, 세레나는 이 대회에서 한 세트도 내주지 않았으며, 35세로 당시 메이저 단식을 우승한 최고령 여자 선수가 되었습니다. 이 우승으로 다시 랭킹 1위에 올랐습니다. ITF 기사는 당시 세레나가 임신 약 두 달이었다고 적었습니다. 영상을 볼 때는 두 세트에서 각각 브레이크가 나온 게임을 찾아, 그 게임의 첫 포인트가 어떻게 끝났는지 직접 적어 보세요. 이 항목은 독자가 기록할 내용이며 이 페이지가 계산한 값이 아닙니다.",
+              "sourceUrl": "https://www.usta.com/en/home/pro/pro-media---news/serena-tops-venus-for-record-23rd-major-title.html"
+            },
+            "fanAppeal": "<p>세레나의 마지막 단식 경기로 여겨졌던 2022년 US오픈 3회전은 기록으로도 남아 있습니다. <a href=\"https://olympics.com/en/news/serena-williams-2022-us-open-tennis-goodbye\" target=\"_blank\" rel=\"noopener noreferrer\">올림픽 공식 사이트 기사</a>에 따르면 2022년 9월 2일(현지) 아서 애시 스타디움에서 <a href=\"/players/ajla-tomljanovic\">아일라 톰리아노비치</a>에게 5-7, 7-6(4), 1-6으로 졌고, 경기 시간은 3시간 5분이었습니다. <a href=\"https://www.wtatennis.com/news/2776442/inspired-by-serena-tomljanovic-aims-to-dream-bigger\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>는 이 경기가 세레나가 US오픈에서 치른 가장 긴 경기였다고 적었습니다. 세레나는 경기 뒤 “즐거운 여정이었다(It's been a fun ride)”고 말했습니다.</p><p>세레나와 결승에서 만난 선수들의 프로필도 함께 보면 흐름을 이해하기 쉽습니다: <a href=\"/players/venus-williams\">비너스 윌리엄스</a>(2017 호주오픈), <a href=\"/players/garbine-muguruza\">가르비녜 무구루사</a>(2015 윔블던 우승·2016 롤랑가로스 준우승), <a href=\"/players/simona-halep\">시모나 할렙</a>(2019 윔블던 준우승).</p><h3>관전 기록표 예시(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"세레나 윌리엄스 경기 관전 기록표\" tabindex=\"0\"><table><caption>세레나 윌리엄스 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">에이스</th><td>세트마다 에이스 수와 나온 코트(듀스·애드)</td><td>“1세트 에이스 4, 애드 코트 3”</td></tr><tr><th scope=\"row\">첫 서브 득점</th><td>첫 서브가 들어간 포인트 중 이긴 포인트 수</td><td>“10개 중 8개”</td></tr><tr><th scope=\"row\">위기 관리</th><td>브레이크 포인트를 막은 횟수와 방법(서브·랠리)</td><td>“3번 중 2번 서브로”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다.</p>",
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 16일. 2026년 경기는 복식 위주이며, 이 페이지는 현재 랭킹을 적지 않습니다.</strong></p><p><a href=\"https://ausopen.com/articles/news/serena-williams-confirms-comeback-tennis\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 기사(2026년 6월 2일)</a>에 따르면 세레나는 2026년 6월 1일 소셜미디어로 복귀를 확인했고, 2022년 9월 이후 첫 공식 경기를 퀸스 클럽 대회 복식으로 치르기로 했습니다. 같은 기사는 세레나가 2026년 2월 ITIA(국제테니스청렴기구) 도핑 검사 대상 선수 명단에 공식 복귀했다고 적었습니다.</p><ul><li>퀸스(6월): 빅토리아 음보코와 복식 1회전에서 에린 라우틀리프·니콜 멜리차르마르티네스 조를 7-6(2), 6-2로 이겼습니다(<a href=\"https://www.lta.org.uk/fan-zone/hsbc-championships/news/hsbc-championships-2026-serena-williams-secures-comeback-victory-with-victoria-mboko-in-womens-doubles\" target=\"_blank\" rel=\"noopener noreferrer\">LTA 기사, 2026년 6월 9일</a>). <a href=\"https://www.wtatennis.com/news/4517543/serena-williams-to-play-with-karolina-muchova-in-berlin-could-meet-jessica-pegula-and-coco-gauff-in-semis\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>에 따르면 음보코가 다음 날 단식에서 무릎을 다쳐 조는 기권했습니다.</li><li>베를린(6월): WTA는 <a href=\"/players/karolina-muchova\">카롤리나 무호바</a>와 복식 조로 출전한다고 전했습니다. 이 페이지는 베를린 경기 결과를 공식 자료로 확인하지 못해 적지 않습니다.</li><li>윔블던(6~7월): 단식 1회전에서 마야 조인트에게 3-6, 7-6(6), 3-6으로 졌습니다. 약 4년 만의 단식 경기였고, 1세트 후반 무릎을 다쳐 비너스와의 복식에서 기권했습니다(<a href=\"https://www.wtatennis.com/news/4530683\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사, 2026년 7월 4일</a>).</li><li>신시내티(8월): 비너스와 복식 1회전에서 마르타 코스튜크·페이턴 스턴스 조에 졌습니다(<a href=\"https://www.wtatennis.com/news/4570897/serena-venus-to-face-chan-joint-in-us-open-doubles-first-round\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사, 2026년 9월 2일</a>).</li><li>US오픈(9월): 비너스와 복식 1회전에서 잔하오칭·마야 조인트 조에 세 세트 끝에 졌습니다(<a href=\"https://www.wtatennis.com/news/4572343/hao-ching-chan-maya-joint-spoil-venus-and-serena-williams-us-open-doubles-return-in-classic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사, 2026년 9월 5일</a>).</li></ul><p>2026년 12월 16일 기준으로, 이 페이지가 확인한 WTA·호주오픈 공식 자료에서는 세레나의 2027년 출전 일정 발표를 찾지 못했습니다. 다음 출전 여부는 <a href=\"https://www.wtatennis.com/players/230234/serena-williams/\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에서 직접 확인하세요.</p>",
+            "faq": [
+              {
+                "question": "세레나 윌리엄스는 은퇴했나요?",
+                "answer": "2022년 8월 보그 기고에서 테니스에서 멀어지겠다고 밝히고 그해 US오픈 3회전을 마지막으로 투어를 떠났습니다. 그러나 2026년 6월 복식으로 복귀해 퀸스, 윔블던, 신시내티, US오픈에 나섰습니다. 2026년 12월 16일 확인한 WTA·호주오픈 공식 자료에는 2027년 출전 일정 발표가 없었습니다."
+              },
+              {
+                "question": "그랜드슬램 단식은 몇 번 우승했나요?",
+                "answer": "23회입니다. 호주오픈 7회, 윔블던 7회, US오픈 6회, 롤랑가로스 3회이며, WTA는 이를 오픈 시대 여자 선수 최다로 적습니다. 마지막 단식 우승은 2017년 호주오픈입니다."
+              },
+              {
+                "question": "세계 1위였던 기간은 얼마나 되나요?",
+                "answer": "WTA에 따르면 2002년 처음 1위에 올라 통산 319주 동안 지켰고, 그중 186주는 연속 기록입니다. 마지막 1위는 2017년 5월로, 35세 230일이었습니다."
+              },
+              {
+                "question": "올림픽 메달은 몇 개인가요?",
+                "answer": "금메달 4개입니다. 2012년 런던 올림픽 단식 금메달, 그리고 비너스 윌리엄스와 함께 딴 2000·2008·2012년 복식 금메달입니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "serena-williams",
+          "field": "title",
+          "newValue": "세레나 윌리엄스 프로필 | 그랜드슬램 단식 23회·랭킹 1위 319주·2026 복귀"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "serena-williams",
+          "field": "description",
+          "newValue": "세레나 윌리엄스(Serena Williams) WTA 프로필. 그랜드슬램 단식 23회 우승, 통산 319주 랭킹 1위, 2022 US오픈 고별전과 2026년 복식 복귀 기록을 WTA·대회 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "serena-williams",
+          "field": "aliases",
+          "newValue": [
+            "세레나 윌리엄스",
+            "세레나",
+            "Serena Williams",
+            "Serena",
+            "윌리엄스 자매"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "serena-williams",
+          "field": "focus",
+          "newValue": "그랜드슬램 단식 23회와 319주 랭킹 1위, 2017 호주오픈 결승, 2022 US오픈 고별전, 날짜를 밝힌 2026년 복귀 경기"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/230234/serena-williams/",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "Born Sep 26, 1981, Saginaw, Michigan; Height 1.75m; Plays Right-handed",
+            "319 weeks at No.1, including 186 consecutive weeks",
+            "oldest No.1 in WTA history",
+            "73 singles titles",
+            "23-time Grand Slam singles champion ... the most wins by any woman in the Open Era",
+            "Olympic gold: singles 2012; doubles 2000, 2008, 2012"
+          ],
+          "limitations": "프로필은 백핸드 종류를 표기하지 않는다. 상태는 'Inactive'로 표시되나 2026년 복식 복귀 기사와 함께 읽어야 한다."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4487583/legend-bio-serena-williams",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "78-4 record with 11 titles in 2013",
+            "won the 2017 Australian Open while pregnant"
+          ],
+          "limitations": "2026년 4월 게시된 은퇴 선수 소개 글로, 2026년 6월 복귀 이전 시점의 서술이다."
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/serena-i-m-here-to-tell-you-that-i-m-evolving-away-from-tennis/",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "evolving away from tennis",
+            "never liked the word retirement",
+            "Serena Ventures"
+          ],
+          "limitations": "2022년 8월 9일 기사. 보그 에세이 내용을 인용한 것이며 공식 은퇴 발표 문서는 아니다."
+        },
+        {
+          "official": true,
+          "url": "https://olympics.com/en/news/serena-williams-2022-us-open-tennis-goodbye",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "lost to Ajla Tomljanovic 7-5, 6-7(4), 6-1",
+            "Friday 2 September 2022, US Open third round, Arthur Ashe Stadium",
+            "It's been a fun ride"
+          ],
+          "limitations": "올림픽 공식 사이트 기사로 경기 기록은 대회 공식 기록과 교차 확인하지 않았다."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/2776442/inspired-by-serena-tomljanovic-aims-to-dream-bigger",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "the longest match Williams would ever play at the US Open",
+            "3 hours, 5 minutes"
+          ],
+          "limitations": "투어 기사(2022년 9월 3일)."
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/pro/pro-media---news/serena-tops-venus-for-record-23rd-major-title.html",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "defeated Venus 6-4, 6-4",
+            "1 hour, 22 minutes",
+            "oldest woman to win a major",
+            "did not drop a set"
+          ],
+          "limitations": "USTA 기사 시점(2017년 1월) 기준 '최고령'이며, 이후 기록 변동은 확인하지 않았다."
+        },
+        {
+          "official": true,
+          "url": "https://tennis.com.au/news/2012/07/08/serena-wins-fifth-wimbledon-title",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "defeated Agnieszka Radwanska 6-1, 5-7, 6-2",
+            "17 aces in the final",
+            "102 aces"
+          ],
+          "limitations": "테니스 오스트레일리아 기사(2012년 7월 8일)."
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/articles/news/serena-williams-confirms-comeback-tennis",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "confirmed her comeback on social media",
+            "reinstated into the ITIA testing pool",
+            "first match since September 2022"
+          ],
+          "limitations": "2026년 6월 2일 기사."
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/fan-zone/hsbc-championships/news/hsbc-championships-2026-serena-williams-secures-comeback-victory-with-victoria-mboko-in-womens-doubles",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "Williams and Mboko won 7-6(2), 6-2"
+          ],
+          "limitations": "영국테니스협회(LTA) 대회 기사."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4517543/serena-williams-to-play-with-karolina-muchova-in-berlin-could-meet-jessica-pegula-and-coco-gauff-in-semis",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "back-to-back aces",
+            "113 mph",
+            "Muchova"
+          ],
+          "limitations": "2026년 6월 13일 기사."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4530683",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "Maya Joint 6-3, 6-7(6), 6-3",
+            "withdraw from Wimbledon doubles"
+          ],
+          "limitations": "2026년 7월 4일 기사."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4570897/serena-venus-to-face-chan-joint-in-us-open-doubles-first-round",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "fell 6-2, 1-6, [10-8] in the first round to Marta Kostyuk and Peyton Stearns"
+          ],
+          "limitations": "신시내티 경기 날짜는 기사에 '3주 전'으로만 나와 월(8월)만 적었다."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4572343/hao-ching-chan-maya-joint-spoil-venus-and-serena-williams-us-open-doubles-return-in-classic",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "Chan, Joint spoil Venus and Serena's US Open doubles return"
+          ],
+          "limitations": "2026년 9월 5일 기사."
+        }
+      ],
+      "removedClaims": [
+        "'GOAT'·'역사상 최고' 등 공식 근거 없는 최상급 표현",
+        "'오픈시대 남녀 통틀어 최다 23회' (부정확·남자 기록과 혼동, WTA 표현 '오픈 시대 여자 최다'로 교체)",
+        "'역사상 가장 강력한 서브' 류 평가와 수치 능력치",
+        "'임신 8주 차' (ITF 기사는 약 두 달로 기술)",
+        "'사업가이자 투자자로 활발히 활동 중' (현재형 근거 없음)",
+        "아버지의 혹독한 훈련 서사(출처 없음)",
+        "hexagonStats 전체"
+      ],
+      "notes": "렌더 경로: 정적 폴더가 없어 src/app/players/[slug]/page.tsx가 렌더한다. 이 슬러그는 male.ts·new-30.ts·scheduled-20.ts·legacy-redirects.json에 없고 female.ts에만 있으므로(PLAYERS_DB는 MALE→FEMALE→NEW_30→SCHEDULED_20 얕은 스프레드) 변경은 female.ts에만 한다. detailedProfile은 객체 전체를 newValue로 교체하며 hexagonStats는 의도적으로 뺐다(기존 수치 능력치는 공식 근거가 없고, 키가 있으면 차트가 그려진다). player-search-seo.ts에는 이 슬러그 항목이 없었다. PLAYER_SEARCH_SEO가 Record<slug,{title,description,aliases,focus}> 구조라 추가가 사소해서 새 항목(4개 필드)을 제안한다. 통합 담당이 원치 않으면 이 4개 변경만 빼도 나머지는 독립적으로 적용된다. 스마트 태그 참고: getSmartTags는 HTML을 지우지 않고 소문자 비교하므로, WTA 공식 링크 주소에 든 'legend'(legends 프로필·legend-bio 기사) 때문에 Veteran 태그가 붙을 수 있다. 은퇴·고참 선수라 사실과 어긋나지 않지만 원치 않으면 렌더러 쪽 처리가 필요하다(본문 텍스트에는 '레전드' 표현을 쓰지 않았다). careerStatus는 넣지 않았다. 브리프는 은퇴 선수로 가정했지만 공식 자료(호주오픈 2026-06-02, WTA 2026-07-04·09-02·09-05)로 2026년 6월 복식 복귀와 윔블던 단식 출전이 확인되어 '은퇴'로 표기하면 사실과 다르다. 프로필 상자는 careerStatus가 없으면 '현역 선수'를 보이는데, 통합 담당이 원하면 '2026년 6월 복귀' 같은 값을 따로 정할 수 있다. 현재 랭킹은 적지 않았다. 백핸드(Two-handed)는 공식 출처에서 확인하지 못해 기존 값을 유지했다. 출생일·키·오른손잡이는 WTA 프로필로 확인. 2027년 일정은 공식 발표를 찾지 못했다고만 적었다."
+    },
+    {
+      "route": "/players/simona-halep",
+      "readerQuestion": "시모나 할렙은 어떤 우승과 1위 기록을 남겼고, 도핑 징계 감경과 2025년 은퇴는 어떻게 이어졌나?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "simona-halep",
+          "field": "careerStatus",
+          "newValue": "은퇴 (2025년 2월, 트란실바니아 오픈)"
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "simona-halep",
+          "field": "longBio",
+          "newValue": "루마니아의 전 WTA 선수입니다. 2018 롤랑가로스와 2019 윔블던에서 단식 우승했고, 2017년 10월 9일 WTA 랭킹 1위에 올라 통산 64주를 지켰습니다. 도핑 징계가 2024년 3월 9개월로 줄어 복귀했으나, 2025년 2월 트란실바니아 오픈 1회전 패배 뒤 은퇴했습니다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "simona-halep",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2018 롤랑가로스·2019 윔블던 우승, WTA 랭킹 1위 64주, 2025년 2월 은퇴한 루마니아 선수.",
+            "whyNotable": "<p>시모나 할렙(Simona Halep)은 루마니아의 전 WTA 선수입니다. <a href=\"https://www.wtatennis.com/legends/314320/simona-halep\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1991년 9월 27일 루마니아 콘스탄차에서 태어났고, 키는 1.68m, 오른손잡이입니다. 2026년 12월 확인한 이 프로필은 은퇴(Retired) 선수로 표시합니다. 은퇴 선수이므로 이 페이지는 현재 랭킹을 적지 않습니다.</p><p>WTA 공식 프로필과 2026년 4월 게시된 <a href=\"https://www.wtatennis.com/news/4487587/legend-bio-simona-halep\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 선수 소개 글</a>로 확인한 핵심 기록은 다음과 같습니다.</p><ul><li>그랜드슬램 우승 2회(단식): 2018 롤랑가로스(결승 <a href=\"/players/sloane-stephens\">슬론 스티븐스</a>), 2019 윔블던(결승 <a href=\"/players/serena-williams\">세레나 윌리엄스</a>). WTA는 할렙을 버지니아 루지치(1978 롤랑가로스)에 이어 메이저를 우승한 두 번째 루마니아 여자 선수로, 윔블던 단식을 우승한 첫 루마니아 선수로 적었습니다.</li><li>메이저 결승에서 세 번 졌습니다: 2014 롤랑가로스(<a href=\"/players/maria-sharapova\">마리아 샤라포바</a>), 2017 롤랑가로스(<a href=\"/players/jelena-ostapenko\">옐레나 오스타펜코</a>), 2018 호주오픈(<a href=\"/players/caroline-wozniacki\">캐롤라인 보즈니아키</a>).</li><li>2017년 10월 9일 처음 랭킹 1위에 올라 통산 64주 동안 지켰고, 2017·2018년을 1위로 마쳤습니다.</li><li>단식 타이틀 24개(WTA 1000 9개 포함), 단식 통산 580승 243패.</li></ul><p>이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "playStyle": "<p>할렙의 경기 방식을 점수로 매기지 않고, WTA 공식 자료의 표현과 대회 기록을 옮깁니다.</p><h3>WTA가 짚은 강점: 백핸드와 방향 전환</h3><p>WTA는 2021년 12월 게시한 <a href=\"https://wtatennis.com/news/2404733/topcourt-simona-halep-on-how-to-play-more-intelligent-tennis\" target=\"_blank\" rel=\"noopener noreferrer\">할렙의 온라인 강습 소개 글</a>에서 백핸드와 백핸드 슬라이스를 할렙의 가장 강한 샷으로 꼽고, 백핸드 쪽에서 방향을 바꿔 위너를 만드는 능력을 상대가 두려워한다고 적었습니다. 같은 글은 할렙이 투어의 많은 상대만큼 큰 힘을 갖고 있지는 않다고 보고, 강습의 첫 연습을 움직임과 정확도로, 두 번째를 샷 뒤의 회복과 위치 잡기로 구성했다고 소개합니다. 이는 강습 홍보 글의 설명이며 경기 기록 분석이 아닙니다.</p><h3>숫자로 남은 한 경기: 2019 윔블던 결승</h3><p><a href=\"https://www.wtatennis.com/news/1446826/i-wanted-this-badly-simona-halep-stuns-serena-williams-for-wimbledon-2019-title\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 결승 기사</a>에 따르면 할렙은 세레나 윌리엄스를 6-2, 6-2로 이긴 56분 동안 범실(unforced error)이 3개였고 세레나는 26개였습니다. 할렙의 위너는 13개였습니다. <a href=\"https://www.usta.com/en/home/pro/pro-media---news/serena-williams-drops-wimbledon-final-to--perfect--simona-halep.html\" target=\"_blank\" rel=\"noopener noreferrer\">USTA 기사</a>도 같은 점수와 시간을 전하며, 할렙이 커리어에서 이보다 좋은 경기를 한 적이 “없다”고 말했다고 적었습니다. 이 수치는 결승 한 경기의 기록입니다.</p><h3>영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>2019 윔블던 결승 1세트에서 할렙이 백핸드로 방향을 바꾼 공은 몇 번이고, 그 포인트는 어떻게 끝났는가?</li><li>2018 롤랑가로스 결승에서 한 세트와 한 브레이크를 뒤진 뒤 따낸 네 게임 동안, 상대 서비스를 받은 첫 리턴은 주로 어디로 갔는가?</li><li>백핸드 슬라이스를 쓴 다음 공에서 할렙은 코트 중앙으로 돌아왔는가, 바로 다음 샷을 쳤는가?</li></ul><p>동호회 경기에 옮긴다면, 한 세트 동안 내 범실을 포핸드·백핸드로 나눠 세어 보는 방법이 있습니다. 할렙의 결승 범실 3개라는 숫자를 목표로 삼으라는 뜻이 아니라, 어느 쪽에서 실수가 나오는지 알면 연습 순서를 정하기 쉽다는 제안입니다.</p>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"시모나 할렙 연도별 주요 기록\" tabindex=\"0\"><table><caption>시모나 할렙 연도별 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2013년</th><td>한 해에 첫 6개 타이틀, WTA 기량발전상</td><td>WTA 은퇴 선수 소개 글</td></tr><tr><th scope=\"row\">2014년</th><td>롤랑가로스 준우승(마리아 샤라포바에게 패), WTA 파이널스 준우승</td><td>WTA 은퇴 선수 소개 글</td></tr><tr><th scope=\"row\">2017년 10월 9일</th><td>처음 랭킹 1위, 그해를 1위로 마침</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2018년 1월</th><td>호주오픈 준우승(캐롤라인 보즈니아키에게 6-7(2), 6-3, 4-6 패)</td><td>호주오픈 공식 분석 기사</td></tr><tr><th scope=\"row\">2018년 6월 9일</th><td>롤랑가로스 우승(슬론 스티븐스에게 3-6, 6-4, 6-1 승)</td><td>롤랑가로스 공식 기사</td></tr><tr><th scope=\"row\">2019년 7월 13일</th><td>윔블던 우승(세레나 윌리엄스에게 6-2, 6-2 승, 56분)</td><td>WTA·USTA 기사</td></tr><tr><th scope=\"row\">2022년 10월 7일</th><td>도핑 관련 잠정 자격정지 시작</td><td>WTA 2024년 3월 기사</td></tr><tr><th scope=\"row\">2024년 3월 5일</th><td>스포츠중재재판소(CAS)가 4년 징계를 9개월로 줄여 즉시 복귀 가능</td><td>ITIA 발표·WTA 기사</td></tr><tr><th scope=\"row\">2024년 3월</th><td>마이애미 오픈으로 복귀, 1회전에서 파울라 바도사에게 패</td><td>WTA 2025년 2월 기사</td></tr><tr><th scope=\"row\">2025년 2월 4일</th><td>트란실바니아 오픈 1회전에서 루치아 브론체티에게 1-6, 1-6 패, 마지막 경기</td><td>WTA 2025년 2월 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/legends/314320/simona-halep\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/4487587/legend-bio-simona-halep\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 선수 소개 글</a>, <a href=\"https://ausopen.com/node/70981\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 2018 결승 분석 기사</a>, <a href=\"https://www.rolandgarros.com/en-us/article/roland-garros-2018-simona-halep-beats-sloane-stephens-to-win-womens-singles-title\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 2018 결승 기사</a>, <a href=\"https://www.wtatennis.com/news/1446826/i-wanted-this-badly-simona-halep-stuns-serena-williams-for-wimbledon-2019-title\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2019 윔블던 결승 기사</a>, <a href=\"https://www.wtatennis.com/news/3923026/halep-eligible-to-resume-tennis-career-with-immediate-effect\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2024년 3월 기사</a>, <a href=\"https://itia.tennis/news/sanctions/court-of-arbitration-for-sport-partially-upholds-simona-halep-appeal/\" target=\"_blank\" rel=\"noopener noreferrer\">ITIA 2024년 3월 5일 발표</a>, <a href=\"https://www.wtatennis.com/news/4210858/halep-xxx\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2025년 2월 5일 기사</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p><h3>도핑 징계와 감경: 공식 발표 그대로</h3><p><a href=\"https://www.wtatennis.com/news/4210858/halep-xxx\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2025년 2월 기사</a>에 따르면 할렙은 2022년 US오픈 도핑 검사에서 록사두스타트(roxadustat) 양성 판정을 받았고, 알고 사용한 적은 없다고 부인했습니다. <a href=\"https://itia.tennis/news/sanctions/court-of-arbitration-for-sport-partially-upholds-simona-halep-appeal/\" target=\"_blank\" rel=\"noopener noreferrer\">ITIA(국제테니스청렴기구) 발표</a>에 따르면 독립 재판소가 2023년 9월 4년 자격정지를 내렸고, 2024년 3월 5일 CAS가 할렙의 항소를 일부 받아들여 징계를 9개월로 줄였습니다. <a href=\"https://www.wtatennis.com/news/3923026/halep-eligible-to-resume-tennis-career-with-immediate-effect\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사(2024년 3월 5일)</a>는 CAS가 금지 약물이 오염된 보충제를 통해 들어왔고 위반이 의도적이지 않았다고 판단했으며, 생체여권(ABP) 관련 혐의는 기각했다고 전했습니다. 잠정 자격정지는 2022년 10월 7일 시작됐습니다. WTA는 이 공백이 19개월이었고 은퇴를 앞당겼을 것이라고 적었습니다.</p>",
+            "signatureMatch": {
+              "title": "2019 윔블던 결승 vs 세레나 윌리엄스",
+              "date": "2019년 7월 13일",
+              "description": "할렙이 세레나 윌리엄스를 6-2, 6-2로 이기고 첫 윔블던 타이틀이자 두 번째 그랜드슬램 단식 타이틀을 딴 결승입니다. WTA 기사에 따르면 경기는 56분 걸렸고, 할렙의 범실은 3개, 세레나는 26개였습니다. 할렙은 루마니아 선수 최초의 윔블던 단식 챔피언이 되었습니다. 할렙은 “공격적이어야 하고, 모든 공에 100%를 쏟아야 한다는 것을 알았다”고 말했습니다. 영상을 볼 때는 1세트 첫 네 게임에서 할렙의 첫 리턴이 어디로 갔는지 직접 적어 보세요. 이 항목은 독자가 기록할 내용이며 이 페이지가 계산한 값이 아닙니다.",
+              "sourceUrl": "https://www.wtatennis.com/news/1446826/i-wanted-this-badly-simona-halep-stuns-serena-williams-for-wimbledon-2019-title"
+            },
+            "fanAppeal": "<p>할렙의 마지막 공식 경기는 고국 루마니아에서 열렸습니다. <a href=\"https://www.wtatennis.com/news/4211103/wta-pays-tribute-to-simona-halep-as-former-no-1-calls-time-on-career\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 헌정 보도(2025년 2월 5일)</a>에 따르면 할렙은 클루지나포카의 트란실바니아 오픈에 와일드카드로 출전해 1회전에서 루치아 브론체티에게 1-6, 1-6으로 진 직후 은퇴를 발표했습니다. WTA는 할렙이 단식 통산 580승 243패를 기록했고 그중 톱10 상대 승리가 44번이었다고 적었습니다.</p><p><a href=\"https://www.wtatennis.com/news/4210858/halep-xxx\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>에 따르면 할렙은 은퇴 이유로 “몸이 예전 수준으로 돌아가는 데 필요한 노력을 더는 견디지 못한다”고 말했고, 연골 파열이 있는 무릎 문제를 언급했습니다. 이 페이지는 부상의 진단이나 치료를 다루지 않습니다.</p><p>할렙과 메이저 결승에서 만난 선수들의 프로필도 함께 보면 흐름을 이해하기 쉽습니다: <a href=\"/players/maria-sharapova\">마리아 샤라포바</a>(2014 롤랑가로스), <a href=\"/players/jelena-ostapenko\">옐레나 오스타펜코</a>(2017 롤랑가로스), <a href=\"/players/caroline-wozniacki\">캐롤라인 보즈니아키</a>(2018 호주오픈), <a href=\"/players/sloane-stephens\">슬론 스티븐스</a>(2018 롤랑가로스), <a href=\"/players/serena-williams\">세레나 윌리엄스</a>(2019 윔블던).</p><h3>관전 기록표 예시(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"시모나 할렙 경기 관전 기록표\" tabindex=\"0\"><table><caption>시모나 할렙 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">범실</th><td>세트마다 두 선수의 범실 수</td><td>“1세트 범실 2 대 11”</td></tr><tr><th scope=\"row\">백핸드 방향 전환</th><td>크로스 랠리 중 다운더라인으로 바꾼 백핸드 수와 결과</td><td>“5회 중 3득점”</td></tr><tr><th scope=\"row\">슬라이스 뒤 회복</th><td>슬라이스 다음 공을 칠 때 위치(중앙·사이드)</td><td>“중앙 복귀 4/6”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다.</p>",
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 16일. 할렙은 은퇴 선수이며 현재 랭킹은 없습니다.</strong></p><p>마지막 공식 경기는 2025년 2월 4일 트란실바니아 오픈 1회전입니다. 2026년 12월 확인한 <a href=\"https://www.wtatennis.com/legends/314320/simona-halep\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 은퇴 선수로 표시하고, 경력이 2025년 클루지나포카에서 마무리됐다고 적습니다.</p><p><a href=\"https://www.wtatennis.com/news/4519174/an-event-full-of-emotion-halep-and-friends-celebrate-career-in-sold-out-send-off\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사(2026년 6월 14일)</a>에 따르면 할렙은 2026년 6월 클루지나포카에서 약 1만 명이 찾은 은퇴 기념 이벤트 경기를 치렀습니다. 롤랑가로스와 윔블던 우승을 기념해 코트 절반은 주황색, 절반은 초록색으로 꾸몄고, 엘리나 스비톨리나, 가엘 몽피스, 오랜 코치 대런 케이힐 등이 함께했습니다. 이 경기는 공식 투어 경기가 아니며, 복귀에 관한 공식 발표는 확인되지 않았습니다.</p>",
+            "faq": [
+              {
+                "question": "할렙은 언제 은퇴했나요?",
+                "answer": "2025년 2월 4일 루마니아 클루지나포카의 트란실바니아 오픈 1회전에서 루치아 브론체티에게 1-6, 1-6으로 진 뒤 은퇴를 발표했습니다. 2026년 12월 확인한 WTA 공식 프로필도 은퇴 선수로 표시합니다."
+              },
+              {
+                "question": "그랜드슬램은 몇 번 우승했나요?",
+                "answer": "단식 2회입니다. 2018년 롤랑가로스(결승 슬론 스티븐스 상대 3-6, 6-4, 6-1)와 2019년 윔블던(결승 세레나 윌리엄스 상대 6-2, 6-2)입니다. 2014·2017 롤랑가로스와 2018 호주오픈에서는 준우승했습니다."
+              },
+              {
+                "question": "도핑 징계는 어떻게 끝났나요?",
+                "answer": "2022년 US오픈 검사에서 록사두스타트 양성 판정을 받아 2022년 10월 7일부터 잠정 자격정지 상태였고, 2023년 9월 독립 재판소가 4년 징계를 내렸습니다. 2024년 3월 5일 스포츠중재재판소(CAS)가 오염된 보충제를 통한 비의도적 위반으로 보고 징계를 9개월로 줄여 즉시 복귀할 수 있게 됐습니다. 할렙은 고의로 금지 약물을 쓴 적이 없다고 밝혀 왔습니다."
+              },
+              {
+                "question": "세계 1위였던 기간은 얼마나 되나요?",
+                "answer": "WTA에 따르면 2017년 10월 9일 처음 1위에 올라 통산 64주 동안 지켰고, 2017년과 2018년 시즌을 1위로 마쳤습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "simona-halep",
+          "field": "title",
+          "newValue": "시모나 할렙 프로필 | 롤랑가로스·윔블던 우승·랭킹 1위 64주·2025 은퇴"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "simona-halep",
+          "field": "description",
+          "newValue": "시모나 할렙(Simona Halep) WTA 프로필. 2018 롤랑가로스·2019 윔블던 우승, 통산 64주 랭킹 1위, CAS 징계 감경과 복귀, 2025년 2월 클루지 은퇴를 WTA·대회·ITIA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "simona-halep",
+          "field": "aliases",
+          "newValue": [
+            "시모나 할렙",
+            "할렙",
+            "Simona Halep",
+            "Halep"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "simona-halep",
+          "field": "focus",
+          "newValue": "2018 롤랑가로스 역전 우승과 2019 윔블던 결승, 64주 랭킹 1위, 징계 감경 이후의 복귀와 2025년 은퇴"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/legends/314320/simona-halep",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "Retired",
+            "Born Sep 27, 1991, Constanta; Height 1.68m; Plays Right-handed",
+            "No.1 on Oct 9, 2017",
+            "24 singles titles"
+          ],
+          "limitations": "백핸드 종류를 표기하지 않는다."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4487587/legend-bio-simona-halep",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "64 weeks at No.1",
+            "year-end No.1 in 2017 and 2018",
+            "580-243",
+            "second Romanian woman to win a major after Virginia Ruzici",
+            "first six titles in 2013"
+          ],
+          "limitations": "상금 순위 서술은 헌사 기사와 달라(5위/3위) 쓰지 않았다."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4211103/wta-pays-tribute-to-simona-halep-as-former-no-1-calls-time-on-career",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "Transylvania Open in Cluj",
+            "lost to Lucia Bronzetti 6-1, 6-1",
+            "44 wins over Top 10 opponents"
+          ],
+          "limitations": "2025년 2월 5일 기사."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4210858/halep-xxx",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "My body can no longer sustain",
+            "roxadustat",
+            "returned at Miami in March 2024"
+          ],
+          "limitations": "2025년 2월 5일 기사. URL 슬러그가 'halep-xxx'로 되어 있으나 WTA 공식 페이지로 정상 표시된다(제목: Simona Halep takes her final bow, grateful for the journey that shaped her)."
+        },
+        {
+          "official": true,
+          "url": "https://itia.tennis/news/sanctions/court-of-arbitration-for-sport-partially-upholds-simona-halep-appeal/",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "four-year suspension",
+            "reduced to nine months",
+            "free to play"
+          ],
+          "limitations": "ITIA 2024년 3월 5일 발표."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/3923026/halep-eligible-to-resume-tennis-career-with-immediate-effect",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "contaminated supplement",
+            "not intentional",
+            "provisionally suspended since Oct. 7, 2022"
+          ],
+          "limitations": "WTA 2024년 3월 5일 기사."
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/article/roland-garros-2018-simona-halep-beats-sloane-stephens-to-win-womens-singles-title",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "3-6, 6-4, 6-1",
+            "Sloane Stephens"
+          ],
+          "limitations": "롤랑가로스 공식 기사."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/1446826/i-wanted-this-badly-simona-halep-stuns-serena-williams-for-wimbledon-2019-title",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "6-2, 6-2",
+            "56 minutes",
+            "three unforced errors",
+            "I knew that I have to be aggressive"
+          ],
+          "limitations": "WTA 2019년 7월 13일 기사."
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/pro/pro-media---news/serena-williams-drops-wimbledon-final-to--perfect--simona-halep.html",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "6-2, 6-2",
+            "first Romanian to win Wimbledon singles"
+          ],
+          "limitations": "USTA 기사, WTA 기사와 내용 일치 확인."
+        },
+        {
+          "official": true,
+          "url": "https://wtatennis.com/news/2404733/topcourt-simona-halep-on-how-to-play-more-intelligent-tennis",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "backhand and backhand slice",
+            "change direction"
+          ],
+          "limitations": "WTA의 온라인 강습(TopCourt) 소개 글(2021년 12월 10일)로, 경기 분석 자료가 아니다."
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/node/70981",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "Wozniacki 7-6(2), 3-6, 6-4"
+          ],
+          "limitations": "호주오픈 공식 사이트."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4519174/an-event-full-of-emotion-halep-and-friends-celebrate-career-in-sold-out-send-off",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "sold-out",
+            "Cluj",
+            "10,000"
+          ],
+          "limitations": "2026년 6월 14일 기사(은퇴 기념 이벤트, 공식 투어 경기 아님)."
+        }
+      ],
+      "removedClaims": [
+        "가슴 축소 수술 FAQ와 관련 서사(공식 근거 없음, 사생활)",
+        "'투어에서 가장 빠른 발'·'작은 거인' 등 근거 없는 최상급·별명",
+        "'2024년 투어에 복귀해 명예회복' (낡은 서술, 2025년 은퇴)",
+        "윔블던 2019 결승 '서브 에러 3개' (실제는 범실 3개)",
+        "'1시간도 채 안 걸림' (공식 56분으로 교체)",
+        "'루마니아 최초의 여자 세계 1위' (공식 근거 미확인)",
+        "hexagonStats 전체"
+      ],
+      "notes": "렌더 경로: 정적 폴더가 없어 src/app/players/[slug]/page.tsx가 렌더한다. 이 슬러그는 male.ts·new-30.ts·scheduled-20.ts·legacy-redirects.json에 없고 female.ts에만 있으므로(PLAYERS_DB는 MALE→FEMALE→NEW_30→SCHEDULED_20 얕은 스프레드) 변경은 female.ts에만 한다. detailedProfile은 객체 전체를 newValue로 교체하며 hexagonStats는 의도적으로 뺐다(기존 수치 능력치는 공식 근거가 없고, 키가 있으면 차트가 그려진다). player-search-seo.ts에는 이 슬러그 항목이 없었다. PLAYER_SEARCH_SEO가 Record<slug,{title,description,aliases,focus}> 구조라 추가가 사소해서 새 항목(4개 필드)을 제안한다. 통합 담당이 원치 않으면 이 4개 변경만 빼도 나머지는 독립적으로 적용된다. 스마트 태그 참고: getSmartTags는 HTML을 지우지 않고 소문자 비교하므로, WTA 공식 링크 주소에 든 'legend'(legends 프로필·legend-bio 기사) 때문에 Veteran 태그가 붙을 수 있다. 은퇴·고참 선수라 사실과 어긋나지 않지만 원치 않으면 렌더러 쪽 처리가 필요하다(본문 텍스트에는 '레전드' 표현을 쓰지 않았다). careerStatus '은퇴 (2025년 2월, 트란실바니아 오픈)'는 WTA 헌사 기사(2025-02-05)와 WTA 은퇴 선수 프로필(Retired)로 확인. 출생일·키·오른손잡이는 WTA 프로필로 확인. 백핸드(Two-handed)는 공식 출처에서 종류를 확인하지 못해 기존 값을 유지했다. 도핑 사안은 ITIA·WTA 공식 발표 문구(오염된 보충제, 고의 아님, 9개월로 감경)만 사용했다."
+    },
+    {
+      "route": "/players/kim-clijsters",
+      "readerQuestion": "킴 클리스터스는 어떤 그랜드슬램 기록을 남겼고, 세 번의 은퇴와 복귀는 어떻게 이어졌나?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "kim-clijsters",
+          "field": "careerStatus",
+          "newValue": "은퇴 (2022년 4월 발표)"
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "kim-clijsters",
+          "field": "longBio",
+          "newValue": "벨기에의 전 WTA 선수입니다. US오픈 3회(2005·2009·2010)와 2011 호주오픈에서 단식 우승했고, 2003년 8월 11일 WTA 랭킹 1위에 올랐습니다. 2007년과 2012년 두 번 은퇴했다가 돌아왔고, 2020년 세 번째 복귀 뒤 2022년 4월 투어를 완전히 떠난다고 발표했습니다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "kim-clijsters",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "US오픈 3회·호주오픈 1회 단식 우승, WTA 랭킹 1위, 은퇴와 복귀를 두 번 반복한 벨기에 선수.",
+            "whyNotable": "<p>킴 클리스터스(Kim Clijsters)는 벨기에의 전 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/30458/kim-clijsters\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1983년 6월 8일 벨기에 빌젠에서 태어났고, 키는 1.74m, 오른손잡이입니다. <a href=\"https://www.tennisfame.com/hall-of-famers/inductees/kim-clijsters\" target=\"_blank\" rel=\"noopener noreferrer\">국제테니스명예의전당(ITHF) 소개</a>는 투핸드 백핸드를 쓴다고 적었습니다. 2026년 12월 확인한 WTA 프로필은 은퇴(Retired) 선수로 표시하므로, 이 페이지는 현재 랭킹을 적지 않습니다.</p><p>WTA 공식 프로필, 2026년 4월 게시된 <a href=\"https://www.wtatennis.com/news/4487556/legend-bio-ki-clijsters\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 선수 소개 글</a>, 명예의 전당 자료로 확인한 핵심 기록은 다음과 같습니다.</p><ul><li>그랜드슬램 우승 4회(단식): 2005 US오픈(결승 메리 피어스), 2009 US오픈(결승 <a href=\"/players/caroline-wozniacki\">캐롤라인 보즈니아키</a>), 2010 US오픈(결승 베라 즈보나레바), 2011 호주오픈(결승 리나).</li><li>2005년 첫 우승 전까지 메이저 결승에서 네 번 졌습니다. 첫 결승은 2001 롤랑가로스로, 제니퍼 캐프리아티에게 졌지만 벨기에 선수 최초의 그랜드슬램 결승이었습니다.</li><li>2003년 8월 11일 처음 랭킹 1위에 올랐고 통산 20주 동안 지켰습니다. 2011년 2월에는 엄마가 된 뒤 1위를 되찾은 첫 선수가 되었습니다. 복식에서도 4주 동안 공동 1위였습니다.</li><li>단식 타이틀 41개, 복식 타이틀 11개(2003 롤랑가로스·윔블던 복식 포함, 파트너 스기야마 아이). WTA 파이널스 단식은 2002·2003·2010년 세 번 우승했습니다.</li><li>2001년 쥐스틴 에넹과 함께 벨기에의 첫 페드컵 우승을 이끌었고, 2017년 국제테니스명예의전당에 헌액됐습니다.</li></ul><p>이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "playStyle": "<p>클리스터스의 경기 방식을 점수로 매기지 않고, 공식 자료의 표현을 옮깁니다.</p><h3>공식 자료가 짚은 특징: 움직임</h3><p><a href=\"https://www.wtatennis.com/news/4487556/legend-bio-ki-clijsters\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 선수 소개 글</a>은 클리스터스의 경기를 폭발적인 운동 능력, 쉬지 않는 베이스라인 경기, 뛰어난 움직임, 공을 일찍·평평하게 치는 타법으로 설명합니다. <a href=\"https://www.tennisfame.com/hall-of-famers/inductees/kim-clijsters\" target=\"_blank\" rel=\"noopener noreferrer\">명예의 전당 소개</a>도 움직임을 경기의 토대로 꼽으며, 체조 등 운동을 하며 자란 배경을 함께 소개하고, 클리스터스의 ‘트레이드마크’로 다리를 양옆으로 쭉 벌리며 공을 받아 내는 스플릿 동작을 언급합니다.</p><p>이 설명은 공식 소개 글의 표현이며, 이 페이지가 기술을 측정한 결과가 아닙니다.</p><h3>영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>코트 바깥으로 밀린 공을 스플릿 동작으로 받아 낸 뒤, 다음 공을 치기 전에 몇 걸음 만에 중앙으로 돌아오는가?</li><li>2011 호주오픈 결승처럼 첫 세트를 내준 경기에서, 2세트 첫 게임들의 랠리 길이가 1세트와 달라지는가?</li><li>공을 일찍 잡아 칠 때(베이스라인 근처에서 바운드 직후) 상대가 다음 공을 받는 위치는 어디인가?</li></ul><p>동호회 경기에 옮긴다면, 깊게 밀린 공을 받아 낸 뒤 ‘다음 공을 칠 때 내가 어디에 서 있었는지’를 몇 포인트만 기록해 보세요. 스플릿 동작을 따라 하라는 뜻이 아니며, 유연성이나 부상 위험이 걱정된다면 무리한 동작은 피하세요. 이는 기록 방법의 제안입니다.</p>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"킴 클리스터스 연도별 주요 기록\" tabindex=\"0\"><table><caption>킴 클리스터스 연도별 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2001년</th><td>롤랑가로스 준우승(벨기에 선수 첫 그랜드슬램 결승), 벨기에 첫 페드컵 우승</td><td>WTA 공식 프로필·은퇴 선수 소개 글</td></tr><tr><th scope=\"row\">2002·2003년</th><td>WTA 파이널스 단식 우승(로스앤젤레스)</td><td>WTA 은퇴 선수 소개 글</td></tr><tr><th scope=\"row\">2003년 8월 11일</th><td>처음 랭킹 1위, 같은 해 롤랑가로스·윔블던 복식 우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2005년</th><td>US오픈 우승(결승 메리 피어스), 첫 그랜드슬램 단식 타이틀</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2007년</th><td>23세에 첫 은퇴</td><td>WTA 은퇴 선수 소개 글·명예의 전당</td></tr><tr><th scope=\"row\">2009년</th><td>복귀 후 와일드카드로 US오픈 우승(결승 캐롤라인 보즈니아키)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2010년</th><td>US오픈 우승(결승 베라 즈보나레바), WTA 파이널스 우승(도하)</td><td>WTA 공식 프로필·은퇴 선수 소개 글</td></tr><tr><th scope=\"row\">2011년</th><td>호주오픈 우승(결승 리나 상대 3-6, 6-3, 6-3), 2월 랭킹 1위 복귀</td><td>호주오픈 공식 사이트·WTA 공식 프로필</td></tr><tr><th scope=\"row\">2012년</th><td>US오픈을 마지막 대회로 발표하고 2회전 패배로 두 번째 은퇴</td><td>명예의 전당</td></tr><tr><th scope=\"row\">2020년 2월</th><td>두바이에서 복귀, 1회전에서 가르비녜 무구루사에게 2-6, 6-7(6) 패</td><td>WTA 기사</td></tr><tr><th scope=\"row\">2021년 10월</th><td>인디언웰스 1회전에서 카테리나 시니아코바에게 1-6, 6-2, 2-6 패</td><td>WTA 기사</td></tr><tr><th scope=\"row\">2022년 4월</th><td>투어를 완전히 떠난다고 발표</td><td>WTA 기사(2022년 4월 12일)</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/30458/kim-clijsters\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/4487556/legend-bio-ki-clijsters\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 선수 소개 글</a>, <a href=\"https://www.tennisfame.com/hall-of-famers/inductees/kim-clijsters\" target=\"_blank\" rel=\"noopener noreferrer\">국제테니스명예의전당 소개</a>, <a href=\"https://ausopen.com/history/memorable-moments/2011-aussie-kims-triumph\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 사이트 2011 기록</a>, <a href=\"https://www.wtatennis.com/news/1613276/muguruza-triumphs-in-clijsters-comeback-match-at-dubai\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2020 두바이 기사</a>, <a href=\"https://www.wtatennis.com/news/2285199/siniakova-stops-returning-clijsters-garcia-sets-meeting-with-gauff-in-indian-wells\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2021 인디언웰스 기사</a>, <a href=\"https://www.wtatennis.com/news/2573621/i-was-there-to-try-my-best-clijsters-to-step-away-from-tennis-for-good\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2022년 은퇴 기사</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p><h3>세 번의 은퇴, 이유는 각각 달랐습니다</h3><p>첫 은퇴(2007년)에 대해 WTA 은퇴 선수 소개 글은 23세에 가족을 꾸리기 위해 코트를 떠났다고 적었습니다. 두 번째(2012년)는 US오픈을 마지막 대회로 미리 발표한 은퇴였습니다. 세 번째 복귀는 2020년 2월 두바이에서 시작됐습니다. <a href=\"https://www.wtatennis.com/news/1613276/muguruza-triumphs-in-clijsters-comeback-match-at-dubai\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>는 이 경기가 2012년 US오픈 이후 첫 투어 경기였다고 적었습니다. <a href=\"https://www.wtatennis.com/news/2285199/siniakova-stops-returning-clijsters-garcia-sets-meeting-with-gauff-in-indian-wells\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 인디언웰스 기사(2021년 10월 7일)</a>에 따르면 복귀 뒤 다섯 경기에서 승리가 없었고, <a href=\"https://www.wtatennis.com/news/2573621/i-was-there-to-try-my-best-clijsters-to-step-away-from-tennis-for-good\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 기사(2022년 4월 12일)</a>는 무릎 부상과 코로나19로 인한 이동 제약이 일정을 막았다고 전했습니다.</p>",
+            "signatureMatch": {
+              "title": "2011 호주오픈 결승 vs 리나",
+              "date": "2011년 호주오픈",
+              "description": "클리스터스가 중국의 리나를 3-6, 6-3, 6-3으로 이기고 처음 호주오픈 정상에 오른 결승입니다. 호주오픈 공식 사이트에 따르면 결승까지 한 세트도 내주지 않았고, 첫 세트를 내준 뒤 뒤집었습니다. 우승 뒤 로드 레이버 아레나 관중에게 “이제 저를 ‘오지 킴(Aussie Kim)’이라고 불러도 될 것 같다”고 말했습니다. 영상을 볼 때는 2세트 초반 클리스터스가 브레이크를 따낸 게임에서 랠리가 몇 번 오갔는지 직접 세어 보세요. 이 항목은 독자가 기록할 내용이며 이 페이지가 계산한 값이 아닙니다.",
+              "sourceUrl": "https://ausopen.com/history/memorable-moments/2011-aussie-kims-triumph"
+            },
+            "fanAppeal": "<p>호주 팬들이 클리스터스를 ‘오지 킴(Aussie Kim)’이라고 부른 데에는 사연이 있습니다. <a href=\"https://ausopen.com/history/memorable-moments/2011-aussie-kims-triumph\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 사이트</a>는 클리스터스가 선수 생활 초기에 호주 선수 레이튼 휴잇과 교제하면서 호주 팬들이 클리스터스를 자기 나라 선수처럼 여겼고, 2011년 로드 레이버 아레나 우승 소감에서 클리스터스가 직접 ‘오지 킴’을 언급했다고 적었습니다.</p><p><a href=\"https://www.wtatennis.com/news/4487556/legend-bio-ki-clijsters\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 선수 소개 글</a>은 클리스터스가 WTA 카렌 크란츠케 스포츠맨십상을 여덟 번 받았고, 이는 페트라 크비토바와 같은 기록이라고 적었습니다. 2009년 US오픈 우승은 와일드카드 선수 최초의 그랜드슬램 단식 우승이었고, 2011년 2월에는 엄마가 된 뒤 1위를 되찾은 첫 선수가 되었습니다. 2022년에는 국제테니스명예의전당 명예회장을 맡았습니다.</p><p>함께 보면 좋은 선수 프로필: <a href=\"/players/caroline-wozniacki\">캐롤라인 보즈니아키</a>(2009 US오픈 결승 상대), <a href=\"/players/garbine-muguruza\">가르비녜 무구루사</a>(2020 두바이 복귀전 상대), <a href=\"/players/katerina-siniakova\">카테리나 시니아코바</a>(2021 인디언웰스 상대).</p><h3>관전 기록표 예시(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"킴 클리스터스 경기 관전 기록표\" tabindex=\"0\"><table><caption>킴 클리스터스 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">밀린 뒤 복귀</th><td>코트 바깥에서 친 다음 공에서 중앙으로 돌아왔는지</td><td>“6번 중 4번 복귀”</td></tr><tr><th scope=\"row\">세트 흐름</th><td>첫 세트를 내준 경기에서 2세트 첫 세 게임 결과</td><td>“2-1로 시작”</td></tr><tr><th scope=\"row\">랠리 길이</th><td>브레이크가 나온 게임의 평균 랠리 횟수</td><td>“5~6구”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다.</p>",
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 16일. 클리스터스는 은퇴 선수이며 현재 랭킹은 없습니다.</strong></p><p><a href=\"https://www.wtatennis.com/news/2573621/i-was-there-to-try-my-best-clijsters-to-step-away-from-tennis-for-good\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사(2022년 4월 12일)</a>에 따르면 클리스터스는 투어를 완전히 떠난다고 발표하며 지금은 가족이 우선이라고 말했습니다. 같은 기사에 따르면 마지막 공식 경기는 2021년 10월 7일 인디언웰스 1회전 카테리나 시니아코바전이었습니다. 2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/30458/kim-clijsters\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>도 은퇴 선수로 표시합니다. 이 페이지는 2022년 이후 공식 투어 복귀 발표를 확인하지 못했습니다.</p>",
+            "faq": [
+              {
+                "question": "클리스터스는 몇 번 은퇴했나요?",
+                "answer": "세 번입니다. 2007년 23세에 처음 은퇴했고, 2009년 복귀해 US오픈을 우승했습니다. 2012년 US오픈을 마지막 대회로 두 번째 은퇴를 했고, 2020년 2월 두바이에서 다시 복귀했다가 2022년 4월 투어를 완전히 떠난다고 발표했습니다."
+              },
+              {
+                "question": "그랜드슬램은 몇 번 우승했나요?",
+                "answer": "단식 4회입니다. US오픈 2005·2009·2010년과 2011년 호주오픈입니다. 복식에서는 2003년 롤랑가로스와 윔블던을 스기야마 아이와 함께 우승했습니다."
+              },
+              {
+                "question": "2009년 US오픈 우승이 왜 특별한가요?",
+                "answer": "WTA에 따르면 클리스터스는 랭킹 없이 와일드카드로 출전해 우승했고, 이는 와일드카드 선수 최초의 그랜드슬램 단식 우승이었습니다. 2007년 은퇴 뒤 복귀한 해의 우승이었고, 결승 상대는 캐롤라인 보즈니아키였습니다."
+              },
+              {
+                "question": "‘오지 킴’은 무슨 뜻인가요?",
+                "answer": "호주 팬들이 붙인 별명입니다. 호주오픈 공식 사이트에 따르면 선수 생활 초기 호주의 레이튼 휴잇과 교제한 인연으로 호주 팬들이 클리스터스를 자기 나라 선수처럼 여겼고, 2011년 호주오픈 우승 소감에서 본인이 이 별명을 언급했습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "kim-clijsters",
+          "field": "title",
+          "newValue": "킴 클리스터스 프로필 | US오픈 3회·호주오픈 우승·랭킹 1위·세 번의 은퇴"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "kim-clijsters",
+          "field": "description",
+          "newValue": "킴 클리스터스(Kim Clijsters) WTA 프로필. US오픈 3회와 2011 호주오픈 우승, 2003년 랭킹 1위, 와일드카드 첫 그랜드슬램 우승, 2007·2012·2022년 은퇴 흐름을 WTA·명예의 전당 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "kim-clijsters",
+          "field": "aliases",
+          "newValue": [
+            "킴 클리스터스",
+            "클리스터스",
+            "Kim Clijsters",
+            "Clijsters",
+            "오지 킴"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "kim-clijsters",
+          "field": "focus",
+          "newValue": "그랜드슬램 단식 4회와 2009 US오픈 와일드카드 우승, 2011 호주오픈 결승, 세 번의 은퇴와 2020년 복귀 기록"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/30458/kim-clijsters",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "Retired",
+            "Born Jun 8, 1983, Bilzen; Height 1.74m; Plays Right-handed",
+            "No.1 on Aug 11, 2003",
+            "41 singles titles"
+          ],
+          "limitations": "백핸드는 이 프로필에 없어 명예의 전당 자료로 확인했다."
+        },
+        {
+          "official": true,
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/kim-clijsters",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "Right-handed, two-handed backhand",
+            "Class of 2017",
+            "Fed Cup 2001",
+            "trademark splits",
+            "announced the US Open would be her last tournament"
+          ],
+          "limitations": "명예의 전당 페이지는 호주오픈 결승 연도와 승패 기록이 본문과 요약 상자 사이에 서로 달라 그 부분은 쓰지 않았다."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4487556/legend-bio-ki-clijsters",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "unranked wild card",
+            "first mother to reclaim the world No.1 ranking",
+            "Karen Krantzcke Sportsmanship Award eight times, a record shared with Petra Kvitova",
+            "Los Angeles in 2002 and 2003",
+            "won at Doha to finish the 2010 season",
+            "combined with Henin to secure Belgium's first Fed Cup championship in 2001",
+            "retiring in 2007 – when only 23 – to start a family",
+            "explosive athleticism, a relentless baseline game",
+            "exceptional movement and flat, early ball-striking",
+            "co-world No.1 for four weeks",
+            "first Belgian to reach a Grand Slam final",
+            "honorary president ... in 2022"
+          ],
+          "limitations": "2026년 4월 게시된 WTA 은퇴 선수 소개 글."
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/history/memorable-moments/2011-aussie-kims-triumph",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "3-6 6-3 6-3",
+            "didn't drop a set",
+            "I finally feel like you guys can call me 'Aussie Kim'",
+            "Lleyton Hewitt",
+            "Rod Laver Arena"
+          ],
+          "limitations": "결승 날짜는 페이지에 없어 대회명만 적었다."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/1613276/muguruza-triumphs-in-clijsters-comeback-match-at-dubai",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "Muguruza won 6-2, 7-6(6)",
+            "first time since the 2012 US Open"
+          ],
+          "limitations": "WTA 2020년 2월 17일 기사."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/2285199/siniakova-stops-returning-clijsters-garcia-sets-meeting-with-gauff-in-indian-wells",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "Siniakova d. Clijsters 6-1, 2-6, 6-2",
+            "0-5",
+            "Muguruza, Konta, Alexandrova",
+            "Hsieh Su-wei in Chicago"
+          ],
+          "limitations": "WTA 2021년 10월 7일 기사."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/2573621/i-was-there-to-try-my-best-clijsters-to-step-away-from-tennis-for-good",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "step away from tennis for good",
+            "family",
+            "last official match ... Indian Wells",
+            "Siniakova"
+          ],
+          "limitations": "WTA 2022년 4월 12일 기사."
+        }
+      ],
+      "removedClaims": [
+        "'어머니로서 그랜드슬램 우승한 3명 중 한 명' (공식 근거 미확인)",
+        "'와일드카드로 출전해 우승까지 차지한 최초' (WTA 문구 '와일드카드 선수 최초의 그랜드슬램 단식 우승'으로 다시 씀)",
+        "딸 제이다와 트로피 장면 서사(출처 미확인)",
+        "축구선수 아버지·체조선수 어머니 서술(공식 자료는 체조 등 운동 배경만 언급)",
+        "'명예의 전당 헌액 ... 레전드 매치' 서술",
+        "'2022년 세 번째 은퇴' 표현(2022년 4월 완전 은퇴 발표로 다시 씀)",
+        "스플릿 동작을 '수비' 능력으로 단정한 서술",
+        "hexagonStats 전체"
+      ],
+      "notes": "렌더 경로: 정적 폴더가 없어 src/app/players/[slug]/page.tsx가 렌더한다. 이 슬러그는 male.ts·new-30.ts·scheduled-20.ts·legacy-redirects.json에 없고 female.ts에만 있으므로(PLAYERS_DB는 MALE→FEMALE→NEW_30→SCHEDULED_20 얕은 스프레드) 변경은 female.ts에만 한다. detailedProfile은 객체 전체를 newValue로 교체하며 hexagonStats는 의도적으로 뺐다(기존 수치 능력치는 공식 근거가 없고, 키가 있으면 차트가 그려진다). player-search-seo.ts에는 이 슬러그 항목이 없었다. PLAYER_SEARCH_SEO가 Record<slug,{title,description,aliases,focus}> 구조라 추가가 사소해서 새 항목(4개 필드)을 제안한다. 통합 담당이 원치 않으면 이 4개 변경만 빼도 나머지는 독립적으로 적용된다. 스마트 태그 참고: getSmartTags는 HTML을 지우지 않고 소문자 비교하므로, WTA 공식 링크 주소에 든 'legend'(legends 프로필·legend-bio 기사) 때문에 Veteran 태그가 붙을 수 있다. 은퇴·고참 선수라 사실과 어긋나지 않지만 원치 않으면 렌더러 쪽 처리가 필요하다(본문 텍스트에는 '레전드' 표현을 쓰지 않았다). careerStatus '은퇴 (2022년 4월 발표)'는 WTA 기사(2022-04-12)와 WTA 프로필(Retired)로 확인. 백핸드(Two-handed)는 명예의 전당 'two-handed backhand'로 확인되어 기존 값이 맞다. 출생일·키·오른손잡이는 WTA 프로필로 확인. 마지막 공식 경기는 2021-10-07 인디언웰스 1회전."
+    },
+    {
+      "route": "/players/martina-hingis",
+      "readerQuestion": "마르티나 힝기스는 몇 살에 1위가 됐고, 단식과 복식에서 어떤 메이저 기록을 남긴 뒤 은퇴했나?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "martina-hingis",
+          "field": "careerStatus",
+          "newValue": "은퇴 (2017년 10월, WTA 파이널스)"
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "martina-hingis",
+          "field": "longBio",
+          "newValue": "스위스의 전 WTA 선수입니다. 1997년 16세에 WTA 랭킹 1위에 올라 단식 1위를 통산 209주 지켰고, 단식 5회를 포함해 복식·혼합복식까지 메이저 타이틀 25개를 땄습니다. 2003년과 2007년에 투어를 떠났다가 돌아왔고, 2017년 10월 WTA 파이널스 싱가포르 복식 준결승을 끝으로 은퇴했습니다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "martina-hingis",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "16세에 WTA 랭킹 1위, 단식 5회 포함 메이저 25회 우승, 2017년 복식 1위로 은퇴한 스위스 선수.",
+            "whyNotable": "<p>마르티나 힝기스(Martina Hingis)는 스위스의 전 WTA 선수입니다. <a href=\"https://www.wtatennis.com/legends/80301/martina-hingis\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1980년 9월 30일 코시체(현 슬로바키아)에서 태어났고, 키는 1.70m, 오른손잡이입니다. 2026년 12월 확인한 WTA 프로필은 은퇴(Retired) 선수로 표시하므로, 이 페이지는 현재 랭킹을 적지 않습니다.</p><p>WTA 공식 프로필, WTA의 <a href=\"https://www.wtatennis.com/news/1415515/behind-the-numbers-martina-hingis-spectacular-career\" target=\"_blank\" rel=\"noopener noreferrer\">2017년 기록 정리 기사</a>, <a href=\"https://www.tennisfame.com/hall-of-famers/inductees/Martina-Hingis\" target=\"_blank\" rel=\"noopener noreferrer\">국제테니스명예의전당(ITHF) 소개</a>로 확인한 핵심 기록은 다음과 같습니다.</p><ul><li>그랜드슬램 우승 5회(단식): 호주오픈 1997·1998·1999, 윔블던 1997, US오픈 1997. 명예의 전당은 복식과 혼합복식을 더한 메이저 타이틀을 25개로 세고, WTA 기록 정리 기사는 그중 혼합복식 메이저를 7회로 적었습니다.</li><li>1997년 16세에 처음 단식 랭킹 1위에 올라 WTA 역사상 최연소 1위가 됐고, 단식 1위를 통산 209주 지켰습니다. 연말 단식 1위는 1997·1999·2000년 세 번입니다.</li><li>단식과 복식 1위를 동시에 지킨 기간이 29주로, WTA 기사는 이보다 긴 선수는 마르티나 나브라틸로바(103주)뿐이라고 적었습니다.</li><li>1996년 15세에 헬레나 수코바와 윔블던 복식을 우승해 WTA 기사 표현으로 ‘역사상 최연소 메이저 타이틀 보유자’가 됐습니다.</li><li>WTA 프로필 기준 단식 타이틀 43개, 복식 타이틀 64개. 2016 리우 올림픽에서는 티메아 바친스키와 복식 은메달을 땄고, 2013년 명예의 전당에 헌액됐습니다.</li></ul><p>이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "playStyle": "<p>힝기스의 경기 방식을 점수로 매기지 않고, 공식 자료의 표현을 옮깁니다.</p><h3>공식 자료가 짚은 특징: 이른 타이밍과 코트 읽기</h3><p><a href=\"https://www.tennisfame.com/hall-of-famers/inductees/Martina-Hingis\" target=\"_blank\" rel=\"noopener noreferrer\">명예의 전당 소개</a>는 힝기스를 공을 일찍 잡아 치고 베이스라인 안쪽으로 들어서며 경기한 선수로 설명하고, 전술과 전략, 뛰어난 손과 눈의 협응을 강점으로 꼽습니다. 같은 글은 기회가 오면 포핸드나 투핸드 백핸드로 공을 강하게 때렸다고도 적었습니다. <a href=\"https://www.wtatennis.com/news/4487568/legend-bio-martina-hingis\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 선수 소개 글</a>도 코트 감각, 타이밍, 손끝 감각을 힝기스의 특징으로 들고, 어머니 멜라니 몰리토르가 코치였다고 적었습니다.</p><p>이 설명은 공식 소개 글의 표현이며, 이 페이지가 기술을 측정한 결과가 아닙니다.</p><h3>영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>1997 호주오픈 결승(메리 피어스전)에서 힝기스가 공을 치는 순간 베이스라인 안쪽에 서 있는 포인트는 몇 번인가?</li><li>상대가 강하게 친 공을 같은 세기로 받아치는가, 아니면 방향만 바꿔 빈 곳으로 보내는가?</li><li>2017년 복식 경기에서 힝기스는 전위와 후위 중 어느 자리에서 포인트를 끝내는 경우가 많은가?</li></ul><p>동호회 경기에 옮긴다면, 한 세트 동안 ‘상대 공을 베이스라인 안쪽에서 받은 횟수’만 세어 보세요. 공을 일찍 잡는 습관이 얼마나 되는지 스스로 확인하는 기록 방법의 제안입니다.</p>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"마르티나 힝기스 연도별 주요 기록\" tabindex=\"0\"><table><caption>마르티나 힝기스 연도별 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1996년</th><td>15세에 헬레나 수코바와 윔블던 복식 우승</td><td>WTA 기록 정리 기사</td></tr><tr><th scope=\"row\">1997년</th><td>호주오픈(결승 메리 피어스 6-2, 6-2)·윔블던·US오픈 단식 우승, 3월 31일 처음 단식 1위</td><td>WTA 기사·WTA 공식 프로필</td></tr><tr><th scope=\"row\">1998년</th><td>호주오픈 우승(결승 콘치타 마르티네스 6-3, 6-3)</td><td>WTA 호주오픈 회고 기사</td></tr><tr><th scope=\"row\">1999년</th><td>호주오픈 우승(결승 아멜리 모레스모 6-2, 6-3), 연말 단식 1위</td><td>WTA 기사</td></tr><tr><th scope=\"row\">2000~2002년</th><td>호주오픈 결승 3년 연속 준우승(2000 린지 대븐포트, 2001·2002 제니퍼 캐프리아티)</td><td>WTA 호주오픈 회고 기사</td></tr><tr><th scope=\"row\">2003년</th><td>발목과 엉덩이 부상으로 첫 은퇴</td><td>명예의 전당</td></tr><tr><th scope=\"row\">2005~2007년</th><td>복귀 후 2007년 두 번째 은퇴</td><td>명예의 전당</td></tr><tr><th scope=\"row\">2013년</th><td>명예의 전당 헌액, 이후 투어 복귀</td><td>명예의 전당·WTA 은퇴 기사</td></tr><tr><th scope=\"row\">2016년</th><td>리우 올림픽 복식 은메달(티메아 바친스키)</td><td>명예의 전당</td></tr><tr><th scope=\"row\">2017년</th><td>찬융란과 9개 타이틀, US오픈 혼합복식 우승, 10월 WTA 파이널스 복식 준결승을 끝으로 은퇴</td><td>WTA 은퇴 기사·기록 정리 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/legends/80301/martina-hingis\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/1415515/behind-the-numbers-martina-hingis-spectacular-career\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 정리 기사(2017년 10월 26일)</a>, <a href=\"https://www.wtatennis.com/news/1415440/its-official-martina-hingis-retires-from-professional-tennis\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 기사(2017년 10월 29일)</a>, <a href=\"https://www.wtatennis.com/news/1979708\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 호주오픈 회고 기사(2021년 1월 19일)</a>, <a href=\"https://www.wtatennis.com/news/4487568/legend-bio-martina-hingis\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 선수 소개 글</a>, <a href=\"https://www.tennisfame.com/hall-of-famers/inductees/Martina-Hingis\" target=\"_blank\" rel=\"noopener noreferrer\">국제테니스명예의전당 소개</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p><h3>단식 메이저 우승 5번 뒤에 남은 결승 7번</h3><p><a href=\"https://www.wtatennis.com/news/1415515/behind-the-numbers-martina-hingis-spectacular-career\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 정리 기사</a>는 우승 5회와 별도로 힝기스가 오른 그랜드슬램 단식 결승 일곱 번(롤랑가로스 1997·1999, 호주오픈 2000·2001·2002, US오픈 1998·1999)을 정리했습니다. 이 일곱 결승은 모두 준우승으로 끝났고, 롤랑가로스 단식 타이틀은 끝내 얻지 못했습니다. 복식에서는 오래 이어졌습니다. <a href=\"https://www.wtatennis.com/news/1415440/its-official-martina-hingis-retires-from-professional-tennis\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 기사</a>에 따르면 2013년 복귀 뒤 복식 타이틀 28개를 더했고, 은퇴 당시 찬융란과 함께 복식 공동 1위였으며 복식 1위 기간은 70주였습니다.</p>",
+            "signatureMatch": {
+              "title": "1997 호주오픈 결승 vs 메리 피어스",
+              "date": "1997년 호주오픈",
+              "description": "힝기스가 메리 피어스를 6-2, 6-2로 이기고 첫 그랜드슬램 단식 타이틀을 딴 결승입니다. WTA 은퇴 선수 소개 글은 힝기스를 16세 3개월 26일에 우승한 20세기 최연소 그랜드슬램 단식 챔피언으로 소개합니다. 이 우승으로 시작된 1997년에 힝기스는 메이저 세 개를 포함해 12개 타이틀을 땄습니다. 영상을 볼 때는 힝기스가 베이스라인 안쪽에서 친 공이 몇 번 위너나 상대 범실로 이어지는지 직접 세어 보세요. 이 항목은 독자가 기록할 내용이며 이 페이지가 계산한 값이 아닙니다.",
+              "sourceUrl": "https://www.wtatennis.com/news/1979708"
+            },
+            "fanAppeal": "<p><a href=\"https://www.wtatennis.com/news/4487568/legend-bio-martina-hingis\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 선수 소개 글</a>에 따르면 힝기스라는 이름은 마르티나 나브라틸로바에서 따왔고, 테니스를 가르친 사람은 어머니 멜라니 몰리토르였습니다. 같은 글은 1997년 힝기스가 메이저 세 개를 포함해 12개 타이틀을 따며 승률 .938을 기록했다고 적었습니다.</p><p>단식 전성기와 복식 전성기가 20년 가까이 떨어져 있다는 점도 힝기스를 찾아보는 이유입니다. 1996년 15세 윔블던 복식 우승부터 2017년 US오픈 혼합복식 우승까지, <a href=\"https://www.wtatennis.com/news/1415515/behind-the-numbers-martina-hingis-spectacular-career\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 정리 기사</a>는 힝기스가 2016년 롤랑가로스 혼합복식 결승에 오르면서 단식·복식·혼합복식 세 종목에 걸친 메이저 결승 12곳을 모두 밟았다고 정리했습니다.</p><p>함께 보면 좋은 선수 프로필: <a href=\"/players/venus-williams\">비너스 윌리엄스</a>, <a href=\"/players/serena-williams\">세레나 윌리엄스</a>, <a href=\"/players/kim-clijsters\">킴 클리스터스</a>.</p><h3>관전 기록표 예시(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"마르티나 힝기스 경기 관전 기록표\" tabindex=\"0\"><table><caption>마르티나 힝기스 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">타점 위치</th><td>베이스라인 안쪽에서 친 공의 비율</td><td>“10구 중 6구”</td></tr><tr><th scope=\"row\">방향 전환</th><td>상대 강타를 반대 방향으로 돌린 횟수</td><td>“한 게임 2번”</td></tr><tr><th scope=\"row\">복식 위치</th><td>2017년 복식 경기에서 포인트를 끝낸 자리(전위/후위)</td><td>“앞 5, 뒤 2”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다.</p>",
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 16일. 힝기스는 은퇴 선수이며 현재 랭킹은 없습니다.</strong></p><p><a href=\"https://www.wtatennis.com/news/1415440/its-official-martina-hingis-retires-from-professional-tennis\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 기사(2017년 10월 29일)</a>에 따르면 힝기스의 마지막 경기는 2017 WTA 파이널스 싱가포르 복식 준결승이었고, 파트너는 찬융란이었습니다. 두 선수는 그해 9개 타이틀을 함께 땄습니다. 2026년 12월 확인한 <a href=\"https://www.wtatennis.com/legends/80301/martina-hingis\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>도 은퇴 선수로 표시합니다. 이 페이지는 2017년 이후 공식 투어 복귀 발표를 확인하지 못했습니다.</p>",
+            "faq": [
+              {
+                "question": "힝기스는 몇 살에 세계 1위가 됐나요?",
+                "answer": "16세입니다. WTA 기록 정리 기사는 1997년 힝기스가 16세에 WTA 역사상 최연소 1위가 됐다고 적었습니다. WTA 프로필에 따르면 처음 1위에 오른 날은 1997년 3월 31일이고, 단식 1위를 통산 209주 지켰습니다."
+              },
+              {
+                "question": "메이저 대회에서 모두 몇 번 우승했나요?",
+                "answer": "명예의 전당 기준 25회입니다. 단식 5회(호주오픈 1997·1998·1999, 윔블던 1997, US오픈 1997)를 포함하며, WTA 기록 정리 기사에 따르면 혼합복식 메이저는 7회입니다. 나머지는 여자 복식 타이틀입니다. 롤랑가로스 단식은 1997년과 1999년 결승에 올랐지만 우승하지 못했습니다."
+              },
+              {
+                "question": "힝기스는 몇 번 은퇴했나요?",
+                "answer": "세 번입니다. 명예의 전당에 따르면 2003년 발목과 엉덩이 부상으로 처음 은퇴했고, 2005년 복귀했다가 2007년 다시 떠났습니다. 2013년 복식으로 돌아온 뒤 2017년 10월 WTA 파이널스 복식 준결승을 끝으로 마지막 은퇴를 했습니다."
+              },
+              {
+                "question": "복귀 뒤 복식 성적은 어땠나요?",
+                "answer": "WTA 은퇴 기사에 따르면 2013년 복귀 뒤 복식 타이틀 28개를 땄고, 은퇴 당시 찬융란과 함께 복식 공동 1위였습니다. 복식 1위 기간은 70주였고, 2016년 리우 올림픽에서는 티메아 바친스키와 복식 은메달을 땄습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "martina-hingis",
+          "field": "title",
+          "newValue": "마르티나 힝기스 프로필 | 16세 랭킹 1위·메이저 25회·복식 1위 은퇴"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "martina-hingis",
+          "field": "description",
+          "newValue": "마르티나 힝기스(Martina Hingis) WTA 프로필. 1997년 16세 최연소 1위, 단식 5회를 포함한 메이저 25회 우승, 세 번의 은퇴와 2017년 복식 1위 은퇴를 WTA·명예의 전당 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "martina-hingis",
+          "field": "aliases",
+          "newValue": [
+            "마르티나 힝기스",
+            "힝기스",
+            "Martina Hingis",
+            "Hingis"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "martina-hingis",
+          "field": "focus",
+          "newValue": "1997년 메이저 3개와 16세 랭킹 1위, 호주오픈 3연패와 준우승 기록, 2013년 이후 복식 복귀와 2017년 은퇴"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/legends/80301/martina-hingis",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "Retired",
+            "Born Sep 30, 1980, Kosice; Height 1.70m; Plays Right-handed",
+            "career high 31 Mar 1997",
+            "43 singles titles; 64 doubles titles"
+          ],
+          "limitations": "백핸드 종류를 표기하지 않는다."
+        },
+        {
+          "official": true,
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/Martina-Hingis",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "Right-handed",
+            "25-TIME MAJOR CHAMPION",
+            "to crush her forehand or two-handed at every opportunity",
+            "she hit balls early, advancing inside the baseline",
+            "an extra measure of tactics and strategy",
+            "Her hand-eye coordination was supreme",
+            "Injuries to her ankles and hip forced Hingis into retirement in February 2003",
+            "She returned to the tour in 2005",
+            "She retired a second time in 2007",
+            "silver medal at the 2016 Olympics in Rio in doubles with countrywoman Timea Bacsinszky",
+            "Class of 2013"
+          ],
+          "limitations": "백핸드는 'forehand or two-handed'라는 간접 표현으로만 확인된다. 복식·혼합복식 메이저 개수는 따로 적혀 있지 않아 혼합복식 7회는 WTA 기록 기사로 확인했다."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/1415515/behind-the-numbers-martina-hingis-spectacular-career",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "209: Total weeks spent at No.1 in singles",
+            "youngest WTA No.1 in history at age 16",
+            "1997, 1999, 2000",
+            "29 weeks ... Only Martina Navratilova held both for longer (103 weeks)",
+            "youngest major titlist in history",
+            "Roland Garros: 1997, 1999; Australian Open: 2000, 2001, 2002; US Open: 1998, 1999",
+            "all 12 major finals in each of the three disciplines",
+            "seven Slam mixed doubles titles ... US Open"
+          ],
+          "limitations": "2017년 10월 26일 기사. 준우승 7회 목록은 기사 항목에 나열된 결승 목록이며, '준우승'이라는 단어는 우승 5회와 대조해 편집부가 붙였다."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/1415440/its-official-martina-hingis-retires-from-professional-tennis",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "semifinals of the 2017 BNP Paribas WTA Finals Singapore",
+            "Chan Yung-Jan",
+            "co-ranked World No.1",
+            "70 weeks",
+            "28 titles following her comeback",
+            "nine titles this year"
+          ],
+          "limitations": "WTA 2017년 10월 29일 기사."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4487568/legend-bio-martina-hingis",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "16 years, 3 months and 26 days",
+            "youngest Grand Slam champion of the 20th century",
+            "12 titles and a .938 winning percentage",
+            "coached by her mother Melanie Molitor",
+            "named in honor of Martina Navratilova",
+            "innate court craft, timing and touch"
+          ],
+          "limitations": "2026년 4월 게시된 WTA 은퇴 선수 소개 글."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/1979708",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "1997: Pierce 6-2, 6-2",
+            "1998: Conchita Martinez 6-3, 6-3",
+            "1999: Mauresmo 6-2, 6-3",
+            "2000 Davenport; 2001, 2002 Capriati"
+          ],
+          "limitations": "WTA 2021년 1월 19일 회고 기사. 결승 날짜는 적혀 있지 않아 대회명만 적었다."
+        }
+      ],
+      "removedClaims": [
+        "'최연소 그랜드슬램 우승 16세 3개월'을 역대 기록으로 표현한 부분 (WTA 문구 '20세기 최연소'로 교체)",
+        "'현재 코치로 활동' (현재형 근거 없음)",
+        "슬로바키아에서 스위스로 이주한 사연 서술(공식 근거 미확인, 출생지만 유지)",
+        "'테니스 기계'·'예술가' 등 근거 없는 별명·평가",
+        "'2006년 복귀' (명예의 전당은 2005년 복귀로 기술)",
+        "hexagonStats 전체"
+      ],
+      "notes": "렌더 경로: 정적 폴더가 없어 src/app/players/[slug]/page.tsx가 렌더한다. 이 슬러그는 male.ts·new-30.ts·scheduled-20.ts·legacy-redirects.json에 없고 female.ts에만 있으므로(PLAYERS_DB는 MALE→FEMALE→NEW_30→SCHEDULED_20 얕은 스프레드) 변경은 female.ts에만 한다. detailedProfile은 객체 전체를 newValue로 교체하며 hexagonStats는 의도적으로 뺐다(기존 수치 능력치는 공식 근거가 없고, 키가 있으면 차트가 그려진다). player-search-seo.ts에는 이 슬러그 항목이 없었다. PLAYER_SEARCH_SEO가 Record<slug,{title,description,aliases,focus}> 구조라 추가가 사소해서 새 항목(4개 필드)을 제안한다. 통합 담당이 원치 않으면 이 4개 변경만 빼도 나머지는 독립적으로 적용된다. 스마트 태그 참고: getSmartTags는 HTML을 지우지 않고 소문자 비교하므로, WTA 공식 링크 주소에 든 'legend'(legends 프로필·legend-bio 기사) 때문에 Veteran 태그가 붙을 수 있다. 은퇴·고참 선수라 사실과 어긋나지 않지만 원치 않으면 렌더러 쪽 처리가 필요하다(본문 텍스트에는 '레전드' 표현을 쓰지 않았다). careerStatus '은퇴 (2017년 10월, WTA 파이널스)'는 WTA 은퇴 기사(2017-10-29)와 WTA 프로필(Retired)로 확인. 백핸드(Two-handed)는 명예의 전당의 'forehand or two-handed' 문구로 간접 확인만 되어 기존 값을 유지하고 sources limitations에 적었다. 출생일·키·오른손잡이는 WTA 프로필로 확인."
+    },
+    {
+      "route": "/players/garbine-muguruza",
+      "readerQuestion": "가르비녜 무구루사는 어떤 메이저 우승과 1위 기록을 남겼고, 은퇴 후에는 무엇을 하고 있나?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "garbine-muguruza",
+          "field": "careerStatus",
+          "newValue": "은퇴 (2024년 4월 발표)"
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "garbine-muguruza",
+          "field": "longBio",
+          "newValue": "스페인의 전 WTA 선수입니다. 2016 롤랑가로스와 2017 윔블던에서 단식 우승했고, 2017년 9월 11일 WTA 랭킹 1위에 올라 4주를 지켰습니다. 2023년 1월 리옹 대회가 마지막 경기였고, 2024년 4월 마드리드에서 은퇴를 발표했습니다. 은퇴 후 WTA 파이널스 리야드 대회 디렉터를 맡았습니다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "garbine-muguruza",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2016 롤랑가로스·2017 윔블던 우승, WTA 랭킹 1위, 2024년 4월 은퇴한 스페인 선수.",
+            "whyNotable": "<p>가르비녜 무구루사(Garbiñe Muguruza)는 스페인의 전 WTA 선수입니다. <a href=\"https://www.wtatennis.com/legends/316239/garbine-muguruza\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1993년 10월 8일 베네수엘라 카라카스에서 태어났고, 키는 1.82m, 오른손잡이입니다. 2026년 12월 확인한 WTA 프로필은 은퇴(Retired) 선수로 표시하므로, 이 페이지는 현재 랭킹을 적지 않습니다.</p><p>WTA 공식 프로필, <a href=\"https://www.wtatennis.com/news/3972618/wta-celebrates-garbine-muguruza-as-she-retires-from-professional-tennis\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 발표 자료</a>, <a href=\"https://www.world.tennis/en/news-and-media/articles/two-time-grand-slam-champion-muguruza-announces-her-retirement/\" target=\"_blank\" rel=\"noopener noreferrer\">국제테니스연맹(ITF) 기사</a>로 확인한 핵심 기록은 다음과 같습니다.</p><ul><li>그랜드슬램 우승 2회(단식): 2016 롤랑가로스(결승 <a href=\"/players/serena-williams\">세레나 윌리엄스</a>), 2017 윔블던(결승 <a href=\"/players/venus-williams\">비너스 윌리엄스</a>). 준우승은 2015 윔블던(세레나 윌리엄스), 2020 호주오픈(<a href=\"/players/sofia-kenin\">소피아 케닌</a>)입니다.</li><li>2017년 9월 11일 랭킹 1위에 올라 4주를 지켰습니다. ITF 기사는 아란차 산체스 비카리오에 이어 두 번째로 1위에 오른 스페인 선수라고 적었고, 같은 해 ITF 월드 챔피언으로 뽑혔습니다.</li><li>2021년 멕시코 과달라하라 WTA 파이널스에서 아네트 콘타베이트를 꺾고 우승했습니다. 네 번째 출전이었습니다.</li><li>단식 타이틀 10개(WTA 1000은 2015 베이징, 2017 신시내티, 2021 두바이), 통산 단식 449승 238패. 복식에서도 타이틀 5개를 땄고 2015년 복식 10위까지 올랐습니다.</li><li>올림픽은 2016 리우와 2020 도쿄(2021년 개최)에 출전했고, 도쿄에서 8강에 올랐습니다.</li></ul><p>이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "playStyle": "<p>무구루사의 경기 방식을 점수로 매기지 않고, 공식 자료에 실린 표현과 인터뷰를 옮깁니다.</p><h3>공식 자료가 짚은 특징: 베이스라인에서 앞으로</h3><p><a href=\"https://www.wtatennis.com/news/3973629/when-muguruza-was-at-her-best-she-was-the-best\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 기념 기사</a>는 무구루사의 무기로 폭발적인 그라운드스트로크, 강한 서브, 네트 앞에서의 부드러운 손 감각을 꼽았습니다. 같은 기사에서 스페인의 콘치타 마르티네스는 “베이스라인에서 매우 공격적이었고, 네트로 들어가는 전환도 아주 좋았다”고 말했고, 마르티나 나브라틸로바는 “최고일 때는 포핸드가 살아 있었고 백핸드는 바위처럼 단단했다. 서브가 대단했고 네트 플레이도 좋았다”고 평가했습니다.</p><p>이 설명은 공식 기사에 실린 표현과 인터뷰이며, 이 페이지가 기술을 측정한 결과가 아닙니다.</p><h3>영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>2017 윔블던 결승에서 무구루사가 베이스라인에서 친 공 다음에 네트로 들어간 포인트는 몇 번이고, 그중 몇 번을 땄는가?</li><li>2016 롤랑가로스 결승에서 세레나의 강한 공을 백핸드로 받을 때, 공을 띄워 시간을 버는가 아니면 같은 높이로 받아치는가?</li><li>첫 서브가 들어간 포인트에서 랠리가 몇 구 안에 끝나는가?</li></ul><p>동호회 경기에 옮긴다면, 짧은 공이 왔을 때 ‘친 뒤 네트로 들어갔는지’를 한 세트 동안 기록해 보세요. 베이스라인 공격 뒤 전환을 얼마나 시도하는지 확인하는 기록 방법의 제안입니다.</p>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"가르비녜 무구루사 연도별 주요 기록\" tabindex=\"0\"><table><caption>가르비녜 무구루사 연도별 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2015년</th><td>윔블던 준우승(세레나 윌리엄스), 베이징(WTA 1000) 우승, 복식 10위</td><td>WTA 은퇴 발표 자료</td></tr><tr><th scope=\"row\">2016년</th><td>롤랑가로스 우승(결승 세레나 윌리엄스 7-5, 6-4), 리우 올림픽 출전</td><td>WTA 기사·ITF 기사</td></tr><tr><th scope=\"row\">2017년</th><td>윔블던 우승(결승 비너스 윌리엄스 7-5, 6-0), 신시내티 우승, 9월 11일 랭킹 1위, ITF 월드 챔피언</td><td>WTA 기사·ITF 기사</td></tr><tr><th scope=\"row\">2020년</th><td>호주오픈 준우승(소피아 케닌)</td><td>WTA 은퇴 발표 자료</td></tr><tr><th scope=\"row\">2021년</th><td>두바이 우승, 도쿄 올림픽 8강, 과달라하라 WTA 파이널스 우승</td><td>WTA 은퇴 발표 자료·ITF 기사</td></tr><tr><th scope=\"row\">2022년</th><td>연말 랭킹 55위</td><td>WTA 은퇴 기념 기사</td></tr><tr><th scope=\"row\">2023년 1월 31일</th><td>리옹 1회전에서 린다 노스코바에게 패, 마지막 경기</td><td>WTA 은퇴 발표 자료</td></tr><tr><th scope=\"row\">2024년 4월 20일</th><td>마드리드에서 은퇴 발표(30세)</td><td>WTA 은퇴 발표 자료</td></tr><tr><th scope=\"row\">2024~2026년</th><td>WTA 파이널스 리야드 대회 디렉터</td><td>WTA 공식 프로필·WTA 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/legends/316239/garbine-muguruza\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/3972618/wta-celebrates-garbine-muguruza-as-she-retires-from-professional-tennis\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 발표 자료(2024년 4월 20일)</a>, <a href=\"https://www.wtatennis.com/news/3973629/when-muguruza-was-at-her-best-she-was-the-best\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 기념 기사(2024년 4월 20일)</a>, <a href=\"https://www.world.tennis/en/news-and-media/articles/two-time-grand-slam-champion-muguruza-announces-her-retirement/\" target=\"_blank\" rel=\"noopener noreferrer\">ITF 기사(2024년 4월 20일)</a>, <a href=\"https://www.wtatennis.com/news/4045381\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 대회 디렉터 선임 기사(2024년 6월 26일)</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p><h3>정상에서 마지막 경기까지</h3><p><a href=\"https://www.wtatennis.com/news/3973629/when-muguruza-was-at-her-best-she-was-the-best\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 기념 기사</a>에 따르면 무구루사는 2021년 WTA 파이널스 우승 이듬해인 2022년을 55위로 마쳤습니다. <a href=\"https://www.wtatennis.com/news/3972618/wta-celebrates-garbine-muguruza-as-she-retires-from-professional-tennis\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 발표 자료</a>에 따르면 2023년 1월 31일 리옹 1회전 패배 뒤 더 이상 투어 경기에 나서지 않았고, 2024년 4월 20일 마드리드 기자회견에서 30세에 은퇴를 발표했습니다.</p>",
+            "signatureMatch": {
+              "title": "2016 롤랑가로스 결승 vs 세레나 윌리엄스",
+              "date": "2016년 롤랑가로스",
+              "description": "무구루사가 세레나 윌리엄스를 7-5, 6-4로 이기고 첫 그랜드슬램 단식 타이틀을 딴 결승입니다. WTA 은퇴 기념 기사에 따르면 아란차 산체스 비카리오 이후 18년 만의 스페인 롤랑가로스 챔피언이었습니다. 이듬해 윔블던 결승에서 비너스 윌리엄스를 7-5, 6-0으로 이기면서, 같은 기사 표현으로 메이저 결승에서 비너스와 세레나를 모두 이긴 유일한 선수가 됐습니다. 영상을 볼 때는 무구루사가 첫 서브를 넣은 포인트 가운데 4구 안에 끝난 포인트가 몇 개인지 직접 세어 보세요. 이 항목은 독자가 기록할 내용이며 이 페이지가 계산한 값이 아닙니다.",
+              "sourceUrl": "https://www.wtatennis.com/news/3973629/when-muguruza-was-at-her-best-she-was-the-best"
+            },
+            "fanAppeal": "<p>무구루사는 은퇴 뒤에도 투어와 가까이 있습니다. <a href=\"https://www.wtatennis.com/news/4045381\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사(2024년 6월 26일)</a>는 무구루사가 2021년 자신이 우승한 WTA 파이널스의 대회 디렉터를 맡으며 이 대회를 이끄는 첫 전직 선수가 됐다고 적었습니다. <a href=\"https://www.wtatennis.com/legends/316239/garbine-muguruza\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에 따르면 리야드 대회 디렉터 임기는 2024~2026년이고, 2026년부터는 펠리시아노 로페스와 함께 마드리드 오픈 공동 대회 디렉터를 맡았으며, 로레우스 세계 스포츠 아카데미 회원으로도 활동합니다.</p><p><a href=\"https://www.world.tennis/en/news-and-media/articles/two-time-grand-slam-champion-muguruza-announces-her-retirement/\" target=\"_blank\" rel=\"noopener noreferrer\">ITF 기사</a>에 따르면 무구루사는 2015~2019년 스페인 대표로 빌리 진 킹 컵 6차례 타이에 나서 단·복식 합계 10승 4패를 기록했습니다.</p><p>함께 보면 좋은 선수 프로필: <a href=\"/players/serena-williams\">세레나 윌리엄스</a>, <a href=\"/players/venus-williams\">비너스 윌리엄스</a>, <a href=\"/players/sofia-kenin\">소피아 케닌</a>, <a href=\"/players/linda-noskova\">린다 노스코바</a>(마지막 경기 상대).</p><h3>관전 기록표 예시(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"가르비녜 무구루사 경기 관전 기록표\" tabindex=\"0\"><table><caption>가르비녜 무구루사 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">네트 전환</th><td>베이스라인 공격 뒤 네트로 들어간 횟수와 득점</td><td>“5번 중 4번 득점”</td></tr><tr><th scope=\"row\">짧은 포인트</th><td>첫 서브가 들어간 포인트 중 4구 안에 끝난 수</td><td>“8개 중 5개”</td></tr><tr><th scope=\"row\">백핸드 대응</th><td>상대 강타를 백핸드로 받은 뒤 다음 공의 결과</td><td>“3번 중 2번 유리”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다.</p>",
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 16일. 무구루사는 은퇴 선수이며 현재 랭킹은 없습니다.</strong></p><p><a href=\"https://www.wtatennis.com/news/3972618/wta-celebrates-garbine-muguruza-as-she-retires-from-professional-tennis\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 발표 자료</a>에 따르면 마지막 경기는 2023년 1월 31일 리옹 1회전이었고, 2024년 4월 20일 은퇴를 발표했습니다. 2026년 12월 확인한 <a href=\"https://www.wtatennis.com/legends/316239/garbine-muguruza\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 은퇴 선수로 표시하고, 2026년부터 마드리드 오픈 공동 대회 디렉터를 맡았다고 적었습니다. 이 페이지는 선수 복귀 발표를 확인하지 못했습니다.</p>",
+            "faq": [
+              {
+                "question": "무구루사는 언제 은퇴했나요?",
+                "answer": "2024년 4월 20일 마드리드 기자회견에서 30세에 은퇴를 발표했습니다. WTA에 따르면 마지막 경기는 2023년 1월 31일 리옹 대회 1회전이었고, 린다 노스코바에게 졌습니다."
+              },
+              {
+                "question": "그랜드슬램은 몇 번 우승했나요?",
+                "answer": "단식 2회입니다. 2016년 롤랑가로스에서 세레나 윌리엄스를, 2017년 윔블던에서 비너스 윌리엄스를 결승에서 이겼습니다. 준우승은 2015년 윔블던과 2020년 호주오픈 두 번입니다."
+              },
+              {
+                "question": "세계 1위였던 기간은 얼마나 되나요?",
+                "answer": "4주입니다. WTA 프로필에 따르면 2017년 9월 11일 처음 1위에 올랐습니다. ITF는 무구루사를 아란차 산체스 비카리오에 이어 1위에 오른 두 번째 스페인 선수로 소개합니다."
+              },
+              {
+                "question": "은퇴 후에는 무엇을 하나요?",
+                "answer": "WTA 프로필에 따르면 2024~2026년 WTA 파이널스 리야드 대회 디렉터를 맡았고, 2026년부터는 마드리드 오픈 공동 대회 디렉터입니다. WTA는 무구루사를 WTA 파이널스를 이끈 첫 전직 선수로 소개했습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "garbine-muguruza",
+          "field": "title",
+          "newValue": "가르비녜 무구루사 프로필 | 롤랑가로스·윔블던 우승·랭킹 1위·2024 은퇴"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "garbine-muguruza",
+          "field": "description",
+          "newValue": "가르비녜 무구루사(Garbiñe Muguruza) WTA 프로필. 2016 롤랑가로스·2017 윔블던 우승, 2017년 랭킹 1위, 2021 WTA 파이널스 우승, 2024년 은퇴와 대회 디렉터 활동을 WTA·ITF 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "garbine-muguruza",
+          "field": "aliases",
+          "newValue": [
+            "가르비녜 무구루사",
+            "무구루사",
+            "가르비네 무구루사",
+            "Garbine Muguruza",
+            "Garbiñe Muguruza",
+            "Muguruza"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "garbine-muguruza",
+          "field": "focus",
+          "newValue": "윌리엄스 자매를 꺾은 두 메이저 결승, 2017년 랭킹 1위와 2021 WTA 파이널스 우승, 2023년 마지막 경기와 은퇴 후 대회 디렉터 활동"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/legends/316239/garbine-muguruza",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "Retired",
+            "Born Oct 8, 1993, Caracas, Venezuela; Height 1.82m; Plays Right-handed",
+            "No.1 on Sep 11, 2017; 4 weeks",
+            "10 singles titles; 5 doubles titles",
+            "Tournament Director WTA Finals Riyadh 2024–26",
+            "co-tournament director of the Mutua Madrid Open",
+            "Laureus World Sports Academy"
+          ],
+          "limitations": "백핸드 종류를 표기하지 않는다."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/3972618/wta-celebrates-garbine-muguruza-as-she-retires-from-professional-tennis",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "retired at 30, press conference in Madrid",
+            "January 31, 2023, Lyon, first round, Linda Noskova",
+            "2016 Roland Garros def. Serena Williams; 2017 Wimbledon def. Venus Williams",
+            "2015 Wimbledon, 2020 Australian Open finals",
+            "2021 WTA Finals Guadalajara def. Anett Kontaveit",
+            "China Open 2015, Cincinnati 2017, Dubai 2021",
+            "449-238",
+            "doubles career high No.10 in 2015",
+            "powerful righthander"
+          ],
+          "limitations": "WTA 2024년 4월 20일 발표. 백핸드는 언급하지 않는다."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/3973629/when-muguruza-was-at-her-best-she-was-the-best",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "7-5, 6-4",
+            "7-5, 6-0",
+            "only player to beat both Venus and Serena in finals to win a major title",
+            "explosive groundstrokes",
+            "a sizzling serve",
+            "soft, supple hands at net",
+            "Very aggressive from the baseline, but also her transition to the net was very good, too",
+            "the backhand was solid as a rock. Epic serve and good at net",
+            "No. 55",
+            "Arantxa Sanchez Vicario, 18 years"
+          ],
+          "limitations": "WTA 2024년 4월 20일 기사. 나브라틸로바의 'solid as a rock'은 백핸드 종류(원핸드/투핸드)를 밝히지 않는다. 결승 날짜(일)는 기사에 없어 대회 연도만 적었다."
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/two-time-grand-slam-champion-muguruza-announces-her-retirement/",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "second Spanish No.1 after Sanchez Vicario",
+            "ITF World Champion 2017",
+            "Rio 2016 and Tokyo 2020, quarter-finals in Tokyo",
+            "Billie Jean King Cup 10-4, six ties, 2015-2019"
+          ],
+          "limitations": "ITF 2024년 4월 20일 기사."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4045381",
+          "checkedAt": "2026-12-16",
+          "claims": [
+            "named Tournament Director of WTA Finals Riyadh",
+            "first former player to spearhead the WTA's crown jewel event, which she won in 2021"
+          ],
+          "limitations": "WTA 2024년 6월 26일 기사."
+        }
+      ],
+      "removedClaims": [
+        "'나달의 여자 버전' (근거 없는 비유)",
+        "모델 같은 외모 서술(외모 평가)",
+        "'유리 멘탈' 류 정신력 평가·수치",
+        "'정열의 화신' 등 근거 없는 수식",
+        "은퇴 이유 FAQ (공식 근거 없는 추정)",
+        "signatureMatch 날짜 '2016.06.04' (공식 페이지에서 결승 날짜를 확인하지 못해 '2016년 롤랑가로스'로 표기)",
+        "hexagonStats 전체"
+      ],
+      "notes": "렌더 경로: 정적 폴더가 없어 src/app/players/[slug]/page.tsx가 렌더한다. 이 슬러그는 male.ts·new-30.ts·scheduled-20.ts·legacy-redirects.json에 없고 female.ts에만 있으므로(PLAYERS_DB는 MALE→FEMALE→NEW_30→SCHEDULED_20 얕은 스프레드) 변경은 female.ts에만 한다. detailedProfile은 객체 전체를 newValue로 교체하며 hexagonStats는 의도적으로 뺐다(기존 수치 능력치는 공식 근거가 없고, 키가 있으면 차트가 그려진다). player-search-seo.ts에는 이 슬러그 항목이 없었다. PLAYER_SEARCH_SEO가 Record<slug,{title,description,aliases,focus}> 구조라 추가가 사소해서 새 항목(4개 필드)을 제안한다. 통합 담당이 원치 않으면 이 4개 변경만 빼도 나머지는 독립적으로 적용된다. 스마트 태그 참고: getSmartTags는 HTML을 지우지 않고 소문자 비교하므로, WTA 공식 링크 주소에 든 'legend'(legends 프로필·legend-bio 기사) 때문에 Veteran 태그가 붙을 수 있다. 은퇴·고참 선수라 사실과 어긋나지 않지만 원치 않으면 렌더러 쪽 처리가 필요하다(본문 텍스트에는 '레전드' 표현을 쓰지 않았다). careerStatus '은퇴 (2024년 4월 발표)'는 WTA 은퇴 발표(2024-04-20)와 WTA 프로필(Retired)로 확인. 출생일·키·오른손잡이는 WTA 프로필로 확인. 백핸드(Two-handed)는 공식 출처에서 종류를 확인하지 못해 기존 값을 유지했다. '서브'·'공격'·'네트' 표현은 WTA 기사 인용에 근거하며 스마트 태그(Big Server/Aggressive/Net Player)를 유발할 수 있다."
+    }
+  ]
+}

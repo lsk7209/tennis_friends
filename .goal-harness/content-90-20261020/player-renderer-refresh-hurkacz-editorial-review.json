@@ -1,0 +1,78 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-16T20:14:00+09:00",
+  "reviewStage": "renderer-change-refresh",
+  "scope": "3 approved player pages after careerStatus renderer change",
+  "sourceAccess": "저장소(읽기만): git log/diff 7ff15e8(승인 커밋)..HEAD(6d37675). 세 슬러그 객체를 male.ts·female.ts·new-30.ts·player-search-seo.ts에서 중괄호 단위로 뽑아 두 리비전을 sha256으로 비교했고 모두 같았습니다. 비교 대상은 female.ts의 무호바·바도사, new-30.ts의 무호바·바도사, male.ts의 후르카츠, player-search-seo.ts의 세 항목입니다. src/app/players/hubert-hurkacz/page.tsx와 PlayerArticlePage.tsx는 7ff15e8 이후 커밋이 없습니다. [slug]/page.tsx의 7ff15e8 이후 변경은 529행 한 줄(careerStatus ?? '현역 선수')뿐입니다. index.ts의 펼침 순서와, 세 선수 모두 careerStatus가 없음을 확인했습니다. 작업 트리의 미커밋 변경은 다른 선수 SVG 5개뿐입니다. 이전 증거 risky-batch1-players-editorial-review.json과 content-quality-ledger.json의 세 항목을 읽었습니다. 웹(2026-12-16 WebFetch/WebSearch): WTA 무호바 프로필 https://www.wtatennis.com/players/322191/karolina-muchova (8위, 2026 기록, 애들레이드 출전 기사), WTA 바도사 프로필 https://www.wtatennis.com/players/320124/paula-badosa (55위, 2026 기록, 광저우 영상), 대조군 WTA 사발렌카 프로필 https://www.wtatennis.com/players/320760/aryna-sabalenka (저장본 2026-12-15). 세 WTA 페이지 모두 사진 옆 'Favorite' 버튼 위에 'Inactive'라는 같은 글자가 있습니다. 현 3위인 사발렌카에게도 똑같이 붙으므로, 이 글자는 선수 상태가 아니라 즐겨찾기 버튼 상태 같은 사이트 공통 UI 문구로 판단했고 베토로 보지 않았습니다. 그 밖의 은퇴·비활동 표시는 없었습니다. ATP 후르카츠 overview·rankings-history·2026 player-activity 페이지는 빈 템플릿(채워지지 않은 자리표시자)으로만 열려 상태를 판독하지 못했습니다. 대신 호주오픈 공식 프로필 https://ausopen.com/players/poland/hubert-hurkacz ('Updated: 09/12/2026', 30위, 2026 YTD 28-22)과 ATP 검색 결과(2026 청두·상하이 경기 영상)로 현역임을 확인했습니다. 이번 패스에서 이전 검토의 개별 기사(대회 결과 기사)는 다시 열지 않았습니다. 데이터가 같으므로 그 사실 확인은 이전 증거에 기대어 이어받았습니다.",
+  "items": [
+    {
+      "route": "/players/hubert-hurkacz",
+      "contentHash": "f0d3bed0dabbc3817e91f835d68597349fb150e0dd084be9255342c97282b704",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "male.ts 선수 객체와 player-search-seo.ts 항목, 전용 라우트 src/app/players/hubert-hurkacz/page.tsx, src/components/players/PlayerArticlePage.tsx 모두 승인 커밋 7ff15e8 이후 바뀌지 않았습니다. 이 라우트는 정적 세그먼트라 [slug] 렌더러가 아니라 PlayerArticlePage로 렌더되고, PlayerArticlePage에는 상태 칸이 없습니다. 그래서 '현역 선수' 표기는 이 페이지에 나오지 않고, 렌더러 변경은 화면 출력에 영향이 없습니다. 해시가 바뀐 것은 원장 sourceFiles에 [slug]/page.tsx가 들어 있기 때문입니다.",
+        "현역 여부도 오늘 기준으로 사실입니다. 호주오픈 공식 선수 프로필이 'Updated: 09/12/2026' 기준 단식 30위와 2026 YTD 28-22를 표시하고, ATP 공식 사이트에는 2026 청두·상하이 경기 영상이 있습니다. 은퇴 보도는 찾지 못했습니다.",
+        "2021 마이애미 결승(시너 7-6(4), 6-4), 2023 상하이 결승(루블레프 6-3, 3-6, 7-6(8)), 2025년 7월 오른쪽 무릎 수술, 2026 유나이티드컵 우승·청두 결승이 이전 검토가 확인한 공식 기사와 일치하는 문장 그대로 남아 있습니다.",
+        "본문의 '2026-12-09 기준 30위'가 오늘 다시 연 호주오픈 프로필 값과 같습니다. 출처마다 다른 키 표기(196cm·1.95m)도 투명하게 밝혔습니다.",
+        "마스터스 우승과 그랜드슬램 4강을 구분해 과장을 피했고, 새 창 안내(sr-only)가 붙어 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "recentForm '2023년 상하이 우승 이후', signatureMatch 날짜",
+          "reason": "무릎 부상이 2024 윔블던(필스전) 반월판 파열에서 시작됐다는 ATP 2025-07-03 기사 내용이 빠져, 2025년 7월 수술 한 번으로 읽힙니다. signatureMatch 날짜도 '2023년 결승'으로만 적혀 있습니다. 이 항목은 2026-12-12 승인 때와 데이터가 같아(7ff15e8과 HEAD의 선수 객체 바이트 동일) 그대로 남아 있습니다.",
+          "fix": "2024 윔블던 부상 시점을 명시하고, signatureMatch 날짜를 공식 자료로 확인한 정확한 날짜로 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료 목록·player-search-seo.ts 별칭",
+          "reason": "ATP 공식 프로필이 이번에도 빈 템플릿(순위·활동 칸이 채워지지 않음)으로만 열려 본문 근거로 확인되지 않습니다. 별칭 'Hubi'는 여전히 근거가 없습니다. 이 항목은 2026-12-12 승인 때와 데이터가 같아(7ff15e8과 HEAD의 선수 객체 바이트 동일) 그대로 남아 있습니다.",
+          "fix": "별칭 'Hubi'를 공식 자료로 확인하거나 삭제하고, ATP 링크는 '최신 확인용' 라벨을 유지하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle·fanAppeal",
+          "reason": "관찰 노트가 두 장면에 한정돼 다른 경기에 적용할 기준이 적습니다. 이 항목은 2026-12-12 승인 때와 데이터가 같아(7ff15e8과 HEAD의 선수 객체 바이트 동일) 그대로 남아 있습니다.",
+          "fix": "서브 게임·리턴 게임 공통 기록 항목을 1~2개 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory 표·recentForm",
+          "reason": "세 대회와 한 문단의 최근 흐름만 다뤄 2022 할레 등 다른 타이틀과 2024~2025년 이탈·복귀 과정이 얕습니다. 이 항목은 2026-12-12 승인 때와 데이터가 같아(7ff15e8과 HEAD의 선수 객체 바이트 동일) 그대로 남아 있습니다.",
+          "fix": "공식 자료로 확인되는 대표 타이틀 1~2개와 이탈·복귀 시점을 날짜와 함께 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "PlayerArticlePage.tsx 82·271행 H2 '{name}은 어떻게 여기까지 왔을까?'",
+          "reason": "받침 없는 이름 뒤에 '은'이 붙어 '후베르트 후르카츠은'으로 렌더됩니다. 템플릿이 바뀌지 않아 그대로입니다.",
+          "fix": "받침 판별 조사 함수를 쓰거나 조사 없는 제목으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "player-search-seo.ts description·focus",
+          "reason": "'2024년 이후 부상과 복귀 흐름을 날짜와 함께 정리'라고 약속하지만 본문은 한 문단에 그칩니다. 이 항목은 2026-12-12 승인 때와 데이터가 같아(7ff15e8과 HEAD의 선수 객체 바이트 동일) 그대로 남아 있습니다.",
+          "fix": "본문을 보강하거나 설명 문구를 실제 범위로 좁히세요."
+        }
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-16T20:14:00+09:00",
+  "note": "Re-review after the [slug] renderer change (careerStatus). Page data byte-identical to the earlier approval."
+}
