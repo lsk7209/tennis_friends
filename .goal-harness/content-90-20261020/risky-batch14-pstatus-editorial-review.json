@@ -1,0 +1,259 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-16T22:40:00+09:00",
+  "reviewStage": "risky_batch14_integrated_source",
+  "scope": "/players/ashleigh-barty, /players/dominic-thiem, /players/camila-giorgi, /players/caroline-garcia, /players/danielle-collins (작업 트리 female.ts·new-30.ts·player-search-seo.ts 현재 내용, 동적 라우트 src/app/players/[slug]/page.tsx — 다섯 슬러그 모두 정적 폴더 없음)",
+  "sourceAccess": "WebFetch로 직접 재확인: wtatennis.com 바티 은퇴 기사, 조르지 은퇴 기사, 가르시아 마지막 경기 기사, 콜린스 WTA 선수 프로필(2회), usopen.org 티엠 은퇴 예고 기사(AMP), atptour.com 2020 US오픈 결승 기사와 은퇴 반응 기사(저장본). 열지 못한 것: 콜린스 'eyes 2027 return' 기사 본문(헤드라인만 확인), 다섯 선수의 백핸드 방식 공식 근거, 각 그랜드슬램 대회 공식 우승자 기록 페이지(시간 제한). 본문 내부 링크(/blog·/players·/utility)는 다섯 항목 모두 없음.",
+  "items": [
+    {
+      "route": "/players/ashleigh-barty",
+      "contentHash": "942bd347fa2cf0e1ea365e7d86b783b6f845ba85c8e3ec3ea5dba5c2fec4f868",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 8,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "은퇴 발표 시점(2022년 3월), 나이 25세, 메이저 3회, 단식 15회·복식 12회, 114주 연속·통산 121주 1위가 모두 WTA 공식 기사와 일치합니다.",
+        "careerStatus '은퇴 (2022년 3월 발표)'가 WTA 기사(2022년 3월 22일 게재)와 맞고, 현재 순위를 적지 않아 은퇴 선수 표기가 정확합니다.",
+        "확인하지 못한 키·출생일·크리켓 경력을 싣지 않았다고 명시해 투명합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "상단 정보 상자 '백핸드'",
+          "reason": "backhand 'Two-handed'(투핸드)가 렌더링되지만 이번 검토에서 공식 출처로 확인하지 못함",
+          "fix": "WTA 프로필 등 공식 자료로 확인하거나 확인 전까지 백핸드 표시를 숨김"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "전체",
+          "reason": "근거가 WTA 기사 1건뿐이며 메이저 우승을 대회 공식 사이트(롤랑가로스·윔블던·호주오픈)로 교차 확인하지 않음",
+          "fix": "대회 공식 우승자 기록 1건 이상 추가"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle — 경기 영상 볼 때 기록할 것",
+          "reason": "다섯 페이지에 똑같은 일반 체크리스트가 반복되어 이 선수에게 고유한 정보가 없음",
+          "fix": "선수별 공식 자료에 근거한 관찰 포인트(예: 메이저 우승 코트 종류, 대표 경기)로 교체하거나 축약"
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory 표",
+          "reason": "기록이 4행뿐이며 2019 WTA 파이널스 등 주요 경력 맥락이 빠져 깊이가 얕음",
+          "fix": "공식 출처로 확인 가능한 주요 우승·첫 1위 시점 등을 추가"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable",
+          "reason": "'그는' 반복 등 번역투 표현이 다소 남아 있음",
+          "fix": "이름이나 주어 생략으로 자연스럽게 다듬기"
+        },
+        {
+          "dimension": "intent",
+          "points": 2,
+          "location": "메타 제목·설명(buildPlayerSeoTitle/Description)",
+          "reason": "ashleigh-barty 슬러그는 PLAYER_SEARCH_SEO 항목이 없어 빌더가 '플레이스타일·강점', '주요 강점과 경기 흐름을 정리했습니다'를 렌더링하지만 본문은 기술을 평가하지 않는다고 밝혀 검색 의도(은퇴 여부·기록)와 메타가 어긋남",
+          "fix": "player-search-seo.ts에 이 슬러그 항목을 추가해 제목·설명을 '은퇴·주요 기록' 중심으로 바꾸거나, 은퇴 선수용 빌더 문구를 분기"
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-barty-retire",
+          "url": "https://www.wtatennis.com/news/2546898/ashleigh-barty",
+          "official": true,
+          "checkedAt": "2026-12-16T22:40:00+09:00",
+          "claims": [
+            "2022년 3월 22일 은퇴 발표, 25세",
+            "2019 프랑스오픈·2021 윔블던·2022 호주오픈 단식 우승",
+            "단식 15회·복식 12회",
+            "114주 연속·통산 121주 1위"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/dominic-thiem",
+      "contentHash": "b843605a7c6494bfa4550c4652cc3c912b548380333845abc1ac966d2c00b72f",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2020 US오픈 결승 날짜·스코어, 무스터와 함께 메이저 우승한 두 명의 오스트리아 남자 선수, 두 세트 열세 역전·5세트 타이브레이크 최초 기록이 ATP 기사와 일치합니다.",
+        "커리어 최고 3위, 통산 17회(US오픈 외 16회), 2018·2019 프랑스오픈 준우승, 손목 부상이 은퇴의 중심이라는 내용이 US오픈 공식 기사와 일치합니다.",
+        "2024년 10월 22일 빈 에르스테 뱅크 오픈 마지막 경기와 2019 인디언웰스 유일한 마스터스 1000 우승이 ATP 기사와 일치하고, '티엠/팀' 표기 FAQ가 검색 의도에 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "상단 정보 상자 '백핸드'",
+          "reason": "backhand 'One-handed'(원핸드)가 렌더링되지만 공식 출처로 확인하지 않았다고 작성자도 밝힘",
+          "fix": "ATP 프로필 등으로 확인 후 유지하거나 확인 전까지 숨김"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle — 경기 영상 볼 때 기록할 것",
+          "reason": "다섯 페이지에 똑같은 일반 체크리스트가 반복되어 이 선수에게 고유한 정보가 없음",
+          "fix": "선수별 공식 자료에 근거한 관찰 포인트(예: 메이저 우승 코트 종류, 대표 경기)로 교체하거나 축약"
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory",
+          "reason": "2016년 첫 톱10, 2019·2020 ATP 파이널스 결승 등 전성기 맥락이 없어 기록 나열이 얕음",
+          "fix": "공식 자료로 확인 가능한 ATP 파이널스·호주오픈 2020 결승 등 추가"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "name 필드와 본문",
+          "reason": "name은 '도미니크 팀'인데 본문·SEO는 '티엠'을 주 표기로 써 화면 헤더와 본문 표기가 섞임",
+          "fix": "주 표기를 하나로 통일하고 다른 표기는 별칭으로만 안내"
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-thiem-final",
+          "url": "https://www.atptour.com/en/news/thiem-zverev-us-open-2020-final",
+          "official": true,
+          "checkedAt": "2026-12-16T22:40:00+09:00",
+          "claims": [
+            "2020년 9월 13일 즈베레프에 2-6 4-6 6-4 6-3 7-6(6) 승",
+            "무스터와 함께 오스트리아 남자 메이저 우승자 2명",
+            "오픈 시대 US오픈 결승 첫 두 세트 열세 역전",
+            "첫 5세트 타이브레이크 US오픈 결승"
+          ]
+        },
+        {
+          "id": "uso-thiem-retire",
+          "url": "https://www.usopen.org/amp/en_US/news/articles/2024-05-10/2020_us_open_champion_dominic_thiem_to_retire_at_end_of_2024_season.html",
+          "official": true,
+          "checkedAt": "2026-12-16T22:40:00+09:00",
+          "claims": [
+            "커리어 최고 3위",
+            "US오픈 외 ATP 16회(통산 17회)",
+            "2018·2019 프랑스오픈 결승 나달에 패",
+            "US오픈 전 메이저 결승 3패",
+            "손목 부상이 은퇴 결정의 중심",
+            "2024 시즌 후 은퇴, 10월 빈이 마지막 대회"
+          ]
+        },
+        {
+          "id": "atp-thiem-reaction",
+          "url": "https://www.atptour.com/en/news/federer-nadal-thiem-retirement-reaction",
+          "official": true,
+          "checkedAt": "2026-12-16T22:40:00+09:00",
+          "claims": [
+            "2024년 10월 22일 빈 에르스테 뱅크 오픈 패배로 커리어 종료",
+            "2019 인디언웰스 결승 페더러 꺾고 유일한 마스터스 1000"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/camila-giorgi",
+      "contentHash": "cfcf88207e5d5f217df4e5109e4bc13668b1dc8a4427f01ce283bd5c892073b4",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 8,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "단식 4회 우승(2015 스헤르토헨보스, 2018 린츠, 2021 몬트리올, 2023 메리다), 최고 26위(2018), 2018 윔블던 8강, 2024 마이애미 시비옹테크전 마지막 경기가 WTA 기사와 일치합니다.",
+        "careerStatus '은퇴 (2024년 5월 발표)'가 2024년 5월 12일 게재 WTA 기사('토요일 발표')와 맞습니다.",
+        "확인하지 못한 출생일·키를 싣지 않고 현재 순위를 생략해 은퇴 선수 페이지로 정확합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "상단 정보 상자 '백핸드'",
+          "reason": "backhand 'Two-handed'가 렌더링되지만 공식 출처로 확인하지 않음",
+          "fix": "공식 자료로 확인하거나 확인 전까지 숨김"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "본문 링크 전체",
+          "reason": "근거가 WTA 기사 1건뿐이고 URL 슬러그에 '___giorgi-retirement-draft'가 있어 독자에게 초안처럼 보임",
+          "fix": "WTA 선수 프로필이나 대회 공식 기록을 1건 추가하고, 가능하면 정식 기사 URL 사용"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle — 경기 영상 볼 때 기록할 것",
+          "reason": "다섯 페이지에 똑같은 일반 체크리스트가 반복되어 이 선수에게 고유한 정보가 없음",
+          "fix": "선수별 공식 자료에 근거한 관찰 포인트(예: 메이저 우승 코트 종류, 대표 경기)로 교체하거나 축약"
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "whyNotable·growthStory",
+          "reason": "우승 대회 나열 외에 경력 맥락(예: 몬트리올 WTA 1000 우승의 의미)이 거의 없어 얕음",
+          "fix": "공식 자료로 확인 가능한 범위에서 대표 우승의 맥락을 한두 문장 추가"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable",
+          "reason": "'그는' 반복 등 번역투가 남아 있음",
+          "fix": "주어 생략·이름 사용으로 자연스럽게 다듬기"
+        },
+        {
+          "dimension": "intent",
+          "points": 2,
+          "location": "메타 제목·설명(buildPlayerSeoTitle/Description)",
+          "reason": "camila-giorgi 슬러그는 PLAYER_SEARCH_SEO 항목이 없어 빌더가 '플레이스타일·강점', '주요 강점과 경기 흐름을 정리했습니다'를 렌더링하지만 본문은 기술을 평가하지 않는다고 밝혀 검색 의도(은퇴 여부·기록)와 메타가 어긋남",
+          "fix": "player-search-seo.ts에 이 슬러그 항목을 추가해 제목·설명을 '은퇴·주요 기록' 중심으로 바꾸거나, 은퇴 선수용 빌더 문구를 분기"
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-giorgi-retire",
+          "url": "https://www.wtatennis.com/news/3998462/___giorgi-retirement-draft",
+          "official": true,
+          "checkedAt": "2026-12-16T22:40:00+09:00",
+          "claims": [
+            "2024년 5월 은퇴 발표(기사 2024-05-12, '토요일')",
+            "단식 4회 우승 대회·연도",
+            "커리어 최고 26위(2018)",
+            "2018 윔블던 8강",
+            "2024 마이애미 시비옹테크전 마지막 경기"
+          ]
+        }
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-16T22:40:00+09:00",
+  "postReviewEdits": []
+}

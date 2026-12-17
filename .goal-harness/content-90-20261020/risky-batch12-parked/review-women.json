@@ -1,0 +1,445 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-16T10:35:00+09:00",
+ "reviewStage": "risky_batch12_integrated_source",
+ "scope": "/players/angelique-kerber, /players/caroline-wozniacki, /players/petra-kvitova (src/data/players/female.ts 유효 객체 — new-30·male·scheduled-20에 해당 슬러그 없음, 정적 폴더 없음; src/lib/player-search-seo.ts 항목; src/app/players/[slug]/page.tsx의 SEARCH_METADATA_OVERRIDES·RETIRED_PLAYER_STATUS)",
+ "sourceAccess": "WebFetch로 직접 다시 읽음: WTA 선수 프로필 3개(kerber 311470, wozniacki 313402 및 matches 탭, kvitova 314206), WTA 뉴스 4068327·4496785·1440976·4072161·4225835(케르버 바트홈부르크 스포츠 디렉터)·4487560·1519639·1587494·3547933·4103413·4051437·4244774(보즈니아키 셋째 임신, 2025-04-07)·4349938·4289767·3578733·2176252, WTA 2011 윔블던 대회 페이지, ausopen.com 역대 우승자·케르버 은퇴 기사·2018 결승 기사·2018 백핸드 분석 기사, olympics.com 리우 2016 결승·동메달 기사. ausopen 역대 우승자와 일부 WTA 기사는 WebFetch 저장본(2026-12 수집)이었음. wtatennis 4052852(리바키나-보즈니아키 3회전)는 뉴스 색인만 반환돼 내용을 못 읽었고, 2024 윔블던 3회전은 4051437로 대신 확인. itftennis.com 기사는 world.tennis로 리디렉트돼 열지 않음(올림픽 기사로 대체).",
+ "items": [
+  {
+   "route": "/players/angelique-kerber",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 15,
+    "usefulness": 19,
+    "depth": 15,
+    "language": 10,
+    "intent": 10,
+    "accessibility": 5
+   },
+   "total": 97,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "그랜드슬램 3회 우승(2016 호주오픈·US오픈, 2018 윔블던), 2016년 9월 12일 1위·통산 34주, 리우 은메달, 14승/32결승, 683승 378패 등 핵심 기록이 WTA·호주오픈·올림픽 공식 자료와 모두 일치합니다.",
+    "은퇴 시점(2024 파리 올림픽 8강, 2024년 7월 31일 정친원전)과 경기 시간 3시간 4분, 3세트 4-1 리드, 연속 매치 포인트 3개 세이브가 WTA 기사와 일치하고, 상태 라벨 '은퇴 (2024 파리 올림픽)'도 공식 기록과 맞습니다.",
+    "근거 없는 능력치·별칭을 걷어내고 공식 기사 표현과 한 경기 통계(위너 11·범실 5 대 23·24)만 남겨 편집부 해석을 명시적으로 구분했습니다.",
+    "표에 caption·scope·role=region이 있고 외부 링크가 새 창에서 열린다는 안내가 있어 접근성이 좋습니다. 내부 선수 링크(오사카 나오미, 정친원, 세레나 윌리엄스, 카롤리나 플리스코바)는 모두 저장소에 존재합니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "recentForm 마지막 문단",
+     "reason": "‘은퇴 뒤 코치나 해설 같은 새 역할은 공식 자료로 확인하지 못해 적지 않았습니다’는 사실과 다릅니다. WTA는 2025년 2월 28일 기사에서 케르버가 WTA 500 바트홈부르크 오픈의 스포츠 디렉터가 됐다고 보도했고, 이 기사는 본문이 인용한 WTA 공식 프로필 페이지에도 링크되어 있습니다.",
+     "fix": "해당 문장을 ‘WTA는 2025년 2월 28일 기사에서 케르버가 WTA 500 바트홈부르크 오픈의 스포츠 디렉터(sporting director)를 맡았다고 전했습니다.’로 바꾸고 기사 링크를 붙입니다."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "fanAppeal 둘째 문단·FAQ ‘케르버는 완전히 은퇴했나요?’",
+     "reason": "‘정친원에게 6-7(4), 6-4, 7-6(6)으로 졌습니다’는 승자(정친원) 기준 점수인데 케르버를 주어로 써서, 케르버가 1세트를 타이브레이크로 잃은 것처럼 읽힙니다. 실제로는 케르버가 1세트를 7-6(4)로 땄습니다. 같은 페이지의 2019 호주오픈·2020 자베르전은 패자 기준으로 적어 표기도 일관되지 않습니다.",
+     "fix": "‘정친원에게 7-6(4), 4-6, 6-7(6)으로 졌습니다’로 바꿉니다(FAQ의 ‘정친원에게 6-7(4), 6-4, 7-6(6)으로 진 경기가’도 ‘정친원에게 7-6(4), 4-6, 6-7(6)으로 진 경기가’로)."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "‘지금은 무엇을 하나’를 궁금해할 독자에게 공식적으로 확인되는 은퇴 후 역할(바트홈부르크 스포츠 디렉터)을 빠뜨렸습니다.",
+     "fix": "위 facts 수정과 함께 recentForm에 은퇴 후 역할 한 줄을 추가합니다."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-kerber-profile",
+     "url": "https://www.wtatennis.com/players/311470/angelique-kerber",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "출생 1988-01-18 브레멘, 1.73m, 왼손잡이",
+      "상태 Inactive/Retired",
+      "최고 1위(2016-09-12), 34주, 단식 타이틀 14, 683-378",
+      "2012 파리 실내 첫 타이틀, 2021 바트홈부르크 초대 우승, 2011 US오픈 4강(92위), 2012 윔블던 4강",
+      "프로필 뉴스 목록에 바트홈부르크 스포츠 디렉터·둘째 임신 기사 존재"
+     ]
+    },
+    {
+     "id": "wta-kerber-legend-bio",
+     "url": "https://www.wtatennis.com/news/4496785/legend-bio-angelique-kerber",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2026-04-14 게시",
+      "폭발적인 운동능력·카운터펀칭·전술적 판단력",
+      "2016 시즌(그라프 1999 이후 첫 독일 GS 챔피언, 윔블던 준우승, 리우 은메달, WTA 파이널스 시불코바에게 준우승)",
+      "2018 연말 2위, 2022 윔블던 뒤 출산 휴가, 딸 리아나, 2024 유나이티드컵 복귀, 아들 벤"
+     ]
+    },
+    {
+     "id": "wta-kerber-retire-2024",
+     "url": "https://www.wtatennis.com/news/4068327/wta-celebrates-angelique-kerber-as-she-retires-from-professional-tennis",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2024-07-31 게시",
+      "34주, 최고령 1위 데뷔, 2016 WTA 올해의 선수·ITF 월드 챔피언",
+      "2012~2018 최다승, 14타이틀/32결승, BJK컵 17타이, 올림픽 4회, 683-378",
+      "지게문트와 복식 1회전 패"
+     ]
+    },
+    {
+     "id": "wta-wimbledon-2018-final",
+     "url": "https://www.wtatennis.com/news/1440976/kerber-claims-third-major-crown-shocks-serena-at-wimbledon",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2018-07-14 결승 6-3, 6-3, 67분",
+      "위너 11·범실 5 대 세레나 23·24",
+      "3-3 이후 연속 브레이크, 5-2 리드, 2016 윔블던 이후 첫 맞대결",
+      "'pitch-perfect counterpunching', 'staying on my side of the court'"
+     ]
+    },
+    {
+     "id": "wta-paris-2024-qf",
+     "url": "https://www.wtatennis.com/news/4072161/zheng-rallies-at-olympics-to-end-kerbers-career",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2024-07-31 8강 정친원 승 6-7(4), 6-4, 7-6(6)(정친원 기준)",
+      "3시간 4분, 3세트 4-1 리드, 연속 매치 포인트 3개 세이브, 대회 두 번째로 긴 경기"
+     ]
+    },
+    {
+     "id": "ao-kerber-goodbye",
+     "url": "https://ausopen.com/articles/news/after-20-years-memories-angelique-kerber-waves-goodbye",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2024-08-01 게시",
+      "2003년 15세 베를린 예선",
+      "36세 인스타그램 발표 'Paris 2024 will mark the finish line of the most incredible journey'",
+      "파리 1회전 오사카 나오미 상대 승, 3세트 타이브레이크 8-6 패",
+      "2022 스트라스부르 결승 카야 유반 7-6(5) 6-7(0) 7-6(5), 딸 리아나 2023년 2월"
+     ]
+    },
+    {
+     "id": "ao-honour-roll",
+     "url": "https://ausopen.com/history/honour-roll/womens-singles",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2016 케르버 d. 세레나 6-4 3-6 6-4"
+     ]
+    },
+    {
+     "id": "olympics-rio-final",
+     "url": "https://olympics.com/en/news/underdog-puig-stuns-kerber-to-win-first-ever-gold-for-puerto-rico",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "리우 2016 결승 푸이그 d. 케르버 6-4 4-6 6-1(은메달)"
+     ]
+    },
+    {
+     "id": "wta-kerber-bad-homburg-director",
+     "url": "https://www.wtatennis.com/news/4225835/former-no-1-kerber-becomes-sporting-director-at-wta-500-bad-homburg",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2025-02-28 게시, 바트홈부르크 오픈 스포츠 디렉터 취임 — 페이지가 '확인하지 못했다'고 쓴 은퇴 후 역할의 반증"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/caroline-wozniacki",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 15,
+    "language": 10,
+    "intent": 10,
+    "accessibility": 5
+   },
+   "total": 97,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "1990-07-11 오덴세 출생, 1.77m, 2010-10-11 첫 1위·첫 기간 67주·통산 71주, 타이틀 30개, 2009·2014 US오픈 준우승, 2017 WTA 파이널스 우승, 2018 호주오픈 7-6(2) 3-6 6-4 우승이 WTA·호주오픈 공식 자료와 일치합니다.",
+    "2018 호주오픈 결승의 2시간 49분, 110대 108 포인트, 43번째 출전, 백핸드 범실 6 대 20, 대회 전체 40개/1,006포인트(3.9%) 등 숫자를 공식 분석 기사 그대로 옮겼습니다.",
+    "류마티스 관절염을 다룰 때 2019년 기사(‘건강과 관계없다’)와 2023년 기사(‘한 요인’)를 나란히 인용하고 진단·치료는 다루지 않는다고 밝혀 의료 주장을 피했습니다.",
+    "두 번째 은퇴 날짜를 공식 자료로 찾지 못했다고 명시하고 상태 라벨을 ‘WTA 프로필상 비활동’으로 둔 것은 WTA 프로필의 Inactive 표시와 일치합니다. 2024 윔블던 3회전(2회전에서 페르난데스 상대 승 뒤 리바키나와 3회전)과 2024 US오픈 16강도 확인됩니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "whyNotable 첫째 목록 항목",
+     "reason": "‘두 1위 기간 사이의 6년 넘는 간격’은 공식 자료와 맞지 않습니다. WTA 레전드 소개 글은 ‘가장 긴 간격’이라고만 적었고, 호주오픈 공식 결승 기사는 ‘정확히 6년 만의’(in exactly six years) 1위 복귀라고 적었습니다.",
+     "fix": "‘WTA는 두 1위 기간 사이의 6년 넘는 간격이 컴퓨터 랭킹 도입 이후 가장 길었다고 적었습니다.’를 ‘WTA는 두 1위 기간 사이의 간격이 컴퓨터 랭킹 도입 이후 가장 길었다고 적었고, 호주오픈 공식 기사는 정확히 6년 만의 1위 복귀라고 전했습니다.’로 바꿉니다."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "whyNotable 둘째 목록 항목",
+     "reason": "‘WTA는 그를 메이저 단식을 우승한 첫 덴마크 선수로 소개합니다’는 문단 머리에서 근거로 든 레전드 소개 글·공식 프로필에 없는 내용입니다. 이 표현은 WTA 2023년 6월 29일 복귀 발표 기사에 있습니다.",
+     "fix": "‘WTA는 2023년 복귀 발표 기사에서 그를 메이저 단식을 우승한 첫 덴마크 선수로 소개했습니다.’로 바꿉니다."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "recentForm·FAQ ‘보즈니아키는 지금 은퇴 상태인가요?’",
+     "reason": "현재 상태를 묻는 독자에게 가장 직접적인 WTA 기사(2025년 4월 7일: 셋째 임신 발표, 은퇴 미발표, 2025년 미출전, 호주오픈 해설)를 빠뜨렸고, 대신 JS로 불러오는 경기 목록 탭(‘no matches available for this year’)을 근거로 썼습니다. 이 탭은 로딩 실패 때도 같은 문구가 나와 근거로 약합니다.",
+     "fix": "recentForm에 ‘WTA는 2025년 4월 7일 기사에서 보즈니아키가 셋째 아이를 기다리고 있으며 은퇴를 발표하지 않았고, 2025년에는 경기에 나서지 않고 호주오픈 해설을 맡았다고 전했습니다.’를 링크와 함께 추가하고, 경기 목록 탭 링크는 빼거나 보조 근거로만 둡니다."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-woz-profile",
+     "url": "https://www.wtatennis.com/players/313402/caroline-wozniacki",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "1990-07-11 오덴세, 1.77m, 오른손잡이",
+      "상태 Inactive",
+      "최고 1위 2010-10-11, 타이틀 30",
+      "2006 윔블던 주니어 우승, 2019-06-15 데이비드 리와 결혼",
+      "2009(클리스터스)·2014(세레나) US오픈 준우승, 2024 US오픈 16강",
+      "2020 첫 은퇴(호주오픈 3회전 자베르), 2023 몬트리올 복귀"
+     ]
+    },
+    {
+     "id": "wta-woz-legend-bio",
+     "url": "https://www.wtatennis.com/news/4487560/legend-bio-carloine-wozniacki",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2026-04-14 게시",
+      "2008 스톡홀름 덴마크 여자 첫 타이틀, 2009 US오픈 오픈 시대 덴마크 첫 GS 결승",
+      "첫 기간 67주·통산 71주, 컴퓨터 랭킹 이후 최장 간격",
+      "2010 투어 최다 6타이틀, 2011 두바이·인디언웰스 포함 6타이틀, 2008~2018 11시즌 연속 우승, 2017 WTA 파이널스 비너스 상대 우승",
+      "카운터펀칭·체력·좌우 이동",
+      "올림픽 4회, 리우 기수, '마지막 시즌 뒤 스스로 원하는 방식으로 은퇴'(날짜 없음)"
+     ]
+    },
+    {
+     "id": "ao-2018-final",
+     "url": "https://ausopen.com/articles/match-report/great-dane-wozniacki-wins-maiden-slam",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "7-6(2) 3-6 6-4, 2번 시드 대 1번 시드·세계 1위 할렙",
+      "2시간 49분, 110대 108, 정확히 6년 만의 1위 복귀, 43번째 GS 출전"
+     ]
+    },
+    {
+     "id": "ao-2018-backhand",
+     "url": "https://ausopen.com/articles/features/ao-analyst-how-caros-backhand-ruled-night",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "결승 백핸드 범실 6 대 20, 대회 40개/1,006포인트(3.9%), 128명 중 더 적은 선수 2명, 결승 백핸드 위너 8"
+     ]
+    },
+    {
+     "id": "ao-honour-roll",
+     "url": "https://ausopen.com/history/honour-roll/womens-singles",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2018 보즈니아키 d. 할렙 7-6(2) 3-6 6-4"
+     ]
+    },
+    {
+     "id": "wta-woz-retire-plan-2019",
+     "url": "https://www.wtatennis.com/news/1519639/wozniacki-to-retire-following-australian-open",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2019-12-06 게시, 류마티스 관절염 진단(그해 여름), '건강과 관계없다', 가족·여행·RA 인식 개선"
+     ]
+    },
+    {
+     "id": "wta-woz-jabeur-2020",
+     "url": "https://www.wtatennis.com/news/1587494/wozniacki-s-career-ends-with-jabeur-defeat-in-melbourne",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2020-01-24 3회전 자베르 7-5 3-6 7-5 승(자베르 기준)"
+     ]
+    },
+    {
+     "id": "wta-woz-return-2023",
+     "url": "https://www.wtatennis.com/news/3547933/former-world-no1-wozniacki-announces-return-to-tour",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2023-06-29 복귀 발표, 몬트리올, 올리비아·제임스, 'coming back to something I love'",
+      "RA가 은퇴의 한 요인",
+      "메이저를 우승한 첫 덴마크 선수"
+     ]
+    },
+    {
+     "id": "wta-woz-uso-2024",
+     "url": "https://www.wtatennis.com/news/4103413/wozniacki-rediscovers-her-new-york-magic-to-return-to-us-open-round-of-16",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2024-08-31, 팔·허리 문제, 복귀 후 17-15, 2023 US오픈 16강 고프에게 패"
+     ]
+    },
+    {
+     "id": "wta-woz-wimbledon-2024-r2",
+     "url": "https://www.wtatennis.com/news/4051437/wozniacki-saves-match-points-in-wimbledon-victory-sets-clash-with-rybakina",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2024 윔블던 2회전 페르난데스 상대 승 뒤 3회전 리바키나전 — 2024 윔블던 3회전 근거"
+     ]
+    },
+    {
+     "id": "wta-woz-third-pregnancy-2025",
+     "url": "https://www.wtatennis.com/news/4244774/wozniacki-announces-third-pregnancy",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2025-04-07: 셋째 임신, 은퇴 미발표, 2025년 미출전, 호주오픈 해설 — 본문 누락 항목"
+     ]
+    },
+    {
+     "id": "wta-woz-matches-tab",
+     "url": "https://www.wtatennis.com/players/313402/name/matches",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "경기 목록 로딩 실패·'no matches available for this year' 표시 — 근거로 약함"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/petra-kvitova",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 25,
+    "sources": 14,
+    "usefulness": 20,
+    "depth": 15,
+    "language": 10,
+    "intent": 10,
+    "accessibility": 5
+   },
+   "total": 99,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "1990-03-08 빌로베츠 출생, 1.82m, 최고 2위(2011-10-31), 타이틀 31개(하드 20·잔디 6·클레이 5), WTA 1000 9개, 결승 31승 11패, 본선 514승 258패, GS 128승 59패가 WTA 공식 자료와 일치합니다.",
+    "2011 윔블던(샤라포바 6-3 6-4), 2014 윔블던(부샤드 6-3 6-0, 55분), 2019 호주오픈 준우승(오사카 7-6(2) 5-7 6-4, 페이지는 패자 기준으로 정확히 표기), 리우 동메달(키스 7-5 2-6 6-2)이 공식 기록과 맞습니다.",
+    "2016년 피습 사건을 WTA 2021년 기사 표현(왼손 다섯 손가락, 3시간 45분 수술)으로만 옮기고, 공식 자료끼리 날짜가 다르다(12월 16일 대 12월 20일)는 점을 확인해 ‘2016년 12월’로만 적은 신중함이 돋보입니다. 의료 진단·치료 주장은 없습니다.",
+    "은퇴 과정(2025-06-19 발표, 2025-08-25 US오픈 1회전 디안 파리전)과 상태 라벨 ‘은퇴 (2025 US오픈)’, 메타 제목·설명이 공식 기록과 일치하며, 내부 링크(디안 파리, 샤라포바, 오사카, 리바키나, 아자렌카)가 모두 존재합니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "whyNotable 셋째 목록 항목·signatureMatch.description",
+     "reason": "‘2위에 통산 27주’와 2014 결승의 ‘첫 서브 득점률 82%·서브 게임 실점 7포인트’는 문단 머리에서 근거로 든 2025년 8월 은퇴 보도·2023년 7월 윔블던 회고 기사, 그리고 signatureMatch.sourceUrl(2023년 기사)에 없고, 2025년 6월 19일 회고 기사에만 있습니다. 사실은 맞지만 출처 연결이 어긋납니다.",
+     "fix": "whyNotable의 ‘WTA는 그가 2위에 통산 27주 머물렀다고 적었습니다.’를 ‘WTA는 2025년 6월 19일 회고 기사에서 그가 2위에 통산 27주 머물렀다고 적었습니다.’로, signatureMatch의 ‘WTA 회고 기사는 그 경기에서’를 ‘WTA 2025년 6월 회고 기사는 그 경기에서’로 바꿉니다."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-kvitova-profile",
+     "url": "https://www.wtatennis.com/players/314206/petra-kvitova",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "1990-03-08 빌로베츠, 1.82m, 왼손잡이, 상태 Inactive",
+      "최고 2위 2011-10-31, 타이틀 31",
+      "아버지 이르지가 테니스 입문, 우상 나브라틸로바",
+      "2009 호바트 첫 타이틀, 2018 5타이틀, 2023 마이애미(리바키나)·베를린",
+      "베이징 2023 뒤 17개월 출산 휴가, 아들 페트르 2024-07-07, 2025 오스틴 복귀",
+      "피습일 2016-12-20 표기, 리우 동메달"
+     ]
+    },
+    {
+     "id": "wta-kvitova-retire-uso",
+     "url": "https://www.wtatennis.com/news/4349938/petra-kvitovas-brilliant-career-comes-to-an-end-in-first-round-of-us-open",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2025-08-25 US오픈 1회전 디안 파리에게 패",
+      "31타이틀(하드 20·잔디 6·클레이 5), WTA 1000 9, 결승 31-11",
+      "스포츠맨십상 8회(클리스터스와 공동 최다), 올림픽 4회, BJK컵 우승 6회 기여",
+      "514-258, GS 128-59, 포샤 아처 인용, 1990년대생 첫 GS 챔피언"
+     ]
+    },
+    {
+     "id": "wta-kvitova-curtain-2025",
+     "url": "https://www.wtatennis.com/news/4289767/before-the-curtain-falls-a-look-back-at-petra-kvitovas-top-career-moments",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2025-06-19 은퇴 계획 발표(윔블던 마지막 출전, US오픈 마무리)",
+      "flat, early strikes; sharp angles, clean winners",
+      "2014 결승 82% 첫 서브 득점, 서브 실점 7포인트",
+      "2위 27주, 2011 파이널스 5전 전승(아자렌카), 2023 마이애미 30번째 타이틀"
+     ]
+    },
+    {
+     "id": "wta-kvitova-wimbledon-2023",
+     "url": "https://www.wtatennis.com/news/3578733/wta-50-looking-back-at-kvitovas-dominance-at-wimbledon",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2010 윔블던 4강 세레나에게 패, 2011 결승 6-3 6-4, 1998 노보트나 이후 첫 체코 우승",
+      "2014 결승 6-3 6-0 55분, 잔디 74-22, 'I love grass'"
+     ]
+    },
+    {
+     "id": "wta-kvitova-2021-injury",
+     "url": "https://www.wtatennis.com/news/2176252/tragedy-triumph-and-10-years-petra-kvitova-wont-soon-forget",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2021-06-22 게시, 2016년 12월(기사상 12월 16일) 프로스테요프, 보일러 점검 사칭",
+      "왼손 다섯 손가락, 3시간 45분 수술, 복귀 가능성 매우 낮다는 집도의 판단",
+      "약 5개월 뒤 롤랑가로스 복귀 보세루프 6-3 6-2, 몇 주 뒤 버밍엄 우승(그해 유일)"
+     ]
+    },
+    {
+     "id": "wta-wimbledon-2011",
+     "url": "https://www.wtatennis.com/tournaments/904/wimbledon/2011",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2011 윔블던 6월 20일~7월 2일, 단식 우승 크비토바"
+     ]
+    },
+    {
+     "id": "ao-honour-roll",
+     "url": "https://ausopen.com/history/honour-roll/womens-singles",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "2019 오사카 d. 크비토바 7-6(2) 5-7 6-4"
+     ]
+    },
+    {
+     "id": "olympics-rio-bronze",
+     "url": "https://olympics.com/en/news/underdog-puig-stuns-kerber-to-win-first-ever-gold-for-puerto-rico",
+     "official": true,
+     "checkedAt": "2026-12-16T10:35:00+09:00",
+     "claims": [
+      "리우 2016 동메달 결정전 크비토바 d. 키스 7-5 2-6 6-2"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  }
+ ]
+}

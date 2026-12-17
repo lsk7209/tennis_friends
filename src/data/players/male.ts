@@ -713,7 +713,7 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
       "description": "후르카츠가 6-3, 3-6, 7-6(8)로 이긴 결승입니다. <a href=\"https://en.rolexshanghaimasters.com/en/media/news/hurkacz-delayed-title-defence\" target=\"_blank\" rel=\"noopener noreferrer\">상하이 마스터스 공식 회고</a>는 그가 상대의 매치 포인트 한 번을 막아낸 뒤 두 번째 마스터스 1000 타이틀을 얻었다고 기록합니다. 첫 두 세트를 한 세트씩 나눈 뒤의 결승이라는 점과, 매치 포인트를 막아낸 사실을 함께 읽을 수 있습니다. 최종 승리만으로 경기 내내 우세했다고 해석하지 않도록 돕는 사례입니다."
     },
     "fanAppeal": "<p>두 결승에서 서로 다른 전환 장면을 비교해 보는 관람 노트를 제안합니다. 마이애미에서는 첫 세트 5-6 리턴 게임, 상하이에서는 상대 매치 포인트가 있던 장면을 기준으로 잡습니다. 먼저 공식 기록으로 상황을 확인하고 영상에서 직접 본 선택만 적습니다.</p><p>노트 형식: 대회·연도 / 세트·게임 점수 / 서브 또는 리턴 / 다음 타구의 위치 / 포인트 결과 / 다시 확인할 질문. 가상 메모: “마이애미 첫 세트 5-6의 리턴 게임을 다시 보고, 리턴이 들어간 뒤 준비 위치를 확인하겠다.” 이 문장은 실제 분석 결과를 채운 것이 아니라 관찰할 질문의 예입니다. 하이라이트에 그 장면이 없으면 관찰하지 못한 것으로 남기세요.</p><p>패배 직전 장면에서 이겼다는 결과만으로 개인의 성격이나 다른 경기의 승부를 예측하기보다, 실제 포인트를 함께 보는 데 의미를 둡니다.</p>",
-    "recentForm": "<p><strong>자료 확인: 2026년 10월 20일. 경기 기록의 연도: 2021·2023년.</strong></p><p>마이애미 결승 보도와 윔블던 대진표는 2021년 기록입니다. 상하이 자료는 2026년에 게시된 글에서 2023년 결승을 회고하는 부분을 사용했습니다. 게시일과 경기 연도를 구분해 읽으세요.</p><p>현재 순위·부상 상태·출전 일정은 이 기록으로 판단할 수 없습니다. 이후 결과와 현재 정보를 확인하려면 <a href=\"https://www.atptour.com/en/players/hubert-hurkacz/hb71/overview\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 선수 프로필</a>을 따로 대조하세요. 이 링크는 최신 정보 확인 경로이며 위 역사 사실은 실제 읽은 대회 자료를 근거로 삼았습니다.</p>",
+    "recentForm": "<p><strong>자료 확인: 2026년 12월 12일. 경기 기록의 연도: 2021·2023년. 2024년 이후 흐름은 게시일이 있는 공식 자료 기준입니다.</strong></p><p>마이애미 결승 보도와 윔블던 대진표는 2021년 기록입니다. 상하이 자료는 2026년 10월 7일에 게시된 글에서 2023년 결승을 회고하는 부분을 사용했습니다. 게시일과 경기 연도를 구분해 읽으세요.</p><h3>공식 프로필의 기본 정보</h3><p>키는 공식 자료마다 1cm 차이가 납니다. <a href=\"https://ausopen.com/players/poland/hubert-hurkacz\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 프로필</a>은 196cm, <a href=\"https://www.rolandgarros.com/en-us/players/31976-h.hurkacz\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>은 1.95m로 적습니다. 두 프로필 모두 폴란드 브로츠와프 출생, 오른손잡이, 단식 최고 순위 6위로 표기합니다. 호주오픈 프로필이 2026년 12월 9일(멜버른 시간) 갱신 기준으로 표기한 단식 순위는 30위입니다.</p><h3>2023년 상하이 우승 이후</h3><p><a href=\"https://en.rolexshanghaimasters.com/en/media/news/hurkacz-delayed-title-defence\" target=\"_blank\" rel=\"noopener noreferrer\">상하이 마스터스의 2026년 10월 7일 기사</a>에 따르면 2023년 상하이 이후 그의 단식 타이틀은 2024년 에스토릴 오픈 하나입니다. 같은 기사는 그가 2024년 윔블던에서 처음 다친 오른쪽 무릎 때문에 2025년 7월 수술을 받았다고 전합니다. 2026년에는 폴란드의 유나이티드컵 우승에 힘을 보탰고, 기사 게시 시점에는 청두 결승과 베이징 4강을 거쳐 2025년 4월 이후 처음으로 톱30 복귀를 앞두고 있었습니다.</p><p>이 내용은 게시일이 있는 기사와 갱신일이 있는 프로필을 옮긴 것이며, 현재 몸 상태나 다음 대회 출전 여부를 뜻하지 않습니다. 이후 결과와 현재 정보는 <a href=\"https://www.atptour.com/en/players/hubert-hurkacz/hb71/overview\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 선수 프로필</a>에서 따로 확인하세요. 이 링크는 최신 정보 확인 경로이며, 위 사실은 실제로 읽은 대회 자료와 그랜드슬램 대회 프로필을 근거로 삼았습니다.</p>",
     "faq": [
       {
         "question": "후르카츠의 마스터스 우승과 윔블던 성적은 어떻게 다른가요?",
@@ -3182,63 +3182,9 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'kei-nishikori': {
         name: '니시코리 케이', nameEn: 'Kei Nishikori', country: 'Japan', countryFlag: '🇯🇵', image: '/images/players/kei-nishikori.png', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '아시아 남자 테니스의 자존심. 빠른 발과 뛰어난 리턴 능력, 그리고 시그니처인 "Air-K" 점프 샷으로 유명합니다.',
-        detailedProfile: {
-            faq: [
-                {
-                    question: "니시코리 케이 선수의 플레이 스타일은 어떤가요?",
-                    answer: "니시코리 케이 선수는 독특하고 강력한 플레이 스타일을 가지고 있으며, 팬들에게 깊은 인상을 주는 경기를 펼칩니다."
-                },
-                {
-                    question: "니시코리 케이 선수의 주요 성과는 무엇인가요?",
-                    answer: "다양한 투어 대회에서 우수한 성적을 거두었으며, 꾸준히 상위 랭킹을 유지하고 있는 톱 클래스 선수입니다."
-                },
-                {
-                    question: "니시코리 케이 선수는 어떤 국적의 선수인가요?",
-                    answer: "국제 무대에서 자국을 대표하여 활약하고 있는 자랑스러운 테니스 선수입니다."
-                },
-                {
-                    question: "니시코리 케이 선수에 대한 재미있는 사실이 있나요?",
-                    answer: "경기장 밖에서도 팬들과 적극적으로 소통하며, 테니스 외에도 다양한 관심사를 가지고 있는 매력적인 선수입니다."
-                }
-            ],
-            oneLineSummary: '아시아 남자 테니스 역대 최고 순위(4위), 불리한 신체 조건을 극복한 "샷 메이킹의 마법사".',
-            whyNotable: `
-                <p><strong>"아시아 테니스의 선구자"</strong></p>
-                <p>니시코리 케이는 2014년 US 오픈 준우승을 차지하며 아시아 남자 선수 최초로 그랜드슬램 결승에 진출했습니다. 서양 선수들에 비해 왜소한 체격(178cm)임에도 불구하고, 5세트 접전에서 특히 강했던 정신력과 체력으로 세계 4위까지 올랐습니다.</p>
-                <p>그의 성공은 수많은 아시아 테니스 키즈들에게 "할 수 있다"는 희망을 심어주었습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"공격적인 베이스라이너 + 샷 메이커"</strong></p>
-                <p>니시코리는 베이스라인에 바짝 붙어서 라이징 볼을 처리하는 능력이 탁월합니다. 박자를 뺏는 빠른 템포의 스트로크로 상대를 좌우로 흔듭니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>백핸드:</strong> 투어 전체에서도 손꼽히는 명품 투핸드 백핸드. 다운더라인 공격은 그의 가장 강력한 무기입니다.</li>
-                    <li><strong>Air-K:</strong> 기회가 오면 공중으로 점프하며 포핸드 위너를 꽂아 넣는 '에어 케이'는 그의 트레이드마크입니다.</li>
-                    <li><strong>리턴:</strong> 상대의 서브를 베이스라인 안쪽에서 받아치며 공격적인 포지션을 선점합니다.</li>
-                </ul>
-            `,
-            hexagonStats: [
-                { name: '스피드 (Speed)', score: 9.5, description: '코트 위를 날아다니는 듯한 민첩성.' },
-                { name: '백핸드 (Backhand)', score: 9.5, description: '조코비치, 머레이와 비견되는 백핸드 마스터.' },
-                { name: '리턴 (Return)', score: 9, description: '공격적인 리턴으로 상대를 압박.' },
-                { name: '멘탈 (Mental)', score: 9, description: '5세트의 사나이. 끝까지 포기하지 않음.' },
-                { name: '파워 (Power)', score: 7.5, description: '체격의 한계로 인해 절대적인 파워는 부족.' },
-                { name: '서브 (Serve)', score: 7, description: '그의 유일한 아킬레스건.' }
-            ],
-            growthStory: `
-                <p>일본 시마네현 출신으로, 14세 때 소니 회장의 후원으로 미국 플로리다의 닉 볼리티에리 아카데미로 유학을 떠났습니다.</p>
-                <p>'프로젝트 45'(이전 일본 최고 랭킹 46위를 넘어서겠다는 목표)를 훨씬 뛰어넘어 세계 4위까지 오르며 아시아 테니스의 역사를 새로 썼습니다. 잦은 부상으로 "유리몸"이라는 비판도 받지만, 챌린저 대회부터 다시 시작하여 재기를 꿈꾸는 그의 도전은 현재진행형입니다.</p>
-            `,
-            signatureMatch: {
-                title: '2014 US 오픈 4강 vs 노박 조코비치',
-                date: '2014. 09. 06',
-                description: '테니스계를 충격에 빠뜨린 이변. 당대 최강 조코비치를 상대로 30도가 넘는 폭염 속에서 4세트 승리를 거두며 아시아 남자 선수 최초로 그랜드슬램 결승에 진출했습니다.'
-            },
-            recentForm: `
-                <p><strong>"끝없는 도전"</strong></p>
-                <p>큰 부상으로 인해 랭킹이 많이 떨어졌지만, 2024년 몬트리올 마스터스 8강에 오르는 등 여전한 클래스를 보여주고 있습니다. 그의 마지막 목표는 다시 한번 메이저 대회에서 경쟁력을 증명하는 것입니다.</p>
-            `
-        }
+        longBio: "일본의 남자 프로 테니스 선수였습니다. 2014년 US오픈 준우승, 2016년 리우 올림픽 동메달, ATP 투어 단식 12회 우승, 커리어 최고 4위(2015년 3월)를 기록했습니다. 2026년 4월 은퇴를 예고했고 2026년 10월 도쿄 재팬오픈에서 마지막 경기를 치렀습니다.",
+        detailedProfile: {"oneLineSummary":"2014 US오픈 준우승, 2016 리우 올림픽 동메달, 최고 4위를 거두고 2026년 10월 은퇴한 일본 선수.","whyNotable":"<p>니시코리 케이(錦織圭, Kei Nishikori)는 일본의 남자 프로 테니스 선수였습니다. <a href=\"https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2020 ATP 미디어 가이드</a>에 따르면 1989년 12월 29일 일본 시마네에서 태어났고, 키 1.78m, 오른손잡이에 투핸드 백핸드를 칩니다.</p><ul><li>2014년 US오픈 결승 진출. 4강에서 당시 세계 1위 <a href=\"/players/novak-djokovic\">노박 조코비치</a>를 이겼고, 결승에서 <a href=\"/players/marin-cilic\">마린 칠리치</a>에게 졌습니다. 2020 미디어 가이드는 이를 아시아 남자 선수 최초의 그랜드슬램 단식 결승으로 적었습니다.</li><li>2016년 리우 올림픽 동메달. 동메달 결정전에서 <a href=\"/players/rafael-nadal\">라파엘 나달</a>을 3세트 끝에 이겼고, ATP는 일본의 96년 만의 올림픽 테니스 메달이라고 전했습니다.</li><li>ATP 투어 단식 우승 12회(도쿄 2012·2014 포함), 준우승 14회(2020 ATP 미디어 가이드 기준).</li><li>커리어 최고 4위(2015년 3월 2일). ATP는 그를 일본 선수 최초의 10위 진입자로 소개했습니다.</li></ul><p>2026년 4월 30일 시즌 끝 은퇴를 발표했고, 2026년 10월 도쿄 재팬오픈에서 마지막 경기를 치렀습니다. 은퇴한 선수이므로 현재 순위는 적지 않습니다. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>ATP는 2026년 10월 1일 <a href=\"https://www.atptour.com/en/news/nishikori-retirement-tribute-2026\" target=\"_blank\" rel=\"noopener noreferrer\">은퇴 헌정 기사</a>에서 니시코리의 경기를 빠른 발, 타이밍, 공을 일찍 치는 능력으로 더 강한 상대를 상대로도 경기를 주도했다고 설명했습니다. 이 페이지는 이 설명 이상으로 샷별 순위나 속도 같은 수치를 적지 않습니다. 공식 자료로 확인하지 못했기 때문입니다.</p><p>‘공을 일찍 친다’는 말은 바운드가 정점에 오르기 전에 맞힌다는 뜻으로 흔히 쓰입니다(편집부 설명). 영상을 볼 때는 니시코리가 베이스라인 안쪽에 서서 치는 장면이 랠리 몇 번째 공에서 나오는지 적어 보세요.</p><h3>관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"니시코리 관전 기록표\" tabindex=\"0\"><table><caption>니시코리 경기 영상을 볼 때 쓰는 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">랠리 길이</th><td>포인트마다 공을 주고받은 횟수를 대략 4회 이하·5~8회·9회 이상으로 나눠 적기</td><td>“5~8회 구간에서 3득점 2실점”</td></tr><tr><th scope=\"row\">득점 방식</th><td>위너로 끝났는지, 상대 실수로 끝났는지 구분</td><td>“위너 2, 상대 실수 4”</td></tr><tr><th scope=\"row\">중요한 점수</th><td>30-30, 듀스, 브레이크 포인트에서 선택한 샷</td><td>“브레이크 포인트에서 크로스 랠리 유지”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주는 것이며 실제 경기 분석 결과가 아닙니다. 동호회 경기에도 같은 표를 써서 내가 어떤 랠리 길이에서 점수를 많이 잃는지 확인해 볼 수 있습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"니시코리 연도별 주요 기록\" tabindex=\"0\"><table><caption>니시코리 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2012년</th><td>도쿄 대회 우승</td><td>ATP 은퇴 발표 기사</td></tr><tr><th scope=\"row\">2014년</th><td>4회 우승, 54승 14패, US오픈 준우승(4강 조코비치전 승, 결승 칠리치전 패), ATP 파이널스 4강</td><td>ATP 은퇴 발표·헌정 기사</td></tr><tr><th scope=\"row\">2015년 3월 2일</th><td>커리어 최고 4위</td><td>2020 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2016년</th><td>8월 리우 올림픽 동메달(동메달 결정전 나달전 승), 시즌 말 ATP 파이널스 4강</td><td>2020 ATP 미디어 가이드·ATP 헌정 기사</td></tr><tr><th scope=\"row\">2014~16, 2018년</th><td>ATP 파이널스 4회 출전</td><td>ATP 은퇴 발표 기사</td></tr><tr><th scope=\"row\">2025년</th><td>마지막 투어 레벨 대회는 신시내티 오픈, 이후 미국 서배너 챌린저 출전</td><td>ATP 은퇴 발표 기사(2026년 4월)</td></tr><tr><th scope=\"row\">2026년 4월 30일</th><td>시즌 끝 은퇴 발표</td><td>ATP 은퇴 발표 기사</td></tr><tr><th scope=\"row\">2026년 10월</th><td>도쿄 재팬오픈 1회전 프랜시스 티아포전, 마지막 경기</td><td>ATP 헌정 기사·Tennis TV 경기 페이지</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.atptour.com/en/news/nishikori-retirement-announcement-april-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 발표 기사(2026년 4월 30일)</a>, <a href=\"https://www.atptour.com/en/news/nishikori-retirement-tribute-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 헌정 기사(2026년 10월 1일)</a>, <a href=\"https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2020 ATP 미디어 가이드 선수 소개(L~Q)</a>, <a href=\"https://www.tennistv.com/videos/4584811/tokyo-2026-r1-nishikori-tiafoe\" target=\"_blank\" rel=\"noopener noreferrer\">Tennis TV 2026 도쿄 1회전 경기 페이지</a>. 표는 대표 기록만 고른 것입니다. ATP 기사는 후반기 부상 고생을 언급하지만 부위나 시기는 적지 않아 이 페이지도 적지 않았습니다.</p>","signatureMatch":{"title":"2014 US오픈 4강 vs 노박 조코비치","date":"2014년 9월","description":"ATP 은퇴 헌정 기사에 따르면 니시코리는 이 대회에서 밀로시 라오니치를 5세트 끝에, 8강에서 스탄 바브린카를 이겼고, 4강에서 조코비치를 4세트 만에 꺾었습니다. 결승에서는 마린 칠리치에게 졌습니다. 세트별 점수는 이 페이지가 공식 자료로 확인하지 못해 적지 않았습니다. 영상을 볼 때는 니시코리가 리턴 직후 두 번째 공을 베이스라인 안쪽에서 치는 횟수를 세어 보세요. 이 횟수는 독자가 기록할 항목입니다.","sourceUrl":"https://www.atptour.com/en/news/nishikori-retirement-tribute-2026"},"fanAppeal":"<p>니시코리의 영향은 다음 세대 일본 선수의 말에서도 보입니다. ATP <a href=\"https://www.atptour.com/en/news/nishikori-retirement-tribute-2026\" target=\"_blank\" rel=\"noopener noreferrer\">헌정 기사</a>에서 사카모토 레이는 그를 “슈퍼스타”라 부르며 “어릴 때부터 그의 경기를 보며 자랐고, 평생의 우상이었다”고 말했습니다.</p><p>2026년 4월 ATP <a href=\"https://www.atptour.com/en/news/nishikori-retirement-announcement-april-2026\" target=\"_blank\" rel=\"noopener noreferrer\">은퇴 발표 기사</a>는 그의 투어 레벨 통산 승수를 451승으로, 결정 세트 승률을 72.4%로 적었습니다. 이 수치들은 기사 시점(2026년 4월) 기준입니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일. 은퇴한 선수입니다.</strong></p><p>니시코리는 2026년 4월 30일 “이번 시즌 끝에 프로 테니스에서 은퇴하기로 했다”고 밝혔습니다(<a href=\"https://www.atptour.com/en/news/nishikori-retirement-announcement-april-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 같은 기사는 그의 마지막 투어 레벨 대회가 2025년 신시내티 오픈이었고, 이후 챌린저 대회에 나섰다고 적었습니다. ATP는 2026년 10월 1일 그가 도쿄 재팬오픈에서 마지막 경기를 치렀다고 전했고(<a href=\"https://www.atptour.com/en/news/nishikori-retirement-tribute-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 헌정 기사</a>), 대회 공식 중계 페이지는 그 경기를 1회전 <a href=\"/players/frances-tiafoe\">프랜시스 티아포</a>전으로 표기합니다(<a href=\"https://www.tennistv.com/videos/4584811/tokyo-2026-r1-nishikori-tiafoe\" target=\"_blank\" rel=\"noopener noreferrer\">Tennis TV</a>). 점수는 공식 자료로 확인하지 못해 적지 않았습니다.</p>","faq":[{"question":"니시코리는 언제 은퇴했나요?","answer":"2026년 4월 30일 시즌 끝 은퇴를 발표했고, 2026년 10월 도쿄 재팬오픈 1회전 프랜시스 티아포전이 마지막 경기였습니다."},{"question":"그랜드슬램 최고 성적은 무엇인가요?","answer":"2014년 US오픈 준우승입니다. 4강에서 노박 조코비치를 이겼고 결승에서 마린 칠리치에게 졌습니다."},{"question":"올림픽 메달이 있나요?","answer":"2016년 리우 올림픽 남자 단식 동메달입니다. 동메달 결정전에서 라파엘 나달을 3세트 끝에 이겼습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"4위입니다. 2020 ATP 미디어 가이드는 그 날짜를 2015년 3월 2일로 적고 있습니다."}]},
+        careerStatus: "은퇴 (2026년 10월, 도쿄 재팬오픈)"
     },
     'soonwoo-kwon-legacy': {
         name: '권순우', nameEn: 'Soonwoo Kwon', country: 'Korea', countryFlag: '🇰🇷', image: '/images/players/soonwoo-kwon.png', gender: 'male',
@@ -3633,69 +3579,9 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     },
     'daniel-evans': {
         name: '다니엘 에반스', nameEn: 'Daniel Evans', country: 'United Kingdom', countryFlag: '🇬🇧', image: '/images/players/daniel-evans.png', gender: 'male', plays: 'Right-handed', backhand: 'One-handed',
-        longBio: '영국의 테크니션. 작은 체구지만 정교한 슬라이스와 뛰어난 네트 플레이, 그리고 창의적인 경기 운영으로 상대를 혼란에 빠뜨리는 지능적인 플레이어입니다.',
-        detailedProfile: {
-            oneLineSummary: '175cm의 "작은 거인", 현란한 슬라이스와 천재적인 감각으로 상대를 가지고 노는 테크니션.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🃏 "코트 위의 트릭스터"</div>
-                    <p>요즘 테니스에서 보기 드문 <strong>다양성</strong>을 가진 선수입니다. 일정한 리듬으로 치는 현대 테니스 선수들에게 에반스의 불규칙한 슬라이스와 템포 변화는 쥐약과도 같습니다. 세계 1위였던 조코비치도 2021 몬테카를로 마스터스에서 에반스의 변칙 플레이에 말려 패배했습니다.</p>
-                </div>
-                <p>과거의 방황(약물 검사 양성으로 인한 자격 정지)을 딛고 돌아와 영국 랭킹 1위까지 올랐던 '돌아온 탕아' 스토리도 흥미롭습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"올코트 플레이어 & 슬라이스 마스터"</strong></p>
-                <p>힘으로 맞붙기보다는 머리를 씁니다. 백핸드 슬라이스로 상대를 낮은 위치로 끌어내린 뒤, 기습적인 네트 대시로 마무리하는 패턴이 일품입니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎩 에반스의 3가지 "마법"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>백핸드 슬라이스:</strong> 투어 전체에서 가장 낮은 탄도로 깔리는 슬라이스를 구사합니다. 상대 무릎 높이 아래로 공이오니 공격하기가 매우 까다롭습니다.</li>
-                        <li><strong>발리:</strong> 복식 경기도 많이 뛰는 만큼 네트 플레이가 매우 자연스럽고 센스 있습니다.</li>
-                        <li><strong>변칙 운영:</strong> 서브 앤 발리, 칩 앤 차지 등 클래식한 전술을 현대적으로 해석하여 상대를 교란합니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '손감각 (Touch)', score: 10, description: '라켓 컨트롤 능력은 천재적.' },
-                { name: '전술 (Tactics)', score: 9.5, description: '상대를 함정에 빠뜨리는 설계.' },
-                { name: '네트 (Net)', score: 9, description: '발리 타이밍과 코스 선택이 탁월.' },
-                { name: '백핸드 (Backhand)', score: 8.5, description: '슬라이스는 최상급, 드라이브는 평범.' },
-                { name: '이동 (Movement)', score: 8, description: '빠르고 민첩함.' },
-                { name: '파워 (Power)', score: 6, description: '파워보다는 기술로 승부.' }
-            ],
-            growthStory: `
-                <p>영국 버밍엄 출신으로 주니어 시절부터 '악동' 기질이 있었으나 재능만큼은 확실했습니다. 2017년 코카인 양성 반응으로 1년 자격 정지를 당하며 선수 생명이 끝날 뻔했으나, 밑바닥부터 다시 시작하여 Top 30까지 올라온 집념의 사나이입니다.</p>
-            `,
-            signatureMatch: {
-                title: '2021 몬테카를로 마스터스 16강 vs 노박 조코비치',
-                date: '2021. 04. 15',
-                description: '세계 1위 조코비치를 상대로 클레이 코트에서 거둔 충격적인 승리. 에반스의 끊임없는 슬라이스와 변칙 플레이에 조코비치가 리듬을 완전히 잃고 무너졌습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🗣️ "솔직한 입담"</div>
-                    <p>인터뷰에서 가식 없이 자신의 생각(심지어 동료 선수 비판까지)을 쏟아내는 것으로 유명합니다. 호불호가 갈리지만, 솔직해서 좋다는 팬들도 많습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"베테랑의 품격"</strong></p>
-                <p>30대 중반의 나이에도 여전히 투어에서 경쟁력을 보여주고 있습니다. 특히 2023년 워싱턴 오픈에서 우승하며 건재함을 과시했습니다. 단식과 복식을 병행하며 체력적 부담이 있지만 테니스를 즐기는 모습입니다.</p>
-            `,
-            faq: [
-                {
-                    question: '키가 작은데 불리하지 않나요?',
-                    answer: '요즘 테니스 추세가 장신화되어 불리한 점은 분명 있습니다. 특히 서브 파워에서 밀립니다. 하지만 에반스는 빠른 발과 낮은 무게중심을 이용한 수비, 그리고 뛰어난 손감각으로 이를 극복했습니다.'
-                },
-                {
-                    question: '슬라이스만 치나요?',
-                    answer: '백핸드 드라이브도 칠 수 있지만, 전략적으로 슬라이스를 90% 이상 사용합니다. 이는 상대에게 낮은 공을 강요하고 자신의 다음 샷을 준비할 시간을 벌기 위함입니다.'
-                },
-                {
-                    question: '축구를 좋아하나요?',
-                    answer: '네, 애스턴 빌라 FC의 광적인 팬으로 유명합니다. 훈련이나 경기 중에도 축구 소식을 챙겨볼 정도입니다.'
-                }
-            ]
-        }
+        longBio: "영국의 전 프로 테니스 선수입니다. 2021년 멜버른, 2023년 워싱턴 ATP 500에서 우승했고 2023년 8월 커리어 최고 21위에 올랐습니다. 2026년 7월 윔블던 복식을 끝으로 은퇴했습니다.",
+        detailedProfile: {"oneLineSummary":"2023 워싱턴 ATP 500 우승, 최고 21위를 기록하고 2026년 7월 윔블던 복식을 끝으로 은퇴한 영국 선수.","whyNotable":"<p>다니엘(댄) 에반스(Daniel Evans)는 영국의 남자 프로 테니스 선수였습니다. <a href=\"https://www.atptour.com/-/media/files/media-guide/2022/2022-atp-media-guide-player-bios-birthdays.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2022 ATP 미디어 가이드</a>에 따르면 1990년 5월 23일 영국 버밍엄에서 태어났고, 키 1.75m, 오른손잡이에 원핸드 백핸드를 칩니다.</p><ul><li>ATP 투어 단식 2회 우승: 2021년 멜버른 머레이 리버 오픈, 2023년 워싱턴 ATP 500(<a href=\"https://www.lta.org.uk/news/2026/july/britains-dan-evans-retires-from-professional-tennis/\" target=\"_blank\" rel=\"noopener noreferrer\">영국테니스협회(LTA) 은퇴 기사</a>).</li><li>커리어 최고 21위. LTA는 2023년 8월 워싱턴 우승 뒤 도달했다고 적었습니다.</li><li>2021년 몬테카를로 마스터스 1000에서 당시 세계 1위 노박 조코비치를 이기고 4강에 올랐습니다(2022 ATP 미디어 가이드).</li><li>2015년 데이비스컵 우승 멤버였고(<a href=\"https://www.atptour.com/en/news/evans-wimbledon-2026-finishes-singles-career\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>), LTA 기준 28번의 타이에서 단식 14승·복식 4승을 거뒀습니다.</li><li>그랜드슬램 최고 성적은 2021년 US오픈 4회전입니다(LTA).</li></ul><p>2026년 7월 은퇴한 선수이므로 현재 순위는 적지 않습니다. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>이 페이지는 에반스의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 사실은 오른손잡이에 원핸드 백핸드를 친다는 것(2022 ATP 미디어 가이드)과 복식에도 꾸준히 나섰다는 것입니다. 2024년 파리 올림픽에서는 앤디 머리와 복식 짝을 이뤘고, 2026년 윔블던에서는 헨리 설과 복식에 나섰습니다(<a href=\"https://www.atptour.com/en/news/evans-wimbledon-2026-finishes-singles-career\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</p><p>슬라이스를 얼마나 자주 썼는지, 네트에 몇 번 나왔는지 같은 수치는 공식 자료로 확인하지 못해 적지 않았습니다.</p><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>포인트마다 랠리 길이를 4회 이하, 5~8회, 9회 이상으로 나눠 적기</li><li>위너로 끝났는지 상대 실수로 끝났는지 구분하기</li><li>30-30, 듀스, 브레이크 포인트에서 에반스 선수가 고른 샷 방향 적기</li></ul><p>이 항목은 관찰 기준의 예시일 뿐 선수의 기술을 평가한 결과가 아닙니다. 같은 표를 동호회 경기에 써서 내가 어느 랠리 길이에서 점수를 잃는지 확인해 볼 수 있습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"에반스 주요 기록(2026년 12월 17일 확인)\" tabindex=\"0\"><table><caption>에반스 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1990년</th><td>5월 23일 버밍엄 출생</td><td>2022 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2009년</th><td>데이비스컵 데뷔(폴란드전)</td><td>LTA 은퇴 기사</td></tr><tr><th scope=\"row\">2015년</th><td>영국 데이비스컵 우승 멤버</td><td>ATP 기사</td></tr><tr><th scope=\"row\">2021년</th><td>멜버른 머레이 리버 오픈 우승, 몬테카를로 4강(조코비치전 승), US오픈 4회전</td><td>LTA·2022 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2023년 8월</th><td>워싱턴 ATP 500 우승(결승 탈론 흐릭스푸르전), 커리어 최고 21위</td><td>LTA 은퇴 기사</td></tr><tr><th scope=\"row\">2024년</th><td>파리 올림픽 남자 복식 출전(앤디 머리와)</td><td>ATP 기사</td></tr><tr><th scope=\"row\">2026년 6월 24일</th><td>윔블던 예선 2회전에서 트리스탄 스쿨케이트에게 5-7, 0-6 패, 마지막 단식 경기</td><td>ATP 기사</td></tr><tr><th scope=\"row\">2026년 7월</th><td>윔블던 남자 복식(헨리 설과)에서 9번 시드 위고 니스·에두아르 로제바슬랭 조에 패, 은퇴</td><td>LTA 은퇴 기사(2026년 7월 1일)</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.lta.org.uk/news/2026/july/britains-dan-evans-retires-from-professional-tennis/\" target=\"_blank\" rel=\"noopener noreferrer\">LTA 은퇴 기사(2026년 7월 1일)</a>, <a href=\"https://www.atptour.com/en/news/evans-wimbledon-2026-finishes-singles-career\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 윔블던 예선 기사(2026년 6월)</a>, <a href=\"https://www.atptour.com/-/media/files/media-guide/2022/2022-atp-media-guide-player-bios-birthdays.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2022 ATP 미디어 가이드 선수 소개</a>. 표는 대표 기록만 고른 것입니다. 2022 미디어 가이드는 당시 최고 순위를 22위(2021년 9월 27일)로 적었지만, 이후 2023년 8월 21위로 높아졌다는 LTA·ATP 기사를 따랐습니다.</p>","signatureMatch":{"title":"2021 몬테카를로 마스터스 vs 노박 조코비치","date":"2021년 4월","description":"2022 ATP 미디어 가이드는 에반스가 2021년 몬테카를로 마스터스 1000에서 당시 세계 1위 조코비치를 이기고 4강에 올랐다고 적고 있습니다. 세트 점수와 라운드는 이 페이지가 공식 자료로 확인하지 못해 적지 않았습니다. 영상을 볼 때는 에반스의 원핸드 백핸드가 포인트를 끝낸 장면이 몇 번인지 직접 세어 보세요. 이 횟수는 독자가 기록할 항목입니다.","sourceUrl":"https://www.atptour.com/-/media/files/media-guide/2022/2022-atp-media-guide-player-bios-birthdays.pdf"},"fanAppeal":"<p>마지막 단식 경기 뒤 에반스는 “오늘이 끝이지만 모두 즐거운 기억”이라고 말했습니다(<a href=\"https://www.atptour.com/en/news/evans-wimbledon-2026-finishes-singles-career\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 같은 기사에 따르면 그는 2026년 시즌 젊은 영국 선수 헨리 설을 지도했고, 마지막 윔블던에서 그와 복식을 함께 뛰었습니다.</p><p>함께 볼 만한 프로필: 2021년 몬테카를로 상대 <a href=\"/players/novak-djokovic\">노박 조코비치</a>, 파리 올림픽 복식 파트너 <a href=\"/players/andy-murray\">앤디 머리</a>.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일. 은퇴한 선수입니다.</strong></p><p><a href=\"https://www.lta.org.uk/news/2026/july/britains-dan-evans-retires-from-professional-tennis/\" target=\"_blank\" rel=\"noopener noreferrer\">LTA</a>는 2026년 7월 1일 에반스가 윔블던 남자 복식에서 탈락한 뒤 공식 은퇴했다고 전했습니다. 마지막 단식 경기는 2026년 6월 24일 윔블던 예선 2회전이었습니다(<a href=\"https://www.atptour.com/en/news/evans-wimbledon-2026-finishes-singles-career\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</p>","faq":[{"question":"에반스는 은퇴했나요?","answer":"네. 2026년 7월 윔블던 남자 복식(헨리 설과 출전)을 끝으로 은퇴했습니다. 마지막 단식 경기는 2026년 6월 24일 윔블던 예선 2회전이었습니다."},{"question":"투어 우승은 몇 번인가요?","answer":"ATP 투어 단식 2회입니다. 2021년 멜버른 머레이 리버 오픈과 2023년 워싱턴 ATP 500입니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"21위입니다. 영국테니스협회는 2023년 8월 워싱턴 우승 뒤 도달했다고 적었습니다."},{"question":"원핸드 백핸드인가요?","answer":"네. 2022 ATP 미디어 가이드는 오른손잡이, 원핸드 백핸드로 적고 있습니다."}]},
+        careerStatus: "은퇴 (2026년 7월, 윔블던 복식)"
     },
     'roberto-carballes-baena': {
         name: '로베르토 카르바예스 바에나', nameEn: 'Roberto Carballes Baena', country: 'Spain', countryFlag: '🇪🇸', image: '/images/players/roberto-carballes-baena.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
@@ -4491,69 +4377,9 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     },
     'aslan-karatsev': {
         name: '아슬란 카라체프', nameEn: 'Aslan Karatsev', country: 'Russia', countryFlag: '🇷🇺', image: '/images/players/aslan-karatsev.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '러시아의 비밀병기. 2021 호주 오픈 4강 신화를 쓰며 혜성처럼 등장했습니다. 탄탄한 종아리 근육에서 나오는 폭발적인 스트로크는 투어 최고 수준입니다.',
-        detailedProfile: {
-            oneLineSummary: '혜성처럼 등장해 세계를 놀라게 한 "러시아산 비밀병기", 탄탄한 종아리에서 뿜어져 나오는 폭발적인 화력.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">☄️ "신데렐라 맨"</div>
-                    <p>2021년 호주 오픈에서 예선 통과자(Qualifier) 신분으로 4강까지 진출하는 기적을 썼습니다. 이는 오픈 시대(1968년 이후) 최초의 기록입니다. 무명 시절 챌린저 대회를 전전했으나, 20대 후반에 잠재력이 폭발하며 단숨에 스타덤에 올랐습니다. "종아리 미남"으로 불릴 만큼 엄청난 하체 근육이 화제가 되기도 했습니다.</p>
-                </div>
-                <p>일단 터지면 조코비치도 막기 힘든 폭발력을 가진, 투어에서 가장 위험한 선수 중 한 명입니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"베이스라인 폭격기"</strong></p>
-                <p>군더더기 없는 짧은 테이크백에서 나오는 번개 같은 스트로크가 특징입니다. 공이 바운드되자마자 치는 타이밍이 매우 빠릅니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🦁 아슬란의 3가지 "폭발력"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>종아리 파워:</strong> 탄탄한 하체에서 나오는 힘으로 공을 강하게 눌러 칩니다. 공의 무게감이 다릅니다.</li>
-                        <li><strong>양손 리턴:</strong> 샷의 준비 동작이 짧아 리턴 에이스를 자주 만들어냅니다. 그의 리턴 게임은 상대에게 큰 공포입니다.</li>
-                        <li><strong>라이징 샷:</strong> 공이 튀어 오르는 정점에서 타격하여 상대의 시간을 뺏습니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '파워 (Power)', score: 9.5, description: '맞으면 터지는 화력.' },
-                { name: '리턴 (Return)', score: 9, description: '공격적인 리턴.' },
-                { name: '포핸드 (Forehand)', score: 9, description: '위력적인 결정구.' },
-                { name: '백핸드 (Backhand)', score: 8.5, description: '빠르고 정확함.' },
-                { name: '이동 (Movement)', score: 8, description: '탄탄한 하체.' },
-                { name: '기복 (Consistency)', score: 6, description: '컨디션에 따른 기복이 심함.' }
-            ],
-            growthStory: `
-                <p>러시아 블라디캅카스 출신입니다. 이스라엘, 독일, 스페인 등 여러 나라를 떠돌며 훈련비가 없어 어려움을 겪었습니다. 포기하지 않고 버틴 끝에 27세라는 늦은 나이에 전성기를 맞이했습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2021 호주 오픈 4강 신화',
-                date: '2021. 02',
-                description: '예선부터 시작해 슈와르츠만, 오제 알리아심, 디미트로프 등 쟁쟁한 선수들을 모두 꺾고 4강에 올랐습니다. 비록 우승자 조코비치에게 졌지만, 전 세계 테니스 팬들에게 "아슬란 카라체프"라는 이름을 확실히 각인시켰습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🦵 "The Calves (종아리)"</div>
-                    <p>그의 엄청난 종아리 근육은 팬들 사이에서 밈(meme)이 될 정도로 유명합니다. "테니스 역사상 최고의 종아리"라는 농담 반 진담 반의 찬사를 받습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"부상과 재활"</strong></p>
-                <p>2024년 1월 브리즈번 인터내셔널 경기 도중 심각한 무릎 부상을 당해 수술을 받았습니다. 현재 복귀를 위해 재활에 매진하고 있습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '종아리 운동 비결이 뭔가요?',
-                    answer: '특별히 종아리만 운동하는 건 아니라고 합니다. 타고난 유전자가 큰 역할을 한 것 같지만, 어릴 때부터 모래사장에서 뛰는 훈련을 많이 했다고 합니다.'
-                },
-                {
-                    question: '왜 늦게 떴나요?',
-                    answer: '부상과 재정적인 어려움 때문입니다. 스폰서 없이 투어를 다니느라 좋은 코치를 쓸 수 없었고, 무릎 부상으로 6개월 이상 쉬기도 했습니다.'
-                },
-                {
-                    question: '조코비치를 이긴 적 있나요?',
-                    answer: '네! 2021년 세르비아 오픈 4강에서 홈 코트의 조코비치를 꺾는 파란을 일으키며 결승에 진출했습니다.'
-                }
-            ]
-        }
+        longBio: "러시아의 테니스 선수입니다. 2021년 호주오픈에서 그랜드슬램 본선 데뷔 무대 4강에 올랐고, 2021년 두바이·모스크바, 2022년 시드니에서 ATP 투어 단식 우승을 했습니다. 커리어 최고 순위는 14위입니다. 2025~2026년 공식 출전 기록은 확인하지 못했습니다.",
+        detailedProfile: {"oneLineSummary":"2021 호주오픈에서 그랜드슬램 본선 데뷔 무대 4강에 오른 러시아 선수, ATP 투어 단식 3회 우승.","whyNotable":"<p>아슬란 카라체프(Aslan Karatsev)는 러시아의 남자 테니스 선수입니다. 2021년 호주오픈 4강과 ATP 투어 단식 3회 우승으로 이름을 알렸습니다.</p><ul><li>2021년 호주오픈 4강. 당시 114위였고, 8강에서 그리고르 디미트로프를 2-6, 6-4, 6-1, 6-2로 이겼습니다. 대회 공식 사이트는 그를 그랜드슬램 본선 데뷔 무대에서 4강에 오른 오픈 시대 첫 남자 선수로 소개했습니다(<a href=\"https://ausopen.com/articles/match-report/karatsev-makes-history-run-semis\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 기사</a>).</li><li>ATP 투어 단식 3회 우승: 2021년 두바이, 2021년 모스크바, 2022년 시드니(<a href=\"https://www.atptour.com/en/players/wikidata/kc56/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 선수 소개</a>).</li><li>커리어 최고 14위. ATP 소개는 2022년 시드니 우승 뒤 도달했다고 적었습니다.</li><li>2023년 마드리드 마스터스에서 121위 예선 통과자로 4강에 올랐습니다(ATP 소개).</li></ul><p>현재 순위는 이 페이지에 적지 않습니다.</p>","playStyle":"<p>이 페이지는 카라체프의 기술에 점수를 매기지 않습니다. ATP 소개는 그가 프로 초기 무릎 부상으로 고생했다고 적고 있습니다. 공의 위력이나 리턴 능력을 수치로 평가한 공식 자료는 찾지 못해 적지 않았습니다.</p><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>포인트마다 랠리 길이를 4회 이하, 5~8회, 9회 이상으로 나눠 적기</li><li>위너로 끝났는지 상대 실수로 끝났는지 구분하기</li><li>30-30, 듀스, 브레이크 포인트에서 카라체프 선수가 고른 샷 방향 적기</li></ul><p>이 항목은 관찰 기준의 예시일 뿐 선수의 기술을 평가한 결과가 아닙니다. 같은 표를 동호회 경기에 써서 내가 어느 랠리 길이에서 점수를 잃는지 확인해 볼 수 있습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"카라체프 주요 기록(2026년 12월 17일 확인)\" tabindex=\"0\"><table><caption>카라체프 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2021년 2월</th><td>호주오픈 4강(그랜드슬램 본선 데뷔), 8강 디미트로프전 승</td><td>호주오픈 공식 기사</td></tr><tr><th scope=\"row\">2021년</th><td>두바이 첫 투어 우승, 모스크바 두 번째 우승</td><td>ATP 공식 선수 소개</td></tr><tr><th scope=\"row\">2022년</th><td>시드니 우승(투어 3번째), 커리어 최고 14위</td><td>ATP 공식 선수 소개</td></tr><tr><th scope=\"row\">2023년</th><td>마드리드 마스터스 4강(121위 예선 통과자), 4강에서 얀레나르트 슈트루프에게 패</td><td>ATP 공식 선수 소개</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://ausopen.com/articles/match-report/karatsev-makes-history-run-semis\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 기사(2021년 2월 16일)</a>, <a href=\"https://www.atptour.com/en/players/wikidata/kc56/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 선수 소개(2024년 5월 23일 갱신)</a>. 표는 대표 기록만 고른 것입니다.</p>","signatureMatch":{"title":"2021 호주오픈 8강 vs 그리고르 디미트로프","date":"2021년 2월 16일","description":"당시 114위 카라체프가 18번 시드 디미트로프를 2-6, 6-4, 6-1, 6-2로 이기고 4강에 오른 경기입니다(호주오픈 공식 기사). 기사에 따르면 디미트로프는 허리 부상으로 고전했습니다. 영상을 볼 때는 카라체프가 첫 세트를 내준 뒤 2세트부터 리턴 위치를 바꾸는지 직접 적어 보세요. 이 관찰은 독자가 기록할 항목입니다.","sourceUrl":"https://ausopen.com/articles/match-report/karatsev-makes-history-run-semis"},"fanAppeal":"<p>함께 볼 만한 프로필: 2021 호주오픈 8강 상대 <a href=\"/players/grigor-dimitrov\">그리고르 디미트로프</a>.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일. 상태 표시는 \"최근 공식 출전 기록 미확인\"입니다.</strong></p><p>이번에 열어 본 <a href=\"https://www.atptour.com/en/players/wikidata/kc56/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 선수 소개</a>의 마지막 갱신은 2024년 5월 23일이며, 2023년 마드리드 4강까지만 다룹니다. 2025~2026년 출전 기록은 공식 자료(대회 공식 사이트, ATP 기사)로 확인하지 못했고, 공식 은퇴 발표도 찾지 못했습니다. 그래서 이 페이지는 현역이나 은퇴로 단정하지 않습니다. 현재 순위도 적지 않습니다.</p>","faq":[{"question":"카라체프는 은퇴했나요?","answer":"2026년 12월 17일 기준 공식 은퇴 발표는 찾지 못했습니다. 2025~2026년 공식 출전 기록도 확인하지 못해 이 페이지는 현역이나 은퇴로 단정하지 않습니다."},{"question":"2021 호주오픈에서 어디까지 올랐나요?","answer":"4강입니다. 그랜드슬램 본선 데뷔 무대였고, 8강에서 그리고르 디미트로프를 이겼습니다."},{"question":"투어 우승은 몇 번인가요?","answer":"ATP 투어 단식 3회입니다. 2021년 두바이·모스크바, 2022년 시드니입니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"ATP 공식 소개 기준 14위입니다. 2022년 시드니 우승 뒤 도달했습니다."}]},
+        careerStatus: "최근 공식 출전 기록 미확인 (ATP 소개 2024년 5월 갱신)"
     },
     'fabian-marozsan': {
         image: '/images/players/fabian-marozsan.png',
@@ -4759,69 +4585,9 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'roberto-bautista-agut': {
         image: '/images/players/roberto-bautista-agut.png',
         name: '로베르토 바우티스타 아굿', nameEn: 'Roberto Bautista Agut', country: 'Spain', countryFlag: '🇪🇸', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '스페인의 철벽 "RBA". 엄청난 체력과 기복 없는 플레이, 그리고 강인한 멘탈로 톱 랭커들도 꺼려하는 아주 끈질기고 까다로운 승부사입니다.',
-        detailedProfile: {
-            oneLineSummary: '무결점의 꾸준함, 지치지 않는 체력과 강철 같은 멘탈로 상대를 질식시키는 "스페인산 벽".',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🧱 "통곡의 벽"</div>
-                    <p>어떤 공이든 다 받아넘긴다고 해서 <strong>"벽"</strong> 같다는 평가를 받습니다. 화려한 위너보다는 실수를 하지 않는 플레이로 상대를 지치게 만듭니다. 2019년 윔블던 4강에 오르며 커리어 하이를 찍었고, Top 20에서 오랫동안 머물렀습니다. 조코비치가 "가장 상대하기 까다로운 선수 중 한 명"이라고 언급할 정도입니다.</p>
-                </div>
-                <p>말 훈련장에서 훈련한 적이 있을 정도로 '말'을 좋아하며, 코트 위에서도 말처럼 지치지 않고 뜁니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"카운터 펀처의 정석"</strong></p>
-                <p>플랫성 구질의 스트로크를 구사하며, 템포를 빠르게 가져갑니다. 수비만 하는 것이 아니라 기회가 오면 정확한 샷으로 득점합니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇪🇸 RBA의 3가지 "견고함"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>플랫 포핸드:</strong> 스페인 선수치고는 드물게 탑스핀보다는 낮게 깔리는 플랫 샷을 주무기로 합니다.</li>
-                        <li><strong>강철 체력:</strong> 5세트 접전이 되어도 체력 저하가 거의 없습니다. 오히려 시간이 갈수록 더 강해집니다.</li>
-                        <li><strong>멘탈:</strong> 표정 변화 없이 묵묵히 자신의 플레이를 합니다. 부모님이 돌아가신 직후에도 대회에 출전해 우승을 차지하는 등 믿기 힘든 정신력을 보여주었습니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '꾸준함 (Consistency)', score: 10, description: '기계 같은 정확성.' },
-                { name: '체력 (Stamina)', score: 10, description: '무한 동력.' },
-                { name: '멘탈 (Mental)', score: 9.5, description: '강인한 정신력.' },
-                { name: '이동 (Movement)', score: 9, description: '부지런한 발.' },
-                { name: '포핸드 (Forehand)', score: 8.5, description: '정교한 플랫.' },
-                { name: '서브 (Serve)', score: 7.5, description: '안정적이나 파괴력 부족.' }
-            ],
-            growthStory: `
-                <p>스페인 카스테욘 데 라 플라나 출신입니다. 원래 축구 선수로도 재능이 있어 비야레알 CF 유스 팀에서 뛰었으나 테니스를 선택했습니다. 축구로 다져진 하체와 체력이 그의 큰 자산입니다.</p>
-            `,
-            signatureMatch: {
-                title: '2019 윔블던 4강 진출',
-                date: '2019. 07',
-                description: '그랜드슬램 첫 4강 진출. 준결승에서 조코비치를 상대로 끈질긴 승부를 펼쳤습니다. 비록 패했지만, 잔디 코트에서도 그의 플랫 샷이 통한다는 것을 증명했습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🐴 "말 애호가"</div>
-                    <p>7마리의 말을 키우고 있는 승마 애호가입니다. 은퇴 후 목장을 운영하는 것이 꿈이라고 할 정도로 말에 대한 사랑이 각별합니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"클래스는 영원하다"</strong></p>
-                <p>30대 중반의 나이에도 여전히 경쟁력을 유지하고 있습니다. 부상으로 잠시 주춤했지만 다시 랭킹을 끌어올리고 있습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '축구를 계속했다면 어땠을까요?',
-                    answer: '비야레알 CF 유스 출신이라 성공했을 가능성이 높습니다. 하지만 개인 종목인 테니스의 성취감이 더 좋았다고 합니다.'
-                },
-                {
-                    question: '조코비치에게 강한가요?',
-                    answer: '상대 전적은 밀리지만, 조코비치를 하드 코트에서 3번이나 이긴 적이 있습니다. 조코비치도 그를 매우 경계합니다.'
-                },
-                {
-                    question: '결혼식 날 경기를 했다고요?',
-                    answer: '2019 윔블던 4강에 가는 바람에 친구들과의 총각 파티(Ibiza)를 취소해야 했습니다. 하지만 4강 진출이 최고의 선물이었다고 합니다.'
-                }
-            ]
-        }
+        longBio: "스페인의 남자 프로 테니스 선수였습니다. ATP 투어 단식에서 12회 우승했고, 2019년 윔블던 4강에 올랐으며, 커리어 최고 순위는 9위입니다. 2026년 6월 29일 윔블던 1회전이 마지막 경기였고, ATP는 2026년 7월 그의 은퇴를 전했습니다.",
+        detailedProfile: {"oneLineSummary":"투어 단식 12회 우승, 2019 윔블던 4강을 거두고 2026년 7월 은퇴한 스페인 선수.","whyNotable":"<p>로베르토 바우티스타 아굿(Roberto Bautista Agut)은 스페인의 남자 프로 테니스 선수였습니다. <a href=\"https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-a-to-d.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2020 ATP 미디어 가이드</a>에 따르면 1988년 4월 14일 스페인 카스테욘 데 라 플라나에서 태어났고, 키 1.83m, 오른손잡이에 투핸드 백핸드를 칩니다.</p><p>ATP는 2026년 7월 14일 <a href=\"https://www.atptour.com/en/news/roberto-bautista-agut-retirement-2026-feature\" target=\"_blank\" rel=\"noopener noreferrer\">은퇴 특집 기사</a>에서 그가 38세에 선수 생활을 마쳤다고 전했습니다. 같은 기사에 따르면 마지막 경기는 2026년 6월 29일 윔블던 1회전 <a href=\"/players/joao-fonseca\">주앙 폰세카</a>전이었습니다.</p><ul><li>ATP 투어 단식 우승 12회, 그 밖의 결승 11회(첫 우승 2014년 스헤르토헨보스, 마지막 우승 2024년 안트베르펜)</li><li>그랜드슬램 단식 최고 성적: 2019년 윔블던 4강(<a href=\"/players/novak-djokovic\">노박 조코비치</a>에게 4세트 끝에 패)</li><li>커리어 최고 단식 순위 9위(2019년 11월 4일, 2020 ATP 미디어 가이드)</li><li>2012년 8월 13일 처음 100위 안에 들었고, ATP 기사는 그가 약 10년 동안 20위권에 있었다고 적었습니다.</li></ul><p>은퇴한 선수이므로 이 페이지는 현재 순위를 적지 않습니다. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>이 페이지가 확인한 ATP 공식 자료는 바우티스타 아굿의 기술을 수치로 평가하지 않습니다. 그래서 ‘어떤 샷이 최고였다’ 같은 평가는 적지 않았습니다. 대신 공식 기사에 실린 본인 말을 옮깁니다.</p><p><a href=\"https://www.atptour.com/en/news/roberto-bautista-agut-retirement-2026-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 특집 기사</a>에서 그는 자신이 뛴 시기를 두고 “테니스의 황금기를 겪었다”고 말했습니다. 롤랑가로스에서 가장 어려웠던 상대로 <a href=\"/players/rafael-nadal\">라파엘 나달</a>을 꼽으며 “회전과 샷의 힘이 라켓에 부딪혀 왔다”고 했고, 조코비치에 대해서는 “백핸드가 놀라웠다”, <a href=\"/players/roger-federer\">로저 페더러</a>에 대해서는 “속도, 예측, 다양성”을 꼽았습니다. 같은 기사가 적은 상대 전적은 조코비치에게 3승 9패, 페더러에게 9패, 나달에게 3패입니다.</p><h3>관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"바우티스타 아굿 관전 기록표\" tabindex=\"0\"><table><caption>바우티스타 아굿 경기 영상을 볼 때 쓰는 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">랠리 길이</th><td>포인트마다 공을 주고받은 횟수를 대략 4회 이하·5~8회·9회 이상으로 나눠 적기</td><td>“5~8회 구간에서 3득점 2실점”</td></tr><tr><th scope=\"row\">득점 방식</th><td>위너로 끝났는지, 상대 실수로 끝났는지 구분</td><td>“위너 2, 상대 실수 4”</td></tr><tr><th scope=\"row\">중요한 점수</th><td>30-30, 듀스, 브레이크 포인트에서 선택한 샷</td><td>“브레이크 포인트에서 크로스 랠리 유지”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주는 것이며 실제 경기 분석 결과가 아닙니다. 동호회 경기에도 같은 표를 써서 내가 어떤 랠리 길이에서 점수를 많이 잃는지 확인해 볼 수 있습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"바우티스타 아굿 연도별 주요 기록\" tabindex=\"0\"><table><caption>바우티스타 아굿 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2009년</th><td>ATP 투어 첫 경기(발렌시아)</td><td>ATP 은퇴 특집 기사</td></tr><tr><th scope=\"row\">2012년 8월 13일</th><td>처음으로 100위 안 진입</td><td>ATP 은퇴 특집 기사</td></tr><tr><th scope=\"row\">2014년</th><td>스헤르토헨보스에서 투어 첫 우승</td><td>ATP 은퇴 특집 기사</td></tr><tr><th scope=\"row\">2018년</th><td>두바이 ATP 500 우승(2020년 미디어 가이드는 당시 9개 타이틀 가운데 가장 큰 우승으로 소개)</td><td>2020 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2018년</th><td>할레 대회에서 보르나 초리치와 경기 중 복근 파열로 기권, 그해 윔블던 결장</td><td>ATP 은퇴 기사</td></tr><tr><th scope=\"row\">2019년 7월</th><td>윔블던 4강, 그랜드슬램 첫 4강</td><td>2020 ATP 미디어 가이드·ATP 은퇴 특집 기사</td></tr><tr><th scope=\"row\">2019년 11월 4일</th><td>커리어 최고 9위</td><td>2020 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2024년</th><td>안트베르펜 우승, 마지막 투어 타이틀</td><td>ATP 은퇴 특집 기사</td></tr><tr><th scope=\"row\">2026년 6월 29일</th><td>윔블던 1회전 주앙 폰세카전, 마지막 경기</td><td>ATP 은퇴 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.atptour.com/en/news/roberto-bautista-agut-retirement-2026-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 특집 기사(2026년 7월 14일)</a>, <a href=\"https://www.atptour.com/en/news/roberto-bautista-agut-retirement-2026-\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 기사(2026년 7월 14일)</a>, <a href=\"https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-a-to-d.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2020 ATP 미디어 가이드 선수 소개(A~D)</a>. 표는 대표 기록만 고른 것이며 전체 경력 목록이 아닙니다. ATP 투어 통산 승패는 기사 기준 436승 302패입니다.</p><p>부상 내용은 공식 기사에 적힌 시점과 결과만 옮겼고, 진단이나 치료 방법은 다루지 않습니다.</p>","signatureMatch":{"title":"2019 윔블던 4강 vs 노박 조코비치","date":"2019년 7월","description":"바우티스타 아굿의 그랜드슬램 단식 최고 성적입니다. ATP 은퇴 특집 기사는 이 4강에서 조코비치가 4세트 만에 이겼다고 적었습니다. 이 페이지는 세트별 점수를 공식 자료로 확인하지 못해 적지 않았습니다. 영상을 볼 때는 긴 랠리(9회 이상)에서 누가 먼저 방향을 바꾸는지 세어 보세요. 이 횟수는 페이지가 계산한 값이 아니라 독자가 기록할 항목입니다.","sourceUrl":"https://www.atptour.com/en/news/roberto-bautista-agut-retirement-2026-feature"},"fanAppeal":"<p>바우티스타 아굿은 2009년 첫 투어 경기부터 2026년 윔블던까지 ATP 투어에서 700경기 넘게 뛰었습니다(<a href=\"https://www.atptour.com/en/news/roberto-bautista-agut-retirement-2026-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 같은 기사는 오픈 시대(1968년 이후) 스페인 선수 가운데 12회 이상 우승한 선수가 15명뿐이라고 적었습니다.</p><p>은퇴를 밝히며 그는 “몸과 마음이 ‘그만’이라고 말하는 때가 온다”고 했습니다. 오랜 기간 한 수준을 지킨 선수의 기록을 연도별로 따라가 보고 싶다면 위 표가 출발점이 됩니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일. 은퇴한 선수입니다.</strong></p><p><a href=\"https://www.atptour.com/en/news/roberto-bautista-agut-retirement-2026-\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 7월 14일 기사</a>에 따르면 바우티스타 아굿은 38세에 은퇴했고, 마지막 경기는 2026년 6월 29일 윔블던 1회전 주앙 폰세카전이었습니다. 이 페이지는 그 경기의 점수를 공식 자료로 확인하지 못해 적지 않았습니다.</p>","faq":[{"question":"바우티스타 아굿은 언제 은퇴했나요?","answer":"ATP는 2026년 7월 14일 기사에서 그가 38세에 선수 생활을 마쳤다고 전했습니다. 마지막 경기는 2026년 6월 29일 윔블던 1회전 주앙 폰세카전이었습니다."},{"question":"그랜드슬램 최고 성적은 무엇인가요?","answer":"2019년 윔블던 4강입니다. 4강에서 노박 조코비치에게 4세트 끝에 졌습니다."},{"question":"투어 우승은 몇 번인가요?","answer":"ATP 은퇴 특집 기사 기준 ATP 투어 단식 우승 12회입니다. 첫 우승은 2014년 스헤르토헨보스, 마지막 우승은 2024년 안트베르펜이었습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"9위입니다. 2020 ATP 미디어 가이드는 그 날짜를 2019년 11월 4일로 적고 있습니다."}]},
+        careerStatus: "은퇴 (2026년 7월 발표, 마지막 경기 2026 윔블던)"
     },
     'marton-fucsovics': {
         image: '/images/players/marton-fucsovics.png',
@@ -4893,69 +4659,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'borna-coric': {
         image: '/images/players/borna-coric.png',
         name: '보르나 초리치', nameEn: 'Borna Coric', country: 'Croatia', countryFlag: '🇭🇷', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '크로아티아의 전사. "Baby Djokovic"이라 불릴 정도로 뛰어난 백핸드와 수비력을 가졌으며, 마스터스 1000 우승(신시내티) 경험이 있는 강자입니다.',
-        detailedProfile: {
-            oneLineSummary: '어깨 수술을 딛고 마스터스 챔피언으로 부활한 "크로아티아의 전사", 조코비치를 닮은 완벽한 백핸드.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">👶 "베이비 조코비치"에서 "마스터"로</div>
-                    <p>데뷔 초부터 플레이 스타일과 외모가 노박 조코비치와 비슷해 <strong>"베이비 조코비치"</strong>로 불렸습니다. 페더러, 나달, 머레이를 모두 이겨본 몇 안 되는 선수 중 한 명입니다. 긴 부상 공백 후 복귀한 2022년 신시내티 마스터스에서 세계 152위의 랭킹으로 우승을 차지하는 기적을 일으켰습니다.</p>
-                </div>
-                <p>오른쪽 어깨 수술이라는 치명적인 부상을 극복하고 다시 정상급 기량을 되찾은 의지의 아이콘입니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"디펜시브 베이스라이너 (Defensive Baseliner)"</strong></p>
-                <p>조코비치처럼 탄탄한 수비와 정교한 백핸드가 강점입니다. 끈질기게 공을 넘기다가 상대의 빈틈을 찌릅니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇭🇷 초리치의 3가지 "방패"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>백핸드:</strong> 투어 전체를 통틀어 가장 완벽한 양손 백핸드 중 하나를 구사합니다. 실수 없고 공격적입니다.</li>
-                        <li><strong>반사 신경:</strong> 수비 상황에서 공을 건져내는 능력이 탁월합니다.</li>
-                        <li><strong>서브:</strong> 어깨 수술 후 서브 폼을 교정하여 더 간결하고 효율적인 서브를 구사합니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '백핸드 (Backhand)', score: 10, description: '월드 클래스.' },
-                { name: '수비 (Defense)', score: 9.5, description: '조코비치급 벽.' },
-                { name: '멘탈 (Mental)', score: 9, description: '강한 승부욕.' },
-                { name: '이동 (Movement)', score: 9, description: '민첩함.' },
-                { name: '서브 (Serve)', score: 8, description: '준수함.' },
-                { name: '포핸드 (Forehand)', score: 7.5, description: '안정적이나 파괴력은 다소 부족.' }
-            ],
-            growthStory: `
-                <p>크로아티아 자그레브 출신입니다. 2013년 US 오픈 주니어 우승을 차지하며 두각을 나타냈습니다. 17세에 나달을 꺾으며 '천재 소년'으로 불렸습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2022 신시내티 마스터스 결승 vs 스테파노스 치치파스',
-                date: '2022. 08. 21',
-                description: '부상 복귀 후 랭킹 152위로 출전해 나달, 알리아심, 노리 등을 꺾고 결승에서 치치파스마저 제압하며 우승했습니다. ATP 마스터스 1000 역사상 최저 랭킹 우승 기록입니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🥊 "복싱 팬"</div>
-                    <p>마이크 타이슨의 열렬한 팬입니다. 그의 공격적인 테니스 스타일과 강인한 멘탈은 복싱에서 영감을 받았다고 합니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"완벽한 부활"</strong></p>
-                <p>부상 우려를 씻어내고 Top 20~30위권을 꾸준히 유지하고 있습니다. 클레이, 하드 코트를 가리지 않고 고른 성적을 냅니다.</p>
-            `,
-            faq: [
-                {
-                    question: '조코비치와 정말 비슷한가요?',
-                    answer: '네, 백핸드 폼과 유연한 수비 동작이 매우 흡사합니다. 실제로 조코비치를 상대로 투어에서 승리한 경험도 있습니다.'
-                },
-                {
-                    question: '어깨 수술은 괜찮나요?',
-                    answer: '2021년 수술 후 재활에 성공하여 현재는 통증 없이 경기하고 있습니다. 서브 동작을 조금 더 부드럽게 바꿨습니다.'
-                },
-                {
-                    question: '여자친구는 누구인가요?',
-                    answer: 'WTA 선수인 도나 베키치와 사귀었으나 헤어졌고, 현재는 사생활을 비공개로 하고 있습니다.'
-                }
-            ]
-        }
+        longBio: "크로아티아의 남자 프로 테니스 선수입니다. 2017년 마라케시, 2018년 할레(결승 로저 페더러전 승), 2022년 신시내티 마스터스 1000에서 우승했고, 2018년 크로아티아의 데이비스컵 우승 멤버였습니다. 2021년 5월 오른쪽 어깨 수술 뒤 2022년 복귀해 ATP 올해의 컴백 선수로 뽑혔습니다.",
+        detailedProfile: {"oneLineSummary":"2022 신시내티 마스터스 1000 우승, 2018 할레 우승, 최고 12위를 기록한 크로아티아 선수.","whyNotable":"<p>보르나 초리치(Borna Ćorić)는 크로아티아의 남자 프로 테니스 선수입니다. <a href=\"https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-a-to-d.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2020 ATP 미디어 가이드</a>에 따르면 1996년 11월 14일 자그레브에서 태어났고, 키 1.88m, 오른손잡이에 투핸드 백핸드를 칩니다.</p><ul><li>2022년 8월 신시내티 마스터스 1000 우승. 당시 152위로, 대회 공식 사이트는 1973년 ATP 순위 도입 이후 신시내티 최저 순위 우승자라고 적었습니다.</li><li>2018년 할레 우승. 결승에서 <a href=\"/players/roger-federer\">로저 페더러</a>를 이겼습니다.</li><li>2017년 마라케시에서 투어 첫 우승(필리프 콜슈라이버전 매치 포인트 5개를 막고).</li><li>2018년 크로아티아의 데이비스컵 우승에 힘을 보탰습니다.</li><li>커리어 최고 12위(2018년 11월 5일).</li></ul><p>외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>이 페이지가 확인한 공식 자료(ATP 공식 소개, 미디어 가이드, 대회 기사)는 초리치의 기술을 수치나 별명으로 평가하지 않습니다. 그래서 ‘조코비치를 닮았다’ 같은 비교는 적지 않았습니다.</p><p>공식 기록이 보여 주는 특징은 상위 선수를 상대로 낸 결과입니다. 2022년 신시내티에서 그는 3위 <a href=\"/players/rafael-nadal\">라파엘 나달</a>, 9위 펠릭스 오제알리아심, 7위 <a href=\"/players/stefanos-tsitsipas\">스테파노스 치치파스</a>를 한 주에 이겼습니다(<a href=\"https://cincinnatiopen.com/news/mens-champion-2022/\" target=\"_blank\" rel=\"noopener noreferrer\">대회 공식 기사</a>).</p><h3>관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"초리치 관전 기록표\" tabindex=\"0\"><table><caption>초리치 경기 영상을 볼 때 쓰는 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">랠리 길이</th><td>포인트마다 공을 주고받은 횟수를 대략 4회 이하·5~8회·9회 이상으로 나눠 적기</td><td>“5~8회 구간에서 3득점 2실점”</td></tr><tr><th scope=\"row\">득점 방식</th><td>위너로 끝났는지, 상대 실수로 끝났는지 구분</td><td>“위너 2, 상대 실수 4”</td></tr><tr><th scope=\"row\">중요한 점수</th><td>30-30, 듀스, 브레이크 포인트에서 선택한 샷</td><td>“브레이크 포인트에서 크로스 랠리 유지”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주는 것이며 실제 경기 분석 결과가 아닙니다. 동호회 경기에도 같은 표를 써서 내가 어떤 랠리 길이에서 점수를 많이 잃는지 확인해 볼 수 있습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"초리치 연도별 주요 기록\" tabindex=\"0\"><table><caption>초리치 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2013년</th><td>윔블던 주니어에서 정현에게 패(정현의 ATP 소개 기준)</td><td>ATP 정현 공식 소개</td></tr><tr><th scope=\"row\">2016년 9월</th><td>오른쪽 무릎 수술</td><td>ATP 공식 소개</td></tr><tr><th scope=\"row\">2017년</th><td>마라케시 우승, 투어 첫 타이틀</td><td>ATP 공식 소개·2020 미디어 가이드</td></tr><tr><th scope=\"row\">2018년</th><td>할레 우승(결승 페더러전 승), 데이비스컵 우승 멤버, 11월 5일 커리어 최고 12위</td><td>ATP 공식 소개·2020 미디어 가이드</td></tr><tr><th scope=\"row\">2021년 5월</th><td>오른쪽 어깨 수술, 2021년 3월부터 2022년 3월까지 약 12개월 공백</td><td>ATP 공식 소개·ATP 2022 시상 기사</td></tr><tr><th scope=\"row\">2022년</th><td>5월 278위까지 하락, 8월 신시내티 우승, 연말 26위, ATP '올해의 컴백 선수'</td><td>ATP 2022년 12월 14일 기사·대회 공식 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.atptour.com/en/players/borna-coric/cg80/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 선수 소개</a>, <a href=\"https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-a-to-d.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2020 ATP 미디어 가이드 선수 소개(A~D)</a>, <a href=\"https://cincinnatiopen.com/news/mens-champion-2022/\" target=\"_blank\" rel=\"noopener noreferrer\">신시내티 오픈 2022 우승 기사</a>, <a href=\"https://www.atptour.com/en/news/coric-atp-awards-2022-comeback-player-of-the-year\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2022 올해의 컴백 선수 기사</a>. 표는 대표 기록만 고른 것입니다. 부상과 수술은 공식 자료에 적힌 시기만 옮겼으며 진단이나 치료 방법은 다루지 않습니다.</p>","signatureMatch":{"title":"2022 신시내티 결승 vs 스테파노스 치치파스","date":"2022년 8월 21일","description":"초리치가 7-6(0), 6-2로 이겨 첫 마스터스 1000 타이틀을 딴 결승입니다. 대회 공식 기사에 따르면 그는 152위로 출전해 그 주에 3위 나달, 9위 오제알리아심, 7위 치치파스를 이겼고, 1973년 ATP 순위 도입 이후 신시내티 최저 순위 우승자가 됐습니다. 이 우승으로 순위가 123계단 올라 29위가 될 예정이라고 기사는 적었습니다. 영상을 볼 때는 1세트 타이브레이크의 일곱 포인트를 하나씩 어떻게 끝났는지 적어 보세요. 이 기록은 독자가 직접 할 항목입니다.","sourceUrl":"https://cincinnatiopen.com/news/mens-champion-2022/"},"fanAppeal":"<p>초리치는 2022년 시즌 뒤 동료 선수들의 투표로 ATP ‘올해의 컴백 선수’에 뽑혔습니다(<a href=\"https://www.atptour.com/en/news/coric-atp-awards-2022-comeback-player-of-the-year\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 같은 기사에 따르면 그는 2021년 5월 오른쪽 어깨 수술 뒤 약 1년을 쉬었고, 2022년 3월 인디언웰스에서 복귀해 6월 이탈리아에서 챌린저 우승을 거둔 뒤 8월 신시내티 정상에 올랐습니다. 수상 뒤에는 “내게 큰 의미가 있다”고 말했습니다.</p><p>한국 팬에게는 접점이 하나 있습니다. ATP의 정현 공식 소개는 정현이 2013년 윔블던 주니어 결승으로 가는 길에 초리치와 <a href=\"/players/nick-kyrgios\">닉 키리오스</a>를 이겼다고 적고 있습니다(<a href=\"/players/hyeon-chung\">정현 프로필</a>).</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일. 공식 자료에서 은퇴 발표는 찾지 못했습니다.</strong></p><p><a href=\"https://www.atptour.com/en/players/borna-coric/cg80/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 소개</a>의 최신 갱신 표시는 2025년 8월 23일이며, 2024~2026년 출전 내용은 담고 있지 않습니다. ATP 공식 선수 활동 페이지도 이 페이지 작성 시점에 자료를 보여 주지 않아, 2026년 출전 여부와 현재 상태를 공식 자료로 확인하지 못했습니다.</p><p>최신 출전 기록과 순위는 ATP 공식 선수 페이지에서 직접 확인하세요.</p>","faq":[{"question":"초리치의 가장 큰 우승은 무엇인가요?","answer":"2022년 8월 신시내티 마스터스 1000 우승입니다. 결승에서 스테파노스 치치파스를 7-6(0), 6-2로 이겼고, 출전 당시 순위는 152위였습니다."},{"question":"페더러를 이기고 우승한 대회가 있나요?","answer":"2018년 할레 대회입니다. ATP 공식 소개와 2020 ATP 미디어 가이드는 그가 결승에서 페더러를 이기고 우승했다고 적고 있습니다."},{"question":"어깨 수술은 언제 받았나요?","answer":"ATP 공식 소개에 따르면 2021년 5월 오른쪽 어깨 수술을 받았고, 2021년 3월부터 2022년 3월까지 약 12개월 동안 경기에 나서지 못했습니다. 이 페이지는 진단이나 치료 내용은 다루지 않습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"12위입니다. 2020 ATP 미디어 가이드는 그 날짜를 2018년 11월 5일로 적고 있습니다."}]}
     },
     'gael-monfils': {
         name: '가엘 몽피스', nameEn: 'Gael Monfils', country: 'France', countryFlag: '🇫🇷', image: '/images/players/gael-monfils.png', gender: 'male',
@@ -5758,178 +5463,19 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     },
     'marin-cilic': {
         name: '마린 칠리치', nameEn: 'Marin Cilic', country: 'Croatia', countryFlag: '🇭🇷', image: '/images/players/marin-cilic.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '2014 US 오픈 챔피언. 빅3 시대에 그랜드슬램을 차지한 몇 안 되는 선수로, 강력한 서브와 플랫성 포핸드로 한 시대를 풍미한 크로아티아의 영웅입니다.',
-        detailedProfile: {
-            oneLineSummary: '빅3 시대에 그랜드슬램을 쟁취한 크로아티아의 영웅.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏆 "빅3의 틈새를 뚫은 챔피언"</div>
-                    <p>마린 칠리치는 페더러, 나달, 조코비치가 독식하던 2010년대에 <strong>2014 US 오픈 우승</strong>을 차지하며 '인간계 최강'의 면모를 보여주었습니다. 호주 오픈(2018)과 윔블던(2017)에서도 결승에 오르며 모든 코트에서 강한 올라운더임을 증명했습니다.</p>
-                </div>
-            `,
-            playStyle: `
-                <p><strong>"공격적인 베이스라이너 (Aggressive Baseliner)"</strong></p>
-                <p>198cm의 큰 키를 활용한 타점 높은 스트로크가 강점입니다. 스핀보다는 플랫하게 깔리는 공을 구사하여 상대의 시간을 빼앗습니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>서브:</strong> 그의 테니스에서 가장 중요한 기반입니다. 컨디션 좋은 날은 에이스를 양산합니다.</li>
-                    <li><strong>포핸드:</strong> 쭉 뻗어나가는 플랫 포핸드는 코트 깊숙이 꽂히며 위너를 만들어냅니다.</li>
-                    <li><strong>멘탈:</strong> 중요한 순간에 흔들리는 '새가슴' 논란도 있었으나, 베테랑이 되며 많이 극복했습니다.</li>
-                </ul>
-            `,
-            hexagonStats: [
-                { name: '서브 (Serve)', score: 9, description: '전성기 시절 최상급.' },
-                { name: '포핸드 (Forehand)', score: 9, description: '강력한 무기.' },
-                { name: '백핸드 (Backhand)', score: 8.5, description: '안정적이고 견고함.' },
-                { name: '경험 (Experience)', score: 10, description: '그랜드슬램 우승자의 연륜.' },
-                { name: '스피드 (Speed)', score: 7, description: '키에 비해 나쁘지 않음.' },
-                { name: '체력 (Stamina)', score: 8, description: '5세트 접전도 즐김.' }
-            ],
-            growthStory: `
-                <p>크로아티아 메주고리예 출신으로, 고란 이바니세비치 코치의 지도를 받으며 서브와 공격력을 다듬었습니다. 2014년 US 오픈 4강에서 페더러, 결승에서 니시코리를 꺾고 우승하며 크로아티아의 국민 영웅이 되었습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2014 US 오픈 결승 vs 니시코리 케이',
-                date: '2014. 09. 08',
-                description: '생애 최고의 날. 아시아 최초로 메이저 결승에 오른 니시코리를 상대로 압도적인 경기력을 보여주며 3-0 완승을 거뒀습니다. 서브와 스트로크 모든 면에서 완벽했던 경기였습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">😊 "미스터 나이스 가이"</div>
-                    <p>코트 밖에서는 매우 신사적이고 매너가 좋아 동료 선수들 사이에서 평판이 좋습니다. 자선 재단을 설립하여 아이들을 돕는 활동도 활발히 하고 있습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"베테랑의 품격"</strong></p>
-                <p>무릎 수술 등으로 긴 재활을 거쳤으나, 2024년 항저우 오픈에서 우승을 차지하며 "클래스는 영원하다"는 것을 증명했습니다. 역대 최저 랭킹(777위) 우승 기록을 세우며 인간 승리의 드라마를 썼습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '마린 칠리치의 국적은?',
-                    answer: '크로아티아(Croatia)입니다.'
-                },
-                {
-                    question: '칠리치의 주요 우승 기록은?',
-                    answer: '가장 큰 우승은 2014년 US 오픈입니다. 그 외에도 2016년 신시내티 마스터스 우승 등 통산 20회 이상의 투어 우승 기록이 있습니다.'
-                }
-            ]
-        }
+        longBio: "크로아티아의 프로 테니스 선수입니다. 2014년 US오픈에서 우승했고 2017년 윔블던, 2018년 호주오픈에서 준우승했습니다. 커리어 최고 3위(2018년 1월)이며, 두 차례 무릎 수술 뒤 2024년 항저우에서 투어 21번째 우승을 거뒀습니다.",
+        detailedProfile: {"oneLineSummary":"2014 US오픈 우승, 커리어 최고 3위, 2024 항저우에서 투어 21번째 우승을 거둔 크로아티아 선수.","whyNotable":"<p>마린 칠리치(Marin Čilić)는 크로아티아의 남자 프로 테니스 선수입니다. <a href=\"https://www.atptour.com/-/media/files/media-guide/2022/2022-atp-media-guide-player-bios-birthdays.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2022 ATP 미디어 가이드</a>에 따르면 1988년 9월 28일 메주고리예(보스니아 헤르체고비나)에서 태어났고, 키 1.98m, 오른손잡이에 투핸드 백핸드를 칩니다.</p><ul><li>그랜드슬램: 2014년 US오픈 우승, 2017년 윔블던·2018년 호주오픈 준우승(2022 ATP 미디어 가이드 성적표).</li><li>커리어 최고 3위(2018년 1월 29일, 2022 ATP 미디어 가이드).</li><li>2018년 데이비스컵에서 크로아티아의 우승을 확정했습니다(같은 자료).</li><li>2024년 항저우에서 투어 레벨 21번째 우승. ATP는 당시 777위였던 그를 1990년 이후 가장 낮은 순위의 투어 우승자로 소개했습니다(<a href=\"https://www.atptour.com/en/news/cilic-visak-coach-split-july-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2026년 7월</a>).</li></ul><p>현재 순위는 이 페이지에 적지 않습니다. 2026년 활동은 아래 최근 폼에 확인 날짜와 함께 정리했습니다. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>이 페이지는 칠리치의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 신체 정보는 키 1.98m, 오른손잡이, 투핸드 백핸드입니다(2022 ATP 미디어 가이드). 서브나 포핸드 속도 같은 수치는 공식 자료로 확인하지 못해 적지 않았습니다.</p><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>포인트마다 랠리 길이를 4회 이하, 5~8회, 9회 이상으로 나눠 적기</li><li>위너로 끝났는지 상대 실수로 끝났는지 구분하기</li><li>30-30, 듀스, 브레이크 포인트에서 칠리치 선수가 고른 샷 방향 적기</li></ul><p>이 항목은 관찰 기준의 예시일 뿐 선수의 기술을 평가한 결과가 아닙니다. 같은 표를 동호회 경기에 써서 내가 어느 랠리 길이에서 점수를 잃는지 확인해 볼 수 있습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"칠리치 주요 기록(2026년 12월 17일 확인)\" tabindex=\"0\"><table><caption>칠리치 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1988년</th><td>9월 28일 메주고리예 출생</td><td>2022 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2014년</th><td>US오픈 우승</td><td>2022 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2017년</th><td>윔블던 준우승</td><td>2022 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2018년</th><td>호주오픈 준우승, 1월 29일 최고 3위, 데이비스컵 우승 확정</td><td>2022 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2023년</th><td>초 오른쪽 무릎 수술, 그해 2개 대회만 출전</td><td>ATP 기사(2026년 7월)</td></tr><tr><th scope=\"row\">2024년</th><td>5월 같은 무릎 재수술, 이후 777위로 항저우 우승(투어 21번째)</td><td>ATP 기사(2026년 7월)</td></tr><tr><th scope=\"row\">2026년 7월</th><td>2020년부터 함께한 빌림 비샤크 코치와 결별</td><td>ATP 기사(2026년 7월 21일)</td></tr><tr><th scope=\"row\">2026년 8월 30일</th><td>US오픈 1회전(안드레이 루블레프전) 전에 기권</td><td>ATP 기사(2026년 8월 30일)</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.atptour.com/-/media/files/media-guide/2022/2022-atp-media-guide-player-bios-birthdays.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2022 ATP 미디어 가이드</a>, <a href=\"https://www.atptour.com/en/news/cilic-visak-coach-split-july-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 코치 결별 기사(2026년 7월 21일)</a>, <a href=\"https://www.atptour.com/en/news/ruud-us-open-2026-withdrawal\" target=\"_blank\" rel=\"noopener noreferrer\">ATP US오픈 기권 기사(2026년 8월 30일)</a>. 이 페이지는 부상의 진단이나 치료를 다루지 않습니다.</p>","signatureMatch":{"title":"2014 US오픈 우승","date":"2014년 9월","description":"2022 ATP 미디어 가이드의 그랜드슬램 성적표는 칠리치의 2014년 US오픈을 우승(W)으로 적고 있습니다. 결승 상대와 점수는 이번에 공식 자료를 열어 확인하지 못해 이 페이지에 적지 않았습니다. 영상을 볼 때는 칠리치의 첫 서브가 들어간 포인트에서 랠리가 몇 번 만에 끝나는지 직접 세어 보세요. 이 횟수는 독자가 기록할 항목입니다.","sourceUrl":"https://www.atptour.com/-/media/files/media-guide/2022/2022-atp-media-guide-player-bios-birthdays.pdf"},"fanAppeal":"<p>칠리치는 2023년과 2024년 두 번의 무릎 수술 뒤 2024년 항저우에서 다시 우승했습니다(<a href=\"https://www.atptour.com/en/news/cilic-visak-coach-split-july-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 함께 볼 만한 프로필: 2026 US오픈 1회전 예정 상대였던 <a href=\"/players/andrey-rublev\">안드레이 루블레프</a>, 2014 US오픈 결승에 올랐던 <a href=\"/players/kei-nishikori\">니시코리 케이</a>.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일. 현재 랭킹은 공식 자료로 확인하지 못했습니다.</strong></p><p>ATP는 2026년 7월 21일 칠리치가 코치 빌림 비샤크와 결별했다고 전했고(<a href=\"https://www.atptour.com/en/news/cilic-visak-coach-split-july-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>), 2026년 8월 30일 US오픈 1회전 전에 기권했다고 보도했습니다(<a href=\"https://www.atptour.com/en/news/ruud-us-open-2026-withdrawal\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 기권 이유는 그 기사에 나오지 않습니다. 공식 은퇴 발표는 찾지 못해 이 페이지는 은퇴 선수로 표시하지 않습니다.</p>","faq":[{"question":"칠리치는 은퇴했나요?","answer":"2026년 12월 17일 기준 공식 은퇴 발표는 찾지 못했습니다. 확인한 가장 최근 공식 소식은 2026년 8월 30일 US오픈 1회전 전 기권입니다."},{"question":"그랜드슬램 우승은 몇 번인가요?","answer":"1회입니다. 2014년 US오픈에서 우승했고, 2017년 윔블던과 2018년 호주오픈에서 준우승했습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"3위입니다. 2022 ATP 미디어 가이드는 그 날짜를 2018년 1월 29일로 적고 있습니다."},{"question":"투어 우승은 몇 번인가요?","answer":"ATP 기사(2026년 7월) 기준 투어 레벨 21회이며, 21번째가 2024년 항저우입니다."}]}
     },
     'milos-raonic': {
+        careerStatus: "은퇴 (2026년 1월 발표)",
         name: '밀로스 라오니치', nameEn: 'Milos Raonic', country: 'Canada', countryFlag: '🇨🇦', image: '/images/players/milos-raonic.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '캐나다의 미사일맨. 윔블던 결승에 진출했던 최초의 캐나다 남성 선수로, 스마트한 경기 운영과 강력한 서브의 조화가 돋보입니다.',
-        detailedProfile: {
-            oneLineSummary: '"캐나다산 미사일", 스마트한 경기 운영과 강력한 서브의 조화.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🍁 "캐나다 테니스의 개척자"</div>
-                    <p>밀로스 라오니치는 캐나다 남자 선수 최초로 그랜드슬램(2016 윔블던) 결승에 진출하며 캐나다 테니스의 황금기를 연 선구자입니다. 항상 냉철하고 분석적인 태도로 경기에 임해 '교수님' 같은 느낌을 주기도 합니다.</p>
-                </div>
-            `,
-            playStyle: `
-                <p><strong>"서브 앤 포핸드 (Serve & Forehand)"</strong></p>
-                <p>전형적인 빅 서버이지만, 단순히 힘으로만 밀어붙이지 않고 다양한 구질과 코스를 활용하는 스마트한 플레이를 합니다. 네트 플레이도 수준급입니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>서브:</strong> 투어 역사상 최고 수준의 서브를 가졌습니다. 속도뿐만 아니라 코너를 찌르는 정확도가 예술입니다.</li>
-                    <li><strong>인사이드-아웃 포핸드:</strong> 서브 후 돌아서서 치는 역크로스 포핸드는 그의 주요 득점원입니다.</li>
-                    <li><strong>유리 몸:</strong> 잦은 부상이 항상 그의 발목을 잡았습니다. 건강할 때의 라오니치는 Top 5 레벨입니다.</li>
-                </ul>
-            `,
-            hexagonStats: [
-                { name: '서브 (Serve)', score: 10, description: '설명이 필요 없는 월드 클래스.' },
-                { name: '포핸드 (Forehand)', score: 9, description: '파괴력 발군.' },
-                { name: '네트 (Net)', score: 8, description: '발리 감각이 좋음.' },
-                { name: '스피드 (Speed)', score: 6, description: '큰 덩치치고는 기민함.' },
-                { name: '내구성을 (Durability)', score: 4, description: '부상이 너무 많음.' },
-                { name: '지능 (IQ)', score: 9, description: '철저한 분석과 전략.' }
-            ],
-            growthStory: `
-                <p>몬테네그로에서 태어나 3세 때 캐나다로 이민 왔습니다. 수학에 재능이 있어 대학 진학을 고려했으나 프로 테니스 선수의 길을 택했습니다. 2010년대 중반 세계 랭킹 3위까지 오르며 전성기를 구가했습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2016 윔블던 4강 vs 로저 페더러',
-                date: '2016. 07. 08',
-                description: '황제 페더러를 윔블던 센터 코트에서 꺾은 역사적인 날. 5세트 접전 끝에 페더러의 꿈을 저지하고 결승에 진출했습니다. 그의 서브와 멘탈이 빛을 발한 최고의 명승부였습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">😐 "무표정의 미학"</div>
-                    <p>경기 중 감정 표현이 거의 없고, 한쪽 팔에만 착용하는 암 슬리브가 트레이드마크입니다. 냉철한 승부사의 모습이 매력적입니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"간헐적 출전"</strong></p>
-                <p>은퇴설이 돌았으나 2023-2024년 틈틈이 대회에 출전하고 있습니다. 몸 상태가 온전치 않아 연속 출전은 어렵지만, 나오면 여전히 위협적인 서브를 보여줍니다.</p>
-            `,
-            faq: [
-                {
-                    question: '라오니치의 최고 랭킹은?',
-                    answer: '세계 랭킹 3위(2016년)까지 올랐었습니다.'
-                },
-                {
-                    question: '라오니치는 은퇴했나요?',
-                    answer: '아직 공식 은퇴하지 않았습니다. 부상 관리 차원에서 선택적으로 대회에 출전하고 있습니다.'
-                }
-            ]
-        }
+        longBio: "캐나다의 전 ATP 선수입니다. 1990년 12월 27일 몬테네그로 포드고리차에서 태어났고, 키 1.96m에 오른손잡이·투핸드 백핸드였습니다. 2016년 윔블던 결승에 올라 앤디 머리에게 졌고, 그해를 커리어 최고 3위로 마쳤습니다. ATP 투어 단식 8회 우승했으며, 2024 파리 올림픽 1회전이 마지막 경기였고 2026년 1월 11일 은퇴를 발표했습니다.",
+        detailedProfile: {"oneLineSummary":"2016 윔블던 준우승, 그해 최고 3위, 투어 단식 8회 우승. 2026년 1월 은퇴를 발표한 캐나다 선수.","whyNotable":"<p>밀로스 라오니치(Milos Raonic)는 캐나다 국적의 전 ATP 선수입니다. <a href=\"https://www.atptour.com/~/media/files/media-guide/2015/2015_player_bios_r_to_z_birthdays.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2015년 ATP 미디어 가이드 선수 정보</a>에 따르면 1990년 12월 27일 몬테네그로 포드고리차에서 태어났고, 키는 1.96m(6피트 5인치), 오른손잡이에 투핸드 백핸드를 씁니다. 같은 자료는 2008년에 프로로 전향했다고 적고 있습니다.</p><p>그는 2026년 1월 11일 소셜미디어에 '때가 왔다, 나는 테니스에서 은퇴한다'고 올리며 은퇴를 발표했습니다(<a href=\"https://www.atptour.com/en/news/raonic-retirement-announcement-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 마지막 경기는 2024 파리 올림픽 1회전이었습니다. 은퇴한 선수이므로 이 페이지는 현재 순위를 적지 않습니다.</p><p><a href=\"https://www.tenniscanada.com/news/pro-tennis/2026/tennis-canada-pays-tribute-to-canadian-tennis-icon-milos-raonic-following-his-retirement-announcement\" target=\"_blank\" rel=\"noopener noreferrer\">테니스캐나다의 은퇴 헌정 기사</a>(2026년 1월 12일)가 정리한 캐나다 테니스 속 기록은 다음과 같습니다.</p><ul><li>그랜드슬램 단식 결승에 오른 유일한 캐나다 남자 선수(2016 윔블던)</li><li>캐나다 선수 최고 단식 순위 기록 보유(2016년 시즌을 세계 3위로 마감)</li><li>ATP 단식 타이틀 8개, <a href=\"/players/felix-auger-aliassime\">펠릭스 오제알리아심</a>과 함께 캐나다 선수 최다 타이</li><li>그랜드슬램 8강 이상 10회</li><li>2016년 ATP 파이널스 단식 4강, 캐나다 선수 최초</li><li>데이비스컵 단식 17승(세바스티앙 라로와 함께 캐나다 선수 최다 타이), 2012 런던·2024 파리 올림픽 출전</li></ul><p>외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>라오니치를 이야기할 때 빠지지 않는 것은 서브입니다. 테니스캐나다는 헌정 기사에서 '6피트 5인치의 라오니치는 역대 최고의 서버 가운데 한 명으로 인정받는다'고 평가했고, 그가 통산 에이스 8,445개로 역대 에이스 순위 9위에 오른 채 커리어를 마쳤다고 밝혔습니다(<a href=\"https://www.tenniscanada.com/news/pro-tennis/2026/tennis-canada-pays-tribute-to-canadian-tennis-icon-milos-raonic-following-his-retirement-announcement\" target=\"_blank\" rel=\"noopener noreferrer\">테니스캐나다 기사</a>). 에이스 순위는 테니스캐나다가 기사에 적은 값을 옮긴 것입니다.</p><p>이 페이지는 최고 서브 속도 같은 수치를 적지 않습니다. 확인한 공식 자료에서 그 기록을 찾지 못했기 때문입니다. 능력치 점수도 매기지 않습니다.</p><h3>경기 영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>듀스 코트와 애드 코트에서 첫 서브를 주로 어느 쪽(바깥·몸쪽·가운데)으로 넣는가?</li><li>서브 다음 첫 공을 포핸드로 치기 위해 어느 쪽으로 움직이는가?</li><li>브레이크 포인트에서 서브 방향이 평소와 달라지는가?</li></ul><p>동호회 경기에 옮겨 볼 점이 있다면, 자기 첫 서브의 방향과 득점을 코트별로 나눠 적어 보는 것입니다. <a href=\"/utility/serve-placement-mapper\">서브 코스 매핑 가이드</a>에서 듀스·애드 코트 구분을 참고할 수 있습니다. 이는 관찰 방법의 제안이며 라오니치의 기술을 분석한 결과가 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"라오니치 연도별 주요 기록\" tabindex=\"0\"><table><caption>라오니치 연도별 주요 기록(2026년 12월 16일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1990년 12월 27일</th><td>몬테네그로 포드고리차 출생</td><td>2015 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">8살</th><td>테니스를 시작</td><td>ATP 은퇴 기사</td></tr><tr><th scope=\"row\">2007년</th><td>테니스캐나다 국립 테니스 센터에 초기 선수로 합류</td><td>테니스캐나다 기사</td></tr><tr><th scope=\"row\">2008년</th><td>프로 전향</td><td>2015 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2012년</th><td>런던 올림픽 출전</td><td>테니스캐나다 기사</td></tr><tr><th scope=\"row\">2014년</th><td>윔블던 4강, 로저 페더러에게 4-6, 4-6, 4-6 패</td><td>윔블던 공식 기록(페더러 출전 기록)</td></tr><tr><th scope=\"row\">2016년</th><td>호주오픈 4강, 인디언웰스 결승, 윔블던 결승, ATP 파이널스 4강, 시즌을 커리어 최고 3위로 마감</td><td>ATP 은퇴 기사, 테니스캐나다 기사</td></tr><tr><th scope=\"row\">2016년 윔블던</th><td>윔블던 4강에서 페더러에게 6-3, 6-7(3), 4-6, 7-5, 6-3 승. 결승에서 앤디 머리에게 4-6, 6-7(3), 6-7(2) 패</td><td>윔블던 공식 기록(페더러·머리 출전 기록)</td></tr><tr><th scope=\"row\">2024년 1월</th><td>2년 가까운 부상 공백 뒤 복귀한 이후 투어 레벨 10번째 경기였던 호주오픈 1회전 도중 부상으로 기권</td><td>ATP 2024년 1월 기사</td></tr><tr><th scope=\"row\">2024년 파리 올림픽</th><td>1회전에서 도미니크 쾨퍼에게 7-6(2), 6-7(5), 6-7(1) 패, 마지막 경기</td><td>ATP 은퇴 기사</td></tr><tr><th scope=\"row\">2026년 1월 11일</th><td>소셜미디어로 은퇴 발표</td><td>ATP 은퇴 기사, 테니스캐나다 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.atptour.com/~/media/files/media-guide/2015/2015_player_bios_r_to_z_birthdays.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2015 ATP 미디어 가이드(PDF)</a>, <a href=\"https://www.atptour.com/en/news/raonic-retirement-announcement-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 기사</a>, <a href=\"https://www.tenniscanada.com/news/pro-tennis/2026/tennis-canada-pays-tribute-to-canadian-tennis-icon-milos-raonic-following-his-retirement-announcement\" target=\"_blank\" rel=\"noopener noreferrer\">테니스캐나다 헌정 기사</a>, <a href=\"https://assets.wimbledon.com/archive/draws/pdfs/players/46b4b837-fdf7-4dbc-8f13-ec874d127e3b_MS.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">윔블던 공식 기록: 페더러 출전 기록(PDF)</a>, <a href=\"https://assets.wimbledon.com/archive/draws/pdfs/players/8f26f4bd-e448-4e10-bdc9-076cb4682324_MS.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">윔블던 공식 기록: 머리 출전 기록(PDF)</a>, <a href=\"https://www.atptour.com/en/news/de-minaur-raonic-australian-open-2024-monday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024 호주오픈 기사</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p><h3>부상과 공백: 공식 기사에 적힌 범위</h3><p>ATP는 2024년 1월 15일 기사에서 라오니치가 '2년 가까운 부상 공백' 뒤 복귀해 투어 레벨 10번째 경기를 치르던 중 호주오픈 1회전에서 기권했다고 전했습니다(<a href=\"https://www.atptour.com/en/news/de-minaur-raonic-australian-open-2024-monday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 하루 앞선 특집 기사에서 그는 '여러 부상을 겪으며 서둘러 복귀하지 않는 법을 배웠다'고 말했습니다(<a href=\"https://www.atptour.com/en/news/raonic-australian-open-2024-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 이 페이지는 부상의 진단명이나 치료 내용은 다루지 않습니다.</p>","signatureMatch":{"title":"2016 윔블던 4강 vs 로저 페더러","date":"2016년 윔블던 대회","description":"라오니치가 로저 페더러를 5세트 끝에 이긴 준결승입니다. 윔블던 공식 기록(페더러 출전 기록)에 따르면 점수는 라오니치 기준 6-3, 6-7(3), 4-6, 7-5, 6-3이었고, 라오니치는 6번 시드였습니다. 2년 전 2014년 윔블던 4강에서는 페더러에게 4-6, 4-6, 4-6으로 졌습니다. 테니스캐나다는 이 승리로 그가 윔블던 결승에 올랐다고 정리했고, 결승에서는 앤디 머리에게 4-6, 6-7(3), 6-7(2)로 졌습니다(윔블던 공식 기록). 영상을 볼 때는 4세트 이후 그의 첫 서브 방향을 직접 세어 보세요. 이 횟수는 이 페이지가 계산한 값이 아니라 독자가 기록할 항목입니다.","sourceUrl":"https://assets.wimbledon.com/archive/draws/pdfs/players/46b4b837-fdf7-4dbc-8f13-ec874d127e3b_MS.pdf"},"fanAppeal":"<p>캐나다 팬에게 라오니치는 기록의 출발점입니다. 테니스캐나다 기사에 따르면 그는 2007년 국립 테니스 센터에 처음 합류한 선수들 가운데 한 명이었고, 데이비스컵과 올림픽에서 캐나다 대표로 뛰었습니다. 테니스캐나다의 가빈 지브 대표는 '밀로스는 이 나라가 배출한 가장 위대한 운동선수 가운데 한 명'이라고 말했습니다(<a href=\"https://www.tenniscanada.com/news/pro-tennis/2026/tennis-canada-pays-tribute-to-canadian-tennis-icon-milos-raonic-following-his-retirement-announcement\" target=\"_blank\" rel=\"noopener noreferrer\">테니스캐나다 기사</a>).</p><p>2016년 윔블던 결승 상대는 <a href=\"/players/andy-murray\">앤디 머리</a>였고, 4강에서 이긴 상대는 <a href=\"/players/roger-federer\">로저 페더러</a>였습니다. 두 경기 기록은 윔블던 공식 출전 기록 PDF에서 확인할 수 있습니다.</p><h3>서브 관전 기록표 예시</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"라오니치 서브 관전 기록표\" tabindex=\"0\"><table><caption>첫 서브 방향 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">듀스 코트</th><td>첫 서브 방향(바깥·몸쪽·가운데)과 득실</td><td>“가운데 3회, 2득점”</td></tr><tr><th scope=\"row\">애드 코트</th><td>첫 서브 방향과 득실</td><td>“바깥 2회, 2득점”</td></tr><tr><th scope=\"row\">서브 다음 첫 공</th><td>포핸드로 돌아서 쳤는지</td><td>“포핸드 역크로스”</td></tr><tr><th scope=\"row\">중요한 포인트</th><td>브레이크 포인트에서 고른 방향</td><td>“몸쪽”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 16일. 라오니치는 은퇴한 선수입니다.</strong></p><p>라오니치는 2026년 1월 11일 은퇴를 발표했습니다. 마지막 경기는 2024년 파리 올림픽 1회전으로, 도미니크 쾨퍼에게 7-6(2), 6-7(5), 6-7(1)로 졌습니다(<a href=\"https://www.atptour.com/en/news/raonic-retirement-announcement-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 테니스캐나다는 다음 날인 1월 12일 헌정 기사를 냈습니다(<a href=\"https://www.tenniscanada.com/news/pro-tennis/2026/tennis-canada-pays-tribute-to-canadian-tennis-icon-milos-raonic-following-his-retirement-announcement\" target=\"_blank\" rel=\"noopener noreferrer\">테니스캐나다 기사</a>).</p><p>은퇴 뒤의 새 역할은 이 페이지가 공식 자료로 확인하지 못해 적지 않았습니다. 은퇴 선수이므로 순위 정보도 싣지 않습니다.</p>","faq":[{"question":"라오니치는 은퇴했나요?","answer":"네. 2026년 1월 11일 소셜미디어로 은퇴를 발표했습니다. 마지막 경기는 2024년 파리 올림픽 1회전에서 도미니크 쾨퍼에게 7-6(2), 6-7(5), 6-7(1)로 진 경기입니다(ATP 기사)."},{"question":"라오니치의 최고 랭킹은?","answer":"단식 3위입니다. ATP와 테니스캐나다는 그가 2016년 시즌을 커리어 최고인 세계 3위로 마쳤다고 밝혔고, 테니스캐나다는 이것이 지금도 캐나다 선수 최고 단식 순위 기록이라고 적었습니다."},{"question":"2016년 윔블던 결승 결과는?","answer":"앤디 머리에게 4-6, 6-7(3), 6-7(2)로 졌습니다. 4강에서는 로저 페더러를 6-3, 6-7(3), 4-6, 7-5, 6-3으로 이겼습니다(윔블던 공식 기록)."},{"question":"라오니치의 서브 최고 속도는?","answer":"이 페이지가 확인한 공식 자료에서 최고 서브 속도 기록을 찾지 못해 적지 않았습니다. 테니스캐나다는 그가 통산 에이스 8,445개로 역대 에이스 순위 9위에 오른 채 커리어를 마쳤다고 밝혔습니다."},{"question":"라오니치는 어디에서 태어났나요?","answer":"2015 ATP 미디어 가이드에 따르면 1990년 12월 27일 몬테네그로 포드고리차에서 태어났습니다. 선수로서는 캐나다를 대표했고, 2007년 테니스캐나다 국립 테니스 센터에 합류했습니다."}]}
     },
     'nick-kyrgios': {
         name: '닉 키리오스', nameEn: 'Nick Kyrgios', country: 'Australia', countryFlag: '🇦🇺', image: '/images/players/nick-kyrgios.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '코트 위의 악동이자 천재. 흥행 보증수표이자 트러블 메이커로, 맘만 먹으면 누구도 막을 수 없는 압도적인 재능을 가졌습니다.',
-        detailedProfile: {
-            oneLineSummary: '테니스 코트가 좁은 "악마의 재능", 흥행 보증수표이자 트러블 메이커.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎟️ "박스 오피스 (Box Office)"</div>
-                    <p>닉 키리오스는 현존하는 테니스 선수 중 가장 스타성이 뛰어난 인물입니다. 그의 경기에는 항상 드라마, 논란, 그리고 마법 같은 샷이 공존합니다. 2022년 윔블던 준우승을 차지하며 재능을 증명했습니다.</p>
-                    <p>나달, 페더러, 조코비치를 상대로 첫 맞대결에서 모두 승리를 거둔 유일한 선수이기도 합니다.</p>
-                </div>
-            `,
-            playStyle: `
-                <p><strong>"예측 불허 (Unpredictable)"</strong></p>
-                <p>교과서적인 폼과는 거리가 멀지만, 천부적인 감각으로 공을 때려 넣습니다. 서브 모션은 간결하지만 위력은 투어 최고입니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>서브:</strong> 빠르고 정확하며 읽기 어렵습니다. 중요할 때 터지는 세컨드 서브 에이스는 그의 전매특허입니다.</li>
-                    <li><strong>트릭 샷:</strong> 다리 사이로 치는 트위너, 노 룩(No-look) 샷, 언더암 서브 등 관중을 즐겁게 하는 쇼맨십 플레이를 즐깁니다.</li>
-                    <li><strong>멘탈:</strong> 관중, 심판, 상대 선수, 심지어 자신의 박스(코치진)와도 싸웁니다. 멘탈이 나가는 순간 경기를 던지기도 합니다.</li>
-                </ul>
-            `,
-            hexagonStats: [
-                { name: '재능 (Talent)', score: 10, description: '신이 내린 손목 감각.' },
-                { name: '서브 (Serve)', score: 10, description: '역대급 서브 능력.' },
-                { name: '멘탈 (Mental)', score: 3, description: '시한폭탄.' },
-                { name: '파워 (Power)', score: 9, description: '가볍게 쳐도 묵직함.' },
-                { name: '쇼맨십 (Showmanship)', score: 10, description: '엔터테이너.' },
-                { name: '체력 (Stamina)', score: 6, description: '긴 랠리를 싫어함.' }
-            ],
-            growthStory: `
-                <p>호주 캔버라 출신으로 그리스계 아버지와 말레이시아계 어머니 사이에서 태어났습니다. 농구를 더 좋아했지만 테니스에 더 재능이 있어 선수가 되었습니다. 주니어 시절부터 악동으로 유명했지만 실력만큼은 진짜였습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2022 윔블던 8강 vs 크리스티안 가린',
-                date: '2022. 07. 06',
-                description: '그토록 원하던 그랜드슬램 4강 진출. 평소와 달리(비교적) 진지하고 집중력 있는 모습으로 3-0 완승을 거뒀습니다. 이후 나달의 기권으로 결승까지 직행했습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎤 "솔직함의 미학"</div>
-                    <p>가식 없는 인터뷰와 거침없는 행동이 팬들에게 카타르시스를 줍니다. 팟캐스트 진행이나 해설가로서도 재능을 보이며 '입담'을 과시하고 있습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"장기 휴업 중"</strong></p>
-                <p>무릎 부상 등으로 2023년부터 투어 활동을 거의 중단했습니다. 재활에 매진하고 있으며, 2025년 호주 오픈 복귀를 목표로 하고 있습니다. 팬들은 코트 위의 그를 간절히 기다립니다.</p>
-            `,
-            faq: [
-                {
-                    question: '키리오스는 왜 언더암 서브를 하나요?',
-                    answer: '상대가 베이스라인 뒤로 너무 물러나 있을 때 허를 찌르기 위해서, 또는 상대의 멘탈을 흔들기 위한 전략으로 사용합니다.'
-                },
-                {
-                    question: '키리오스의 그랜드슬램 최고 성적은?',
-                    answer: '2022년 윔블던 준우승(단식)과 2022년 호주 오픈 우승(복식, 파트너: 코키나키스)입니다.'
-                }
-            ]
-        }
+        longBio: "호주의 남자 프로 테니스 선수입니다. 2022년 윔블던 단식 준우승, 2022년 호주오픈 남자복식 우승(타나시 코키나키스와), ATP 투어 단식 7회 우승을 기록했습니다. 여러 차례 부상 공백을 겪었고, 2026년 6월 슈투트가르트와 마요르카 대회에 출전했습니다.",
+        detailedProfile: {"oneLineSummary":"2022 윔블던 단식 준우승, 2022 호주오픈 남자복식 우승, 투어 단식 7회 우승의 호주 선수.","whyNotable":"<p>닉 키리오스(Nick Kyrgios)는 호주의 남자 프로 테니스 선수입니다. <a href=\"https://www.tennis.com.au/fan-zone/australian-players/nick-kyrgios\" target=\"_blank\" rel=\"noopener noreferrer\">테니스 오스트레일리아 공식 선수 프로필</a>에 따르면 1995년 4월 27일 캔버라에서 태어났고, 키 189cm, 오른손잡이입니다.</p><ul><li>2022년 윔블던 단식 준우승. 시드 없이 40위로 출전해 결승에서 1번 시드 <a href=\"/players/novak-djokovic\">노박 조코비치</a>에게 4세트 끝에 졌습니다.</li><li>2022년 호주오픈 남자복식 우승(타나시 코키나키스와 함께).</li><li>ATP 투어 단식 우승 7회: 2016년 마르세유·애틀랜타·도쿄, 2018년 브리즈번, 2019년 아카풀코·워싱턴, 2022년 워싱턴.</li><li><a href=\"https://www.atptour.com/en/players/nick-kyrgios/ke17/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 소개</a> 기준 커리어 최고 13위(2016년 시즌 종료 시점).</li></ul><p>순위는 이 페이지에 적지 않습니다. 오랜 부상 공백이 있어 순위가 자주 크게 바뀌기 때문입니다. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>이 페이지가 확인한 공식 자료(테니스 오스트레일리아 프로필, ATP 공식 소개)는 키리오스의 기술을 속도나 순위 같은 수치로 평가하지 않습니다. 그래서 타구 속도나 ‘최고의 재능’ 같은 표현은 적지 않았습니다.</p><p>공식 기록에서 확인되는 사실은 그가 단식과 복식 모두에서 큰 대회 성과를 냈다는 점입니다. 2022년 한 해에 호주오픈 복식 우승, 윔블던 단식 준우승, 워싱턴 단식 우승을 모두 거뒀습니다(<a href=\"https://www.atptour.com/en/players/nick-kyrgios/ke17/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 소개</a>).</p><h3>관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"키리오스 관전 기록표\" tabindex=\"0\"><table><caption>키리오스 경기 영상을 볼 때 쓰는 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">랠리 길이</th><td>포인트마다 공을 주고받은 횟수를 대략 4회 이하·5~8회·9회 이상으로 나눠 적기</td><td>“5~8회 구간에서 3득점 2실점”</td></tr><tr><th scope=\"row\">득점 방식</th><td>위너로 끝났는지, 상대 실수로 끝났는지 구분</td><td>“위너 2, 상대 실수 4”</td></tr><tr><th scope=\"row\">중요한 점수</th><td>30-30, 듀스, 브레이크 포인트에서 선택한 샷</td><td>“브레이크 포인트에서 크로스 랠리 유지”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주는 것이며 실제 경기 분석 결과가 아닙니다. 동호회 경기에도 같은 표를 써서 내가 어떤 랠리 길이에서 점수를 많이 잃는지 확인해 볼 수 있습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"키리오스 연도별 주요 기록\" tabindex=\"0\"><table><caption>키리오스 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2013년 1월</th><td>ITF 주니어 세계 1위</td><td>테니스 오스트레일리아 프로필</td></tr><tr><th scope=\"row\">2013년</th><td>데이비스컵 데뷔(폴란드 바르샤바, 월드그룹 플레이오프 복식)</td><td>테니스 오스트레일리아 프로필</td></tr><tr><th scope=\"row\">2016년</th><td>마르세유·애틀랜타·도쿄 우승, 연말 13위(커리어 최고)</td><td>테니스 오스트레일리아 프로필·ATP 공식 소개</td></tr><tr><th scope=\"row\">2018~2020년</th><td>부상 등으로 2018년 11개, 2019년 7개, 2020년 2개 대회 기권</td><td>ATP 공식 소개</td></tr><tr><th scope=\"row\">2022년</th><td>호주오픈 복식 우승(코키나키스와), 윔블던 단식 준우승(40위로 출전), 워싱턴 우승(7번째 단식 타이틀)</td><td>ATP 공식 소개·테니스 오스트레일리아 프로필</td></tr><tr><th scope=\"row\">2023년 1월</th><td>왼쪽 무릎 관절경 수술</td><td>ATP 공식 소개</td></tr><tr><th scope=\"row\">2026년 6월</th><td>슈투트가르트 1회전 코랑탱 무테전 6-3, 6-4 승, 마요르카 1회전 애덤 월턴전 패</td><td>테니스 오스트레일리아 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.tennis.com.au/fan-zone/australian-players/nick-kyrgios\" target=\"_blank\" rel=\"noopener noreferrer\">테니스 오스트레일리아 선수 프로필</a>, <a href=\"https://www.atptour.com/en/players/nick-kyrgios/ke17/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 선수 소개</a>, <a href=\"https://www.tennis.com.au/fan-zone/news/2026/06/10/kyrgios-back-in-business-in-stuttgart\" target=\"_blank\" rel=\"noopener noreferrer\">2026년 6월 10일 슈투트가르트 기사</a>, <a href=\"https://www.tennis.com.au/fan-zone/news/2026/06/22/aussie-watch-walton-v-kyrgios-in-mallorca\" target=\"_blank\" rel=\"noopener noreferrer\">2026년 6월 22일 마요르카 기사</a>, <a href=\"https://www.tennis.com.au/fan-zone/news/2026/06/29/grasscourt-form-fuels-aussie-hopes-at-wimbledon\" target=\"_blank\" rel=\"noopener noreferrer\">2026년 6월 29일 기사</a>. 표는 대표 기록만 고른 것입니다.</p><p>ATP 공식 소개는 그가 오른쪽 팔꿈치, 왼쪽 손목, 엉덩이, 무릎, 어깨, 쇄골 부상을 겪었다고 적고, 2026년 6월 테니스 오스트레일리아 기사는 최근 4년 동안 손목 재건 수술과 무릎 수술 4번이 있었다고 전했습니다. 이 페이지는 공식 자료에 적힌 사실만 옮겼으며 진단이나 치료 방법은 다루지 않습니다.</p>","signatureMatch":{"title":"2022 윔블던 결승 vs 노박 조코비치","date":"2022년 7월","description":"키리오스의 첫 그랜드슬램 단식 결승입니다. 테니스 오스트레일리아 프로필에 따르면 시드 없이 세계 40위로 출전해 결승까지 올랐고, 1번 시드 조코비치에게 4세트 끝에 졌습니다. 세트별 점수는 이 페이지가 공식 자료로 확인하지 못해 적지 않았습니다. 영상을 볼 때는 키리오스가 랠리 4회 이하에서 끝낸 포인트와 9회 이상 이어진 포인트의 득실을 나눠 적어 보세요. 이 값은 독자가 기록할 항목입니다.","sourceUrl":"https://www.tennis.com.au/fan-zone/australian-players/nick-kyrgios"},"fanAppeal":"<p>키리오스의 경력은 2013년 윔블던 주니어 때부터 같은 세대 선수들과 엮입니다. ATP의 <a href=\"https://www.atptour.com/en/players/hyeon-chung/ch27/bio\" target=\"_blank\" rel=\"noopener noreferrer\">정현 공식 소개</a>는 정현이 2013년 윔블던 남자 주니어 단식 결승으로 가는 길에 키리오스와 <a href=\"/players/borna-coric\">보르나 초리치</a>를 이겼다고 적고 있습니다. 한국 팬이라면 <a href=\"/players/hyeon-chung\">정현 프로필</a>과 함께 보면 좋습니다.</p><p>2026년 6월 슈투트가르트 승리 뒤 그는 “솔직히 꽤 감정적이다”, “다시 높은 수준의 테니스를 하게 돼 정말 기쁘다”고 말했습니다(<a href=\"https://www.tennis.com.au/fan-zone/news/2026/06/10/kyrgios-back-in-business-in-stuttgart\" target=\"_blank\" rel=\"noopener noreferrer\">테니스 오스트레일리아 기사</a>).</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일. 공식 자료에서 은퇴 발표는 찾지 못했습니다.</strong></p><p>테니스 오스트레일리아에 따르면 키리오스는 2026년 6월 슈투트가르트 1회전에서 <a href=\"/players/corentin-moutet\">코랑탱 무테</a>를 6-3, 6-4로 이겼습니다. 기사는 이 승리가 2025년 마이애미 오픈 이후 첫 투어 레벨 단식 승리라고 적었습니다(<a href=\"https://www.tennis.com.au/fan-zone/news/2026/06/10/kyrgios-back-in-business-in-stuttgart\" target=\"_blank\" rel=\"noopener noreferrer\">기사</a>). 이어 마요르카 대회 1회전에서 같은 호주의 애덤 월턴에게 졌습니다(<a href=\"https://www.tennis.com.au/fan-zone/news/2026/06/22/aussie-watch-walton-v-kyrgios-in-mallorca\" target=\"_blank\" rel=\"noopener noreferrer\">6월 22일 기사</a>, <a href=\"https://www.tennis.com.au/fan-zone/news/2026/06/29/grasscourt-form-fuels-aussie-hopes-at-wimbledon\" target=\"_blank\" rel=\"noopener noreferrer\">6월 29일 기사</a>).</p><p>이 페이지가 공식 자료로 확인한 가장 최근 출전은 이 2026년 6월 마요르카 대회입니다. 그 뒤 일정은 공식 자료로 확인하지 못했습니다. 최신 출전 여부는 ATP 공식 선수 페이지에서 확인하세요.</p>","faq":[{"question":"키리오스는 은퇴했나요?","answer":"2026년 12월 17일까지 이 페이지가 확인한 공식 자료에는 은퇴 발표가 없습니다. 공식 자료로 확인한 가장 최근 출전은 2026년 6월 마요르카 대회 1회전입니다."},{"question":"그랜드슬램 최고 성적은 무엇인가요?","answer":"단식은 2022년 윔블던 준우승입니다. 복식에서는 2022년 호주오픈에서 타나시 코키나키스와 함께 우승했습니다."},{"question":"투어 단식 우승은 몇 번인가요?","answer":"7번입니다. 2016년 마르세유·애틀랜타·도쿄, 2018년 브리즈번, 2019년 아카풀코·워싱턴, 2022년 워싱턴입니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"ATP 공식 소개는 2016년을 커리어 최고 13위로 마쳤다고 적고 있습니다. 정확한 날짜는 공식 자료에서 확인하지 못했습니다."}]}
     },
     'richard-gasquet': {
         name: '리샤르 가스케', nameEn: 'Richard Gasquet', country: 'France', countryFlag: '🇫🇷', image: '/images/players/richard-gasquet.png', gender: 'male', plays: 'Right-handed', backhand: 'One-handed',
@@ -6051,120 +5597,14 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     },
     'david-goffin': {
         name: '다비드 고핀', nameEn: 'David Goffin', country: 'Belgium', countryFlag: '🇧🇪', image: '/images/players/david-goffin.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '벨기에의 테크니션. 왜소한 체격이지만 박자 빠른 스트로크와 뛰어난 코트 커버력으로 상대를 제압하는, 지능적이고 우아한 플레이어입니다.',
-        detailedProfile: {
-            oneLineSummary: '작은 고추가 맵다, "벨기에 테크니션"의 스마트하고 빠른 테니스.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇧🇪 "최초의 벨기에 Top 10"</div>
-                    <p>다비드 고핀은 힘으로 밀어붙이는 현대 테니스에서 180cm, 70kg의 비교적 왜소한 체격(테니스 선수 기준)으로 세계 랭킹 7위까지 오른 <strong>'기술 테니스'의 정점</strong>입니다. 2017년 ATP 파이널스에서 나달과 페더러를 모두 꺾고 준우승을 차지하며 전 세계를 놀라게 했습니다.</p>
-                </div>
-            `,
-            playStyle: `
-                <p><strong>"카운터 펀처 / 베이스라인 테크니션"</strong></p>
-                <p>상대의 힘을 역이용하는 능력이 탁월합니다. 공이 바운드되자마자 치는 라이징 샷으로 상대의 시간을 빼앗고, 정교한 코스 공략으로 위너를 만들어냅니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>풋워크:</strong> 투어에서 가장 가벼운 발놀림을 가졌습니다. 코트 커버 범위가 매우 넓습니다.</li>
-                    <li><strong>백핸드:</strong> 그의 주무기입니다. 크로스와 다운더라인을 자유자재로 구사하며 에러가 거의 없습니다.</li>
-                    <li><strong>약점:</strong> 서브 파워가 부족하여 자신의 서브 게임에서 압도적인 모습을 보여주기 힘듭니다.</li>
-                </ul>
-            `,
-            hexagonStats: [
-                { name: '스피드 (Speed)', score: 9.5, description: '깃털처럼 가벼운 움직임.' },
-                { name: '기술 (Technique)', score: 9.5, description: '정교함의 끝판왕.' },
-                { name: '리턴 (Return)', score: 9, description: '서브 게임 브레이크 능력이 탁월.' },
-                { name: '백핸드 (Backhand)', score: 9, description: '안정적이고 날카로움.' },
-                { name: '파워 (Power)', score: 6, description: '신체 조건의 한계.' },
-                { name: '서브 (Serve)', score: 6.5, description: '코스 공략 위주.' }
-            ],
-            growthStory: `
-                <p>벨기에 리에주 근교인 로쿠르에서 태어났습니다. 6세 때 아버지를 따라 테니스를 시작했습니다. 주니어 시절에는 큰 주목을 받지 못했으나, 프로 데뷔 후 끈질긴 노력으로 재능을 꽃피웠습니다. 2012년 롤랑가로스 16강에서 우상인 페더러와 대결하며 이름을 알렸습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2017 ATP 파이널스 4강 vs 로저 페더러',
-                date: '2017. 11. 18',
-                description: '가장 존경하는 우상을 넘어선 날. 페더러를 상대로 6전 전패를 기록 중이었으나, 이 중요한 무대에서 2-1 역전승을 거뒀습니다. 빠르고 공격적인 테니스로 페더러를 당황하게 만들었습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">👶 "동안의 암살자"</div>
-                    <p>순해 보이는 인상과 동안 외모로 여성 팬들에게 인기가 많습니다. 하지만 라켓을 잡으면 냉철한 승부사로 돌변하는 반전 매력이 있습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"클래스는 영원하다"</strong></p>
-                <p>부상과 부진으로 랭킹이 100위권 밖으로 밀려났었지만, 챌린저 우승 등을 통해 다시 Top 100에 진입했습니다. 여전히 그의 아름다운 테니스를 보고 싶어 하는 팬들이 많습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '고핀의 키는 얼마인가요?',
-                    answer: '프로필상 180cm(5피트 11인치)입니다. 현대 테니스 선수들의 평균 신장에 비하면 작은 편에 속합니다.'
-                },
-                {
-                    question: '고핀의 플레이 스타일은?',
-                    answer: '빠른 발과 박자 빠른 스트로크를 앞세운 베이스라이너입니다. 힘보다는 정확도와 타이밍으로 승부합니다.'
-                }
-            ]
-        }
+        longBio: "벨기에의 전 프로 테니스 선수입니다. ATP 투어 단식 6회 우승, 커리어 최고 7위(2017년 11월)를 기록했고 2017년 ATP 파이널스에서 준우승했습니다. 2026년 10월 브뤼셀 대회를 끝으로 은퇴했습니다.",
+        detailedProfile: {"oneLineSummary":"ATP 투어 6회 우승, 최고 7위, 2017 ATP 파이널스 준우승을 거두고 2026년 10월 은퇴한 벨기에 선수.","whyNotable":"<p>다비드 고핀(David Goffin)은 벨기에의 남자 프로 테니스 선수였습니다. <a href=\"https://www.atptour.com/-/media/files/media-guide/2022/2022-atp-media-guide-player-bios-birthdays.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2022 ATP 미디어 가이드</a>에 따르면 1990년 12월 7일 벨기에 로쿠르에서 태어났고, 키 1.80m, 오른손잡이에 투핸드 백핸드를 칩니다.</p><ul><li>ATP 투어 단식 6회 우승. 첫 우승은 2014년 키츠뷔엘(클레이), 가장 큰 우승은 2017년 도쿄 ATP 500입니다(<a href=\"https://www.atptour.com/es/news/goffin-retirement-announcement-march-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 발표 기사</a>).</li><li>커리어 최고 7위(2017년 11월 20일, 2022 ATP 미디어 가이드).</li><li>2017년 ATP 파이널스 결승 진출. 라운드로빈에서 라파엘 나달, 4강에서 로저 페더러를 이겼고 결승에서 그리고르 디미트로프에게 졌습니다(<a href=\"https://www.atptour.com/en/news/david-goffin-retirement-tribute-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 헌정 기사</a>).</li><li>그랜드슬램 최고 성적은 호주오픈·롤랑가로스·윔블던 8강입니다(ATP 은퇴 발표 기사).</li><li>2015년과 2017년 벨기에를 데이비스컵 결승으로 이끌었습니다(2022 ATP 미디어 가이드).</li></ul><p>2026년 10월 은퇴한 선수이므로 현재 순위는 적지 않습니다. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>이 페이지는 고핀의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 신체 정보는 키 1.80m, 오른손잡이, 투핸드 백핸드입니다(2022 ATP 미디어 가이드). 발이 빠르다거나 공을 일찍 친다는 평가는 흔히 나오지만, 이번에 공식 자료에서 그 표현을 확인하지 못해 단정하지 않습니다.</p><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>포인트마다 랠리 길이를 4회 이하, 5~8회, 9회 이상으로 나눠 적기</li><li>위너로 끝났는지 상대 실수로 끝났는지 구분하기</li><li>30-30, 듀스, 브레이크 포인트에서 고핀 선수가 고른 샷 방향 적기</li></ul><p>이 항목은 관찰 기준의 예시일 뿐 선수의 기술을 평가한 결과가 아닙니다. 같은 표를 동호회 경기에 써서 내가 어느 랠리 길이에서 점수를 잃는지 확인해 볼 수 있습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"고핀 주요 기록(2026년 12월 17일 확인)\" tabindex=\"0\"><table><caption>고핀 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1990년</th><td>12월 7일 벨기에 로쿠르 출생</td><td>2022 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2014년</th><td>키츠뷔엘에서 첫 투어 우승</td><td>ATP 은퇴 발표 기사</td></tr><tr><th scope=\"row\">2015년</th><td>데이비스컵 결승 진출(벨기에)</td><td>2022 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2017년</th><td>도쿄 ATP 500 우승, ATP 파이널스 준우승(나달·페더러전 승, 디미트로프에게 패), 데이비스컵 결승, 11월 20일 최고 7위</td><td>ATP 기사·미디어 가이드</td></tr><tr><th scope=\"row\">2026년 3월 27일</th><td>시즌 끝 은퇴 발표</td><td>ATP 은퇴 발표 기사</td></tr><tr><th scope=\"row\">2026년 10월 22일</th><td>브뤼셀 ATP 250에서 알렉스 미켈슨에게 지며 은퇴</td><td>ATP 은퇴 헌정 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.atptour.com/es/news/goffin-retirement-announcement-march-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 발표 기사(2026년 3월)</a>, <a href=\"https://www.atptour.com/en/news/david-goffin-retirement-tribute-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 헌정 기사(2026년 10월)</a>, <a href=\"https://www.atptour.com/-/media/files/media-guide/2022/2022-atp-media-guide-player-bios-birthdays.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2022 ATP 미디어 가이드</a>. 6회 우승 중 이 페이지가 대회 이름까지 확인한 것은 키츠뷔엘(2014)과 도쿄(2017)입니다.</p>","signatureMatch":{"title":"2017 ATP 파이널스 4강 vs 로저 페더러","date":"2017년 11월","description":"ATP 은퇴 헌정 기사에 따르면 고핀은 2017년 ATP 파이널스 라운드로빈에서 라파엘 나달을, 4강에서 로저 페더러를 이기고 결승에 올랐다가 그리고르 디미트로프에게 졌습니다. 세트 점수는 이 페이지가 공식 자료로 확인하지 못해 적지 않았습니다. 영상을 볼 때는 고핀이 리턴 뒤 두 번째 공을 어느 방향으로 보내는지 직접 세어 보세요. 이 횟수는 독자가 기록할 항목입니다.","sourceUrl":"https://www.atptour.com/en/news/david-goffin-retirement-tribute-2026"},"fanAppeal":"<p>은퇴 무대에서 고핀은 “후회는 없고, 마지막까지 모든 것을 쏟았다”고 말했습니다(<a href=\"https://www.atptour.com/en/news/david-goffin-retirement-tribute-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 헌정 기사</a>).</p><p>함께 볼 만한 프로필: 2017 ATP 파이널스에서 이긴 <a href=\"/players/rafael-nadal\">라파엘 나달</a>·<a href=\"/players/roger-federer\">로저 페더러</a>, 결승 상대 <a href=\"/players/grigor-dimitrov\">그리고르 디미트로프</a>, 마지막 경기 상대 <a href=\"/players/alex-michelsen\">알렉스 미켈슨</a>.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일. 은퇴한 선수입니다.</strong></p><p>고핀은 2026년 3월 27일 시즌 끝 은퇴를 발표했고(<a href=\"https://www.atptour.com/es/news/goffin-retirement-announcement-march-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>), 2026년 10월 22일 브뤼셀 ATP 250에서 알렉스 미켈슨에게 진 경기로 선수 생활을 마쳤습니다(<a href=\"https://www.atptour.com/en/news/david-goffin-retirement-tribute-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 헌정 기사</a>). 마지막 경기 점수는 공식 자료로 확인하지 못해 적지 않았습니다.</p>","faq":[{"question":"고핀은 언제 은퇴했나요?","answer":"2026년 3월 27일 은퇴 계획을 발표했고, 2026년 10월 22일 브뤼셀 대회에서 알렉스 미켈슨에게 진 경기가 마지막이었습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"7위입니다. 2022 ATP 미디어 가이드는 그 날짜를 2017년 11월 20일로 적고 있습니다."},{"question":"투어 우승은 몇 번인가요?","answer":"ATP 투어 단식 6회입니다. 첫 우승은 2014년 키츠뷔엘, 가장 큰 우승은 2017년 도쿄 ATP 500입니다."},{"question":"키는 얼마인가요?","answer":"2022 ATP 미디어 가이드 기준 1.80m입니다."}]},
+        careerStatus: "은퇴 (2026년 10월, 브뤼셀 대회)"
     },
     'thanasi-kokkinakis': {
         name: '타나시 코키나키스', nameEn: 'Thanasi Kokkinakis', country: 'Australia', countryFlag: '🇦🇺', image: '/images/players/thanasi-kokkinakis.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '호주의 재능. 키리오스와 절친이자 복식 파트너로, 강력한 서브와 포핸드, 그리고 스타성을 겸비한 선수입니다.',
-        detailedProfile: {
-            oneLineSummary: '부상의 늪에서 돌아온 "호주의 재능", 닉 키리오스의 영혼의 단짝.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🤝 "키리오스와의 브로맨스"</div>
-                    <p>어릴 때부터 친구인 닉 키리오스와 함께 '스페셜 K' 듀오로 불립니다. 2022년 호주 오픈 복식에서 와일드카드로 출전해 우승까지 차지하는 영화 같은 스토리를 썼습니다.</p>
-                    <p>수많은 부상으로 은퇴 위기까지 갔으나 포기하지 않고 2022년 고향 애들레이드에서 생애 첫 단식 우승을 차지했습니다.</p>
-                </div>
-            `,
-            playStyle: `
-                <p><strong>"공격적인 올라운더"</strong></p>
-                <p>전형적인 호주 스타일의 시원시원한 테니스를 구사합니다. 큰 키에서 나오는 서브와 포핸드 원투 펀치가 주무기입니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>포핸드:</strong> 헤비 탑스핀이 걸린 포핸드는 파워와 회전량 모두 뛰어납니다. 상대를 압도하는 결정구입니다.</li>
-                    <li><strong>서브:</strong> 210km/h를 넘나드는 서브는 그의 게임을 쉽게 풀어주는 열쇠입니다.</li>
-                    <li><strong>유리 몸:</strong> 어깨, 가슴, 무릎 등 성한 곳이 없을 정도로 부상이 잦았습니다. 건강만 하다면 Top 20 실력입니다.</li>
-                </ul>
-            `,
-            hexagonStats: [
-                { name: '서브 (Serve)', score: 9, description: '강력한 무기.' },
-                { name: '포핸드 (Forehand)', score: 9, description: '헤비 탑스핀.' },
-                { name: '재능 (Talent)', score: 9, description: '페더러도 인정한 재능.' },
-                { name: '내구성을 (Durability)', score: 3, description: '부상이 너무 많음.' },
-                { name: '멘탈 (Mental)', score: 7.5, description: '부상을 견뎌낸 인내심.' },
-                { name: '스타성 (Star Quality)', score: 9, description: '호주 팬들의 아이돌.' }
-            ],
-            growthStory: `
-                <p>호주 애들레이드 출신으로 그리스 이민자 가정에서 태어났습니다. 주니어 시절 키리오스와 함께 호주 테니스의 미래로 불렸습니다. 프로 데뷔 초반 페더러를 위협할 정도로 성장했으나, 2015년 말부터 시작된 연쇄 부상으로 약 5년을 재활로 보냈습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2018 마이애미 오픈 2회전 vs 로저 페더러',
-                date: '2018. 03. 24',
-                description: '세계를 충격에 빠뜨린 날. 세계 랭킹 175위였던 코키나키스가 당신 세계 1위 페더러를 2-1로 제압했습니다. 그의 잠재력이 만개한 경기이자, 테니스 역사상 가장 큰 이변 중 하나입니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">😎 "코트 위의 훈남"</div>
-                    <p>잘생긴 외모와 훤칠한 키, 그리고 유머 감각으로 인기가 매우 많습니다. 키리오스와 함께일 때 보여주는 장난기 넘치는 모습은 팬들에게 즐거움을 줍니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"건강한 시즌"</strong></p>
-                <p>2023-2024년 큰 부상 없이 시즌을 소화하며 랭킹을 다시 100위권 안으로, 그리고 더 높이 끌어올리고 있습니다. 꾸준함이 그에게는 가장 큰 승리입니다.</p>
-            `,
-            faq: [
-                {
-                    question: '코키나키스와 키리오스는 어떤 사이인가요?',
-                    answer: '어릴 때부터 함께 자란 절친이자 라이벌, 그리고 최고의 복식 파트너입니다. 2022 호주 오픈 복식 우승을 합작했습니다.'
-                },
-                {
-                    question: '코키나키스의 국적은?',
-                    answer: '호주(Australia)입니다. 혈통은 그리스계입니다.'
-                }
-            ]
-        }
+        longBio: "호주의 프로 테니스 선수입니다. 2022년 호주오픈 남자 복식을 닉 키리오스와 와일드카드로 우승했습니다. 2026년에는 윔블던 복식 4강에 올랐고, US오픈은 1회전 직전 부상으로 기권했습니다.",
+        detailedProfile: {"oneLineSummary":"2022 호주오픈 남자 복식을 닉 키리오스와 와일드카드로 우승한 호주 선수. 2026년 윔블던 복식 4강에 올랐다.","whyNotable":"<p>타나시 코키나키스(Thanasi Kokkinakis)는 호주의 남자 프로 테니스 선수입니다. <a href=\"https://www.atptour.com/-/media/files/media-guide/2023/2023-atp-media-guide-player-bios-birthdays.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2023 ATP 미디어 가이드</a>에 따르면 1996년 4월 10일 호주 애들레이드에서 태어났고, 키 1.93m, 오른손잡이에 투핸드 백핸드를 칩니다.</p><ul><li>2022년 호주오픈 남자 복식 우승. 닉 키리오스와 와일드카드 팀으로 나서 결승에서 매튜 에브덴·맥스 퍼셀 조를 7-5, 6-3으로 이겼고, 대회 공식 사이트는 오픈 시대 최초의 와일드카드 팀 우승으로 소개했습니다(<a href=\"https://ausopen.com/articles/match-report/mens-doubles-kokkinakis-kyrgios-finish-wild-ride-title\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 기사</a>).</li><li>ATP 투어 단식 우승 1회: 2022년 1월 고향 애들레이드에서 열린 애들레이드 인터내셔널 2 결승에서 아르튀르 린데르크네슈를 6-7(6), 7-6(5), 6-3으로 이긴 것이 첫 투어 우승입니다(<a href=\"https://www.tennis.com.au/adelaide-international/news/2022/01/kokkinakis-completes-adelaide-fairytale\" target=\"_blank\" rel=\"noopener noreferrer\">테니스 오스트레일리아 기사, 2022년 1월 15일</a>). 2026년 1월 12일 <a href=\"https://www.atptour.com/en/news/korda-kokkinakis-adelaide-2026-monday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>도 이 우승을 그의 유일한 ATP 투어 타이틀로 적었습니다.</li></ul><p>현재 순위는 이 페이지에 적지 않습니다.</p>","playStyle":"<p>이 페이지는 코키나키스의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 신체 정보는 키 1.93m, 오른손잡이, 투핸드 백핸드입니다(2023 ATP 미디어 가이드). 서브 속도 같은 수치는 공식 자료로 확인하지 못해 적지 않았습니다.</p><p>복식에서도 꾸준히 결과를 냈습니다. 2026년 윔블던에서는 대체 출전 팀으로 알렉산다르 코바체비치와 4강까지 갔습니다(<a href=\"https://www.tennis.com.au/fan-zone/news/2026/07/10/kokkinakis-eager-for-american-singles-return\" target=\"_blank\" rel=\"noopener noreferrer\">테니스 오스트레일리아 기사</a>).</p><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>포인트마다 랠리 길이를 4회 이하, 5~8회, 9회 이상으로 나눠 적기</li><li>위너로 끝났는지 상대 실수로 끝났는지 구분하기</li><li>30-30, 듀스, 브레이크 포인트에서 코키나키스 선수가 고른 샷 방향 적기</li></ul><p>이 항목은 관찰 기준의 예시일 뿐 선수의 기술을 평가한 결과가 아닙니다. 같은 표를 동호회 경기에 써서 내가 어느 랠리 길이에서 점수를 잃는지 확인해 볼 수 있습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"코키나키스 주요 기록(2026년 12월 17일 확인)\" tabindex=\"0\"><table><caption>코키나키스 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1996년</th><td>4월 10일 애들레이드 출생</td><td>2023 ATP 미디어 가이드</td></tr><tr><th scope=\"row\">2022년 1월 15일</th><td>애들레이드 인터내셔널 2 단식 우승(첫 ATP 투어 우승, 결승 린데르크네슈전)</td><td>테니스 오스트레일리아 기사(2022년 1월 15일)</td></tr><tr><th scope=\"row\">2022년 1월 29일</th><td>호주오픈 남자 복식 우승(키리오스와, 와일드카드)</td><td>호주오픈 공식 기사</td></tr><tr><th scope=\"row\">2026년 7월</th><td>윔블던 복식 4강(코바체비치와), 단식 1회전에서 10번 시드 알렉산드르 부블리크와 5세트 접전 끝 패</td><td>테니스 오스트레일리아 기사(2026년 7월 10일)</td></tr><tr><th scope=\"row\">2026년 9월 1일</th><td>US오픈 1회전(라파엘 호다르전) 직전 부상으로 기권</td><td>ATP 기사(2026년 9월 1일)</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.atptour.com/-/media/files/media-guide/2023/2023-atp-media-guide-player-bios-birthdays.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2023 ATP 미디어 가이드</a>, <a href=\"https://ausopen.com/articles/match-report/mens-doubles-kokkinakis-kyrgios-finish-wild-ride-title\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 기사(2022년 1월)</a>, <a href=\"https://www.tennis.com.au/adelaide-international/news/2022/01/kokkinakis-completes-adelaide-fairytale\" target=\"_blank\" rel=\"noopener noreferrer\">테니스 오스트레일리아 기사(2022년 1월 15일)</a>, <a href=\"https://www.atptour.com/en/news/korda-kokkinakis-adelaide-2026-monday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사(2026년 1월 12일)</a>, <a href=\"https://www.tennis.com.au/fan-zone/news/2026/07/10/kokkinakis-eager-for-american-singles-return\" target=\"_blank\" rel=\"noopener noreferrer\">테니스 오스트레일리아 기사(2026년 7월 10일)</a>, <a href=\"https://www.atptour.com/es/news/us-open-2026-primera-ronda-cambio-rival-jodar\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사(2026년 9월 1일, 스페인어)</a>. 표는 대표 기록만 고른 것입니다. 이 페이지는 부상의 진단이나 치료를 다루지 않습니다.</p>","signatureMatch":{"title":"2022 호주오픈 남자 복식 결승 (키리오스와)","date":"2022년 1월 29일","description":"코키나키스와 닉 키리오스는 와일드카드 팀으로 출전해 결승에서 같은 호주의 매튜 에브덴·맥스 퍼셀 조를 7-5, 6-3으로 이겼습니다. 호주오픈 공식 사이트는 이를 오픈 시대 최초의 와일드카드 팀 남자 복식 우승으로 소개했습니다. 영상을 볼 때는 두 선수가 서브 뒤 네트로 몇 번 나섰는지 직접 세어 보세요. 이 횟수는 독자가 기록할 항목입니다.","sourceUrl":"https://ausopen.com/articles/match-report/mens-doubles-kokkinakis-kyrgios-finish-wild-ride-title"},"fanAppeal":"<p>2026년 윔블던 복식 4강 뒤 코키나키스는 “단식에서 목표를 세우고 나아가고 싶다”고 말했습니다(<a href=\"https://www.tennis.com.au/fan-zone/news/2026/07/10/kokkinakis-eager-for-american-singles-return\" target=\"_blank\" rel=\"noopener noreferrer\">테니스 오스트레일리아 기사</a>).</p><p>함께 볼 만한 프로필: 2022 호주오픈 복식 파트너 <a href=\"/players/nick-kyrgios\">닉 키리오스</a>.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일. 현재 랭킹은 공식 자료로 확인하지 못했습니다.</strong></p><p><a href=\"https://www.atptour.com/es/news/us-open-2026-primera-ronda-cambio-rival-jodar\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사(2026년 9월 1일)</a>에 따르면 코키나키스는 US오픈 1회전을 앞두고 부상으로 기권했고, 럭키 루저 부윈차오커터가 대신 라파엘 호다르와 만났습니다. 테니스 오스트레일리아는 2026년 8월 28일 그가 신시내티에서 부상으로 대회를 마쳤다고 적었습니다. 그 뒤(2026년 9~12월)의 공식 출전 기록과 은퇴 발표는 찾지 못해, 이 페이지는 은퇴 선수로 표시하지 않습니다.</p>","faq":[{"question":"코키나키스는 은퇴했나요?","answer":"2026년 12월 17일 기준 공식 은퇴 발표는 찾지 못했습니다. 확인한 가장 최근 공식 소식은 2026년 9월 1일 US오픈 1회전 직전 부상 기권입니다."},{"question":"키리오스와 무엇을 우승했나요?","answer":"2022년 호주오픈 남자 복식입니다. 와일드카드로 출전해 결승에서 에브덴·퍼셀 조를 7-5, 6-3으로 이겼습니다."},{"question":"키와 백핸드는 어떻게 되나요?","answer":"2023 ATP 미디어 가이드 기준 키 1.93m, 오른손잡이, 투핸드 백핸드입니다."}]}
     },
     'hugo-gaston': {
         name: '위고 가스통', nameEn: 'Hugo Gaston', country: 'France', countryFlag: '🇫🇷', image: '/images/players/hugo-gaston.png', gender: 'male', plays: 'Left-handed', backhand: 'Two-handed',
@@ -6465,58 +5905,10 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
 
     // --- New Additions (Batch 3) ---
     'andy-roddick': {
+        careerStatus: "은퇴 (2012 US오픈)",
         name: '앤디 로딕', nameEn: 'Andy Roddick', country: 'United States', countryFlag: '🇺🇸', image: '/images/players/andy-roddick.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '광속 서브의 대명사. 시속 240km가 넘는 강서브를 앞세워 세계 1위에 올랐던 미국의 마지막 자존심입니다. 페더러라는 벽에 막혀 아쉽게 2인자에 머문 비운의 스타이기도 합니다.',
-        detailedProfile: {
-            oneLineSummary: '미국 남자 테니스의 마지막 1위, 페더러의 그늘에 가려진 "광속 서버".',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🚀 "Mr. Serve"</div>
-                    <p>한때 세계에서 가장 빠른 서브 기록(249.4km/h)을 보유했었습니다. 2003년 US 오픈 우승자이자 세계 랭킹 1위였으나, 커리어 내내 '천적' 로저 페더러에게 막혀 4번의 그랜드슬램 준우승을 기록했습니다. 하지만 그의 유머와 열정은 많은 사랑을 받았습니다.</p>
-                </div>
-            `,
-            playStyle: `
-                <p><strong>"빅 서버 + 포핸드"</strong></p>
-                <p>서브로 압박하고 포핸드로 끝내는 단순하지만 강력한 패턴을 구사했습니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>서브:</strong> 짧고 폭발적인 모션에서 나오는 서브는 알고도 못 막는 수준이었습니다.</li>
-                    <li><strong>포핸드:</strong> 엄청난 톱스핀을 건 포핸드 역크로스가 주무기였습니다.</li>
-                    <li><strong>네트:</strong> 코치 래리 스테판키를 만난 후 발리 능력을 보완하여 올라운더 면모를 갖췄습니다.</li>
-                </ul>
-            `,
-            hexagonStats: [
-                { name: '서브 (Serve)', score: 10, description: '전설적.' },
-                { name: '파워 (Power)', score: 9.5, description: '강력함.' },
-                { name: '포핸드 (Forehand)', score: 9.5, description: '해머.' },
-                { name: '멘탈 (Mental)', score: 9, description: '열정.' },
-                { name: '이동 (Movement)', score: 7, description: '평범.' },
-                { name: '백핸드 (Backhand)', score: 7, description: '약점.' }
-            ],
-            growthStory: `
-                <p>미국 텍사스 오스틴에 거주하고 있습니다. 주니어 시절부터 미국의 차세대 스타로 주목받았습니다. 은퇴 날, "개(반려견)를 산책시키고 싶다"는 소감을 남겨 화제가 되었습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2009 윔블던 결승 vs 로저 페더러',
-                date: '2009. 07. 05',
-                description: '가장 위대한 패배. 4시간 17분의 혈투, 마지막 5세트 스코어 14-16. 자신의 서브 게임을 딱 한 번 브레이크 당했는데 그것이 우승을 결정지은 순간이었습니다. 경기 후 "로저, 너 그거 알고 있니? 나 오늘 서브 딱 한 번 졌어"라는 농담 섞인 인터뷰로 관중을 울렸습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎙️ "입담꾼"</div>
-                    <p>기자회견실의 아이돌이었습니다. 유머러스하고 솔직한 인터뷰로 인기가 많았으며, 은퇴 후 방송 해설가로도 성공했습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"팟캐스트 스타"</strong></p>
-                <p>개인 팟캐스트를 운영하며 활발히 소통하고 있습니다. 현역 시절 못지않은 분석력과 입담을 자랑합니다.</p>
-            `,
-            faq: [
-                {
-                    question: '페더러와의 상대 전적?',
-                    answer: '3승 21패. 압도적인 열세였지만, 로딕은 "나는 그를 이기려고 노력하는 것을 멈추지 않았다"며 존중을 표했습니다.'
-                }
-            ]
-        }
+        longBio: "미국의 전 ATP 선수입니다(1982년 8월 30일 네브래스카주 오마하 출생). 2003년 US오픈에서 우승하고 그해 11월 세계 랭킹 1위에 올라 13주를 지켰습니다. 그랜드슬램 단식 결승에 다섯 번 올라 네 번은 로저 페더러에게 졌고, 2012년 US오픈을 끝으로 은퇴했습니다. 2017년 국제테니스 명예의 전당에 헌액됐습니다.",
+        detailedProfile: {"oneLineSummary":"2003 US오픈 우승과 세계 랭킹 1위(13주), 그랜드슬램 결승 5회를 기록하고 2012 US오픈에서 은퇴한 미국 선수.","whyNotable":"<p>앤디 로딕(Andy Roddick)은 미국 국적의 전 ATP 선수입니다. <a href=\"https://www.tennisfame.com/hall-of-famers/inductees/andy-roddick\" target=\"_blank\" rel=\"noopener noreferrer\">국제테니스 명예의 전당 소개 페이지</a>에 따르면 1982년 8월 30일 네브래스카주 오마하에서 태어났고, 오른손잡이에 투핸드 백핸드를 썼습니다. 2012년에 은퇴했으므로 이 페이지는 현재 순위를 다루지 않습니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p><p><a href=\"https://www.atptour.com/en/news/roddick-number-one-profile\" target=\"_blank\" rel=\"noopener noreferrer\">ATP의 2020년 9월 18일 세계 1위 선수 소개 기사</a>가 정리한 핵심 기록은 다음과 같습니다.</p><ul><li>2003 US오픈 우승. 결승에서 후안 카를로스 페레로를 6-3, 7-6(2), 6-3으로 이겼고, 이것이 그의 유일한 그랜드슬램 우승입니다.</li><li>2003년 11월 3일 세계 랭킹 1위(당시 21세 2개월), 통산 13주</li><li>2003년 연말 세계 1위. 1999년 안드레 애거시 이후 첫 미국인 연말 1위</li><li>투어 레벨 32회 우승(결승 기록 32승 20패)</li><li>그랜드슬램 결승 5회 중 4회 준우승, 모두 로저 페더러에게 패(윔블던 2004·2005·2009, US오픈 2006)</li></ul><p><a href=\"https://www.atptour.com/en/news/murray-number-one-profile\" target=\"_blank\" rel=\"noopener noreferrer\">ATP의 2020년 앤디 머리 소개 기사</a>는 2016년 머리가 연말 1위를 확정하기 전까지 ‘빅3’ 밖에서 연말 1위를 차지한 마지막 남자 선수가 2003년의 로딕이었다고 적습니다. 명예의 전당은 그가 2007년 미국의 데이비스컵 우승 멤버였다고 기록합니다. 아래 표는 그랜드슬램 주요 성적을 대회별로 모은 것입니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"로딕 그랜드슬램 주요 성적\" tabindex=\"0\"><table><caption>로딕의 그랜드슬램 주요 성적(국제테니스 명예의 전당 소개 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">우승·준우승</th><th scope=\"col\">4강</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>없음</td><td>2003, 2005, 2007, 2009</td></tr><tr><th scope=\"row\">윔블던</th><td>준우승 2004, 2005, 2009</td><td>2003</td></tr><tr><th scope=\"row\">US오픈</th><td>우승 2003, 준우승 2006</td><td>해당 없음(우승·준우승)</td></tr></tbody></table></div><p>롤랑가로스는 명예의 전당 소개 페이지에 4강 이상 기록이 없어 표에서 뺐습니다.</p>","playStyle":"<p>로딕을 설명할 때 공식 자료가 가장 먼저 꺼내는 단어는 서브입니다. 다만 이 페이지는 특정 시속 기록을 싣지 않고, 확인한 표현만 옮깁니다.</p><ul><li><a href=\"https://www.atptour.com/en/news/roddick-number-one-profile\" target=\"_blank\" rel=\"noopener noreferrer\">ATP의 2020년 9월 18일 기사</a>는 그의 ‘우렁찬 서브’와 ‘독특하게 짧게 줄인 서브 동작’을 특징으로 꼽고, 전성기에 시속 140마일(편집부 환산 약 225km)이 넘는 첫 서브를 넣었다고 썼습니다.</li><li>같은 기사에 따르면 로딕은 통산 9,068개의 에이스를 기록해, 기사 작성 시점(2020년 9월)에 9,000개를 넘긴 여섯 명 가운데 한 명이었습니다.</li><li>ATP는 그의 경기를 강한 포핸드를 앞세운 ‘강하게 때리는 경기’로 묘사했습니다.</li></ul><p>정리하면 서브로 포인트를 시작하고 포핸드로 마무리하는 흐름이 공식 기사에 반복해서 나옵니다. 상대 선수와 비교한 ‘가장 빠른’ 같은 판단은 이 페이지가 하지 않습니다.</p><h3>경기 영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>듀스 코트와 애드 코트에서 첫 서브를 어느 방향(와이드, 몸쪽, T)으로 넣는가?</li><li>첫 서브가 들어간 포인트에서 세 번째 타구가 포핸드인 경우는 몇 번인가?</li><li>브레이크 포인트에서 첫 서브 방향이 평소와 달라지는가?</li></ul><p>서브 방향을 직접 기록해 보고 싶다면 <a href=\"/utility/serve-placement-mapper\">서브 코스 기록 도구</a>를 함께 쓰세요. 이 질문은 관찰 기준의 예시이며 로딕의 경기를 분석한 결과가 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"로딕 연도별 주요 기록\" tabindex=\"0\"><table><caption>로딕 연도별 주요 기록(2026-12-16 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2000년</th><td>US오픈 주니어 우승</td><td>US오픈 공식 사이트</td></tr><tr><th scope=\"row\">2003년</th><td>US오픈 우승, 11월 3일 세계 1위, 연말 1위</td><td>ATP 기사</td></tr><tr><th scope=\"row\">2004~2005년</th><td>윔블던 결승 2년 연속 준우승(상대 로저 페더러)</td><td>ATP 기사·명예의 전당</td></tr><tr><th scope=\"row\">2006년</th><td>US오픈 준우승(상대 페더러)</td><td>ATP 기사·명예의 전당</td></tr><tr><th scope=\"row\">2007년</th><td>미국 대표로 데이비스컵 우승</td><td>명예의 전당</td></tr><tr><th scope=\"row\">2009년</th><td>윔블던 결승에서 페더러에게 5-7, 7-6(6), 7-6(5), 3-6, 16-14로 패</td><td>ATP 기사</td></tr><tr><th scope=\"row\">2012년</th><td>8월 30일(30번째 생일) 은퇴 예고, US오픈 4회전에서 후안 마르틴 델 포트로에게 진 경기가 마지막</td><td>US오픈 공식 사이트</td></tr><tr><th scope=\"row\">2017년</th><td>국제테니스 명예의 전당 헌액</td><td>명예의 전당</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.tennisfame.com/hall-of-famers/inductees/andy-roddick\" target=\"_blank\" rel=\"noopener noreferrer\">국제테니스 명예의 전당 소개 페이지</a>, <a href=\"https://www.atptour.com/en/news/roddick-number-one-profile\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 세계 1위 선수 소개 기사</a>, <a href=\"https://www.atptour.com/en/news/federer-retirement-memorable-matches\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 페더러 명경기 기사</a>, <a href=\"https://www.usopen.org/amp/en_US/news/articles/2017-08-28/2017-08-18_arthur_ashe_stadium_20_moments_for_20_years.html\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 공식 사이트 아서 애시 스타디움 20년 기사</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p><h3>2003년: 1년 안에 메이저 우승과 세계 1위</h3><p><a href=\"https://www.usopen.org/amp/en_US/news/articles/2017-08-28/2017-08-18_arthur_ashe_stadium_20_moments_for_20_years.html\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 공식 사이트</a>는 로딕이 2000년 이 대회 주니어 부문에서 우승한 뒤 3년 만에 남자 단식 정상에 올랐다고 소개합니다. <a href=\"https://www.atptour.com/en/news/roddick-number-one-profile\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>에 따르면 그해 US오픈 우승 두 달 뒤인 11월 3일, 파리 마스터스 4강 진출로 세계 1위에 올랐습니다.</p><h3>2004~2009년: 페더러와 만난 네 번의 결승</h3><p>로딕이 준우승한 그랜드슬램 결승 네 번의 상대는 모두 페더러였습니다. 같은 선수에게 결승에서 반복해서 졌다는 사실은 기록이지만, 이를 두고 어느 쪽이 ‘천적’인지 같은 평가는 이 페이지가 하지 않습니다.</p>","signatureMatch":{"title":"2009 윔블던 결승 vs 로저 페더러","date":"2009년 7월","description":"페더러가 로딕을 5-7, 7-6(6), 7-6(5), 3-6, 16-14로 이긴 결승입니다. ATP 기사에 따르면 경기 시간은 4시간 16분, 총 77게임이었고, ATP는 2022년 기사 작성 시점 기준으로 이 경기를 게임 수(77게임) 기준 가장 긴 남자 그랜드슬램 결승으로 기록했습니다. 로딕이 1세트를 먼저 따내고 5세트를 16-14까지 끌고 간 경기입니다. 영상을 볼 때는 5세트에서 로딕의 서브 게임이 듀스까지 간 횟수를 직접 세어 보세요. 이 수치는 이 페이지의 통계가 아니라 독자가 기록할 항목입니다.","sourceUrl":"https://www.atptour.com/en/news/federer-retirement-memorable-matches"},"fanAppeal":"<p><a href=\"https://www.atptour.com/en/news/roddick-number-one-profile\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>는 로딕을 강한 서브 못지않게 재치 있는 입담과 끈질긴 승부욕으로 기억되는 선수로 소개합니다. <a href=\"https://www.tennisfame.com/hall-of-famers/inductees/andy-roddick\" target=\"_blank\" rel=\"noopener noreferrer\">국제테니스 명예의 전당</a>은 그의 이름을 딴 앤디 로딕 재단(Andy Roddick Foundation)도 함께 소개합니다.</p><p>2012년 US오픈 마지막 경기 뒤 로딕은 관중에게 “매 순간을 사랑했다”고 말했습니다(<a href=\"https://www.usopen.org/amp/en_US/news/articles/2017-08-28/2017-08-18_arthur_ashe_stadium_20_moments_for_20_years.html\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 공식 사이트</a>).</p><h3>관전 기록표 예시</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"로딕 경기 관전 기록표\" tabindex=\"0\"><table><caption>로딕 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기·날짜</th><td>공식 기록에서 대회, 라운드, 날짜 확인</td><td>“2009 윔블던 결승”</td></tr><tr><th scope=\"row\">첫 서브 방향</th><td>듀스·애드 코트별로 와이드, 몸쪽, T 표시</td><td>“듀스 T 4, 와이드 2”</td></tr><tr><th scope=\"row\">세 번째 타구</th><td>첫 서브가 들어간 포인트의 세 번째 타구 종류</td><td>“포핸드 5, 백핸드 1”</td></tr><tr><th scope=\"row\">압박 상황</th><td>브레이크 포인트에서 서브 방향 변화</td><td>“평소와 같음/바뀜”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 영상을 보며 메모를 남길 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다. 그랜드슬램 결승 상대였던 선수의 기록은 <a href=\"/players/roger-federer\">로저 페더러</a> 프로필에서 볼 수 있습니다.</p>","recentForm":"<p><strong>자료 확인: 2026-12-16. 로딕은 은퇴 선수이므로 현재 순위나 출전 전망은 다루지 않습니다.</strong></p><p><a href=\"https://www.usopen.org/amp/en_US/news/articles/2017-08-28/2017-08-18_arthur_ashe_stadium_20_moments_for_20_years.html\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 공식 사이트</a>에 따르면 로딕은 30번째 생일인 2012년 8월 30일, 그해 US오픈을 마지막 대회로 삼겠다고 발표했습니다. 마지막 경기는 같은 대회 4회전으로, 후안 마르틴 델 포트로에게 7-6, 6-7, 2-6, 4-6으로 졌습니다.</p><p>은퇴 뒤 공식 기록으로 확인되는 일은 2017년 국제테니스 명예의 전당 헌액입니다(<a href=\"https://www.tennisfame.com/hall-of-famers/inductees/andy-roddick\" target=\"_blank\" rel=\"noopener noreferrer\">명예의 전당 소개 페이지</a>). 방송·팟캐스트 등 은퇴 이후 활동은 이 페이지가 공식 자료로 확인한 범위가 아니므로 다루지 않았습니다.</p>","faq":[{"question":"로딕은 언제 은퇴했나요?","answer":"2012년 8월 30일 30번째 생일에 은퇴를 예고했고, 2012년 US오픈 4회전에서 후안 마르틴 델 포트로에게 진 경기가 마지막이었습니다(US오픈 공식 사이트)."},{"question":"세계 1위는 언제, 얼마나 지켰나요?","answer":"ATP 기사에 따르면 2003년 11월 3일 세계 1위에 올랐고 통산 13주를 지켰습니다. 2003년을 연말 세계 1위로 마쳤습니다."},{"question":"그랜드슬램 결승 기록은 어떻게 되나요?","answer":"결승에 다섯 번 올라 2003 US오픈에서 우승했고, 나머지 네 번(윔블던 2004·2005·2009, US오픈 2006)은 모두 로저 페더러에게 졌습니다."},{"question":"로딕의 서브 속도 기록은 몇 km/h인가요?","answer":"이 페이지는 특정 최고 속도 기록을 싣지 않습니다. 공식 자료로 날짜와 측정 조건을 함께 확인하지 못했기 때문입니다. ATP 기사는 전성기에 시속 140마일(약 225km)이 넘는 첫 서브를 넣었고 통산 에이스가 9,068개라고 적고 있습니다. 국제테니스 명예의 전당 소개 페이지는 그랜드슬램 대회 최고 서브를 152마일(편집부 환산 약 245km)로 적고 있지만, 측정 대회와 날짜는 그 페이지에 없습니다."},{"question":"페더러와의 상대 전적은 몇 승 몇 패인가요?","answer":"ATP 상대 전적 페이지를 이 페이지 작성 시점에 확인하지 못해 숫자를 싣지 않았습니다. 확인된 사실은 그랜드슬램 결승 네 번에서 모두 페더러에게 졌다는 점입니다. 정확한 전적은 ATP 공식 사이트의 상대 전적 페이지에서 확인하세요."}]}
     },
     'lleyton-hewitt': {
         name: '레이튼 휴이트', nameEn: 'Lleyton Hewitt', country: 'Australia', countryFlag: '🇦🇺', image: '/images/players/lleyton-hewitt.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
@@ -6639,58 +6031,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'hyeon-chung': {
         name: '정현', nameEn: 'Hyeon Chung', country: 'South Korea', countryFlag: '🇰🇷', image: '/images/players/hyeon-chung.png', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '한국 테니스 역사상 최초로 그랜드슬램 4강(2018 호주 오픈)에 진출하며 신드롬을 일으킨 "교수님". 강력한 백핸드와 끈질긴 수비력으로 노박 조코비치를 꺾으며 "자이언트 킬러"라는 별명을 얻었습니다.',
-        detailedProfile: {
-            oneLineSummary: '한국 테니스의 새 역사를 쓴 "자이언트 킬러", 2018 호주 오픈 4강의 기적.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇰🇷 최초의 그랜드슬램 4강</div>
-                    <p>2018년 호주 오픈에서 알렉산더 즈베레프(당시 4위)와 노박 조코비치(당시 전 1위)를 연달아 격파하며 4강에 오르는 파란을 일으켰습니다. 이는 한국 테니스 역사상 최고의 성적으로 남아있습니다.</p>
-                </div>
-                <p>특유의 흰 안경을 쓴 모습 때문에 "교수님(The Professor)"이라는 별명으로 불리며, 2017년 초대 ATP 넥스트 제너레이션 파이널스에서 우승하며 차세대 스타로 주목받았습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"결점을 찾기 힘든 완벽한 방패 (The Iron Wall)"</strong></p>
-                <p>전성기 시절 정현의 수비력은 "조코비치의 거울" 같다는 평가를 받았습니다. 코트 양옆으로 빠지는 공을 다리는 찢어가며(Sliding) 받아내는 유연성이 일품입니다. 수비 후 빈틈을 노려 치는 백핸드 다운더라인은 그의 가장 강력한 무기입니다.</p>
-            `,
-            hexagonStats: [
-                { name: '백핸드 (Backhand)', score: 10, description: '투어 최정상급의 정확도와 파워를 겸비한 주무기.' },
-                { name: '수비 (Defense)', score: 10, description: '조코비치를 연상시키는, 미친듯한 코트 커버리지.' },
-                { name: '멘탈 (Mental)', score: 9, description: '어떤 상황에서도 표정 변화가 없는 포커페이스.' },
-                { name: '체력 (Stamina)', score: 9, description: '5세트 접전에서도 지치지 않는 강인한 체력.' },
-                { name: '포핸드 (Forehand)', score: 8, description: '백핸드에 비해 상대적으로 평범하지만 견고함.' },
-                { name: '서브 (Serve)', score: 7.5, description: '가장 큰 약점으로 꼽히며, 부상 이후 폼 교정 중.' }
-            ],
-            growthStory: `
-                <p>어릴 적 심한 약시를 교정하기 위해 초록색을 많이 보라는 의사의 권유로 테니스를 시작했습니다. 이 때문에 경기 중 항상 고글을 착용합니다.</p>
-                <p>주니어 시절 윔블던 준우승을 차지하며 두각을 나타냈고, 2018년 호주 오픈에서의 활약으로 '정현 신드롬'을 일으키며 테니스를 한국의 인기 스포츠 반열에 올렸습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2018 호주 오픈 16강 vs 노박 조코비치',
-                date: '2018. 01. 22',
-                description: '전 세계를 경악시킨 경기. 자신의 우상인 조코비치를 상대로 한 치의 물러섬 없는 스트로크 대결을 펼친 끝에 3-0(7-6, 7-5, 7-6) 셧아웃 승리를 거뒀습니다. 조코비치조차 "마치 벽과 경기하는 것 같았다"며 극찬했습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎤 "We are on fire!"</div>
-                    <p>호주 오픈 승리 후 인터뷰에서 서툰 영어로 "We are on fire!"라고 외치며 좌중을 휘어잡는 모습은 그의 겸손하면서도 유쾌한 매력을 보여주었습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"부상과의 긴 싸움, 그리고 재도전"</strong></p>
-                <p>2018년 이후 허리와 다리 부상으로 오랜 기간 투어에서 이탈했습니다. 하지만 포기하지 않고 재활에 매진하며 챌린저 대회와 복식 경기에 출전하는 등 코트 복귀를 위해 끊임없이 노력하고 있습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '정현 선수는 은퇴했나요?',
-                    answer: '아니요, 아직 공식적으로 은퇴하지 않았습니다. 부상 치료와 재활을 병행하며 복귀를 준비하고 있습니다.'
-                },
-                {
-                    question: '왜 경기 때 안경을 쓰나요?',
-                    answer: '고도 난시와 약시가 있어 시력 교정을 위해 특수 제작된 스포츠 고글을 착용합니다. 이것이 그의 트레이드마크가 되어 "교수님"이라는 별명을 얻게 되었습니다.'
-                }
-            ]
-        }
+        longBio: "한국의 남자 프로 테니스 선수입니다. 2017년 넥스트젠 ATP 파이널스 초대 우승, 2018년 호주오픈 4강(알렉산더 즈베레프·노박 조코비치전 승리), 커리어 최고 19위(2018년 4월 2일)를 기록했습니다. ATP 공식 소개는 2020 롤랑가로스 이후 허리 부상으로 단식 경기를 치르지 않았다고 적고 있습니다.",
+        detailedProfile: {"oneLineSummary":"2018 호주오픈 4강, 2017 넥스트젠 ATP 파이널스 초대 우승, 최고 19위를 기록한 한국 선수.","whyNotable":"<p>정현(Hyeon Chung)은 한국의 남자 프로 테니스 선수입니다. <a href=\"https://www.atptour.com/en/players/hyeon-chung/ch27/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 선수 소개</a>에 실린 주요 기록은 다음과 같습니다.</p><ul><li>2018년 호주오픈 4강. 가는 길에 당시 4위 <a href=\"/players/alexander-zverev\">알렉산더 즈베레프</a>를 이긴 것이 커리어 최대 승리였고, 전 챔피언 <a href=\"/players/novak-djokovic\">노박 조코비치</a>도 꺾었습니다.</li><li>2017년 11월 넥스트젠 ATP 파이널스(밀라노) 초대 우승. 5전 전승을 거뒀고, 1번 시드 <a href=\"/players/andrey-rublev\">안드레이 루블레프</a>를 두 번 이겼습니다.</li><li>커리어 최고 19위(2018년 4월 2일).</li><li>챌린저 대회 우승 9회(2019년 청두 포함).</li></ul><p>ATP는 2017년 밀라노 우승을 두고 2003년 시드니의 이형택 이후 한국 선수가 처음 든 ATP 투어 단식 트로피라고 적었습니다(<a href=\"https://www.atptour.com/en/news/milan-final-2017-chung-wins\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>ATP 공식 소개에는 정현 본인이 고른 항목이 있습니다. 가장 좋아하는 코트는 하드코트, 가장 좋아하는 샷은 백핸드, 가장 좋아하는 대회는 윔블던입니다(<a href=\"https://www.atptour.com/en/players/hyeon-chung/ch27/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 소개</a>). 이 페이지는 이 밖의 기술 평가나 별명은 공식 자료로 확인하지 못해 적지 않았습니다.</p><p>그가 백핸드를 가장 좋아하는 샷으로 꼽은 만큼, 영상을 볼 때 백핸드 쪽 랠리에서 방향을 바꾸는 시점을 적어 보면 경기를 보는 기준이 생깁니다(편집부 제안).</p><h3>관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"정현 관전 기록표\" tabindex=\"0\"><table><caption>정현 경기 영상을 볼 때 쓰는 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">랠리 길이</th><td>포인트마다 공을 주고받은 횟수를 대략 4회 이하·5~8회·9회 이상으로 나눠 적기</td><td>“5~8회 구간에서 3득점 2실점”</td></tr><tr><th scope=\"row\">득점 방식</th><td>위너로 끝났는지, 상대 실수로 끝났는지 구분</td><td>“위너 2, 상대 실수 4”</td></tr><tr><th scope=\"row\">중요한 점수</th><td>30-30, 듀스, 브레이크 포인트에서 선택한 샷</td><td>“브레이크 포인트에서 크로스 랠리 유지”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주는 것이며 실제 경기 분석 결과가 아닙니다. 동호회 경기에도 같은 표를 써서 내가 어떤 랠리 길이에서 점수를 많이 잃는지 확인해 볼 수 있습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"정현 연도별 주요 기록\" tabindex=\"0\"><table><caption>정현 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2013년</th><td>윔블던 남자 주니어 단식 결승 진출(가는 길에 닉 키리오스·보르나 초리치를 이김)</td><td>ATP 공식 소개</td></tr><tr><th scope=\"row\">2016년</th><td>복부 부상</td><td>ATP 공식 소개</td></tr><tr><th scope=\"row\">2017년 11월</th><td>넥스트젠 ATP 파이널스 초대 우승(결승 루블레프전 3-4(5), 4-3(2), 4-2, 4-2)</td><td>ATP 2017년 11월 11일 기사</td></tr><tr><th scope=\"row\">2018년 1월</th><td>호주오픈 4강(즈베레프·조코비치전 승)</td><td>ATP 공식 소개</td></tr><tr><th scope=\"row\">2018년 4월 2일</th><td>커리어 최고 19위, 처음 20위 안 진입</td><td>ATP 공식 소개</td></tr><tr><th scope=\"row\">2018년</th><td>발 물집과 오른쪽 발목 부상</td><td>ATP 공식 소개</td></tr><tr><th scope=\"row\">2019년</th><td>청두 챌린저 우승, 허리 부상</td><td>ATP 공식 소개</td></tr><tr><th scope=\"row\">2020년</th><td>롤랑가로스 출전. ATP 소개는 그 뒤 허리 부상이 반복돼 단식 경기를 치르지 않았다고 적음(작성 시점 표시 없음)</td><td>ATP 공식 소개</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.atptour.com/en/players/hyeon-chung/ch27/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 선수 소개</a>, <a href=\"https://www.atptour.com/en/news/milan-final-2017-chung-wins\" target=\"_blank\" rel=\"noopener noreferrer\">2017 넥스트젠 ATP 파이널스 결승 기사</a>, <a href=\"https://www.atptour.com/en/news/who-has-won-next-gen-atp-finals-title-december-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 넥스트젠 역대 우승자 기사(2026년 12월 13일)</a>. 부상 내용은 ATP 소개에 적힌 연도와 부위만 옮겼으며 진단이나 치료 방법은 다루지 않습니다.</p><p>ATP 소개에는 테니스를 6살에 부모님과 함께 시작했다는 내용도 있습니다.</p>","signatureMatch":{"title":"2017 넥스트젠 ATP 파이널스 결승 vs 안드레이 루블레프","date":"2017년 11월 11일","description":"정현이 3-4(5), 4-3(2), 4-2, 4-2로 이겨 초대 넥스트젠 ATP 파이널스 챔피언이 된 경기입니다. 점수에서 보이듯 이 대회는 세트가 4게임 단위로 짧게 치러졌습니다. ATP 기사에 따르면 6번 시드였던 21세 정현의 첫 ATP 투어 단식 타이틀이었고, 2003년 이형택 이후 한국 선수의 첫 ATP 투어 단식 우승이었습니다. 영상을 볼 때는 짧은 세트에서 3-3 이후 게임마다 누가 먼저 점수를 가져가는지 적어 보세요. 이 값은 독자가 기록할 항목입니다.","sourceUrl":"https://www.atptour.com/en/news/milan-final-2017-chung-wins"},"fanAppeal":"<p>정현은 2013년 윔블던 주니어에서 이미 같은 세대 선수들과 맞섰습니다. ATP 소개에 따르면 그해 주니어 결승으로 가는 길에 <a href=\"/players/nick-kyrgios\">닉 키리오스</a>와 <a href=\"/players/borna-coric\">보르나 초리치</a>를 이겼습니다. 두 선수 모두 뒤에 ATP 투어 우승자가 됐습니다.</p><p>ATP는 2026년 12월 13일 <a href=\"https://www.atptour.com/en/news/who-has-won-next-gen-atp-finals-title-december-2026\" target=\"_blank\" rel=\"noopener noreferrer\">역대 우승자 기사</a>에서도 정현을 넥스트젠 ATP 파이널스의 초대 챔피언으로 소개했습니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일. 공식 자료에서 은퇴 발표는 찾지 못했습니다.</strong></p><p>2026년 11월 확인한 <a href=\"https://www.atptour.com/en/players/hyeon-chung/ch27/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 소개</a>는 “반복되는 허리 부상으로 2020 롤랑가로스 이후 단식 경기를 치르지 않았다”고 적고 있습니다. 다만 이 문장에는 작성 시점이 표시돼 있지 않아, 그 뒤 하위 투어 출전 등 최신 상황을 반영하는지 알 수 없습니다. 이 페이지는 2021년 이후 출전 기록을 공식 자료로 확인하지 못해 적지 않았습니다.</p><p>최근 출전 여부와 순위는 ATP 또는 ITF 공식 선수 페이지에서 직접 확인하세요.</p>","faq":[{"question":"정현의 그랜드슬램 최고 성적은 무엇인가요?","answer":"2018년 호주오픈 4강입니다. ATP 공식 소개에 따르면 그 대회에서 당시 4위 알렉산더 즈베레프와 전 챔피언 노박 조코비치를 이겼습니다."},{"question":"넥스트젠 ATP 파이널스는 어떤 대회였나요?","answer":"ATP가 2017년 이탈리아 밀라노에서 처음 연 연말 대회입니다. 정현은 이 첫 대회에서 5전 전승으로 우승했고, 결승에서 안드레이 루블레프를 이겼습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"19위입니다. ATP 공식 소개는 2018년 4월 2일에 처음 20위 안에 들며 이 순위에 올랐다고 적고 있습니다."},{"question":"정현은 은퇴했나요?","answer":"2026년 12월 17일까지 이 페이지가 확인한 공식 자료에는 은퇴 발표가 없습니다. ATP 공식 소개는 2020 롤랑가로스 이후 허리 부상으로 단식 경기를 치르지 않았다고 적지만 작성 시점이 표시돼 있지 않습니다."}]}
     },
     'lorenzo-sonego': {
         name: '로렌초 소네고', nameEn: 'Lorenzo Sonego', country: 'Italy', countryFlag: '🇮🇹', image: '/images/players/lorenzo-sonego.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',

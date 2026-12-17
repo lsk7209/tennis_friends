@@ -1,0 +1,269 @@
+{
+ "author": "Risky batch 18 WTA author B2 (executor)",
+ "createdAt": "2026-12-17T11:20:00+09:00",
+ "items": [
+  {
+   "route": "/players/dayana-yastremska",
+   "readerQuestion": "다야나 야스트렘스카는 어떤 선수이고, 2024 호주오픈 4강은 어떻게 이뤄졌으며 지금은 어디쯤에 있나?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "dayana-yastremska",
+     "field": "longBio",
+     "newValue": "우크라이나 오데사 출신 WTA 선수(2000년 5월 15일생, 오른손잡이). 2018~2019년 WTA 투어 단식 3승을 거뒀고, 2024년 호주오픈에서 예선 통과자로 4강에 올랐습니다. 커리어 최고 단식 순위는 21위입니다(WTA 공식 프로필)."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "dayana-yastremska",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2024 호주오픈에서 예선 통과자로 4강에 오른 우크라이나 오데사 출신 WTA 선수. 2018~2019년 투어 3승.",
+      "whyNotable": "<p>다야나 야스트렘스카(Dayana Yastremska)는 우크라이나의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/324261/dayana-yastremska\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2000년 5월 15일 우크라이나 오데사에서 태어났고, 키는 1.75m, 오른손잡이입니다. 프로필의 커리어 최고 단식 순위는 21위이며, 프로필에는 그 날짜가 나와 있지 않습니다.</p><p>이 선수를 기억할 이유는 2024년 호주오픈입니다. 호주오픈 공식 사이트의 <a href=\"https://ausopen.com/articles/news/qualifier-yastremska-dismisses-noskova-head-semis\" target=\"_blank\" rel=\"noopener noreferrer\">2024년 1월 24일 기사</a>는 그가 8강에서 린다 노스코바를 6-3, 6-4로 이겼고, 1978년 이후 처음으로 호주오픈 여자 단식 4강에 오른 예선 통과자라고 썼습니다. 같은 기사는 그가 엘리나 스비톨리나, 안드레이 메드베데프에 이어 메이저 4강에 오른 세 번째 우크라이나 선수라고 적었습니다.</p><p>2026년 12월 초 확인한 WTA 공식 프로필은 그의 단식 순위를 100위로 표기합니다. 순위는 매주 바뀌므로 경기 전에 프로필에서 다시 확인하세요. 외부 출처 링크는 새 창에서 열립니다.</p>",
+      "playStyle": "<p>이 페이지는 야스트렘스카의 경기 방식을 점수나 등급으로 매기지 않습니다. 확인한 공식 자료(WTA 프로필, WTA·호주오픈 기사)에는 그의 타구 방식을 구체적으로 분석한 내용이 없어서, 서브 속도나 위너 수 같은 수치도 싣지 않았습니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>랠리 몇 번째 공에서 승부를 거는가? 리턴부터 바로 공격하는가, 몇 번 주고받은 뒤인가?</li><li>먼저 공격하다 실수가 이어질 때, 다음 게임에서 공의 높이나 방향을 바꾸는가?</li><li>긴 3세트 경기에서 마지막 세트의 첫 서브 게임을 어떻게 풀어 가는가?</li></ul><p>동호회 경기에 옮겨 볼 점이 있다면, 공격으로 얻은 포인트와 공격하다 잃은 포인트를 따로 세어 보는 것입니다. 이는 관찰 방법의 제안이며 야스트렘스카의 기술을 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"야스트렘스카 주요 기록\" tabindex=\"0\"><table><caption>야스트렘스카 주요 기록(2026년 12월 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2018년</th><td>홍콩 대회 우승(WTA 투어 첫 단식 타이틀), 2000년대생 처음으로 WTA 100위 안 진입</td><td>WTA 공식 프로필·WTA 2024년 1월 기사</td></tr><tr><th scope=\"row\">2019년</th><td>후아힌·스트라스부르 우승, 윔블던 16강</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2021년 1월~</th><td>ITF가 도핑 규정 위반 혐의로 잠정 자격정지. WTA 기사에 따르면 6개월 뒤 ITF가 '과실 없음'으로 판단해 정지를 해제</td><td>WTA 2024년 1월 24일 기사</td></tr><tr><th scope=\"row\">2023년</th><td>코제르키 WTA 125 우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2024년 1월</th><td>호주오픈 예선 3경기를 모두 3세트로 이긴 뒤 본선에서 마르케타 본드로우쇼바, 에마 나바로, 빅토리아 아자렌카, 린다 노스코바를 꺾고 4강</td><td>WTA·호주오픈 2024년 1월 24일 기사</td></tr><tr><th scope=\"row\">2026년</th><td>파르마 WTA 125 우승</td><td>WTA 공식 프로필</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/324261/dayana-yastremska\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/3866132/yastremska\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사: 예선에서 4강까지(2024년 1월 24일)</a>, <a href=\"https://ausopen.com/articles/news/qualifier-yastremska-dismisses-noskova-head-semis\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 기사(2024년 1월 24일)</a>. 4강 경기 결과는 이 페이지에서 확인하지 못해 싣지 않았습니다.</p>",
+      "signatureMatch": {
+       "title": "2024 호주오픈 8강 vs 린다 노스코바",
+       "date": "2024. 01. 24",
+       "description": "예선 통과자로 출전한 야스트렘스카가 노스코바를 6-3, 6-4로 이기고 호주오픈 4강에 오른 경기입니다. 호주오픈 공식 기사는 1978년 이후 처음으로 이 대회 여자 단식 4강에 오른 예선 통과자라고 전했습니다. 노스코바는 같은 대회에서 당시 세계 1위 이가 시비옹테크를 이기고 올라온 상대였습니다(WTA 기사).",
+       "sourceUrl": "https://ausopen.com/articles/news/qualifier-yastremska-dismisses-noskova-head-semis"
+      },
+      "fanAppeal": "<p>2024년 호주오픈 8강 승리 뒤 야스트렘스카는 \"싸우는 우리 국민이 자랑스럽다\"고 말했고, 대회 동안 우크라이나에 대해 쓰는 것을 자신의 사명으로 여긴다고 밝혔습니다(<a href=\"https://www.wtatennis.com/news/3866132/yastremska\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>). WTA 공식 프로필에는 그가 다섯 살에 테니스를 시작했고 주니어 시절 이스탄불에서 훈련했다고 적혀 있습니다.</p>",
+      "recentForm": "<p>2026년 12월 초 확인한 <a href=\"https://www.wtatennis.com/players/324261/dayana-yastremska\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a> 기준으로, 그의 단식 순위는 100위이고 2026년에는 WTA 125 파르마 대회에서 우승했습니다. 프로필의 최근 뉴스 목록에는 2026년 가을 광저우·홍콩 대회 기사가 있어, 이 시기까지 투어에서 뛴 것을 확인할 수 있습니다. 은퇴나 장기 휴식 발표는 확인한 공식 자료에서 찾지 못했습니다.</p>",
+      "faq": [
+       {
+        "question": "야스트렘스카의 그랜드슬램 최고 성적은?",
+        "answer": "2024년 호주오픈 4강입니다. 예선을 거쳐 본선에 올랐고, 호주오픈 공식 기사에 따르면 1978년 이후 이 대회 여자 단식 4강에 오른 첫 예선 통과자입니다."
+       },
+       {
+        "question": "WTA 투어 단식 우승은 몇 번인가요?",
+        "answer": "WTA 공식 프로필 기준 WTA 투어 단식 우승은 3회(2018년 홍콩, 2019년 후아힌, 2019년 스트라스부르)이고, 그 아래 등급인 WTA 125 대회에서 2회(2023년 코제르키, 2026년 파르마) 우승했습니다."
+       },
+       {
+        "question": "도핑 문제는 어떻게 끝났나요?",
+        "answer": "WTA 기사에 따르면 ITF는 2021년 1월 그를 잠정 자격정지했고, 6개월 뒤 그에게 과실이 없다고 판단해 정지를 해제했습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "dayana-yastremska",
+     "field": "title",
+     "newValue": "다야나 야스트렘스카 프로필 | 2024 호주오픈 예선 통과 4강·WTA 투어 3승"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "dayana-yastremska",
+     "field": "description",
+     "newValue": "다야나 야스트렘스카(Dayana Yastremska) WTA 프로필. 2024 호주오픈 예선 통과 4강, 2018~2019년 WTA 투어 3승, 2021년 잠정 자격정지와 해제, 2026년 기록을 WTA·호주오픈 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "dayana-yastremska",
+     "field": "aliases",
+     "newValue": [
+      "다야나 야스트렘스카",
+      "야스트렘스카",
+      "Dayana Yastremska",
+      "Yastremska",
+      "야스트렘스카 호주오픈"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "dayana-yastremska",
+     "field": "focus",
+     "newValue": "2024 호주오픈 예선 통과 4강, WTA 투어 단식 3승(2018 홍콩, 2019 후아힌·스트라스부르), 날짜를 밝힌 최근 기록"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/324261/dayana-yastremska",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "2000년 5월 15일 오데사 출생",
+      "키 1.75m, 오른손잡이",
+      "커리어 최고 단식 순위 21위",
+      "단식 순위 100위(2026년 12월 초 사본)",
+      "WTA 단식 우승 2018 홍콩, 2019 후아힌·스트라스부르",
+      "WTA 125 우승 2023 코제르키, 2026 파르마",
+      "2019 윔블던 16강",
+      "2024 호주오픈 예선 통과 4강",
+      "다섯 살에 테니스 시작, 주니어 시절 이스탄불 훈련",
+      "최근 뉴스: 광저우·홍콩 대회"
+     ],
+     "limitations": "백핸드(원핸드/투핸드)를 표기하지 않음. 커리어 최고 순위 날짜 없음. 뉴스 날짜가 상대 표기(1개월 전)뿐. WebFetch 저장 사본 2026-12-04 기준."
+    },
+    {
+     "official": true,
+     "url": "https://ausopen.com/articles/news/qualifier-yastremska-dismisses-noskova-head-semis",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "2024년 1월 24일 8강에서 노스코바 6-3, 6-4 승",
+      "1978년 이후 첫 호주오픈 여자 단식 4강 예선 통과자",
+      "스비톨리나·메드베데프에 이어 세 번째 우크라이나 메이저 4강"
+     ],
+     "limitations": "4강 상대와 결과는 다루지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/3866132/yastremska",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "예선 3경기 모두 3세트 승",
+      "본선에서 본드로우쇼바·나바로·아자렌카·노스코바 승",
+      "노스코바가 시비옹테크를 이기고 올라옴",
+      "2000년대생 첫 톱100",
+      "2021년 1월 ITF 잠정 자격정지, 6개월 뒤 과실 없음으로 해제",
+      "'싸우는 우리 국민이 자랑스럽다' 발언과 우크라이나에 대해 쓰는 것을 사명으로 여긴다는 말"
+     ],
+     "limitations": "예선 상대 이름, 2라운드 상대, 플레이 스타일 언급 없음."
+    }
+   ],
+   "removedClaims": [
+    "'오픈 시대 이후 예선 통과자가 4강에 오른 것은 1978년 이후 처음' 서술은 출처 표현대로 고침(오픈 시대 문구 삭제)",
+    "카메라 렌즈에 'I am proud of my people from Ukraine' 문구(출처 미확인, 기사 인용으로 대체)",
+    "'WTA 최고 수준의 화력' 등 hexagonStats 능력치 전체",
+    "'포핸드/백핸드 양쪽 플랫 위너', '리턴 능력이 뛰어남' 등 스타일 단정",
+    "'가수로 데뷔, Favorite Track 발표'(공식 출처 미확인)",
+    "'평화의 아이콘', '우크라이나의 전사'",
+    "'랭킹 30위권 복귀, 제2의 전성기'(현재 프로필 100위와 불일치)",
+    "player-search-seo의 '요넥스 라켓 스펙'(제조사 출처 없음)",
+    "'도핑 논란(무혐의 처분)' 표현은 WTA 기사의 '잠정 정지 후 과실 없음으로 해제'로 대체"
+   ],
+   "notes": "렌더: 정적 폴더 없음, [slug]가 PLAYERS_DB에서 렌더. 이 슬러그는 female.ts에만 있음(new-30.ts·scheduled-20 없음, grep 확인) → female.ts 변경. detailedProfile 전체 교체, hexagonStats 키는 의도적으로 뺌. signatureMatch.description·faq는 평문. 저장된 plays 'Right-handed'는 WTA 프로필과 일치, height/birthDate 필드는 이 항목에 없음. backhand 'Two-handed'는 WTA 프로필이 백핸드를 표기하지 않아 공식 출처로 확인하지 못함 — 변경하지 않았고 본문에서도 백핸드를 언급하지 않음(통합 담당/리뷰어가 공식 출처 확인 필요; 프로필 박스는 '투핸드'로 표시됨). careerStatus는 설정 안 함(2026년 가을 대회 출전 확인, 은퇴 발표 없음). 4강 상대·결과는 확인하지 못해 뺌. WTA 프로필 URL은 324261(319869는 다른 선수 페이지)."
+  },
+  {
+   "route": "/players/ekaterina-alexandrova",
+   "readerQuestion": "에카테리나 알렉산드로바는 어떤 선수이고, 서울 코리아오픈 우승과 톱10 진입은 언제였나?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "ekaterina-alexandrova",
+     "field": "longBio",
+     "newValue": "러시아 첼랴빈스크 출신 WTA 선수(1994년 11월 15일생, 오른손잡이). 2022년 서울 코리아오픈 등 WTA 투어 단식 5승을 거뒀고, 2025년 10월 처음 WTA 톱10(10위)에 올랐습니다(WTA 공식 자료)."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "ekaterina-alexandrova",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2022년 서울 코리아오픈 우승자, 2025년 10월 만 30세에 첫 WTA 톱10에 오른 러시아 선수.",
+      "whyNotable": "<p>에카테리나 알렉산드로바(Ekaterina Alexandrova)는 러시아의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/319007/ekaterina-alexandrova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1994년 11월 15일 러시아 첼랴빈스크에서 태어났고, 키는 1.75m, 오른손잡이입니다. 프로필에는 코치가 이고르 안드레예프, 좋아하는 샷은 포핸드, 좋아하는 코트는 하드라고 적혀 있습니다.</p><p>한국 팬에게는 서울과의 인연이 있습니다. <a href=\"https://www.wtatennis.com/news/2801629/alexandrova-defeats-ostapenko-in-seoul-to-capture-third-title\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2022년 9월 25일 기사</a>에 따르면 그는 2022년 코리아오픈 결승에서 1번 시드 옐레나 오스타펜코를 7-6(4), 6-0으로 이겼습니다. WTA의 <a href=\"https://www.wtatennis.com/news/4381136/rankings-watch-alexandrova-makes-top-10-debut-bejlek-cracks-top-100\" target=\"_blank\" rel=\"noopener noreferrer\">2025년 10월 13일 기사</a>는 그가 2025년 서울 대회에서도 결승에 올랐다고 썼습니다.</p><p>같은 2025년 10월 13일 기사에 따르면 그는 30세 11개월에 처음 WTA 톱10(10위)에 들었고, 이는 순위 역사상 첫 톱10 진입자 가운데 세 번째로 많은 나이입니다. 2026년 12월 중순 확인한 WTA 공식 프로필은 그의 단식 순위를 32위, 커리어 최고 순위를 10위로 표기합니다. 순위는 매주 바뀌니 경기 전에 다시 확인하세요. 외부 출처 링크는 새 창에서 열립니다.</p>",
+      "playStyle": "<p>2022년 서울 결승을 다룬 <a href=\"https://www.wtatennis.com/news/2801629/alexandrova-defeats-ostapenko-in-seoul-to-capture-third-title\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>는 알렉산드로바가 경기 내내 \"그라운드 스트로크에서 더 위협적인 선수\"였고, \"코트를 빠르게 움직인 것이 핵심\"이었다고 썼습니다. 이는 그 한 경기에 대한 기사 작성자의 평가이며, 모든 경기에 해당하는 일반론은 아닙니다. 서브 속도나 에이스 순위 같은 수치는 공식 출처로 확인하지 못해 싣지 않았습니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>상대 서브가 약할 때 리턴 위치를 앞으로 당기는가?</li><li>잔디나 실내 하드처럼 공이 빠른 코트와 클레이에서 랠리 길이가 어떻게 다른가?</li><li>타이브레이크에서 먼저 공격하는가, 상대 실수를 기다리는가?</li></ul><p>동호회 경기에 옮겨 볼 점이 있다면, 코트 종류별로 이긴 게임과 진 게임을 따로 적어 보는 것입니다. 이는 기록 방법의 제안이며 알렉산드로바의 기술을 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"알렉산드로바 주요 기록\" tabindex=\"0\"><table><caption>알렉산드로바 주요 기록(2026년 12월 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2016·2018·2019년</th><td>리모주 WTA 125 우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2020년</th><td>선전 우승, WTA 투어 첫 단식 타이틀</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2022년</th><td>스헤르토헨보스·서울 우승(서울 결승 오스타펜코 상대 7-6(4), 6-0)</td><td>WTA 공식 프로필·WTA 2022년 9월 25일 기사</td></tr><tr><th scope=\"row\">2023년</th><td>스헤르토헨보스 우승, 윔블던 16강(사발렌카에게 패). 프로필은 이를 당시 메이저 최고 성적이라고 표기</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2025년</th><td>린츠 우승(첫 WTA 500 타이틀), 몬테레이·서울 결승, 롤랑가로스·윔블던·US오픈 16강, 10월 13일 첫 톱10(10위)</td><td>WTA 2025년 10월 13일 기사·WTA 공식 프로필</td></tr><tr><th scope=\"row\">2026년</th><td>아부다비 WTA 500 준우승. 복식에서는 아부다비·베를린 우승</td><td>WTA 공식 프로필</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/319007/ekaterina-alexandrova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/2801629/alexandrova-defeats-ostapenko-in-seoul-to-capture-third-title\" target=\"_blank\" rel=\"noopener noreferrer\">2022 서울 결승 기사</a>, <a href=\"https://www.wtatennis.com/news/4381136/rankings-watch-alexandrova-makes-top-10-debut-bejlek-cracks-top-100\" target=\"_blank\" rel=\"noopener noreferrer\">2025년 톱10 진입 기사</a>. WTA 투어 단식 우승은 프로필 기준 5회(2020 선전, 2022 스헤르토헨보스·서울, 2023 스헤르토헨보스, 2025 린츠)입니다.</p>",
+      "signatureMatch": {
+       "title": "2022 코리아오픈 결승 vs 옐레나 오스타펜코",
+       "date": "2022. 09. 25",
+       "description": "서울에서 열린 결승에서 1번 시드 오스타펜코를 7-6(4), 6-0으로 이긴 경기입니다. WTA 기사에 따르면 이 우승은 그의 2022년 두 번째, 통산 세 번째 WTA 투어 단식 타이틀이었습니다.",
+       "sourceUrl": "https://www.wtatennis.com/news/2801629/alexandrova-defeats-ostapenko-in-seoul-to-capture-third-title"
+      },
+      "fanAppeal": "<p>알렉산드로바는 2022년 서울에서 우승했고 2025년 서울에서도 결승에 올라 한국 대회와 인연이 깊습니다(<a href=\"https://www.wtatennis.com/news/2801629/alexandrova-defeats-ostapenko-in-seoul-to-capture-third-title\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2022년 기사</a>, <a href=\"https://www.wtatennis.com/news/4381136/rankings-watch-alexandrova-makes-top-10-debut-bejlek-cracks-top-100\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2025년 기사</a>). 단식뿐 아니라 복식에서도 2026년 아부다비와 베를린에서 우승했다고 WTA 공식 프로필은 적고 있습니다.</p>",
+      "recentForm": "<p>2026년 12월 중순 확인한 <a href=\"https://www.wtatennis.com/players/319007/ekaterina-alexandrova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a> 기준으로, 그의 단식 순위는 32위입니다. 프로필은 2026년 아부다비 WTA 500 준우승을 기록하고 있고, 최근 뉴스 목록에는 2026년 가을 닝보·도쿄 대회 기사가 있어 이 시기까지 투어에서 뛴 것을 확인할 수 있습니다. 은퇴 발표는 확인한 공식 자료에서 찾지 못했습니다.</p>",
+      "faq": [
+       {
+        "question": "알렉산드로바의 커리어 최고 순위는?",
+        "answer": "WTA 공식 프로필 기준 10위입니다. WTA 기사에 따르면 2025년 10월 13일 발표된 순위에서 처음 10위에 올랐습니다."
+       },
+       {
+        "question": "코리아오픈에서 우승한 적이 있나요?",
+        "answer": "네. 2022년 서울 결승에서 옐레나 오스타펜코를 7-6(4), 6-0으로 이겨 우승했고, 2025년에도 서울 대회 결승에 올랐습니다(WTA 기사)."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "16강입니다. WTA 자료에 따르면 2023년 윔블던에서 처음 16강에 올랐고, 2025년에는 롤랑가로스·윔블던·US오픈에서 16강에 올랐습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "ekaterina-alexandrova",
+     "field": "title",
+     "newValue": "에카테리나 알렉산드로바 프로필 | 2022 코리아오픈 우승·2025 첫 톱10"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "ekaterina-alexandrova",
+     "field": "description",
+     "newValue": "에카테리나 알렉산드로바(Ekaterina Alexandrova) WTA 프로필. 2022 서울 코리아오픈 우승, WTA 투어 단식 5승, 2025년 린츠 우승과 첫 톱10 진입, 2026년 기록을 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "ekaterina-alexandrova",
+     "field": "aliases",
+     "newValue": [
+      "예카테리나 알렉산드로바",
+      "에카테리나 알렉산드로바",
+      "알렉산드로바",
+      "Ekaterina Alexandrova",
+      "Alexandrova",
+      "알렉산드로바 코리아오픈"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "ekaterina-alexandrova",
+     "field": "focus",
+     "newValue": "2022 서울 코리아오픈 우승과 2025 서울 결승, WTA 투어 단식 5승, 2025년 10월 첫 톱10, 날짜를 밝힌 최근 기록"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/319007/ekaterina-alexandrova",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "1994년 11월 15일 첼랴빈스크 출생",
+      "키 1.75m, 오른손잡이",
+      "단식 순위 32위(2026년 12월 중순 사본), 커리어 최고 10위",
+      "WTA 단식 우승 2020 선전, 2022 스헤르토헨보스·서울, 2023 스헤르토헨보스, 2025 린츠",
+      "WTA 125 우승 2016·2018·2019 리모주",
+      "2023 윔블던 16강(사발렌카에게 패), 당시 메이저 최고 성적",
+      "2026 아부다비 WTA 500 준우승",
+      "복식 2026 베를린·아부다비 우승",
+      "코치 이고르 안드레예프, 좋아하는 샷 포핸드, 좋아하는 코트 하드",
+      "최근 뉴스: 닝보·도쿄 대회"
+     ],
+     "limitations": "백핸드 표기 없음. 통계 카드의 타이틀 수(0)는 연도별 표시로 보여 경력 하이라이트 목록을 따름. 뉴스 날짜는 상대 표기. WebFetch 저장 사본 2026-12-15 기준."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/4381136/rankings-watch-alexandrova-makes-top-10-debut-bejlek-cracks-top-100",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "2025년 10월 13일 첫 톱10(10위)",
+      "30세 11개월, 첫 톱10 진입자 중 세 번째로 많은 나이",
+      "2025 린츠 첫 WTA 500 우승",
+      "2025 몬테레이·서울 결승",
+      "2025 롤랑가로스·윔블던·US오픈 16강"
+     ],
+     "limitations": "플레이 스타일 분석 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/2801629/alexandrova-defeats-ostapenko-in-seoul-to-capture-third-title",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "2022년 9월 25일 서울 결승 1번 시드 오스타펜코에 7-6(4), 6-0 승",
+      "2022년 두 번째, 통산 세 번째 투어 타이틀",
+      "'그라운드 스트로크에서 더 위협적', '코트를 빠르게 움직인 것이 핵심'(그 경기 평가)"
+     ],
+     "limitations": "한 경기에 대한 평가로 일반적 스타일 근거가 아님."
+    }
+   ],
+   "removedClaims": [
+    "'실내 코트의 여왕', '아이스 퀸', '미사일', '속사포' 등 근거 없는 별칭·과장",
+    "'투어 최상위권 서브', '에이스 제조기', '시속 190km 이상 서브'(seo description 포함, 출처 없음)",
+    "'2023년 코리아오픈 준우승'(공식 출처로 확인 못함, 2025년 결승으로 대체)",
+    "'체코 프라하로 이주해 오래 거주, 체코 선수들과 스타일 유사'(출처 미확인)",
+    "'한국 주소를 쓴다, 명예 한국인' FAQ(근거 없음)",
+    "'2024 마이애미 4강, 시비옹테크·페굴라 연파'(이번에 확인 못함)",
+    "'클레이에서 위력 반감' 약점 단정",
+    "hexagonStats 능력치 전체"
+   ],
+   "notes": "렌더: 정적 폴더 없음, [slug]가 PLAYERS_DB에서 렌더. 이 슬러그는 female.ts에만 있음 → female.ts 변경. detailedProfile 전체 교체, hexagonStats 키 의도적으로 뺌. 저장된 plays 'Right-handed'는 WTA 프로필과 일치. backhand 'Two-handed'는 WTA 프로필이 백핸드를 표기하지 않아 공식 확인 못함 — 변경 안 함, 본문에서 언급 안 함(리뷰어 확인 필요). careerStatus 설정 안 함(2026년 가을 닝보·도쿄 출전 기사, 은퇴 발표 없음). country 'Russia'는 WTA 프로필 출생지와 맞음; WTA 페이지의 국적 표기 방식은 별도로 확인하지 않음. 2024 마이애미 결과는 확인 못해 삭제."
+  }
+ ]
+}

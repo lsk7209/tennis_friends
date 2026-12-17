@@ -27,6 +27,33 @@ const OFFICIAL_STYLE_PROFILES: Record<string, { summary: string; url: string }> 
   },
 };
 
+// Player-specific official references. When a slug has an entry here, the
+// "외부 참고 자료" list shows these instead of the generic Wikipedia/tour links.
+const OFFICIAL_REFERENCES: Record<string, Array<{ label: string; url: string }>> = {
+  "hubert-hurkacz": [
+    {
+      label: "ATP 공식 선수 프로필 — Hubert Hurkacz (최신 순위·결과 확인용)",
+      url: "https://www.atptour.com/en/players/hubert-hurkacz/hb71/overview",
+    },
+    {
+      label: "호주오픈 공식 선수 프로필 — Hubert Hurkacz",
+      url: "https://ausopen.com/players/poland/hubert-hurkacz",
+    },
+    {
+      label: "마이애미 오픈 공식 기사 — 2021년 남자 단식 결승",
+      url: "https://www.miamiopen.com/latest-news/hurkacz-keeps-shining-in-florida-with-miami-open-title/",
+    },
+    {
+      label: "윔블던 공식 2021년 남자 단식 대진표 (PDF)",
+      url: "https://assets.wimbledon.com/archive/draws/pdfs/draws/2021_MS_A4.pdf",
+    },
+    {
+      label: "롤렉스 상하이 마스터스 공식 기사 (2026년 10월 7일 게시)",
+      url: "https://en.rolexshanghaimasters.com/en/media/news/hurkacz-delayed-title-defence",
+    },
+  ],
+};
+
 export default function PlayerArticlePage({ slug }: Props) {
   const player = PLAYERS_DB[slug];
   if (!player) return null;
@@ -36,6 +63,7 @@ export default function PlayerArticlePage({ slug }: Props) {
   const canonicalUrl = `${siteUrl}/players/${slug}`;
   const tour = player.gender === "male" ? "ATP" : "WTA";
   const officialStyleProfile = OFFICIAL_STYLE_PROFILES[slug];
+  const officialReferences = OFFICIAL_REFERENCES[slug];
   const formHeading = officialStyleProfile
     ? `${player.name}의 주요 대회 기록`
     : `요즘 ${player.name}의 경기력 흐름은?`;
@@ -332,39 +360,58 @@ export default function PlayerArticlePage({ slug }: Props) {
               외부 참고 자료
             </h2>
             <ul className="not-prose list-none p-0 space-y-2 mb-8">
-              <li>
-                <Link
-                  href={`https://en.wikipedia.org/wiki/${wikiSlug}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-blue-600 dark:text-blue-400 hover:underline font-medium"
-                >
-                  <ExternalLink className="w-4 h-4" />
-                  Wikipedia — {player.nameEn}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href={atpWtaUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-blue-600 dark:text-blue-400 hover:underline font-medium"
-                >
-                  <ExternalLink className="w-4 h-4" />
-                  {tour} Tour 공식 사이트
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href={`https://ko.wikipedia.org/wiki/${encodeURIComponent(player.name)}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-blue-600 dark:text-blue-400 hover:underline font-medium"
-                >
-                  <ExternalLink className="w-4 h-4" />
-                  한국어 위키백과 — {player.name}
-                </Link>
-              </li>
+              {officialReferences ? (
+                officialReferences.map((ref) => (
+                  <li key={ref.url}>
+                    <a
+                      href={ref.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-blue-600 dark:text-blue-400 hover:underline font-medium"
+                    >
+                      <ExternalLink className="w-4 h-4" aria-hidden="true" />
+                      {ref.label}
+                      <span className="sr-only"> (새 창에서 열림)</span>
+                    </a>
+                  </li>
+                ))
+              ) : (
+                <>
+                  <li>
+                    <Link
+                      href={`https://en.wikipedia.org/wiki/${wikiSlug}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-blue-600 dark:text-blue-400 hover:underline font-medium"
+                    >
+                      <ExternalLink className="w-4 h-4" />
+                      Wikipedia — {player.nameEn}
+                    </Link>
+                  </li>
+                  <li>
+                    <Link
+                      href={atpWtaUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-blue-600 dark:text-blue-400 hover:underline font-medium"
+                    >
+                      <ExternalLink className="w-4 h-4" />
+                      {tour} Tour 공식 사이트
+                    </Link>
+                  </li>
+                  <li>
+                    <Link
+                      href={`https://ko.wikipedia.org/wiki/${encodeURIComponent(player.name)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-blue-600 dark:text-blue-400 hover:underline font-medium"
+                    >
+                      <ExternalLink className="w-4 h-4" />
+                      한국어 위키백과 — {player.name}
+                    </Link>
+                  </li>
+                </>
+              )}
             </ul>
 
             {/* FAQ */}
