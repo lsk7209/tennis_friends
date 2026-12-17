@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:57:34.891Z",
+  "updatedAt": "2026-12-17T14:09:31.619Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -83232,9 +83232,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 19 fix author B (executor)",
+      "readerQuestion": "안나 본다르는 어떤 선수이고, 공식 기록으로 확인되는 주요 성적은 무엇인가?",
       "differentiation": null,
       "before": {
         "contentHash": "481ec75cb711ae0e3db263b1ad4db0f788f4276c901080a54abef16821f2966c",
@@ -83245,18 +83245,62 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "8453ebf2c8709c980b81859b5576431af38bba778916e571262443c7aa6cd04d",
-        "scores": {},
-        "score": null,
+        "contentHash": "1435e3018b00feeabe75b3d6718cf33d23185bb23aecf1b63109aa3c26442717",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/322942/-anna-bondar-",
+          "checkedAt": "2026-12-17T23:09:06+09:00",
+          "claims": [
+            "1997년 5월 27일 세갈롬 출생, 1.75m, 오른손, 백핸드 미표기",
+            "최고 50위(날짜 없음), 현재 74위",
+            "WTA 125 단식 우승 2021 부에노스아이레스·2024 함부르크, 투어 단식 우승 0",
+            "복식 우승 2022 팔레르모(지머만)·2023 로잔(파리)",
+            "2025 함부르크 첫 투어 결승(부아송에 패), 2026 함부르크 결승(코르파치에 패), 2026 서울 4강, 라바트·루앙·호바트 8강, 찰스턴 복식 결승(프레흐)",
+            "2025 US오픈 1회전 15번 시드 스비톨리나 승리, 2023 호주오픈 보그단 상대 그랜드슬램 첫 승",
+            "2014 ITF 데뷔, 2019 윔블던 예선 데뷔, 2021년 11월 15일 첫 100위",
+            "코치 Peter Nagy, 'Inactive' 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-B2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/322942/-anna-bondar-/record",
+          "checkedAt": "2026-12-17T23:09:06+09:00",
+          "claims": [
+            "AO 최고 R64(2023·2026) 2/4, RG 최고 R64(2025) 1/4, W 최고 R128(2022·2023·2025·2026) 0/4, USO 최고 R64(2024·2025·2026) 3/4, 통산 6/16",
+            "마지막 상대 Ostapenko·Sonmez·Svitolina·Kalinskaya·Sakkari·Keys"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-B2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.creditonecharlestonopen.com/articles/mcnally-krawczyk-back-in-charleston-winners-circle/",
+          "checkedAt": "2026-12-17T23:09:06+09:00",
+          "claims": [
+            "2026년 4월 5일 복식 결승 본다르(헝가리)·프레흐(폴란드) 조 3-6, 2-6 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-B2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:09:06+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-B2-editorial-review.json",
+        "contentHash": "1435e3018b00feeabe75b3d6718cf33d23185bb23aecf1b63109aa3c26442717"
       },
       "checks": [],
       "deployment": {
@@ -83270,7 +83314,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85513,9 +85557,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 19 fix author A2 (executor)",
+      "readerQuestion": "클라라 타우손은 어떤 선수이고, 확인된 주요 기록과 2026년 현재 위치는 어떤가?",
       "differentiation": null,
       "before": {
         "contentHash": "1045eda616366f709b2d6229f8bb140d42b6cd69df56d85b873308fa7669d21a",
@@ -85526,18 +85570,94 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "757a8f5b0c99a0eb9f6ca4c895be589cbf650a04d04303098a47fdbf60f0243a",
-        "scores": {},
-        "score": null,
+        "contentHash": "aecfa6b553a69351a761fdb9ab2a234fc3f5427bc41afb76c2b5e80263aea540",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/327793/clara-tauson/record",
+          "checkedAt": "2026-12-17T23:05:57+09:00",
+          "claims": [
+            "US오픈: 2021 R64(바티), 2022 R128(무구루사), 2023 R64(스턴스), 2024 R64(슈나이더), 2025 R128(이알라), 2026 R128(스티븐스); 최고 R64",
+            "호주오픈 최고 R32(2022·2025·2026), 롤랑가로스 R16(2024), 윔블던 R16(2025)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-A2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2026_WS_draw.pdf",
+          "checkedAt": "2026-12-17T23:05:57+09:00",
+          "claims": [
+            "2026 US오픈 시드 없음, 1회전 슬론 스티븐스에게 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-A2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2023_WS_draw.pdf",
+          "checkedAt": "2026-12-17T23:05:57+09:00",
+          "claims": [
+            "2023 US오픈 2회전 진출(텍스트 추출이 섞여 1회전 상대·점수는 PDF만으로 확정 못 함)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-A2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2024_WS_draw.pdf",
+          "checkedAt": "2026-12-17T23:05:57+09:00",
+          "claims": [
+            "2024 US오픈 2회전 슈나이더에게 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-A2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/327793/clara-tauson",
+          "checkedAt": "2026-12-17T23:05:57+09:00",
+          "claims": [
+            "생년월일·코펜하겐·1.82m·오른손, 백핸드 표기 없음",
+            "56위·최고 12위",
+            "단식 3회 우승, 2025 두바이 결승",
+            "2026 아부다비·아테네 4강, 몬테레이·바트홈부르크·두바이 8강"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-A2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/denmark/clara-tauson",
+          "checkedAt": "2026-12-17T23:05:57+09:00",
+          "claims": [
+            "호주오픈 최고 3회전(2022·2025·2026)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-A2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4303015/tausons-wimbledon-journey-rolls-on-with-upset-of-rybakina",
+          "checkedAt": "2026-12-17T23:05:57+09:00",
+          "claims": [
+            "2025 윔블던 3회전 리바키나에게 7-6(6), 6-3 승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-A2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:05:57+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-A2-editorial-review.json",
+        "contentHash": "aecfa6b553a69351a761fdb9ab2a234fc3f5427bc41afb76c2b5e80263aea540"
       },
       "checks": [],
       "deployment": {
@@ -85551,7 +85671,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86446,9 +86566,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 19 fix author A (executor)",
+      "readerQuestion": "다이아나 슈나이더는 어떤 선수이고, 2026 롤랑가로스 4강을 포함한 확인된 기록은 무엇인가?",
       "differentiation": null,
       "before": {
         "contentHash": "1e91424ad0374d8b97a3e6389e4294f58971ca397bc9f09d231523d33a5b44fd",
@@ -86459,18 +86579,65 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "e389375d2cd09a3c97d10bf900068eac39dd4cb97823b95e22e15150a660a2f0",
-        "scores": {},
-        "score": null,
+        "contentHash": "517816aeaa4c73512ff0a27c91c83b99f5af8c923fd8f45d16a584cc337febe0",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/330482/diana-shnaider",
+          "checkedAt": "2026-12-17T23:02:00+09:00",
+          "claims": [
+            "2004-04-02 지굴룝스크, 1.70m, 왼손, 백핸드 표기 없음",
+            "현재·최고 11위",
+            "단식 우승: 2026 도쿄(결승 페르난데스), 2025 몬테레이, 2024 홍콩·부다페스트·바트홈부르크·화힌",
+            "파리 올림픽 복식 은메달(안드레예바)",
+            "NC State 2022-23",
+            "주니어 2021 롤랑가로스·2022 US오픈 4강",
+            "2024-08-12 첫 20위권, 2024 연말 13위",
+            "2026 롤랑가로스 첫 메이저 4강, WTA 파이널스 무호바 대체 1경기, 로마 복식 우승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/330482/diana-shnaider/record",
+          "checkedAt": "2026-12-17T23:02:00+09:00",
+          "claims": [
+            "호주오픈 2023 R64(사카리), 2025 R32(베키치), 2026 R32(스비톨리나)",
+            "롤랑가로스 2026 SF(M. Chwalinska 7-6(4), 6-4)",
+            "윔블던 2024 R32(나바로), 2025·2026 R64",
+            "US오픈 2024 R16(페굴라 6-4, 6-2), 2026 R32",
+            "복식 우승 2025 브리즈번·마이애미, 2026 로마(모두 M. Andreeva와 조)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2024_WS_draw.pdf",
+          "checkedAt": "2026-12-17T23:02:00+09:00",
+          "claims": [
+            "2024 US오픈 2회전에서 타우손에게 승리(16강 진출 경로 교차 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:02:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-A-editorial-review.json",
+        "contentHash": "517816aeaa4c73512ff0a27c91c83b99f5af8c923fd8f45d16a584cc337febe0"
       },
       "checks": [],
       "deployment": {
@@ -86484,7 +86651,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -89039,9 +89206,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 19 fix author B (executor)",
+      "readerQuestion": "헤일리 밥티스트는 어떤 선수이고, 지금 어떤 상태이며, 메이저 대회에서 어떤 공식 기록을 남겼나?",
       "differentiation": null,
       "before": {
         "contentHash": "e045b23e86354b26d8b16434ebc0905d8fa9b0de88b0295909c31a6e867893f3",
@@ -89052,18 +89219,64 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "df6e1fc3e3c1b49b378402e7b268f018ab6e611791198c5d16dd7f126b5ddc2d",
-        "scores": {},
-        "score": null,
+        "contentHash": "52b7a81476eec799d2224c97e48b9d5a5880f290c39a82bd30668eaee13c96f5",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/327101/hailey-baptiste",
+          "checkedAt": "2026-12-17T23:09:06+09:00",
+          "claims": [
+            "2001년 11월 3일 워싱턴 DC 출생, 1.72m, 오른손, 백핸드 미표기",
+            "최고 25위 표기(날짜 없음)와 2025년 8월 25일 커리어 최고 47위 요약 충돌, 현재 46위(저장본)",
+            "단식 타이틀 0, 피터 루카센 지도, 윌리엄스 자매와 랠리",
+            "2019 워싱턴 키스 승리·믈라데노비치 패, 2020 US오픈 와일드카드 데뷔, 2025 오클랜드 8강·롤랑가로스 16강·첫 50위",
+            "'Inactive' 표시, 시즌 종료 기사 제목 노출",
+            "2026-11-29 저장본: 롤랑가로스 시즌 종료 기사 제목과 수술 후 회복 관련 기사 제목 노출, 보조 코치 Will Woodall 표기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-B2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/327101/hailey-baptiste/record",
+          "checkedAt": "2026-12-17T23:09:06+09:00",
+          "claims": [
+            "AO 최고 R32 2026(Gauff) 3/3, RG 최고 R16 2025(Keys) 6/5, W 최고 R32 2025(Andreeva) 2/1, USO 최고 R64 2025(Osaka) 1/3, 통산 12/12",
+            "2026 롤랑가로스 R64 X. Wang"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-B2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4511342/hailey-baptiste-confirms-season-is-over-after-devastating-injury-at-roland-garros",
+          "checkedAt": "2026-12-17T23:09:06+09:00",
+          "claims": [
+            "2026년 5월 29일 기사",
+            "롤랑가로스 2회전 왕시위전 1세트 왼쪽 무릎 부상, 휠체어 퇴장",
+            "인스타그램으로 시즌 종료 확인, 인용문",
+            "1회전 크레이치코바 상대 매치포인트 2개 막고 역전승",
+            "진단명 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-B2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:09:06+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch19fix-B2-editorial-review.json",
+        "contentHash": "52b7a81476eec799d2224c97e48b9d5a5880f290c39a82bd30668eaee13c96f5"
       },
       "checks": [],
       "deployment": {
@@ -89077,7 +89290,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
