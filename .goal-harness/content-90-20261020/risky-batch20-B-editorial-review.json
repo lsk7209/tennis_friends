@@ -1,0 +1,394 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-17T23:25:44+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/marketa-vondrousova, /players/sofia-kenin, /players/veronika-kudermetova, /players/maria-sakkari, /players/marta-kostyuk (female.ts 렌더, 정적 폴더·new-30 항목 없음 확인, player-search-seo 항목 5개 모두 존재, 본문 내부 링크 없음) (integrated: the 4 passing routes; /players/maria-sakkari failed here and was re-reviewed in review-S)",
+  "sourceAccess": "WebFetch로 직접 읽음: 다섯 선수의 WTA 프로필과 /record 페이지(일부는 2026-10~12월 저장본, 기록 페이지 뒷부분 2만 자는 읽지 않음), WTA 쿠데르메토바 출산 기사(2026-12-14), 사카리 백핸드 확인용 ausopen.com 선수 페이지, wimbledon.com 선수 페이지(내용 템플릿만), world.tennis(ITF) 선수 페이지, WTA 'mechanical evolution' 기사. 열지 못함: usopen.org 선수 페이지(내용 없음), billiejeankingcup.com(오류). 사카리 백핸드 종류를 밝힌 공식 출처는 찾지 못함.",
+  "items": [
+    {
+      "route": "/players/marketa-vondrousova",
+      "contentHash": "d151ca7332f87f5d47b6ba482fe58daf71bb1d19e517b47d793d01b0f6f1bbad",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "WTA 기록 페이지의 4대 메이저 최고 성적(호주 16강 2021, 롤랑가로스 준우승 2019, 윔블던 우승 2023, US오픈 8강 2023·2025)이 빠짐없이 정확히 실려 있다.",
+        "부상 이력을 공식 프로필 기준 연도와 부위로만 적고 진단·치료는 다루지 않는다고 밝혔다.",
+        "'Inactive' 표시를 해석 없이 언급했다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "recentForm·FAQ '지금 은퇴했나요?'",
+          "reason": "현재 순위를 668위로 적었으나 직접 연 WTA 프로필(2026-12-08 저장본)은 667위로 표시해 두 공식 페이지가 다르다. FAQ는 '공식 프로필'이 668위라고 적어 출처 표기가 틀렸다.",
+          "fix": "순위는 '기록 페이지 668위, 프로필 667위(확인일)'처럼 출처별로 적거나 순위 숫자를 빼고 링크로 안내한다."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스 백핸드",
+          "reason": "저장값 Two-handed('투핸드')를 뒷받침하는 공식 출처를 찾지 못했다(WTA 프로필에 표기 없음). 본문은 미확인이라 밝히지만 박스는 단정적으로 표시한다.",
+          "fix": "공식 출처를 찾아 확인하거나, 확인 전까지 박스의 백핸드 표시를 숨긴다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "sources",
+          "reason": "백핸드·커리어 최고 순위 날짜 등 WTA 밖 공식 출처(그랜드슬램 사이트 등)로 보강하지 않았다.",
+          "fix": "롤랑가로스·윔블던 공식 선수 페이지를 추가로 확인해 인용한다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle '경기를 볼 때 확인할 점'",
+          "reason": "다섯 선수 페이지에 똑같은 관찰 질문 3개가 복사돼 있어 이 선수만의 정보가 없다.",
+          "fix": "공식 기사·매치 노트에서 확인되는 이 선수의 경기 특징(표면별 성적 등)을 근거와 함께 1~2개 넣는다."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "경기 스타일 섹션이 '오른손/왼손잡이'만 확인된 사실로 담고 있어 깊이가 얕다.",
+          "fix": "공식 기록에서 표면별 승률이나 대표 경기 흐름을 덧붙인다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "선수 이름 표기",
+          "reason": "이 페이지는 '본드로우소바', 같은 사이트의 자베르 페이지는 '본드로우쇼바'로 표기가 갈린다.",
+          "fix": "사이트 전체에서 한 가지 표기로 통일한다."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "독자 질문(최근 상태)에 대한 답이 공식 표기 나열에 그쳐 다소 약하다.",
+          "fix": "확인 날짜와 함께 최근 대회 결과를 한두 줄 더 구체적으로 적는다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile",
+          "url": "https://www.wtatennis.com/players/323027/marketa-vondrousova",
+          "official": true,
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "1999-06-28 소콜로프, 1.72m, 왼손",
+            "커리어 최고 6위(날짜 없음)",
+            "타이틀 2017 비엘·2023 윔블던·2025 베를린",
+            "2021 도쿄 은메달(벤치치에게 패)",
+            "2019·2022 손목, 2024·2025 어깨 부상",
+            "Inactive, 현재 667위"
+          ]
+        },
+        {
+          "id": "wta-record",
+          "url": "https://www.wtatennis.com/players/323027/marketa-vondrousova/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "메이저 최고 성적 4개",
+            "단식 668위, Inactive",
+            "2026 애들레이드 16강 vs 버렐 점수 '-'"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/sofia-kenin",
+      "contentHash": "d96a4402f5b527f4c800933164ac394218c89b11fadaf30ab2ab53e589bb14c7",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "출생·키·커리어 최고 4위(2020-03-09)·타이틀 5개가 WTA 프로필과 정확히 일치한다.",
+        "4대 메이저 최고 성적표가 기록 페이지와 일치한다.",
+        "2025 찰스턴 결승·2026 US오픈 결과가 공식 프로필과 맞다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스 백핸드",
+          "reason": "저장값 Two-handed('투핸드')를 뒷받침하는 공식 출처를 찾지 못했다(WTA 프로필에 표기 없음). 본문은 미확인이라 밝히지만 박스는 단정적으로 표시한다.",
+          "fix": "공식 출처를 찾아 확인하거나, 확인 전까지 박스의 백핸드 표시를 숨긴다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "sources",
+          "reason": "WTA 페이지 저장본(11월)만 썼고 다른 공식 출처로 교차 확인하지 않았다.",
+          "fix": "호주오픈 공식 선수 페이지 등으로 우승 기록을 함께 인용한다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle '경기를 볼 때 확인할 점'",
+          "reason": "다섯 선수 페이지에 똑같은 관찰 질문 3개가 복사돼 있어 이 선수만의 정보가 없다.",
+          "fix": "공식 기사·매치 노트에서 확인되는 이 선수의 경기 특징(표면별 성적 등)을 근거와 함께 1~2개 넣는다."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "경기 스타일 섹션이 '오른손/왼손잡이'만 확인된 사실로 담고 있어 깊이가 얕다.",
+          "fix": "공식 기록에서 표면별 승률이나 대표 경기 흐름을 덧붙인다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 마지막 문단",
+          "reason": "백핸드 관련 안내 문장이 모든 페이지에 같은 상투 문구로 반복된다.",
+          "fix": "문장을 짧게 줄이거나 선수별로 자연스럽게 다듬는다."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026 시즌 결과가 US오픈 2경기만 있어 '2025~2026 결과' 질문에 대한 답이 얇다.",
+          "fix": "공식 기록 페이지의 2026 대회 결과를 확인일과 함께 더 적는다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile",
+          "url": "https://www.wtatennis.com/players/320942/sofia-kenin",
+          "official": true,
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "1998-11-14 모스크바, 1.70m, 오른손",
+            "커리어 최고 4위 2020-03-09",
+            "타이틀 5개",
+            "2025 찰스턴 결승·도쿄 4강·두바이/호바트 8강",
+            "2026 US오픈 비너스 승·페굴라 패",
+            "Inactive"
+          ]
+        },
+        {
+          "id": "wta-record",
+          "url": "https://www.wtatennis.com/players/320942/sofia-kenin/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "메이저 최고 성적 4개",
+            "단식 순위 미표시, 복식 68위"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/veronika-kudermetova",
+      "contentHash": "4c5e4f6f806788192a852ba34a38f7d0aa66470e901f84d3cb0318b9868d7c43",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "careerStatus와 recentForm의 출산 휴식 내용(2026 시즌 전체 불참, 9월 말 발표, 12월 4일 알렉산더 출생)이 WTA 2026-12-14 기사와 정확히 일치한다.",
+        "복식 최고 2위(2022-06-06), 2025 윔블던·2022/2025 WTA 파이널스 복식 우승이 공식 자료와 맞다.",
+        "메이저 단식 최고 성적표가 기록 페이지와 일치하고 은퇴로 오해할 표현이 없다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스 백핸드",
+          "reason": "저장값 Two-handed('투핸드')를 뒷받침하는 공식 출처를 찾지 못했다(WTA 프로필에 표기 없음). 본문은 미확인이라 밝히지만 박스는 단정적으로 표시한다.",
+          "fix": "공식 출처를 찾아 확인하거나, 확인 전까지 박스의 백핸드 표시를 숨긴다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle '경기를 볼 때 확인할 점'",
+          "reason": "다섯 선수 페이지에 똑같은 관찰 질문 3개가 복사돼 있어 이 선수만의 정보가 없다.",
+          "fix": "공식 기사·매치 노트에서 확인되는 이 선수의 경기 특징(표면별 성적 등)을 근거와 함께 1~2개 넣는다."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "경기 스타일 섹션이 '오른손/왼손잡이'만 확인된 사실로 담고 있어 깊이가 얕다.",
+          "fix": "공식 기록에서 표면별 승률이나 대표 경기 흐름을 덧붙인다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 둘째 문단",
+          "reason": "'그의 첫 그랜드슬램 복식 타이틀'처럼 번역투 대명사와 상투 문구가 섞여 있다.",
+          "fix": "'쿠데르메토바의 첫 그랜드슬램 복식 타이틀'처럼 이름으로 쓴다."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "whyNotable",
+          "reason": "단식 톱10 첫 진입일(2022-10-24, WTA 프로필)을 쓸 수 있는데 '날짜 없음'으로만 처리했다.",
+          "fix": "프로필의 톱10 첫 진입일을 함께 적는다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile",
+          "url": "https://www.wtatennis.com/players/319526/veronika-kudermetova",
+          "official": true,
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "1997-04-24 카잔, 1.75m, 오른손",
+            "단식 최고 9위",
+            "타이틀 2021 찰스턴·2023 도쿄",
+            "2025 윔블던 복식, 2022·2025 파이널스 복식",
+            "2022 롤랑가로스 첫 메이저 8강",
+            "Inactive"
+          ]
+        },
+        {
+          "id": "wta-record",
+          "url": "https://www.wtatennis.com/players/319526/veronika-kudermetova/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "메이저 최고 성적 4개",
+            "복식 최고 2위 2022-06-06"
+          ]
+        },
+        {
+          "id": "wta-birth-article",
+          "url": "https://www.wtatennis.com/news/4623745/veronika-kudermetova-celebrates-birth-of-her-son-welcome-to-the-world-alexander",
+          "official": true,
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "2026-12-14 게재",
+            "2026 시즌 전체 불참",
+            "9월 말 임신 발표",
+            "12월 4일 알렉산더 출생, 남편 세르게이 데메힌",
+            "복귀 계획 언급 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/marta-kostyuk",
+      "contentHash": "2ae64b7c5532a534c9ce8bb7440a21c98e2d9fc65d3d999d724a8d0a3e7ce5fa",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "4대 메이저 최고 성적(호주 8강 2024, 롤랑가로스·윔블던 4강 2026, US오픈 16강 2025·2026)이 기록 페이지와 정확히 일치한다.",
+        "커리어 최고 10위·2026년 9월 첫 톱10이 WTA 프로필과 맞다.",
+        "통계 박스(2)와 대회 기록(3개)의 타이틀 수 불일치를 해석 없이 투명하게 밝혔다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스 백핸드",
+          "reason": "저장값 Two-handed('투핸드')를 뒷받침하는 공식 출처를 찾지 못했다(WTA 프로필에 표기 없음). 본문은 미확인이라 밝히지만 박스는 단정적으로 표시한다.",
+          "fix": "공식 출처를 찾아 확인하거나, 확인 전까지 박스의 백핸드 표시를 숨긴다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "sources",
+          "reason": "WTA 두 페이지에만 의존하고 그랜드슬램 사이트 등으로 2026 4강 기록을 교차 확인하지 않았다.",
+          "fix": "롤랑가로스·윔블던 공식 기록을 함께 인용한다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle '경기를 볼 때 확인할 점'",
+          "reason": "다섯 선수 페이지에 똑같은 관찰 질문 3개가 복사돼 있어 이 선수만의 정보가 없다.",
+          "fix": "공식 기사·매치 노트에서 확인되는 이 선수의 경기 특징(표면별 성적 등)을 근거와 함께 1~2개 넣는다."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "recentForm·fanAppeal",
+          "reason": "WTA 프로필의 2026 브리즈번 준우승(사발렌카에게 패), 파이널스 대체 출전·0승3패, 메이저 4강 상대(안드레예바·노스코바)가 빠져 2026 시즌 설명이 얕다.",
+          "fix": "이 공식 사실들을 확인일과 함께 추가한다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 마지막 문단",
+          "reason": "백핸드 관련 안내 문장이 모든 페이지에 같은 상투 문구로 반복된다.",
+          "fix": "문장을 짧게 줄이거나 선수별로 자연스럽게 다듬는다."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "독자 질문(최근 상태)에 대한 답이 공식 표기 나열에 그쳐 다소 약하다.",
+          "fix": "확인 날짜와 함께 최근 대회 결과를 한두 줄 더 구체적으로 적는다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile",
+          "url": "https://www.wtatennis.com/players/326482/marta-kostyuk",
+          "official": true,
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "2002-06-28 키이우, 1.75m, 오른손",
+            "커리어 최고 10위 2026년 9월",
+            "타이틀 2023 오스틴·2026 루앙·2026 마드리드, 통계 박스 2",
+            "2026 브리즈번 준우승, 파이널스 대체 출전 0-3",
+            "Inactive"
+          ]
+        },
+        {
+          "id": "wta-record",
+          "url": "https://www.wtatennis.com/players/326482/marta-kostyuk/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "메이저 최고 성적 4개",
+            "단식 10위, Inactive",
+            "파이널스 노스코바에게 6-2 6-4 패"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "Set by the integrator to the time the review file was written (2026-12-17T23:25:44+09:00); the reviewer wrote 2026-12-17T23:25:00+09:00.",
+  "checkedAt": "2026-12-17T23:25:44+09:00",
+  "postReviewEdits": []
+}
