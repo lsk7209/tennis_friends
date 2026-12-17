@@ -1131,82 +1131,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "2017 US 오픈 챔피언. 부드러운 움직임과 강력한 포핸드, 그리고 뛰어난 수비력을 겸비한 올라운드 플레이어입니다.",
-    detailedProfile: {
-      oneLineSummary:
-        '물 흐르듯 유연한 움직임과 강력한 포핸드, 미국의 자존심 "슬론".',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇺🇸 "US 오픈의 여왕"</div>
-                    <p>2017년 발 부상에서 복귀한 지 두 달 만에, 랭킹 83위로 US 오픈 우승을 차지하는 기적을 썼습니다. 당시 4강에서 비너스 윌리엄스를, 결승에서 매디슨 키스를 꺾었습니다. 엄청난 운동신경과 유연함을 바탕으로 '힘 안 들이고 치는 듯한' 부드러운 스윙이 특징입니다.</p>
-                </div>
-                <p>미국 축구 국가대표 조지 알티도어와 결혼한 '스포츠 스타 커플'로도 유명합니다.</p>
-            `,
-      playStyle: `
-                <p><strong>"카운터 펀처 + 올라운더"</strong></p>
-                <p>스티븐스의 테니스는 '우아함'입니다. 무리해서 공격하기보다는, 부드러운 풋워크로 코트를 커버하다가 기회가 오면 강력한 포핸드로 끝냅니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">💃 슬론의 3가지 "리듬"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>움직임:</strong> 코트 위를 미끄러지듯 이동하는 그녀의 풋워크는 투어 최고 수준입니다.</li>
-                        <li><strong>포핸드:</strong> 백스윙이 크지만 임팩트 순간의 가속력이 엄청나 위력적인 탑스핀을 만들어냅니다.</li>
-                        <li><strong>수비:</strong> 웬만한 공은 다 받아넘기는 '늪 테니스'를 구사할 수 있습니다.</li>
-                    </ul>
-                </div>
-            `,
-      hexagonStats: [
-        {
-          name: "이동 (Movement)",
-          score: 10,
-          description: "가장 우아하고 빠른 발.",
-        },
-        { name: "포핸드 (Forehand)", score: 9.5, description: "주 득점원." },
-        { name: "수비 (Defense)", score: 9.5, description: "철벽 수비." },
-        {
-          name: "멘탈 (Mental)",
-          score: 7,
-          description: "기복이 심하고 의욕 없어 보일 때가 있음.",
-        },
-        { name: "서브 (Serve)", score: 7.5, description: "평범함." },
-        { name: "네트 플레이 (Net)", score: 8, description: "감각이 좋음." },
-      ],
-      growthStory: `
-                <p>미국 플로리다 출신으로, NFL 선수 출신 아버지와 수영 선수 출신 어머니의 유전자를 물려받았습니다. 2013년 호주 오픈 4강에 오르며 혜성처럼 등장했습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2017 US 오픈 결승 vs 매디슨 키스",
-        date: "2017. 09. 09",
-        description:
-          "절친 매디슨 키스를 상대로 단 6개의 에러(키스는 30개)만 기록하는 완벽한 경기력으로 2-0 완승을 거뒀습니다. 그녀의 수비력과 침착함이 돋보인 경기였습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎤 "솔직한 입담"</div>
-                    <p>인터뷰에서 거침없고 유머러스한 입담을 자랑합니다. 경기 중 보여주는 다양한 표정 변화(Face emotion)도 팬들에게 즐거움을 줍니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"클레이 강자"</strong></p>
-                <p>최근에는 클레이 코트에서 좋은 성적을 내고 있습니다. 2024년 루앙 오픈 우승으로 여전한 실력을 증명했습니다.</p>
-            `,
-      faq: [
-        {
-          question: "왜 기복이 심한가요?",
-          answer:
-            "동기 부여가 잘 안 될 때는 무기력한 모습을 보이기도 합니다. 하지만 큰 무대나 중요한 경기에서는 집중력을 발휘합니다.",
-        },
-        {
-          question: "가족이 스포츠 선수인가요?",
-          answer:
-            "네, 아버지는 NFL 러닝백 존 스티븐스였고, 남편은 미국 축구 국가대표 공격수 조지 알티도어입니다.",
-        },
-        {
-          question: "재단 활동을 하나요?",
-          answer:
-            '"Sloane Stephens Foundation"을 설립해 빈곤층 아동들의 교육과 테니스를 지원하고 있습니다.',
-        },
-      ],
-    },
+      "미국의 WTA 선수입니다(1993년 3월 20일 플랜테이션 출생, 키 1.70m, 오른손잡이). 2017 US오픈에서 우승했고 2018 롤랑가로스 준우승, 2018년 7월 단식 최고 3위를 기록했습니다. WTA 단식 타이틀은 8회이며, 2025년 오른발 피로골절로 7개월을 쉰 뒤 2026년 투어에 복귀했습니다.",
+    detailedProfile: {"oneLineSummary":"2017 US오픈 우승, 2018년 7월 세계 3위까지 오른 미국 선수. 2025년 발 피로골절로 7개월 쉬고 2026년 투어에 복귀했다.","whyNotable":"<p>슬론 스티븐스(Sloane Stephens)는 미국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/315683/-sloane-stephens-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1993년 3월 20일 미국 플로리다주 플랜테이션에서 태어났고, 키는 1.70m, 오른손잡이입니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p><ul><li>2017 US오픈 우승: 결승에서 <a href=\"/players/madison-keys\">매디슨 키스</a>를 6-3, 6-0으로 이겼습니다(<a href=\"https://www.wtatennis.com/news/1416581/sloane-stephens-wins-2017-us-open-in-stellar-display\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2017년 9월 9일 기사</a>). 같은 기사는 그해 여름을 975위로 시작해 우승 뒤 17위가 됐다고 적었습니다.</li><li>2018 롤랑가로스 준우승.</li><li>단식 최고 순위 3위(2018년 7월 16일).</li><li>WTA 단식 타이틀 8회. 가장 최근은 2024년 루앙 대회입니다.</li></ul><div class=\"table-wrapper\" role=\"region\" aria-label=\"슬론 스티븐스 그랜드슬램 주요 성적\" tabindex=\"0\"><table><caption>슬론 스티븐스 그랜드슬램 주요 성적(WTA 공식 프로필 기준)</caption><thead><tr><th scope=\"col\">대회·연도</th><th scope=\"col\">성적</th><th scope=\"col\">비고</th></tr></thead><tbody><tr><th scope=\"row\">2017 US오픈</th><td>우승</td><td>결승 매디슨 키스 6-3, 6-0</td></tr><tr><th scope=\"row\">2018 롤랑가로스</th><td>준우승</td><td>-</td></tr><tr><th scope=\"row\">2019 롤랑가로스</th><td>8강</td><td>조해나 콘타에게 패</td></tr><tr><th scope=\"row\">2022 롤랑가로스</th><td>8강</td><td>코코 고프에게 패</td></tr><tr><th scope=\"row\">2023 롤랑가로스</th><td>16강</td><td>아리나 사발렌카에게 패</td></tr></tbody></table></div>","playStyle":"<p>이 페이지는 스티븐스의 기술에 점수를 매기지 않습니다. 이번에 확인한 공식 자료에는 경기 방식을 설명한 문장이 충분하지 않아, 관찰할 질문만 정리했습니다.</p><h3>경기 영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>2017 US오픈 결승처럼 상대가 먼저 공격할 때, 스티븐스가 수비 공 뒤 몇 구 만에 공격으로 바꾸는가?</li><li>롤랑가로스 클레이 경기에서 랠리 길이가 하드코트 경기와 어떻게 다른가?</li><li>복귀 시즌(2026) 경기에서 세트 후반 포인트 길이가 초반과 달라지는가?</li></ul><p>이 질문은 관찰 기준의 예시이며 스티븐스의 기술을 분석한 결과가 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"슬론 스티븐스 연도별 주요 기록\" tabindex=\"0\"><table><caption>슬론 스티븐스 연도별 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1993년</th><td>3월 20일 미국 플로리다주 플랜테이션 출생</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2017년</th><td>1월 발 수술, 11개월 공백 뒤 957위로 윔블던 복귀. 9월 US오픈 우승</td><td>WTA 공식 프로필·WTA 2017년 기사</td></tr><tr><th scope=\"row\">2018년</th><td>롤랑가로스 준우승, 7월 16일 최고 순위 3위</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2024년</th><td>루앙 우승(8번째 단식 타이틀)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2025년</th><td>오른발 피로골절로 7개월 이탈, 6개 대회만 출전</td><td>WTA 2026년 8월 기사·WTA 공식 프로필</td></tr><tr><th scope=\"row\">2026년</th><td>1,098위로 시작해 8월 240위. 신시내티 3회전(아나스타시아 포타포바 꺾음), US오픈 와일드카드, 과달라하라 8강</td><td>WTA 2026년 8월 기사·WTA 공식 프로필</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/315683/-sloane-stephens-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/1416581/sloane-stephens-wins-2017-us-open-in-stellar-display\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2017 US오픈 우승 기사</a>, <a href=\"https://www.wtatennis.com/news/4562002/former-champs-stephens-venus-williams-in-first-batch-of-us-open-wild-cards\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 8월 18일 US오픈 와일드카드 기사</a>. 부상 관련 내용은 공식 자료에 적힌 사실만 옮겼고, 이 페이지는 진단이나 치료를 평가하지 않습니다.</p>","signatureMatch":{"title":"2017 US오픈 결승 vs 매디슨 키스","date":"2017년 9월 9일","description":"스티븐스가 매디슨 키스를 6-3, 6-0으로 이기고 첫 그랜드슬램 우승을 차지한 결승입니다. WTA 기사에 따르면 스티븐스는 그해 여름을 975위로 시작했고 우승 뒤 17위가 됐습니다. 그는 “수술을 받을 때는 US오픈 우승 근처에도 갈 거라고 생각하지 못했다”고 말했습니다. 영상을 볼 때는 2세트에서 키스의 실수로 끝난 포인트와 스티븐스가 직접 끝낸 포인트를 나눠 세어 보세요. 이 수치는 이 페이지가 계산한 값이 아니라 독자가 기록할 항목입니다.","sourceUrl":"https://www.wtatennis.com/news/1416581/sloane-stephens-wins-2017-us-open-in-stellar-display"},"fanAppeal":"<p>2017년과 2025년 두 번 발 부상으로 길게 쉬었고, 두 번 모두 투어로 돌아왔습니다. <a href=\"https://www.wtatennis.com/news/4562002/former-champs-stephens-venus-williams-in-first-batch-of-us-open-wild-cards\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 8월 18일 기사</a>는 신시내티에서 포타포바를 꺾은 경기가 2024년 마드리드 이후 첫 톱30 상대 승리였다고 적었습니다.</p><p>함께 볼 선수 프로필: <a href=\"/players/madison-keys\">매디슨 키스</a>(2017 US오픈 결승 상대), <a href=\"/players/venus-williams\">비너스 윌리엄스</a>(2026 US오픈 와일드카드를 함께 받음).</p><h3>슬론 스티븐스 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"슬론 스티븐스 경기 관전 기록표\" tabindex=\"0\"><table><caption>슬론 스티븐스 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기·날짜</th><td>공식 기록에서 대회, 라운드, 상대, 점수를 먼저 확인</td><td>“대회명 연도 라운드”</td></tr><tr><th scope=\"row\">포인트 길이</th><td>게임마다 4구 이하로 끝난 포인트 수</td><td>“1세트 5/10”</td></tr><tr><th scope=\"row\">네트 접근</th><td>네트로 들어간 횟수와 그중 딴 포인트</td><td>“6회 중 4회”</td></tr><tr><th scope=\"row\">중요 포인트</th><td>브레이크 포인트에서 먼저 공격한 쪽</td><td>“선수 2, 상대 3”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>","recentForm":"<p><strong>자료 확인: 2026-12-17. 은퇴 발표는 공식 자료에서 찾지 못했습니다.</strong></p><ul><li><a href=\"https://www.wtatennis.com/news/4562002/former-champs-stephens-venus-williams-in-first-batch-of-us-open-wild-cards\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 8월 18일 기사</a>: 2025년 오른발 피로골절로 7개월을 쉬었고, 2026년을 1,098위로 시작해 기사 당시 240위였습니다. 롤랑가로스 본선에 예선을 거쳐 올랐고, 멤피스와 토론토 2회전, 신시내티 3회전(와일드카드)에 진출했습니다.</li><li>2026년 12월 17일 확인한 <a href=\"https://www.wtatennis.com/players/315683/-sloane-stephens-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 2026년 과달라하라 8강을 2024년 루앙 우승 이후 첫 8강이라고 적었고, 단식 순위 116위를 표시하고 있습니다.</li></ul><p>2026 US오픈 본선 결과는 이번에 공식 자료로 확인하지 못해 적지 않았습니다.</p>","faq":[{"question":"슬론 스티븐스의 최고 순위는 몇 위인가요?","answer":"WTA 공식 프로필 기준 단식 3위이며, 2018년 7월 16일에 올랐습니다."},{"question":"2017 US오픈 결승 점수는요?","answer":"매디슨 키스를 6-3, 6-0으로 이겼습니다. WTA 기사에 따르면 그해 여름을 975위로 시작해 우승 뒤 17위가 됐습니다."},{"question":"2025년에 왜 경기가 적었나요?","answer":"WTA 2026년 8월 기사에 따르면 오른발 피로골절로 2025년 7개월 동안 경기에 나서지 못했습니다. WTA 프로필은 2025년 출전 대회가 6개였다고 적고 있습니다."},{"question":"지금도 현역인가요?","answer":"2026년 12월 17일까지 확인한 공식 자료에 은퇴 발표는 없습니다. 2026년에는 과달라하라 8강, 신시내티 3회전 등을 기록했습니다."}]},
   },
   "madison-keys": {
     image: "/images/players/madison-keys.png",
@@ -3348,63 +3274,9 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "투어 경험이 풍부한 베테랑. 부상을 자주 겪으면서도 오뚝이처럼 다시 일어서는 정신력의 소유자로, 카운터 펀치 능력이 뛰어납니다.",
-    detailedProfile: {
-      oneLineSummary: '부상을 딛고 일어서는 "오뚝이", 우크라이나의 백전노장.',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🩹 "부상 병동? NO, 불사조!"</div>
-                    <p>커리어 내내 수많은 부상에 시달렸지만, 그때마다 다시 재활에 성공하여 코트로 돌아오는 불굴의 의지를 가진 선수입니다. 30대 중반의 나이에도 여전히 Top 100 안에서 경쟁력을 발휘하며, 2023 윔블던 16강에 오르는 등 '클래스는 영원하다'를 증명하고 있습니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"지능적인 베이스라이너"</strong></p>
-                <p>화려한 파워보다는 정교한 코스 공략과 안정적인 랠리로 승부합니다. 상대의 힘을 역이용하는 능력이 뛰어납니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>백핸드:</strong> 그녀의 가장 믿음직한 무기입니다. 다운더라인 백핸드가 날카롭습니다.</li>
-                    <li><strong>수비:</strong> 코트 커버력이 좋고, 어려운 공도 끈질기게 받아넘깁니다.</li>
-                    <li><strong>서브:</strong> 강하지는 않지만 코스 선택이 다양합니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "경험 (Experience)", score: 10, description: "산전수전." },
-        { name: "멘탈 (Mental)", score: 8.5, description: "포기하지 않음." },
-        { name: "수비 (Defense)", score: 8, description: "탄탄함." },
-        { name: "백핸드 (Backhand)", score: 8.5, description: "주무기." },
-        { name: "체력 (Stamina)", score: 6, description: "부상 변수." },
-        { name: "파워 (Power)", score: 6, description: "약한 편." },
-      ],
-      growthStory: `
-                <p>우크라이나 볼로디미레츠 출신입니다. 아버지도 전력 발전소에서 일하는 등 평범한 가정에서 자랐으나, 테니스에 재능을 보여 프로의 길로 들어섰습니다. 4개의 WTA 투어 타이틀(아카풀코 등)을 보유하고 있습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2023 윔블던 3회전 vs 아나 보그단",
-        date: "2023. 07. 07",
-        description:
-          "그랜드슬램 역사상 최장 타이 브레이크(38점). 3시간 40분의 혈투 끝에 마지막 세트 타이브레이크를 20-18로 이기며 승리했습니다. 두 선수 모두 탈진할 정도의 명승부였습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🧘 "침착함의 미학"</div>
-                    <p>경기 중 좀처럼 흥분하지 않고 차분하게 경기를 풀어나갑니다. 후배 선수들에게 많은 조언을 해주는 든든한 맏언니 역할을 하고 있습니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"마지막 불꽃"</strong></p>
-                <p>여전히 그랜드슬램 본선에 직행할 수 있는 랭킹을 유지하고 있습니다. 베테랑의 품격을 보여주며 매 경기 최선을 다하고 있습니다.</p>
-            `,
-      faq: [
-        {
-          question: "추렌코의 최고 랭킹은?",
-          answer: "2019년에 세계 랭킹 23위까지 올랐습니다.",
-        },
-        {
-          question: "그녀의 은퇴 계획은?",
-          answer:
-            "구체적인 계획은 밝히지 않았으나, 몸이 허락하는 한 계속해서 투어 생활을 이어가고 싶다는 의지를 보였습니다.",
-        },
-      ],
-    },
+      "우크라이나의 전 WTA 선수입니다(1989년 5월 30일 볼로디미레츠 출생, 키 1.74m, 오른손잡이). WTA 단식 타이틀 4회(2015 이스탄불, 2016 광저우, 2017·2018 아카풀코), 2018 US오픈 8강, 2019년 2월 단식 최고 23위를 기록했습니다. 2026년 12월 확인한 WTA 공식 프로필은 은퇴 선수로 표시합니다.",
+    detailedProfile: {"oneLineSummary":"WTA 단식 4회 우승, 2018 US오픈 8강, 2019년 2월 최고 23위의 우크라이나 선수. WTA 공식 프로필은 은퇴 선수로 표시한다.","whyNotable":"<p>레시아 추렌코(Lesia Tsurenko)는 우크라이나의 전 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/315295/name\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1989년 5월 30일 우크라이나 볼로디미레츠에서 태어났고, 키는 1.74m, 오른손잡이입니다. 2026년 12월 확인한 이 프로필은 그를 은퇴(Retired) 선수로 표시하므로, 이 페이지는 현재 순위를 적지 않습니다. 외부 출처 링크는 새 창에서 열립니다.</p><ul><li>WTA 단식 타이틀 4회: 2015 이스탄불, 2016 광저우, 2017·2018 아카풀코.</li><li>준우승: 2019 브리즈번, 2023 후아힌.</li><li>2018 US오픈 8강: 2회전에서 2번 시드 <a href=\"/players/caroline-wozniacki\">캐럴라인 보즈니아키</a>를 이겼고, 8강에서 그해 우승자 <a href=\"/players/naomi-osaka\">오사카 나오미</a>에게 졌습니다. 그의 첫 그랜드슬램 8강입니다.</li><li>2023 롤랑가로스·윔블던 4회전.</li><li>단식 최고 23위(2019년 2월 18일), 통산 단식 517승 342패.</li></ul><div class=\"table-wrapper\" role=\"region\" aria-label=\"레시아 추렌코 WTA 단식 우승\" tabindex=\"0\"><table><caption>레시아 추렌코 WTA 단식 우승(WTA 공식 프로필 기준)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">비고</th></tr></thead><tbody><tr><th scope=\"row\">2015</th><td>이스탄불</td><td>첫 WTA 타이틀</td></tr><tr><th scope=\"row\">2016</th><td>광저우</td><td>-</td></tr><tr><th scope=\"row\">2017</th><td>아카풀코</td><td>-</td></tr><tr><th scope=\"row\">2018</th><td>아카풀코</td><td>2년 연속 우승</td></tr></tbody></table></div>","playStyle":"<p>이 페이지는 추렌코의 기술에 점수를 매기지 않습니다. <a href=\"https://www.wtatennis.com/players/315295/name\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a> 소개에는 가장 좋아하는 샷이 백핸드이고, 경기 스타일로 마르티나 힝기스를 동경한다고 적혀 있습니다. 이것은 본인의 선호를 적은 것이며 기술 평가가 아닙니다.</p><h3>경기 영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>백핸드 크로스 랠리에서 방향을 바꾼(다운더라인) 공은 몇 번이고 그중 몇 번 포인트로 이어졌는가?</li><li>2018 US오픈 보즈니아키전처럼 상위 시드와의 경기에서 첫 서브 성공 포인트가 몇 구 안에 끝났는가?</li><li>긴 랠리 뒤 다음 포인트에서 랠리 길이가 달라지는가?</li></ul><p>이 질문은 관찰 기준의 예시이며 추렌코의 기술을 분석한 결과가 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"레시아 추렌코 연도별 주요 기록\" tabindex=\"0\"><table><caption>레시아 추렌코 연도별 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1989년</th><td>5월 30일 우크라이나 볼로디미레츠 출생, 6세에 부모의 권유로 테니스 시작</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2015~2018년</th><td>이스탄불·광저우·아카풀코 2회 우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2018년</th><td>US오픈 8강(오사카에게 패), 첫 그랜드슬램 8강</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2019년</th><td>2월 18일 최고 23위, 브리즈번 준우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2023년</th><td>후아힌 준우승, 롤랑가로스·윔블던 4회전, 순위 84위에서 31위로 상승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2024년</th><td>본선 20개 대회 출전, 오클랜드·도하 16강, 연말 118위</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2026년 12월</th><td>WTA 공식 프로필에 은퇴(Retired) 표시</td><td>WTA 공식 프로필</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/315295/name\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>. WTA 프로필의 연도별 기록은 2024년에서 끝나며, 2025~2026년 경기 기록은 공식 자료에서 확인하지 못했습니다.</p>","signatureMatch":{"title":"2018 US오픈 2회전 vs 캐럴라인 보즈니아키","date":"2018년","description":"추렌코가 2번 시드 캐럴라인 보즈니아키를 꺾은 경기로, 그는 이 대회에서 첫 그랜드슬램 8강에 올랐고 8강에서 그해 우승자 오사카 나오미에게 졌습니다(WTA 공식 프로필). 점수는 이번 확인 범위 밖이라 적지 않았습니다. 영상을 볼 때는 보즈니아키의 긴 랠리에 추렌코가 언제 방향을 바꿨는지 직접 기록해 보세요. 이 기록은 이 페이지가 계산한 값이 아니라 독자가 남길 항목입니다.","sourceUrl":"https://www.wtatennis.com/players/315295/name"},"fanAppeal":"<p>WTA 프로필 소개에 따르면 러시아어, 우크라이나어, 영어를 합니다. 스페인 테니스 매체 <a href=\"https://www.puntodebreak.com/2026/11/17/wta-despide-veteranas-vida-tenis-posible\" target=\"_blank\" rel=\"noopener noreferrer\">푼토 데 브레이크(2026년 11월 17일)</a>는 우크라이나 테니스 연맹이 2026년 11월 16일 추렌코의 작별 인사를 공유했다고 전했습니다. 이 매체는 공식 기관이 아니며, 마지막 경기에 대해서는 같은 기사 안에서도 설명이 달라 이 페이지는 마지막 경기를 특정하지 않습니다.</p><p>함께 볼 선수 프로필: <a href=\"/players/naomi-osaka\">오사카 나오미</a>(2018 US오픈 8강 상대), <a href=\"/players/caroline-wozniacki\">캐럴라인 보즈니아키</a>, <a href=\"/players/elina-svitolina\">엘리나 스비톨리나</a>.</p><h3>레시아 추렌코 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"레시아 추렌코 경기 관전 기록표\" tabindex=\"0\"><table><caption>레시아 추렌코 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기·날짜</th><td>공식 기록에서 대회, 라운드, 상대, 점수를 먼저 확인</td><td>“대회명 연도 라운드”</td></tr><tr><th scope=\"row\">포인트 길이</th><td>게임마다 4구 이하로 끝난 포인트 수</td><td>“1세트 5/10”</td></tr><tr><th scope=\"row\">네트 접근</th><td>네트로 들어간 횟수와 그중 딴 포인트</td><td>“6회 중 4회”</td></tr><tr><th scope=\"row\">중요 포인트</th><td>브레이크 포인트에서 먼저 공격한 쪽</td><td>“선수 2, 상대 3”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>","recentForm":"<p><strong>자료 확인: 2026-12-17. WTA 공식 프로필은 추렌코를 은퇴 선수로 표시하며, 현재 순위는 없습니다.</strong></p><p><a href=\"https://www.wtatennis.com/players/315295/name\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>의 연도별 기록은 2024년(본선 20개 대회, 연말 118위)에서 끝납니다. 프로필에 적힌 통산 기록은 단식 517승 342패, 상금 6,924,996달러입니다. 은퇴 발표 날짜와 마지막 공식 경기는 공식 자료로 확인하지 못했습니다.</p>","faq":[{"question":"추렌코는 은퇴했나요?","answer":"2026년 12월 17일 확인한 WTA 공식 프로필이 은퇴(Retired)로 표시하고 있습니다. 은퇴 발표 날짜는 공식 자료로 확인하지 못했고, 스페인 매체 보도에 따르면 우크라이나 테니스 연맹이 2026년 11월 16일 작별 인사를 공유했습니다."},{"question":"최고 순위는요?","answer":"WTA 공식 프로필 기준 단식 23위이며, 2019년 2월 18일에 올랐습니다."},{"question":"WTA 타이틀은 몇 개인가요?","answer":"단식 4개입니다. 2015 이스탄불, 2016 광저우, 2017·2018 아카풀코입니다."},{"question":"그랜드슬램 최고 성적은요?","answer":"2018 US오픈 8강입니다. 8강에서 그해 우승자 오사카 나오미에게 졌습니다."}]},
+    careerStatus: "은퇴 (WTA 공식 프로필 표시)"
   },
   "magda-linette": {
     name: "마그다 리네트",
@@ -3690,7 +3562,7 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     },
   },
   "ajla-tomljanovic": {
-    name: "아일라 톰얀로비치",
+    name: "아일라 톰리아노비치",
     nameEn: "Ajla Tomljanovic",
     country: "Australia",
     countryFlag: "🇦🇺",
@@ -3699,65 +3571,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "강력한 그라운드 스트로크를 가진 호주의 간판. 세레나 윌리엄스의 은퇴 경기 상대이자 승자로 역사에 남았으며, 메이저 대회에서 꾸준히 8강권에 도전하는 실력자입니다.",
-    detailedProfile: {
-      oneLineSummary:
-        "세레나 윌리엄스의 은퇴 경기를 장식한 승자, 윔블던 8강 2회 연속 진출자.",
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎬 "넷플릭스 브레이크 포인트의 스타"</div>
-                    <p>넷플릭스 테니스 다큐멘터리 'Break Point'의 주요 출연자로 대중적인 인지도를 얻었습니다. 특히 2022 US 오픈에서 '여제' 세레나 윌리엄스의 커리어 마지막 경기 상대로 나서 승리하며 전 세계의 주목을 받았습니다. 그 압박감을 이겨낸 강심장입니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"공격적인 베이스라이너"</strong></p>
-                <p>큰 키에서 나오는 시원한 스트로크가 일품입니다. 백핸드 대결에서 밀리지 않으며, 기회가 오면 다운더라인으로 공격을 전환합니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>백핸드:</strong> 그녀의 가장 강력한 무기입니다. 크로스와 다운더라인 모두 정확합니다.</li>
-                    <li><strong>서브:</strong> 강한 퍼스트 서브를 가지고 있으나, 세컨드 서브가 공략당하는 경우가 있습니다.</li>
-                    <li><strong>멘탈:</strong> 과거에는 경기 중 잘 무너졌으나, 최근 몇 년간 위기 관리 능력이 크게 향상되었습니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "백핸드 (Backhand)", score: 9, description: "주무기." },
-        { name: "멘탈 (Mental)", score: 8, description: "세레나를 이긴 심장." },
-        { name: "파워 (Power)", score: 8, description: "준수함." },
-        { name: "스타성 (Star)", score: 8.5, description: "넷플릭스 효과." },
-        { name: "체력 (Stamina)", score: 7, description: "부상 잦음." },
-        { name: "이동 (Movement)", score: 7, description: "평균적." },
-      ],
-      growthStory: `
-                <p>크로아티아 자그레브에서 태어났습니다. 아버지도 핸드볼 유럽 챔피언 출신입니다. 2014년에 호주로 국적을 옮겼습니다. 어릴 때부터 크리스 에버트와 친분을 쌓으며 그녀의 멘토링을 받았습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2022 US 오픈 3회전 vs 세레나 윌리엄스",
-        date: "2022. 09. 03",
-        description:
-          "역사에 남은 경기. 2만 명이 넘는 관중이 세레나를 일방적으로 응원하는 압도적인 분위기 속에서도 흔들리지 않고 2-1(7-5, 6-7, 6-1)로 승리했습니다. ",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">👗 "패셔니스타"</div>
-                    <p>경기장 밖에서는 모델 뺨치는 패션 센스를 자랑합니다. 'Pencil'이라는 독자적인 테니스 의류 브랜드를 런칭하는 등 다방면에서 재능을 보입니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"부상 복귀"</strong></p>
-                <p>2023년 무릎 수술로 시즌을 통째로 날렸습니다. 2024년 홍콩 오픈 우승(WTA 125) 등을 통해 경기 감각을 되찾고 있으며, 다시 랭킹을 끌어올릴 준비를 마쳤습니다.</p>
-            `,
-      faq: [
-        {
-          question: "톰얀로비치의 전 남자친구?",
-          answer:
-            "닉 키리오스, 마테오 베레티니 등 유명 테니스 선수들과 교제하여 화제가 되기도 했습니다.",
-        },
-        {
-          question: "국적 논란?",
-          answer:
-            "크로아티아 태생이지만 호주 시민권을 획득하여 호주 국가대표(빌리 진 킹 컵 등)로 활약하고 있습니다.",
-        },
-      ],
-    },
+      "호주의 WTA 선수입니다(1993년 5월 7일 크로아티아 자그레브 출생, 키 1.80m, 오른손잡이). 2021·2022 윔블던과 2022 US오픈에서 8강에 올랐고, 2022 US오픈 3회전에서 세레나 윌리엄스를 이겼습니다. 단식 최고 32위이며, 2026년에는 잇단 부상으로 7월 윔블던 이후 시즌을 일찍 마쳤습니다.",
+    detailedProfile: {"oneLineSummary":"2021·2022 윔블던 8강, 2022 US오픈 8강의 호주 선수. 2022 US오픈 3회전에서 세레나 윌리엄스를 이겼고, 2026년은 부상으로 7월에 시즌을 마쳤다.","whyNotable":"<p>아일라 톰리아노비치(Ajla Tomljanovic)는 호주의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/315232/ajlja-tomljanovic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1993년 5월 7일 크로아티아 자그레브에서 태어났고, 2014년 호주 대표로 바꾸겠다고 발표했습니다. 키는 1.80m, 오른손잡이입니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p><ul><li>그랜드슬램 8강 3회: 2021 윔블던(그해 우승자 <a href=\"/players/ashleigh-barty\">애슐리 바티</a>에게 패), 2022 윔블던, 2022 US오픈.</li><li>2022 US오픈 3회전에서 <a href=\"/players/serena-williams\">세레나 윌리엄스</a>를 7-5, 6-7(4), 6-1로 이겼습니다. WTA 프로필은 이 경기가 세레나의 은퇴 발표 전 마지막 경기였다고 적고 있습니다.</li><li>WTA 투어 단식 우승은 없고, 준우승 5회(2015 파타야, 2018 라바트·서울, 2019 후아힌, 2024 버밍엄)입니다. WTA 125 대회에서는 2023 플로리아노폴리스, 2024 홍콩을 우승했습니다.</li><li>단식 최고 32위(WTA 2026년 7월 기사 기준).</li></ul><div class=\"table-wrapper\" role=\"region\" aria-label=\"톰리아노비치 그랜드슬램 8강\" tabindex=\"0\"><table><caption>아일라 톰리아노비치 그랜드슬램 8강(WTA 공식 프로필 기준)</caption><thead><tr><th scope=\"col\">대회·연도</th><th scope=\"col\">성적</th><th scope=\"col\">비고</th></tr></thead><tbody><tr><th scope=\"row\">2021 윔블던</th><td>8강</td><td>애슐리 바티에게 패, 첫 그랜드슬램 8강</td></tr><tr><th scope=\"row\">2022 윔블던</th><td>8강</td><td>2년 연속 윔블던 8강</td></tr><tr><th scope=\"row\">2022 US오픈</th><td>8강</td><td>3회전에서 세레나 윌리엄스 승</td></tr></tbody></table></div>","playStyle":"<p>이 페이지는 톰리아노비치의 기술에 점수를 매기지 않습니다. <a href=\"https://www.wtatennis.com/players/315232/ajlja-tomljanovic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a> 소개에는 가장 좋아하는 샷이 백핸드라고 적혀 있습니다. 이는 본인의 선호이며 기술 평가가 아닙니다.</p><h3>경기 영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>2022 US오픈 세레나전 3세트에서 톰리아노비치가 이긴 포인트는 몇 구 안에 끝났는가?</li><li>잔디(윔블던)와 하드코트(US오픈)에서 첫 서브 뒤 3구째 공격 빈도가 다른가?</li><li>백핸드 크로스 랠리에서 먼저 방향을 바꾸는 쪽은 누구인가?</li></ul><p>이 질문은 관찰 기준의 예시이며 기술을 분석한 결과가 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"아일라 톰리아노비치 연도별 주요 기록\" tabindex=\"0\"><table><caption>아일라 톰리아노비치 연도별 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1993년</th><td>5월 7일 크로아티아 자그레브 출생</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2014년</th><td>호주 대표로 바꾸겠다고 발표</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2015~2019년</th><td>파타야·라바트·서울·후아힌 준우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2021년</th><td>윔블던 8강(바티에게 패), 첫 그랜드슬램 8강</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2022년</th><td>윔블던 8강, US오픈 3회전 세레나 윌리엄스 승리 뒤 8강</td><td>WTA 공식 프로필·WTA 2022년 9월 기사</td></tr><tr><th scope=\"row\">2023~2024년</th><td>WTA 125 플로리아노폴리스(2023)·홍콩(2024) 우승, 2024 버밍엄 준우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2026년</th><td>ATX 오픈 8강(비너스 윌리엄스·이바 요비치 승), 리베마 오픈 4강, 윔블던 1회전 패 뒤 7월 30일 시즌 조기 종료 발표</td><td>WTA 2026년 7월 30일 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/315232/ajlja-tomljanovic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/2776442/inspired-by-serena-tomljanovic-aims-to-dream-bigger\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2022년 9월 3일 기사</a>, <a href=\"https://www.wtatennis.com/news/4550109/tomljanovic-announces-shes-ending-challenging-2026-season-early\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 7월 30일 기사</a>. 부상 관련 내용은 공식 기사에 적힌 사실만 옮겼고, 이 페이지는 진단이나 치료를 평가하지 않습니다.</p>","signatureMatch":{"title":"2022 US오픈 3회전 vs 세레나 윌리엄스","date":"2022년 9월","description":"톰리아노비치가 세레나 윌리엄스를 7-5, 6-7(4), 6-1로 이긴 경기입니다(WTA 2022년 9월 3일 기사). WTA 프로필은 이 경기가 세레나의 은퇴 발표 전 마지막 경기였다고 적고 있습니다. 경기 뒤 톰리아노비치는 “조금은 악역이 된 기분”이라면서도 “세레나가 보여 준 것처럼 지금보다 더 크게 꿈꾸고 싶다”고 말했습니다. 영상을 볼 때는 2세트 타이브레이크와 3세트 초반 포인트 길이를 비교해 기록해 보세요. 이 기록은 이 페이지가 계산한 값이 아니라 독자가 남길 항목입니다.","sourceUrl":"https://www.wtatennis.com/news/2776442/inspired-by-serena-tomljanovic-aims-to-dream-bigger"},"fanAppeal":"<p><a href=\"https://www.wtatennis.com/news/4550109/tomljanovic-announces-shes-ending-challenging-2026-season-early\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 7월 30일 기사</a>에 따르면 그는 최근 테니스 채널과 IMG의 소셜 미디어 진행자로도 일했고, 시즌을 마치며 “다른 역할로 곁에 있겠다(I'll be around, just in a different role)”고 말했습니다.</p><p>함께 볼 선수 프로필: <a href=\"/players/serena-williams\">세레나 윌리엄스</a>, <a href=\"/players/ashleigh-barty\">애슐리 바티</a>(2021 윔블던 8강 상대), <a href=\"/players/venus-williams\">비너스 윌리엄스</a>(2026 ATX 오픈 상대).</p><h3>아일라 톰리아노비치 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"아일라 톰리아노비치 경기 관전 기록표\" tabindex=\"0\"><table><caption>아일라 톰리아노비치 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기·날짜</th><td>공식 기록에서 대회, 라운드, 상대, 점수를 먼저 확인</td><td>“대회명 연도 라운드”</td></tr><tr><th scope=\"row\">포인트 길이</th><td>게임마다 4구 이하로 끝난 포인트 수</td><td>“1세트 5/10”</td></tr><tr><th scope=\"row\">네트 접근</th><td>네트로 들어간 횟수와 그중 딴 포인트</td><td>“6회 중 4회”</td></tr><tr><th scope=\"row\">중요 포인트</th><td>브레이크 포인트에서 먼저 공격한 쪽</td><td>“선수 2, 상대 3”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>","recentForm":"<p><strong>자료 확인: 2026-12-17. 은퇴 발표는 없으며, 2026년 시즌은 부상으로 일찍 마쳤습니다.</strong></p><ul><li><a href=\"https://www.wtatennis.com/news/4550109/tomljanovic-announces-shes-ending-challenging-2026-season-early\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 7월 30일 기사</a>: 잇단 가벼운 부상 끝에 2026년 시즌을 조기 종료하고 US오픈에 나서지 않는다고 발표했습니다. 7월 아테네 대회는 왼발 부상으로 기권했고, 애들레이드와 버밍엄에서도 부상으로 경기를 끝내지 못했습니다. 마지막 경기는 윔블던 1회전 마리암 볼크바제전 패배였고, 2026년 성적은 15승 17패입니다. 그는 “2027년을 건강하게 준비하겠다”고 말했습니다.</li><li>2026년 12월 17일 확인한 <a href=\"https://www.wtatennis.com/players/315232/ajlja-tomljanovic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 단식 순위 151위를 표시합니다.</li></ul>","faq":[{"question":"톰리아노비치는 은퇴했나요?","answer":"아닙니다. WTA 2026년 7월 30일 기사에 따르면 부상으로 2026년 시즌만 일찍 마쳤고, 2027년을 건강하게 준비하겠다고 말했습니다. 2026년 12월 17일까지 은퇴 발표는 확인되지 않았습니다."},{"question":"세레나 윌리엄스와의 경기 점수는요?","answer":"2022 US오픈 3회전에서 7-5, 6-7(4), 6-1로 이겼습니다."},{"question":"그랜드슬램 최고 성적은요?","answer":"8강입니다. 2021 윔블던, 2022 윔블던, 2022 US오픈에서 8강에 올랐습니다."},{"question":"WTA 투어 우승이 있나요?","answer":"WTA 프로필 기준 투어 단식 우승은 없고 준우승이 5회입니다. 하위 등급인 WTA 125 대회에서는 2023 플로리아노폴리스, 2024 홍콩을 우승했습니다."}]},
   },
   "camila-giorgi": {
     name: "카밀라 조르지",
@@ -4393,60 +4208,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "7개의 그랜드슬램 타이틀을 보유한 살아있는 전설. 동생 세레나와 함께 여자 테니스의 파워 시대를 열었으며, 40대가 넘은 나이에도 코트를 지키는 존경받는 아이콘입니다.",
-    detailedProfile: {
-      oneLineSummary:
-        '여자 테니스 파워 게임의 창시자, 영원한 챔피언이자 "Queen V".',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">👑 "The Legend"</div>
-                    <p>그녀의 업적은 테니스를 넘어섭니다. 윔블던 상금 남녀 동등 지급을 이끌어낸 투쟁가이자, 흑인 여성 스포츠 스타의 길을 개척한 선구자입니다. 윔블던 5회 우승을 포함해 총 7개의 메이저 단식 타이틀을 보유하고 있습니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"오리지널 파워 히터"</strong></p>
-                <p>큰 키와 긴 팔다리에서 나오는 시원한 스윙이 일품입니다. 전성기 시절 서브 속도는 타의 추종을 불허했습니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>서브:</strong> 전성기 시절 시속 200km를 넘나드는 서브로 코트를 지배했습니다.</li>
-                    <li><strong>네트 플레이:</strong> 복식 그랜드슬램(14회 우승) 경력이 말해주듯 발리와 네트 센스가 탁월합니다.</li>
-                    <li><strong>우아함:</strong> 파워풀하면서도 동작이 우아합니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "존경 (Respect)", score: 10, description: "살아있는 역사." },
-        { name: "네트 (Net)", score: 9.5, description: "복식 여제." },
-        { name: "서브 (Serve)", score: 8.5, description: "클래스는 영원하다." },
-        { name: "파워 (Power)", score: 8, description: "여전한 펀치력." },
-        { name: "이동 (Movement)", score: 5, description: "나이에 따른 저하." },
-        { name: "체력 (Stamina)", score: 5, description: "자가면역질환 투병." },
-      ],
-      growthStory: `
-                <p>미국 캘리포니아 콤프턴의 위험한 빈민가에서 아버지 리차드 윌리엄스의 지도로 테니스를 시작했습니다. 영화 '킹 리차드'의 실제 모델입니다.</p>
-            `,
-      signatureMatch: {
-        title: "2005 윔블던 결승 vs 린제이 데이븐포트",
-        date: "2005. 07. 02",
-        description:
-          "윔블던 역사상 가장 명승부 중 하나. 매치 포인트 위기를 넘기고 2시간 45분의 혈투 끝에 우승을 차지했습니다. 우승 직후 펄쩍 뛰며 기뻐하는 모습은 전설적인 장면입니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">👗 "Eleven"</div>
-                    <p>자신만의 의류 브랜드 'Eleven'을 런칭해 디자이너로도 활동합니다. 쇼그렌 증후군이라는 난치병을 앓으면서도 투어를 떠나지 않는 열정은 모두의 귀감이 됩니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"테니스를 사랑하니까"</strong></p>
-                <p>랭킹은 많이 떨어졌고 1회전 탈락이 잦지만, 와일드카드로 대회에 참가하며 팬들과 만나고 있습니다. 승패를 떠나 그녀가 코트에 서 있는 것만으로도 역사입니다.</p>
-            `,
-      faq: [
-        {
-          question: "언제 은퇴하나요?",
-          answer:
-            "아직 공식 은퇴 계획을 밝히지 않았습니다. 동생 세레나는 은퇴했지만, 비너스는 여전히 경기를 즐기고 싶어 합니다.",
-        },
-      ],
-    },
+      "미국의 WTA 선수입니다(1980년 6월 17일 린우드 출생, 키 1.85m, 오른손잡이). 그랜드슬램 단식 7회(윔블던 5회·US오픈 2회), WTA 단식 타이틀 49회, 올림픽 금메달 4개와 은메달 1개를 기록했고 단식 세계 1위에 11주 올랐습니다. 2026년 8월 46세로 26번째 US오픈 본선에 출전했습니다.",
+    detailedProfile: {"oneLineSummary":"그랜드슬램 단식 7회 우승(윔블던 5회·US오픈 2회)과 올림픽 금메달 4개를 딴 미국 선수. 2026년 46세로 US오픈 본선에 나섰다.","whyNotable":"<p>비너스 윌리엄스(Venus Williams)는 미국의 WTA 선수입니다. 2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/230220/venus-williams\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1980년 6월 17일 미국 캘리포니아주 린우드에서 태어났고, 키는 1.85m, 오른손잡이입니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p><p>WTA 공식 프로필로 확인한 핵심 기록입니다.</p><ul><li>그랜드슬램 단식 우승 7회: 윔블던 2000·2001·2005·2007·2008년, US오픈 2000·2001년.</li><li>WTA 단식 타이틀 49회, 복식 타이틀 22회.</li><li>단식 세계 1위 11주. 복식에서는 2010년 8주 동안 1위였습니다.</li><li>올림픽 메달 5개: 2000 시드니 단식 금(결승 상대 데멘티에바), 세레나 윌리엄스와 복식 금 3개(2000 시드니, 2008 베이징, 2012 런던), 2016 리우 혼합복식 은(라지브 람과 출전).</li></ul><p><a href=\"https://www.wtatennis.com/news/4530036/venus-williams-to-play-dc-open-toronto-during-hard-court-swing\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 7월 2일 기사</a>는 동생 <a href=\"/players/serena-williams\">세레나 윌리엄스</a>와 함께 그랜드슬램 복식 14회 우승을 했다고 적었습니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"비너스 윌리엄스 그랜드슬램 단식 우승\" tabindex=\"0\"><table><caption>비너스 윌리엄스 그랜드슬램 단식 우승(WTA 공식 프로필 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">우승 연도</th><th scope=\"col\">횟수</th></tr></thead><tbody><tr><th scope=\"row\">윔블던</th><td>2000, 2001, 2005, 2007, 2008</td><td>5회</td></tr><tr><th scope=\"row\">US오픈</th><td>2000, 2001</td><td>2회</td></tr></tbody></table></div>","playStyle":"<p>이 페이지는 비너스의 기술에 점수를 매기지 않습니다. 서브 속도 같은 수치는 이번에 공식 자료로 확인하지 못해 적지 않았습니다.</p><p>공식 기록에서 읽을 수 있는 사실은 단식과 복식을 오래 함께 해 왔다는 점입니다. 단식 그랜드슬램 7회와 함께 세레나와의 그랜드슬램 복식 우승 14회, 복식 세계 1위(2010년 8주) 기록이 있습니다(<a href=\"https://www.wtatennis.com/players/230220/venus-williams\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>, <a href=\"https://www.wtatennis.com/news/4530036/venus-williams-to-play-dc-open-toronto-during-hard-court-swing\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 7월 기사</a>).</p><h3>경기 영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>복식 경기에서 서브 뒤 네트로 바로 들어간 포인트는 몇 번인가?</li><li>단식에서 첫 서브가 들어간 포인트가 몇 구 안에 끝나는가?</li><li>2026 US오픈 1회전처럼 타이브레이크까지 간 세트에서 먼저 공격한 쪽은 누구였는가?</li></ul><p>이 질문은 관찰 기준의 예시이며 비너스의 기술을 분석한 결과가 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"비너스 윌리엄스 연도별 주요 기록\" tabindex=\"0\"><table><caption>비너스 윌리엄스 연도별 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1980년</th><td>6월 17일 미국 캘리포니아주 린우드 출생</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">1995년</th><td>15세에 와일드카드로 캐나다 내셔널 뱅크 오픈에 처음 출전, 1회전에서 사빈 아펠만스에게 패</td><td>WTA 2026년 7월 기사</td></tr><tr><th scope=\"row\">2000~2001년</th><td>윔블던·US오픈 2년 연속 우승, 2000 시드니 올림픽 단식·복식 금메달</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2005·2007·2008년</th><td>윔블던 우승, 2008 베이징 올림픽 복식 금메달</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2011년</th><td>쇼그렌 증후군 진단 사실을 공개(WTA 프로필 소개에 기재)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2012년</th><td>런던 올림픽 복식 금메달(세레나와 세 번째)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2016년</th><td>리우 올림픽 혼합복식 은메달</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2025년</th><td>워싱턴 대회에서 16개월 만의 경기로 페이튼 스턴스를 6-4, 6-3으로 이김</td><td>WTA 2026년 7월·8월 기사</td></tr><tr><th scope=\"row\">2026년</th><td>US오픈 26번째 본선 출전, 1회전에서 소피아 케닌에게 2-6, 6-7(7) 패</td><td>WTA 2026년 8월 31일 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/230220/venus-williams\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/4530036/venus-williams-to-play-dc-open-toronto-during-hard-court-swing\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 7월 2일 기사</a>, <a href=\"https://www.wtatennis.com/news/4562002/former-champs-stephens-venus-williams-in-first-batch-of-us-open-wild-cards\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 8월 18일 US오픈 와일드카드 기사</a>, <a href=\"https://www.wtatennis.com/news/4569441/kenin-denies-williams-comeback-to-reach-us-open-second-round\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 8월 31일 US오픈 경기 기사</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다. 건강 관련 내용은 WTA 프로필에 적힌 사실만 옮겼고, 이 페이지는 질환이나 치료에 대해 판단하지 않습니다.</p>","signatureMatch":{"title":"2025 워싱턴 대회 vs 페이튼 스턴스","date":"2025년","description":"16개월 만에 치른 단식 경기에서 페이튼 스턴스를 6-4, 6-3으로 이긴 경기입니다. WTA 2026년 7월 2일 기사는 이 승리로 비너스가 2004년 마르티나 나브라틸로바 이후 투어 경기에서 이긴 가장 나이 많은 선수가 됐다고 적었습니다. 당시 나이는 45세였습니다. 영상을 볼 때는 비너스가 이긴 포인트가 몇 번째 타구에서 끝났는지 직접 세어 보세요. 이 수치는 이 페이지가 계산한 값이 아니라 독자가 기록할 항목입니다.","sourceUrl":"https://www.wtatennis.com/news/4530036/venus-williams-to-play-dc-open-toronto-during-hard-court-swing"},"fanAppeal":"<p>2026년 8월 31일 US오픈 1회전은 비너스의 26번째 US오픈 본선이었고, 경기는 밤 12시 13분에 시작돼 대회 역사상 가장 늦게 시작한 경기로 기록됐다고 <a href=\"https://www.wtatennis.com/news/4569441/kenin-denies-williams-comeback-to-reach-us-open-second-round\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>는 전합니다. 경기 뒤 대회 이후를 묻는 질문에 그는 “그럴 필요가 없다고 생각한다(I don't think I should have to)”고 답했습니다.</p><p>함께 볼 선수 프로필: <a href=\"/players/serena-williams\">세레나 윌리엄스</a>, <a href=\"/players/sofia-kenin\">소피아 케닌</a>(2026 US오픈 1회전 상대), <a href=\"/players/ajla-tomljanovic\">아일라 톰리아노비치</a>(2026 ATX 오픈에서 비너스를 이김).</p><h3>비너스 윌리엄스 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"비너스 윌리엄스 경기 관전 기록표\" tabindex=\"0\"><table><caption>비너스 윌리엄스 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기·날짜</th><td>공식 기록에서 대회, 라운드, 상대, 점수를 먼저 확인</td><td>“대회명 연도 라운드”</td></tr><tr><th scope=\"row\">포인트 길이</th><td>게임마다 4구 이하로 끝난 포인트 수</td><td>“1세트 5/10”</td></tr><tr><th scope=\"row\">네트 접근</th><td>네트로 들어간 횟수와 그중 딴 포인트</td><td>“6회 중 4회”</td></tr><tr><th scope=\"row\">중요 포인트</th><td>브레이크 포인트에서 먼저 공격한 쪽</td><td>“선수 2, 상대 3”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>","recentForm":"<p><strong>자료 확인: 2026-12-17. 비너스 윌리엄스의 은퇴 발표는 공식 자료에서 찾지 못했습니다.</strong></p><ul><li><a href=\"https://www.wtatennis.com/news/4530036/venus-williams-to-play-dc-open-toronto-during-hard-court-swing\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 7월 2일 기사</a>: 2026년 단식 첫 8경기를 모두 졌고, 복식에서는 마드리드(케이티 볼터)와 바트홈부르크(알렉산드라 이알라)에서 1승씩 거뒀습니다.</li><li><a href=\"https://www.wtatennis.com/news/4550109/tomljanovic-announces-shes-ending-challenging-2026-season-early\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 7월 30일 기사</a>: 2026년 2월 ATX 오픈에서 아일라 톰리아노비치에게 졌습니다.</li><li><a href=\"https://www.wtatennis.com/news/4562002/former-champs-stephens-venus-williams-in-first-batch-of-us-open-wild-cards\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 8월 18일 기사</a>: US오픈 본선 와일드카드를 받았고, 당시 단식 621위, 14연패 중이었습니다.</li><li><a href=\"https://www.wtatennis.com/news/4569441/kenin-denies-williams-comeback-to-reach-us-open-second-round\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 8월 31일 기사</a>: US오픈 1회전에서 소피아 케닌에게 2-6, 6-7(7)로 졌습니다. 이 페이지가 확인한 가장 최근 공식 단식 경기입니다.</li></ul><p>2026년 12월 확인한 WTA 프로필에는 복식 순위 157위가 표시돼 있습니다. 단식 순위는 공식 프로필에서 확인하지 못해 적지 않았습니다.</p>","faq":[{"question":"비너스 윌리엄스는 은퇴했나요?","answer":"2026년 12월 17일까지 확인한 WTA 공식 자료에는 은퇴 발표가 없습니다. 2026년 8월 31일 US오픈 1회전에서 소피아 케닌에게 진 경기가 이 페이지가 확인한 가장 최근 공식 단식 경기입니다."},{"question":"그랜드슬램 단식은 몇 번 우승했나요?","answer":"7회입니다. 윔블던 5회(2000, 2001, 2005, 2007, 2008)와 US오픈 2회(2000, 2001)입니다."},{"question":"올림픽 메달은 몇 개인가요?","answer":"WTA 공식 프로필 기준 5개입니다. 2000 시드니 단식 금, 세레나와 딴 복식 금 3개(2000, 2008, 2012), 2016 리우 혼합복식 은입니다."},{"question":"세계 1위는 몇 주였나요?","answer":"WTA 공식 프로필은 단식 세계 1위 11주라고 적고 있습니다. 복식에서는 2010년 8주 동안 1위였습니다."}]},
   },
   "maria-sharapova": {
     name: "마리아 샤라포바",
@@ -7208,73 +6971,9 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     gender: "female",
     plays: "Right-handed",
     backhand: "Two-handed",
-    longBio: "이탈리아의 클레이 코트 베테랑",
-    detailedProfile: {
-      oneLineSummary: "이탈리아의 클레이 코트 베테랑",
-      whyNotable: `<p>Sara Errani(사라 에라니) 선수는 이탈리아 출신의 프로 테니스 선수로, 다양한 스핀과 전술적 플레이이 특징입니다.</p>
-        <div class="highlight-box">
-          <div class="highlight-box-title">🎾 주목 포인트</div>
-          <p>이탈리아의 클레이 코트 베테랑. WTA 투어에서 꾸준한 성장세를 보이며 팬들의 기대를 모으고 있습니다.</p>
-        </div>`,
-      playStyle: `<p>사라 에라니 선수의 플레이 스타일은 다양한 스핀과 전술적 플레이입니다. 안정적인 오른손 스트로크를 기반으로 경기를 운영합니다. 투핸드 백핸드로 안정적인 수비와 공격을 병행합니다.</p>
-        <p><strong>시그니처 기술:</strong></p>
-        <ul>
-          <li><strong>스트로크:</strong> 다양한 스핀과 전술적 플레이</li>
-          <li><strong>서브:</strong> 경기 흐름을 주도하는 서비스 게임</li>
-          <li><strong>전술:</strong> 상황에 맞는 유연한 경기 운영</li>
-        </ul>`,
-      hexagonStats: [
-        {
-          name: "서브력",
-          score: 8,
-          description: "서비스 게임의 안정성과 파괴력",
-        },
-        { name: "리턴력", score: 5, description: "상대 서브에 대한 대응 능력" },
-        {
-          name: "스트로크",
-          score: 8,
-          description: "베이스라인에서의 스트로크 능력",
-        },
-        {
-          name: "네트플레이",
-          score: 6,
-          description: "네트 앞에서의 터치와 판단력",
-        },
-        { name: "체력/멘탈", score: 6, description: "체력과 정신력의 조화" },
-        {
-          name: "경기운영",
-          score: 6,
-          description: "전술적 판단과 경기 흐름 제어",
-        },
-      ],
-      growthStory: `<p>사라 에라니(Sara Errani) 선수는 이탈리아에서 태어나 어린 시절부터 테니스에 재능을 보였습니다. 주니어 시절부터 국제 대회에서 두각을 나타내며 프로 전향 후에도 꾸준한 성장세를 이어가고 있습니다.</p>
-        <p>WTA 투어에서 경험을 쌓으며 자신만의 플레이 스타일을 확립해 나가고 있으며, 앞으로의 성장이 기대되는 선수입니다.</p>`,
-      signatureMatch: {
-        title: "Sara Errani의 커리어 베스트 매치",
-        date: "2025",
-        description:
-          "투어 대회에서 상위 랭커를 꺾으며 잠재력을 증명한 경기. 다양한 스핀과 전술적 플레이을 유감없이 발휘하며 승리를 거머쥐었습니다.",
-      },
-      fanAppeal: `<div class="highlight-box">
-        <div class="highlight-box-title">💫 팬 어필 포인트</div>
-        <p>사라 에라니 선수는 코트 위에서의 다양한 스핀과 전술적 플레이뿐만 아니라, 코트 밖에서의 겸손하고 성실한 모습으로 팬들의 사랑을 받고 있습니다.</p>
-      </div>`,
-      recentForm: `<p>사라 에라니 선수는 최근 시즌에서 꾸준한 경기력을 보여주고 있습니다. WTA 투어 대회에서 안정적인 성적을 거두며 랭킹 상승을 노리고 있습니다. 특히 다양한 스핀과 전술적 플레이이 더욱 발전하면서 향후 더 큰 무대에서의 활약이 기대됩니다.</p>`,
-      faq: [
-        {
-          question: "사라 에라니의 국적은?",
-          answer: "이탈리아 출신의 프로 테니스 선수입니다.",
-        },
-        {
-          question: "사라 에라니의 플레이 스타일은?",
-          answer: "다양한 스핀과 전술적 플레이이 특징인 WTA 투어 선수입니다.",
-        },
-        {
-          question: "사라 에라니의 주손은?",
-          answer: "오른손잡이이며, 투핸드 백핸드를 사용합니다.",
-        },
-      ],
-    },
+    longBio: "이탈리아의 WTA 선수입니다(1987년 4월 29일 볼로냐 출생, 키 1.64m, 오른손잡이). 2012 롤랑가로스 단식 준우승, 2013년 단식 최고 5위, 복식 세계 1위 87주, 2024 파리 올림픽 복식 금메달을 기록했습니다. 2025년 롤랑가로스를 끝으로 단식을 마쳤고 복식은 계속 뛰고 있습니다.",
+    detailedProfile: {"oneLineSummary":"2012 롤랑가로스 단식 준우승, 복식 세계 1위 87주, 2024 파리 올림픽 복식 금메달의 이탈리아 선수. 2025년 단식을 마치고 복식을 이어 간다.","whyNotable":"<p>사라 에라니(Sara Errani)는 이탈리아의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/310761/sara-errani\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1987년 4월 29일 이탈리아 볼로냐에서 태어났고, 키는 1.64m, 오른손잡이입니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p><ul><li>단식: 2012 롤랑가로스 준우승(결승 <a href=\"/players/maria-sharapova\">마리아 샤라포바</a>), 2013년 5월 20일 주 최고 5위, WTA 단식 타이틀 9회.</li><li>복식: 세계 1위 87주. 로베르타 빈치와 2012 롤랑가로스·2012 US오픈·2013 호주오픈·2014 호주오픈·2014 윔블던 우승, <a href=\"/players/jasmine-paolini\">자스민 파올리니</a>와 2025 롤랑가로스 우승.</li><li>혼합복식: 안드레아 바바소리와 2024 US오픈, 2025 롤랑가로스, 2025 US오픈, 2026 롤랑가로스 우승.</li><li>올림픽: 2024 파리 올림픽 복식 금메달(파올리니와 함께).</li></ul><p>단식은 <a href=\"https://www.wtatennis.com/news/4417001/jasmine-paolini-adds-sara-errani-to-coaching-staff-ahead-of-2026-season\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2025년 12월 9일 기사</a>에 따르면 2025년 롤랑가로스를 끝으로 마쳤습니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"사라 에라니 그랜드슬램 복식 우승\" tabindex=\"0\"><table><caption>사라 에라니 그랜드슬램 복식·혼합복식 우승(WTA 공식 프로필 기준)</caption><thead><tr><th scope=\"col\">대회·연도</th><th scope=\"col\">종목</th><th scope=\"col\">파트너</th></tr></thead><tbody><tr><th scope=\"row\">2012 롤랑가로스</th><td>여자 복식</td><td>로베르타 빈치</td></tr><tr><th scope=\"row\">2012 US오픈</th><td>여자 복식</td><td>로베르타 빈치</td></tr><tr><th scope=\"row\">2013·2014 호주오픈</th><td>여자 복식</td><td>로베르타 빈치</td></tr><tr><th scope=\"row\">2014 윔블던</th><td>여자 복식</td><td>로베르타 빈치</td></tr><tr><th scope=\"row\">2025 롤랑가로스</th><td>여자 복식</td><td>자스민 파올리니</td></tr><tr><th scope=\"row\">2024 US오픈, 2025 롤랑가로스, 2025 US오픈, 2026 롤랑가로스</th><td>혼합복식</td><td>안드레아 바바소리</td></tr></tbody></table></div>","playStyle":"<p>이 페이지는 에라니의 기술에 점수를 매기지 않습니다. <a href=\"https://www.wtatennis.com/players/310761/sara-errani\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a> 소개에는 가장 좋아하는 코트가 클레이라고 적혀 있고, 단식 최고 성적(2012 준우승)과 여러 복식 우승이 롤랑가로스에서 나왔습니다. <a href=\"https://www.wtatennis.com/news/4417001/jasmine-paolini-adds-sara-errani-to-coaching-staff-ahead-of-2026-season\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2025년 12월 기사</a>에 따르면 파올리니는 2026년 에라니가 자신의 코치진에서 전술을 맡는다고 말했습니다.</p><h3>경기 영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>복식에서 에라니가 네트 앞에 있을 때 포칭(가운데로 끊기)을 몇 번 시도하는가?</li><li>클레이 경기에서 드롭샷을 쓴 포인트와 그 결과는?</li><li>파트너가 서브할 때 에라니의 시작 위치는 어디인가?</li></ul><p>동호회 복식에 옮긴다면, 한 세트 동안 네트 쪽 선수의 포칭 시도 수를 기록해 보세요. 기록 방법의 제안이며 에라니의 기술을 분석한 결과가 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"사라 에라니 연도별 주요 기록\" tabindex=\"0\"><table><caption>사라 에라니 연도별 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1987년</th><td>4월 29일 이탈리아 볼로냐 출생, 5세에 아버지 권유로 테니스 시작</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2012년</th><td>롤랑가로스 단식 준우승, 빈치와 롤랑가로스·US오픈 복식 우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2013년</th><td>호주오픈 복식 우승, 5월 20일 주 단식 최고 5위</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2014년</th><td>호주오픈·윔블던 복식 우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2024년</th><td>파리 올림픽 복식 금메달(파올리니), US오픈 혼합복식 우승(바바소리)</td><td>WTA 공식 프로필·WTA 2025년 12월 기사</td></tr><tr><th scope=\"row\">2025년</th><td>롤랑가로스 복식 우승(파올리니), 롤랑가로스·US오픈 혼합복식 우승, 롤랑가로스를 끝으로 단식 경력 마무리</td><td>WTA 공식 프로필·WTA 2025년 12월 기사</td></tr><tr><th scope=\"row\">2026년</th><td>파올리니의 선수 겸 코치로 복식 출전, 롤랑가로스 혼합복식 우승</td><td>WTA 2025년 12월 기사·WTA 공식 프로필</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/310761/sara-errani\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/4417001/jasmine-paolini-adds-sara-errani-to-coaching-staff-ahead-of-2026-season\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2025년 12월 9일 기사</a>. 복식 통산 타이틀 수는 WTA 프로필 안에서도 숫자가 서로 달라(소개 27회, 우승 목록 37회) 이 페이지는 한 숫자로 적지 않습니다.</p>","signatureMatch":{"title":"2012 롤랑가로스 여자 단식 결승 vs 마리아 샤라포바","date":"2012년","description":"에라니가 그랜드슬램 단식에서 가장 멀리 간 대회로, 결승에서 마리아 샤라포바에게 졌습니다(WTA 공식 프로필). 같은 대회 여자 복식에서는 로베르타 빈치와 우승했습니다. 결승 점수는 이번 확인 범위 밖이라 적지 않았습니다. 영상을 볼 때는 에라니가 드롭샷이나 높은 공으로 랠리 속도를 바꾼 포인트를 직접 세어 보세요. 이 수치는 이 페이지가 계산한 값이 아니라 독자가 기록할 항목입니다.","sourceUrl":"https://www.wtatennis.com/players/310761/sara-errani"},"fanAppeal":"<p>WTA 프로필 소개에 따르면 이탈리아어, 스페인어, 영어를 하고 코치는 파블로 로사노입니다. 2026년부터는 동료 선수 파올리니의 코치진에 합류해 함께 복식을 뛰는 선수 겸 코치입니다(<a href=\"https://www.wtatennis.com/news/4417001/jasmine-paolini-adds-sara-errani-to-coaching-staff-ahead-of-2026-season\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>).</p><p>함께 볼 선수 프로필: <a href=\"/players/jasmine-paolini\">자스민 파올리니</a>(복식 파트너), <a href=\"/players/maria-sharapova\">마리아 샤라포바</a>(2012 롤랑가로스 결승 상대).</p><h3>사라 에라니 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"사라 에라니 경기 관전 기록표\" tabindex=\"0\"><table><caption>사라 에라니 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기·날짜</th><td>공식 기록에서 대회, 라운드, 상대, 점수를 먼저 확인</td><td>“대회명 연도 라운드”</td></tr><tr><th scope=\"row\">포인트 길이</th><td>게임마다 4구 이하로 끝난 포인트 수</td><td>“1세트 5/10”</td></tr><tr><th scope=\"row\">네트 접근</th><td>네트로 들어간 횟수와 그중 딴 포인트</td><td>“6회 중 4회”</td></tr><tr><th scope=\"row\">중요 포인트</th><td>브레이크 포인트에서 먼저 공격한 쪽</td><td>“선수 2, 상대 3”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>","recentForm":"<p><strong>자료 확인: 2026-12-17. 단식은 2025 롤랑가로스로 마쳤고, 복식은 계속 뛰고 있습니다.</strong></p><ul><li><a href=\"https://www.wtatennis.com/news/4417001/jasmine-paolini-adds-sara-errani-to-coaching-staff-ahead-of-2026-season\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2025년 12월 9일 기사</a>: 2025년 롤랑가로스를 끝으로 단식 경력을 마쳤고, 2026년에는 파올리니와 복식을 계속하며 선수 겸 코치를 맡습니다.</li><li>2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/310761/sara-errani\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>: 2026 롤랑가로스 혼합복식 우승(바바소리), 2026년 도쿄 복식 우승(파올리니)이 표시돼 있고, 복식 순위 9위입니다.</li></ul>","faq":[{"question":"사라 에라니는 은퇴했나요?","answer":"단식만 은퇴했습니다. WTA 2025년 12월 기사에 따르면 2025년 롤랑가로스를 끝으로 단식 경력을 마쳤고, 2026년에도 자스민 파올리니와 복식을 뛰고 있습니다."},{"question":"단식 최고 순위는요?","answer":"WTA 공식 프로필 기준 5위이며, 2013년 5월 20일 주에 올랐습니다."},{"question":"올림픽 메달이 있나요?","answer":"2024 파리 올림픽 여자 복식에서 자스민 파올리니와 금메달을 땄습니다."},{"question":"복식 세계 1위였나요?","answer":"네. WTA 공식 프로필은 복식 세계 1위 87주라고 적고 있습니다."}]},
+    careerStatus: "단식 은퇴 (2025 롤랑가로스), 복식 현역"
   },
   "viktoriya-tomova": {
     name: "빅토리야 토모바",
