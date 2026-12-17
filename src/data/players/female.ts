@@ -1048,78 +1048,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "서브 퀸. 투어에서 가장 많은 에이스를 기록하는 선수 중 한 명으로, 큰 키에서 내리꽂는 서브와 강력한 플랫 스트로크가 주무기입니다.",
-    detailedProfile: {
-      oneLineSummary:
-        'WTA 투어의 "에이스 머신", 시크한 표정으로 펑펑 터뜨리는 강서브와 플랫 샷.',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🚀 "서브 퀸 (Ace Queen)"</div>
-                    <p>WTA 투어에서 해마다 에이스 개수 1위를 다투는 최고의 서버입니다. 186cm의 장신에서 뿜어져 나오는 서브는 남자 선수 못지않은 위력을 가집니다. 세계 랭킹 1위까지 올랐으나 아직 그랜드슬램 우승이 없어 '무관의 제왕'이라는 꼬리표를 떼는 것이 목표입니다.</p>
-                </div>
-                <p>경기 중 감정 변화가 거의 없어 '얼음공주(Ice Princess)'라고도 불립니다.</p>
-            `,
-      playStyle: `
-                <p><strong>"빅 서버 + 원투 펀치"</strong></p>
-                <p>긴 랠리보다는 짧고 굵은 승부를 선호합니다. 강력한 서브와 이어진 포핸드 결정구로 포인트를 끝냅니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇨🇿 플리스코바의 3가지 "무기"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>서브:</strong> 그녀의 알파이자 오메가. 퍼스트 서브 성공률이 높은 날은 브레이크가 거의 불가능합니다.</li>
-                        <li><strong>플랫 스트로크:</strong> 회전이 거의 없는 플랫성 타구는 낮고 빠르게 깔려 상대가 타이밍을 맞추기 어렵습니다.</li>
-                        <li><strong>냉정함:</strong> 어떤 상황에서도 당황하지 않고 자신의 플레이를 유지하는 포커페이스가 강점입니다.</li>
-                    </ul>
-                </div>
-            `,
-      hexagonStats: [
-        { name: "서브 (Serve)", score: 10, description: "WTA 최고 수준." },
-        { name: "파워 (Power)", score: 9.5, description: "플랫 샷의 묵직함." },
-        { name: "멘탈 (Mental)", score: 9, description: "감정 기복이 적음." },
-        { name: "포핸드 (Forehand)", score: 9, description: "강력한 결정구." },
-        {
-          name: "이동 (Movement)",
-          score: 6.5,
-          description: "큰 키로 인해 움직임이 둔한 편.",
-        },
-        { name: "수비 (Defense)", score: 6, description: "수비보다는 공격." },
-      ],
-      growthStory: `
-                <p>체코 로우니 출신으로, 쌍둥이 언니 크리스티나 플리스코바와 함께 자매 테니스 선수로 유명합니다. 2016년 US 오픈 준우승을 차지하며 세계적인 선수로 도약했습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2016 US 오픈 4강 vs 세레나 윌리엄스",
-        date: "2016. 09. 08",
-        description:
-          "당시 세계 1위 세레나를 2-0으로 완파하는 파란을 일으키며 생애 첫 메이저 결승에 진출했습니다. 그녀의 서브와 포핸드가 빛을 발한 경기였습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">👯‍♀️ "쌍둥이 자매"</div>
-                    <p>언니 크리스티나도 투어 선수(왼손잡이)라, 자매가 복식조를 이뤄 출전하기도 합니다. 문신 위치로 두 사람을 구분한다고 합니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"재기를 노리는 베테랑"</strong></p>
-                <p>2024년 트란실바니아 오픈 우승으로 4년 만에 투어 타이틀을 추가하며 부활의 신호탄을 쏘아 올렸습니다. 여전히 서브는 위력적입니다.</p>
-            `,
-      faq: [
-        {
-          question: "언니와 헷갈리지 않나요?",
-          answer:
-            "매우 닮았지만, 카롤리나는 오른손잡이, 크리스티나는 왼손잡이라 라켓 든 손을 보면 알 수 있습니다. 문신 위치도 다릅니다.",
-        },
-        {
-          question: "왜 그랜드슬램 우승이 없나요?",
-          answer:
-            "결승에 2번(2016 US 오픈, 2021 윔블던) 진출했지만 아쉽게 준우승에 머물렀습니다. 발이 느린 약점이 큰 무대에서 발목을 잡곤 했습니다.",
-        },
-        {
-          question: "별명은 무엇인가요?",
-          answer:
-            '"Plisko"라고 불리며, 에이스를 많이 터뜨려 "Ace Queen"이라는 호칭도 가지고 있습니다.',
-        },
-      ],
-    },
+      "체코의 WTA 선수입니다. 2017년 7월 17일 처음 WTA 단식 1위에 올랐고, 2016년 US오픈과 2021년 윔블던에서 단식 준우승했습니다. 2026년 투어에 복귀해 6월 퀸스 클럽 대회 8강에 올랐습니다.",
+    detailedProfile: {"oneLineSummary":"2017년 WTA 1위, 2016 US오픈·2021 윔블던 준우승을 기록한 체코 선수. 2026년 투어에 복귀했다.","whyNotable":"<p>카롤리나 플리스코바(Karolína Plíšková)는 체코의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/313974/karolina-pliskova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1992년 3월 21일 체코 라운에서 태어났고, 키는 1.86m, 오른손잡이입니다(롤랑가로스 공식 선수 페이지는 1.85m로 적습니다).</p><ul><li>2017년 7월 17일 처음 WTA 단식 1위에 올랐습니다(WTA 프로필). 1위 기간(주 수)은 이번에 확인한 공식 페이지에 나오지 않아 적지 않습니다.</li><li>그랜드슬램 단식 결승 2회: 2016년 US오픈(안젤리크 케르버에게 패), 2021년 윔블던(애슐리 바티에게 패). 우승은 없습니다.</li><li>롤랑가로스 최고 성적은 2017년 4강입니다(롤랑가로스 공식 선수 페이지).</li></ul><p>단식 우승 수는 WTA 프로필 안에서도 표시가 엇갈립니다. 경력 하이라이트 목록은 17개 우승을 나열하지만, 같은 페이지의 통계 상자는 0으로 표시해 이 페이지는 우승 수를 단정하지 않습니다.</p><p>이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>이 페이지는 플리스코바의 기술을 점수로 평가하지 않습니다. 공식 자료로 확인한 장면 하나를 적습니다. <a href=\"https://www.wtatennis.com/news/4517512/pliskova-advances-to-queens-quarterfinals-as-mboko-retires-after-hard-fall\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 6월 10일 기사</a>에 따르면 퀸스 클럽 대회 2회전에서 플리스코바는 첫 세트 첫 서브 포인트의 83%, 둘째 세트 71%를 따냈고, 위너 18개와 범실 16개를 기록했습니다. 한 경기 기록일 뿐 경력 전체의 평균이 아닙니다.</p><h3>영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>첫 서브가 들어간 포인트는 몇 번째 타구에서 끝나는가?</li><li>세트마다 위너와 범실을 함께 세면 어느 쪽이 많은가?</li><li>잔디(퀸스)와 클레이(마드리드)에서 포인트 길이가 달라지는가?</li></ul><p>동호회 경기에 옮긴다면, 첫 서브가 들어간 포인트와 아닌 포인트의 득점을 따로 적어 보는 방법이 있습니다. 이는 기록 방법의 제안이며 선수 분석 결과가 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"플리스코바 주요 기록\" tabindex=\"0\"><table><caption>플리스코바 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2016년</th><td>US오픈 준우승(결승 케르버에게 패)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2017년</th><td>롤랑가로스 4강, 7월 17일 WTA 1위</td><td>롤랑가로스 선수 페이지·WTA 프로필</td></tr><tr><th scope=\"row\">2021년</th><td>윔블던 준우승(결승 바티에게 패)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2024년</th><td>노팅엄 결승</td><td>WTA 2026년 6월 기사</td></tr><tr><th scope=\"row\">2026년</th><td>호주오픈 때 1,057위로 출발, 린츠·마드리드 8강, 6월 퀸스 8강</td><td>WTA 2026년 6월 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/313974/karolina-pliskova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.rolandgarros.com/en-us/players/18274-k.pliskova\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>, <a href=\"https://www.wtatennis.com/news/4517512/pliskova-advances-to-queens-quarterfinals-as-mboko-retires-after-hard-fall\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 퀸스 8강 기사(2026년 6월 10일)</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p>","signatureMatch":{"title":"2026 퀸스 클럽 2회전 vs 빅토리아 음보코","date":"2026년 6월 10일 기사","description":"WTA 기사에 따르면 플리스코바가 6-2, 3-4로 앞선 상황에서 음보코가 넘어진 뒤 왼쪽 무릎 부상으로 기권해 플리스코바가 8강에 올랐습니다. 이 기사는 이번 승리를 플리스코바 복귀 과정의 또 한 걸음으로 표현했고, 그해 8강은 린츠·마드리드에 이어 세 번째라고 적었습니다. 첫 세트 첫 서브 득점률은 83%였습니다. 기권으로 끝난 경기이므로 결과보다 첫 세트 서브 게임 흐름을 보는 편이 좋습니다. 영상을 볼 때 첫 서브가 들어간 포인트 수를 직접 세어 보세요. 이 항목은 독자가 기록할 내용이며 이 페이지가 계산한 값이 아닙니다.","sourceUrl":"https://www.wtatennis.com/news/4517512/pliskova-advances-to-queens-quarterfinals-as-mboko-retires-after-hard-fall"},"fanAppeal":"<p>플리스코바는 메이저 결승에서 두 번 모두 세계적인 챔피언을 만났습니다. 2016년 US오픈 결승 상대 <a href=\"/players/angelique-kerber\">안젤리크 케르버</a>, 2021년 윔블던 결승 상대 <a href=\"/players/ashleigh-barty\">애슐리 바티</a>의 프로필도 함께 보세요.</p><p>2026년 시즌은 순위 1,000위 밖에서 다시 시작한 복귀 시즌이었습니다. <a href=\"https://www.wtatennis.com/news/4517512/pliskova-advances-to-queens-quarterfinals-as-mboko-retires-after-hard-fall\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>는 그가 2026년 호주오픈 때 1,057위였고 퀸스 대회 직후 톱100 복귀가 예상된다고 적었습니다. 복귀 전 공백의 이유는 이번에 확인한 공식 자료에 나오지 않아 적지 않습니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일.</strong></p><p>2026년 12월 17일 확인한 <a href=\"https://www.wtatennis.com/players/313974/karolina-pliskova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에 표시된 단식 순위는 52위입니다(페이지에 순위 기준일 표시는 없음). 같은 프로필 상단에는 ‘비활동(Inactive)’ 표시도 있지만 설명이 없고, 그해 6월 퀸스 8강 등 2026년 경기 기록이 있어 이 페이지는 은퇴로 보지 않습니다. 은퇴 발표는 공식 자료에서 찾지 못했습니다.</p><p>이번에 확인한 2026년 마지막 공식 기사는 <a href=\"https://www.wtatennis.com/news/4517512/pliskova-advances-to-queens-quarterfinals-as-mboko-retires-after-hard-fall\" target=\"_blank\" rel=\"noopener noreferrer\">2026년 6월 10일 퀸스 8강 진출 기사</a>입니다. <a href=\"https://www.rolandgarros.com/en-us/players/18274-k.pliskova\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>에는 2026년 롤랑가로스 예선 경기 두 개가 기록되어 있습니다.</p>","faq":[{"question":"플리스코바는 세계 1위였나요?","answer":"네. WTA 공식 프로필에 따르면 2017년 7월 17일 처음 단식 1위에 올랐습니다."},{"question":"그랜드슬램 우승이 있나요?","answer":"단식 우승은 없습니다. 2016년 US오픈 결승에서 안젤리크 케르버에게, 2021년 윔블던 결승에서 애슐리 바티에게 졌습니다."},{"question":"지금도 현역인가요?","answer":"2026년에 투어에 복귀해 6월 퀸스 클럽 대회 8강에 올랐고, 2026년 12월 17일 확인한 WTA 프로필에는 단식 52위가 표시됩니다. 은퇴 발표는 공식 자료에서 찾지 못했습니다."},{"question":"키는 얼마인가요?","answer":"WTA 공식 프로필은 1.86m, 롤랑가로스 공식 선수 페이지는 1.85m로 적고 있습니다."}]},
   },
   "sloane-stephens": {
     image: "/images/players/sloane-stephens.png",
@@ -2456,70 +2386,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "루마니아의 베테랑. 공격적인 베이스라인 플레이를 구사하며, 투어 경력 내내 꾸준히 상위권을 위협하는 저력을 보여줍니다.",
-    detailedProfile: {
-      oneLineSummary:
-        '30대에 전성기를 맞이한 루마니아의 "공격 본능", 꾸준함의 대명사.',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇷🇴 "루마니아의 자존심"</div>
-                    <p>시모나 할렙과 함께 루마니아 테니스를 이끌어온 베테랑입니다. 2008년 18세의 나이로 투어에 데뷔해 15년 넘게 Top 100을 유지하는 자기관리의 끝판왕입니다.</p>
-                    <p>특히 2023년 마이애미 오픈에서 4강에 오르며 10년 만에 마스터스 준결승 무대를 밟는 등, 나이가 들수록 더 노련하고 매서운 테니스를 보여주고 있습니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"공격적인 베이스라이너 (Aggressive Baseliner)"</strong></p>
-                <p>수비를 하기보다는 먼저 공격해서 랠리를 끝내려고 합니다. 플랫성 구질의 포핸드와 백핸드가 네트 위를 낮게 깔고 지나갑니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>포핸드:</strong> 파워가 실린 포핸드 스트로크가 주무기입니다. 좌우 코너를 찌르는 각도가 예리합니다.</li>
-                    <li><strong>템포:</strong> 빠른 박자로 공을 처리하여 상대의 시간을 빼앗습니다.</li>
-                    <li><strong>기복:</strong> 공격적인 스타일 탓에 컨디션이 안 좋은 날에는 에러가 많아지는 경향이 있습니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "파워 (Power)", score: 8.5, description: "묵직한 스트로크." },
-        {
-          name: "경험 (Experience)",
-          score: 10,
-          description: "투어 15년차 베테랑.",
-        },
-        { name: "공격성 (Aggression)", score: 9, description: "선공 필승." },
-        { name: "서브 (Serve)", score: 7.5, description: "준수함." },
-        { name: "수비 (Defense)", score: 6, description: "공격에 비해 약함." },
-        { name: "멘탈 (Mental)", score: 8, description: "산전수전 다 겪음." },
-      ],
-      growthStory: `
-                <p>루마니아 흐레슈트에서 태어났습니다. 4살 때 어머니의 권유로 테니스를 시작했습니다. 슈테피 그래프를 동경하며 자랐고, 어릴 때부터 공격적인 테니스를 선호했습니다. 2009년 롤랑가로스 8강에 오르며 혜성처럼 등장했고, 긴 슬럼프를 겪기도 했지만 30대에 들어 제2의 전성기를 구가하고 있습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2023 US 오픈 3회전 vs 엘레나 리바키나",
-        date: "2023. 09. 02",
-        description:
-          "거함을 침몰시킨 경기. 윔블던 챔피언이자 강력한 우승 후보였던 리바키나를 상대로 3세트 접전 끝에 2-1 승리를 거뒀습니다. 베테랑의 노련미가 파워를 이길 수 있음을 증명했습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">💃 "쿨한 언니"</div>
-                    <p>시원시원한 이목구비와 플레이 스타일로 많은 팬을 보유하고 있습니다. 인터뷰에서도 솔직하고 당당한 화법을 구사하여 "걸크러쉬" 매력을 발산합니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"여전한 경쟁력"</strong></p>
-                <p>Top 30 안팎의 랭킹을 유지하며 메이저 대회 시드 배정을 받고 있습니다. 언제든 상위 랭커를 잡을 수 있는 '지뢰밭' 같은 선수입니다.</p>
-            `,
-      faq: [
-        {
-          question: "크르스테아는 결혼했나요?",
-          answer:
-            "아직 미혼입니다. 테니스 선수인 산티아고 히랄도(콜롬비아)와 3년간 교제했었으며, 현재는 테니스에 집중하고 있습니다.",
-        },
-        {
-          question: "그녀의 취미는 무엇인가요?",
-          answer:
-            "독서와 쇼핑을 즐깁니다. 또한 6개 국어(루마니아어, 영어, 스페인어, 프랑스어 등)를 구사하는 능력자이기도 합니다.",
-        },
-      ],
-    },
+      "루마니아의 WTA 선수입니다. 2026년 2월 클루지나포카에서 통산 네 번째 단식 타이틀을 따고 9월 커리어 최고 15위에 올랐습니다. 2026년을 마지막 시즌으로 예고했지만 2026년 12월 은퇴 계획을 미루고 2027년에도 뛰기로 했습니다.",
+    detailedProfile: {"oneLineSummary":"2026년 클루지나포카 우승, 커리어 최고 15위를 기록한 루마니아 선수. 2026년 12월 은퇴 계획을 미뤘다.","whyNotable":"<p>소라나 크르스테아(Sorana Cîrstea)는 루마니아의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/312469/sorana-cirstea\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1990년 4월 7일 부쿠레슈티에서 태어났고, 키는 1.76m, 오른손잡이입니다(롤랑가로스 공식 선수 페이지는 1.75m로 적습니다). 네 살 때 어머니 릴리아나의 권유로 테니스를 시작했습니다.</p><p><a href=\"https://www.wtatennis.com/news/4619048/cirstea-postpones-planne-retirement-tennis-makes-me-happy\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 12월 4일 기사</a>에 따르면 크르스테아는 2025년 12월 2026년을 마지막 시즌으로 삼겠다고 했지만, 은퇴 계획을 미루고 2027년에도 투어에 돌아오기로 했습니다.</p><ul><li>2026년 2월 클루지나포카 대회 결승에서 에마 라두카누를 이기고 통산 네 번째 WTA 단식 타이틀을 땄습니다.</li><li>2026년 9월 커리어 최고 15위에 올랐습니다(정확한 날짜는 기사에 없음).</li><li>2026년 5월 로마 3회전에서 당시 1위 아리나 사발렌카를 2-6, 6-3, 7-5로 이기고 4강까지 갔습니다.</li><li>2026년 롤랑가로스 8강, US오픈 2주 차(16강 이상)까지 올랐습니다.</li></ul><p>이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>이 페이지는 크르스테아의 기술을 점수로 평가하지 않습니다. <a href=\"https://www.wtatennis.com/players/312469/sorana-cirstea\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>의 약력에서 본인은 가장 좋아하는 샷으로 포핸드를 꼽았고, <a href=\"https://www.rolandgarros.com/en-us/players/14440-s.cirstea\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 백핸드 쪽에서도 효율적이라고 적었습니다. 둘 다 공식 페이지의 짧은 소개이며 기술 분석은 아닙니다.</p><h3>영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>포핸드로 끝낸 득점과 백핸드로 끝낸 득점을 세트마다 따로 세면 어느 쪽이 많은가?</li><li>2026년 로마 사발렌카전처럼 첫 세트를 내준 경기에서 둘째 세트 첫 서브 게임을 어떻게 풀어 가는가?</li><li>클레이(로마·롤랑가로스)와 하드(US오픈)에서 랠리 길이가 달라지는가?</li></ul><p>동호회 경기에 옮긴다면, 첫 세트를 진 경기에서 둘째 세트 첫 세 게임의 득실을 따로 적어 보는 방법이 있습니다. 이는 기록 방법의 제안이며 선수 분석 결과가 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"크르스테아 주요 기록\" tabindex=\"0\"><table><caption>크르스테아 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2008년</th><td>타슈켄트 우승, 첫 WTA 단식 타이틀</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2009년</th><td>롤랑가로스 8강</td><td>롤랑가로스 선수 페이지</td></tr><tr><th scope=\"row\">2021년</th><td>이스탄불 우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2023년</th><td>US오픈 8강</td><td>WTA 프로필 기록 탭</td></tr><tr><th scope=\"row\">2025년</th><td>클리블랜드 우승. 12월 2026년을 마지막 시즌으로 삼겠다고 발표</td><td>WTA 프로필·2026년 12월 기사</td></tr><tr><th scope=\"row\">2026년</th><td>2월 클루지나포카 우승(통산 4번째), 5월 로마 4강(3회전 사발렌카 승), 롤랑가로스 8강, 9월 커리어 최고 15위, 12월 4일 은퇴 연기 발표</td><td>WTA 2026년 12월 기사·롤랑가로스 선수 페이지</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/312469/sorana-cirstea\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/players/312469/sorana-cirstea/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 프로필 기록 탭</a>, <a href=\"https://www.rolandgarros.com/en-us/players/14440-s.cirstea\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>, <a href=\"https://www.wtatennis.com/news/4619048/cirstea-postpones-planne-retirement-tennis-makes-me-happy\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 은퇴 연기 기사(2026년 12월 4일)</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다. WTA 프로필의 통계 상자는 단식 우승을 1로 표시하지만, 경력 하이라이트와 2026년 12월 기사는 클루지나포카를 통산 네 번째 타이틀로 적어 이 페이지는 4회를 따릅니다(2023년 레우스 우승은 WTA 125 대회라 이 숫자에 포함하지 않음).</p>","signatureMatch":{"title":"2026 로마 3회전 vs 아리나 사발렌카","date":"2026년 5월","description":"WTA 2026년 12월 4일 기사에 따르면 크르스테아는 로마 3회전에서 당시 1위 아리나 사발렌카를 2-6, 6-3, 7-5로 이기고 4강까지 올랐습니다. 첫 세트를 내준 뒤 뒤집은 경기입니다. 영상을 볼 때는 2세트 첫 세 게임에서 크르스테아가 포핸드로 끝낸 포인트 수를 직접 세어 보세요. 이 항목은 독자가 기록할 내용이며 이 페이지가 계산한 값이 아닙니다.","sourceUrl":"https://www.wtatennis.com/news/4619048/cirstea-postpones-planne-retirement-tennis-makes-me-happy"},"fanAppeal":"<p>크르스테아의 2026년은 ‘마지막 시즌’으로 시작해 커리어 최고 순위로 이어진 해였습니다. <a href=\"https://www.wtatennis.com/news/4619048/cirstea-postpones-planne-retirement-tennis-makes-me-happy\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>에 따르면 그는 인스타그램으로 은퇴 연기를 알리며 “2027년에 코트에서 조금 더 보자”고 썼습니다.</p><p>2026년에 만난 선수들의 프로필도 함께 보세요: 로마에서 이긴 <a href=\"/players/aryna-sabalenka\">아리나 사발렌카</a>, 클루지나포카 결승 상대 <a href=\"/players/emma-raducanu\">에마 라두카누</a>.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일. 크르스테아는 현역 선수입니다.</strong></p><p><a href=\"https://www.wtatennis.com/news/4619048/cirstea-postpones-planne-retirement-tennis-makes-me-happy\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 12월 4일 기사</a>에 따르면 은퇴 계획을 미루고 2027년에도 투어에서 뛸 예정입니다. 2026년 12월 17일 확인한 <a href=\"https://www.wtatennis.com/players/312469/sorana-cirstea\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 그가 2026년 시즌을 16위로 마쳤다고 적었습니다. 같은 프로필 상단에 설명 없는 ‘비활동(Inactive)’ 표시가 있지만, 은퇴 연기 기사가 더 구체적인 공식 발표이므로 이 페이지는 현역으로 봅니다.</p>","faq":[{"question":"크르스테아는 은퇴했나요?","answer":"아닙니다. 2026년을 마지막 시즌으로 삼겠다고 했지만, WTA의 2026년 12월 4일 기사에 따르면 은퇴 계획을 미루고 2027년에도 투어에 돌아오기로 했습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"2026년 9월 기록한 15위입니다. WTA 프로필은 그가 2026년 시즌을 16위로 마쳤다고 적었습니다."},{"question":"WTA 단식 우승은 몇 번인가요?","answer":"4회입니다. 2008년 타슈켄트, 2021년 이스탄불, 2025년 클리블랜드, 2026년 클루지나포카입니다. 2023년 레우스 우승은 WTA 125 대회입니다."},{"question":"그랜드슬램 최고 성적은요?","answer":"롤랑가로스 8강(2009년, 2026년)과 US오픈 8강(2023년)입니다."}]},
   },
   "anastasia-potapova": {
     name: "아나스타샤 포타포바",
@@ -6329,96 +6197,11 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     image: "/images/players/caroline-garcia.png",
     gender: "female",
     plays: "Right-handed",
-    backhand: "One-handed",
+    backhand: "Two-handed",
     longBio:
-      "카롤린 가르시아는 프랑스를 대표하는 여자 테니스 선수로, 2022년 WTA 파이널스 우승을 비롯해 다수의 WTA 타이틀을 보유한 실력파입니다. 한 손 백핸드와 공격적인 네트 플레이가 돋보이는 올코트 플레이어입니다.",
-    detailedProfile: {
-      oneLineSummary:
-        "WTA 파이널스 챔피언, 프랑스 여자 테니스의 자존심이자 올코트 마스터.",
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏆 2022 WTA 파이널스 챔피언</div>
-                    <p>2022년 WTA 파이널스에서 우승하며 시즌 최강자임을 증명했습니다. 그해 리옹, 바드 홈부르크, 시드니에서도 우승하며 시즌 4관왕을 달성한 최고의 해를 보냈습니다.</p>
-                </div>
-                <p>프랑스 여자 테니스의 간판으로, 복식에서도 그랜드슬램 우승 경험이 있는 만능 선수입니다. 롤랑가로스에서 프랑스 관중의 열렬한 응원을 받는 선수이기도 합니다.</p>
-            `,
-      playStyle: `
-                <p><strong>"공격적 올코트 마스터 (The Aggressive All-Court Master)"</strong></p>
-                <p>가르시아의 테니스는 공격적인 올코트 플레이가 특징입니다. 한 손 백핸드를 구사하며, 네트 플레이에서도 뛰어난 능력을 보여줍니다. 특히 서브 앤 발리 전술을 현대 여자 테니스에서 효과적으로 활용하는 몇 안 되는 선수입니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">⚡ 핵심 강점</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>네트 플레이:</strong> 현대 여자 테니스에서 보기 드문 뛰어난 발리 기술</li>
-                        <li><strong>한 손 백핸드:</strong> 우아하면서도 공격적인 한 손 백핸드</li>
-                        <li><strong>서브:</strong> 파워와 변화를 겸비한 효과적인 서브</li>
-                    </ul>
-                </div>
-            `,
-      hexagonStats: [
-        {
-          name: "네트 플레이 (Net Play)",
-          score: 9,
-          description: "WTA 최고 수준의 발리와 네트 감각.",
-        },
-        {
-          name: "서브 (Serve)",
-          score: 8.5,
-          description: "파워와 코스 변화를 겸비한 서브.",
-        },
-        {
-          name: "공격성 (Aggression)",
-          score: 9,
-          description: "주도적으로 공격을 전개하는 적극적 성향.",
-        },
-        {
-          name: "다양성 (Versatility)",
-          score: 8.5,
-          description: "베이스라인과 네트를 넘나드는 올코트 능력.",
-        },
-        {
-          name: "백핸드 (Backhand)",
-          score: 8,
-          description: "한 손 백핸드로 다양한 변화구 구사.",
-        },
-        {
-          name: "안정성 (Consistency)",
-          score: 7,
-          description: "공격적 성향으로 인한 기복이 존재.",
-        },
-      ],
-      growthStory: `
-                <p>프랑스 리옹 출신으로, 아버지 루이-폴 가르시아의 지도 아래 어린 시절부터 테니스를 시작했습니다. 아버지가 코치 역할을 하며 독특한 올코트 스타일을 발전시켰습니다.</p>
-                <p>2019년 한때 세계 랭킹 4위까지 올랐으나 이후 슬럼프를 겪었습니다. 하지만 2022년 놀라운 부활을 이루며 WTA 파이널스 우승을 차지, 시즌 최강자로 군림했습니다. 기복이 있는 커리어 속에서도 항상 최고 수준으로 돌아오는 회복력이 인상적입니다.</p>
-            `,
-      signatureMatch: {
-        title: "2022 WTA 파이널스 결승 vs 사발렌카",
-        date: "2022. 11. 07",
-        description:
-          "결승에서 사발렌카를 <strong>7-6, 6-4</strong>로 꺾고 WTA 파이널스 챔피언에 올랐습니다. 시즌 내내 보여준 공격적인 올코트 테니스의 결정체를 보여준 경기로, 가르시아 커리어 최고의 순간이었습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇫🇷 프랑스 테니스의 엘레강스</div>
-                    <p>한 손 백핸드와 네트 플레이로 대표되는 우아한 테니스 스타일은 프랑스 테니스의 전통을 잇는 것입니다. 롤랑가로스에서 프랑스 관중의 열렬한 응원을 받으며 경기하는 모습은 항상 특별한 장면을 만들어냅니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"파이널스 챔피언의 저력"</strong></p>
-                <p>2022년의 정점 이후 다소 성적이 하락했지만, 경험과 실력을 바탕으로 언제든 톱 10에 복귀할 수 있는 저력을 갖추고 있습니다. 올코트 능력은 여전히 투어 최고 수준입니다.</p>
-            `,
-      faq: [
-        {
-          question: "가르시아의 WTA 파이널스 우승이 중요한 이유는?",
-          answer:
-            "WTA 파이널스는 시즌 상위 8명만 출전할 수 있는 최고 권위의 대회입니다. 이 대회 우승은 시즌 최강자임을 의미하며, 가르시아의 2022시즌 부활을 완벽하게 마무리한 업적입니다.",
-        },
-        {
-          question: "가르시아 선수의 복식 성적은?",
-          answer:
-            "복식에서도 뛰어난 능력을 보유하고 있으며, 롤랑가로스 혼합복식 우승 등 그랜드슬램 복식 타이틀을 보유하고 있습니다. 네트 플레이 능력이 복식에서 큰 강점이 됩니다.",
-        },
-      ],
-    },
+      "프랑스의 전 WTA 선수입니다. 단식 11회 우승과 커리어 최고 4위(2018년 9월 10일)를 기록했고, 가장 큰 타이틀은 2022년 포트워스 WTA 파이널스 우승입니다. 복식에서는 크리스티나 믈라데노비치와 롤랑가로스를 2016·2022년 우승했습니다. WTA 프로필에 따르면 2025년 US오픈 출전을 끝으로 은퇴했습니다.",
+    detailedProfile: {"oneLineSummary":"2022 WTA 파이널스 우승 등 단식 11회 우승, 커리어 최고 4위를 남기고 2025 US오픈 뒤 은퇴한 프랑스 선수.","whyNotable":"<p>카롤린 가르시아(Caroline Garcia)는 프랑스의 전 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/315391/caroline-garcia\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1993년 10월 16일 프랑스 생제르맹앙레에서 태어났고, 키는 1.77m, 오른손잡이입니다(호주오픈 공식 선수 페이지는 178cm로 적습니다). 2026년 12월 17일 확인한 WTA 프로필은 그를 ‘비활동(Inactive)’으로 표시하고, 약력에 2025년 US오픈 출전을 끝으로 은퇴했다고 적었습니다. 은퇴 선수이므로 이 페이지는 현재 순위를 적지 않습니다.</p><ul><li>WTA 단식 우승 11회(WTA 프로필 경력 하이라이트, 호주오픈 선수 페이지도 11회)</li><li>커리어 최고 단식 4위(2018년 9월 10일), 복식 최고 2위(2016년 10월 24일)</li><li>2022년 포트워스 WTA 파이널스 우승(결승 아리나 사발렌카 상대 7-6(4), 6-4)</li><li>크리스티나 믈라데노비치와 롤랑가로스 여자 복식 2016·2022년 우승</li><li>2019년 빌리 진 킹 컵 우승 프랑스 대표팀 일원</li></ul><p>이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>이 페이지는 가르시아의 기술을 점수나 수치로 평가하지 않습니다. 확인한 공식 자료에는 스트로크 속도 같은 수치가 없습니다. 대신 공식 기록으로 확인되는 특징을 적습니다.</p><ul><li><a href=\"https://www.wtatennis.com/players/315391/caroline-garcia\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 프로필</a>은 2022년 가르시아가 하드·클레이·잔디 세 코트에서 모두 우승한 유일한 선수였다고 적었습니다.</li><li>같은 프로필은 2017년 우한과 베이징 대회를 연달아 우승한 첫 선수라고 적었습니다.</li><li>단식과 복식 모두에서 큰 타이틀을 땄습니다. 복식 최고 순위는 2위입니다.</li></ul><h3>영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>2022년 WTA 파이널스 결승처럼 타이브레이크가 나온 세트에서 서브 뒤 첫 공을 어디로 보내는가?</li><li>복식 경험이 많은 선수답게 단식에서도 네트로 나오는 장면이 몇 번인가? 직접 세어 보세요.</li><li>코트 종류(하드·클레이·잔디)에 따라 랠리 길이가 달라지는가?</li></ul><p>이 목록은 관찰 방법의 제안이며, 가르시아의 기술을 분석한 결과가 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"가르시아 주요 기록\" tabindex=\"0\"><table><caption>가르시아 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2016년</th><td>믈라데노비치와 롤랑가로스 복식 우승, 10월 24일 복식 최고 2위</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2017년</th><td>우한·베이징 연속 우승, 처음 톱10 진입, WTA 파이널스 출전</td><td>WTA 프로필·WTA 2022년 11월 기사</td></tr><tr><th scope=\"row\">2018년 9월 10일</th><td>커리어 최고 단식 4위</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2019년</th><td>프랑스의 빌리 진 킹 컵 우승에 참여</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2022년</th><td>6월 70위대에서 출발해 신시내티 우승, US오픈 첫 메이저 4강, 포트워스 WTA 파이널스 우승, 시즌 4위로 마감. 믈라데노비치와 롤랑가로스 복식 두 번째 우승</td><td>WTA 2022년 11월 기사·WTA 프로필</td></tr><tr><th scope=\"row\">2025년</th><td>US오픈 출전 뒤 은퇴</td><td>WTA 공식 프로필</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/315391/caroline-garcia\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/2898398/garcia-caps-off-comeback-season-with-title-at-the-wta-finals\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 파이널스 우승 기사(2022년 11월 8일)</a>, <a href=\"https://ausopen.com/players/france/caroline-garcia\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p>","signatureMatch":{"title":"2022 WTA 파이널스 결승 vs 아리나 사발렌카","date":"2022년 11월","description":"가르시아가 포트워스에서 아리나 사발렌카를 7-6(4), 6-4로 이기고 우승한 결승입니다. WTA 기사에 따르면 가르시아는 경기 뒤 ‘내 가장 큰 타이틀’이라고 말했고, 2022년 6월 70위대였던 순위를 시즌 4위로 끝내 커리어 최고와 같은 순위를 회복했습니다. 같은 해 신시내티에서도 우승했고 US오픈에서 처음 메이저 4강에 올랐습니다. 영상을 볼 때는 1세트 타이브레이크에서 두 선수가 몇 번째 타구에 포인트를 끝내는지 직접 세어 보세요. 이 항목은 독자가 기록할 내용이며 이 페이지가 계산한 값이 아닙니다.","sourceUrl":"https://www.wtatennis.com/news/2898398/garcia-caps-off-comeback-season-with-title-at-the-wta-finals"},"fanAppeal":"<p>가르시아의 경력은 기복이 컸던 만큼 회복 과정이 기록으로 남아 있습니다. <a href=\"https://www.wtatennis.com/news/2898398/garcia-caps-off-comeback-season-with-title-at-the-wta-finals\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>는 2017년 처음 톱10에 들었다가 거의 4년 동안 톱10 밖에 있었고, 2022년 6월에는 70위대였다고 적었습니다. 그해 출전한 결승을 모두 이기며 시즌을 4위로 마쳤습니다.</p><p><a href=\"https://www.wtatennis.com/players/315391/caroline-garcia\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 프로필</a>은 그의 경력 최고의 승리로 2022년 바르샤바 8강에서 당시 1위 <a href=\"/players/iga-swiatek\">이가 시비옹테크</a>를 이긴 경기를 꼽았습니다. WTA 파이널스 결승 상대 <a href=\"/players/aryna-sabalenka\">아리나 사발렌카</a>의 프로필도 함께 보세요.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일. 가르시아는 은퇴 선수이며 현재 랭킹은 없습니다.</strong></p><p>2026년 12월 17일 확인한 <a href=\"https://www.wtatennis.com/players/315391/caroline-garcia\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 ‘비활동(Inactive)’으로 표시하며, 약력에 2025년 US오픈 출전을 끝으로 은퇴했다고 적었습니다. 은퇴 이후 활동이나 복귀 계획은 공식 자료로 확인하지 못해 적지 않았습니다.</p>","faq":[{"question":"가르시아는 은퇴했나요?","answer":"네. WTA 공식 프로필은 2025년 US오픈 출전을 끝으로 은퇴했다고 적고 있고, 2026년 12월 확인한 프로필은 비활동(Inactive)으로 표시합니다."},{"question":"가장 큰 우승은 무엇인가요?","answer":"2022년 포트워스 WTA 파이널스입니다. 결승에서 아리나 사발렌카를 7-6(4), 6-4로 이겼고, 가르시아 본인이 가장 큰 타이틀이라고 말했습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"단식은 2018년 9월 10일 기록한 4위, 복식은 2016년 10월 24일 기록한 2위입니다."},{"question":"복식 메이저 우승도 있나요?","answer":"크리스티나 믈라데노비치와 함께 2016년과 2022년 롤랑가로스 여자 복식에서 우승했습니다."}]},
+    careerStatus: "은퇴 (2025 US오픈)"
   },
 
   "carlos-taberner": {

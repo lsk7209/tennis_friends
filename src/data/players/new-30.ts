@@ -66,28 +66,9 @@ export const NEW_30_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "튀니지 출신, 오픈 시대 아프리카·아랍권 여자 선수 최초의 메이저 단식 결승 진출자(2022 윔블던). 창의적인 샷 셀렉션과 드롭샷으로 '테니스의 셰프'라는 별명을 얻었습니다.",
-    detailedProfile: {
-      oneLineSummary:
-        "드롭샷과 슬라이스로 경기를 요리하는 아프리카의 첫 메이저 결승 진출자.",
-      playStyle:
-        "<p>투어에서 가장 창의적인 선수 중 하나. 드롭샷, 하프발리, 앵글 샷 등 변칙 샷을 자주 섞습니다. 파워형 상대를 상대로 리듬을 깨트리는 능력이 탁월합니다.</p>",
-      hexagonStats: [
-        { name: "창의성", score: 10 },
-        { name: "드롭샷", score: 10 },
-        { name: "슬라이스", score: 9.5 },
-        { name: "네트", score: 9 },
-        { name: "파워", score: 7 },
-        { name: "멘탈", score: 8 },
-      ],
-      faq: [
-        {
-          question: "자베르의 '테니스 셰프' 별명은 어떻게 생겼나요?",
-          answer:
-            "경기 중 다양한 샷을 '요리하듯' 조합하는 플레이 스타일에서 비롯됐습니다. 본인도 이 별명을 긍정적으로 받아들이고 있습니다.",
-        },
-      ],
-    },
+      "튀니지의 WTA 선수입니다. 2022·2023년 윔블던과 2022년 US오픈에서 단식 준우승했고, 2022년 6월 27일 커리어 최고 2위에 올랐습니다. 2025년 윔블던 1회전 기권 뒤 투어를 쉬었고, 2026년 4월 20일 아들을 낳은 뒤 복귀 의사를 밝혔습니다.",
+    detailedProfile: {"oneLineSummary":"윔블던 2022·2023, US오픈 2022 준우승과 커리어 최고 2위를 기록한 튀니지 선수. 2026년 4월 출산 뒤 복귀 의사를 밝혔다.","whyNotable":"<p>온스 자베르(Ons Jabeur)는 튀니지의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/316847/ons-jabeur\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1994년 8월 28일 튀니지 크사르헬랄에서 태어났고, 키는 1.67m, 오른손잡이입니다.</p><ul><li>그랜드슬램 단식 결승 3회: 2022년 윔블던(엘레나 리바키나에게 패), 2022년 US오픈(이가 시비옹테크에게 패), 2023년 윔블던(마르케타 본드로우쇼바에게 패).</li><li>커리어 최고 단식 2위(2022년 6월 27일).</li><li>WTA 단식 우승 5회(WTA 프로필).</li><li>롤랑가로스 최고 성적은 2023·2024년 8강입니다(롤랑가로스 공식 선수 페이지).</li></ul><p><a href=\"https://www.wtatennis.com/news/4491038/jabeur-announces-birth-of-son-tiny-miracle-elyan\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 4월 21일 기사</a>에 따르면 동료 선수 투표로 정하는 WTA 스포츠맨십상(Karen Krantzcke Sportsmanship Award)을 세 번 받았습니다.</p><p>이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>이 페이지는 자베르의 기술을 점수로 평가하지 않습니다. 이번에 확인한 공식 자료(WTA 프로필과 2026년 기사)는 기술을 구체적으로 묘사하지 않아, 기존 페이지에 있던 ‘드롭샷 장인’ 같은 평가는 뺐습니다. 대신 공식 기록으로 확인되는 사실을 적습니다. 메이저 결승 세 번 가운데 두 번이 잔디 코트인 윔블던이었습니다.</p><h3>영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>잔디(윔블던)와 하드(US오픈) 결승에서 랠리 길이가 어떻게 다른가?</li><li>드롭샷이나 슬라이스로 템포를 바꾸는 장면이 세트마다 몇 번 나오는가? 직접 세어 보세요.</li><li>그렇게 템포를 바꾼 포인트에서 득점과 실점 중 어느 쪽이 많은가?</li></ul><p>동호회 경기에 옮긴다면, 드롭샷을 쓴 포인트의 득실을 따로 적어 보는 방법이 있습니다. 이는 기록 방법의 제안이며 선수 분석 결과가 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"자베르 주요 기록\" tabindex=\"0\"><table><caption>자베르 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2022년</th><td>6월 27일 커리어 최고 2위, 윔블던 준우승(리바키나), US오픈 준우승(시비옹테크)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2023년</th><td>윔블던 준우승(본드로우쇼바), 롤랑가로스 8강</td><td>WTA 프로필·롤랑가로스 선수 페이지</td></tr><tr><th scope=\"row\">2024년</th><td>롤랑가로스 8강</td><td>롤랑가로스 선수 페이지</td></tr><tr><th scope=\"row\">2025년</th><td>윔블던 1회전 도중 기권, 이후 투어 휴식. 11월 임신 발표</td><td>WTA 2026년 4월 기사</td></tr><tr><th scope=\"row\">2026년 4월 20일</th><td>아들 엘리안 출생</td><td>WTA 2026년 4월 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/316847/ons-jabeur\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.rolandgarros.com/en-us/players/23770-O.Jabeur\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>, <a href=\"https://www.wtatennis.com/news/4491038/jabeur-announces-birth-of-son-tiny-miracle-elyan\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 출산 소식 기사(2026년 4월 21일)</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p>","signatureMatch":{"title":"2023 윔블던 결승 vs 마르케타 본드로우쇼바","date":"2023년 7월","description":"WTA 공식 프로필은 자베르가 2023년 윔블던에서 세 번째 그랜드슬램 결승이자 두 번째 윔블던 결승에 올랐고, 본드로우쇼바에게 졌다고 적고 있습니다. 한 해 전 2022년 윔블던 결승에서는 엘레나 리바키나에게, 2022년 US오픈 결승에서는 이가 시비옹테크에게 졌습니다. 결승 점수는 이번에 공식 자료로 따로 확인하지 못해 적지 않았습니다. 영상을 볼 때는 자베르가 템포를 바꾼 포인트(드롭샷·슬라이스)의 득실을 직접 세어 보세요. 이 항목은 독자가 기록할 내용이며 이 페이지가 계산한 값이 아닙니다.","sourceUrl":"https://www.wtatennis.com/players/316847/ons-jabeur"},"fanAppeal":"<p>자베르가 메이저 결승에서 만난 선수들의 프로필도 함께 보세요: <a href=\"/players/elena-rybakina\">엘레나 리바키나</a>(2022 윔블던), <a href=\"/players/iga-swiatek\">이가 시비옹테크</a>(2022 US오픈), <a href=\"/players/marketa-vondrousova\">마르케타 본드로우쇼바</a>(2023 윔블던).</p><p><a href=\"https://www.wtatennis.com/news/4491038/jabeur-announces-birth-of-son-tiny-miracle-elyan\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>에 따르면 자베르는 아들의 탄생을 인스타그램에 알리며 “작은 기적, 평생의 사랑”이라고 썼습니다. 같은 기사에서 그는 “서두르고 싶지 않다. 하지만 투어로 돌아가 몇 년 더 경쟁하고 싶다”고 말했습니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일. 자베르는 출산 뒤 투어를 쉬고 있으며 현재 순위는 적지 않습니다.</strong></p><p><a href=\"https://www.wtatennis.com/news/4491038/jabeur-announces-birth-of-son-tiny-miracle-elyan\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 4월 21일 기사</a>에 따르면 자베르는 2025년 여름 윔블던 1회전 도중 기권한 뒤 투어를 떠났고, 거의 2년 가까이 부상을 안고 뛰었다고 기사는 적었습니다. 2025년 11월 투어 휴식 중 임신을 발표했고, 2026년 4월 20일 아들 엘리안을 낳았습니다. 복귀 의사는 밝혔지만 서두르지 않겠다고 했습니다.</p><p>2026년 12월 17일 확인한 <a href=\"https://www.wtatennis.com/players/316847/ons-jabeur\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 ‘비활동(Inactive)’으로 표시하고, <a href=\"https://www.rolandgarros.com/en-us/players/23770-O.Jabeur\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 현재 순위 칸은 비어 있습니다(‘-’). 복귀 날짜에 대한 공식 발표는 확인하지 못했습니다.</p>","faq":[{"question":"자베르는 은퇴했나요?","answer":"아닙니다. 2025년 윔블던 1회전 기권 뒤 투어를 쉬었고, 2025년 11월 임신을 발표해 2026년 4월 20일 아들을 낳았습니다. WTA 기사에서 투어 복귀 의사를 밝혔지만 복귀 날짜는 공식 발표되지 않았습니다."},{"question":"그랜드슬램 결승 성적은 어떻게 되나요?","answer":"단식 결승 3회, 모두 준우승입니다. 2022년 윔블던(엘레나 리바키나), 2022년 US오픈(이가 시비옹테크), 2023년 윔블던(마르케타 본드로우쇼바)입니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"WTA 공식 프로필 기준 2022년 6월 27일 기록한 단식 2위입니다."},{"question":"WTA 단식 우승은 몇 번인가요?","answer":"2026년 12월 확인한 WTA 공식 프로필은 단식 우승 5회로 표시합니다."}]},
+    careerStatus: "투어 휴식 중 (2025년 11월 임신 발표, 2026년 4월 출산)"
   },
   "zheng-qinwen": {
     name: "정친원",
@@ -222,27 +203,8 @@ export const NEW_30_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "2012·2013 호주 오픈 2연패 챔피언이자 전 세계 1위. 출산과 긴 공백 뒤에도 투어에 복귀한 여자 테니스의 베테랑입니다.",
-    detailedProfile: {
-      oneLineSummary: "출산 후 복귀에 성공한 2012·2013 호주 오픈 챔피언.",
-      playStyle:
-        "<p>공격적 베이스라이너. 백핸드 다운더라인이 주 무기이고, 랠리 중 상대 템포를 흐트리는 드롭샷을 자주 섞습니다.</p>",
-      hexagonStats: [
-        { name: "백핸드", score: 9.5 },
-        { name: "리턴", score: 9 },
-        { name: "멘탈", score: 9 },
-        { name: "포핸드", score: 8.5 },
-        { name: "수비", score: 8 },
-        { name: "서브", score: 8 },
-      ],
-      faq: [
-        {
-          question: "아자렌카의 복귀 스토리는?",
-          answer:
-            "2016년 출산 후 긴 부모 양육권 분쟁으로 1년 이상 투어를 이탈했지만, 2020 US 오픈 결승 진출로 다시 정상권 복귀를 알렸습니다.",
-        },
-      ],
-    },
+      "벨라루스의 WTA 선수입니다. 2012·2013 호주오픈 단식 우승, 2012년 1월 30일 첫 WTA 1위(통산 51주), 2012 런던 올림픽 단식 동메달·혼합복식 금메달을 기록했습니다. 2026년 12월 확인한 WTA 프로필에는 2026년 경기 기록이 없지만 은퇴 발표는 확인되지 않았습니다.",
+    detailedProfile: {"oneLineSummary":"2012·2013 호주오픈 단식 우승, WTA 1위 통산 51주, 2012 런던 올림픽 메달 2개를 남긴 벨라루스 선수.","whyNotable":"<p>빅토리아 아자렌카(Victoria Azarenka)는 벨라루스의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/312001/victoria-azarenka\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1989년 7월 31일 민스크에서 태어났고, 키는 1.83m, 오른손잡이입니다(롤랑가로스 공식 선수 페이지는 1.82m로 적습니다).</p><ul><li>2012년 호주오픈에서 첫 그랜드슬램 단식 우승을 했고, 2013년 호주오픈에서 타이틀을 지켰습니다.</li><li>2012년 1월 30일 처음 WTA 1위에 올랐고, 통산 51주 동안 1위를 지켰습니다.</li><li>2012년 런던 올림픽에서 단식 동메달, 막스 미르니와 혼합복식 금메달을 땄습니다.</li><li>혼합복식 그랜드슬램 2회: 2007년 US오픈(미르니), 2008년 롤랑가로스(밥 브라이언).</li><li>WTA 단식 우승 21회.</li></ul><p>위 내용은 모두 WTA 공식 프로필에 적힌 기록입니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>이 페이지는 아자렌카의 기술을 점수로 평가하지 않습니다. <a href=\"https://www.wtatennis.com/players/312001/victoria-azarenka\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>의 약력은 그가 가장 좋아하는 샷을 백핸드라고 적고 있습니다. 이는 본인이 밝힌 선호이며, 이 페이지가 기술을 비교·평가한 결과가 아닙니다.</p><h3>영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>백핸드 크로스 랠리에서 몇 번째 공에 다운더라인으로 방향을 바꾸는가?</li><li>리턴 뒤 첫 공을 베이스라인 안쪽에서 치는 장면이 몇 번인가?</li><li>세트마다 백핸드로 끝난 득점과 실점을 따로 세면 어느 쪽이 많은가?</li></ul><p>동호회 경기에 옮긴다면, 내가 가장 자신 있는 샷으로 끝난 득점과 실점을 따로 적어 보는 방법이 있습니다. 이는 기록 방법의 제안이며 선수 분석 결과가 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"아자렌카 주요 기록\" tabindex=\"0\"><table><caption>아자렌카 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2007년</th><td>US오픈 혼합복식 우승(막스 미르니)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2008년</th><td>롤랑가로스 혼합복식 우승(밥 브라이언)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2012년</th><td>호주오픈 단식 우승, 1월 30일 WTA 1위, 런던 올림픽 단식 동메달·혼합복식 금메달</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2013년</th><td>호주오픈 단식 우승(타이틀 방어), 롤랑가로스 4강</td><td>WTA 프로필·롤랑가로스 선수 페이지</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/312001/victoria-azarenka\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.rolandgarros.com/en-us/players/12595-v.azarenka\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다. WTA 프로필 경기 탭은 통산 640승 272패, 단식 우승 21회를 표시합니다.</p>","signatureMatch":{"title":"2013 호주오픈 우승(타이틀 방어)","date":"2013년 1월","description":"WTA 공식 프로필은 아자렌카가 2012년 호주오픈에서 첫 그랜드슬램 단식 우승을 하고, 2013년 같은 대회에서 타이틀을 지켜 두 번째 메이저 단식 우승을 했다고 적고 있습니다. 결승 상대와 점수는 이번에 공식 자료로 따로 확인하지 못해 적지 않았습니다. 영상을 볼 때는 리턴 게임에서 백핸드로 끝난 포인트 수를 직접 세어 보세요. 이 항목은 독자가 기록할 내용이며 이 페이지가 계산한 값이 아닙니다.","sourceUrl":"https://www.wtatennis.com/players/312001/victoria-azarenka"},"fanAppeal":"<p>아자렌카는 국가대표로도 기록을 남겼습니다. <a href=\"https://www.wtatennis.com/players/312001/victoria-azarenka\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 프로필</a>에 따르면 2012년 런던 올림픽에서 벨라루스에 메달 두 개(단식 동메달, 미르니와 혼합복식 금메달)를 안겼습니다.</p><p>2026년 1월 11일 <a href=\"https://www.wtatennis.com/news/4432399/sabalenka-wins-22nd-title-in-brisbane-passes-azarenka-for-third-among-active-players\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>는 <a href=\"/players/aryna-sabalenka\">아리나 사발렌카</a>가 브리즈번에서 통산 22번째 우승을 하며 ‘현역 선수 가운데’ 투어 우승 수에서 아자렌카를 넘어 3위가 됐다고 적었습니다. 같은 벨라루스 출신인 사발렌카의 프로필도 함께 보세요.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 17일.</strong></p><p>2026년 12월 17일 확인한 <a href=\"https://www.wtatennis.com/players/312001/victoria-azarenka\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에는 ‘비활동(Inactive)’ 표시가 있지만 설명은 없고, <a href=\"https://www.wtatennis.com/players/312001/victoria-azarenka/matches\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 프로필 경기 탭</a>은 2026년 경기 기록이 없다고 표시합니다. 2026년 1월 11일 <a href=\"https://www.wtatennis.com/news/4432399/sabalenka-wins-22nd-title-in-brisbane-passes-azarenka-for-third-among-active-players\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>는 아자렌카를 현역 선수 비교에 포함했습니다. 은퇴 발표는 공식 자료에서 찾지 못했으므로 이 페이지는 은퇴로 표시하지 않으며, 현재 순위도 적지 않습니다.</p>","faq":[{"question":"그랜드슬램 단식 우승은 몇 번인가요?","answer":"2회입니다. 2012년 호주오픈에서 처음 우승했고 2013년 호주오픈에서 타이틀을 지켰습니다. 혼합복식으로는 2007년 US오픈과 2008년 롤랑가로스에서 우승했습니다."},{"question":"세계 1위였던 기간은 얼마나 되나요?","answer":"WTA 공식 프로필에 따르면 2012년 1월 30일 처음 1위에 올랐고 통산 51주 동안 1위를 지켰습니다."},{"question":"올림픽 메달이 있나요?","answer":"2012년 런던 올림픽에서 단식 동메달과 막스 미르니와의 혼합복식 금메달을 땄습니다."},{"question":"아자렌카는 은퇴했나요?","answer":"공식 은퇴 발표는 찾지 못했습니다. 다만 2026년 12월 확인한 WTA 프로필에는 비활동(Inactive) 표시가 있고 2026년 경기 기록이 나오지 않습니다."}]},
   },
   "danielle-collins": {
     name: "다니엘 콜린스",
