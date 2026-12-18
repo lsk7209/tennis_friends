@@ -1911,6 +1911,66 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     aliases: ["페데리코 치나","페데리코 시나","Federico Cina","치나"],
     focus: "2026 롤랑가로스 첫 승과 넥스트 젠 ATP 파이널스 자격 등 공식 자료로 확인한 기록",
   },
+  "alex-ritschard": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "alibek-kachmazov": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "carlos-taberner": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "gabriel-diallo": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "harold-mayot": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "hugo-dellien": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "luca-van-assche": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "pedro-cachin": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "timofei-skatov": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "tomas-barrios": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
   "madison-keys": {
     title: "매디슨 키스 프로필 | 2025 호주오픈 우승·2017 US오픈 준우승·투어 11회 우승",
     description:
