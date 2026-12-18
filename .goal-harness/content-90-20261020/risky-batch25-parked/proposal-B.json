@@ -1,0 +1,729 @@
+{
+ "author": "Risky batch 25 ATP author B (executor)",
+ "createdAt": "2026-12-18T13:20:00+09:00",
+ "items": [
+  {
+   "route": "/players/henrique-rocha",
+   "readerQuestion": "엔히크 호샤는 어떤 선수이고, 공식 기록으로 확인되는 대표 성적은 무엇인가?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "henrique-rocha",
+     "field": "longBio",
+     "newValue": "포르투갈 포르투 출신의 오른손잡이 선수입니다. 2024년 무르시아에서 첫 ATP 챌린저 단식 우승을 거뒀고, 2024년 데이비스컵에서 카스페르 루드를 이겼으며, 2025년 롤랑가로스에서 예선을 통과해 3회전에 올랐습니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "henrique-rocha",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2025 롤랑가로스에 예선을 거쳐 3회전까지 오른 포르투갈 포르투 출신의 오른손잡이 선수.",
+      "whyNotable": "<p>엔히크 호샤(Henrique Rocha)는 포르투갈 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/47289-h.rocha\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 출생지를 포르투, 키를 1.80m, 오른손잡이로 적고 있습니다(2026년 12월 확인, 생년월일은 표기 없음).</p><p><a href=\"https://www.atptour.com/en/players/henrique-rocha/r0go/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2025년 5월 24일 갱신본)에 적힌 주요 기록은 다음과 같습니다.</p><ul><li>2023년 에스토릴에서 예선을 통과해 ATP 투어 데뷔</li><li>2024년 무르시아에서 첫 ATP 챌린저 단식 우승, 이 결과로 2024년 3월 200위 안 진입</li><li>2024년 데이비스컵 노르웨이전에서 당시 9위 카스페르 루드를 이김(바이오는 이를 커리어 최대 승리로 표기)</li><li>2025년 롤랑가로스에서 예선을 통과해 그랜드슬램 본선 데뷔</li></ul><p>같은 바이오는 커리어 최고 순위를 2025년 2월 155위로 적었습니다. 이 수치는 2025년 5월 갱신본 기준이며, 그 뒤 바뀌었을 수 있습니다. 이 페이지는 현재 순위를 적지 않습니다.</p>",
+      "playStyle": "<p>호샤의 경기에 대해 공식 자료에 남은 말은 주로 코치들의 평가입니다. <a href=\"https://www.atptour.com/en/news/rocha-challenger-2024-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 9월 4일 기사</a>에서 당시 코치 페드루 소자(Pedro Sousa)는 “그의 파워는 평범하지 않다(His power is not normal)”고 말했습니다. <a href=\"https://www.atptour.com/en/news/rocha-roland-garros-2025-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2025년 5월 31일 기사</a>에서는 코치 안드레 로페스(Andre Lopes)가 “샷이 정말 빠르고, 아주 세게 칠 수 있다”고 평가했습니다.</p><p>두 말은 각 코치의 개인 평가이며, 구속이나 통계로 확인된 수치가 아닙니다. 백핸드가 한 손인지 두 손인지는 이 페이지가 연 공식 자료에 적혀 있지 않습니다.</p><h3>관전 기록표 (편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"관전 기록표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 기록표</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">포인트 초반 3구</th><td>세 번째 타구 안에 포인트를 끝낸 횟수</td></tr><tr><th scope=\"row\">긴 랠리</th><td>9구 이상 랠리의 득실</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>위기에서 고른 첫 타구(강타·안전한 공)</td></tr></tbody></table></div><p>이 표는 기록 형식을 보여 주는 편집부 제안이며, 선수에 대한 분석 결과가 아닙니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"호샤 그랜드슬램 결과\" tabindex=\"0\"><table><caption>호샤 그랜드슬램 본선 결과(2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">확인한 최고 성적(본선)</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">롤랑가로스</th><td>2025년 3회전(예선 통과)</td><td>롤랑가로스 선수 페이지·ATP 2025년 5월 31일 기사</td></tr></tbody></table></div><p>ATP 기사에 따르면 2025년 롤랑가로스에서 그는 예선 마지막 라운드에서 뤼카 방 아슈를 이겼고, 본선 1회전에서 니콜로즈 바실라시빌리를 5세트 끝에, 2회전에서 그해 마이애미 우승자 야쿠프 멘시크를 두 세트를 먼저 내준 뒤 5세트 끝에 이겼습니다. 같은 기사는 그가 3회전에서 알렉산더 부블리크와 만난다고 전했습니다.</p><p>나머지 세 대회는 이 페이지가 확인한 공식 본선 대진표(2026년 윔블던, 2026년 US오픈)에 그의 이름이 없었고, 그 밖의 해 기록은 확인하지 못해 표에 넣지 않았습니다.</p><h3>성장 과정</h3><p>ATP 2024년 9월 기사에 따르면 그는 포르투 출신으로, 15세에 약 300km 떨어진 리스본으로 옮겨 포르투갈 테니스협회에서 훈련했습니다. ATP 바이오는 그와 누누 마르케스가 1978년 이후 ATP 챌린저 우승을 거둔 포르투갈 10대 선수 두 명이라고 적고 있습니다.</p>",
+      "signatureMatch": {
+       "title": "2025 롤랑가로스 2회전 vs 야쿠프 멘시크",
+       "date": "2025년 5월",
+       "description": "ATP 2025년 5월 31일 기사에 따르면 호샤는 이 경기에서 두 세트를 먼저 내준 뒤 5세트 끝에 그해 마이애미 우승자 야쿠프 멘시크를 이겼습니다. 예선을 거쳐 처음 나선 그랜드슬램 본선에서 3회전에 오른 승리입니다. 영상을 볼 때는 3세트 이후 호샤가 먼저 강하게 치는 공과 버티는 공을 어떻게 섞는지 직접 기록해 보세요. 이는 관찰 방법 제안이며 이 페이지가 분석한 결과가 아닙니다.",
+       "sourceUrl": "https://www.atptour.com/en/news/rocha-roland-garros-2025-feature"
+      },
+      "fanAppeal": "<p>호샤는 국가대항전에서 이름을 알린 선수입니다. ATP 바이오는 2024년 데이비스컵 노르웨이전에서 당시 9위 카스페르 루드를 이긴 경기를 그의 커리어 최대 승리로 적었습니다. 같은 바이오는 그가 2025년 롤랑가로스에서 1991년 롤랑가로스의 누누 마르케스 이후 그랜드슬램 경기에 나선 가장 어린 포르투갈 남자 선수가 됐다고 적고 있습니다.</p><p>2024년 ATP 챌린저 오스트라바에서는 파리아(Faria)와 짝을 이뤄 복식 우승도 거뒀습니다(ATP 바이오).</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><p><a href=\"https://www.rolandgarros.com/en-us/players/47289-h.rocha\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 선수 페이지</a>는 그가 2026년 롤랑가로스 예선 1회전(졸탄 피로시 상대)과 2회전(보르나 고요 상대)에 나섰다고 적고 있지만, 점수 표기가 깨져 있어 결과는 이 페이지에서 적지 않습니다. 2026년 <a href=\"https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">윔블던 본선 대진표</a>와 <a href=\"https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 본선 대진표</a>에는 그의 이름이 없습니다. 은퇴나 장기 공백을 알린 공식 발표는 찾지 못했습니다. 최근 순위는 ATP 공식 사이트에서 직접 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "엔히크 호샤는 어느 나라 선수인가요?",
+        "answer": "포르투갈 선수입니다. 롤랑가로스 공식 선수 페이지는 출생지를 포르투로 적고 있습니다. 포르투갈어 발음에 가깝게 ‘엔히크 호샤’로 표기했으며, 영문 표기는 Henrique Rocha입니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은 무엇인가요?",
+        "answer": "이 페이지가 확인한 공식 자료 기준으로 2025년 롤랑가로스 3회전입니다. 예선을 통과한 뒤 본선에서 니콜로즈 바실라시빌리와 야쿠프 멘시크를 이겼습니다."
+       },
+       {
+        "question": "커리어 최고 순위는 몇 위인가요?",
+        "answer": "ATP 공식 바이오(2025년 5월 24일 갱신본)는 2025년 2월 155위로 적고 있습니다. 이후 갱신된 공식 수치는 이 페이지에서 확인하지 못했으니 ATP 공식 사이트에서 최신 값을 확인하세요."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "henrique-rocha",
+     "field": "title",
+     "newValue": "엔히크 호샤(Henrique Rocha) 프로필 | 2025 롤랑가로스 3회전·데이비스컵 루드전 승리"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "henrique-rocha",
+     "field": "description",
+     "newValue": "포르투갈의 엔히크 호샤. 2025 롤랑가로스 예선 통과 후 3회전, 2024 무르시아 챌린저 우승, 2024 데이비스컵 카스페르 루드전 승리를 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "henrique-rocha",
+     "field": "aliases",
+     "newValue": [
+      "엔히크 호샤",
+      "헨리케 로샤",
+      "Henrique Rocha",
+      "호샤"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "henrique-rocha",
+     "field": "focus",
+     "newValue": "2025 롤랑가로스 3회전과 2024 데이비스컵 루드전 승리 등 공식 자료로 확인한 기록"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/henrique-rocha/r0go/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2023년 에스토릴 예선 통과로 ATP 투어 데뷔",
+      "2024년 무르시아 첫 챌린저 단식 우승, 2024년 3월 200위 진입",
+      "2024 데이비스컵 노르웨이전 9위 루드에게 승리(커리어 최대 승리)",
+      "2025 롤랑가로스 예선 통과로 그랜드슬램 본선 데뷔",
+      "커리어 최고 2025년 2월 155위",
+      "1991년 누누 마르케스 이후 그랜드슬램 경기에 나선 가장 어린 포르투갈 남자 선수",
+      "1978년 이후 챌린저 우승 포르투갈 10대 두 명(호샤, 마르케스)",
+      "2024 오스트라바 챌린저 복식 우승(파리아와)"
+     ],
+     "limitations": "2025년 5월 24일 갱신본. 이후 성적·순위, 생년월일, 키, 백핸드 유형은 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/47289-h.rocha",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 포르투, 키 1.80m, 오른손잡이",
+      "2025 롤랑가로스 3회전",
+      "2026 롤랑가로스 예선 1·2회전 상대(피로시, 고요)"
+     ],
+     "limitations": "생년월일·백핸드 없음. 2026 예선 점수 표기가 깨져 결과 미확인. 저장본(2026-12-01)."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/rocha-roland-garros-2025-feature",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "예선 최종전 방 아슈 승리, 1회전 바실라시빌리 5세트 승리, 2회전 멘시크에게 두 세트 뒤진 뒤 5세트 승리, 3회전 부블리크와 대결 예정",
+      "코치 안드레 로페스의 샷 속도 평가"
+     ],
+     "limitations": "3회전 경기 전 기사라 부블리크전 점수는 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/rocha-challenger-2024-feature",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "코치 페드루 소자 'His power is not normal'",
+      "포르투 출신, 15세에 리스본으로 이주해 포르투갈 테니스협회 훈련"
+     ],
+     "limitations": "경기력 수치 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 윔블던 본선 대진표에 이름 없음"
+     ],
+     "limitations": "예선 결과는 확인하지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 US오픈 본선 대진표에 이름 없음"
+     ],
+     "limitations": "예선 결과는 확인하지 않음."
+    }
+   ],
+   "removedClaims": [
+    "scheduled-20.ts 템플릿 문구 전체(검증되지 않은 주장으로 간주, 사용하지 않음)"
+   ],
+   "notes": "렌더: 정적 폴더 없음 → [slug]가 male.ts 스텁을 렌더(통합 담당자가 scheduled-20에서 시드 제거 후 male.ts 끝에 스텁 생성). hexagonStats 없음. careerStatus 미설정(은퇴·공백 공식 발표 없음). backhand: 공식 자료에 표기 없어 저장값 유지. plays Right-handed는 롤랑가로스 페이지와 일치. 생년월일은 공식 페이지에서 확인 못해 쓰지 않음. 그랜드슬램 표: 호주오픈·윔블던·US오픈은 2026년 윔블던·US오픈 본선 대진표에 이름 없음만 확인했고 2024·2025년 및 호주오픈 대진은 시간 제한으로 열지 못함 → 행 생략. 리뷰어는 2025·2026 호주오픈, 2025 윔블던(2025 윔블던 본선 대진표에는 이름 없음 확인), 2025 US오픈 본선 여부를 확인해 주길 바람. 2025 롤랑가로스 3회전 상대 부블리크전 결과는 열지 못해 쓰지 않음(3회전 탈락은 RG 페이지의 'third round' 표기 근거)."
+  },
+  {
+   "route": "/players/tseng-chun-hsin",
+   "readerQuestion": "쩡춘신은 주니어 1위 출신으로 성인 무대에서 어떤 기록을 남겼나?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "tseng-chun-hsin",
+     "field": "longBio",
+     "newValue": "대만 타이베이 출신의 오른손잡이 선수입니다. 2018년 롤랑가로스·윔블던 주니어 단식을 우승하고 주니어 세계 1위로 시즌을 마쳤으며, 성인 무대에서는 2022년 8월 커리어 최고 83위에 올랐습니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "tseng-chun-hsin",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2018년 롤랑가로스·윔블던 주니어 단식을 우승하고 그해 주니어 1위로 마친 대만 선수.",
+      "whyNotable": "<p>쩡춘신(Tseng Chun-hsin, 曾俊欣)은 대만(국제대회 표기 Chinese Taipei) 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/40467-ch.tseng\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 출생지를 타이베이, 키를 1.75m, 오른손잡이로 적고 있습니다(2026년 12월 확인).</p><p><a href=\"https://www.atptour.com/en/players/chun-hsin-tseng/t0ap/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2025년 8월 23일 갱신본)에 따르면 그는 2018년 주니어 세계 1위로 시즌을 마쳤습니다. 그해 롤랑가로스와 윔블던 주니어 단식에서 우승했고, 호주오픈 주니어 결승, US오픈 주니어 4강에 올랐습니다. 그해 주니어 그랜드슬램 단식 전적은 21승 2패입니다.</p><p>성인 무대에서는 2022년 6월 100위 안에 들었고, 같은 해 8월 커리어 최고 83위에 올랐습니다(ATP 바이오). 이 페이지는 현재 순위를 적지 않습니다.</p>",
+      "playStyle": "<p>이 페이지가 연 공식 자료에는 쩡춘신의 경기 방식을 수치로 설명한 내용이 없습니다. <a href=\"https://www.atptour.com/en/players/chun-hsin-tseng/t0ap/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>가 전하는 배경은 다음과 같습니다. 6세에 아버지와 테니스를 시작했고, 13세부터 17세까지 프랑스 무라토글루 아카데미에서 지냈으며, 이후 독일에서 벤야민 에브라힘자데 코치와 훈련했습니다.</p><p>백핸드가 한 손인지 두 손인지는 공식 자료에서 확인하지 못했습니다. 경기를 직접 볼 때 아래 기록표로 패턴을 적어 보세요.</p><h3>관전 기록표 (편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"관전 기록표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 기록표</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">포인트 초반 3구</th><td>세 번째 타구 안에 포인트를 끝낸 횟수</td></tr><tr><th scope=\"row\">긴 랠리</th><td>9구 이상 랠리의 득실</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>위기에서 고른 첫 타구(강타·안전한 공)</td></tr></tbody></table></div><p>이 표는 기록 형식을 보여 주는 편집부 제안이며, 선수에 대한 분석 결과가 아닙니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"쩡춘신 그랜드슬램 결과\" tabindex=\"0\"><table><caption>쩡춘신 그랜드슬램 본선 결과(2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">확인한 최고 성적(본선)</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2022년 본선 데뷔(와일드카드)</td><td>ATP 바이오</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2022년 1회전(주앙 소자 상대)</td><td>롤랑가로스 선수 페이지·경기 페이지</td></tr><tr><th scope=\"row\">윔블던</th><td>2025년 1회전(알렉산다르 부키치에게 패)</td><td>윔블던 2025 본선 대진표</td></tr></tbody></table></div><p>호주오픈 2022년 경기 결과와 US오픈 본선 기록은 이 페이지가 연 공식 자료에서 확인하지 못해 적지 않았습니다. 롤랑가로스 선수 페이지는 2026년 예선 1회전에서 다비드 고팽에게 진 기록을 보여 줍니다.</p><h3>챌린저와 투어 기록</h3><ul><li>2021년 마이아-2 챌린저에서 첫 챌린저 우승(ATP 바이오)</li><li>2022년 로스카보스에서 ATP 투어 첫 승, 그해 넥스트 젠 ATP 파이널스 출전 자격 획득(ATP 바이오)</li><li>2024년 우마그에서 럭키 루저로 8강, 전 우승자 파비오 포니니를 이김(ATP 바이오)</li><li>2024년 비첸차 챌린저 우승, 2025년 같은 대회 타이틀 방어(ATP 바이오)</li><li>2025년 리우데자네이루에서 예선 통과 뒤 당시 28위 알레한드로 타빌로를 이김, 바이오는 이를 커리어 최대 승리로 표기</li></ul>",
+      "signatureMatch": {
+       "title": "2018 윔블던 주니어 단식 우승",
+       "date": "2018년 7월",
+       "description": "ATP 공식 바이오에 따르면 쩡춘신은 2018년 롤랑가로스와 윔블던 주니어 단식을 연달아 우승했고, 그해를 주니어 세계 1위로 마쳤습니다. 결승 점수는 이 페이지가 연 자료에 없어 적지 않았습니다.",
+       "sourceUrl": "https://www.atptour.com/en/players/chun-hsin-tseng/t0ap/bio"
+      },
+      "fanAppeal": "<p>ATP 바이오는 그가 투어 대회 첫 승을 거두기 전 이미 대만 대표로 데이비스컵에서 투어 레벨 단식 5승을 거뒀다고 적고 있습니다. 한국과 같은 아시아 무대에서 자주 만나는 선수라 국내 팬에게도 익숙한 이름입니다.</p><p>이 페이지와 같은 선수를 가리키는 다른 주소가 사이트에 있을 수 있습니다. 표기는 ‘쩡춘신’으로 통일했습니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><p><a href=\"https://www.rolandgarros.com/en-us/players/40467-ch.tseng\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 선수 페이지</a>에 따르면 2026년 롤랑가로스에서는 예선 1회전에서 다비드 고팽에게 졌습니다. 2026년 윔블던과 US오픈 본선 대진표에는 그의 이름이 없습니다. 은퇴나 장기 공백을 알린 공식 발표는 찾지 못했습니다. 최근 순위는 ATP 공식 사이트에서 직접 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "쩡춘신과 청춘신, 같은 선수인가요?",
+        "answer": "네. 영문 표기는 Tseng Chun-hsin이며 국내에서 여러 한글 표기가 쓰입니다. 이 페이지는 ‘쩡춘신’으로 통일했습니다."
+       },
+       {
+        "question": "주니어 시절 성적은 어땠나요?",
+        "answer": "ATP 공식 바이오에 따르면 2018년 롤랑가로스와 윔블던 주니어 단식을 우승했고, 호주오픈 주니어 결승과 US오픈 주니어 4강에 올라 그해를 주니어 세계 1위로 마쳤습니다."
+       },
+       {
+        "question": "커리어 최고 순위는 몇 위인가요?",
+        "answer": "ATP 공식 바이오는 2022년 8월 83위로 적고 있습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "tseng-chun-hsin",
+     "field": "title",
+     "newValue": "쩡춘신(Tseng Chun-hsin) 프로필 | 2018 주니어 롤랑가로스·윔블던 우승, 커리어 최고 83위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "tseng-chun-hsin",
+     "field": "description",
+     "newValue": "대만의 쩡춘신. 2018년 롤랑가로스·윔블던 주니어 단식 우승과 주니어 1위, 2022년 8월 커리어 최고 83위 등 공식 자료로 확인한 기록을 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "tseng-chun-hsin",
+     "field": "aliases",
+     "newValue": [
+      "쩡춘신",
+      "청춘신",
+      "Tseng Chun-hsin",
+      "Chun-Hsin Tseng",
+      "曾俊欣"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "tseng-chun-hsin",
+     "field": "focus",
+     "newValue": "2018 주니어 그랜드슬램 2관왕과 성인 무대 챌린저·투어 기록"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/chun-hsin-tseng/t0ap/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2018 주니어 1위, 롤랑가로스·윔블던 주니어 우승, 호주오픈 주니어 결승, US오픈 주니어 4강, 주니어 그랜드슬램 21승 2패",
+      "2022년 6월 100위 진입, 8월 커리어 최고 83위, 넥스트 젠 ATP 파이널스 자격",
+      "2022 호주오픈 와일드카드 그랜드슬램 데뷔, 로스카보스 투어 첫 승",
+      "데이비스컵 투어 레벨 5승",
+      "2021 마이아-2 첫 챌린저 우승",
+      "2024 우마그 럭키 루저 8강, 포니니 승리",
+      "2024 비첸차 우승, 2025 타이틀 방어",
+      "2025 리우 예선 통과 후 28위 타빌로 승리(커리어 최대 승리)",
+      "6세 아버지와 시작, 13~17세 무라토글루 아카데미, 독일 에브라힘자데 코치"
+     ],
+     "limitations": "2025년 8월 23일 갱신본. 생년월일·키·백핸드 없음. 2022 호주오픈 결과 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/40467-ch.tseng",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 타이베이, 키 1.75m, 오른손잡이",
+      "2022 롤랑가로스 본선 1회전",
+      "2026 롤랑가로스 예선 1회전 고팽에게 패"
+     ],
+     "limitations": "생년월일·백핸드 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/matches/2022/SM098",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2022 롤랑가로스 1회전 상대 주앙 소자"
+     ],
+     "limitations": "검색 결과 제목으로 확인, 점수는 본문 미확인."
+    },
+    {
+     "official": true,
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2025_MS_draw.pdf",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2025 윔블던 1회전 부키치에게 패"
+     ],
+     "limitations": "점수는 대진표 요약에서 확인 못함."
+    },
+    {
+     "official": true,
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 윔블던 본선 대진표에 이름 없음"
+     ],
+     "limitations": "예선 미확인."
+    },
+    {
+     "official": true,
+     "url": "https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 US오픈 본선 대진표에 이름 없음"
+     ],
+     "limitations": "예선 미확인."
+    }
+   ],
+   "removedClaims": [
+    "scheduled-20.ts 템플릿 문구 전체"
+   ],
+   "notes": "렌더: male.ts 스텁. 중복 슬러그 chun-hsin-tseng이 존재함(건드리지 않음, 링크하지 않음) — 통합 담당자가 둘 중 하나로 정리하길 권함. fanAppeal의 '다른 주소' 문장은 중복 슬러그를 염두에 둔 것이므로 정리 후 삭제해도 됨. 그랜드슬램 표: US오픈 본선 기록(2022 등)과 2022 호주오픈 결과는 시간 제한으로 열지 못해 생략 — 리뷰어 확인 필요. 2018 주니어 결승 날짜는 '2018년 7월'로 일반화(윔블던 기간). backhand 공식 표기 없음 → 저장값 유지. careerStatus 미설정."
+  },
+  {
+   "route": "/players/terence-atmane",
+   "readerQuestion": "테랑스 아트만은 어떤 선수이고, 2025 신시내티 4강 이후 기록은 어떤가?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "terence-atmane",
+     "field": "longBio",
+     "newValue": "2002년 1월 9일생 프랑스의 왼손잡이 선수입니다. 2025년 신시내티 마스터스에서 예선을 거쳐 4강에 올랐고, 2026년 4월 커리어 최고 41위를 기록했습니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "terence-atmane",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2025 신시내티 마스터스에서 예선을 거쳐 4강에 오른 프랑스의 왼손잡이 선수.",
+      "whyNotable": "<p>테랑스 아트만(Terence Atmane)은 프랑스 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/43979-t.atmane\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 2002년 1월 9일생, 출생지 생마르탱불로뉴, 키 1.93m, 왼손잡이로 적고 있습니다(2026년 12월 확인).</p><p>가장 큰 결과는 2025년 8월 신시내티 마스터스 1000입니다. <a href=\"https://www.atptour.com/en/news/atmane-five-things-to-know-august-2025\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2025년 8월 15일 기사</a>에 따르면 그는 예선을 통과해 당시 세계 4위 테일러 프리츠와 9위 홀게르 루네를 이기고 4강에 올라 야닉 시너와 만났습니다. 같은 기사는 그가 이 대회 전까지 투어 대회 3회전을 넘은 적도, 톱10 선수를 이긴 적도 없었다고 적었습니다.</p><p><a href=\"https://www.atptour.com/en/players/terence-atmane/a0gc/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 28일 갱신본)는 2026년 마이애미 마스터스 1000에서 당시 8위 펠릭스 오제알리아심을 이긴 뒤 2026년 4월 커리어 최고 41위에 올랐다고 적고 있습니다. 이 페이지는 현재 순위를 적지 않습니다.</p>",
+      "playStyle": "<p><a href=\"https://www.atptour.com/en/news/atmane-roland-garros-2025-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2025년 5월 26일 기사</a>의 필자 그랜트 톰슨은 아트만의 경기를 “자유분방하고 위험을 감수하는, 고위험 고수익 스타일”이라고 표현했습니다. 아트만 본인은 같은 기사에서 “나는 보통 선수보다 감정적이다. 생각을 더 많이 하기 때문”이라고 말했습니다.</p><p>이 설명은 기사 필자와 선수 본인의 말이며 통계로 확인된 평가가 아닙니다. 백핸드 유형은 공식 자료에서 확인하지 못했습니다.</p><h3>관전 기록표 (편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"관전 기록표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 기록표</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">포인트 초반 3구</th><td>세 번째 타구 안에 포인트를 끝낸 횟수</td></tr><tr><th scope=\"row\">긴 랠리</th><td>9구 이상 랠리의 득실</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>위기에서 고른 첫 타구(강타·안전한 공)</td></tr></tbody></table></div><p>이 표는 기록 형식을 보여 주는 편집부 제안이며, 선수에 대한 분석 결과가 아닙니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"아트만 그랜드슬램 결과\" tabindex=\"0\"><table><caption>아트만 그랜드슬램 본선 결과(2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">확인한 최고 성적(본선)</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2024년 1회전(예선 통과, 다닐 메드베데프에게 한 세트를 따냄)</td><td>ATP 바이오</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전(2024·2025·2026년)</td><td>롤랑가로스 선수 페이지</td></tr><tr><th scope=\"row\">윔블던</th><td>2026년 1회전(프랜시스 티아포에게 7-6(6) 6-1 4-6 6-4로 패)</td><td>윔블던 2026 본선 대진표</td></tr><tr><th scope=\"row\">US오픈</th><td>2026년 1회전(하우메 무나르 상대)</td><td>US오픈 2026 본선 대진표</td></tr></tbody></table></div><p>위 표는 이 페이지가 연 공식 자료에서 확인한 본선 결과만 담았습니다. 2025·2026년 호주오픈, 2025년 윔블던·US오픈 본선 결과는 확인하지 못해 넣지 않았습니다.</p><h3>챌린저 기록</h3><p><a href=\"https://www.atptour.com/en/news/atmane-five-things-to-know-august-2025\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2025년 8월 기사</a>는 그가 커리어 통산 챌린저 단식 4회 우승을 거뒀고, 그중 두 번은 2025년 부산과 광저우 하드코트 대회였다고 적고 있습니다. ATP 바이오는 2023년 9월 장자강과 광저우 챌린저 우승도 적고 있습니다.</p>",
+      "signatureMatch": {
+       "title": "2025 신시내티 8강 vs 홀게르 루네",
+       "date": "2025년 8월",
+       "description": "ATP 기사에 따르면 아트만은 예선을 통과해 출전한 2025년 신시내티 마스터스 1000에서 당시 4위 테일러 프리츠와 9위 홀게르 루네를 이기고 4강에 올랐습니다. 이 대회 전에는 투어 대회 3회전을 넘은 적이 없었습니다. 점수는 이 페이지가 연 자료에 없어 적지 않았습니다.",
+       "sourceUrl": "https://www.atptour.com/en/news/atmane-five-things-to-know-august-2025"
+      },
+      "fanAppeal": "<p>코트 밖 이야기도 많습니다. <a href=\"https://www.atptour.com/en/news/atmane-five-things-to-know-august-2025\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>에 따르면 그의 별명은 ‘마법사(The Magician)’이고 카드 마술을 연습합니다. 2007년부터 포켓몬 카드를 모아 왔고, 고양이 세 마리를 키웁니다. 7세에 비디오게임 버추어 테니스와 Wii 스포츠를 하다 테니스를 시작했고, 우상은 페르난도 곤살레스라고 합니다.</p><p>한국 팬에게는 부산 챌린저 우승(2025년, ATP 기사)이 접점입니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><p>2026년 4월 마이애미에서 오제알리아심을 이기고 커리어 최고 41위에 올랐습니다(ATP 바이오). 그랜드슬램에서는 2026년 롤랑가로스, 윔블던, US오픈 모두 1회전에서 대회를 마쳤습니다(각 대회 공식 자료). 은퇴나 장기 공백을 알린 공식 발표는 찾지 못했습니다. 최근 순위는 ATP 공식 사이트에서 직접 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "아트만은 왼손잡이인가요?",
+        "answer": "네. 롤랑가로스 공식 선수 페이지는 왼손잡이로 적고 있고, ATP 기사도 그를 ‘the lefty’라고 부릅니다."
+       },
+       {
+        "question": "가장 큰 성적은 무엇인가요?",
+        "answer": "2025년 신시내티 마스터스 1000 4강입니다. 예선을 통과해 출전했고, 당시 4위 테일러 프리츠와 9위 홀게르 루네를 이겼습니다."
+       },
+       {
+        "question": "커리어 최고 순위는 몇 위인가요?",
+        "answer": "ATP 공식 바이오(2026년 8월 28일 갱신본)는 2026년 4월 41위로 적고 있습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "terence-atmane",
+     "field": "title",
+     "newValue": "테랑스 아트만(Terence Atmane) 프로필 | 2025 신시내티 4강·커리어 최고 41위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "terence-atmane",
+     "field": "description",
+     "newValue": "프랑스의 왼손잡이 테랑스 아트만. 2025 신시내티 마스터스 예선 통과 후 4강, 2026년 4월 커리어 최고 41위, 그랜드슬램 본선 결과를 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "terence-atmane",
+     "field": "aliases",
+     "newValue": [
+      "테랑스 아트만",
+      "테렌스 아트만",
+      "Terence Atmane",
+      "아트만"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "terence-atmane",
+     "field": "focus",
+     "newValue": "2025 신시내티 4강과 2026년 커리어 최고 41위 등 공식 자료로 확인한 기록"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/43979-t.atmane",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2002년 1월 9일생, 출생지 생마르탱불로뉴, 키 1.93m, 왼손잡이",
+      "롤랑가로스 2024·2025·2026 본선 1회전"
+     ],
+     "limitations": "백핸드 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/terence-atmane/a0gc/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 마이애미 8위 오제알리아심 승리 뒤 2026년 4월 커리어 최고 41위",
+      "2024 호주오픈 예선 통과 그랜드슬램 데뷔, 1회전 메드베데프에게 한 세트",
+      "2023년 9월 장자강·광저우 챌린저 우승"
+     ],
+     "limitations": "2026년 8월 28일 갱신본. 2024 호주오픈 경기 점수 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/atmane-five-things-to-know-august-2025",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2025 신시내티 예선 통과 4강, 4위 프리츠·9위 루네 승리, 시너와 대결 예정",
+      "대회 전 투어 3회전 이상·톱10 승리 없음",
+      "통산 챌린저 4회 우승, 2025 부산·광저우",
+      "왼손잡이(the lefty)",
+      "별명 The Magician, 카드 마술, 포켓몬 카드(2007년부터), 고양이 세 마리, 7세에 버추어 테니스·Wii 스포츠로 시작, 우상 페르난도 곤살레스"
+     ],
+     "limitations": "경기 점수, 4강 결과는 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/atmane-roland-garros-2025-feature",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "필자 그랜트 톰슨의 'free-spirited, high-risk, high-reward style' 표현",
+      "아트만 'I'm more emotional than the usual guy because I'm thinking more.'"
+     ],
+     "limitations": "대회 전 기사라 2025 롤랑가로스 결과는 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 윔블던 1회전 티아포에게 7-6(6) 6-1 4-6 6-4 패"
+     ],
+     "limitations": "저장본(2026-12-17)."
+    },
+    {
+     "official": true,
+     "url": "https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 US오픈 1회전 하우메 무나르 상대, 2회전 진출 못함"
+     ],
+     "limitations": "점수 표기 없음. 상대는 대진 위치로 판단."
+    }
+   ],
+   "removedClaims": [
+    "scheduled-20.ts 템플릿 문구 전체"
+   ],
+   "notes": "렌더: male.ts 스텁. plays Left-handed 저장값은 롤랑가로스 페이지와 일치. backhand 공식 표기 없음 → 저장값 유지. 그랜드슬램 표는 확인된 본선 결과만: 2025 호주오픈·윔블던·US오픈과 2026 호주오픈은 시간 제한으로 열지 못함(2025 윔블던 본선 대진표에는 이름 없음 확인). 특히 2025 US오픈(신시내티 4강 직후)에서 1회전보다 나은 성적이 있었다면 US오픈 행을 고쳐야 함 — 리뷰어 확인 필요. signatureMatch 제목은 8강(루네전)으로, 날짜는 월 단위. careerStatus 미설정."
+  },
+  {
+   "route": "/players/emilio-nava",
+   "readerQuestion": "에밀리오 나바는 어떤 배경의 선수이고, 공식 기록으로 확인되는 성적은 무엇인가?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "emilio-nava",
+     "field": "longBio",
+     "newValue": "미국 캘리포니아 출신 선수입니다. 2019년 호주오픈·US오픈 주니어 단식 결승에 올랐고, 2025년 챌린저 여러 대회 우승을 거쳐 2026년 3월 커리어 최고 74위를 기록했습니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "emilio-nava",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2019 호주오픈·US오픈 주니어 단식 결승에 올랐고 2026년 3월 커리어 최고 74위를 기록한 미국 선수.",
+      "whyNotable": "<p>에밀리오 나바(Emilio Nava)는 미국 캘리포니아 출신 선수입니다. <a href=\"https://www.atptour.com/en/news/nava-roland-garros-2025-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2025년 5월 28일 기사</a>에 따르면 어머니 소치틀(Xochitl)은 테니스, 아버지 에두아르도(Eduardo)는 육상 종목 올림픽 출전 선수이고, 사촌은 전 100위권 선수 에르네스토 에스코베도입니다.</p><p><a href=\"https://www.atptour.com/en/players/emilio-nava/n0am/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 5월 23일 갱신본)의 주요 기록입니다.</p><ul><li>주니어 시절 2019년 호주오픈과 US오픈 남자 주니어 단식 결승 진출</li><li>2022년 8월 200위, 2025년 9월 100위 안 진입</li><li>2025년 로스카보스에서 첫 ATP 투어 8강(2회전에서 매치 포인트 4개를 막음)</li><li>2025년 아순시온·콘셉시온·사라소타 챌린저 우승</li><li>2026년 3월 산티아고 8강 뒤 커리어 최고 74위</li><li>2026년 마드리드 마스터스 1000에서 매치 포인트 3개를 막고 당시 17위 발랑탱 바셰로를 이김(바이오는 이를 커리어 최대 승리로 표기)</li></ul><p>이 페이지는 현재 순위를 적지 않습니다.</p>",
+      "playStyle": "<p>상대 선수의 말이 남아 있습니다. <a href=\"https://www.atptour.com/en/news/nava-roland-garros-2025-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2025년 5월 28일 기사</a>에서 홀게르 루네는 나바를 “매우 폭발적이고 매우 적극적인 선수”라고 했고, “많은 샷을 크게 치려 한다”고 말했습니다. <a href=\"https://www.rolandgarros.com/en-us/article/2026-edition-the-slow-burn-of-emilio-nava\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 2026년 5월 19일 기사</a>에서 나바 본인은 “감정을 담아 치는 걸 좋아하지만 감정적으로 치지는 않으려 한다”고 말했습니다.</p><p>이 표현들은 상대 선수와 본인의 말이며, 구속 같은 수치로 확인된 내용이 아닙니다. 백핸드 유형은 공식 자료에서 확인하지 못했습니다.</p><h3>관전 기록표 (편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"관전 기록표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 기록표</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">포인트 초반 3구</th><td>세 번째 타구 안에 포인트를 끝낸 횟수</td></tr><tr><th scope=\"row\">긴 랠리</th><td>9구 이상 랠리의 득실</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>위기에서 고른 첫 타구(강타·안전한 공)</td></tr></tbody></table></div><p>이 표는 기록 형식을 보여 주는 편집부 제안이며, 선수에 대한 분석 결과가 아닙니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"나바 그랜드슬램 결과\" tabindex=\"0\"><table><caption>나바 그랜드슬램 본선 결과(2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">확인한 최고 성적(본선)</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2026년 2회전(본선 1승)</td><td>ATP 바이오·호주오픈 3회전 진출자 기사</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2025년 2회전(1회전 승리, 2회전 상대 홀게르 루네)</td><td>ATP 바이오·ATP 2025년 5월 28일 기사</td></tr><tr><th scope=\"row\">윔블던</th><td>2026년 1회전(이그나시오 부세에게 7-6(3) 3-6 7-5 6-0으로 패)</td><td>윔블던 2026 본선 대진표</td></tr><tr><th scope=\"row\">US오픈</th><td>2022년 2회전(1회전 승리), 2021년 와일드카드로 본선 데뷔</td><td>ATP 바이오</td></tr></tbody></table></div><p>호주오픈 2026년 행은 ATP 바이오의 ‘본선 승리’ 기록과, <a href=\"https://ausopen.com/articles/news/numbers-32-players-remaining-ao-2026\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 기사</a>의 3회전 진출자 32명 명단에 그가 없다는 점을 함께 근거로 했습니다. 2025년 롤랑가로스 2회전 경기의 점수, 2025년 US오픈 본선 결과는 이 페이지가 연 공식 자료에서 확인하지 못했습니다.</p><h3>훈련 배경</h3><p>ATP 바이오에 따르면 그는 2023년 말까지 약 4년 동안 스페인 비예나의 후안 카를로스 페레로 아카데미(Equelite)에서 훈련했습니다.</p>",
+      "signatureMatch": {
+       "title": "2026 마드리드 vs 발랑탱 바셰로",
+       "date": "2026년 4~5월(마드리드 마스터스 1000)",
+       "description": "ATP 공식 바이오에 따르면 나바는 2026년 마드리드 마스터스 1000에서 매치 포인트 3개를 막고 당시 17위 발랑탱 바셰로를 이겼고, 바이오는 이를 커리어 최대 승리로 적었습니다. 점수와 라운드는 이 페이지가 연 자료에 없어 적지 않았습니다.",
+       "sourceUrl": "https://www.atptour.com/en/players/emilio-nava/n0am/bio"
+      },
+      "fanAppeal": "<p>나바는 테니스 가족 이야기로 자주 소개됩니다. 부모가 모두 올림픽 출전 선수이고 사촌도 투어 선수였습니다(ATP 2025년 5월 기사). <a href=\"https://www.rolandgarros.com/en-us/article/2026-edition-the-slow-burn-of-emilio-nava\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 2026년 기사</a>는 그가 2019년 17세에 주니어 세계 5위에 올랐다고 적고 있습니다.</p><p>ATP 바이오는 2025년 챌린저에서 19연승을 기록했다고 적고 있습니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><p>2026년에는 3월 커리어 최고 74위(ATP 바이오), 마드리드에서 바셰로전 승리가 있었습니다. <a href=\"https://www.rolandgarros.com/en-us/article/2026-edition-the-slow-burn-of-emilio-nava\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 2026년 5월 19일 기사</a>에 따르면 그는 2026년 롤랑가로스 예선 1회전에서 부윈차오커터를 7-6(4), 7-6(3)으로 이겼습니다. 2026년 윔블던에서는 1회전에서 이그나시오 부세에게 졌고, 2026년 US오픈 본선 대진표에는 이름이 없습니다. 은퇴나 장기 공백을 알린 공식 발표는 찾지 못했습니다. 최근 순위는 ATP 공식 사이트에서 직접 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "나바의 부모도 선수였나요?",
+        "answer": "ATP 2025년 5월 기사에 따르면 어머니 소치틀은 테니스, 아버지 에두아르도는 육상 종목에서 올림픽에 출전했습니다."
+       },
+       {
+        "question": "주니어 시절 성적은 어땠나요?",
+        "answer": "ATP 공식 바이오에 따르면 2019년 호주오픈과 US오픈 주니어 단식에서 결승에 올랐습니다. 롤랑가로스 기사는 2019년 주니어 세계 5위까지 올랐다고 적고 있습니다."
+       },
+       {
+        "question": "커리어 최고 순위는 몇 위인가요?",
+        "answer": "ATP 공식 바이오(2026년 5월 23일 갱신본)는 2026년 3월 74위로 적고 있습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "emilio-nava",
+     "field": "title",
+     "newValue": "에밀리오 나바(Emilio Nava) 프로필 | 2019 주니어 그랜드슬램 결승·커리어 최고 74위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "emilio-nava",
+     "field": "description",
+     "newValue": "미국의 에밀리오 나바. 2019 호주오픈·US오픈 주니어 결승, 2025 챌린저 우승, 2026년 3월 커리어 최고 74위와 그랜드슬램 본선 결과를 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "emilio-nava",
+     "field": "aliases",
+     "newValue": [
+      "에밀리오 나바",
+      "Emilio Nava",
+      "나바"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "emilio-nava",
+     "field": "focus",
+     "newValue": "올림픽 선수 부모를 둔 미국 선수의 주니어·챌린저·투어 기록"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/emilio-nava/n0am/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2019 호주오픈·US오픈 주니어 단식 결승",
+      "2022년 8월 200위, 2025년 9월 100위 진입",
+      "2025 로스카보스 첫 투어 8강, 2회전 매치 포인트 4개 막음",
+      "2025 아순시온·콘셉시온·사라소타 챌린저 우승, 챌린저 19연승",
+      "2026년 3월 산티아고 8강 뒤 커리어 최고 74위",
+      "2026 마드리드 매치 포인트 3개 막고 17위 바셰로 승리(커리어 최대 승리)",
+      "2021 US오픈 와일드카드 데뷔, 2022 US오픈 1회전 승리, 2025 롤랑가로스·2026 호주오픈 본선 승리",
+      "페레로 아카데미 약 4년(2023년 말까지)"
+     ],
+     "limitations": "2026년 5월 23일 갱신본. 생년월일·키·플레이 손·백핸드 없음. 경기 점수 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/nava-roland-garros-2025-feature",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "캘리포니아 출신, 부모 모두 올림픽 출전(어머니 테니스, 아버지 육상), 사촌 에스코베도",
+      "2025 롤랑가로스 2회전에서 루네와 대결",
+      "루네 발언 'very explosive player, very aggressive player', 'He wants to go big on a lot of shots.'"
+     ],
+     "limitations": "2회전 경기 전 기사라 루네전 결과는 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/article/2026-edition-the-slow-burn-of-emilio-nava",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 롤랑가로스 예선 1회전 부윈차오커터에게 7-6(4) 7-6(3) 승리",
+      "2019년 17세 주니어 5위",
+      "나바 'I like playing with emotion, but then I try not to play emotional'"
+     ],
+     "limitations": "예선 이후 결과는 없음."
+    },
+    {
+     "official": true,
+     "url": "https://ausopen.com/articles/news/numbers-32-players-remaining-ao-2026",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 호주오픈 3회전 진출자 32명 명단에 나바 없음(→ 2회전 탈락 판단 근거)"
+     ],
+     "limitations": "나바를 직접 언급하지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 윔블던 1회전 부세에게 7-6(3) 3-6 7-5 6-0 패"
+     ],
+     "limitations": "저장본(2026-12-17)."
+    },
+    {
+     "official": true,
+     "url": "https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 US오픈 본선 대진표에 이름 없음"
+     ],
+     "limitations": "예선 미확인."
+    }
+   ],
+   "removedClaims": [
+    "scheduled-20.ts 템플릿 문구 전체"
+   ],
+   "notes": "렌더: male.ts 스텁. plays: 공식 자료에서 손잡이 확인 못함 → 저장값(Right-handed) 유지, 리뷰어 확인 필요. backhand 저장값 유지. 2025 롤랑가로스 2회전 루네전 결과는 열지 못함: 루네가 이겼다면 표가 맞고, 나바가 이겼다면 최고 성적이 3회전 이상이 되므로 리뷰어가 rolandgarros.com 2025 경기 페이지로 확인해야 함(표에는 '2회전'으로만 적음). 2025 US오픈 본선 결과 미확인. 2026 마드리드 날짜는 대회 기간으로 넓게 적음. ATP 뉴스 제목에 '2025년 네 번째 챌린저 우승(비야마리아)'이 보였으나 본문을 열지 않아 쓰지 않음. careerStatus 미설정."
+  },
+  {
+   "route": "/players/federico-cina",
+   "readerQuestion": "페데리코 치나는 어떤 선수이고, 2026년에 어떤 기록을 남겼나?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "federico-cina",
+     "field": "longBio",
+     "newValue": "이탈리아 팔레르모 출신의 오른손잡이 선수입니다. 2025년 마이애미에서 투어 데뷔승을 거뒀고, 2026년 푸네 챌린저 우승과 롤랑가로스 본선 첫 승을 거쳐 2026년 11월 커리어 최고 135위에 올랐습니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "federico-cina",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2026 롤랑가로스에서 예선을 거쳐 그랜드슬램 첫 승을 거두고 넥스트 젠 ATP 파이널스 자격을 얻은 이탈리아 선수.",
+      "whyNotable": "<p>페데리코 치나(Federico Cina)는 이탈리아 팔레르모 출신 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/49347-f.cina\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.85m, 오른손잡이로 적고 있습니다(2026년 12월 확인, 생년월일 표기 없음). 코치는 아버지 프란체스코로, 전 WTA 7위 로베르타 빈치를 지도했던 전직 선수입니다(<a href=\"https://www.atptour.com/en/players/federico-cina/c0nb/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>).</p><p>ATP 바이오(2026년 8월 29일 갱신본)의 주요 기록입니다.</p><ul><li>2024년 1월 주니어 세계 4위, 2024년 롤랑가로스 주니어 복식 결승(사카모토와 짝)</li><li>2025년 마이애미에서 와일드카드로 ATP 투어 데뷔, 2007년 이후 출생 선수로는 처음으로 마스터스 1000 승리</li><li>2026년 푸네에서 첫 ATP 챌린저 우승(결승에서 챔피언십 포인트 5개를 막음)</li><li>2026년 롤랑가로스 본선 데뷔, 1회전에서 라일리 오펠카를 이김</li></ul><p><a href=\"https://www.atptour.com/en/news/cina-meet-the-next-gen-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 12월 1일 기사</a>는 그가 2026년 11월 커리어 최고 135위에 올랐고, 2026년 넥스트 젠 ATP 파이널스(12월 9~13일, 레조칼라브리아) 출전 자격을 처음 얻었다고 전했습니다. 이 페이지는 현재 순위를 적지 않습니다.</p>",
+      "playStyle": "<p><a href=\"https://www.atptour.com/en/news/cina-meet-the-next-gen-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 12월 1일 기사</a>는 치나의 경기가 공격적인 접근과 양쪽 스트로크를 바탕으로 한다고 소개했습니다. 치나 본인은 “싸울 때는 늘 좋은 경기가 된다. 많이 배우고 내 경기를 앞으로 가져갈 수 있다”고 말했습니다. 같은 기사에서 플라비오 코볼리는 “재능이 많아서 내 조언이 필요 없다”고 했습니다.</p><p>이는 ATP 기사와 선수들의 말이며 통계로 확인된 평가가 아닙니다. 백핸드 유형은 공식 자료에서 확인하지 못했습니다.</p><h3>관전 기록표 (편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"관전 기록표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 기록표</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">포인트 초반 3구</th><td>세 번째 타구 안에 포인트를 끝낸 횟수</td></tr><tr><th scope=\"row\">긴 랠리</th><td>9구 이상 랠리의 득실</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>위기에서 고른 첫 타구(강타·안전한 공)</td></tr></tbody></table></div><p>이 표는 기록 형식을 보여 주는 편집부 제안이며, 선수에 대한 분석 결과가 아닙니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"치나 그랜드슬램 결과\" tabindex=\"0\"><table><caption>치나 그랜드슬램 본선 결과(2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">확인한 최고 성적(본선)</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">롤랑가로스</th><td>2026년 2회전(예선 통과, 1회전 라일리 오펠카 승리, 2회전 예스퍼르 더용에게 3-6 1-6 3-6 패)</td><td>ATP 바이오·롤랑가로스 선수·경기 페이지</td></tr><tr><th scope=\"row\">US오픈</th><td>2026년 1회전(예선 통과, 알렉스 미헬센 상대)</td><td>US오픈 2026 본선 대진표</td></tr></tbody></table></div><p>2026년 윔블던 본선 대진표에는 그의 이름이 없습니다. 호주오픈 본선 기록은 이 페이지가 연 공식 자료에서 확인하지 못했습니다. ATP 바이오는 2025년 헤르소니소스-2 챌린저 결승 진출과 2023년 US오픈 주니어 단식 4강도 적고 있습니다.</p>",
+      "signatureMatch": {
+       "title": "2026 롤랑가로스 1회전 vs 라일리 오펠카",
+       "date": "2026년 5월",
+       "description": "ATP 공식 바이오와 ATP 기사에 따르면 치나는 예선을 통과해 처음 나선 2026년 롤랑가로스 본선 1회전에서 라일리 오펠카를 5세트 끝에 이겨 그랜드슬램 첫 승을 거뒀습니다. 바이오는 그가 오픈 시대 롤랑가로스 남자 단식에서 야닉 시너 다음으로 어린 이탈리아 승리 선수가 됐다고 적고 있습니다.",
+       "sourceUrl": "https://www.atptour.com/en/players/federico-cina/c0nb/bio"
+      },
+      "fanAppeal": "<p>ATP 바이오에 따르면 그는 세 살 때부터 집에서 아버지에게 테니스를 배웠습니다. 마이애미 데뷔전에서 마스터스 1000 승리를 거둔 첫 2007년 이후 출생 선수라는 기록도 있습니다.</p><p>2026년 넥스트 젠 ATP 파이널스에는 와일드카드 피에를루이지 바실레와 함께 이탈리아 선수로 출전 자격을 얻었습니다(ATP 2026년 12월 1일 기사).</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><p>2026년은 첫 챌린저 우승(푸네), 롤랑가로스 본선 첫 승, US오픈 본선 출전(1회전), 11월 커리어 최고 135위(ATP 2026년 12월 1일 기사)로 이어진 시즌입니다. 2026년 넥스트 젠 ATP 파이널스 결과는 이 페이지가 확인하지 못해 적지 않습니다. 최근 순위는 ATP 공식 사이트에서 직접 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "치나의 코치는 누구인가요?",
+        "answer": "ATP 공식 바이오에 따르면 아버지 프란체스코입니다. 전직 선수이며 전 WTA 7위 로베르타 빈치를 지도했습니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은 무엇인가요?",
+        "answer": "이 페이지가 확인한 공식 자료 기준으로 2026년 롤랑가로스 2회전입니다. 예선을 통과해 1회전에서 라일리 오펠카를 이겼고, 2회전에서 예스퍼르 더용에게 3-6, 1-6, 3-6으로 졌습니다."
+       },
+       {
+        "question": "커리어 최고 순위는 몇 위인가요?",
+        "answer": "ATP 2026년 12월 1일 기사는 2026년 11월 135위로 적고 있습니다. ATP 바이오(2026년 8월 29일 갱신본)에는 그 이전 기록인 2026년 6월 174위가 적혀 있습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "federico-cina",
+     "field": "title",
+     "newValue": "페데리코 치나(Federico Cina) 프로필 | 2026 롤랑가로스 첫 승·넥스트 젠 ATP 파이널스"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "federico-cina",
+     "field": "description",
+     "newValue": "이탈리아의 페데리코 치나. 2025 마이애미 투어 데뷔승, 2026 푸네 챌린저 우승, 롤랑가로스 본선 첫 승, 2026년 11월 커리어 최고 135위를 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "federico-cina",
+     "field": "aliases",
+     "newValue": [
+      "페데리코 치나",
+      "페데리코 시나",
+      "Federico Cina",
+      "치나"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "federico-cina",
+     "field": "focus",
+     "newValue": "2026 롤랑가로스 첫 승과 넥스트 젠 ATP 파이널스 자격 등 공식 자료로 확인한 기록"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/federico-cina/c0nb/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "코치 아버지 프란체스코(전직 선수, 로베르타 빈치 지도)",
+      "세 살 때 집에서 아버지에게 시작",
+      "2024년 1월 주니어 4위, 2024 롤랑가로스 주니어 복식 결승(사카모토)",
+      "2023 US오픈 주니어 4강",
+      "2025 마이애미 와일드카드 데뷔, 2007년 이후 출생 첫 마스터스 1000 승리",
+      "2025 헤르소니소스-2 챌린저 결승",
+      "2026 푸네 첫 챌린저 우승, 챔피언십 포인트 5개",
+      "2026 롤랑가로스 본선 데뷔 1회전 오펠카 승리, 시너 다음으로 어린 이탈리아 남자 승리 선수",
+      "커리어 최고 2026년 6월 174위"
+     ],
+     "limitations": "2026년 8월 29일 갱신본. 생년월일·키·백핸드 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/cina-meet-the-next-gen-2026",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026년 11월 커리어 최고 135위",
+      "2026 넥스트 젠 ATP 파이널스 첫 출전 자격, 12월 9~13일 레조칼라브리아, 바실레와 이탈리아 출전",
+      "공격적 접근·양쪽 스트로크 소개",
+      "치나·코볼리 발언",
+      "2026 롤랑가로스 오펠카전 5세트 승리"
+     ],
+     "limitations": "파이널스 결과 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/49347-f.cina",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "팔레르모, 키 1.85m, 오른손잡이",
+      "2026 롤랑가로스 예선 3경기, 본선 1회전 오펠카, 2회전 더용"
+     ],
+     "limitations": "점수 표기 깨짐. 저장본(2026-10-27)."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/matches/2026/SM061",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 롤랑가로스 2회전 더용이 6-3 6-1 6-3 승리"
+     ],
+     "limitations": "없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 US오픈 예선 통과, 1회전 미헬센 상대, 2회전 진출 못함"
+     ],
+     "limitations": "점수 없음, 상대는 대진 위치로 판단."
+    },
+    {
+     "official": true,
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 윔블던 본선 대진표에 이름 없음"
+     ],
+     "limitations": "예선 미확인."
+    }
+   ],
+   "removedClaims": [
+    "scheduled-20.ts 템플릿 문구 전체"
+   ],
+   "notes": "렌더: male.ts 스텁. playStyle의 '공격적인 접근'은 ATP 기사 표현을 옮긴 것으로 smart tag '공격'을 유발할 수 있음(근거 있음). 커리어 최고: ATP 바이오(8월 갱신)는 174위(2026년 6월), ATP 12월 1일 기사는 135위(2026년 11월) — 더 최신인 기사 값을 쓰고 FAQ에서 두 값을 모두 밝힘. 호주오픈 본선 기록 미확인(2026 호주오픈 대진을 열지 못함) — 리뷰어 확인 필요. 넥스트 젠 ATP 파이널스(12월 9~13일) 결과는 쓰지 않음. backhand 저장값 유지. careerStatus 미설정."
+  }
+ ]
+}

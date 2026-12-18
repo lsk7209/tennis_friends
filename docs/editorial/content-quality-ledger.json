@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:48:48.800Z",
+  "updatedAt": "2026-12-18T13:25:07.010Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -81944,9 +81944,9 @@
         "src/data/players/scheduled-20.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 25 ATP author A (executor)",
+      "readerQuestion": "알렉산더 블록스는 어떤 선수이고, 2026년에 어떤 기록을 냈나?",
       "differentiation": null,
       "before": {
         "contentHash": "8123dbe887044ba999646215e127149a05f2841a1014943a053430c0b1bed889",
@@ -81957,18 +81957,73 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "afc3d3afdaa909b6b279eb1ddeec776fa9e86e13f01240acacec8912a3a46e2a",
-        "scores": {},
-        "score": null,
+        "contentHash": "8e1ce1423fbb79a8365ed44b3ad37565b4d149f8119ed7f90cf58d930033e6fe",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/alexander-blockx/b0pg/bio",
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "앤트워프 출생",
+            "2023 호주오픈 주니어 우승·복식 결승(폰세카)",
+            "2023 앤트워프 예선 데뷔",
+            "챌린저 4회·72-38·4-2",
+            "2025 신시내티 히론 승",
+            "2025 넥스트 젠 결승 티엔에게 패",
+            "2026년 3월 100위, 호주오픈 럭키 루저",
+            "에스토릴 첫 결승",
+            "커리어 최고 32위(2026년 7월)",
+            "마드리드 4강·오제알리아심·루드 승·벨기에 세 번째"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/fr-fr/players/47993-a.blockx",
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "1.93m, 오른손잡이",
+            "2026 그랜드슬램 단식 결과(US오픈 8강)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/blockx-cerundolo-us-open-2026-monday",
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "US오픈 4회전 6-3 4-6 7-5 7-5, 28번 시드, 116위, 위너 36·BP 14/17, 벨기에 최초 US오픈 8강"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/blockx-khachanov-us-open-2026-wednesday",
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "US오픈 8강 하차노프전 기권(2026년 9월 9일)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T22:03:58+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json",
+        "contentHash": "8e1ce1423fbb79a8365ed44b3ad37565b4d149f8119ed7f90cf58d930033e6fe"
       },
       "checks": [],
       "deployment": {
@@ -81982,7 +82037,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88018,9 +88073,9 @@
         "src/data/players/scheduled-20.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 25 ATP author B (executor)",
+      "readerQuestion": "에밀리오 나바는 어떤 배경의 선수이고, 공식 기록으로 확인되는 성적은 무엇인가?",
       "differentiation": null,
       "before": {
         "contentHash": "f1fe1320bae4f4abc2d02c59ce4bc1df444b5f5bf02cd1fef526ffe178460005",
@@ -88031,18 +88086,89 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "28426db9f81432af331dad85c555a876aea5221583275cedb6e4dce3c460a2ca",
-        "scores": {},
-        "score": null,
+        "contentHash": "a8878ec3895df7cc4e17164e116e57c599be9ae2f8e5084c1f35c11a6f055f99",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/emilio-nava/n0am/bio",
+          "checkedAt": "2026-12-18T22:06:05+09:00",
+          "claims": [
+            "2026년 5월 23일 갱신",
+            "커리어 최고 74위(2026년 3월)",
+            "AO 2026 자케 승, RG 2025 판더잔트스휠프 승, USO 2021 WC 데뷔·2022 1회전 밀먼 승",
+            "주니어 결승, 2025 챌린저 3승·19연승, 마드리드 바셰로전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/nava-roland-garros-2025-feature",
+          "checkedAt": "2026-12-18T22:06:05+09:00",
+          "claims": [
+            "부모 올림픽 출전(테니스·육상)",
+            "사촌 에스코베도",
+            "루네 평가",
+            "RG 2025 2회전 루네전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/matches/2025/SM051",
+          "checkedAt": "2026-12-18T22:06:05+09:00",
+          "claims": [
+            "(검색 결과로 확인) RG 2025 2회전 루네 승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/article/2026-edition-the-slow-burn-of-emilio-nava",
+          "checkedAt": "2026-12-18T22:06:05+09:00",
+          "claims": [
+            "2026년 5월 19일 기사, 예선 1회전 부윈차오커터 7-6(4) 7-6(3)",
+            "2019년 주니어 5위",
+            "감정 관련 발언"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+          "checkedAt": "2026-12-18T22:06:05+09:00",
+          "claims": [
+            "2026 윔블던 1회전 부세에게 7-6(3) 3-6 7-5 6-0 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf",
+          "checkedAt": "2026-12-18T22:06:05+09:00",
+          "claims": [
+            "2025 US오픈 본선 1회전 프리츠에게 패(누락 행이지만 최고 성적 아님)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T22:06:05+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json",
+        "contentHash": "a8878ec3895df7cc4e17164e116e57c599be9ae2f8e5084c1f35c11a6f055f99"
       },
       "checks": [],
       "deployment": {
@@ -88056,7 +88182,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88424,9 +88550,9 @@
         "src/data/players/scheduled-20.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 25 ATP author A (executor)",
+      "readerQuestion": "이선 퀸은 어떤 선수이고, 대학 테니스 이후 프로 무대에서 어떤 기록을 냈나?",
       "differentiation": null,
       "before": {
         "contentHash": "1029b1079b8b05ecbdd97eb819300094d4c1884935451fe36f78c6492f63d0e1",
@@ -88437,18 +88563,61 @@
         "searchSeoHash": "f56473c5a490dfa577e8119da77b1303a1dd8af97c9cccdf5f879a3fea62dffb"
       },
       "after": {
-        "contentHash": "0c04ec8364ac72d784ed69e7f0a2e4314c772f46ce5abe0f9c8d67a467f4358f",
-        "scores": {},
-        "score": null,
+        "contentHash": "a07275de0f9ce57576f37e837a7a31de18a3cb5e3e3704c87b12c6c010b84482",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/ethan-quinn/q02l/bio",
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "조지아대 2022년 1월 입학, 2023 NCAA 우승·US오픈 WC, ITA 올아메리칸, SEC 신인상",
+            "뉴포트 2023 첫 승(434위)",
+            "샴페인 2024 무실세트 우승",
+            "2025 202위 시작·6월 100위·롤랑가로스 3회전(디미트로프 기권)·예선 통과 9회",
+            "2026 호주오픈 3회전(후르카치 승), 피닉스 우승",
+            "커리어 최고 48위(2026년 4월)",
+            "2022 US오픈 예선 WC"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/48134-e.quinn",
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "프레즈노 출생, 1.90m, 오른손잡이",
+            "그랜드슬램 단식 결과(2026 US오픈 기록 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/quinn-phoenix-challenger-2026-title",
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "피닉스 결승 히론 7-6(1) 4-6 7-5, 챌린저 175, 8번 시드, 타이브레이크 5/6, 발언"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T22:03:58+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json",
+        "contentHash": "a07275de0f9ce57576f37e837a7a31de18a3cb5e3e3704c87b12c6c010b84482"
       },
       "checks": [],
       "deployment": {
@@ -88462,7 +88631,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88770,9 +88939,9 @@
         "src/data/players/scheduled-20.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 25 ATP author B (executor)",
+      "readerQuestion": "페데리코 치나는 어떤 선수이고, 2026년에 어떤 기록을 남겼나?",
       "differentiation": null,
       "before": {
         "contentHash": "19b3ffd688c47f27245156358a6f2d0d08e0b0e9e40c7ee9406571bdb5dbd4d1",
@@ -88783,18 +88952,72 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "2c5295bebe12073573ab20b88b8ef35266967f9db66e61bd84350734a2bf7d90",
-        "scores": {},
-        "score": null,
+        "contentHash": "e1a40a83a07c48c8fb455ab0d4ac1a000385cd7e305051ab55c3bea6d389623c",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/federico-cina/c0nb/bio",
+          "checkedAt": "2026-12-18T22:06:05+09:00",
+          "claims": [
+            "2026년 8월 29일 갱신",
+            "'Qualified for Grand Slam main draw debut at 2026 Roland Garros', 오펠카 승, 시너 다음 최연소",
+            "푸네 챔피언십 포인트 5개 세이브",
+            "마이애미 2025 WC 데뷔승",
+            "아버지 프란체스코·빈치",
+            "주니어 4위(2024년 1월), 2024 RG 주니어 복식 결승(사카모토)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/cina-meet-the-next-gen-2026",
+          "checkedAt": "2026-12-18T22:06:05+09:00",
+          "claims": [
+            "커리어 최고 135위(2026년 11월)",
+            "넥스트 젠 12월 9~13일 레조칼라브리아, 첫 자격",
+            "공격적 접근·양쪽 스트로크",
+            "바실레 와일드카드"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/49347-f.cina",
+          "checkedAt": "2026-12-18T22:06:05+09:00",
+          "claims": [
+            "팔레르모, 1.85m, 오른손",
+            "RG 2026 1회전 오펠카, 2회전 더용 3-6 1-6 3-6"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+          "checkedAt": "2026-12-18T22:06:05+09:00",
+          "claims": [
+            "2026 윔블던 본선에 이름 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T22:06:05+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json",
+        "contentHash": "e1a40a83a07c48c8fb455ab0d4ac1a000385cd7e305051ab55c3bea6d389623c"
       },
       "checks": [],
       "deployment": {
@@ -88808,7 +89031,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -89605,9 +89828,9 @@
         "src/data/players/scheduled-20.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 25 fix author (executor); opponent name corrected by integrator before review",
+      "readerQuestion": "엔히크 호샤는 어떤 선수이고, 공식 기록으로 확인되는 대표 성적은 무엇인가?",
       "differentiation": null,
       "before": {
         "contentHash": "379adeae3e0e511f3186e178d90ab2790e226d1d025c3affc17b52ffd4483d34",
@@ -89618,18 +89841,113 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "f9faf08943d5f37478419e0046811d589232f3b89b3dd117b82fd563cda93ac6",
-        "scores": {},
-        "score": null,
+        "contentHash": "d857fed201820c8fb0af35d1987c03f40ca1e20a2aa44923ab0fa366b42f413b",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/47289-h.rocha",
+          "checkedAt": "2026-12-18T22:24:26+09:00",
+          "claims": [
+            "출생지 포르투, 키 1.8m, 오른손",
+            "Best singles ranking 99, 현재 116",
+            "롤랑가로스 2025 3회전",
+            "2026 예선 11번 시드: 1회전 Z.Piros(HUN) 6 77 / 4 64 승, 2회전 B.Gojo(CRO) 3 6 69 / 6 3 711 패",
+            "투어 단식 타이틀 0"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-F3-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/38517-z.piros",
+          "checkedAt": "2026-12-18T22:24:26+09:00",
+          "claims": [
+            "2026 예선 1회전 상대의 이름이 Zsombor Piros(헝가리), 코트 10, 1시간 51분"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-F3-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/henrique-rocha/r0go/bio",
+          "checkedAt": "2026-12-18T22:24:26+09:00",
+          "claims": [
+            "2025-05-24 갱신",
+            "2023 에스토릴 예선 통과 데뷔",
+            "무르시아 첫 챌린저 우승 뒤 2024년 3월 200위 진입",
+            "2024 데이비스컵 노르웨이전 9위 루드 승리(커리어 최대 승리)",
+            "2025 롤랑가로스 예선 통과 그랜드슬램 본선 데뷔",
+            "1991 RG 마르케스 이후 최연소 포르투갈 남자 그랜드슬램 출전",
+            "1978년 이후 챌린저 우승 포르투갈 10대는 호샤와 마르케스",
+            "2024 오스트라바 파리아와 복식 우승",
+            "백핸드 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-F3-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/rocha-roland-garros-2025-feature",
+          "checkedAt": "2026-12-18T22:24:26+09:00",
+          "claims": [
+            "2025-05-31 기사",
+            "예선 결승 방 아슈 승, 1회전 바실라시빌리 5세트 승, 2회전 마이애미 챔피언 멘시크에게 두 세트·브레이크 뒤진 뒤 역전, 3회전 부블리크 예정",
+            "로페스 인용 두 개 원문 일치",
+            "두 세트와 3세트 브레이크 열세에서의 역전이 매우 어려웠다는 로페스 회고"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-F3-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/rocha-challenger-2024-feature",
+          "checkedAt": "2026-12-18T22:24:26+09:00",
+          "claims": [
+            "2024-09-04 기사",
+            "포르투 출신, 15세에 약 300km 떨어진 리스본 포르투갈 테니스협회로 이동",
+            "코치 페드루 소자의 포핸드·폭발력 인용 원문 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-F3-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/~/media/files/rankings-and-stats/atp-challenger-tour-media-guide",
+          "checkedAt": "2026-12-18T22:24:26+09:00",
+          "claims": [
+            "2026-11-16 갱신",
+            "2026 챌린저 단식 타이틀 3개",
+            "포르투갈 2026 타이틀 4개 중 호샤 3개",
+            "100위 첫 진입 10월 26일",
+            "대회 이름 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-F3-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/portugal/henrique-rocha",
+          "checkedAt": "2026-12-18T22:24:26+09:00",
+          "claims": [
+            "2026-12-09 멜버른 시간 갱신 기준 단식 116위",
+            "출전 종목 남자 단식 예선",
+            "포르투 출생, 180cm, 오른손"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-F3-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T22:24:26+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-F3-editorial-review.json",
+        "contentHash": "d857fed201820c8fb0af35d1987c03f40ca1e20a2aa44923ab0fa366b42f413b"
       },
       "checks": [],
       "deployment": {
@@ -89643,7 +89961,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91381,9 +91699,9 @@
         "src/data/players/scheduled-20.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 25 ATP author A (executor)",
+      "readerQuestion": "상쥔청은 어떤 선수이고, ATP 투어와 그랜드슬램에서 어떤 기록을 냈나?",
       "differentiation": null,
       "before": {
         "contentHash": "4d7f457ee5b20fa2cec9c3159a282d4cef800c495ac2de3cf9a3ed8c180bbc60",
@@ -91394,18 +91712,53 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "016f5fcbbf05c60e1e7fe8d81427de0531fddef2ce73da853504d1b86c06d8a1",
-        "scores": {},
-        "score": null,
+        "contentHash": "e567371a2df0bf4225cd3ac007c7867e2679bea85ed7387909f5d4b5e7342bdf",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/juncheng-shang/s0re/bio",
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "청두 첫 타이틀(19위 무세티 승)",
+            "렉싱턴 2022 첫 챌린저, 리우 2022 데뷔",
+            "2023 호주오픈 오테전 첫 승",
+            "2024년 5월 100위(1973년 이후 첫 중국 10대)",
+            "홍콩·애틀랜타 4강, 2024 넥스트 젠 자격",
+            "2024 호주오픈 3회전 기록",
+            "2025 상하이 하차노프 승",
+            "커리어 최고 47위(2024년 10월)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/47153-j.shang",
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "베이징 출생, 1.80m, 왼손잡이",
+            "2023~2026 그랜드슬램 단식 결과"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T22:03:58+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json",
+        "contentHash": "e567371a2df0bf4225cd3ac007c7867e2679bea85ed7387909f5d4b5e7342bdf"
       },
       "checks": [],
       "deployment": {
@@ -91419,7 +91772,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92343,9 +92696,9 @@
         "src/data/players/scheduled-20.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 25 ATP author A (executor)",
+      "readerQuestion": "러너 티엔은 어떤 선수이고, 그랜드슬램과 ATP 투어에서 어떤 기록을 냈나?",
       "differentiation": null,
       "before": {
         "contentHash": "bb3f4108f6aa93a1effedeba88755afde1905bf3fab8dfd49db34c559b4d0d40",
@@ -92356,18 +92709,71 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "49ee6b0ca6604aa567d5e62f5eed50a09bd112abec0addfad2afc6a55c40a2a8",
-        "scores": {},
-        "score": null,
+        "contentHash": "9c5919949093dee61f738527a41db57689fc8f4a56ea3556af271c43fed1b3d4",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/learner-tien/t0ha/bio",
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "메스 2025·제네바 2026 타이틀",
+            "2025 넥스트 젠 우승·첫 왼손 챔피언, 2024 결승",
+            "2026 호주오픈 8강",
+            "커리어 최고 12위(2026년 8월)",
+            "2023 호주오픈·US오픈 주니어 결승(블록스·폰세카), 주니어 복식 우승",
+            "M15 우승지·블룸필드힐스 챌린저",
+            "선호 샷 백핸드·하드코트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/49322-l.tien",
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "어바인 출생, 1.80m, 왼손잡이",
+            "2022~2026 그랜드슬램 단식 결과"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/article/2026-edition-r3-cobolli-tien",
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "2026 롤랑가로스 3회전 2-6 2-6 3-6 패",
+            "직전 주 제네바 첫 클레이 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/tien-khachanov-us-open-2026-r4",
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "2026 US오픈 4회전 5-7 6-4 7-6(6) 1-6 4-6 패, 3시간 50분, 14번 시드, 하차노프 발언"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T22:03:58+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json",
+        "contentHash": "9c5919949093dee61f738527a41db57689fc8f4a56ea3556af271c43fed1b3d4"
       },
       "checks": [],
       "deployment": {
@@ -92381,7 +92787,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -99923,9 +100329,9 @@
         "src/data/players/scheduled-20.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 25 ATP author B (executor)",
+      "readerQuestion": "테랑스 아트만은 어떤 선수이고, 2025 신시내티 4강 이후 기록은 어떤가?",
       "differentiation": null,
       "before": {
         "contentHash": "1df0e6d299aadbbf35728848ec5b8811f5a2d5d7a09a661440bd96222cb1c334",
@@ -99936,18 +100342,78 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "d6faa0321671f6a73be384eeb7ab80156cfd66a687da1a688cf4b1560cd850c7",
-        "scores": {},
-        "score": null,
+        "contentHash": "3dc55f47cc645d371ac05aad1bfc2fefcade1a9a80c37bb5d046d2da166adce4",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/terence-atmane/a0gc/bio",
+          "checkedAt": "2026-12-18T22:06:05+09:00",
+          "claims": [
+            "2026년 8월 28일 갱신",
+            "커리어 최고 41위(2026년 4월)",
+            "AO 2024 예선 통과·메드베데프에게 한 세트",
+            "2023 장자강·광저우 챌린저"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/atmane-five-things-to-know-august-2025",
+          "checkedAt": "2026-12-18T22:06:05+09:00",
+          "claims": [
+            "신시내티 프리츠·루네 승, 4강 시너",
+            "챌린저 4회 우승(부산·광저우 2025)",
+            "마법사 별명, 포켓몬 카드 2007년~, 고양이 3마리, 곤살레스 우상"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/43979-t.atmane",
+          "checkedAt": "2026-12-18T22:06:05+09:00",
+          "claims": [
+            "2002년 1월 9일생, 생마르탱불로뉴, 1.93m, 왼손",
+            "RG 2024·2025·2026 1회전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+          "checkedAt": "2026-12-18T22:06:05+09:00",
+          "claims": [
+            "2026 윔블던 1회전 티아포에게 7-6(6) 6-1 4-6 6-4 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/es/news/atmane-rune-cincinnati-2025-qf",
+          "checkedAt": "2026-12-18T22:06:05+09:00",
+          "claims": [
+            "(검색 결과 URL로 확인) 루네전이 8강"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T22:06:05+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-B-editorial-review.json",
+        "contentHash": "3dc55f47cc645d371ac05aad1bfc2fefcade1a9a80c37bb5d046d2da166adce4"
       },
       "checks": [],
       "deployment": {
@@ -99961,7 +100427,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -100398,9 +100864,9 @@
         "src/data/players/scheduled-20.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 25 fix author (executor)",
+      "readerQuestion": "쩡춘신은 주니어 1위 출신으로 성인 무대에서 어떤 기록을 남겼나?",
       "differentiation": null,
       "before": {
         "contentHash": "79f0cfbbd0b66b3aec58f82f9762d1f244ea594e0a070d123aa04536d2cd99c3",
@@ -100411,18 +100877,101 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "7dfd495e15037ae04b4d00e316963b3b9fc31f001ec01f5fdb04408ae3b499aa",
-        "scores": {},
-        "score": null,
+        "contentHash": "d63788ba39ffcf284ea2778340e6193cc5fc9b0a77c8cf03aa1fe779c924cd67",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/chun-hsin-tseng/t0ap/bio",
+          "checkedAt": "2026-12-18T22:16:13+09:00",
+          "claims": [
+            "2025년 8월 23일 갱신",
+            "2018 주니어 RG·윔블던 우승, AO 결승, USO 4강, 21-2, 주니어 1위",
+            "2022년 6월 100위, 2022년 8월 83위",
+            "데이비스컵 5승 후 2022 AO 와일드카드 데뷔",
+            "6세 시작, 무라토글루 13~17세, 에브라힘자데",
+            "마이아-2·로스카보스·넥스트 젠·우마그·비첸차·리우 타빌로"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-F-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/40467-ch.tseng",
+          "checkedAt": "2026-12-18T22:16:13+09:00",
+          "claims": [
+            "타이베이, 1.75m, 오른손",
+            "커리어 최고 83위, 현재 255위",
+            "RG 최고 2022 1회전",
+            "2026 예선 1회전 D.Goffin에게 3-6 1-6 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-F-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/chinese-taipei/chun-hsin-tseng",
+          "checkedAt": "2026-12-18T22:16:13+09:00",
+          "claims": [
+            "2026년 12월 9일 갱신 255위",
+            "175cm, 오른손, 타이베이",
+            "AO 2022·2023 1회전",
+            "최고 83위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-F-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf",
+          "checkedAt": "2026-12-18T22:16:13+09:00",
+          "claims": [
+            "2025 US오픈 1회전 베르흐스에게 3-6 4-6 3-6 패(베르흐스 2회전 칸 점수 6-3 6-4 6-3)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-F-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2025_MS_draw.pdf",
+          "checkedAt": "2026-12-18T22:16:13+09:00",
+          "claims": [
+            "2025 윔블던 1회전 부키치에게 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-F-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2022_MS_draw.pdf",
+          "checkedAt": "2026-12-18T22:16:13+09:00",
+          "claims": [
+            "2022 윔블던 1회전 무세티에게 패 → 페이지 누락"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-F-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/matches/2026/QM089",
+          "checkedAt": "2026-12-18T22:16:13+09:00",
+          "claims": [
+            "(검색 결과 제목) 2026 예선 1회전 상대 David Goffin"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-F-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T22:16:13+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-F-editorial-review.json",
+        "contentHash": "d63788ba39ffcf284ea2778340e6193cc5fc9b0a77c8cf03aa1fe779c924cd67"
       },
       "checks": [],
       "deployment": {
@@ -100436,7 +100985,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -101633,9 +102182,9 @@
         "src/data/players/scheduled-20.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 25 ATP author A (executor)",
+      "readerQuestion": "부윈차오커터는 어떤 선수이고, ATP 투어와 그랜드슬램에서 어떤 기록을 냈나?",
       "differentiation": null,
       "before": {
         "contentHash": "b7360542b5c726fc180939529fe00de126c1f2359e969b7e851db2c505964659",
@@ -101646,18 +102195,52 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "4453ef7ab692e927d32d34b1d8dd6f5b4d47450ac23dc3c1b6f0b3c8735f3dee",
-        "scores": {},
-        "score": null,
+        "contentHash": "cc8e0fe5fc2233639a90042e0793199ee85a3f8239753d72fe25cbb4e145b051",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/yunchaokete-bu/y09v/bio",
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "이름 Buyunchaokete·Bu·Bert",
+            "커리어 최고 64위(2025년 4월), 2024년 9월 100위, 2022년 1월 첫 포인트",
+            "챌린저 5회 우승·91-46·결승 5-5",
+            "항저우 4강(Zhang에게 패, 첫 중국 선수끼리 4강), 베이징 4강(루블료프 승, 시너 패)",
+            "2022 데이비스컵 데뷔, 2023 상하이 케츠마노비치 승",
+            "2019 호주오픈 주니어 루네 승, 주니어 최고 5위",
+            "선호 샷 포핸드"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/42302-y.bu",
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "신장 출생, 1.85m, 오른손잡이",
+            "2024~2026 그랜드슬램 단식 결과"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T22:03:58+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch25-A-editorial-review.json",
+        "contentHash": "cc8e0fe5fc2233639a90042e0793199ee85a3f8239753d72fe25cbb4e145b051"
       },
       "checks": [],
       "deployment": {
@@ -101671,7 +102254,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
