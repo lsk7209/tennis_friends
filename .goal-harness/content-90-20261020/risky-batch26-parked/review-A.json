@@ -1,0 +1,607 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-18T14:20:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/alex-ritschard, /players/alibek-kachmazov, /players/carlos-taberner, /players/gabriel-diallo, /players/harold-mayot (proposal-A, female.ts entries with gender male; no static folders; hexagonStats absent in all five)",
+ "sourceAccess": "WebFetch로 직접 열람: rolandgarros.com 선수 페이지 5개(리차드·카치마조프·타베르네르·디알로·마요), ausopen.com 선수 페이지(리차드·카치마조프), ATP 바이오(리차드·카치마조프·타베르네르), ATP 뉴스 3건(리차드 2023·2024, 타베르네르 우마그 2025), ITF 2025 호주오픈 남자 단식 알파 리스트와 1일차 경기 노트, 2026 윔블던 남자 단식 본선 대진표, AO26 남자 단식 엔트리 리스트(tennis.com.au), 위키백과(비공식, 대조용). ATP 오버뷰 페이지는 템플릿만 반환되어 백핸드 확인 불가. 2025 윔블던 남자 단식 PDF는 복식 대진만 반환됨. 디알로·마요 ATP 바이오와 호주오픈 페이지(디알로·마요)는 시간 관계상 재열람하지 않았고 롤랑가로스 공식 페이지·대진표로 교차 확인함. 디알로 2026 롤랑가로스 기권은 검색 결과(tennis.com.au, rolandgarros.com 경기 페이지 제목)로만 확인.",
+ "items": [
+  {
+   "route": "/players/alex-ritschard",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 21,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 89,
+   "verdict": "FAIL",
+   "vetoes": [
+    "저장된 backhand 'One-handed' 때문에 프로필 박스에 '원핸드', 상단 태그에 'One-Handed BH'가 표시되나 이를 뒷받침하는 공식 자료가 없고(호주오픈·롤랑가로스·ATP 바이오·ATP 기사 모두 미표기), 확인 가능한 유일한 자료(위키백과)는 투핸드로 적고 있음. 이전 템플릿의 '원핸드 백핸드 계승자' 허위 서술에서 남은 값으로, 근거 없는 선수 사실 표기에 해당"
+   ],
+   "strengths": [
+    "2024년 10월 99위 첫 톱100 진입, 에밀리오 고메스 이후 최고령 진입, 만 30세 등 핵심 기록이 ATP 기사와 롤랑가로스 공식 페이지에 정확히 맞습니다.",
+    "그랜드슬램 본선 표(2022 윔블던·US오픈 1회전)는 공식 자료와 일치하며, 리뷰어가 2025 호주오픈 공식 출전자 명단(ITF 알파 리스트)과 2026 윔블던 본선 대진표를 확인한 결과 2023년 이후 본선 출전 기록은 없어 표에 빠진 대회는 없습니다.",
+    "팔 동맥 폐색 사례를 의료 조언 없이 선수 개인 사례로만 다뤘습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 3,
+     "location": "프로필 박스 백핸드·상단 태그",
+     "reason": "'원핸드'·'One-Handed BH' 표기가 공식 근거 없이 표시되고 비공식 자료(위키백과)는 투핸드라고 적어 상충함. 본문의 '백핸드 미확인' 문장과도 모순",
+     "fix": "female.ts alex-ritschard의 backhand를 공식 근거로 확인할 때까지 'One-handed'에서 빼고(투핸드 근거가 확인되면 'Two-handed'), 상단 태그가 사라지는지 확인"
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "상단 태그",
+     "reason": "관전 기록표의 '첫 서브 포인트' 등 단어 때문에 getSmartTags가 근거 없는 태그(Big Server)를 상단에 표시함",
+     "fix": "playStyle의 관전 기록표 항목명에서 '서브'를 빼거나(예: '1st 포인트') 표를 growthStory로 옮겨 태그가 생기지 않게 할 것"
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "growthStory 그랜드슬램 표 근거 문단",
+     "reason": "2023년 이후 본선 기록을 '확인하지 못했다'고만 적고 대진표·출전자 명단 같은 공식 자료로 확인하지 않음",
+     "fix": "롤랑가로스·호주오픈 공식 선수 페이지(전 대회 기록란에 2022년만 표기)와 2025 호주오픈 출전자 명단 등을 근거로 '2023~2026년 본선 출전 기록 없음'으로 확정해 적을 것"
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "recentForm·FAQ '그랜드슬램 본선'",
+     "reason": "독자 질문(현재 수준·경력)에 2023년 이후 그랜드슬램·2026년 성적을 '확인 못 함'으로 남겨 답이 비어 있음",
+     "fix": "공식 페이지 기준 2023년 이후 본선 기록이 없다는 점과 2026년 공식 기록(가능하면 ATP 기사)을 한 문장으로 추가"
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory",
+     "reason": "2022년 이후 경력(2024년 챌린저 결승·우승 등)이 빠져 톱100 진입 과정 설명이 얕음",
+     "fix": "ATP 기사·공식 자료로 확인되는 2023~2024년 챌린저 성과를 2~3줄 보강"
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable·recentForm·FAQ",
+     "reason": "'공식 페이지에서 확인하지 못했습니다'가 반복돼 편집 메모처럼 읽힘",
+     "fix": "미확인 표기는 한 곳(백핸드)으로 줄이고 나머지는 확인된 사실 문장으로 정리"
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "'지금 어느 정도 순위인가' 외에 현재 활동 상태 설명이 부족함",
+     "fix": "277위 표기와 함께 2026년 활동을 공식 자료로 한 줄 보강"
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-ritschard",
+     "url": "https://www.rolandgarros.com/fr-fr/players/27537-a.ritschard",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "최고 99위, 현재 277위, 1.93m, 오른손, 취리히",
+      "그랜드슬램 본선 기록 2022 윔블던·US오픈 1회전만 표기, 백핸드 미표기"
+     ]
+    },
+    {
+     "id": "ao-ritschard",
+     "url": "https://ausopen.com/players/switzerland/alexander-ritschard",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "193cm, 오른손, 32세, 277위(2026-12-09)",
+      "호주오픈 출전 기록 없음, 백핸드 미표기"
+     ]
+    },
+    {
+     "id": "atp-bio-ritschard",
+     "url": "https://www.atptour.com/en/players/alexander-ritschard/rc04/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "2010 첫 포인트, 2015~17 NCAA 단체전, 2022 윔블던 치치파스전·그슈타드·US오픈 예선, 2022-08-27 갱신"
+     ]
+    },
+    {
+     "id": "atp-news-2024",
+     "url": "https://www.atptour.com/en/news/ritschard-top-100-challenger-2024-feature",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "2024-10-02 99위 첫 톱100, 고메스 이후 최고령, 만 30세, 캣 버글라스 식단, 동맥 폐색·5분 결정"
+     ]
+    },
+    {
+     "id": "atp-news-2023",
+     "url": "https://www.atptour.com/en/news/ritschard-munich-2023-feature",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "수술 3회, 2022 윔블던 본선 데뷔(백핸드 언급 없음)"
+     ]
+    },
+    {
+     "id": "itf-ao25-alpha",
+     "url": "https://m.itftennis.com/media/13782/2025-australian-open-alpha-list-updated.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "2025 호주오픈 남자 단식 명단에 리차드 없음(2025 호주오픈 본선 미출전)"
+     ]
+    },
+    {
+     "id": "wim26-ms",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "2026 윔블던 본선에 리차드 없음"
+     ]
+    },
+    {
+     "id": "wiki-ritschard",
+     "url": "https://en.wikipedia.org/wiki/Alexander_Ritschard",
+     "official": false,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "백핸드 투핸드 표기(공식 아님, 저장값과 상충)",
+      "2023~2025 그랜드슬램 본선 없음(예선만)"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "src/data/players/female.ts alex-ritschard의 backhand 'One-handed'를 제거·수정: 공식 자료로 확인될 때까지 원핸드 표기를 내리고, 투핸드 근거가 확인되면 'Two-handed'로 바꿀 것(프로필 박스 '원핸드'와 'One-Handed BH' 태그가 사라져야 함)",
+    "playStyle 관전 기록표의 '서브' 단어로 생기는 'Big Server' 태그 제거",
+    "growthStory 근거 문단을 '2023~2026년 그랜드슬램 본선 출전 기록 없음(롤랑가로스·호주오픈 공식 선수 페이지, 2025 호주오픈 출전자 명단 기준)'으로 확정 서술"
+   ]
+  },
+  {
+   "route": "/players/alibek-kachmazov",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 91,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "출생지·키·오른손·최고 161위·현재 348위(2026-12-09)가 롤랑가로스·호주오픈 공식 페이지와 정확히 일치합니다.",
+    "그랜드슬램 본선 기록이 없다는 점을 공식 페이지 기준으로 정직하게 밝혔고, 2025 호주오픈 명단에도 이름이 없어 빠진 기록이 없습니다.",
+    "ATP 바이오 개인 정보(별명·언어·우상·책·영화)를 선호로만 구분해 실었습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "상단 태그",
+     "reason": "관전 기록표의 '첫 서브 포인트' 등 단어 때문에 getSmartTags가 근거 없는 태그(Big Server)를 상단에 표시함",
+     "fix": "playStyle의 관전 기록표 항목명에서 '서브'를 빼거나(예: '1st 포인트') 표를 growthStory로 옮겨 태그가 생기지 않게 할 것"
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스 백핸드",
+     "reason": "저장된 backhand 'Two-handed'가 프로필 박스에 표시되지만 공식 자료로 확인되지 않음(본문도 '확인하지 못했다'고 적음)",
+     "fix": "백핸드를 명시한 공식 자료(그랜드슬램 선수 페이지·ATP 기사)를 찾아 근거를 남기거나, 확인 전까지 통합 담당이 표기 방식을 결정"
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "growthStory",
+     "reason": "ATP 바이오가 저장본(2026-11-12)이고 연도별 기록이 비어 있어 경력 근거가 한 출처에 치우침",
+     "fix": "챌린저 결승 등 경력 사실을 ATP 뉴스·대회 공식 자료로 1~2개 보강"
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "전체",
+     "reason": "경기 기록·주요 성과가 거의 없어 독자가 선수 수준을 가늠하기 어려움",
+     "fix": "최고 161위 전후의 대표 성과(챌린저 결승 등)를 공식 자료로 추가"
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory",
+     "reason": "연도별 경력이 전혀 없음",
+     "fix": "공식 자료로 확인되는 연도별 주요 성과 2~3개 추가"
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "recentForm·FAQ",
+     "reason": "'확인하지 못해 적지 않았습니다' 류 편집 메모성 문장 반복",
+     "fix": "미확인 문장을 줄이고 확인된 사실 위주로 정리"
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "'어떤 선수인가'에 비해 경기 경력 답이 빈약함",
+     "fix": "대표 경기·대회 한두 개로 보강"
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-kachmazov",
+     "url": "https://www.rolandgarros.com/en-us/players/44000-a.kachmazov",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "블라디캅카스, 1.85m, 오른손, 24세, 최고 161위, 현재 348위, 그랜드슬램 기록 없음, 백핸드 미표기"
+     ]
+    },
+    {
+     "id": "ao-kachmazov",
+     "url": "https://ausopen.com/players/alibek-kachmazov",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "러시아, 185cm, 오른손, 348위(2026-12-09), 호주오픈 기록 없음"
+     ]
+    },
+    {
+     "id": "atp-bio-kachmazov",
+     "url": "https://www.atptour.com/en/players/alibek-kachmazov/k0e6/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "별명 Ali, 러시아어·영어, 6세 시작, 유럽 이동, 리턴·하드코트·헬싱키, 샘프러스·사핀·페더러, Relentless, Peaceful Warrior"
+     ]
+    },
+    {
+     "id": "itf-ao25-alpha",
+     "url": "https://m.itftennis.com/media/13782/2025-australian-open-alpha-list-updated.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "2025 호주오픈 명단에 없음"
+     ]
+    }
+   ]
+  },
+  {
+   "route": "/players/carlos-taberner",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 93,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "커리어 최고 83위(2025년 8월), 2025 우마그 첫 투어 결승, 세계 19위 세룬돌로전 3시간 21분 승리가 ATP 바이오와 일치하고, '디펜딩 챔피언'도 ATP 기사(2025-07-23, 1번 시드·디펜딩 챔피언)로 확인됩니다.",
+    "그랜드슬램 본선 표(호주오픈 2022·2026, 롤랑가로스 2018·2021·2022, 윔블던 2022, US오픈 2021·2026 모두 1회전)가 롤랑가로스 공식 페이지와 정확히 일치합니다.",
+    "우마그 결승 상대처럼 확인하지 못한 내용은 쓰지 않았습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "상단 태그",
+     "reason": "관전 기록표의 '서브'와 주니어 기록 문장의 '클레이코트' 때문에 'Big Server'·'Clay Specialist' 태그가 표시됨. 'Clay Specialist'는 작성자가 근거 없어 삭제한 평가가 태그로 되살아난 것",
+     "fix": "playStyle의 관전 기록표 항목명에서 '서브'를 빼거나(예: '1st 포인트') 표를 growthStory로 옮겨 태그가 생기지 않게 할 것. playStyle의 '클레이코트'는 growthStory로 옮겨 태그 원문에서 빼기"
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스 백핸드",
+     "reason": "저장된 backhand 'Two-handed'가 프로필 박스에 표시되지만 공식 자료로 확인되지 않음(본문도 '확인하지 못했다'고 적음)",
+     "fix": "백핸드를 명시한 공식 자료(그랜드슬램 선수 페이지·ATP 기사)를 찾아 근거를 남기거나, 확인 전까지 통합 담당이 표기 방식을 결정"
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "signatureMatch",
+     "reason": "작성자는 세룬돌로 기사 본문을 열지 않았음(리뷰어가 열어 확인). 라운드·스코어(6-7(2) 6-4 7-5) 미반영",
+     "fix": "기사에서 확인되는 스코어와 8강 진출 맥락을 반영"
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "현재 순위 칸이 비어 있다고만 적어 2026년 말 위치를 알 수 없음",
+     "fix": "날짜가 있는 다른 공식 페이지(호주오픈 선수 페이지 등)의 현재 순위를 추가"
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "growthStory",
+     "reason": "2022~2024년 공백 설명 없음",
+     "fix": "공식 자료로 확인되는 해당 기간 주요 결과 보강"
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "recentForm·FAQ",
+     "reason": "미확인 안내 문장이 반복됨",
+     "fix": "간결하게 정리"
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "FAQ 'ATP 투어 우승'",
+     "reason": "'우승 기록은 확인하지 못했다'는 표현이 우승이 있을 수도 있다는 인상을 줌",
+     "fix": "'ATP 바이오 기준 투어 최고 성적은 2025 우마그 준우승'처럼 확인된 범위로 표현"
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-taberner",
+     "url": "https://www.rolandgarros.com/en-us/players/35329-c.taberner",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "발렌시아, 1.82m, 오른손, 29세, 최고 83위, 현재 '-'",
+      "그랜드슬램 본선 8회 모두 1회전(연도 일치), 백핸드 미표기"
+     ]
+    },
+    {
+     "id": "atp-bio-taberner",
+     "url": "https://www.atptour.com/en/players/carlos-taberner/te16/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "2017~2021, 2025 연도 기록, 최고 83위(2025-08), 세룬돌로전, 우마그 결승, 챌린저 9회, 주니어 승리, 2026-08-29 갱신"
+     ]
+    },
+    {
+     "id": "atp-news-umag",
+     "url": "https://www.atptour.com/en/news/taberner-cerundolo-umag-2025-wednesday",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "2025-07-23 디펜딩 챔피언·1번 시드 세룬돌로 상대 승리, 6-7(2) 6-4 7-5"
+     ]
+    },
+    {
+     "id": "ao26-entry",
+     "url": "https://www.tennis.com.au/content/dam/tennisaustralia/documents/elite-player/AO26%20Men's%20Singles%20Main%20Draw%20Entry%20List.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "2026 호주오픈 본선 엔트리에 타베르네르(103) 포함"
+     ]
+    }
+   ]
+  },
+  {
+   "route": "/players/gabriel-diallo",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 93,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "2025 스헤르토헨보스 첫 투어 우승, 커리어 최고 33위, 203cm·몬트리올·오른손이 ATP 바이오·호주오픈·롤랑가로스 공식 페이지와 일치합니다.",
+    "그랜드슬램 최고 성적(호주오픈 2025·롤랑가로스 2025·윔블던 2025·2026 2회전, US오픈 2024 3회전)이 롤랑가로스 공식 페이지와 맞고, 2026 윔블던 본선 대진표(1회전 봉지 승, 2회전 소네고전 기권패)와도 일치합니다.",
+    "2026 롤랑가로스 1회전 덕워스전 기권을 사유 추측 없이 사실만 적었습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "상단 태그",
+     "reason": "관전 기록표의 '첫 서브 포인트' 등 단어 때문에 getSmartTags가 근거 없는 태그(Big Server)를 상단에 표시함. 서브 수치 근거가 없다고 본문이 밝힌 것과 모순",
+     "fix": "playStyle의 관전 기록표 항목명에서 '서브'를 빼거나(예: '1st 포인트') 표를 growthStory로 옮겨 태그가 생기지 않게 할 것"
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스 백핸드",
+     "reason": "저장된 backhand 'Two-handed'가 프로필 박스에 표시되지만 공식 자료로 확인되지 않음(본문도 '확인하지 못했다'고 적음)",
+     "fix": "백핸드를 명시한 공식 자료(그랜드슬램 선수 페이지·ATP 기사)를 찾아 근거를 남기거나, 확인 전까지 통합 담당이 표기 방식을 결정"
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "2026 롤랑가로스 기권을 롤랑가로스 선수 페이지의 'R.' 표기에만 의존함",
+     "fix": "롤랑가로스 경기 페이지나 테니스 연맹 기사 등 기권을 명시한 공식 자료를 추가"
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "2026년 하반기(US오픈 불참 등) 상황 설명이 없음",
+     "fix": "공식 페이지에 2026 US오픈 기록이 없다는 점을 단정 없이 한 줄 추가"
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "growthStory",
+     "reason": "2026년 시즌 흐름(순위 하락 배경)이 빠짐",
+     "fix": "공식 자료로 확인되는 2026년 주요 결과 보강"
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "두 순위 값 설명이 다소 장황함",
+     "fix": "날짜 있는 값 하나를 앞세우고 간결히"
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "oneLineSummary",
+     "reason": "'2026년에는 어떤 상태인가' 질문에 대한 요약이 첫 문장에 없음",
+     "fix": "요약에 2026년 말 순위(164위)를 짧게 포함"
+    }
+   ],
+   "sources": [
+    {
+     "id": "ao-diallo",
+     "url": "https://ausopen.com/players/canada/gabriel-diallo",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "몬트리올, 203cm, 오른손, 최고 33위, 164위(2026-12-09)"
+     ]
+    },
+    {
+     "id": "rg-diallo",
+     "url": "https://www.rolandgarros.com/en-us/players/46130-g.diallo",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "그랜드슬램 연도별 기록, 2026 롤랑가로스 덕워스전 R. 표기, 현재 166위"
+     ]
+    },
+    {
+     "id": "wim26-ms",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "2026 윔블던 1회전 봉지 승, 2회전 소네고에게 기권패"
+     ]
+    },
+    {
+     "id": "itf-ao25-day1",
+     "url": "https://www.world.tennis/media/13780/2025-australian-open-day-1-mens-match-notes.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "2024 US오픈 1회전 무나르, 2회전 피스 상대 승리"
+     ]
+    },
+    {
+     "id": "itf-ao25-alpha",
+     "url": "https://m.itftennis.com/media/13782/2025-australian-open-alpha-list-updated.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "2025 호주오픈 출전(당시 86위)"
+     ]
+    }
+   ]
+  },
+  {
+   "route": "/players/harold-mayot",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 14,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 92,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "2020 호주오픈 주니어 우승(결승 카조), 2023 메스 8강, 2023 윔블던 봉지전 첫 승이 ATP 바이오와 일치합니다.",
+    "그랜드슬램 본선 표(롤랑가로스 2020·2024 1회전, 윔블던 2023 2회전)가 롤랑가로스 공식 페이지와 일치하고, 호주오픈·US오픈 본선 기록이 없다는 점도 맞습니다.",
+    "ATP 바이오 112위와 롤랑가로스 페이지 103위의 차이를 인식하고 최신 공식 값을 썼습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "상단 태그",
+     "reason": "관전 기록표의 '첫 서브 포인트' 등 단어 때문에 getSmartTags가 근거 없는 태그(Big Server)를 상단에 표시함; 주니어 우승 문구로 'Title Winner' 태그도 붙어 프로 타이틀이 있는 것처럼 보임",
+     "fix": "playStyle의 관전 기록표 항목명에서 '서브'를 빼거나(예: '1st 포인트') 표를 growthStory로 옮겨 태그가 생기지 않게 할 것. 주니어 우승 문구는 태그 원문(longBio·whyNotable·oneLineSummary) 대신 growthStory에 두기"
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스 백핸드",
+     "reason": "저장된 backhand 'Two-handed'가 프로필 박스에 표시되지만 공식 자료로 확인되지 않음(본문도 '확인하지 못했다'고 적음)",
+     "fix": "백핸드를 명시한 공식 자료(그랜드슬램 선수 페이지·ATP 기사)를 찾아 근거를 남기거나, 확인 전까지 통합 담당이 표기 방식을 결정"
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "FAQ 최고 순위",
+     "reason": "최고 103위의 달성 시점을 공식 자료로 확인하지 못함",
+     "fix": "날짜가 있는 공식 자료(ATP 기사 등)로 최고 순위 시점 보강"
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "recentForm",
+     "reason": "롤랑가로스 공식 페이지는 2026 예선 1회전 바리오스 베라전 패배를 표시하는데 본문은 '결과 확인 못 함'으로 남김",
+     "fix": "'2026 롤랑가로스 예선 1회전에서 T. 바리오스 베라에게 패'로 고칠 것"
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "growthStory",
+     "reason": "2024년 5월 이후 경력 공백",
+     "fix": "공식 자료로 확인되는 2025~2026년 주요 결과 보강"
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable·recentForm",
+     "reason": "미확인 안내 반복",
+     "fix": "간결히 정리"
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "'지금 순위' 외 현재 상태 설명이 약함",
+     "fix": "2026년 예선 결과 반영으로 보강"
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-mayot",
+     "url": "https://www.rolandgarros.com/en-us/players/42442-h.mayot",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "메스, 1.8m, 오른손, 최고 103위, 현재 186위",
+      "본선 롤랑가로스 2020·2024 1회전, 윔블던 2023 2회전, 2026 롤랑가로스 예선 1회전 바리오스 베라에게 패"
+     ]
+    },
+    {
+     "id": "itf-ao25-alpha",
+     "url": "https://m.itftennis.com/media/13782/2025-australian-open-alpha-list-updated.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "2025 호주오픈 명단에 없음"
+     ]
+    },
+    {
+     "id": "wim26-ms",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T14:20:00+09:00",
+     "claims": [
+      "2026 윔블던 본선에 없음"
+     ]
+    }
+   ]
+  }
+ ]
+}
