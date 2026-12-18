@@ -1,0 +1,222 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-18T21:48:10+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/lois-boisson, /players/iva-jovic (branch content/risky-batch-24, src/data/players/female.ts 렌더링, src/lib/player-search-seo.ts 항목 포함; 정적 폴더 없음, scheduled-20.ts·new-30.ts·male.ts에 슬러그 없음)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: WTA 프로필 328884(2026-11-27 저장본), WTA 기록 328884(2026-09-21 갱신 저장본), WTA 프로필 332285(2026-12-17 저장본), WTA 기록 332285(2026-12-02 저장본). 두 선수 모두 공식 페이지에 백핸드 형태가 없어 확인하지 못함. 부아송 기록 페이지는 9월 21일 이후 결과(아다나 등)를 담고 있지 않음.",
+  "items": [
+    {
+      "route": "/players/lois-boisson",
+      "contentHash": "847e254b91f7efa3b3a193d29675a49c7fc0af663ae2f2978d0e2091495686a1",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "출생일(2003-05-16)·디종 출생·1.75m·오른손잡이·코치·거주지·아버지 정보가 WTA 공식 프로필과 일치합니다.",
+        "그랜드슬램 표(호주오픈 출전 없음, 롤랑가로스 2025 4강, 윔블던 2026 128강, US오픈 2025·2026 128강)가 WTA 기록 페이지와 모두 일치하고 빠진 최고 성적이 없습니다.",
+        "1차 검수에서 지적된 신시내티 문장이 '2승 뒤 3회전(32강) 파리전 패'로 고쳐져 기록 페이지(R32, 2승 1패)와 파리 기사 제목('last 16' 진출)과 맞습니다.",
+        "롤랑가로스 승패를 2025년 5승 1패와 통산 5승 2패로 구분했고, 기록 페이지의 2026년 128강 패(칼린스카야전)를 더하면 산술적으로 정확합니다.",
+        "함부르크 2025(WTA 250) 우승, 생말로 2024(WTA 125) 우승, 아다나 2026 WTA 125 준우승, 톱10 2명(안드레예바·페굴라) 격파가 공식 자료로 확인됩니다.",
+        "커리어 최고 34위와 경력 요약의 36위 표기 차이를 해석 없이 그대로 밝혀 정직합니다. 'Inactive' 표시도 해석 없이 언급했습니다.",
+        "본문 텍스트가 getSmartTags의 어떤 키워드(클레이·서브·공격 등)도 건드리지 않아 근거 없는 플레이 스타일 태그가 붙지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자(백핸드 '투핸드')",
+          "reason": "저장된 backhand 'Two-handed'가 프로필 상자에 표시되지만 WTA 프로필·기록 페이지에 백핸드 형태가 없어 공식 근거가 없습니다. 반박 자료도 없어 거부권은 아닙니다.",
+          "fix": "그랜드슬램 선수 페이지나 WTA 기사로 백핸드 형태를 확인해 출처를 남기거나, 확인 전까지 백핸드 표시를 숨길 수 있는지 검토하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory 그랜드슬램 표 근거 링크",
+          "reason": "WTA 기록 페이지가 2026년 9월 21일 갱신본으로만 열려 그 뒤 결과(아다나 준우승 등)는 프로필 경력 요약에만 의존합니다.",
+          "fix": "2026 후반 결과는 해당 WTA 대회 기사 링크를 추가해 뒷받침하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "사이트 안 다른 선수 페이지로 가는 내부 링크가 없습니다. 저장소에 /players/coco-gauff, /players/mirra-andreeva, /players/jessica-pegula, /players/elena-rybakina, /players/diane-parry 항목이 있습니다.",
+          "fix": "롤랑가로스 4강 상대(고프)·격파한 톱10(안드레예바·페굴라)·2026 상대(리바키나·파리)를 해당 /players/ 페이지로 링크하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 확인할 점'",
+          "reason": "관전 포인트가 어느 선수에게나 쓸 수 있는 일반 문장이고, '회복 흐름'은 근거 없는 해석처럼 읽힙니다.",
+          "fix": "기록 페이지의 2026 결과(1회전 탈락이 많은 점 등)와 직접 연결한 구체적 관전 포인트로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "경기 방식 설명이 손잡이 외에는 비어 있습니다.",
+          "fix": "WTA 경기 기사(롤랑가로스 2025 등)에 나온 경기 내용 묘사를 출처와 함께 보강하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 연도별 표 2026년 행",
+          "reason": "2026년 행이 아다나 준우승 한 줄뿐이며, 기록 페이지에 있는 2026 롤랑가로스 1회전(128강) 칼린스카야전 패배와 스트라스부르 16강 등 시즌 흐름이 빠져 있습니다.",
+          "fix": "2026 롤랑가로스 1회전 패배, 신시내티 2승, 현재 262위까지의 흐름을 날짜와 함께 2~3문장으로 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "recentForm 첫 문장",
+          "reason": "'(2026년 11월 27일 저장본, 12월 18일 확인)'처럼 수집 도구의 캐시 사정을 드러내는 편집용 문구가 독자 문장에 남아 있습니다(1차 검수 권장 사항 미반영).",
+          "fix": "'저장본' 문구를 빼고 '2026년 12월 18일 확인'만 남기세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "whyNotable / recentForm",
+          "reason": "독자 질문이 '4강 이후 어떤 기록'인데, 4강 이후 흐름(함부르크 우승→2026 부진·262위)이 한곳에 정리돼 있지 않고 2026 롤랑가로스 결과가 빠져 있습니다.",
+          "fix": "whyNotable 첫머리에 '4강 이후' 요약 한 문장(함부르크 우승, 2026 롤랑가로스 1회전, 현재 순위)을 넣으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-boisson-profile",
+          "url": "https://www.wtatennis.com/players/328884/lois-boisson",
+          "official": true,
+          "checkedAt": "2026-12-18T21:48:10+09:00",
+          "claims": [
+            "출생일·출생지·키·오른손잡이",
+            "커리어 최고 34위(날짜 없음)·2025년 36위 마감 표기",
+            "2025 롤랑가로스 와일드카드 4강·안드레예바·페굴라 격파",
+            "함부르크 첫 타이틀·생말로 WTA 125 우승·아다나 WTA 125 준우승",
+            "2024 ITF 18연승·5월 152위·파리 WTA 125 전방십자인대 부상",
+            "코치·거주지·시작 계기·아버지",
+            "현재 262위·'Inactive' 표시",
+            "최근 기사 제목: 윔블던 리바키나, 토론토 루지치, 신시내티 크루거 승·파리 패('last 16'), 과달라하라 우드바르디(opener)"
+          ]
+        },
+        {
+          "id": "wta-boisson-record",
+          "url": "https://www.wtatennis.com/players/328884/lois-boisson/record",
+          "official": true,
+          "checkedAt": "2026-12-18T21:48:10+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적: 호주오픈 없음, 롤랑가로스 SF 2025(통산 5/2), 윔블던 R128 2026, US오픈 R128 2025·2026",
+            "롤랑가로스 2026 R128 칼린스카야전 패(2025년 5승 1패 계산 근거)",
+            "함부르크 2025 우승(WTA 250), 생말로 2024 우승(WTA 125)",
+            "신시내티 2026 R32 파리전 패, 2승 1패; 토론토 R128 루지치; 과달라하라 R32(1회전) 우드바르디; 윔블던 R128 리바키나"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/iva-jovic",
+      "contentHash": "65795f615682e7a187ad31151962a9f0b8a0a4b4dd68d863314bc6c24598357b",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "출생일(2007-12-06)·토런스 출생·1.73m·오른손잡이·코치·5세 시작·좋아하는 선수가 WTA 공식 프로필과 일치합니다.",
+        "그랜드슬램 표(호주오픈 2026 8강, 롤랑가로스 2026 32강, 윔블던·US오픈 2026 16강)가 ID 332285 기록 페이지와 모두 일치하고, 근거 링크가 이제 올바른 332285 기록 페이지를 가리킵니다.",
+        "과달라하라 2025·2026(WTA 500) 우승, 일클리 2025(WTA 125) 우승, 호바트 2026(WTA 250) 준우승이 기록 페이지의 우승·결승 목록과 정확히 맞고, 빠진 결승이 없습니다.",
+        "커리어 최고 11위(2026년 10월 12일), 2025년 10월 20일 33위, 73위→36위, 2026년 13위 마감이 프로필 경력 요약과 일치합니다.",
+        "프로필 통계 상자 'Singles Titles 1'과 기록 페이지의 불일치를 피해 기록 페이지 기준으로 우승 횟수를 적었습니다.",
+        "FAQ가 '조비치/요비치' 표기 혼동을 직접 풀어 주고, 검색 별칭에 두 표기를 모두 넣었습니다.",
+        "본문이 getSmartTags 키워드를 건드리지 않아 근거 없는 태그가 붙지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자(백핸드 '투핸드')",
+          "reason": "저장된 backhand 'Two-handed'가 표시되지만 WTA 프로필·기록 페이지에 백핸드 형태가 없어 공식 근거가 없습니다. 반박 자료도 없어 거부권은 아닙니다.",
+          "fix": "그랜드슬램 선수 페이지나 WTA 기사로 백핸드 형태를 확인해 출처를 남기거나, 확인 전까지 백핸드 표시를 숨길 수 있는지 검토하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "사이트 안 다른 선수 페이지로 가는 내부 링크가 없습니다. 저장소에 /players/elina-svitolina, /players/alexandra-eala 항목이 있습니다.",
+          "fix": "recentForm의 스비톨리나·이알라 등 사이트에 있는 선수를 /players/ 페이지로 링크하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 확인할 점'",
+          "reason": "관전 포인트가 어느 선수에게나 쓸 수 있는 일반 문장이라 실제 관전에 주는 도움이 적습니다.",
+          "fix": "공식 기사에 나온 구체적 경기 장면(호주오픈 8강 과정, 과달라하라 매치 포인트 세이브)과 연결한 관전 포인트로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "경기 방식 설명이 손잡이 외에는 비어 있습니다.",
+          "fix": "WTA 경기 기사에 나온 경기 내용 묘사를 출처와 함께 보강하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 연도별 표 2026년 행",
+          "reason": "2026 시즌이 한 줄 나열에 그쳐 순위 변화와 주요 승패 흐름을 알기 어렵습니다.",
+          "fix": "호바트 준우승→호주오픈 8강·톱20→과달라하라 방어→10월 11위까지를 날짜와 함께 2~3문장으로 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "recentForm 첫 문장",
+          "reason": "'(2026년 12월 17일 저장본, 12월 18일 확인)'처럼 수집 도구의 캐시 사정을 드러내는 편집용 문구가 독자 문장에 남아 있습니다(1차 검수 권장 사항 미반영).",
+          "fix": "'저장본' 문구를 빼고 '2026년 12월 18일 확인'만 남기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-jovic-profile",
+          "url": "https://www.wtatennis.com/players/332285/iva-jovic",
+          "official": true,
+          "checkedAt": "2026-12-18T21:48:10+09:00",
+          "claims": [
+            "출생일·출생지·키·오른손잡이",
+            "커리어 최고 11위(10월 12일, 2026년 항목)·2026년 13위 마감·현재 13위",
+            "2025 과달라하라 17세 우승·매치 포인트 세이브·73위→36위·일클리 우승·4개 그랜드슬램·10월 20일 33위",
+            "2026 호바트 준우승·호주오픈 8강·톱20·과달라하라 방어·윔블던·US오픈 16강",
+            "2024 와일드카드 US오픈 2회전·W100 타일러 준우승·194위; 2023 25K 레딩; 2022 15K LA 준우승·주니어 US오픈 3회전",
+            "코치·5세 시작·조코비치·벤치치·'Inactive' 표시·오클랜드 2027 기사"
+          ]
+        },
+        {
+          "id": "wta-jovic-record",
+          "url": "https://www.wtatennis.com/players/332285/iva-jovic/record",
+          "official": true,
+          "checkedAt": "2026-12-18T21:48:10+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적: 호주오픈 QF 2026, 롤랑가로스 R32 2026, 윔블던 R16 2026, US오픈 R16 2026",
+            "과달라하라 2025·2026 우승(WTA 500), 일클리 2025 우승(WTA 125), 호바트 2026 준우승(WTA 250)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "Set by the integrator to the time the review file was written (2026-12-18T21:48:10+09:00); the reviewer wrote 2026-12-18T21:47:00+09:00.",
+  "checkedAt": "2026-12-18T21:48:10+09:00",
+  "postReviewEdits": []
+}
