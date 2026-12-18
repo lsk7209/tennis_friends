@@ -1,0 +1,652 @@
+{
+ "author": "Risky batch 24 WTA group A author (executor)",
+ "createdAt": "2026-12-18T21:50:00+09:00",
+ "items": [
+  {
+   "route": "/players/maya-joint",
+   "readerQuestion": "마야 조인트는 어떤 투어 기록을 가진 선수이고, 그랜드슬램 최고 성적과 2026년 시즌은 어땠나?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "maya-joint",
+     "field": "longBio",
+     "newValue": "마야 조인트(Maya Joint)는 2006년 4월 16일 미국 디트로이트에서 태어난 호주 국적의 WTA 선수로, 키 1.67m의 오른손잡이입니다. WTA 공식 프로필 기준 2025년 라바트와 이스트본에서 WTA 250 단식 타이틀을 땄고, 2026년 서울에서 준우승했습니다. 커리어 최고 단식 순위는 28위(2026년 2월 16일)입니다."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "maya-joint",
+     "field": "birthDate",
+     "newValue": "2006-04-16"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "maya-joint",
+     "field": "height",
+     "newValue": "1.67m"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "maya-joint",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2025년 라바트·이스트본 WTA 250 단식 2승을 거둔 호주의 2006년생 마야 조인트 프로필입니다. 기록은 WTA 공식 자료 기준입니다.",
+      "whyNotable": "<p>마야 조인트(Maya Joint)는 호주 국적의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/330544/maya-joint\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 2006년 4월 16일 미국 미시간주 디트로이트에서 태어났고, 키는 1.67m, 오른손잡이입니다.</p><p>프로필에 정리된 주요 기록은 다음과 같습니다.</p><ul><li>WTA 단식 우승 2회: 2025년 라바트, 2025년 이스트본(두 대회 모두 WTA 250, 기록 페이지 기준).</li><li>WTA 단식 준우승: 2026년 서울(결승에서 같은 호주의 킴벌리 버렐에게 패배).</li><li>WTA 125 단식 준우승: 2024년 바르샤바.</li><li>복식: 프로필 경력 요약에는 2025년 라바트(칼라시니코바와 함께), 2026년 아부다비(알렉산드로바와 함께), 2026년 몬테레이(쉬(Xu)와 함께) 우승이 적혀 있습니다. 다만 같은 페이지의 통계 상자는 복식 타이틀을 2개로 표시해 서로 맞지 않습니다.</li></ul><p>커리어 최고 단식 순위는 28위로, 프로필 경력 요약은 2026년 2월 16일에 도달했다고 적고 있습니다. 2025년은 당시 커리어 최고인 32위로 마쳤습니다.</p>",
+      "playStyle": "<p>WTA 공식 프로필이 확인해 주는 경기 관련 정보는 오른손잡이라는 점뿐입니다. 백핸드 형태는 공식 프로필에 적혀 있지 않아 이 페이지에서도 확인된 정보로 다루지 않습니다.</p><p>프로필 소개란에는 유치원 때 테니스를 시작했고, 아버지 마이클 조인트가 프로 스쿼시 선수였으며, 현재 코치는 크리스 마호니라고 적혀 있습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>2026년 서울 결승처럼 첫 세트 초반 리드를 지키는지, 실책 수가 경기 흐름에 어떤 영향을 주는지 기록해 보세요.</li><li>단식과 복식을 같은 대회에서 병행할 때 결과가 어떻게 달라지는지 비교해 보세요.</li></ul>",
+      "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"마야 조인트 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 18일 확인)\" tabindex=\"0\"><table><caption>마야 조인트 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전(128강)</td><td>2025·2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전(128강)</td><td>2025·2026년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전(64강)</td><td>2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전(64강)</td><td>2024·2025·2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/330544/maya-joint/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a></p><h3>연도별 주요 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"마야 조인트 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 18일 확인)\" tabindex=\"0\"><table><caption>마야 조인트 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2024년</th><td>US오픈 예선 통과로 투어 본선 데뷔, 본선 첫 승 후 2회전에서 14번 시드 키스에게 패배. WTA 125 바르샤바 준우승. 119위로 시즌 마감</td></tr><tr><th scope=\"row\">2025년</th><td>라바트·이스트본에서 WTA 투어 단식 첫 두 타이틀. 톱100·톱50 첫 진입, 당시 커리어 최고 32위로 시즌 마감. 라바트에서 첫 투어 복식 우승</td></tr><tr><th scope=\"row\">2026년</th><td>2월 16일 커리어 최고 28위. 애들레이드·도쿄 8강, 서울 준우승. 아부다비·몬테레이 복식 우승</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/330544/maya-joint\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a></p>",
+      "signatureMatch": {
+       "title": "2026 서울 결승 (준우승)",
+       "date": "2026-09-27",
+       "description": "WTA 공식 기사에 따르면 조인트는 2026년 9월 서울 결승에서 같은 호주의 킴벌리 버렐에게 4-6, 2-6으로 졌습니다. 2-0으로 앞서며 출발했지만 첫 세트를 내줬고, 기사 기준 실책 41개·위너 12개를 기록했습니다.",
+       "sourceUrl": "https://www.wtatennis.com/news/4582300/birrell-wins-first-wta-tour-singles-title-in-all-australian-final"
+      },
+      "fanAppeal": "<p>단식과 복식 모두 투어 결승 경험이 있어 두 대진표를 함께 챙겨 볼 만한 선수입니다(편집부 정리).</p>",
+      "recentForm": "<p><a href=\"https://www.wtatennis.com/players/330544/maya-joint\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)은 현재 단식 순위를 표시하지 않고 복식 순위를 26위로 표시합니다. 최근 소식 목록에는 2026년 도쿄에서 치르스테아·부크사를 꺾고 8강에 오른 경기, 베이징에서 크라우스에게 진 경기, 홍콩 2회전에서 사카리에게 진 경기가 올라 있습니다.</p><p>프로필 사진 옆에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 설명되어 있지 않습니다. 순위와 출전 상태는 WTA 공식 프로필에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "마야 조인트는 WTA 투어에서 우승한 적이 있나요?",
+        "answer": "네. WTA 공식 기록 페이지 기준 2025년 라바트와 이스트본에서 WTA 250 단식 타이틀을 땄습니다."
+       },
+       {
+        "question": "조인트의 커리어 최고 순위는?",
+        "answer": "WTA 공식 프로필 기준 단식 28위이며, 경력 요약에는 2026년 2월 16일에 도달했다고 적혀 있습니다."
+       },
+       {
+        "question": "미국에서 태어났는데 왜 호주 선수인가요?",
+        "answer": "WTA 공식 프로필은 출생지를 미국 미시간주 디트로이트로, 국적을 호주(AUS)로 표기합니다. 국적을 정한 배경은 프로필에 설명되어 있지 않습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "maya-joint",
+     "field": "title",
+     "newValue": "마야 조인트 프로필 | 호주·2025 라바트·이스트본 WTA 250 2승·최고 28위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "maya-joint",
+     "field": "description",
+     "newValue": "마야 조인트(Maya Joint) 프로필. 2006년생 호주 선수로 2025년 라바트·이스트본 WTA 250 우승, 2026 서울 준우승, 커리어 최고 28위, 그랜드슬램 기록을 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "maya-joint",
+     "field": "aliases",
+     "newValue": [
+      "Maya Joint",
+      "조인트",
+      "마야 조인트"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "maya-joint",
+     "field": "focus",
+     "newValue": "2025 라바트·이스트본 WTA 250 단식 우승, 2026 서울 준우승, 커리어 최고 28위(2026년 2월 16일), 그랜드슬램 최고 2회전"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/330544/maya-joint",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2006-04-16 디트로이트 출생, 호주(AUS), 1.67m, 오른손잡이",
+      "단식 우승 2025 라바트·이스트본, 2026 서울 준우승, 2024 WTA 125 바르샤바 준우승",
+      "복식 우승 2025 라바트(칼라시니코바), 2026 아부다비(알렉산드로바), 2026 몬테레이(Xu)",
+      "커리어 최고 28위(2월 16일, 2026년 항목), 2025년 32위로 마감",
+      "2024 US오픈 예선 통과·본선 1승 후 키스에게 패, 2024년 119위 마감",
+      "2026 애들레이드·도쿄 8강",
+      "코치 크리스 마호니, 아버지 마이클 조인트 전 프로 스쿼시 선수, 유치원 때 시작",
+      "현재 복식 26위, 단식 현재 순위 미표시, 'Inactive' 표시",
+      "최근 소식: 도쿄 치르스테아·부크사전 승, 베이징 크라우스전 패, 홍콩 사카리전 패"
+     ],
+     "limitations": "백핸드 형태 미기재. 통계 상자의 복식 타이틀 2개와 경력 요약의 복식 우승 3건이 불일치. 최근 소식은 상대 시점(1~2개월 전)만 표시. 'Inactive' 표시의 의미는 설명 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/330544/maya-joint/record",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "그랜드슬램 최고 성적: 호주오픈·롤랑가로스 128강(2025·2026), 윔블던 64강(2026), US오픈 64강(2024·2025·2026)",
+      "라바트·이스트본 2025 우승은 WTA 250 그룹"
+     ],
+     "limitations": "2026 서울 대회 등급은 이 페이지에 표시되지 않아 본문에서 등급을 적지 않음. 페이지 뒷부분 2만 자는 읽지 못함."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/4582300/birrell-wins-first-wta-tour-singles-title-in-all-australian-final",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026-09-27 서울 결승 버렐 6-4, 6-2 승(조인트 패)",
+      "조인트 2-0 리드 후 첫 세트 내줌, 실책 41개·위너 12개"
+     ],
+     "limitations": "대회 등급(WTA 250/500)은 기사에 없음."
+    }
+   ],
+   "removedClaims": [
+    "템플릿의 근거 없는 플레이스타일·강점 평가 전부",
+    "2026년 대회 등급 표기(서울)"
+   ],
+   "notes": "female.ts 의 maya-joint 스텁이 렌더링됨(new-30.ts·scheduled-20.ts에 없음). backhand는 WTA 프로필에 없어 저장값(Two-handed) 유지, 변경하지 않음."
+  },
+  {
+   "route": "/players/lois-boisson",
+   "readerQuestion": "로이스 부아송은 2025년 롤랑가로스 4강 이후 어떤 기록을 남겼고, 그랜드슬램 최고 성적은 무엇인가?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "lois-boisson",
+     "field": "longBio",
+     "newValue": "로이스 부아송(Loïs Boisson)은 2003년 5월 16일 프랑스 디종에서 태어난 WTA 선수로, 키 1.75m의 오른손잡이입니다. WTA 공식 프로필 기준 2025년 롤랑가로스에 와일드카드로 출전해 4강에 올랐고, 같은 해 함부르크(WTA 250)에서 첫 투어 단식 타이틀을 땄습니다. 커리어 최고 단식 순위는 34위입니다."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "lois-boisson",
+     "field": "birthDate",
+     "newValue": "2003-05-16"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "lois-boisson",
+     "field": "height",
+     "newValue": "1.75m"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "lois-boisson",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2025년 롤랑가로스 와일드카드 4강과 함부르크 WTA 250 우승을 기록한 프랑스의 2003년생 로이스 부아송 프로필입니다.",
+      "whyNotable": "<p>로이스 부아송(Loïs Boisson)은 프랑스의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/328884/lois-boisson\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 2003년 5월 16일 프랑스 디종에서 태어났고, 키는 1.75m, 오른손잡이입니다.</p><p>프로필에 정리된 주요 기록은 다음과 같습니다.</p><ul><li>2025년 롤랑가로스: 와일드카드로 그랜드슬램 본선에 처음 나서 4강에 올랐고, 그 과정에서 톱10 선수 2명을 꺾었습니다.</li><li>WTA 단식 우승: 2025년 함부르크(WTA 250, 기록 페이지 기준). 프로필은 첫 투어 타이틀로 기록합니다.</li><li>WTA 125 단식: 2024년 생말로 우승, 2026년 아다나 준우승.</li><li>2024년: ITF 18연승과 당시 커리어 최고 152위(5월) 뒤, WTA 125 파리 대회에서 전방십자인대를 다쳐 시즌을 일찍 마쳤습니다.</li></ul><p>프로필의 커리어 최고 단식 순위는 34위이며 날짜는 적혀 있지 않습니다. 경력 요약에는 2025년을 당시 커리어 최고 36위로 마쳤다고 적혀 있습니다.</p>",
+      "playStyle": "<p>WTA 공식 프로필이 확인해 주는 경기 관련 정보는 오른손잡이라는 점뿐입니다. 백핸드 형태는 공식 프로필에 적혀 있지 않습니다.</p><p>프로필 소개란에 따르면 코치는 플로리앙 레네, 리옹에서 훈련하고 안시에 삽니다. 8살 때 휴가지에서 한 코치가 재능을 알아본 것을 계기로 테니스를 시작했고, 아버지 얀 부아송은 농구 선수 출신 지도자입니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>롤랑가로스 4강 이후 2026년 각 대회 1회전 결과를 표로 모아 회복 흐름을 직접 확인해 보세요.</li><li>같은 프랑스 선수와의 대결(2026년 신시내티 파리전 등)에서 결과가 어땠는지 기록해 보세요.</li></ul>",
+      "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"로이스 부아송 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 18일 확인)\" tabindex=\"0\"><table><caption>로이스 부아송 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>본선 출전 기록 없음</td><td>-</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4강</td><td>2025년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전(128강)</td><td>2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전(128강)</td><td>2025·2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/328884/lois-boisson/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a></p><h3>연도별 주요 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"로이스 부아송 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 18일 확인)\" tabindex=\"0\"><table><caption>로이스 부아송 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2019년</th><td>16세에 ITF 투어 시작</td></tr><tr><th scope=\"row\">2021년</th><td>리옹·롤랑가로스에서 첫 투어 예선 출전</td></tr><tr><th scope=\"row\">2022년</th><td>ITF W15 디종에서 첫 ITF 타이틀</td></tr><tr><th scope=\"row\">2024년</th><td>WTA 125 생말로 우승, ITF 18연승, 5월 당시 커리어 최고 152위. WTA 125 파리에서 전방십자인대 부상으로 시즌 조기 종료</td></tr><tr><th scope=\"row\">2025년</th><td>롤랑가로스 와일드카드로 그랜드슬램 본선 데뷔 후 4강(톱10 2명 격파). 함부르크에서 첫 투어 타이틀. 36위로 시즌 마감</td></tr><tr><th scope=\"row\">2026년</th><td>WTA 125 아다나 준우승</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/328884/lois-boisson\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a></p>",
+      "signatureMatch": {
+       "title": "2025 롤랑가로스 4강",
+       "date": "2025",
+       "description": "WTA 공식 프로필은 부아송이 2025년 롤랑가로스에 와일드카드로 출전해 그랜드슬램 본선 데뷔 무대에서 4강까지 올랐고, 그 과정에서 톱10 선수 2명을 이겼다고 기록합니다. WTA 기록 페이지 기준으로 2025년 이 대회 성적은 5승 1패이고, 롤랑가로스 통산 승패는 5승 2패입니다.",
+       "sourceUrl": "https://www.wtatennis.com/players/328884/lois-boisson"
+      },
+      "fanAppeal": "<p>큰 부상 뒤 복귀 시즌에 안방 그랜드슬램 4강을 만든 과정이 공식 기록으로 남아 있어, 이후 시즌 결과를 그 기준과 비교해 보기 좋은 선수입니다(편집부 정리).</p>",
+      "recentForm": "<p><a href=\"https://www.wtatennis.com/players/328884/lois-boisson\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 11월 27일 저장본, 12월 18일 확인)은 현재 단식 순위를 262위로 표시합니다. 최근 소식 목록에는 2026년 윔블던 1회전에서 리바키나에게 진 경기, 토론토에서 루지치에게 진 경기, 신시내티에서 크루거를 꺾는 등 2승을 거둔 뒤 3회전(32강)에서 파리에게 진 경기, 과달라하라 1회전에서 우드바르디에게 진 경기가 올라 있습니다.</p><p>프로필 사진 옆에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 설명되어 있지 않습니다. 순위와 출전 상태는 WTA 공식 프로필에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "부아송의 그랜드슬램 최고 성적은?",
+        "answer": "WTA 공식 기록 페이지 기준 2025년 롤랑가로스 4강입니다. 와일드카드로 출전한 첫 그랜드슬램 본선이었습니다."
+       },
+       {
+        "question": "부아송은 WTA 투어에서 우승한 적이 있나요?",
+        "answer": "네. 2025년 함부르크(WTA 250)에서 첫 투어 단식 타이틀을 땄고, 2024년 WTA 125 생말로에서도 우승했습니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "WTA 공식 프로필 기준 단식 34위이며, 도달 날짜는 프로필에 적혀 있지 않습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "lois-boisson",
+     "field": "title",
+     "newValue": "로이스 부아송 프로필 | 프랑스·2025 롤랑가로스 4강·함부르크 WTA 250 우승"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "lois-boisson",
+     "field": "description",
+     "newValue": "로이스 부아송(Loïs Boisson) 프로필. 2003년생 프랑스 선수로 2025년 롤랑가로스 와일드카드 4강, 함부르크 WTA 250 우승, 커리어 최고 34위, 그랜드슬램 기록을 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "lois-boisson",
+     "field": "aliases",
+     "newValue": [
+      "Lois Boisson",
+      "Loïs Boisson",
+      "부아송",
+      "루아 부아송",
+      "로이스 부아송"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "lois-boisson",
+     "field": "focus",
+     "newValue": "2025 롤랑가로스 와일드카드 4강, 2025 함부르크 WTA 250 우승, 2024 WTA 125 생말로 우승, 커리어 최고 34위"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/328884/lois-boisson",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2003-05-16 디종 출생, 프랑스, 1.75m, 오른손잡이",
+      "2025 롤랑가로스 와일드카드 본선 데뷔 4강, 톱10 2명 격파",
+      "2025 함부르크 첫 투어 타이틀, 2024 WTA 125 생말로 우승, 2026 WTA 125 아다나 준우승",
+      "2024 ITF 18연승·5월 커리어 최고 152위, WTA 125 파리에서 전방십자인대 부상으로 시즌 조기 종료",
+      "2022 W15 디종 첫 ITF 타이틀, 2021 리옹·롤랑가로스 첫 예선, 2019 16세 ITF 시작",
+      "커리어 최고 34위(날짜 없음), 2025년 36위로 마감",
+      "현재 단식 262위, 'Inactive' 표시",
+      "코치 플로리앙 레네, 리옹 훈련·안시 거주, 8세 시작, 아버지 얀 부아송 농구 선수 출신 지도자",
+      "최근 소식: 윔블던 리바키나전, 토론토 루지치전, 신시내티 2승(크루거전 승 포함) 뒤 3회전(32강) 파리전 패, 과달라하라 우드바르디전 패"
+     ],
+     "limitations": "WebFetch가 2026-11-27 저장본을 반환. 커리어 최고 34위의 도달 날짜 없음. 롤랑가로스에서 꺾은 톱10 선수 이름과 4강 상대는 이 페이지에 없어 본문에 적지 않음. 백핸드 형태 미기재. 'Inactive' 의미 설명 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/328884/lois-boisson/record",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "롤랑가로스 4강(2025년 5승 1패, 롤랑가로스 통산 5승 2패), 윔블던 128강(2026), US오픈 128강(2025·2026), 호주오픈 출전 기록 없음",
+      "함부르크 2025 우승(WTA 250 그룹), 생말로 2024 우승(WTA 125)"
+     ],
+     "limitations": "WebFetch가 2026-09-21 저장본을 반환해 그 뒤의 2026 아다나 준우승은 이 페이지가 아니라 프로필에서 확인함."
+    }
+   ],
+   "removedClaims": [
+    "템플릿의 근거 없는 플레이스타일·강점 평가 전부",
+    "'클레이 강자' 류 표현(공식 근거 없음)"
+   ],
+   "notes": "female.ts 의 lois-boisson 스텁이 렌더링됨. backhand는 공식 프로필에 없어 저장값 유지. 이름 표기 '로이스 부아송'은 유지(Loïs의 프랑스어 발음에 가까움), 별칭에 '루아 부아송' 추가."
+  },
+  {
+   "route": "/players/victoria-mboko",
+   "readerQuestion": "빅토리아 음보코는 어떤 우승 기록을 가졌고, 2026년 무릎 부상 이후 상태는 어떤가?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "victoria-mboko",
+     "field": "longBio",
+     "newValue": "빅토리아 음보코(Victoria Mboko)는 2006년 8월 26일 미국 샬럿에서 태어나 토론토에서 자란 캐나다의 WTA 선수로, 키 1.80m의 오른손잡이입니다. WTA 공식 프로필 기준 2025년 몬트리올(WTA 1000)과 홍콩(WTA 250)에서 우승했고, 커리어 최고 단식 순위는 9위(2026년 3월)입니다. 2026년 6월 퀸즈 클럽 대회에서 무릎을 다쳐 남은 시즌을 결장했습니다."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "victoria-mboko",
+     "field": "birthDate",
+     "newValue": "2006-08-26"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "victoria-mboko",
+     "field": "height",
+     "newValue": "1.80m"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "victoria-mboko",
+     "field": "careerStatus",
+     "newValue": "부상으로 2026 시즌 조기 종료 (2026년 6월 퀸즈 클럽)"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "victoria-mboko",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2025년 몬트리올 WTA 1000과 홍콩 WTA 250 우승, 커리어 최고 9위를 기록한 캐나다의 빅토리아 음보코 프로필입니다.",
+      "whyNotable": "<p>빅토리아 음보코(Victoria Mboko)는 캐나다의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/331006/victoria-mboko\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 2006년 8월 26일 미국 노스캐롤라이나주 샬럿에서 태어나 어릴 때 토론토로 이주했고, 키는 1.80m, 오른손잡이입니다.</p><p>프로필에 정리된 주요 기록은 다음과 같습니다.</p><ul><li>WTA 단식 우승 2회: 2025년 몬트리올(WTA 1000), 2025년 홍콩(WTA 250).</li><li>2025년 몬트리올: 18세 와일드카드로 출전해 첫 타이틀을 땄고, 그 과정에서 당시 2위 코코 고프를 꺾어 첫 톱10 승리를 기록했습니다.</li><li>WTA 단식 준우승: 2026년 애들레이드, 스트라스부르, 도하(WTA 1000).</li><li>WTA 125 단식 준우승: 2025년 파르마.</li></ul><p>커리어 최고 단식 순위는 9위입니다. 프로필 경력 요약에 따르면 2026년 2월 16일 처음 톱10에 들었고 같은 해 3월 9위까지 올랐습니다(정확한 날짜는 적혀 있지 않습니다).</p>",
+      "playStyle": "<p>WTA 공식 프로필이 확인해 주는 경기 관련 정보는 오른손잡이라는 점과 키 1.80m라는 점입니다. 백핸드 형태는 공식 프로필에 적혀 있지 않습니다.</p><p>프로필 소개란에 따르면 코치는 빔 피세테이며, 토론토 WTA 1000 경기장(소베이스 스타디움)에서 테니스를 보며 자랐습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>2026년 결승 세 번(애들레이드·스트라스부르·도하)의 상대와 점수를 직접 찾아 비교해 보세요.</li><li>부상 복귀 후 첫 대회에서 경기 수와 일정 관리가 어떻게 달라지는지 지켜보세요.</li></ul>",
+      "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"빅토리아 음보코 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 18일 확인)\" tabindex=\"0\"><table><caption>빅토리아 음보코 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4회전(16강)</td><td>2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전(32강)</td><td>2025·2026년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전(64강)</td><td>2025년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전(128강)</td><td>2025년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/331006/victoria-mboko/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a></p><h3>연도별 주요 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"빅토리아 음보코 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 18일 확인)\" tabindex=\"0\"><table><caption>빅토리아 음보코 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2021년</th><td>14세에 ITF W15 프로쿠플리예(세르비아)에서 첫 ITF 대회</td></tr><tr><th scope=\"row\">2022년</th><td>WTA 1000 토론토 예선, WTA 250 그랜비 본선으로 투어 첫 출전. ITF W25 새스커툰 첫 타이틀</td></tr><tr><th scope=\"row\">2023년</th><td>ITF W60 새스커툰 우승</td></tr><tr><th scope=\"row\">2024년</th><td>ITF만 출전, W35 다름슈타트 우승, 처음 톱300 진입</td></tr><tr><th scope=\"row\">2025년</th><td>300위 밖에서 시작해 몬트리올(WTA 1000)·홍콩(WTA 250) 우승, 당시 커리어 최고 18위로 마감</td></tr><tr><th scope=\"row\">2026년</th><td>애들레이드·스트라스부르·도하 준우승, 인디언웰스·마이애미 8강, 2월 16일 톱10 첫 진입·3월 9위. 런던 퀸즈 대회에서 무릎을 다쳐 남은 시즌 결장</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/331006/victoria-mboko\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a></p>",
+      "signatureMatch": {
+       "title": "2025 몬트리올 WTA 1000 우승",
+       "date": "2025",
+       "description": "WTA 공식 프로필은 2025년 몬트리올 우승을 홈 관중 앞에서 거둔 첫 WTA 타이틀로 기록합니다. 18세 와일드카드였던 음보코는 이 대회에서 당시 2위 고프를 꺾고 첫 톱10 승리도 올렸습니다.",
+       "sourceUrl": "https://www.wtatennis.com/players/331006/victoria-mboko"
+      },
+      "fanAppeal": "<p>300위 밖에서 시작한 시즌에 WTA 1000 타이틀까지 간 과정이 연도별 기록으로 남아 있어, 순위 변화를 따라가며 보기 좋은 선수입니다(편집부 정리).</p>",
+      "recentForm": "<p><a href=\"https://www.wtatennis.com/news/4518167/mboko-withdraws-from-wimbledon-due-to-knee-injury\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기사</a>(2026년 6월 12일)에 따르면 음보코는 런던 퀸즈 클럽 대회(HSBC 챔피언십) 단식 2회전 카롤리나 플리스코바전에서 미끄러져 왼쪽 무릎을 다쳤고 윔블던에 불참했습니다. <a href=\"https://www.wtatennis.com/players/331006/victoria-mboko\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 11월 25일 저장본, 12월 18일 확인)은 이 부상으로 남은 시즌을 결장했다고 적고, 현재 단식 순위를 21위로 표시합니다.</p><p>프로필 사진 옆에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 따로 설명되어 있지 않습니다. 복귀 일정은 공식 발표를 기준으로 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "음보코의 가장 큰 우승은?",
+        "answer": "WTA 공식 프로필 기준 2025년 몬트리올 WTA 1000 우승입니다. 18세 와일드카드로 출전해 첫 투어 타이틀을 땄습니다."
+       },
+       {
+        "question": "음보코는 2026년 하반기에 왜 경기를 뛰지 않았나요?",
+        "answer": "WTA 공식 기사(2026년 6월 12일)에 따르면 퀸즈 클럽 대회에서 왼쪽 무릎을 다쳐 윔블던에 불참했고, WTA 프로필은 남은 시즌을 결장했다고 적고 있습니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "WTA 공식 프로필 기준 단식 9위입니다. 경력 요약에는 2026년 3월에 도달했다고만 적혀 있고 정확한 날짜는 없습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "victoria-mboko",
+     "field": "title",
+     "newValue": "빅토리아 음보코 프로필 | 캐나다·2025 몬트리올 WTA 1000 우승·최고 9위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "victoria-mboko",
+     "field": "description",
+     "newValue": "빅토리아 음보코(Victoria Mboko) 프로필. 2006년생 캐나다 선수로 2025년 몬트리올 WTA 1000·홍콩 WTA 250 우승, 커리어 최고 9위, 2026 무릎 부상과 그랜드슬램 기록을 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "victoria-mboko",
+     "field": "aliases",
+     "newValue": [
+      "Victoria Mboko",
+      "음보코",
+      "빅토리아 엠보코",
+      "빅토리아 음보코"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "victoria-mboko",
+     "field": "focus",
+     "newValue": "2025 몬트리올 WTA 1000 우승(고프 격파), 2025 홍콩 WTA 250 우승, 커리어 최고 9위(2026년 3월), 2026 호주오픈 16강, 2026년 6월 무릎 부상"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/331006/victoria-mboko",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2006-08-26 샬럿 출생, 캐나다, 1.80m, 오른손잡이, 어릴 때 토론토 이주",
+      "2025 몬트리올(WTA 1000)·홍콩(WTA 250) 우승, 18세 와일드카드로 몬트리올 우승·2위 고프 격파",
+      "2026 애들레이드·스트라스부르·도하(WTA 1000) 준우승, 인디언웰스·마이애미 8강",
+      "2026-02-16 톱10 첫 진입, 2026년 3월 9위, 커리어 최고 9위",
+      "2025년 300위 밖에서 시작, 18위로 마감",
+      "2025 WTA 125 파르마 준우승, ITF W25·W60 새스커툰, W35 다름슈타트 우승, 2021 W15 프로쿠플리예 첫 ITF",
+      "퀸즈 클럽에서 무릎 부상, 남은 시즌 결장",
+      "현재 단식 21위, 'Inactive' 표시, 코치 빔 피세테, 소베이스 스타디움에서 테니스 보며 성장"
+     ],
+     "limitations": "WebFetch가 2026-11-25 저장본 반환. 커리어 최고 9위의 정확한 날짜 없음(3월만). 백핸드 형태 미기재. 'Inactive' 의미 설명 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/331006/victoria-mboko/record",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "그랜드슬램 최고 성적: 호주오픈 16강(2026), 롤랑가로스 32강(2025·2026), 윔블던 64강(2025), US오픈 128강(2025)"
+     ],
+     "limitations": "통계 상자의 'Singles Titles 0'은 같은 페이지 우승 기록과 맞지 않아 사용하지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/4518167/mboko-withdraws-from-wimbledon-due-to-knee-injury",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026-06-12 기사: HSBC 챔피언십 2회전 플리스코바전에서 미끄러져 왼쪽 무릎 부상, 윔블던 불참"
+     ],
+     "limitations": "부상의 정확한 진단명과 복귀 시점은 이 기사에 없음."
+    }
+   ],
+   "removedClaims": [
+    "템플릿의 근거 없는 플레이스타일·강점 평가 전부",
+    "'현역 선수' 상태 표시(2026년 6월 부상으로 시즌 조기 종료가 공식 확인되어 careerStatus 설정)"
+   ],
+   "notes": "female.ts 의 victoria-mboko 스텁이 렌더링됨. careerStatus를 '부상으로 2026 시즌 조기 종료 (2026년 6월 퀸즈 클럽)'으로 설정(WTA 기사 2026-06-12와 프로필의 '남은 시즌 결장' 문구 근거). 2027 시즌 복귀가 공식 발표되면 해제 필요. backhand는 공식 근거 없어 저장값 유지."
+  },
+  {
+   "route": "/players/alexandra-eala",
+   "readerQuestion": "알렉산드라 이알라는 필리핀 테니스에서 어떤 첫 기록을 세웠고, 그랜드슬램 최고 성적은 무엇인가?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alexandra-eala",
+     "field": "longBio",
+     "newValue": "알렉산드라 이알라(Alexandra Eala)는 2005년 5월 23일 필리핀 케손시티에서 태어난 WTA 선수로, 키 1.75m의 왼손잡이입니다. WTA 공식 자료 기준 2025년 마이애미 WTA 1000 4강에 올랐고, 2026년 워싱턴(WTA 500)에서 필리핀 선수 첫 WTA 투어 단식 타이틀을 땄습니다. 커리어 최고 단식 순위는 15위입니다."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alexandra-eala",
+     "field": "birthDate",
+     "newValue": "2005-05-23"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alexandra-eala",
+     "field": "height",
+     "newValue": "1.75m"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alexandra-eala",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2026년 워싱턴 WTA 500에서 필리핀 선수 첫 WTA 투어 단식 타이틀을 딴 왼손잡이 알렉산드라 이알라 프로필입니다.",
+      "whyNotable": "<p>알렉산드라 이알라(Alexandra Eala)는 필리핀의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/330332/x\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 2005년 5월 23일 필리핀 케손시티에서 태어났고, 키는 1.75m, 왼손잡이입니다.</p><p>공식 자료에 정리된 주요 기록은 다음과 같습니다.</p><ul><li>2026년 워싱턴(WTA 500) 우승: WTA 공식 기사는 필리핀 선수의 첫 WTA 투어 단식 타이틀로 기록합니다.</li><li>WTA 125 단식 우승: 2025년 과달라하라, 2026년 버밍엄.</li><li>WTA 단식 준우승: 2025년 이스트본(WTA 250), 2026년 홍콩(WTA 250, 클레어 리우에게 패배).</li><li>2025년 마이애미(WTA 1000): 와일드카드로 4강에 오르며 당시 5위 매디슨 키스, 2위 이가 시비옹테크를 연달아 꺾었습니다. 프로필은 필리핀 선수 첫 WTA 1000 4강이자 첫 톱100 진입으로 기록합니다.</li></ul><p>프로필의 커리어 최고 단식 순위는 15위이며 날짜는 적혀 있지 않습니다.</p>",
+      "playStyle": "<p>WTA 공식 프로필이 확인해 주는 경기 관련 정보는 왼손잡이라는 점입니다. 백핸드 형태는 공식 프로필에 적혀 있지 않습니다.</p><p>프로필 소개란에 따르면 코치는 호안 보스크이고, 스페인 마요르카의 라파엘 나달 아카데미에서 훈련하며, 4살에 테니스를 시작했습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>왼손잡이 선수를 상대로 상대 선수가 랠리 방향을 어떻게 바꾸는지 관찰해 보세요.</li><li>2026년 홍콩 결승처럼 경기 중 연속 실점 구간이 생길 때 흐름을 어떻게 끊는지 기록해 보세요.</li></ul>",
+      "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"알렉산드라 이알라 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 18일 확인)\" tabindex=\"0\"><table><caption>알렉산드라 이알라 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전(128강)</td><td>2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전(128강)</td><td>2025·2026년</td></tr><tr><th scope=\"row\">윔블던</th><td>4회전(16강)</td><td>2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전(32강)</td><td>2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/330332/alexandra-eala/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a></p><h3>연도별 주요 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"알렉산드라 이알라 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 18일 확인)\" tabindex=\"0\"><table><caption>알렉산드라 이알라 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2020년</th><td>14세에 ITF 투어 시작</td></tr><tr><th scope=\"row\">2022년</th><td>ITF 치앙라이 $25K에서 첫 ITF 타이틀, 마이애미 본선 첫 경기</td></tr><tr><th scope=\"row\">2023년</th><td>호주오픈 예선으로 그랜드슬램 첫 출전, 처음 톱200 진입</td></tr><tr><th scope=\"row\">2024년</th><td>WTA 1000 마드리드 2회전, ITF W100 비토리아-가스테이스 우승, 7월 당시 커리어 최고 143위</td></tr><tr><th scope=\"row\">2025년</th><td>마이애미 와일드카드 4강(키스·시비옹테크 격파), 이스트본 준우승, WTA 125 과달라하라 우승, 50위로 시즌 마감</td></tr><tr><th scope=\"row\">2026년</th><td>워싱턴 WTA 500 우승, WTA 125 버밍엄 우승, 윔블던 16강, 홍콩 준우승</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/330332/x\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a></p>",
+      "signatureMatch": {
+       "title": "2026 워싱턴 결승 페굴라전",
+       "date": "2026-08-03",
+       "description": "WTA 공식 기사에 따르면 이알라는 2026년 워싱턴(무바달라 DC 오픈) 결승에서 1번 시드 제시카 페굴라를 4-6, 6-4, 6-0으로 꺾었습니다. 비로 경기가 중단됐을 때 페굴라가 앞서 있었고, 기사는 필리핀 선수의 첫 WTA 투어 단식 타이틀로 기록했습니다.",
+       "sourceUrl": "https://www.wtatennis.com/news/4553195/eala-completes-pegula-comeback-to-win-washington-first-wta-title-for-the-philippines"
+      },
+      "fanAppeal": "<p>필리핀 테니스의 여러 '첫 기록'이 공식 자료에 연속으로 남아 있어, 다음 대회마다 새 기록이 나오는지 지켜보는 재미가 있는 선수입니다(편집부 정리).</p>",
+      "recentForm": "<p><a href=\"https://www.wtatennis.com/players/330332/x\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 11월 18일 저장본, 12월 18일 확인)은 현재 단식 순위를 15위로 표시하고, 최근 소식 목록에 2026년 홍콩에서 루지치·사카리를 꺾고 결승에 올랐다가 클레어 리우에게 진 경기와 '새 커리어 최고 순위' 소식을 올려 두었습니다. 같은 WTA 사이트의 이바 요비치 프로필 소식 목록에는 이알라가 2027 시즌을 오클랜드에서 시작한다는 기사가 올라 있습니다.</p><p>프로필 사진 옆에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 설명되어 있지 않습니다. 순위는 WTA 공식 프로필에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "이알라의 첫 WTA 투어 우승은 언제인가요?",
+        "answer": "WTA 공식 기사(2026년 8월 3일) 기준 2026년 워싱턴 대회입니다. 결승에서 제시카 페굴라를 4-6, 6-4, 6-0으로 꺾었습니다."
+       },
+       {
+        "question": "이알라의 그랜드슬램 최고 성적은?",
+        "answer": "WTA 공식 기록 페이지 기준 2026년 윔블던 4회전(16강)입니다. US오픈은 2026년 3회전, 호주오픈과 롤랑가로스는 1회전이 최고 성적입니다."
+       },
+       {
+        "question": "이알라는 왼손잡이인가요?",
+        "answer": "네. WTA 공식 프로필에 왼손잡이(Left-Handed)로 적혀 있습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "alexandra-eala",
+     "field": "title",
+     "newValue": "알렉산드라 이알라 프로필 | 필리핀·2026 워싱턴 WTA 500 우승·최고 15위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "alexandra-eala",
+     "field": "description",
+     "newValue": "알렉산드라 이알라(Alexandra Eala) 프로필. 2005년생 필리핀 왼손잡이로 2026년 워싱턴 WTA 500 우승, 2025 마이애미 4강, 커리어 최고 15위, 그랜드슬램 기록을 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "alexandra-eala",
+     "field": "aliases",
+     "newValue": [
+      "Alexandra Eala",
+      "Alex Eala",
+      "알렉스 이알라",
+      "이알라",
+      "알렉산드라 이알라"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "alexandra-eala",
+     "field": "focus",
+     "newValue": "2026 워싱턴 WTA 500 우승(필리핀 첫 WTA 투어 단식 타이틀), 2025 마이애미 와일드카드 4강, 2026 윔블던 16강, 커리어 최고 15위, 왼손잡이"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/330332/x",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2005-05-23 케손시티 출생, 필리핀(PHI), 1.75m, 왼손잡이",
+      "커리어 최고 15위(날짜 없음), 현재 15위, 'Inactive' 표시",
+      "2025 마이애미 와일드카드 4강, 5위 키스·2위 시비옹테크 격파, 필리핀 첫 WTA 1000 4강·첫 톱100",
+      "2025 이스트본 준우승, 2025 WTA 125 과달라하라 우승, 2025년 50위 마감",
+      "2026 홍콩 준우승(클레어 리우), 최근 소식 루지치·사카리전 승, 새 커리어 최고",
+      "2024 마드리드 2회전, W100 비토리아-가스테이스 우승, 7월 143위; 2023 호주오픈 예선·톱200; 2022 치앙라이 $25K 첫 ITF; 2020 14세 ITF 시작",
+      "코치 호안 보스크, 라파엘 나달 아카데미 훈련, 4세 시작"
+     ],
+     "limitations": "WebFetch가 2026-11-18 저장본 반환. 커리어 최고 15위 날짜 없음. 백핸드 형태 미기재. 'Inactive' 의미 설명 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/330332/alexandra-eala/record",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "그랜드슬램 최고 성적: 호주오픈 128강(2026), 롤랑가로스 128강(2025·2026), 윔블던 16강(2026), US오픈 32강(2026)",
+      "워싱턴 2026 우승(WTA 500), 버밍엄 2026·과달라하라 2025 우승(WTA 125), 홍콩 2026·이스트본 2025 준우승(WTA 250)"
+     ],
+     "limitations": "등급은 페이지의 등급별 요약과 대회 주소로 대조한 것. 페이지 마지막 약 6천 자는 읽지 못함(복식 기록 일부)."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/4553195/eala-completes-pegula-comeback-to-win-washington-first-wta-title-for-the-philippines",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026-08-03 워싱턴(무바달라 DC 오픈) 결승 1번 시드 페굴라에 4-6, 6-4, 6-0 승, 비로 중단 당시 페굴라 리드",
+      "필리핀 선수 첫 WTA 투어 단식 타이틀"
+     ],
+     "limitations": "대회 등급은 기사에 없음(기록 페이지로 확인)."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/332285/iva-jovic",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "최근 소식 제목 'Svitolina, Jovic, Eala to begin 2027 seasons in Auckland'"
+     ],
+     "limitations": "기사 본문은 열지 않고 제목만 확인."
+    }
+   ],
+   "removedClaims": [
+    "템플릿의 근거 없는 플레이스타일·강점 평가 전부"
+   ],
+   "notes": "female.ts 의 alexandra-eala 스텁이 렌더링됨. plays Left-handed는 공식 프로필과 일치(변경 없음). 공식 프로필 URL은 /players/330332/x 로 열림(슬러그 부분은 무관). backhand 공식 근거 없어 저장값 유지."
+  },
+  {
+   "route": "/players/iva-jovic",
+   "readerQuestion": "이바 요비치(조비치)는 어떤 우승 기록을 가졌고, 2026년 그랜드슬램에서 어디까지 올랐나?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "iva-jovic",
+     "field": "name",
+     "newValue": "이바 요비치"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "iva-jovic",
+     "field": "longBio",
+     "newValue": "이바 요비치(Iva Jovic)는 2007년 12월 6일 미국 캘리포니아주 토런스에서 태어난 WTA 선수로, 키 1.73m의 오른손잡이입니다. WTA 공식 자료 기준 2025년과 2026년 과달라하라(WTA 500)에서 우승했고, 2026년 호주오픈 8강에 올랐습니다. 커리어 최고 단식 순위는 11위입니다."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "iva-jovic",
+     "field": "birthDate",
+     "newValue": "2007-12-06"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "iva-jovic",
+     "field": "height",
+     "newValue": "1.73m"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "iva-jovic",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2025·2026년 과달라하라 WTA 500 2연속 우승과 2026 호주오픈 8강을 기록한 미국의 2007년생 이바 요비치 프로필입니다.",
+      "whyNotable": "<p>이바 요비치(Iva Jovic)는 미국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/332285/iva-jovic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 2007년 12월 6일 미국 캘리포니아주 토런스에서 태어났고, 키는 1.73m, 오른손잡이입니다.</p><p>공식 자료에 정리된 주요 기록은 다음과 같습니다.</p><ul><li>WTA 단식 우승: 2025년·2026년 과달라하라(WTA 500, 2026년 타이틀 방어). 2025년 우승은 17세 때였고, 첫 투어 8강에서 매치 포인트를 막았습니다.</li><li>WTA 125 단식 우승: 2025년 일클리.</li><li>WTA 단식 준우승: 2026년 호바트(WTA 250).</li><li>2026년 호주오픈 8강: 첫 그랜드슬램 8강이자 첫 톱20 진입.</li></ul><p>커리어 최고 단식 순위는 11위로, 프로필 경력 요약의 2026년 항목에 10월 12일 도달로 적혀 있습니다. 2026년은 13위로 마쳤습니다.</p>",
+      "playStyle": "<p>WTA 공식 프로필이 확인해 주는 경기 관련 정보는 오른손잡이라는 점입니다. 백핸드 형태는 공식 프로필에 적혀 있지 않습니다.</p><p>프로필 소개란에 따르면 코치는 토머스 거터리지이고, 5살에 테니스를 시작했으며, 좋아하는 선수로 노바크 조코비치와 벨린다 벤치치를 꼽았습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>2026년 그랜드슬램 네 대회 결과를 표로 비교하고, 어느 대회에서 몇 경기를 이겼는지 확인해 보세요.</li><li>타이틀 방어처럼 같은 대회에 다시 나설 때 결과가 어떻게 달라지는지 기록해 보세요.</li></ul>",
+      "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"이바 요비치 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 18일 확인)\" tabindex=\"0\"><table><caption>이바 요비치 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>8강</td><td>2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전(32강)</td><td>2026년</td></tr><tr><th scope=\"row\">윔블던</th><td>4회전(16강)</td><td>2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>4회전(16강)</td><td>2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/332285/iva-jovic/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a></p><h3>연도별 주요 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"이바 요비치 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 18일 확인)\" tabindex=\"0\"><table><caption>이바 요비치 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2022년</th><td>첫 ITF 대회 15K 로스앤젤레스 준우승, 주니어 US오픈 3회전</td></tr><tr><th scope=\"row\">2023년</th><td>ITF 25K 레딩에서 첫 ITF 타이틀</td></tr><tr><th scope=\"row\">2024년</th><td>와일드카드로 US오픈 2회전(첫 그랜드슬램·투어 본선), ITF W100 타일러 준우승, 당시 커리어 최고 194위로 마감</td></tr><tr><th scope=\"row\">2025년</th><td>17세에 과달라하라 WTA 500 우승(73위→36위), WTA 125 일클리 우승, 4개 그랜드슬램 본선 출전, 10월 20일 당시 커리어 최고 33위</td></tr><tr><th scope=\"row\">2026년</th><td>호바트 준우승, 호주오픈 8강·톱20 진입, 과달라하라 타이틀 방어, 윔블던·US오픈 16강, 최고 11위·13위로 마감</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/332285/iva-jovic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a></p>",
+      "signatureMatch": {
+       "title": "2025 과달라하라 WTA 500 우승",
+       "date": "2025",
+       "description": "WTA 공식 프로필은 요비치가 17세였던 2025년 과달라하라에서 첫 투어 8강에 올라 매치 포인트를 막았고, 그대로 우승해 순위를 73위에서 36위로 끌어올렸다고 기록합니다. 2026년에는 같은 대회에서 타이틀을 지켰습니다.",
+       "sourceUrl": "https://www.wtatennis.com/players/332285/iva-jovic"
+      },
+      "fanAppeal": "<p>2024년 첫 그랜드슬램 본선에서 2026년 네 대회 모두 3회전 이상까지 오는 과정이 공식 기록으로 이어져 있어, 대회별 성장을 비교하기 좋은 선수입니다(편집부 정리).</p>",
+      "recentForm": "<p><a href=\"https://www.wtatennis.com/players/332285/iva-jovic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 17일 저장본, 12월 18일 확인)은 현재 단식 순위를 13위로 표시하고, 최근 소식 목록에 스비톨리나·이알라와 함께 2027 시즌을 오클랜드에서 시작한다는 기사를 올려 두었습니다.</p><p>프로필 사진 옆에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 설명되어 있지 않습니다. 순위는 WTA 공식 프로필에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "요비치의 그랜드슬램 최고 성적은?",
+        "answer": "WTA 공식 기록 페이지 기준 2026년 호주오픈 8강입니다. 같은 해 윔블던과 US오픈은 4회전(16강), 롤랑가로스는 3회전이 최고 성적입니다."
+       },
+       {
+        "question": "요비치는 WTA 투어에서 몇 번 우승했나요?",
+        "answer": "WTA 공식 기록 페이지 기준 투어 단식 우승은 2025년과 2026년 과달라하라(WTA 500) 두 번이고, 2025년 WTA 125 일클리에서도 우승했습니다."
+       },
+       {
+        "question": "조비치와 요비치는 같은 선수인가요?",
+        "answer": "네. 영문 Jovic을 다르게 읽은 표기입니다. 이 페이지는 세르비아계 성의 원어 발음에 가까운 '요비치'로 적습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "iva-jovic",
+     "field": "title",
+     "newValue": "이바 요비치(조비치) 프로필 | 미국·과달라하라 WTA 500 2연패·2026 호주오픈 8강"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "iva-jovic",
+     "field": "description",
+     "newValue": "이바 요비치(Iva Jovic) 프로필. 2007년생 미국 선수로 2025·2026 과달라하라 WTA 500 우승, 2026 호주오픈 8강, 커리어 최고 11위, 그랜드슬램 기록을 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "iva-jovic",
+     "field": "aliases",
+     "newValue": [
+      "Iva Jovic",
+      "Iva Jović",
+      "이바 조비치",
+      "조비치",
+      "요비치",
+      "이바 요비치"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "iva-jovic",
+     "field": "focus",
+     "newValue": "2025·2026 과달라하라 WTA 500 우승, 2026 호주오픈 8강, 2026 윔블던·US오픈 16강, 커리어 최고 11위, 2026년 13위 마감"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/332285/iva-jovic",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2007-12-06 토런스 출생, 미국, 1.73m, 오른손잡이",
+      "2025 과달라하라 WTA 500 17세 우승, 첫 투어 8강에서 매치 포인트 막음, 73위→36위",
+      "2025 WTA 125 일클리 우승, 4개 그랜드슬램 본선, 10월 20일 33위",
+      "2026 호바트 준우승, 호주오픈 8강·톱20 진입, 과달라하라 방어, 윔블던·US오픈 16강, 최고 11위(10월 12일)·13위 마감",
+      "2024 와일드카드 US오픈 2회전, W100 타일러 준우승, 194위 마감; 2023 25K 레딩 첫 ITF 타이틀; 2022 15K LA 준우승·주니어 US오픈 3회전",
+      "현재 13위, 'Inactive' 표시, 코치 토머스 거터리지, 5세 시작, 조코비치·벤치치",
+      "최근 소식 'Svitolina, Jovic, Eala to begin 2027 seasons in Auckland'"
+     ],
+     "limitations": "WebFetch가 2026-12-17 저장본 반환. 커리어 최고 11위의 날짜는 '10월 12일'로만 적혀 있고 2026년 항목에 있음. 통계 상자 'Singles Titles 1'은 기록과 불일치해 사용하지 않음. 백핸드 형태 미기재. 'Inactive' 의미 설명 없음. 프로필의 라켓 언급은 제조사 페이지가 아니어서 본문에 쓰지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/332285/iva-jovic/record",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "그랜드슬램 최고 성적: 호주오픈 8강(2026), 롤랑가로스 32강(2026), 윔블던 16강(2026), US오픈 16강(2026)",
+      "과달라하라 2025·2026 우승(WTA 500), 호바트 2026 준우승(WTA 250), 일클리 2025 우승(WTA 125)"
+     ],
+     "limitations": "독립 검수에서 프로필 ID 332285의 기록 페이지에 이 결과가 있음을 확인. 401041 주소의 기록 페이지는 그랜드슬램 본선 기록이 없는 다른 저장본이라 링크하지 않음."
+    }
+   ],
+   "removedClaims": [
+    "템플릿의 근거 없는 플레이스타일·강점 평가 전부",
+    "라켓 모델 언급(제조사 근거 없음)"
+   ],
+   "notes": "female.ts 의 iva-jovic 스텁이 렌더링됨. name을 '이바 조비치'→'이바 요비치'로 변경(세르비아계 성 Jović의 원어 발음; 별칭에 조비치 유지). 통합자가 표기 변경을 원치 않으면 name 변경만 빼고 본문의 '요비치'를 '조비치'로 일괄 치환하면 됨. backhand 공식 근거 없어 저장값 유지."
+  }
+ ]
+}

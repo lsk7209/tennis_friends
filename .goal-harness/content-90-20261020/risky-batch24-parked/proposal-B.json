@@ -1,0 +1,524 @@
+{
+ "author": "Risky batch 24 WTA group B author (executor)",
+ "createdAt": "2026-12-18T21:38:00+09:00",
+ "items": [
+  {
+   "route": "/players/polina-kudermetova",
+   "readerQuestion": "폴리나 쿠데르메토바는 어느 나라 선수이고, 지금까지 어떤 공식 성적을 냈나요?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "polina-kudermetova",
+     "field": "country",
+     "newValue": "Uzbekistan"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "polina-kudermetova",
+     "field": "countryFlag",
+     "newValue": "🇺🇿"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "polina-kudermetova",
+     "field": "birthDate",
+     "newValue": "2003-06-04"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "polina-kudermetova",
+     "field": "longBio",
+     "newValue": "우즈베키스탄 국적(WTA 공식 프로필 기준)의 WTA 선수 폴리나 쿠데르메토바(Polina Kudermetova). 2003년 6월 4일생, 오른손잡이, 베로니카 쿠데르메토바의 동생. 2025년 브리즈번(WTA 500) 예선 통과 후 준우승, 커리어 최고 단식 54위, 2026년 광저우 복식 우승(WTA 공식 프로필·기록 페이지 기준)."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "polina-kudermetova",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2025년 브리즈번에서 예선 통과 후 WTA 500 결승에 오른 우즈베키스탄 국적의 폴리나 쿠데르메토바입니다. WTA 공식 프로필 기준 커리어 최고 단식 순위는 54위입니다.",
+      "whyNotable": "<p>폴리나 쿠데르메토바(Polina Kudermetova)는 <a href=\"https://www.wtatennis.com/players/328897/polina-kudermetova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 우즈베키스탄(UZB) 국적으로 등록된 선수입니다. 프로필에 따르면 2003년 6월 4일생이고 오른손잡이이며, 베로니카 쿠데르메토바의 동생입니다. 키와 출생지는 프로필에 적혀 있지 않습니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p><ul><li>2025년 브리즈번(WTA 500)에서 예선을 통과해 결승까지 올랐고, 결승에서 아리나 사발렌카에게 졌습니다. 같은 대회 16강에서 다리야 카사트키나를 꺾어 첫 톱10 상대 승리를 기록했습니다.</li><li>커리어 최고 단식 순위는 54위입니다. 프로필 소개 문장은 4월 14일에 이 순위에 올랐다고 적고 있으며, 이 문장은 2025년 단락에 있습니다.</li><li>2026년 광저우에서 티모페예바와 짝을 이뤄 WTA 투어 복식 첫 우승을 차지했습니다.</li><li>WTA 투어 단식 타이틀은 없습니다(프로필 단식 타이틀 0).</li></ul><p>프로필에 표시된 코치는 라브숀벡 술타노프(Ravshonbek Sultanov)입니다.</p>",
+      "playStyle": "<p>이 페이지는 쿠데르메토바의 기술에 점수를 매기지 않습니다. <a href=\"https://www.wtatennis.com/players/328897/polina-kudermetova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>이 확인해 주는 경기 관련 정보는 오른손잡이라는 점이며, 백핸드를 한 손으로 치는지 두 손으로 치는지는 적혀 있지 않습니다.</p><h3>경기 영상을 볼 때 확인할 점(편집부 정리)</h3><ul><li>2025년 브리즈번처럼 예선부터 치른 대회에서는 본선 후반으로 갈수록 첫 서비스 뒤 첫 공의 방향이 달라지는지 기록해 보세요.</li><li>세트를 먼저 내준 경기에서 다음 세트 첫 서비스 게임을 어떻게 시작하는지 적어 보세요.</li></ul><p>이 항목은 관전 기록 방법의 제안이며 쿠데르메토바의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"폴리나 쿠데르메토바 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>폴리나 쿠데르메토바 그랜드슬램 단식 최고 성적(WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전(64강)</td><td>2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전(128강)</td><td>2025년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전(128강)</td><td>2025·2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전(64강)</td><td>2025년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/328897/polina-kudermetova/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a>. 같은 페이지는 WTA 500 최고 성적을 결승(2025년), WTA 1000 최고 성적을 32강(2025·2026년), WTA 125 최고 성적을 결승(2026년, 2회)으로 적고 있습니다.</p><h3>연도별 주요 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"폴리나 쿠데르메토바 연도별 주요 기록\" tabindex=\"0\"><table><caption>폴리나 쿠데르메토바 연도별 주요 기록(WTA 공식 프로필, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2019년</th><td>ITF 첫 타이틀(안탈리아 1만5천 달러 대회), 모스크바 대회 예선으로 WTA 투어 첫 경기</td></tr><tr><th scope=\"row\">2020~2021년</th><td>ITF 타이틀 2개 추가(안탈리아·카잔 1만5천 달러 대회)</td></tr><tr><th scope=\"row\">2022년</th><td>ITF 산바르톨로메 6만 달러 대회 결승 진출(아란차 루스에게 패), 처음으로 200위 안 진입</td></tr><tr><th scope=\"row\">2023년</th><td>호주오픈 예선 통과로 그랜드슬램 본선 데뷔(1회전 패), 서울 8강(야니나 비크마이어에게 패)</td></tr><tr><th scope=\"row\">2024년</th><td>서울 8강, 메리다 4강, WTA 125 대회 8강 4회, 연말 106위</td></tr><tr><th scope=\"row\">2025년</th><td>브리즈번(WTA 500) 예선 통과 후 결승 진출(아리나 사발렌카에게 패), 이 대회 16강에서 다리야 카사트키나를 꺾고 첫 톱10 상대 승리, 처음으로 100위 안 진입, 롤랑가로스·윔블던·US오픈 본선 출전</td></tr><tr><th scope=\"row\">2026년</th><td>첸나이 8강(재니스 첸에게 패), WTA 125 오에이라스·캔버라 단식 결승 진출, 광저우에서 티모페예바와 WTA 투어 복식 첫 우승</td></tr></tbody></table></div>",
+      "signatureMatch": {
+       "title": "2025 브리즈번 결승 vs 아리나 사발렌카",
+       "date": "2025년",
+       "description": "WTA 공식 프로필은 쿠데르메토바가 2025년 브리즈번에서 예선을 통과해 결승까지 올랐고, 결승에서 사발렌카에게 졌다고 기록합니다. 이 대회 16강에서 카사트키나를 꺾은 경기가 첫 톱10 상대 승리였습니다. 점수는 이 페이지에 적지 않았습니다. 영상을 볼 때는 예선 경기와 결승 경기의 리턴 위치 차이를 직접 비교해 보세요.",
+       "sourceUrl": "https://www.wtatennis.com/players/328897/polina-kudermetova"
+      },
+      "fanAppeal": "<p>함께 볼 선수 프로필: <a href=\"/players/veronika-kudermetova\">베로니카 쿠데르메토바</a>(언니), <a href=\"/players/aryna-sabalenka\">아리나 사발렌카</a>(2025 브리즈번 결승 상대), <a href=\"/players/daria-kasatkina\">다리야 카사트키나</a>(첫 톱10 승리 상대).</p><h3>폴리나 쿠데르메토바 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"폴리나 쿠데르메토바 경기 관전 기록표\" tabindex=\"0\"><table><caption>폴리나 쿠데르메토바 경기 관전 기록표(편집부 정리, 빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기·라운드</th><td>예선 경기인지 본선 경기인지 먼저 표시</td><td>“브리즈번 2025 결승”</td></tr><tr><th scope=\"row\">첫 공 방향</th><td>서브 뒤 첫 스트로크가 크로스인지 다운더라인인지</td><td>“크로스 6, 다운더라인 3”</td></tr><tr><th scope=\"row\">복식 경기</th><td>복식에서 네트 앞 선수가 움직인 횟수</td><td>“1세트 4회”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><ul><li><a href=\"https://www.wtatennis.com/players/328897/polina-kudermetova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에는 2026년 12월 기준 단식 순위 87위가 표시되어 있고, 사진 옆에 'Inactive' 표시가 있습니다. 이 표시의 뜻은 페이지에 설명되어 있지 않으며, 은퇴나 부상에 대한 언급은 없습니다.</li><li>2026년 소개 단락: 첸나이 8강(재니스 첸에게 패), WTA 125 오에이라스·캔버라 단식 결승 진출, 광저우 복식 우승(티모페예바).</li><li><a href=\"https://www.wtatennis.com/players/328897/polina-kudermetova/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록 페이지</a> 기준 2026년 그랜드슬램은 호주오픈 2회전, 윔블던 1회전입니다.</li></ul><p>순위와 출전 상태는 WTA 공식 프로필에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "폴리나 쿠데르메토바는 어느 나라 선수인가요?",
+        "answer": "2026년 12월 18일 확인한 WTA 공식 프로필에는 우즈베키스탄(UZB) 국적으로 표시되어 있습니다."
+       },
+       {
+        "question": "베로니카 쿠데르메토바와는 어떤 관계인가요?",
+        "answer": "WTA 공식 프로필은 폴리나를 베로니카 쿠데르메토바의 동생으로 적고 있습니다."
+       },
+       {
+        "question": "WTA 투어 단식 우승이 있나요?",
+        "answer": "없습니다. WTA 공식 프로필의 단식 타이틀은 0이며, 단식 최고 성적은 2025년 브리즈번(WTA 500) 준우승입니다. 복식에서는 2026년 광저우에서 우승했습니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "WTA 공식 기록 페이지 기준 2회전(64강)입니다. 2026년 호주오픈과 2025년 US오픈에서 2회전에 올랐습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "polina-kudermetova",
+     "field": "title",
+     "newValue": "폴리나 쿠데르메토바 프로필 | 2025 브리즈번 준우승·최고 54위·우즈베키스탄"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "polina-kudermetova",
+     "field": "description",
+     "newValue": "폴리나 쿠데르메토바(Polina Kudermetova) WTA 프로필. 2025 브리즈번 예선 통과 후 준우승, 커리어 최고 54위, 2026 광저우 복식 우승, 그랜드슬램 최고 2회전을 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "polina-kudermetova",
+     "field": "aliases",
+     "newValue": [
+      "폴리나 쿠데르메토바",
+      "쿠데르메토바",
+      "Polina Kudermetova",
+      "Kudermetova"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "polina-kudermetova",
+     "field": "focus",
+     "newValue": "2025 브리즈번 WTA 500 준우승, 첫 톱10 승리(카사트키나), 커리어 최고 54위, 그랜드슬램 최고 2회전, 2026 광저우 복식 우승, 우즈베키스탄 국적"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/328897/polina-kudermetova",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2003년 6월 4일생, 오른손잡이, 국적 UZB(우즈베키스탄)",
+      "베로니카 쿠데르메토바의 동생, 코치 Ravshonbek Sultanov",
+      "커리어 최고 54위, 소개 문장 4월 14일 도달(2025년 단락)",
+      "단식 타이틀 0, 2026 광저우 복식 우승(티모페예바)",
+      "2025 브리즈번 예선 통과 후 결승, 사발렌카에게 패, 16강 카사트키나전 첫 톱10 승리, 첫 톱100 진입, 롤랑가로스·윔블던·US오픈 본선 데뷔",
+      "2026 첸나이 8강(첸에게 패), WTA 125 오에이라스·캔버라 단식 결승",
+      "2024 서울 8강·메리다 4강·WTA 125 8강 4회·연말 106위",
+      "2023 호주오픈 예선 통과 데뷔 1회전 패, 서울 8강(비크마이어에게 패)",
+      "2022 산바르톨로메 6만 달러 결승(루스에게 패), 첫 톱200",
+      "2019 안탈리아 ITF 첫 우승·모스크바 예선, 2020~2021 안탈리아·카잔 ITF 우승",
+      "현재 단식 순위 87위, Inactive 표시"
+     ],
+     "limitations": "WebFetch가 돌려준 프로필 사본은 2026-12-10 UTC 저장본. 키·출생지·백핸드 형태 미기재. 커리어 최고 순위 문장에 연도가 직접 붙어 있지 않음(2025년 단락에 위치). 결승 점수, 복식 파트너·상대 선수의 이름(성 외) 미기재. 'Inactive'의 의미 설명 없음. 국적 변경 시점·경위는 프로필에 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/328897/polina-kudermetova/record",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "호주오픈 최고 64강(2026), 롤랑가로스 128강(2025), 윔블던 128강(2025·2026), US오픈 64강(2025)",
+      "WTA 500 결승(2025), WTA 1000 32강(2025·2026), WTA 125 결승 2회(2026)",
+      "2023 호주오픈 128강, 2025 호주오픈 128강"
+     ],
+     "limitations": "그랜드슬램별 상대·점수는 사용하지 않음."
+    }
+   ],
+   "removedClaims": [
+    "국적 Russia(WTA 프로필은 UZB)",
+    "'WTA 라이징스타', '떠오르는 신성' 표현",
+    "'빠른 라이징 볼 공략과 날카로운 플랫 백핸드 강점'(공식 출처 없음)",
+    "'공격형 플랫 스트로크'(공식 출처 없음)",
+    "scheduled-20.ts 템플릿 문구 전체(출처 없음)"
+   ],
+   "notes": "female.ts 항목이 렌더링됨(정적 폴더 없음, new-30·scheduled-20에 없음). detailedProfile 전체 교체, hexagonStats 키 없음. WTA 공식 프로필이 국적을 UZB로 표시해 country를 'Uzbekistan', countryFlag를 🇺🇿로 변경(stub의 Russia는 공식 프로필과 모순). 저장된 backhand 'Two-handed'는 공식 출처로 확인도 반박도 못 해 그대로 둠(본문에는 미기재로 표기). careerStatus는 'Inactive' 표시만 있고 공식 은퇴·휴식 발표가 없어 설정하지 않음. player-search-seo.ts 기존 항목의 네 필드를 교체. 이름 표기 '폴리나 쿠데르메토바' 유지. birthDate(YYYY-MM-DD)는 types/player.ts의 선택 필드로, 현재 데이터 파일·[slug] 렌더러 어디에서도 쓰이지 않아 화면에 나오지 않음."
+  },
+  {
+   "route": "/players/taylah-preston",
+   "readerQuestion": "테일라 프레스턴은 어떤 선수이고, 공식 기록상 최고 성적은 무엇인가요?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "taylah-preston",
+     "field": "birthDate",
+     "newValue": "2005-10-27"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "taylah-preston",
+     "field": "longBio",
+     "newValue": "호주의 WTA 선수 테일라 프레스턴(Taylah Preston). 2005년 10월 27일생, 오른손잡이. 2026년 WTA 125 밴쿠버 단식 우승, 2026년 호주오픈·US오픈 2회전, 2026년 베이징 WTA 1000 3회전 진출, 커리어 최고 83위(WTA 공식 프로필·기록 페이지 기준)."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "taylah-preston",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2026년 WTA 125 밴쿠버 단식 우승과 호주오픈·US오픈 2회전을 기록한 호주 선수입니다. 테일라 프레스턴은 2005년 10월 27일에 태어났습니다.",
+      "whyNotable": "<p>테일라 프레스턴(Taylah Preston)은 호주의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/330291/taylah-preston\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 2005년 10월 27일생이고 오른손잡이입니다. 키와 출생지는 프로필에 적혀 있지 않습니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p><ul><li>2026년 WTA 125 밴쿠버에서 단식 우승을 차지했습니다. WTA 투어(250 이상) 단식 타이틀은 없습니다.</li><li>2026년 호주오픈과 US오픈에서 2회전에 올라 그랜드슬램 최고 성적을 냈습니다.</li><li>2024년 샌디에이고에서 당시 42위 마그달레나 프레흐를 꺾고 투어 본선 첫 승이자 첫 톱50 상대 승리를 기록했습니다.</li><li>프로필의 커리어 최고(Career High) 칸은 83위입니다. 날짜는 적혀 있지 않습니다.</li></ul>",
+      "playStyle": "<p>이 페이지는 프레스턴의 기술에 점수를 매기지 않습니다. <a href=\"https://www.wtatennis.com/players/330291/taylah-preston\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>이 확인해 주는 경기 관련 정보는 오른손잡이라는 점이며, 백핸드를 한 손으로 치는지 두 손으로 치는지는 적혀 있지 않습니다.</p><h3>경기 영상을 볼 때 확인할 점(편집부 정리)</h3><ul><li><a href=\"https://www.wtatennis.com/news/4585466/around-beijings-grounds-taylah-preston-highlights-upset-filled-day-while-czechs-dominate-bejlek-muchova-noskova-bartunkova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 베이징 기사</a>(2026년 10월 2일)는 프레스턴이 디안 파리를 7-6(4), 6-1로 이겼다고 전합니다. 타이브레이크가 있었던 첫 세트와 둘째 세트의 실수 수를 비교해 보세요.</li><li>WTA 125 대회와 그랜드슬램 경기에서 서비스 게임을 지킨 비율이 어떻게 다른지 직접 세어 보세요.</li></ul><p>이 항목은 관전 기록 방법의 제안이며 프레스턴의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"테일라 프레스턴 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>테일라 프레스턴 그랜드슬램 단식 최고 성적(WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전(64강)</td><td>2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>본선 출전 기록 없음</td><td>-</td></tr><tr><th scope=\"row\">윔블던</th><td>본선 출전 기록 없음</td><td>-</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전(64강)</td><td>2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/330291/taylah-preston/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a>. 같은 페이지는 WTA 125 최고 성적을 우승(2026년), WTA 250 최고 성적을 4강(2026년), WTA 500 최고 성적을 16강(2024년)으로 적고 있습니다.</p><h3>연도별 주요 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"테일라 프레스턴 연도별 주요 기록\" tabindex=\"0\"><table><caption>테일라 프레스턴 연도별 주요 기록(WTA 공식 프로필, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2020년</th><td>14세에 퍼스 2만5천 달러 ITF 대회로 데뷔</td></tr><tr><th scope=\"row\">2022년</th><td>스헤르토헨보스에서 예선 통과로 WTA 투어 본선 첫 출전(1회전 패), 와일드카드로 호주오픈 예선 2회전</td></tr><tr><th scope=\"row\">2023년</th><td>노팅엄 2만5천 달러 대회 결승 진출, 같은 달 모나스티르에서 ITF 첫 우승, 이후 퍼스·케언스·브리즈번 대회 우승으로 그해 ITF 4승</td></tr><tr><th scope=\"row\">2024년</th><td>WTA 125 푸에르토바야르타 결승 진출(케슬러에게 패), 샌디에이고에서 42위 마그달레나 프레흐를 꺾고 투어 본선 첫 승·첫 톱50 승리, 호주오픈·US오픈 본선 데뷔</td></tr><tr><th scope=\"row\">2025년</th><td>WTA 125 캔버라 8강, WTA 125 칸쿤 복식 우승(조인트와 짝)</td></tr><tr><th scope=\"row\">2026년</th><td>WTA 125 밴쿠버 단식 우승, 호주오픈·US오픈 2회전, 베이징(WTA 1000) 첫 출전에서 코르파치·디안 파리를 꺾고 3회전 진출</td></tr></tbody></table></div>",
+      "signatureMatch": {
+       "title": "2026 베이징 2회전 vs 디안 파리",
+       "date": "2026년 10월",
+       "description": "WTA 베이징 기사(2026년 10월 2일)에 따르면 프레스턴은 WTA 1000 첫 출전이던 2026년 베이징에서 타마라 코르파치와 22번 시드 디안 파리를 꺾고 3회전에 올랐습니다. 파리전 점수는 7-6(4), 6-1입니다. 영상을 볼 때는 첫 세트 타이브레이크의 포인트별 승패를 직접 적어 보세요.",
+       "sourceUrl": "https://www.wtatennis.com/news/4585466/around-beijings-grounds-taylah-preston-highlights-upset-filled-day-while-czechs-dominate-bejlek-muchova-noskova-bartunkova"
+      },
+      "fanAppeal": "<p>함께 볼 선수 프로필: <a href=\"/players/diane-parry\">디안 파리</a>(2026 베이징 2회전 상대).</p><h3>테일라 프레스턴 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"테일라 프레스턴 경기 관전 기록표\" tabindex=\"0\"><table><caption>테일라 프레스턴 경기 관전 기록표(편집부 정리, 빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">대회 등급</th><td>WTA 125인지 WTA 250·1000인지, 그랜드슬램인지 먼저 표시</td><td>“밴쿠버 WTA 125 2026”</td></tr><tr><th scope=\"row\">타이브레이크</th><td>타이브레이크 포인트를 서브 쪽 기준으로 기록</td><td>“서브 쪽 5/7”</td></tr><tr><th scope=\"row\">세트 첫 게임</th><td>각 세트 첫 게임을 가져간 선수</td><td>“1세트 상대, 2세트 프레스턴”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><ul><li><a href=\"https://www.wtatennis.com/players/330291/taylah-preston\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에는 2026년 11월 기준 단식 순위 91위가 표시되어 있고, 사진 옆에 'Inactive' 표시가 있습니다. 이 표시의 뜻은 페이지에 설명되어 있지 않으며, 은퇴나 부상에 대한 언급은 없습니다.</li><li>2026년 소개 단락: WTA 125 밴쿠버 단식 우승, 베이징에서 파리를 꺾고 WTA 1000 3회전 진출.</li><li>프로필 뉴스 목록에는 서울 대회에서 1번 시드 옐레나 오스타펜코를 꺾은 경기 기사가 있습니다.</li></ul><p>순위와 출전 상태는 WTA 공식 프로필에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "테일라 프레스턴의 그랜드슬램 최고 성적은?",
+        "answer": "WTA 공식 기록 페이지 기준 2회전(64강)입니다. 2026년 호주오픈과 US오픈에서 2회전에 올랐고, 롤랑가로스와 윔블던은 본선 출전 기록이 없습니다."
+       },
+       {
+        "question": "우승 기록이 있나요?",
+        "answer": "WTA 공식 프로필 기준 2026년 WTA 125 밴쿠버에서 단식 우승했습니다. WTA 투어(250 이상) 단식 우승은 없고, 2025년 WTA 125 칸쿤 복식 우승이 있습니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "WTA 공식 프로필의 커리어 최고 칸 기준 83위입니다. 프로필에 날짜는 적혀 있지 않습니다."
+       },
+       {
+        "question": "몇 년생인가요?",
+        "answer": "WTA 공식 프로필 기준 2005년 10월 27일생입니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "taylah-preston",
+     "field": "title",
+     "newValue": "테일라 프레스턴 프로필 | 2026 WTA 125 밴쿠버 우승·호주오픈·US오픈 2회전"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "taylah-preston",
+     "field": "description",
+     "newValue": "테일라 프레스턴(Taylah Preston) WTA 프로필. 2026 WTA 125 밴쿠버 단식 우승, 2026 호주오픈·US오픈 2회전, 베이징 WTA 1000 3회전, 커리어 최고 83위를 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "taylah-preston",
+     "field": "aliases",
+     "newValue": [
+      "테일라 프레스턴",
+      "프레스턴",
+      "Taylah Preston",
+      "Preston"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "taylah-preston",
+     "field": "focus",
+     "newValue": "2026 WTA 125 밴쿠버 단식 우승, 그랜드슬램 최고 2회전(2026 호주오픈·US오픈), 2026 베이징 3회전, 커리어 최고 83위, 호주 선수"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/330291/taylah-preston",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2005년 10월 27일생, 오른손잡이, 호주(AUS)",
+      "커리어 최고 83위(날짜 없음)",
+      "2026 WTA 125 밴쿠버 단식 우승, 2025 WTA 125 칸쿤 복식 우승(조인트)",
+      "2020 퍼스 2만5천 달러 대회 14세 데뷔",
+      "2022 스헤르토헨보스 예선 통과 본선 1회전 패, 호주오픈 와일드카드 예선 2회전",
+      "2023 노팅엄 결승, 모나스티르 첫 ITF 우승, 퍼스·케언스·브리즈번 우승으로 ITF 4승",
+      "2024 푸에르토바야르타 WTA 125 결승(케슬러에게 패), 샌디에이고에서 42위 프레흐 꺾고 투어 본선 첫 승·첫 톱50 승리, 호주오픈·US오픈 본선 데뷔",
+      "2025 WTA 125 캔버라 8강",
+      "2026 베이징에서 파리를 꺾음",
+      "현재 단식 순위 91위, Inactive 표시",
+      "뉴스 목록: 서울에서 1번 시드 오스타펜코 꺾은 기사"
+     ],
+     "limitations": "WebFetch 프로필 사본은 2026-11-10 UTC 저장본. 키·출생지·백핸드 형태 미기재. 커리어 최고 칸(83위)과 소개 문장(2024년 3월 134위)이 달라 83위만 사용, 날짜 없음. 단식 타이틀 칸은 0(WTA 125 미포함으로 보임). 서울 오스타펜코전 기사는 상대 날짜만 표시돼 연도를 본문에 적지 않음. 'Inactive'의 의미 설명 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/330291/taylah-preston/record",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "호주오픈 최고 64강(2026), US오픈 최고 64강(2026), 롤랑가로스·윔블던 본선 출전 없음",
+      "WTA 125 우승(2026), WTA 250 4강(2026), WTA 500 16강(2024)",
+      "2024 호주오픈·US오픈 128강"
+     ],
+     "limitations": "저장본은 2026-09-25 기준이라 베이징(10월) 이후 결과는 반영되지 않음(WTA 1000 '출전 없음'으로 표시). WTA 250 4강이 어느 대회인지 표시 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/4585466/around-beijings-grounds-taylah-preston-highlights-upset-filled-day-while-czechs-dominate-bejlek-muchova-noskova-bartunkova",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026년 10월 2일 기사: WTA 1000 첫 출전에서 코르파치와 22번 시드 디안 파리를 꺾고 3회전 진출, 파리전 7-6(4), 6-1"
+     ],
+     "limitations": "3회전(스니후르전) 결과는 기사 시점 이전이라 다루지 않음. 예선 통과 여부 미기재."
+    }
+   ],
+   "removedClaims": [
+    "scheduled-20.ts 템플릿 문구 전체(출처 없음)",
+    "WTA 1000 '16강' 표현(WTA 기사 기준 3회전으로 표기)"
+   ],
+   "notes": "female.ts 항목이 렌더링됨(정적 폴더 없음, new-30·scheduled-20에 없음). detailedProfile 전체 교체, hexagonStats 키 없음. 저장된 country/plays는 공식 프로필과 일치. backhand 'Two-handed'는 공식 출처로 확인도 반박도 못 해 그대로 둠. careerStatus 미설정(Inactive 표시만 있음). player-search-seo.ts의 빈 stub 네 필드를 채움. /players/diane-parry 데이터 존재 확인. 칸쿤 복식 파트너는 프로필에 성('Joint')만 있어 본문에 '조인트'로만 적고 링크하지 않음."
+  },
+  {
+   "route": "/players/jule-niemeier",
+   "readerQuestion": "율레 니마이어는 어떤 선수이고, 공식 기록상 가장 좋은 성적은 무엇인가요?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "jule-niemeier",
+     "field": "birthDate",
+     "newValue": "1999-08-12"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "jule-niemeier",
+     "field": "height",
+     "newValue": "178cm"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "jule-niemeier",
+     "field": "longBio",
+     "newValue": "독일의 WTA 선수 율레 니마이어(Jule Niemeier). 1999년 8월 12일 도르트문트 출생, 키 1.78m, 오른손잡이. 2022년 윔블던 8강·US오픈 4회전, 2022년 WTA 125 마카르스카 우승, 커리어 최고 61위(WTA 공식 프로필·기록 페이지 기준)."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "jule-niemeier",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2022년 윔블던 8강과 US오픈 4회전에 오른 독일 선수 율레 니마이어입니다. WTA 공식 프로필 기준 1999년 8월 12일 도르트문트 출생입니다.",
+      "whyNotable": "<p>율레 니마이어(Jule Niemeier)는 독일의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/325940/jule-niemeier\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 1999년 8월 12일 도르트문트에서 태어났고, 키는 1.78m, 오른손잡이입니다. 현재는 레겐스부르크에서 살며 훈련한다고 적혀 있습니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p><ul><li>2022년 윔블던에서 8강까지 올라 그랜드슬램 최고 성적을 냈고, 8강에서 타티아나 마리아에게 졌습니다.</li><li>같은 해 US오픈에서 4회전(16강)에 올라 그해 우승자 이가 시비옹테크에게 졌습니다.</li><li>2022년 WTA 125 마카르스카에서 우승했습니다. WTA 투어(250 이상) 단식 타이틀은 없습니다.</li><li>2023년 베를린 1회전에서 예선 통과자로 디펜딩 챔피언 온스 자베르를 꺾었고, 프로필은 이를 통산 세 번째 톱10 상대 승리로 적습니다.</li><li>프로필의 커리어 최고(Career High) 칸은 61위입니다. 날짜는 적혀 있지 않습니다.</li></ul>",
+      "playStyle": "<p>이 페이지는 니마이어의 기술에 점수를 매기지 않습니다. <a href=\"https://www.wtatennis.com/players/325940/jule-niemeier\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>이 확인해 주는 경기 관련 정보는 오른손잡이라는 점과, 본인이 좋아하는 샷으로 포핸드를 꼽았다는 소개 문장입니다. 백핸드를 한 손으로 치는지 두 손으로 치는지는 프로필에 적혀 있지 않습니다. 프로필에는 세 살에 테니스를 시작했고 라파엘 나달을 좋아한다는 개인 소개도 있습니다.</p><h3>경기 영상을 볼 때 확인할 점(편집부 정리)</h3><ul><li>2022년 윔블던 경기 영상에서 포핸드로 끝낸 포인트와 상대 실수로 끝난 포인트를 나눠 세어 보세요.</li><li>윔블던과 롤랑가로스 경기에서 랠리 길이가 어떻게 다른지 비교해 보세요.</li></ul><p>이 항목은 관전 기록 방법의 제안이며 니마이어의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"율레 니마이어 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>율레 니마이어 그랜드슬램 단식 최고 성적(WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전(64강)</td><td>2025년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전(128강)</td><td>2022·2023·2024년</td></tr><tr><th scope=\"row\">윔블던</th><td>8강</td><td>2022년</td></tr><tr><th scope=\"row\">US오픈</th><td>4회전(16강)</td><td>2022년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/325940/jule-niemeier/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a>. 같은 페이지는 WTA 125 최고 성적을 우승(2022년), WTA 250 최고 성적을 4강(2021년, 2회), WTA 1000 최고 성적을 32강(2023년)으로 적고 있습니다.</p><h3>연도별 주요 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"율레 니마이어 연도별 주요 기록\" tabindex=\"0\"><table><caption>율레 니마이어 연도별 주요 기록(WTA 공식 프로필, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2018년</th><td>ITF 첫 타이틀(카르텐키르헨 1만5천 달러 대회), 시즌 31승 17패</td></tr><tr><th scope=\"row\">2019년</th><td>뉘른베르크에서 예선 통과로 WTA 본선 데뷔(1회전 크리스티나 플리스코바에게 패)</td></tr><tr><th scope=\"row\">2021년</th><td>함부르크 4강, 스트라스부르 예선 통과 후 4강(그해 우승자 크레이치코바에게 패), 스트라스부르 2회전에서 46위 로저스 꺾고 첫 톱50 승리</td></tr><tr><th scope=\"row\">2022년</th><td>윔블던 8강(타티아나 마리아에게 패), US오픈 4회전(그해 우승자 이가 시비옹테크에게 패), WTA 125 마카르스카 우승, 5월 9일 처음으로 100위 안 진입(94위)</td></tr><tr><th scope=\"row\">2023년</th><td>베를린 1회전에서 예선 통과자로 디펜딩 챔피언 온스 자베르를 꺾음(통산 세 번째 톱10 승리), 함부르크 8강</td></tr><tr><th scope=\"row\">2024년</th><td>US오픈 3회전(정친원에게 패), WTA 125 파르마 4강</td></tr></tbody></table></div>",
+      "signatureMatch": {
+       "title": "2022 윔블던 8강 vs 타티아나 마리아",
+       "date": "2022년",
+       "description": "WTA 공식 프로필은 니마이어가 2022년 윔블던에서 8강에 올랐고 그 경기에서 타티아나 마리아에게 졌다고 기록합니다. 윔블던 8강은 WTA 기록 페이지가 보여 주는 니마이어의 그랜드슬램 최고 성적입니다. 점수는 이 페이지에 적지 않았습니다. 영상을 볼 때는 슬라이스가 섞인 랠리에서 누가 먼저 공격으로 전환했는지 직접 기록해 보세요.",
+       "sourceUrl": "https://www.wtatennis.com/players/325940/jule-niemeier"
+      },
+      "fanAppeal": "<p>함께 볼 선수 프로필: <a href=\"/players/tatjana-maria\">타티아나 마리아</a>(2022 윔블던 8강 상대), <a href=\"/players/iga-swiatek\">이가 시비옹테크</a>(2022 US오픈 4회전 상대), <a href=\"/players/ons-jabeur\">온스 자베르</a>(2023 베를린 1회전 상대), <a href=\"/players/zheng-qinwen\">정친원</a>(2024 US오픈 3회전 상대).</p><h3>율레 니마이어 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"율레 니마이어 경기 관전 기록표\" tabindex=\"0\"><table><caption>율레 니마이어 경기 관전 기록표(편집부 정리, 빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">코트 표면</th><td>잔디·하드·클레이 중 어디서 열린 경기인지 표시</td><td>“윔블던 2022 8강, 잔디”</td></tr><tr><th scope=\"row\">포핸드 마무리</th><td>포핸드로 끝낸 위너 수</td><td>“1세트 4개”</td></tr><tr><th scope=\"row\">상대 순위</th><td>경기 당시 상대가 톱10인지 표시</td><td>“자베르, 디펜딩 챔피언”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><ul><li><a href=\"https://www.wtatennis.com/players/325940/jule-niemeier\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에는 2026년 11월 기준 단식 순위 449위가 표시되어 있고, 사진 옆에 'Inactive' 표시가 있습니다. 이 표시의 뜻은 페이지에 설명되어 있지 않으며, 은퇴나 부상에 대한 언급은 없습니다.</li><li>프로필의 연도별 소개는 2024년까지 있고, 2025년과 2026년 단락은 없습니다.</li><li><a href=\"https://www.wtatennis.com/players/325940/jule-niemeier/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록 페이지</a>의 그랜드슬램 연도별 기록에서 가장 최근 출전은 2025년 호주오픈 2회전입니다.</li><li>프로필 뉴스 목록에는 함부르크에서 카를레에게 진 경기 기사가 있으며, 기사 날짜는 상대 시간으로만 표시됩니다.</li></ul><p>순위와 출전 상태는 WTA 공식 프로필에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "율레 니마이어의 그랜드슬램 최고 성적은?",
+        "answer": "WTA 공식 기록 페이지 기준 2022년 윔블던 8강입니다. 같은 해 US오픈에서는 4회전(16강)에 올랐습니다."
+       },
+       {
+        "question": "우승 기록이 있나요?",
+        "answer": "WTA 공식 프로필 기준 2022년 WTA 125 마카르스카에서 우승했습니다. WTA 투어(250 이상) 단식 타이틀은 없습니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "WTA 공식 프로필의 커리어 최고 칸 기준 61위입니다. 프로필에 날짜는 적혀 있지 않습니다."
+       },
+       {
+        "question": "키와 출생지는?",
+        "answer": "WTA 공식 프로필 기준 키 1.78m, 1999년 8월 12일 독일 도르트문트 출생입니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "jule-niemeier",
+     "field": "title",
+     "newValue": "율레 니마이어 프로필 | 2022 윔블던 8강·US오픈 16강·최고 61위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "jule-niemeier",
+     "field": "description",
+     "newValue": "율레 니마이어(Jule Niemeier) WTA 프로필. 2022 윔블던 8강과 US오픈 4회전, 2022 WTA 125 마카르스카 우승, 2023 베를린 자베르전 승리, 커리어 최고 61위를 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "jule-niemeier",
+     "field": "aliases",
+     "newValue": [
+      "율레 니마이어",
+      "니마이어",
+      "Jule Niemeier",
+      "Niemeier"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "jule-niemeier",
+     "field": "focus",
+     "newValue": "2022 윔블던 8강, 2022 US오픈 4회전, 2022 WTA 125 마카르스카 우승, 커리어 최고 61위, 독일 선수"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/325940/jule-niemeier",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "1999년 8월 12일 도르트문트 출생, 키 1.78m, 오른손잡이, 독일",
+      "레겐스부르크 거주·훈련, 세 살에 시작, 좋아하는 샷 포핸드, 좋아하는 선수 라파엘 나달",
+      "커리어 최고 61위(날짜 없음), 단식 타이틀 0",
+      "2022 윔블던 8강(마리아에게 패), US오픈 4회전(우승자 시비옹테크에게 패), WTA 125K 마카르스카 우승, 2022년 5월 9일 94위로 첫 톱100",
+      "2023 베를린 예선 통과자로 디펜딩 챔피언 자베르 꺾음(세 번째 톱10 승리), 함부르크 8강",
+      "2024 US오픈 3회전(정친원에게 패), WTA 125 파르마 4강",
+      "2021 함부르크 4강, 스트라스부르 예선 통과 4강(우승자 크레이치코바에게 패), 46위 로저스 꺾고 첫 톱50 승리",
+      "2019 뉘른베르크 예선 통과 본선 데뷔(크리스티나 플리스코바에게 패)",
+      "2018 카르텐키르헨 ITF 첫 우승, 31승 17패",
+      "현재 단식 순위 449위, Inactive 표시, 2025·2026 소개 단락 없음",
+      "뉴스 목록: 함부르크에서 카를레에게 패한 기사"
+     ],
+     "limitations": "WebFetch 프로필 사본은 2026-11-16 UTC 저장본. 백핸드 형태 미기재. 커리어 최고 61위의 날짜 없음. 뉴스 날짜는 상대 시간만 표시. 'Inactive'의 의미 설명 없음. 정친원은 프로필에 'Q. Zheng'으로 표기."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/325940/jule-niemeier/record",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "호주오픈 최고 64강(2025), 롤랑가로스 128강(2022·2023·2024), 윔블던 8강(2022), US오픈 16강(2022)",
+      "WTA 125 우승(2022), WTA 250 4강(2021, 2회), WTA 1000 32강(2023)",
+      "그랜드슬램 연도별 기록의 마지막 출전: 2025 호주오픈 64강"
+     ],
+     "limitations": "그랜드슬램별 점수는 사용하지 않음."
+    }
+   ],
+   "removedClaims": [
+    "scheduled-20.ts 템플릿 문구 전체(출처 없음)"
+   ],
+   "notes": "female.ts 항목이 렌더링됨(정적 폴더 없음, new-30·scheduled-20에 없음). detailedProfile 전체 교체, hexagonStats 키 없음. 저장된 country/plays는 공식 프로필과 일치. backhand 'Two-handed'는 공식 출처로 확인도 반박도 못 해 그대로 둠(본문에 미기재로 표기). birthDate·height(178cm)는 types/player.ts 선택 필드로, 현재 [slug] 렌더러가 표시하지 않음. careerStatus 미설정(Inactive 표시만 있고 공식 발표 없음). player-search-seo.ts 빈 stub 네 필드를 채움. 내부 링크 대상(tatjana-maria, iga-swiatek, ons-jabeur, zheng-qinwen) 데이터 존재 확인."
+  },
+  {
+   "route": "/players/clervie-ngounoue",
+   "readerQuestion": "클레르비 응구누에는 어떤 선수이고, 주니어와 프로에서 공식적으로 어떤 성적을 냈나요?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "clervie-ngounoue",
+     "field": "birthDate",
+     "newValue": "2006-07-19"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "clervie-ngounoue",
+     "field": "longBio",
+     "newValue": "미국의 WTA 선수 클레르비 응구누에(Clervie Ngounoue). 2006년 7월 19일생, 오른손잡이. 2023년 윔블던 여자 주니어 단식 우승(WTA 기사), 2024년 ITF 3승, 2025년 신시내티 투어 본선 첫 승, 커리어 최고 169위(2025년 11월 10일, WTA 공식 프로필 기준)."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "clervie-ngounoue",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2023년 윔블던 여자 주니어 단식 우승자인 미국의 클레르비 응구누에입니다. WTA 공식 프로필 기준 커리어 최고 단식 순위는 169위(2025년 11월 10일)입니다.",
+      "whyNotable": "<p>클레르비 응구누에(Clervie Ngounoue)는 미국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/330788/clervie-ngounoue\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 2006년 7월 19일생이고 오른손잡이입니다. 키와 출생지는 프로필에 적혀 있지 않습니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p><ul><li><a href=\"https://www.wtatennis.com/news/3592738/ngounoue-storms-to-first-junior\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>(2023년 7월 16일)에 따르면 2023년 윔블던 여자 주니어 단식 결승에서 니콜라 바르툰코바를 6-2, 6-2로 꺾고 첫 주니어 그랜드슬램 단식 타이틀을 차지했습니다.</li><li>2024년 ITF W35 나폴리에서 프로 첫 타이틀을 땄고, 같은 해 W50 댈러스와 W35 산토도밍고에서도 우승했습니다(WTA 공식 프로필).</li><li>2025년 신시내티에서 예선을 통과해 1회전에서 헤일리 뱁티스트를 꺾고 투어 본선 첫 승을 올렸습니다.</li><li>커리어 최고 단식 순위는 169위이며, 프로필 소개는 2025년 11월 10일에 이 순위에 올랐다고 적습니다.</li></ul><p>WTA 투어 단식 타이틀은 없습니다.</p>",
+      "playStyle": "<p>이 페이지는 응구누에의 기술에 점수를 매기지 않습니다. <a href=\"https://www.wtatennis.com/players/330788/clervie-ngounoue\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>이 확인해 주는 경기 관련 정보는 오른손잡이라는 점이며, 백핸드를 한 손으로 치는지 두 손으로 치는지는 적혀 있지 않습니다.</p><h3>경기 영상을 볼 때 확인할 점(편집부 정리)</h3><ul><li>2023년 윔블던 주니어 결승 영상과 2025년 투어 경기 영상을 나란히 보면서 서비스 뒤 첫 공을 어디로 보내는지 비교해 보세요.</li><li>예선부터 치른 대회(2025년 인디언웰스·신시내티)에서 경기가 거듭될수록 첫 서비스 성공 횟수가 어떻게 달라지는지 세어 보세요.</li></ul><p>이 항목은 관전 기록 방법의 제안이며 응구누에의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"클레르비 응구누에 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>클레르비 응구누에 그랜드슬램 단식 최고 성적(WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>본선 출전 기록 없음</td><td>-</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>본선 출전 기록 없음</td><td>-</td></tr><tr><th scope=\"row\">윔블던</th><td>본선 출전 기록 없음</td><td>-</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전(128강)</td><td>2023·2025년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/330788/clervie-ngounoue/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a>. 같은 페이지는 WTA 1000 최고 성적을 64강(2025년), WTA 500 최고 성적을 32강(2023·2024년), WTA 125 최고 성적을 16강(2023·2024년)으로 적고 있습니다.</p><h3>연도별 주요 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"클레르비 응구누에 연도별 주요 기록\" tabindex=\"0\"><table><caption>클레르비 응구누에 연도별 주요 기록(WTA 공식 프로필·WTA 기사, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2021년</th><td>ITF 대회 출전 시작, 와일드카드로 US오픈 예선 출전</td></tr><tr><th scope=\"row\">2022년</th><td>ITF W15 마라케시·W25 오스틴 결승 진출</td></tr><tr><th scope=\"row\">2023년</th><td>윔블던 여자 주니어 단식 우승(결승 니콜라 바르툰코바 6-2 6-2, WTA 기사), US오픈 본선 데뷔(1회전 다리아 새빌에게 패), 샌디에이고 예선 통과(1회전 볼리네츠에게 패)</td></tr><tr><th scope=\"row\">2024년</th><td>ITF 첫 우승(W35 나폴리), 이어 W50 댈러스·W35 산토도밍고 우승</td></tr><tr><th scope=\"row\">2025년</th><td>인디언웰스 예선 통과로 WTA 1000 데뷔(빅토리야 아자란카에게 패), 신시내티 예선 통과 후 헤일리 뱁티스트를 꺾고 투어 본선 첫 승, US오픈 와일드카드 본선 1회전(안나 칼린스카야에게 패), 11월 10일 커리어 최고 169위</td></tr></tbody></table></div>",
+      "signatureMatch": {
+       "title": "2023 윔블던 여자 주니어 단식 결승 vs 니콜라 바르툰코바",
+       "date": "2023년 7월",
+       "description": "WTA 기사(2023년 7월 16일)에 따르면 응구누에는 2023년 윔블던 여자 주니어 단식 결승에서 체코의 니콜라 바르툰코바를 6-2, 6-2로 이기고 첫 주니어 그랜드슬램 단식 타이틀을 땄습니다. 영상을 볼 때는 브레이크 포인트에서 리턴을 어디로 보냈는지 직접 기록해 보세요.",
+       "sourceUrl": "https://www.wtatennis.com/news/3592738/ngounoue-storms-to-first-junior"
+      },
+      "fanAppeal": "<p>함께 볼 선수 프로필: <a href=\"/players/hailey-baptiste\">헤일리 뱁티스트</a>(2025 신시내티 1회전 상대), <a href=\"/players/elise-mertens\">엘리서 메르턴스</a>(2025 신시내티 2회전 상대), <a href=\"/players/victoria-azarenka\">빅토리야 아자란카</a>(2025 인디언웰스 상대), <a href=\"/players/anna-kalinskaya\">안나 칼린스카야</a>(2025 US오픈 1회전 상대).</p><h3>클레르비 응구누에 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"클레르비 응구누에 경기 관전 기록표\" tabindex=\"0\"><table><caption>클레르비 응구누에 경기 관전 기록표(편집부 정리, 빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">대회 단계</th><td>주니어·ITF·예선·본선 중 어디인지 표시</td><td>“신시내티 2025 본선 1회전”</td></tr><tr><th scope=\"row\">첫 서브</th><td>게임별 첫 서브 성공 수</td><td>“1세트 18/30”</td></tr><tr><th scope=\"row\">브레이크 포인트 리턴</th><td>리턴 방향(가운데·크로스·다운더라인)</td><td>“가운데 3, 크로스 2”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><ul><li><a href=\"https://www.wtatennis.com/players/330788/clervie-ngounoue\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에는 2026년 12월 기준 현재 단식 순위가 표시되어 있지 않고, 복식 순위 302위가 표시되어 있습니다. 사진 옆에는 'Inactive' 표시가 있습니다. 이 표시의 뜻은 페이지에 설명되어 있지 않으며, 은퇴나 부상에 대한 언급은 없습니다.</li><li>프로필의 연도별 소개는 2025년까지 있고, 2026년 단락은 없습니다.</li><li><a href=\"https://www.wtatennis.com/players/330788/clervie-ngounoue/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록 페이지</a>의 그랜드슬램 연도별 기록에서 가장 최근 본선 출전은 2025년 US오픈 1회전입니다.</li></ul><p>순위와 출전 상태는 WTA 공식 프로필에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "클레르비 응구누에는 주니어 그랜드슬램 우승이 있나요?",
+        "answer": "있습니다. 2023년 7월 16일 WTA 기사에 따르면 2023년 윔블던 여자 주니어 단식 결승에서 니콜라 바르툰코바를 6-2, 6-2로 이겼습니다."
+       },
+       {
+        "question": "그랜드슬램 본선 최고 성적은?",
+        "answer": "WTA 공식 기록 페이지 기준 US오픈 1회전(2023·2025년)입니다. 호주오픈·롤랑가로스·윔블던은 본선 출전 기록이 없습니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "WTA 공식 프로필 기준 169위이며, 소개 문장은 2025년 11월 10일에 도달했다고 적고 있습니다."
+       },
+       {
+        "question": "몇 년생인가요?",
+        "answer": "WTA 공식 프로필 기준 2006년 7월 19일생입니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "clervie-ngounoue",
+     "field": "title",
+     "newValue": "클레르비 응구누에 프로필 | 2023 윔블던 주니어 우승·최고 169위·미국"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "clervie-ngounoue",
+     "field": "description",
+     "newValue": "클레르비 응구누에(Clervie Ngounoue) WTA 프로필. 2023 윔블던 여자 주니어 단식 우승, 2024 ITF 3승, 2025 신시내티 투어 첫 승, 2025년 11월 커리어 최고 169위를 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "clervie-ngounoue",
+     "field": "aliases",
+     "newValue": [
+      "클레르비 응구누에",
+      "응구누에",
+      "Clervie Ngounoue",
+      "Ngounoue"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "clervie-ngounoue",
+     "field": "focus",
+     "newValue": "2023 윔블던 여자 주니어 단식 우승, 2024 ITF W35 나폴리 첫 우승, 2025 신시내티 투어 본선 첫 승, 커리어 최고 169위, 미국 선수"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/330788/clervie-ngounoue",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2006년 7월 19일생, 오른손잡이, 미국(USA)",
+      "커리어 최고 169위, 2025년 11월 10일 도달(소개 문장)",
+      "2021 ITF 시작, US오픈 예선 와일드카드",
+      "2022 W15 마라케시·W25 오스틴 결승",
+      "2023 US오픈 본선 데뷔 새빌에게 패, 샌디에이고 예선 통과 볼리네츠에게 패",
+      "2024 W35 나폴리 첫 ITF 우승, W50 댈러스·W35 산토도밍고 우승",
+      "2025 인디언웰스 예선 통과 WTA 1000 데뷔 아자란카에게 패, 신시내티 예선 통과 뱁티스트 꺾고 투어 첫 승, US오픈 와일드카드 1회전 칼린스카야에게 패",
+      "현재 단식 순위 미표시, 복식 순위 302위, Inactive 표시, 2026 소개 단락 없음",
+      "뉴스 목록: 신시내티 2회전 메르턴스에게 패한 기사"
+     ],
+     "limitations": "WebFetch 프로필 사본은 2026-11-30 UTC 저장본. 키·출생지·백핸드 형태 미기재. 2022 ITF 결승 결과(우승 여부) 미기재라 '결승 진출'로만 씀. 'Inactive'의 의미, 단식 순위 미표시 이유 설명 없음. 상대 선수 이름은 성만 표기된 경우가 있음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/330788/clervie-ngounoue/record",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "호주오픈·롤랑가로스·윔블던 본선 출전 없음, US오픈 최고 128강(2023·2025)",
+      "WTA 1000 64강(2025), WTA 500 32강(2023·2024), WTA 125 16강(2023·2024)"
+     ],
+     "limitations": "페이지 갱신 표시 2026-12-18. 단식 타이틀 칸 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/3592738/ngounoue-storms-to-first-junior",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2023년 7월 16일 기사: 2023 윔블던 여자 주니어 단식 결승에서 니콜라 바르툰코바를 6-2, 6-2로 꺾고 첫 주니어 그랜드슬램 단식 타이틀"
+     ],
+     "limitations": "주니어 랭킹 등 다른 주니어 기록은 사용하지 않음."
+    }
+   ],
+   "removedClaims": [
+    "scheduled-20.ts 템플릿 문구 전체(출처 없음)"
+   ],
+   "notes": "female.ts 항목이 렌더링됨(정적 폴더 없음, new-30·scheduled-20에 없음). detailedProfile 전체 교체, hexagonStats 키 없음. 저장된 country/plays는 공식 프로필과 일치. backhand 'Two-handed'는 공식 출처로 확인도 반박도 못 해 그대로 둠(본문에 미기재로 표기). careerStatus 미설정(Inactive 표시만 있고 공식 발표 없음). player-search-seo.ts 빈 stub 네 필드를 채움. 내부 링크 대상(hailey-baptiste, elise-mertens, victoria-azarenka, anna-kalinskaya) 데이터 존재 확인. 이름 표기 '클레르비 응구누에' 유지."
+  }
+ ]
+}
