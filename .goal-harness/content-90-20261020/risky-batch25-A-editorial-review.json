@@ -1,0 +1,520 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-18T22:03:58+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/learner-tien, /players/juncheng-shang, /players/yunchaokete-bu, /players/ethan-quinn, /players/alexander-blockx (proposal-A)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ATP 바이오 5건(tien, shang, bu, quinn, blockx; 모두 저장본, 갱신일 2026년 5~9월), 롤랑가로스 선수 프로필 5건, ATP 기사 4건(tien-khachanov US오픈 4R, quinn 피닉스, blockx-cerundolo, blockx-khachanov), 롤랑가로스 기사(cobolli-tien). 열지 못하거나 열지 않은 것: 2026 윔블던·US오픈 대진표 PDF, ATP 마드리드 기사, ATP 순위 페이지, 에스토릴 2026 결과. 렌더 경로: 정적 폴더 없음, 다섯 슬러그는 male.ts에만 있고 new-30.ts·scheduled-20.ts·female.ts에 없음. 내부 링크(/players/alexander-blockx, /players/learner-tien, /players/juncheng-shang, /players/yunchaokete-bu)는 모두 존재. 스마트 태그: 서브·클레이·잔디·공격·수비·네트 단어 없음, Left-Handed(티엔·상쥔청)와 Title Winner(티엔·부·퀸·블록스, '우승' 단어) 외 근거 없는 태그 없음.",
+  "items": [
+    {
+      "route": "/players/learner-tien",
+      "contentHash": "9c5919949093dee61f738527a41db57689fc8f4a56ea3556af271c43fed1b3d4",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "메스(2025)·제네바(2026) 타이틀, 2025 넥스트 젠 우승(첫 왼손 챔피언), 2024 넥스트 젠 결승, 커리어 최고 12위(2026년 8월)가 ATP 바이오와 일치한다.",
+        "그랜드슬램 표(호주 8강 2026, 롤랑가로스 3회전 2026, 윔블던 2회전, US오픈 4회전 2026)가 롤랑가로스 공식 프로필의 연도별 결과와 모두 일치한다.",
+        "US오픈 4회전 하차노프전 스코어·3시간 50분·14번 시드, 코볼리전 2-6 2-6 3-6이 공식 기사와 일치하고, 하차노프 발언도 원문 취지대로 옮겼다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand)",
+          "reason": "티엔의 저장된 백핸드 'Two-handed'가 프로필 박스에 '투핸드'로 표시되지만 ATP 바이오·롤랑가로스 프로필 어디에도 백핸드 유형이 없어 확인되지 않음(반대 근거도 없어 거부권은 아님).",
+          "fix": "공식 자료(그랜드슬램 선수 페이지·ATP 기사 등)에서 백핸드 유형을 확인해 근거를 남기거나, 확인 전까지 페이지 본문의 '공식 자료에 나오지 않음' 설명을 유지한다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm(윔블던 2회전 상대)",
+          "reason": "2026 윔블던·US오픈 대진표 PDF는 리뷰어가 직접 다시 열지 못해 사피울린·스브르치나 상대 기록은 작성자 주장에 기댄다(롤랑가로스 프로필의 '윔블던 2회전'은 확인).",
+          "fix": "대진표 PDF 대신 wimbledon.com 경기 결과 페이지 등 텍스트로 읽히는 공식 페이지를 함께 링크한다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 확인할 질문'",
+          "reason": "관찰 질문이 일반적이어서 이 선수만의 정보가 적다.",
+          "fix": "공식 기사에서 확인 가능한 경기 통계(예: 하차노프전 세트별 흐름)를 한 줄 추가한다."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory",
+          "reason": "메스·제네바 결승 상대와 스코어가 없어 타이틀 맥락이 얕다.",
+          "fix": "각 대회 공식 결과 페이지에서 결승 상대·스코어를 확인해 추가한다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable·recentForm",
+          "reason": "'이 페이지가 연 공식 자료에 나오지 않아 적지 않았습니다' 같은 편집 과정 설명이 독자 본문에 여러 번 반복되어 읽기 흐름을 끊음.",
+          "fix": "한 곳(예: 최근 기록 단락)에 '자료 확인 범위'로 한 번만 모아 적는다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-tien",
+          "url": "https://www.atptour.com/en/players/learner-tien/t0ha/bio",
+          "official": true,
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "메스 2025·제네바 2026 타이틀",
+            "2025 넥스트 젠 우승·첫 왼손 챔피언, 2024 결승",
+            "2026 호주오픈 8강",
+            "커리어 최고 12위(2026년 8월)",
+            "2023 호주오픈·US오픈 주니어 결승(블록스·폰세카), 주니어 복식 우승",
+            "M15 우승지·블룸필드힐스 챌린저",
+            "선호 샷 백핸드·하드코트"
+          ]
+        },
+        {
+          "id": "rg-tien",
+          "url": "https://www.rolandgarros.com/en-us/players/49322-l.tien",
+          "official": true,
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "어바인 출생, 1.80m, 왼손잡이",
+            "2022~2026 그랜드슬램 단식 결과"
+          ]
+        },
+        {
+          "id": "rg-cobolli-tien",
+          "url": "https://www.rolandgarros.com/en-us/article/2026-edition-r3-cobolli-tien",
+          "official": true,
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "2026 롤랑가로스 3회전 2-6 2-6 3-6 패",
+            "직전 주 제네바 첫 클레이 타이틀"
+          ]
+        },
+        {
+          "id": "atp-tien-khachanov",
+          "url": "https://www.atptour.com/en/news/tien-khachanov-us-open-2026-r4",
+          "official": true,
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "2026 US오픈 4회전 5-7 6-4 7-6(6) 1-6 4-6 패, 3시간 50분, 14번 시드, 하차노프 발언"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/juncheng-shang",
+      "contentHash": "e567371a2df0bf4225cd3ac007c7867e2679bea85ed7387909f5d4b5e7342bdf",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "청두 첫 타이틀(무세티 19위 승리), 커리어 최고 47위(2024년 10월), 2024 호주오픈 3회전 기록, 홍콩·애틀랜타 4강, 2025 상하이 하차노프전이 ATP 바이오와 일치한다.",
+        "그랜드슬램 표가 롤랑가로스 프로필(호주 3회전 2024, 롤랑가로스 1회전 2023, 윔블던 2회전 2024, US오픈 3회전 2024)과 일치하고 빠진 최고 성적이 없다.",
+        "근거 없는 전술 서술을 삭제하고 확인 범위를 명시했다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand)",
+          "reason": "상쥔청의 저장된 백핸드 'Two-handed'가 프로필 박스에 '투핸드'로 표시되지만 ATP 바이오·롤랑가로스 프로필 어디에도 백핸드 유형이 없어 확인되지 않음(반대 근거도 없어 거부권은 아님).",
+          "fix": "공식 자료(그랜드슬램 선수 페이지·ATP 기사 등)에서 백핸드 유형을 확인해 근거를 남기거나, 확인 전까지 페이지 본문의 '공식 자료에 나오지 않음' 설명을 유지한다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm(2026 US오픈 1회전)",
+          "reason": "2026 US오픈 대진표 PDF를 리뷰어가 다시 열지 못했고 롤랑가로스 프로필은 2026년 9월 저장본이다(US오픈 1회전 자체는 프로필과 일치).",
+          "fix": "usopen.org 경기 결과 텍스트 페이지를 함께 링크한다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "경기 방식 단락이 '왼손잡이'와 관찰 질문뿐이라 독자가 얻는 선수 정보가 매우 적다.",
+          "fix": "ATP 기사(예: 청두 우승·하차노프전 기사)에서 확인되는 경기 내용 1~2개를 출처와 함께 추가한다."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "signatureMatch·growthStory",
+          "reason": "대표 경기인 청두 결승의 상대·스코어가 없고, 2025~2026년 흐름(롤랑가로스·윔블던 불참)이 설명 없이 비어 있다.",
+          "fix": "청두 결승 공식 결과를 확인해 넣고, ATP 2026년 기사에서 공백기 사실을 확인할 수 있으면 출처와 함께 짧게 적는다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable·playStyle·recentForm",
+          "reason": "'이 페이지가 연 공식 자료에 나오지 않아 적지 않았습니다' 같은 편집 과정 설명이 독자 본문에 여러 번 반복되어 읽기 흐름을 끊음.",
+          "fix": "한 곳(예: 최근 기록 단락)에 '자료 확인 범위'로 한 번만 모아 적는다."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "fanAppeal",
+          "reason": "부윈차오커터와 비교하라는 안내만 있고 비교 내용이 없어 독자 질문에 대한 답이 약하다.",
+          "fix": "두 선수의 커리어 최고 순위·첫 투어 성과를 한 줄 표로 직접 비교한다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-shang",
+          "url": "https://www.atptour.com/en/players/juncheng-shang/s0re/bio",
+          "official": true,
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "청두 첫 타이틀(19위 무세티 승)",
+            "렉싱턴 2022 첫 챌린저, 리우 2022 데뷔",
+            "2023 호주오픈 오테전 첫 승",
+            "2024년 5월 100위(1973년 이후 첫 중국 10대)",
+            "홍콩·애틀랜타 4강, 2024 넥스트 젠 자격",
+            "2024 호주오픈 3회전 기록",
+            "2025 상하이 하차노프 승",
+            "커리어 최고 47위(2024년 10월)"
+          ]
+        },
+        {
+          "id": "rg-shang",
+          "url": "https://www.rolandgarros.com/en-us/players/47153-j.shang",
+          "official": true,
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "베이징 출생, 1.80m, 왼손잡이",
+            "2023~2026 그랜드슬램 단식 결과"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/yunchaokete-bu",
+      "contentHash": "cc8e0fe5fc2233639a90042e0793199ee85a3f8239753d72fe25cbb4e145b051",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "커리어 최고 64위(2025년 4월), 2024년 9월 100위 진입, 챌린저 5회 우승(서울·우시·그랜비·버밍엄·일클리)과 91-46·결승 5-5가 ATP 바이오와 일치한다.",
+        "베이징 4강(루블료프 6위 승, 시너 1위에 패), 항저우 첫 중국 선수끼리의 4강이 바이오대로 적혔고 ATP 투어 타이틀이 없다는 점도 정확하다.",
+        "그랜드슬램 표가 롤랑가로스 프로필(US오픈 2회전 2026 최고, 나머지 1회전)과 일치한다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand)",
+          "reason": "부윈차오커터의 저장된 백핸드 'Two-handed'가 프로필 박스에 '투핸드'로 표시되지만 ATP 바이오·롤랑가로스 프로필 어디에도 백핸드 유형이 없어 확인되지 않음(반대 근거도 없어 거부권은 아님).",
+          "fix": "공식 자료(그랜드슬램 선수 페이지·ATP 기사 등)에서 백핸드 유형을 확인해 근거를 남기거나, 확인 전까지 페이지 본문의 '공식 자료에 나오지 않음' 설명을 유지한다."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "whyNotable·signatureMatch 인근(항저우 4강)",
+          "reason": "ATP 바이오는 항저우 4강 상대를 'Zhang'으로만 적는데 본문은 '장즈전'으로 단정한다(리뷰어가 별도 공식 자료로 확인하지 못함).",
+          "fix": "항저우 2024 대회 공식 결과로 상대를 확인해 링크하거나 '장(Zhang)'으로 줄인다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory(2026 US오픈 럭키 루저)",
+          "reason": "럭키 루저·2회전 근거인 US오픈 대진표 PDF를 리뷰어가 다시 열지 못함(2회전 자체는 롤랑가로스 프로필로 확인).",
+          "fix": "usopen.org 텍스트 결과 페이지를 함께 링크한다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "선호 샷(포핸드)과 오른손잡이 외에 경기 정보가 거의 없다.",
+          "fix": "2024 베이징 4강 관련 ATP 기사에서 확인되는 경기 내용을 출처와 함께 추가한다."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "signatureMatch",
+          "reason": "대표 경기 루블료프전·시너전 스코어가 없어 깊이가 얕다.",
+          "fix": "베이징 2024 공식 결과에서 스코어를 확인해 넣는다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable·playStyle",
+          "reason": "'이 페이지가 연 공식 자료에 나오지 않아 적지 않았습니다' 같은 편집 과정 설명이 독자 본문에 여러 번 반복되어 읽기 흐름을 끊음.",
+          "fix": "한 곳(예: 최근 기록 단락)에 '자료 확인 범위'로 한 번만 모아 적는다."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "fanAppeal",
+          "reason": "서울 챌린저 접점 외에 비교 안내가 형식적이다.",
+          "fix": "상쥔청과의 비교를 실제 수치 한 줄로 제시한다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-bu",
+          "url": "https://www.atptour.com/en/players/yunchaokete-bu/y09v/bio",
+          "official": true,
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "이름 Buyunchaokete·Bu·Bert",
+            "커리어 최고 64위(2025년 4월), 2024년 9월 100위, 2022년 1월 첫 포인트",
+            "챌린저 5회 우승·91-46·결승 5-5",
+            "항저우 4강(Zhang에게 패, 첫 중국 선수끼리 4강), 베이징 4강(루블료프 승, 시너 패)",
+            "2022 데이비스컵 데뷔, 2023 상하이 케츠마노비치 승",
+            "2019 호주오픈 주니어 루네 승, 주니어 최고 5위",
+            "선호 샷 포핸드"
+          ]
+        },
+        {
+          "id": "rg-bu",
+          "url": "https://www.rolandgarros.com/en-us/players/42302-y.bu",
+          "official": true,
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "신장 출생, 1.85m, 오른손잡이",
+            "2024~2026 그랜드슬램 단식 결과"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/ethan-quinn",
+      "contentHash": "a07275de0f9ce57576f37e837a7a31de18a3cb5e3e3704c87b12c6c010b84482",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NCAA 2023 우승·US오픈 와일드카드, 뉴포트 첫 승(434위), 샴페인 챌린저, 2025년 6월 100위·예선 통과 9회, 2026 호주오픈 3회전(후르카치 승), 커리어 최고 48위(2026년 4월)가 ATP 바이오와 일치한다.",
+        "피닉스 결승 7-6(1) 4-6 7-5, 챌린저 175, 8번 시드, 타이브레이크 6번 중 5승, 'Just to play big' 발언이 ATP 기사와 일치한다.",
+        "근거 없던 '시속 210km대 서브' SEO 문구를 제거했고 그랜드슬램 표가 롤랑가로스 프로필과 일치한다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand)",
+          "reason": "이선 퀸의 저장된 백핸드 'Two-handed'가 프로필 박스에 '투핸드'로 표시되지만 ATP 바이오·롤랑가로스 프로필 어디에도 백핸드 유형이 없어 확인되지 않음(반대 근거도 없어 거부권은 아님).",
+          "fix": "공식 자료(그랜드슬램 선수 페이지·ATP 기사 등)에서 백핸드 유형을 확인해 근거를 남기거나, 확인 전까지 페이지 본문의 '공식 자료에 나오지 않음' 설명을 유지한다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory(2022년 USTA 18세 이하)",
+          "reason": "USTA 18세 이하 단식 결승·복식 우승은 리뷰어가 연 바이오 요약에서 확인되지 않았고, ATP 바이오 저장본이 2026년 5월 갱신이라 하반기 근거가 대진표 PDF뿐이다.",
+          "fix": "해당 항목의 근거 문장을 바이오에서 재확인하거나 삭제하고, 2026 하반기는 텍스트 공식 결과 페이지로 보강한다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026 US오픈 불참 이후 정보가 없어 최신 상황을 알기 어렵다.",
+          "fix": "ATP 기사 등 공식 자료로 2026 하반기 출전 기록을 한 줄 보강한다."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory",
+          "reason": "2025 롤랑가로스 3회전 경로 외에 투어 레벨 경기 내용이 얕다.",
+          "fix": "2026 호주오픈 후르카치전 공식 기사에서 스코어를 추가한다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle·recentForm",
+          "reason": "'이 페이지가 연 공식 자료에 나오지 않아 적지 않았습니다' 같은 편집 과정 설명이 독자 본문에 여러 번 반복되어 읽기 흐름을 끊음.",
+          "fix": "한 곳(예: 최근 기록 단락)에 '자료 확인 범위'로 한 번만 모아 적는다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-quinn",
+          "url": "https://www.atptour.com/en/players/ethan-quinn/q02l/bio",
+          "official": true,
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "조지아대 2022년 1월 입학, 2023 NCAA 우승·US오픈 WC, ITA 올아메리칸, SEC 신인상",
+            "뉴포트 2023 첫 승(434위)",
+            "샴페인 2024 무실세트 우승",
+            "2025 202위 시작·6월 100위·롤랑가로스 3회전(디미트로프 기권)·예선 통과 9회",
+            "2026 호주오픈 3회전(후르카치 승), 피닉스 우승",
+            "커리어 최고 48위(2026년 4월)",
+            "2022 US오픈 예선 WC"
+          ]
+        },
+        {
+          "id": "rg-quinn",
+          "url": "https://www.rolandgarros.com/en-us/players/48134-e.quinn",
+          "official": true,
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "프레즈노 출생, 1.90m, 오른손잡이",
+            "그랜드슬램 단식 결과(2026 US오픈 기록 없음)"
+          ]
+        },
+        {
+          "id": "atp-quinn-phoenix",
+          "url": "https://www.atptour.com/en/news/quinn-phoenix-challenger-2026-title",
+          "official": true,
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "피닉스 결승 히론 7-6(1) 4-6 7-5, 챌린저 175, 8번 시드, 타이브레이크 5/6, 발언"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/alexander-blockx",
+      "contentHash": "8e1ce1423fbb79a8365ed44b3ad37565b4d149f8119ed7f90cf58d930033e6fe",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2023 호주오픈 주니어 우승(티엔 상대), 챌린저 4회(고베·오에이라스·브라티슬라바·캔버라)·72-38·결승 4-2, 신시내티 첫 승(히론), 넥스트 젠 결승, 커리어 최고 32위(2026년 7월), 마드리드 4강과 벨기에 세 번째 마스터스 4강이 ATP 바이오와 일치한다.",
+        "US오픈 세룬돌로전 6-3 4-6 7-5 7-5, 28번 시드, 1년 전 116위, 위너 36개·브레이크 포인트 14/17 방어가 ATP 기사와 일치하고, 8강 하차노프전 기권도 ATP 기사로 확인된다.",
+        "기권 원인을 해석하지 않았고 그랜드슬램 표가 롤랑가로스 프로필(US오픈 8강 2026)과 일치한다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand)",
+          "reason": "블록스의 저장된 백핸드 'Two-handed'가 프로필 박스에 '투핸드'로 표시되지만 ATP 바이오·롤랑가로스 프로필 어디에도 백핸드 유형이 없어 확인되지 않음(반대 근거도 없어 거부권은 아님).",
+          "fix": "공식 자료(그랜드슬램 선수 페이지·ATP 기사 등)에서 백핸드 유형을 확인해 근거를 남기거나, 확인 전까지 페이지 본문의 '공식 자료에 나오지 않음' 설명을 유지한다."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "faq 'ATP 투어 우승이 있나요?'·whyNotable",
+          "reason": "2026 에스토릴 결승 결과를 리뷰어가 공식 자료로 확인하지 못해 'ATP 투어 단식 타이틀 없음'은 2026년 8월 바이오의 침묵에 기댄 서술이다.",
+          "fix": "에스토릴 2026 공식 결과를 확인해 결승 상대·결과를 적거나, '8월 갱신 바이오 기준'임을 문장에 명시한다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory(윔블던 1회전 즈베레프)",
+          "reason": "윔블던 대진표 PDF를 리뷰어가 다시 열지 못함(1회전 탈락 자체는 롤랑가로스 프로필로 확인).",
+          "fix": "wimbledon.com 텍스트 결과 페이지를 함께 링크한다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "signatureMatch",
+          "reason": "ATP 기사가 밝힌 '벨기에 남자 최초 US오픈 8강·오픈 시대 최연소 벨기에 메이저 8강'을 '역사를 썼다'로만 적어 핵심 정보가 빠졌다.",
+          "fix": "기사 내용대로 '벨기에 남자 선수 최초 US오픈 8강'을 구체적으로 적는다."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory",
+          "reason": "에스토릴 결승과 마드리드 4강 결과가 비어 있다.",
+          "fix": "공식 결과로 두 경기 결과를 확인해 추가한다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable·recentForm",
+          "reason": "'이 페이지가 연 공식 자료에 나오지 않아 적지 않았습니다' 같은 편집 과정 설명이 독자 본문에 여러 번 반복되어 읽기 흐름을 끊음.",
+          "fix": "한 곳(예: 최근 기록 단락)에 '자료 확인 범위'로 한 번만 모아 적는다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-blockx",
+          "url": "https://www.atptour.com/en/players/alexander-blockx/b0pg/bio",
+          "official": true,
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "앤트워프 출생",
+            "2023 호주오픈 주니어 우승·복식 결승(폰세카)",
+            "2023 앤트워프 예선 데뷔",
+            "챌린저 4회·72-38·4-2",
+            "2025 신시내티 히론 승",
+            "2025 넥스트 젠 결승 티엔에게 패",
+            "2026년 3월 100위, 호주오픈 럭키 루저",
+            "에스토릴 첫 결승",
+            "커리어 최고 32위(2026년 7월)",
+            "마드리드 4강·오제알리아심·루드 승·벨기에 세 번째"
+          ]
+        },
+        {
+          "id": "rg-blockx",
+          "url": "https://www.rolandgarros.com/fr-fr/players/47993-a.blockx",
+          "official": true,
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "1.93m, 오른손잡이",
+            "2026 그랜드슬램 단식 결과(US오픈 8강)"
+          ]
+        },
+        {
+          "id": "atp-blockx-cerundolo",
+          "url": "https://www.atptour.com/en/news/blockx-cerundolo-us-open-2026-monday",
+          "official": true,
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "US오픈 4회전 6-3 4-6 7-5 7-5, 28번 시드, 116위, 위너 36·BP 14/17, 벨기에 최초 US오픈 8강"
+          ]
+        },
+        {
+          "id": "atp-blockx-khachanov",
+          "url": "https://www.atptour.com/en/news/blockx-khachanov-us-open-2026-wednesday",
+          "official": true,
+          "checkedAt": "2026-12-18T22:03:58+09:00",
+          "claims": [
+            "US오픈 8강 하차노프전 기권(2026년 9월 9일)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "Set by the integrator to the time the review file was written (2026-12-18T22:03:58+09:00); the reviewer wrote 2026-12-18T13:40:00+09:00.",
+  "checkedAt": "2026-12-18T22:03:58+09:00",
+  "postReviewEdits": []
+}

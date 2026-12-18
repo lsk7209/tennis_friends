@@ -1,0 +1,45 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-18T22:25:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/henrique-rocha (branch content/risky-batch-25, src/data/players/male.ts henrique-rocha entry, src/lib/player-search-seo.ts henrique-rocha entry; no static folder; slug absent from scheduled-20.ts, new-30.ts, female.ts; repo text identical to proposal-F3.json)",
+ "sourceAccess": "WebFetch로 직접 열어 확인: rolandgarros.com 선수 페이지 47289-h.rocha와 38517-z.piros, ATP 바이오 r0go/bio(2025-05-24 갱신본), ATP 기사 rocha-roland-garros-2025-feature(2025-05-31), rocha-challenger-2024-feature(2024-09-04), ATP Challenger 통계 자료(2026-11-16 갱신), ausopen.com 선수 페이지(2026-12-09 갱신). atptour.com 윔블던 2026 결과 아카이브는 robots로 열리지 않음. 비공식 참고로만 en.wikipedia.org/wiki/Henrique_Rocha(저장본 2026-12-14)를 읽어 그랜드슬램 본선 기록(RG 2025 3R 외 본선 없음), 커리어 최고 99위, 투핸드 백핸드를 대조함(공식 근거로 쓰지 않음).",
+ "items": [
+  {
+   "route": "/players/henrique-rocha",
+   "contentHash": "PENDING_HASH",
+   "scores": {"facts": 24, "sources": 14, "usefulness": 18, "depth": 13, "language": 9, "intent": 9, "accessibility": 5},
+   "total": 92,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "이전 리뷰의 필수 수정이 모두 반영됐다: 낡은 커리어 최고 155위 삭제, 롤랑가로스 공식 페이지 기준 커리어 최고 99위 표기, 2026 롤랑가로스 예선 결과 추가, 'PIF' 표기 삭제, 예선 1회전 상대를 공식 페이지대로 좀보르 피로시(Zsombor Piros, 헝가리)로 정정.",
+    "2026 롤랑가로스 예선 점수(피로시전 6-4 7-6(4) 승, 고요전 3-6 6-3 6-7(9) 패)와 11번 시드가 롤랑가로스 선수 페이지의 위첨자 점수 표기와 정확히 일치한다.",
+    "ATP 바이오의 기록(2023 에스토릴 예선 통과 데뷔, 무르시아 첫 챌린저 우승 뒤 2024년 3월 200위 진입, 2024 데이비스컵 9위 루드전 승리, 1991 마르케스 이후 최연소 포르투갈 남자 그랜드슬램 출전, 2024 오스트라바 파리아와 복식 우승)이 모두 원문과 맞는다.",
+    "2026 챌린저 통계 자료의 수치(단식 3개, 포르투갈 4개 중 3개, 100위 첫 진입 10월 26일)가 원문과 일치하고, 대회 이름이 자료에 없다는 한계도 정직하게 밝혔다.",
+    "코치 인용 두 개가 ATP 기사 원문 그대로이고, 개인 평가일 뿐 수치가 아니라는 점을 분명히 했다. 플레이 스타일 태그 유발 단어가 없어 'Pro Player' 외 근거 없는 태그가 붙지 않는다.",
+    "그랜드슬램 표에 caption·scope·region 라벨이 있어 접근성이 좋다."
+   ],
+   "deductions": [
+    {"dimension": "facts", "points": 1, "location": "프로필 박스 백핸드·선수 소개 탭 'Play Style' 템플릿 상자", "reason": "저장값 backhand 'Two-handed'로 프로필 박스는 '투핸드', 템플릿 상자는 '안정적인 투핸드 백핸드를 구사합니다'라고 표시하지만, 열어 본 공식 자료(롤랑가로스·호주오픈 선수 페이지, ATP 바이오) 어디에도 백핸드 표기가 없고, 본문 playStyle은 스스로 '공식 자료에 적혀 있지 않다'고 적어 페이지 안에서 어긋난다(비공식 위키백과는 투핸드로 적어 반증은 아님).", "fix": "투핸드 백핸드를 명시한 공식 자료(그랜드슬램·ATP 기사 등)를 찾아 본문에 근거로 달거나, 찾지 못하면 playStyle 문장을 '프로필 박스의 투핸드 표기는 공식 선수 페이지에 나와 있지 않다'처럼 박스와 맞춰 설명한다."},
+    {"dimension": "sources", "points": 1, "location": "whyNotable·FAQ 커리어 최고 99위", "reason": "커리어 최고 99위의 달·날짜를 공식 자료로 확인하지 못했고, 주요 연혁의 큰 축이 2025년 5월 갱신된 ATP 바이오에 기대 2025년 하반기~2026년 경력의 공식 근거가 얇다.", "fix": "ATP 순위 기록 또는 ATP 뉴스에서 99위 도달 시점을 확인해 달을 덧붙이고, 2026 챌린저 우승을 다룬 ATP 기사 링크를 추가한다."},
+    {"dimension": "usefulness", "points": 1, "location": "recentForm·FAQ '2026년에는 어떤 성적을 냈나요?'", "reason": "2026시즌 챌린저 우승 3회가 핵심 근황인데 어느 대회인지 이름이 없어 독자가 확인하거나 따라가기 어렵다.", "fix": "ATP 공식 기사·대회 결과 페이지로 세 대회 이름과 시기를 확인해 적는다."},
+    {"dimension": "usefulness", "points": 1, "location": "선수 소개 탭 'Play Style' 템플릿 상자", "reason": "'포르투갈 테니스의 특징을 잘 보여주는 선수 중 한 명입니다' 같은 일반 템플릿 문장이 근거 없이 함께 렌더돼 본문 정보의 가치를 흐린다(페이지 템플릿 영역).", "fix": "detailedProfile가 있을 때 템플릿 상자를 숨기거나 근거 있는 문장으로 대체한다."},
+    {"dimension": "depth", "points": 2, "location": "growthStory·recentForm", "reason": "2025 롤랑가로스 3회전 부블리크전 결과, 2025년 하반기~2026년 투어 흐름(챌린저 우승 대회, 100위 진입 과정)이 거의 없어 최근 두 시즌의 서사가 얕다.", "fix": "공식 자료로 확인되는 2026 챌린저 우승 대회와 100위 진입 전후 흐름, 2025 롤랑가로스 3회전 결과를 짧게 보강한다."},
+    {"dimension": "language", "points": 1, "location": "FAQ '그랜드슬램 최고 성적은 무엇인가요?'·recentForm", "reason": "'이 페이지가 확인한 공식 자료 기준으로'는 편집자 시점 표현이 남아 있고, '좀보르 피로시(Zsombor Piros)(헝가리)'처럼 괄호가 겹쳐 어색하다.", "fix": "'공식 자료 기준으로'로 바꾸고, '헝가리의 좀보르 피로시(Zsombor Piros)'처럼 괄호를 하나로 정리한다."},
+    {"dimension": "intent", "points": 1, "location": "whyNotable 후반·recentForm", "reason": "어떤 자료에 무엇이 없는지(날짜 없음, 대회 이름 없음, 커리어 최고 아님)를 반복 설명하는 문장이 많아 '어떤 선수인가'라는 독자 질문에 대한 답이 다소 흐려진다.", "fix": "자료 한계 설명은 한 곳(예: recentForm 끝)으로 모으고 본문은 확인된 기록 중심으로 정리한다."}
+   ],
+   "sources": [
+    {"id": "rg-rocha", "url": "https://www.rolandgarros.com/en-us/players/47289-h.rocha", "official": true, "checkedAt": "2026-12-18T22:15:00+09:00", "claims": ["출생지 포르투, 키 1.8m, 오른손", "Best singles ranking 99, 현재 116", "롤랑가로스 2025 3회전", "2026 예선 11번 시드: 1회전 Z.Piros(HUN) 6 77 / 4 64 승, 2회전 B.Gojo(CRO) 3 6 69 / 6 3 711 패", "투어 단식 타이틀 0"]},
+    {"id": "rg-piros", "url": "https://www.rolandgarros.com/en-us/players/38517-z.piros", "official": true, "checkedAt": "2026-12-18T22:15:00+09:00", "claims": ["2026 예선 1회전 상대의 이름이 Zsombor Piros(헝가리), 코트 10, 1시간 51분"]},
+    {"id": "atp-bio", "url": "https://www.atptour.com/en/players/henrique-rocha/r0go/bio", "official": true, "checkedAt": "2026-12-18T22:16:00+09:00", "claims": ["2025-05-24 갱신", "2023 에스토릴 예선 통과 데뷔", "무르시아 첫 챌린저 우승 뒤 2024년 3월 200위 진입", "2024 데이비스컵 노르웨이전 9위 루드 승리(커리어 최대 승리)", "2025 롤랑가로스 예선 통과 그랜드슬램 본선 데뷔", "1991 RG 마르케스 이후 최연소 포르투갈 남자 그랜드슬램 출전", "1978년 이후 챌린저 우승 포르투갈 10대는 호샤와 마르케스", "2024 오스트라바 파리아와 복식 우승", "백핸드 언급 없음"]},
+    {"id": "atp-rg2025", "url": "https://www.atptour.com/en/news/rocha-roland-garros-2025-feature", "official": true, "checkedAt": "2026-12-18T22:17:00+09:00", "claims": ["2025-05-31 기사", "예선 결승 방 아슈 승, 1회전 바실라시빌리 5세트 승, 2회전 마이애미 챔피언 멘시크에게 두 세트·브레이크 뒤진 뒤 역전, 3회전 부블리크 예정", "로페스 인용 두 개 원문 일치", "두 세트와 3세트 브레이크 열세에서의 역전이 매우 어려웠다는 로페스 회고"]},
+    {"id": "atp-2024feature", "url": "https://www.atptour.com/en/news/rocha-challenger-2024-feature", "official": true, "checkedAt": "2026-12-18T22:17:00+09:00", "claims": ["2024-09-04 기사", "포르투 출신, 15세에 약 300km 떨어진 리스본 포르투갈 테니스협회로 이동", "코치 페드루 소자의 포핸드·폭발력 인용 원문 일치"]},
+    {"id": "atp-challenger-stats", "url": "https://www.atptour.com/~/media/files/rankings-and-stats/atp-challenger-tour-media-guide", "official": true, "checkedAt": "2026-12-18T22:18:00+09:00", "claims": ["2026-11-16 갱신", "2026 챌린저 단식 타이틀 3개", "포르투갈 2026 타이틀 4개 중 호샤 3개", "100위 첫 진입 10월 26일", "대회 이름 없음"]},
+    {"id": "ao-rocha", "url": "https://ausopen.com/players/portugal/henrique-rocha", "official": true, "checkedAt": "2026-12-18T22:18:00+09:00", "claims": ["2026-12-09 멜버른 시간 갱신 기준 단식 116위", "출전 종목 남자 단식 예선", "포르투 출생, 180cm, 오른손"]},
+    {"id": "wiki-rocha", "url": "https://en.wikipedia.org/wiki/Henrique_Rocha", "official": false, "checkedAt": "2026-12-18T22:20:00+09:00", "claims": ["비공식 대조용: 커리어 최고 99위(2026-11-02), 그랜드슬램 본선은 RG 2025 3R뿐, 투핸드 백핸드, 2026 챌린저 우승 대회(브라질리아·페루자·포르투) — 페이지 근거로 쓰지 않음"]}
+   ],
+   "requiredFixes": []
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-18T23:40:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/henrique-rocha (branch content/risky-batch-25; effective entry src/data/players/male.ts 'henrique-rocha', SEO entry src/lib/player-search-seo.ts; no static folder; slug not in scheduled-20.ts or new-30.ts)",
+ "sourceAccess": "WebFetch로 직접 연 자료: rolandgarros.com 선수 페이지 47289-h.rocha, rolandgarros.com 선수 페이지 38517-z.piros, ATP 바이오 r0go(2025-05-24 갱신본), ATP 기사 rocha-roland-garros-2025-feature(2025-05-31), ATP 기사 rocha-challenger-2024-feature(2024-09-04), ATP 2026 챌린저 통계 자료(2026-11-16 갱신), ausopen.com 선수 페이지. 롤랑가로스 2026 예선 대진 페이지(results/QM)는 빈 템플릿으로 열려 쓰지 못함. 윔블던·US오픈 2025·2026 본선 대진표는 이번에 다시 열지 않았고 이전 리뷰(review-F) 확인에 의존함. 백핸드 유형을 적은 공식 자료는 찾지 못함.",
+ "items": [
+  {
+   "route": "/players/henrique-rocha",
+   "contentHash": "PENDING_HASH",
+   "scores": {"facts": 22, "sources": 14, "usefulness": 18, "depth": 13, "language": 9, "intent": 10, "accessibility": 5},
+   "total": 91,
+   "verdict": "FAIL",
+   "vetoes": [
+    "2026 롤랑가로스 예선 1회전 상대를 recentForm과 FAQ에서 '졸탄 피로시(헝가리)'로 적었지만, 롤랑가로스 공식 선수 페이지(38517-z.piros)는 이 경기(코트 10, 1시간 51분, H.Rocha (11) 6 77 / Z.Piros 4 64)의 상대를 Zsombor Piros(좀보르 피로시)로 표시한다. 경기 결과의 상대 선수를 공식 기록과 다른 인물로 적은 것은 공식 기록과 어긋나는 선수 사실이다."
+   ],
+   "strengths": [
+    "1차 리뷰의 거부 사유였던 '커리어 최고 155위(2025년 2월)'가 본문·FAQ·SEO 어디에도 남아 있지 않다.",
+    "2차 리뷰의 필수 수정 사항이 반영됐다: 롤랑가로스 공식 선수 페이지의 'Best singles ranking 99'를 날짜 없이 정확히 옮겼고, 'PIF ATP 랭킹' 표기를 'ATP 랭킹'으로 바꿨으며, 2026 롤랑가로스 예선 결과를 적었다.",
+    "2026 예선 점수 해석(6-4 7-6(4) 승, 3-6 6-3 6-7(9) 패)과 11번 시드, 보르나 고요(크로아티아)가 롤랑가로스 선수 페이지의 원 표기와 맞다.",
+    "ATP 바이오(에스토릴 예선 통과 데뷔, 무르시아 첫 챌린저 뒤 2024년 3월 200위 진입, 데이비스컵 노르웨이전 9위 루드 승리, 1991 롤랑가로스 마르케스 이후 최연소, 1978년 이후 10대 챌린저 우승 포르투갈 2명, 오스트라바 복식 파리아)와 내용이 모두 일치한다.",
+    "로페스 인용 두 개와 소자 인용이 ATP 기사 원문과 일치하고, '당시 코치 페드루 소자'도 2024년 9월 기사('his coach Pedro Sousa')와 맞다.",
+    "2026 챌린저 통계 자료의 3회 우승, 포르투갈 4회 중 3회, 100위 첫 진입 10월 26일이 원문과 맞고, 호주오픈 페이지의 116위(2026년 12월 9일 멜버른 시간)·남자 단식 예선 표기도 맞다.",
+    "태그 계산 필드(longBio·playStyle·whyNotable·oneLineSummary)에 태그 유발 단어가 없어 근거 없는 플레이 스타일 태그가 붙지 않는다."
+   ],
+   "deductions": [
+    {"dimension": "facts", "points": 2, "location": "recentForm 마지막 문단·FAQ '2026년에는 어떤 성적을 냈나요?'", "reason": "2026 롤랑가로스 예선 1회전 상대를 '졸탄 피로시'로 적었으나 공식 선수 페이지의 상대는 좀보르 피로시(Zsombor Piros, 헝가리)다.", "fix": "두 곳 모두 '졸탄 피로시'를 '좀보르 피로시(Zsombor Piros)'로 고친다."},
+    {"dimension": "facts", "points": 1, "location": "프로필 박스 백핸드(투핸드)", "reason": "저장값 Two-handed가 '투핸드'로 표시되지만 ATP 바이오·롤랑가로스·호주오픈 페이지 어디에도 백핸드 유형이 없다. 본문은 미확인이라 밝히지만 박스는 단정한다.", "fix": "공식 자료(대회 기사·사진 설명 등)로 확인하거나 확인 전까지 미확인임을 알 수 있게 처리한다."},
+    {"dimension": "sources", "points": 1, "location": "whyNotable·longBio 경력 요약", "reason": "경력 서술의 중심 근거가 2025년 5월 24일 갱신된 ATP 바이오라 2025년 6월~2026년 10월의 투어·챌린저 흐름은 집계 수치 외에 공식 근거가 없다.", "fix": "2025년 하반기~2026년 챌린저 우승을 다룬 ATP 기사나 대회 공식 페이지를 찾아 근거로 추가한다."},
+    {"dimension": "usefulness", "points": 1, "location": "whyNotable·FAQ 커리어 최고 순위", "reason": "커리어 최고 99위의 시점(달)이 없어 독자가 최근 순위 흐름을 판단하기 어렵다.", "fix": "공식 자료(ATP 기사·대회 선수 페이지)로 99위에 오른 달을 확인되면 추가한다."},
+    {"dimension": "usefulness", "points": 1, "location": "recentForm·FAQ 2026시즌", "reason": "2026시즌 챌린저 3회 우승의 대회명이 없어 최근 성적 정보가 불완전하다.", "fix": "ATP 기사나 대회 공식 페이지로 우승 대회 이름을 확인해 추가한다."},
+    {"dimension": "depth", "points": 2, "location": "growthStory·recentForm", "reason": "2025 롤랑가로스 이후부터 2026년 10월 100위 진입까지의 상승 과정이 집계 수치로만 처리돼 성장 서사가 비어 있다.", "fix": "2026 챌린저 우승 대회·시기와 100위 진입 직전 성적을 공식 자료로 보강한다."},
+    {"dimension": "language", "points": 1, "location": "playStyle 마지막 문장·whyNotable", "reason": "'이 페이지가 연 공식 자료에 적혀 있지 않습니다' 같은 작성 과정 설명이 독자용 문장에 섞여 있다.", "fix": "'공식 자료에는 백핸드 유형이 나와 있지 않습니다'처럼 독자 기준 표현으로 바꾼다."}
+   ],
+   "sources": [
+    {"id": "rg-rocha", "url": "https://www.rolandgarros.com/en-us/players/47289-h.rocha", "official": true, "checkedAt": "2026-12-18T23:30:00+09:00", "claims": ["포르투 출생, 1.80m, 오른손, 생년월일 미표기", "Best singles ranking 99(날짜 없음), 현재 116위", "롤랑가로스 최고 2025년 3회전, 타이틀 0", "2026 예선 (11) 1회전 Z.Piros 6 77/4 64, 2회전 B.Gojo 3 6 69/6 3 711"]},
+    {"id": "rg-piros", "url": "https://www.rolandgarros.com/en-us/players/38517-z.piros", "official": true, "checkedAt": "2026-12-18T23:33:00+09:00", "claims": ["2026 예선 1회전 상대는 Zsombor Piros(HUN) — 페이지의 '졸탄 피로시'와 불일치"]},
+    {"id": "atp-bio-rocha", "url": "https://www.atptour.com/en/players/henrique-rocha/r0go/bio", "official": true, "checkedAt": "2026-12-18T23:30:00+09:00", "claims": ["2025-05-24 갱신", "2023 에스토릴 예선 데뷔", "무르시아 첫 챌린저 뒤 2024년 3월 200위 진입", "2024 데이비스컵 노르웨이전 9위 루드 승리(커리어 최대 승리)", "2025 RG 본선 데뷔, 1991 RG 마르케스 이후 최연소", "1978년 이후 10대 챌린저 우승 포르투갈 2명", "2024 오스트라바 복식(파리아)", "백핸드·주 사용 손 미표기"]},
+    {"id": "atp-rg25-feature", "url": "https://www.atptour.com/en/news/rocha-roland-garros-2025-feature", "official": true, "checkedAt": "2026-12-18T23:31:00+09:00", "claims": ["2025-05-31 기사", "예선 결승 방 아슈, 바실라시빌리·멘시크 연속 5세트, 멘시크전 두 세트 열세 역전(마이애미 우승자), 3회전 부블리크", "로페스 인용 두 개와 '두 세트·3세트 브레이크 열세' 발언"]},
+    {"id": "atp-2024-feature", "url": "https://www.atptour.com/en/news/rocha-challenger-2024-feature", "official": true, "checkedAt": "2026-12-18T23:31:00+09:00", "claims": ["2024-09-04 기사", "포르투 출신, 15세에 약 300km 리스본 이주, 포르투갈 테니스협회 훈련", "당시 코치 페드루 소자, 포핸드·폭발력 인용"]},
+    {"id": "atp-challenger-guide-2026", "url": "https://www.atptour.com/~/media/files/rankings-and-stats/atp-challenger-tour-media-guide", "official": true, "checkedAt": "2026-12-18T23:32:00+09:00", "claims": ["2026-11-16 갱신", "2026 챌린저 단식 3회 우승", "포르투갈 4회 중 3회", "100위 첫 진입 10월 26일(22세)", "대회명·커리어 최고 없음"]},
+    {"id": "ao-rocha", "url": "https://ausopen.com/players/portugal/henrique-rocha", "official": true, "checkedAt": "2026-12-18T23:32:00+09:00", "claims": ["단식 116위(09/12/2026 멜버른 시간 갱신)", "남자 단식 예선 출전", "포르투, 180cm, 오른손, 백핸드·커리어 최고 미표기", "코치 안드레 로페스·페드루 소자"]}
+   ],
+   "requiredFixes": [
+    "recentForm과 FAQ '2026년에는 어떤 성적을 냈나요?'의 '졸탄 피로시'를 '좀보르 피로시(Zsombor Piros)'로 고친다(롤랑가로스 공식 선수 페이지 38517-z.piros 기준). 나머지 점수·시드·고요전 내용은 그대로 둔다.",
+    "playStyle·whyNotable의 '이 페이지가 연 공식 자료에 적혀 있지 않습니다'류 문장을 '공식 자료에는 ~이 나와 있지 않습니다'처럼 독자 기준 표현으로 바꾼다(권장).",
+    "가능하면 2026 챌린저 우승 대회 이름과 커리어 최고 99위의 달을 공식 자료로 확인해 추가한다(권장, 확인 안 되면 현재처럼 날짜 없이 둔다)."
+   ]
+  }
+ ]
+}

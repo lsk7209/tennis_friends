@@ -1,0 +1,367 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-18T22:15:17+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/henrique-rocha, /players/tseng-chun-hsin (branch content/risky-batch-25, commit df12af6; both render from new entries in src/data/players/male.ts via [slug], no static folder, slugs absent from scheduled-20.ts/new-30.ts/female.ts)",
+ "sourceAccess": "WebFetch로 직접 다시 읽음: ATP 바이오(호샤·쩡춘신), ATP 기사 2건(rocha-roland-garros-2025-feature, rocha-challenger-2024-feature), ATP 챌린저 미디어 가이드, 롤랑가로스 선수 페이지 2건, 호주오픈 선수 페이지 2건, 윔블던 2022·2025·2026 남자 단식 대진표, US오픈 2025·2026 남자 단식 대진표, ITF 2026 호주오픈 남자 단식 알파 리스트·히스토리 리스트(world.tennis). 열지 못함: US오픈 2022 대진표 PDF(사이트 오류). 롤랑가로스 2026 QM089 경기 페이지는 검색 결과 제목만 확인. 호샤의 2025 호주오픈 본선 여부는 ATP 바이오(2025 RG가 그랜드슬램 본선 데뷔)로 판단.",
+ "items": [
+  {
+   "route": "/players/henrique-rocha",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 22,
+    "sources": 14,
+    "usefulness": 17,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 89,
+   "verdict": "FAIL",
+   "vetoes": [],
+   "strengths": [
+    "1차 리뷰의 거부 사유였던 '커리어 최고 155위(2025년 2월)'를 본문·FAQ·SEO에서 모두 지웠다.",
+    "안드레 로페스 인용을 기사 원문 그대로(\"His shots are really, really fast and he can play really hard\", \"He's breaking his own barriers, setting challenges day by day\")로 바꿨고 원문과 일치한다.",
+    "2025 롤랑가로스 예선 결승 방 아슈, 1회전 바실라시빌리 5세트, 2회전 멘시크 두 세트 열세 역전, 3회전 부블리크 대진이 ATP 2025년 5월 31일 기사와 맞다.",
+    "2026 챌린저 단식 3회 우승, 포르투갈 4회 중 3회, 100위 첫 진입 10월 26일이 ATP 챌린저 통계 자료(2026년 11월 16일 갱신)와 맞다.",
+    "호주오픈·윔블던·US오픈 행이 없는 것은 맞다: 2025·2026 윔블던, 2025·2026 US오픈 본선 대진표와 2026 호주오픈 본선 명단에 호샤가 없고, ATP 바이오는 2025 롤랑가로스를 그랜드슬램 본선 데뷔로 적어 그 이전 본선도 없다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "FAQ '2026년에는 어떤 성적을 냈나요?'·whyNotable 넷째 문단",
+     "reason": "'커리어 최고 순위는 이 페이지가 연 공식 자료에 적혀 있지 않다'고 했지만, 페이지가 직접 인용한 롤랑가로스 공식 선수 페이지가 단식 커리어 최고 99위를 표시한다. 출처에 대한 사실 진술이 틀렸고 독자에게 핵심 수치를 감췄다.",
+     "fix": "whyNotable과 FAQ에 '롤랑가로스 공식 선수 페이지 기준 단식 커리어 최고 99위'를 넣고(달은 공식 자료로 확인되면 함께), '공식 자료에 적혀 있지 않다' 문장을 삭제한다."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스 백핸드(투핸드)",
+     "reason": "저장값 Two-handed가 화면에 '투핸드'로 표시되지만 ATP 바이오·롤랑가로스·호주오픈 페이지 어디에도 백핸드 유형이 없다. 본문은 미확인이라 밝히지만 박스는 단정한다.",
+     "fix": "공식 자료(대회 기사·사진 설명 등)로 확인하거나, 확인 전까지 미확인 상태임을 박스 근처에 표시한다."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "recentForm 2026 롤랑가로스 예선",
+     "reason": "롤랑가로스 선수 페이지에서 2026 예선 1회전 피로시전 승리, 2회전 고요전 패배는 점수 표기가 깨져도 승패가 분명한데 결과를 비워 두었다.",
+     "fix": "'예선 1회전에서 졸탄 피로시를 이기고 2회전에서 보르나 고요에게 졌다'를 롤랑가로스 선수 페이지 근거로 적는다(점수는 확인되면 추가)."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "whyNotable·FAQ",
+     "reason": "독자가 가장 먼저 찾을 커리어 최고 순위가 공식 자료에 있는데도 빠져 있다.",
+     "fix": "커리어 최고 99위를 본문과 FAQ에 넣는다."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "2026 롤랑가로스 예선 결과를 쓰지 않아 최근 성적 정보가 불완전하다.",
+     "fix": "위 sources 항목의 수정과 같이 승패를 적는다."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "recentForm·whyNotable",
+     "reason": "2026시즌 챌린저 3회 우승의 대회명·시기가 없어 상승 과정을 설명하지 못한다.",
+     "fix": "ATP 기사나 대회 공식 페이지로 우승 대회 이름을 확인해 추가한다."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable·FAQ 'PIF ATP 랭킹'",
+     "reason": "스폰서 명칭 'PIF'를 설명 없이 옮겨 독자가 의미를 알기 어렵다.",
+     "fix": "'ATP 랭킹 100위 안 첫 진입'으로 바꾼다."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "태그(getSmartTags)",
+     "reason": "'우승' 단어로 'Title Winner' 태그가 붙지만 롤랑가로스 선수 페이지는 투어 단식 타이틀 0개로 표시한다. 챌린저 우승만으로 붙는 태그라 오해 소지가 있다.",
+     "fix": "본문에서 '챌린저 우승'임을 분명히 유지하고, 태그 로직 또는 표현을 점검한다."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-rocha",
+     "url": "https://www.rolandgarros.com/en-us/players/47289-h.rocha",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "포르투 출생, 1.80m, 오른손",
+      "커리어 최고 단식 99위(페이지가 누락)",
+      "롤랑가로스 최고 2025년 3회전",
+      "2026 예선 1회전 피로시 승, 2회전 고요 패",
+      "현재 116위"
+     ]
+    },
+    {
+     "id": "ao-rocha",
+     "url": "https://ausopen.com/players/portugal/henrique-rocha",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "2026년 12월 9일 갱신 단식 116위",
+      "남자 단식 예선 출전 표시",
+      "180cm, 오른손, 포르투"
+     ]
+    },
+    {
+     "id": "atp-bio-rocha",
+     "url": "https://www.atptour.com/en/players/henrique-rocha/r0go/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "2025년 5월 24일 갱신",
+      "2023 에스토릴 데뷔, 무르시아 첫 챌린저, 2024년 3월 200위",
+      "데이비스컵 9위 루드 승리(커리어 최대 승리)",
+      "2025 RG 그랜드슬램 본선 데뷔, 누누 마르케스 이후 최연소",
+      "1978년 이후 10대 챌린저 우승 포르투갈 2명",
+      "오스트라바 복식 우승(파리아)"
+     ]
+    },
+    {
+     "id": "atp-challenger-guide",
+     "url": "https://www.atptour.com/~/media/files/rankings-and-stats/atp-challenger-tour-media-guide",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "2026 챌린저 단식 3회 우승",
+      "포르투갈 4회 중 호샤 3회",
+      "100위 첫 진입 10월 26일",
+      "2026년 11월 16일 갱신"
+     ]
+    },
+    {
+     "id": "atp-rg25-feature",
+     "url": "https://www.atptour.com/en/news/rocha-roland-garros-2025-feature",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "2025년 5월 31일 기사",
+      "방 아슈·바실라시빌리·멘시크·부블리크",
+      "로페스 인용 두 개 원문 일치",
+      "두 세트·3세트 브레이크 열세 회고"
+     ]
+    },
+    {
+     "id": "atp-2024-feature",
+     "url": "https://www.atptour.com/en/news/rocha-challenger-2024-feature",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "2024년 9월 4일 기사",
+      "15세 리스본 이주(약 300km), 협회 훈련",
+      "소자 인용 'His forehand, his explosion were very good and impressive for a kid who was 15'"
+     ]
+    },
+    {
+     "id": "wimb25-draw",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2025_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "2025 윔블던 본선에 호샤 없음"
+     ]
+    },
+    {
+     "id": "wimb26-draw",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "2026 윔블던 본선에 호샤 없음"
+     ]
+    },
+    {
+     "id": "uso25-draw",
+     "url": "https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "2025 US오픈 본선에 호샤 없음"
+     ]
+    },
+    {
+     "id": "uso26-draw",
+     "url": "https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "2026 US오픈 본선에 호샤 없음"
+     ]
+    },
+    {
+     "id": "ao26-alpha",
+     "url": "https://www.world.tennis/media/15709/2026-australian-open-alpha-list.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "2026 호주오픈 남자 단식 본선 명단에 호샤 없음(포르투갈은 보르즈스·파리아)"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "whyNotable과 FAQ에 '롤랑가로스 공식 선수 페이지 기준 단식 커리어 최고 99위'를 넣고, '커리어 최고 순위와 그 시점은 이 페이지가 연 공식 자료에 적혀 있지 않다'·'커리어 최고 순위는 이 자료에 없어 적지 않았다' 문장을 고친다(달은 공식 자료로 확인될 때만 적는다).",
+    "recentForm에 2026 롤랑가로스 예선 결과(1회전 졸탄 피로시 승, 2회전 보르나 고요 패, 롤랑가로스 선수 페이지)를 적는다.",
+    "'PIF ATP 랭킹'을 'ATP 랭킹'으로 바꾼다.",
+    "그랜드슬램 표는 그대로 둬도 된다: 호주오픈·윔블던·US오픈 본선 출전 기록이 공식 대진표에 없다(추가하지 말 것)."
+   ]
+  },
+  {
+   "route": "/players/tseng-chun-hsin",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 91,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "1차 리뷰 필수 수정을 모두 반영했다: US오픈 행(2025년 1회전, 지주 베르흐스에게 3-6 4-6 3-6 패)이 US오픈 공식 대진표와 맞고, 호주오픈 행 1회전(2022·2023년)이 호주오픈 선수 페이지와 맞으며, 편집 메모 문장이 사라졌다.",
+    "윔블던 2025년 1회전 부키치전 패배가 윔블던 2025 대진표와 맞는다.",
+    "커리어 최고 83위(2022년 8월), 2022년 6월 100위 진입, 2018 주니어 롤랑가로스·윔블던 우승, 21승 2패, 주니어 1위가 ATP 바이오와 맞고, 83위는 롤랑가로스·호주오픈 페이지에서도 확인된다.",
+    "로스카보스 채펠전 투어 첫 승, 넥스트 젠 자격, 우마그 럭키 루저 8강(포니니), 비첸차 5·6번째 우승과 2025년 방어, 리우 타빌로전, 데이비스컵 5승 후 2022 호주오픈 와일드카드 데뷔가 모두 ATP 바이오 원문과 맞다.",
+    "2026 롤랑가로스 예선 1회전 다비드 고팽에게 3-6 1-6 패가 롤랑가로스 선수 페이지(D.Goffin)와 맞다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory 그랜드슬램 표 윔블던 행·FAQ '성인 그랜드슬램 최고 성적'",
+     "reason": "윔블던 2022 공식 대진표에 쩡춘신이 본선 1회전에서 로렌초 무세티와 만나 탈락한 기록이 있는데, 표와 FAQ는 윔블던 본선을 2025년으로만 적어 첫 출전 연도가 빠졌다(최고 라운드 자체는 맞음).",
+     "fix": "윔블던 행을 '1회전(2022년 로렌초 무세티에게 패, 2025년 알렉산다르 부키치에게 패)'으로, FAQ도 같은 연도로 고친다."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스 백핸드(투핸드)",
+     "reason": "저장값 Two-handed가 '투핸드'로 표시되지만 공식 자료에서 백핸드 유형을 확인하지 못했다(본문도 미확인이라 밝힘).",
+     "fix": "공식 자료로 확인하거나 미확인 상태를 박스 근처에 표시한다."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "growthStory US오픈 행",
+     "reason": "2022 US오픈 본선 출전 여부를 공식 대진표로 확인하지 않아 US오픈 행 연도가 불완전할 수 있다(이번 검토에서 2022 US오픈 대진표 PDF는 열리지 않음).",
+     "fix": "usopen.org 2022 대진표나 선수 페이지로 확인해 해당하면 연도를 추가한다."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "growthStory·FAQ",
+     "reason": "윔블던 2022 본선 출전이 빠져 독자가 성인 그랜드슬램 이력을 실제보다 짧게 이해할 수 있다.",
+     "fix": "윔블던 2022(필요 시 US오픈 2022) 출전 연도를 표와 FAQ에 추가한다."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "playStyle·signatureMatch",
+     "reason": "경기 스타일 설명이 배경 정보뿐이고, 대표 경기도 결승 상대·점수가 없어 깊이가 얕다.",
+     "fix": "공식 기사 속 선수·코치 발언이나 2018 윔블던 주니어 결승 기록(대회 공식 페이지)으로 보강한다."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "playStyle·signatureMatch",
+     "reason": "'이 페이지가 연 공식 자료에는…' 같은 메타 문장이 여러 번 반복돼 읽기 흐름을 끊는다.",
+     "fix": "한 번만 남기고 나머지는 간결하게 줄인다."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "태그(getSmartTags)",
+     "reason": "'우승' 단어로 'Title Winner' 태그가 붙지만 투어 단식 타이틀은 없다(주니어·챌린저 우승만). 태그만 보면 투어 우승자로 오해할 수 있다.",
+     "fix": "본문에서 주니어·챌린저 우승임을 분명히 유지하고 태그 로직을 점검한다."
+    }
+   ],
+   "sources": [
+    {
+     "id": "atp-bio-tseng",
+     "url": "https://www.atptour.com/en/players/chun-hsin-tseng/t0ap/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "2025년 8월 23일 갱신",
+      "2018 주니어 RG·윔블던 우승, AO 결승, USO 4강, 21-2, 주니어 1위",
+      "2022년 6월 100위, 2022년 8월 83위",
+      "데이비스컵 5승 후 2022 AO 와일드카드 데뷔",
+      "6세 시작, 무라토글루 13~17세, 에브라힘자데",
+      "마이아-2·로스카보스·넥스트 젠·우마그·비첸차·리우 타빌로"
+     ]
+    },
+    {
+     "id": "rg-tseng",
+     "url": "https://www.rolandgarros.com/en-us/players/40467-ch.tseng",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "타이베이, 1.75m, 오른손",
+      "커리어 최고 83위, 현재 255위",
+      "RG 최고 2022 1회전",
+      "2026 예선 1회전 D.Goffin에게 3-6 1-6 패"
+     ]
+    },
+    {
+     "id": "ao-tseng",
+     "url": "https://ausopen.com/players/chinese-taipei/chun-hsin-tseng",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "2026년 12월 9일 갱신 255위",
+      "175cm, 오른손, 타이베이",
+      "AO 2022·2023 1회전",
+      "최고 83위"
+     ]
+    },
+    {
+     "id": "uso25-draw",
+     "url": "https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "2025 US오픈 1회전 베르흐스에게 3-6 4-6 3-6 패(베르흐스 2회전 칸 점수 6-3 6-4 6-3)"
+     ]
+    },
+    {
+     "id": "wimb25-draw",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2025_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "2025 윔블던 1회전 부키치에게 패"
+     ]
+    },
+    {
+     "id": "wimb22-draw",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2022_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "2022 윔블던 1회전 무세티에게 패 → 페이지 누락"
+     ]
+    },
+    {
+     "id": "rg26-match",
+     "url": "https://www.rolandgarros.com/en-us/matches/2026/QM089",
+     "official": true,
+     "checkedAt": "2026-12-18T22:15:00+09:00",
+     "claims": [
+      "(검색 결과 제목) 2026 예선 1회전 상대 David Goffin"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  }
+ ]
+}
