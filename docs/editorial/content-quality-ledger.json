@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:54:35.637Z",
+  "updatedAt": "2026-12-18T11:11:32.424Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -83425,9 +83425,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 23 fix author (executor)",
+      "readerQuestion": "아란차 루스는 어떤 기록을 가진 선수이고 지금도 뛰고 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "8b01e65861eee611233f4e442ff0aa09f73d04d411476d31a06e99dc7c91f508",
@@ -83438,18 +83438,61 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "62093df86c57fc6f5618dcc5c5209426b21e9d45264e6713e52a890b05e7fdac",
-        "scores": {},
-        "score": null,
+        "contentHash": "cad59befbcc96ed26196363ccc32a2aadc651d907ae58cab68f2788f13cdd291",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/313349/arantxa-rus",
+          "checkedAt": "2026-12-18T20:11:09+09:00",
+          "claims": [
+            "1990-12-13 델프트, 1.80m, 왼손",
+            "현재 254위, Inactive 표시, 커리어 최고 41(2023년 8월 첫 톱50)",
+            "2023 함부르크 우승(아쿠게), WTA 125 라 비스발·콩트렉세빌 우승, 결승 2017 타이베이·2021 볼·베오그라드·2024 함부르크",
+            "복식 우승 4회와 파트너",
+            "2008 호주오픈 주니어 우승",
+            "2024 8강 5개 대회, 2025 단락, 2026 단락 없음",
+            "뉴스: 함부르크 1회전 아바네시안전 패배"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-F-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/313349/arantxa-rus/record",
+          "checkedAt": "2026-12-18T20:11:09+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적 4개 대회 표"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-F-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/tournaments/2042/hamburg/2026/draws",
+          "checkedAt": "2026-12-18T20:11:09+09:00",
+          "claims": [
+            "2026년 7월 20~26일 개최",
+            "예선에서 시드4로 2승(본문에서 삭제됨). 본선 표에는 루스 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-F-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T20:11:09+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-F-editorial-review.json",
+        "contentHash": "cad59befbcc96ed26196363ccc32a2aadc651d907ae58cab68f2788f13cdd291"
       },
       "checks": [],
       "deployment": {
@@ -83463,7 +83506,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -84696,9 +84739,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 23 WTA author A (executor)",
+      "readerQuestion": "브렌다 프루비르토바는 어떤 기록을 냈고 지금 어떤 상태인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "b6ba4653f3d0e6a4d14125ba6ca6895c2cde7e17afed862f100b1cfa5ef139a4",
@@ -84709,18 +84752,49 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "06f25e83104cd645817ff7200ef863e740b691975243853f7a1bc8ff65ef8bd8",
-        "scores": {},
-        "score": null,
+        "contentHash": "6e09a9d7e9b16617a677b9dad1a60c2942bf1d4d7f1310d176f9371cb45fb360",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/331545/x",
+          "checkedAt": "2026-12-18T20:06:47+09:00",
+          "claims": [
+            "2007.4.2 프라하, 오른손, 키 미기재",
+            "무라토글루, 주니어 4위, 2022 튀니지 데뷔·ITF 8승",
+            "2023 호주오픈·롤랑가로스 예선 통과 1회전, 2024 호주오픈 사발렌카·윔블던 바도사에게 2회전 패",
+            "7월 최고 87위, 현재 1308위, Inactive, 로마 타운센드전 뉴스"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/331545/brenda-fruhvirtova/record",
+          "checkedAt": "2026-12-18T20:06:47+09:00",
+          "claims": [
+            "호주오픈·윔블던 64강(2024), 롤랑가로스 128강(2023), US오픈 128강(2024)",
+            "WTA 125 최고 8강(2024)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T20:06:47+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-A-editorial-review.json",
+        "contentHash": "6e09a9d7e9b16617a677b9dad1a60c2942bf1d4d7f1310d176f9371cb45fb360"
       },
       "checks": [],
       "deployment": {
@@ -84734,7 +84808,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -87915,9 +87989,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 23 WTA author A (executor)",
+      "readerQuestion": "에미나 벡타스는 어떤 기록을 가진 선수이고 지금 어떤 상태인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "1a85cb527cab63b6bc6f957baba2ae1db9bea60cc9104007ed3f563c318a45c6",
@@ -87928,18 +88002,50 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "a60df8b9efc7c8d3ad79be1ce95cf80a26e9dbb83a9d5da6dac53c0fe07335d8",
-        "scores": {},
-        "score": null,
+        "contentHash": "09810cfa66864c01a48d8af80185fe182d1eb1deabbf25eec90a554be275fe27",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/316464/emina-bektas",
+          "checkedAt": "2026-12-18T20:06:47+09:00",
+          "claims": [
+            "1993.3.30, 오른손, 키·출생지 미기재",
+            "탐피코 2023 WTA 125(뉴스 제목: 칼린스카야)",
+            "서울 4강(위안)·스헤르토헨보스 8강(알렉산드로바), 첫 톱100",
+            "최고 82위(날짜 없음), 복식 78위(2022.7.11), 보고타 복식 결승(무어)",
+            "2012·2013·2017·2021·2022·2024 연도 소개, Inactive, 현재 순위 미표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/316464/emina-bektas/record",
+          "checkedAt": "2026-12-18T20:06:47+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적 4개 대회 본문 표와 일치",
+            "WTA 250 4강(2023), WTA 125 우승(2023)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T20:06:47+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-A-editorial-review.json",
+        "contentHash": "09810cfa66864c01a48d8af80185fe182d1eb1deabbf25eec90a554be275fe27"
       },
       "checks": [],
       "deployment": {
@@ -87953,7 +88059,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -93023,9 +93129,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 23 WTA author A (executor)",
+      "readerQuestion": "루크레치아 스테파니니는 어떤 기록을 가진 선수이고 2026년에는 어땠나요?",
       "differentiation": null,
       "before": {
         "contentHash": "a86731660c17720d52665a6221c69c181853e25f7144f348cdba31f6d6f817c6",
@@ -93036,18 +93142,61 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "600b42ceb2c4179aa5ebe1f0586d58f0d73651ef7b456b38e367d2b426d1b0e2",
-        "scores": {},
-        "score": null,
+        "contentHash": "27244eab6b5e0bfd19cb894f2bd4772410516059e4233af00d47fed59363ddc3",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/323149/lucrezia-stefanini",
+          "checkedAt": "2026-12-18T20:06:47+09:00",
+          "claims": [
+            "1998.5.15 피렌체, 1.64m, 오른손, 다운더라인 백핸드, 코치 보누첼리, 8세 시작",
+            "ITF 우승 2016 하맘메트·2019 모나스티르·2024 몬테모르우노부",
+            "연도별 소개(2014·2016·2018·2019·2023·2024·2025), Inactive",
+            "저장본(2026-10-30): 최고 99위(2023년 8월 7일), 현재 118위, 복식 타이틀 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://wtatennis.com/players/323149/-",
+          "checkedAt": "2026-12-18T20:06:47+09:00",
+          "claims": [
+            "Career High 99(날짜 없음), 현재 153위",
+            "Winner (1): 2025 Strasbourg (w/Babos)",
+            "Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/323149/lucrezia-stefanini/record",
+          "checkedAt": "2026-12-18T20:06:47+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적 4개 대회 본문 표와 일치",
+            "WTA 125 결승 2025 로베레토(셀레흐메테바 6-1 6-1)·2026 삼순(악수 카흐라만 7-5 2-6 6-2)",
+            "WTA 250 8강 2026·2023"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T20:06:47+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-A-editorial-review.json",
+        "contentHash": "27244eab6b5e0bfd19cb894f2bd4772410516059e4233af00d47fed59363ddc3"
       },
       "checks": [],
       "deployment": {
@@ -93061,7 +93210,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -93892,9 +94041,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 23 WTA author B (executor)",
+      "readerQuestion": "캐나다의 마리나 스타쿠식은 어떤 공식 기록을 가진 선수이고, 지금 순위는 어떻게 확인하나?",
       "differentiation": null,
       "before": {
         "contentHash": "3acb22e24449d13d0897652348585cf7976ff2a6c851b44177cf60154e6c17ef",
@@ -93905,18 +94054,52 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "4045481fa56791ff2ed4fae9c3af6a567825d52b28237b5a82153450416e336d",
-        "scores": {},
-        "score": null,
+        "contentHash": "27adc6187cc672c424a0436091beca4176e7184bcabe80252d7326d9c9a4b80a",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329614/marina-stakusic",
+          "checkedAt": "2026-12-18T20:04:39+09:00",
+          "claims": [
+            "생년월일 2004-11-27",
+            "현재 133위(날짜 불명 사본), 커리어 최고 114위(날짜 없음)",
+            "2023 BJK컵 파이널스 우승 팀(단식 3-1), 2024 탐피코 WTA 125, 과달라하라 첫 8강, 윔블던 예선 통과 본선 데뷔",
+            "2024-05-20 톱200, 2024-08-12 톱150",
+            "키·Plays N/A, Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329614/marina-stakusic/record",
+          "checkedAt": "2026-12-18T20:04:39+09:00",
+          "claims": [
+            "그랜드슬램: AO 2026 R128, 윔블던 2024 R128, RG·USO 출전 없음, 0/2",
+            "탐피코 125 2024 우승 d. 블린코바 6-4 2-6 6-4",
+            "오스틴 125 2025 준우승 l. 사라수아 6-4 3-6 6-3",
+            "198위(2026-09-29 갱신)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T20:04:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-B-editorial-review.json",
+        "contentHash": "27adc6187cc672c424a0436091beca4176e7184bcabe80252d7326d9c9a4b80a"
       },
       "checks": [],
       "deployment": {
@@ -93930,7 +94113,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -95521,9 +95704,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 23 fix author (executor)",
+      "readerQuestion": "오세안 도댕의 공식 기록상 가장 큰 성적은 무엇이고 지금은 어떤 상태인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "b07e2b74180e6c6871d6445c6c8d6fc0971edef7a0ab5cbdd3be5e409e3cffcd",
@@ -95534,18 +95717,61 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "3ffdd8bd93e7ba5649ceefa021cb6d910983e41e60ce272185664d7fc71c933d",
-        "scores": {},
-        "score": null,
+        "contentHash": "41bea9f657142fe56b9a48e388542041a81499b09f987c5010cd189350839993",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/319436/oceane-dodin",
+          "checkedAt": "2026-12-18T20:11:09+09:00",
+          "claims": [
+            "1996-10-24 릴, 1.83m, 오른손",
+            "커리어 최고 46위 2017-06-12, 현재 256위, Inactive",
+            "아버지 프레데릭 코치, FFT 지원",
+            "선호: 하드코트, 서브, 샤라포바·페더러",
+            "2025년 9월 첫 대회(ITF, 앙제·리모주 WTA 125)",
+            "'no matches available for this year' 표시와 프라하 승리 뉴스 제목"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-F-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/319436/oceane-dodin/record",
+          "checkedAt": "2026-12-18T20:11:09+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적 표, 통산 9승 22패",
+            "2016 퀘벡시티 우승 6-4 6-3 L. 데이비스",
+            "WTA 125 4강 2014 리모주·2022 부다페스트·마르베야"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-F-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/tournaments/656/quebec-city/2016/scores",
+          "checkedAt": "2026-12-18T20:11:09+09:00",
+          "claims": [
+            "대회 코트 표면 Carpet(실내/실외 표기 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-F-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T20:11:09+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-F-editorial-review.json",
+        "contentHash": "41bea9f657142fe56b9a48e388542041a81499b09f987c5010cd189350839993"
       },
       "checks": [],
       "deployment": {
@@ -95559,7 +95785,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -96792,9 +97018,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 23 WTA author B (executor)",
+      "readerQuestion": "멕시코의 레나타 사라수아는 어떤 공식 기록을 가진 선수이고, 2026년 시즌은 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "11036499a9f7229d2fb3e77387c57522d10ed16ed64fef94f84325267bc6923d",
@@ -96805,18 +97031,63 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "61f759c23dc3b7aeb7cc93053b05ebedcccade21e076dab3997bd1df8eed2f68",
-        "scores": {},
-        "score": null,
+        "contentHash": "6885d38a17dac8bf6745f72d593201bd62e19e9eeb70b27c2aecfbfe02ea1ff7",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/320716/renata-zarazua",
+          "checkedAt": "2026-12-18T20:04:39+09:00",
+          "claims": [
+            "1997-09-30 멕시코시티, 1.60m, 오른손잡이",
+            "115위(2026-11-29 사본), 커리어 최고 51위(2024년 11월)",
+            "투어 단식 타이틀 0, WTA 125 단식 몬테비데오 2023·찰스턴 2024·오스틴 2025",
+            "코치 오빠 파트리시오",
+            "2026 뉴스 제목: 서울 1회전 본다르에 패, 베이징 본다르에 승, 사발렌카의 베이징 첫 경기에서 패, 과달라하라 돌러하이드·몬테레이 타우손에 패",
+            "Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/320716/renata-zarazua/record",
+          "checkedAt": "2026-12-18T20:04:39+09:00",
+          "claims": [
+            "GS: AO 2025, RG 2020, 윔블던 2025, USO 2024·2025 R64, 5/13",
+            "2024~2026 네 메이저 본선 매년 출전, 2026 전부 R128",
+            "복식 AO 2025 8강",
+            "오스틴 125 2025 d. 스타쿠식 6-4 3-6 6-3; 2021 콩코드 125 준우승",
+            "97위(2026-11-05 갱신)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329614/marina-stakusic/record",
+          "checkedAt": "2026-12-18T20:04:39+09:00",
+          "claims": [
+            "오스틴 125 2025 결승 점수 교차 확인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T20:04:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-B-editorial-review.json",
+        "contentHash": "6885d38a17dac8bf6745f72d593201bd62e19e9eeb70b27c2aecfbfe02ea1ff7"
       },
       "checks": [],
       "deployment": {
@@ -96830,7 +97101,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -97520,9 +97791,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 23 WTA author B (executor)",
+      "readerQuestion": "체코의 사라 베일렉은 어떤 선수이고, 2026년 아부다비 우승을 포함해 공식 기록은 어떤가?",
       "differentiation": null,
       "before": {
         "contentHash": "69321a767dc0ad29c87b949676f36b5395a1975450c29a691dfaa82907d08fac",
@@ -97533,18 +97804,53 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "13dfca58e1e378137573a392dddca4a9806855177e78ff2c918ec0150cdd3ae1",
-        "scores": {},
-        "score": null,
+        "contentHash": "7dfd282e13c7915f49ccb6535894ab4a999b1f7fad3b30a6997b2f9609fddee7",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/330375/sara-bejlek",
+          "checkedAt": "2026-12-18T20:04:39+09:00",
+          "claims": [
+            "2006-01-31 즈노이모, 1.63m, 왼손잡이",
+            "33위(2026-11-30 사본), 커리어 최고 28위(9월 14일, 2026 리뷰)",
+            "단식 타이틀 아부다비 2026(예선 통과, 101위), WTA 125 마카르스카·렌데·케레타로 2025, 콜리나 2023",
+            "코치 야쿠프 카호운, 크비토바·나달",
+            "소개 글: 5'3\" 미만, 테니스 지능·다양한 샷·왼손 각도·슬라이스·수비",
+            "닝보 8강 부즈코바에 패 제목, Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/330375/sara-bejlek/record",
+          "checkedAt": "2026-12-18T20:04:39+09:00",
+          "claims": [
+            "GS: AO 2023~2026 R128, RG 2025·2026 R64, 윔블던 2026 R128, USO 2022·2026 R128, 2/10",
+            "아부다비 WTA 500 2026 우승 d. 알렉산드로바 7-6(5) 6-1",
+            "WTA 125 우승 4회와 결승 상대",
+            "32위(2026-10-23 갱신)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T20:04:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch23-B-editorial-review.json",
+        "contentHash": "7dfd282e13c7915f49ccb6535894ab4a999b1f7fad3b30a6997b2f9609fddee7"
       },
       "checks": [],
       "deployment": {
@@ -97558,7 +97864,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
