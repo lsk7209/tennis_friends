@@ -1,0 +1,762 @@
+{
+  "author": "Risky batch 27 ATP group B author (executor)",
+  "createdAt": "2026-12-18T14:20:00+09:00",
+  "items": [
+    {
+      "route": "/players/botic-van-de-zandschulp",
+      "readerQuestion": "보틱 반 더 잔츠슐프는 어떤 선수이고 메이저에서 어디까지 올라갔나요?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "botic-van-de-zandschulp",
+          "field": "longBio",
+          "newValue": "네덜란드의 ATP 선수입니다. 2021년 예선 통과자로 US오픈 8강에 올랐고, 2022년 8월 커리어 최고 22위를 기록했습니다. 2024년 US오픈에서 알카라스를 이겼고, 2026년 US오픈에서 두 번째 메이저 8강에 올랐습니다."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "botic-van-de-zandschulp",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2021년과 2026년 US오픈 8강에 오른 네덜란드 선수로, ATP 커리어 최고 순위는 22위(2022년 8월)입니다.",
+            "whyNotable": "<p>보틱 반 더 잔츠슐프(Botic van de Zandschulp)는 네덜란드의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/30238-b.van%20de%20zandschulp\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>은 출생지를 네덜란드 바게닝겐(Wageningen), 키를 1.9m, 오른손잡이로 적고 있습니다(<a href=\"https://ausopen.com/players/netherlands/botic-van-de-zandschulp\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 프로필</a>은 키를 191cm로 표기). 공식 프로필들은 백핸드 형태를 따로 적지 않습니다.</p><p><a href=\"https://www.atptour.com/en/players/botic-van%20de%20zandschulp/v812/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>가 정리한 주요 기록은 다음과 같습니다.</p><ul><li>2021년 US오픈: 예선을 거쳐 8강. ATP는 오픈 시대 남자 예선 통과자로는 세 번째 8강이며, 2004년 이후 네덜란드 남자 선수의 첫 메이저 8강이라고 적었습니다. 8강에서 다닐 메드베데프(Daniil Medvedev)에게 졌습니다.</li><li>2022년: 뮌헨에서 첫 ATP 투어 결승 진출. 같은 해 8월 커리어 최고 22위.</li><li>2023년: 뮌헨 두 번째 결승 진출, 홀거 루네(Holger Rune)에게 졌습니다.</li><li>2024년: US오픈 2회전에서 당시 3위 카를로스 알카라스(Carlos Alcaraz)를 이겼고, ATP는 이를 커리어 최대 승리로 적었습니다. 같은 해 데이비스컵 파이널스에서 라파엘 나달(Rafael Nadal)을 이겨 네덜란드의 첫 데이비스컵 결승 진출에 힘을 보탰습니다.</li></ul><p>2026년 9월 <a href=\"https://www.atptour.com/en/news/five-things-to-know-about-botic-van-de-zandschulp-us-open-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>에 따르면 그는 2026년 US오픈에서 두 번째 메이저 8강에 올랐습니다. <a href=\"https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2026 US오픈 공식 대진표</a>상 8강 상대는 알렉산더 즈베레프(Alexander Zverev)였고 거기서 대회를 마쳤습니다.</p>",
+            "playStyle": "<p>공식 자료가 그의 경기 방식을 수치로 평가한 내용은 찾지 못했기 때문에, 이 페이지는 능력치 점수를 싣지 않습니다. 대신 기록에서 확인되는 특징만 정리합니다(편집부 정리).</p><ul><li>메이저에서 긴 경기를 버틴 기록이 있습니다. 2026년 US오픈 4회전에서 아르튀르 제아(Arthur Gea)를 상대로 매치포인트를 막고 5시간 13분 경기를 이겼다고 <a href=\"https://www.atptour.com/en/news/five-things-to-know-about-botic-van-de-zandschulp-us-open-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>가 전합니다.</li><li>상위 선수를 꺾은 경기가 여럿입니다. ATP 바이오는 2022년 캐스퍼 루드(Casper Ruud, 당시 7위), 2023년 테일러 프리츠(Taylor Fritz, 당시 10위), 2024년 알카라스(당시 3위)전 승리를 적고 있습니다.</li></ul><p>동호인 관전 팁(편집부 정리): 5세트 경기에서 세트별로 첫 서비스 게임을 지키는지, 타이브레이크에서 누가 먼저 미니 브레이크를 내는지 메모해 보면 긴 경기의 흐름을 읽는 연습이 됩니다.</p>",
+            "growthStory": "<p>메이저 본선까지 예선을 거쳐 올라온 선수입니다. ATP 바이오는 그가 2021년 메이저 예선에서 11승 1패를 거두며 호주오픈, 롤랑가로스, US오픈 본선에 올랐다고 적고 있습니다. 같은 해 US오픈 8강을 계기로 이름을 알렸고, 이듬해 커리어 최고 22위에 올랐습니다.</p><p>아래 표는 공식 자료에서 확인한 메이저 단식 최고 성적입니다.</p><div class=\"table-wrapper\"><table><caption>보틱 반 더 잔츠슐프 그랜드슬램 단식 최고 성적 (2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적(연도)</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전 (2022, 2026)</td><td><a href=\"https://ausopen.com/players/netherlands/botic-van-de-zandschulp\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 프로필</a></td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전 (2022)</td><td><a href=\"https://www.rolandgarros.com/en-us/players/30238-b.van%20de%20zandschulp\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 프로필</a></td></tr><tr><th scope=\"row\">윔블던</th><td>4회전 (2022, 라파엘 나달에게 패)</td><td><a href=\"https://www.wimbledon.com/en_GB/scores/draws/2022_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2022 윔블던 공식 대진표</a></td></tr><tr><th scope=\"row\">US오픈</th><td>8강 (2021, 2026)</td><td><a href=\"https://www.atptour.com/en/players/botic-van%20de%20zandschulp/v812/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>, <a href=\"https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2026 US오픈 대진표</a></td></tr></tbody></table></div>",
+            "recentForm": "<p><a href=\"https://ausopen.com/players/netherlands/botic-van-de-zandschulp\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 프로필</a>은 2026년 10월 21일 기준 단식 순위를 38위로, <a href=\"https://www.rolandgarros.com/en-us/players/30238-b.van%20de%20zandschulp\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 프로필</a>은 날짜 표기 없이 40위로 적고 있습니다. 순위는 매주 바뀌므로 경기 전에 공식 프로필에서 다시 확인하세요.</p><p>2026년 메이저 성적은 호주오픈 3회전, 롤랑가로스 1회전, 윔블던 2회전(로만 사피울린 Roman Safiullin에게 패), US오픈 8강입니다(각 대회 공식 프로필·대진표 기준).</p>",
+            "faq": [
+              {
+                "question": "이름은 어떻게 읽나요?",
+                "answer": "영문 표기는 Botic van de Zandschulp입니다. 국내 매체에서는 반 더 잔츠슐프, 반 데 잔드스휠프 등 여러 표기가 쓰이며 모두 같은 선수입니다."
+              },
+              {
+                "question": "알카라스를 이긴 경기는 언제였나요?",
+                "answer": "ATP 공식 바이오에 따르면 2024년 US오픈 2회전에서 당시 세계 3위 카를로스 알카라스를 이겼고, ATP는 이를 그의 커리어 최대 승리로 적었습니다."
+              },
+              {
+                "question": "메이저 최고 성적은 무엇인가요?",
+                "answer": "US오픈 8강입니다. 2021년에는 예선 통과자로, 2026년에는 본선 직행으로 8강에 올랐습니다(ATP 바이오, 2026 US오픈 공식 대진표)."
+              },
+              {
+                "question": "ATP 투어 우승이 있나요?",
+                "answer": "ATP 공식 바이오는 2022년과 2023년 뮌헨 결승 진출을 적고 있지만 투어 우승은 적고 있지 않습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "botic-van-de-zandschulp",
+          "field": "title",
+          "newValue": "보틱 반 더 잔츠슐프 프로필 | US오픈 8강 두 번, 2024 알카라스전 승리"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "botic-van-de-zandschulp",
+          "field": "description",
+          "newValue": "보틱 반 더 잔츠슐프(Botic van de Zandschulp) ATP 프로필. 2021·2026 US오픈 8강, 2022년 8월 커리어 최고 22위, 2024 US오픈 알카라스전 승리와 메이저 최고 성적을 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "botic-van-de-zandschulp",
+          "field": "aliases",
+          "newValue": [
+            "보틱 반 더 잔츠슐프",
+            "보틱 반 데 잔드스휠프",
+            "반 더 잔츠슐프",
+            "반 데 잔드스휠프",
+            "Botic van de Zandschulp",
+            "van de Zandschulp"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "botic-van-de-zandschulp",
+          "field": "focus",
+          "newValue": "2021·2026 US오픈 8강, 2022·2023 뮌헨 결승 진출, 2024 데이비스컵 결승 진출 기여와 날짜를 밝힌 순위"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/botic-van%20de%20zandschulp/v812/bio",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2021 메이저 예선 11승 1패, 호주오픈·롤랑가로스·US오픈 본선",
+            "2021 US오픈 예선 통과 8강, 오픈 시대 남자 예선 통과자 세 번째 8강, 2004년 이후 네덜란드 남자 첫 메이저 8강, 메드베데프에게 패",
+            "2022년 8월 커리어 최고 22위, 뮌헨 첫 투어 결승(당시 7위 루드 승리)",
+            "2023 뮌헨 결승(당시 10위 프리츠 승리), 루네에게 패",
+            "2024 US오픈 2회전 당시 3위 알카라스 승리(커리어 최대 승리), 데이비스컵 파이널스 나달 승리, 네덜란드 첫 데이비스컵 결승"
+          ],
+          "limitations": "WebFetch가 2026-10-29 저장본(바이오 업데이트 2026-08-28)을 반환. 생년월일·키·백핸드 필드는 비어 있음. 투어 우승 목록은 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/30238-b.van%20de%20zandschulp",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "바게닝겐 출생, 1.9m, 오른손잡이",
+            "최고 순위 22위, 현재 40위(날짜 없음)",
+            "롤랑가로스 최고 3회전(2022), 2026 1회전"
+          ],
+          "limitations": "생년월일·백핸드 형태 없음. 현재 순위에 날짜 없음."
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/netherlands/botic-van-de-zandschulp",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "191cm, 오른손잡이",
+            "2026-10-21 기준 38위, 최고 22위",
+            "호주오픈 최고 3회전(2022, 2026)"
+          ],
+          "limitations": "2026-10-22 저장본. 연도별 기록 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/five-things-to-know-about-botic-van-de-zandschulp-us-open-2026",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2026 US오픈 두 번째 메이저 8강",
+            "4회전 아르튀르 제아전 매치포인트 세이브, 5시간 13분",
+            "2021 US오픈 8강 메드베데프에게 패"
+          ],
+          "limitations": "기사 날짜 2026-09-08, 8강 결과 이전 기사. 기사 내 커리어 최고 순위 문단에 156위라는 모순 표기가 있어 사용하지 않음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2022_MS_draw.pdf",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2022 윔블던 4회전, 라파엘 나달에게 패"
+          ],
+          "limitations": "PDF 대진표를 자동 판독. 점수는 사용하지 않음."
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2026 US오픈 8강에서 알렉산더 즈베레프에게 패"
+          ],
+          "limitations": "PDF 판독, 점수는 본문에 쓰지 않음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2026 윔블던 2회전 로만 사피울린에게 패"
+          ],
+          "limitations": "PDF 판독."
+        }
+      ],
+      "removedClaims": [
+        "'돌부처'·'무표정의 암살자' 별명",
+        "200km/h 초반 플랫 서브",
+        "US오픈 예선 통과자 8강이 2008년 질 뮐러 이후 처음 / 솅 샬켄 이후 17년 만(ATP는 '오픈 시대 세 번째', '2004년 이후'로 표기)",
+        "2024 알카라스전 3-0 '테니스계 최대 이변' 평가와 날짜 08.30",
+        "은퇴 고민 인터뷰 주장",
+        "hexagonStats 능력치 점수",
+        "'오렌지 군단의 에이스' 등 인기 서술"
+      ],
+      "notes": "렌더: 정적 폴더·new-30.ts 항목 없음 → src/data/players/male.ts의 'botic-van-de-zandschulp'가 [slug]로 렌더. detailedProfile 전체 교체, hexagonStats·signatureMatch는 의도적으로 제외. 백핸드: 공식 프로필(RG/AO/ATP)이 백핸드 형태를 적지 않아 저장값 Two-handed를 바꾸지 않았고 본문에서 주장하지 않음. 키는 RG 1.9m, AO 191cm로 서로 달라 둘 다 표기. 롤랑가로스 기록은 RG 공식 프로필 연도별 표(2021 2회전, 2022 3회전, 2023~2026 1회전). 윔블던·US오픈 결과는 공식 PDF 대진표 자동 판독이므로 통합 전 재확인 권장. name/country/plays 변경 없음."
+    },
+    {
+      "route": "/players/camilo-ugo-carabelli",
+      "readerQuestion": "카밀로 우고 카라벨리는 어떤 선수이고 어떤 기록을 냈나요?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "camilo-ugo-carabelli",
+          "field": "longBio",
+          "newValue": "아르헨티나 부에노스아이레스 출신 ATP 선수입니다. 2022년 롤랑가로스에서 투어 본선 데뷔전을 이겼고, 2024년 챌린저 최다승(49승)을 기록했으며, 2025년 8월 커리어 최고 43위에 올랐습니다."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "camilo-ugo-carabelli",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "아르헨티나 부에노스아이레스 출신 ATP 선수로, 2025년 8월 커리어 최고 43위를 기록했습니다.",
+            "whyNotable": "<p>카밀로 우고 카라벨리(Camilo Ugo Carabelli)는 아르헨티나의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/38437-c.ugo%20carabelli\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>은 출생지를 부에노스아이레스, 키를 1.85m, 오른손잡이로 적고 있습니다. 공식 프로필들은 백핸드 형태를 적지 않습니다.</p><p><a href=\"https://www.atptour.com/en/players/camilo-ugo-carabelli/u182/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>가 정리한 주요 기록입니다.</p><ul><li>2022년 1월 200위, 같은 해 8월 100위 안에 처음 진입.</li><li>2022년 롤랑가로스 예선을 세트 손실 없이 통과하고, 투어 본선 데뷔전에서 아슬란 카라체프(Aslan Karatsev)를 5세트 타이브레이크 끝에 이겼습니다.</li><li>2024년 챌린저 49승 16패로 그해 챌린저 최다승을 기록했고, 피라시카바·산타크루스·비야마리아에서 챌린저 우승을 차지했습니다.</li><li>바스타드와 우마그에서 연달아 투어 4강에 오른 뒤 2025년 7월 50위 안에 들었고, 2025년 8월 커리어 최고 43위를 기록했습니다.</li><li>리우데자네이루 대회에 럭키 루저로 들어가 첫 투어 8강과 4강에 올랐습니다(ATP 바이오에 연도 표기 없음).</li></ul>",
+            "playStyle": "<p>공식 자료가 그의 경기 방식을 평가한 내용은 확인하지 못했기 때문에 능력치나 구질 평가는 싣지 않습니다(편집부 정리).</p><p>기록으로 보이는 특징은 출전 경기 수가 많다는 점입니다. ATP 바이오 기준 2024년 한 해 챌린저에서만 65경기(49승 16패)를 치렀습니다. 동호인에게 주는 시사점(편집부 정리): 시즌 중 경기 수가 많을수록 회복 일정이 중요합니다. 본인의 주간 경기 수와 컨디션을 함께 적어 두면 무리한 주를 미리 알아챌 수 있습니다.</p>",
+            "growthStory": "<p>ATP 바이오에 따르면 주니어 시절 ITF 주니어 랭킹 최고 70위, 단식 2개·복식 4개 타이틀을 기록했습니다. 이후 챌린저 무대에서 승수를 쌓아 투어 본선에 자리를 잡았습니다.</p><p>아래 표는 공식 자료에서 확인한 메이저 단식 최고 성적입니다.</p><div class=\"table-wrapper\"><table><caption>카밀로 우고 카라벨리 그랜드슬램 단식 최고 성적 (2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적(연도)</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전 (2025, 2026)</td><td><a href=\"https://ausopen.com/players/argentina/camilo-ugo-carabelli\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 프로필</a></td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전 (2022, 2026)</td><td><a href=\"https://www.rolandgarros.com/en-us/players/38437-c.ugo%20carabelli\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 프로필</a></td></tr><tr><th scope=\"row\">윔블던</th><td>1회전 (2025, 2026)</td><td><a href=\"https://www.wimbledon.com/en_GB/scores/draws/2025_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2025</a>·<a href=\"https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2026 윔블던 대진표</a></td></tr><tr><th scope=\"row\">US오픈</th><td>1회전 (2024, 2025, 2026)</td><td><a href=\"https://www.usopen.org/en_US/scores/draws/2024_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2024 US오픈 대진표 등</a></td></tr></tbody></table></div>",
+            "recentForm": "<p><a href=\"https://ausopen.com/players/argentina/camilo-ugo-carabelli\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 프로필</a>은 2026년 12월 9일 기준 단식 순위를 65위로 적고 있습니다. 2026년 메이저에서는 롤랑가로스 2회전에서 안드레이 루블료프(Andrey Rublev)를 만났고, 호주오픈·윔블던·US오픈은 1회전에서 마쳤습니다(각 대회 공식 자료 기준). 순위는 매주 바뀌므로 공식 프로필에서 다시 확인하세요.</p>",
+            "faq": [
+              {
+                "question": "커리어 최고 순위는 몇 위인가요?",
+                "answer": "ATP 공식 바이오에 따르면 2025년 8월에 기록한 43위입니다."
+              },
+              {
+                "question": "투어 본선 첫 승은 언제였나요?",
+                "answer": "ATP 바이오에 따르면 2022년 롤랑가로스 본선 데뷔전에서 아슬란 카라체프를 5세트 타이브레이크 끝에 이겼습니다."
+              },
+              {
+                "question": "챌린저 우승 기록이 있나요?",
+                "answer": "ATP 바이오는 2024년 피라시카바, 산타크루스, 비야마리아 챌린저 우승을 적고 있습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "camilo-ugo-carabelli",
+          "field": "title",
+          "newValue": "카밀로 우고 카라벨리 프로필 | 커리어 최고 43위, 2024 챌린저 최다승"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "camilo-ugo-carabelli",
+          "field": "description",
+          "newValue": "카밀로 우고 카라벨리(Camilo Ugo Carabelli) ATP 프로필. 2025년 8월 커리어 최고 43위, 2024 챌린저 49승과 3개 타이틀, 2022 롤랑가로스 본선 데뷔승, 메이저 최고 성적을 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "camilo-ugo-carabelli",
+          "field": "aliases",
+          "newValue": [
+            "카밀로 우고 카라벨리",
+            "우고 카라벨리",
+            "카라벨리",
+            "Camilo Ugo Carabelli",
+            "Ugo Carabelli"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "camilo-ugo-carabelli",
+          "field": "focus",
+          "newValue": "2022 롤랑가로스 데뷔승, 2024 챌린저 최다승과 우승 3회, 2025년 8월 커리어 최고 43위"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/camilo-ugo-carabelli/u182/bio",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2022년 1월 200위·8월 100위 진입, 2025년 7월 50위 진입(바스타드·우마그 연속 4강 후)",
+            "커리어 최고 43위(2025년 8월)",
+            "리우 럭키 루저로 첫 투어 8강·4강",
+            "2022 롤랑가로스 예선 무실세트 통과, 본선 데뷔전 카라체프 5세트 타이브레이크 승",
+            "2024 챌린저 49승 16패(최다승), 피라시카바·산타크루스·비야마리아 우승",
+            "ITF 주니어 최고 70위, 단식 2·복식 4 타이틀"
+          ],
+          "limitations": "2026-12-02 저장본. 리우 4강 연도, 생년월일·키·백핸드 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/38437-c.ugo%20carabelli",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "부에노스아이레스 출생, 1.85m, 오른손잡이",
+            "롤랑가로스 2022·2026 2회전, 2025 1회전"
+          ],
+          "limitations": "현재 순위(65위)에 날짜 없음. 백핸드 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/fr-fr/matches/2026/SM051",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2026 롤랑가로스 2회전 상대 안드레이 루블료프"
+          ],
+          "limitations": "검색 결과 제목으로 확인, 점수는 사용하지 않음."
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/argentina/camilo-ugo-carabelli",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "185cm, 오른손잡이, 2026-12-09 기준 65위, 최고 43위",
+            "호주오픈 최고 1회전(2025, 2026)"
+          ],
+          "limitations": "연도별 표 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2025_MS_draw.pdf",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2025 윔블던 1회전 마르코스 히론에게 패"
+          ],
+          "limitations": "PDF 판독."
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2026 윔블던 1회전 탈락"
+          ],
+          "limitations": "PDF 판독."
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2024_MS_draw.pdf",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2024 US오픈 1회전 테일러 프리츠에게 패"
+          ],
+          "limitations": "PDF 판독. 2025·2026 US오픈 1회전은 각 연도 PDF(2025_MS_draw.pdf, 2026_MS_draw.pdf) 판독 결과. 2022 US오픈 PDF는 열리지 않음."
+        }
+      ],
+      "removedClaims": [
+        "'클레이에서 버티는 힘'·'끈질긴 커버' 등 스타일 평가",
+        "'2024 남미 클레이 시리즈 접전' 날짜·상대 없는 대표 경기",
+        "hexagonStats 능력치 점수"
+      ],
+      "notes": "렌더: male.ts 'camilo-ugo-carabelli'. detailedProfile 전체 교체, hexagonStats·signatureMatch 제외. 백핸드 형태는 공식 자료에 없어 저장값 유지, 본문 언급 없음. 미확인: 2022 US오픈 대진표 PDF가 열리지 않아 그해 출전·결과를 확인하지 못함(100위 진입이 2022년 8월이라 본선 출전 가능성 있음). 그해 2회전 이상이었다면 표의 US오픈 행이 틀리므로 통합 전 재확인 권장. 2023 윔블던·2023 US오픈 대진표에는 없음, 2022·2024 윔블던 대진표에도 없음."
+    },
+    {
+      "route": "/players/christopher-eubanks",
+      "readerQuestion": "크리스토퍼 유뱅크스는 어떤 선수였고 지금도 뛰나요?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "christopher-eubanks",
+          "field": "careerStatus",
+          "newValue": "은퇴 (2025년 11월 발표)"
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "christopher-eubanks",
+          "field": "longBio",
+          "newValue": "미국 애틀랜타 출신의 전 ATP 선수입니다. 2023년 마요르카에서 유일한 투어 우승을 차지했고 같은 해 윔블던 8강에 오른 뒤 커리어 최고 29위를 기록했습니다. 2025년 11월 은퇴를 발표했습니다."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "christopher-eubanks",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2023년 윔블던 8강과 마요르카 우승을 거둔 미국 선수로, 2025년 11월 은퇴를 발표했습니다.",
+            "whyNotable": "<p>크리스토퍼 유뱅크스(Christopher Eubanks)는 미국 애틀랜타 출신의 전 ATP 선수입니다. 2025년 11월 17일자 <a href=\"https://www.atptour.com/en/news/eubanks-retirement-november-2025\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>에 따르면 그는 인스타그램을 통해 은퇴를 발표했습니다. 본인은 글에서 완전한 끝인지는 확실히 말하기 어렵다고도 덧붙였습니다.</p><p><a href=\"https://www.rolandgarros.com/en-us/players/31798-c.eubanks\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>은 키를 2.0m, 오른손잡이로 적고 있습니다(<a href=\"https://ausopen.com/players/united-states-america/christopher-eubanks\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 프로필</a>은 201cm). 공식 프로필들은 백핸드 형태를 적지 않습니다. 다만 2023년 7월 12일자 <a href=\"https://www.atptour.com/en/news/eubanks-wimbledon-2023-longform-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>에서 아버지는 어릴 때 양손으로 치게 가르쳤고, 나중에 백핸드에서 한 손을 뗐다고 말했습니다. 프로필 칸의 원핸드 표기는 이 설명을 따른 것입니다.</p><p>같은 ATP 기사가 정리한 커리어 하이라이트입니다.</p><ul><li>2015년 고향 애틀랜타 ATP 250 대회에서 투어 데뷔, 2017년 같은 대회에서 투어 첫 승.</li><li>2023년 마이애미 마스터스 1000 8강.</li><li>2023년 마요르카 잔디 대회 우승, 그의 유일한 ATP 투어 타이틀.</li><li>2023년 윔블던 8강. 그 직후 커리어 최고 29위.</li></ul>",
+            "playStyle": "<p>그의 경기 방식을 공식적으로 평가한 수치는 확인하지 못했으므로 능력치 점수는 싣지 않습니다(편집부 정리).</p><p>기록으로 보면 그의 최고 성과는 잔디 시즌에 몰려 있습니다. 2023년 마요르카 우승과 윔블던 8강이 모두 잔디 대회였습니다(<a href=\"https://www.atptour.com/en/news/eubanks-retirement-november-2025\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 기사</a>). <a href=\"https://www.wimbledon.com/en_GB/scores/draws/2023_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2023 윔블던 공식 대진표</a>상 그는 2회전에서 캐머런 노리(Cameron Norrie), 3회전에서 크리스토퍼 오코넬(Christopher O'Connell), 4회전에서 스테파노스 치치파스(Stefanos Tsitsipas)를 꺾었고, 8강에서 다닐 메드베데프(Daniil Medvedev)에게 졌습니다.</p><p>동호인 관전 팁(편집부 정리): 키가 큰 선수의 경기를 볼 때는 서비스 게임보다 리턴 게임에서 몇 포인트를 따는지 세어 보세요. 경기 결과가 어느 쪽에서 갈리는지 보는 연습이 됩니다.</p>",
+            "growthStory": "<p>애틀랜타에서 태어났고, 본인 은퇴 글에서 ACC 올해의 선수 2회 수상을 언급했다고 ATP 기사는 전합니다. 2015년 투어 데뷔 뒤 2023년에 마이애미 8강, 마요르카 우승, 윔블던 8강을 차례로 거두며 최고의 시즌을 보냈습니다.</p><p>아래 표는 공식 자료에서 확인한 메이저 단식 최고 성적입니다.</p><div class=\"table-wrapper\"><table><caption>크리스토퍼 유뱅크스 그랜드슬램 단식 최고 성적 (2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적(연도)</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전 (2023, 2024)</td><td><a href=\"https://ausopen.com/players/united-states-america/christopher-eubanks\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 프로필</a></td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전 (2023, 2024)</td><td><a href=\"https://www.rolandgarros.com/en-us/players/31798-c.eubanks\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 프로필</a></td></tr><tr><th scope=\"row\">윔블던</th><td>8강 (2023, 다닐 메드베데프에게 패)</td><td><a href=\"https://www.wimbledon.com/en_GB/scores/draws/2023_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2023 윔블던 대진표</a>, <a href=\"https://www.atptour.com/en/news/eubanks-retirement-november-2025\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a></td></tr><tr><th scope=\"row\">US오픈</th><td>2회전 (2023, 벤자맹 봉지에게 패)</td><td><a href=\"https://www.usopen.org/en_US/scores/draws/2023_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2023 US오픈 대진표</a></td></tr></tbody></table></div>",
+            "recentForm": "<p>유뱅크스는 2025년 11월 은퇴를 발표했습니다(<a href=\"https://www.atptour.com/en/news/eubanks-retirement-november-2025\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2025년 11월 17일</a>). 그래서 이 페이지는 현재 순위를 적지 않습니다. 공식 대진표에서 확인한 마지막 메이저 단식 출전은 2025년 윔블던 1회전으로, 예스퍼 더 용(Jesper de Jong)에게 졌습니다(<a href=\"https://www.wimbledon.com/en_GB/scores/draws/2025_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2025 윔블던 공식 대진표</a>).</p>",
+            "faq": [
+              {
+                "question": "유뱅크스는 은퇴했나요?",
+                "answer": "ATP 기사(2025년 11월 17일)에 따르면 그는 인스타그램으로 은퇴를 발표했습니다. 다만 글에서 이것이 완전한 끝인지는 확실히 말하기 어렵다고 적었습니다."
+              },
+              {
+                "question": "ATP 투어 우승은 몇 번인가요?",
+                "answer": "한 번입니다. ATP 기사에 따르면 2023년 마요르카 잔디 대회 우승이 그의 유일한 투어 타이틀입니다."
+              },
+              {
+                "question": "커리어 최고 순위는요?",
+                "answer": "29위입니다. ATP 기사는 2023년 윔블던 8강 뒤에 이 순위에 올랐다고 적고 있으며 정확한 날짜는 밝히지 않았습니다."
+              },
+              {
+                "question": "2023년 윔블던에서 누구를 이겼나요?",
+                "answer": "공식 대진표 기준 2회전 캐머런 노리, 3회전 크리스토퍼 오코넬, 4회전 스테파노스 치치파스를 이겼고 8강에서 다닐 메드베데프에게 졌습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "christopher-eubanks",
+          "field": "title",
+          "newValue": "크리스토퍼 유뱅크스 프로필 | 2023 윔블던 8강·마요르카 우승, 2025년 은퇴"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "christopher-eubanks",
+          "field": "description",
+          "newValue": "크리스토퍼 유뱅크스(Christopher Eubanks) 프로필. 2023 마요르카 우승과 윔블던 8강, 커리어 최고 29위, 2025년 11월 은퇴 발표, 메이저 최고 성적을 ATP·대회 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "christopher-eubanks",
+          "field": "aliases",
+          "newValue": [
+            "크리스토퍼 유뱅크스",
+            "유뱅크스",
+            "크리스 유뱅크스",
+            "Christopher Eubanks",
+            "Eubanks"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "christopher-eubanks",
+          "field": "focus",
+          "newValue": "2023 마요르카 우승, 2023 윔블던 8강, 커리어 최고 29위, 2025년 11월 은퇴 발표"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/eubanks-retirement-november-2025",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2025-11-17 기사, 인스타그램으로 은퇴 발표",
+            "'Is this absolutely the end?! Tough to say for certain' 취지 발언",
+            "2015 애틀랜타 투어 데뷔, 2017 애틀랜타 투어 첫 승",
+            "2023 마이애미 8강, 2023 마요르카 잔디 우승(유일한 투어 타이틀), 2023 윔블던 8강",
+            "윔블던 뒤 커리어 최고 29위",
+            "ACC 올해의 선수 2회 언급"
+          ],
+          "limitations": "마지막 경기, 다른 메이저 결과, 커리어 최고 날짜 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/31798-c.eubanks",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "애틀랜타 출생, 2.0m, 오른손잡이, 최고 29위",
+            "롤랑가로스 2023·2024 1회전"
+          ],
+          "limitations": "백핸드 형태 없음. 현재 순위 '-'"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/united-states-america/christopher-eubanks",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "201cm, 오른손잡이",
+            "호주오픈 최고 2회전(2023, 2024), 4회 출전"
+          ],
+          "limitations": "연도별 결과 없음. 2026-10-16 기준 1216위로 표기(은퇴 선수라 본문에 쓰지 않음)."
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2023_MS_draw.pdf",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2023 윔블던 노리·오코넬·치치파스 승, 8강 메드베데프에게 패"
+          ],
+          "limitations": "PDF 판독, 점수 표기가 모호해 점수는 쓰지 않음."
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2023_MS_draw.pdf",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2023 US오픈 벤자맹 봉지에게 패"
+          ],
+          "limitations": "PDF 판독기는 '3회전'으로 읽었으나, 2023-09-01 ATP 기사(bonzi-us-open-2023-feature)가 봉지가 그 시점에 3회전에 있다고 적어 봉지에게 진 경기는 2회전으로 판단. 통합 전 재확인 권장."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/bonzi-us-open-2023-feature/",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2023-09-01 봉지 US오픈 3회전 진출(2회전 결과 교차확인용)"
+          ],
+          "limitations": "유뱅크스 언급 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2025_MS_draw.pdf",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2025 윔블던 1회전 예스퍼 더 용에게 패"
+          ],
+          "limitations": "PDF 판독. 그 뒤 다른 대회 출전 여부는 확인하지 않아 '마지막 메이저 출전'으로만 표기."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/eubanks-wimbledon-2023-longform-feature",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "아버지가 어릴 때 양손으로 치게 가르쳤고 나중에 백핸드에서 한 손을 뗐다"
+          ],
+          "limitations": "'one-handed'라는 단어를 직접 쓰지는 않음. 2023 윔블던 8강 결과는 싣지 않음(경기 전 기사)."
+        }
+      ],
+      "removedClaims": [
+        "'2023 윔블던 16강 vs 치치파스' 날짜 없는 대표 경기 서술",
+        "201cm 장신의 '강력한 서브', '우아한 원핸드 백핸드' 서술(백핸드 공식 미확인)",
+        "hexagonStats 능력치 점수",
+        "현역 선수 표시(은퇴 발표 반영)"
+      ],
+      "notes": "렌더: male.ts 'christopher-eubanks'. careerStatus 추가로 상태 박스가 '은퇴 (2025년 11월 발표)' 표시. 백핸드: 저장값 One-handed지만 공식 프로필(RG/AO)과 ATP 기사에 백핸드 형태가 없어 공식 근거 없음 — 바꾸지 않았고 본문에서 주장하지 않음(박스에는 '원핸드'가 계속 표시됨; 통합자가 판단 필요). US오픈 최고 성적 2회전은 대진표 판독과 ATP 기사 교차 추론이므로 재확인 권장. 2022 US오픈 PDF는 열리지 않음. US오픈 다른 연도(2017~2022) 결과는 확인하지 못했으나 2회전보다 높은 결과를 보여주는 공식 자료는 찾지 못함. 통합자 추가: 저장값 One-handed는 2023-07-12 ATP 장문 기사(아버지 인용, 백핸드에서 한 손을 뗐다)로 뒷받침해 본문에 출처와 함께 적음."
+    },
+    {
+      "route": "/players/coleman-wong",
+      "readerQuestion": "콜먼 웡은 어떤 선수이고 지금까지 어떤 기록을 냈나요?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "coleman-wong",
+          "field": "longBio",
+          "newValue": "홍콩의 ATP 선수입니다. 2025년 US오픈에서 오픈 시대 홍콩 남자 선수 처음으로 메이저 본선을 뛰어 3회전에 올랐고, 2026년 8월 로스카보스 4강 뒤 처음 100위 안에 들었습니다."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "coleman-wong",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2025년 US오픈에서 오픈 시대 홍콩 남자 선수 첫 메이저 본선을 뛰고 3회전까지 오른 홍콩 선수입니다.",
+            "whyNotable": "<p>콜먼 웡(Coleman Wong)은 홍콩의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/45200-c.wong\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>은 출생지를 홍콩, 키를 1.9m, 오른손잡이로 적고 있습니다(<a href=\"https://ausopen.com/players/hong-kong-china/coleman-wong\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 프로필</a>은 191cm). 공식 프로필들은 백핸드 형태를 적지 않습니다.</p><p><a href=\"https://www.atptour.com/en/players/coleman-wong/w0bh/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>가 정리한 주요 기록입니다.</p><ul><li>2025년 US오픈 예선을 통과해 오픈 시대 홍콩 남자 선수로는 처음 메이저 본선을 뛰었고 3회전까지 올랐습니다.</li><li>2025년 마이애미에서 당시 14위 벤 셸턴(Ben Shelton)을 꺾고 3회전에 올라 첫 톱20 승리를 거뒀습니다.</li><li>2026년 8월 로스카보스에서 첫 ATP 투어 4강에 오른 뒤 92위로 처음 100위 안에 들었습니다.</li><li>2026년 주장(九江) 챌린저에서 첫 챌린저 우승.</li><li>주니어 시절 2021년 US오픈과 2022년 호주오픈 남자 주니어 복식 우승.</li></ul>",
+            "playStyle": "<p>그의 경기 방식을 공식적으로 평가한 수치는 확인하지 못했으므로 능력치 점수는 싣지 않습니다(편집부 정리). 2025년 3월 <a href=\"https://www.atptour.com/en/news/coleman-wong-miami-2025-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>는 그가 라파엘 나달 아카데미를 훈련 거점으로 삼고 있다고 소개했습니다.</p><p>동호인 관전 팁(편집부 정리): 예선부터 올라오는 선수의 경기에서는 대회 내 누적 경기 수를 함께 보세요. 같은 상대를 만나도 본선 직행 선수와 체력 조건이 다를 수 있습니다.</p>",
+            "growthStory": "<p>ATP 바이오에 따르면 주니어 세계 11위까지 올랐고, 2023년 500위, 2024년 200위 안에 들었습니다. 2024년에는 홍콩대학교 온라인 수업을 들었다고 바이오는 적고 있습니다. 챌린저 통산 77승 60패, 결승 1승 5패입니다(ATP 바이오 기준).</p><p>아래 표는 공식 자료에서 확인한 메이저 단식 본선 최고 성적입니다.</p><div class=\"table-wrapper\"><table><caption>콜먼 웡 그랜드슬램 단식 본선 최고 성적 (2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적(연도)</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">롤랑가로스</th><td>1회전 (2026)</td><td><a href=\"https://www.rolandgarros.com/en-us/players/45200-c.wong\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 프로필</a></td></tr><tr><th scope=\"row\">US오픈</th><td>3회전 (2025, 안드레이 루블료프에게 패)</td><td><a href=\"https://www.atptour.com/en/players/coleman-wong/w0bh/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>, <a href=\"https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2025 US오픈 대진표</a></td></tr></tbody></table></div>",
+            "recentForm": "<p><a href=\"https://ausopen.com/players/hong-kong-china/coleman-wong\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 프로필</a>은 2026년 12월 9일 기준 단식 순위를 85위로 적고 있습니다. <a href=\"https://www.rolandgarros.com/en-us/players/45200-c.wong\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 프로필</a>은 최고 순위를 84위로 표기합니다(ATP 바이오의 2026년 8월 업데이트는 당시 최고 92위로 적음). 2026년에는 홍콩·델레이비치 투어 8강, 로스카보스 4강을 기록했습니다(ATP 바이오). 순위는 매주 바뀌므로 공식 프로필에서 다시 확인하세요.</p>",
+            "faq": [
+              {
+                "question": "홍콩 남자 선수 최초 기록이 있나요?",
+                "answer": "ATP 공식 바이오에 따르면 2025년 US오픈에서 오픈 시대 홍콩 남자 선수로는 처음 그랜드슬램 단식 본선을 뛰었습니다."
+              },
+              {
+                "question": "커리어 최고 순위는요?",
+                "answer": "2026년 12월 확인한 롤랑가로스 공식 프로필은 84위로 적고 있습니다. ATP 바이오의 2026년 8월 업데이트는 그때 92위로 처음 100위 안에 들었다고 적었습니다."
+              },
+              {
+                "question": "주니어 시절 성적은요?",
+                "answer": "ATP 바이오에 따르면 주니어 세계 11위까지 올랐고 2021년 US오픈, 2022년 호주오픈 남자 주니어 복식에서 우승했습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "coleman-wong",
+          "field": "title",
+          "newValue": "콜먼 웡 프로필 | 홍콩 첫 메이저 본선·2025 US오픈 3회전"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "coleman-wong",
+          "field": "description",
+          "newValue": "콜먼 웡(Coleman Wong) ATP 프로필. 2025 US오픈 3회전, 마이애미 셸턴전 승리, 2026 로스카보스 4강과 첫 100위 진입, 주니어 복식 메이저 우승을 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "coleman-wong",
+          "field": "aliases",
+          "newValue": [
+            "콜먼 웡",
+            "콜맨 웡",
+            "웡",
+            "Coleman Wong",
+            "Chak Lam Coleman Wong"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "coleman-wong",
+          "field": "focus",
+          "newValue": "2025 US오픈 3회전(홍콩 남자 첫 메이저 본선), 2026 로스카보스 4강, 주니어 메이저 복식 우승 2회"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/coleman-wong/w0bh/bio",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "주니어 11위, 2021 US오픈·2022 호주오픈 주니어 복식 우승",
+            "2023 500위·2024 200위 진입, 2024 홍콩대 온라인 수업",
+            "2025 US오픈 예선 통과, 오픈 시대 홍콩 남자 첫 메이저 본선, 3회전",
+            "2025 마이애미 당시 14위 셸턴 승, 3회전, 첫 톱20 승리",
+            "2026년 8월 로스카보스 첫 투어 4강 뒤 92위로 100위 진입, 홍콩·델레이비치 8강, 주장 챌린저 첫 우승",
+            "챌린저 77승 60패, 결승 1승 5패"
+          ],
+          "limitations": "2026-12-03 저장본(업데이트 2026-08-28). 생년월일·백핸드 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/45200-c.wong",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "홍콩 출생, 1.9m, 오른손잡이, 최고 84위",
+            "롤랑가로스 2026 1회전"
+          ],
+          "limitations": "현재 85위에 날짜 없음."
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/hong-kong-china/coleman-wong",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "191cm, 오른손잡이, 2026-12-09 기준 85위"
+          ],
+          "limitations": "최고 순위·호주오픈 본선 기록 없음(예선 출전만 표기)."
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2025 US오픈 3회전 안드레이 루블료프에게 패"
+          ],
+          "limitations": "PDF 판독, 점수 사용 안 함."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/coleman-wong-miami-2025-feature",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "나달 아카데미를 거점으로 훈련(기사 제목 'based at Nadal's academy')"
+          ],
+          "limitations": "본문은 열지 않고 공식 기사 제목으로만 인용. 훈련 시작 시점은 쓰지 않음."
+        }
+      ],
+      "removedClaims": [
+        "'홍콩 테니스의 역사' 등 평가",
+        "'공격적인 테니스로 아시아 테니스의 미래' 서술",
+        "'2024 마이애미 오픈 예선 결승' 대표 경기",
+        "hexagonStats 능력치 점수"
+      ],
+      "notes": "렌더: male.ts 'coleman-wong'. hexagonStats·signatureMatch 제외. 백핸드 형태 공식 미확인 — 저장값 유지, 본문 언급 없음. 호주오픈·윔블던은 본선 기록이 공식 자료에 없어 표에서 뺌: AO 공식 프로필은 본선 성적이 없고 예선 출전만 표시, 2025·2026 윔블던 대진표에 없음(2025 US오픈이 첫 메이저 본선이라는 ATP 바이오와 일치). 다만 2026 호주오픈 본선 여부는 대진표로 직접 확인하지 못함. 2026 US오픈은 대진표 판독상 1회전(토미 폴에게 패)이나 표에는 최고 성적만 둠. 최고 순위가 RG(84)와 ATP 바이오 8월 업데이트(92)로 달라 둘 다 날짜·출처와 함께 표기. RG 2023 선수 카드는 전체 이름을 Chak Lam Coleman Wong으로 표기(검색 결과 제목), aliases에 반영."
+    },
+    {
+      "route": "/players/dino-prizmic",
+      "readerQuestion": "디노 프리즈미치는 어떤 선수이고 지금까지 어떤 기록을 냈나요?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "dino-prizmic",
+          "field": "longBio",
+          "newValue": "크로아티아 스플리트 출신 ATP 선수입니다. 2023년 롤랑가로스 남자 주니어 단식에서 우승했고, 2026년에 조코비치를 꺾고 로마 마스터스 4회전에 오른 뒤 6월 커리어 최고 70위를 기록했습니다."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "dino-prizmic",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2023년 롤랑가로스 남자 주니어 단식 우승자로, 2026년 6월 커리어 최고 70위를 기록한 크로아티아 선수입니다.",
+            "whyNotable": "<p>디노 프리즈미치(Dino Prižmić)는 크로아티아의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/47952-d.prizmic\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>은 출생지를 크로아티아 스플리트, 키를 1.87m, 오른손잡이로 적고 있습니다(<a href=\"https://ausopen.com/players/croatia/dino-prizmic\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 프로필</a>은 188cm). 공식 프로필들은 백핸드 형태를 적지 않습니다.</p><p><a href=\"https://www.atptour.com/en/players/dino-prizmic/p0hw/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>가 정리한 주요 기록입니다.</p><ul><li>2023년 롤랑가로스 남자 주니어 단식 우승. 2005년 마린 칠리치 이후 크로아티아 선수 첫 우승입니다(<a href=\"https://www.rolandgarros.com/en-us/article/rg2023-boys-final-prizmic-prado-angelo-report\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 결승 기사</a>).</li><li>2024년 호주오픈에서 예선을 거쳐 메이저 본선 데뷔, 1회전에서 노박 조코비치(Novak Djokovic)에게 졌습니다.</li><li>2025년 마드리드 마스터스에서 마테오 베레티니(Matteo Berrettini)와 당시 6위 벤 셸턴(Ben Shelton)을 꺾고 3회전 진출.</li><li>2025년 5~8월 챌린저 5개 대회 연속 결승, 자그레브·브라티슬라바 우승.</li><li>2026년 4월 처음 100위 안에 들었고, 당시 4위 조코비치를 꺾은 커리어 최대 승리와 로마 마스터스 4회전 진출 뒤 2026년 6월 70위에 올랐습니다.</li></ul>",
+            "playStyle": "<p>그의 경기 방식을 공식적으로 평가한 수치는 확인하지 못했으므로 능력치 점수는 싣지 않습니다(편집부 정리).</p><p>기록으로 보이는 특징은 상위 랭커를 상대로 한 승리가 마스터스 1000 대회에서 나왔다는 점입니다(2025 마드리드 셸턴전, 2026 로마 4회전 진출, ATP 바이오). 동호인 관전 팁(편집부 정리): 젊은 선수의 경기를 볼 때는 세트를 내준 다음 게임을 어떻게 시작하는지 지켜보세요. 흐름을 되찾는 방법을 배울 수 있습니다.</p>",
+            "growthStory": "<p>ATP 바이오에 따르면 주니어 세계 8위까지 올랐고, 2022년 우마그에서 와일드카드로 ATP 투어에 데뷔했습니다. 2023년 8월 200위 안에 들었고, 2025년에는 넥스트젠 ATP 파이널스 출전 자격을 얻었습니다(<a href=\"https://www.atptour.com/en/news/prizmic-next-gen-atp-finals-presented-by-pif-2025-qualification\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 챌린저 통산 69승 40패, 결승 3승 4패입니다(ATP 바이오 기준).</p><p>아래 표는 공식 자료에서 확인한 메이저 단식 본선 최고 성적입니다.</p><div class=\"table-wrapper\"><table><caption>디노 프리즈미치 그랜드슬램 단식 본선 최고 성적 (2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적(연도)</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전 (2024, 2026)</td><td><a href=\"https://ausopen.com/players/croatia/dino-prizmic\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 프로필</a></td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전 (2026, 주앙 폰세카에게 패)</td><td><a href=\"https://www.rolandgarros.com/en-us/matches/2026/SM054\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 경기 기록</a></td></tr><tr><th scope=\"row\">윔블던</th><td>2회전 (2026, 펠릭스 오제알리아심에게 패)</td><td><a href=\"https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2026 윔블던 대진표</a></td></tr><tr><th scope=\"row\">US오픈</th><td>2회전 (2026, 토미 폴에게 패)</td><td><a href=\"https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2026 US오픈 대진표</a></td></tr></tbody></table></div>",
+            "recentForm": "<p><a href=\"https://ausopen.com/players/croatia/dino-prizmic\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 프로필</a>은 2026년 12월 9일 기준 단식 순위를 88위, 최고 순위를 70위로 적고 있습니다. 2026년 메이저에서는 롤랑가로스·윔블던·US오픈 모두 2회전까지 올랐습니다(각 대회 공식 자료 기준). 순위는 매주 바뀌므로 공식 프로필에서 다시 확인하세요.</p>",
+            "faq": [
+              {
+                "question": "주니어 메이저 우승이 있나요?",
+                "answer": "있습니다. 2023년 롤랑가로스 남자 주니어 단식에서 우승했고, ATP 바이오는 2005년 마린 칠리치 이후 크로아티아 선수 첫 우승이라고 적고 있습니다."
+              },
+              {
+                "question": "조코비치와 붙은 적이 있나요?",
+                "answer": "2024년 호주오픈 1회전에서 졌고, ATP 바이오에 따르면 2026년에는 당시 4위 조코비치를 이겨 커리어 최대 승리를 거뒀습니다."
+              },
+              {
+                "question": "커리어 최고 순위는요?",
+                "answer": "ATP 바이오 기준 2026년 6월에 기록한 70위입니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "dino-prizmic",
+          "field": "title",
+          "newValue": "디노 프리즈미치 프로필 | 2023 롤랑가로스 주니어 우승, 커리어 최고 70위"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "dino-prizmic",
+          "field": "description",
+          "newValue": "디노 프리즈미치(Dino Prizmic) ATP 프로필. 2023 롤랑가로스 주니어 단식 우승, 2026 조코비치전 승리와 로마 4회전, 2026년 6월 커리어 최고 70위, 메이저 최고 성적을 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "dino-prizmic",
+          "field": "aliases",
+          "newValue": [
+            "디노 프리즈미치",
+            "프리즈미치",
+            "디노 프리즈믹",
+            "Dino Prizmic",
+            "Dino Prižmić",
+            "Prizmic"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "dino-prizmic",
+          "field": "focus",
+          "newValue": "2023 롤랑가로스 주니어 단식 우승, 2025 챌린저 5연속 결승, 2026 조코비치전 승리와 커리어 최고 70위"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/dino-prizmic/p0hw/bio",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "주니어 8위",
+            "2023년 8월 200위, 2026년 4월 100위 진입",
+            "2026년 6월 70위, 당시 4위 조코비치 승(커리어 최대), 로마 마스터스 4회전",
+            "2025 마드리드 베레티니·당시 6위 셸턴 승 3회전",
+            "2022 우마그 와일드카드 투어 데뷔",
+            "2024 호주오픈 예선 통과 본선 데뷔, 1회전 조코비치에게 패",
+            "챌린저 69승 40패, 결승 3승 4패, 2025년 5~8월 5연속 결승, 자그레브·브라티슬라바 우승",
+            "2023 롤랑가로스 주니어 단식 우승, 2005 칠리치 이후 크로아티아 첫 우승"
+          ],
+          "limitations": "2026-12-17 저장본(업데이트 2026-08-28). 조코비치전 대회명이 바이오 문장에서 분명하지 않아 대회를 특정하지 않음. 생년월일·백핸드 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/47952-d.prizmic",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "스플리트 출생, 1.87m, 오른손잡이, 최고 70위",
+            "롤랑가로스 2026 2회전, 통산 1회 출전"
+          ],
+          "limitations": "현재 88위에 날짜 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/matches/2026/SM054",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2026 롤랑가로스 2회전 주앙 폰세카전"
+          ],
+          "limitations": "검색 결과의 공식 경기 페이지 제목으로 확인, 점수 사용 안 함."
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/article/rg2023-boys-final-prizmic-prado-angelo-report",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2023 롤랑가로스 남자 주니어 단식 우승(기사 제목)"
+          ],
+          "limitations": "기사 본문은 열지 않고 제목만 인용. 칠리치 이후 첫 우승은 ATP 바이오 근거."
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/croatia/dino-prizmic",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "188cm, 오른손잡이, 2026-12-09 기준 88위, 최고 70위",
+            "호주오픈 최고 1회전(2024, 2026)"
+          ],
+          "limitations": "연도별 상세 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2026 윔블던 2회전 펠릭스 오제알리아심에게 패"
+          ],
+          "limitations": "PDF 판독."
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2026 US오픈 2회전 토미 폴에게 패"
+          ],
+          "limitations": "PDF 판독기가 점수 줄이 일관되지 않다고 보고함. 라운드는 대진 위치로 판독 — 재확인 권장. 2025 US오픈은 1회전(트리스탄 보이어에게 패)."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/prizmic-next-gen-atp-finals-presented-by-pif-2025-qualification",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2025 넥스트젠 ATP 파이널스 출전 자격"
+          ],
+          "limitations": "검색 결과의 공식 기사 제목으로 확인, 본문 미열람."
+        }
+      ],
+      "removedClaims": [
+        "'크로아티아의 강철 멘탈'·'어떤 상황에서도 포기하지 않는 투지' 평가",
+        "'2024 호주오픈 1회전 vs 조코비치' 날짜·점수 없는 대표 경기(사실 자체는 바이오 근거로 본문에 유지)",
+        "hexagonStats 능력치 점수"
+      ],
+      "notes": "렌더: male.ts 'dino-prizmic'. hexagonStats·signatureMatch 제외. 백핸드 공식 미확인 — 저장값 유지, 본문 언급 없음. 키가 RG 1.87m / AO 188cm로 달라 둘 다 표기. 이름은 원어 Prižmić를 병기. US오픈 2026 2회전은 PDF 판독 신뢰도가 가장 낮은 행이므로 통합 전 usopen.org 결과 페이지로 재확인 권장(1회전이면 US오픈 최고는 2025·2026 모두 1회전이 됨). 롤랑가로스 경기 기록·주니어 기사·넥스트젠 기사는 공식 페이지 제목으로만 확인."
+    }
+  ]
+}
