@@ -1,0 +1,431 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-18T19:51:40+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/naomi-osaka, /players/narae-han, /players/rebeka-masarova, /players/sujeong-jang, /players/wang-xiyu (proposal-A, branch content/risky-batch-22)",
+  "sourceAccess": "WebFetch로 직접 열람: 다섯 선수의 WTA 공식 프로필과 /record 페이지 전부, WTA 오사카 브리즈번 복귀 기사(3775899), WTA 2018 왕시위 US오픈 주니어 기사(1439572), SRF 2024-12-25 마사로바 국적 보도. 다수가 저장본(오사카 프로필 12-13, 기록 10-27, 마사로바 12-11, 왕시위 프로필 12-03, 일부 날짜 불명). 다섯 선수 모두 백핸드 형태를 적은 공식 자료는 열지 못함. 저장소 확인: naomi-osaka는 new-30.ts가 렌더, 나머지 넷은 female.ts, 정적 폴더 없음, player-search-seo.ts 항목 존재, 내부 링크 /players/coco-gauff·/players/clara-burel 존재, getSmartTags는 한나래·왕시위에 Left-Handed 태그만 표시(근거 있음).",
+  "items": [
+    {
+      "route": "/players/naomi-osaka",
+      "contentHash": "b1f27ca9c6e54e4c9ee2cd54f1ef08781173b34426de3a31e723233a33750f07",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 4회 우승 연도, 일본 선수 첫 세계 1위, 2026 롤랑가로스 4회전·윔블던 8강이 WTA 프로필·기록 페이지와 정확히 일치함.",
+        "준우승 7회 중 최근 결승(2025 오클랜드·몬트리올, 2026 바트홈부르크)을 정확히 적어 복귀 뒤 흐름을 보여 줌.",
+        "'Inactive' 표시를 해석하지 않고 그대로 전하며 순위 확인 시점을 밝힘."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자(백핸드)",
+          "reason": "저장된 backhand 'Two-handed'가 프로필 상자에 '투핸드'로 표시되지만, 확인한 오사카의 WTA 공식 프로필·기록 페이지에는 백핸드 정보가 없어 공식 근거가 없음(반박 자료도 없어 거부권은 아님).",
+          "fix": "그랜드슬램 공식 선수 페이지나 WTA 기사 등 백핸드 형태를 적은 공식 자료를 찾아 근거로 남기거나, 확인 전까지 프로필 상자에서 백핸드 표시를 숨김."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory '휴식과 복귀', FAQ 3번",
+          "reason": "FAQ는 '2024 시즌을 브리즈번에서 시작했습니다'라고 과거형으로 단정하지만 근거로 든 WTA 기사는 2023년 11월경의 복귀 예고 기사로, 실제 출전 사실은 기사에 없음.",
+          "fix": "2024 브리즈번 실제 경기 결과를 다룬 WTA 기사나 기록 페이지를 근거로 추가하거나, 문장을 '시작할 예정이라고 전했습니다'로 맞춤."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable 경력 하이라이트",
+          "reason": "공식 프로필에 있는 비메이저 단식 우승(2018 인디언웰스, 2019 오사카·베이징)과 2025 생말로 WTA 125 우승이 빠져 '우승 7회'의 내역을 독자가 알 수 없음.",
+          "fix": "우승 7회 목록(대회·연도)과 2025 생말로 WTA 125 우승을 한 줄씩 추가."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "FAQ 2번(세계 1위)",
+          "reason": "1위 도달 시점은 '2019년 호주오픈 뒤'로만 적고 날짜·유지 기간은 비어 있음(페이지가 미확인을 밝힌 점은 좋음).",
+          "fix": "WTA 순위 기록이나 공식 기사에서 1위 첫 도달 날짜와 유지 주 수를 확인해 추가."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle 소제목",
+          "reason": "'(편집부 정리)'와 '외부 출처 링크는 새 창에서 열립니다' 같은 운영 안내가 본문 흐름을 끊음.",
+          "fix": "소제목을 '경기를 볼 때 확인할 점'으로 줄이고 새 창 안내는 링크 접근성 속성이나 아이콘으로 처리."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile",
+          "url": "https://www.wtatennis.com/players/319998/naomi-osaka",
+          "official": true,
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "1997-10-16 오사카 출생, 1.80m, 오른손잡이",
+            "GS 4회 우승 연도, 일본 선수 첫 1위",
+            "우승 7회·준우승 7회(2026 바트홈부르크, 2025 몬트리올·오클랜드)",
+            "단식 17위, Inactive 표시",
+            "백핸드 정보 없음"
+          ]
+        },
+        {
+          "id": "wta-record",
+          "url": "https://www.wtatennis.com/players/319998/naomi-osaka/record",
+          "official": true,
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "AO 우승 2019·2021, RG R16 2026, 윔블던 QF 2026, USO 우승 2018·2020"
+          ]
+        },
+        {
+          "id": "wta-comeback",
+          "url": "https://www.wtatennis.com/news/3775899/naomi-osaka-set-to-begin-comeback-at-brisbane-international",
+          "official": true,
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "2023년 7월 딸 샤이 출산",
+            "2022 도레이 팬퍼시픽 이후 불참",
+            "12월 31일 시작 WTA 500 브리즈번 복귀 예고"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/narae-han",
+      "contentHash": "2fa047b458fecc66ddf184cbed467aca68ca0accbdb23a97e85f558a8b73c436",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "WTA 공식 프로필에 맞춰 plays를 왼손잡이로 바로잡았고 출생일·출생지·키가 모두 일치함.",
+        "그랜드슬램 표가 기록 페이지(호주오픈 2020 R128, US오픈 2023 R128, 롤랑가로스·윔블던 미출전)와 정확히 같음.",
+        "Inactive 표시와 은퇴 발표 미확인을 해석 없이 구분해 전함."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자(백핸드)",
+          "reason": "저장된 backhand 'Two-handed'가 프로필 상자에 '투핸드'로 표시되지만, 확인한 한나래의 WTA 공식 프로필·기록 페이지에는 백핸드 정보가 없어 공식 근거가 없음(반박 자료도 없어 거부권은 아님).",
+          "fix": "그랜드슬램 공식 선수 페이지나 WTA 기사 등 백핸드 형태를 적은 공식 자료를 찾아 근거로 남기거나, 확인 전까지 프로필 상자에서 백핸드 표시를 숨김."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable 목록",
+          "reason": "WTA 공식 프로필의 'Career High' 단식 149위가 빠지고 복식 최고 95위만 적혀 있어 단식 수준을 가늠하기 어려움.",
+          "fix": "'공식 프로필의 단식 커리어 최고 149위(날짜 미표기)'를 추가."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "FAQ 3번(우승 기록)",
+          "reason": "기록 페이지에는 2021·2023 WTA 125 복식 우승도 있는데 FAQ는 2018 서울 복식 우승만 답해 독자가 우승 기록 전체를 알 수 없음.",
+          "fix": "'WTA 125 대회 복식 우승(2021, 2023)도 기록 페이지에 있습니다'를 덧붙이되, 통계 상자 숫자(1)와 다르다는 점을 밝힘."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle·growthStory 전반",
+          "reason": "그랜드슬램 표 외에 연도별 경력 흐름(ITF·WTA 125 성적, 국가대표 경력 등)이 없어 페이지가 얇음.",
+          "fix": "공식 기록 페이지의 대회 기록으로 연도별 주요 성적 표(3~5행)를 추가."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "'이번에 확인하지 못했습니다'처럼 편집 과정을 드러내는 문장이 독자용 본문에 남아 있음.",
+          "fix": "'공식 프로필에는 백핸드 형태와 경기 스타일 설명이 없습니다'처럼 독자 관점의 사실 문장으로 바꿈."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile",
+          "url": "https://www.wtatennis.com/players/315159/na-lae-han",
+          "official": true,
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "1992-07-06 인천 출생, 1.65m, 왼손잡이",
+            "2018 서울 복식 우승(w/Choi)",
+            "Inactive 표시, 현재 순위 미표시, Career High 149"
+          ]
+        },
+        {
+          "id": "wta-record",
+          "url": "https://www.wtatennis.com/players/315159/na-lae-han/record",
+          "official": true,
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "AO R128 2020, RG·윔블던 미출전, USO R128 2023",
+            "최고 복식 95위(07 Nov 22)",
+            "2021·2023 WTA 125 복식 우승 기록"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/rebeka-masarova",
+      "contentHash": "2f751a93b70cc33a920d80d0407e4b6fa84d2b4668601b78cb175f0d1b81803f",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "국적을 WTA 프로필(SUI)과 SRF 보도(스위스 테니스연맹 확인 인용)로 함께 뒷받침해 스페인→스위스 변경을 정확히 설명함.",
+        "그랜드슬램 표가 기록 페이지(AO 2024 R64, RG 2023·2024 R128, 윔블던 2023 R64, USO 2021·2023 R64)와 일치함.",
+        "2016 롤랑가로스 주니어 우승, 2023 오클랜드 준우승(고프), 최고 62위(2023년 12월), 2026 콜리나 WTA 125 우승이 모두 공식 프로필과 맞음."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자(백핸드)",
+          "reason": "저장된 backhand 'Two-handed'가 프로필 상자에 '투핸드'로 표시되지만, 확인한 마사로바의 WTA 공식 프로필·기록 페이지에는 백핸드 정보가 없어 공식 근거가 없음(반박 자료도 없어 거부권은 아님).",
+          "fix": "그랜드슬램 공식 선수 페이지나 WTA 기사 등 백핸드 형태를 적은 공식 자료를 찾아 근거로 남기거나, 확인 전까지 프로필 상자에서 백핸드 표시를 숨김."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable 목록",
+          "reason": "공식 프로필의 WTA 125 단식 준우승 3회(2022 바스타드, 2024 라비스발, 2025 빅)와 2017 호주오픈 주니어 준우승이 빠짐.",
+          "fix": "WTA 125 준우승 목록과 2017 호주오픈 주니어 준우승(코스튜크에게 패)을 한 줄로 추가."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026 오스틴 8강이 2024년 이후 첫 WTA 8강이었다는 공식 맥락이 빠져 최근 흐름 설명이 짧음.",
+          "fix": "'2024년 이후 첫 WTA 투어 8강'이라는 프로필 문장을 반영."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "'이번에 확인하지 못했습니다'처럼 편집 과정을 드러내는 문장이 독자용 본문에 남아 있음.",
+          "fix": "'공식 프로필에는 백핸드 형태와 경기 스타일 설명이 없습니다'처럼 독자 관점의 사실 문장으로 바꿈."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile",
+          "url": "https://www.wtatennis.com/players/322087/rebeka-masarova",
+          "official": true,
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "1999-08-06 바젤 출생, 1.86m, 오른손잡이, SUI",
+            "2016 RG 주니어 우승, 2023 오클랜드 준우승, 최고 62위(2023년 12월)",
+            "2026 오스틴 8강·콜리나 125 우승, 134위, Inactive, 6개 언어"
+          ]
+        },
+        {
+          "id": "wta-record",
+          "url": "https://www.wtatennis.com/players/322087/rebeka-masarova/record",
+          "official": true,
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "GS 최고 성적 표 전체"
+          ]
+        },
+        {
+          "id": "srf-2024-12-25",
+          "url": "https://www.srf.ch/sport/tennis/wta-tour/7-jahre-nach-abkehr-zu-spanien-masarova-schlaegt-wieder-fuer-die-schweiz-auf",
+          "official": false,
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "2018년 초 스페인 소속, 2024년 12월 스위스 국기로 복귀(스위스 테니스연맹 확인)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/sujeong-jang",
+      "contentHash": "fc94b90e5929a26412c7a300ec5177eed51897923d94426c317f1a95383814d1",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "생년월일, 오른손잡이, 2022 바스타드 WTA 125 우승, 최고 114위(7월 11일)와 연도 추정 근거까지 공식 프로필과 정확히 맞춤.",
+        "연도별 기록 표가 프로필의 경력 요약(2013 서울 8강, 2014 ITF 3회 우승, 2017 정저우·호놀룰루 등)과 일치함.",
+        "그랜드슬램 표가 기록 페이지(호주오픈 2022 R128, 나머지 미출전)와 같음."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자(백핸드)",
+          "reason": "저장된 backhand 'Two-handed'가 프로필 상자에 '투핸드'로 표시되지만, 확인한 장수정의 WTA 공식 프로필·기록 페이지에는 백핸드 정보가 없어 공식 근거가 없음(반박 자료도 없어 거부권은 아님).",
+          "fix": "그랜드슬램 공식 선수 페이지나 WTA 기사 등 백핸드 형태를 적은 공식 자료를 찾아 근거로 남기거나, 확인 전까지 프로필 상자에서 백핸드 표시를 숨김."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable·growthStory 2022년",
+          "reason": "2022 바스타드 WTA 125 결승 상대가 마사로바라는 공식 정보가 빠졌고, 저장소에 있는 /players/rebeka-masarova로 연결하지 않음.",
+          "fix": "'결승에서 레베카 마사로바를 이겼습니다'와 내부 링크를 추가."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "경기 스타일·체격 정보가 공식 자료에 없다는 문장만 있어 선수 이해에 도움이 되는 내용이 적음.",
+          "fix": "공식 기사나 대회 페이지에서 확인되는 인터뷰·특징을 찾아 출처와 함께 1~2문장 추가."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "'이번에 확인하지 못했습니다'처럼 편집 과정을 드러내는 문장이 독자용 본문에 남아 있음.",
+          "fix": "'공식 프로필에는 백핸드 형태와 경기 스타일 설명이 없습니다'처럼 독자 관점의 사실 문장으로 바꿈."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile",
+          "url": "https://www.wtatennis.com/players/317065/su-jeong-jang",
+          "official": true,
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "1995-03-13생, 오른손잡이",
+            "2009 데뷔, 2014~17 페드컵",
+            "2022 바스타드 125 우승(vs 마사로바), 114위 7월 11일",
+            "연도별 요약, Inactive, 복식 608위"
+          ]
+        },
+        {
+          "id": "wta-record",
+          "url": "https://www.wtatennis.com/players/317065/-su-jeong-jang-/record",
+          "official": true,
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "AO R128 2022, RG·윔블던·USO 미출전"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/wang-xiyu",
+      "contentHash": "41b8980d0b03900f4c6fa32788a14a0119adf974e9e5b64200d5e9761c99c1d3",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2018 US오픈 주니어 결승 상대·스코어(뷔렐, 7-6(4) 6-2)와 '중국 선수 첫 GS 주니어 여자 단식 우승'을 WTA 기사로 정확히 뒷받침함.",
+        "2023 광저우 우승, 2024 오스틴 준우승, 최고 49위(2023-01-09), 2026 롤랑가로스 예선 통과 16강이 공식 프로필과 일치함.",
+        "그랜드슬램 표가 기록 페이지와 같고, 왕신위와의 혼동을 FAQ로 풀어 줌."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자(백핸드)",
+          "reason": "저장된 backhand 'Two-handed'가 프로필 상자에 '투핸드'로 표시되지만, 확인한 왕시위의 WTA 공식 프로필·기록 페이지에는 백핸드 정보가 없어 공식 근거가 없음(반박 자료도 없어 거부권은 아님).",
+          "fix": "그랜드슬램 공식 선수 페이지나 WTA 기사 등 백핸드 형태를 적은 공식 자료를 찾아 근거로 남기거나, 확인 전까지 프로필 상자에서 백핸드 표시를 숨김."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm 순위",
+          "reason": "프로필은 83위, 기록 페이지는 100위로 서로 다른데 본문은 83위만 적어 독자가 혼동할 수 있음.",
+          "fix": "'공식 프로필 83위(기록 페이지는 100위로 표시)'처럼 두 값과 확인 시점을 함께 적음."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "좋아하는 코트·시작 나이 외에 경기 특징 설명이 없음.",
+          "fix": "공식 기사(예: 2026 롤랑가로스 16강 관련 WTA·대회 기사)에서 확인되는 경기 특징을 출처와 함께 추가."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "'이번에 확인하지 못했습니다'처럼 편집 과정을 드러내는 문장이 독자용 본문에 남아 있음.",
+          "fix": "'공식 프로필에는 백핸드 형태와 경기 스타일 설명이 없습니다'처럼 독자 관점의 사실 문장으로 바꿈."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile",
+          "url": "https://www.wtatennis.com/players/326160/xiyu-wang",
+          "official": true,
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "2001-03-28 타이싱 출생, 1.82m, 왼손잡이",
+            "2023 광저우 우승, 2024 오스틴 준우승, 125 준우승 2회",
+            "최고 49위(2023-01-09), 83위, Inactive, 2026 RG 예선 통과 R16, 하드코트·8세"
+          ]
+        },
+        {
+          "id": "wta-record",
+          "url": "https://www.wtatennis.com/players/326160/xiyu-wang/record",
+          "official": true,
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "AO R64 2022·2025, RG R16 2026, 윔블던 R128 2022~24, USO R32 2022",
+            "현재 순위 100위 표시"
+          ]
+        },
+        {
+          "id": "wta-usojr-2018",
+          "url": "https://www.wtatennis.com/news/1439572/wang-xiyu-wins-us-open-junior-title-americans-gauff-mcnally-take-doubles",
+          "official": true,
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "2018-09-09 US오픈 주니어 우승, 뷔렐 7-6(4) 6-2, 중국 첫 GS 주니어 여자 단식 우승"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "Set by the integrator to the time the review file was written (2026-12-18T19:51:40+09:00); the reviewer wrote 2026-12-18T19:51:00+09:00.",
+  "checkedAt": "2026-12-18T19:51:40+09:00",
+  "postReviewEdits": []
+}

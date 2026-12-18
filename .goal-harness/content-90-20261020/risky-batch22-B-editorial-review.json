@@ -1,0 +1,555 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-18T19:54:14+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/zhu-lin, /players/laura-siegemund, /players/tatjana-maria, /players/varvara-gracheva, /players/viktoriya-tomova (all render from src/data/players/female.ts; no static folders; SEO entries in src/lib/player-search-seo.ts read)",
+  "sourceAccess": "WebFetch로 직접 읽음: WTA 프로필 5개(zhu-lin, laura-siegemund, tatjana-maria, varvara-gracheva, viktoriya-tomova), WTA record 페이지 4개(siegemund, maria, gracheva, tomova; 일부는 저장본이며 윔블던·US오픈 칸은 요약 섹션 기준), ausopen.com 'breakout stars of AO 2023'(주린 2023 호주오픈 16강), usopen.org 2023 여자단식 대진 PDF(주린 2023 US오픈 3회전), WTA 기사 1443051(지게문트 오른쪽 무릎 전방십자인대 파열), WTA 기사 1414701. 열지 못함: 주린 WTA record 페이지(client_error 2회), WTA 2023 US오픈 경기 페이지(client_error), olympics.com 리우 2016 결과(robots 차단), world.tennis 푸이그 기사(QF 상대 미기재). 따라서 주린 롤랑가로스 최고 1회전과 지게문트 리우 8강 패배 상대(푸이그)는 확인하지 못했고 감점했습니다.",
+  "items": [
+    {
+      "route": "/players/zhu-lin",
+      "contentHash": "e0724c15fbc2aaa08b757c283a3f6cb0e9865ed4a06dea195b3def1bfc74ffcd",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 90,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "생년월일(1994-01-28), 출생지 우시, 키 1.73m, 오른손잡이, 커리어 최고 31위(날짜 미표기)가 WTA 공식 프로필과 일치합니다.",
+        "2023 후아힌 우승, 2023 오사카·2024 후아힌 준우승, 2021 서울 WTA 125 우승, 2019 난창 복식 우승, 2025 닝보 8강·몬트리올 16강이 모두 프로필과 맞습니다.",
+        "2023 호주오픈 16강(ausopen.com)과 2023 US오픈 3회전(usopen.org 대진표)을 공식 대회 자료로 다시 확인했습니다.",
+        "'Inactive' 표시를 해석하지 않고 언급만 했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand: Two-handed)",
+          "reason": "프로필 박스에 '투핸드'로 표시되지만 공식 자료에서 백핸드 형태를 확인할 수 없습니다(본문도 공식 프로필에 없다고 인정).",
+          "fix": "공식 자료(대회 선수 페이지 등)로 확인하거나, 확인 전까지 본문에 미확인임을 유지하고 backhand 근거를 찾아 기록하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory 그랜드슬램 표(롤랑가로스 1회전)·2019년 행(2월 25일 톱100 진입, 시즌 83위)",
+          "reason": "WTA record 페이지가 열리지 않아 롤랑가로스 최고 성적과 연도 목록을 확인하지 못했고, 2019년 톱100 진입일·연말 83위는 제가 읽은 프로필 요약에서 확인되지 않았습니다.",
+          "fix": "record 페이지 캡처나 롤랑가로스 공식 기록으로 연도별 결과를 재확인하고, 확인되지 않는 2019 수치는 빼거나 출처를 명시하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "longBio('2023년 호주오픈 16강(WTA 공식 프로필 기준)')",
+          "reason": "WTA 프로필 서술에는 2023 호주오픈 16강이 적혀 있지 않습니다(호주오픈 2회전 2021만 서술). 사실은 맞지만 근거 표기가 틀렸습니다.",
+          "fix": "근거를 WTA 기록 페이지나 ausopen.com 기사로 바꾸어 표기하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "recentForm",
+          "reason": "2026년 내용이 뉴스 제목 수준이고, 프로필에 있는 2026 W75 브리즈번 결승과 현재 순위(263위)가 빠져 독자가 현재 위치를 알기 어렵습니다.",
+          "fix": "확인 날짜를 밝힌 현재 단식 순위와 2026 W75 브리즈번 준우승을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "경기 방식 설명이 오른손잡이 외에 거의 없고, 관전 포인트도 성적 나열에 가깝습니다.",
+          "fix": "WTA 기사나 경기 하이라이트 제목 등 공식 자료에서 경기 특징을 인용해 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "name 필드('주 린') vs 본문('주린')",
+          "reason": "표시 이름과 본문 표기가 띄어쓰기에서 다릅니다.",
+          "fix": "한 가지 표기로 통일하고 다른 표기는 aliases에 두세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "fanAppeal",
+          "reason": "한 문장짜리 편집부 정리로, 독자 질문(최근 출전 상황)에 대한 답을 보태지 못합니다.",
+          "fix": "최근 출전 상황과 연결된 실용 정보로 바꾸세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "growthStory 표 2개",
+          "reason": "표에 table-wrapper(role=region, aria-label, tabindex) 래퍼가 없어 모바일 가로 스크롤 접근성이 떨어집니다.",
+          "fix": "다른 승인 페이지처럼 표를 table-wrapper div로 감싸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-zhu-profile",
+          "url": "https://www.wtatennis.com/players/317306/lin-zhu",
+          "official": true,
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "생년월일·출생지·키·손잡이",
+            "커리어 최고 31위",
+            "후아힌 우승·오사카/후아힌 준우승",
+            "2021 서울 WTA 125",
+            "2025 닝보·몬트리올",
+            "2024 윔블던 3회전",
+            "Inactive 표시"
+          ]
+        },
+        {
+          "id": "ao-2023-breakout",
+          "url": "https://ausopen.com/articles/news/breakout-stars-australian-open-2023",
+          "official": true,
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "2023 호주오픈 16강(사카리·타이히만 격파, 아자렌카에게 패배)"
+          ]
+        },
+        {
+          "id": "uso-2023-draw",
+          "url": "https://www.usopen.org/en_US/scores/draws/2023_WS_draw.pdf",
+          "official": true,
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "2023 US오픈 3회전 진출"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/laura-siegemund",
+      "contentHash": "5b80d3f05dd7a6f0524fc933dfc5eb9c8d30e8ab0a6b8a84f21363c4e4d35eb1",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1988-03-04 필더슈타트 출생, 1.68m, 오른손잡이, 커리어 최고 27위(날짜 미표기)가 WTA 프로필과 일치합니다.",
+        "그랜드슬램 단식 최고 성적(호주오픈·US오픈 3회전, 롤랑가로스 2020·윔블던 2025 8강)이 WTA record 표와 일치하며 빠진 대회가 없습니다.",
+        "복식 16회 우승, 2020 US오픈 복식, 2023 WTA 파이널스, 혼합복식 2016 US오픈·2024 롤랑가로스 우승이 프로필과 맞습니다.",
+        "2017 뉘른베르크 오른쪽 무릎 전방십자인대 부상은 WTA 기사(1443051)로 확인됩니다. 옛 표기 '로라 시그문드'가 aliases와 FAQ에 남아 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "whyNotable(2016년 리우 올림픽 단식 8강, 금메달리스트 푸이그에게 패배)",
+          "reason": "8강 진출은 프로필로 확인되지만 패배 상대가 푸이그라는 점은 제가 연 공식 자료에서 확인하지 못했습니다.",
+          "fix": "올림픽 공식 결과나 ITF 자료 링크로 상대를 확인해 근거를 달거나, 상대 이름을 빼세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand: Two-handed)",
+          "reason": "공식 자료에서 백핸드 형태가 확인되지 않습니다.",
+          "fix": "공식 자료로 확인한 근거를 남기거나 미확인임을 유지하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "signatureMatch description·whyNotable(ACL)",
+          "reason": "'WTA 공식 프로필은 … 가장 큰 단식 타이틀로 기록'이라 했지만 프로필에 그런 표현이 없고, 전방십자인대는 프로필이 아닌 WTA 기사 내용인데 근거로 프로필만 표시했습니다.",
+          "fix": "'가장 큰'을 빼거나 편집부 판단으로 표시하고, ACL 부상은 WTA 2018년 기사 링크를 근거로 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "recentForm",
+          "reason": "2026년 단식 결과가 뉴스 제목 나열이고 현재 단식 순위가 없다는 설명만 있어 현재 위치를 판단하기 어렵습니다.",
+          "fix": "확인 날짜와 함께 최신 단식·복식 순위, 2026 그랜드슬램 단식 결과(record: 호주오픈 2회전 등)를 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "영상 제목 인용 외에 경기 방식 근거가 얇습니다.",
+          "fix": "WTA 기사 등에서 슬라이스·드롭샷 활용을 다룬 공식 설명을 인용하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "growthStory 연도별 표 2016년 행",
+          "reason": "한 칸에 여러 문장을 마침표 없이 이어 붙여 읽기 어렵습니다.",
+          "fix": "항목을 쉼표·마침표로 나누거나 목록으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "fanAppeal",
+          "reason": "한 문장 편집부 정리로 독자 질문 해결에 기여가 적습니다.",
+          "fix": "단식·복식 병행 일정 확인 방법 등 실용 정보로 보강하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "growthStory 표 2개",
+          "reason": "table-wrapper 래퍼가 없습니다.",
+          "fix": "table-wrapper div(role=region, aria-label, tabindex=0)로 감싸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-siegemund-profile",
+          "url": "https://www.wtatennis.com/players/310926/laura-siegemund",
+          "official": true,
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "기본 정보",
+            "단식 우승 2회·준우승 3회",
+            "그랜드슬램 8강 2회",
+            "복식·혼합복식 우승",
+            "리우 올림픽 8강",
+            "2025 우한 8강",
+            "2026 복식 준우승",
+            "Inactive 표시"
+          ]
+        },
+        {
+          "id": "wta-siegemund-record",
+          "url": "https://www.wtatennis.com/players/310926/laura-siegemund/record",
+          "official": true,
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "그랜드슬램 대회별 최고 성적"
+          ]
+        },
+        {
+          "id": "wta-siegemund-acl",
+          "url": "https://www.wtatennis.com/news/1443051/insider-podcast-laura-siegemund-returns-ready-to-psych-you-out",
+          "official": true,
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "오른쪽 무릎 전방십자인대 파열"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/tatjana-maria",
+      "contentHash": "8cba7218c67ff5aeda31fd2a4e620c0ef235722940c435f45945ee0cf6f19da4",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1987-08-08 바트자울가우 출생, 1.72m, 오른손잡이, 커리어 최고 36위(2025년 7월 14일)가 WTA 프로필과 정확히 일치합니다.",
+        "원핸드 백핸드는 WTA 프로필 소개('switched to one-handed backhand')로 뒷받침되어 프로필 박스 '원핸드'와 One-Handed BH 태그가 근거를 갖습니다.",
+        "그랜드슬램 최고 성적(윔블던 2022 4강, 나머지 2회전과 해당 연도)이 WTA record 표와 일치합니다.",
+        "단식 4회 우승, 2026 이스트본 준우승, WTA 125 뉴포트 우승·케레타로 준우승, 2025 퀸즈 우승 맥락(86위 예선 통과, 37세 최고령)이 프로필과 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "whyNotable·signatureMatch(4강에서 자베르에게 패배)",
+          "reason": "제가 읽은 WTA 프로필에는 4강 상대가 적혀 있지 않아 이번 검수에서 공식 자료로 확인하지 못했습니다.",
+          "fix": "wimbledon.com 2022 대진이나 WTA 기사 링크를 근거로 추가하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory 2017년 행(115위에서 46위까지 상승)",
+          "reason": "46위는 프로필로 확인되지만 '115위에서' 출발점은 확인하지 못했습니다.",
+          "fix": "출발 순위를 근거와 함께 확인하거나 빼세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "전체",
+          "reason": "근거가 WTA 프로필·record 두 페이지뿐이고 2022 윔블던·2025 퀸즈 같은 핵심 경기의 대회 공식 자료가 없습니다.",
+          "fix": "wimbledon.com, lta.org.uk(퀸즈) 공식 결과 링크를 하나 이상 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "프로필에 있는 현재 단식 순위(64위)가 빠졌습니다.",
+          "fix": "확인 날짜와 함께 현재 순위를 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "한 손 백핸드 전환 외 경기 특징 설명이 짧습니다.",
+          "fix": "슬라이스 중심 경기를 다룬 WTA 기사 등을 인용해 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "growthStory 연도별 표",
+          "reason": "한 칸에 여러 사실을 마침표 없이 이어 붙였습니다.",
+          "fix": "항목을 구분해 쓰세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm('Inactive' 언급)",
+          "reason": "US오픈 2회전 등 2026 결과가 흩어져 있어 '지금 뛰는가'라는 질문에 바로 답하지 않습니다.",
+          "fix": "2026 시즌 요약 한 줄을 recentForm 첫머리에 두세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "growthStory 표 2개",
+          "reason": "table-wrapper 래퍼가 없습니다.",
+          "fix": "table-wrapper div로 감싸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-maria-profile",
+          "url": "https://www.wtatennis.com/players/310440/-tatjana-maria-",
+          "official": true,
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "기본 정보",
+            "커리어 최고 36위(2025-07-14)",
+            "원핸드 백핸드 전환",
+            "단식 4회 우승",
+            "2022 윔블던 4강",
+            "2025 퀸즈 우승 맥락",
+            "2026 이스트본 준우승",
+            "WTA 125 기록",
+            "Inactive 표시"
+          ]
+        },
+        {
+          "id": "wta-maria-record",
+          "url": "https://www.wtatennis.com/players/310440/-tatjana-maria-/record",
+          "official": true,
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "그랜드슬램 대회별 최고 성적",
+            "2026 US오픈 2회전"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/varvara-gracheva",
+      "contentHash": "3cd8bfc0c2c16f85d9e2d69e51b9bd663629fd9e233805e7fb39d49478e6d36c",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2000-08-02 모스크바 출생, 1.78m, 오른손잡이, 프랑스 국적, 커리어 최고 39위(날짜 없음, 2024년을 39위로 시작)가 WTA 프로필 표현 그대로입니다.",
+        "그랜드슬램 최고 성적(호주오픈 3회전 2023, 롤랑가로스 16강 2024, 윔블던 2회전 2023·2024, US오픈 3회전 2020·2021)이 WTA record와 일치합니다.",
+        "2023 오스틴 준우승, 2025 신시내티 8강(예선, 14위 무호바 격파), 2025 이스트본 4강, 2023 인디언웰스·마이애미 16강이 프로필과 맞습니다.",
+        "출생지(러시아)와 현재 국적(프랑스)을 혼동 없이 FAQ로 정리했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand: Two-handed)",
+          "reason": "공식 자료에서 백핸드 형태가 확인되지 않습니다.",
+          "fix": "공식 근거를 찾아 기록하거나 미확인임을 유지하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable·recentForm('2026년 12월 18일 확인')",
+          "reason": "WebFetch로 받은 프로필은 2026년 10월 24일 저장본이었고 2026년 연도 단락이 없습니다. 확인 날짜 표기와 실제 확인 가능한 최신성 사이에 차이가 있습니다.",
+          "fix": "확인한 페이지의 실제 갱신 시점을 적고, 2026 하반기 결과는 record 페이지로 보충하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "recentForm",
+          "reason": "2026년 내용이 도하·두바이·마이애미(봄)에서 끝나고 현재 순위(183위)가 없습니다.",
+          "fix": "확인 날짜를 밝힌 현재 순위와 2026 그랜드슬램 결과(record: 2026 호주오픈 2회전)를 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "오른손잡이 외 경기 방식 근거가 없습니다.",
+          "fix": "WTA 기사에서 경기 특징을 인용해 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "growthStory 연도별 표 2020년 행",
+          "reason": "괄호 설명이 길게 이어져 읽기 어렵습니다.",
+          "fix": "문장을 나누세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "fanAppeal",
+          "reason": "한 문장 편집부 정리로 독자 질문에 대한 정보가 적습니다.",
+          "fix": "관전 시 참고할 일정·대회 정보로 보강하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "growthStory 표 2개",
+          "reason": "table-wrapper 래퍼가 없습니다.",
+          "fix": "table-wrapper div로 감싸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-gracheva-profile",
+          "url": "https://www.wtatennis.com/players/325836/varvara-gracheva",
+          "official": true,
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "기본 정보·국적",
+            "커리어 최고 39위",
+            "2023 오스틴 결승",
+            "2024 롤랑가로스 16강",
+            "2025 신시내티 8강·이스트본 4강",
+            "2023 인디언웰스·마이애미 16강",
+            "Inactive 표시"
+          ]
+        },
+        {
+          "id": "wta-gracheva-record",
+          "url": "https://www.wtatennis.com/players/325836/varvara-gracheva/record",
+          "official": true,
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "그랜드슬램 대회별 최고 성적"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/viktoriya-tomova",
+      "contentHash": "77ae42e2309b6dbd58805f006aa87ad1efa0ffd322aae42aae9b542908cd9b09",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1995-02-25 소피아 출생, 1.70m, 오른손잡이, 커리어 최고 46위(2024년 7월 29일)가 WTA 프로필과 정확히 일치합니다.",
+        "WTA 표기 이름 'Viktoria Tomova-Traycheva'를 본문·aliases·FAQ에 모두 반영했습니다.",
+        "그랜드슬램 최고 성적(호주오픈·롤랑가로스 2회전 2024, 윔블던 2회전 4회, US오픈 1회전)이 WTA record와 일치합니다.",
+        "WTA 투어 우승이 없다는 점과 2023 시카고 WTA 125 우승을 정확히 구분했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand: Two-handed)",
+          "reason": "공식 자료에서 백핸드 형태가 확인되지 않습니다.",
+          "fix": "공식 근거를 찾아 기록하거나 미확인임을 유지하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable·recentForm('2026년 12월 18일 확인')",
+          "reason": "받은 프로필은 2026년 10월 24일 저장본이며, 확인 날짜 표기와 실제 최신성 사이에 차이가 있습니다.",
+          "fix": "실제 확인 시점을 정확히 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "recentForm",
+          "reason": "프로필 뉴스에 2026 클루지나포카 경기가 '복귀 후 첫 WTA 패배'로 나오는데 공백·복귀 사실을 다루지 않았고, 현재 순위(388위)도 없습니다.",
+          "fix": "공백 뒤 2026년 복귀를 공식 기사 근거로 설명하고, 확인 날짜를 밝힌 현재 순위를 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "영상 제목 인용 외 경기 방식 근거가 얇습니다.",
+          "fix": "WTA 기사 등 공식 자료로 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "country 필드('불가리아')",
+          "reason": "다른 선수는 영문 국가명(Germany, France)인데 이 선수만 한국어로 저장되어 프로필·구조화 데이터 표기가 일관되지 않습니다.",
+          "fix": "country를 'Bulgaria'로 통일하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "getSmartTags 결과(Title Winner)",
+          "reason": "WTA 125 우승만으로 'Title Winner' 태그가 붙는데 본문은 WTA 투어 우승이 없다고 설명해 독자에게 혼동을 줄 수 있습니다.",
+          "fix": "본문에서 'WTA 125 우승'임을 첫 문단에서 분명히 하거나 태그 판정 문구를 조정하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "growthStory 표 2개",
+          "reason": "table-wrapper 래퍼가 없습니다.",
+          "fix": "table-wrapper div로 감싸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-tomova-profile",
+          "url": "https://www.wtatennis.com/players/317584/viktoriya-tomova",
+          "official": true,
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "표기 이름",
+            "기본 정보",
+            "커리어 최고 46위(2024-07-29)",
+            "2023 시카고 WTA 125 우승",
+            "2024 바트홈부르크·라바트 4강",
+            "2021·2022 기록",
+            "Inactive 표시"
+          ]
+        },
+        {
+          "id": "wta-tomova-record",
+          "url": "https://www.wtatennis.com/players/317584/viktoriya-tomova/record",
+          "official": true,
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "그랜드슬램 대회별 최고 성적"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "Set by the integrator to the time the review file was written (2026-12-18T19:54:14+09:00); the reviewer wrote 2026-12-18T19:53:00+09:00.",
+  "checkedAt": "2026-12-18T19:54:14+09:00",
+  "postReviewEdits": []
+}
