@@ -2591,7 +2591,7 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     },
   },
   "wang-xiyu": {
-    name: "왕 시위",
+    name: "왕시위",
     nameEn: "Wang Xiyu",
     country: "China",
     countryFlag: "🇨🇳",
@@ -2600,65 +2600,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Left-handed",
     backhand: "Two-handed",
     longBio:
-      "강력한 왼손 포핸드를 가진 중국의 기대주. 2018 US 오픈 주니어 챔피언 출신으로, 파워풀한 테니스를 구사합니다.",
-    detailedProfile: {
-      oneLineSummary:
-        '2018 US 오픈 주니어 챔피언, 강력한 "왼손 포핸드"를 장착한 파워 히터.',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏆 "주니어 세계 1위 출신"</div>
-                    <p>2018년 US 오픈 주니어 여자 단식 우승자입니다. 주니어 시절부터 압도적인 피지컬과 파워로 세계 1위를 찍었으며, 성인 무대에서도 2023년 광저우 오픈 우승으로 WTA 투어 타이틀을 획득했습니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"파워풀 왼손잡이 (Lefty Power Player)"</strong></p>
-                <p>나달과 같은 왼손잡이의 이점을 잘 살립니다. 특히 왼쪽에서 대각선으로 빠져나가는 포핸드 크로스 샷이 매우 위력적입니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>포핸드:</strong> 헤비 탑스핀이 걸린 왼손 포핸드는 상대 오른쪽 깊숙이 떨어져 받기 까다롭습니다.</li>
-                    <li><strong>서브:</strong> 왼손잡이 특유의 슬라이스 서브를 잘 활용합니다.</li>
-                    <li><strong>공격성:</strong> 기회가 오면 주저 없이 강타를 날립니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "파워 (Power)", score: 9, description: "왼손 파워." },
-        { name: "잠재력 (Potential)", score: 8.5, description: "아직 젊음." },
-        { name: "서브 (Serve)", score: 8, description: "왼손 이점." },
-        { name: "정교함 (Precision)", score: 6.5, description: "다듬는 중." },
-        { name: "멘탈 (Mental)", score: 7, description: "기복 있음." },
-        { name: "이동 (Movement)", score: 7.5, description: "준수함." },
-      ],
-      growthStory: `
-                <p>중국 장쑤성 타이싱 출신입니다. 4살 때 테니스를 시작했습니다. 어머니가 음악가이기를 바랐지만 본인은 테니스를 선택했습니다. 12살 때 베이징에 있는 테니스 아카데미로 유학을 떠나 실력을 키웠습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2023 광저우 오픈 결승 vs 마그다 리네트",
-        date: "2023. 09. 23",
-        description:
-          "생애 첫 WTA 투어 우승. 홈 관중 앞에서 베테랑 리네트를 6-0, 6-2로 완파하며 압도적인 경기력을 보여주었습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🦁 "사자후"</div>
-                    <p>중요한 포인트를 땄을 때 터뜨리는 포효가 인상적입니다. 파워풀한 플레이 스타일과 어우러져 관중을 압도하는 카리스마가 있습니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"Top 50 안착 목표"</strong></p>
-                <p>2024년 오스틴 오픈 준우승 등 꾸준히 결승 무대를 밟으며 랭킹을 끌어올리고 있습니다. 기복만 줄인다면 상위권 도약이 가능해 보입니다.</p>
-            `,
-      faq: [
-        {
-          question: "왕 신유와의 관계?",
-          answer:
-            '이름이 비슷하고 나이대도 비슷해 라이벌이자 동료입니다. 팬들은 "Left Wang (시위)", "Right Wang (신유)"로 장난스레 구분하기도 합니다.',
-        },
-        {
-          question: "취미는?",
-          answer:
-            "요리와 제빵을 좋아해서 직접 만든 쿠키 사진을 SNS에 올리곤 합니다.",
-        },
-      ],
-    },
+      "중국의 WTA 선수입니다. 2001년 3월 28일 장쑤성 타이싱에서 태어난 왼손잡이로, 2018년 US오픈 주니어 단식에서 우승했고 2023년 광저우에서 첫 WTA 투어 타이틀을 땄습니다. 2023년 1월 커리어 최고 49위, 2026년 롤랑가로스 16강을 기록했습니다.",
+    detailedProfile: {"oneLineSummary":"2018 US오픈 주니어 단식 우승, 2023 광저우 WTA 투어 우승, 2026 롤랑가로스 16강에 오른 중국 왼손잡이 선수.","whyNotable":"<p>왕시위(Wang Xiyu)는 중국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/326160/xiyu-wang\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2001년 3월 28일 장쑤성 타이싱에서 태어났고, 키는 1.82m, 왼손잡이입니다.</p><ul><li>2018년 9월 9일 US오픈 주니어 여자 단식 우승. <a href=\"https://www.wtatennis.com/news/1439572/wang-xiyu-wins-us-open-junior-title-americans-gauff-mcnally-take-doubles\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>에 따르면 결승에서 <a href=\"/players/clara-burel\">클라라 뷔렐</a>을 7-6(4), 6-2로 이겼고, 중국 선수 첫 그랜드슬램 주니어 여자 단식 우승이었습니다.</li><li>2023년 광저우에서 첫 WTA 투어 단식 우승(공식 프로필).</li><li>2024년 오스틴 준우승(공식 프로필).</li><li>커리어 최고 49위(2023년 1월 9일, 공식 프로필).</li><li>2026년 롤랑가로스에서 예선 통과 선수로 첫 그랜드슬램 16강(4회전).</li></ul><p>2026년 12월 확인한 WTA 공식 프로필의 단식 순위는 83위입니다. 순위는 매주 바뀌므로 경기를 보기 전에 다시 확인하세요. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>WTA 공식 프로필이 확인해 주는 기본 정보는 왼손잡이, 키 1.82m입니다. 프로필은 좋아하는 코트를 하드코트로, 테니스를 시작한 나이를 8세로 적고 있습니다. 백핸드 형태와 경기 스타일을 평가한 공식 자료는 이번에 확인하지 못했습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"왕시위 그랜드슬램 최고 성적\" tabindex=\"0\"><table><caption>왕시위 그랜드슬램 대회별 단식 최고 성적(WTA 기록 페이지, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2022, 2025</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4회전(16강)</td><td>2026</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2022, 2023, 2024</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2022</td></tr></tbody></table></div><p>표의 라운드 표기는 WTA 기록 페이지의 표기(R128=1회전, R64=2회전, R32=3회전, R16=4회전)를 한국어로 옮긴 것입니다.</p><p>공식 프로필은 WTA 125 대회 준우승 2회(2022년 발렌시아, 2026년 브레시아)도 적고 있습니다.</p><p>근거 자료: <a href=\"https://www.wtatennis.com/players/326160/xiyu-wang\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/players/326160/xiyu-wang/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 페이지</a>, <a href=\"https://www.wtatennis.com/news/1439572/wang-xiyu-wins-us-open-junior-title-americans-gauff-mcnally-take-doubles\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2018 US오픈 주니어 우승 기사</a>.</p>","signatureMatch":{"title":"2018 US오픈 주니어 결승 vs 클라라 뷔렐","date":"2018년 9월 9일","description":"WTA 기사에 따르면 왕시위가 7-6(4), 6-2로 이겨 중국 선수 첫 그랜드슬램 주니어 여자 단식 우승을 차지한 경기입니다. 그의 첫 메이저 타이틀이기도 합니다.","sourceUrl":"https://www.wtatennis.com/news/1439572/wang-xiyu-wins-us-open-junior-title-americans-gauff-mcnally-take-doubles"},"recentForm":"<p><strong>자료 확인: 2026년 12월.</strong></p><ul><li>2026년 롤랑가로스 예선 통과 뒤 4회전(16강) 진출, 커리어 첫 그랜드슬램 16강.</li><li>2026년 브레시아 WTA 125 준우승.</li><li>2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/326160/xiyu-wang\" target=\"_blank\" rel=\"noopener noreferrer\">공식 프로필</a> 단식 순위 83위.</li></ul><p>공식 프로필 사진 옆에는 ‘Inactive’ 표시가 있지만, 페이지에 그 뜻은 설명돼 있지 않습니다.</p>","faq":[{"question":"왕시위와 왕신위는 같은 선수인가요?","answer":"아닙니다. WTA에서 왕시위(Xiyu Wang)와 왕신위(Xinyu Wang)는 서로 다른 선수 프로필을 가진 다른 중국 선수입니다."},{"question":"WTA 투어 우승 기록이 있나요?","answer":"WTA 공식 프로필에 따르면 2023년 광저우에서 첫 투어 단식 우승을 했고, 2024년 오스틴에서는 준우승했습니다."},{"question":"그랜드슬램 최고 성적은 무엇인가요?","answer":"2026년 롤랑가로스 4회전(16강)입니다. 예선 통과 선수로 오른 커리어 첫 메이저 16강입니다."}]},
   },
   "zhu-lin": {
     name: "주 린",
@@ -2670,59 +2613,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "대기만성형 플레이어. 꾸준한 노력 끝에 2023 호주 오픈 16강, 투어 첫 우승을 달성하며 전성기를 맞이했습니다. ",
-    detailedProfile: {
-      oneLineSummary: '29세에 만개한 "늦게 핀 꽃", 희곡 "주(Zhu) 변의 서사시".',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🌸 "대기만성 (Late Bloomer)"</div>
-                    <p>오랫동안 100위권 밖을 맴돌았으나, 포기하지 않고 29세가 되던 2023년에 잠재력을 폭발시켰습니다. 호주 오픈 16강에서 마리아 사카리(당시 6위)를 꺾는 파란을 일으키며 <strong>"지금이 내 전성기"</strong>라고 외친 인터뷰가 화제가 되었습니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"공격적인 카운터 펀처"</strong></p>
-                <p>안정적인 수비를 바탕으로 하다가, 상대의 빈틈이 보이면 날카로운 다운더라인 샷으로 득점합니다. </p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>기본기:</strong> 스트로크 폼이 매우 깔끔하고 군더더기가 없습니다.</li>
-                    <li><strong>멘탈:</strong> 자신감이 붙은 후 위기 상황에서도 과감한 샷을 날립니다.</li>
-                    <li><strong>이동:</strong> 코트 커버가 훌륭합니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "노력 (Effort)", score: 10, description: "끈기의 결실." },
-        { name: "멘탈 (Mental)", score: 8.5, description: "자신감 충전." },
-        { name: "수비 (Defense)", score: 8, description: "안정적." },
-        { name: "기술 (Technique)", score: 8, description: "교과서적." },
-        { name: "파워 (Power)", score: 7, description: "세지 않음." },
-        { name: "서브 (Serve)", score: 6.5, description: "개선 필요." },
-      ],
-      growthStory: `
-                <p>중국 안후이성 출신입니다. 아버지의 권유로 4살 때 테니스를 시작했습니다. 프로 데뷔 후 오랫동안 챌린저 급 대회만 전전했으나, 끊임없는 훈련과 마인드셋 변화로 커리어 반전을 이뤄냈습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2023 호주 오픈 3회전 vs 마리아 사카리",
-        date: "2023. 01. 20",
-        description:
-          '인생 경기. 세계 6위 사카리를 상대로 2-1(7-6, 1-6, 6-4) 승리를 거두며 생애 첫 메이저 16강에 진출했습니다. 경기 후 눈물을 흘리며 "내가 이런 선수를 이길 수 있을지 몰랐다"고 말해 감동을 주었습니다.',
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎭 "주(Zhu) 변작가"</div>
-                    <p>드라마틱한 경기 내용 때문에 중국 팬들은 그녀를 '작가(극본가)'라고 부르기도 합니다. 롤러코스터 같은 경기력 끝에 승리하는 경우가 많기 때문입니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"Top 50 유지"</strong></p>
-                <p>2023년 후아 힌 챔피언십 우승(첫 투어 타이틀), 오사카 준우승 등 꾸준히 성적을 내고 있습니다. 2024년에도 태국 오픈 준우승을 차지했습니다.</p>
-            `,
-      faq: [
-        {
-          question: "좋아하는 선수는?",
-          answer:
-            "중국의 레전드 리나(Li Na)를 존경하며, 그녀처럼 늦은 나이에도 성공하고 싶다고 말했습니다.",
-        },
-      ],
-    },
+      "중국의 WTA 선수 주린(Zhu Lin). 1994년 1월 28일 중국 우시 출생, 키 1.73m, 오른손잡이. 2023년 후아힌에서 첫 WTA 단식 우승, 2023년 오사카·2024년 후아힌 준우승. 그랜드슬램 최고 성적은 2023년 호주오픈 16강(WTA 공식 프로필 기준).",
+    detailedProfile: {"oneLineSummary":"2023년 후아힌 우승과 2023년 호주오픈 16강을 기록한 중국의 오른손잡이 선수 주린의 프로필입니다.","whyNotable":"<p>주린(Zhu Lin)은 중국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/317306/lin-zhu\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 1994년 1월 28일 중국 우시(Wuxi)에서 태어났고, 키는 1.73m, 오른손잡이입니다.</p><p>프로필의 경력 하이라이트에 정리된 주요 기록은 다음과 같습니다.</p><ul><li>WTA 단식 우승 1회: 2023년 후아힌(결승 상대 추렌코).</li><li>WTA 단식 준우승 2회: 2023년 오사카(결승 상대 크루거), 2024년 후아힌(결승 상대 슈나이더).</li><li>WTA 125 단식 우승: 2021년 서울.</li><li>WTA 복식 우승: 2019년 난창(왕신위와 함께).</li><li>2025년 닝보 8강 진출 과정에서 당시 6위 미라 안드레예바를 이겼고, 프로필은 이를 커리어 세 번째 톱10 승리로 적었습니다.</li><li>2025년 몬트리올 16강: 프로필이 꼽은 WTA 1000 최고 성적입니다.</li></ul><p>프로필의 커리어 최고 순위 칸은 31위로 표기되어 있으며, 도달 날짜는 적혀 있지 않습니다.</p>","playStyle":"<p>WTA 공식 프로필이 확인해 주는 경기 관련 정보는 오른손잡이라는 점입니다. 백핸드 형태(한 손/두 손)는 공식 프로필에 적혀 있지 않습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>2023년 호주오픈 16강, 2024년 윔블던 3회전처럼 그랜드슬램 성적이 나온 해와 대회를 기억해 두고, 같은 대회에서 다시 그 라운드까지 가는지 보세요.</li><li>후아힌에서 2년 연속 결승에 올랐습니다. 아시아 지역 대회 일정에서 결과가 어떻게 나오는지 따로 기록해 보면 좋습니다.</li></ul>","growthStory":"<h3>그랜드슬램 단식 최고 성적</h3><table><caption>주린 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4회전(16강)</td><td>2023년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전(128강)</td><td>2019·2021·2022·2023·2024년</td></tr><tr><th scope=\"row\">윔블던</th><td>3회전(32강)</td><td>2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전(32강)</td><td>2023년</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/317306/lin-zhu/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a></p><h3>연도별 주요 기록</h3><table><caption>주린 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2019년</th><td>ITF 단식 우승 3회, 2월 25일 처음 톱100 진입, 시즌 83위로 마감. US오픈에서 왕신위를 꺾고 그랜드슬램 본선 첫 승. 난창에서 왕신위와 WTA 복식 첫 우승</td></tr><tr><th scope=\"row\">2021년</th><td>WTA 125 서울 단식 우승</td></tr><tr><th scope=\"row\">2023년</th><td>후아힌에서 추렌코를 꺾고 첫 WTA 단식 우승, 오사카 준우승(크루거에게 패배). 몬테레이·버밍엄·클리블랜드·주하이 엘리트 트로피 4강</td></tr><tr><th scope=\"row\">2024년</th><td>후아힌 2년 연속 결승(슈나이더에게 패배), 윔블던 3회전(쑨에게 패배). 프로필은 시즌이 7월에 끝났다고 적음</td></tr><tr><th scope=\"row\">2025년</th><td>닝보 8강(6위 미라 안드레예바에게 승리), 몬트리올 16강(15위 알렉산드로바에게 승리 후 부사스 마네이로에게 패배)</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/317306/lin-zhu\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>.</p>","signatureMatch":{"title":"2023 후아힌 우승","date":"2023","description":"WTA 공식 프로필은 2023년 후아힌에서 추렌코를 꺾은 경기를 주린의 첫 투어 단식 우승으로 기록합니다. 같은 날 복식 결승에도 올랐다고 적혀 있습니다.","sourceUrl":"https://www.wtatennis.com/players/317306/lin-zhu"},"fanAppeal":"<p>후아힌에서 2023년 우승, 2024년 준우승을 거둔 만큼 이 대회 결과를 해마다 비교해 보는 재미가 있는 선수입니다(편집부 정리).</p>","recentForm":"<p><a href=\"https://www.wtatennis.com/players/317306/lin-zhu\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)의 연도별 소개에는 2026년 단락이 없습니다. 같은 페이지의 뉴스 목록에는 2026년 시즌 초 유나이티드컵에서 중국 대표로 뛴 소식과, 2026년 베이징 대회에서 '12개월 만의 첫 WTA 승리'를 거둔 뒤 3회전 진출을 다투다 베키치에게 진 소식이 올라 있습니다.</p><p>프로필 사진 옆에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 설명되어 있지 않고, 은퇴나 장기 휴식에 대한 공식 발표는 확인되지 않았습니다. 순위와 출전 상태는 매주 바뀌므로 WTA 공식 프로필에서 다시 확인하세요.</p>","faq":[{"question":"주린의 그랜드슬램 최고 성적은?","answer":"WTA 공식 기록 페이지 기준 2023년 호주오픈 4회전(16강)입니다. 윔블던은 2024년, US오픈은 2023년 3회전이 최고 성적이고, 롤랑가로스는 1회전이 최고 성적입니다."},{"question":"주린은 WTA 단식 우승이 몇 번인가요?","answer":"WTA 공식 프로필의 경력 하이라이트에는 2023년 후아힌 우승 1회가 적혀 있습니다. 2021년 서울 우승은 WTA 125 대회입니다."},{"question":"주린은 어느 손으로 치나요?","answer":"WTA 공식 프로필에는 오른손잡이로 적혀 있습니다. 백핸드 형태는 공식 프로필에 적혀 있지 않습니다."}]},
   },
   "yuan-yue": {
     name: "위안 위에",
@@ -2828,60 +2720,9 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "러시아에서 프랑스로 국적을 변경한 선수. 다양한 구질을 섞어 쓰는 까다로운 스트로크로 상대를 괴롭히는 스타일입니다.",
-    detailedProfile: {
-      oneLineSummary:
-        '러시아에서 프랑스로 귀화한 "뉴 프렌치", 예측 불가능한 스트로크.',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇫🇷 "마르세유즈를 부르는 바르바라"</div>
-                    <p>러시아 태생이지만 2023년 프랑스 국적을 취득했습니다. 귀화 직후 열린 프랑스 오픈에서 관중들의 열렬한 "라 마르세유즈(프랑스 국가)" 응원을 받으며 감동적인 장면을 연출했습니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"변칙적인 베이스라이너"</strong></p>
-                <p>정박자로 치지 않습니다. 공의 궤적과 타이밍을 섞어서 상대를 불편하게 만듭니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>포핸드:</strong> 극단적인 그립을 사용하여 회전량이 많습니다.</li>
-                    <li><strong>적응력:</strong> 상대의 스타일에 따라 자신의 플레이를 변화시킵니다.</li>
-                    <li><strong>수비:</strong> 끈질기게 따라가서 공을 넘깁니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "적응력 (Adaptability)", score: 9, description: "카멜레온." },
-        { name: "수비 (Defense)", score: 8, description: "끈질김." },
-        { name: "파워 (Power)", score: 7, description: "평균." },
-        { name: "서브 (Serve)", score: 6.5, description: "개선 중." },
-        { name: "멘탈 (Mental)", score: 7.5, description: "홈 응원 중요." },
-        { name: "체력 (Stamina)", score: 8, description: "좋음." },
-      ],
-      growthStory: `
-                <p>러시아 모스크바 근교에서 태어났습니다. 2016년부터 프랑스 칸에 있는 아카데미에서 훈련하며 프랑스 문화를 익혔습니다. 5년 넘게 거주하며 자연스럽게 귀화를 선택했습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2023 인디언 웰스 16강 vs 다리아 카사트키나",
-        date: "2023. 03. 14",
-        description:
-          "러시아 더비(당시 국적) 승리. Top 10 선수인 카사트키나를 상대로 2-0 완승을 거두며 자신이 만만치 않은 상대임을 증명했습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🗣️ "프랑스어 인터뷰"</div>
-                    <p>완벽한 프랑스어로 인터뷰하여 프랑스 팬들의 마음을 사로잡았습니다. "나는 이제 프랑스인"이라는 정체성이 확고합니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"프랑스 국가대표"</strong></p>
-                <p>빌리 진 킹 컵 프랑스 대표팀에도 발탁되었습니다. 꾸준히 40~60위권을 유지하며 투어에 안착했습니다.</p>
-            `,
-      faq: [
-        {
-          question: "국적 변경 이유는?",
-          answer:
-            "오랫동안 프랑스에서 살며 훈련했고, 프랑스 테니스 협회의 체계적인 지원과 환경에 만족했기 때문이라고 합니다.",
-        },
-      ],
-    },
+      "프랑스 국적의 WTA 선수 바르바라 그라체바(Varvara Gracheva). 2000년 8월 2일 러시아 모스크바 출생, 키 1.78m, 오른손잡이. 2023 오스틴 결승 진출, 2024 롤랑가로스 16강, 2025 신시내티 8강(WTA 공식 프로필 기준).",
+    detailedProfile: {"oneLineSummary":"2024 롤랑가로스 16강과 2025 신시내티 8강(예선 통과)을 기록한 프랑스 국적 선수 바르바라 그라체바의 프로필입니다.","whyNotable":"<p>바르바라 그라체바(Varvara Gracheva)는 프랑스 국적으로 뛰는 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/325836/varvara-gracheva\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 2000년 8월 2일 러시아 모스크바에서 태어났고, 키는 1.78m, 오른손잡이입니다.</p><p>프로필에 정리된 주요 기록은 다음과 같습니다.</p><ul><li>WTA 단식 결승 진출: 2023년 오스틴(결승에서 패배, 투어 단식 타이틀은 아직 없음).</li><li>2024년 롤랑가로스 16강: 그랜드슬램 최고 성적(미라 안드레예바에게 패배).</li><li>2025년 신시내티 8강: 예선 통과자로 3회전에서 14위 카롤리나 무호바를 이겼고, 프로필은 이를 WTA 1000 최고 성적으로 적었습니다.</li><li>2025년 이스트본 4강(에알라에게 패배).</li><li>2023년 인디언웰스(예선 통과, 그해 챔피언 리바키나에게 패배)와 마이애미에서 16강.</li></ul><p>프로필은 커리어 최고 순위를 39위로 적고 있으며 정확한 날짜는 없고, 2024년을 39위로 시작했다고 설명합니다.</p>","playStyle":"<p>WTA 공식 프로필이 확인해 주는 경기 관련 정보는 오른손잡이라는 점입니다. 백핸드 형태는 공식 프로필에 적혀 있지 않습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>예선을 거친 대회에서 큰 결과가 나온 적이 있습니다(2019 워싱턴DC 투어 첫 승, 2023 인디언웰스 16강, 2025 신시내티 8강). 예선 대진부터 챙겨 보세요.</li><li>2024년 롤랑가로스 16강 이후 같은 대회에서 어느 라운드까지 가는지 해마다 비교해 보세요.</li></ul>","growthStory":"<h3>그랜드슬램 단식 최고 성적</h3><table><caption>바르바라 그라체바 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전(32강)</td><td>2023년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4회전(16강)</td><td>2024년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전(64강)</td><td>2023·2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전(32강)</td><td>2020·2021년</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/325836/varvara-gracheva/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a></p><h3>연도별 주요 기록</h3><table><caption>바르바라 그라체바 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2019년</th><td>ITF 단식 우승 5회, 워싱턴DC에서 예선 통과 후 WTA 첫 승(2회전 진출), 시즌 105위로 마감</td></tr><tr><th scope=\"row\">2020년</th><td>US오픈 3회전(마르티치에게 패배). 같은 해 2회전에서 44위 믈라데노비치에게 6-1, 5-1로 뒤지다 매치포인트 4개를 막고 역전승(프로필 2020년 단락)</td></tr><tr><th scope=\"row\">2021년</th><td>시카고에서 첫 WTA 4강, 시즌 79위로 마감</td></tr><tr><th scope=\"row\">2022년</th><td>첸나이 8강, 롤랑가로스 3회전(메르턴스에게 패배)</td></tr><tr><th scope=\"row\">2023년</th><td>오스틴 결승 진출, 스트라스부르(스비톨리나에게 패배)·바트홈부르크(브론제티에게 패배) 8강, 인디언웰스·마이애미 16강, 8월 7일 시즌 최고 40위</td></tr><tr><th scope=\"row\">2024년</th><td>오클랜드 8강(고프에게 패배), 롤랑가로스 16강(미라 안드레예바에게 패배)</td></tr><tr><th scope=\"row\">2025년</th><td>이스트본 4강(에알라에게 패배), 신시내티 예선 통과 후 8강(3회전에서 14위 무호바에게 승리)</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/325836/varvara-gracheva\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>.</p>","signatureMatch":{"title":"2024 롤랑가로스 16강","date":"2024","description":"WTA 공식 프로필은 2024년 롤랑가로스 4회전(16강)을 그라체바의 그랜드슬램 최고 성적으로 기록합니다. 이 라운드에서 미라 안드레예바에게 졌습니다.","sourceUrl":"https://www.wtatennis.com/players/325836/varvara-gracheva"},"fanAppeal":"<p>예선 통과자로 WTA 1000 8강(2025 신시내티)까지 간 기록이 있어, 본선 시드가 없는 대회에서도 결과를 지켜볼 만한 선수입니다(편집부 정리).</p>","recentForm":"<p><a href=\"https://www.wtatennis.com/players/325836/varvara-gracheva\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)의 연도별 소개는 2025년까지 있습니다. 같은 페이지 뉴스 목록에는 2026년 도하에서 노스코바를 꺾었다가 사카리에게 진 경기, 두바이에서 스람코바를 이겼다가 페굴라에게 진 경기, 마이애미에서 리네트에게 진 경기가 올라 있습니다.</p><p>프로필에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 설명되어 있지 않고, 부상·휴식·은퇴에 대한 공식 발표는 확인되지 않았습니다. 순위와 출전 상태는 WTA 공식 프로필에서 다시 확인하세요.</p>","faq":[{"question":"그라체바의 그랜드슬램 최고 성적은?","answer":"WTA 공식 기록 페이지 기준 2024년 롤랑가로스 4회전(16강)입니다. 호주오픈은 2023년, US오픈은 2020년과 2021년 3회전, 윔블던은 2회전이 최고 성적입니다."},{"question":"그라체바는 WTA 단식 우승이 있나요?","answer":"WTA 공식 프로필 기준 투어 단식 우승은 없고, 2023년 오스틴 준우승이 있습니다."},{"question":"그라체바는 어느 나라 선수인가요?","answer":"WTA 공식 프로필에는 프랑스 국적으로 표시되어 있고, 출생지는 러시아 모스크바로 적혀 있습니다."}]},
+    image: "/images/players/placeholder-tennis-player.svg"
   },
   "tatjana-maria": {
     name: "타티아나 마리아",
@@ -2892,68 +2733,12 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "One-handed",
     longBio:
-      "슬라이스 마스터. 포핸드와 백핸드 모두에서 자유자재로 구사하는 슬라이스로 상대를 혼란에 빠뜨리는 독특한 스타일의 베테랑입니다. 두 아이의 엄마이자 2022 윔블던 4강 신화의 주인공.",
-    detailedProfile: {
-      oneLineSummary:
-        '두 아이의 엄마, 2022 윔블던 4강 신화, "슬라이스 깎는 장인".',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🤰 "슈퍼맘의 기적"</div>
-                    <p>두 번의 출산 후에도 투어에 복귀하여, <strong>2022 윔블던 4강</strong>이라는 믿을 수 없는 성적을 냈습니다. 당시 34세, 두 아이의 엄마, 랭킹 103위였던 그녀가 일으킨 돌풍은 전 세계에 큰 감동을 주었습니다. "엄마는 강하다"를 몸소 보여준 선수입니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"슬라이스 마스터 (Slice Master)"</strong></p>
-                <p>현대 테니스에서 가장 독특한 스타일입니다. 포핸드와 백핸드 모두 슬라이스를 자유자재로 구사합니다. 공이 바닥에 깔리거나 멈추는 등 변칙적이라 상대가 타이밍을 잡기 매우 힘듭니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>포핸드 슬라이스:</strong> 보통 공격적으로 치는 포핸드조차 깎아 칩니다. 상대가 적응하지 못하고 자멸합니다.</li>
-                    <li><strong>전술:</strong> 상대의 힘을 이용하고, 네트 플레이로 마무리합니다.</li>
-                    <li><strong>멘탈:</strong> 경험에서 나오는 여유와 침착함이 돋보입니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "독창성 (Originality)", score: 10, description: "유일무이." },
-        { name: "전술 (Tactics)", score: 10, description: "체스 플레이어." },
-        { name: "멘탈 (Mental)", score: 9.5, description: "엄마의 힘." },
-        { name: "기술 (Technique)", score: 9, description: "슬라이스 장인." },
-        { name: "파워 (Power)", score: 4, description: "힘으로 안 침." },
-        { name: "체력 (Stamina)", score: 8, description: "철인." },
-      ],
-      growthStory: `
-                <p>독일 바트 사울가우 출신입니다. 2008년 폐색전증으로 생사를 오가는 위기를 겪기도 했으나 극복했습니다. 남편이자 코치인 샤를 에두아르 마리아와 함께 투어를 다니며, 딸 샬롯과 세실리아를 키우고 있습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2022 윔블던 8강 vs 율레 니마이어",
-        date: "2022. 07. 05",
-        description:
-          "독일 더비 승리. 한 세트를 내주고 2세트에서도 뒤지고 있었으나, 끈질긴 수비와 노련미로 역전승을 거두며 4강에 진출했습니다. 엄마로서 이룬 최고의 업적입니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">👩‍👧‍👧 "패밀리 투어"</div>
-                    <p>경기장에 항상 남편과 두 딸이 함께합니다. 인터뷰 중 아이들이 난입(?)하거나 안겨 있는 모습이 자주 보여 팬들의 미소를 자아냅니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"멈추지 않는 도전"</strong></p>
-                <p>30대 중반을 훌쩍 넘긴 나이에도 여전히 투어를 뛰며, 2023년 보고타 우승(WTA 250) 타이틀 방어에 성공하는 등 녹슬지 않은 기량을 과시하고 있습니다.</p>
-            `,
-      faq: [
-        {
-          question: "언제까지 선수 생활을?",
-          answer:
-            "테니스를 즐기고 있고 가족이 함께하기 때문에 은퇴 생각은 아직 없다고 합니다.",
-        },
-        {
-          question: "딸도 테니스를 하나요?",
-          answer:
-            "첫째 딸 샬롯도 테니스를 열심히 배우고 있으며, 엄마처럼 프로 선수가 되는 것이 꿈이라고 합니다.",
-        },
-      ],
-    },
+      "독일의 WTA 선수 타티아나 마리아(Tatjana Maria). 1987년 8월 8일 바트자울가우 출생, 키 1.72m, 오른손잡이. 단식 우승 4회(2018 마요르카, 2022·2023 보고타, 2025 런던 퀸즈), 2026 이스트본 준우승. 그랜드슬램 최고 성적은 2022 윔블던 4강(WTA 공식 프로필 기준).",
+    detailedProfile: {"oneLineSummary":"2022 윔블던 4강, 2025 런던(퀸즈) 우승 등 단식 4회 우승을 기록한 독일 선수 타티아나 마리아의 프로필입니다.","whyNotable":"<p>타티아나 마리아(Tatjana Maria)는 독일의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/310440/-tatjana-maria-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 1987년 8월 8일 독일 바트자울가우에서 태어났고, 키는 1.72m, 오른손잡이입니다.</p><p>프로필에 정리된 주요 기록은 다음과 같습니다.</p><ul><li>2022년 윔블던 4강: 세계 103위로 출전해 첫 그랜드슬램 8강과 4강에 올랐고, 4강에서 자베르에게 졌습니다.</li><li>WTA 단식 우승 4회: 2018년 마요르카(결승 상대 세바스토바), 2022년 보고타(예선 통과, 결승 상대 피고시), 2023년 보고타(결승 상대 스턴스), 2025년 런던 퀸즈.</li><li>2025년 런던(퀸즈) 우승: 86위 예선 통과자로 출전해 결승의 아니시모바를 포함해 톱15 선수 4명을 이겼고, 프로필은 37세에 2020년 서리나 윌리엄스 이후 가장 나이 많은 WTA 단식 우승자가 됐다고 적었습니다.</li><li>2026년 이스트본 준우승(키스에게 패배), WTA 125 뉴포트 우승.</li></ul><p>프로필은 커리어 최고 단식 순위를 36위(2025년 7월 14일)로, 2025년 연말 41위를 가장 좋은 연말 순위로 적고 있습니다.</p>","playStyle":"<p>WTA 공식 프로필의 소개에 따르면 마리아는 딸 샬럿을 낳은 뒤 출산휴가 동안 백핸드를 한 손 백핸드로 바꿨습니다. 프로필의 손잡이 항목은 오른손잡이입니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>2022년 보고타와 2025년 퀸즈 우승은 모두 예선을 거쳐 본선에 오른 대회였습니다(WTA 공식 프로필). 순위가 낮은 해에도 예선 대진부터 이름을 찾아볼 만합니다.</li><li>윔블던(2022 4강), 퀸즈(2025 우승), 이스트본(2026 준우승)처럼 6~7월 영국 대회에서 큰 결과가 몰려 있습니다. 해마다 이 시기 결과를 따로 적어 두면 흐름을 보기 쉽습니다.</li></ul>","growthStory":"<h3>그랜드슬램 단식 최고 성적</h3><table><caption>타티아나 마리아 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전(64강)</td><td>2009·2016·2024·2025년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전(64강)</td><td>2016·2017년</td></tr><tr><th scope=\"row\">윔블던</th><td>4강</td><td>2022년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전(64강)</td><td>2012·2017·2018·2024·2026년</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/310440/-tatjana-maria-/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a></p><h3>연도별 주요 기록</h3><table><caption>타티아나 마리아 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2017년</th><td>처음 톱50 진입(115위에서 46위까지 상승), 퀘벡시티에서 첫 WTA 4강</td></tr><tr><th scope=\"row\">2018년</th><td>마요르카에서 첫 WTA 단식 우승(결승 상대 세바스토바), 아카풀코 복식 우승</td></tr><tr><th scope=\"row\">2019년</th><td>마이애미에서 처음 WTA 1000 16강, 서울 복식 우승</td></tr><tr><th scope=\"row\">2021년</th><td>시즌 전반기를 쉬고 7월에 복귀</td></tr><tr><th scope=\"row\">2022년</th><td>보고타 예선 통과 후 우승(결승 상대 피고시), 윔블던 4강(자베르에게 패배)</td></tr><tr><th scope=\"row\">2023년</th><td>보고타 2연패(결승 상대 스턴스), 바르샤바·클리블랜드 4강, WTA 125 바랑키야 우승</td></tr><tr><th scope=\"row\">2025년</th><td>런던(퀸즈) 예선 통과 후 우승(결승 상대 아니시모바), 연말 41위</td></tr><tr><th scope=\"row\">2026년</th><td>이스트본 준우승(키스에게 패배), 루앙 4강, WTA 125 뉴포트 우승·케레타로 준우승</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/310440/-tatjana-maria-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>.</p>","signatureMatch":{"title":"2022 윔블던 4강","date":"2022","description":"WTA 공식 프로필은 2022년 윔블던을 세계 103위로 출전해 처음 그랜드슬램 3회전을 넘고 4강까지 간 대회로 기록합니다. 4강에서 자베르에게 졌습니다.","sourceUrl":"https://www.wtatennis.com/players/310440/-tatjana-maria-"},"fanAppeal":"<p>30대 후반에도 투어 결승에 오르고 있어(2025 퀸즈 우승, 2026 이스트본 준우승) 잔디 시즌 대진표에서 먼저 찾아볼 만한 선수입니다(편집부 정리).</p>","recentForm":"<p><a href=\"https://www.wtatennis.com/players/310440/-tatjana-maria-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)의 2026년 소개에는 이스트본 준우승(키스에게 패배), 루앙 4강, WTA 125 뉴포트 우승, 케레타로 준우승이 적혀 있습니다. 같은 페이지 뉴스 목록에는 토론토·신시내티·과달라하라 경기 소식이 있고, <a href=\"https://www.wtatennis.com/players/310440/-tatjana-maria-/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록 페이지</a>에는 2026년 US오픈 2회전이 올라 있습니다.</p><p>프로필 사진 아래에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 설명되어 있지 않고, 은퇴에 대한 공식 발표는 확인되지 않았습니다. 순위와 출전 상태는 WTA 공식 프로필에서 다시 확인하세요.</p>","faq":[{"question":"타티아나 마리아의 그랜드슬램 최고 성적은?","answer":"WTA 공식 기록 페이지 기준 2022년 윔블던 4강입니다. 호주오픈, 롤랑가로스, US오픈은 2회전이 최고 성적입니다."},{"question":"마리아는 WTA 단식 우승이 몇 번인가요?","answer":"WTA 공식 프로필 기준 4회입니다. 2018년 마요르카, 2022년과 2023년 보고타, 2025년 런던(퀸즈)입니다. WTA 125 우승은 2023년 바랑키야와 2026년 뉴포트 2회입니다."},{"question":"마리아는 한 손 백핸드를 치나요?","answer":"WTA 공식 프로필 소개에 따르면 딸 샬럿을 낳은 뒤 출산휴가 동안 한 손 백핸드로 바꿨습니다."}]},
+    image: "/images/players/placeholder-tennis-player.svg"
   },
   "laura-siegemund": {
-    name: "로라 시그문드",
+    name: "라우라 지게문트",
     nameEn: "Laura Siegemund",
     country: "Germany",
     countryFlag: "🇩🇪",
@@ -2961,65 +2746,9 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "변칙 플레이의 여왕. 드롭샷, 네트 대시 등 다양한 전술로 상대를 흔드는 지능적인 플레이가 일품이며, 복식에서도 그랜드슬램 챔피언입니다.",
-    detailedProfile: {
-      oneLineSummary:
-        '코트 위의 "마술사", 상대를 미치게 만드는 다양한 기술의 향연.',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🧙‍♀️ "변칙의 여왕"</div>
-                    <p>현대 테니스에서 보기 드문 유형의 선수입니다. 파워보다는 드롭샷, 로브, 서브 앤 발리 등 온갖 기술을 섞어 상대의 리듬을 뺏습니다. 상대 선수들이 "가장 경기하기 싫은 선수"로 꼽기도 합니다.</p>
-                    <p>복식에서도 그랜드슬램(US 오픈, 프랑스 오픈 혼복 등) 우승을 여러 차례 차지한 베테랑입니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"올코트 테크니션"</strong></p>
-                <p>정석적인 랠리를 거의 하지 않습니다. 끊임없이 전술을 변화시킵니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>드롭샷:</strong> 그녀의 시그니처입니다. 예고 동작 없이 툭 떨어뜨립니다.</li>
-                    <li><strong>네트 플레이:</strong> 복식 랭커답게 발리 감각이 매우 뛰어납니다.</li>
-                    <li><strong>타임 딜레이:</strong> 서브 시간을 길게 끌거나 루틴을 길게 가져가 상대를 조급하게 만듭니다. (이로 인해 경고를 받기도 합니다.)</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "기술 (Technique)", score: 10, description: "만능 재주꾼." },
-        { name: "전술 (Tactics)", score: 9.5, description: "수싸움의 대가." },
-        { name: "멘탈 (Mental)", score: 8, description: "질기다." },
-        { name: "파워 (Power)", score: 6, description: "약한 편." },
-        { name: "스피드 (Speed)", score: 7.5, description: "준수함." },
-        { name: "복식 (Doubles)", score: 9.5, description: "최상위 레벨." },
-      ],
-      growthStory: `
-                <p>독일 필더슈타트 출신입니다. 심리학 학사 학위를 가지고 있을 정도로 학구파이며, 이는 그녀의 지능적인 플레이 스타일에도 영향을 미쳤습니다. 20대 후반과 30대에 전성기를 맞이한 대기만성형 선수입니다.</p>
-            `,
-      signatureMatch: {
-        title: "2020 프랑스 오픈 8강",
-        date: "2020. 10. 07",
-        description:
-          "클레이 코트에서의 저력을 보여준 대회. 32세의 나이에 생애 첫 메이저 8강에 진출했으며, 다채로운 드롭샷으로 상대들을 무력화시켰습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎓 "심리학자 테니스 선수"</div>
-                    <p>실제 심리학 학위가 있어 멘탈 게임에 능합니다. 경기 중 보여주는 독특한 루틴과 제스처는 팬들에게는 볼거리, 상대에게는 악몽입니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"복식 최강자, 단식 경쟁력 유지"</strong></p>
-                <p>2024년 WTA 파이널스 복식 우승을 차지하며 복식 세계 랭킹 최상위권을 지키고 있습니다. 단식에서도 여전히 까다로운 상대로 활약 중입니다.</p>
-            `,
-      faq: [
-        {
-          question: "시그문드의 전공은?",
-          answer:
-            "하겐 대학에서 심리학 학사 학위를 받았습니다. 논문 주제도 스포츠 심리학 관련이었습니다.",
-        },
-        {
-          question: "그녀의 별명은?",
-          answer: '"Enten (오리)"라고 불리기도 합니다.',
-        },
-      ],
-    },
+      "독일의 WTA 선수 라우라 지게문트(Laura Siegemund). 1988년 3월 4일 필더슈타트 출생, 키 1.68m, 오른손잡이. 단식 우승 2회(2016 바스타드, 2017 슈투트가르트), 2020 롤랑가로스·2025 윔블던 8강. 복식에서는 2020 US오픈과 2023 WTA 파이널스 우승, 혼합복식 2016 US오픈·2024 롤랑가로스 우승(WTA 공식 프로필 기준).",
+    detailedProfile: {"oneLineSummary":"2020 US오픈 복식 우승과 단식 그랜드슬램 8강 2회를 기록한 독일 선수 라우라 지게문트의 프로필입니다.","whyNotable":"<p>라우라 지게문트(Laura Siegemund)는 독일의 WTA 선수입니다. 국내에서는 '로라 시그문드'로도 표기됩니다. <a href=\"https://www.wtatennis.com/players/310926/laura-siegemund\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 1988년 3월 4일 독일 필더슈타트에서 태어났고, 키는 1.68m, 오른손잡이입니다.</p><p>프로필에 정리된 주요 기록은 다음과 같습니다.</p><ul><li>WTA 단식 우승 2회: 2016년 바스타드, 2017년 슈투트가르트(결승 상대 믈라데노비치).</li><li>WTA 단식 준우승: 2016년 슈투트가르트(예선 통과), 2023년 바르샤바(시비옹테크에게 패배), 2024년 후아힌 2(WTA 표기 Hua Hin 2).</li><li>그랜드슬램 단식 8강 2회: 2020년 롤랑가로스(크비토바에게 패배), 2025년 윔블던(사발렌카에게 패배).</li><li>2016년 리우 올림픽 단식 8강(금메달리스트 푸이그에게 패배).</li><li>복식: 2020년 US오픈 우승(즈보나레바와 함께), 2023년 WTA 파이널스 우승(즈보나레바와 함께) 등 WTA 복식 타이틀 16회.</li><li>혼합복식: 2016년 US오픈(파비치와 함께), 2024년 롤랑가로스(로저-바셀린과 함께) 우승.</li></ul><p>프로필의 커리어 최고 순위는 단식 27위(날짜 미표기), 복식 5위(2023년 시즌 도달)로 적혀 있습니다.</p>","playStyle":"<p>WTA 공식 프로필이 확인해 주는 경기 관련 정보는 오른손잡이라는 점입니다. 백핸드 형태는 공식 프로필에 적혀 있지 않습니다.</p><p>WTA 공식 프로필에 걸린 하이라이트 영상 제목 두 개가 경기 장면을 이렇게 표현했습니다. 2026년 로마 1회전 영상 제목은 지게문트의 승리를 'feast of finesse(섬세한 기술의 향연)'로, 퀸즈 1회전 영상 제목은 'slices past(슬라이스로 이겨 냄)'로 표현했습니다. 영상 제목의 표현이고 기술을 평가한 자료는 아닙니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>슬라이스를 어느 상황에서 섞는지, 상대가 낮은 공을 어떻게 처리하는지 보세요.</li><li>단식과 복식을 같은 대회에서 병행할 때 일정과 결과가 어떻게 달라지는지 기록해 보세요.</li></ul>","growthStory":"<h3>그랜드슬램 단식 최고 성적</h3><table><caption>라우라 지게문트 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전(32강)</td><td>2016·2023·2025년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>8강</td><td>2020년</td></tr><tr><th scope=\"row\">윔블던</th><td>8강</td><td>2025년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전(32강)</td><td>2016·2025년</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/310926/laura-siegemund/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a></p><h3>연도별 주요 기록</h3><table><caption>라우라 지게문트 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2016년</th><td>바스타드에서 WTA 단식 첫 우승, 슈투트가르트 예선 통과 후 준우승, 처음 톱50 진입(42위). 리우 올림픽 단식 8강. US오픈 혼합복식 우승(파비치와 함께)</td></tr><tr><th scope=\"row\">2017년</th><td>슈투트가르트 우승(결승 상대 믈라데노비치). 뉘른베르크에서 오른쪽 무릎 전방십자인대 부상으로 시즌 조기 종료</td></tr><tr><th scope=\"row\">2018년</th><td>약 10개월 공백 뒤 찰스턴에서 복귀</td></tr><tr><th scope=\"row\">2020년</th><td>롤랑가로스 단식 8강(크비토바에게 패배), US오픈 복식 우승(즈보나레바와 함께)</td></tr><tr><th scope=\"row\">2023년</th><td>바르샤바 준우승(시비옹테크에게 패배), 복식 커리어 최고 5위, WTA 파이널스 복식 우승(즈보나레바와 함께)</td></tr><tr><th scope=\"row\">2024년</th><td>후아힌 2(Hua Hin 2) 준우승, 롤랑가로스 혼합복식 우승(로저-바셀린과 함께)</td></tr><tr><th scope=\"row\">2025년</th><td>윔블던 단식 8강(사발렌카에게 패배), 우한 8강(우승자 고프에게 패배), 노팅엄 복식 우승(아다드 마이아와 함께)</td></tr><tr><th scope=\"row\">2026년</th><td>복식 준우승: 두바이(즈보나레바와 함께), 런던(페르난데스와 함께). 로마에서 알렉산드로바를 꺾고 시즌 두 번째 톱20 승리</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/310926/laura-siegemund\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>.</p>","signatureMatch":{"title":"2017 슈투트가르트 우승","date":"2017","description":"WTA 공식 프로필은 2017년 고국 슈투트가르트에서 믈라데노비치를 꺾은 우승을 지게문트의 가장 큰 단식 타이틀로 기록합니다. 같은 해 뉘른베르크에서 오른쪽 무릎 전방십자인대를 다쳐 시즌을 일찍 마쳤습니다.","sourceUrl":"https://www.wtatennis.com/players/310926/laura-siegemund"},"fanAppeal":"<p>단식과 복식, 혼합복식에서 모두 큰 대회 기록이 있어 대진표 세 곳을 함께 챙겨 볼 만한 선수입니다(편집부 정리).</p>","recentForm":"<p><a href=\"https://www.wtatennis.com/players/310926/laura-siegemund\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에는 2026년 두바이·런던 복식 준우승이 적혀 있고, 최근 소식·영상 목록에는 2026년 로마에서 베일렉·알렉산드로바를 꺾은 경기, 퀸즈 1회전 승리, 이스트본에서 베일렉에게 진 경기가 올라 있습니다. 프로필은 복식 순위를 29위로 표기했고, 단식 현재 순위는 표시하지 않았습니다(2026년 11월 28일 저장본 기준).</p><p>프로필 사진 옆에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 설명되어 있지 않고, 은퇴에 대한 공식 발표는 확인되지 않았습니다. 순위와 출전 상태는 WTA 공식 프로필에서 다시 확인하세요.</p>","faq":[{"question":"지게문트의 그랜드슬램 단식 최고 성적은?","answer":"WTA 공식 기록 페이지 기준 8강으로, 2020년 롤랑가로스와 2025년 윔블던에서 기록했습니다. 호주오픈과 US오픈은 3회전이 최고 성적입니다."},{"question":"지게문트는 복식 그랜드슬램 우승이 있나요?","answer":"WTA 공식 프로필에 따르면 2020년 US오픈 여자복식(즈보나레바와 함께) 우승이 있고, 혼합복식은 2016년 US오픈과 2024년 롤랑가로스에서 우승했습니다."},{"question":"로라 시그문드와 라우라 지게문트는 같은 선수인가요?","answer":"네. 영문 이름 Laura Siegemund를 다르게 읽은 표기로, 같은 독일 선수입니다."}]},
+    image: "/images/players/placeholder-tennis-player.svg"
   },
 
   // --- Added Male (Bonus) ---
@@ -3317,73 +3046,15 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
   "rebeka-masarova": {
     name: "레베카 마사로바",
     nameEn: "Rebeka Masarova",
-    country: "Spain",
-    countryFlag: "🇪🇸",
+    country: "Switzerland",
+    countryFlag: "🇨🇭",
     image: "/images/players/rebeka-masarova.png",
     gender: "female",
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "레베카 마사로바는 스페인 출신의 여자 프로 테니스 선수다. 피지컬 장점을 바탕으로 투어 적응력을 키우는 중이다. 긴 리치와 묵직한 전개를 앞세워 투어 무대에서 경쟁력을 넓혀가고 있다.",
-    detailedProfile: {
-      oneLineSummary:
-        "스페인 출신의 여자 프로 선수로, 긴 리치와 묵직한 전개가 돋보이는 투어 자원이다.",
-      whyNotable: `<p>레베카 마사로바는 피지컬 장점을 바탕으로 투어 적응력을 키우는 중이다. 폭발적인 하이라이트 한 장면만으로 설명되기보다, 자신의 장점을 반복 가능한 패턴으로 연결해 경기의 흐름을 만들어 간다는 점에서 가치가 크다.</p>`,
-      playStyle: `<p>레베카 마사로바의 플레이는 긴 리치와 묵직한 전개를 앞세운 전개로 정리할 수 있다. 오른손 플레이어답게 코스 선택과 타점 조절이 분명하며, 서브 이후 첫 두세 번의 볼 교환에서 주도권을 잡는 장면이 자주 나온다.</p>`,
-      growthStory: `<p>레베카 마사로바는 투어 레벨 경험을 쌓으면서 경기 운영의 완성도를 끌어올리는 단계에 있다. 단기적인 이변보다 시즌 전체를 통해 랭킹과 매치 경쟁력을 높여 가는 성장 곡선이 더 중요한 선수다.</p>`,
-      signatureMatch: {
-        title: "2024 하드코트 상승세 경기",
-        date: "2024",
-        description:
-          "높은 타점과 긴 리치를 활용한 압박으로 상대 타이밍을 무너뜨린 경기다.",
-      },
-      hexagonStats: [
-        {
-          name: "서브",
-          score: 7.8,
-          description: "첫 서브의 안정감과 무료 포인트 생산력.",
-        },
-        {
-          name: "포핸드",
-          score: 7.9,
-          description: "주도권을 잡는 핵심 공격 수단.",
-        },
-        {
-          name: "백핸드",
-          score: 7.4,
-          description: "랠리 균형과 방향 전환 완성도.",
-        },
-        {
-          name: "움직임",
-          score: 7.2,
-          description: "코트 커버와 타점 진입 속도.",
-        },
-        {
-          name: "리턴",
-          score: 7.1,
-          description: "상대 서브를 중립 이상으로 돌려놓는 능력.",
-        },
-        {
-          name: "멘탈",
-          score: 7.6,
-          description: "접전 상황에서의 선택과 집중력.",
-        },
-      ],
-      fanAppeal: `<p>기본 피지컬이 좋아 완성도가 올라갈수록 상승 폭이 큰 선수로 보인다.</p>`,
-      recentForm: `<p>최근 흐름에서는 랠리 안정감과 패턴 선택의 일관성이 핵심 지표다. 일정이 누적되는 구간에서 기본기가 유지되면 상위권 선수와의 경기에서도 충분히 변수로 작용할 수 있다.</p>`,
-      faq: [
-        {
-          question: "레베카 마사로바의 가장 큰 강점은 무엇인가요?",
-          answer:
-            "긴 리치와 묵직한 전개가 가장 큰 강점이다. 무리한 변칙보다 자신이 잘하는 전개를 반복해 상대를 흔드는 방식에서 강점이 분명하다.",
-        },
-        {
-          question: "레베카 마사로바를 볼 때 체크할 포인트는 무엇인가요?",
-          answer:
-            "오른손 플레이어로서의 코스 선택, 서브 다음 볼의 연결, 그리고 위기 상황에서도 템포를 유지하는지를 보면 이 선수의 경기 수준을 빠르게 파악할 수 있다.",
-        },
-      ],
-    },
+      "1999년 8월 6일 스위스 바젤에서 태어난 WTA 선수입니다. 2016년 롤랑가로스 주니어 단식에서 우승했고, 2023년 오클랜드에서 첫 투어 결승(준우승)에 올랐으며 같은 해 12월 커리어 최고 62위를 기록했습니다. 2018년 초부터 스페인 국적으로 뛰다가 2024년 12월 스위스 국적으로 돌아갔습니다.",
+    detailedProfile: {"oneLineSummary":"2016 롤랑가로스 주니어 우승, 2023 오클랜드 준우승을 거둔 선수로 2024년 말 스위스 국적으로 복귀했습니다.","whyNotable":"<p>레베카 마사로바(Rebeka Masarova)는 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/322087/rebeka-masarova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1999년 8월 6일 스위스 바젤에서 태어났고, 키는 1.86m, 오른손잡이이며 현재 국적 표기는 스위스(SUI)입니다.</p><ul><li>2016년 롤랑가로스 주니어 여자 단식 우승(결승 상대 페르부시나, 공식 프로필).</li><li>2023년 오클랜드에서 첫 투어 결승에 올라 <a href=\"/players/coco-gauff\">코코 고프</a>에게 졌습니다(공식 프로필).</li><li>커리어 최고 순위 62위(2023년 12월, 공식 프로필).</li><li>2026년 오스틴 8강, 콜리나 WTA 125 대회에서 첫 WTA 125 단식 우승(결승 상대 로메로 고르마스).</li></ul><p>스위스 공영방송 <a href=\"https://www.srf.ch/sport/tennis/wta-tour/7-jahre-nach-abkehr-zu-spanien-masarova-schlaegt-wieder-fuer-die-schweiz-auf\" target=\"_blank\" rel=\"noopener noreferrer\">SRF의 2024년 12월 25일 보도</a>에 따르면 그는 2018년 초부터 스페인 국적으로 뛰다가 2024년 12월 다시 스위스 국기를 달기로 했습니다. 2026년 12월 확인한 WTA 공식 프로필의 단식 순위는 134위입니다. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>WTA 공식 프로필이 확인해 주는 기본 정보는 오른손잡이, 키 1.86m입니다. 프로필에는 독일어·프랑스어·슬로바키아어·영어·스페인어·카탈루냐어를 한다는 소개가 있습니다. 백핸드 형태와 경기 스타일을 설명한 공식 자료는 이번에 확인하지 못했습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"마사로바 그랜드슬램 최고 성적\" tabindex=\"0\"><table><caption>마사로바 그랜드슬램 대회별 단식 최고 성적(WTA 기록 페이지, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2024</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전</td><td>2023, 2024</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2023</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2021, 2023</td></tr></tbody></table></div><p>표의 라운드 표기는 WTA 기록 페이지의 표기(R128=1회전, R64=2회전, R32=3회전, R16=4회전)를 한국어로 옮긴 것입니다.</p><p>근거 자료: <a href=\"https://www.wtatennis.com/players/322087/rebeka-masarova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/players/322087/rebeka-masarova/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 페이지</a>, <a href=\"https://www.srf.ch/sport/tennis/wta-tour/7-jahre-nach-abkehr-zu-spanien-masarova-schlaegt-wieder-fuer-die-schweiz-auf\" target=\"_blank\" rel=\"noopener noreferrer\">SRF 2024년 12월 25일 보도(독일어)</a>.</p>","signatureMatch":{"title":"2023 오클랜드 결승 vs 코코 고프","date":"2023년 1월","description":"WTA 공식 프로필은 마사로바가 2023년 오클랜드에서 커리어 첫 투어 결승에 올랐고 결승에서 코코 고프에게 졌다고 적고 있습니다. 스코어는 이 페이지에서 확인하지 않았으니 공식 프로필에서 확인하세요.","sourceUrl":"https://www.wtatennis.com/players/322087/rebeka-masarova"},"recentForm":"<p><strong>자료 확인: 2026년 12월.</strong></p><ul><li>2026년 오스틴 8강(이 대회 준우승자 타운센드에게 패).</li><li>2026년 콜리나 WTA 125 단식 우승.</li><li>2026년 12월 확인한 공식 프로필 단식 순위 134위.</li></ul><p><a href=\"https://www.wtatennis.com/players/322087/rebeka-masarova\" target=\"_blank\" rel=\"noopener noreferrer\">공식 프로필</a> 사진 옆에는 ‘Inactive’ 표시가 있지만, 페이지에 그 뜻은 설명돼 있지 않습니다.</p>","faq":[{"question":"마사로바는 스페인 선수인가요, 스위스 선수인가요?","answer":"2026년 12월 WTA 공식 프로필의 국적 표기는 스위스(SUI)입니다. SRF 보도에 따르면 2018년 초부터 스페인 국적으로 뛰었고 2024년 12월 스위스로 돌아가기로 했습니다."},{"question":"투어 결승에 오른 적이 있나요?","answer":"네. WTA 공식 프로필에 따르면 2023년 오클랜드에서 첫 투어 결승에 올라 코코 고프에게 졌습니다."},{"question":"주니어 시절 대표 성적은 무엇인가요?","answer":"2016년 롤랑가로스 주니어 여자 단식 우승입니다(WTA 공식 프로필)."}]},
   },
   "elena-avanesyan": {
     name: "엘레나 아바네샨",
@@ -3502,76 +3173,11 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     countryFlag: "🇰🇷",
     image: "/images/players/narae-han.png",
     gender: "female",
-    plays: "Right-handed",
+    plays: "Left-handed",
     backhand: "Two-handed",
     longBio:
-      "한나래는 한국 여자 테니스의 대표 선수로, WTA 투어와 그랜드슬램 본선에 꾸준히 출전하며 한국 여자 테니스의 위상을 높여온 선수입니다. 안정적인 스트로크와 강한 정신력이 강점입니다.",
-    detailedProfile: {
-      oneLineSummary:
-        "한국 여자 테니스의 간판, 꾸준함으로 세계 무대에 도전하는 투지의 선수.",
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇰🇷 한국 여자 테니스의 개척자</div>
-                    <p>WTA 투어와 그랜드슬램 본선에 꾸준히 출전하며 한국 여자 테니스의 가능성을 세계에 알린 선수입니다. 데이비스컵/빌리진킹컵 한국 대표로 오랜 기간 활약해왔습니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"안정감의 끝판왕 (The Steady Force)"</strong></p>
-                <p>한나래의 테니스는 '실수를 줄이는 것'에 초점이 맞춰져 있습니다. 안정적인 양손 백핸드와 정확한 볼 배치로 상대의 실수를 유도하는 스타일입니다.</p>
-            `,
-      hexagonStats: [
-        {
-          name: "안정성 (Consistency)",
-          score: 9,
-          description: "비강제 에러를 최소화하는 안정적인 스트로크.",
-        },
-        {
-          name: "멘탈 (Mental)",
-          score: 8.5,
-          description: "경기 후반에도 흔들리지 않는 강한 정신력.",
-        },
-        {
-          name: "백핸드 (Backhand)",
-          score: 8,
-          description: "일관성 있는 양손 백핸드.",
-        },
-        {
-          name: "리턴 (Return)",
-          score: 8,
-          description: "상대 서브를 안정적으로 돌려보내는 능력.",
-        },
-        {
-          name: "포핸드 (Forehand)",
-          score: 7.5,
-          description: "필요할 때 공격적으로 전환 가능.",
-        },
-        {
-          name: "서브 (Serve)",
-          score: 7,
-          description: "안정적이지만 위력이 더 필요한 부분.",
-        },
-      ],
-      growthStory: `
-                <p>어릴 때부터 테니스에 재능을 보였으며, 국내 대회를 석권한 뒤 국제 무대로 진출했습니다.</p>
-                <p>한국 여자 테니스가 세계 무대에서 주목받기 어려운 환경 속에서도 묵묵히 투어를 돌며 후배들에게 길을 열어주고 있습니다.</p>
-            `,
-      signatureMatch: {
-        title: "그랜드슬램 본선 첫 승리",
-        description:
-          "한국 여자 선수로서 그랜드슬램 본선에서 승리를 거두며, 한국 여자 테니스의 새로운 가능성을 보여주었습니다.",
-      },
-      recentForm: `
-                <p><strong>"경험과 노하우의 원숙한 시기"</strong></p>
-                <p>풍부한 투어 경험을 바탕으로 후배 양성에도 힘쓰며, 한국 여자 테니스의 발전에 기여하고 있습니다.</p>
-            `,
-      faq: [
-        {
-          question: "한나래 선수의 주요 성적은?",
-          answer:
-            "WTA 투어 본선 다수 진출, 그랜드슬램 본선 출전, 빌리진킹컵 한국 대표 등이 주요 성적입니다.",
-        },
-      ],
-    },
+      "한국의 WTA 선수입니다. 1992년 7월 6일 인천에서 태어난 왼손잡이로, 2020년 호주오픈과 2023년 US오픈 단식 본선에 출전했고 2018년 서울 대회에서 복식 우승했습니다.",
+    detailedProfile: {"oneLineSummary":"2020 호주오픈·2023 US오픈 단식 본선, 2018 서울 복식 우승 기록을 가진 1992년생 한국 왼손잡이 선수.","whyNotable":"<p>한나래(Na-Lae Han)는 한국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/315159/na-lae-han\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1992년 7월 6일 인천에서 태어났고, 키는 1.65m, 왼손잡이입니다.</p><ul><li>그랜드슬램 단식 본선: 2020년 호주오픈과 2023년 US오픈에서 1회전에 출전했습니다(<a href=\"https://www.wtatennis.com/players/315159/na-lae-han/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 페이지</a>).</li><li>WTA 투어 복식: 공식 프로필 경력 하이라이트에 2018년 서울 대회 복식 우승이 올라 있습니다.</li><li>공식 기록 페이지의 최고 복식 순위는 95위(2022년 11월 7일)입니다.</li></ul><p>2026년 12월 확인한 공식 프로필에는 현재 단식 순위가 나와 있지 않고, 사진 옆에 ‘Inactive’ 표시가 있습니다. 페이지에 그 뜻은 설명돼 있지 않습니다. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>WTA 공식 프로필이 확인해 주는 기본 정보는 왼손잡이, 키 1.65m입니다. 백핸드 형태와 경기 스타일을 설명한 공식 자료는 이번에 확인하지 못했습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"한나래 그랜드슬램 최고 성적\" tabindex=\"0\"><table><caption>한나래 그랜드슬램 대회별 단식 최고 성적(WTA 기록 페이지, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>2020</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>출전 기록 없음</td><td>-</td></tr><tr><th scope=\"row\">윔블던</th><td>출전 기록 없음</td><td>-</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>2023</td></tr></tbody></table></div><p>표의 라운드 표기는 WTA 기록 페이지의 표기(R128=1회전, R64=2회전, R32=3회전, R16=4회전)를 한국어로 옮긴 것입니다.</p><p>근거 자료: <a href=\"https://www.wtatennis.com/players/315159/na-lae-han\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/players/315159/na-lae-han/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 페이지</a>.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월.</strong> 2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/315159/na-lae-han\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에는 현재 단식 순위가 표시되지 않습니다. 은퇴 발표는 공식 자료에서 확인하지 못했습니다. 최근 출전 대회는 프로필의 경기 기록 탭에서 확인하세요.</p>","faq":[{"question":"한나래는 오른손잡이인가요, 왼손잡이인가요?","answer":"WTA 공식 프로필에는 왼손잡이(Left-Handed)로 나와 있습니다."},{"question":"그랜드슬램 단식 본선에 나간 적이 있나요?","answer":"네. WTA 기록 페이지 기준 2020년 호주오픈과 2023년 US오픈 단식 본선 1회전에 출전했습니다."},{"question":"WTA 투어 우승 기록이 있나요?","answer":"공식 프로필 경력 하이라이트에 2018년 서울 대회 복식 우승이 있습니다. 단식 투어 우승은 프로필에 없습니다."}]},
   },
   "sujeong-jang": {
     name: "장수정",
@@ -3583,67 +3189,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "장수정은 한국 여자 테니스의 떠오르는 유망주로, ITF 서킷과 WTA 챌린저에서 활발히 활동하며 세계 무대 진출을 준비하고 있는 기대주입니다.",
-    detailedProfile: {
-      oneLineSummary: "한국 여자 테니스의 미래를 이끌 차세대 유망주.",
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🌸 한국 여자 테니스의 새로운 희망</div>
-                    <p>ITF 서킷에서 꾸준한 성적을 올리며 WTA 투어 진입을 노리고 있습니다. 공격적이고 현대적인 테니스를 구사하며, 한국 여자 테니스의 새로운 가능성을 보여주고 있습니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"현대적 공격 테니스 (The Modern Attacker)"</strong></p>
-                <p>빠른 스윙 스피드와 적극적인 코트 장악력이 특징입니다. 한국 여자 선수 중에서도 공격적인 스타일로 차별화되며, 포핸드의 파워와 각도가 주무기입니다.</p>
-            `,
-      hexagonStats: [
-        {
-          name: "포핸드 (Forehand)",
-          score: 8,
-          description: "공격적이고 각도 있는 포핸드가 주무기.",
-        },
-        {
-          name: "체력 (Stamina)",
-          score: 8,
-          description: "젊은 에너지로 긴 경기에도 강함.",
-        },
-        {
-          name: "스피드 (Speed)",
-          score: 7.5,
-          description: "빠른 발로 넓은 코트 커버리지.",
-        },
-        {
-          name: "백핸드 (Backhand)",
-          score: 7.5,
-          description: "성장 중인 안정적 백핸드.",
-        },
-        {
-          name: "서브 (Serve)",
-          score: 7,
-          description: "꾸준히 발전 중인 서브.",
-        },
-        {
-          name: "멘탈 (Mental)",
-          score: 7,
-          description: "경험과 함께 성장할 멘탈.",
-        },
-      ],
-      growthStory: `
-                <p>어린 시절부터 테니스에 두각을 나타내며 한국 주니어 대회를 석권했습니다.</p>
-                <p>ITF 서킷을 중심으로 국제 경험을 쌓으며, WTA 본무대를 향해 한 걸음씩 나아가고 있습니다.</p>
-            `,
-      recentForm: `
-                <p><strong>"ITF에서 WTA로, 성장의 계단"</strong></p>
-                <p>ITF 대회에서 우승 경험을 쌓으며 WTA 투어 진입을 위한 랭킹을 올리고 있습니다.</p>
-            `,
-      faq: [
-        {
-          question: "장수정 선수의 목표는?",
-          answer:
-            "WTA 본투어 안착과 그랜드슬램 예선 돌파가 단기 목표이며, 한국 여자 테니스를 세계에 알리는 것이 꿈입니다.",
-        },
-      ],
-    },
+      "한국의 WTA 선수입니다. 1995년 3월 13일생 오른손잡이로, 2009년 ITF 서킷에서 데뷔했고 2014~2017년 페드컵 대표를 지냈습니다. 2022년 호주오픈 본선에 출전했고 바스타드 WTA 125에서 우승했으며, 같은 해 7월 커리어 최고 114위에 올랐습니다.",
+    detailedProfile: {"oneLineSummary":"2022년 커리어 최고 114위, 2022 바스타드 WTA 125 단식 우승, 2022 호주오픈 본선에 오른 한국 선수.","whyNotable":"<p>장수정(Su Jeong Jang)은 한국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/317065/su-jeong-jang\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1995년 3월 13일생, 오른손잡이입니다. 2009년 14세에 ITF 서킷에서 프로 데뷔했고, 2014~2017년 한국 페드컵 대표로 뛰었습니다.</p><ul><li>2022년 바스타드 WTA 125 대회 단식 우승.</li><li>커리어 최고 단식 순위 114위(공식 프로필의 2022년 경력 요약, 7월 11일).</li><li>2022년 호주오픈 단식 본선 1회전 출전(<a href=\"https://www.wtatennis.com/players/317065/-su-jeong-jang-/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 페이지</a>).</li><li>2017년 호놀룰루 WTA 125 준우승, 2013년 서울에서 첫 WTA 본선 출전 8강.</li></ul><p>2026년 12월 확인한 공식 프로필에는 현재 단식 순위가 뚜렷하게 표시되지 않고(복식 순위만 표시), 사진 옆에 ‘Inactive’ 표시가 있습니다. 페이지에 그 뜻은 설명돼 있지 않습니다. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>WTA 공식 프로필이 확인해 주는 기본 정보는 오른손잡이라는 점입니다. 키와 백핸드 형태, 경기 스타일을 설명한 공식 자료는 이번에 확인하지 못했습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"장수정 연도별 주요 기록\" tabindex=\"0\"><table><caption>장수정 연도별 주요 기록(WTA 공식 프로필, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2013년</th><td>서울에서 첫 WTA 본선, 8강</td></tr><tr><th scope=\"row\">2014년</th><td>첫 ITF 단식 우승(솔즈베리, 밀두라, 가루이자와)</td></tr><tr><th scope=\"row\">2015년</th><td>처음 200위 안 진입</td></tr><tr><th scope=\"row\">2017년</th><td>정저우 8강, 호놀룰루 WTA 125 준우승</td></tr><tr><th scope=\"row\">2018년</th><td>뉴포트비치 WTA 125 8강</td></tr><tr><th scope=\"row\">2022년</th><td>호주오픈 본선 1회전, 바스타드 WTA 125 우승, 커리어 최고 114위(7월 11일)</td></tr><tr><th scope=\"row\">2023년</th><td>후아힌·서울 16강</td></tr></tbody></table></div><div class=\"table-wrapper\" role=\"region\" aria-label=\"장수정 그랜드슬램 최고 성적\" tabindex=\"0\"><table><caption>장수정 그랜드슬램 대회별 단식 최고 성적(WTA 기록 페이지, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>2022</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>출전 기록 없음</td><td>-</td></tr><tr><th scope=\"row\">윔블던</th><td>출전 기록 없음</td><td>-</td></tr><tr><th scope=\"row\">US오픈</th><td>출전 기록 없음</td><td>-</td></tr></tbody></table></div><p>표의 라운드 표기는 WTA 기록 페이지의 표기(R128=1회전, R64=2회전, R32=3회전, R16=4회전)를 한국어로 옮긴 것입니다.</p><p>근거 자료: <a href=\"https://www.wtatennis.com/players/317065/su-jeong-jang\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/players/317065/-su-jeong-jang-/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 페이지</a>.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월.</strong> 2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/317065/su-jeong-jang\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에는 현재 단식 순위가 뚜렷하게 표시되지 않습니다. 은퇴 발표는 공식 자료에서 확인하지 못했습니다. 최근 출전 대회는 프로필의 경기 기록 탭에서 확인하세요.</p>","faq":[{"question":"장수정의 커리어 최고 순위는 몇 위인가요?","answer":"WTA 공식 프로필의 2022년 경력 요약에 따르면 7월 11일 단식 114위가 최고입니다."},{"question":"WTA 대회 우승 기록이 있나요?","answer":"2022년 바스타드 WTA 125 대회에서 단식 우승했습니다. WTA 투어(250 이상) 단식 우승은 프로필에 없습니다."},{"question":"그랜드슬램 본선에 나간 적이 있나요?","answer":"WTA 기록 페이지 기준 2022년 호주오픈 단식 본선 1회전에 출전했습니다."}]},
   },
   "emma-raducanu": {
     name: "엠마 라두카누",
@@ -4442,77 +3989,12 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     nameEn: "Viktoriya Tomova",
     country: "불가리아",
     countryFlag: "🇧🇬",
-    image: "/images/players/viktoriya-tomova.svg",
+    image: "/images/players/placeholder-tennis-player.svg",
     gender: "female",
     plays: "Right-handed",
     backhand: "Two-handed",
-    longBio: "불가리아의 끈질긴 투사",
-    detailedProfile: {
-      oneLineSummary: "불가리아의 끈질긴 투사",
-      whyNotable: `<p>Viktoriya Tomova(빅토리야 토모바) 선수는 불가리아 출신의 프로 테니스 선수로, 강한 정신력과 수비적 플레이이 특징입니다.</p>
-        <div class="highlight-box">
-          <div class="highlight-box-title">🎾 주목 포인트</div>
-          <p>불가리아의 끈질긴 투사. WTA 투어에서 꾸준한 성장세를 보이며 팬들의 기대를 모으고 있습니다.</p>
-        </div>`,
-      playStyle: `<p>빅토리야 토모바 선수의 플레이 스타일은 강한 정신력과 수비적 플레이입니다. 안정적인 오른손 스트로크를 기반으로 경기를 운영합니다. 투핸드 백핸드로 안정적인 수비와 공격을 병행합니다.</p>
-        <p><strong>시그니처 기술:</strong></p>
-        <ul>
-          <li><strong>스트로크:</strong> 강한 정신력과 수비적 플레이</li>
-          <li><strong>서브:</strong> 경기 흐름을 주도하는 서비스 게임</li>
-          <li><strong>전술:</strong> 상황에 맞는 유연한 경기 운영</li>
-        </ul>`,
-      hexagonStats: [
-        {
-          name: "서브력",
-          score: 6,
-          description: "서비스 게임의 안정성과 파괴력",
-        },
-        { name: "리턴력", score: 8, description: "상대 서브에 대한 대응 능력" },
-        {
-          name: "스트로크",
-          score: 7,
-          description: "베이스라인에서의 스트로크 능력",
-        },
-        {
-          name: "네트플레이",
-          score: 7,
-          description: "네트 앞에서의 터치와 판단력",
-        },
-        { name: "체력/멘탈", score: 8, description: "체력과 정신력의 조화" },
-        {
-          name: "경기운영",
-          score: 6,
-          description: "전술적 판단과 경기 흐름 제어",
-        },
-      ],
-      growthStory: `<p>빅토리야 토모바(Viktoriya Tomova) 선수는 불가리아에서 태어나 어린 시절부터 테니스에 재능을 보였습니다. 주니어 시절부터 국제 대회에서 두각을 나타내며 프로 전향 후에도 꾸준한 성장세를 이어가고 있습니다.</p>
-        <p>WTA 투어에서 경험을 쌓으며 자신만의 플레이 스타일을 확립해 나가고 있으며, 앞으로의 성장이 기대되는 선수입니다.</p>`,
-      signatureMatch: {
-        title: "Viktoriya Tomova의 커리어 베스트 매치",
-        date: "2025",
-        description:
-          "투어 대회에서 상위 랭커를 꺾으며 잠재력을 증명한 경기. 강한 정신력과 수비적 플레이을 유감없이 발휘하며 승리를 거머쥐었습니다.",
-      },
-      fanAppeal: `<div class="highlight-box">
-        <div class="highlight-box-title">💫 팬 어필 포인트</div>
-        <p>빅토리야 토모바 선수는 코트 위에서의 강한 정신력과 수비적 플레이뿐만 아니라, 코트 밖에서의 겸손하고 성실한 모습으로 팬들의 사랑을 받고 있습니다.</p>
-      </div>`,
-      recentForm: `<p>빅토리야 토모바 선수는 최근 시즌에서 꾸준한 경기력을 보여주고 있습니다. WTA 투어 대회에서 안정적인 성적을 거두며 랭킹 상승을 노리고 있습니다. 특히 강한 정신력과 수비적 플레이이 더욱 발전하면서 향후 더 큰 무대에서의 활약이 기대됩니다.</p>`,
-      faq: [
-        {
-          question: "빅토리야 토모바의 국적은?",
-          answer: "불가리아 출신의 프로 테니스 선수입니다.",
-        },
-        {
-          question: "빅토리야 토모바의 플레이 스타일은?",
-          answer: "강한 정신력과 수비적 플레이이 특징인 WTA 투어 선수입니다.",
-        },
-        {
-          question: "빅토리야 토모바의 주손은?",
-          answer: "오른손잡이이며, 투핸드 백핸드를 사용합니다.",
-        },
-      ],
-    },
+    longBio: "불가리아의 WTA 선수 빅토리야 토모바(Viktoriya Tomova, WTA 표기 Viktoria Tomova-Traycheva). 1995년 2월 25일 소피아 출생, 키 1.70m, 오른손잡이. 2023 WTA 125 시카고 우승, 커리어 최고 46위(2024년 7월 29일), 2024년 바트홈부르크·라바트 4강(WTA 공식 프로필 기준).",
+    detailedProfile: {"oneLineSummary":"2023 WTA 125 시카고 우승과 2024년 커리어 최고 46위를 기록한 불가리아 선수 빅토리야 토모바의 프로필입니다.","whyNotable":"<p>빅토리야 토모바(Viktoriya Tomova)는 불가리아의 WTA 선수입니다. WTA 공식 프로필에는 현재 'Viktoria Tomova-Traycheva'라는 이름으로 올라 있습니다. <a href=\"https://www.wtatennis.com/players/317584/viktoriya-tomova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 1995년 2월 25일 불가리아 소피아에서 태어났고, 키는 1.70m, 오른손잡이입니다.</p><p>프로필에 정리된 주요 기록은 다음과 같습니다.</p><ul><li>WTA 125 단식 우승: 2023년 시카고(결승 상대 류). 준우승: 2022년 부다페스트, 2024년 발렌시아(모두 WTA 125).</li><li>WTA 투어 4강: 2021년 보고타(지단셰크에게 패배)·베오그라드(럭키 루저, 그해 우승자 바도사에게 패배), 2024년 바트홈부르크·라바트.</li><li>2022년 이스트본 8강(럭키 루저로 본선 진출, 조르지에게 패배).</li><li>2024년 처음으로 시즌을 톱50 안에서 마감.</li></ul><p>프로필은 커리어 최고 단식 순위를 46위(2024년 7월 29일)로 적고 있습니다. WTA 투어 단식 우승은 없습니다.</p>","playStyle":"<p>WTA 공식 프로필이 확인해 주는 경기 관련 정보는 오른손잡이라는 점과, 본인이 좋아하는 코트로 하드코트를 꼽았다는 점입니다. 백핸드 형태는 공식 프로필에 적혀 있지 않습니다.</p><p>WTA 공식 프로필에 걸린 하이라이트 영상 제목 두 개가 드롭샷을 언급합니다. 2026년 찰스턴 1회전 영상 제목은 'brings out the drop shots(드롭샷을 꺼내 들었다)'로 브래디전 승리를 표현했고, 아테네 하이라이트 영상 제목에도 'drop shot'이라는 말이 들어 있습니다. 영상 제목의 표현이고 기술을 평가한 자료는 아닙니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>긴 랠리 중 드롭샷이 나오는 위치와 점수 상황을 기록해 보세요.</li><li>럭키 루저로 본선에 들어간 대회에서 4강(2021 베오그라드)과 8강(2022 이스트본)까지 간 기록이 있습니다. 예선 탈락 뒤 결원으로 본선에 오르는 경우도 대진표에서 확인해 보세요.</li></ul>","growthStory":"<h3>그랜드슬램 단식 최고 성적</h3><table><caption>빅토리야 토모바 그랜드슬램 단식 최고 성적 (WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전(64강)</td><td>2024년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전(64강)</td><td>2024년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전(64강)</td><td>2018·2022·2023·2025년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전(128강)</td><td>2020·2021·2023·2024년</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/317584/viktoriya-tomova/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a></p><h3>연도별 주요 기록</h3><table><caption>빅토리야 토모바 연도별 주요 기록 (WTA 공식 프로필, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2017년</th><td>그슈타트에서 WTA 본선 데뷔, 바스타드에서 첫 톱50 상대 승리</td></tr><tr><th scope=\"row\">2018년</th><td>호주오픈에서 그랜드슬램 본선 데뷔, 윔블던 예선 통과 후 그랜드슬램 본선 첫 승</td></tr><tr><th scope=\"row\">2021년</th><td>보고타(지단셰크에게 패배)·베오그라드(럭키 루저, 우승자 바도사에게 패배)에서 첫 WTA 4강 2회</td></tr><tr><th scope=\"row\">2022년</th><td>이스트본 8강(럭키 루저, 조르지에게 패배), WTA 125 부다페스트 준우승, 8월 8일 처음 톱100 진입</td></tr><tr><th scope=\"row\">2023년</th><td>WTA 125 시카고 우승(결승 상대 류), 윔블던 2회전(불터에게 패배)</td></tr><tr><th scope=\"row\">2024년</th><td>바트홈부르크·라바트 4강, 호바트·서울 8강, WTA 125 발렌시아 준우승, 호주오픈·롤랑가로스 첫 2회전, 7월 29일 커리어 최고 46위</td></tr><tr><th scope=\"row\">2025년</th><td>클루지나포카(시냐코바에게 패배)·함부르크(우승자 부아송에게 패배) 8강, WTA 125 바리 8강(파리사스 디아스에게 패배)</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/317584/viktoriya-tomova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>.</p>","signatureMatch":{"title":"2023 WTA 125 시카고 우승","date":"2023","description":"WTA 공식 프로필은 2023년 시카고에서 류를 꺾은 경기를 토모바의 첫 WTA 125 단식 우승으로 기록합니다. 프로필의 타이틀 목록에서 토모바의 WTA 125 이상 단식 우승은 이 대회 하나입니다.","sourceUrl":"https://www.wtatennis.com/players/317584/viktoriya-tomova"},"fanAppeal":"<p>2017년 투어 본선 데뷔 이후 2024년 커리어 최고 46위까지 순위를 꾸준히 올린 과정을 연도별 표로 따라가 보기 좋은 선수입니다(편집부 정리).</p>","recentForm":"<p><a href=\"https://www.wtatennis.com/players/317584/viktoriya-tomova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)의 연도별 소개는 2025년까지 있고 2026년 단락은 없습니다. 같은 페이지 뉴스 목록에는 2026년 찰스턴에서 브래디를 이긴 뒤 칼린스카야에게 진 경기, 슈투트가르트에서 지게문트에게 진 경기, 아테네에서 크레이치코바에게 진 경기 등이 올라 있습니다.</p><p>프로필에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 설명되어 있지 않고, 은퇴에 대한 공식 발표는 확인되지 않았습니다. 순위와 출전 상태는 WTA 공식 프로필에서 다시 확인하세요.</p>","faq":[{"question":"토모바의 그랜드슬램 최고 성적은?","answer":"WTA 공식 기록 페이지 기준 2회전(64강)입니다. 호주오픈과 롤랑가로스는 2024년, 윔블던은 2018·2022·2023·2025년에 2회전까지 갔고, US오픈은 1회전이 최고 성적입니다."},{"question":"토모바의 커리어 최고 순위는?","answer":"WTA 공식 프로필 기준 46위로, 2024년 7월 29일에 도달했습니다."},{"question":"Viktoria Tomova-Traycheva는 같은 선수인가요?","answer":"네. WTA 공식 프로필은 빅토리야 토모바를 현재 Viktoria Tomova-Traycheva라는 이름으로 표기하고 있습니다."}]},
   },
   "arantxa-rus": {
     name: "아란차 루스",
