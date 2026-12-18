@@ -1,0 +1,503 @@
+{
+ "author": "Risky batch 23 WTA author A (executor)",
+ "createdAt": "2026-12-18T20:10:00+09:00",
+ "items": [
+  {
+   "route": "/players/arantxa-rus",
+   "readerQuestion": "아란차 루스는 어떤 기록을 가진 선수이고 지금도 뛰고 있나요?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "arantxa-rus",
+     "field": "image",
+     "newValue": "/images/players/placeholder-tennis-player.svg"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "arantxa-rus",
+     "field": "longBio",
+     "newValue": "네덜란드의 WTA 선수 아란차 루스(Arantxa Rus). 1990년 12월 13일 델프트 출생, 키 1.80m, 왼손잡이. 2023년 함부르크에서 WTA 투어 단식 첫 타이틀, 같은 해 WTA 125 라 비스발·콩트렉세빌 타이틀, 2023년 8월 커리어 최고 41위, 2012 롤랑가로스 4회전(WTA 공식 프로필·기록 페이지 기준)."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "arantxa-rus",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2023년 함부르크에서 WTA 투어 단식 첫 우승을 기록한 네덜란드의 왼손잡이 선수 아란차 루스입니다. WTA 공식 프로필 기준 커리어 최고는 41위(2023년 8월)입니다.",
+      "whyNotable": "<p>아란차 루스(Arantxa Rus)는 네덜란드의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/313349/arantxa-rus\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 1990년 12월 13일 네덜란드 델프트에서 태어났고, 키는 1.80m, 왼손잡이입니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p><ul><li>WTA 단식 우승 1회: 2023년 함부르크(결승 상대 노마 노하 아쿠게). 프로필 소개는 이 대회를 커리어 첫 단식 우승으로 적고 있습니다.</li><li>WTA 125 단식 우승 2회: 2023년 라 비스발(6월)·콩트렉세빌(7월). WTA 125 단식 결승 진출은 이 밖에 2017년 타이베이, 2021년 볼·베오그라드, 2024년 함부르크가 있습니다.</li><li>WTA 복식 우승 4회: 2017년 바스타드(르무안), 2020년 팔레르모·린츠(지단셰크), 2021년 리옹(쿠즈모바).</li><li>주니어: 2008년 호주오픈 여자 주니어 단식 우승.</li></ul><p>프로필의 커리어 최고(Career High) 칸은 41위이고, 소개 문장은 2023년 8월에 41위에 올라 처음 톱50에 들었다고 적습니다. 정확한 날짜는 프로필에 없습니다.</p>",
+      "playStyle": "<p>이 페이지는 루스의 기술에 점수를 매기지 않습니다. <a href=\"https://www.wtatennis.com/players/313349/arantxa-rus\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>이 확인해 주는 경기 관련 정보는 왼손잡이라는 점과, 좋아하는 샷으로 백핸드를 꼽았다는 소개 문장입니다. 백핸드를 한 손으로 치는지 두 손으로 치는지는 프로필에 적혀 있지 않습니다.</p><h3>경기 영상을 볼 때 확인할 점(편집부 정리)</h3><ul><li>왼손잡이 선수와 랠리할 때 상대 오른손잡이 선수의 백핸드 쪽으로 공이 몇 번 가는지 세어 보세요.</li><li>듀스 코트와 애드 코트에서 첫 공의 방향이 어떻게 달라지는지 기록해 보세요.</li></ul><p>동호회에서 왼손잡이 상대를 만날 때 같은 항목으로 기록해 두면 비교하기 좋습니다. 이는 기록 방법의 제안이며 루스의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"아란차 루스 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>아란차 루스 그랜드슬램 단식 최고 성적(WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전(64강)</td><td>2011·2020·2024년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4회전(16강)</td><td>2012년</td></tr><tr><th scope=\"row\">윔블던</th><td>3회전(32강)</td><td>2012년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전(64강)</td><td>2011·2024년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/313349/arantxa-rus/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a></p><h3>연도별 주요 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"아란차 루스 연도별 주요 기록\" tabindex=\"0\"><table><caption>아란차 루스 연도별 주요 기록(WTA 공식 프로필, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2008년</th><td>호주오픈 여자 주니어 단식 우승</td></tr><tr><th scope=\"row\">2012년</th><td>롤랑가로스 4회전(16강), 윔블던 3회전</td></tr><tr><th scope=\"row\">2017년</th><td>바스타드 복식 우승(르무안)</td></tr><tr><th scope=\"row\">2020년</th><td>팔레르모·린츠 복식 우승(지단셰크)</td></tr><tr><th scope=\"row\">2021년</th><td>리옹 복식 우승(쿠즈모바), WTA 125 볼·베오그라드 단식 결승 진출</td></tr><tr><th scope=\"row\">2023년</th><td>함부르크 단식 우승(아쿠게), WTA 125 라 비스발·콩트렉세빌 단식 우승, 8월 커리어 최고 41위</td></tr><tr><th scope=\"row\">2024년</th><td>호바트·클루지나포카·루앙·클리블랜드·주장 8강, WTA 125 함부르크 단식 결승 진출</td></tr><tr><th scope=\"row\">2025년</th><td>롤랑가로스 2회전(타우손에게 패배), 함부르크 복식 결승 진출(본다르), WTA 125 몽트뢰 복식 결승 진출(토도니)</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/313349/arantxa-rus\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>.</p>",
+      "signatureMatch": {
+       "title": "2023 함부르크 단식 결승 vs 노마 노하 아쿠게",
+       "date": "2023년",
+       "description": "WTA 공식 프로필은 2023년 함부르크에서 아쿠게를 꺾은 경기를 루스의 커리어 첫 WTA 단식 우승으로 기록합니다. 결승 점수는 이 페이지에 적지 않았습니다. 영상을 볼 때는 왼손잡이 루스의 첫 공이 상대 백핸드 쪽으로 간 포인트를 직접 세어 보세요. 이 수치는 이 페이지가 계산한 값이 아니라 독자가 기록할 항목입니다.",
+       "sourceUrl": "https://www.wtatennis.com/players/313349/arantxa-rus"
+      },
+      "fanAppeal": "<p>2008년 호주오픈 주니어 우승부터 2023년 투어 첫 단식 우승까지 15년에 걸친 기록을 표로 따라가 보기 좋은 선수입니다(편집부 정리).</p><h3>아란차 루스 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"아란차 루스 경기 관전 기록표\" tabindex=\"0\"><table><caption>아란차 루스 경기 관전 기록표(편집부 정리, 빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기·날짜</th><td>WTA 공식 기록에서 대회, 라운드, 상대, 점수를 먼저 확인</td><td>“대회명 연도 라운드”</td></tr><tr><th scope=\"row\">랠리 길이</th><td>게임마다 4구 이하로 끝난 포인트 수</td><td>“1세트 5/10”</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>브레이크 포인트에서 먼저 주도권을 잡은 쪽</td><td>“선수 2, 상대 3”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다.</p><p>메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><ul><li><a href=\"https://www.wtatennis.com/players/313349/arantxa-rus\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에는 현재 단식 순위 254위가 표시되어 있고, 사진 옆에 'Inactive' 표시가 있습니다. 이 표시의 뜻은 페이지에 설명되어 있지 않으며, 은퇴에 대한 언급은 없습니다.</li><li>프로필의 연도별 소개는 2025년까지 있고 2026년 단락은 없습니다.</li><li><a href=\"https://www.wtatennis.com/tournaments/2042/hamburg/2026/draws\" target=\"_blank\" rel=\"noopener noreferrer\">2026 함부르크(WTA 250, 7월 20~26일) 공식 대진표</a>에는 루스가 4번 시드로 1회차에서 카지오노바를 6-4 6-0으로 이긴 기록이 있습니다. 프로필 뉴스 목록에는 함부르크 1회전에서 엘리나 아바네시안에게 진 경기 영상이 가장 최근 항목으로 올라 있습니다.</li></ul><p>순위와 출전 상태는 WTA 공식 프로필에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "아란차 루스의 WTA 단식 우승은 몇 번인가요?",
+        "answer": "WTA 공식 프로필 기준 1회로, 2023년 함부르크 대회입니다. 같은 해 WTA 125 대회에서도 라 비스발과 콩트렉세빌에서 2회 우승했습니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "WTA 공식 기록 페이지 기준 2012년 롤랑가로스 4회전(16강)이 가장 좋은 성적입니다. 윔블던은 2012년 3회전, 호주오픈과 US오픈은 2회전이 최고 성적입니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "WTA 공식 프로필의 커리어 최고 칸은 41위이며, 소개 문장은 2023년 8월에 41위에 올랐다고 적고 있습니다."
+       },
+       {
+        "question": "왼손잡이인가요?",
+        "answer": "네. WTA 공식 프로필은 왼손잡이(Left-handed)로 적고 있습니다. 백핸드 형태는 프로필에 적혀 있지 않습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "arantxa-rus",
+     "field": "title",
+     "newValue": "아란차 루스 프로필 | 2023 함부르크 우승·최고 41위·2012 롤랑가로스 16강"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "arantxa-rus",
+     "field": "description",
+     "newValue": "아란차 루스(Arantxa Rus) WTA 프로필. 2023 함부르크 단식 우승, WTA 125 2회 우승, 2023년 8월 커리어 최고 41위, 2012 롤랑가로스 4회전과 복식 4회 우승을 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "arantxa-rus",
+     "field": "aliases",
+     "newValue": [
+      "아란차 루스",
+      "루스",
+      "Arantxa Rus",
+      "Rus"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "arantxa-rus",
+     "field": "focus",
+     "newValue": "2023 함부르크 WTA 단식 우승, WTA 125 라 비스발·콩트렉세빌 우승, 커리어 최고 41위, 그랜드슬램 최고 성적(2012 롤랑가로스 4회전), 2026년 출전 기록"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/313349/arantxa-rus",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "1990년 12월 13일 델프트 출생, 키 1.80m, 왼손잡이",
+      "2023 함부르크 단식 우승(결승 아쿠게), 커리어 첫 단식 우승",
+      "WTA 125 단식 우승 2023 라 비스발·콩트렉세빌, WTA 125 단식 결승 2017 타이베이·2021 볼·베오그라드·2024 함부르크",
+      "복식 우승 2017 바스타드(르무안)·2020 팔레르모·린츠(지단셰크)·2021 리옹(쿠즈모바)",
+      "2008 호주오픈 주니어 단식 우승",
+      "커리어 최고 41위, 2023년 8월 41위·첫 톱50",
+      "2024년 호바트·클루지나포카·루앙·클리블랜드·주장 8강",
+      "2025 롤랑가로스 2회전(타우손), 함부르크 복식 결승(본다르), WTA 125 몽트뢰 복식 결승(토도니)",
+      "현재 단식 순위 254위, Inactive 표시, 2026년 소개 단락 없음, 좋아하는 샷 백핸드",
+      "뉴스 목록의 함부르크 1회전 아바네시안전 패배 영상"
+     ],
+     "limitations": "백핸드 형태(한손/두손) 미기재. 커리어 최고 순위의 정확한 날짜 없음(소개 문장에 2012년 8월 13일 61위라는 다른 문장도 있어 41위만 사용). 'Inactive'의 의미 설명 없음. 뉴스 날짜는 상대 날짜만 표시. 결승 점수 미기재."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/313349/arantxa-rus/record",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "호주오픈 최고 64강(2024·2020·2011), 롤랑가로스 16강(2012), 윔블던 32강(2012), US오픈 64강(2024·2011)"
+     ],
+     "limitations": "그랜드슬램별 상대·점수는 사용하지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/tournaments/2042/hamburg/2026/draws",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 함부르크(WTA 250, 7월 20~26일) 대진표에 루스 4번 시드, 1회차에서 카지오노바에게 6-4 6-0 승"
+     ],
+     "limitations": "대진표가 예선 구역 표기를 명확히 붙이지 않아 '1회차'로만 적음. 파케와의 다음 경기 결과와 본선 진출 여부는 적지 않음."
+    }
+   ],
+   "removedClaims": [
+    "'네덜란드의 왼손잡이 베테랑' 외 근거 없는 수식(꾸준한 성장세, 겸손하고 성실한 모습)",
+    "hexagonStats 수치 능력치 전체",
+    "플레이 스타일 단정(각도와 스핀으로 혼란, 투핸드 백핸드로 안정적인 수비와 공격)",
+    "출처 없는 '2025 커리어 베스트 매치'",
+    "FAQ의 '투핸드 백핸드를 사용합니다'"
+   ],
+   "notes": "female.ts 항목이 렌더링됨(정적 폴더·new-30·scheduled-20 없음). detailedProfile 전체 교체, hexagonStats 키는 넣지 않음. 저장된 backhand 'Two-handed'는 공식 출처로 확인도 반박도 못 해 그대로 둠(본문에는 미확인으로 표기). careerStatus는 'Inactive' 표시만 있고 공식 은퇴·휴식 발표가 없어 설정하지 않음. WTA 프로필 안에서 커리어 최고가 41위(Career High 칸·2023년 8월 문장)와 61위(2012년 8월 13일 문장)로 엇갈려 41위만 사용. US오픈 최고는 기록 페이지(64강) 기준. 프로필 ID는 313349 사용(201551 경로는 기록이 비어 있음). player-search-seo.ts에 항목이 없어 stub 생성 필요."
+  },
+  {
+   "route": "/players/brenda-fruhvirtova",
+   "readerQuestion": "브렌다 프루비르토바는 어떤 기록을 냈고 지금 어떤 상태인가요?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "brenda-fruhvirtova",
+     "field": "image",
+     "newValue": "/images/players/placeholder-tennis-player.svg"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "brenda-fruhvirtova",
+     "field": "longBio",
+     "newValue": "체코의 WTA 선수 브렌다 프루비르토바(Brenda Fruhvirtova). 2007년 4월 2일 프라하 출생, 오른손잡이. 2024년 호주오픈·윔블던 2회전, 2024년 7월 커리어 최고 87위. 언니 린다도 프로 선수(WTA 공식 프로필 기준)."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "brenda-fruhvirtova",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2024년 호주오픈·윔블던 2회전과 그해 7월 커리어 최고 87위를 기록한 체코 선수입니다. 브렌다 프루비르토바는 2007년 프라하에서 태어났습니다.",
+      "whyNotable": "<p>브렌다 프루비르토바(Brenda Fruhvirtova)는 체코의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/331545/x\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 2007년 4월 2일 체코 프라하에서 태어났고, 오른손잡이입니다. 키는 프로필에 적혀 있지 않습니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p><ul><li>2017년부터 프랑스 남부의 무라토글루 테니스 아카데미에서 훈련해 왔고, 언니 린다도 프로 선수입니다.</li><li>주니어 시절 ITF 주니어 랭킹 최고 4위까지 올랐습니다.</li><li>2022년 1월 튀니지 ITF 대회에서 프로 데뷔했고, 프로필은 그해 ITF 대회 8개를 휩쓸었다고 적습니다.</li><li>2024년 호주오픈과 윔블던에서 2회전에 올라 그랜드슬램 최고 성적을 냈고, 같은 해 7월 커리어 최고 87위에 올랐습니다.</li></ul><p>WTA 투어 단식 타이틀은 없습니다.</p>",
+      "playStyle": "<p>이 페이지는 프루비르토바의 기술에 점수를 매기지 않습니다. <a href=\"https://www.wtatennis.com/players/331545/x\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>이 확인해 주는 경기 관련 정보는 오른손잡이라는 점뿐이며, 백핸드 형태는 적혀 있지 않습니다.</p><h3>경기 영상을 볼 때 확인할 점(편집부 정리)</h3><ul><li>2024년 그랜드슬램 2회전 경기 영상에서 첫 세트와 마지막 세트의 실수 수를 비교해 보세요.</li><li>세트를 먼저 내준 뒤 다음 세트 첫 게임을 어떻게 시작하는지 기록해 보세요. WTA 프로필 뉴스 목록에는 로마에서 첫 세트를 내준 뒤 타운센드를 이긴 경기 기사가 있습니다.</li></ul>",
+      "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"브렌다 프루비르토바 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>브렌다 프루비르토바 그랜드슬램 단식 최고 성적(WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전(64강)</td><td>2024년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전(128강)</td><td>2023년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전(64강)</td><td>2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전(128강)</td><td>2024년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/331545/brenda-fruhvirtova/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a>. 같은 페이지는 WTA 125 최고 성적을 2024년 8강으로 적고 있습니다.</p><h3>연도별 주요 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"브렌다 프루비르토바 연도별 주요 기록\" tabindex=\"0\"><table><caption>브렌다 프루비르토바 연도별 주요 기록(WTA 공식 프로필, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2007년</th><td>4월 2일 체코 프라하 출생</td></tr><tr><th scope=\"row\">2017년</th><td>무라토글루 테니스 아카데미에서 훈련 시작</td></tr><tr><th scope=\"row\">2022년</th><td>1월 튀니지 ITF 대회에서 프로 데뷔, 프로필 기준 ITF 대회 8개 우승</td></tr><tr><th scope=\"row\">2023년</th><td>호주오픈(예선 통과)에서 그랜드슬램 본선 데뷔 1회전, 롤랑가로스(예선 통과) 1회전</td></tr><tr><th scope=\"row\">2024년</th><td>호주오픈 2회전(그해 우승자 사발렌카에게 패배), 윔블던 2회전(바도사에게 패배), 7월 커리어 최고 87위</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/331545/x\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>.</p>",
+      "signatureMatch": {
+       "title": "2024 호주오픈 2회전 vs 아리나 사발렌카",
+       "date": "2024년",
+       "description": "WTA 공식 프로필은 2024년 호주오픈 2회전을 프루비르토바의 그랜드슬램 최고 성적으로 적고, 그 경기에서 그해 우승자 사발렌카에게 졌다고 기록합니다. 점수는 이 페이지에 적지 않았습니다. 영상을 볼 때는 랠리가 길어진 포인트에서 누가 먼저 방향을 바꿨는지 직접 세어 보세요. 이 수치는 이 페이지가 계산한 값이 아니라 독자가 기록할 항목입니다.",
+       "sourceUrl": "https://www.wtatennis.com/players/331545/x"
+      },
+      "fanAppeal": "<p>함께 볼 선수 프로필: <a href=\"/players/aryna-sabalenka\">아리나 사발렌카</a>(2024 호주오픈 2회전 상대), <a href=\"/players/paula-badosa\">파울라 바도사</a>(2024 윔블던 2회전 상대).</p><h3>브렌다 프루비르토바 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"브렌다 프루비르토바 경기 관전 기록표\" tabindex=\"0\"><table><caption>브렌다 프루비르토바 경기 관전 기록표(편집부 정리, 빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기·날짜</th><td>WTA 공식 기록에서 대회, 라운드, 상대, 점수를 먼저 확인</td><td>“대회명 연도 라운드”</td></tr><tr><th scope=\"row\">랠리 길이</th><td>게임마다 4구 이하로 끝난 포인트 수</td><td>“1세트 5/10”</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>브레이크 포인트에서 먼저 주도권을 잡은 쪽</td><td>“선수 2, 상대 3”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다.</p><p>메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><ul><li><a href=\"https://www.wtatennis.com/players/331545/x\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에는 현재 단식 순위 1308위가 표시되어 있고, 사진 옆에 'Inactive' 표시가 있습니다. 이 표시의 뜻은 페이지에 설명되어 있지 않으며, 은퇴에 대한 언급은 없습니다.</li><li>프로필의 연도별 소개는 2024년까지 있고, 2025년과 2026년 단락은 없습니다.</li></ul><p>순위와 출전 상태는 WTA 공식 프로필에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "브렌다 프루비르토바의 그랜드슬램 최고 성적은?",
+        "answer": "WTA 공식 기록 페이지 기준 2회전(64강)입니다. 2024년 호주오픈과 윔블던에서 2회전에 올랐고, 롤랑가로스와 US오픈은 1회전이 최고 성적입니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "WTA 공식 프로필 기준 87위이며, 소개 문장은 2024년 7월에 도달했다고 적고 있습니다."
+       },
+       {
+        "question": "린다 프루비르토바와는 어떤 관계인가요?",
+        "answer": "WTA 공식 프로필은 언니 린다도 프로 테니스 선수라고 적고 있습니다."
+       },
+       {
+        "question": "몇 년생인가요?",
+        "answer": "WTA 공식 프로필 기준 2007년 4월 2일 체코 프라하에서 태어났습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "brenda-fruhvirtova",
+     "field": "title",
+     "newValue": "브렌다 프루비르토바 프로필 | 2024 호주오픈·윔블던 2회전·최고 87위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "brenda-fruhvirtova",
+     "field": "description",
+     "newValue": "브렌다 프루비르토바(Brenda Fruhvirtova) WTA 프로필. 2007년생 체코 선수의 2024 호주오픈·윔블던 2회전, 2024년 7월 커리어 최고 87위, 그랜드슬램별 최고 성적을 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "brenda-fruhvirtova",
+     "field": "aliases",
+     "newValue": [
+      "브렌다 프루비르토바",
+      "브렌다 프루흐비르토바",
+      "프루비르토바",
+      "Brenda Fruhvirtova",
+      "Brenda Fruhvirtová",
+      "Fruhvirtova"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "brenda-fruhvirtova",
+     "field": "focus",
+     "newValue": "2024 호주오픈·윔블던 2회전, 2024년 7월 커리어 최고 87위, 그랜드슬램별 최고 성적, 2022년 프로 데뷔, 현재 WTA 프로필 상태"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/331545/x",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2007년 4월 2일 프라하 출생, 오른손잡이, 키 미기재",
+      "2017년부터 무라토글루 테니스 아카데미에서 훈련, 언니 린다도 프로 선수",
+      "ITF 주니어 랭킹 최고 4위",
+      "2022년 1월 튀니지에서 프로 데뷔, ITF 대회 8개",
+      "2023 호주오픈 예선 통과 본선 데뷔 1회전, 롤랑가로스 예선 통과 1회전",
+      "2024 호주오픈 2회전(우승자 사발렌카에게 패배), 윔블던 2회전(바도사에게 패배)",
+      "2024년 7월 커리어 최고 87위",
+      "현재 단식 순위 1308위, Inactive 표시, 2025·2026 소개 단락 없음",
+      "뉴스 목록: 로마에서 첫 세트를 내준 뒤 타운센드를 이긴 경기 기사"
+     ],
+     "limitations": "정적 확인 시 경로 /players/331545/x 로 열림(같은 선수 ID). 백핸드 형태·키 미기재. 'Inactive' 의미 설명 없음. 커리어 최고의 정확한 날짜(일) 없음. 뉴스 날짜는 상대 표시."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/331545/brenda-fruhvirtova/record",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "호주오픈 64강(2024), 롤랑가로스 128강(2023), 윔블던 64강(2024), US오픈 128강(2024)",
+      "WTA 125 최고 성적 2024년 8강",
+      "단식 타이틀 0"
+     ],
+     "limitations": "경기별 점수는 사용하지 않음."
+    }
+   ],
+   "removedClaims": [
+    "'체코의 10대 천재 소녀' 수식",
+    "빠른 볼 스피드와 정확도 등 근거 없는 스타일 묘사",
+    "hexagonStats 수치 능력치 전체",
+    "출처 없는 '2025 커리어 베스트 매치'(상위 랭커 격파)",
+    "'최근 시즌 꾸준한 경기력' 등 근거 없는 최근 성적 서술",
+    "FAQ의 '투핸드 백핸드를 사용합니다'"
+   ],
+   "notes": "female.ts 항목이 렌더링됨. detailedProfile 전체 교체, hexagonStats 키 없음. 저장된 backhand 'Two-handed'는 공식 출처에서 확인·반박 불가로 그대로 둠(본문에 미확인 표기). 'Inactive' 표시만 있어 careerStatus는 설정하지 않음. 언니 린다 프루비르토바의 선수 페이지(/players/linda-fruhvirtova)는 저장소에 없어 링크하지 않음. 프로필 ID 331545 사용(259104 경로 기록 페이지는 비어 있음). player-search-seo.ts stub 생성 필요."
+  },
+  {
+   "route": "/players/emina-bektas",
+   "readerQuestion": "에미나 벡타스는 어떤 기록을 가진 선수이고 지금 어떤 상태인가요?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "emina-bektas",
+     "field": "image",
+     "newValue": "/images/players/placeholder-tennis-player.svg"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "emina-bektas",
+     "field": "longBio",
+     "newValue": "미국의 WTA 선수 에미나 벡타스(Emina Bektas). 1993년 3월 30일생, 오른손잡이. 2023년 WTA 125 탐피코 타이틀, 서울 4강, 첫 톱100 진입, 커리어 최고 단식 82위, 2022년 보고타 복식 결승 진출(WTA 공식 프로필 기준)."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "emina-bektas",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2023년 WTA 125 탐피코 타이틀을 따고 처음 톱100에 든 미국 선수 에미나 벡타스입니다. WTA 공식 프로필 기준 커리어 최고는 82위입니다.",
+      "whyNotable": "<p>에미나 벡타스(Emina Bektas)는 미국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/316464/emina-bektas\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 1993년 3월 30일생이고, 오른손잡이입니다. 키와 출생지는 프로필에 적혀 있지 않습니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p><ul><li>WTA 125 단식 타이틀: 2023년 탐피코. 같은 페이지 뉴스 목록의 기사 제목은 결승 상대를 칼린스카야로 적고 있습니다.</li><li>2023년 서울 대회 4강(<a href=\"/players/yue-yuan\">위안 위에</a>에게 패배), 스헤르토헨보스 8강(<a href=\"/players/ekaterina-alexandrova\">예카테리나 알렉산드로바</a>에게 패배). 프로필은 이해에 처음 톱100에 들었다고 적습니다.</li><li>복식: 2022년 보고타 결승 진출(무어), 복식 최고 78위(2022년 7월 11일).</li></ul><p>프로필의 커리어 최고 단식 순위는 82위이며, 날짜는 적혀 있지 않습니다. WTA 투어 단식 타이틀은 없습니다. 프로필 뉴스 목록에는 'Bektas' rise from Michigan tennis standout to Top 100 debut on tour'라는 제목의 기사가 있습니다.</p>",
+      "playStyle": "<p>이 페이지는 벡타스의 기술에 점수를 매기지 않습니다. <a href=\"https://www.wtatennis.com/players/316464/emina-bektas\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>이 확인해 주는 경기 관련 정보는 오른손잡이라는 점뿐이며, 백핸드 형태는 적혀 있지 않습니다.</p><h3>경기 영상을 볼 때 확인할 점(편집부 정리)</h3><ul><li>2023년 탐피코 결승이나 서울 4강 하이라이트에서 첫 공 이후 3구 안에 끝난 포인트 수를 세어 보세요.</li><li>매치 포인트나 브레이크 포인트에서 랠리 길이가 평소와 달라지는지 기록해 보세요.</li></ul><p>이는 기록 방법의 제안이며 벡타스의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"에미나 벡타스 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>에미나 벡타스 그랜드슬램 단식 최고 성적(WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전(128강)</td><td>2022·2024년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전(128강)</td><td>2024년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전(128강)</td><td>2022·2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>본선 출전 기록 없음</td><td>-</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/316464/-/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a>.</p><h3>연도별 주요 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"에미나 벡타스 연도별 주요 기록\" tabindex=\"0\"><table><caption>에미나 벡타스 연도별 주요 기록(WTA 공식 프로필, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2012~2013년</th><td>2012년 에번즈빌 ITF 1만 달러 대회에서 프로 데뷔, 2013년 같은 대회에서 첫 ITF 우승</td></tr><tr><th scope=\"row\">2017년</th><td>앨버커키 ITF 8만 달러 대회 우승, 후아힌에서 예선 통과로 첫 WTA 투어 본선</td></tr><tr><th scope=\"row\">2021년</th><td>클리블랜드(리네트에게 패배)·새너제이(가르시아에게 패배) 본선 1회전</td></tr><tr><th scope=\"row\">2022년</th><td>호주오픈·윔블던 그랜드슬램 본선 데뷔, 보고타 복식 결승 진출(무어), 7월 11일 복식 최고 78위</td></tr><tr><th scope=\"row\">2023년</th><td>WTA 125 탐피코 우승, 서울 4강(위안 위에), 스헤르토헨보스 8강(알렉산드로바), 첫 톱100 진입</td></tr><tr><th scope=\"row\">2024년</th><td>호주오픈·롤랑가로스·윔블던 본선 1회전, 스헤르토헨보스 16강, WTA 125 과달라하라 8강</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/316464/emina-bektas\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>.</p>",
+      "signatureMatch": {
+       "title": "2023 WTA 125 탐피코 결승",
+       "date": "2023년",
+       "description": "WTA 공식 프로필은 2023년 탐피코를 벡타스의 WTA 125 단식 타이틀로 기록하고, 같은 해 처음 톱100에 들었다고 적습니다. 프로필 뉴스 목록의 기사 제목은 결승 상대를 칼린스카야로 적고 있습니다. 결승 점수는 이 페이지에 적지 않았습니다. 영상을 볼 때는 세트별로 먼저 브레이크한 쪽을 직접 기록해 보세요. 독자가 기록할 항목이며 이 페이지가 계산한 값이 아닙니다.",
+       "sourceUrl": "https://www.wtatennis.com/players/316464/emina-bektas"
+      },
+      "fanAppeal": "<p>함께 볼 선수 프로필: <a href=\"/players/yue-yuan\">위안 위에</a>(2023 서울 4강 상대), <a href=\"/players/ekaterina-alexandrova\">예카테리나 알렉산드로바</a>(2023 스헤르토헨보스 8강 상대), <a href=\"/players/anna-kalinskaya\">안나 칼린스카야</a>(2023 탐피코 결승 상대, WTA 기사 제목 기준).</p><h3>에미나 벡타스 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"에미나 벡타스 경기 관전 기록표\" tabindex=\"0\"><table><caption>에미나 벡타스 경기 관전 기록표(편집부 정리, 빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기·날짜</th><td>WTA 공식 기록에서 대회, 라운드, 상대, 점수를 먼저 확인</td><td>“대회명 연도 라운드”</td></tr><tr><th scope=\"row\">랠리 길이</th><td>게임마다 4구 이하로 끝난 포인트 수</td><td>“1세트 5/10”</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>브레이크 포인트에서 먼저 주도권을 잡은 쪽</td><td>“선수 2, 상대 3”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다.</p><p>메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><ul><li><a href=\"https://www.wtatennis.com/players/316464/emina-bektas\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에는 현재 단식 순위가 표시되어 있지 않고, 'Inactive' 표시가 있습니다. 이 표시의 뜻은 페이지에 설명되어 있지 않으며, 은퇴에 대한 언급은 없습니다.</li><li>프로필의 연도별 소개는 2024년까지 있고(스헤르토헨보스 16강, WTA 125 과달라하라 8강), 2025년과 2026년 단락은 없습니다.</li></ul><p>순위와 출전 상태는 WTA 공식 프로필에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "에미나 벡타스의 커리어 최고 순위는?",
+        "answer": "WTA 공식 프로필 기준 단식 82위입니다. 날짜는 프로필에 적혀 있지 않습니다. 복식 최고는 78위(2022년 7월 11일)입니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "WTA 공식 기록 페이지 기준 호주오픈·롤랑가로스·윔블던 본선 1회전이며, US오픈 본선 출전 기록은 없습니다."
+       },
+       {
+        "question": "WTA 타이틀이 있나요?",
+        "answer": "WTA 투어 단식 타이틀은 없고, 2023년 WTA 125 탐피코 대회에서 우승했습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "emina-bektas",
+     "field": "title",
+     "newValue": "에미나 벡타스 프로필 | 2023 탐피코 WTA 125 우승·최고 82위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "emina-bektas",
+     "field": "description",
+     "newValue": "에미나 벡타스(Emina Bektas) WTA 프로필. 2023 WTA 125 탐피코 우승, 서울 4강과 첫 톱100 진입, 커리어 최고 82위, 그랜드슬램 본선 기록을 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "emina-bektas",
+     "field": "aliases",
+     "newValue": [
+      "에미나 벡타스",
+      "벡타스",
+      "Emina Bektas",
+      "Bektas"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "emina-bektas",
+     "field": "focus",
+     "newValue": "2023 WTA 125 탐피코 우승, 2023 서울 4강과 첫 톱100 진입, 커리어 최고 82위, 그랜드슬램 본선 기록, 현재 WTA 프로필 상태"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/316464/emina-bektas",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "1993년 3월 30일생, 오른손잡이, 미국, 키·출생지 미기재",
+      "WTA 125 단식 타이틀 2023 탐피코",
+      "2023 서울 4강(위안 위에에게 패배), 스헤르토헨보스 8강(알렉산드로바에게 패배), 첫 톱100",
+      "2022 보고타 복식 결승(무어), 복식 최고 78위 2022년 7월 11일",
+      "커리어 최고 단식 82위(날짜 없음)",
+      "2012 에번즈빌 1만 달러 데뷔, 2013 첫 ITF 우승, 2017 앨버커키 8만 달러 우승·후아힌 첫 WTA 본선",
+      "2021 클리블랜드(리네트)·새너제이(가르시아) 본선 1회전",
+      "2022 호주오픈·윔블던 본선 데뷔, 2024 호주오픈·롤랑가로스·윔블던 본선 1회전",
+      "2024 스헤르토헨보스 16강, WTA 125 과달라하라 8강",
+      "현재 순위 미표시, Inactive 표시",
+      "뉴스 제목 'Bektas edges past Kalinskaya to win Tampico 125 title', 'Bektas' rise from Michigan tennis standout to Top 100 debut on tour'"
+     ],
+     "limitations": "백핸드 형태·키 미기재. 단식 최고 순위 날짜 없음. 칼린스카야 결승 상대는 기사 제목에서만 확인(본문 미열람). 미시간 관련 내용은 기사 제목만 인용, 대학 경력 세부 사항은 사용하지 않음. 'Inactive' 의미 설명 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/316464/-/record",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "호주오픈 128강(2024·2022), 롤랑가로스 128강(2024), 윔블던 128강(2024·2022), US오픈 출전 없음",
+      "WTA 125 우승 1회 2023(탐피코), WTA 250 최고 4강 2023"
+     ],
+     "limitations": "경로 /players/316464/-/record 로 열림(같은 선수 ID). 경기별 점수 미사용."
+    }
+   ],
+   "removedClaims": [
+    "'늦깎이 프로 전향의 성공 스토리' 수식(출처 없음)",
+    "'경험에서 나오는 안정적 플레이' 등 근거 없는 스타일 묘사",
+    "hexagonStats 수치 능력치 전체",
+    "출처 없는 커리어 베스트 매치·최근 성적 서술",
+    "FAQ의 '투핸드 백핸드를 사용합니다'"
+   ],
+   "notes": "female.ts 항목이 렌더링됨. detailedProfile 전체 교체, hexagonStats 키 없음. 저장된 backhand 'Two-handed'는 공식 출처로 확인·반박 불가로 그대로 둠. 'Inactive' 표시만 있어 careerStatus 미설정. WTA 125 타이틀은 투어 타이틀이 아니므로 태그 대상 필드(longBio·whyNotable·oneLineSummary·playStyle)에는 '우승' 대신 '타이틀'로 씀(FAQ·growthStory·SEO에는 '우승'). 내부 링크 대상 yue-yuan·ekaterina-alexandrova·anna-kalinskaya는 female.ts에 존재. player-search-seo.ts stub 생성 필요."
+  },
+  {
+   "route": "/players/lucrezia-stefanini",
+   "readerQuestion": "루크레치아 스테파니니는 어떤 기록을 가진 선수이고 2026년에는 어땠나요?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "lucrezia-stefanini",
+     "field": "image",
+     "newValue": "/images/players/placeholder-tennis-player.svg"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "lucrezia-stefanini",
+     "field": "longBio",
+     "newValue": "이탈리아의 WTA 선수 루크레치아 스테파니니(Lucrezia Stefanini). 1998년 5월 15일 피렌체 출생, 키 1.64m, 오른손잡이. 2025년 스트라스부르 WTA 복식 타이틀(바보스), WTA 125 단식 결승 진출 2회(2025 로베레토, 2026 삼순), 2023 호주오픈·2026 US오픈 2회전, 커리어 최고 99위(WTA 공식 프로필·기록 페이지 기준)."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "lucrezia-stefanini",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2025년 스트라스부르 WTA 복식 타이틀을 딴 이탈리아 선수 루크레치아 스테파니니입니다. 2026 US오픈 2회전, 커리어 최고 99위를 기록했습니다.",
+      "whyNotable": "<p>루크레치아 스테파니니(Lucrezia Stefanini)는 이탈리아의 WTA 선수입니다. <a href=\"https://wtatennis.com/players/323149/-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 18일 확인)에 따르면 1998년 5월 15일 이탈리아 피렌체에서 태어났고, 키는 1.64m, 오른손잡이입니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p><ul><li>WTA 복식 타이틀: 2025년 스트라스부르(바보스와 함께).</li><li>WTA 125 단식 결승 진출 2회: 2025년 로베레토(셀레흐메테바에게 6-1 6-1 패배), 2026년 삼순(악수 카흐라만에게 7-5 2-6 6-2 패배).</li><li>그랜드슬램 단식 본선 2회전: 2023년 호주오픈, 2026년 US오픈.</li><li>ITF 단식 타이틀: 2016년 하맘메트(2만5천 달러), 2019년 모나스티르(1만5천 달러), 2024년 몬테모르우노부(W50).</li></ul><p>프로필의 커리어 최고 단식 순위는 99위이며, 날짜는 적혀 있지 않습니다. WTA 투어 단식 타이틀은 없습니다.</p>",
+      "playStyle": "<p>이 페이지는 스테파니니의 기술에 점수를 매기지 않습니다. <a href=\"https://wtatennis.com/players/323149/-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a> 소개에는 좋아하는 샷이 다운더라인 백핸드(longline backhand)라고 적혀 있고, 8세에 테니스를 시작했으며 코치는 페르디난도 보누첼리라고 나옵니다. 백핸드를 한 손으로 치는지 두 손으로 치는지는 프로필에 적혀 있지 않습니다.</p><h3>경기 영상을 볼 때 확인할 점(편집부 정리)</h3><ul><li>백핸드 크로스 랠리 중 다운더라인으로 방향을 바꾼 횟수와 그 포인트의 결과를 기록해 보세요.</li><li>방향을 바꾼 공이 랠리 몇 번째 공이었는지 함께 적어 두면 비교하기 좋습니다.</li></ul><p>동호회에서 백핸드 방향 전환을 연습할 때도 같은 항목으로 기록할 수 있습니다. 기록 방법의 제안이며 스테파니니의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"루크레치아 스테파니니 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>루크레치아 스테파니니 그랜드슬램 단식 최고 성적(WTA 공식 기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전(64강)</td><td>2023년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전(128강)</td><td>2025년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전(128강)</td><td>2023년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전(64강)</td><td>2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/323149/lucrezia-stefanini/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a>.</p><h3>연도별 주요 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"루크레치아 스테파니니 연도별 주요 기록\" tabindex=\"0\"><table><caption>루크레치아 스테파니니 연도별 주요 기록(WTA 공식 프로필·기록 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2014년</th><td>이탈리아에서 첫 ITF 경기</td></tr><tr><th scope=\"row\">2016년</th><td>하맘메트 2만5천 달러 대회에서 첫 ITF 우승</td></tr><tr><th scope=\"row\">2018년</th><td>45승 27패, ITF 결승 2회, 연말 407위</td></tr><tr><th scope=\"row\">2019년</th><td>모나스티르 1만5천 달러 우승, 로마에서 WTA 예선 데뷔, 연말 390위</td></tr><tr><th scope=\"row\">2023년</th><td>그랜드슬램 본선 데뷔, 호주오픈 2회전(그라체바에게 패배), 바르샤바·모나스티르 8강</td></tr><tr><th scope=\"row\">2024년</th><td>로마(WTA 1000)·노팅엄·과달라하라·메리다 2회전, W50 몬테모르우노부 우승</td></tr><tr><th scope=\"row\">2025년</th><td>스트라스부르 복식 우승(바보스), WTA 125 로베레토 단식 결승 진출</td></tr><tr><th scope=\"row\">2026년</th><td>US오픈 2회전, WTA 125 삼순 단식 결승 진출</td></tr></tbody></table></div><p>근거: <a href=\"https://wtatennis.com/players/323149/-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/players/323149/lucrezia-stefanini/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록 페이지</a>.</p>",
+      "signatureMatch": {
+       "title": "2026 WTA 125 삼순 단식 결승",
+       "date": "2026년",
+       "description": "WTA 공식 기록 페이지는 2026년 삼순 대회 결승에서 스테파니니가 악수 카흐라만에게 7-5 2-6 6-2로 졌다고 기록합니다. 2025년 로베레토에 이은 두 번째 WTA 125 단식 결승입니다. 영상을 볼 때는 백핸드 다운더라인으로 방향을 바꾼 포인트를 직접 세어 보세요. 독자가 기록할 항목이며 이 페이지가 계산한 값이 아닙니다.",
+       "sourceUrl": "https://www.wtatennis.com/players/323149/lucrezia-stefanini/record"
+      },
+      "fanAppeal": "<p>ITF 대회부터 시작해 2023년 그랜드슬램 본선 데뷔, 2026년 US오픈 2회전까지 이어진 기록을 표로 따라가 보기 좋은 선수입니다(편집부 정리).</p><h3>루크레치아 스테파니니 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"루크레치아 스테파니니 경기 관전 기록표\" tabindex=\"0\"><table><caption>루크레치아 스테파니니 경기 관전 기록표(편집부 정리, 빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기·날짜</th><td>WTA 공식 기록에서 대회, 라운드, 상대, 점수를 먼저 확인</td><td>“대회명 연도 라운드”</td></tr><tr><th scope=\"row\">랠리 길이</th><td>게임마다 4구 이하로 끝난 포인트 수</td><td>“1세트 5/10”</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>브레이크 포인트에서 먼저 주도권을 잡은 쪽</td><td>“선수 2, 상대 3”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다.</p><p>메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><ul><li><a href=\"https://wtatennis.com/players/323149/-\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에는 현재 단식 순위 153위가 표시되어 있고, 'Inactive' 표시가 있습니다. 이 표시의 뜻은 페이지에 설명되어 있지 않으며, 은퇴에 대한 언급은 없습니다.</li><li><a href=\"https://www.wtatennis.com/players/323149/lucrezia-stefanini/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록 페이지</a> 기준 2026년 주요 결과는 US오픈 2회전과 WTA 125 삼순 단식 결승 진출입니다.</li></ul><p>순위와 출전 상태는 WTA 공식 프로필에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "스테파니니의 그랜드슬램 최고 성적은?",
+        "answer": "WTA 공식 기록 페이지 기준 2회전(64강)입니다. 2023년 호주오픈과 2026년 US오픈에서 2회전에 올랐고, 롤랑가로스와 윔블던은 1회전이 최고 성적입니다."
+       },
+       {
+        "question": "WTA 타이틀이 있나요?",
+        "answer": "단식 타이틀은 없습니다. 2025년 스트라스부르에서 바보스와 WTA 복식 타이틀을 땄고, WTA 125 단식 결승에는 2025년 로베레토와 2026년 삼순에서 올랐습니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "WTA 공식 프로필 기준 단식 99위입니다. 날짜는 프로필에 적혀 있지 않습니다."
+       },
+       {
+        "question": "클레이코트 스페셜리스트인가요?",
+        "answer": "WTA 공식 프로필에는 그런 설명이 없습니다. 프로필 소개는 좋아하는 샷을 다운더라인 백핸드로 적고 있습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "lucrezia-stefanini",
+     "field": "title",
+     "newValue": "루크레치아 스테파니니 프로필 | 2025 스트라스부르 복식 우승·최고 99위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "lucrezia-stefanini",
+     "field": "description",
+     "newValue": "루크레치아 스테파니니(Lucrezia Stefanini) WTA 프로필. 2025 스트라스부르 복식 우승, WTA 125 단식 결승 2회, 2023 호주오픈·2026 US오픈 2회전, 커리어 최고 99위를 WTA 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "lucrezia-stefanini",
+     "field": "aliases",
+     "newValue": [
+      "루크레치아 스테파니니",
+      "루크레지아 스테파니니",
+      "스테파니니",
+      "Lucrezia Stefanini",
+      "Stefanini"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "lucrezia-stefanini",
+     "field": "focus",
+     "newValue": "2025 스트라스부르 WTA 복식 우승, WTA 125 로베레토·삼순 단식 결승, 그랜드슬램 최고 2회전, 커리어 최고 99위, 2026년 결과"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://wtatennis.com/players/323149/-",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "1998년 5월 15일 피렌체 출생, 키 1.64m, 오른손잡이",
+      "좋아하는 샷 다운더라인 백핸드(Favorite shot is longline backhand)",
+      "코치 페르디난도 보누첼리, 8세에 테니스 시작",
+      "현재 단식 순위 153위, 커리어 최고 99위(날짜 없음), Inactive 표시",
+      "WTA 복식 타이틀 2025 스트라스부르(바보스)",
+      "ITF 단식 우승 2016 하맘메트 2만5천 달러, 2019 모나스티르 1만5천 달러, 2024 W50 몬테모르우노부",
+      "2014 이탈리아에서 첫 ITF 경기, 2018 45승 27패·ITF 결승 2회·연말 407위, 2019 로마 WTA 예선 데뷔·연말 390위",
+      "2023 그랜드슬램 본선 데뷔, 호주오픈 2회전(그라체바), 바르샤바·모나스티르 8강",
+      "2024 로마·노팅엄·과달라하라·메리다 2회전"
+     ],
+     "limitations": "WebFetch가 저장본(가져온 시각 미표시)을 반환함. 백핸드 형태 미기재. 커리어 최고 순위 날짜 없음. 'Inactive' 의미 설명 없음. 클레이 관련 서술 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/323149/lucrezia-stefanini/record",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "호주오픈 64강(2023), 롤랑가로스 128강(2025), 윔블던 128강(2023), US오픈 64강(2026)",
+      "WTA 125 단식 결승 2025 로베레토(셀레흐메테바에게 6-1 6-1 패), 2026 삼순(악수 카흐라만에게 7-5 2-6 6-2 패)",
+      "단식 타이틀 0"
+     ],
+     "limitations": "WebFetch 저장본 기준 2026-12-14 13:43 UTC 수집. 상대 선수의 이름은 이니셜(O. Selekhmeteva, A. Aksu Kahraman)로만 표기되어 성만 한국어로 적음."
+    }
+   ],
+   "removedClaims": [
+    "'이탈리아의 클레이코트 스페셜리스트' 수식(공식 출처 없음)",
+    "'뛰어난 슬라이스와 드롭샷 터치' 스타일 단정",
+    "hexagonStats 수치 능력치 전체",
+    "출처 없는 커리어 베스트 매치·최근 성적 서술",
+    "FAQ의 '투핸드 백핸드를 사용합니다'(있었다면)"
+   ],
+   "notes": "female.ts 항목이 렌더링됨. detailedProfile 전체 교체, hexagonStats 키 없음. 저장된 backhand 'Two-handed'는 공식 출처로 확인·반박 불가로 그대로 둠. 프로필에 'Inactive' 표시가 있으나 2026년 US오픈·삼순 결과가 있어 careerStatus 미설정. WTA 투어 단식 타이틀이 없어 태그 대상 필드에는 '우승'·'준우승'·'클레이'를 쓰지 않음(SEO title/description과 FAQ·growthStory에만 복식 '우승'). 프로필 소개의 US오픈 1회전(2023)보다 기록 페이지의 US오픈 64강(2026)이 최신이므로 기록 페이지 기준. player-search-seo.ts stub 생성 필요."
+  }
+ ]
+}

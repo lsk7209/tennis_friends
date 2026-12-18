@@ -1,0 +1,430 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-18T12:05:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/marina-stakusic, /players/oceane-dodin, /players/renata-zarazua, /players/sara-bejlek (branch content/risky-batch-23; all render from src/data/players/female.ts via src/app/players/[slug]/page.tsx, no static folders; SEO entries in src/lib/player-search-seo.ts checked)",
+ "sourceAccess": "WebFetch로 직접 읽음: WTA 프로필과 /record 페이지 각 4명(329614 스타쿠식, 319436 도댕, 320716 사라수아, 330375 베일렉; 일부는 저장 사본, 기준일 표기), WTA 2016 퀘벡시티 대회 페이지(코트 Carpet 확인). USTA 기사(코트 표면 언급 없음)도 열었음. 네 선수 모두 공식 페이지에 백핸드 형태가 없어 확인하지 못함. 뉴스 항목은 제목만 확인, 기사 본문은 열지 않음. 각 /record 페이지는 길이 때문에 마지막 일부(1.5K~20K자)를 읽지 못함.",
+ "items": [
+  {
+   "route": "/players/marina-stakusic",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 91,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "생년월일, 커리어 최고 114위, 탐피코 WTA 125 우승(블린코바 6-4 2-6 6-4), 오스틴 WTA 125 준우승(사라수아전 6-4 3-6 6-3), 그랜드슬램 표가 모두 WTA 프로필·기록 페이지와 일치합니다.",
+    "WTA 기록 페이지의 그랜드슬램 최고 성적(호주오픈 2026 1회전, 윔블던 2024 1회전, 롤랑가로스·US오픈 출전 없음)이 표에 빠짐없이 들어 있습니다.",
+    "Inactive 표시를 해석하지 않고 그대로 전하며, 두 페이지의 순위 차이(133위/198위)를 숨기지 않았습니다.",
+    "getSmartTags가 붙일 근거 없는 태그가 없습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "프로필 박스(주 사용 손·백핸드)",
+     "reason": "WTA 프로필은 Plays를 N/A로 표기하는데 프로필 박스는 저장값 'Right-handed'·'Two-handed'로 '오른손잡이·투핸드'를 보여 주며, 본문은 '주로 쓰는 손을 표기하지 않는다'고 적어 같은 페이지 안에서 어긋납니다.",
+     "fix": "공식 근거를 찾으면 그 출처를 본문에 적고, 찾지 못하면 본문에 '프로필 박스의 손·백핸드 값은 공식 확인 전'이라고 밝히거나 표시 방식을 조정하세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "recentForm 133위",
+     "reason": "프로필의 133위는 가져온 날짜가 확인되지 않는 사본 기준이라 기준일이 없습니다.",
+     "fix": "순위 숫자 옆에 WTA 랭킹 발표일을 적거나, 날짜를 확인할 수 없으면 '프로필에서 확인' 안내만 남기세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "whyNotable 2023 빌리 진 킹 컵",
+     "reason": "WTA 프로필에 있는 핵심 사실(파이널스 단식 3승 1패, 마사로바·프레흐·트레비산 상대 승리)이 빠져 대표팀 기여가 드러나지 않습니다.",
+     "fix": "빌리 진 킹 컵 파이널스 단식 3승 1패와 상대 선수를 한 줄로 추가하세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "playStyle·growthStory",
+     "reason": "공식 자료가 적은 선수라 경기 방식·시즌 흐름 설명이 얇고 관전 항목도 일반적입니다.",
+     "fix": "WTA 기록 페이지의 WTA 125·투어 대회별 결과(과달라하라 8강 상대 등)를 연도별로 조금 더 풀어 쓰세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "growthStory 표 caption·recentForm·faq",
+     "reason": "'2026년 9월 29일 사본'의 '사본'은 편집 작업 용어로 독자에게 낯섭니다.",
+     "fix": "'2026년 9월 29일 갱신 기준'처럼 독자용 표현으로 바꾸세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "'자료 확인: 2026년 12월 18일'과 9월 29일 기준 기록이 섞여 있어 독자가 '지금 순위'를 판단하기 어렵습니다.",
+     "fix": "각 수치 옆에 기준일을 붙이고 맨 위 확인일 문구를 그에 맞게 정리하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-stakusic-profile",
+     "url": "https://www.wtatennis.com/players/329614/marina-stakusic",
+     "official": true,
+     "checkedAt": "2026-12-18T12:05:00+09:00",
+     "claims": [
+      "생년월일 2004-11-27",
+      "현재 133위(날짜 불명 사본), 커리어 최고 114위(날짜 없음)",
+      "2023 BJK컵 파이널스 우승 팀(단식 3-1), 2024 탐피코 WTA 125, 과달라하라 첫 8강, 윔블던 예선 통과 본선 데뷔",
+      "2024-05-20 톱200, 2024-08-12 톱150",
+      "키·Plays N/A, Inactive 표시"
+     ]
+    },
+    {
+     "id": "wta-stakusic-record",
+     "url": "https://www.wtatennis.com/players/329614/marina-stakusic/record",
+     "official": true,
+     "checkedAt": "2026-12-18T12:05:00+09:00",
+     "claims": [
+      "그랜드슬램: AO 2026 R128, 윔블던 2024 R128, RG·USO 출전 없음, 0/2",
+      "탐피코 125 2024 우승 d. 블린코바 6-4 2-6 6-4",
+      "오스틴 125 2025 준우승 l. 사라수아 6-4 3-6 6-3",
+      "198위(2026-09-29 갱신)"
+     ]
+    }
+   ]
+  },
+  {
+   "route": "/players/oceane-dodin",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 21,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 90,
+   "verdict": "FAIL",
+   "vetoes": [
+    "playStyle의 '투어 타이틀(2016 퀘벡시티)이 하드코트 대회에서 나왔다'는 서술이 WTA 공식 대회 페이지(코트 표면 Carpet)와 어긋납니다 — 공식 기록과 다른 선수 사실."
+   ],
+   "strengths": [
+    "생년월일·출생지(릴)·키 1.83m·오른손잡이·커리어 최고 46위(2017-06-12)가 WTA 프로필과 일치하고, 왼손잡이 오기를 바로잡았습니다.",
+    "그랜드슬램 최고 성적 표(AO 2024 16강, RG 2017·2023 2회전, 윔블던 1회전, USO 2015·2017 2회전)와 9승 22패가 기록 페이지와 일치하며 빠진 대회가 없습니다.",
+    "2017년 네 메이저 본선 모두 출전, 2025년 9월 시즌 시작 등 서술이 공식 기록으로 확인됩니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "playStyle 둘째 문단",
+     "reason": "'그랜드슬램 최고 성적과 투어 타이틀(2016 퀘벡시티)이 모두 하드코트 대회에서 나왔다'고 적었으나, WTA 공식 2016 퀘벡시티 대회 페이지는 코트를 'Carpet'으로 표기합니다. 공식 기록과 어긋나는 선수 사실입니다.",
+     "fix": "'하드코트'라는 주장을 삭제하거나 '2016 퀘벡시티는 실내 카펫 코트 대회'로 고치고 WTA 대회 페이지를 출처로 다세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "getSmartTags 'Big Server' 태그",
+     "reason": "playStyle의 '서브' 단어 때문에 'Big Server' 태그가 붙지만, 근거는 '가장 좋아하는 샷이 서브'라는 본인 선호뿐이고 서브 통계나 공식 평가는 없습니다(본문도 통계가 아니라고 밝힘).",
+     "fix": "태그를 끄는 방식으로 문구를 조정하거나(예: '서브' 대신 다른 표현), 서브 지표를 공식 통계로 뒷받침하세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스 백핸드",
+     "reason": "저장값 'Two-handed'(투핸드)는 WTA 프로필에 근거가 없습니다.",
+     "fix": "공식 출처(그랜드슬램 선수 페이지 등)로 확인해 출처를 남기거나 미확인임을 밝히세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "recentForm 프라하 영상 제목",
+     "reason": "뉴스 항목이 '4개월 전'으로만 표시돼 날짜·라운드가 확인되지 않습니다.",
+     "fix": "해당 WTA 영상/기사를 열어 날짜와 대회 단계를 확인해 적거나 문장을 빼세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "growthStory",
+     "reason": "WTA 125 4강 세 번의 대회명·상대(부다페스트·마르베야 2022, 리모주 2014)가 없어 숫자만 남았습니다.",
+     "fix": "대회명과 연도를 함께 적으세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory 2018~2023 구간",
+     "reason": "2017년 이후 2024년까지의 경력 흐름이 비어 있습니다.",
+     "fix": "기록 페이지의 2018~2023 그랜드슬램 출전·순위 흐름을 한두 줄로 보충하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "growthStory 표 caption",
+     "reason": "'갱신본'은 편집 용어입니다.",
+     "fix": "'2026년 12월 18일 갱신 기준'으로 바꾸세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "태그 영역",
+     "reason": "근거 없는 'Big Server' 태그가 독자 질문(공식 기록상 가장 큰 성적)과 무관한 스타일 판정을 보여 줍니다.",
+     "fix": "태그를 제거하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-dodin-profile",
+     "url": "https://www.wtatennis.com/players/319436/oceane-dodin",
+     "official": true,
+     "checkedAt": "2026-12-18T12:05:00+09:00",
+     "claims": [
+      "1996-10-24 릴 출생, 1.83m, 오른손잡이",
+      "현재 256위, 커리어 최고 46위(2017-06-12)",
+      "코치 아버지 프레데릭, 좋아하는 코트 하드, 좋아하는 샷 서브, 우상 샤라포바·페더러",
+      "2025년 9월 시즌 시작(ITF, 앙제·리모주 125)",
+      "프라하 옥티아브레바전 영상 제목, Inactive 표시"
+     ]
+    },
+    {
+     "id": "wta-dodin-record",
+     "url": "https://www.wtatennis.com/players/319436/oceane-dodin/record",
+     "official": true,
+     "checkedAt": "2026-12-18T12:05:00+09:00",
+     "claims": [
+      "2016 퀘벡시티 우승 d. L. 데이비스 6-4 6-3",
+      "GS: AO 2024 R16, RG 2017·2023 R64, 윔블던 2017·2022·2024 R128, USO 2015·2017 R64, 9/22",
+      "2017년 네 메이저 본선 출전",
+      "WTA 125 4강 3회(2014, 2022×2)",
+      "256위, 2026-12-18 갱신"
+     ]
+    },
+    {
+     "id": "wta-quebec-2016",
+     "url": "https://www.wtatennis.com/tournaments/656/quebec-city/2016/scores",
+     "official": true,
+     "checkedAt": "2026-12-18T12:05:00+09:00",
+     "claims": [
+      "2016 퀘벡시티 대회 코트 표면 'Carpet' — 본문의 '하드코트' 주장과 상충"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "playStyle에서 2016 퀘벡시티를 하드코트 대회로 묶은 문장을 삭제하거나 '실내 카펫 코트'로 고치고 WTA 대회 페이지를 출처로 다세요.",
+    "'Big Server' 태그가 붙지 않도록 문구를 조정하거나 공식 서브 통계로 뒷받침하세요.",
+    "백핸드 저장값의 공식 근거를 찾거나 미확인임을 본문에 밝히세요.",
+    "프라하 승리 영상의 날짜·라운드를 확인하거나 문장을 빼세요."
+   ]
+  },
+  {
+   "route": "/players/renata-zarazua",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 93,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "생년월일·멕시코시티 출생·1.60m·오른손잡이·커리어 최고 51위(2024년 11월)·WTA 125 단식 타이틀 3개가 WTA 프로필과 일치합니다.",
+    "그랜드슬램 표(네 대회 모두 2회전, 연도 포함)와 5승 13패, 2026년 네 메이저 1회전, 2025 호주오픈 복식 8강이 기록 페이지와 일치하며 빠진 대회가 없습니다.",
+    "2024~2026년 네 메이저 본선 매년 출전이라는 서술을 기록 페이지에서 확인했습니다.",
+    "베이징 순서(본다르전 승리 뒤 사발렌카의 첫 경기에서 패배)가 WTA 뉴스 제목과 모순되지 않고, 라운드를 지어내지 않았습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스 백핸드",
+     "reason": "저장값 'Two-handed'(투핸드)는 WTA 프로필에 근거가 없습니다.",
+     "fix": "공식 출처로 확인해 남기거나 미확인임을 밝히세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "recentForm 2026년 후반 경기",
+     "reason": "뉴스 제목만 근거로 써서 날짜·라운드·점수를 확인하지 않았습니다.",
+     "fix": "해당 WTA 기사나 대회 결과 페이지를 열어 라운드와 점수를 확인해 적으세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "whyNotable·growthStory",
+     "reason": "기록 페이지에 있는 2021년 콩코드 WTA 125 결승(프레흐에게 패) 기록이 빠졌습니다.",
+     "fix": "단계별 경력에 2021년 WTA 125 결승 진출을 추가하세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "playStyle",
+     "reason": "공식 해설이 없어 스타일 부분이 얇습니다.",
+     "fix": "2024년 톱 60 진입 과정의 주요 결과(찰스턴 우승 상대 장 등)를 조금 더 풀어 쓰세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "'서울에서 첫 경기에서'처럼 조사가 겹치고, '사본'이라는 편집 용어를 독자에게 씁니다.",
+     "fix": "'서울 대회 1회전에서', '2026년 11월 29일 기준'으로 고치세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "recentForm 순위",
+     "reason": "115위(11월 29일)와 97위(11월 5일)를 나란히 두어 독자가 지금 순위를 헷갈릴 수 있습니다.",
+     "fix": "더 최근 값과 기준일을 먼저 쓰고 이전 값은 괄호로 낮추세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-zarazua-profile",
+     "url": "https://www.wtatennis.com/players/320716/renata-zarazua",
+     "official": true,
+     "checkedAt": "2026-12-18T12:05:00+09:00",
+     "claims": [
+      "1997-09-30 멕시코시티, 1.60m, 오른손잡이",
+      "115위(2026-11-29 사본), 커리어 최고 51위(2024년 11월)",
+      "투어 단식 타이틀 0, WTA 125 단식 몬테비데오 2023·찰스턴 2024·오스틴 2025",
+      "코치 오빠 파트리시오",
+      "2026 뉴스 제목: 서울 1회전 본다르에 패, 베이징 본다르에 승, 사발렌카의 베이징 첫 경기에서 패, 과달라하라 돌러하이드·몬테레이 타우손에 패",
+      "Inactive 표시"
+     ]
+    },
+    {
+     "id": "wta-zarazua-record",
+     "url": "https://www.wtatennis.com/players/320716/renata-zarazua/record",
+     "official": true,
+     "checkedAt": "2026-12-18T12:05:00+09:00",
+     "claims": [
+      "GS: AO 2025, RG 2020, 윔블던 2025, USO 2024·2025 R64, 5/13",
+      "2024~2026 네 메이저 본선 매년 출전, 2026 전부 R128",
+      "복식 AO 2025 8강",
+      "오스틴 125 2025 d. 스타쿠식 6-4 3-6 6-3; 2021 콩코드 125 준우승",
+      "97위(2026-11-05 갱신)"
+     ]
+    },
+    {
+     "id": "wta-stakusic-record-z",
+     "url": "https://www.wtatennis.com/players/329614/marina-stakusic/record",
+     "official": true,
+     "checkedAt": "2026-12-18T12:05:00+09:00",
+     "claims": [
+      "오스틴 125 2025 결승 점수 교차 확인"
+     ]
+    }
+   ]
+  },
+  {
+   "route": "/players/sara-bejlek",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 91,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "생년월일·즈노이모 출생·1.63m·왼손잡이·커리어 최고 28위·2026 아부다비 WTA 500 우승·WTA 125 타이틀 4개가 WTA 프로필·기록 페이지와 일치하고, 오른손잡이 오기를 바로잡았습니다.",
+    "그랜드슬램 표(RG 2025·2026 2회전, 나머지 1회전, 연도 포함)와 2승 10패가 기록 페이지와 일치하며 빠진 대회가 없습니다.",
+    "플레이 스타일을 WTA 소개 글로 한정해 인용하고 통계 분석이 아님을 밝혔습니다. 'Defender'·'Title Winner'·'Left-Handed' 태그는 공식 근거가 있습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "playStyle 첫 문단",
+     "reason": "WTA 소개 글의 'under 5 feet 3 inches'(약 160cm)를 '163cm가 되지 않는'으로 옮겨 수치가 틀어졌습니다.",
+     "fix": "'키 160cm(5피트 3인치)가 되지 않는'으로 고치거나 '작은 키'로만 적으세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스 백핸드",
+     "reason": "저장값 'Two-handed'(투핸드)는 WTA 프로필에 근거가 없습니다.",
+     "fix": "공식 출처로 확인해 남기거나 미확인임을 밝히세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "signatureMatch",
+     "reason": "기록 페이지에 있는 아부다비 결승 상대·점수를 확인하지 않고 비워 두었습니다.",
+     "fix": "기록 페이지 기준 결승 상대 예카테리나 알렉산드로바, 7-6(5) 6-1을 적으세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "signatureMatch·faq 커리어 최고",
+     "reason": "아부다비 결승 정보와 예선 통과(101위) 우승 맥락, 커리어 최고 28위 도달 시점(2026년 9월 14일)이 빠져 대표 경기 설명이 비어 있습니다.",
+     "fix": "프로필 2026 리뷰의 예선 통과·결승 상대·커리어 최고 날짜를 추가하세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory",
+     "reason": "WTA 125 네 대회의 결승 상대·점수 등 기록 페이지의 구체 정보가 없어 경력 서술이 얇습니다.",
+     "fix": "각 WTA 125 우승의 결승 상대를 한 줄씩 덧붙이세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "'2026년 11월 30일 사본 기준'의 '사본'은 편집 용어입니다.",
+     "fix": "'2026년 11월 30일 기준'으로 바꾸세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "recentForm 순위",
+     "reason": "33위와 32위를 다른 기준일로 나란히 둬 독자가 지금 순위를 헷갈릴 수 있습니다.",
+     "fix": "최신 값과 기준일을 먼저 쓰고 이전 값은 괄호로 낮추세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-bejlek-profile",
+     "url": "https://www.wtatennis.com/players/330375/sara-bejlek",
+     "official": true,
+     "checkedAt": "2026-12-18T12:05:00+09:00",
+     "claims": [
+      "2006-01-31 즈노이모, 1.63m, 왼손잡이",
+      "33위(2026-11-30 사본), 커리어 최고 28위(9월 14일, 2026 리뷰)",
+      "단식 타이틀 아부다비 2026(예선 통과, 101위), WTA 125 마카르스카·렌데·케레타로 2025, 콜리나 2023",
+      "코치 야쿠프 카호운, 크비토바·나달",
+      "소개 글: 5'3\" 미만, 테니스 지능·다양한 샷·왼손 각도·슬라이스·수비",
+      "닝보 8강 부즈코바에 패 제목, Inactive 표시"
+     ]
+    },
+    {
+     "id": "wta-bejlek-record",
+     "url": "https://www.wtatennis.com/players/330375/sara-bejlek/record",
+     "official": true,
+     "checkedAt": "2026-12-18T12:05:00+09:00",
+     "claims": [
+      "GS: AO 2023~2026 R128, RG 2025·2026 R64, 윔블던 2026 R128, USO 2022·2026 R128, 2/10",
+      "아부다비 WTA 500 2026 우승 d. 알렉산드로바 7-6(5) 6-1",
+      "WTA 125 우승 4회와 결승 상대",
+      "32위(2026-10-23 갱신)"
+     ]
+    }
+   ]
+  }
+ ]
+}

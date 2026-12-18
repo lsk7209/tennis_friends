@@ -1,0 +1,278 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-18T20:06:47+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/arantxa-rus, /players/brenda-fruhvirtova, /players/emina-bektas, /players/lucrezia-stefanini (branch content/risky-batch-23, src/data/players/female.ts + src/lib/player-search-seo.ts) (integrated: passing routes only; failed routes were fixed and re-reviewed in review-F)",
+  "sourceAccess": "WebFetch로 직접 열람: 네 선수의 WTA 프로필과 /record 페이지, WTA 2026 함부르크 대진표, 스테파니니 프로필 대체 주소(wtatennis.com/players/323149/-). 스테파니니 프로필은 저장본마다 내용이 달랐음(한쪽은 118위·최고 99위 2023년 8월 7일·복식 타이틀 없음, 다른 쪽은 153위·2025 스트라스부르 복식 우승). 네 선수 모두 백핸드 형태를 밝힌 공식 출처는 찾지 못함. 내부 링크(/players/aryna-sabalenka, paula-badosa, anna-kalinskaya, ekaterina-alexandrova, yue-yuan, /utility/match-video-review-template)는 저장소에 존재 확인. getSmartTags: 루스는 Left-Handed·Title Winner(근거 있음), 나머지 셋은 Pro Player만 표시.",
+  "items": [
+    {
+      "route": "/players/brenda-fruhvirtova",
+      "contentHash": "6e09a9d7e9b16617a677b9dad1a60c2942bf1d4d7f1310d176f9371cb45fb360",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "출생일·출생지·오른손, 무라토글루 아카데미, 주니어 최고 4위, 2022년 튀니지 데뷔와 ITF 8승, 2023 예선 통과 그랜드슬램 데뷔, 2024 호주오픈(사발렌카)·윔블던(바도사) 2회전, 2024년 7월 최고 87위가 WTA 프로필과 일치합니다.",
+        "그랜드슬램 최고 성적 표와 WTA 125 최고 8강(2024)이 WTA 기록 페이지와 정확히 일치합니다.",
+        "현재 1308위와 'Inactive' 표시를 해석 없이 전달하고, 2025·2026 소개가 없다는 점을 솔직히 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드)",
+          "reason": "프로필 박스가 저장값 'Two-handed'로 '투핸드'를 표시하지만 WTA 프로필에는 백핸드 형태가 없어 공식 출처로 확인되지 않습니다(반박하는 출처도 찾지 못해 거부권은 아님).",
+          "fix": "공식 출처(그랜드슬램 선수 페이지·WTA 기사 등)로 확인하거나, 확인 전까지 프로필 박스 백핸드 표시를 '미확인'으로 처리"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable·playStyle·growthStory·signatureMatch 링크",
+          "reason": "WTA 프로필 링크가 'https://www.wtatennis.com/players/331545/x'라는 비정상 슬러그로 되어 있어(같은 선수로 열리긴 함) 독자가 공식 링크인지 의심할 수 있습니다.",
+          "fix": "정식 주소 https://www.wtatennis.com/players/331545/brenda-fruhvirtova 로 교체"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "fanAppeal 경기 관전 기록표",
+          "reason": "관전 기록표가 이번 배치의 다른 선수 페이지와 사실상 같은 범용 표라 이 선수만의 정보 가치를 더하지 못합니다.",
+          "fix": "선수 고유 기록(예: 실제 결승·주요 경기 대진)과 연결된 항목으로 바꾸거나 분량을 줄이기"
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "recentForm·growthStory",
+          "reason": "2025~2026년 활동(순위 급락 경위 등)이 공식 자료 부재로 비어 있고 경기 내용 정보가 거의 없습니다.",
+          "fix": "WTA 기록 페이지의 2025·2026 연도별 출전 결과를 확인해 한두 줄 추가"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "signatureMatch·playStyle 문단 끝",
+          "reason": "'이 수치는 이 페이지가 계산한 값이 아니라 독자가 기록할 항목입니다', '기록 방법의 제안이며 … 분석한 결과가 아닙니다' 같은 면책성 문장이 반복되어 편집 메모처럼 읽힙니다.",
+          "fix": "면책 문장을 한 번만 짧게 두거나 자연스러운 안내 문장으로 다듬기"
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-bf-profile",
+          "url": "https://www.wtatennis.com/players/331545/x",
+          "official": true,
+          "checkedAt": "2026-12-18T20:06:47+09:00",
+          "claims": [
+            "2007.4.2 프라하, 오른손, 키 미기재",
+            "무라토글루, 주니어 4위, 2022 튀니지 데뷔·ITF 8승",
+            "2023 호주오픈·롤랑가로스 예선 통과 1회전, 2024 호주오픈 사발렌카·윔블던 바도사에게 2회전 패",
+            "7월 최고 87위, 현재 1308위, Inactive, 로마 타운센드전 뉴스"
+          ]
+        },
+        {
+          "id": "wta-bf-record",
+          "url": "https://www.wtatennis.com/players/331545/brenda-fruhvirtova/record",
+          "official": true,
+          "checkedAt": "2026-12-18T20:06:47+09:00",
+          "claims": [
+            "호주오픈·윔블던 64강(2024), 롤랑가로스 128강(2023), US오픈 128강(2024)",
+            "WTA 125 최고 8강(2024)"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/emina-bektas",
+      "contentHash": "09810cfa66864c01a48d8af80185fe182d1eb1deabbf25eec90a554be275fe27",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1993년 3월 30일생·오른손, 2023 탐피코 WTA 125 우승, 서울 4강(위안 위에)·스헤르토헨보스 8강(알렉산드로바), 첫 톱100, 단식 최고 82위, 복식 최고 78위(2022.7.11), 보고타 복식 결승(무어)이 WTA 프로필과 일치합니다.",
+        "그랜드슬램 표가 WTA 기록 페이지(호주오픈·윔블던 2022·2024, 롤랑가로스 2024 1회전, US오픈 출전 없음)와 정확히 일치합니다.",
+        "칼린스카야가 결승 상대라는 점을 기사 제목 기준이라고 출처 수준까지 밝혀 과장하지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드)",
+          "reason": "프로필 박스가 저장값 'Two-handed'로 '투핸드'를 표시하지만 WTA 프로필에는 백핸드 형태가 없어 공식 출처로 확인되지 않습니다(반박하는 출처도 찾지 못해 거부권은 아님).",
+          "fix": "공식 출처(그랜드슬램 선수 페이지·WTA 기사 등)로 확인하거나, 확인 전까지 프로필 박스 백핸드 표시를 '미확인'으로 처리"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory 기록 페이지 링크",
+          "reason": "기록 페이지 링크가 'https://www.wtatennis.com/players/316464/-/record'라는 비정상 슬러그이고, 탐피코 결승 상대는 기사 본문이 아닌 제목으로만 확인했습니다.",
+          "fix": "https://www.wtatennis.com/players/316464/emina-bektas/record 로 교체하고, 가능하면 탐피코 결승 기사 본문을 열어 확인"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "fanAppeal 경기 관전 기록표",
+          "reason": "관전 기록표가 이번 배치의 다른 선수 페이지와 사실상 같은 범용 표라 이 선수만의 정보 가치를 더하지 못합니다.",
+          "fix": "선수 고유 기록(예: 실제 결승·주요 경기 대진)과 연결된 항목으로 바꾸거나 분량을 줄이기"
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "recentForm",
+          "reason": "2025년 이후 활동(뉴스 목록의 신시내티·과달라하라 경기 등)이 다뤄지지 않아 최근 상황이 얕습니다.",
+          "fix": "WTA 기록 페이지에서 2025~2026 출전 결과를 확인해 요약 추가"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "signatureMatch·playStyle 문단 끝",
+          "reason": "'이 수치는 이 페이지가 계산한 값이 아니라 독자가 기록할 항목입니다', '기록 방법의 제안이며 … 분석한 결과가 아닙니다' 같은 면책성 문장이 반복되어 편집 메모처럼 읽힙니다.",
+          "fix": "면책 문장을 한 번만 짧게 두거나 자연스러운 안내 문장으로 다듬기"
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-eb-profile",
+          "url": "https://www.wtatennis.com/players/316464/emina-bektas",
+          "official": true,
+          "checkedAt": "2026-12-18T20:06:47+09:00",
+          "claims": [
+            "1993.3.30, 오른손, 키·출생지 미기재",
+            "탐피코 2023 WTA 125(뉴스 제목: 칼린스카야)",
+            "서울 4강(위안)·스헤르토헨보스 8강(알렉산드로바), 첫 톱100",
+            "최고 82위(날짜 없음), 복식 78위(2022.7.11), 보고타 복식 결승(무어)",
+            "2012·2013·2017·2021·2022·2024 연도 소개, Inactive, 현재 순위 미표시"
+          ]
+        },
+        {
+          "id": "wta-eb-record",
+          "url": "https://www.wtatennis.com/players/316464/emina-bektas/record",
+          "official": true,
+          "checkedAt": "2026-12-18T20:06:47+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적 4개 대회 본문 표와 일치",
+            "WTA 250 4강(2023), WTA 125 우승(2023)"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/lucrezia-stefanini",
+      "contentHash": "27244eab6b5e0bfd19cb894f2bd4772410516059e4233af00d47fed59363ddc3",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "출생일·피렌체·1.64m·오른손, 좋아하는 샷(다운더라인 백핸드), 코치 보누첼리, ITF 우승 3회, 연도별 기록이 WTA 프로필과 일치합니다.",
+        "그랜드슬램 최고 성적 표(호주오픈 2023·US오픈 2026 64강, 롤랑가로스 2025·윔블던 2023 128강)와 WTA 125 결승 2회(로베레토 셀레흐메테바 6-1 6-1, 삼순 악수 카흐라만 7-5 2-6 6-2)가 WTA 기록 페이지와 일치합니다.",
+        "'클레이코트 스페셜리스트' 같은 근거 없는 수식을 FAQ에서 명시적으로 바로잡았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드)",
+          "reason": "프로필 박스가 저장값 'Two-handed'로 '투핸드'를 표시하지만 WTA 프로필에는 백핸드 형태가 없어 공식 출처로 확인되지 않습니다(반박하는 출처도 찾지 못해 거부권은 아님).",
+          "fix": "공식 출처(그랜드슬램 선수 페이지·WTA 기사 등)로 확인하거나, 확인 전까지 프로필 박스 백핸드 표시를 '미확인'으로 처리"
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "whyNotable 끝 문단·FAQ·recentForm",
+          "reason": "WTA 프로필의 다른 저장본은 2023년 소개에서 최고 99위 도달 시점(8월 7일)과 현재 118위를 보여 주는데, 본문은 '날짜가 적혀 있지 않다'고 단정하고 153위만 적었습니다. 또 기록 페이지의 2026 WTA 250 8강과 2023 US오픈 1회전(콘타베이트)이 연도 표에서 빠졌습니다.",
+          "fix": "최고 99위를 '2023년(8월)'로 보강하고 현재 순위는 확인 시점과 함께 'WTA 프로필에서 확인' 수준으로 표현, 2026 WTA 250 8강을 연도 표에 추가"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable·playStyle·recentForm 링크",
+          "reason": "프로필 링크가 'https://wtatennis.com/players/323149/-'(www 없음, 비정상 슬러그)이고, 열 때마다 저장본 내용이 달라(스트라스부르 복식 우승·153위가 한쪽에만 있음) 근거가 불안정합니다.",
+          "fix": "https://www.wtatennis.com/players/323149/lucrezia-stefanini 로 교체하고, 스트라스부르 복식 우승은 대회·WTA 기사 등 두 번째 공식 출처로 확인"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "fanAppeal 경기 관전 기록표",
+          "reason": "관전 기록표가 이번 배치의 다른 선수 페이지와 사실상 같은 범용 표라 이 선수만의 정보 가치를 더하지 못합니다.",
+          "fix": "선수 고유 기록(예: 실제 결승·주요 경기 대진)과 연결된 항목으로 바꾸거나 분량을 줄이기"
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory·recentForm",
+          "reason": "2026년이 US오픈 2회전과 삼순 결승 두 줄뿐이고 주요 경기 맥락이 얕습니다.",
+          "fix": "2026 US오픈 1회전 승리 상대, WTA 250 8강 대회 등 기록 페이지 내용을 추가"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "signatureMatch·playStyle 문단 끝",
+          "reason": "'이 수치는 이 페이지가 계산한 값이 아니라 독자가 기록할 항목입니다', '기록 방법의 제안이며 … 분석한 결과가 아닙니다' 같은 면책성 문장이 반복되어 편집 메모처럼 읽힙니다.",
+          "fix": "면책 문장을 한 번만 짧게 두거나 자연스러운 안내 문장으로 다듬기"
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-ls-profile",
+          "url": "https://www.wtatennis.com/players/323149/lucrezia-stefanini",
+          "official": true,
+          "checkedAt": "2026-12-18T20:06:47+09:00",
+          "claims": [
+            "1998.5.15 피렌체, 1.64m, 오른손, 다운더라인 백핸드, 코치 보누첼리, 8세 시작",
+            "ITF 우승 2016 하맘메트·2019 모나스티르·2024 몬테모르우노부",
+            "연도별 소개(2014·2016·2018·2019·2023·2024·2025), Inactive",
+            "저장본(2026-10-30): 최고 99위(2023년 8월 7일), 현재 118위, 복식 타이틀 표기 없음"
+          ]
+        },
+        {
+          "id": "wta-ls-profile-alt",
+          "url": "https://wtatennis.com/players/323149/-",
+          "official": true,
+          "checkedAt": "2026-12-18T20:06:47+09:00",
+          "claims": [
+            "Career High 99(날짜 없음), 현재 153위",
+            "Winner (1): 2025 Strasbourg (w/Babos)",
+            "Inactive 표시"
+          ]
+        },
+        {
+          "id": "wta-ls-record",
+          "url": "https://www.wtatennis.com/players/323149/lucrezia-stefanini/record",
+          "official": true,
+          "checkedAt": "2026-12-18T20:06:47+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적 4개 대회 본문 표와 일치",
+            "WTA 125 결승 2025 로베레토(셀레흐메테바 6-1 6-1)·2026 삼순(악수 카흐라만 7-5 2-6 6-2)",
+            "WTA 250 8강 2026·2023"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewedAtNote": "Set by the integrator to the time the review file was written (2026-12-18T20:06:47+09:00); the reviewer wrote 2026-12-18T20:05:48+09:00.",
+  "checkedAt": "2026-12-18T20:06:47+09:00",
+  "postReviewEdits": []
+}

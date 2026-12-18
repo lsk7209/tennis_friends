@@ -1,0 +1,220 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-18T20:11:09+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/arantxa-rus, /players/oceane-dodin (re-review after proposal-F fix; branch content/risky-batch-23 commit dd081d1)",
+  "sourceAccess": "WebFetch로 직접 다시 연 자료: WTA 프로필 2건(313349 arantxa-rus, 319436 oceane-dodin), WTA record 페이지 2건, WTA 2016 퀘벡시티 대회 페이지(scores), WTA 2026 함부르크 대진표(draws, 2026-11-15 저장 사본). 함부르크 대진표 사본은 예선만 보이고 본선 표에 루스가 없어 본선 1회전 패배는 WTA 프로필 뉴스 제목으로만 확인됨. 저장소에서 female.ts의 두 항목이 proposal-F newValue와 완전히 같음(JSON 비교), player-search-seo.ts 항목, getSmartTags 키워드, 내부 링크 /utility/match-video-review-template 존재를 확인함.",
+  "items": [
+    {
+      "route": "/players/arantxa-rus",
+      "contentHash": "cad59befbcc96ed26196363ccc32a2aadc651d907ae58cab68f2788f13cdd291",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 리뷰의 필수 수정 3건이 모두 반영됐습니다: 함부르크 예선 '4번 시드' 문장 삭제, '주장'→'지우장(Jiujiang)', 프로필 상자 백핸드가 미확인 값이라는 본문 고지.",
+        "그랜드슬램 최고 성적 표(호주오픈 2회전 2011·2020·2024, 롤랑가로스 16강 2012, 윔블던 32강 2012, US오픈 2회전 2011·2024)가 WTA record 페이지와 정확히 일치합니다.",
+        "생년월일·출생지·키·왼손잡이·현재 254위·Inactive 표시·커리어 최고 41위(2023년 8월)·WTA 125 우승 2회와 결승 4회·복식 우승 4회·2008 호주오픈 주니어 우승이 모두 WTA 프로필과 맞습니다.",
+        "'지금도 뛰고 있나요?'에 대해 254위·Inactive 표시·은퇴 발표 없음·2026년 7월 함부르크 1회전 패배를 해석 없이 정리해 답합니다.",
+        "getSmartTags가 붙일 키워드는 '우승'뿐이며 실제 우승 기록으로 뒷받침됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자(backhand: Two-handed)",
+          "reason": "WTA 프로필에 백핸드 형태가 없어 '투핸드' 표시는 여전히 공식 확인되지 않은 값입니다. 본문에 미확인이라고 밝혔고 반박 출처도 없어 거부권은 아닙니다.",
+          "fix": "공식 출처(그랜드슬램 선수 페이지·WTA 기사 등)로 백핸드를 확인해 근거를 다세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "recentForm 2026년 출전 기록",
+          "reason": "'2026년 7월 함부르크(WTA 250) 본선 1회전' 중 대회 등급(WTA 250)과 본선 여부는 내가 연 함부르크 대진표 사본에서 확인되지 않았고(본선 표에 루스 없음), WTA 프로필 뉴스 제목 'Avanesyan drops just three games to former champ Rus in Hamburg first round'로만 뒷받침됩니다.",
+          "fix": "본선 대진표나 경기 기사 본문을 열어 등급·라운드·점수를 확인하고 출처로 다세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm 근거 링크",
+          "reason": "2026년 마지막 출전 근거가 뉴스 목록의 제목뿐이고 해당 기사나 경기 기록 링크가 없습니다.",
+          "fix": "WTA 기사 URL 또는 대진표 본선 페이지를 직접 링크하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "fanAppeal 관전 기록표",
+          "reason": "다른 선수 페이지와 거의 같은 범용 표라 이 선수만의 정보 가치가 작습니다(1차 리뷰 지적, 미반영).",
+          "fix": "루스의 클레이 선호·왼손 서비스 등 프로필 근거에 맞춘 항목으로 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle 첫 단락",
+          "reason": "WTA 프로필은 좋아하는 샷을 백핸드와 서브 둘로, 좋아하는 코트를 클레이로 적는데 본문은 백핸드만 언급해 프로필이 주는 정보를 절반만 전합니다.",
+          "fix": "'좋아하는 샷은 백핸드와 서브, 좋아하는 코트는 클레이(본인 선호)'로 보완하세요(태그 영향 검토 필요)."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory·signatureMatch",
+          "reason": "2023 함부르크 결승 점수, 2012 롤랑가로스 16강까지의 상대 등 주요 경기 맥락과 2025년 ITF W100 그란카나리아 결승 같은 최근 흐름이 빠져 있습니다.",
+          "fix": "WTA record 페이지에서 결승 점수와 2012 롤랑가로스 경기 상대를 확인해 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-rus-profile",
+          "url": "https://www.wtatennis.com/players/313349/arantxa-rus",
+          "official": true,
+          "checkedAt": "2026-12-18T20:11:09+09:00",
+          "claims": [
+            "1990-12-13 델프트, 1.80m, 왼손",
+            "현재 254위, Inactive 표시, 커리어 최고 41(2023년 8월 첫 톱50)",
+            "2023 함부르크 우승(아쿠게), WTA 125 라 비스발·콩트렉세빌 우승, 결승 2017 타이베이·2021 볼·베오그라드·2024 함부르크",
+            "복식 우승 4회와 파트너",
+            "2008 호주오픈 주니어 우승",
+            "2024 8강 5개 대회, 2025 단락, 2026 단락 없음",
+            "뉴스: 함부르크 1회전 아바네시안전 패배"
+          ]
+        },
+        {
+          "id": "wta-rus-record",
+          "url": "https://www.wtatennis.com/players/313349/arantxa-rus/record",
+          "official": true,
+          "checkedAt": "2026-12-18T20:11:09+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적 4개 대회 표"
+          ]
+        },
+        {
+          "id": "wta-hamburg-2026-draws",
+          "url": "https://www.wtatennis.com/tournaments/2042/hamburg/2026/draws",
+          "official": true,
+          "checkedAt": "2026-12-18T20:11:09+09:00",
+          "claims": [
+            "2026년 7월 20~26일 개최",
+            "예선에서 시드4로 2승(본문에서 삭제됨). 본선 표에는 루스 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/oceane-dodin",
+      "contentHash": "41bea9f657142fe56b9a48e388542041a81499b09f987c5010cd189350839993",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 리뷰의 거부권이 해소됐습니다: 2016 퀘벡시티를 하드코트로 묶은 문장이 사라지고, WTA 대회 페이지 표기대로 카펫으로 적었으며 '실내'라는 미확인 표현도 쓰지 않았습니다.",
+        "'서브' 단어가 빠져 근거 없는 'Big Server' 태그가 더 이상 붙지 않고, 남는 태그 키워드는 실제 우승 기록이 있는 '우승'뿐입니다.",
+        "백핸드 미확인 고지, 날짜·라운드 미확인 프라하 문장 삭제, '갱신본'→'갱신 기준' 등 나머지 필수 수정도 모두 반영됐습니다.",
+        "그랜드슬램 표(호주오픈 16강 2024, 롤랑가로스 2회전 2017·2023, 윔블던 1회전 2017·2022·2024, US오픈 2회전 2015·2017)와 통산 9승 22패, WTA 125 4강 3회가 WTA record 페이지와 정확히 맞습니다.",
+        "생년월일·릴 출생·1.83m·오른손·커리어 최고 46위(2017년 6월 12일)·현재 256위·Inactive·아버지 코치·선호(하드코트, 서브, 샤라포바·페더러)·2025년 9월 첫 대회가 프로필과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자(backhand: Two-handed)",
+          "reason": "WTA 프로필에 백핸드 형태가 없어 '투핸드' 표시는 공식 확인되지 않은 값입니다(본문 FAQ·playStyle에 미확인이라고 밝힘, 반박 출처 없음).",
+          "fix": "공식 출처로 백핸드를 확인해 근거를 다세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "WTA 프로필 뉴스 목록 맨 위에 'Dodin tops teenage wild card Oktiabreva in Prague; first WTA win since 2024'(약 4개월 전)가 있어 2026년 출전이 공식 사이트에 드러나는데, 페이지는 이를 확인하지 않고 '올해 경기 없음' 표시만 옮겨 두 공식 표시를 대조하지 않았습니다.",
+          "fix": "프라하 기사 본문을 열어 날짜·라운드·점수를 확인한 뒤 2026년 출전으로 적고, 프로필의 '올해 경기 없음' 표시와 다르다는 점을 밝히세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "growthStory 근거 문단",
+          "reason": "WTA 125 4강 세 번의 대회명(2014 리모주, 2022 부다페스트·마르베야)이 record 페이지에 있는데도 숫자만 남았습니다.",
+          "fix": "대회명과 상대(믈라데노비치·토모바·코르파치)를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "'지금은 어떤 상태인가요'에 대해 독자가 2026년에 경기가 없었다고 받아들이기 쉬운 정보만 남았습니다.",
+          "fix": "위 프라하 출전을 확인해 반영하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory '단계별로 본 경력'",
+          "reason": "2018~2023년 흐름(부상·순위 변동 등)이 여전히 비어 있습니다(1차 리뷰 지적, 미반영).",
+          "fix": "WTA 프로필 연도별 소개에서 2018~2023년 핵심만 공식 근거와 함께 보충하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "현재 상태 질문에 대한 답이 공식 사이트의 2026년 승리 기사를 빠뜨려 부분적입니다.",
+          "fix": "2026년 프라하 출전 결과를 확인해 현재 상태 요약에 넣으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-dodin-profile",
+          "url": "https://www.wtatennis.com/players/319436/oceane-dodin",
+          "official": true,
+          "checkedAt": "2026-12-18T20:11:09+09:00",
+          "claims": [
+            "1996-10-24 릴, 1.83m, 오른손",
+            "커리어 최고 46위 2017-06-12, 현재 256위, Inactive",
+            "아버지 프레데릭 코치, FFT 지원",
+            "선호: 하드코트, 서브, 샤라포바·페더러",
+            "2025년 9월 첫 대회(ITF, 앙제·리모주 WTA 125)",
+            "'no matches available for this year' 표시와 프라하 승리 뉴스 제목"
+          ]
+        },
+        {
+          "id": "wta-dodin-record",
+          "url": "https://www.wtatennis.com/players/319436/oceane-dodin/record",
+          "official": true,
+          "checkedAt": "2026-12-18T20:11:09+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적 표, 통산 9승 22패",
+            "2016 퀘벡시티 우승 6-4 6-3 L. 데이비스",
+            "WTA 125 4강 2014 리모주·2022 부다페스트·마르베야"
+          ]
+        },
+        {
+          "id": "wta-quebec-2016",
+          "url": "https://www.wtatennis.com/tournaments/656/quebec-city/2016/scores",
+          "official": true,
+          "checkedAt": "2026-12-18T20:11:09+09:00",
+          "claims": [
+            "대회 코트 표면 Carpet(실내/실외 표기 없음)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "Set by the integrator to the time the review file was written (2026-12-18T20:11:09+09:00); the reviewer wrote 2026-12-18T20:10:00+09:00.",
+  "checkedAt": "2026-12-18T20:11:09+09:00",
+  "postReviewEdits": []
+}
