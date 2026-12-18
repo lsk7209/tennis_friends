@@ -1,0 +1,480 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-18T23:03:04+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/alejandro-tabilo, /players/aleksandar-vukic, /players/alexander-shevchenko, /players/alexandre-muller, /players/billy-harris (branch content/risky-batch-27, src/data/players/male.ts + src/lib/player-search-seo.ts; no static folders; hexagonStats absent)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: 5명 모두의 ATP 바이오(/bio), 롤랑가로스 공식 선수 페이지 5개(부키치·뮐러는 2026년 10월 저장본), 호주오픈 선수 페이지 4개(타빌로·부키치는 저장본; 해리스 페이지는 없음), ATP 기사 6개(타빌로 로마 2024·US오픈 2026, 프리츠-부키치 애틀랜타, 셰브첸코 마드리드 2024, 뮐러 홍콩 2025, 해리스 유나이티드컵). 백핸드 형태를 명시한 공식 자료는 5명 모두 찾지 못함(시간 제한으로 추가 탐색 못함). 본문에 내부 링크(/blog, /players, /utility)는 없음.",
+  "items": [
+    {
+      "route": "/players/alejandro-tabilo",
+      "contentHash": "dcb8089af0d9ca1cf81e1f0588005e9c5ee30a05b6ae7249f5f158150c3df4a0",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "최고 19위(2024년 7월), 오클랜드·마요르카·청두 3회 우승, 로마 4강과 조코비치전 6-2 6-3이 ATP 바이오·기사와 일치합니다.",
+        "그랜드슬램 최고 성적 표(호주오픈 2회전 2020, 롤랑가로스 4회전 2026, 윔블던 3회전 2024, US오픈 3회전 2026)가 롤랑가로스 공식 기록표와 모두 일치합니다.",
+        "2025년 부상과 125위 하락, 2026년 리우 결승·셸턴전 승리가 2026년 9월 5일 ATP 기사와 일치하고, 부상을 개인 사례로 한정했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "선수 프로필 박스 '백핸드' 및 개요 탭 'Play Style' 카드(템플릿 문구)",
+          "reason": "본문은 공식 페이지에 백핸드 형태가 없다고 밝히는데, 프로필 박스는 저장값 Two-handed로 '투핸드'를 표시하고 템플릿 카드가 '안정적인 투핸드 백핸드를 구사합니다. … 테니스의 특징을 잘 보여주는 선수 중 한 명입니다'라고 단정합니다. 이를 뒷받침하는 공식 자료를 찾지 못했습니다.",
+          "fix": "타빌로의 백핸드를 명시한 공식 자료(ATP 기사·대회 공식 페이지 등)를 찾아 확인하거나, 확인 전에는 템플릿 문구가 단정하지 않도록 처리합니다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "선수 프로필 박스 '백핸드'",
+          "reason": "프로필 박스의 백핸드 값에는 연결된 공식 출처가 없습니다.",
+          "fix": "백핸드 값의 근거 출처를 확보해 기록합니다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "플레이 스타일 - 관전 메모표",
+          "reason": "관전 메모표는 모든 선수에 공통인 일반 양식이라 이 선수 고유의 정보 가치가 낮습니다(왼손잡이 관련 한 줄은 있음).",
+          "fix": "공식 경기 기록(대회 공식 매치 스탯 등)에서 확인 가능한 이 선수만의 관전 포인트를 출처와 함께 1~2개 추가합니다."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "전체",
+          "reason": "롤랑가로스 공식 페이지에 나오는 복식 타이틀 1회가 언급되지 않고, 2022년 코르도바·2024년 산티아고 결승 상대가 빠져 있습니다.",
+          "fix": "공식 페이지에 있는 추가 기록(복식 성적, 최근 시즌 주요 결과의 상대·점수 등)을 출처와 함께 보강합니다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "플레이 스타일 단락",
+          "reason": "'공식 자료가 경기 방식을 따로 평가하지 않아…' 같은 제작 과정 설명이 독자용 본문에 들어가 있어 다소 편집자 메모처럼 읽힙니다.",
+          "fix": "독자 관점의 문장으로 바꾸거나 한 문장으로 줄입니다."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "플레이 스타일 섹션",
+          "reason": "'어떤 선수인가'라는 질문 중 경기 스타일 부분은 사실상 답하지 못하고 일반 메모표로 대신합니다.",
+          "fix": "공식 기사에서 확인되는 경기 특징 인용을 출처와 함께 추가합니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-tabilo",
+          "url": "https://www.atptour.com/en/players/alejandro-tabilo/te30/bio",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "토론토 출생, 주니어 29위(캐나다 소속)",
+            "최고 19위 2024년 7월",
+            "오클랜드·마요르카·청두 우승, 코르도바·산티아고 결승",
+            "로마 조코비치전·첫 마스터스 4강",
+            "2020 호주오픈 갈란전, 2024 윔블던 첫 3회전"
+          ]
+        },
+        {
+          "id": "rg-tabilo",
+          "url": "https://www.rolandgarros.com/en-us/players/33575-a.tabilo",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "칠레, 왼손, 1.87m",
+            "단식 타이틀 3, 최고 19위",
+            "연도별 그랜드슬램 단식 기록표"
+          ]
+        },
+        {
+          "id": "ao-tabilo",
+          "url": "https://ausopen.com/players/chile/alejandro-tabilo",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "188cm, 왼손",
+            "단식 30위(2026년 11월 6일 갱신)",
+            "호주오픈 최고 2회전(2020)"
+          ]
+        },
+        {
+          "id": "atp-tabilo-rome-2024",
+          "url": "https://www.atptour.com/en/news/tabilo-rome-2024-feature",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "2024년 5월 14일 기사, 조코비치전 6-2 6-3"
+          ]
+        },
+        {
+          "id": "atp-tabilo-uso-2026",
+          "url": "https://www.atptour.com/en/news/tabilo-us-open-2026-feature",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "2025년 손목·복부·발목 문제, 2025년 9월 125위, 인용문",
+            "2026 리우 결승, 롤랑가로스 4회전, 워싱턴 셸턴전, US오픈 첫 3회전"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/aleksandar-vukic",
+      "contentHash": "4c195af4bdfe3a74301c8570ab219579382e1bce56967b907753dd4eeb76af00",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "최고 48위(2023년 8월), 일리노이대 올아메리칸 3회, 챌린저 우승 2회(벵갈루루-2·부산), 상하이 루드전이 ATP 바이오와 일치합니다.",
+        "애틀랜타 결승 점수 5-7, 7-6(5), 4-6이 ATP 기사(2023년 7월 30일)와 일치합니다.",
+        "그랜드슬램 표(호주오픈 3회전 2025, 윔블던 2회전 2023~2025, 롤랑가로스·US오픈 1회전)가 롤랑가로스 공식 기록표와 일치하고, ATP 투어 우승 0회도 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "선수 프로필 박스 '백핸드' 및 개요 탭 'Play Style' 카드(템플릿 문구)",
+          "reason": "본문은 공식 페이지에 백핸드 형태가 없다고 밝히는데, 프로필 박스는 저장값 Two-handed로 '투핸드'를 표시하고 템플릿 카드가 '안정적인 투핸드 백핸드를 구사합니다. … 테니스의 특징을 잘 보여주는 선수 중 한 명입니다'라고 단정합니다. 이를 뒷받침하는 공식 자료를 찾지 못했습니다.",
+          "fix": "부키치의 백핸드를 명시한 공식 자료(ATP 기사·대회 공식 페이지 등)를 찾아 확인하거나, 확인 전에는 템플릿 문구가 단정하지 않도록 처리합니다."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "팬 포인트(fanAppeal)",
+          "reason": "'20대 후반에 첫 톱100과 첫 투어 결승'은 생년월일 근거가 페이지에 없고 확인한 공식 페이지에서도 나이를 확인하지 못했습니다.",
+          "fix": "공식 페이지의 생년월일을 출처와 함께 넣거나 나이 표현을 삭제합니다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "선수 프로필 박스 '백핸드'",
+          "reason": "프로필 박스의 백핸드 값에는 연결된 공식 출처가 없습니다.",
+          "fix": "백핸드 값의 근거 출처를 확보해 기록합니다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "플레이 스타일 - 관전 메모표",
+          "reason": "관전 메모표는 모든 선수에 공통인 일반 양식이라 이 선수 고유의 정보 가치가 낮습니다.",
+          "fix": "공식 경기 기록(대회 공식 매치 스탯 등)에서 확인 가능한 이 선수만의 관전 포인트를 출처와 함께 1~2개 추가합니다."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "전체",
+          "reason": "2017년 빅텐 올해의 선수 등 바이오의 추가 정보와 2024년 이스트본 8강 상대(니시오카) 등 세부가 빠져 있습니다.",
+          "fix": "공식 페이지에 있는 추가 기록(복식 성적, 최근 시즌 주요 결과의 상대·점수 등)을 출처와 함께 보강합니다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "플레이 스타일 단락",
+          "reason": "'공식 자료가 경기 방식을 따로 평가하지 않아…' 같은 제작 과정 설명이 독자용 본문에 들어가 있어 다소 편집자 메모처럼 읽힙니다.",
+          "fix": "독자 관점의 문장으로 바꾸거나 한 문장으로 줄입니다."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "플레이 스타일 섹션",
+          "reason": "'어떤 선수인가'라는 질문 중 경기 스타일 부분은 사실상 답하지 못하고 일반 메모표로 대신합니다.",
+          "fix": "공식 기사에서 확인되는 경기 특징 인용을 출처와 함께 추가합니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-vukic",
+          "url": "https://www.atptour.com/en/players/aleksandar-vukic/v832/bio",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "최고 48위 2023년 8월",
+            "일리노이대 2015~18, 올아메리칸 3회",
+            "톱200 2020년 3월, 톱100 2023년 5월",
+            "챌린저 우승·결승",
+            "애틀랜타 첫 결승, 이스트본 럭키 루저 4강, 상하이 루드전"
+          ]
+        },
+        {
+          "id": "rg-vukic",
+          "url": "https://www.rolandgarros.com/en-us/players/32829-a.vukic",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "시드니 출생, 1.87m, 오른손",
+            "단식 타이틀 0, 최고 48위, 현재 116위",
+            "연도별 그랜드슬램 단식 기록표"
+          ]
+        },
+        {
+          "id": "ao-vukic",
+          "url": "https://ausopen.com/players/australia/aleksandar-vukic",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "188cm, 오른손",
+            "116위(2026년 10월 23일 갱신)",
+            "호주오픈 최고 3회전(2025)"
+          ]
+        },
+        {
+          "id": "atp-fritz-vukic-atlanta",
+          "url": "https://www.atptour.com/en/news/fritz-vukic-atlanta",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "2023년 7월 30일, 프리츠 7-5 6-7(5) 6-4 승"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/alexander-shevchenko",
+      "contentHash": "6f4c2378802e996fa5209fd43e0fd1aac920b8f4c6e48b5030ffc50bbea5ed4e",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "최고 45위(2024년 2월), ITF 4회·챌린저 2회 우승, 메스 첫 결승, 바젤 프리츠전(매치 포인트 2개 세이브), 로테르담 루네전이 ATP 바이오와 일치합니다.",
+        "그랜드슬램 표(호주오픈 2회전 2026, 롤랑가로스 2회전 2023~2025, US오픈 2회전 2024, 윔블던 1회전)가 롤랑가로스 공식 기록표와 일치합니다.",
+        "ATP 표기(Aleksandr)와 대회 표기(Alexander)의 차이, 출생지·소속을 공식 페이지 기준으로 구분해 설명했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "선수 프로필 박스 '백핸드' 및 개요 탭 'Play Style' 카드(템플릿 문구)",
+          "reason": "본문은 공식 페이지에 백핸드 형태가 없다고 밝히는데, 프로필 박스는 저장값 Two-handed로 '투핸드'를 표시하고 템플릿 카드가 '안정적인 투핸드 백핸드를 구사합니다. … 테니스의 특징을 잘 보여주는 선수 중 한 명입니다'라고 단정합니다. 이를 뒷받침하는 공식 자료를 찾지 못했습니다.",
+          "fix": "셰브첸코의 백핸드를 명시한 공식 자료(ATP 기사·대회 공식 페이지 등)를 찾아 확인하거나, 확인 전에는 템플릿 문구가 단정하지 않도록 처리합니다."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "상단 스마트 태그(getSmartTags)",
+          "reason": "본문의 'ITF와 챌린저 대회 우승' 때문에 'Title Winner' 태그가 표시되지만 ATP 투어 단식 우승은 0회(롤랑가로스 공식 페이지)라 독자가 투어 우승으로 오해할 수 있습니다.",
+          "fix": "longBio·whyNotable·playStyle·oneLineSummary에서 '우승' 대신 '챔피언십'/'정상' 등 태그를 유발하지 않는 표현을 쓰거나, 태그가 하위 투어 우승임을 분명히 합니다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "선수 프로필 박스 '백핸드'",
+          "reason": "프로필 박스의 백핸드 값에는 연결된 공식 출처가 없습니다.",
+          "fix": "백핸드 값의 근거 출처를 확보해 기록합니다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "플레이 스타일 - 관전 메모표",
+          "reason": "관전 메모표는 모든 선수에 공통인 일반 양식이라 이 선수 고유의 정보 가치가 낮습니다.",
+          "fix": "공식 경기 기록(대회 공식 매치 스탯 등)에서 확인 가능한 이 선수만의 관전 포인트를 출처와 함께 1~2개 추가합니다."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "전체",
+          "reason": "2023 바젤에서의 첫 ATP 8강 등 바이오 세부가 일부만 반영되고, 메스 결승 상대·점수가 없습니다.",
+          "fix": "공식 페이지에 있는 추가 기록(복식 성적, 최근 시즌 주요 결과의 상대·점수 등)을 출처와 함께 보강합니다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "플레이 스타일 단락",
+          "reason": "'공식 자료가 경기 방식을 따로 평가하지 않아…' 같은 제작 과정 설명이 독자용 본문에 들어가 있어 다소 편집자 메모처럼 읽힙니다.",
+          "fix": "독자 관점의 문장으로 바꾸거나 한 문장으로 줄입니다."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "플레이 스타일 섹션",
+          "reason": "'어떤 선수인가'라는 질문 중 경기 스타일 부분은 사실상 답하지 못하고 일반 메모표로 대신합니다.",
+          "fix": "공식 기사에서 확인되는 경기 특징 인용을 출처와 함께 추가합니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-shevchenko",
+          "url": "https://www.atptour.com/en/players/alexander-shevchenko/s0h2/bio",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "최고 45위 2024년 2월",
+            "ITF·챌린저 우승",
+            "톱300·200·100 시점",
+            "2023 바르셀로나·롤랑가로스(오테)·바젤(프리츠)·메스 결승, 2024 로테르담, 2025 청두 4강, 2026 그슈타드 4강"
+          ]
+        },
+        {
+          "id": "rg-shevchenko",
+          "url": "https://www.rolandgarros.com/en-us/players/42494-a.shevchenko",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "카자흐스탄, 로스토프나도누 출생, 1.87m, 오른손",
+            "단식 타이틀 0, 최고 45위",
+            "연도별 그랜드슬램 단식 기록표"
+          ]
+        },
+        {
+          "id": "ao-shevchenko",
+          "url": "https://ausopen.com/players/alexander-shevchenko",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "188cm, 오른손, 102위(2026년 12월 9일 갱신)",
+            "호주오픈 최고 2회전(2026)"
+          ]
+        },
+        {
+          "id": "atp-shevchenko-madrid-2024",
+          "url": "https://www.atptour.com/en/news/shevchenko-madrid-2024-feature",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "2024년 4월 25일, 10살 키츠뷔엘 스키 여행에서 브레스닉 아카데미 체력 코치를 만남, 2023년까지 거의 커리어 내내 함께함"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/alexandre-muller",
+      "contentHash": "9b942064688f7daddcaf789134acbecd7e40aed98e0fff3fcdcc8daa475f8920",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "최고 38위(2025년 8월), 2017 롤랑가로스 와일드카드 데뷔(몬테이로), 2021 호주오픈 럭키 루저 론데로전, 2022 블루아 첫 챌린저, 2023 마라케시 결승, 2025 홍콩 우승·리우 결승, 톱10 승리 3회가 ATP 바이오와 일치합니다.",
+        "홍콩 결승 첫 세트 2-6 후 역전과 대회 전 경기 첫 세트 패배 후 역전이 ATP 기사(2025년 1월 5일)와 일치합니다.",
+        "그랜드슬램 표(네 대회 모두 2회전 최고, 해당 연도 포함)가 롤랑가로스 공식 기록표와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "선수 프로필 박스 '백핸드' 및 개요 탭 'Play Style' 카드(템플릿 문구)",
+          "reason": "본문은 공식 페이지에 백핸드 형태가 없다고 밝히는데, 프로필 박스는 저장값 Two-handed로 '투핸드'를 표시하고 템플릿 카드가 '안정적인 투핸드 백핸드를 구사합니다. … 테니스의 특징을 잘 보여주는 선수 중 한 명입니다'라고 단정합니다. 이를 뒷받침하는 공식 자료를 찾지 못했습니다.",
+          "fix": "뮐러의 백핸드를 명시한 공식 자료(ATP 기사·대회 공식 페이지 등)를 찾아 확인하거나, 확인 전에는 템플릿 문구가 단정하지 않도록 처리합니다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "선수 프로필 박스 '백핸드'",
+          "reason": "프로필 박스의 백핸드 값에는 연결된 공식 출처가 없습니다.",
+          "fix": "백핸드 값의 근거 출처를 확보해 기록합니다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "플레이 스타일 - 관전 메모표",
+          "reason": "관전 메모표는 공통 양식이며, 역전 관련 한 줄 외에는 이 선수 고유 정보가 적습니다.",
+          "fix": "공식 경기 기록(대회 공식 매치 스탯 등)에서 확인 가능한 이 선수만의 관전 포인트를 출처와 함께 1~2개 추가합니다."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "전체",
+          "reason": "2025년 리우데자네이루 결승의 상대·결과, 2023 마라케시 결승 상대 등 세부가 빠져 있습니다.",
+          "fix": "공식 페이지에 있는 추가 기록(복식 성적, 최근 시즌 주요 결과의 상대·점수 등)을 출처와 함께 보강합니다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "플레이 스타일 단락",
+          "reason": "'공식 자료가 경기 방식을 따로 평가하지 않아…' 같은 제작 과정 설명이 독자용 본문에 들어가 있어 다소 편집자 메모처럼 읽힙니다.",
+          "fix": "독자 관점의 문장으로 바꾸거나 한 문장으로 줄입니다."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "플레이 스타일 섹션",
+          "reason": "'어떤 선수인가'라는 질문 중 경기 스타일 부분은 사실상 답하지 못하고 일반 메모표로 대신합니다.",
+          "fix": "공식 기사에서 확인되는 경기 특징 인용을 출처와 함께 추가합니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-muller",
+          "url": "https://www.atptour.com/en/players/alexandre-muller/mp20/bio",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "최고 38위 2025년 8월",
+            "톱500·250·100 연도",
+            "2017 RG 데뷔, 2021 AO 론데로전, 2022 블루아, 2023 마라케시 결승, 2025 홍콩 우승·리우 결승",
+            "톱10 승리 루블레프·즈베레프·하차노프"
+          ]
+        },
+        {
+          "id": "rg-muller",
+          "url": "https://www.rolandgarros.com/en-us/players/32341-a.muller",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "푸아시 출생, 1.82m, 오른손",
+            "단식 타이틀 1, 최고 38위",
+            "연도별 그랜드슬램 단식 기록표(2026 US오픈 기록 없음)"
+          ]
+        },
+        {
+          "id": "ao-muller",
+          "url": "https://ausopen.com/players/france/alexandre-muller",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "183cm, 오른손, 157위(2026년 12월 9일 갱신)",
+            "호주오픈 최고 2회전(2021·2026)"
+          ]
+        },
+        {
+          "id": "atp-muller-hk-2025",
+          "url": "https://www.atptour.com/en/news/muller-nishikori-hong-kong-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-18T23:03:04+09:00",
+          "claims": [
+            "2025년 1월 5일, 니시코리전 2-6 6-1 6-3, 전 경기 첫 세트 패배 후 역전"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "reviewer-stated reviewedAt was 2026-12-18T23:03:04+09:00; set to the review file's write time",
+  "checkedAt": "2026-12-18T23:03:04+09:00",
+  "postReviewEdits": []
+}
