@@ -1,0 +1,131 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-18T22:38:32+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/alex-ritschard, /players/alibek-kachmazov, /players/carlos-taberner, /players/gabriel-diallo, /players/harold-mayot (proposal-A, female.ts entries with gender male; no static folders; hexagonStats absent in all five)",
+  "sourceAccess": "WebFetch로 직접 열람: rolandgarros.com 선수 페이지 5개(리차드·카치마조프·타베르네르·디알로·마요), ausopen.com 선수 페이지(리차드·카치마조프), ATP 바이오(리차드·카치마조프·타베르네르), ATP 뉴스 3건(리차드 2023·2024, 타베르네르 우마그 2025), ITF 2025 호주오픈 남자 단식 알파 리스트와 1일차 경기 노트, 2026 윔블던 남자 단식 본선 대진표, AO26 남자 단식 엔트리 리스트(tennis.com.au), 위키백과(비공식, 대조용). ATP 오버뷰 페이지는 템플릿만 반환되어 백핸드 확인 불가. 2025 윔블던 남자 단식 PDF는 복식 대진만 반환됨. 디알로·마요 ATP 바이오와 호주오픈 페이지(디알로·마요)는 시간 관계상 재열람하지 않았고 롤랑가로스 공식 페이지·대진표로 교차 확인함. 디알로 2026 롤랑가로스 기권은 검색 결과(tennis.com.au, rolandgarros.com 경기 페이지 제목)로만 확인.",
+  "items": [
+    {
+      "route": "/players/gabriel-diallo",
+      "contentHash": "efc22d54e05149ad35aa5caf17a0cfe54d8297791b78b4b1cba6da1c5f2fa85a",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2025 스헤르토헨보스 첫 투어 우승, 커리어 최고 33위, 203cm·몬트리올·오른손이 ATP 바이오·호주오픈·롤랑가로스 공식 페이지와 일치합니다.",
+        "그랜드슬램 최고 성적(호주오픈 2025·롤랑가로스 2025·윔블던 2025·2026 2회전, US오픈 2024 3회전)이 롤랑가로스 공식 페이지와 맞고, 2026 윔블던 본선 대진표(1회전 봉지 승, 2회전 소네고전 기권패)와도 일치합니다.",
+        "2026 롤랑가로스 1회전 덕워스전 기권을 사유 추측 없이 사실만 적었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "상단 태그",
+          "reason": "관전 기록표의 '첫 서브 포인트' 등 단어 때문에 getSmartTags가 근거 없는 태그(Big Server)를 상단에 표시함. 서브 수치 근거가 없다고 본문이 밝힌 것과 모순",
+          "fix": "playStyle의 관전 기록표 항목명에서 '서브'를 빼거나(예: '1st 포인트') 표를 growthStory로 옮겨 태그가 생기지 않게 할 것"
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스 백핸드",
+          "reason": "저장된 backhand 'Two-handed'가 프로필 박스에 표시되지만 공식 자료로 확인되지 않음(본문도 '확인하지 못했다'고 적음)",
+          "fix": "백핸드를 명시한 공식 자료(그랜드슬램 선수 페이지·ATP 기사)를 찾아 근거를 남기거나, 확인 전까지 통합 담당이 표기 방식을 결정"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026 롤랑가로스 기권을 롤랑가로스 선수 페이지의 'R.' 표기에만 의존함",
+          "fix": "롤랑가로스 경기 페이지나 테니스 연맹 기사 등 기권을 명시한 공식 자료를 추가"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026년 하반기(US오픈 불참 등) 상황 설명이 없음",
+          "fix": "공식 페이지에 2026 US오픈 기록이 없다는 점을 단정 없이 한 줄 추가"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory",
+          "reason": "2026년 시즌 흐름(순위 하락 배경)이 빠짐",
+          "fix": "공식 자료로 확인되는 2026년 주요 결과 보강"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "두 순위 값 설명이 다소 장황함",
+          "fix": "날짜 있는 값 하나를 앞세우고 간결히"
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "oneLineSummary",
+          "reason": "'2026년에는 어떤 상태인가' 질문에 대한 요약이 첫 문장에 없음",
+          "fix": "요약에 2026년 말 순위(164위)를 짧게 포함"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ao-diallo",
+          "url": "https://ausopen.com/players/canada/gabriel-diallo",
+          "official": true,
+          "checkedAt": "2026-12-18T22:38:32+09:00",
+          "claims": [
+            "몬트리올, 203cm, 오른손, 최고 33위, 164위(2026-12-09)"
+          ]
+        },
+        {
+          "id": "rg-diallo",
+          "url": "https://www.rolandgarros.com/en-us/players/46130-g.diallo",
+          "official": true,
+          "checkedAt": "2026-12-18T22:38:32+09:00",
+          "claims": [
+            "그랜드슬램 연도별 기록, 2026 롤랑가로스 덕워스전 R. 표기, 현재 166위"
+          ]
+        },
+        {
+          "id": "wim26-ms",
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+          "official": true,
+          "checkedAt": "2026-12-18T22:38:32+09:00",
+          "claims": [
+            "2026 윔블던 1회전 봉지 승, 2회전 소네고에게 기권패"
+          ]
+        },
+        {
+          "id": "itf-ao25-day1",
+          "url": "https://www.world.tennis/media/13780/2025-australian-open-day-1-mens-match-notes.pdf",
+          "official": true,
+          "checkedAt": "2026-12-18T22:38:32+09:00",
+          "claims": [
+            "2024 US오픈 1회전 무나르, 2회전 피스 상대 승리"
+          ]
+        },
+        {
+          "id": "itf-ao25-alpha",
+          "url": "https://m.itftennis.com/media/13782/2025-australian-open-alpha-list-updated.pdf",
+          "official": true,
+          "checkedAt": "2026-12-18T22:38:32+09:00",
+          "claims": [
+            "2025 호주오픈 출전(당시 86위)"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewedAtNote": "Set by the integrator to the time the review file was written (2026-12-18T22:38:32+09:00); the reviewer wrote 2026-12-18T14:20:00+09:00.",
+  "checkedAt": "2026-12-18T22:38:32+09:00",
+  "postReviewEdits": []
+}

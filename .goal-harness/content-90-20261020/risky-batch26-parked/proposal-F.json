@@ -1,0 +1,295 @@
+{
+ "author": "Risky batch 26 authors (executor); integrator corrections after first review, before re-review",
+ "items": [
+  {
+   "route": "/players/alex-ritschard",
+   "readerQuestion": "알렉산더 리차드는 어떤 길을 거쳐 ATP 100위 안에 들었고, 지금은 어느 정도 순위인가?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alex-ritschard",
+     "field": "name",
+     "newValue": "알렉산더 리차드"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alex-ritschard",
+     "field": "nameEn",
+     "newValue": "Alexander Ritschard"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alex-ritschard",
+     "field": "longBio",
+     "newValue": "스위스 취리히 출생의 오른손잡이 선수 알렉산더 리차드. 미국 버지니아대학교에서 대학 테니스를 했고, 2022년 윔블던에서 투어 데뷔, 2024년 10월 만 30세에 세계 99위로 처음 100위 안에 들었습니다. 2026년 12월 9일 호주오픈 공식 페이지 기준 단식 277위."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alex-ritschard",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2024년 10월 만 30세에 처음 ATP 100위 안에 든 스위스 선수로, 미국 버지니아대학교에서 대학 테니스를 했습니다.",
+      "whyNotable": "<p>알렉산더 리차드(Alexander Ritschard)는 스위스 선수입니다. <a href=\"https://ausopen.com/players/switzerland/alexander-ritschard\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>에 따르면 스위스 취리히 출생, 키 193cm, 오른손잡이이며 2026년 12월 기준 나이는 32세입니다(생년월일은 표기되지 않음). 백핸드 형태는 공식 페이지에서 확인하지 못했습니다.</p><p><a href=\"https://www.atptour.com/en/news/ritschard-top-100-challenger-2024-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사(2024년 10월 2일)</a>에 따르면 그는 그 주에 세계 99위로 처음 100위 안에 들었고, 이 기사는 2022년 10월 에밀리오 고메스 이후 가장 나이 많은 첫 100위 진입이라고 전했습니다. <a href=\"https://www.rolandgarros.com/fr-fr/players/27537-a.ritschard\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>도 최고 단식 순위를 99위로 적고 있습니다.</p>",
+      "playStyle": "<p>공식 자료는 리차드의 경기 방식을 따로 평가하지 않아, 이 페이지는 스타일 평가나 능력치 점수를 싣지 않았습니다. <a href=\"https://www.atptour.com/en/news/ritschard-top-100-challenger-2024-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사(2024년 10월 2일)</a>는 영양사인 여자친구 캣 버글라스(Kat Berglas)가 맞춤 식단을 짜 주었다고 전했습니다. 이는 선수 개인의 사례이며 일반적인 식단 권고가 아닙니다.</p><h3>관전 기록표 (편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"관전 기록표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 기록표(편집부 제안)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">첫 서비스 포인트</th><td>첫 서비스가 들어간 포인트의 득실</td></tr><tr><th scope=\"row\">세컨드 서비스 포인트</th><td>세컨드 서비스 포인트의 득실</td></tr><tr><th scope=\"row\">긴 랠리</th><td>9구 이상 랠리의 득실</td></tr></tbody></table></div><p>위 표는 관전용 편집부 제안이며, 이 선수의 기술을 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<p><a href=\"https://www.atptour.com/en/players/alexander-ritschard/rc04/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2022년 8월 27일 갱신본)의 주요 기록입니다.</p><ul><li>2010년 9월: 만 16세에 첫 ATP 랭킹 포인트</li><li>2015~2017년: 버지니아대학교 소속으로 3년 연속 NCAA 단체전 우승에 기여</li><li>2022년: 예선을 거쳐 윔블던 본선에 올라 투어 데뷔(1회전에서 스테파노스 치치파스에게 패), 와일드카드로 나선 그슈타드에서 투어 첫 승, US오픈 예선 통과</li></ul><p><a href=\"https://www.atptour.com/en/news/ritschard-top-100-challenger-2024-feature\" target=\"_blank\" rel=\"noopener noreferrer\">같은 ATP 기사</a>에 따르면 2015년 버지니아대 재학 중 오른팔 동맥이 막혀 혈류가 끊겼고, 여러 차례 수술을 받았습니다. 의료진이 5분 안에 처치를 결정해야 했다고 그는 말했습니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"리차드 그랜드슬램 본선 기록\" tabindex=\"0\"><table><caption>알렉산더 리차드 그랜드슬램 본선 단식 기록(공식 선수 페이지·ATP 바이오에서 확인한 것만)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">본선 단식 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2022년(스테파노스 치치파스에게 패)</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>2022년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/fr-fr/players/27537-a.ritschard\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 그랜드슬램 기록란(2022년 윔블던·US오픈 1회전), <a href=\"https://www.atptour.com/en/players/alexander-ritschard/rc04/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>(윔블던 상대). 롤랑가로스와 호주오픈 공식 선수 페이지에는 2023년 이후 그랜드슬램 본선 기록이 나오지 않습니다.</p>",
+      "fanAppeal": "<p>대학 테니스를 마치고 20대 후반에 투어 무대에 올라선 선수입니다. <a href=\"https://www.atptour.com/en/players/alexander-ritschard/rc04/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에 따르면 처음 200위 안에 든 것이 2022년 6월, 만 28세 때였고, <a href=\"https://www.atptour.com/en/news/ritschard-top-100-challenger-2024-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>에 따르면 100위 안에는 2024년 10월, 만 30세에 들었습니다.</p>",
+      "recentForm": "<p><a href=\"https://ausopen.com/players/switzerland/alexander-ritschard\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>(2026년 12월 9일 멜버른 시각 갱신)에 단식 순위 277위로 나옵니다. 은퇴 발표는 공식 자료에서 찾지 못했습니다. 2026년 경기별 결과는 공식 자료에서 확인하지 못해 적지 않았습니다.</p>",
+      "faq": [
+       {
+        "question": "알렉산더 리차드의 최고 순위는?",
+        "answer": "롤랑가로스 공식 선수 페이지 기준 단식 최고 99위입니다. ATP 기사(2024년 10월 2일)는 그가 그 주에 처음 99위로 100위 안에 들었다고 전했습니다."
+       },
+       {
+        "question": "지금 순위는 몇 위인가요?",
+        "answer": "호주오픈 공식 선수 페이지(2026년 12월 9일 갱신)에 277위로 나옵니다."
+       },
+       {
+        "question": "키와 주 사용 손은?",
+        "answer": "호주오픈 공식 선수 페이지에 키 193cm, 오른손잡이로 나옵니다. 백핸드 형태는 공식 페이지에서 확인하지 못했습니다."
+       },
+       {
+        "question": "그랜드슬램 본선에 나간 적이 있나요?",
+        "answer": "공식 자료로 확인한 것은 2022년 윔블던 1회전(스테파노스 치치파스에게 패)과 2022년 US오픈 1회전입니다. 롤랑가로스와 호주오픈 공식 선수 페이지에는 그 뒤 본선 기록이 나오지 않습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "alex-ritschard",
+     "field": "title",
+     "newValue": "알렉산더 리차드(Alexander Ritschard) 프로필 | 2024년 첫 톱100·대학 테니스 출신"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "alex-ritschard",
+     "field": "description",
+     "newValue": "스위스의 알렉산더 리차드. 버지니아대학교 NCAA 단체전 우승, 2022 윔블던 투어 데뷔, 2024년 10월 세계 99위 첫 톱100 진입을 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "alex-ritschard",
+     "field": "aliases",
+     "newValue": [
+      "알렉산더 리차드",
+      "알렉스 리차드",
+      "Alexander Ritschard",
+      "Alex Ritschard",
+      "리차드"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "alex-ritschard",
+     "field": "focus",
+     "newValue": "대학 테니스를 거쳐 만 30세에 처음 톱100에 든 과정과 공식 자료로 확인한 그랜드슬램 기록"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alex-ritschard",
+     "field": "backhand",
+     "newValue": "Two-handed"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://ausopen.com/players/switzerland/alexander-ritschard",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "취리히 출생, 키 193cm, 오른손잡이, 나이 32세",
+      "단식 277위(2026년 12월 9일 멜버른 시각 갱신)"
+     ],
+     "limitations": "생년월일·백핸드·최고 순위·호주오픈 출전 기록이 표기되지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/fr-fr/players/27537-a.ritschard",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "최고 단식 순위 99위",
+      "2022년 윔블던 1회전, 2022년 US오픈 1회전"
+     ],
+     "limitations": "그랜드슬램 기록란은 칸 이름이 없어 배치 순서로 대회를 구분함(WebFetch 요약). 롤랑가로스 연도별 탭은 모두 '결과 없음'. 2023년 이후 그랜드슬램 본선 기록을 담지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/alexander-ritschard/rc04/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2010년 9월 만 16세 첫 랭킹 포인트",
+      "2015~2017 버지니아대 NCAA 단체전 우승",
+      "2022년 윔블던 예선 통과·1회전 치치파스에게 패, 그슈타드 와일드카드로 투어 첫 승, US오픈 예선 통과",
+      "2022년 6월 만 28세 첫 톱200"
+     ],
+     "limitations": "2022년 8월 27일 갱신본이라 그 뒤 기록이 없음. 생년월일·키·백핸드 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/ritschard-top-100-challenger-2024-feature",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2024년 10월 2일 기사: 세계 99위로 첫 톱100",
+      "2022년 10월 에밀리오 고메스 이후 가장 나이 많은 첫 톱100",
+      "만 30세",
+      "영양사 여자친구 캣 버글라스의 맞춤 식단",
+      "2015년 오른팔 동맥 폐색, 여러 차례 수술, 5분 안에 결정"
+     ],
+     "limitations": "그랜드슬램 기록이나 현재 상태는 다루지 않음."
+    }
+   ],
+   "removedClaims": [
+    "스위스의 원핸드 백핸드 계승자(공식 근거 없음)",
+    "클래식한 원핸드 백핸드가 트레이드마크",
+    "날짜·상대 없는 '커리어 베스트 매치'(2025)",
+    "주니어 시절 국제 대회에서 두각",
+    "hexagonStats 능력치 점수 전체",
+    "겸손하고 성실한 모습으로 팬들의 사랑"
+   ],
+   "notes": "female.ts의 alex-ritschard 항목이 렌더링됨(정적 폴더·new-30.ts 없음). hexagonStats 키는 detailedProfile 새 값에서 제외. 공식 이름이 Alexander이므로 name/nameEn을 고침(slug·image는 그대로). 저장된 backhand 'One-handed'는 공식 자료로 확인도 반박도 못 해 바꾸지 않았음 — 프로필 박스에 '원핸드'가 계속 표시되니 통합 담당이 확인 필요. 2023~2026년 그랜드슬램 본선 출전 여부(특히 2025 호주오픈)는 공식 페이지에서 확인하지 못해 표에 넣지 않았고 본문에 그렇게 명시함 — 리뷰어가 공식 대진표로 재확인 권장. | Integrator (pre-review, after review-A): stored backhand \"One-handed\" had no official support and showed 원핸드 plus a One-Handed BH tag; set to \"Two-handed\" like the other profiles (still not stated on an official page; the text says so). 서브→서비스 in the viewing table to drop the Big Server tag. Grand Slam sentence and FAQ now state what the RG and AO player pages show (no main draw after 2022)."
+  },
+  {
+   "route": "/players/luca-van-assche",
+   "readerQuestion": "루카 반 아셰는 주니어 챔피언에서 어떻게 ATP 투어 타이틀까지 왔고, 그랜드슬램 최고 성적은 무엇인가?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "luca-van-assche",
+     "field": "name",
+     "newValue": "루카 반 아셰"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "luca-van-assche",
+     "field": "longBio",
+     "newValue": "프랑스의 오른손잡이 ATP 선수(벨기에 볼루베생랑베르 출생). 2021 롤랑가로스 주니어 남자 단식 우승, 2026 에스토릴 첫 ATP 투어 타이틀, 2024 호주오픈 3회전. 2026년 12월 18일 확인한 롤랑가로스 공식 선수 페이지 기준 최고 순위 33위."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "luca-van-assche",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2021 롤랑가로스 주니어 남자 단식 챔피언이자 2026년 에스토릴에서 첫 ATP 투어 타이틀을 딴 프랑스 선수 루카 반 아셰.",
+      "whyNotable": "<p>루카 반 아셰(Luca Van Assche)는 프랑스의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/46560-l.van%20assche\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>(2026년 12월 18일 확인)는 출생지를 벨기에 볼루베생랑베르, 키를 1.77m, 오른손잡이로 적고 있습니다.</p><ul><li>2021년 6월 12일 롤랑가로스 주니어 남자 단식 우승. 결승에서 아르튀르 피스(Arthur Fils)를 6-4, 6-2로 이겼고, 롤랑가로스는 그를 이 대회 14번째 프랑스인 남자 주니어 챔피언으로 기록했습니다(<a href=\"https://www.rolandgarros.com/en-us/article/rg2021-van-assche-clinches-boys-crown\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 기사</a>).</li><li>2026년 에스토릴에서 첫 ATP 투어 단식 타이틀. 결승에서 알렉산더 블록스(Alexander Blockx)를 6-4, 4-6, 7-5로 이겼고, 대회 중 1번 시드 안드레이 루블레프를 꺾었습니다(<a href=\"https://www.rolandgarros.com/en-us/article/wta-atp-maiden-titles-tagger-prague-van-assche-estoril-halys-kitzbuhel-korpatsch-hamburg\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 사이트 2026년 7월 27일 기사</a>).</li><li>2024년 호주오픈 3회전. ATP 바이오는 2회전에서 28위 무세티를 이겼다고 적었습니다.</li><li>넥스트 젠 ATP 파이널스 2023년·2024년 연속 출전, 두 번 모두 4강(<a href=\"https://www.atptour.com/en/players/luca-van-assche/v0dz/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>).</li></ul>",
+      "playStyle": "<p>이 페이지는 반 아셰의 기술에 점수를 매기지 않습니다. 공식 자료에서 확인되는 것은 결과입니다. <a href=\"https://www.rolandgarros.com/en-us/article/wta-atp-maiden-titles-tagger-prague-van-assche-estoril-halys-kitzbuhel-korpatsch-hamburg\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 사이트 기사</a>는 2026년 에스토릴에서 그가 거둔 다섯 승리 가운데 네 경기가 3세트까지 갔다고 적었습니다. 이는 한 대회의 기록이며 경기 스타일 전체를 설명하는 근거는 아닙니다.</p><p>백핸드를 한 손으로 치는지 두 손으로 치는지는 ATP 바이오와 롤랑가로스 공식 선수 페이지에 적혀 있지 않습니다. 위 프로필 상자의 백핸드 표시는 공식 출처로 확인되지 않은 값입니다.</p><h3>경기를 볼 때 확인할 점(편집부 정리)</h3><ul><li>3세트까지 간 경기에서 마지막 세트 첫 서비스 게임을 어떻게 풀었는지 기록해 보세요.</li><li>세트를 내준 직후 다음 세트 첫 세 게임의 결과를 적어 두면 비교하기 좋습니다.</li></ul><p>관전 메모를 위한 제안이며 반 아셰의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>그랜드슬램 단식 본선 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"루카 반 아셰 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>루카 반 아셰 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 본선 최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2024년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2023년, 2026년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2023년, 2024년, 2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/46560-l.van%20assche\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>, <a href=\"https://www.atptour.com/en/players/luca-van-assche/v0dz/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>. ATP 바이오는 2023년 롤랑가로스 1회전에서 체키나토(Cecchinato)를 꺾은 것을 그의 첫 그랜드슬램 본선 승리로 적었습니다.</p><h3>연도별 주요 기록(ATP 바이오 기준)</h3><ul><li>2021년: 롤랑가로스 주니어 우승. 주니어 세계 1위를 지냈고 주니어 통산 79승 27패.</li><li>2022년: 톱 200 진입, 마이아 챌린저에서 첫 챌린저 우승.</li><li>2023년: 4월 18세에 톱 100 진입. 함부르크·메츠 8강, 포 챌린저 결승에서 위베르(Humbert)를 상대로 챔피언십 포인트 두 개를 막고 우승(ATP는 챌린저 역사상 가장 긴 결승, 3시간 56분이라고 적음).</li><li>2024년: 호주오픈 3회전, 넥스트 젠 ATP 파이널스 4강.</li><li>2026년: 마라케시 8강, 에스토릴 첫 투어 타이틀.</li></ul>",
+      "signatureMatch": {
+       "title": "2026 에스토릴 결승 vs 알렉산더 블록스",
+       "date": "2026년 7월(롤랑가로스 공식 사이트 7월 27일 기사)",
+       "description": "롤랑가로스 공식 사이트 기사에 따르면 반 아셰는 결승에서 알렉산더 블록스(Alexander Blockx)를 6-4, 4-6, 7-5로 이기고 첫 ATP 투어 타이틀을 땄습니다. 마지막 세트에서 5-3 리드를 지키지 못했지만 결국 7-5로 이겼고, 이 우승으로 처음 톱 50에 들었습니다. 영상을 볼 때는 3세트 5-3 이후 블록스가 따라붙은 게임들에서 첫 포인트를 누가 가져갔는지 직접 기록해 보세요. 독자가 기록할 항목이며 이 페이지가 계산한 값이 아닙니다.",
+       "sourceUrl": "https://www.rolandgarros.com/en-us/article/wta-atp-maiden-titles-tagger-prague-van-assche-estoril-halys-kitzbuhel-korpatsch-hamburg"
+      },
+      "fanAppeal": "<p>주니어 시절 맞대결이 투어로 이어진 선수입니다. 2021년 롤랑가로스 주니어 결승 상대였던 아르튀르 피스와의 경기는 롤랑가로스가 2002년 이후 첫 프랑스 선수끼리의 남자 주니어 결승이라고 기록했습니다(<a href=\"https://www.rolandgarros.com/en-us/article/rg2021-van-assche-clinches-boys-crown\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 기사</a>). 2026년 에스토릴에서는 <a href=\"/players/andrey-rublev\">안드레이 루블레프</a>를 꺾고 우승했습니다.</p><h3>루카 반 아셰 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"루카 반 아셰 경기 관전 기록표\" tabindex=\"0\"><table><caption>루카 반 아셰 경기 관전 기록표(편집부 정리, 빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기 정보</th><td>공식 결과 페이지에서 대회, 라운드, 상대, 점수를 먼저 확인</td><td>“대회명 연도 라운드”</td></tr><tr><th scope=\"row\">랠리 길이</th><td>세트마다 4구 이하로 끝난 포인트 수</td><td>“1세트 6/15”</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>브레이크 포인트에서 먼저 주도권을 잡은 쪽</td><td>“선수 2, 상대 3”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><ul><li><a href=\"https://www.rolandgarros.com/en-us/players/46560-l.van%20assche\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 현재 단식 순위와 최고 순위를 모두 33위로 표시합니다. <a href=\"https://www.atptour.com/en/players/luca-van-assche/v0dz/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>(2026년 8월 28일 갱신)는 에스토릴 우승 뒤인 2026년 8월 커리어 최고 40위라고 적었는데, 이는 그 이후 더 오른 순위가 반영되기 전 기록입니다. 이 페이지는 최신 공식 페이지의 33위를 따릅니다.</li><li>2026년 그랜드슬램: 롤랑가로스 2회전(1회전 빌리우스 가우바스 상대, 2회전 브랜던 나카시마에게 패), US오픈 2회전(롤랑가로스 공식 선수 페이지).</li></ul><p>순위는 매주 바뀌므로 경기를 보기 전에 공식 페이지에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "루카 반 아셰는 벨기에 선수인가요?",
+        "answer": "아닙니다. 프랑스 선수입니다. 롤랑가로스 공식 선수 페이지는 출생지를 벨기에 볼루베생랑베르로 적고 있고, 롤랑가로스는 2021년 그를 프랑스인 남자 주니어 챔피언으로 기록했습니다."
+       },
+       {
+        "question": "ATP 투어 우승 기록이 있나요?",
+        "answer": "있습니다. 2026년 에스토릴 결승에서 알렉산더 블록스를 6-4, 4-6, 7-5로 이기고 첫 ATP 투어 단식 타이틀을 땄습니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "2024년 호주오픈 3회전입니다. 롤랑가로스(2023년, 2026년)와 US오픈(2026년)은 2회전, 윔블던은 1회전이 최고 성적입니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "2026년 12월 18일 확인한 롤랑가로스 공식 선수 페이지 기준 33위입니다. 2026년 8월 갱신된 ATP 바이오는 당시 최고 순위를 40위로 적었습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "luca-van-assche",
+     "field": "title",
+     "newValue": "루카 반 아셰(Luca Van Assche) 프로필 | 프랑스 ATP 선수 기록"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "luca-van-assche",
+     "field": "description",
+     "newValue": "2021 롤랑가로스 주니어 챔피언, 2026 에스토릴 첫 ATP 타이틀을 딴 프랑스 선수 루카 반 아셰의 공식 기록 정리."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "luca-van-assche",
+     "field": "aliases",
+     "newValue": [
+      "Luca Van Assche",
+      "루카 반 아셰",
+      "반 아쉐",
+      "반아셰"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "luca-van-assche",
+     "field": "focus",
+     "newValue": "주니어 챔피언 이후 첫 투어 타이틀과 그랜드슬램 기록"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/luca-van-assche/v0dz/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2021 롤랑가로스 주니어 우승, 주니어 세계 1위, 주니어 79승 27패",
+      "2022 톱 200, 마이아 첫 챌린저 우승",
+      "2023년 4월 18세 톱 100",
+      "2023 롤랑가로스 1회전 체키나토 승리(첫 그랜드슬램 본선 승리)",
+      "2024 호주오픈 28위 무세티 꺾고 3회전",
+      "함부르크·메츠 2023, 마라케시 2026 8강",
+      "포 2023 챌린저 결승 챔피언십 포인트 2개 세이브, 3시간 56분",
+      "넥스트 젠 ATP 파이널스 2023·2024 4강",
+      "2026년 8월 커리어 최고 40위"
+     ],
+     "limitations": "2026년 8월 28일 갱신본(저장본 2026-11-23). 생년월일·키·주손·백핸드 없음. 이후 순위 변화 미반영."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/46560-l.van%20assche",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 볼루베생랑베르, 키 1.77m, 오른손잡이",
+      "최고 순위 33위, 현재 순위 33위",
+      "그랜드슬램 단식 최고 성적(AO 3회전 2024, RG 2회전 2023·2026, 윔블던 1회전, US오픈 2회전 2026)"
+     ],
+     "limitations": "생년월일 없음. 순위 기준일 없음. 윔블던 1회전 연도는 옮기지 않음. 백핸드 형태 없음. 2026 롤랑가로스 1·2회전 상대 이름은 검색 결과의 공식 경기 페이지 제목에서 확인(경기 페이지 본문은 열지 않음)."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/article/wta-atp-maiden-titles-tagger-prague-van-assche-estoril-halys-kitzbuhel-korpatsch-hamburg",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 에스토릴 결승 알렉산더 블록스에게 6-4, 4-6, 7-5 승리, 첫 타이틀, 첫 톱 50",
+      "5승 중 4경기 3세트, 1번 시드 루블레프 승리",
+      "결승 3세트 5-3 리드를 놓쳤으나 7-5로 승리"
+     ],
+     "limitations": "기사 날짜 2026년 7월 27일. 결승 날짜, 루블레프전 점수, 정확한 순위는 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/article/rg2021-van-assche-clinches-boys-crown",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2021년 6월 12일 주니어 결승 아르튀르 피스에게 6-4, 6-2 승리",
+      "14번째 프랑스인 남자 주니어 챔피언",
+      "2002년 이후 첫 프랑스 선수끼리 남자 주니어 결승"
+     ],
+     "limitations": "성인 투어 기록은 다루지 않음."
+    }
+   ],
+   "removedClaims": [
+    "프랑스 주니어 출신의 올라운더(스타일 근거 없음)",
+    "hexagonStats 능력치 점수 전부",
+    "날짜·상대 없는 '베스트 매치(2025)'",
+    "근거 없는 플레이 스타일·팬 어필 문구"
+   ],
+   "notes": "렌더 경로: 정적 폴더가 없고 new-30.ts·male.ts·scheduled-20.ts에 같은 키가 없어(확인함) src/data/players/female.ts의 항목이 [slug] 페이지로 렌더된다. detailedProfile은 객체 전체 교체이며 hexagonStats는 의도적으로 뺐다. image는 바꾸지 않는다. plays(Right-handed)는 롤랑가로스 공식 선수 페이지와 일치. backhand(Two-handed)는 열어 본 공식 페이지 어디에도 적혀 있지 않아 바꾸지 않았고, 본문 playStyle에 '공식 확인 안 됨'을 밝혔다. 생년월일은 공식 페이지에 나이만 있어 본문에 쓰지 않았다. signatureMatch.description·faq.answer는 일반 텍스트. player-search-seo.ts는 빈 스텁의 네 필드를 채운다. 2026 롤랑가로스 1회전 가우바스, 2회전 나카시마 상대는 rolandgarros.com 경기 페이지 제목(검색 결과)에서 확인했다. 리뷰어가 엄격하면 recentForm의 괄호 부분을 빼도 된다. ATP 바이오 40위(2026년 8월)와 RG 페이지 33위가 다르며 본문에 둘 다 밝혔다. | Integrator (pre-review, after review-B): Estoril final wording corrected to the RG article (squandered a 5-3 lead in the decider, won 7-5); Wimbledon years filled from the RG player-page grid as the reviewer read it."
+  }
+ ]
+}

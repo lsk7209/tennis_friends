@@ -1,0 +1,144 @@
+{
+ "author": "Risky batch 26 ATP author A (executor)",
+ "items": [
+  {
+   "route": "/players/gabriel-diallo",
+   "readerQuestion": "가브리엘 디알로는 어떤 기록으로 이름을 알렸고, 2026년에는 어떤 상태인가?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "gabriel-diallo",
+     "field": "longBio",
+     "newValue": "캐나다 몬트리올 출생의 오른손잡이 선수 가브리엘 디알로(키 203cm). 켄터키대학교를 거쳐 2022년 말 프로로 전향했고, 2025년 스헤르토헨보스에서 첫 ATP 투어 우승, 그해 8월 커리어 최고 33위를 기록했습니다. 2026년 12월 9일 호주오픈 공식 페이지 기준 단식 164위."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "gabriel-diallo",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "캐나다 몬트리올 출신으로 2025년 스헤르토헨보스 첫 ATP 투어 우승, 커리어 최고 33위를 기록한 선수입니다.",
+      "whyNotable": "<p>가브리엘 디알로(Gabriel Diallo)는 캐나다 선수입니다. <a href=\"https://ausopen.com/players/canada/gabriel-diallo\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>에 따르면 몬트리올 출생, 키 203cm, 오른손잡이이며 최고 단식 순위는 33위입니다. 2026년 12월 기준 나이는 25세로 나오고, 생년월일과 백핸드 형태는 표기되지 않았습니다.</p><p><a href=\"https://www.atptour.com/en/players/gabriel-diallo/d0f6/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 5월 22일 갱신본)에 따르면 2025년 스헤르토헨보스에서 첫 ATP 투어 우승을 차지했고, 이는 1993년 이후 캐나다 남자 선수의 첫 잔디코트 투어 우승이었습니다. 같은 해 6월 처음 50위 안에 들었고, 8월 커리어 최고 33위에 올랐습니다.</p>",
+      "playStyle": "<p>공식 자료는 디알로의 경기 방식을 점수로 평가하지 않아, 이 페이지는 능력치 점수를 싣지 않았습니다. 큰 키(203cm, 호주오픈 공식 페이지)는 확인된 사실이지만, 서브 속도나 에이스 수 같은 수치는 공식 자료로 확인하지 못해 적지 않았습니다.</p><h3>관전 기록표 (편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"관전 기록표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 기록표(편집부 제안)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">첫 서브 포인트</th><td>첫 서브가 들어간 포인트의 득실</td></tr><tr><th scope=\"row\">세컨드 서브 포인트</th><td>세컨드 서브 포인트의 득실</td></tr><tr><th scope=\"row\">긴 랠리</th><td>9구 이상 랠리의 득실</td></tr></tbody></table></div><p>위 표는 관전용 편집부 제안이며, 이 선수의 기술을 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<p><a href=\"https://www.atptour.com/en/players/gabriel-diallo/d0f6/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>의 주요 기록입니다.</p><ul><li>2022년: 519위 와일드카드로 그랜비 챌린저 첫 우승, 켄터키대학교 소속으로 NCAA 단식 8강, 그해 말 프로 전향</li><li>2023년: 와일드카드로 나선 토론토 마스터스에서 세계 21위 에번스를 꺾고 투어 첫 승</li><li>2024년: 알마티에서 첫 투어 8강·4강·결승 진출, 10월 처음 100위 안 진입</li><li>2025년: 마드리드에서 매치포인트 3개를 막고 세계 16위 디미트로프를 이겨 첫 마스터스 1000 8강, 스헤르토헨보스 첫 투어 우승, 8월 커리어 최고 33위</li></ul><div class=\"table-wrapper\" role=\"region\" aria-label=\"디알로 그랜드슬램 본선 기록\" tabindex=\"0\"><table><caption>가브리엘 디알로 그랜드슬램 본선 단식 최고 성적(롤랑가로스 공식 선수 페이지)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">본선 단식 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2025년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2025년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2025년, 2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2024년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/46130-g.diallo\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 그랜드슬램 단식 기록(호주오픈 2025·2026, 롤랑가로스 2024~2026, 윔블던 2025·2026, US오픈 2024·2025). <a href=\"https://www.world.tennis/media/13780/2025-australian-open-day-1-mens-match-notes.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ITF 2025 호주오픈 경기 노트</a>에 따르면 2024년 US오픈에서 하우메 무나르(Jaume Munar)와 아르튀르 피스(Arthur Fils)를 이겼습니다.</p>",
+      "signatureMatch": {
+       "title": "2025년 스헤르토헨보스 우승(첫 ATP 투어 타이틀)",
+       "date": "2025",
+       "description": "ATP 바이오에 따르면 1993년 이후 캐나다 남자 선수의 첫 잔디코트 투어 우승입니다.",
+       "sourceUrl": "https://www.atptour.com/en/news/diallo-first-time-winner-s-hertogenbosch-2025"
+      },
+      "fanAppeal": "<p><a href=\"https://www.atptour.com/en/players/gabriel-diallo/d0f6/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에 따르면 미국 켄터키대학교에서 대학 테니스를 하다가 2022년 말 프로로 전향했고, 3년 안에 첫 투어 우승과 마스터스 1000 8강을 이뤘습니다.</p>",
+      "recentForm": "<p><a href=\"https://ausopen.com/players/canada/gabriel-diallo\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>(2026년 12월 9일 멜버른 시각 갱신)에 단식 164위로 나옵니다. <a href=\"https://www.rolandgarros.com/en-us/players/46130-g.diallo\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>에는 날짜 없이 166위로 나와, 이 페이지는 날짜가 적힌 호주오픈 페이지 값을 따릅니다.</p><p>같은 롤랑가로스 페이지에 따르면 2026년 롤랑가로스 1회전에서 J. 덕워스(J. Duckworth)를 상대로 경기 도중 기권했고, 2026년 호주오픈은 1회전, 2026년 윔블던은 2회전까지 올랐습니다. 기권 사유는 공식 자료에서 확인하지 못해 적지 않았습니다. 은퇴나 장기 휴식 발표는 찾지 못했습니다.</p>",
+      "faq": [
+       {
+        "question": "가브리엘 디알로의 최고 순위는?",
+        "answer": "ATP 바이오 기준 2025년 8월 커리어 최고 33위입니다. 호주오픈·롤랑가로스 공식 선수 페이지도 최고 단식 순위를 33위로 적고 있습니다."
+       },
+       {
+        "question": "투어 우승 기록은?",
+        "answer": "ATP 바이오 기준 2025년 스헤르토헨보스에서 첫 ATP 투어 우승을 차지했습니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "롤랑가로스 공식 선수 페이지 기준 2024년 US오픈 3회전입니다. 호주오픈·롤랑가로스·윔블던은 2회전이 최고입니다."
+       },
+       {
+        "question": "키는 얼마나 되나요?",
+        "answer": "호주오픈 공식 선수 페이지에 203cm, 오른손잡이로 나옵니다. 백핸드 형태는 공식 페이지에서 확인하지 못했습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "gabriel-diallo",
+     "field": "title",
+     "newValue": "가브리엘 디알로(Gabriel Diallo) 프로필 | 2025 스헤르토헨보스 우승·커리어 최고 33위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "gabriel-diallo",
+     "field": "description",
+     "newValue": "캐나다의 가브리엘 디알로. 2025 스헤르토헨보스 첫 투어 우승, 마드리드 8강, 커리어 최고 33위, 그랜드슬램 기록과 2026년 상황을 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "gabriel-diallo",
+     "field": "aliases",
+     "newValue": [
+      "가브리엘 디알로",
+      "가브리엘 디알로우",
+      "Gabriel Diallo",
+      "디알로"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "gabriel-diallo",
+     "field": "focus",
+     "newValue": "대학 테니스에서 첫 투어 우승까지의 기록과 그랜드슬램 성적"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://ausopen.com/players/canada/gabriel-diallo",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "몬트리올 출생, 203cm, 오른손잡이, 25세",
+      "최고 단식 33위",
+      "단식 164위(2026년 12월 9일 멜버른 시각 갱신)"
+     ],
+     "limitations": "생년월일·백핸드 없음. 호주오픈 연도별 상대 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/46130-g.diallo",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "키 2.03m, 몬트리올, 오른손잡이",
+      "단식 166위(날짜 없음), 최고 33위",
+      "롤랑가로스 2026 1회전(J. Duckworth, 디알로 기권), 2025 2회전, 2024 1회전",
+      "호주오픈 2026 1회전·2025 2회전, 윔블던 2026·2025 2회전, US오픈 2025 2회전·2024 3회전"
+     ],
+     "limitations": "WebFetch 저장본(2026-11-23). 2026 US오픈 기록은 표기되지 않음(출전하지 않은 것인지 확인하지 못함 — 본문에서 2026 US오픈에 대해 단정하지 않음)."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/gabriel-diallo/d0f6/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2022 그랜비 챌린저 우승(519위 와일드카드), NCAA 단식 8강(켄터키대), 그해 말 프로 전향",
+      "2023 토론토 와일드카드로 세계 21위 에번스 상대 투어 첫 승",
+      "2024 알마티 첫 투어 8강·4강·결승, 10월 톱100",
+      "2025 6월 톱50, 스헤르토헨보스 첫 투어 우승(1993년 이후 캐나다 남자 첫 잔디 투어 우승), 8월 커리어 최고 33위, 마드리드 매치포인트 3개 막고 16위 디미트로프 승리·첫 마스터스 1000 8강"
+     ],
+     "limitations": "WebFetch 저장본(2026-10-27), 2026년 5월 22일 갱신. 2026년 하반기 기록 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.world.tennis/media/13780/2025-australian-open-day-1-mens-match-notes.pdf",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2024 US오픈에서 무나르(1회전)와 피스(2회전)를 이김"
+     ],
+     "limitations": "다른 선수 노트 안의 언급으로 확인. 3회전 패배 상대는 이 자료에 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/diallo-first-time-winner-s-hertogenbosch-2025",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2025 스헤르토헨보스 첫 투어 우승(ATP 'First-Time Winner Spotlight' 기사)"
+     ],
+     "limitations": "검색 결과 제목으로 확인, 본문은 열지 않음. 우승 사실 자체는 ATP 바이오로 확인."
+    }
+   ],
+   "removedClaims": [
+    "캐나다의 빅서버 신예(서브 수치 근거 없음)",
+    "hexagonStats 능력치 점수 전체",
+    "날짜·상대 없는 '커리어 베스트 매치'"
+   ],
+   "notes": "female.ts의 gabriel-diallo 항목이 렌더링됨. hexagonStats 제외. backhand 'Two-handed'는 공식 미확인이나 반박 자료 없어 유지. 현재 순위는 날짜가 있는 호주오픈 페이지(164위, 2026-12-09) 기준, 롤랑가로스 페이지 166위(날짜 없음)도 본문에 병기. '잔디' 표현은 ATP 바이오의 'grass-court title' 근거로만 사용."
+  }
+ ]
+}
