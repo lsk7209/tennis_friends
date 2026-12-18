@@ -1857,6 +1857,60 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     aliases: ["클레르비 응구누에","응구누에","Clervie Ngounoue","Ngounoue"],
     focus: "2023 윔블던 여자 주니어 단식 우승, 2024 ITF W35 나폴리 첫 우승, 2025 신시내티 투어 본선 첫 승, 커리어 최고 169위, 미국 선수",
   },
+  "learner-tien": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "juncheng-shang": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "yunchaokete-bu": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "alexander-blockx": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "henrique-rocha": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "tseng-chun-hsin": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "terence-atmane": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "emilio-nava": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "federico-cina": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
   "madison-keys": {
     title: "매디슨 키스 프로필 | 2025 호주오픈 우승·2017 US오픈 준우승·투어 11회 우승",
     description:
