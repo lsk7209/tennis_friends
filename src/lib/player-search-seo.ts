@@ -1875,6 +1875,12 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     aliases: ["홍성찬","Seongchan Hong","Seong Chan Hong","Hong Seong-chan","홍성찬 테니스"],
     focus: "2023 데이비스컵 예선 벨기에전 결정 승리, 2015 호주오픈 주니어 단식 결승, 공식 자료로 확인한 최고 순위",
   },
+  "yibing-wu": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
   "madison-keys": {
     title: "매디슨 키스 프로필 | 2025 호주오픈 우승·2017 US오픈 준우승·투어 11회 우승",
     description:

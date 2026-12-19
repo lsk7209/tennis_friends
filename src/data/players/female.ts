@@ -3658,7 +3658,7 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     nameEn: "Yibing Wu",
     country: "중국",
     countryFlag: "🇨🇳",
-    image: "/images/players/yibing-wu.svg",
+    image: "/images/players/placeholder-tennis-player.svg",
     gender: "male",
     plays: "Right-handed",
     backhand: "Two-handed",
