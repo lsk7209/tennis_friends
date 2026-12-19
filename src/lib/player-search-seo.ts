@@ -1888,6 +1888,24 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     aliases: ["Tomas Barrios Vera","Tomas Barrios","토마스 바리오스","바리오스 베라"],
     focus: "칠레 선수의 그랜드슬램 첫 승리와 챌린저 기록",
   },
+  "duckhee-lee": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "seongchan-hong": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
+  "soonwoo-kwon": {
+    title: "",
+    description: "",
+    aliases: [],
+    focus: "",
+  },
   "madison-keys": {
     title: "매디슨 키스 프로필 | 2025 호주오픈 우승·2017 US오픈 준우승·투어 11회 우승",
     description:
