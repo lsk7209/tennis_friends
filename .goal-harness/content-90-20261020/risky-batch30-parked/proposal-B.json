@@ -1,0 +1,659 @@
+{
+  "author": "Risky batch 30 ATP group B author (executor)",
+  "createdAt": "2026-12-19T00:00:00+09:00",
+  "items": [
+    {
+      "route": "/players/roman-safiullin",
+      "readerQuestion": "로만 사피울린은 어떤 기록을 가진 선수이고 2026년에는 어떻게 지냈나요?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "roman-safiullin",
+          "field": "longBio",
+          "newValue": "러시아의 ATP 선수입니다. 2015년 호주오픈 주니어 단식에서 우승했고, 2023년 윔블던 8강과 2023년 청두 ATP 결승 진출 기록이 있습니다. 커리어 최고 순위는 2024년 1월의 36위이며, 2025년 부상 이후 2026년 윔블던 4회전으로 복귀했습니다."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "roman-safiullin",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2023년 윔블던 8강, 2023년 청두 ATP 결승 진출 기록이 있는 러시아 선수 로만 사피울린입니다.",
+            "whyNotable": "<p>로만 사피울린(Roman Safiullin)은 러시아 포돌스크 출신의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/33560-r.safiullin\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>는 키 1.85m, 오른손잡이로 적고 있으며 백핸드 형태는 적지 않습니다.</p><p><a href=\"https://www.atptour.com/en/players/roman-safiullin/sx50/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 28일 갱신)가 적은 주요 기록은 다음과 같습니다.</p><ul><li>2015년 호주오픈 주니어 단식 우승. 주니어 통산 105승 21패, ITF 주니어 타이틀 11개.</li><li>2022년 마르세유에서 당시 세계 4위 스테파노스 치치파스(Stefanos Tsitsipas)를 이기고 첫 ATP 투어 4강. 같은 해 8월 처음 100위 안에 들었습니다.</li><li>2023년 윔블던 본선 데뷔에서 당시 92위로 8강에 올랐습니다. 바이오는 2014년 키리오스(Kyrgios) 이후 가장 낮은 순위의 8강 진출자였다고 적었습니다.</li><li>2023년 파리 마스터스 1000에서 예선 통과자로 당시 2위 카를로스 알카라스(Carlos Alcaraz)를 이기고 3회전에 올랐습니다.</li><li>커리어 최고 순위는 2024년 1월의 36위입니다.</li></ul>",
+            "playStyle": "<p>이 페이지는 선수의 기술을 점수로 매기지 않습니다. 공식 자료가 그의 경기 방식을 따로 설명하지 않기 때문에, 아래는 기록을 볼 때 참고할 점만 정리했습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>2023년 청두 결승처럼 첫 세트를 가져간 뒤 경기를 어떻게 이어 가는지</li><li>부상 복귀 이후 5세트 경기(그랜드슬램)에서 체력 배분이 어떻게 달라지는지</li><li>대회별 성적 차이(아래 그랜드슬램 표 참고)</li></ul>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"사피울린 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>사피울린 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 프로필, 2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2021년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2021년</td></tr><tr><th scope=\"row\">윔블던</th><td>8강</td><td>2023년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2023·2024·2025년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/33560-r.safiullin\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>의 연도별 그랜드슬램 단식 기록.</p><h3>유일한 ATP 투어 결승: 2023년 청두</h3><p><a href=\"https://www.atptour.com/en/news/zverev-safiullin-chengdu-2023-tuesday-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2023년 9월 26일 기사</a>에 따르면 사피울린은 청두오픈 결승에서 알렉산더 즈베레프(Alexander Zverev)에게 6-7(2), 7-6(5), 6-3으로 졌습니다. 첫 세트를 타이브레이크로 가져갔지만 역전을 허용했습니다. <a href=\"https://www.rolandgarros.com/en-us/players/33560-r.safiullin\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>는 ATP 단식 타이틀을 0개로 적고 있습니다.</p>",
+            "fanAppeal": "<p>2025년 부상으로 시즌을 일찍 마친 뒤 2026년 윔블던에서 4회전에 오른 복귀 과정이 공식 기사로 남아 있습니다. <a href=\"https://www.atptour.com/en/news/safiullin-fonseca-wimbledon-2026-friday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 7월 3일 기사</a>에서 그는 반년 전만 해도 복귀할 수 있을지 알 수 없었다고 말했습니다.</p>",
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 19일.</strong></p><ul><li><a href=\"https://www.atptour.com/en/news/safiullin-fonseca-wimbledon-2026-friday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 7월 3일 기사</a>: 2025년 US오픈 이후 부상으로 시즌을 접었고, 2026년 윔블던에는 투어 레벨 승리 없이 세계 132위로 출전했습니다. 3회전에서 주앙 폰세카(Joao Fonseca)를 6-3, 6-3, 6-3으로 이겨 4회전에 올랐습니다.</li><li><a href=\"https://www.atptour.com/en/players/roman-safiullin/sx50/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>: 2026년 4~5월 16승 1패를 기록하며 오에이라스-3과 마우트하우젠 챌린저에서 연속 우승했고, 롤랑가로스 본선에 들었습니다.</li><li><a href=\"https://www.rolandgarros.com/en-us/players/33560-r.safiullin\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>의 2026년 그랜드슬램 기록: 롤랑가로스 1회전, 윔블던 4회전, US오픈 1회전.</li><li><a href=\"https://ausopen.com/players/russia/roman-safiullin\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>가 2026년 12월 9일 갱신으로 표시한 단식 순위는 74위입니다.</li></ul><p>은퇴나 휴식을 알린 공식 발표는 찾지 못했습니다.</p>",
+            "faq": [
+              {
+                "question": "사피울린의 커리어 최고 순위는?",
+                "answer": "ATP 공식 바이오 기준 2024년 1월의 36위입니다."
+              },
+              {
+                "question": "ATP 투어에서 우승한 적이 있나요?",
+                "answer": "롤랑가로스 공식 프로필은 ATP 단식 타이틀을 0개로 적고 있습니다. ATP 투어 결승은 2023년 청두 한 번이며 알렉산더 즈베레프에게 졌습니다. 2026년에는 챌린저 대회 두 곳(오에이라스-3, 마우트하우젠)에서 우승했습니다."
+              },
+              {
+                "question": "그랜드슬램 최고 성적은?",
+                "answer": "2023년 윔블던 8강입니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "roman-safiullin",
+          "field": "title",
+          "newValue": "로만 사피울린 프로필 | 2023 윔블던 8강·청두 결승·2026 복귀 기록"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "roman-safiullin",
+          "field": "description",
+          "newValue": "러시아 선수 로만 사피울린(Roman Safiullin)의 공식 기록 정리. 2015 호주오픈 주니어 우승, 2023 윔블던 8강, 2023 청두 결승, 커리어 최고 36위(2024년 1월), 2026년 부상 복귀와 윔블던 4회전을 출처와 함께 담았습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "roman-safiullin",
+          "field": "aliases",
+          "newValue": [
+            "로만 사피울린",
+            "사피울린",
+            "Roman Safiullin",
+            "Safiullin",
+            "사피울린 윔블던"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "roman-safiullin",
+          "field": "focus",
+          "newValue": "2023 윔블던 8강, 2023 청두 결승, 커리어 최고 36위, 2026년 부상 복귀"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/33560-r.safiullin",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "포돌스크 출생, 키 1.85m, 오른손잡이",
+            "그랜드슬램 연도별 단식 기록(호주 2회전 2021, 롤랑가로스 2회전 2021, 윔블던 8강 2023·4회전 2026, US오픈 2회전 2023·2024·2025)",
+            "ATP 단식 타이틀 0개"
+          ],
+          "limitations": "순위 기준일·생년월일·백핸드 형태 없음"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/roman-safiullin/sx50/bio",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2015 호주오픈 주니어 우승, 주니어 105승 21패, ITF 주니어 11승",
+            "2022 마르세유 치치파스 승리·첫 4강, 2022년 8월 톱100",
+            "2023 윔블던 92위로 8강, 키리오스 2014 이후 최저 순위 8강",
+            "2023 파리 예선 통과자로 알카라스 승리·3회전",
+            "2024년 1월 커리어 최고 36위",
+            "2026년 4~5월 16승 1패, 오에이라스-3·마우트하우젠 챌린저 우승"
+          ],
+          "limitations": "2026년 8월 28일 갱신 저장본. 청두 결승 결과·키·백핸드 없음"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/zverev-safiullin-chengdu-2023-tuesday-final",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2023 청두 결승 즈베레프 6-7(2), 7-6(5), 6-3 승"
+          ],
+          "limitations": "없음"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/safiullin-fonseca-wimbledon-2026-friday",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2025 US오픈 이후 부상으로 시즌 중단",
+            "2026 윔블던 132위로 출전, 투어 레벨 승리 없이 도착",
+            "폰세카에 6-3, 6-3, 6-3 승리로 4회전",
+            "반년 전에는 복귀 여부를 몰랐다는 발언"
+          ],
+          "limitations": "부상 부위 언급 없음. 기사에는 '3회전' 표기가 명시되지 않았고 4회전 진출만 명시(라운드는 롤랑가로스 프로필로 교차 확인)"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/russia/roman-safiullin",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "현재 단식 순위 74위(2026년 12월 9일 갱신 표시)",
+            "키 185cm, 오른손잡이"
+          ],
+          "limitations": "연도별 기록 없음"
+        }
+      ],
+      "removedClaims": [
+        "주니어 시절 메드베데프·루블레프보다 기대받던 유망주",
+        "2023 윔블던 16강 샤포발로프 상대 역전승(날짜·라운드 불확실)",
+        "ATP 컵에서 러시아를 4강으로 이끌고 '비밀병기' 별명",
+        "어깨 부상 등 긴 슬럼프",
+        "결혼·아내 동행",
+        "양손 백핸드 다운더라인 필살기",
+        "메드베데프와 동갑 친구",
+        "hexagonStats 점수 전부",
+        "signatureMatch"
+      ],
+      "notes": "male.ts 항목이 렌더(정적 폴더·new-30 없음). hexagonStats·signatureMatch는 detailedProfile에서 제외. 백핸드 형태는 공식 페이지에 없음: 저장값 Two-handed를 바꾸지 않았고 본문에서 백핸드 형태를 주장하지 않음. 2026 윔블던 폰세카전을 '3회전'으로 쓴 근거는 롤랑가로스 프로필의 4회전 표기(즉 3회전 승리로 4회전 진출)와 ATP 기사의 'reaching the fourth round'임. 은퇴 공식 발표 없음: careerStatus 미설정."
+    },
+    {
+      "route": "/players/sumit-nagal",
+      "readerQuestion": "수밋 나갈은 어떤 기록을 가진 인도 선수이고 지금은 어떤 상태인가요?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "sumit-nagal",
+          "field": "longBio",
+          "newValue": "인도의 ATP 선수입니다. 2019년 US오픈에서 그랜드슬램 본선에 데뷔했고, 2024년 호주오픈 1회전에서 31번 시드 알렉산더 부블리크를 이겼습니다. 커리어 최고 순위는 2024년 7월의 68위이며 ATP 챌린저 단식에서 6회 우승했습니다(2024년 8월 ATP 바이오 기준)."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "sumit-nagal",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2024년 7월 커리어 최고 68위에 오른 인도 선수, ATP 챌린저 단식 6회 우승 기록의 수밋 나갈입니다.",
+            "whyNotable": "<p>수밋 나갈(Sumit Nagal)은 인도 자자르(Jhajjar) 출신의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/31098-s.nagal\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>는 키 1.77m(호주오픈 페이지는 178cm), 오른손잡이로 적고 있으며 백핸드 형태는 적지 않습니다.</p><p><a href=\"https://www.atptour.com/en/players/sumit-nagal/n897/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2024년 8월 23일 갱신)가 적은 주요 기록입니다.</p><ul><li>2018년 푸네에서 예선 통과자로 ATP 투어 데뷔, 2021년 부에노스아이레스에서 첫 ATP 8강.</li><li>2019년 US오픈에서 예선을 통과해 그랜드슬램 본선에 데뷔했고, 1회전에서 로저 페더러(Roger Federer)에게 졌습니다.</li><li>2024년 몬테카를로 마스터스 1회전에서 아르날디(Arnaldi)를 이겨 클레이 마스터스 1000 경기에서 이긴 첫 인도 선수가 됐습니다.</li><li>커리어 최고 순위는 2024년 7월의 68위입니다.</li></ul><p><a href=\"https://www.atptour.com/en/news/nagal-australian-open-2024-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 1월 17일 기사</a>에 따르면 그는 2024년 호주오픈 1회전에서 31번 시드 알렉산더 부블리크(Alexander Bublik)를 스트레이트 세트로 이겼고, 기사는 이를 1989년 이후 인도 남자 선수가 메이저에서 시드 선수를 이긴 첫 승리라고 적었습니다.</p>",
+            "playStyle": "<p>이 페이지는 선수의 기술을 점수로 매기지 않습니다. 공식 자료가 그의 경기 방식을 따로 설명하지 않기 때문에, 기록을 볼 때 참고할 점만 정리했습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>챌린저 대회와 투어 대회에서 경기 운영이 어떻게 다른지</li><li>그랜드슬램 본선에서 예선 통과 후 체력 관리를 어떻게 하는지</li><li>부상 복귀 이후 경기 수를 어떻게 조절하는지</li></ul>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"나갈 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>나갈 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 프로필, 2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2024년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전</td><td>2024년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2020년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/31098-s.nagal\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>의 연도별 그랜드슬램 단식 기록.</p><h3>챌린저 단식 우승 6회</h3><p><a href=\"https://www.atptour.com/en/players/sumit-nagal/n897/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>가 적은 ATP 챌린저 단식 우승은 2017년 방갈로르, 2019년 부에노스아이레스, 2023년 로마, 2023년 탐페레, 2024년 첸나이, 2024년 하일브론입니다. <a href=\"https://www.rolandgarros.com/en-us/players/31098-s.nagal\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>는 ATP 단식 타이틀을 0개로 적고 있습니다.</p>",
+            "fanAppeal": "<p>인도 대표로 데이비스컵에도 나섭니다. 네덜란드와의 데이비스컵 예선 1라운드를 앞둔 <a href=\"https://www.daviscup.com/en/news/india-vs-netherlands-nagal-return-boosts-hosts-hopes\" target=\"_blank\" rel=\"noopener noreferrer\">데이비스컵 공식 기사</a>(페이지에 게시일 표시 없음)는 그를 인도 1위 선수로 소개하며 최근 부상에서 돌아와 팀을 이끈다고 적었습니다.</p>",
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 19일.</strong></p><ul><li><a href=\"https://www.rolandgarros.com/en-us/players/31098-s.nagal\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>에 기록된 가장 최근 그랜드슬램 본선은 2025년 호주오픈 1회전입니다. 2026년 그랜드슬램 본선 기록은 이 페이지에 없습니다.</li><li><a href=\"https://ausopen.com/players/india/sumit-nagal\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>가 2026년 12월 9일 갱신으로 표시한 단식 순위는 260위입니다.</li></ul><p>은퇴를 알린 공식 발표는 찾지 못했습니다. ATP 공식 바이오는 2024년 8월 이후 갱신되지 않았습니다.</p>",
+            "faq": [
+              {
+                "question": "나갈의 커리어 최고 순위는?",
+                "answer": "ATP 공식 바이오 기준 2024년 7월의 68위입니다."
+              },
+              {
+                "question": "그랜드슬램 최고 성적은?",
+                "answer": "2020년 US오픈 2회전과 2024년 호주오픈 2회전입니다."
+              },
+              {
+                "question": "챌린저 우승은 몇 번인가요?",
+                "answer": "2024년 8월 갱신된 ATP 공식 바이오 기준 6회입니다. 2017 방갈로르, 2019 부에노스아이레스, 2023 로마, 2023 탐페레, 2024 첸나이, 2024 하일브론입니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "sumit-nagal",
+          "field": "title",
+          "newValue": "수밋 나갈 프로필 | 인도 선수·커리어 최고 68위·챌린저 6회 우승"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "sumit-nagal",
+          "field": "description",
+          "newValue": "인도 선수 수밋 나갈(Sumit Nagal)의 공식 기록 정리. 2019 US오픈 페더러전 데뷔, 2024 호주오픈 부블리크 승리, 커리어 최고 68위(2024년 7월), 챌린저 단식 6회 우승과 그랜드슬램 최고 성적을 출처와 함께 담았습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "sumit-nagal",
+          "field": "aliases",
+          "newValue": [
+            "수밋 나갈",
+            "나갈",
+            "Sumit Nagal",
+            "Nagal",
+            "인도 테니스 나갈"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "sumit-nagal",
+          "field": "focus",
+          "newValue": "2024 호주오픈 부블리크 승리, 커리어 최고 68위, 챌린저 6회 우승, 그랜드슬램 기록"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/31098-s.nagal",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "자자르 출생, 키 1.77m, 오른손잡이",
+            "그랜드슬램 연도별 단식 기록(호주 2회전 2024, 롤랑가로스·윔블던 1회전 2024, US오픈 2회전 2020, 최근 본선 2025 호주 1회전)",
+            "ATP 단식 타이틀 0개"
+          ],
+          "limitations": "순위 기준일·백핸드 형태 없음"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/sumit-nagal/n897/bio",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2018 푸네 데뷔, 2021 부에노스아이레스 첫 8강",
+            "2019 US오픈 예선 통과 후 1회전 페더러에 패",
+            "2024 몬테카를로 아르날디 승리, 클레이 마스터스 1000 승리 첫 인도 선수",
+            "커리어 최고 68위 2024년 7월",
+            "챌린저 우승 6개 목록"
+          ],
+          "limitations": "2024년 8월 23일 갱신으로 이후 기록 없음. 키·백핸드 없음"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/nagal-australian-open-2024-feature",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2024 호주오픈 31번 시드 부블리크에 스트레이트 승",
+            "1989년 이후 인도 남자 선수의 메이저 시드 선수 상대 첫 승"
+          ],
+          "limitations": "세트 스코어 없음"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/india/sumit-nagal",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "현재 단식 순위 260위(2026년 12월 9일 갱신 표시)",
+            "키 178cm"
+          ],
+          "limitations": "연도별 기록 없음"
+        },
+        {
+          "official": true,
+          "url": "https://www.daviscup.com/en/news/india-vs-netherlands-nagal-return-boosts-hosts-hopes",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "인도 1위 선수, 최근 부상에서 복귀해 네덜란드와의 데이비스컵 예선 1라운드에서 팀을 이끔"
+          ],
+          "limitations": "기사 게시일이 페이지에 표시되지 않음(관련 기사 날짜로 2026년 2월 초 추정). 부상 내용·결과 없음"
+        }
+      ],
+      "removedClaims": [
+        "빠른 발과 강한 포핸드 회전력",
+        "인도 테니스의 희망",
+        "기존 signatureMatch·hexagonStats 등 출처 없는 서술 전부"
+      ],
+      "notes": "male.ts 항목이 렌더. 데이비스컵 기사는 게시일이 페이지에 없어 본문에 날짜를 쓰지 않고 '게시일 표시 없음'으로 밝힘(관련 기사 날짜로 보아 2026년 2월 초 추정, 본문에는 쓰지 않음). 2024 호주오픈 부블리크전은 기사의 'straight sets'를 '스트레이트 세트'로 옮김(세트 스코어는 기사에 없음). 백핸드 형태는 공식 페이지에 없음: 저장값 유지, 본문 주장 없음. 2025~2026년 챌린저 우승은 ATP 검색에서 찾지 못함(ATP 활동 페이지는 빈 템플릿). careerStatus 미설정."
+    },
+    {
+      "route": "/players/taro-daniel",
+      "readerQuestion": "타로 다니엘은 어떤 기록을 가진 일본 선수인가요?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "taro-daniel",
+          "field": "longBio",
+          "newValue": "일본의 ATP 선수로 미국 뉴욕에서 태어났습니다. 2018년 이스탄불에서 ATP 투어 단식 타이틀을 땄고 2024년 오클랜드에서 결승에 진출했습니다. 2018년 인디언웰스에서 노박 조코비치를 이겼고, 커리어 최고 순위는 2024년 1월의 58위입니다."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "taro-daniel",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2018년 이스탄불 ATP 투어 우승, 2024년 오클랜드 결승 진출 기록이 있는 일본 선수 타로 다니엘입니다.",
+            "whyNotable": "<p>타로 다니엘(Taro Daniel)은 일본 국적의 ATP 선수로, <a href=\"https://www.rolandgarros.com/en-us/players/26227-t.daniel\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>는 출생지를 미국 뉴욕, 키를 1.9m, 오른손잡이로 적고 있습니다(<a href=\"https://ausopen.com/players/japan/taro-daniel\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 191cm). 백핸드 형태는 공식 페이지에 적혀 있지 않습니다. <a href=\"https://www.atptour.com/en/players/taro-daniel/da81/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에는 본인이 백핸드를 가장 좋은 샷으로 꼽는다는 내용이 있습니다.</p><p><a href=\"https://www.atptour.com/en/players/taro-daniel/da81/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2024년 5월 23일 갱신)가 적은 주요 기록입니다.</p><ul><li>2018년 인디언웰스에서 예선 통과자로 노박 조코비치(Novak Djokovic)를 이기고 3회전에 올랐습니다.</li><li>2018년 이스탄불에서 첫 ATP 투어 타이틀을 땄고, 오픈 시대 일본 남자 선수로는 두 번째로 클레이 투어 대회에서 우승했습니다.</li><li>2022년 호주오픈에서 예선 통과자로 앤디 머리(Andy Murray)를 이기고 3회전에 올랐습니다.</li><li>2023년 아카풀코에서 당시 4위 카스페르 루드(Casper Ruud)를 이긴 것을 커리어 최대 승리로 꼽았습니다.</li><li>2024년 1월 오클랜드 결승 진출 뒤 커리어 최고 58위에 올랐습니다.</li></ul>",
+            "playStyle": "<p>이 페이지는 선수의 기술을 점수로 매기지 않습니다. <a href=\"https://www.atptour.com/en/players/taro-daniel/da81/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에는 본인이 백핸드를 가장 좋은 샷으로 꼽는다는 내용만 있습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>바이오에 적힌 대로 백핸드 랠리에서 먼저 방향을 바꾸는 장면이 얼마나 나오는지</li><li>예선부터 치르는 대회에서 본선 초반 경기 운영이 어떻게 달라지는지</li></ul>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"다니엘 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>다니엘 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 프로필, 2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2022년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2016·2017·2023년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2016·2017·2018·2022·2023·2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2017년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/26227-t.daniel\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>의 연도별 그랜드슬램 단식 기록.</p><h3>ATP 투어 결승 두 번</h3><ul><li>2018년 이스탄불: 첫 ATP 투어 타이틀(<a href=\"https://www.atptour.com/en/players/taro-daniel/da81/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>).</li><li>2024년 오클랜드: <a href=\"https://www.atptour.com/en/news/tabilo-daniel-auckland-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 1월 13일 기사</a>에 따르면 결승에서 알레한드로 타빌로(Alejandro Tabilo)에게 2-6, 5-7로 졌습니다.</li></ul>",
+            "fanAppeal": "<p>예선을 거쳐 큰 승리를 만든 기록이 많습니다. <a href=\"https://www.atptour.com/en/players/taro-daniel/da81/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>는 2022년 그가 호주오픈, 인디언웰스, 마이애미 등 투어 대회 9곳의 예선을 통과해 이 부문 1위였다고 적었습니다.</p>",
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 19일.</strong></p><ul><li><a href=\"https://www.rolandgarros.com/en-us/players/26227-t.daniel\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>에 기록된 가장 최근 그랜드슬램 본선은 2025년 호주오픈 1회전입니다.</li><li>ATP 공식 경기 페이지에는 <a href=\"https://www.atptour.com/en/scores/stats-centre/live/2026/5014/qs035\" target=\"_blank\" rel=\"noopener noreferrer\">2026년 상하이 예선 1회전 모치즈키 신타로전</a> 경기가 등록돼 있습니다(결과는 페이지에 표시되지 않음).</li><li><a href=\"https://ausopen.com/players/japan/taro-daniel\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>가 2026년 12월 9일 갱신으로 표시한 단식 순위는 161위입니다.</li></ul><p>은퇴를 알린 공식 발표는 찾지 못했습니다.</p>",
+            "faq": [
+              {
+                "question": "타로 다니엘의 ATP 투어 우승은?",
+                "answer": "ATP 공식 바이오 기준 2018년 이스탄불 1회입니다. 2024년 오클랜드에서는 결승에 진출했지만 알레한드로 타빌로에게 졌습니다."
+              },
+              {
+                "question": "커리어 최고 순위는?",
+                "answer": "ATP 공식 바이오 기준 2024년 1월의 58위입니다."
+              },
+              {
+                "question": "그랜드슬램 최고 성적은?",
+                "answer": "2022년 호주오픈 3회전입니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "taro-daniel",
+          "field": "title",
+          "newValue": "타로 다니엘 프로필 | 2018 이스탄불 우승·2024 오클랜드 결승·커리어 최고 58위"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "taro-daniel",
+          "field": "description",
+          "newValue": "일본 선수 타로 다니엘(Taro Daniel)의 공식 기록 정리. 2018 이스탄불 ATP 투어 우승, 2018 인디언웰스 조코비치 승리, 2022 호주오픈 3회전, 2024 오클랜드 결승, 커리어 최고 58위를 출처와 함께 담았습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "taro-daniel",
+          "field": "aliases",
+          "newValue": [
+            "타로 다니엘",
+            "다니엘 타로",
+            "Taro Daniel",
+            "ダニエル太郎",
+            "다니엘 타로 테니스"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "taro-daniel",
+          "field": "focus",
+          "newValue": "2018 이스탄불 우승, 2018 인디언웰스 조코비치 승리, 2024 오클랜드 결승, 커리어 최고 58위"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/26227-t.daniel",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "뉴욕 출생, 키 1.9m, 오른손잡이",
+            "그랜드슬램 연도별 단식 기록(호주 3회전 2022, 롤랑가로스 2회전 2016·2017·2023, 윔블던 1회전 6회, US오픈 2회전 2017, 최근 본선 2025 호주 1회전)"
+          ],
+          "limitations": "순위 기준일·백핸드 형태 없음. 단식 타이틀 1개라고만 하고 대회명은 없음"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/taro-daniel/da81/bio",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "백핸드를 가장 좋은 샷으로 꼽음",
+            "2018 인디언웰스 예선 통과자로 조코비치 승리·3회전",
+            "2018 이스탄불 첫 타이틀, 오픈 시대 일본 남자 두 번째 클레이 투어 우승",
+            "2022 투어 대회 9곳 예선 통과로 1위",
+            "2022 호주오픈 예선 통과자로 머리 승리·3회전",
+            "2023 아카풀코 4위 루드 승리, 커리어 최대 승리",
+            "2024년 1월 오클랜드 결승 뒤 커리어 최고 58위"
+          ],
+          "limitations": "2024년 5월 23일 갱신. 백핸드 형태(원핸드/투핸드)·키 없음. 바이오는 성만 적음(조코비치·머리·루드)"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/tabilo-daniel-auckland-2024-final",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2024 오클랜드 결승 타빌로에 2-6, 5-7 패"
+          ],
+          "limitations": "없음"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/japan/taro-daniel",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "키 191cm",
+            "현재 단식 순위 161위(2026년 12월 9일 갱신 표시)"
+          ],
+          "limitations": "이 페이지의 호주오픈 최고 성적 요약은 2회전(2019, 2023)으로 나와 롤랑가로스 프로필·ATP 바이오(2022 3회전)와 다름"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/scores/stats-centre/live/2026/5014/qs035",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2026 상하이 예선 1회전 다니엘 대 모치즈키 경기 등록"
+          ],
+          "limitations": "날짜·결과·스코어 표시 안 됨"
+        }
+      ],
+      "removedClaims": [
+        "일본의 혼혈 베테랑",
+        "안정적인 스트로크",
+        "기존 signatureMatch·hexagonStats 등 출처 없는 서술"
+      ],
+      "notes": "male.ts 항목이 렌더. 공식 페이지 불일치: ausopen.com 선수 페이지 요약은 호주오픈 최고 성적을 2회전(2019, 2023)으로 표시하지만, 롤랑가로스 프로필 표는 2022 호주오픈 3회전, ATP 바이오는 '2022년 호주오픈 머리 승리로 3회전'을 명시 — 두 출처를 따라 3회전(2022)으로 씀. 키: 롤랑가로스 1.9m, 호주오픈 191cm(둘 다 표기). 백핸드: 바이오가 백핸드를 최고의 샷으로 꼽는다고만 함, 형태는 미확인 → 저장값 Two-handed 유지, 본문에서 형태 주장 안 함. 2016 리우 올림픽 삭 승리는 이름 확인 부담으로 제외. 2026 상하이 예선 결과는 미확인. careerStatus 미설정(은퇴 발표 없음, 2026년 10월 상하이 예선 출전 기록)."
+    },
+    {
+      "route": "/players/thiago-seyboth-wild",
+      "readerQuestion": "치아구 세이보치 빌드는 어떤 기록을 가진 브라질 선수인가요?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "thiago-seyboth-wild",
+          "field": "longBio",
+          "newValue": "브라질의 ATP 선수입니다. 2018년 US오픈 주니어 단식에서 우승했고, 2020년 산티아고에서 19세 와일드카드로 첫 ATP 투어 타이틀을 땄습니다. 2023년 롤랑가로스에서 다닐 메드베데프를 이기고 3회전에 올랐으며, 커리어 최고 순위는 2024년 5월의 58위입니다."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "thiago-seyboth-wild",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2020년 산티아고 ATP 투어 우승, 2023년 롤랑가로스 3회전 기록이 있는 브라질 선수입니다.",
+            "whyNotable": "<p>치아구 세이보치 빌드(Thiago Seyboth Wild)는 브라질 마레샬 칸지두 혼동(Marechal Candido Rondon) 출신의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/37719-t.seyboth%20wild\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>는 키 1.85m, 오른손잡이로 적고 있으며 백핸드 형태는 적지 않습니다.</p><p><a href=\"https://www.atptour.com/en/players/thiago-seyboth-wild/sx91/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2024년 8월 24일 갱신)가 적은 주요 기록입니다.</p><ul><li>2018년 US오픈 남자 주니어 단식에서 무세티(Musetti)를 이기고 우승했습니다.</li><li>2020년 산티아고에서 19세 와일드카드로 출전해 결승에서 루드(Ruud)를 이기고 첫 ATP 투어 타이틀을 땄습니다.</li><li>2023년 롤랑가로스 본선 데뷔에서 당시 세계 2위 다닐 메드베데프(Daniil Medvedev)를 이겼고, 바이오는 이를 커리어 최대 승리이자 그랜드슬램 첫 승으로 적었습니다.</li><li>2024년 인디언웰스·마이애미·마드리드 3회전 뒤 5월 커리어 최고 58위에 올랐습니다.</li></ul>",
+            "playStyle": "<p>이 페이지는 선수의 기술을 점수로 매기지 않습니다. 공식 자료가 그의 경기 방식을 따로 설명하지 않기 때문에, 기록을 볼 때 참고할 점만 정리했습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>남미 시즌(리우·산티아고 등) 성적과 다른 시기 성적의 차이</li><li>그랜드슬램 5세트 경기에서 후반 세트 운영</li></ul>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"세이보치 빌드 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>세이보치 빌드 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 프로필, 2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>2024·2025년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2023년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>2020·2024년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/37719-t.seyboth%20wild\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>의 연도별 그랜드슬램 단식 기록.</p><h3>첫 챌린저 우승과 첫 ATP 타이틀</h3><p><a href=\"https://www.atptour.com/en/news/five-things-to-know-thiago-seyboth-wild\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2020년 2월 27일 기사</a>에 따르면 그는 2019년 11월 과야킬에서 6일 동안 6경기를 이기고 첫 ATP 챌린저 타이틀을 땄습니다. 몇 달 뒤 2020년 산티아고에서 ATP 투어 첫 타이틀을 땄습니다(<a href=\"https://www.atptour.com/en/players/thiago-seyboth-wild/sx91/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>).</p>",
+            "fanAppeal": "<p><a href=\"https://www.atptour.com/en/news/five-things-to-know-thiago-seyboth-wild\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2020년 2월 기사</a>는 그가 여섯 살 때 구스타보 쿠에르텐(Gustavo Kuerten)을 처음 만났다고 소개했습니다. 브라질 테니스 팬이라면 함께 찾아볼 만한 이야기입니다.</p>",
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 19일.</strong></p><ul><li><a href=\"https://www.rolandgarros.com/en-us/players/37719-t.seyboth%20wild\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>: 2026년 롤랑가로스 예선 1회전을 이기고 2회전에서 졌습니다. 이 페이지에 기록된 가장 최근 그랜드슬램 본선은 2025년 호주오픈 1회전입니다.</li><li><a href=\"https://ausopen.com/players/brazil/thiago-seyboth-wild\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>가 2026년 12월 9일 갱신으로 표시한 단식 순위는 87위입니다.</li></ul><p>은퇴를 알린 공식 발표는 찾지 못했습니다. ATP 공식 바이오는 2024년 8월 이후 갱신되지 않았습니다.</p>",
+            "faq": [
+              {
+                "question": "ATP 투어 우승은 몇 번인가요?",
+                "answer": "ATP 공식 바이오와 롤랑가로스 공식 프로필 기준 1회, 2020년 산티아고입니다."
+              },
+              {
+                "question": "커리어 최고 순위는?",
+                "answer": "ATP 공식 바이오 기준 2024년 5월의 58위입니다."
+              },
+              {
+                "question": "그랜드슬램 최고 성적은?",
+                "answer": "2023년 롤랑가로스 3회전입니다. 이 대회에서 다닐 메드베데프를 이겼습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "thiago-seyboth-wild",
+          "field": "title",
+          "newValue": "치아구 세이보치 빌드 프로필 | 2020 산티아고 우승·2023 롤랑가로스 메드베데프 승리"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "thiago-seyboth-wild",
+          "field": "description",
+          "newValue": "브라질 선수 치아구 세이보치 빌드(Thiago Seyboth Wild)의 공식 기록 정리. 2018 US오픈 주니어 우승, 2020 산티아고 ATP 투어 우승, 2023 롤랑가로스 3회전, 커리어 최고 58위(2024년 5월)를 출처와 함께 담았습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "thiago-seyboth-wild",
+          "field": "aliases",
+          "newValue": [
+            "치아구 세이보치 빌드",
+            "티아고 세이보스 와일드",
+            "세이보치 빌드",
+            "Thiago Seyboth Wild",
+            "Seyboth Wild"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "thiago-seyboth-wild",
+          "field": "focus",
+          "newValue": "2020 산티아고 우승, 2023 롤랑가로스 메드베데프 승리, 2018 US오픈 주니어 우승, 커리어 최고 58위"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/37719-t.seyboth%20wild",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "마레샬 칸지두 혼동 출생, 키 1.85m, 오른손잡이",
+            "그랜드슬램 연도별 단식 기록(호주 1회전 2024·2025, 롤랑가로스 3회전 2023, 윔블던 2회전 2024, US오픈 1회전 2020·2024)",
+            "2026 롤랑가로스 예선 1회전 승, 2회전 패",
+            "단식 타이틀 1개"
+          ],
+          "limitations": "순위 기준일·백핸드 형태 없음"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/thiago-seyboth-wild/sx91/bio",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2018 US오픈 주니어 무세티 꺾고 우승",
+            "2020 산티아고 19세 와일드카드 우승, 결승에서 루드 승리",
+            "2023 롤랑가로스 본선 데뷔에서 2위 메드베데프 승리, 커리어 최대 승리·그랜드슬램 첫 승",
+            "2024년 5월 커리어 최고 58위, 인디언웰스·마이애미·마드리드 3회전"
+          ],
+          "limitations": "2024년 8월 24일 갱신. 산티아고 결승 스코어·상대 이름(성만 표기) 없음"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/five-things-to-know-thiago-seyboth-wild",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2019년 11월 과야킬 첫 챌린저 타이틀, 6일 동안 6승",
+            "여섯 살 때 쿠에르텐을 처음 만남"
+          ],
+          "limitations": "2020년 2월 27일 기사로 산티아고 결승 결과 없음"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/brazil/thiago-seyboth-wild",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "현재 단식 순위 87위(2026년 12월 9일 갱신 표시)"
+          ],
+          "limitations": "연도별 기록 없음"
+        }
+      ],
+      "removedClaims": [
+        "리듬을 한 번에 바꾸는 공격성",
+        "폭발적인 샷 메이킹과 과감한 타이밍",
+        "기존 signatureMatch·hexagonStats 등 출처 없는 서술"
+      ],
+      "notes": "male.ts 항목이 렌더. 산티아고 2020 결승 스코어는 ATP 결과 페이지가 robots로 막혀 열지 못해 쓰지 않음(바이오 'win over Ruud in the final'만 사용, 상대는 성으로만 표기). 무세티·루드도 공식 바이오가 성만 적어 성으로 표기. 쿠에르텐 이름은 기사 원문 확인 필요 시 성만 남겨도 됨. 2025년 이후 ATP 결승·우승은 ATP 검색에서 찾지 못함(활동 페이지 빈 템플릿). 백핸드 형태 공식 미확인 → 저장값 유지, 본문 주장 없음. careerStatus 미설정. 한국어 표기 '치아구 세이보치 빌드'는 기존 표기 유지."
+    },
+    {
+      "route": "/players/tomas-martin-etcheverry",
+      "readerQuestion": "토마스 마르틴 에체베리는 어떤 기록을 가진 선수이고 2026년에는 어땠나요?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "tomas-martin-etcheverry",
+          "field": "longBio",
+          "newValue": "아르헨티나 라플라타 출신의 ATP 선수입니다. 2023년 롤랑가로스에서 8강에 올랐고, 2026년 2월 리우데자네이루에서 알레한드로 타빌로를 이기고 첫 ATP 투어 타이틀을 땄습니다. 커리어 최고 순위는 2026년 5월의 25위입니다."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "tomas-martin-etcheverry",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2026년 리우데자네이루에서 첫 ATP 투어 타이틀을 딴 아르헨티나 선수, 2023년 롤랑가로스 8강 기록의 에체베리입니다.",
+            "whyNotable": "<p>토마스 마르틴 에체베리(Tomas Martin Etcheverry)는 아르헨티나 라플라타 출신의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/36989-tm.etcheverry\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>는 키 1.95m(<a href=\"https://ausopen.com/players/argentina/tomas-martin-etcheverry\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 196cm), 오른손잡이로 적고 있으며 백핸드 형태는 적지 않습니다.</p><p><a href=\"https://www.atptour.com/en/players/tomas-martin-etcheverry/ea24/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 27일 갱신)가 적은 주요 기록입니다.</p><ul><li>2023년 롤랑가로스에서 한 세트도 내주지 않고 8강에 올랐습니다.</li><li>2026년 리우데자네이루에서 첫 ATP 투어 타이틀을 땄습니다.</li><li>커리어 최고 순위는 2026년 5월의 25위입니다.</li></ul>",
+            "playStyle": "<p>이 페이지는 선수의 기술을 점수로 매기지 않습니다. <a href=\"https://www.atptour.com/en/players/tomas-martin-etcheverry/ea24/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>는 그의 챌린저 우승 3개(2021 페루자, 2021 트리에스테, 2022 콘셉시온-2)가 모두 클레이코트 대회였다고 적고 있습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>리우 2026처럼 하루에 두 경기를 치르는 상황에서 체력을 어떻게 나누는지</li><li>3세트 접전에서 마지막 세트 타이브레이크 운영(2024 리옹 결승 참고)</li></ul>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"에체베리 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>에체베리 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 프로필, 2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2024·2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>8강</td><td>2023년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2023·2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>4회전</td><td>2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/36989-tm.etcheverry\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>의 연도별 그랜드슬램 단식 기록.</p><h3>ATP 투어 결승 4번</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"에체베리 ATP 투어 결승\" tabindex=\"0\"><table><caption>에체베리 ATP 투어 단식 결승(ATP 공식 바이오·기사, 2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">연도·대회</th><th scope=\"col\">결과</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2023년 산티아고</th><td>결승 진출(첫 투어 결승)</td><td><a href=\"https://www.atptour.com/en/players/tomas-martin-etcheverry/ea24/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a></td></tr><tr><th scope=\"row\">2023년 휴스턴</th><td>결승 진출(두 번째 투어 결승)</td><td><a href=\"https://www.atptour.com/en/players/tomas-martin-etcheverry/ea24/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a></td></tr><tr><th scope=\"row\">2024년 리옹</th><td>조반니 음페치 페리카르(Giovanni Mpetshi Perricard)에게 4-6, 6-1, 6-7(7) 패</td><td><a href=\"https://www.atptour.com/en/news/etcheverry-mpetshi-perricard-lyon-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 5월 25일 기사</a></td></tr><tr><th scope=\"row\">2026년 리우데자네이루</th><td>알레한드로 타빌로(Alejandro Tabilo)에게 3-6, 7-6(3), 6-4 승, 우승</td><td><a href=\"https://www.atptour.com/en/news/rio-de-janeiro-2026-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 2월 23일 기사</a></td></tr></tbody></table></div><p>2024년 리옹 결승에서는 마지막 세트 타이브레이크에서 매치포인트를 잡았지만, 기사에 따르면 음페치 페리카르가 이를 막아 냈습니다. 2026년 리우에서는 같은 날 비트 코프리바(Vit Kopriva)와의 준결승을 이긴 뒤 결승까지 치렀습니다(<a href=\"https://www.atptour.com/en/news/rio-de-janeiro-2026-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</p>",
+            "fanAppeal": "<p>2026년 리우 우승은 투어 결승 네 번째 도전에서 나온 첫 타이틀입니다. <a href=\"https://www.atptour.com/en/news/rio-de-janeiro-2026-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 2월 23일 기사</a>는 이 우승으로 라이브 랭킹이 18계단 오른 33위가 되며 2025년 2월 이후 처음 40위 안으로 돌아온다고 적었습니다.</p>",
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 19일.</strong></p><ul><li><a href=\"https://www.rolandgarros.com/en-us/players/36989-tm.etcheverry\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>의 2026년 그랜드슬램 기록: 호주오픈 3회전, 롤랑가로스 1회전, 윔블던 1회전, US오픈 4회전.</li><li><a href=\"https://www.atptour.com/en/players/tomas-martin-etcheverry/ea24/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>: 2026년 5월 커리어 최고 25위.</li><li><a href=\"https://ausopen.com/players/argentina/tomas-martin-etcheverry\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>가 2026년 12월 9일 갱신으로 표시한 단식 순위는 29위입니다.</li></ul>",
+            "faq": [
+              {
+                "question": "에체베리의 ATP 투어 우승은?",
+                "answer": "2026년 리우데자네이루 1회입니다. 결승에서 알레한드로 타빌로를 3-6, 7-6(3), 6-4로 이겼습니다. 그 전에는 2023년 산티아고, 2023년 휴스턴, 2024년 리옹에서 결승에 진출했습니다."
+              },
+              {
+                "question": "그랜드슬램 최고 성적은?",
+                "answer": "2023년 롤랑가로스 8강입니다. 2026년에는 US오픈 4회전에 올랐습니다."
+              },
+              {
+                "question": "커리어 최고 순위는?",
+                "answer": "ATP 공식 바이오 기준 2026년 5월의 25위입니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "tomas-martin-etcheverry",
+          "field": "title",
+          "newValue": "토마스 마르틴 에체베리 프로필 | 2026 리우 우승·2023 롤랑가로스 8강·최고 25위"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "tomas-martin-etcheverry",
+          "field": "description",
+          "newValue": "아르헨티나 선수 토마스 마르틴 에체베리(Tomas Martin Etcheverry)의 공식 기록 정리. 2026 리우데자네이루 첫 ATP 투어 우승, ATP 결승 4회, 2023 롤랑가로스 8강, 2026 US오픈 4회전, 커리어 최고 25위(2026년 5월)를 출처와 함께 담았습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "tomas-martin-etcheverry",
+          "field": "aliases",
+          "newValue": [
+            "토마스 마르틴 에체베리",
+            "에체베리",
+            "Tomas Martin Etcheverry",
+            "Etcheverry",
+            "에체베리 롤랑가로스"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "tomas-martin-etcheverry",
+          "field": "focus",
+          "newValue": "2026 리우 우승, ATP 결승 4회, 2023 롤랑가로스 8강, 커리어 최고 25위"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/36989-tm.etcheverry",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "라플라타 출생, 키 1.95m, 오른손잡이",
+            "그랜드슬램 연도별 단식 기록(호주 3회전 2024·2026, 롤랑가로스 8강 2023, 윔블던 2회전 2023·2024, US오픈 4회전 2026)",
+            "2026 그랜드슬램: 호주 3회전·롤랑가로스 1회전·윔블던 1회전·US오픈 4회전"
+          ],
+          "limitations": "순위 기준일·백핸드 형태 없음"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/tomas-martin-etcheverry/ea24/bio",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2023 롤랑가로스 무실세트 8강",
+            "2023 산티아고 첫 투어 결승, 2023 휴스턴 두 번째 투어 결승",
+            "2024 리옹 결승(음페치 페리카르)",
+            "2026 리우 첫 ATP 투어 타이틀",
+            "2026년 5월 커리어 최고 25위",
+            "2021 페루자·2021 트리에스테·2022 콘셉시온-2 클레이 챌린저 우승"
+          ],
+          "limitations": "2026년 8월 27일 갱신. 2023 산티아고·휴스턴 결승 상대·스코어 없음. 2026 US오픈 언급 없음"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/etcheverry-mpetshi-perricard-lyon-2024-final",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2024 리옹 결승 음페치 페리카르 6-4, 1-6, 7-6(7) 승",
+            "음페치 페리카르가 마지막 세트 타이브레이크에서 매치포인트를 막음"
+          ],
+          "limitations": "없음"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/rio-de-janeiro-2026-sunday",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2026 리우 결승 타빌로에 3-6, 7-6(3), 6-4 승",
+            "같은 날 코프리바와 준결승",
+            "라이브 랭킹 18계단 상승 33위, 지난해 2월 이후 처음 톱40 복귀"
+          ],
+          "limitations": "준결승 스코어 없음"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/argentina/tomas-martin-etcheverry",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "현재 단식 순위 29위(2026년 12월 9일 갱신 표시)",
+            "키 196cm",
+            "호주오픈 최고 3회전(2024, 2026)"
+          ],
+          "limitations": "연도별 전체 기록 없음"
+        }
+      ],
+      "removedClaims": [
+        "클레이 기반의 반복형 테니스로 흐름을 길게 끔",
+        "높은 볼 견딤 능력",
+        "기존 signatureMatch·hexagonStats 등 출처 없는 서술"
+      ],
+      "notes": "male.ts 항목이 렌더. 결승 수: ATP 바이오 기준 4회(2023 산티아고, 2023 휴스턴, 2024 리옹, 2026 리우) — 2023년 두 결승은 상대·스코어를 공식 페이지에서 열지 못해 '결승 진출'로만 씀(바이오가 2026 리우를 첫 타이틀로 적으므로 이전 결승은 우승 아님). 2026년 8월 27일 이후 ATP 결승은 ATP 검색에서 찾지 못함. US오픈 2026 4회전은 롤랑가로스 프로필 표 기준이며 상대 이름은 US오픈 기사를 열지 못해 생략. 백핸드 형태 공식 미확인 → 저장값 유지, 본문 주장 없음. playStyle의 '클레이'는 바이오의 'clay-court' 챌린저 타이틀 서술에만 근거. careerStatus 미설정."
+    }
+  ]
+}

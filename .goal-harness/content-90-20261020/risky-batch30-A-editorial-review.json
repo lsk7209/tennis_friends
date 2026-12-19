@@ -1,0 +1,261 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-19T20:54:13+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/duckhee-lee, /players/seongchan-hong, /players/soonwoo-kwon, /players/rinky-hijikata, /players/roberto-carballes-baena (branch content/risky-batch-30, src/data/players/male.ts + src/lib/player-search-seo.ts; no static folders; old batch-29 text and hexagonStats fully removed)",
+  "sourceAccess": "WebFetch로 직접 재확인: 롤랑가로스 선수 페이지 5개(그랜드슬램 단식·복식 표, 최고 순위, 타이틀 수), ATP 바이오 4개(이덕희·권순우·히지카타·카르바예스 바에나; 홍성찬 ATP 개요는 빈 템플릿), ATP 기사(2021 아스타나, 2023 애들레이드 2, 2026 우시, 2023 도쿄 복식, 2025 윔블던 복식, 2026 파리 특집·조코비치전·3회전, 2018 키토, 2023 마라케시), ATP 영상(2024 마라케시 결승, 홍성찬 데이비스컵), ATP 모나스티르 결과 페이지, ITF 이덕희 인터뷰, ITF 호주오픈 주니어 역대 기록 PDF, ITF 홍성찬 페이지, 데이비스컵 홍성찬 페이지, 호주오픈 이덕희 페이지. WebSearch(atptour.com)로 2017/2024 이후 결승·타이틀 확인. 열지 못한 것: ATP 산티아고 2020 복식 기사(client_error, 검색 결과 제목과 롤랑가로스 복식 타이틀 1로 확인), ATP 부산 챌린저 결과(robots 차단), ATP 순위 이력·개요(빈 템플릿), ATP 챌린저 미디어 가이드 PDF(미확인).",
+  "items": [
+    {
+      "route": "/players/duckhee-lee",
+      "contentHash": "c7137ec2a94d11489c38db37fd35b0d1360e8f175103ede09ed77dee10e88708",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "청각장애를 ATP 바이오의 'diagnosed as deaf at age 2'와 ITF 기사 표현 그대로 '청각장애'로 정확하고 존중하는 어조로 적었고, 장애가 경기에 미치는 영향을 추측하지 않는다고 명시했습니다.",
+        "2019 윈스턴세일럼 '청각장애 선수 첫 ATP 본선 승리'를 ITF 2019년 9월 30일 기사로 정확히 뒷받침했습니다.",
+        "최고 130위(2017년 4월 10일), 제천 출신, 170cm, 오른손잡이, 2013년 프로 전향, 현재 순위(1623위/1269위)가 롤랑가로스·호주오픈·ATP 공식 페이지와 모두 일치합니다.",
+        "옛 글의 과장된 수식어와 hexagonStats가 모두 사라졌고 그랜드슬램 본선 기록이 없다는 점(2017 호주오픈 예선 3라운드)도 정확히 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자(backhand: Two-handed)",
+          "reason": "프로필 상자에 '투핸드'가 표시되지만 내가 연 공식 자료(롤랑가로스·ATP 바이오 등) 어디에도 백핸드 형태가 없어 확인되지 않음(반대 자료도 없어 거부 사유는 아님).",
+          "fix": "공식 자료로 백핸드 형태를 확인하거나, 확인 전까지 프로필 상자에 미확인 표시를 하도록 데이터를 정리."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "playStyle 세 번째 항목",
+          "reason": "'기사는 극복해야 할 장벽이 많다고도 적었습니다'라고 썼지만 ITF 기사에서 이 말은 기사 서술이 아니라 이덕희 본인의 발언('it is difficult as there are a lot of barriers to overcome')입니다.",
+          "fix": "'본인은 극복해야 할 장벽이 많아 어렵다고 말했습니다'로 발언 주체를 바로잡기."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory 표 2013년 행",
+          "reason": "ATP 바이오의 2013년 쓰쿠바 퓨처스 서술은 예선을 거친 2회전 진출로 읽혀, '2회전 진출로 첫 ATP 순위 포인트'라는 요약이 예선/본선 구분을 흐립니다.",
+          "fix": "바이오 원문 표현(예선 통과 여부 포함)대로 다시 옮기기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "recentForm",
+          "reason": "2019년 이후 커리어(투어 레벨 통산 3승 3패 등 호주오픈 공식 페이지에 있는 정보)가 거의 비어 있어 독자가 현재 위치를 파악하기 어렵습니다.",
+          "fix": "호주오픈 공식 페이지의 투어 레벨 통산 3승 3패 등 확인 가능한 최근 기록을 추가."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory",
+          "reason": "연도별 기록이 2017년에서 끝나고 2018~2026년 활동이 없습니다.",
+          "fix": "ATP 챌린저 결과·데이비스컵 기록 등 공식 페이지로 확인되는 2018년 이후 주요 기록을 보강."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "fanAppeal 첫 문장",
+          "reason": "'숫자보다 의미로 기억되는 경우가 많습니다'는 근거 없는 일반화입니다.",
+          "fix": "ITF가 '역사를 썼다'고 표현했다는 사실만 남기고 일반화 문장은 삭제."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-lee",
+          "url": "https://www.atptour.com/en/players/duckhee-lee/le01/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "2017-06-29 갱신",
+            "두 살 때 deaf 진단",
+            "최고 130위 2017-04-10",
+            "좋아하는 샷 포핸드·하드코트·US오픈",
+            "고향과 스페인 훈련",
+            "7세 사촌 따라 시작",
+            "2012 주니어 5회 우승 30-1",
+            "2014 주니어 3위·US오픈 주니어 8강",
+            "2015 호주오픈 주니어 8강",
+            "2016 200위 진입·가오슝 결승(정현에게 패)·퓨처스 3회 우승",
+            "2017 데이비스컵 데뷔(우즈베키스탄)·호주오픈 예선 3라운드"
+          ]
+        },
+        {
+          "id": "itf-lee-qa",
+          "url": "https://www.world.tennis/en/news-and-media/articles/duckhee-lee-qa/",
+          "official": true,
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "2019-09-30 기사",
+            "2019 윈스턴세일럼에서 청각장애 선수 첫 ATP 본선 승리, made history",
+            "부모님의 더 큰 사랑 발언",
+            "장벽 발언은 본인 말"
+          ]
+        },
+        {
+          "id": "rg-lee",
+          "url": "https://www.rolandgarros.com/en-us/players/31078-d.lee",
+          "official": true,
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "제천 출생, 1.70m, 오른손잡이",
+            "최고 130위, 타이틀 0",
+            "그랜드슬램 표 없음"
+          ]
+        },
+        {
+          "id": "ao-lee",
+          "url": "https://ausopen.com/players/south-korea/duckhee-lee",
+          "official": true,
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "170cm, 오른손잡이, 2013 프로 전향",
+            "단식 1623위·복식 1269위(2026-12-09 갱신)",
+            "투어 통산 3승 3패"
+          ]
+        },
+        {
+          "id": "atp-search-lee",
+          "url": "https://www.atptour.com/en/players/atp-head-2-head/neil-oberleitner-vs-duckhee-lee/O0AD/LE01",
+          "official": true,
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "ATP 뉴스 검색에서 2017년 이후 ATP 투어 결승·타이틀 기사 발견되지 않음(검색 결과 페이지)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/soonwoo-kwon",
+      "contentHash": "0491fea1ef062cc7d51ac34ad0ac91e86a693550a31bfca1f2a11ebb89a8a122",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ATP 투어 단식 2회 우승(2021 아스타나 vs 덕워스, 2023 애들레이드 2 vs 바우티스타 아굿)과 '오픈 시대 두 번째 한국 남자 우승자', '여러 타이틀을 딴 첫 한국 선수' 표현이 ATP 기사와 정확히 일치합니다.",
+        "signatureMatch(6-4, 3-6, 7-6(4), 2시간 43분, 타이브레이크 3-4에서 4연속 포인트, 럭키 루저, 2018 체키나토 이후 첫 럭키 루저 우승)가 출처 기사와 모두 일치합니다.",
+        "그랜드슬램 단식 대회별 최고 성적(호주 2R 2022, 롤랑가로스 3R 2021, 윔블던 2R 2021·2026, US오픈 2R 2020·2022)이 롤랑가로스 공식 표와 정확히 일치합니다.",
+        "2026년 군 복무(18개월) 중 판티엣 1·광주·우시 챌린저 우승과 우시 결승 점수(6-2, 7-6(2))를 2026년 5월 ATP 기사로 정확히 확인했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자(backhand: Two-handed)",
+          "reason": "프로필 상자에 '투핸드'가 표시되지만 내가 연 공식 자료(롤랑가로스·ATP 바이오 등) 어디에도 백핸드 형태가 없어 확인되지 않음(반대 자료도 없어 거부 사유는 아님).",
+          "fix": "공식 자료로 백핸드 형태를 확인하거나, 확인 전까지 프로필 상자에 미확인 표시를 하도록 데이터를 정리."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm 두 번째 항목",
+          "reason": "ATP 챌린저 미디어 가이드의 '2026년 19승 5패, 우승 3회' 수치는 내가 직접 열어 확인하지 못했습니다.",
+          "fix": "PDF의 해당 쪽을 다시 확인해 수치와 갱신일을 대조하거나 확인되는 ATP 기사 수치만 남기기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "growthStory·recentForm",
+          "reason": "2023년 복귀 이후 2024~2025년 활동과 입대 시점이 빠져 2026년 군 복무 이야기로 바로 건너뜁니다.",
+          "fix": "공식 자료로 확인되는 2024~2025년 주요 결과와 입대 시점을 한두 줄 보강."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 그랜드슬램 표",
+          "reason": "표가 단식만 다루며, 롤랑가로스 표에 있는 복식 최고 성적(2022 호주오픈 복식 3회전)은 언급이 없습니다.",
+          "fix": "표 아래에 복식 최고 성적을 한 줄 추가하거나 단식 전용임을 명시."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-kwon",
+          "url": "https://www.rolandgarros.com/en-us/players/34679-s.kwon",
+          "official": true,
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "상주 출생, 1.80m, 오른손잡이",
+            "최고 52위, 현재 140위",
+            "단식 타이틀 2",
+            "그랜드슬램 표 2018~2026(단식·복식)"
+          ]
+        },
+        {
+          "id": "atp-bio-kwon",
+          "url": "https://www.atptour.com/en/players/soonwoo-kwon/kf17/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "2024-05-23 갱신",
+            "타이틀 2회와 최고 52위",
+            "10세 시작, 16세 서울",
+            "챌린저 2019 요코하마·서울, 2021 비엘라 2",
+            "2021 이스트본 럭키 루저 4강",
+            "2022 데이비스컵 파이널스 오제알리아심(13위) 승리",
+            "2023 도하 뒤 어깨 부상 6개월, US오픈 복귀",
+            "하드코트 선호"
+          ]
+        },
+        {
+          "id": "atp-2021-astana",
+          "url": "https://www.atptour.com/en/news/soonwoo-kwon-first-time-winner-spotlight-2021-nur-sultan",
+          "official": true,
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "2021-09-26, 결승 상대 덕워스",
+            "오픈 시대 두 번째 한국 남자 투어 우승, 이전은 2003 시드니 이형택"
+          ]
+        },
+        {
+          "id": "atp-2023-adelaide",
+          "url": "https://www.atptour.com/en/news/bautista-agut-kwon-adelaide-2-2023-saturday-final",
+          "official": true,
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "2023-01-14 결승 6-4 3-6 7-6(4)",
+            "2시간 43분",
+            "럭키 루저, 체키나토 2018 이후 첫 럭키 루저 우승",
+            "3-4에서 4연속 포인트",
+            "여러 ATP 타이틀을 딴 첫 한국 선수"
+          ]
+        },
+        {
+          "id": "atp-2026-wuxi",
+          "url": "https://www.atptour.com/en/news/kwon-wuxi-challenger-2026-title",
+          "official": true,
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "2026-05-11, 18개월 군 복무",
+            "우시 결승 6-2 7-6(2)",
+            "판티엣 1(1월)·광주(4월)·우시(5월)",
+            "윔블던·US오픈 순위 확보 발언"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "reviewer-stated reviewedAt was 2026-12-19T20:52:37+09:00; set to the review file's write time",
+  "checkedAt": "2026-12-19T20:54:13+09:00",
+  "postReviewEdits": []
+}
