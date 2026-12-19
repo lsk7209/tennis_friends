@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:37:11.340Z",
+  "updatedAt": "2026-12-19T11:59:36.785Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -88278,9 +88278,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 30 ATP group A author (executor)",
+      "readerQuestion": "이덕희는 어떤 기록을 남긴 선수이고 공식 자료로 확인되는 사실은 무엇인가?",
       "differentiation": null,
       "before": {
         "contentHash": "e32cf25ac31566128d4071b36cb8a0890d40c6055ee01f2bfd4358630a236865",
@@ -88291,18 +88291,89 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "d87a9b87dadab11002e126a6c752fee5b104e170f7907311bb97bc73af5f7c73",
-        "scores": {},
-        "score": null,
+        "contentHash": "c7137ec2a94d11489c38db37fd35b0d1360e8f175103ede09ed77dee10e88708",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/duckhee-lee/le01/bio",
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "2017-06-29 갱신",
+            "두 살 때 deaf 진단",
+            "최고 130위 2017-04-10",
+            "좋아하는 샷 포핸드·하드코트·US오픈",
+            "고향과 스페인 훈련",
+            "7세 사촌 따라 시작",
+            "2012 주니어 5회 우승 30-1",
+            "2014 주니어 3위·US오픈 주니어 8강",
+            "2015 호주오픈 주니어 8강",
+            "2016 200위 진입·가오슝 결승(정현에게 패)·퓨처스 3회 우승",
+            "2017 데이비스컵 데뷔(우즈베키스탄)·호주오픈 예선 3라운드"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/duckhee-lee-qa/",
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "2019-09-30 기사",
+            "2019 윈스턴세일럼에서 청각장애 선수 첫 ATP 본선 승리, made history",
+            "부모님의 더 큰 사랑 발언",
+            "장벽 발언은 본인 말"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/31078-d.lee",
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "제천 출생, 1.70m, 오른손잡이",
+            "최고 130위, 타이틀 0",
+            "그랜드슬램 표 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/south-korea/duckhee-lee",
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "170cm, 오른손잡이, 2013 프로 전향",
+            "단식 1623위·복식 1269위(2026-12-09 갱신)",
+            "투어 통산 3승 3패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/atp-head-2-head/neil-oberleitner-vs-duckhee-lee/O0AD/LE01",
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "ATP 뉴스 검색에서 2017년 이후 ATP 투어 결승·타이틀 기사 발견되지 않음(검색 결과 페이지)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-19T20:54:13+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-A-editorial-review.json",
+        "contentHash": "c7137ec2a94d11489c38db37fd35b0d1360e8f175103ede09ed77dee10e88708"
       },
       "checks": [],
       "deployment": {
@@ -88316,7 +88387,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -100769,9 +100840,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 30 ATP group B author (executor)",
+      "readerQuestion": "로만 사피울린은 어떤 기록을 가진 선수이고 2026년에는 어떻게 지냈나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3d05c0f76b4b686baeefb53b6247f0a99d114fbd666c4ea31f900d6ad1e7d9b3",
@@ -100782,18 +100853,90 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "ec0b91e7df2119170ecdf8c06cc982c65cc43fceca4a0f2f9f9c434b4e9f5aa7",
-        "scores": {},
-        "score": null,
+        "contentHash": "55807970ac5e005b28632781886cb28ecebd31047283f759c9f376d2b063271b",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/33560-r.safiullin",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "출생지 포돌스크, 1.85m, 오른손",
+            "최고 순위 36, 단식 타이틀 0",
+            "그랜드슬램 연도별 기록 전체(2026: RG 1R, 윔블던 4R, US 1R)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/roman-safiullin/sx50/bio",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2026-08-28 갱신",
+            "2015 호주오픈 주니어 우승, 105-21, 11개",
+            "2022 마르세유 치치파스 승·첫 4강, 2022년 8월 톱100",
+            "2023 윔블던 92위 8강·키리오스 이후 최저 순위",
+            "2023 파리 알카라스 승 3R",
+            "커리어 최고 36위 2024년 1월",
+            "2026 16-1, 오에이라스-3·마우트하우젠 챌린저 우승",
+            "투어 결승은 청두만 기재"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/zverev-safiullin-chengdu-2023-tuesday-final",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2023-09-26, 즈베레프 6-7(2) 7-6(5) 6-3, 첫 투어 결승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/safiullin-fonseca-wimbledon-2026-friday",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2026-07-03, 폰세카 6-3 6-3 6-3, 132위, 2026 투어 승리 없음, US오픈 후 부상, 반년 전 복귀 불확실 발언"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/russia/roman-safiullin",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2026-12-09 갱신 순위 74위, 최고 36위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/medvedev-rublev-hangzhou-2026-final",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2026 항저우 결승은 메드베데프-루블료프(사피울린 결승 아님, 검색 결과 제목으로 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-19T20:52:27+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json",
+        "contentHash": "55807970ac5e005b28632781886cb28ecebd31047283f759c9f376d2b063271b"
       },
       "checks": [],
       "deployment": {
@@ -100807,7 +100950,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -101870,9 +102013,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 30 ATP group A author (executor)",
+      "readerQuestion": "권순우는 ATP 투어에서 무엇을 이뤘고 2026년 현재 어떤 상태인가?",
       "differentiation": null,
       "before": {
         "contentHash": "caca8dc0f82aed2828d67875a27587e97ee4b4c90f6058d13b6bcb697ebf32ab",
@@ -101883,18 +102026,90 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "032520d591d85851a1483e878c363f69e7612986ebd7fc3f457f516cca36b39c",
-        "scores": {},
-        "score": null,
+        "contentHash": "0491fea1ef062cc7d51ac34ad0ac91e86a693550a31bfca1f2a11ebb89a8a122",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/34679-s.kwon",
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "상주 출생, 1.80m, 오른손잡이",
+            "최고 52위, 현재 140위",
+            "단식 타이틀 2",
+            "그랜드슬램 표 2018~2026(단식·복식)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/soonwoo-kwon/kf17/bio",
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "2024-05-23 갱신",
+            "타이틀 2회와 최고 52위",
+            "10세 시작, 16세 서울",
+            "챌린저 2019 요코하마·서울, 2021 비엘라 2",
+            "2021 이스트본 럭키 루저 4강",
+            "2022 데이비스컵 파이널스 오제알리아심(13위) 승리",
+            "2023 도하 뒤 어깨 부상 6개월, US오픈 복귀",
+            "하드코트 선호"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/soonwoo-kwon-first-time-winner-spotlight-2021-nur-sultan",
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "2021-09-26, 결승 상대 덕워스",
+            "오픈 시대 두 번째 한국 남자 투어 우승, 이전은 2003 시드니 이형택"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/bautista-agut-kwon-adelaide-2-2023-saturday-final",
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "2023-01-14 결승 6-4 3-6 7-6(4)",
+            "2시간 43분",
+            "럭키 루저, 체키나토 2018 이후 첫 럭키 루저 우승",
+            "3-4에서 4연속 포인트",
+            "여러 ATP 타이틀을 딴 첫 한국 선수"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/kwon-wuxi-challenger-2026-title",
+          "checkedAt": "2026-12-19T20:54:13+09:00",
+          "claims": [
+            "2026-05-11, 18개월 군 복무",
+            "우시 결승 6-2 7-6(2)",
+            "판티엣 1(1월)·광주(4월)·우시(5월)",
+            "윔블던·US오픈 순위 확보 발언"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-19T20:54:13+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-A-editorial-review.json",
+        "contentHash": "0491fea1ef062cc7d51ac34ad0ac91e86a693550a31bfca1f2a11ebb89a8a122"
       },
       "checks": [],
       "deployment": {
@@ -101908,7 +102123,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -102301,9 +102516,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 30 ATP group B author (executor)",
+      "readerQuestion": "수밋 나갈은 어떤 기록을 가진 인도 선수이고 지금은 어떤 상태인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "7924c56c7b090f4fee94c3f21f1bb84ca07c34a95fe26daf2a9290f2c4042c2d",
@@ -102314,18 +102529,78 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "cc253ef409e1fefaa0c989cb23d2995c70ff7003e5dd184039226984d7c6294f",
-        "scores": {},
-        "score": null,
+        "contentHash": "5968bee8107a32553df2322296f40554e35757b98c2fb954a0a45497d76b4869",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 5
+        },
+        "score": 90,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/31098-s.nagal",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "자자르, 1.77m, 오른손, 최고 68, 타이틀 0",
+            "그랜드슬램 연도별 기록(2019~2025)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/sumit-nagal/n897/bio",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2024-08-23 갱신",
+            "2018 푸네 데뷔, 2021 부에노스아이레스 첫 8강",
+            "2019 US오픈 페더러 1R",
+            "2024 몬테카를로 아르날디 승, 클레이 M1000 첫 인도 선수",
+            "68위 2024년 7월",
+            "챌린저 6회 목록"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/nagal-australian-open-2024-feature",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2024-01-17, 31번 시드 부블리크 스트레이트 승, 1989년 이후 첫 시드 격파"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.daviscup.com/en/news/india-vs-netherlands-nagal-return-boosts-hosts-hopes",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "인도 1위, 부상 복귀, 네덜란드전 팀 주도(게시일 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/india/sumit-nagal",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2026-12-09 순위 260, 178cm, 최고 68"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-19T20:52:27+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json",
+        "contentHash": "5968bee8107a32553df2322296f40554e35757b98c2fb954a0a45497d76b4869"
       },
       "checks": [],
       "deployment": {
@@ -102339,7 +102614,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -102406,9 +102681,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 30 ATP group B author (executor)",
+      "readerQuestion": "타로 다니엘은 어떤 기록을 가진 일본 선수인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "8e5737517680baaa38d41e825314ac70cea4c2a8301f91980d98c304ac0b906e",
@@ -102419,18 +102694,71 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "bd967f6b9ac4935386a5ae16d0a16b3bea7d29b8f211ea1b04b932768efb4db0",
-        "scores": {},
-        "score": null,
+        "contentHash": "a344afa44dbd9457299eeb25447c098172beee043b70259a87a34d2da454dc9b",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 5
+        },
+        "score": 90,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/26227-t.daniel",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "뉴욕 출생, 1.9m, 오른손, 최고 58, 타이틀 1",
+            "그랜드슬램 연도별 기록(2014~2025)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/taro-daniel/da81/bio",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2024-05-23 갱신",
+            "2018 인디언웰스 조코비치",
+            "2018 이스탄불 첫 타이틀·오픈 시대 일본 남자 두 번째 클레이 우승",
+            "2022 호주오픈 머리",
+            "2023 아카풀코 루드 최대 승리",
+            "오클랜드 두 번째 결승 후 58위(2024년 1월)",
+            "2022 예선 통과 9개 대회 1위",
+            "백핸드를 최고 샷으로 꼽음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/tabilo-daniel-auckland-2024-final",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2024-01-13, 타빌로 6-2 7-5"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/japan/taro-daniel",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2026-12-09 순위 161, 191cm, 타이틀 1, 최고 58"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-19T20:52:27+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json",
+        "contentHash": "a344afa44dbd9457299eeb25447c098172beee043b70259a87a34d2da454dc9b"
       },
       "checks": [],
       "deployment": {
@@ -102444,7 +102772,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -102913,9 +103241,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 30 ATP group B author (executor)",
+      "readerQuestion": "치아구 세이보치 빌드는 어떤 기록을 가진 브라질 선수인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "1a4d41f10bf38fffd3386fe0f0d10df2d9a296dc50a72da0a4c5ce3f0ed0f8f3",
@@ -102926,18 +103254,69 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "d1976759248597c51d886346568bd4f75641df6e0c1975928e589a4a811931a4",
-        "scores": {},
-        "score": null,
+        "contentHash": "40a154b965e571df526bcedb52ea342f70de6109e257458e0dbe7d164bc7758e",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 8,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 90,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/37719-t.seyboth%20wild",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "마레샬 칸지두 혼동 출생, 1.85m, 오른손, 최고 58, 타이틀 1",
+            "그랜드슬램 연도별 기록, 2026 롤랑가로스 예선 2경기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/thiago-seyboth-wild/sx91/bio",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2024-08-24 갱신",
+            "2018 US오픈 주니어(무세티)",
+            "2020 산티아고 19세 WC 우승(루드)",
+            "2023 롤랑가로스 2위 메드베데프 승, 최대·그랜드슬램 첫 승",
+            "2024 IW·마이애미·마드리드 3R, 58위 2024년 5월"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/five-things-to-know-thiago-seyboth-wild",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2019년 11월 과야킬 6일 6승 첫 챌린저",
+            "여섯 살 때 쿠에르텐을 만남"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/brazil/thiago-seyboth-wild",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2026-12-09 순위 87, 185cm, 타이틀 1, 최고 58"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-19T20:52:27+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json",
+        "contentHash": "40a154b965e571df526bcedb52ea342f70de6109e257458e0dbe7d164bc7758e"
       },
       "checks": [],
       "deployment": {
@@ -102951,7 +103330,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -103178,9 +103557,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 30 ATP group B author (executor)",
+      "readerQuestion": "토마스 마르틴 에체베리는 어떤 기록을 가진 선수이고 2026년에는 어땠나요?",
       "differentiation": null,
       "before": {
         "contentHash": "bbfb341fa0fb7b7a966d8ad7e9e64c1f38392203e6e34f6d53ec543b363fcd20",
@@ -103191,18 +103570,77 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "b236ceb502aabd60d888bb9a8dabb95816ae6d1b1e3387213eb1a9c1c791a35f",
-        "scores": {},
-        "score": null,
+        "contentHash": "2cafdb08d3068076eaf08bf9846af7f262c7a9bf8c779083025e4c94885d207a",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/36989-tm.etcheverry",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "라플라타, 1.95m, 오른손, 최고 25, 타이틀 1",
+            "그랜드슬램 연도별 기록 2022~2026"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/tomas-martin-etcheverry/ea24/bio",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2026-08-27 갱신",
+            "2023 롤랑가로스 무실세트 8강",
+            "2023 산티아고 첫 결승, 휴스턴 두 번째 결승, 리옹 결승, 2026 리우 첫 타이틀",
+            "25위 2026년 5월",
+            "2021 페루자·트리에스테, 2022 콘셉시온-2 클레이 챌린저"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/etcheverry-mpetshi-perricard-lyon-2024-final",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2024-05-25, 음페치 페리카르 6-4 1-6 7-6(7), 매치포인트 1개 저지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/rio-de-janeiro-2026-sunday",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2026-02-23, 타빌로 3-6 7-6(3) 6-4, 같은 날 코프리바 준결승, 라이브 18계단 상승 33위, 지난해 2월 이후 첫 톱40, 네 번째 결승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/argentina/tomas-martin-etcheverry",
+          "checkedAt": "2026-12-19T20:52:27+09:00",
+          "claims": [
+            "2026-12-09 순위 29, 196cm, 타이틀 1, 최고 25"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-19T20:52:27+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch30-B-editorial-review.json",
+        "contentHash": "2cafdb08d3068076eaf08bf9846af7f262c7a9bf8c779083025e4c94885d207a"
       },
       "checks": [],
       "deployment": {
@@ -103216,7 +103654,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
