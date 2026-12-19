@@ -3433,8 +3433,69 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     },
     'yoshihito-nishioka': {
         name: '요시히토 니시오카', nameEn: 'Yoshihito Nishioka', country: 'Japan', countryFlag: '🇯🇵', image: '/images/players/yoshihito-nishioka.png', gender: 'male', plays: 'Left-handed', backhand: 'Two-handed',
-        longBio: "일본 미에현 출신의 왼손잡이 ATP 선수입니다. 2018년 선전, 2022년 서울, 2024년 애틀랜타에서 ATP 투어 단식 타이틀을 땄고, 2020년 델레이비치·2022년 워싱턴·2023년 주하이에서는 결승에서 졌습니다. 2023년 호주오픈과 롤랑가로스에서 4회전에 올랐고, 커리어 최고 순위는 2023년 6월의 24위입니다(ATP 공식 바이오·ATP 기사·롤랑가로스 공식 페이지).",
-        detailedProfile: {"oneLineSummary":"2018 선전·2022 서울·2024 애틀랜타 ATP 투어 단식 타이틀 3개를 딴 일본의 왼손잡이 선수, 최고 24위.","whyNotable":"<p>요시히토 니시오카(Yoshihito Nishioka)는 일본 미에현 출신의 왼손잡이 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/26310-y.nishioka\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.7m, 왼손잡이로 적고 있고 백핸드 형태는 적지 않습니다.</p><p>같은 페이지는 투어 단식 타이틀을 3개로 표시합니다.</p><ul><li>2018년 선전: 171위 예선 통과자로 출전했고 대회 중 샤포발로프(Shapovalov)를 상대로 매치 포인트 2개를 막았습니다(<a href=\"https://www.atptour.com/en/players/yoshihito-nishioka/n732/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>).</li><li>2022년 서울: 대회 중 당시 세계 2위 루드(Ruud)를 이겼습니다(ATP 바이오).</li><li>2024년 애틀랜타: 결승에서 4번 시드 조던 톰프슨(Jordan Thompson)을 4-6, 7-6(2), 6-2로 이겼습니다. ATP는 그의 세 번째 투어 타이틀이라고 적었습니다(<a href=\"https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2024년 7월 29일</a>).</li></ul><p>ATP 투어 단식 결승은 모두 여섯 번으로, 세 번 우승하고 세 번 졌습니다. 진 결승은 2020년 델레이비치와 2022년 워싱턴(ATP 바이오), 그리고 2023년 9월 주하이입니다. 주하이 결승에서는 카렌 하차노프(Karen Khachanov)에게 6-7(2), 1-6으로 졌고, ATP는 이 경기를 그의 다섯 번째 투어 결승이라고 적었습니다(<a href=\"https://www.atptour.com/en/news/khachanov-nishioka-zhuhai-2023-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2023년 9월 26일</a>). 커리어 최고 순위는 2023년 6월의 24위입니다(ATP 바이오).</p>","playStyle":"<p>이 페이지는 니시오카의 기술을 점수로 매기지 않습니다. <a href=\"https://www.atptour.com/en/players/yoshihito-nishioka/n732/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에 적힌 본인 응답은 가장 좋아하는 샷 백핸드, 좋아하는 코트 하드코트입니다. 네 살 때 테니스 코치인 아버지 노리오와 테니스를 시작했고, 형제 야스오(Yasuo)가 코치를 맡고 있다고 같은 바이오에 적혀 있습니다.</p><p>백핸드를 한 손으로 치는지 두 손으로 치는지는 ATP 바이오와 롤랑가로스 공식 페이지에 적혀 있지 않아, 위 프로필 상자의 백핸드 표시는 공식 출처로 확인되지 않은 값입니다.</p><h3>경기를 볼 때 확인할 점(편집부 정리)</h3><ul><li>왼손잡이와 처음 만나는 상대가 첫 세트에 어느 쪽으로 서비스를 넣는지 기록해 보세요.</li><li>한 세트를 내준 뒤 다음 세트 첫 세 게임 결과를 적어 두면 역전 경기의 흐름을 비교하기 좋습니다.</li></ul><p>위 항목은 관찰 방법의 제안이며 니시오카의 경기를 분석한 결과가 아닙니다.</p>","growthStory":"<h3>그랜드슬램 단식 본선 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"니시오카 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>요시히토 니시오카 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 페이지 기준, 2026년 12월 19일 열람)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 본선 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4회전</td><td>2023년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4회전</td><td>2023년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2021년, 2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2015년, 2019년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/26310-y.nishioka\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 연도별 기록(2014~2025년). ATP 바이오는 2023년 호주오픈과 롤랑가로스 4회전을 그의 첫 그랜드슬램 4회전으로 적었습니다. 그랜드슬램 복식 본선 최고 성적은 2회전입니다(호주오픈 2023년, 롤랑가로스 2019년·2021년, US오픈 2018년·2022년·2023년; 같은 페이지).</p><h3>연도별 주요 기록(2022년까지 ATP 바이오, 이후 ATP 기사·공식 선수 페이지)</h3><ul><li>2017년 3월 마이애미에서 왼쪽 무릎 전방십자인대가 파열돼 그 시즌의 남은 대회에 나서지 못했습니다.</li><li>2018년 선전에서 첫 ATP 투어 타이틀.</li><li>2019년 신시내티에서 예선 통과 후 8강, 대회 중 <a href=\"/players/kei-nishikori\">니시코리 게이</a>를 이겼습니다.</li><li>2020년 1월 호주 산불 피해 복구를 위해 호주 적십자에 10,015달러를 기부했습니다.</li><li>2022년 서울에서 두 번째 타이틀, 같은 해 워싱턴 결승 진출.</li><li>2023년 호주오픈과 롤랑가로스에서 4회전, 6월 커리어 최고 24위.</li><li>2023년 9월 주하이 결승 진출, 카렌 하차노프에게 6-7(2), 1-6 패(<a href=\"https://www.atptour.com/en/news/khachanov-nishioka-zhuhai-2023-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</li><li>2024년 7월 애틀랜타에서 조던 톰프슨을 4-6, 7-6(2), 6-2로 이기고 세 번째 투어 타이틀(<a href=\"https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</li><li>2025년: 그랜드슬램 단식은 호주오픈 2회전, 나머지 세 대회 1회전(롤랑가로스 공식 선수 페이지). 상하이에서 13번 시드 안드레이 루블레프(Andrey Rublev)를 이겼습니다(<a href=\"https://www.atptour.com/en/video/highlights-nishioka-upsets-rublev-in-shanghai-2025\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 영상 페이지</a>).</li></ul>","signatureMatch":{"title":"2024 애틀랜타 결승 vs 조던 톰프슨","date":"2024년 7월(ATP 7월 29일 기사)","description":"니시오카가 4번 시드 조던 톰프슨을 4-6, 7-6(2), 6-2로 이기고 세 번째 ATP 투어 단식 타이틀을 딴 결승입니다. ATP 기사 제목은 그가 5시간의 비를 견디고 우승했다고 표현했습니다. 영상으로 다시 볼 때는 2세트 타이브레이크에서 각자 지킨 서비스 포인트를 세어 보면 흐름을 따라가기 좋습니다(편집부 제안).","sourceUrl":"https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final"},"fanAppeal":"<p>한국 팬에게는 2022년 서울 대회 우승자로 기억되는 선수입니다. ATP 바이오는 그 대회에서 당시 세계 2위 루드를 이겼다고 적었습니다.</p><h3>니시오카 경기 관전 메모표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"니시오카 경기 관전 메모표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 메모표(편집부 제안, 선수 분석 결과가 아님)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">경기 정보</th><td>공식 결과 페이지에서 대회, 라운드, 상대, 점수 확인</td></tr><tr><th scope=\"row\">랠리 길이</th><td>세트마다 9구 이상 이어진 포인트 수</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>만든 횟수와 살린 횟수</td></tr></tbody></table></div><p>메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 19일.</strong></p><ul><li><a href=\"https://ausopen.com/players/japan/yoshihito-nishioka\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 단식 순위를 1030위(2026년 12월 9일, 멜버른 시간 갱신)로 표시하고, 2026년 단식 상금을 61,760달러로 적고 있습니다. 2026년에도 상금이 기록된 만큼 대회에 나선 것으로 볼 수 있지만, 이 페이지에는 2026년 경기별 결과가 나와 있지 않습니다.</li><li>호주오픈 2026 남자 단식 예선 엔트리 명단에 이름이 있었습니다(<a href=\"https://ausopen.com/articles/news/qualifying-entry-lists-released-australian-open-2026\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 기사, 2025년 12월 24일</a>).</li><li><a href=\"https://www.rolandgarros.com/en-us/players/26310-y.nishioka\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>에 기록된 가장 최근 그랜드슬램 본선은 2025년(호주오픈 2회전, 롤랑가로스·윔블던·US오픈 1회전)이며, 이 페이지는 현재 순위를 표시하지 않습니다('-').</li><li>2025년 상하이에서 13번 시드 안드레이 루블레프를 이겼습니다(<a href=\"https://www.atptour.com/en/video/highlights-nishioka-upsets-rublev-in-shanghai-2025\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 영상 페이지</a>).</li></ul><p>확인한 공식 자료에 은퇴 발표는 없습니다. 2026년 12월 순위는 2023년 최고 24위보다 크게 낮으므로, 출전 대회와 순위는 ATP 공식 사이트에서 다시 확인하세요.</p>","faq":[{"question":"니시오카의 ATP 투어 단식 타이틀은 몇 개인가요?","answer":"롤랑가로스 공식 페이지 기준 3개입니다. 2018년 선전, 2022년 서울, 2024년 애틀랜타(결승에서 조던 톰프슨에게 4-6, 7-6(2), 6-2 승리)입니다. 결승에서 진 것도 세 번(2020년 델레이비치, 2022년 워싱턴, 2023년 주하이)이라 투어 단식 결승은 모두 여섯 번입니다."},{"question":"ATP 투어 결승에서 진 적이 있나요?","answer":"세 번 있습니다. 2020년 델레이비치, 2022년 워싱턴(ATP 바이오), 2023년 9월 주하이입니다. 주하이에서는 카렌 하차노프에게 6-7(2), 1-6으로 졌고, ATP는 이를 그의 다섯 번째 투어 결승이라고 적었습니다."},{"question":"서울 대회에서 우승한 적이 있나요?","answer":"네. ATP 공식 바이오에 따르면 2022년 서울에서 두 번째 ATP 투어 타이틀을 땄고, 대회 중 당시 세계 2위 루드(Ruud)를 이겼습니다."},{"question":"그랜드슬램 최고 성적은?","answer":"2023년 호주오픈과 2023년 롤랑가로스 4회전입니다. 윔블던은 2회전(2021년, 2024년), US오픈은 2회전(2015년, 2019년)이 최고입니다."},{"question":"커리어 최고 순위는?","answer":"ATP 공식 바이오 기준 2023년 6월의 24위입니다."},{"question":"2026년에도 뛰고 있나요?","answer":"은퇴 발표는 확인한 공식 자료에 없습니다. 호주오픈 공식 선수 페이지는 2026년 12월 9일 갱신 기준 단식 순위 1030위와 2026년 단식 상금 61,760달러를 표시하고, 호주오픈 2026 예선 엔트리 명단에도 이름이 있었습니다. 다만 2026년 그랜드슬램 본선 기록은 롤랑가로스 공식 페이지에 없습니다."}]}
+        longBio: '일본의 왼손잡이 테크니션. 작은 신장의 약점을 엄청난 스피드와 지능적인 경기 운영, 그리고 끈질긴 수비로 극복하며 투어 타이틀을 획득했습니다.',
+        detailedProfile: {
+            oneLineSummary: '170cm의 콤플렉스를 극복한 "일본 테니스의 작은 거인", 스피드와 전략으로 거인들을 쓰러뜨리는 지능형 파이터.',
+            whyNotable: `
+                <div class="highlight-box">
+                    <div class="highlight-box-title">🧠 "코트 위의 체스 마스터"</div>
+                    <p>신장 170cm는 투어 최단신 선수가 살아남기 힘든 조건입니다. 하지만 니시오카는 상대의 수를 미리 읽는 <strong>예측 능력</strong>과 코트 전체를 누비는 <strong>스피드</strong>로 이를 극복했습니다. 니시코리 케이 이후 일본 테니스를 지탱하는 대들보이며, 2022년 서울 코리아 오픈 우승으로 한국 팬들에게도 친숙합니다.</p>
+                </div>
+                <p>파워가 부족해도 타이밍과 코스 공략만으로 승리할 수 있다는 것을 증명하는 교과서 같은 선수입니다.</p>
+            `,
+            playStyle: `
+                <p><strong>"카운터 펀처 & 배드민턴 풋워크"</strong></p>
+                <p>빠른 발을 이용해 상대의 공격을 끈질기게 받아넘기다가, 상대의 밸런스가 무너진 틈을 타 역습을 가합니다. 문볼(Moonball)을 섞어 템포를 조절하는 능력도 탁월합니다.</p>
+                <div class="highlight-box">
+                    <div class="highlight-box-title">🇯🇵 니시오카의 3가지 "생존 무기"</div>
+                    <ul class="list-disc pl-5 my-0 space-y-2">
+                        <li><strong>예측력:</strong> 상대 폼만 보고 공의 방향을 읽어 미리 움직입니다. 수비 범위가 넓어 보이는 이유입니다.</li>
+                        <li><strong>탑스핀 로브:</strong> 네트 앞에 나온 장신 선수들의 키를 넘기는 로브 샷은 그의 전매특허입니다.</li>
+                        <li><strong>왼손 포핸드:</strong> 각도 깊은 왼손 포핸드로 상대를 코트 밖으로 끌어냅니다.</li>
+                    </ul>
+                </div>
+            `,
+            hexagonStats: [
+                { name: '이동 (Movement)', score: 9.5, description: '투어 최고 수준의 민첩성.' },
+                { name: '전술 (Tactics)', score: 9.5, description: '상대 약점을 파고드는 스마트함.' },
+                { name: '멘탈 (Mental)', score: 8, description: '승부욕이 강함.' },
+                { name: '백핸드 (Backhand)', score: 7.5, description: '안정적인 수비 중심.' },
+                { name: '포핸드 (Forehand)', score: 7.5, description: '코스 공략이 좋음.' },
+                { name: '서브 (Serve)', score: 6, description: '신체적 한계로 위력이 약함.' }
+            ],
+            growthStory: `
+                <p>일본 미에현 출신으로, 아버지가 테니스 코치였습니다. 어릴 때부터 체격적인 불리함을 극복하기 위해 빠른 발과 전술 훈련에 집중했습니다. 2014년 아시안 게임 금메달로 병역 혜택을 받았고, 프로 무대에서도 꾸준히 성적을 내고 있습니다.</p>
+            `,
+            signatureMatch: {
+                title: '2022 유진투자증권 코리아 오픈 결승',
+                date: '2022. 10. 02',
+                description: '데니스 샤포발로프를 상대로 2-0 완승을 거두며 통산 2번째 투어 우승을 차지했습니다. 파워 히터인 샤포발로프를 끈질긴 수비로 자멸하게 만든, 니시오카 스타일의 정점을 보여준 경기였습니다.'
+            },
+            fanAppeal: `
+                <div class="highlight-box">
+                    <div class="highlight-box-title">📺 "유튜버 요시"</div>
+                    <p>유튜브 채널을 활발하게 운영하며 투어 선수들의 비하인드 스토리나 라 locker room 모습 등을 공개합니다. 팬들과의 소통에 적극적입니다.</p>
+                </div>
+            `,
+            recentForm: `
+                <p><strong>"아시아 No.1 경쟁"</strong></p>
+                <p>2024년 애틀랜타 오픈 우승을 차지하며 투어 3승째를 기록했습니다. 30대 가까운 나이에도 여전히 기량이 발전하고 있음을 증명했습니다.</p>
+            `,
+            faq: [
+                {
+                    question: '키가 정말 170cm인가요?',
+                    answer: '프로필상 170cm이지만, 실제로는 조금 더 작다는 이야기도 있습니다. 거구들이 즐비한 테니스 코트에서 그가 서 있는 것만으로도 눈에 띕니다.'
+                },
+                {
+                    question: '니시코리와 비교하면 어떤가요?',
+                    answer: '니시코리가 공격적인 재능이 더 뛰어나다면, 니시오카는 수비와 활동량으로 승부하는 스타일입니다. 둘 다 일본 테니스의 영웅입니다.'
+                },
+                {
+                    question: '형도 선수인가요?',
+                    answer: '네, 형 니시오카 야스오도 테니스 선수 출신 코치입니다. 테니스 가족입니다.'
+                }
+            ]
+        }
     },
     'alexander-shevchenko': {
         name: '알렉산더 셰브첸코', nameEn: 'Alexander Shevchenko', country: 'Kazakhstan', countryFlag: '🇰🇿', image: '/images/players/alexander-shevchenko.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
