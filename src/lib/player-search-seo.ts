@@ -609,7 +609,7 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     title: "오사카 나오미 프로필 | 그랜드슬램 단식 4회 우승·일본 선수 첫 세계 1위",
     description:
       "오사카 나오미(Naomi Osaka) WTA 프로필. 2018·2020 US오픈, 2019·2021 호주오픈 우승, 2019년 일본 선수 첫 세계 1위, 2024년 출산 뒤 복귀와 2026년 윔블던 8강을 WTA 공식 자료로 정리했습니다.",
-    aliases: ["오사카 나오미","나오미 오사카","Naomi Osaka","Osaka","大坂なおみ"],
+    aliases: ["오사카 나오미","나오미 오사카","Naomi Osaka","Osaka"],
     focus: "그랜드슬램 단식 4회 우승, 일본 선수 첫 세계 1위(2019), 2024년 복귀 이후 기록",
   },
   "elina-svitolina": {
@@ -882,7 +882,7 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     title: "니시코리 케이 프로필 | 2014 US오픈 준우승·리우 동메달·2026년 은퇴",
     description:
       "니시코리 케이(Kei Nishikori) 프로필. 2014 US오픈 준우승, 2016 리우 올림픽 동메달, ATP 투어 12회 우승, 커리어 최고 4위, 2026년 10월 도쿄 마지막 경기와 은퇴를 ATP 공식 자료로 정리했습니다.",
-    aliases: ["니시코리 케이","니시코리","Kei Nishikori","Nishikori","錦織圭","니시코리 은퇴","니시코리 US오픈"],
+    aliases: ["니시코리 케이","니시코리","Kei Nishikori","Nishikori","니시코리 은퇴","니시코리 US오픈"],
     focus: "2014 US오픈 준우승과 2016 리우 올림픽 동메달, 커리어 최고 4위, 2026년 10월 도쿄 재팬오픈 은퇴 경기",
   },
   "soonwoo-kwon-legacy": {
@@ -1045,7 +1045,7 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     title: "타로 다니엘 프로필 | 2018 이스탄불 우승·2024 오클랜드 결승·커리어 최고 58위",
     description:
       "일본 선수 타로 다니엘(Taro Daniel)의 공식 기록 정리. 2018 이스탄불 ATP 투어 우승, 2018 인디언웰스 조코비치 승리, 2022 호주오픈 3회전, 2024 오클랜드 결승, 커리어 최고 58위를 출처와 함께 담았습니다.",
-    aliases: ["타로 다니엘","다니엘 타로","Taro Daniel","ダニエル太郎","다니엘 타로 테니스"],
+    aliases: ["타로 다니엘","다니엘 타로","Taro Daniel","다니엘 타로 테니스"],
     focus: "2018 이스탄불 우승, 2018 인디언웰스 조코비치 승리, 2024 오클랜드 결승, 커리어 최고 58위",
   },
   "shang-juncheng": {
@@ -1504,7 +1504,7 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     title: "우치지마 모유카 프로필 | 커리어 최고 47위·2026 WTA 125 2회 우승",
     description:
       "우치지마 모유카(Moyuka Uchijima) WTA 프로필. 일본 오른손잡이, 커리어 최고 47위, 2026 안탈리아·생말로 WTA 125 우승, 4대 메이저 최고 성적을 WTA 공식 자료로 정리했습니다.",
-    aliases: ["우치지마 모유카","모유카 우치지마","우치지마","Moyuka Uchijima","内島萌夏"],
+    aliases: ["우치지마 모유카","모유카 우치지마","우치지마","Moyuka Uchijima"],
     focus:
       "커리어 최고 순위, 4대 메이저 최고 성적, 2026 WTA 125 우승과 시즌 결과",
   },
@@ -1576,7 +1576,7 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     title: "왕시위 프로필 | 2018 US오픈 주니어 우승·2023 광저우 우승·2026 롤랑가로스 16강",
     description:
       "왕시위(Wang Xiyu) WTA 프로필. 2001년생 중국 왼손잡이, 2018 US오픈 주니어 우승, 2023 광저우 투어 우승, 커리어 최고 49위, 2026 롤랑가로스 16강을 WTA 공식 자료로 정리했습니다.",
-    aliases: ["왕시위","왕 시위","Wang Xiyu","Xiyu Wang","王曦雨"],
+    aliases: ["왕시위","왕 시위","Wang Xiyu","Xiyu Wang"],
     focus:
       "2018 US오픈 주니어 우승, 2023 광저우 WTA 투어 우승, 2026 롤랑가로스 16강",
   },
@@ -1741,13 +1741,13 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
   "juncheng-shang": {
     title: "상쥔청 프로필 | 2024 청두 ATP 첫 타이틀·커리어 최고 47위",
     description: "상쥔청(Juncheng Shang) ATP 프로필. 2024 청두 첫 ATP 투어 타이틀, 커리어 최고 47위(2024년 10월), 4대 그랜드슬램 최고 성적과 2026년 기록을 ATP·롤랑가로스 공식 자료로 정리했습니다.",
-    aliases: ["상쥔청","상 쥔청","샹쥔청","Juncheng Shang","Shang Juncheng","尚俊程"],
+    aliases: ["상쥔청","상 쥔청","샹쥔청","Juncheng Shang","Shang Juncheng"],
     focus: "2024 청두 첫 ATP 투어 타이틀, 2024 호주오픈·US오픈 3회전, 커리어 최고 47위와 2026년 그랜드슬램 기록",
   },
   "yunchaokete-bu": {
     title: "부윈차오커터 프로필 | 2024 베이징 4강·챌린저 5회 우승",
     description: "부윈차오커터(Yunchaokete Bu) ATP 프로필. 2024 항저우·베이징 4강, 커리어 최고 64위(2025년 4월), 챌린저 5회 우승과 그랜드슬램별 최고 성적을 ATP·롤랑가로스 공식 자료로 정리했습니다.",
-    aliases: ["부윈차오커터","부 윈차오커터","부윈차오커트","Yunchaokete Bu","Buyunchaokete","Bu Yunchaokete","布云朝克特"],
+    aliases: ["부윈차오커터","부 윈차오커터","부윈차오커트","Yunchaokete Bu","Buyunchaokete","Bu Yunchaokete"],
     focus: "2024 항저우·베이징 ATP 투어 4강, 2023 서울 챌린저 우승, 커리어 최고 64위와 그랜드슬램별 최고 성적",
   },
   "alexander-blockx": {
@@ -1765,7 +1765,7 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
   "tseng-chun-hsin": {
     title: "쩡춘신(Tseng Chun-hsin) 프로필 | 2018 주니어 롤랑가로스·윔블던 우승, 커리어 최고 83위",
     description: "대만의 쩡춘신. 2018년 롤랑가로스·윔블던 주니어 단식 우승과 주니어 1위, 2022년 8월 커리어 최고 83위, 4대 그랜드슬램 본선 기록을 공식 자료로 정리했습니다.",
-    aliases: ["쩡춘신","청춘신","Tseng Chun-hsin","Chun-Hsin Tseng","曾俊欣"],
+    aliases: ["쩡춘신","청춘신","Tseng Chun-hsin","Chun-Hsin Tseng"],
     focus: "2018 주니어 그랜드슬램 2관왕과 성인 무대 그랜드슬램·챌린저·투어 기록",
   },
   "terence-atmane": {
