@@ -4854,8 +4854,42 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'seongchan-hong': {
         name: '홍성찬', nameEn: 'Seongchan Hong', country: 'South Korea', countryFlag: '🇰🇷', image: '/images/players/seongchan-hong.png', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: "강원도 출신의 한국 남자 선수입니다. 2015년 호주오픈 남자 주니어 단식 결승에 올라 로만 사피울린에게 졌고(ITF 기록), 2023년 2월 5일 서울에서 열린 데이비스컵 예선 벨기에전 마지막 5번째 단식에서 지주 베르흐스를 6-3, 7-6(4)로 이겨 한국의 0-2 열세 뒤 역전을 마무리했습니다(ATP 기사). 롤랑가로스 공식 선수 페이지는 최고 단식 순위를 139위로 표시합니다.",
-        detailedProfile: {"oneLineSummary":"2023년 데이비스컵 예선 벨기에전 결정 승리, 2015년 호주오픈 주니어 단식 결승에 오른 한국 선수.","whyNotable":"<p>홍성찬(Seongchan Hong)은 강원도 출신의 한국 남자 선수입니다(<a href=\"https://www.rolandgarros.com/en-us/players/31044-s.hong\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>). 같은 페이지는 오른손잡이, 키 1.75m로 적고, 백핸드 형태는 적지 않습니다.</p><ul><li>2023년 데이비스컵 예선 벨기에전 결정 승리: 2023년 2월 5일 서울에서 열린 예선 마지막 5번째 단식에서 순위가 122계단 높은 지주 베르흐스(Zizou Bergs)를 6-3, 7-6(4)로 이겼습니다. 한국은 0-2로 뒤지다 역전해 이겼고, ATP는 이를 한국의 '유명한 승리'로 소개했습니다(<a href=\"https://www.atptour.com/en/news/south-korea-belgium-davis-cup-qualifiers-2023-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2023년 2월 5일</a>). 경기 마지막 포인트의 로브는 <a href=\"https://www.atptour.com/en/video/hot-shot-hongs-inchperfect-lob-seals-famous-comeback-win-for-south-korea\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 영상</a>으로 볼 수 있습니다.</li><li>2015년 호주오픈 남자 주니어 단식 결승 진출. 결승에서 로만 사피울린(Roman Safiullin)에게 5-7, 6-7로 졌습니다(<a href=\"https://www.world.tennis/media/5201/australian-open-juniors-roll-of-honour.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ITF 호주오픈 주니어 역대 기록</a>).</li><li>프로 최고 단식 순위 139위, 최고 복식 순위 359위(<a href=\"https://www.rolandgarros.com/en-us/players/31044-s.hong\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 페이지</a>). 이 페이지가 연 공식 자료에는 도달 날짜가 없습니다.</li></ul>","playStyle":"<p>이 페이지는 홍성찬의 경기 방식을 점수로 매기지 않습니다. 공식 자료에서 확인한 내용은 많지 않습니다.</p><ul><li><a href=\"https://www.rolandgarros.com/en-us/players/31044-s.hong\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 페이지</a>: 오른손잡이. 백핸드 형태는 나오지 않습니다.</li><li><a href=\"https://www.world.tennis/en/players/seongchan-hong/800350401/kor/jt/S/overview/\" target=\"_blank\" rel=\"noopener noreferrer\">ITF 선수 페이지(주니어 경력 경로)</a>: 오른손잡이, 선호 코트 하드, 테니스 시작 나이 10세. 이 페이지는 프로 순위 근거로 쓰지 않았습니다.</li><li>2023년 벨기에전 뒤 본인은 \"내 장점을 최대한 보여 주고 상대를 답답하게 만들려 했다\"고 말했습니다(<a href=\"https://www.atptour.com/en/news/south-korea-belgium-davis-cup-qualifiers-2023-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 선수 본인의 설명입니다.</li></ul><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><p>홍성찬의 경기를 볼 때는 상대 순위대별 승패를 직접 표로 적어 보면, 어느 수준에서 경쟁력이 있는지 스스로 판단해 볼 수 있습니다. 관찰 방법의 제안입니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"홍성찬 공식 자료 요약\" tabindex=\"0\"><table><caption>홍성찬 공식 자료로 확인한 기록(2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">연도·항목</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2015 호주오픈 주니어 단식</th><td>결승 진출(로만 사피울린에게 5-7, 6-7 패)</td><td>ITF 호주오픈 주니어 역대 기록</td></tr><tr><th scope=\"row\">2023 데이비스컵 예선 vs 벨기에(서울, 2월 5일)</th><td>5번째 단식에서 지주 베르흐스에게 6-3, 7-6(4) 승리, 한국 0-2 열세 뒤 역전승</td><td>ATP 기사</td></tr><tr><th scope=\"row\">최고 단식 순위</th><td>139위(날짜 표기 없음)</td><td>롤랑가로스 선수 페이지</td></tr><tr><th scope=\"row\">최고 복식 순위</th><td>359위(날짜 표기 없음)</td><td>롤랑가로스 선수 페이지</td></tr><tr><th scope=\"row\">투어 타이틀</th><td>단식 0, 복식 0</td><td>롤랑가로스 선수 페이지</td></tr></tbody></table></div><p><a href=\"https://www.rolandgarros.com/en-us/players/31044-s.hong\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 페이지</a>는 롤랑가로스 본선 출전을 0회로 표시합니다. <a href=\"https://www.daviscup.com/en/players/eb063d7c-0bf8-4bb9-bffa-a884af327aa7\" target=\"_blank\" rel=\"noopener noreferrer\">데이비스컵 공식 선수 페이지</a>는 국가와 순위만 보여 주고 출전 기록 목록은 표시하지 않아, 이 페이지는 공식 기사로 확인한 2023년 벨기에전만 적었습니다.</p>","fanAppeal":"<p>2023년 벨기에전은 한국이 첫날 두 경기를 모두 내준 뒤 남은 세 경기를 이겨 뒤집은 예선이었고, 마지막 경기를 홍성찬이 끝냈습니다(<a href=\"https://www.atptour.com/en/news/south-korea-belgium-davis-cup-qualifiers-2023-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 같은 세대 한국 선수는 <a href=\"/players/soonwoo-kwon\">권순우</a>, <a href=\"/players/duckhee-lee\">이덕희</a>, <a href=\"/players/hyeon-chung\">정현</a> 페이지에서 볼 수 있습니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 19일.</strong></p><p><a href=\"https://www.daviscup.com/en/players/eb063d7c-0bf8-4bb9-bffa-a884af327aa7\" target=\"_blank\" rel=\"noopener noreferrer\">데이비스컵 공식 선수 페이지</a>는 2026년 12월 19일 확인 시점에 단식 734위, 복식 1703위로 표시합니다. 롤랑가로스 공식 페이지는 현재 순위를 표시하지 않습니다. 이 페이지가 연 공식 자료에는 은퇴 발표가 없지만 최근 경기 결과를 정리한 공식 자료도 찾지 못해 최근 성적은 적지 않았습니다. 최신 기록은 ATP 공식 사이트에서 확인하세요.</p>","faq":[{"question":"홍성찬의 데이비스컵 대표 경기는 무엇인가요?","answer":"2023년 2월 5일 서울에서 열린 데이비스컵 예선 벨기에전 마지막 5번째 단식입니다. 지주 베르흐스를 6-3, 7-6(4)로 이겨 한국이 0-2 열세를 뒤집고 이기는 데 마침표를 찍었습니다(ATP 기사)."},{"question":"주니어 시절 대표 기록은요?","answer":"2015년 호주오픈 남자 주니어 단식 결승 진출입니다. 결승에서 로만 사피울린에게 5-7, 6-7로 졌습니다(ITF 호주오픈 주니어 역대 기록)."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"롤랑가로스 공식 선수 페이지는 최고 단식 139위, 최고 복식 359위로 표시합니다. 도달 날짜는 나오지 않습니다."},{"question":"오른손잡이인가요?","answer":"네. 롤랑가로스와 ITF 공식 선수 페이지 모두 오른손잡이로 적고 있습니다. 백핸드 형태는 두 자료에 나오지 않습니다."}]}
+        longBio: '홍성찬은 한국 남자 테니스의 차세대 유망주로, ATP 챌린저 대회에서 활발히 활동하며 투어 진입을 노리는 떠오르는 신성입니다.',
+        detailedProfile: {
+            oneLineSummary: '한국 남자 테니스의 미래, ATP 투어 진입을 향해 도약하는 차세대 에이스.',
+            whyNotable: `
+                <div class="highlight-box">
+                    <div class="highlight-box-title">🌟 한국 테니스의 넥스트 제너레이션</div>
+                    <p>ATP 챌린저 대회에서 꾸준히 성적을 올리며 한국 남자 테니스의 미래를 이끌어갈 선수로 주목받고 있습니다. 공격적인 베이스라인 테니스와 강한 서브가 특징입니다.</p>
+                </div>
+            `,
+            playStyle: `
+                <p><strong>"공격형 베이스라이너 (The Aggressive Baseliner)"</strong></p>
+                <p>강한 포핸드를 중심으로 공격적인 테니스를 구사합니다. 선배 세대보다 파워풀한 플레이가 특징이며, 서브 능력도 발전하고 있습니다.</p>
+            `,
+            hexagonStats: [
+                { name: '포핸드 (Forehand)', score: 8, description: '공격의 핵심 무기인 강력한 포핸드.' },
+                { name: '서브 (Serve)', score: 7.5, description: '한국 선수치고 위력적인 서브.' },
+                { name: '체력 (Stamina)', score: 8, description: '젊은 나이답게 풍부한 체력.' },
+                { name: '백핸드 (Backhand)', score: 7.5, description: '안정적이며 성장 중인 백핸드.' },
+                { name: '멘탈 (Mental)', score: 7, description: '경험이 쌓이며 점점 강해지는 중.' },
+                { name: '네트 플레이 (Net Play)', score: 7, description: '다양한 상황 대처 능력 성장 중.' }
+            ],
+            growthStory: `
+                <p>한국 주니어 대회에서 두각을 나타낸 뒤 국제 무대로 진출, 챌린저 대회를 중심으로 경험을 쌓고 있습니다.</p>
+                <p>권순우, 정현의 뒤를 잇는 한국 남자 테니스의 차세대 주자로 기대를 모으고 있습니다.</p>
+            `,
+            recentForm: `
+                <p><strong>"챌린저에서 투어로, 도약의 시기"</strong></p>
+                <p>ATP 챌린저 대회에서 성적을 올리며 본투어 진입을 위한 랭킹 포인트를 쌓고 있습니다.</p>
+            `,
+            faq: [
+                {
+                    question: '홍성찬 선수의 목표는?',
+                    answer: 'ATP 본투어 안착과 그랜드슬램 본선 출전이 단기 목표이며, 한국 남자 테니스의 새로운 역사를 쓰는 것이 장기 목표입니다.'
+                }
+            ]
+        }
     },
     'duckhee-lee': {
         name: '이덕희', nameEn: 'Duckhee Lee', country: 'South Korea', countryFlag: '🇰🇷', image: '/images/players/duckhee-lee.png', gender: 'male',

@@ -1869,12 +1869,6 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     aliases: ["권순우","Soonwoo Kwon","Soon-woo Kwon","Kwon Soon-woo","권순우 테니스"],
     focus: "2021 아스타나·2023 애들레이드 ATP 투어 타이틀, 최고 52위, 그랜드슬램별 최고 성적과 2026년 챌린저 기록",
   },
-  "seongchan-hong": {
-    title: "홍성찬(Seongchan Hong) 프로필 | 2023 데이비스컵 벨기에전 결정 승리·주니어 호주오픈 결승",
-    description: "홍성찬 선수 프로필. 2023 데이비스컵 예선 벨기에전 5번째 단식 승리(지주 베르흐스 6-3 7-6), 2015 호주오픈 주니어 단식 결승, 최고 단식 139위를 ATP·ITF·롤랑가로스 공식 자료로 정리했습니다.",
-    aliases: ["홍성찬","Seongchan Hong","Seong Chan Hong","Hong Seong-chan","홍성찬 테니스"],
-    focus: "2023 데이비스컵 예선 벨기에전 결정 승리, 2015 호주오픈 주니어 단식 결승, 공식 자료로 확인한 최고 순위",
-  },
   "yibing-wu": {
     title: "",
     description: "",
