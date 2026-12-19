@@ -3326,69 +3326,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     },
     'roman-safiullin': {
         name: '로만 사피울린', nameEn: 'Roman Safiullin', country: 'Russia', countryFlag: '🇷🇺', image: '/images/players/roman-safiullin.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '러시아의 숨은 강자. 호주 오픈 주니어 챔피언 출신으로, 부상을 딛고 일어나 2023 윔블던 8강에 오르며 강력한 파워 히터의 면모를 과시했습니다.',
-        detailedProfile: {
-            oneLineSummary: '부상을 딛고 일어선 주니어 챔피언 출신, 윔블던 8강으로 증명한 "러시안 파워".',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🐻 "잠자는 곰의 각성"</div>
-                    <p>주니어 시절 메드베데프, 루블레프보다 더 기대받던 유망주였으나, 잦은 부상으로 오랫동안 빛을 보지 못했습니다. 하지만 2023년 윔블던에서 샤포발로프 등을 꺾고 8강에 오르며 마침내 잠재력을 폭발시켰습니다. 묵직한 베이스라인 플레이는 <strong>러시아 테니스의 정석</strong>을 보여줍니다.</p>
-                </div>
-                <p>ATP 컵에서 메드베데프와 함께 러시아를 4강으로 이끄는 활약을 펼치며 "비밀병기"라는 별명을 얻기도 했습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"파워풀한 올라운더"</strong></p>
-                <p>화려한 기교보다는 힘과 정확성을 겸비한 샷으로 상대를 압박합니다. 서브와 그라운드스트로크 모두 묵직합니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇷🇺 사피울린의 3가지 "러시안 룰렛"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>강력한 샷:</strong> 포핸드와 백핸드 모두 위너를 낼 수 있는 파워를 갖추고 있습니다. 특히 하드 코트에서 공 속도가 매우 빠릅니다.</li>
-                        <li><strong>리턴:</strong> 상대의 강서브를 밀리지 않고 그대로 받아쳐 공격 주도권을 가져옵니다.</li>
-                        <li><strong>집중력:</strong> 랠리가 길어져도 서두르지 않고 침착하게 기회를 엿보는 멘탈이 강점입니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '파워 (Power)', score: 9, description: '양쪽 날개 모두 묵직함.' },
-                { name: '멘탈 (Mental)', score: 8.5, description: '어려움을 극복하며 단단해짐.' },
-                { name: '서브 (Serve)', score: 8, description: '안정적인 득점 수단.' },
-                { name: '백핸드 (Backhand)', score: 8, description: '실수가 적고 견고함.' },
-                { name: '이동 (Movement)', score: 7.5, description: '준수한 코트 커버리지.' },
-                { name: '네트 (Net)', score: 7, description: '네트 플레이 빈도는 높지 않음.' }
-            ],
-            growthStory: `
-                <p>러시아 포돌스크 출신으로, 2015년 호주 오픈 주니어 단식 우승을 차지하며 세계적인 유망주로 주목받았습니다. 하지만 프로 데뷔 후 어깨 부상 등으로 긴 슬럼프를 겪었으나, 포기하지 않고 재기에 성공한 인간 승리의 주인공입니다.</p>
-            `,
-            signatureMatch: {
-                title: '2023 윔블던 16강 vs 데니스 샤포발로프',
-                date: '2023. 07. 09',
-                description: '부상에서 돌아온 그가 메이저 대회에서 거둔 최고의 승리. 왼손잡이 강타자 샤포발로프를 상대로 3-1 역전승을 거두며 생애 첫 그랜드슬램 8강 진출의 쾌거를 이뤘습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🤫 "조용한 강자"</div>
-                    <p>코트 위에서 불필요한 제스처나 감정 표현을 거의 하지 않습니다. 묵묵히 자신의 플레이만 하는 모습이 오히려 카리스마 있게 느껴진다는 평입니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"Top 40 안착"</strong></p>
-                <p>2023년 말 파리 마스터스에서 알카라스를 꺾는 대이변을 연출하며 기량이 만개했음을 알렸습니다. 2024년에도 꾸준히 투어 상위권 성적을 유지하고 있습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '메드베데프와 친한가요?',
-                    answer: '네, 러시아 동갑내기 친구이자 국가대표 동료입니다. 주니어 시절부터 함께 경쟁하며 자랐고, ATP 컵에서 환상의 호흡을 보여주었습니다.'
-                },
-                {
-                    question: '결혼했나요?',
-                    answer: '네, 오랜 여자친구와 결혼하여 가정을 꾸렸습니다. 아내가 경기장에 자주 동행하며 내조하는 것으로 알려져 있습니다.'
-                },
-                {
-                    question: '가장 좋아하는 샷은?',
-                    answer: '양손 백핸드 다운더라인을 즐겨 칩니다. 위기 상황에서 분위기를 반전시키는 그의 필살기입니다.'
-                }
-            ]
-        }
+        longBio: "러시아의 ATP 선수입니다. 2015년 호주오픈 주니어 단식에서 우승했고, 2023년 윔블던 8강과 2023년 청두 ATP 결승 진출 기록이 있습니다. 커리어 최고 순위는 2024년 1월의 36위이며, 2025년 부상 이후 2026년 윔블던 4회전으로 복귀했습니다.",
+        detailedProfile: {"oneLineSummary":"2023년 윔블던 8강, 2023년 청두 ATP 결승 진출 기록이 있는 러시아 선수 로만 사피울린입니다.","whyNotable":"<p>로만 사피울린(Roman Safiullin)은 러시아 포돌스크 출신의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/33560-r.safiullin\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>는 키 1.85m, 오른손잡이로 적고 있으며 백핸드 형태는 적지 않습니다.</p><p><a href=\"https://www.atptour.com/en/players/roman-safiullin/sx50/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 28일 갱신)가 적은 주요 기록은 다음과 같습니다.</p><ul><li>2015년 호주오픈 주니어 단식 우승. 주니어 통산 105승 21패, ITF 주니어 타이틀 11개.</li><li>2022년 마르세유에서 당시 세계 4위 스테파노스 치치파스(Stefanos Tsitsipas)를 이기고 첫 ATP 투어 4강. 같은 해 8월 처음 100위 안에 들었습니다.</li><li>2023년 윔블던 본선 데뷔에서 당시 92위로 8강에 올랐습니다. 바이오는 2014년 키리오스(Kyrgios) 이후 가장 낮은 순위의 8강 진출자였다고 적었습니다.</li><li>2023년 파리 마스터스 1000에서 예선 통과자로 당시 2위 카를로스 알카라스(Carlos Alcaraz)를 이기고 3회전에 올랐습니다.</li><li>커리어 최고 순위는 2024년 1월의 36위입니다.</li></ul>","playStyle":"<p>이 페이지는 선수의 기술을 점수로 매기지 않습니다. 공식 자료가 그의 경기 방식을 따로 설명하지 않기 때문에, 아래는 기록을 볼 때 참고할 점만 정리했습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>2023년 청두 결승처럼 첫 세트를 가져간 뒤 경기를 어떻게 이어 가는지</li><li>부상 복귀 이후 5세트 경기(그랜드슬램)에서 체력 배분이 어떻게 달라지는지</li><li>대회별 성적 차이(아래 그랜드슬램 표 참고)</li></ul>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"사피울린 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>사피울린 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 프로필, 2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2021년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2021년</td></tr><tr><th scope=\"row\">윔블던</th><td>8강</td><td>2023년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2023·2024·2025년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/33560-r.safiullin\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>의 연도별 그랜드슬램 단식 기록.</p><h3>유일한 ATP 투어 결승: 2023년 청두</h3><p><a href=\"https://www.atptour.com/en/news/zverev-safiullin-chengdu-2023-tuesday-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2023년 9월 26일 기사</a>에 따르면 사피울린은 청두오픈 결승에서 알렉산더 즈베레프(Alexander Zverev)에게 6-7(2), 7-6(5), 6-3으로 졌습니다. 첫 세트를 타이브레이크로 가져갔지만 역전을 허용했습니다. <a href=\"https://www.rolandgarros.com/en-us/players/33560-r.safiullin\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>는 ATP 단식 타이틀을 0개로 적고 있습니다.</p>","fanAppeal":"<p>2025년 부상으로 시즌을 일찍 마친 뒤 2026년 윔블던에서 4회전에 오른 복귀 과정이 공식 기사로 남아 있습니다. <a href=\"https://www.atptour.com/en/news/safiullin-fonseca-wimbledon-2026-friday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 7월 3일 기사</a>에서 그는 반년 전만 해도 복귀할 수 있을지 알 수 없었다고 말했습니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 19일.</strong></p><ul><li><a href=\"https://www.atptour.com/en/news/safiullin-fonseca-wimbledon-2026-friday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 7월 3일 기사</a>: 2025년 US오픈 이후 부상으로 시즌을 접었고, 2026년 윔블던에는 투어 레벨 승리 없이 세계 132위로 출전했습니다. 3회전에서 주앙 폰세카(Joao Fonseca)를 6-3, 6-3, 6-3으로 이겨 4회전에 올랐습니다.</li><li><a href=\"https://www.atptour.com/en/players/roman-safiullin/sx50/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>: 2026년 4~5월 16승 1패를 기록하며 오에이라스-3과 마우트하우젠 챌린저에서 연속 우승했고, 롤랑가로스 본선에 들었습니다.</li><li><a href=\"https://www.rolandgarros.com/en-us/players/33560-r.safiullin\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>의 2026년 그랜드슬램 기록: 롤랑가로스 1회전, 윔블던 4회전, US오픈 1회전.</li><li><a href=\"https://ausopen.com/players/russia/roman-safiullin\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>가 2026년 12월 9일 갱신으로 표시한 단식 순위는 74위입니다.</li></ul><p>은퇴나 휴식을 알린 공식 발표는 찾지 못했습니다.</p>","faq":[{"question":"사피울린의 커리어 최고 순위는?","answer":"ATP 공식 바이오 기준 2024년 1월의 36위입니다."},{"question":"ATP 투어에서 우승한 적이 있나요?","answer":"롤랑가로스 공식 프로필은 ATP 단식 타이틀을 0개로 적고 있습니다. ATP 투어 결승은 2023년 청두 한 번이며 알렉산더 즈베레프에게 졌습니다. 2026년에는 챌린저 대회 두 곳(오에이라스-3, 마우트하우젠)에서 우승했습니다."},{"question":"그랜드슬램 최고 성적은?","answer":"2023년 윔블던 8강입니다."}]}
     },
     'laslo-djere': {
         name: '라슬로 제레', nameEn: 'Laslo Djere', country: 'Serbia', countryFlag: '🇷🇸', image: '/images/players/laslo-djere.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
@@ -3403,69 +3342,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     },
     'roberto-carballes-baena': {
         name: '로베르토 카르바예스 바에나', nameEn: 'Roberto Carballes Baena', country: 'Spain', countryFlag: '🇪🇸', image: '/images/players/roberto-carballes-baena.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '전형적인 스페인 클레이 코트 스페셜리스트. 지치지 않는 체력과 끈질긴 랠리 능력으로 상대를 진이 빠지게 만드는 "늪 테니스"의 구사자입니다.',
-        detailedProfile: {
-            oneLineSummary: '스페인산 "지치지 않는 모터", 상대를 질식시키는 클레이 코트의 마라토너.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏃 "그라나다의 터미네이터"</div>
-                    <p>스페인 선수 특유의 <strong>무한 체력</strong>을 바탕으로 한 끈질긴 수비가 트레이드마크입니다. 5세트 경기를 해도 지친 기색이 없으며, 상대가 혀를 내두를 정도로 공을 다 건져냅니다. 전형적인 흙신(클레이 스페셜리스트) 스타일로, 클레이 대회에서는 톱 랭커들도 피하고 싶어 하는 난적입니다.</p>
-                </div>
-                <p>화려한 위너보다는 실수를 하지 않는 플레이로 승리를 쟁취하는 실리적인 테니스를 구사합니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"전형적인 디펜시브 베이스라이너"</strong></p>
-                <p>베이스라인 뒤쪽에서 많은 양의 탑스핀을 걸어 공을 높고 깊게 보냅니다. 상대가 공격하다 지쳐 실수하길 기다립니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇪🇸 RCB의 3가지 "생존 법칙"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>헤비 탑스핀:</strong> 나달을 연상시키는 엄청난 회전량의 포핸드로 상대를 코트 밖으로 밀어냅니다.</li>
-                        <li><strong>수비 범위:</strong> 포기하지 않는 발놀림으로 코트 구석구석을 커버합니다.</li>
-                        <li><strong>인내심:</strong> 무리하게 공격하지 않고, 20번이고 30번이고 랠리를 이어가는 끈기가 있습니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '체력 (Stamina)', score: 9.5, description: '지치는 법을 모름.' },
-                { name: '수비 (Defense)', score: 9, description: '벽치기 하듯 돌아오는 공.' },
-                { name: '멘탈 (Mental)', score: 8.5, description: '끈질기고 집요함.' },
-                { name: '포핸드 (Forehand)', score: 8, description: '회전량이 많은 안정적인 샷.' },
-                { name: '서브 (Serve)', score: 6.5, description: '위협적이진 않음.' },
-                { name: '네트 (Net)', score: 6, description: '네트 대시는 드뭄.' }
-            ],
-            growthStory: `
-                <p>스페인 테네리페 출신으로, 3살 때 테니스를 시작했습니다. 클레이 코트가 많은 스페인 환경에서 자연스럽게 랠리 위주의 플레이를 익혔습니다. 2011년 롤랑가로스 주니어 복식 우승을 차지했습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2023 마라케시 오픈 우승',
-                date: '2023. 04. 09',
-                description: '알렉산더 뮐러를 꺾고 통산 2번째 투어 우승을 차지했습니다. 역시나 클레이 코트 대회였으며, 대회 내내 엄청난 체력을 과시하며 "클레이 강자"임을 증명했습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">📚 "공부하는 엘리트"</div>
-                    <p>테니스 선수 생활을 하면서 대학 학위(스포츠 경영 등)를 취득하려 노력하는 등 지적인 면모도 갖추고 있습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"제2의 전성기"</strong></p>
-                <p>30대에 접어들어 오히려 랭킹이 상승하는 모습을 보이며 50위권을 유지하고 있습니다. 경험이 쌓이면서 경기 운영이 더욱 노련해졌습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '이름이 왜 이렇게 긴가요?',
-                    answer: '스페인 문화권은 아버지 성(카르바예스)과 어머니 성(바에나)을 모두 사용하기 때문입니다. 보통 줄여서 "카르바예스"라고 부릅니다.'
-                },
-                {
-                    question: '나달과 경기한 적 있나요?',
-                    answer: '네, 하지만 나달은 그의 우상이자 넘을 수 없는 벽이었습니다. 같은 스타일이지만 모든 면에서 상위 호환인 나달에게는 힘을 쓰지 못했습니다.'
-                },
-                {
-                    question: '하드 코트 성적은 어떤가요?',
-                    answer: '클레이에 비하면 약하지만, 최근에는 하드 코트에서도 끈질긴 수비로 성적을 내고 있습니다. US 오픈에서 홀거 루네를 꺾는 이변을 일으키기도 했습니다.'
-                }
-            ]
-        }
+        longBio: "스페인 테네리페에서 태어나 그라나다에서 자란 오른손잡이 선수입니다. 2018년 키토(예선 통과자)와 2023년 마라케시에서 ATP 투어 단식 타이틀을 땄고, 커리어 최고 순위는 2023년 4월 49위입니다(ATP 공식 바이오, 롤랑가로스 공식 선수 페이지). 2026년 12월에도 챌린저 대회 결승에 올랐습니다.",
+        detailedProfile: {"oneLineSummary":"2018년 키토, 2023년 마라케시에서 ATP 투어 단식 2회 우승한 스페인 선수.","whyNotable":"<p>로베르토 카르바예스 바에나(Roberto Carballes Baena)는 스페인 테네리페에서 태어났고(<a href=\"https://www.rolandgarros.com/en-us/players/26219-r.carballesbaena\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>), 그라나다에서 자랐습니다(<a href=\"https://www.atptour.com/en/players/roberto-carballes-baena/cf59/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>). 롤랑가로스 페이지는 오른손잡이, 키 1.82m로 적고 백핸드 형태는 적지 않습니다.</p><ul><li>ATP 투어 단식 우승 2회: 2018년 키토, 2023년 마라케시(ATP 바이오).</li><li>2018년 키토에서는 예선 통과자로 우승했고, ATP는 2006년 발렌시아의 알마그로(Almagro) 이후 처음 ATP 투어 타이틀을 딴 스페인 예선 통과자라고 적었습니다. 결승 상대는 같은 스페인의 알베르트 라모스비놀라스(Albert Ramos-Vinolas), 점수는 6-3, 4-6, 6-4였습니다(<a href=\"https://www.atptour.com/en/news/first-time-winner-spotlight-2018-quito-carballes-baena\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2018년 2월 11일</a>).</li><li>커리어 최고 단식 순위 49위(2023년 4월, ATP 바이오). 만 30세에 처음 50위 안에 들었다고 바이오는 적고 있습니다.</li></ul>","playStyle":"<p>이 페이지는 카르바예스 바에나의 경기 방식을 점수로 매기지 않습니다. 공식 자료에 나온 내용만 옮깁니다.</p><ul><li><a href=\"https://www.atptour.com/en/players/roberto-carballes-baena/cf59/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>: 본인이 가장 좋아하는 코트는 클레이, 대회는 롤랑가로스입니다. 고지대에서 경기하는 것을 즐긴다고 적혀 있습니다. 어릴 때 우상은 다비드 페레르였습니다.</li><li><a href=\"https://www.atptour.com/en/news/first-time-winner-spotlight-2018-quito-carballes-baena\" target=\"_blank\" rel=\"noopener noreferrer\">2018년 키토 우승 기사</a>에서 본인은 해발 고도가 높은 고향 그라나다 덕분에 키토의 희박한 공기에 적응하기 쉬웠다고 말했습니다.</li><li>ATP 바이오는 챌린저 통산 245승 152패, 결승 13승 8패이며 세비야 클레이 챌린저에서 2022·2023·2024년 우승했다고 적고 있습니다(2025년 8월 23일 갱신본 기준).</li></ul><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>첫 세트를 내준 경기에서 2세트부터 랠리 길이가 달라지는가?</li><li>고지대 대회와 해수면 대회에서 공의 높이를 어떻게 조절하는가?</li></ul>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"카르바예스 바에나 그랜드슬램 최고 성적\" tabindex=\"0\"><table><caption>카르바예스 바에나 그랜드슬램 단식 최고 성적(2026년 12월 19일 확인, 롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적(연도)</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전(2025)</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전(2020)</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전(2023)</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전(2018, 2020, 2021, 2022, 2023, 2024)</td></tr></tbody></table></div><p><a href=\"https://www.rolandgarros.com/en-us/players/26219-r.carballesbaena\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 페이지</a>의 그랜드슬램 표는 2016~2025년 본선 기록을 보여 줍니다.</p><h3>공식 자료로 본 주요 장면</h3><ul><li>2014년 카사블랑카에 예선 통과자로 출전해 고팽(Goffin)을 이기며 ATP 투어 첫 승리를 거뒀고, 이 대회에서 4강까지 올랐습니다(ATP 바이오).</li><li>2020년 롤랑가로스에서 당시 11위 <a href=\"/players/denis-shapovalov\">샤포발로프</a>(Shapovalov)를 5시간 경기 끝에 5세트 8-6으로 이기고 3회전에 올랐습니다(ATP 바이오).</li><li>2023년 US오픈에서 당시 4위 <a href=\"/players/holger-rune\">루네</a>(Rune)를 이겨 Top 10 상대 14번째 도전 만에 첫 승리를 거뒀습니다(ATP 바이오).</li></ul>","signatureMatch":{"title":"2023 마라케시 결승 vs 알렉상드르 뮐레","date":"2023년 4월 9일","description":"알렉상드르 뮐레(Alexandre Muller)에게 첫 세트를 4-6으로 내준 뒤 7-6(3), 6-2로 뒤집은 결승입니다. ATP 기사는 경기 시간을 3시간 2분으로 적었고, 이 대회가 그의 두 번째 ATP 투어 타이틀이었습니다. 영상을 볼 때는 2세트 타이브레이크에서 누가 먼저 미니 브레이크를 했는지 직접 기록해 보세요. 독자가 할 기록이며 이 페이지가 계산한 값이 아닙니다.","sourceUrl":"https://www.atptour.com/en/news/carballes-baena-muller-marrakech-2023-final"},"fanAppeal":"<p>이름이 긴 이유: 스페인식 이름은 보통 두 개의 성을 함께 씁니다. 그래서 ATP 공식 사이트에서는 'Carballes Baena'로 표기됩니다(편집부 정리). 마라케시 결승 상대 <a href=\"/players/alexandre-muller\">알렉상드르 뮐레</a>의 페이지도 함께 볼 수 있습니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 19일.</strong></p><ul><li>2026년 롤랑가로스에서는 예선 3라운드에서 델리엔(Dellien)과 경기했습니다(<a href=\"https://www.rolandgarros.com/en-us/video/2026-edition-match-highlights-carballes-baena-vs-dellien\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 영상 페이지, 2026년 5월 22일</a>). 롤랑가로스 공식 선수 페이지의 그랜드슬램 표에는 2026년 본선 기록이 없습니다.</li><li>2026년 12월 7~13일 튀니지 모나스티르 챌린저에서 2번 시드로 결승에 올랐고, 4강에서 카림 베나니를 6-2, 6-2로 이겼습니다(<a href=\"https://www.atptour.com/en/scores/current-challenger/monastir/3163/results\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 대회 결과 페이지</a>).</li><li>롤랑가로스 공식 선수 페이지는 2026년 12월 19일 확인 시점에 단식 순위를 272위로 표시합니다.</li></ul><p>이 페이지가 연 공식 자료에는 은퇴 발표가 없습니다. 최신 결과는 ATP 공식 사이트에서 확인하세요.</p>","faq":[{"question":"ATP 투어 우승은 몇 번인가요?","answer":"2회입니다. 2018년 키토(결승 상대 알베르트 라모스비놀라스, 6-3, 4-6, 6-4)와 2023년 마라케시(결승 상대 알렉상드르 뮐레, 4-6, 7-6(3), 6-2)입니다(ATP 기사)."},{"question":"커리어 최고 순위는요?","answer":"ATP 바이오 기준 49위이며 2023년 4월에 도달했습니다. 롤랑가로스 공식 선수 페이지도 최고 49위로 표시합니다."},{"question":"그랜드슬램 최고 성적은 무엇인가요?","answer":"호주오픈 2025년 3회전과 롤랑가로스 2020년 3회전입니다. 윔블던은 2023년 2회전, US오픈은 2018년과 2020~2024년 2회전이 최고 기록입니다(롤랑가로스 공식 선수 페이지, 2026년 12월 19일 확인)."},{"question":"어디 출신인가요?","answer":"롤랑가로스 공식 페이지는 출생지를 스페인 테네리페로 적고, ATP 바이오는 그라나다에서 자랐다고 적고 있습니다."}]}
     },
     'nuno-borges': {
         name: '누노 보르헤스', nameEn: 'Nuno Borges', country: 'Portugal', countryFlag: '🇵🇹', image: '/images/players/nuno-borges.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
@@ -3626,69 +3504,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     },
     'rinky-hijikata': {
         name: '린키 히지카타', nameEn: 'Rinky Hijikata', country: 'Australia', countryFlag: '🇦🇺', image: '/images/players/rinky-hijikata.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '호주의 파이터. 2023 US 오픈 16강 진출로 이름을 알렸으며, 빠른 발과 넘치는 투지, 그리고 관중을 사로잡는 세리머니가 인상적입니다.',
-        detailedProfile: {
-            oneLineSummary: '레이튼 휴이트의 재림, 작은 체구를 투지와 스피드로 극복하는 호주의 "리틀 파이터".',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🥊 "링 위의 복서처럼"</div>
-                    <p>그의 경기를 보면 마치 복싱 선수가 링 위에서 싸우는 듯한 느낌을 받습니다. 매 포인트마다 주먹을 불끈 쥐고 "C'mon!"을 외치는 파이팅 넘치는 모습이 인상적입니다. 2023년 US 오픈에서 와일드카드로 출전해 16강까지 오르는 기적을 쓰며 스타덤에 올랐습니다.</p>
-                </div>
-                <p>2023 호주 오픈 복식 우승을 차지할 만큼 네트 플레이와 감각도 뛰어납니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"카운터 펀처 & 올코트 플레이어"</strong></p>
-                <p>체격 조건(178cm)이 좋지 않아 강한 파워보다는 빠른 발과 정교한 컨트롤로 승부합니다. 수비하다가 기습적으로 네트로 대시하는 플레이를 즐깁니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇦🇺 히지카타의 3가지 "무기"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>스피드:</strong> 코트 커버리지가 매우 넓습니다. 웬만한 공은 다 받아넘겨 상대를 질리게 만듭니다.</li>
-                        <li><strong>투지:</strong> 지고 있어도 절대 포기하지 않는 끈기가 상대에게 큰 압박감을 줍니다.</li>
-                        <li><strong>복식 감각:</strong> 단식 선수지만 복식 우승 경험이 있어 발리와 네트 플레이가 매우 자연스럽습니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '투지 (Spirit)', score: 10, description: '휴이트를 연상시키는 파이팅.' },
-                { name: '이동 (Movement)', score: 9, description: '매우 빠름.' },
-                { name: '네트 (Net)', score: 8.5, description: '그랜드슬램 복식 우승자의 품격.' },
-                { name: '멘탈 (Mental)', score: 8.5, description: '강한 승부욕.' },
-                { name: '포핸드 (Forehand)', score: 7.5, description: '안정적인 연결.' },
-                { name: '파워 (Power)', score: 6.5, description: '체격적 한계.' }
-            ],
-            growthStory: `
-                <p>호주 시드니 출신으로 일본인 부모님 사이에서 태어났습니다. 미국 노스캐롤라이나 대학교(UNC)에서 2년간 대학 선수로 뛰며 실력을 갈고닦았습니다. 대학 최고의 선수 중 한 명이었으며, 프로 전향 후 빠르게 랭킹을 끌어올렸습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2023 US 오픈 16강 진출',
-                date: '2023. 09',
-                description: '와일드카드로 출전해 파벨 코토프, 장지전 등을 연파하고 16강에 진출했습니다. 그의 이름을 전 세계에 알린 인생 토너먼트입니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">📢 "관중 조련사"</div>
-                    <p>관중들의 호응을 유도하며 경기장 분위기를 자신의 것으로 만드는 능력이 탁월합니다. 홈인 호주 오픈에서는 아이돌급 인기를 누립니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"Top 70 안착"</strong></p>
-                <p>단식 랭킹 70위권에 진입하며 투어 대회 본선에 직행하고 있습니다. 하드 코트에서 특히 강한 면모를 보입니다.</p>
-            `,
-            faq: [
-                {
-                    question: '일본어를 할 줄 아나요?',
-                    answer: '부모님이 모두 일본인이라 일본어를 이해할 수는 있지만, 말하는 건 영어만큼 편하지 않다고 합니다. 호주 문화에 더 익숙합니다.'
-                },
-                {
-                    question: '이름 Rinky는 본명인가요?',
-                    answer: '아니요, 본명은 Rinky Hijikata(린키 히지카타)가 맞습니다. 특이한 이름이라 한번 들으면 잊기 힘듭니다. (부모님이 지어주신 일본 이름은 린키입니다.)'
-                },
-                {
-                    question: '롤 모델은 누구인가요?',
-                    answer: '호주 테니스의 전설 레이튼 휴이트입니다. 작은 체구로 세계 1위에 오른 그의 투지를 본받고 싶어 합니다. 실제로 플레이 스타일도 비슷합니다.'
-                }
-            ]
-        }
+        longBio: "호주 시드니 출신의 오른손잡이 선수입니다. 2023년 호주오픈 남자 복식에서 제이슨 큐블러와 우승했고, 같은 해 US오픈 단식에서 와일드카드로 4회전에 올랐습니다. 2025년 윔블던 남자 복식 결승에 올랐고, 2026년 파리에서 노박 조코비치를 이겼습니다(ATP 공식 자료).",
+        detailedProfile: {"oneLineSummary":"2023년 호주오픈 남자 복식 우승, 2023년 US오픈 단식 4회전에 오른 호주 선수.","whyNotable":"<p>린키 히지카타(Rinky Hijikata)는 호주 시드니 출신 선수입니다(<a href=\"https://www.rolandgarros.com/en-us/players/41202-r.hijikata\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>). 같은 페이지는 오른손잡이, 키 1.77m로 적고 백핸드 형태는 적지 않습니다.</p><ul><li>2023년 호주오픈 남자 복식 우승: 제이슨 큐블러(Jason Kubler)와 처음 짝을 이뤄 우승했습니다(<a href=\"https://www.atptour.com/en/players/rinky-hijikata/h0bh/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>).</li><li>2023년 US오픈 단식 4회전: 와일드카드로 출전해 4회전에 올랐고 이 대회 뒤 처음 100위 안에 들었습니다(ATP 바이오).</li><li>2025년 윔블던 남자 복식 결승 진출: 다비드 펠(David Pel)과 함께 결승에 올랐고 줄리언 캐시·로이드 글래스풀(Julian Cash/Lloyd Glasspool)에게 2-6, 6-7(3)로 졌습니다(<a href=\"https://www.atptour.com/en/news/cash-glasspool-wimbledon-2025-doubles-title\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2025년 7월 12일</a>).</li><li>커리어 최고 단식 순위: ATP 바이오(2026년 8월 28일 갱신)와 2026년 11월 4일 <a href=\"https://www.atptour.com/en/news/hijikata-paris-2026-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>는 62위(바이오 표기 2024년 8월)라고 적습니다. 롤랑가로스 공식 페이지는 최고 단식 순위를 58위로 표시해 두 자료가 다릅니다.</li></ul>","playStyle":"<p>이 페이지는 히지카타의 경기 방식을 점수로 매기지 않습니다. 공식 자료에 나온 내용만 옮깁니다.</p><ul><li><a href=\"https://www.atptour.com/en/players/rinky-hijikata/h0bh/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>: 본인이 꼽은 가장 좋아하는 샷은 포핸드, 코트는 하드코트, 대회는 호주오픈입니다. 어릴 때 우상은 레이튼 휴이트와 니시코리 게이였다고 적혀 있습니다.</li><li><a href=\"https://www.atptour.com/en/news/hijikata-paris-2026-feature\" target=\"_blank\" rel=\"noopener noreferrer\">2026년 11월 ATP 기사</a>에서 본인은 라켓 줄을 조금 바꾼 뒤 서비스와 포핸드가 많이 좋아졌다고 느끼며, 올해는 자기 방식대로 경기를 풀어 가는 경우가 많아졌다고 말했습니다. 선수 본인의 평가입니다.</li><li>ATP 바이오는 2023년 스헤르토헨보스에서 한 세트를 먼저 내주고 역전한 경기를 세 번 치르며 첫 ATP 투어 4강에 올랐다고 적습니다.</li></ul><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>첫 세트를 내준 뒤 2세트 첫 서비스 게임에서 무엇을 바꾸는가?</li><li>단식과 복식에서 포인트를 끝내는 위치가 어떻게 다른가?</li></ul>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"린키 히지카타 그랜드슬램 최고 성적\" tabindex=\"0\"><table><caption>린키 히지카타 그랜드슬램 최고 성적(2026년 12월 19일 확인, 롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 성적(연도)</th><th scope=\"col\">복식 최고 성적(연도)</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전(2023, 2026)</td><td>우승(2023)</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전(2024, 2025, 2026)</td><td>2회전(2024)</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전(2025)</td><td>결승 진출(2025)</td></tr><tr><th scope=\"row\">US오픈</th><td>4회전(2023)</td><td>2회전(2024)</td></tr></tbody></table></div><p><a href=\"https://www.rolandgarros.com/en-us/players/41202-r.hijikata\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 페이지</a>의 그랜드슬램 표는 2022~2026년을 보여 줍니다. ATP 바이오에 따르면 2023년 호주오픈에서 한프만(Hanfmann)에게 두 세트를 먼저 내준 뒤 역전해 그랜드슬램 본선 첫 단식 승리를 거뒀습니다.</p><h3>대학에서 투어까지</h3><ul><li>주니어 세계 9위 출신(ATP 바이오).</li><li>2020~2021년 노스캐롤라이나대(UNC)에서 뛰었고 2학년 때 올아메리칸에 뽑힌 뒤 프로로 전향했습니다(ATP 바이오).</li><li>호주에서 챌린저 단식 4회 우승: 플레이포드 2022·2024·2025년, 버니 2023년(ATP 바이오).</li></ul>","signatureMatch":{"title":"2026 파리 2회전 vs 노박 조코비치","date":"2026년 11월","description":"예선을 거쳐 올라온 세계 83위 히지카타가 노박 조코비치에게 2-6, 6-3, 6-3으로 이겨 3회전에 오른 경기입니다. ATP 기사는 2시간 13분 경기였고, 세 번째 맞대결에서 거둔 첫 승리이며, 3세트에 맞은 브레이크 포인트 세 개를 모두 막았다고 적었습니다. 영상을 볼 때는 그 세 브레이크 포인트에서 첫 서비스가 들어갔는지 직접 확인해 보세요. 독자가 할 기록이며 이 페이지가 계산한 값이 아닙니다.","sourceUrl":"https://www.atptour.com/en/news/djokovic-hijikata-paris-2026-wednesday"},"fanAppeal":"<p>2026년 11월 ATP 기사에 따르면 히지카타의 Top 20 상대 승리 네 번은 모두 2026년에 나왔습니다. 그중 하나가 <a href=\"/players/novak-djokovic\">노박 조코비치</a>에게 거둔 승리입니다. 본인도 이번 시즌이 지금까지 가장 좋은 수준이라고 말했습니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 19일.</strong></p><ul><li>2026년 인디언웰스 4회전, 퀸스클럽 8강에 모두 예선 통과자로 올랐고, 기사 시점 2026년 투어 레벨 16승으로 개인 최다였습니다(<a href=\"https://www.atptour.com/en/news/hijikata-paris-2026-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2026년 11월 4일</a>).</li><li>2026년 파리 2회전에서 조코비치를 이겼고, 기사 시점 순위는 83위였습니다(<a href=\"https://www.atptour.com/en/news/djokovic-hijikata-paris-2026-wednesday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2026년 11월 4일</a>).</li><li>2026년 그랜드슬램 단식: 호주오픈 2회전, 롤랑가로스·윔블던·US오픈 1회전(롤랑가로스 공식 페이지).</li></ul><p>이 페이지가 연 공식 자료에는 은퇴나 장기 휴식 발표가 없습니다. 최신 순위는 ATP 공식 사이트에서 확인하세요.</p>","faq":[{"question":"히지카타의 그랜드슬램 우승 기록은 무엇인가요?","answer":"2023년 호주오픈 남자 복식에서 제이슨 큐블러와 우승했습니다(ATP 공식 바이오). 2025년 윔블던 남자 복식에서는 다비드 펠과 결승에 올랐습니다."},{"question":"단식 그랜드슬램 최고 성적은요?","answer":"2023년 US오픈 4회전입니다. 호주오픈은 2023년과 2026년 2회전, 윔블던은 2025년 2회전, 롤랑가로스는 2024~2026년 1회전이 최고 기록입니다(롤랑가로스 공식 선수 페이지, 2026년 12월 19일 확인)."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"ATP 바이오와 2026년 11월 ATP 기사는 62위라고 적고, 롤랑가로스 공식 선수 페이지는 58위로 표시합니다. 두 공식 자료가 달라 둘 다 적었습니다."},{"question":"어느 대학을 다녔나요?","answer":"ATP 바이오에 따르면 2020~2021년 노스캐롤라이나대에서 뛰었고 2학년 때 올아메리칸에 뽑혔습니다."}]}
     },
     'botic-van-de-zandschulp': {
         name: '보틱 반 더 잔츠슐프', nameEn: 'Botic van de Zandschulp', country: 'Netherlands', countryFlag: '🇳🇱', image: '/images/players/botic-van-de-zandschulp.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
@@ -3781,136 +3598,14 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'sumit-nagal': {
         image: '/images/players/sumit-nagal.png',
         name: '수밋 나갈', nameEn: 'Sumit Nagal', country: 'India', countryFlag: '🇮🇳', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '인도 테니스의 희망. 빠른 발과 강한 포핸드 회전력을 바탕으로 투어 무대에서 아시아 선수의 저력을 보여주고 있습니다.',
-        detailedProfile: {
-            oneLineSummary: '인도 테니스의 부활을 꿈꾸는 "흙신", 작은 체구에서 뿜어져 나오는 강한 탑스핀 포핸드.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇮🇳 "인도의 자존심"</div>
-                    <p>린더 페스, 마헤시 부파티 등 복식 전설들을 배출한 인도가 오랜만에 배출한 단식 유망주입니다. 2019 US 오픈 1회전에서 로저 페더러를 상대로 첫 세트를 따내며 전 세계를 놀라게 했습니다. 2024년 호주 오픈 2회전에 진출하며 인도 테니스의 역사를 새로 쓰고 있습니다.</p>
-                </div>
-                <p>열악한 지원 환경 속에서도 세계 무대에 도전하는 그의 스토리는 인도 국민들에게 큰 감동을 줍니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"클레이 코트 스페셜리스트"</strong></p>
-                <p>전형적인 클레이 코트 스타일입니다. 라켓 헤드 스피드를 빠르게 하여 공에 많은 회전을 줍니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🌶️ 나갈의 3가지 "매운맛"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>포핸드 탑스핀:</strong> 나달을 연상시키는 헤비 탑스핀 포핸드로 상대를 베이스라인 뒤로 밀어냅니다.</li>
-                        <li><strong>인사이드-아웃:</strong> 돌아서서 치는 포핸드 역크로스는 그의 가장 강력한 결정구입니다.</li>
-                        <li><strong>풋워크:</strong> 빠른 발을 이용해 클레이 코트에서 넓은 수비 범위를 자랑합니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '포핸드 (Forehand)', score: 9, description: '클레이에서 특히 위력적.' },
-                { name: '이동 (Movement)', score: 8.5, description: '빠르고 민첩함.' },
-                { name: '멘탈 (Mental)', score: 8, description: '어려운 환경이 만든 강인함.' },
-                { name: '체력 (Stamina)', score: 8, description: '랠리를 오래 버팀.' },
-                { name: '백핸드 (Backhand)', score: 7, description: '안정적인 연결 중심.' },
-                { name: '서브 (Serve)', score: 6.5, description: '신체적 한계.' }
-            ],
-            growthStory: `
-                <p>인도 자자르 출신입니다. 10살 때 마헤시 부파티가 운영하는 아카데미에 선발되어 테니스를 본격적으로 시작했습니다. 재정적인 어려움으로 투어를 중단할 위기도 있었으나, 크라우드 펀딩과 기업 후원으로 극복했습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2019 US 오픈 1회전 vs 로저 페더러',
-                date: '2019. 08. 27',
-                description: '비록 1-3으로 패했지만, \'테니스 황제\' 페더러를 상대로 1세트를 6-4로 따내는 기염을 토했습니다. 페더러조차 "그의 포핸드는 인상적이었다"고 칭찬했습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🙏 "헝그리 정신"</div>
-                    <p>통장 잔고가 바닥날 정도로 어려운 상황에서도 포기하지 않고 꿈을 좇는 그의 모습은 많은 이들의 귀감이 됩니다. 인도 크리켓 스타 비라트 코일리가 그를 후원하기도 했습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"Top 100 안착"</strong></p>
-                <p>2024년 몬테카를로 마스터스 본선 진출 등 투어 레벨에서 경쟁력을 입증하며 인도 테니스의 간판으로 활약하고 있습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '나달과 관련 있나요?',
-                    answer: '아니요, 이름이 비슷해서(Nagal vs Nadal) 생긴 오해입니다. 하지만 플레이 스타일은 나달처럼 클레이 코트와 탑스핀을 선호합니다.'
-                },
-                {
-                    question: '인도에서 테니스가 인기 있나요?',
-                    answer: '크리켓에 비하면 인기가 적지만, 나갈의 활약으로 다시 주목받고 있습니다. 그는 "인도 테니스의 부흥"을 목표로 뛰고 있습니다.'
-                },
-                {
-                    question: '가장 큰 어려움은 무엇인가요?',
-                    answer: '비자 문제와 재정 문제입니다. 투어를 다니는 비용이 만만치 않아 항상 스폰서를 구해야 하는 현실적인 어려움이 있습니다.'
-                }
-            ]
-        }
+        longBio: "인도의 ATP 선수입니다. 2019년 US오픈에서 그랜드슬램 본선에 데뷔했고, 2024년 호주오픈 1회전에서 31번 시드 알렉산더 부블리크를 이겼습니다. 커리어 최고 순위는 2024년 7월의 68위이며 ATP 챌린저 단식에서 6회 우승했습니다(2024년 8월 ATP 바이오 기준).",
+        detailedProfile: {"oneLineSummary":"2024년 7월 커리어 최고 68위에 오른 인도 선수, ATP 챌린저 단식 6회 우승 기록의 수밋 나갈입니다.","whyNotable":"<p>수밋 나갈(Sumit Nagal)은 인도 자자르(Jhajjar) 출신의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/31098-s.nagal\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>는 키 1.77m(호주오픈 페이지는 178cm), 오른손잡이로 적고 있으며 백핸드 형태는 적지 않습니다.</p><p><a href=\"https://www.atptour.com/en/players/sumit-nagal/n897/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2024년 8월 23일 갱신)가 적은 주요 기록입니다.</p><ul><li>2018년 푸네에서 예선 통과자로 ATP 투어 데뷔, 2021년 부에노스아이레스에서 첫 ATP 8강.</li><li>2019년 US오픈에서 예선을 통과해 그랜드슬램 본선에 데뷔했고, 1회전에서 로저 페더러(Roger Federer)에게 졌습니다.</li><li>2024년 몬테카를로 마스터스 1회전에서 아르날디(Arnaldi)를 이겨 클레이 마스터스 1000 경기에서 이긴 첫 인도 선수가 됐습니다.</li><li>커리어 최고 순위는 2024년 7월의 68위입니다.</li></ul><p><a href=\"https://www.atptour.com/en/news/nagal-australian-open-2024-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 1월 17일 기사</a>에 따르면 그는 2024년 호주오픈 1회전에서 31번 시드 알렉산더 부블리크(Alexander Bublik)를 스트레이트 세트로 이겼고, 기사는 이를 1989년 이후 인도 남자 선수가 메이저에서 시드 선수를 이긴 첫 승리라고 적었습니다.</p>","playStyle":"<p>이 페이지는 선수의 기술을 점수로 매기지 않습니다. 공식 자료가 그의 경기 방식을 따로 설명하지 않기 때문에, 기록을 볼 때 참고할 점만 정리했습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>챌린저 대회와 투어 대회에서 경기 운영이 어떻게 다른지</li><li>그랜드슬램 본선에서 예선 통과 후 체력 관리를 어떻게 하는지</li><li>부상 복귀 이후 경기 수를 어떻게 조절하는지</li></ul>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"나갈 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>나갈 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 프로필, 2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2024년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전</td><td>2024년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2020년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/31098-s.nagal\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>의 연도별 그랜드슬램 단식 기록.</p><h3>챌린저 단식 우승 6회</h3><p><a href=\"https://www.atptour.com/en/players/sumit-nagal/n897/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>가 적은 ATP 챌린저 단식 우승은 2017년 방갈로르, 2019년 부에노스아이레스, 2023년 로마, 2023년 탐페레, 2024년 첸나이, 2024년 하일브론입니다. <a href=\"https://www.rolandgarros.com/en-us/players/31098-s.nagal\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>는 ATP 단식 타이틀을 0개로 적고 있습니다.</p>","fanAppeal":"<p>인도 대표로 데이비스컵에도 나섭니다. 네덜란드와의 데이비스컵 예선 1라운드를 앞둔 <a href=\"https://www.daviscup.com/en/news/india-vs-netherlands-nagal-return-boosts-hosts-hopes\" target=\"_blank\" rel=\"noopener noreferrer\">데이비스컵 공식 기사</a>(페이지에 게시일 표시 없음)는 그를 인도 1위 선수로 소개하며 최근 부상에서 돌아와 팀을 이끈다고 적었습니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 19일.</strong></p><ul><li><a href=\"https://www.rolandgarros.com/en-us/players/31098-s.nagal\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>에 기록된 가장 최근 그랜드슬램 본선은 2025년 호주오픈 1회전입니다. 2026년 그랜드슬램 본선 기록은 이 페이지에 없습니다.</li><li><a href=\"https://ausopen.com/players/india/sumit-nagal\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>가 2026년 12월 9일 갱신으로 표시한 단식 순위는 260위입니다.</li></ul><p>은퇴를 알린 공식 발표는 찾지 못했습니다. ATP 공식 바이오는 2024년 8월 이후 갱신되지 않았습니다.</p>","faq":[{"question":"나갈의 커리어 최고 순위는?","answer":"ATP 공식 바이오 기준 2024년 7월의 68위입니다."},{"question":"그랜드슬램 최고 성적은?","answer":"2020년 US오픈 2회전과 2024년 호주오픈 2회전입니다."},{"question":"챌린저 우승은 몇 번인가요?","answer":"2024년 8월 갱신된 ATP 공식 바이오 기준 6회입니다. 2017 방갈로르, 2019 부에노스아이레스, 2023 로마, 2023 탐페레, 2024 첸나이, 2024 하일브론입니다."}]}
     },
     'taro-daniel': {
         image: '/images/players/taro-daniel.png',
         name: '타로 다니엘', nameEn: 'Taro Daniel', country: 'Japan', countryFlag: '🇯🇵', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '일본의 혼혈 베테랑. 191cm의 큰 키와 안정적인 스트로크를 겸비했으며, 조코비치를 꺾은 경험이 있는 저력 있는 선수입니다.',
-        detailedProfile: {
-            oneLineSummary: '일본의 정교함과 서구의 피지컬을 겸비한 "하이브리드 플레이어", 조코비치를 꺾은 베테랑의 저력.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇺🇸🇯🇵 "코스모폴리탄"</div>
-                    <p>미국인 아버지와 일본인 어머니 사이에서 태어나 미국, 일본, 스페인 등 다양한 문화 속에서 성장했습니다. 191cm의 큰 키는 일본 선수로는 보기 드문 신체 조건입니다. 2018년 인디언 웰스 마스터스에서 당시 부상 복귀 중이던 <strong>노박 조코비치</strong>를 꺾는 대이변을 연출하며 이름을 알렸습니다.</p>
-                </div>
-                <p>유창한 영어와 스페인어 실력, 그리고 긍정적인 성격으로 투어 내 마당발로 통합니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"안정적인 베이스라이너"</strong></p>
-                <p>큰 키에 비해 서브 의존도가 높지 않고, 스페인에서 훈련받은 영향으로 랠리를 오래 끌고 가는 것을 선호합니다. 실수가 적고 견고합니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🗼 타로의 3가지 "밸런스"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>백핸드:</strong> 양손 백핸드가 매우 안정적이며, 앵글 샷을 잘 구사합니다.</li>
-                        <li><strong>지구력:</strong> 긴 랠리를 마다하지 않는 체력과 인내심을 가지고 있습니다.</li>
-                        <li><strong>서브:</strong> 큰 키에서 내리꽂는 서브는 파워보다는 코스와 회전에 집중합니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '백핸드 (Backhand)', score: 8.5, description: '가장 믿을 수 있는 샷.' },
-                { name: '체력 (Stamina)', score: 8.5, description: '지치지 않음.' },
-                { name: '서브 (Serve)', score: 8, description: '키에 비해 평범하지만 준수함.' },
-                { name: '멘탈 (Mental)', score: 8, description: '긍정적인 마인드.' },
-                { name: '포핸드 (Forehand)', score: 7.5, description: '안정적.' },
-                { name: '파워 (Power)', score: 7, description: '피지컬에 비해 파워 플레이는 적음.' }
-            ],
-            growthStory: `
-                <p>미국 뉴욕에서 태어났지만 일본에서 자랐고, 14살 때 스페인 발렌시아로 옮겨 테니스를 배웠습니다. 덕분에 일본의 성실함과 스페인의 클레이 코트 전술을 모두 갖췄습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2018 인디언 웰스 2회전 vs 노박 조코비치',
-                date: '2018. 03. 11',
-                description: '조코비치를 상대로 2-1 승리를 거뒀습니다. 조코비치가 부상 복귀전이었다고는 하나, 타로 다니엘의 끈질긴 플레이가 빛을 발한 경기였습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎸 "이색 취미"</div>
-                    <p>레드 제플린, 너바나 등 록 음악을 좋아하며 드럼 연주가 취미입니다. SNS에 코믹한 영상을 올리는 등 유쾌한 성격입니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"제2의 전성기"</strong></p>
-                <p>2023-2024 시즌에 30대의 나이로 다시 Top 100에 진입하고 투어 결승(오클랜드)에 오르는 등 노련미가 무르익었습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '어느 나라 말을 쓰나요?',
-                    answer: '영어, 일본어, 스페인어 3개 국어를 원어민 수준으로 구사합니다. 인터뷰할 때 통역이 필요 없습니다.'
-                },
-                {
-                    question: '일본 대표인가요?',
-                    answer: '네, 데이비스컵과 올림픽에 일본 국가대표로 출전합니다. 니시코리, 니시오카와 함께 일본 테니스를 이끌고 있습니다.'
-                },
-                {
-                    question: '키가 큰데 서브가 약한가요?',
-                    answer: '약하다기보다는 확률 높은 서브를 선호합니다. 최근에는 서브 속도를 높이기 위해 폼을 교정하고 있습니다.'
-                }
-            ]
-        }
+        longBio: "일본의 ATP 선수로 미국 뉴욕에서 태어났습니다. 2018년 이스탄불에서 ATP 투어 단식 타이틀을 땄고 2024년 오클랜드에서 결승에 진출했습니다. 2018년 인디언웰스에서 노박 조코비치를 이겼고, 커리어 최고 순위는 2024년 1월의 58위입니다.",
+        detailedProfile: {"oneLineSummary":"2018년 이스탄불 ATP 투어 우승, 2024년 오클랜드 결승 진출 기록이 있는 일본 선수 타로 다니엘입니다.","whyNotable":"<p>타로 다니엘(Taro Daniel)은 일본 국적의 ATP 선수로, <a href=\"https://www.rolandgarros.com/en-us/players/26227-t.daniel\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>는 출생지를 미국 뉴욕, 키를 1.9m, 오른손잡이로 적고 있습니다(<a href=\"https://ausopen.com/players/japan/taro-daniel\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 191cm). 백핸드 형태는 공식 페이지에 적혀 있지 않습니다. <a href=\"https://www.atptour.com/en/players/taro-daniel/da81/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에는 본인이 백핸드를 가장 좋은 샷으로 꼽는다는 내용이 있습니다.</p><p><a href=\"https://www.atptour.com/en/players/taro-daniel/da81/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2024년 5월 23일 갱신)가 적은 주요 기록입니다.</p><ul><li>2018년 인디언웰스에서 예선 통과자로 노박 조코비치(Novak Djokovic)를 이기고 3회전에 올랐습니다.</li><li>2018년 이스탄불에서 첫 ATP 투어 타이틀을 땄고, 오픈 시대 일본 남자 선수로는 두 번째로 클레이 투어 대회에서 우승했습니다.</li><li>2022년 호주오픈에서 예선 통과자로 앤디 머리(Andy Murray)를 이기고 3회전에 올랐습니다.</li><li>2023년 아카풀코에서 당시 4위 카스페르 루드(Casper Ruud)를 이긴 것을 커리어 최대 승리로 꼽았습니다.</li><li>2024년 1월 오클랜드 결승 진출 뒤 커리어 최고 58위에 올랐습니다.</li></ul>","playStyle":"<p>이 페이지는 선수의 기술을 점수로 매기지 않습니다. <a href=\"https://www.atptour.com/en/players/taro-daniel/da81/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에는 본인이 백핸드를 가장 좋은 샷으로 꼽는다는 내용만 있습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>바이오에 적힌 대로 백핸드 랠리에서 먼저 방향을 바꾸는 장면이 얼마나 나오는지</li><li>예선부터 치르는 대회에서 본선 초반 경기 운영이 어떻게 달라지는지</li></ul>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"다니엘 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>다니엘 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 프로필, 2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2022년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2016·2017·2023년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2016·2017·2018·2022·2023·2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2017년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/26227-t.daniel\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>의 연도별 그랜드슬램 단식 기록.</p><h3>ATP 투어 결승 두 번</h3><ul><li>2018년 이스탄불: 첫 ATP 투어 타이틀(<a href=\"https://www.atptour.com/en/players/taro-daniel/da81/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>).</li><li>2024년 오클랜드: <a href=\"https://www.atptour.com/en/news/tabilo-daniel-auckland-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 1월 13일 기사</a>에 따르면 결승에서 알레한드로 타빌로(Alejandro Tabilo)에게 2-6, 5-7로 졌습니다.</li></ul>","fanAppeal":"<p>예선을 거쳐 큰 승리를 만든 기록이 많습니다. <a href=\"https://www.atptour.com/en/players/taro-daniel/da81/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>는 2022년 그가 호주오픈, 인디언웰스, 마이애미 등 투어 대회 9곳의 예선을 통과해 이 부문 1위였다고 적었습니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 19일.</strong></p><ul><li><a href=\"https://www.rolandgarros.com/en-us/players/26227-t.daniel\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>에 기록된 가장 최근 그랜드슬램 본선은 2025년 호주오픈 1회전입니다.</li><li>ATP 공식 경기 페이지에는 <a href=\"https://www.atptour.com/en/scores/stats-centre/live/2026/5014/qs035\" target=\"_blank\" rel=\"noopener noreferrer\">2026년 상하이 예선 1회전 모치즈키 신타로전</a> 경기가 등록돼 있습니다(결과는 페이지에 표시되지 않음).</li><li><a href=\"https://ausopen.com/players/japan/taro-daniel\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>가 2026년 12월 9일 갱신으로 표시한 단식 순위는 161위입니다.</li></ul><p>은퇴를 알린 공식 발표는 찾지 못했습니다.</p>","faq":[{"question":"타로 다니엘의 ATP 투어 우승은?","answer":"ATP 공식 바이오 기준 2018년 이스탄불 1회입니다. 2024년 오클랜드에서는 결승에 진출했지만 알레한드로 타빌로에게 졌습니다."},{"question":"커리어 최고 순위는?","answer":"ATP 공식 바이오 기준 2024년 1월의 58위입니다."},{"question":"그랜드슬램 최고 성적은?","answer":"2022년 호주오픈 3회전입니다."}]}
     },
     'roberto-bautista-agut': {
         image: '/images/players/roberto-bautista-agut.png',
@@ -4997,38 +4692,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     },
     'tomas-martin-etcheverry': {
         name: '토마스 마르틴 에체베리', nameEn: 'Tomas Martin Etcheverry', country: 'Argentina', countryFlag: '🇦🇷', image: '/images/players/tomas-martin-etcheverry.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '토마스 마르틴 에체베리는 아르헨티나 출신의 남자 프로 테니스 선수다. 클레이 기반의 반복형 테니스로 경기 흐름을 길게 끌고 간다. 긴 랠리와 높은 볼 견딤 능력을 앞세워 투어 무대에서 경쟁력을 넓혀가고 있다.',
-        detailedProfile: {
-            oneLineSummary: '아르헨티나 출신의 남자 프로 선수로, 긴 랠리와 높은 볼 견딤 능력이 돋보이는 투어 자원이다.',
-            whyNotable: `<p>토마스 마르틴 에체베리는 클레이 기반의 반복형 테니스로 경기 흐름을 길게 끌고 간다. 폭발적인 하이라이트 한 장면만으로 설명되기보다, 자신의 장점을 반복 가능한 패턴으로 연결해 경기의 흐름을 만들어 간다는 점에서 가치가 크다.</p>`,
-            playStyle: `<p>토마스 마르틴 에체베리의 플레이는 긴 랠리와 높은 볼 견딤 능력을 앞세운 전개로 정리할 수 있다. 오른손 플레이어답게 코스 선택과 타점 조절이 분명하며, 서브 이후 첫 두세 번의 볼 교환에서 주도권을 잡는 장면이 자주 나온다.</p>`,
-            growthStory: `<p>토마스 마르틴 에체베리는 투어 레벨 경험을 쌓으면서 경기 운영의 완성도를 끌어올리는 단계에 있다. 단기적인 이변보다 시즌 전체를 통해 랭킹과 매치 경쟁력을 높여 가는 성장 곡선이 더 중요한 선수다.</p>`,
-            signatureMatch: {
-                title: '2023 롤랑가로스 장기전',
-                date: '2023',
-                description: '긴 랠리와 체력전에서 밀리지 않으며 클레이 강자의 면모를 인상적으로 남긴 경기다.'
-            },
-            hexagonStats: [
-                { name: '서브', score: 7.9, description: '첫 서브의 안정감과 무료 포인트 생산력.' },
-                { name: '포핸드', score: 8.1, description: '주도권을 잡는 핵심 공격 수단.' },
-                { name: '백핸드', score: 8.0, description: '랠리 균형과 방향 전환 완성도.' },
-                { name: '움직임', score: 8.0, description: '코트 커버와 타점 진입 속도.' },
-                { name: '리턴', score: 7.5, description: '상대 서브를 중립 이상으로 돌려놓는 능력.' },
-                { name: '멘탈', score: 8.2, description: '접전 상황에서의 선택과 집중력.' }
-            ],
-            fanAppeal: `<p>한 포인트를 쉽게 포기하지 않는 랠리 집중력 때문에 클레이 팬들에게 선호도가 높다.</p>`,
-            recentForm: `<p>최근 흐름에서는 랠리 안정감과 패턴 선택의 일관성이 핵심 지표다. 일정이 누적되는 구간에서 기본기가 유지되면 상위권 선수와의 경기에서도 충분히 변수로 작용할 수 있다.</p>`,
-            faq: [
-                {
-                    question: '토마스 마르틴 에체베리의 가장 큰 강점은 무엇인가요?',
-                    answer: '긴 랠리와 높은 볼 견딤 능력이 가장 큰 강점이다. 무리한 변칙보다 자신이 잘하는 전개를 반복해 상대를 흔드는 방식에서 강점이 분명하다.'
-                },
-                {
-                    question: '토마스 마르틴 에체베리를 볼 때 체크할 포인트는 무엇인가요?',
-                    answer: '오른손 플레이어로서의 코스 선택, 서브 다음 볼의 연결, 그리고 위기 상황에서도 템포를 유지하는지를 보면 이 선수의 경기 수준을 빠르게 파악할 수 있다.'
-                }
-            ]
-        }
+        longBio: "아르헨티나 라플라타 출신의 ATP 선수입니다. 2023년 롤랑가로스에서 8강에 올랐고, 2026년 2월 리우데자네이루에서 알레한드로 타빌로를 이기고 첫 ATP 투어 타이틀을 땄습니다. 커리어 최고 순위는 2026년 5월의 25위입니다.",
+        detailedProfile: {"oneLineSummary":"2026년 리우데자네이루에서 첫 ATP 투어 타이틀을 딴 아르헨티나 선수, 2023년 롤랑가로스 8강 기록의 에체베리입니다.","whyNotable":"<p>토마스 마르틴 에체베리(Tomas Martin Etcheverry)는 아르헨티나 라플라타 출신의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/36989-tm.etcheverry\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>는 키 1.95m(<a href=\"https://ausopen.com/players/argentina/tomas-martin-etcheverry\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 196cm), 오른손잡이로 적고 있으며 백핸드 형태는 적지 않습니다.</p><p><a href=\"https://www.atptour.com/en/players/tomas-martin-etcheverry/ea24/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 27일 갱신)가 적은 주요 기록입니다.</p><ul><li>2023년 롤랑가로스에서 한 세트도 내주지 않고 8강에 올랐습니다.</li><li>2026년 리우데자네이루에서 첫 ATP 투어 타이틀을 땄습니다.</li><li>커리어 최고 순위는 2026년 5월의 25위입니다.</li></ul>","playStyle":"<p>이 페이지는 선수의 기술을 점수로 매기지 않습니다. <a href=\"https://www.atptour.com/en/players/tomas-martin-etcheverry/ea24/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>는 그의 챌린저 우승 3개(2021 페루자, 2021 트리에스테, 2022 콘셉시온-2)가 모두 클레이코트 대회였다고 적고 있습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>리우 2026처럼 하루에 두 경기를 치르는 상황에서 체력을 어떻게 나누는지</li><li>3세트 접전에서 마지막 세트 타이브레이크 운영(2024 리옹 결승 참고)</li></ul>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"에체베리 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>에체베리 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 프로필, 2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2024·2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>8강</td><td>2023년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2023·2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>4회전</td><td>2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/36989-tm.etcheverry\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>의 연도별 그랜드슬램 단식 기록.</p><h3>ATP 투어 결승 4번</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"에체베리 ATP 투어 결승\" tabindex=\"0\"><table><caption>에체베리 ATP 투어 단식 결승(ATP 공식 바이오·기사, 2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">연도·대회</th><th scope=\"col\">결과</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2023년 산티아고</th><td>결승 진출(첫 투어 결승)</td><td><a href=\"https://www.atptour.com/en/players/tomas-martin-etcheverry/ea24/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a></td></tr><tr><th scope=\"row\">2023년 휴스턴</th><td>결승 진출(두 번째 투어 결승)</td><td><a href=\"https://www.atptour.com/en/players/tomas-martin-etcheverry/ea24/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a></td></tr><tr><th scope=\"row\">2024년 리옹</th><td>조반니 음페치 페리카르(Giovanni Mpetshi Perricard)에게 4-6, 6-1, 6-7(7) 패</td><td><a href=\"https://www.atptour.com/en/news/etcheverry-mpetshi-perricard-lyon-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 5월 25일 기사</a></td></tr><tr><th scope=\"row\">2026년 리우데자네이루</th><td>알레한드로 타빌로(Alejandro Tabilo)에게 3-6, 7-6(3), 6-4 승, 우승</td><td><a href=\"https://www.atptour.com/en/news/rio-de-janeiro-2026-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 2월 23일 기사</a></td></tr></tbody></table></div><p>2024년 리옹 결승에서는 마지막 세트 타이브레이크에서 매치포인트를 잡았지만, 기사에 따르면 음페치 페리카르가 이를 막아 냈습니다. 2026년 리우에서는 같은 날 비트 코프리바(Vit Kopriva)와의 준결승을 이긴 뒤 결승까지 치렀습니다(<a href=\"https://www.atptour.com/en/news/rio-de-janeiro-2026-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</p>","fanAppeal":"<p>2026년 리우 우승은 투어 결승 네 번째 도전에서 나온 첫 타이틀입니다. <a href=\"https://www.atptour.com/en/news/rio-de-janeiro-2026-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 2월 23일 기사</a>는 이 우승으로 라이브 랭킹이 18계단 오른 33위가 되며 2025년 2월 이후 처음 40위 안으로 돌아온다고 적었습니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 19일.</strong></p><ul><li><a href=\"https://www.rolandgarros.com/en-us/players/36989-tm.etcheverry\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>의 2026년 그랜드슬램 기록: 호주오픈 3회전, 롤랑가로스 1회전, 윔블던 1회전, US오픈 4회전.</li><li><a href=\"https://www.atptour.com/en/players/tomas-martin-etcheverry/ea24/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>: 2026년 5월 커리어 최고 25위.</li><li><a href=\"https://ausopen.com/players/argentina/tomas-martin-etcheverry\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>가 2026년 12월 9일 갱신으로 표시한 단식 순위는 29위입니다.</li></ul>","faq":[{"question":"에체베리의 ATP 투어 우승은?","answer":"2026년 리우데자네이루 1회입니다. 결승에서 알레한드로 타빌로를 3-6, 7-6(3), 6-4로 이겼습니다. 그 전에는 2023년 산티아고, 2023년 휴스턴, 2024년 리옹에서 결승에 진출했습니다."},{"question":"그랜드슬램 최고 성적은?","answer":"2023년 롤랑가로스 8강입니다. 2026년에는 US오픈 4회전에 올랐습니다."},{"question":"커리어 최고 순위는?","answer":"ATP 공식 바이오 기준 2026년 5월의 25위입니다."}]}
     },
     'pedro-martinez': {
         name: '페드로 마르티네스', nameEn: 'Pedro Martinez', country: 'Spain', countryFlag: '🇪🇸', image: '/images/players/pedro-martinez.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
@@ -5137,38 +4802,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     },
     'thiago-seyboth-wild': {
         name: '치아구 세이보치 빌드', nameEn: 'Thiago Seyboth Wild', country: 'Brazil', countryFlag: '🇧🇷', image: '/images/players/thiago-seyboth-wild.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '치아구 세이보치 빌드는 브라질 출신의 남자 프로 테니스 선수다. 리듬을 한 번에 바꿀 수 있는 공격성이 강한 선수다. 폭발적인 샷 메이킹과 과감한 타이밍을 앞세워 투어 무대에서 경쟁력을 넓혀가고 있다.',
-        detailedProfile: {
-            oneLineSummary: '브라질 출신의 남자 프로 선수로, 폭발적인 샷 메이킹과 과감한 타이밍이 돋보이는 투어 자원이다.',
-            whyNotable: `<p>치아구 세이보치 빌드는 리듬을 한 번에 바꿀 수 있는 공격성이 강한 선수다. 폭발적인 하이라이트 한 장면만으로 설명되기보다, 자신의 장점을 반복 가능한 패턴으로 연결해 경기의 흐름을 만들어 간다는 점에서 가치가 크다.</p>`,
-            playStyle: `<p>치아구 세이보치 빌드의 플레이는 폭발적인 샷 메이킹과 과감한 타이밍을 앞세운 전개로 정리할 수 있다. 오른손 플레이어답게 코스 선택과 타점 조절이 분명하며, 서브 이후 첫 두세 번의 볼 교환에서 주도권을 잡는 장면이 자주 나온다.</p>`,
-            growthStory: `<p>치아구 세이보치 빌드는 투어 레벨 경험을 쌓으면서 경기 운영의 완성도를 끌어올리는 단계에 있다. 단기적인 이변보다 시즌 전체를 통해 랭킹과 매치 경쟁력을 높여 가는 성장 곡선이 더 중요한 선수다.</p>`,
-            signatureMatch: {
-                title: '2023 메이저 대이변 경기',
-                date: '2023',
-                description: '강한 볼과 대담한 공격 전개로 강호를 흔들며 이름을 크게 알린 경기로 기억된다.'
-            },
-            hexagonStats: [
-                { name: '서브', score: 8.1, description: '첫 서브의 안정감과 무료 포인트 생산력.' },
-                { name: '포핸드', score: 8.7, description: '주도권을 잡는 핵심 공격 수단.' },
-                { name: '백핸드', score: 7.4, description: '랠리 균형과 방향 전환 완성도.' },
-                { name: '움직임', score: 7.5, description: '코트 커버와 타점 진입 속도.' },
-                { name: '리턴', score: 7.0, description: '상대 서브를 중립 이상으로 돌려놓는 능력.' },
-                { name: '멘탈', score: 7.4, description: '접전 상황에서의 선택과 집중력.' }
-            ],
-            fanAppeal: `<p>잘 맞는 날의 폭발력이 워낙 커서 한 경기만으로도 강한 인상을 남길 수 있다.</p>`,
-            recentForm: `<p>최근 흐름에서는 랠리 안정감과 패턴 선택의 일관성이 핵심 지표다. 일정이 누적되는 구간에서 기본기가 유지되면 상위권 선수와의 경기에서도 충분히 변수로 작용할 수 있다.</p>`,
-            faq: [
-                {
-                    question: '치아구 세이보치 빌드의 가장 큰 강점은 무엇인가요?',
-                    answer: '폭발적인 샷 메이킹과 과감한 타이밍이 가장 큰 강점이다. 무리한 변칙보다 자신이 잘하는 전개를 반복해 상대를 흔드는 방식에서 강점이 분명하다.'
-                },
-                {
-                    question: '치아구 세이보치 빌드를 볼 때 체크할 포인트는 무엇인가요?',
-                    answer: '오른손 플레이어로서의 코스 선택, 서브 다음 볼의 연결, 그리고 위기 상황에서도 템포를 유지하는지를 보면 이 선수의 경기 수준을 빠르게 파악할 수 있다.'
-                }
-            ]
-        }
+        longBio: "브라질의 ATP 선수입니다. 2018년 US오픈 주니어 단식에서 우승했고, 2020년 산티아고에서 19세 와일드카드로 첫 ATP 투어 타이틀을 땄습니다. 2023년 롤랑가로스에서 다닐 메드베데프를 이기고 3회전에 올랐으며, 커리어 최고 순위는 2024년 5월의 58위입니다.",
+        detailedProfile: {"oneLineSummary":"2020년 산티아고 ATP 투어 우승, 2023년 롤랑가로스 3회전 기록이 있는 브라질 선수입니다.","whyNotable":"<p>치아구 세이보치 빌드(Thiago Seyboth Wild)는 브라질 마레샬 칸지두 혼동(Marechal Candido Rondon) 출신의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/37719-t.seyboth%20wild\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>는 키 1.85m, 오른손잡이로 적고 있으며 백핸드 형태는 적지 않습니다.</p><p><a href=\"https://www.atptour.com/en/players/thiago-seyboth-wild/sx91/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2024년 8월 24일 갱신)가 적은 주요 기록입니다.</p><ul><li>2018년 US오픈 남자 주니어 단식에서 무세티(Musetti)를 이기고 우승했습니다.</li><li>2020년 산티아고에서 19세 와일드카드로 출전해 결승에서 루드(Ruud)를 이기고 첫 ATP 투어 타이틀을 땄습니다.</li><li>2023년 롤랑가로스 본선 데뷔에서 당시 세계 2위 다닐 메드베데프(Daniil Medvedev)를 이겼고, 바이오는 이를 커리어 최대 승리이자 그랜드슬램 첫 승으로 적었습니다.</li><li>2024년 인디언웰스·마이애미·마드리드 3회전 뒤 5월 커리어 최고 58위에 올랐습니다.</li></ul>","playStyle":"<p>이 페이지는 선수의 기술을 점수로 매기지 않습니다. 공식 자료가 그의 경기 방식을 따로 설명하지 않기 때문에, 기록을 볼 때 참고할 점만 정리했습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>남미 시즌(리우·산티아고 등) 성적과 다른 시기 성적의 차이</li><li>그랜드슬램 5세트 경기에서 후반 세트 운영</li></ul>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"세이보치 빌드 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>세이보치 빌드 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 프로필, 2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>2024·2025년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2023년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>2020·2024년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/37719-t.seyboth%20wild\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>의 연도별 그랜드슬램 단식 기록.</p><h3>첫 챌린저 우승과 첫 ATP 타이틀</h3><p><a href=\"https://www.atptour.com/en/news/five-things-to-know-thiago-seyboth-wild\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2020년 2월 27일 기사</a>에 따르면 그는 2019년 11월 과야킬에서 6일 동안 6경기를 이기고 첫 ATP 챌린저 타이틀을 땄습니다. 몇 달 뒤 2020년 산티아고에서 ATP 투어 첫 타이틀을 땄습니다(<a href=\"https://www.atptour.com/en/players/thiago-seyboth-wild/sx91/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>).</p>","fanAppeal":"<p><a href=\"https://www.atptour.com/en/news/five-things-to-know-thiago-seyboth-wild\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2020년 2월 기사</a>는 그가 여섯 살 때 구스타보 쿠에르텐(Gustavo Kuerten)을 처음 만났다고 소개했습니다. 브라질 테니스 팬이라면 함께 찾아볼 만한 이야기입니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 19일.</strong></p><ul><li><a href=\"https://www.rolandgarros.com/en-us/players/37719-t.seyboth%20wild\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>: 2026년 롤랑가로스 예선 1회전을 이기고 2회전에서 졌습니다. 이 페이지에 기록된 가장 최근 그랜드슬램 본선은 2025년 호주오픈 1회전입니다.</li><li><a href=\"https://ausopen.com/players/brazil/thiago-seyboth-wild\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>가 2026년 12월 9일 갱신으로 표시한 단식 순위는 87위입니다.</li></ul><p>은퇴를 알린 공식 발표는 찾지 못했습니다. ATP 공식 바이오는 2024년 8월 이후 갱신되지 않았습니다.</p>","faq":[{"question":"ATP 투어 우승은 몇 번인가요?","answer":"ATP 공식 바이오와 롤랑가로스 공식 프로필 기준 1회, 2020년 산티아고입니다."},{"question":"커리어 최고 순위는?","answer":"ATP 공식 바이오 기준 2024년 5월의 58위입니다."},{"question":"그랜드슬램 최고 성적은?","answer":"2023년 롤랑가로스 3회전입니다. 이 대회에서 다닐 메드베데프를 이겼습니다."}]}
     },
     'joao-lucas-reis-da-silva': {
         name: '주앙 루카스 헤이스 다 시우바', nameEn: 'Joao Lucas Reis da Silva', country: 'Brazil', countryFlag: '🇧🇷', image: '/images/players/joao-lucas-reis-da-silva.png', gender: 'male', plays: 'Left-handed', backhand: 'Two-handed',
@@ -5213,173 +4848,20 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'soonwoo-kwon': {
         name: '권순우', nameEn: 'Soonwoo Kwon', country: 'South Korea', countryFlag: '🇰🇷', image: '/images/players/soonwoo-kwon.png', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '권순우는 정현 이후 한국 남자 테니스의 간판으로, 2022년 ATP 투어 아스타나 오픈 단식 우승을 달성한 한국 테니스의 에이스입니다. 끈질긴 수비와 날카로운 리턴으로 세계 무대에서 경쟁력을 증명하고 있습니다.',
-        detailedProfile: {
-            oneLineSummary: '정현 이후 한국 남자 테니스의 새로운 에이스, ATP 투어 첫 우승의 주인공.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏆 한국 남자 테니스 ATP 투어 우승자</div>
-                    <p>2022년 아스타나 오픈에서 우승하며 이형택 이후 한국 남자 선수로서 ATP 투어 단식 타이틀을 획득했습니다. 이는 한국 테니스의 새로운 이정표가 된 역사적인 순간이었습니다.</p>
-                </div>
-                <p>꾸준한 투어 활동으로 세계 랭킹 57위(2022년 최고)까지 올랐으며, 한국 데이비스컵 대표팀의 핵심 멤버로 활약하고 있습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"끈질긴 카운터 펀처 (The Persistent Counter-Puncher)"</strong></p>
-                <p>권순우의 가장 큰 무기는 뛰어난 수비력과 정확한 리턴입니다. 상대의 강한 서브를 정확하게 돌려보내는 능력이 탁월하며, 긴 랠리에서 인내심을 가지고 기회를 만들어냅니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">⚡ 핵심 강점</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>탄탄한 리턴 게임:</strong> 상대 서브를 무력화시키는 리턴 능력</li>
-                        <li><strong>안정적인 백핸드:</strong> 양손 백핸드의 일관성이 뛰어남</li>
-                        <li><strong>코트 커버리지:</strong> 빠른 발과 끈기 있는 수비</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '리턴 (Return)', score: 9, description: '투어에서도 상위권에 드는 리턴 능력.' },
-                { name: '수비 (Defense)', score: 8.5, description: '끈질기게 공을 돌려보내는 수비력.' },
-                { name: '백핸드 (Backhand)', score: 8, description: '안정적이고 정확한 양손 백핸드.' },
-                { name: '체력 (Stamina)', score: 8.5, description: '긴 경기에서도 지치지 않는 투지.' },
-                { name: '서브 (Serve)', score: 7, description: '약점으로 꼽히지만 꾸준히 개선 중.' },
-                { name: '포핸드 (Forehand)', score: 7.5, description: '공격 전환 시 위력적인 포핸드.' }
-            ],
-            growthStory: `
-                <p>대전 출신으로 어릴 때부터 테니스에 재능을 보였습니다. 주니어 시절부터 국제 무대에서 활약했으며, 꾸준한 성장으로 한국 테니스의 미래로 주목받았습니다.</p>
-                <p>정현 선수의 부상 이탈 이후 한국 남자 테니스의 간판을 물려받아, 데이비스컵과 ATP 투어에서 태극기를 대표하고 있습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2022 아스타나 오픈 결승 vs 크비트닌스키',
-                date: '2022. 10. 09',
-                description: '결승전에서 <strong>7-6, 6-3</strong>으로 승리하며 ATP 투어 첫 단식 타이틀을 획득했습니다. 한국 남자 테니스에 새 역사를 쓴 감동적인 순간이었습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇰🇷 한국 테니스의 자부심</div>
-                    <p>묵묵히 투어를 돌며 한국 테니스의 위상을 높이고 있는 권순우. 화려한 플레이보다 성실함과 끈기로 팬들의 사랑을 받고 있습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"랭킹 재도약을 위한 도전"</strong></p>
-                <p>부상과 슬럼프를 극복하며 랭킹 상승을 위해 챌린저와 ATP 투어를 병행하고 있습니다. 경험이 쌓일수록 더 강해지는 타입으로, 꾸준한 성장이 기대됩니다.</p>
-            `,
-            faq: [
-                {
-                    question: '권순우 선수의 ATP 최고 랭킹은?',
-                    answer: '2022년 8월 세계 랭킹 57위를 기록했으며, 이는 정현 이후 한국 남자 선수 중 최고 랭킹입니다.'
-                },
-                {
-                    question: '권순우 선수의 주요 성적은?',
-                    answer: '2022년 아스타나 오픈 우승, 그랜드슬램 본선 다수 진출, 데이비스컵 한국 대표 등이 주요 성적입니다.'
-                }
-            ]
-        }
+        longBio: "경북 상주 출신의 한국 남자 단식 선수입니다. 2021년 아스타나와 2023년 애들레이드 2에서 ATP 투어 단식 타이틀을 땄고, 커리어 최고 순위는 52위입니다(ATP 공식 바이오, 롤랑가로스 공식 선수 페이지). 그랜드슬램 최고 성적은 2021년 롤랑가로스 3회전입니다. ATP는 2026년 5월 그가 군 복무 중 챌린저 대회에 나서고 있다고 전했습니다.",
+        detailedProfile: {"oneLineSummary":"2021년 아스타나·2023년 애들레이드에서 ATP 투어 단식 2회 우승한 한국 선수.","whyNotable":"<p>권순우(Soonwoo Kwon)는 경북 상주 출신의 한국 남자 단식 선수입니다(<a href=\"https://www.rolandgarros.com/en-us/players/34679-s.kwon\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>). 오른손잡이이고, 키는 1.80m로 적혀 있습니다. 같은 페이지는 백핸드를 한 손으로 치는지 두 손으로 치는지 적지 않습니다.</p><ul><li>ATP 투어 단식 우승 2회: 2021년 아스타나, 2023년 애들레이드 2(<a href=\"https://www.atptour.com/en/players/soonwoo-kwon/kf17/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>)</li><li>2021년 아스타나 우승으로 2003년 시드니의 이형택 이후 처음 ATP 투어 단식 타이틀을 딴 한국 남자 선수가 됐고, ATP는 오픈 시대 두 번째 한국 남자 ATP 투어 우승자라고 적었습니다(<a href=\"https://www.atptour.com/en/news/soonwoo-kwon-first-time-winner-spotlight-2021-nur-sultan\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2021년 9월 26일</a>).</li><li>2023년 애들레이드 우승 뒤 ATP는 그를 ATP 투어 타이틀을 여러 개 딴 첫 한국 선수라고 소개했습니다(<a href=\"https://www.atptour.com/en/news/bautista-agut-kwon-adelaide-2-2023-saturday-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2023년 1월 14일</a>).</li><li>커리어 최고 단식 순위: 52위(ATP 바이오는 2021년 아스타나 우승 뒤 도달했다고 적음, 롤랑가로스 공식 페이지도 최고 52위로 표시)</li></ul>","playStyle":"<p>이 페이지는 권순우의 경기 방식을 점수로 매기지 않습니다. 공식 자료에 나온 사실만 옮깁니다.</p><ul><li><a href=\"https://www.atptour.com/en/players/soonwoo-kwon/kf17/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>: 본인이 가장 좋아하는 코트는 하드코트입니다. 선수의 선호를 적은 것이지 기술 평가가 아닙니다.</li><li><a href=\"https://www.rolandgarros.com/en-us/players/34679-s.kwon\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 페이지</a>: 오른손잡이. 백핸드 형태는 이 페이지가 연 공식 자료에 나오지 않습니다.</li><li><a href=\"https://www.atptour.com/en/news/bautista-agut-kwon-adelaide-2-2023-saturday-final\" target=\"_blank\" rel=\"noopener noreferrer\">2023년 애들레이드 결승 기사</a>: 예선 마지막 라운드에서 졌다가 럭키 루저로 본선에 들어가 우승했고, ATP는 2018년 마르코 체키나토 이후 첫 럭키 루저 투어 우승이라고 적었습니다.</li></ul><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>3세트 타이브레이크 같은 마지막 고비에서 첫 공을 어디로 보내는가?</li><li>챌린저와 ATP 투어 경기에서 랠리 길이가 어떻게 달라지는가?</li></ul><p>동호회 경기에서는 타이브레이크 포인트마다 내가 어디로 첫 공을 보냈는지 적어 보세요. 관찰 방법 제안이며 권순우의 기술 분석이 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"권순우 그랜드슬램 최고 성적\" tabindex=\"0\"><table><caption>권순우 그랜드슬램 단식 최고 성적(2026년 12월 19일 확인, 롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적(연도)</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전(2022)</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전(2021)</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전(2021, 2026)</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전(2020, 2022)</td></tr></tbody></table></div><p><a href=\"https://www.rolandgarros.com/en-us/players/34679-s.kwon\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 그랜드슬램 표는 2018~2026년 본선 기록을 보여 줍니다. 위 표는 그 표에서 대회별 최고 성적과 해당 연도를 옮긴 것입니다.</p><h3>성장 과정</h3><ul><li>열 살에 테니스를 시작했고 열여섯 살에 서울로 옮겼습니다(ATP 바이오).</li><li>2019년 요코하마·서울 챌린저 우승, 2021년 비엘라 챌린저 우승(ATP 바이오).</li><li>2021년 이스트본에서 럭키 루저로 4강(ATP 바이오).</li><li>2022년 데이비스컵 파이널스 조별 경기에서 당시 13위 <a href=\"/players/felix-auger-aliassime\">오제알리아심</a>(Auger-Aliassime)을 이겼고, ATP 바이오는 이를 커리어 최대 승리로 적었습니다.</li><li>2023년 2월 도하 대회 뒤 어깨 부상으로 약 6개월 쉬었고 US오픈에서 복귀했습니다(ATP 바이오).</li></ul><p>근거: <a href=\"https://www.atptour.com/en/players/soonwoo-kwon/kf17/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2024년 5월 23일 갱신본).</p>","signatureMatch":{"title":"2023 애들레이드 2 결승 vs 로베르토 바우티스타 아굿","date":"2023년 1월 14일","description":"럭키 루저로 본선에 들어간 권순우가 로베르토 바우티스타 아굿(Roberto Bautista Agut)을 6-4, 3-6, 7-6(4)로 이긴 결승입니다. ATP 기사는 경기 시간을 약 2시간 43분으로 적었고, 3세트 타이브레이크 3-4에서 권순우가 네 포인트를 연달아 따냈다고 전했습니다. 영상을 볼 때는 그 네 포인트에서 랠리가 몇 번 오갔는지 직접 세어 보세요. 이는 독자가 할 기록이며 이 페이지가 계산한 값이 아닙니다.","sourceUrl":"https://www.atptour.com/en/news/bautista-agut-kwon-adelaide-2-2023-saturday-final"},"fanAppeal":"<p>한국 남자 선수의 ATP 투어 단식 우승은 흔하지 않습니다. 2021년 아스타나 기사에서 ATP는 이형택(2003년 시드니) 이후 처음이라고 적었습니다. 같은 세대 한국 선수의 기록은 <a href=\"/players/hyeon-chung\">정현</a>, <a href=\"/players/duckhee-lee\">이덕희</a>, <a href=\"/players/seongchan-hong\">홍성찬</a> 페이지에서 함께 볼 수 있습니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 19일.</strong></p><ul><li>2026년 5월 11일 <a href=\"https://www.atptour.com/en/news/kwon-wuxi-challenger-2026-title\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>는 권순우가 18개월 군 복무를 하는 중이며, 우시(Wuxi) 챌린저 결승을 6-2, 7-6(2)로 이겨 2026년 세 번째 챌린저 타이틀을 땄다고 적었습니다. 앞선 두 타이틀은 1월 판티엣 1, 4월 광주 챌린저였습니다. 같은 기사에서 본인은 윔블던과 US오픈에 나갈 순위가 확보돼 있다고 말했습니다.</li><li><a href=\"https://www.atptour.com/-/media/files/rankings-and-stats/atp-challenger-tour-media-guide.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 챌린저 투어 2026 자료</a>(2026년 11월 16일 갱신)는 2026년 챌린저 단식 우승 3회, 19승 5패로 적고 있습니다.</li><li><a href=\"https://www.rolandgarros.com/en-us/players/34679-s.kwon\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 2026년 윔블던 2회전을 기록하고, 단식 순위를 140위로 표시합니다(2026년 12월 12일 저장본 기준).</li></ul><p>이 페이지가 연 공식 자료에는 은퇴 발표가 없습니다. 최신 일정과 순위는 ATP 공식 사이트에서 다시 확인하세요.</p>","faq":[{"question":"권순우의 ATP 투어 단식 우승은 몇 번인가요?","answer":"2회입니다. 2021년 아스타나에서 제임스 덕워스(James Duckworth)를, 2023년 애들레이드 2에서 로베르토 바우티스타 아굿을 결승에서 이겼습니다(ATP 공식 바이오와 ATP 기사)."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"52위입니다. ATP 바이오는 2021년 아스타나 우승 뒤 도달했다고 적고, 롤랑가로스 공식 선수 페이지도 최고 52위로 표시합니다. 정확한 날짜는 이 두 자료에 나오지 않습니다."},{"question":"그랜드슬램 최고 성적은 무엇인가요?","answer":"2021년 롤랑가로스 3회전입니다. 호주오픈은 2022년 2회전, 윔블던은 2021년과 2026년 2회전, US오픈은 2020년과 2022년 2회전이 최고 기록입니다(롤랑가로스 공식 선수 페이지, 2026년 12월 19일 확인)."},{"question":"2026년에는 무엇을 했나요?","answer":"ATP는 2026년 5월 기사에서 그가 18개월 군 복무 중이라고 적었습니다. 같은 해 판티엣 1, 광주, 우시 챌린저에서 우승했고 윔블던 본선 2회전에 올랐습니다."}]}
     },
     'seongchan-hong': {
         name: '홍성찬', nameEn: 'Seongchan Hong', country: 'South Korea', countryFlag: '🇰🇷', image: '/images/players/seongchan-hong.png', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '홍성찬은 한국 남자 테니스의 차세대 유망주로, ATP 챌린저 대회에서 활발히 활동하며 투어 진입을 노리는 떠오르는 신성입니다.',
-        detailedProfile: {
-            oneLineSummary: '한국 남자 테니스의 미래, ATP 투어 진입을 향해 도약하는 차세대 에이스.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🌟 한국 테니스의 넥스트 제너레이션</div>
-                    <p>ATP 챌린저 대회에서 꾸준히 성적을 올리며 한국 남자 테니스의 미래를 이끌어갈 선수로 주목받고 있습니다. 공격적인 베이스라인 테니스와 강한 서브가 특징입니다.</p>
-                </div>
-            `,
-            playStyle: `
-                <p><strong>"공격형 베이스라이너 (The Aggressive Baseliner)"</strong></p>
-                <p>강한 포핸드를 중심으로 공격적인 테니스를 구사합니다. 선배 세대보다 파워풀한 플레이가 특징이며, 서브 능력도 발전하고 있습니다.</p>
-            `,
-            hexagonStats: [
-                { name: '포핸드 (Forehand)', score: 8, description: '공격의 핵심 무기인 강력한 포핸드.' },
-                { name: '서브 (Serve)', score: 7.5, description: '한국 선수치고 위력적인 서브.' },
-                { name: '체력 (Stamina)', score: 8, description: '젊은 나이답게 풍부한 체력.' },
-                { name: '백핸드 (Backhand)', score: 7.5, description: '안정적이며 성장 중인 백핸드.' },
-                { name: '멘탈 (Mental)', score: 7, description: '경험이 쌓이며 점점 강해지는 중.' },
-                { name: '네트 플레이 (Net Play)', score: 7, description: '다양한 상황 대처 능력 성장 중.' }
-            ],
-            growthStory: `
-                <p>한국 주니어 대회에서 두각을 나타낸 뒤 국제 무대로 진출, 챌린저 대회를 중심으로 경험을 쌓고 있습니다.</p>
-                <p>권순우, 정현의 뒤를 잇는 한국 남자 테니스의 차세대 주자로 기대를 모으고 있습니다.</p>
-            `,
-            recentForm: `
-                <p><strong>"챌린저에서 투어로, 도약의 시기"</strong></p>
-                <p>ATP 챌린저 대회에서 성적을 올리며 본투어 진입을 위한 랭킹 포인트를 쌓고 있습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '홍성찬 선수의 목표는?',
-                    answer: 'ATP 본투어 안착과 그랜드슬램 본선 출전이 단기 목표이며, 한국 남자 테니스의 새로운 역사를 쓰는 것이 장기 목표입니다.'
-                }
-            ]
-        }
+        longBio: "강원도 출신의 한국 남자 선수입니다. 2015년 호주오픈 남자 주니어 단식 결승에 올라 로만 사피울린에게 졌고(ITF 기록), 롤랑가로스·ITF 공식 선수 페이지는 최고 단식 순위를 139위로 표시합니다.",
+        detailedProfile: {"oneLineSummary":"2015년 호주오픈 주니어 단식 결승에 올랐고 프로 최고 139위를 기록한 한국 선수.","whyNotable":"<p>홍성찬(Seongchan Hong)은 강원도 출신의 한국 남자 선수입니다(<a href=\"https://www.rolandgarros.com/en-us/players/31044-s.hong\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>). 같은 페이지는 오른손잡이, 키 1.75m로 적고, 백핸드 형태는 적지 않습니다.</p><ul><li>2015년 호주오픈 남자 주니어 단식 결승 진출. 결승에서 로만 사피울린(Roman Safiullin)에게 5-7, 6-7로 졌습니다(<a href=\"https://www.world.tennis/media/5201/australian-open-juniors-roll-of-honour.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ITF 호주오픈 주니어 역대 기록</a>).</li><li>최고 단식 순위 139위(롤랑가로스 공식 페이지, <a href=\"https://www.world.tennis/en/players/seongchan-hong/800350401/kor/jt/S/overview/\" target=\"_blank\" rel=\"noopener noreferrer\">ITF 선수 페이지</a>). 두 자료 모두 날짜는 적지 않습니다.</li><li>롤랑가로스 공식 페이지는 투어 단식·복식 타이틀을 0개로, 그랜드슬램 본선 기록은 표시하지 않습니다.</li></ul>","playStyle":"<p>이 페이지는 홍성찬의 경기 방식을 점수로 매기지 않습니다. 공식 자료에서 확인한 내용은 많지 않습니다.</p><ul><li><a href=\"https://www.world.tennis/en/players/seongchan-hong/800350401/kor/jt/S/overview/\" target=\"_blank\" rel=\"noopener noreferrer\">ITF 선수 페이지</a>: 오른손잡이, 선호 코트 하드, 테니스 시작 나이 10세.</li><li><a href=\"https://www.rolandgarros.com/en-us/players/31044-s.hong\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 페이지</a>: 오른손잡이. 백핸드 형태는 나오지 않습니다.</li></ul><h3>주니어 결승 진출 선수의 투어 적응을 볼 때 (편집부 정리)</h3><p>주니어 그랜드슬램 결승 진출이 곧 투어 성적으로 이어지지는 않습니다. 홍성찬의 경기를 볼 때는 상대 순위대별 승패를 직접 표로 적어 보면, 어느 수준에서 경쟁력이 있는지 스스로 판단해 볼 수 있습니다. 관찰 방법의 제안입니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"홍성찬 공식 자료 요약\" tabindex=\"0\"><table><caption>홍성찬 공식 자료 요약(2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2015 호주오픈 주니어 단식</th><td>결승 진출(로만 사피울린에게 5-7, 6-7 패)</td><td>ITF 호주오픈 주니어 역대 기록</td></tr><tr><th scope=\"row\">최고 단식 순위</th><td>139위(날짜 표기 없음)</td><td>롤랑가로스·ITF 선수 페이지</td></tr><tr><th scope=\"row\">최고 복식 순위</th><td>359위(날짜 표기 없음)</td><td>롤랑가로스 선수 페이지</td></tr><tr><th scope=\"row\">투어 타이틀</th><td>단식 0, 복식 0</td><td>롤랑가로스 선수 페이지</td></tr></tbody></table></div><p>롤랑가로스 공식 페이지는 롤랑가로스 본선 출전을 0회로 표시합니다.</p>","fanAppeal":"<p>2015년 호주오픈 주니어 결승은 한국 남자 주니어가 그랜드슬램 결승까지 간 기록입니다. 같은 세대 한국 선수는 <a href=\"/players/soonwoo-kwon\">권순우</a>, <a href=\"/players/duckhee-lee\">이덕희</a>, <a href=\"/players/hyeon-chung\">정현</a> 페이지에서 볼 수 있습니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 19일.</strong></p><p><a href=\"https://www.daviscup.com/en/players/eb063d7c-0bf8-4bb9-bffa-a884af327aa7\" target=\"_blank\" rel=\"noopener noreferrer\">데이비스컵 공식 선수 페이지</a>는 2026년 12월 19일 확인 시점에 단식 734위, 복식 1703위로 표시합니다. 롤랑가로스 공식 페이지는 현재 순위를 표시하지 않습니다. 이 페이지가 연 공식 자료에는 은퇴 발표가 없지만 최근 경기 결과를 정리한 공식 자료도 찾지 못해 최근 성적은 적지 않았습니다. 최신 기록은 ATP 공식 사이트에서 확인하세요.</p>","faq":[{"question":"홍성찬의 대표 기록은 무엇인가요?","answer":"2015년 호주오픈 남자 주니어 단식 결승 진출입니다. 결승에서 로만 사피울린에게 5-7, 6-7로 졌습니다(ITF 호주오픈 주니어 역대 기록)."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"롤랑가로스 공식 선수 페이지와 ITF 선수 페이지 모두 최고 단식 순위를 139위로 표시합니다. 도달 날짜는 두 자료에 나오지 않습니다."},{"question":"오른손잡이인가요?","answer":"네. 롤랑가로스와 ITF 공식 선수 페이지 모두 오른손잡이로 적고 있습니다. 백핸드 형태는 두 자료에 나오지 않습니다."}]}
     },
     'duckhee-lee': {
         name: '이덕희', nameEn: 'Duckhee Lee', country: 'South Korea', countryFlag: '🇰🇷', image: '/images/players/duckhee-lee.png', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '이덕희는 청각 장애를 가진 한국의 프로 테니스 선수로, 2019년 윈스턴-세일럼 오픈에서 ATP 투어 본선 첫 승리를 거두며 전 세계에 감동을 선사한 영감의 아이콘입니다.',
-        detailedProfile: {
-            oneLineSummary: '소리 없는 코트 위의 전사, 청각 장애를 넘어 ATP 무대에 선 한국의 영웅.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏆 역사를 쓴 순간</div>
-                    <p>2019년 윈스턴-세일럼 오픈에서 ATP 투어 본선 첫 승리를 거두며, 청각 장애 선수로서는 사상 처음으로 ATP 투어 본선 승리라는 역사를 썼습니다. 전 세계 테니스 팬들에게 감동과 영감을 준 순간이었습니다.</p>
-                </div>
-                <p>심판의 콜이나 공의 소리를 듣지 못하는 불리함 속에서도 시각적 감각과 집중력으로 이를 극복하며, 불가능을 가능으로 만드는 선수입니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"시각의 테니스 (The Visual Player)"</strong></p>
-                <p>소리를 듣지 못하기 때문에 공의 궤적, 상대의 몸동작, 라켓 면의 각도를 일반 선수보다 훨씬 섬세하게 관찰합니다. 이 과정에서 발달된 놀라운 시각적 집중력이 그만의 독특한 강점이 되었습니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">⚡ 핵심 강점</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>초인적 집중력:</strong> 소리 없는 환경에서 단련된 극도의 시각적 집중</li>
-                        <li><strong>강력한 포핸드:</strong> 파워와 정확성을 겸비한 주무기</li>
-                        <li><strong>끈질긴 투지:</strong> 어떤 상황에서도 포기하지 않는 정신력</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '집중력 (Focus)', score: 10, description: '청각 장애로 단련된 초인적 시각 집중력.' },
-                { name: '포핸드 (Forehand)', score: 8.5, description: '파워풀하고 정확한 주무기.' },
-                { name: '멘탈 (Mental)', score: 9.5, description: '장애를 극복한 강철 같은 정신력.' },
-                { name: '체력 (Stamina)', score: 8, description: '꾸준한 체력 관리와 강인한 피지컬.' },
-                { name: '백핸드 (Backhand)', score: 7.5, description: '안정적인 양손 백핸드.' },
-                { name: '서브 (Serve)', score: 7, description: '소리 피드백 없이도 일관된 서브 모션.' }
-            ],
-            growthStory: `
-                <p>선천적 청각 장애를 가지고 태어났지만, 부모님의 헌신적인 지원과 본인의 강한 의지로 테니스의 길을 걸었습니다.</p>
-                <blockquote>
-                    "나는 소리가 없는 세계에서 테니스를 한다. 하지만 공이 라켓에 맞는 순간의 감각은 누구보다 선명하게 느낀다."
-                </blockquote>
-                <p>주니어 시절부터 국제 대회에서 활약하며, 청각 장애 선수로서 한계를 넘는 모습을 보여주었습니다. 2019년 ATP 투어 본선 승리는 전 세계 스포츠 팬들에게 큰 감동을 주었습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2019 윈스턴-세일럼 오픈 1라운드 vs 헨리 라크소넨',
-                date: '2019. 08. 19',
-                description: 'ATP 투어 본선 데뷔전에서 <strong>7-6, 6-1</strong>로 승리하며 청각 장애 선수 최초의 ATP 투어 본선 승리라는 역사를 썼습니다. 경기 후 관중의 기립박수는 이 특별한 순간의 감동을 더했습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">💪 불가능은 없다</div>
-                    <p>이덕희의 이야기는 단순한 스포츠를 넘어, 장애를 극복하고 꿈을 이루는 인간 승리의 이야기입니다. 그의 경기를 보는 것만으로도 많은 사람들이 용기와 희망을 얻습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"끊임없는 도전"</strong></p>
-                <p>챌린저 대회와 ATP 투어를 오가며 꾸준히 경쟁력을 유지하고 있습니다. 청각 장애라는 핸디캡 속에서도 프로 선수로서 활동하는 것 자체가 대단한 성취입니다.</p>
-            `,
-            faq: [
-                {
-                    question: '이덕희 선수는 어떻게 심판 콜을 확인하나요?',
-                    answer: '경기 중 심판의 판정은 시각적 신호와 스코어보드를 통해 확인합니다. 또한 라인 콜의 경우 호크아이 시스템의 도입으로 더 공정한 환경이 되었습니다.'
-                },
-                {
-                    question: '청각 장애가 경기에 미치는 영향은?',
-                    answer: '공이 라켓에 맞는 소리, 바운드 소리를 듣지 못하는 불리함이 있지만, 대신 시각적 집중력이 극도로 발달하여 상대의 스윙 궤적과 볼의 회전을 더 잘 읽어냅니다.'
-                }
-            ]
-        }
+        longBio: "충북 제천 출신의 한국 남자 선수입니다. ATP 공식 바이오는 두 살 때 청각장애 진단을 받았다고 적고 있으며, ITF는 그가 2019년 윈스턴세일럼 오픈에서 청각장애 선수 최초로 ATP 본선 경기를 이겼다고 소개했습니다. 커리어 최고 순위는 2017년 4월 10일 130위입니다.",
+        detailedProfile: {"oneLineSummary":"2019년 윈스턴세일럼에서 청각장애 선수 첫 ATP 본선 승리를 기록한 한국 선수.","whyNotable":"<p>이덕희(Duckhee Lee)는 충북 제천 출신의 한국 남자 선수입니다(<a href=\"https://www.rolandgarros.com/en-us/players/31078-d.lee\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>, <a href=\"https://ausopen.com/players/south-korea/duckhee-lee\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>). 두 페이지 모두 오른손잡이로 적고 있고, 호주오픈 페이지는 키 170cm, 프로 전향 2013년으로 적습니다.</p><ul><li>국제테니스연맹(ITF)은 2019년 9월 30일 <a href=\"https://www.world.tennis/en/news-and-media/articles/duckhee-lee-qa/\" target=\"_blank\" rel=\"noopener noreferrer\">인터뷰 기사</a>에서 그가 2019년 윈스턴세일럼 오픈에서 ATP 본선 경기를 이겨, 청각장애 선수로는 처음으로 ATP 본선 승리를 거두며 역사를 썼다고 소개했습니다.</li><li><a href=\"https://www.atptour.com/en/players/duckhee-lee/le01/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>는 그가 두 살 때 청각장애(deaf) 진단을 받았다고 적고 있습니다.</li><li>커리어 최고 단식 순위: 130위(2017년 4월 10일, ATP 바이오). 롤랑가로스 공식 페이지도 최고 130위로 표시합니다.</li></ul>","playStyle":"<p>이 페이지는 이덕희의 경기 방식을 점수로 매기거나, 청각장애가 경기에 어떤 영향을 주는지 추측하지 않습니다. 공식 자료에 나온 내용만 옮깁니다.</p><ul><li><a href=\"https://www.atptour.com/en/players/duckhee-lee/le01/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>: 본인이 가장 좋아하는 샷은 포핸드, 코트는 하드코트, 대회는 US오픈입니다. 선수 본인의 선호이지 기술 평가가 아닙니다.</li><li>같은 바이오는 그가 고향과 스페인에서 훈련한다고 적고 있습니다(2017년 6월 29일 갱신본 기준).</li><li><a href=\"https://www.world.tennis/en/news-and-media/articles/duckhee-lee-qa/\" target=\"_blank\" rel=\"noopener noreferrer\">ITF 인터뷰</a>에서 본인은 들을 수 없기 때문에 부모님이 늘 더 큰 사랑을 주었다고 말했습니다. 기사는 극복해야 할 장벽이 많다고도 적었습니다.</li></ul><h3>동호회에서 생각해 볼 점 (편집부 정리)</h3><p>청각장애가 있는 회원과 함께 칠 때는 점수 확인과 인/아웃 판정을 손짓이나 점수판처럼 눈으로 보이는 방법으로 미리 정해 두면 서로 편합니다. 이는 편집부 제안이며 이덕희 선수의 방식을 설명한 것이 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"이덕희 연도별 주요 기록\" tabindex=\"0\"><table><caption>이덕희 주니어·프로 초기 주요 기록(ATP 공식 바이오, 2017년 6월 29일 갱신본)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2012</th><td>6~10월 ITF 주니어 대회 5회 우승(30승 1패)</td></tr><tr><th scope=\"row\">2013</th><td>4월 15일, 만 14세에 일본 쓰쿠바 퓨처스 2회전 진출로 첫 ATP 순위 포인트</td></tr><tr><th scope=\"row\">2014</th><td>3월 24일 주니어 랭킹 3위, US오픈 주니어 8강</td></tr><tr><th scope=\"row\">2015</th><td>호주오픈 주니어 8강</td></tr><tr><th scope=\"row\">2016</th><td>7월 11일 첫 200위 진입, 가오슝 챌린저 첫 결승 진출, ITF 퓨처스 3회 우승(고후, 가루이자와, 룽옌)</td></tr><tr><th scope=\"row\">2017</th><td>데이비스컵에서 투어 레벨 단식 데뷔, 4월 10일 커리어 최고 130위</td></tr></tbody></table></div><p>근거: <a href=\"https://www.atptour.com/en/players/duckhee-lee/le01/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>. 일곱 살 때 테니스를 치던 사촌을 따라 운동을 시작했다고 적혀 있습니다. 바이오는 2017년 6월 이후 기록을 담고 있지 않습니다.</p><p>그랜드슬램은 롤랑가로스·호주오픈 공식 선수 페이지 어디에도 본선 경기 기록이 표시되지 않습니다. ATP 바이오에 따르면 2017년 호주오픈에서는 예선 3라운드에서 졌습니다.</p>","fanAppeal":"<p>이덕희의 기록은 숫자보다 의미로 기억되는 경우가 많습니다. ITF가 '역사를 썼다'고 표현한 2019년 윈스턴세일럼 승리가 대표적입니다. 같은 세대 한국 선수는 <a href=\"/players/soonwoo-kwon\">권순우</a>, <a href=\"/players/seongchan-hong\">홍성찬</a>, <a href=\"/players/hyeon-chung\">정현</a> 페이지에서 볼 수 있습니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 19일.</strong></p><p><a href=\"https://ausopen.com/players/south-korea/duckhee-lee\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 2026년 12월 9일(멜버른 시간) 갱신 기준 단식 1623위, 복식 1269위로 표시합니다. 이 페이지가 연 공식 자료에는 은퇴 발표가 없지만, 2019년 이후의 경기 기록을 정리한 공식 자료도 찾지 못해 최근 경기 결과는 적지 않았습니다. 최신 기록은 ATP 공식 사이트에서 확인하세요.</p>","faq":[{"question":"이덕희가 2019년에 남긴 기록은 무엇인가요?","answer":"ITF는 2019년 9월 기사에서 그가 윈스턴세일럼 오픈에서 ATP 본선 경기를 이겨 청각장애 선수 최초의 ATP 본선 승리를 거뒀다고 소개했습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"ATP 공식 바이오 기준 130위이며, 2017년 4월 10일에 도달했습니다. 롤랑가로스 공식 선수 페이지도 최고 130위로 표시합니다."},{"question":"어떤 우승 기록이 있나요?","answer":"ATP 바이오에 따르면 2016년 고후·가루이자와(일본), 룽옌(중국) ITF 퓨처스 대회에서 우승했고, 2012년에는 ITF 주니어 대회에서 5회 우승했습니다. ATP 투어와 챌린저 단식 타이틀은 바이오에 없습니다."}]}
     },
     "learner-tien": {
         name: "러너 티엔",
