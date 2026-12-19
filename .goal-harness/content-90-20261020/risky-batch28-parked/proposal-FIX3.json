@@ -1,0 +1,362 @@
+{
+  "author": "Risky batch 28 integrator fix (executor)",
+  "createdAt": "2026-12-19T20:50:00+09:00",
+  "items": [
+    {
+      "route": "/players/emil-ruusuvuori",
+      "readerQuestion": "에밀 루수부오리는 어떤 기록을 남긴 선수이고 지금은 어떤 상황인가?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "emil-ruusuvuori",
+          "field": "longBio",
+          "newValue": "핀란드 헬싱키 출신 ATP 선수입니다. ATP 공식 바이오 기준 커리어 최고 순위는 2023년 4월 37위이고, 2022년 푸네와 2024년 홍콩에서 ATP 투어 결승에 올랐으며 2023년 마이애미 마스터스 1000 8강, 2024년 윔블던 3회전(2회전 치치파스 승리)을 기록했습니다."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "emil-ruusuvuori",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "핀란드 헬싱키 출신 ATP 선수, 2024 윔블던에서 치치파스를 꺾고 3회전에 올랐고 커리어 최고 37위(2023년 4월).",
+            "whyNotable": "<p>에밀 루수부오리(Emil Ruusuvuori)는 핀란드의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/37670-e.ruusuvuori\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 출생지를 헬싱키, 키를 1.87m, 오른손잡이로 표기하고, <a href=\"https://ausopen.com/players/finland/emil-ruusuvuori\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 키를 188cm로 적습니다.</p><p><a href=\"https://www.atptour.com/en/players/emil-ruusuvuori/rh24/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2025년 8월 23일 갱신)에 나온 주요 기록은 다음과 같습니다.</p><ul><li>2019년: 페르가나·마요르카·글래스고·헬싱키 챌린저 정상(챌린저 단식 36승 12패), 데이비스컵에서 당시 5위 팀(Thiem) 상대 승리</li><li>2021년: 마이애미 마스터스 1000 4회전, 당시 7위 즈베레프(Zverev) 상대 승리</li><li>2022년: 푸네에서 첫 ATP 투어 결승 진출, 시즌 투어 35승</li><li>2023년: 마이애미 마스터스 1000 8강. 바이오는 2013년 야르코 니에미넨 이후 핀란드 선수로 처음이라고 적었습니다. 같은 해 스헤르토헨보스에서 당시 9위 시너(Sinner), 신시내티에서 당시 8위 루블료프(Rublev)를 이겼습니다</li><li>2024년 1월: 홍콩 ATP 250 결승 진출, 안드레이 루블료프(Andrey Rublev)에게 4-6, 4-6 패. <a href=\"https://www.atptour.com/en/news/rublev-ruusuvuori-hong-kong-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 1월 7일 기사</a>는 그의 두 번째 투어 결승이라고 적었습니다</li></ul><p>커리어 최고 순위는 2023년 4월의 37위입니다(ATP 바이오).</p><p>그랜드슬램에서 가장 멀리 간 대회는 2024년 윔블던입니다. <a href=\"https://www.wimbledon.com/en_GB/scores/draws/2024_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2024 윔블던 남자 단식 공식 대진표</a>에 따르면 1회전에서 매켄지 맥도널드(Mackenzie McDonald), 2회전에서 11번 시드 치치파스(S. Tsitsipas)를 이기고 3회전에서 럭키 루저 음페치 페리카르(G. Mpetshi Perricard)에게 졌습니다.</p>",
+            "playStyle": "<p>이번에 연 공식 페이지는 루수부오리의 기술을 평가하지 않습니다. 롤랑가로스·호주오픈 공식 페이지가 확인해 주는 것은 오른손잡이라는 점이고, <a href=\"https://www.atptour.com/en/players/emil-ruusuvuori/rh24/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>의 본인 소개란에는 좋아하는 샷이 포핸드, 좋아하는 코트 표면이 하드, 좋아하는 대회가 US오픈으로 적혀 있습니다. 이는 본인의 선호이며 기술 평가가 아닙니다. 백핸드를 한 손으로 치는지 두 손으로 치는지는 공식 페이지에 나오지 않습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>상위 랭커를 이긴 경기(예: 2024년 윔블던 치치파스전)를 다시 볼 때 포핸드로 방향을 바꾸는 타구가 랠리 몇 번째에 나오는지 적어 보기</li><li>랠리가 길어질 때 방향 전환을 포핸드와 백핸드 중 어느 쪽으로 더 자주 하는지 세어 보기</li></ul>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"루수부오리 그랜드슬램 단식 결과(공식 자료 기준, 2026년 12월 19일 확인)\" tabindex=\"0\"><table><caption>루수부오리 그랜드슬램 단식 결과(공식 자료 기준, 2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">공식 자료로 확인한 결과</th><th scope=\"col\">출처</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전이 최고 성적(2021년, 2023년, 2024년), 통산 4회 출전</td><td><a href=\"https://ausopen.com/players/finland/emil-ruusuvuori\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 선수 페이지</a></td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전이 최고 성적(2022년, 2023년). 2020·2021·2024년 1회전, 2025년 불참</td><td><a href=\"https://www.rolandgarros.com/en-us/players/37670-e.ruusuvuori\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 선수 페이지</a></td></tr><tr><th scope=\"row\">윔블던</th><td>3회전(2024년). 1회전 매켄지 맥도널드, 2회전 11번 시드 치치파스(S. Tsitsipas) 승리, 3회전 음페치 페리카르에게 패. 2023년은 1회전</td><td><a href=\"https://www.wimbledon.com/en_GB/scores/draws/2024_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2024 윔블던 대진표 PDF</a>, <a href=\"https://www.wimbledon.com/en_GB/scores/draws/2023_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2023 윔블던 대진표 PDF</a></td></tr><tr><th scope=\"row\">US오픈</th><td>2회전(2020년, 2021년). 2020년은 그랜드슬램 본선 데뷔전에서 베데네(Bedene)를 이겼습니다(<a href=\"https://www.rolandgarros.com/en-us/players/37670-e.ruusuvuori\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 선수 페이지의 메이저 최고 성적 표</a>와 ATP 바이오). 2023·2024년은 본선 명단에 없고, 2025년 1회전</td><td><a href=\"https://www.atptour.com/en/players/emil-ruusuvuori/rh24/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>, <a href=\"https://www.usopen.org/en_US/scores/draws/2023_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2023</a>·<a href=\"https://www.usopen.org/en_US/scores/draws/2024_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2024</a>·<a href=\"https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2025 US오픈 대진표 PDF</a></td></tr></tbody></table></div><p>표의 각 행은 오른쪽 출처 칸의 공식 페이지에서 확인한 내용입니다. 이 가운데 가장 좋은 성적은 2024년 윔블던 3회전이고, 나머지 세 대회는 모두 2회전이 최고입니다.</p>",
+            "fanAppeal": "<p>루수부오리는 2025년 5월 20일 ATP 공식 사이트의 <a href=\"https://www.atptour.com/en/news/emil-ruusuvuori-my-point-2025\" target=\"_blank\" rel=\"noopener noreferrer\">‘My Point’ 기고</a>에서 자신의 정신 건강 경험을 직접 밝혔습니다. 기사에 따르면 2024년 몬트리올 대회에 갔다가 경기에 나서지 않고 물러난 뒤 \"4개월 반 동안 라켓을 잡지 않았다\"고 직접 썼고, 2025년 2월 테네리페 챌린저로 복귀했습니다. 이 페이지는 본인이 공개한 내용만 옮기며 그 이상을 해석하지 않습니다.</p>",
+            "recentForm": "<p>2026년 12월 18일 확인한 <a href=\"https://ausopen.com/players/finland/emil-ruusuvuori\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 단식 순위를 1284위(멜버른 시간 2026년 11월 6일 갱신)로 표기합니다. 이번에 확인한 공식 자료 가운데 가장 최근 출전 기록은 <a href=\"https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2025 US오픈 남자 단식 대진표</a>의 본선 1회전이며, <a href=\"https://www.rolandgarros.com/en-us/players/37670-e.ruusuvuori\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>에는 2025년 불참과 함께 2026년 기록이 없습니다. 은퇴 발표는 찾지 못해 은퇴로 표기하지 않지만, 2026년 공식 출전 기록도 확인하지 못했습니다. 출전 상황은 ATP 공식 사이트에서 다시 확인하세요.</p>",
+            "faq": [
+              {
+                "question": "루수부오리의 그랜드슬램 최고 성적은 무엇인가요?",
+                "answer": "2024년 윔블던 3회전입니다. 공식 대진표에 따르면 2회전에서 11번 시드 치치파스를 이겼고 3회전에서 음페치 페리카르에게 졌습니다. 호주오픈·롤랑가로스·US오픈의 최고 성적은 2회전입니다."
+              },
+              {
+                "question": "루수부오리의 커리어 최고 순위는 몇 위인가요?",
+                "answer": "ATP 공식 바이오 기준 2023년 4월의 37위입니다. 롤랑가로스와 호주오픈 공식 페이지도 최고 순위를 37위로 표기합니다."
+              },
+              {
+                "question": "ATP 투어 결승에 오른 적이 있나요?",
+                "answer": "두 번 올랐고 우승은 없습니다. ATP 공식 바이오에 따르면 2022년 푸네에서 첫 ATP 투어 결승에 올랐고, ATP 2024년 1월 7일 기사에 따르면 2024년 홍콩 ATP 250 결승에서 안드레이 루블료프에게 4-6, 4-6으로 졌습니다. 챌린저 대회에서는 2019년에 네 번 정상에 올랐습니다."
+              },
+              {
+                "question": "키는 얼마인가요?",
+                "answer": "롤랑가로스 공식 페이지는 1.87m, 호주오픈 공식 페이지는 188cm로 표기해 1cm 차이가 있습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "emil-ruusuvuori",
+          "field": "title",
+          "newValue": "에밀 루수부오리 프로필 | 핀란드 ATP 선수·커리어 최고 37위·2024 윔블던 3회전"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "emil-ruusuvuori",
+          "field": "description",
+          "newValue": "에밀 루수부오리(Emil Ruusuvuori) 프로필. 핀란드 헬싱키 출신 ATP 선수의 커리어 최고 37위(2023년 4월), 2022 푸네·2024 홍콩 결승 진출, 2023 마이애미 8강, 2024 윔블던 3회전 등 4대 그랜드슬램 결과를 공식 자료 기준으로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "emil-ruusuvuori",
+          "field": "aliases",
+          "newValue": [
+            "에밀 루수부오리",
+            "루수부오리",
+            "Emil Ruusuvuori",
+            "Ruusuvuori"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "emil-ruusuvuori",
+          "field": "focus",
+          "newValue": "핀란드 ATP 선수, 커리어 최고 37위, 2022 푸네 결승 진출, 2023 마이애미 8강, 2024 윔블던 3회전"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/37670-e.ruusuvuori",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "출생지 헬싱키",
+            "키 1.87m, 오른손잡이",
+            "최고 순위 37위",
+            "롤랑가로스 2020·2021 1회전, 2022·2023 2회전, 2024 1회전, 2025 불참"
+          ],
+          "limitations": "생년월일·백핸드 형태 없음. 현재 순위 표시 없음."
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/finland/emil-ruusuvuori",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "키 188cm, 오른손잡이",
+            "단식 순위 1284위(2026년 11월 6일 갱신)",
+            "호주오픈 최고 2회전(2021, 2023, 2024), 4회 출전"
+          ],
+          "limitations": "은퇴 여부 언급 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/emil-ruusuvuori-my-point-2025",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2025년 5월 20일 기고",
+            "2024년 몬트리올 기권 뒤 4개월 반 라켓을 잡지 않음",
+            "2025년 2월 테네리페 챌린저로 복귀"
+          ],
+          "limitations": "2025년 5월 시점 본인 기고. 2026년 상황은 다루지 않음."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/emil-ruusuvuori/rh24/bio",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "커리어 최고 37위(2023년 4월)",
+            "2023 마이애미 8강, 2013년 니에미넨 이후 핀란드 선수 처음",
+            "2019 페르가나·마요르카·글래스고·헬싱키 챌린저 정상, 챌린저 36승 12패",
+            "2019 데이비스컵 5위 팀 상대 승리",
+            "2020 US오픈 그랜드슬램 데뷔, 베데네 상대 승리",
+            "2021 마이애미 4회전, 7위 즈베레프 상대 승리",
+            "좋아하는 샷 포핸드, 코트 표면 하드, 대회 US오픈"
+          ],
+          "limitations": "2025년 8월 23일 갱신본(WebFetch 저장본). 2024년 이후 시즌·윔블던 기록, 백핸드 형태는 없음. 2020 US오픈 2회전 패배 상대는 이 페이지에 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2024_MS_draw.pdf",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2024 윔블던 1회전 매켄지 맥도널드 승, 2회전 11번 시드 S. 치치파스 승, 3회전 럭키 루저 G. 음페치 페리카르에게 패"
+          ],
+          "limitations": "PDF 텍스트에서 점수와 대진이 분리돼 있어 경기별 점수는 싣지 않음. 치치파스·음페치 페리카르의 이름은 이니셜만 표기."
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2023_MS_draw.pdf",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2023 윔블던 1회전 출전(2회전 명단에 없음)"
+          ],
+          "limitations": "상대·점수 확인 불가."
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2023_MS_draw.pdf",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2023 US오픈 본선 명단에 없음"
+          ],
+          "limitations": "예선 출전 여부는 다루지 않음."
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2024_MS_draw.pdf",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2024 US오픈 본선 명단에 없음"
+          ],
+          "limitations": "예선 출전 여부는 다루지 않음."
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2025 US오픈 본선 1회전 출전, 2회전 명단에 없음"
+          ],
+          "limitations": "상대·점수는 PDF 텍스트에서 확인 불가."
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/37670-e.ruusuvuori",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "US오픈 최고 성적 2회전(2020년, 2021년)"
+          ],
+          "limitations": "경기 상대와 점수는 없음"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/emil-ruusuvuori-my-point-2025",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "\"I did not touch a racquet for four and a half months\" (2025-05-20 기고)"
+          ],
+          "limitations": "본인 기고문"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/rublev-ruusuvuori-hong-kong-2024-final",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2024 홍콩 ATP 250 결승에서 루블료프에게 6-4, 6-4로 짐",
+            "두 번째 투어 결승"
+          ],
+          "limitations": "-"
+        }
+      ],
+      "removedClaims": [
+        "'첫 공격 샷' 관찰 문구(Aggressive 배지 유발)",
+        "'챌린저 우승' 표현(Title Winner 배지 유발, '정상'으로 교체)"
+      ],
+      "notes": "렌더: male.ts 'emil-ruusuvuori'. [veto 윔블던 누락] 2024 윔블던 공식 대진표로 3회전(맥도널드·11번 시드 치치파스 승, 음페치 페리카르에게 패)을 표·whyNotable·FAQ·oneLineSummary·longBio·SEO에 추가. 2021·2022 윔블던 PDF는 텍스트가 문자 치환돼 있어 해독본상 이름이 없다는 답만 얻었고 신뢰하기 어려워 표에 해당 연도를 쓰지 않음(어느 해든 4회전 이상이면 2024년보다 좋은 결과지만 ATP 바이오에도 윔블던 기록은 없음). [veto US오픈 누락] US오픈 2회전(2020, ATP 바이오의 데뷔전 베데네 승리) 행 추가. 2023·2024 PDF에는 본선 명단에 없고 2025 PDF는 1회전만 확인. 2020·2021·2022 US오픈 PDF는 사이트 오류로 열리지 않았고 ATP 결과 아카이브는 robots 차단이라 2021·2022년 결과는 미확인 — 둘 중 한 해에 2회전 이상이었다면 표의 연도 목록이 불완전할 수 있음. [Aggressive/Title Winner 배지] playStyle의 '첫 공격 샷' 삭제, '우승'→'정상'. 스캔 대상(longBio·playStyle·whyNotable·oneLineSummary)에 태그 단어 없음을 스크립트로 확인. [상태 표시] 은퇴 발표 없음, 최근 공식 출전은 2025 US오픈 1회전 → careerStatus 미설정, recentForm에 2026년 출전 기록 미확인을 명시. backhand 저장값은 공식 근거 없음(본문에서 주장하지 않음). 통합자 수정(2차 검수 지적): US오픈 행에 2021년 2회전 추가(롤랑가로스 공식 페이지 최고 성적 표). \"라켓을 잡지 않았다\"는 기고문 원문 문장(\"I did not touch a racquet for four and a half months\")이므로 인용 형태로 유지. 통합자 수정(3차): 2024 홍콩 ATP 250 결승 추가, 몬트리올은 기권이 아니라 출전하지 않고 물러남(My Point 원문 \"withdrew\")으로 고침."
+    },
+    {
+      "route": "/players/duje-ajdukovic",
+      "readerQuestion": "두예 아이두코비치는 어떤 선수이고, 공식 기록으로 확인되는 순위와 이력은 무엇인가?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "duje-ajdukovic",
+          "field": "longBio",
+          "newValue": "크로아티아 스플리트 출신 오른손잡이 테니스 선수입니다. 2023년 뤼덴샤이트와 고베, 2024년 마나코르에서 챌린저 타이틀을 땄고, 2024년 보스타드에서 예선을 통과해 4강에 올라 나달에게 졌습니다. 롤랑가로스와 ITF 공식 페이지 기준 단식 최고 순위는 105위입니다."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "duje-ajdukovic",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "크로아티아 스플리트 출신, 2024년 보스타드 예선 통과 4강과 커리어 최고 105위(공식 페이지)를 기록한 선수.",
+            "whyNotable": "<p>두예 아이두코비치(Duje Ajduković)는 크로아티아의 테니스 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/42310-d.ajdukovic\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 출생지 스플리트, 키 1.87m, 오른손잡이, 최고 순위 105위로 표기하고, <a href=\"https://ausopen.com/players/croatia/duje-ajdukovic\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 키 188cm, 오른손잡이로 적습니다. <a href=\"https://www.world.tennis/en/players/duje-ajdukovic/800374468/cro/mt/s/overview/\" target=\"_blank\" rel=\"noopener noreferrer\">ITF(World Tennis) 공식 선수 페이지</a>도 단식 최고 105위, 오른손잡이로 표기합니다.</p><p><a href=\"https://www.atptour.com/en/players/duje-ajdukovic/a0cj/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>의 개인 소개란에 따르면 자매를 따라 다섯 살에 테니스를 시작했고, 열여섯 살에 크로아티아를 떠나 이탈리아 보르디게라에서 훈련했습니다. 테니스를 가장 많이 가르쳐 준 사람으로 리카르도 피아티(Riccardo Piatti)와 안드레아 볼피니(Andrea Volpini)를 꼽았습니다.</p><p>가장 큰 무대는 2024년 7월 스웨덴 보스타드(노르데아 오픈)입니다. <a href=\"https://www.atptour.com/en/news/nadal-ajdukovic-bastad-2024-sf\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 7월 20일 기사</a>에 따르면 예선 통과자로 4강에 올라 라파엘 나달(Rafael Nadal)과 만났고, 첫 세트를 따냈지만 4-6, 6-3, 6-4로 졌습니다. 같은 기사는 이 대회로 라이브 랭킹이 20계단 올라 110위가 됐고 다음 월요일 공식 랭킹에서 커리어 최고를 새로 쓰게 된다고 적었습니다.</p>",
+            "playStyle": "<p><a href=\"https://www.atptour.com/en/players/duje-ajdukovic/a0cj/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>의 본인 소개란에는 좋아하는 샷이 백핸드, 좋아하는 코트 표면이 흙 코트, 좋아하는 대회가 롤랑가로스로 적혀 있습니다. 어린 시절 우상은 다비드 날반디안(David Nalbandian)이었다고 합니다. 이는 본인 선호이며 기술 평가가 아니고, 백핸드를 한 손으로 치는지 두 손으로 치는지는 공식 페이지에 나오지 않습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>백핸드를 좋아하는 샷으로 꼽은 선수인 만큼, 랠리에서 백핸드 다운더라인이 몇 번 나오는지 세어 보기</li><li>2024년 보스타드 4강처럼 첫 세트를 따낸 경기에서 2세트 이후 랠리 길이가 어떻게 바뀌는지 비교해 보기</li></ul>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"아이두코비치 주요 경력(공식 자료 기준, 2026년 12월 19일 확인)\" tabindex=\"0\"><table><caption>아이두코비치 주요 경력(공식 자료 기준, 2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">내용</th><th scope=\"col\">출처</th></tr></thead><tbody><tr><th scope=\"row\">2023년 8월</th><td>뤼덴샤이트(Lüdenscheid, 독일) 챌린저: 첫 챌린저 타이틀</td><td><a href=\"https://www.atptour.com/en/news/ajdukovic-shimabukoro-kobe-challenger-2023-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2023년 11월 20일 기사</a></td></tr><tr><th scope=\"row\">2023년 11월</th><td>고베 효고 노아 챌린저(일본): 결승에서 시마부쿠로 쇼(Sho Shimabukoro)를 6-4, 6-2로 이겨 시즌 두 번째 챌린저 타이틀. 기사 시점 커리어 최고 145위</td><td><a href=\"https://www.atptour.com/en/news/ajdukovic-shimabukoro-kobe-challenger-2023-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2023년 11월 20일 기사</a></td></tr><tr><th scope=\"row\">2024년 7월</th><td>보스타드(노르데아 오픈, ATP 투어): 예선 통과 후 4강, 나달에게 4-6, 6-3, 6-4 패</td><td><a href=\"https://www.atptour.com/en/news/nadal-ajdukovic-bastad-2024-sf\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 7월 20일 기사</a></td></tr><tr><th scope=\"row\">2024년 9월</th><td>마나코르(라파 나달 오픈, 스페인) 챌린저: 결승에서 마테오 지간테(Matteo Gigante)를 4-6, 6-3, 6-4로 이겨 우승</td><td><a href=\"https://www.atptour.com/es/news/challenger-2024-manacor-nadal-balance-torneo\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 9월 2일 기사(스페인어)</a></td></tr></tbody></table></div><p>단식 커리어 최고 순위는 <a href=\"https://www.rolandgarros.com/en-us/players/42310-d.ajdukovic\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>와 <a href=\"https://www.world.tennis/en/players/duje-ajdukovic/800374468/cro/mt/s/overview/\" target=\"_blank\" rel=\"noopener noreferrer\">ITF(World Tennis) 공식 선수 페이지</a> 모두 105위로 표기하지만 달성 날짜는 적지 않습니다. 2024년 7월 20일 ATP 기사가 라이브 110위로 커리어 최고 경신을 앞두고 있다고 적었으므로, 105위는 그 뒤에 기록한 것으로 보입니다(편집부 정리).</p><p>공식 페이지 기준으로 그랜드슬램 본선에 나선 기록은 없습니다. 롤랑가로스 공식 페이지는 롤랑가로스 출전 0회로 표기하고, <a href=\"https://ausopen.com/players/croatia/duje-ajdukovic\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 페이지</a>의 호주오픈 기록란은 비어 있습니다.</p>",
+            "recentForm": "<p>2026년 12월 18일 확인한 <a href=\"https://ausopen.com/players/croatia/duje-ajdukovic\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 단식 순위를 361위(멜버른 시간 2026년 12월 9일 갱신)로 표기합니다. 은퇴 발표는 찾지 못했습니다. 순위는 매주 바뀌므로 ATP 공식 사이트에서 다시 확인하세요.</p>",
+            "faq": [
+              {
+                "question": "아이두코비치의 가장 큰 성적은 무엇인가요?",
+                "answer": "ATP 2024년 7월 20일 기사에 따르면 2024년 보스타드 ATP 투어 대회에서 예선을 통과해 4강에 올랐고, 라파엘 나달에게 4-6, 6-3, 6-4로 졌습니다."
+              },
+              {
+                "question": "챌린저 타이틀이 있나요?",
+                "answer": "세 번 우승했습니다. ATP 2023년 11월 20일 기사에 따르면 2023년 8월 독일 뤼덴샤이트에서 첫 챌린저 타이틀을, 같은 해 11월 일본 고베에서 두 번째 챌린저 타이틀을 땄습니다. ATP 2024년 9월 2일 기사에 따르면 2024년 9월 스페인 마나코르(라파 나달 오픈) 챌린저 결승에서 마테오 지간테를 4-6, 6-3, 6-4로 이겼습니다."
+              },
+              {
+                "question": "커리어 최고 순위는 몇 위인가요?",
+                "answer": "롤랑가로스 공식 선수 페이지와 ITF(World Tennis) 공식 페이지 모두 단식 최고 순위를 105위로 표기합니다. 달성 날짜는 두 페이지에 나오지 않습니다."
+              },
+              {
+                "question": "어디에서 훈련했나요?",
+                "answer": "ATP 공식 바이오의 개인 소개란에 따르면 열여섯 살에 크로아티아를 떠나 이탈리아 보르디게라에서 훈련했습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "duje-ajdukovic",
+          "field": "title",
+          "newValue": "두예 아이두코비치 프로필 | 크로아티아·2024 보스타드 4강·커리어 최고 105위"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "duje-ajdukovic",
+          "field": "description",
+          "newValue": "두예 아이두코비치(Duje Ajdukovic) 프로필. 크로아티아 스플리트 출신 선수의 2024 보스타드 예선 통과 4강(나달전), 2023 뤼덴샤이트·고베와 2024 마나코르 챌린저 타이틀, 커리어 최고 105위를 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "duje-ajdukovic",
+          "field": "aliases",
+          "newValue": [
+            "두예 아이두코비치",
+            "아이두코비치",
+            "Duje Ajdukovic",
+            "Duje Ajduković",
+            "Ajdukovic"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "duje-ajdukovic",
+          "field": "focus",
+          "newValue": "크로아티아 테니스 선수, 2024 보스타드 4강, 챌린저 타이틀 3개(2023·2024), 커리어 최고 105위"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/duje-ajdukovic/a0cj/bio",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "'Followed in sister's footsteps', 다섯 살에 테니스 시작",
+            "열여섯 살에 이탈리아 보르디게라에서 훈련",
+            "리카르도 피아티와 안드레아 볼피니가 가장 많이 가르쳐 줌",
+            "좋아하는 샷 백핸드, 좋아하는 코트 표면, 좋아하는 대회 롤랑가로스",
+            "어린 시절 우상 다비드 날반디안"
+          ],
+          "limitations": "자매가 손위인지 손아래인지 없음. 연도별 성적·타이틀·커리어 최고 값은 템플릿만 있고 비어 있음. 갱신일 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/42310-d.ajdukovic",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "출생지 스플리트",
+            "키 1.87m, 오른손잡이",
+            "최고 순위 105위",
+            "롤랑가로스 출전 0회"
+          ],
+          "limitations": "달성 시점·백핸드 형태 없음. 현재 순위 361위는 날짜 없음."
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/croatia/duje-ajdukovic",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "키 188cm, 오른손잡이",
+            "단식 순위 361위(2026년 12월 9일 갱신)"
+          ],
+          "limitations": "호주오픈 기록란이 비어 있음. 커리어 최고 순위 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/players/duje-ajdukovic/800374468/cro/mt/s/overview/",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "단식 최고 105위",
+            "오른손잡이"
+          ],
+          "limitations": "타이틀 탭 내용은 읽지 못함."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/nadal-ajdukovic-bastad-2024-sf",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2024년 7월 20일 배스타드(노르디아 오픈) 4강, 예선 통과자, 나달이 4-6 6-3 6-4로 승리",
+            "라이브 랭킹 20계단 상승해 110위, 다음 월요일 커리어 최고 경신 예정"
+          ],
+          "limitations": "이것이 첫 ATP 투어 4강인지는 이 기사에서 확인하지 않음."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/ajdukovic-shimabukoro-kobe-challenger-2023-final",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2023년 8월 뤼덴샤이트에서 첫 챌린저 타이틀",
+            "2023년 11월 고베(효고 노아 챌린저) 결승에서 시마부쿠로 쇼 6-4 6-2, 시즌 두 번째 챌린저 타이틀",
+            "기사 시점(2023-11-20) 커리어 최고 145위"
+          ],
+          "limitations": "그 이후 챌린저 타이틀은 다루지 않음."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/es/news/challenger-2024-manacor-nadal-balance-torneo",
+          "checkedAt": "2026-12-19",
+          "claims": [
+            "2024 마나코르 챌린저 결승에서 마테오 지간테를 4-6, 6-3, 6-4로 이겨 우승"
+          ],
+          "limitations": "스페인어 기사"
+        }
+      ],
+      "removedClaims": [
+        "'누나를 따라'(바이오는 'sister'만 표기)",
+        "playStyle '클레이'(Clay Specialist 배지 유발)",
+        "'클레이 대회와 하드 대회 랠리 비교' 관찰 문구"
+      ],
+      "notes": "렌더: male.ts 'duje-ajdukovic'. [requiredFix 배스타드] ATP 2024-07-20 기사로 예선 통과 4강, 나달에게 4-6 6-3 6-4 패 추가(oneLineSummary·whyNotable·growthStory·FAQ·longBio·SEO). '첫 ATP 투어 4강'은 기사에서 확인하지 않아 쓰지 않음. [챌린저] ATP 바이오는 타이틀 칸이 비어 있어 ATP 2023-11-20 기사로 뤼덴샤이트(2023년 8월)·고베(2023년 11월, 시마부쿠로 쇼 6-4 6-2) 두 타이틀 추가. 2024년 이후 챌린저 타이틀은 확인하지 못해 쓰지 않음. [자매] '누나'→'자매'. [최고 순위 날짜] RG·ITF 모두 날짜 없음, 2024-07-20 기사 근거로 '그 뒤 기록한 것으로 보임(편집부 정리)'로만 씀. [배지] '클레이'→'흙 코트', 스캔 필드에 '우승' 없음('타이틀' 사용). backhand 저장값 'Two-handed'는 공식 근거 없음(본문은 미확인이라고 씀). 윔블던·US오픈 본선 출전 여부는 미확인이라 그랜드슬램 표를 만들지 않음. 통합자 수정(2차 검수 지적): 2024 마나코르 챌린저 우승 추가(ATP 2024-09-02 기사로 직접 확인), Båstad 표기를 보스타드로 통일. 통합자 수정(3차): FAQ 챌린저 타이틀 답을 3회로 고침, 노르데아 표기, 그랜드슬램 본선 기록 없음을 분명히 씀."
+    }
+  ]
+}

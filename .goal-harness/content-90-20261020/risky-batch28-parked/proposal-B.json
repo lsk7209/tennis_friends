@@ -1,0 +1,576 @@
+{
+ "author": "Risky batch 28 ATP group B author (executor)",
+ "createdAt": "2026-12-18T15:00:00+09:00",
+ "items": [
+  {
+   "route": "/players/hamad-medjedovic",
+   "readerQuestion": "하마드 메제도비치는 어떤 선수이고, 넥스트젠 ATP 파이널스 우승 이후 어떤 기록을 냈나?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "hamad-medjedovic",
+     "field": "longBio",
+     "newValue": "세르비아의 ATP 선수입니다. 2023년 넥스트젠 ATP 파이널스에서 우승했고, 2024년 베오그라드와 2025년 마르세유에서 ATP 투어 결승에 올랐습니다. ATP 공식 바이오 기준 커리어 최고 순위는 2026년 5월의 56위입니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "hamad-medjedovic",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2023년 넥스트젠 ATP 파이널스 우승자로, ATP 커리어 최고 순위 56위(2026년 5월)를 기록한 세르비아 선수.",
+      "whyNotable": "<p>하마드 메제도비치(Hamad Medjedovic)는 세르비아의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/45423-h.medjedovic\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>은 출생지를 세르비아 노비파자르(Novi Pazar), 키를 1.87m, 오른손잡이로 적고 있습니다. 공식 프로필은 백핸드 형태를 따로 적지 않습니다.</p><p><a href=\"https://www.atptour.com/en/players/hamad-medjedovic/m0jf/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 28일 갱신)가 정리한 주요 기록은 다음과 같습니다.</p><ul><li>2023년 넥스트젠 ATP 파이널스 우승. <a href=\"https://www.atptour.com/en/news/medjedovic-feature-jeddah-2024\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 12월 17일 기사</a>는 그가 제다에서 한 경기도 지지 않고 결승에서 1번 시드 아르튀르 피스(Arthur Fils)를 이겼다고 적었습니다.</li><li>2024년 베오그라드에서 첫 ATP 투어 결승 진출. 같은 ATP 기사에 따르면 결승에서 데니스 샤포발로프(Denis Shapovalov)에게 졌습니다.</li><li>2025년 1월 처음 100위 안에 들었고, 같은 해 마르세유에서 두 번째 ATP 투어 결승에 진출했습니다.</li><li>2026년 5월 커리어 최고 56위.</li><li>ATP 챌린저 결승 성적은 바이오 기준 6승 1패입니다.</li></ul>",
+      "playStyle": "<p>이 페이지는 선수의 기술을 점수로 매기지 않습니다. 공식 자료에 적힌 내용만 옮깁니다.</p><ul><li><a href=\"https://www.atptour.com/en/players/hamad-medjedovic/m0jf/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에서 본인이 꼽은 가장 좋은 샷은 포핸드, 좋아하는 코트는 클레이입니다.</li><li>롤랑가로스 공식 사이트의 <a href=\"https://www.rolandgarros.com/en-us/article/2026-edition-10-dangerous-unseeded-mens-hopes\" target=\"_blank\" rel=\"noopener noreferrer\">2026년 대회 전망 기사</a>는 그가 2026년 로마에서 27번 시드 주앙 폰세카(Joao Fonseca)를 “힘으로 눌렀다(outmuscled)”고 표현했습니다.</li></ul><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>포핸드로 마무리하려고 코트 어느 쪽으로 돌아서는지</li><li>클레이와 하드코트에서 랠리 길이가 어떻게 달라지는지</li></ul><p>위 관찰 항목은 편집부가 제안하는 시청 방법이며, 공식 분석 결과가 아닙니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"메제도비치 그랜드슬램 최고 성적\" tabindex=\"0\"><table><caption>메제도비치 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 프로필, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2025년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2023·2025·2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>2024·2025·2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/45423-h.medjedovic\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>의 연도별 그랜드슬램 기록. 롤랑가로스는 2023·2024년 1회전, 2025년 3회전, 2026년 2회전입니다.</p><h3>주니어와 성장 과정</h3><p><a href=\"https://www.atptour.com/en/players/hamad-medjedovic/m0jf/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 그는 노비파자르에서 자랐고, 더 나은 훈련 환경을 위해 10살에 베오그라드로 옮겼습니다. 주니어 최고 순위는 9위였고, 2019년 베를린(그레이드 1)과 뉴델리(그레이드 2) 주니어 대회에서 우승했습니다. 코치는 빅토르 트로이츠키(Viktor Troicki)입니다.</p><p>ATP 바이오가 적은 챌린저 우승은 2022년 뤼덴샤이트, 2023년 세케슈페헤르바르와 마우트하우젠 등이며, 오에이라스 챌린저 우승이 2025년 1월 100위 진입으로 이어졌다고 적고 있습니다.</p>",
+      "fanAppeal": "<p><a href=\"https://www.atptour.com/en/news/medjedovic-feature-jeddah-2024\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 12월 17일 기사</a>에서 메제도비치는 제다의 넥스트젠 ATP 파이널스를 두고 “어쩌면 내 인생 최고의 기억”이라고 말했습니다. 같은 기사는 2024년 시즌이 질병과 부상으로 흔들렸다고 적었습니다.</p><p>같은 세르비아 선수인 <a href=\"/players/laslo-djere\">라슬로 제레</a>의 페이지도 함께 볼 수 있습니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일. 아래는 2026년 시즌 기록입니다.</strong></p><p>롤랑가로스 공식 사이트의 <a href=\"https://www.rolandgarros.com/en-us/article/2026-edition-10-dangerous-unseeded-mens-hopes\" target=\"_blank\" rel=\"noopener noreferrer\">2026년 대회 전망 기사</a>에 따르면 그는 2026년 클레이 시즌에 나폴리 챌린저에서 우승했고, 바르셀로나에서 3번 시드 알렉스 드 미노르(Alex de Minaur)를 이기며 4강에 올랐으며, 로마에서 처음으로 마스터스 1000 16강(4회전)에 진출했습니다. 이어 2026년 5월 커리어 최고 56위에 올랐습니다(ATP 공식 바이오).</p><p>2026년 그랜드슬램은 <a href=\"https://www.rolandgarros.com/en-us/players/45423-h.medjedovic\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 프로필</a> 기준 호주오픈 2회전, 롤랑가로스 2회전, 윔블던 1회전, US오픈 1회전입니다. 현재 순위는 매주 바뀌므로 ATP 공식 사이트에서 직접 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "메제도비치는 넥스트젠 ATP 파이널스에서 언제 우승했나요?",
+        "answer": "2023년 제다 대회에서 우승했습니다. ATP 기사에 따르면 대회에서 한 경기도 지지 않았고 결승에서 아르튀르 피스를 이겼습니다."
+       },
+       {
+        "question": "ATP 투어 단식 우승이 있나요?",
+        "answer": "2026년 12월 확인한 롤랑가로스 공식 프로필은 단식 타이틀을 0개로 표기합니다. ATP 투어 결승은 2024년 베오그라드와 2025년 마르세유 두 번입니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "hamad-medjedovic",
+     "field": "title",
+     "newValue": "하마드 메제도비치 프로필 | 2023 넥스트젠 ATP 파이널스 우승·커리어 최고 56위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "hamad-medjedovic",
+     "field": "description",
+     "newValue": "세르비아 하마드 메제도비치(Hamad Medjedovic) ATP 프로필. 2023 넥스트젠 ATP 파이널스 우승, 2024 베오그라드·2025 마르세유 결승 진출, 2026년 5월 커리어 최고 56위와 그랜드슬램 최고 성적을 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "hamad-medjedovic",
+     "field": "aliases",
+     "newValue": [
+      "하마드 메제도비치",
+      "메제도비치",
+      "메제도비치 하마드",
+      "Hamad Medjedovic",
+      "Medjedovic"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "hamad-medjedovic",
+     "field": "focus",
+     "newValue": "2023 넥스트젠 ATP 파이널스 우승, ATP 투어 결승 2회, 2026년 클레이 시즌 기록과 그랜드슬램 최고 성적"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/hamad-medjedovic/m0jf/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "노비파자르에서 자라 10살에 베오그라드로 이동",
+      "코치 빅토르 트로이츠키",
+      "2025년 1월 100위 진입, 2026년 5월 커리어 최고 56위",
+      "2024 베오그라드 첫 ATP 결승, 2025 마르세유 결승",
+      "챌린저 결승 6승 1패, 뤼덴샤이트 2022·세케슈페헤르바르 2023·마우트하우젠 2023 우승, 오에이라스 우승",
+      "주니어 최고 9위, 2019 베를린(G1)·뉴델리(G2) 우승",
+      "가장 좋은 샷 포핸드, 좋아하는 코트 클레이",
+      "2023 넥스트젠 ATP 파이널스 우승"
+     ],
+     "limitations": "WebFetch는 저장본(2026-12-04 조회, 바이오 2026-08-28 갱신). 생년월일·키·주손·백핸드는 없음. 마르세유 결승 결과는 적혀 있지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/45423-h.medjedovic",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 노비파자르, 키 1.87m, 오른손잡이",
+      "그랜드슬램 연도별 성적(호주오픈 2026 2회전, 롤랑가로스 2023·2024 1회전·2025 3회전·2026 2회전, 윔블던 2023·2025·2026 1회전, US오픈 2024~2026 1회전)",
+      "단식 타이틀 0"
+     ],
+     "limitations": "현재 순위 80위가 표시되나 날짜가 없어 본문에 쓰지 않음. 백핸드 형태 없음. 생년월일 없음(나이 23세만)."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/medjedovic-feature-jeddah-2024",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2023 넥스트젠 ATP 파이널스 무패 우승, 결승에서 1번 시드 아르튀르 피스를 이김",
+      "2024 베오그라드 결승에서 데니스 샤포발로프에게 패",
+      "2024 시즌 질병·부상",
+      "'maybe the best memories of my life' 인용"
+     ],
+     "limitations": "결승 점수는 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/article/2026-edition-10-dangerous-unseeded-mens-hopes",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 나폴리 챌린저 우승",
+      "2026 바르셀로나에서 3번 시드 알렉스 드 미노르를 이기고 4강",
+      "2026 로마에서 첫 마스터스 1000 4회전, 27번 시드 주앙 폰세카를 'outmuscled'(폰세카전 라운드는 기사에 없음)"
+     ],
+     "limitations": "로마 4회전 결과(패배 상대)는 이 기사에 없음."
+    }
+   ],
+   "removedClaims": [
+    "시속 220km 서브",
+    "조코비치의 후계자",
+    "세르비아 거포/파워 히터 표현",
+    "hexagonStats 능력치 점수",
+    "날짜·상대 없는 signatureMatch"
+   ],
+   "notes": "렌더: 정적 폴더·new-30.ts 항목 없음 → male.ts 'hamad-medjedovic'가 [slug]로 렌더. detailedProfile 전체 교체, hexagonStats·signatureMatch 제외. name/country/plays 변경 없음(RG: 오른손). 백핸드는 공식 프로필에 없어 저장값 Two-handed 유지, 본문에서 주장하지 않음. 'growthStory'의 '등'은 바이오가 오에이라스 등 추가 챌린저를 언급해 완전 목록이 아님을 뜻함(챌린저 우승 개수는 단정하지 않음). RG 공식 프로필 그랜드슬램 표에 2022년 이전 기록은 없음."
+  },
+  {
+   "route": "/players/hugo-gaston",
+   "readerQuestion": "위고 가스통은 어떤 선수이고, 2020년 롤랑가로스 16강 이후 어떤 기록을 냈나?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "hugo-gaston",
+     "field": "longBio",
+     "newValue": "프랑스의 왼손잡이 ATP 선수입니다. 2018년 유스올림픽 남자 단식 금메달을 땄고, 2020년 롤랑가로스에 와일드카드로 출전해 16강(4회전)에 올랐습니다. ATP 공식 바이오 기준 커리어 최고 순위는 2022년 7월의 58위입니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "hugo-gaston",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2020년 롤랑가로스 16강, 2018년 유스올림픽 단식 금메달을 기록한 프랑스 왼손잡이 선수.",
+      "whyNotable": "<p>위고 가스통(Hugo Gaston)은 프랑스의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/38551-h.gaston\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>은 출생지를 툴루즈, 키를 1.72m, 왼손잡이로 적고 있습니다. 공식 프로필은 백핸드 형태를 적지 않습니다.</p><p><a href=\"https://www.atptour.com/en/players/hugo-gaston/g09o/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 29일 갱신)가 정리한 주요 기록은 다음과 같습니다.</p><ul><li>2018년 부에노스아이레스 유스올림픽에서 프랑스 기수를 맡았고 남자 단식 금메달, 남자 복식과 혼합복식 동메달을 땄습니다.</li><li>2020년 롤랑가로스: 당시 239위 와일드카드로 첫 출전해 4회전(16강) 진출. 3회전에서 2015년 우승자 스탄 바브린카(Stan Wawrinka)를 5세트 끝에 이겼고, 4회전에서 팀(Thiem)에게 5세트 끝에 졌습니다. ATP는 그가 1971년 이후 이 대회 16강에 오른 첫 프랑스 남자 선수라고 적었습니다.</li><li>2021년 파리 마스터스 예선 통과 후 8강, 같은 해 슈타트(Gstaad) 결승 진출.</li><li>2022년 7월 커리어 최고 58위.</li><li>2024년 키츠뷔엘에서 두 번째 ATP 투어 결승 진출, 앤트워프에서 당시 9위 알렉스 드 미노르(Alex de Minaur)를 이겨 ATP가 꼽은 커리어 최대 승리를 거뒀습니다.</li></ul>",
+      "playStyle": "<p>이 페이지는 선수의 기술을 점수로 매기지 않습니다. <a href=\"https://www.atptour.com/en/players/hugo-gaston/g09o/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 적힌 본인 정보는 다음과 같습니다.</p><ul><li>좋아하는 코트는 클레이, 어린 시절 우상은 라파엘 나달입니다.</li><li>“소원이 하나 있다면 키가 더 컸으면(1.85m) 좋겠다”고 적혀 있습니다.</li></ul><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>왼손잡이로서 서비스 코스를 듀스 코트와 애드 코트에서 어떻게 다르게 쓰는지</li><li>랠리 도중 짧은 공(드롭샷 등)을 어떤 점수 상황에서 고르는지</li></ul><p>위 항목은 편집부가 제안하는 관찰 방법입니다. 드롭샷 성공률 같은 수치는 공식 자료로 확인하지 못해 적지 않았습니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"가스통 그랜드슬램 최고 성적\" tabindex=\"0\"><table><caption>가스통 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 프로필, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2024·2025년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4회전(16강)</td><td>2020년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2022년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2023년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/38551-h.gaston\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>. 롤랑가로스 연도별 성적은 2020년 4회전, 2021년 1회전, 2022년 3회전, 2023·2024년 1회전, 2025·2026년 2회전입니다.</p><h3>테니스를 시작한 곳</h3><p><a href=\"https://www.atptour.com/en/players/hugo-gaston/g09o/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 그는 두 살 때 아버지가 회장이던 퐁소르브(Fonsorbes) 테니스 클럽에서 테니스를 시작했습니다. 2018년에는 주니어 세계 2위로 시즌을 마쳤습니다. 2021년에는 넥스트젠 ATP 파이널스에도 출전했습니다.</p>",
+      "fanAppeal": "<p>가스통이 처음 이름을 알린 무대는 2020년 롤랑가로스입니다. 대회 중 나온 <a href=\"https://www.atptour.com/en/news/gaston-roland-garros-2020-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2020년 10월 1일 기사</a>는 그가 와일드카드 동료 막심 장비에(Maxime Janvier)와 니시오카 요시히토(Yoshihito Nishioka)를 이긴 뒤 3회전에서 바브린카를 만난다고 소개했습니다. ATP 바이오는 그가 2004년 호주오픈 이후 그랜드슬램 16강에 오른 가장 낮은 순위의 선수였다고도 적었습니다.</p><p>롤랑가로스 공식 프로필은 2026년 롤랑가로스 남자 복식 3회전 기록도 보여 줍니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일. 아래는 2026년 시즌 그랜드슬램 기록입니다.</strong></p><p><a href=\"https://www.rolandgarros.com/en-us/players/38551-h.gaston\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 프로필</a> 기준 2026년 그랜드슬램 단식은 호주오픈 1회전, 롤랑가로스 2회전, 윔블던 1회전, US오픈 1회전입니다. 같은 프로필의 단식 타이틀 수는 0입니다(ATP 투어 기준). 현재 순위는 매주 바뀌므로 ATP 공식 사이트에서 직접 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "가스통의 키는 얼마인가요?",
+        "answer": "롤랑가로스 공식 프로필은 1.72m로 적고 있습니다."
+       },
+       {
+        "question": "가스통의 그랜드슬램 최고 성적은?",
+        "answer": "2020년 롤랑가로스 4회전(16강)입니다. 당시 239위 와일드카드였고 3회전에서 스탄 바브린카를 이겼습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "hugo-gaston",
+     "field": "title",
+     "newValue": "위고 가스통 프로필 | 2020 롤랑가로스 16강·2018 유스올림픽 금메달"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "hugo-gaston",
+     "field": "description",
+     "newValue": "프랑스 왼손잡이 위고 가스통(Hugo Gaston) ATP 프로필. 2020 롤랑가로스 16강, 2018 유스올림픽 단식 금메달, 2022년 7월 커리어 최고 58위와 그랜드슬램 최고 성적을 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "hugo-gaston",
+     "field": "aliases",
+     "newValue": [
+      "위고 가스통",
+      "가스통",
+      "Hugo Gaston",
+      "Gaston"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "hugo-gaston",
+     "field": "focus",
+     "newValue": "2020 롤랑가로스 16강, 2018 유스올림픽 금메달, 2021 슈타트·2024 키츠뷔엘 결승 진출과 그랜드슬램 최고 성적"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/hugo-gaston/g09o/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2018 유스올림픽 기수·단식 금메달·복식과 혼합복식 동메달, 주니어 2위로 시즌 마감",
+      "2020 롤랑가로스 239위 와일드카드로 첫 출전 4회전, 바브린카 5세트 승, 팀에게 5세트 패, 1971년 이후 첫 프랑스 남자 16강",
+      "2004 AO 카냐스 이후 최저 순위 그랜드슬램 16강",
+      "2021 파리 마스터스 예선 통과 8강, 슈타트 결승, 넥스트젠 ATP 파이널스 출전",
+      "2022년 7월 커리어 최고 58위",
+      "2024 키츠뷔엘 두 번째 ATP 결승, 앤트워프에서 9위 드 미노르 승(커리어 최대 승리)",
+      "두 살 때 퐁소르브 클럽에서 시작, 아버지가 회장",
+      "좋아하는 코트 클레이, 우상 나달, 1.85m 소원"
+     ],
+     "limitations": "저장본(2026-11-28 조회, 바이오 2026-08-29 갱신). 생년월일·키·백핸드 없음. 팀·드 미노르는 성만 표기(드 미노르의 이름 Alex는 롤랑가로스 2026 전망 기사 표기). 키츠뷔엘 결승 결과 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/38551-h.gaston",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 툴루즈, 키 1.72m, 왼손잡이",
+      "그랜드슬램 연도별 단식 성적(표 내용)",
+      "단식 타이틀 0",
+      "2026 롤랑가로스 남자 복식 3회전"
+     ],
+     "limitations": "현재 순위 112위는 날짜가 없어 본문에 쓰지 않음. 백핸드 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/gaston-roland-garros-2020-feature",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2020 롤랑가로스에서 막심 장비에와 니시오카 요시히토를 이기고 3회전에서 바브린카와 대결 예정"
+     ],
+     "limitations": "라운드별 점수 없음."
+    }
+   ],
+   "removedClaims": [
+    "173cm",
+    "드롭샷 킹/드롭샷 성공률 세계 최고 수준",
+    "무한 드롭샷 수십 개 성공",
+    "2018 호주오픈 주니어 복식 우승",
+    "2020 롤랑가로스 3회전 3-2 승을 '세계를 놀라게 한' 등 과장 표현",
+    "서브가 약점이라는 평가",
+    "hexagonStats 점수"
+   ],
+   "notes": "렌더: male.ts 'hugo-gaston'(정적 폴더·new-30 없음). plays Left-handed는 RG 공식과 일치해 유지. 백핸드는 공식 프로필에 없어 저장값 유지, 본문에서 주장하지 않음. 2020 롤랑가로스 바브린카전은 ATP 바이오 기준 '3회전'이 아니라 3회전에서 승리했다는 점만 사용(라운드는 2020-10-01 ATP 기사와 RG 4회전 기록으로 3회전임이 일관). 윔블던·US오픈 2020~2021 기록은 RG 프로필상 없음. 'Thiem' 이름(Dominic)은 열어 본 공식 자료에 없어 성만 씀."
+  },
+  {
+   "route": "/players/jacob-fearnley",
+   "readerQuestion": "제이컵 펀리는 어떤 경로로 투어에 올라왔고, 그랜드슬램에서 어떤 기록을 냈나?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "jacob-fearnley",
+     "field": "longBio",
+     "newValue": "영국의 ATP 선수입니다. 미국 텍사스크리스천대(TCU)에서 5년을 뛴 뒤 2024년 투어에 본격 진입해 챌린저 4개 대회에서 우승했습니다. 2025년 호주오픈과 롤랑가로스에서 3회전에 올랐고, ATP 공식 바이오 기준 커리어 최고 순위는 2025년 6월의 49위입니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "jacob-fearnley",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "대학 테니스를 거쳐 2025년 호주오픈·롤랑가로스 3회전에 오른 영국 선수, 커리어 최고 49위(2025년 6월).",
+      "whyNotable": "<p>제이컵 펀리(Jacob Fearnley)는 영국의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/43003-j.fearnley\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>은 출생지를 우스터(Worcester), 키를 1.82m, 오른손잡이로 적고 있습니다. 공식 프로필은 백핸드 형태를 적지 않습니다.</p><p><a href=\"https://www.atptour.com/en/players/jacob-fearnley/f0by/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 29일 갱신)가 정리한 주요 기록은 다음과 같습니다.</p><ul><li>텍사스크리스천대(TCU)에서 5년을 뛰며 ITA 올아메리칸에 네 번 뽑혔고, 마지막 해에 팀의 전국 우승에 힘을 보탰습니다.</li><li>2023년 7월에는 순위가 없었지만 2024년 6월 500위, 8월 200위, 9월 100위 안에 들었습니다.</li><li>2024년 챌린저에서 27승 3패를 기록하며 노팅엄-2, 링컨, 렌, 오를레앙에서 우승했습니다.</li><li>2024년 윔블던에서 첫 투어 레벨 승리를 거둔 뒤 2회전에서 노박 조코비치(Novak Djokovic)에게 졌습니다.</li><li>2025년 호주오픈 1회전에서 닉 키리오스(Nick Kyrgios)를, 롤랑가로스 1회전에서 스탄 바브린카(Stan Wawrinka)를 이기고 두 대회 모두 3회전에 올랐습니다.</li><li>2025년 6월 커리어 최고 49위, 같은 해 퀸스클럽(런던)에서 첫 ATP 투어 8강.</li></ul>",
+      "playStyle": "<p>이 페이지는 선수의 기술을 점수로 매기지 않습니다. 공식 자료로 확인한 정보는 오른손잡이라는 점과 키 정도이며, 플레이 스타일을 설명한 공식 분석 기사는 이번에 찾지 못해 평가를 적지 않았습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>잔디(윔블던·퀸스클럽)와 클레이(롤랑가로스)에서 랠리 길이와 네트 접근이 어떻게 다른지</li><li>긴 경기에서 3세트 이후 서비스 게임 운영이 달라지는지</li></ul><p>위 항목은 편집부가 제안하는 관찰 방법이며 공식 분석이 아닙니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"펀리 그랜드슬램 최고 성적\" tabindex=\"0\"><table><caption>펀리 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 프로필, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2025년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2025년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2024·2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2025·2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/43003-j.fearnley\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>. 같은 프로필은 2026년 호주오픈 1회전, 2025년 윔블던 1회전, 2026년 롤랑가로스 1회전도 보여 줍니다.</p><h3>주니어 시절</h3><p><a href=\"https://www.atptour.com/en/players/jacob-fearnley/f0by/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 그는 2017년 몰타 ITF 18세 이하 대회 1회전에서 야니크 시너를, 2018년 산셴소 주니어 대회 결승에서 카를로스 알카라스를 이겼고, 주니어 최고 순위는 27위였습니다.</p>",
+      "fanAppeal": "<p>펀리는 대학 테니스를 마치고 늦게 투어에 뛰어든 선수입니다. ATP 바이오의 숫자대로라면 순위가 없던 2023년 7월부터 100위 진입까지 1년 남짓 걸렸습니다. 대학 진학과 프로 전향 사이에서 고민하는 주니어 선수와 부모에게 참고가 될 사례입니다(편집부 의견).</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일. 아래는 2026년 시즌 기록입니다.</strong></p><p><a href=\"https://www.atptour.com/en/news/fearnley-newport-challenger-2026-title\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 7월 13일 기사</a>에 따르면 펀리는 뉴포트 챌린저(Cerity Partners Hall of Fame Open) 결승에서 4번 시드 애덤 월턴(Adam Walton)에게 챔피언십 포인트 6개를 막고 5-7, 7-6(8), 6-4로 이겼습니다. 같은 기사는 그가 챌린저 결승에서 5전 전승이라고 적었습니다.</p><p>2026년 그랜드슬램은 <a href=\"https://www.rolandgarros.com/en-us/players/43003-j.fearnley\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 프로필</a> 기준 호주오픈 1회전, 롤랑가로스 1회전, 윔블던 2회전, US오픈 2회전입니다. 현재 순위는 매주 바뀌므로 ATP 공식 사이트에서 직접 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "펀리는 대학 테니스 출신인가요?",
+        "answer": "네. ATP 공식 바이오에 따르면 미국 텍사스크리스천대에서 5년을 뛰었고 마지막 해에 팀이 전국 우승을 했습니다."
+       },
+       {
+        "question": "펀리의 그랜드슬램 최고 성적은?",
+        "answer": "2025년 호주오픈과 2025년 롤랑가로스 3회전입니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "jacob-fearnley",
+     "field": "title",
+     "newValue": "제이컵 펀리 프로필 | 2025 호주오픈·롤랑가로스 3회전·커리어 최고 49위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "jacob-fearnley",
+     "field": "description",
+     "newValue": "영국 제이컵 펀리(Jacob Fearnley) ATP 프로필. TCU 대학 테니스 출신, 2024 챌린저 4개 우승, 2025 호주오픈·롤랑가로스 3회전, 2025년 6월 커리어 최고 49위를 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "jacob-fearnley",
+     "field": "aliases",
+     "newValue": [
+      "제이컵 펀리",
+      "제이콥 펀리",
+      "펀리",
+      "Jacob Fearnley",
+      "Jake Fearnley",
+      "Fearnley"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "jacob-fearnley",
+     "field": "focus",
+     "newValue": "대학 테니스에서 투어로, 2024 챌린저 4개 우승, 2025 그랜드슬램 3회전 두 번, 2026 뉴포트 챌린저 우승"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/jacob-fearnley/f0by/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "TCU 5년, ITA 올아메리칸 4회, 마지막 해 전국 우승",
+      "2023년 7월 순위 없음, 2024년 6월 500위·8월 200위·9월 100위 진입",
+      "2024 챌린저 27승 3패, 노팅엄-2·링컨·렌·오를레앙 우승",
+      "2024 윔블던 첫 투어 레벨 승리, 2회전 조코비치에게 패",
+      "2025 AO 1회전 키리오스 승·3회전, 2025 RG 1회전 바브린카 승·3회전",
+      "2025년 6월 커리어 최고 49위, 2025 퀸스클럽 첫 ATP 8강",
+      "2017 몰타 G4 1회전 시너 승, 2018 산셴소 G2 결승 알카라스 승, 주니어 최고 27위"
+     ],
+     "limitations": "저장본(2026-10-23 조회, 바이오 2026-08-29 갱신). 생년월일·키·주손 없음. 산셴소 대회 등급(Grade 2)은 바이오 표기지만 본문엔 등급을 생략."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/43003-j.fearnley",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 우스터, 키 1.82m, 오른손잡이",
+      "그랜드슬램 연도별 단식 성적(표와 2026 기록)"
+     ],
+     "limitations": "현재 순위 90위는 날짜가 없어 쓰지 않음. 백핸드 없음. 2024 US오픈 기록은 프로필에 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/fearnley-newport-challenger-2026-title",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 뉴포트 챌린저 결승 애덤 월턴(4번 시드) 상대 챔피언십 포인트 6개 극복, 5-7 7-6(8) 6-4",
+      "챌린저 결승 5전 전승"
+     ],
+     "limitations": "그 외 2026 시즌 성적은 없음."
+    }
+   ],
+   "removedClaims": [
+    "윔블던에서 조코비치에게 세트를 따냈다는 주장(공식 확인 못 함)",
+    "개발 속도가 빠르고 전술 이해도가 좋다는 평가",
+    "균형 잡힌 올라운드 스트로크 평가",
+    "hexagonStats 점수"
+   ],
+   "notes": "렌더: male.ts 'jacob-fearnley'. name '제이컵 펀리' 유지(SEO aliases에 '제이콥 펀리' 포함). plays 오른손 공식과 일치. 백핸드 공식 미기재로 저장값 유지, 본문 주장 없음. 뉴포트 2026은 ATP 기사 제목대로 'Challenger'로 표기. 2024 US오픈 본선 기록은 RG 프로필에 없음(출전하지 않은 것으로 보이나 본문에 단정하지 않음)."
+  },
+  {
+   "route": "/players/joao-lucas-reis-da-silva",
+   "readerQuestion": "주앙 루카스 헤이스 다 시우바는 어떤 선수이고, 공식 자료로 확인되는 기록은 무엇인가?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "joao-lucas-reis-da-silva",
+     "field": "plays",
+     "newValue": "Right-handed"
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "joao-lucas-reis-da-silva",
+     "field": "longBio",
+     "newValue": "브라질의 ATP 선수입니다. 호주오픈 공식 프로필(2026년 12월 9일 갱신)은 그의 단식 순위를 180위, 오른손잡이, 키 178cm로 적고 있습니다. 2026년 호주오픈과 롤랑가로스 예선에 출전했습니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "joao-lucas-reis-da-silva",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "브라질 헤시피 출신 오른손잡이 선수로, 2026년 12월 9일 기준 호주오픈 공식 프로필상 단식 180위.",
+      "whyNotable": "<p>주앙 루카스 헤이스 다 시우바(Joao Lucas Reis da Silva)는 브라질의 ATP 선수입니다. <a href=\"https://ausopen.com/players/brazil/joao-lucas-reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 프로필</a>은 출생지를 브라질 페르남부쿠주 헤시피(Recife), 키를 178cm, 오른손잡이, 코치를 주앙 즈웨치(João Zwetsch)로 적고 있습니다. <a href=\"https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 프로필</a>도 오른손잡이로 표기합니다(키는 1.77m로 1cm 차이).</p><p>같은 호주오픈 프로필은 2026년 12월 9일(멜버른 시간) 기준 단식 180위로 표기합니다. 순위는 매주 바뀌므로 경기를 보기 전에 다시 확인하세요.</p>",
+      "playStyle": "<p>이 페이지는 선수의 기술을 점수로 매기지 않습니다. 공식 자료로 확인한 것은 오른손잡이라는 점뿐이며, 백핸드 형태나 플레이 스타일을 설명한 공식 자료는 찾지 못해 적지 않았습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>경기 중계에서 클레이와 하드코트의 랠리 길이 차이</li><li>2세트 이후 첫 서비스 성공 여부에 따라 포인트 전개가 어떻게 바뀌는지</li></ul><p>위 항목은 편집부가 제안하는 관찰 방법입니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"헤이스 다 시우바 2026 그랜드슬램 예선 기록\" tabindex=\"0\"><table><caption>헤이스 다 시우바 2026년 그랜드슬램 예선 기록(공식 자료, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2026 호주오픈</th><td>예선 1회전에서 엔히키 호샤(Henrique Rocha)에게 2-6, 4-6 패(2026년 1월 12일)</td><td>호주오픈 공식 기사</td></tr><tr><th scope=\"row\">2026 롤랑가로스</th><td>예선 2회전 진출(상대 가우바스, V. Gaubas)</td><td>롤랑가로스 공식 프로필</td></tr></tbody></table></div><p>근거: <a href=\"https://ausopen.com/articles/news/day-1-mens-qualifying-wins-hassan-faria-rocha\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 2026년 1월 12일 예선 기사</a>, <a href=\"https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 프로필</a>. 롤랑가로스 프로필은 예선 2회전 상대를 “V. Gaubas”로만 적고 있습니다.</p>",
+      "fanAppeal": "<p>헤이스 다 시우바의 2026년 그랜드슬램 출전은 예선 단계였습니다. 챌린저 대회는 그랜드슬램 아래 단계의 프로 대회로, 투어 진입을 노리는 선수들의 경쟁을 가까이 볼 수 있는 무대입니다(편집부 설명).</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><p><a href=\"https://ausopen.com/players/brazil/joao-lucas-reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 프로필</a>은 2026년 12월 9일 기준 단식 180위, 복식 500위로 표기합니다. 2026년에는 호주오픈 예선 1회전에서 엔히키 호샤에게 졌고, 롤랑가로스 예선 2회전까지 진출했습니다.</p>",
+      "faq": [
+       {
+        "question": "헤이스 다 시우바는 왼손잡이인가요?",
+        "answer": "아닙니다. 호주오픈과 롤랑가로스 공식 프로필 모두 오른손잡이로 적고 있습니다."
+       },
+       {
+        "question": "현재 순위는 몇 위인가요?",
+        "answer": "호주오픈 공식 프로필은 2026년 12월 9일 기준 단식 180위로 표기합니다. 순위는 매주 바뀝니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "joao-lucas-reis-da-silva",
+     "field": "title",
+     "newValue": "주앙 루카스 헤이스 다 시우바 프로필 | 브라질 오른손잡이·2026년 12월 단식 180위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "joao-lucas-reis-da-silva",
+     "field": "description",
+     "newValue": "브라질 주앙 루카스 헤이스 다 시우바(Joao Lucas Reis da Silva) ATP 프로필. 헤시피 출신 오른손잡이, 2026년 12월 9일 호주오픈 공식 프로필 기준 단식 180위, 2026 그랜드슬램 예선 기록을 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "joao-lucas-reis-da-silva",
+     "field": "aliases",
+     "newValue": [
+      "주앙 루카스 헤이스 다 시우바",
+      "헤이스 다 시우바",
+      "주앙 루카스 헤이스",
+      "Joao Lucas Reis da Silva",
+      "Reis da Silva"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "joao-lucas-reis-da-silva",
+     "field": "focus",
+     "newValue": "브라질 챌린저 선수, 공식 프로필 기본 정보와 2026 호주오픈·롤랑가로스 예선 기록"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://ausopen.com/players/brazil/joao-lucas-reis-da-silva",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 헤시피(페르남부쿠), 키 178cm, 오른손잡이, 코치 주앙 즈웨치",
+      "2026년 12월 9일 기준 단식 180위, 복식 500위"
+     ],
+     "limitations": "생년월일·커리어 최고 순위·백핸드 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "오른손잡이, 키 1.77m",
+      "2026 롤랑가로스 예선 2회전 V. Gaubas 상대"
+     ],
+     "limitations": "저장본(2026-10-10 조회). '베스트 랭킹 187'은 AO의 더 최근 180위와 모순되어 사용하지 않음. 예선 경기 승패 표시가 명확하지 않아 2회전 결과는 쓰지 않음(1회전 상대 C. Hemery도 승패 표기가 불완전). 'RG 출전 0회'는 본선 기준으로 보임."
+    },
+    {
+     "official": true,
+     "url": "https://ausopen.com/articles/news/day-1-mens-qualifying-wins-hassan-faria-rocha",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026년 1월 12일 호주오픈 예선 1회전 엔히키 호샤에게 6-2 6-4로 패"
+     ],
+     "limitations": "그 외 경력 없음."
+    }
+   ],
+   "removedClaims": [
+    "왼손잡이(저장값 Left-handed는 공식 자료와 모순)",
+    "왼손 각도·깊은 왼손 탑스핀 포핸드",
+    "클레이코터, 끈질긴 베이스라인 수비 평가",
+    "hexagonStats 점수",
+    "현역 투어 적응 관련 근거 없는 평가"
+   ],
+   "notes": "렌더: male.ts 'joao-lucas-reis-da-silva'. plays를 'Right-handed'로 변경(AO·RG 공식 모두 오른손). 백핸드 공식 미기재로 저장값 유지, 본문 주장 없음. ATP bio/overview는 'No Bio Available'·빈 템플릿. 가우바스의 이름은 공식 페이지에 'V.'로만 나와 성만 썼음. 예선 2회전 승패는 RG 프로필 표기가 불분명해 쓰지 않음. 그랜드슬램 본선 기록은 RG(0회)·AO(본선 기록 없음) 프로필상 없어 본선 최고 성적 표를 만들지 않음; 윔블던·US오픈 예선 기록은 확인하지 못함. 챌린저 타이틀 여부는 공식 자료로 확인하지 못해 언급하지 않음. 현역 여부: 2026년 1월 AO 예선, 2026년 5월 RG 예선 출전, AO 프로필 2026-12-09 순위 표기 → 현역, careerStatus 미설정."
+  },
+  {
+   "route": "/players/laslo-djere",
+   "readerQuestion": "라슬로 제레는 어떤 ATP 타이틀과 그랜드슬램 기록을 가진 선수이고, 2026년에는 어디까지 확인되나?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "laslo-djere",
+     "field": "longBio",
+     "newValue": "세르비아의 ATP 선수입니다. ATP 공식 바이오 기준 2019년 리우데자네이루, 2020년 사르디니아, 2025년 산티아고에서 ATP 투어 단식 타이틀 3개를 땄고, 커리어 최고 순위는 2019년 6월의 27위입니다. 확인한 가장 최근 공식 경기는 2026년 1월 호주오픈 1회전입니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "laslo-djere",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "ATP 투어 단식 3회 우승(2019 리우·2020 사르디니아·2025 산티아고), 커리어 최고 27위의 세르비아 선수.",
+      "whyNotable": "<p>라슬로 제레(Laslo Djere)는 세르비아의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/28518-l.djere\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>은 출생지를 세르비아 센타(Senta), 키를 1.87m, 오른손잡이로 적고 있습니다. 공식 프로필은 백핸드 형태를 적지 않습니다.</p><p><a href=\"https://www.atptour.com/en/players/laslo-djere/db63/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 1월 18일 갱신)가 적은 ATP 투어 단식 타이틀은 3개입니다.</p><ul><li>2019년 리우데자네이루: 한 세트도 내주지 않고 첫 타이틀을 땄고, 부모님께 우승을 바쳤습니다. 이 우승으로 처음 30위 안에 들었습니다.</li><li>2020년 사르디니아: 두 번째 타이틀.</li><li>2025년 산티아고: 세 번째 타이틀.</li></ul><p>같은 바이오는 커리어 최고 순위를 2019년 6월의 27위, 주니어 최고 순위를 3위로 적고 있습니다. 2022년에는 윈스턴세일럼에서 결승에 진출했고, 2023년 오클랜드에서 당시 3위 카스페르 루드(Casper Ruud)를 이긴 것을 커리어 최대 승리로 꼽았습니다.</p>",
+      "playStyle": "<p>이 페이지는 선수의 기술을 점수로 매기지 않습니다. <a href=\"https://www.atptour.com/en/players/laslo-djere/db63/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 적힌 본인 정보는 다음과 같습니다.</p><ul><li>좋아하는 코트는 클레이, 좋아하는 샷은 포핸드입니다.</li><li>좋아하는 대회로 부다페스트, 롤랑가로스, US오픈을 꼽았습니다.</li><li>어린 시절 우상은 앤디 로딕, 레이튼 휴잇, 노박 조코비치입니다.</li></ul><p>바이오는 그가 2022년 윈스턴세일럼 결승에 오르기 전까지 하드코트 통산 성적이 15승 44패였다고 적었습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>클레이에서 포핸드로 코트 중앙을 차지하려고 얼마나 자주 돌아서는지</li><li>하드코트에서 랠리가 짧아질 때 서비스 게임 운영이 어떻게 달라지는지</li></ul>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"제레 그랜드슬램 최고 성적\" tabindex=\"0\"><table><caption>제레 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 프로필, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2023년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2019·2021년</td></tr><tr><th scope=\"row\">윔블던</th><td>3회전</td><td>2023년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2023년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/28518-l.djere\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 프로필</a>의 2016~2026년 연도별 기록. 2023년은 윔블던과 US오픈에서 모두 3회전에 오른 시즌입니다.</p><h3>부모를 잃고 이어 간 커리어</h3><p><a href=\"https://www.atptour.com/en/players/laslo-djere/db63/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 그의 아버지 차바(Caba)와 어머니 하이날카(Hajnalka)는 모두 암으로 세상을 떠났고, 그는 여동생 유디트(Judit)를 돌봐 왔습니다. 헝가리 국경 근처 센타에서 자랐고 세르비아어, 영어, 헝가리어를 합니다. 다섯 살에 테니스를 시작했습니다.</p>",
+      "fanAppeal": "<p>제레의 2019년 리우 우승은 커리어 첫 타이틀이자 부모님께 바친 우승으로 ATP 바이오에 기록돼 있습니다. 같은 세르비아 선수인 <a href=\"/players/hamad-medjedovic\">하마드 메제도비치</a>의 페이지도 함께 볼 수 있습니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><p>이 페이지가 확인한 가장 최근 공식 경기는 2026년 호주오픈 1회전입니다. <a href=\"https://www.atptour.com/en/news/wawrinka-djere-australian-open-2026-monday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 1월 19일 기사</a>에 따르면 스탄 바브린카(Stan Wawrinka)가 한 세트를 내준 뒤 5-7, 6-3, 6-4, 7-6(4)로 제레를 이겼습니다.</p><p><a href=\"https://www.rolandgarros.com/en-us/players/28518-l.djere\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 프로필</a>에는 2026년 롤랑가로스·윔블던·US오픈 단식 기록이 없습니다. 은퇴나 장기 휴식을 알린 공식 발표는 이번 확인에서 찾지 못했으므로, 현재 활동 여부는 ATP 공식 사이트에서 직접 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "제레의 ATP 투어 단식 타이틀은 몇 개인가요?",
+        "answer": "ATP 공식 바이오 기준 3개입니다. 2019년 리우데자네이루, 2020년 사르디니아, 2025년 산티아고입니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "ATP 공식 바이오 기준 2019년 6월의 27위입니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "laslo-djere",
+     "field": "title",
+     "newValue": "라슬로 제레 프로필 | ATP 단식 3회 우승·커리어 최고 27위·그랜드슬램 기록"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "laslo-djere",
+     "field": "description",
+     "newValue": "세르비아 라슬로 제레(Laslo Djere) ATP 프로필. 2019 리우·2020 사르디니아·2025 산티아고 우승, 2019년 6월 커리어 최고 27위, 그랜드슬램 최고 성적과 2026년 확인 기록을 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "laslo-djere",
+     "field": "aliases",
+     "newValue": [
+      "라슬로 제레",
+      "제레",
+      "라슬로 데레",
+      "Laslo Djere",
+      "Laslo Đere",
+      "Djere"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "laslo-djere",
+     "field": "focus",
+     "newValue": "ATP 단식 타이틀 3개(2019 리우·2020 사르디니아·2025 산티아고), 2023 윔블던·US오픈 3회전, 2026 호주오픈 출전"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/laslo-djere/db63/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "ATP 타이틀 2019 리우데자네이루·2020 사르디니아·2025 산티아고",
+      "2019 리우 무실세트 우승, 부모님께 헌정, 30위 안 진입",
+      "커리어 최고 27위(2019년 6월), 주니어 최고 3위",
+      "2022 윈스턴세일럼 결승, 그 전 하드코트 15승 44패",
+      "2023 오클랜드 3위 루드 승(커리어 최대 승리)",
+      "부모 차바·하이날카 암으로 별세, 여동생 유디트, 센타 성장, 3개 국어, 5살에 시작",
+      "좋아하는 코트 클레이·샷 포핸드·대회 부다페스트/RG/US오픈, 우상 로딕·휴잇·조코비치"
+     ],
+     "limitations": "저장본(2026-10-08 조회, 바이오 2026-01-18 갱신). 생년월일·키·주손 없음. 리우 대회 등급(ATP 500)과 각 결승 상대·점수는 없음. 루드 이름 Casper는 RG 2026 경기 페이지 제목 표기."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/28518-l.djere",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 센타, 키 1.87m, 오른손잡이",
+      "단식 타이틀 3",
+      "그랜드슬램 연도별 단식 성적(AO 2023 2회전, RG 2019·2021 3회전, 윔블던 2023 3회전, US오픈 2023 3회전), 2026년 AO 1회전 외 기록 없음"
+     ],
+     "limitations": "2017년 행이 없음. 현재 순위 127위는 날짜가 없어 쓰지 않음. 백핸드 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/wawrinka-djere-australian-open-2026-monday",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026년 1월 19일 호주오픈 1회전 바브린카가 5-7 6-3 6-4 7-6(4)로 제레를 이김"
+     ],
+     "limitations": "제레의 이후 일정 없음."
+    }
+   ],
+   "removedClaims": [
+    "ATP 500 리우 오픈 챔피언(등급은 공식 바이오에 없음)",
+    "투어 2회 우승(실제 3회)",
+    "지치지 않는 체력·클레이 마라톤 랠리 장악력",
+    "세르비아 국가대표 표현",
+    "hexagonStats 점수",
+    "인간 승리 드라마 등 과장 표현"
+   ],
+   "notes": "렌더: male.ts 'laslo-djere'. plays 오른손 공식 일치. 백핸드 공식 미기재로 저장값 유지, 본문 주장 없음. 상태: 2026-01-19 AO 1회전 이후 공식 경기 기록을 찾지 못했고 RG 프로필에 2026 RG·윔블던·US오픈 기록 없음. 세르비아 매체(informer.rs)에 '수술' 보도 검색 결과가 있으나 공식 출처가 아니고 날짜 미확인이라 사용하지 않음. 은퇴 공식 발표 없음 → careerStatus 미설정. 통합 전에 ATP 공식 2026 활동 확인 권장. RG 프로필 그랜드슬램 표에 2017년 행이 없음: 2017년 그랜드슬램 본선 출전 여부는 확인하지 못함(최고 성적 행에 영향 가능성 낮으나 리뷰어 확인 권장)."
+  }
+ ]
+}
