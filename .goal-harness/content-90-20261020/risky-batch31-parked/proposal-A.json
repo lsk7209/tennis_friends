@@ -1,0 +1,627 @@
+{
+ "author": "Risky batch 31 ATP author (executor)",
+ "createdAt": "2026-12-19T21:30:00+09:00",
+ "items": [
+  {
+   "route": "/players/yibing-wu",
+   "readerQuestion": "우이빙은 어떤 기록을 가진 중국 선수이고, 2026년에는 어떤 성적을 냈나?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "yibing-wu",
+     "field": "longBio",
+     "newValue": "중국 항저우 출신의 오른손잡이 ATP 선수입니다. 2017년 US오픈 주니어 단식·복식에서 우승했고, 2019년 3월부터 2022년 1월까지 부상으로 쉰 뒤 복귀했습니다. 2023년 2월 댈러스에서 첫 ATP 투어 단식 타이틀을 땄고, 커리어 최고 순위는 2023년 5월의 54위입니다(ATP 공식 바이오)."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "yibing-wu",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2023년 댈러스에서 중국 남자 선수 첫 ATP 투어 단식 타이틀을 딴 우이빙, 커리어 최고 54위(2023년 5월).",
+      "whyNotable": "<p>우이빙(Wu Yibing, ATP 표기 Yibing Wu)은 중국 항저우 출신의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/38355-y.wu\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.82m, 오른손잡이로 적고 있고 백핸드 형태는 적지 않습니다.</p><ul><li>2017년 US오픈 남자 주니어 단식과 복식(쉬 Hsu와 함께)에서 우승해 주니어 세계 1위에 올랐습니다(<a href=\"https://www.atptour.com/en/players/yibing-wu/wb32/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>).</li><li>2022년 US오픈에서 예선을 거쳐 3회전에 올랐고, ATP 바이오는 그를 이 대회 3회전에 오른 첫 중국 남자 선수로 적었습니다.</li><li>2023년 2월 댈러스에서 존 이스너(John Isner)를 6-7(4), 7-6(3), 7-6(12)로 이기고 첫 ATP 투어 단식 타이틀을 땄습니다. 롤랑가로스 공식 사이트 기사는 그가 매치 포인트 4개를 막았고, 중국의 첫 ATP 투어 챔피언이 됐다고 적었습니다(<a href=\"https://www.rolandgarros.com/en-us/article/wta-atp-bencic-abu-dhabi-wu-dallas-sinner-potapova-titles\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 사이트 2023년 2월 14일 기사</a>).</li><li>커리어 최고 순위는 2023년 5월의 54위입니다(ATP 바이오).</li></ul><p>롤랑가로스 공식 선수 페이지는 투어 단식 타이틀을 1개, 복식 타이틀을 0개로 표시합니다.</p>",
+      "playStyle": "<p>이 페이지는 우이빙의 기술을 점수로 매기지 않습니다. 공식 자료에서 확인되는 것은 본인 응답과 경기 기록입니다.</p><ul><li><a href=\"https://www.atptour.com/en/players/yibing-wu/wb32/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에서 본인이 꼽은 가장 좋아하는 샷은 백핸드, 좋아하는 코트는 하드코트입니다. 백핸드를 한 손으로 치는지 두 손으로 치는지는 ATP 바이오와 롤랑가로스 공식 페이지에 적혀 있지 않아, 위 프로필 상자의 백핸드 표시는 공식 출처로 확인되지 않은 값입니다.</li><li>2023년 댈러스 결승은 세 세트 모두 타이브레이크로 끝났습니다(롤랑가로스 공식 사이트 기사의 점수 기준).</li></ul><h3>경기를 볼 때 확인할 점(편집부 정리)</h3><ul><li>타이브레이크에서 첫 두 포인트를 누가 가져가는지 기록해 보세요.</li><li>긴 공백 뒤 복귀한 시즌과 그 이후 시즌의 대회 수를 함께 보면 일정 관리의 차이가 보입니다.</li></ul><p>위 항목은 관찰 방법의 제안이며 우이빙의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>그랜드슬램 단식 본선 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"우이빙 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>우이빙 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 페이지 기록표 기준, 2026년 12월 19일 열람)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 본선 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2026년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2023년, 2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2022년, 2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/38355-y.wu\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 연도별 기록(2022년, 2023년, 2026년). 같은 페이지에서 그랜드슬램 복식 본선 기록은 2023년 롤랑가로스 2회전입니다.</p><h3>부상 공백과 복귀(ATP 바이오 기준)</h3><ul><li>2019년 3월부터 2022년 1월까지 팔꿈치, 허리, 어깨, 손목 부상으로 경기에 나서지 못했습니다.</li><li>2022년 3월 1,869위에서 출발해 그해 챌린저 3개와 ITF 대회 1개(미국 오렌지파크)에서 우승했습니다.</li><li>2023년 5월 커리어 최고 54위, 2025년 항저우 4강.</li></ul><p>2026년 9월 <a href=\"https://www.atptour.com/en/news/wu-us-open-2026-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>에서 본인은 여러 부위의 수술을 겪었고 커리어에서 이미 여러 번 복귀했다고 말했습니다. 부상 내용은 공식 자료에 적힌 범위만 옮겼습니다.</p>",
+      "signatureMatch": {
+       "title": "2023 댈러스 결승 vs 존 이스너",
+       "date": "2023년 2월(롤랑가로스 공식 사이트 2월 14일 기사)",
+       "description": "우이빙이 존 이스너를 6-7(4), 7-6(3), 7-6(12)로 이기고 첫 ATP 투어 단식 타이틀을 딴 경기입니다. 롤랑가로스 공식 사이트 기사는 그가 매치 포인트 4개를 막았고 중국의 첫 ATP 투어 챔피언이 됐다고 적었습니다. 영상을 볼 때는 세 번의 타이브레이크에서 각자 서비스 포인트를 몇 개씩 지켰는지 직접 세어 보세요. 독자가 할 기록이며 이 페이지가 계산한 값이 아닙니다.",
+       "sourceUrl": "https://www.rolandgarros.com/en-us/article/wta-atp-bencic-abu-dhabi-wu-dallas-sinner-potapova-titles"
+      },
+      "fanAppeal": "<p>2026년 윔블던 1회전에서 <a href=\"/players/novak-djokovic\">노박 조코비치</a>에게 네 세트 끝에 졌다고 <a href=\"https://www.atptour.com/en/news/wu-us-open-2026-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사(2026년 9월 4일)</a>가 전합니다. 같은 기사에 따르면 2026년 US오픈이 그해 21번째 대회였고, 본인은 한 해 20개가 넘는 대회는 익숙하지 않다고 말했습니다.</p><h3>우이빙 경기 관전 메모표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"우이빙 경기 관전 메모표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 메모표(편집부 제안, 선수 분석 결과가 아님)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">경기 정보</th><td>공식 결과 페이지에서 대회, 라운드, 상대, 점수 확인</td></tr><tr><th scope=\"row\">타이브레이크</th><td>세트별 타이브레이크 점수와 첫 미니 브레이크를 낸 쪽</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>만든 횟수와 살린 횟수</td></tr></tbody></table></div><p>메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 19일. 아래는 2026년 시즌 기록입니다.</strong></p><ul><li>호주오픈: 예선을 거쳐 2회전(<a href=\"https://www.atptour.com/en/news/wu-yibing-sarasota-challenger-2026-title\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2026년 4월 12일</a>).</li><li>아카풀코 ATP 500 8강(같은 ATP 기사).</li><li>2026년 4월 사라소타 챌린저 결승에서 스테판 도스타니치(Stefan Dostanic)를 6-1, 4-6, 6-3으로 이기고 우승. ATP는 그의 7번째 챌린저 타이틀이라고 적었습니다(같은 기사).</li><li>윔블던 1회전, US오픈 3회전. US오픈에서는 애덤 월턴(Adam Walton)과 제임스 덕워스(James Duckworth)를 이겼습니다(<a href=\"https://www.atptour.com/en/news/wu-us-open-2026-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2026년 9월 4일</a>; 라운드는 <a href=\"https://www.rolandgarros.com/en-us/players/38355-y.wu\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>).</li></ul><p>롤랑가로스 공식 선수 페이지는 2026년 12월 19일 열람 시 현재 단식 순위를 107위로 표시합니다(기준일 표기 없음). 순위는 매주 바뀌므로 경기 전에 공식 페이지에서 다시 확인하세요. 확인한 공식 자료에 은퇴나 장기 휴식 발표는 없습니다.</p>",
+      "faq": [
+       {
+        "question": "우이빙의 ATP 투어 단식 타이틀은 몇 개인가요?",
+        "answer": "롤랑가로스 공식 선수 페이지 기준 1개입니다. 2023년 2월 댈러스 결승에서 존 이스너를 6-7(4), 7-6(3), 7-6(12)로 이겼습니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "US오픈 3회전입니다(2022년, 2026년). 호주오픈과 롤랑가로스는 2026년 2회전, 윔블던은 1회전(2023년, 2026년)이 최고 기록입니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "ATP 공식 바이오 기준 2023년 5월의 54위입니다."
+       },
+       {
+        "question": "오랫동안 경기에 나오지 않은 적이 있나요?",
+        "answer": "ATP 공식 바이오에 따르면 2019년 3월부터 2022년 1월까지 팔꿈치, 허리, 어깨, 손목 부상으로 경기에 나서지 못했습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "yibing-wu",
+     "field": "title",
+     "newValue": "우이빙 프로필 | 2023 댈러스 ATP 타이틀·US오픈 3회전·부상 복귀"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "yibing-wu",
+     "field": "description",
+     "newValue": "중국 선수 우이빙(Wu Yibing) 프로필. 2017 US오픈 주니어 우승, 부상 공백 뒤 복귀, 2023 댈러스 첫 ATP 투어 타이틀, 커리어 최고 54위, 2026년 US오픈 3회전을 ATP·롤랑가로스 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "yibing-wu",
+     "field": "aliases",
+     "newValue": [
+      "우이빙",
+      "우 이빙",
+      "Wu Yibing",
+      "Yibing Wu"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "yibing-wu",
+     "field": "focus",
+     "newValue": "2023 댈러스 ATP 투어 타이틀, 2019~2022년 부상 공백과 복귀, 그랜드슬램 단식 최고 성적과 날짜를 밝힌 2026년 기록"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/yibing-wu/wb32/bio",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "2017 US Open boys' singles and doubles (with Hsu), junior No. 1",
+      "Did not play March 2019 to January 2022 due to elbow, lower back, shoulder and wrist injuries",
+      "2022 US Open third round, first Chinese man to do so",
+      "From No. 1,869 in March 2022; 3 Challenger titles and ITF Orange Park title in 2022",
+      "Career high No. 54 in May 2023",
+      "2023 Dallas first ATP Tour title",
+      "2025 Hangzhou semifinal",
+      "Favourite shot backhand, favourite surface hard"
+     ],
+     "limitations": "Stored copy, page says updated 28 August 2026. No birth date, height or backhand type. Does not list 2026 results."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/38355-y.wu",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "Birthplace Hangzhou, height 1.82 m, plays right",
+      "Best singles ranking 54, current singles 107",
+      "Titles: 1 singles, 0 doubles",
+      "Grand Slam singles by year: 2026 AO 2R, RG 2R, Wimbledon 1R, USO 3R; 2023 AO 1R, RG 1R, Wimbledon 1R, USO 2R; 2022 USO 3R",
+      "Doubles: 2023 RG 2R"
+     ],
+     "limitations": "No date for current ranking; backhand type not listed; no birth date (age only)."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/article/wta-atp-bencic-abu-dhabi-wu-dallas-sinner-potapova-titles",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "Dallas final vs John Isner 6-7(4), 7-6(3), 7-6(12)",
+      "Saved four match points",
+      "China's first-ever ATP champion"
+     ],
+     "limitations": "Article dated 14 February 2023; does not give the exact match date."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/wu-yibing-sarasota-challenger-2026-title",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "2026 Sarasota Challenger final vs Stefan Dostanic 6-1, 4-6, 6-3, seventh Challenger title",
+      "Qualified for 2026 Australian Open and reached second round",
+      "2026 Acapulco quarter-finals"
+     ],
+     "limitations": "Article dated 12 April 2026; live ranking in it (No. 101) is not used on the page."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/wu-us-open-2026-feature",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "2026 US Open wins over Adam Walton and James Duckworth",
+      "Lost to Novak Djokovic in four sets in 2026 Wimbledon first round",
+      "21st event of 2026",
+      "Quote about multiple surgeries and many comebacks"
+     ],
+     "limitations": "Article dated 4 September 2026, written before his third-round match; does not give the third-round result."
+    }
+   ],
+   "removedClaims": [
+    "'중국 남자 테니스의 개척자' 표어(출처 없음)",
+    "빠른 풋워크와 정확한 리턴이 특징이라는 평가",
+    "hexagonStats 능력치 점수 전부",
+    "날짜·상대 없는 '커리어 베스트 매치(2025)'",
+    "코트 밖 겸손·성실 평가",
+    "'투핸드 백핸드로 안정적인 수비와 공격' 서술"
+   ],
+   "notes": "렌더 경로: /players/yibing-wu는 정적 폴더가 없고 new-30.ts에도 없으므로 src/data/players/female.ts의 'yibing-wu' 항목(gender male, JSON식 큰따옴표 키)이 [slug]로 렌더된다. image는 통합 담당자가 이미 플레이스홀더로 바꿨으므로 건드리지 않았다. detailedProfile은 hexagonStats를 뺀 객체 전체 교체. signatureMatch는 롤랑가로스 공식 기사로 날짜·상대·점수를 확인해 넣었다(description은 일반 텍스트). 백핸드: ATP 바이오와 롤랑가로스 페이지 모두 백핸드 형태를 적지 않아 저장값 'Two-handed'는 바꾸지 않았고 본문에 미확인이라고 적었다. plays 'Right-handed'와 country '중국'은 롤랑가로스 페이지와 일치. 생년월일은 공식 페이지에 없어 쓰지 않았다. 2026 US오픈 3회전 상대와 점수는 열어 본 공식 자료에 없어 쓰지 않았다(라운드만 롤랑가로스 페이지 기준). ATP 바이오가 2026년 8월 갱신이라 이후 ATP 투어 결승을 ATP 뉴스에서 검색했지만 찾지 못했다(롤랑가로스 페이지 단식 타이틀 1개와 일치). SEO 항목은 빈 스텁이라 네 필드를 모두 채웠다. 태그 단어: 네 필드 중 '우승'은 실제 타이틀(댈러스, 주니어)이 있어 사용했고 '서브·네트·클레이·잔디·공격·수비·파워'는 피했다."
+  },
+  {
+   "route": "/players/mackenzie-mcdonald",
+   "readerQuestion": "맥켄지 맥도날드는 어떤 기록을 가진 선수이고, 2026년에는 어디서 뛰었나?",
+   "changes": [
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "mackenzie-mcdonald",
+     "field": "longBio",
+     "newValue": "미국 캘리포니아주 피드몬트 출신의 오른손잡이 ATP 선수입니다. UCLA에서 2016년 NCAA 단식·복식 타이틀을 땄고, 2021년 워싱턴에서 첫 ATP 투어 결승에 올랐습니다. 2022년 도쿄에서 ATP 투어 복식 타이틀을 땄고, 2023년 호주오픈 2회전에서 라파엘 나달을 이겼으며, 단식 최고 순위는 2023년 10월의 37위입니다(ATP 공식 바이오)."
+    },
+    {
+     "file": "src/data/players/new-30.ts",
+     "key": "mackenzie-mcdonald",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2023년 호주오픈 2회전에서 라파엘 나달을 이긴 미국 선수, ATP 단식 최고 37위(2023년 10월).",
+      "whyNotable": "<p>맥켄지 맥도날드(Mackenzie McDonald)는 미국 캘리포니아주 피드몬트 출신의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/25127-m.mcdonald\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.77m, 오른손잡이로 적고 있고 백핸드 형태는 적지 않습니다.</p><ul><li>UCLA에서 2014~2016년 대학 테니스를 했고 2016년 NCAA 단식·복식 타이틀을 모두 땄습니다(<a href=\"https://www.atptour.com/en/players/mackenzie-mcdonald/mk66/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>).</li><li>2021년 워싱턴에서 첫 ATP 투어 결승에 올라 <a href=\"/players/jannik-sinner\">야닉 시너</a>(Jannik Sinner)와 3시간 가까이 싸운 끝에 세 세트 만에 졌습니다(<a href=\"https://www.atptour.com/en/news/mackenzie-mcdonald-atp-awards-2021-comeback-player-of-the-year\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2021년 12월 14일</a>).</li><li>2022년 도쿄에서 멜루(Melo)와 짝을 이뤄 첫 ATP 투어 복식 타이틀을 땄습니다(ATP 바이오). 롤랑가로스 공식 페이지는 투어 타이틀을 단식 0개, 복식 1개로 표시합니다.</li><li>2023년 호주오픈 2회전에서 <a href=\"/players/rafael-nadal\">라파엘 나달</a>을 이겼고, ATP 바이오는 이를 커리어 최대 승리로 적었습니다. 같은 해 토론토에서 루블레프(Rublev)를 꺾고 첫 마스터스 1000 8강에 올랐습니다.</li><li>단식 최고 순위는 2023년 10월의 37위입니다(ATP 바이오). 롤랑가로스 공식 페이지의 최고 복식 순위는 49위입니다.</li></ul>",
+      "playStyle": "<p>이 페이지는 맥도날드의 기술을 점수로 매기지 않습니다. <a href=\"https://www.atptour.com/en/players/mackenzie-mcdonald/mk66/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에 적힌 본인 응답은 가장 좋아하는 샷 포핸드, 좋아하는 코트 하드코트, 좋아하는 대회 US오픈입니다. 어릴 때 로지 바레이스(Rosie Bareis)에게, 11살부터는 웨인 페레이라(Wayne Ferreira)에게 배웠다고 같은 바이오에 적혀 있습니다.</p><p>백핸드를 한 손으로 치는지 두 손으로 치는지는 ATP 바이오와 롤랑가로스 공식 페이지에 적혀 있지 않아, 위 프로필 상자의 백핸드 표시는 공식 출처로 확인되지 않은 값입니다.</p><h3>경기를 볼 때 확인할 점(편집부 정리)</h3><ul><li>포핸드로 포인트를 끝내려고 코트 어느 쪽으로 돌아서는지 기록해 보세요.</li><li>단식과 복식에서 리턴 위치가 어떻게 달라지는지 비교해 보세요.</li></ul><p>위 항목은 관찰 방법의 제안이며 맥도날드의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>그랜드슬램 단식 본선 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"맥도날드 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>맥켄지 맥도날드 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 페이지 기준, 2026년 12월 19일 열람)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 본선 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4회전</td><td>2021년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2022년</td></tr><tr><th scope=\"row\">윔블던</th><td>4회전</td><td>2018년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2021년, 2023년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/25127-m.mcdonald\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 연도별 기록(2016~2026년). ATP 바이오는 2018년 윔블던 4회전을 당시 103위로, 2021년 호주오픈 4회전을 당시 192위로 달성했다고 적었습니다.</p><h3>그랜드슬램 복식 본선 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"맥도날드 그랜드슬램 복식 최고 성적\" tabindex=\"0\"><table><caption>맥켄지 맥도날드 그랜드슬램 복식 본선 최고 성적(같은 페이지 연도별 기록에서 정리)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">복식 본선 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2021년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2022년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>8강</td><td>2020년</td></tr></tbody></table></div><h3>수술과 복귀</h3><p><a href=\"https://www.atptour.com/en/news/mackenzie-mcdonald-atp-awards-2021-comeback-player-of-the-year\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사(2021년 12월 14일)</a>에 따르면 그는 2019년 6월 오른쪽 햄스트링 수술을 받았고, 2020년에는 272위까지 내려갔습니다. 2021년을 194위로 시작해 11월 당시 최고 54위까지 올랐고, 그해 ATP 올해의 재기상(Comeback Player of the Year)을 받았습니다. 이후 2022년 2월 처음 톱50에 들었습니다(<a href=\"https://www.atptour.com/en/players/mackenzie-mcdonald/mk66/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>).</p>",
+      "fanAppeal": "<p>ATP 바이오에 따르면 그는 세 살 때 아버지와 테니스를 시작했고, 브래드 길버트(Brad Gilbert)와 같은 피드몬트 고등학교를 다녔습니다. 대학 테니스를 거쳐 투어로 간 경로라 대학 진학과 프로 전향을 함께 고민하는 주니어에게 참고가 될 사례입니다(편집부 의견).</p><h3>맥도날드 경기 관전 메모표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"맥도날드 경기 관전 메모표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 메모표(편집부 제안, 선수 분석 결과가 아님)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">경기 정보</th><td>공식 결과 페이지에서 대회, 라운드, 상대, 점수 확인</td></tr><tr><th scope=\"row\">포핸드 마무리</th><td>포핸드로 끝난 위너 수를 세트별로</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>만든 횟수와 살린 횟수</td></tr></tbody></table></div><p>메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 19일. 아래는 2026년 시즌 기록입니다.</strong></p><ul><li>2026년 3월 휴스턴 1회전에서 디펜딩 챔피언 젠슨 브룩스비(Jenson Brooksby)를 6-4, 6-2로 이겼습니다. ATP는 이를 2025년 6월 퀸스클럽 이후 첫 톱50 상대 승리라고 적었습니다(<a href=\"https://www.atptour.com/en/news/mcdonald-houston-2026-monday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2026년 3월 31일</a>).</li><li>2026년 6월 윔블던 예선 최종 라운드에서 크리스토퍼 오코넬(Christopher O'Connell)을 6-3, 6-4, 6-4로 이기고 본선에 올랐습니다(<a href=\"https://www.atptour.com/en/news/wimbledon-2026-qualifying-thursday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2026년 6월 25일</a>).</li><li>2026년 그랜드슬램 단식: 호주오픈 1회전, 윔블던 1회전. 롤랑가로스는 예선 1회전에서 졌습니다. US오픈 복식은 1회전(<a href=\"https://www.rolandgarros.com/en-us/players/25127-m.mcdonald\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>).</li></ul><p>롤랑가로스 공식 선수 페이지는 2026년 12월 19일 열람 시 현재 단식 순위를 270위, 복식 순위를 410위로 표시합니다(기준일 표기 없음). 확인한 공식 자료에 은퇴 발표는 없습니다. 순위는 매주 바뀌므로 경기 전에 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "맥도날드가 나달을 이긴 경기는 언제인가요?",
+        "answer": "2023년 호주오픈 2회전입니다. ATP 공식 바이오는 이 경기를 그의 커리어 최대 승리로 적었습니다."
+       },
+       {
+        "question": "ATP 투어 타이틀이 있나요?",
+        "answer": "롤랑가로스 공식 페이지 기준 단식 0개, 복식 1개입니다. 2022년 도쿄에서 멜루와 짝을 이뤄 복식 타이틀을 땄습니다. 단식에서는 2021년 워싱턴 결승에서 야닉 시너에게 세 세트 만에 졌습니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "단식은 2018년 윔블던과 2021년 호주오픈 4회전입니다. 롤랑가로스는 2022년 3회전, US오픈은 2021년과 2023년 2회전이 최고입니다. 복식은 2020년 US오픈 8강이 최고입니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "ATP 공식 바이오 기준 단식은 2023년 10월의 37위입니다. 복식 최고 순위는 롤랑가로스 공식 페이지 기준 49위입니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "mackenzie-mcdonald",
+     "field": "title",
+     "newValue": "맥켄지 맥도날드 프로필 | 2023 호주오픈 나달전 승리·최고 37위·UCLA 출신"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "mackenzie-mcdonald",
+     "field": "description",
+     "newValue": "미국 선수 맥켄지 맥도날드(Mackenzie McDonald) 프로필. UCLA NCAA 타이틀, 2021 워싱턴 결승, 2022 도쿄 복식 타이틀, 2023 호주오픈 나달전 승리, 그랜드슬램 최고 성적을 ATP·롤랑가로스 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "mackenzie-mcdonald",
+     "field": "aliases",
+     "newValue": [
+      "맥켄지 맥도날드",
+      "매켄지 맥도널드",
+      "맥도날드",
+      "매키 맥도날드",
+      "Mackenzie McDonald",
+      "Mackie McDonald",
+      "McDonald"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "mackenzie-mcdonald",
+     "field": "focus",
+     "newValue": "UCLA에서 투어까지의 경로, 2019년 햄스트링 수술 뒤 복귀, 2023 호주오픈 나달전 승리와 그랜드슬램 단식·복식 최고 성적"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/mackenzie-mcdonald/mk66/bio",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "Nickname Mackie; started at 3 with father",
+      "Coached by Rosie Bareis, then Wayne Ferreira from 11",
+      "Piedmont High School, same as Brad Gilbert",
+      "Favourite shot forehand, surface hard, tournament US Open",
+      "UCLA 2014-16, 2016 NCAA singles and doubles titles",
+      "First ATP final 2021 Washington",
+      "First ATP doubles title 2022 Tokyo with Melo",
+      "Beat Nadal 2023 AO second round, biggest win",
+      "First Masters 1000 QF 2023 Toronto, beat Rublev",
+      "2018 Wimbledon 4R as No. 103, 2021 AO 4R as No. 192",
+      "Top 50 in February 2022",
+      "Career high No. 37, October 2023"
+     ],
+     "limitations": "Updated 18 January 2026; no birth date, height, backhand or title counts; partner's full first name not given."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/25127-m.mcdonald",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "Birthplace Piedmont, CA; 1.77 m; right-handed",
+      "Best singles 37, current singles 270; best doubles 49, current doubles 410",
+      "Titles: singles 0, doubles 1",
+      "Best GS singles: AO 4R 2021, RG 3R 2022, Wimbledon 4R 2018, USO 2R 2021 & 2023",
+      "Doubles by year incl. USO QF 2020, RG 3R 2022, AO 2R 2021, Wimbledon 2R 2024",
+      "2026: AO 1R, Wimbledon 1R, lost RG qualifying first round, USO doubles 1R"
+     ],
+     "limitations": "No date for current rankings; backhand type not listed; birth date not shown."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/mackenzie-mcdonald-atp-awards-2021-comeback-player-of-the-year",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "Right hamstring surgery June 2019",
+      "Fell as low as No. 272 in 2020, began 2021 at No. 194, reached No. 54 in November 2021",
+      "Maiden ATP final at 2021 Washington, lost to Jannik Sinner in three sets after nearly three hours",
+      "2021 ATP Comeback Player of the Year"
+     ],
+     "limitations": "No set scores of the Washington final."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/mcdonald-houston-2026-monday",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "2026 Houston first round beat defending champion Jenson Brooksby 6-4, 6-2",
+      "First Top-50 win since Queen's Club June 2025"
+     ],
+     "limitations": "Article dated 31 March 2026; does not cover later rounds."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/wimbledon-2026-qualifying-thursday",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "Qualified for Wimbledon 2026 main draw by beating Christopher O'Connell 6-3, 6-4, 6-4"
+     ],
+     "limitations": "Article dated 25 June 2026; main-draw result taken from the Roland-Garros page."
+    }
+   ],
+   "removedClaims": [
+    "'170cm대 중반의 단신을 풋워크와 빠른 리턴 타점으로 보완' 평가",
+    "'고각도 공격이 특기' 서술",
+    "hexagonStats 능력치 점수 전부",
+    "'UCLA 출신 파이터' 표어",
+    "기존 FAQ의 출처 없는 서술"
+   ],
+   "notes": "렌더 경로: mackenzie-mcdonald는 male.ts와 new-30.ts 둘 다에 있고, index.ts의 스프레드 순서(MALE→FEMALE→NEW_30→SCHEDULED_20)에 따라 new-30.ts 항목이 객체째 대체하므로 new-30.ts만 바꿨다. new-30 항목에는 image 필드가 없으며 추가하지 않았다. male.ts의 같은 키는 렌더되지 않지만 출처 없는 내용이 남아 있으니 병합 순서가 바뀌기 전에 정리할 것을 권한다. detailedProfile은 hexagonStats를 뺀 객체 전체 교체. signatureMatch는 넣지 않았다(나달전·워싱턴 결승의 점수를 연 공식 자료에서 확인하지 못함). 백핸드: 공식 페이지에 없어 저장값 'Two-handed' 유지, 본문에 미확인이라고 적음. plays 'Right-handed', country 'USA'는 롤랑가로스 페이지와 일치. 2021 워싱턴 결승 점수와 도쿄 복식 파트너의 이름(ATP 바이오는 'Melo'만 적음)은 공식 자료에서 확인하지 못해 성만 적었다. 2025년 산디에이고·지난 챌린저 결승(ATP 뉴스 검색 결과)은 챌린저 결승이고 본문에서 다루지 않았다. ATP 바이오(2026년 1월 갱신) 이후 ATP 투어 결승은 검색에서 찾지 못했고, 롤랑가로스 페이지의 타이틀 수(단식 0, 복식 1)와 일치한다. 태그 단어: 네 필드에서 '우승·서브·네트·클레이·잔디·공격·수비·파워'를 피했다(복식 타이틀·NCAA는 '타이틀'로 표현)."
+  },
+  {
+   "route": "/players/yoshihito-nishioka",
+   "readerQuestion": "니시오카 요시히토는 어떤 타이틀과 그랜드슬램 기록을 가진 선수이고, 최근에는 어떤가?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "yoshihito-nishioka",
+     "field": "longBio",
+     "newValue": "일본 미에현 출신의 왼손잡이 ATP 선수입니다. 2018년 선전, 2022년 서울, 2024년 애틀랜타에서 ATP 투어 단식 타이틀을 땄고, 2023년 호주오픈과 롤랑가로스에서 4회전에 올랐습니다. 커리어 최고 순위는 2023년 6월의 24위입니다(ATP 공식 바이오·롤랑가로스 공식 페이지)."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "yoshihito-nishioka",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2018 선전, 2022 서울, 2024 애틀랜타에서 ATP 투어 단식 타이틀을 딴 일본의 왼손잡이 선수, 최고 24위.",
+      "whyNotable": "<p>니시오카 요시히토(Yoshihito Nishioka)는 일본 미에현 출신의 왼손잡이 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/26310-y.nishioka\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.7m, 왼손잡이로 적고 있고 백핸드 형태는 적지 않습니다.</p><p>같은 페이지는 투어 단식 타이틀을 3개로 표시합니다.</p><ul><li>2018년 선전: 171위 예선 통과자로 출전했고 대회 중 샤포발로프(Shapovalov)를 상대로 매치 포인트 2개를 막았습니다(<a href=\"https://www.atptour.com/en/players/yoshihito-nishioka/n732/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>).</li><li>2022년 서울: 대회 중 당시 세계 2위 루드(Ruud)를 이겼습니다(ATP 바이오).</li><li>2024년 애틀랜타: 결승에서 4번 시드 조던 톰프슨(Jordan Thompson)을 4-6, 7-6(2), 6-2로 이겼습니다. ATP는 그의 세 번째 투어 타이틀이라고 적었습니다(<a href=\"https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2024년 7월 29일</a>).</li></ul><p>ATP 투어 단식 결승에서 진 기록은 2020년 델레이비치와 2022년 워싱턴입니다(ATP 바이오). 커리어 최고 순위는 2023년 6월의 24위입니다(ATP 바이오).</p>",
+      "playStyle": "<p>이 페이지는 니시오카의 기술을 점수로 매기지 않습니다. <a href=\"https://www.atptour.com/en/players/yoshihito-nishioka/n732/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에 적힌 본인 응답은 가장 좋아하는 샷 백핸드, 좋아하는 코트 하드코트입니다. 네 살 때 테니스 코치인 아버지 노리오와 테니스를 시작했고, 형제 야스오(Yasuo)가 코치를 맡고 있다고 같은 바이오에 적혀 있습니다.</p><p>백핸드를 한 손으로 치는지 두 손으로 치는지는 ATP 바이오와 롤랑가로스 공식 페이지에 적혀 있지 않아, 위 프로필 상자의 백핸드 표시는 공식 출처로 확인되지 않은 값입니다.</p><h3>경기를 볼 때 확인할 점(편집부 정리)</h3><ul><li>왼손잡이와 처음 만나는 상대가 첫 세트에 어느 쪽으로 서비스를 넣는지 기록해 보세요.</li><li>한 세트를 내준 뒤 다음 세트 첫 세 게임 결과를 적어 두면 역전 경기의 흐름을 비교하기 좋습니다.</li></ul><p>위 항목은 관찰 방법의 제안이며 니시오카의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>그랜드슬램 단식 본선 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"니시오카 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>니시오카 요시히토 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 페이지 기준, 2026년 12월 19일 열람)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 본선 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4회전</td><td>2023년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4회전</td><td>2023년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2021년, 2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2015년, 2019년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/26310-y.nishioka\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 연도별 기록(2014~2025년). ATP 바이오는 2023년 호주오픈과 롤랑가로스 4회전을 그의 첫 그랜드슬램 4회전으로 적었습니다. 그랜드슬램 복식 본선 최고 성적은 2회전입니다(호주오픈 2023년, 롤랑가로스 2019년·2021년, US오픈 2018년·2022년·2023년; 같은 페이지).</p><h3>연도별 주요 기록(ATP 바이오 기준)</h3><ul><li>2017년 3월 마이애미에서 왼쪽 무릎 전방십자인대가 파열돼 그 시즌의 남은 대회에 나서지 못했습니다.</li><li>2018년 선전에서 첫 ATP 투어 타이틀.</li><li>2019년 신시내티에서 예선 통과 후 8강, 대회 중 <a href=\"/players/kei-nishikori\">니시코리 게이</a>를 이겼습니다.</li><li>2020년 1월 호주 산불 피해 복구를 위해 호주 적십자에 10,015달러를 기부했습니다.</li><li>2022년 서울에서 두 번째 타이틀, 같은 해 워싱턴 결승 진출.</li><li>2023년 6월 커리어 최고 24위.</li></ul>",
+      "signatureMatch": {
+       "title": "2024 애틀랜타 결승 vs 조던 톰프슨",
+       "date": "2024년 7월(ATP 7월 29일 기사)",
+       "description": "니시오카가 4번 시드 조던 톰프슨을 4-6, 7-6(2), 6-2로 이기고 세 번째 ATP 투어 단식 타이틀을 딴 결승입니다. ATP 기사 제목은 그가 5시간의 비를 견디고 우승했다고 표현했습니다. 영상을 볼 때는 2세트 타이브레이크에서 각자 서비스 포인트를 몇 개 지켰는지 직접 세어 보세요. 독자가 할 기록이며 이 페이지가 계산한 값이 아닙니다.",
+       "sourceUrl": "https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final"
+      },
+      "fanAppeal": "<p>한국 팬에게는 2022년 서울 대회 우승자로 기억되는 선수입니다. ATP 바이오는 그 대회에서 당시 세계 2위 루드를 이겼다고 적었습니다.</p><h3>니시오카 경기 관전 메모표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"니시오카 경기 관전 메모표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 메모표(편집부 제안, 선수 분석 결과가 아님)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">경기 정보</th><td>공식 결과 페이지에서 대회, 라운드, 상대, 점수 확인</td></tr><tr><th scope=\"row\">랠리 길이</th><td>세트마다 9구 이상 이어진 포인트 수</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>만든 횟수와 살린 횟수</td></tr></tbody></table></div><p>메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 19일.</strong></p><ul><li><a href=\"https://www.rolandgarros.com/en-us/players/26310-y.nishioka\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>에 기록된 가장 최근 그랜드슬램 본선은 2025년이며, 호주오픈 2회전, 롤랑가로스·윔블던·US오픈 1회전입니다. 이 페이지에는 2026년 그랜드슬램 본선 기록이 없고, 현재 단식·복식 순위는 표시되지 않습니다('-').</li><li>ATP 공식 영상 페이지에 따르면 2025년 상하이 대회에서 13번 시드 안드레이 루블레프(Andrey Rublev)를 이겼습니다(<a href=\"https://www.atptour.com/en/video/highlights-nishioka-upsets-rublev-in-shanghai-2025\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 영상 페이지</a>).</li></ul><p>이 페이지가 연 공식 자료에서 2026년 경기 기록, 은퇴 발표, 장기 휴식 발표는 찾지 못했습니다. 그래서 현역 여부를 단정하지 않으며, 근황은 ATP 공식 사이트에서 직접 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "니시오카의 ATP 투어 단식 타이틀은 몇 개인가요?",
+        "answer": "롤랑가로스 공식 페이지 기준 3개입니다. 2018년 선전, 2022년 서울, 2024년 애틀랜타(결승에서 조던 톰프슨에게 4-6, 7-6(2), 6-2 승리)입니다."
+       },
+       {
+        "question": "서울 대회에서 우승한 적이 있나요?",
+        "answer": "네. ATP 공식 바이오에 따르면 2022년 서울에서 두 번째 ATP 투어 타이틀을 땄고, 대회 중 당시 세계 2위 루드(Ruud)를 이겼습니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "2023년 호주오픈과 2023년 롤랑가로스 4회전입니다. 윔블던은 2회전(2021년, 2024년), US오픈은 2회전(2015년, 2019년)이 최고입니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "ATP 공식 바이오 기준 2023년 6월의 24위입니다."
+       },
+       {
+        "question": "2026년에도 뛰고 있나요?",
+        "answer": "열어 본 공식 자료에서 2026년 경기 기록도, 은퇴 발표도 찾지 못했습니다. 롤랑가로스 공식 페이지에 기록된 마지막 그랜드슬램 본선은 2025년 US오픈 1회전입니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "yoshihito-nishioka",
+     "field": "title",
+     "newValue": "니시오카 요시히토 프로필 | ATP 투어 단식 3회 우승·2022 서울 우승·최고 24위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "yoshihito-nishioka",
+     "field": "description",
+     "newValue": "일본 왼손잡이 선수 니시오카 요시히토(Yoshihito Nishioka) 프로필. 2018 선전·2022 서울·2024 애틀랜타 ATP 타이틀, 2023 호주오픈·롤랑가로스 4회전, 최고 24위를 ATP·롤랑가로스 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "yoshihito-nishioka",
+     "field": "aliases",
+     "newValue": [
+      "니시오카 요시히토",
+      "요시히토 니시오카",
+      "니시오카",
+      "Yoshihito Nishioka",
+      "Nishioka"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "yoshihito-nishioka",
+     "field": "focus",
+     "newValue": "ATP 투어 단식 타이틀 3개(2022 서울 포함), 2023 그랜드슬램 4회전 두 번, 날짜를 밝힌 최근 공식 기록"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/yoshihito-nishioka/n732/bio",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "Japanese left-hander; favourite shot backhand, surface hard",
+      "Started at 4 with father Norio, a tennis coach; brother Yasuo is his coach",
+      "Career high No. 24 in June 2023 after first GS fourth rounds at 2023 AO and RG",
+      "2018 Shenzhen title as 171st-ranked qualifier, saved two match points vs Shapovalov",
+      "2022 Seoul title incl. win over No. 2 Ruud",
+      "Finals 2020 Delray Beach and 2022 Washington",
+      "2019 Cincinnati QF as qualifier, beat Nishikori",
+      "Tore left ACL in Miami March 2017, missed rest of season",
+      "Donated $10,015 to Australian Red Cross January 2020"
+     ],
+     "limitations": "Stored copy, updated 23 August 2025; no birth date or height; no 2026 information; does not name final opponents except via other sources."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/26310-y.nishioka",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "Birthplace Mie, Japan; 1.7 m; plays left",
+      "Best singles ranking 24; current singles and doubles not shown ('-')",
+      "Titles: singles 3, doubles 0",
+      "GS singles by year 2014-2025 incl. AO 4R 2023, RG 4R 2023, Wimbledon 2R 2021 & 2024, USO 2R 2015 & 2019; 2025 AO 2R, RG/W/USO 1R",
+      "GS doubles best 2R (AO 2023; RG 2019, 2021; USO 2018, 2022, 2023)"
+     ],
+     "limitations": "No 2026 rows; backhand type not stated; current ranking absent with no explanation."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "2024 Atlanta final beat Jordan Thompson 4-6, 7-6(2), 6-2",
+      "Third tour-level title (2018 Shenzhen, 2022 Seoul)",
+      "Thompson was fourth seed",
+      "Headline: navigated 5 hours of rain"
+     ],
+     "limitations": "No rankings given."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/video/highlights-nishioka-upsets-rublev-in-shanghai-2025",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "Nishioka beat 13th seed Andrey Rublev at Shanghai 2025"
+     ],
+     "limitations": "Video page; no round, score or exact date."
+    }
+   ],
+   "removedClaims": [
+    "'일본 테니스의 작은 거인', '코트 위의 체스 마스터' 표어",
+    "'투어 최단신', '투어 최정상급 풋워크' 등 출처 없는 최상급 평가",
+    "'문볼로 템포 조절 능력 탁월', '배드민턴 풋워크' 서술",
+    "'니시코리 이후 일본 테니스를 지탱하는 대들보' 평가",
+    "hexagonStats 능력치 점수 전부",
+    "기존 SEO의 'ATP 2회 우승'(공식 페이지는 3회)",
+    "날짜·점수 없는 signatureMatch"
+   ],
+   "notes": "렌더 경로: yoshihito-nishioka는 정적 폴더와 new-30.ts 항목이 없어 male.ts 항목이 렌더된다. image는 건드리지 않았다. detailedProfile은 hexagonStats를 뺀 객체 전체 교체. 이름은 저장값 '요시히토 니시오카'를 유지했고(사실 오류 아님) SEO aliases에 두 어순을 모두 넣었다. 백핸드: 공식 페이지에 없어 저장값 'Two-handed' 유지, 본문에 미확인이라고 적었다. plays 'Left-handed', country 'Japan'은 롤랑가로스 페이지·ATP 바이오와 일치. careerStatus는 넣지 않았다: 롤랑가로스 페이지에 2026년 기록과 현재 순위가 없고 ATP 2026 활동 페이지는 빈 템플릿('No data found')이지만, 은퇴·휴식을 알린 공식 발표는 ATP 뉴스와 일본어 검색에서 찾지 못했다(검색된 일본 매체 기사는 공식 출처가 아니고 니시오카 본인 상황을 다루지 않음). 그래서 본문은 '현역 여부를 단정하지 않는다'고 쓰고 마지막 공식 기록을 날짜와 함께 적었다. 프로필 상자는 기본값 '현역 선수'를 표시하게 되니, 통합 담당자가 일본테니스협회 등 공식 발표를 확인할 수 있으면 careerStatus를 재검토할 것. ATP 바이오(2025년 8월 갱신) 이후 결승은 ATP 뉴스 검색에서 찾지 못했다. 선전·서울 결승 상대, 델레이비치·워싱턴 결승 상대는 결승 보도를 열지 못해 적지 않았다. 태그 단어: '우승'은 실제 타이틀이 있어 사용, '서브·네트·클레이·잔디·공격·수비·파워'는 네 필드에서 피했다."
+  },
+  {
+   "route": "/players/zizou-bergs",
+   "readerQuestion": "지주 베르그스는 어떤 결승과 타이틀 기록을 가진 선수이고, 2026년에는 어땠나?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "zizou-bergs",
+     "field": "longBio",
+     "newValue": "벨기에 롬멀 출신의 오른손잡이 ATP 선수입니다. 챌린저 단식 타이틀 8개를 거쳐 2024년 6월 처음 톱100에 들었고, 2025년 오클랜드·스헤르토헨보스 결승에서 진 뒤 2026년 6월 이스트본에서 첫 ATP 투어 단식 타이틀을 땄습니다. 커리어 최고 순위는 2026년 8월의 33위입니다(ATP 공식 바이오)."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "zizou-bergs",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2026년 이스트본에서 첫 ATP 투어 단식 타이틀을 딴 벨기에 선수, 커리어 최고 33위(2026년 8월).",
+      "whyNotable": "<p>지주 베르그스(Zizou Bergs)는 벨기에 롬멀(Lommel) 출신의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/36748-z.bergs\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.85m, 오른손잡이로 적고 있고 백핸드 형태는 적지 않습니다.</p><ul><li>2026년 6월 이스트본 결승에서 첫 세트를 내준 뒤 <a href=\"/players/ugo-humbert\">위고 위베르</a>를 3-6, 6-1, 6-4로 이기고 첫 ATP 투어 단식 타이틀을 땄습니다. ATP는 그가 잔디 코트에서 ATP 투어 타이틀을 딴 첫 벨기에 남자 선수라고 적었습니다(<a href=\"https://www.atptour.com/en/news/bergs-humbert-eastbourne-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2026년 6월 28일</a>).</li><li>그 전 2025년에는 오클랜드와 스헤르토헨보스에서 결승에 올랐지만 졌습니다.</li><li>2026년 10월 상하이 마스터스 1000에서 당시 세계 3위 <a href=\"/players/carlos-alcaraz\">카를로스 알카라스</a>를 7-5, 7-6(4)로 이기고 4회전에 올랐습니다. ATP는 순위 기준 커리어 최대 승리라고 적었습니다(<a href=\"https://www.atptour.com/en/news/alcaraz-bergs-shanghai-2026-monday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2026년 10월 12일</a>).</li><li>커리어 최고 순위는 2026년 8월의 33위입니다(<a href=\"https://www.atptour.com/en/players/zizou-bergs/bu13/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>).</li></ul>",
+      "playStyle": "<p>이 페이지는 베르그스의 기술을 점수로 매기지 않습니다. 공식 기사에 나온 경기 기록만 옮깁니다.</p><ul><li>2026년 상하이 알카라스전에서 첫 서비스 포인트의 79%(47개 중 37개)를 따냈고, 상대 서비스 게임을 세 번 브레이크했습니다. 2세트 5-4에서 경기를 끝내려던 서비스 게임을 내줬지만 타이브레이크를 이겼습니다(<a href=\"https://www.atptour.com/en/news/alcaraz-bergs-shanghai-2026-monday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</li><li>2025년 상하이에서는 디알로(Diallo)를 상대로 매치 포인트 2개를 막고 첫 마스터스 1000 8강에 올랐습니다(<a href=\"https://www.atptour.com/en/players/zizou-bergs/bu13/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>).</li></ul><p>이는 각각 한 경기의 기록이며 경기 스타일 전체를 설명하는 근거는 아닙니다. 백핸드를 한 손으로 치는지 두 손으로 치는지는 ATP 바이오와 롤랑가로스 공식 페이지에 적혀 있지 않아, 위 프로필 상자의 백핸드 표시는 공식 출처로 확인되지 않은 값입니다.</p><h3>경기를 볼 때 확인할 점(편집부 정리)</h3><ul><li>첫 세트를 내준 경기에서 2세트 첫 세 게임을 어떻게 시작하는지 기록해 보세요.</li><li>매치 포인트를 맞았을 때 첫 서비스가 들어갔는지 확인해 보세요.</li></ul><p>위 항목은 관찰 방법의 제안이며 베르그스의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>ATP 투어 단식 결승</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"베르그스 ATP 투어 단식 결승\" tabindex=\"0\"><table><caption>지주 베르그스 ATP 투어 단식 결승 기록(ATP 결승 보도 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">결과</th><th scope=\"col\">상대·점수</th></tr></thead><tbody><tr><th scope=\"row\">2025년 1월 오클랜드</th><td>결승 진출</td><td>가엘 몽피스(Gael Monfils)에게 3-6, 4-6 패</td></tr><tr><th scope=\"row\">2025년 6월 스헤르토헨보스</th><td>결승 진출</td><td>가브리엘 디알로(Gabriel Diallo)에게 5-7, 6-7(8) 패</td></tr><tr><th scope=\"row\">2026년 6월 이스트본</th><td>우승</td><td>위고 위베르(Ugo Humbert)에게 3-6, 6-1, 6-4 승</td></tr></tbody></table></div><p>근거: <a href=\"https://www.atptour.com/en/news/monfils-bergs-auckland-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 오클랜드 결승 기사(2025년 1월 11일)</a>, <a href=\"https://www.atptour.com/en/news/diallo-bergs-s-hertogenbosch-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 스헤르토헨보스 결승 기사(2025년 6월 15일)</a>, <a href=\"https://www.atptour.com/en/news/bergs-humbert-eastbourne-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 이스트본 결승 기사(2026년 6월 28일)</a>. 롤랑가로스 공식 페이지는 투어 타이틀을 단식 1개, 복식 0개로 표시합니다.</p><h3>그랜드슬램 단식 본선 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"베르그스 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>지주 베르그스 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 페이지 기준, 2026년 11월 10일 저장본)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 본선 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>2023년, 2024년, 2025년, 2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2024년</td></tr><tr><th scope=\"row\">윔블던</th><td>3회전</td><td>2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2025년, 2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/36748-z.bergs\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 연도별 기록(2022~2026년). ATP 바이오에 따르면 2024년 롤랑가로스 3회전은 예선을 거쳐 올린 성적입니다. 그랜드슬램 복식 본선 최고 성적은 2026년 롤랑가로스 2회전입니다(같은 페이지).</p><h3>챌린저에서 톱50까지(ATP 바이오 기준)</h3><ul><li>챌린저 단식 타이틀: 2021년 상트페테르부르크-1·릴·알마티, 2022년 일클리, 2023년 탤러해시·드러먼드빌·욧카이치, 2024년 탤러해시.</li><li>2021년 7월 톱200, 2024년 6월 톱100 진입. 2022년 일클리 챌린저를 예선부터 우승해 윔블던 와일드카드를 받았습니다.</li><li>2025년 개인 최다 31승, 마이애미에서 9위 루블레프(Rublev)를 이겼고 US오픈 3회전에 올랐습니다.</li><li>2026년 유나이티드컵에서 5위 오제알리아심(Auger-Aliassime)을 이겨 벨기에의 4강 진출에 힘을 보탰습니다.</li></ul>",
+      "signatureMatch": {
+       "title": "2026 이스트본 결승 vs 위고 위베르",
+       "date": "2026년 6월(ATP 6월 28일 기사)",
+       "description": "베르그스가 첫 세트를 내준 뒤 위고 위베르를 3-6, 6-1, 6-4로 이기고 첫 ATP 투어 단식 타이틀을 딴 결승입니다. ATP 기사는 위베르가 1세트 4-3에서 브레이크해 세트를 가져갔고, 베르그스가 잔디 코트에서 ATP 투어 타이틀을 딴 첫 벨기에 남자 선수가 됐다고 적었습니다. 영상을 볼 때는 2세트 첫 세 게임에서 누가 먼저 브레이크 포인트를 만들었는지 직접 기록해 보세요. 독자가 할 기록이며 이 페이지가 계산한 값이 아닙니다.",
+       "sourceUrl": "https://www.atptour.com/en/news/bergs-humbert-eastbourne-2026-final"
+      },
+      "fanAppeal": "<p>2025년 두 번의 결승에서 진 뒤 2026년 이스트본에서 세 번째 결승 만에 타이틀을 땄다고 <a href=\"https://www.atptour.com/en/news/bergs-humbert-eastbourne-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>가 정리했습니다. 2026년 10월에는 홈 대회인 브뤼셀에서 6번 시드로 출전해 1회전에서 토비 새뮤얼(Toby Samuel)을 6-3, 7-6(3)으로 이겼습니다(<a href=\"https://www.atptour.com/en/news/brussels-report-2026-tuesday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2026년 10월 20일</a>).</p><h3>베르그스 경기 관전 메모표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"베르그스 경기 관전 메모표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 메모표(편집부 제안, 선수 분석 결과가 아님)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">경기 정보</th><td>공식 결과 페이지에서 대회, 라운드, 상대, 점수 확인</td></tr><tr><th scope=\"row\">첫 서비스 포인트</th><td>첫 서비스가 들어간 포인트의 득실</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>만든 횟수와 살린 횟수</td></tr></tbody></table></div><p>메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 19일. 아래는 2026년 시즌 기록입니다.</strong></p><ul><li>1월 유나이티드컵에서 오제알리아심을 이겼고 벨기에는 4강에 올랐습니다(<a href=\"https://www.atptour.com/en/players/zizou-bergs/bu13/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>).</li><li>6월 이스트본 우승으로 ATP 라이브 랭킹 37위가 됐고(<a href=\"https://www.atptour.com/en/news/bergs-humbert-eastbourne-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>), 8월 커리어 최고 33위에 올랐습니다(ATP 바이오).</li><li>그랜드슬램 단식: 호주오픈·롤랑가로스 1회전, 윔블던·US오픈 3회전(<a href=\"https://www.rolandgarros.com/en-us/players/36748-z.bergs\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>).</li><li>10월 상하이에서 알카라스를 이기고 4회전 진출(당시 39위, <a href=\"https://www.atptour.com/en/news/alcaraz-bergs-shanghai-2026-monday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>), 브뤼셀 1회전 승리(<a href=\"https://www.atptour.com/en/news/brussels-report-2026-tuesday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</li></ul><p>롤랑가로스 공식 선수 페이지의 2026년 11월 10일 저장본은 현재 단식 순위를 44위로 표시합니다(기준일 표기 없음). 순위는 매주 바뀌므로 경기 전에 공식 페이지에서 다시 확인하세요. 확인한 공식 자료에 은퇴나 장기 휴식 발표는 없습니다.</p>",
+      "faq": [
+       {
+        "question": "베르그스의 ATP 투어 타이틀은 몇 개인가요?",
+        "answer": "롤랑가로스 공식 페이지 기준 단식 1개, 복식 0개입니다. 2026년 6월 이스트본 결승에서 위고 위베르를 3-6, 6-1, 6-4로 이겼습니다."
+       },
+       {
+        "question": "ATP 투어 결승에서 진 적이 있나요?",
+        "answer": "2025년 1월 오클랜드에서 가엘 몽피스에게 3-6, 4-6으로, 2025년 6월 스헤르토헨보스에서 가브리엘 디알로에게 5-7, 6-7(8)로 졌습니다(ATP 결승 보도)."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "3회전입니다. 롤랑가로스 2024년, 윔블던 2026년, US오픈 2025년과 2026년에 3회전에 올랐습니다. 호주오픈은 2023~2026년 모두 1회전이었습니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "ATP 공식 바이오 기준 2026년 8월의 33위입니다."
+       },
+       {
+        "question": "이름은 어떻게 읽나요?",
+        "answer": "영문 표기는 Zizou Bergs입니다. 이 페이지는 '지주 베르그스'로 적고, '베르흐스'로 검색해도 같은 선수 프로필로 안내합니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "zizou-bergs",
+     "field": "title",
+     "newValue": "지주 베르그스 프로필 | 2026 이스트본 첫 ATP 타이틀·최고 33위·상하이 알카라스전 승리"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "zizou-bergs",
+     "field": "description",
+     "newValue": "벨기에 선수 지주 베르그스(Zizou Bergs) 프로필. 2025 오클랜드·스헤르토헨보스 결승, 2026 이스트본 첫 ATP 투어 타이틀, 2026 상하이 알카라스전 승리, 그랜드슬램 최고 성적을 ATP·롤랑가로스 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "zizou-bergs",
+     "field": "aliases",
+     "newValue": [
+      "지주 베르그스",
+      "지주 베르흐스",
+      "베르그스",
+      "베르흐스",
+      "Zizou Bergs",
+      "Bergs"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "zizou-bergs",
+     "field": "focus",
+     "newValue": "ATP 투어 결승 세 번(2025 두 번 결승 진출, 2026 이스트본 타이틀), 챌린저에서 톱50까지의 경로, 날짜를 밝힌 2026년 기록"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/zizou-bergs/bu13/bio",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "Career high No. 33 in August 2026",
+      "Top 200 July 2021, Top 100 June 2024",
+      "Challenger titles: St. Petersburg-1, Lille, Almaty (2021), Ilkley (2022), Tallahassee, Drummondville, Yokkaichi (2023), Tallahassee (2024)",
+      "2022 Wimbledon wildcard after winning Ilkley from qualifying",
+      "2024 RG third round as qualifier",
+      "2025: 31 wins, beat No. 9 Rublev in Miami, USO 3R, first Masters 1000 QF in Shanghai saving two match points vs Diallo",
+      "2026 United Cup beat No. 5 Auger-Aliassime, Belgium reached semifinals"
+     ],
+     "limitations": "Stored copy, updated 27 August 2026; no birth date, height or backhand; does not cover results after August 2026."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/36748-z.bergs",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "Birthplace Lommel, Belgium; 1.85 m; right-handed",
+      "Current singles 44, best 33; doubles best 265",
+      "Titles: 1 singles, 0 doubles",
+      "GS singles best: AO 1R 2023-2026, RG 3R 2024, Wimbledon 3R 2026, USO 3R 2025 & 2026",
+      "GS doubles best RG 2R 2026"
+     ],
+     "limitations": "Stored copy retrieved 10 November 2026; no date for current ranking; backhand not specified."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/bergs-humbert-eastbourne-2026-final",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "2026 Eastbourne final beat Ugo Humbert 3-6, 6-1, 6-4; Humbert took first set after break at 4-3",
+      "First ATP Tour title; first Belgian man to win ATP Tour title on grass",
+      "Runner-up in Auckland and 's-Hertogenbosch the previous year, third time lucky",
+      "Climbed to No. 37 in live rankings"
+     ],
+     "limitations": "Article dated 28 June 2026."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/monfils-bergs-auckland-2025-final",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "2025 Auckland final: Gael Monfils beat Bergs 6-3, 6-4"
+     ],
+     "limitations": "Article dated 11 January 2025."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/diallo-bergs-s-hertogenbosch-2025-final",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "2025 's-Hertogenbosch final: Gabriel Diallo beat Bergs 7-5, 7-6(8)"
+     ],
+     "limitations": "Article dated 15 June 2025."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/alcaraz-bergs-shanghai-2026-monday",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "2026 Shanghai: beat World No. 3 Carlos Alcaraz 7-5, 7-6(4) to reach fourth round",
+      "Biggest win of his career by ranking",
+      "No. 39 at the time",
+      "Won 79% (37/47) first-serve points, broke three times, served for match at 5-4 in second set then won tiebreak"
+     ],
+     "limitations": "Article dated 12 October 2026; does not give his fourth-round result."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/brussels-report-2026-tuesday",
+     "checkedAt": "2026-12-19",
+     "claims": [
+      "2026 Brussels first round beat Toby Samuel 6-3, 7-6(3) as sixth seed"
+     ],
+     "limitations": "Article dated 20 October 2026; later rounds not covered."
+    }
+   ],
+   "removedClaims": [
+    "'에너지 레벨이 높고 분위기 반전 능력' 평가",
+    "'활발한 발과 적극적인 압박', '서브 이후 첫 두세 번의 볼 교환에서 주도권' 서술",
+    "날짜·상대 없는 '2024 실내 하드코트 역전승' signatureMatch",
+    "hexagonStats 능력치 점수 전부",
+    "기존 SEO의 '요넥스 라켓 장비 스펙'(제조사 출처 없음)과 '네트 대시' 서술"
+   ],
+   "notes": "렌더 경로: zizou-bergs는 정적 폴더와 new-30.ts 항목이 없어 male.ts 항목이 렌더된다. image는 건드리지 않았다. detailedProfile은 hexagonStats를 뺀 객체 전체 교체. 기존 male.ts 항목의 detailedProfile 밖 필드는 name/nameEn/country/countryFlag/image/gender/plays/backhand/longBio뿐임을 확인했다. 백핸드: 공식 페이지에 없어 저장값 'Two-handed' 유지, 본문에 미확인이라고 적었다. plays 'Right-handed', country 'Belgium'은 롤랑가로스 페이지와 일치. ATP 바이오(2026년 8월 27일 갱신) 이후 결승을 ATP 뉴스에서 검색했고 상하이(4회전)·브뤼셀(1회전 승리) 기사만 찾았다. 상하이 4회전 결과와 브뤼셀 이후 라운드는 열어 본 공식 자료에 없어 쓰지 않았다. 롤랑가로스 페이지 값은 2026년 11월 10일 저장본이며 본문에 그렇게 밝혔다. 그랜드슬램 표 연도는 해당 페이지의 연도별 표(2022~2026년)를 모두 반영했다. '잔디'는 ATP 기사(잔디 코트 ATP 투어 타이틀을 딴 첫 벨기에 남자 선수)가 뒷받침하고 '우승'은 실제 타이틀이 있다. '서브·네트·클레이·공격·수비·파워'는 네 필드에서 피했다(서비스 통계는 playStyle에서 '서비스'로 표현). 생년월일은 공식 페이지에 없어 쓰지 않았다."
+  }
+ ]
+}

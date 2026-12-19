@@ -1,0 +1,556 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-19T21:20:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/yibing-wu (female.ts), /players/mackenzie-mcdonald (new-30.ts), /players/yoshihito-nishioka (male.ts) on branch content/risky-batch-31 (HEAD a07c4eb)",
+ "sourceAccess": "WebFetch로 직접 연 자료: 롤랑가로스 선수 페이지 3개, ATP 바이오 3개(우 2026-08-28, 맥도날드 2026-01-18, 니시오카 2025-08-23 갱신), ATP 뉴스(우: 사라소타 2026, 아카풀코 2026, US오픈 2026 피처; 맥도날드: 2021 재기상, 2023 워싱턴 복식 4강, 2024 신시내티 복식 4강, 휴스턴 2026, 윔블던 예선 2026; 니시오카: 주하이 2023 결승, 애틀랜타 2024 결승, 상하이 2025 영상), 롤랑가로스 댈러스 2023 기사, ausopen.com 니시오카 선수 페이지와 AO 2026 예선 엔트리 기사. ATP player-activity·titles-and-finals 페이지는 빈 템플릿이라 확인 불가. ATP 바이오 갱신일 이후 결승은 WebSearch(allowed_domains atptour.com)로 검색. 레포 확인: 정적 폴더 없음, hexagonStats 없음, 내부 링크(/players/novak-djokovic, jannik-sinner, rafael-nadal, kei-nishikori, /utility/match-video-review-template) 존재, getSmartTags는 우 'Title Winner', 니시오카 'Left-Handed'만 생성(근거 있음).",
+ "items": [
+  {
+   "route": "/players/yibing-wu",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 91,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "그랜드슬램 단식 최고 성적 표(호주오픈 2회전 2026, 롤랑가로스 2회전 2026, 윔블던 1회전 2023·2026, US오픈 3회전 2022·2026)가 롤랑가로스 공식 선수 페이지 연도별 기록과 정확히 일치합니다.",
+    "댈러스 2023 결승 점수 6-7(4), 7-6(3), 7-6(12)와 매치 포인트 4개, '중국 첫 ATP 챔피언' 표현이 시그니처 매치 sourceUrl(롤랑가로스 기사)과 ATP 바이오로 확인됩니다.",
+    "커리어 최고 54위(2023년 5월), 2019년 3월~2022년 1월 부상 공백, 2022년 3월 1,869위, 2025년 항저우 4강이 ATP 바이오와 일치합니다.",
+    "2026년 사라소타 챌린저 우승(도스타니치 6-1, 4-6, 6-3, 7번째 챌린저 타이틀), 아카풀코 8강, 호주오픈 예선 통과 2회전, 윔블던 조코비치전 1회전 패배, US오픈 월턴·덕워스 승리가 ATP 기사로 확인됩니다.",
+    "hexagonStats가 없고 백핸드 형태가 공식 출처로 확인되지 않았다고 본문에 밝혀 둔 점이 정직합니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 상자 백핸드(투핸드)",
+     "reason": "ATP 바이오와 롤랑가로스 선수 페이지 모두 백핸드 형태를 적지 않아 프로필 상자의 '투핸드'는 공식 출처로 확인되지 않습니다(본문에 고지는 함).",
+     "fix": "공식 출처(그랜드슬램 기사, ATP 기사 등)로 백핸드 형태를 확인해 근거를 달거나, 확인 전까지 상자 표시가 미확인 값이라는 고지를 유지하세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "recentForm 마지막 문단(현재 순위 107위)",
+     "reason": "현재 순위 107위는 기준일이 없는 값이고, 2026년 9월 US오픈 이후 시즌(상하이 등) 기록은 확인되지 않아 '은퇴나 장기 휴식 발표 없음' 외의 연말 근황이 비어 있습니다.",
+     "fix": "ATP 랭킹 기준일이 있는 공식 자료(호주오픈 선수 페이지 등)로 순위와 날짜를 함께 적고, 9월 이후 주요 결과를 보완하세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "whyNotable·growthStory 출처 표기",
+     "reason": "핵심 경력 정보 대부분이 2026년 8월 28일 갱신된 ATP 바이오 한 곳에 의존하고, 바이오 갱신일이 본문에 표시되지 않습니다.",
+     "fix": "ATP 바이오 인용 옆에 '2026년 8월 28일 갱신본' 같은 기준일을 적어 주세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "recentForm 2026 목록",
+     "reason": "2026년 롤랑가로스 2회전이 표에는 있으나 2026 시즌 목록에서는 빠져 있어 시즌 흐름을 한눈에 보기 어렵습니다.",
+     "fix": "2026 시즌 목록에 롤랑가로스 2회전을 추가하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "fanAppeal 관전 메모표",
+     "reason": "메모표가 다른 선수 페이지와 거의 같은 일반 템플릿이라 이 선수만의 정보 가치가 낮습니다.",
+     "fix": "타이브레이크 전적 등 이 선수 기록과 연결된 항목으로 다듬으세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory 부상 공백과 복귀",
+     "reason": "2023년 US오픈 이후 부상으로 시즌을 접은 일, 2024년 6개 대회 출전, 2025년 400위 밖까지 떨어진 뒤 복귀한 과정(ATP 기사에 있음)이 빠져 두 번째 복귀 이야기가 얕습니다.",
+     "fix": "사라소타 기사와 US오픈 2026 기사에 적힌 2023~2025년 공백과 복귀 과정을 한두 문장으로 추가하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable 첫 목록(복식 파트너 표기)",
+     "reason": "'복식(쉬 Hsu와 함께)'은 한글 음역과 영문 성만 섞어 누구인지 알기 어렵고 어색합니다.",
+     "fix": "파트너를 '대만의 쉬위슈(Hsu Yu-hsiou)'처럼 공식 자료로 확인한 이름으로 쓰거나 '대만 선수 Hsu와 함께'로 고치세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "독자 질문 '2026년에는 어떤 성적을 냈나'에 대해 9월 US오픈 이후 내용이 없어 답이 연말까지 이어지지 않습니다.",
+     "fix": "9~12월 주요 결과와 기준일이 있는 연말 순위를 추가하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-wu",
+     "url": "https://www.rolandgarros.com/en-us/players/38355-y.wu",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "출생지 항저우, 1.82m, 오른손잡이, 백핸드 미표기",
+      "최고 단식 54위, 현재 107위",
+      "타이틀 단식 1, 복식 0",
+      "GS 단식 2026 AO 2R/RG 2R/W 1R/USO 3R, 2023 1R/1R/1R/2R, 2022 USO 3R; 복식 2023 RG 2R"
+     ]
+    },
+    {
+     "id": "atp-bio-wu",
+     "url": "https://www.atptour.com/en/players/yibing-wu/wb32/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "2026-08-28 갱신",
+      "2017 US오픈 주니어 단·복식 우승, 주니어 1위",
+      "2019년 3월~2022년 1월 부상 공백",
+      "2022년 3월 1,869위, 챌린저 3개+오렌지파크 ITF",
+      "2022 US오픈 3회전 첫 중국 남자",
+      "2023년 5월 최고 54위",
+      "2023 댈러스 첫 타이틀(첫 투어 결승)",
+      "2025 항저우 4강",
+      "좋아하는 샷 백핸드, 코트 하드"
+     ]
+    },
+    {
+     "id": "rg-dallas-2023",
+     "url": "https://www.rolandgarros.com/en-us/article/wta-atp-bencic-abu-dhabi-wu-dallas-sinner-potapova-titles",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "2023-02-14 기사",
+      "이스너전 6-7(4), 7-6(3), 7-6(12)",
+      "매치 포인트 4개",
+      "China's first-ever ATP champion"
+     ]
+    },
+    {
+     "id": "atp-sarasota-2026",
+     "url": "https://www.atptour.com/en/news/wu-yibing-sarasota-challenger-2026-title",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "2026-04-12 사라소타 도스타니치 6-1, 4-6, 6-3",
+      "7번째 챌린저 타이틀",
+      "AO 2026 예선 통과 2회전",
+      "아카풀코 8강"
+     ]
+    },
+    {
+     "id": "atp-acapulco-2026",
+     "url": "https://www.atptour.com/en/news/zverev-moutet-acapulco-2026-tuesday",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "예선 통과자 우이빙이 루드를 7-6(2), 7-6(1)로 이김(2026-02-25)"
+     ]
+    },
+    {
+     "id": "atp-uso-2026",
+     "url": "https://www.atptour.com/en/news/wu-us-open-2026-feature",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "2026-09-04 기사",
+      "US오픈 월턴·덕워스 승리",
+      "윔블던 1회전 조코비치에 4세트 패",
+      "2026년 21번째 대회",
+      "여러 차례 수술·복귀 발언"
+     ]
+    },
+    {
+     "id": "atp-activity-wu",
+     "url": "https://www.atptour.com/players/yibing-wu/wb32/player-activity?matchType=Singles&year=2026&tournament=all",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "빈 템플릿 — 2026년 결승 여부를 이 페이지로는 확인 불가; ATP 뉴스 검색에서 댈러스 2023 외 투어 결승은 찾지 못함"
+     ]
+    },
+    {
+     "id": "ao-q-entry-2026",
+     "url": "https://ausopen.com/articles/news/qualifying-entry-lists-released-australian-open-2026",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "호주오픈 2026 예선 엔트리에 Wu Yibing 포함"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/mackenzie-mcdonald",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 20,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 4
+   },
+   "total": 87,
+   "verdict": "FAIL",
+   "vetoes": [
+    "ATP 투어 복식 결승 2개가 빠져 있습니다: 2023년 워싱턴 복식 결승(벤 셸턴과 짝; ATP 기사 mcdonald-shelton-washington-doubles-2023-sf)과 2024년 신시내티 복식 결승(알렉스 미첼슨과 짝, 결승 상대 아레발로/파비치; ATP 기사 mcdonald-michelsen-cincinnati-2024-sunday-doubles-sf는 이를 '세 번째 투어 복식 결승'이라고 적음). 본문은 복식 기록을 2022 도쿄 타이틀 하나로만 제시해 공식 기록과 어긋납니다."
+   ],
+   "strengths": [
+    "그랜드슬램 단식 최고 성적(호주오픈 4회전 2021, 롤랑가로스 3회전 2022, 윔블던 4회전 2018, US오픈 2회전 2021·2023)과 복식 최고 성적(호주오픈 2회전 2021, 롤랑가로스 3회전 2022, 윔블던 2회전 2024, US오픈 8강 2020)이 롤랑가로스 공식 페이지 표와 일치합니다.",
+    "단식 최고 37위(2023년 10월), 2022년 2월 톱50 진입, 2023 호주오픈 나달전 승리, 토론토 마스터스 8강(루블레프 승리)이 ATP 바이오와 일치합니다.",
+    "2021 재기상 기사(2019년 6월 오른쪽 햄스트링 수술, 2020년 272위, 2021년 194위 출발, 워싱턴 결승 시너에게 약 3시간 3세트 패)를 정확히 옮겼습니다.",
+    "2026년 휴스턴 브룩스비전 6-4, 6-2와 윔블던 예선 오코넬전 6-3, 6-4, 6-4가 ATP 기사와 일치합니다.",
+    "hexagonStats가 없고 백핸드 형태 미확인을 본문에 밝혔습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 3,
+     "location": "whyNotable 셋째 항목·FAQ 'ATP 투어 타이틀이 있나요?'",
+     "reason": "2023 워싱턴(셸턴과)·2024 신시내티(미첼슨과) 복식 결승이 빠져 투어 결승 기록이 공식 기록과 다릅니다.",
+     "fix": "복식 결승 3회(2022 도쿄 우승, 2023 워싱턴 준우승, 2024 신시내티 준우승)를 ATP 기사 근거와 함께 적고, 2024년 이후 결승도 ATP 뉴스로 다시 확인하세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 상자 백핸드(투핸드)",
+     "reason": "ATP 바이오와 롤랑가로스 페이지에 백핸드 형태가 없어 '투핸드'는 미확인 값입니다.",
+     "fix": "공식 출처로 확인하거나 미확인 고지를 유지하세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "whyNotable 마지막 항목(복식 최고 49위)",
+     "reason": "복식 최고 순위 49위의 날짜가 없습니다.",
+     "fix": "ATP 자료로 복식 최고 순위 날짜를 확인해 함께 적으세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "출처 전반",
+     "reason": "타이틀·결승 수를 롤랑가로스 페이지의 타이틀 수와 ATP 바이오에만 기대고, 결승을 다룬 ATP 뉴스를 확인하지 않았습니다.",
+     "fix": "복식 결승별 ATP 기사를 출처로 추가하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "FAQ 'ATP 투어 타이틀이 있나요?'",
+     "reason": "독자가 가장 많이 찾는 결승 기록 답이 불완전합니다.",
+     "fix": "단식 결승 1회(2021 워싱턴), 복식 결승 3회(우승 1)로 답을 고치세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory",
+     "reason": "셸턴·미첼슨과의 복식 결승 등 2023~2024년 복식 활약과 2024~2025년 흐름이 빠져 경력 서술이 2023년에서 끊깁니다.",
+     "fix": "2023~2025년 주요 결과를 짧게 보완하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "이름 표기",
+     "reason": "표시 이름 '맥켄지 맥도날드'는 외래어 표기법('매켄지 맥도널드')과 다르고, male.ts의 '매켄지 맥도날드'와도 달라 표기가 흔들립니다.",
+     "fix": "한 가지 표기로 통일하고 나머지는 별칭에 두세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "'2026년에는 어디서 뛰었나'에 그랜드슬램과 두 경기만 답해 시즌 전체 흐름이 부족합니다.",
+     "fix": "2026년 주요 투어·챌린저 결과를 몇 줄 추가하세요."
+    },
+    {
+     "dimension": "accessibility",
+     "points": 1,
+     "location": "상단 프로필 이미지",
+     "reason": "new-30.ts 항목에 image가 없어 국기 대체 화면이 나오며, public/images/players/mackenzie-mcdonald.png가 있는데도 쓰이지 않습니다.",
+     "fix": "new-30.ts 항목에 image 경로(또는 placeholder)를 지정하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-mcdonald",
+     "url": "https://www.rolandgarros.com/en-us/players/25127-m.mcdonald",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "피드몬트, 1.77m, 오른손잡이, 백핸드 미표기",
+      "최고 단식 37/현재 270, 최고 복식 49/현재 410",
+      "타이틀 단식 0, 복식 1",
+      "GS 단·복식 연도별 표(2016~2026)",
+      "2026 RG 예선 1회전 패"
+     ]
+    },
+    {
+     "id": "atp-bio-mcdonald",
+     "url": "https://www.atptour.com/en/players/mackenzie-mcdonald/mk66/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "2026-01-18 갱신",
+      "UCLA 2014~16, 2016 NCAA 단·복식",
+      "2021 워싱턴 첫 결승",
+      "2022 도쿄 멜루와 첫 복식 타이틀",
+      "2023 AO 나달전 최대 승리",
+      "2023 토론토 8강",
+      "2023년 10월 최고 37위",
+      "코치·학교·좋아하는 샷"
+     ]
+    },
+    {
+     "id": "atp-comeback-2021",
+     "url": "https://www.atptour.com/en/news/mackenzie-mcdonald-atp-awards-2021-comeback-player-of-the-year",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "2019년 6월 오른쪽 햄스트링 수술",
+      "2020년 272위, 2021년 194위 출발·54위",
+      "워싱턴 결승 시너에게 약 3시간 3세트 패"
+     ]
+    },
+    {
+     "id": "atp-wash-dbl-2023",
+     "url": "https://www.atptour.com/en/news/mcdonald-shelton-washington-doubles-2023-sf",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "2023 워싱턴 복식 결승 진출(셸턴과) — 페이지에 누락"
+     ]
+    },
+    {
+     "id": "atp-cin-dbl-2024",
+     "url": "https://www.atptour.com/en/news/mcdonald-michelsen-cincinnati-2024-sunday-doubles-sf",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "2024 신시내티 복식 결승 진출(미첼슨과, 상대 아레발로/파비치), 세 번째 투어 복식 결승 — 페이지에 누락"
+     ]
+    },
+    {
+     "id": "atp-houston-2026",
+     "url": "https://www.atptour.com/en/news/mcdonald-houston-2026-monday",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "2026-03-31 브룩스비 6-4, 6-2, 퀸스클럽 이후 첫 톱50 승리"
+     ]
+    },
+    {
+     "id": "atp-wimq-2026",
+     "url": "https://www.atptour.com/en/news/wimbledon-2026-qualifying-thursday",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "2026-06-25 오코넬 6-3, 6-4, 6-4로 본선 진출"
+     ]
+    },
+    {
+     "id": "atp-tf-mcdonald",
+     "url": "https://www.atptour.com/en/players/mackenzie-mcdonald/mk66/titles-and-finals",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "빈 템플릿 — 타이틀·결승 목록 확인 불가"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "2023 워싱턴 복식 결승(벤 셸턴과)과 2024 신시내티 복식 결승(알렉스 미첼슨과, 아레발로/파비치에게 패)을 ATP 기사 근거로 whyNotable·FAQ에 추가하고, 2024년 8월 이후 다른 투어 결승이 없는지 ATP 뉴스로 재확인할 것",
+    "복식 최고 49위의 날짜를 공식 자료로 확인해 적을 것",
+    "new-30.ts 항목에 image 지정",
+    "이름 표기 통일(매켄지 맥도널드 권장, 나머지는 별칭)"
+   ]
+  },
+  {
+   "route": "/players/yoshihito-nishioka",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 20,
+    "sources": 13,
+    "usefulness": 17,
+    "depth": 13,
+    "language": 9,
+    "intent": 8,
+    "accessibility": 5
+   },
+   "total": 85,
+   "verdict": "FAIL",
+   "vetoes": [
+    "2023년 주하이 ATP 투어 단식 결승(카렌 하차노프에게 7-6(2), 6-1 패, 2023년 9월 26일; ATP 기사 khachanov-nishioka-zhuhai-2023-final은 이를 '다섯 번째 투어 결승'이라고 적음)이 빠져 있고, 본문은 '결승에서 진 기록은 2020년 델레이비치와 2022년 워싱턴'이라고 완결된 목록처럼 써서 공식 기록과 어긋납니다."
+   ],
+   "strengths": [
+    "투어 단식 타이틀 3개(2018 선전, 2022 서울, 2024 애틀랜타)가 롤랑가로스 공식 페이지와 ATP 기사로 확인되고, 애틀랜타 결승 톰프슨전 4-6, 7-6(2), 6-2와 4번 시드·5시간 비 표현이 시그니처 매치 sourceUrl과 일치합니다.",
+    "그랜드슬램 단식 최고 성적(호주오픈·롤랑가로스 4회전 2023, 윔블던 2회전 2021·2024, US오픈 2회전 2015·2019)과 복식 최고 2회전 목록이 롤랑가로스 공식 페이지와 일치합니다.",
+    "최고 24위(2023년 6월), 2017년 3월 마이애미 왼쪽 ACL 파열, 2019 신시내티 8강(니시코리 승리), 2020년 산불 기부 10,015달러, 2025 상하이 루블레프(13번 시드) 승리가 ATP 자료와 일치합니다.",
+    "hexagonStats가 없고 백핸드 미확인을 밝혔습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 3,
+     "location": "whyNotable 마지막 문단('ATP 투어 단식 결승에서 진 기록은…')",
+     "reason": "2023 주하이 결승(하차노프에게 7-6(2), 6-1 패)이 빠져 결승 기록이 공식 기록과 다릅니다. ATP 바이오(2025년 8월 갱신본)는 결승을 모두 나열하지 않는데 이를 완결 목록처럼 썼습니다.",
+     "fix": "투어 단식 결승 6회(우승 3: 2018 선전·2022 서울·2024 애틀랜타 / 준우승 3: 2020 델레이비치·2022 워싱턴·2023 주하이)로 고치고 주하이 결승 ATP 기사를 출처로 다세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "recentForm·FAQ '2026년에도 뛰고 있나요?'·프로필 상자 상태",
+     "reason": "호주오픈 공식 선수 페이지는 단식 순위 1030위(2026년 12월 9일 갱신)와 올해 상금 61,760달러를 표시하고, 호주오픈 2026 예선 엔트리 기사에도 이름이 있어 2026년 활동을 보여 줍니다. 본문은 '2026년 경기 기록을 찾지 못했다'고 하고, 상자에는 근거 없이 '현역 선수'가 표시됩니다.",
+     "fix": "ausopen.com 선수 페이지의 순위·갱신일과 2026년 활동 근거를 적고, 은퇴 발표는 확인되지 않았다고 쓰세요. 상태 표시가 근거와 맞게 하세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 상자 백핸드(투핸드)",
+     "reason": "ATP 바이오와 롤랑가로스 페이지에 백핸드 형태가 없어 미확인 값입니다.",
+     "fix": "공식 출처로 확인하거나 미확인 고지를 유지하세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "2026년 근황 확인에 호주오픈 공식 선수 페이지 등 열 수 있는 공식 자료를 쓰지 않았습니다.",
+     "fix": "https://ausopen.com/players/japan/yoshihito-nishioka 를 출처로 추가하세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "whyNotable 결승 기록",
+     "reason": "결승 목록을 2025년 8월 갱신 ATP 바이오에만 기댔고 결승별 ATP 기사로 교차 확인하지 않았습니다.",
+     "fix": "각 결승의 ATP 기사(주하이 2023 등)를 확인해 인용하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "recentForm·FAQ",
+     "reason": "근황 질문에 '찾지 못했다'로만 답하고, 상자의 '현역 선수'와 엇갈려 독자에게 혼란을 줍니다.",
+     "fix": "공식 자료로 확인되는 2026년 순위·활동을 기준일과 함께 제시하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "FAQ 타이틀 문항",
+     "reason": "결승 기록(준우승 3회)을 함께 묻는 독자에게 필요한 정보가 FAQ에 없습니다.",
+     "fix": "FAQ에 투어 결승 6회(우승 3, 준우승 3) 정보를 추가하세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory 연도별 주요 기록",
+     "reason": "2023 주하이 결승, 2024 애틀랜타 이후~2025 시즌 흐름이 비어 있어 최근 3년 서술이 얕습니다.",
+     "fix": "2023~2025년 주요 결과(주하이 준우승, 2025 상하이 루블레프전 등)를 연도별 목록에 넣으세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "프로필 상자 이름 vs 본문",
+     "reason": "상자 이름은 '요시히토 니시오카', 본문·SEO는 '니시오카 요시히토'로 순서가 달라 표기가 흔들립니다.",
+     "fix": "한 가지 순서로 통일하고 다른 순서는 별칭으로 두세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 2,
+     "location": "readerQuestion '최근에는 어떤가'",
+     "reason": "독자 질문의 후반부(최근 상황)에 확인 가능한 공식 근거가 있는데도 답하지 못했습니다.",
+     "fix": "호주오픈 공식 페이지의 2026년 순위와 활동 근거로 답을 채우세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-nishioka",
+     "url": "https://www.rolandgarros.com/en-us/players/26310-y.nishioka",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "미에, 1.7m, 왼손잡이, 백핸드 미표기",
+      "최고 단식 24, 현재 순위 '-'",
+      "타이틀 단식 3, 복식 0",
+      "GS 단·복식 연도별 표(2014~2025), 2026 기록 없음"
+     ]
+    },
+    {
+     "id": "atp-bio-nishioka",
+     "url": "https://www.atptour.com/en/players/yoshihito-nishioka/n732/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "2025-08-23 갱신",
+      "2017 ACL, 2018 선전(171위 예선, 샤포발로프 MP 2개)",
+      "2019 신시내티 8강, 2020 델레이비치 결승, 기부",
+      "2022 서울(루드), 워싱턴 결승",
+      "2023년 6월 최고 24위",
+      "결승 전체 목록은 없음"
+     ]
+    },
+    {
+     "id": "atp-zhuhai-2023",
+     "url": "https://www.atptour.com/en/news/khachanov-nishioka-zhuhai-2023-final",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "2023-09-26 주하이 결승 하차노프 7-6(2), 6-1 승, 니시오카의 다섯 번째 투어 결승 — 페이지에 누락"
+     ]
+    },
+    {
+     "id": "atp-atlanta-2024",
+     "url": "https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "2024-07-29 톰프슨(4번 시드) 4-6, 7-6(2), 6-2",
+      "세 번째 투어 타이틀",
+      "5시간 비 헤드라인"
+     ]
+    },
+    {
+     "id": "atp-shanghai-2025",
+     "url": "https://www.atptour.com/en/video/highlights-nishioka-upsets-rublev-in-shanghai-2025",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "2025 상하이 13번 시드 루블레프 격파"
+     ]
+    },
+    {
+     "id": "ao-nishioka",
+     "url": "https://ausopen.com/players/japan/yoshihito-nishioka",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "단식 순위 1030(2026-12-09 갱신)",
+      "올해 상금 61,760달러 — 2026년 활동 근거",
+      "AO 최고 4회전 2023, 복식 2회전 2023"
+     ]
+    },
+    {
+     "id": "ao-q-entry-2026",
+     "url": "https://ausopen.com/articles/news/qualifying-entry-lists-released-australian-open-2026",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "호주오픈 2026 예선 엔트리에 Nishioka 포함"
+     ]
+    },
+    {
+     "id": "atp-activity-nishioka",
+     "url": "https://www.atptour.com/en/players/plwiki/n732/player-activity?matchType=Singles&year=2026&tournament=all",
+     "official": true,
+     "checkedAt": "2026-12-19T21:20:00+09:00",
+     "claims": [
+      "빈 템플릿 — 2026 경기 확인 불가"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "2023 주하이 결승(하차노프에게 7-6(2), 6-1 패)을 추가하고 결승 기록을 '우승 3·준우승 3(2020 델레이비치, 2022 워싱턴, 2023 주하이)'로 고칠 것; 2024년 7월 이후 결승도 ATP 뉴스로 재확인",
+    "2026년 근황을 호주오픈 공식 선수 페이지(1030위, 2026-12-09 갱신, 2026 상금 기록)와 2026 예선 엔트리 기사로 보완하고, '2026년 기록 없음' 문장과 FAQ 답을 고칠 것",
+    "프로필 상자 상태 표시가 본문 근거와 맞도록 정리하고 이름 표기 순서를 통일할 것"
+   ]
+  }
+ ]
+}

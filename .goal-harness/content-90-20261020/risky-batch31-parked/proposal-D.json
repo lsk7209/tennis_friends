@@ -1,0 +1,109 @@
+{
+  "author": "CJK string removal (integrator, executor)",
+  "items": [
+    {
+      "route": "/players/coleman-wong",
+      "author": "Risky batch 27 ATP group B author (executor)",
+      "readerQuestion": "콜먼 웡은 어떤 선수이고 지금까지 어떤 기록을 냈나요?",
+      "changes": [
+        {
+          "file": "src/lib/player-search-seo.ts"
+        },
+        {
+          "file": "src/data/players/male.ts"
+        }
+      ]
+    },
+    {
+      "route": "/players/juncheng-shang",
+      "author": "Risky batch 25 ATP author A (executor)",
+      "readerQuestion": "상쥔청은 어떤 선수이고, ATP 투어와 그랜드슬램에서 어떤 기록을 냈나?",
+      "changes": [
+        {
+          "file": "src/lib/player-search-seo.ts"
+        },
+        {
+          "file": "src/data/players/male.ts"
+        }
+      ]
+    },
+    {
+      "route": "/players/yunchaokete-bu",
+      "author": "Risky batch 25 ATP author A (executor)",
+      "readerQuestion": "부윈차오커터는 어떤 선수이고, ATP 투어와 그랜드슬램에서 어떤 기록을 냈나?",
+      "changes": [
+        {
+          "file": "src/lib/player-search-seo.ts"
+        },
+        {
+          "file": "src/data/players/male.ts"
+        }
+      ]
+    },
+    {
+      "route": "/players/kei-nishikori",
+      "author": "Risky batch 16 long-career players A author (executor)",
+      "readerQuestion": "니시코리 케이는 어떤 큰 기록을 남겼고, 언제 어떻게 은퇴했나?",
+      "changes": [
+        {
+          "file": "src/lib/player-search-seo.ts"
+        },
+        {
+          "file": "src/data/players/male.ts"
+        }
+      ]
+    },
+    {
+      "route": "/players/moyuka-uchijima",
+      "author": "Risky batch 21 WTA author A (executor)",
+      "readerQuestion": "우치지마 모유카는 어떤 성적을 냈고, 2026년 시즌은 어땠나?",
+      "changes": [
+        {
+          "file": "src/lib/player-search-seo.ts"
+        },
+        {
+          "file": "src/data/players/male.ts"
+        }
+      ]
+    },
+    {
+      "route": "/players/naomi-osaka",
+      "author": "Risky batch 22 WTA author A (executor)",
+      "readerQuestion": "오사카 나오미는 어떤 메이저 기록을 갖고 있고, 출산 뒤 복귀한 2024~2026년에는 어떤 결과를 냈나?",
+      "changes": [
+        {
+          "file": "src/lib/player-search-seo.ts"
+        },
+        {
+          "file": "src/data/players/male.ts"
+        }
+      ]
+    },
+    {
+      "route": "/players/wang-xiyu",
+      "author": "Risky batch 22 WTA author A (executor)",
+      "readerQuestion": "왕시위는 어떤 선수이고, 주니어 시절과 2026년까지 공식 기록으로 확인되는 대표 성적은 무엇인가?",
+      "changes": [
+        {
+          "file": "src/lib/player-search-seo.ts"
+        },
+        {
+          "file": "src/data/players/male.ts"
+        }
+      ]
+    },
+    {
+      "route": "/players/taro-daniel",
+      "author": "Risky batch 30 ATP group B author (executor)",
+      "readerQuestion": "타로 다니엘은 어떤 기록을 가진 일본 선수인가요?",
+      "changes": [
+        {
+          "file": "src/lib/player-search-seo.ts"
+        },
+        {
+          "file": "src/data/players/male.ts"
+        }
+      ]
+    }
+  ]
+}
