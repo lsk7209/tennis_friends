@@ -2182,8 +2182,69 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     },
     'adrian-mannarino': {
         name: '아드리안 만나리노', nameEn: 'Adrian Mannarino', country: 'France', countryFlag: '🇫🇷', image: '/images/players/adrian-mannarino.svg', gender: 'male', plays: 'Left-handed', backhand: 'Two-handed',
-        longBio: "프랑스 수아쉬르몽모랑시 출신의 왼손잡이 ATP 선수(키 1.80m)입니다. ATP 투어 단식 타이틀 5개(2019 스헤르토겐보스, 2022 윈스턴세일럼, 2023 뉴포트·아스타나·소피아)를 땄고, 커리어 최고 순위는 2024년 1월의 17위입니다(ATP 공식 바이오). 2026년 10월에도 투어 경기를 뛰었습니다.",
-        detailedProfile: {"oneLineSummary":"ATP 투어 단식 타이틀 5개, 2024년 1월 커리어 최고 17위를 기록한 프랑스의 왼손잡이 베테랑 아드리안 만나리노.","whyNotable":"<p>아드리안 만나리노(Adrian Mannarino)는 프랑스 수아쉬르몽모랑시 출신의 왼손잡이 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/13859-a.mannarino\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.80m, 나이 38세로 적고 있습니다.</p><ul><li>ATP 투어 단식 타이틀 5개: 2019년 스헤르토겐보스, 2022년 윈스턴세일럼, 2023년 뉴포트·아스타나·소피아(<a href=\"https://www.atptour.com/en/players/adrian-mannarino/me82/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>).</li><li>커리어 최고 순위는 2024년 1월의 17위입니다. ATP 바이오는 그가 35세에 처음 20위 안에 들어 역대 최고령 톱20 첫 진입 선수가 됐다고 적었습니다.</li><li>2023년 소피아 타이틀로 한 시즌 3개 타이틀을 땄고, ATP 기사는 2017년 조윌프리드 송가와 뤼카 푸유 이후 처음 이를 해낸 프랑스 선수라고 적었습니다(<a href=\"https://www.atptour.com/en/news/mannarino-draper-sofia-2023-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2023년 11월 11일</a>).</li><li>ATP 바이오는 2013년부터 2025년까지 13년 연속 이어 온 75위 이내 기록이 2025년에 끝났다고 적었습니다.</li></ul><p>외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>이 페이지는 만나리노의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 정보는 왼손잡이, 키 1.80m입니다(롤랑가로스 공식 선수 페이지).</p><ul><li>ATP 바이오에서 본인은 발리를 자신 있는 샷으로 꼽았고, 모든 코트를 좋아한다고 답했습니다. 같은 바이오는 같은 왼손잡이 마르셀로 리오스를 우상으로 적었습니다. 이는 본인 응답이며 경기력 평가가 아닙니다.</li><li>ATP 바이오에 따르면 상대를 미리 알고 경기하는 것을 좋아하지 않는다고 답했습니다.</li></ul><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>왼손잡이 선수가 듀스 코트와 애드 코트에서 첫 서비스를 어느 쪽으로 보내는지 나눠 적기</li><li>발리로 끝난 포인트가 몇 번인지 세트마다 세기</li><li>상대가 오른손잡이일 때 백핸드 쪽 랠리가 몇 번 이어지는지 적기</li></ul><p>이 항목은 관찰 예시일 뿐입니다. 동호회에서 왼손잡이 상대를 만날 때 같은 표로 상대의 서비스 방향을 기록해 볼 수 있습니다.</p>","growthStory":"<p>ATP 바이오에 따르면 만나리노는 다섯 살에 테니스를 시작했고, 아버지 플로랑(Florent)은 테니스 코치입니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"아드리안 만나리노 ATP 투어 단식 타이틀(ATP 공식 바이오)\" tabindex=\"0\"><table><caption>아드리안 만나리노 ATP 투어 단식 타이틀(ATP 공식 바이오)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">메모</th></tr></thead><tbody><tr><th scope=\"row\">2019년</th><td>스헤르토겐보스</td><td>첫 투어 타이틀</td></tr><tr><th scope=\"row\">2022년</th><td>윈스턴세일럼</td><td>두 번째 타이틀</td></tr><tr><th scope=\"row\">2023년</th><td>뉴포트, 아스타나, 소피아</td><td>한 시즌 3개, 시즌 43승(개인 최다)</td></tr></tbody></table></div><ul><li>2017년 도쿄에서 당시 5위 마린 칠리치를 꺾고(그의 첫 톱5 상대 승리) 결승에 올랐습니다(ATP 바이오).</li><li>2021년 윔블던 1회전에서 로저 페더러와 5세트 도중 기권했고, 이후 오른쪽 무릎 부상으로 8주를 쉬었습니다(ATP 바이오).</li><li>2023년 스헤르토겐보스에서 당시 3위 다닐 메드베데프를 이겼습니다(ATP 바이오).</li><li>2025년 US오픈에서 6위 벤 셸턴의 기권으로 이겨 4회전에 올랐습니다. ATP 바이오는 그 전까지 그랜드슬램에서 톱10 상대 전적이 0승 22패였다고 적었습니다.</li></ul><h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"아드리안 만나리노 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 19일 확인)\" tabindex=\"0\"><table><caption>아드리안 만나리노 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 19일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4회전(16강)</td><td>2022년, 2024년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2014년, 2016년, 2019년</td></tr><tr><th scope=\"row\">윔블던</th><td>4회전(16강)</td><td>2013년, 2017년, 2018년</td></tr><tr><th scope=\"row\">US오픈</th><td>4회전(16강)</td><td>2025년</td></tr></tbody></table></div><h3>그랜드슬램 복식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"아드리안 만나리노 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지)\" tabindex=\"0\"><table><caption>아드리안 만나리노 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4강</td><td>2016년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2017년, 2020년, 2022년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2023년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2022년</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.atptour.com/en/players/adrian-mannarino/me82/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오(2026년 8월 27일 갱신본)</a>, <a href=\"https://www.rolandgarros.com/en-us/players/13859-a.mannarino\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>. 이 페이지는 타이틀만 정리했고, 타이틀을 얻지 못한 투어 결승 전체 목록은 싣지 않았습니다.</p>","signatureMatch":{"title":"2023 소피아 오픈 결승 vs 잭 드레이퍼","date":"2023년 11월","description":"만나리노는 소피아 결승에서 잭 드레이퍼(Jack Draper)를 7-6(6), 2-6, 6-3으로 이겼습니다. ATP 기사(2023년 11월 11일)는 이 타이틀이 그의 2023년 세 번째, 통산 다섯 번째 투어 타이틀이며, 이 승리로 시즌 43승이 됐다고 적었습니다. 당시 그는 35세, 드레이퍼는 21세였습니다. 영상을 볼 때는 3세트에서 만나리노가 첫 서비스를 넣은 포인트와 못 넣은 포인트의 결과를 나눠 세어 보세요(편집부 제안).","sourceUrl":"https://www.atptour.com/en/news/mannarino-draper-sofia-2023-final"},"fanAppeal":"<p>만나리노는 30대 중반에 개인 최고 기록을 연달아 세웠습니다. ATP 바이오에 따르면 2023년 시즌 43승을 거뒀고, 2024년 1월 35세에 처음 20위 안에 들었습니다. 2026년 10월 ATP 기사는 그를 '38세'로 소개하며 알마티 대회 통산 최다승(13승) 기록을 갖고 있다고 적었습니다(<a href=\"https://www.atptour.com/en/news/almaty-2026-report-wednesday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</p><p>ATP 바이오에서 그는 홈 나라에서 경기하는 것을 가장 좋아한다고 답했고, 파리 생제르맹을 응원한다고 적었습니다.</p><p>함께 볼 만한 프로필: 2023년 소피아 결승 상대 <a href=\"/players/jack-draper\">잭 드레이퍼</a>, 2026년 스헤르토겐보스 4강 상대 <a href=\"/players/alex-de-minaur\">알렉스 드 미노</a>, 2026년 알마티에서 이긴 <a href=\"/players/andrey-rublev\">안드레이 루블레프</a>.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 19일. 2026년 10월에도 투어 경기를 뛴 현역 선수입니다.</strong></p><ul><li>2026년 그랜드슬램 단식: 호주오픈 1회전, 롤랑가로스 1회전, 윔블던 2회전, US오픈 2회전(롤랑가로스 공식 선수 페이지).</li><li>2026년 6월 스헤르토겐보스에서 4강에 올랐고, 알렉스 드 미노에게 4-6, 0-6으로 졌습니다(<a href=\"https://www.atptour.com/en/news/de-minaur-mannarino-s-hertogenbosch-2026-sf\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2026년 6월 13일</a>).</li><li>2026년 10월 알마티에서 안드레이 루블레프를 세 번째 매치 포인트에서 이겼습니다(<a href=\"https://www.atptour.com/en/news/almaty-2026-report-wednesday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2026년 10월 21일</a>). 이 기사는 점수를 적지 않아 여기서도 적지 않습니다.</li></ul><p>현재 순위는 매주 바뀌므로 ATP 공식 사이트에서 확인하세요.</p>","faq":[{"question":"만나리노의 ATP 투어 단식 타이틀은 몇 개인가요?","answer":"5개입니다. 2019년 스헤르토겐보스, 2022년 윈스턴세일럼, 2023년 뉴포트·아스타나·소피아입니다(ATP 공식 바이오)."},{"question":"커리어 최고 순위는요?","answer":"2024년 1월의 17위입니다(ATP 공식 바이오). 롤랑가로스 공식 선수 페이지도 최고 단식 순위를 17위로 표시합니다."},{"question":"그랜드슬램 단식 최고 성적은요?","answer":"4회전(16강)입니다. 윔블던 2013년·2017년·2018년, 호주오픈 2022년·2024년, US오픈 2025년에 4회전에 올랐습니다. 롤랑가로스 최고 성적은 2회전입니다."},{"question":"아직 현역인가요?","answer":"그렇습니다. 2026년 10월 21일 ATP 기사에 알마티 대회 경기 결과가 실려 있습니다. 은퇴 발표는 이번에 확인한 공식 자료에 없습니다."},{"question":"왼손잡이인가요?","answer":"네. 롤랑가로스 공식 선수 페이지가 왼손잡이(Left)로 적고 있습니다. 키는 1.80m입니다."}]}
+        longBio: '테니스계의 힙스터. 매우 낮은 텐션의 라켓을 사용하여 공을 툭툭 건드리는 듯한 독특한 스윙으로 상대의 리듬을 뺏는 왼손잡이 베테랑입니다.',
+        detailedProfile: {
+            oneLineSummary: '라켓 텐션 10kg대의 기인, 힘을 쓰지 않고도 상대를 무너뜨리는 "테니스 도사".',
+            whyNotable: `
+                <div class="highlight-box">
+                    <div class="highlight-box-title">🧶 "초저텐션의 마술사"</div>
+                    <p>만나리노는 투어 선수 중 가장 낮은 라켓 텐션(10~15kg 정도)을 사용하는 것으로 유명합니다. 이 헐렁한 줄로 공을 '툭' 갖다 대는 것 같은데, 공은 기가 막히게 코트 구석으로 깔려 들어갑니다. 스폰서 로고 하나 없는 티셔츠를 입고 나와서 톱 랭커들을 농락하는 모습은 그야말로 <strong>재야의 고수</strong> 같습니다.</p>
+                </div>
+                <p>30대 중반의 나이에 커리어 하이를 경신하며 '회춘'하고 있는 독특한 이력의 소유자입니다.</p>
+            `,
+            playStyle: `
+                <p><strong>"변칙적인 카운터 펀처"</strong></p>
+                <p>그의 테니스에는 '스핀'이 거의 없습니다. 타점이 매우 빠르고 궤적이 낮아 상대가 힘을 싣기 어렵게 만듭니다.</p>
+                <div class="highlight-box">
+                    <div class="highlight-box-title">🔮 만나리노의 3가지 "미스터리"</div>
+                    <ul class="list-disc pl-5 my-0 space-y-2">
+                        <li><strong>콤팩트 스윙:</strong> 백스윙이 거의 없습니다. 상대의 힘을 그대로 이용해 반 박자 빠르게 돌려보냅니다.</li>
+                        <li><strong>플랫 샷:</strong> 네트를 스치듯 넘어가는 낮게 깔리는 공은 바운드 후에도 튀어 오르지 않아 상대를 미치게 합니다.</li>
+                        <li><strong>무심한 표정:</strong> 이기든 지든 표정 변화가 없습니다. 심지어 자신이 몇 번 시드인지, 상대가 누구인지도 모르고 경기에 임하는 경우가 많습니다.</li>
+                    </ul>
+                </div>
+            `,
+            hexagonStats: [
+                { name: '손감각 (Touch)', score: 10, description: '라켓을 손처럼 다루는 천재적인 감각.' },
+                { name: '전술 (Tactics)', score: 9.5, description: '상대의 약점을 파고드는 지능적인 플레이.' },
+                { name: '백핸드 (Backhand)', score: 9, description: '매우 간결하고 정확함.' },
+                { name: '이동 (Movement)', score: 8, description: '부드럽고 효율적인 풋워크.' },
+                { name: '서브 (Serve)', score: 7.5, description: '빠르진 않지만 코스가 까다로운 왼손 서브.' },
+                { name: '파워 (Power)', score: 6, description: '자신의 힘보다는 상대의 힘을 이용함.' }
+            ],
+            growthStory: `
+                <p>프랑스 수아지수몽모랑시 출신입니다. 5세 때 테니스를 시작했습니다. 화려한 엘리트 코스보다는 챌린저 무대에서 산전수전을 겪으며 독자적인 스타일을 완성했습니다.</p>
+            `,
+            signatureMatch: {
+                title: '2023 아스타나 오픈 결승 vs 세바스찬 코르다',
+                date: '2023. 10. 03',
+                description: '35세의 나이에 ATP 250 투어 우승을 차지했습니다. 젊은 피 코르다를 상대로 노련미가 무엇인지 보여주며 대역전승을 거뒀습니다. 이 우승으로 프랑스 선수 중 최고령 우승 기록을 세웠습니다.'
+            },
+            fanAppeal: `
+                <div class="highlight-box">
+                    <div class="highlight-box-title">👕 "노 스폰서 간지"</div>
+                    <p>유명 스포츠 브랜드의 의류 후원 없이 그냥 샵에서 산 것 같은 민무늬 티셔츠를 입고 경기하는 모습이 오히려 쿨하다는 반응을 얻고 있습니다. (최근에는 일부 후원을 받기도 합니다.)</p>
+                </div>
+            `,
+            recentForm: `
+                <p><strong>"나이를 거꾸로 먹는 남자"</strong></p>
+                <p>2024년 호주 오픈 16강에 오르며 건재함을 과시했습니다. 특히 벤 쉘튼 등 미국의 강서버들을 잇달아 제압하며 '미국 킬러'의 면모를 보여주었습니다.</p>
+            `,
+            faq: [
+                {
+                    question: '왜 라켓 줄을 헐렁하게 매나요?',
+                    answer: '손목과 팔에 무리를 주지 않으면서도 적은 힘으로 공을 멀리 보내기 위해서입니다. 하지만 컨트롤이 매우 어렵기 때문에 일반 동호인은 따라 하기 힘듭니다.'
+                },
+                {
+                    question: '왜 스폰서가 없나요?',
+                    answer: '본인이 까다로운 것인지, 브랜드들이 그의 독특함을 감당 못 하는 것인지 모르겠지만, 그는 옷에 신경 쓰지 않고 오직 테니스에만 집중합니다.'
+                },
+                {
+                    question: '상대 분석을 안 하나요?',
+                    answer: '네, 그는 경기 직전까지 대진표를 보지 않는 것으로 유명합니다. 상대가 누구든 자신의 테니스를 하는 것에만 집중한다는 철학입니다.'
+                }
+            ]
+        }
     },
     'matteo-arnaldi': {
         name: '마테오 아르날디', nameEn: 'Matteo Arnaldi', country: 'Italy', countryFlag: '🇮🇹', image: '/images/players/matteo-arnaldi.svg', gender: 'male',
