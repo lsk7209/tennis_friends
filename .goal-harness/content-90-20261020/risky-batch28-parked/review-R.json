@@ -1,0 +1,702 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-19T20:02:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/duje-ajdukovic, /players/emil-ruusuvuori, /players/fabian-marozsan, /players/hugo-gaston, /players/joao-lucas-reis-da-silva (branch content/risky-batch-28, src/data/players/male.ts + src/lib/player-search-seo.ts)",
+ "sourceAccess": "Re-read with WebFetch: rolandgarros.com player pages for all five; ausopen.com player pages (Ruusuvuori, Marozsan, Ajdukovic, Reis da Silva) and AO 2026 qualifying article; ATP bios (Ruusuvuori, Marozsan, Gaston, Ajdukovic); ATP news (Kobe 2023, Bastad 2024, Manacor 2024 es, Santa Fe 2025 roundup, Gaston RG 2020, Ruusuvuori My Point 2025); world.tennis pages (Ajdukovic, Reis da Silva - titles list empty); Wimbledon draw PDFs 2023-2026; US Open draw PDFs 2023-2026. Could not open: US Open 2021 draw PDF (client error; 2021 US Open 2R taken from the official Roland-Garros Grand Slam best-results table), ATP Antofagasta 2026 results page (robots disallowed; used non-official tennistourtalk/Wikipedia only as leads). No internal links in the five profiles. getSmartTags: no style keywords; only Gaston gets Left-Handed (correct); others show Pro Player. hexagonStats/signatureMatch absent.",
+ "items": [
+  {
+   "route": "/players/emil-ruusuvuori",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 21,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 91,
+   "verdict": "FAIL",
+   "vetoes": [
+    "US Open best result: the official Roland-Garros player page lists US Open best as 2nd round in 2021 and 2020; the page's US Open row (growthStory table) gives 2nd round for 2020 only and says nothing about 2021, so a Grand Slam best-result year shown on an official page is missing."
+   ],
+   "strengths": [
+    "2024 윔블던 3회전(맥도널드·11번 시드 치치파스 승리, 음페치 페리카르에게 패)이 공식 대진표와 정확히 일치합니다.",
+    "커리어 최고 37위(2023년 4월), 2022 푸네 결승, 2023 마이애미 8강 등 ATP 바이오 내용을 출처와 함께 정확히 옮겼습니다.",
+    "2025년 US오픈 1회전(포피린), 2023·2024년 US오픈 불참이 공식 대진표와 맞습니다.",
+    "정신 건강 관련 내용을 본인 기고 범위 안에서만 전달해 신중합니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 3,
+     "location": "growthStory 표 US오픈 행",
+     "reason": "롤랑가로스 공식 선수 페이지는 US오픈 최고 성적을 2회전(2021년, 2020년)으로 표기하는데 페이지는 2020년만 적고 2021년을 빠뜨렸습니다(veto).",
+     "fix": "US오픈 행을 '2회전이 최고 성적(2020년, 2021년)'으로 고치고 2021년 결과를 공식 자료(롤랑가로스 선수 페이지 또는 2021 US오픈 대진표)로 출처 표기. FAQ의 그랜드슬램 답변도 같은 연도를 반영."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "fanAppeal",
+     "reason": "ATP 'My Point' 기사는 4개월 반 동안 경기에 나서지 않았다고 적는데, 페이지는 '라켓을 잡지 않았다'로 옮겨 원문보다 강하게 표현했습니다.",
+     "fix": "'4개월 반 동안 경기에 나서지 않았고'처럼 기사 표현에 맞게 수정."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "growthStory 표 US오픈 행",
+     "reason": "US오픈 행의 2회전 근거를 ATP 바이오에만 두고 공식 대회 자료(대진표·롤랑가로스 페이지의 그랜드슬램 최고 성적표)를 쓰지 않았습니다.",
+     "fix": "US오픈 최고 성적 근거로 롤랑가로스 공식 선수 페이지의 그랜드슬램 최고 성적표를 함께 링크."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "growthStory/recentForm",
+     "reason": "2020년 아스타나 첫 ATP 투어 4강, 2022 푸네 결승 결과 등 독자가 궁금해할 투어 결과가 빠져 있습니다.",
+     "fix": "ATP 바이오의 2020 아스타나 4강을 추가하고, 푸네 결승 결과는 공식 자료로 확인될 때만 추가."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "growthStory",
+     "reason": "연도별 그랜드슬램 기록이 표의 일부 연도만 다뤄 출전 연도 전체 흐름이 보이지 않습니다.",
+     "fix": "US오픈 2021·2022 결과를 포함해 출전 연도를 빠짐없이 정리."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "'은퇴로 표기하지 않지만 ... 확인하지 못했습니다' 등 편집 과정 설명이 독자 문장에 섞여 있습니다.",
+     "fix": "현재 상태를 한 문장으로 간결하게 정리."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "growthStory 표 하단",
+     "reason": "'나머지 세 대회는 모두 2회전이 최고'라는 요약이 US오픈 연도 누락 때문에 검색 의도(최고 성적 확인)에 완전히 답하지 못합니다.",
+     "fix": "연도 보완 후 요약 문장도 갱신."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-ruusuvuori",
+     "url": "https://www.rolandgarros.com/en-us/players/37670-e.ruusuvuori",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "헬싱키, 1.87m, 오른손",
+      "최고 37위",
+      "그랜드슬램 최고: AO 2R(2021·2023·2024), RG 2R(2022·2023), 윔블던 3R(2024), US오픈 2R(2021·2020)"
+     ]
+    },
+    {
+     "id": "ao-ruusuvuori",
+     "url": "https://ausopen.com/players/finland/emil-ruusuvuori",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "188cm",
+      "1284위(2026-11-06 갱신)",
+      "AO 최고 2R, 4회 출전"
+     ]
+    },
+    {
+     "id": "atp-bio-ruusuvuori",
+     "url": "https://www.atptour.com/en/players/emil-ruusuvuori/rh24/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2019 챌린저 4승, 티엠 승리",
+      "2021 마이애미 4R",
+      "2022 푸네 첫 결승",
+      "2023 마이애미 8강, 시너·루블료프 승리",
+      "최고 37위 2023년 4월",
+      "좋아하는 샷·코트·대회"
+     ]
+    },
+    {
+     "id": "wim-2024",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2024_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2024 윔블던 맥도널드·치치파스(11) 승, 음페치 페리카르 패"
+     ]
+    },
+    {
+     "id": "wim-2023",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2023_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2023 윔블던 1회전 바브린카에게 패"
+     ]
+    },
+    {
+     "id": "uso-2023-2025",
+     "url": "https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2025 US오픈 1회전 포피린에게 패; 2023·2024 대진표에는 없음(각 연도 PDF 확인)"
+     ]
+    },
+    {
+     "id": "atp-mypoint",
+     "url": "https://www.atptour.com/en/news/emil-ruusuvuori-my-point-2025",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2025-05-20 기고, 몬트리올 기권 후 4개월 반 공백, 테네리페 챌린저 복귀"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "US오픈 행을 '2회전(2020년, 2021년)'으로 고치고 공식 출처 링크 추가, FAQ 반영(veto 해소).",
+    "fanAppeal의 '라켓을 잡지 않았고'를 기사 표현('경기에 나서지 않았고')에 맞게 수정."
+   ]
+  },
+  {
+   "route": "/players/duje-ajdukovic",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 21,
+    "sources": 14,
+    "usefulness": 17,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 88,
+   "verdict": "FAIL",
+   "vetoes": [
+    "Titles: an ATP official article (atptour.com/es, 2 Sep 2024) reports Ajdukovic won the 2024 Rafa Nadal Open Challenger in Manacor (final 4-6 6-3 6-4 over Matteo Gigante). The page's Challenger-title FAQ answer and career table list only the two 2023 titles, so the page's title record disagrees with the official record."
+   ],
+   "strengths": [
+    "2024 배스타드 예선 통과 4강과 나달전 4-6, 6-3, 6-4 패배, 라이브 110위 내용이 ATP 기사와 정확히 일치합니다.",
+    "2023 뤼덴샤이트(8월)·고베(시마부쿠로 6-4, 6-2) 챌린저 우승이 ATP 기사와 맞습니다.",
+    "바이오의 '누나(older sister)'를 성별·나이 추측 없이 '자매'로 옮기는 등 과잉 해석을 피했습니다.",
+    "커리어 최고 105위를 롤랑가로스·ITF 두 공식 페이지로 교차 확인했습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 3,
+     "location": "FAQ '챌린저 타이틀이 있나요?' / growthStory 표",
+     "reason": "ATP 공식 기사로 확인되는 2024년 마나코르(라파 나달 오픈) 챌린저 우승이 빠져 있어 타이틀 기록이 공식 기록과 어긋납니다(veto).",
+     "fix": "growthStory 표와 FAQ에 '2024년 8~9월 마나코르 라파 나달 오픈 챌린저 우승(결승 마테오 지간테 4-6, 6-3, 6-4)'을 ATP 기사 링크와 함께 추가하고 SEO 설명의 타이틀 수도 맞출 것."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 상자(backhand)",
+     "reason": "저장된 백핸드 'Two-handed'가 공식 페이지로 확인되지 않았습니다(본문도 확인 불가라고 밝힘).",
+     "fix": "공식 자료로 확인될 때까지 유지하되, 확인되면 근거를 남길 것."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "growthStory",
+     "reason": "챌린저 결승 기록·데이비스컵 출전 등 공식 기록 페이지(ATP 활동 기록, daviscup.com)를 쓰지 않아 타이틀 누락을 잡지 못했습니다.",
+     "fix": "ATP 챌린저 기사·대회 결과 페이지, daviscup.com 선수 페이지로 타이틀·결승·국가대항전 기록을 확인."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 3,
+     "location": "growthStory/FAQ",
+     "reason": "세 번째 챌린저 타이틀(2024 마나코르), 커리어 최고 105위 달성 시점, 그랜드슬램 예선 기록 등 독자가 찾는 핵심 기록이 빠져 있습니다.",
+     "fix": "마나코르 우승을 추가하고, 공식 자료로 확인되는 그랜드슬램 예선 성적과 105위 달성 시점을 보완."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory",
+     "reason": "경력 표가 세 줄뿐이고 2025~2026 시즌 흐름이 '현재 361위' 외에는 없습니다.",
+     "fix": "2024 하반기~2026 주요 결과를 공식 출처로 보완."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable/growthStory",
+     "reason": "Båstad를 '배스타드'로 표기했는데 일반적 한국어 표기(바스타드/보스타드)와 다릅니다.",
+     "fix": "'보스타드(Båstad)' 등 통용 표기로 통일."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "oneLineSummary/SEO",
+     "reason": "'가장 큰 성적'과 타이틀 요약이 불완전해 선수 경력 요약이라는 검색 의도에 완전히 답하지 못합니다.",
+     "fix": "타이틀 보완 후 요약·SEO 문구 갱신."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-ajdukovic",
+     "url": "https://www.rolandgarros.com/en-us/players/42310-d.ajdukovic",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "스플리트, 1.87m, 오른손, 최고 105위, RG 출전 0회"
+     ]
+    },
+    {
+     "id": "ao-ajdukovic",
+     "url": "https://ausopen.com/players/croatia/duje-ajdukovic",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "188cm, 오른손, 361위(2026-12-09 갱신), AO 기록 없음"
+     ]
+    },
+    {
+     "id": "itf-ajdukovic",
+     "url": "https://www.world.tennis/en/players/duje-ajdukovic/800374468/cro/mt/s/overview/",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "최고 105위, 오른손"
+     ]
+    },
+    {
+     "id": "atp-bio-ajdukovic",
+     "url": "https://www.atptour.com/en/players/duje-ajdukovic/a0cj/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "5세에 누나를 따라 시작, 16세 보르디게라, 피아티·볼피니, 좋아하는 샷·코트·대회, 우상 날반디안"
+     ]
+    },
+    {
+     "id": "atp-kobe-2023",
+     "url": "https://www.atptour.com/en/news/ajdukovic-shimabukoro-kobe-challenger-2023-final",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "고베 결승 6-4 6-2, 시즌 두 번째 타이틀, 8월 뤼덴샤이트 첫 타이틀, 145위"
+     ]
+    },
+    {
+     "id": "atp-bastad-2024",
+     "url": "https://www.atptour.com/en/news/nadal-ajdukovic-bastad-2024-sf",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2024-07-20 4강 나달 4-6 6-3 6-4, 예선 통과, 라이브 110위"
+     ]
+    },
+    {
+     "id": "atp-manacor-2024",
+     "url": "https://www.atptour.com/es/news/challenger-2024-manacor-nadal-balance-torneo",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2024 라파 나달 오픈(마나코르) 챌린저 우승, 결승 지간테 4-6 6-3 6-4 — 페이지에 누락"
+     ]
+    },
+    {
+     "id": "wiki-ajdukovic",
+     "url": "https://en.wikipedia.org/wiki/Duje_Ajdukovi%C4%87",
+     "official": false,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "참고용 단서: 챌린저 결승 3승3패, 105위 2024-09-09, 데이비스컵 2023 1경기(공식 확인 필요)"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "2024 마나코르(라파 나달 오픈) 챌린저 우승을 표·FAQ·SEO에 추가(veto 해소).",
+    "챌린저 결승·그랜드슬램 예선·데이비스컵 기록을 공식 페이지로 확인해 깊이 보완(usefulness 18 이상).",
+    "'배스타드' 표기를 통용 표기로 수정."
+   ]
+  },
+  {
+   "route": "/players/fabian-marozsan",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 15,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 95,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "4대 그랜드슬램 최고 성적과 연도(AO 3R 2024~26, RG 2R 2024·25, 윔블던 2R 2025·26, US오픈 2R 2023·24)가 롤랑가로스 공식 페이지와 대진표에 모두 일치합니다.",
+    "지난 리뷰의 지적(윔블던 2회전, US오픈 2024년, 순위 날짜)이 모두 정확히 고쳐졌습니다: 62위(2026-12-09 갱신).",
+    "2023 로마 알카라스 승리, 2024 마이애미 8강(루네 7위·드미노 10위), 챌린저 3승1패 등 ATP 바이오 내용이 정확합니다.",
+    "연도별 대진 상대(2024 윔블던 슈트루프, 2024 US오픈 메드베데프 5번 시드)까지 공식 대진표와 맞습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 상자(backhand)",
+     "reason": "저장된 백핸드 'Two-handed'는 공식 페이지로 확인되지 않았습니다(본문도 그렇게 밝힘).",
+     "fix": "공식 자료로 확인되면 근거를 남기고, 아니면 현행 유지하되 본문 고지 유지."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "whyNotable",
+     "reason": "ATP 투어 4강 기록은 있으나 각 대회의 4강 상대 등 맥락이 없어 경기 정보를 찾는 독자에게 다소 부족합니다.",
+     "fix": "공식 자료로 확인되는 범위에서 주요 4강 상대를 추가(선택)."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "growthStory",
+     "reason": "챌린저 시절과 2023 상하이 8강 과정(당시 9위 루드 승리) 등 바이오에 있는 맥락 일부가 빠졌습니다.",
+     "fix": "바이오의 상하이 루드 승리 등 확인된 맥락 한두 개 추가."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "growthStory 하단",
+     "reason": "Fucsovics의 한국어 표기를 '푹소비치'로 적었는데 헝가리어 cs 발음상 '푸초비치'가 맞습니다.",
+     "fix": "'푸초비치(Fucsovics)'로 수정."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "playStyle '경기를 볼 때 확인할 점'",
+     "reason": "관찰 항목이 일반적이라 선수 고유 정보와의 연결이 약합니다.",
+     "fix": "본인 선호(드롭샷·흙 코트)와 연결된 항목만 남기고 간결하게 정리."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-marozsan",
+     "url": "https://www.rolandgarros.com/en-us/players/41365-f.marozsan",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "부다페스트, 1.93m, 오른손, 최고 36위",
+      "그랜드슬램 최고 성적과 연도",
+      "RG 2023 불참, 2026 1R"
+     ]
+    },
+    {
+     "id": "ao-marozsan",
+     "url": "https://ausopen.com/players/hungary/fabian-marozsan",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "193cm, 62위(2026-12-09 갱신), AO 3R 2024~26, 3회 출전"
+     ]
+    },
+    {
+     "id": "atp-bio-marozsan",
+     "url": "https://www.atptour.com/en/players/fabian-marozsan/m0ci/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2026-08-28 갱신, 36위 2024년 5월, 1973년 이후 4번째 헝가리 톱50",
+      "로마 알카라스, 상하이 8강, 마이애미 8강, 뮌헨 4강, 2026 4강 3회",
+      "챌린저 바냐루카·안탈리아·페루자, 브라티슬라바 준우승, 3승1패",
+      "드롭샷·흙 코트"
+     ]
+    },
+    {
+     "id": "wim-draws-marozsan",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2025_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2025 윔블던 2R(무나르 패); 2026 2R(다비도비치 포키나 패), 2024 1R 슈트루프 패, 2023 LL 1R(각 연도 PDF 확인)"
+     ]
+    },
+    {
+     "id": "uso-draws-marozsan",
+     "url": "https://www.usopen.org/en_US/scores/draws/2024_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2024 US오픈 1R 메제도비치 승, 2R 메드베데프(5) 패; 2023 2R, 2025·2026 1R(각 연도 PDF 확인)"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/hugo-gaston",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 15,
+    "usefulness": 18,
+    "depth": 14,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 94,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "지난 리뷰의 지적대로 '1971년 도밍게스 이후 롤랑가로스 데뷔 대회에서 4회전에 오른 첫 프랑스 남자 선수'로 조건이 정확히 복원됐습니다.",
+    "그랜드슬램 최고 성적 표(AO 2R 2024·25, RG 4R 2020, 윔블던 2R 2022, US오픈 2R 2023)가 롤랑가로스 공식 페이지와 일치합니다.",
+    "유스올림픽 금·동메달, 2021 슈타트·2024 키츠뷔엘 결승 진출, 앤트워프 드미노(9위) 승리, 58위(2022년 7월) 등 ATP 바이오 내용이 정확합니다.",
+    "2026 윔블던·US오픈 1회전이 공식 대진표와 맞습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 상자(backhand)",
+     "reason": "저장된 백핸드 'Two-handed'는 공식 페이지로 확인되지 않았습니다(본문은 공식 프로필이 적지 않는다고 고지).",
+     "fix": "공식 자료로 확인되면 근거를 남길 것."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "whyNotable/recentForm",
+     "reason": "두 번의 ATP 결승(2021 슈타트, 2024 키츠뷔엘) 결과와 현재 순위가 없어 독자가 바로 알고 싶은 정보가 빠졌습니다.",
+     "fix": "공식 자료로 결승 결과(준우승 여부와 상대)를 확인해 추가하고, 호주오픈 공식 페이지 등에서 현재 순위와 갱신일을 적을 것."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "growthStory",
+     "reason": "2021 파리 마스터스 8강 이후 2023~2025 시즌 흐름이 표 외에는 거의 없습니다.",
+     "fix": "공식 출처로 확인된 2025~2026 주요 결과 한두 개 추가."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable",
+     "reason": "de Minaur를 '드 미노르'로 표기해 사이트 다른 선수 페이지(드미노)와 표기가 다릅니다.",
+     "fix": "'알렉스 드미노(Alex de Minaur)'로 통일."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "FAQ",
+     "reason": "FAQ가 두 개뿐이라 커리어 최고 순위·투어 결승 등 흔한 질문에 답하지 못합니다.",
+     "fix": "커리어 최고 순위, ATP 결승 관련 FAQ 추가."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-gaston",
+     "url": "https://www.rolandgarros.com/en-us/players/38551-h.gaston",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "툴루즈, 1.72m, 왼손, 최고 58위, 단식 타이틀 0",
+      "RG 연도별 결과, 4대 그랜드슬램 최고 성적",
+      "2026 RG 복식 3R, 2026 그랜드슬램 결과"
+     ]
+    },
+    {
+     "id": "atp-bio-gaston",
+     "url": "https://www.atptour.com/en/players/hugo-gaston/g09o/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2026-08-29 갱신",
+      "유스올림픽 기수·금·동메달, 주니어 2위",
+      "'1st Frenchman to reach 4R in tournament debut since Dominguez in 1971'",
+      "2004 AO 이후 그랜드슬램 4R 최저 순위",
+      "슈타트 155위 첫 결승, 파리 8강, 58위 2022년 7월, 키츠뷔엘 바에스전, 앤트워프 9위 드미노",
+      "퐁소르브 클럽, 흙 코트·나달, 1.85m 소원"
+     ]
+    },
+    {
+     "id": "atp-gaston-2020",
+     "url": "https://www.atptour.com/en/news/gaston-roland-garros-2020-feature",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2020-10-01, 장비에(와일드카드)·니시오카 승리, 바브린카와 3회전"
+     ]
+    },
+    {
+     "id": "wim-2026-gaston",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2026 윔블던 1R 치치파스에게 패"
+     ]
+    },
+    {
+     "id": "uso-2026-gaston",
+     "url": "https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2026 US오픈 1R 메드베데프(7)에게 패"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/joao-lucas-reis-da-silva",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 20,
+    "sources": 13,
+    "usefulness": 16,
+    "depth": 12,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 84,
+   "verdict": "FAIL",
+   "vetoes": [],
+   "strengths": [
+    "2025 산타페 첫 챌린저 우승(미돈 6-4, 6-3, 무실세트, 네 번째 결승), 266위·커리어 최고 7계단 차이가 ATP 기사와 정확히 일치합니다.",
+    "헤시피 출생, 178cm, 오른손, 코치 주앙 즈웨치, 180위·복식 500위(2026-12-09)가 호주오픈 공식 페이지와 맞습니다.",
+    "2026 호주오픈 예선 호샤전 2-6, 4-6 패와 롤랑가로스 예선 2회전 진출이 공식 기사·프로필과 맞습니다.",
+    "그랜드슬램 본선 출전이 없다는 점을 정확히 밝혔습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "whyNotable '커리어 최고 순위' / FAQ",
+     "reason": "'롤랑가로스 공식 프로필(2026년 10월 저장본)은 최고 187위'라고 적었지만 현재 롤랑가로스 공식 페이지는 최고 177위로 표기해 공식 페이지 내용과 어긋납니다.",
+     "fix": "저장본 언급을 삭제하고 '롤랑가로스·ITF 공식 페이지 모두 최고 177위'로 정리."
+    },
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "FAQ '챌린저 타이틀이 있나요?' / fanAppeal",
+     "reason": "2026년 10월 안토파가스타 챌린저 우승(결승 치아구 세이보치 와일드 7-6, 1-6, 6-2)이 여러 보도에 나오는데 페이지는 산타페 한 개만 답합니다. ATP 결과 페이지가 열리지 않아 공식 확인은 못 했지만 누락 가능성이 큽니다.",
+     "fix": "ATP 챌린저 기사·대회 페이지 등 공식 자료로 안토파가스타 결과를 확인해 확인되면 추가하고, FAQ를 '챌린저 타이틀 2개'로 갱신."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory 표 2026년 1월 행",
+     "reason": "호주오픈 공식 프로필의 0승 2패는 대회 기록이 아니라 통산(투어 레벨) 승패로 표시되는데 '예선 통산 0승 2패'로 해석했습니다.",
+     "fix": "'호주오픈 공식 프로필은 통산 투어 레벨 0승 2패로 표기'처럼 표시 그대로 옮길 것."
+    },
+    {
+     "dimension": "sources",
+     "points": 2,
+     "location": "whyNotable/growthStory",
+     "reason": "직접 열 수 없는 '2026년 10월 저장본'을 근거로 쓰고, 챌린저 결승 전체 기록(ATP 활동 기록 등) 같은 공식 기록 페이지를 쓰지 않았습니다.",
+     "fix": "현재 공식 페이지만 인용하고 챌린저 결승·타이틀은 ATP 공식 기사·대회 페이지로 근거를 달 것."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 4,
+     "location": "growthStory/FAQ",
+     "reason": "두 번째 챌린저 타이틀 가능성, 챌린저 결승 전적, 2026 윔블던·2025 US오픈 예선 등 독자가 찾는 경력 정보가 빠져 여전히 얇습니다.",
+     "fix": "공식 자료로 확인되는 챌린저 결승 기록과 그랜드슬램 예선 출전을 표로 보완."
+    },
+    {
+     "dimension": "depth",
+     "points": 3,
+     "location": "growthStory",
+     "reason": "경력 표가 2025~2026년 몇 줄에 그치고 2022~2024년 챌린저 결승 등 성장 과정이 없습니다.",
+     "fix": "2022~2026 챌린저 결승과 ITF 우승 등 공식 확인 가능한 이정표를 연도순으로 추가."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable '커리어 최고 순위' 단락",
+     "reason": "세 페이지 수치 차이를 설명하는 편집 과정 문장이 길어 독자에게 혼란을 줍니다.",
+     "fix": "공식 수치 하나(177위)와 출처만 간결하게 표기."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "fanAppeal",
+     "reason": "'다음 목표가 될 선수입니다(편집부 정리)'처럼 근거 없는 전망 문장이 있습니다.",
+     "fix": "전망 문장을 삭제하거나 확인된 사실로 대체."
+    }
+   ],
+   "sources": [
+    {
+     "id": "ao-reis",
+     "url": "https://ausopen.com/players/brazil/joao-lucas-reis-da-silva",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "헤시피, 178cm, 오른손, 코치 즈웨치, 180위·복식 500위(2026-12-09), 통산 0-2"
+     ]
+    },
+    {
+     "id": "rg-reis",
+     "url": "https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "1.77m, 오른손, 최고 177위(페이지의 187위 언급과 불일치), RG 출전 0회, 2026 예선 에므리 6-4 6-4 승·가우바스(12) 패, 타이틀 0"
+     ]
+    },
+    {
+     "id": "itf-reis",
+     "url": "https://www.world.tennis/en/players/joao-lucas-reis-da-silva/800458497/bra/mt/s/titles/",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "최고 177위(날짜 없음); 타이틀 목록은 내용이 비어 확인 불가"
+     ]
+    },
+    {
+     "id": "atp-santafe-2025",
+     "url": "https://www.atptour.com/en/news/prizmic-royer-bratislava-challenger-2025-final",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "산타페 첫 타이틀, 미돈(7) 6-4 6-3, 무실세트, 네 번째 결승, 266위·최고와 7계단"
+     ]
+    },
+    {
+     "id": "ao-q-2026",
+     "url": "https://ausopen.com/articles/news/day-1-mens-qualifying-wins-hassan-faria-rocha",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2026-01-12 예선 1R 호샤 6-2 6-4 승"
+     ]
+    },
+    {
+     "id": "uso-2026-reis",
+     "url": "https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2026 US오픈 본선 명단에 없음"
+     ]
+    },
+    {
+     "id": "ttt-antofagasta",
+     "url": "https://tennistourtalk.com/138123/reis-da-silva-claims-challenger-ciudad-de-antofagasta-crown-after-all-brazilian-final",
+     "official": false,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "2026 안토파가스타 챌린저 우승 보도(비공식, ATP 결과 페이지는 robots 차단으로 열지 못함)"
+     ]
+    },
+    {
+     "id": "wiki-reis",
+     "url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Lucas_Reis_da_Silva",
+     "official": false,
+     "checkedAt": "2026-12-19T20:02:00+09:00",
+     "claims": [
+      "참고용 단서: 챌린저 결승 2승6패, 2026 윔블던·2025 US오픈 예선"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "롤랑가로스 '187위 저장본' 언급을 삭제하고 현재 공식 페이지의 177위로 정리.",
+    "2026 안토파가스타 챌린저 결과를 공식 자료로 확인해 추가하고 FAQ 타이틀 답변 갱신.",
+    "호주오픈 '예선 통산 0승 2패' 해석을 표시 그대로 수정.",
+    "챌린저 결승·그랜드슬램 예선 기록을 공식 출처로 보완해 usefulness 18·depth 13 이상, sources 14 이상, facts 23 이상 확보."
+   ]
+  }
+ ]
+}

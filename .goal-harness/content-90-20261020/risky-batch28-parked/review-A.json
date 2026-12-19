@@ -1,0 +1,714 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-19T19:45:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/dominik-koepfer, /players/duje-ajdukovic, /players/emil-ruusuvuori, /players/fabian-marozsan, /players/francisco-comesana",
+ "sourceAccess": "WebFetch로 직접 연 자료: ATP 바이오 5명(쾨퍼·아이두코비치·루수부오리·마로잔·코메사냐), ATP 뉴스(루수부오리 My Point, 나달-아이두코비치 배스타드 2024 4강), 롤랑가로스·호주오픈 선수 페이지 5명씩, ITF(World Tennis) 아이두코비치 페이지, US오픈 남자 단식 대진표 PDF 2023·2024·2025·2026, 윔블던 남자 단식 대진표 PDF 2021·2024·2025·2026, ITF 2024 윔블던 6일차 매치 노트 PDF. 열지 못하거나 쓰지 않은 것: 윔블던 2019·2022·2023 대진표, US오픈 2019~2022 대진표(쾨퍼 윔블던·루수부오리 US오픈 다른 연도는 ATP 바이오·ITF 노트로 보완), 리우오픈 기사(열지 않음, 리우 8강 즈베레프 승리는 ATP 바이오로 확인), ATP overview/rankings 페이지(빈 템플릿). 위키백과는 단서 확인용으로만 읽었고 근거로 쓰지 않았습니다. WebFetch 요약 모델이 일부 대진표 매치업을 추정으로 읽었으므로 2024 윔블던 마로잔 탈락 라운드(1R/2R)는 통합 전 재확인이 필요합니다.",
+ "items": [
+  {
+   "route": "/players/dominik-koepfer",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 10,
+    "intent": 10,
+    "accessibility": 5
+   },
+   "total": 95,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "ATP 바이오(2024년 8월 23일 갱신)의 커리어 최고 49위(2024년 3월), 2019 US오픈 예선 통과 4회전, 2020 로마 8강(몽피스 승리), 2021 아카풀코 4강 등을 정확히 옮겼습니다.",
+    "4대 그랜드슬램 최고 성적(호주오픈 2회전, 롤랑가로스 3회전 2021, 윔블던 3회전 2021, US오픈 4회전 2019)이 모두 표에 있고 공식 기록과 일치합니다.",
+    "2023 US오픈 알카라스전 2-6, 2-3 기권을 대진표 PDF와 맞게 쾨퍼 기준 스코어로 적었고, 백핸드 형태·은퇴 여부처럼 확인하지 못한 것은 미확인이라고 밝혔습니다.",
+    "옛 글의 '독일의 파이터' 같은 근거 없는 평가와 hexagonStats가 모두 제거됐습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 상단 스마트 태그(getSmartTags)",
+     "reason": "본문의 '우승 기록이 나오지 않습니다'의 '우승'과 '좋아하는 코트가 클레이'의 '클레이' 때문에 'Title Winner'와 'Clay Specialist' 배지가 붙습니다. 페이지가 뒷받침하지 않는 배지입니다.",
+     "fix": "문구를 '단식 타이틀 기록은 없습니다', '선호 코트: 흙 코트(본인 소개)'처럼 바꾸거나 태그 로직에서 제외해 근거 없는 배지가 나오지 않게 하세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스 상태 표시",
+     "reason": "careerStatus가 비어 '현역 선수'로 표시되지만, 공식 페이지가 보여 주는 최신 정보는 2026년 2월 13일 1085위뿐이고 2025~2026년 그랜드슬램 본선 기록도 없습니다(2024~2026 US오픈·2024~2026 윔블던 대진표에 없음). 본문의 신중한 서술과 상태 박스가 어긋납니다.",
+     "fix": "ATP 공식 사이트에서 2026년 출전 기록을 확인해 근거와 날짜를 넣거나, 상태를 '2026년 2월 이후 공식 순위 갱신 없음'처럼 확인된 범위로 표기하세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "그랜드슬램 표 윔블던 행",
+     "reason": "ATP 바이오는 윔블던 3회전의 연도를 문장에서 따로 밝히지 않습니다. 검토자가 2021 윔블던 대진표로 3회전(바우티스타 아굿에게 패)을 확인했지만 페이지는 대진표를 출처로 걸지 않았습니다.",
+     "fix": "윔블던 행 출처에 2021 윔블던 남자 단식 대진표 PDF를 추가하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "최근 동향",
+     "reason": "2024년 파리 올림픽 이후 실제 경기 활동은 없이 순위 숫자만 있어 독자가 현재 상황을 판단하기 어렵습니다.",
+     "fix": "공식 대회 대진표나 ATP 활동 페이지로 확인한 마지막 출전 대회를 날짜와 함께 한 줄 넣으세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "growthStory",
+     "reason": "챌린저 우승 경력과 2022~2024년 그랜드슬램 연도별 결과가 빠져 경력 흐름이 2019~2021년에 몰려 있습니다.",
+     "fix": "공식 대진표로 확인한 2022~2024년 그랜드슬램 결과를 짧게 보충하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "atp-bio-koepfer",
+     "url": "https://www.atptour.com/en/players/dominik-koepfer/ke73/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "커리어 최고 49위(2024년 3월)",
+      "툴레인대 2013~2016",
+      "2019 US오픈 예선 통과 4회전",
+      "2020 로마 8강·몽피스 승리",
+      "2021 아카풀코 4강·RG/윔블던/도쿄 3회전",
+      "2022 왼팔 부상",
+      "2023 로스카보스 4강",
+      "2024 파리 올림픽 3회전",
+      "좋아하는 샷·코트",
+      "타이틀 기록 없음",
+      "2024년 8월 23일 갱신"
+     ]
+    },
+    {
+     "id": "rg-koepfer",
+     "url": "https://www.rolandgarros.com/en-us/players/32094-D.Koepfer",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "푸르트방겐 출생, 1.80m, 왼손",
+      "최고 49위, 현재 순위 공란",
+      "RG 2020 2R, 2021 3R, 2024 1R"
+     ]
+    },
+    {
+     "id": "ao-koepfer",
+     "url": "https://ausopen.com/players/germany/dominik-koepfer",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "180cm, 왼손",
+      "1085위(2026-02-13 갱신)",
+      "AO 최고 2R(2021, 2022), 5회 출전"
+     ]
+    },
+    {
+     "id": "uso-2023",
+     "url": "https://www.usopen.org/en_US/scores/draws/2023_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2023 US오픈 1회전 알카라스 6-2 3-2 기권승"
+     ]
+    },
+    {
+     "id": "wim-2021",
+     "url": "https://assets.wimbledon.com/archive/draws/pdfs/draws/2021_MS_A4.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2021 윔블던 3회전(바우티스타 아굿에게 패)"
+     ]
+    },
+    {
+     "id": "uso-2024",
+     "url": "https://www.usopen.org/en_US/scores/draws/2024_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2024 US오픈 1회전 탈락(4회전 기록을 넘지 않음)"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/duje-ajdukovic",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 17,
+    "depth": 12,
+    "language": 10,
+    "intent": 10,
+    "accessibility": 5
+   },
+   "total": 91,
+   "verdict": "FAIL",
+   "vetoes": [],
+   "strengths": [
+    "롤랑가로스·ITF 공식 페이지의 최고 105위, 스플리트 출생, 오른손잡이, 키(1.87m/188cm)를 정확히 옮겼습니다.",
+    "그랜드슬램 본선 기록이 없다는 서술이 RG(출전 0회)·AO(기록 없음) 페이지와 검토자가 연 2023~2026 US오픈·2024~2026 윔블던 대진표와 맞습니다.",
+    "옛 글의 '나달과 대등한 경기', '혜성처럼 등장' 같은 출처 없는 표현과 hexagonStats가 제거됐습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "whyNotable 둘째 문단",
+     "reason": "ATP 바이오는 'Followed in sister's footsteps'라고만 적어 손위인지 알 수 없는데 본문은 '누나를 따라'로 썼습니다(바이오에는 자매가 Karla, Lana 둘).",
+     "fix": "'누나'를 '누이(자매)'로 바꾸세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 상단 스마트 태그(getSmartTags)",
+     "reason": "'좋아하는 코트가 클레이'라는 본인 선호 문구 때문에 'Clay Specialist' 배지가 붙습니다. 근거 없는 경기 유형 태그입니다.",
+     "fix": "'클레이'를 '흙 코트'로 바꾸는 등 태그가 붙지 않게 하세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "FAQ 커리어 최고 순위",
+     "reason": "최고 105위의 달성 시점을 공식 페이지로 찾지 못한 채 두었습니다. ATP 뉴스(2024년 7월 20일 배스타드 4강 기사)는 당시 커리어 최고 경신 직전(라이브 110위)을 알려 줍니다.",
+     "fix": "ATP 뉴스 등 공식 출처로 105위 달성 시점을 확인해 넣거나, 확인한 범위(2024년 7월 이후)로 적으세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 3,
+     "location": "growthStory·전체",
+     "reason": "선수의 가장 알려진 성적인 2024년 배스타드 ATP 투어 4강(예선 통과, 나달에게 6-4 3-6 4-6 패)이 ATP 공식 뉴스로 확인되는데도 빠져, 독자는 출생지와 순위 외에 아무 경력도 알 수 없습니다.",
+     "fix": "https://www.atptour.com/en/news/nadal-ajdukovic-bastad-2024-sf 를 출처로 2024년 7월 배스타드 첫 투어 4강(예선 통과, 나달에게 4-6 6-3 6-4로 역전패)을 추가하세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 3,
+     "location": "growthStory",
+     "reason": "경력 서술이 '그랜드슬램 본선 기록 없음' 한 문단뿐입니다. 투어 4강, 챌린저 우승·결승 등 공식 대회 페이지로 확인 가능한 경력 흐름이 없습니다.",
+     "fix": "배스타드 4강과 공식 대회 페이지로 확인되는 챌린저 우승(대회·연도)을 짧은 표나 목록으로 보충하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-ajdukovic",
+     "url": "https://www.rolandgarros.com/en-us/players/42310-d.ajdukovic",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "스플리트 출생, 1.87m, 오른손",
+      "최고 105위, 현재 361위",
+      "RG 출전 0회"
+     ]
+    },
+    {
+     "id": "ao-ajdukovic",
+     "url": "https://ausopen.com/players/croatia/duje-ajdukovic",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "188cm, 오른손",
+      "361위(2026-12-09 갱신)",
+      "AO 기록 없음"
+     ]
+    },
+    {
+     "id": "atp-bio-ajdukovic",
+     "url": "https://www.atptour.com/en/players/duje-ajdukovic/a0cj/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "자매를 따라 5세에 시작",
+      "16세에 보르디게라로",
+      "피아티·볼피니",
+      "좋아하는 샷 백핸드·코트 클레이·대회 RG",
+      "우상 날반디안"
+     ]
+    },
+    {
+     "id": "itf-ajdukovic",
+     "url": "https://www.world.tennis/en/players/duje-ajdukovic/800374468/cro/mt/s/overview/",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "단식 최고 105위, 오른손"
+     ]
+    },
+    {
+     "id": "atp-news-bastad",
+     "url": "https://www.atptour.com/en/news/nadal-ajdukovic-bastad-2024-sf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2024 배스타드 4강(예선 통과, 첫 투어 4강), 나달에게 4-6 6-3 6-4 패 — 페이지에 빠진 내용"
+     ]
+    },
+    {
+     "id": "uso-wim-draws",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2024~2026 윔블던, 2023~2026 US오픈 대진표에 이름 없음(본선 기록 없음 확인; 2024·2025 윔블던, 2023·2024·2025·2026 US오픈 PDF도 열람)"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "usefulness 17(하한 18)·depth 12(하한 13) 미달: 2024년 배스타드 첫 ATP 투어 4강(예선 통과, 나달에게 4-6 6-3 6-4 패)을 ATP 공식 뉴스를 출처로 추가하세요.",
+    "공식 대회 페이지로 확인되는 챌린저 우승·결승을 대회명과 연도로 보충하세요.",
+    "'누나를 따라'를 '자매를 따라'로 고치세요.",
+    "'클레이' 문구로 생기는 'Clay Specialist' 배지를 없애세요."
+   ]
+  },
+  {
+   "route": "/players/emil-ruusuvuori",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 21,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 10,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 90,
+   "verdict": "FAIL",
+   "vetoes": [
+    "윔블던 최고 성적 누락: 2024 윔블던 공식 대진표(및 ITF 공식 매치 노트)에서 루수부오리는 1회전 매클로널드, 2회전 11번 시드 치치파스를 이기고 3회전(음페치 페리카르에게 패)까지 올랐는데, 페이지의 그랜드슬램 표와 본문에 윔블던이 없습니다.",
+    "US오픈 최고 성적(2회전, 2020년 데뷔전 베데네 승리) 행이 표에 없습니다(본문은 데뷔전 승리만 언급하고 라운드를 적지 않음)."
+   ],
+   "strengths": [
+    "ATP 바이오(2025년 8월 23일 갱신)의 37위(2023년 4월), 2022 푸네 첫 결승, 2023 마이애미 8강과 니에미넨 이후 첫 핀란드 선수 기록, 팀·즈베레프·시너·루블료프 상대 톱10 승리를 정확히 옮겼습니다.",
+    "정신 건강 내용을 본인이 쓴 ATP 'My Point' 기고(2025년 5월 20일) 범위로만 옮기고 해석하지 않았습니다.",
+    "RG와 AO 페이지의 키 차이(1.87m/188cm)를 그대로 밝혔습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 3,
+     "location": "growthStory 그랜드슬램 표",
+     "reason": "공식 대진표가 보여 주는 윔블던 최고 3회전(2024)과 US오픈 최고 2회전(2020)이 표에서 빠졌습니다. 독자는 호주오픈·롤랑가로스 2회전이 그랜드슬램 최고 성적이라고 오해하게 됩니다.",
+     "fix": "윔블던 행 '3회전(2024년, 2회전에서 11번 시드 치치파스 승리)'과 US오픈 행 '2회전(2020년 데뷔, 베데네 승리)'을 공식 대진표 PDF를 출처로 추가하세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 상단 스마트 태그(getSmartTags)",
+     "reason": "playStyle의 '첫 공격 샷'이 'Aggressive', 챌린저 '우승'이 'Title Winner' 배지를 만듭니다. 공격형이라는 평가는 근거가 없고, ATP 투어 우승 없이 'Title Winner'는 오해를 부릅니다.",
+     "fix": "'공격'·'우승' 문구를 바꿔(예: '첫 위닝 시도', '챌린저 정상') 근거 없는 배지가 나오지 않게 하세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "growthStory",
+     "reason": "저자가 윔블던·US오픈 대진표를 열지 않아 표가 두 대회만 다룹니다.",
+     "fix": "2020~2025 US오픈·2021~2024 윔블던 공식 대진표 PDF를 확인하고 출처로 거세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "그랜드슬램 표",
+     "reason": "가장 큰 그랜드슬램 성과(2024 윔블던 치치파스 승리·3회전)가 빠져 독자 질문에 대한 답이 불완전합니다.",
+     "fix": "윔블던 3회전과 치치파스 승리를 표와 whyNotable에 넣으세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory",
+     "reason": "그랜드슬램 4개 중 2개만 다뤄 경력 흐름이 반쪽입니다.",
+     "fix": "4대 대회 모두의 최고 성적을 표에 넣으세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "프로필 박스 상태 표시",
+     "reason": "careerStatus가 비어 '현역 선수'로 표시되지만, 2026년 공식 기록이 없고 AO 순위가 1284위여서 본문의 신중한 서술과 어긋납니다.",
+     "fix": "2026년 출전 여부를 공식 페이지로 확인해 상태 문구에 근거와 날짜를 넣으세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "atp-bio-ruusuvuori",
+     "url": "https://www.atptour.com/en/players/emil-ruusuvuori/rh24/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "37위(2023년 4월)",
+      "2019 챌린저 4승·36승 12패",
+      "2022 푸네 첫 결승·35승",
+      "2023 마이애미 8강·니에미넨 이후",
+      "톱10 승리 팀·즈베레프·시너·루블료프",
+      "2020 US오픈 데뷔 베데네 승리"
+     ]
+    },
+    {
+     "id": "rg-ruusuvuori",
+     "url": "https://www.rolandgarros.com/en-us/players/37670-e.ruusuvuori",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "헬싱키, 1.87m, 오른손, 최고 37위",
+      "RG 2022·2023 2R, 2020·2021·2024 1R, 2025 불참"
+     ]
+    },
+    {
+     "id": "ao-ruusuvuori",
+     "url": "https://ausopen.com/players/finland/emil-ruusuvuori",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "188cm, 1284위, AO 최고 2R(2021·2023·2024), 4회 출전"
+     ]
+    },
+    {
+     "id": "atp-mypoint",
+     "url": "https://www.atptour.com/en/news/emil-ruusuvuori-my-point-2025",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2025년 5월 20일 기고, 정신 건강, 4개월 반 라켓 놓음, 테네리페 챌린저 복귀"
+     ]
+    },
+    {
+     "id": "wim-2024",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2024_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2024 윔블던 3회전(음페치 페리카르에게 패) — 페이지에 빠짐"
+     ]
+    },
+    {
+     "id": "itf-wim-2024-notes",
+     "url": "https://www.world.tennis/media/12725/2024-wimbledon-day-6-mens-match-notes.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2024 윔블던 1R 매클로널드, 2R 11번 시드 치치파스 승리 후 3회전",
+      "이전 그랜드슬램 최고 2회전(8회)"
+     ]
+    },
+    {
+     "id": "wim-2021",
+     "url": "https://assets.wimbledon.com/archive/draws/pdfs/draws/2021_MS_A4.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2021 윔블던 1회전 탈락(지론)"
+     ]
+    },
+    {
+     "id": "uso-2025",
+     "url": "https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2025 US오픈 1회전 탈락(포피린)"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "그랜드슬램 표에 윔블던 '3회전(2024년, 2회전 치치파스 승리)' 행을 2024 윔블던 대진표 PDF 출처로 추가하세요.",
+    "US오픈 '2회전(2020년 데뷔, 베데네 승리)' 행을 추가하세요(다른 연도에 더 좋은 결과가 없는지 공식 대진표로 확인).",
+    "'첫 공격 샷'·'우승' 문구로 생기는 Aggressive/Title Winner 배지를 없애세요.",
+    "상태 박스의 '현역 선수' 표시 근거를 확인해 문구를 정하세요."
+   ]
+  },
+  {
+   "route": "/players/fabian-marozsan",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 21,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 13,
+    "language": 10,
+    "intent": 10,
+    "accessibility": 5
+   },
+   "total": 92,
+   "verdict": "FAIL",
+   "vetoes": [
+    "윔블던 최고 성적 누락: 2025·2026 윔블던 공식 대진표에서 마로잔은 2회전(2025 무나르, 2026 다비도비치 포키나에게 패)에 올랐는데, 페이지의 그랜드슬램 표와 본문에 윔블던이 없습니다."
+   ],
+   "strengths": [
+    "ATP 바이오(2026년 8월 28일 갱신)의 2023 로마 예선 통과·2위 알카라스 승리·4회전, 상하이 8강, 2024년 5월 36위, 마이애미 8강(루네·드미노 승리), 2025 뮌헨 첫 4강, 2026 오클랜드·부쿠레슈티·마요르카 4강을 정확히 옮겼습니다.",
+    "호주오픈 3년 연속 3회전, 롤랑가로스 최고 2회전(2024·2025), 2023 US오픈 2회전(가스케 승리, 마나리노에게 패)이 공식 기록과 맞습니다.",
+    "드롭샷 선호를 '본인 선호이며 기술 평가가 아님'으로 구분했습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "growthStory 그랜드슬램 표",
+     "reason": "공식 대진표가 보여 주는 윔블던 최고 2회전(2025, 2026)이 빠졌습니다. US오픈도 2024년 2회전(메드베데프에게 패)이 있어 '2023년 2회전'만으로는 최고 성적 연도가 불완전합니다.",
+     "fix": "윔블던 행 '2회전(2025년, 2026년)'과 US오픈 행 '2회전(2023년, 2024년)'으로 공식 대진표 PDF를 출처로 고치세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "'2026년 12월 18일 확인'이라며 AO 순위 63위(11월 11일 갱신)를 적었지만, 같은 AO 페이지는 현재 62위(멜버른 시간 2026년 12월 9일 갱신)를 보여 줍니다.",
+     "fix": "확인 날짜와 순위·갱신일을 실제 페이지 값으로 맞추세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 상단 스마트 태그(getSmartTags)",
+     "reason": "'좋아하는 코트가 클레이'라는 본인 선호 문구 때문에 'Clay Specialist' 배지가 붙습니다(롤랑가로스 최고 2회전으로 근거 없음). 'Title Winner'도 챌린저 우승에서 생겨 ATP 우승으로 오해될 수 있습니다.",
+     "fix": "'클레이'·'우승' 문구를 바꿔 근거 없는 배지가 나오지 않게 하세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "growthStory",
+     "reason": "윔블던과 2024~2026 US오픈 대진표를 열지 않아 표가 불완전합니다.",
+     "fix": "2023~2026 윔블던·US오픈 공식 대진표 PDF를 확인해 출처로 거세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "그랜드슬램 표",
+     "reason": "4대 대회 중 윔블던이 빠져 독자가 대회별 비교를 할 수 없습니다.",
+     "fix": "윔블던 행을 추가하세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory",
+     "reason": "윔블던 기록이 없고 US오픈은 2023년 한 해만 다뤄 그랜드슬램 흐름이 불완전합니다.",
+     "fix": "윔블던·US오픈 연도별 최고 성적을 보충하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "atp-bio-marozsan",
+     "url": "https://www.atptour.com/en/players/fabian-marozsan/m0ci/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2023 로마 알카라스 승리·4회전",
+      "2023 상하이 8강",
+      "36위(2024년 5월), 네 번째 헝가리 톱50",
+      "2024 마이애미 8강(루네·드미노)",
+      "2025 뮌헨 4강",
+      "2026 오클랜드·부쿠레슈티·마요르카 4강",
+      "챌린저 3승 1패, 바냐루카·안탈리아·페루자, 브라티슬라바 푹소비치",
+      "AO 3R 2024~2026",
+      "드롭샷·클레이 선호"
+     ]
+    },
+    {
+     "id": "rg-marozsan",
+     "url": "https://www.rolandgarros.com/en-us/players/41365-f.marozsan",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "부다페스트, 1.93m, 오른손, 최고 36위",
+      "RG 2024·2025 2R, 2026 1R, 2023 불참"
+     ]
+    },
+    {
+     "id": "ao-marozsan",
+     "url": "https://ausopen.com/players/hungary/fabian-marozsan",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "193cm, 오른손",
+      "현재 62위(2026-12-09 갱신) — 페이지의 63위와 다름",
+      "AO 최고 3R 2024·2025·2026"
+     ]
+    },
+    {
+     "id": "uso-2023",
+     "url": "https://www.usopen.org/en_US/scores/draws/2023_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2023 US오픈 2회전(마나리노에게 패)"
+     ]
+    },
+    {
+     "id": "uso-2024",
+     "url": "https://www.usopen.org/en_US/scores/draws/2024_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2024 US오픈 2회전(메드베데프에게 패)"
+     ]
+    },
+    {
+     "id": "uso-2025",
+     "url": "https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2025 US오픈 1회전 탈락"
+     ]
+    },
+    {
+     "id": "uso-2026",
+     "url": "https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2026 US오픈 1회전 탈락"
+     ]
+    },
+    {
+     "id": "wim-2025",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2025_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2025 윔블던 2회전(무나르에게 패) — 페이지에 빠짐"
+     ]
+    },
+    {
+     "id": "wim-2026",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2026 윔블던 2회전(다비도비치 포키나에게 6-4 6-4 7-6(2) 패) — 페이지에 빠짐"
+     ]
+    },
+    {
+     "id": "wim-2024",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2024_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2024 윔블던 슈트루프에게 패(라운드는 ITF 매치 노트가 2회전으로 적음 — 통합 전 재확인 필요)"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "그랜드슬램 표에 윔블던 '2회전(2025년, 2026년)' 행을 공식 대진표 PDF 출처로 추가하세요(2024년 슈트루프전 라운드도 확인).",
+    "US오픈 행을 '2회전(2023년, 2024년)'으로 고치세요.",
+    "recentForm의 AO 순위를 페이지 현재 값(62위, 2026년 12월 9일 갱신)으로 맞추세요.",
+    "'클레이'·'우승' 문구로 생기는 Clay Specialist/Title Winner 배지를 없애세요."
+   ]
+  },
+  {
+   "route": "/players/francisco-comesana",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 15,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 10,
+    "intent": 10,
+    "accessibility": 5
+   },
+   "total": 97,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "ATP 바이오(2026년 8월 28일 갱신)의 2023 챌린저 45승 21패(시즌 최다승)·비첸차·리베레츠 우승, 2024 윔블던 데뷔 1회전 6위 루블료프 승리(첫 투어 승리·첫 톱10 승리), 2025 리우 8강 2위 즈베레프 승리·첫 4강, 신시내티 4회전 뒤 8월 54위, 2026 RG 3회전 베레티니전 매치포인트 2개를 정확히 옮겼습니다.",
+    "4대 그랜드슬램 최고 성적(AO 2R 2026, RG 3R 2026, 윔블던 3R 2024, US오픈 3R 2024)이 검토자가 연 2024~2026 윔블던·US오픈 대진표와 모두 맞습니다.",
+    "키 차이(1.77m/178cm)를 숨기지 않았고, 옛 글의 '클레이 기반 수비력' 같은 근거 없는 평가와 hexagonStats가 제거됐습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 상단 스마트 태그(getSmartTags)",
+     "reason": "챌린저 '우승' 문구로 'Title Winner' 배지가 붙어 ATP 투어 우승이 있는 것처럼 보일 수 있습니다(FAQ는 투어 우승 없음이라고 답함).",
+     "fix": "whyNotable의 '우승'을 '챌린저 정상' 등으로 바꾸거나 배지 로직을 조정하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "2025~2026년 윔블던·US오픈 결과(2025 윔블던 1R, 2025 US오픈 2R, 2026 US오픈 1R)가 없어 최근 그랜드슬램 흐름이 부분적입니다.",
+     "fix": "공식 대진표로 확인되는 2025~2026년 윔블던·US오픈 결과를 한 줄 보충하세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "growthStory",
+     "reason": "표가 최고 성적만 보여 줘 2024년 이후 성적 변화(54위→138위)의 맥락이 약합니다.",
+     "fix": "연도별 그랜드슬램 결과를 짧게 덧붙이세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "atp-bio-comesana",
+     "url": "https://www.atptour.com/en/players/francisco-comesana/c0df/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2023 톱200·45승 21패·비첸차·리베레츠 우승·스코페·산타크루스 결승",
+      "2024 톱100·윔블던 루블료프·월턴 승리·US오픈 3R",
+      "2025 리우 8강 즈베레프 승리·4강, 신시내티 4R, 8월 54위",
+      "2026 RG 3R 베레티니전",
+      "7세 시작·벽치기",
+      "2026년 8월 28일 갱신"
+     ]
+    },
+    {
+     "id": "rg-comesana",
+     "url": "https://www.rolandgarros.com/en-us/players/42330-f.comesana",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "마르델플라타, 1.77m, 오른손, 최고 54위",
+      "RG 2026 3R, 2025 1R, 2024 불참"
+     ]
+    },
+    {
+     "id": "ao-comesana",
+     "url": "https://ausopen.com/players/argentina/francisco-comesana",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "178cm, 138위(2026-12-09 갱신), AO 최고 2R 2026, 2회 출전"
+     ]
+    },
+    {
+     "id": "wim-2024",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2024_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2024 윔블던 3회전(무세티에게 패)"
+     ]
+    },
+    {
+     "id": "wim-2025",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2025_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2025 윔블던 1회전(무테에게 패)"
+     ]
+    },
+    {
+     "id": "uso-2024",
+     "url": "https://www.usopen.org/en_US/scores/draws/2024_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2024 US오픈 3회전(프리츠에게 패)"
+     ]
+    },
+    {
+     "id": "uso-2025",
+     "url": "https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-19T19:45:00+09:00",
+     "claims": [
+      "2025 US오픈 2회전(노리에게 패)"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  }
+ ]
+}
