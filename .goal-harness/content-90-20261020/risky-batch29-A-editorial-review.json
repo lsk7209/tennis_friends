@@ -1,0 +1,321 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-19T20:28:49+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/lorenzo-sonego, /players/luca-nardi, /players/marcos-giron, /players/marton-fucsovics, /players/max-purcell (branch content/risky-batch-29, src/data/players/male.ts + src/lib/player-search-seo.ts)",
+  "sourceAccess": "WebFetch로 직접 연 자료: 롤랑가로스 공식 선수 페이지 5개(기록표 전체 연도), ATP 바이오 5개(Sonego·Giron·Fucsovics 2026-08-28, Nardi 2026-01-19, Purcell 2024-08-23 갱신), ATP 기사(안탈리아 2019, 샌디에이고 2022, 뉴포트 2024, 제네바 2018 스포트라이트, 로테르담 2021, 부쿠레슈티 2024 순위, 윈스턴세일럼 2025, 이스트본 2024, US오픈 2024 복식, 나르디 2025), 롤랑가로스 나르디 인디언웰스 기사, LTA 이스트본 2021, ITIA 퍼셀 발표, sofiaopen.bg 2019 결승, ATP 논타부리 2026 경기 페이지(결과 미표시), tennis.com.au 2024-08-20 순위 기사. WebSearch(allowed_domains atptour.com)로 각 선수의 2025~2026 결승·우승을 검색. ATP 헤드투헤드 페이지는 빈 템플릿이라 열지 못했고, 어떤 공식 페이지에도 백핸드 형태 표기는 없었습니다. 구 텍스트(content/risky-batch-28)의 hexagonStats·signatureMatch는 다섯 항목 모두에서 제거됨을 확인. 다섯 페이지 본문에 내부 링크는 없습니다.",
+  "items": [
+    {
+      "route": "/players/lorenzo-sonego",
+      "contentHash": "278a07a7d5545aab10f901ad801b8684ad56a11bc551216a117301670fdde12f",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "롤랑가로스 공식 선수 페이지의 그랜드슬램 기록표(2018~2026년)와 표의 대회별 최고 성적·연도가 모두 일치합니다(호주오픈 2025 8강, 롤랑가로스 2020·2023 4회전, 윔블던 2021·2025 4회전, US오픈 2018·2019·2023 2회전).",
+        "단식 우승 4회(안탈리아·칼리아리·메스·윈스턴세일럼)와 결승 2회(2020 빈, 2021 이스트본)가 ATP 바이오·ATP 기사·LTA 기사와 맞고, ATP 뉴스 검색에서도 누락된 투어 결승을 찾지 못했습니다(2024 윈스턴세일럼 결승이 '2년여 만의 결승'이라는 ATP 영상 제목과도 일치).",
+        "구 버전의 hexagonStats·signatureMatch·근거 없는 서비스 속도가 모두 사라졌고, 공식 자료가 없는 부분은 없다고 밝힙니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드)",
+          "reason": "프로필 박스는 저장값 backhand 'Two-handed'로 '투핸드'를 보여 주지만, 본문은 공식 페이지에 백핸드 형태가 나오지 않는다고 적고 있고 검토자가 연 롤랑가로스·ATP 바이오에도 표기가 없어 확인되지 않은 값입니다.",
+          "fix": "백핸드를 명시한 공식 자료(그랜드슬램 선수 페이지·ATP 기사·투어 프로필)를 찾아 근거로 달거나, 확인 전까지 본문과 프로필 박스가 서로 어긋나지 않게 정리하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 적어 볼 것'",
+          "reason": "관전 체크리스트가 다섯 선수 페이지에 똑같이 들어가 있어 이 선수에게 맞춘 도움이 적습니다.",
+          "fix": "2021 이스트본 결승이나 2025 호주오픈 8강처럼 이 선수의 실제 경기와 연결된 관전 포인트를 한 줄 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2025~2026 시즌은 그랜드슬램 결과만 있고, ATP 기사로 확인되는 2025 메스 4강 같은 투어 성적은 빠져 있습니다.",
+          "fix": "2025 메스 4강(ATP 기사) 등 최근 투어 성적을 공식 기사 근거와 함께 한 줄 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 목록",
+          "reason": "상대 선수 한글 표기가 저장소의 다른 선수 페이지와 다릅니다(알렉스 디미노어 ↔ 사이트 표기 '알렉스 드 미노', 미오미르 케츠마노비치 ↔ '미오미르 케크마노비치').",
+          "fix": "사이트의 기존 선수 페이지 표기(알렉스 드 미노, 미오미르 케크마노비치)로 통일하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "태그(getSmartTags)",
+          "reason": "'Grass Court' 태그가 본문 문장이 아니라 LTA 기사 주소의 'grass' 글자 때문에 붙습니다. 안탈리아·이스트본이 잔디 대회라 사실과 어긋나지는 않지만 본문에 근거 문장이 없습니다.",
+          "fix": "2019 안탈리아·2021 이스트본이 잔디 코트 대회임을 본문에 공식 근거와 함께 적거나, 태그가 주소 글자로 붙지 않게 조정하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-sonego",
+          "url": "https://www.rolandgarros.com/en-us/players/35289-l.sonego",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:49+09:00",
+          "claims": [
+            "출생지 토리노, 1.9m, 오른손",
+            "단식 4회·복식 3회 우승, 최고 21위, 현재 111위",
+            "그랜드슬램 연도별 기록 2018~2026 전체"
+          ]
+        },
+        {
+          "id": "atp-bio-sonego",
+          "url": "https://www.atptour.com/en/players/lorenzo-sonego/su87/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:49+09:00",
+          "claims": [
+            "2021년 최고 21위·30승",
+            "럭키 루저 최초 조코비치 승(빈 2020)",
+            "칼리아리 2021, 메스 2022(시몽·후르카치), 윈스턴세일럼 2024, 2025 호주오픈 8강"
+          ]
+        },
+        {
+          "id": "atp-antalya-2019",
+          "url": "https://www.atptour.com/en/news/kecmanovic-sonego-antalya-2019-final",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:49+09:00",
+          "claims": [
+            "안탈리아 결승 6-7(5) 7-6(5) 6-1, 챔피언십 포인트 세이브"
+          ]
+        },
+        {
+          "id": "lta-eastbourne-2021",
+          "url": "https://www.lta.org.uk/fan-zone/viking-international-eastbourne/news/de-minaur-claims-first-grass-court-title-in-eastbourne",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:49+09:00",
+          "claims": [
+            "2021 이스트본 결승 드 미노 4-6 6-4 7-6(5)"
+          ]
+        },
+        {
+          "id": "atp-search-sonego",
+          "url": "https://www.atptour.com/en/news/norrie-sonego-metz-2025-friday",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:49+09:00",
+          "claims": [
+            "ATP 뉴스 검색: 2025 메스 4강 패배, 2024 윈스턴세일럼 이후 추가 투어 결승 확인되지 않음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/luca-nardi",
+      "contentHash": "ccf8cd550cb4eb0207f30109717f21306b03843d9e512629d2081c3260dd14bf",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2024 인디언웰스 조코비치전(32강, 6-4 3-6 6-3, 123위 럭키 루저, 마지막 세트 위너 16-2)이 롤랑가로스 공식 기사와 정확히 일치합니다.",
+        "최고 67위(2025년 3월, 두바이 럭키 루저 8강 직후), 챌린저 100승 69패·결승 7승 4패, 2025 신시내티 4회전(샤포발로프·멘시크 승)이 ATP 바이오와 맞습니다.",
+        "그랜드슬램 표(전부 1회전, 2024~2026년)와 현재 239위가 롤랑가로스 공식 페이지와 일치하고, 투어 우승이 없다는 점을 정확히 밝힙니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드)",
+          "reason": "프로필 박스는 저장값 backhand 'Two-handed'로 '투핸드'를 보여 주지만, 본문은 공식 페이지에 백핸드 형태가 나오지 않는다고 적고 있고 검토자가 연 롤랑가로스·ATP 바이오에도 표기가 없어 확인되지 않은 값입니다.",
+          "fix": "백핸드를 명시한 공식 자료(그랜드슬램 선수 페이지·ATP 기사·투어 프로필)를 찾아 근거로 달거나, 확인 전까지 본문과 프로필 박스가 서로 어긋나지 않게 정리하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 적어 볼 것'",
+          "reason": "다섯 페이지에 같은 관전 체크리스트가 반복돼 이 선수에 특화된 도움이 적습니다.",
+          "fix": "조코비치전에서 기사가 짚은 마지막 세트 위너 수처럼 이 선수 경기와 연결된 관전 항목을 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "ATP 바이오가 2026년 1월에 멈춰 있고, 2026 시즌은 그랜드슬램 칸 외에 투어·챌린저 성적 설명이 없습니다.",
+          "fix": "ATP 뉴스나 챌린저 결과로 2026 시즌 주요 성적을 확인해 한두 줄 보강하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "태그(getSmartTags)",
+          "reason": "본문의 '공격적인 접근(ultra-aggressive)'이라는 한 경기 관찰 때문에 'Aggressive' 태그가 붙어, 본문이 '다른 경기로 일반화하지 않는다'고 밝힌 것과 어긋나는 일반화가 생깁니다.",
+          "fix": "태그가 붙지 않도록 문장을 다듬거나(예: 원문 인용을 영어로만 남기지 말고 표현 조정), 여러 경기 근거가 있을 때만 플레이 스타일 태그가 나오게 하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-nardi",
+          "url": "https://www.rolandgarros.com/en-us/players/44161-l.nardi",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:49+09:00",
+          "claims": [
+            "페사로, 1.85m, 오른손",
+            "투어 우승 0회, 최고 67위, 현재 239위",
+            "그랜드슬램 기록 2024~2026 전체"
+          ]
+        },
+        {
+          "id": "rg-nardi-iw-2024",
+          "url": "https://www.rolandgarros.com/en-us/article/atp-indian-wells-luca-nardi-novak-djokovic-surprise-victory",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:49+09:00",
+          "claims": [
+            "인디언웰스 2024 32강 6-4 3-6 6-3, 123위 럭키 루저, ultra-aggressive 표현, 마지막 세트 위너 16-2"
+          ]
+        },
+        {
+          "id": "atp-bio-nardi",
+          "url": "https://www.atptour.com/en/players/luca-nardi/n0bg/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:49+09:00",
+          "claims": [
+            "2026년 1월 19일 갱신",
+            "최고 67위(2025년 3월), 2024년 3월 톱100",
+            "챌린저 100-69, 결승 7-4, 포를리-1, 아스타나 첫 투어 승, 앤트워프 2020",
+            "두바이 2025 8강, 신시내티 2025 4회전"
+          ]
+        },
+        {
+          "id": "atp-nardi-2025",
+          "url": "https://www.atptour.com/en/news/nardi-indian-wells-2025-feature",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:49+09:00",
+          "claims": [
+            "2025년 3월 5일 기사, 두바이 8강, 최고 67위"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/marcos-giron",
+      "contentHash": "3ec4814aaf19ecf834c1e0e4144d33fb73a7ee6ae17fadbfef983b0df984fa58",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2014 NCAA 단식 우승(UCLA 2012~2014), 2020 톱100·2022 톱50·2024년 8월 최고 37위가 ATP 바이오와 일치합니다.",
+        "2022 샌디에이고 결승(나카시마에게 4-6 4-6)과 2024 뉴포트 우승(미첼슨 상대, 매치 포인트 세이브)이 ATP 기사로 확인되고, ATP 뉴스 검색에서 다른 투어 결승은 나오지 않았습니다(2026년 결승은 피닉스 챌린저).",
+        "그랜드슬램 표의 대회별 최고 성적과 연도(호주오픈 2025, 롤랑가로스 2021·2023, 윔블던 2026 3회전, US오픈 2020·2021·2025 2회전)가 롤랑가로스 공식 기록표 전체와 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드)",
+          "reason": "프로필 박스는 저장값 backhand 'Two-handed'로 '투핸드'를 보여 주지만, 본문은 공식 페이지에 백핸드 형태가 나오지 않는다고 적고 있고 검토자가 연 롤랑가로스·ATP 바이오에도 표기가 없어 확인되지 않은 값입니다.",
+          "fix": "백핸드를 명시한 공식 자료(그랜드슬램 선수 페이지·ATP 기사·투어 프로필)를 찾아 근거로 달거나, 확인 전까지 본문과 프로필 박스가 서로 어긋나지 않게 정리하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 적어 볼 것'",
+          "reason": "다섯 페이지에 같은 관전 체크리스트가 반복됩니다.",
+          "fix": "이 선수의 실제 경기(뉴포트 결승 매치 포인트 세이브 등)와 연결된 관전 항목을 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026 시즌은 그랜드슬램 결과와 순위만 있고, ATP 뉴스로 확인되는 2026 피닉스 챌린저 결승 같은 최근 흐름이 없습니다.",
+          "fix": "2026 시즌 주요 결과를 공식 기사 근거와 함께 한 줄 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable·FAQ",
+          "reason": "상대 선수 한글 표기가 사이트의 기존 선수 페이지와 다릅니다(알렉스 미컬슨 ↔ '알렉스 미첼슨', 브랜던 나카시마 ↔ '브랜든 나카시마').",
+          "fix": "사이트 기존 표기(알렉스 미첼슨, 브랜든 나카시마)로 통일하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-giron",
+          "url": "https://www.rolandgarros.com/en-us/players/24807-m.giron",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:49+09:00",
+          "claims": [
+            "사우전드오크스, 1.8m, 오른손",
+            "단식 1회 우승, 최고 37위, 현재 96위",
+            "그랜드슬램 기록 2014~2026 전체"
+          ]
+        },
+        {
+          "id": "atp-bio-giron",
+          "url": "https://www.atptour.com/en/players/marcos-giron/gc88/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:49+09:00",
+          "claims": [
+            "UCLA 2012~2014, 2014 NCAA",
+            "2020 톱100, 2022 톱50, 2024년 8월 37위",
+            "2022 샌디에이고 첫 결승(29세), 2024 뉴포트 MP 세이브",
+            "2025 인디언웰스 루드·로마 프리츠 승"
+          ]
+        },
+        {
+          "id": "atp-sd-2022",
+          "url": "https://www.atptour.com/en/news/nakashima-giron-san-diego-2022-final",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:49+09:00",
+          "claims": [
+            "샌디에이고 2022 결승 나카시마 6-4 6-4"
+          ]
+        },
+        {
+          "id": "atp-newport-2024",
+          "url": "https://www.atptour.com/en/news/giron-newport-2024-first-time-winner-spotlight",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:49+09:00",
+          "claims": [
+            "뉴포트 2024 결승 상대 미첼슨, 엉덩이 수술 후 톱100까지 4년"
+          ]
+        },
+        {
+          "id": "atp-phoenix-2026",
+          "url": "https://www.atptour.com/en/news/cap-cana-phoenix-challenger-2026-sf",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:49+09:00",
+          "claims": [
+            "ATP 뉴스 검색: 2026년 결승은 챌린저(피닉스)로 투어 결승 아님"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "reviewer-stated reviewedAt was 2026-12-19T20:30:00+09:00; set to the review file's write time",
+  "checkedAt": "2026-12-19T20:28:49+09:00",
+  "postReviewEdits": []
+}
