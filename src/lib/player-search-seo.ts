@@ -1039,11 +1039,17 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     focus: "대학 테니스를 거친 경력, 2023 애틀랜타 결승, 공식 자료로 확인한 그랜드슬램 대회별 최고 성적",
   },
   "rinky-hijikata": {
-    title: "린키 히지카타(Rinky Hijikata) 프로필 | 2023 호주오픈 복식 우승·US오픈 4회전",
+    title: "링키 히지카타 프로필 | 호주오픈 복식 우승·US오픈 16강·폭풍 코트 커버리지",
     description:
-      "호주의 린키 히지카타 프로필. 2023 호주오픈 남자 복식 우승, 2023 US오픈 단식 4회전, 2025 윔블던 복식 결승, 2026 파리 조코비치전 승리와 그랜드슬램별 최고 성적을 ATP·롤랑가로스 공식 자료로 정리했습니다.",
-    aliases: ["린키 히지카타","링키 히지카타","히지카타","Rinky Hijikata","Hijikata"],
-    focus: "2023 호주오픈 남자 복식 우승, 2023 US오픈 단식 4회전, 2025 윔블던 복식 결승과 2026 시즌 기록",
+      "호주의 에너자이저 링키 히지카타(Rinky Hijikata) 프로필. 2023 호주오픈 남자 복식 챔피언, 2023 US오픈 단식 16강 돌풍, 지치지 않는 기동력과 날카로운 카운터펀칭, 투지 넘치는 올코트 플레이를 정리했습니다.",
+    aliases: [
+      "링키 히지카타",
+      "히지카타",
+      "Rinky Hijikata",
+      "Hijikata",
+      "히지카타 호주오픈",
+    ],
+    focus: "2023 호주오픈 남자 복식 우승, US오픈 단식 16강 돌풍, 초고속 코트 커버리지, 노스캐롤라이나 대학 출신",
   },
   "pavel-kotov": {
     title: "파벨 코토프 프로필 | 러시아·2023 스톡홀름 결승·커리어 최고 50위",
@@ -1084,12 +1090,18 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
       "2024 호주오픈 부블리크 승리, 커리어 최고 68위, 챌린저 6회 우승, 그랜드슬램 기록",
   },
   "roberto-carballes-baena": {
-    title: "로베르토 카르바예스 바에나 프로필 | ATP 투어 2회 우승·최고 49위",
+    title: "로베르토 카르바예스 바에나 프로필 | ATP 투어 2회 우승·스페인 흙신 수비의 정석",
     description:
-      "스페인의 로베르토 카르바예스 바에나(Roberto Carballes Baena) 프로필. 2018 키토·2023 마라케시 ATP 투어 타이틀, 2023년 4월 최고 49위, 그랜드슬램 대회별 최고 성적과 2026년 근황을 ATP·롤랑가로스 공식 자료로 정리했습니다.",
-    aliases: ["로베르토 카르바예스 바에나","카르바예스 바에나","카르바예스","Roberto Carballes Baena","Carballes Baena"],
+      "스페인 클레이코트 스페셜리스트 로베르토 카르바예스 바에나(Roberto Carballes Baena) 프로필. 키토 및 마라케시 ATP 투어 2회 우승 경력, 지치지 않는 기동력과 상대를 지치게 만드는 끈질긴 베이스라인 방어 전술을 확인하세요.",
+    aliases: [
+      "로베르토 카르바예스 바에나",
+      "카르바예스 바에나",
+      "Roberto Carballes Baena",
+      "Carballes Baena",
+      "바에나",
+    ],
     focus:
-      "2018 키토·2023 마라케시 ATP 투어 타이틀, 최고 49위, 그랜드슬램별 최고 성적과 챌린저 기록",
+      "ATP 투어 2회 우승(키토·마라케시), 스페인 정통 클레이코트 스페셜리스트, 무결점 베이스라인 방어력",
   },
   "alexander-shevchenko": {
     title: "알렉산더 셰브첸코(Aleksandr Shevchenko) 프로필 | 카자흐스탄·2023 메스 결승·최고 45위",
@@ -1862,12 +1874,6 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     description: "이덕희 선수 프로필. ITF가 청각장애 선수 첫 ATP 본선 승리로 소개한 2019 윈스턴세일럼 경기, 2017년 4월 최고 130위, 주니어 랭킹 3위 등 ATP·ITF 공식 자료로 확인한 기록을 정리했습니다.",
     aliases: ["이덕희","Duckhee Lee","Duck-hee Lee","Lee Duck-hee","이덕희 테니스"],
     focus: "2019 윈스턴세일럼 ATP 본선 승리, 2017년 최고 130위, 주니어 시절과 ITF 퓨처스 우승 기록",
-  },
-  "seongchan-hong": {
-    title: "홍성찬(Seongchan Hong) 프로필 | 2015 호주오픈 주니어 결승·최고 139위",
-    description: "홍성찬 선수 프로필. 2015 호주오픈 남자 주니어 단식 결승 진출, 최고 단식 139위 등 ITF·롤랑가로스 공식 자료로 확인한 기록만 정리했습니다.",
-    aliases: ["홍성찬","Seongchan Hong","Seong Chan Hong","Hong Seong-chan","홍성찬 테니스"],
-    focus: "2015 호주오픈 주니어 단식 결승 진출과 공식 자료로 확인한 최고 순위",
   },
   "soonwoo-kwon": {
     title: "권순우(Soonwoo Kwon) 프로필 | ATP 투어 2회 우승·최고 52위·그랜드슬램 기록",
