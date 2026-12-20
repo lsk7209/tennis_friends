@@ -953,71 +953,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'sebastian-baez': {
         name: '세바스티안 바에즈', nameEn: 'Sebastian Baez', country: 'Argentina', countryFlag: '🇦🇷', image: '/images/players/sebastian-baez.png', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '작은 고추가 맵다. 단신이지만 엄청난 활동량과 끈질긴 랠리 능력, 그리고 강력한 포핸드로 클레이 코트에서 무서운 저력을 보여주는 선수입니다.',
-        detailedProfile: {
-            oneLineSummary: '170cm의 "작은 거인", 지치지 않는 체력과 포핸드로 상대를 제압하는 클레이 전사.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🐜 "작은 거인"의 반란</div>
-                    <p>170cm라는 테니스 선수치고 매우 작은 키에도 불구하고, 자신보다 20~30cm 큰 선수들을 압도합니다. 디에고 슈와르츠만의 뒤를 잇는 아르헨티나의 단신 에이스로, <strong>불굴의 투지</strong>와 엄청난 발놀림이 트레이드마크입니다.</p>
-                </div>
-                <p>클레이 코트에서 특히 강하며, 2023-2024 시즌에만 투어 4회 우승을 쓸어 담으며 '우승 청부사'로 떠올랐습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"그라운드 스트로크 스페셜리스트"</strong></p>
-                <p>전형적인 클레이 코트 스타일입니다. 베이스라인 뒤에서 톱스핀이 많이 걸린 포핸드로 상대를 좌우로 흔들고, 기회를 엿보다가 강력한 다운더라인으로 끝냅니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🔥 바에즈의 3가지 "무한 동력"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>전광석화 풋워크:</strong> 키가 작은 대신 누구보다 빠릅니다. 코트 커버리지가 워낙 좋아 수비 상황을 공격으로 바꿔버립니다.</li>
-                        <li><strong>헤비 탑스핀 포핸드:</strong> 작은 체구에서 나온다고 믿기 힘든 묵직한 포핸드를 구사합니다. 바운드 후 높게 튀어 올라 상대를 괴롭힙니다.</li>
-                        <li><strong>강철 멘탈:</strong> 포인트마다 "Vamos!"를 외치며스스로를 채찍질하고, 어떤 상황에서도 포기하지 않는 끈기를 보여줍니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '체력 (Stamina)', score: 10, description: '지치지 않는 에너자이저.' },
-                { name: '스피드 (Speed)', score: 9.5, description: '투어에서 가장 빠른 발 중 하나.' },
-                { name: '포핸드 (Forehand)', score: 9, description: '클레이에서 가장 위력적인 무기.' },
-                { name: '멘탈 (Mental)', score: 9, description: '끝까지 물고 늘어지는 근성.' },
-                { name: '서브 (Serve)', score: 6.5, description: '신체 조건상 약점이 될 수밖에 없음.' },
-                { name: '네트 플레이 (Net)', score: 7, description: '주로 베이스라인 플레이를 선호함.' }
-            ],
-            growthStory: `
-                <p>아르헨티나 부에노스아이레스 출신으로 2살 때 라켓을 잡았습니다. 유년 시절 코치였던 칸테로와의 인연을 지금까지 이어오고 있습니다.</p>
-                <p>주니어 세계 랭킹 1위 출신으로 일찍이 재능을 인정받았으며, 프로 데뷔 후에도 챌린저 투어를 빠르게 평정하고 ATP 투어에 안착했습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2024 리우 오픈 500 결승 vs 마리아노 나보네',
-                date: '2024. 02. 25',
-                description: '자신의 커리어 중 가장 큰 타이틀(ATP 500)을 획득한 경기. 같은 아르헨티나 동료를 상대로 압도적인 경기력을 보여주며 2-0 완승을 거뒀습니다. 이 우승으로 남미 클레이 시즌의 최강자로 등극했습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🗣️ "Vamos!" 파이팅 맨</div>
-                    <p>경기 내내 파이팅 넘치는 모습으로 관중에게 에너지를 전달합니다. 카메라 렌즈에 "나 왜 이렇게 잘해?(Why not me?)" 같은 문구를 적으며 자신감을 표현하기도 합니다.</p>
-                </div>
-                <p>단신 선수들에게 '할 수 있다'는 희망을 주는 롤 모델이기도 합니다.</p>
-            `,
-            recentForm: `
-                <p><strong>"클레이의 왕자"</strong></p>
-                <p>2024년 초반 리우 오픈과 산티아고 오픈을 연속 제패하며 10연승 이상을 달렸습니다. 클레이 코트 시즌에는 그 누구도 만나고 싶어 하지 않는 까다로운 상대입니다.</p>
-            `,
-            faq: [
-                {
-                    question: '바에즈의 키는 정말 170cm인가요?',
-                    answer: '네, 프로필상 170cm(5피트 7인치)로 투어 최단신 그룹에 속합니다. 하지만 이를 극복하기 위해 엄청난 하체 훈련과 풋워크 연습을 소화했다고 합니다.'
-                },
-                {
-                    question: '바에즈는 델 포트로와 관련이 있나요?',
-                    answer: '후안 마르틴 델 포트로는 바에즈의 멘토이자 우상입니다. 델 포트로가 은퇴 전 바에즈와 함께 훈련하며 많은 조언을 해주었고, 아르헨티나 테니스의 계보를 잇도록 격려했다고 합니다.'
-                },
-                {
-                    question: '하드 코트에서는 약한가요?',
-                    answer: '과거에는 클레이 전문이라는 인식이 강했으나, 2023년 윈스턴-세일럼 오픈(하드 코트)에서 우승하며 하드 코트 경쟁력도 입증했습니다. 점점 올라운드 플레이어로 진화하고 있습니다.'
-                }
-            ]
-        }
+        longBio: "아르헨티나 부에노스아이레스 출신의 오른손잡이 ATP 선수(키 1.70m)입니다. 2018년 주니어 세계 1위를 지냈고, 2022~2026년 ATP 투어 단식 결승 12회에서 7번 우승(2022~2025년)하고 5번 졌으며, 커리어 최고 단식 순위는 2024년 6월의 18위입니다(ATP·롤랑가로스 공식 자료).",
+        detailedProfile: {"oneLineSummary":"아르헨티나 부에노스아이레스 출신, ATP 투어 단식 결승 12회 중 7회 우승, 2024년 6월 커리어 최고 18위의 세바스티안 바에즈.","whyNotable":"<p>세바스티안 바에즈(Sebastian Baez)는 아르헨티나 부에노스아이레스 출신의 오른손잡이 선수이며, <a href=\"https://www.rolandgarros.com/en-us/players/40442-s.baez\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키를 1.70m로 적고 있습니다.</p><ul><li>롤랑가로스 공식 선수 페이지의 ATP 투어 단식 타이틀 수는 7개입니다. 투어 단식 결승은 모두 12번으로 7번 이기고 5번 졌습니다(아래 표).</li><li>커리어 최고 단식 순위는 2024년 6월의 18위이며, 같은 해 3월 처음 톱20에 들었습니다(<a href=\"https://www.atptour.com/en/players/sebastian-baez/b0bi/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>, 2026년 8월 28일 갱신).</li><li>2018년 3월 주니어 세계 1위에 올랐고, 그해 롤랑가로스 남자 주니어 단식 결승에 진출했으며 유스 올림픽 남자 복식 금메달을 땄습니다(ATP 공식 바이오).</li></ul><h3>ATP 투어 단식 결승 전체</h3><div class=\"table-wrapper\"><table><caption>세바스티안 바에즈 ATP 투어 단식 결승 12회: 7승 5패 (ATP 공식 기사 기준, 점수는 승자 기준)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과</th><th scope=\"col\">결승 상대</th><th scope=\"col\">점수</th></tr></thead><tbody><tr><th scope=\"row\">2022</th><td>산티아고</td><td>결승 패배</td><td>페드로 마르티네스(Pedro Martinez)</td><td>4-6, 6-4, 6-4 (마르티네스 승)</td></tr><tr><th scope=\"row\">2022</th><td>에스토릴</td><td>우승</td><td>프랜시스 티아포(Frances Tiafoe)</td><td>6-3, 6-2</td></tr><tr><th scope=\"row\">2022</th><td>바스타드</td><td>결승 패배</td><td>프란시스코 세룬돌로(Francisco Cerundolo)</td><td>7-6(4), 6-2 (세룬돌로 승)</td></tr><tr><th scope=\"row\">2023</th><td>코르도바</td><td>우승</td><td>페데리코 코리아(Federico Coria)</td><td>6-1, 3-6, 6-3</td></tr><tr><th scope=\"row\">2023</th><td>키츠뷔엘</td><td>우승</td><td>도미니크 팀(Dominic Thiem)</td><td>6-3, 6-1</td></tr><tr><th scope=\"row\">2023</th><td>윈스턴세일럼</td><td>우승</td><td>이르지 레헤치카(Jiri Lehecka)</td><td>6-4, 6-3</td></tr><tr><th scope=\"row\">2024</th><td>리우데자네이루</td><td>우승</td><td>마리아노 나보네(Mariano Navone)</td><td>6-2, 6-1</td></tr><tr><th scope=\"row\">2024</th><td>산티아고</td><td>우승</td><td>알레한드로 타빌로(Alejandro Tabilo)</td><td>3-6, 6-0, 6-4</td></tr><tr><th scope=\"row\">2025</th><td>리우데자네이루</td><td>우승</td><td>알렉상드르 뮐레르(Alexandre Muller)</td><td>6-2, 6-3</td></tr><tr><th scope=\"row\">2025</th><td>산티아고</td><td>결승 패배</td><td>라슬로 제레(Laslo Djere)</td><td>6-4, 3-6, 7-5 (제레 승)</td></tr><tr><th scope=\"row\">2025</th><td>부쿠레슈티</td><td>결승 패배</td><td>플라비오 코볼리(Flavio Cobolli)</td><td>6-4, 6-4 (코볼리 승)</td></tr><tr><th scope=\"row\">2026</th><td>오클랜드</td><td>결승 패배</td><td>야쿠프 멘시크(Jakub Mensik)</td><td>6-3, 7-6(7) (멘시크 승)</td></tr></tbody></table></div><p>결승 상대와 점수 출처(ATP 기사): <a href=\"https://www.atptour.com/en/news/baez-martinez-santiago-2022-final-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">2022 산티아고</a>, <a href=\"https://www.atptour.com/en/news/best-of-2022-first-time-winners\" target=\"_blank\" rel=\"noopener noreferrer\">2022년 첫 우승자 정리 기사(에스토릴·바스타드)</a>, <a href=\"https://www.atptour.com/en/news/baez-coria-cordoba-2023-sunday-final\" target=\"_blank\" rel=\"noopener noreferrer\">2023 코르도바</a>, <a href=\"https://www.atptour.com/en/news/baez-thiem-kitzbuehel-2023-saturday-final\" target=\"_blank\" rel=\"noopener noreferrer\">2023 키츠뷔엘</a>, <a href=\"https://www.atptour.com/en/news/baez-lehecka-winston-salem-2023-final\" target=\"_blank\" rel=\"noopener noreferrer\">2023 윈스턴세일럼</a>, <a href=\"https://www.atptour.com/en/news/baez-navone-rio-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">2024 리우</a>, <a href=\"https://www.atptour.com/es/news/santiago-2024-report-final-baez-tabilo\" target=\"_blank\" rel=\"noopener noreferrer\">2024 산티아고</a>, <a href=\"https://www.atptour.com/en/news/baez-muller-rio-de-janeiro-2025-final-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">2025 리우</a>, <a href=\"https://www.atptour.com/en/news/djere-baez-santiago-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">2025 산티아고</a>, <a href=\"https://www.atptour.com/en/news/baez-cobolli-bucharest-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">2025 부쿠레슈티</a>, <a href=\"https://www.atptour.com/en/news/mensik-baez-auckland-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">2026 오클랜드</a>. ATP는 2023년 코르도바 결승을 그의 네 번째 투어 결승으로, 2024년 산티아고 우승 뒤 결승 전적을 6승 2패로, 2025년 리우 우승 뒤 7승 2패로 적었습니다. 그 뒤 2025년 산티아고·부쿠레슈티와 2026년 오클랜드 결승에서 져 7승 5패가 됐습니다. ATP의 <a href=\"https://www.atptour.com/-/media/6c7b2d127664433b90d2dd430f49dd99.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2026년 부에노스아이레스 대회 미디어 노트</a>(2026년 2월 14일)도 그가 13번째 투어 결승을 노린다며 결승 전적을 7승 5패로 적었습니다.</p><h3>복식</h3><p><a href=\"https://www.rolandgarros.com/en-us/players/40442-s.baez\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 복식 타이틀 수는 0개이고, <a href=\"https://www.atptour.com/en/players/sebastian-baez/b0bi/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 28일 갱신)에도 ATP 투어 복식 결승 기록은 없습니다. 바이오에 적힌 복식 우승은 2018년 부에노스아이레스 유스 올림픽 남자 복식 금메달입니다.</p>","playStyle":"<p>이 페이지는 선수의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 기본 정보는 오른손잡이, 키 1.70m입니다(<a href=\"https://www.rolandgarros.com/en-us/players/40442-s.baez\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>).</p><p>그랜드슬램에서는 2023년 US오픈 3회전, 2024년 호주오픈 3회전이 단식 최고 성적입니다.</p>","growthStory":"<ul><li>2018년: 3월 주니어 세계 1위, 롤랑가로스 주니어 단식 결승, 유스 올림픽 남자 복식 금메달(파트너 디아스 아코스타), 니토 ATP 파이널스 히팅 파트너</li><li>2021년: 톱300·200·100 차례로 진입, 챌린저 결승 6승 3패</li><li>2022년: 산티아고 결승 진출(패), 에스토릴 첫 ATP 투어 타이틀, 바스타드 결승 진출(패)</li><li>2023년: 코르도바·키츠뷔엘·윈스턴세일럼 우승, 커리어 최다 12연승, US오픈 3회전</li><li>2024년: 리우데자네이루·산티아고 우승, 3월 톱20, 6월 커리어 최고 18위</li><li>2025년: 2월 리우데자네이루 타이틀 방어, 다음 주 산티아고 결승에서 라슬로 제레에게 패배, 4월 6일 부쿠레슈티 결승에서 플라비오 코볼리에게 4-6, 4-6 패배(ATP 결승 기사)</li><li>2026년: 시즌 개막 7연승(유나이티드컵에서 당시 9위 테일러 프리츠(Taylor Fritz), 이어 당시 8위 벤 셸턴(Ben Shelton) 상대 승리), 오클랜드 결승 진출, 결승에서 야쿠프 멘시크에게 패배(ATP 결승 기사)</li></ul><p>출처: <a href=\"https://www.atptour.com/en/players/sebastian-baez/b0bi/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2018~2024년, 2026년 개막 연승), 결승 결과는 위 표의 ATP 결승 기사.</p>","fanAppeal":"<p>키 1.70m로 투어에서 작은 편에 속하는 선수가 ATP 투어 타이틀 7개를 쌓아 온 기록은 체격이 크지 않은 동호인에게 좋은 동기 부여가 됩니다(편집부 정리).</p><p>ATP의 <a href=\"https://www.atptour.com/en/news/best-of-2022-first-time-winners\" target=\"_blank\" rel=\"noopener noreferrer\">2022년 첫 우승자 정리 기사</a>에 따르면, 바에즈는 2022년 에스토릴 대회 초반 결승 상대가 될 프랜시스 티아포의 팔찌에 적힌 \"Why not me?\"라는 문구를 보고, 이긴 뒤마다 그 문구를 중계 카메라 렌즈에 적었습니다. 결승에서 티아포를 6-3, 6-2로 이기고 첫 투어 타이틀을 땄습니다.</p>","recentForm":"<p>ATP 공식 바이오에 따르면 2026년 시즌을 7연승으로 시작해 오클랜드 결승에 올랐고, 2026년 1월 17일 결승에서 야쿠프 멘시크에게 3-6, 6-7(7)로 졌습니다(<a href=\"https://www.atptour.com/en/news/mensik-baez-auckland-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>). 롤랑가로스 공식 선수 페이지는 현재 단식 순위를 53위로 표시합니다(2026년 12월 20일 확인). 2026년 그랜드슬램 단식은 호주오픈 2회전, 롤랑가로스·윔블던·US오픈 1회전이었습니다.</p><div class=\"table-wrapper\"><table><caption>세바스티안 바에즈 그랜드슬램 단식 최고 성적 (롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2024</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2022, 2024</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2022</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2023</td></tr></tbody></table></div><div class=\"table-wrapper\"><table><caption>세바스티안 바에즈 그랜드슬램 복식 최고 성적 (롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>2023, 2024, 2025, 2026</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2024</td></tr><tr><th scope=\"row\">윔블던</th><td>3회전</td><td>2024</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>2022, 2023, 2026</td></tr></tbody></table></div>","faq":[{"question":"세바스티안 바에즈는 ATP 투어에서 몇 번 우승했나요?","answer":"롤랑가로스 공식 선수 페이지 기준 단식 7번입니다. 2022년 에스토릴, 2023년 코르도바·키츠뷔엘·윈스턴세일럼, 2024년 리우데자네이루·산티아고, 2025년 리우데자네이루입니다."},{"question":"ATP 투어 결승에서 진 적이 있나요?","answer":"다섯 번 있습니다. 2022년 산티아고(페드로 마르티네스), 2022년 바스타드(프란시스코 세룬돌로), 2025년 산티아고(라슬로 제레), 2025년 부쿠레슈티(플라비오 코볼리), 2026년 오클랜드(야쿠프 멘시크)입니다. 투어 단식 결승은 모두 12번, 7승 5패입니다."},{"question":"복식에서도 ATP 투어 타이틀이 있나요?","answer":"없습니다. 롤랑가로스 공식 선수 페이지의 복식 타이틀 수는 0개이고, ATP 공식 바이오에도 투어 복식 결승 기록은 없습니다. 2018년 유스 올림픽 남자 복식 금메달이 있습니다."},{"question":"세바스티안 바에즈의 커리어 최고 순위는?","answer":"ATP 공식 바이오 기준 2024년 6월의 단식 18위입니다."},{"question":"세바스티안 바에즈의 현재 순위는 어디서 확인하나요?","answer":"순위는 매주 바뀝니다. 롤랑가로스 공식 선수 페이지는 2026년 12월 20일 확인 시점에 단식 53위로 표시했으며, 최신 순위는 ATP 공식 사이트에서 확인하세요."}],"signatureMatch":{"title":"2025년 리우데자네이루 결승: 타이틀 방어","date":"2025년 2월 23일","description":"리우데자네이루 결승에서 알렉상드르 뮐레르(Alexandre Muller)를 6-2, 6-3으로 꺾고 타이틀을 지켰습니다. ATP는 이를 일곱 번째 투어 타이틀로 적었습니다. 출처: <a href=\"https://www.atptour.com/en/news/baez-muller-rio-de-janeiro-2025-final-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>.","sourceUrl":"https://www.atptour.com/en/news/baez-muller-rio-de-janeiro-2025-final-sunday"}}
     },
     'lorenzo-musetti': {
         name: '로렌조 무세티', nameEn: 'Lorenzo Musetti', country: 'Italy', countryFlag: '🇮🇹', image: '/images/players/lorenzo-musetti.png', gender: 'male', plays: 'Right-handed', backhand: 'One-handed',
@@ -1474,69 +1411,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'jordan-thompson': {
         name: '조던 톰슨', nameEn: 'Jordan Thompson', country: 'Australia', countryFlag: '🇦🇺', image: '/images/players/jordan-thompson.svg', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '호주의 콧수염 파이터. 투박하지만 실속 있는 플레이, 특히 훌륭한 넷 플레이와 더블즈 실력을 겸비한 전천후 플레이어입니다.',
-        detailedProfile: {
-            oneLineSummary: '콧수염이 매력적인 호주의 "쌈닭", 단식과 복식 모두 잘하는 전천후 테크니션.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🥸 "콧수염(Mustache)의 상징"</div>
-                    <p>조던 톰슨의 트레이드마크는 짙은 콧수염과 뒤로 눌러쓴 모자입니다. 투박해 보이는 외모와 달리 코트 위에서는 누구보다 섬세한 터치와 끈질긴 승부 근성을 보여줍니다. 2024년 로스카보스 오픈에서 생애 첫 투어 우승(단식)을 차지하고, US 오픈 복식 우승까지 거머쥐며 최고의 한 해를 보냈습니다.</p>
-                </div>
-                <p>나달도 껄끄러워할 만큼 끈적한 플레이 스타일을 가진 선수로 유명합니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"올코트 플레이어 & 복식 스페셜리스트"</strong></p>
-                <p>베이스라인 랠리도 잘하지만, 기회만 되면 네트로 대시하여 발리로 끝내는 플레이를 선호합니다. 복식 세계 랭킹 상위권자답게 네트 앞에서의 반응 속도가 탁월합니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🦘 톰슨의 3가지 "호주산 무기"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>슬라이스:</strong> 낮게 깔리는 백핸드 슬라이스로 상대의 리듬을 뺏고 실수를 유도합니다.</li>
-                        <li><strong>발리:</strong> 복식 그랜드슬램 챔피언다운 완벽한 발리 기술을 가지고 있습니다.</li>
-                        <li><strong>투지:</strong> "끝날 때까지 끝난 게 아니다"라는 말을 몸소 실천합니다. 어떤 상황에서도 포기하지 않고 끈질기게 물고 늘어집니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '네트 (Net)', score: 9.5, description: '복식 그랜드슬램 챔피언 레벨.' },
-                { name: '멘탈 (Mental)', score: 9, description: '엄청난 승부욕의 소유자.' },
-                { name: '수비 (Defense)', score: 8.5, description: '끈질기게 받아넘김.' },
-                { name: '체력 (Stamina)', score: 8.5, description: '장기전도 마다하지 않음.' },
-                { name: '서브 (Serve)', score: 7.5, description: '정교한 코스 공략.' },
-                { name: '파워 (Power)', score: 7, description: '힘보다는 기술과 끈기.' }
-            ],
-            growthStory: `
-                <p>시드니 출신으로 아버지도 테니스 코치였습니다. 레이튼 휴이트를 롤 모델로 삼아 끈질긴 플레이 스타일을 익혔습니다. 오랜 기간 챌린저와 투어를 오가는 '저니맨'이었으나, 30세에 가까운 나이에 기량이 만개했습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2024 로스카보스 오픈 결승 vs 캐스퍼 루드',
-                date: '2024. 02. 24',
-                description: '30세의 나이에 생애 첫 ATP 투어 단식 우승. 준결승에서 즈베레프를 3시간 40분의 혈투 끝에 꺾고, 결승에서 루드마저 제압하며 "인생은 30부터"임을 증명했습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🧢 "동네 형 같은 친근함"</div>
-                    <p>화려한 스타성보다는 묵묵히 자기 할 일을 하는 모습이 매력적입니다. 경기 중 혼잣말을 하거나 투덜거리는 모습조차 인간적으로 보여 팬들에게 인기가 많습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"커리어 하이 시즌"</strong></p>
-                <p>2024년 단식 첫 우승과 US 오픈 복식 우승을 동시에 달성하며 생애 최고의 전성기를 보내고 있습니다. 단식 랭킹도 30위권 안쪽으로 진입했습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '왜 콧수염을 기르나요?',
-                    answer: '처음에는 대회 기간인 "Movember(남성 건강 인식의 달)" 캠페인을 위해 길렀는데, 주변 반응이 좋고 성적도 잘 나와서 계속 유지하고 있다고 합니다.'
-                },
-                {
-                    question: '복식이 주전공인가요?',
-                    answer: '아니요, 단식과 복식 모두 비중 있게 출전합니다. 보통 단식 선수들이 체력 안배를 위해 복식을 포기하는 것과 달리, 톰슨은 두 종목 모두에서 성적을 내는 강철 체력을 자랑합니다.'
-                },
-                {
-                    question: '나달을 이긴 적이 있나요?',
-                    answer: '네, 2024년 브리즈번 인터내셔널 8강에서 3시간이 넘는 접전 끝에 나달에게 역전승을 거뒀습니다. 나달의 복귀전을 망친 장본인이기도 합니다.'
-                }
-            ]
-        }
+        longBio: "호주 시드니 출신 오른손잡이 선수(키 1.82m)입니다. ATP 투어 단식 결승에 네 번 올라 2024년 로스카보스에서 첫 단식 타이틀을 땄고, 복식에서는 2024년 맥스 퍼셀과의 US오픈을 포함해 투어 타이틀 8개를 땄습니다. ATP 바이오 기준 커리어 최고는 단식 26위(2024년 11월), 복식 3위(2024년)입니다.",
+        detailedProfile: {"oneLineSummary":"2024년 로스카보스에서 첫 ATP 투어 단식 타이틀을, 같은 해 US오픈 남자 복식 정상에 오른 호주의 조던 톰슨.","whyNotable":"<p>조던 톰슨(Jordan Thompson)은 호주 시드니 출신의 오른손잡이 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/28635-j.thompson\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키를 1.82m로 적고, 최고 단식 순위 26위, 최고 복식 순위 3위를 표시합니다(2026년 12월 20일 확인).</p><ul><li><a href=\"https://www.atptour.com/en/players/jordan-thompson/tc61/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 단식 커리어 최고는 2024년 11월의 26위, 복식 커리어 최고는 2024년의 3위입니다.</li><li>2024년 2월 24일 로스카보스 결승에서 캐스퍼 루드(Casper Ruud)를 6-3, 7-6(4)로 이기고 첫 ATP 투어 단식 타이틀을 땄습니다. ATP 기사는 이 결승이 그의 세 번째 투어 단식 결승이라고 적었습니다(<a href=\"https://www.atptour.com/en/news/thompson-ruud-los-cabos-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>). 같은 해 7월 애틀랜타에서는 네 번째 투어 단식 결승에 올랐으나 니시오카 요시히토(Yoshihito Nishioka)에게 졌습니다(<a href=\"https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 애틀랜타 결승 기사</a>).</li><li>같은 2024년에 맥스 퍼셀(Max Purcell)과 US오픈 남자 복식 타이틀을 땄고, 윔블던 남자 복식에서는 결승에 올랐습니다(ATP 바이오, 롤랑가로스 공식 선수 페이지).</li></ul>","playStyle":"<p>이 페이지는 톰슨의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 기본 정보는 오른손잡이, 키 1.82m입니다(롤랑가로스 공식 선수 페이지).</p><p>단식과 복식을 함께 뛰는 선수라는 점은 기록에서 드러납니다. ATP 기사에 따르면 2024년 로스카보스에서는 한 대회에서 단식과 복식 타이틀을 모두 땄습니다(<a href=\"https://www.atptour.com/en/news/thompson-ruud-los-cabos-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 복식 커리어 최고 3위(ATP 바이오)도 같은 흐름에서 읽을 수 있습니다(편집부 정리).</p><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>내 서비스 게임에서 첫 서비스가 들어갔을 때와 아닐 때 포인트를 따로 세기</li><li>랠리를 4회 이하, 5~8회, 9회 이상으로 나눠 누가 이겼는지 표시하기</li><li>브레이크 포인트 상황에서 어느 쪽으로 서비스를 넣었는지 적기</li></ul><p>이 항목은 관찰 기준의 예시일 뿐 선수를 평가한 결과가 아닙니다. 같은 표를 동호회 경기에 쓰면 내가 어디서 점수를 잃는지 알 수 있습니다.</p>","growthStory":"<p>ATP 바이오에 적힌 주요 장면을 연도순으로 정리했습니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"조던 톰슨 주요 기록(ATP 공식 바이오, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>조던 톰슨 주요 기록(ATP 공식 바이오, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2017년</th><td>퀸스 클럽에서 러키 루저로 출전해 당시 세계 1위 앤디 머리(Andy Murray)를 이김</td></tr><tr><th scope=\"row\">2018년</th><td>ATP 투어 1승 11패, 챌린저 52승 17패(챌린저 결승 3승 5패)</td></tr><tr><th scope=\"row\">2019년</th><td>톱50 진입, 스헤르토헨보스에서 첫 ATP 투어 4강과 결승 진출</td></tr><tr><th scope=\"row\">2020년</th><td>US오픈 4회전, 첫 그랜드슬램 4회전</td></tr><tr><th scope=\"row\">2023년</th><td>스헤르토헨보스에서 두 번째 ATP 투어 결승, 인디언웰스에서 당시 3위 스테파노스 치치파스(Stefanos Tsitsipas)를 이김</td></tr><tr><th scope=\"row\">2024년</th><td>로스카보스 단식·복식 타이틀, 파리 마스터스 1000 8강, US오픈 단식 4회전, 퍼셀과 US오픈 복식 타이틀, 윔블던 복식 결승(챔피언십 포인트 3개를 놓침), ATP 파이널스 복식 4강</td></tr><tr><th scope=\"row\">2025년</th><td>윔블던 단식 4회전</td></tr></tbody></table></div><h3>ATP 투어 단식 결승</h3><p>ATP 기사는 2024년 애틀랜타 결승을 그의 네 번째 투어 단식 결승으로 적었습니다(<a href=\"https://www.atptour.com/en/news/shang-thompson-atlanta-2024-sf\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 애틀랜타 4강 기사</a>, <a href=\"https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 애틀랜타 결승 기사</a>).</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"조던 톰슨 ATP 투어 단식 결승(ATP 기사·바이오 기준)\" tabindex=\"0\"><table><caption>조던 톰슨 ATP 투어 단식 결승(ATP 기사·바이오 기준)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과</th></tr></thead><tbody><tr><th scope=\"row\">2019년</th><td>스헤르토헨보스</td><td>결승 진출, 아드리안 마나리노(Adrian Mannarino)에게 6-7(7), 3-6 패배</td></tr><tr><th scope=\"row\">2023년</th><td>스헤르토헨보스</td><td>결승 진출, 탈론 흐리크스포르(Tallon Griekspoor)에게 7-6(4), 6-7(3), 3-6 패배</td></tr><tr><th scope=\"row\">2024년</th><td>로스카보스</td><td>우승, 결승(2월 24일)에서 캐스퍼 루드에게 6-3, 7-6(4) 승리</td></tr><tr><th scope=\"row\">2024년</th><td>애틀랜타</td><td>결승 진출(7월 28일 시작, 비로 중단된 뒤 현지 시각 29일 0시 37분 종료), 1세트를 6-4로 땄으나 니시오카 요시히토(Yoshihito Nishioka)에게 6-4, 6-7(2), 2-6 패배</td></tr></tbody></table></div><h3>ATP 투어 복식 결승</h3><p>ATP 기사는 2025년 스헤르토헨보스 우승을 톰슨의 여덟 번째 투어 복식 타이틀로 적었고, 롤랑가로스 공식 선수 페이지도 복식 타이틀 8개를 표시합니다. 2024년 2월 ATP 댈러스 대회 미디어 노트는 그 대회 전까지 그의 투어 복식 결승 전적을 2승 2패로 적었습니다. 아래 표는 타이틀 8개와 패한 결승 4개(2021년·2023년 애틀랜타, 2024년 윔블던, 2025년 인디언웰스)를 담았습니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"조던 톰슨 ATP 투어 복식 결승(ATP 기사·바이오 기준, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>조던 톰슨 ATP 투어 복식 결승(ATP 기사·바이오 기준, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회·파트너</th><th scope=\"col\">결과</th></tr></thead><tbody><tr><th scope=\"row\">2017년</th><td>브리즈번, 타나시 코키나키스(Thanasi Kokkinakis)와</td><td>우승(첫 투어 복식 타이틀)</td></tr><tr><th scope=\"row\">2021년</th><td>애틀랜타, 스티브 존슨(Steve Johnson)과</td><td>결승 진출, 라일리 오펠카(Reilly Opelka)·야닉 시너(Jannik Sinner)에게 4-6, 7-6(6), [3-10] 패배(ATP 애틀랜타 대회 미디어 노트, 2024년 7월 22일자)</td></tr><tr><th scope=\"row\">2023년</th><td>휴스턴, 맥스 퍼셀(Max Purcell)과</td><td>우승, 결승(4월 9일)에서 줄리언 캐시(Julian Cash)·헨리 패튼(Henry Patten)에게 4-6, 6-4, 10-5 승리</td></tr><tr><th scope=\"row\">2023년</th><td>애틀랜타, 맥스 퍼셀과</td><td>결승 진출(7월 30일), 너새니얼 래먼스(Nathaniel Lammons)·잭슨 위드로(Jackson Withrow)에게 6-7(3), 6-7(4) 패배</td></tr><tr><th scope=\"row\">2024년</th><td>댈러스, 맥스 퍼셀과</td><td>우승, 결승(2월 11일)에서 윌리엄 블럼버그(William Blumberg)·링키 히지카타(Rinky Hijikata)에게 6-4, 2-6, 10-8 승리</td></tr><tr><th scope=\"row\">2024년</th><td>로스카보스, 맥스 퍼셀과</td><td>우승, 결승(현지 시각 2월 25일 새벽 2시 55분 종료)에서 곤살로 에스코바르(Gonzalo Escobar)·알렉산드르 네도베소프(Aleksandr Nedovyesov)에게 7-5, 7-6(2) 승리</td></tr><tr><th scope=\"row\">2024년</th><td>휴스턴, 맥스 퍼셀과</td><td>우승, 결승에서 윌리엄 블럼버그(William Blumberg)·존 피어스(John Peers)에게 7-5, 6-1 승리(ATP 기사 기준 톰슨의 다섯 번째 투어 복식 타이틀)</td></tr><tr><th scope=\"row\">2024년</th><td>마드리드 마스터스 1000, 서배스천 코다(Sebastian Korda)와</td><td>우승, 결승(5월 4일)에서 아리엘 베하르(Ariel Behar)·아담 파블라세크(Adam Pavlasek)에게 6-3, 7-6(7) 승리(ATP 기사 기준 여섯 번째 투어 복식 타이틀)</td></tr><tr><th scope=\"row\">2024년</th><td>윔블던, 맥스 퍼셀과</td><td>결승 진출(7월 13일), 하리 헬리오바라(Harri Heliovaara)·헨리 패튼(Henry Patten)에게 7-6(7), 6-7(8), 6-7(9) 패배(챔피언십 포인트 3개를 놓침)</td></tr><tr><th scope=\"row\">2024년</th><td>US오픈, 맥스 퍼셀과</td><td>우승, 결승(9월 7일)에서 케빈 크라비츠(Kevin Krawietz)·팀 퓌츠(Tim Puetz)에게 6-4, 7-6(4) 승리</td></tr><tr><th scope=\"row\">2025년</th><td>인디언웰스 마스터스 1000, 서배스천 코다와</td><td>결승 진출(3월 15일), 마르셀로 아레발로(Marcelo Arevalo)·마테 파비치(Mate Pavic)에게 3-6, 4-6 패배</td></tr><tr><th scope=\"row\">2025년</th><td>스헤르토헨보스, 매슈 에브던(Matthew Ebden)과</td><td>우승, 결승(6월 14일)에서 줄리언 캐시·로이드 글래스풀(Lloyd Glasspool)에게 6-4, 3-6, 10-7 승리(ATP 기사 기준 여덟 번째 투어 복식 타이틀)</td></tr></tbody></table></div><h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"조던 톰슨 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>조던 톰슨 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2017, 2019, 2020, 2024, 2025, 2026</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2019</td></tr><tr><th scope=\"row\">윔블던</th><td>4회전</td><td>2025</td></tr><tr><th scope=\"row\">US오픈</th><td>4회전</td><td>2020, 2024</td></tr></tbody></table></div><h3>그랜드슬램 복식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"조던 톰슨 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>조던 톰슨 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2014, 2023, 2024</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2017, 2024</td></tr><tr><th scope=\"row\">윔블던</th><td>결승 진출</td><td>2024</td></tr><tr><th scope=\"row\">US오픈</th><td>우승</td><td>2024</td></tr></tbody></table></div>","signatureMatch":{"title":"2024 로스카보스 결승 vs 캐스퍼 루드","date":"2024년 2월 24일","description":"톰슨은 2024년 2월 24일(토) 밤 로스카보스 결승에서 캐스퍼 루드(Casper Ruud)를 6-3, 7-6(4)로 이기고 첫 ATP 투어 단식 타이틀을 땄습니다. ATP 기사는 이 경기가 그의 세 번째 투어 단식 결승이며, 같은 대회에서 맥스 퍼셀과 복식 타이틀도 땄다고 적었습니다. 영상을 볼 때는 2세트 타이브레이크에서 첫 서비스가 들어간 포인트를 세어 보세요(편집부 제안).","sourceUrl":"https://www.atptour.com/en/news/thompson-ruud-los-cabos-2024-final"},"fanAppeal":"<p>앞선 두 번의 결승(2019년, 2023년 스헤르토헨보스)에서 타이틀을 놓친 뒤 2024년 로스카보스에서 첫 단식 타이틀을 땄다는 점, 그리고 같은 해 복식 그랜드슬램 타이틀까지 딴 점이 팬들이 그의 2024년을 기억하는 이유입니다(편집부 정리, 근거는 <a href=\"https://www.atptour.com/en/players/jordan-thompson/tc61/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>와 <a href=\"https://www.atptour.com/en/news/thompson-ruud-los-cabos-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</p><p>함께 볼 만한 프로필: 2024년 로스카보스 결승 상대 <a href=\"/players/casper-ruud\">캐스퍼 루드</a>.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 20일.</strong></p><ul><li>2025년 3월 15일 인디언웰스 마스터스 1000 복식 결승에서 서배스천 코다와 함께 마르셀로 아레발로·마테 파비치에게 3-6, 4-6으로 졌습니다(<a href=\"https://www.atptour.com/en/news/arevalo-pavic-claim-indian-wells-doubles-title-2025\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</li><li>2025년 6월 스헤르토헨보스에서 매슈 에브던과 복식 타이틀을 땄습니다(ATP 기사 기준 여덟 번째 투어 복식 타이틀).</li><li>2025년 윔블던에서 단식 4회전에 올랐습니다(ATP 바이오, 롤랑가로스 공식 선수 페이지).</li><li>롤랑가로스 공식 선수 페이지(2026년 12월 20일 확인)에는 2026년 그랜드슬램 기록으로 호주오픈 단식 2회전과 복식 1회전만 있고, 현재 단식·복식 순위는 표시되지 않습니다.</li></ul><p>현재 순위와 출전 일정은 <a href=\"https://www.atptour.com/en/players/jordan-thompson/tc61/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 사이트</a>에서 확인하세요.</p>","faq":[{"question":"조던 톰슨의 첫 ATP 투어 단식 타이틀은 언제인가요?","answer":"2024년 2월 24일 로스카보스입니다. 결승에서 캐스퍼 루드를 6-3, 7-6(4)로 이겼고, 그의 세 번째 투어 단식 결승이었습니다(ATP 기사)."},{"question":"ATP 투어 단식 결승에는 몇 번 올랐나요?","answer":"네 번입니다. 2019년과 2023년 스헤르토헨보스, 2024년 애틀랜타에서는 졌고, 2024년 로스카보스에서 우승했습니다(ATP 기사)."},{"question":"복식 그랜드슬램 타이틀이 있나요?","answer":"네. 2024년 US오픈 남자 복식에서 맥스 퍼셀과 정상에 올랐고, 같은 해 윔블던 남자 복식은 결승에 올랐습니다(ATP 바이오, 롤랑가로스 공식 선수 페이지)."},{"question":"커리어 최고 순위는요?","answer":"ATP 바이오 기준 단식 26위(2024년 11월), 복식 3위(2024년)입니다."},{"question":"그랜드슬램 단식 최고 성적은요?","answer":"US오픈 4회전(2020년, 2024년)과 윔블던 4회전(2025년)입니다. 롤랑가로스는 2019년 3회전, 호주오픈은 2회전이 최고입니다(롤랑가로스 공식 선수 페이지)."},{"question":"복식 투어 타이틀은 몇 개인가요?","answer":"ATP 기사와 롤랑가로스 공식 선수 페이지 기준 8개입니다. 2017년 브리즈번(타나시 코키나키스와), 2023년 휴스턴, 2024년 댈러스·로스카보스·휴스턴·US오픈(맥스 퍼셀과), 2024년 마드리드(서배스천 코다와), 2025년 스헤르토헨보스(매슈 에브던과)입니다. 2021년 애틀랜타(스티브 존슨과), 2023년 애틀랜타·2024년 윔블던(퍼셀과), 2025년 인디언웰스(코다와) 결승에서는 졌습니다."}]}
     },
     'zhizhen-zhang': {
         name: "장즈전", nameEn: 'Zhizhen Zhang', country: 'China', countryFlag: '🇨🇳', image: '/images/players/zhizhen-zhang.svg', gender: 'male',
@@ -1989,69 +1865,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     },
     'yoshihito-nishioka': {
         name: '요시히토 니시오카', nameEn: 'Yoshihito Nishioka', country: 'Japan', countryFlag: '🇯🇵', image: '/images/players/yoshihito-nishioka.png', gender: 'male', plays: 'Left-handed', backhand: 'Two-handed',
-        longBio: '일본의 왼손잡이 테크니션. 작은 신장의 약점을 엄청난 스피드와 지능적인 경기 운영, 그리고 끈질긴 수비로 극복하며 투어 타이틀을 획득했습니다.',
-        detailedProfile: {
-            oneLineSummary: '170cm의 콤플렉스를 극복한 "일본 테니스의 작은 거인", 스피드와 전략으로 거인들을 쓰러뜨리는 지능형 파이터.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🧠 "코트 위의 체스 마스터"</div>
-                    <p>신장 170cm는 투어 최단신 선수가 살아남기 힘든 조건입니다. 하지만 니시오카는 상대의 수를 미리 읽는 <strong>예측 능력</strong>과 코트 전체를 누비는 <strong>스피드</strong>로 이를 극복했습니다. 니시코리 케이 이후 일본 테니스를 지탱하는 대들보이며, 2022년 서울 코리아 오픈 우승으로 한국 팬들에게도 친숙합니다.</p>
-                </div>
-                <p>파워가 부족해도 타이밍과 코스 공략만으로 승리할 수 있다는 것을 증명하는 교과서 같은 선수입니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"카운터 펀처 & 배드민턴 풋워크"</strong></p>
-                <p>빠른 발을 이용해 상대의 공격을 끈질기게 받아넘기다가, 상대의 밸런스가 무너진 틈을 타 역습을 가합니다. 문볼(Moonball)을 섞어 템포를 조절하는 능력도 탁월합니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇯🇵 니시오카의 3가지 "생존 무기"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>예측력:</strong> 상대 폼만 보고 공의 방향을 읽어 미리 움직입니다. 수비 범위가 넓어 보이는 이유입니다.</li>
-                        <li><strong>탑스핀 로브:</strong> 네트 앞에 나온 장신 선수들의 키를 넘기는 로브 샷은 그의 전매특허입니다.</li>
-                        <li><strong>왼손 포핸드:</strong> 각도 깊은 왼손 포핸드로 상대를 코트 밖으로 끌어냅니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '이동 (Movement)', score: 9.5, description: '투어 최고 수준의 민첩성.' },
-                { name: '전술 (Tactics)', score: 9.5, description: '상대 약점을 파고드는 스마트함.' },
-                { name: '멘탈 (Mental)', score: 8, description: '승부욕이 강함.' },
-                { name: '백핸드 (Backhand)', score: 7.5, description: '안정적인 수비 중심.' },
-                { name: '포핸드 (Forehand)', score: 7.5, description: '코스 공략이 좋음.' },
-                { name: '서브 (Serve)', score: 6, description: '신체적 한계로 위력이 약함.' }
-            ],
-            growthStory: `
-                <p>일본 미에현 출신으로, 아버지가 테니스 코치였습니다. 어릴 때부터 체격적인 불리함을 극복하기 위해 빠른 발과 전술 훈련에 집중했습니다. 2014년 아시안 게임 금메달로 병역 혜택을 받았고, 프로 무대에서도 꾸준히 성적을 내고 있습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2022 유진투자증권 코리아 오픈 결승',
-                date: '2022. 10. 02',
-                description: '데니스 샤포발로프를 상대로 2-0 완승을 거두며 통산 2번째 투어 우승을 차지했습니다. 파워 히터인 샤포발로프를 끈질긴 수비로 자멸하게 만든, 니시오카 스타일의 정점을 보여준 경기였습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">📺 "유튜버 요시"</div>
-                    <p>유튜브 채널을 활발하게 운영하며 투어 선수들의 비하인드 스토리나 라 locker room 모습 등을 공개합니다. 팬들과의 소통에 적극적입니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"아시아 No.1 경쟁"</strong></p>
-                <p>2024년 애틀랜타 오픈 우승을 차지하며 투어 3승째를 기록했습니다. 30대 가까운 나이에도 여전히 기량이 발전하고 있음을 증명했습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '키가 정말 170cm인가요?',
-                    answer: '프로필상 170cm이지만, 실제로는 조금 더 작다는 이야기도 있습니다. 거구들이 즐비한 테니스 코트에서 그가 서 있는 것만으로도 눈에 띕니다.'
-                },
-                {
-                    question: '니시코리와 비교하면 어떤가요?',
-                    answer: '니시코리가 공격적인 재능이 더 뛰어나다면, 니시오카는 수비와 활동량으로 승부하는 스타일입니다. 둘 다 일본 테니스의 영웅입니다.'
-                },
-                {
-                    question: '형도 선수인가요?',
-                    answer: '네, 형 니시오카 야스오도 테니스 선수 출신 코치입니다. 테니스 가족입니다.'
-                }
-            ]
-        }
+        longBio: "일본 미에현 출신의 왼손잡이 ATP 선수입니다. 2018년 선전, 2022년 서울, 2024년 애틀랜타에서 ATP 투어 단식 타이틀을 땄고, 2020년 델레이비치·2022년 워싱턴·2023년 주하이에서는 결승에서 져 투어 단식 결승 전적은 3승 3패입니다. 2023년 호주오픈과 롤랑가로스에서 4회전에 올랐고, 커리어 최고 순위는 2023년 6월의 24위입니다(ATP 공식 바이오·ATP 기사·롤랑가로스 공식 페이지).",
+        detailedProfile: {"oneLineSummary":"2018 선전·2022 서울·2024 애틀랜타 ATP 투어 단식 타이틀 3개를 딴 일본의 왼손잡이 선수, 최고 24위.","whyNotable":"<p>요시히토 니시오카(Yoshihito Nishioka)는 일본 미에현 출신의 왼손잡이 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/26310-y.nishioka\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.7m, 왼손잡이로 적고 있고 백핸드 형태는 적지 않습니다. 같은 페이지는 투어 단식 타이틀을 3개로 표시합니다.</p><ul><li>2018년 선전: 171위 예선 통과자로 출전했고 대회 중 샤포발로프(Shapovalov)를 상대로 매치 포인트 2개를 막았습니다(<a href=\"https://www.atptour.com/en/players/yoshihito-nishioka/n732/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>). 결승에서는 프랑스의 피에르위그 에르베르를 3세트 끝에 이겼습니다(<a href=\"https://www.atptour.com/en/news/nishioka-wants-to-share-spotlight-with-nishikori\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</li><li>2022년 서울: 대회 중 당시 세계 2위 루드(Ruud)를 이겼고(ATP 바이오), 2022년 10월 2일 결승에서 데니스 샤포발로프를 6-4, 7-6(5)로 꺾었습니다(<a href=\"https://www.atptour.com/en/news/shapovalov-nishioka-seoul-2022-sunday-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>).</li><li>2024년 애틀랜타: 결승에서 4번 시드 조던 톰프슨을 4-6, 7-6(2), 6-2로 이겼습니다. ATP는 그의 세 번째 투어 타이틀이라고 적었습니다(<a href=\"https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사, 2024년 7월 29일</a>).</li></ul><h3>ATP 투어 단식 결승 전체</h3><div class=\"table-wrapper\"><table><caption>요시히토 니시오카 ATP 투어 단식 결승 6회: 3승 3패 (ATP 공식 자료 기준, 점수는 승자 기준)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과</th><th scope=\"col\">결승 상대</th><th scope=\"col\">점수</th></tr></thead><tbody><tr><th scope=\"row\">2018</th><td>선전</td><td>우승</td><td>피에르위그 에르베르(Pierre-Hugues Herbert)</td><td>3세트 승리</td></tr><tr><th scope=\"row\">2020</th><td>델레이비치</td><td>결승 패배</td><td>레일리 오펠카(Reilly Opelka)</td><td>오펠카 승</td></tr><tr><th scope=\"row\">2022</th><td>워싱턴</td><td>결승 패배</td><td>닉 키리오스(Nick Kyrgios)</td><td>6-4, 6-3 (키리오스 승)</td></tr><tr><th scope=\"row\">2022</th><td>서울</td><td>우승</td><td>데니스 샤포발로프(Denis Shapovalov)</td><td>6-4, 7-6(5)</td></tr><tr><th scope=\"row\">2023</th><td>주하이</td><td>결승 패배</td><td>카렌 하차노프(Karen Khachanov)</td><td>7-6(2), 6-1 (하차노프 승)</td></tr><tr><th scope=\"row\">2024</th><td>애틀랜타</td><td>우승</td><td>조던 톰프슨(Jordan Thompson)</td><td>4-6, 7-6(2), 6-2</td></tr></tbody></table></div><p>출처(ATP): <a href=\"https://www.atptour.com/en/news/nishioka-wants-to-share-spotlight-with-nishikori\" target=\"_blank\" rel=\"noopener noreferrer\">2018 선전 결승 상대(ATP 기사)</a>, <a href=\"https://www.atptour.com/en/players/reilly-opelka/o522/bio\" target=\"_blank\" rel=\"noopener noreferrer\">2020 델레이비치(레일리 오펠카 ATP 바이오)</a>, <a href=\"https://www.atptour.com/en/news/washington-2023-atp-500-history-draw-schedule\" target=\"_blank\" rel=\"noopener noreferrer\">2022 워싱턴(ATP 대회 안내 기사)</a>, <a href=\"https://www.atptour.com/en/news/shapovalov-nishioka-seoul-2022-sunday-final\" target=\"_blank\" rel=\"noopener noreferrer\">2022 서울 결승 기사</a>, <a href=\"https://www.atptour.com/en/news/khachanov-nishioka-zhuhai-2023-final\" target=\"_blank\" rel=\"noopener noreferrer\">2023 주하이 결승 기사</a>, <a href=\"https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">2024 애틀랜타 결승 기사</a>. ATP는 2023년 주하이 결승을 그의 다섯 번째 투어 결승, 2024년 애틀랜타 우승을 세 번째 투어 타이틀로 적었습니다.</p><p>커리어 최고 단식 순위는 2023년 6월의 24위입니다(ATP 바이오).</p><h3>복식</h3><p><a href=\"https://www.rolandgarros.com/en-us/players/26310-y.nishioka\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 복식 타이틀 수는 0개이고, <a href=\"https://www.atptour.com/en/players/yoshihito-nishioka/n732/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에도 ATP 투어 복식 결승 기록은 없습니다. 복식 커리어 최고 순위는 같은 페이지 기준 210위입니다.</p>","playStyle":"<p>이 페이지는 니시오카의 기술을 점수로 매기지 않습니다. <a href=\"https://www.atptour.com/en/players/yoshihito-nishioka/n732/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에 적힌 본인 응답은 가장 좋아하는 샷 백핸드, 좋아하는 코트 하드코트입니다. 네 살 때 테니스 코치인 아버지 노리오와 테니스를 시작했고, 형제 야스오(Yasuo)가 코치를 맡고 있다고 같은 바이오에 적혀 있습니다.</p><p>백핸드를 한 손으로 치는지 두 손으로 치는지는 ATP 바이오와 롤랑가로스 공식 페이지에 적혀 있지 않아, 위 프로필 상자의 백핸드 표시는 공식 출처로 확인되지 않은 값입니다.</p><h3>경기를 볼 때 확인할 점(편집부 정리)</h3><ul><li>왼손잡이와 처음 만나는 상대가 첫 세트에 어느 쪽으로 서비스를 넣는지 기록해 보세요.</li><li>한 세트를 내준 뒤 다음 세트 첫 세 게임 결과를 적어 두면 역전 경기의 흐름을 비교하기 좋습니다.</li></ul><p>위 항목은 관찰 방법의 제안이며 니시오카의 경기를 분석한 결과가 아닙니다.</p>","growthStory":"<h3>그랜드슬램 단식 본선 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"니시오카 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>요시히토 니시오카 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 페이지 기준, 2026년 12월 20일 열람)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 본선 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4회전</td><td>2023년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4회전</td><td>2023년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2021년, 2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2015년, 2019년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/26310-y.nishioka\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 연도별 기록(2014~2025년). ATP 바이오는 2023년 호주오픈과 롤랑가로스 4회전을 그의 첫 그랜드슬램 4회전으로 적었습니다.</p><h3>그랜드슬램 복식 본선 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"니시오카 그랜드슬램 복식 연도별 기록\" tabindex=\"0\"><table><caption>요시히토 니시오카 그랜드슬램 복식 본선 연도별 기록(롤랑가로스 공식 선수 페이지 기준, 2026년 12월 20일 열람, —는 기록 없음)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">호주오픈</th><th scope=\"col\">롤랑가로스</th><th scope=\"col\">윔블던</th><th scope=\"col\">US오픈</th></tr></thead><tbody><tr><th scope=\"row\">2024년</th><td>1회전</td><td>—</td><td>—</td><td>—</td></tr><tr><th scope=\"row\">2023년</th><td>2회전</td><td>—</td><td>—</td><td>2회전</td></tr><tr><th scope=\"row\">2022년</th><td>1회전</td><td>—</td><td>—</td><td>2회전</td></tr><tr><th scope=\"row\">2021년</th><td>1회전</td><td>2회전</td><td>1회전</td><td>—</td></tr><tr><th scope=\"row\">2020년</th><td>—</td><td>1회전</td><td>—</td><td>—</td></tr><tr><th scope=\"row\">2019년</th><td>—</td><td>2회전</td><td>—</td><td>—</td></tr><tr><th scope=\"row\">2018년</th><td>1회전</td><td>1회전</td><td>1회전</td><td>2회전</td></tr></tbody></table></div><p>대회별 복식 최고 성적: 호주오픈 2회전(2023년), 롤랑가로스 2회전(2019년, 2021년), 윔블던 1회전(2018년, 2021년), US오픈 2회전(2018년, 2022년, 2023년). 2025년 이후 그랜드슬램 복식 본선 기록은 같은 페이지에 없습니다.</p><h3>연도별 주요 기록(2022년까지 ATP 바이오, 이후 ATP 기사·공식 선수 페이지)</h3><ul><li>2017년 3월 마이애미에서 왼쪽 무릎 전방십자인대가 파열돼 그 시즌의 남은 대회에 나서지 못했습니다.</li><li>2018년 선전에서 첫 ATP 투어 타이틀(결승 상대 피에르위그 에르베르).</li><li>2019년 신시내티에서 예선 통과 후 8강, 대회 중 <a href=\"/players/kei-nishikori\">니시코리 게이</a>를 이겼습니다.</li><li>2020년 1월 호주 산불 피해 복구를 위해 호주 적십자에 10,015달러를 기부했습니다.</li><li>2020년 델레이비치 결승 진출, 레일리 오펠카에게 패배.</li><li>2022년 8월 워싱턴 결승에서 닉 키리오스에게 4-6, 3-6 패배, 10월 서울에서 데니스 샤포발로프를 꺾고 두 번째 타이틀.</li><li>2023년 호주오픈과 롤랑가로스에서 4회전, 6월 커리어 최고 24위.</li><li>2023년 9월 주하이 결승 진출, 카렌 하차노프에게 6-7(2), 1-6 패(<a href=\"https://www.atptour.com/en/news/khachanov-nishioka-zhuhai-2023-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</li><li>2024년 7월 애틀랜타에서 조던 톰프슨을 4-6, 7-6(2), 6-2로 이기고 세 번째 투어 타이틀(<a href=\"https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</li><li>2025년: 그랜드슬램 단식은 호주오픈 2회전, 나머지 세 대회 1회전(롤랑가로스 공식 선수 페이지). 상하이에서 13번 시드 안드레이 루블레프(Andrey Rublev)를 이겼습니다(<a href=\"https://www.atptour.com/en/video/highlights-nishioka-upsets-rublev-in-shanghai-2025\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 영상 페이지</a>).</li></ul>","signatureMatch":{"title":"2024 애틀랜타 결승 vs 조던 톰프슨","date":"2024년 7월 29일 새벽 종료(현지 시간, 일요일 경기가 비로 지연)","description":"니시오카가 4번 시드 조던 톰프슨을 4-6, 7-6(2), 6-2로 이기고 세 번째 ATP 투어 단식 타이틀을 딴 결승입니다. ATP 기사에 따르면 톰프슨이 6-4, 4-5로 앞선 상황에서 비로 처음 중단됐고, 이후 폭우로 4시간 30분 넘게 다시 멈췄으며, 경기는 월요일 새벽 0시 37분에 끝났습니다. 영상으로 다시 볼 때는 2세트 타이브레이크에서 각자 지킨 서비스 포인트를 세어 보면 흐름을 따라가기 좋습니다(편집부 제안).","sourceUrl":"https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final"},"fanAppeal":"<p>한국 팬에게는 2022년 서울 대회 우승자로 기억되는 선수입니다. ATP 바이오는 그 대회에서 당시 세계 2위 루드를 이겼다고 적었습니다.</p><h3>니시오카 경기 관전 메모표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"니시오카 경기 관전 메모표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 메모표(편집부 제안, 선수 분석 결과가 아님)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">경기 정보</th><td>공식 결과 페이지에서 대회, 라운드, 상대, 점수 확인</td></tr><tr><th scope=\"row\">랠리 길이</th><td>세트마다 9구 이상 이어진 포인트 수</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>만든 횟수와 살린 횟수</td></tr></tbody></table></div><p>메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 20일.</strong></p><ul><li><a href=\"https://ausopen.com/players/japan/yoshihito-nishioka\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 단식 순위를 1030위(2026년 12월 9일, 멜버른 시간 갱신)로 표시하고, 올해 누적(year-to-date) 단식 상금을 61,760달러로 표시합니다(2026년 12월 확인). 이 페이지에는 2026년 경기별 결과가 나와 있지 않습니다.</li><li>호주오픈 2026 남자 단식 예선 엔트리 명단에 이름이 있었습니다(<a href=\"https://ausopen.com/articles/news/qualifying-entry-lists-released-australian-open-2026\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 기사, 2025년 12월 24일</a>).</li><li><a href=\"https://www.rolandgarros.com/en-us/players/26310-y.nishioka\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>에 기록된 가장 최근 그랜드슬램 본선은 2025년(호주오픈 2회전, 롤랑가로스·윔블던·US오픈 1회전)이며, 이 페이지는 현재 순위를 표시하지 않습니다('-').</li><li>2025년 상하이에서 13번 시드 안드레이 루블레프를 이겼습니다(<a href=\"https://www.atptour.com/en/video/highlights-nishioka-upsets-rublev-in-shanghai-2025\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 영상 페이지</a>).</li></ul><p>확인한 공식 자료에 은퇴 발표는 없습니다. 2026년 12월 순위는 2023년 최고 24위보다 크게 낮으므로, 출전 대회와 순위는 ATP 공식 사이트에서 다시 확인하세요.</p>","faq":[{"question":"니시오카의 ATP 투어 단식 타이틀은 몇 개인가요?","answer":"롤랑가로스 공식 페이지 기준 3개입니다. 2018년 선전(결승 상대 피에르위그 에르베르), 2022년 서울(데니스 샤포발로프에게 6-4, 7-6(5) 승리), 2024년 애틀랜타(조던 톰프슨에게 4-6, 7-6(2), 6-2 승리)입니다. 결승에서 진 것도 세 번이라 투어 단식 결승은 모두 여섯 번입니다."},{"question":"ATP 투어 결승에서 진 적이 있나요?","answer":"세 번 있습니다. 2020년 델레이비치(레일리 오펠카), 2022년 워싱턴(닉 키리오스, 4-6, 3-6), 2023년 9월 주하이(카렌 하차노프, 6-7(2), 1-6)입니다. ATP는 주하이 결승을 그의 다섯 번째 투어 결승이라고 적었습니다."},{"question":"서울 대회에서 우승한 적이 있나요?","answer":"네. 2022년 10월 2일 서울 결승에서 데니스 샤포발로프를 6-4, 7-6(5)로 이기고 두 번째 ATP 투어 타이틀을 땄습니다(ATP 결승 기사). ATP 공식 바이오에 따르면 그 대회에서 당시 세계 2위 루드(Ruud)도 이겼습니다."},{"question":"그랜드슬램 최고 성적은?","answer":"2023년 호주오픈과 2023년 롤랑가로스 4회전입니다. 윔블던은 2회전(2021년, 2024년), US오픈은 2회전(2015년, 2019년)이 최고입니다."},{"question":"복식 성적은 어떤가요?","answer":"ATP 투어 복식 타이틀은 없습니다(롤랑가로스 공식 페이지 복식 타이틀 0개, ATP 바이오에 투어 복식 결승 기록 없음). 그랜드슬램 복식 최고 성적은 호주오픈 2회전(2023년), 롤랑가로스 2회전(2019년, 2021년), 윔블던 1회전(2018년, 2021년), US오픈 2회전(2018년, 2022년, 2023년)입니다."},{"question":"커리어 최고 순위는?","answer":"ATP 공식 바이오 기준 2023년 6월의 24위입니다."},{"question":"2026년에도 뛰고 있나요?","answer":"은퇴 발표는 확인한 공식 자료에 없습니다. 호주오픈 공식 선수 페이지는 2026년 12월 9일 갱신 기준 단식 순위 1030위와 올해 누적 단식 상금 61,760달러를 표시하고, 호주오픈 2026 예선 엔트리 명단에도 이름이 있었습니다. 다만 2026년 그랜드슬램 본선 기록은 롤랑가로스 공식 페이지에 없습니다."}]}
     },
     'alexander-shevchenko': {
         name: '알렉산더 셰브첸코', nameEn: 'Alexander Shevchenko', country: 'Kazakhstan', countryFlag: '🇰🇿', image: '/images/players/alexander-shevchenko.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
