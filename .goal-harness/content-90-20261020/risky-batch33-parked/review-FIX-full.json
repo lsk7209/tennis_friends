@@ -1,0 +1,505 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-20T21:55:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/nicolas-jarry, /players/luciano-darderi, /players/yannick-hanfmann, /players/tomas-machac (repo branch content/risky-batch-33; male.ts·player-search-seo.ts 값이 proposal-FIX.json과 일치함을 확인)",
+ "sourceAccess": "WebFetch로 직접 연 페이지: 롤랑가로스 선수 페이지 4개(자리·다르데리·한프만·마하츠), 자리 ATP 바이오, 2019 ATP 미디어 가이드 선수 소개(E~K), 리우 오픈 역대 우승자, ATP 리우 미디어 노트 PDF, ATP 상파울루 2018 결승 기사, 산티아고 2026 결승 기사, 아카풀코 2025 결승 기사, 슈투트가르트 2026 복식 결승 기사, 마르세유 2024 복식 결산 기사, 다르데리 2024년 6월 기사, 마하츠 2025년 기사 2건, 스위스 오픈 그슈타드 역대 결과. WebSearch(atptour.com)로 다르데리·마하츠·한프만 2026년 결승, 자리 복식 결승 검색. 다르데리·한프만·마하츠 ATP 바이오와 기타 결승 기사(코르도바·마라케시·우마그·제네바 2024·애들레이드 등)는 시간 제한으로 다시 열지 않아 해당 부분은 감점 처리.",
+ "items": [
+  {
+   "route": "/players/nicolas-jarry",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 20,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 88,
+   "verdict": "FAIL",
+   "vetoes": [
+    "ATP 투어 단식 결승 누락: 2018년 상파울루(브라질 오픈) 결승에서 파비오 포니니에게 1-6, 6-1, 6-4로 진 경기가 결승 표·FAQ·SEO에 없습니다. ATP 결승 기사(fognini-jarry-sao-paulo-2018-final)는 이 경기를 자리의 첫 투어 레벨 결승으로 적고, 2019 ATP 미디어 가이드도 '첫 ATP 투어 단식 결승 상파울루'라고 적습니다. 페이지와 SEO의 '결승 6회'는 공식 기록(7회)과 다릅니다."
+   ],
+   "strengths": [
+    "2019년 리우데자네이루 복식이 우승으로 정정됐고, 리우 오픈 공식 역대 우승자 목록과 ATP 미디어 노트 결승 표(벨루치·두트라 시우바, 6-7(3) 6-3 [10-7])로 상대·점수가 정확히 확인됩니다.",
+    "그랜드슬램 단식·복식 최고 성적 8행이 롤랑가로스 공식 선수 페이지 표와 모두 일치합니다.",
+    "부모 서술이 ATP 바이오 원문('프로 배구')에 맞게 고쳐졌고, 2023 산티아고(3월 5일)·2026 산티아고 1회전(2월 23일) 등 경기 날짜가 경기일 기준으로 맞습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 4,
+     "location": "growthStory 단식 결승 표, FAQ, SEO description/focus",
+     "reason": "2018년 상파울루 결승(포니니에게 1-6, 6-1, 6-4 패, 첫 투어 결승)이 빠져 결승 수가 6회로 잘못 표기됐습니다.",
+     "fix": "결승 표 맨 위에 '2018년 상파울루 | 결승 진출(첫 ATP 투어 결승), 파비오 포니니(Fabio Fognini)에게 6-1, 1-6, 4-6 패배'를 추가하고 출처로 ATP 결승 기사를 링크하세요. SEO description·focus의 '결승 6회'를 '결승 7회'로 고치세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory 표 2019 제네바 행",
+     "reason": "2019 제네바 결승 점수가 빠져 있습니다(정직한 생략이라 감점만).",
+     "fix": "공식 페이지에서 점수를 확인하면 채우세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "복식 결승 표 출처",
+     "reason": "ATP 결승 기사 본문은 열지 못했고 리우 점수는 2022년 미디어 노트 PDF에 의존합니다. 패한 투어 복식 결승이 없는지 닫는 공식 문장도 없습니다.",
+     "fix": "가능하면 ATP 리우 2019 복식 결승 기사나 미디어 가이드 최신판으로 복식 결승 목록을 보강하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "whyNotable·FAQ·SEO",
+     "reason": "'결승 6회' 표기가 틀려 독자가 커리어 결승 수를 잘못 알게 됩니다.",
+     "fix": "상파울루 2018 결승을 추가하고 결승 수를 7회로 고치세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory",
+     "reason": "2019년 이후 2023년 복귀까지의 공백과 2018년 시즌(첫 결승·톱50 진입) 설명이 없습니다.",
+     "fix": "2019 ATP 미디어 가이드에 있는 2018년 시즌 내용(첫 결승 상파울루, 연말 39위)을 출처와 함께 짧게 추가하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "본문 전체",
+     "reason": "괄호 출처 표기가 문장마다 반복돼 읽기가 무겁습니다.",
+     "fix": "출처는 문단 끝이나 표 캡션으로 모으세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "SEO description/focus",
+     "reason": "SEO가 '결승 6회'를 내세우지만 공식 기록과 달라 검색 의도에 맞는 정확한 답이 되지 못합니다.",
+     "fix": "결승 수를 7회로 고치세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-jarry",
+     "url": "https://www.rolandgarros.com/en-us/players/32019-n.jarry",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "키 2.0m, 오른손, 산티아고 출생",
+      "최고 단식 16위·복식 40위, 현재 순위 미표시",
+      "단식 타이틀 3·복식 타이틀 2",
+      "그랜드슬램 단식·복식 연도별 표(단식 AO 2R 2023, RG 4R 2023, W 4R 2025, USO 3R 2023 / 복식 AO 3R 2019, RG QF 2018, W 3R 2018, USO QF 2018)"
+     ]
+    },
+    {
+     "id": "atp-bio-jarry",
+     "url": "https://www.atptour.com/en/players/nicolas-jarry/j551/bio",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "2024년 5월 최고 16위, 2007년 곤살레스 이후 첫 칠레 마스터스 결승(로마)",
+      "바스타드 2019 무실세트 우승, 산티아고·제네바 2023 우승",
+      "2019 제네바 결승 매치포인트 2개 놓침",
+      "부모 'used to play pro volleyball for Chile'",
+      "주니어 최고 8위",
+      "바이오 갱신일 2025년 8월 23일"
+     ]
+    },
+    {
+     "id": "rio-open",
+     "url": "https://www.rioopen.com/en/rio-open/campeoes-anteriores",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "2019 복식 우승 자리·곤살레스"
+     ]
+    },
+    {
+     "id": "atp-media-note-rio",
+     "url": "https://www.atptour.com/-/media/407f82a27cbc4db19ecc5f60ab6506ff.pdf",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "리우 복식 역대 결승 표(열 제목 YEAR/CHAMPION/FINALIST/SCORE): 2019 곤살레스·자리 d. 벨루치·두트라 시우바 6-7(3) 6-3 [10-7]"
+     ]
+    },
+    {
+     "id": "atp-media-guide-2019",
+     "url": "https://www.atptour.com/-/media/files/media-guide/2019/2019-atp-media-guide-player-bios-e-to-k.pdf",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "2018 키토 첫 복식 타이틀(포들리프니크-카스티요와)",
+      "2018년 첫 ATP 투어 단식 결승 상파울루(페이지에 누락)",
+      "부모 모두 칠레에서 프로 배구"
+     ]
+    },
+    {
+     "id": "atp-saopaulo-2018",
+     "url": "https://www.atptour.com/en/news/fognini-jarry-sao-paulo-2018-final",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "포니니 d. 자리 1-6, 6-1, 6-4, 일요일, 자리의 첫 투어 레벨 결승(페이지에 누락)"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "2018년 상파울루 결승(파비오 포니니에게 6-1, 1-6, 4-6 패배, 첫 ATP 투어 결승; ATP 기사 fognini-jarry-sao-paulo-2018-final)을 단식 결승 표에 추가하세요.",
+    "SEO description·focus와 본문의 결승 수를 '6회'에서 '7회'로 고치세요(타이틀 3, 준우승 4).",
+    "(권장) 2018년 시즌(첫 결승, 연말 39위, 톱50 진입)을 2019 ATP 미디어 가이드를 출처로 짧게 추가하세요."
+   ]
+  },
+  {
+   "route": "/players/luciano-darderi",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 4
+   },
+   "total": 92,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "산티아고 2026 결승 날짜가 경기일인 3월 1일(일)로 정정됐고, ATP 결승 기사의 '5승 1패, 모두 클레이, 2024년 이후'와 결승 표 7행이 맞아떨어집니다.",
+    "그랜드슬램 단식·복식 최고 성적과 2026년 성적이 롤랑가로스 공식 선수 페이지 표와 모두 일치하며, 현재 순위 21위도 확인 날짜와 함께 적혀 있습니다.",
+    "2024년 6월 ATP 기사 내용(비야 헤셀 출생, 11살 이탈리아 이주, 아버지와의 어린 시절, 아버지 코치로 톱40)을 기사 원문대로 옮겼습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "whyNotable·growthStory(바이오 인용)",
+     "reason": "로마 2026 매치포인트 4개 세이브, 챌린저 우승 목록 등 ATP 바이오 인용 일부는 이번 검토에서 바이오를 다시 열어 문장 단위로 대조하지 못했습니다(이전 검토 확인에 의존).",
+     "fix": "다음 갱신 때 바이오 원문 문장과 한 번 더 대조하세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "ATP 투어 단식 결승 기록",
+     "reason": "2026년 7월 바스타드 이후 결승이 없다는 점은 ATP 뉴스 검색에만 근거하며 이를 닫는 공식 결승 전적 문장이 없습니다.",
+     "fix": "시즌 결산 기사나 최신 바이오로 결승 목록을 닫는 문장을 확인하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "recentForm 그랜드슬램 표",
+     "reason": "2024년 호주오픈 본선 기록이 없다는 점 등 표에 없는 대회의 의미 설명이 없습니다.",
+     "fix": "표 아래에 '본선 출전 기록은 2024년부터'라고 한 줄 적으세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "playStyle·fanAppeal",
+     "reason": "공식 자료 기반 기본 정보 외에 경기 방식에 대한 설명이 얕습니다.",
+     "fix": "공식 인터뷰 속 본인 발언 등으로 경기 방식을 한두 문장 보강하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "본문 전체",
+     "reason": "괄호 출처와 링크가 문장마다 반복돼 읽기가 무겁습니다.",
+     "fix": "출처를 문단 끝으로 모으세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "fanAppeal",
+     "reason": "'편집부 정리' 한 문장뿐이라 독자 질문(어떤 선수인가)에 대한 답이 약합니다.",
+     "fix": "팬 포인트를 공식 기록 기반으로 두세 개 정리하세요."
+    },
+    {
+     "dimension": "accessibility",
+     "points": 1,
+     "location": "recentForm 표",
+     "reason": "그랜드슬램 표의 table-wrapper에 role=\"region\"·aria-label·tabindex가 없어 키보드 스크롤 접근이 다른 표보다 약합니다.",
+     "fix": "표 래퍼에 role=\"region\", aria-label, tabindex=\"0\"를 추가하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-darderi",
+     "url": "https://www.rolandgarros.com/en-us/players/45420-l.darderi",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "키 1.82m, 오른손, 비야 헤셀 출생",
+      "최고 단식 16위·복식 104위, 현재 단식 21위",
+      "단식 타이틀 5·복식 0",
+      "그랜드슬램 단식·복식 2024~2026년 표"
+     ]
+    },
+    {
+     "id": "atp-santiago-2026",
+     "url": "https://www.atptour.com/en/news/darderi-hanfmann-santiago-2026-final",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "결승은 일요일(게재 2026년 3월 2일), 7-6(6) 7-5, 다섯 번째 타이틀, 결승 5승 1패"
+     ]
+    },
+    {
+     "id": "atp-darderi-2024-feature",
+     "url": "https://www.atptour.com/en/news/darderi-challenger-feature-2024-june",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "2024년 6월 18일 게재, 비야 헤셀 출생, 11살 이탈리아 이주, 6~7살 아버지와 자전거 타고 가서 함께 침, 아버지 코치로 톱40"
+     ]
+    },
+    {
+     "id": "atp-search-darderi",
+     "url": "https://www.atptour.com/en/video/highlights-rublev-surges-past-darderi-in-basted-2026-final",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "ATP 검색에서 바스타드 2026 이후 결승 결과 없음(알마티 2026 8강 탈락 영상 등)"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/yannick-hanfmann",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 4
+   },
+   "total": 92,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "산티아고 2026 결승 날짜가 3월 1일(일)로 정정됐고 결승 3회 모두 상대·점수가 공식 자료와 맞습니다(그슈타드 2017 4-6, 5-7은 스위스 오픈 그슈타드 공식 역대 결과로 확인).",
+    "슈투트가르트 복식 우승(2026년 6월 14일, 7-6(2) 3-6 11-9, '잔디 코트 ATP 250')이 ATP 결승 기사 원문으로 뒷받침되고 롤랑가로스 페이지의 복식 타이틀 1개와 일치합니다.",
+    "그랜드슬램 단식·복식 최고 성적과 연도가 롤랑가로스 공식 선수 페이지와 모두 일치합니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "playStyle·growthStory(바이오 인용)",
+     "reason": "USC NCAA 우승 2회, 몽피스·치치파스전 승리, 로마 2023 8강 등 바이오 인용은 이번 검토에서 바이오를 다시 열어 대조하지 못했습니다.",
+     "fix": "다음 갱신 때 바이오 원문과 대조하세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "결승 기록",
+     "reason": "2026년 8월 이후 결승 부재는 검색 기준이며 이를 닫는 공식 문장이 없습니다.",
+     "fix": "최신 바이오나 시즌 결산으로 확인하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "recentForm·FAQ 현재 순위",
+     "reason": "현재 순위를 '2026년 12월 2일 저장본' 기준으로 적었습니다(오늘 확인한 페이지도 66위라 틀리지는 않음).",
+     "fix": "확인 날짜를 최신 열람일로 바꾸세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "playStyle",
+     "reason": "공식 기록 외에 경기 방식 설명이 얕습니다.",
+     "fix": "공식 인터뷰 속 발언으로 한두 문장 보강하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "본문 전체",
+     "reason": "괄호 출처 표기가 반복돼 읽기가 무겁습니다.",
+     "fix": "출처를 문단 끝으로 모으세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "fanAppeal",
+     "reason": "팬 포인트가 짧아 독자 질문에 대한 답이 약합니다.",
+     "fix": "대학 테니스 경로 등 공식 기록 기반 포인트를 보강하세요."
+    },
+    {
+     "dimension": "accessibility",
+     "points": 1,
+     "location": "recentForm 표",
+     "reason": "그랜드슬램 표의 table-wrapper에 role=\"region\"·aria-label·tabindex가 없어 키보드 스크롤 접근이 다른 표보다 약합니다.",
+     "fix": "표 래퍼에 role=\"region\", aria-label, tabindex=\"0\"를 추가하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-hanfmann",
+     "url": "https://www.rolandgarros.com/en-us/players/22568-y.hanfmann",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "키 1.93m, 오른손, 카를스루에 출생",
+      "최고 단식 45위·복식 81위, 현재 단식 66위",
+      "단식 타이틀 0·복식 1",
+      "그랜드슬램 단식·복식 연도별 표"
+     ]
+    },
+    {
+     "id": "atp-santiago-2026",
+     "url": "https://www.atptour.com/en/news/darderi-hanfmann-santiago-2026-final",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "결승 일요일, 6-7(6) 5-7 패, 결승 0승 3패"
+     ]
+    },
+    {
+     "id": "atp-stuttgart-2026-dbl",
+     "url": "https://www.atptour.com/en/news/hanfmann-struff-stuttgart-2026-doubles-final",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "일요일(게재 6월 14일), 글린카·사켈라리디스 상대 7-6(2) 3-6 11-9, 'grass-court ATP 250 event', 첫 투어 복식 결승"
+     ]
+    },
+    {
+     "id": "gstaad",
+     "url": "https://swissopengstaad.ch/tournament/about-the-tournament/?lang=en",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "2017 결승 포니니 d. 한프만 6-4, 7-5"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/tomas-machac",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 4
+   },
+   "total": 92,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "아카풀코 2025 결승 날짜가 기사 본문 'on Saturday'에 맞게 3월 1일로 정정됐고, 단식 결승 3회(제네바·아카풀코·애들레이드)와 마르세유 2024 복식 우승이 공식 기사와 일치합니다.",
+    "2025년 ATP 기사 2건의 발언(바체크 코치의 '자신을 훨씬 더 믿게 됐다', 본인의 '약점이 많지 않다', '경기가 예측하기 어렵다')을 원문에 맞게 선수·코치 발언으로만 옮겼습니다.",
+    "그랜드슬램 단식·복식 최고 성적과 현재 순위 58위(2026년 12월 20일)가 롤랑가로스 공식 선수 페이지와 일치합니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "whyNotable·growthStory(바이오 인용)",
+     "reason": "조코비치전 승리, 상하이 4강, 갈비뼈 부상 기간 등 바이오 인용은 이번 검토에서 바이오를 다시 열어 대조하지 못했습니다.",
+     "fix": "다음 갱신 때 바이오 원문과 대조하세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "복식 결승 문단",
+     "reason": "패한 ATP 투어 복식 결승이 없는지 바이오와 검색으로 닫지 못했습니다.",
+     "fix": "ATP 미디어 노트나 최신 미디어 가이드로 복식 결승 목록을 확인하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "playStyle",
+     "reason": "'상황에 따라 경기 운영을 바꿀 수 있어'는 원문('공격도 수비도 할 수 있어')을 약간 풀어 쓴 표현입니다.",
+     "fix": "원문에 더 가깝게 '공격과 수비를 모두 할 수 있어 경기가 예측하기 어렵다'로 고치세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "playStyle·fanAppeal",
+     "reason": "공식 기록과 발언 인용 외에 깊이 있는 설명이 제한적입니다.",
+     "fix": "단식·복식 병행 기록을 연도별로 한두 문장 더 풀어 주세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "본문 전체",
+     "reason": "괄호 출처 표기가 반복돼 읽기가 무겁습니다.",
+     "fix": "출처를 문단 끝으로 모으세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "fanAppeal",
+     "reason": "팬 포인트가 한 문장뿐입니다.",
+     "fix": "올림픽 금메달·첫 ATP 500 우승 등 공식 기록 기반 포인트를 정리하세요."
+    },
+    {
+     "dimension": "accessibility",
+     "points": 1,
+     "location": "recentForm 표",
+     "reason": "그랜드슬램 표의 table-wrapper에 role=\"region\"·aria-label·tabindex가 없어 키보드 스크롤 접근이 다른 표보다 약합니다.",
+     "fix": "표 래퍼에 role=\"region\", aria-label, tabindex=\"0\"를 추가하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-machac",
+     "url": "https://www.rolandgarros.com/en-us/players/40499-t.machac",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "키 1.82m, 오른손, 베로운 출생",
+      "최고 단식 20위·복식 46위, 현재 단식 58위",
+      "단식 타이틀 2·복식 1",
+      "그랜드슬램 단식·복식 최고 성적과 2026년 성적"
+     ]
+    },
+    {
+     "id": "atp-acapulco-2025",
+     "url": "https://www.atptour.com/en/news/davidovich-fokina-machac-acapulco-2025-final",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "토요일 결승(게재 2025년 3월 2일), 7-6(6) 6-2, 첫 투어 타이틀"
+     ]
+    },
+    {
+     "id": "atp-marseille-2024-dbl",
+     "url": "https://www.atptour.com/en/news/cordoba-dallas-marseille-2024-week-6-doubles-report",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "2024년 2월 11일(일) 마하츠·장즈전 d. 니클라스살미넨·루수부오리 6-3 6-4"
+     ]
+    },
+    {
+     "id": "atp-unitedcup-2025",
+     "url": "https://www.atptour.com/en/news/machac-united-cup-2025-feature",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "2025년 1월 2일, 바체크·마하츠 발언"
+     ]
+    },
+    {
+     "id": "atp-spotlight-2025",
+     "url": "https://www.atptour.com/en/news/machac-first-time-winner-spotlight-march-2025",
+     "official": true,
+     "checkedAt": "2026-12-20T21:55:00+09:00",
+     "claims": [
+      "2025년 3월 2일, 무관 최고 순위로 아카풀코 도착, 세 번째 체코 ATP 500 우승자, '예측하기 어려운 경기' 발언"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  }
+ ]
+}

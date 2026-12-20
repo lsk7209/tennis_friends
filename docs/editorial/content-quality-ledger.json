@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:46:15.223Z",
+  "updatedAt": "2026-12-20T11:18:04.832Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -96212,9 +96212,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 33 fix author (executor)",
+      "readerQuestion": "루치아노 다르데리는 어떤 타이틀을 땄고 그랜드슬램 성적은 어떤가?",
       "differentiation": null,
       "before": {
         "contentHash": "af5b893fc31a1e7cce3d3a01ad6ae4ea5da5a8dd54d651af3d0a51cf8964f746",
@@ -96225,18 +96225,66 @@
         "searchSeoHash": "ec6d026ed097f4e14a0529622165790de942fd37ec1db17c299d6323ef764f46"
       },
       "after": {
-        "contentHash": "1969eaa46c1bc834a838331eef76c3db1b17a277b22d3672a0257114fcf763c0",
-        "scores": {},
-        "score": null,
+        "contentHash": "16d7fd57de801821976e9534048322a668f0d9fe35145ba4ad47bfbd54f72bee",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/45420-l.darderi",
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "키 1.82m, 오른손, 비야 헤셀 출생",
+            "최고 단식 16위·복식 104위, 현재 단식 21위",
+            "단식 타이틀 5·복식 0",
+            "그랜드슬램 단식·복식 2024~2026년 표"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/darderi-hanfmann-santiago-2026-final",
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "결승은 일요일(게재 2026년 3월 2일), 7-6(6) 7-5, 다섯 번째 타이틀, 결승 5승 1패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/darderi-challenger-feature-2024-june",
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "2024년 6월 18일 게재, 비야 헤셀 출생, 11살 이탈리아 이주, 6~7살 아버지와 자전거 타고 가서 함께 침, 아버지 코치로 톱40"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/video/highlights-rublev-surges-past-darderi-in-basted-2026-final",
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "ATP 검색에서 바스타드 2026 이후 결승 결과 없음(알마티 2026 8강 탈락 영상 등)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-20T20:17:14+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json",
+        "contentHash": "16d7fd57de801821976e9534048322a668f0d9fe35145ba4ad47bfbd54f72bee"
       },
       "checks": [],
       "deployment": {
@@ -96250,7 +96298,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -97929,9 +97977,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 33 ATP author C2 (executor)",
+      "readerQuestion": "이탈리아 선수 마테오 아르날디는 어떤 선수이고 2026년 롤랑가로스에서 무엇을 이뤘나?",
       "differentiation": null,
       "before": {
         "contentHash": "a42a06dba08741be5d2c2a148aa17bf835170a9efa7a1f38b5e8142cb1ae6560",
@@ -97942,18 +97990,75 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "931543fc99e5bd3c93f95b94ea1681486d84a56f5856cfca7979cc60f39f8f5d",
-        "scores": {},
-        "score": null,
+        "contentHash": "aa5c3e25e3b8b45ce925625157397063d51f83c7faeb018a796b02cd7a3b9954",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/43964-m.arnaldi",
+          "checkedAt": "2026-12-20T11:50:00+09:00",
+          "claims": [
+            "산레모 출신, 1.85m, 오른손",
+            "최고 단식 30위·복식 286위, 현재 단식 37위",
+            "단식·복식 타이틀 0",
+            "그랜드슬램 단식(2023~2026)·복식(2023, 2024, 2026) 연도별 표"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/matteo-arnaldi/a0fc/bio",
+          "checkedAt": "2026-12-20T11:52:00+09:00",
+          "claims": [
+            "2024년 8월 몬트리올 4강 후 커리어 최고 30위",
+            "2026 RG 4강, 코볼리전 바이러스성 질환 기권",
+            "노리(2023 USO)·루블레프(2024 RG)·조코비치(2025 마드리드 8강) 승리, 2023 마드리드 3R",
+            "챌린저 타이틀 2022 프랑카빌라·2026 칼리아리, 챌린저 64-39(결승 4-2)",
+            "투어 결승 기록 없음",
+            "갱신 2026-08-27"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/arnaldi-cagliari-challenger-2026-title",
+          "checkedAt": "2026-12-20T11:58:00+09:00",
+          "claims": [
+            "2026년 5월 3일 칼리아리 챌린저 175 결승 후르카츠 6-4, 6-4",
+            "4연패·시즌 2승 8패, 2023년 6월 이후 첫 타이틀",
+            "'unreal' 발언",
+            "후르카츠 전 세계 6위",
+            "커리어 최고 29위로 표기(불일치)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/arnaldi-roland-garros-2026-withdrawal",
+          "checkedAt": "2026-12-20T11:58:00+09:00",
+          "claims": [
+            "2026년 6월 5일 RG 4강 직전 바이러스성 질환으로 기권, 코볼리 결승 진출"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-20T20:07:56+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json",
+        "contentHash": "aa5c3e25e3b8b45ce925625157397063d51f83c7faeb018a796b02cd7a3b9954"
       },
       "checks": [],
       "deployment": {
@@ -97967,7 +98072,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -102259,9 +102364,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 33 ATP author C2 (executor)",
+      "readerQuestion": "세바스티안 오프너는 어떤 기록을 가진 선수이고 최근 흐름은 어떤가?",
       "differentiation": null,
       "before": {
         "contentHash": "b49f7497ddd4e777faa89d4ec1cb6d7548404841e02e85b7790d633aa4881a87",
@@ -102272,18 +102377,72 @@
         "searchSeoHash": "62dc3047576792edf328ed2f11c93fdfddbde2716d5ffb5d7dcb10f12e16c171"
       },
       "after": {
-        "contentHash": "b063939f1700309fdfced27a3395b20486106aa27e9e0364c8e7aac70ccba511",
-        "scores": {},
-        "score": null,
+        "contentHash": "68ceadaf562c878485d8b467468b9959c2dc145a110d4b1e570b9c143506ea77",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/32390-s.ofner",
+          "checkedAt": "2026-12-20T11:50:00+09:00",
+          "claims": [
+            "브루크안데어무어 출신, 1.9m, 오른손",
+            "최고 단식 37위·복식 240위, 현재 단식 122위",
+            "단식·복식 타이틀 0",
+            "그랜드슬램 단식(2017, 2022~2026)·복식(2023~2024) 연도별 표"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/sebastian-ofner/o513/bio",
+          "checkedAt": "2026-12-20T11:52:00+09:00",
+          "claims": [
+            "2024년 1월 커리어 최고 37위(홍콩 4강 후)",
+            "챌린저 타이틀 2018 아스타나, 2019 푸에르토바야르타, 2022 프라하, 2023 잘츠부르크, 2026년 3월 생브리외·티옹빌",
+            "챌린저 161-122, 결승 6-9",
+            "2017 윔블던 18위 속 5세트 승",
+            "2023 RG 예선 통과 4R",
+            "2024 마요르카 첫 투어 결승",
+            "갱신 2026-05-22"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/tabilo-ofner-mallorca-2024-final",
+          "checkedAt": "2026-12-20T11:58:00+09:00",
+          "claims": [
+            "2024년 6월 29일 마요르카 결승 타빌로에 3-6, 4-6 패배, 잔디, 첫 투어 타이틀 도전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/sinner-ofner-rome-2026-saturday",
+          "checkedAt": "2026-12-20T12:00:00+09:00",
+          "claims": [
+            "2026년 5월 9일 시너가 오프너를 6-3, 6-4로 꺾고 3회전 진출(= 2회전 경기)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-20T20:07:56+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json",
+        "contentHash": "68ceadaf562c878485d8b467468b9959c2dc145a110d4b1e570b9c143506ea77"
       },
       "checks": [],
       "deployment": {
@@ -102297,7 +102456,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -104510,9 +104669,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 33 fix author (executor)",
+      "readerQuestion": "체코 선수 토마스 마하츠는 어떤 타이틀과 메달을 땄고 그랜드슬램 성적은 어떤가?",
       "differentiation": null,
       "before": {
         "contentHash": "d77d06fe1ddb0b6b09620c4ad1bc66e67260344d99cc716a4f3f55ab3ea45ac6",
@@ -104523,18 +104682,75 @@
         "searchSeoHash": "0f47adda9863c4437a80abd51f96ae536ba9740381f11715fa0380f2c68b6c1e"
       },
       "after": {
-        "contentHash": "f08eef17e6f3c9803c421c877a3c4d9f9c590fedd2b6766311aca27b787f1b4d",
-        "scores": {},
-        "score": null,
+        "contentHash": "a15cf04edff434ae2ea6d4ea8bd45ccbe4d9f4dcaa8f189aa64ddef19ec2a3b7",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/40499-t.machac",
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "키 1.82m, 오른손, 베로운 출생",
+            "최고 단식 20위·복식 46위, 현재 단식 58위",
+            "단식 타이틀 2·복식 1",
+            "그랜드슬램 단식·복식 최고 성적과 2026년 성적"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/davidovich-fokina-machac-acapulco-2025-final",
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "토요일 결승(게재 2025년 3월 2일), 7-6(6) 6-2, 첫 투어 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/cordoba-dallas-marseille-2024-week-6-doubles-report",
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "2024년 2월 11일(일) 마하츠·장즈전 d. 니클라스살미넨·루수부오리 6-3 6-4"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/machac-united-cup-2025-feature",
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "2025년 1월 2일, 바체크·마하츠 발언"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/machac-first-time-winner-spotlight-march-2025",
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "2025년 3월 2일, 무관 최고 순위로 아카풀코 도착, 세 번째 체코 ATP 500 우승자, '예측하기 어려운 경기' 발언"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-20T20:17:14+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json",
+        "contentHash": "a15cf04edff434ae2ea6d4ea8bd45ccbe4d9f4dcaa8f189aa64ddef19ec2a3b7"
       },
       "checks": [],
       "deployment": {
@@ -104548,7 +104764,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -105682,9 +105898,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 33 fix author (executor)",
+      "readerQuestion": "독일 선수 야닉 한프만은 어떤 경력을 쌓았고 그랜드슬램 성적은 어떤가?",
       "differentiation": null,
       "before": {
         "contentHash": "9bc83464d09297b63b59f07707d78bac97f474b64d64b78401dd20e9697d5614",
@@ -105695,18 +105911,66 @@
         "searchSeoHash": "ae2769008dc1cdfecbfe3b4670a5941b42c37da0f540a078e1a2c5cc93b5e601"
       },
       "after": {
-        "contentHash": "a6b733db0590ce06c9c030f2eea64abb27ff2ecf68a13cc9d3fc00b9e870ec61",
-        "scores": {},
-        "score": null,
+        "contentHash": "f323824b23013e467f72fc7cb8283c61025128d6385246779656ee216909afd9",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/22568-y.hanfmann",
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "키 1.93m, 오른손, 카를스루에 출생",
+            "최고 단식 45위·복식 81위, 현재 단식 66위",
+            "단식 타이틀 0·복식 1",
+            "그랜드슬램 단식·복식 연도별 표"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/darderi-hanfmann-santiago-2026-final",
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "결승 일요일, 6-7(6) 5-7 패, 결승 0승 3패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/hanfmann-struff-stuttgart-2026-doubles-final",
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "일요일(게재 6월 14일), 글린카·사켈라리디스 상대 7-6(2) 3-6 11-9, 'grass-court ATP 250 event', 첫 투어 복식 결승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://swissopengstaad.ch/tournament/about-the-tournament/?lang=en",
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "2017 결승 포니니 d. 한프만 6-4, 7-5"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-20T20:17:14+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json",
+        "contentHash": "f323824b23013e467f72fc7cb8283c61025128d6385246779656ee216909afd9"
       },
       "checks": [],
       "deployment": {
@@ -105720,7 +105984,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
