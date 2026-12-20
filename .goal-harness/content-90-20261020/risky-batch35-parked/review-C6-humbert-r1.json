@@ -1,0 +1,108 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-20T21:40:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/sebastian-korda, /players/tallon-griekspoor, /players/ugo-humbert (static pages: src/app/players/<slug>/page.tsx -> PlayerArticlePage.tsx, entries in src/data/players/male.ts; SEO in src/lib/player-search-seo.ts). Repo text matches proposal-C6.json exactly; no hexagonStats left in any of the three entries.",
+ "sourceAccess": "Re-read with WebFetch: rolandgarros.com player pages for Korda (live), Griekspoor (stored copy 2026-11-30) and Humbert (stored copy 2026-11-27); ATP bios for all three (Korda stored 2026-10-23, bio updated 2026-01-17; Griekspoor updated 2026-08-28; Humbert updated 2026-08-27); ATP news: 2025 Indian Wells doubles final, 2024 Washington final, 2022 Antwerp doubles final, 2024 Dubai doubles (week 9), 2026 Brussels final, 2026 Dubai final, 2026 Adelaide final (Humbert), 2026 Eastbourne final, 2024 Tokyo final, 2025 Stockholm final; bnpparibasopen.com men's doubles final recap. Could not open: ATP 2021 Parma results/H2H and the 2021 rankings article (client error / not fetched), Humbert ATP player-activity (empty template). ATP news searches (allowed_domains atptour.com) found no additional finals for Korda after 2026 Delray Beach, for Griekspoor beyond the six listed, or for Humbert after 2026 Eastbourne.",
+ "items": [
+  {
+   "route": "/players/sebastian-korda",
+   "contentHash": "PENDING_HASH",
+   "scores": {"facts":24,"sources":14,"usefulness":19,"depth":14,"language":9,"intent":9,"accessibility":5},
+   "total": 94,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "롤랑가로스 공식 페이지의 그랜드슬램 단식 연도별 표(호주 2023 8강, 롤랑가로스 2020 4회전, 윔블던 2021 4회전, US오픈 2022·2024 2회전)와 대회별 최고 성적 표가 정확히 일치합니다.",
+    "ATP 단식 결승 10회(3승 7패) 목록이 2024 워싱턴 기사의 '여덟 번째 투어 단식 결승' 문구와 맞고, 이후 2025 애들레이드·2026 델레이비치까지 이어져 빠진 결승이 확인되지 않습니다.",
+    "2025 인디언웰스 복식 결승 날짜(2025년 3월 15일 토요일)가 대회 공식 사이트 기사와 ATP 기사('Saturday evening', 3월 16일 게재)로 확인됩니다.",
+    "커리어 최고 15위(2024년 8월), 복식 최고 46위, 단식 3·복식 1 타이틀이 ATP 바이오와 롤랑가로스 페이지와 일치합니다."
+   ],
+   "deductions": [
+    {"dimension":"facts","points":1,"location":"growthStory > ATP 투어 단식 결승 표 2021 파르마 행","reason":"첫 ATP 타이틀인 2021 파르마 결승의 상대·점수·날짜가 빠져 있습니다. 숨긴 것이 아니라 공식 페이지를 열지 못해 정직하게 비운 것이므로 감점만 합니다.","fix":"ATP 파르마 2021 결과 페이지나 결승 기사를 열어 상대(공식 자료로 확인되는 이름)와 점수, 경기일을 채우세요."},
+    {"dimension":"sources","points":1,"location":"growthStory 출처 문단","reason":"2021 델레이비치 결과 페이지는 저장본이며 결승 날짜(일)를 보여 주지 않고, 2023 아스타나 기사의 '하드코트 결승 5전 전패' 문구는 검수자가 다시 확인하지 못했습니다. 페이지 하단 참고 자료는 ATP 공식 사이트 링크 하나뿐입니다.","fix":"롤랑가로스 공식 선수 페이지를 하단 참고 자료에도 노출하거나, 확인하지 못한 부가 문구(하드코트 5전 전패)는 빼세요."},
+    {"dimension":"usefulness","points":1,"location":"playStyle > 경기 영상을 볼 때 적어 볼 항목","reason":"관찰 항목이 다른 선수 페이지와 거의 같은 일반 목록이라 이 선수만의 정보 가치가 적습니다.","fix":"공식 자료로 확인된 사실(예: 상하이·몬트리올 4강 경기)과 연결된 관찰 포인트로 바꾸세요."},
+    {"dimension":"depth","points":1,"location":"growthStory 표 2024 워싱턴 행","reason":"2024 워싱턴 결승은 '2024년 8월'로만 적혀 경기일이 없습니다(ATP 기사는 8월 5일 게재, 'tonight' 표현).","fix":"대회 공식 결과로 현지 경기일을 확인해 날짜를 넣으세요."},
+    {"dimension":"language","points":1,"location":"PlayerArticlePage 소제목 '세바스찬 코다은 어떻게 여기까지 왔을까?'","reason":"컴포넌트가 이름 뒤에 '은'을 고정으로 붙여 받침 없는 이름에서 '코다은'이라는 비문이 렌더됩니다.","fix":"컴포넌트에서 받침 유무에 따라 은/는을 고르도록 고치거나 '…의 성장 과정'처럼 조사 없는 제목으로 바꾸세요."},
+    {"dimension":"intent","points":1,"location":"recentForm","reason":"현재 단식 103위로 내려간 배경(2026년 그랜드슬램 1회전 이후 출전 공백 등)을 공식 자료로 설명하지 못해 '요즘 어떤가'라는 독자 질문에 답이 얕습니다.","fix":"ATP 공식 기사로 확인되는 2026년 출전·부상 정보가 있으면 한 문장 추가하고, 없으면 '공식 자료에 사유가 나오지 않는다'고 명시하세요."}
+   ],
+   "sources": [
+    {"id":"rg-korda","url":"https://www.rolandgarros.com/en-us/players/40824-s.korda","official":true,"checkedAt":"2026-12-20T21:20:00+09:00","claims":["브레이든턴 출생, 1.95m, 오른손잡이","최고 단식 15위·복식 46위, 현재 103위·499위","단식 타이틀 3, 복식 1","그랜드슬램 단식 연도별 성적 전체"]},
+    {"id":"atp-bio-korda","url":"https://www.atptour.com/en/players/sebastian-korda/k0ah/bio","official":true,"checkedAt":"2026-12-20T21:25:00+09:00","claims":["2018 호주오픈 주니어 우승·주니어 1위","2020 RG 예선 통과 4회전","2021 파르마 무실세트 우승, 윔블던 데뷔 4회전","2023 상하이 4강(3위 메드베데프 승)","2024 워싱턴 우승(아버지 1992 우승 32년 후), 몬트리올 4강(4위 즈베레프 승), 2024년 8월 최고 15위"]},
+    {"id":"atp-iw25-dbl","url":"https://www.atptour.com/en/news/arevalo-pavic-claim-indian-wells-doubles-title-2025","official":true,"checkedAt":"2026-12-20T21:22:00+09:00","claims":["아레발로·파비치가 코다·톰프슨을 6-3, 6-4로 꺾음, 토요일 저녁 경기(3월 16일 게재)"]},
+    {"id":"bnp-iw25-dbl","url":"https://bnpparibasopen.com/news/men-s-doubles-final-arevalo-and-pavic-claim-maiden-indian-wells-title","official":true,"checkedAt":"2026-12-20T21:23:00+09:00","claims":["복식 결승 2025년 3월 15일(토) 저녁, 6-3, 6-4"]},
+    {"id":"atp-wash24","url":"https://www.atptour.com/en/news/korda-cobolli-washington-2024-final","official":true,"checkedAt":"2026-12-20T21:33:00+09:00","claims":["코볼리에게 4-6, 6-2, 6-0 승리","두 번째 타이틀, 여덟 번째 투어 단식 결승","아버지 페트르 1992년 같은 대회 우승"]}
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/tallon-griekspoor",
+   "contentHash": "PENDING_HASH",
+   "scores": {"facts":23,"sources":14,"usefulness":19,"depth":14,"language":8,"intent":9,"accessibility":5},
+   "total": 92,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "롤랑가로스 공식 페이지의 단식·복식 그랜드슬램 연도별 표에서 대회별 최고 성적과 해당 연도를 모두 정확히 옮겼습니다(단식 RG 2025 4회전, 복식 윔블던 2023 8강 등).",
+    "2026 두바이 결승 기권(왼쪽 햄스트링, 4강 루블료프전에서 부상)과 2026 브뤼셀 우승(10월 25일, 4-6 6-3 6-4, 네 번째 타이틀, 마요르카 이후 첫 타이틀)이 ATP 기사와 일치합니다.",
+    "2024 두바이 복식 기사의 '2019 메츠' 문구가 슈트루프에 관한 내용으로 보이고 안트베르펜 2022 기사('첫 투어 복식 결승')와 롤랑가로스 페이지(복식 타이틀 2)와 충돌한다는 점을 저자가 알아채 넣지 않은 판단이 타당합니다.",
+    "근거 없는 기록·스타일 서술과 육각형 점수를 모두 걷어내고 ATP 바이오로 확인되는 로테르담 톱20 승리(2018·2019·2022)만 남겼습니다."
+   ],
+   "deductions": [
+    {"dimension":"facts","points":1,"location":"recentForm 첫 항목","reason":"'2026년 2월 두바이에서 몬트리올·두바이에서 상위 선수들을 꺾고 결승에 올랐지만'은 여름의 몬트리올 승리(3위 즈베레프)가 2월 두바이 결승 전에 있었던 것처럼 읽혀 시간 순서가 틀립니다.","fix":"'2026년 2월 두바이에서 상위 선수들을 꺾고 결승에 올랐지만 왼쪽 햄스트링 부상으로 결승 전에 기권했습니다. 같은 해 몬트리올에서는 당시 3위 즈베레프를 이겼습니다(ATP 바이오).'처럼 나누세요."},
+    {"dimension":"facts","points":1,"location":"growthStory > ATP 투어 단식 결승 표","reason":"결승 6개가 완결인지 ATP 공식 '몇 번째 결승' 문구나 결승 전적으로 교차 확인되지 않았습니다(검수자 검색에서도 추가 결승은 찾지 못함).","fix":"ATP 미디어 노트나 결승 기사에서 결승 전적(예: 4승 2패)을 찾아 표 아래에 근거로 적으세요."},
+    {"dimension":"sources","points":1,"location":"growthStory 출처, recentForm","reason":"롤랑가로스 페이지가 검수 시점에 2026-11-30 저장본으로 열려 복식 현재 순위가 170위로 보여 본문의 169위와 다릅니다. 하단 참고 자료는 ATP 링크 하나뿐입니다.","fix":"순위처럼 변하는 값은 확인 날짜와 함께 'ATP 공식 사이트에서 최신 순위 확인' 안내를 붙이고, 확인 날짜를 실제 열람본 날짜에 맞추세요."},
+    {"dimension":"usefulness","points":1,"location":"playStyle > 경기 영상을 볼 때 적어 볼 항목","reason":"관찰 항목이 일반적이어서 이 선수 고유의 정보가 적습니다.","fix":"2025 마라케시 결승의 타이브레이크 두 번 패배처럼 공식 자료로 확인된 장면과 연결하세요."},
+    {"dimension":"depth","points":1,"location":"growthStory > ATP 투어 복식 결승","reason":"복식 결승 패배 여부를 확인했다는 설명이 본문에 없어 독자가 목록이 전체인지 알기 어렵습니다.","fix":"'ATP 기사 검색에서 복식 결승 패배 기록은 찾지 못했다'는 한 문장을 표 아래에 추가하세요."},
+    {"dimension":"language","points":1,"location":"recentForm 첫 항목","reason":"'두바이에서 몬트리올·두바이에서'로 장소가 겹친 비문입니다.","fix":"위 facts 수정안처럼 문장을 둘로 나누세요."},
+    {"dimension":"language","points":1,"location":"PlayerArticlePage 소제목 '탈론 그릭스푸르은 어떻게 여기까지 왔을까?'","reason":"받침 없는 이름 뒤에 '은'이 붙어 비문이 렌더됩니다.","fix":"컴포넌트에서 은/는을 받침에 따라 고르도록 고치세요."},
+    {"dimension":"intent","points":1,"location":"faq '결승에서 진 적도 있나요?'","reason":"결승 전적(4승 1패, 1회 기권)을 숫자로 정리하지 않아 독자 질문에 바로 답하지 못합니다.","fix":"'단식 결승 6번에서 4번 우승, 1번 패배, 1번은 결승 전 기권'처럼 요약 문장을 먼저 두세요."}
+   ],
+   "sources": [
+    {"id":"rg-griekspoor","url":"https://www.rolandgarros.com/en-us/players/33456-t.griekspoor","official":true,"checkedAt":"2026-12-20T21:20:00+09:00","claims":["하를럼 출생, 1.87m, 오른손잡이","최고 단식 21위·복식 61위","단식 타이틀 4, 복식 2","그랜드슬램 단식·복식 연도별 성적 전체"]},
+    {"id":"atp-bio-griekspoor","url":"https://www.atptour.com/en/players/tallon-griekspoor/gj37/bio","official":true,"checkedAt":"2026-12-20T21:25:00+09:00","claims":["2018 바브린카·2019 하차노프·2022 카라체프 로테르담 승리","2021 챌린저 결승 8-0, 42승 7패","2023 푸네·스헤르토헨보스 우승, 11월 최고 21위","2025 인디언웰스 즈베레프 승, 하세 이후 첫 네덜란드 M1000 8강","2026 몬트리올 즈베레프 승, 두바이 결승 기권"]},
+    {"id":"atp-brussels26","url":"https://www.atptour.com/en/news/griekspoor-struff-brussels-2026-final-sunday","official":true,"checkedAt":"2026-12-20T21:36:00+09:00","claims":["2026년 10월 25일(일) 슈트루프에게 4-6, 6-3, 6-4 승리","네 번째 타이틀, 마요르카 이후 첫 타이틀, 랭킹 60위"]},
+    {"id":"atp-dubai26","url":"https://www.atptour.com/en/news/medvedev-griekspoor-dubai-2026-final","official":true,"checkedAt":"2026-12-20T21:36:00+09:00","claims":["2026년 2월 28일 결승 전 기권, 메드베데프 부전승","4강 루블료프전에서 왼쪽 햄스트링 부상"]},
+    {"id":"atp-antwerp22-dbl","url":"https://www.atptour.com/en/news/antwerp-2022-doubles-final","official":true,"checkedAt":"2026-12-20T21:33:00+09:00","claims":["2022년 10월 23일 판더잔트스휠프와 보파나·미델코프 조에 3-6, 6-3, 10-5 승리","두 선수 모두 첫 투어 복식 결승"]},
+    {"id":"atp-dubai24-dbl","url":"https://www.atptour.com/en/news/dubai-acapulco-santiago-2024-week-9-doubles","official":true,"checkedAt":"2026-12-20T21:30:00+09:00","claims":["2024년 3월 2일 슈트루프와 도디그·크라이첵 조에 6-4, 4-6, 10-6 승리"]}
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/ugo-humbert",
+   "contentHash": "PENDING_HASH",
+   "scores": {"facts":24,"sources":14,"usefulness":19,"depth":13,"language":7,"intent":9,"accessibility":5},
+   "total": 91,
+   "verdict": "FAIL",
+   "vetoes": [],
+   "strengths": [
+    "ATP 단식 결승 12회(7승 5패)가 ATP 바이오의 결승 전적 7-5, 2024 두바이 기사(6전 전승), 2026 애들레이드 기사(11번째 결승, 여덟 번째 타이틀 도전)와 모두 맞물려 빠진 결승이 없습니다.",
+    "2024 도쿄(10월 1일 피스에게 7-5 6-7(6) 3-6), 2025 스톡홀름(10월 19일 루드에게 2-6 3-6), 2026 애들레이드(1월 17일), 2026 이스트본(6월 28일, 비로 일요일 재개) 날짜와 점수가 ATP 기사와 일치합니다.",
+    "스톡홀름 기사의 '일곱 번째 타이틀 도전' 문구가 다른 ATP 자료와 어긋남을 알아채고 인용하지 않은 판단이 타당합니다.",
+    "롤랑가로스 공식 페이지의 단식·복식 그랜드슬램 대회별 최고 성적과 연도를 모두 정확히 옮겼습니다(윔블던 2019·2024 4회전, 호주 2025 4회전 등)."
+   ],
+   "deductions": [
+    {"dimension":"facts","points":1,"location":"growthStory > ATP 투어 단식 결승 표 2020~2024 행","reason":"오클랜드·안트베르펜 2020, 할레 2021, 메스 2023, 마르세유 2024 결승 상대와 점수, 2024 파리 결승 점수·날짜가 없습니다. 할레 행의 '알렉산더 즈베레프·안드레이 루블료프 승'은 결승 상대로 오해될 수 있습니다.","fix":"각 결승의 ATP 기사를 열어 상대·점수·경기일을 채우고, 할레 행은 '대회 중 6위 즈베레프·7위 루블료프 승(ATP 바이오)'처럼 결승과 구분해 적으세요."},
+    {"dimension":"sources","points":1,"location":"growthStory 그랜드슬램 표 캡션 vs whyNotable","reason":"표 캡션은 롤랑가로스 페이지를 '2026년 12월 20일 확인'이라 적었지만 본문 다른 곳과 실제 열람본은 2026년 11월 27일 저장본이라 확인 날짜가 서로 어긋납니다.","fix":"모든 캡션과 문장의 확인 날짜를 실제 열람본 날짜(2026년 11월 27일 저장본) 하나로 통일하거나 페이지를 다시 열어 갱신하세요."},
+    {"dimension":"usefulness","points":1,"location":"playStyle > 경기 영상을 볼 때 적어 볼 항목","reason":"관찰 항목이 일반적이고 첫 항목은 독자 자신의 리턴 위치를 적으라는 내용이라 선수 정보와 거리가 있습니다.","fix":"공식 자료로 확인된 실내 하드코트 성적과 연결된 관찰 항목으로 바꾸세요."},
+    {"dimension":"depth","points":2,"location":"growthStory > ATP 투어 단식 결승 표","reason":"결승 12개 중 6개(우승 5개와 파리 결승)에 상대·점수·날짜가 없어 표의 깊이가 고르지 않습니다.","fix":"위 facts 수정과 함께 빈 칸을 공식 기사로 채우세요."},
+    {"dimension":"language","points":2,"location":"male.ts name 필드 → H1·소제목·브레드크럼·'한 문장으로 정리하면?'","reason":"저장된 name이 '우고 움베르'라서 페이지 제목부와 모든 고정 소제목에는 '우고 움베르'가, 본문·SEO 제목에는 '위고 욍베르'가 나와 한 페이지 안에서 선수 이름 표기가 둘로 갈립니다.","fix":"male.ts의 ugo-humbert name을 '위고 욍베르'로 바꾸고 '우고 움베르'는 player-search-seo.ts aliases에만 남기세요(그릭스푸르 항목처럼)."},
+    {"dimension":"language","points":1,"location":"PlayerArticlePage 소제목 '…은 어떻게 여기까지 왔을까?'","reason":"받침 없는 이름 뒤에 '은'이 붙어 비문이 렌더됩니다('우고 움베르은').","fix":"컴포넌트에서 은/는을 받침에 따라 고르도록 고치세요."},
+    {"dimension":"intent","points":1,"location":"H1·브레드크럼 vs SEO 제목","reason":"검색 결과 제목은 '위고 욍베르'인데 클릭 후 첫 화면 제목이 '우고 움베르'라 독자가 같은 선수인지 혼란스러울 수 있습니다.","fix":"name 표기를 SEO 제목과 같은 '위고 욍베르'로 통일하세요."}
+   ],
+   "sources": [
+    {"id":"rg-humbert","url":"https://www.rolandgarros.com/en-us/players/36307-u.humbert","official":true,"checkedAt":"2026-12-20T21:20:00+09:00","claims":["메스 출생, 1.87m, 왼손잡이","최고 단식 13위·복식 348위, 현재 단식 38위","단식 타이틀 7, 복식 0","그랜드슬램 단식·복식 연도별 성적 전체(US오픈 복식 기록 없음)"]},
+    {"id":"atp-bio-humbert","url":"https://www.atptour.com/en/players/ugo-humbert/hh26/bio","official":true,"checkedAt":"2026-12-20T21:25:00+09:00","claims":["결승 전적 7-5","2020 오클랜드 첫 타이틀(21세), 안트베르펜(에번스전 매치 포인트 4개 방어)","2021 할레(즈베레프·루블료프 승)","2024 두바이(여섯 번째 결승·타이틀), 4월 최고 13위, 마르세유, 파리 첫 M1000 결승"]},
+    {"id":"atp-adelaide26","url":"https://www.atptour.com/en/news/humbert-machac-adelaide-2026-final-saturday","official":true,"checkedAt":"2026-12-20T21:30:00+09:00","claims":["2026년 1월 17일(토) 마하치 6-4, 6-7(2), 6-2 승리","욍베르의 11번째 투어 결승, 여덟 번째 타이틀 도전"]},
+    {"id":"atp-eastbourne26","url":"https://www.atptour.com/en/news/bergs-humbert-eastbourne-2026-final","official":true,"checkedAt":"2026-12-20T21:30:00+09:00","claims":["2026년 6월 28일(일) 베르흐스 3-6, 6-1, 6-4 승리","여덟 번째 ATP 타이틀 도전"]},
+    {"id":"atp-tokyo24","url":"https://www.atptour.com/en/news/humbert-fils-tokyo-2024-final","official":true,"checkedAt":"2026-12-20T21:36:00+09:00","claims":["2024년 10월 1일(화) 피스 5-7, 7-6(6), 6-3 승리"]},
+    {"id":"atp-stockholm25","url":"https://www.atptour.com/en/news/ruud-humbert-stockholm-2025-final","official":true,"checkedAt":"2026-12-20T21:33:00+09:00","claims":["2025년 10월 19일(일) 루드 6-2, 6-3 승리"]}
+   ],
+   "requiredFixes": [
+    "src/data/players/male.ts의 'ugo-humbert' name을 '우고 움베르'에서 '위고 욍베르'로 바꾸고, '우고 움베르'는 src/lib/player-search-seo.ts aliases에만 남기세요(H1·소제목·브레드크럼 표기 통일, language 하한 8점 회복).",
+    "그랜드슬램 표 캡션의 '2026년 12월 20일 확인'을 실제 열람한 롤랑가로스 페이지 날짜와 일치시키세요.",
+    "권장: 2020~2024 결승(오클랜드·안트베르펜·할레·메스·마르세유 2024)과 2024 파리 결승의 상대·점수·경기일을 ATP 기사로 채우고, 할레 행의 즈베레프·루블료프 표기는 대회 중 승리임을 분명히 하세요."
+   ]
+  }
+ ]
+}
