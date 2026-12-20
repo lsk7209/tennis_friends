@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:02:20.687Z",
+  "updatedAt": "2026-12-20T19:10:31.388Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -110692,9 +110692,9 @@
       "sourceFiles": [
         "src/app/utility/ntrp-test/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 39 integrator (executor)",
+      "readerQuestion": "NTRP가 무엇이고, 이 자가 테스트 결과를 어떻게 읽어야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "cc3038e948fc9d4b0abd65001a9e3e53afcc71e3bd5f0032a1b1fb3aeba11336",
@@ -110704,18 +110704,50 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "1627980d21604c5b5de37f65b680cb29b78139601f0e4841f8a44caebec76055",
-        "scores": {},
-        "score": null,
+        "contentHash": "818bd62ca02445261599e82b0f861b888f6539eda20bbb64a62fe1d1d70a01f7",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html",
+          "checkedAt": "2026-12-21T00:11:00+09:00",
+          "claims": [
+            "NTRP 척도는 1.5(beginner)부터 7.0(touring pro)까지",
+            "0.5 단위로 나뉨",
+            "USTA 성인 부문 경기로 산출되는 'USTA NTRP Rating' — USTA가 운영",
+            "이 페이지에는 약어의 정식 명칭이 적혀 있지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch39-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/play/adult-tennis/programs/national/usta-ntrp-ratings-faqs.print.html",
+          "checkedAt": "2026-12-21T04:02:00+09:00",
+          "claims": [
+            "NTRP = National Tennis Rating Program (review-U에서 확인한 내용 이월)",
+            "척도 1.5~7.0, 0.5 단위",
+            "컴퓨터 등급은 USTA 리그·NTRP 대회 유효 경기 3회 이상 필요, 매년 12월 초 공개"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch39-N-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-21T04:09:59+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch39-N-editorial-review.json",
+        "contentHash": "818bd62ca02445261599e82b0f861b888f6539eda20bbb64a62fe1d1d70a01f7"
       },
       "checks": [],
       "deployment": {
@@ -110729,7 +110761,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -112799,9 +112831,9 @@
       "sourceFiles": [
         "src/app/utility/tournament-schedule/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 39 integrator (executor)",
+      "readerQuestion": "동호인 테니스 대회 일정과 참가 신청은 어디서 확인하나?",
       "differentiation": null,
       "before": {
         "contentHash": "59f64b8cf4271f9cecfa2ce1514dc415d6e889c7c849ad9decda701f80b7dd90",
@@ -112811,18 +112843,71 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "9d6f6db147fbaaf918909a372f4f99e844fe9773bb50c8300914725244f61bc9",
-        "scores": {},
-        "score": null,
+        "contentHash": "16f47ba35bd6c562861a0a4cdbec23cdd865e2d6bb5bd33d102951de250eaaed",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://join.kortennis.or.kr/sportsForAll/sportsForAllRellyInfo.do?_code=10079",
+          "checkedAt": "2026-12-21T03:58:00+09:00",
+          "claims": [
+            "대한테니스협회 운영(저작권 표기·KTA 이메일)",
+            "'생활체육 대회[신청]' 페이지, 상태 '접수중'",
+            "대회요강·부서(신청) 탭과 부서별 출전 규정(2023년 5월 15일 개정) 수록",
+            "대회일정은 별도 메뉴 링크로 존재, 이 페이지 표에는 일정 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch39-U-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://kato.kr/openList",
+          "checkedAt": "2026-12-21T03:58:00+09:00",
+          "claims": [
+            "KATO 개최 대회 일정 및 대회정보 목록",
+            "대회별 접수 상태(종료/대회접수중)와 부문 목록 표시",
+            "대회공지사항은 별도 섹션(kato.kr/tourNotices)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch39-U-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://kato.kr/openGame/0331",
+          "checkedAt": "2026-12-21T04:05:00+09:00",
+          "claims": [
+            "대회 상세에 부문별 접수 인원(예: 마스터스부 59/128)과 접수마감 표시",
+            "선수변경 및 환불 마감, 일정 안내 수록"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch39-U-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://kata-tennis.com/tournaments",
+          "checkedAt": "2026-12-21T03:58:00+09:00",
+          "claims": [
+            "KATA 공식 월별 대회 일정과 대회별 상태",
+            "'KATA 공식 대회의 참가신청, 대진표 확인, 경기 결과 관리는 공식 운영 파트너인 베이스라인 테니스대회 앱에서 진행됩니다'",
+            "푸터 'Powered by Baseline'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch39-U-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-21T04:08:07+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch39-U-editorial-review.json",
+        "contentHash": "16f47ba35bd6c562861a0a4cdbec23cdd865e2d6bb5bd33d102951de250eaaed"
       },
       "checks": [],
       "deployment": {
@@ -112836,7 +112921,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {

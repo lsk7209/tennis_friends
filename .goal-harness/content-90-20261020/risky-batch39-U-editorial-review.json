@@ -1,0 +1,111 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-21T04:08:07+09:00",
+  "reviewStage": "risky_batch39_tool_pages",
+  "scope": "/utility/ntrp-test, /utility/tournament-schedule",
+  "sourceAccess": "Repo (read-only, branch content/risky-batch-39): src/app/utility/ntrp-test/{page,layout}.tsx, test/page.tsx, result/page.tsx, src/lib/questions.ts, src/lib/ntrp-results.ts (LEGACY_SUM_V2_LEVEL_BANDS), src/lib/ntrp-result-contract.ts; src/app/utility/tournament-schedule/{page,layout,TournamentScheduleClient}.tsx; existence of src/app/utility/training-planner/page.tsx and src/app/utility/tournament-budget-calculator/page.tsx. Web (WebFetch): usta.com understanding-ntrp-ratings, usta.com usta-ntrp-ratings-faqs (print), usta.com 2025 general-experience-player-guidelines PDF, join.kortennis.or.kr sportsForAllRellyInfo.do?_code=10079, kato.kr/openList, kato.kr/openGame/0331, kata-tennis.com/tournaments. 1 web search.",
+  "items": [
+    {
+      "route": "/utility/tournament-schedule",
+      "contentHash": "16f47ba35bd6c562861a0a4cdbec23cdd865e2d6bb5bd33d102951de250eaaed",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "세 링크 모두 주최 단체의 자체 공식 페이지임을 확인: join.kortennis.or.kr(저작권 대한테니스협회, kta@kortennis.or.kr), kato.kr/openList('KATO에서 개최하는 대회 일정 및 대회정보'), kata-tennis.com/tournaments(KATA 월별 공식 대회 일정)",
+        "KATA 공식 페이지가 직접 '참가신청, 대진표 확인, 경기 결과 관리는 공식 운영 파트너인 베이스라인 테니스대회 앱에서 진행'이라고 밝혀 메모의 베이스라인 앱 주장이 뒷받침됨",
+        "KATO 대회 상세(openGame)에 부문별 접수 인원(예: 59/128)·접수마감 표시와 선수변경·환불 마감, 일정 안내가 있어 '부문별 접수 상태와 변경 공지' 메모와 대체로 부합",
+        "이 사이트에서 신청을 받지 않는다는 점, 부문마다 장소·마감이 다를 수 있으니 변경·취소 공지를 확인하라는 한계를 분명히 고지",
+        "내부 링크 /utility/training-planner, /utility/tournament-budget-calculator 모두 src/app에 page.tsx가 존재"
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "TournamentScheduleClient.tsx organizers[KTA]",
+          "reason": "'KTA 공식 일정' 링크가 일정 목록이 아니라 특정 생활체육 대회(_code=10079)의 신청·요강 페이지로 연결됨. 요강·부서별 출전 규정은 있으나 일정 목록 자체는 이 페이지에 없음(메뉴 링크로만 존재)",
+          "fix": "KTA '생활체육 대회일정' 목록 페이지로 링크를 교체하거나, 링크 라벨·메모를 '생활체육 대회 신청·요강'에 맞게 수정"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "TournamentScheduleClient.tsx organizers[KTA].href",
+          "reason": "대회 코드가 박힌 딥링크라 대회가 끝나면 링크 내용이 낡거나 무효가 될 위험",
+          "fix": "대회별 코드가 없는 상시 목록 URL로 교체"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "TournamentScheduleClient.tsx 첫 섹션",
+          "reason": "세 단체가 각각 어떤 대회를 운영하는지(KTA 생활체육 대회, KATO·KATA 동호인 대회)와 어느 곳을 먼저 볼지에 대한 안내가 없음",
+          "fix": "단체별로 어떤 성격의 대회를 다루는지 한 줄씩 추가"
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "페이지 전체",
+          "reason": "참가 부문(예: 개나리부·국화부·신인부 등)과 자격이 단체마다 다르다는 핵심 맥락이 빠져 있고, 메타데이터가 약속한 '참가 부문, 자격, 접수 방법'에 대한 최소한의 설명이 링크에만 의존함",
+          "fix": "부서 명칭이 단체마다 다르고 출전 규정이 개정될 수 있다는 점을 1~2문장으로 보강(구체 규정은 각 공식 페이지 확인 안내 유지)"
+        }
+      ],
+      "sources": [
+        {
+          "id": "kta-sportsforall",
+          "url": "https://join.kortennis.or.kr/sportsForAll/sportsForAllRellyInfo.do?_code=10079",
+          "official": true,
+          "checkedAt": "2026-12-21T03:58:00+09:00",
+          "claims": [
+            "대한테니스협회 운영(저작권 표기·KTA 이메일)",
+            "'생활체육 대회[신청]' 페이지, 상태 '접수중'",
+            "대회요강·부서(신청) 탭과 부서별 출전 규정(2023년 5월 15일 개정) 수록",
+            "대회일정은 별도 메뉴 링크로 존재, 이 페이지 표에는 일정 없음"
+          ]
+        },
+        {
+          "id": "kato-openlist",
+          "url": "https://kato.kr/openList",
+          "official": true,
+          "checkedAt": "2026-12-21T03:58:00+09:00",
+          "claims": [
+            "KATO 개최 대회 일정 및 대회정보 목록",
+            "대회별 접수 상태(종료/대회접수중)와 부문 목록 표시",
+            "대회공지사항은 별도 섹션(kato.kr/tourNotices)"
+          ]
+        },
+        {
+          "id": "kato-opengame-0331",
+          "url": "https://kato.kr/openGame/0331",
+          "official": true,
+          "checkedAt": "2026-12-21T04:05:00+09:00",
+          "claims": [
+            "대회 상세에 부문별 접수 인원(예: 마스터스부 59/128)과 접수마감 표시",
+            "선수변경 및 환불 마감, 일정 안내 수록"
+          ]
+        },
+        {
+          "id": "kata-tournaments",
+          "url": "https://kata-tennis.com/tournaments",
+          "official": true,
+          "checkedAt": "2026-12-21T03:58:00+09:00",
+          "claims": [
+            "KATA 공식 월별 대회 일정과 대회별 상태",
+            "'KATA 공식 대회의 참가신청, 대진표 확인, 경기 결과 관리는 공식 운영 파트너인 베이스라인 테니스대회 앱에서 진행됩니다'",
+            "푸터 'Powered by Baseline'"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-21T04:08:07+09:00",
+  "postReviewEdits": []
+}

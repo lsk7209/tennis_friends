@@ -105,7 +105,18 @@ export default function Page() {
       <section className="mt-8 rounded-2xl border border-emerald-100 bg-emerald-50 p-6 text-sm leading-7 text-emerald-950">
         <h2 className="mb-2 text-xl font-semibold">NTRP 뜻과 등급 기준</h2>
         <p>
-          NTRP는 테니스 실력을 1.0부터 7.0까지 나누는 등급 기준입니다.
+          NTRP(National Tennis Rating Program)는 미국테니스협회(USTA)가 운영하는 실력 등급 체계로,
+          USTA 안내 기준 1.5(입문)부터 7.0(투어 프로)까지 0.5 단위로 나뉩니다(출처:{" "}
+          <a
+            href="https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline underline-offset-4"
+          >
+            USTA 공식 NTRP 안내
+            <span className="sr-only"> (새 창에서 열림)</span>
+          </a>
+          ).
           이 테스트는 동호인이 자주 헷갈리는 초보, 입문, 중급, 상급 구간을
           질문형으로 정리해 참고 레벨과 다음 연습 방향을 함께 보여줍니다.
         </p>
