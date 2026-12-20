@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:12:13.037Z",
+  "updatedAt": "2026-12-20T18:18:00.041Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -92387,7 +92387,7 @@
         "searchSeoHash": "ea2cf8219bf551d0e300b915b0ed87547fbd1a0805ebaa30e11dae2ab2274093"
       },
       "after": {
-        "contentHash": "5acc3b4aec15424f9104217e749067c1521359328f86079d7922717fd89437dc",
+        "contentHash": "29bbca8499362533e3a48358453c27251dd6dd4e7a80c356d533299d2499d204",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -92403,75 +92403,38 @@
       "sources": [
         {
           "official": true,
-          "url": "https://www.miamiopen.com/latest-news/hurkacz-keeps-shining-in-florida-with-miami-open-title/",
-          "checkedAt": "2026-12-12T22:30:00+09:00",
+          "url": "https://www.rolandgarros.com/en-us/players/31976-h.hurkacz",
+          "checkedAt": "2026-12-21T03:18:00+09:00",
           "claims": [
-            "2021-04-04 결승 시너 7-6(4), 6-4",
-            "첫 세트 6-5 시너 서브 게임 브레이크, 타이브레이크 7-4",
-            "8강 치치파스, 4강 루블레프",
-            "첫 마스터스급 우승"
+            "최고 단식 순위 6위",
+            "ATP 단식 30위",
+            "단식 타이틀 8개",
+            "1.95m, 폴란드 브로츠와프, 오른손",
+            "은퇴·비활동 표시 없음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch1-players-editorial-review.json"
-        },
-        {
-          "official": true,
-          "url": "https://assets.wimbledon.com/archive/draws/pdfs/draws/2021_MS_A4.pdf",
-          "checkedAt": "2026-12-12T22:30:00+09:00",
-          "claims": [
-            "2021 윔블던 8강 페더러 승리, 4강 진출(PDF 배치가 섞여 스코어는 미사용)"
-          ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch1-players-editorial-review.json"
-        },
-        {
-          "official": true,
-          "url": "https://en.rolexshanghaimasters.com/en/media/news/hurkacz-delayed-title-defence",
-          "checkedAt": "2026-12-12T22:30:00+09:00",
-          "claims": [
-            "2026-10-07 게시",
-            "2023 결승 루블레프 6-3, 3-6, 7-6(8), 매치 포인트 1개 세이브",
-            "이후 타이틀은 2024 에스토릴 하나",
-            "2024 윔블던 무릎 부상, 2025년 7월 오른쪽 무릎 수술",
-            "2026 유나이티드컵 폴란드 우승, 청두 결승, 베이징 4강",
-            "2025년 4월 이후 첫 톱30 복귀 직전"
-          ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch1-players-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch36-HZ-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://ausopen.com/players/poland/hubert-hurkacz",
-          "checkedAt": "2026-12-12T22:30:00+09:00",
+          "checkedAt": "2026-12-21T03:18:00+09:00",
           "claims": [
-            "196cm, 브로츠와프 출생, 오른손",
-            "최고 6위, 2026-12-09(멜버른) 기준 30위"
+            "Updated 09/12/2026(멜버른)",
+            "현재 30위, 최고 6위",
+            "단식 타이틀 8개",
+            "2026 YTD 28-22",
+            "196cm, 브로츠와프, 오른손",
+            "은퇴 언급 없음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch1-players-editorial-review.json"
-        },
-        {
-          "official": true,
-          "url": "https://www.rolandgarros.com/en-us/players/31976-h.hurkacz",
-          "checkedAt": "2026-12-12T22:30:00+09:00",
-          "claims": [
-            "1.95m, 브로츠와프, 오른손, 최고 6위"
-          ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch1-players-editorial-review.json"
-        },
-        {
-          "official": true,
-          "url": "https://www.atptour.com/en/news/hurkacz-july-2025-surgery",
-          "checkedAt": "2026-12-12T22:30:00+09:00",
-          "claims": [
-            "2025-07-03 오른쪽 무릎 관절경 수술(활막 제거)",
-            "2024 윔블던 필스전 오른쪽 반월판 파열"
-          ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch1-players-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch36-HZ-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-16T20:14:00+09:00",
+        "reviewedAt": "2026-12-21T03:17:33+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/player-renderer-refresh-editorial-review.json",
-        "contentHash": "5acc3b4aec15424f9104217e749067c1521359328f86079d7922717fd89437dc"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch36-HZ-editorial-review.json",
+        "contentHash": "29bbca8499362533e3a48358453c27251dd6dd4e7a80c356d533299d2499d204"
       },
       "reviewHistory": [
         {
