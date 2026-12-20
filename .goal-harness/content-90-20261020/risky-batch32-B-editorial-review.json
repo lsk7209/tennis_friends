@@ -1,0 +1,609 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-19T21:51:44+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/brandon-nakashima, /players/corentin-moutet, /players/flavio-cobolli, /players/jakub-mensik, /players/jaume-munar (static pages, branch content/risky-batch-32, male.ts entries and player-search-seo.ts)",
+  "sourceAccess": "WebFetch로 직접 열람: 다섯 선수의 롤랑가로스 공식 선수 페이지(단식·복식 연도별 표, 최고·현재 순위, 타이틀 수, 출생지), 다섯 선수의 ATP 바이오(갱신일 2026-08-26~11-16), 각 signatureMatch sourceUrl, 페이지가 인용한 결승·준결승·데이비스컵·레이버컵·리옹·호주오픈 ATP 기사 23건. WebSearch(allowed_domains atptour.com)로 바이오 갱신일 이후 결승을 검색했으나 새 결승은 찾지 못함(나카시마 레이버컵·상하이, 멘시크 상하이·도하 4강, 무나르 도쿄 4강, 코볼리 니토 파이널스·2026 데이비스컵만 확인). atptour.com 개요·랭킹 이력·타이틀 페이지는 열지 않음(템플릿만 반환). 니토 파이널스 '첫 출전'은 공식 자료에서 확인하지 못함.",
+  "items": [
+    {
+      "route": "/players/brandon-nakashima",
+      "contentHash": "264d4f9dd42575f8a4ac5e71eba96ad7916e75548f8a81e3de53520660e5340b",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "롤랑가로스 공식 선수 페이지의 단식·복식 그랜드슬램 기록(2020~2026)과 페이지 표가 모든 대회·연도에서 일치합니다.",
+        "단식 결승 다섯 번(2021 로스카보스·애틀랜타, 2022 샌디에이고 우승, 2026 브리즈번·몬트리올)이 ATP 몬트리올 준결승 기사의 '다섯 번째 투어 레벨 결승'과 맞고, 브리즈번·몬트리올 점수와 상대도 ATP 기사와 같습니다.",
+        "2025 델레이비치 복식 우승(케크마노비치, 해리슨·킹 조 상대 7-6(3), 1-6, 10-3)이 ATP 기사와 일치하고, 롤랑가로스 페이지의 복식 타이틀 1개와도 맞습니다.",
+        "대표 경기 카드(2022 샌디에이고 결승, 6-4 6-4, 21살, 세 번째 결승이자 그해 첫 결승, 지론 3번 시드)가 sourceUrl 기사와 정확히 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ '커리어 최고 순위' / whyNotable",
+          "reason": "최고 16위는 맞지만(ATP 2026년 9월 25일 레이버컵 기사가 'career-high World No. 16'으로 확인), 페이지가 인용한 ATP 바이오(2026년 8월 27일 갱신)는 'career-high No. 17'로 적고 있어 독자가 두 공식 자료의 차이를 알 수 없습니다.",
+          "fix": "최고 16위의 근거로 ATP 레이버컵 기사(2026년 9월 25일, 당시 커리어 하이 16위)를 추가하고, ATP 바이오의 17위는 8월 시점 기록이라고 한 줄 밝히세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "FAQ '커리어 최고 순위'",
+          "reason": "최고 순위의 달성 시점을 보여 주는 공식 자료를 연결하지 않았습니다(롤랑가로스 페이지는 날짜가 없음).",
+          "fix": "레이버컵 ATP 기사 링크를 최고 순위 문장에 붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable 결승 표",
+          "reason": "2021년 로스카보스·애틀랜타 결승의 상대와 점수가 비어 있어 표가 다른 행보다 정보가 적습니다.",
+          "fix": "ATP 기사로 두 결승의 상대·점수를 확인해 채우거나, 바이오에 결과가 없다고 명시하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 확인할 점'",
+          "reason": "관찰 항목이 이 선수에 특화되지 않은 일반 문장이라 깊이를 더하지 못합니다.",
+          "fix": "공식 기사에 나온 이 선수의 실제 경기 장면(예: 몬트리올 결승 2세트 타이브레이크)과 연결해 다시 쓰세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable·signatureMatch·FAQ",
+          "reason": "Marcos Giron을 '마커스 지론'으로 적었습니다. Marcos는 '마르코스'가 맞습니다.",
+          "fix": "'마르코스 지론'으로 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-nakashima",
+          "url": "https://www.rolandgarros.com/en-us/players/41418-b.nakashima",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "샌디에이고 출생, 1.87m, 오른손",
+            "최고 16위, 현재 19위, 단식 1·복식 1 타이틀",
+            "그랜드슬램 단식·복식 연도별 기록 전부"
+          ]
+        },
+        {
+          "id": "atp-bio-nakashima",
+          "url": "https://www.atptour.com/en/players/brandon-nakashima/n0ae/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "2026년 8월 27일 갱신, 커리어 하이 17위(8월) 표기",
+            "2021 로스카보스·애틀랜타 결승, 2022 샌디에이고 우승, 2022 넥스트 젠 5-0 우승·2021 4강",
+            "부모 배경, 2019 ACC 신입생, 로딕·피시 기록, 2026 몬트리올 결승·신시내티 4강"
+          ]
+        },
+        {
+          "id": "atp-sd-2022",
+          "url": "https://www.atptour.com/en/news/nakashima-giron-san-diego-2022-final",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "signatureMatch: 6-4 6-4, 21살, 세 번째 결승, 지론 3번 시드"
+          ]
+        },
+        {
+          "id": "atp-brisbane-2026",
+          "url": "https://www.atptour.com/en/news/medvedev-nakashima-brisbane-2026-sunday",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "브리즈번 결승 2-6, 6-7(1), 라이브 31위"
+          ]
+        },
+        {
+          "id": "atp-montreal-sf",
+          "url": "https://www.atptour.com/en/news/jodar-nakashima-montreal-2026-wednesday",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "다섯 번째 투어 결승·ATP 250 초과 첫 결승, 인용문"
+          ]
+        },
+        {
+          "id": "atp-montreal-f",
+          "url": "https://www.atptour.com/en/news/shelton-nakashima-montreal-2026-thursday-final",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "몬트리올 결승 3-6, 6-7(4)"
+          ]
+        },
+        {
+          "id": "atp-delray-dbl",
+          "url": "https://www.atptour.com/en/news/kecmanovic-nakashima-delray-beach-2025-doubles-final",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "2025 델레이비치 복식 우승, 첫 복식 결승"
+          ]
+        },
+        {
+          "id": "atp-lavercup",
+          "url": "https://www.atptour.com/en/news/ruud-cerundolo-mensik-nakashima-laver-cup-2026-friday",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "멘시크전 6-1 3-6 10-7, 1-1, 커리어 하이 16위"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/corentin-moutet",
+      "contentHash": "4cf9cd093f147be607db60a76b70fc341805caebc95e7e76285ecdf637b4f846",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "롤랑가로스 공식 페이지의 단식(2018~2026)·복식(2017~2026) 기록과 최고 성적 표가 모두 일치합니다.",
+        "투어 결승 세 번(2020 도하 루블레프, 2025 마요르카 크리에크스푸르 5-7 6-7(3), 2025 알마티 메드베데프 5-7 6-4 3-6)이 ATP 기사와 맞고 알마티 기사의 '세 번째 투어 레벨 결승'과도 일치합니다.",
+        "커리어 하이 30위(2026년 4월)가 ATP 바이오와 롤랑가로스 페이지 양쪽과 일치합니다.",
+        "손목 부상과 리옹 복귀(94위, 9승 19패, 3시간 21분)를 ATP 기사 그대로 전하고 추가 부상 정보는 추측하지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable 셋째 항목",
+          "reason": "루네전 승리 장소(로마)는 ATP 바이오 기준인데 같은 문장에 ATP 2026년 1월 22일 기사를 함께 붙였습니다. 이 기사는 두 톱10 승리를 다르게(퀸스클럽 중심으로) 서술해 출처가 문장을 그대로 뒷받침하지 않습니다.",
+          "fix": "로마 루네전은 ATP 바이오만 근거로 남기고, 1월 기사 인용은 프리츠전 또는 언더암 서비스 문단으로 옮기세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable 결승 표",
+          "reason": "2020년 도하 결승 점수가 없습니다.",
+          "fix": "ATP 자료로 도하 결승 점수를 확인해 넣거나 '점수 미확인'을 명시하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 확인할 점'",
+          "reason": "관찰 항목 일부가 일반론이라 선수 고유의 분석으로 이어지지 않습니다.",
+          "fix": "언더암 서비스 사례(호주오픈 매치 포인트, 마요르카 6회)와 직접 연결해 다시 쓰세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 표·fanAppeal",
+          "reason": "Tallon Griekspoor를 '탈론 크리에크스푸르', Ugo Humbert를 '우고 엄베르'로 적어 국내 통용 표기(탈론 흐릭스푸르/그릭스푸어, 위고 윙베르)와 거리가 큽니다.",
+          "fix": "통용 표기로 고치고 사이트 다른 페이지와 표기를 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-moutet",
+          "url": "https://www.rolandgarros.com/en-us/players/36358-c.moutet",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "파리 출생, 1.80m, 왼손",
+            "최고 30위, 현재 110위, 단식·복식 타이틀 0",
+            "그랜드슬램 단식·복식 연도별 기록 전부"
+          ]
+        },
+        {
+          "id": "atp-bio-moutet",
+          "url": "https://www.atptour.com/en/players/corentin-moutet/mw02/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "2026년 8월 27일 갱신, 커리어 하이 30위(2026년 4월)",
+            "2017 브레스트, 2020 도하 가스케 기록, 2022 US오픈 럭키 루저 4회전, 2022 51위",
+            "2024 RG 4회전·올림픽 3회전, 2025년 7월 톱50, 로마 루네·퀸스 프리츠"
+          ]
+        },
+        {
+          "id": "atp-mallorca-sf",
+          "url": "https://www.atptour.com/en/news/moutet-michelsen-griekspoor-auger-aliassime-mallorca-2025-sfs",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "도하 2020 결승 루블레프에게 패, 마요르카가 두 번째 결승"
+          ]
+        },
+        {
+          "id": "atp-mallorca-f",
+          "url": "https://www.atptour.com/en/news/griekspoor-moutet-mallorca-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "마요르카 결승 7-5 7-6(3) 크리에크스푸르 승"
+          ]
+        },
+        {
+          "id": "atp-almaty-f",
+          "url": "https://www.atptour.com/en/news/medvedev-moutet-almaty-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "signatureMatch: 7-5 4-6 6-3, 2시간 29분, 세 번째 결승, 무실세트, 커리어 하이 예정"
+          ]
+        },
+        {
+          "id": "atp-ao-feature",
+          "url": "https://www.atptour.com/en/news/moutet-australian-open-2026-feature",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "언더암 서비스 설명, 스쿨케이트·마이클 정, 37위"
+          ]
+        },
+        {
+          "id": "atp-lyon",
+          "url": "https://www.atptour.com/en/news/humbert-moutet-lyon-2026-tuesday",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "리옹 6-2 6-7(5) 7-6(4), 3시간 21분, 손목 부상, 94위, 9-19, 인용문"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/flavio-cobolli",
+      "contentHash": "4ea85fd3654eccede9c5f9d78210c178431d2f7ba5a7ad27324ab24ac9e5764f",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "단식 타이틀 3개(부쿠레슈티·함부르크·아카풀코)와 결승 6회 표가 ATP 바이오(11월 16일 갱신)·ATP 결승 기사·롤랑가로스 페이지(타이틀 3)와 모두 일치합니다.",
+        "2026 롤랑가로스 결승 점수(1-6 6-4 4-6 7-6(5) 1-6), 4시간 16분, 10번 시드, 톱10 데뷔 확정이 롤랑가로스 공식 기사와 일치합니다.",
+        "그랜드슬램 단식·복식 최고 성적이 롤랑가로스 페이지 기록표와 모든 대회에서 맞습니다.",
+        "커리어 하이 6위(2026년 8월)·톱10 진입(6월)이 ATP 바이오와 롤랑가로스 페이지 양쪽으로 확인됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "whyNotable 셋째 항목·FAQ 마지막",
+          "reason": "니토 ATP 파이널스 '처음 출전'은 인용한 ATP 2026년 11월 20일 기사에 나오지 않습니다(기사는 0승 3패와 알카라스전 4-6 1-6만 확인).",
+          "fix": "'처음 출전'을 뒷받침하는 공식 자료를 붙이거나 표현을 빼세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable 결승 표",
+          "reason": "2024년 워싱턴 결승의 상대와 점수가 없습니다.",
+          "fix": "ATP 기사로 상대·점수를 확인해 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 확인할 점'",
+          "reason": "관찰 항목이 일반론입니다.",
+          "fix": "롤랑가로스 결승 4·5세트 흐름 등 실제 기사 내용과 연결해 다시 쓰세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-cobolli",
+          "url": "https://www.rolandgarros.com/en-us/players/42928-f.cobolli",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "피렌체 출생, 1.82m, 오른손",
+            "최고 6위, 현재 7위, 단식 3·복식 0 타이틀",
+            "그랜드슬램 단식·복식 연도별 기록 전부"
+          ]
+        },
+        {
+          "id": "atp-bio-cobolli",
+          "url": "https://www.atptour.com/en/players/flavio-cobolli/c0e9/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "2026년 11월 16일 갱신, 커리어 하이 6위(8월), 톱10 6월, 톱100 2023년 10월",
+            "주니어 8위, 2020 RG 주니어 복식 우승, 2021 파르마 데뷔",
+            "2024 워싱턴 결승, 2025 부쿠레슈티·함부르크 우승, 2026 뮌헨·RG 결승, 윔블던 8강 2회"
+          ]
+        },
+        {
+          "id": "rg-final-2026",
+          "url": "https://www.rolandgarros.com/en-us/article/2026-edition-zverev-cobolli-final-report",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "signatureMatch 점수·시간·시드·톱10 데뷔·파나타/시너 언급"
+          ]
+        },
+        {
+          "id": "atp-hamburg",
+          "url": "https://www.atptour.com/en/news/rublev-cobolli-hamburg-2025-final-saturday",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "함부르크 6-2 6-4, ATP 500, 부쿠레슈티 첫 클레이 타이틀"
+          ]
+        },
+        {
+          "id": "atp-acapulco",
+          "url": "https://www.atptour.com/en/news/cobolli-tiafoe-acapulco-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "아카풀코 7-6(4) 6-4, 세 번째·첫 하드 타이틀, 알카라스·시너·피스"
+          ]
+        },
+        {
+          "id": "atp-munich",
+          "url": "https://www.atptour.com/en/news/shelton-cobolli-munich-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "뮌헨 결승 2-6 5-7, 4강 즈베레프 승"
+          ]
+        },
+        {
+          "id": "atp-nitto",
+          "url": "https://www.atptour.com/en/news/alcaraz-cobolli-nitto-atp-finals-2026-friday",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "알카라스전 4-6 1-6, 라운드로빈 0-3"
+          ]
+        },
+        {
+          "id": "atp-dc-2025",
+          "url": "https://www.atptour.com/en/news/italy-spain-davis-cup-finals-2025-sunday",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "무나르전 1-6 7-6(5) 7-5, 이탈리아 3년 연속 우승"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/jakub-mensik",
+      "contentHash": "5dc7e7b8ce509eb79eddc0e173946942d4b786c03fc00087dd50e466cb41faf2",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "결승 세 번(2024 도하 하차노프 6-7(12) 4-6, 2025 마이애미 조코비치 7-6(4) 7-6(4) 우승, 2026 오클랜드 바에스 6-3 7-6(7) 우승)이 ATP 기사와 정확히 일치하고 롤랑가로스 페이지 타이틀 2개와 맞습니다.",
+        "그랜드슬램 단식(2023~2026)·복식(2025 윔블던 1회전) 최고 성적이 롤랑가로스 페이지와 일치합니다.",
+        "커리어 하이 12위(2026년 3월)가 ATP 바이오와 롤랑가로스 페이지 양쪽으로 확인됩니다.",
+        "대표 경기 카드(마이애미 결승, 19살, 커리어 하이 24위 예정, 2년 전 390위)가 sourceUrl 기사와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm 2026년 도하",
+          "reason": "도하 4강 이후 결과(패배 상대)가 없어 2026년 흐름이 끊겨 보입니다.",
+          "fix": "도하 4강 패배 상대(ATP 영상 제목 기준 아르튀르 피스)를 ATP 기사로 확인해 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 확인할 점'",
+          "reason": "관찰 항목이 일반론입니다.",
+          "fix": "마이애미·오클랜드 타이브레이크 세트 등 기사 내용과 연결하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-mensik",
+          "url": "https://www.rolandgarros.com/en-us/players/47921-j.mensik",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "프로스테요프 출생, 1.95m, 오른손",
+            "최고 12위, 현재 15위, 단식 2·복식 0 타이틀",
+            "그랜드슬램 단식·복식 연도별 기록 전부"
+          ]
+        },
+        {
+          "id": "atp-bio-mensik",
+          "url": "https://www.atptour.com/en/players/jakub-mensik/m0ni/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "2026년 8월 26일 갱신, 커리어 하이 12위(2026년 3월), 도하 시너전 승리",
+            "2024 도하 결승, 2025 마이애미·2026 오클랜드 우승",
+            "2022 AO 주니어 결승, 2023 프라하 챌린저, 2023 US오픈 3회전"
+          ]
+        },
+        {
+          "id": "atp-doha-2024",
+          "url": "https://www.atptour.com/en/news/mensik-khachanov-doha-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "도하 결승 하차노프 7-6(12) 6-4, 18살, 머레이·루블레프·몽피스 승"
+          ]
+        },
+        {
+          "id": "atp-miami-2025",
+          "url": "https://www.atptour.com/en/news/djokovic-mensik-miami-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "signatureMatch 점수·나이·두 번째 최연소·24위·390위"
+          ]
+        },
+        {
+          "id": "atp-auckland",
+          "url": "https://www.atptour.com/en/news/mensik-baez-auckland-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "오클랜드 6-3 7-6(7), 두 번째 타이틀"
+          ]
+        },
+        {
+          "id": "atp-rg-sf",
+          "url": "https://www.atptour.com/en/news/zverev-mensik-roland-garros-2026-friday-sf",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "RG 4강 즈베레프 7-5 6-2 3-6 6-3, 8강 폰세카"
+          ]
+        },
+        {
+          "id": "atp-lavercup",
+          "url": "https://www.atptour.com/en/news/ruud-cerundolo-mensik-nakashima-laver-cup-2026-friday",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "나카시마전 1-6 6-3 7-10, 팀 유럽"
+          ]
+        },
+        {
+          "id": "atp-dc-2026",
+          "url": "https://www.atptour.com/en/news/italy-czechia-davis-cup-2026",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "무세티전 3-6 4-6, 준결승, 2026년 11월 27일"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/jaume-munar",
+      "contentHash": "1cc1e3dd5e9cd88dd351f2d8ebf5219fd8d2a6d054186481af565aedfc8acf49",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "단식과 복식 그랜드슬램 최고 성적을 모두 표로 보여 주며, 롤랑가로스 페이지 기록표(단식 2018~2026, 복식 2019~2026)와 모든 칸이 일치합니다.",
+        "유일한 투어 결승(2021 마르베야, 카레뇨 부스타에게 패, 알카라스 승)과 타이틀 0개가 ATP 바이오·롤랑가로스 페이지와 일치합니다.",
+        "커리어 하이 33위(2025년 12월), 챌린저 결승 10승 8패, 주니어 기록이 ATP 바이오와 일치합니다.",
+        "대표 경기 카드(2026 도쿄 4강, 예선 통과 64위, 7-5 3-6 1-6, 3-5에서 16포인트 연속)가 sourceUrl 기사와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "whyNotable 넷째 항목·fanAppeal 둘째 항목",
+          "reason": "'그랜드슬램 2회전 11연패 끝에 2025년 US오픈 4회전'이라는 표현은 연패가 US오픈에서 끝난 것처럼 읽힙니다. ATP 2025년 8월 31일 기사와 롤랑가로스 기록표에 따르면 연패는 2025년 윔블던 3회전에서 먼저 끊겼습니다.",
+          "fix": "'2회전 11연패를 2025년 윔블던 3회전으로 끊고, 이어 US오픈 4회전에 올랐다'로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable 둘째 항목·FAQ 첫 질문",
+          "reason": "2021년 마르베야 결승 점수가 없습니다.",
+          "fix": "ATP 자료로 결승 점수를 확인해 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 확인할 점'",
+          "reason": "관찰 항목이 일반론입니다.",
+          "fix": "도쿄 4강 기사에서 묘사한 랠리 흐름 변화와 연결해 다시 쓰세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-munar",
+          "url": "https://www.rolandgarros.com/en-us/players/33529-j.munar",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "산타니(마요르카) 출생, 1.82m, 오른손",
+            "최고 33위, 현재 70위, 단식·복식 타이틀 0",
+            "그랜드슬램 단식·복식 연도별 기록 전부"
+          ]
+        },
+        {
+          "id": "atp-bio-munar",
+          "url": "https://www.atptour.com/en/players/jaume-munar/mu94/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "2026년 8월 27일 갱신, 커리어 하이 33위(2025년 12월)",
+            "2021 마르베야 결승, 즈베레프·루드 승리, 챌린저 10-8, 바트 발터스도르프",
+            "주니어 기록, 2018 넥스트 젠 4강, 2019 52위, 2025년 7월 톱50, 윔블던 부블리크"
+          ]
+        },
+        {
+          "id": "atp-uso-feature",
+          "url": "https://www.atptour.com/en/news/munar-us-open-2025-feature",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "2회전 11연패와 윔블던 3회전, 공격적 플레이, 의사 인용, 안도라"
+          ]
+        },
+        {
+          "id": "atp-tokyo-sf",
+          "url": "https://www.atptour.com/en/news/alcaraz-munar-tokyo-2026-sf-monday",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "signatureMatch 점수·64위 예선·16포인트·수비 묘사"
+          ]
+        },
+        {
+          "id": "atp-dc-2025",
+          "url": "https://www.atptour.com/en/news/italy-spain-davis-cup-finals-2025-sunday",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "코볼리전 6-1 6-7(5) 5-7"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-19T21:51:44+09:00",
+  "postReviewEdits": []
+}

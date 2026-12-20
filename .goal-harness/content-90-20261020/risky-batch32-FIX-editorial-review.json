@@ -1,0 +1,240 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-20T19:45:12+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/arthur-fils (정적 페이지 src/app/players/arthur-fils/page.tsx → PlayerArticlePage.tsx, male.ts 'arthur-fils' 항목과 player-search-seo.ts 'arthur-fils'를 현재 작업 트리 기준으로 검토; new-30.ts·female.ts에 항목 없음)",
+  "sourceAccess": "WebFetch로 직접 다시 연 자료: rolandgarros.com 선수 페이지(단식·복식 연도별 표), ATP 바이오(2026-11-15 갱신 저장본), ATP 랭킹 기사 2026-11-23(저장본), ATP 신시내티·바르셀로나·도하 4강·도하 결승·안트베르펜 2023·함부르크 2024·도쿄 2024·보르도 챌린저 2024·브뤼셀(레이스 10-26)·조다르·즈베레프·반 아쉬·호주오픈 불참·롤랑가로스 기권·토리노 특집 기사. WebSearch(atptour.com)로 2023~2026 결승 기사를 찾아 추가 투어 결승이 없음을 확인. atptour.com titles-and-finals 페이지는 열지 않음(빈 템플릿 안내). 내부 링크 5개(/players/frances-tiafoe, andrey-rublev, carlos-alcaraz, alexander-zverev, alex-michelsen) 모두 저장소에 존재. 한자·가나 연속 문자 없음. 참고: male.ts 다른 선수 항목(1760행, 2024 리오 오픈 카드)에는 '아르튀르 필스' 표기가 남아 있으나 이 경로 밖이라 감점하지 않음.",
+  "items": [
+    {
+      "route": "/players/arthur-fils",
+      "contentHash": "b8dfa66a4c3767fbf50a35e63d0f5bcf98d48bf0c777501f52a70ff3d95772d3",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "롤랑가로스 공식 선수 페이지의 복식 표(롤랑가로스 1회전 2023, 윔블던 2회전 2023, US오픈 1회전 2023·2024, 호주오픈 기록 없음)가 그대로 표로 추가되어 지난 리뷰의 거부권 사유가 해소됐습니다.",
+        "그랜드슬램 단식 표의 대회별 최고 성적과 연도(호주오픈·롤랑가로스 3회전 2025, 윔블던 4회전 2024, US오픈 2회전 2023·2024)와 2026년 윔블던 2회전·US오픈 1회전이 공식 페이지와 일치합니다.",
+        "커리어 최고 단식 6위를 2026년 11월 23일 ATP 랭킹 기사로 날짜와 함께 확정했고, 롤랑가로스 페이지의 최고 6위·복식 185위와도 맞습니다.",
+        "ATP 투어 단식 타이틀 5개(리옹 2023, 함부르크·도쿄 2024, 바르셀로나·신시내티 2026)와 결승 패배(안트베르펜 2023 버블릭, 도하 2026 알카라스)가 ATP 기사와 일치하고, 도하 4강 기사로 2024년 10월~2026년 2월 사이 결승이 없음을 확인했습니다.",
+        "한글 이름이 본문·FAQ·SEO 모두 '아서 필스'로 통일됐고, 주니어 결승 상대도 '뤼카 반 아쉬(Luca Van Assche)', 4-6 2-6으로 ATP 기사와 맞습니다.",
+        "2026년 호주오픈 불참(등 부상 회복)과 롤랑가로스 기권(로마에서 느낀 엉덩이 쪽 통증, 2주 연습 불가)을 진단명 없이 ATP 기사 표현대로 전했습니다.",
+        "표마다 caption·scope·aria-label이 있고 외부 링크가 새 창 안내와 함께 본문에 걸려 있어 출처 추적이 쉽습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory 주요 기록 표 2024년 행",
+          "reason": "ATP 공식 기사(2024년 5월 19일)는 필스가 보르도 챌린저 결승에서 페드로 마르티네스를 6-2, 6-3으로 이겨 두 번째 챌린저 타이틀을 땄다고 적었지만, 페이지에는 챌린저 타이틀이 전혀 없습니다. 페이지가 'ATP 투어 단식 타이틀'로 범위를 밝혀 틀린 문장은 아니므로 거부권 대신 감점합니다.",
+          "fix": "2024년 행에 '5월 보르도 챌린저 단식 타이틀(통산 두 번째 챌린저 타이틀, ATP 기사)'을 추가하고, 첫 챌린저 타이틀도 ATP 자료로 확인되면 함께 적기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "growthStory",
+          "reason": "결승 정보가 연도별 요약 표·본문·recentForm에 흩어져 있어 투어 결승 전체(7회: 5승 2패)를 한눈에 보기 어렵습니다.",
+          "fix": "연도·대회·상대·점수·결과 열을 가진 'ATP 투어 단식 결승' 표를 따로 두기."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory 2023·2024년 행",
+          "reason": "ATP 기사로 확인되는 함부르크 2024 결승(즈베레프 상대 6-3, 3-6, 7-6(1), 2024년 7월 21일)과 도쿄 2024 결승(위고 욍베르 상대 5-7, 7-6(6), 6-3), 리옹 2023 결승 상대(F. 세룬돌로, ATP 바이오)가 빠지거나 상대 이름이 없습니다. 챌린저 성적도 없습니다.",
+          "fix": "ATP 함부르크·도쿄 결승 기사 링크와 함께 점수·상대(도쿄: 위고 욍베르(Ugo Humbert))를 결승 표에 적기."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle 첫 문단, signatureMatch 날짜",
+          "reason": "'이번에 연 공식 자료에 적혀 있지 않아 다루지 않습니다'는 편집 과정을 독자에게 설명하는 문장이고, 대표 경기 날짜가 '2026년 8월'로만 되어 있어 출처의 8월 23일보다 덜 정확합니다.",
+          "fix": "백핸드 관련 문장은 삭제하거나 '공식 자료에 백핸드 유형은 나와 있지 않습니다'로 줄이고, 날짜를 '2026년 8월 23일'로 쓰기."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-player",
+          "url": "https://www.rolandgarros.com/en-us/players/47762-a.fils",
+          "official": true,
+          "checkedAt": "2026-12-20T09:50:00+09:00",
+          "claims": [
+            "출생 2004년 6월 12일 봉두플, 키 1.85m, 오른손잡이",
+            "최고 단식 6위, 최고 복식 185위, 현재 6위, 단식 타이틀 5개",
+            "그랜드슬램 단식 연도별: 2023 RG 1R·W 1R·USO 2R; 2024 AO 2R·RG 1R·W 4R·USO 2R; 2025 AO 3R·RG 3R; 2026 W 2R·USO 1R",
+            "그랜드슬램 복식: 2023 RG 1R·W 2R·USO 1R, 2024 USO 1R, 호주오픈 없음"
+          ]
+        },
+        {
+          "id": "atp-rankings-1123",
+          "url": "https://www.atptour.com/en/news/alcaraz-pif-atp-rankings-23-november-2026",
+          "official": true,
+          "checkedAt": "2026-12-20T09:51:00+09:00",
+          "claims": [
+            "2026년 11월 23일 랭킹에서 한 계단 올라 커리어 최고 6위(저장본, 2026-12-19 수집)"
+          ]
+        },
+        {
+          "id": "atp-bio",
+          "url": "https://www.atptour.com/en/players/arthur-fils/f0f1/bio",
+          "official": true,
+          "checkedAt": "2026-12-20T09:52:00+09:00",
+          "claims": [
+            "2026년 11월 15일 갱신본: 5세에 아버지와 시작, 12세 프랑스 연맹",
+            "리옹 2023(112위 와일드카드, F. 세룬돌로 상대), 함부르크 2024(4위 즈베레프), 도쿄 2024(챔피언십 포인트 극복, 욍베르)",
+            "2021 RG 주니어 복식 우승(음페치 페리카르), 주니어 단식 결승 패배(반 아쉬), 16세 1,035위 예선 데뷔",
+            "2023 넥스트 젠 결승 패배(메제도비치), 2026 마이애미·마드리드 4강, 몽피스 이후 첫 프랑스인 파이널스 출전",
+            "우상 페더러, 이후 조코비치·나달; 꿈 인용문"
+          ]
+        },
+        {
+          "id": "atp-cincy-final",
+          "url": "https://www.atptour.com/en/news/fils-tiafoe-cincinnati-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-20T09:54:00+09:00",
+          "claims": [
+            "2026년 8월 23일 티아포 상대 6-3, 1-6, 6-0",
+            "다섯 번째 ATP 투어 트로피, 첫 마스터스 1000, 2014년 이후 첫 프랑스인 마스터스 1000 챔피언, 커리어 최고 11위 상승"
+          ]
+        },
+        {
+          "id": "atp-hamburg-2024",
+          "url": "https://www.atptour.com/en/news/fils-zverev-hamburg-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-20T09:56:00+09:00",
+          "claims": [
+            "2024년 7월 21일 즈베레프 상대 6-3, 3-6, 7-6(1), 통산 두 번째 투어 타이틀"
+          ]
+        },
+        {
+          "id": "atp-tokyo-2024",
+          "url": "https://www.atptour.com/en/news/humbert-fils-tokyo-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-20T09:56:00+09:00",
+          "claims": [
+            "도쿄 2024 결승 욍베르 상대 5-7, 7-6(6), 6-3, 챔피언십 포인트 극복, 통산 세 번째 투어 타이틀"
+          ]
+        },
+        {
+          "id": "atp-doha-sf",
+          "url": "https://www.atptour.com/en/news/alcaraz-rublev-doha-2026-sf",
+          "official": true,
+          "checkedAt": "2026-12-20T09:55:00+09:00",
+          "claims": [
+            "도하 2026 4강 멘식 상대 승리, 도쿄 2024 이후 첫 투어 결승, 등 부상 8개월"
+          ]
+        },
+        {
+          "id": "atp-doha-final",
+          "url": "https://www.atptour.com/en/news/alcaraz-doha-2026-reaction-final",
+          "official": true,
+          "checkedAt": "2026-12-20T09:58:00+09:00",
+          "claims": [
+            "2026년 2월 22일 알카라스가 50분 만에 3게임만 내주고 승리"
+          ]
+        },
+        {
+          "id": "atp-barcelona",
+          "url": "https://www.atptour.com/en/news/fils-rublev-barcelona-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-20T09:57:00+09:00",
+          "claims": [
+            "2026년 4월 19일 루블레프 상대 6-2, 7-6(2), 도쿄 2024 이후 첫 타이틀, 8개월 부상 인용문"
+          ]
+        },
+        {
+          "id": "atp-antwerp-2023",
+          "url": "https://www.atptour.com/en/news/fils-bublik-antwerp-2023-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-20T09:57:00+09:00",
+          "claims": [
+            "2023년 10월 22일 버블릭이 6-4, 6-4로 승리"
+          ]
+        },
+        {
+          "id": "atp-race-1026",
+          "url": "https://www.atptour.com/en/news/fils-pif-atp-live-race-to-turin-26-october-2026",
+          "official": true,
+          "checkedAt": "2026-12-20T09:57:00+09:00",
+          "claims": [
+            "브뤼셀 2026 8강 미첼슨 상대 승리, 4강 스트루프에게 패배, 시즌 여섯 번째 투어 4강"
+          ]
+        },
+        {
+          "id": "atp-jodar",
+          "url": "https://www.atptour.com/en/news/fils-jodar-nitto-atp-finals-2026-tuesday",
+          "official": true,
+          "checkedAt": "2026-12-20T09:58:00+09:00",
+          "claims": [
+            "2026년 11월 17일 조다르 상대 4-6, 6-2, 6-2, 첫 경기 셸턴에게 패배, 그 주 커리어 최고 7위"
+          ]
+        },
+        {
+          "id": "atp-zverev",
+          "url": "https://www.atptour.com/en/news/zverev-fils-nitto-atp-finals-2026-thursday",
+          "official": true,
+          "checkedAt": "2026-12-20T09:57:00+09:00",
+          "claims": [
+            "2026년 11월 19일 즈베레프 6-4, 7-6(6) 승리, 필스 탈락",
+            "즈베레프: 힘이 커서 매우 어려운 상대"
+          ]
+        },
+        {
+          "id": "atp-van-assche",
+          "url": "https://www.atptour.com/en/news/five-things-to-know-about-luca-van-assche",
+          "official": true,
+          "checkedAt": "2026-12-20T09:58:00+09:00",
+          "claims": [
+            "2021 RG 주니어 단식 결승 반 아쉬가 필스를 6-4, 6-2로 꺾음"
+          ]
+        },
+        {
+          "id": "atp-ao-2026-wd",
+          "url": "https://www.atptour.com/en/news/fils-australia-2026-withdrawal",
+          "official": true,
+          "checkedAt": "2026-12-20T09:55:00+09:00",
+          "claims": [
+            "2026년 1월 3일 기사: 등 부상 회복으로 1월 대회·호주오픈 불참"
+          ]
+        },
+        {
+          "id": "atp-rg-2026-wd",
+          "url": "https://www.atptour.com/en/news/fils-roland-garros-2026-withdrawal",
+          "official": true,
+          "checkedAt": "2026-12-20T09:55:00+09:00",
+          "claims": [
+            "2026년 5월 23일 기사: 로마에서 엉덩이 쪽 통증, 2주 연습 불가, 허리·엉덩이·장요근 중 어디인지 모름"
+          ]
+        },
+        {
+          "id": "atp-bordeaux-2024",
+          "url": "https://www.atptour.com/en/news/fils-martinez-bordeaux-challenger-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-20T09:59:00+09:00",
+          "claims": [
+            "2024년 5월 19일 보르도 챌린저 결승 마르티네스 상대 6-2, 6-3, 통산 두 번째 챌린저 타이틀(페이지 누락, 감점 근거)"
+          ]
+        },
+        {
+          "id": "atp-turin-feature",
+          "url": "https://www.atptour.com/en/news/fils-turin-chase-2026-feature",
+          "official": true,
+          "checkedAt": "2026-12-20T09:59:00+09:00",
+          "claims": [
+            "2025년 6월~2026년 2월 등 부상 공백(토론토 제외), 2026 도하 결승·마이애미 4강·바르셀로나·신시내티 타이틀, 롤랑가로스 불참"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-20T19:45:12+09:00",
+  "postReviewEdits": []
+}
