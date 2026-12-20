@@ -1,0 +1,352 @@
+{
+  "author": "Risky batch 37 ATP author J (executor)",
+  "createdAt": "2026-12-20T00:00:00+09:00",
+  "items": [
+    {
+      "route": "/players/alexander-bublik",
+      "readerQuestion": "알렉산더 버블릭은 어떤 타이틀과 결승, 그랜드슬램 성적을 남긴 선수인가?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "alexander-bublik",
+          "field": "longBio",
+          "newValue": "러시아 가치나에서 태어나 카자흐스탄을 대표하는 오른손잡이 선수(키 1.95m)입니다. ATP 투어 단식 타이틀은 2022년 몽펠리에, 2023년 할레·안트베르펜, 2024년 몽펠리에, 2025년 할레·슈타트·키츠뷔엘·항저우, 2026년 홍콩 9개입니다. 2026년 1월 단식 커리어 최고 10위에 올랐고, 그랜드슬램 단식 최고 성적은 2025년 롤랑가로스 8강입니다. 출처: ATP 바이오·결승 기사, 롤랑가로스 공식 선수 페이지."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "alexander-bublik",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2026년 1월 단식 커리어 최고 10위에 오르고 ATP 투어 단식 타이틀 9개를 딴 카자흐스탄의 알렉산더 버블릭. 2025년에만 4개 대회에서 우승했습니다.",
+            "whyNotable": "<p>알렉산더 버블릭(Alexander Bublik)은 러시아 가치나에서 태어나 카자흐스탄을 대표하는 오른손잡이 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/29098-a.bublik\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.95m, 최고 단식 순위 10위, 최고 복식 순위 47위, 단식 타이틀 9개를 표시합니다(2026년 12월 20일 확인).</p><ul><li><a href=\"https://www.atptour.com/en/players/alexander-bublik/bk92/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 2025년 롤랑가로스에서 8강에 올라 카자흐스탄 대표 남자 선수로는 처음 그랜드슬램 8강에 진출했고, 2025년을 11위로 마쳤으며, 2026년 1월 단식 커리어 최고 10위에 올랐습니다.</li><li>같은 바이오는 2025년 할레·슈타트·키츠뷔엘·항저우 우승을 적었습니다.</li><li>2026년 1월 11일 홍콩 결승 승리 뒤 ATP 기사는 그의 투어 결승 전적을 9승 7패로 적었습니다(<a href=\"https://www.atptour.com/en/news/musetti-bublik-hong-kong-2026-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</li></ul>",
+            "playStyle": "<p>이 페이지는 버블릭의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 기본 정보는 오른손잡이, 키 1.95m입니다(<a href=\"https://www.rolandgarros.com/en-us/players/29098-a.bublik\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>).</p><p>롤랑가로스 공식 선수 페이지 소개글은 그를 창의성이 큰 선수로 소개하고, ATP 바이오는 2025 시즌 전 클레이 전적 21승 32패에서 2025년 클레이 16승 5패를 기록했다고 적었습니다. 소개글의 평가는 해당 페이지의 표현이며 이 페이지의 평가가 아닙니다.</p><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>첫 서비스가 들어간 포인트와 아닌 포인트의 승패를 따로 세기</li><li>랠리 길이(4회 이하, 5~8회, 9회 이상)별로 누가 포인트를 땄는지 표시하기</li><li>타이브레이크에서 먼저 미니 브레이크를 한 쪽이 세트를 가져갔는지 적기</li></ul><p>이 항목은 관찰 기준의 예시일 뿐 선수를 평가한 결과가 아닙니다.</p>",
+            "growthStory": "<p>ATP 바이오에 따르면 두 살 때 아버지 스타니슬라프에게 테니스를 배우기 시작했습니다. ATP 2020 미디어 가이드는 2019년 10월 14일 당시 커리어 최고 48위를 적었습니다. 2022년 몽펠리에에서 다섯 번째 결승 만에 첫 투어 타이틀을 땄고, 2025년에 4개 타이틀을 더했습니다.</p><h3>ATP 투어 단식 결승</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"알렉산더 버블릭 ATP 투어 단식 결승(ATP 바이오·기사 기준, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>알렉산더 버블릭 ATP 투어 단식 결승(ATP 바이오·기사 기준, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과</th></tr></thead><tbody><tr><th scope=\"row\">2019년</th><td>뉴포트</td><td>결승 진출(ATP 2020 미디어 가이드)</td></tr><tr><th scope=\"row\">2019년</th><td>청두</td><td>결승 진출(ATP 2020 미디어 가이드)</td></tr><tr><th scope=\"row\">2021년</th><td>안탈리아</td><td>결승 진출, 준결승 부상으로 알렉스 디미노어(Alex de Minaur)와의 결승을 치르지 못함(ATP 기사)</td></tr><tr><th scope=\"row\">2022년</th><td>몽펠리에</td><td>우승, 2022년 2월 6일 당시 3위 알렉산더 즈베레프(Alexander Zverev) 상대, 다섯 번째 결승에서 첫 타이틀</td></tr><tr><th scope=\"row\">2023년</th><td>할레</td><td>우승(ATP 바이오)</td></tr><tr><th scope=\"row\">2023년</th><td>안트베르펜</td><td>우승, 2023년 10월 22일 아르튀르 피스(Arthur Fils)에게 6-4, 6-4 승리</td></tr><tr><th scope=\"row\">2024년</th><td>몽펠리에</td><td>우승, 2024년 2월 4일 보르나 초리치(Borna Coric)에게 5-7, 6-2, 6-3 승리(네 번째 타이틀)</td></tr><tr><th scope=\"row\">2025년</th><td>할레</td><td>우승(ATP 바이오: 대회 중 1위 야니크 신네르를 꺾음)</td></tr><tr><th scope=\"row\">2025년</th><td>슈타트</td><td>우승(ATP 바이오)</td></tr><tr><th scope=\"row\">2025년</th><td>키츠뷔엘</td><td>우승(ATP 바이오)</td></tr><tr><th scope=\"row\">2025년</th><td>항저우</td><td>우승, 2025년 9월 23일 발랑탱 루아예(Valentin Royer)에게 7-6(4), 7-6(4) 승리(여덟 번째 타이틀)</td></tr><tr><th scope=\"row\">2026년</th><td>홍콩</td><td>우승, 2026년 1월 11일 로렌초 무세티(Lorenzo Musetti)에게 7-6(2), 6-3 승리(아홉 번째 타이틀)</td></tr><tr><th scope=\"row\">2026년</th><td>키츠뷔엘</td><td>결승 진출, 2026년 7월 25일 캉탱 알리스(Quentin Halys)에게 4-6, 6-7(6) 패배</td></tr></tbody></table></div><p>출처: <a href=\"https://www.atptour.com/en/players/alexander-bublik/bk92/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>, <a href=\"https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-a-to-d.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2020 미디어 가이드</a>, <a href=\"https://www.atptour.com/en/news/alexander-bublik-first-time-winner-spotlight-montpellier\" target=\"_blank\" rel=\"noopener noreferrer\">2022 몽펠리에 기사</a>, <a href=\"https://www.atptour.com/en/news/fils-bublik-antwerp-2023-sunday-final\" target=\"_blank\" rel=\"noopener noreferrer\">2023 안트베르펜 기사</a>, <a href=\"https://www.atptour.com/en/news/bublik-coric-montpellier-2024-sunday-final\" target=\"_blank\" rel=\"noopener noreferrer\">2024 몽펠리에 기사</a>, <a href=\"https://www.atptour.com/en/news/bublik-royer-hangzhou-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">2025 항저우 기사</a>, <a href=\"https://www.atptour.com/en/news/musetti-bublik-hong-kong-2026-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">2026 홍콩 기사</a>, <a href=\"https://www.atptour.com/en/news/bublik-halys-kitzbuhel-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">2026 키츠뷔엘 기사</a>.</p><p>2023년 안트베르펜 기사는 그 우승 뒤 투어 결승 전적을 3승 6패로, 2026년 홍콩 기사는 9승 7패로 적었습니다. 위 표에 없는 결승도 있습니다.</p><h3>ATP 투어 복식</h3><p>ATP 바이오에 따르면 2021년 롤랑가로스 복식에서 같은 카자흐스탄의 안드레이 골루베프(Andrey Golubev)와 결승에 올랐고, 2020년 호주오픈 복식에서 미하일 쿠쿠시킨(Mikhail Kukushkin)과 4강에 올랐습니다. 롤랑가로스 공식 선수 페이지는 복식 타이틀 0개를 표시합니다.</p><h3>그랜드슬램 단식 대회별 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"알렉산더 버블릭 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지 기준, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>알렉산더 버블릭 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지 기준, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4회전</td><td>2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>8강</td><td>2025년</td></tr><tr><th scope=\"row\">윔블던</th><td>4회전</td><td>2023년, 2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>4회전</td><td>2025년</td></tr></tbody></table></div><h3>그랜드슬램 복식 대회별 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"알렉산더 버블릭 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지 기준)\" tabindex=\"0\"><table><caption>알렉산더 버블릭 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4강</td><td>2020년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>결승 진출</td><td>2021년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2019년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2022년, 2026년</td></tr></tbody></table></div>",
+            "signatureMatch": {
+              "title": "2026 홍콩 오픈 결승 vs 로렌초 무세티",
+              "date": "2026년 1월 11일",
+              "description": "버블릭은 로렌초 무세티(Lorenzo Musetti)를 7-6(2), 6-3으로 꺾고 아홉 번째 ATP 투어 타이틀을 땄습니다. ATP 기사는 이 승리로 그가 톱10 진입을 앞뒀다고 전했고, ATP 바이오는 2026년 1월 커리어 최고 10위를 적었습니다. 영상을 볼 때는 1세트 타이브레이크의 포인트 흐름을 적어 보세요(편집부 제안).",
+              "sourceUrl": "https://www.atptour.com/en/news/musetti-bublik-hong-kong-2026-sunday"
+            },
+            "fanAppeal": "<p>공식 기록으로 보면 버블릭은 첫 타이틀까지 결승 다섯 번이 걸렸고, 2025년 한 해에 잔디(할레), 클레이(슈타트·키츠뷔엘), 하드(항저우)에서 모두 우승했습니다. 클럽 선수라면 코트 종류별로 그의 결승 결과를 나눠 보는 것도 재미있습니다(편집부 제안).</p>",
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 20일.</strong></p><ul><li>2026년 1월 11일 홍콩에서 우승했고, 2026년 7월 25일 키츠뷔엘 결승에서 캉탱 알리스에게 졌습니다(ATP 기사).</li><li>롤랑가로스 공식 선수 페이지는 2026년 그랜드슬램 기록으로 호주오픈·윔블던 4회전, 롤랑가로스 1회전, US오픈 3회전을 표시하고, 현재 순위를 단식 25위, 복식 210위로 표시합니다(2026년 12월 20일 확인).</li></ul><p>최신 순위와 일정은 <a href=\"https://www.atptour.com/en/players/alexander-bublik/bk92/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 사이트</a>에서 확인하세요.</p>",
+            "faq": [
+              {
+                "question": "알렉산더 버블릭의 ATP 투어 단식 타이틀은 몇 개인가요?",
+                "answer": "9개입니다. 2022년 몽펠리에, 2023년 할레·안트베르펜, 2024년 몽펠리에, 2025년 할레·슈타트·키츠뷔엘·항저우, 2026년 홍콩에서 우승했습니다(ATP 바이오·기사, 롤랑가로스 공식 선수 페이지)."
+              },
+              {
+                "question": "커리어 최고 순위는 몇 위인가요?",
+                "answer": "단식 10위입니다. ATP 공식 바이오는 2026년 1월에 올랐다고 적었습니다. 복식 최고 순위는 롤랑가로스 공식 선수 페이지 기준 47위입니다."
+              },
+              {
+                "question": "그랜드슬램 단식 최고 성적은 무엇인가요?",
+                "answer": "2025년 롤랑가로스 8강입니다. ATP 바이오는 카자흐스탄 대표 남자 선수로 처음 그랜드슬램 8강에 올랐다고 적었습니다. 호주오픈(2026), 윔블던(2023, 2026), US오픈(2025)은 4회전이 최고입니다."
+              },
+              {
+                "question": "복식에서도 성적이 있나요?",
+                "answer": "2021년 롤랑가로스 복식에서 안드레이 골루베프와 결승에 올랐고, 2020년 호주오픈 복식에서 미하일 쿠쿠시킨과 4강에 올랐습니다(ATP 바이오, 롤랑가로스 공식 선수 페이지)."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "alexander-bublik",
+          "field": "title",
+          "newValue": "알렉산더 버블릭 프로필: ATP 단식 타이틀 9개·결승 기록·그랜드슬램 성적"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "alexander-bublik",
+          "field": "description",
+          "newValue": "카자흐스탄 알렉산더 버블릭의 ATP 투어 단식 타이틀 9개(2025년 4개, 2026 홍콩), 2026년 1월 커리어 최고 10위, 2025 롤랑가로스 8강, 2021 롤랑가로스 복식 결승을 공식 자료로 정리."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "alexander-bublik",
+          "field": "aliases",
+          "newValue": [
+            "알렉산더 버블릭",
+            "알렉산드르 부블리크",
+            "부블리크",
+            "버블릭",
+            "Alexander Bublik",
+            "Bublik"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "alexander-bublik",
+          "field": "focus",
+          "newValue": "ATP 투어 단식 결승 기록과 그랜드슬램 단식·복식 대회별 최고 성적"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/29098-a.bublik",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "출생지 가치나",
+            "키 1.95m",
+            "오른손잡이",
+            "최고 단식 10위, 복식 47위",
+            "단식 타이틀 9, 복식 0",
+            "그랜드슬램 단식·복식 연도별 성적(롤랑가로스 단식 2025 8강, 복식 2021 결승)",
+            "현재 단식 25위, 복식 210위"
+          ],
+          "limitations": "생년월일·백핸드 없음. 연도별 표는 평평한 텍스트로 읽혀 열 정렬을 추론했다(롤랑가로스 열은 페이지 요약과 일치). 소개글은 평가 문장."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/alexander-bublik/bk92/bio",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "두 살 때 아버지 스타니슬라프에게 배움",
+            "2020 호주오픈 복식 4강(쿠쿠시킨)",
+            "2021 롤랑가로스 복식 결승(골루베프)",
+            "2022 몽펠리에 첫 타이틀, 3위 즈베레프 상대, 다섯 번째 결승",
+            "2023·2025 할레, 2025 슈타트·키츠뷔엘·항저우 우승",
+            "2025 클레이 16-5, 그 전 21-32",
+            "2025 롤랑가로스 8강, 카자흐스탄 대표 남자 첫 그랜드슬램 8강",
+            "2025년 11위로 마침",
+            "2026 홍콩 우승, 2026년 1월 커리어 최고 10위"
+          ],
+          "limitations": "2026년 8월 26일 갱신본. 결승 점수·패한 결승 목록 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-a-to-d.pdf",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2019 뉴포트·청두 결승 진출",
+            "2019년 10월 14일 커리어 최고 48위"
+          ],
+          "limitations": "상대·점수 없음. 미디어 가이드의 키 표기(1.98m)는 롤랑가로스 페이지(1.95m)와 달라 본문은 최신 롤랑가로스 페이지를 따랐다."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/alexander-bublik-first-time-winner-spotlight-montpellier",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2022년 2월 6일 몽펠리에 우승, 당시 3위 즈베레프 상대",
+            "그 전 결승 4번, 무관",
+            "2021 안탈리아 결승은 준결승 부상으로 디미노어와 치르지 못함"
+          ],
+          "limitations": "점수 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/fils-bublik-antwerp-2023-sunday-final",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2023년 10월 22일 안트베르펜 결승 피스에게 6-4, 6-4",
+            "결승 3승 6패"
+          ],
+          "limitations": ""
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/bublik-coric-montpellier-2024-sunday-final",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2024년 2월 4일 몽펠리에 결승 초리치에게 5-7, 6-2, 6-3",
+            "네 번째 ATP 타이틀"
+          ],
+          "limitations": ""
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/bublik-royer-hangzhou-2025-final",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2025년 9월 23일 항저우 결승 루아예에게 7-6(4), 7-6(4)",
+            "여덟 번째 타이틀"
+          ],
+          "limitations": ""
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/musetti-bublik-hong-kong-2026-sunday",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2026년 1월 11일 홍콩 결승 무세티에게 7-6(2), 6-3",
+            "아홉 번째 타이틀",
+            "결승 9승 7패"
+          ],
+          "limitations": ""
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/bublik-halys-kitzbuhel-2026-final",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2026년 7월 25일 키츠뷔엘 결승 알리스 6-4, 7-6(6) 승리"
+          ],
+          "limitations": "결승 전적 없음."
+        }
+      ],
+      "removedClaims": [
+        "서브 속도·서브 순위 등 수치",
+        "언더핸드 서브 관련 단정",
+        "hexagonStats 점수",
+        "날짜·상대 없는 signatureMatch",
+        "근거 없는 성격·별명 묘사"
+      ],
+      "notes": "INCOMPLETE: 2026 홍콩 기사 기준 결승 9승 7패, 그 뒤 2026 키츠뷔엘 패배로 최소 9승 8패. 표의 패한 결승은 2019 뉴포트·청두, 2021 안탈리아(부전), 2026 키츠뷔엘 4개뿐이다. 빠진 패한 결승: 2022 몽펠리에 이전 1개(2020~2021년), 2022년 2월~2023년 10월 사이 2개, 2023년 10월~2026년 1월 사이 1개, 2026년 7월 이후 여부 미확인. 2019 뉴포트·청두 결승 상대·점수, 몽펠리에 2022·할레 2023·2025·슈타트·키츠뷔엘 2025 결승 상대·점수도 미확인. ATP 복식 결승 목록(2021 롤랑가로스 결승 결과 포함 점수) 미확인. 롤랑가로스 연도별 표 정렬은 추론(2017 행은 해석이 불확실해 최고 성적에 영향 없음). male.ts 항목이 렌더(정적 페이지). 이름은 저장된 '알렉산더 버블릭'을 유지. 백핸드 다루지 않음(ATP 2020 미디어 가이드는 양손 백핸드로 적음, 저장값과 일치)."
+    },
+    {
+      "route": "/players/denis-shapovalov",
+      "readerQuestion": "데니스 샤포발로프는 어떤 타이틀과 결승, 그랜드슬램 성적을 남긴 선수인가?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "denis-shapovalov",
+          "field": "longBio",
+          "newValue": "캐나다의 왼손잡이 선수(키 1.85m)로 이스라엘에서 태어나 토론토에서 자랐습니다. 2016년 윔블던 주니어 단식에서 우승했고, ATP 투어 단식 타이틀은 2019년 스톡홀름, 2024년 베오그라드, 2025년 댈러스·로스카보스 4개입니다. 단식 커리어 최고 10위, 그랜드슬램 단식 최고 성적은 2021년 윔블던 4강입니다. 출처: ATP 바이오·결승 기사, 롤랑가로스 공식 선수 페이지."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "denis-shapovalov",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "ATP 투어 단식 타이틀 4개와 2021년 윔블던 4강을 기록한 캐나다의 데니스 샤포발로프. 2016년 윔블던 주니어 단식 챔피언입니다.",
+            "whyNotable": "<p>데니스 샤포발로프(Denis Shapovalov)는 캐나다의 왼손잡이 선수입니다. <a href=\"https://www.atptour.com/en/players/denis-shapovalov/su55/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 이스라엘에서 태어나 생후 9개월에 캐나다 토론토로 이주했습니다. <a href=\"https://www.rolandgarros.com/en-us/players/35246-d.shapovalov\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.85m, 최고 단식 순위 10위, 최고 복식 순위 44위, 단식 타이틀 4개를 표시합니다(2026년 12월 20일 확인).</p><ul><li>ATP 바이오에 따르면 2016년 윔블던 주니어 남자 단식에서 우승했고, 2017년 ATP 신인상과 기량발전상을 받았습니다.</li><li>같은 바이오는 2020년 캐나다 남자 선수로 처음 US오픈 단식 8강에 올랐고, 밀로스 라오니치에 이어 두 번째로 톱10에 든 캐나다 남자 선수가 됐다고 적었습니다.</li><li>2021년 윔블던에서 첫 그랜드슬램 4강에 올랐습니다(ATP 바이오).</li></ul>",
+            "playStyle": "<p>이 페이지는 샤포발로프의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 기본 정보는 왼손잡이, 키 1.85m입니다(<a href=\"https://www.rolandgarros.com/en-us/players/35246-d.shapovalov\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>).</p><p>ATP 바이오에는 그가 좋아하는 코트로 잔디를, 좋아하는 샷으로 스매시를 꼽았다고 적혀 있습니다. 또 같은 바이오는 그의 투어 타이틀 4개 중 3개(2019 스톡홀름, 2024 베오그라드, 2025 댈러스)가 실내 대회였다고 적었습니다.</p><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>왼손잡이 선수의 듀스 코트·애드 코트 서비스 방향을 따로 세기</li><li>랠리 길이(4회 이하, 5~8회, 9회 이상)별로 누가 포인트를 땄는지 표시하기</li><li>타이브레이크에서 먼저 미니 브레이크를 한 쪽이 세트를 가져갔는지 적기</li></ul><p>이 항목은 관찰 기준의 예시일 뿐 선수를 평가한 결과가 아닙니다.</p>",
+            "growthStory": "<p>ATP 바이오에 따르면 전직 선수인 어머니가 다섯 살 때부터 그를 지도했습니다. 2016년 윔블던 주니어 우승 뒤 15개월이 안 돼 톱50에 들었고, 2017년 몬트리올 마스터스 1000에서 당시 2위 라파엘 나달을 꺾고 18세로 대회 최연소 4강 진출자가 됐습니다.</p><h3>ATP 투어 단식 결승</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"데니스 샤포발로프 ATP 투어 단식 결승 중 확인한 결승(ATP 바이오·기사 기준, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>데니스 샤포발로프 ATP 투어 단식 결승 중 확인한 결승(ATP 바이오·기사 기준, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과</th></tr></thead><tbody><tr><th scope=\"row\">2019년</th><td>스톡홀름</td><td>우승(ATP 바이오·기사)</td></tr><tr><th scope=\"row\">2019년</th><td>파리(마스터스 1000)</td><td>결승 진출(ATP 바이오)</td></tr><tr><th scope=\"row\">2024년</th><td>베오그라드</td><td>우승(ATP 바이오)</td></tr><tr><th scope=\"row\">2025년</th><td>댈러스</td><td>우승, 2025년 2월 9일 카스페르 루드(Casper Ruud)에게 7-6(5), 6-3 승리(세 번째 타이틀)</td></tr><tr><th scope=\"row\">2025년</th><td>로스카보스</td><td>우승, 2025년 7월 19일(토) 알렉산다르 코바체비치(Aleksandar Kovacevic)에게 6-4, 6-2 승리(네 번째 타이틀, 아홉 번째 투어 결승)</td></tr><tr><th scope=\"row\">2026년</th><td>로스카보스</td><td>결승 진출, 2026년 8월 1일(토) 아르튀르 제아(Arthur Gea)에게 3-6, 4-6 패배</td></tr></tbody></table></div><p>출처: <a href=\"https://www.atptour.com/en/players/denis-shapovalov/su55/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>, <a href=\"https://www.atptour.com/en/news/ruud-shapovalov-dallas-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">2025 댈러스 기사</a>, <a href=\"https://www.atptour.com/en/news/shapovalov-kovacevic-los-cabos-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">2025 로스카보스 기사</a>, <a href=\"https://www.atptour.com/en/news/gea-shapovalov-los-cabos-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">2026 로스카보스 기사</a>. 2025 로스카보스 기사는 그 결승을 그의 아홉 번째 투어 결승이라고 적었습니다. 위 표는 확인한 결승만 담았고, 2019년 파리 외에 패한 결승이 더 있습니다.</p><h3>ATP 투어 복식</h3><p>롤랑가로스 공식 선수 페이지는 복식 타이틀 0개와 최고 복식 순위 44위를 표시합니다.</p><h3>그랜드슬램 단식 대회별 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"데니스 샤포발로프 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지 기준, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>데니스 샤포발로프 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지 기준, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>8강</td><td>2022년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2023년, 2024년</td></tr><tr><th scope=\"row\">윔블던</th><td>4강</td><td>2021년</td></tr><tr><th scope=\"row\">US오픈</th><td>8강</td><td>2020년</td></tr></tbody></table></div><h3>그랜드슬램 복식 대회별 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"데니스 샤포발로프 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지 기준)\" tabindex=\"0\"><table><caption>데니스 샤포발로프 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2021년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전</td><td>2020년</td></tr><tr><th scope=\"row\">US오픈</th><td>8강</td><td>2020년</td></tr></tbody></table></div><p>롤랑가로스 공식 선수 페이지에는 윔블던 복식 본선 기록이 없습니다.</p>",
+            "signatureMatch": {
+              "title": "2025 댈러스 오픈 결승 vs 카스페르 루드",
+              "date": "2025년 2월 9일",
+              "description": "샤포발로프는 카스페르 루드(Casper Ruud)를 7-6(5), 6-3으로 꺾고 세 번째 투어 타이틀을 땄습니다. ATP 바이오는 그가 이 대회에서 4위 테일러 프리츠(2회전), 9위 토미 폴(4강), 5위 루드(결승) 등 톱10 선수 3명을 꺾었다고 적었습니다. 영상을 볼 때는 1세트 타이브레이크의 포인트 흐름을 적어 보세요(편집부 제안).",
+              "sourceUrl": "https://www.atptour.com/en/news/ruud-shapovalov-dallas-2025-final"
+            },
+            "fanAppeal": "<p>ATP 바이오에 따르면 샤포발로프는 2022년 4월 보호소 동물의 입양을 돕는 ShapoShelter를 시작했고, 테니스를 하지 않았다면 아이스하키 선수가 됐을 것이라고 말했습니다. 우상으로는 로저 페더러를 꼽았습니다.</p>",
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 20일.</strong></p><ul><li>2026년 8월 1일(토) 로스카보스 결승에서 아르튀르 제아에게 3-6, 4-6으로 졌습니다(<a href=\"https://www.atptour.com/en/news/gea-shapovalov-los-cabos-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</li><li>롤랑가로스 공식 선수 페이지는 2026년 그랜드슬램 기록으로 호주오픈 2회전, 롤랑가로스·윔블던 1회전, US오픈 3회전을 표시하고, 현재 단식 순위를 51위로 표시합니다(2026년 12월 20일 확인).</li></ul><p>최신 순위와 일정은 <a href=\"https://www.atptour.com/en/players/denis-shapovalov/su55/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 사이트</a>에서 확인하세요.</p>",
+            "faq": [
+              {
+                "question": "데니스 샤포발로프의 ATP 투어 단식 타이틀은 몇 개인가요?",
+                "answer": "4개입니다. 2019년 스톡홀름, 2024년 베오그라드, 2025년 댈러스와 로스카보스에서 우승했습니다(ATP 바이오·기사, 롤랑가로스 공식 선수 페이지)."
+              },
+              {
+                "question": "그랜드슬램 단식 최고 성적은 무엇인가요?",
+                "answer": "2021년 윔블던 4강입니다. 호주오픈(2022)과 US오픈(2020)은 8강, 롤랑가로스(2023, 2024)는 3회전이 최고입니다(롤랑가로스 공식 선수 페이지)."
+              },
+              {
+                "question": "주니어 시절 성적은 어땠나요?",
+                "answer": "ATP 바이오에 따르면 2016년 윔블던 주니어 남자 단식에서 우승했습니다."
+              },
+              {
+                "question": "커리어 최고 순위는 몇 위인가요?",
+                "answer": "롤랑가로스 공식 선수 페이지 기준 단식 10위, 복식 44위입니다. ATP 바이오는 2020년에 밀로스 라오니치에 이어 두 번째로 톱10에 든 캐나다 남자 선수가 됐다고 적었습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "denis-shapovalov",
+          "field": "title",
+          "newValue": "데니스 샤포발로프 프로필: ATP 단식 타이틀 4개·2021 윔블던 4강·결승 기록"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "denis-shapovalov",
+          "field": "description",
+          "newValue": "캐나다 데니스 샤포발로프의 2016 윔블던 주니어 우승, ATP 투어 단식 타이틀 4개(2019 스톡홀름·2024 베오그라드·2025 댈러스·로스카보스), 2021 윔블던 4강 등 공식 자료 기반 정리."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "denis-shapovalov",
+          "field": "aliases",
+          "newValue": [
+            "데니스 샤포발로프",
+            "샤포발로프",
+            "샤포",
+            "Denis Shapovalov",
+            "Shapovalov",
+            "Shapo"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "denis-shapovalov",
+          "field": "focus",
+          "newValue": "ATP 투어 단식 타이틀과 결승, 그랜드슬램 단식·복식 대회별 최고 성적"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/35246-d.shapovalov",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "키 1.85m",
+            "왼손잡이",
+            "최고 단식 10위, 복식 44위",
+            "단식 타이틀 4, 복식 0",
+            "그랜드슬램 단식·복식 연도별 성적",
+            "현재 단식 51위"
+          ],
+          "limitations": "생년월일 없음. 연도별 표는 평평한 텍스트로 읽혀 열 정렬을 추론했다. 원핸드 백핸드 언급은 소개글이라 본문에 쓰지 않았다."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/denis-shapovalov/su55/bio",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "이스라엘 출생, 생후 9개월 토론토 이주",
+            "어머니가 다섯 살 때부터 지도",
+            "2016 윔블던 주니어 단식 우승",
+            "2017 ATP 신인상·기량발전상, 몬트리올 4강(나달 상대, 18세 최연소 4강)",
+            "2019 파리 결승, 스톡홀름 우승",
+            "2020 캐나다 남자 첫 US오픈 8강, 두 번째 캐나다 남자 톱10",
+            "2021 윔블던 첫 그랜드슬램 4강",
+            "2024 베오그라드, 2025 댈러스 우승(톱10 3명 상대)",
+            "타이틀 4개 중 3개 실내",
+            "좋아하는 코트 잔디, 샷 스매시, 우상 페더러, 아이스하키",
+            "2022년 4월 ShapoShelter 시작"
+          ],
+          "limitations": "저장본(2026-12-08 가져옴), 2025년까지만. 커리어 최고 날짜·결승 점수 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/ruud-shapovalov-dallas-2025-final",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2025년 2월 9일 댈러스 결승 루드에게 7-6(5), 6-3",
+            "세 번째 타이틀"
+          ],
+          "limitations": ""
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/shapovalov-kovacevic-los-cabos-2025-final",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "로스카보스 결승 코바체비치에게 6-4, 6-2",
+            "네 번째 타이틀, 아홉 번째 투어 결승",
+            "토요일 밤 경기"
+          ],
+          "limitations": "기사는 7월 20일자에 '토요일 밤'이라고만 씀. 7월 19일은 달력으로 계산한 날짜."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/gea-shapovalov-los-cabos-2026-final",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "로스카보스 결승 제아 6-3, 6-4 승리",
+            "토요일 밤 경기"
+          ],
+          "limitations": "기사는 8월 2일자에 '토요일 밤'이라고만 씀. 8월 1일은 달력으로 계산한 날짜."
+        }
+      ],
+      "removedClaims": [
+        "서브 속도 등 수치",
+        "hexagonStats 점수",
+        "날짜·상대 없는 signatureMatch",
+        "근거 없는 아카데미·성격 묘사"
+      ],
+      "notes": "INCOMPLETE: 2025 로스카보스가 아홉 번째 투어 결승이라 2026 로스카보스까지 결승은 최소 10번(우승 4)인데, 표에는 6번만 있다. 빠진 패한 결승 4개(2019 파리 이후~2025년 7월 사이, 예: 2021 제네바, 2022 서울·빈 등으로 기억되나 공식 기사를 열지 못해 넣지 않음)와 2019 스톡홀름·파리, 2024 베오그라드 결승 상대·점수 미확인. 2026년 8월 이후 결승 여부 미확인. ATP 복식 결승 미확인(롤랑가로스 페이지 복식 타이틀 0). 커리어 최고 10위 날짜는 공식 자료로 확인하지 못해 연도(2020, 바이오 문장)만 씀. male.ts 항목이 렌더(정적 페이지). 백핸드 다루지 않음."
+    }
+  ]
+}

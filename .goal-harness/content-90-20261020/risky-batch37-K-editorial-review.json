@@ -1,0 +1,300 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-21T03:37:09+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/wang-xinyu (re-review after proposal-IW fix), /players/karen-khachanov (full review)",
+  "sourceAccess": "직접 WebFetch: WTA 왕신위 프로필(2026-12-03 저장본), WTA 2025 베를린·2026 오클랜드 결승 기사, 롤랑가로스 하차노프 선수 페이지, ATP 하차노프 바이오(2026-11-28 저장본), ATP 알마티 2024·토론토 2025 결승·토론토 프리뷰·US오픈 2026 4강 기사, ATP 2025 베이징 노트 PDF, ATP 인디언웰스 2026 복식 결승 기사, ATP 2026 시즌 요약 페이지(빈 템플릿). WebSearch 8회(atptour.com)로 2025-2026 하차노프 결승 여부 확인. 열지 못함: ATP 알마티 2026 결과 페이지(robots 차단) — 검색 결과 제목으로 결승 대진 확인. 왕신위의 나머지 항목(롤랑가로스·WTA 기록 페이지, 2023 롤랑가로스 결승 기사)은 review-I의 확인 결과를 이어받음(해당 부분 변경 없음).",
+  "items": [
+    {
+      "route": "/players/wang-xinyu",
+      "contentHash": "f2d67b8c97ad7b06c91394a0684354f6ae551dffa96194b290bcc27ce67aa1b2",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "지난 검토의 거부 사유였던 홍콩 대회 문장이 '2회전(16강)에서 안토니아 루지치에게 3세트 끝에 패'로 고쳐졌고, WTA 프로필 뉴스(루지치가 이 승리로 8강 진출)와 맞습니다.",
+        "2025 베를린 단식 결승 상대·날짜·점수(마르케타 본드로우쇼바, 2025년 6월 22일, 6-7(10) 6-4 2-6, 예선 통과 출전)가 WTA 결승 기사와 일치합니다.",
+        "2026 오클랜드 결승 점수와 날짜(엘리나 스비톨리나, 2026년 1월 11일, 3-6 6-7(6))가 WTA 결승 기사와 일치합니다.",
+        "WTA 프로필의 투어 결승 12번(단식 2·복식 10)과 파트너, 2021 콜럼버스 WTA 125가 모두 표에 있고, 그랜드슬램 단식·복식 대회별 최고 성적이 롤랑가로스·WTA 기록 페이지와 일치합니다(지난 검토에서 확인, 이번 수정으로 바뀌지 않음).",
+        "복식 최고 순위 표기 차이(WTA 18위, 롤랑가로스 16위)를 출처와 함께 둘 다 밝혔고, 근거 없는 별명·능력치가 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory > 결승 표 복식 행들",
+          "reason": "복식 결승 10번의 상대 조와 점수가 여전히 없습니다(2023 롤랑가로스 제외). 누락이 정직하게 밝혀져 있어 거부 사유는 아니지만 기록이 불완전합니다.",
+          "fix": "WTA 결승 기사·대진표로 복식 결승 상대와 점수를 채우세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "외부 참고 자료 섹션(컴포넌트)·올림픽 은메달",
+          "reason": "렌더되는 참고 자료 목록이 WTA 일반 링크뿐이고, 은메달은 WTA '결승 진출' 표기에서 추론했을 뿐 올림픽 공식 결과를 열지 않았습니다.",
+          "fix": "officialReferences에 WTA 프로필·롤랑가로스 페이지를 등록하고, olympics.com 결과 페이지를 은메달 근거로 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "fanAppeal > 관전 기록표",
+          "reason": "빈 칸 기록표는 일반 양식이라 독자 질문에 보태는 정보가 적습니다.",
+          "fix": "표를 줄이거나 실제 결승 경기와 연결된 확인 포인트로 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "growthStory > 결승 표",
+          "reason": "복식 결승 상대가 없어 표만으로 누구와 겨뤘는지 알 수 없습니다.",
+          "fix": "각 복식 결승의 상대 조를 보완하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle·fanAppeal",
+          "reason": "2025 베를린에서 예선 통과 뒤 톱20 네 명을 이긴 경로가 상대 이름 없이 한 줄로만 나오고, 관련 선수 링크가 스비톨리나 하나뿐입니다.",
+          "fix": "베를린 대회 경로를 짧게 풀고 셰수웨이·본드로우쇼바 등 관련 선수 페이지가 있으면 링크하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-wang",
+          "url": "https://www.wtatennis.com/players/326376/xinyu-wang",
+          "official": true,
+          "checkedAt": "2026-12-21T03:40:00+09:00",
+          "claims": [
+            "2001-09-26 선전, 1.82m, 오른손잡이, 아버지 Peng Wang",
+            "단식 결승 2(2025 베를린·2026 오클랜드), 복식 결승 10과 파트너, 2021 콜럼버스 WTA 125",
+            "2024 올림픽 혼합 복식 결승(장즈전)",
+            "최고 단식 30위, 복식 18위(2023-09-11), 현재 38위, Inactive 표시",
+            "연도별 하이라이트와 본인 소개(aggressive and decisive, 하드코트, 리나, 2019 선전 샤라포바전)",
+            "홍콩 루지치전 뉴스(루지치가 8강 진출)",
+            "재확인(2026-12-03 저장본): 'Ruzic bests Wang Xinyu in Hong Kong three-setter; into fourth QF of 2026' — 루지치가 이 승리로 8강 진출, 즉 왕신위는 16강(32강 드로의 2회전)에서 패"
+          ]
+        },
+        {
+          "id": "wta-wang-record",
+          "url": "https://www.wtatennis.com/players/326376/xinyu-wang/record",
+          "official": true,
+          "checkedAt": "2026-12-20T15:16:00+09:00",
+          "claims": [
+            "그랜드슬램 단식: AO 2026 R16, RG 2023·2024 R32, W 2024 R16, USO 2023 R16"
+          ]
+        },
+        {
+          "id": "rg-wang",
+          "url": "https://www.rolandgarros.com/en-us/players/40635-x.wang",
+          "official": true,
+          "checkedAt": "2026-12-20T15:15:00+09:00",
+          "claims": [
+            "최고 단식 30위·복식 16위, 복식 타이틀 4",
+            "그랜드슬램 단식·복식 연도별 성적과 대회별 최고 성적"
+          ]
+        },
+        {
+          "id": "rg-2023-wd-final",
+          "url": "https://www.rolandgarros.com/en-us/article/rg2023-womens-doubles-final-report-fernandez-townsend-wang-hsieh",
+          "official": true,
+          "checkedAt": "2026-12-20T15:16:00+09:00",
+          "claims": [
+            "2023-06-11 결승 1-6 7-6(5) 6-1, 10번 시드 페르난데스·타운센드, 21세 첫 그랜드슬램, 세 번째 그랜드슬램 복식, 팀 두 번째 대회, be aggressive"
+          ]
+        },
+        {
+          "id": "wta-berlin-2025-final",
+          "url": "https://www.wtatennis.com/news/4293747/vondrousova-outlasts-wang-for-berlin-title",
+          "official": true,
+          "checkedAt": "2026-12-21T03:40:00+09:00",
+          "claims": [
+            "2025-06-22(일) 베를린 결승 본드로우쇼바 7-6(10) 4-6 6-2 승, 왕신위 예선 통과 — 페이지 표의 6-7(10), 6-4, 2-6 패와 일치"
+          ]
+        },
+        {
+          "id": "wta-auckland-2026-final",
+          "url": "https://www.wtatennis.com/news/4432376/svitolina-starts-2026-on-right-foot-wins-asb-classic-for-title-no-19",
+          "official": true,
+          "checkedAt": "2026-12-21T03:40:00+09:00",
+          "claims": [
+            "2026-01-11(일) 오클랜드 결승 스비톨리나가 7번 시드 왕신위에 6-3 7-6(6) 승 — 페이지 표의 3-6, 6-7(6) 패와 일치"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/karen-khachanov",
+      "contentHash": "d6424756f55de11290495e746e65ca57250a1785b6dead5e66df3155077a75ff",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ATP 투어 단식 결승 10번(7승 3패)과 2021 도쿄 올림픽 결승이 날짜·상대·점수와 함께 표에 있습니다. ATP 알마티 2024 기사의 '투어 결승 7-2'는 당시까지 타이틀 7개와 애들레이드 2022·도쿄 올림픽 두 패배로 정확히 설명되고(ATP는 올림픽 결승을 투어 레벨 결승으로 셈), 이후 빈 2024·토론토 2025 패배가 더해져 결승 목록이 완전하다고 판단합니다.",
+        "2025년 8월 이후와 2026년 시즌에서 추가 결승이 없는지 ATP 뉴스로 확인했습니다(2026 도하 8강, 2026 알마티 결승은 메드베데프-바실라시빌리, 인디언웰스 복식 결승 다른 조). 롤랑가로스 페이지의 단식 타이틀 7개·복식 1개와도 맞습니다.",
+        "복식 결승 7번(1승 6패)의 파트너·상대·점수가 ATP 기사·미디어 가이드·2025 베이징 노트(그 전 1-4, 여섯 번째 결승)와 일치합니다.",
+        "그랜드슬램 단식·복식 대회별 최고 성적과 연도가 롤랑가로스 공식 선수 페이지 표와 일치하고, 커리어 최고 8위(2019년 7월)가 ATP 바이오와 맞습니다.",
+        "2026 US오픈 4강(9월 11일 금요일, 즈베레프에게 3-6 6-7(7) 6-7(6), 세 번째 그랜드슬램 4강)이 ATP 기사와 일치하고, 별명·능력치 같은 근거 없는 평가를 지웠습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory > 단식·복식 결승 표 일부 행",
+          "reason": "2016 청두·2018 모스크바·2022 애들레이드·복식 개별 결승 기사 등 일부 점수는 검토자가 시간 제한으로 직접 다시 열지 못했습니다(작가 제출 출처와 결승 수·순서는 일치). 2018 마르세유와 2018 마이애미·2019 파리 복식은 날짜 없이 연도만 있습니다.",
+          "fix": "남은 결승의 날짜를 ATP 결과 기사로 보완하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "외부 참고 자료 섹션(컴포넌트)·2022 애들레이드",
+          "reason": "렌더되는 참고 자료 목록이 ATP 일반 링크뿐이고, 애들레이드 결승은 ATP가 아닌 테니스 오스트레일리아 기사에만 기대고 있습니다.",
+          "fix": "officialReferences에 ATP 바이오·롤랑가로스 페이지를 등록하고, 애들레이드는 ATP 결과 기사나 미디어 가이드를 함께 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "fanAppeal",
+          "reason": "팬 섹션이 실내·실외 결승을 나눠 보라는 제안 한 문단뿐이라 독자에게 주는 정보가 적습니다.",
+          "fix": "표의 결승을 실내·실외로 실제 분류한 결과를 한 줄로 보여 주세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "본문 전체(내부 링크)",
+          "reason": "멘시크·셸턴·즈베레프 등 결승 상대 가운데 사이트에 선수 페이지가 있는데도 내부 링크가 하나도 없습니다.",
+          "fix": "/players/jakub-mensik, /players/ben-shelton 등 존재하는 선수 페이지로 링크하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026년 시즌이 US오픈 4강과 홍콩 복식 결승 외에는 그랜드슬램 표만으로 요약되어 시즌 흐름(US오픈 8강 오제알리아심전 등 ATP 기사로 확인되는 경기)이 얇습니다.",
+          "fix": "ATP 기사로 확인되는 2026 US오픈 경로를 한두 문장 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "결승 표·signatureMatch",
+          "reason": "같은 사이트의 다른 페이지 표기('노박 조코비치', '야쿠프 멘시크', '벤 쉘튼')와 달리 '노바크 조코비치', '야쿠브 멘시크', '벤 셸턴'으로 적어 선수명 표기가 엇갈립니다.",
+          "fix": "사이트 표준 표기로 통일하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-khachanov",
+          "url": "https://www.rolandgarros.com/en-us/players/29528-k.khachanov",
+          "official": true,
+          "checkedAt": "2026-12-21T03:40:00+09:00",
+          "claims": [
+            "최고 단식 8위·복식 53위, 단식 타이틀 7·복식 1, 현재 단식 24위·복식 226위",
+            "그랜드슬램 단식 연도별: AO SF 2023, RG QF 2019·2023, W QF 2021·2025, USO SF 2022·2026, 2026년 AO·RG·W 3회전",
+            "그랜드슬램 복식: AO 2R 2017, RG 2R 2017(2018 1R), USO 3R 2017, 윔블던 없음"
+          ]
+        },
+        {
+          "id": "atp-bio",
+          "url": "https://www.atptour.com/en/players/karen-khachanov/ke29/bio",
+          "official": true,
+          "checkedAt": "2026-12-21T03:40:00+09:00",
+          "claims": [
+            "커리어 최고 8위(2019년 7월)",
+            "도쿄 올림픽 은메달",
+            "4개 그랜드슬램 모두 8강, 2022 USO·2023 AO 4강",
+            "2025년 토론토 결승까지 서술, 2026년 결승 언급 없음(2026-11-28 저장본)"
+          ]
+        },
+        {
+          "id": "atp-almaty-2024",
+          "url": "https://www.atptour.com/en/news/khachanov-almaty-2024-sunday",
+          "official": true,
+          "checkedAt": "2026-12-21T03:40:00+09:00",
+          "claims": [
+            "2024-10-20 알마티 결승 디알로에 6-2 5-7 6-3, 일곱 번째 타이틀, 'tour-level finals 7-2'"
+          ]
+        },
+        {
+          "id": "atp-toronto-2025-final",
+          "url": "https://www.atptour.com/en/news/shelton-khachanov-toronto-final-2025",
+          "official": true,
+          "checkedAt": "2026-12-21T03:40:00+09:00",
+          "claims": [
+            "2025-08-07(목) 토론토 결승 셸턴이 6-7(5) 6-4 7-6(3)으로 승"
+          ]
+        },
+        {
+          "id": "atp-toronto-2025-preview",
+          "url": "https://www.atptour.com/en/news/shelton-khachanov-toronto-2025-final-preview",
+          "official": true,
+          "checkedAt": "2026-12-21T03:40:00+09:00",
+          "claims": [
+            "토론토 결승 전 타이틀 7개(우승하면 여덟 번째)"
+          ]
+        },
+        {
+          "id": "atp-uso-2026-sf",
+          "url": "https://www.atptour.com/en/news/zverev-khachanov-us-open-2026-sf-friday",
+          "official": true,
+          "checkedAt": "2026-12-21T03:40:00+09:00",
+          "claims": [
+            "2026-09-11(금) US오픈 4강 즈베레프 6-3 7-6(7) 7-6(6) 승, 하차노프 세 번째 그랜드슬램 4강"
+          ]
+        },
+        {
+          "id": "atp-beijing-2025-notes",
+          "url": "https://www.atptour.com/-/media/b3abaa97d82244f68923875a257cc086.pdf",
+          "official": true,
+          "checkedAt": "2026-12-21T03:40:00+09:00",
+          "claims": [
+            "2025 베이징 복식 결승이 여섯 번째 ATP 투어 복식 결승(그 전 1-4), 2018 마이애미·2019 파리 결승 패, 2023 마드리드 우승, 2025 홍콩 결승 패 — 페이지 복식 표와 일치"
+          ]
+        },
+        {
+          "id": "atp-doha-2026",
+          "url": "https://www.atptour.com/en/news/alcaraz-fils-doha-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-21T03:40:00+09:00",
+          "claims": [
+            "2026 도하 결승은 알카라스-피스(하차노프는 8강 패, ATP 하이라이트 제목) — 2026 결승 누락 여부 확인용(검색 결과 목록)"
+          ]
+        },
+        {
+          "id": "atp-almaty-2026",
+          "url": "https://www.atptour.com/en/news/medvedev-basilashvili-almaty-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-21T03:40:00+09:00",
+          "claims": [
+            "2026 알마티 결승은 메드베데프-바실라시빌리 — 하차노프 결승 없음 확인용(검색 결과 제목)"
+          ]
+        },
+        {
+          "id": "atp-iw-2026-doubles",
+          "url": "https://www.atptour.com/en/news/andreozzi-guinard-indian-wells-2026-doubles-final-saturday",
+          "official": true,
+          "checkedAt": "2026-12-21T03:40:00+09:00",
+          "claims": [
+            "2026 인디언웰스 복식 결승은 안드레오치·기나르 d. 랭데르크네슈·바셰로 — 하차노프·루블료프 결승 아님"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-21T03:37:09+09:00",
+  "postReviewEdits": []
+}

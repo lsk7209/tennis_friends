@@ -1,0 +1,126 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-21T03:32:39+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/marie-bouzkova, /players/wang-xinyu (static pages src/app/players/<slug>/page.tsx -> PlayerArticlePage, entries in src/data/players/female.ts; not overridden by new-30.ts; SEO entries in src/lib/player-search-seo.ts)",
+  "sourceAccess": "Re-read myself with WebFetch: WTA profiles (Bouzkova 320983, Wang 326376; Wang profile served as 2026-12-03 stored copy), WTA record page for Wang (2026-10-25 stored copy), Roland-Garros player pages for both, WTA Nottingham 2026 final article, WTA Prague 2025 final article (stored copy), WTA Prague 2026 preview PDF 1082_Preview.pdf, Roland-Garros 2023 women's doubles final report, WTA Berlin 2025 final article (Vondrousova d. Wang), WTA Auckland 2026 final article (Svitolina d. Wang). Two WebSearch calls on wtatennis.com. Not opened: Bouzkova WTA record page, olympics.com (Paris 2024 mixed doubles medal), Ningbo/Hong Kong match articles. Repo checks: internal links /players/emma-navarro (new-30.ts), linda-noskova, anhelina-kalinina, paula-badosa, elina-svitolina all exist; no hexagonStats; no consecutive CJK characters; backhand only renders when playStyle is missing (not shown on these pages).",
+  "items": [
+    {
+      "route": "/players/marie-bouzkova",
+      "contentHash": "b65269305d35f3746b21b63d47387a2c48830a446a0ef646720155d69c23f0f0",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "WTA 프로필에 있는 단식 결승 10번(4승 6패)과 복식 결승 10번(7승 3패)이 연도·대회·상대·파트너까지 모두 일치하며 빠진 결승이 없습니다.",
+        "그랜드슬램 단식·복식 대회별 최고 성적 표가 롤랑가로스 공식 페이지의 연도별 표와 정확히 맞습니다(윔블던 단식 8강 2022, 복식 4강 2023, 롤랑가로스 복식 8강 2023, US오픈 복식 8강 2021 등).",
+        "2026 노팅엄 결승(6월 21일, 7-6(5) 4-6 6-2, 2시간 57분, 결승 4승 6패)과 2025 프라하 결승(7월 26일, 2-6 6-1 6-3, 체코 밖 결승 0승 6패, 2015년 이후 첫 2회 우승) 수치가 WTA 기사와 일치합니다.",
+        "커리어 최고 21위와 그 시점(2026년 7월 프라하 대회 전주)을 WTA 프리뷰 노트로, 복식 최고 15위를 롤랑가로스 페이지로 뒷받침했습니다.",
+        "근거 없는 능력치·별명·평가를 걷어 내고 'Inactive' 표시는 해석 없이 언급만 했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory > WTA 투어 단식·복식 결승 표",
+          "reason": "단식 결승 8번과 복식 결승 10번 모두 점수가 없습니다(본문이 이유를 밝혀 거부권 대상은 아님).",
+          "fix": "WTA 결승 기사나 대회 매치 노트로 각 결승 점수를 확인해 표에 넣으세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "recentForm > 닝보 대회 설명",
+          "reason": "프로필의 최신 소식은 닝보 4강을 '앞둔' 기사가 아니라 리바키나와 페르난데스의 결승 대진 기사입니다. 페르난데스가 결승에 오른 것으로 보아 부즈코바의 4강 결과가 이미 나와 있는데 페이지가 결과를 적지 않아 낡은 설명이 됐습니다.",
+          "fix": "2026 닝보 4강 결과(상대 레일라 페르난데스, 점수)를 WTA 기사로 확인해 '닝보 4강'으로 고쳐 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "외부 참고 자료 섹션(컴포넌트)",
+          "reason": "본문 인라인 출처는 충실하지만 렌더되는 '외부 참고 자료' 목록은 선수별 페이지가 아닌 WTA 일반 선수 목록 링크 하나뿐입니다.",
+          "fix": "PlayerArticlePage의 officialReferences에 이 선수의 WTA 프로필·롤랑가로스 페이지를 등록하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "fanAppeal > 관전 기록표",
+          "reason": "빈 칸 기록표는 선수 정보와 무관한 일반 양식이라 독자 질문(기록·우승·그랜드슬램)에 보태는 내용이 적습니다.",
+          "fix": "표를 줄이거나 2026 노팅엄·보고타 결승처럼 실제 경기와 연결된 확인 포인트로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory > WTA 투어 복식 결승 표",
+          "reason": "복식 우승 7번은 결승 상대가 없습니다(WTA 프로필에도 2021 버밍엄 자베르·페레스, 2021 프라하 스토야노비치·쿠즈모바는 나와 있는데 빠짐).",
+          "fix": "프로필에 있는 2021 버밍엄·프라하 결승 상대를 넣고, 나머지는 결승 기사로 보완하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-bouzkova",
+          "url": "https://www.wtatennis.com/players/320983/marie-bouzkova",
+          "official": true,
+          "checkedAt": "2026-12-20T15:10:00+09:00",
+          "claims": [
+            "1998-07-21 프라하, 1.80m, 오른손잡이",
+            "단식 결승 10번(4승 6패)·복식 결승 10번(7승 3패)과 상대·파트너",
+            "2014 US오픈 주니어 우승, 2013 카토비체 예선 데뷔, 2019 토론토 4강·톱100",
+            "2026 연말 24위 첫 연말 톱25, Inactive 표시, 닝보 뉴스"
+          ]
+        },
+        {
+          "id": "rg-bouzkova",
+          "url": "https://www.rolandgarros.com/en-us/players/31217-m.bouzkova",
+          "official": true,
+          "checkedAt": "2026-12-20T15:10:00+09:00",
+          "claims": [
+            "최고 단식 21위·복식 15위, 타이틀 4·7",
+            "그랜드슬램 단식·복식 연도별 성적과 대회별 최고 성적"
+          ]
+        },
+        {
+          "id": "wta-nottingham-2026",
+          "url": "https://www.wtatennis.com/news/4523377/bouzkova-beats-navarro-to-win-nottingham-title-first-on-grass",
+          "official": true,
+          "checkedAt": "2026-12-20T15:12:00+09:00",
+          "claims": [
+            "2026-06-21 결승 7-6(5) 4-6 6-2, 네 번째·첫 잔디 타이틀, 첫 맞대결, 2시간 57분 시즌 최장, 보고타 2시간 50분, 결승 4승 6패"
+          ]
+        },
+        {
+          "id": "wta-prague-2025",
+          "url": "https://www.wtatennis.com/news/4324476/bouzkova-becomes-first-two-time-champion-in-prague",
+          "official": true,
+          "checkedAt": "2026-12-20T15:12:00+09:00",
+          "claims": [
+            "2025-07-26 결승 노스코바에 2-6 6-1 6-3",
+            "2015 WTA 250 승격 이후 첫 2회 우승",
+            "체코 밖 결승 0승 6패, 이전 결승 5번 3세트, 결승 3세트 첫 승"
+          ]
+        },
+        {
+          "id": "wta-prague-2026-preview",
+          "url": "https://wtafiles.wtatennis.com/pdf/matchnotes/2026/1082_Preview.pdf",
+          "official": true,
+          "checkedAt": "2026-12-20T15:12:00+09:00",
+          "claims": [
+            "2026년 7월 20일 시작 프라하 대회 전주 커리어 최고 21위",
+            "타이틀 4개"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-21T03:32:39+09:00",
+  "postReviewEdits": []
+}
