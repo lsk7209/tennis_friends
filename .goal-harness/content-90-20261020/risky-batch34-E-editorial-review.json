@@ -1,0 +1,438 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-20T20:30:51+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/valentin-vacherot, /players/giovanni-mpetshi-perricard, /players/jiri-lehecka (static pages, male.ts entries + player-search-seo.ts)",
+  "sourceAccess": "WebFetch로 직접 열람: 세 선수 ATP 바이오(저장본), 세 선수 롤랑가로스 공식 선수 페이지, ATP 기사(상하이 2025 결과, 바젤 2026 결승, 바슈로 상하이 2026 프리뷰, 리옹 2024, 바젤 2024, 피스-음페치 페리카르 2026, 애들레이드 2024, 브리즈번 2025, 퀸스 2025, 마이애미 2026, 도쿄 2026, 퀸스 2023 복식). ATP rankings-history는 빈 템플릿이라 열지 못함. WebSearch는 ATP 도메인 2회 사용 후 턴 전체 검색 한도 소진으로 음페치 페리카르·레헤츠카의 추가 결승 검색을 하지 못함(각 페이지 facts/sources에서 감점). 내부 링크는 세 항목 모두 없음, 연속 한자 없음, hexagonStats 없음 확인.",
+  "items": [
+    {
+      "route": "/players/valentin-vacherot",
+      "contentHash": "eba9a5179a4db13e380c663cb0074c86d95956f4a79adb294e9d8d9dc22fe120",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "상하이 2025(10월 12일, 랭데르크네슈 4-6 6-3 6-3, 예선 통과·사촌)과 바젤 2026(11월 1일, 레헤츠카 2-6 6-3 6-3) 결승의 날짜·상대·점수가 ATP 공식 기사와 정확히 일치합니다.",
+        "롤랑가로스 공식 페이지의 그랜드슬램 단식·복식 기록(2026 호주오픈·US오픈 3회전, 롤랑가로스 2회전, 2024 롤랑가로스 1회전, 2026 호주오픈 복식 1회전)과 단식 2·복식 0 타이틀, 복식 최고 104위가 빠짐없이 반영돼 있습니다.",
+        "기존의 근거 없는 '데이비스컵 에이스', '빅서브' 묘사와 hexagonStats를 걷어내고, 관전 체크리스트를 '편집부 정리'로 분명히 구분했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 2,
+          "location": "whyNotable 마지막 문단·FAQ '커리어 최고 순위'",
+          "reason": "'자료마다 표기가 다릅니다'라며 ATP 바이오(8월 갱신)의 16위와 롤랑가로스의 14위를 대등한 상충 값처럼 제시합니다. ATP 공식 기사(2026년 10월 9일 상하이 프리뷰)가 '커리어 최고 14위'로 명시하므로 실제로는 바이오가 갱신되지 않은 것일 뿐이며, 독자가 최고 순위를 판단할 수 없게 만듭니다.",
+          "fix": "커리어 최고 단식 순위를 14위로 단정하고 근거로 ATP 2026년 10월 9일 기사(vacherot-shanghai-2026-feature)와 롤랑가로스 페이지를 다세요. 16위(2026년 5월)는 '5월에 16위까지 올랐다'는 경과로만 남기세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory 'ATP 투어 단식 결승' 표",
+          "reason": "단식·복식 결승 전체 목록을 보여 주는 공식 페이지가 열리지 않아(ATP titles/rankings 페이지는 빈 템플릿), 진 결승이 없다는 점을 리뷰어도 완전하게 확인하지 못했습니다. ATP 바젤 기사·롤랑가로스 타이틀 수와는 모순 없음.",
+          "fix": "가능하면 ATP 'titles-and-finals' 또는 대회 결과 PDF로 결승 목록을 교차 확인하고 확인일을 표 캡션에 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable·FAQ",
+          "reason": "최고 순위 질문에 '최신 값은 ATP 프로필에서 확인하세요'로 답을 미뤄 독자 질문(지금 어느 정도 선수인가)에 바로 답하지 못합니다.",
+          "fix": "FAQ 답을 '커리어 최고 14위(2026년), 2026년 12월 롤랑가로스 페이지 기준 현재 26위'처럼 한 줄로 확정하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026년 도쿄 4강(레헤츠카에게 패, ATP 기사로 확인됨)과 상하이 타이틀 방어 결과가 빠져 하반기 흐름이 바젤 우승만으로 요약됩니다.",
+          "fix": "2026년 10월 도쿄 4강과 상하이 2026 성적을 공식 기사로 확인해 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "whyNotable·signatureMatch",
+          "reason": "ATP 바이오가 밝힌 상하이 4강 조코비치 승리와 '역대 최저 순위 마스터스 1000 챔피언' 기록이 빠졌습니다.",
+          "fix": "signatureMatch 또는 whyNotable에 두 기록을 ATP 바이오 근거로 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory",
+          "reason": "텍사스 A&M 대학 테니스 경력, 이복형 벤자맹 발레레의 코치 역할 등 바이오에 있는 성장 배경이 생략돼 성장 서사가 연표 수준에 머뭅니다.",
+          "fix": "바이오 근거로 대학 경력과 코치 관계를 한두 문장 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable",
+          "reason": "'자료마다 표기가 다릅니다'는 실제 상충이 아닌 갱신 시차를 모순처럼 읽히게 하는 표현입니다.",
+          "fix": "'ATP 바이오는 8월 기준이라 5월 16위까지만 적고 있다'처럼 시점 차이로 설명하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "FAQ",
+          "reason": "검색 의도(우승·현재 수준)에 대한 핵심 답 중 순위가 미확정으로 남아 있습니다.",
+          "fix": "위 순위 수정과 함께 FAQ를 확정형으로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-vacherot",
+          "url": "https://www.atptour.com/en/players/valentin-vacherot/va25/bio",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "2026년 8월 26일 갱신, 2026년 5월 커리어 최고 16위",
+            "챌린저 64승 45패·결승 4승 1패, 2022·2024 챌린저 타이틀",
+            "2023 몬테카를로 WC 데뷔, 2024 RG 예선 통과, 2025 스트루프 상대 첫 승",
+            "204위로 상하이 우승, 모나코 첫 투어 타이틀",
+            "2026 몬테카를로 4강, 호주오픈 3회전"
+          ]
+        },
+        {
+          "id": "rg-vacherot",
+          "url": "https://www.rolandgarros.com/en-us/players/37843-v.vacherot",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "모나코 출생, 1.93m, 오른손",
+            "단식 최고 14위, 복식 최고 104위, 현재 단식 26위",
+            "타이틀 단식 2, 복식 0",
+            "GS 단식 2026 AO 3R·RG 2R·USO 3R, 2024 RG 1R; 복식 2026 AO 1R"
+          ]
+        },
+        {
+          "id": "atp-shanghai-2025",
+          "url": "https://www.atptour.com/en/news/shanghai-2025-results",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "2025년 10월 12일 결승 바슈로[Q] def. 랭데르크네슈 46 63 63, 사촌"
+          ]
+        },
+        {
+          "id": "atp-basel-2026",
+          "url": "https://www.atptour.com/en/news/lehecka-vacherot-basel-2026-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "2026년 11월 1일 레헤츠카에 2-6 6-3 6-3",
+            "1세트 서브 3번 브레이크, 2·3세트 BP 5개 모두 방어",
+            "두 번째 투어 타이틀, 2009년 이후 모나코 첫 ATP 500",
+            "실내 9승 1패, 당시 31위"
+          ]
+        },
+        {
+          "id": "atp-shanghai-2026-feature",
+          "url": "https://www.atptour.com/en/news/vacherot-shanghai-2026-feature",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "2026년 10월 9일 기사: 커리어 최고 14위, 2026 몬테카를로·도쿄 4강"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/giovanni-mpetshi-perricard",
+      "contentHash": "daa01639a3b05411c66d01be8991f6b444410259b323c36f4a6d05601a027233",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "리옹 2024(5월 25일, 에체베리 6-4 1-6 7-6(7), 매치 포인트 방어, 네 번째 투어 대회)과 바젤 2024(10월 27일, 셸턴 6-4 7-6(4), 87분, 1975년 이후 최저 순위 우승자) 기록이 ATP 기사와 일치합니다.",
+        "롤랑가로스 공식 페이지의 2023~2026 그랜드슬램 단식·복식 표가 연도까지 정확히 반영됐고(윔블던 16강 2024, 롤랑가로스 2회전 2025, 2026 전 대회 1회전), 커리어 최고 29위(2025년 2월)도 ATP 바이오·RG와 일치합니다.",
+        "과거의 '203cm', '240km/h 서브', 근거 없는 원핸드 백핸드 서술을 삭제하고 2026년 하락세(148위, 6월 이후 투어 승리 없음)를 날짜가 있는 기사로 정직하게 전합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory 'ATP 투어 단식 결승' 표",
+          "reason": "결승 전체 목록 공식 페이지가 열리지 않아 2025~2026년 진 결승이 없다는 점을 리뷰어가 완전하게 확인하지 못했습니다(롤랑가로스 타이틀 수 2·0과는 일치).",
+          "fix": "ATP titles-and-finals 또는 대회 결과로 결승 목록을 교차 확인하고 표 캡션에 확인일을 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable·recentForm",
+          "reason": "현재 순위는 10월 26일 기사(148위)만 쓰고, 열람한 롤랑가로스 페이지의 최신 값(143위)은 확인일과 함께 제시하지 않았습니다.",
+          "fix": "'2026년 12월 20일 롤랑가로스 페이지 기준 143위'를 확인일과 함께 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026년 부진의 맥락(몸 상태·코치 변화 등)을 공식 자료로 확인하지 못해 '왜 내려갔는가'에 대한 답이 비어 있습니다.",
+          "fix": "ATP 공식 기사로 확인되는 범위에서 2026년 상반기 주요 결과(6월 이전 승리 대회)를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "공식 수치는 2024 바젤 서비스 게임 60/60 하나뿐이라 경기 스타일 섹션이 얇습니다.",
+          "fix": "ATP 결승 기사의 에이스·서비스 통계 등 공식 수치를 하나 이상 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory·recentForm",
+          "reason": "2025 시즌이 보르도 챌린저 우승과 2월 커리어 최고 외에는 거의 다뤄지지 않았습니다.",
+          "fix": "2025년 주요 투어 성적(예: 브리즈번 4강 등)을 공식 기사로 확인해 한 줄 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "whyNotable",
+          "reason": "생년월일 등 기본 인적 사항이 빠져 있습니다(정적 페이지라 프로필 박스도 없음).",
+          "fix": "공식 페이지에서 확인되는 생년월일 또는 나이를 확인일과 함께 적으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "FAQ 그랜드슬램 답변",
+          "reason": "상대를 '코르다(Korda)'로 성만 적어 독자가 누구인지 알기 어렵습니다.",
+          "fix": "공식 대진표로 이름을 확인해 '서배스천 코르다(Sebastian Korda)'처럼 전체 이름으로 적으세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "'2026년 흐름'이라는 검색 의도에 비해 현재 상태 설명이 한 기사에 의존합니다.",
+          "fix": "2026년 시즌 마무리 결과를 공식 자료로 보강하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-gmp",
+          "url": "https://www.atptour.com/en/players/giovanni-mpetshi-perricard/m0gz/bio",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "2026년 8월 28일 갱신, 2025년 2월 최고 29위",
+            "주니어 최고 4위(2021), RG 주니어 단식 4강·복식 우승(피스와)",
+            "챌린저 56승 34패, 결승 5-0, 레온·노팅엄·쿠에르나바카·아카풀코·보르도",
+            "윔블던 2024 러키 루저로 21위 코르다 격파, 1995년 이후 첫 LL 4회전",
+            "바젤 서비스 게임 60/60, 오제알리아심(19위)·루네(14위) 격파, 톱20 상대 6승 1패",
+            "2024년 205위 출발, 5월 톱100, 7월 톱50"
+          ]
+        },
+        {
+          "id": "rg-gmp",
+          "url": "https://www.rolandgarros.com/fr-fr/players/44112-g.mpetshi-perricard",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "리옹 출생, 2.0m, 오른손",
+            "단식 최고 29위, 복식 최고 204위, 현재 143위",
+            "타이틀 2·0",
+            "GS 단식·복식 2023~2026 연도별 표"
+          ]
+        },
+        {
+          "id": "atp-lyon-2024",
+          "url": "https://www.atptour.com/en/news/mpetshi-perricard-first-time-winner-lyon-2024",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "2024년 5월 25일 에체베리 6-4 1-6 7-6(7), 매치 포인트 방어, 네 번째 투어 대회, 고향 리옹"
+          ]
+        },
+        {
+          "id": "atp-basel-2024",
+          "url": "https://www.atptour.com/en/news/shelton-mpetshi-perricard-basel-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "2024년 10월 27일 6번 시드 셸턴 6-4 7-6(4), 87분, 50위→31위 예정, 1975년 이후 최저 순위 우승자, 두 번째 타이틀"
+          ]
+        },
+        {
+          "id": "atp-fils-gmp-2026",
+          "url": "https://www.atptour.com/en/news/fils-mpetshi-perricard-feature-basel-2026",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "2026년 10월 26일: 148위, 6월 이후 투어 승리 없음, 바젤 예선 통과, 아홉 살 때부터 친구, 피스의 신뢰 발언"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/jiri-lehecka",
+      "contentHash": "476b7bfd8c81e5bd9e75b975bc246cc696d32ea61eba19dfc2ee653ce118bf2e",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "단식 결승 6회(애들레이드 2024·브리즈번 2025 우승, 퀸스 2025·마이애미 2026·도쿄 2026·바젤 2026 준우승)와 2023 퀸스 복식 결승의 날짜(경기일)·상대·점수가 각 ATP 기사와 모두 일치합니다. 도쿄 결승도 실제 경기일인 10월 6일(화)로 적었습니다.",
+        "롤랑가로스 공식 페이지의 그랜드슬램 단식·복식 최고 성적(AO 8강 2023, US 8강 2025, 윔블던 4회전 2023·2026, RG 3회전 2025, 복식 AO 3회전 2023·US 1회전 2022)과 최고 12위·복식 133위가 정확합니다.",
+        "넥스트젠 ATP 파이널스 준우승을 투어 결승과 구분해 표기했고, 베르디흐 멘토설·근거 없는 서브 속도 등 미확인 서술을 제거했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory 'ATP 투어 단식 결승' 표",
+          "reason": "결승 전체 목록 공식 페이지가 열리지 않고 어떤 ATP 기사도 통산 결승 횟수를 밝히지 않아, 2023 시즌 등에 진 결승이 없다는 점을 리뷰어가 완전하게 확인하지 못했습니다(롤랑가로스 타이틀 수와는 일치).",
+          "fix": "ATP titles-and-finals 또는 대회 결과로 결승 목록을 교차 확인하고 표 캡션에 확인일을 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "playStyle 복식 문단",
+          "reason": "2023 퀸스 복식 결승 근거 기사 링크가 본문에 없고 '(ATP 바이오)'만 붙어 있는데, 바이오에는 이 결승이 나오지 않습니다.",
+          "fix": "복식 결승 문장에 dodig-krajicek-london-2023-sunday-doubles-final 기사 링크를 달고, 바이오 출처 표기는 주니어 복식 우승에만 남기세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 확인할 점'",
+          "reason": "관전 포인트가 일반적이어서 이 선수만의 관찰 포인트로 이어지지 않습니다.",
+          "fix": "마이애미 56개 서비스 게임 유지처럼 공식 기록과 연결된 관찰 항목으로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory",
+          "reason": "ATP 바이오의 2023 도하 4강(5위 루블레프 격파), 2022 로테르담 샤포발로프 격파, 2024 마드리드 메드베데프 격파, 하드코트 메이저 두 곳 8강 체코 선수(베르디흐·코르다·렌들) 기록이 빠졌습니다.",
+          "fix": "바이오 근거로 이 기록 중 두세 개를 연표에 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "이름 표기",
+          "reason": "체코어 Jiří Lehečka의 외래어 표기는 '이르지 레헤치카'에 가깝고 국내 매체 표기도 갈리는데, 본문은 한 가지 표기만 쓰고 이유를 밝히지 않습니다(별칭에는 '이르지' 포함).",
+          "fix": "whyNotable 첫 문장에 '이르지 레헤치카로도 표기' 같은 병기를 추가하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026년 순위 흐름(5월 12위→도쿄 결승 당시 19위→바젤 전 21위→15위)이 흩어져 있어 '지금 어느 정도인가'를 한눈에 보기 어렵습니다.",
+          "fix": "recentForm 첫 줄에 날짜별 순위 변화를 한 문장으로 정리하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-lehecka",
+          "url": "https://www.atptour.com/en/players/jiri-lehecka/l0bv/bio",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "2026년 8월 26일 갱신, 2026년 5월 최고 12위, 2025년 9월 톱20",
+            "타이틀: 애들레이드 2024, 브리즈번 2025",
+            "마이애미 2026 서비스 게임 56/56",
+            "2019 윔블던 주니어 복식 우승",
+            "2022 로테르담 4강(예선), 넥스트젠 준우승; 2024 IW 8강·마드리드 4강"
+          ]
+        },
+        {
+          "id": "rg-lehecka",
+          "url": "https://www.rolandgarros.com/en-us/players/43155-J.%20Lehecka",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "믈라다볼레슬라프 출생, 1.85m, 오른손",
+            "단식 최고 12위, 복식 최고 133위, 타이틀 2·0",
+            "GS 단식 2022~2026·복식 2022~2024 연도별 표"
+          ]
+        },
+        {
+          "id": "atp-adelaide-2024",
+          "url": "https://www.atptour.com/en/news/lehecka-draper-adelaide-2024-saturday-final",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "2024년 1월 13일 7번 시드, 드레이퍼에 4-6 6-4 6-3, 2020 베셀리 이후 첫 체코 우승, 23위 예정"
+          ]
+        },
+        {
+          "id": "atp-brisbane-2025",
+          "url": "https://www.atptour.com/en/news/lehecka-opelka-brisbane-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "2025년 1월 5일 1세트 4-1 오펠카 기권, 슈테파네크 이후 두 번째 체코 우승"
+          ]
+        },
+        {
+          "id": "atp-queens-2025",
+          "url": "https://www.atptour.com/en/news/alcaraz-lehecka-london-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "2025년 6월 22일 알카라스 7-5 6-7(5) 6-2, 'I gave everything I had...' 발언"
+          ]
+        },
+        {
+          "id": "atp-miami-2026",
+          "url": "https://www.atptour.com/en/news/sinner-lehecka-miami-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "2026년 3월 29일 시너 6-4 6-4, 첫 마스터스 1000 결승"
+          ]
+        },
+        {
+          "id": "atp-tokyo-2026",
+          "url": "https://www.atptour.com/en/news/alcaraz-lehecka-tokyo-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "2026년 10월 6일(화) 알카라스 7-6(4) 6-4"
+          ]
+        },
+        {
+          "id": "atp-basel-2026",
+          "url": "https://www.atptour.com/en/news/lehecka-vacherot-basel-2026-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "2026년 11월 1일 바슈로에 6-2 3-6 3-6 패, 21위→15위 예정"
+          ]
+        },
+        {
+          "id": "atp-queens-2023-dbl",
+          "url": "https://www.atptour.com/en/news/dodig-krajicek-london-2023-sunday-doubles-final",
+          "official": true,
+          "checkedAt": "2026-12-20T20:30:00+09:00",
+          "claims": [
+            "2023년 6월 25일 프리츠/레헤츠카, 도디그/크라이첵에 6-4 6-7(5) 10-3 패"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-20T20:30:51+09:00",
+  "postReviewEdits": []
+}

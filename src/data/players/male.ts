@@ -1414,70 +1414,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'nicolas-jarry': {
         name: '니콜라스 자리', nameEn: 'Nicolas Jarry', country: 'Chile', countryFlag: '🇨🇱', image: '/images/players/nicolas-jarry.png', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '칠레의 거인. 2미터에 가까운 키에서 뿜어져 나오는 압도적인 서브와 포핸드는 투어에서 가장 상대하기 까다로운 무기 중 하나입니다.',
-        detailedProfile: {
-            oneLineSummary: '201cm의 "칠레산 거인", 내려꽂는 서브와 포핸드로 상대를 부숴버리는 파괴자.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏔️ 안데스산맥 같은 "높이의 테니스"</div>
-                    <p>니콜라스 자리는 201cm의 장신에서 나오는 타점 높은 서브와 포핸드로 상대를 압도합니다. 도핑 징계로 랭킹이 소멸되었다가 다시 Top 20까지 올라온 <strong>불굴의 의지</strong>의 아이콘이기도 합니다.</p>
-                </div>
-                <p>2024년 로마 마스터스 결승에 오르며 칠레 테니스의 영웅 곤잘레스와 마수의 계보를 잇고 있습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"초공격적 빅 서버 (Ultra-Aggressive Big Server)"</strong></p>
-                <p>랠리를 길게 가져가는 것을 좋아하지 않습니다. 서브 앤 포핸드 한두 방으로 포인트를 끝내는 '원투 펀치'가 주무기입니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🔨 자리의 3가지 "해머 샷"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>고공 폭격 서브:</strong> 높은 타점에서 내리꽂는 서브는 속도와 각도 모두 위협적입니다. 세컨드 서브도 킥 서브로 높게 튀어 올라 리턴하기 힘듭니다.</li>
-                        <li><strong>체중 실린 포핸드:</strong> 긴 팔을 이용해 휘두르는 포핸드는 묵직한 돌덩이 같습니다. 제대로 맞으면 수비가 불가능합니다.</li>
-                        <li><strong>네트 장악:</strong> 큰 키와 긴 리치를 활용해 네트 앞을 가로막으면 상대는 패싱 샷을 칠 공간이 없어집니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '서브 (Serve)', score: 10, description: '투어 최정상급 높이와 위력.' },
-                { name: '파워 (Power)', score: 10, description: '피지컬에서 나오는 순수 파워.' },
-                { name: '포핸드 (Forehand)', score: 9.5, description: '한 방 해결 능력 최고.' },
-                { name: '멘탈 (Mental)', score: 8, description: '어려움을 극복하며 강해짐.' },
-                { name: '이동 (Movement)', score: 6.5, description: '장신이라 순발력은 다소 부족.' },
-                { name: '리턴 (Return)', score: 7, description: '공격적인 리턴을 시도하나 에러 존재.' }
-            ],
-            growthStory: `
-                <p>칠레의 테니스 명문가에서 태어났습니다. 할아버지가 윔블던 챔피언 출신입니다. 2019년 첫 투어 우승 후 도핑 위반(오염된 보충제)으로 11개월 자격 정지를 당하며 랭킹이 사라졌습니다.</p>
-                <p>그러나 바닥부터 다시 시작하여 챌린저를 거쳐 ATP 투어에 복귀, 2023년 제네바, 산티아고 우승으로 완벽하게 부활했습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2024 로마 마스터스 4강 vs 토미 폴',
-                date: '2024. 05. 17',
-                description: '생애 첫 마스터스 1000 결승 진출을 확정 지은 경기. 3세트 접전 끝에 승리하며 포효했습니다. 이 대회에서 즈베레프, 치치파스 등을 연이어 격파하며 "자이언트 킬러"의 명성을 떨쳤습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">👨‍👩‍👦 "가족의 힘"</div>
-                    <p>투어를 다닐 때 항상 아내, 어린 두 아들과 함께합니다. 승리 후 코트 위에서 아이들을 안아주는 모습이 자주 포착되어 '가정적인 아빠'의 이미지를 보여줍니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"커리어 하이 시즌"</strong></p>
-                <p>2024년 로마 마스터스에서 준우승하며 커리어 최고 성적을 냈습니다. 클레이뿐만 아니라 하드 코트에서도 강력함을 증명하고 있습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '도핑 징계는 어떻게 된 건가요?',
-                    answer: '2020년 소변 검사에서 금지 약물 성분이 검출되었으나, 고의성이 없었고 브라질의 제약사에서 만든 오염된 비타민 보충제 때문임이 입증되었습니다. 징계 기간이 11개월로 줄었지만 랭킹 포인트가 모두 소멸되어 바닥부터 다시 시작해야 했습니다.'
-                },
-                {
-                    question: '할아버지가 유명한 선수인가요?',
-                    answer: '네, 그의 외할아버지 하이메 필롤(Jaime Fillol)은 세계 랭킹 14위까지 올랐던 칠레의 레전드이며, 데이비스컵 결승까지 진출시켰습니다. 자리 역시 할아버지의 DNA를 물려받았습니다.'
-                },
-                {
-                    question: '가장 좋아하는 코트는 어디인가요?',
-                    answer: '남미 선수답게 클레이 코트를 가장 선호합니다. 공이 높게 튀어 오르는 클레이 코트는 그의 높은 타점 공격을 더욱 위력적으로 만들어줍니다.'
-                }
-            ]
-        }
+        longBio: "칠레 산티아고 출신 오른손잡이 선수(키 2.0m)입니다. 2018년 3월 상파울루에서 첫 ATP 투어 단식 결승에 올랐고(파비오 포니니에게 패배), 2019년 바스타드, 2023년 산티아고·제네바에서 ATP 투어 단식 타이틀을 땄습니다. 2024년 로마 마스터스 1000 결승에 올라 같은 달 커리어 최고 16위를 기록했습니다. ATP 투어 단식 결승은 모두 7번으로 3번 우승, 4번 결승 진출입니다. 복식에서는 2018년 키토(한스 포들리프니크-카스티요와)와 2019년 리우데자네이루(막시모 곤살레스와)에서 ATP 투어 복식 타이틀 2개를 땄습니다. 출처: ATP 바이오·결승 기사, 2019 ATP 미디어 가이드, 롤랑가로스 공식 선수 페이지.",
+        detailedProfile: {"oneLineSummary":"2024년 로마 마스터스 1000 결승에 오르고 ATP 투어 단식 타이틀 3개를 딴 칠레의 니콜라스 자리.","whyNotable":"<p>니콜라스 자리(Nicolas Jarry)는 칠레 산티아고 출신의 오른손잡이 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/32019-n.jarry\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 2.0m, 최고 단식 순위 16위, 최고 복식 순위 40위를 표시합니다(2026년 12월 20일 확인).</p><ul><li><a href=\"https://www.atptour.com/en/players/nicolas-jarry/j551/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 2024년 5월 단식 커리어 최고 16위에 올랐고, 2007년 페르난도 곤살레스 이후 처음으로 마스터스 1000 결승(로마)에 오른 칠레 선수가 되었습니다.</li><li>2024년 로마 결승에서는 알렉산더 즈베레프(Alexander Zverev)에게 4-6, 5-7로 졌습니다(<a href=\"https://www.atptour.com/en/news/zverev-jarry-rome-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>).</li><li>ATP 투어 단식 결승은 7번입니다. 2019년 바스타드, 2023년 산티아고와 제네바에서 우승(3번)했고, 2018년 상파울루, 2019년 제네바, 2024년 부에노스아이레스, 2024년 로마에서는 결승에서 졌습니다(4번). 아래 표에 상대와 점수를 정리했습니다.</li></ul>","playStyle":"<p>이 페이지는 자리의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 기본 정보는 오른손잡이, 키 2.0m입니다(롤랑가로스 공식 선수 페이지).</p><p>ATP 바이오는 2019년 바스타드 타이틀을 한 세트도 내주지 않고 땄다고 적었습니다.</p><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>내 서비스 게임에서 첫 서비스가 들어갔을 때와 아닐 때 포인트를 따로 세기</li><li>랠리를 4회 이하, 5~8회, 9회 이상으로 나눠 누가 이겼는지 표시하기</li><li>브레이크 포인트 상황에서 어느 쪽으로 서비스를 넣었는지 적기</li></ul><p>이 항목은 관찰 기준의 예시일 뿐 선수를 평가한 결과가 아닙니다. 같은 표를 동호회 경기에 쓰면 내가 어디서 점수를 잃는지 알 수 있습니다.</p>","growthStory":"<p>ATP 바이오에 따르면 할아버지 하이메 피욜(Jaime Fillol)은 톱20에 들었던 선수로, 그에게 첫 라켓을 주고 어린 그를 윔블던과 US오픈에 데려갔습니다. 부모 모두 칠레에서 프로 배구 선수로 뛰었고, 그는 주니어 시절 최고 8위까지 올랐습니다.</p><h3>2018년: 첫 투어 결승과 톱50 마무리</h3><p>2018년 3월 4일(일) 브라질 오픈(상파울루) 결승이 자리의 첫 ATP 투어 단식 결승이었습니다. 첫 세트를 6-1로 땄지만 파비오 포니니(Fabio Fognini)에게 1-6, 6-1, 6-4로 역전패했습니다. <a href=\"https://www.atptour.com/en/news/fognini-jarry-sao-paulo-2018-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>는 당시 22세였던 그가 이 대회 포인트로 다음 날 개인 최고 61위에 오른다고 적었습니다. <a href=\"https://www.atptour.com/-/media/files/media-guide/2019/2019-atp-media-guide-player-bios-e-to-k.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2019 ATP 미디어 가이드 선수 소개</a>에 따르면 그는 2018년을 43위로 마쳤고, 2009년 곤살레스(11위) 이후 처음으로 연말 톱50에 든 칠레 선수가 되었습니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"니콜라스 자리 ATP 투어 단식 결승 7회: 우승 3, 결승 진출 4(ATP 바이오·결승 기사·미디어 가이드 기준, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>니콜라스 자리 ATP 투어 단식 결승 7회: 우승 3, 결승 진출 4(ATP 바이오·결승 기사·미디어 가이드 기준, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과</th></tr></thead><tbody><tr><th scope=\"row\">2018년</th><td>상파울루</td><td>결승 진출(첫 ATP 투어 결승), 2018년 3월 4일 파비오 포니니에게 6-1, 1-6, 4-6 패배</td></tr><tr><th scope=\"row\">2019년</th><td>바스타드</td><td>우승(첫 ATP 투어 타이틀, 무실세트), 결승에서 후안 이그나시오 론데로(Juan Ignacio Londero)에게 7-6(7), 6-4 승리</td></tr><tr><th scope=\"row\">2019년</th><td>제네바</td><td>결승 진출(무실세트로 결승 진출), 2019년 5월 25일 알렉산더 즈베레프에게 패배(즈베레프가 챔피언십 포인트 2개를 막음)</td></tr><tr><th scope=\"row\">2023년</th><td>산티아고</td><td>우승, 결승에서 토마스 마르틴 에체베리(Tomas Martin Etcheverry)에게 6-7(5), 7-6(5), 6-2 승리(2023년 3월 5일)</td></tr><tr><th scope=\"row\">2023년</th><td>제네바</td><td>우승, 결승에서 그리고르 디미트로프(Grigor Dimitrov)에게 7-6(1), 6-1 승리(2023년 5월 27일)</td></tr><tr><th scope=\"row\">2024년</th><td>부에노스아이레스</td><td>결승 진출, 파쿤도 디아스 아코스타(Facundo Diaz Acosta)에게 3-6, 4-6 패배(2024년 2월 18일)</td></tr><tr><th scope=\"row\">2024년</th><td>로마 마스터스 1000</td><td>결승 진출, 알렉산더 즈베레프에게 4-6, 5-7 패배</td></tr></tbody></table></div><h3>ATP 투어 복식 결승</h3><p><a href=\"https://www.rolandgarros.com/en-us/players/32019-n.jarry\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 ATP 복식 타이틀 2개, 복식 최고 순위 40위를 표시합니다(2026년 12월 20일 확인). ATP 공식 자료에서 확인한 복식 결승은 아래와 같습니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"니콜라스 자리 ATP 투어 복식 결승(ATP 미디어 가이드·기사 기준, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>니콜라스 자리 ATP 투어 복식 결승(ATP 미디어 가이드·기사 기준, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">파트너</th><th scope=\"col\">결과</th></tr></thead><tbody><tr><th scope=\"row\">2018년</th><td>키토</td><td>한스 포들리프니크-카스티요(Hans Podlipnik-Castillo, 칠레)</td><td>우승(첫 ATP 투어 복식 결승이자 첫 타이틀), 결승에서 오스틴 크라이첵(Austin Krajicek)·잭슨 위드로(Jackson Withrow) 조에 7-6(6), 6-3 승리</td></tr><tr><th scope=\"row\">2019년</th><td>리우데자네이루</td><td>막시모 곤살레스(Maximo Gonzalez)</td><td>우승, 결승에서 토마스 벨루치(Thomaz Bellucci)·호제리우 두트라 시우바(Rogerio Dutra Silva) 조에 6-7(3), 6-3, [10-7] 승리</td></tr></tbody></table></div><p>2018년 키토 우승의 상대와 점수는 <a href=\"https://www.atptour.com/-/media/files/media-guide/2019/2019-atp-media-guide-records-results.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2019 ATP 미디어 가이드 기록·결과편</a>에, 첫 복식 결승이었다는 점은 <a href=\"https://www.atptour.com/-/media/files/media-guide/2019/2019-atp-media-guide-player-bios-e-to-k.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">같은 해 선수 소개</a>에 나옵니다. 2019년 리우데자네이루 우승은 <a href=\"https://www.atptour.com/-/media/2caea5639e064d65908217fc203c597d.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2019 바스타드 ATP 미디어 노트</a>(곤살레스와 두 번째 투어 복식 타이틀, 벨루치·두트라 시우바 조 상대)와 <a href=\"https://www.rioopen.com/en/rio-open/campeoes-anteriores\" target=\"_blank\" rel=\"noopener noreferrer\">리우 오픈 공식 역대 우승자 목록</a>, 점수가 실린 <a href=\"https://www.atptour.com/-/media/407f82a27cbc4db19ecc5f60ab6506ff.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 미디어 노트의 리우 복식 역대 결승 표</a>로 확인했습니다.</p><h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"니콜라스 자리 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>니콜라스 자리 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2023</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4회전</td><td>2023</td></tr><tr><th scope=\"row\">윔블던</th><td>4회전</td><td>2025</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2023</td></tr></tbody></table></div><h3>그랜드슬램 복식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"니콜라스 자리 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>니콜라스 자리 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2019</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>8강</td><td>2018</td></tr><tr><th scope=\"row\">윔블던</th><td>3회전</td><td>2018</td></tr><tr><th scope=\"row\">US오픈</th><td>8강</td><td>2018</td></tr></tbody></table></div>","signatureMatch":{"title":"2024 로마 마스터스 1000 결승 vs 알렉산더 즈베레프","date":"2024년 5월 19일","description":"자리는 첫 마스터스 1000 결승인 로마에서 알렉산더 즈베레프(Alexander Zverev)에게 4-6, 5-7로 졌습니다(ATP 기사). ATP 바이오는 이 결승으로 그가 2007년 페르난도 곤살레스 이후 처음 마스터스 1000 결승에 오른 칠레 선수가 되었고, 같은 달 커리어 최고 16위에 올랐다고 적었습니다. 영상을 볼 때는 2세트 후반 서비스 게임에서 첫 서비스 성공 여부를 세어 보세요(편집부 제안).","sourceUrl":"https://www.atptour.com/en/news/zverev-jarry-rome-2024-final"},"fanAppeal":"<p>테니스 집안에서 자랐다는 점이 자주 소개됩니다. ATP 바이오에 따르면 할아버지 하이메 피욜과 작은할아버지 알바로 피욜도 프로 선수였고, 이모 카탈리나 피욜은 산티아고 ATP 250 대회의 토너먼트 디렉터입니다.</p><p>함께 볼 만한 프로필: <a href=\"/players/alexander-zverev\">알렉산더 즈베레프</a>.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 20일.</strong></p><ul><li>2025년 윔블던에서 단식 4회전에 올랐습니다(ATP 바이오, 롤랑가로스 공식 선수 페이지).</li><li>2026년 2월 23일(월) 산티아고 1회전에서 디노 프리즈미치(Dino Prizmic)에게 3-6, 7-5, 2-6으로 졌습니다. <a href=\"https://www.atptour.com/en/news/santiago-2026-report-monday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>는 그가 2025년 7월 윔블던에서 주앙 폰세카(Joao Fonseca)를 꺾고 4회전에 오른 뒤 투어 레벨 승리를 노리고 있었다고 적었습니다.</li><li>롤랑가로스 공식 선수 페이지(2026년 12월 20일 확인)는 현재 단식·복식 순위를 표시하지 않고, 2026년 그랜드슬램 기록도 없습니다.</li></ul><p>현재 순위와 출전 일정은 <a href=\"https://www.atptour.com/en/players/nicolas-jarry/j551/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 사이트</a>에서 확인하세요.</p>","faq":[{"question":"니콜라스 자리의 ATP 투어 단식 결승과 타이틀은 몇 번인가요?","answer":"결승 7번에 우승 3번입니다. 2019년 바스타드, 2023년 산티아고와 제네바에서 우승했고, 2018년 상파울루, 2019년 제네바, 2024년 부에노스아이레스, 2024년 로마에서는 결승에서 졌습니다. 출처는 ATP 바이오와 결승 기사입니다."},{"question":"첫 ATP 투어 결승은 언제였나요?","answer":"2018년 3월 4일 상파울루(브라질 오픈) 결승입니다. 첫 세트를 6-1로 땄지만 파비오 포니니에게 1-6, 6-1, 6-4로 졌습니다(ATP 결승 기사, 2019 ATP 미디어 가이드)."},{"question":"2024년 로마 결승 결과는요?","answer":"알렉산더 즈베레프에게 4-6, 5-7로 졌습니다. 그의 첫 마스터스 1000 결승이었습니다(ATP 결승 기사)."},{"question":"커리어 최고 순위는요?","answer":"ATP 바이오 기준 단식 16위(2024년 5월)입니다. 롤랑가로스 공식 선수 페이지는 복식 최고 40위를 표시합니다."},{"question":"그랜드슬램 단식 최고 성적은요?","answer":"롤랑가로스 4회전(2023년)과 윔블던 4회전(2025년)입니다. US오픈은 2023년 3회전, 호주오픈은 2023년 2회전이 최고입니다(롤랑가로스 공식 선수 페이지)."},{"question":"복식 타이틀도 있나요?","answer":"네, ATP 투어 복식 타이틀이 2개 있습니다. 2018년 키토에서 한스 포들리프니크-카스티요와 오스틴 크라이첵·잭슨 위드로 조를 7-6(6), 6-3으로 꺾고 첫 복식 타이틀을 땄고, 2019년 리우데자네이루에서 막시모 곤살레스와 토마스 벨루치·호제리우 두트라 시우바 조를 6-7(3), 6-3, [10-7]로 꺾었습니다. 출처는 2019 ATP 미디어 가이드, ATP 미디어 노트, 리우 오픈 공식 사이트이며, 롤랑가로스 공식 선수 페이지의 복식 타이틀 수도 2개입니다."},{"question":"2019년 제네바 결승은 어땠나요?","answer":"2019년 5월 25일 알렉산더 즈베레프에게 졌습니다. 즈베레프가 챔피언십 포인트 2개를 막고 우승했습니다(ATP 기사)."}]}
     },
     'alejandro-davidovich-fokina': {
         name: '알레한드로 다비도비치 포키나', nameEn: 'Alejandro Davidovich Fokina', country: 'Spain', countryFlag: '🇪🇸', image: '/images/players/alejandro-davidovich-fokina.png', gender: 'male',
@@ -1660,128 +1598,14 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'jiri-lehecka': {
         name: '이리 레헤츠카', nameEn: 'Jiri Lehecka', country: 'Czech Republic', countryFlag: '🇨🇿', image: '/images/players/jiri-lehecka.png', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '체코 테니스의 부활을 알리는 신호탄. 토마스 베르디흐를 연상시키는 깔끔하고 강력한 플랫성 스트로크로 빠르게 랭킹을 끌어올렸습니다.',
-        detailedProfile: {
-            oneLineSummary: '토마스 베르디흐의 후계자, 가장 깔끔하고 강력한 스트로크 폼을 가진 체코의 "쿨 가이".',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">💎 "가장 아름다운 폼의 소유자"</div>
-                    <p>이리 레헤츠카의 샷 폼은 군더더기 없이 깔끔합니다. 2023년 호주 오픈 8강, 2024년 마드리드 마스터스 4강(나달을 꺾으며 진출) 등 굵직한 성적을 내며 체코 남자 테니스의 새로운 에이스로 등극했습니다.</p>
-                </div>
-                <p>전 세계 4위 토마스 베르디흐가 그의 멘토이자 코치 역할을 하며 챔피언의 노하우를 전수하고 있습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"모던 오펜시브 베이스라이너"</strong></p>
-                <p>플랫성 구질의 강력한 스트로크로 상대를 좌우로 흔듭니다. 힘을 들이지 않는 듯한 부드러운 스윙에서 엄청난 파워가 나옵니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">⚔️ 레헤츠카의 3가지 "크리스털 블레이드"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>양손 백핸드:</strong> 투어에서 손꼽히는 명품 백핸드입니다. 크로스, 다운더라인 자유자재로 구사하며 에러가 적습니다.</li>
-                        <li><strong>포핸드 위너:</strong> 찬스 공을 놓치지 않고 코트 구석으로 찔러 넣는 결정력이 탁월합니다.</li>
-                        <li><strong>네트 플레이:</strong> 복식 경험을 바탕으로 한 발리 능력도 준수하여, 마무리 짓는 능력이 좋습니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '백핸드 (Backhand)', score: 9.5, description: '매우 교과서적이고 강력함.' },
-                { name: '포핸드 (Forehand)', score: 9, description: '부드러운 스윙에서 나오는 파워.' },
-                { name: '멘탈 (Mental)', score: 8.5, description: '냉정하고 차분함.' },
-                { name: '서브 (Serve)', score: 8.5, description: '코스 공략이 좋음.' },
-                { name: '이동 (Movement)', score: 8, description: '균형 잡힌 풋워크.' },
-                { name: '경험 (Experience)', score: 8, description: '큰 경기 경험 축적 중.' }
-            ],
-            growthStory: `
-                <p>수영과 육상 선수 출신의 부모님에게서 뛰어난 운동 신경을 물려받았습니다. 등산과 하이킹을 즐기며 하체를 단련했습니다. 2022년 넥스트젠 파이널스 준우승으로 주목받기 시작했습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2024 마드리드 오픈 16강 vs 라파엘 나달',
-                date: '2024. 05. 01',
-                description: '클레이 황제 나달의 마드리드 고별전이 될 수도 있었던 경기. 레헤츠카는 전혀 주눅 들지 않고 압도적인 경기력을 보여주며 2-0 완승을 거뒀습니다. 나달조차 "놀라운 레벨"이라며 칭찬했습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏔️ "아웃도어 보이"</div>
-                    <p>테니스 코트 밖에서는 등산, 스키 등 아웃도어 스포츠를 즐기는 건강한 청년입니다. 과묵하고 진중한 성격이 팬들에게 신뢰감을 줍니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"Top 20 안착"</strong></p>
-                <p>부상으로 잠시 공백기가 있었으나 복귀 후 여전한 클래스를 보여주고 있습니다. 그랜드슬램 4강을 목표로 하고 있습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '베르디흐와 어떤 사이인가요?',
-                    answer: '같은 체코 출신 대선배인 베르디흐는 레헤츠카의 우상이자 멘토입니다. 베르디흐는 레헤츠카의 팀에 합류하여 기술적인 조언뿐만 아니라 투어 생활의 노하우를 전수해주고 있습니다.'
-                },
-                {
-                    question: '가장 좋아하는 코트는?',
-                    answer: '그는 하드 코트를 가장 선호하지만, 나달을 꺾었듯이 클레이 코트에서도 강력한 모습을 보여줍니다. 전천후 플레이어로 성장하고 있습니다.'
-                }
-            ]
-        }
+        longBio: "체코 믈라다볼레슬라프 출신 ATP 선수입니다. 2024년 애들레이드와 2025년 브리즈번에서 단식 타이틀을 땄고, 2026년 3월 마이애미에서 첫 마스터스 1000 결승에 올랐습니다. 그랜드슬램 단식 최고 성적은 2023년 호주오픈과 2025년 US오픈 8강이며, 커리어 최고 순위는 2026년 5월 12위입니다.",
+        detailedProfile: {"oneLineSummary":"2024 애들레이드·2025 브리즈번 우승, 2026 마이애미 결승에 오른 체코 선수입니다.","whyNotable":"<p>이리 레헤츠카(Jiri Lehecka)는 체코 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/43155-J.%20Lehecka\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 출생지를 체코 믈라다볼레슬라프, 키 1.85m, 오른손잡이로 적고 있습니다.</p><ul><li>ATP 투어 단식 우승 2회: 2024년 애들레이드, 2025년 브리즈번(<a href=\"https://www.atptour.com/en/players/jiri-lehecka/l0bv/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>).</li><li>2026년 3월 마이애미에서 첫 마스터스 1000 결승. 바이오에 따르면 결승까지 서비스 게임 56개를 모두 지켰습니다.</li><li>그랜드슬램 단식 최고 성적은 2023년 호주오픈과 2025년 US오픈 8강입니다.</li></ul><p>커리어 최고 단식 순위는 2026년 5월 12위입니다(ATP 공식 바이오, 롤랑가로스 페이지도 최고 12위). <a href=\"https://www.atptour.com/en/news/lehecka-vacherot-basel-2026-final-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">2026년 11월 1일 ATP 바젤 결승 기사</a>는 그가 다음 날 발표 순위에서 15위로 오를 예정이라고 적었습니다.</p>","playStyle":"<p>공식 자료에서 확인되는 특징은 서비스 게임 유지입니다. <a href=\"https://www.atptour.com/en/players/jiri-lehecka/l0bv/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>는 2026년 마이애미에서 결승까지 서비스 게임 56개를 모두 지켰다고 적고 있습니다. 다만 결승에서는 <a href=\"https://www.atptour.com/en/news/sinner-lehecka-miami-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">야닉 시너(Jannik Sinner)에게 4-6 4-6으로 졌습니다</a>.</p><p>복식 경험도 있습니다. 2023년 퀸스클럽에서 테일러 프리츠(Taylor Fritz)와 짝을 이뤄 결승에 올랐고, 2019년에는 윔블던 남자 주니어 복식에서 우승했습니다(ATP 바이오).</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>결승 6경기 중 첫 세트를 먼저 가져간 경기와 내준 경기에서 흐름이 어떻게 달랐는지 비교해 보세요.</li><li>서비스 게임에서 첫 서비스가 들어가지 않을 때 어떤 선택을 하는지 보세요.</li></ul>","growthStory":"<p><a href=\"https://www.atptour.com/en/players/jiri-lehecka/l0bv/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 2022년 로테르담에서 예선 통과 선수로 첫 투어 4강에 올랐고, 같은 해 넥스트젠 ATP 파이널스에서 준우승했습니다. 2024년 인디언웰스에서 첫 마스터스 1000 8강, 같은 해 마드리드에서 첫 마스터스 1000 4강에 올랐고, 2025년 9월 톱20에 진입했습니다.</p><h3>ATP 투어 단식 결승</h3><div class=\"table-wrapper\"><table><caption>이리 레헤츠카 ATP 투어 단식 결승 (우승 2, 결승 진출 4)</caption><thead><tr><th scope=\"col\">날짜</th><th scope=\"col\">대회</th><th scope=\"col\">상대</th><th scope=\"col\">결과</th></tr></thead><tbody><tr><th scope=\"row\">2024년 1월 13일</th><td>애들레이드 (ATP 250)</td><td>잭 드레이퍼(Jack Draper)</td><td>우승 4-6 6-4 6-3</td></tr><tr><th scope=\"row\">2025년 1월 5일</th><td>브리즈번 (ATP 250)</td><td>라일리 오펠카(Reilly Opelka)</td><td>우승 (1세트 4-1에서 상대 기권)</td></tr><tr><th scope=\"row\">2025년 6월 22일</th><td>런던 퀸스클럽</td><td>카를로스 알카라스(Carlos Alcaraz)</td><td>결승 진출 5-7 7-6(5) 2-6</td></tr><tr><th scope=\"row\">2026년 3월 29일</th><td>마이애미 (마스터스 1000)</td><td>야닉 시너(Jannik Sinner)</td><td>결승 진출 4-6 4-6</td></tr><tr><th scope=\"row\">2026년 10월 6일</th><td>도쿄 (ATP 500)</td><td>카를로스 알카라스(Carlos Alcaraz)</td><td>결승 진출 6-7(4) 4-6</td></tr><tr><th scope=\"row\">2026년 11월 1일</th><td>바젤 (ATP 500)</td><td>발랑탱 바슈로(Valentin Vacherot)</td><td>결승 진출 6-2 3-6 3-6</td></tr></tbody></table></div><h3>ATP 투어 복식 결승</h3><div class=\"table-wrapper\"><table><caption>이리 레헤츠카 ATP 투어 복식 결승</caption><thead><tr><th scope=\"col\">날짜</th><th scope=\"col\">대회</th><th scope=\"col\">파트너</th><th scope=\"col\">상대</th><th scope=\"col\">결과</th></tr></thead><tbody><tr><th scope=\"row\">2023년 6월 25일</th><td>런던 퀸스클럽</td><td>테일러 프리츠(Taylor Fritz)</td><td>이반 도디그(Ivan Dodig)·오스틴 크라이첵(Austin Krajicek)</td><td>결승 진출 4-6 7-6(5) 3-10</td></tr></tbody></table></div><h3>그랜드슬램 최고 성적</h3><div class=\"table-wrapper\"><table><caption>이리 레헤츠카 그랜드슬램 최고 성적 (롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 (연도)</th><th scope=\"col\">복식 최고 (연도)</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>8강 (2023)</td><td>3회전 (2023)</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전 (2025)</td><td>본선 기록 없음</td></tr><tr><th scope=\"row\">윔블던</th><td>4회전 (2023, 2026)</td><td>본선 기록 없음</td></tr><tr><th scope=\"row\">US오픈</th><td>8강 (2025)</td><td>1회전 (2022)</td></tr></tbody></table></div><p>롤랑가로스 공식 페이지 기준 복식 커리어 최고 순위는 133위, 복식 타이틀은 없습니다.</p>","signatureMatch":{"title":"2024 애들레이드 결승 vs 잭 드레이퍼","date":"2024년 1월 13일","description":"7번 시드 레헤츠카가 잭 드레이퍼(Jack Draper)에게 첫 세트를 내준 뒤 4-6 6-4 6-3으로 역전해 첫 ATP 투어 타이틀을 땄습니다. ATP 기사에 따르면 2020년 푸네의 이리 베셀리 이후 첫 체코 선수 ATP 투어 우승이었고, 다음 주 순위에서 커리어 최고 23위로 오를 예정이었습니다.","sourceUrl":"https://www.atptour.com/en/news/lehecka-draper-adelaide-2024-saturday-final"},"fanAppeal":"<p>체코 남자 테니스를 따라가는 팬에게 레헤츠카는 꾸준히 큰 대회 후반에 이름을 올리는 선수입니다. 2026년에는 마이애미, 도쿄, 바젤에서 결승에 올랐습니다. <a href=\"https://www.atptour.com/en/news/alcaraz-lehecka-london-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">2025년 퀸스클럽 결승 뒤</a> 그는 \"가진 것을 다 쏟았지만 충분하지 않았다\"는 취지로 말했습니다.</p><p>2025년 1월 브리즈번 우승은 라데크 슈테파네크에 이은 두 번째 체코 선수 브리즈번 우승이었습니다(<a href=\"https://www.atptour.com/en/news/lehecka-opelka-brisbane-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</p>","recentForm":"<p>2026년 공식 기록을 정리하면 다음과 같습니다.</p><ul><li>3월 마이애미 결승 진출(<a href=\"https://www.atptour.com/en/news/sinner-lehecka-miami-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>)</li><li>그랜드슬램: 호주오픈·롤랑가로스 1회전, 윔블던 4회전, US오픈 3회전(<a href=\"https://www.rolandgarros.com/en-us/players/43155-J.%20Lehecka\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>)</li><li>10월 6일 도쿄 결승 진출(<a href=\"https://www.atptour.com/en/news/alcaraz-lehecka-tokyo-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>)</li><li>11월 1일 바젤 결승 진출, 11월 2일 발표 순위 15위 예정(<a href=\"https://www.atptour.com/en/news/lehecka-vacherot-basel-2026-final-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>)</li></ul>","faq":[{"question":"레헤츠카는 ATP 투어에서 몇 번 우승했나요?","answer":"단식 2회입니다. 2024년 1월 애들레이드와 2025년 1월 브리즈번입니다. 결승에서 진 것은 2025년 퀸스클럽, 2026년 마이애미·도쿄·바젤 등 4번입니다. 복식 타이틀은 없고, 2023년 퀸스클럽 복식 결승에 올랐습니다."},{"question":"그랜드슬램 최고 성적은 무엇인가요?","answer":"단식 8강으로, 2023년 호주오픈과 2025년 US오픈에서 기록했습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"ATP 공식 바이오 기준 2026년 5월 12위입니다. 롤랑가로스 공식 선수 페이지도 최고 12위로 표기합니다."}]}
     },
     'joao-fonseca': {
         name: '주앙 폰세카', nameEn: 'Joao Fonseca', country: 'Brazil', countryFlag: '🇧🇷', image: '/images/players/joao-fonseca.png', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '브라질의 슈퍼 원더키드. 2006년생으로 넥스트젠의 선두주자이며, 리오 오픈에서 최연소 8강에 오르는 등 폭발적인 잠재력을 보여주고 있습니다.',
-        detailedProfile: {
-            oneLineSummary: '브라질이 기다려온 "Next 쿠에르텐", 2006년생이라는 게 믿기지 않는 파워 히터.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇧🇷 "브라질의 새로운 희망"</div>
-                    <p>주앙 폰세카는 <strong>2023 US 오픈 주니어 챔피언</strong> 출신으로, 전 세계가 주목하는 최고의 유망주 중 한 명입니다. 2024년 리오 오픈(ATP 500)에서 17세의 나이로 8강에 오르는 파란을 일으키며, 브라질 테니스 전설 구스타보 쿠에르텐의 후계자로 지목받았습니다.</p>
-                </div>
-                <p>원래 미국 대학(UVA) 진학을 고려했으나, 투어에서의 성공 가능성을 확인하고 <strong>과감하게 프로 전향</strong>을 선언했습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"공격적 베이스라이너 (Aggressive Baseliner)"</strong></p>
-                <p>야닉 시너를 연상시키는 시원시원한 스트로크가 특징입니다. 어린 나이임에도 공을 때리는 파워가 성인 선수들에게 전혀 밀리지 않습니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🐆 폰세카의 3가지 "재규어 본능"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>킬러 포핸드:</strong> 그의 포핸드는 이미 투어급 무기입니다. 찬스 볼을 놓치지 않고 위너로 연결하는 결정력이 탁월합니다.</li>
-                        <li><strong>빠른 템포:</strong> 공을 기다리지 않고 앞에서 잡아채는 타이밍이 좋습니다. 이는 상대의 시간을 뺏는 효과가 있습니다.</li>
-                        <li><strong>스타성:</strong> 홈 관중의 열광적인 응원을 부담스러워하기보다 즐기는 스타 기질을 타고났습니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '포핸드 (Forehand)', score: 9, description: '나이 대비 최상급 파워.' },
-                { name: '잠재력 (Potential)', score: 10, description: '세계를 정복할 재능.' },
-                { name: '스타성 (Star Power)', score: 9.5, description: '차세대 슈퍼스타 예약.' },
-                { name: '백핸드 (Backhand)', score: 8, description: '안정적이고 공격적임.' },
-                { name: '서브 (Serve)', score: 8, description: '아직 더 발전 가능함.' },
-                { name: '체력 (Stamina)', score: 7.5, description: '프로 무대 적응 중.' }
-            ],
-            growthStory: `
-                <p>리오데자네이루 출신으로, 축구를 사랑하는 브라질 소년이었지만 테니스에 더 큰 재능을 보였습니다. 2023년 주니어 세계 랭킹 1위를 달성했고, 프로 무대에서도 거침없는 행보를 이어가고 있습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2024 리오 오픈 1회전 vs 아르튀르 필스',
-                date: '2024. 02. 20',
-                description: '자신의 ATP 투어 첫 승리. 차세대 스타인 필스를 상대로 2-0 (6-0, 6-4) 완승을 거두며 충격적인 데뷔전을 치렀습니다. 1세트 베이글 스코어는 전 세계에 그의 이름을 알리는 계기가 되었습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🕺 "쌈바 리듬의 테니스"</div>
-                    <p>브라질 특유의 흥과 에너지가 넘칩니다. 잘생긴 외모와 시원한 플레이 스타일로 벌써부터 수많은 팬을 보유하고 있습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"프로 무대 적응 완료"</strong></p>
-                <p>챌린저 대회와 투어 대회를 병행하며 빠르게 랭킹 포인트를 쌓고 있습니다. 2006년생 동갑내기 중 가장 앞서 나가는 선수입니다.</p>
-            `,
-            faq: [
-                {
-                    question: '대학 진학은 포기했나요?',
-                    answer: '네, 원래 2024년 가을에 버지니아 대학(UVA)에 입학하기로 약속되어 있었으나, 리오 오픈에서의 활약 이후 프로 전향(상금 수령)을 공식 발표했습니다. 테니스에 전념하기 위한 결단이었습니다.'
-                },
-                {
-                    question: '롤 모델은 누구인가요?',
-                    answer: '역시나 야닉 시너와 카를로스 알카라스입니다. 그들의 공격적인 플레이 스타일을 배우고 싶어 합니다.'
-                }
-            ]
-        }
+        longBio: "브라질 리우데자네이루 출신 오른손잡이 선수(키 1.87m). 2023년 US오픈 주니어 단식 우승, 2024년 넥스트젠 ATP 파이널스 우승 뒤 2025년 부에노스아이레스와 바젤에서 ATP 투어 단식 타이틀을 땄고, 2026년 리우데자네이루 복식 타이틀을 땄습니다. 커리어 최고 단식 24위(2025년 11월), 그랜드슬램 최고 성적은 2026년 롤랑가로스 8강입니다.",
+        detailedProfile: {"oneLineSummary":"2025년 부에노스아이레스와 바젤에서 ATP 투어 단식 타이틀 2개를 딴 브라질 리우데자네이루 출신 주앙 폰세카.","whyNotable":"<p>주앙 폰세카(Joao Fonseca)는 브라질 리우데자네이루 출신의 오른손잡이 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/48336-j.fonseca\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키를 1.87m로 적고 있습니다.</p><p><a href=\"https://www.atptour.com/en/players/joao-fonseca/f0fv/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 그는 2023년 US오픈 남자 주니어 단식에서 우승하고 주니어 세계 1위에 올랐습니다. 2024년에는 넥스트젠 ATP 파이널스에서 5전 전승으로 우승해 이 대회 첫 남미 출신 챔피언이 됐습니다.</p><ul><li>ATP 투어 단식 타이틀 2개: 2025년 부에노스아이레스, 2025년 바젤</li><li>ATP 투어 복식 타이틀 1개: 2026년 리우데자네이루(마르셀루 멜루와 함께)</li><li>커리어 최고 단식 순위 24위(ATP 바이오: 2025년 11월, 바젤 우승 뒤)</li><li>그랜드슬램 단식 최고 성적: 2026년 롤랑가로스 8강</li></ul>","playStyle":"<p>공식 자료는 폰세카의 기술을 점수로 매기지 않습니다. 그래서 이 페이지도 샷별 평가를 하지 않고, 공식 기록에 나온 내용만 옮깁니다.</p><p><a href=\"https://www.atptour.com/en/news/cerundolo-fonseca-buenos-aires-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 부에노스아이레스 결승 기사</a>는 2025년 결승에서 그가 위너 26개를 쳐 상대(16개)보다 많았다고 적었습니다. <a href=\"https://www.atptour.com/en/players/joao-fonseca/f0fv/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>는 그가 어린 시절 리우데자네이루 컨트리클럽의 클레이 코트에서 훈련했다고 소개합니다.</p><h3>경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"관전 기록표\" tabindex=\"0\"><table><caption>폰세카 경기를 볼 때 쓰는 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">위너와 실수</th><td>세트마다 위너와 범실 수를 따로 세기</td></tr><tr><th scope=\"row\">포인트 길이</th><td>4구 이하, 5~8구, 9구 이상으로 나눠 득실 적기</td></tr><tr><th scope=\"row\">중요한 점수</th><td>브레이크 포인트에서 어떤 샷을 골랐는지 적기</td></tr></tbody></table></div><p>이 표는 기록 방법을 정리한 것으로, 실제 분석 결과가 아닙니다. 동호회 경기에도 그대로 쓸 수 있습니다.</p>","growthStory":"<p><a href=\"https://www.atptour.com/en/players/joao-fonseca/f0fv/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에 따르면 폰세카는 리우 오픈 대회장에서 약 10분 거리에서 자랐고, 이 대회를 해마다 관중으로 찾았습니다. 2022년 주니어 데이비스컵에서 단식 6전 전승으로 브라질의 첫 우승을 이끌었고, 2023년 리우에서 ATP 투어에 데뷔했습니다. 2024년 리우에서는 아르튀르 피스(Arthur Fils)와 크리스티안 가린(Christian Garin)을 꺾고 첫 ATP 투어 8강에 올랐습니다.</p><p>2025년 1월 호주오픈에서는 예선 통과자로 1회전에서 9번 시드 안드레이 루블레프(Andrey Rublev)를 이겼고, 2026년에는 몬테카를로에서 첫 ATP 마스터스 1000 8강에 올랐습니다.</p><h3>ATP 투어 결승 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"폰세카 ATP 투어 결승 기록\" tabindex=\"0\"><table><caption>주앙 폰세카 ATP 투어 결승(단식·복식, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">날짜</th><th scope=\"col\">대회·종목</th><th scope=\"col\">상대</th><th scope=\"col\">결과·점수</th></tr></thead><tbody><tr><th scope=\"row\">2025년 2월 16일</th><td>부에노스아이레스(ATP 250) 단식</td><td>프란시스코 세룬돌로(Francisco Cerundolo)</td><td>우승 6-4, 7-6(1)</td></tr><tr><th scope=\"row\">2025년 10월 26일</th><td>바젤(ATP 500) 단식</td><td>알레한드로 다비도비치 포키나(Alejandro Davidovich Fokina)</td><td>우승 6-3, 6-4</td></tr><tr><th scope=\"row\">2026년 2월 22일</th><td>리우데자네이루(ATP 500) 복식, 파트너 마르셀루 멜루(Marcelo Melo)</td><td>콘스탄틴 프란첸(Constantin Frantzen)·로빈 하세(Robin Haase)</td><td>우승 4-6, 6-3, 10-8</td></tr></tbody></table></div><p>근거: <a href=\"https://www.atptour.com/en/news/cerundolo-fonseca-buenos-aires-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">부에노스아이레스 결승 기사(2025년 2월 16일)</a>, <a href=\"https://www.atptour.com/en/news/davidovich-fokina-fonseca-basel-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">바젤 결승 기사(2025년 10월 26일)</a>, <a href=\"https://www.atptour.com/en/news/rio-de-janeiro-delray-beach-2026-doubles-finals\" target=\"_blank\" rel=\"noopener noreferrer\">리우데자네이루 복식 결승 기사(2026년 2월 22일)</a>. 롤랑가로스 공식 선수 페이지도 단식 타이틀 2개, 복식 타이틀 1개로 적고 있습니다.</p><h3>그랜드슬램 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"폰세카 그랜드슬램 단식 기록\" tabindex=\"0\"><table><caption>주앙 폰세카 그랜드슬램 단식 연도별 성적(롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">2025년</th><th scope=\"col\">2026년</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>1회전</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>8강</td></tr><tr><th scope=\"row\">윔블던</th><td>3회전</td><td>3회전</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>출전하지 않음(기권)</td></tr></tbody></table></div><p>그랜드슬램 복식 본선 기록은 롤랑가로스 공식 선수 페이지에 나오지 않습니다.</p>","signatureMatch":{"title":"2025 바젤 결승 vs 알레한드로 다비도비치 포키나","date":"2025년 10월 26일","description":"폰세카가 6-3, 6-4(86분)로 이겨 ATP 투어 두 번째 타이틀이자 첫 ATP 500 타이틀을 딴 경기입니다. ATP 기사는 그가 2001년 신시내티 마스터스 1000의 구스타보 쿠에르텐(Gustavo Kuerten) 이후 ATP 250보다 높은 등급 대회에서 우승한 첫 브라질 선수가 됐다고 적었습니다.","sourceUrl":"https://www.atptour.com/en/news/davidovich-fokina-fonseca-basel-2025-final"},"fanAppeal":"<p><a href=\"https://www.atptour.com/en/news/cerundolo-fonseca-buenos-aires-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>는 2025년 부에노스아이레스 우승 당시 그를 18세로 소개하며, ATP 투어 체제(1990년 이후)에서 가장 어린 남미 출신 챔피언이라고 적었습니다. 고향 리우 대회를 관중석에서 보던 소년이 2026년 같은 대회 복식에서 우승했다는 이야기도 <a href=\"https://www.atptour.com/en/players/joao-fonseca/f0fv/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>와 <a href=\"https://www.atptour.com/en/news/rio-de-janeiro-delray-beach-2026-doubles-finals\" target=\"_blank\" rel=\"noopener noreferrer\">복식 결승 기사</a>로 확인할 수 있습니다.</p>","recentForm":"<p><strong>2026년 12월 20일 확인 기준입니다.</strong></p><p><a href=\"https://www.atptour.com/en/news/fonseca-us-open-2026-withdrawal\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 8월 24일 기사</a>에 따르면 폰세카는 복부 부상을 이유로 2026년 US오픈에 나서지 않았습니다. 이어 <a href=\"https://www.atptour.com/en/news/fonseca-basel-paris-2026-withdrawals\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 10월 17일 기사</a>는 그가 부상으로 바젤과 파리 대회를 기권해 2026 시즌을 일찍 마쳤고, 이 시즌 성적이 20승 13패, 가장 좋은 성적은 롤랑가로스 8강이었다고 전했습니다. 롤랑가로스 8강에서는 야쿠프 멘시크(Jakub Mensik)에게 졌습니다. 부상의 정도나 복귀 시점은 공식 발표를 확인하세요.</p>","faq":[{"question":"주앙 폰세카의 ATP 투어 타이틀은 몇 개인가요?","answer":"단식 2개(2025년 부에노스아이레스, 2025년 바젤)와 복식 1개(2026년 리우데자네이루, 마르셀루 멜루와 함께)입니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"단식 24위입니다. ATP 바이오는 2025년 11월 바젤 우승 뒤 이 순위에 올랐다고 적고 있습니다."},{"question":"그랜드슬램 최고 성적은 무엇인가요?","answer":"2026년 롤랑가로스 8강입니다. 3회전에서 노박 조코비치를 이겼고 8강에서 야쿠프 멘시크에게 졌습니다."},{"question":"2026년 하반기에는 왜 경기에 나오지 않았나요?","answer":"ATP 기사에 따르면 복부 부상으로 US오픈을 기권했고, 10월에는 부상으로 바젤과 파리를 기권해 시즌을 마쳤습니다."}]}
     },
     'karen-khachanov': {
         name: '카렌 하차노프', nameEn: 'Karen Khachanov', country: 'Russia', countryFlag: '🇷🇺', image: '/images/players/karen-khachanov.png', gender: 'male',
@@ -1847,67 +1671,10 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
         }
     },
     'linner-tien': {
-        name: '리너 티엔', nameEn: 'Learner Tien', country: 'United States', countryFlag: '🇺🇸', image: '/images/players/linner-tien.png', gender: 'male',
+        name: "러너 티엔", nameEn: 'Learner Tien', country: 'United States', countryFlag: '🇺🇸', image: '/images/players/linner-tien.png', gender: 'male',
         plays: 'Left-handed', backhand: 'Two-handed',
-        longBio: '미국 테니스의 숨은 보석. 10대 때 두 번이나 US 오픈 주니어 챔피언에 올랐으며, 왼손잡이 특유의 까다로운 구질과 지능적인 플레이가 강점입니다.',
-        detailedProfile: {
-            oneLineSummary: '이름처럼 배우는 속도가 빠른 "Learner", US 오픈 주니어를 두 번이나 제패한 왼손 천재.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏆 "칼라마주(Kalamazoo)의 제왕"</div>
-                    <p>리너 티엔은 미국 최고 권위의 주니어 대회인 <strong>칼라마주 챔피언십(U18)을 두 번(2022, 2023)이나 우승</strong>했습니다. 이는 마이클 창 이후 30여 년 만의 대기록입니다. 우승 특전으로 US 오픈 본선 와일드카드를 획득하며 일찍부터 성인 무대를 경험했습니다.</p>
-                </div>
-                <p>USC(남가주 대학)에 진학했다가 1학기 만에 프로 전향을 선언하고 투어에 뛰어들었습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"지능적인 카운터 펀처 (Intelligent Counter Puncher)"</strong></p>
-                <p>힘으로 찍어 누르기보다는 코스를 요리조리 공략하는 두뇌 플레이가 돋보입니다. 왼손잡이의 이점을 살린 서브와 포핸드가 까다롭습니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🧠 티엔의 3가지 "IQ 테니스"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>체스 같은 경기 운영:</strong> 상대의 약점을 빠르게 파악하고 집요하게 물고 늘어집니다. 공의 길이를 조절하며 상대를 흔듭니다.</li>
-                        <li><strong>왼손 포핸드:</strong> 왼손잡이 특유의 각도 깊은 포핸드 크로스는 오른손잡이 선수들의 백핸드를 괴롭힙니다.</li>
-                        <li><strong>침착함:</strong> 어떤 상황에서도 흥분하지 않고 냉정하게 다음 플레이를 설계합니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '지능 (IQ)', score: 9.5, description: '경기를 읽는 눈이 탁월함.' },
-                { name: '멘탈 (Mental)', score: 9, description: '나이답지 않은 성숙함.' },
-                { name: '포핸드 (Forehand)', score: 8.5, description: '왼손 이점 활용.' },
-                { name: '체력 (Stamina)', score: 8.5, description: '끈질긴 랠리 가능.' },
-                { name: '서브 (Serve)', score: 7.5, description: '파워보다는 코스.' },
-                { name: '파워 (Power)', score: 7, description: '아직 피지컬 보완 필요.' }
-            ],
-            growthStory: `
-                <p>캘리포니아 어바인 출신입니다. 베트남인 부모님 밑에서 자랐으며, 수학을 좋아하는 등 학업 성적도 우수했습니다. 'Learner(학습자)'라는 독특한 이름은 어머니가 지어주셨는데, 평생 배우는 자세를 가지라는 뜻이라고 합니다.</p>
-            `,
-            signatureMatch: {
-                title: '2023 윈스턴-세일럼 오픈 1회전',
-                date: '2024. 08. 21',
-                description: 'ATP 투어 첫 승리를 거둔 경기. 예선을 거쳐 본선에 올라와 톱 100 선수를 꺾으며 성인 무대에서의 가능성을 증명했습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎒 "공부 잘하는 모범생 이미지"</div>
-                    <p>안경을 낀 지적인 외모(평소에)와 차분한 인터뷰 태도가 매력 포인트입니다. 이름값을 하듯 스펀지처럼 경험을 흡수하며 성장하는 모습이 팬들의 기대를 모으고 있습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"연승 행진"</strong></p>
-                <p>ITF 대회와 챌린저 대회에서 20연승 이상을 기록하는 등 하위 레벨을 빠르게 평정하고 있습니다. 100위권 진입이 코앞입니다.</p>
-            `,
-            faq: [
-                {
-                    question: '이름이 진짜 "Learner"인가요?',
-                    answer: '네, 본명입니다. 부모님이 "인생은 끊임없는 배움의 과정"이라는 철학을 담아 지어주셨다고 합니다. 테니스 선수로서도 정말 배우는 속도가 빠릅니다.'
-                },
-                {
-                    question: '대학은 그만뒀나요?',
-                    answer: '네, 명문 USC에 입학했지만 한 학기 만에 중퇴하고 프로 전향을 선택했습니다. 기회가 왔을 때 잡아야 한다는 판단이었고, 현재까지는 성공적인 선택으로 보입니다.'
-                }
-            ]
-        }
+        longBio: "미국 캘리포니아 어바인 출신 왼손잡이 선수(키 1.80m). 2025년 베이징에서 첫 ATP 투어 결승에 올랐고, 2025년 메스와 2026년 제네바에서 단식 타이틀을 땄습니다. 2025년 넥스트젠 ATP 파이널스 우승, 커리어 최고 단식 12위(2026년 8월), 그랜드슬램 최고 성적은 2026년 호주오픈 8강입니다.",
+        detailedProfile: {"oneLineSummary":"2025년 메스, 2026년 제네바에서 ATP 투어 단식 타이틀을 딴 미국 캘리포니아 어바인 출신 왼손잡이 러너 티엔.","whyNotable":"<p>러너 티엔(Learner Tien)은 미국 캘리포니아 어바인 출신의 왼손잡이 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/49322-l.tien\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키를 1.80m로 적고 있습니다.</p><ul><li>ATP 투어 단식 타이틀 2개: 2025년 메스, 2026년 제네바</li><li>ATP 투어 단식 결승 진출 1회: 2025년 베이징(첫 투어 결승)</li><li>넥스트젠 ATP 파이널스: 2024년 결승 진출, 2025년 우승(ATP 바이오는 이 대회 첫 왼손잡이 챔피언이라고 적음)</li><li>커리어 최고 단식 순위 12위(ATP 바이오: 2026년 8월, 몬트리올 4강 뒤)</li><li>그랜드슬램 단식 최고 성적: 2026년 호주오픈 8강</li></ul>","playStyle":"<p><a href=\"https://www.atptour.com/en/players/learner-tien/t0ha/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에서 티엔은 가장 자신 있는 샷으로 백핸드를, 좋아하는 코트로 하드 코트를 꼽았습니다. 이는 선수 본인의 답변이며, 기술을 점수로 매긴 평가는 아닙니다.</p><p><a href=\"https://www.atptour.com/en/news/tien-norrie-metz-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 메스 결승 기사</a>는 2025년 결승 마지막 세트 타이브레이크에서 그가 1-5로 뒤지다 역전했다고 적었습니다.</p><h3>경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"관전 기록표\" tabindex=\"0\"><table><caption>티엔 경기를 볼 때 쓰는 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">백핸드 방향</th><td>백핸드 크로스와 다운더라인 횟수를 따로 세기</td></tr><tr><th scope=\"row\">타이브레이크</th><td>타이브레이크에서 뒤질 때 어떤 샷을 골랐는지 적기</td></tr><tr><th scope=\"row\">왼손잡이 상대법</th><td>상대가 티엔의 백핸드 쪽과 포핸드 쪽 중 어디로 많이 보내는지 세기</td></tr></tbody></table></div><p>이 표는 기록 방법을 정리한 것으로, 실제 분석 결과가 아닙니다.</p>","growthStory":"<p><a href=\"https://www.atptour.com/en/players/learner-tien/t0ha/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에 따르면 티엔은 어바인의 동네 코트에서 테니스를 시작했고, 10~11세 무렵 USTA 선수 육성 프로그램에 들어가기 전까지 아버지에게 배웠습니다. 2023년 호주오픈 주니어 단식 결승(알렉산더 블록스에게 패)과 US오픈 주니어 단식 결승(주앙 폰세카에게 패)에 올랐고, 같은 해 호주오픈 남자 주니어 복식에서 우승했습니다. USC에서 한 학기를 보낸 뒤 2023년 여름 프로로 전향했습니다.</p><p>2024년 5~7월에는 28연승을 거두며 ITF와 챌린저 대회에서 우승했고(첫 챌린저 타이틀은 블룸필드힐스), 2025년 1월 100위, 같은 해 8월 50위 안에 들었습니다.</p><h3>ATP 투어 결승 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"티엔 ATP 투어 결승 기록\" tabindex=\"0\"><table><caption>러너 티엔 ATP 투어 단식 결승(2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">날짜</th><th scope=\"col\">대회</th><th scope=\"col\">상대</th><th scope=\"col\">결과·점수</th></tr></thead><tbody><tr><th scope=\"row\">2025년 10월 1일</th><td>베이징(ATP 500)</td><td>야닉 시너(Jannik Sinner)</td><td>결승 진출(패) 2-6, 2-6</td></tr><tr><th scope=\"row\">2025년 11월 8일</th><td>메스(ATP 250)</td><td>캐머런 노리(Cameron Norrie)</td><td>우승 6-3, 3-6, 7-6(6)</td></tr><tr><th scope=\"row\">2026년 5월</th><td>제네바(ATP 250)</td><td>마리아노 나보네(Mariano Navone)</td><td>우승 3-6, 6-3, 7-5</td></tr></tbody></table></div><p>근거: <a href=\"https://www.atptour.com/en/news/sinner-tien-beijing-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">베이징 결승 기사</a>, <a href=\"https://www.atptour.com/en/news/tien-norrie-metz-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">메스 결승 기사(2025년 11월 8일 토요일 경기)</a>, <a href=\"https://www.atptour.com/en/news/navone-tien-geneva-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">제네바 결승 기사(2026년 5월 23일 게재)</a>. 메스 결승 기사는 베이징을 그의 첫 투어 결승으로 적었습니다. 롤랑가로스 공식 선수 페이지도 단식 타이틀 2개, 복식 타이틀 0개로 적고 있습니다.</p><h3>그랜드슬램 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"티엔 그랜드슬램 단식 기록\" tabindex=\"0\"><table><caption>러너 티엔 그랜드슬램 단식 연도별 성적(롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">2022년</th><th scope=\"col\">2023년</th><th scope=\"col\">2024년</th><th scope=\"col\">2025년</th><th scope=\"col\">2026년</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>-</td><td>-</td><td>-</td><td>4회전</td><td>8강</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>-</td><td>-</td><td>-</td><td>1회전</td><td>3회전</td></tr><tr><th scope=\"row\">윔블던</th><td>-</td><td>-</td><td>-</td><td>2회전</td><td>2회전</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>1회전</td><td>1회전</td><td>1회전</td><td>4회전</td></tr></tbody></table></div><div class=\"table-wrapper\" role=\"region\" aria-label=\"티엔 그랜드슬램 복식 기록\" tabindex=\"0\"><table><caption>러너 티엔 그랜드슬램 복식 성적(롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">2025년</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>-</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td></tr></tbody></table></div>","signatureMatch":{"title":"2025 메스 결승 vs 캐머런 노리","date":"2025년 11월 8일","description":"티엔이 6-3, 3-6, 7-6(6)으로 이겨 첫 ATP 투어 타이틀을 딴 경기입니다. ATP 기사에 따르면 마지막 세트 타이브레이크에서 1-5로 뒤지다 역전했고, 2002년 앤디 로딕 이후 ATP 투어 타이틀을 딴 첫 미국 10대 선수가 됐습니다.","sourceUrl":"https://www.atptour.com/en/news/tien-norrie-metz-2025-final"},"fanAppeal":"<p><a href=\"https://www.atptour.com/en/news/navone-tien-geneva-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 제네바 결승 기사</a>는 2026년 제네바 우승으로 그가 1989년 롤랑가로스의 마이클 창 이후 유럽 클레이 코트에서 투어 타이틀을 딴 가장 어린 미국 남자 선수가 됐다고 적었습니다. 같은 기사는 마이클 창을 그의 코치로 소개합니다. 어린 시절 아버지에게 배우던 동네 코트에서 시작해 그랜드슬램 8강까지 오른 과정은 ATP 바이오에서 따라가 볼 수 있습니다.</p>","recentForm":"<p><strong>2026년 12월 20일 확인 기준입니다.</strong></p><p>2026년에 티엔은 호주오픈에서 처음 그랜드슬램 8강에 올랐고, 인디언웰스에서 첫 ATP 마스터스 1000 8강, 5월 제네바에서 투어 두 번째 타이틀을 땄습니다(<a href=\"https://www.atptour.com/en/players/learner-tien/t0ha/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>). 같은 바이오는 그가 8월 몬트리올 4강 뒤 커리어 최고 12위에 올랐다고 적었습니다. US오픈에서는 4회전까지 올랐습니다(<a href=\"https://www.rolandgarros.com/en-us/players/49322-l.tien\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>). 롤랑가로스 공식 선수 페이지는 2026년 12월 20일 확인 시점의 단식 순위를 22위로 표시합니다.</p>","faq":[{"question":"러너 티엔의 ATP 투어 타이틀은 몇 개인가요?","answer":"단식 2개입니다. 2025년 메스와 2026년 제네바에서 우승했고, 2025년 베이징에서는 결승에 올라 야닉 시너에게 졌습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"단식 12위입니다. ATP 바이오는 2026년 8월 몬트리올 4강 뒤 이 순위에 올랐다고 적고 있습니다."},{"question":"그랜드슬램 최고 성적은 무엇인가요?","answer":"2026년 호주오픈 8강입니다. 같은 해 US오픈에서는 4회전에 올랐습니다."},{"question":"넥스트젠 ATP 파이널스 성적은 어떤가요?","answer":"2024년 결승에 올랐고 2025년에는 알렉산더 블록스를 꺾고 우승했습니다."}]}
     },
     'luciano-darderi': {
         name: '루치아노 다르데리', nameEn: 'Luciano Darderi', country: 'Italy', countryFlag: '🇮🇹', image: '/images/players/luciano-darderi.png', gender: 'male',
@@ -1924,69 +1691,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'valentin-vacherot': {
         name: '발랑탱 바슈로', nameEn: 'Valentin Vacherot', country: 'Monaco', countryFlag: '🇲🇨', image: '/images/players/valentin-vacherot.png', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '모나코의 자존심. 챌린저 투어를 제패하며 ATP 무대에 도전장을 내민 늦깍이 유망주로, 침착한 경기 운영이 돋보입니다.',
-        detailedProfile: {
-            oneLineSummary: '모나코 국적의 희귀한 테니스 스타, 챌린저 무대를 정복하고 올라온 늦깎이 실력파.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇲🇨 "모나코의 유일한 희망"</div>
-                    <p>수많은 테니스 스타들이 세금 혜택 때문에 모나코에 거주하지만, 진짜 <strong>모나코 국적</strong>을 가진 선수는 매우 드뭅니다. 바슈로는 모나코 태생으로 데이비스컵에서 조국을 대표하는 자존심입니다. 2024년 초반 챌린저 대회 3회 연속 우승이라는 놀라운 기록을 세웠습니다.</p>
-                </div>
-                <p>미국 텍사스 A&M 대학 동문인 아르튀르 랑데르크네슈의 성공을 뒤따르고 있습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"안정적인 올라운더"</strong></p>
-                <p>큰 키(193cm)에서 나오는 서브와 탄탄한 스트로크가 강점입니다. 무리한 공격보다는 실수를 줄이는 확률 높은 테니스를 구사합니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🛡️ 바슈로의 3가지 "모나코 방패"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>일관성:</strong> 기복이 적습니다. 챌린저 투어에서 보여준 꾸준함은 그의 멘탈이 얼마나 안정적인지 증명합니다.</li>
-                        <li><strong>서비스 게임:</strong> 장신을 활용한 서브 포인트가 많아 브레이크 당할 확률이 낮습니다.</li>
-                        <li><strong>체력:</strong> 늦은 나이에 전성기가 온 만큼, 몸 관리에 철저하며 3세트 경기에서도 지치지 않습니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '서브 (Serve)', score: 8, description: '안정적인 득점 수단.' },
-                { name: '멘탈 (Mental)', score: 8.5, description: '연속 우승을 가능케 한 집중력.' },
-                { name: '체력 (Stamina)', score: 8.5, description: '빡빡한 일정을 소화하는 내구성.' },
-                { name: '포핸드 (Forehand)', score: 7.5, description: '준수한 결정력.' },
-                { name: '백핸드 (Backhand)', score: 7.5, description: '약점이 되지 않을 정도의 수비력.' },
-                { name: '경험 (Experience)', score: 6.5, description: 'ATP 투어 경험은 아직 부족.' }
-            ],
-            growthStory: `
-                <p>모나코 몬테카를로에서 태어났습니다. 미국 텍사스 A&M 대학에서 대학 테니스를 경험하며 멘탈과 피지컬을 완성했습니다. 25세가 넘어서야 잠재력이 폭발한 대기만성형 선수입니다.</p>
-            `,
-            signatureMatch: {
-                title: '2024 챌린저 투어 3연속 우승',
-                date: '2024. 02',
-                description: '태국과 인도에서 열린 챌린저 대회에서 3주 연속 우승 트로피를 들어 올렸습니다. 이 기간 동안 보여준 무적의 모습은 그를 단숨에 Top 100 랭킹으로 이끌었습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🤴 "모나코 왕자의 응원"</div>
-                    <p>그는 모나코 왕실의 전폭적인 지지를 받고 있습니다. 몬테카를로 마스터스에 출전할 때면 모나코 국왕 알베르 2세가 직접 관람하며 응원하기도 합니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"Top 100 안착"</strong></p>
-                <p>챌린저 투어(2부 리그)를 평정하고 ATP 투어(1부 리그)에 도전하고 있습니다. 예선을 거치지 않고 본선에 직행하는 레벨로 올라섰습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '모나코 선수는 세금을 안 내나요?',
-                    answer: '네, 모나코는 개인 소득세가 없는 것으로 유명합니다. 이것이 많은 스포츠 스타들이 모나코에 거주하는 이유입니다. 하지만 바슈로는 세금 때문이 아니라 진짜 모나코 사람입니다.'
-                },
-                {
-                    question: '사촌도 테니스 선수인가요?',
-                    answer: '네, 그의 사촌 벤야민 발레레(Benjamin Balleret) 역시 전 모나코 국가대표 테니스 선수였으며, 현재 바슈로의 코치 역할을 맡고 있습니다.'
-                },
-                {
-                    question: '대학 시절 성적은 어땠나요?',
-                    answer: '텍사스 A&M 대학 시절 팀을 SEC 챔피언십 우승으로 이끌며 에이스로 활약했습니다. 대학 테니스 경험이 늦은 나이의 성장에 큰 도움이 되었습니다.'
-                }
-            ]
-        }
+        longBio: "모나코의 ATP 선수입니다. 2025년 10월 상하이 마스터스에서 세계 204위로 첫 ATP 투어 타이틀을 땄고, 2026년 11월 바젤(ATP 500)에서 두 번째 타이틀을 추가했습니다. 그랜드슬램 단식 최고 성적은 2026년 호주오픈과 US오픈 3회전입니다.",
+        detailedProfile: {"oneLineSummary":"2025 상하이 마스터스와 2026 바젤에서 ATP 투어 단식 우승 2회를 거둔 모나코 선수입니다.","whyNotable":"<p>발랑탱 바슈로(Valentin Vacherot)는 모나코 국적의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/37843-v.vacherot\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 출생지를 모나코, 키 1.93m, 오른손잡이로 적고 있습니다.</p><ul><li>2025년 10월 12일 상하이 마스터스(ATP 마스터스 1000) 우승. <a href=\"https://www.atptour.com/en/players/valentin-vacherot/va25/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>는 그가 세계 204위로 이 대회를 우승했고, 모나코 선수의 첫 ATP 투어 타이틀이었다고 적고 있습니다.</li><li>2026년 11월 1일 바젤(ATP 500) 우승. <a href=\"https://www.atptour.com/en/news/lehecka-vacherot-basel-2026-final-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>에 따르면 두 번째 ATP 투어 타이틀이며, 2009년 ATP 500 시리즈가 시작된 뒤 모나코 선수가 이 등급에서 거둔 첫 우승입니다.</li></ul><p>단식 커리어 최고 순위는 자료마다 표기가 다릅니다. ATP 공식 바이오(2026년 8월 26일 갱신)는 2026년 5월 16위, 롤랑가로스 공식 선수 페이지(2026년 12월 20일 열람)는 최고 14위로 적고 있습니다. 같은 롤랑가로스 페이지의 현재 단식 순위는 26위입니다. 순위는 매주 바뀌므로 경기 전 공식 프로필에서 다시 확인하세요.</p>","playStyle":"<p>공식 자료가 바슈로의 경기 방식을 수치로 정리한 것은 많지 않습니다. 확인되는 기록은 2026년 바젤 결승입니다. <a href=\"https://www.atptour.com/en/news/lehecka-vacherot-basel-2026-final-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>는 그가 첫 세트에서 서비스 게임을 세 번 잃고도 2, 3세트에서 맞은 브레이크 포인트 5개를 모두 지켜 역전했다고 전합니다. 같은 기사는 그의 2026년 실내 경기 성적을 9승 1패로 적었습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>첫 세트를 내준 뒤 서비스 게임에서 무엇을 바꾸는가?</li><li>브레이크 포인트를 맞았을 때 첫 서비스를 넣는가, 랠리로 버티는가?</li></ul><p>동호회 경기에서도 세트를 잃은 직후 자기 서비스 게임 결과를 따로 적어 두면 흐름을 돌아보는 데 도움이 됩니다. 이는 관찰 방법의 제안이며 바슈로의 기술을 분석한 결과가 아닙니다.</p>","growthStory":"<p><a href=\"https://www.atptour.com/en/players/valentin-vacherot/va25/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 실린 주요 단계입니다.</p><div class=\"table-wrapper\"><table><caption>발랑탱 바슈로 연도별 주요 기록 (ATP 공식 바이오 기준)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2022</th><td>논타부리-1 챌린저 우승</td></tr><tr><th scope=\"row\">2023</th><td>몬테카를로에서 와일드카드로 ATP 투어 데뷔</td></tr><tr><th scope=\"row\">2024</th><td>예선을 통과해 롤랑가로스 본선 데뷔, 논타부리-1·논타부리-2·푸네 챌린저 우승</td></tr><tr><th scope=\"row\">2025</th><td>몬테카를로에서 스트루프(Struff)를 꺾고 투어 첫 승, 상하이 마스터스 우승</td></tr><tr><th scope=\"row\">2026</th><td>호주오픈 3회전, 몬테카를로 4강</td></tr></tbody></table></div><h3>ATP 투어 단식 결승</h3><div class=\"table-wrapper\"><table><caption>발랑탱 바슈로 ATP 투어 단식 결승</caption><thead><tr><th scope=\"col\">날짜</th><th scope=\"col\">대회</th><th scope=\"col\">상대</th><th scope=\"col\">결과</th></tr></thead><tbody><tr><th scope=\"row\">2025년 10월 12일</th><td>상하이 (마스터스 1000)</td><td>아르튀르 랭데르크네슈(Arthur Rinderknech)</td><td>우승 4-6 6-3 6-3</td></tr><tr><th scope=\"row\">2026년 11월 1일</th><td>바젤 (ATP 500)</td><td>이리 레헤츠카(Jiri Lehecka)</td><td>우승 2-6 6-3 6-3</td></tr></tbody></table></div><h3>그랜드슬램 최고 성적</h3><div class=\"table-wrapper\"><table><caption>발랑탱 바슈로 그랜드슬램 단식 최고 성적 (롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2026</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2026</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2026</td></tr></tbody></table></div><p>같은 페이지에서 윔블던 단식 본선 기록은 보이지 않습니다. 그랜드슬램 복식은 2026년 호주오픈 1회전이 유일한 기록이며, 복식 커리어 최고 순위는 104위입니다.</p>","signatureMatch":{"title":"2025 상하이 마스터스 결승 vs 아르튀르 랭데르크네슈","date":"2025년 10월 12일","description":"예선을 거쳐 본선에 오른 바슈로가 사촌인 프랑스의 아르튀르 랭데르크네슈(Arthur Rinderknech)를 4-6 6-3 6-3으로 꺾고 첫 ATP 투어 타이틀을 땄습니다. ATP 공식 바이오는 그가 세계 204위로 우승했으며 모나코 선수의 첫 ATP 투어 타이틀이라고 적고 있습니다.","sourceUrl":"https://www.atptour.com/en/news/shanghai-2025-results"},"fanAppeal":"<p>바슈로의 이야기는 챌린저 무대에서 오래 뛰다 큰 대회에서 터진 경우입니다. <a href=\"https://www.atptour.com/en/players/valentin-vacherot/va25/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 그의 챌린저 통산 성적은 64승 45패, 결승 4승 1패입니다. 2023년 ATP 투어 데뷔 뒤 2년 만에 마스터스 1000 우승까지 간 과정을 연도별로 따라가 보는 재미가 있습니다.</p><p>2025년 상하이 결승 상대가 사촌이었다는 점도 많이 회자됐습니다(<a href=\"https://www.atptour.com/en/news/shanghai-2025-results\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 상하이 결과 기사</a>).</p>","recentForm":"<p>2026년 기록(ATP 공식 자료 기준)을 정리하면 다음과 같습니다.</p><ul><li>호주오픈 3회전, 몬테카를로 4강(<a href=\"https://www.atptour.com/en/players/valentin-vacherot/va25/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>)</li><li>롤랑가로스 2회전, US오픈 3회전(<a href=\"https://www.rolandgarros.com/en-us/players/37843-v.vacherot\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>)</li><li>2026년 11월 1일 바젤 우승. 결승 기사 시점의 ATP 순위는 31위(<a href=\"https://www.atptour.com/en/news/lehecka-vacherot-basel-2026-final-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>)</li></ul>","faq":[{"question":"바슈로는 ATP 투어에서 몇 번 우승했나요?","answer":"ATP 투어 단식 타이틀은 2개입니다. 2025년 10월 상하이 마스터스와 2026년 11월 바젤(ATP 500)입니다. 롤랑가로스 공식 선수 페이지도 단식 2회, 복식 0회로 표기합니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"ATP 공식 바이오(2026년 8월 26일 갱신)는 2026년 5월 16위, 롤랑가로스 공식 선수 페이지(2026년 12월 20일 열람)는 최고 14위로 적고 있습니다. 최신 값은 ATP 공식 프로필에서 확인하세요."},{"question":"그랜드슬램 최고 성적은 무엇인가요?","answer":"롤랑가로스 공식 선수 페이지 기준으로 2026년 호주오픈과 US오픈 3회전이 최고 성적입니다. 롤랑가로스는 2026년 2회전이 최고입니다."}]}
     },
     'alexei-popyrin': {
         name: '알렉세이 포피린', nameEn: 'Alexei Popyrin', country: 'Australia', countryFlag: '🇦🇺', image: '/images/players/alexei-popyrin.png', gender: 'male',
@@ -2271,69 +1977,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'giovanni-mpetshi-perricard': {
         name: '지오반니 음페치 페리카르', nameEn: 'Giovanni Mpetshi Perricard', country: 'France', countryFlag: '🇫🇷', image: '/images/players/giovanni-mpetshi-perricard.svg', gender: 'male',
         plays: 'Right-handed', backhand: 'One-handed',
-        longBio: '프랑스의 203cm 거인 유망주. 엄청난 높이에서 내리꽂는 서브와 강력한 원핸드 백핸드로 챌린저 투어를 폭격하고 있는 무서운 신예입니다.',
-        detailedProfile: {
-            oneLineSummary: '203cm의 "프랑스산 고층 빌딩", 내려꽂는 서브와 한 손 백핸드의 로망을 가진 괴물 신인.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🗼 "에펠탑 같은 높이"</div>
-                    <p>키 <strong>203cm</strong>, 몸무게 100kg의 압도적인 피지컬을 자랑합니다. 존 이스너, 펠릭스 오제 알리아심 카를로비치를 잇는 새로운 '서브 킹'의 유력 후보입니다. 어린 나이임에도 불구하고 보기 드문 <strong>원핸드 백핸드</strong>를 구사하여 클래식한 매력까지 갖췄습니다.</p>
-                </div>
-                <p>2024년 홈인 리옹 오픈에서 와일드카드로 출전해 깜짝 우승을 차지하며 신데렐라 스토리를 썼습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"초대형 빅 서버"</strong></p>
-                <p>그의 경기는 서브로 시작해서 서브로 끝난다고 해도 과언이 아닙니다. 세컨드 서브조차 200km/h를 넘나듭니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">💣 지오반니의 3가지 "폭격"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>스카이 서브:</strong> 2미터가 넘는 타점에서 내리꽂는 서브는 각도가 말이 안 됩니다. 받아도 라켓이 밀립니다.</li>
-                        <li><strong>원핸드 백핸드 강타:</strong> 보통 키 큰 선수는 양손 백핸드를 치는데, 그는 한 손으로 강력하게 때려버립니다. 스탄 바브린카를 연상시킵니다.</li>
-                        <li><strong>포핸드 위너:</strong> 서브 후 리턴된 공을 바로 포핸드로 끝내는 원투 펀치가 주 패턴입니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '서브 (Serve)', score: 10, description: '투어 전체에서 손꼽히는 위력.' },
-                { name: '파워 (Power)', score: 9.5, description: '타고난 장사.' },
-                { name: '백핸드 (Backhand)', score: 8, description: '희소성 있는 원핸드 강타.' },
-                { name: '멘탈 (Mental)', score: 8, description: '신인답지 않은 담대함.' },
-                { name: '이동 (Movement)', score: 6, description: '초장신의 약점, 민첩성은 부족.' },
-                { name: '리턴 (Return)', score: 6.5, description: '상대 서브 대처 능력은 개선 필요.' }
-            ],
-            growthStory: `
-                <p>프랑스 리옹 출신입니다. 어릴 때부터 또래보다 머리 하나가 더 컸습니다. 프랑스 테니스 협회의 집중 관리를 받으며 성장했고, 2021년 프랑스 오픈 주니어 복식 우승을 차지했습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2024 리옹 오픈 결승 vs 토마스 에체베리',
-                date: '2024. 05. 25',
-                description: '자신의 고향에서 열린 대회. 세계 랭킹 100위 밖의 와일드카드로 출전해 결승까지 올라 우승 트로피를 들어 올렸습니다. 2004년생의 패기를 보여준 대회였습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">👶 "베이비 자이언트"</div>
-                    <p>거대한 덩치와는 다르게 얼굴은 아직 앳된 소년의 모습입니다. 순박한 미소와 무시무시한 플레이의 갭 차이가 팬들을 사로잡습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"윔블던 돌풍"</strong></p>
-                <p>2024년 윔블던에서 '럭키 루저'로 본선에 합류해 16강까지 진출했습니다(세바스찬 코르다, 니시오카 격파). 잔디 코트에서 그의 서브는 핵무기급입니다.</p>
-            `,
-            faq: [
-                {
-                    question: '이름이 어느 나라 식인가요?',
-                    answer: 'Mpetshi(음페치)는 콩고 민주 공화국 계열의 성입니다. 아버지가 콩고 출신 축구 선수였습니다. 프랑스는 이민자 출신 스포츠 스타가 많습니다.'
-                },
-                {
-                    question: '원핸드 백핸드는 누구한테 배웠나요?',
-                    answer: '처음에는 양손을 쳤으나, 코치들이 그의 긴 팔과 힘을 보고 원핸드로 전향을 권유했다고 합니다. 지금은 그의 상징이 되었습니다.'
-                },
-                {
-                    question: '서브 최고 속도는?',
-                    answer: '이미 240km/h에 육박하는 서브를 기록한 바 있습니다. 기술이 더 다듬어지면 세계 신기록(263km/h)에도 도전할 만한 잠재력이 있습니다.'
-                }
-            ]
-        }
+        longBio: "프랑스 리옹 출신 ATP 선수입니다. 2024년 리옹(ATP 250)과 바젤(ATP 500)에서 단식 타이틀을 땄고, 같은 해 윔블던에서 러키 루저로 16강에 올랐습니다. ATP 공식 바이오 기준 커리어 최고 순위는 2025년 2월 29위입니다.",
+        detailedProfile: {"oneLineSummary":"2024년 리옹과 바젤에서 ATP 투어 단식 우승 2회를 거둔 프랑스 리옹 출신 선수입니다.","whyNotable":"<p>지오반니 음페치 페리카르(Giovanni Mpetshi Perricard)는 프랑스 선수입니다. <a href=\"https://www.rolandgarros.com/fr-fr/players/44112-g.mpetshi-perricard\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 출생지를 리옹, 키 2.0m, 오른손잡이로 적고 있습니다.</p><ul><li>2024년 5월 25일 리옹(ATP 250) 우승. 고향 대회였고, <a href=\"https://www.atptour.com/en/news/mpetshi-perricard-first-time-winner-lyon-2024\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>에 따르면 결승에서 매치 포인트를 막아 냈으며 네 번째 투어 대회 출전 만에 거둔 첫 타이틀입니다.</li><li>2024년 10월 27일 바젤(ATP 500) 우승. <a href=\"https://www.atptour.com/en/news/shelton-mpetshi-perricard-basel-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>는 그가 1975년 투어 대회가 된 뒤 가장 낮은 순위의 바젤 우승자라고 전합니다.</li><li>2024년 윔블던 16강. <a href=\"https://www.atptour.com/en/players/giovanni-mpetshi-perricard/m0gz/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 러키 루저로 1995년 이후 처음 4회전에 오른 선수입니다.</li></ul><p>ATP 공식 바이오가 밝힌 커리어 최고 단식 순위는 2025년 2월 29위입니다. <a href=\"https://www.atptour.com/en/news/fils-mpetshi-perricard-feature-basel-2026\" target=\"_blank\" rel=\"noopener noreferrer\">2026년 10월 26일 ATP 기사</a>는 당시 그의 순위를 148위로 적었습니다.</p>","playStyle":"<p><a href=\"https://www.atptour.com/en/players/giovanni-mpetshi-perricard/m0gz/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>는 2024년 바젤 우승 때 그가 대회 내내 서비스 게임을 한 번도 잃지 않았다(60개 중 60개 승)고 적고 있습니다. 같은 바이오는 그가 상위 20위 선수 상대로 6승 1패를 거뒀고, 그 안에 펠릭스 오제알리아심(당시 19위)과 홀게르 루네(당시 14위)를 이긴 경기가 있다고 전합니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>서비스 게임을 지키는 비율과 리턴 게임에서 브레이크 기회를 만드는 횟수를 나눠서 보세요.</li><li>타이브레이크가 나오면 첫 두 포인트를 누가 가져가는지 기록해 보세요.</li></ul><p>이는 관전 방법의 제안이며 음페치 페리카르의 기술을 평가한 결과가 아닙니다.</p>","growthStory":"<p><a href=\"https://www.atptour.com/en/players/giovanni-mpetshi-perricard/m0gz/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 주니어 시절 최고 4위(2021년)였고, 롤랑가로스 남자 주니어 단식 4강, 아르튀르 피스(Arthur Fils)와 짝을 이룬 남자 주니어 복식 우승 기록이 있습니다. 챌린저에서는 통산 56승 34패, 결승 5전 전승으로 레온(2023), 노팅엄·쿠에르나바카·아카풀코(2024), 보르도(2025)에서 우승했습니다. 2024년을 205위로 시작해 5월 100위 안, 7월 50위 안에 들었습니다.</p><h3>ATP 투어 단식 결승</h3><div class=\"table-wrapper\"><table><caption>지오반니 음페치 페리카르 ATP 투어 단식 결승</caption><thead><tr><th scope=\"col\">날짜</th><th scope=\"col\">대회</th><th scope=\"col\">상대</th><th scope=\"col\">결과</th></tr></thead><tbody><tr><th scope=\"row\">2024년 5월 25일</th><td>리옹 (ATP 250)</td><td>토마스 마르틴 에체베리(Tomás Martín Etcheverry)</td><td>우승 6-4 1-6 7-6(7)</td></tr><tr><th scope=\"row\">2024년 10월 27일</th><td>바젤 (ATP 500)</td><td>벤 셸턴(Ben Shelton)</td><td>우승 6-4 7-6(4)</td></tr></tbody></table></div><h3>그랜드슬램 최고 성적</h3><div class=\"table-wrapper\"><table><caption>지오반니 음페치 페리카르 그랜드슬램 최고 성적 (롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 (연도)</th><th scope=\"col\">복식 최고 (연도)</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전 (2025, 2026)</td><td>본선 기록 없음</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전 (2025)</td><td>1회전 (2023, 2024, 2025, 2026)</td></tr><tr><th scope=\"row\">윔블던</th><td>16강 (2024)</td><td>본선 기록 없음</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전 (2024, 2025, 2026)</td><td>1회전 (2024, 2025)</td></tr></tbody></table></div><p>롤랑가로스 공식 페이지 기준 복식 커리어 최고 순위는 204위, 복식 타이틀은 없습니다.</p>","signatureMatch":{"title":"2024 바젤 결승 vs 벤 셸턴","date":"2024년 10월 27일","description":"음페치 페리카르가 6번 시드 벤 셸턴(Ben Shelton)을 87분 만에 6-4 7-6(4)로 꺾고 첫 ATP 500 타이틀이자 두 번째 투어 타이틀을 땄습니다. ATP 기사에 따르면 결승 당시 50위였고, 다음 날 발표 순위에서 커리어 최고 31위로 오를 예정이었습니다.","sourceUrl":"https://www.atptour.com/en/news/shelton-mpetshi-perricard-basel-2024-final"},"fanAppeal":"<p>리옹에서 태어나 2024년 고향 대회에서 첫 타이틀을 땄다는 점이 팬들에게 특별합니다(<a href=\"https://www.atptour.com/en/news/mpetshi-perricard-first-time-winner-lyon-2024\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 주니어 시절 복식 짝이던 아르튀르 피스와의 우정도 자주 소개됩니다. <a href=\"https://www.atptour.com/en/news/fils-mpetshi-perricard-feature-basel-2026\" target=\"_blank\" rel=\"noopener noreferrer\">2026년 10월 26일 ATP 기사</a>에서 피스는 두 사람이 아홉 살 때부터 알고 지냈다고 말했습니다.</p>","recentForm":"<p><a href=\"https://www.rolandgarros.com/fr-fr/players/44112-g.mpetshi-perricard\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a> 기준 2026년 그랜드슬램 단식은 네 대회 모두 1회전이었습니다. <a href=\"https://www.atptour.com/en/news/fils-mpetshi-perricard-feature-basel-2026\" target=\"_blank\" rel=\"noopener noreferrer\">2026년 10월 26일 ATP 기사</a>는 그가 6월 이후 투어 레벨 경기에서 승리가 없었고, 바젤 본선에는 예선을 거쳐 올랐으며, 순위가 148위로 내려갔다고 전합니다. 같은 기사에서 피스는 그가 다시 최고 수준을 찾을 것이라고 믿는다고 말했습니다.</p>","faq":[{"question":"ATP 투어에서 몇 번 우승했나요?","answer":"단식 2회입니다. 2024년 5월 리옹(ATP 250)과 2024년 10월 바젤(ATP 500)입니다. 롤랑가로스 공식 선수 페이지도 단식 2회, 복식 0회로 표기합니다."},{"question":"그랜드슬램 최고 성적은 무엇인가요?","answer":"2024년 윔블던 16강입니다. ATP 공식 바이오에 따르면 러키 루저로 1회전에서 당시 21위 코르다(Korda)를 꺾었고, 1995년 이후 처음으로 4회전에 오른 러키 루저였습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"ATP 공식 바이오 기준 2025년 2월 29위입니다. 2026년 10월 26일 ATP 기사 시점에는 148위였습니다."}]}
     },
 
     // --- New Male Players (30) ---
