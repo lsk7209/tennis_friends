@@ -257,3 +257,46 @@ test("technical restoration rejects editorial, asset, other source, identity and
   ];
   for(const mutate of mutations){const f=technicalFixture();mutate(f);assert.throws(()=>reconcileTechnicalRestoration(f.proof,f.ledger,f.inventory,f.frozen));}
 });
+
+function redirectFixture(overrides = {}) {
+  const canonical = approved({ route: "/players/canonical-player", kind: "blog", before: { contentHash: hash } });
+  const duplicate = {
+    route: "/players/duplicate-player", kind: "player", status: "redirected", before: { contentHash: hash },
+    redirect: { to: "/players/canonical-player", reason: "Same player under a second slug", decision: "Owner chose consolidation", decidedAt: "2026-12-24T00:26:00+09:00" },
+    ...overrides,
+  };
+  return { canonical, duplicate, legacyRedirects: { "duplicate-player": "canonical-player" } };
+}
+
+test("a redirected duplicate player passes when mapped, absent and pointing at an approved page", () => {
+  const { canonical, duplicate, legacyRedirects } = redirectFixture();
+  const readCanonical = () => JSON.stringify(artifact(canonical));
+  const result = auditCurrentLedger(ledger([canonical, duplicate]), { items: [{ route: canonical.route, contentHash: hash }] }, { readEvidence: readCanonical, legacyRedirects });
+  assert.deepEqual(result.errors, []);
+  assert.equal(result.scopeSummary.redirectedRecords, 1);
+  assert.equal(result.scopeSummary.editorialRecords, 1);
+});
+
+test("a redirected duplicate fails closed when still rendered, unmapped, or pointing at an unapproved page", () => {
+  const { canonical, duplicate, legacyRedirects } = redirectFixture();
+  const readCanonical = () => JSON.stringify(artifact(canonical));
+  const items = [{ route: canonical.route, contentHash: hash }];
+  const present = auditCurrentLedger(ledger([canonical, duplicate]), { items: [...items, { route: duplicate.route, contentHash: hash }] }, { readEvidence: readCanonical, legacyRedirects });
+  assert.match(present.errors.join(" "), /still present in the current inventory/);
+  const unmapped = auditCurrentLedger(ledger([canonical, duplicate]), { items }, { readEvidence: readCanonical, legacyRedirects: {} });
+  assert.match(unmapped.errors.join(" "), /not configured in legacy-redirects/);
+  const noMap = auditCurrentLedger(ledger([canonical, duplicate]), { items }, { readEvidence: readCanonical });
+  assert.match(noMap.errors.join(" "), /redirect map is unavailable/);
+  const pendingTarget = auditCurrentLedger(ledger([{ ...canonical, status: "pending", before: { contentHash: hash } }, duplicate]), { items }, { legacyRedirects });
+  assert.match(pendingTarget.errors.join(" "), /target must be an approved ledger entry/);
+});
+
+test("redirect status cannot exclude a non-player route or skip the recorded decision", () => {
+  const { canonical, legacyRedirects } = redirectFixture();
+  const blog = { route: "/blog/removed", kind: "blog", status: "redirected", before: { contentHash: hash }, redirect: { to: "/players/canonical-player", reason: "x", decision: "y", decidedAt: "2026-12-24T00:26:00+09:00" } };
+  const readCanonical = () => JSON.stringify(artifact(canonical));
+  const items = [{ route: canonical.route, contentHash: hash }];
+  assert.match(auditCurrentLedger(ledger([canonical, blog]), { items }, { readEvidence: readCanonical, legacyRedirects }).errors.join(" "), /only a player route can be redirected/);
+  const { duplicate } = redirectFixture({ redirect: { to: "/players/canonical-player" } });
+  assert.match(auditCurrentLedger(ledger([canonical, duplicate]), { items }, { readEvidence: readCanonical, legacyRedirects }).errors.join(" "), /requires reason, decision and decidedAt/);
+});

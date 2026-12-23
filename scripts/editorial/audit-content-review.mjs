@@ -103,7 +103,28 @@ export function validateReview(entry, currentHash, { readEvidence } = {}) {
   return { ok: errors.length === 0, errors };
 }
 
-export function auditLedger(ledger, { currentHashes = {}, routes = [], readEvidence } = {}) {
+// A duplicate player slug can leave the editorial cohort only by consolidating
+// into an approved canonical player page. The redirect must be live in
+// src/data/players/legacy-redirects.json, the duplicate must be gone from the
+// current inventory, and the decision must be recorded with a reason and date.
+export function validateRedirect(entry, { currentHashes = {}, entriesByRoute = new Map(), legacyRedirects } = {}) {
+  const errors = [];
+  const route = entry?.route;
+  const target = entry?.redirect?.to;
+  const playerRoute = /^\/players\/[a-z0-9-]+$/;
+  if (entry?.kind !== "player" || !playerRoute.test(route ?? "")) errors.push("only a player route can be redirected");
+  if (!isText(target) || !playerRoute.test(target) || target === route) errors.push("redirect.to must be another player route");
+  if (!isText(entry?.redirect?.reason) || !isDate(entry?.redirect?.decidedAt) || !isText(entry?.redirect?.decision)) errors.push("redirect requires reason, decision and decidedAt");
+  const targetEntry = entriesByRoute.get(target);
+  if (targetEntry?.status !== "approved") errors.push("redirect target must be an approved ledger entry");
+  if (!legacyRedirects || typeof legacyRedirects !== "object") errors.push("player legacy redirect map is unavailable");
+  else if (isText(route) && isText(target) && legacyRedirects[route.replace("/players/", "")] !== target.replace("/players/", "")) errors.push("redirect is not configured in legacy-redirects.json");
+  const currentHash = currentHashes instanceof Map ? currentHashes.get(route) : currentHashes[route];
+  if (currentHash !== undefined) errors.push("redirected route is still present in the current inventory");
+  return errors;
+}
+
+export function auditLedger(ledger, { currentHashes = {}, routes = [], readEvidence, legacyRedirects } = {}) {
   const errors = [];
   const entries = ledger?.entries;
   if (ledger?.schemaVersion !== 1) errors.push("schemaVersion must be 1");
@@ -119,7 +140,13 @@ export function auditLedger(ledger, { currentHashes = {}, routes = [], readEvide
     if (!isText(route) || !route.startsWith("/")) { errors.push("entry.route must be an absolute site path"); continue; }
     if (seen.has(route)) errors.push(`${route}: duplicate route`);
     seen.add(route);
-    if (!["pending", "revision", "approved"].includes(entry.status)) { errors.push(`${route}: invalid status`); continue; }
+    if (!["pending", "revision", "approved", "redirected"].includes(entry.status)) { errors.push(`${route}: invalid status`); continue; }
+    if (entry.status === "redirected") {
+      const entriesByRoute = new Map(entries.map((item) => [item?.route, item]));
+      errors.push(...validateRedirect(entry, { currentHashes, entriesByRoute, legacyRedirects }).map((error) => `${route}: ${error}`));
+      if (selected.has(route)) errors.push(`${route}: selected route is redirected, not approved`);
+      continue;
+    }
     if (entry.status === "pending") pending += 1;
     if (entry.status === "revision") revision += 1;
     if (entry.status === "approved") {
@@ -150,6 +177,8 @@ export function findChangedRoutes(ledger, inventory, { baselineRenderHashes = ne
   for (const entry of ledger.entries) {
     const route = entry?.route;
     if (entry.scopeStatus === "non_editorial_scope") continue;
+    // Redirected duplicates are validated in auditLedger (absent, mapped, approved target).
+    if (entry.status === "redirected") continue;
     const item = current.get(route);
     if (!item) { errors.push(`${route ?? "unknown route"}: baseline route missing from current inventory`); continue; }
     const baselineHash = entry?.before?.canonicalContentHash ?? entry?.before?.contentHash;
@@ -289,13 +318,13 @@ export function validateBaselineEvidence(ledger, inventory, { readEvidence } = {
   return { errors, renderHashes };
 }
 
-export function auditCurrentLedger(ledger, inventory, { routes = [], readEvidence, verifyBaseline = true } = {}) {
+export function auditCurrentLedger(ledger, inventory, { routes = [], readEvidence, verifyBaseline = true, legacyRedirects } = {}) {
   const baseline = verifyBaseline ? validateBaselineEvidence(ledger, inventory, { readEvidence }) : { errors: [], renderHashes: new Map() };
   const changes = findChangedRoutes(ledger, inventory, { baselineRenderHashes: baseline.renderHashes });
   const revisionRoutes = Array.isArray(ledger?.entries) ? ledger.entries.filter((entry) => entry.status === "revision").map((entry) => entry.route) : [];
   const requiredRoutes = [...new Set([...changes.routes, ...revisionRoutes, ...routes])];
   const currentHashes = new Map((Array.isArray(inventory?.items) ? inventory.items : []).map((item) => [item.route, item.contentHash ?? item.sourceHash]));
-  const result = auditLedger(ledger, { currentHashes, routes: requiredRoutes, readEvidence });
+  const result = auditLedger(ledger, { currentHashes, routes: requiredRoutes, readEvidence, legacyRedirects });
   const approvedRoutes = new Set((ledger?.entries ?? []).filter(entry => entry.status === "approved").map(entry => entry.route));
   const missingAssets = (inventory?.items ?? []).flatMap(item => Object.entries(item.reviewAssetHashes ?? {})
     .filter(([, value]) => value === "MISSING_LOCAL_ASSET")
@@ -306,10 +335,11 @@ export function auditCurrentLedger(ledger, inventory, { routes = [], readEvidenc
   result.errors.push(...changes.errors, ...baseline.errors);
   result.ok = result.errors.length === 0;
   const entries = Array.isArray(ledger?.entries) ? ledger.entries : [];
-  const editorial = entries.filter(entry => entry.scopeStatus !== "non_editorial_scope");
+  const editorial = entries.filter(entry => entry.scopeStatus !== "non_editorial_scope" && entry.status !== "redirected");
   return { ...result, changedRoutes: changes.routes, requiredRoutes, untrackedRoutes: changes.untrackedRoutes, missingAssets,
     scopeSummary: { retainedRecords: entries.length, editorialRecords: editorial.length,
-      nonEditorialRecords: entries.length - editorial.length,
+      nonEditorialRecords: entries.filter(entry => entry.scopeStatus === "non_editorial_scope").length,
+      redirectedRecords: entries.filter(entry => entry.status === "redirected").length,
       approvedEditorial: editorial.filter(entry => entry.status === "approved").length,
       pendingEditorial: editorial.filter(entry => entry.status !== "approved").length } };
 }
@@ -337,7 +367,8 @@ function main() {
   const inventory = inventoryPath ? JSON.parse(fs.readFileSync(path.resolve(inventoryPath), "utf8")) : buildInventory({ now: new Date().toISOString() }).inventory;
   if (!Array.isArray(inventory.items)) throw new Error("Current inventory requires an items array");
   const readEvidence = (evidencePath) => fs.readFileSync(path.resolve(evidencePath), "utf8");
-  const result = auditCurrentLedger(ledger, inventory, { routes, readEvidence });
+  const legacyRedirects = JSON.parse(fs.readFileSync(path.resolve("src/data/players/legacy-redirects.json"), "utf8").replace(/^\uFEFF/, ""));
+  const result = auditCurrentLedger(ledger, inventory, { routes, readEvidence, legacyRedirects });
   console.log(JSON.stringify(result, null, 2));
   if (!result.ok) process.exitCode = 1;
 }

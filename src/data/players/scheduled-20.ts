@@ -18,21 +18,6 @@ type PlayerSeed = {
 };
 
 const playerSeeds: PlayerSeed[] = [
-  {
-    slug: "elina-avanesyan",
-    name: "엘리나 아바네샨",
-    nameEn: "Elina Avanesyan",
-    country: "Armenia",
-    countryFlag: "🇦🇲",
-    gender: "female",
-    plays: "Right-handed",
-    backhand: "Two-handed",
-    identity: "끈질긴 수비와 안정적인 랠리 운영이 돋보이는 아르메니아 선수",
-    strength: "낮은 실수율, 방향 전환, 상대 공격을 한 번 더 받아내는 수비력",
-    growth: "그랜드슬램 본선 경험을 통해 큰 경기에서의 대응력을 키워왔습니다.",
-    matchUse: "상대가 조급해질 때까지 깊은 랠리를 유지하며 범실을 유도합니다.",
-    weakness: "공격 전환이 늦어지면 강한 파워형 선수에게 밀릴 수 있습니다.",
-  },
 ];
 
 const buildPlayer = (seed: PlayerSeed): PlayerData => ({

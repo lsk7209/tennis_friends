@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:16:48.117Z",
+  "updatedAt": "2026-12-23T17:47:04.666038+00:00",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -82141,7 +82141,7 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
+      "status": "redirected",
       "author": null,
       "readerQuestion": null,
       "differentiation": null,
@@ -82179,8 +82179,14 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
-      ]
+        "Merge to main, OVH deployment and live redirect check pending"
+      ],
+      "redirect": {
+        "to": "/players/alexander-blockx",
+        "reason": "Duplicate slug for the same player as /players/alexander-blockx; content consolidated on the approved canonical page",
+        "decision": "Site owner chose '원래 페이지로 넘기기' (redirect duplicates to the original page) in the project chat",
+        "decidedAt": "2026-12-24T00:26:28+09:00"
+      }
     },
     {
       "slug": "alex-de-minaur",
@@ -87953,7 +87959,7 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
+      "status": "redirected",
       "author": null,
       "readerQuestion": null,
       "differentiation": null,
@@ -87991,8 +87997,14 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
-      ]
+        "Merge to main, OVH deployment and live redirect check pending"
+      ],
+      "redirect": {
+        "to": "/players/tseng-chun-hsin",
+        "reason": "Duplicate slug for the same player as /players/tseng-chun-hsin; content consolidated on the approved canonical page",
+        "decision": "Site owner chose '원래 페이지로 넘기기' (redirect duplicates to the original page) in the project chat",
+        "decidedAt": "2026-12-24T00:26:28+09:00"
+      }
     },
     {
       "slug": "clara-burel",
@@ -90783,7 +90795,7 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
+      "status": "redirected",
       "author": null,
       "readerQuestion": null,
       "differentiation": null,
@@ -90821,8 +90833,14 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
-      ]
+        "Merge to main, OVH deployment and live redirect check pending"
+      ],
+      "redirect": {
+        "to": "/players/elina-avanesyan",
+        "reason": "Duplicate slug for the same player as /players/elina-avanesyan; content consolidated on the approved canonical page",
+        "decision": "Site owner chose '원래 페이지로 넘기기' (redirect duplicates to the original page) in the project chat",
+        "decidedAt": "2026-12-24T00:26:28+09:00"
+      }
     },
     {
       "slug": "elena-rybakina",
@@ -90986,9 +91004,9 @@
         "src/data/players/scheduled-20.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 48 WTA author Y (executor)",
+      "readerQuestion": "엘리나 아바네샨은 어떤 기록을 가진 선수이고, 지금은 어떤 상태인가?",
       "differentiation": null,
       "before": {
         "contentHash": "a6cd3e9850712d1ffa1e671554b68fc0bcbfcecbd31fc6da0ed724fc1b914a7e",
@@ -90999,18 +91017,129 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "eeaa80c54be148d1422ebcd694825aba3f053187b3ba8ef9557cac1383928f60",
-        "scores": {},
-        "score": null,
+        "contentHash": "2c66a0df87fab9b31ba31ebf4fc8f4749fdaba7bfe2412c7b573ef301998f847",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/327620/elina-avanesyan",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "출생일·출생지",
+            "키 1.72m",
+            "오른손잡이",
+            "커리어 최고 36위(2025-03-17)",
+            "ITF 단식5·복식9",
+            "Inactive 표시",
+            "연도별 소개",
+            "신인상 후보"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/327620/elina-avanesyan/record",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "그랜드슬램 단식·복식 최고 성적과 연도",
+            "결승 1회(이아시)",
+            "복식 결승 없음",
+            "WTA 125 최고 4강(2023, 2026)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/42559-e.avanesyan",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "연도별 그랜드슬램 단식·복식 표",
+            "단식 156위",
+            "복식 최고 163위",
+            "타이틀 0"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/armenia/elina-avanesyan",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "156위(2026-12-23 갱신)",
+            "2026년 5승 4패",
+            "호주오픈 출전 2회"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4068581/mirra-andreeva-captures-first-wta-title-as-avanesyan-retires-in-iasi",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "2024-07-26(금) 결승",
+            "5-7 7-5 4-0 기권",
+            "근육 경련",
+            "두 선수 첫 결승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4082200/avanesyan-makes-history-for-armenia-with-defeat-of-andreescu-in-cincinnati",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "2024-08-06 국적 발표",
+            "안드레스쿠 6-4 7-5",
+            "오스타펜코(8번 시드) 2-6 6-2 6-2",
+            "첫 아르메니아 대표 본선"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4031826/svitolina-advances-avanesyan-topples-zheng-at-roland-garros",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "정친원(7번 시드) 3-6 6-3 7-6[6], 3회전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/videos/4547263/bondar-wins-329-epic-vs-avanesyan-makes-second-straight-hamburg-final",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "함부르크 4강 본다르전 7-6(3) 4-6 7-6(2), 3시간 29분, 예선 통과자"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/tournaments/2042/hamburg/2026/draws",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "함부르크 2026은 WTA 250, 7월 20~26일"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T02:45:22+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json",
+        "contentHash": "2c66a0df87fab9b31ba31ebf4fc8f4749fdaba7bfe2412c7b573ef301998f847"
       },
       "checks": [],
       "deployment": {
@@ -91024,7 +91153,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106704,7 +106833,7 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
+      "status": "redirected",
       "author": null,
       "readerQuestion": null,
       "differentiation": null,
@@ -106742,8 +106871,14 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
-      ]
+        "Merge to main, OVH deployment and live redirect check pending"
+      ],
+      "redirect": {
+        "to": "/players/juncheng-shang",
+        "reason": "Duplicate slug for the same player as /players/juncheng-shang; content consolidated on the approved canonical page",
+        "decision": "Site owner chose '원래 페이지로 넘기기' (redirect duplicates to the original page) in the project chat",
+        "decidedAt": "2026-12-24T00:26:28+09:00"
+      }
     },
     {
       "slug": "simona-halep",
@@ -111007,7 +111142,7 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
+      "status": "redirected",
       "author": null,
       "readerQuestion": null,
       "differentiation": null,
@@ -111045,8 +111180,14 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
-      ]
+        "Merge to main, OVH deployment and live redirect check pending"
+      ],
+      "redirect": {
+        "to": "/players/yue-yuan",
+        "reason": "Duplicate slug for the same player as /players/yue-yuan; content consolidated on the approved canonical page",
+        "decision": "Site owner chose '원래 페이지로 넘기기' (redirect duplicates to the original page) in the project chat",
+        "decidedAt": "2026-12-24T00:26:28+09:00"
+      }
     },
     {
       "slug": "yue-yuan",
@@ -111059,9 +111200,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 48 WTA author Y (executor)",
+      "readerQuestion": "중국의 위안 위에(Yuan Yue)는 어떤 결승과 그랜드슬램 성적을 남겼고, 2026년 말 현재 어떤 상태인가?",
       "differentiation": null,
       "before": {
         "contentHash": "47367657c2274ac0d5d717cd48598017949d55b36886f50a16d074425d6f5a35",
@@ -111072,18 +111213,150 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "279d48b6c6f7385510b975c6609bb7a9a42beb7673cece0abd76444f837cd7ad",
-        "scores": {},
-        "score": null,
+        "contentHash": "c5c947545abef57ec2ec5094158e50afd6a83fbc2a41e5e0dbeb8d7b8fa3ceba",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/324325/yue-yuan",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "출생일·출생지",
+            "1.78m",
+            "오른손잡이",
+            "Inactive 표시",
+            "커리어 최고 36위(2024년 5월)",
+            "타이틀·결승 목록",
+            "연도별 소개",
+            "10세 시작·페더러"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/324325/yue-yuan/record",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "그랜드슬램 단식·복식 최고 성적·연도",
+            "연도별 단식 표",
+            "결승 표(오스틴, 서울, 오스틴 복식, 카를스루에 복식)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/38349-Y.Yuan",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "169위",
+            "복식 최고 57위",
+            "1.77m",
+            "연도별 단식·복식 표",
+            "2026 예선 1회전 패배"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/3738267/pegula-wins-seoul-to-capture-second-title-of-the-season",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "서울 결승 페굴라 6-2 6-3",
+            "첫 8강·4강·결승",
+            "2023-10-15"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/3921438/yuan-battles-to-first-career-title-in-austin",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "2024-03-03 결승",
+            "8번·6번 시드",
+            "6-4 7-6(4)",
+            "2시간 13분",
+            "일곱 번째 챔피언십 포인트",
+            "두 번째 결승·첫 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://wtatennis.com/news/4152267/kasatkina-overcomes-andreeva-in-ningbo-to-win-second-title-of-season",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "2024-10-20 복식 결승 슈르스/위안 6-3 6-3 멜리차르마르티네스/페레스",
+            "첫 파트너"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4226496/pegula-tops-kessler-in-austin-for-first-title-of-season",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "2025-03-02 복식 블린코바/위안 3-6 6-1 [10-4] 케슬러/장솨이"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/tournaments/2004/karlsruhe-125/2019/scores/LD001",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "카를스루에 결승 경기일 2019-08-04"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://wtafiles.wtatennis.com/pdf/matchnotes/2026/1020_3.pdf",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "2026-10-02 노트, 135위, 와일드카드, 올리이니코바 6-2 6-3, 2회전 안드레예바",
+            "투핸드 백핸드 표기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://wtafiles.wtatennis.com/pdf/matchnotes/2026/901_2.pdf",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "호주오픈 2026 1회전 상대 시비옹테크",
+            "투핸드 백핸드 표기",
+            "WTA 125 타이틀 미기재"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4627088/the-2026-wta-125-season-stats-wrap",
+          "checkedAt": "2026-12-23T18:05:00+09:00",
+          "claims": [
+            "'Oeiras 4' 타이틀 방어 시도(8강 패배) — 페이지 미반영"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T02:45:22+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch48-YZ-editorial-review.json",
+        "contentHash": "c5c947545abef57ec2ec5094158e50afd6a83fbc2a41e5e0dbeb8d7b8fa3ceba"
       },
       "checks": [],
       "deployment": {
@@ -111097,7 +111370,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -111272,7 +111545,7 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
+      "status": "redirected",
       "author": null,
       "readerQuestion": null,
       "differentiation": null,
@@ -111310,8 +111583,14 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
-      ]
+        "Merge to main, OVH deployment and live redirect check pending"
+      ],
+      "redirect": {
+        "to": "/players/qinwen-zheng",
+        "reason": "Duplicate slug for the same player as /players/qinwen-zheng; content consolidated on the approved canonical page",
+        "decision": "Site owner chose '원래 페이지로 넘기기' (redirect duplicates to the original page) in the project chat",
+        "decidedAt": "2026-12-24T00:26:28+09:00"
+      }
     },
     {
       "slug": "zhizhen-zhang",
