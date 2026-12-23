@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:13:00.627Z",
+  "updatedAt": "2026-12-16T12:08:58.892Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -83283,9 +83283,9 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 13 top-WTA author (executor)",
+      "readerQuestion": "아리나 사발렌카는 메이저 대회와 세계 1위 기간에서 어떤 기록을 남겼고, 2026년 시즌은 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "bfef71c3b98d7d4b9783a35b22ca5ecc89da825642848d56b611e7ce137df952",
@@ -83296,18 +83296,135 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "e1b3505d740898b3405c4732650c15c1769ec33bc581af8723e8224a6118ffb7",
-        "scores": {},
-        "score": null,
+        "contentHash": "4e5f8dbdb2b8e113050eca972dab640dc13c750c6e21069ebbed197ca4572970",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/320760/aryna-sabalenka",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "생년월일·출생지·1.82m·오른손, 현재 3위, 메이저 우승 4·준우승 5, 2026 타이틀 보유(현역)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/3679827/rankings-watch-sabalenka-gauff-pegula-duo-headline-historic-shakeup",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "사발렌카 2023-09-11 첫 1위, 시비옹테크 75주 연속 1위 종료, 고프 단식 3위, 고프·페굴라 복식 공동 1위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://wtafiles.wtatennis.com/pdf/publications/2026MG/WTAMG26_WTARecordBook.pdf",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "1위 누적 주수: 사발렌카 71주, 시비옹테크 125주, 시비옹테크 첫 1위 2022-04-04"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4478182/sabalenka-wins-miami-title-to-become-first-to-complete-sunshine-double-since-2022",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026-03-28 마이애미 결승 6-2, 4-6, 6-3 대 고프, 통산 24번째 단식 타이틀, 2022 시비옹테크 이후 첫 선샤인 더블"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4469923/aryna-sabalenka-solves-elena-rybakina-to-win-first-indian-wells-23rd-wta-title",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026 인디언웰스 결승 3-6, 6-3, 7-6(6), 리바키나 챔피언십 포인트 무산"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/articles/news/resilient-rybakina-beats-sabalenka-ao-2026-title",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026 호주오픈 결승 6-4, 4-6, 6-4, 1월 31일, 5번 시드 대 1번 시드, 2시간 18분, 에이스로 종료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4575707/rybakina-halts-sabalenkas-three-peat-bid-to-capture-first-us-open-title",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026 US오픈 결승 6-4, 5-7, 6-2(2026-09-12), 1세트 첫 서브 27%, 결승 전 이미 99주 1위 종료, 세 번째 메이저·커리어 그랜드슬램까지 롤랑가로스만 남음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026 연말 순위(리바키나 1·사발렌카 3·고프 4·페굴라 5·시비옹테크 9)와 전년 순위, 2026 우승·준우승 목록, 리바키나 9월 14일 30번째 1위·카자흐스탄 최초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4358030/theres-no-stopping-the-world-no-1-sabalenka-wins-second-straight-us-open-title",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2025 US오픈 결승 6-3, 7-6(3), 2014 세리나 이후 첫 타이틀 방어"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4108834/takeaways-how-a-year-of-growth-led-to-sabalenkas-us-open-championship",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "위너 40·범실 34, 네트 23포인트 중 18, 드롭샷 세트포인트, 인용문 2개, 2023 결승 뒤 라켓"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/articles/news/story-when-aryna-sabalenka-slayed-her-serving-demons",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2022 애들레이드 더블폴트 18·21개, 2022년 중반 맥밀런 합류, 개선 내용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/articles/match-report/report-sabalenka-stands-tall-win-maiden-major",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2023-01-28 결승 4-6, 6-3, 6-4, 네 번째 매치포인트, 위너 51·범실 28, 시즌 무실세트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T22:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json",
+        "contentHash": "4e5f8dbdb2b8e113050eca972dab640dc13c750c6e21069ebbed197ca4572970"
       },
       "checks": [],
       "deployment": {
@@ -83321,7 +83438,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -84822,9 +84939,9 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 13 top-WTA author (executor)",
+      "readerQuestion": "코코 고프(가우프)는 어떤 메이저 우승과 복식 기록을 가졌고, 서브 변화와 2026년 시즌은 공식 자료에 어떻게 나와 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "a1a969fee34057edcc9a708d139dec4968b496859389c295864fc199ed5937af",
@@ -84835,18 +84952,108 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "f536cdf38568ea0ac4a45003c935fd275829a961c9d41a2b2c65349753a1326d",
-        "scores": {},
-        "score": null,
+        "contentHash": "1c77990a5ee1818260c87f0118836638119b51d7ea1f17460aceb678077eb824",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/328560/coco-gauff",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "생년월일·델레이비치·1.75m, 현재 4위, 2024년 6월 최고 2위, 2019 윔블던 16강, 린츠 럭키루저 우승, 2022 RG 준우승, 2024 베이징·파이널스, RG 복식(시니아코바), 복식 공동 1위(현역)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/3679827/rankings-watch-sabalenka-gauff-pegula-duo-headline-historic-shakeup",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "사발렌카 2023-09-11 첫 1위, 시비옹테크 75주 연속 1위 종료, 고프 단식 3위, 고프·페굴라 복식 공동 1위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4478182/sabalenka-wins-miami-title-to-become-first-to-complete-sunshine-double-since-2022",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026-03-28 마이애미 결승 6-2, 4-6, 6-3 대 고프, 통산 24번째 단식 타이틀, 2022 시비옹테크 이후 첫 선샤인 더블"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026 연말 순위(리바키나 1·사발렌카 3·고프 4·페굴라 5·시비옹테크 9)와 전년 순위, 2026 우승·준우승 목록, 리바키나 9월 14일 30번째 1위·카자흐스탄 최초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4573859/us-open-semifinals-sabalenka-pegula-gauff-rybakina-making-the-case-for-the-final-four",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026 US오픈 4강 대진(사발렌카-페굴라, 리바키나-고프), 페굴라 3년 연속 4강, 첫 메이저 우승 도전 중"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4280883/this-is-how-champions-evolve-gauff-sets-the-standard-for-her-generation",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "상대 실책 70개, 더블폴트 8개, 1세트 후방 수비 뒤 전진, 손꼽히는 리턴 선수"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4600235/road-to-the-wta-finals-the-year-coco-gauff-turned-her-biggest-weakness-into-a-weapon",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026-10-30, 2025 US오픈 무렵 맥밀런 합류, 서브 개선 서술, 안드레예바전 더블폴트 12개, 페굴라와 공동 최다 역전승 12회, 신시내티 결승 페굴라 상대 우승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4608505/coco-gauff-while-more-titles-were-desired-consistency-was-biggest-improvement-in-2026",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026-11-13, 신시내티 우승, 마이애미·로마 준우승, 윔블던·US오픈·두바이·토론토 4강, 윔블던 첫 16강 돌파, 파이널스 5년 연속·조 3위, 인용문"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4532037/coco-gauff-becomes-youngest-player-since-2007-to-reach-all-four-major-semifinals",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026 윔블던 8강 페굴라 상대 승리, ‘I am a good mover’"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T13:05:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json",
+        "contentHash": "1c77990a5ee1818260c87f0118836638119b51d7ea1f17460aceb678077eb824"
       },
       "checks": [],
       "deployment": {
@@ -84860,7 +85067,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86009,9 +86216,9 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 13 top-WTA author (executor)",
+      "readerQuestion": "엘레나 리바키나는 어떤 메이저 우승을 거쳐 세계 1위가 됐고, 서브 기록과 2026년 시즌은 공식 자료에 어떻게 나와 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "9f98001103c9e4fcd08edc6950cd00ef8f7cf9a376a01c0341ed2b08fd12907b",
@@ -86022,18 +86229,117 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "ac4e0795e00a07d650645acea3e34fcd8e07a6b7f06c049ccd76e28619c62dfa",
-        "scores": {},
-        "score": null,
+        "contentHash": "6a197c62af1f9231729474ddc6a0b3e3bcd928fee4baab327b443decc5f09c89",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/324166/elena-rybakina",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "생년월일·모스크바·1.84m, 현재 1위, 통산 15승, 2025·2026 에이스 1위(516·438), 2019 부쿠레슈티, 2023-01-30 톱10, 2023·2024 타이틀(현역)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026 연말 순위(리바키나 1·사발렌카 3·고프 4·페굴라 5·시비옹테크 9)와 전년 순위, 2026 우승·준우승 목록, 리바키나 9월 14일 30번째 1위·카자흐스탄 최초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4575707/rybakina-halts-sabalenkas-three-peat-bid-to-capture-first-us-open-title",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026 US오픈 결승 6-4, 5-7, 6-2(2026-09-12), 1세트 첫 서브 27%, 결승 전 이미 99주 1위 종료, 세 번째 메이저·커리어 그랜드슬램까지 롤랑가로스만 남음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/articles/news/resilient-rybakina-beats-sabalenka-ao-2026-title",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026 호주오픈 결승 6-4, 4-6, 6-4, 1월 31일, 5번 시드 대 1번 시드, 2시간 18분, 에이스로 종료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4573859/us-open-semifinals-sabalenka-pegula-gauff-rybakina-making-the-case-for-the-final-four",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026 US오픈 4강 대진(사발렌카-페굴라, 리바키나-고프), 페굴라 3년 연속 4강, 첫 메이저 우승 도전 중"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4469923/aryna-sabalenka-solves-elena-rybakina-to-win-first-indian-wells-23rd-wta-title",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026 인디언웰스 결승 3-6, 6-3, 7-6(6), 리바키나 챔피언십 포인트 무산"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4605269/road-to-finals-rybakina",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026-11-06, 9월 14일 1위·27세 89일, 케르버 28세 238일, ‘I always believed it was possible’"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/articles/news/rybakinas-recipe-how-ao-2026-womens-final-was-won",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "위너 28-35, 4구 이하 랠리 79-72, 백핸드 평균 116km/h(+5)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4398548/rybakina-takes-down-sabalenka-to-close-2025-with-wta-finals-crown",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2025 파이널스 결승 6-3, 7-6(0), 카자흐스탄·아시아 최초 우승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/articles/match-report/report-sabalenka-stands-tall-win-maiden-major",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2023 호주오픈 결승 사발렌카 4-6, 6-3, 6-4 승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T13:05:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json",
+        "contentHash": "6a197c62af1f9231729474ddc6a0b3e3bcd928fee4baab327b443decc5f09c89"
       },
       "checks": [],
       "deployment": {
@@ -86047,7 +86353,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86373,9 +86679,9 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 13 top-WTA author (executor)",
+      "readerQuestion": "엠마 나바로는 대학 테니스에서 어떻게 톱10까지 올라왔고, 2026년 스트라스부르 우승 전후 시즌은 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "d9fc143d773e8e32e1924a61e2c33b20b67aad8ae1347961040bcc37f5e6701b",
@@ -86386,18 +86692,57 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "fa989e7b110f0b0ede8de5731218d7b54c4a0be301d00328164594efd9205474",
-        "scores": {},
-        "score": null,
+        "contentHash": "2731bfa3b1a3a3773e58f5060f524f0436b673adef7cd37186748c288c895294",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/325410/emma-navarro",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2001-05-18 뉴욕 출생, 찰스턴 성장, 1.70m, 오른손, 코치 피터 에이어스, 27위, 최고 8위",
+            "타이틀 2024 호바트·2025 메리다·2026 스트라스부르, 2026 노팅엄 준우승(부즈코바)",
+            "2021 NCAA 단식 우승·US오픈 와일드카드 1회전, 2019 RG 주니어 복식 우승·단식 준우승, 2024 연말 8위·기량발전상",
+            "2025 호주오픈 8강(스비옹텍), 2026 US오픈 8강(페굴라) — 본문 누락"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/rankings/singles",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026년 12월 랭킹: 안드레예바 2위, 파올리니 35위, 정친원 22위, 키스 19위, 나바로 27위(발표 주 표기 없음, 'December 2026')"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4508488/emma-navarro-upsets-victoria-mboko-for-first-title-in-15-months-at-strasbourg",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-05-23 음보코(1번 시드, 9위) 6-0 5-7 6-2, 세 번째 타이틀, 두 번째 WTA 500, 첫 클레이, 15개월 만, ‘rocky year and a half’ 발언"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T22:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json",
+        "contentHash": "2731bfa3b1a3a3773e58f5060f524f0436b673adef7cd37186748c288c895294"
       },
       "checks": [],
       "deployment": {
@@ -86411,7 +86756,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88016,9 +88361,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 13 top-WTA author (executor)",
+      "readerQuestion": "이가 시비옹테크(스비옹텍)는 어떤 메이저·세계 1위 기록을 남겼고, 2024년 자격정지와 2026년 시즌은 공식 자료에 어떻게 나와 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "6effd52149617e66ba2775e94a19a59c6a4bbbb66db44d903840166b3401d535",
@@ -88029,18 +88374,117 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "7bd98022f21b883e71d4bc6c09f3198f5f4c2dcd1ee2740e5f17e2da1e13ef05",
-        "scores": {},
-        "score": null,
+        "contentHash": "58ae976eb36da94e4305da01a7402f24929c1eafdb22f31cf9ec06efc1877084",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326408/iga-swiatek",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "생년월일·바르샤바·1.76m, 현재 9위, 통산 26승, 코치 프란시스코 로이그, 2026 토론토 우승·로마·우한·신시내티 4강·닝보 기권(현역)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://wtafiles.wtatennis.com/pdf/publications/2026MG/WTAMG26_WTARecordBook.pdf",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "1위 누적 주수: 사발렌카 71주, 시비옹테크 125주, 시비옹테크 첫 1위 2022-04-04"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/3679827/rankings-watch-sabalenka-gauff-pegula-duo-headline-historic-shakeup",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "사발렌카 2023-09-11 첫 1위, 시비옹테크 75주 연속 1위 종료, 고프 단식 3위, 고프·페굴라 복식 공동 1위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026 연말 순위(리바키나 1·사발렌카 3·고프 4·페굴라 5·시비옹테크 9)와 전년 순위, 2026 우승·준우승 목록, 리바키나 9월 14일 30번째 1위·카자흐스탄 최초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4478182/sabalenka-wins-miami-title-to-become-first-to-complete-sunshine-double-since-2022",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026-03-28 마이애미 결승 6-2, 4-6, 6-3 대 고프, 통산 24번째 단식 타이틀, 2022 시비옹테크 이후 첫 선샤인 더블"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/article/rg2020-final-report-kenin-swiatek",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2020 결승 6-4, 6-1, 19세, 54위, 노시드 무실세트, 폴란드 최초, 17위 예상"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4035147/takeaways-swiatek-beats-paolini-for-french-open-three-peat",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "6-2, 6-1, 1시간 8분, 첫 공 범실 3개로 한 번 브레이크, 에냉 이후 첫 3연패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.itia.tennis/news/sanctions/polish-tennis-player-iga-swiatek-accepts-one-month-suspension-under-tennis-anti-doping-programme/",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "자격정지 세부 사항 전부"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4310066/swiatek-storms-past-anisimova-to-first-wimbledon-title",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "6-0, 6-0, 57분, 메이저 결승 6전 6승, 오픈 시대 폴란드 최초 윔블던 우승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4386091/road-to-the-wta-finals-swiatek-proved-versatility-is-her-greatest-weapon",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2025 윔블던 전 공격적 전환·평평한 포핸드, 인용문, 피세트 코치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T13:05:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json",
+        "contentHash": "58ae976eb36da94e4305da01a7402f24929c1eafdb22f31cf9ec06efc1877084"
       },
       "checks": [],
       "deployment": {
@@ -88054,7 +88498,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88384,9 +88828,9 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 13 top-WTA author (executor)",
+      "readerQuestion": "자스민 파올리니는 2024년 두 번의 메이저 결승과 올림픽 복식 금메달 이후 어떤 기록을 냈고, 2026년 12월 현재 어디에 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "43f6ead7c51da4c71545febf956aa651efdc71d95dade9e3dfd75ecf3df504ae",
@@ -88397,18 +88841,74 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "ebe6c3fb9d840b5ae8cc587083bd2fc1840f83dbc9f18bcdb54efe45d493800d",
-        "scores": {},
-        "score": null,
+        "contentHash": "443fe5bfa7e60c3723d8ab63dc23e8d7d693532ee0c36e6c62bf77359ac6f512",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/319280/jasmine-paolini",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "1996-01-04 카스텔누오보 디 가르파냐나, 1.63m, 오른손, 커리어 최고 4위, 복식 16위",
+            "단식 타이틀 2021 포르토로즈·2024 두바이·2025 로마, 준우승 6회",
+            "복식 타이틀 11개(2021 함부르크 타이히만, 나머지 에라니)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/rankings/singles",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026년 12월 랭킹: 안드레예바 2위, 파올리니 35위, 정친원 22위, 키스 19위, 나바로 27위(발표 주 표기 없음, 'December 2026')"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4267267/top-italian-paolini-cruises-past-gauff-to-claim-historic-rome-title",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2025-05-17 결승 6-4 6-2, 6번 vs 4번 시드, 1시간 29분, 40년 만, 두 번째 WTA 1000, 세 번째 타이틀, 첫 클레이, 4위 복귀 예상"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4531622/paolini-pips-eala-becomes-first-italian-woman-with-multiple-wimbledon-quarterfinals",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-07-06 이알라 6-4 4-6 6-3, 시즌 첫 4연승, 이탈리아 여자 첫 윔블던 8강 2회, 무구루사 2020 이후"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4556337/karolina-muchova-2025-finalist-jasmine-paolini-to-miss-cincinnati-open-with-injuries",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-08-08 왼발 부상, 워싱턴·토론토 기권, 신시내티 불참, 15위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T23:00:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json",
+        "contentHash": "443fe5bfa7e60c3723d8ab63dc23e8d7d693532ee0c36e6c62bf77359ac6f512"
       },
       "checks": [],
       "deployment": {
@@ -88422,7 +88922,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88541,9 +89041,9 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 13 top-WTA author (executor)",
+      "readerQuestion": "제시카 페굴라는 메이저와 투어에서 어떤 기록을 남겼고, 한국과는 어떤 인연이 있으며, 2026년 시즌은 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "f5da18f57e8bbdd361d316aabb051f176464572eccc2e28366ef169c6853b992",
@@ -88554,18 +89054,108 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "410d82f26170b5127714169e2674e158a8b40f556edd0fd08d79c383a6945acc",
-        "scores": {},
-        "score": null,
+        "contentHash": "a5be703b71b0b11c5a6d614918e840021360555dd95e972900d9a367c37b0983",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/316956/jessica-pegula",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "생년월일·버펄로·1.70m, 현재 5위, 최고 3위(2022-10), 통산 11승 연도별, 2022 메이저 3곳 8강, 2026 시즌 기록(현역)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/3494060/__pegula",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2023-05-28 기사, 어머니 서울 출생·약 5세 입양, 2019 코리아오픈 첫 방문, 본인 인용문"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4440557/pegula-defeats-anisimova-in-all-american-affair-to-reach-first-australian-open-semifinal",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026-01-28, 6-2, 7-6(1), 1시간 35분, 위너 20·범실 21, 네 번째 8강, US오픈 외 첫 메이저 4강, 두 번째 서브 공략"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4608499/pegula-beats-noskova-from-match-point-down-to-earn-spot-in-fage-wta-finals-semis",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026-11-13, 7-6(2), 4-6, 7-5, 3세트 4-5 매치포인트 세이브, 세 번째 파이널스 4강"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4108834/takeaways-how-a-year-of-growth-led-to-sabalenkas-us-open-championship",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2024 US오픈 결승 사발렌카 승(페굴라 준우승)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/3679827/rankings-watch-sabalenka-gauff-pegula-duo-headline-historic-shakeup",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "사발렌카 2023-09-11 첫 1위, 시비옹테크 75주 연속 1위 종료, 고프 단식 3위, 고프·페굴라 복식 공동 1위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4573859/us-open-semifinals-sabalenka-pegula-gauff-rybakina-making-the-case-for-the-final-four",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026 US오픈 4강 대진(사발렌카-페굴라, 리바키나-고프), 페굴라 3년 연속 4강, 첫 메이저 우승 도전 중"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026 연말 순위(리바키나 1·사발렌카 3·고프 4·페굴라 5·시비옹테크 9)와 전년 순위, 2026 우승·준우승 목록, 리바키나 9월 14일 30번째 1위·카자흐스탄 최초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4600235/road-to-the-wta-finals-the-year-coco-gauff-turned-her-biggest-weakness-into-a-weapon",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "페굴라 2026 역전승 12회(공동 최다)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T13:05:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-wtaA-editorial-review.json",
+        "contentHash": "a5be703b71b0b11c5a6d614918e840021360555dd95e972900d9a367c37b0983"
       },
       "checks": [],
       "deployment": {
@@ -88579,7 +89169,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -90415,9 +91005,9 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 13 top-WTA author (executor)",
+      "readerQuestion": "매디슨 키스는 2025 호주오픈에서 어떻게 첫 메이저 우승을 했고, 2026년 시즌과 2027 호주오픈 불참은 어떤 상황인가?",
       "differentiation": null,
       "before": {
         "contentHash": "f6b7b405d1f184d75549ccfd35e962b45adcf00c7f781663c4589f552ce890ea",
@@ -90428,18 +91018,92 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "bc7d29ad9defc497a83ad21585c84421eafdab472bda801f31f9e42706b2bfe2",
-        "scores": {},
-        "score": null,
+        "contentHash": "d75293c0692938fa3fc739c9f21af3c0490044bc0350bde9a081387653a02682",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/316959/madison-keys",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "1995-02-17 록아일랜드, 1.78m, 오른손, 19위, 최고 5위(2025년 2월 첫 톱5)",
+            "타이틀 11개 목록, 2017 US오픈 준우승, 2026 찰스턴 4강·신시내티 8강·파리 WTA 125 준우승, 2024 윔블던 왼쪽 허벅지 부상 기권"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/rankings/singles",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026년 12월 랭킹: 안드레예바 2위, 파올리니 35위, 정친원 22위, 키스 19위, 나바로 27위(발표 주 표기 없음, 'December 2026')"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/articles/news/how-keys-stunned-sabalenka-her-first-grand-slam-title",
+          "checkedAt": "2026-12-16T22:30:00+09:00",
+          "claims": [
+            "1세트 19/22 첫 서브, 에이스 6, 더블폴트 0, 3세트 85%·BP 0·범실 7, 포핸드 127→133km/h, 1981 이후 가장 깊은 3세트(5-5 30-30), 마지막 포핸드 위너",
+            "3세트 5-5, 30-30: 1981년 이후 이 깊이까지 간 첫 호주오픈 여자 단식 결승(delta 재확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4198394/with-age-against-her-madison-keys-rips-it-up-and-starts-again",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2025-01-14 발언, 프라탄젤로와 서브 교정, 어깨·햄스트링 부상, 첫 서브 과감하게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4527670/keys-joins-evert-navratilova-as-three-time-eastbourne-champion",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-06-27 마리아 7-5 6-4, 세 번째 이스트본, 잔디 4번째, 2025 호주오픈 이후 첫 타이틀, 에버트·나브라틸로바"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4621266/madison-keys-to-miss-australian-open-says-shell-be-back-on-court-soon",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-12-09 2027 호주오픈 명단 제외, 톱20 중 유일, 35승 15패, 인스타그램, 이유 미기재"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4572496/zheng-saves-match-point-rallies-from-5-0-down-in-third-set-to-stun-keys-at-us-open",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "US오픈 3회전 정친원에게 6-1 6-7(3) 5-7 패, 3세트 5-0 리드·매치 포인트, ‘테니스가 정말 힘들다’ 발언"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T22:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json",
+        "contentHash": "d75293c0692938fa3fc739c9f21af3c0490044bc0350bde9a081387653a02682"
       },
       "checks": [],
       "deployment": {
@@ -90453,7 +91117,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91548,9 +92212,9 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 13 top-WTA author (executor)",
+      "readerQuestion": "미라 안드레바는 어떤 대회에서 우승했고, 2026년 롤랑가로스·WTA 파이널스 우승까지 어떻게 올라왔나?",
       "differentiation": null,
       "before": {
         "contentHash": "0fa648ff280761d68ceae674ff72fa0a6eae16f60d9562612ca6b66422b35cc8",
@@ -91561,18 +92225,93 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "1d14a3d9341aec63ff362cec10f1661333a3d87aba9bfb65695d82d7fc6f46ec",
-        "scores": {},
-        "score": null,
+        "contentHash": "ee50f01756aefcc9ea74264a1a39d07e91b6003f74a4c1c314bbbeb85756ccf3",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/331809/mirra-andreeva",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2007-04-29 크라스노야르스크, 1.75m, 오른손, 코치 콘치타 마르티네스",
+            "단식 타이틀 7개(2024 이아시, 2025 두바이·인디언웰스, 2026 애들레이드·린츠·롤랑가로스·WTA 파이널스)",
+            "현재·커리어 최고 2위, 2026 베이징·마드리드 준우승, 2026 로마 복식 우승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/rankings/singles",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026년 12월 랭킹: 안드레예바 2위, 파올리니 35위, 정친원 22위, 키스 19위, 나바로 27위(발표 주 표기 없음, 'December 2026')"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/article/2026-edition-final-andreeva-chwalinska",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-06-06 결승 6-3 6-2, 19세, 1992 셀레스 이후 최연소, 흐발린스카 114위 예선 통과자",
+            "첫 게임 브레이크, 1세트 4-3 드롭샷·로브 발리, 2세트 5-0"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4609591/where-andreevas-perfect-week-ranks-among-the-most-dominant-fage-wta-finals-title-runs",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-11-16, 인디언웰스 개최, 조별 스비톨리나·사발렌카·슈나이더, 4강 페굴라, 결승 스비톨리나 7-5 6-3, 10세트 무실, 61-26, 2004 샤라포바 이후 최연소, 첫 출전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4590546/zheng-qinwen-makes-history-with-china-open-wta-1000-title",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-10-11 베이징 결승 정친원 7-5 6-4 승(안드레예바 패)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4591059/rankings-watch-zheng-returns-to-top-30-andreeva-makes-top-3-debut",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-10-12 랭킹 안드레예바 5위→3위 첫 톱3"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-11-19 연말 2위(9위에서 +6), 타이틀 4, 준우승 2(마드리드·베이징), 55승 16패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T22:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta-editorial-review.json",
+        "contentHash": "ee50f01756aefcc9ea74264a1a39d07e91b6003f74a4c1c314bbbeb85756ccf3"
       },
       "checks": [],
       "deployment": {
@@ -91586,7 +92325,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92750,9 +93489,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 13 top-WTA author (executor)",
+      "readerQuestion": "정친원은 2024 파리 올림픽 금메달 이후 부상과 복귀를 거쳐 2026년에 어떤 결과를 냈나?",
       "differentiation": null,
       "before": {
         "contentHash": "ef388104ebaf33c57f75c76299bbfed2e91386f0644b1673427e6f26e697de3a",
@@ -92763,18 +93502,119 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "7b484582d2dcf8d4b1165a4c7fa25816bb9cb4ae74a46966458bd94b1956a90c",
-        "scores": {},
-        "score": null,
+        "contentHash": "7b8d3cac5297126318eaf9382f437c5dcc73c0f4a1d3588d77735b7f44c43fa4",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/328120/qinwen-zheng",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2002-10-08 스옌, 1.78m, 오른손, 코치 페레 리바, 22위, 최고 4위",
+            "타이틀 2026 베이징, 2024 올림픽·도쿄·팔레르모, 2023 팔레르모·정저우; 준우승 2024 WTA 파이널스·우한·호주오픈 등",
+            "US오픈 8강 2023·2026(121위 예선 통과), 롤랑가로스 8강 2025, 2025년 7월 팔꿈치 수술"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/rankings/singles",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026년 12월 랭킹: 안드레예바 2위, 파올리니 35위, 정친원 22위, 키스 19위, 나바로 27위(발표 주 표기 없음, 'December 2026')"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4287926/rankings-watch-maria-returns-to-top-50-jovic-breaks-top-100",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2025-06-16 커리어 최고 4위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4158811/road-to-the-wta-finals-zheng-qinwen-secures-gold-and-a-spot-among-the-best",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2024-10-30 에이스 406개 1위, 첫 서브 득점률 75.9% 1위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4447178/i-want-to-come-back-really-strong-with-20-aces-qinwen-zheng-makes-potent-return-in-doha",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-02-09 케닌 4-6 6-1 6-2, 에이스 20, 위너 43, 회복 기간 발언, 2025 중국 오픈 2회전 기권"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4573453/how-one-training-block-allowed-zheng-qinwen-to-rediscover-her-game-ahead-of-us-open-quarter-run",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-09-07 11승 13패, 121위, 토론토 예선, 신시내티 불참, IMG·리바, 가장 힘든 훈련 기간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4572496/zheng-saves-match-point-rallies-from-5-0-down-in-third-set-to-stun-keys-at-us-open",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "US오픈 3회전 키스 상대 1-6 7-6(3) 7-5, 0-5에서 매치 포인트 막음, 다음 상대 스비옹텍"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4590546/zheng-qinwen-makes-history-with-china-open-wta-1000-title",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-10-11 7-5 6-4, 54위 와일드카드, 2004 이후 첫 와일드카드 우승, 중국 여자 첫 우승, 여섯 번째 타이틀, 첫 WTA 1000, 발언 2건"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4591059/rankings-watch-zheng-returns-to-top-30-andreeva-makes-top-3-debut",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-10-12 54위→23위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4623261/wta-tour-2026-player-awards-rybakina-siniakova-townsend-kostyuk-zheng-chwalinska",
+          "checkedAt": "2026-12-16T21:10:00+09:00",
+          "claims": [
+            "2026-12-14 올해의 재기상"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T23:00:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch13-delta2-editorial-review.json",
+        "contentHash": "7b8d3cac5297126318eaf9382f437c5dcc73c0f4a1d3588d77735b7f44c43fa4"
       },
       "checks": [],
       "deployment": {
@@ -92788,7 +93628,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
