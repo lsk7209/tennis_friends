@@ -1,0 +1,564 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-19T22:10:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/adrian-mannarino, /players/alex-michelsen, /players/alexei-popyrin, /players/arthur-fils, /players/arthur-rinderknech (branch content/risky-batch-32, static pages rendering PlayerArticlePage with male.ts entries)",
+ "sourceAccess": "WebFetch로 직접 열람: 롤랑가로스 공식 선수 페이지 5개(13859 mannarino, 49300 michelsen, 36373 popyrin, 47762 fils, 29969 rinderknech), ATP 바이오 5개(me82, m0qi, p09z, f0f1, rc91), ATP 기사(만나리노-드레이퍼 소피아 2023, 오제알리아심-만나리노 몽펠리에 2026 결승, 상하이 2025 결과, 랑데르크네슈 상하이 반응, 필스-티아포 신시내티 2026, 루블레프-포피린 몬트리올 2024), US오픈 공식 기사(미첼슨-에체베리 2026). WebSearch(atptour.com)로 각 선수 바이오 갱신일 이후 결승 검색. 열지 못했거나 열지 않은 것: atptour.com 활동/타이틀 페이지(빈 템플릿), 결승 상대가 바이오에 없는 일부 결승 기사(애들레이드 2 2022, 미첼슨 뉴포트·윈스턴세일럼), 포피린 두바이 복식 결승 기사 본문.",
+ "items": [
+  {
+   "route": "/players/adrian-mannarino",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 17,
+    "sources": 13,
+    "usefulness": 16,
+    "depth": 12,
+    "language": 9,
+    "intent": 8,
+    "accessibility": 5
+   },
+   "total": 80,
+   "verdict": "FAIL",
+   "vetoes": [
+    "2026년 2월 8일 몽펠리에 결승(펠릭스 오제알리아심에게 3-6, 6-7(4) 패배, ATP 공식 기사)이 페이지 어디에도 없음 — 공식 기록에 있는 결승 누락",
+    "ATP 공식 바이오는 2019년 스헤르토겐보스 타이틀이 '7번째 결승', 2022년 윈스턴세일럼이 '11번째 결승'이라고 적어 준우승 결승이 최소 9회 이상 있으나, 페이지는 2017년 도쿄 결승 1건만 언급하고 '준우승 결승 목록은 싣지 않았다'고 밝힘 — 결승 누락"
+   ],
+   "strengths": [
+    "그랜드슬램 단식·복식 대회별 최고 성적 표가 롤랑가로스 공식 선수 페이지의 연도별 기록과 모두 일치합니다(단식 AO·윔블던·US오픈 4회전, RG 2회전 / 복식 AO 2016 4강 등).",
+    "ATP 투어 단식 타이틀 5개, 커리어 최고 17위(2024년 1월), 35세 최고령 톱20 첫 진입, 13년 연속 75위 이내 기록이 ATP 바이오와 일치합니다.",
+    "대표 경기 카드(2023 소피아 결승 7-6(6), 2-6, 6-3, 43승, 35세·21세)가 sourceUrl 기사와 정확히 일치합니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 5,
+     "location": "growthStory 결승 표·근거 자료 문단",
+     "reason": "2026 몽펠리에 결승 등 준우승 결승 전체가 빠져 있어 공식 기록과 불일치(거부권 사유).",
+     "fix": "ATP 공식 자료로 준우승 결승 전체(연도·대회·상대)를 찾아 표에 추가하고 2026 몽펠리에 결승(오제알리아심 6-3, 7-6(4))을 반드시 넣기."
+    },
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "oneLineSummary·recentForm",
+     "reason": "2026년 최고 성과인 몽펠리에 결승이 요약과 최근 성적에 빠져 독자가 현재 성적을 과소평가하게 됨.",
+     "fix": "recentForm 첫 줄에 2026년 2월 몽펠리에 결승을 추가."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory 2017 도쿄 항목",
+     "reason": "2017 도쿄 결승의 결과와 상대를 적지 않음(공식 자료 결과 미확인 상태).",
+     "fix": "ATP 공식 자료로 결승 결과·상대를 확인해 적기."
+    },
+    {
+     "dimension": "sources",
+     "points": 2,
+     "location": "근거 자료 문단",
+     "reason": "준우승 결승을 확인할 ATP 기사·대회 결과 페이지를 출처로 쓰지 않음.",
+     "fix": "ATP 결승 기사(몽펠리에 2026 등)를 출처로 추가."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 4,
+     "location": "growthStory",
+     "reason": "'결승 전체 목록은 싣지 않았다'는 편집 판단으로 선수 경력의 핵심 정보가 빠짐.",
+     "fix": "타이틀·준우승을 한 표로 통합."
+    },
+    {
+     "dimension": "depth",
+     "points": 3,
+     "location": "growthStory",
+     "reason": "통산 결승 수 대비 타이틀 5개라는 맥락(결승 전적)이 없어 경력 서술 깊이가 부족.",
+     "fix": "결승 전적(승-패)과 주요 준우승 상대를 서술."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "growthStory 근거 문단",
+     "reason": "'이 페이지는 타이틀만 정리했고…싣지 않았습니다'는 독자보다 편집자를 향한 문장.",
+     "fix": "문장을 삭제하고 실제 결승 목록으로 대체."
+    },
+    {
+     "dimension": "intent",
+     "points": 2,
+     "location": "whyNotable·recentForm",
+     "reason": "'만나리노의 커리어 전체'를 알고 싶은 독자 의도에 비해 결승 정보가 불완전.",
+     "fix": "준우승 결승을 포함해 경력 요약 완성."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-mannarino",
+     "url": "https://www.rolandgarros.com/en-us/players/13859-a.mannarino",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "키 1.8m, 38세, 왼손",
+      "최고 단식 17위·복식 73위, 단식 타이틀 5·복식 0",
+      "그랜드슬램 단식·복식 연도별 기록"
+     ]
+    },
+    {
+     "id": "atp-bio-mannarino",
+     "url": "https://www.atptour.com/en/players/adrian-mannarino/me82/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "타이틀 5개, 2019년 7번째 결승·2022년 11번째 결승",
+      "최고 17위 2024년 1월",
+      "2017 도쿄 결승, 발리·리오스·아버지 플로랑"
+     ]
+    },
+    {
+     "id": "atp-sofia-2023",
+     "url": "https://www.atptour.com/en/news/mannarino-draper-sofia-2023-final",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "소피아 결승 점수·43승·송가/푸유 이후 첫 시즌 3관왕"
+     ]
+    },
+    {
+     "id": "atp-montpellier-2026",
+     "url": "https://www.atptour.com/en/news/auger-aliassime-mannarino-montpellier-2026-final",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "2026년 2월 8일 몽펠리에 결승 준우승(페이지 누락)"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "2026 몽펠리에 결승(오제알리아심에게 3-6, 6-7(4) 패배)을 결승 표·recentForm에 추가",
+    "ATP 공식 자료로 준우승 결승 전체(바이오상 2019년 이전 6회, 2019~2022년 사이 3회 이상, 2017 도쿄 포함)를 연도·대회·상대와 함께 표에 추가",
+    "'타이틀만 정리했다'는 편집자 문장 삭제"
+   ]
+  },
+  {
+   "route": "/players/alex-michelsen",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 92,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "그랜드슬램 단식(AO 2025 4회전, RG 2026 3회전, 윔블던 1회전 3개 연도, US오픈 2026 8강)과 복식 표가 롤랑가로스 공식 페이지와 일치합니다.",
+    "단식 결승 3회(2023·2024 뉴포트, 2024 윈스턴세일럼)와 복식 결승 2회(2024 신시내티·2025 상하이)가 ATP 바이오와 일치하고, 2026년 ATP 뉴스 검색에서 추가 결승을 찾지 못했습니다.",
+    "대표 경기 카드(US오픈 4회전 7-6, 6-4, 6-4, 27번 시드 에체베리, 첫 8강)가 sourceUrl의 US오픈 공식 기사와 일치합니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory 결승 표",
+     "reason": "2024 뉴포트 '패배'·윈스턴세일럼 결과는 바이오에 결과가 적혀 있지 않아 RG 페이지 타이틀 0개로만 간접 확인됨.",
+     "fix": "결승 상대와 결과를 ATP 결승 기사로 확인해 적기."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "결승 표",
+     "reason": "결승 표가 결과를 명시하지 않는 ATP 바이오 하나에만 기대고 결승 기사 링크가 없음.",
+     "fix": "각 결승의 ATP 기사 링크 추가."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "growthStory 결승 표",
+     "reason": "결승 상대 이름이 없어 표만으로 경기 정보를 알기 어려움.",
+     "fix": "상대 선수 열 추가."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "playStyle",
+     "reason": "기술 설명이 본인 응답과 한 기사 인용에 한정됨.",
+     "fix": "공식 경기 통계(서브·리턴 지표) 한두 개 추가."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "growthStory 근거 문단",
+     "reason": "'복식 결승 파트너는…성만 표기했습니다'처럼 편집 사정을 설명하는 문장.",
+     "fix": "파트너 전체 이름(매켄지 맥도널드, 안드레 예란손)을 확인해 표기하고 문장 삭제."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "2026년 브리즈번 4강 등 시즌 주요 성적이 빠짐.",
+     "fix": "2026년 브리즈번 4강(메드베데프에게 패배)을 추가."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-michelsen",
+     "url": "https://www.rolandgarros.com/en-us/players/49300-a.michelsen",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "키 1.93m, 오른손",
+      "최고 단식 30위·복식 67위, 타이틀 0",
+      "그랜드슬램 단식·복식 연도별 기록"
+     ]
+    },
+    {
+     "id": "atp-bio-michelsen",
+     "url": "https://www.atptour.com/en/players/alex-michelsen/m0qi/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "단식 결승 3회·복식 결승 2회",
+      "최고 30위 2025년 7월",
+      "프리츠 이후 최연소 미국인 결승, 3세 시작, 첫 톱50 2024년 8월, 드 미노 상대 첫 톱10 승리, 몽피스·백핸드·하드·윔블던, 2022 윔블던 주니어 복식"
+     ]
+    },
+    {
+     "id": "usopen-michelsen-2026",
+     "url": "https://www.usopen.org/amp/en_US/news/articles/2026-09-06/alex_michelsen_vs_tomas_martin_etcheverry_at_the_2026_us_open.html",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "US오픈 4회전 7-6, 6-4, 6-4, 27번 시드, 첫 그랜드슬램 8강"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/alexei-popyrin",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 92,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "그랜드슬램 단식(AO 3회전 2019·2020·2023, RG 2025 4회전, 윔블던 2024 3회전, US오픈 2024 4회전)과 복식 표가 롤랑가로스 공식 페이지와 모두 일치합니다.",
+    "단식 타이틀 3개·복식 타이틀 1개가 롤랑가로스 공식 페이지 타이틀 수와 일치하고, 최고 19위(2025년 8월)와 몬트리올 매치 포인트 3개 세이브가 ATP 바이오와 일치합니다.",
+    "대표 경기 카드(몬트리올 결승 6-2, 6-4, 62위 출전, 휴잇 이후 첫 호주인 마스터스 1000 챔피언)가 sourceUrl 기사와 일치합니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory 타이틀 표",
+     "reason": "준우승 결승이 없다는 점은 ATP 바이오·뉴스 검색으로만 간접 확인돼 결승 전체 목록을 공식 결과 페이지로 확정하지 못함.",
+     "fix": "ATP 공식 결과로 준우승 결승 유무를 확인해 '준우승 결승 없음'을 명시하거나 추가."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "타이틀 표",
+     "reason": "2025 두바이 복식 타이틀의 파트너(밤브리)는 결승 기사에 의존하며 독자용 근거 문단에 바이오 날짜 외 다른 확인 시점이 없음.",
+     "fix": "표 캡션에 확인 날짜와 기사 링크를 명시."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "growthStory 타이틀 표",
+     "reason": "표에 결승 상대가 일부(싱가포르)만 빠져 있음.",
+     "fix": "싱가포르 결승 상대를 공식 자료로 확인해 추가."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "playStyle",
+     "reason": "기술 설명이 본인 응답과 몬트리올 한 대회 기록에 한정됨.",
+     "fix": "공식 경기 통계 한두 개 추가."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable",
+     "reason": "'21년 만의 호주인 마스터스 1000 챔피언' 등 한 문장에 여러 정보를 몰아 가독성이 떨어짐.",
+     "fix": "문장을 나눠 쓰기."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "2026년 순위 흐름(100위권 하락)이 한 줄로만 나와 현재 위치 파악이 어려움.",
+     "fix": "공식 기사 기준 시점과 순위를 한 문장으로 정리."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-popyrin",
+     "url": "https://www.rolandgarros.com/en-us/players/36373-a.popyrin",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "키 1.95m, 오른손",
+      "최고 단식 19위·복식 118위, 타이틀 단식 3·복식 1",
+      "그랜드슬램 단식·복식 연도별 기록"
+     ]
+    },
+    {
+     "id": "atp-bio-popyrin",
+     "url": "https://www.atptour.com/en/players/alexei-popyrin/p09z/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "싱가포르·우마그(바브링카)·몬트리올 타이틀",
+      "최고 19위 2025년 8월",
+      "조코비치 상대 최대 승리, 2019 예선 10회 통과, 5세 시작, 주니어 2위, 디미트로프전 매치 포인트 3개"
+     ]
+    },
+    {
+     "id": "atp-montreal-2024",
+     "url": "https://www.atptour.com/en/news/rublev-popyrin-montreal-final-2024",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "결승 6-2, 6-4, 2024년 8월 13일 기사, 휴잇 이후, 톱20 5승, 62위 출전"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/arthur-fils",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 19,
+    "sources": 14,
+    "usefulness": 17,
+    "depth": 12,
+    "language": 8,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 84,
+   "verdict": "FAIL",
+   "vetoes": [
+    "그랜드슬램 복식 기록 누락: 롤랑가로스 공식 선수 페이지는 복식 2023 롤랑가로스 1회전, 2023 윔블던 2회전, 2023·2024 US오픈 1회전을 표시하지만 페이지에 복식 최고 성적이 전혀 없음"
+   ],
+   "strengths": [
+    "그랜드슬램 단식 최고 성적(AO·RG 2025 3회전, 윔블던 2024 4회전, US오픈 2023·2024 2회전)이 롤랑가로스 공식 페이지와 일치합니다.",
+    "단식 타이틀 5개(리옹·함부르크·도쿄·바르셀로나·신시내티)와 준우승 결승(2023 안트베르펜, 2026 도하)이 ATP 바이오·기사와 일치하며, 'Doha 결승이 16개월 만의 결승'이라는 ATP 영상 제목과 브뤼셀이 시즌 6번째 4강이라는 기사로 2026년 추가 결승이 없음을 교차 확인했습니다.",
+    "대표 경기 카드(신시내티 결승 6-3, 1-6, 6-0, 다섯 번째 투어 타이틀, 커리어 최고 11위 예상)가 sourceUrl 기사와 일치합니다.",
+    "최고 순위를 롤랑가로스 페이지 6위와 ATP 기사 7위로 나눠 시점 차이를 투명하게 밝혔습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 4,
+     "location": "growthStory 그랜드슬램 표",
+     "reason": "그랜드슬램 복식 기록(RG 2023 1회전, 윔블던 2023 2회전, US오픈 2023·2024 1회전)이 페이지에 없음(거부권 사유).",
+     "fix": "'그랜드슬램 복식 최고 성적' 표를 추가: 롤랑가로스 1회전(2023), 윔블던 2회전(2023), US오픈 1회전(2023, 2024), 호주오픈 출전 기록 없음."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "whyNotable 순위",
+     "reason": "커리어 최고 6위의 달성 시점을 적지 않아 ATP 바이오(최고 7위, 2026년 11월)와 차이가 설명되지 않음.",
+     "fix": "ATP 공식 랭킹으로 6위 도달 날짜를 확인해 적거나 확인된 7위(2026년 11월)로 통일."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory 2021년 행",
+     "reason": "주니어 결승 패배 상대 표기 '반 아쉬'는 바이오 'Van Assche'와 맞지만 국적·풀네임이 없어 다른 선수와 혼동 소지.",
+     "fix": "'뤼카 반 아쉬(Luca Van Assche)'로 풀네임 표기."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "근거 자료 문단",
+     "reason": "그랜드슬램 복식 기록을 담은 롤랑가로스 페이지를 근거로 들면서 복식 내용은 반영하지 않음.",
+     "fix": "복식 표 추가 시 같은 출처 명시."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 3,
+     "location": "growthStory",
+     "reason": "복식 그랜드슬램 기록이 빠져 다른 선수 페이지와 정보 구성이 다름.",
+     "fix": "다른 선수와 같은 단식·복식 두 표 구성으로 맞추기."
+    },
+    {
+     "dimension": "depth",
+     "points": 3,
+     "location": "growthStory",
+     "reason": "주요 기록 표가 연도별 요약이라 결승 상대·점수가 일부(도하 점수)만 있음.",
+     "fix": "결승 표를 따로 만들어 연도·대회·상대·점수 기재."
+    },
+    {
+     "dimension": "language",
+     "points": 2,
+     "location": "name 필드·본문 전체",
+     "reason": "같은 이름 Arthur를 랑데르크네슈 페이지는 '아르튀르', 이 페이지는 '아서'로 적고, 사이트 다른 데이터(male.ts 2024 리오 오픈 카드)는 '아르튀르 필스'를 씀 — 프랑스 선수 표기 불일치.",
+     "fix": "프랑스어 표기 원칙에 맞춰 '아르튀르 필스'로 통일(SEO 별칭은 유지)."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "2026년 롤랑가로스·호주오픈 불참 사유가 없어 독자 궁금증이 남음.",
+     "fix": "공식 기사로 확인되는 경우에만 사유를 짧게 추가, 없으면 '공식 자료에 사유 없음'으로 명시."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-fils",
+     "url": "https://www.rolandgarros.com/en-us/players/47762-a.fils",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "2004년 6월 12일 봉두플 출생, 1.85m, 오른손",
+      "최고 단식 6위·복식 185위, 단식 타이틀 5·복식 0",
+      "그랜드슬램 단식·복식 연도별 기록(복식 누락 확인)"
+     ]
+    },
+    {
+     "id": "atp-bio-fils",
+     "url": "https://www.atptour.com/en/players/arthur-fils/f0f1/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "리옹·함부르크·도쿄·신시내티 타이틀, 넥스트 젠 결승",
+      "2016 몽피스 이후 첫 프랑스인 ATP 파이널스 진출",
+      "최고 7위 2026년 11월, 5세 시작, 페더러 우상"
+     ]
+    },
+    {
+     "id": "atp-cincinnati-2026",
+     "url": "https://www.atptour.com/en/news/fils-tiafoe-cincinnati-2026-final",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "결승 6-3, 1-6, 6-0, 2026년 8월 23일, 다섯 번째 타이틀, 첫 마스터스 1000, 2014 송가 이후, 커리어 최고 11위 예상"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "'그랜드슬램 복식 최고 성적' 표 추가: 롤랑가로스 1회전(2023), 윔블던 2회전(2023), US오픈 1회전(2023, 2024) — 롤랑가로스 공식 선수 페이지 기준",
+    "커리어 최고 순위를 날짜와 함께 확정(6위 도달일 확인 또는 ATP 바이오의 7위·2026년 11월로 통일)",
+    "Arthur 한글 표기를 사이트 전체에서 하나로 통일(권장: 아르튀르 필스)"
+   ]
+  },
+  {
+   "route": "/players/arthur-rinderknech",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 92,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "그랜드슬램 단식(AO 2022 2회전, RG 2023·2024·2026 2회전, 윔블던 2025·2026 3회전, US오픈 2025 4회전)과 복식(AO 2023 8강, RG 2025 3회전, 윔블던 1회전 3개 연도, US오픈 2021·2023 2회전) 표가 롤랑가로스 공식 페이지와 모두 일치합니다.",
+    "투어 단식 결승 2회(애들레이드 2, 2025 상하이)와 챌린저 타이틀 6개, 복식 결승(2026 인디언웰스)이 ATP 바이오·기사와 일치하며 최고 24위(2026년 5월)도 바이오·RG와 일치합니다.",
+    "대표 경기 카드의 상하이 결승 점수(6-4, 3-6, 3-6)·날짜·사촌 관계가 sourceUrl 결과 페이지와 일치합니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory 결승 표 2022년 행",
+     "reason": "애들레이드 2 결승 연도(2022)는 ATP 바이오에 연도가 없어, ATP 검색 결과(코키나키스 2022 애들레이드 우승 기사 제목)로만 간접 확인됨.",
+     "fix": "애들레이드 2 2022 결승 기사(상대 코키나키스)를 열어 확인하고 링크와 상대 이름을 추가."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "signatureMatch",
+     "reason": "'26계단 올라 당시 최고 28위'는 sourceUrl(상하이 결과 페이지)에 없고 ATP 반응 기사(2025년 10월 12일)에만 있음.",
+     "fix": "이 문장의 출처를 반응 기사로 표기하거나 sourceUrl 범위 밖 내용을 카드에서 빼기."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "growthStory 결승 표",
+     "reason": "챌린저 타이틀과 투어 결승이 한 표에 섞여 투어 기록만 찾는 독자에게 혼동.",
+     "fix": "투어 결승과 챌린저 타이틀을 별도 표로 분리."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "playStyle",
+     "reason": "기술 설명이 본인 응답과 매치 포인트 기록에 한정됨.",
+     "fix": "공식 경기 통계 한두 개 추가."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "name 필드",
+     "reason": "Arthur를 '아르튀르'로 적어 같은 배치의 아서 필스 페이지와 표기가 다름.",
+     "fix": "사이트 전체 Arthur 표기 통일."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "'그 전까지 프랑스 남자 1위였다는 뜻입니다'는 기사 문장에서 추론한 해석.",
+     "fix": "기사 원문 범위만 적고 추론 문장 삭제."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-rinderknech",
+     "url": "https://www.rolandgarros.com/en-us/players/29969-a.rinderknech",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "키 1.95m, 오른손",
+      "최고 단식 24위·복식 95위, 타이틀 0/0",
+      "그랜드슬램 단식·복식 연도별 기록"
+     ]
+    },
+    {
+     "id": "atp-bio-rinderknech",
+     "url": "https://www.atptour.com/en/players/arthur-rinderknech/rc91/bio",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "애들레이드 2·상하이 결승, 챌린저 6개",
+      "최고 24위 2026년 5월",
+      "아홉 번째 프랑스인 M1000 결승, 텍사스 A&M, 매치 포인트 세이브, 셸턴·즈베레프 승리, 부모"
+     ]
+    },
+    {
+     "id": "atp-shanghai-2025-results",
+     "url": "https://www.atptour.com/en/news/shanghai-2025-results",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "상하이 결승 바슈로 승 4-6, 6-3, 6-3(랑데르크네슈 기준 6-4, 3-6, 3-6), 2025년 10월 12일, 사촌"
+     ]
+    },
+    {
+     "id": "atp-shanghai-reaction",
+     "url": "https://www.atptour.com/en/news/rinderknech-shanghai-2025-final-reaction",
+     "official": true,
+     "checkedAt": "2026-12-19T22:10:00+09:00",
+     "claims": [
+      "26계단 상승·커리어 최고 28위 예상, 'stopping tennis' 인용"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  }
+ ]
+}

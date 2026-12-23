@@ -8,7 +8,6 @@ import PersonSchema from "@/components/seo/PersonSchema";
 import { PLAYERS_DB } from "@/data/players";
 import { getSiteUrl } from "@/lib/site";
 import { Crown, Target, Zap, Star, BookOpen, ExternalLink } from "lucide-react";
-import Link from "next/link";
 
 interface Props {
   slug: string;
@@ -104,7 +103,6 @@ export default function PlayerArticlePage({ slug }: Props) {
     { id: "references", text: "외부 참고 자료", depth: 2 },
   ];
 
-  const wikiSlug = player.nameEn.replace(/ /g, "_");
   const atpWtaUrl =
     player.gender === "male"
       ? `https://www.atptour.com/en/players/overview`
@@ -376,41 +374,18 @@ export default function PlayerArticlePage({ slug }: Props) {
                   </li>
                 ))
               ) : (
-                <>
-                  <li>
-                    <Link
-                      href={`https://en.wikipedia.org/wiki/${wikiSlug}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-blue-600 dark:text-blue-400 hover:underline font-medium"
-                    >
-                      <ExternalLink className="w-4 h-4" />
-                      Wikipedia — {player.nameEn}
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href={atpWtaUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-blue-600 dark:text-blue-400 hover:underline font-medium"
-                    >
-                      <ExternalLink className="w-4 h-4" />
-                      {tour} Tour 공식 사이트
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href={`https://ko.wikipedia.org/wiki/${encodeURIComponent(player.name)}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-blue-600 dark:text-blue-400 hover:underline font-medium"
-                    >
-                      <ExternalLink className="w-4 h-4" />
-                      한국어 위키백과 — {player.name}
-                    </Link>
-                  </li>
-                </>
+                <li>
+                  <a
+                    href={atpWtaUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-blue-600 dark:text-blue-400 hover:underline font-medium"
+                  >
+                    <ExternalLink className="w-4 h-4" aria-hidden="true" />
+                    {tour} 공식 사이트 (최신 순위·결과 확인용)
+                    <span className="sr-only"> (새 창에서 열림)</span>
+                  </a>
+                </li>
               )}
             </ul>
 
