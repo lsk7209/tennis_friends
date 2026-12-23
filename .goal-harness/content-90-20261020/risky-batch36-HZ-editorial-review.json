@@ -1,0 +1,108 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-21T03:17:33+09:00",
+  "reviewStage": "renderer-change-refresh",
+  "scope": "/players/hubert-hurkacz after PlayerArticlePage fallback-reference change",
+  "sourceAccess": "저장소(읽기만, 브랜치 content/risky-batch-36, HEAD c3ae427): git log 7ff15e8..HEAD를 네 파일(src/app/players/hubert-hurkacz/page.tsx, src/components/players/PlayerArticlePage.tsx, src/data/players/male.ts, src/lib/player-search-seo.ts)과 [slug]/page.tsx·index.ts에 대해 확인했습니다. PlayerArticlePage.tsx를 바꾼 커밋은 5617bea 하나이고, git diff 7ff15e8..HEAD도 이 컴포넌트의 폴백 분기(위키백과 2개·투어 링크 → 투어 공식 사이트 링크 1개, wikiSlug·next/link import 삭제)뿐입니다. hubert-hurkacz/page.tsx는 두 리비전의 sha256이 같습니다(c347973…). male.ts의 'hubert-hurkacz' 객체(695행부터 20줄)는 두 리비전 sha256이 같고(a1b4c24…), player-search-seo.ts의 hubert-hurkacz 항목 7줄도 같습니다(f45e403…). male.ts·player-search-seo.ts의 다른 커밋은 다른 선수 항목만 바꿨습니다. 7ff15e8 이후의 이전 갱신 승인 커밋은 74efc14(2026-12-16, 점수 93 유지)입니다. 컴포넌트 31~54행 OFFICIAL_REFERENCES에 'hubert-hurkacz' 항목(ATP·호주오픈·마이애미·윔블던 PDF·상하이 5개)이 있고 65행 officialReferences가 참이므로 361행 삼항식에서 바뀐 폴백(else) 분기는 이 페이지에서 렌더되지 않습니다. 남은 <Link> 사용처는 없어 import 삭제로 깨지는 곳도 없습니다. 이전 증거 .goal-harness/content-90-20261020/player-renderer-refresh-hurkacz-editorial-review.json과 원장 항목을 읽었습니다. 웹(2026-12-21 KST WebFetch): 롤랑가로스 공식 선수 페이지(최고 6위, ATP 단식 30위, 단식 타이틀 8개, 1.95m, 브로츠와프, 오른손, 은퇴 표시 없음)와 호주오픈 공식 프로필('Updated 09/12/2026', 30위, 최고 6위, 타이틀 8개, 2026 YTD 28-22, 196cm, 은퇴 언급 없음)을 다시 열었습니다. 과제에 적힌 ATP URL(/h9df/)은 페이지가 쓰는 ATP ID(hb71)와 달라 열지 않았고, 이전 패스에서 ATP 프로필은 빈 템플릿으로만 열렸기에 그랜드슬램 공식 프로필 두 곳으로 대신 확인했습니다. 대회 결과 기사들은 데이터가 같아 다시 열지 않고 이전 증거를 이어받았습니다.",
+  "items": [
+    {
+      "route": "/players/hubert-hurkacz",
+      "contentHash": "29bbca8499362533e3a48358453c27251dd6dd4e7a80c356d533299d2499d204",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "7ff15e8 이후 이 페이지에 영향을 주는 변경은 PlayerArticlePage.tsx의 5617bea 하나뿐이고, 바뀐 것은 자체 참고 자료가 없는 페이지의 폴백 분기입니다. 후르카츠는 OFFICIAL_REFERENCES에 자체 항목 5개가 있어 그 분기를 타지 않으므로 화면 출력은 승인 때와 같습니다.",
+        "선수 객체(male.ts)·검색 SEO 항목·전용 라우트 파일이 승인 리비전과 바이트 단위로 같습니다.",
+        "2026-12-21 기준으로 롤랑가로스·호주오픈 공식 프로필 모두 최고 6위, 현재 30위를 표시해 본문의 '최고 순위 6위', '2026년 12월 9일 갱신 기준 30위'가 여전히 맞습니다. 두 프로필의 단식 타이틀 8개는 본문의 '2023 상하이 이후 타이틀은 2024 에스토릴 하나'와도 모순되지 않습니다. 본문은 통산 타이틀 수를 적지 않고 '현재 보유 타이틀 수가 아니라 세 대회의 성적'이라고 범위를 밝힙니다.",
+        "키 표기 차이(196cm·1.95m)를 출처별로 밝힌 문장이 오늘 다시 연 두 프로필과 그대로 일치합니다.",
+        "참고 자료 링크에 새 창 안내(sr-only)와 aria-hidden 아이콘이 유지됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "recentForm '2023년 상하이 우승 이후', signatureMatch.date",
+          "reason": "무릎 부상의 시작이 2024 윔블던 필스전 반월판 파열이라는 ATP 2025-07-03 기사 내용이 빠져 있고, signatureMatch 날짜가 '2023년 결승'으로만 적혀 있습니다. 데이터가 승인 때와 같아 이전 감점을 이어받았습니다.",
+          "fix": "2024 윔블던 부상 시점을 명시하고 signatureMatch 날짜를 공식 자료로 확인한 정확한 날짜로 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료 목록 ATP 링크·player-search-seo.ts 별칭",
+          "reason": "ATP 공식 프로필이 본문 근거로 확인되지 않는 상태(빈 템플릿)이고, 별칭 'Hubi'는 여전히 근거가 없습니다. 데이터가 같아 이어받았습니다.",
+          "fix": "별칭 'Hubi'를 공식 자료로 확인하거나 삭제하고, ATP 링크는 '최신 확인용' 라벨을 유지하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle·fanAppeal",
+          "reason": "관찰 노트가 두 장면에 한정돼 다른 경기에 적용할 기준이 적습니다. 데이터가 같아 이어받았습니다.",
+          "fix": "서브 게임·리턴 게임 공통 기록 항목을 1~2개 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory 표·recentForm",
+          "reason": "세 대회와 한 문단의 최근 흐름만 다뤄 2022 할레 등 다른 타이틀과 2024~2025년 이탈·복귀 과정이 얕습니다. 데이터가 같아 이어받았습니다.",
+          "fix": "공식 자료로 확인되는 대표 타이틀 1~2개와 이탈·복귀 시점을 날짜와 함께 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "PlayerArticlePage.tsx 81·269행 H2 '{name}은 어떻게 여기까지 왔을까?'",
+          "reason": "받침 없는 이름 뒤에 '은'이 붙어 '후베르트 후르카츠은'으로 렌더됩니다. 5617bea는 이 부분을 바꾸지 않았습니다(행 번호만 한 줄씩 당겨짐).",
+          "fix": "받침 판별 조사 함수를 쓰거나 조사 없는 제목으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "player-search-seo.ts description·focus",
+          "reason": "'2024년 이후 부상과 복귀 흐름을 날짜와 함께 정리'라고 약속하지만 본문은 한 문단에 그칩니다. 데이터가 같아 이어받았습니다.",
+          "fix": "본문을 보강하거나 설명 문구를 실제 범위로 좁히세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-profile",
+          "url": "https://www.rolandgarros.com/en-us/players/31976-h.hurkacz",
+          "official": true,
+          "checkedAt": "2026-12-21T03:18:00+09:00",
+          "claims": [
+            "최고 단식 순위 6위",
+            "ATP 단식 30위",
+            "단식 타이틀 8개",
+            "1.95m, 폴란드 브로츠와프, 오른손",
+            "은퇴·비활동 표시 없음"
+          ]
+        },
+        {
+          "id": "ao-profile",
+          "url": "https://ausopen.com/players/poland/hubert-hurkacz",
+          "official": true,
+          "checkedAt": "2026-12-21T03:18:00+09:00",
+          "claims": [
+            "Updated 09/12/2026(멜버른)",
+            "현재 30위, 최고 6위",
+            "단식 타이틀 8개",
+            "2026 YTD 28-22",
+            "196cm, 브로츠와프, 오른손",
+            "은퇴 언급 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-21T03:17:33+09:00",
+  "postReviewEdits": []
+}
