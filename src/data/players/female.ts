@@ -2138,69 +2138,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "코트 위의 에너자이저. 끈질긴 수비와 지치지 않는 체력으로 상대를 지치게 만들며, 항상 미소를 잃지 않는 스포츠맨십으로 사랑받습니다.",
-    detailedProfile: {
-      oneLineSummary:
-        '결코 포기하지 않는 체코의 "스마일 에너자이저", 수비 테니스의 진수.',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">😊 "WTA 스포츠맨십 상의 단골"</div>
-                    <p>동료 선수들이 뽑은 '가장 매너 좋은 선수'(Karen Krantzcke Sportsmanship Award) 상을 수상할 정도로 인성이 훌륭합니다. 경기 중에도 미소를 잃지 않으며, 심판 판정에도 정중하게 대응하는 모습이 귀감이 됩니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"끈질긴 수비형 카운터 펀처"</strong></p>
-                <p>어떤 공이든 다 받아넘깁니다. 상대가 "이제 끝났다"고 생각한 순간에 공이 다시 넘어옵니다. 긴 랠리를 유도하여 상대의 체력과 멘탈을 무너뜨립니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>체력:</strong> 마라토너급 체력을 자랑합니다. 3시간 경기도 거뜬합니다.</li>
-                    <li><strong>백핸드:</strong> 매우 안정적이고 플랫하게 깔립니다.</li>
-                    <li><strong>전략:</strong> 상대의 힘을 이용하는 능력이 탁월하며, 실수 유발이 주특기입니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "수비 (Defense)", score: 10, description: "통곡의 벽." },
-        { name: "체력 (Stamina)", score: 10, description: "무한 동력." },
-        { name: "매너 (Manner)", score: 10, description: "천사표." },
-        {
-          name: "파워 (Power)",
-          score: 5,
-          description: "스스로 끝내는 힘 부족.",
-        },
-        { name: "서브 (Serve)", score: 6, description: "약한 편." },
-        { name: "멘탈 (Mental)", score: 9, description: "긍정의 힘." },
-      ],
-      growthStory: `
-                <p>체코 프라하 출신입니다. 10대 때 미국 플로리다의 볼리티에리 아카데미에서 2년간 훈련했습니다. 2014 US 오픈 주니어 우승자 출신이며, 성인 무대에서는 2022년 윔블던 8강에 오르며 잠재력을 터뜨렸습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2022 윔블던 16강 vs 카롤린 가르시아",
-        date: "2022. 07. 03",
-        description:
-          "최고의 수비력을 보여준 경기. 당시 8연승 중이던 가르시아의 맹공을 온몸으로 막아내며 2-0 승리를 거뒀습니다. 잔디 코트에서도 수비 테니스가 통할 수 있음을 보여주었습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🥤 "물병 세레머니"</div>
-                    <p>경기 중 휴식 시간마다 꼼꼼하게 메모를 확인하고, 거대한 물병을 항상 지니고 다녀 팬들에게 소소한 재미를 줍니다. 특유의 밝은 에너지가 매력 포인트입니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"꾸준한 중상위권"</strong></p>
-                <p>Top 30~40위권을 꾸준히 유지하고 있습니다. 폭발적인 한 방은 없지만, 누구를 만나도 쉽게 지지 않는 까다로운 상대로 자리 잡았습니다.</p>
-            `,
-      faq: [
-        {
-          question: "부즈코바가 영어를 잘하는 이유는?",
-          answer:
-            "어린 시절 미국 플로리다에서 유학 생활을 하여 원어민 수준의 영어를 구사합니다. 스페인어도 유창합니다.",
-        },
-        {
-          question: "그녀의 전공은?",
-          answer:
-            "인디애나 대학교 이스트(Indiana University East)에서 경영학 학위를 취득한 주경야독형 선수입니다.",
-        },
-      ],
-    },
+      "마리 부즈코바는 1998년 7월 21일 프라하에서 태어난 체코의 WTA 선수입니다. WTA 공식 프로필 기준 투어 단식 타이틀 4개(2022·2025 프라하, 2026 보고타·노팅엄)와 복식 타이틀 7개를 가지고 있고, 그랜드슬램 단식 최고 성적은 2022년 윔블던 8강, 커리어 최고 단식 순위는 21위(2026년 7월)입니다.",
+    detailedProfile: {"oneLineSummary":"WTA 투어 단식 4승·복식 7승, 2022 윔블던 8강을 기록한 체코 프라하 출신 마리 부즈코바.","whyNotable":"<p>마리 부즈코바(Marie Bouzkova)는 체코의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/320983/marie-bouzkova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1998년 7월 21일 프라하에서 태어났고, 키는 1.80m, 오른손잡이입니다.</p><p>공식 자료로 확인한 핵심 기록은 다음과 같습니다.</p><ul><li>WTA 투어 단식 결승 10번에서 4번 우승했습니다(2022·2025 프라하, 2026 보고타, 2026 노팅엄). <a href=\"https://www.wtatennis.com/news/4523377/bouzkova-beats-navarro-to-win-nottingham-title-first-on-grass\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 노팅엄 결승 기사</a>는 2026년 노팅엄 우승 뒤 투어 단식 결승 전적을 4승 6패로 적었습니다.</li><li>WTA 투어 복식 타이틀은 7개이며, 2026년 신시내티(WTA 1000)에서 린다 노스코바와 함께 우승했습니다.</li><li>그랜드슬램 단식 최고 성적은 2022년 윔블던 8강입니다.</li><li>주니어 시절인 2014년 US오픈 여자 주니어 단식에서 우승했습니다.</li><li>커리어 최고 단식 순위는 21위입니다. <a href=\"https://wtafiles.wtatennis.com/pdf/matchnotes/2026/1082_Preview.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 프라하 대회 프리뷰 노트</a>(2026년 7월 대회)는 그 전주에 21위로 최고 순위를 새로 썼다고 적었습니다.</li></ul><p>WTA 공식 프로필(2026년 12월 확인)은 2026년을 24위로 마쳐 처음으로 연말 톱25에 들었다고 적었습니다. 이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>WTA나 그랜드슬램 공식 기사에서 부즈코바의 기술을 자세히 분석한 글은 찾지 못했습니다. 그래서 이 페이지는 능력치나 “어떤 유형의 선수”라는 단정을 적지 않고, 공식 기록에 드러난 특징만 옮깁니다.</p><ul><li>결승에서 긴 경기가 많았습니다. <a href=\"https://www.wtatennis.com/news/4324476/bouzkova-becomes-first-two-time-champion-in-prague\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2025 프라하 결승 기사</a>는 그가 그때까지 결승 다섯 번을 3세트 끝에 졌고, 2025년 프라하가 우승이 걸린 3세트를 처음 이긴 경기라고 적었습니다.</li><li><a href=\"https://www.wtatennis.com/news/4523377/bouzkova-beats-navarro-to-win-nottingham-title-first-on-grass\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 노팅엄 결승 기사</a>에 따르면 2026년 노팅엄 결승은 2시간 57분으로 그해 투어 최장 경기였고, 직전 기록(2시간 50분)도 그가 우승한 보고타에서 나왔습니다.</li><li>단식만큼 복식 성적도 꾸준합니다. 롤랑가로스 공식 페이지 기준 복식 최고 순위는 15위이고, 2023년 윔블던 복식 4강에 올랐습니다.</li></ul><h3>경기를 볼 때 확인할 질문(편집부 정리)</h3><ul><li>3세트에 들어가면 랠리 길이와 범실 수가 달라지는가?</li><li>세트를 먼저 내준 뒤 다음 세트 첫 서비스 게임을 어떻게 지키는가?</li><li>복식에서 쓰는 위치 선정이 단식 리턴 위치에도 보이는가?</li></ul>","growthStory":"<p>WTA 공식 프로필의 연도별 기록을 간추렸습니다. 2013년 카토비체 예선으로 프로 무대에 데뷔했고, 2014년 US오픈 주니어 단식에서 우승했습니다. 2019년 토론토 대회에 예선을 거쳐 4강에 오르며 처음 톱100에 들었고, 2022년 프라하에서 첫 투어 단식 타이틀을 땄습니다.</p><h3>WTA 투어 단식 결승</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"부즈코바 WTA 투어 단식 결승\" tabindex=\"0\"><table><caption>마리 부즈코바 WTA 투어 단식 결승 10번(4승 6패, WTA 공식 프로필 기준)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과·상대</th></tr></thead><tbody><tr><th scope=\"row\">2020</th><td>몬테레이</td><td>결승 패, 스비톨리나(Svitolina)</td></tr><tr><th scope=\"row\">2021</th><td>필립아일랜드 트로피</td><td>결승 패, 카사트키나(Kasatkina)</td></tr><tr><th scope=\"row\">2022</th><td>프라하</td><td>우승, 포타포바(Potapova)</td></tr><tr><th scope=\"row\">2022</th><td>과달라하라(WTA 250)</td><td>결승 패, 스티븐스(Stephens)</td></tr><tr><th scope=\"row\">2023</th><td>난창</td><td>결승 패, 시니아코바(Siniakova)</td></tr><tr><th scope=\"row\">2024</th><td>보고타</td><td>결승 패, 오소리오(Osorio)</td></tr><tr><th scope=\"row\">2024</th><td>워싱턴 DC</td><td>결승 패, 바도사(Badosa)</td></tr><tr><th scope=\"row\">2025</th><td>프라하</td><td>우승, 린다 노스코바(Linda Noskova)에게 2-6, 6-1, 6-3(7월 26일)</td></tr><tr><th scope=\"row\">2026</th><td>보고타(클레이)</td><td>우승, 우드바르디(Udvardy)</td></tr><tr><th scope=\"row\">2026</th><td>노팅엄(잔디)</td><td>우승, 에마 나바로(Emma Navarro)에게 7-6(5), 4-6, 6-2(6월 21일)</td></tr></tbody></table></div><p>두 경기 외에는 공식 프로필에 점수가 없어 결과와 상대만 적었습니다. 2019년에는 과달라하라 WTA 125 대회 결승에도 올랐습니다(WTA 프로필).</p><h3>WTA 투어 복식 결승</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"부즈코바 WTA 투어 복식 결승\" tabindex=\"0\"><table><caption>마리 부즈코바 WTA 투어 복식 결승 10번(7승 3패, WTA 공식 프로필 기준)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과·파트너</th></tr></thead><tbody><tr><th scope=\"row\">2020</th><td>렉싱턴</td><td>결승 패, 파트너 타이히만(Teichmann), 상대 카터·스테파니(Carter/Stefani)</td></tr><tr><th scope=\"row\">2021</th><td>찰스턴</td><td>결승 패, 파트너 흐라데츠카(Hradecka), 상대 멜리차르·슈르스(Melichar/Schuurs)</td></tr><tr><th scope=\"row\">2021</th><td>프라하</td><td>우승, 파트너 흐라데츠카</td></tr><tr><th scope=\"row\">2021</th><td>버밍엄</td><td>우승, 파트너 흐라데츠카</td></tr><tr><th scope=\"row\">2022</th><td>이스탄불</td><td>우승, 파트너 소리베스 토르모(Sorribes Tormo)</td></tr><tr><th scope=\"row\">2023</th><td>베이징</td><td>우승, 파트너 소리베스 토르모</td></tr><tr><th scope=\"row\">2023</th><td>서울</td><td>우승, 파트너 매턱샌즈(Mattek-Sands)</td></tr><tr><th scope=\"row\">2024</th><td>오클랜드</td><td>결승 패, 파트너 매턱샌즈</td></tr><tr><th scope=\"row\">2025</th><td>이스트본</td><td>우승, 파트너 다닐리나(Danilina)</td></tr><tr><th scope=\"row\">2026</th><td>신시내티(WTA 1000)</td><td>우승, 파트너 린다 노스코바</td></tr></tbody></table></div><h3>그랜드슬램 대회별 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"부즈코바 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>마리 부즈코바 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2022, 2026</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2024, 2025, 2026</td></tr><tr><th scope=\"row\">윔블던</th><td>8강</td><td>2022</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2023, 2026</td></tr></tbody></table></div><div class=\"table-wrapper\" role=\"region\" aria-label=\"부즈코바 그랜드슬램 복식 최고 성적\" tabindex=\"0\"><table><caption>마리 부즈코바 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2022, 2023, 2026</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>8강</td><td>2023</td></tr><tr><th scope=\"row\">윔블던</th><td>4강</td><td>2023</td></tr><tr><th scope=\"row\">US오픈</th><td>8강</td><td>2021</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/320983/marie-bouzkova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.rolandgarros.com/en-us/players/31217-m.bouzkova\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>, <a href=\"https://www.wtatennis.com/news/4523377/bouzkova-beats-navarro-to-win-nottingham-title-first-on-grass\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026 노팅엄 결승 기사</a>, <a href=\"https://www.wtatennis.com/news/4324476/bouzkova-becomes-first-two-time-champion-in-prague\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2025 프라하 결승 기사</a>.</p>","signatureMatch":{"title":"2026 노팅엄 결승 vs 에마 나바로","date":"2026년 6월 21일","description":"부즈코바가 에마 나바로(Emma Navarro)를 7-6(5), 4-6, 6-2로 이기고 투어 네 번째 단식 타이틀이자 첫 잔디코트 타이틀을 딴 결승입니다. <a href=\"https://www.wtatennis.com/news/4523377/bouzkova-beats-navarro-to-win-nottingham-title-first-on-grass\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 결승 기사</a>에 따르면 두 선수의 첫 투어 맞대결이었고, 경기 시간 2시간 57분은 그해 투어 최장 기록이었습니다. 이 우승으로 투어 단식 결승 전적은 4승 6패가 됐습니다. 영상을 볼 때는 1세트 타이브레이크와 3세트 초반 서비스 게임을 직접 기록해 보세요(편집부 제안).","sourceUrl":"https://www.wtatennis.com/news/4523377/bouzkova-beats-navarro-to-win-nottingham-title-first-on-grass"},"fanAppeal":"<p>부즈코바의 경력은 결승에서 여러 번 진 뒤 늦게 결실을 맺은 기록입니다. <a href=\"https://www.wtatennis.com/news/4324476/bouzkova-becomes-first-two-time-champion-in-prague\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2025 프라하 결승 기사</a>는 그가 프라하 결승 전에 체코 밖 결승에서 6전 전패였다고 적었고, 그 뒤 2026년 보고타와 노팅엄에서 체코 밖 첫 단식 타이틀을 땄습니다. 2025년 프라하 우승으로는 이 대회가 WTA 250으로 승격된 2015년 이후 첫 2회 우승자가 됐습니다.</p><p>관련 선수 프로필: <a href=\"/players/emma-navarro\">에마 나바로</a>(2026 노팅엄 결승 상대), <a href=\"/players/linda-noskova\">린다 노스코바</a>(2025 프라하 결승 상대, 2026 신시내티 복식 파트너), <a href=\"/players/anhelina-kalinina\">안헬리나 칼리니나</a>, <a href=\"/players/paula-badosa\">파울라 바도사</a>.</p><h3>관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"부즈코바 관전 기록표\" tabindex=\"0\"><table><caption>부즈코바 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">메모</th></tr></thead><tbody><tr><th scope=\"row\">세트별 범실</th><td>포핸드·백핸드 범실을 나눠 세기</td><td></td></tr><tr><th scope=\"row\">긴 게임</th><td>듀스가 두 번 이상 나온 게임의 결과</td><td></td></tr><tr><th scope=\"row\">3세트 첫 세 게임</th><td>득실과 서비스 게임 결과</td><td></td></tr></tbody></table></div><p>이 표는 기록 형식을 보여 주기 위한 것이며 실제 분석 결과가 아닙니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월.</strong></p><p><a href=\"https://www.wtatennis.com/players/320983/marie-bouzkova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 단식 순위를 24위로 표기하고, 2026년에 노팅엄·보고타 단식과 신시내티 복식(린다 노스코바와 함께)에서 우승했다고 적었습니다. 2026년 그랜드슬램 단식에서는 윔블던 4회전, 롤랑가로스와 US오픈 3회전, 호주오픈 2회전을 기록했습니다(<a href=\"https://www.rolandgarros.com/en-us/players/31217-m.bouzkova\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 페이지</a>). 프로필의 최근 소식은 2026년 가을 닝보 대회에서 8강을 이기고 레일라 페르난데스(Leylah Fernandez)와의 4강을 앞둔 기사입니다. 프로필 사진 옆에 “Inactive” 표시가 있지만 같은 프로필에 2026년 순위와 결과가 있습니다. 2027년 일정은 공식 발표를 확인하세요.</p>","faq":[{"question":"부즈코바의 투어 단식 타이틀은 몇 개인가요?","answer":"WTA 공식 프로필 기준 네 개입니다. 2022년과 2025년 프라하, 2026년 보고타와 노팅엄이며, 투어 단식 결승 전적은 4승 6패입니다."},{"question":"그랜드슬램 최고 성적은?","answer":"단식은 2022년 윔블던 8강, 복식은 2023년 윔블던 4강입니다(롤랑가로스 공식 선수 페이지)."},{"question":"커리어 최고 순위는?","answer":"단식 21위입니다. WTA 프라하 대회 프리뷰 노트는 2026년 7월 프라하 대회 직전 주에 21위에 올랐다고 적었습니다. 롤랑가로스 공식 페이지 기준 복식 최고 순위는 15위입니다."},{"question":"주니어 시절 성적은?","answer":"WTA 공식 프로필에 따르면 2014년 US오픈 여자 주니어 단식에서 우승했습니다."}]},
   },
   "katerina-siniakova": {
     name: "카테리나 시니아코바",
@@ -2517,7 +2456,7 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     careerStatus: "은퇴 (2024년 5월 발표)"
   },
   "wang-xinyu": {
-    name: "왕 신유",
+    name: "왕신위",
     nameEn: "Wang Xinyu",
     country: "China",
     countryFlag: "🇨🇳",
@@ -2526,69 +2465,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      '중국 테니스의 차세대 주자 "중국의 샤라포바". 182cm의 장신에서 나오는 시원한 스트로크가 강점이며, 복식에서도 그랜드슬램 우승을 차지했습니다.',
-    detailedProfile: {
-      oneLineSummary:
-        "182cm 장신에서 뿜어져 나오는 시원한 스트로크, 복식 그랜드슬램 챔피언.",
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇨🇳 "차세대 중국 에이스"</div>
-                    <p>정친원과 함께 중국 테니스를 이끄는 쌍두마차입니다. 2023년 프랑스 오픈 복식에서 시에 수웨이와 짝을 이뤄 우승하며 <strong>그랜드슬램 타이틀</strong>을 획득했습니다. 단식에서도 US 오픈 16강에 오르는 등 빠르게 성장하고 있습니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"플랫 히터"</strong></p>
-                <p>큰 키를 활용해 위에서 아래로 찍어 누르는 듯한 플랫성 타구를 구사합니다. 공이 낮고 빠르게 깔려 들어옵니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>포핸드:</strong> 스윙 스피드가 빠르고 타점이 앞에서 형성되어 공격적입니다.</li>
-                    <li><strong>서브:</strong> 장신을 이용한 서브가 위협적입니다.</li>
-                    <li><strong>복식 능력:</strong> 네트 플레이와 발리 감각이 뛰어나 단식 경기 운영에도 도움이 됩니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "파워 (Power)", score: 8.5, description: "묵직함." },
-        {
-          name: "복식 (Doubles)",
-          score: 9.5,
-          description: "롤랑가로스 챔피언.",
-        },
-        { name: "서브 (Serve)", score: 8, description: "강점." },
-        { name: "이동 (Movement)", score: 7.5, description: "키에 비해 좋음." },
-        { name: "멘탈 (Mental)", score: 7.5, description: "성장 중." },
-        { name: "경험 (Experience)", score: 7, description: "쌓가는 중." },
-      ],
-      growthStory: `
-                <p>중국 선전 출신입니다. 아버지가 전직 테니스 선수이자 중국 국가대표 감독 출신이라 엘리트 교육을 받았습니다. 16세에 호주 오픈 주니어 본선에 진출하며 일찌감치 유망주로 주목받았습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2023 US 오픈 16강 진출 (vs 슈미들로바)",
-        date: "2023. 09. 03",
-        description:
-          "단식 커리어 하이. 접전 끝에 승리하며 생애 첫 메이저 16강 무대를 밟았습니다. 복식 우승에 이어 단식에서도 경쟁력을 입증한 대회였습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">😊 "미소 천사"</div>
-                    <p>경기 중에도 미소를 잃지 않으며, 파트너(시에 수웨이)와의 케미가 매우 좋습니다. "중국 테니스계의 미모 담당"으로도 불립니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"안정적인 Top 50"</strong></p>
-                <p>2024년에도 윔블던 16강에 진출하며 잔디 코트에서도 강한 면모를 보였습니다. 꾸준히 30~50위권을 유지하며 상위 도약을 노리고 있습니다.</p>
-            `,
-      faq: [
-        {
-          question: "별명은?",
-          answer:
-            '이름을 줄여서 "Wang (왕)"이라고 불리지만, 중국 내에서는 "작은 왕(Little Wang)" 등 애칭으로 불립니다.',
-        },
-        {
-          question: "복식 파트너?",
-          answer:
-            '대만 레전드 시에 수웨이와 함께 "스트레이트 세트"라는 별명(웃음)으로 불릴 만큼 환상의 호흡을 보여주었습니다.',
-        },
-      ],
-    },
+      "왕신위는 2001년 9월 26일 중국 선전에서 태어난 WTA 선수입니다. 2023년 롤랑가로스 여자 복식에서 셰수웨이와 함께 우승했고, 2024년 파리 올림픽 혼합 복식 은메달을 땄습니다. 단식 그랜드슬램 최고 성적은 4회전(2023 US오픈, 2024 윔블던, 2026 호주오픈), 커리어 최고 단식 순위는 30위입니다.",
+    detailedProfile: {"oneLineSummary":"2023 롤랑가로스 여자 복식 우승, 단식 그랜드슬램 4회전 세 번을 기록한 중국 선전 출신 왕신위.","whyNotable":"<p>왕신위(Wang Xinyu)는 중국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/326376/xinyu-wang\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2001년 9월 26일 광둥성 선전에서 태어났고, 키는 1.82m, 오른손잡이입니다. 아버지 왕펑(Peng Wang)은 전 프로 선수이자 페드컵 대표팀 감독이었습니다.</p><ul><li>2023년 롤랑가로스 여자 복식에서 셰수웨이와 함께 우승했습니다. <a href=\"https://www.rolandgarros.com/en-us/article/rg2023-womens-doubles-final-report-fernandez-townsend-wang-hsieh\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 결승 기사</a>에 따르면 21세였던 그의 첫 그랜드슬램 타이틀이었고, 그랜드슬램 복식 출전은 세 번째였습니다.</li><li>단식 그랜드슬램에서는 2023년 US오픈, 2024년 윔블던, 2026년 호주오픈에서 4회전(16강)에 올랐습니다.</li><li>WTA 투어 단식 결승은 두 번(2025 베를린, 2026 오클랜드) 모두 결승 패이고, 투어 단식 타이틀은 아직 없습니다.</li><li>2024년 파리 올림픽 혼합 복식에서 장즈전(Zhang Zhizhen)과 함께 결승에 올라 은메달을 땄습니다(WTA 프로필에는 결승 진출로 표기).</li><li>커리어 최고 순위는 단식 30위입니다. 복식은 WTA 프로필이 18위(2023년 9월 11일), 롤랑가로스 공식 페이지가 16위로 서로 다르게 표기합니다.</li></ul><p>이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>WTA 공식 프로필에서 왕신위는 자신의 경기를 “aggressive and decisive(적극적이고 결단력 있는)”라고 소개하고, 하드코트를 좋아하며 호주오픈과 US오픈을 좋아하는 대회로 꼽았습니다. 이는 본인 소개이며 이 페이지의 평가가 아닙니다.</p><p><a href=\"https://www.rolandgarros.com/en-us/article/rg2023-womens-doubles-final-report-fernandez-townsend-wang-hsieh\" target=\"_blank\" rel=\"noopener noreferrer\">2023 롤랑가로스 복식 결승 기사</a>는 파트너 셰수웨이가 경기 중 “be aggressive”라고 주문했고, 왕신위가 2세트 타이브레이크에서 리턴 위너와 강한 스트로크를 보여 줬다고 적었습니다.</p><h3>경기를 볼 때 확인할 질문(편집부 정리)</h3><ul><li>리턴 게임에서 첫 공을 얼마나 일찍 치는가?</li><li>타이브레이크에서 랠리를 먼저 끝내려 하는가, 길게 끌고 가는가?</li><li>복식 경기에서 리턴 뒤 위치가 단식 때와 어떻게 다른가?</li></ul>","growthStory":"<p>WTA 공식 프로필에 따르면 여섯 살 때 아버지와 함께 테니스를 시작했습니다. 2016년 프로 데뷔, 2018년 논타부리 ITF 대회에서 첫 프로 타이틀을 따고 호주오픈 본선에 데뷔했습니다. 2019년 난창에서 첫 WTA 복식 타이틀을 땄고, 2021년 11월 15일 처음 톱100에 들었습니다. 2024년에는 우한에서 첫 WTA 1000 단식 4강에 올랐고, 2025년 베를린에서는 예선을 거쳐 톱20 선수 네 명을 이기고 첫 투어 단식 결승에 올랐습니다.</p><h3>WTA 투어 단식·복식 결승</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"왕신위 WTA 투어 결승\" tabindex=\"0\"><table><caption>왕신위 WTA 투어 결승(WTA 공식 프로필 기준)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">종목·대회</th><th scope=\"col\">결과·파트너</th></tr></thead><tbody><tr><th scope=\"row\">2019</th><td>복식 난창</td><td>우승, 파트너 주린(Zhu Lin)</td></tr><tr><th scope=\"row\">2021</th><td>복식 쿠르마예르</td><td>우승, 파트너 정사이사이(Zheng Saisai)</td></tr><tr><th scope=\"row\">2021</th><td>복식 린츠</td><td>결승 패, 파트너 정사이사이</td></tr><tr><th scope=\"row\">2022</th><td>복식 과달라하라</td><td>결승 패, 파트너 주린</td></tr><tr><th scope=\"row\">2023</th><td>복식 메리다</td><td>결승 패, 파트너 우(Wu)</td></tr><tr><th scope=\"row\">2023</th><td>복식 후아힌</td><td>결승 패, 파트너 주린</td></tr><tr><th scope=\"row\">2023</th><td>복식 롤랑가로스</td><td>우승, 파트너 셰수웨이(Hsieh Su-wei), 1-6, 7-6(5), 6-1</td></tr><tr><th scope=\"row\">2024</th><td>복식 베를린</td><td>우승, 파트너 정사이사이</td></tr><tr><th scope=\"row\">2025</th><td>단식 베를린</td><td>결승 패(예선 통과 출전), 2025년 6월 22일 마르케타 본드로우쇼바(Marketa Vondrousova)에게 6-7(10), 6-4, 2-6 패</td></tr><tr><th scope=\"row\">2025</th><td>복식 싱가포르</td><td>결승 패, 파트너 정사이사이</td></tr><tr><th scope=\"row\">2026</th><td>단식 오클랜드</td><td>결승 패, 2026년 1월 11일 엘리나 스비톨리나(Elina Svitolina)에게 3-6, 6-7(6) 패</td></tr><tr><th scope=\"row\">2026</th><td>복식 클루지나포카</td><td>결승 패, 파트너 정사이사이</td></tr></tbody></table></div><p>점수는 공식 결승 기사를 연 경기에만 적었습니다. 이 밖에 WTA 125 대회에서는 2021년 콜럼버스 단식 결승과 복식 우승(파트너 정사이사이)이 있습니다(WTA 프로필).</p><h3>그랜드슬램 대회별 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"왕신위 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>왕신위 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4회전</td><td>2026</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2023, 2024</td></tr><tr><th scope=\"row\">윔블던</th><td>4회전</td><td>2024</td></tr><tr><th scope=\"row\">US오픈</th><td>4회전</td><td>2023</td></tr></tbody></table></div><div class=\"table-wrapper\" role=\"region\" aria-label=\"왕신위 그랜드슬램 복식 최고 성적\" tabindex=\"0\"><table><caption>왕신위 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2025</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>우승</td><td>2023</td></tr><tr><th scope=\"row\">윔블던</th><td>3회전</td><td>2026</td></tr><tr><th scope=\"row\">US오픈</th><td>4강</td><td>2023</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/326376/xinyu-wang\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/players/326376/xinyu-wang/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 페이지</a>, <a href=\"https://www.rolandgarros.com/en-us/players/40635-x.wang\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>, <a href=\"https://www.rolandgarros.com/en-us/article/rg2023-womens-doubles-final-report-fernandez-townsend-wang-hsieh\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 2023 여자 복식 결승 기사</a>.</p>","signatureMatch":{"title":"2023 롤랑가로스 여자 복식 결승 vs 레일라 페르난데스·테일러 타운센드","date":"2023년 6월 11일","description":"왕신위와 셰수웨이가 10번 시드 레일라 페르난데스(Leylah Fernandez)·테일러 타운센드(Taylor Townsend)를 1-6, 7-6(5), 6-1로 이긴 결승입니다. <a href=\"https://www.rolandgarros.com/en-us/article/rg2023-womens-doubles-final-report-fernandez-townsend-wang-hsieh\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 결승 기사</a>에 따르면 두 선수가 한 팀으로 나선 두 번째 대회였고, 왕신위에게는 첫 그랜드슬램 타이틀이었습니다. 영상을 볼 때는 1세트를 내준 뒤 2세트 타이브레이크의 리턴 포인트를 직접 세어 보세요(편집부 제안).","sourceUrl":"https://www.rolandgarros.com/en-us/article/rg2023-womens-doubles-final-report-fernandez-townsend-wang-hsieh"},"fanAppeal":"<p>WTA 공식 프로필에 따르면 어린 시절 롤모델은 리나(Li Na)였고, 장기 목표는 그랜드슬램 우승입니다. 지금까지 가장 기억에 남는 순간으로는 2019년 선전에서 마리아 샤라포바와 경기한 일을 꼽았습니다.</p><p>관련 선수 프로필: <a href=\"/players/elina-svitolina\">엘리나 스비톨리나</a>(2026 오클랜드 결승 상대).</p><h3>관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"왕신위 관전 기록표\" tabindex=\"0\"><table><caption>왕신위 경기 관전 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">메모</th></tr></thead><tbody><tr><th scope=\"row\">리턴 위너</th><td>리턴으로 바로 끝낸 포인트 수</td><td></td></tr><tr><th scope=\"row\">타이브레이크</th><td>타이브레이크 득실</td><td></td></tr><tr><th scope=\"row\">세트를 내준 뒤</th><td>다음 세트 첫 세 게임 득실</td><td></td></tr></tbody></table></div><p>이 표는 기록 형식을 보여 주기 위한 것이며 실제 분석 결과가 아닙니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월(WTA 프로필 2026년 12월 3일 저장본).</strong></p><p><a href=\"https://www.wtatennis.com/players/326376/xinyu-wang\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 단식 순위를 38위로 표기합니다. 2026년에는 오클랜드에서 두 번째 투어 단식 결승에 올라 엘리나 스비톨리나에게 졌고, 클루지나포카 복식 결승에도 올랐습니다. 그랜드슬램 단식에서는 2026년 호주오픈 4회전이 시즌 최고 성적입니다(<a href=\"https://www.rolandgarros.com/en-us/players/40635-x.wang\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 페이지</a>). 프로필의 최근 경기는 2026년 가을 홍콩 대회 2회전(16강)에서 안토니아 루지치(Antonia Ruzic)에게 3세트 끝에 진 경기입니다. 프로필에 “Inactive” 표시가 있지만 같은 프로필에 2026년 순위와 결과가 있습니다. 2027년 일정은 공식 발표를 확인하세요.</p>","faq":[{"question":"왕신위의 그랜드슬램 타이틀은?","answer":"2023년 롤랑가로스 여자 복식에서 셰수웨이와 함께 우승했습니다. 결승에서 레일라 페르난데스·테일러 타운센드를 1-6, 7-6(5), 6-1로 이겼습니다."},{"question":"단식 그랜드슬램 최고 성적은?","answer":"4회전(16강)입니다. 2023년 US오픈, 2024년 윔블던, 2026년 호주오픈에서 기록했습니다(롤랑가로스 공식 선수 페이지)."},{"question":"투어 단식 타이틀이 있나요?","answer":"2026년 12월 WTA 프로필 기준 없습니다. 2025년 베를린과 2026년 오클랜드에서 결승에 올라 모두 졌습니다."},{"question":"올림픽 메달이 있나요?","answer":"2024년 파리 올림픽 혼합 복식에서 장즈전과 함께 결승에 올라 은메달을 땄습니다."}]},
   },
   "wang-xiyu": {
     name: "왕시위",
