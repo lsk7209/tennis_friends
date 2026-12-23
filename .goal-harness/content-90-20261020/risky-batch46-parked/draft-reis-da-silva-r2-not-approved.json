@@ -1,0 +1,209 @@
+{
+ "author": "Risky batch 46 ATP author X (executor)",
+ "createdAt": "2026-12-23T23:30:00+09:00",
+ "items": [
+  {
+   "route": "/players/joao-lucas-reis-da-silva",
+   "readerQuestion": "주앙 루카스 헤이스 다 시우바는 어떤 선수이고, 챌린저·리우오픈·그랜드슬램 예선 공식 기록은 어떤가요?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "joao-lucas-reis-da-silva",
+     "field": "plays",
+     "newValue": "Right-handed"
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "joao-lucas-reis-da-silva",
+     "field": "longBio",
+     "newValue": "브라질 페르남부쿠주 헤시피 출신의 오른손잡이 선수로, 2000년 3월 26일생입니다(리우오픈 공식 사이트 선수 정보). 2025년 6월 아르헨티나 산타페에서 첫 ATP 챌린저 단식 타이틀을 땄고, 2025년 US오픈 예선으로 처음 그랜드슬램 무대에 섰습니다. 2026년 2월 리우오픈(ATP 500) 본선에 와일드카드로 나서 1회전에서 야니크 한프만에게 졌습니다. 롤랑가로스 공식 선수 페이지 기준 커리어 최고 순위는 단식 177위·복식 204위이고, 2026년 12월 확인 시 단식 180위입니다. ATP 투어 타이틀은 없습니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "joao-lucas-reis-da-silva",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "주앙 루카스 헤이스 다 시우바는 2025년 산타페 챌린저 우승과 2026년 리우오픈 본선 출전을 기록한 브라질 선수입니다.",
+      "whyNotable": "<p>주앙 루카스 헤이스 다 시우바(Joao Lucas Reis da Silva)는 브라질 페르남부쿠주 헤시피 출신의 오른손잡이 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.77m, 커리어 최고 순위 단식 177위·복식 204위, ATP 투어 단식·복식 타이틀 0개로 적습니다. <a href=\"https://ausopen.com/players/brazil/joao-lucas-reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>와 <a href=\"https://www.rioopen.com/en/scores/head-to-head/singles/h997/r0a7\" target=\"_blank\" rel=\"noopener noreferrer\">리우오픈 공식 사이트의 맞대결 페이지</a>는 키를 178cm로 적고, 리우오픈 페이지는 생년월일을 2000년 3월 26일로 표기합니다.</p><p><a href=\"https://www.rioopen.com/en/noticias/news/joao-lucas-reis-receives-wildcard-to-the-main-draw\" target=\"_blank\" rel=\"noopener noreferrer\">리우오픈 공식 발표(2026년 2월 3일)</a>에 따르면 그는 2025년을 커리어 최고 시즌으로 보내며 ATP 랭킹을 200계단 넘게 끌어올렸고, 그 결과 2026년 리우오픈 본선 와일드카드를 받았습니다. 같은 발표는 이것이 리우오픈 본선 첫 출전이며, 앞서 예선에는 세 번 나섰다고 전합니다.</p>",
+      "playStyle": "<p>공식 페이지로 확인되는 기본 정보는 오른손잡이라는 점입니다(<a href=\"https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스</a>, <a href=\"https://ausopen.com/players/brazil/joao-lucas-reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈</a> 선수 페이지). 백핸드는 <a href=\"https://www.rioopen.com/en/scores/head-to-head/singles/h997/r0a7\" target=\"_blank\" rel=\"noopener noreferrer\">리우오픈 공식 사이트의 맞대결 페이지</a>가 양손(Two-handed)으로 적고, 롤랑가로스·호주오픈 페이지에는 백핸드 형태가 적혀 있지 않습니다.</p><p><a href=\"https://www.rioopen.com/en/noticias/news/joao-lucas-reis-receives-wildcard-to-the-main-draw\" target=\"_blank\" rel=\"noopener noreferrer\">리우오픈 발표</a>는 그가 2025년 산타페 챌린저와 칠레 코킴보 M25 대회를 모두 클레이코트에서 우승했다고 소개합니다. 경기 스타일을 평가한 공식 기사는 찾지 못해, 여기서는 출전 기록만 정리합니다.</p><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>첫 서비스가 들어간 포인트와 아닌 포인트의 득점 결과를 나눠 적기</li><li>세트마다 랠리가 몇 구 안에 끝나는지 세기</li><li>타이브레이크에서 누가 먼저 미니 브레이크를 했는지 적기</li></ul>",
+      "growthStory": "<h3>챌린저·ITF 단계</h3><p><a href=\"https://www.atptour.com/en/news/prizmic-royer-bratislava-challenger-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 기사(2025년 6월 16일)</a>는 그가 아르헨티나 산타페 챌린저에서 한 세트도 내주지 않고 첫 ATP 챌린저 단식 타이틀을 땄다고 전합니다. 결승에서 7번 시드 라우타로 미돈(Lautaro Midon)을 6-4 6-3으로 이겼고, 이 타이틀은 챌린저 네 번째 결승에서 나온 첫 우승이었습니다. 같은 기사에 따르면 우승 뒤 순위는 266위였습니다. <a href=\"https://www.rioopen.com/en/noticias/news/joao-lucas-reis-receives-wildcard-to-the-main-draw\" target=\"_blank\" rel=\"noopener noreferrer\">리우오픈 발표</a>는 같은 2025년에 ITF 칠레 코킴보 M25 대회 우승도 함께 적습니다.</p><p>ATP가 2026년 11월 16일 갱신한 <a href=\"https://www.atptour.com/-/media/files/rankings-and-stats/atp-challenger-tour-media-guide.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 챌린저 투어 2026 미디어 가이드</a>의 국가별 타이틀 표에는 브라질 칸에 'Reis da Silva-1'이 적혀 있습니다(표에 대회명은 없습니다).</p><h3>순위 흐름</h3><div class=\"table-wrapper\"><table><caption>공식 자료에 나온 단식 순위 기록</caption><thead><tr><th scope=\"col\">시점</th><th scope=\"col\">내용</th><th scope=\"col\">출처</th></tr></thead><tbody><tr><td>2025년 6월</td><td>산타페 챌린저 우승 뒤 266위(당시 커리어 최고보다 7계단 아래)</td><td><a href=\"https://www.atptour.com/en/news/prizmic-royer-bratislava-challenger-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a></td></tr><tr><td>2026년 2월 3일 발표 시점</td><td>커리어 최고 187위, 2025년 한 해 200계단 넘게 상승</td><td><a href=\"https://www.rioopen.com/en/noticias/news/joao-lucas-reis-receives-wildcard-to-the-main-draw\" target=\"_blank\" rel=\"noopener noreferrer\">리우오픈 발표</a></td></tr><tr><td>2026년 12월 확인</td><td>커리어 최고 단식 177위·복식 204위, 현재 단식 180위·복식 500위</td><td><a href=\"https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 선수 페이지</a></td></tr></tbody></table></div><p>두 공식 자료를 나란히 놓으면, 커리어 최고 177위는 2026년 2월 이후에 도달한 순위입니다(편집부 정리). 정확한 도달 날짜는 공식 페이지에 나와 있지 않습니다.</p><h3>그랜드슬램 출전</h3><p><a href=\"https://www.rioopen.com/en/noticias/news/joao-lucas-reis-receives-wildcard-to-the-main-draw\" target=\"_blank\" rel=\"noopener noreferrer\">리우오픈 발표</a>는 그의 첫 그랜드슬램 출전이 US오픈 예선이었다고 적습니다. 그 뒤 네 대회 모두 예선에 나섰지만 본선에는 오르지 못했습니다. 2026년 US오픈 예선 대진표(<a href=\"https://www.usopen.org/en_US/scores/draws/2026_MQ_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">공식 PDF</a>)에는 그의 이름이 없습니다.</p><div class=\"table-wrapper\"><table><caption>그랜드슬램 단식 출전 기록(모두 예선, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">연도</th><th scope=\"col\">최고 단계</th><th scope=\"col\">결과</th><th scope=\"col\">공식 출처</th></tr></thead><tbody><tr><td>호주오픈</td><td>2026</td><td>예선 1회전</td><td>엔히키 호샤(Henrique Rocha)에게 2-6 4-6 패(1월 12일)</td><td><a href=\"https://ausopen.com/articles/news/day-1-mens-qualifying-wins-hassan-faria-rocha\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 기사</a></td></tr><tr><td>롤랑가로스</td><td>2026</td><td>예선 2회전</td><td>1회전 C. 에메리(C. Hemery, 와일드카드)에게 6-4 6-4 승, 2회전 V. 가우바스(V. Gaubas, 12번 시드)에게 세트 스코어 1-2 패</td><td><a href=\"https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a></td></tr><tr><td>윔블던</td><td>2026</td><td>예선 1회전</td><td>니콜라이 부드코프 셰르(Nicolai Budkov Kjaer, 8번 시드)에게 4-6 7-6(6) 1-6 패</td><td><a href=\"https://www.wimbledon.com/en_GB/scores/draws/2026_QS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">윔블던 공식 예선 대진표</a></td></tr><tr><td>US오픈</td><td>2025</td><td>예선 1회전</td><td>알렉산더 블록스(Alexander Blockx, 11번 시드)에게 패</td><td><a href=\"https://www.usopen.org/en_US/scores/draws/2025_MQ_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 공식 예선 대진표</a></td></tr></tbody></table></div><p>복식은 <a href=\"https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>에 롤랑가로스 복식 출전 기록이 없습니다.</p>",
+      "fanAppeal": "<p>2026년 리우오픈에서는 주앙 폰세카와 함께 브라질 선수로 본선 대진에 들었습니다(<a href=\"https://www.rioopen.com/en/noticias/news/joao-lucas-reis-receives-wildcard-to-the-main-draw\" target=\"_blank\" rel=\"noopener noreferrer\">리우오픈 발표</a>). 브라질 남자 테니스를 따라가는 팬이라면 <a href=\"/players/joao-fonseca\">주앙 폰세카</a> 프로필과 함께 보면 같은 대회에 나선 두 선수의 길을 비교할 수 있습니다(편집부 정리).</p><p>와일드카드 발표 때 그는 \"홈에서 ATP 500 본선을 뛸 수 있는 큰 기회\"라고 말했고, 캐나다와의 데이비스컵 경기를 위해 대표팀과 함께 떠난다고 전했습니다(<a href=\"https://www.rioopen.com/en/noticias/news/joao-lucas-reis-receives-wildcard-to-the-main-draw\" target=\"_blank\" rel=\"noopener noreferrer\">리우오픈 발표</a>).</p>",
+      "recentForm": "<p>2026년 리우오픈 1회전에서 와일드카드로 나서 야니크 한프만(Yannick Hanfmann)에게 6-7(3) 4-6으로 졌습니다(<a href=\"https://www.rioopen.com/en/scores/head-to-head/singles/h997/r0a7\" target=\"_blank\" rel=\"noopener noreferrer\">리우오픈 공식 맞대결 페이지</a>). 대회 <a href=\"https://www.rioopen.com/en/noticias/news/26_02_15_rio-open-begins-with-a-record-number-of-brazilians-in-the-singles-draw\" target=\"_blank\" rel=\"noopener noreferrer\">공식 기사</a>는 이 경기를 2월 16일(월) 구스타부 쿠에르텐 코트 야간 경기로 편성했습니다.</p><p>그해 그랜드슬램에서는 호주오픈 예선 1회전, 롤랑가로스 예선 2회전, 윔블던 예선 1회전까지 나섰습니다(위 표). 2026년 12월 확인한 <a href=\"https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스</a>·<a href=\"https://ausopen.com/players/brazil/joao-lucas-reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈</a> 공식 선수 페이지의 단식 순위는 180위이고, 호주오픈 페이지의 순위 갱신일은 2026년 12월 9일로 표기돼 있습니다.</p>",
+      "faq": [
+       {
+        "question": "주앙 루카스 헤이스 다 시우바는 오른손잡이인가요? 백핸드는요?",
+        "answer": "롤랑가로스와 호주오픈 공식 선수 페이지 모두 오른손잡이로 적습니다. 백핸드는 리우오픈 공식 사이트의 맞대결 페이지가 양손으로 표기하고, 롤랑가로스·호주오픈 페이지에는 백핸드 형태가 나와 있지 않습니다."
+       },
+       {
+        "question": "커리어 최고 순위는 몇 위이고 언제 기록했나요?",
+        "answer": "롤랑가로스 공식 선수 페이지 기준 단식 177위, 복식 204위입니다. 도달 날짜는 공식 페이지에 없지만, 2026년 2월 3일 리우오픈 발표가 당시 최고를 187위로 적었으므로 177위는 그 이후 기록입니다."
+       },
+       {
+        "question": "그랜드슬램 본선에 나간 적이 있나요?",
+        "answer": "아직 없습니다. 2025년 US오픈 예선 1회전이 첫 그랜드슬램 출전이었고, 2026년에는 호주오픈 예선 1회전, 롤랑가로스 예선 2회전, 윔블던 예선 1회전까지 갔습니다. 2026년 US오픈 예선 대진표에는 이름이 없습니다."
+       },
+       {
+        "question": "우승 기록이 있나요?",
+        "answer": "ATP 투어 타이틀은 없습니다. 2025년 6월 아르헨티나 산타페에서 첫 ATP 챌린저 단식 타이틀을 땄고(결승 상대 라우타로 미돈, 6-4 6-3), 같은 해 칠레 코킴보 M25 ITF 대회에서도 우승했습니다."
+       },
+       {
+        "question": "ATP 투어 본선 경기 기록은요?",
+        "answer": "2026년 리우오픈(ATP 500)에 와일드카드로 본선에 나서 1회전에서 야니크 한프만에게 6-7(3) 4-6으로 졌습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "joao-lucas-reis-da-silva",
+     "field": "title",
+     "newValue": "주앙 루카스 헤이스 다 시우바 프로필 | 2025 산타페 챌린저 우승·2026 리우오픈 본선"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "joao-lucas-reis-da-silva",
+     "field": "description",
+     "newValue": "브라질 오른손잡이 주앙 루카스 헤이스 다 시우바(Joao Lucas Reis da Silva) 프로필. 2025년 산타페 챌린저 우승, 2026년 리우오픈 와일드카드 본선, 네 그랜드슬램 예선 기록과 커리어 최고 177위를 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "joao-lucas-reis-da-silva",
+     "field": "aliases",
+     "newValue": [
+      "주앙 루카스 헤이스 다 시우바",
+      "헤이스 다 시우바",
+      "주앙 루카스 헤이스",
+      "Joao Lucas Reis da Silva",
+      "João Lucas Reis",
+      "Reis da Silva"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "joao-lucas-reis-da-silva",
+     "field": "focus",
+     "newValue": "브라질 오른손잡이, 2025 산타페 챌린저 우승, 2026 리우오픈 와일드카드 본선, 그랜드슬램 예선 기록, 커리어 최고 단식 177위"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva",
+     "checkedAt": "2026-12-23",
+     "claims": [
+      "Recife, Pernambuco; 1.77 m; right-handed",
+      "best singles 177, best doubles 204; current 180 singles, 500 doubles",
+      "0 singles and 0 doubles titles",
+      "RG 2026 qualifying: R1 def. C. Hemery (W) 6-4 6-4; R2 lost to V. Gaubas (12), three sets; no RG doubles matches listed"
+     ],
+     "limitations": "No dates for career highs or current rank; no backhand; Gaubas score shown as '4-6, 6-3, 6-4' with unclear perspective, so page gives set count only; no other slams."
+    },
+    {
+     "official": true,
+     "url": "https://www.rioopen.com/en/noticias/news/joao-lucas-reis-receives-wildcard-to-the-main-draw",
+     "checkedAt": "2026-12-23",
+     "claims": [
+      "published 3 Feb 2026: second main-draw wildcard for Rio Open 2026 (ATP 500)",
+      "best season in 2025, rose more than 200 places; career high No. 187 at that time",
+      "won Santa Fe Challenger and M25 Coquimbo, both on clay",
+      "first Grand Slam appearance in US Open qualifying",
+      "first Rio Open main draw; three previous qualifying appearances",
+      "joins João Fonseca as Brazilian in main draw; quote on ATP 500 at home; travelling with Davis Cup team vs Canada"
+     ],
+     "limitations": "Uses 'João Lucas Reis'; no age, no years for M25 Coquimbo beyond the 2025-season context, no US Open year (year 2025 from usopen.org draw)."
+    },
+    {
+     "official": true,
+     "url": "https://www.rioopen.com/en/scores/head-to-head/singles/h997/r0a7",
+     "checkedAt": "2026-12-23",
+     "claims": [
+      "2026 Rio de Janeiro R32: Hanfmann d. Reis da Silva 7-6(3) 6-4",
+      "born March 26, 2000; 178 cm; right-handed; backhand two-handed; 0 career titles"
+     ],
+     "limitations": "Tournament site page drawing on ATP data; no career-high date."
+    },
+    {
+     "official": true,
+     "url": "https://www.rioopen.com/en/noticias/news/26_02_15_rio-open-begins-with-a-record-number-of-brazilians-in-the-singles-draw",
+     "checkedAt": "2026-12-23",
+     "claims": [
+      "Hanfmann vs [WC] Reis da Silva scheduled Monday on Guga Kuerten Court, not before 7:00 PM"
+     ],
+     "limitations": "Schedule only, no result; article dated 16 Feb 2026 (URL 26_02_15)."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/prizmic-royer-bratislava-challenger-2025-final",
+     "checkedAt": "2026-12-23",
+     "claims": [
+      "maiden Challenger title in his fourth Challenger final at Santa Fe, no set dropped",
+      "def. seventh seed Lautaro Midon 6-4, 6-3 in final",
+      "rose to No. 266, seven spots off career high"
+     ],
+     "limitations": "Weekly roundup dated 16 June 2025 (stored copy); exact final day not stated; earlier three Challenger finals not listed."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/-/media/files/rankings-and-stats/atp-challenger-tour-media-guide.pdf",
+     "checkedAt": "2026-12-23",
+     "claims": [
+      "Title Leaders By Country, Brazil row: 'Reis da Silva-1' (updated 16 November 2026)"
+     ],
+     "limitations": "No tournament, date or score; heading does not state the period, entries match the 2026 season."
+    },
+    {
+     "official": true,
+     "url": "https://ausopen.com/players/brazil/joao-lucas-reis-da-silva",
+     "checkedAt": "2026-12-23",
+     "claims": [
+      "right-handed; 178 cm; singles 180, doubles 500; ranking updated 09/12/2026"
+     ],
+     "limitations": "Empty AO record section; date format day/month assumed (Melbourne)."
+    },
+    {
+     "official": true,
+     "url": "https://ausopen.com/articles/news/day-1-mens-qualifying-wins-hassan-faria-rocha",
+     "checkedAt": "2026-12-23",
+     "claims": [
+      "AO 2026 qualifying R1 (Monday, article 12 Jan 2026): Henrique Rocha d. Joao Lucas Reis da Silva 6-2 6-4"
+     ],
+     "limitations": "Only this match."
+    },
+    {
+     "official": true,
+     "url": "https://www.usopen.org/en_US/scores/draws/2025_MQ_draw.pdf",
+     "checkedAt": "2026-12-23",
+     "claims": [
+      "US Open 2025 qualifying: Reis da Silva (BRA) lost R1 to Alexander Blockx [11]"
+     ],
+     "limitations": "R1 score not shown in the PDF text."
+    },
+    {
+     "official": true,
+     "url": "https://www.usopen.org/en_US/scores/draws/2026_MQ_draw.pdf",
+     "checkedAt": "2026-12-23",
+     "claims": [
+      "Reis da Silva not in 2026 US Open men's qualifying draw"
+     ],
+     "limitations": "Absence only."
+    },
+    {
+     "official": true,
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_QS_draw.pdf",
+     "checkedAt": "2026-12-23",
+     "claims": [
+      "Wimbledon 2026 qualifying R1: Nicolai Budkov Kjaer [8] d. Joao Lucas Reis da Silva 6-4 6-7(6) 6-1"
+     ],
+     "limitations": "Stored copy; match read from bracket pairing (57 v 58) and Budkov Kjaer's R2 line."
+    }
+   ],
+   "removedClaims": [
+    "ATP bio as a source (empty template)",
+    "/players/adrian-mannarino comparison link",
+    "FAQ answer covering only Roland-Garros",
+    "'ATP 선수.'로 끝나는 명사형 oneLineSummary"
+   ],
+   "notes": "Renders via src/app/players/[slug]/page.tsx from male.ts 'joao-lucas-reis-da-silva' (no static folder, not in new-30). Profile box backhand: stored 'Two-handed' is now backed by the official Rio Open site's head-to-head player panel (ATP data); RG and AO pages do not state backhand, and the text says so. No backhand change. careerStatus left unset (active: RG/AO pages show current rank 180 in Dec 2026; 2026 slam qualifying). Not found: day the 2025 Santa Fe final was played; the three earlier Challenger finals; which event the 2026 media-guide title ('Reis da Silva-1') was (ATP Challenger results archive scan up to mid-Sep 2026 showed no win; the late-2026 part was not visible) - integrator may want a follow-up. Career-high 177 date not on any official page; text only says it came after Feb 2026 (editorial deduction from two dated sources). Height differs: RG 1.77 m, AO and Rio Open 178 cm; both shown. Opponent first names at RG (C. Hemery, V. Gaubas) left as initials as the official page shows them. Rio Open R32 date given as the scheduled Monday 16 Feb 2026 from the official order-of-play article. hexagonStats and signatureMatch stay out (detailedProfile replaced whole). No ATP tour-level finals found (RG and Rio Open pages: 0 titles)."
+  }
+ ]
+}

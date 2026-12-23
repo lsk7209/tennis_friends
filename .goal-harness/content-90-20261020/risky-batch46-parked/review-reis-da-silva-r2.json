@@ -1,0 +1,249 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-24T00:20:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/joao-lucas-reis-da-silva (2차 전면 재검토, src/data/players/male.ts·src/lib/player-search-seo.ts·src/app/players/[slug]/page.tsx)",
+ "sourceAccess": "WebFetch로 직접 연 자료: rioopen.com 와일드카드 기사·맞대결 페이지, rolandgarros.com 선수 페이지, ausopen.com 선수 페이지·예선 1일차 기사, wimbledon.com 2026 예선 PDF, usopen.org 2025·2026 예선 PDF, ATP 산타페 기사(저장본), ATP 챌린저 미디어 가이드 PDF, tennistourtalk 툴른·안토파가스타 기사(비공식). 열지 못함: atptour.com 타이틀·결승 페이지(빈 템플릿), atptour.com 브라질리아·리마 대회 결과 페이지(robots 차단), 리우오픈 2월 15일 일정 기사(시간상 미확인). 웹 검색 3회 사용.",
+ "items": [
+  {
+   "route": "/players/joao-lucas-reis-da-silva",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 21,
+    "sources": 14,
+    "usefulness": 16,
+    "depth": 12,
+    "language": 8,
+    "intent": 8,
+    "accessibility": 5
+   },
+   "total": 84,
+   "verdict": "FAIL",
+   "vetoes": [],
+   "strengths": [
+    "1차 리뷰 요구대로 2026 리우오픈 와일드카드 본선(한프만에게 6-7(3) 4-6 패)과 네 그랜드슬램 예선 기록(2025 US오픈, 2026 호주오픈·롤랑가로스·윔블던)을 각 대회 공식 자료와 정확히 일치하게 넣었습니다.",
+    "프로필 박스의 '투핸드'가 이제 리우오픈 공식 사이트 선수 패널(Two-handed)로 뒷받침되고, 오른손잡이·생년월일·키 차이(1.77m/178cm)도 출처별로 투명하게 밝혔습니다.",
+    "만나리노 링크를 주앙 폰세카(/players/joao-fonseca, 실재)로 바꾸고, 빈 ATP 바이오 대신 내용 있는 공식 출처를 썼습니다.",
+    "표에 caption과 scope가 있어 접근성이 좋고, 추론('177위는 2026년 2월 이후')을 편집부 정리로 구분했습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "growthStory '챌린저·ITF 단계'·FAQ '우승 기록이 있나요?'·recentForm",
+     "reason": "ATP 챌린저 미디어 가이드(2026-11-16 갱신)가 2026시즌 타이틀 1개(Reis da Silva-1)를 적고 있고, 2026년 9월 13일 툴른 챌린저 결승(미카 브루놀트에게 4-6 3-6 패, atptour.com Challenger TV 경기 목록과 대회 보도)과 2026년 10월 안토파가스타 챌린저 우승(결승 티아구 세이보치 와일드 상대 7-6(2) 1-6 6-2, 보도는 그해 앞선 결승 두 번 패배를 언급)이 있는데, 본문과 FAQ는 2025년 산타페만 챌린저 우승으로 적어 우승·결승 기록이 불완전합니다(챌린저 등급이라 거부권은 아님).",
+     "fix": "2026년 챌린저 결승 3회(우승 1회 안토파가스타, 준우승 2회 중 툴른 포함)를 ATP 공식 자료(대회 결과 페이지·ATP 기사)로 확인해 날짜·상대·점수와 함께 표로 넣고, FAQ 우승 답과 '2026 미디어 가이드 1개' 문단을 그 대회와 연결하세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory·FAQ '우승 기록이 있나요?'",
+     "reason": "리우오픈 발표는 코킴보 M25 우승의 연도를 적지 않는데 본문과 FAQ는 '같은 2025년'·'같은 해'로 단정합니다.",
+     "fix": "ITF 공식 결과로 연도를 확인해 넣거나 연도 표현을 빼세요."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "fanAppeal 둘째 문단",
+     "reason": "리우오픈 발표는 그가 캐나다전 데이비스컵 대표팀과 함께 '막 도착했다(just arrived here)'고 적는데, 본문은 '대표팀과 함께 떠난다'로 옮겨 의미가 다릅니다.",
+     "fix": "'데이비스컵 캐나다전을 위해 대표팀과 함께 막 도착했다고 말했다'로 고치세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "growthStory·recentForm",
+     "reason": "2026년 하반기 챌린저 결승·우승을 뒷받침할 공식 출처가 없고, 미디어 가이드 표의 '1'이 어느 대회인지 확인하지 않은 채 남겼습니다.",
+     "fix": "ATP 챌린저 결과 아카이브나 ATP 뉴스 등 공식 출처로 해당 대회를 확인해 링크하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 3,
+     "location": "recentForm",
+     "reason": "최근 흐름이 2026년 윔블던 예선에서 멈춰, 2026년 9~10월 챌린저 결승 진출과 우승(커리어 최고 177위 도달과도 관련 가능) 같은 가장 최근 성적이 빠졌습니다.",
+     "fix": "2026년 하반기 챌린저 결과와 12월 순위를 날짜와 함께 최근 흐름에 넣으세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "playStyle '경기 영상을 볼 때 적어 볼 항목'",
+     "reason": "어느 선수에나 붙일 수 있는 일반 관전 체크리스트로, 이 선수에 대한 정보 가치가 낮습니다.",
+     "fix": "선수별 공식 기록(클레이 성적 등)으로 바꾸거나 줄이세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory",
+     "reason": "ATP 기사가 말한 2025년 이전 챌린저 결승 세 번(준우승)과 복식 커리어(최고 204위) 내용이 없습니다.",
+     "fix": "챌린저 단식 결승 전체와 복식 주요 기록을 공식 자료로 확인해 표에 넣으세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "순위 흐름 표",
+     "reason": "커리어 최고 177위 도달 시점을 '2026년 2월 이후'로만 적었는데, 2026년 하반기 챌린저 성적과 연결해 좁힐 수 있는 맥락이 빠졌습니다.",
+     "fix": "2026년 하반기 결과와 순위 변화를 함께 정리하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "그랜드슬램 표·recentForm",
+     "reason": "같은 사이트 다른 페이지는 '엔히크 호샤'(5회)·'야닉 한프만'으로 쓰는데 이 페이지는 '엔히키 호샤'·'야니크 한프만'으로 써 표기가 엇갈립니다.",
+     "fix": "사이트의 기존 표기로 통일하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "growthStory '그랜드슬램 출전' 첫 문단",
+     "reason": "'그 뒤 네 대회 모두 예선에 나섰지만'은 2026년 US오픈까지 나선 것처럼 읽혀, 바로 뒤의 '2026년 US오픈 예선 대진표에 이름이 없다'와 충돌해 보입니다.",
+     "fix": "'네 그랜드슬램 대회의 예선에 한 번씩 나섰지만(2025 US오픈, 2026 호주오픈·롤랑가로스·윔블던)'처럼 분명히 쓰세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "상단 스마트 태그(getSmartTags)",
+     "reason": "playStyle의 '클레이코트' 단어 때문에 'Clay Specialist' 태그가 붙지만, 클레이 전문 선수라는 공식 평가는 없습니다(우승 두 개가 클레이였다는 사실뿐).",
+     "fix": "'클레이' 단어가 태그를 만들지 않도록 표현을 바꾸거나(예: 'Red Clay' 대신 '흙 코트' 등) 태그 근거를 공식 자료로 보강하세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "FAQ '우승 기록이 있나요?'·'ATP 투어 본선 경기 기록은요?'",
+     "reason": "우승 질문에 2026년 타이틀이 빠졌고, 호주오픈 공식 페이지가 투어 전적을 0승 2패로 적는데 답은 리우오픈 1경기만 다뤄 두 번째 패배(데이비스컵 등)가 설명되지 않습니다.",
+     "fix": "2026년 타이틀을 넣고, 투어 전적 0승 2패의 다른 한 경기를 공식 자료로 확인해 답에 반영하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rioopen-wc",
+     "url": "https://www.rioopen.com/en/noticias/news/joao-lucas-reis-receives-wildcard-to-the-main-draw",
+     "official": true,
+     "checkedAt": "2026-12-24T00:20:00+09:00",
+     "claims": [
+      "2026-02-03 발표, 두 번째 본선 와일드카드, 2025 커리어 최고 시즌·200계단 이상 상승·당시 최고 187위",
+      "산타페 챌린저·코킴보 M25 모두 클레이 우승(M25 연도 없음)",
+      "첫 그랜드슬램은 US오픈 예선, 리우 예선 3회, 리우 ATP 500 본선 첫 출전",
+      "인용문, 데이비스컵 대표팀과 '막 도착(just arrived)'"
+     ]
+    },
+    {
+     "id": "rioopen-h2h",
+     "url": "https://www.rioopen.com/en/scores/head-to-head/singles/h997/r0a7",
+     "official": true,
+     "checkedAt": "2026-12-24T00:20:00+09:00",
+     "claims": [
+      "2000-03-26생, 178cm, 오른손, 양손 백핸드, 타이틀 0",
+      "2026 리우 R32 한프만 76(3) 64 승"
+     ]
+    },
+    {
+     "id": "rg-player",
+     "url": "https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva",
+     "official": true,
+     "checkedAt": "2026-12-24T00:20:00+09:00",
+     "claims": [
+      "헤시피, 1.77m, 오른손, 최고 177/204, 현재 180/500, 타이틀 0/0",
+      "2026 예선 1R 에메리(WC) 6-4 6-4 승, 2R 가우바스[12] 6-4 3-6 4-6 패, 본선·복식 기록 없음"
+     ]
+    },
+    {
+     "id": "ao-player",
+     "url": "https://ausopen.com/players/brazil/joao-lucas-reis-da-silva",
+     "official": true,
+     "checkedAt": "2026-12-24T00:20:00+09:00",
+     "claims": [
+      "오른손, 178cm, 단식 180·복식 500(09/12/2026 갱신), 커리어 전적 0-2, 호주오픈 기록 없음"
+     ]
+    },
+    {
+     "id": "ao-q1",
+     "url": "https://ausopen.com/articles/news/day-1-mens-qualifying-wins-hassan-faria-rocha",
+     "official": true,
+     "checkedAt": "2026-12-24T00:20:00+09:00",
+     "claims": [
+      "2026-01-12(월) 예선 1회전 호샤 6-2 6-4 승"
+     ]
+    },
+    {
+     "id": "wim-qs",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_QS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-24T00:20:00+09:00",
+     "claims": [
+      "2026 예선 1R 부드코프 셰르[8] 6-4 6-7(6) 6-1 승"
+     ]
+    },
+    {
+     "id": "uso-2025",
+     "url": "https://www.usopen.org/en_US/scores/draws/2025_MQ_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-24T00:20:00+09:00",
+     "claims": [
+      "2025 예선 1R 블록스[11] 6-2 6-1 승"
+     ]
+    },
+    {
+     "id": "uso-2026",
+     "url": "https://www.usopen.org/en_US/scores/draws/2026_MQ_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-24T00:20:00+09:00",
+     "claims": [
+      "2026 예선 대진에 이름 없음"
+     ]
+    },
+    {
+     "id": "atp-santafe",
+     "url": "https://www.atptour.com/en/news/prizmic-royer-bratislava-challenger-2025-final",
+     "official": true,
+     "checkedAt": "2026-12-24T00:20:00+09:00",
+     "claims": [
+      "2025-06-16 기사: 산타페 무실세트 우승, 결승 미돈[7] 6-4 6-3, 네 번째 챌린저 결승, 266위(최고보다 7계단 아래)"
+     ]
+    },
+    {
+     "id": "atp-ch-guide",
+     "url": "https://www.atptour.com/-/media/files/rankings-and-stats/atp-challenger-tour-media-guide.pdf",
+     "official": true,
+     "checkedAt": "2026-12-24T00:20:00+09:00",
+     "claims": [
+      "2026-11-16 갱신, 국가별 타이틀 표 Brazil 'Reis da Silva-1'(2026 시즌, 대회명 없음)"
+     ]
+    },
+    {
+     "id": "atp-tulln-tv",
+     "url": "https://www.atptour.com/en/atp-challenger-tour/challenger-tv/challenger-tv-search-results/2026-9556-ms001-tulln-joao-lucas-reis-da-silva-vs-mika-brunold/2026/9556/all",
+     "official": true,
+     "checkedAt": "2026-12-24T00:20:00+09:00",
+     "claims": [
+      "2026 툴른 챌린저 Reis da Silva vs Brunold 경기 존재(검색 결과 제목으로만 확인)"
+     ]
+    },
+    {
+     "id": "ttt-tulln",
+     "url": "https://tennistourtalk.com/137430/brunold-completes-fairytale-road-to-sunday-with-first-challenger-title-in-tulln",
+     "official": false,
+     "checkedAt": "2026-12-24T00:20:00+09:00",
+     "claims": [
+      "2026-09-13 툴른 결승 브루놀트 6-4 6-3 승, Reis da Silva 시즌 두 번째 챌린저 결승(페이지 누락)"
+     ]
+    },
+    {
+     "id": "ttt-antofagasta",
+     "url": "https://tennistourtalk.com/138123/reis-da-silva-claims-challenger-ciudad-de-antofagasta-crown-after-all-brazilian-final",
+     "official": false,
+     "checkedAt": "2026-12-24T00:20:00+09:00",
+     "claims": [
+      "2026-10-12 안토파가스타 챌린저 75 우승, 결승 세이보치 와일드[4] 7-6(2) 1-6 6-2, 그해 앞선 결승 2회 패(페이지 누락)"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "2026년 챌린저 결승 3회(2026년 10월 안토파가스타 우승, 9월 13일 툴른 준우승 등)를 ATP 공식 자료로 확인해 날짜·상대·점수와 함께 넣고, FAQ '우승 기록'과 미디어 가이드 문단·recentForm을 갱신하세요.",
+    "코킴보 M25 우승 연도를 ITF 공식 결과로 확인하거나 연도 단정을 빼세요.",
+    "데이비스컵 문장을 원문대로 '대표팀과 함께 막 도착했다'로 고치세요.",
+    "'Clay Specialist' 자동 태그를 만드는 '클레이' 표현을 정리하세요.",
+    "선수 이름 표기를 사이트 기존 표기(엔히크 호샤, 야닉 한프만)로 통일하고 '네 대회 모두 예선' 문장을 분명히 고치세요.",
+    "호주오픈 페이지의 투어 전적 0승 2패 중 리우 외 한 경기를 확인해 FAQ에 반영하세요."
+   ]
+  }
+ ]
+}
