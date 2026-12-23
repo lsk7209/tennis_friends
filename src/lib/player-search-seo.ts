@@ -1911,6 +1911,66 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     aliases: ["페데리코 치나","페데리코 시나","Federico Cina","치나"],
     focus: "2026 롤랑가로스 첫 승과 넥스트 젠 ATP 파이널스 자격 등 공식 자료로 확인한 기록",
   },
+  "alex-ritschard": {
+    title: "알렉산더 리차드(Alexander Ritschard) 프로필 | 2024년 첫 톱100·대학 테니스 출신",
+    description: "스위스의 알렉산더 리차드. 버지니아대학교 NCAA 단체전 우승, 2022 윔블던 투어 데뷔, 2024년 10월 세계 99위 첫 톱100 진입을 공식 자료로 정리했습니다.",
+    aliases: ["알렉산더 리차드","알렉스 리차드","Alexander Ritschard","Alex Ritschard","리차드"],
+    focus: "대학 테니스를 거쳐 만 30세에 처음 톱100에 든 과정과 공식 자료로 확인한 그랜드슬램 기록",
+  },
+  "alibek-kachmazov": {
+    title: "알리벡 카치마조프(Alibek Kachmazov) 프로필 | 최고 순위·기본 정보",
+    description: "러시아의 알리벡 카치마조프. 출생지, 키, 단식 최고 161위, 2026년 12월 순위, ATP 바이오에 나온 개인 정보를 공식 자료로 정리했습니다.",
+    aliases: ["알리벡 카치마조프","Alibek Kachmazov","카치마조프","카흐마조프"],
+    focus: "공식 선수 페이지로 확인한 기본 정보와 순위",
+  },
+  "carlos-taberner": {
+    title: "카를로스 타베르네르(Carlos Taberner) 프로필 | 2025 우마그 결승·커리어 최고 83위",
+    description: "스페인의 카를로스 타베르네르. 2025 우마그 첫 ATP 결승, 세룬돌로전 승리, 커리어 최고 83위와 그랜드슬램 본선 기록을 공식 자료로 정리했습니다.",
+    aliases: ["카를로스 타베르네르","카를로스 타베르너","Carlos Taberner","타베르네르"],
+    focus: "챌린저에서 ATP 투어 첫 결승까지의 기록과 그랜드슬램 본선 성적",
+  },
+  "gabriel-diallo": {
+    title: "가브리엘 디알로(Gabriel Diallo) 프로필 | 2025 스헤르토헨보스 우승·커리어 최고 33위",
+    description: "캐나다의 가브리엘 디알로. 2025 스헤르토헨보스 첫 투어 우승, 마드리드 8강, 커리어 최고 33위, 그랜드슬램 기록과 2026년 상황을 공식 자료로 정리했습니다.",
+    aliases: ["가브리엘 디알로","가브리엘 디알로우","Gabriel Diallo","디알로"],
+    focus: "대학 테니스에서 첫 투어 우승까지의 기록과 그랜드슬램 성적",
+  },
+  "harold-mayot": {
+    title: "아롤드 마요(Harold Mayot) 프로필 | 2020 호주오픈 주니어 우승·2023 윔블던 2회전",
+    description: "프랑스의 아롤드 마요. 2020 호주오픈 주니어 남자 단식 우승, 2023 메스 8강과 윔블던 첫 승, 단식 최고 103위를 공식 자료로 정리했습니다.",
+    aliases: ["아롤드 마요","해롤드 메이엇","해럴드 마요","Harold Mayot","마요"],
+    focus: "주니어 그랜드슬램 우승 이후 투어 기록과 그랜드슬램 본선 성적",
+  },
+  "hugo-dellien": {
+    title: "우고 델리엔(Hugo Dellien) 프로필 | 볼리비아 ATP 선수 기록",
+    description: "볼리비아의 우고 델리엔. 커리어 최고 64위(2022년 8월), 2023 코르도바 4강, 2025 로마 3회전 등 공식 기록 정리.",
+    aliases: ["Hugo Dellien","우고 델리엔","휴고 델리엔","델리엔"],
+    focus: "볼리비아 선수 최고 순위와 그랜드슬램·투어 주요 기록",
+  },
+  "luca-van-assche": {
+    title: "루카 반 아셰(Luca Van Assche) 프로필 | 프랑스 ATP 선수 기록",
+    description: "2021 롤랑가로스 주니어 챔피언, 2026 에스토릴 첫 ATP 타이틀을 딴 프랑스 선수 루카 반 아셰의 공식 기록 정리.",
+    aliases: ["Luca Van Assche","루카 반 아셰","반 아쉐","반아셰"],
+    focus: "주니어 챔피언 이후 첫 투어 타이틀과 그랜드슬램 기록",
+  },
+  "pedro-cachin": {
+    title: "페드로 카친(Pedro Cachin) 프로필 | 아르헨티나 전 ATP 선수 기록",
+    description: "2023 그슈타드에서 첫 ATP 타이틀을 딴 아르헨티나의 페드로 카친. 커리어 최고 48위, 2025년 은퇴 발표까지 공식 기록 정리.",
+    aliases: ["Pedro Cachin","페드로 카친","페드로 카친 은퇴","카친"],
+    focus: "2023 그슈타드 타이틀과 2025년 은퇴까지의 경력",
+  },
+  "timofei-skatov": {
+    title: "티모페이 스카토프(Timofey Skatov) 프로필 | 카자흐스탄 ATP 선수 기록",
+    description: "주니어 세계 1위 출신 카자흐스탄 선수 티모페이 스카토프. 커리어 최고 123위, 2024 데이비스컵 아르헨티나전 2승 등 공식 기록.",
+    aliases: ["Timofey Skatov","Timofei Skatov","티모페이 스카토프","스카토프"],
+    focus: "주니어 세계 1위 출신 카자흐스탄 선수의 투어·데이비스컵 기록",
+  },
+  "tomas-barrios": {
+    title: "토마스 바리오스 베라(Tomas Barrios Vera) 프로필 | 칠레 ATP 선수 기록",
+    description: "칠레의 토마스 바리오스 베라. 2023 윔블던 첫 그랜드슬램 승리, 2024년 1월 최고 93위, 챌린저 우승 7회 등 공식 기록.",
+    aliases: ["Tomas Barrios Vera","Tomas Barrios","토마스 바리오스","바리오스 베라"],
+    focus: "칠레 선수의 그랜드슬램 첫 승리와 챌린저 기록",
+  },
   "madison-keys": {
     title: "매디슨 키스 프로필 | 2025 호주오픈 우승·2017 US오픈 준우승·투어 11회 우승",
     description:

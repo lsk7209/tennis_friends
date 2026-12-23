@@ -1,0 +1,557 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-18T22:35:29+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/hugo-dellien, /players/luca-van-assche, /players/pedro-cachin, /players/timofei-skatov, /players/tomas-barrios (proposal-B.json의 5개 경로; 모두 src/data/players/female.ts에서 [slug] 페이지로 렌더, 정적 폴더 없음, new-30.ts·male.ts·scheduled-20.ts에 같은 키 없음 확인)",
+ "sourceAccess": "WebFetch로 직접 열람: 롤랑가로스 공식 선수 페이지 5개(연도별 그랜드슬램 표 포함), ATP 바이오 5개(반 아셰·바리오스는 저장본), ATP 기사 2개(카친 그슈타드 2023, 카친 은퇴 2025), 롤랑가로스 기사 2개(에스토릴 2026, 주니어 2021), 롤랑가로스 경기 기록 2022 SM090. 반 아셰 2026 RG 1·2회전 상대는 웹 검색 결과의 rolandgarros.com 경기 페이지(SM082·SM041) 제목으로만 확인. 호주오픈·윔블던·US오픈 대진표 PDF는 시간 제한으로 열지 않았고, 그랜드슬램 표는 롤랑가로스 선수 페이지 격자와 ATP 바이오로 대조함. 내부 링크 /utility/match-video-review-template, /players/andrey-rublev 존재 확인. hexagonStats 5개 모두 제거 확인.",
+ "items": [
+  {
+   "route": "/players/hugo-dellien",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 14,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 92,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "최고 64위(2022년 8월), 1983년 마르티네스 이후 최고 순위, 2023 코르도바 4강, 2025 로마 3회전, 챌린저 240승 133패(결승 15승 9패)가 ATP 바이오 원문과 정확히 일치합니다.",
+    "롤랑가로스 연도별 본선 기록(2019 2R, 2020 1R, 2022 2R, 2023 1R, 2025 1R, 2026 1R)과 US오픈 2019 2회전이 공식 선수 페이지 표와 일치하고, 2022 팀전 6-3 6-2 6-4·2시간 1분·시몬마티외 코트도 공식 경기 기록과 맞습니다.",
+    "hexagonStats와 근거 없는 스타일 문구가 모두 빠졌고, 2026 롤랑가로스 예선 통과는 ATP 바이오로 뒷받침됩니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 상자 백핸드",
+     "reason": "프로필 상자는 '투핸드'를 표시하지만 ATP 바이오·롤랑가로스 선수 페이지 어디에도 백핸드 형태가 없음. 본문 playStyle에서 미확인이라고 밝힌 점은 좋으나 상자 값 자체는 미검증.",
+     "fix": "공식 출처(그랜드슬램 선수 페이지·ATP 기사)로 확인되면 유지, 아니면 상자 표시를 미확인으로 처리할 방법을 검토."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory 그랜드슬램 표(호주오픈·윔블던 행)와 표 아래 설명",
+     "reason": "롤랑가로스 공식 선수 페이지 표는 호주오픈 1회전 연도(2020·2021·2023)와 윔블던 1회전 연도(2019·2022·2023·2025)를 모두 보여 주는데, 표는 '연도는 공식 페이지 표 참고'로 비워 두었습니다. 최고 라운드는 맞아 거부권 사유는 아니지만 공식 기록의 일부가 빠졌습니다.",
+     "fix": "호주오픈 행 연도를 '2020년, 2021년, 2023년', 윔블던 행 연도를 '2019년, 2022년, 2023년, 2025년'으로 채우고 '이 페이지는 해당 연도를 따로 적지 않았습니다' 문장을 삭제."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "그랜드슬램 표 근거",
+     "reason": "표가 롤랑가로스 선수 페이지 한 곳의 격자에만 기대며, 호주오픈·윔블던·US오픈 대진표로 교차 확인한 흔적이 없습니다.",
+     "fix": "연도를 채울 때 각 대회 공식 대진표(또는 ausopen.com 선수 페이지)를 근거 링크로 함께 표시."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "growthStory 그랜드슬램 표",
+     "reason": "독자가 가장 먼저 찾는 그랜드슬램 표에 연도 칸 두 개가 비어 있어 독자를 외부 페이지로 보냅니다.",
+     "fix": "위 facts 수정과 같이 연도를 채움."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "whyNotable·연도별 주요 기록",
+     "reason": "2025 로마 3회전(볼리비아 최초)의 상대·점수 등 대표 기록의 세부가 없습니다.",
+     "fix": "로마 대회 공식 결과 페이지에서 1·2회전 상대와 점수를 확인해 한 줄 추가."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "그랜드슬램 표 연도 칸",
+     "reason": "'연도는 공식 페이지 표 참고'는 편집 메모처럼 읽히는 문구입니다.",
+     "fix": "실제 연도로 교체."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "그랜드슬램 표",
+     "reason": "'그랜드슬램 최고 성적은 언제였나'라는 독자 질문에 두 대회는 답하지 않습니다.",
+     "fix": "연도 기입."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-dellien",
+     "url": "https://www.rolandgarros.com/en-us/players/24660-h.dellien",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "출생지 트리니다드, 1.80m, 오른손잡이",
+      "최고 64위·현재 108위",
+      "그랜드슬램 연도별 표: AO 1R 2020·2021·2023, RG 2R 2019·2022, W 1R 2019·2022·2023·2025, USO 2R 2019",
+      "백핸드 표시 없음"
+     ]
+    },
+    {
+     "id": "atp-dellien-bio",
+     "url": "https://www.atptour.com/en/players/hugo-dellien/da31/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "2022년 8월 최고 64위, 1983년 11월 마르티네스 60위 이후 최고",
+      "2023 코르도바 예선 통과·J. 세룬돌로 승리·4강",
+      "2025 로마 LL로 볼리비아 최초 3회전",
+      "챌린저 240-133, 결승 15-9",
+      "2018년 4월 16일~6월 7일 21승 1패·3회 우승",
+      "2019 리우 Q 8강, 25세 첫 투어 승리",
+      "2026년 4월 산타크루스데라시에라 프라도 앙헬로와 첫 볼리비아 결승, 둘 다 2026 RG 본선",
+      "백핸드 언급 없음(갱신 2026-05-23)"
+     ]
+    },
+    {
+     "id": "rg-2022-sm090",
+     "url": "https://www.rolandgarros.com/en-us/matches/2022/SM090",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "2022 RG 1R 델리엔 def. 팀 6-3 6-2 6-4, 2시간 1분, 시몬마티외 코트"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/luca-van-assche",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 21,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 14,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 90,
+   "verdict": "FAIL",
+   "vetoes": [
+    "signatureMatch(2026 에스토릴 결승) 설명이 공식 출처와 어긋남: 롤랑가로스 공식 기사(2026-07-27)는 반 아셰가 결정 세트에서 5-3 리드를 놓친(squandered) 뒤 7-5로 이겼다고 적었는데, 페이지는 '마지막 세트에서 5-3으로 앞선 뒤 경기를 마무리했고'라고 적어 리드를 지킨 것처럼 읽힘. 대표 경기에 대한 근거 없는 서술."
+   ],
+   "strengths": [
+    "2021년 6월 12일 롤랑가로스 주니어 결승 아르튀르 피스전 6-4 6-2, 14번째 프랑스 남자 주니어 챔피언, 2002년 이후 첫 프랑스인끼리 결승이 공식 기사와 일치합니다.",
+    "2026 에스토릴 결승 블록스전 6-4 4-6 7-5, 1번 시드 루블레프 승리, 5승 중 4경기 3세트, 첫 톱 50이 공식 기사와 일치합니다.",
+    "호주오픈 3회전(2024), 롤랑가로스 2회전(2023·2026), US오픈 2회전(2026)이 공식 선수 페이지 표와 맞고, ATP 바이오 40위와 RG 페이지 33위의 차이를 숨기지 않고 설명했습니다.",
+    "2026 롤랑가로스 1회전 가우바스·2회전 나카시마는 rolandgarros.com 경기 페이지(SM082, SM041)로 확인됩니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 상자 백핸드",
+     "reason": "프로필 상자는 '투핸드'를 표시하지만 ATP 바이오·롤랑가로스 선수 페이지 어디에도 백핸드 형태가 없음. 본문 playStyle에서 미확인이라고 밝힌 점은 좋으나 상자 값 자체는 미검증.",
+     "fix": "공식 출처(그랜드슬램 선수 페이지·ATP 기사)로 확인되면 유지, 아니면 상자 표시를 미확인으로 처리할 방법을 검토."
+    },
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "signatureMatch.description(2026 에스토릴 결승)",
+     "reason": "공식 기사는 결정 세트 5-3 리드를 놓쳤다가 7-5로 이겼다고 적었으나 페이지는 5-3에서 그대로 마무리한 것처럼 서술합니다.",
+     "fix": "'마지막 세트에서 5-3으로 앞선 뒤 경기를 마무리했고'를 '마지막 세트에서 5-3 리드를 지키지 못했지만 결국 7-5로 세트를 가져왔고'로 교체."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory 그랜드슬램 표 윔블던 행",
+     "reason": "롤랑가로스 공식 선수 페이지 표는 윔블던 1회전 연도(2023·2024·2026)를 보여 주는데 '연도는 공식 페이지 표 참고'로 비워 두었습니다.",
+     "fix": "윔블던 행 연도를 '2023년, 2024년, 2026년'으로 기입."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "recentForm 2026 롤랑가로스 상대",
+     "reason": "저자 스스로 1·2회전 상대를 검색 결과 제목으로만 확인했다고 밝혔고 본문에 경기 페이지 링크가 없습니다.",
+     "fix": "https://www.rolandgarros.com/en-us/matches/2026/SM082 와 /SM041 링크를 근거로 추가."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "signatureMatch 관전 제안·그랜드슬램 표",
+     "reason": "'3세트 5-3 이후 첫 포인트' 관전 제안이 실제 경기 흐름(리드를 놓침)을 반영하지 못하고, 표의 윔블던 연도가 비어 있습니다.",
+     "fix": "관전 제안을 '5-3 이후 5-5까지 따라잡힌 게임들'로 고치고 윔블던 연도 기입."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "연도별 주요 기록",
+     "reason": "2025년 기록이 비어 있고(공식 표에도 2025 그랜드슬램 없음) 그 이유나 공백을 설명하지 않습니다.",
+     "fix": "2025 시즌 공식 기록(출전·부상 여부)을 확인해 한 줄로 밝히거나 '공식 페이지에 2025 그랜드슬램 본선 기록 없음'을 명시."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "그랜드슬램 표 윔블던 연도 칸",
+     "reason": "'연도는 공식 페이지 표 참고'는 편집 메모처럼 읽힙니다.",
+     "fix": "실제 연도로 교체."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "signatureMatch",
+     "reason": "대표 경기 설명이 독자에게 결승 흐름을 잘못 전달합니다.",
+     "fix": "위 facts 수정 반영."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-vanassche",
+     "url": "https://www.rolandgarros.com/en-us/players/46560-l.van%20assche",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "출생지 볼루베생랑베르, 1.77m, 오른손잡이",
+      "최고 33위·현재 33위",
+      "AO 3R 2024, RG 2R 2023·2026, W 1R 2023·2024·2026, USO 2R 2026",
+      "백핸드 표시 없음"
+     ]
+    },
+    {
+     "id": "atp-vanassche-bio",
+     "url": "https://www.atptour.com/en/players/luca-van-assche/v0dz/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "주니어 세계 1위, 79-27",
+      "2023년 4월 18세 톱 100, 마이아 첫 챌린저",
+      "2023 RG 체키나토 승리, 2024 AO 28위 무세티 꺾고 3R",
+      "함부르크·메츠 2023, 마라케시 2026 8강",
+      "포 2023 챔피언십 포인트 2개 세이브, 3시간 56분",
+      "넥스트 젠 2023·2024 4강",
+      "2026년 8월 최고 40위(갱신 2026-08-28)",
+      "백핸드 언급 없음"
+     ]
+    },
+    {
+     "id": "rg-estoril-article",
+     "url": "https://www.rolandgarros.com/en-us/article/wta-atp-maiden-titles-tagger-prague-van-assche-estoril-halys-kitzbuhel-korpatsch-hamburg",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "에스토릴 결승 블록스 6-4 4-6 7-5",
+      "5승 중 4경기 3세트",
+      "톱 시드 루블레프 승리",
+      "결정 세트 5-3 리드를 놓쳤으나 승리(페이지 서술과 불일치)",
+      "톱 50 데뷔, 기사 2026-07-27"
+     ]
+    },
+    {
+     "id": "rg-junior-2021",
+     "url": "https://www.rolandgarros.com/en-us/article/rg2021-van-assche-clinches-boys-crown",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "2021-06-12 주니어 결승 피스 6-4 6-2",
+      "14번째 프랑스 남자 주니어 챔피언",
+      "2002년 이후 첫 프랑스인끼리 결승"
+     ]
+    },
+    {
+     "id": "rg-2026-sm082",
+     "url": "https://www.rolandgarros.com/en-us/matches/2026/SM082",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "2026 RG 1R 반 아셰 vs 가우바스(검색 결과의 공식 경기 페이지 제목으로 확인)"
+     ]
+    },
+    {
+     "id": "rg-2026-sm041",
+     "url": "https://www.rolandgarros.com/en-us/matches/2026/SM041",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "2026 RG 2R 반 아셰 vs 나카시마(검색 결과의 공식 경기 페이지 제목으로 확인)"
+     ]
+    }
+   ],
+   "requiredFixes": [
+    "signatureMatch.description에서 '마지막 세트에서 5-3으로 앞선 뒤 경기를 마무리했고'를 '마지막 세트에서 5-3 리드를 지키지 못했지만 결국 7-5로 이겼고'로 바꾸고, 관전 제안 문장도 그 흐름에 맞게 수정(롤랑가로스 공식 기사 2026-07-27: squandered a 5-3 lead in the decider).",
+    "growthStory 그랜드슬램 표 윔블던 행의 '연도는 공식 페이지 표 참고'를 '2023년, 2024년, 2026년'으로 교체(롤랑가로스 공식 선수 페이지 표)."
+   ]
+  },
+  {
+   "route": "/players/pedro-cachin",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 10,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 94,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "그랜드슬램 표(AO 1R 2023·2024, RG 2R 2022·2023, W 1R 2023, USO 3R 2022)가 롤랑가로스 공식 선수 페이지 표와 연도까지 완전히 일치합니다.",
+    "그슈타드 결승 라모스비놀라스전 3-6 6-0 7-5, 2시간 23분, 28세, 라이브 49위가 ATP 기사와 일치합니다.",
+    "2025년 11월 5일 ATP 기사(인스타그램 은퇴 발표, 6월 리옹 챌린저 마지막 경기, 360위 때 6만 유로 대출)로 은퇴 상태를 정확히 반영하고 careerStatus도 맞췄습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 상자 백핸드",
+     "reason": "프로필 상자는 '투핸드'를 표시하지만 ATP 바이오·롤랑가로스 선수 페이지 어디에도 백핸드 형태가 없음. 본문 playStyle에서 미확인이라고 밝힌 점은 좋으나 상자 값 자체는 미검증.",
+     "fix": "공식 출처(그랜드슬램 선수 페이지·ATP 기사)로 확인되면 유지, 아니면 상자 표시를 미확인으로 처리할 방법을 검토."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory 연도별 주요 기록 2013년 항목",
+     "reason": "ATP 바이오는 주니어 최고 8위를 적었지만 그 시점을 2013년으로 밝히지 않았습니다(2013년은 오펜바흐 우승 연도).",
+     "fix": "'2013년: 오펜바흐 ITF 주니어 대회 우승(주니어 최고 순위 8위)'처럼 순위의 연도를 단정하지 않게 수정."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "recentForm·fanAppeal",
+     "reason": "은퇴 발표 날짜가 기사에서 '월요일'로만 나오는데 정확한 날짜를 확인하지 않았고, 인용문은 원문(I still had faith in myself)의 의역입니다.",
+     "fix": "인용을 '아직 나 자신을 믿고 있었기에 모든 것을 걸었다'에 가깝게 다듬고 출처 문장을 그대로 반영."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "페이지 상단 태그",
+     "reason": "playStyle의 '클레이' 단어 때문에 getSmartTags가 'Clay Specialist' 태그를 붙입니다. 공식 출처에 클레이 전문가라는 평가는 없습니다.",
+     "fix": "playStyle 문장을 '마드리드, 프라하-2, 토디, 산토도밍고 챌린저에서 우승'처럼 '클레이' 단어 없이 고쳐 태그가 나오지 않게 함."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "연도별 주요 기록 2024년",
+     "reason": "2024년(AO·RG 1회전)부터 은퇴까지의 흐름이 비어 있습니다.",
+     "fix": "2024 시즌 공식 기록을 한 줄로 추가."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "Clay Specialist 태그",
+     "reason": "근거 없는 플레이 스타일 태그가 '스타일을 단정하지 않는다'는 본문 의도와 충돌합니다.",
+     "fix": "위 usefulness 수정과 같음."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-cachin",
+     "url": "https://www.rolandgarros.com/en-us/players/29107-p.cachin",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "출생지 벨빌, 1.85m, 오른손잡이",
+      "최고 48위, 현재 순위 '-'",
+      "그랜드슬램 표 전체",
+      "백핸드 표시 없음"
+     ]
+    },
+    {
+     "id": "atp-cachin-bio",
+     "url": "https://www.atptour.com/en/players/pedro-cachin/cg04/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "2023년 8월 최고 48위",
+      "주니어 최고 8위, 2013 오펜바흐",
+      "2014년 19세 바르셀로나 이주",
+      "2015년 9월 톱 200, 2022년 6월 톱 150·7월 톱 100",
+      "2019 코르도바 Q 8강(노리·카레뇨부스타)",
+      "2022 USO 3R(베데네·홀트 5세트 TB)",
+      "2022 챌린저 38-11, 마드리드·프라하-2·토디·산토도밍고",
+      "2023 마드리드 4R·티아포 승리, 그슈타드 첫 타이틀",
+      "백핸드 언급 없음"
+     ]
+    },
+    {
+     "id": "atp-gstaad-2023",
+     "url": "https://www.atptour.com/en/news/cachin-ramos-vinolas-gstaad-2023-final",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "2023-07-23 기사, 3-6 6-0 7-5, 2시간 23분, 28세, 라이브 49위"
+     ]
+    },
+    {
+     "id": "atp-cachin-retire",
+     "url": "https://www.atptour.com/en/news/cachin-retirement-2025-tribute",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "2025-11-05 기사, 인스타그램 은퇴 발표",
+      "마지막 경기 2025년 6월 리옹 챌린저",
+      "360위 때 6만 유로 대출 발언",
+      "2023년 최고 48위"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/timofei-skatov",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 13,
+    "language": 10,
+    "intent": 10,
+    "accessibility": 5
+   },
+   "total": 95,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "그랜드슬램 표(AO 2022, RG 2023, USO 2023·2024 모두 1회전, 윔블던 없음)가 롤랑가로스 공식 선수 페이지와 연도까지 일치하고, 예선 통과 표시는 ATP 바이오로 뒷받침됩니다.",
+    "주니어 세계 1위·90승 33패, 2022년 3월 톱 200, 2023년 9월 최고 123위, 2024 데이비스컵 세룬돌로·에체베리 승리, 바스타드 8강, 파르마·아우크스부르크 우승이 ATP 바이오와 일치합니다.",
+    "2026 롤랑가로스 예선 1회전 블랜치전 6-1 6-2 패배와 현재 195위를 공식 페이지 그대로 옮겼고, nameEn을 공식 표기 Timofey로 고쳤습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 상자 백핸드",
+     "reason": "프로필 상자는 '투핸드'를 표시하지만 ATP 바이오·롤랑가로스 선수 페이지 어디에도 백핸드 형태가 없음. 본문 playStyle에서 미확인이라고 밝힌 점은 좋으나 상자 값 자체는 미검증.",
+     "fix": "공식 출처(그랜드슬램 선수 페이지·ATP 기사)로 확인되면 유지, 아니면 상자 표시를 미확인으로 처리할 방법을 검토."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "whyNotable·연도별 기록",
+     "reason": "ATP 바이오가 2024년 8월 갱신본이라 2024년 하반기~2026년 기록은 롤랑가로스 페이지 한 곳에만 기댑니다.",
+     "fix": "2025~2026 시즌 공식 결과(ATP 뉴스·대회 페이지)를 하나 더 근거로 추가."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "2025~2026 시즌 흐름이 순위 한 줄과 RG 예선 패배뿐입니다.",
+     "fix": "2025~2026 주요 결과를 한두 줄 보강."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "연도별 주요 기록",
+     "reason": "연표가 2024년에서 멈춰 있습니다.",
+     "fix": "2025·2026년 항목을 공식 근거와 함께 추가."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-skatov",
+     "url": "https://www.rolandgarros.com/en-us/players/42296-t.skatov",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "출생지 페트로파블롭스크, 카자흐스탄, 1.72m, 오른손잡이",
+      "최고 123위·현재 195위",
+      "AO 2022 1R, RG 2023 1R, USO 2023·2024 1R, 윔블던 없음",
+      "2026 RG 예선 1R D. Blanch 6-1 6-2 패",
+      "백핸드 표시 없음"
+     ]
+    },
+    {
+     "id": "atp-skatov-bio",
+     "url": "https://www.atptour.com/en/players/timofey-skatov/s0gr/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "주니어 세계 1위, ITF 주니어 90-33, 드레이퍼·무세티·나카시마 승리",
+      "2022년 3월 톱 200",
+      "2023년 9월 최고 123위",
+      "2024 데이비스컵 22위 세룬돌로·28위 에체베리 승리",
+      "2024 바스타드 Q 8강·27위 흐리크스포어 승리",
+      "2020 아스타나 WC 데뷔, 2021 세피 상대 첫 승",
+      "2022 AO·2023 RG·2023·2024 USO 예선 통과",
+      "파르마 2022·아우크스부르크 2024",
+      "백핸드 언급 없음"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/tomas-barrios",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 15,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 10,
+    "intent": 10,
+    "accessibility": 5
+   },
+   "total": 97,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "그랜드슬램 표(AO 1R 2022, RG 본선 없음, W 2R 2023, USO 1R 2026)가 롤랑가로스 공식 선수 페이지와 일치하고, 예선 통과 표시는 ATP 바이오(2021 W, 2022 AO, 2023 W, 2026 USO)와 맞습니다.",
+    "2024년 1월 최고 93위, 2023 윔블던 1회전 바에스 승리, 2023 코르도바 WC 8강, 챌린저 206승 139패·결승 7승 10패와 우승 7개 대회·연도가 ATP 바이오와 정확히 일치합니다.",
+    "2026 롤랑가로스 예선 2회전 패배와 현재 205위를 공식 페이지 그대로 반영했고 이름을 공식 표기 Tomas Barrios Vera에 맞췄습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 상자 백핸드",
+     "reason": "프로필 상자는 '투핸드'를 표시하지만 ATP 바이오·롤랑가로스 선수 페이지 어디에도 백핸드 형태가 없음. 본문 playStyle에서 미확인이라고 밝힌 점은 좋으나 상자 값 자체는 미검증.",
+     "fix": "공식 출처(그랜드슬램 선수 페이지·ATP 기사)로 확인되면 유지, 아니면 상자 표시를 미확인으로 처리할 방법을 검토."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "signatureMatch",
+     "reason": "대표 경기(2023 윔블던 1회전)의 점수·날짜가 없어 독자가 영상을 찾기 어렵습니다.",
+     "fix": "윔블던 공식 대진표(PDF)에서 점수를 확인해 추가."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "연도별 주요 기록",
+     "reason": "2023 윔블던 2회전 패배 상대 등 그랜드슬램 최고 성적의 세부가 없습니다.",
+     "fix": "윔블던 2023 공식 대진표로 2회전 상대·점수 추가."
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-barrios",
+     "url": "https://www.rolandgarros.com/en-us/players/33931-t.barrios-vera",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "출생지 치얀, 1.90m, 오른손잡이",
+      "최고 93위·현재 205위",
+      "AO 1R 2022, W 1R 2021·2R 2023, USO 1R 2026, RG 본선 없음",
+      "2026 RG 예선 2R 패(L. Pavlovic)",
+      "백핸드 형태 표시 없음"
+     ]
+    },
+    {
+     "id": "atp-barrios-bio",
+     "url": "https://www.atptour.com/en/players/tomas-barrios-vera/bs86/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T22:35:29+09:00",
+     "claims": [
+      "2024년 1월 최고 93위",
+      "2023 W Q, 1R 바에스 승리",
+      "2023 코르도바 WC 8강, 우승자 바에스에게 패",
+      "2021 W·2022 AO·2026 USO 예선 통과",
+      "챌린저 206-139, 결승 7-10, 우승 7개 대회",
+      "2015 RG 주니어 8강(프리츠), 주니어 5위",
+      "톱 300 2018, 톱 200 2021, 2020 산티아고 WC 데뷔·타베르네르 첫 승",
+      "'Favourite shot is backhand'(백핸드 형태는 없음)"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  }
+ ]
+}

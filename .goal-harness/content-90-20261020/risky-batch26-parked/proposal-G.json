@@ -1,0 +1,1222 @@
+{
+ "author": "Risky batch 26 ATP authors A and B (executor); Ritschard and Van Assche corrected by the integrator after the first review; image paths set to the placeholder by the integrator before the delta re-review",
+ "items": [
+  {
+   "route": "/players/alibek-kachmazov",
+   "readerQuestion": "알리벡 카치마조프는 어떤 선수이고, 공식 기록상 순위와 그랜드슬램 경력은 어떤가?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alibek-kachmazov",
+     "field": "longBio",
+     "newValue": "러시아 블라디캅카스 출생의 오른손잡이 선수 알리벡 카치마조프. 롤랑가로스 공식 페이지 기준 키 1.85m, 단식 최고 161위이며, 2026년 12월 9일 호주오픈 공식 페이지 기준 단식 348위입니다. 그랜드슬램 본선 출전 기록은 공식 페이지에 없습니다."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alibek-kachmazov",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "러시아 블라디캅카스 출생의 오른손잡이 선수로, 롤랑가로스 공식 페이지 기준 단식 최고 161위입니다.",
+      "whyNotable": "<p>알리벡 카치마조프(Alibek Kachmazov)는 러시아 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/44000-a.kachmazov\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>에 따르면 북오세티야 블라디캅카스 출생, 키 1.85m, 오른손잡이이며 최고 단식 순위는 161위입니다(날짜 표기 없음). 2026년 12월 기준 나이는 24세로 나오고, 생년월일과 백핸드 형태는 표기되지 않았습니다.</p><p>같은 페이지에는 롤랑가로스 본선 출전 횟수가 0으로 나오고, 다른 그랜드슬램 단식 기록도 없습니다. 이 페이지는 투어 하위 단계에서 뛰는 선수의 공식 기본 정보를 정리한 것입니다.</p>",
+      "playStyle": "<p>공식 자료는 카치마조프의 경기 방식을 평가하지 않아, 이 페이지는 스타일 평가나 능력치 점수를 싣지 않았습니다. <a href=\"https://www.atptour.com/en/players/alibek-kachmazov/k0e6/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>의 개인 정보란에는 본인이 꼽은 좋아하는 샷이 리턴, 좋아하는 코트가 하드코트라고 적혀 있습니다. 이는 선수 본인의 선호이며 성적을 평가한 것이 아닙니다.</p><h3>관전 기록표 (편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"관전 기록표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 기록표(편집부 제안)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">첫 서브 포인트</th><td>첫 서브가 들어간 포인트의 득실</td></tr><tr><th scope=\"row\">세컨드 서브 포인트</th><td>세컨드 서브 포인트의 득실</td></tr><tr><th scope=\"row\">긴 랠리</th><td>9구 이상 랠리의 득실</td></tr></tbody></table></div><p>위 표는 관전용 편집부 제안이며, 이 선수의 기술을 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<p><a href=\"https://www.atptour.com/en/players/alibek-kachmazov/k0e6/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 여섯 살에 테니스를 시작했고, 이후 실력을 키울 근거지를 찾아 유럽으로 옮겼습니다. 테니스 우상으로는 피트 샘프러스, 마라트 사핀, 로저 페더러를 꼽았고, 좋아하는 투어 도시는 헬싱키입니다.</p><p>ATP 바이오의 연도별 기록란과 커리어 최고 순위 날짜는 비어 있어, 이 페이지는 연도별 성적을 적지 않았습니다.</p>",
+      "fanAppeal": "<p><a href=\"https://www.atptour.com/en/players/alibek-kachmazov/k0e6/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>의 개인 정보란에 따르면 별명은 알리(Ali), 러시아어와 영어를 쓰며, 좋아하는 책은 팀 그로버의 『Relentless』, 좋아하는 영화는 「Peaceful Warrior」입니다.</p>",
+      "recentForm": "<p><a href=\"https://ausopen.com/players/alibek-kachmazov\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>(2026년 12월 9일 멜버른 시각 갱신)에 단식 348위로 나옵니다. 은퇴 발표는 공식 자료에서 찾지 못했습니다. 2026년 경기별 결과는 공식 자료에서 확인하지 못해 적지 않았습니다.</p>",
+      "faq": [
+       {
+        "question": "알리벡 카치마조프의 최고 순위는?",
+        "answer": "롤랑가로스 공식 선수 페이지 기준 단식 최고 161위입니다. 달성 날짜는 공식 페이지에 나오지 않습니다."
+       },
+       {
+        "question": "지금 순위는 몇 위인가요?",
+        "answer": "호주오픈 공식 선수 페이지(2026년 12월 9일 갱신)에 348위로 나옵니다."
+       },
+       {
+        "question": "그랜드슬램 본선에 나간 적이 있나요?",
+        "answer": "롤랑가로스 공식 선수 페이지에는 롤랑가로스 본선 출전 횟수가 0으로 나오고, 다른 그랜드슬램 단식 기록도 없습니다."
+       },
+       {
+        "question": "키와 주 사용 손은?",
+        "answer": "롤랑가로스 공식 선수 페이지에 키 1.85m, 오른손잡이로 나옵니다. 백핸드 형태는 공식 페이지에서 확인하지 못했습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "alibek-kachmazov",
+     "field": "title",
+     "newValue": "알리벡 카치마조프(Alibek Kachmazov) 프로필 | 최고 순위·기본 정보"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "alibek-kachmazov",
+     "field": "description",
+     "newValue": "러시아의 알리벡 카치마조프. 출생지, 키, 단식 최고 161위, 2026년 12월 순위, ATP 바이오에 나온 개인 정보를 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "alibek-kachmazov",
+     "field": "aliases",
+     "newValue": [
+      "알리벡 카치마조프",
+      "Alibek Kachmazov",
+      "카치마조프",
+      "카흐마조프"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "alibek-kachmazov",
+     "field": "focus",
+     "newValue": "공식 선수 페이지로 확인한 기본 정보와 순위"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alibek-kachmazov",
+     "field": "image",
+     "newValue": "/images/players/placeholder-tennis-player.svg"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/44000-a.kachmazov",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "블라디캅카스(북오세티야) 출생, 키 1.85m, 오른손잡이, 24세",
+      "최고 단식 순위 161위",
+      "롤랑가로스 본선 출전 0회, 다른 그랜드슬램 단식 기록 없음"
+     ],
+     "limitations": "생년월일·백핸드·최고 순위 날짜 없음. 예선 기록은 다루지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://ausopen.com/players/alibek-kachmazov",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "단식 348위(2026년 12월 9일 멜버른 시각 갱신)"
+     ],
+     "limitations": "최고 순위·출전 기록 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/alibek-kachmazov/k0e6/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "별명 Ali, 러시아어·영어",
+      "여섯 살에 시작, 유럽으로 근거지 이동",
+      "좋아하는 샷 리턴, 좋아하는 코트 하드코트, 좋아하는 도시 헬싱키",
+      "우상 샘프러스·사핀·페더러",
+      "좋아하는 책 Relentless(Tim Grover), 영화 Peaceful Warrior"
+     ],
+     "limitations": "WebFetch 저장본(2026-11-12). 연도별 기록·커리어 최고 순위 칸이 템플릿 자리표시자로 비어 있음."
+    }
+   ],
+   "removedClaims": [
+    "러시아의 하드코트 스페셜리스트(본인 선호만 확인됨)",
+    "hexagonStats 능력치 점수 전체",
+    "날짜·상대 없는 '커리어 베스트 매치'",
+    "근거 없는 스타일·성장 서술"
+   ],
+   "notes": "female.ts의 alibek-kachmazov 항목이 렌더링됨. hexagonStats 제외. 저장된 backhand 'Two-handed'는 공식 자료로 확인하지 못했으나 반박 자료도 없어 그대로 둠(본문에 미확인 명시). 국가 '러시아'는 출생지 기준으로 유지."
+  },
+  {
+   "route": "/players/carlos-taberner",
+   "readerQuestion": "카를로스 타베르네르는 어떤 기록을 가진 선수이고, 그랜드슬램과 투어에서 어디까지 올라갔나?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "carlos-taberner",
+     "field": "longBio",
+     "newValue": "스페인 발렌시아 출생의 오른손잡이 선수 카를로스 타베르네르. 2020년 이아시에서 첫 챌린저 우승, 2021년 처음 100위 안에 들었고, 2025년 우마그에서 첫 ATP 투어 결승에 올라 그해 8월 커리어 최고 83위를 기록했습니다(ATP 바이오)."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "carlos-taberner",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "스페인 발렌시아 출신으로 2025년 우마그에서 첫 ATP 투어 결승에 올랐고 커리어 최고 83위를 기록한 선수입니다.",
+      "whyNotable": "<p>카를로스 타베르네르(Carlos Taberner)는 스페인 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/35329-c.taberner\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>에 따르면 발렌시아 출생, 키 1.82m, 오른손잡이이며 최고 단식 순위는 83위입니다. 2026년 12월 기준 나이는 29세로 나오고, 생년월일과 백핸드 형태는 표기되지 않았습니다.</p><p><a href=\"https://www.atptour.com/en/players/carlos-taberner/te16/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 29일 갱신본)는 2025년 8월 커리어 최고 83위, 같은 해 우마그에서 첫 ATP 투어 결승 진출, 세계 19위 프란시스코 세룬돌로를 3시간 21분 만에 꺾은 경기를 커리어 최대 승리로 적고 있습니다.</p>",
+      "playStyle": "<p>공식 자료는 타베르네르의 경기 방식을 평가하지 않아, 이 페이지는 스타일 평가나 능력치 점수를 싣지 않았습니다. <a href=\"https://www.atptour.com/en/players/carlos-taberner/te16/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에는 주니어 시절 클레이코트에서 훗날 톱10에 오른 후르카치, 루드, 치치파스를 이긴 적이 있다고 나옵니다. 이는 주니어 시절 기록이며 현재 경기력 평가가 아닙니다.</p><h3>관전 기록표 (편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"관전 기록표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 기록표(편집부 제안)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">첫 서브 포인트</th><td>첫 서브가 들어간 포인트의 득실</td></tr><tr><th scope=\"row\">세컨드 서브 포인트</th><td>세컨드 서브 포인트의 득실</td></tr><tr><th scope=\"row\">긴 랠리</th><td>9구 이상 랠리의 득실</td></tr></tbody></table></div><p>위 표는 관전용 편집부 제안이며, 이 선수의 기술을 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<p><a href=\"https://www.atptour.com/en/players/carlos-taberner/te16/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>의 주요 기록입니다.</p><ul><li>2017년: 반야루카·시비우 챌린저에서 연달아 결승에 오르며 만 20세에 처음 200위 안 진입</li><li>2018년: 몽펠리에에서 ATP 투어 첫 승, 롤랑가로스 예선 통과</li><li>2020년: 이아시에서 첫 챌린저 우승</li><li>2021년: 아스타나에서 첫 ATP 투어 8강, 롤랑가로스 예선 두 번째 통과, 10월 처음 100위 안 진입</li><li>2025년: 8월 커리어 최고 83위, 우마그에서 첫 ATP 투어 결승 진출</li></ul><div class=\"table-wrapper\" role=\"region\" aria-label=\"타베르네르 그랜드슬램 본선 기록\" tabindex=\"0\"><table><caption>카를로스 타베르네르 그랜드슬램 본선 단식 최고 성적(롤랑가로스 공식 선수 페이지)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">본선 단식 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>2022년, 2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전</td><td>2018년, 2021년, 2022년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2022년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>2021년, 2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/35329-c.taberner\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 그랜드슬램 단식 기록. 네 대회 모두 본선 최고 성적은 1회전입니다.</p>",
+      "signatureMatch": {
+       "title": "2025년 우마그, 프란시스코 세룬돌로(Francisco Cerundolo) 상대 승리",
+       "date": "2025",
+       "description": "ATP 바이오가 커리어 최대 승리로 꼽은 경기로, 당시 세계 19위이자 디펜딩 챔피언을 3시간 21분 만에 꺾었습니다. 같은 대회에서 첫 ATP 투어 결승에 올랐습니다.",
+       "sourceUrl": "https://www.atptour.com/en/news/taberner-cerundolo-umag-2025-wednesday"
+      },
+      "fanAppeal": "<p><a href=\"https://www.atptour.com/en/players/carlos-taberner/te16/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에 따르면 챌린저 단식 우승 9회가 모두 2020년 8월 투어 재개 이후에 나왔습니다. 2025년 우마그 결승 진출로 처음 ATP 투어 결승 무대를 밟았습니다.</p>",
+      "recentForm": "<p><a href=\"https://www.rolandgarros.com/en-us/players/35329-c.taberner\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>에 따르면 2026년 호주오픈과 2026년 US오픈 본선에 나서 각각 1회전에서 졌습니다. 같은 페이지의 현재 순위 칸은 비어 있어('-' 표기) 이 페이지는 현재 순위를 적지 않았습니다. 은퇴 발표는 공식 자료에서 찾지 못했습니다.</p>",
+      "faq": [
+       {
+        "question": "카를로스 타베르네르의 최고 순위는?",
+        "answer": "ATP 바이오 기준 2025년 8월 커리어 최고 83위입니다. 롤랑가로스 공식 선수 페이지도 최고 단식 순위를 83위로 적고 있습니다."
+       },
+       {
+        "question": "ATP 투어 우승이 있나요?",
+        "answer": "공식 자료로 확인한 것은 2025년 우마그 결승 진출입니다. ATP 투어 우승 기록은 확인하지 못했습니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "롤랑가로스 공식 선수 페이지 기준 네 대회 모두 1회전입니다(호주오픈 2022·2026, 롤랑가로스 2018·2021·2022, 윔블던 2022, US오픈 2021·2026)."
+       },
+       {
+        "question": "키와 주 사용 손은?",
+        "answer": "롤랑가로스 공식 선수 페이지에 키 1.82m, 오른손잡이로 나옵니다. 백핸드 형태는 공식 페이지에서 확인하지 못했습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "carlos-taberner",
+     "field": "title",
+     "newValue": "카를로스 타베르네르(Carlos Taberner) 프로필 | 2025 우마그 결승·커리어 최고 83위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "carlos-taberner",
+     "field": "description",
+     "newValue": "스페인의 카를로스 타베르네르. 2025 우마그 첫 ATP 결승, 세룬돌로전 승리, 커리어 최고 83위와 그랜드슬램 본선 기록을 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "carlos-taberner",
+     "field": "aliases",
+     "newValue": [
+      "카를로스 타베르네르",
+      "카를로스 타베르너",
+      "Carlos Taberner",
+      "타베르네르"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "carlos-taberner",
+     "field": "focus",
+     "newValue": "챌린저에서 ATP 투어 첫 결승까지의 기록과 그랜드슬램 본선 성적"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "carlos-taberner",
+     "field": "image",
+     "newValue": "/images/players/placeholder-tennis-player.svg"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/35329-c.taberner",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "발렌시아 출생, 키 1.82m, 오른손잡이, 29세",
+      "최고 단식 순위 83위",
+      "롤랑가로스 2018·2021·2022 1회전, 호주오픈 2022·2026 1회전, 윔블던 2022 1회전, US오픈 2021·2026 1회전"
+     ],
+     "limitations": "생년월일·백핸드 없음. 현재 순위 칸이 '-'. 패배 상대는 표기되지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/carlos-taberner/te16/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2017 반야루카·시비우 챌린저 결승, 만 20세 톱200",
+      "2018 몽펠리에 투어 첫 승(곰보스), 롤랑가로스 예선 통과",
+      "2020 이아시 첫 챌린저 우승",
+      "2021 아스타나 첫 투어 8강, 롤랑가로스 예선 통과, 10월 톱100",
+      "2025년 8월 커리어 최고 83위, 세계 19위 F. 세룬돌로전 3시간 21분 승리(커리어 최대 승리), 우마그 첫 투어 결승",
+      "챌린저 우승 9회 모두 2020년 8월 이후",
+      "주니어 시절 클레이에서 후르카치·루드·치치파스 상대 승리"
+     ],
+     "limitations": "WebFetch 저장본(2026-11-15), '2026년 8월 29일 갱신' 표기. 2026년 연도별 기록은 없음. 우마그 결승 상대는 적혀 있지 않아 본문에 쓰지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/taberner-cerundolo-umag-2025-wednesday",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2025 우마그에서 디펜딩 챔피언 프란시스코 세룬돌로를 꺾음"
+     ],
+     "limitations": "기사 제목으로만 확인(검색 결과 제목), 본문은 열지 않음. 라운드·스코어는 확인하지 않아 본문에 쓰지 않음. 3시간 21분은 ATP 바이오 근거."
+    }
+   ],
+   "removedClaims": [
+    "클레이 코트에서 강한 스페인의 베이스라이너(공식 평가 없음)",
+    "hexagonStats 능력치 점수 전체",
+    "날짜·상대 없는 '커리어 베스트 매치'"
+   ],
+   "notes": "female.ts의 carlos-taberner 항목이 렌더링됨. hexagonStats 제외. backhand 'Two-handed'는 공식 미확인이나 반박 자료 없어 유지. 세룬돌로전의 라운드는 공식 자료로 확인하지 못해 적지 않음. signatureMatch의 '디펜딩 챔피언'은 ATP 기사 제목(defending Umag champ)에 근거하며 기사 본문은 열지 않았음."
+  },
+  {
+   "route": "/players/harold-mayot",
+   "readerQuestion": "아롤드 마요는 주니어 시절 이후 어떤 기록을 남겼고, 지금 순위는 어느 정도인가?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "harold-mayot",
+     "field": "longBio",
+     "newValue": "프랑스 메스 출생의 오른손잡이 선수 아롤드 마요. 주니어 세계 1위 출신으로 2020년 호주오픈 주니어 남자 단식을 우승했고, 2023년 윔블던에서 그랜드슬램 본선 첫 승을 거뒀습니다. 롤랑가로스 공식 페이지 기준 단식 최고 103위, 2026년 11월 25일 호주오픈 공식 페이지 기준 208위."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "harold-mayot",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2020년 호주오픈 주니어 남자 단식 우승자로, 2023년 윔블던에서 그랜드슬램 본선 첫 승을 거둔 프랑스 선수입니다.",
+      "whyNotable": "<p>아롤드 마요(Harold Mayot)는 프랑스 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/42442-h.mayot\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>에 따르면 메스 출생, 키 1.8m, 오른손잡이이며 최고 단식 순위는 103위입니다(날짜 표기 없음). 2026년 12월 기준 나이는 24세로 나오고, 생년월일과 백핸드 형태는 표기되지 않았습니다.</p><p><a href=\"https://www.atptour.com/en/players/harold-mayot/m0g4/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2024년 5월 22일 갱신본)에 따르면 주니어 세계 1위 출신으로, 2020년 호주오픈 주니어 남자 단식 결승에서 복식 파트너 아르튀르 카조(Arthur Cazaux)를 이겨 2006년 이후 처음으로 이 대회 주니어 단식을 우승한 프랑스 선수가 됐습니다.</p>",
+      "playStyle": "<p>공식 자료는 마요의 경기 방식을 평가하지 않아, 이 페이지는 스타일 평가나 능력치 점수를 싣지 않았습니다.</p><h3>관전 기록표 (편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"관전 기록표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 기록표(편집부 제안)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">첫 서브 포인트</th><td>첫 서브가 들어간 포인트의 득실</td></tr><tr><th scope=\"row\">세컨드 서브 포인트</th><td>세컨드 서브 포인트의 득실</td></tr><tr><th scope=\"row\">긴 랠리</th><td>9구 이상 랠리의 득실</td></tr></tbody></table></div><p>위 표는 관전용 편집부 제안이며, 이 선수의 기술을 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<p><a href=\"https://www.atptour.com/en/players/harold-mayot/m0g4/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>의 주요 기록입니다. 열두 살 생일까지 고티에 스토페르(Gautier Stauffer) 코치에게 배웠습니다.</p><ul><li>2020년: 3월 처음 500위 안 진입, 마르세유에서 ATP 투어 데뷔, 와일드카드로 롤랑가로스 본선 데뷔, 호주오픈 주니어 남자 단식 우승</li><li>2022년: 탐페레 챌린저 결승</li><li>2023년: 5월 처음 200위 안 진입, 고향 메스 대회에서 예선을 거쳐 첫 ATP 8강, 윔블던 예선 통과 후 뱅자맹 봉지(Benjamin Bonzi)를 이겨 투어 레벨 첫 승, 마요르카 챌린저 결승</li><li>2024년: 와일드카드로 몽펠리에 8강, 바를레타 챌린저 결승</li></ul><div class=\"table-wrapper\" role=\"region\" aria-label=\"마요 그랜드슬램 본선 기록\" tabindex=\"0\"><table><caption>아롤드 마요 그랜드슬램 본선 단식 기록(롤랑가로스 공식 선수 페이지)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">본선 단식 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">롤랑가로스</th><td>1회전</td><td>2020년, 2024년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2023년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/42442-h.mayot\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 그랜드슬램 단식 기록. 이 페이지에는 호주오픈·US오픈 본선 기록이 나오지 않습니다(주니어 기록 제외).</p>",
+      "signatureMatch": {
+       "title": "2020년 호주오픈 주니어 남자 단식 우승",
+       "date": "2020",
+       "description": "결승에서 복식 파트너 아르튀르 카조(Arthur Cazaux)를 이겼고, ATP 바이오에 따르면 2006년 이후 이 대회 주니어 단식을 우승한 첫 프랑스 선수입니다.",
+       "sourceUrl": "https://www.atptour.com/en/players/harold-mayot/m0g4/bio"
+      },
+      "fanAppeal": "<p><a href=\"https://www.atptour.com/en/players/harold-mayot/m0g4/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에 따르면 2023년 첫 ATP 8강을 고향인 메스 대회에서, 예선을 거쳐 이뤘습니다. 같은 해 윔블던에서 그랜드슬램 본선 첫 승도 거뒀습니다.</p>",
+      "recentForm": "<p><a href=\"https://ausopen.com/players/france/harold-mayot-0\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>(2026년 11월 25일 멜버른 시각 갱신)에 단식 208위로 나옵니다. <a href=\"https://www.rolandgarros.com/en-us/players/42442-h.mayot\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>에는 날짜 없이 186위로 나와, 이 페이지는 날짜가 적힌 호주오픈 페이지 값을 따릅니다.</p><p>롤랑가로스 공식 선수 페이지에는 2026년 롤랑가로스 예선 1회전 경기가 표시되지만 결과는 확인하지 못했습니다. 은퇴 발표는 공식 자료에서 찾지 못했습니다.</p>",
+      "faq": [
+       {
+        "question": "아롤드 마요의 최고 순위는?",
+        "answer": "롤랑가로스 공식 선수 페이지 기준 단식 최고 103위입니다. 달성 날짜는 공식 페이지에 나오지 않습니다."
+       },
+       {
+        "question": "주니어 시절 기록은?",
+        "answer": "ATP 바이오 기준 주니어 세계 1위 출신이며, 2020년 호주오픈 주니어 남자 단식에서 우승했습니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "롤랑가로스 공식 선수 페이지 기준 2023년 윔블던 2회전입니다. 롤랑가로스는 2020년과 2024년 1회전입니다."
+       },
+       {
+        "question": "키와 주 사용 손은?",
+        "answer": "롤랑가로스 공식 선수 페이지에 키 1.8m, 오른손잡이로 나옵니다. 백핸드 형태는 공식 페이지에서 확인하지 못했습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "harold-mayot",
+     "field": "title",
+     "newValue": "아롤드 마요(Harold Mayot) 프로필 | 2020 호주오픈 주니어 우승·2023 윔블던 2회전"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "harold-mayot",
+     "field": "description",
+     "newValue": "프랑스의 아롤드 마요. 2020 호주오픈 주니어 남자 단식 우승, 2023 메스 8강과 윔블던 첫 승, 단식 최고 103위를 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "harold-mayot",
+     "field": "aliases",
+     "newValue": [
+      "아롤드 마요",
+      "해롤드 메이엇",
+      "해럴드 마요",
+      "Harold Mayot",
+      "마요"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "harold-mayot",
+     "field": "focus",
+     "newValue": "주니어 그랜드슬램 우승 이후 투어 기록과 그랜드슬램 본선 성적"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "harold-mayot",
+     "field": "image",
+     "newValue": "/images/players/placeholder-tennis-player.svg"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/42442-h.mayot",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "메스 출생, 키 1.8m, 오른손잡이, 24세",
+      "단식 186위(날짜 없음), 최고 103위",
+      "롤랑가로스 2020·2024 1회전, 윔블던 2023 2회전",
+      "2026 롤랑가로스 예선 1회전(바리오스 베라) 표시"
+     ],
+     "limitations": "생년월일·백핸드·최고 순위 날짜 없음. 2026 예선 결과는 페이지에서 깨져 읽지 못함. 호주오픈·US오픈 본선 기록 없음으로 표시되나 이 페이지 하나로만 확인."
+    },
+    {
+     "official": true,
+     "url": "https://ausopen.com/players/france/harold-mayot-0",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "단식 208위(2026년 11월 25일 멜버른 시각 갱신)",
+      "키 180cm, 오른손잡이"
+     ],
+     "limitations": "WebFetch 저장본(2026-11-24). 최고 순위·출전 기록 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/harold-mayot/m0g4/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "주니어 세계 1위 출신",
+      "2020 호주오픈 주니어 단식 결승에서 카조 승, 2006년 이후 첫 프랑스 우승",
+      "2020 3월 톱500, 마르세유 투어 데뷔, 롤랑가로스 와일드카드 본선 데뷔",
+      "2022 탐페레 챌린저 결승",
+      "2023 5월 톱200, 메스 예선 거쳐 첫 투어 8강, 윔블던 예선 통과·봉지 상대 첫 승, 마요르카 챌린저 결승",
+      "2024 몽펠리에 와일드카드 8강, 바를레타 챌린저 결승",
+      "코치 고티에 스토페르(12세 생일까지)"
+     ],
+     "limitations": "2024년 5월 22일 갱신본이라 이후 기록 없음. 바이오의 커리어 최고 112위(2024년 4월)는 이후 갱신된 롤랑가로스 페이지의 103위와 달라 본문은 103위만 사용."
+    }
+   ],
+   "removedClaims": [
+    "프랑스 테니스의 미래 주자(근거 없는 평가)",
+    "hexagonStats 능력치 점수 전체",
+    "날짜·상대 없는 '커리어 베스트 매치'"
+   ],
+   "notes": "female.ts의 harold-mayot 항목이 렌더링됨. hexagonStats 제외. backhand 'Two-handed'는 공식 미확인이나 반박 자료 없어 유지. 현재 순위 두 값(호주오픈 208위 2026-11-25, 롤랑가로스 186위 날짜 없음)을 출처와 함께 병기. 최고 순위: ATP 바이오(2024-05) 112위 vs 롤랑가로스 페이지 103위 — 최신 공식 페이지 값 103위 사용, 날짜 미표기."
+  },
+  {
+   "route": "/players/hugo-dellien",
+   "readerQuestion": "볼리비아의 우고 델리엔은 어떤 기록을 남겼고, 2026년에는 어떤 상태인가?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "hugo-dellien",
+     "field": "longBio",
+     "newValue": "볼리비아 트리니다드 출신의 오른손잡이 ATP 선수. 2022년 8월 커리어 최고 64위, 2023년 코르도바 4강, 2025년 로마 마스터스 1000 3회전(볼리비아 최초), 그랜드슬램 최고 성적 2회전(ATP 공식 바이오·롤랑가로스 공식 선수 페이지 기준)."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "hugo-dellien",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2025 로마에서 볼리비아 최초로 마스터스 1000 3회전에 오른 우고 델리엔. 커리어 최고 64위(2022년 8월).",
+      "whyNotable": "<p>우고 델리엔(Hugo Dellien)은 볼리비아의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/24660-h.dellien\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>(2026년 12월 18일 확인)는 출생지를 볼리비아 트리니다드, 키를 1.80m, 오른손잡이로 적고 있습니다. 생년월일은 이 페이지에 나이만 표시되어 있어 여기서는 적지 않았습니다.</p><p><a href=\"https://www.atptour.com/en/players/hugo-dellien/da31/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오 페이지</a>(2026년 5월 23일 갱신)에 적힌 주요 기록은 이렇습니다.</p><ul><li>커리어 최고 단식 순위: 2022년 8월 64위. ATP는 1983년 11월 마르티네스(60위) 이후 가장 높은 순위에 오른 볼리비아 선수라고 적었습니다.</li><li>2023년 코르도바: 예선 통과 뒤 2021년 우승자 J. 세룬돌로를 꺾고 4강 진출. 1983년 워싱턴 대회 마르티네스 이후 첫 볼리비아 투어 4강 선수입니다.</li><li>2025년 로마 마스터스 1000: 럭키 루저로 본선에 들어가 볼리비아 선수 최초로 3회전 진출.</li><li>ATP 챌린저 통산 240승 133패, 결승 15승 9패.</li></ul>",
+      "playStyle": "<p>이 페이지는 델리엔의 기술에 점수를 매기지 않습니다. ATP와 롤랑가로스 공식 페이지에는 경기 스타일을 평가한 문장이 없어, 스타일을 단정하는 설명은 넣지 않았습니다.</p><p>백핸드를 한 손으로 치는지 두 손으로 치는지는 ATP 바이오와 롤랑가로스 공식 선수 페이지에 적혀 있지 않습니다. 위 프로필 상자의 백핸드 표시는 공식 출처로 확인되지 않은 값입니다.</p><h3>경기를 볼 때 확인할 점(편집부 정리)</h3><ul><li>랠리가 길어질 때 먼저 방향을 바꾸는 쪽이 누구인지 기록해 보세요.</li><li>자기 서비스 게임에서 첫 포인트를 잃은 뒤 그 게임을 지켰는지 적어 두면 비교하기 좋습니다.</li></ul><p>관전 메모를 위한 제안이며 델리엔의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>그랜드슬램 단식 본선 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"우고 델리엔 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>우고 델리엔 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 페이지 연도별 표, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 본선 최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>연도는 공식 페이지 표 참고</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2019년, 2022년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>연도는 공식 페이지 표 참고</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2019년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/24660-h.dellien\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>. 롤랑가로스 본선 기록은 2019년 2회전, 2020년 1회전, 2022년 2회전, 2023년 1회전, 2025년 1회전, 2026년 1회전(예선 통과)입니다. 호주오픈과 윔블던은 같은 페이지 표에서 1회전이 최고 성적으로 확인되며, 이 페이지는 해당 연도를 따로 적지 않았습니다.</p><h3>연도별 주요 기록</h3><ul><li>2018년: 4월 16일~6월 7일 21승 1패, 챌린저 3개 대회 우승(ATP 바이오).</li><li>2019년: 리우데자네이루에서 예선 통과 뒤 8강. ATP 바이오는 그가 25세에 첫 투어 본선 승리를 거뒀다고 적었습니다.</li><li>2022년: 롤랑가로스 1회전에서 도미니크 팀(Dominic Thiem)을 6-3, 6-2, 6-4로 이김. 8월 커리어 최고 64위.</li><li>2023년: 코르도바 4강.</li><li>2025년: 로마 마스터스 1000 3회전.</li><li>2026년 4월: 산타크루스데라시에라 챌린저 결승에서 같은 볼리비아의 프라도 앙헬로(Prado Angelo)를 이기고 우승. ATP는 이를 첫 볼리비아 선수끼리의 챌린저 결승이라고 적었습니다.</li></ul><p>근거: <a href=\"https://www.atptour.com/en/players/hugo-dellien/da31/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오 페이지</a>, <a href=\"https://www.rolandgarros.com/en-us/matches/2022/SM090\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 2022 1회전 경기 기록</a>.</p>",
+      "signatureMatch": {
+       "title": "2022 롤랑가로스 1회전 vs 도미니크 팀",
+       "date": "2022년 롤랑가로스 1회전",
+       "description": "롤랑가로스 공식 경기 기록에 따르면 델리엔은 시몬마티외 코트에서 열린 이 1회전에서 도미니크 팀(Dominic Thiem)을 6-3, 6-2, 6-4로 이겼습니다. 경기 시간은 2시간 1분입니다. 델리엔은 이 대회에서 2회전까지 올랐습니다. 영상을 볼 때는 세트마다 4구 이하로 끝난 포인트 수를 직접 세어 보세요. 독자가 기록할 항목이며 이 페이지가 계산한 값이 아닙니다.",
+       "sourceUrl": "https://www.rolandgarros.com/en-us/matches/2022/SM090"
+      },
+      "fanAppeal": "<p>볼리비아 테니스의 기록을 따라가기 좋은 선수입니다. <a href=\"https://www.atptour.com/en/players/hugo-dellien/da31/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>는 2026년 4월 델리엔과 프라도 앙헬로가 볼리비아 선수끼리 첫 챌린저 결승을 치른 뒤, 두 선수가 모두 2026년 롤랑가로스 본선에 올라 같은 그랜드슬램 본선에 함께 나선 첫 볼리비아 선수가 됐다고 적었습니다.</p><h3>우고 델리엔 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"우고 델리엔 경기 관전 기록표\" tabindex=\"0\"><table><caption>우고 델리엔 경기 관전 기록표(편집부 정리, 빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기 정보</th><td>공식 결과 페이지에서 대회, 라운드, 상대, 점수를 먼저 확인</td><td>“대회명 연도 라운드”</td></tr><tr><th scope=\"row\">랠리 길이</th><td>세트마다 4구 이하로 끝난 포인트 수</td><td>“1세트 6/15”</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>브레이크 포인트에서 먼저 주도권을 잡은 쪽</td><td>“선수 2, 상대 3”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><ul><li><a href=\"https://www.rolandgarros.com/en-us/players/24660-h.dellien\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 현재 단식 순위 108위, 최고 순위 64위를 표시합니다. 순위는 매주 바뀌므로 경기를 보기 전에 공식 페이지에서 다시 확인하세요.</li><li>같은 페이지 기준 2026년 롤랑가로스에서는 예선을 통과해 본선 1회전에 나섰습니다.</li><li>ATP 바이오와 롤랑가로스 공식 선수 페이지에는 은퇴나 장기 공백 발표가 없습니다.</li></ul>",
+      "faq": [
+       {
+        "question": "우고 델리엔의 커리어 최고 순위는?",
+        "answer": "ATP 공식 바이오 기준 2022년 8월 단식 64위입니다. ATP는 1983년 이후 가장 높은 순위에 오른 볼리비아 선수라고 적었습니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "롤랑가로스 공식 선수 페이지 기준 2회전입니다. 롤랑가로스에서 2019년과 2022년, US오픈에서 2019년에 2회전에 올랐습니다. 호주오픈과 윔블던은 1회전이 최고 성적입니다."
+       },
+       {
+        "question": "델리엔은 오른손잡이인가요?",
+        "answer": "네. 롤랑가로스 공식 선수 페이지는 오른손잡이로 표기합니다. 백핸드 형태는 공식 페이지에 적혀 있지 않습니다."
+       },
+       {
+        "question": "투어 대회 우승 기록이 있나요?",
+        "answer": "ATP 바이오에는 ATP 투어 단식 우승 기록이 적혀 있지 않습니다. 최고 성적은 2023년 코르도바 4강이며, 챌린저에서는 결승 15승을 거뒀습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "hugo-dellien",
+     "field": "title",
+     "newValue": "우고 델리엔(Hugo Dellien) 프로필 | 볼리비아 ATP 선수 기록"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "hugo-dellien",
+     "field": "description",
+     "newValue": "볼리비아의 우고 델리엔. 커리어 최고 64위(2022년 8월), 2023 코르도바 4강, 2025 로마 3회전 등 공식 기록 정리."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "hugo-dellien",
+     "field": "aliases",
+     "newValue": [
+      "Hugo Dellien",
+      "우고 델리엔",
+      "휴고 델리엔",
+      "델리엔"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "hugo-dellien",
+     "field": "focus",
+     "newValue": "볼리비아 선수 최고 순위와 그랜드슬램·투어 주요 기록"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "hugo-dellien",
+     "field": "image",
+     "newValue": "/images/players/placeholder-tennis-player.svg"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/hugo-dellien/da31/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "커리어 최고 64위(2022년 8월)",
+      "1983년 11월 마르티네스(60위) 이후 최고 순위 볼리비아 선수",
+      "2023 코르도바 예선 통과·4강, 2021 우승자 J. 세룬돌로 승리",
+      "2025 로마 럭키 루저로 볼리비아 최초 3회전",
+      "챌린저 240승 133패, 결승 15승 9패",
+      "2018년 4월 16일~6월 7일 21승 1패와 3개 우승",
+      "2019 리우 예선 통과 8강, 25세 첫 투어 승리",
+      "2026년 4월 산타크루스데라시에라 첫 볼리비아 선수끼리 챌린저 결승, 두 선수 2026 롤랑가로스 본선"
+     ],
+     "limitations": "바이오 갱신일 2026년 5월 23일. 생년월일·키·주손·백핸드·현재 순위 없음. 프라도 앙헬로의 이름(first name) 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/24660-h.dellien",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 트리니다드, 키 1.80m, 오른손잡이",
+      "최고 순위 64위, 현재 순위 108위",
+      "롤랑가로스 연도별 본선 기록과 다른 그랜드슬램 최고 성적"
+     ],
+     "limitations": "생년월일 없음(나이만). 현재 순위의 기준일이 페이지에 없음. 호주오픈·윔블던 1회전의 연도는 이 제안에 옮기지 않음. 백핸드 형태 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/matches/2022/SM090",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2022 롤랑가로스 1회전 델리엔이 도미니크 팀에게 6-3, 6-2, 6-4 승리, 2시간 1분, 시몬마티외 코트"
+     ],
+     "limitations": "경기 날짜와 두 선수의 당시 순위는 없음."
+    }
+   ],
+   "removedClaims": [
+    "볼리비아 테니스의 개척자(근거 없는 수식어)",
+    "클레이 코트에서의 끈질긴 랠리가 특징(공식 근거 없음)",
+    "경기 흐름을 주도하는 서비스 게임·유연한 경기 운영",
+    "hexagonStats 능력치 점수 전부",
+    "날짜·상대 없는 '베스트 매치(2025)'",
+    "성실한 모습으로 팬들의 사랑, 랭킹 상승을 노리고 있다"
+   ],
+   "notes": "렌더 경로: 정적 폴더가 없고 new-30.ts·male.ts·scheduled-20.ts에 같은 키가 없어(확인함) src/data/players/female.ts의 항목이 [slug] 페이지로 렌더된다. detailedProfile은 객체 전체 교체이며 hexagonStats는 의도적으로 뺐다. image는 바꾸지 않는다. plays(Right-handed)는 롤랑가로스 공식 선수 페이지와 일치. backhand(Two-handed)는 열어 본 공식 페이지 어디에도 적혀 있지 않아 바꾸지 않았고, 본문 playStyle에 '공식 확인 안 됨'을 밝혔다. 생년월일은 공식 페이지에 나이만 있어 본문에 쓰지 않았다. signatureMatch.description·faq.answer는 일반 텍스트. player-search-seo.ts는 빈 스텁의 네 필드를 채운다. "
+  },
+  {
+   "route": "/players/pedro-cachin",
+   "readerQuestion": "페드로 카친은 어떤 경력을 거쳐 은퇴했고, 대표 기록은 무엇인가?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "pedro-cachin",
+     "field": "careerStatus",
+     "newValue": "은퇴 (2025년 11월 발표, 마지막 경기 2025년 6월 리옹 챌린저)"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "pedro-cachin",
+     "field": "longBio",
+     "newValue": "아르헨티나 벨빌 출신의 오른손잡이 전 ATP 선수. 2023년 7월 그슈타드에서 첫 ATP 투어 타이틀, 2023년 8월 커리어 최고 48위, 2022 US오픈 3회전. ATP 기사에 따르면 2025년 6월 리옹 챌린저가 마지막 경기였고 2025년 11월 은퇴를 발표했습니다."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "pedro-cachin",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2023년 그슈타드에서 첫 ATP 투어 타이틀을 딴 아르헨티나의 페드로 카친. 2025년 은퇴를 발표했습니다.",
+      "whyNotable": "<p>페드로 카친(Pedro Cachin)은 아르헨티나 출신의 전 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/29107-p.cachin\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>(2026년 12월 18일 확인)는 출생지를 아르헨티나 벨빌, 키를 1.85m, 오른손잡이로 적고 있습니다.</p><ul><li>2023년 7월 그슈타드(EFG 스위스 오픈)에서 첫 ATP 투어 타이틀. 결승에서 알베르트 라모스비놀라스(Albert Ramos-Vinolas)를 3-6, 6-0, 7-5로 이겼습니다(<a href=\"https://www.atptour.com/en/news/cachin-ramos-vinolas-gstaad-2023-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</li><li>커리어 최고 단식 순위 48위(2023년 8월, <a href=\"https://www.atptour.com/en/players/pedro-cachin/cg04/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>).</li><li>2022년 US오픈 3회전. ATP 바이오는 그가 베데네와 홀트를 상대로 두 번 연속 5세트 타이브레이크 끝에 이겼다고 적었습니다.</li><li>2023년 마드리드 마스터스 1000 4회전, 11위 티아포를 꺾은 첫 톱 20 승리.</li></ul><p>ATP는 2025년 11월 5일 기사에서 그가 은퇴를 발표했다고 전했습니다(<a href=\"https://www.atptour.com/en/news/cachin-retirement-2025-tribute\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 기사</a>).</p>",
+      "playStyle": "<p>이 페이지는 카친의 기술에 점수를 매기지 않습니다. 공식 자료에서 확인되는 표면 관련 기록은 하나입니다. <a href=\"https://www.atptour.com/en/players/pedro-cachin/cg04/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>는 2022년 그가 챌린저에서 38승 11패를 기록하며 마드리드, 프라하-2, 토디, 산토도밍고의 클레이 대회에서 우승했다고 적었습니다. 이는 한 시즌의 챌린저 기록이며 경기 스타일 전체를 설명하는 근거는 아닙니다.</p><p>백핸드를 한 손으로 치는지 두 손으로 치는지는 ATP 바이오와 롤랑가로스 공식 선수 페이지에 적혀 있지 않습니다. 위 프로필 상자의 백핸드 표시는 공식 출처로 확인되지 않은 값입니다.</p><h3>경기를 볼 때 확인할 점(편집부 정리)</h3><ul><li>세트를 먼저 내준 경기에서 다음 세트 첫 세 게임의 결과를 기록해 보세요.</li><li>타이브레이크에서 자기 서비스 포인트를 몇 개 지켰는지 적어 두면 비교하기 좋습니다.</li></ul><p>관전 메모를 위한 제안이며 카친의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>그랜드슬램 단식 본선 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"페드로 카친 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>페드로 카친 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 본선 최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>2023년, 2024년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2022년, 2023년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2023년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2022년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/29107-p.cachin\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>, <a href=\"https://www.atptour.com/en/players/pedro-cachin/cg04/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>.</p><h3>연도별 주요 기록(ATP 바이오·ATP 기사 기준)</h3><ul><li>2013년: 주니어 최고 8위, 오펜바흐 ITF 주니어 대회 우승.</li><li>2014년: 19세에 스페인 바르셀로나로 이주.</li><li>2015년: 9월 톱 200 진입.</li><li>2019년: 코르도바 예선 통과 뒤 첫 투어 8강(노리·카레뇨부스타 승리).</li><li>2022년: 6월 톱 150, 7월 톱 100 진입. US오픈 3회전, 챌린저 4개 대회 우승.</li><li>2023년: 마드리드 마스터스 1000 4회전, 7월 그슈타드 첫 투어 타이틀, 8월 커리어 최고 48위.</li><li>2025년: ATP 기사에 따르면 6월 리옹 챌린저가 마지막 경기였고, 11월 은퇴를 발표했습니다.</li></ul>",
+      "signatureMatch": {
+       "title": "2023 그슈타드 결승 vs 알베르트 라모스비놀라스",
+       "date": "2023년 7월(ATP 기사 7월 23일)",
+       "description": "ATP 기사에 따르면 28세의 카친은 그슈타드 결승에서 알베르트 라모스비놀라스를 3-6, 6-0, 7-5로 이기고 첫 ATP 투어 타이틀을 땄습니다. 경기 시간은 2시간 23분이었고, 이 우승으로 라이브 랭킹 49위까지 올랐다고 기사는 적었습니다. 영상을 볼 때는 1세트를 내준 뒤 2세트 초반 게임에서 랠리 길이가 어떻게 달라졌는지 직접 기록해 보세요. 독자가 기록할 항목이며 이 페이지가 계산한 값이 아닙니다.",
+       "sourceUrl": "https://www.atptour.com/en/news/cachin-ramos-vinolas-gstaad-2023-final"
+      },
+      "fanAppeal": "<p>늦게 꽃핀 경력으로 기억되는 선수입니다. <a href=\"https://www.atptour.com/en/news/cachin-retirement-2025-tribute\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 은퇴 기사</a>에서 카친은 세계 360위였을 때 6만 유로 대출을 신청했다며 “스스로를 믿었기 때문에 모든 것을 걸었다”고 말했습니다. 첫 투어 타이틀은 28세였던 2023년에 나왔습니다.</p><h3>페드로 카친 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"페드로 카친 경기 관전 기록표\" tabindex=\"0\"><table><caption>페드로 카친 경기 관전 기록표(편집부 정리, 빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기 정보</th><td>공식 결과 페이지에서 대회, 라운드, 상대, 점수를 먼저 확인</td><td>“대회명 연도 라운드”</td></tr><tr><th scope=\"row\">랠리 길이</th><td>세트마다 4구 이하로 끝난 포인트 수</td><td>“1세트 6/15”</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>브레이크 포인트에서 먼저 주도권을 잡은 쪽</td><td>“선수 2, 상대 3”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><ul><li><a href=\"https://www.atptour.com/en/news/cachin-retirement-2025-tribute\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2025년 11월 5일 기사</a>는 카친이 인스타그램으로 은퇴를 발표했고, 마지막 경기는 6월 리옹 챌린저였다고 전했습니다.</li><li><a href=\"https://www.rolandgarros.com/en-us/players/29107-p.cachin\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 현재 단식 순위를 표시하지 않습니다(‘-’).</li></ul><p>이 페이지의 기록은 모두 은퇴 전 경력입니다.</p>",
+      "faq": [
+       {
+        "question": "페드로 카친은 은퇴했나요?",
+        "answer": "네. ATP는 2025년 11월 5일 기사에서 그가 인스타그램으로 은퇴를 발표했다고 전했고, 마지막 경기는 6월 리옹 챌린저였다고 적었습니다."
+       },
+       {
+        "question": "ATP 투어 우승 기록이 있나요?",
+        "answer": "있습니다. 2023년 그슈타드 결승에서 알베르트 라모스비놀라스를 3-6, 6-0, 7-5로 이기고 첫 ATP 투어 단식 타이틀을 땄습니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "ATP 바이오 기준 2023년 8월 단식 48위입니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "2022년 US오픈 3회전입니다. 롤랑가로스는 2회전(2022년, 2023년), 호주오픈과 윔블던은 1회전이 최고 성적입니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "pedro-cachin",
+     "field": "title",
+     "newValue": "페드로 카친(Pedro Cachin) 프로필 | 아르헨티나 전 ATP 선수 기록"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "pedro-cachin",
+     "field": "description",
+     "newValue": "2023 그슈타드에서 첫 ATP 타이틀을 딴 아르헨티나의 페드로 카친. 커리어 최고 48위, 2025년 은퇴 발표까지 공식 기록 정리."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "pedro-cachin",
+     "field": "aliases",
+     "newValue": [
+      "Pedro Cachin",
+      "페드로 카친",
+      "페드로 카친 은퇴",
+      "카친"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "pedro-cachin",
+     "field": "focus",
+     "newValue": "2023 그슈타드 타이틀과 2025년 은퇴까지의 경력"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "pedro-cachin",
+     "field": "image",
+     "newValue": "/images/players/placeholder-tennis-player.svg"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/pedro-cachin/cg04/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "커리어 최고 48위(2023년 8월)",
+      "2013 주니어 최고 8위, 오펜바흐 우승",
+      "2014년 19세 바르셀로나 이주",
+      "2015년 9월 톱 200",
+      "2019 코르도바 예선 통과 첫 투어 8강, 노리·카레뇨부스타 승리",
+      "2022 6월 톱 150, 7월 톱 100, US오픈 3회전(베데네·홀트 5세트 타이브레이크), 챌린저 38승 11패와 마드리드·프라하-2·토디·산토도밍고 클레이 우승",
+      "2023 마드리드 4회전, 11위 티아포 첫 톱 20 승리, 그슈타드 첫 타이틀"
+     ],
+     "limitations": "2024년 5월 22일 갱신본. 은퇴 언급 없음. 생년월일·키·주손·백핸드 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/29107-p.cachin",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 벨빌, 키 1.85m, 오른손잡이",
+      "최고 순위 48위, 현재 순위 표시 없음",
+      "그랜드슬램 단식 최고 성적 표"
+     ],
+     "limitations": "생년월일 없음. 백핸드 형태 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/cachin-ramos-vinolas-gstaad-2023-final",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2023 그슈타드 결승 알베르트 라모스비놀라스에게 3-6, 6-0, 7-5 승리",
+      "2시간 23분, 첫 ATP 투어 타이틀, 28세",
+      "라이브 랭킹 49위로 상승"
+     ],
+     "limitations": "기사 날짜 2023년 7월 23일. 결승 날짜를 따로 적지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/cachin-retirement-2025-tribute",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2025년 11월 5일 기사, 인스타그램 은퇴 발표",
+      "마지막 경기 6월 리옹 챌린저",
+      "세계 360위 때 6만 유로 대출 발언",
+      "2023년 커리어 최고 48위"
+     ],
+     "limitations": "정확한 은퇴 발표 날짜(요일만 언급)와 마지막 경기 상대·점수 없음."
+    }
+   ],
+   "removedClaims": [
+    "아르헨티나 클레이코트의 끈질긴 투사(근거 없는 수식어)",
+    "hexagonStats 능력치 점수 전부",
+    "날짜·상대 없는 '베스트 매치(2025)'",
+    "현역 선수로 읽히는 현재형 서술(은퇴로 수정)"
+   ],
+   "notes": "렌더 경로: 정적 폴더가 없고 new-30.ts·male.ts·scheduled-20.ts에 같은 키가 없어(확인함) src/data/players/female.ts의 항목이 [slug] 페이지로 렌더된다. detailedProfile은 객체 전체 교체이며 hexagonStats는 의도적으로 뺐다. image는 바꾸지 않는다. plays(Right-handed)는 롤랑가로스 공식 선수 페이지와 일치. backhand(Two-handed)는 열어 본 공식 페이지 어디에도 적혀 있지 않아 바꾸지 않았고, 본문 playStyle에 '공식 확인 안 됨'을 밝혔다. 생년월일은 공식 페이지에 나이만 있어 본문에 쓰지 않았다. signatureMatch.description·faq.answer는 일반 텍스트. player-search-seo.ts는 빈 스텁의 네 필드를 채운다. careerStatus를 새로 설정한다(ATP 2025년 11월 5일 은퇴 기사 근거). signatureMatch.date는 ATP 기사 날짜를 괄호로 밝혔다."
+  },
+  {
+   "route": "/players/timofei-skatov",
+   "readerQuestion": "카자흐스탄의 티모페이 스카토프는 어떤 기록을 가진 선수인가?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "timofei-skatov",
+     "field": "nameEn",
+     "newValue": "Timofey Skatov"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "timofei-skatov",
+     "field": "longBio",
+     "newValue": "카자흐스탄 페트로파블롭스크 출신의 오른손잡이 ATP 선수. 주니어 세계 1위 출신, 2023년 9월 커리어 최고 123위, 2024 데이비스컵 아르헨티나전 2승, 2024 바스타드 8강, 그랜드슬램 본선 4회 출전(ATP 공식 바이오·롤랑가로스 공식 선수 페이지 기준)."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "timofei-skatov",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "주니어 세계 1위 출신의 카자흐스탄 선수 티모페이 스카토프. 2024 데이비스컵 아르헨티나전 두 단식 승리를 거뒀습니다.",
+      "whyNotable": "<p>티모페이 스카토프(Timofey Skatov)는 카자흐스탄의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/42296-t.skatov\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>(2026년 12월 18일 확인)는 출생지를 카자흐스탄 페트로파블롭스크, 키를 1.72m, 오른손잡이로 적고 있습니다.</p><p><a href=\"https://www.atptour.com/en/players/timofey-skatov/s0gr/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2024년 8월 24일 갱신)에 적힌 주요 기록은 이렇습니다.</p><ul><li>주니어 세계 1위 출신. ITF 주니어 통산 90승 33패.</li><li>커리어 최고 단식 순위 123위(2023년 9월).</li><li>2024년 데이비스컵 아르헨티나전에서 22위 세룬돌로와 28위 에체베리를 이김.</li><li>2024년 바스타드에서 예선 통과 뒤 첫 투어 8강, 27위 흐리크스포어 승리.</li><li>챌린저 우승 2회: 2022년 파르마, 2024년 아우크스부르크.</li></ul>",
+      "playStyle": "<p>이 페이지는 스카토프의 기술에 점수를 매기지 않습니다. ATP와 롤랑가로스 공식 페이지에는 경기 스타일을 평가한 문장이 없어, 스타일을 단정하는 설명은 넣지 않았습니다.</p><p>백핸드를 한 손으로 치는지 두 손으로 치는지는 ATP 바이오와 롤랑가로스 공식 선수 페이지에 적혀 있지 않습니다. 위 프로필 상자의 백핸드 표시는 공식 출처로 확인되지 않은 값입니다.</p><h3>경기를 볼 때 확인할 점(편집부 정리)</h3><ul><li>상위 랭커와의 경기에서 자기 서비스 게임 첫 포인트 결과를 게임마다 기록해 보세요.</li><li>브레이크 포인트를 맞은 장면에서 첫 서비스가 들어갔는지 함께 적어 두면 비교하기 좋습니다.</li></ul><p>관전 메모를 위한 제안이며 스카토프의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>그랜드슬램 단식 본선 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"티모페이 스카토프 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>티모페이 스카토프 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 페이지·ATP 바이오, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 본선 최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전(예선 통과)</td><td>2022년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전(예선 통과)</td><td>2023년</td></tr><tr><th scope=\"row\">윔블던</th><td>본선 출전 기록 없음</td><td>-</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전(예선 통과)</td><td>2023년, 2024년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/42296-t.skatov\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>, <a href=\"https://www.atptour.com/en/players/timofey-skatov/s0gr/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>. ATP 바이오는 그가 2022년 호주오픈, 2023년 롤랑가로스, 2023·2024년 US오픈에서 예선을 통과했다고 적었고, 롤랑가로스 공식 선수 페이지에는 윔블던 본선 기록이 없습니다. 그랜드슬램 본선 승리는 아직 없습니다.</p><h3>연도별 주요 기록(ATP 바이오 기준)</h3><ul><li>2020년: 아스타나 대회에 와일드카드로 출전해 투어 데뷔.</li><li>2021년: 아스타나에서 와일드카드로 첫 투어 승리(세피 상대).</li><li>2022년: 3월 톱 200 진입, 파르마 챌린저 우승.</li><li>2023년: 9월 커리어 최고 123위.</li><li>2024년: 데이비스컵 아르헨티나전 2승, 바스타드 8강, 아우크스부르크 챌린저 우승.</li></ul>",
+      "signatureMatch": {
+       "title": "2024 데이비스컵 아르헨티나전 두 단식 승리",
+       "date": "2024년 데이비스컵",
+       "description": "ATP 공식 바이오는 스카토프가 2024년 데이비스컵 아르헨티나전에서 당시 22위 세룬돌로와 28위 에체베리를 이겼다고 적었습니다. 경기 날짜와 점수는 바이오에 없어 이 페이지에 적지 않았습니다. 영상을 볼 때는 브레이크 포인트에서 먼저 주도권을 잡은 쪽을 직접 기록해 보세요. 독자가 기록할 항목이며 이 페이지가 계산한 값이 아닙니다.",
+       "sourceUrl": "https://www.atptour.com/en/players/timofey-skatov/s0gr/bio"
+      },
+      "fanAppeal": "<p>주니어 세계 1위에서 데이비스컵 대표로 이어진 기록을 따라가기 좋은 선수입니다. ATP 바이오는 주니어 시절 그가 드레이퍼, 무세티, 나카시마를 이겼다고 적었습니다.</p><h3>티모페이 스카토프 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"티모페이 스카토프 경기 관전 기록표\" tabindex=\"0\"><table><caption>티모페이 스카토프 경기 관전 기록표(편집부 정리, 빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기 정보</th><td>공식 결과 페이지에서 대회, 라운드, 상대, 점수를 먼저 확인</td><td>“대회명 연도 라운드”</td></tr><tr><th scope=\"row\">랠리 길이</th><td>세트마다 4구 이하로 끝난 포인트 수</td><td>“1세트 6/15”</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>브레이크 포인트에서 먼저 주도권을 잡은 쪽</td><td>“선수 2, 상대 3”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><ul><li><a href=\"https://www.rolandgarros.com/en-us/players/42296-t.skatov\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 현재 단식 순위 195위, 최고 순위 123위를 표시합니다. 같은 페이지 기준 2026년 롤랑가로스에서는 예선 1회전에서 D. 블랜치(D. Blanch)에게 6-1, 6-2로 졌습니다.</li><li>ATP 바이오는 2024년 8월 이후 갱신되지 않았고, ATP 바이오와 롤랑가로스 공식 선수 페이지에는 은퇴나 장기 공백 발표가 없습니다.</li></ul><p>순위는 매주 바뀌므로 경기를 보기 전에 공식 페이지에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "티모페이 스카토프의 국적은?",
+        "answer": "카자흐스탄입니다. 롤랑가로스 공식 선수 페이지는 출생지를 카자흐스탄 페트로파블롭스크로 적고 있습니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "ATP 바이오 기준 2023년 9월 단식 123위입니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "본선 1회전입니다. 2022년 호주오픈, 2023년 롤랑가로스, 2023·2024년 US오픈에서 예선을 통과해 본선에 나섰고, 윔블던 본선 기록은 공식 페이지에 없습니다."
+       },
+       {
+        "question": "대표적인 승리는?",
+        "answer": "ATP 바이오에 따르면 2024년 데이비스컵 아르헨티나전에서 당시 22위 세룬돌로와 28위 에체베리를 이겼고, 같은 해 바스타드에서 27위 흐리크스포어를 꺾고 첫 투어 8강에 올랐습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "timofei-skatov",
+     "field": "title",
+     "newValue": "티모페이 스카토프(Timofey Skatov) 프로필 | 카자흐스탄 ATP 선수 기록"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "timofei-skatov",
+     "field": "description",
+     "newValue": "주니어 세계 1위 출신 카자흐스탄 선수 티모페이 스카토프. 커리어 최고 123위, 2024 데이비스컵 아르헨티나전 2승 등 공식 기록."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "timofei-skatov",
+     "field": "aliases",
+     "newValue": [
+      "Timofey Skatov",
+      "Timofei Skatov",
+      "티모페이 스카토프",
+      "스카토프"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "timofei-skatov",
+     "field": "focus",
+     "newValue": "주니어 세계 1위 출신 카자흐스탄 선수의 투어·데이비스컵 기록"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "timofei-skatov",
+     "field": "image",
+     "newValue": "/images/players/placeholder-tennis-player.svg"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/timofey-skatov/s0gr/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "주니어 세계 1위, ITF 주니어 90승 33패, 드레이퍼·무세티·나카시마 승리",
+      "2022년 3월 톱 200",
+      "커리어 최고 123위(2023년 9월)",
+      "2024 데이비스컵 아르헨티나전 22위 세룬돌로·28위 에체베리 승리",
+      "2024 바스타드 예선 통과 첫 투어 8강, 27위 흐리크스포어 승리",
+      "2020 아스타나 와일드카드 데뷔, 2021 아스타나 세피 상대 첫 승",
+      "2022 AO, 2023 RG, 2023·2024 US오픈 예선 통과",
+      "챌린저 우승 2022 파르마, 2024 아우크스부르크"
+     ],
+     "limitations": "2024년 8월 24일 갱신본으로 이후 기록 없음. 데이비스컵 경기 날짜·점수, 상대 선수의 이름(first name) 없음. 생년월일·키·백핸드 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/42296-t.skatov",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 페트로파블롭스크, 카자흐스탄 국적, 키 1.72m, 오른손잡이",
+      "최고 순위 123위, 현재 순위 195위",
+      "그랜드슬램 본선 기록(AO 2022, RG 2023, US오픈 2023·2024 1회전, 윔블던 기록 없음)",
+      "2026 롤랑가로스 예선 1회전 D. 블랜치(D. Blanch)에게 6-1, 6-2 패"
+     ],
+     "limitations": "생년월일 없음. 순위 기준일 없음. 백핸드 형태 없음."
+    }
+   ],
+   "removedClaims": [
+    "중앙아시아의 떠오르는 재능(근거 없는 수식어)",
+    "hexagonStats 능력치 점수 전부",
+    "날짜·상대 없는 '베스트 매치(2025)'",
+    "근거 없는 플레이 스타일·팬 어필 문구"
+   ],
+   "notes": "렌더 경로: 정적 폴더가 없고 new-30.ts·male.ts·scheduled-20.ts에 같은 키가 없어(확인함) src/data/players/female.ts의 항목이 [slug] 페이지로 렌더된다. detailedProfile은 객체 전체 교체이며 hexagonStats는 의도적으로 뺐다. image는 바꾸지 않는다. plays(Right-handed)는 롤랑가로스 공식 선수 페이지와 일치. backhand(Two-handed)는 열어 본 공식 페이지 어디에도 적혀 있지 않아 바꾸지 않았고, 본문 playStyle에 '공식 확인 안 됨'을 밝혔다. 생년월일은 공식 페이지에 나이만 있어 본문에 쓰지 않았다. signatureMatch.description·faq.answer는 일반 텍스트. player-search-seo.ts는 빈 스텁의 네 필드를 채운다. nameEn을 공식 표기 'Timofey Skatov'로 바꾼다(ATP·롤랑가로스 모두 Timofey). slug는 그대로 둔다. 'Timofei Skatov'는 별칭에 남겼다."
+  },
+  {
+   "route": "/players/tomas-barrios",
+   "readerQuestion": "칠레의 토마스 바리오스 베라는 어떤 기록을 가진 선수인가?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "tomas-barrios",
+     "field": "name",
+     "newValue": "토마스 바리오스 베라"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "tomas-barrios",
+     "field": "nameEn",
+     "newValue": "Tomas Barrios Vera"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "tomas-barrios",
+     "field": "longBio",
+     "newValue": "칠레 치얀 출신의 오른손잡이 ATP 선수 토마스 바리오스 베라. 2024년 1월 커리어 최고 93위, 2023 윔블던 2회전(첫 그랜드슬램 본선 승리), 2023 코르도바 8강, 챌린저 우승 7회(ATP 공식 바이오·롤랑가로스 공식 선수 페이지 기준)."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "tomas-barrios",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "칠레의 토마스 바리오스 베라. 2024년 1월 커리어 최고 93위, 2023 윔블던 2회전에 올랐습니다.",
+      "whyNotable": "<p>토마스 바리오스 베라(Tomas Barrios Vera)는 칠레의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/33931-t.barrios-vera\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>(2026년 12월 18일 확인)는 출생지를 칠레 치얀, 키를 1.90m, 오른손잡이로 적고 있습니다.</p><p><a href=\"https://www.atptour.com/en/players/tomas-barrios-vera/bs86/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 29일 갱신)에 적힌 주요 기록은 이렇습니다.</p><ul><li>2024년 1월 커리어 최고 93위로 톱 100 첫 진입.</li><li>2023년 윔블던: 예선 통과 뒤 1회전에서 바에스(Baez)를 꺾고 첫 그랜드슬램 본선 승리.</li><li>2023년 코르도바: 와일드카드로 첫 투어 8강, 그 대회 우승자 바에스에게 패.</li><li>챌린저 우승 7회(2021 메어부슈, 2023 산루이스포토시·플로리아노폴리스, 2024 아메르스포르트, 2025 캄피나스·칼리·리마-2), 챌린저 통산 206승 139패.</li></ul>",
+      "playStyle": "<p>이 페이지는 바리오스 베라의 기술에 점수를 매기지 않습니다. ATP와 롤랑가로스 공식 페이지에는 경기 스타일을 평가한 문장이 없어, 스타일을 단정하는 설명은 넣지 않았습니다.</p><p>백핸드를 한 손으로 치는지 두 손으로 치는지는 ATP 바이오와 롤랑가로스 공식 선수 페이지에 적혀 있지 않습니다. 위 프로필 상자의 백핸드 표시는 공식 출처로 확인되지 않은 값입니다.</p><h3>경기를 볼 때 확인할 점(편집부 정리)</h3><ul><li>예선부터 치른 대회에서 본선 1회전 첫 세트의 서비스 게임 결과를 기록해 보세요.</li><li>세트 막판 5-5 이후 게임에서 첫 포인트를 누가 가져갔는지 적어 두면 비교하기 좋습니다.</li></ul><p>관전 메모를 위한 제안이며 바리오스 베라의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>그랜드슬램 단식 본선 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"토마스 바리오스 베라 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>토마스 바리오스 베라 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 페이지·ATP 바이오, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 본선 최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전(예선 통과)</td><td>2022년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>본선 출전 기록 없음</td><td>-</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전(예선 통과)</td><td>2023년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전(예선 통과)</td><td>2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/33931-t.barrios-vera\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>, <a href=\"https://www.atptour.com/en/players/tomas-barrios-vera/bs86/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>. 롤랑가로스 공식 선수 페이지는 롤랑가로스 본선 출전 횟수를 0으로 표시합니다. ATP 바이오는 2021년 윔블던, 2022년 호주오픈, 2023년 윔블던, 2026년 US오픈에서 예선을 통과했다고 적었습니다.</p><h3>연도별 주요 기록(ATP 바이오 기준)</h3><ul><li>2015년: 롤랑가로스 주니어 남자 단식 8강(프리츠에게 패). 주니어 세계 5위 출신.</li><li>2018년: 톱 300 진입.</li><li>2020년: 산티아고 대회 와일드카드로 투어 데뷔, 타베르네르를 꺾고 첫 승.</li><li>2021년: 톱 200 진입, 메어부슈 챌린저 우승.</li><li>2023년: 코르도바 8강, 윔블던 2회전, 챌린저 2승.</li><li>2024년: 1월 커리어 최고 93위.</li><li>2025년: 챌린저 3승(캄피나스·칼리·리마-2).</li><li>2026년: US오픈 예선 통과.</li></ul>",
+      "signatureMatch": {
+       "title": "2023 윔블던 1회전: 첫 그랜드슬램 본선 승리",
+       "date": "2023년 윔블던 1회전",
+       "description": "ATP 공식 바이오는 바리오스 베라가 2023년 윔블던에서 예선을 통과한 뒤 1회전에서 바에스(Baez)를 꺾고 첫 그랜드슬램 본선 승리를 거뒀다고 적었습니다. 점수는 바이오에 없어 이 페이지에 적지 않았습니다. 영상을 볼 때는 세트 막판 5-5 이후 게임의 첫 포인트를 직접 기록해 보세요. 독자가 기록할 항목이며 이 페이지가 계산한 값이 아닙니다.",
+       "sourceUrl": "https://www.atptour.com/en/players/tomas-barrios-vera/bs86/bio"
+      },
+      "fanAppeal": "<p>챌린저 대회에서 꾸준히 결과를 낸 선수입니다. ATP 바이오 기준 챌린저 결승 17번 가운데 7번 우승했고, 2025년에만 세 번 우승했습니다.</p><h3>토마스 바리오스 베라 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"토마스 바리오스 베라 경기 관전 기록표\" tabindex=\"0\"><table><caption>토마스 바리오스 베라 경기 관전 기록표(편집부 정리, 빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기 정보</th><td>공식 결과 페이지에서 대회, 라운드, 상대, 점수를 먼저 확인</td><td>“대회명 연도 라운드”</td></tr><tr><th scope=\"row\">랠리 길이</th><td>세트마다 4구 이하로 끝난 포인트 수</td><td>“1세트 6/15”</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>브레이크 포인트에서 먼저 주도권을 잡은 쪽</td><td>“선수 2, 상대 3”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><ul><li><a href=\"https://www.rolandgarros.com/en-us/players/33931-t.barrios-vera\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 현재 단식 순위 205위, 최고 순위 93위를 표시합니다. 같은 페이지 기준 2026년 롤랑가로스에서는 예선 2회전에서 졌습니다.</li><li><a href=\"https://www.atptour.com/en/players/tomas-barrios-vera/bs86/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>(2026년 8월 29일 갱신)는 2026년 US오픈 예선 통과를 적고 있습니다. ATP 바이오와 롤랑가로스 공식 선수 페이지에는 은퇴나 장기 공백 발표가 없습니다.</li></ul><p>순위는 매주 바뀌므로 경기를 보기 전에 공식 페이지에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "토마스 바리오스와 바리오스 베라는 같은 선수인가요?",
+        "answer": "네. ATP와 롤랑가로스 공식 페이지는 Tomas Barrios Vera로 표기합니다. 이 페이지는 토마스 바리오스 베라로 적습니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "ATP 바이오 기준 2024년 1월 단식 93위입니다. 이때 처음 톱 100에 들었습니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "2023년 윔블던 2회전입니다. 호주오픈(2022년)과 US오픈(2026년)은 1회전이며, 롤랑가로스 본선 출전 기록은 공식 페이지에 없습니다."
+       },
+       {
+        "question": "챌린저 우승은 몇 번인가요?",
+        "answer": "ATP 바이오 기준 7번입니다. 2021년 메어부슈, 2023년 산루이스포토시와 플로리아노폴리스, 2024년 아메르스포르트, 2025년 캄피나스, 칼리, 리마-2에서 우승했습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "tomas-barrios",
+     "field": "title",
+     "newValue": "토마스 바리오스 베라(Tomas Barrios Vera) 프로필 | 칠레 ATP 선수 기록"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "tomas-barrios",
+     "field": "description",
+     "newValue": "칠레의 토마스 바리오스 베라. 2023 윔블던 첫 그랜드슬램 승리, 2024년 1월 최고 93위, 챌린저 우승 7회 등 공식 기록."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "tomas-barrios",
+     "field": "aliases",
+     "newValue": [
+      "Tomas Barrios Vera",
+      "Tomas Barrios",
+      "토마스 바리오스",
+      "바리오스 베라"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "tomas-barrios",
+     "field": "focus",
+     "newValue": "칠레 선수의 그랜드슬램 첫 승리와 챌린저 기록"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "tomas-barrios",
+     "field": "image",
+     "newValue": "/images/players/placeholder-tennis-player.svg"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/tomas-barrios-vera/bs86/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "커리어 최고 93위(2024년 1월), 톱 100 첫 진입",
+      "2023 윔블던 예선 통과, 1회전 바에스 승리(첫 그랜드슬램 승리)",
+      "2023 코르도바 와일드카드 첫 투어 8강, 우승자 바에스에게 패",
+      "2021 윔블던·2022 호주오픈·2026 US오픈 예선 통과",
+      "챌린저 206승 139패, 결승 7승 10패, 우승 7회(대회·연도)",
+      "2015 롤랑가로스 주니어 8강(프리츠에게 패), 주니어 세계 5위",
+      "2018 톱 300, 2021 톱 200, 2020 산티아고 와일드카드 데뷔·타베르네르 첫 승"
+     ],
+     "limitations": "2026년 8월 29일 갱신본(저장본 2026-11-01). 경기 점수·날짜, 바에스의 이름(first name) 없음. 생년월일·키·백핸드 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/33931-t.barrios-vera",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 치얀, 키 1.90m, 오른손잡이",
+      "최고 순위 93위, 현재 순위 205위",
+      "롤랑가로스 본선 출전 0회, 2026 예선 2회전 패",
+      "AO 1회전(2022), 윔블던 2회전(2023), US오픈 1회전(2026)"
+     ],
+     "limitations": "생년월일 없음. 순위 기준일 없음. 백핸드 형태 없음."
+    }
+   ],
+   "removedClaims": [
+    "남미 테니스의 차세대 주자(근거 없는 수식어)",
+    "hexagonStats 능력치 점수 전부",
+    "날짜·상대 없는 '베스트 매치(2025)'",
+    "근거 없는 플레이 스타일·팬 어필 문구"
+   ],
+   "notes": "렌더 경로: 정적 폴더가 없고 new-30.ts·male.ts·scheduled-20.ts에 같은 키가 없어(확인함) src/data/players/female.ts의 항목이 [slug] 페이지로 렌더된다. detailedProfile은 객체 전체 교체이며 hexagonStats는 의도적으로 뺐다. image는 바꾸지 않는다. plays(Right-handed)는 롤랑가로스 공식 선수 페이지와 일치. backhand(Two-handed)는 열어 본 공식 페이지 어디에도 적혀 있지 않아 바꾸지 않았고, 본문 playStyle에 '공식 확인 안 됨'을 밝혔다. 생년월일은 공식 페이지에 나이만 있어 본문에 쓰지 않았다. signatureMatch.description·faq.answer는 일반 텍스트. player-search-seo.ts는 빈 스텁의 네 필드를 채운다. name을 '토마스 바리오스 베라', nameEn을 공식 표기 'Tomas Barrios Vera'로 바꾼다. slug는 그대로 둔다."
+  },
+  {
+   "route": "/players/alex-ritschard",
+   "readerQuestion": "알렉산더 리차드는 어떤 길을 거쳐 ATP 100위 안에 들었고, 지금은 어느 정도 순위인가?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alex-ritschard",
+     "field": "name",
+     "newValue": "알렉산더 리차드"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alex-ritschard",
+     "field": "nameEn",
+     "newValue": "Alexander Ritschard"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alex-ritschard",
+     "field": "longBio",
+     "newValue": "스위스 취리히 출생의 오른손잡이 선수 알렉산더 리차드. 미국 버지니아대학교에서 대학 테니스를 했고, 2022년 윔블던에서 투어 데뷔, 2024년 10월 만 30세에 세계 99위로 처음 100위 안에 들었습니다. 2026년 12월 9일 호주오픈 공식 페이지 기준 단식 277위."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alex-ritschard",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2024년 10월 만 30세에 처음 ATP 100위 안에 든 스위스 선수로, 미국 버지니아대학교에서 대학 테니스를 했습니다.",
+      "whyNotable": "<p>알렉산더 리차드(Alexander Ritschard)는 스위스 선수입니다. <a href=\"https://ausopen.com/players/switzerland/alexander-ritschard\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>에 따르면 스위스 취리히 출생, 키 193cm, 오른손잡이이며 2026년 12월 기준 나이는 32세입니다(생년월일은 표기되지 않음). 백핸드 형태는 공식 페이지에서 확인하지 못했습니다.</p><p><a href=\"https://www.atptour.com/en/news/ritschard-top-100-challenger-2024-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사(2024년 10월 2일)</a>에 따르면 그는 그 주에 세계 99위로 처음 100위 안에 들었고, 이 기사는 2022년 10월 에밀리오 고메스 이후 가장 나이 많은 첫 100위 진입이라고 전했습니다. <a href=\"https://www.rolandgarros.com/fr-fr/players/27537-a.ritschard\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>도 최고 단식 순위를 99위로 적고 있습니다.</p>",
+      "playStyle": "<p>공식 자료는 리차드의 경기 방식을 따로 평가하지 않아, 이 페이지는 스타일 평가나 능력치 점수를 싣지 않았습니다. <a href=\"https://www.atptour.com/en/news/ritschard-top-100-challenger-2024-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사(2024년 10월 2일)</a>는 영양사인 여자친구 캣 버글라스(Kat Berglas)가 맞춤 식단을 짜 주었다고 전했습니다. 이는 선수 개인의 사례이며 일반적인 식단 권고가 아닙니다.</p><h3>관전 기록표 (편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"관전 기록표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 기록표(편집부 제안)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">첫 서비스 포인트</th><td>첫 서비스가 들어간 포인트의 득실</td></tr><tr><th scope=\"row\">세컨드 서비스 포인트</th><td>세컨드 서비스 포인트의 득실</td></tr><tr><th scope=\"row\">긴 랠리</th><td>9구 이상 랠리의 득실</td></tr></tbody></table></div><p>위 표는 관전용 편집부 제안이며, 이 선수의 기술을 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<p><a href=\"https://www.atptour.com/en/players/alexander-ritschard/rc04/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2022년 8월 27일 갱신본)의 주요 기록입니다.</p><ul><li>2010년 9월: 만 16세에 첫 ATP 랭킹 포인트</li><li>2015~2017년: 버지니아대학교 소속으로 3년 연속 NCAA 단체전 우승에 기여</li><li>2022년: 예선을 거쳐 윔블던 본선에 올라 투어 데뷔(1회전에서 스테파노스 치치파스에게 패), 와일드카드로 나선 그슈타드에서 투어 첫 승, US오픈 예선 통과</li></ul><p><a href=\"https://www.atptour.com/en/news/ritschard-top-100-challenger-2024-feature\" target=\"_blank\" rel=\"noopener noreferrer\">같은 ATP 기사</a>에 따르면 2015년 버지니아대 재학 중 오른팔 동맥이 막혀 혈류가 끊겼고, 여러 차례 수술을 받았습니다. 의료진이 5분 안에 처치를 결정해야 했다고 그는 말했습니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"리차드 그랜드슬램 본선 기록\" tabindex=\"0\"><table><caption>알렉산더 리차드 그랜드슬램 본선 단식 기록(공식 선수 페이지·ATP 바이오에서 확인한 것만)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">본선 단식 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2022년(스테파노스 치치파스에게 패)</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>2022년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/fr-fr/players/27537-a.ritschard\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 그랜드슬램 기록란(2022년 윔블던·US오픈 1회전), <a href=\"https://www.atptour.com/en/players/alexander-ritschard/rc04/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>(윔블던 상대). 롤랑가로스와 호주오픈 공식 선수 페이지에는 2023년 이후 그랜드슬램 본선 기록이 나오지 않습니다.</p>",
+      "fanAppeal": "<p>대학 테니스를 마치고 20대 후반에 투어 무대에 올라선 선수입니다. <a href=\"https://www.atptour.com/en/players/alexander-ritschard/rc04/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에 따르면 처음 200위 안에 든 것이 2022년 6월, 만 28세 때였고, <a href=\"https://www.atptour.com/en/news/ritschard-top-100-challenger-2024-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>에 따르면 100위 안에는 2024년 10월, 만 30세에 들었습니다.</p>",
+      "recentForm": "<p><a href=\"https://ausopen.com/players/switzerland/alexander-ritschard\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>(2026년 12월 9일 멜버른 시각 갱신)에 단식 순위 277위로 나옵니다. 은퇴 발표는 공식 자료에서 찾지 못했습니다. 2026년 경기별 결과는 공식 자료에서 확인하지 못해 적지 않았습니다.</p>",
+      "faq": [
+       {
+        "question": "알렉산더 리차드의 최고 순위는?",
+        "answer": "롤랑가로스 공식 선수 페이지 기준 단식 최고 99위입니다. ATP 기사(2024년 10월 2일)는 그가 그 주에 처음 99위로 100위 안에 들었다고 전했습니다."
+       },
+       {
+        "question": "지금 순위는 몇 위인가요?",
+        "answer": "호주오픈 공식 선수 페이지(2026년 12월 9일 갱신)에 277위로 나옵니다."
+       },
+       {
+        "question": "키와 주 사용 손은?",
+        "answer": "호주오픈 공식 선수 페이지에 키 193cm, 오른손잡이로 나옵니다. 백핸드 형태는 공식 페이지에서 확인하지 못했습니다."
+       },
+       {
+        "question": "그랜드슬램 본선에 나간 적이 있나요?",
+        "answer": "공식 자료로 확인한 것은 2022년 윔블던 1회전(스테파노스 치치파스에게 패)과 2022년 US오픈 1회전입니다. 롤랑가로스와 호주오픈 공식 선수 페이지에는 그 뒤 본선 기록이 나오지 않습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "alex-ritschard",
+     "field": "title",
+     "newValue": "알렉산더 리차드(Alexander Ritschard) 프로필 | 2024년 첫 톱100·대학 테니스 출신"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "alex-ritschard",
+     "field": "description",
+     "newValue": "스위스의 알렉산더 리차드. 버지니아대학교 NCAA 단체전 우승, 2022 윔블던 투어 데뷔, 2024년 10월 세계 99위 첫 톱100 진입을 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "alex-ritschard",
+     "field": "aliases",
+     "newValue": [
+      "알렉산더 리차드",
+      "알렉스 리차드",
+      "Alexander Ritschard",
+      "Alex Ritschard",
+      "리차드"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "alex-ritschard",
+     "field": "focus",
+     "newValue": "대학 테니스를 거쳐 만 30세에 처음 톱100에 든 과정과 공식 자료로 확인한 그랜드슬램 기록"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alex-ritschard",
+     "field": "backhand",
+     "newValue": "Two-handed"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "alex-ritschard",
+     "field": "image",
+     "newValue": "/images/players/placeholder-tennis-player.svg"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://ausopen.com/players/switzerland/alexander-ritschard",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "취리히 출생, 키 193cm, 오른손잡이, 나이 32세",
+      "단식 277위(2026년 12월 9일 멜버른 시각 갱신)"
+     ],
+     "limitations": "생년월일·백핸드·최고 순위·호주오픈 출전 기록이 표기되지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/fr-fr/players/27537-a.ritschard",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "최고 단식 순위 99위",
+      "2022년 윔블던 1회전, 2022년 US오픈 1회전"
+     ],
+     "limitations": "그랜드슬램 기록란은 칸 이름이 없어 배치 순서로 대회를 구분함(WebFetch 요약). 롤랑가로스 연도별 탭은 모두 '결과 없음'. 2023년 이후 그랜드슬램 본선 기록을 담지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/alexander-ritschard/rc04/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2010년 9월 만 16세 첫 랭킹 포인트",
+      "2015~2017 버지니아대 NCAA 단체전 우승",
+      "2022년 윔블던 예선 통과·1회전 치치파스에게 패, 그슈타드 와일드카드로 투어 첫 승, US오픈 예선 통과",
+      "2022년 6월 만 28세 첫 톱200"
+     ],
+     "limitations": "2022년 8월 27일 갱신본이라 그 뒤 기록이 없음. 생년월일·키·백핸드 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/ritschard-top-100-challenger-2024-feature",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2024년 10월 2일 기사: 세계 99위로 첫 톱100",
+      "2022년 10월 에밀리오 고메스 이후 가장 나이 많은 첫 톱100",
+      "만 30세",
+      "영양사 여자친구 캣 버글라스의 맞춤 식단",
+      "2015년 오른팔 동맥 폐색, 여러 차례 수술, 5분 안에 결정"
+     ],
+     "limitations": "그랜드슬램 기록이나 현재 상태는 다루지 않음."
+    }
+   ],
+   "removedClaims": [
+    "스위스의 원핸드 백핸드 계승자(공식 근거 없음)",
+    "클래식한 원핸드 백핸드가 트레이드마크",
+    "날짜·상대 없는 '커리어 베스트 매치'(2025)",
+    "주니어 시절 국제 대회에서 두각",
+    "hexagonStats 능력치 점수 전체",
+    "겸손하고 성실한 모습으로 팬들의 사랑"
+   ],
+   "notes": "female.ts의 alex-ritschard 항목이 렌더링됨(정적 폴더·new-30.ts 없음). hexagonStats 키는 detailedProfile 새 값에서 제외. 공식 이름이 Alexander이므로 name/nameEn을 고침(slug·image는 그대로). 저장된 backhand 'One-handed'는 공식 자료로 확인도 반박도 못 해 바꾸지 않았음 — 프로필 박스에 '원핸드'가 계속 표시되니 통합 담당이 확인 필요. 2023~2026년 그랜드슬램 본선 출전 여부(특히 2025 호주오픈)는 공식 페이지에서 확인하지 못해 표에 넣지 않았고 본문에 그렇게 명시함 — 리뷰어가 공식 대진표로 재확인 권장. | Integrator (pre-review, after review-A): stored backhand \"One-handed\" had no official support and showed 원핸드 plus a One-Handed BH tag; set to \"Two-handed\" like the other profiles (still not stated on an official page; the text says so). 서브→서비스 in the viewing table to drop the Big Server tag. Grand Slam sentence and FAQ now state what the RG and AO player pages show (no main draw after 2022)."
+  },
+  {
+   "route": "/players/luca-van-assche",
+   "readerQuestion": "루카 반 아셰는 주니어 챔피언에서 어떻게 ATP 투어 타이틀까지 왔고, 그랜드슬램 최고 성적은 무엇인가?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "luca-van-assche",
+     "field": "name",
+     "newValue": "루카 반 아셰"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "luca-van-assche",
+     "field": "longBio",
+     "newValue": "프랑스의 오른손잡이 ATP 선수(벨기에 볼루베생랑베르 출생). 2021 롤랑가로스 주니어 남자 단식 우승, 2026 에스토릴 첫 ATP 투어 타이틀, 2024 호주오픈 3회전. 2026년 12월 18일 확인한 롤랑가로스 공식 선수 페이지 기준 최고 순위 33위."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "luca-van-assche",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2021 롤랑가로스 주니어 남자 단식 챔피언이자 2026년 에스토릴에서 첫 ATP 투어 타이틀을 딴 프랑스 선수 루카 반 아셰.",
+      "whyNotable": "<p>루카 반 아셰(Luca Van Assche)는 프랑스의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/46560-l.van%20assche\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>(2026년 12월 18일 확인)는 출생지를 벨기에 볼루베생랑베르, 키를 1.77m, 오른손잡이로 적고 있습니다.</p><ul><li>2021년 6월 12일 롤랑가로스 주니어 남자 단식 우승. 결승에서 아르튀르 피스(Arthur Fils)를 6-4, 6-2로 이겼고, 롤랑가로스는 그를 이 대회 14번째 프랑스인 남자 주니어 챔피언으로 기록했습니다(<a href=\"https://www.rolandgarros.com/en-us/article/rg2021-van-assche-clinches-boys-crown\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 기사</a>).</li><li>2026년 에스토릴에서 첫 ATP 투어 단식 타이틀. 결승에서 알렉산더 블록스(Alexander Blockx)를 6-4, 4-6, 7-5로 이겼고, 대회 중 1번 시드 안드레이 루블레프를 꺾었습니다(<a href=\"https://www.rolandgarros.com/en-us/article/wta-atp-maiden-titles-tagger-prague-van-assche-estoril-halys-kitzbuhel-korpatsch-hamburg\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 사이트 2026년 7월 27일 기사</a>).</li><li>2024년 호주오픈 3회전. ATP 바이오는 2회전에서 28위 무세티를 이겼다고 적었습니다.</li><li>넥스트 젠 ATP 파이널스 2023년·2024년 연속 출전, 두 번 모두 4강(<a href=\"https://www.atptour.com/en/players/luca-van-assche/v0dz/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>).</li></ul>",
+      "playStyle": "<p>이 페이지는 반 아셰의 기술에 점수를 매기지 않습니다. 공식 자료에서 확인되는 것은 결과입니다. <a href=\"https://www.rolandgarros.com/en-us/article/wta-atp-maiden-titles-tagger-prague-van-assche-estoril-halys-kitzbuhel-korpatsch-hamburg\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 사이트 기사</a>는 2026년 에스토릴에서 그가 거둔 다섯 승리 가운데 네 경기가 3세트까지 갔다고 적었습니다. 이는 한 대회의 기록이며 경기 스타일 전체를 설명하는 근거는 아닙니다.</p><p>백핸드를 한 손으로 치는지 두 손으로 치는지는 ATP 바이오와 롤랑가로스 공식 선수 페이지에 적혀 있지 않습니다. 위 프로필 상자의 백핸드 표시는 공식 출처로 확인되지 않은 값입니다.</p><h3>경기를 볼 때 확인할 점(편집부 정리)</h3><ul><li>3세트까지 간 경기에서 마지막 세트 첫 서비스 게임을 어떻게 풀었는지 기록해 보세요.</li><li>세트를 내준 직후 다음 세트 첫 세 게임의 결과를 적어 두면 비교하기 좋습니다.</li></ul><p>관전 메모를 위한 제안이며 반 아셰의 경기를 분석한 결과가 아닙니다.</p>",
+      "growthStory": "<h3>그랜드슬램 단식 본선 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"루카 반 아셰 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>루카 반 아셰 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 본선 최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2024년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2023년, 2026년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2023년, 2024년, 2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/46560-l.van%20assche\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>, <a href=\"https://www.atptour.com/en/players/luca-van-assche/v0dz/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>. ATP 바이오는 2023년 롤랑가로스 1회전에서 체키나토(Cecchinato)를 꺾은 것을 그의 첫 그랜드슬램 본선 승리로 적었습니다.</p><h3>연도별 주요 기록(ATP 바이오 기준)</h3><ul><li>2021년: 롤랑가로스 주니어 우승. 주니어 세계 1위를 지냈고 주니어 통산 79승 27패.</li><li>2022년: 톱 200 진입, 마이아 챌린저에서 첫 챌린저 우승.</li><li>2023년: 4월 18세에 톱 100 진입. 함부르크·메츠 8강, 포 챌린저 결승에서 위베르(Humbert)를 상대로 챔피언십 포인트 두 개를 막고 우승(ATP는 챌린저 역사상 가장 긴 결승, 3시간 56분이라고 적음).</li><li>2024년: 호주오픈 3회전, 넥스트 젠 ATP 파이널스 4강.</li><li>2026년: 마라케시 8강, 에스토릴 첫 투어 타이틀.</li></ul>",
+      "signatureMatch": {
+       "title": "2026 에스토릴 결승 vs 알렉산더 블록스",
+       "date": "2026년 7월(롤랑가로스 공식 사이트 7월 27일 기사)",
+       "description": "롤랑가로스 공식 사이트 기사에 따르면 반 아셰는 결승에서 알렉산더 블록스(Alexander Blockx)를 6-4, 4-6, 7-5로 이기고 첫 ATP 투어 타이틀을 땄습니다. 마지막 세트에서 5-3 리드를 지키지 못했지만 결국 7-5로 이겼고, 이 우승으로 처음 톱 50에 들었습니다. 영상을 볼 때는 3세트 5-3 이후 블록스가 따라붙은 게임들에서 첫 포인트를 누가 가져갔는지 직접 기록해 보세요. 독자가 기록할 항목이며 이 페이지가 계산한 값이 아닙니다.",
+       "sourceUrl": "https://www.rolandgarros.com/en-us/article/wta-atp-maiden-titles-tagger-prague-van-assche-estoril-halys-kitzbuhel-korpatsch-hamburg"
+      },
+      "fanAppeal": "<p>주니어 시절 맞대결이 투어로 이어진 선수입니다. 2021년 롤랑가로스 주니어 결승 상대였던 아르튀르 피스와의 경기는 롤랑가로스가 2002년 이후 첫 프랑스 선수끼리의 남자 주니어 결승이라고 기록했습니다(<a href=\"https://www.rolandgarros.com/en-us/article/rg2021-van-assche-clinches-boys-crown\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 기사</a>). 2026년 에스토릴에서는 <a href=\"/players/andrey-rublev\">안드레이 루블레프</a>를 꺾고 우승했습니다.</p><h3>루카 반 아셰 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"루카 반 아셰 경기 관전 기록표\" tabindex=\"0\"><table><caption>루카 반 아셰 경기 관전 기록표(편집부 정리, 빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기 정보</th><td>공식 결과 페이지에서 대회, 라운드, 상대, 점수를 먼저 확인</td><td>“대회명 연도 라운드”</td></tr><tr><th scope=\"row\">랠리 길이</th><td>세트마다 4구 이하로 끝난 포인트 수</td><td>“1세트 6/15”</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>브레이크 포인트에서 먼저 주도권을 잡은 쪽</td><td>“선수 2, 상대 3”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><ul><li><a href=\"https://www.rolandgarros.com/en-us/players/46560-l.van%20assche\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 현재 단식 순위와 최고 순위를 모두 33위로 표시합니다. <a href=\"https://www.atptour.com/en/players/luca-van-assche/v0dz/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>(2026년 8월 28일 갱신)는 에스토릴 우승 뒤인 2026년 8월 커리어 최고 40위라고 적었는데, 이는 그 이후 더 오른 순위가 반영되기 전 기록입니다. 이 페이지는 최신 공식 페이지의 33위를 따릅니다.</li><li>2026년 그랜드슬램: 롤랑가로스 2회전(1회전 빌리우스 가우바스 상대, 2회전 브랜던 나카시마에게 패), US오픈 2회전(롤랑가로스 공식 선수 페이지).</li></ul><p>순위는 매주 바뀌므로 경기를 보기 전에 공식 페이지에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "루카 반 아셰는 벨기에 선수인가요?",
+        "answer": "아닙니다. 프랑스 선수입니다. 롤랑가로스 공식 선수 페이지는 출생지를 벨기에 볼루베생랑베르로 적고 있고, 롤랑가로스는 2021년 그를 프랑스인 남자 주니어 챔피언으로 기록했습니다."
+       },
+       {
+        "question": "ATP 투어 우승 기록이 있나요?",
+        "answer": "있습니다. 2026년 에스토릴 결승에서 알렉산더 블록스를 6-4, 4-6, 7-5로 이기고 첫 ATP 투어 단식 타이틀을 땄습니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은?",
+        "answer": "2024년 호주오픈 3회전입니다. 롤랑가로스(2023년, 2026년)와 US오픈(2026년)은 2회전, 윔블던은 1회전이 최고 성적입니다."
+       },
+       {
+        "question": "커리어 최고 순위는?",
+        "answer": "2026년 12월 18일 확인한 롤랑가로스 공식 선수 페이지 기준 33위입니다. 2026년 8월 갱신된 ATP 바이오는 당시 최고 순위를 40위로 적었습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "luca-van-assche",
+     "field": "title",
+     "newValue": "루카 반 아셰(Luca Van Assche) 프로필 | 프랑스 ATP 선수 기록"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "luca-van-assche",
+     "field": "description",
+     "newValue": "2021 롤랑가로스 주니어 챔피언, 2026 에스토릴 첫 ATP 타이틀을 딴 프랑스 선수 루카 반 아셰의 공식 기록 정리."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "luca-van-assche",
+     "field": "aliases",
+     "newValue": [
+      "Luca Van Assche",
+      "루카 반 아셰",
+      "반 아쉐",
+      "반아셰"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "luca-van-assche",
+     "field": "focus",
+     "newValue": "주니어 챔피언 이후 첫 투어 타이틀과 그랜드슬램 기록"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "luca-van-assche",
+     "field": "image",
+     "newValue": "/images/players/placeholder-tennis-player.svg"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/luca-van-assche/v0dz/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2021 롤랑가로스 주니어 우승, 주니어 세계 1위, 주니어 79승 27패",
+      "2022 톱 200, 마이아 첫 챌린저 우승",
+      "2023년 4월 18세 톱 100",
+      "2023 롤랑가로스 1회전 체키나토 승리(첫 그랜드슬램 본선 승리)",
+      "2024 호주오픈 28위 무세티 꺾고 3회전",
+      "함부르크·메츠 2023, 마라케시 2026 8강",
+      "포 2023 챌린저 결승 챔피언십 포인트 2개 세이브, 3시간 56분",
+      "넥스트 젠 ATP 파이널스 2023·2024 4강",
+      "2026년 8월 커리어 최고 40위"
+     ],
+     "limitations": "2026년 8월 28일 갱신본(저장본 2026-11-23). 생년월일·키·주손·백핸드 없음. 이후 순위 변화 미반영."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/46560-l.van%20assche",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 볼루베생랑베르, 키 1.77m, 오른손잡이",
+      "최고 순위 33위, 현재 순위 33위",
+      "그랜드슬램 단식 최고 성적(AO 3회전 2024, RG 2회전 2023·2026, 윔블던 1회전, US오픈 2회전 2026)"
+     ],
+     "limitations": "생년월일 없음. 순위 기준일 없음. 윔블던 1회전 연도는 옮기지 않음. 백핸드 형태 없음. 2026 롤랑가로스 1·2회전 상대 이름은 검색 결과의 공식 경기 페이지 제목에서 확인(경기 페이지 본문은 열지 않음)."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/article/wta-atp-maiden-titles-tagger-prague-van-assche-estoril-halys-kitzbuhel-korpatsch-hamburg",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026 에스토릴 결승 알렉산더 블록스에게 6-4, 4-6, 7-5 승리, 첫 타이틀, 첫 톱 50",
+      "5승 중 4경기 3세트, 1번 시드 루블레프 승리",
+      "결승 3세트 5-3 리드를 놓쳤으나 7-5로 승리"
+     ],
+     "limitations": "기사 날짜 2026년 7월 27일. 결승 날짜, 루블레프전 점수, 정확한 순위는 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/article/rg2021-van-assche-clinches-boys-crown",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2021년 6월 12일 주니어 결승 아르튀르 피스에게 6-4, 6-2 승리",
+      "14번째 프랑스인 남자 주니어 챔피언",
+      "2002년 이후 첫 프랑스 선수끼리 남자 주니어 결승"
+     ],
+     "limitations": "성인 투어 기록은 다루지 않음."
+    }
+   ],
+   "removedClaims": [
+    "프랑스 주니어 출신의 올라운더(스타일 근거 없음)",
+    "hexagonStats 능력치 점수 전부",
+    "날짜·상대 없는 '베스트 매치(2025)'",
+    "근거 없는 플레이 스타일·팬 어필 문구"
+   ],
+   "notes": "렌더 경로: 정적 폴더가 없고 new-30.ts·male.ts·scheduled-20.ts에 같은 키가 없어(확인함) src/data/players/female.ts의 항목이 [slug] 페이지로 렌더된다. detailedProfile은 객체 전체 교체이며 hexagonStats는 의도적으로 뺐다. image는 바꾸지 않는다. plays(Right-handed)는 롤랑가로스 공식 선수 페이지와 일치. backhand(Two-handed)는 열어 본 공식 페이지 어디에도 적혀 있지 않아 바꾸지 않았고, 본문 playStyle에 '공식 확인 안 됨'을 밝혔다. 생년월일은 공식 페이지에 나이만 있어 본문에 쓰지 않았다. signatureMatch.description·faq.answer는 일반 텍스트. player-search-seo.ts는 빈 스텁의 네 필드를 채운다. 2026 롤랑가로스 1회전 가우바스, 2회전 나카시마 상대는 rolandgarros.com 경기 페이지 제목(검색 결과)에서 확인했다. 리뷰어가 엄격하면 recentForm의 괄호 부분을 빼도 된다. ATP 바이오 40위(2026년 8월)와 RG 페이지 33위가 다르며 본문에 둘 다 밝혔다. | Integrator (pre-review, after review-B): Estoril final wording corrected to the RG article (squandered a 5-3 lead in the decider, won 7-5); Wimbledon years filled from the RG player-page grid as the reviewer read it."
+  }
+ ]
+}

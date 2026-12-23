@@ -1,0 +1,275 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-18T22:41:54+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/alex-ritschard, /players/luca-van-assche (re-review after review-A/review-B; branch content/risky-batch-26, commit 7bb47ed; proposal-F.json)",
+ "sourceAccess": "리뷰어가 WebFetch로 직접 다시 연 자료: ausopen.com 리차드 선수 페이지, rolandgarros.com 리차드·반 아셰 선수 페이지, ATP 바이오 2건(atptour.com 저장본), ATP 기사(리차드 2024 톱100), rolandgarros.com 기사 2건(2026-07-27 에스토릴 포함 첫 우승 기사, 2021 주니어 결승), rolandgarros.com 2026 경기 페이지 SM082·SM041, 비공식 참고로 위키백과(리차드). 열지 못한 자료는 없음. 2025 호주오픈 명단·2026 윔블던 대진표는 1차 리뷰어 확인 기록에 의존(이번에 재확인하지 않음). 저장소는 읽기만 했음.",
+ "items": [
+  {
+   "route": "/players/alex-ritschard",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 4
+   },
+   "total": 91,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "1차 리뷰의 필수 수정 세 가지가 모두 반영됐습니다. 저장된 backhand가 'Two-handed'로 바뀌어 '원핸드' 표시와 'One-Handed BH' 태그가 사라졌고, 관전 기록표의 '서브'를 '서비스'로 바꿔 getSmartTags가 근거 없는 태그를 만들지 않습니다(상단 태그는 기본값 'Pro Player'만 표시).",
+    "최고 99위, 2024년 10월 2일 ATP 기사의 첫 톱100 진입·만 30세·에밀리오 고메스 이후 최고령, 2015년 오른팔 동맥 폐색과 여러 차례 수술, 캣 버글라스 식단 이야기가 ATP 기사와 정확히 일치합니다.",
+    "ATP 바이오의 2010년 9월 첫 포인트(만 16세), 2015~2017 NCAA 단체전 우승, 2022 윔블던 예선 통과·치치파스전 패배, 그슈타드 와일드카드 첫 승, US오픈 예선 통과, 2022년 6월 만 28세 톱200이 모두 원문과 맞습니다.",
+    "그랜드슬램 표(2022 윔블던·US오픈 1회전)는 롤랑가로스 공식 선수 페이지 표와 같고, 그 페이지에 2023년 이후 기록이 없다는 서술도 리뷰어가 직접 확인한 내용과 일치합니다. 호주오픈 페이지의 277위(2026-12-09 갱신), 193cm, 취리히, 오른손도 맞습니다.",
+    "팔 동맥 사례를 의료 조언 없이 선수 개인 사례로만 다뤘고 hexagonStats·템플릿 문구가 남아 있지 않습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스 백핸드('투핸드')",
+     "reason": "저장값 'Two-handed'는 호주오픈·롤랑가로스 선수 페이지, ATP 바이오, ATP 기사 어디에도 나오지 않아 공식 근거가 없습니다(비공식 위키백과는 투핸드로 적어 반박 자료는 없음). 본문은 '공식 페이지에서 확인하지 못했다'고 적어 상자 값과 어긋나 보입니다.",
+     "fix": "공식 자료(그랜드슬램 선수 페이지·ATP 기사·영상 캡션 등)로 투핸드가 확인되면 근거를 본문에 한 줄 적고, 확인 전까지는 본문의 '미확인' 문장이 상자 값과 함께 읽히도록 '프로필 상자의 투핸드 표시는 공식 자료로 확인되지 않은 값'이라고 밝힐 것"
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "growthStory 그랜드슬램 표 근거 문단",
+     "reason": "2023년 이후 본선 기록 부재를 선수 페이지 표에만 기대고 있고, 대진표나 출전 명단 같은 대회 공식 자료는 인용하지 않았습니다. 2026년 활동을 뒷받침하는 공식 자료도 없습니다.",
+     "fix": "대회 공식 대진표·출전 명단 한두 개(예: 2025 호주오픈 명단)를 근거로 함께 걸 것"
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "recentForm",
+     "reason": "'2026년 경기별 결과는 공식 자료에서 확인하지 못해 적지 않았다'로 끝나 독자 질문(지금은 어느 정도인가)에 답이 비어 있습니다. 비공식 자료상 2026년 10월 리스본 챌린저 우승 등 확인할 거리가 있습니다.",
+     "fix": "ATP 챌린저 공식 기사·결과 페이지로 2026년 주요 결과를 확인해 한두 줄 추가"
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory",
+     "reason": "2022년 이후 톱100에 이르기까지의 과정(2024년 챌린저 우승 등)이 빠져 '어떤 길을 거쳐 톱100에 들었나'에 대한 설명이 얕습니다(1차 리뷰 지적이 그대로 남음).",
+     "fix": "ATP 공식 기사·챌린저 결과로 확인되는 2022~2024년 챌린저 우승을 2~3줄 보강"
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable·recentForm·FAQ",
+     "reason": "'공식 페이지(자료)에서 확인하지 못했습니다'가 네 번 반복돼 편집 메모처럼 읽힙니다.",
+     "fix": "미확인 표기는 백핸드 한 곳으로 줄이고 나머지는 확인된 사실 문장으로 정리"
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "현재 순위 277위 외에 현재 활동 상태 설명이 부족합니다.",
+     "fix": "2026년 공식 결과 한 줄과 함께 현재 상태를 정리"
+    },
+    {
+     "dimension": "accessibility",
+     "points": 1,
+     "location": "상단 선수 이미지",
+     "reason": "image 경로 /images/players/alex-ritschard.svg 파일이 저장소에 없어(git 이력에도 없음) 상단 이미지가 깨진 채 대체 텍스트만 보입니다.",
+     "fix": "image를 /images/players/placeholder-tennis-player.svg로 바꾸거나 이미지 파일을 추가"
+    }
+   ],
+   "sources": [
+    {
+     "id": "ao-ritschard",
+     "url": "https://ausopen.com/players/switzerland/alexander-ritschard",
+     "official": true,
+     "checkedAt": "2026-12-18T22:41:54+09:00",
+     "claims": [
+      "취리히 출생, 193cm, 오른손잡이, 32세",
+      "단식 277위(2026-12-09 멜버른 시각 갱신)",
+      "백핸드·생년월일·최고 순위·호주오픈 기록 미표기"
+     ]
+    },
+    {
+     "id": "rg-ritschard",
+     "url": "https://www.rolandgarros.com/fr-fr/players/27537-a.ritschard",
+     "official": true,
+     "checkedAt": "2026-12-18T22:41:54+09:00",
+     "claims": [
+      "최고 99위, 현재 277위, 1.93m, 오른손",
+      "그랜드슬램 표는 2022년(윔블던·US오픈 1회전)만 표시, 2023~2026 기록 없음",
+      "백핸드 미표기"
+     ]
+    },
+    {
+     "id": "atp-bio-ritschard",
+     "url": "https://www.atptour.com/en/players/alexander-ritschard/rc04/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T22:41:54+09:00",
+     "claims": [
+      "2010년 9월 만 16세 첫 포인트",
+      "2015·2016·2017 NCAA 단체전 우승",
+      "2022 윔블던 예선 통과·치치파스에게 1회전 패, 그슈타드 WC 첫 승, US오픈 예선 통과",
+      "2022년 6월 만 28세 톱200, 2022-08-27 갱신, 백핸드 언급 없음"
+     ]
+    },
+    {
+     "id": "atp-news-2024",
+     "url": "https://www.atptour.com/en/news/ritschard-top-100-challenger-2024-feature",
+     "official": true,
+     "checkedAt": "2026-12-18T22:41:54+09:00",
+     "claims": [
+      "2024-10-02 기사, 99위 첫 톱100, 만 30세",
+      "2022년 10월 에밀리오 고메스 이후 최고령 첫 톱100",
+      "캣 버글라스 식단",
+      "2015년 오른팔 동맥 폐색, 여러 차례 수술, 5분 안 결정",
+      "백핸드 언급 없음"
+     ]
+    },
+    {
+     "id": "wiki-ritschard",
+     "url": "https://en.wikipedia.org/wiki/Alexander_Ritschard",
+     "official": false,
+     "checkedAt": "2026-12-18T22:41:54+09:00",
+     "claims": [
+      "백핸드 투핸드(비공식, 저장값과 일치)",
+      "2023~2025 그랜드슬램은 예선·불참만(본선 없음)",
+      "챌린저 우승: 2022 함부르크, 2024 서배너·잘츠부르크·리스본, 2026년 10월 리스본"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/luca-van-assche",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 10,
+    "intent": 10,
+    "accessibility": 4
+   },
+   "total": 95,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "1차 리뷰의 거부 사유가 해소됐습니다. signatureMatch가 이제 '마지막 세트에서 5-3 리드를 지키지 못했지만 결국 7-5로 이겼다'고 적어 롤랑가로스 공식 기사(2026-07-27, 'squandered a 5-3 lead in the decider')와 일치하고, 관전 제안도 그 흐름에 맞게 바뀌었습니다.",
+    "그랜드슬램 표의 윔블던 연도가 '2023년, 2024년, 2026년'으로 채워졌고, 리뷰어가 연 롤랑가로스 공식 선수 페이지 표(AO 3R 2024, RG 2R 2023·2026, W 1R 2023·2024·2026, USO 2R 2026)와 모든 칸이 맞습니다. 빠진 최고 성적은 없습니다.",
+    "에스토릴 결승 블록스전 6-4 4-6 7-5, 1번 시드 루블레프 승리, 5승 중 4경기 3세트, 첫 톱 50과 2021년 6월 12일 주니어 결승(피스 6-4 6-2, 14번째 프랑스인 챔피언, 2002년 이후 첫 프랑스인끼리 결승)이 공식 기사와 일치합니다.",
+    "ATP 바이오의 주니어 79승 27패, 2022 톱200·마이아 첫 챌린저 우승, 2023년 4월 18세 톱100, 2023 RG 체키나토전 첫 본선 승리, 2024 AO 무세티전, 2023 포 결승(챔피언십 포인트 2개 세이브, 3시간 56분), 넥스트 젠 2023·2024 4강, 2026년 8월 최고 40위가 모두 맞고, RG 페이지의 33위와의 차이를 숨기지 않았습니다.",
+    "2026 롤랑가로스 1회전 가우바스 승리(SM082), 2회전 나카시마 패배(SM041)를 리뷰어가 공식 경기 페이지에서 확인했습니다. 'Title Winner' 태그는 에스토릴 우승으로 뒷받침되며, 내부 링크(/players/andrey-rublev, /utility/match-video-review-template)가 모두 존재합니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스 백핸드('투핸드')",
+     "reason": "저장값 'Two-handed'는 ATP 바이오·롤랑가로스 선수 페이지·공식 기사 어디에도 없습니다. 본문 playStyle이 미확인 값이라고 밝힌 점은 좋지만 상자 값 자체는 검증되지 않았습니다.",
+     "fix": "공식 자료로 확인되면 근거를 본문에 적고, 아니면 현재처럼 미확인 안내를 유지"
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "recentForm 2026 롤랑가로스 상대",
+     "reason": "가우바스·나카시마 상대를 적었지만 근거로 단 링크는 선수 페이지뿐이고 공식 경기 페이지 링크가 본문에 없습니다.",
+     "fix": "https://www.rolandgarros.com/en-us/matches/2026/SM082 와 https://www.rolandgarros.com/en-us/matches/2026/SM041 을 해당 문장 근거로 추가"
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "growthStory 연도별 주요 기록",
+     "reason": "2025년이 통째로 빠져 있고(공식 선수 페이지 표에도 2025년 그랜드슬램 기록 없음) 독자가 공백의 이유를 알 수 없습니다.",
+     "fix": "'롤랑가로스 공식 선수 페이지에는 2025년 그랜드슬램 본선 기록이 없다'고 한 줄 밝히거나 공식 자료로 2025 시즌 상황을 확인해 보강"
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "growthStory 연도별 주요 기록",
+     "reason": "2025 시즌 공백과 2023년 넥스트 젠 4강이 연도별 목록에서 빠져 있어 흐름이 끊깁니다.",
+     "fix": "2023년 항목에 넥스트 젠 ATP 파이널스 4강을 넣고 2025년 항목을 위 내용으로 추가"
+    },
+    {
+     "dimension": "accessibility",
+     "points": 1,
+     "location": "상단 선수 이미지",
+     "reason": "image 경로 /images/players/luca-van-assche.svg 파일이 저장소에 없어(git 이력에도 없음) 상단 이미지가 깨진 채 대체 텍스트만 보입니다.",
+     "fix": "image를 /images/players/placeholder-tennis-player.svg로 바꾸거나 이미지 파일을 추가"
+    }
+   ],
+   "sources": [
+    {
+     "id": "rg-vanassche",
+     "url": "https://www.rolandgarros.com/en-us/players/46560-l.van%20assche",
+     "official": true,
+     "checkedAt": "2026-12-18T22:41:54+09:00",
+     "claims": [
+      "출생지 볼루베생랑베르, 1.77m, 오른손잡이, 백핸드 미표기",
+      "현재 33위·최고 33위",
+      "그랜드슬램 표: 2026 AO -, RG 2R, W 1R, USO 2R / 2024 AO 3R, RG 1R, W 1R / 2023 AO 1R, RG 2R, W 1R, USO 1R, 2025 기록 없음"
+     ]
+    },
+    {
+     "id": "atp-bio-vanassche",
+     "url": "https://www.atptour.com/en/players/luca-van-assche/v0dz/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T22:41:54+09:00",
+     "claims": [
+      "전 주니어 세계 1위, 79-27, 2021 RG 주니어 우승",
+      "2022 톱200, 마이아 첫 챌린저",
+      "2023년 4월 18세 톱100, 2023 RG 체키나토 승리(첫 본선 승리)",
+      "2024 AO 28위 무세티 꺾고 3R",
+      "2023 함부르크·메츠, 2026 마라케시 8강",
+      "2023 포 결승 위베르전 챔피언십 포인트 2개 세이브, 3시간 56분",
+      "넥스트 젠 2023·2024 4강",
+      "2026년 8월 최고 40위, 에스토릴 우승(14위 루블레프 승리), 2026-08-28 갱신, 백핸드·주손 언급 없음"
+     ]
+    },
+    {
+     "id": "rg-estoril-article",
+     "url": "https://www.rolandgarros.com/en-us/article/wta-atp-maiden-titles-tagger-prague-van-assche-estoril-halys-kitzbuhel-korpatsch-hamburg",
+     "official": true,
+     "checkedAt": "2026-12-18T22:41:54+09:00",
+     "claims": [
+      "2026-07-27 기사",
+      "에스토릴 결승 블록스 6-4 4-6 7-5",
+      "결정 세트 5-3 리드를 놓쳤으나 승리",
+      "1번 시드 루블레프 승리, 5승 중 4경기 3세트, 톱50 데뷔"
+     ]
+    },
+    {
+     "id": "rg-junior-2021",
+     "url": "https://www.rolandgarros.com/en-us/article/rg2021-van-assche-clinches-boys-crown",
+     "official": true,
+     "checkedAt": "2026-12-18T22:41:54+09:00",
+     "claims": [
+      "2021-06-12 결승 피스 6-4 6-2",
+      "14번째 프랑스인 남자 주니어 챔피언",
+      "2002년 이후 첫 프랑스인끼리 결승"
+     ]
+    },
+    {
+     "id": "rg-2026-sm082",
+     "url": "https://www.rolandgarros.com/en-us/matches/2026/SM082",
+     "official": true,
+     "checkedAt": "2026-12-18T22:41:54+09:00",
+     "claims": [
+      "2026 RG 1회전 반 아셰가 가우바스에게 6-4 6-2 2-6 7-5 승리"
+     ]
+    },
+    {
+     "id": "rg-2026-sm041",
+     "url": "https://www.rolandgarros.com/en-us/matches/2026/SM041",
+     "official": true,
+     "checkedAt": "2026-12-18T22:41:54+09:00",
+     "claims": [
+      "2026 RG 2회전 반 아셰 대 나카시마(31번 시드), 세트 7-6 4-6 7-5 1-6 3-6으로 나카시마 승(점수 행으로 판독)"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  }
+ ]
+}
