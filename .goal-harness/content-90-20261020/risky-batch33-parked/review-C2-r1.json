@@ -1,0 +1,100 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-20T12:05:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/nicolas-jarry, /players/sebastian-ofner, /players/matteo-arnaldi (static pages: src/app/players/<slug>/page.tsx -> PlayerArticlePage, male.ts entries; SEO entries in src/lib/player-search-seo.ts)",
+ "sourceAccess": "WebFetch로 직접 열람: rolandgarros.com 선수 페이지 3개(Jarry 32019, Ofner 32390, Arnaldi 43964: 최고/현재 순위, 타이틀 수, 연도별 그랜드슬램 단식·복식 표), ATP 바이오 3개(Jarry 2025-08-23 갱신, Ofner 2026-05-22 갱신, Arnaldi 2026-08-27 갱신), ATP 기사: zverev-jarry-rome-2024-final, tabilo-ofner-mallorca-2024-final, sinner-ofner-rome-2026-saturday('to reach the third round' = 2회전 경기), arnaldi-cagliari-challenger-2026-title, arnaldi-roland-garros-2026-withdrawal. ATP 뉴스 검색(atptour.com 한정): 'Gonzalez Jarry Rio 2019 doubles title', 'Jarry doubles final', 'Arnaldi final ATP Tour 2026'. 열지 못함: https://www.atptour.com/en/news/gonzalez-jarry-rio-2019-doubles-final (client_error) — 단, ATP 공식 검색 결과 제목이 'Gonzalez and Jarry Win Rio 2019 Doubles Title'로 우승을 명시. daviscup.com 2023 결승 기사는 아르날디 출전 여부를 답하지 못함(미확인). 2019 바스타드·2023 산티아고·제네바·2024 부에노스아이레스 결승 기사는 시간 제한으로 재열람하지 못했으며 저자 주장과 ATP 바이오·로마 기사(타이틀 3개 목록)로만 교차 확인.",
+ "items": [
+  {
+   "route": "/players/nicolas-jarry",
+   "contentHash": "PENDING_HASH",
+   "scores": {"facts": 20, "sources": 14, "usefulness": 19, "depth": 14, "language": 10, "intent": 9, "accessibility": 5},
+   "total": 91,
+   "verdict": "FAIL",
+   "vetoes": [
+    "복식 타이틀 누락/오기: 2019년 리우데자네이루 복식 결승을 '결승 진출'로만 표기했으나 ATP 공식 기사 제목이 'Gonzalez and Jarry Win Rio 2019 Doubles Title'이고 롤랑가로스 공식 페이지도 복식 타이틀 2개를 표시함. 페이지는 복식 타이틀 2개 중 1개(2018 키토)만 특정하고 나머지 타이틀을 결승 진출로 잘못 적어, 공식 기록과 다른 타이틀/결승 정보가 됨(배치 32·33 기준 비토)."
+   ],
+   "strengths": [
+    "단식 결승 6회(우승 3·준우승 3)를 상대·점수·날짜와 함께 표로 정리했고, 로마 결승 4-6, 5-7과 날짜 2024년 5월 19일이 ATP 기사와 일치합니다.",
+    "그랜드슬램 단식·복식 대회별 최고 성적과 연도가 롤랑가로스 공식 페이지의 연도별 표와 모두 일치합니다(단식 AO 2R 2023, RG 4R 2023, W 4R 2025, USO 3R 2023 / 복식 AO 3R 2019, RG QF 2018, W 3R 2018, USO QF 2018).",
+    "커리어 최고 16위(2024년 5월), 피욜 가문 관계, 주니어 최고 8위가 ATP 바이오와 일치하며 출처 링크와 확인 날짜가 본문에 있습니다."
+   ],
+   "deductions": [
+    {"dimension": "facts", "points": 3, "location": "growthStory > ATP 투어 복식 결승 표 2019년 리우데자네이루 행, FAQ '복식 타이틀도 있나요?'", "reason": "ATP 공식 기사 제목상 곤살레스·자리 조가 2019 리우 복식에서 우승했는데 '결승 진출'로만 적어 두 번째 복식 타이틀이 페이지에 없습니다.", "fix": "결과를 '우승'으로 바꾸고, ATP 기사(gonzalez-jarry-rio-2019-doubles-final) 또는 ATP 미디어 가이드에서 상대(벨루치·두트라 시우바)와 점수를 확인해 기재하세요. 확인 못 하면 점수는 생략하되 우승은 명시하세요."},
+    {"dimension": "facts", "points": 1, "location": "growthStory 단식 결승 표 2019년 제네바 행, FAQ 마지막 문항", "reason": "2019 제네바 결승 점수가 빠져 있습니다(정직한 생략이므로 감점만).", "fix": "ATP 2019 제네바 결승 기사나 결과 아카이브에서 점수를 확인해 추가하세요."},
+    {"dimension": "facts", "points": 1, "location": "growthStory 첫 문단 '부모는 모두 칠레 배구 국가대표로 뛰었고'", "reason": "ATP 바이오 원문은 'used to play pro volleyball for Chile'로, '국가대표'라고 단정할 근거가 약합니다.", "fix": "'부모 모두 칠레에서 프로 배구 선수로 뛰었다(ATP 바이오)'처럼 원문에 맞게 고치세요."},
+    {"dimension": "sources", "points": 1, "location": "growthStory 복식 결승 출처 문장", "reason": "리우 결승의 근거로 결과가 없는 준결승일 기사(doubles-rio-marseille-2019-friday)를 썼습니다.", "fix": "결승 결과가 담긴 ATP 결승 기사나 미디어 가이드 페이지로 교체하세요."},
+    {"dimension": "usefulness", "points": 1, "location": "FAQ '복식 타이틀도 있나요?'", "reason": "'타이틀 2개'라고 하면서 두 번째 타이틀이 무엇인지 답하지 못해 독자 질문에 온전히 답하지 않습니다.", "fix": "두 타이틀(2018 키토, 2019 리우)을 모두 명시하세요."},
+    {"dimension": "depth", "points": 1, "location": "growthStory/recentForm 전체", "reason": "2019년 이후 2023년 복귀까지의 공백(투어 이탈 기간)에 대한 설명이 없어 커리어 흐름이 끊겨 보입니다.", "fix": "공식 출처(ATP·ITF 발표)를 연 경우에만 2020~2021년 공백 사유를 한 문장으로 추가하고, 열지 못하면 '2020~2022년 그랜드슬램 출전 기록이 적다(롤랑가로스 페이지)' 정도로 사실만 적으세요."},
+    {"dimension": "intent", "points": 1, "location": "player-search-seo.ts description/focus '복식 타이틀 2개'", "reason": "SEO 설명은 복식 타이틀 2개를 내세우지만 본문은 1개만 특정해 검색 의도와 본문이 어긋납니다.", "fix": "본문 복식 표를 고치면 해결됩니다."}
+   ],
+   "sources": [
+    {"id": "rg-jarry", "url": "https://www.rolandgarros.com/en-us/players/32019-n.jarry", "official": true, "checkedAt": "2026-12-20T11:50:00+09:00", "claims": ["산티아고 출신, 2.0m, 오른손", "최고 단식 16위·복식 40위, 현재 순위 미표시", "단식 타이틀 3, 복식 타이틀 2", "그랜드슬램 단식·복식 연도별 표(2017~2025)"]},
+    {"id": "atp-bio-jarry", "url": "https://www.atptour.com/en/players/nicolas-jarry/j551/bio", "official": true, "checkedAt": "2026-12-20T11:52:00+09:00", "claims": ["2024년 5월 커리어 최고 16위", "2019 바스타드 무실세트 우승, 2023 산티아고·제네바 우승", "2019 제네바 결승 즈베레프 상대 매치포인트 2개 놓침", "피욜 가문, 부모 프로 배구, 주니어 8위", "2023 RG 4R, 2025 윔블던 4R", "바이오 갱신 2025-08-23"]},
+    {"id": "atp-rome-2024", "url": "https://www.atptour.com/en/news/zverev-jarry-rome-2024-final", "official": true, "checkedAt": "2026-12-20T11:58:00+09:00", "claims": ["2024년 5월 19일 로마 결승 즈베레프에 4-6, 5-7 패배", "첫 마스터스 1000 결승", "ATP 250 타이틀 3개: 바스타드 2019, 산티아고 2023, 제네바 2023"]},
+    {"id": "atp-search-rio-2019", "url": "https://www.atptour.com/en/news/gonzalez-jarry-rio-2019-doubles-final", "official": true, "checkedAt": "2026-12-20T11:55:00+09:00", "claims": ["ATP 검색 결과 제목 'Gonzalez and Jarry Win Rio 2019 Doubles Title' (본문은 client_error로 열지 못함)"]}
+   ],
+   "requiredFixes": [
+    "2019년 리우데자네이루 복식 결승 결과를 '우승'으로 고치고(막시모 곤살레스와), 가능하면 상대·점수를 공식 결승 기사로 확인해 기재",
+    "FAQ '복식 타이틀도 있나요?'에서 두 타이틀(2018 키토, 2019 리우)을 모두 명시",
+    "리우 결승 출처를 결승 결과가 있는 ATP 공식 자료로 교체",
+    "부모 관련 문장을 ATP 바이오 원문('프로 배구 선수')에 맞게 수정",
+    "(권장) 2019 제네바 결승 점수 추가"
+   ]
+  },
+  {
+   "route": "/players/sebastian-ofner",
+   "contentHash": "PENDING_HASH",
+   "scores": {"facts": 24, "sources": 14, "usefulness": 19, "depth": 14, "language": 10, "intent": 10, "accessibility": 5},
+   "total": 96,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "유일한 ATP 투어 결승(2024 마요르카, 타빌로에게 3-6, 4-6, 6월 29일, 잔디)이 ATP 결승 기사와 정확히 일치합니다.",
+    "그랜드슬램 단식·복식 대회별 최고 성적이 롤랑가로스 공식 페이지 연도별 표와 일치하고(윔블던 3R 2017·2025 공동 표기 포함), 2026년 RG 1R·윔블던 2R도 맞습니다.",
+    "커리어 최고 37위(2024년 1월, 홍콩 4강 후), 챌린저 161승 122패·결승 6승 9패, 챌린저 타이틀 6개(2026년 생브리외·티옹빌 포함)가 ATP 바이오와 일치합니다.",
+    "로마 2026 시너전(3-6, 4-6, 5월 9일)의 '2회전' 표기는 ATP 기사 'to reach the third round'와 부합합니다."
+   ],
+   "deductions": [
+    {"dimension": "facts", "points": 1, "location": "whyNotable 두 번째 항목·growthStory 2017년 행 '잭 속(Jack Sock)'", "reason": "ATP 바이오는 'No. 18 Sock'으로 성만 적어 이름(Jack)은 열람한 공식 자료로 확인되지 않았습니다(사실 자체는 맞을 가능성이 높아 경미).", "fix": "2017 윔블던 공식 대진/결과 페이지로 이름을 확인해 출처를 달거나 '속(Sock)'으로 표기하세요."},
+    {"dimension": "sources", "points": 1, "location": "growthStory > ATP 투어 복식 문단", "reason": "투어 복식 결승이 없다는 진술이 롤랑가로스 페이지 타이틀 0과 ATP 검색에만 기대며, 준우승 여부를 직접 보여 주는 공식 기록(활동 기록/미디어 가이드)은 없습니다.", "fix": "ATP 미디어 가이드 선수 소개 등 결승 기록이 담긴 공식 자료를 한 개 추가하세요."},
+    {"dimension": "usefulness", "points": 1, "location": "playStyle '경기 영상을 볼 때 적어 볼 항목'", "reason": "다른 선수 페이지와 동일한 범용 관찰 목록이라 이 선수 고유의 정보 가치가 낮습니다.", "fix": "마요르카 결승 등 이 선수의 실제 경기와 연결된 관찰 포인트로 바꾸세요."},
+    {"dimension": "depth", "points": 1, "location": "recentForm", "reason": "2025년 시즌(윔블던 3회전 등)이 표에만 있고 본문 흐름에서 빠져 있습니다.", "fix": "2025년 주요 결과를 공식 자료로 한두 줄 추가하세요."}
+   ],
+   "sources": [
+    {"id": "rg-ofner", "url": "https://www.rolandgarros.com/en-us/players/32390-s.ofner", "official": true, "checkedAt": "2026-12-20T11:50:00+09:00", "claims": ["브루크안데어무어 출신, 1.9m, 오른손", "최고 단식 37위·복식 240위, 현재 단식 122위", "단식·복식 타이틀 0", "그랜드슬램 단식(2017, 2022~2026)·복식(2023~2024) 연도별 표"]},
+    {"id": "atp-bio-ofner", "url": "https://www.atptour.com/en/players/sebastian-ofner/o513/bio", "official": true, "checkedAt": "2026-12-20T11:52:00+09:00", "claims": ["2024년 1월 커리어 최고 37위(홍콩 4강 후)", "챌린저 타이틀 2018 아스타나, 2019 푸에르토바야르타, 2022 프라하, 2023 잘츠부르크, 2026년 3월 생브리외·티옹빌", "챌린저 161-122, 결승 6-9", "2017 윔블던 18위 속 5세트 승", "2023 RG 예선 통과 4R", "2024 마요르카 첫 투어 결승", "갱신 2026-05-22"]},
+    {"id": "atp-mallorca-2024", "url": "https://www.atptour.com/en/news/tabilo-ofner-mallorca-2024-final", "official": true, "checkedAt": "2026-12-20T11:58:00+09:00", "claims": ["2024년 6월 29일 마요르카 결승 타빌로에 3-6, 4-6 패배, 잔디, 첫 투어 타이틀 도전"]},
+    {"id": "atp-rome-2026", "url": "https://www.atptour.com/en/news/sinner-ofner-rome-2026-saturday", "official": true, "checkedAt": "2026-12-20T12:00:00+09:00", "claims": ["2026년 5월 9일 시너가 오프너를 6-3, 6-4로 꺾고 3회전 진출(= 2회전 경기)"]}
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/matteo-arnaldi",
+   "contentHash": "PENDING_HASH",
+   "scores": {"facts": 24, "sources": 15, "usefulness": 19, "depth": 14, "language": 10, "intent": 10, "accessibility": 4},
+   "total": 96,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "2026 롤랑가로스 4강과 코볼리전 직전 바이러스성 질환 기권이 ATP 바이오와 ATP 기권 기사(2026년 6월 5일)와 일치합니다.",
+    "그랜드슬램 단식·복식 최고 성적 표가 롤랑가로스 공식 페이지와 모두 일치합니다(윔블던 1R 2023~2026 전부 표기, 복식 US오픈 2R 2023·2026 포함).",
+    "칼리아리 챌린저 175 결승(2026년 5월 3일, 후르카츠 6-4, 6-4), 4연패·시즌 2승 8패, 2023년 6월 이후 첫 타이틀이 ATP 기사와 일치하고, 투어 결승 0개를 명시했습니다.",
+    "커리어 최고 30위(2024년 8월 몬트리올 4강 후)가 ATP 바이오와 롤랑가로스 페이지 두 공식 기록과 일치합니다."
+   ],
+   "deductions": [
+    {"dimension": "facts", "points": 1, "location": "whyNotable 커리어 최고 순위 항목, FAQ 커리어 최고 문항", "reason": "ATP 칼리아리 기사는 커리어 최고를 29위로 적어 공식 자료 간 불일치가 있는데, 본문은 이를 알리지 않습니다(30위는 바이오·롤랑가로스 페이지가 뒷받침해 비토는 아님).", "fix": "'ATP 바이오·롤랑가로스 페이지 기준 30위(일부 ATP 기사는 29위로 표기)'처럼 불일치를 짧게 밝히세요."},
+    {"dimension": "usefulness", "points": 1, "location": "growthStory, FAQ 'ATP 투어 타이틀이나 결승 기록이 있나요?'", "reason": "ATP 바이오의 챌린저 결승 4승 2패(타이틀 4개) 수치를 쓰지 않아 챌린저 타이틀 총수를 독자가 알 수 없습니다.", "fix": "'챌린저 64승 39패, 결승 4승 2패(ATP 바이오)'를 추가하세요."},
+    {"dimension": "depth", "points": 1, "location": "growthStory 연표", "reason": "2023년 6월 챌린저 우승(칼리아리 기사가 암시)이나 국가대항전 기록 등 2023년 성장 구간이 빠져 있습니다.", "fix": "공식 자료로 확인되는 2023년 챌린저 타이틀과 데이비스컵 출전 기록을 확인해 추가하세요(확인 못 하면 생략)."},
+    {"dimension": "accessibility", "points": 1, "location": "recentForm 그랜드슬램 단식·복식 표", "reason": "다른 페이지 표와 달리 table-wrapper에 role=\"region\", aria-label, tabindex가 없어 키보드·스크린리더 접근성이 떨어집니다.", "fix": "두 표의 래퍼에 role=\"region\" aria-label=\"...\" tabindex=\"0\"을 추가하세요."}
+   ],
+   "sources": [
+    {"id": "rg-arnaldi", "url": "https://www.rolandgarros.com/en-us/players/43964-m.arnaldi", "official": true, "checkedAt": "2026-12-20T11:50:00+09:00", "claims": ["산레모 출신, 1.85m, 오른손", "최고 단식 30위·복식 286위, 현재 단식 37위", "단식·복식 타이틀 0", "그랜드슬램 단식(2023~2026)·복식(2023, 2024, 2026) 연도별 표"]},
+    {"id": "atp-bio-arnaldi", "url": "https://www.atptour.com/en/players/matteo-arnaldi/a0fc/bio", "official": true, "checkedAt": "2026-12-20T11:52:00+09:00", "claims": ["2024년 8월 몬트리올 4강 후 커리어 최고 30위", "2026 RG 4강, 코볼리전 바이러스성 질환 기권", "노리(2023 USO)·루블레프(2024 RG)·조코비치(2025 마드리드 8강) 승리, 2023 마드리드 3R", "챌린저 타이틀 2022 프랑카빌라·2026 칼리아리, 챌린저 64-39(결승 4-2)", "투어 결승 기록 없음", "갱신 2026-08-27"]},
+    {"id": "atp-cagliari-2026", "url": "https://www.atptour.com/en/news/arnaldi-cagliari-challenger-2026-title", "official": true, "checkedAt": "2026-12-20T11:58:00+09:00", "claims": ["2026년 5월 3일 칼리아리 챌린저 175 결승 후르카츠 6-4, 6-4", "4연패·시즌 2승 8패, 2023년 6월 이후 첫 타이틀", "'unreal' 발언", "후르카츠 전 세계 6위", "커리어 최고 29위로 표기(불일치)"]},
+    {"id": "atp-rg-2026-withdrawal", "url": "https://www.atptour.com/en/news/arnaldi-roland-garros-2026-withdrawal", "official": true, "checkedAt": "2026-12-20T11:58:00+09:00", "claims": ["2026년 6월 5일 RG 4강 직전 바이러스성 질환으로 기권, 코볼리 결승 진출"]}
+   ],
+   "requiredFixes": []
+  }
+ ]
+}

@@ -1912,132 +1912,14 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'luciano-darderi': {
         name: '루치아노 다르데리', nameEn: 'Luciano Darderi', country: 'Italy', countryFlag: '🇮🇹', image: '/images/players/luciano-darderi.png', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '이탈리아의 클레이 스페셜리스트. 아르헨티나 태생으로 남미 스타일의 끈질긴 랠리와 파워 넘치는 포핸드를 구사하며 급성장하고 있는 선수입니다.',
-        detailedProfile: {
-            oneLineSummary: '아르헨티나의 심장을 가진 이탈리아 전사, 예선부터 우승까지 기적을 쓴 "클레이 스페셜리스트".',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏆 "코르도바의 기적"</div>
-                    <p>루치아노 다르데리는 2024년 <strong>코르도바 오픈에서 예선 통과자(Qualifier) 신분으로 우승</strong>을 차지하는 기적을 썼습니다. 이는 ATP 투어 역사상 드문 기록이며, 이 우승 한 방으로 랭킹이 136위에서 76위로 수직 상승했습니다.</p>
-                </div>
-                <p>아르헨티나에서 태어났지만 이탈리아 국적을 선택한 선수로, 남미의 끈질김과 유럽의 기술을 겸비했습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"파워풀 클레이 코트 플레이어"</strong></p>
-                <p>전형적인 클레이 코트 강자입니다. 베이스라인 뒤에서 머물며 엄청난 회전량의 톱스핀 포핸드로 상대를 무너뜨립니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🐂 다르데리의 3가지 "황소 힘"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>헤비 톱스핀:</strong> 그의 포핸드는 나달을 연상시킬 정도로 회전이 많이 걸립니다. 공이 바닥에 닿은 후 높게 튀어 올라 상대의 어깨를 괴롭힙니다.</li>
-                        <li><strong>무한 체력:</strong> 흙바닥에서 3~4시간을 뛰어도 지치지 않습니다. 랠리가 길어질수록 유리해집니다.</li>
-                        <li><strong>강한 서브:</strong> 클레이 스페셜리스트치고는 서브도 강력하여 프리 포인트를 잘 따냅니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '체력 (Stamina)', score: 9.5, description: '지치지 않는 에너자이저.' },
-                { name: '포핸드 (Forehand)', score: 9, description: '클레이에서 특히 위력적.' },
-                { name: '멘탈 (Mental)', score: 8.5, description: '우승을 통해 자신감 상승.' },
-                { name: '수비 (Defense)', score: 8.5, description: '끈질기게 따라붙음.' },
-                { name: '서브 (Serve)', score: 8, description: '준수한 편.' },
-                { name: '백핸드 (Backhand)', score: 7.5, description: '안정적인 랠리용.' }
-            ],
-            growthStory: `
-                <p>아르헨티나 비야 헤셀에서 태어났습니다. 아버지가 테니스 코치였으며, 어릴 때 이탈리아로 건너와 시민권을 얻었습니다. 챌린저 무대에서 꾸준히 실력을 쌓다가 2024년 투어 레벨에서 대박을 터뜨렸습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2024 코르도바 오픈 결승 vs 파쿤도 바그니스',
-                date: '2024. 02. 12',
-                description: '예선부터 시작해 결승까지 파죽지세로 올라와 우승 트로피를 들어 올린 인생 경기. 우승 확정 후 코트에 드러누워 우는 모습은 감동적이었습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇮🇹 "새로운 아주리 군단"</div>
-                    <p>시너, 아르날디, 코볼리 등과 함께 이탈리아 테니스의 황금기를 이끄는 영건입니다. 장발의 헤어스타일과 야성미 넘치는 외모로 주목받고 있습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"Top 50 진입"</strong></p>
-                <p>코르도바 우승 이후에도 꾸준히 성적을 내며 세계 랭킹 40위권까지 진입했습니다. 이제는 챌린저가 아닌 투어 대회의 주전 선수로 자리 잡았습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '국적이 이탈리아인가요, 아르헨티나인가요?',
-                    answer: '현재 이탈리아 국적으로 뛰고 있습니다. 하지만 태어난 곳은 아르헨티나이며 가족들도 아르헨티나에 연고가 있어 두 나라의 정체성을 모두 가지고 있습니다. 데이비스컵 등 국가대항전은 이탈리아 대표로 출전합니다.'
-                },
-                {
-                    question: '하드 코트는 잘 치나요?',
-                    answer: '아직은 클레이 코트 성적이 압도적으로 좋습니다. 하지만 서브가 좋기 때문에 경험이 쌓이면 하드 코트에서도 충분히 통할 잠재력이 있습니다.'
-                }
-            ]
-        }
+        longBio: "아르헨티나 비야 헤셀에서 태어난 이탈리아의 오른손잡이 ATP 선수(키 1.82m)입니다. ATP 투어 단식 타이틀 5개를 땄고(2025년 마라케시·바스타드·우마그 포함), 2026년 5월 커리어 최고 16위에 올랐습니다. 아버지가 코치를 맡고 있습니다(ATP·롤랑가로스 공식 자료).",
+        detailedProfile: {"oneLineSummary":"아르헨티나 비야 헤셀 출신의 이탈리아 선수, ATP 투어 단식 타이틀 5개와 2026년 5월 커리어 최고 16위의 루치아노 다르데리.","whyNotable":"<p>루치아노 다르데리(Luciano Darderi)는 아르헨티나 비야 헤셀에서 태어나 이탈리아 대표로 뛰는 오른손잡이 선수이며, <a href=\"https://www.rolandgarros.com/en-us/players/45420-l.darderi\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키를 1.82m로 적고 있습니다.</p><ul><li>롤랑가로스 공식 선수 페이지의 ATP 투어 단식 타이틀 수는 5개입니다. <a href=\"https://www.atptour.com/en/players/luciano-darderi/d0fj/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 27일 갱신)는 그중 코르도바(첫 타이틀, 예선 통과자끼리 맞붙은 결승에서 파쿤도 바그니스(Facundo Bagnis)를 꺾음)와 2025년 마라케시, 바스타드, 우마그를 적고 있습니다.</li><li>커리어 최고 단식 순위는 2026년 5월의 16위입니다. ATP 공식 바이오는 그 무렵 로마에서 매치포인트 4개를 막고 당시 3위 알렉산더 즈베레프(Alexander Zverev)를 꺾은 것을 커리어 최고의 승리로 적었고, 로마에서 첫 마스터스 1000 4강에 올랐습니다.</li></ul><h3>ATP 투어 단식 결승 기록</h3><p>ATP는 2026년 산티아고 결승 기사에서 이 우승을 다르데리의 다섯 번째 ATP 투어 타이틀로 적었습니다. 2026년에는 부에노스아이레스와 바스타드 결승에서 졌습니다.</p><div class=\"table-wrapper\"><table><caption>루치아노 다르데리 ATP 투어 단식 결승 (ATP 공식 자료 기준)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과</th><th scope=\"col\">상대</th><th scope=\"col\">점수</th></tr></thead><tbody><tr><th scope=\"row\">2024</th><td>코르도바</td><td>우승</td><td>파쿤도 바그니스(Facundo Bagnis)</td><td>6-1, 6-4</td></tr><tr><th scope=\"row\">2025</th><td>마라케시</td><td>우승</td><td>탈론 그릭스푸르(Tallon Griekspoor)</td><td>7-6(3), 7-6(4)</td></tr><tr><th scope=\"row\">2025</th><td>바스타드</td><td>우승</td><td>예스퍼 더용(Jesper de Jong)</td><td>6-4, 3-6, 6-3</td></tr><tr><th scope=\"row\">2025</th><td>우마그</td><td>우승</td><td>카를로스 타베르너(Carlos Taberner)</td><td>6-3, 6-3</td></tr><tr><th scope=\"row\">2026</th><td>부에노스아이레스</td><td>결승 패배</td><td>프란시스코 세룬돌로(Francisco Cerundolo)</td><td>4-6, 2-6</td></tr><tr><th scope=\"row\">2026</th><td>산티아고</td><td>우승</td><td>야닉 한프만(Yannick Hanfmann)</td><td>7-6(6), 7-5</td></tr><tr><th scope=\"row\">2026</th><td>바스타드</td><td>결승 패배</td><td>안드레이 루블료프(Andrey Rublev)</td><td>4-6, 3-6</td></tr></tbody></table></div><p>출처: <a href=\"https://www.atptour.com/en/players/luciano-darderi/d0fj/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2024~2025년 타이틀), <a href=\"https://www.atptour.com/en/news/cerundolo-darderi-buenos-aires-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 부에노스아이레스 결승 기사</a>, <a href=\"https://www.atptour.com/en/news/darderi-hanfmann-santiago-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 산티아고 결승 기사</a>, <a href=\"https://www.atptour.com/en/news/rublev-darderi-bastad-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 바스타드 결승 기사</a>.</p><p>2024년 2월 11일 코르도바 결승은 <a href=\"https://www.atptour.com/en/news/darderi-bagnis-cordoba-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>에 따르면 첫 ATP 투어 타이틀이었고, 2025년 4월 6일 마라케시 결승은 <a href=\"https://www.atptour.com/en/news/griekspoor-darderi-marrakech-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>가 두 번째 타이틀로 적었습니다. 2025년 7월 20일 바스타드 우승은 세 번째 타이틀(<a href=\"https://www.atptour.com/en/news/darderi-de-jong-bastad-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>, 투어 결승 3전 전승), 2025년 7월 26일 우마그 우승은 네 번째 타이틀이었고 ATP는 이때 그의 투어 결승 전적을 4승 0패로 적었습니다(<a href=\"https://www.atptour.com/en/news/darderi-taberner-umag-2025-final-report\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 2026년 7월 19일 바스타드 결승에서는 안드레이 루블료프에게 4-6, 3-6으로 졌습니다(<a href=\"https://www.atptour.com/en/news/rublev-darderi-bastad-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</p><p>2026년 3월 1일 산티아고 우승 뒤 <a href=\"https://www.atptour.com/en/news/darderi-hanfmann-santiago-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>는 그의 투어 결승 전적을 5승 1패(모두 클레이, 모두 2024년 이후)로 적었습니다. 복식에서는 <a href=\"https://www.rolandgarros.com/en-us/players/45420-l.darderi\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 복식 타이틀 수가 0개이고, <a href=\"https://www.atptour.com/en/players/luciano-darderi/d0fj/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 27일 갱신)에도 ATP 투어 복식 결승은 나오지 않습니다.</p>","playStyle":"<p>이 페이지는 선수의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 기본 정보는 오른손잡이, 키 1.82m입니다(<a href=\"https://www.rolandgarros.com/en-us/players/45420-l.darderi\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>).</p><p>ATP 공식 바이오에 따르면 아버지 루치아노 엔리케 다르데리(Luciano Enrique Darderi)는 선수 출신 코치이며, 지금까지 그의 코치를 맡고 있습니다. ATP의 <a href=\"https://www.atptour.com/en/news/darderi-challenger-feature-2024-june\" target=\"_blank\" rel=\"noopener noreferrer\">2024년 6월 18일 소개 기사</a>는 그가 아르헨티나 비야 헤셀에서 태어나 11살에 이탈리아로 옮겼고, 여섯, 일곱 살 무렵 아버지와 자전거를 타고 가서 함께 공을 쳤던 기억을 직접 이야기했다고 전했습니다. 같은 기사는 그가 아버지를 코치로 두고 톱40에 올랐다고 적었습니다.</p>","growthStory":"<ul><li>2020년: 시즌 초 주니어 단식 3개·복식 3개 대회 우승, 2월 주니어 랭킹 최고 8위</li><li>2023년: 토디, 리마 챌린저 우승</li><li>2024년: 톱100·톱50 진입, 페루자 챌린저 우승</li><li>2025년: 마라케시, 바스타드, 우마그 ATP 투어 우승, 제노바 챌린저 우승</li><li>2026년: 로마 마스터스 1000 첫 8강·4강, 5월 커리어 최고 16위</li></ul><p>출처: <a href=\"https://www.atptour.com/en/players/luciano-darderi/d0fj/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>.</p>","fanAppeal":"<p>아버지와 함께 주니어 시절부터 투어 우승까지 걸어온 과정은 자녀와 함께 테니스를 하는 동호인 가정에 특히 흥미로운 이야기입니다(편집부 정리).</p>","recentForm":"<p>롤랑가로스 공식 선수 페이지는 현재 단식 순위를 21위로 표시합니다(2026년 12월 20일 확인). 2026년 그랜드슬램 단식은 호주오픈 4회전, 롤랑가로스 2회전, 윔블던 1회전, US오픈 4회전이었습니다.</p><div class=\"table-wrapper\"><table><caption>루치아노 다르데리 그랜드슬램 단식 최고 성적 (롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4회전</td><td>2026</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2024, 2026</td></tr><tr><th scope=\"row\">윔블던</th><td>3회전</td><td>2025</td></tr><tr><th scope=\"row\">US오픈</th><td>4회전</td><td>2026</td></tr></tbody></table></div><div class=\"table-wrapper\"><table><caption>루치아노 다르데리 그랜드슬램 복식 최고 성적 (롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2025</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전</td><td>2024, 2025</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2024</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>2024, 2026</td></tr></tbody></table></div>","faq":[{"question":"루치아노 다르데리는 ATP 투어에서 몇 번 우승했나요?","answer":"롤랑가로스 공식 선수 페이지 기준 단식 5번입니다. ATP 공식 바이오는 그중 코르도바, 2025년 마라케시, 바스타드, 우마그를 적고 있습니다."},{"question":"다르데리는 왜 아르헨티나 출신인데 이탈리아 선수인가요?","answer":"공식 선수 페이지에 따르면 아르헨티나 비야 헤셀에서 태어났고, ATP와 롤랑가로스 사이트는 그를 이탈리아 선수로 표기합니다. 귀화 경위는 이 페이지에서 다루지 않습니다."},{"question":"루치아노 다르데리의 현재 순위는 어디서 확인하나요?","answer":"순위는 매주 바뀝니다. 롤랑가로스 공식 선수 페이지는 2026년 12월 20일 확인 시점에 단식 21위로 표시했으며, 최신 순위는 ATP 공식 사이트에서 확인하세요."}],"signatureMatch":{"title":"2026년 산티아고 결승: 다섯 번째 ATP 투어 타이틀","date":"2026년 3월 1일","description":"칠레 오픈(산티아고) 결승에서 야닉 한프만(Yannick Hanfmann)을 7-6(6), 7-5로 꺾고 다섯 번째 ATP 투어 타이틀을 땄습니다. 출처: <a href=\"https://www.atptour.com/en/news/darderi-hanfmann-santiago-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>.","sourceUrl":"https://www.atptour.com/en/news/darderi-hanfmann-santiago-2026-final"}}
     },
     'tomas-machac': {
         name: '토마스 마하츠', nameEn: 'Tomas Machac', country: 'Czech Republic', countryFlag: '🇨🇿', image: '/images/players/tomas-machac.png', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '조코비치를 꺾은 사나이. 체코의 유망주로, 매우 공격적인 리턴과 빠른 템포의 스트로크로 상대를 압박하는 스타일입니다.',
-        detailedProfile: {
-            oneLineSummary: '조코비치를 무너뜨린 체코의 "자이언트 킬러", 짧은 바지와 빠른 템포의 승부사.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🩳 "짧은 바지의 반란"</div>
-                    <p>80년대 전설들을 연상시키는 <strong>매우 짧은 경기복 바지</strong>가 그의 시그니처 스타일입니다. 하지만 실력은 더욱 인상적입니다. 2024년 제네바 오픈에서 세계 1위 노박 조코비치를 꺾는 대이변을 일으키며 전 세계 테니스 팬들에게 자신의 이름을 각인시켰습니다.</p>
-                </div>
-                <p>여자 테니스 스타 카테리나 시니아코바의 연인(현재는 결별설 있음)으로도 잘 알려져 있으며, 혼합 복식 금메달을 합작하기도 했습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"초고속 템포 어택커"</strong></p>
-                <p>베이스라인에 딱 붙어서 라이징 볼을 처리하는 능력이 탁월합니다. 박자가 너무 빨라서 상대가 수비할 시간을 주지 않습니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">⚡ 마하츠의 3가지 "스피드 본능"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>라이징 샷:</strong> 공이 튀어 오르자마자 때리는 타이밍이 예술입니다. 마치 탁구처럼 빠른 템포로 랠리를 주도합니다.</li>
-                        <li><strong>공격적인 리턴:</strong> 상대의 서브를 물러서지 않고 받아쳐 리턴 에이스나 다름없는 샷을 만듭니다.</li>
-                        <li><strong>민첩한 풋워크:</strong> 빠른 템포를 유지하려면 발이 빨라야 하는데, 마하츠는 코트 커버리지가 매우 좋습니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '템포 (Tempo)', score: 9.5, description: '상대의 시간을 뺏는 빠른 박자.' },
-                { name: '리턴 (Return)', score: 9, description: '매우 공격적인 리턴 스타일.' },
-                { name: '이동 (Movement)', score: 9, description: '전후좌우 스텝이 경쾌함.' },
-                { name: '백핸드 (Backhand)', score: 8.5, description: '다운더라인 위너가 일품.' },
-                { name: '서브 (Serve)', score: 7.5, description: '키에 비해 평범한 편.' },
-                { name: '멘탈 (Mental)', score: 8, description: '큰 경기에서도 주눅 들지 않음.' }
-            ],
-            growthStory: `
-                <p>체코 베로운 출신으로, 여느 체코 선수들처럼 탄탄한 기본기를 갖췄습니다. 챌린저 투어를 빠르게 졸업하고 2024년 마이애미 마스터스 8강, 제네바 오픈 결승 진출 등으로 기량이 급성장했습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2024 제네바 오픈 4강 vs 노박 조코비치',
-                date: '2024. 05. 24',
-                description: '그의 인생 경기. 세계 최강 조코비치를 상대로 전혀 밀리지 않는 스트로크 대결을 펼친 끝에 2-1 승리를 거뒀습니다. 이 승리는 그가 탑 랭커가 될 자질이 있음을 증명했습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">💖 "올림픽 금메달 커플"</div>
-                    <p>2024년 파리 올림픽 혼합 복식에서 당시 연인이었던 시니아코바와 짝을 이뤄 금메달을 획득했습니다. 시상식에서의 묘한 기류(결별 후 재결합설)는 전 세계 팬들의 흥미를 자극했습니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"거물 사냥꾼"</strong></p>
-                <p>2024년 조코비치, 알카라스 등 톱 랭커들을 상대로 명승부를 펼치며 다크호스로 떠올랐습니다. 언제든 상위 랭커를 잡을 수 있는 저력을 갖추고 있습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '바지를 왜 짧게 입나요?',
-                    answer: '특별한 이유는 밝히지 않았지만, 본인이 편해서라고 합니다. 긴 바지가 움직임에 방해가 된다고 느끼는 듯하며, 이제는 그의 상징이 되었습니다.'
-                },
-                {
-                    question: '시니아코바와 사귀나요?',
-                    answer: '수년 동안 체코의 대표적인 테니스 커플이었습니다. 올림픽 직전에 결별 소식이 들렸으나, 금메달을 합작한 후 다정한 모습을 보여 재결합설이 돌고 있습니다.'
-                },
-                {
-                    question: '체코 테니스가 강한 이유가 있나요?',
-                    answer: '체코는 전통적으로 테니스 강국입니다. 나브라틸로바, 렌들, 베르디흐, 크비토바 등 전설들이 많으며, 체계적인 유소년 시스템과 훌륭한 코치진이 마하츠 같은 유망주를 계속 배출하고 있습니다.'
-                }
-            ]
-        }
+        longBio: "체코 베로운 출신의 오른손잡이 ATP 선수(키 1.82m)입니다. 2025년 아카풀코와 2026년 애들레이드에서 ATP 투어 단식 타이틀을 땄고, 2024년 파리 올림픽 혼합복식에서 카테리나 시니아코바와 금메달을 땄습니다. 커리어 최고 단식 순위는 2025년 3월의 20위입니다(ATP·롤랑가로스 공식 자료).",
+        detailedProfile: {"oneLineSummary":"체코 베로운 출신, 2025년 아카풀코·2026년 애들레이드 ATP 투어 단식 2승과 2024 파리 올림픽 혼합복식 금메달.","whyNotable":"<p>토마스 마하츠(Tomas Machac)는 체코 베로운 출신의 오른손잡이 선수이며, <a href=\"https://www.rolandgarros.com/en-us/players/40499-t.machac\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키를 1.82m로 적고 있습니다.</p><ul><li><a href=\"https://www.atptour.com/en/players/tomas-machac/m0fh/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 28일 갱신)에 따르면 2025년 아카풀코에서 첫 ATP 투어 단식 타이틀, 2026년 애들레이드에서 두 번째 타이틀을 땄습니다. 롤랑가로스 공식 선수 페이지의 단식 타이틀 수도 2개입니다.</li><li>2024년 제네바에서 첫 ATP 투어 결승에 올랐고, 그 대회에서 당시 1위 노바크 조코비치(Novak Djokovic)를 꺾었습니다(ATP 공식 바이오).</li><li>2024년 파리 올림픽 혼합복식에서 카테리나 시니아코바(Katerina Siniakova)와 짝을 이뤄 체코에 금메달을 안겼습니다(ATP 공식 바이오).</li><li>커리어 최고 단식 순위는 2025년 3월의 20위입니다(ATP 공식 바이오). 복식 최고 순위는 46위입니다(롤랑가로스 공식 선수 페이지).</li></ul><h3>ATP 투어 단식 결승 기록</h3><p>ATP는 2026년 애들레이드 결승 기사에서 이 경기가 마하츠의 세 번째 투어 결승이며 결승 전적이 2승 1패가 됐다고 적었습니다.</p><div class=\"table-wrapper\"><table><caption>토마스 마하츠 ATP 투어 단식 결승 (ATP 공식 기사 기준)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과</th><th scope=\"col\">상대</th><th scope=\"col\">점수</th></tr></thead><tbody><tr><th scope=\"row\">2024</th><td>제네바</td><td>결승 패배</td><td>카스페르 루드(Casper Ruud)</td><td>5-7, 3-6</td></tr><tr><th scope=\"row\">2025</th><td>아카풀코</td><td>우승</td><td>알레한드로 다비도비치 포키나(Alejandro Davidovich Fokina)</td><td>7-6(6), 6-2</td></tr><tr><th scope=\"row\">2026</th><td>애들레이드</td><td>우승</td><td>위고 앙베르(Ugo Humbert)</td><td>6-4, 6-7(2), 6-2</td></tr></tbody></table></div><p>출처: <a href=\"https://www.atptour.com/en/news/ruud-machac-geneva-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 제네바 결승 기사</a>, <a href=\"https://www.atptour.com/en/news/davidovich-fokina-machac-acapulco-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2025년 아카풀코 결승 기사</a>, <a href=\"https://www.atptour.com/en/news/humbert-machac-adelaide-2026-final-saturday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 애들레이드 결승 기사</a>.</p><p>복식에서는 2024년 2월 11일 마르세유에서 장즈전(Zhang Zhizhen)과 짝을 이뤄 파트리크 니클라스살미넨(Patrik Niklas-Salminen)·에밀 루수부오리(Emil Ruusuvuori) 조를 6-3, 6-4로 꺾고 ATP 투어 복식 타이틀을 땄습니다. <a href=\"https://www.rolandgarros.com/en-us/players/40499-t.machac\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 복식 타이틀 수도 1개입니다(<a href=\"https://www.atptour.com/en/news/cordoba-dallas-marseille-2024-week-6-doubles-report\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 복식 결산 기사</a>).</p>","playStyle":"<p>이 페이지는 선수의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 기본 정보는 오른손잡이, 키 1.82m입니다(<a href=\"https://www.rolandgarros.com/en-us/players/40499-t.machac\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>). ATP의 <a href=\"https://www.atptour.com/en/news/machac-united-cup-2025-feature\" target=\"_blank\" rel=\"noopener noreferrer\">2025년 1월 2일 기사</a>에서 코치 다니엘 바체크(Daniel Vacek)는 가장 큰 발전이 정신적인 부분이라며 그가 예전보다 훨씬 자신을 믿게 됐다고 말했고, 마하츠 본인은 약한 면이 많지 않은 것이 자신의 강점이라고 말했습니다. 첫 우승 직후의 <a href=\"https://www.atptour.com/en/news/machac-first-time-winner-spotlight-march-2025\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2025년 3월 2일 기사</a>에서는 상황에 따라 경기 운영을 바꿀 수 있어 상대가 자신의 경기를 예측하기 어렵다고 스스로 설명했습니다. 모두 선수와 코치 본인의 말이며, 이 페이지가 내린 평가는 아닙니다.</p><p>단식과 복식을 함께 뛰는 선수라는 점은 기록에서 보입니다. 2024년 호주오픈 복식 4강, 2024년 롤랑가로스 복식 8강, 2025년 US오픈 복식 8강을 기록했습니다(<a href=\"https://www.rolandgarros.com/en-us/players/40499-t.machac\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>).</p>","growthStory":"<ul><li>2022년: 연말 순위로 톱100 진입. 4월부터 8월까지 갈비뼈 부상으로 결장</li><li>2023년: 10월 오를레앙, 무이유롱르캅티프 챌린저 연속 우승</li><li>2024년: 제네바 첫 ATP 투어 결승, 상하이 마스터스 4강, 파리 올림픽 혼합복식 금메달</li><li>2025년: 아카풀코 첫 ATP 투어 타이틀, 3월 커리어 최고 20위</li><li>2026년: 애들레이드 두 번째 ATP 투어 타이틀</li></ul><p>출처: <a href=\"https://www.atptour.com/en/players/tomas-machac/m0fh/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>. <a href=\"https://www.atptour.com/en/news/machac-first-time-winner-spotlight-march-2025\" target=\"_blank\" rel=\"noopener noreferrer\">ATP의 2025년 3월 2일 기사</a>에 따르면 그는 ATP 투어 타이틀이 없는 선수 가운데 가장 높은 순위로 아카풀코에 왔고, 토마시 베르디흐(Tomas Berdych)와 라데크 스테파네크(Radek Stepanek)에 이어 ATP 500 타이틀을 딴 세 번째 체코 선수가 됐습니다.</p>","fanAppeal":"<p>단식 타이틀과 올림픽 혼합복식 금메달을 모두 가진 선수라, 복식을 즐기는 동호인이라면 단식과 복식 기록을 나란히 비교해 보는 재미가 있습니다(편집부 정리).</p>","recentForm":"<p>롤랑가로스 공식 선수 페이지는 2026년 12월 20일 확인 시점에 현재 단식 순위를 58위로 표시합니다. 2026년 그랜드슬램 단식은 호주오픈 3회전, 롤랑가로스 2회전, US오픈 1회전이었고 윔블던 단식 기록은 없습니다.</p><div class=\"table-wrapper\"><table><caption>토마스 마하츠 그랜드슬램 단식 최고 성적 (롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2024, 2025, 2026</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2024</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2024, 2025</td></tr><tr><th scope=\"row\">US오픈</th><td>4회전</td><td>2024, 2025</td></tr></tbody></table></div><div class=\"table-wrapper\"><table><caption>토마스 마하츠 그랜드슬램 복식 최고 성적 (롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4강</td><td>2024</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>8강</td><td>2024</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2024</td></tr><tr><th scope=\"row\">US오픈</th><td>8강</td><td>2025</td></tr></tbody></table></div>","faq":[{"question":"토마스 마하츠는 ATP 투어에서 몇 번 우승했나요?","answer":"단식 2번입니다. 2025년 아카풀코와 2026년 애들레이드입니다(ATP 공식 바이오, 롤랑가로스 공식 선수 페이지). 복식에서는 2024년 마르세유에서 장즈전과 ATP 투어 복식 타이틀을 땄습니다(ATP 기사, 롤랑가로스 공식 선수 페이지 복식 타이틀 1개)."},{"question":"토마스 마하츠의 올림픽 메달은?","answer":"2024년 파리 올림픽 혼합복식에서 카테리나 시니아코바와 함께 금메달을 땄습니다(ATP 공식 바이오)."},{"question":"토마스 마하츠의 현재 순위는 어디서 확인하나요?","answer":"순위는 매주 바뀝니다. 롤랑가로스 공식 선수 페이지는 2026년 12월 20일 확인 시점에 단식 58위로 표시했으며, 최신 순위는 ATP 공식 사이트에서 확인하세요."}],"signatureMatch":{"title":"2025년 아카풀코 결승: 첫 ATP 투어 타이틀","date":"2025년 3월 1일","description":"아카풀코 결승에서 알레한드로 다비도비치 포키나(Alejandro Davidovich Fokina)를 7-6(6), 6-2로 꺾고 첫 ATP 투어 타이틀을 땄습니다. 출처: <a href=\"https://www.atptour.com/en/news/davidovich-fokina-machac-acapulco-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>.","sourceUrl":"https://www.atptour.com/en/news/davidovich-fokina-machac-acapulco-2025-final"}}
     },
     'valentin-vacherot': {
         name: '발랑탱 바슈로', nameEn: 'Valentin Vacherot', country: 'Monaco', countryFlag: '🇲🇨', image: '/images/players/valentin-vacherot.png', gender: 'male',
@@ -2249,69 +2131,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'matteo-arnaldi': {
         name: '마테오 아르날디', nameEn: 'Matteo Arnaldi', country: 'Italy', countryFlag: '🇮🇹', image: '/images/players/matteo-arnaldi.svg', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '이탈리아의 지치지 않는 엔진. 데이비스컵 우승의 주역으로, 빠른 발과 끈질긴 수비, 그리고 결정적인 순간에 터지는 위너가 강점입니다.',
-        detailedProfile: {
-            oneLineSummary: '이탈리아의 "슈퍼 루키", 지치지 않는 체력과 빠른 발로 모든 공을 받아내는 끈기의 아이콘.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇮🇹 "데이비스컵 우승의 숨은 주역"</div>
-                    <p>2023년 이탈리아가 47년 만에 데이비스컵 우승컵을 들어 올릴 때, 결정적인 역할을 해낸 선수가 바로 마테오 아르날디입니다. 투어에서 가장 빠른 선수 중 한 명으로, 상대가 위너라고 생각한 공을 걷어 올리는 <strong>미친 수비력</strong>은 보는 이들의 입을 다물지 못하게 합니다.</p>
-                </div>
-                <p>2024년 프랑스 오픈 16강까지 진출하며 클레이뿐만 아니라 큰 무대에서도 통하는 실력을 입증했습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"카운터 펀처 & 체력왕"</strong></p>
-                <p>조코비치나 시너처럼 베이스라인에서 물러나지 않고 빠른 박자로 받아치거나, 나달처럼 끈질기게 수비하여 상대 실수를 유도하는 두 가지 스타일을 모두 구사할 수 있습니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏃‍♂️ 아르날디의 3가지 "무한 동력"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>스피드:</strong> 코트 커버리지가 환상적입니다. 좌우 앞뒤 모든 공을 쫓아가 랠리를 이어갑니다.</li>
-                        <li><strong>탑스핀:</strong> 포핸드에 많은 회전을 주어 상대가 공격하기 까다로운 구질을 만듭니다.</li>
-                        <li><strong>강심장:</strong> 중요한 포인트에서 더 공격적으로 변합니다. 특히 2023 데이비스컵 결승전 마지막 경기에서 보여준 담력은 전설적이었습니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '이동 (Movement)', score: 9.5, description: '투어 최상급 스피드.' },
-                { name: '체력 (Stamina)', score: 9.5, description: '지치는 기색이 없음.' },
-                { name: '멘탈 (Mental)', score: 9, description: '국가대표 대항전에서 증명됨.' },
-                { name: '포핸드 (Forehand)', score: 8, description: '안정적인 탑스핀.' },
-                { name: '백핸드 (Backhand)', score: 8, description: '수비와 공격 밸런스가 좋음.' },
-                { name: '서브 (Serve)', score: 7, description: '아직 개선이 필요한 부분.' }
-            ],
-            growthStory: `
-                <p>이탈리아 산레모 출신으로 14세 때까지 수영과 스키를 병행했던 만능 스포츠맨입니다. 테니스에 집중하기로 한 후 빠르게 성장하여 2023년 넥스트젠 파이널스에 진출하며 차세대 스타 대열에 합류했습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2023 데이비스컵 결승 1단식 vs 알렉세이 포피린',
-                date: '2023. 11. 26',
-                description: '이탈리아의 우승이 걸린 운명의 첫 단식. 벼랑 끝 승부에서 2-1 역전승을 거두며 이탈리아 우승의 발판을 마련했습니다. 이 경기로 그는 이탈리아의 국민 영웅이 되었습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏎️ "F1 드라이버의 열정"</div>
-                    <p>마치 레이싱 선수처럼 빠른 스피드를 자랑합니다. 실제로 F1 팬이기도 하며, 경기장 밖에서는 패션을 즐기는 이탈리아 남자 특유의 매력을 발산합니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"Top 30 진입 가시권"</strong></p>
-                <p>2024년 롤랑가로스 16강, 마이애미 오픈 16강 등 굵직한 성과를 내며 꾸준히 랭킹을 올리고 있습니다. 머지않아 시드 배정권에 안착할 것으로 보입니다.</p>
-            `,
-            faq: [
-                {
-                    question: '별명은 무엇인가요?',
-                    answer: '팬들은 그를 "Arna"라고 부릅니다. 이탈리아어권에서 흔한 줄임말입니다.'
-                },
-                {
-                    question: '가장 좋아하는 코트는 어디인가요?',
-                    answer: '하드 코트를 가장 좋아한다고 밝혔습니다. 빠른 발을 살리기 좋고, 공의 바운드가 일정하기 때문입니다. 하지만 클레이 코트 성적도 매우 좋습니다.'
-                },
-                {
-                    question: '여자친구도 유명인인가요?',
-                    answer: '네, 호주 출신의 미아 사비오와 교제 중입니다. 그녀는 항상 아르날디의 경기장에 동행하며 열정적으로 응원하는 모습이 카메라에 자주 잡힙니다.'
-                }
-            ]
-        }
+        longBio: "이탈리아 산레모 출신의 오른손잡이 ATP 선수(키 1.85m)입니다. 2024년 8월 몬트리올 마스터스 1000 4강 뒤 커리어 최고 30위에 올랐고, 2026년 롤랑가로스에서 그랜드슬램 첫 4강에 진출했으나 바이러스성 질환으로 4강전 전에 기권했습니다(ATP·롤랑가로스 공식 자료).",
+        detailedProfile: {"oneLineSummary":"이탈리아 산레모 출신, 2026년 롤랑가로스에서 그랜드슬램 첫 4강에 오른 마테오 아르날디.","whyNotable":"<p>마테오 아르날디(Matteo Arnaldi)는 이탈리아 산레모 출신의 오른손잡이 선수이며, <a href=\"https://www.rolandgarros.com/en-us/players/43964-m.arnaldi\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키를 1.85m로 적고 있습니다.</p><ul><li><a href=\"https://www.atptour.com/en/players/matteo-arnaldi/a0fc/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 27일 갱신)에 따르면 2026년 롤랑가로스에서 그랜드슬램 첫 4강에 올랐습니다. 4강은 플라비오 코볼리(Flavio Cobolli)와의 이탈리아 선수 맞대결로 잡혔지만, 바이러스성 질환으로 경기 전에 기권했습니다.</li><li>커리어 최고 단식 순위는 30위로, ATP 공식 바이오는 2024년 8월 몬트리올 마스터스 1000 첫 4강 뒤에 도달했다고 적었습니다.</li><li>롤랑가로스 공식 선수 페이지의 ATP 투어 단식 타이틀 수는 0개입니다.</li></ul>","playStyle":"<p>이 페이지는 선수의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 기본 정보는 오른손잡이, 키 1.85m입니다(<a href=\"https://www.rolandgarros.com/en-us/players/43964-m.arnaldi\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>).</p><p>ATP 공식 바이오가 꼽은 큰 승리는 2023년 US오픈에서 당시 16위 캐머런 노리(Cameron Norrie)를 꺾은 경기, 2024년 롤랑가로스 3회전에서 당시 6위 안드레이 루블레프(Andrey Rublev)를 꺾은 경기, 2025년 마드리드에서 당시 5위 노바크 조코비치(Novak Djokovic)를 꺾고 8강에 오른 경기입니다.</p>","growthStory":"<ul><li>2022년: 이탈리아 프랑카빌라 알 마레 챌린저 우승</li><li>2023년: US오픈 4회전, 마드리드 마스터스 1000 3회전</li><li>2024년: 롤랑가로스 4회전, 8월 몬트리올 마스터스 1000 4강, 커리어 최고 30위</li><li>2025년: 마드리드 마스터스 1000 8강</li><li>2026년: 5월 3일 칼리아리 챌린저 175 결승에서 후베르트 후르카츠(Hubert Hurkacz)를 6-4, 6-4로 꺾고 우승, 롤랑가로스 4강</li></ul><p>출처: <a href=\"https://www.atptour.com/en/players/matteo-arnaldi/a0fc/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>, 칼리아리 결승 점수와 날짜는 <a href=\"https://www.atptour.com/en/news/arnaldi-cagliari-challenger-2026-title\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 칼리아리 우승 기사</a>.</p><h3>ATP 투어 결승과 복식</h3><p>롤랑가로스 공식 선수 페이지(2026년 12월 20일 확인)는 ATP 단식 타이틀 0개, 복식 타이틀 0개, 복식 최고 순위 286위를 표시하며, ATP 공식 바이오에도 투어 레벨 단식·복식 결승은 없습니다. 위의 우승은 모두 챌린저 대회입니다.</p>","fanAppeal":"<p>긴 부진 끝에 다시 올라온 흐름이 눈에 띕니다. <a href=\"https://www.atptour.com/en/news/arnaldi-cagliari-challenger-2026-title\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>는 그가 4연패, 시즌 2승 8패 상태로 2026년 칼리아리 챌린저에 들어와 우승했고, 그 우승을 스스로 \"unreal(믿기지 않는)\"이라고 표현했다고 전했습니다. 한 달 뒤 롤랑가로스 4강까지 이어진 과정은 연패에 빠진 동호인에게도 참고가 되는 이야기입니다(편집부 정리).</p>","recentForm":"<p>롤랑가로스 공식 선수 페이지는 현재 단식 순위를 37위로 표시합니다(2026년 12월 20일 확인). 2026년 그랜드슬램 단식은 호주오픈 1회전, 롤랑가로스 4강, 윔블던 1회전, US오픈 1회전이었습니다.</p><div class=\"table-wrapper\"><table><caption>마테오 아르날디 그랜드슬램 단식 최고 성적 (롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2024</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4강</td><td>2026</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2023, 2024, 2025, 2026</td></tr><tr><th scope=\"row\">US오픈</th><td>4회전</td><td>2023</td></tr></tbody></table></div><div class=\"table-wrapper\"><table><caption>마테오 아르날디 그랜드슬램 복식 최고 성적 (롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>2024</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>본선 기록 없음</td><td>-</td></tr><tr><th scope=\"row\">윔블던</th><td>본선 기록 없음</td><td>-</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2023, 2026</td></tr></tbody></table></div>","faq":[{"question":"마테오 아르날디의 그랜드슬램 최고 성적은?","answer":"2026년 롤랑가로스 4강입니다. ATP 공식 바이오에 따르면 플라비오 코볼리와의 4강을 앞두고 바이러스성 질환으로 기권했습니다. US오픈에서는 2023년 4회전이 최고 성적입니다."},{"question":"마테오 아르날디의 커리어 최고 순위는?","answer":"ATP 공식 바이오 기준 단식 30위이며, 2024년 8월 몬트리올 마스터스 1000 4강 뒤에 도달했습니다."},{"question":"마테오 아르날디의 현재 순위는 어디서 확인하나요?","answer":"순위는 매주 바뀝니다. 롤랑가로스 공식 선수 페이지는 2026년 12월 20일 확인 시점에 단식 37위로 표시했으며, 최신 순위는 ATP 공식 사이트에서 확인하세요."},{"question":"ATP 투어 타이틀이나 결승 기록이 있나요?","answer":"롤랑가로스 공식 선수 페이지 기준 ATP 단식·복식 타이틀은 0개이고, ATP 공식 바이오에도 투어 레벨 결승은 없습니다. 2022년 프랑카빌라 알 마레와 2026년 칼리아리 등 챌린저 타이틀이 있습니다."}],"signatureMatch":{"title":"2026 칼리아리 챌린저 175 결승 vs 후베르트 후르카츠","date":"2026년 5월 3일","description":"아르날디는 이탈리아 칼리아리 클레이 코트 챌린저 175 결승에서 전 세계 6위 후베르트 후르카츠(Hubert Hurkacz)를 6-4, 6-4로 이겼습니다. ATP 기사에 따르면 그는 4연패, 시즌 2승 8패로 이 대회에 들어왔고, 이 우승은 2023년 6월 이후 모든 레벨을 통틀어 첫 타이틀이었습니다. 이 대회 뒤 같은 해 롤랑가로스에서 그랜드슬램 첫 4강에 올랐습니다(ATP 바이오).","sourceUrl":"https://www.atptour.com/en/news/arnaldi-cagliari-challenger-2026-title"}}
     },
     'jordan-thompson': {
         name: '조던 톰슨', nameEn: 'Jordan Thompson', country: 'Australia', countryFlag: '🇦🇺', image: '/images/players/jordan-thompson.svg', gender: 'male',
@@ -3034,69 +2855,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     },
     'yannick-hanfmann': {
         name: '야닉 한프만', nameEn: 'Yannick Hanfmann', country: 'Germany', countryFlag: '🇩🇪', image: '/images/players/yannick-hanfmann.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '인간 승리의 드라마. 태어날 때부터 청각 장애가 있었지만 이를 극복하고 프로 테니스 선수가 되었으며, 묵직한 서브와 파워풀한 샷을 구사합니다.',
-        detailedProfile: {
-            oneLineSummary: '청각 장애라는 한계를 뛰어넘은 "침묵의 파이터", 묵직한 서브와 포핸드로 코트를 울리는 인간 승리.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">👂 "듣지 못해도 칠 수 있다"</div>
-                    <p>선천적으로 청각 장애가 있어 보청기를 착용하더라도 공이 라켓에 맞는 소리나 심판의 콜을 듣기 어렵습니다. 테니스에서 타구음은 타이밍을 잡는 데 매우 중요한 요소인데, 한프만은 이를 <strong>시각적 집중력</strong>으로 극복했습니다. 그의 투어 무대 도전은 그 자체로 많은 이들에게 희망을 줍니다.</p>
-                </div>
-                <p>미국 서던 캘리포니아 대학(USC)에서 대학 테니스 선수로 활약하며 전미 우승을 이끌기도 했습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"빅 서버 & 하드 히터"</strong></p>
-                <p>193cm의 큰 키에서 뿜어져 나오는 서브와 포핸드가 주무기입니다. 소리를 잘 듣지 못하기 때문에 시각 정보를 바탕으로 한 예측 플레이가 발달했습니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇩🇪 한프만의 3가지 "집중력"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>서브:</strong> 큰 신장을 이용한 시속 220km대의 서브는 매우 위협적입니다. 특히 킥 서브가 높게 튀어 오릅니다.</li>
-                        <li><strong>포핸드:</strong> 타점이 높고 스윙이 커서 공에 실리는 힘이 묵직합니다. 클레이 코트에서 특히 위력이 배가됩니다.</li>
-                        <li><strong>눈:</strong> 귀 대신 눈으로 모든 것을 파악합니다. 상대의 라켓 면, 임팩트 순간을 놓치지 않고 포착하여 반응합니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '서브 (Serve)', score: 9, description: '큰 키를 활용한 강서브.' },
-                { name: '집중력 (Focus)', score: 9.5, description: '시각적 집중력이 타의 추종을 불허함.' },
-                { name: '포핸드 (Forehand)', score: 8.5, description: '묵직한 파워.' },
-                { name: '멘탈 (Mental)', score: 8.5, description: '장애를 극복한 강인함.' },
-                { name: '이동 (Movement)', score: 7, description: '장신이라 민첩성은 다소 부족.' },
-                { name: '백핸드 (Backhand)', score: 7.5, description: '안정적인 편.' }
-            ],
-            growthStory: `
-                <p>독일 카를스루에 출신입니다. 난청으로 인해 테니스 선수로서의 성공을 의심받기도 했지만, 미국 USC에 진학하여 대학 무대를 평정하며 실력을 입증했습니다. 늦은 나이에 프로에 데뷔했지만 꾸준히 랭킹을 올리고 있습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2023 로마 마스터스 8강 진출',
-                date: '2023. 05. 16',
-                description: '예선부터 시작해 프리츠, 루블레프 등 Top 10 선수들을 연파하며 8강에 오르는 파란을 일으켰습니다. 클레이 코트에서 세계 정상급 선수들과 대등하게 싸울 수 있음을 증명했습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">❤️ "희망의 메신저"</div>
-                    <p>장애를 가진 많은 사람들에게 "할 수 있다"는 메시지를 전달합니다. 그의 경기는 승패를 떠나 감동을 줍니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"커리어 하이 시즌"</strong></p>
-                <p>2023년 커리어 하이 랭킹(45위)을 기록하며 전성기를 맞이했습니다. 클레이 코트뿐만 아니라 잔디 코트(마요르카 4강)에서도 좋은 성적을 내며 올라운더로 진화하고 있습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '경기 중에 보청기를 끼나요?',
-                    answer: '네, 보청기를 착용하지만 여전히 소리를 완벽하게 듣지는 못합니다. 특히 관중 소음이 심하면 더욱 어렵다고 합니다.'
-                },
-                {
-                    question: '심판 콜은 어떻게 듣나요?',
-                    answer: '심판이나 상대 선수의 제스처를 보고 판단하는 경우가 많습니다. 그래서 항상 상대를 주시합니다.'
-                },
-                {
-                    question: '가장 좋아하는 표면은?',
-                    answer: '클레이 코트를 가장 선호합니다. 공이 조금 느리게 오고 높게 튀어 오르는 특성이 그의 파워풀한 스윙과 잘 맞습니다.'
-                }
-            ]
-        }
+        longBio: "독일 카를스루에 출신의 오른손잡이 ATP 선수(키 1.93m)입니다. 미국 USC에서 대학 테니스를 했고, 2017년 그슈타드·2020년 키츠뷔엘·2026년 산티아고에서 ATP 투어 단식 결승에 올랐으며, 커리어 최고 단식 순위는 2023년 7월의 45위입니다(ATP·롤랑가로스 공식 자료).",
+        detailedProfile: {"oneLineSummary":"독일 카를스루에 출신, ATP 투어 단식 결승 3회(2017 그슈타드·2020 키츠뷔엘·2026 산티아고)를 기록한 야닉 한프만.","whyNotable":"<p>야닉 한프만(Yannick Hanfmann)은 독일 카를스루에 출신의 오른손잡이 선수이며, <a href=\"https://www.rolandgarros.com/en-us/players/22568-y.hanfmann\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키를 1.93m로 적고 있습니다.</p><ul><li><a href=\"https://www.atptour.com/en/players/yannick-hanfmann/h997/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 28일 갱신)에 따르면 ATP 투어 단식 결승에 세 번 올랐습니다: 2017년 그슈타드, 2020년 키츠뷔엘, 2026년 산티아고. 세 결승 모두 졌고, 롤랑가로스 공식 선수 페이지의 단식 타이틀 수도 0개입니다.</li><li>커리어 최고 단식 순위는 2023년 7월의 45위입니다(ATP 공식 바이오). 복식 최고 순위는 81위입니다(롤랑가로스 공식 선수 페이지).</li><li>ATP 공식 바이오는 챌린저 단식 타이틀 7개를 적고 있습니다.</li></ul><h3>ATP 투어 단식 결승 기록</h3><p>ATP는 2026년 산티아고 결승 기사에서 한프만이 ATP 투어 결승 세 번을 모두 졌다(0승 3패)고 적었습니다.</p><div class=\"table-wrapper\"><table><caption>야닉 한프만 ATP 투어 단식 결승 (ATP 공식 기사 기준)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과</th><th scope=\"col\">상대</th><th scope=\"col\">점수</th></tr></thead><tbody><tr><th scope=\"row\">2017</th><td>그슈타드</td><td>결승 패배</td><td>파비오 포니니(Fabio Fognini)</td><td>4-6, 5-7</td></tr><tr><th scope=\"row\">2020</th><td>키츠뷔엘</td><td>결승 패배</td><td>미오미르 케크마노비치(Miomir Kecmanovic)</td><td>4-6, 4-6</td></tr><tr><th scope=\"row\">2026</th><td>산티아고</td><td>결승 패배</td><td>루치아노 다르데리(Luciano Darderi)</td><td>6-7(6), 5-7</td></tr></tbody></table></div><p>출처: <a href=\"https://www.atptour.com/-/media/481bcf096b964a8e95771be2aac91347.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 미디어 노트(그슈타드·키츠뷔엘 결승 상대)</a>, <a href=\"https://www.atptour.com/en/news/kecmanovic-hanfmann-kitzbuhel-2020-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 키츠뷔엘 결승 기사</a>, <a href=\"https://www.atptour.com/en/news/darderi-hanfmann-santiago-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 산티아고 결승 기사</a>. 2017년 그슈타드 결승 점수는 <a href=\"https://swissopengstaad.ch/tournament/about-the-tournament/?lang=en\" target=\"_blank\" rel=\"noopener noreferrer\">스위스 오픈 그슈타드 공식 사이트의 역대 단식 결과</a>(포니니 6-4, 7-5)를 따랐습니다.</p><p>복식에서는 2026년 6월 14일 슈투트가르트(ATP 결승 기사가 '잔디 코트 ATP 250 대회'로 소개)에서 얀레나르트 슈트루프(Jan-Lennard Struff)와 짝을 이뤄 다닐 글린카(Daniil Glinka)·스테파노스 사켈라리디스(Stefanos Sakellaridis) 조를 7-6(2), 3-6, 11-9로 꺾고 ATP 투어 복식 타이틀을 땄습니다. <a href=\"https://www.atptour.com/en/news/hanfmann-struff-stuttgart-2026-doubles-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>는 이 경기가 한프만의 첫 ATP 투어 복식 결승이었다고 적었고, <a href=\"https://www.rolandgarros.com/en-us/players/22568-y.hanfmann\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 복식 타이틀 수는 1개입니다.</p>","playStyle":"<p>이 페이지는 선수의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 기본 정보는 오른손잡이, 키 1.93m입니다(<a href=\"https://www.rolandgarros.com/en-us/players/22568-y.hanfmann\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>).</p><p>ATP 공식 바이오가 꼽은 대표 승리는 2020년 함부르크에서 당시 9위 가엘 몽피스(Gael Monfils)를 꺾은 첫 톱10 승리, 2023년 마요르카에서 당시 5위 스테파노스 치치파스(Stefanos Tsitsipas)를 꺾은 승리입니다. 2023년 로마에서는 첫 마스터스 1000 8강에 올랐습니다.</p>","growthStory":"<p><a href=\"https://www.atptour.com/en/players/yannick-hanfmann/h997/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 한프만은 2012~2015년 미국 서던캘리포니아대(USC)에서 4년간 대학 테니스를 했고, 그 기간 팀의 NCAA 전국 우승 두 번에 힘을 보탰습니다.</p><ul><li>2017년: 그슈타드에서 첫 ATP 투어 결승</li><li>2018년: 처음으로 톱100 진입</li><li>2020년: 키츠뷔엘에서 두 번째 ATP 투어 결승</li><li>2022년: 호주오픈 예선을 통과해 그랜드슬램 본선 첫 승</li><li>2023년: 커리어 최고 45위(7월)</li><li>2026년: 산티아고에서 세 번째 ATP 투어 결승</li></ul>","fanAppeal":"<p>대학 테니스를 거쳐 프로 투어에 자리 잡은 경로는 한국 동호인에게도 흥미로운 사례입니다. 대학 시절 이야기는 <a href=\"https://www.atptour.com/en/players/yannick-hanfmann/h997/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에서 확인할 수 있습니다. 2026년에는 얀레나르트 슈트루프와 슈투트가르트 복식 타이틀도 땄습니다(ATP 결승 기사).</p>","recentForm":"<p>롤랑가로스 공식 선수 페이지(2026년 12월 2일 저장본)는 현재 단식 순위를 66위로 표시합니다. 2026년 그랜드슬램 단식은 호주오픈 2회전, 롤랑가로스 1회전, 윔블던 2회전, US오픈 1회전이었습니다.</p><div class=\"table-wrapper\"><table><caption>야닉 한프만 그랜드슬램 단식 최고 성적 (롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2022, 2026</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2023</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2026</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>2018, 2021, 2023, 2026</td></tr></tbody></table></div><div class=\"table-wrapper\"><table><caption>야닉 한프만 그랜드슬램 복식 최고 성적 (롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4강</td><td>2024</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2024</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2023, 2026</td></tr><tr><th scope=\"row\">US오픈</th><td>본선 기록 없음</td><td>-</td></tr></tbody></table></div><p>복식에서는 2024년 호주오픈 4강이 그랜드슬램 최고 성적입니다(<a href=\"https://www.rolandgarros.com/en-us/players/22568-y.hanfmann\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>).</p>","faq":[{"question":"야닉 한프만은 ATP 투어에서 우승한 적이 있나요?","answer":"롤랑가로스 공식 선수 페이지의 단식 타이틀 수는 0개입니다. ATP 공식 바이오에 따르면 2017년 그슈타드, 2020년 키츠뷔엘, 2026년 산티아고에서 ATP 투어 단식 결승에 올랐습니다. 챌린저 단식 타이틀은 7개입니다. 복식에서는 2026년 6월 슈투트가르트에서 얀레나르트 슈트루프와 ATP 투어 복식 타이틀을 땄습니다(ATP 결승 기사, 롤랑가로스 공식 선수 페이지 복식 타이틀 1개)."},{"question":"야닉 한프만의 커리어 최고 순위는 몇 위인가요?","answer":"ATP 공식 바이오 기준 단식 최고 순위는 2023년 7월의 45위입니다. 롤랑가로스 공식 선수 페이지는 복식 최고 순위를 81위로 적고 있습니다."},{"question":"야닉 한프만의 현재 순위는 어디서 확인하나요?","answer":"순위는 매주 바뀝니다. 롤랑가로스 공식 선수 페이지(2026년 12월 2일 저장본)는 단식 66위로 표시했으며, 최신 순위는 ATP 공식 사이트에서 확인하세요."}],"signatureMatch":{"title":"2026년 산티아고 결승: 루치아노 다르데리전","date":"2026년 3월 1일","description":"칠레 오픈(산티아고) 결승에서 루치아노 다르데리(Luciano Darderi)에게 6-7(6), 5-7로 졌습니다. ATP 기사는 이 경기가 한프만의 세 번째 ATP 투어 결승이며 결승 전적이 0승 3패가 됐다고 적었습니다. 출처: <a href=\"https://www.atptour.com/en/news/darderi-hanfmann-santiago-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>.","sourceUrl":"https://www.atptour.com/en/news/darderi-hanfmann-santiago-2026-final"}}
     },
     'pavel-kotov': {
         name: '파벨 코토프', nameEn: 'Pavel Kotov', country: 'Russia', countryFlag: '🇷🇺', image: '/images/players/pavel-kotov.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
@@ -4166,39 +3926,9 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
         detailedProfile: {"oneLineSummary":"스페인 알지라 출신 오른손잡이, 2022 산티아고 ATP 우승과 커리어 최고 36위(2025년 2월).","whyNotable":"<p>페드로 마르티네스(Pedro Martinez)는 스페인의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/32244-p.martinez\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 출생지를 스페인 알지라, 키를 1.85m, 오른손잡이로 표기합니다.</p><p><a href=\"https://www.atptour.com/en/players/pedro-martinez/mo44/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 1월 18일 갱신)에 따르면 여섯 살에 알지라 테니스 클럽에서 테니스를 시작했고, 커리어 최고 순위는 2025년 2월의 36위입니다.</p><ul><li>2020년: 호주오픈·리우·로마·롤랑가로스 등 6개 투어 대회 예선 통과, 롤랑가로스에서 첫 그랜드슬램 3회전</li><li>2021년: 키츠뷔엘에서 첫 ATP 4강과 결승 진출(16위 바우티스타 아굿 Bautista Agut 승리 포함), 세비야 챌린저 우승</li><li>2022년 2월: 산티아고에서 첫 ATP 투어 단식 우승, 같은 해 50위·40위 안 진입</li><li>2024년: 에스토릴 결승 진출(8위 루드 Ruud 승리가 커리어 최대 승리), 지로나·발렌시아 챌린저 우승</li></ul><p>챌린저에서는 2020년 마르베야, 2023년 마스팔로마스에서도 우승했습니다.</p>","playStyle":"<p>공식 자료로 확인되는 경기 특징은 많지 않습니다. 롤랑가로스 공식 페이지는 오른손잡이로 표기하고, 백핸드 형태는 이번에 연 공식 페이지에 나오지 않습니다. <a href=\"https://www.atptour.com/en/players/pedro-martinez/mo44/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>는 챌린저 결승 14번 중 8번이 스페인 홈 클레이에서 열렸다고 적고 있습니다.</p><h3>경기를 볼 때 기록해 볼 점 (편집부 정리)</h3><ul><li>세트마다 첫 서비스가 들어간 게임과 아닌 게임의 결과를 나눠 적어 보기</li><li>브레이크 포인트에서 어떤 샷으로 포인트가 끝났는지 메모하기</li><li>동호회 경기에서도 같은 표를 써서 내 서비스 게임 결과를 비교해 보기</li></ul>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"마르티네스 그랜드슬램 단식 최고 성적(롤랑가로스 공식 페이지 기준)\" tabindex=\"0\"><table><caption>마르티네스 그랜드슬램 단식 최고 성적(롤랑가로스 공식 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적(연도)</th><th scope=\"col\">출처</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전(2021년)</td><td><a href=\"https://www.rolandgarros.com/en-us/players/32244-p.martinez\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 선수 페이지</a></td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전(2020년)</td><td><a href=\"https://www.rolandgarros.com/en-us/players/32244-p.martinez\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 선수 페이지</a></td></tr><tr><th scope=\"row\">윔블던</th><td>3회전(2021년, 2025년)</td><td><a href=\"https://www.rolandgarros.com/en-us/players/32244-p.martinez\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 선수 페이지</a></td></tr><tr><th scope=\"row\">US오픈</th><td>2회전(2021년, 2024년)</td><td><a href=\"https://www.rolandgarros.com/en-us/players/32244-p.martinez\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 선수 페이지</a></td></tr></tbody></table></div><p>롤랑가로스 공식 페이지의 연도별 표에는 2019~2026년 그랜드슬램 단식 기록이 있습니다. 2026년에는 호주오픈 1회전 기록이 있고, 롤랑가로스는 예선 3회전에서 탈락했습니다.</p>","recentForm":"<p>2026년 12월 19일 확인한 <a href=\"https://www.rolandgarros.com/en-us/players/32244-p.martinez\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 현재 단식 순위를 120위로 표기합니다(갱신일 표기 없음). ATP 공식 경기 통계 페이지에는 2026년 킹스턴 챌린저 결승 경기(상대 발랑탱 루아예 Valentin Royer)가 올라 있습니다(<a href=\"https://www.atptour.com/es/scores/stats-centre/archive/2026/3121/ms001\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 경기 기록 페이지</a>). 은퇴 발표는 이번에 확인한 공식 페이지에서 찾지 못했습니다.</p>","faq":[{"question":"마르티네스의 ATP 투어 우승은 몇 번인가요?","answer":"롤랑가로스 공식 페이지 기준 단식 1회입니다. 2022년 2월 산티아고에서 우승했습니다."},{"question":"그랜드슬램 최고 성적은 무엇인가요?","answer":"3회전입니다. 2021년 호주오픈, 2020년 롤랑가로스, 2021년과 2025년 윔블던에서 3회전에 올랐습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"ATP 공식 바이오 기준 2025년 2월의 36위입니다."}]}
     },
     'sebastian-ofner': {
-        name: '제바스티안 오프너', nameEn: 'Sebastian Ofner', country: 'Austria', countryFlag: '🇦🇹', image: '/images/players/sebastian-ofner.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '제바스티안 오프너는 오스트리아 출신의 남자 프로 테니스 선수다. 첫 스트라이크의 질이 높을 때 위력이 크게 살아난다. 서브 이후 빠른 선공과 직선적인 공격을 앞세워 투어 무대에서 경쟁력을 넓혀가고 있다.',
-        detailedProfile: {
-            oneLineSummary: '오스트리아 출신의 남자 프로 선수로, 서브 이후 빠른 선공과 직선적인 공격이 돋보이는 투어 자원이다.',
-            whyNotable: `<p>제바스티안 오프너는 첫 스트라이크의 질이 높을 때 위력이 크게 살아난다. 폭발적인 하이라이트 한 장면만으로 설명되기보다, 자신의 장점을 반복 가능한 패턴으로 연결해 경기의 흐름을 만들어 간다는 점에서 가치가 크다.</p>`,
-            playStyle: `<p>제바스티안 오프너의 플레이는 서브 이후 빠른 선공과 직선적인 공격을 앞세운 전개로 정리할 수 있다. 오른손 플레이어답게 코스 선택과 타점 조절이 분명하며, 서브 이후 첫 두세 번의 볼 교환에서 주도권을 잡는 장면이 자주 나온다.</p>`,
-            growthStory: `<p>제바스티안 오프너는 투어 레벨 경험을 쌓으면서 경기 운영의 완성도를 끌어올리는 단계에 있다. 단기적인 이변보다 시즌 전체를 통해 랭킹과 매치 경쟁력을 높여 가는 성장 곡선이 더 중요한 선수다.</p>`,
-            signatureMatch: {
-                title: '2023 메이저 돌풍 경기',
-                date: '2023',
-                description: '초반 주도권을 빠르게 잡고 공격 압박을 유지하면서 높은 레벨의 경기력을 보여준 사례다.'
-            },
-            hexagonStats: [
-                { name: '서브', score: 8.3, description: '첫 서브의 안정감과 무료 포인트 생산력.' },
-                { name: '포핸드', score: 8.1, description: '주도권을 잡는 핵심 공격 수단.' },
-                { name: '백핸드', score: 7.4, description: '랠리 균형과 방향 전환 완성도.' },
-                { name: '움직임', score: 7.5, description: '코트 커버와 타점 진입 속도.' },
-                { name: '리턴', score: 7.1, description: '상대 서브를 중립 이상으로 돌려놓는 능력.' },
-                { name: '멘탈', score: 7.8, description: '접전 상황에서의 선택과 집중력.' }
-            ],
-            fanAppeal: `<p>서브 다음 볼에서 바로 승부를 보는 직선적인 패턴 덕분에 전개가 시원하다.</p>`,
-            recentForm: `<p>최근 흐름에서는 랠리 안정감과 패턴 선택의 일관성이 핵심 지표다. 일정이 누적되는 구간에서 기본기가 유지되면 상위권 선수와의 경기에서도 충분히 변수로 작용할 수 있다.</p>`,
-            faq: [
-                {
-                    question: '제바스티안 오프너의 가장 큰 강점은 무엇인가요?',
-                    answer: '서브 이후 빠른 선공과 직선적인 공격이 가장 큰 강점이다. 무리한 변칙보다 자신이 잘하는 전개를 반복해 상대를 흔드는 방식에서 강점이 분명하다.'
-                },
-                {
-                    question: '제바스티안 오프너를 볼 때 체크할 포인트는 무엇인가요?',
-                    answer: '오른손 플레이어로서의 코스 선택, 서브 다음 볼의 연결, 그리고 위기 상황에서도 템포를 유지하는지를 보면 이 선수의 경기 수준을 빠르게 파악할 수 있다.'
-                }
-            ]
-        }
+        name: "세바스티안 오프너", nameEn: 'Sebastian Ofner', country: 'Austria', countryFlag: '🇦🇹', image: '/images/players/sebastian-ofner.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
+        longBio: "오스트리아 브루크안데어무어 출신 오른손잡이 선수(키 1.9m)입니다. 2023년 롤랑가로스에서 예선 통과자로 4회전에 올랐고, ATP 바이오 기준 단식 커리어 최고는 37위(2024년 1월)입니다. 2024년 마요르카에서 첫 ATP 투어 결승에 올랐고 챌린저 단식 타이틀 6개를 땄습니다.",
+        detailedProfile: {"oneLineSummary":"2023년 롤랑가로스에서 예선을 거쳐 4회전에 오르고 2024년 1월 커리어 최고 37위를 기록한 오스트리아의 세바스티안 오프너.","whyNotable":"<p>세바스티안 오프너(Sebastian Ofner)는 오스트리아 브루크안데어무어 출신의 오른손잡이 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/32390-s.ofner\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.9m, 최고 단식 순위 37위, 현재 단식 순위 122위를 표시합니다(2026년 12월 20일 확인).</p><ul><li><a href=\"https://www.atptour.com/en/players/sebastian-ofner/o513/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 2023년 롤랑가로스에서 예선 통과자로 4회전에 올랐고, 2024년 1월 홍콩 4강 뒤 커리어 최고 37위에 올랐습니다.</li><li>2017년 윔블던에서는 예선을 거쳐 첫 그랜드슬램 본선에서 3회전까지 갔고, 그 과정에서 당시 18위 잭 속(Jack Sock)을 5세트 끝에 이겼습니다(ATP 바이오).</li><li>첫 ATP 투어 결승은 2024년 마요르카(잔디)였고, 결승에서 알레한드로 타빌로(Alejandro Tabilo)에게 3-6, 4-6으로 졌습니다(<a href=\"https://www.atptour.com/en/news/tabilo-ofner-mallorca-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>).</li></ul>","playStyle":"<p>이 페이지는 오프너의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 기본 정보는 오른손잡이, 키 1.9m입니다(롤랑가로스 공식 선수 페이지).</p><p>ATP 바이오에 따르면 챌린저 대회에서 161승 122패, 결승 6승 9패를 기록했습니다. 투어와 챌린저를 오가며 경기 수를 쌓아 온 선수라는 점을 보여 주는 숫자입니다(편집부 정리).</p><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>내 서비스 게임에서 첫 서비스가 들어갔을 때와 아닐 때 포인트를 따로 세기</li><li>랠리를 4회 이하, 5~8회, 9회 이상으로 나눠 누가 이겼는지 표시하기</li><li>브레이크 포인트 상황에서 어느 쪽으로 서비스를 넣었는지 적기</li></ul><p>이 항목은 관찰 기준의 예시일 뿐 선수를 평가한 결과가 아닙니다. 같은 표를 동호회 경기에 쓰면 내가 어디서 점수를 잃는지 알 수 있습니다.</p>","growthStory":"<p>ATP 바이오에 적힌 챌린저 타이틀과 주요 장면을 정리했습니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"세바스티안 오프너 주요 기록(ATP 공식 바이오·기사, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>세바스티안 오프너 주요 기록(ATP 공식 바이오·기사, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2017년</th><td>윔블던 예선 통과 후 3회전, 당시 18위 잭 속을 5세트 끝에 이김</td></tr><tr><th scope=\"row\">2018년</th><td>아스타나 챌린저 타이틀</td></tr><tr><th scope=\"row\">2019년</th><td>푸에르토바야르타 챌린저 타이틀</td></tr><tr><th scope=\"row\">2022년</th><td>프라하 챌린저 타이틀</td></tr><tr><th scope=\"row\">2023년</th><td>잘츠부르크 챌린저 타이틀, 롤랑가로스 예선 통과 후 4회전</td></tr><tr><th scope=\"row\">2024년</th><td>1월 홍콩 4강(세 번째 ATP 투어 4강) 뒤 커리어 최고 37위, 6월 마요르카 결승 진출(알레한드로 타빌로에게 3-6, 4-6 패배)</td></tr><tr><th scope=\"row\">2026년</th><td>3월 생브리외와 티옹빌에서 챌린저 타이틀</td></tr></tbody></table></div><h3>그랜드슬램 단식 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"세바스티안 오프너 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>세바스티안 오프너 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>2024</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4회전</td><td>2023</td></tr><tr><th scope=\"row\">윔블던</th><td>3회전</td><td>2017, 2025</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2023</td></tr></tbody></table></div><h3>그랜드슬램 복식 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"세바스티안 오프너 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>세바스티안 오프너 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2024</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2024</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>2023, 2024</td></tr></tbody></table></div><p>같은 페이지에 롤랑가로스 복식 본선 기록은 표시되지 않습니다.</p><h3>ATP 투어 복식</h3><p>롤랑가로스 공식 선수 페이지(2026년 12월 20일 확인)는 복식 타이틀 0개, 복식 최고 순위 240위를 표시하며, ATP 공식 자료에서 투어 복식 결승 기록은 찾을 수 없습니다.</p>","signatureMatch":{"title":"2024 마요르카 결승 vs 알레한드로 타빌로","date":"2024년 6월 29일","description":"오프너는 첫 ATP 투어 결승(ATP 바이오)인 잔디 코트 마요르카 결승에서 알레한드로 타빌로(Alejandro Tabilo)에게 3-6, 4-6으로 져 첫 투어 타이틀을 놓쳤습니다(ATP 기사). 영상을 볼 때는 각 세트에서 브레이크를 내준 게임의 첫 서비스 성공 여부를 적어 보세요(편집부 제안).","sourceUrl":"https://www.atptour.com/en/news/tabilo-ofner-mallorca-2024-final"},"fanAppeal":"<p>예선부터 시작해 2017년 윔블던 3회전, 2023년 롤랑가로스 4회전까지 오른 이야기가 대표적입니다(ATP 바이오, 편집부 정리). 2026년 3월에는 챌린저 타이틀 2개를 연달아 땄습니다(ATP 바이오).</p><p>함께 볼 만한 프로필: 2024 마요르카 결승 상대 <a href=\"/players/alejandro-tabilo\">알레한드로 타빌로</a>.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 20일.</strong></p><ul><li>2026년 3월 생브리외와 티옹빌 챌린저 타이틀(ATP 바이오).</li><li>2026년 5월 9일 로마 마스터스 1000 2회전에서 야닉 시너(Jannik Sinner)에게 3-6, 4-6으로 졌습니다(<a href=\"https://www.atptour.com/en/news/sinner-ofner-rome-2026-saturday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</li><li>2026년 그랜드슬램 단식: 롤랑가로스 1회전, 윔블던 2회전. 호주오픈과 US오픈은 단식 기록이 없습니다(롤랑가로스 공식 선수 페이지).</li><li>롤랑가로스 공식 선수 페이지(2026년 12월 20일 확인)는 현재 단식 순위를 122위로 표시합니다.</li></ul><p>순위는 매주 바뀌므로 <a href=\"https://www.atptour.com/en/players/sebastian-ofner/o513/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 사이트</a>에서 확인하세요.</p>","faq":[{"question":"세바스티안 오프너의 그랜드슬램 최고 성적은요?","answer":"2023년 롤랑가로스 4회전입니다. 예선 통과자로 올린 성적입니다(ATP 바이오, 롤랑가로스 공식 선수 페이지)."},{"question":"ATP 투어 타이틀이 있나요?","answer":"ATP 공식 자료 기준으로 투어 단식 결승은 2024년 마요르카가 처음이었고, 알레한드로 타빌로에게 3-6, 4-6으로 졌습니다. 챌린저 단식 타이틀은 6개입니다(ATP 바이오)."},{"question":"커리어 최고 순위는요?","answer":"ATP 바이오 기준 단식 37위(2024년 1월)입니다."},{"question":"챌린저 타이틀은 어디서 땄나요?","answer":"2018년 아스타나, 2019년 푸에르토바야르타, 2022년 프라하, 2023년 잘츠부르크, 2026년 생브리외와 티옹빌입니다(ATP 바이오)."},{"question":"복식 타이틀이나 복식 결승 기록이 있나요?","answer":"롤랑가로스 공식 선수 페이지는 복식 타이틀 0개, 복식 최고 240위를 표시합니다. 그랜드슬램 복식 최고 성적은 2024년 호주오픈과 윔블던 2회전입니다."}]}
     },
     'alexandre-muller': {
         name: '알렉상드르 뮐러', nameEn: 'Alexandre Muller', country: 'France', countryFlag: '🇫🇷', image: '/images/players/alexandre-muller.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
