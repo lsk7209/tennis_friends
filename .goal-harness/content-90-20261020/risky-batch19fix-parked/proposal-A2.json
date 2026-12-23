@@ -1,0 +1,186 @@
+{
+ "author": "Risky batch 19 fix author A2 (executor)",
+ "items": [
+  {
+   "route": "/players/clara-tauson",
+   "readerQuestion": "클라라 타우손은 어떤 선수이고, 확인된 주요 기록과 2026년 현재 위치는 어떤가?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "clara-tauson",
+     "field": "longBio",
+     "newValue": "클라라 타우손은 덴마크의 WTA 선수다. 2002년 12월 21일 코펜하겐에서 태어났고, 2019년 호주오픈 주니어 단식에서 우승했다. 2021년 리옹·룩셈부르크, 2025년 오클랜드에서 WTA 단식 우승을 했고, 2025년 두바이 WTA 1000 결승에 올랐다. 그랜드슬램 단식 최고 성적은 16강(2024 롤랑가로스, 2025 윔블던)이다."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "clara-tauson",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "덴마크의 WTA 선수로, 2019 호주오픈 주니어 우승, WTA 단식 3회 우승, 그랜드슬램 16강 2회 기록을 가졌다.",
+      "whyNotable": "<p>클라라 타우손(Clara Tauson)은 덴마크 국적의 WTA 선수다. <a href=\"https://www.wtatennis.com/players/327793/clara-tauson\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2002년 12월 21일 덴마크 코펜하겐에서 태어났고, 키는 1.82m, 오른손잡이다. 백핸드 종류는 WTA·롤랑가로스·호주오픈 공식 선수 페이지 어디에도 적혀 있지 않아, 이 페이지 프로필 상자의 '투핸드' 표시는 공식 확인 전 값이다.</p><p>공식 자료에서 확인되는 주요 기록은 다음과 같다.</p><ul><li>2019년 호주오픈 여자 주니어 단식 우승(결승 상대 레일라 페르난데스)</li><li>WTA 단식 우승 3회: 2021년 리옹·룩셈부르크, 2025년 오클랜드</li><li>2025년 두바이에서 첫 WTA 1000 결승 진출</li><li>그랜드슬램 단식 최고 성적: 16강(2024 롤랑가로스, 2025 윔블던). 2025 윔블던 3회전에서 엘레나 리바키나를 7-6(6), 6-3으로 이겼다(<a href=\"https://www.wtatennis.com/news/4303015/tausons-wimbledon-journey-rolls-on-with-upset-of-rybakina\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>).</li></ul><p>2026년 12월 기준 WTA 공식 프로필은 단식 순위를 56위, 커리어 최고 순위를 12위로 표기한다. 프로필은 2025년을 연말 순위 12위(당시 커리어 최고)로 마쳤다고 적고 있다. 순위는 매주 바뀌므로 경기 전에 프로필에서 다시 확인하자.</p>",
+      "playStyle": "<p>WTA 공식 프로필은 타우손의 경기 방식을 수치나 평가로 설명하지 않는다. 그래서 이 페이지는 능력치 점수나 구속 같은 수치를 싣지 않는다. 확인된 사실은 오른손잡이라는 점, 그리고 하드코트 대회(오클랜드, 두바이), 실내 대회(리옹, 룩셈부르크), 클레이(2024 롤랑가로스 16강), 잔디(2025 윔블던 16강)에서 모두 결과를 냈다는 점이다(<a href=\"https://www.wtatennis.com/players/327793/clara-tauson\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>).</p><h3>타우손 경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>호주오픈에서는 3회전에서 세 번 멈췄다. WTA 기사는 2026년 3회전 패배로 호주오픈 3회전 전적이 0승 3패가 됐다고 적는다(<a href=\"https://www.wtatennis.com/news/4438507/takeaways-mboko-earns-shot-at-sabalenka-after-titanic-tauson-win\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>). 다음 호주오픈에서는 이 벽을 넘는지가 관전 포인트다.</li><li>2026년 순위가 2025년 연말보다 내려간 만큼, 큰 대회 초반 라운드 결과를 날짜와 함께 기록해 두면 흐름을 읽기 쉽다.</li></ul><p>위 항목은 관전과 기록을 위한 편집부 제안이며, 선수의 기술을 분석한 결과가 아니다.</p>",
+      "growthStory": "<table><caption>클라라 타우손 주요 기록(2026년 12월 WTA 공식 프로필·기사 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">공식 자료에 적힌 기록</th></tr></thead><tbody><tr><th scope=\"row\">2019년</th><td>호주오픈 주니어 단식 우승(결승 레일라 페르난데스)</td></tr><tr><th scope=\"row\">2020년</th><td>롤랑가로스 예선 통과, 2회전</td></tr><tr><th scope=\"row\">2021년</th><td>리옹·룩셈부르크에서 WTA 단식 우승, 시카고 WTA 125 우승</td></tr><tr><th scope=\"row\">2023년</th><td>롤랑가로스 예선 통과, 3회전; US오픈 2회전(1회전에서 27번 시드 포타포바에게 승리)</td></tr><tr><th scope=\"row\">2024년</th><td>롤랑가로스 16강, US오픈 2회전(슈나이더에게 패)</td></tr><tr><th scope=\"row\">2025년</th><td>오클랜드 우승(2021년 이후 첫 투어 우승), 두바이 WTA 1000 준우승, 윔블던 16강(3회전에서 리바키나에게 승리), 연말 순위 12위</td></tr><tr><th scope=\"row\">2026년</th><td>호주오픈 3회전(빅토리아 음보코에게 7-6(5), 5-7, 6-3 패), 아부다비·아테네 4강, 몬테레이·바트홈부르크·두바이 8강, US오픈 1회전</td></tr></tbody></table><h3>메이저 대회별 단식 최고 성적</h3><table><caption>클라라 타우손 그랜드슬램 대회별 최고 성적(2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전(2022, 2025, 2026)</td><td><a href=\"https://ausopen.com/players/denmark/clara-tauson\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a></td></tr><tr><th scope=\"row\">롤랑가로스</th><td>16강(2024)</td><td><a href=\"https://www.rolandgarros.com/en-us/players/42533-c.tauson\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a></td></tr><tr><th scope=\"row\">윔블던</th><td>16강(2025)</td><td><a href=\"https://www.wtatennis.com/news/4303015/tausons-wimbledon-journey-rolls-on-with-upset-of-rybakina\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사(2025년 7월 5일)</a></td></tr><tr><th scope=\"row\">US오픈</th><td>2회전(2023, 2024)</td><td>US오픈 공식 여자 단식 대진표: <a href=\"https://www.usopen.org/en_US/scores/draws/2023_WS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2023</a>(1회전 포타포바에게 7-6(4), 3-6, 6-3 승, 2회전 페이턴 스턴스에게 패), <a href=\"https://www.usopen.org/en_US/scores/draws/2024_WS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2024</a>(22번 시드, 2회전 다이아나 슈나이더에게 1-6, 7-6(5), 6-2 패), <a href=\"https://www.usopen.org/en_US/scores/draws/2025_WS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2025</a>(14번 시드, 1회전 탈락), <a href=\"https://www.usopen.org/en_US/scores/draws/2026_WS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2026</a>(1회전 탈락). 2021·2022년 대진표는 이번 편집 때 열리지 않아 반영하지 못했다.</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/327793/clara-tauson\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/4303015/tausons-wimbledon-journey-rolls-on-with-upset-of-rybakina\" target=\"_blank\" rel=\"noopener noreferrer\">2025 윔블던 WTA 기사</a>, US오픈 공식 대진표(2023~2026), <a href=\"https://www.wtatennis.com/news/4438507/takeaways-mboko-earns-shot-at-sabalenka-after-titanic-tauson-win\" target=\"_blank\" rel=\"noopener noreferrer\">2026 호주오픈 WTA 기사</a>, 각 그랜드슬램 공식 선수 페이지.</p>",
+      "signatureMatch": {
+       "title": "2025 두바이 WTA 1000 결승 진출",
+       "date": "2025",
+       "description": "WTA 공식 프로필에 따르면 타우손은 2025년 두바이에서 커리어 첫 WTA 1000 결승에 올랐다. 같은 해 오클랜드에서 2021년 이후 첫 투어 우승도 했다.",
+       "sourceUrl": "https://www.wtatennis.com/players/327793/clara-tauson"
+      },
+      "fanAppeal": "<p>주니어 메이저 우승자가 투어에서 어떻게 자리를 잡아 가는지 따라가 보고 싶은 팬에게 볼거리가 있는 선수다. 2021년 첫 우승, 2025년 WTA 1000 결승처럼 기록이 시기별로 분명하게 남아 있어 흐름을 따라가기 쉽다(편집부 정리).</p>",
+      "recentForm": "<p>2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/327793/clara-tauson\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 2026년 하이라이트로 아부다비와 아테네 4강, 몬테레이·바트홈부르크·두바이 8강을 꼽고, 다섯 대회 모두 그 대회 우승자에게 졌다고 적는다. 또 프로필은 현재 단식 순위를 56위로 표기한다. 2025년 연말 12위보다 낮은 위치다. 2026년 호주오픈에서는 3회전에서 빅토리아 음보코에게 7-6(5), 5-7, 6-3으로 졌다(<a href=\"https://www.wtatennis.com/news/4438507/takeaways-mboko-earns-shot-at-sabalenka-after-titanic-tauson-win\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>). 최신 순위와 경기 결과는 프로필의 경기 기록 탭에서 확인하자.</p>",
+      "faq": [
+       {
+        "question": "클라라 타우손은 그랜드슬램에서 어디까지 올라갔나요?",
+        "answer": "그랜드슬램 단식 최고 성적은 16강으로, 2024년 롤랑가로스와 2025년 윔블던에서 기록했습니다. 호주오픈 최고는 3회전(2022, 2025, 2026)입니다. US오픈 최고는 2회전(2023, 2024)으로, US오픈 공식 대진표 기준이며 2024년에는 2회전에서 다이아나 슈나이더에게 졌습니다(2021·2022년 대진표는 이번에 확인하지 못함). 주니어 시절인 2019년에는 호주오픈 여자 주니어 단식에서 우승했습니다."
+       },
+       {
+        "question": "클라라 타우손은 WTA 단식 우승이 몇 번인가요?",
+        "answer": "WTA 공식 프로필 경력 요약에는 2021년 리옹, 2021년 룩셈부르크, 2025년 오클랜드까지 WTA 단식 우승 3회가 적혀 있습니다(2026년 12월 확인). 이와 별도로 2021년 시카고 WTA 125 우승이 있습니다."
+       },
+       {
+        "question": "현재 순위는 몇 위인가요?",
+        "answer": "2026년 12월 기준 WTA 공식 프로필은 단식 56위, 커리어 최고 12위로 표기합니다. 순위는 매주 바뀌므로 WTA 공식 프로필에서 최신 값을 확인하세요."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "clara-tauson",
+     "field": "title",
+     "newValue": "클라라 타우손 프로필 | 2019 호주오픈 주니어 우승, 그랜드슬램 16강 2회"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "clara-tauson",
+     "field": "description",
+     "newValue": "클라라 타우손(Clara Tauson) WTA 프로필. 2019 호주오픈 주니어 우승, WTA 단식 3회 우승, 2025 두바이 WTA 1000 결승, 2024 롤랑가로스·2025 윔블던 16강을 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "clara-tauson",
+     "field": "aliases",
+     "newValue": [
+      "클라라 타우손",
+      "타우손",
+      "클라라 타우슨",
+      "Clara Tauson",
+      "Tauson"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "clara-tauson",
+     "field": "focus",
+     "newValue": "주니어 메이저 우승 이후의 투어 기록, 메이저 대회별 최고 성적, 날짜를 밝힌 2026년 순위"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/327793/clara-tauson",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "2002년 12월 21일 코펜하겐 출생, 1.82m, 오른손잡이",
+      "2019 호주오픈 주니어 우승(결승 페르난데스)",
+      "WTA 단식 우승 2021 리옹·룩셈부르크, 2025 오클랜드; 2021 시카고 WTA 125",
+      "2025 두바이 첫 WTA 1000 결승",
+      "2024 롤랑가로스 16강, 2023 예선 통과 3회전, 2020 예선 통과 2회전",
+      "2025 연말 커리어 최고 12위",
+      "현재 단식 56위",
+      "2026 아부다비·아테네 4강",
+      "2026 몬테레이·바트홈부르크·두바이 8강, 다섯 대회(4강 2·8강 3) 모두 그 대회 우승자에게 패"
+     ],
+     "limitations": "커리어 최고 순위의 정확한 날짜, 백핸드 종류, 롤랑가로스 외 그랜드슬램 결과는 제공하지 않음(US오픈 결과 언급 없음). 순위 값은 2026-12-16 저장본 기준."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/4303015/tausons-wimbledon-journey-rolls-on-with-upset-of-rybakina",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "2025 윔블던 3회전에서 리바키나에게 7-6(6), 6-3 승리, 16강 진출",
+      "2024 롤랑가로스 16강과 같은 그랜드슬램 최고 성적"
+     ],
+     "limitations": "16강 경기 결과는 다루지 않음(기사 날짜 2025-07-05)."
+    },
+    {
+     "official": true,
+     "url": "https://ausopen.com/players/denmark/clara-tauson",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "호주오픈 단식 최고 3회전(2022, 2025, 2026)",
+      "오른손잡이"
+     ],
+     "limitations": "백핸드 종류 없음. 키를 183cm로 적어 WTA·롤랑가로스(1.82m)와 다름 — 본문은 WTA 프로필 값 1.82m 사용."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/42533-c.tauson",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "롤랑가로스 최고 성적 16강(2024)",
+      "키 1.82m, 오른손"
+     ],
+     "limitations": "백핸드 종류·생년월일 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/news/4438507/takeaways-mboko-earns-shot-at-sabalenka-after-titanic-tauson-win",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "2026-01-23 호주오픈 3회전에서 음보코에게 7-6(5), 5-7, 6-3 패",
+      "호주오픈 3회전 전적 0승 3패"
+     ],
+     "limitations": "다른 대회 결과는 다루지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.usopen.org/en_US/scores/draws/2023_WS_draw.pdf",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "2023 US오픈 1회전 포타포바[27]에게 7-6(4), 3-6, 6-3 승",
+      "2회전 페이턴 스턴스에게 패(6-3, 6-0)"
+     ],
+     "limitations": "대진표 PDF라 경기 날짜는 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.usopen.org/en_US/scores/draws/2024_WS_draw.pdf",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "2024 US오픈 22번 시드, 1회전 승리",
+      "2회전 다이아나 슈나이더[18]에게 1-6, 7-6(5), 6-2 패"
+     ],
+     "limitations": "1회전 상대·점수는 대진표 텍스트에서 명확히 읽히지 않아 본문에 적지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.usopen.org/en_US/scores/draws/2025_WS_draw.pdf",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "2025 US오픈 14번 시드, 1회전 탈락"
+     ],
+     "limitations": "상대는 대진표 순서로만 추정돼 본문에 적지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://www.usopen.org/en_US/scores/draws/2026_WS_draw.pdf",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "2026 US오픈 본선 출전, 1회전 탈락"
+     ],
+     "limitations": "1회전 상대·점수는 대진표에서 명확히 읽히지 않아 본문에 적지 않음. 저장본(2026-12-16) 기준."
+    }
+   ],
+   "removedClaims": [
+    "'파워 테니스의 존재감', '강한 볼 스피드와 직선적인 선공' 등 출처 없는 스타일 평가",
+    "'2024 실내 하드코트 강타전' 시그니처 매치(실제 경기 특정 불가)",
+    "hexagonStats 능력치 점수 전체",
+    "'프로필에 실린 그랜드슬램 기록은 롤랑가로스뿐' 문장(2025 윔블던 16강 누락)",
+    "다른 선수 페이지와 같은 일반 관전 질문(타우손 기록과 연결된 관전 포인트로 교체)"
+   ],
+   "notes": "렌더: 정적 폴더 없음, new-30.ts에 없음 → female.ts 'clara-tauson'이 [slug]로 렌더. detailedProfile 전체 교체, hexagonStats 키 제외. player-search-seo.ts 항목 없음 → 스텁 생성 필요. plays Right-handed는 WTA·AO·RG와 일치. backhand 'Two-handed'는 WTA·롤랑가로스·호주오픈 공식 페이지 모두 표기가 없어 확인 못함; 렌더러는 항상 값을 보여 주므로 whyNotable에 '공식 확인 전 값'이라고 밝힘(필드는 변경 안 함 — 원핸드 근거도 없음). 키: WTA·RG 1.82m, AO 공식 페이지 183cm로 다름 → WTA 값 사용. WTA /record 페이지는 WebFetch에서 두 번 사이트 오류로 열리지 않음; A2 수정: US오픈 결과는 usopen.org 공식 여자 단식 대진표 PDF로 직접 확인 — 2023 2회전(스턴스에게 패), 2024 2회전(슈나이더에게 패), 2025·2026 1회전. 2021·2022 PDF는 사이트 client_error로 열리지 않아 본문에 그 사실을 밝힘(2021 2회전은 미반영). 2026 몬테레이·바트홈부르크·두바이 8강은 WTA 프로필에서 직접 확인해 추가. 호주오픈 3회전(2022·2025·2026)은 리뷰와 같고 ausopen.com 공식 선수 페이지로 확인."
+  }
+ ],
+ "createdAt": "2026-12-17T23:20:00+09:00"
+}

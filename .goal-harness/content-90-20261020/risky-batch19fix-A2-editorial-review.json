@@ -1,0 +1,142 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-17T23:05:57+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/clara-tauson (fix round 3)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: WTA 타우손 /record 페이지(이번에는 열림, 0~100000자), US오픈 공식 2023·2026 여자 단식 대진 PDF. 2024·2025 대진 PDF, WTA 프로필, 호주오픈 선수 페이지, 2025 윔블던 WTA 기사는 직전 검토(review-A.json, 같은 날)에서 연 내용을 대조에 사용. 2023 대진 PDF는 텍스트 추출이 섞여 1회전 상대(포타포바)와 점수를 PDF만으로는 확정하지 못함. 저장소는 읽기만 함(src/data/players/female.ts clara-tauson, src/lib/player-search-seo.ts).",
+  "items": [
+    {
+      "route": "/players/clara-tauson",
+      "contentHash": "aecfa6b553a69351a761fdb9ab2a234fc3f5427bc41afb76c2b5e80263aea540",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "직전 거부 사유였던 US오픈 최고 성적이 메이저 대회별 표와 FAQ에 '2회전'으로 들어갔고, WTA 기록 페이지의 US오픈 최고 성적(R64, 2회전)과 일치한다.",
+        "2024 US오픈 2회전 슈나이더전 패배, 2023 US오픈 2회전 페이턴 스턴스전 패배, 2025·2026 1회전 탈락(2026 상대 슬론 스티븐스)이 WTA 기록 페이지·US오픈 공식 대진표와 맞다.",
+        "직전 검토의 requiredFix였던 2026년 몬테레이·바트홈부르크·두바이 8강과 '다섯 대회 모두 우승자에게 패'가 growthStory·recentForm에 반영됐다.",
+        "호주오픈 3회전(2022·2025·2026), 롤랑가로스 16강(2024), 윔블던 16강(2025)이 WTA 기록 페이지의 대회별 최고 성적과 정확히 일치한다.",
+        "생년월일·출생지·키·오른손, 주니어 호주오픈 우승, 단식 3회 우승, 두바이 WTA 1000 결승, 56위·최고 12위가 WTA 공식 프로필과 일치하고, 백핸드 미확인을 본문에 밝혔다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand)",
+          "reason": "저장된 'Two-handed'(투핸드)를 WTA 프로필·기록 페이지, 호주오픈 페이지에서 확인할 수 없다. 본문에 미확인이라 밝혔지만 박스 값은 근거가 없다.",
+          "fix": "공식 선수 페이지에서 백핸드 종류를 확인하거나 확인 전까지 박스에서 숨기는 방안 검토."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "메이저 대회별 표 US오픈 행·FAQ 첫 답",
+          "reason": "WTA 기록 페이지는 US오픈 2회전(R64)을 2021(애슐리 바티에게 패)·2023·2024 세 번 기록했는데 페이지는 '2023, 2024'만 적고 2021·2022는 확인 못 했다고 남겼다. 최고 성적 값은 맞지만 연도가 하나 빠졌다.",
+          "fix": "US오픈 행과 FAQ를 '2회전(2021, 2023, 2024)'으로 고치고 2022는 1회전 탈락(무구루사)으로 정리, '확인하지 못함' 문구 삭제."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "US오픈 행 근거",
+          "reason": "2023 대진 PDF는 텍스트 추출로 1회전 상대·점수를 명확히 읽기 어렵고, 이번에 열리는 WTA 기록 페이지를 US오픈 근거로 연결하지 않았다.",
+          "fix": "US오픈 행 근거에 WTA 기록 페이지(https://www.wtatennis.com/players/327793/clara-tauson/record)를 추가."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "US오픈 행 '2021·2022년 대진표는 반영하지 못했다' 문구",
+          "reason": "확인 가능한 공식 기록이 있는데 미확인 안내가 남아 독자에게 불완전한 인상을 준다.",
+          "fix": "WTA 기록 페이지 기준으로 2021·2022 결과를 채우고 안내 문구 삭제."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "signatureMatch·growthStory 2025년 행",
+          "reason": "2025 두바이 WTA 1000 결승 상대(미라 안드레예바)가 여전히 없다.",
+          "fix": "두바이 결승 상대와 결과를 한 줄 추가."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-tauson-record",
+          "url": "https://www.wtatennis.com/players/327793/clara-tauson/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:05:57+09:00",
+          "claims": [
+            "US오픈: 2021 R64(바티), 2022 R128(무구루사), 2023 R64(스턴스), 2024 R64(슈나이더), 2025 R128(이알라), 2026 R128(스티븐스); 최고 R64",
+            "호주오픈 최고 R32(2022·2025·2026), 롤랑가로스 R16(2024), 윔블던 R16(2025)"
+          ]
+        },
+        {
+          "id": "uso-2026-ws-draw",
+          "url": "https://www.usopen.org/en_US/scores/draws/2026_WS_draw.pdf",
+          "official": true,
+          "checkedAt": "2026-12-17T23:05:57+09:00",
+          "claims": [
+            "2026 US오픈 시드 없음, 1회전 슬론 스티븐스에게 패"
+          ]
+        },
+        {
+          "id": "uso-2023-ws-draw",
+          "url": "https://www.usopen.org/en_US/scores/draws/2023_WS_draw.pdf",
+          "official": true,
+          "checkedAt": "2026-12-17T23:05:57+09:00",
+          "claims": [
+            "2023 US오픈 2회전 진출(텍스트 추출이 섞여 1회전 상대·점수는 PDF만으로 확정 못 함)"
+          ]
+        },
+        {
+          "id": "uso-2024-ws-draw",
+          "url": "https://www.usopen.org/en_US/scores/draws/2024_WS_draw.pdf",
+          "official": true,
+          "checkedAt": "2026-12-17T23:05:57+09:00",
+          "claims": [
+            "2024 US오픈 2회전 슈나이더에게 패"
+          ]
+        },
+        {
+          "id": "wta-tauson",
+          "url": "https://www.wtatennis.com/players/327793/clara-tauson",
+          "official": true,
+          "checkedAt": "2026-12-17T23:05:57+09:00",
+          "claims": [
+            "생년월일·코펜하겐·1.82m·오른손, 백핸드 표기 없음",
+            "56위·최고 12위",
+            "단식 3회 우승, 2025 두바이 결승",
+            "2026 아부다비·아테네 4강, 몬테레이·바트홈부르크·두바이 8강"
+          ]
+        },
+        {
+          "id": "ao-tauson",
+          "url": "https://ausopen.com/players/denmark/clara-tauson",
+          "official": true,
+          "checkedAt": "2026-12-17T23:05:57+09:00",
+          "claims": [
+            "호주오픈 최고 3회전(2022·2025·2026)"
+          ]
+        },
+        {
+          "id": "wta-tauson-wim25",
+          "url": "https://www.wtatennis.com/news/4303015/tausons-wimbledon-journey-rolls-on-with-upset-of-rybakina",
+          "official": true,
+          "checkedAt": "2026-12-17T23:05:57+09:00",
+          "claims": [
+            "2025 윔블던 3회전 리바키나에게 7-6(6), 6-3 승"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "Set by the integrator to the time the reviewer finished writing this file (reviewer wrote 2026-12-17T23:40:00+09:00); source checkedAt values aligned to it.",
+  "checkedAt": "2026-12-17T23:05:57+09:00",
+  "postReviewEdits": []
+}

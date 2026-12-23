@@ -1,0 +1,135 @@
+{
+ "author": "Risky batch 19 fix author E (executor)",
+ "items": [
+  {
+   "route": "/players/erika-andreeva",
+   "readerQuestion": "에리카 안드레예바는 누구이고 미라 안드레예바와 어떤 관계이며, 공식 기록(최고 순위·그랜드슬램 성적)은 무엇인가?",
+   "changes": [
+    {
+     "file": "src/data/players/female.ts",
+     "key": "erika-andreeva",
+     "field": "name",
+     "newValue": "에리카 안드레예바"
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "erika-andreeva",
+     "field": "longBio",
+     "newValue": "에리카 안드레예바는 크라스노야르스크 출신 WTA 선수로 미라 안드레예바의 언니입니다. 2024년 10월 커리어 최고 65위에 올랐고, 2024 윔블던·US오픈과 2025 호주오픈에서 2회전에 진출했습니다."
+    },
+    {
+     "file": "src/data/players/female.ts",
+     "key": "erika-andreeva",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2024년 10월 21일 커리어 최고 65위, 2025 호주오픈 2회전, 2024 윔블던·US오픈 2회전을 기록한 에리카 안드레예바.",
+      "whyNotable": "<p>에리카 안드레예바(Erika Andreeva)는 2004년 6월 24일 러시아 크라스노야르스크에서 태어났고, 코칭을 위해 모스크바로 옮긴 선수입니다. 동생 <a href=\"/players/mirra-andreeva\">미라 안드레예바</a>도 테니스 선수입니다. 아래 내용은 <a href=\"https://www.wtatennis.com/players/330151/erika-andreeva\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 17일 확인)에 적힌 것입니다.</p><ul><li>2024년 10월 21일 커리어 최고 단식 65위.</li><li>2021년 롤랑가로스 주니어 여자 단식 준우승(결승에서 린다 노스코바에게 패배).</li><li>2022년 US오픈에서 예선을 통과해 그랜드슬램 본선 데뷔, 페트라 크비토바에게 패배.</li><li>2024년 윔블던과 US오픈에서 그랜드슬램 본선 첫 승을 거두었고, 2025년 호주오픈에서는 2회전에 올라 베아트리스 하다드 마이아에게 졌습니다.</li><li>2023년 WTA 125 대회 결승 2회: 루앙(비크토리야 골루비치에게 패배), 안도라(마리나 바솔스 리베라에게 패배).</li><li>W75 함부르크 우승이 프로필 기준 4번째 ITF 단식 타이틀이며, 2026년에는 클레이 코트 W75 자그레브에서 우승했습니다.</li></ul><p>현재 코치는 엘레니 코르돌라이미로 적혀 있습니다.</p>",
+      "playStyle": "<p><a href=\"https://www.wtatennis.com/players/330151/erika-andreeva\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 오른손잡이로 표기하지만 백핸드 형태는 적지 않습니다. 백핸드 형태는 공식 자료로 확인되지 않았습니다. 공식 자료에 경기 스타일 설명이 없어 이 페이지는 스타일 평가를 하지 않고 확인된 기록만 정리합니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>클레이 코트에서 랠리가 길어질 때 공의 높이와 깊이를 어떻게 바꾸는가?</li><li>예선부터 치르는 대회에서 경기 수가 쌓일수록 서브 게임 운영이 달라지는가?</li></ul>",
+      "growthStory": "<table><caption>에리카 안드레예바 주요 기록 (WTA 공식 프로필, 2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2021년</th><td>롤랑가로스 주니어 여자 단식 준우승(린다 노스코바에게 패배)</td></tr><tr><th scope=\"row\">2022년 5월 16일</th><td>처음으로 단식 200위 안에 진입</td></tr><tr><th scope=\"row\">2022년</th><td>US오픈 예선 통과, 본선에서 페트라 크비토바에게 패배</td></tr><tr><th scope=\"row\">2023년</th><td>WTA 125 루앙·안도라 결승 진출(모두 준우승)</td></tr><tr><th scope=\"row\">2024년</th><td>윔블던·US오픈에서 그랜드슬램 본선 첫 승, 10월 21일 커리어 최고 65위</td></tr><tr><th scope=\"row\">2025년</th><td>호주오픈 2회전(베아트리스 하다드 마이아에게 패배)</td></tr><tr><th scope=\"row\">2026년</th><td>WTA 125 아다나 4강(부아송에게 패배), W75 자그레브 우승</td></tr></tbody></table><table><caption>그랜드슬램 대회별 최고 성적 (WTA 기록 페이지, 2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전(64강)</td><td>2025</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전(128강), 3회</td><td>2023, 2024, 2025</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전(64강)</td><td>2024</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전(64강)</td><td>2024</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/330151/erika-andreeva\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/players/330151/erika-andreeva/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록 페이지</a>.</p>",
+      "signatureMatch": {
+       "title": "2025 호주오픈 2회전",
+       "date": "2025",
+       "description": "WTA 공식 기록 페이지 기준 호주오픈 최고 성적입니다. 1회전을 이기고 2회전에서 베아트리스 하다드 마이아에게 졌습니다.",
+       "sourceUrl": "https://www.wtatennis.com/players/330151/erika-andreeva"
+      },
+      "fanAppeal": "<p>자매가 함께 투어에서 뛰는 집안이라는 점에서 관심을 받는 선수입니다. 동생 미라 안드레예바의 기록은 <a href=\"/players/mirra-andreeva\">미라 안드레예바 프로필</a>에서 따로 볼 수 있습니다.</p>",
+      "recentForm": "<p>2026년에는 WTA 125 아다나 대회에서 4강에 올라 부아송에게 졌고, 클레이 코트 W75 자그레브에서 우승했습니다. 2026년 12월 17일 확인한 <a href=\"https://www.wtatennis.com/players/330151/erika-andreeva\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에는 단식 순위 225위와 함께 'Inactive' 표시가 있습니다. 이 표시가 무엇을 뜻하는지는 프로필에 설명이 없어 이 페이지에서 해석하지 않습니다. 최신 출전 여부는 WTA 공식 프로필에서 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "에리카 안드레예바와 미라 안드레예바는 어떤 관계인가요?",
+        "answer": "자매입니다. WTA 공식 프로필에 동생 미라도 테니스 선수라고 적혀 있습니다."
+       },
+       {
+        "question": "에리카 안드레예바의 커리어 최고 순위는?",
+        "answer": "WTA 공식 프로필 기준 2024년 10월 21일 단식 65위입니다."
+       },
+       {
+        "question": "에리카 안드레예바의 그랜드슬램 최고 성적은?",
+        "answer": "WTA 기록 페이지 기준 호주오픈 2회전(2025), 윔블던 2회전(2024), US오픈 2회전(2024), 롤랑가로스 1회전(2023·2024·2025)입니다. 주니어로는 2021년 롤랑가로스 여자 단식에서 준우승했습니다."
+       },
+       {
+        "question": "에리카 안드레예바는 오른손잡이인가요?",
+        "answer": "WTA 공식 프로필에 오른손으로 표기되어 있습니다. 백핸드 형태는 공식 자료에서 확인하지 못했습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "erika-andreeva",
+     "field": "title",
+     "newValue": "에리카 안드레예바 프로필 | 최고 65위·그랜드슬램 기록"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "erika-andreeva",
+     "field": "description",
+     "newValue": "에리카 안드레예바(Erika Andreeva) WTA 프로필. 미라 안드레예바의 언니, 2024년 커리어 최고 65위, 2025 호주오픈 2회전, 2021 롤랑가로스 주니어 준우승을 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "erika-andreeva",
+     "field": "aliases",
+     "newValue": [
+      "에리카 안드레예바",
+      "에리카 안드레에바",
+      "에리카 안드레바",
+      "Erika Andreeva",
+      "미라 안드레예바 언니"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "erika-andreeva",
+     "field": "focus",
+     "newValue": "커리어 최고 65위, 그랜드슬램 대회별 최고 성적, 2021 롤랑가로스 주니어 준우승, 2026 W75 자그레브 우승, 미라 안드레예바와의 관계"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/330151/erika-andreeva",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "2004년 6월 24일 크라스노야르스크 출생, 오른손, 코칭을 위해 모스크바 이주, 동생 미라",
+      "2024년 10월 21일 커리어 최고 65위",
+      "2021 롤랑가로스 주니어 준우승(노스코바)",
+      "2022년 5월 16일 톱200 진입",
+      "2022 US오픈 예선 통과, 크비토바에게 패",
+      "2024 윔블던·US오픈 본선 첫 승",
+      "2025 호주오픈 2회전(하다드 마이아에게 패)",
+      "2023 WTA 125 루앙(골루비치)·안도라(바솔스 리베라) 준우승",
+      "W75 함부르크가 4번째 ITF 타이틀, 2026 W75 자그레브(클레이) 우승",
+      "2026 WTA 125 아다나 4강(부아송에게 패)",
+      "현재 단식 225위, Inactive 표시, 코치 엘레니 코르돌라이미"
+     ],
+     "limitations": "백핸드 형태 미기재. Inactive 표시의 의미 설명 없음. ITF 단식 우승 총수를 직접 적지 않음. 함부르크 우승 연도는 이번 확인에서 본문으로 확정하지 못해 본문에 연도를 쓰지 않음. 2023 롤랑가로스 본선은 프로필 본문에 없고 기록 페이지로 확인."
+    },
+    {
+     "official": true,
+     "url": "https://www.wtatennis.com/players/330151/erika-andreeva/record",
+     "checkedAt": "2026-12-17",
+     "claims": [
+      "그랜드슬램 최고 성적: 호주오픈 64강(2025, 1승1패), 롤랑가로스 128강(2023·2024·2025, 0승3패), 윔블던 64강(2024, 1승1패), US오픈 64강(2024, 1승2패)"
+     ],
+     "limitations": "커리어 최고 순위는 표시하지 않음."
+    }
+   ],
+   "removedClaims": [
+    "'호주오픈과 윔블던 본선 기록은 없습니다' 문장(공식 기록과 다름)",
+    "'연도별 최고 순위 표에서 가장 높은 값은 2024년의 99위'(공식 커리어 최고 65위와 다름)",
+    "'ITF 투어 단식 3회, 복식 1회 우승'(낡은 수치, 복식 파트너 표기가 프로필 안에서 엇갈려 복식 제외)",
+    "'올해 경기 결과가 표시되지 않았다' 문장",
+    "2021 롤랑가로스 주니어 결승 시그니처 매치(2025 호주오픈 2회전으로 교체)",
+    "롤랑가로스 선수 카드 출처(WTA 프로필로 출생지·손 확인되어 대체)",
+    "'미르라의 언니, 또 다른 재능' 한 줄 요약",
+    "'안정적 스트로크와 경기 운영' 스타일 평가",
+    "'투어 대회에서 상위 랭커를 꺾으며 잠재력을 증명한 경기(2025)' 시그니처 매치",
+    "'코트 밖 겸손하고 성실한 모습' 및 '최근 시즌 꾸준한 경기력' 주장",
+    "hexagonStats 수치 평가 전체",
+    "highlight-box div와 이모지"
+   ],
+   "notes": "female.ts 'erika-andreeva' 항목이 렌더링됨. 이미지 필드는 현재 값(/images/players/placeholder-tennis-player.svg) 유지, 변경 없음. 저장된 backhand 'Two-handed'는 WTA 프로필·기록 페이지 어디에도 없어 검증되지 않은 값 — 통합 담당자가 표시 여부 결정 필요(본문에는 '공식 자료로 확인되지 않음'으로 명시). Inactive 표시는 해석 없이 그대로 적음, careerStatus 넣지 않음. player-search-seo.ts에 항목이 없으면 스텁 생성 필요."
+  }
+ ]
+}
