@@ -1,0 +1,154 @@
+{
+  "author": "Risky batch 18 WTA author A2 (executor)",
+  "items": [
+    {
+      "route": "/players/anastasia-potapova",
+      "readerQuestion": "포타포바는 어떤 선수이고, 2026년에 무슨 일이 있었으며 지금도 뛰고 있나요?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "anastasia-potapova",
+          "field": "country",
+          "newValue": "Austria"
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "anastasia-potapova",
+          "field": "countryFlag",
+          "newValue": "🇦🇹"
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "anastasia-potapova",
+          "field": "longBio",
+          "newValue": "2001년 러시아 사라토프에서 태어난 WTA 선수로, 2026년부터 오스트리아 소속입니다. 2016년 윔블던 주니어 단식 우승자이며 WTA 단식 3회(2022 이스탄불, 2023 린츠, 2025 클루지나포카) 우승했습니다. 2026년 10월 어깨 부상으로 시즌을 일찍 마쳤습니다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "anastasia-potapova",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2016 윔블던 주니어 단식 우승자, WTA 단식 3회 우승. 2026년 오스트리아 소속으로 바꿔 뛰었다.",
+            "whyNotable": "<p>아나스타샤 포타포바(Anastasia Potapova)는 <a href=\"https://www.wtatennis.com/players/325601/anastasia-potapova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2001년 3월 30일 러시아 사라토프에서 태어났고, 키는 1.75m, 오른손잡이입니다. 2016년 윔블던 주니어 단식에서 우승해 주니어 세계 1위에 올랐습니다.</p><p><a href=\"https://www.wtatennis.com/videos/4484129/former-champion-potapova-wins-first-match-in-linz-as-an-austrian\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 영상 기사</a>는 2026년 린츠 대회에서 그를 ‘새로 오스트리아 선수가 된(newly minted Austrian)’ 전 챔피언으로 소개했고, 2026년 12월 17일 확인한 WTA 프로필도 국가 코드를 AUT(오스트리아)로 표시합니다.</p><ul><li>WTA 단식 우승 3회: 2022년 이스탄불, 2023년 린츠, 2025년 클루지나포카</li><li>커리어 최고 단식 순위: 21위(WTA 공식 프로필)</li><li>그랜드슬램 최고 성적: 롤랑가로스 16강(2024년, 2026년)</li></ul><p>이 페이지의 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "playStyle": "<p>이 페이지는 포타포바의 기술을 점수로 평가하지 않습니다. 공식 프로필에는 샷별 분석이 없으므로, 아래는 경기를 볼 때 직접 확인해 볼 질문입니다(편집부 정리).</p><h3>영상을 볼 때 확인할 질문(편집부 정리)</h3><ul><li>2026년 롤랑가로스 3회전 코코 고프전(4-6, 7-6(1), 6-4)처럼 첫 세트를 내준 경기에서, 2세트 타이브레이크 포인트를 어떤 샷으로 끝냈는가?</li><li>클레이(마드리드·로마·롤랑가로스)와 실내 하드(린츠)에서 랠리 길이가 달라지는가?</li><li>서브 게임에서 첫 서브가 들어간 포인트와 아닌 포인트의 득점을 따로 세면 차이가 얼마나 나는가?</li></ul><p>동호회 경기에 옮긴다면, 첫 세트를 진 경기에서 둘째 세트 첫 세 게임의 득실만 따로 적어 보는 방법이 있습니다. 이는 기록 방법의 제안이며 선수 분석 결과가 아닙니다.</p>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"포타포바 주요 기록\" tabindex=\"0\"><table><caption>포타포바 주요 기록(2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">기록</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">2016년</th><td>윔블던 주니어 단식 우승, 주니어 세계 1위</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2017년</th><td>윔블던에서 그랜드슬램 본선 데뷔(1회전 패)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2022년</th><td>이스탄불 우승(첫 WTA 단식 타이틀)</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2023년</th><td>린츠 우승, 커리어 최고 21위</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2024년</th><td>롤랑가로스 16강</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2025년</th><td>클루지나포카 우승</td><td>WTA 공식 프로필</td></tr><tr><th scope=\"row\">2026년</th><td>오스트리아 소속으로 출전. 린츠 준우승(결승 미라 안드레예바에게 패), 마드리드 4강(럭키 루저), 로마·롤랑가로스 16강. 10월 5일 시즌 조기 종료 발표</td><td>WTA 공식 프로필·2026년 10월 5일 기사</td></tr></tbody></table></div><p>근거 자료: <a href=\"https://www.wtatennis.com/players/325601/anastasia-potapova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://wtatennis.com/news/4586609/anastasia-potapova-shuts-down-2026-season-after-beijing-retirement\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 시즌 종료 기사(2026년 10월 5일)</a>, <a href=\"https://www.wtatennis.com/videos/4484129/former-champion-potapova-wins-first-match-in-linz-as-an-austrian\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 린츠 영상 기사(2026년)</a>. 표는 대표 기록을 고른 것이며 전체 경력 목록이 아닙니다.</p>",
+            "signatureMatch": {
+              "title": "2026 롤랑가로스 3회전 vs 코코 고프",
+              "date": "2026년 롤랑가로스",
+              "description": "WTA 2026년 10월 5일 기사에 따르면 포타포바는 롤랑가로스 3회전에서 당시 디펜딩 챔피언 코코 고프를 4-6, 7-6(1), 6-4로 이겼고 16강까지 올랐습니다. 첫 세트를 내준 뒤 2세트를 타이브레이크로 가져온 경기입니다. 영상을 볼 때는 2세트 타이브레이크의 각 포인트가 어떤 샷으로 끝났는지 직접 적어 보세요. 이 항목은 독자가 기록할 내용이며 이 페이지가 계산한 값이 아닙니다.",
+              "sourceUrl": "https://wtatennis.com/news/4586609/anastasia-potapova-shuts-down-2026-season-after-beijing-retirement"
+            },
+            "fanAppeal": "<p>2026년 포타포바는 부상과 싸우면서도 순위를 끌어올린 시즌을 보냈습니다. <a href=\"https://wtatennis.com/news/4586609/anastasia-potapova-shuts-down-2026-season-after-beijing-retirement\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>에 따르면 린츠 대회 전 97위였던 순위를 시즌 최고 25위까지 올렸고, 시즌 종료를 알리며 “2027년에 보자(See you in 2027!)”고 남겼습니다.</p><p>2026년에 만난 선수들의 프로필도 함께 보세요: 롤랑가로스에서 이긴 <a href=\"/players/coco-gauff\">코코 고프</a>, 린츠 결승 상대 <a href=\"/players/mirra-andreeva\">미라 안드레예바</a>.</p>",
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 17일. 포타포바는 은퇴하지 않았습니다.</strong></p><p><a href=\"https://wtatennis.com/news/4586609/anastasia-potapova-shuts-down-2026-season-after-beijing-retirement\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026년 10월 5일 기사</a>에 따르면 포타포바는 베이징 첫 경기에서 신야 크라우스를 상대하다 오른쪽 어깨 부상으로 기권한 뒤, 몸을 완전히 회복하기 위해 2026년 시즌을 일찍 마치기로 했습니다. 같은 기사는 2026년 US오픈에서 넘어져 왼쪽 무릎을 다친 일도 적었습니다. 2026년 12월 17일 확인한 <a href=\"https://www.wtatennis.com/players/325601/anastasia-potapova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 단식 순위 28위를 표시하며, 사진 옆에 설명 없는 ‘비활동(Inactive)’ 표시가 있습니다. 이 표시는 시즌을 일찍 마친 상태와 맞물린 것으로 보이며, 은퇴 발표는 확인되지 않았습니다.</p>",
+            "faq": [
+              {
+                "question": "포타포바는 은퇴했나요?",
+                "answer": "아닙니다. WTA의 2026년 10월 5일 기사에 따르면 오른쪽 어깨 부상으로 2026년 시즌을 일찍 마쳤고, 2027년 복귀를 예고했습니다."
+              },
+              {
+                "question": "포타포바는 지금 어느 나라 소속인가요?",
+                "answer": "2026년부터 오스트리아 소속으로 뛰고 있습니다. WTA는 2026년 린츠 대회에서 그를 새로 오스트리아 선수가 된 전 챔피언으로 소개했고, WTA 공식 프로필도 오스트리아(AUT)로 표시합니다. 출생지는 러시아 사라토프입니다."
+              },
+              {
+                "question": "WTA 단식 우승은 몇 번인가요?",
+                "answer": "3회입니다. 2022년 이스탄불, 2023년 린츠, 2025년 클루지나포카입니다."
+              },
+              {
+                "question": "그랜드슬램 최고 성적은요?",
+                "answer": "롤랑가로스 16강입니다(2024년, 2026년). 주니어 시절에는 2016년 윔블던 주니어 단식에서 우승했습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "anastasia-potapova",
+          "field": "title",
+          "newValue": "아나스타샤 포타포바 프로필 | 2016 윔블던 주니어 우승·WTA 단식 3회 우승·2026 오스트리아 소속"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "anastasia-potapova",
+          "field": "description",
+          "newValue": "아나스타샤 포타포바(Anastasia Potapova) 프로필. 2016 윔블던 주니어 단식 우승, WTA 단식 3회 우승, 2026년 오스트리아 소속 전환과 시즌 조기 종료를 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "anastasia-potapova",
+          "field": "aliases",
+          "newValue": [
+            "아나스타샤 포타포바",
+            "포타포바",
+            "Anastasia Potapova",
+            "Potapova",
+            "포타포바 테니스"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "anastasia-potapova",
+          "field": "focus",
+          "newValue": "2016 윔블던 주니어 단식 우승, WTA 단식 3회 우승(2022 이스탄불·2023 린츠·2025 클루지나포카), 커리어 최고 21위, 2026 롤랑가로스 16강과 시즌 조기 종료"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/325601/anastasia-potapova",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2001년 3월 30일 사라토프 출생",
+            "키 1.75m",
+            "오른손잡이",
+            "2016 윔블던 주니어 단식 우승, 주니어 세계 1위",
+            "2017 윔블던 그랜드슬램 본선 데뷔 1회전 패",
+            "단식 우승 2022 이스탄불, 2023 린츠, 2025 클루지나포카",
+            "커리어 최고 21위",
+            "2024 롤랑가로스 16강",
+            "2026 린츠 준우승(결승 M.안드레예바)",
+            "2026 마드리드 4강",
+            "국가 코드 AUT",
+            "단식 순위 28위, Inactive 표시"
+          ],
+          "limitations": "백핸드 형태(양손/한손)를 적지 않음. 커리어 최고 21위의 날짜는 약력에 '6월 19일'로만 나와 페이지에 날짜를 쓰지 않음. 결혼·코치 이력(이고르 안드레예프)·라켓 정보 없음. Inactive 표시의 이유 설명 없음."
+        },
+        {
+          "official": true,
+          "url": "https://wtatennis.com/news/4586609/anastasia-potapova-shuts-down-2026-season-after-beijing-retirement",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2026년 10월 5일 시즌 조기 종료 발표",
+            "베이징 첫 경기 신야 크라우스전 오른쪽 어깨 부상 기권",
+            "US오픈에서 넘어져 왼쪽 무릎 부상",
+            "린츠 전 97위에서 시즌 최고 25위",
+            "마드리드 4강(럭키 루저), 로마·롤랑가로스 16강",
+            "롤랑가로스 3회전 고프에 4-6, 7-6(1), 6-4 승",
+            "See you in 2027!"
+          ],
+          "limitations": "오스트리아 국적 변경 시점은 적지 않음. 베이징 경기의 정확한 날짜·라운드 없음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/videos/4484129/former-champion-potapova-wins-first-match-in-linz-as-an-austrian",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2026년 린츠에서 newly minted Austrian 전 챔피언으로 소개"
+          ],
+          "limitations": "영상 페이지로 정확한 날짜 표기는 없음(이미지 경로상 2026년 4월로 보임, 페이지에는 월을 쓰지 않음). 국적 변경의 법적 절차는 설명하지 않음."
+        }
+      ],
+      "removedClaims": [
+        "알렉산더 쉐브첸코와 결혼(2023년 12월) — 공식 프로필에 없음",
+        "할머니가 농구 코치 — 공식 프로필은 종목을 명시하지 않음",
+        "코치 이고르 안드레예프 — 공식 프로필은 이리나 도로니나",
+        "2023 린츠 결승 페트라 마르티치 6-3 6-1, '통산 두 번째 우승', 'Top 30 진입' — 미확인",
+        "2024 인디언웰스 8강 — 미확인",
+        "'차라포바의 후계자', '맹수 같은 스타일', '패셔니스타' 등 근거 없는 묘사",
+        "윌슨 라켓 장비 스펙(SEO description) — 제조사 근거 없음",
+        "hexagonStats 수치 평가 전체",
+        "'Top 20 진입을 노리고' 등 시점 없는 현재형 순위 서술"
+      ],
+      "notes": "female.ts의 anastasia-potapova 항목이 렌더됨(new-30.ts·male.ts·scheduled에 같은 slug 없음, src/app/players/에 정적 폴더 없음). detailedProfile을 통째로 교체하며 hexagonStats는 넣지 않음. careerStatus는 설정하지 않음: 은퇴가 아니라 2026년 시즌 조기 종료(2027 복귀 예고)이므로 상태 상자는 기본값 '현역 선수'를 유지하고 본문에 Inactive 표시 사정을 설명함. country를 Austria/🇦🇹로 바꿈(WTA 프로필 AUT, WTA 2026 린츠 기사). 백핸드: 저장값 Two-handed(→'투핸드')를 유지했으나 이번에 공식 출처로 확인하지 못함 — 리뷰어 확인 필요. 내부 링크 /players/coco-gauff, /players/mirra-andreeva는 데이터 존재 확인함."
+    }
+  ]
+}
