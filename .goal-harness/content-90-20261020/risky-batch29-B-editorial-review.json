@@ -1,0 +1,447 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-19T20:28:23+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/nishesh-basavareddy, /players/nuno-borges, /players/pavel-kotov, /players/pedro-martinez, /players/reilly-opelka (branch content/risky-batch-29, src/data/players/male.ts + src/lib/player-search-seo.ts; no static folders, not in new-30.ts/female.ts)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: 롤랑가로스 선수 페이지 5개(기록표 전 연도), ATP 바이오 5개(Borges·Basavareddy·Martinez·Opelka는 저장본), 호주오픈 Kotov 페이지, ATP 기사(바사바레디 RG 2026·서배너 2026·오클랜드 2025 4강, 보르헤스 바스타드 2024 결승·바스타드 2026 8강, 코토프 스톡홀름 2023 결승, 마르티네스 에스토릴 2024 결승, 오펠카 브리즈번 2025 4강·결승·마이애미 2026), ATP 킹스턴 2026 경기 기록 페이지. WebSearch(allowed_domains atptour.com)로 다섯 선수의 2024~2026 결승·우승을 검색. 열지 못함: ATP overview·player-activity·news-filter 페이지(빈 템플릿), Delray Beach 2022 결과 페이지(robots 차단), 노리 델레이비치 2022 스페인어 기사(오류), 2022 ATP 미디어 가이드 오펠카 항목(본문 잘림). 그래서 오펠카의 빠진 결승이 어느 대회인지는 확정하지 못했고, 결승 수(7회)는 ATP 기사로 확인함. 구 텍스트(content/risky-batch-28)와 비교해 hexagonStats·signatureMatch·fanAppeal가 모두 사라졌고 선수 이름 외 겹치는 문구 없음.",
+  "items": [
+    {
+      "route": "/players/nishesh-basavareddy",
+      "contentHash": "464cb5ccb3bd1d17bb122dcc0ea91f36b1d17007688f0b8ae69ce7454ab28ecc",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "롤랑가로스 공식 페이지에서 오른손잡이로 확인되어 plays를 Right-handed로 바꾼 수정이 맞습니다.",
+        "그랜드슬램 표(호주오픈·롤랑가로스 2회전 2026, 윔블던 1회전 2025, US오픈 1회전 2025·2026)가 롤랑가로스 공식 기록표와 모두 일치합니다.",
+        "2026 롤랑가로스 프리츠전 점수, 와일드카드, 첫 톱10 승리, 갬빌-키퍼 비교가 ATP 기사와 정확히 맞습니다.",
+        "커리어 최고 99위(2025년 6월), 챌린저 결승 3승 5패, 서배너 결승 6-3 6-0이 ATP 바이오·기사와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand) / playStyle",
+          "reason": "프로필 박스는 '투핸드'로 표시되지만 본문은 백핸드 형태가 공식 페이지에 없다고 적어 서로 맞지 않고, 공식 출처로 확인되지 않습니다(바사바레디).",
+          "fix": "백핸드 형태를 명시한 공식 출처를 찾아 링크하거나, 확인 전에는 본문과 프로필 박스의 표현을 일치시키세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable > 2025년 오클랜드 4강",
+          "reason": "2025년 오클랜드 첫 투어 4강은 ATP 바이오 링크만 달려 있는데, 이번에 연 바이오 요약에는 나오지 않고 ATP 오클랜드 4강 기사에서만 확인됩니다.",
+          "fix": "https://www.atptour.com/en/news/auckland-2025-sf-report-friday 기사를 해당 항목 근거로 링크하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle > 경기를 볼 때 기록해 볼 점",
+          "reason": "편집부 관전 체크리스트가 다른 선수 페이지와 같은 문구로 반복되어 바사바레디 선수에게 특화된 실용 정보가 적습니다.",
+          "fix": "선수의 공식 기록(서브 통계, 코트별 성적 등)에 근거한 관전 포인트로 바꾸거나 분량을 줄이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "공식 자료로 확인되는 경기 방식 정보가 거의 없어 플레이 스타일 섹션이 얕습니다.",
+          "fix": "ATP 기사나 경기 통계 페이지 등 공식 자료에서 확인되는 경기 특징을 한두 가지 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable > 2022년 주니어 복식",
+          "reason": "'파트너 바리스 Baris'처럼 이름이 성만 적혀 있고 한글·영문 병기 형식이 다른 항목과 다릅니다.",
+          "fix": "'오잔 바리스(Ozan Baris)'처럼 이름 전체와 괄호 병기 형식으로 통일하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "상단 태그(getSmartTags)",
+          "reason": "본문의 '우승'(챌린저·주니어) 단어 때문에 'Title Winner' 태그가 표시되어 ATP 투어 우승이 있는 것처럼 읽힐 수 있습니다.",
+          "fix": "태그 규칙을 조정하거나 본문에서 챌린저 우승임을 태그와 함께 분명히 하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-basavareddy",
+          "url": "https://www.rolandgarros.com/en-us/players/47331-n.basavareddy",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "뉴포트비치 출생, 1.8m, 오른손잡이",
+            "현재 109위, 최고 99위",
+            "2025~2026 그랜드슬램 단식 기록표"
+          ]
+        },
+        {
+          "id": "atp-bio-basavareddy",
+          "url": "https://www.atptour.com/en/players/nishesh-basavareddy/b0nn/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "2026년 8월 29일 갱신",
+            "스탠퍼드 2년, ITA 올아메리칸 2회, 2024년 12월 프로 전향",
+            "최고 99위(2025년 6월), 2025년 3월 톱100",
+            "챌린저 3승 5패(티뷰론·푸에르토바야르타 2024, 서배너 2026)",
+            "넥스트 젠 2024 출전·2025 4강, 2022 US오픈 주니어 복식 우승, 무릎 수술 2회"
+          ]
+        },
+        {
+          "id": "atp-rg26-fritz",
+          "url": "https://www.atptour.com/en/news/fritz-basavareddy-roland-garros-2026-r1",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "2026년 5월 24일, 7-6(5) 7-6(5) 6-7(9) 6-1, 7번 시드·세계 9위 프리츠, 미국 와일드카드, 첫 톱10 승리, 갬빌-키퍼 2000년"
+          ]
+        },
+        {
+          "id": "atp-savannah26",
+          "url": "https://www.atptour.com/en/news/basavareddy-savannah-challenger-2026-title",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "서배너 결승 잭 케네디 6-3 6-0, 2024년 이후 첫 챌린저 우승"
+          ]
+        },
+        {
+          "id": "atp-auckland25-sf",
+          "url": "https://www.atptour.com/en/news/auckland-2025-sf-report-friday",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "2025 오클랜드에서 예선 통과 후 첫 ATP 투어 4강(몽피스에게 패)"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/nuno-borges",
+      "contentHash": "9f69d798cdb93212e801529716e967d8055787420a82e0ffdb804b5049767796",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 8,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 표(호주오픈·US오픈 4회전 2024, 롤랑가로스 3회전 2025·2026, 윔블던 3회전 2025)가 롤랑가로스 공식 기록표와 일치합니다.",
+        "2024 바스타드 결승 나달전 우승(첫 투어 결승·우승)이 ATP 결승 기사와 맞고, 2025·2026년 마요르카·바스타드에서도 결승에 오르지 않은 것을 ATP 기사로 확인했습니다.",
+        "미시시피주립대, 올아메리칸 5회, 2019 NCAA 결승, 손목 수술, 챌린저 6회 우승 목록이 ATP 바이오와 일치합니다.",
+        "최고 30위(2024년 9월), 현재 순위를 저장본 날짜와 함께 밝혀 정직합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand) / playStyle",
+          "reason": "프로필 박스는 '투핸드'로 표시되지만 본문은 백핸드 형태가 공식 페이지에 없다고 적어 서로 맞지 않고, 공식 출처로 확인되지 않습니다(보르헤스).",
+          "fix": "백핸드 형태를 명시한 공식 출처를 찾아 링크하거나, 확인 전에는 본문과 프로필 박스의 표현을 일치시키세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "현재 순위 52위는 2026년 10월 22일 저장본 기준이라 두 달 가까이 지난 값입니다.",
+          "fix": "최신 공식 순위 페이지(호주오픈 선수 페이지 등)로 갱신하고 확인 날짜를 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle > 경기를 볼 때 기록해 볼 점",
+          "reason": "편집부 관전 체크리스트가 다른 선수 페이지와 같은 문구로 반복되어 보르헤스 선수에게 특화된 실용 정보가 적습니다.",
+          "fix": "선수의 공식 기록(서브 통계, 코트별 성적 등)에 근거한 관전 포인트로 바꾸거나 분량을 줄이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "공식 자료로 확인되는 경기 방식 정보가 거의 없어 플레이 스타일 섹션이 얕습니다.",
+          "fix": "ATP 기사나 경기 통계 페이지 등 공식 자료에서 확인되는 경기 특징을 한두 가지 추가하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 2,
+          "location": "playStyle '하드·클레이·잔디 모두에서' 문장 → 상단 태그",
+          "reason": "이 문장의 '클레이'·'잔디' 단어 때문에 getSmartTags가 'Clay Specialist'와 'Grass Court' 태그를 표시하는데, 공식 자료로 뒷받침되지 않는 특징 표시입니다.",
+          "fix": "문장에서 '클레이'·'잔디' 단어를 빼거나(예: '세 가지 코트 표면 모두에서') 태그 근거가 되는 공식 기록을 제시하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-borges",
+          "url": "https://www.rolandgarros.com/fr-fr/players/36781-n.borges",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "마이아 출생, 1.85m, 오른손잡이",
+            "현재 52위(2026-10-22 저장본), 최고 30위, 단식 우승 1회",
+            "2022~2026 그랜드슬램 단식 기록표"
+          ]
+        },
+        {
+          "id": "atp-bio-borges",
+          "url": "https://www.atptour.com/en/players/nuno-borges/bt72/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "2026년 8월 27일 갱신",
+            "미시시피주립대 2016~19, 올아메리칸 5회, 2019 NCAA 결승 저브에게 패, 31연승",
+            "2019 왼쪽 손목 수술",
+            "챌린저 결승 10회, 우승 6회 목록",
+            "2025 RG 루드 승, 그랜드슬램 톱10 승리 첫 포르투갈 남자",
+            "2026 AO 오제알리아심 기권승 3회전, 2024 US오픈 멘시크전 매치포인트 3개"
+          ]
+        },
+        {
+          "id": "atp-bastad24-final",
+          "url": "https://www.atptour.com/en/news/nadal-borges-bastad-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "2024년 7월 21일 나달 6-3 6-2, 첫 투어 결승·우승"
+          ]
+        },
+        {
+          "id": "atp-bastad26-qf",
+          "url": "https://www.atptour.com/en/news/rublev-baez-bastad-2026-qfs",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "2026 바스타드 8강에서 다르데리에게 패(결승 아님)"
+          ]
+        },
+        {
+          "id": "atp-mallorca26-final",
+          "url": "https://www.atptour.com/en/news/davidovich-fokina-quinn-mallorca-2026-saturday",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "2026 마요르카 결승은 다비도비치 포키나-퀸(보르헤스 결승 아님) — 검색 결과 제목으로 확인"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/pavel-kotov",
+      "contentHash": "136200b0c9d41c96cb0ba2db415b761a676d15fa797fd6bbdfa562c5d96bb10a",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 표(호주오픈 2회전 2024, 롤랑가로스 3회전 2024, 윔블던 1회전 2024, US오픈 1회전 2022·2023·2024)가 롤랑가로스 공식 기록표와 일치합니다.",
+        "2023 스톡홀름 예선 통과 첫 투어 결승(몽피스에게 패)이 ATP 기사와 맞고, 최고 50위(2024년 6월)도 ATP 바이오·롤랑가로스·호주오픈 페이지와 일치합니다.",
+        "ATP 바이오가 2024년 8월에 멈춘 점을 감안해 현재 순위를 호주오픈 공식 페이지 갱신일(2026년 12월 9일)과 함께 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand) / playStyle",
+          "reason": "프로필 박스는 '투핸드'로 표시되지만 본문은 백핸드 형태가 공식 페이지에 없다고 적어 서로 맞지 않고, 공식 출처로 확인되지 않습니다(코토프).",
+          "fix": "백핸드 형태를 명시한 공식 출처를 찾아 링크하거나, 확인 전에는 본문과 프로필 박스의 표현을 일치시키세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "whyNotable > 2021·2022년 챌린저",
+          "reason": "ATP 바이오는 2021·2022년 포를리 우승만 적고 대회 회차 '-3'은 확인되지 않습니다.",
+          "fix": "'포를리 챌린저'로 적거나 회차를 확인한 공식 결과 페이지를 링크하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable / recentForm",
+          "reason": "주 근거인 ATP 바이오가 2024년 8월 갱신본이라 2025~2026년 활동을 뒷받침하는 공식 기사가 없습니다(이번 ATP 뉴스 검색에서 추가 결승·우승은 찾지 못함).",
+          "fix": "2025~2026년 출전 기록을 보여 주는 공식 페이지(ATP 기사, 대회 결과)를 하나 이상 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle > 경기를 볼 때 기록해 볼 점",
+          "reason": "편집부 관전 체크리스트가 다른 선수 페이지와 같은 문구로 반복되어 코토프 선수에게 특화된 실용 정보가 적습니다.",
+          "fix": "선수의 공식 기록(서브 통계, 코트별 성적 등)에 근거한 관전 포인트로 바꾸거나 분량을 줄이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "공식 자료로 확인되는 경기 방식 정보가 거의 없어 플레이 스타일 섹션이 얕습니다.",
+          "fix": "ATP 기사나 경기 통계 페이지 등 공식 자료에서 확인되는 경기 특징을 한두 가지 추가하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "상단 태그(getSmartTags)",
+          "reason": "챌린저 '우승' 단어로 'Title Winner' 태그가 표시되지만 ATP 투어 단식 우승은 0회입니다.",
+          "fix": "태그 규칙을 조정하거나 태그 옆에 챌린저 우승임을 분명히 하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-kotov",
+          "url": "https://www.rolandgarros.com/en-us/players/36325-p.kotov",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "모스크바 출생, 1.9m, 오른손잡이",
+            "현재 165위, 최고 50위, 단식 우승 0",
+            "2022~2025 그랜드슬램 단식 기록표"
+          ]
+        },
+        {
+          "id": "ao-kotov",
+          "url": "https://ausopen.com/players/pavel-kotov",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "키 191cm, 현재 165위(2026-12-09 갱신), 최고 50위, AO 최고 2회전(2024)"
+          ]
+        },
+        {
+          "id": "atp-bio-kotov",
+          "url": "https://www.atptour.com/en/players/pavel-kotov/k09f/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "2024년 8월 23일 갱신",
+            "2020 상트페테르부르크 데뷔, 2022년 10월 톱100, 최고 50위(2024년 6월)",
+            "챌린저 결승 3승 2패(포를리 2021·2022, 산마리노 2022)",
+            "스톡홀름 2023 그릭스푸어 승, 마라케시 2024 4강, 좋아하는 샷 포핸드·하드코트"
+          ]
+        },
+        {
+          "id": "atp-stockholm23-final",
+          "url": "https://www.atptour.com/en/news/kotov-monfils-stockholm-2023-sunday",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "2023년 10월 22일, 예선 통과자 코토프의 첫 투어 결승, 몽피스에게 4-6 7-6(6) 6-3 패"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/pedro-martinez",
+      "contentHash": "86d6f518818ef2ab2ec41863ac56706e2fa6155b662e5bf513fb7812be2aad27",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 표(호주오픈 3회전 2021, 롤랑가로스 3회전 2020, 윔블던 3회전 2021·2025, US오픈 2회전 2021·2024)가 2019~2026년 롤랑가로스 공식 기록표와 모두 일치합니다.",
+        "2026 롤랑가로스 예선 3회전 탈락도 공식 페이지와 맞습니다.",
+        "산티아고 2022 우승, 키츠뷔엘 2021·에스토릴 2024 결승(후르카치에게 패, ATP 기사 확인), 최고 36위(2025년 2월)가 공식 자료와 일치합니다.",
+        "챌린저 우승 목록과 '결승 14번 중 8번 스페인 홈 클레이' 표현이 ATP 바이오와 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand) / playStyle",
+          "reason": "프로필 박스는 '투핸드'로 표시되지만 본문은 백핸드 형태가 공식 페이지에 없다고 적어 서로 맞지 않고, 공식 출처로 확인되지 않습니다(마르티네스).",
+          "fix": "백핸드 형태를 명시한 공식 출처를 찾아 링크하거나, 확인 전에는 본문과 프로필 박스의 표현을 일치시키세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm > 2026 킹스턴 챌린저 결승",
+          "reason": "근거로 단 ATP 경기 기록 페이지는 결승 대진만 보이고 결과가 나오지 않아 독자가 확인할 수 없습니다.",
+          "fix": "결과가 나온 공식 기사나 결과 페이지로 바꾸거나 결과를 확인해 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle > 경기를 볼 때 기록해 볼 점",
+          "reason": "편집부 관전 체크리스트가 다른 선수 페이지와 같은 문구로 반복되어 마르티네스 선수에게 특화된 실용 정보가 적습니다.",
+          "fix": "선수의 공식 기록(서브 통계, 코트별 성적 등)에 근거한 관전 포인트로 바꾸거나 분량을 줄이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "공식 자료로 확인되는 경기 방식 정보가 거의 없어 플레이 스타일 섹션이 얕습니다.",
+          "fix": "ATP 기사나 경기 통계 페이지 등 공식 자료에서 확인되는 경기 특징을 한두 가지 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-martinez",
+          "url": "https://www.rolandgarros.com/en-us/players/32244-p.martinez",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "알지라 출생, 1.85m, 오른손잡이",
+            "현재 120위, 최고 36위, 단식 우승 1",
+            "2019~2026 그랜드슬램 단식 기록표, 2026 RG 예선 3회전 탈락"
+          ]
+        },
+        {
+          "id": "atp-bio-martinez",
+          "url": "https://www.atptour.com/en/players/pedro-martinez/mo44/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "2026년 1월 18일 갱신",
+            "6세 알지라 클럽에서 시작",
+            "2020 6개 투어 예선 통과·RG 3회전, 2021 키츠뷔엘 결승(바우티스타 아굿 승), 2022 산티아고 우승·톱50·톱40, 2024 에스토릴 결승(루드 승), 2025년 2월 최고 36위",
+            "챌린저 결승 14회 중 8회 스페인 홈 클레이, 우승 목록"
+          ]
+        },
+        {
+          "id": "atp-estoril24-final",
+          "url": "https://www.atptour.com/en/news/hurkacz-martinez-estoril-2024-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "2024년 4월 7일 에스토릴 결승 후르카치에게 3-6 4-6 패"
+          ]
+        },
+        {
+          "id": "atp-kingston26",
+          "url": "https://www.atptour.com/es/scores/stats-centre/archive/2026/3121/ms001",
+          "official": true,
+          "checkedAt": "2026-12-19T20:28:23+09:00",
+          "claims": [
+            "2026 킹스턴 결승 로이예-마르티네스 대진(결과 미표시)"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewedAtNote": "reviewer-stated reviewedAt was 2026-12-19T20:30:00+09:00; set to the review file's write time",
+  "checkedAt": "2026-12-19T20:28:23+09:00",
+  "postReviewEdits": []
+}

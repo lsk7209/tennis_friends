@@ -1,0 +1,434 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-19T20:36:47+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/marton-fucsovics, /players/max-purcell, /players/reilly-opelka (branch content/risky-batch-29, commit 3fbf0e7; src/data/players/male.ts + src/lib/player-search-seo.ts)",
+  "sourceAccess": "WebFetch로 직접 읽음: 롤랑가로스 선수 페이지 3개(연도별 표 포함), ATP 바이오 3개, ATP 뉴스(제네바 2018 스포트라이트, 로테르담 2021, 부쿠레슈티 2024, 2024 순위, 윈스턴세일럼 2025, 인디언웰스 2026, US오픈 2024 복식 결승, 이스트본 2024, 브리즈번 2025 4강·결승, 마이애미 2026), 소피아 오픈 2019 결승 기사, 델레이비치 오픈 역대 우승자, 윔블던 2024 남자 복식 대진표 PDF(결승 칸 점수는 표기 혼선, 우승 머리글 점수로 확인), ITIA 2025년 4월 29일 발표. ATP 뉴스 검색(allowed_domains atptour.com)으로 바이오 갱신일 이후 결승을 찾았으나 추가 투어 결승 없음. ATP 통계 센터(논타부리 2026)는 템플릿만 열려 결과를 읽지 못함. 푸초비치 바이오의 '오픈 시대 헝가리 첫 하드코트 우승' 문구는 직접 확인하지 못함.",
+  "items": [
+    {
+      "route": "/players/marton-fucsovics",
+      "contentHash": "51340ff10c0f5fd05b0c54cc6187cab12f17d826431b6f4e712142a85c74a442",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ATP 투어 단식 결승 5회(제네바·부쿠레슈티·윈스턴세일럼 우승, 소피아·로테르담 준우승)가 상대·점수까지 ATP 결승 기사와 소피아 오픈 공식 사이트 기록과 모두 일치합니다.",
+        "2018년 제네바 결승 상대를 고요브치크(6-2, 6-2)로 바로잡고 바브린카를 8강 상대로 정확히 구분했습니다.",
+        "그랜드슬램 최고 성적 표(호주오픈 4회전 2018·2020, 롤랑가로스 4회전 2020, 윔블던 8강 2021, US오픈 3회전 2020)와 2026년 기록, 최고 31위·현재 148위가 롤랑가로스 공식 페이지와 일치합니다.",
+        "확인되지 않은 백핸드 표시를 본문에서 솔직하게 밝혔고, 능력치 점수·서비스 속도 같은 근거 없는 수치가 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드)",
+          "reason": "프로필 박스는 '투핸드'를 보여 주지만 롤랑가로스 페이지와 ATP 바이오 모두 백핸드 형태를 표기하지 않아 공식 근거가 없습니다(본문에서 미확인이라고 밝힌 점은 감안).",
+          "fix": "백핸드를 명시한 공식 자료를 찾아 근거로 달거나 확인될 때까지 현재처럼 미확인 안내를 유지하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable 2025년 윈스턴세일럼 항목",
+          "reason": "'오픈 시대 헝가리 남자 선수의 첫 투어 하드코트 우승'을 ATP 바이오 근거로 적었지만 검토자가 연 바이오 요약과 결승 기사에서는 이 문구를 확인하지 못했습니다(결승 기사는 '첫 하드코트 우승'만 확인).",
+          "fix": "해당 문장을 직접 담은 ATP 페이지를 링크하거나 '그의 첫 하드코트 우승'(ATP 결승 기사)으로 줄이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 살펴볼 점'",
+          "reason": "관전 항목이 일반적인 기록법 위주여서 이 선수만의 관전 포인트(하드코트 선호·포핸드 강점 등 ATP 바이오 정보)와의 연결이 약합니다.",
+          "fix": "ATP 바이오의 '좋아하는 코트 하드, 자신 있는 샷 포핸드'를 관전 항목과 직접 연결하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026년 3월 56위에서 현재 148위로 내려간 흐름을 설명하는 공식 결과가 거의 없습니다.",
+          "fix": "2026년 하반기 주요 결과를 ATP 기사로 확인해 한두 줄 추가하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "태그(getSmartTags)",
+          "reason": "playStyle의 '클레이' 단어 때문에 'Clay Specialist' 태그가 붙지만, ATP 바이오는 좋아하는 코트를 하드로 적고 우승 3회 중 하나는 하드코트라 클레이 전문가로 볼 근거가 없습니다.",
+          "fix": "playStyle에서 '클레이' 단어를 '흙 코트' 등 태그를 유발하지 않는 표현으로 바꾸거나 태그 로직에서 제외하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-fucsovics",
+          "url": "https://www.rolandgarros.com/en-us/players/22454-m.fucsovics",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "출생지 니레지하저, 1.87m, 오른손잡이, 단식 우승 3회, 최고 31위, 현재 148위",
+            "연도별 그랜드슬램 단식 기록(2016~2026) 전체 — 최고 성적 표와 2026년 결과"
+          ]
+        },
+        {
+          "id": "atp-bio-fucsovics",
+          "url": "https://www.atptour.com/en/players/marton-fucsovics/f724/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "2026년 8월 28일 갱신, 2010 윔블던 주니어 무실세트 우승·주니어 1위",
+            "1982 힐베르쉼 타로치 이후 첫 헝가리 챔피언",
+            "2021 윔블던 7위 루블레프 역전승·1948 아스보트 이후 첫 헝가리 8강",
+            "2020 롤랑가로스 5위 메드베데프 승",
+            "좋아하는 코트 하드, 좋아하는 샷 포핸드, 백핸드 미표기"
+          ]
+        },
+        {
+          "id": "atp-geneva-2018",
+          "url": "https://www.atptour.com/en/news/fucsovics-first-time-winner-spotlight-geneva-2018",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "2018 제네바 결승 고요브치크 6-2 6-2, 바브린카는 8강"
+          ]
+        },
+        {
+          "id": "sofia-2019",
+          "url": "https://sofiaopen.bg/medvedev-is-the-2019-sofia-open-champion/?lang=en",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "2019 소피아 결승 메드베데프에게 4-6 3-6 패"
+          ]
+        },
+        {
+          "id": "atp-rotterdam-2021",
+          "url": "https://www.atptour.com/en/news/rublev-fucsovics-rotterdam-2021-sunday",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "2021 로테르담 결승 루블레프에게 6-7(4) 4-6 패, 세 번째 투어 결승, 결승 전적 1-2"
+          ]
+        },
+        {
+          "id": "atp-bucharest-2024",
+          "url": "https://www.atptour.com/en/news/fucsovics-navone-bucharest-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "2024 부쿠레슈티 결승 나보네 6-4 7-5, 두 번째 우승"
+          ]
+        },
+        {
+          "id": "atp-rank-2024",
+          "url": "https://www.atptour.com/en/news/fucsovics-pif-atp-rankings-22-april-2024",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "29계단 상승해 53위"
+          ]
+        },
+        {
+          "id": "atp-ws-2025",
+          "url": "https://www.atptour.com/en/news/fucsovics-van-de-zandschulp-winston-salem-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "2025 윈스턴세일럼 결승 반 더 잔츠슐프 6-3 7-6(3), 세 번째 우승·첫 하드코트 우승"
+          ]
+        },
+        {
+          "id": "atp-iw-2026",
+          "url": "https://www.atptour.com/en/news/musetti-fucsovics-indian-wells-2026-friday",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "2026 인디언웰스 5위 무세티 7-5 6-1, 당시 56위, 두 번째 3회전"
+          ]
+        },
+        {
+          "id": "atp-search-finals",
+          "url": "https://www.atptour.com/en/news/auger-aliassime-fucsovics-shertogenbosch-2026-thursday",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "ATP 뉴스 검색(2026, 'sixth tour-level final')에서 바이오 갱신일 이후 추가 결승 기사 없음 — 결승 5회 목록과 모순되는 기록 미발견"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/max-purcell",
+      "contentHash": "57418813a701a59a20ec72473f184fd1ce3b2baee9d6ca455c415f9be1f1ccdb",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 남자 복식 결승 5회(2020·2022 호주오픈 준우승, 2022 윔블던 우승, 2024 윔블던 준우승, 2024 US오픈 우승)가 롤랑가로스 공식 페이지 복식 기록표와 정확히 일치합니다.",
+        "2024 윔블던 결승 점수 7-6(7), 6-7(8), 6-7(9)가 윔블던 공식 대진표의 우승 표기와 일치하고, 복식 최고 8위·단식 최고 40위도 롤랑가로스 페이지와 맞습니다.",
+        "ITIA 징계 문단이 발표 원문(2025년 4월 29일, 12시간당 100mL 한도, 500mL 초과 주입 2회, 2.2조 금지 방법, 양성 반응 사건 아님, 25% 감경, 2024년 12월 12일 잠정 정지, 2026년 6월 11일 종료, 2023년 12월 16일~2024년 2월 3일 결과·상금 몰수)과 일치하고 중립적입니다.",
+        "2024 호주오픈 단식 2회전이 결과 몰수 기간에 해당한다는 점까지 표에 밝혀 독자가 오해하지 않게 했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드)",
+          "reason": "프로필 박스는 '투핸드'를 보여 주지만 롤랑가로스 페이지와 ATP 바이오(좋아하는 샷 '슬라이스 백핸드'만 표기) 모두 백핸드 형태를 밝히지 않아 공식 근거가 없습니다.",
+          "fix": "백핸드를 명시한 공식 자료를 찾아 근거로 달거나 미확인 안내를 유지하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "recentForm '징계 이후 대회 결과 … 찾지 못했습니다'",
+          "reason": "ATP 공식 사이트에 2026년 논타부리(챌린저) 결승 기록(매슈 델라베도바 대 퍼셀)이 있어, 징계 이후 결과를 찾지 못했다는 문장이 공식 기록과 어긋납니다(투어 결승은 아니어서 거부 사유는 아님).",
+          "fix": "ATP 챌린저 기록을 확인해 '2026년 ATP 챌린저 논타부리 결승 진출(결과)'을 공식 근거와 함께 적거나, 문장을 '투어 대회 결과는 찾지 못했다'로 좁히세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "FAQ '단식·복식 최고 순위'·growthStory",
+          "reason": "복식 최고 8위의 달성 시점이 없고, 2024년 8월에 멈춘 ATP 바이오에 여전히 많이 기대고 있습니다.",
+          "fix": "ATP 순위 기록이나 기사로 복식 최고 순위 달성 시점을 확인해 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable 복식 결승 표",
+          "reason": "2020·2022 호주오픈 결승의 파트너와 상대가 '확인 못 함'으로 비어 있어 표의 쓸모가 줄었습니다.",
+          "fix": "호주오픈 공식 대진표나 ATP 기사로 두 결승의 파트너·상대를 확인해 채우세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "whyNotable 첫 문단",
+          "reason": "복식 우승 8회라고만 적고 어떤 대회였는지 목록이 없습니다.",
+          "fix": "ATP 기록으로 복식 우승 8회의 대회·연도를 정리하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "growthStory 그랜드슬램 단식 표 호주오픈 행",
+          "reason": "'2회전 / 1회전'이라는 셀 표기가 어색해 최고 성적이 무엇인지 한눈에 읽히지 않습니다.",
+          "fix": "'2회전(2024년, 결과 몰수 기간)'처럼 한 값으로 적고 설명은 옆 칸에 두세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "태그(getSmartTags)",
+          "reason": "편집부 관전 제안의 '네트' 단어 때문에 'Net Player' 태그가 붙지만, 공식 자료로 그의 네트 플레이 성향을 확인한 내용은 없습니다.",
+          "fix": "해당 문장의 '네트 앞과 뒤'를 '전위·후위' 등 태그를 유발하지 않는 표현으로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-purcell",
+          "url": "https://www.rolandgarros.com/en-us/players/32491-m.purcell",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "시드니, 1.85m, 오른손잡이, 단식 0회·복식 8회 우승, 단식 최고 40위·복식 최고 8위, 현재 순위 없음",
+            "연도별 그랜드슬램 단식·복식 기록 — 복식 결승 5회와 단식 최고 성적 표"
+          ]
+        },
+        {
+          "id": "atp-bio-purcell",
+          "url": "https://www.atptour.com/en/players/max-purcell/ph71/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "2024년 8월 23일 갱신, 단식 최고 40위(2023년 10월), 2023 신시내티 8강(루드 승·알카라스 패)",
+            "도쿄 올림픽 머리 대체·오제알리아심 승, 2021 이스트본 283위 럭키 루저 4강",
+            "2023 첸나이·벵갈루루·푸네 챌린저 우승, 34-7, 2020·2022 호주오픈 복식 결승"
+          ]
+        },
+        {
+          "id": "atp-uso-2024-dbl",
+          "url": "https://www.atptour.com/en/news/us-open-2024-doubles-final",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "2024 US오픈 복식 결승 크라비츠·퓌츠 6-4 7-6(4)",
+            "2022 윔블던 파트너 에브던",
+            "2024 윔블던 결승 패튼·헬리오바라에게 챔피언십 포인트 3개 놓치고 패"
+          ]
+        },
+        {
+          "id": "wimb-2024-md",
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2024_MD_draw.pdf",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "2024 윔블던 남자 복식 우승 헬리오바라·패튼 6-7(7) 7-6(8) 7-6(9) — 퍼셀 쪽에서 7-6(7) 6-7(8) 6-7(9)"
+          ]
+        },
+        {
+          "id": "atp-eastbourne-2024",
+          "url": "https://www.atptour.com/en/news/fritz-purcell-eastbourne-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "2024 이스트본 예선 통과, 첫 투어 결승, 프리츠에게 4-6 3-6"
+          ]
+        },
+        {
+          "id": "itia-purcell",
+          "url": "https://itia.tennis/news/sanctions/max-purcell-accepts-18-month-tennis-anti-doping-programme-suspension/",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "ITIA 징계 문단 전체(날짜·용량·한도·조항·양성 아님·감경·잠정 정지·종료일·몰수 기간)"
+          ]
+        },
+        {
+          "id": "atp-nonthaburi-2026",
+          "url": "https://www.atptour.com/en/scores/stats-centre/archive/2026/2801/ms001",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "2026 논타부리 결승(델라베도바 대 퍼셀) 기록 존재 — 페이지 제목만 확인, 결과는 템플릿이라 읽지 못함"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/reilly-opelka",
+      "contentHash": "99cf6ce4abaabd5fbff2ae8dcecf57bee7aaa170a49e2c35aea27086a17fba7f",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ATP 투어 단식 결승 7회(우승: 2019 뉴욕, 2020 델레이비치, 2022 댈러스·휴스턴 / 준우승: 2021 토론토, 2022 델레이비치, 2025 브리즈번)가 ATP 바이오, 델레이비치 오픈 역대 우승자 페이지, ATP 브리즈번 결승 기사('일곱 번째 투어 결승')와 맞습니다.",
+        "2022 델레이비치 결승 노리전 6-7(1), 6-7(4)와 2020 결승 니시오카전 7-5, 6-7(4), 6-2가 대회 공식 기록과 일치합니다.",
+        "그랜드슬램 최고 성적(호주오픈 3회전 2022, 롤랑가로스 3회전 2021, 윔블던 3회전 2019, US오픈 4회전 2021)과 2023년 기록 없음, 2024년 US오픈 1회전, 2025·2026년 결과가 롤랑가로스 공식 표와 일치합니다.",
+        "에이스 790개(49경기, 경기당 16.1개, 프리츠 다음 2위)와 보인턴 코치 합류가 ATP 기사와 일치해 'Big Server' 태그도 근거가 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드)",
+          "reason": "프로필 박스는 '투핸드'를 보여 주지만 롤랑가로스 페이지와 ATP 바이오 모두 백핸드 형태를 표기하지 않습니다(본문에서 미확인이라고 밝힌 점은 감안).",
+          "fix": "백핸드를 명시한 공식 자료를 찾아 근거로 달거나 미확인 안내를 유지하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable 2021년 토론토 항목",
+          "reason": "'준우승'의 근거로 ATP 바이오를 들었지만 바이오는 첫 마스터스 1000 결승 진출만 적고 결과는 적지 않습니다.",
+          "fix": "토론토 2021 결승 결과를 적은 ATP 결승 기사나 대회 공식 기록을 링크하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable 결승 목록",
+          "reason": "2019 뉴욕, 2021 토론토, 2022 댈러스·휴스턴 결승 상대가 빠져 있어 목록의 정보량이 고르지 않습니다.",
+          "fix": "ATP 바이오(뉴욕 결승 슈너 상대)와 결승 기사로 각 결승 상대를 채우세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory",
+          "reason": "2023년 그랜드슬램 기록이 비고 2024년 복귀가 늦어진 배경을 공식 자료로 설명하지 않습니다.",
+          "fix": "ATP 기사로 2022년 수술 이후 공백과 복귀 시점을 한두 줄 보태세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-opelka",
+          "url": "https://www.rolandgarros.com/fr-fr/players/32402-r.opelka",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "세인트조지프 출생, 2.1m, 오른손잡이, 단식 우승 4회, 최고 17위, 현재 278위",
+            "연도별 그랜드슬램 단식 표 전체(2023년 행 없음, 2024 US오픈 1회전 포함)"
+          ]
+        },
+        {
+          "id": "atp-bio-opelka",
+          "url": "https://www.atptour.com/en/players/reilly-opelka/o522/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "2026년 5월 22일 갱신, 최고 17위(2022년 2월), 2019 뉴욕 첫 우승(4강 이스너 매치포인트 6개)",
+            "2021 토론토 3위 치치파스 승·첫 마스터스 1000 결승, 2022 댈러스·휴스턴 우승, 2022 고관절 수술",
+            "윔블던 주니어 우승, 2015~16 발·허리 부상, 2018 단핵구증, 2025 브리즈번 결승(7위 조코비치 승)"
+          ]
+        },
+        {
+          "id": "delray-past",
+          "url": "https://www.delraybeachopen.com/en/tournament/past-champions",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "2020 우승(니시오카 7-5 6-7(4) 6-2), 2022 준우승(노리에게 6-7(1) 6-7(4))"
+          ]
+        },
+        {
+          "id": "atp-brisbane-final-2025",
+          "url": "https://www.atptour.com/en/news/lehecka-opelka-brisbane-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "레헤츠카 4-1 리드 중 허리 부상 기권, 일곱 번째 투어 결승"
+          ]
+        },
+        {
+          "id": "atp-brisbane-sf-2025",
+          "url": "https://www.atptour.com/en/news/brisbane-2025-sf-saturday",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "8강 조코비치 승, 2025년 1월 4일"
+          ]
+        },
+        {
+          "id": "atp-miami-2026",
+          "url": "https://www.atptour.com/en/news/opelka-draper-miami-2026-friday",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "2026 마이애미 2회전 드레이퍼 7-6(3) 7-6(0), 2025 에이스 790개 투어 2위, 보인턴 코치 2026년 1월"
+          ]
+        },
+        {
+          "id": "atp-search-opelka",
+          "url": "https://www.atptour.com/en/news/paul-opelka-adelaide-2026-wednesday",
+          "official": true,
+          "checkedAt": "2026-12-19T20:36:47+09:00",
+          "claims": [
+            "ATP 뉴스 검색(2026 결승, 'eighth tour-level final')에서 브리즈번 2025 이후 추가 투어 결승 기사 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "reviewer-stated reviewedAt was 2026-12-19T21:00:00+09:00; set to the review file's write time",
+  "checkedAt": "2026-12-19T20:36:47+09:00",
+  "postReviewEdits": []
+}
