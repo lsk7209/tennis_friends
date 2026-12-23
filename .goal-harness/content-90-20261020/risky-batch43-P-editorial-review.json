@@ -1,0 +1,428 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-23T22:36:28+09:00",
+  "reviewStage": "delta-after-integration",
+  "scope": "batch 43 group P (andrey-rublev delta re-review after adding empty hexagonStats, review-RB.json)",
+  "sourceAccess": "웹 재조회 없음(본문 변경 없음). 로컬 파일만 확인: src/data/players/male.ts, src/lib/player-search-seo.ts, /home/claude/batch43/proposal-P.json, src/components/players/PlayerArticlePage.tsx, src/app/players/andrey-rublev/page.tsx, src/app/players/[slug]/page.tsx. 출처 목록과 checkedAt은 1차 검토(review-P.json)에서 그대로 옮김",
+  "items": [
+    {
+      "route": "/players/andrey-rublev",
+      "contentHash": "90f8f124d8f5bfba939bc9bdcbf9a5476f60021f4fb62a22b7b09c04328a2136",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램·마스터스 1000·올림픽 결승 7건(마스터스 단식 결승 5회, 2023 마드리드 복식 우승, 2021 도쿄 혼합복식 금메달)이 상대·스코어·날짜와 함께 모두 실려 있고, ATP 기사로 직접 확인한 결과와 일치합니다.",
+        "롤랑가로스 공식 선수 페이지의 단식·복식 그랜드슬램 표(대회별 최고 성적과 모든 해당 연도), 커리어 최고 5위, 단식 18·복식 4 타이틀이 정확히 반영됐습니다.",
+        "2024 몬트리올 결승을 기사 게시일(8월 13일)이 아니라 경기일(8월 12일 월요일)로 적는 등 날짜 처리가 정직합니다.",
+        "500·250 결승은 '일부 선택'이라고 밝혀 '모든 결승' 주장을 하지 않으며, 표에 caption과 scope가 있어 접근성이 좋습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "playStyle 첫 문단",
+          "reason": "'ATP 2023 몬테카를로 결승 기사는 4강(프리츠전)과 결승(루네전)에서 모두 첫 세트를 내준 뒤 역전했다고 전합니다'라고 썼지만, 해당 기사는 프리츠를 'clawed past'했다고만 쓰고 4강 스코어나 첫 세트 패배를 적지 않습니다. 사실 자체는 맞더라도 인용한 출처가 그 내용을 뒷받침하지 않습니다.",
+          "fix": "4강 역전 언급을 빼고 '결승에서 첫 세트를 내준 뒤 역전했고, 3세트 1-4에서 뒤집었다'처럼 기사에 있는 내용만 쓰거나, 4강 스코어(5-7, 6-1, 6-3)를 보여 주는 공식 페이지를 따로 인용하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "playStyle 출처 링크",
+          "reason": "위 문장의 출처 표기가 실제 기사 내용과 맞지 않습니다(출처 오귀속).",
+          "fix": "문장을 기사 내용에 맞추거나 4강 경기 기사 링크를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable 결승 표 2행(도쿄 올림픽 혼합복식)",
+          "reason": "날짜를 '2021년 8월 1일 보도'로 적어 경기일인지 독자가 알 수 없습니다. 보도일이라고 밝힌 것은 정직하지만 다른 행과 기준이 다릅니다.",
+          "fix": "경기일을 밝힌 공식 페이지(olympics.com 결과 페이지 등)를 확인해 경기일로 적거나, 지금처럼 보도일 표기를 유지하되 표 아래에 이유를 한 줄 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "growthStory '투어 타이틀 공식 집계'",
+          "reason": "500·250 결승 패배는 2026 바르셀로나 하나만 예시로 들어, 2025 함부르크 결승 패배(ATP 기사 확인) 등 다른 준우승이 있다는 점을 독자가 알기 어렵습니다. 공식 결승 총계가 없다는 점도 밝히지 않았습니다.",
+          "fix": "'ATP 공식 바이오와 롤랑가로스 페이지는 통산 결승 수를 제시하지 않는다'고 밝히고, 최근 준우승 예시에 2025 함부르크(ATP 500) 결승을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "경기 스타일 설명이 '좋아하는 샷은 포핸드'와 한 경기 역전 사례에 그쳐 얕습니다.",
+          "fix": "공식 기사에 실린 경기 운영 설명(예: 결승 기사 속 본인·상대 발언)을 1~2문장 더 인용하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-rublev",
+          "url": "https://www.rolandgarros.com/en-us/players/31132-a.rublev",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "모스크바, 1.87m, 오른손",
+            "현재 23위·최고 5위",
+            "단식 18·복식 4 타이틀",
+            "그랜드슬램 단식·복식 연도별 표"
+          ]
+        },
+        {
+          "id": "atp-bio-rublev",
+          "url": "https://www.atptour.com/en/players/andrey-rublev/re44/bio",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2026-08-26 갱신",
+            "2021년 9월 톱5, 2020~2024 연말 톱10",
+            "주니어 1위, 2020년 1월 톱20·10월 톱10, 2020년 5개 타이틀·기량발전상",
+            "2018 허리 피로골절 3개월, 2019 손목 6주",
+            "좋아하는 샷 포핸드, 2024년 3월 재단, 2021 팀대회 9-1/4-1",
+            "ATP 파이널스 최고 2022 4강, 2022 베오그라드 조코비치전 우승"
+          ]
+        },
+        {
+          "id": "atp-cin21",
+          "url": "https://www.atptour.com/en/news/rublev-zverev-cincinnati-2021-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2021-08-22 즈베레프에 2-6, 3-6 패, 두 번째 마스터스 결승"
+          ]
+        },
+        {
+          "id": "atp-mc23",
+          "url": "https://www.atptour.com/en/news/rublev-rune-monte-carlo-2023-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2023-04-16 루네 상대 5-7, 6-2, 7-5, 13번째 타이틀·첫 마스터스 1000",
+            "4강 첫 세트 패배는 기사에 없음"
+          ]
+        },
+        {
+          "id": "atp-mad23d",
+          "url": "https://www.atptour.com/en/news/madrid-2023-doubles-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2023-05-06 하차노프와 보파나/에브덴 상대 6-3, 3-6, 10-3, 복식 트로피 4개"
+          ]
+        },
+        {
+          "id": "atp-mad24",
+          "url": "https://www.atptour.com/en/news/rublev-felix-madrid-2024-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2024-05-05 오제알리아심 상대 4-6, 7-5, 7-5, 4연패 후 출전, 잠 못 잤다는 발언"
+          ]
+        },
+        {
+          "id": "atp-mtl24",
+          "url": "https://www.atptour.com/en/news/rublev-popyrin-montreal-final-2024",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "포피린에게 2-6, 4-6, 2024-08-12 월요일 밤 경기(기사 8월 13일)"
+          ]
+        },
+        {
+          "id": "itf-tokyo-mixed",
+          "url": "https://www.world.tennis/en/news-and-media/articles/tokyo-2020-olympics-mixed-doubles-gold-medal-match-pavlyuchenkova-rublev-karatsev-vesnina/",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "파블류첸코바/루블레프가 카라체프/베스니나를 6-3, 6-7(5), [13-11]로 꺾음, 기사 2021-08-01"
+          ]
+        },
+        {
+          "id": "atp-bcn26",
+          "url": "https://www.atptour.com/en/news/fils-rublev-barcelona-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2026-04-19 피스에게 2-6, 7-6(2) 패"
+          ]
+        },
+        {
+          "id": "atp-bastad26",
+          "url": "https://www.atptour.com/en/news/rublev-darderi-bastad-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2026-07-19 다르데리 상대 6-4, 6-3, 18번째 타이틀, 약 17개월 만, 2023년 이후 두 번째 바스타드"
+          ]
+        },
+        {
+          "id": "atp-search-finals",
+          "url": "https://www.atptour.com/en/news/rublev-auger-aliassime-hamburg-2025-sf",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "ATP 뉴스 검색: 2025 함부르크(ATP 500) 결승 진출·코볼리에게 패(빅 이벤트 아님, 누락은 비거부), 2025~2026 마스터스 1000 결승·다른 마스터스 복식 결승은 검색되지 않음"
+          ]
+        },
+        {
+          "id": "atp-mc21",
+          "url": "https://www.atptour.com/en/news/tsitsipas-rublev-monte-carlo-2021-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2021-04-18 치치파스에게 3-6, 3-6 패"
+          ]
+        },
+        {
+          "id": "atp-doha25",
+          "url": "https://www.atptour.com/en/news/rublev-draper-doha-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2025-02-22 드레이퍼 상대 7-5, 5-7, 6-1, 17번째 타이틀"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "deltaCheck": {
+        "change": "src/data/players/male.ts의 루블레프 detailedProfile 맨 앞에 \"hexagonStats\":[] 추가(통합 단계, scripts/audit-player-search-seo.mjs 요구)",
+        "scriptComparison": "node --experimental-strip-types로 작업 트리의 MALE_PLAYERS['andrey-rublev']와 getPlayerSearchSeo('andrey-rublev')를 읽어 proposal-P.json andrey-rublev changes와 비교: longBio 동일, detailedProfile 8개 키(oneLineSummary, whyNotable, playStyle, growthStory, signatureMatch, fanAppeal, recentForm, faq) 동일, SEO title·description·aliases·focus 동일. 유일한 차이는 detailedProfile.hexagonStats(제안서에 없음, 작업 트리 [])",
+        "rendering": "/players/andrey-rublev는 정적 라우트 src/app/players/andrey-rublev/page.tsx가 PlayerArticlePage를 렌더. PlayerArticlePage.tsx 260행은 dp.hexagonStats && dp.hexagonStats.length > 0일 때만 PlayerHexagonStats를 렌더하므로 빈 배열은 아무것도 출력하지 않음. 독자에게 보이는 본문·메타데이터 변화 없음",
+        "note": "참고(감점 아님): src/app/players/[slug]/page.tsx 662·851행은 hexagonStats의 truthy 여부만 검사해 빈 배열이면 빈 차트를 그릴 수 있으나, 루블레프 경로는 정적 라우트가 우선하므로 이 페이지에서 렌더되지 않음"
+      }
+    },
+    {
+      "route": "/players/casper-ruud",
+      "contentHash": "8e320d0e886e0043a49a0d59e761362a2a476452107219d89ee8c04437c9fd4a",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 단식 결승 3회, 2022 ATP 파이널스 결승, 마스터스 1000 결승 4회(2022 마이애미·2024 몬테카를로·2025 마드리드 우승·2026 로마), 2025 US오픈 혼합복식 결승이 상대·스코어와 함께 모두 실려 있으며, 2026 로마 결승 기사의 '네 번째 마스터스 1000 결승' 표현과도 맞습니다.",
+        "롤랑가로스 공식 선수 페이지의 단식·복식 그랜드슬램 표(대회별 최고 성적과 모든 연도), 커리어 최고 2위, 단식 14·복식 0 타이틀이 정확합니다.",
+        "2026년 US오픈 불참 사유, 파리 마스터스 4강(11월 7일 토요일 경기), 페레르 합류 기사 등 최근 소식이 경기일 기준으로 정확히 적혀 있습니다.",
+        "2022 마이애미 결승은 날짜를 모른다고 밝히고 연도만 적는 등 출처 한계를 정직하게 드러냈습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable 결승 표 출처(2022 마이애미)",
+          "reason": "2022 마이애미 결승의 근거가 결승 리포트가 아니라 알카라스 100승 특집 기사여서 경기일을 확인할 수 없습니다.",
+          "fix": "ATP 2022 마이애미 결승 리포트나 대회 공식 결과 페이지를 출처로 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable 결승 표 1행",
+          "reason": "다른 행은 모두 경기일이 있는데 2022 마이애미만 '2022년'으로 적혀 있습니다.",
+          "fix": "결승 리포트로 경기일(2022년 4월 3일)을 확인해 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "growthStory '투어 타이틀 공식 집계'",
+          "reason": "500·250 준우승 정보가 전혀 없고, 공식 페이지가 통산 결승 수를 주지 않는다는 점도 밝히지 않아 결승 기록 전체를 가늠하기 어렵습니다(ATP 바이오는 2020년 이후 클레이 결승 18회만 제시).",
+          "fix": "'공식 자료는 통산 결승 수를 제시하지 않으며, ATP 바이오는 2020년 이후 클레이 결승 18회를 적었다'는 문장을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "경기 스타일 설명이 좋아하는 코트·샷과 클레이 성적 요약에 그칩니다.",
+          "fix": "결승 기사 속 본인 발언 등 공식 자료 기반 경기 운영 설명을 1~2문장 보강하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "player-search-seo.ts title",
+          "reason": "SEO 제목 '그랜드슬램 결승 3회'는 본문에 실린 2025 US오픈 혼합복식 결승까지 치면 4회가 되어 모호합니다.",
+          "fix": "'그랜드슬램 단식 결승 3회'로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-ruud",
+          "url": "https://www.rolandgarros.com/en-us/players/36389-c.ruud",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "오슬로, 1.82m, 오른손",
+            "현재 18위·최고 2위",
+            "단식 14·복식 0 타이틀",
+            "그랜드슬램 단식·복식 연도별 표, 2026 USO 기록 없음"
+          ]
+        },
+        {
+          "id": "atp-bio-ruud",
+          "url": "https://www.atptour.com/en/players/casper-ruud/rh16/bio",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2026-08-26 갱신, 14개 타이틀, 2022 USO 뒤 7위→2위",
+            "4살 시작, 아버지 크리스티안(최고 39위, 코치), 우상 나달·나달 아카데미",
+            "클레이·포핸드 선호, 2020년 이후 클레이 승수·결승(18)·타이틀(12) 1위",
+            "2022 에드베리상, ATP 파이널스 2021·2024 4강·2022 결승",
+            "노르웨이 최초 기록들, 2021년 7월 3주 연속 우승, 2024 바르셀로나 500 우승"
+          ]
+        },
+        {
+          "id": "atp-alcaraz100",
+          "url": "https://www.atptour.com/en/news/alcaraz-100-wins-feature-2023",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2022 마이애미 결승 알카라스 7-5, 6-4 승(날짜 없음)"
+          ]
+        },
+        {
+          "id": "atp-mad25",
+          "url": "https://www.atptour.com/en/news/draper-ruud-madrid-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2025-05-04 드레이퍼 상대 7-5, 3-6, 6-4, 13번째 타이틀, 노르웨이 첫 마스터스 1000, 이전 마스터스 결승 2회"
+          ]
+        },
+        {
+          "id": "usopen-mixed25",
+          "url": "https://www.usopen.org/amp/en_US/news/articles/2025-08-20/errani_vavassori_repeat_as_mixed_doubles_champions_at_the_2025_us_open.html",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2025-08-20 에라니/바바소리가 시비옹테크/루드를 6-3, 5-7, [10-6]로 꺾음"
+          ]
+        },
+        {
+          "id": "atp-rome26",
+          "url": "https://www.atptour.com/en/news/sinner-ruud-rome-2026-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2026-05-17 시너에게 4-6, 4-6 패, 네 번째 마스터스 1000 결승"
+          ]
+        },
+        {
+          "id": "atp-rome26-preview",
+          "url": "https://www.atptour.com/en/news/sinner-ruud-rome-2026-final-preview",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "로마 결승 전 14회 우승자, 통산 결승 수는 없음"
+          ]
+        },
+        {
+          "id": "atp-uso26-wd",
+          "url": "https://www.atptour.com/en/news/ruud-us-open-2026-withdrawal",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2026-08-30 허리 회복 지연으로 US오픈 불참"
+          ]
+        },
+        {
+          "id": "atp-paris26",
+          "url": "https://www.atptour.com/en/news/alcaraz-ruud-paris-2026-sf",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2026-11-07(토) 파리 4강 알카라스에게 4-6, 4-6 패"
+          ]
+        },
+        {
+          "id": "atp-ferrer",
+          "url": "https://www.atptour.com/en/news/ruud-ferrer-november-2026",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2026-11-08 기사, 전 3위 페레르 내년 합류, 크리스티안 잔류, 시즌 36승 20패, 라이브 18위"
+          ]
+        },
+        {
+          "id": "atp-sthlm25",
+          "url": "https://www.atptour.com/en/news/ruud-humbert-stockholm-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2025-10-19 욍베르 상대 6-2, 6-3, 14번째 타이틀"
+          ]
+        },
+        {
+          "id": "rg22-final",
+          "url": "https://www.rolandgarros.com/en-us/article/rg2022-nadal-ruud-final-report",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2022-06-05 나달에게 3-6, 3-6, 0-6 패"
+          ]
+        },
+        {
+          "id": "rg23-final",
+          "url": "https://www.rolandgarros.com/en-us/article/rg2023-mens-final-djokovic-ruud-report",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2023-06-11 조코비치에게 6-7(1), 3-6, 5-7 패"
+          ]
+        },
+        {
+          "id": "uso22-final",
+          "url": "https://www.usopen.org/amp/en_US/news/articles/2022-09-11/carlos_alcaraz_defeats_casper_ruud_for_2022_us_open_title_world_no_1_ranking.html",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2022-09-11 알카라스에게 4-6, 6-2, 6-7(1), 3-6 패, 7위→2위"
+          ]
+        },
+        {
+          "id": "atp-finals22",
+          "url": "https://www.atptour.com/en/news/djokovic-ruud-turin-2022-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2022-11-20 조코비치에게 5-7, 3-6 패"
+          ]
+        },
+        {
+          "id": "atp-mc24",
+          "url": "https://www.atptour.com/en/news/ruud-tsitsipas-monte-carlo-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:35:00+09:00",
+          "claims": [
+            "2024-04-14 치치파스에게 1-6, 4-6 패"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewStages": [
+    {
+      "file": "review-P.json",
+      "reviewedAt": "2026-12-23T22:30:39+09:00"
+    },
+    {
+      "file": "review-RB.json",
+      "reviewedAt": "2026-12-23T22:36:28+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-23T22:36:28+09:00",
+  "postReviewEdits": []
+}
