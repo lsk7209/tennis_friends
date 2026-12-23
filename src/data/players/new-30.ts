@@ -412,32 +412,7 @@ export const NEW_30_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "스페인 테니스가 기대하는 차세대 선수. 주니어 무대에서 두각을 보인 뒤 프로 투어 적응 과정을 밟고 있으며, 강한 포핸드와 공격적인 베이스라인 전개가 장점입니다.",
-    detailedProfile: {
-      oneLineSummary:
-        "스페인 차세대 라인에서 주목받는 공격형 베이스라이너.",
-      playStyle:
-        "<p>란달루세는 높은 타점의 포핸드로 먼저 주도권을 잡고, 백핸드 크로스 랠리에서 버틴 뒤 짧은 공을 공격하는 패턴을 선호합니다. 아직 투어 경험을 쌓는 단계라 경기 운영의 기복은 있지만, 볼 스피드와 코트 커버 범위는 성장성이 큽니다.</p>",
-      hexagonStats: [
-        { name: "포핸드", score: 8.5 },
-        { name: "파워", score: 8 },
-        { name: "풋워크", score: 8 },
-        { name: "백핸드", score: 7.5 },
-        { name: "서브", score: 7 },
-        { name: "경험", score: 6.5 },
-      ],
-      faq: [
-        {
-          question: "마르틴 란달루세는 어떤 유형의 선수인가요?",
-          answer:
-            "포핸드로 랠리 주도권을 잡는 스페인식 공격형 베이스라이너입니다. 성장 단계의 선수라 경험 축적에 따라 경기 운영 완성도가 더 올라갈 수 있습니다.",
-        },
-        {
-          question: "란달루세를 주목해야 하는 이유는?",
-          answer:
-            "스페인 주니어 계보를 잇는 유망주로 평가받고, 강한 그라운드스트로크와 신체 조건을 바탕으로 프로 투어 경쟁력을 키우고 있기 때문입니다.",
-        },
-      ],
-    },
+      "2006년 1월 8일 스페인 마드리드에서 태어난 오른손잡이 선수(키 1.93m). 2022년 US오픈 주니어 단식 우승자로, 2026년 마이애미·로마 마스터스 1000 8강과 넥스트젠 ATP 파이널스 우승을 기록했습니다. 커리어 최고 단식 55위(2026년 6월), 챌린저 단식 타이틀 2개(2024 올비아, 2025 오를레앙).",
+    detailedProfile: {"oneLineSummary":"2026년 넥스트젠 ATP 파이널스 우승, 마이애미·로마 마스터스 1000 8강에 오른 스페인 마드리드 출신 마르틴 란달루세.","whyNotable":"<p>마르틴 란달루세(Martin Landaluce)는 2006년 1월 8일 스페인 마드리드에서 태어난 오른손잡이 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/48028-m.landaluce\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키를 1.93m로 적고 있습니다.</p><ul><li>2022년 US오픈 남자 주니어 단식 우승, 주니어 세계 1위 출신(ATP 바이오)</li><li>2026년 마이애미·로마 ATP 마스터스 1000 8강</li><li>2026년 넥스트젠 ATP 파이널스 우승</li><li>커리어 최고 단식 순위 55위(ATP 바이오: 2026년 6월, 롤랑가로스 3회전 뒤)</li><li>챌린저 단식 타이틀 2개: 2024년 올비아, 2025년 오를레앙</li></ul><p>2026년 12월 20일 확인 기준으로 ATP 투어 단식 결승 기록은 없습니다(롤랑가로스 공식 선수 페이지의 타이틀 수 0, ATP 바이오에도 투어 결승 기재 없음).</p>","playStyle":"<p>공식 자료는 란달루세의 기술을 점수로 매기지 않습니다. <a href=\"https://www.atptour.com/en/players/martin-landaluce/l0il/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>는 2026년 로마에 럭키 루저로 출전할 때 그의 클레이 코트 투어 성적이 0승 8패였는데, 그 대회에서 한 세트도 내주지 않고 8강까지 올랐다고 적었습니다. 코트 종류에 대한 고정된 평가보다, 한 시즌 안에서 결과가 크게 바뀐 사례로 읽는 편이 맞습니다.</p><h3>경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"관전 기록표\" tabindex=\"0\"><table><caption>란달루세 경기를 볼 때 쓰는 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">첫 서비스 뒤 세 번째 샷</th><td>첫 서비스가 들어간 포인트에서 다음 샷 방향 적기</td></tr><tr><th scope=\"row\">세트별 흐름</th><td>세트마다 먼저 브레이크한 쪽 적기</td></tr><tr><th scope=\"row\">중요한 점수</th><td>브레이크 포인트에서 득실 적기</td></tr></tbody></table></div><p>이 표는 기록 방법을 정리한 것으로, 실제 분석 결과가 아닙니다.</p>","growthStory":"<p><a href=\"https://www.atptour.com/en/players/martin-landaluce/l0il/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에 따르면 란달루세는 2022년 주니어 무대에서 58승 8패를 기록했고, 잔디 코트 15연승 끝에 윔블던 남자 주니어 단식 4강에서 졌으며, 같은 해 US오픈 남자 주니어 단식에서 우승했습니다. 2022년 알리칸테 챌린저에서 프로에 데뷔했고, 히혼 대회에 와일드카드로 나가 ATP 투어에 데뷔했습니다.</p><p>2023년 첫 ATP 랭킹 포인트, 2024년 200위 진입, 2026년 4월 100위 진입이 바이오에 적힌 순위 흐름입니다. 2024년 마이애미에서 와일드카드로 하우메 무나르(Jaume Munar)를 이겨 첫 ATP 투어 승리를 거뒀고, 2025년 호주오픈 예선을 통과해 그랜드슬램 본선에 데뷔했습니다.</p><h3>그랜드슬램 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"란달루세 그랜드슬램 단식 기록\" tabindex=\"0\"><table><caption>마르틴 란달루세 그랜드슬램 단식 연도별 성적(롤랑가로스 공식 선수 페이지 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">2025년</th><th scope=\"col\">2026년</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>-</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>-</td><td>3회전</td></tr><tr><th scope=\"row\">윔블던</th><td>-</td><td>1회전</td></tr><tr><th scope=\"row\">US오픈</th><td>-</td><td>1회전</td></tr></tbody></table></div><p>그랜드슬램 복식 본선 기록은 롤랑가로스 공식 선수 페이지에 나오지 않습니다. ATP 투어 단식·복식 결승 기록은 아직 없습니다.</p>","signatureMatch":{"title":"2026 넥스트젠 ATP 파이널스 결승 vs 다윈 블랜치","date":"2026년 12월 13일","description":"란달루세가 4-0, 4-2, 3-4(4), 4-2로 이겨 우승한 경기입니다. 점수에서 보듯 4게임 세트로 치르는 대회이며, ATP 투어 단식 타이틀(롤랑가로스 공식 선수 페이지의 타이틀 수)에는 들어가지 않습니다. ATP 기사는 그가 이 대회에서 전승했고, 2021년 카를로스 알카라스 이후 두 번째 스페인 챔피언이 됐다고 적었습니다.","sourceUrl":"https://www.atptour.com/en/news/landaluce-blanch-next-gen-atp-finals-2026-final-sunday"},"fanAppeal":"<p><a href=\"https://www.atptour.com/en/news/landaluce-blanch-next-gen-atp-finals-2026-final-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 넥스트젠 ATP 파이널스 결승 기사</a>에 따르면 란달루세는 우승을 세상을 떠난 할머니에게 바쳤습니다. 같은 기사는 그가 2026년 알렉산더 츠베레프와 다닐 메드베데프를 상대로 세트를 따냈다고 적었습니다. 챌린저 대회에서 마스터스 1000 8강, 넥스트젠 우승까지 한 시즌에 이어진 흐름을 공식 기록으로 따라가 볼 수 있습니다.</p>","recentForm":"<p><strong>2026년 12월 20일 확인 기준입니다.</strong></p><p>2026년 란달루세는 3월 마이애미에서 예선 통과자로 첫 ATP 마스터스 1000 8강, 5월 로마에서 두 번째 마스터스 1000 8강에 올랐고, 롤랑가로스 3회전 뒤 커리어 최고 55위를 기록했습니다(<a href=\"https://www.atptour.com/en/players/martin-landaluce/l0il/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>). 12월 13일에는 넥스트젠 ATP 파이널스에서 우승했습니다(<a href=\"https://www.atptour.com/en/news/landaluce-blanch-next-gen-atp-finals-2026-final-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 롤랑가로스 공식 선수 페이지는 확인 시점의 단식 순위를 71위로 표시합니다.</p>","faq":[{"question":"란달루세는 ATP 투어 타이틀이 있나요?","answer":"2026년 12월 20일 기준 ATP 투어 단식 타이틀과 결승 기록은 없습니다. 챌린저 단식 타이틀은 2024년 올비아와 2025년 오를레앙 2개입니다."},{"question":"넥스트젠 ATP 파이널스 결과는 어땠나요?","answer":"2026년 12월 13일 결승에서 다윈 블랜치를 4-0, 4-2, 3-4(4), 4-2로 꺾고 우승했습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"단식 55위입니다. ATP 바이오는 2026년 6월 롤랑가로스 3회전 뒤 이 순위에 올랐다고 적고 있습니다."},{"question":"그랜드슬램 최고 성적은 무엇인가요?","answer":"2026년 롤랑가로스 3회전입니다."}]},
   },
 };

@@ -1,0 +1,413 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-20T20:30:08+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/joao-fonseca, /players/linner-tien, /players/martin-landaluce (proposal-D), /players/nicolas-jarry (fix/proposal-FIX)",
+  "sourceAccess": "WebFetch로 직접 확인: 롤랑가로스 선수 페이지 4개(폰세카·티엔·란달루세·자리), ATP 바이오 4개, ATP 2018 상파울루 결승 기사, ATP 2026 넥스트젠 결승 기사, 2019 ATP 미디어 가이드 선수 소개(E~K). ATP 뉴스 검색 2회(자리 복식 결승, 폰세카 2026 결승). 열지 못함: ATP 2019 리우 복식 결승 기사(사이트 오류), 이후 웹 검색은 한도 도달로 불가(티엔 2025 넥스트젠 결승 상대, 자리 2019년 이후 복식 결승 유무 미확인). 폰세카 부상 기권 기사 2건, 티엔 베이징·메스·제네바 결승 기사, 자리 2026 산티아고 기사는 다시 열지 못해 감점 반영.",
+  "items": [
+    {
+      "route": "/players/joao-fonseca",
+      "contentHash": "9b15880f59c5cc00d32d0a961ac9c5bba9ed4552225d63d2ae57576ad3c58912",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "단식 타이틀 2개(부에노스아이레스·바젤)와 복식 타이틀 1개(리우)가 롤랑가로스 공식 페이지의 타이틀 수와 일치하고, 결승 날짜·상대·점수가 ATP 기사와 맞습니다.",
+        "그랜드슬램 연도별 표가 롤랑가로스 공식 페이지 표와 일치하고, 커리어 최고 24위(2025년 11월)도 ATP 바이오와 맞습니다.",
+        "근거 없는 별명·점수형 평가를 모두 걷어내고 출처 링크를 문장마다 붙였습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "playStyle 둘째 문단",
+          "reason": "ATP 바이오는 어머니가 집 옆 리우데자네이루 컨트리클럽의 클레이 코트에 데려가 치게 했다고만 적고, '훈련했다'고 쓰지는 않습니다.",
+          "fix": "'어린 시절 어머니와 함께 리우데자네이루 컨트리클럽의 클레이 코트에서 테니스를 쳤다'로 바꾸세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "US오픈 기권·바젤/파리 기권 기사 2건은 이번 검토에서 직접 다시 열지 못했습니다(작성자 기록만 확인).",
+          "fix": "기사 제목과 날짜를 그대로 유지하되, 재검토 때 두 기사를 다시 확인하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle 관전 기록표",
+          "reason": "기록표가 다른 선수 페이지와 거의 같은 일반 항목이라 폰세카만의 관전 포인트가 약합니다.",
+          "fix": "결승 기사에 나온 위너 수 같은 공식 수치를 기준으로 비교할 항목 하나를 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory",
+          "reason": "2026년 몬테카를로 8강의 의미(쿠에르텐·벨루치에 이은 브라질 선수 기록)가 바이오에 있는데 빠졌습니다.",
+          "fix": "ATP 바이오 문장을 근거로 한 줄 덧붙이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "growthStory 둘째 문단",
+          "reason": "'9번 시드'는 바이오의 'No. 9'(순위)와 표현이 다릅니다.",
+          "fix": "'세계 9위 안드레이 루블레프'로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "부상 관련 문단이 짧아 독자 질문(2026년에는 어땠나)에 대한 시즌 요약이 흩어져 있습니다.",
+          "fix": "2026년 주요 결과(리우 복식 우승, 몬테카를로 8강, 롤랑가로스 8강, 하반기 기권)를 한 문단으로 묶으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio",
+          "url": "https://www.atptour.com/en/players/joao-fonseca/f0fv/bio",
+          "official": true,
+          "checkedAt": "2026-12-20T20:40:00+09:00",
+          "claims": [
+            "2023 US오픈 주니어 우승·주니어 1위",
+            "2022 주니어 데이비스컵 6-0",
+            "2024 넥스트젠 5-0 우승",
+            "2024 리우 피스·가린 승리, 첫 8강",
+            "2025 호주오픈 루블레프 승리",
+            "커리어 최고 24위 2025년 11월",
+            "2026 몬테카를로 첫 마스터스 8강",
+            "리우 오픈 10분 거리"
+          ]
+        },
+        {
+          "id": "rg-player",
+          "url": "https://www.rolandgarros.com/en-us/players/48336-j.fonseca",
+          "official": true,
+          "checkedAt": "2026-12-20T20:40:00+09:00",
+          "claims": [
+            "출생지 리우데자네이루, 1.87m, 오른손",
+            "단식 타이틀 2, 복식 타이틀 1, 최고 24위",
+            "그랜드슬램 단식 2025~2026 표",
+            "복식 그랜드슬램 표 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/linner-tien",
+      "contentHash": "2eea23aebcce585cd8366dd4658cb2e3139a8570cc28ddbf1a03d455215174f6",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "베이징(패)·메스(우승)·제네바(우승) 세 결승이 롤랑가로스 공식 페이지의 타이틀 수(단식 2, 복식 0)와 맞고, 베이징 결승을 경기 당일(2025년 10월 1일 수요일)로 적었습니다.",
+        "그랜드슬램 단식 2022~2026년, 복식 2025년 표가 롤랑가로스 공식 페이지와 칸 단위로 일치합니다.",
+        "이름을 'Learner'에 맞춰 '러너 티엔'으로 고치고 옛 표기는 검색 별칭으로 남겼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "faq 넥스트젠 ATP 파이널스 답변",
+          "reason": "2025년 결승 상대를 '알렉산더 블록스'로 적었지만, 페이지가 인용한 ATP 바이오는 우승 사실만 적고 상대를 밝히지 않습니다. 이번 검토에서 공식 자료로 확인하지 못했습니다.",
+          "fix": "2025년 넥스트젠 결승 ATP 기사를 출처로 달거나, 상대 이름을 빼고 '2025년 우승'으로만 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory 결승 표 근거 문단",
+          "reason": "제네바 결승 기사 링크는 작성자 기록에만 있고, 이번 검토에서 다시 열지 못했습니다(바이오가 제네바 우승·나보네 상대는 확인).",
+          "fix": "재검토 때 제네바 결승 기사로 점수와 날짜를 다시 확인하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle 관전 기록표",
+          "reason": "일반 기록표라 실전 활용도가 제한적입니다.",
+          "fix": "메스 결승 타이브레이크 역전처럼 공식 기사에 나온 장면과 연결된 항목으로 구체화하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026년 호주오픈 8강 과정(메드베데프 승리), 인디언웰스 8강(셸턴 승리) 등 바이오의 구체 정보가 빠졌습니다.",
+          "fix": "바이오에 적힌 상대 이름을 한 줄씩 보태세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "growthStory 결승 표 근거",
+          "reason": "'(2026년 5월 23일 게재)'처럼 게재일을 표에 붙인 편집 메모 성격의 표현이 남아 있습니다.",
+          "fix": "'제네바 결승 기사'로만 적고 게재일 표기는 빼세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "whyNotable",
+          "reason": "넥스트젠 2024 결승 진출(패) 상대가 빠져 독자 질문(어떤 결승)에 대한 답이 덜 완결적입니다.",
+          "fix": "확인 가능한 공식 자료로 2024년 넥스트젠 결승 상대(주앙 폰세카)를 출처와 함께 적거나, 그대로 두되 넥스트젠은 투어 결승이 아님을 한 줄로 밝히세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio",
+          "url": "https://www.atptour.com/en/players/learner-tien/t0ha/bio",
+          "official": true,
+          "checkedAt": "2026-12-20T20:40:00+09:00",
+          "claims": [
+            "커리어 최고 12위 2026년 8월 몬트리올 4강 뒤",
+            "100위 2025년 1월, 50위 2025년 8월",
+            "메스·제네바 타이틀, 코치 마이클 창",
+            "2026 호주오픈 8강, 인디언웰스 8강",
+            "28연승·블룸필드힐스 챌린저",
+            "주니어 결승 블록스·폰세카, 2023 호주오픈 주니어 복식 우승",
+            "USC 한 학기, 아버지 지도",
+            "백핸드·하드 코트",
+            "넥스트젠 2024 결승, 2025 우승, 첫 왼손잡이 챔피언"
+          ]
+        },
+        {
+          "id": "rg-player",
+          "url": "https://www.rolandgarros.com/en-us/players/49322-l.tien",
+          "official": true,
+          "checkedAt": "2026-12-20T20:40:00+09:00",
+          "claims": [
+            "어바인, 1.80m, 왼손",
+            "단식 타이틀 2, 복식 0, 최고 12위, 현재 22위",
+            "그랜드슬램 단식·복식 표"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/martin-landaluce",
+      "contentHash": "6eedc28ba2197f3469885054aec7954184487a214dc05827f9643e0cf110acab",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "넥스트젠 ATP 파이널스 우승을 4게임 세트 대회이자 투어 타이틀이 아니라고 분명히 구분했고, 결승 날짜(2026년 12월 13일 일요일)와 점수가 ATP 기사와 일치합니다.",
+        "생년월일·출생지·키·최고 55위·그랜드슬램 표가 롤랑가로스 공식 페이지와 ATP 바이오에 모두 맞습니다.",
+        "투어 결승이 없다는 점을 타이틀 수 0이라는 공식 근거로 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm·whyNotable",
+          "reason": "마이애미·로마 8강은 ATP 바이오로만 확인했고 대회 공식 자료로 교차 확인하지 못했습니다.",
+          "fix": "가능하면 마이애미·로마 8강 ATP 기사나 대회 페이지 링크를 하나 더 다세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle 관전 기록표",
+          "reason": "일반 기록표라 이 선수만의 관전 포인트가 약합니다.",
+          "fix": "로마에서 무실세트로 8강에 오른 사례 등 공식 기록과 연결된 항목으로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory·recentForm",
+          "reason": "투어 결승이 없어 내용이 얇고, 마이애미 8강(2006년 이후 출생 첫 기록)·2024 마이애미 첫 승의 기록적 의미 같은 바이오 정보가 빠졌습니다.",
+          "fix": "ATP 바이오의 '2006년 이후 출생 선수 최초' 기록 두 가지를 근거와 함께 넣으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "fanAppeal",
+          "reason": "'알렉산더 츠베레프' 표기가 사이트의 다른 페이지('즈베레프')와 다릅니다.",
+          "fix": "'알렉산더 즈베레프'로 통일하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "fanAppeal",
+          "reason": "할머니 헌정 이야기 뒤 흐름 요약이 다소 반복적입니다.",
+          "fix": "마지막 문장을 2026 시즌 핵심 결과 요약으로 대체하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio",
+          "url": "https://www.atptour.com/en/players/martin-landaluce/l0il/bio",
+          "official": true,
+          "checkedAt": "2026-12-20T20:40:00+09:00",
+          "claims": [
+            "주니어 1위, 2022 58-8, 잔디 15연승, 윔블던 주니어 4강, US오픈 주니어 우승",
+            "알리칸테 챌린저 데뷔, 히혼 와일드카드 투어 데뷔",
+            "순위 흐름, 최고 55위 2026년 6월",
+            "2024 마이애미 무나르 승리, 2025 호주오픈 예선 통과",
+            "2026 마이애미 8강(예선), 로마 8강(럭키 루저, 클레이 0-8, 무실세트)",
+            "챌린저 올비아·오를레앙, 투어 결승 없음"
+          ]
+        },
+        {
+          "id": "rg-player",
+          "url": "https://www.rolandgarros.com/en-us/players/48028-m.landaluce",
+          "official": true,
+          "checkedAt": "2026-12-20T20:40:00+09:00",
+          "claims": [
+            "2006년 1월 8일 마드리드, 1.93m, 오른손",
+            "타이틀 0/0, 최고 55, 현재 71",
+            "그랜드슬램 단식 표"
+          ]
+        },
+        {
+          "id": "atp-nextgen-final",
+          "url": "https://www.atptour.com/en/news/landaluce-blanch-next-gen-atp-finals-2026-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-20T20:40:00+09:00",
+          "claims": [
+            "2026년 12월 13일 일요일 블랜치 상대 4-0 4-2 3-4(4) 4-2",
+            "전승, 알카라스 이후 두 번째 스페인 챔피언",
+            "즈베레프·메드베데프에게 세트 획득, 할머니 헌정"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/nicolas-jarry",
+      "contentHash": "ec7bd7bbc1548e4e61f1b5dae8f88f58752c284b589aabe35f5a82e2ce014849",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "지난 거부 사유였던 2018년 상파울루 결승(파비오 포니니에게 6-1, 1-6, 4-6 패, 첫 투어 결승)이 표·본문·FAQ·SEO에 모두 들어갔고, 점수와 '첫 결승', '다음 날 61위' 서술이 ATP 기사와 맞습니다. 경기일 2018년 3월 4일(일)도 대회 일정과 맞습니다.",
+        "단식 결승 7회(우승 3, 패배 4)의 상대·점수·날짜가 ATP 자료와 일치하고, 롤랑가로스 공식 페이지의 단식 3·복식 2 타이틀 수와 맞습니다.",
+        "그랜드슬램 단식·복식 대회별 최고 성적(복식 2018 롤랑가로스·US오픈 8강 포함)이 롤랑가로스 공식 표와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory 복식 결승 표",
+          "reason": "2019 미디어 가이드로 2018년까지 복식 준우승이 없음은 확인했지만, 2019~2026년에 복식 준우승 결승이 없는지는 이번 검토에서 공식 자료로 끝까지 확인하지 못했습니다(검색 한도 도달).",
+          "fix": "ATP 복식 활동 기록이나 최신 미디어 가이드로 2019년 이후 복식 결승 유무를 확인해 한 줄 근거를 다세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm·복식 결승 표",
+          "reason": "2026년 산티아고 1회전(프리즈미치전) 기사와 2018 키토 결승 상대·점수(기록·결과편)는 이번 검토에서 다시 열지 못했습니다.",
+          "fix": "재검토 때 두 자료를 다시 확인하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "관찰 항목이 다른 페이지와 비슷한 일반 목록입니다.",
+          "fix": "장신 서버라는 공식 정보(2.0m)와 연결한 관찰 항목 하나로 구체화하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "단식 결승 표 2019년 제네바",
+          "reason": "2019년 제네바 결승 점수가 빠져 있습니다(다른 결승은 모두 점수 기재).",
+          "fix": "ATP 결승 기사로 점수를 확인해 넣거나, 점수를 확인하지 못했다고 밝히세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "longBio",
+          "reason": "'결승 진출 4번'이 '결승 패배'를 뜻해 혼동되고, 본문 끝 '출처:' 나열은 독자용 문장으로 어색합니다.",
+          "fix": "'4번은 결승에서 졌습니다'로 바꾸고 출처 나열은 본문 링크로 대신하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2020년 이후 공백(출전 정지 등)과 2026년 흐름이 거의 없어 '지금 어떤 선수인가'에 대한 답이 짧습니다.",
+          "fix": "공식 자료로 확인되는 범위에서 2026년 출전 상황을 한두 문장 보태세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-sp2018",
+          "url": "https://www.atptour.com/en/news/fognini-jarry-sao-paulo-2018-final",
+          "official": true,
+          "checkedAt": "2026-12-20T20:40:00+09:00",
+          "claims": [
+            "2018 상파울루 결승 포니니 1-6 6-1 6-4 승(자리 패), 일요일",
+            "첫 투어 결승, 22세, 다음 월요일 61위"
+          ]
+        },
+        {
+          "id": "rg-player",
+          "url": "https://www.rolandgarros.com/en-us/players/32019-n.jarry",
+          "official": true,
+          "checkedAt": "2026-12-20T20:40:00+09:00",
+          "claims": [
+            "산티아고, 2.0m, 오른손",
+            "최고 단식 16, 복식 40, 단식 타이틀 3, 복식 2",
+            "그랜드슬램 단식·복식 연도별 표"
+          ]
+        },
+        {
+          "id": "atp-bio",
+          "url": "https://www.atptour.com/en/players/nicolas-jarry/j551/bio",
+          "official": true,
+          "checkedAt": "2026-12-20T20:40:00+09:00",
+          "claims": [
+            "최고 16위 2024년 5월, 곤살레스 이후 첫 마스터스 결승",
+            "2019 바스타드 무실세트",
+            "2019 제네바 매치포인트 2개 놓침",
+            "피욜 가족, 부모 배구, 주니어 최고 8위",
+            "2023 롤랑가로스·2025 윔블던 4회전"
+          ]
+        },
+        {
+          "id": "atp-media-guide-2019",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2019/2019-atp-media-guide-player-bios-e-to-k.pdf",
+          "official": true,
+          "checkedAt": "2026-12-20T20:40:00+09:00",
+          "claims": [
+            "2018년까지 단식 결승 1회(상파울루 준우승)",
+            "복식 첫 결승 2018 키토 우승, 준우승 없음",
+            "2018 연말 43위, 곤살레스 2009년 11위 이후 첫 톱50"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-20T20:30:08+09:00",
+  "postReviewEdits": []
+}
