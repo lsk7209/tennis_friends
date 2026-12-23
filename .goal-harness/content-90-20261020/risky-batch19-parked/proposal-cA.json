@@ -1,0 +1,328 @@
+{
+  "author": "Risky batch 19 WTA authors C1-C4 (executor)",
+  "items": [
+    {
+      "route": "/players/ashlyn-krueger",
+      "readerQuestion": "애슐린 크루거는 어떤 선수이고, 확인된 주요 기록과 2026년 시즌은 어땠나?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "ashlyn-krueger",
+          "field": "longBio",
+          "newValue": "애슐린 크루거는 미국의 WTA 선수다. 2004년 5월 7일 미주리주 스프링필드에서 태어났다. 2023년 오사카에서 첫 WTA 단식 우승을 했고, 2026년 윔블던 16강과 US오픈 여자 복식 준우승을 기록했다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "ashlyn-krueger",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "미국의 WTA 선수로, 2023 오사카 단식 우승과 2026 윔블던 16강, 2026 US오픈 여자 복식 준우승 기록을 가졌다.",
+            "whyNotable": "<p>애슐린 크루거(Ashlyn Krueger)는 미국의 WTA 선수다. <a href=\"https://www.wtatennis.com/players/329409/ashlyn-krueger\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2004년 5월 7일 미주리주 스프링필드에서 태어났고, 키는 1.85m, 오른손잡이다.</p><ul><li>2023년 오사카에서 커리어 첫 WTA 단식 우승. 한 세트도 내주지 않았다.</li><li>2026년 윔블던에서 예선 통과 후 커리어 첫 그랜드슬램 16강.</li><li>2026년 US오픈 여자 복식 준우승(몽고메리와 조), 첫 그랜드슬램 결승.</li></ul><p>2026년 12월 기준 WTA 공식 프로필은 단식 순위를 41위, 커리어 최고 순위를 29위(2025년 7월 14일)로 표기한다. 순위는 매주 바뀌므로 경기 전에 다시 확인하자.</p>",
+            "playStyle": "<p>WTA 공식 프로필이 확인해 주는 것은 오른손잡이, 키 1.85m라는 신체 정보다(<a href=\"https://www.wtatennis.com/players/329409/ashlyn-krueger\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>). 이 페이지는 구속이나 능력치 점수처럼 공식 근거가 없는 수치는 싣지 않는다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>첫 두세 번의 볼에서 누가 먼저 코트 안쪽으로 들어오는가?</li><li>세트를 먼저 내준 뒤 랠리 길이나 코스 선택이 달라지는가?</li><li>동호회 경기라면, 내가 이긴 포인트가 몇 번째 볼에서 끝났는지 기록해 보면 내 경기 흐름을 보는 데 도움이 된다.</li></ul><p>위 질문은 관전과 기록을 위한 편집부 제안이며, 선수의 기술을 분석한 결과가 아니다.</p>",
+            "growthStory": "<table><caption>애슐린 크루거 주요 기록(2026년 12월 WTA 공식 프로필 확인)</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">WTA 공식 프로필에 적힌 기록</th></tr></thead><tbody><tr><th scope=\"row\">2023년</th><td>오사카 우승(커리어 첫 WTA 단식 우승, 무실세트), 가이바 WTA 125 우승</td></tr><tr><th scope=\"row\">2024년</th><td>US오픈 3회전(류드밀라 삼소노바에게 패), 찰스턴 복식 우승(슬론 스티븐스와 조)</td></tr><tr><th scope=\"row\">2025년</th><td>7월 14일 커리어 최고 29위</td></tr><tr><th scope=\"row\">2026년</th><td>오사카 준우승(결승 카테리나 시니아코바에게 패), 오스틴 4강, 일클리 WTA 125 우승, 윔블던 예선 통과 후 첫 그랜드슬램 16강, US오픈 복식 준우승(몽고메리와 조)</td></tr></tbody></table><p>근거: <a href=\"https://www.wtatennis.com/players/329409/ashlyn-krueger\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>. 프로필 경력 요약에 나온 그랜드슬램 단식 기록은 2024 US오픈 3회전과 2026 윔블던 16강이다.</p>",
+            "signatureMatch": {
+              "title": "2023 오사카 우승",
+              "date": "2023",
+              "description": "WTA 공식 프로필에 따르면 크루거는 2023년 오사카에서 한 세트도 내주지 않고 커리어 첫 WTA 단식 우승을 했다.",
+              "sourceUrl": "https://www.wtatennis.com/players/329409/ashlyn-krueger"
+            },
+            "fanAppeal": "<p>단식과 복식을 함께 뛰며 두 종목 모두에서 그랜드슬램 기록을 쌓아 가는 미국 선수를 따라가고 싶은 팬에게 볼거리가 있다(편집부 정리).</p>",
+            "recentForm": "<p>2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/329409/ashlyn-krueger\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에 따르면 크루거는 2026년 오사카 준우승, 오스틴 4강, 일클리 WTA 125 우승, 윔블던 16강(예선 통과), US오픈 복식 준우승을 기록했다. 현재 단식 순위는 41위로 표기돼 있다.</p>",
+            "faq": [
+              {
+                "question": "애슐린 크루거의 그랜드슬램 최고 성적은?",
+                "answer": "WTA 공식 프로필 기준 단식은 2026년 윔블던 16강(예선 통과)입니다. 그 전 최고는 2024년 US오픈 3회전이었습니다. 복식에서는 2026년 US오픈 여자 복식 준우승이 있습니다."
+              },
+              {
+                "question": "WTA 단식 우승이 있나요?",
+                "answer": "2023년 오사카에서 첫 WTA 단식 우승을 했습니다. 이와 별도로 2023년 가이바, 2026년 일클리 WTA 125 우승이 있습니다(WTA 공식 프로필, 2026년 12월 확인)."
+              },
+              {
+                "question": "현재 순위는 몇 위인가요?",
+                "answer": "2026년 12월 기준 WTA 공식 프로필은 단식 41위, 커리어 최고 29위(2025년 7월 14일)로 표기합니다. 순위는 매주 바뀌므로 WTA 공식 프로필에서 최신 값을 확인하세요."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "ashlyn-krueger",
+          "field": "title",
+          "newValue": "애슐린 크루거 프로필 | 2023 오사카 우승, 2026 윔블던 16강"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "ashlyn-krueger",
+          "field": "description",
+          "newValue": "애슐린 크루거(Ashlyn Krueger) WTA 프로필. 2023 오사카 우승, 2024 US오픈 3회전, 2026 윔블던 16강, 2026 US오픈 여자 복식 준우승을 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "ashlyn-krueger",
+          "field": "aliases",
+          "newValue": [
+            "애슐린 크루거",
+            "크루거",
+            "애쉴린 크루거",
+            "Ashlyn Krueger",
+            "Krueger"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "ashlyn-krueger",
+          "field": "focus",
+          "newValue": "2023 오사카 첫 우승, 2026 윔블던 16강과 US오픈 복식 결승, 날짜를 밝힌 순위"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329409/ashlyn-krueger",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2004년 5월 7일 미주리주 스프링필드 출생, 1.85m, 오른손잡이",
+            "2023 오사카 첫 단식 우승, 무실세트",
+            "WTA 125 우승 2026 일클리, 2023 가이바",
+            "2024 US오픈 3회전(삼소노바에게 패)",
+            "2026 윔블던 예선 통과 첫 그랜드슬램 16강",
+            "2026 US오픈 복식 준우승(몽고메리)",
+            "2025년 7월 14일 커리어 최고 29위",
+            "2026 오사카 준우승(시니아코바), 오스틴 4강",
+            "2024 찰스턴 복식 우승(스티븐스)",
+            "현재 단식 41위"
+          ],
+          "limitations": "백핸드 종류 없음. 복식 파트너 몽고메리의 이름(로빈 몽고메리로 추정)은 성만 표기돼 성만 썼음. 순위는 2026-11-29 저장본 기준이라 12월 중순 값과 다를 수 있음."
+        }
+      ],
+      "removedClaims": [
+        "'미국 차세대 자원으로 꾸준히 거론', '운동 능력과 파워가 살아 있는 현대적 공격형' 등 출처 없는 평가",
+        "기존 signatureMatch·hexagonStats"
+      ],
+      "notes": "렌더: female.ts 'ashlyn-krueger'(정적 폴더·new-30 없음). plays Right-handed는 WTA와 일치. backhand 'Two-handed'는 WTA 미표기로 미확인(변경 안 함). player-search-seo.ts 스텁 필요. 순위 수치(41위)는 2026-11-29 저장본이라 통합 전 프로필 재확인 권장."
+    },
+    {
+      "route": "/players/alycia-parks",
+      "readerQuestion": "알리시아 파크스는 어떤 선수이고, 메이저 대회와 투어에서 어떤 공식 기록을 남겼나?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "alycia-parks",
+          "field": "longBio",
+          "newValue": "미국의 WTA 선수 알리시아 파크스. 2000년 12월 31일 애틀랜타 출생, 키 1.85m, 오른손잡이. 2023년 리옹 우승(WTA 프로필 경력 하이라이트), 메이저 최고 성적은 2024년 호주오픈 3회전."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "alycia-parks",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2023년 리옹에서 WTA 투어 단식 우승을 기록한 미국 선수로, 2024년 호주오픈 3회전이 메이저 최고 성적입니다.",
+            "whyNotable": "<p>알리시아 파크스(Alycia Parks)는 미국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/326007/alycia-parks\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2000년 12월 31일 미국 조지아주 애틀랜타에서 태어났고, 키는 1.85m, 오른손잡이입니다. 아버지 마이클 파크스에게 어릴 때부터 지도를 받았고, 7살에 테니스를 시작했다고 프로필은 적고 있습니다.</p><p>같은 프로필의 경력 하이라이트는 2023년 리옹 대회 우승을 WTA 단식 우승 1회로 기록합니다. 다만 같은 페이지의 통계 상자는 단식 타이틀을 0으로 표시해 두 표기가 맞지 않으니, 우승 횟수를 인용할 때는 프로필을 직접 확인하세요. 커리어 최고 단식 순위는 프로필에 40위로 나오며, 달성 날짜는 표기되어 있지 않습니다.</p><p>순위는 매주 바뀌므로 이 페이지에는 현재 순위를 적지 않았습니다. 최신 순위는 WTA 공식 프로필에서 확인하세요. 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "playStyle": "<p>WTA 공식 프로필은 파크스의 경기 방식을 따로 평가하지 않습니다. 프로필에서 확인되는 것은 키 1.85m의 오른손잡이라는 기본 정보뿐이어서, 이 페이지는 서브 속도나 능력치 같은 수치를 싣지 않았습니다. 2024년 호주오픈 데뷔 무대에 대한 <a href=\"https://www.wtatennis.com/news/3856980/my-heart-was-racing-parks-wows-the-crowd-in-australian-open-debut\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>처럼 공식 기사에서 경기 장면 묘사를 직접 읽어 보는 것을 권합니다.</p><h3>경기를 볼 때 확인할 질문(편집부 정리)</h3><ul><li>첫 서브가 들어간 포인트와 세컨드 서브 포인트에서 랠리 길이가 어떻게 달라지는가?</li><li>먼저 공격을 시작하는 공은 포핸드인가, 백핸드인가?</li><li>한 세트를 내준 뒤 2세트 첫 게임들에서 경기 방식을 바꾸는가?</li></ul><p>위 질문은 관전 기록을 위한 편집부 제안이며, 이 선수의 기술을 분석한 결과가 아닙니다.</p>",
+            "growthStory": "<p><a href=\"https://www.wtatennis.com/players/326007/alycia-parks\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에 따르면 파크스는 2017년 3월 미국 올랜도의 1만5천 달러 ITF 대회에서 프로 서킷에 데뷔했고, 2019년 고교 졸업 뒤 대학 장학금 제안을 거절하고 프로 테니스를 택했습니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"파크스 메이저 대회 최고 성적\" tabindex=\"0\"><table><caption>알리시아 파크스 메이저 대회 단식 최고 성적(WTA 공식 기록 페이지, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2024년(코코 고프에게 패)</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2025년, 2026년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2023년, 2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>2021년, 2023년, 2025년, 2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/326007/alycia-parks/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(메이저 대회별 연도 성적)</a>. 2024년 호주오픈 3회전 패배 상대(코코 고프)는 WTA 공식 프로필 경력 요약에 나옵니다.</p>",
+            "signatureMatch": {
+              "title": "2023년 리옹 대회 우승",
+              "date": "2023",
+              "description": "WTA 공식 프로필의 경력 하이라이트가 기록한 WTA 투어 단식 우승입니다. 같은 페이지 통계 상자는 타이틀을 0으로 표시하므로 프로필을 함께 확인하세요.",
+              "sourceUrl": "https://www.wtatennis.com/players/326007/alycia-parks"
+            },
+            "fanAppeal": "<p>2024년 호주오픈 3회전처럼 큰 무대에서 이름을 알린 경기가 있고, 2023년에는 WTA 투어 대회 우승도 기록했습니다. 메이저 대회 결과는 아래 표처럼 대회마다 편차가 있어, 한 경기 결과보다 시즌 전체 흐름을 보는 편이 좋습니다(편집부 정리).</p>",
+            "recentForm": "<p>2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/326007/alycia-parks/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록</a>에 따르면 파크스는 2026년 네 개 메이저 대회 본선에 모두 나갔습니다. 호주오픈·롤랑가로스·윔블던은 2회전, US오픈은 1회전에서 마쳤습니다. 공식 프로필에 은퇴나 휴식 발표는 없어 현역 선수로 표기했습니다.</p>",
+            "faq": [
+              {
+                "question": "알리시아 파크스의 메이저 대회 최고 성적은?",
+                "answer": "WTA 공식 기록 기준으로 2024년 호주오픈 3회전입니다. 롤랑가로스와 윔블던은 2회전, US오픈은 1회전이 최고 성적입니다(2026년 12월 확인)."
+              },
+              {
+                "question": "키와 주 사용 손은?",
+                "answer": "WTA 공식 프로필에 키 1.85m, 오른손잡이로 나옵니다. 백핸드 형태(한 손 또는 두 손)는 프로필에 적혀 있지 않습니다."
+              },
+              {
+                "question": "현재 순위는 몇 위인가요?",
+                "answer": "순위는 매주 바뀌므로 이 페이지에 적지 않았습니다. WTA 공식 프로필에서 최신 순위를 확인하세요. 커리어 최고 순위는 프로필에 40위로 나옵니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "alycia-parks",
+          "field": "title",
+          "newValue": "알리시아 파크스 프로필 | 2023 리옹 우승, 메이저 대회 기록"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "alycia-parks",
+          "field": "description",
+          "newValue": "알리시아 파크스(Alycia Parks) WTA 프로필. 출생·키·주 사용 손, 2023년 리옹 우승, 2024년 호주오픈 3회전 등 메이저 대회별 최고 성적을 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "alycia-parks",
+          "field": "aliases",
+          "newValue": [
+            "알리시아 파크스",
+            "파크스",
+            "Alycia Parks",
+            "Parks"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "alycia-parks",
+          "field": "focus",
+          "newValue": "WTA 공식 프로필 기준 기본 정보, 2023년 리옹 우승, 메이저 대회별 최고 성적과 2026년 출전 기록"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326007/alycia-parks",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2000년 12월 31일 애틀랜타 출생, 키 1.85m, 오른손잡이",
+            "아버지 마이클 파크스에게 어릴 때부터 지도, 7살에 테니스 시작",
+            "경력 하이라이트: 2023 리옹 우승(통계 상자는 0)",
+            "커리어 최고 순위 40위(날짜 없음)",
+            "2017년 3월 올랜도 1만5천 달러 ITF 대회 데뷔, 2019년 고교 졸업 뒤 장학금 제안 거절",
+            "2024 호주오픈 3회전 코코 고프에게 패"
+          ],
+          "limitations": "백핸드 형태 미표기. 커리어 최고 순위 날짜 없음. 타이틀 수 표기가 페이지 안에서 불일치(하이라이트 1, 통계 상자 0). 조회본 기준 현재 순위가 57위/59위로 달라 현재 순위는 쓰지 않음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326007/alycia-parks/record",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "메이저 대회별 연도 성적: 호주오픈 2024 3회전(R32), 2026 2회전; 롤랑가로스 2025·2026 2회전; 윔블던 2023·2026 2회전; US오픈 2021·2023·2025·2026 1회전"
+          ],
+          "limitations": "커리어 최고 순위와 날짜는 표시하지 않음. 페이지 뒷부분 일부는 읽지 못함."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/3856980/my-heart-was-racing-parks-wows-the-crowd-in-australian-open-debut",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "호주오픈 데뷔 관련 WTA 기사(읽기 권장 링크로만 사용)"
+          ],
+          "limitations": "이 기사의 내용은 본문에 인용하지 않았고 열어서 확인하지도 않음. 링크 안내용."
+        }
+      ],
+      "removedClaims": [
+        "'서비스 게임의 파괴력이 매우 눈에 띄는 유형', '강서브와 빠른 마무리' 등 출처 없는 스타일 평가",
+        "'2024 서브 지배 경기'(에이스·첫 볼 마무리 비중) — 특정 경기·수치 근거 없음",
+        "hexagonStats 능력치 점수 전체",
+        "근거 없는 '오른손 플레이어답게 코스 선택과 타점 조절이 분명' 서술"
+      ],
+      "notes": "렌더 경로: 정적 폴더 없음 → src/app/players/[slug]/page.tsx, female.ts의 'alycia-parks' 항목만 존재(new-30/scheduled-20에 없음, grep 확인). detailedProfile 전체 교체, hexagonStats 키는 의도적으로 제외. signatureMatch.description·faq.answer는 일반 텍스트. birth date/height/plays는 female.ts에 저장 필드가 없거나(생년월일·키) 'Right-handed'로 WTA 프로필과 일치. backhand는 'Two-handed'로 저장돼 있으나 WTA 프로필에 백핸드 형태가 표기되지 않아 공식 출처로 확인하지 못했음 — 변경하지 않았으니 통합 전 다른 공식 출처(그랜드슬램 선수 프로필) 확인 권장. careerStatus는 2026년 출전 기록이 있고 은퇴 발표가 없어 설정하지 않음. player-search-seo.ts에 이 slug 항목이 없을 수 있음(grep 결과 없음) — 통합 담당자가 스텁 생성. 시간 제한(8분)으로 renderer 재확인과 기사 본문 대조는 생략함."
+    },
+    {
+      "route": "/players/clara-burel",
+      "readerQuestion": "클라라 뷔렐은 어떤 경력을 거친 선수이고, 메이저 대회와 투어에서 어떤 공식 기록을 남겼나?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "clara-burel",
+          "field": "longBio",
+          "newValue": "프랑스의 WTA 선수 클라라 뷔렐. 2001년 3월 24일 렌 출생, 키 1.76m, 오른손잡이. 2018년 주니어 세계 1위, 2024년 6월 커리어 최고 42위, 메이저 최고 성적은 3회전."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "clara-burel",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2018년 주니어 세계 1위에 올랐던 프랑스 선수로, 2024년 6월 커리어 최고 단식 42위를 기록했습니다.",
+            "whyNotable": "<p>클라라 뷔렐(Clara Burel)은 프랑스의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/325320/clara-burel\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2001년 3월 24일 프랑스 렌에서 태어났고, 키는 1.76m, 오른손잡이입니다. 6살에 테니스를 시작했고, 좋아하는 코트는 하드코트, 좋아하는 샷은 포핸드라고 프로필에 적혀 있습니다.</p><p>주니어 시절 기록이 뚜렷합니다. 같은 프로필에 따르면 2018년 호주오픈과 US오픈 주니어 결승에 올랐고, 2018년 부에노스아이레스 유스올림픽에서 은메달을 땄으며, 2018년 10월 29일 주니어 세계 1위가 됐습니다.</p><p>성인 무대에서는 2024년 6월 커리어 최고 단식 42위에 올랐습니다(WTA 프로필 경력 요약). 순위는 매주 바뀌므로 현재 순위는 WTA 공식 프로필에서 확인하세요. 외부 출처 링크는 새 창에서 열립니다.</p>",
+            "playStyle": "<p>WTA 공식 프로필은 뷔렐의 경기 방식을 따로 평가하지 않고, 본인이 꼽은 좋아하는 샷이 포핸드, 좋아하는 코트가 하드코트라는 점만 적고 있습니다. 이 페이지는 그 이상의 스타일 평가나 능력치 점수를 싣지 않았습니다.</p><h3>경기를 볼 때 확인할 질문(편집부 정리)</h3><ul><li>첫 서브가 들어간 포인트와 세컨드 서브 포인트에서 랠리 길이가 어떻게 달라지는가?</li><li>먼저 공격을 시작하는 공은 포핸드인가, 백핸드인가?</li><li>한 세트를 내준 뒤 2세트 첫 게임들에서 경기 방식을 바꾸는가?</li></ul><p>위 질문은 관전 기록을 위한 편집부 제안이며, 이 선수의 기술을 분석한 결과가 아닙니다.</p>",
+            "growthStory": "<p><a href=\"https://www.wtatennis.com/players/325320/clara-burel\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에 따르면 뷔렐은 2019년 5월 손목 수술을 받았습니다. 2020년 롤랑가로스에서는 와일드카드로 3회전에 올랐습니다. 프로필은 WTA 125 단식 우승 세 번(2023년 앙제, 2026년 발렌시아, 2026년 리스본)을 기록하고 있으며, WTA 투어 단식 타이틀은 0으로 표시합니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"뷔렐 메이저 대회 최고 성적\" tabindex=\"0\"><table><caption>클라라 뷔렐 메이저 대회 단식 최고 성적(WTA 공식 기록 페이지, 2026년 12월 17일 갱신본)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2024년(오세안 도댕에게 패)</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2020년(와일드카드)</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2021년, 2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2022년, 2023년(두 번 모두 아리나 사발렌카에게 패)</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/325320/clara-burel/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(메이저 대회별 연도 성적)</a>, 패배 상대는 WTA 공식 프로필 경력 요약.</p>",
+            "signatureMatch": {
+              "title": "2024년 호주오픈 3회전 진출",
+              "date": "2024",
+              "description": "WTA 공식 기록에 나오는 호주오픈 최고 성적입니다. 3회전에서 같은 프랑스의 오세안 도댕에게 졌습니다.",
+              "sourceUrl": "https://www.wtatennis.com/players/325320/clara-burel/record"
+            },
+            "fanAppeal": "<p>주니어 세계 1위와 유스올림픽 은메달을 거쳐 성인 무대로 올라온 과정, 손목 수술 뒤의 복귀, 2026년 WTA 125 대회 두 차례 우승까지 경력의 굴곡을 공식 기록으로 따라갈 수 있는 선수입니다(편집부 정리).</p>",
+            "recentForm": "<p>2026년 12월 확인한 <a href=\"https://www.wtatennis.com/players/325320/clara-burel\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 2026년 발렌시아와 리스본 WTA 125 대회 우승을 기록합니다. <a href=\"https://www.wtatennis.com/players/325320/clara-burel/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록</a>에서 2026년 메이저 본선 출전은 롤랑가로스 1회전 한 번입니다. 공식 프로필에 은퇴나 휴식 발표는 없어 현역 선수로 표기했습니다.</p>",
+            "faq": [
+              {
+                "question": "클라라 뷔렐의 메이저 대회 최고 성적은?",
+                "answer": "WTA 공식 기록 기준 호주오픈 3회전(2024), 롤랑가로스 3회전(2020), 윔블던 2회전(2021, 2024), US오픈 3회전(2022, 2023)입니다."
+              },
+              {
+                "question": "주니어 시절 기록은?",
+                "answer": "WTA 공식 프로필에 따르면 2018년 호주오픈과 US오픈 주니어 결승에 올랐고, 2018년 유스올림픽 은메달을 땄으며, 2018년 10월 29일 주니어 세계 1위가 됐습니다."
+              },
+              {
+                "question": "커리어 최고 순위는?",
+                "answer": "WTA 공식 프로필 경력 요약에 따르면 2024년 6월 단식 42위입니다. 현재 순위는 매주 바뀌므로 공식 프로필에서 확인하세요."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "clara-burel",
+          "field": "title",
+          "newValue": "클라라 뷔렐 프로필 | 주니어 세계 1위 출신, 메이저 대회 기록"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "clara-burel",
+          "field": "description",
+          "newValue": "클라라 뷔렐(Clara Burel) WTA 프로필. 2018년 주니어 세계 1위, 2024년 6월 커리어 최고 42위, 메이저 대회별 최고 성적과 WTA 125 우승을 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "clara-burel",
+          "field": "aliases",
+          "newValue": [
+            "클라라 뷔렐",
+            "뷔렐",
+            "클라라 부렐",
+            "Clara Burel",
+            "Burel"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "clara-burel",
+          "field": "focus",
+          "newValue": "WTA 공식 프로필 기준 기본 정보, 주니어 경력, 메이저 대회별 최고 성적과 2026년 WTA 125 우승"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/325320/clara-burel",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "2001년 3월 24일 렌 출생, 키 1.76m, 오른손잡이",
+            "6살에 시작, 좋아하는 코트 하드, 좋아하는 샷 포핸드",
+            "2018 호주오픈·US오픈 주니어 결승, 2018 유스올림픽 은메달, 2018년 10월 29일 주니어 세계 1위",
+            "2019년 5월 손목 수술",
+            "2024년 6월 커리어 최고 42위",
+            "WTA 125 우승: 2023 앙제, 2026 발렌시아, 2026 리스본; WTA 단식 타이틀 0",
+            "2024 호주오픈 3회전 도댕에게 패, 2022·2023 US오픈 3회전 사발렌카에게 패, 2020 롤랑가로스 와일드카드 3회전"
+          ],
+          "limitations": "백핸드 형태 미표기. ITF 타이틀 수가 페이지 안에서 불일치해 쓰지 않음. 조회본마다 현재 순위(152위/124위)가 달라 현재 순위는 쓰지 않음."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/325320/clara-burel/record",
+          "checkedAt": "2026-12-17",
+          "claims": [
+            "메이저 대회별 연도 성적(호주오픈 2024 R32, 롤랑가로스 2020 R32·2026 R128, 윔블던 2021·2024 R64, US오픈 2022·2023 R32)"
+          ],
+          "limitations": "커리어 최고 순위 날짜 미표기. 페이지 뒷부분 일부 미확인."
+        }
+      ],
+      "removedClaims": [
+        "highlight-box의 '작지만 매운 프랑스 차세대 기수' 등 출처 없는 수식어",
+        "'영리한 플레이로 성인 무대에서도 두각' 등 근거 없는 평가",
+        "기존 whyNotable의 이모지·highlight-box 마크업과 근거 없는 서술 전체",
+        "hexagonStats(있었다면) 및 능력치 점수"
+      ],
+      "notes": "렌더 경로: 정적 폴더 없음 → src/app/players/[slug]/page.tsx, female.ts의 'clara-burel' 항목만 존재(new-30/scheduled-20에 없음, grep 확인). detailedProfile 전체 교체, hexagonStats 키는 의도적으로 제외. signatureMatch.description·faq.answer는 일반 텍스트. birth date/height/plays는 female.ts에 저장 필드가 없거나(생년월일·키) 'Right-handed'로 WTA 프로필과 일치. backhand는 'Two-handed'로 저장돼 있으나 WTA 프로필에 백핸드 형태가 표기되지 않아 공식 출처로 확인하지 못했음 — 변경하지 않았으니 통합 전 다른 공식 출처(그랜드슬램 선수 프로필) 확인 권장. careerStatus는 2026년 출전 기록이 있고 은퇴 발표가 없어 설정하지 않음. player-search-seo.ts에 이 slug 항목이 없을 수 있음(grep 결과 없음) — 통합 담당자가 스텁 생성. 시간 제한(8분)으로 renderer 재확인과 기사 본문 대조는 생략함. female.ts의 clara-burel 항목에는 image 필드가 없음(변경 안 함)."
+    }
+  ]
+}

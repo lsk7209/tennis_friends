@@ -1,0 +1,285 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-17T21:56:55+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/clara-tauson, /players/diana-shnaider, /players/ashlyn-krueger, /players/alycia-parks, /players/clara-burel (female.ts 항목 + player-search-seo.ts 항목, 정적 폴더 없음 확인, 본문 내부 링크 없음)",
+  "sourceAccess": "WebFetch로 직접 읽음: WTA 선수 프로필 5개와 /record 페이지 5개(타우손·슈나이데르·크루거·파크스·뷔렐), WTA 기사 4513532(슈나이데르 롤랑가로스 8강). 일부는 WTA 저장본(2026-10-23~12-16). 파크스 호주오픈 데뷔 WTA 기사(3856980)는 열리지 않음. 백핸드 종류는 어느 WTA 프로필에도 없어 확인 불가.",
+  "items": [
+    {
+      "route": "/players/ashlyn-krueger",
+      "contentHash": "f7b3d1250a99f0c1640bb78d271bf463abfbb775c6d9a033c14274217dd18099",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2023 오사카 무실세트 첫 우승, 2026 윔블던 예선 통과 16강, 2026 US오픈 복식 준우승, 2025년 7월 14일 최고 29위가 WTA 공식 프로필과 일치한다.",
+        "WTA 기록 페이지의 2026 윔블던 R16(코스튜크에게 패)과 2024 US오픈 R32(삼소노바에게 패)도 서술과 맞는다.",
+        "단식·복식 기록을 연도 표로 정리해 읽기 쉽다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand)",
+          "reason": "저장된 backhand 'Two-handed'가 투핸드로 표시되지만 크루거의 WTA 공식 프로필에 백핸드 종류가 없어 공식 확인 불가.",
+          "fix": "공식 출처(그랜드슬램 선수 프로필 등)로 확인하거나, 확인 전까지 백핸드 표시를 미확인으로 처리."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "whyNotable·recentForm·FAQ '현재 순위'",
+          "reason": "41위는 2026-11-29 저장본 값인데 '2026년 12월 기준'으로 표기됨.",
+          "fix": "'2026년 11월 29일 확인 기준 41위'로 날짜를 맞추거나 12월 값으로 갱신."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory 근거",
+          "reason": "WTA 공식 기록 페이지를 출처로 쓰지 않아 메이저 대회별 성적 확인 경로가 없음.",
+          "fix": "/players/329409/ashlyn-krueger/record를 근거로 추가."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "growthStory",
+          "reason": "호주오픈(2026 2회전)·롤랑가로스(2025 2회전) 최고 성적이 없음.",
+          "fix": "메이저 대회별 최고 성적 한 줄 추가."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "공통 관전 질문 외 선수 고유 내용이 적음.",
+          "fix": "공식 기사 기반의 경기 장면을 한두 문장 보강."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle 관전 질문",
+          "reason": "다른 선수 페이지와 같은 문구 반복.",
+          "fix": "선수 기록과 연결해 문구 조정."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-krueger",
+          "url": "https://www.wtatennis.com/players/329409/ashlyn-krueger",
+          "official": true,
+          "checkedAt": "2026-12-17T21:56:55+09:00",
+          "claims": [
+            "출생 2004-05-07 스프링필드, 1.85m, 오른손",
+            "2023 오사카 무실세트 첫 우승, 가이바 2023·일클리 2026 WTA 125",
+            "2026 윔블던 예선 통과 첫 R16, 2024 US오픈 3회전",
+            "2026 US오픈 복식 준우승(몽고메리)",
+            "최고 29위(2025-07-14), 현재 41위(2026-11-29 저장본)",
+            "2026 오사카 준우승(시니아코바), 오스틴 4강, 2024 찰스턴 복식 우승"
+          ]
+        },
+        {
+          "id": "wta-krueger-record",
+          "url": "https://www.wtatennis.com/players/329409/ashlyn-krueger/record",
+          "official": true,
+          "checkedAt": "2026-12-17T21:56:55+09:00",
+          "claims": [
+            "2026 윔블던 R16(코스튜크), 2024 US오픈 R32(삼소노바)",
+            "호주오픈 최고 R64(2026), 롤랑가로스 최고 R64(2025)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/alycia-parks",
+      "contentHash": "b7ad76b17aaa9f9398797256cfe37306a25f428e29c3c42e96627d7290194b83",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "메이저 대회별 최고 성적 표(호주오픈 3회전 2024, 롤랑가로스·윔블던 2회전, US오픈 1회전)가 WTA 공식 기록 페이지와 일치한다.",
+        "출생·키·주 사용 손, 아버지 지도, 7살 시작, 2017년 올랜도 ITF 데뷔가 WTA 프로필과 일치한다.",
+        "프로필 안의 타이틀 수 불일치를 숨기지 않고 독자에게 알렸다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand)",
+          "reason": "저장된 backhand 'Two-handed'가 투핸드로 표시되지만 파크스의 WTA 공식 프로필에 백핸드 종류가 없어 공식 확인 불가.",
+          "fix": "공식 출처(그랜드슬램 선수 프로필 등)로 확인하거나, 확인 전까지 백핸드 표시를 미확인으로 처리."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "playStyle 'WTA 기사' 링크",
+          "reason": "'2024년 호주오픈 데뷔 무대'라는 기사 설명을 작성자도 검토자도 열어 확인하지 못함(검토자 WebFetch 실패).",
+          "fix": "기사를 열어 연도·내용을 확인하거나 링크와 설명을 삭제."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "열어 보지 않은 기사를 근거 링크로 사용.",
+          "fix": "확인한 출처만 링크."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable·growthStory",
+          "reason": "WTA 프로필 하이라이트와 기록 페이지가 보여 주는 WTA 125 단식 우승 5회(2022 앙제·안도라, 2024 앙제·가이바·바르샤바)가 빠짐.",
+          "fix": "WTA 125 우승 목록을 한 줄 추가."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "WTA 프로필 사진 옆 'Inactive' 표시가 있다는 점을 알리지 않고 현역으로만 적음.",
+          "fix": "프로필에 Inactive 표시가 있으나 2026년 출전 기록이 있다는 점을 함께 적기."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026 시즌 투어 성적(메이저 외)이 없음.",
+          "fix": "프로필 2026 요약을 한두 줄 보강."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "longBio",
+          "reason": "'알리시아 파크스. ...출생, 키 1.85m, 오른손잡이.'처럼 명사 나열식 문장.",
+          "fix": "완결된 문장으로 다듬기."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-parks",
+          "url": "https://www.wtatennis.com/players/326007/alycia-parks",
+          "official": true,
+          "checkedAt": "2026-12-17T21:56:55+09:00",
+          "claims": [
+            "출생 2000-12-31 애틀랜타, 1.85m, 오른손",
+            "아버지 마이클 파크스 지도, 7살 시작, 2017년 3월 올랜도 ITF 데뷔",
+            "2023 리옹 우승, 최고 40위(날짜 없음), 통계 상자 0",
+            "2024 호주오픈 3회전 고프에게 패"
+          ]
+        },
+        {
+          "id": "wta-parks-record",
+          "url": "https://www.wtatennis.com/players/326007/alycia-parks/record",
+          "official": true,
+          "checkedAt": "2026-12-17T21:56:55+09:00",
+          "claims": [
+            "호주오픈 R32 2024, 롤랑가로스 R64 2025·2026, 윔블던 R64 2023·2026, US오픈 R128 2021·2023·2025·2026",
+            "WTA 125 우승 5회"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/clara-burel",
+      "contentHash": "e281183038954a6dc2a3063ad563c861311d03275ba256030bdf34d19246f1c1",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "메이저 대회별 최고 성적과 패배 상대(호주오픈 2024 도댕, US오픈 2022·2023 사발렌카, 롤랑가로스 2020 3회전, 윔블던 2021·2024 2회전)가 WTA 공식 기록과 일치한다.",
+        "주니어 결승 2회, 유스올림픽 은메달, 2018년 10월 29일 주니어 1위, 2019년 5월 손목 수술, 2024년 6월 최고 42위, WTA 125 우승 3회가 WTA 프로필과 일치한다.",
+        "현재 순위를 적지 않고 확인 경로를 안내해 낡은 수치를 피했다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand)",
+          "reason": "저장된 backhand 'Two-handed'가 투핸드로 표시되지만 뷔렐의 WTA 공식 프로필에 백핸드 종류가 없어 공식 확인 불가.",
+          "fix": "공식 출처(그랜드슬램 선수 프로필 등)로 확인하거나, 확인 전까지 백핸드 표시를 미확인으로 처리."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory 표 caption",
+          "reason": "'WTA 공식 기록 페이지, 2026년 12월 17일 갱신본'이라는 갱신 날짜를 페이지에서 확인할 수 없음.",
+          "fix": "'2026년 12월 확인'처럼 확인 날짜로 표기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026년 현재 위치(커리어 최고 42위 대비 현재 150위권)를 알려 주지 않아 '지금 어떤가'에 대한 답이 약함.",
+          "fix": "날짜를 밝힌 현재 순위 또는 범위를 한 줄 추가."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "공통 관전 질문 외 선수 고유 내용이 적음.",
+          "fix": "공식 기사 기반 경기 장면을 보강."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "longBio",
+          "reason": "명사 나열식 문장.",
+          "fix": "완결된 문장으로 다듬기."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-burel",
+          "url": "https://www.wtatennis.com/players/325320/clara-burel",
+          "official": true,
+          "checkedAt": "2026-12-17T21:56:55+09:00",
+          "claims": [
+            "출생 2001-03-24 렌, 1.76m, 오른손, 6살 시작, 하드·포핸드",
+            "2018 호주오픈·US오픈 주니어 결승, 유스올림픽 은메달, 2018-10-29 주니어 1위",
+            "2019년 5월 손목 수술",
+            "최고 42위(2024년 6월)",
+            "WTA 125 우승 앙제 2023, 발렌시아·리스본 2026, 투어 타이틀 0"
+          ]
+        },
+        {
+          "id": "wta-burel-record",
+          "url": "https://www.wtatennis.com/players/325320/clara-burel/record",
+          "official": true,
+          "checkedAt": "2026-12-17T21:56:55+09:00",
+          "claims": [
+            "호주오픈 R32 2024(도댕), 롤랑가로스 R32 2020, 윔블던 R64 2021·2024, US오픈 R32 2022·2023(사발렌카)",
+            "2026 메이저는 롤랑가로스 R128만"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "Reviewer wrote reviewedAt 2026-12-17T22:05:00+09:00; set to the time the review actually finished, and every source checkedAt aligned to it, by the integrator. Failed routes removed from this file (kept in review-cA-r1.json); their pages were reverted.",
+  "checkedAt": "2026-12-17T21:56:55+09:00",
+  "postReviewEdits": []
+}

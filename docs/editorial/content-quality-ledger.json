@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:49:45.495Z",
+  "updatedAt": "2026-12-17T12:57:34.891Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -82363,9 +82363,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 19 WTA authors C1-C4 (executor)",
+      "readerQuestion": "알리시아 파크스는 어떤 선수이고, 메이저 대회와 투어에서 어떤 공식 기록을 남겼나?",
       "differentiation": null,
       "before": {
         "contentHash": "f6741d15d07ad8cefde67f919eeab3610ff7e38a3a1bf9bb108dd3deef5e1905",
@@ -82376,18 +82376,49 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "9e9e091fdb95841de580f18f170356617a05fd32c1d3f1142cc039c163ce7fa6",
-        "scores": {},
-        "score": null,
+        "contentHash": "b7ad76b17aaa9f9398797256cfe37306a25f428e29c3c42e96627d7290194b83",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326007/alycia-parks",
+          "checkedAt": "2026-12-17T21:56:55+09:00",
+          "claims": [
+            "출생 2000-12-31 애틀랜타, 1.85m, 오른손",
+            "아버지 마이클 파크스 지도, 7살 시작, 2017년 3월 올랜도 ITF 데뷔",
+            "2023 리옹 우승, 최고 40위(날짜 없음), 통계 상자 0",
+            "2024 호주오픈 3회전 고프에게 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326007/alycia-parks/record",
+          "checkedAt": "2026-12-17T21:56:55+09:00",
+          "claims": [
+            "호주오픈 R32 2024, 롤랑가로스 R64 2025·2026, 윔블던 R64 2023·2026, US오픈 R128 2021·2023·2025·2026",
+            "WTA 125 우승 5회"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:56:55+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cA-editorial-review.json",
+        "contentHash": "b7ad76b17aaa9f9398797256cfe37306a25f428e29c3c42e96627d7290194b83"
       },
       "checks": [],
       "deployment": {
@@ -82401,7 +82432,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -83750,9 +83781,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 19 WTA authors C1-C4 (executor)",
+      "readerQuestion": "애슐린 크루거는 어떤 선수이고, 확인된 주요 기록과 2026년 시즌은 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "fadd7d6354d0158a839b64f25d0bf931c08a6713faa7afc4cb414c8b0abef2ff",
@@ -83763,18 +83794,51 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "8028ad92eeeb07388b84d4814986bcb80629853b708590fbe5ed9d3e7818724a",
-        "scores": {},
-        "score": null,
+        "contentHash": "f7b3d1250a99f0c1640bb78d271bf463abfbb775c6d9a033c14274217dd18099",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329409/ashlyn-krueger",
+          "checkedAt": "2026-12-17T21:56:55+09:00",
+          "claims": [
+            "출생 2004-05-07 스프링필드, 1.85m, 오른손",
+            "2023 오사카 무실세트 첫 우승, 가이바 2023·일클리 2026 WTA 125",
+            "2026 윔블던 예선 통과 첫 R16, 2024 US오픈 3회전",
+            "2026 US오픈 복식 준우승(몽고메리)",
+            "최고 29위(2025-07-14), 현재 41위(2026-11-29 저장본)",
+            "2026 오사카 준우승(시니아코바), 오스틴 4강, 2024 찰스턴 복식 우승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329409/ashlyn-krueger/record",
+          "checkedAt": "2026-12-17T21:56:55+09:00",
+          "claims": [
+            "2026 윔블던 R16(코스튜크), 2024 US오픈 R32(삼소노바)",
+            "호주오픈 최고 R64(2026), 롤랑가로스 최고 R64(2025)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:56:55+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cA-editorial-review.json",
+        "contentHash": "f7b3d1250a99f0c1640bb78d271bf463abfbb775c6d9a033c14274217dd18099"
       },
       "checks": [],
       "deployment": {
@@ -83788,7 +83852,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85365,9 +85429,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 19 WTA authors C1-C4 (executor)",
+      "readerQuestion": "클라라 뷔렐은 어떤 경력을 거친 선수이고, 메이저 대회와 투어에서 어떤 공식 기록을 남겼나?",
       "differentiation": null,
       "before": {
         "contentHash": "3aa69bb49070fdbfac8ec2962c6a3a397105df9df4c26e89f9768e9223d1ce9c",
@@ -85378,18 +85442,50 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "197c4be446885cb33c34abb88c84434300456cc2d34d4a0cfb47ca83919e4e32",
-        "scores": {},
-        "score": null,
+        "contentHash": "e281183038954a6dc2a3063ad563c861311d03275ba256030bdf34d19246f1c1",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/325320/clara-burel",
+          "checkedAt": "2026-12-17T21:56:55+09:00",
+          "claims": [
+            "출생 2001-03-24 렌, 1.76m, 오른손, 6살 시작, 하드·포핸드",
+            "2018 호주오픈·US오픈 주니어 결승, 유스올림픽 은메달, 2018-10-29 주니어 1위",
+            "2019년 5월 손목 수술",
+            "최고 42위(2024년 6월)",
+            "WTA 125 우승 앙제 2023, 발렌시아·리스본 2026, 투어 타이틀 0"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/325320/clara-burel/record",
+          "checkedAt": "2026-12-17T21:56:55+09:00",
+          "claims": [
+            "호주오픈 R32 2024(도댕), 롤랑가로스 R32 2020, 윔블던 R64 2021·2024, US오픈 R32 2022·2023(사발렌카)",
+            "2026 메이저는 롤랑가로스 R128만"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:56:55+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cA-editorial-review.json",
+        "contentHash": "e281183038954a6dc2a3063ad563c861311d03275ba256030bdf34d19246f1c1"
       },
       "checks": [],
       "deployment": {
@@ -85403,7 +85499,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86402,9 +86498,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 19 WTA authors C1-C4 (executor)",
+      "readerQuestion": "디안 파리는 어떤 선수이고, 원핸드 백핸드와 최근 성적은 어떤가?",
       "differentiation": null,
       "before": {
         "contentHash": "5e47a285a8670279e6a77310172d9687bcfb02df2411a594569e1288c845e3e0",
@@ -86415,18 +86511,49 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "d9415333d95a000b1e509246465098d66b8dafbeb5b78e496b70a2fe3207325b",
-        "scores": {},
-        "score": null,
+        "contentHash": "f6fb63e0eb65d8e1df48a404c76e87c41898782cb6860f0fcc5ac9ad0935fcf1",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/327077/name",
+          "checkedAt": "2026-12-17T21:56:05+09:00",
+          "claims": [
+            "출생·오른손·키",
+            "몬테레이 우승(메르텐스)",
+            "최고 30위 2026-09-14, 현재 34위",
+            "메이저 최고 성적",
+            "데뷔·코치·로잔 복식(본다르)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4025815/parry",
+          "checkedAt": "2026-12-17T21:56:05+09:00",
+          "claims": [
+            "2024-05-22, 12세 원핸드 전환 권유, 에넹·모레스모·페더러"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cB-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:56:05+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cB-editorial-review.json",
+        "contentHash": "f6fb63e0eb65d8e1df48a404c76e87c41898782cb6860f0fcc5ac9ad0935fcf1"
       },
       "checks": [],
       "deployment": {
@@ -86440,7 +86567,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -87857,9 +87984,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 19 WTA authors C1-C4 (executor)",
+      "readerQuestion": "에리카 안드레예바는 누구이고 미라 안드레예바와 어떤 관계이며, 공식 기록은 무엇인가?",
       "differentiation": null,
       "before": {
         "contentHash": "d8f4009dd99b129db367eab1435e7d5d7f125e5e827a67704442bf9a52702ee5",
@@ -87870,18 +87997,42 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "7ec1d05bb25e765d3a9e9c61e25160be00673fb2c9a6dc66d8c4384dde95bf41",
-        "scores": {},
-        "score": null,
+        "contentHash": "d2e8bfce1f6a455886c627e27b93cfca381d962c7ffc0ca2f86de48b53560adf",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/330151/erika-andreeva",
+          "checkedAt": "2026-12-17T21:56:05+09:00",
+          "claims": [
+            "크라스노야르스크·모스크바·미라",
+            "2021 RG 주니어 준우승",
+            "2022 USO·2023 RG 1회전",
+            "2023 WTA 125 결승 2회",
+            "ITF 3/1",
+            "톱200 2022-05-16",
+            "연도별 최고 99위(2024)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cB-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:56:05+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cB-editorial-review.json",
+        "contentHash": "d2e8bfce1f6a455886c627e27b93cfca381d962c7ffc0ca2f86de48b53560adf"
       },
       "checks": [],
       "deployment": {
@@ -87895,7 +88046,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -87961,9 +88112,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 19 WTA authors C1-C4 (executor)",
+      "readerQuestion": "에바 리스는 어떤 선수이고 그랜드슬램과 투어에서 어떤 기록을 냈나?",
       "differentiation": null,
       "before": {
         "contentHash": "d112ad854612249caa528915edaa7254d6b40c66fd32cff43472d551c4a2cb98",
@@ -87974,18 +88125,40 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "5c4f95aa9324b4bdadb300ef88671feea4d4d7419e71c3f6123ab0c563390b0d",
-        "scores": {},
-        "score": null,
+        "contentHash": "541f59cba30fb4b84307c03b67dea8ea0271a677d7b0f73b37dc66a7ae73100e",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/325826/eva-lys",
+          "checkedAt": "2026-12-17T21:56:05+09:00",
+          "claims": [
+            "출생·이주·키·오른손·코치",
+            "2025 AO 4R(LL)·베이징 8강·리바키나 승리",
+            "최고 39위(2026-01)·연말 40/177위",
+            "연도별 이력·강점",
+            "Inactive·부상 복귀 영상 제목"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cB-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T21:56:05+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch19-cB-editorial-review.json",
+        "contentHash": "541f59cba30fb4b84307c03b67dea8ea0271a677d7b0f73b37dc66a7ae73100e"
       },
       "checks": [],
       "deployment": {
@@ -87999,7 +88172,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
