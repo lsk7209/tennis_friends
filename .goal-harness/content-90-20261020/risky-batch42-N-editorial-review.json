@@ -1,0 +1,427 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-23T22:16:04+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "batch 42 group N (failed route re-reviewed after fix in review-R2.json)",
+  "sourceAccess": "Re-read with WebFetch: rolandgarros.com player pages (Dimitrov 19689, Monfils 9525); ATP Dimitrov bio; ATP articles on Cincinnati 2017, Finals 2017, Paris 2023, Miami 2024 finals, Indian Wells 2026 (Atmane), Wimbledon 2026 feature, Berrettini 3R and Fery 4R; ATP Monfils tribute, Paris farewell ceremony, US Open 2026 farewell, Monte-Carlo 2026 reaction, Nadal Monte-Carlo 2016; usopen.org Tien-Monfils preview and Thursday 3 Sep results; montecarlotennismasters.com final report; rolexparismasters.com 40-years article. ATP news searches for Dimitrov and Monfils doubles finals found no Masters 1000/Slam/Finals/Olympic doubles final (both 0 doubles titles on RG pages). Not re-opened: wimbledon.com Mensik article (accepted from first review; content now only uses the surname).",
+  "items": [
+    {
+      "route": "/players/felix-auger-aliassime",
+      "contentHash": "9cfc71c8f77e382ee4c9c336cbb7dcaf6c47210cc11a44a39c049480b58b2b2d",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "마스터스 1000 결승 2회(2024 마드리드 루블료프전 6-4, 5-7, 5-7, 2025 파리 시너전 4-6, 6-7(4))의 상대·스코어·날짜가 ATP 결승 기사와 정확히 일치합니다.",
+        "그랜드슬램 단식 최고 성적(호주오픈 8강 2022, 롤랑가로스 8강 2026, 윔블던 8강 2021·2026, US오픈 4강 2021·2025)과 복식 표(호주오픈 1회전 2021)가 롤랑가로스 공식 선수 페이지 표와 모두 맞습니다.",
+        "커리어 최고 4위(2026년 6월)는 ATP 바이오로, 단식 9개·복식 1개 타이틀은 롤랑가로스 페이지와 ATP 몽펠리에 기사('ninth tour-level title')로 교차 확인됩니다.",
+        "모든 날짜(2024-05-05, 2025-11-02, 2026-02-08)가 실제 경기일(일요일)과 일치하고, 표에 caption과 scope가 있어 접근성이 좋습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "fanAppeal",
+          "reason": "'아버지의 고향 토고'라는 표현은 검토자가 연 ATP 바이오에서 확인되지 않았습니다(바이오는 토고 어린이 지원과 아버지 Sam Aliassime만 언급).",
+          "fix": "'토고 어린이 교육 지원'으로 줄이거나 아버지의 출신을 밝힌 공식 문장을 출처로 다세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable 결승 표 아래 문단",
+          "reason": "이 등급의 복식 결승 기록은 없다는 문장이 롤랑가로스 그랜드슬램 단식·복식 표를 근거로 들고 있으나, 그 표는 그랜드슬램만 다루므로 마스터스 1000 복식 결승 부재를 뒷받침하지 못합니다(검토자 검색에서도 반대 증거는 찾지 못함).",
+          "fix": "근거 문구를 '그랜드슬램 복식 결승은 롤랑가로스 공식 표 기준 없음'으로 좁히고, 마스터스 1000 복식 결승은 ATP 공식 자료(복식 타이틀·결승 페이지나 기사)로 확인한 뒤 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable / 결승 표",
+          "reason": "2024 파리 올림픽 혼합복식 동메달(가브리엘라 다브로우스키와 함께, 8월 2일 쿨호프·슈르스에 6-3, 7-6(2) 승, ATP 기사 확인)과 단식 4강이 빠져 있어 톱 선수 페이지 독자가 올림픽 성적을 알 수 없습니다(결승이 아니므로 거부 사유는 아님).",
+          "fix": "올림픽 항목을 한 줄 추가하고 ATP 기사(auger-aliassime-dabrowski-koolhof-schuurs-olympics-2024-friday)를 출처로 다세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 투어 타이틀 공식 집계",
+          "reason": "복식 타이틀 1개가 어느 대회인지 밝히지 않았고, 투어 결승 총수나 결승 전적은 제시되지 않았습니다(2026 로테르담 결승 패배 등 2026년 결승도 언급 없음).",
+          "fix": "복식 타이틀 대회와 2026 로테르담 결승(드 미노르에게 패)을 ATP 기사로 확인해 한 줄씩 보강하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "whyNotable",
+          "reason": "올림픽 메달 누락으로 큰 무대 경력 서술이 불완전합니다.",
+          "fix": "위 올림픽 동메달 문장을 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-faa",
+          "url": "https://www.rolandgarros.com/en-us/players/36701-f.auger-aliassime",
+          "official": true,
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "생년월일 2000-08-08 몬트리올, 1.93m, 오른손",
+            "최고 단식 4·복식 60, 현재 17위",
+            "단식 9·복식 1 타이틀",
+            "그랜드슬램 단식·복식 연도별 표(2026: 호주 1R, RG QF, 윔블던 QF, US 2R)"
+          ]
+        },
+        {
+          "id": "atp-bio-faa",
+          "url": "https://www.atptour.com/en/players/felix-auger-aliassime/ag37/bio",
+          "official": true,
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2026년 6월 커리어 최고 4위(2026-08-26 갱신)",
+            "2021 US오픈 캐나다 남자 첫 4강",
+            "2019 리우 최연소 ATP 500 결승",
+            "2022 60승·로테르담/피렌체/안트베르펜/바젤·팀 우승",
+            "2025 애들레이드·몽펠리에·브뤼셀, ATP 파이널스 4강",
+            "포핸드·하드코트, 포인트당 5달러 기부, 피아노·캐나디언스·코나커상"
+          ]
+        },
+        {
+          "id": "atp-madrid24",
+          "url": "https://www.atptour.com/en/news/rublev-felix-madrid-2024-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2024-05-05(일) 루블료프 4-6, 7-5, 7-5 승, FAA 첫 마스터스 1000 결승"
+          ]
+        },
+        {
+          "id": "atp-paris25",
+          "url": "https://www.atptour.com/en/news/sinner-auger-aliassime-paris-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2025-11-02(일) 시너 6-4, 7-6(4), FAA 두 번째 마스터스 1000 결승, 2세트 BP 5개 모두 방어"
+          ]
+        },
+        {
+          "id": "atp-montp26",
+          "url": "https://www.atptour.com/en/news/auger-aliassime-mannarino-montpellier-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2026-02-08(일) 마나리노에 6-3, 7-6(4), 9번째 타이틀, 실내 하드 8번째, 라오니치 추월"
+          ]
+        },
+        {
+          "id": "atp-olympics24",
+          "url": "https://www.atptour.com/en/news/auger-aliassime-dabrowski-koolhof-schuurs-olympics-2024-friday",
+          "official": true,
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2024 올림픽 혼합복식 동메달(결승 아님) — 페이지 누락 확인용"
+          ]
+        },
+        {
+          "id": "atp-wimb26-search",
+          "url": "https://www.atptour.com/en/news/djokovic-auger-aliassime-wimbledon-2026-tuesday",
+          "official": true,
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2026 윔블던 8강(조코비치에게 패) — ATP 검색 결과 제목으로 확인, 본문 미열람"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/alejandro-davidovich-fokina",
+      "contentHash": "7c5bc23b9cb0b0f0d59592a03d60146e0712af487e040ab0f1e6f7984fe06a24",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "마스터스 1000 결승 2회(2022 몬테카를로 치치파스전 3-6, 6-7(3), 4월 17일 / 2026 상하이 호다르전 1-6, 7-6(5), 6-4, 10월 18일)의 상대·스코어·날짜가 ATP 결승 기사와 일치하고 날짜는 모두 실제 경기일(일요일)입니다.",
+        "단식 결승 3승 5패를 ATP 상하이 기사의 '첫 다섯 결승 패, 최근 세 결승 승' 문장에서 계산했다고 정직하게 밝혔고, ATP 바이오의 '마요르카가 여섯 번째 결승' 서술과도 맞습니다.",
+        "그랜드슬램 단식(호주 4R 2025, RG 8강 2021, 윔블던 4R 2026, US 4R 2020·2022)과 복식(호주 1R 2022, RG 1R 2021, 윔블던 2R 2023) 최고 성적이 롤랑가로스 공식 표와 모두 맞습니다.",
+        "커리어 최고 13위, 단식 3·복식 1 타이틀이 롤랑가로스 페이지와 ATP 기사로 교차 확인됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "롤랑가로스 소개글은 'versatile style'만 확인되고, '클레이와 빠른 코트에서 모두 통하는'이라는 부분은 검토자가 연 페이지 텍스트에서 확인되지 않았습니다.",
+          "fix": "'다재다능한 스타일(롤랑가로스 소개글)'로 줄이거나 해당 영문 문장을 확인해 그대로 옮기세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory 첫 문장",
+          "reason": "ATP 바이오는 아버지와 두 살 반에 테니스를 시작했고 라 칼라 델 모랄에서 마놀로 루비알레스 코치와 처음 훈련했다고 적었는데, 페이지는 '라 칼라 델 모랄에서 테니스를 시작했다'고 단순화했습니다.",
+          "fix": "'두 살 반에 아버지와 테니스를 시작했고, 라 칼라 델 모랄에서 첫 코치와 훈련한 뒤 11살부터…'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable 결승 표 아래 문단",
+          "reason": "이 등급의 복식 결승 기록은 없다는 문장이 롤랑가로스 그랜드슬램 단식·복식 표를 근거로 들고 있으나, 그 표는 그랜드슬램만 다루므로 마스터스 1000 복식 결승 부재를 뒷받침하지 못합니다(검토자 검색에서도 반대 증거는 찾지 못함).",
+          "fix": "근거 문구를 '그랜드슬램 복식 결승은 롤랑가로스 공식 표 기준 없음'으로 좁히고, 마스터스 1000 복식 결승은 ATP 공식 자료(복식 타이틀·결승 페이지나 기사)로 확인한 뒤 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026년 US오픈 불참(ATP 상하이 기사: 허리 부상으로 두 달 공백 뒤 청두로 복귀)을 설명하지 않아 2026 그랜드슬램 성적 나열에 빈칸이 생깁니다.",
+          "fix": "허리 부상 공백과 US오픈 불참을 ATP 기사 출처로 한 문장 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 투어 결승 공식 집계",
+          "reason": "복식 타이틀 1개(ATP 검색 결과상 2020 산티아고, 카르바예스 바에나와 함께)를 밝히지 않았습니다.",
+          "fix": "ATP 기사(carballes-baena-davidovich-fokina-santiago-2020-doubles-final)를 확인해 복식 타이틀 대회를 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory",
+          "reason": "2025년 결승 네 번 중 하나는 이름이 없고, 청두 결승 상대(후베르트 후르카츠)도 적지 않았습니다.",
+          "fix": "ATP 청두 결승 기사로 상대를 넣고, 2025년 네 번째 결승을 확인되면 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-adf",
+          "url": "https://www.rolandgarros.com/en-us/players/39036-a.davidovich%20fokina",
+          "official": true,
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "말라가, 1.80m, 오른손",
+            "최고 단식 13·복식 196, 현재 16위",
+            "단식 3·복식 1 타이틀",
+            "그랜드슬램 단식·복식 연도별 표",
+            "소개글 'versatile style'"
+          ]
+        },
+        {
+          "id": "atp-bio-adf",
+          "url": "https://www.atptour.com/en/players/alejandro-davidovich-fokina/dh50/bio",
+          "official": true,
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2017 윔블던 주니어 우승",
+            "라 칼라 델 모랄·11살부터 아기레 코치",
+            "2021 RG 첫 8강, 2022 몬테카를로 첫 결승",
+            "2025 7월 톱20, 결승 4회(델레이비치·워싱턴·바젤), 11월 최고 14위",
+            "2026 마요르카 여섯 번째 결승에서 첫 타이틀"
+          ]
+        },
+        {
+          "id": "atp-mc22",
+          "url": "https://www.atptour.com/en/news/tsitsipas-davidovich-fokina-monte-carlo-2022-final",
+          "official": true,
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2022-04-17(일) 치치파스 6-3, 7-6(3), 첫 투어 결승"
+          ]
+        },
+        {
+          "id": "atp-sh26",
+          "url": "https://www.atptour.com/en/news/jodar-davidovich-fokina-shanghai-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2026-10-18(일) 호다르에 1-6, 7-6(5), 6-4",
+            "세 번째이자 가장 큰 타이틀",
+            "첫 다섯 결승 패·최근 세 결승 승",
+            "커리어 최고 13위",
+            "청두 우승은 허리 부상 두 달 공백 뒤 복귀"
+          ]
+        },
+        {
+          "id": "atp-sh26-react",
+          "url": "https://www.atptour.com/en/news/davidovich-fokina-shanghai-2026-final-reaction",
+          "official": true,
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "한 세트·한 브레이크 열세 역전, 세 대회에서 청두·상하이 두 번 우승, 첫 마스터스 1000"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/gael-monfils",
+      "contentHash": "43cf58bccd020023485d1396ca39e7488f59f385374b3e938b3ec097f740e0b8",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 거부 사유였던 US오픈 2회전 날짜가 세 곳(whyNotable, recentForm, FAQ) 모두 '2026년 9월 3일(목)'으로 고쳐졌고, US오픈 공식 프리뷰(9월 2일 게시, '목요일' 2회전)와 9월 3일 목요일 결과 기사로 뒷받침됩니다. 스코어 3-6, 4-6, 3-6도 ATP 기사와 맞습니다.",
+        "ATP 헌정 기사 원제목 'Gael Monfils: Two decades of La Monf magic'(2026년 11월 3일 게시)과 두 인용문(몸의 한계와 코트의 기하학, 전 세계 관중을 사로잡는 것)이 기사 원문과 일치하고, 출처 없는 일반화 문장은 삭제됐습니다.",
+        "2016 몬테카를로 결승(나달 7-5, 5-7, 6-0)을 대회 공식 결승 기사(흐린 일요일 오후, 여섯 번째 세트 포인트·73분 첫 세트, 세 번째 브레이크로 6-5, 마지막 세트 6-0)와 연도를 밝힌 ATP 2026년 4월 7일 기사로 정확히 뒷받침했습니다.",
+        "ATP 파리 고별 행사 기사의 수치(프로 22년, 최고 6위 2016, 타이틀 13개, 그 밖의 결승 22번, 588승, 마스터스 1000 146승 프랑스 선수 최다, 11월 3일 화요일 행사, 마지막 투어 경기 US오픈 2회전)가 모두 원문과 맞고, 13승 22패는 계산값이라고 밝혔습니다.",
+        "그랜드슬램 단식(호주 8강 2016·2022, RG 4강 2008, 윔블던 4R 2018, US 4강 2016)·복식 최고 성적과 2026년 슬램 성적(호주·RG 1R, 윔블던 없음, US 2R)이 롤랑가로스 공식 표와 일치하며, 복식 결승 부재의 근거를 그랜드슬램으로 좁혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "signatureMatch, whyNotable 경기일 괄호",
+          "reason": "몬테카를로 공식 결승 기사는 연도·날짜가 없고(연도는 별도 ATP 기사), US오픈 경기일도 프리뷰의 '목요일'과 게시일에서 추론한 것이어서 날짜를 직접 적은 단일 공식 페이지는 아닙니다(결과 기사가 9월 3일 목요일자로 보완).",
+          "fix": "가능하면 대진 결과(드로) 등 날짜가 명시된 공식 페이지를 추가하기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "growthStory '투어 결승 공식 집계'",
+          "reason": "타이틀 13개 중 소포트(2005)·오클랜드(2025)만 이름이 나와 나머지 타이틀을 확인할 수 없습니다.",
+          "fix": "공식 페이지로 확인한 타이틀 목록을 연도·대회로 보태기(선택)."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "signatureMatch 날짜 '2016년(결승은 일요일)'",
+          "reason": "정확한 결승 날짜가 없습니다.",
+          "fix": "공식 자료로 확인한 결승일(2016년 4월 17일)을 넣기."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle '경기 관전 기록표(편집부 정리)'",
+          "reason": "선수 기록과 무관한 빈 관전용 표가 분량을 채우는 성격입니다(디미트로프 1차 검토에서 지적된 것과 같은 유형).",
+          "fix": "표를 빼거나 공식 기록(예: 롤랑가로스 19회 40승, 그랜드슬램 8강 10회)과 연결된 내용으로 바꾸기."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-monfils",
+          "url": "https://www.rolandgarros.com/en-us/players/9525-g.monfils",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "파리, 1.93m, 오른손, 최고 단식 6·복식 155, 현재 순위 없음, 단식 13·복식 0 타이틀",
+            "그랜드슬램 단식·복식 연도별 표(2026 호주 1R, RG 1R, 윔블던 -, US 2R), 대회별 최고 성적"
+          ]
+        },
+        {
+          "id": "atp-tribute",
+          "url": "https://www.atptour.com/en/news/monfils-retirement-tribute-2026",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "제목 'Gael Monfils: Two decades of La Monf magic', 2026-11-03 게시",
+            "쇼·코트 기하학, 전 세계 관중 인용",
+            "2025년 10월 마지막 시즌 발표, 2005 소포트, 2008 RG 4강, RG 19회 40승, 메이저 8강 10회, 2016 최고 6위, RG·US 4강, 2025 오클랜드 38세, 2004 주니어 메이저 3연속·주니어 1위, 2016 파이널스, 마스터스 1000 결승 파리 2회·몬테카를로"
+          ]
+        },
+        {
+          "id": "atp-paris-farewell",
+          "url": "https://www.atptour.com/en/news/monfils-paris-2026-farewell-ceremony",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2026-11-03(화) 고별 행사, 프로 22년, 최고 6위(2016), 13 타이틀, 그 밖의 결승 22번, 588승, 마스터스 1000 146승(프랑스 최다), 마지막 투어 경기 US오픈 2회전 티엔전, '작별 인사가 매우 어려운 순간' 인용"
+          ]
+        },
+        {
+          "id": "atp-uso26",
+          "url": "https://www.atptour.com/en/news/monfils-us-open-2026-farewell",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2회전 티엔 6-3, 6-4, 6-3 승, 경기일 '목요일'(9월 4일 게시), US오픈 18회 34승 18패, 스위스 회사 자산관리 계약"
+          ]
+        },
+        {
+          "id": "uso-preview",
+          "url": "https://www.usopen.org/amp/en_US/news/articles/2026-09-02/2026_us_open_match_preview_learner_tien_vs_gael_monfils.html",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "9월 2일(수) 게시, 2회전 목요일(9월 3일)"
+          ]
+        },
+        {
+          "id": "uso-thu-results",
+          "url": "https://www.usopen.org/amp/en_US/news/articles/2026-09-03/who_won_on_thursday_at_the_2026_us_open_results_and_highlights.html",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2026-09-03(목) 결과: 티엔이 몽피스를 꺾어 그랜드슬램 커리어 종료"
+          ]
+        },
+        {
+          "id": "rpm-40y",
+          "url": "https://www.rolexparismasters.com/en/news/article/40-years-rolex-paris-masters-anniversary-celebration-series-decade-2006-2015-novak-djokovic",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2009 조코비치 6-2, 5-7, 7-6(3), 2010 쇠데를링 6-1, 7-6(1)"
+          ]
+        },
+        {
+          "id": "mc-final",
+          "url": "https://montecarlotennismasters.com/en/live-now-nadal-leads-monfils/",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "나달 7-5, 5-7, 6-0, 흐린 일요일, 여섯 번째 세트 포인트·73분, 세 번째 브레이크 6-5, 마지막 세트 6-0"
+          ]
+        },
+        {
+          "id": "atp-mc-2026",
+          "url": "https://www.atptour.com/en/news/monfils-reaction-monte-carlo-2026-tuesday",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2026-04-07 게시: 2016년 결승 진출 후 나달에게 패"
+          ]
+        },
+        {
+          "id": "atp-nadal-mc",
+          "url": "https://www.atptour.com/en/news/nadal-reflects-on-monte-carlo-2016-title",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "나달-몽피스 7-5, 5-7, 6-0"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewStages": [
+    {
+      "file": "review-N.json",
+      "reviewedAt": "2026-12-23T22:06:04+09:00"
+    },
+    {
+      "file": "review-R2.json",
+      "reviewedAt": "2026-12-23T22:16:04+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-23T22:16:04+09:00",
+  "postReviewEdits": []
+}
