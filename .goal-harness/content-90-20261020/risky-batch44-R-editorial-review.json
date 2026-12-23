@@ -1,0 +1,208 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-23T23:02:23+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "batch 44 group R (alexander-zverev, re-review after fix)",
+  "sourceAccess": "WebFetch로 직접 열람: 롤랑가로스 선수 페이지, ATP 상하이 2026-10-17 미디어 노트 PDF, ATP 로마 2021-05-14 미디어 노트 PDF, 무투아 마드리드 오픈 공식 기사 2개(2018·2022 결승), ATP 기사(2020 파리 결승, 2024 몬테카를로 복식 결승, 2026 아카풀코 복식 8강·결승, 2026 상하이 4강 반응, 2026 빈 4강, 2026 파이널스 결과). WebSearch(atptour.com) 4회로 마스터스 1000 복식 결승·즈베레프 형제 복식 결승·2025 마스터스 결승·2026 빈/바젤을 다시 찾았으나 표에 없는 큰 대회 결승은 나오지 않음(2025 토론토·파리는 4강 패). 1차 리뷰에서 확인한 나머지 ATP 결승 기사(2017 로마, 2018 파이널스, 2019 상하이, 2021 마드리드·도쿄·신시내티·파이널스, 2024 로마·RG·파리, 2025 AO, 2026 마드리드·RG·윔블던·USO, 1위·연말 1위 기사)는 내용이 바뀌지 않아 그 결과를 재사용함. 열지 못한 것: 2017 몬트리올·2018 로마 결승 경기일을 적은 공식 페이지(페이지도 생략을 밝힘).",
+  "items": [
+    {
+      "route": "/players/alexander-zverev",
+      "contentHash": "968b24967b5a1108dfd83f4fea02f4a2f24f82c96967355a92d90c98e7b02ebb",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 리뷰의 거부 사유 세 개가 모두 바로잡혔습니다: 2020년 11월 8일 파리 결승(메드베데프에게 7-5, 4-6, 1-6 패), 2024년 4월 14일 몬테카를로 복식 결승(멜루와, 힐러·플리헌 조에게 7-5, 3-6, [5-10] 패), 2018년 로마 결승 상대·점수(나달에게 1-6, 6-1, 3-6 패)가 공식 자료와 일치합니다.",
+        "큰 대회 결승 표 24행의 날짜·상대·점수·결과를 확인했고, 표 아래 사이트 집계(단식 23회 12승 11패, 마스터스 1000 13회 7승 6패, 그랜드슬램 6회 2승 4패, 파이널스 3회 2승 1패, 올림픽 1회, 복식 1회 1패)가 표와 정확히 맞습니다.",
+        "마스터스 1000 결승 13회가 2026년 10월 17일 ATP 상하이 미디어 노트의 '14번째 마스터스 1000 결승 도전'·결승 수 13과, 2021년 5월 로마 노트의 '결승 8회 우승 4회'와 모두 맞아 직접 센 숫자를 공식 수치로 교차 확인했습니다.",
+        "투어 결승 44회를 '45번째 투어 결승 도전'에서 끌어낸 숫자로 정직하게 밝혔고, 2018·2022 마드리드 경기일을 무투아 마드리드 오픈 공식 기사로 채웠습니다.",
+        "그랜드슬램 단식·복식 연도별 기록, 단식 1위·복식 최고 68위, 단식 26·복식 3 타이틀, 복식 타이틀 세 개(2017 몽펠리에·2019 아카풀코 형과, 2026 아카풀코 멜루와)가 공식 페이지와 일치합니다.",
+        "표에 caption과 scope가 있고 내부 링크(/players/andrey-rublev, /players/casper-ruud)가 저장소에 있으며, 메타 제목·설명도 근거 없는 수식어 없이 공식 사실로 바뀌었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "whyNotable > 큰 대회 결승 표 > 2017년 8월 몬트리올 행",
+          "reason": "결승 경기일과 점수가 없습니다. 페이지가 '공식 페이지를 열지 못해 생략'이라고 정직하게 밝혔으므로 거부 사유가 아니라 감점입니다.",
+          "fix": "ATP 결과 아카이브나 몬트리올 대회 공식 기록을 열어 경기일과 점수를 확인해 넣으세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "whyNotable > 큰 대회 결승 표 > 2018년 5월 로마 행",
+          "reason": "상대(나달)와 점수(1-6, 6-1, 3-6)는 2021년 5월 14일 ATP 로마 미디어 노트의 상대 전적표와 맞지만, 경기일은 '5월'로만 적었습니다(정직한 생략).",
+          "fix": "ATP 결과 아카이브나 로마 대회 공식 기록에서 결승 경기일을 확인해 일 단위로 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory > 투어 타이틀 공식 집계 > ATP 500·250 결승 항목",
+          "reason": "페이지는 '공식 페이지에서 결승 승패 기록을 찾지 못했다'고 적었지만, 인용한 2026년 10월 17일 상하이 미디어 노트 3쪽에는 '45th tour-level final (24-18)'이라는 결승 전적이 있습니다. 이 24승은 같은 노트의 통산 26타이틀과 맞지 않아 쓰지 않은 판단은 이해되지만, 그 사정을 밝히지 않아 '찾지 못했다'는 설명이 정확하지 않습니다.",
+          "fix": "'같은 미디어 노트에 결승 전적 24승 18패가 적혀 있으나 통산 26타이틀과 맞지 않아 싣지 않았다'고 고쳐 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "growthStory > ATP 500·250 결승 항목 마지막 문장",
+          "reason": "10월 17일 이후 다른 결승이 있었는지 확인하지 못했다며 최신 합계를 적지 않았지만, ATP 기사로 그 뒤 빈 4강 패(10월 31일, 드미노르)와 파리 2회전 패(무세티)가 확인됩니다. 10월 18~25일 주의 출전 여부만 확인하면 2026년 말 기준 투어 결승 45회를 적을 수 있었습니다. 정직하게 생략했으므로 감점만 합니다.",
+          "fix": "빈 4강 패(https://www.atptour.com/en/news/zverev-de-minaur-vienna-2026-sf)를 출처로 들고, 확인되면 '2026년 ATP 파이널스 결승까지 45회(사이트 계산)'로 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory > 투어 타이틀 공식 집계",
+          "reason": "ATP 500·250 결승은 타이틀 흐름(15·22·24번째)과 결승 총수(44회)만 있고, 500·250 결승의 대략적 흐름(예: 2024년 함부르크 결승 같은 준우승)은 다루지 않아 큰 대회 밖 성적의 깊이가 조금 얕습니다.",
+          "fix": "공식 기사로 확인되는 500·250 준우승 한두 개를 날짜와 함께 덧붙이세요(필수는 아님)."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "큰 대회 결승 표 > 2024년 몬테카를로 복식 행",
+          "reason": "'결승 진출(마르셀루 멜루(Marcelo Melo)와 한 조)'처럼 괄호가 겹쳐 읽기 어렵습니다.",
+          "fix": "'마르셀루 멜루(Marcelo Melo)와 결승 진출, ...조에게 ... 패'로 괄호를 하나로 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-player",
+          "url": "https://www.rolandgarros.com/en-us/players/30350-a.zverev",
+          "official": true,
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "함부르크·1.98m·오른손잡이",
+            "현재·최고 단식 1위, 복식 107위·최고 68위",
+            "단식 26·복식 3 타이틀",
+            "그랜드슬램 단식 연도별 표(2020 USO·2024 RG·2025 AO·2026 윔블던 준우승, 2026 RG·USO 우승, 2026 AO 4강, 2022 윔블던·USO 없음)와 복식 2016 RG 1회전만"
+          ]
+        },
+        {
+          "id": "atp-shanghai2026-notes",
+          "url": "https://www.atptour.com/-/media/9722bcd371f145fdbe25acd1bb5af56b.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2026년 10월 17일(토) 상하이 4강일 노트",
+            "'aims to reach his 14th ATP Masters 1000 final', 시리즈 표 마스터스 결승 13회",
+            "'aims to advance to his 45th tour-level final (24-18)', 현역 결승 순위표 44회",
+            "7 마스터스 1000 타이틀, 26 커리어 타이틀, 2026년 2타이틀"
+          ]
+        },
+        {
+          "id": "atp-rome2021-notes",
+          "url": "https://www.atptour.com/-/media/55c39488a80d4f20809ccb1c28b76918.pdf?sc=0&hash=3C13BC2DE73C186C772862B6A07312D6",
+          "official": true,
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2021년 5월 14일 노트, 상대 전적표 '18 Rome F Rafael Nadal 6-1 1-6 6-3'",
+            "당시 마스터스 1000 결승 8회·우승 4회"
+          ]
+        },
+        {
+          "id": "mmo-2018",
+          "url": "https://mutuamadridopen.com/zverev-conquista-madrid/",
+          "official": true,
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2018 마드리드 결승 즈베레프가 팀을 6-4, 6-4로 꺾음, 기사 날짜 2018-05-13"
+          ]
+        },
+        {
+          "id": "mmo-2022",
+          "url": "https://mutuamadridopen.com/en/alcaraz-this-win-gives-me-a-lot-of-confidence-to-go-for-roland-garros/",
+          "official": true,
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2022-05-08 마드리드 결승 알카라스 6-3, 6-1 승"
+          ]
+        },
+        {
+          "id": "atp-paris2020",
+          "url": "https://www.atptour.com/en/news/zverev-medvedev-paris-2020-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2020-11-08 파리 결승 메드베데프 5-7, 6-4, 6-1 승"
+          ]
+        },
+        {
+          "id": "atp-mc2024-dbl",
+          "url": "https://www.atptour.com/en/news/monte-carlo-doubles-2024",
+          "official": true,
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2024-04-14(일) 몬테카를로 복식 결승 Sander Gille·Joran Vliegen이 멜루·즈베레프에게 5-7, 6-3, 10-5 승"
+          ]
+        },
+        {
+          "id": "atp-acapulco2026-qf",
+          "url": "https://www.atptour.com/en/news/melo-zverev-acapulco-2026-doubles-qfs",
+          "official": true,
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2017 몽펠리에·2019 아카풀코 복식 우승(형 미샤와)",
+            "2024 몬테카를로 멜루와 결승 진출"
+          ]
+        },
+        {
+          "id": "atp-acapulco2026-final",
+          "url": "https://www.atptour.com/en/news/acapulco-santiago-2026-doubles-finals-saturday",
+          "official": true,
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2026-03-01 아카풀코 복식 우승, 멜루와 얼러·갤러웨이 조에 6-3, 6-4, 2019년 이후 첫 복식 타이틀"
+          ]
+        },
+        {
+          "id": "atp-shanghai2026-sf",
+          "url": "https://www.atptour.com/en/news/zverev-shanghai-2026-reaction-saturday",
+          "official": true,
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2026-10-17 상하이 4강 다비도비치 포키나에게 5-7, 6-4, 6-3 패"
+          ]
+        },
+        {
+          "id": "atp-vienna2026-sf",
+          "url": "https://www.atptour.com/en/news/zverev-de-minaur-vienna-2026-sf",
+          "official": true,
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2026-10-31 빈 4강 드미노르에게 6-4, 1-6, 7-6(4) 패(최신 결승 합계 판단용)"
+          ]
+        },
+        {
+          "id": "atp-finals2026-results",
+          "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-results",
+          "official": true,
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2026-11-22(일) 파이널스 결승 알카라스 6-2, 7-6(7) 승"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewStages": [
+    {
+      "file": "review-R.json",
+      "reviewedAt": "2026-12-23T22:52:35+09:00"
+    },
+    {
+      "file": "review-R2.json",
+      "reviewedAt": "2026-12-23T23:02:23+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-23T23:02:23+09:00",
+  "postReviewEdits": []
+}

@@ -1,0 +1,347 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-23T22:52:28+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/daniil-medvedev",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: 롤랑가로스 공식 선수 페이지(단식·복식 연도별 표), ATP 바이오(2026-11-16 갱신), ATP 1위 기사, 큰 대회 결승 19행 각각의 ATP/호주오픈/US오픈 공식 기사·대진표·미디어 노트, 2026 알마티·항저우·ATP 파이널스 기사, 2026 몬트리올 복식 리포트, 인디언웰스 2026 복식 엔트리 기사. ATP 뉴스 검색(마스터스 결승 2025·2026, 복식 결승, 2026 신시내티 복식)으로 누락 결승을 찾았으나 없음(2025·2026 상하이는 4강). olympics.com 도쿄 2020 결과 페이지는 검색 결과로만 확인하고 열지 않음. 2019 몬트리올·2021 파리 결승 경기일은 확인하지 않음.",
+  "items": [
+    {
+      "route": "/players/daniil-medvedev",
+      "contentHash": "6bd4d00ef0747481bd7d34f80d15402513369732efe236e2bc18528c7459d59f",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 6회·마스터스 1000 11회·ATP 파이널스 2회 등 큰 대회 결승 19행이 모두 공식 자료와 일치하며, 상대·점수·결과가 정확합니다.",
+        "2026년 인디언웰스 결승(3월 15일, 시너에게 6-7(6) 6-7(4) 패)까지 반영했고, 2025년 상하이 4강·2026년 상하이 4강 등 결승이 아닌 대회를 결승으로 잘못 넣지 않았습니다.",
+        "직접 센 결승 집계를 '이 사이트가 직접 센 것'이라고 밝히고 ATP 기사 문장('네 번의 결승에서 세 번째', '여섯 번째 마스터스 1000')과 맞춰 정직하게 표기했습니다.",
+        "그랜드슬램 단식·복식 대회별 최고 성적이 롤랑가로스 공식 페이지 표와 연도까지 정확히 일치합니다.",
+        "알마티 기사의 '청두' 표기 오류를 다른 ATP 기사와 항저우 결승 기사로 걸러 항저우로 바르게 적었습니다.",
+        "표에 caption, scope, aria-label을 갖춰 접근성이 좋고, 출처 링크가 행마다 연결됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory > 그랜드슬램·마스터스 1000·ATP 파이널스 단식 결승 표 (2019 몬트리올, 2021 파리 행)",
+          "reason": "두 결승의 경기일이 '2019년 8월', '2021년 11월'로 월까지만 적혀 있습니다. 상대·점수·결과는 ATP 미디어 노트(2019 몬트리올 나달 6-3 6-0, 2021 파리 조코비치 4-6 6-3 6-3)와 맞으므로 정직한 생략이지만, 다른 17행과 달리 날짜가 불완전합니다.",
+          "fix": "ATP 결승 기사나 대회 공식 기록에서 경기일(2019 몬트리올 결승, 2021 파리 결승)을 확인해 일 단위로 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory 표 아래 문단('올림픽에서는 결승 기록이 없습니다', '마스터스 1000급 이상 복식 결승 기록은 찾지 못했습니다')",
+          "reason": "올림픽 결승 없음, 마스터스급 복식 결승 없음이라는 부재 진술에 공식 출처 링크가 없습니다. 검토자가 확인한 ATP 기사로는 2024 몬트리올 복식 8강, 2026 몬트리올 복식 8강(마로찬과), 2026 인디언웰스 복식 조기 탈락(티엔과)이 있어 결승은 없지만, 독자가 확인할 근거가 페이지에 없습니다.",
+          "fix": "olympics.com 도쿄 2020 남자 단식 결과 페이지와, 복식 타이틀 0개를 보여 주는 롤랑가로스 페이지 문장을 해당 문단에 링크로 붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "growthStory > ATP 500·250 결승 문단",
+          "reason": "ATP 500·250 결승을 통산 숫자로 대신한다고 했지만 타이틀 수(25)만 있고 결승 수나 결승 전적은 없습니다. 독자는 큰 대회 밖 결승 규모를 알 수 없습니다.",
+          "fix": "ATP 공식 자료(미디어 노트 등)에 통산 결승 수 또는 결승 전적이 있으면 날짜와 함께 추가하고, 없으면 '공식 자료에서 결승 총수는 확인하지 못함'이라고 밝히세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory / recentForm",
+          "reason": "2023년에서 2026년으로 건너뛰어 2024년 이후와 2025년 시즌(그랜드슬램 2회전·1회전 연속, 2025 알마티 우승으로 무관 탈출, ATP 파이널스 불참)의 흐름이 거의 설명되지 않습니다.",
+          "fix": "롤랑가로스 페이지 표와 ATP 2025 알마티 결승 기사를 근거로 2025년 시즌을 두세 문장으로 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "큰 대회 결승 표 '결과' 열",
+          "reason": "진 결승의 결과를 '결승 진출'로 표기해, 이긴 결승의 '우승'과 대비가 약하고 한국어 독자에게 '준우승'보다 덜 명확합니다.",
+          "fix": "진 결승은 '준우승'으로 표기하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-player",
+          "url": "https://www.rolandgarros.com/en-us/players/28836-d.medvedev",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "키 1.98m, 오른손잡이, 모스크바",
+            "최고 단식 1위, 최고 복식 170위, 현재 단식 5위",
+            "단식 타이틀 25, 복식 0",
+            "그랜드슬램 단식 연도별 표 2017-2026(AO 결승 2021·22·24, RG 8강 2021, 윔블던 4강 2023·24, USO 우승 2021·결승 2019·23, 2026 4R/1R/3R/4R)",
+            "복식 2017 RG 1R, USO 2R"
+          ]
+        },
+        {
+          "id": "atp-bio",
+          "url": "https://www.atptour.com/en/players/daniil-medvedev/mm58/bio",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "역대 최장신 1위, 2022년 16주",
+            "25개 중 23개 하드",
+            "2019 6연속 결승",
+            "2020 파이널스·20연승",
+            "2021 63승·연말 2위·팀 우승",
+            "2023 5개 타이틀·5연속 결승",
+            "2019-2024 연말 톱10",
+            "2026 두바이 두 번째·알마티 방어 (2026-11-16 갱신)"
+          ]
+        },
+        {
+          "id": "atp-no1",
+          "url": "https://www.atptour.com/en/news/medvedev-number-one-profile",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "첫 1위 2022-02-28, 16주"
+          ]
+        },
+        {
+          "id": "atp-almaty26",
+          "url": "https://www.atptour.com/en/news/medvedev-basilashvili-almaty-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2026-10-25 바실라시빌리 6-7(6) 6-1 6-3, 25번째 타이틀, 첫 타이틀 방어 (본문은 '청두'로 오기)"
+          ]
+        },
+        {
+          "id": "atp-hangzhou26",
+          "url": "https://www.atptour.com/en/news/medvedev-rublev-hangzhou-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2026 항저우 우승(루블레프 7-5 6-4), 시즌 세 번째·통산 24번째"
+          ]
+        },
+        {
+          "id": "atp-finals26-q",
+          "url": "https://www.atptour.com/en/news/daniil-medvedev-nitto-atp-finals-2026-qualification",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2026 타이틀 4개(브리즈번·두바이·항저우·알마티), 통산 25, 2025 불참"
+          ]
+        },
+        {
+          "id": "atp-finals26-sf",
+          "url": "https://www.atptour.com/en/news/zverev-medvedev-nitto-atp-finals-2026-saturday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2026-11-21 4강 즈베레프에게 6-7(0) 4-6 패, 54-22, 세계 5위"
+          ]
+        },
+        {
+          "id": "atp-iw26",
+          "url": "https://www.atptour.com/en/news/sinner-medvedev-indian-wells-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2026-03-15 시너에게 6-7(6) 6-7(4) 패, 4강 알카라스 격파"
+          ]
+        },
+        {
+          "id": "atp-paris26-notes",
+          "url": "https://www.atptour.com/-/media/a60e46b7bbeb45e792ae26e8a28e5caf.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2021 파리 결승 조코비치 4-6 6-3 6-3(조코비치 기준)"
+          ]
+        },
+        {
+          "id": "atp-finals20-notes",
+          "url": "https://www.atptour.com/-/media/7b3d8082616646e685585490b773e01e.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2019 몬트리올 결승 나달 6-3 6-0, 2019 USO 결승 점수"
+          ]
+        },
+        {
+          "id": "atp-cin19",
+          "url": "https://www.atptour.com/en/news/cincinnati-2019-final-medvedev-goffin",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2019-08-18 고팽 7-6(3) 6-4"
+          ]
+        },
+        {
+          "id": "atp-usO19",
+          "url": "https://www.atptour.com/en/news/us-open-2019-final-nadal-medvedev",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2019-09-08 나달 7-5 6-3 5-7 4-6 6-4, 4시간 49분"
+          ]
+        },
+        {
+          "id": "atp-sha19",
+          "url": "https://www.atptour.com/en/news/medvedev-zverev-shanghai-2019-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2019-10-13 즈베레프 6-4 6-1"
+          ]
+        },
+        {
+          "id": "atp-par20",
+          "url": "https://www.atptour.com/en/news/zverev-medvedev-paris-2020-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2020-11-08 즈베레프 5-7 6-4 6-1, 네 번의 결승에서 세 번째 마스터스"
+          ]
+        },
+        {
+          "id": "atp-fin20",
+          "url": "https://www.atptour.com/en/news/thiem-medvedev-nitto-atp-finals-2020-championship",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2020-11-22 팀 4-6 7-6(2) 6-4, 무패, 시즌 최종전 톱3 전승 최초"
+          ]
+        },
+        {
+          "id": "atp-ao21",
+          "url": "https://www.atptour.com/en/news/djokovic-australian-open-2021-big-titles",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2021-02-21 조코비치 7-5 6-2 6-2"
+          ]
+        },
+        {
+          "id": "atp-tor21",
+          "url": "https://www.atptour.com/en/news/medvedev-opelka-toronto-final-2021-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2021-08-15 오펠카 6-4 6-3"
+          ]
+        },
+        {
+          "id": "atp-uso21",
+          "url": "https://www.atptour.com/en/news/djokovic-medvedev-us-open-2021-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2021-09-12 조코비치 6-4 6-4 6-4, 캘린더 그랜드슬램 도전"
+          ]
+        },
+        {
+          "id": "atp-fin21",
+          "url": "https://www.atptour.com/en/news/medvedev-zverev-nitto-atp-finals-2021-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2021-11-21 즈베레프에게 4-6 4-6 패"
+          ]
+        },
+        {
+          "id": "ao-22",
+          "url": "https://ausopen.com/articles/match-report/alone-top-nadal-wins-record-21st-major-singles-title",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2022-01-30 나달 2-6 6-7(5) 6-4 6-4 7-5"
+          ]
+        },
+        {
+          "id": "atp-iw23",
+          "url": "https://www.atptour.com/en/news/alcaraz-medvedev-indian-wells-2023-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2023-03-19 알카라스 6-3 6-2, 19연승 종료"
+          ]
+        },
+        {
+          "id": "atp-mia23",
+          "url": "https://www.atptour.com/en/news/medvedev-sinner-miami-2023-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2023-04-02 시너 7-5 6-3"
+          ]
+        },
+        {
+          "id": "atp-rom23",
+          "url": "https://www.atptour.com/en/news/medvedev-rune-rome-2023-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2023-05-21 루네 7-5 7-5, 여섯 번째 마스터스, 첫 클레이 타이틀"
+          ]
+        },
+        {
+          "id": "uso-23draw",
+          "url": "https://www.usopen.org/en_US/scores/draws/2023_MS_draw.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2023 USO 결승 조코비치 6-3 7-6(5) 6-3"
+          ]
+        },
+        {
+          "id": "ao-24",
+          "url": "https://ausopen.com/articles/news/sinner-winner-italian-takes-first-major-ao-2024",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2024-01-28 시너 3-6 3-6 6-4 6-4 6-3(시너 기준)"
+          ]
+        },
+        {
+          "id": "atp-iw24",
+          "url": "https://www.atptour.com/en/news/alcaraz-medvedev-indian-wells-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2024-03-17 알카라스 7-6(5) 6-1"
+          ]
+        },
+        {
+          "id": "ao-honour",
+          "url": "https://ausopen.com/history/honour-roll/mens-singles",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2021·2022·2024 AO 결승 점수"
+          ]
+        },
+        {
+          "id": "atp-mtl26-dbl",
+          "url": "https://www.atptour.com/en/news/montreal-2026-doubles-rolling-report",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2026 몬트리올 복식 메드베데프/마로찬 8강, 결승 아님(누락된 복식 결승 없음 확인용)"
+          ]
+        },
+        {
+          "id": "atp-iw26-dbl",
+          "url": "https://www.atptour.com/en/news/indian-wells-2026-doubles-entry-list",
+          "official": true,
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2026 인디언웰스 복식 메드베데프/티엔 출전(결승 아님 확인용)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-23T22:52:28+09:00",
+  "postReviewEdits": []
+}

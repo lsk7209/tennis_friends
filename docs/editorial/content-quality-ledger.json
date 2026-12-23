@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:36:57.644Z",
+  "updatedAt": "2026-12-23T14:02:52.321Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -82639,9 +82639,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 44 ATP author R (executor)",
+      "readerQuestion": "알렉산더 즈베레프는 어떤 큰 대회에서 우승하고 결승에 올랐으며, 지금 어떤 위치에 있는 선수인가?",
       "differentiation": null,
       "before": {
         "contentHash": "4eac9416a5bfcf09f8aff6bbe7b4be5aa63e6a0af113a6ff00791b36452dcd04",
@@ -82652,18 +82652,143 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "d549ae48a40441a8a688c944a94b2c8b63b85f0f4d6f3ce4eed9636d975a0af0",
-        "scores": {},
-        "score": null,
+        "contentHash": "968b24967b5a1108dfd83f4fea02f4a2f24f82c96967355a92d90c98e7b02ebb",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/30350-a.zverev",
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "함부르크·1.98m·오른손잡이",
+            "현재·최고 단식 1위, 복식 107위·최고 68위",
+            "단식 26·복식 3 타이틀",
+            "그랜드슬램 단식 연도별 표(2020 USO·2024 RG·2025 AO·2026 윔블던 준우승, 2026 RG·USO 우승, 2026 AO 4강, 2022 윔블던·USO 없음)와 복식 2016 RG 1회전만"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-R-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/9722bcd371f145fdbe25acd1bb5af56b.pdf",
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2026년 10월 17일(토) 상하이 4강일 노트",
+            "'aims to reach his 14th ATP Masters 1000 final', 시리즈 표 마스터스 결승 13회",
+            "'aims to advance to his 45th tour-level final (24-18)', 현역 결승 순위표 44회",
+            "7 마스터스 1000 타이틀, 26 커리어 타이틀, 2026년 2타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-R-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/55c39488a80d4f20809ccb1c28b76918.pdf?sc=0&hash=3C13BC2DE73C186C772862B6A07312D6",
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2021년 5월 14일 노트, 상대 전적표 '18 Rome F Rafael Nadal 6-1 1-6 6-3'",
+            "당시 마스터스 1000 결승 8회·우승 4회"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-R-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://mutuamadridopen.com/zverev-conquista-madrid/",
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2018 마드리드 결승 즈베레프가 팀을 6-4, 6-4로 꺾음, 기사 날짜 2018-05-13"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-R-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://mutuamadridopen.com/en/alcaraz-this-win-gives-me-a-lot-of-confidence-to-go-for-roland-garros/",
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2022-05-08 마드리드 결승 알카라스 6-3, 6-1 승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-R-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/zverev-medvedev-paris-2020-sunday-final",
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2020-11-08 파리 결승 메드베데프 5-7, 6-4, 6-1 승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-R-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/monte-carlo-doubles-2024",
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2024-04-14(일) 몬테카를로 복식 결승 Sander Gille·Joran Vliegen이 멜루·즈베레프에게 5-7, 6-3, 10-5 승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-R-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/melo-zverev-acapulco-2026-doubles-qfs",
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2017 몽펠리에·2019 아카풀코 복식 우승(형 미샤와)",
+            "2024 몬테카를로 멜루와 결승 진출"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-R-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/acapulco-santiago-2026-doubles-finals-saturday",
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2026-03-01 아카풀코 복식 우승, 멜루와 얼러·갤러웨이 조에 6-3, 6-4, 2019년 이후 첫 복식 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-R-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/zverev-shanghai-2026-reaction-saturday",
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2026-10-17 상하이 4강 다비도비치 포키나에게 5-7, 6-4, 6-3 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-R-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/zverev-de-minaur-vienna-2026-sf",
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2026-10-31 빈 4강 드미노르에게 6-4, 1-6, 7-6(4) 패(최신 결승 합계 판단용)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-R-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-results",
+          "checkedAt": "2026-12-24T00:05:00+09:00",
+          "claims": [
+            "2026-11-22(일) 파이널스 결승 알카라스 6-2, 7-6(7) 승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-R-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-23T23:02:23+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-R-editorial-review.json",
+        "contentHash": "968b24967b5a1108dfd83f4fea02f4a2f24f82c96967355a92d90c98e7b02ebb"
       },
       "checks": [],
       "deployment": {
@@ -82677,7 +82802,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88291,9 +88416,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 44 ATP author S (executor)",
+      "readerQuestion": "다닐 메드베데프는 어떤 큰 대회 결승과 그랜드슬램 기록을 남겼고, 2026년 시즌은 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "b4e31342d23efeebedd0766640ea3277f5596703454128f1a5583d485316457b",
@@ -88304,18 +88429,299 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "754c5378a49bd687f333de437228f5d8689a43f092fcce9e79e930cfc9b396c6",
-        "scores": {},
-        "score": null,
+        "contentHash": "6bd4d00ef0747481bd7d34f80d15402513369732efe236e2bc18528c7459d59f",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/28836-d.medvedev",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "키 1.98m, 오른손잡이, 모스크바",
+            "최고 단식 1위, 최고 복식 170위, 현재 단식 5위",
+            "단식 타이틀 25, 복식 0",
+            "그랜드슬램 단식 연도별 표 2017-2026(AO 결승 2021·22·24, RG 8강 2021, 윔블던 4강 2023·24, USO 우승 2021·결승 2019·23, 2026 4R/1R/3R/4R)",
+            "복식 2017 RG 1R, USO 2R"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/daniil-medvedev/mm58/bio",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "역대 최장신 1위, 2022년 16주",
+            "25개 중 23개 하드",
+            "2019 6연속 결승",
+            "2020 파이널스·20연승",
+            "2021 63승·연말 2위·팀 우승",
+            "2023 5개 타이틀·5연속 결승",
+            "2019-2024 연말 톱10",
+            "2026 두바이 두 번째·알마티 방어 (2026-11-16 갱신)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/medvedev-number-one-profile",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "첫 1위 2022-02-28, 16주"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/medvedev-basilashvili-almaty-2026-final",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2026-10-25 바실라시빌리 6-7(6) 6-1 6-3, 25번째 타이틀, 첫 타이틀 방어 (본문은 '청두'로 오기)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/medvedev-rublev-hangzhou-2026-final",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2026 항저우 우승(루블레프 7-5 6-4), 시즌 세 번째·통산 24번째"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/daniil-medvedev-nitto-atp-finals-2026-qualification",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2026 타이틀 4개(브리즈번·두바이·항저우·알마티), 통산 25, 2025 불참"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/zverev-medvedev-nitto-atp-finals-2026-saturday",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2026-11-21 4강 즈베레프에게 6-7(0) 4-6 패, 54-22, 세계 5위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/sinner-medvedev-indian-wells-2026-final",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2026-03-15 시너에게 6-7(6) 6-7(4) 패, 4강 알카라스 격파"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/a60e46b7bbeb45e792ae26e8a28e5caf.pdf",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2021 파리 결승 조코비치 4-6 6-3 6-3(조코비치 기준)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/7b3d8082616646e685585490b773e01e.pdf",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2019 몬트리올 결승 나달 6-3 6-0, 2019 USO 결승 점수"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/cincinnati-2019-final-medvedev-goffin",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2019-08-18 고팽 7-6(3) 6-4"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/us-open-2019-final-nadal-medvedev",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2019-09-08 나달 7-5 6-3 5-7 4-6 6-4, 4시간 49분"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/medvedev-zverev-shanghai-2019-final",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2019-10-13 즈베레프 6-4 6-1"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/zverev-medvedev-paris-2020-sunday-final",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2020-11-08 즈베레프 5-7 6-4 6-1, 네 번의 결승에서 세 번째 마스터스"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/thiem-medvedev-nitto-atp-finals-2020-championship",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2020-11-22 팀 4-6 7-6(2) 6-4, 무패, 시즌 최종전 톱3 전승 최초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/djokovic-australian-open-2021-big-titles",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2021-02-21 조코비치 7-5 6-2 6-2"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/medvedev-opelka-toronto-final-2021-sunday",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2021-08-15 오펠카 6-4 6-3"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/djokovic-medvedev-us-open-2021-final",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2021-09-12 조코비치 6-4 6-4 6-4, 캘린더 그랜드슬램 도전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/medvedev-zverev-nitto-atp-finals-2021-sunday",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2021-11-21 즈베레프에게 4-6 4-6 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/articles/match-report/alone-top-nadal-wins-record-21st-major-singles-title",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2022-01-30 나달 2-6 6-7(5) 6-4 6-4 7-5"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/alcaraz-medvedev-indian-wells-2023-final",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2023-03-19 알카라스 6-3 6-2, 19연승 종료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/medvedev-sinner-miami-2023-final",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2023-04-02 시너 7-5 6-3"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/medvedev-rune-rome-2023-final-sunday",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2023-05-21 루네 7-5 7-5, 여섯 번째 마스터스, 첫 클레이 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2023_MS_draw.pdf",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2023 USO 결승 조코비치 6-3 7-6(5) 6-3"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/articles/news/sinner-winner-italian-takes-first-major-ao-2024",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2024-01-28 시너 3-6 3-6 6-4 6-4 6-3(시너 기준)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/alcaraz-medvedev-indian-wells-2024-final",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2024-03-17 알카라스 7-6(5) 6-1"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/history/honour-roll/mens-singles",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2021·2022·2024 AO 결승 점수"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/montreal-2026-doubles-rolling-report",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2026 몬트리올 복식 메드베데프/마로찬 8강, 결승 아님(누락된 복식 결승 없음 확인용)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/indian-wells-2026-doubles-entry-list",
+          "checkedAt": "2026-12-23T23:20:00+09:00",
+          "claims": [
+            "2026 인디언웰스 복식 메드베데프/티엔 출전(결승 아님 확인용)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-23T22:52:28+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch44-S-editorial-review.json",
+        "contentHash": "6bd4d00ef0747481bd7d34f80d15402513369732efe236e2bc18528c7459d59f"
       },
       "checks": [],
       "deployment": {
@@ -88329,7 +88735,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
