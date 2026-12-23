@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:42:23.581Z",
+  "updatedAt": "2026-12-13T23:38:09.207Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -38489,9 +38489,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 4 volley-wrist author (executor)",
+      "readerQuestion": "발리를 처음 배울 때 손목이 흔들리거나 꺾이면, 손목 말고 무엇부터 점검해야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "9737b66f2e16584f727464cf9a0aa494248a05a920c1311d4a17b5bc81139567",
@@ -38501,18 +38501,109 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3430b36ac006adde1e79c849d43be5fc009c570742ce00d6f60286f65d7355fb",
-        "scores": {},
-        "score": null,
+        "contentHash": "d8fef979edb3a64fc705d533110f41ffeb2c96c6a582bfd5f2fd1118646ca719",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "주황·초록 단계 Wrist and forearm remain stable·Racquet head above the wrist, 노랑 단계 Wrist and forearm stable만",
+            "빨간 공 블록 발리·Step forward·이스턴→콘티넨탈",
+            "Racquet face is vertical through the contact zone"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--volleys.html",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "콘티넨탈 그립, 몸 옆에서 맞히기, fly swatter, squeeze and freeze, trying to do too much"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/florida/inside-florida-tennis--mastering-the-volley.html",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "As junior players… soft hands, relaxed grip, and no white knuckles",
+            "손가락으로만 쥐기",
+            "네트 가까이에서 10개, 한 걸음씩 물러나 서비스 라인까지",
+            "작성자 역할 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-improve-your-tennis-volleys/",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "chopper grip V자, 같은 그립으로 양쪽 발리, continental 단어 없음",
+            "가슴 앞 높이, no swing·block·punch·high-five, 몸 앞, strings always facing target, 네트 거리"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "GP 7항목·111 7항목 전체와 or 표현",
+            "골절·감염 신호 문장",
+            "자가관리(얼음 20분/2~3시간, 2~3일 열 피하기, 세게 쥐지 않기)",
+            "Do not try to diagnose the cause yourself"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "팔꿈치 바깥 통증, 쥐거나 손목 움직일 때 악화, 손목·아래팔 반복 비틀기와 테니스",
+            "적어도 2주 뒤 GP, 응급 섹션 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/wrist-sprains",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "뻗은 손으로 넘어짐, 48시간(2 full days), 심한 부상 의심 시 빠른 진료, 날짜 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "라켓 종목 기술·장비 위험 요인, 장비 점검 권유, 날짜 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T08:35:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json",
+        "contentHash": "d8fef979edb3a64fc705d533110f41ffeb2c96c6a582bfd5f2fd1118646ca719"
       },
       "checks": [],
       "deployment": {
@@ -38526,7 +38617,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -38540,9 +38631,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 4 volley-wrist author (executor)",
+      "readerQuestion": "발리에서 손목이 흔들리는 습관을 파트너와 20분 동안 어떤 순서로 연습하면 되나?",
       "differentiation": null,
       "before": {
         "contentHash": "03cb9122dc0c57b9dbfd25411d1de94e52f2fc41d03d108d9d94c9545601e69f",
@@ -38552,18 +38643,86 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5c7522e83f5f79da1cfbee9f3bf196d7f2c6a55bad79b276beb417ddc672ec68",
-        "scores": {},
-        "score": null,
+        "contentHash": "3d6a74ddc58016d51f55483a525ec8fdad2a040667bfa80bc94548683d5122bb",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/florida/inside-florida-tennis--mastering-the-volley.html",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "네트 가까이 시작, 10개 넘기면 백핸드, 한 걸음씩 물러나 서비스 라인",
+            "작성자 역할 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "빨간 공 블록 발리와 Step forward 동시 포함",
+            "주황 공 반대발 내딛기·손목과 아래팔 안정·헤드 손목 위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--volleys.html",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "trying to do too much, squeeze and freeze, 몸 옆에서 맞히기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "Always take time to warm up and stretch, 30초 유지, 날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.betterhealth.vic.gov.au/health/HealthyLiving/tennis-preventing-injury",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "correct serving and stroke action… particularly to the elbow and wrist",
+            "Stop playing immediately… don't resume until completely recovered",
+            "검토 30-08-2013"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "stop or cut down activities",
+            "111 항목(심한 통증, 움직이거나 쥘 수 없음, snap 소리, 감각 소실)과 GP 항목 일부"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T08:35:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json",
+        "contentHash": "3d6a74ddc58016d51f55483a525ec8fdad2a040667bfa80bc94548683d5122bb"
       },
       "checks": [],
       "deployment": {
@@ -38577,7 +38736,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -38591,9 +38750,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 4 volley-wrist author (executor)",
+      "readerQuestion": "발리 손목을 안정시킬 때 초보와 중급은 각각 무엇을 먼저 다듬어야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "51d443247e3914341cbc988a074d8edc75a8666ae8b7e2fb8f6455619c2af30c",
@@ -38603,18 +38762,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "017949a687570ffa85c154eebf3ce5a5a1ff98786729e0a36bf0dbcee1cf55b1",
-        "scores": {},
-        "score": null,
+        "contentHash": "02b0ec1c5ea8523f0cd846fa4966ff82461ecbe6ea49e14b0a6ff6a2fce073cf",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--volleys.html",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "beginners/intermediate/advanced 구분, fly swatter, squeeze and freeze, steps into the ball more, step size로 방향·깊이, harder you step and squeeze the farther"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "빨간 공 이스턴→콘티넨탈, 블록, Step forward",
+            "주황·초록·노랑 shoulder turn backswing, 라켓 목 받치기, 반대발 내딛기(노랑은 contact point 쪽)",
+            "헤드 손목 위는 주황·초록, 손목·아래팔 안정은 주황·초록·노랑",
+            "Racquet follows a path towards the target 주황·초록·노랑",
+            "노랑 slight descending… backspin",
+            "연령 표기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://itfcoachingreview.com/index.php/journal/article/download/405/1421/2129",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "체크리스트 Hitting zone의 catching·stable racquet face·wrist chop",
+            "본문 jab or chop",
+            "impact point ideally around chest height, knee to head, legs bending",
+            "novice to advanced, 단계 구분 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/florida/inside-florida-tennis--mastering-the-volley.html",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "10개 넘기기 연습 기준",
+            "작성자 역할 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "라켓 종목 기술·장비 위험 요인, 날짜 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T08:35:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json",
+        "contentHash": "02b0ec1c5ea8523f0cd846fa4966ff82461ecbe6ea49e14b0a6ff6a2fce073cf"
       },
       "checks": [],
       "deployment": {
@@ -38628,7 +38850,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -38642,9 +38864,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 4 volley-wrist author (executor)",
+      "readerQuestion": "경기 뒤 발리 실수를 어떻게 적어야 손목 문제인지 발·거리 문제인지 구분할 수 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "a2be6e09e9738e5d458438c2498a5818064b5a0943d68d6bd0190761126c235b",
@@ -38654,18 +38876,93 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "fcfec2103baa7de7d222208f5681e6fcd89f221e7edf2dd8a8e017ccfeb91512",
-        "scores": {},
-        "score": null,
+        "contentHash": "c7e4c49889a1247d6387ca4d2aaf1bee944fbac20fe75a4bc0e4a84d361169f8",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/florida/inside-florida-tennis--mastering-the-volley.html",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "constantly hitting into the bottom of the net… Don't wait… stand in one place and reach",
+            "If you swing your racket, the ball will likely go out of bounds",
+            "작성자 역할 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--volleys.html",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "harder you step and squeeze the farther, fly swatter, squeeze and freeze"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114384_Technique_Stroke_Fundamentals/",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "Volleys with little racket motion require greater grip forces",
+            "HPCP Study Guide 발췌, 작성자·날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-improve-your-tennis-volleys/",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "너무 멀면 발밑·패싱 공에 취약"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://itfcoachingreview.com/index.php/journal/article/download/405/1421/2129",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "가슴 높이 이상, 무릎~머리, 다리 굽혀 높이 맞추기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "쥐거나 손목 움직일 때 악화, 적어도 2주 뒤 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "111 항목 일부(심한 통증, 움직이거나 쥘 수 없음, 감각 소실)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T08:35:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json",
+        "contentHash": "c7e4c49889a1247d6387ca4d2aaf1bee944fbac20fe75a4bc0e4a84d361169f8"
       },
       "checks": [],
       "deployment": {
@@ -38679,7 +38976,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -38693,9 +38990,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 4 volley-wrist author (executor)",
+      "readerQuestion": "발리에서 손목을 고정하라는 말을 잘못 받아들이면 어떤 실수가 생기고, 대신 무엇을 해야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "bed4667983b5c540eef0a45d5253a9e3e65c333be99418114a788b5d0a3b8a36",
@@ -38705,18 +39002,121 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "65732e518687537e92b811b6fed4652868d7e717645cbb61620584dfd3ab89d2",
-        "scores": {},
-        "score": null,
+        "contentHash": "693d2e09efb1adb7589b93488aca2259189d0aaf933275410e2c8abd14b419fb",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/florida/inside-florida-tennis--mastering-the-volley.html",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "soft hands, relaxed grip, and no white knuckles(주니어 맥락)",
+            "손가락으로 쥐면 more mobility of the racquet head, less tension",
+            "휘두르면 아웃, 네트 아래 실수 시 기다리거나 팔만 뻗지 않기",
+            "작성자 역할 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--volleys.html",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "Elliott Pettit of USTA Player Development, squeeze and freeze, step·squeeze와 거리"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114384_Technique_Stroke_Fundamentals/",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "little racket motion require greater grip forces"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-improve-your-tennis-volleys/",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "chopper grip 양쪽 같은 그립, no swing·block·punch, continental 단어 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/wp-content/uploads/2014/11/Technical-and-Tactical-fundamentals-guidelines_low-res.pdf",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "콘티넨탈 그립, 라켓 목 받치기(주황·초록·노랑), 빨간 공 한 걸음, 주황부터 반대발 내딛기, 헤드 손목 위(주황·초록), 손목·아래팔 안정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://itfcoachingreview.com/index.php/journal/article/download/405/1421/2129",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "Grip: Continental, Eastern backhand if time for grip change",
+            "knee to head, legs bending and flexing"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "활동 피하거나 줄이기, forearm strap or wrist or elbow brace from pharmacies, 적어도 2주 뒤 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "기술·장비 위험 요인, 장비 점검 권유, 날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "111 항목 일부(심한 통증, 움직이거나 쥘 수 없음, snap 소리, 감각 소실)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.betterhealth.vic.gov.au/health/HealthyLiving/tennis-preventing-injury",
+          "checkedAt": "2026-12-14T08:35:00+09:00",
+          "claims": [
+            "즉시 멈추고 완전히 회복할 때까지 치지 않기, 검토 2013"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T08:35:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-volley-editorial-review.json",
+        "contentHash": "693d2e09efb1adb7589b93488aca2259189d0aaf933275410e2c8abd14b419fb"
       },
       "checks": [],
       "deployment": {
@@ -38730,7 +39130,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -38744,9 +39144,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 4 smash-backpedal author (executor)",
+      "readerQuestion": "스매시하러 뒤로 물러날 때 처음 연습하기 전에 무엇을 확인하고, 넘어지면 언제 멈추고 진료를 받아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c85f3771a69acabc6cd48486fd1749df48145b4f83f32e8512fe0c73495761c1",
@@ -38756,18 +39156,112 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "29f9ebb23c58e714edeb88ed00447083802bc4669d5308fafbbeaada2ce8e708",
-        "scores": {},
-        "score": null,
+        "contentHash": "4d8427183496a7a093a70fa4a04f542ddc32d7c5199d6db62fba61a3620c7372",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.activesgcircle.gov.sg/learn/tennis/how-to-execute-a-tennis-overhead",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Sport Singapore ActiveSG Circle, 날짜 없음",
+            "어깨를 옆으로 돌려 왼쪽 어깨가 네트를 향하게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/improve-your-tennis-footwork-on-court-with-these-simple-tips/",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "LTA 코치 Matt Smith",
+            "sidesteps, cross-over, run 세 가지 기본 움직임",
+            "오버헤드·스매시 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus head tennis professional, 날짜 없음",
+            "공 뒤에 자리 잡기",
+            "반대 손 손바닥으로 머리 위·몸보다 살짝 앞에서 막기, 이후 손가락 위로 잡기",
+            "위치 잡기·풋워크 향상, 머리 위가 아니라 머리 앞에서 치기",
+            "라켓 준비·체중 이동·점프는 다루지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "cold muscles more prone to injury",
+            "jumping jacks, stationary cycling, running or walking in place 3~5분, 30초 스트레칭",
+            "good support tennis shoes to prevent ankle injuries",
+            "ball of foot 착지 피하기(아킬레스건)",
+            "서브·오버헤드에서 허리 불필요하게 젖히지 말고 무릎 굽히기",
+            "검토일 표기 없음, 코트 위 공 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/head-injury-and-concussion/",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "2025-05-29 검토",
+            "999 목록 14개(원문 대조)",
+            "111 목록 5개, GP 2개",
+            "usually look after at home, adult at least first 24 hours",
+            "A&E에 직접 운전해 가지 않기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "2024-04-23 검토",
+            "999 or A&E 4개와 Do not drive",
+            "111 목록 6개(마지막: very high temperature, or feel hot, cold or shivery)",
+            "GP 1개",
+            "PRICE 2~3일, ice up to 20 min every 2~3 h",
+            "2주, 최대 8주 격한 운동 피하기, 심하면 몇 달"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "2024-01-17 갱신, AAP Council on Sports Medicine and Fitness",
+            "응급실 신호 7개(Showing signs of broken bones, teeth or joints 포함)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T08:35:50+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json",
+        "contentHash": "4d8427183496a7a093a70fa4a04f542ddc32d7c5199d6db62fba61a3620c7372"
       },
       "checks": [],
       "deployment": {
@@ -38781,7 +39275,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -38795,9 +39289,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 4 smash-backpedal author (executor)",
+      "readerQuestion": "파트너와 20분 동안 스매시하러 뒤로 물러나는 동작을 어떤 순서로 연습하고, 언제 다음 단계로 넘어가거나 멈춰야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "162941025aafa0fb960afa790aa920e951c0f1158e1f9e054164e0a0c5c1c171",
@@ -38807,18 +39301,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "95d9a237fb344d4cd9823c37ed6b536f511ec648062a8f083965b3afa32df84d",
-        "scores": {},
-        "score": null,
+        "contentHash": "de6e2ff29c43020d54db14278d7ac33d7230a38c841c33202b0785caf55589be",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus head tennis professional, 날짜 없음",
+            "공 뒤에 자리 잡기",
+            "반대 손 손바닥으로 머리 위·몸보다 살짝 앞에서 막기, 이후 손가락 위로 잡기",
+            "위치 잡기·풋워크 향상, 머리 위가 아니라 머리 앞에서 치기",
+            "라켓 준비·체중 이동·점프는 다루지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "cold muscles more prone to injury",
+            "jumping jacks, stationary cycling, running or walking in place 3~5분, 30초 스트레칭",
+            "good support tennis shoes to prevent ankle injuries",
+            "ball of foot 착지 피하기(아킬레스건)",
+            "서브·오버헤드에서 허리 불필요하게 젖히지 말고 무릎 굽히기",
+            "검토일 표기 없음, 코트 위 공 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/head-injury-and-concussion/",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "2025-05-29 검토",
+            "999 목록 14개(원문 대조)",
+            "111 목록 5개, GP 2개",
+            "usually look after at home, adult at least first 24 hours",
+            "A&E에 직접 운전해 가지 않기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "2024-04-23 검토",
+            "999 or A&E 4개와 Do not drive",
+            "111 목록 6개(마지막: very high temperature, or feel hot, cold or shivery)",
+            "GP 1개",
+            "PRICE 2~3일, ice up to 20 min every 2~3 h",
+            "2주, 최대 8주 격한 운동 피하기, 심하면 몇 달"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T08:35:50+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json",
+        "contentHash": "de6e2ff29c43020d54db14278d7ac33d7230a38c841c33202b0785caf55589be"
       },
       "checks": [],
       "deployment": {
@@ -38832,7 +39389,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -38846,9 +39403,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 4 smash-backpedal author (executor)",
+      "readerQuestion": "스매시하러 뒤로 물러나는 연습은 처음 배울 때와 익숙해진 뒤에 무엇이 달라지고, 언제 다음 단계로 넘어가면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "6b337b3519e9e17a53aa89f78d5742065a45d134fed60f8f3823bc8a837e7cef",
@@ -38858,18 +39415,66 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c9f44d34ac7b6ebc9cb1510be9f78b8bd164e8c9687576bff4696410afd8bb27",
-        "scores": {},
-        "score": null,
+        "contentHash": "644abfd81f7268c05861979225a6c16fd67677420e4641e08aaf58db7138c53f",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus head tennis professional, 날짜 없음",
+            "공 뒤에 자리 잡기",
+            "반대 손 손바닥으로 머리 위·몸보다 살짝 앞에서 막기, 이후 손가락 위로 잡기",
+            "위치 잡기·풋워크 향상, 머리 위가 아니라 머리 앞에서 치기",
+            "라켓 준비·체중 이동·점프는 다루지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/siteassets/coach-hub/resources/off-court/mark-kovacs-movement.pdf",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "iTPA 브랜딩, Mark Kovacs, 날짜 없음",
+            "드롭스텝 정의(dominant leg behind, hip turn, arc, greater room to setup)",
+            "감속: groundstrokes·volleys 준비·회복, 서브 착지; Poor deceleration = increased chance of injury",
+            "오버헤드·로브 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "cold muscles more prone to injury",
+            "jumping jacks, stationary cycling, running or walking in place 3~5분, 30초 스트레칭",
+            "good support tennis shoes to prevent ankle injuries",
+            "ball of foot 착지 피하기(아킬레스건)",
+            "서브·오버헤드에서 허리 불필요하게 젖히지 말고 무릎 굽히기",
+            "검토일 표기 없음, 코트 위 공 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T08:35:50+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json",
+        "contentHash": "644abfd81f7268c05861979225a6c16fd67677420e4641e08aaf58db7138c53f"
       },
       "checks": [],
       "deployment": {
@@ -38883,7 +39488,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -38897,9 +39502,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 4 smash-backpedal author (executor)",
+      "readerQuestion": "경기 중 스매시를 놓쳤을 때 무엇을 기록해야 다음 연습에서 고칠 것을 정할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "bea68139b4ae38108c79a75bb67fbadd7440f5fb7a8091e1050744e5fd3a47a2",
@@ -38909,18 +39514,53 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2283d478c06e38380eea73fa09f1ae432410b7d5e920958c839e854dee1eac0d",
-        "scores": {},
-        "score": null,
+        "contentHash": "982cd38a23a631537b07d2fdf3240500f0a100412d45dfc243ba554e431ba77b",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus head tennis professional, 날짜 없음",
+            "공 뒤에 자리 잡기",
+            "반대 손 손바닥으로 머리 위·몸보다 살짝 앞에서 막기, 이후 손가락 위로 잡기",
+            "위치 잡기·풋워크 향상, 머리 위가 아니라 머리 앞에서 치기",
+            "라켓 준비·체중 이동·점프는 다루지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "2023-05-22 검토, 다음 검토 2026-05-22(경과)",
+            "GP 2개",
+            "urgent GP/111 9개(sudden or very bad 등)",
+            "Do/Don't 목록",
+            "999 박스 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T08:35:50+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json",
+        "contentHash": "982cd38a23a631537b07d2fdf3240500f0a100412d45dfc243ba554e431ba77b"
       },
       "checks": [],
       "deployment": {
@@ -38934,7 +39574,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -38948,9 +39588,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 4 smash-backpedal author (executor)",
+      "readerQuestion": "스매시하러 뒤로 물러날 때 어떤 동작을 피해야 하고, 각각 어떻게 바로잡나요?",
       "differentiation": null,
       "before": {
         "contentHash": "5602aa4f38c0ce1118dec4cd8ce9506b58e8671b95cbee6c1c99c7674595a02f",
@@ -38960,18 +39600,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "93c461efd017c46dc81cc1c633ce276d5b0c380e502112ebce8f8e742540c140",
-        "scores": {},
-        "score": null,
+        "contentHash": "039ac626d5a5284591068453078b4b18f90619d20189835521850a89e955a40c",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus head tennis professional, 날짜 없음",
+            "공 뒤에 자리 잡기",
+            "반대 손 손바닥으로 머리 위·몸보다 살짝 앞에서 막기, 이후 손가락 위로 잡기",
+            "위치 잡기·풋워크 향상, 머리 위가 아니라 머리 앞에서 치기",
+            "라켓 준비·체중 이동·점프는 다루지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "cold muscles more prone to injury",
+            "jumping jacks, stationary cycling, running or walking in place 3~5분, 30초 스트레칭",
+            "good support tennis shoes to prevent ankle injuries",
+            "ball of foot 착지 피하기(아킬레스건)",
+            "서브·오버헤드에서 허리 불필요하게 젖히지 말고 무릎 굽히기",
+            "검토일 표기 없음, 코트 위 공 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/head-injury-and-concussion/",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "2025-05-29 검토",
+            "999 목록 14개(원문 대조)",
+            "111 목록 5개, GP 2개",
+            "usually look after at home, adult at least first 24 hours",
+            "A&E에 직접 운전해 가지 않기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-14T08:20:00+09:00",
+          "claims": [
+            "2024-04-23 검토",
+            "999 or A&E 4개와 Do not drive",
+            "111 목록 6개(마지막: very high temperature, or feel hot, cold or shivery)",
+            "GP 1개",
+            "PRICE 2~3일, ice up to 20 min every 2~3 h",
+            "2주, 최대 8주 격한 운동 피하기, 심하면 몇 달"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T08:35:50+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch4-smash-editorial-review.json",
+        "contentHash": "039ac626d5a5284591068453078b4b18f90619d20189835521850a89e955a40c"
       },
       "checks": [],
       "deployment": {
@@ -38985,7 +39688,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
