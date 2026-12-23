@@ -11,6 +11,8 @@ import { Textarea } from '@/components/ui/textarea';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Checkbox } from '@/components/ui/checkbox';
 import {ArrowLeft, Plus, Minus, Trophy, Users, Target, Save, CheckCircle} from 'lucide-react';
+import SavedMatchRecords from '@/components/match-recorder/SavedMatchRecords';
+import { saveMatchRecord } from '@/lib/match-records';
 
 interface MatchData {
   date: string;
@@ -29,24 +31,33 @@ interface MatchData {
   improvementPoints: string[];
 }
 
+const todayLocal = () => {
+  const now = new Date();
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+};
+
+const createEmptyMatch = (): MatchData => ({
+  date: todayLocal(),
+  opponent: '',
+  courtType: '',
+  matchType: 'singles',
+  sets: [
+    { setNumber: 1, myScore: 0, opponentScore: 0 }
+  ],
+  result: 'win',
+  duration: '',
+  weather: '',
+  notes: '',
+  improvementPoints: []
+});
+
 export default function MatchRecorderTest() {
-  const [matchData, setMatchData] = useState<MatchData>({
-    date: new Date().toISOString().split('T')[0],
-    opponent: '',
-    courtType: '',
-    matchType: 'singles',
-    sets: [
-      { setNumber: 1, myScore: 0, opponentScore: 0 }
-    ],
-    result: 'win',
-    duration: '',
-    weather: '',
-    notes: '',
-    improvementPoints: []
-  });
+  const [matchData, setMatchData] = useState<MatchData>(createEmptyMatch);
 
   const [currentStep, setCurrentStep] = useState(1);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [saveFailed, setSaveFailed] = useState(false);
 
   const improvementOptions = [
     '포핸드 정확도',
@@ -100,22 +111,27 @@ export default function MatchRecorderTest() {
     return wonSets > lostSets ? 'win' : 'loss';
   };
 
-  const handleSubmit = async () => {
+  const handleSubmit = () => {
     setIsSubmitting(true);
+    setSaveFailed(false);
 
-    // 실제로는 여기서 데이터를 저장하는 API 호출
-    const _finalData = {
+    const saved = saveMatchRecord({
       ...matchData,
       result: calculateResult()
-    };
-
-    // 경기 기록 데이터 저장 완료 (프로덕션에서는 로그 제거)
-
-    // 저장 시뮬레이션
-    await new Promise(resolve => setTimeout(resolve, 2000));
+    });
 
     setIsSubmitting(false);
-    setCurrentStep(4); // 완료 단계로 이동
+    if (saved) {
+      setCurrentStep(4); // 완료 단계로 이동
+    } else {
+      setSaveFailed(true);
+    }
+  };
+
+  const startNewRecord = () => {
+    setMatchData(createEmptyMatch());
+    setSaveFailed(false);
+    setCurrentStep(1);
   };
 
   const getScoreDisplay = () => {
@@ -137,7 +153,7 @@ export default function MatchRecorderTest() {
             테니스 경기 기록하기
           </h1>
           <p className="text-gray-600 dark:text-gray-300">
-            경기를 체계적으로 기록하고 분석하여 실력 향상을 추적하세요
+            경기 기록은 이 기기의 이 브라우저에만 저장되고 서버로 보내지 않습니다
           </p>
         </div>
 
@@ -236,6 +252,13 @@ export default function MatchRecorderTest() {
               </div>
             </CardContent>
           </Card>
+        )}
+
+        {currentStep === 1 && (
+          <section className="mt-10">
+            <h2 className="text-xl font-semibold text-gray-900 dark:text-white mb-4">내 경기 기록</h2>
+            <SavedMatchRecords emptyText="아직 이 브라우저에 저장된 경기 기록이 없습니다. 위 단계를 따라 첫 기록을 남겨 보세요." />
+          </section>
         )}
 
         {/* Step 2: Score Recording */}
@@ -390,6 +413,12 @@ export default function MatchRecorderTest() {
                 </div>
               </div>
 
+              {saveFailed && (
+                <p role="alert" className="text-sm text-rose-600">
+                  이 브라우저가 저장소 사용을 막고 있거나 공간이 부족해 기록을 저장하지 못했습니다. 입력한 내용은 이 화면에 남아 있으니 따로 적어 두세요.
+                </p>
+              )}
+
               <div className="flex gap-4">
                 <Button variant="outline" onClick={() => setCurrentStep(2)}>
                   이전 단계
@@ -420,16 +449,19 @@ export default function MatchRecorderTest() {
                 <CheckCircle className="w-8 h-8 text-green-600 dark:text-green-400" />
               </div>
               <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
-                경기 기록이 완료되었습니다!
+                이 브라우저에 경기 기록을 저장했습니다
               </h3>
               <p className="text-gray-600 dark:text-gray-300 mb-8">
-                체계적인 경기 기록으로 실력 향상을 추적해보세요
+                아래 목록에서 지금까지 저장한 기록을 볼 수 있습니다
               </p>
+              <div className="mb-8 text-left">
+                <SavedMatchRecords />
+              </div>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button asChild className="bg-amber-500 hover:bg-amber-600"><Link href="/utility/match-recorder/test">
-                    <Plus className="w-4 h-4 mr-2" />
-                    새 경기 기록하기
-                  </Link></Button>
+                <Button onClick={startNewRecord} className="bg-amber-500 hover:bg-amber-600">
+                  <Plus className="w-4 h-4 mr-2" />
+                  새 경기 기록하기
+                </Button>
                 <Button asChild variant="outline"><Link href="/utility">
                     다른 도구 둘러보기
                   </Link></Button>
