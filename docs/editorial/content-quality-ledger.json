@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:39:09.185Z",
+  "updatedAt": "2026-12-23T15:11:44.297Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -81422,9 +81422,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 46 ATP author X (executor)",
+      "readerQuestion": "아드리안 만나리노는 어떤 기록을 가진 선수이고 결승·그랜드슬램 성적은 어떤가요?",
       "differentiation": null,
       "before": {
         "contentHash": "1fecaf277d03a8b84063d4f00532a219e978b091ca932e8bc81ea0f58246cafa",
@@ -81435,18 +81435,243 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "c8b80aa90d07f61d6cde6de67163d9d314e3b1baae4629e3db94dbde3fad3ef5",
-        "scores": {},
-        "score": null,
+        "contentHash": "8119e6ac1b219bcdba67a35330077a716a9bfc644f3d07c100381e9c6d3ebe1b",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/13859-a.mannarino",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "키 1.80m, 왼손",
+            "최고 단식 17위·복식 73위, 현재 단식 59위",
+            "단식 타이틀 5·복식 0",
+            "그랜드슬램 단식·복식 연도별 표(모든 최고 성적과 연도 일치), 2026 AO 1R·RG 1R·W 2R·USO 2R"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2019년까지 타이틀 1(스헤르토겐보스), 결승 진출 8: 2019 모스크바·주하이, 2018 모스크바·안탈리아, 2017 도쿄·안탈리아, 2015 보고타·오클랜드",
+            "왼손·투핸드 백핸드"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/files/media-guide/2019/2019-atp-media-guide-records-results.pdf",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2018 안탈리아 줌후르 d. 만나리노 6-1 1-6 6-1(잔디)",
+            "2018 모스크바 시작일 15/10/18, 하차노프 d. 만나리노 6-2 6-2"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-records-results-v3.pdf",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2019 주하이 드 미노 d. 만나리노 7-6 6-4",
+            "2019 모스크바 루블레프 d. 만나리노 6-4 6-0",
+            "2019 스헤르토겐보스 시작일 10/06/19, 만나리노 d. 톰프슨 7-6 6-3"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/14d9222c92b94f0db28ab5221668b0fc.pdf",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2015 오클랜드 베셀리 d. 만나리노 6-3 6-2"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/~/media/b3ce8d945a9546d2b903bd06b3d56c57.pdf",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "첫 두 결승 오클랜드(베셀리에게 패)·보고타(토믹에게 패)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/d100e5f6323044e2bebc7327099fa038.pdf",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2017 도쿄 결승 고팽에게 패, 2017 안탈리아 결승 스기타에게 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/75880fa140e0411fb880cc29190a52a5.pdf",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2017 도쿄 고팽 d. 만나리노 6-3 7-5"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/ac191ab7906847dcb7b8dc579f15c45a.pdf",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2020 밀먼 d. 만나리노 7-5 6-1",
+            "2020~2023년 아스타나 개최"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/0f0aab53f0034ee79f14f9d98ff6813e.pdf",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2022 만나리노 d. 제레 7-6(1) 6-4"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/87971258d06140319493f89172128060.pdf",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "7번째 결승 첫 타이틀, 11번째 결승 2번째 타이틀, 13번째 결승(2023 뉴포트) 3번째 타이틀",
+            "아스타나 2020 결승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/khachanov-mannarino-moscow-2018-sunday",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "하차노프 d. 만나리노 6-2 6-2, 일요일, 결승 0승 6패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/eubanks-mannarino-mallorca-2023-final",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2023년 7월 1일(토) 유뱅크스 d. 만나리노 6-1 6-4"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/mannarino-michelsen-newport-2023-final",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2023년 7월 23일(일) 만나리노 d. 미첼슨 6-2 6-4, 통산 3번째 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/korda-mannarino-astana-2023-final-tuesday",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2023년 10월 3일(화) 만나리노 d. 코르다 4-6 6-3 6-2, 4번째 타이틀, 2020 결승 밀먼에게 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/mannarino-draper-sofia-2023-final",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2023년 11월 11일(토) 만나리노 d. 드레이퍼 7-6(6) 2-6 6-3, 2023년 3번째·통산 5번째 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/auger-aliassime-mannarino-montpellier-2026-final",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2026년 2월 8일(일) 오제-알리아심 d. 만나리노 6-3 7-6(4)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/aaa0fc0081ad405188efe43dff717acb.pdf",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "37세, 세계 70위, 타이틀 5, 최고 17위(2024년 1월)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/mannarino-doubles-astana-2022",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "첫 투어 복식 결승, 파브리스 마르탱과 짝, 2022년 10월 7일 기사"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/astana-2022-doubles-final-sunday",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2022년 10월 9일(일) 메크티치·파비치 d. 만나리노·마르탱 6-4 6-2"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/files/media-guide/2026/2026-atp-media-guide-player-bios-birthdays.pdf",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "1988년 6월 29일 수아쉬르몽모랑시 출생, 1.80m, 왼손·투핸드 백핸드, 최고 17위 2024년 1월 29일, 타이틀 5"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/adrian-mannarino/me82/bio",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "타이틀 5개 목록, 최고 17위(2024년 1월), 35세 최고령 톱20 첫 진입, 2021 윔블던 페더러전 기권·오른 무릎 8주, 5세 시작, 발리, 모든 코트, 2023년 43승, 홈 나라 선호; 2026년 8월 27일 갱신, 2024~2026 결승 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/mannarino-vukic-almaty-2026-monday",
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2026 알마티 1회전(10월 19일) — 결승 아님, 다른 최근 결승 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T00:04:46+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-MN-editorial-review.json",
+        "contentHash": "8119e6ac1b219bcdba67a35330077a716a9bfc644f3d07c100381e9c6d3ebe1b"
       },
       "checks": [],
       "deployment": {
@@ -81460,7 +81685,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -95189,9 +95414,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 46 ATP author W (executor)",
+      "readerQuestion": "얀레나르트 스트루프는 어떤 결승과 그랜드슬램 기록을 남겼고 최근 성적은 어떤가?",
       "differentiation": null,
       "before": {
         "contentHash": "755cd1e71222519a329500dd4510362cd8e12324c01cf41d9e48cd232653c1ed",
@@ -95202,18 +95427,138 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "a61e9abbd857c8ba667e08dc6818e9911a9d0310a53b304658f3bb14afccdc99",
-        "scores": {},
-        "score": null,
+        "contentHash": "f350e64144ce9cf7857a4c4dc2c7632d9c15c4d7cf4f71acacd340048dd84eeb",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 8,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/23386-jl.struff",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "바르슈타인 출생, 1.93m, 오른손, 단식·복식 최고 21위, 현재 39위, 단식 1·복식 5 타이틀",
+            "그랜드슬램 단식·복식 연도별 표(대회별 최고 성적과 연도, 2026 시즌 결과)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/jan-lennard-struff/sl28/bio",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2026 윔블던 36세 첫 그랜드슬램 8강·오픈 시대 최고령",
+            "2024 뮌헨 역대 세 번째 최고령 첫 우승",
+            "2021 뮌헨 첫 결승, 2023 마드리드 러키 루저 결승, 커리어 최고 21위(2023년 6월)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/fritz-struff-munich-2024-sunday-final",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2024-04-21 뮌헨 우승 7-5 6-3, 결승 전적 0-3에서 출전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/struff-tiafoe-stuttgart-2023-final-sunday",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2023-06-18 티아포에 6-4 6-7(1) 6-7(8) 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/griekspoor-struff-brussels-2026-final-sunday",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2026-10-25 흐리크스포르에 6-4 3-6 4-6 패, 두 번째 타이틀 도전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/hanfmann-struff-stuttgart-2026-doubles-final",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2026-06-14 한프만과 복식 우승 7-6(2) 3-6 11-9, 다섯 번째 복식 타이틀·첫 비하드 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/dubai-acapulco-santiago-2024-week-9-doubles",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2024-03-02 흐리크스포르와 두바이 복식 우승 6-4 4-6 10-6, 도디그·크라이첵"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/barcelona-munich-bucharest-2024-doubles",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2024 뮌헨 복식 결승 미스와 준우승, 밤브리·올리베티 7-6(6) 7-6(6)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/files/media-guide/2019/2019-atp-media-guide-records-results.pdf",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2018 시드니 복식 준우승(트로이츠키), 2018 도쿄 복식 우승(매클라클런)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-records-results-v3.pdf",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2019 오클랜드 우승·두바이 준우승·메스 우승 복식 결과"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/94052d2236994821b87d639d43df9a36.pdf",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2020 로테르담 복식 준우승(콘티넨) 6-7(5) 6-4 7-10"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/8bb60b467dec46fda796e469f8db2e7e.pdf",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "생년월일 1990-04-25, 2026 윔블던 8강 상대 시너"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T00:00:23+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json",
+        "contentHash": "f350e64144ce9cf7857a4c4dc2c7632d9c15c4d7cf4f71acacd340048dd84eeb"
       },
       "checks": [],
       "deployment": {
@@ -95227,7 +95572,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -101715,9 +102060,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 46 ATP author W (executor)",
+      "readerQuestion": "미오미르 케츠마노비치는 어떤 타이틀과 결승, 그랜드슬램 기록을 가진 선수인가?",
       "differentiation": null,
       "before": {
         "contentHash": "f749b2693b17f00e754ad7ca2ae41b933c5e4e8f52a7fffc5f69b13e90c34511",
@@ -101728,18 +102073,138 @@
         "searchSeoHash": "ede56ef83b77f773dd85f714ebc8934da4a0c970c4e36a7406d6c56c8a084cbf"
       },
       "after": {
-        "contentHash": "e3260e978333904c26a46f2f6569117198688f214bb740f2c91e4452f410698e",
-        "scores": {},
-        "score": null,
+        "contentHash": "e67ec44596272096aa5a9a1b0dc2746e3d4caf2b3f29e6833d4a45c887a98e42",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/38353-m.kecmanovic",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "베오그라드 출생, 1.82m, 오른손, 단식 최고 27·복식 최고 127, 현재 63위, 단식 2·복식 2 타이틀",
+            "그랜드슬램 단식·복식 연도별 표와 2026 시즌 결과"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/miomir-kecmanovic/ki95/bio",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "델레이비치 2025 챔피언십 포인트 2개 세이브",
+            "키츠뷔엘 2020 첫 타이틀·톱40, 2015 오렌지볼, 2016 주니어 1위",
+            "2022 38승·슬램 성적, 마스터스 1000 8강 3회, 넥스트 젠 4강"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/files/media-guide/2026/2026-atp-media-guide-player-bios-birthdays-updated.pdf",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "생년월일 1999-08-31, 1.83m, 최고 27위 2023-01-16"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/kecmanovic-sonego-antalya-2019-final",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "첫 투어 결승, 챔피언십 포인트 놓침, 7-6(5) 6-7(5) 1-6"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/kecmanovic-hanfmann-kitzbuhel-2020-sunday",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "키츠뷔엘 첫 타이틀 6-4 6-4"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/kecmanovic-davidovich-fokina-2025-delray-beach-final",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2025-02-16 3-6 6-1 7-5, 두 번째 타이틀·첫 하드코트 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/kecmanovic-nakashima-delray-beach-2025-doubles-final",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "일요일(2/16) 단식 직후 복식 우승 7-6(3) 1-6 10-3, 복식 결승 2-1"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/estoril-2023-doubles-final",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2023-04-09 차치치와 준우승, 힐레·플리헌 6-3 6-4"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/files/media-guide/2023/2023-atp-media-guide-rankings-stats-results.pdf",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2022-08-06 로스카보스 복식 우승(블럼버그) 6-0 6-1, 클라센·멜루"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-records-results-v3.pdf",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2019 안탈리아 준우승, 넥스트 젠 4강 시너전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/acapulco-2026-wednesday-report",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "즈베레프(4위) 6-3 6-7(3) 7-6(4), 첫 톱5 승리, 8강 진출"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/kecmanovic-valencia-challenger-2026-title",
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2026-05-17 발렌시아 챌린저 175 결승 바예호 6-2 3-6 6-2"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T00:00:23+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch46-W-editorial-review.json",
+        "contentHash": "e67ec44596272096aa5a9a1b0dc2746e3d4caf2b3f29e6833d4a45c887a98e42"
       },
       "checks": [],
       "deployment": {
@@ -101753,7 +102218,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {

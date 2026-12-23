@@ -1,0 +1,361 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-24T00:00:23+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "batch 46 group W: struff, kecmanovic (reis-da-silva parked, not approved)",
+  "sourceAccess": "WebFetch로 직접 연 자료: 롤랑가로스 선수 페이지 3개(스트루프·케츠마노비치·헤이스 다 시우바), ATP 바이오(스트루프·케츠마노비치), ATP 결승/복식 기사 13건(뮌헨 2024·슈투트가르트 2023·브뤼셀 2026·슈투트가르트 2026 복식·두바이 2024 복식·뮌헨 2024 복식·안탈리아 2019·키츠뷔엘 2020·델레이비치 2025 단·복식·에스토릴 2023 복식·아카풀코 2026·발렌시아 챌린저 2026), ATP 미디어 가이드 2019·2020·2023 결과표와 2026 선수 바이오 PDF, 2026 상하이·로테르담 미디어 노트, rioopen.com 와일드카드 기사, ausopen.com 선수 페이지, 교차 확인용 위키백과 3건(비공식). 열리지 않은 자료는 없음. 마드리드·델레이비치 2023·에스토릴 2023 단식 결승 기사는 직접 열지 않았고 위키백과·미디어 가이드 교차 확인으로 갈음. 스트루프 ATP 바이오는 2021 뮌헨 결과를 적지 않음.",
+  "items": [
+    {
+      "route": "/players/jan-lennard-struff",
+      "contentHash": "f350e64144ce9cf7857a4c4dc2c7632d9c15c4d7cf4f71acacd340048dd84eeb",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 8,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ATP 투어 단식 결승 5회(1승 4패)와 복식 결승 9회(5승 4패)가 날짜·상대·점수까지 ATP 기사·미디어 가이드·롤랑가로스 페이지와 모두 일치합니다.",
+        "그랜드슬램 단식·복식 대회별 최고 성적과 해당 연도가 롤랑가로스 공식 선수 페이지 표와 빠짐없이 일치합니다.",
+        "2026 윔블던 8강(오픈 시대 최고령 첫 그랜드슬램 8강, 상대 시너), 2026 브뤼셀 결승, 2026 슈투트가르트 복식 우승 등 최근 기록이 공식 자료로 뒷받침됩니다.",
+        "표마다 caption·scope가 있고 기술 점수(헥사곤) 같은 근거 없는 평가를 걷어냈습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable·growthStory 링크",
+          "reason": "생년월일·윔블던 8강 상대의 근거가 해시형 PDF 주소(atptour.com/-/media/8bb6...pdf, 94052d...pdf)라 독자가 어떤 문서인지 알 수 없습니다.",
+          "fix": "링크 문구를 '2026 상하이 마스터스 미디어 노트(PDF)'처럼 문서명으로 바꾸거나 롤랑가로스·ATP 바이오 링크를 함께 다세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle '경기 영상을 볼 때 적어 볼 항목'",
+          "reason": "관찰 체크리스트가 다른 선수 페이지와 거의 같은 일반 문구라 이 선수에 대한 정보 가치가 낮습니다.",
+          "fix": "복식 비중이 큰 선수라는 공식 사실(복식 최고 21위, 2018 호주오픈 복식 4강)과 연결된 항목으로 좁히세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "ATP 투어 복식 결승 표·단식 결승 표",
+          "reason": "복식 결승 6건(2018 시드니·도쿄, 2019 오클랜드·메스, 2020 로테르담 등)은 월까지만 적었고 2021 뮌헨 단식 결승은 2세트 타이브레이크 점수(5-7)를 뺐습니다.",
+          "fix": "미디어 가이드 결과표·대회 기사로 경기일을 확인해 넣고 2021 뮌헨 점수를 4-6, 6-7(5)로 보완하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 2,
+          "location": "name·전체 본문·SEO title",
+          "reason": "저장 이름 '얀레나르트 스트루프'는 src/의 다른 선수 항목에서 쓰는 다수 표기 '얀레나르트 슈트루프'(11회, 스트루프 계열 3회)와 다르고, 독일어 St- 표기 원칙(슈트-)에도 맞지 않습니다.",
+          "fix": "이름과 본문·SEO를 '얀레나르트 슈트루프'로 통일하고 '스트루프' 계열은 별칭으로 남기세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "player-search-seo.ts aliases",
+          "reason": "별칭에 사이트 다수 표기인 '얀레나르트 슈트루프'(붙여 쓴 형태)가 없고, 예전 SEO 표기 '얀-레나르트 스트루프'·'얀 레나드 스트루프'와 'Struff'가 빠졌습니다(예전 저장 이름 '얀-레나드 스트루프'는 남아 있음).",
+          "fix": "별칭에 '얀레나르트 슈트루프','얀-레나르트 스트루프','얀 레나드 스트루프','Struff'를 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-struff",
+          "url": "https://www.rolandgarros.com/en-us/players/23386-jl.struff",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "바르슈타인 출생, 1.93m, 오른손, 단식·복식 최고 21위, 현재 39위, 단식 1·복식 5 타이틀",
+            "그랜드슬램 단식·복식 연도별 표(대회별 최고 성적과 연도, 2026 시즌 결과)"
+          ]
+        },
+        {
+          "id": "atp-bio-struff",
+          "url": "https://www.atptour.com/en/players/jan-lennard-struff/sl28/bio",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2026 윔블던 36세 첫 그랜드슬램 8강·오픈 시대 최고령",
+            "2024 뮌헨 역대 세 번째 최고령 첫 우승",
+            "2021 뮌헨 첫 결승, 2023 마드리드 러키 루저 결승, 커리어 최고 21위(2023년 6월)"
+          ]
+        },
+        {
+          "id": "atp-munich24",
+          "url": "https://www.atptour.com/en/news/fritz-struff-munich-2024-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2024-04-21 뮌헨 우승 7-5 6-3, 결승 전적 0-3에서 출전"
+          ]
+        },
+        {
+          "id": "atp-stuttgart23",
+          "url": "https://www.atptour.com/en/news/struff-tiafoe-stuttgart-2023-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2023-06-18 티아포에 6-4 6-7(1) 6-7(8) 패"
+          ]
+        },
+        {
+          "id": "atp-brussels26",
+          "url": "https://www.atptour.com/en/news/griekspoor-struff-brussels-2026-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2026-10-25 흐리크스포르에 6-4 3-6 4-6 패, 두 번째 타이틀 도전"
+          ]
+        },
+        {
+          "id": "atp-stuttgart26-dbl",
+          "url": "https://www.atptour.com/en/news/hanfmann-struff-stuttgart-2026-doubles-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2026-06-14 한프만과 복식 우승 7-6(2) 3-6 11-9, 다섯 번째 복식 타이틀·첫 비하드 타이틀"
+          ]
+        },
+        {
+          "id": "atp-dubai24-dbl",
+          "url": "https://www.atptour.com/en/news/dubai-acapulco-santiago-2024-week-9-doubles",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2024-03-02 흐리크스포르와 두바이 복식 우승 6-4 4-6 10-6, 도디그·크라이첵"
+          ]
+        },
+        {
+          "id": "atp-munich24-dbl",
+          "url": "https://www.atptour.com/en/news/barcelona-munich-bucharest-2024-doubles",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2024 뮌헨 복식 결승 미스와 준우승, 밤브리·올리베티 7-6(6) 7-6(6)"
+          ]
+        },
+        {
+          "id": "atp-mg-2019",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2019/2019-atp-media-guide-records-results.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2018 시드니 복식 준우승(트로이츠키), 2018 도쿄 복식 우승(매클라클런)"
+          ]
+        },
+        {
+          "id": "atp-mg-2020",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-records-results-v3.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2019 오클랜드 우승·두바이 준우승·메스 우승 복식 결과"
+          ]
+        },
+        {
+          "id": "atp-rotterdam26-notes",
+          "url": "https://www.atptour.com/-/media/94052d2236994821b87d639d43df9a36.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2020 로테르담 복식 준우승(콘티넨) 6-7(5) 6-4 7-10"
+          ]
+        },
+        {
+          "id": "atp-shanghai26-notes",
+          "url": "https://www.atptour.com/-/media/8bb60b467dec46fda796e469f8db2e7e.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "생년월일 1990-04-25, 2026 윔블던 8강 상대 시너"
+          ]
+        },
+        {
+          "id": "wiki-struff",
+          "url": "https://en.wikipedia.org/wiki/Jan-Lennard_Struff",
+          "official": false,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "단식 5·복식 9 결승 목록 교차 확인(누락 결승 없음), 단식 최고 21위 2023-06-19"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/miomir-kecmanovic",
+      "contentHash": "e67ec44596272096aa5a9a1b0dc2746e3d4caf2b3f29e6833d4a45c887a98e42",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "단식 결승 5회(2승 3패)와 복식 결승 3회(2승 1패)가 상대·점수·날짜까지 ATP 기사·2020/2023 미디어 가이드와 일치하고 누락 결승이 없습니다.",
+        "그랜드슬램 단식·복식 대회별 최고 성적(연도 전부)과 윔블던 복식 본선 기록이 없다는 점까지 롤랑가로스 공식 페이지와 일치합니다.",
+        "커리어 최고 27위(2023-01-16), 생년월일, 키(1.82m/1.83m 차이 명시)를 공식 자료로 밝혔습니다.",
+        "2026 아카풀코 즈베레프전 첫 톱5 승리와 발렌시아 챌린저 175 우승을 투어 타이틀과 구분해 정확히 적었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle '경기 영상을 볼 때 적어 볼 항목'",
+          "reason": "관찰 체크리스트가 다른 선수 페이지와 거의 같은 일반 문구입니다.",
+          "fix": "이 선수의 공식 기록(마스터스 1000 8강 3회, 2022 시즌 38승)과 연결된 관찰 항목으로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "ATP 투어 단식 결승 표",
+          "reason": "2020 키츠뷔엘 우승은 '2020년', 2019 안탈리아는 '2019년 6월'로만 적어 경기일이 없습니다(키츠뷔엘 기사는 일요일 결승이라고만 적음).",
+          "fix": "대회 결과 페이지나 2021 미디어 가이드 결과표로 경기일을 확인해 넣으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "name·본문",
+          "reason": "저장 이름 '케츠마노비치'는 외래어 표기법(세르보크로아트어 자음 앞 c→츠)에는 맞지만, src/의 다른 선수 항목은 '케크마노비치' 3회, '케츠마노비치' 2회로 다수 표기가 다릅니다(예전 표기는 별칭에 남아 있음).",
+          "fix": "나카시마(male.ts 176행)·한프만(690행) 항목의 '케크마노비치'를 '케츠마노비치'로 맞춰 사이트 표기를 통일하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-kecmanovic",
+          "url": "https://www.rolandgarros.com/en-us/players/38353-m.kecmanovic",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "베오그라드 출생, 1.82m, 오른손, 단식 최고 27·복식 최고 127, 현재 63위, 단식 2·복식 2 타이틀",
+            "그랜드슬램 단식·복식 연도별 표와 2026 시즌 결과"
+          ]
+        },
+        {
+          "id": "atp-bio-kecmanovic",
+          "url": "https://www.atptour.com/en/players/miomir-kecmanovic/ki95/bio",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "델레이비치 2025 챔피언십 포인트 2개 세이브",
+            "키츠뷔엘 2020 첫 타이틀·톱40, 2015 오렌지볼, 2016 주니어 1위",
+            "2022 38승·슬램 성적, 마스터스 1000 8강 3회, 넥스트 젠 4강"
+          ]
+        },
+        {
+          "id": "atp-mg-2026-bios",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2026/2026-atp-media-guide-player-bios-birthdays-updated.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "생년월일 1999-08-31, 1.83m, 최고 27위 2023-01-16"
+          ]
+        },
+        {
+          "id": "atp-antalya19",
+          "url": "https://www.atptour.com/en/news/kecmanovic-sonego-antalya-2019-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "첫 투어 결승, 챔피언십 포인트 놓침, 7-6(5) 6-7(5) 1-6"
+          ]
+        },
+        {
+          "id": "atp-kitz20",
+          "url": "https://www.atptour.com/en/news/kecmanovic-hanfmann-kitzbuhel-2020-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "키츠뷔엘 첫 타이틀 6-4 6-4"
+          ]
+        },
+        {
+          "id": "atp-delray25",
+          "url": "https://www.atptour.com/en/news/kecmanovic-davidovich-fokina-2025-delray-beach-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2025-02-16 3-6 6-1 7-5, 두 번째 타이틀·첫 하드코트 타이틀"
+          ]
+        },
+        {
+          "id": "atp-delray25-dbl",
+          "url": "https://www.atptour.com/en/news/kecmanovic-nakashima-delray-beach-2025-doubles-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "일요일(2/16) 단식 직후 복식 우승 7-6(3) 1-6 10-3, 복식 결승 2-1"
+          ]
+        },
+        {
+          "id": "atp-estoril23-dbl",
+          "url": "https://www.atptour.com/en/news/estoril-2023-doubles-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2023-04-09 차치치와 준우승, 힐레·플리헌 6-3 6-4"
+          ]
+        },
+        {
+          "id": "atp-mg-2023",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2023/2023-atp-media-guide-rankings-stats-results.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2022-08-06 로스카보스 복식 우승(블럼버그) 6-0 6-1, 클라센·멜루"
+          ]
+        },
+        {
+          "id": "atp-mg-2020",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-records-results-v3.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2019 안탈리아 준우승, 넥스트 젠 4강 시너전"
+          ]
+        },
+        {
+          "id": "atp-acapulco26",
+          "url": "https://www.atptour.com/en/news/acapulco-2026-wednesday-report",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "즈베레프(4위) 6-3 6-7(3) 7-6(4), 첫 톱5 승리, 8강 진출"
+          ]
+        },
+        {
+          "id": "atp-valencia26",
+          "url": "https://www.atptour.com/en/news/kecmanovic-valencia-challenger-2026-title",
+          "official": true,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "2026-05-17 발렌시아 챌린저 175 결승 바예호 6-2 3-6 6-2"
+          ]
+        },
+        {
+          "id": "wiki-kecmanovic",
+          "url": "https://en.wikipedia.org/wiki/Miomir_Kecmanović",
+          "official": false,
+          "checkedAt": "2026-12-23T23:59:00+09:00",
+          "claims": [
+            "단식 5·복식 3 결승 목록 교차 확인(누락 없음)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-24T00:00:23+09:00",
+  "postReviewEdits": []
+}

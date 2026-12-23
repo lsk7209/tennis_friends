@@ -1,0 +1,108 @@
+{
+  "author": "Risky batch 46 ATP author X (executor)",
+  "createdAt": "2026-12-23T15:30:00+09:00",
+  "items": [
+    {
+      "route": "/players/joao-lucas-reis-da-silva",
+      "readerQuestion": "주앙 루카스 헤이스 다 시우바는 어떤 선수이고 공식 기록은 어떤가요?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "joao-lucas-reis-da-silva",
+          "field": "plays",
+          "newValue": "Right-handed"
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "joao-lucas-reis-da-silva",
+          "field": "longBio",
+          "newValue": "브라질 헤시피 출신의 오른손잡이 ATP 선수입니다(키 1.77m). 롤랑가로스 공식 선수 페이지 기준 커리어 최고 순위는 단식 177위·복식 204위이고, 2026년 12월 현재 단식 180위입니다. ATP 투어 타이틀은 없습니다."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "joao-lucas-reis-da-silva",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "브라질 헤시피 출신 오른손잡이, 커리어 최고 단식 177위·복식 204위를 기록한 ATP 선수.",
+            "whyNotable": "<p>주앙 루카스 헤이스 다 시우바(Joao Lucas Reis da Silva)는 브라질 페르남부쿠주 헤시피 출신의 오른손잡이 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.77m, 나이 26세, 커리어 최고 순위 단식 177위·복식 204위로 적습니다. 같은 페이지 기준 ATP 투어 단식·복식 타이틀은 없습니다.</p>",
+            "playStyle": "<p>공식 자료로 확인한 기본 정보는 오른손잡이라는 점입니다(<a href=\"https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>). 백핸드 형태는 공식 자료로 확인되지 않았습니다.</p><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>첫 서비스 성공 포인트와 실패 포인트의 결과를 나눠 적기</li><li>랠리가 몇 구 안에 끝나는지 세트마다 세기</li></ul>",
+            "growthStory": "<p><a href=\"https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 그가 롤랑가로스 본선에 아직 나서지 않았고, 2026년 롤랑가로스 예선에서 두 경기를 치렀다고 보여 줍니다. ATP 투어 타이틀은 없습니다.</p>",
+            "fanAppeal": "<p>브라질 남자 선수들의 흐름을 따라가는 팬이라면 투어 본선에 도전하는 과정을 함께 지켜볼 수 있습니다. 함께 볼 만한 페이지: <a href=\"/players/adrian-mannarino\">아드리안 만나리노</a> 프로필처럼 결승 기록이 쌓인 선수와 비교해 보세요(편집부 정리).</p>",
+            "recentForm": "<p>2026년 12월 확인한 <a href=\"https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 현재 순위는 단식 180위, 복식 500위입니다. 같은 페이지에는 2026년 롤랑가로스 예선 두 경기가 기록돼 있습니다.</p>",
+            "faq": [
+              {
+                "question": "주앙 루카스 헤이스 다 시우바는 왼손잡이인가요?",
+                "answer": "아닙니다. 롤랑가로스 공식 선수 페이지는 오른손잡이로 적습니다. 백핸드 형태는 공식 자료로 확인되지 않았습니다."
+              },
+              {
+                "question": "커리어 최고 순위는 몇 위인가요?",
+                "answer": "롤랑가로스 공식 선수 페이지 기준 단식 177위, 복식 204위입니다."
+              },
+              {
+                "question": "그랜드슬램 본선에 나간 적이 있나요?",
+                "answer": "롤랑가로스 공식 선수 페이지 기준 롤랑가로스 본선 출전은 없고, 2026년 예선에서 두 경기를 치렀습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "joao-lucas-reis-da-silva",
+          "field": "title",
+          "newValue": "주앙 루카스 헤이스 다 시우바 프로필 | 브라질 오른손잡이·커리어 최고 177위"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "joao-lucas-reis-da-silva",
+          "field": "description",
+          "newValue": "브라질 헤시피 출신 오른손잡이 주앙 루카스 헤이스 다 시우바(Joao Lucas Reis da Silva) 프로필. 커리어 최고 단식 177위·복식 204위와 2026년 12월 순위, 롤랑가로스 예선 기록을 롤랑가로스 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "joao-lucas-reis-da-silva",
+          "field": "aliases",
+          "newValue": [
+            "주앙 루카스 헤이스 다 시우바",
+            "헤이스 다 시우바",
+            "Joao Lucas Reis da Silva",
+            "Reis da Silva"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "joao-lucas-reis-da-silva",
+          "field": "focus",
+          "newValue": "브라질 오른손잡이, 커리어 최고 단식 177위·복식 204위, 2026년 롤랑가로스 예선"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva",
+          "checkedAt": "2026-12-23",
+          "claims": [
+            "Recife, Pernambuco; 1.77 m; right-handed; age 26",
+            "best singles 177, best doubles 204; current 180 singles, 500 doubles",
+            "0 singles and 0 doubles titles",
+            "0 Roland-Garros main draws; two 2026 RG qualifying matches"
+          ],
+          "limitations": "No birth date, no backhand type, no dates for career highs, no year-by-year GS tables; other slams not covered."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/joao-lucas-reis-da-silva/r0a7/bio",
+          "checkedAt": "2026-12-23",
+          "claims": [],
+          "limitations": "ATP bio says no bio information available; overview shows template placeholders only."
+        }
+      ],
+      "removedClaims": [
+        "저장된 plays 'Left-handed'(공식 페이지는 오른손잡이)와 왼손 각도 관련 서술 전부",
+        "'2024 남미 투어 성장 확인 경기' 날짜·상대 없는 signatureMatch",
+        "hexagonStats 점수",
+        "SEO의 '브라질 남자 국가대표', '남미 챌린저 다수 결승 진출', '클레이코터' 문구"
+      ],
+      "notes": "렌더: src/app/players/[slug]/page.tsx, male.ts 'joao-lucas-reis-da-silva'(정적 폴더·new-30 없음). signatureMatch·hexagonStats는 detailedProfile 전체 교체로 제거. backhand 저장값 'Two-handed'는 공식 근거 없음(ATP 바이오 비어 있음, RG는 손만 표기) — 프로필 박스가 '투핸드'를 계속 보여 주므로 통합자/사용자 판단 필요; 본문은 '확인되지 않음'으로 적음. careerStatus는 설정하지 않음(RG 페이지 2026년 12월 현재 순위 180위·2026 RG 예선 출전). ATP 투어 단식·복식 결승 없음(RG 타이틀 0, ATP 검색에서 투어 결승 기사 없음; 챌린저 결승·타이틀은 확인하지 못해 싣지 않음). 다른 그랜드슬램(AO·윔블던·US오픈) 본선 기록은 확인하지 못해 본문에 넣지 않음. 생년월일 미확인. 공식 자료가 적어 페이지가 짧음."
+    }
+  ]
+}

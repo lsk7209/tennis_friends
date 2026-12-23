@@ -1,0 +1,290 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-24T00:04:46+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/adrian-mannarino",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: 롤랑가로스 공식 선수 페이지; ATP 미디어 가이드 2020 선수 바이오(L-Q), 2019·2020 결과표; ATP 대회 노트 PDF(2025 오클랜드, 2015 베이징, 2018 아카풀코, 2026 도쿄, 2026 알마티, 2026 윈스턴세일럼, 2023 아스타나, 2026 몽펠리에); ATP 바이오; ATP 기사(2018 모스크바, 2023 마요르카·뉴포트·아스타나·소피아, 2026 몽펠리에, 2022 아스타나 복식 2건, 2026 알마티 1회전). ATP 웹 검색 6회로 2024~2026 단식 결승과 다른 복식 결승을 찾았으나 없었음(2026 스헤르토겐보스는 4강 패). 열지 못함: ATP titles-and-finals 페이지(빈 템플릿), 2015 보고타 토요일 기사(client_error). 2026 ATP 미디어 가이드 바이오 PDF도 열어 생일(1988년 6월 29일, 수아쉬르몽모랑시)·1.80m·왼손 투핸드·최고 17위(2024년 1월 29일)·타이틀 5를 확인함.",
+  "items": [
+    {
+      "route": "/players/adrian-mannarino",
+      "contentHash": "8119e6ac1b219bcdba67a35330077a716a9bfc644f3d07c100381e9c6d3ebe1b",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "단식 결승 16회 표의 상대·점수·결과가 제가 직접 연 ATP 미디어 가이드 결승 표와 대회 노트·ATP 기사와 모두 일치합니다(2018 안탈리아 1-6, 6-1, 1-6, 2019 주하이 6-7, 4-6 등 만나리노 기준 뒤집기도 정확).",
+        "결승 수 대조가 공식 기록과 맞습니다: 2020 미디어 가이드 결승 진출 8+우승 1, 2018 모스크바 기사 '결승 0승 6패', 바이오·노트의 7번째(스헤르토겐보스)·11번째(윈스턴세일럼)·13번째(뉴포트) 결승, 아스타나 2023=4번째·소피아=5번째 타이틀로 16회·5승이 성립합니다.",
+        "2018 모스크바 결승일은 미디어 가이드의 대회 시작일(2018년 10월 15일)과 기사의 '일요일'을 합쳐 편집부가 계산했다고 정직하게 밝혔고, 계산 결과(10월 21일)도 맞습니다.",
+        "그랜드슬램 단식·복식 최고 성적 표가 롤랑가로스 공식 선수 페이지의 연도별 표와 모든 연도까지 일치합니다(복식 2016 호주오픈 4강 포함).",
+        "점수를 확인하지 못한 2015 보고타·2017 안탈리아 결승은 점수를 지어내지 않고 생략했다고 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "ATP 투어 단식 결승 전체 표 2·10행",
+          "reason": "2015 보고타의 '2015년 7월'과 2020 아스타나의 '(누르술탄)' 표기는 본문이 인용한 출처(2020 미디어 가이드, 2015 차이나오픈 노트, 2026 알마티 노트)에 나오지 않습니다. 알마티 노트는 '2020~2023년 아스타나 개최'라고만 적습니다. 사실과 어긋난다는 근거는 없지만 출처로 확인되지 않은 세부입니다.",
+          "fix": "보고타 결승 월을 확인한 공식 자료(ATP 결과 아카이브 등)를 달거나 연도만 적고, 2020행은 출처대로 '아스타나'로 쓰거나 누르술탄 표기의 출처를 다세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "FAQ·signatureMatch·recentForm의 '16번째 결승'",
+          "reason": "결승 총수 16회는 공식 자료 하나에 적힌 숫자가 아니라 편집부 집계입니다(2023 소피아 이후 몽펠리에까지는 기사·노트에 결승 순번이 없음). 표시는 했지만, 2024~2025년 결승이 없었다는 점을 받치는 공식 출처를 본문에 달지 않았습니다.",
+          "fix": "ATP 바이오(2026년 8월 갱신)나 2026 미디어 가이드처럼 2024~2025년 결승이 없음을 보여 주는 공식 자료를 결승 표 아래에 명시하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "ATP 투어 단식 결승 전체 표",
+          "reason": "16행 중 9행이 경기일 없이 연도나 월만 적었고, 2015 보고타·2017 안탈리아는 점수가 없어 표만으로 결승을 비교하기 어렵습니다.",
+          "fix": "미디어 가이드 결과표의 대회 시작일로 경기 주간을 보충하고, 보고타·안탈리아 점수는 공식 대회 노트나 결과 아카이브에서 찾으면 채우세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 결승 표 이후",
+          "reason": "16번 결승 가운데 11번 진 흐름(첫 6패, 2023년 3승)을 짚었지만 결승 패배 상대 수준이나 표면별 흐름 같은 분석은 거의 없습니다.",
+          "fix": "표면별 결승 성적(잔디·실내 하드 등)을 표 데이터로 한두 문장 요약하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "결승 표 '결과' 열, 몽펠리에 행",
+          "reason": "진 결승을 '결승 진출'로 적어 우승한 결승과 구분이 흐립니다(보통 '준우승'). 또 '펠릭스 오제알리아심' 표기는 저장소의 다른 파일들이 쓰는 '오제-알리아심'과 다릅니다.",
+          "fix": "결과 열을 '우승/준우승'으로 바꾸고, 이름은 저장소의 기존 표기와 통일하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-player",
+          "url": "https://www.rolandgarros.com/en-us/players/13859-a.mannarino",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "키 1.80m, 왼손",
+            "최고 단식 17위·복식 73위, 현재 단식 59위",
+            "단식 타이틀 5·복식 0",
+            "그랜드슬램 단식·복식 연도별 표(모든 최고 성적과 연도 일치), 2026 AO 1R·RG 1R·W 2R·USO 2R"
+          ]
+        },
+        {
+          "id": "atp-mg2020-bios",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2019년까지 타이틀 1(스헤르토겐보스), 결승 진출 8: 2019 모스크바·주하이, 2018 모스크바·안탈리아, 2017 도쿄·안탈리아, 2015 보고타·오클랜드",
+            "왼손·투핸드 백핸드"
+          ]
+        },
+        {
+          "id": "atp-mg2019-results",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2019/2019-atp-media-guide-records-results.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2018 안탈리아 줌후르 d. 만나리노 6-1 1-6 6-1(잔디)",
+            "2018 모스크바 시작일 15/10/18, 하차노프 d. 만나리노 6-2 6-2"
+          ]
+        },
+        {
+          "id": "atp-mg2020-results",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-records-results-v3.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2019 주하이 드 미노 d. 만나리노 7-6 6-4",
+            "2019 모스크바 루블레프 d. 만나리노 6-4 6-0",
+            "2019 스헤르토겐보스 시작일 10/06/19, 만나리노 d. 톰프슨 7-6 6-3"
+          ]
+        },
+        {
+          "id": "atp-notes-auckland",
+          "url": "https://www.atptour.com/-/media/14d9222c92b94f0db28ab5221668b0fc.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2015 오클랜드 베셀리 d. 만나리노 6-3 6-2"
+          ]
+        },
+        {
+          "id": "atp-notes-beijing2015",
+          "url": "https://www.atptour.com/~/media/b3ce8d945a9546d2b903bd06b3d56c57.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "첫 두 결승 오클랜드(베셀리에게 패)·보고타(토믹에게 패)"
+          ]
+        },
+        {
+          "id": "atp-notes-acapulco2018",
+          "url": "https://www.atptour.com/-/media/d100e5f6323044e2bebc7327099fa038.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2017 도쿄 결승 고팽에게 패, 2017 안탈리아 결승 스기타에게 패"
+          ]
+        },
+        {
+          "id": "atp-notes-tokyo2026",
+          "url": "https://www.atptour.com/-/media/75880fa140e0411fb880cc29190a52a5.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2017 도쿄 고팽 d. 만나리노 6-3 7-5"
+          ]
+        },
+        {
+          "id": "atp-notes-almaty2026",
+          "url": "https://www.atptour.com/-/media/ac191ab7906847dcb7b8dc579f15c45a.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2020 밀먼 d. 만나리노 7-5 6-1",
+            "2020~2023년 아스타나 개최"
+          ]
+        },
+        {
+          "id": "atp-notes-winstonsalem2026",
+          "url": "https://www.atptour.com/-/media/0f0aab53f0034ee79f14f9d98ff6813e.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2022 만나리노 d. 제레 7-6(1) 6-4"
+          ]
+        },
+        {
+          "id": "atp-notes-astana2023",
+          "url": "https://www.atptour.com/-/media/87971258d06140319493f89172128060.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "7번째 결승 첫 타이틀, 11번째 결승 2번째 타이틀, 13번째 결승(2023 뉴포트) 3번째 타이틀",
+            "아스타나 2020 결승"
+          ]
+        },
+        {
+          "id": "atp-moscow2018",
+          "url": "https://www.atptour.com/en/news/khachanov-mannarino-moscow-2018-sunday",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "하차노프 d. 만나리노 6-2 6-2, 일요일, 결승 0승 6패"
+          ]
+        },
+        {
+          "id": "atp-mallorca2023",
+          "url": "https://www.atptour.com/en/news/eubanks-mannarino-mallorca-2023-final",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2023년 7월 1일(토) 유뱅크스 d. 만나리노 6-1 6-4"
+          ]
+        },
+        {
+          "id": "atp-newport2023",
+          "url": "https://www.atptour.com/en/news/mannarino-michelsen-newport-2023-final",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2023년 7월 23일(일) 만나리노 d. 미첼슨 6-2 6-4, 통산 3번째 타이틀"
+          ]
+        },
+        {
+          "id": "atp-astana2023",
+          "url": "https://www.atptour.com/en/news/korda-mannarino-astana-2023-final-tuesday",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2023년 10월 3일(화) 만나리노 d. 코르다 4-6 6-3 6-2, 4번째 타이틀, 2020 결승 밀먼에게 패"
+          ]
+        },
+        {
+          "id": "atp-sofia2023",
+          "url": "https://www.atptour.com/en/news/mannarino-draper-sofia-2023-final",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2023년 11월 11일(토) 만나리노 d. 드레이퍼 7-6(6) 2-6 6-3, 2023년 3번째·통산 5번째 타이틀"
+          ]
+        },
+        {
+          "id": "atp-montpellier2026",
+          "url": "https://www.atptour.com/en/news/auger-aliassime-mannarino-montpellier-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2026년 2월 8일(일) 오제-알리아심 d. 만나리노 6-3 7-6(4)"
+          ]
+        },
+        {
+          "id": "atp-notes-montpellier2026",
+          "url": "https://www.atptour.com/-/media/aaa0fc0081ad405188efe43dff717acb.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "37세, 세계 70위, 타이틀 5, 최고 17위(2024년 1월)"
+          ]
+        },
+        {
+          "id": "atp-astana2022-dbl",
+          "url": "https://www.atptour.com/en/news/mannarino-doubles-astana-2022",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "첫 투어 복식 결승, 파브리스 마르탱과 짝, 2022년 10월 7일 기사"
+          ]
+        },
+        {
+          "id": "atp-astana2022-dbl-final",
+          "url": "https://www.atptour.com/en/news/astana-2022-doubles-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2022년 10월 9일(일) 메크티치·파비치 d. 만나리노·마르탱 6-4 6-2"
+          ]
+        },
+        {
+          "id": "atp-mg2026-bios",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2026/2026-atp-media-guide-player-bios-birthdays.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "1988년 6월 29일 수아쉬르몽모랑시 출생, 1.80m, 왼손·투핸드 백핸드, 최고 17위 2024년 1월 29일, 타이틀 5"
+          ]
+        },
+        {
+          "id": "atp-bio",
+          "url": "https://www.atptour.com/en/players/adrian-mannarino/me82/bio",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "타이틀 5개 목록, 최고 17위(2024년 1월), 35세 최고령 톱20 첫 진입, 2021 윔블던 페더러전 기권·오른 무릎 8주, 5세 시작, 발리, 모든 코트, 2023년 43승, 홈 나라 선호; 2026년 8월 27일 갱신, 2024~2026 결승 언급 없음"
+          ]
+        },
+        {
+          "id": "atp-almaty2026-r1",
+          "url": "https://www.atptour.com/en/news/mannarino-vukic-almaty-2026-monday",
+          "official": true,
+          "checkedAt": "2026-12-24T00:20:00+09:00",
+          "claims": [
+            "2026 알마티 1회전(10월 19일) — 결승 아님, 다른 최근 결승 언급 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-24T00:04:46+09:00",
+  "postReviewEdits": []
+}
