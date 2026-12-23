@@ -1,0 +1,528 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-16T19:53:25+09:00",
+  "reviewStage": "round4-career-status",
+  "scope": "10 player pages after per-player careerStatus label",
+  "sourceAccess": "repo files; earlier round evidence. 읽은 것: 브랜치 content/risky-batch-12의 커밋 515b5f0(src/types/player.ts에 선택 필드 careerStatus 추가, src/app/players/[slug]/page.tsx 상태 칸 529행을 {player.careerStatus ?? \"현역 선수\"}로 변경, 다른 선수는 기존 표시 유지)과 4ab8812(10명 데이터에 careerStatus 추가). jiti로 src/data/players/index.ts의 PLAYERS_DB 병합 객체를 직접 읽어 10개 slug마다 careerStatus 값이 해당 선수 객체에 들어갔는지, oneLineSummary와 일치하는지 확인. longBio·detailedProfile 어디에도 '현역 선수' 안내 문장이 남아 있지 않음을 확인. buildPlayerSeoTitle/Description(src/lib/player-search-seo.ts)과 SEARCH_METADATA_OVERRIDES는 3차와 동일(이 10명 재정의 없음)함을 확인. 이번 라운드에서 외부 공식 사이트를 새로 열지 않음: 은퇴·비활동 시점은 1~2차 리뷰가 공식 출처로 확인한 내용과 대조.",
+  "items": [
+    {
+      "route": "/players/roger-federer",
+      "contentHash": "25f04d407e091a711930c303aeaccdedcb37399a51ab4819c35dcf04553a8945",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "3차 거부권 사유가 해소됨: 상단 '상태 (Status)' 칸이 이제 선수 데이터의 careerStatus를 렌더해 '은퇴 (2022 레이버컵)'로 표시되며, 이는 1~2차에서 확인한 공식 기록(ATP·레이버컵: 2022년 9월 레이버컵 은퇴)과 맞고 바로 아래 oneLineSummary 리드와도 일치한다. 렌더러 변경은 선택 필드 폴백이라 다른 선수 페이지 표시는 바뀌지 않는다.",
+        "1차 베토 사유였던 2016년 서술이 '2월 왼쪽 무릎 관절경 수술, 윔블던 4강까지 뛴 뒤 남은 시즌 결장 발표'로 고쳐져 ATP 2017 호주오픈 결승 기사(2월 수술, 7월 결장 발표)와 윔블던 공식 출전 기록(2016 4강 라오니치에게 3-6 7-6(3) 6-4 5-7 3-6 패)에 모두 맞습니다.",
+        "signatureMatch가 '6개월 부상 공백 뒤 처음 나선 투어 레벨 대회'로 ATP 기사 표현과 정확히 일치하고, 스코어 6-4 3-6 6-1 3-6 6-3·3시간 37분·세계 17위·35세 174일·마지막 다섯 게임 연속 획득도 원문과 같습니다.",
+        "ATP 은퇴 보도자료 수치(GS 20·투어 103회 우승·1,251승·1위 310주/연속 237주·연말 1위 5회·파이널스 6·마스터스 28)와 ATP 회고 기사의 대회별 우승 연도가 그대로 맞고, IOC 기사의 호주오픈 2005년 표기 차이를 밝힌 점도 유지됐습니다.",
+        "쓸모없던 longBio 끝 '상태 칸은 모든 선수에게 현역 선수로 표시' 안내 문장이 삭제돼 본문이 깔끔해졌다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory '2016~2018년: 무릎 수술 뒤 돌아온 시기' 둘째 문장",
+          "reason": "'6개월 공백 뒤 복귀 무대였던 2017년 호주오픈'은 ATP 기사 표현('6개월 부상 공백 뒤 첫 투어 레벨 대회')보다 넓어, 호주오픈이 공백 뒤 첫 실전이었던 것처럼 읽힐 수 있다. signatureMatch는 이미 정확한 표현을 쓰므로 본문만 어긋난다.",
+          "fix": "'6개월 공백 뒤 복귀 무대였던 2017년 호주오픈에서' → '6개월 부상 공백 뒤 처음 나선 투어 레벨 대회였던 2017년 호주오픈에서'"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory 표 아래 '근거 자료' 목록",
+          "reason": "2016년 행 근거 칸에 '윔블던 공식 기록'을 새로 적었지만 해당 윔블던 출전 기록 PDF 링크가 페이지 어디에도 없어 독자가 4강 출전을 확인할 수 없다.",
+          "fix": "근거 자료 목록 끝에 '<a href=\"https://assets.wimbledon.com/archive/draws/pdfs/players/46b4b837-fdf7-4dbc-8f13-ec874d127e3b_MS.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">윔블던 공식 기록: 페더러 출전 기록(PDF)</a>'을 추가."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle '경기 영상을 볼 때 확인할 질문'",
+          "reason": "관전 질문 세 개가 여전히 일반적이어서 이 페이지가 인용한 특정 경기·장면과 연결되지 않는다(1차와 같은 지적, 미반영).",
+          "fix": "예: '2017 호주오픈 결승 5세트에서 페더러가 네트로 나간 포인트는 몇 개이고, 직전 타구는 어느 방향이었는가?'처럼 signatureMatch 경기와 묶은 질문 하나를 추가."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "HTML <title>(buildPlayerSeoTitle 기본값)",
+          "reason": "메타 제목이 '로저 페더러(Roger Federer) 프로필 | ATP 플레이스타일·강점'로 바뀌어, 은퇴한 선수를 찾는 검색 의도(커리어 기록·우승·은퇴 시점)를 담지 못하고 현역 선수용 '플레이스타일·강점' 틀이 됐다. 2차 때 통과한 맞춤 제목(SEARCH_METADATA_OVERRIDES)은 제거됐다. player-search-seo.ts 항목의 title/description은 [slug] 렌더러에서 쓰이지 않는다(별칭·focus만 PlayerSearchAliasSection에서 렌더).",
+          "fix": "콘텐츠 범위 안에서 가능한 방법(예: 선수 데이터에 은퇴 정보를 담는 필드가 제목에 쓰이도록 하는 공용 함수 개선은 별도 PR)으로 '…프로필 | 그랜드슬램 n회·은퇴' 형태의 제목을 되살릴 것. 렌더러·공용 함수 수정은 별도 코드 PR."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "meta description(buildPlayerSeoDescription 기본값)",
+          "reason": "localizeCountry가 이 선수의 country 값을 한국어로 바꾸지 못해 설명문에 'Switzerland 출신'이 영어로 그대로 나온다. 2차 때는 맞춤 설명문이 이를 가렸다.",
+          "fix": "이 선수 데이터의 country 표기를 다른 선수와 같은 형식으로 맞추거나 localizeCountry 매핑에 'Switzerland'를 추가(후자는 별도 코드 PR)."
+        }
+      ],
+      "requiredFixes": [
+        "은퇴 정보를 담은 메타 제목을 되살릴 방법을 별도 PR로 마련할 것."
+      ],
+      "sources": [
+        {
+          "id": "atp-2017-ao-final",
+          "url": "https://www.atptour.com/en/news/federer-beats-nadal-australian-open-2017-final",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "6-4 3-6 6-1 3-6 6-3, 3시간 37분, 5세트 브레이크 열세 뒤 마지막 5게임",
+            "세계 17위, 35세 174일",
+            "2016년 2월 왼쪽 무릎 관절경 수술, 7월 남은 시즌 결장 발표, 6개월 공백 뒤 첫 투어 레벨 대회"
+          ]
+        },
+        {
+          "id": "wimbledon-federer-record",
+          "url": "https://assets.wimbledon.com/archive/draws/pdfs/players/46b4b837-fdf7-4dbc-8f13-ec874d127e3b_MS.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "2016 윔블던 1~4회전·8강(칠리치) 승, 4강 라오니치에게 3-6 7-6(3) 6-4 5-7 3-6 패",
+            "2019 결승 조코비치에게 6-7(5) 6-1 6-7(4) 6-4 12-13(3) 패"
+          ]
+        },
+        {
+          "id": "atp-retirement-pdf",
+          "url": "https://www.atptour.com/-/media/sites/atp-tour/press/press-releases/federer-announces-retirement-september-2022.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "2022-09-15 발표",
+            "GS 20, 투어 103회 우승, 1,251승, 1위 310주·연속 237주, 연말 1위 2004-07·2009, 파이널스 6, 마스터스 28"
+          ]
+        },
+        {
+          "id": "atp-gs-retro",
+          "url": "https://www.atptour.com/en/news/federer-retirement-grand-slams",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "대회별 우승 연도(AO 6·RG 1·W 8·USO 5)",
+            "2003 W 필리포시스, 2009 RG 쇠데를링, 2012 W 머리, 2004 AO 뒤 첫 1위, 2018 AO 20번째·마지막, 2022-09-21 기사"
+          ]
+        },
+        {
+          "id": "ioc-retirement",
+          "url": "https://www.olympics.com/ioc/news/tennis-legend-roger-federer-announces-retirement",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "결승 31회, 2008 복식 금(바브린카), 2012 단식 은, 2014 데이비스컵, 2004년 메이저 3회, 2021 윔블던 8강 마지막 GS",
+            "AO 연도 2005 표기(본문에서 차이 명시)"
+          ]
+        },
+        {
+          "id": "olympics-last-match",
+          "url": "https://olympics.com/en/news/roger-federer-tennis-last-match-nadal-live",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "2022-09-23 O2 아레나, 나달과 복식, 삭·티아포에게 패, 1세트 6-4 획득·2세트 타이브레이크(2) 패·매치 타이브레이크 9-11, 2시간 12분",
+            "'I'm happy, I'm not sad'"
+          ]
+        },
+        {
+          "id": "lavercup-profile",
+          "url": "https://lavercup.com/player/roger-federer",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "185cm, 오른손, 1998 프로",
+            "레이버컵 4회(프라하 2017·시카고 2018·제네바 2019·런던 2022), 단식 6-0, 복식 2-4"
+          ]
+        },
+        {
+          "id": "ithf-class-2026",
+          "url": "https://tennisfame.com/class-of-2026",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "2026년 8월 27~29일 뉴포트 헌액 행사",
+            "에드베리상 13회, 팬 인기상 19년 연속, 레이버컵 창설, 2014 데이비스컵"
+          ]
+        },
+        {
+          "id": "atp-hof-tribute",
+          "url": "https://www.atptour.com/en/news/roger-federer-hall-of-fame-2026-tribute",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "2026-08-29 기사",
+            "lethal forehand, underrated one-handed backhand, one of the best serves, silky-smooth net play, deft touch"
+          ]
+        },
+        {
+          "id": "ao-power-change",
+          "url": "https://ausopen.com/articles/news/power-change",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "2022-08-18 기사",
+            "원핸드 백핸드가 standout feature, 2014~2015 에드베리 코치, more attacking mindset"
+          ]
+        },
+        {
+          "id": "itf-2019-final",
+          "url": "https://www.world.tennis/en/news-and-media/articles/djokovic-beats-federer-in-epic-wimbledon-final/",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "7-6(5) 1-6 7-6(4) 4-6 13-12(7-3), 4시간 57분, 8-7에서 챔피언십 포인트 2개, 37세 340일"
+          ]
+        },
+        {
+          "id": "itf-olympics",
+          "url": "https://www.world.tennis/en/news-and-media/articles/own-the-podium-roger-federer-olympic-doubles-champion-and-singles-silver-medalist/",
+          "official": true,
+          "checkedAt": "2026-12-16T10:36:43+09:00",
+          "claims": [
+            "2008 복식 금 바브린카, 2012 단식 결승 머리에게 패"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/andy-murray",
+      "contentHash": "71a5e7faadc299094261f3e1a8a18c15dcb4dbea550d8b5def4540c0d81687dc",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 8,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "3차 거부권 사유가 해소됨: 상단 '상태 (Status)' 칸이 이제 선수 데이터의 careerStatus를 렌더해 '은퇴 (2024 파리 올림픽)'로 표시되며, 이는 1~2차에서 확인한 공식 기록(ATP·LTA: 2024년 8월 파리 올림픽 뒤 은퇴)과 맞고 바로 아래 oneLineSummary 리드와도 일치한다. 렌더러 변경은 선택 필드 폴백이라 다른 선수 페이지 표시는 바뀌지 않는다.",
+        "생년월일·키 191cm·2005년 프로 전향·최고 1위(2016-11-07)가 LTA 공식 프로필과 일치합니다.",
+        "그랜드슬램 3회, 올림픽 단식 금 2회(두 번 딴 첫 선수)·혼합복식 은, 46회·마스터스 14회·739승, 1위 41주, 2016 파이널스 5전 전승이 ATP 은퇴 보도자료와 정확히 맞습니다.",
+        "2012 US오픈·2013 윔블던 결승 스코어, 2013 결승 3시간 10분과 마지막 게임 전개가 ATP 라이벌 기사와 일치합니다.",
+        "쓸모없던 longBio 끝 '상태 칸은 모든 선수에게 현역 선수로 표시' 안내 문장이 삭제돼 본문이 깔끔해졌다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm 첫 문단",
+          "reason": "한국어 독자에게 스페인어판 ATP 기사(atptour.com/es)를 주 근거로 걸었다. 같은 사실은 LTA 영문 기사로 충분히 뒷받침된다.",
+          "fix": "스페인어판 링크를 빼거나 '(스페인어 기사)'라고 표시하고 LTA 기사를 앞세울 것."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable 그랜드슬램 표·fanAppeal",
+          "reason": "2016 윔블던 결승 상대 라오니치가 사이트에 /players/milos-raonic 프로필이 있는데 연결하지 않았다.",
+          "fix": "'밀로스 라오니치'에 /players/milos-raonic 내부 링크 추가."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "whyNotable 그랜드슬램 표",
+          "reason": "준우승 8회의 연도·상대를 생략해 '결승 11회' 맥락이 얕다.",
+          "fix": "공식 출전 기록(윔블던·호주오픈 사이트)으로 확인한 준우승 연도를 한 줄로 추가."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 표 '2016 윔블던' 행",
+          "reason": "'밀로시 라오니치' 표기가 사이트의 /players/milos-raonic 페이지 표기 '밀로스 라오니치'와 다르다(2회).",
+          "fix": "'밀로시 라오니치' → '밀로스 라오니치'로 통일."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "HTML <title>(buildPlayerSeoTitle 기본값)",
+          "reason": "메타 제목이 '앤디 머리(Andy Murray) 프로필 | ATP 플레이스타일·강점'로 바뀌어, 은퇴한 선수를 찾는 검색 의도(커리어 기록·우승·은퇴 시점)를 담지 못하고 현역 선수용 '플레이스타일·강점' 틀이 됐다. 2차 때 통과한 맞춤 제목(SEARCH_METADATA_OVERRIDES)은 제거됐다. player-search-seo.ts 항목의 title/description은 [slug] 렌더러에서 쓰이지 않는다(별칭·focus만 PlayerSearchAliasSection에서 렌더).",
+          "fix": "콘텐츠 범위 안에서 가능한 방법(예: 선수 데이터에 은퇴 정보를 담는 필드가 제목에 쓰이도록 하는 공용 함수 개선은 별도 PR)으로 '…프로필 | 그랜드슬램 n회·은퇴' 형태의 제목을 되살릴 것. 렌더러·공용 함수 수정은 별도 코드 PR."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "meta description 끝(oneLineSummary 70자 자르기)",
+          "reason": "buildPlayerSeoDescription이 oneLineSummary를 70자에서 잘라 설명문이 '…2024년 은'처럼 단어 중간에서 끊긴다. 끊긴 부분이 '은퇴'라서 검색 결과 설명에서 은퇴 사실이 사라진다.",
+          "fix": "oneLineSummary를 70자 안에서 문장이 끝나도록 줄이거나(예: 은퇴 정보를 앞쪽에 배치), 공용 함수의 자르기 규칙을 단어 경계로 바꿀 것(별도 코드 PR)."
+        }
+      ],
+      "requiredFixes": [
+        "은퇴 정보를 담은 메타 제목을 되살릴 방법을 별도 PR로 마련할 것."
+      ],
+      "sources": [
+        {
+          "id": "lta-profile",
+          "url": "https://www.lta.org.uk/fan-zone/british-tennis-players/andy-murray/",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "1987-05-15 글래스고, 191cm, 오른손·투핸드, 2005 프로, 최고 1위 2016-11-07"
+          ]
+        },
+        {
+          "id": "atp-retirement-pr",
+          "url": "https://www.atptour.com/en/news/andy-murray-retirement-press-release",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "GS 3회, 올림픽 단식 금 2회·첫 2회 금, 2012 혼복 은(롭슨), 46회·마스터스 14·739승, 1위 41주, 2016 연말 1위·파이널스 5-0, 2015 데이비스컵, 신치 뒤 허리 수술"
+          ]
+        },
+        {
+          "id": "atp-tribute",
+          "url": "https://www.atptour.com/en/news/andy-murray-retirement-tribute",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "오른쪽 고관절 수술 2018-01-08·2019-01-28, 2019 앤트워프 46번째 타이틀(바브린카), 카운터펀처, 협응력·코트 감각·전술 감각"
+          ]
+        },
+        {
+          "id": "atp-no1-profile",
+          "url": "https://www.atptour.com/en/news/murray-number-one-profile",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "최고 수준 리턴, 카운터펀칭, 고관절로 느려지기 전 움직임, 빠른 코트·잔디에서 위험(2020-10-16)"
+          ]
+        },
+        {
+          "id": "atp-no1-club",
+          "url": "https://www.atptour.com/en/news/murray-number-one-club-rise",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "29세, 26번째 1위, 41주, 2016년 9회 우승·78-9"
+          ]
+        },
+        {
+          "id": "lta-2016-no1",
+          "url": "https://www.lta.org.uk/news/2016/november/andy-murray-becomes-world-number-one/",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "라오니치 파리 4강 기권으로 1위 확정, 조코비치 122주 종료, 1973 이후 첫 영국 남자 1위"
+          ]
+        },
+        {
+          "id": "atp-rivalry",
+          "url": "https://www.atptour.com/en/news/rivalries-djokovic-murray-11-to-20",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "2012 US오픈 결승 스코어, 2013 윔블던 7월 7일 6-4 7-5 6-4, 3시간 10분, 77년, 마지막 게임 MP 3개·BP 3개"
+          ]
+        },
+        {
+          "id": "lta-numbers",
+          "url": "https://www.lta.org.uk/news/andy-murray-the-incredible-numbers-behind-a-legendary-career/",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "2012 US오픈 스코어, 2016 윔블던 결승 스트레이트 승, 2015 데이비스컵 79년, 빅3 상대 29승(최다), 두 세트 열세 역전 11회(기록), 2005 데이비스컵 데뷔"
+          ]
+        },
+        {
+          "id": "itf-olympic-departure",
+          "url": "https://www.world.tennis/en/news-and-media/articles/murrays-olympic-departure-a-fitting-ending-for-one-of-the-greats/",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "GS 결승 11회 중 3승, AO 결승 0-5, 표면 재건술 서술, 프리츠·폴에게 6-2 6-4"
+          ]
+        },
+        {
+          "id": "lta-paris-qf",
+          "url": "https://www.lta.org.uk/fan-zone/gb-teams/olympics/news/2024/2024-andy-murray-finishes-career-with-quarter-final-exit-at-the-olympics-with-dan-evans/",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "2024-08-01 8강, 3번 시드 프리츠·폴, 6-2 6-4, 1시간 17분"
+          ]
+        },
+        {
+          "id": "atp-es-paris",
+          "url": "https://www.atptour.com/es/news/paris-2024-murray-evans-fritz-paul",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "2024-08-01(목) 2-6 4-6, 41주·46회·올림픽 금 2회"
+          ]
+        },
+        {
+          "id": "lta-decade",
+          "url": "https://www.lta.org.uk/fan-zone/grand-slam/wimbledon-championships/news/2023/andy-murray-a-decade-on-from-his-historic-wimbledon-win/",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "2005 데뷔 이후 윔블던 61승 12패"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/andy-roddick",
+      "contentHash": "7763b231d4706c0d5e38e39a53f9c0106fe39d1e04d61e02c97b8e7d4ec1be2d",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "3차 거부권 사유가 해소됨: 상단 '상태 (Status)' 칸이 이제 선수 데이터의 careerStatus를 렌더해 '은퇴 (2012 US오픈)'로 표시되며, 이는 1~2차에서 확인한 공식 기록(ATP·명예의 전당: 2012 US오픈 은퇴)과 맞고 바로 아래 oneLineSummary 리드와도 일치한다. 렌더러 변경은 선택 필드 폴백이라 다른 선수 페이지 표시는 바뀌지 않는다.",
+        "출생(1982-08-30 오마하)·주손·백핸드, 메이저 결승 4회 준우승 연도, 호주오픈 4강 4회·윔블던 4강 2003, 2007 데이비스컵, 2017 헌액이 명예의 전당 페이지와 일치합니다.",
+        "2003 US오픈 결승 6-3 7-6(2) 6-3, 2003-11-03 1위(21세 2개월, 파리 4강), 13주, 32승-20패 결승 기록, 애거시 이후 첫 미국인 연말 1위, 에이스 9,068개가 ATP 기사와 정확히 맞습니다.",
+        "2009 윔블던 결승 스코어·4시간 16분·77게임이 ATP 기사와 윔블던 공식 기록 모두와 일치합니다.",
+        "쓸모없던 longBio 끝 '상태 칸은 모든 선수에게 현역 선수로 표시' 안내 문장이 삭제돼 본문이 깔끔해졌다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "signatureMatch.description",
+          "reason": "'ATP는 … 이 경기를 가장 긴 남자 그랜드슬램 결승으로 기록했습니다'는 시간 기준으로 읽힐 수 있다. ATP 기사의 기준은 77게임(게임 수)이며, 시간 기준으로는 이보다 긴 결승이 있다.",
+          "fix": "'ATP는 2022년 기사 작성 시점 기준으로 이 경기를 게임 수(77게임) 기준 가장 긴 남자 그랜드슬램 결승으로 기록했습니다'로 수정."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory·recentForm·fanAppeal의 US오픈 링크",
+          "reason": "US오픈 근거로 AMP 판 URL(usopen.org/amp/…)을 걸었다. 정식 기사 URL이 더 안정적이다.",
+          "fix": "같은 기사의 비-AMP 정식 URL로 교체(확인 후)."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "FAQ '로딕의 서브 속도 기록은 몇 km/h인가요?'",
+          "reason": "'공식 자료로 날짜와 측정 조건을 함께 확인하지 못했기 때문'이라고 답하지만, 명예의 전당 페이지는 '그랜드슬램 대회 최고 서브 152mph'를 명시한다. 독자가 찾는 답을 공식 표기 그대로라도 주지 않았다.",
+          "fix": "'국제테니스 명예의 전당 소개 페이지는 그랜드슬램 대회 최고 서브를 152마일(편집부 환산 약 245km)로 적고 있습니다. 측정 대회와 날짜는 그 페이지에 없습니다.'를 추가."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "FAQ '페더러와의 상대 전적은…'",
+          "reason": "핵심 검색 질문에 숫자 없이 외부 확인만 권해 답이 비어 있다.",
+          "fix": "ATP H2H 대신 확인 가능한 공식 자료(대회 출전 기록 등)로 확인한 범위를 밝히거나, 확인 전까지 이 FAQ를 빼는 것을 검토."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "whyNotable·growthStory",
+          "reason": "마스터스 1000 5회 우승(모두 북미), ATP 파이널스 6회 출전 등 ATP 기사에 있는 투어 레벨 기록이 빠져 메이저 외 경력이 얕다.",
+          "fix": "ATP 2020-09-18 기사 근거로 마스터스 우승 5회와 파이널스 출전을 한 줄 추가."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 표 US오픈 행 4강 칸, playStyle 셋째 항목",
+          "reason": "'명예의 전당 소개에 별도 표기 없음'은 표 칸으로 어색하고, 'hard-hitting game'을 '정면으로 강하게 치는 경기'로 옮긴 표현이 부자연스럽다.",
+          "fix": "표 칸은 '해당 없음(우승·준우승)'으로, playStyle은 '강하게 때리는 경기'로 수정."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "HTML <title>(buildPlayerSeoTitle 기본값)",
+          "reason": "메타 제목이 '앤디 로딕(Andy Roddick) 프로필 | ATP 플레이스타일·강점'로 바뀌어, 은퇴한 선수를 찾는 검색 의도(커리어 기록·우승·은퇴 시점)를 담지 못하고 현역 선수용 '플레이스타일·강점' 틀이 됐다. 2차 때 통과한 맞춤 제목(SEARCH_METADATA_OVERRIDES)은 제거됐다. player-search-seo.ts 항목의 title/description은 [slug] 렌더러에서 쓰이지 않는다(별칭·focus만 PlayerSearchAliasSection에서 렌더).",
+          "fix": "콘텐츠 범위 안에서 가능한 방법(예: 선수 데이터에 은퇴 정보를 담는 필드가 제목에 쓰이도록 하는 공용 함수 개선은 별도 PR)으로 '…프로필 | 그랜드슬램 n회·은퇴' 형태의 제목을 되살릴 것. 렌더러·공용 함수 수정은 별도 코드 PR."
+        }
+      ],
+      "requiredFixes": [
+        "은퇴 정보를 담은 메타 제목을 되살릴 방법을 별도 PR로 마련할 것."
+      ],
+      "sources": [
+        {
+          "id": "ithf-roddick",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/andy-roddick",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "1982-08-30 오마하, 오른손·투핸드, 2017 헌액",
+            "메이저 1회 우승·결승 4회(W 2004·2005·2009, US 2006), 4강 AO 2003·2005·2007·2009·W 2003",
+            "2003 연말 1위, 32회 우승, 2007 데이비스컵, 재단, 152mph 표기"
+          ]
+        },
+        {
+          "id": "atp-roddick-no1",
+          "url": "https://www.atptour.com/en/news/roddick-number-one-profile",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "2003-11-03 1위·21세 2개월·파리 4강·13주",
+            "2003 US오픈 6-3 7-6(2) 6-3 유일 메이저, 결승 32-20",
+            "애거시 1999 이후 첫 미국인 연말 1위, 140mph+ 첫 서브, 9,068 에이스·6명 중 1명, booming serve·abbreviated motion·quick wit"
+          ]
+        },
+        {
+          "id": "atp-federer-matches",
+          "url": "https://www.atptour.com/en/news/federer-retirement-memorable-matches",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "2009 윔블던 결승 5-7 7-6(6) 7-6(5) 3-6 16-14, 4시간 16분, 77게임 '가장 긴 남자 GS 결승'(2022-09-22)"
+          ]
+        },
+        {
+          "id": "wimbledon-federer-record",
+          "url": "https://assets.wimbledon.com/archive/draws/pdfs/players/46b4b837-fdf7-4dbc-8f13-ec874d127e3b_MS.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "2003 윔블던 4강 페더러에게 패, 2009 결승 스코어 교차 확인"
+          ]
+        },
+        {
+          "id": "usopen-ashe-20",
+          "url": "https://www.usopen.org/amp/en_US/news/articles/2017-08-28/2017-08-18_arthur_ashe_stadium_20_moments_for_20_years.html",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "2000 주니어 우승, 2012-08-30 은퇴 예고, 4회전 델 포트로전 6-7 7-6 6-2 6-4 패, 'I've loved every minute of it.'"
+          ]
+        },
+        {
+          "id": "atp-murray-no1",
+          "url": "https://www.atptour.com/en/news/murray-number-one-profile",
+          "official": true,
+          "checkedAt": "2026-12-16T11:40:00+09:00",
+          "claims": [
+            "2016 머리 이전 빅3 밖 마지막 시즌 1위는 2003 로딕"
+          ]
+        }
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-16T19:53:25+09:00",
+  "postReviewEdits": [
+    {
+      "route": "/players/roger-federer",
+      "change": "2차 검수자 제안대로 2017 호주오픈을 6개월 부상 공백 뒤 처음 나선 투어 레벨 대회로 표현을 맞춤",
+      "note": "점수와 감점은 그대로 둠"
+    },
+    {
+      "route": "/players/andy-murray",
+      "change": "검수자 제안대로 라오니치 이름을 사이트 표기인 밀로스 라오니치로 맞춤",
+      "note": "점수와 감점은 그대로 둠"
+    },
+    {
+      "route": "/players/andy-roddick",
+      "change": "검수자 제안대로 2009 윔블던 결승 기록을 게임 수(77게임) 기준으로 밝히고, 명예의 전당 페이지의 152마일 서브 기록을 측정 대회와 날짜가 없다는 단서와 함께 FAQ에 더하고, 표의 빈칸과 플레이 묘사 문구를 다듬음",
+      "note": "점수와 감점은 그대로 둠"
+    }
+  ]
+}

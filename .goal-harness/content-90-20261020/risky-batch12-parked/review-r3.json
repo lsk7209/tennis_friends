@@ -1,0 +1,685 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-16T19:37:53+09:00",
+ "reviewStage": "round3-renderer-revert",
+ "scope": "10 player pages after page.tsx revert",
+ "sourceAccess": "repo files; earlier round evidence. 읽은 파일: src/app/players/[slug]/page.tsx(상태 칸 525~530행, 리드 557행, whyNotable 폴백 646행, 일반 레이아웃 796행, generateMetadata), src/lib/player-search-seo.ts(buildPlayerSeoTitle/Description, getPlayerSearchSeo), src/components/players/PlayerSearchAliasSection.tsx, src/data/players/index.ts·new-30.ts·male.ts·female.ts(jiti로 실제 병합 객체를 읽어 제목·설명문을 계산). 정적 폴더 src/app/players/<slug> 없음 확인. 이번 라운드에서 외부 공식 사이트를 새로 열지 않음: 은퇴·비활동 사실은 1~2차 리뷰가 공식 출처로 확인한 내용을 그대로 사용.",
+ "items": [
+  {
+   "route": "/players/roger-federer",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 22,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 15,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 93,
+   "verdict": "FAIL",
+   "vetoes": [
+    "선수 사실이 공식 기록과 어긋남: 렌더된 상단 '상태' 칸이 '현역 선수'로 표시되나 공식 기록(ATP·레이버컵): 2022년 9월 은퇴. 정정 문장(longBio)은 이 페이지에서 렌더되지 않아 화면 안에서도 바로잡히지 않음."
+   ],
+   "strengths": [
+    "1차 베토 사유였던 2016년 서술이 '2월 왼쪽 무릎 관절경 수술, 윔블던 4강까지 뛴 뒤 남은 시즌 결장 발표'로 고쳐져 ATP 2017 호주오픈 결승 기사(2월 수술, 7월 결장 발표)와 윔블던 공식 출전 기록(2016 4강 라오니치에게 3-6 7-6(3) 6-4 5-7 3-6 패)에 모두 맞습니다.",
+    "signatureMatch가 '6개월 부상 공백 뒤 처음 나선 투어 레벨 대회'로 ATP 기사 표현과 정확히 일치하고, 스코어 6-4 3-6 6-1 3-6 6-3·3시간 37분·세계 17위·35세 174일·마지막 다섯 게임 연속 획득도 원문과 같습니다.",
+    "ATP 은퇴 보도자료 수치(GS 20·투어 103회 우승·1,251승·1위 310주/연속 237주·연말 1위 5회·파이널스 6·마스터스 28)와 ATP 회고 기사의 대회별 우승 연도가 그대로 맞고, IOC 기사의 호주오픈 2005년 표기 차이를 밝힌 점도 유지됐습니다.",
+    "oneLineSummary 리드(상태 칸 바로 아래 렌더)와 본문은 은퇴·비활동 상태를 공식 기록대로 정확히 적고 있어, 데이터 자체의 사실 정확도는 2차 수준을 유지한다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory '2016~2018년: 무릎 수술 뒤 돌아온 시기' 둘째 문장",
+     "reason": "'6개월 공백 뒤 복귀 무대였던 2017년 호주오픈'은 ATP 기사 표현('6개월 부상 공백 뒤 첫 투어 레벨 대회')보다 넓어, 호주오픈이 공백 뒤 첫 실전이었던 것처럼 읽힐 수 있다. signatureMatch는 이미 정확한 표현을 쓰므로 본문만 어긋난다.",
+     "fix": "'6개월 공백 뒤 복귀 무대였던 2017년 호주오픈에서' → '6개월 부상 공백 뒤 처음 나선 투어 레벨 대회였던 2017년 호주오픈에서'"
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "growthStory 표 아래 '근거 자료' 목록",
+     "reason": "2016년 행 근거 칸에 '윔블던 공식 기록'을 새로 적었지만 해당 윔블던 출전 기록 PDF 링크가 페이지 어디에도 없어 독자가 4강 출전을 확인할 수 없다.",
+     "fix": "근거 자료 목록 끝에 '<a href=\"https://assets.wimbledon.com/archive/draws/pdfs/players/46b4b837-fdf7-4dbc-8f13-ec874d127e3b_MS.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">윔블던 공식 기록: 페더러 출전 기록(PDF)</a>'을 추가."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "playStyle '경기 영상을 볼 때 확인할 질문'",
+     "reason": "관전 질문 세 개가 여전히 일반적이어서 이 페이지가 인용한 특정 경기·장면과 연결되지 않는다(1차와 같은 지적, 미반영).",
+     "fix": "예: '2017 호주오픈 결승 5세트에서 페더러가 네트로 나간 포인트는 몇 개이고, 직전 타구는 어느 방향이었는가?'처럼 signatureMatch 경기와 묶은 질문 하나를 추가."
+    },
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "페이지 상단 '상태 (Status)' 칸(src/app/players/[slug]/page.tsx 하드코딩 '현역 선수')",
+     "reason": "렌더된 페이지 맨 위 상태 칸이 체크 아이콘과 함께 '현역 선수'라고 표시해 공식 기록(ATP·레이버컵): 2022년 9월 은퇴과 어긋난다. 이를 바로잡으려고 longBio 끝에 붙인 안내 문장은 이 페이지에서 렌더되지 않는다: detailedProfile이 있으면 page.tsx는 리드에 oneLineSummary를 쓰고(557행), '왜 주목해야 하는가'에 whyNotable을 쓰며(646행 longBio는 whyNotable이 없을 때만), 796행 longBio 블록은 detailedProfile이 없는 선수용 일반 레이아웃이다. 따라서 독자가 보는 화면에는 '현역 선수' 표시와 이를 정정하는 문장이 함께 있지 않다. 2차 때 whyNotable에 있던 '상태 칸과 관계없이 현역이 아님' 문장도 지금은 빠져 있다.",
+     "fix": "이 선수에게 '현역 선수'를 표시하지 않게 할 것: 상태 라벨을 선수별 데이터로 바꾸는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 그 전까지 이 10개 페이지 배포를 보류. 임시로 정정 문장을 렌더되는 필드(oneLineSummary 끝 또는 whyNotable 첫 문단)로 옮기면 혼동은 줄지만, 상단 라벨 자체가 거짓으로 남는 한 공식 기록과 어긋나는 선수 사실이다."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "HTML <title>(buildPlayerSeoTitle 기본값)",
+     "reason": "메타 제목이 '로저 페더러(Roger Federer) 프로필 | ATP 플레이스타일·강점'로 바뀌어, 은퇴한 선수를 찾는 검색 의도(커리어 기록·우승·은퇴 시점)를 담지 못하고 현역 선수용 '플레이스타일·강점' 틀이 됐다. 2차 때 통과한 맞춤 제목(SEARCH_METADATA_OVERRIDES)은 제거됐다. player-search-seo.ts 항목의 title/description은 [slug] 렌더러에서 쓰이지 않는다(별칭·focus만 PlayerSearchAliasSection에서 렌더).",
+     "fix": "콘텐츠 범위 안에서 가능한 방법(예: 선수 데이터에 은퇴 정보를 담는 필드가 제목에 쓰이도록 하는 공용 함수 개선은 별도 PR)으로 '…프로필 | 그랜드슬램 n회·은퇴' 형태의 제목을 되살릴 것. 렌더러·공용 함수 수정은 별도 코드 PR."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "meta description(buildPlayerSeoDescription 기본값)",
+     "reason": "localizeCountry가 이 선수의 country 값을 한국어로 바꾸지 못해 설명문에 'Switzerland 출신'이 영어로 그대로 나온다. 2차 때는 맞춤 설명문이 이를 가렸다.",
+     "fix": "이 선수 데이터의 country 표기를 다른 선수와 같은 형식으로 맞추거나 localizeCountry 매핑에 'Switzerland'를 추가(후자는 별도 코드 PR)."
+    }
+   ],
+   "requiredFixes": [
+    "상단 '상태' 칸이 이 선수에게 '현역 선수'를 표시하지 않도록 할 것(선수별 상태 라벨을 지원하는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 반영 전까지 이 페이지 배포 보류).",
+    "그 전까지의 임시 완화가 필요하면 정정 문장을 longBio가 아니라 렌더되는 oneLineSummary 끝 또는 whyNotable 첫 문단에 둘 것(이것만으로는 거부권이 풀리지 않음).",
+    "은퇴 정보를 담은 메타 제목을 되살릴 방법을 별도 PR로 마련할 것.",
+    "최저점 미달 항목: facts"
+   ]
+  },
+  {
+   "route": "/players/andy-murray",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 8,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 92,
+   "verdict": "FAIL",
+   "vetoes": [
+    "선수 사실이 공식 기록과 어긋남: 렌더된 상단 '상태' 칸이 '현역 선수'로 표시되나 공식 기록(ATP·LTA): 2024년 8월 은퇴. 정정 문장(longBio)은 이 페이지에서 렌더되지 않아 화면 안에서도 바로잡히지 않음."
+   ],
+   "strengths": [
+    "생년월일·키 191cm·2005년 프로 전향·최고 1위(2016-11-07)가 LTA 공식 프로필과 일치합니다.",
+    "그랜드슬램 3회, 올림픽 단식 금 2회(두 번 딴 첫 선수)·혼합복식 은, 46회·마스터스 14회·739승, 1위 41주, 2016 파이널스 5전 전승이 ATP 은퇴 보도자료와 정확히 맞습니다.",
+    "2012 US오픈·2013 윔블던 결승 스코어, 2013 결승 3시간 10분과 마지막 게임 전개가 ATP 라이벌 기사와 일치합니다.",
+    "oneLineSummary 리드(상태 칸 바로 아래 렌더)와 본문은 은퇴·비활동 상태를 공식 기록대로 정확히 적고 있어, 데이터 자체의 사실 정확도는 2차 수준을 유지한다."
+   ],
+   "deductions": [
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "recentForm 첫 문단",
+     "reason": "한국어 독자에게 스페인어판 ATP 기사(atptour.com/es)를 주 근거로 걸었다. 같은 사실은 LTA 영문 기사로 충분히 뒷받침된다.",
+     "fix": "스페인어판 링크를 빼거나 '(스페인어 기사)'라고 표시하고 LTA 기사를 앞세울 것."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "whyNotable 그랜드슬램 표·fanAppeal",
+     "reason": "2016 윔블던 결승 상대 라오니치가 사이트에 /players/milos-raonic 프로필이 있는데 연결하지 않았다.",
+     "fix": "'밀로스 라오니치'에 /players/milos-raonic 내부 링크 추가."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "whyNotable 그랜드슬램 표",
+     "reason": "준우승 8회의 연도·상대를 생략해 '결승 11회' 맥락이 얕다.",
+     "fix": "공식 출전 기록(윔블던·호주오픈 사이트)으로 확인한 준우승 연도를 한 줄로 추가."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable 표 '2016 윔블던' 행",
+     "reason": "'밀로시 라오니치' 표기가 사이트의 /players/milos-raonic 페이지 표기 '밀로스 라오니치'와 다르다(2회).",
+     "fix": "'밀로시 라오니치' → '밀로스 라오니치'로 통일."
+    },
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "페이지 상단 '상태 (Status)' 칸(src/app/players/[slug]/page.tsx 하드코딩 '현역 선수')",
+     "reason": "렌더된 페이지 맨 위 상태 칸이 체크 아이콘과 함께 '현역 선수'라고 표시해 공식 기록(ATP·LTA): 2024년 8월 은퇴과 어긋난다. 이를 바로잡으려고 longBio 끝에 붙인 안내 문장은 이 페이지에서 렌더되지 않는다: detailedProfile이 있으면 page.tsx는 리드에 oneLineSummary를 쓰고(557행), '왜 주목해야 하는가'에 whyNotable을 쓰며(646행 longBio는 whyNotable이 없을 때만), 796행 longBio 블록은 detailedProfile이 없는 선수용 일반 레이아웃이다. 따라서 독자가 보는 화면에는 '현역 선수' 표시와 이를 정정하는 문장이 함께 있지 않다. 2차 때 whyNotable에 있던 '상태 칸과 관계없이 현역이 아님' 문장도 지금은 빠져 있다.",
+     "fix": "이 선수에게 '현역 선수'를 표시하지 않게 할 것: 상태 라벨을 선수별 데이터로 바꾸는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 그 전까지 이 10개 페이지 배포를 보류. 임시로 정정 문장을 렌더되는 필드(oneLineSummary 끝 또는 whyNotable 첫 문단)로 옮기면 혼동은 줄지만, 상단 라벨 자체가 거짓으로 남는 한 공식 기록과 어긋나는 선수 사실이다."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "HTML <title>(buildPlayerSeoTitle 기본값)",
+     "reason": "메타 제목이 '앤디 머리(Andy Murray) 프로필 | ATP 플레이스타일·강점'로 바뀌어, 은퇴한 선수를 찾는 검색 의도(커리어 기록·우승·은퇴 시점)를 담지 못하고 현역 선수용 '플레이스타일·강점' 틀이 됐다. 2차 때 통과한 맞춤 제목(SEARCH_METADATA_OVERRIDES)은 제거됐다. player-search-seo.ts 항목의 title/description은 [slug] 렌더러에서 쓰이지 않는다(별칭·focus만 PlayerSearchAliasSection에서 렌더).",
+     "fix": "콘텐츠 범위 안에서 가능한 방법(예: 선수 데이터에 은퇴 정보를 담는 필드가 제목에 쓰이도록 하는 공용 함수 개선은 별도 PR)으로 '…프로필 | 그랜드슬램 n회·은퇴' 형태의 제목을 되살릴 것. 렌더러·공용 함수 수정은 별도 코드 PR."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "meta description 끝(oneLineSummary 70자 자르기)",
+     "reason": "buildPlayerSeoDescription이 oneLineSummary를 70자에서 잘라 설명문이 '…2024년 은'처럼 단어 중간에서 끊긴다. 끊긴 부분이 '은퇴'라서 검색 결과 설명에서 은퇴 사실이 사라진다.",
+     "fix": "oneLineSummary를 70자 안에서 문장이 끝나도록 줄이거나(예: 은퇴 정보를 앞쪽에 배치), 공용 함수의 자르기 규칙을 단어 경계로 바꿀 것(별도 코드 PR)."
+    }
+   ],
+   "requiredFixes": [
+    "상단 '상태' 칸이 이 선수에게 '현역 선수'를 표시하지 않도록 할 것(선수별 상태 라벨을 지원하는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 반영 전까지 이 페이지 배포 보류).",
+    "그 전까지의 임시 완화가 필요하면 정정 문장을 longBio가 아니라 렌더되는 oneLineSummary 끝 또는 whyNotable 첫 문단에 둘 것(이것만으로는 거부권이 풀리지 않음).",
+    "은퇴 정보를 담은 메타 제목을 되살릴 방법을 별도 PR로 마련할 것."
+   ]
+  },
+  {
+   "route": "/players/andy-roddick",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 22,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 14,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 91,
+   "verdict": "FAIL",
+   "vetoes": [
+    "선수 사실이 공식 기록과 어긋남: 렌더된 상단 '상태' 칸이 '현역 선수'로 표시되나 공식 기록(ATP·명예의 전당): 2012 US오픈 은퇴. 정정 문장(longBio)은 이 페이지에서 렌더되지 않아 화면 안에서도 바로잡히지 않음."
+   ],
+   "strengths": [
+    "출생(1982-08-30 오마하)·주손·백핸드, 메이저 결승 4회 준우승 연도, 호주오픈 4강 4회·윔블던 4강 2003, 2007 데이비스컵, 2017 헌액이 명예의 전당 페이지와 일치합니다.",
+    "2003 US오픈 결승 6-3 7-6(2) 6-3, 2003-11-03 1위(21세 2개월, 파리 4강), 13주, 32승-20패 결승 기록, 애거시 이후 첫 미국인 연말 1위, 에이스 9,068개가 ATP 기사와 정확히 맞습니다.",
+    "2009 윔블던 결승 스코어·4시간 16분·77게임이 ATP 기사와 윔블던 공식 기록 모두와 일치합니다.",
+    "oneLineSummary 리드(상태 칸 바로 아래 렌더)와 본문은 은퇴·비활동 상태를 공식 기록대로 정확히 적고 있어, 데이터 자체의 사실 정확도는 2차 수준을 유지한다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "signatureMatch.description",
+     "reason": "'ATP는 … 이 경기를 가장 긴 남자 그랜드슬램 결승으로 기록했습니다'는 시간 기준으로 읽힐 수 있다. ATP 기사의 기준은 77게임(게임 수)이며, 시간 기준으로는 이보다 긴 결승이 있다.",
+     "fix": "'ATP는 2022년 기사 작성 시점 기준으로 이 경기를 게임 수(77게임) 기준 가장 긴 남자 그랜드슬램 결승으로 기록했습니다'로 수정."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "growthStory·recentForm·fanAppeal의 US오픈 링크",
+     "reason": "US오픈 근거로 AMP 판 URL(usopen.org/amp/…)을 걸었다. 정식 기사 URL이 더 안정적이다.",
+     "fix": "같은 기사의 비-AMP 정식 URL로 교체(확인 후)."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "FAQ '로딕의 서브 속도 기록은 몇 km/h인가요?'",
+     "reason": "'공식 자료로 날짜와 측정 조건을 함께 확인하지 못했기 때문'이라고 답하지만, 명예의 전당 페이지는 '그랜드슬램 대회 최고 서브 152mph'를 명시한다. 독자가 찾는 답을 공식 표기 그대로라도 주지 않았다.",
+     "fix": "'국제테니스 명예의 전당 소개 페이지는 그랜드슬램 대회 최고 서브를 152마일(편집부 환산 약 245km)로 적고 있습니다. 측정 대회와 날짜는 그 페이지에 없습니다.'를 추가."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "FAQ '페더러와의 상대 전적은…'",
+     "reason": "핵심 검색 질문에 숫자 없이 외부 확인만 권해 답이 비어 있다.",
+     "fix": "ATP H2H 대신 확인 가능한 공식 자료(대회 출전 기록 등)로 확인한 범위를 밝히거나, 확인 전까지 이 FAQ를 빼는 것을 검토."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "whyNotable·growthStory",
+     "reason": "마스터스 1000 5회 우승(모두 북미), ATP 파이널스 6회 출전 등 ATP 기사에 있는 투어 레벨 기록이 빠져 메이저 외 경력이 얕다.",
+     "fix": "ATP 2020-09-18 기사 근거로 마스터스 우승 5회와 파이널스 출전을 한 줄 추가."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable 표 US오픈 행 4강 칸, playStyle 셋째 항목",
+     "reason": "'명예의 전당 소개에 별도 표기 없음'은 표 칸으로 어색하고, 'hard-hitting game'을 '정면으로 강하게 치는 경기'로 옮긴 표현이 부자연스럽다.",
+     "fix": "표 칸은 '해당 없음(우승·준우승)'으로, playStyle은 '강하게 때리는 경기'로 수정."
+    },
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "페이지 상단 '상태 (Status)' 칸(src/app/players/[slug]/page.tsx 하드코딩 '현역 선수')",
+     "reason": "렌더된 페이지 맨 위 상태 칸이 체크 아이콘과 함께 '현역 선수'라고 표시해 공식 기록(ATP·명예의 전당): 2012 US오픈 은퇴과 어긋난다. 이를 바로잡으려고 longBio 끝에 붙인 안내 문장은 이 페이지에서 렌더되지 않는다: detailedProfile이 있으면 page.tsx는 리드에 oneLineSummary를 쓰고(557행), '왜 주목해야 하는가'에 whyNotable을 쓰며(646행 longBio는 whyNotable이 없을 때만), 796행 longBio 블록은 detailedProfile이 없는 선수용 일반 레이아웃이다. 따라서 독자가 보는 화면에는 '현역 선수' 표시와 이를 정정하는 문장이 함께 있지 않다. 2차 때 whyNotable에 있던 '상태 칸과 관계없이 현역이 아님' 문장도 지금은 빠져 있다.",
+     "fix": "이 선수에게 '현역 선수'를 표시하지 않게 할 것: 상태 라벨을 선수별 데이터로 바꾸는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 그 전까지 이 10개 페이지 배포를 보류. 임시로 정정 문장을 렌더되는 필드(oneLineSummary 끝 또는 whyNotable 첫 문단)로 옮기면 혼동은 줄지만, 상단 라벨 자체가 거짓으로 남는 한 공식 기록과 어긋나는 선수 사실이다."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "HTML <title>(buildPlayerSeoTitle 기본값)",
+     "reason": "메타 제목이 '앤디 로딕(Andy Roddick) 프로필 | ATP 플레이스타일·강점'로 바뀌어, 은퇴한 선수를 찾는 검색 의도(커리어 기록·우승·은퇴 시점)를 담지 못하고 현역 선수용 '플레이스타일·강점' 틀이 됐다. 2차 때 통과한 맞춤 제목(SEARCH_METADATA_OVERRIDES)은 제거됐다. player-search-seo.ts 항목의 title/description은 [slug] 렌더러에서 쓰이지 않는다(별칭·focus만 PlayerSearchAliasSection에서 렌더).",
+     "fix": "콘텐츠 범위 안에서 가능한 방법(예: 선수 데이터에 은퇴 정보를 담는 필드가 제목에 쓰이도록 하는 공용 함수 개선은 별도 PR)으로 '…프로필 | 그랜드슬램 n회·은퇴' 형태의 제목을 되살릴 것. 렌더러·공용 함수 수정은 별도 코드 PR."
+    }
+   ],
+   "requiredFixes": [
+    "상단 '상태' 칸이 이 선수에게 '현역 선수'를 표시하지 않도록 할 것(선수별 상태 라벨을 지원하는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 반영 전까지 이 페이지 배포 보류).",
+    "그 전까지의 임시 완화가 필요하면 정정 문장을 longBio가 아니라 렌더되는 oneLineSummary 끝 또는 whyNotable 첫 문단에 둘 것(이것만으로는 거부권이 풀리지 않음).",
+    "은퇴 정보를 담은 메타 제목을 되살릴 방법을 별도 PR로 마련할 것.",
+    "최저점 미달 항목: facts"
+   ]
+  },
+  {
+   "route": "/players/richard-gasquet",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 20,
+    "depth": 15,
+    "language": 10,
+    "intent": 9,
+    "accessibility": 4
+   },
+   "total": 95,
+   "verdict": "FAIL",
+   "vetoes": [
+    "선수 사실이 공식 기록과 어긋남: 렌더된 상단 '상태' 칸이 '현역 선수'로 표시되나 공식 기록(ATP·롤랑가로스): 2025년 5월 은퇴. 정정 문장(longBio)은 이 페이지에서 렌더되지 않아 화면 안에서도 바로잡히지 않음."
+   ],
+   "strengths": [
+    "은퇴 경기 날짜·라운드·스코어·경기 시간(2025년 5월 29일, 3-6 0-6 4-6, 1시간 57분)이 롤랑가로스 공식 기사와 정확히 일치합니다.",
+    "최고 7위(2007년 7월 9일), 16회 우승, 메이저 4강 3회와 8강 상대, 마스터스 1000 결승 3회, 나달 상대 18전 전패가 ATP 자료와 모두 일치합니다.",
+    "610승과 609승이 엇갈리는 점을 밝히고 숫자를 쓰지 않은 처리가 정직합니다.",
+    "oneLineSummary 리드(상태 칸 바로 아래 렌더)와 본문은 은퇴·비활동 상태를 공식 기록대로 정확히 적고 있어, 데이터 자체의 사실 정확도는 2차 수준을 유지한다.",
+    "2차에서 지적한 whyNotable의 낡은 '상태 칸과 관계없이…' 문장은 제거돼 그 감점은 해소됐다."
+   ],
+   "deductions": [
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "fanAppeal 첫 문단",
+     "reason": "'테니스 클럽을 운영하던 아버지'는 2017 ATP 미디어 가이드에 있는 내용인데 'ATP 공식 선수 소개에 따르면'으로 출처를 잘못 붙임(ATP 바이오는 '4살 때 아버지 Francis와 시작'만 적음).",
+     "fix": "\"ATP 공식 선수 소개와 2017 ATP 미디어 가이드에 따르면 그는 4살 때 테니스 클럽을 운영하던 아버지에게 테니스를 배웠고\"로 출처를 둘 다 표기."
+    },
+    {
+     "dimension": "accessibility",
+     "points": 1,
+     "location": "growthStory 연도별 표",
+     "reason": "'2005년 4월 18일~2024년 1월 14일' 행이 2016년 행 뒤에 놓여 연대순 표의 읽기 순서가 깨짐(스크린리더 사용자에게 특히 혼란).",
+     "fix": "이 행을 2004년 행 다음(2007년 행 앞)으로 옮기고 시기 칸을 '2005년 4월 18일부터'로 시작."
+    },
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "페이지 상단 '상태 (Status)' 칸(src/app/players/[slug]/page.tsx 하드코딩 '현역 선수')",
+     "reason": "렌더된 페이지 맨 위 상태 칸이 체크 아이콘과 함께 '현역 선수'라고 표시해 공식 기록(ATP·롤랑가로스): 2025년 5월 은퇴과 어긋난다. 이를 바로잡으려고 longBio 끝에 붙인 안내 문장은 이 페이지에서 렌더되지 않는다: detailedProfile이 있으면 page.tsx는 리드에 oneLineSummary를 쓰고(557행), '왜 주목해야 하는가'에 whyNotable을 쓰며(646행 longBio는 whyNotable이 없을 때만), 796행 longBio 블록은 detailedProfile이 없는 선수용 일반 레이아웃이다. 따라서 독자가 보는 화면에는 '현역 선수' 표시와 이를 정정하는 문장이 함께 있지 않다. 2차 때 whyNotable에 있던 '상태 칸과 관계없이 현역이 아님' 문장도 지금은 빠져 있다.",
+     "fix": "이 선수에게 '현역 선수'를 표시하지 않게 할 것: 상태 라벨을 선수별 데이터로 바꾸는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 그 전까지 이 10개 페이지 배포를 보류. 임시로 정정 문장을 렌더되는 필드(oneLineSummary 끝 또는 whyNotable 첫 문단)로 옮기면 혼동은 줄지만, 상단 라벨 자체가 거짓으로 남는 한 공식 기록과 어긋나는 선수 사실이다."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "HTML <title>(buildPlayerSeoTitle 기본값)",
+     "reason": "메타 제목이 '리샤르 가스케(Richard Gasquet) 프로필 | ATP 플레이스타일·강점'로 바뀌어, 은퇴한 선수를 찾는 검색 의도(커리어 기록·우승·은퇴 시점)를 담지 못하고 현역 선수용 '플레이스타일·강점' 틀이 됐다. 2차 때 통과한 맞춤 제목(SEARCH_METADATA_OVERRIDES)은 제거됐다. player-search-seo.ts 항목의 title/description은 [slug] 렌더러에서 쓰이지 않는다(별칭·focus만 PlayerSearchAliasSection에서 렌더).",
+     "fix": "콘텐츠 범위 안에서 가능한 방법(예: 선수 데이터에 은퇴 정보를 담는 필드가 제목에 쓰이도록 하는 공용 함수 개선은 별도 PR)으로 '…프로필 | 그랜드슬램 n회·은퇴' 형태의 제목을 되살릴 것. 렌더러·공용 함수 수정은 별도 코드 PR."
+    }
+   ],
+   "requiredFixes": [
+    "상단 '상태' 칸이 이 선수에게 '현역 선수'를 표시하지 않도록 할 것(선수별 상태 라벨을 지원하는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 반영 전까지 이 페이지 배포 보류).",
+    "그 전까지의 임시 완화가 필요하면 정정 문장을 longBio가 아니라 렌더되는 oneLineSummary 끝 또는 whyNotable 첫 문단에 둘 것(이것만으로는 거부권이 풀리지 않음).",
+    "은퇴 정보를 담은 메타 제목을 되살릴 방법을 별도 PR로 마련할 것."
+   ]
+  },
+  {
+   "route": "/players/diego-schwartzman",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 15,
+    "usefulness": 20,
+    "depth": 15,
+    "language": 8,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 95,
+   "verdict": "FAIL",
+   "vetoes": [
+    "선수 사실이 공식 기록과 어긋남: 렌더된 상단 '상태' 칸이 '현역 선수'로 표시되나 공식 기록(ATP): 2025년 2월 은퇴. 정정 문장(longBio)은 이 페이지에서 렌더되지 않아 화면 안에서도 바로잡히지 않음."
+   ],
+   "strengths": [
+    "1차 베토 사유였던 상대 전적이 '이 4강 전까지 … 나달 기준 9승 1패'로 고쳐져 롤랑가로스 공식 기사('Nadal led their head-to-head 9-1', 경기 전 맥락)와 일치하고, 4강 뒤 10승 1패라는 계산도 맞습니다.",
+    "은퇴 경기(2025년 2월 13일 아르헨티나 오픈 16강, 페드로 마르티네스에게 2-6 2-6), 1회전 7번 시드 하리 3세트 승리, 매치 포인트 세이브와 관중 노래, 헌정 영상이 ATP 영어·스페인어 기사와 모두 맞습니다.",
+    "투어 4회 우승(이스탄불 2016·리우 2018·로스카보스 2019·부에노스아이레스 2021), 최고 8위, 2020 런던 파이널스, 메이저 36회 연속·마스터스 52회 연속 출전이 공식 기사와 일치합니다.",
+    "oneLineSummary 리드(상태 칸 바로 아래 렌더)와 본문은 은퇴·비활동 상태를 공식 기록대로 정확히 적고 있어, 데이터 자체의 사실 정확도는 2차 수준을 유지한다."
+   ],
+   "deductions": [
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "growthStory '2020년 가을: 커리어의 정점' 문단 둘째 문장",
+     "reason": "'같은 기사는 … 9승 1패로 적었고(이 4강으로 10승 1패)'처럼 편집부 계산값이 기사 인용 문장 안 괄호에 들어가 있어, 기사가 10승 1패까지 적은 것처럼 읽힐 수 있다. 사실은 맞지만 출처와 편집부 계산의 경계가 흐리다.",
+     "fix": "'같은 기사는 이 4강 전까지 두 선수의 상대 전적을 나달 기준 9승 1패로 적었습니다. 이 4강 결과를 더하면 10승 1패입니다. 슈바르츠만의 1승은 한 달 전 로마에서 나왔습니다.'로 문장을 나눌 것."
+    },
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "페이지 상단 '상태 (Status)' 칸(src/app/players/[slug]/page.tsx 하드코딩 '현역 선수')",
+     "reason": "렌더된 페이지 맨 위 상태 칸이 체크 아이콘과 함께 '현역 선수'라고 표시해 공식 기록(ATP): 2025년 2월 은퇴과 어긋난다. 이를 바로잡으려고 longBio 끝에 붙인 안내 문장은 이 페이지에서 렌더되지 않는다: detailedProfile이 있으면 page.tsx는 리드에 oneLineSummary를 쓰고(557행), '왜 주목해야 하는가'에 whyNotable을 쓰며(646행 longBio는 whyNotable이 없을 때만), 796행 longBio 블록은 detailedProfile이 없는 선수용 일반 레이아웃이다. 따라서 독자가 보는 화면에는 '현역 선수' 표시와 이를 정정하는 문장이 함께 있지 않다. 2차 때 whyNotable에 있던 '상태 칸과 관계없이 현역이 아님' 문장도 지금은 빠져 있다.",
+     "fix": "이 선수에게 '현역 선수'를 표시하지 않게 할 것: 상태 라벨을 선수별 데이터로 바꾸는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 그 전까지 이 10개 페이지 배포를 보류. 임시로 정정 문장을 렌더되는 필드(oneLineSummary 끝 또는 whyNotable 첫 문단)로 옮기면 혼동은 줄지만, 상단 라벨 자체가 거짓으로 남는 한 공식 기록과 어긋나는 선수 사실이다."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "HTML <title>(buildPlayerSeoTitle 기본값)",
+     "reason": "메타 제목이 '디에고 슈바르츠만(Diego Schwartzman) 프로필 | ATP 플레이스타일·강점'로 바뀌어, 은퇴한 선수를 찾는 검색 의도(커리어 기록·우승·은퇴 시점)를 담지 못하고 현역 선수용 '플레이스타일·강점' 틀이 됐다. 2차 때 통과한 맞춤 제목(SEARCH_METADATA_OVERRIDES)은 제거됐다. player-search-seo.ts 항목의 title/description은 [slug] 렌더러에서 쓰이지 않는다(별칭·focus만 PlayerSearchAliasSection에서 렌더).",
+     "fix": "콘텐츠 범위 안에서 가능한 방법(예: 선수 데이터에 은퇴 정보를 담는 필드가 제목에 쓰이도록 하는 공용 함수 개선은 별도 PR)으로 '…프로필 | 그랜드슬램 n회·은퇴' 형태의 제목을 되살릴 것. 렌더러·공용 함수 수정은 별도 코드 PR."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "meta description(buildPlayerSeoDescription 기본값)",
+     "reason": "localizeCountry가 이 선수의 country 값을 한국어로 바꾸지 못해 설명문에 'Argentina 출신'이 영어로 그대로 나온다. 2차 때는 맞춤 설명문이 이를 가렸다.",
+     "fix": "이 선수 데이터의 country 표기를 다른 선수와 같은 형식으로 맞추거나 localizeCountry 매핑에 'Argentina'를 추가(후자는 별도 코드 PR)."
+    }
+   ],
+   "requiredFixes": [
+    "상단 '상태' 칸이 이 선수에게 '현역 선수'를 표시하지 않도록 할 것(선수별 상태 라벨을 지원하는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 반영 전까지 이 페이지 배포 보류).",
+    "그 전까지의 임시 완화가 필요하면 정정 문장을 longBio가 아니라 렌더되는 oneLineSummary 끝 또는 whyNotable 첫 문단에 둘 것(이것만으로는 거부권이 풀리지 않음).",
+    "은퇴 정보를 담은 메타 제목을 되살릴 방법을 별도 PR로 마련할 것."
+   ]
+  },
+  {
+   "route": "/players/fabio-fognini",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 22,
+    "sources": 14,
+    "usefulness": 20,
+    "depth": 15,
+    "language": 10,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 95,
+   "verdict": "FAIL",
+   "vetoes": [
+    "선수 사실이 공식 기록과 어긋남: 렌더된 상단 '상태' 칸이 '현역 선수'로 표시되나 공식 기록(ATP): 2025년 7월 은퇴 발표. 정정 문장(longBio)은 이 페이지에서 렌더되지 않아 화면 안에서도 바로잡히지 않음."
+   ],
+   "strengths": [
+    "최고 9위, 투어 9회 우승, 유일한 마스터스 1000(2019 몬테카를로), 톱10 상대 17승, 426승 396패가 ATP 은퇴 발표 기사와 일치합니다.",
+    "2019 몬테카를로 4강 나달 승리·결승 라요비치 6-3 6-4, 9개 중 8개 클레이 우승이 대회 공식 사이트와 일치합니다.",
+    "2025 윔블던 알카라스전 스코어·4시간 37분·10연패 뒤 경기, 7월 9일 은퇴 발표가 ATP 기사와 일치합니다.",
+    "oneLineSummary 리드(상태 칸 바로 아래 렌더)와 본문은 은퇴·비활동 상태를 공식 기록대로 정확히 적고 있어, 데이터 자체의 사실 정확도는 2차 수준을 유지한다.",
+    "2차에서 지적한 whyNotable의 낡은 '상태 칸과 관계없이…' 문장은 제거돼 그 감점은 해소됐다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "recentForm 둘째 문단",
+     "reason": "출처 ATP 기사(2026년 2월 17일)는 'Dancing With The Stars'에 출연했다고만 적고 '이탈리아 TV 프로그램'이라고 밝히지 않음. 확인한 공식 자료로 뒷받침되지 않는 수식어.",
+     "fix": "\"이탈리아 TV 프로그램 '댄싱 위드 더 스타즈'에도 출연했다고\"를 \"'댄싱 위드 더 스타즈'(Dancing With The Stars)에 출연했다고\"로 수정."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "signatureMatch 출처 링크",
+     "reason": "렌더러가 sourceUrl을 '대회 공식 경기 기록 보기'로 표시하는데, 이 선수의 sourceUrl은 대회 기록이 아니라 ATP 뉴스 기사라 링크 라벨과 실제 출처가 어긋남.",
+     "fix": "signatureMatch.description 끝에 \"(출처: ATP 경기 기사)\"를 붙이거나, 렌더러 라벨을 '공식 경기 기사·기록 보기'로 바꿀 것."
+    },
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "페이지 상단 '상태 (Status)' 칸(src/app/players/[slug]/page.tsx 하드코딩 '현역 선수')",
+     "reason": "렌더된 페이지 맨 위 상태 칸이 체크 아이콘과 함께 '현역 선수'라고 표시해 공식 기록(ATP): 2025년 7월 은퇴 발표과 어긋난다. 이를 바로잡으려고 longBio 끝에 붙인 안내 문장은 이 페이지에서 렌더되지 않는다: detailedProfile이 있으면 page.tsx는 리드에 oneLineSummary를 쓰고(557행), '왜 주목해야 하는가'에 whyNotable을 쓰며(646행 longBio는 whyNotable이 없을 때만), 796행 longBio 블록은 detailedProfile이 없는 선수용 일반 레이아웃이다. 따라서 독자가 보는 화면에는 '현역 선수' 표시와 이를 정정하는 문장이 함께 있지 않다. 2차 때 whyNotable에 있던 '상태 칸과 관계없이 현역이 아님' 문장도 지금은 빠져 있다.",
+     "fix": "이 선수에게 '현역 선수'를 표시하지 않게 할 것: 상태 라벨을 선수별 데이터로 바꾸는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 그 전까지 이 10개 페이지 배포를 보류. 임시로 정정 문장을 렌더되는 필드(oneLineSummary 끝 또는 whyNotable 첫 문단)로 옮기면 혼동은 줄지만, 상단 라벨 자체가 거짓으로 남는 한 공식 기록과 어긋나는 선수 사실이다."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "HTML <title>(buildPlayerSeoTitle 기본값)",
+     "reason": "메타 제목이 '파비오 포니니(Fabio Fognini) 프로필 | ATP 플레이스타일·강점'로 바뀌어, 은퇴한 선수를 찾는 검색 의도(커리어 기록·우승·은퇴 시점)를 담지 못하고 현역 선수용 '플레이스타일·강점' 틀이 됐다. 2차 때 통과한 맞춤 제목(SEARCH_METADATA_OVERRIDES)은 제거됐다. player-search-seo.ts 항목의 title/description은 [slug] 렌더러에서 쓰이지 않는다(별칭·focus만 PlayerSearchAliasSection에서 렌더).",
+     "fix": "콘텐츠 범위 안에서 가능한 방법(예: 선수 데이터에 은퇴 정보를 담는 필드가 제목에 쓰이도록 하는 공용 함수 개선은 별도 PR)으로 '…프로필 | 그랜드슬램 n회·은퇴' 형태의 제목을 되살릴 것. 렌더러·공용 함수 수정은 별도 코드 PR."
+    }
+   ],
+   "requiredFixes": [
+    "상단 '상태' 칸이 이 선수에게 '현역 선수'를 표시하지 않도록 할 것(선수별 상태 라벨을 지원하는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 반영 전까지 이 페이지 배포 보류).",
+    "그 전까지의 임시 완화가 필요하면 정정 문장을 longBio가 아니라 렌더되는 oneLineSummary 끝 또는 whyNotable 첫 문단에 둘 것(이것만으로는 거부권이 풀리지 않음).",
+    "은퇴 정보를 담은 메타 제목을 되살릴 방법을 별도 PR로 마련할 것.",
+    "최저점 미달 항목: facts"
+   ]
+  },
+  {
+   "route": "/players/milos-raonic",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 22,
+    "sources": 15,
+    "usefulness": 20,
+    "depth": 15,
+    "language": 10,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 96,
+   "verdict": "FAIL",
+   "vetoes": [
+    "선수 사실이 공식 기록과 어긋남: 렌더된 상단 '상태' 칸이 '현역 선수'로 표시되나 공식 기록(ATP·테니스캐나다): 2026년 1월 은퇴 발표. 정정 문장(longBio)은 이 페이지에서 렌더되지 않아 화면 안에서도 바로잡히지 않음."
+   ],
+   "strengths": [
+    "기존의 '아직 은퇴하지 않았다'는 오류를 2026년 1월 11일 은퇴 발표(ATP·테니스캐나다)로 바로잡았습니다.",
+    "2016 윔블던 4강 페더러전(6-3 6-7(3) 4-6 7-5 6-3, 6번 시드)과 결승 머리전(4-6 6-7(3) 6-7(2)), 2014 4강 패배가 윔블던 공식 출전 기록 PDF와 일치합니다.",
+    "캐나다 기록(8회 우승 타이, GS 8강 이상 10회, 데이비스컵 단식 17승 라로와 타이, 에이스 8,445개 역대 9위)이 테니스캐나다 기사와 일치합니다.",
+    "oneLineSummary 리드(상태 칸 바로 아래 렌더)와 본문은 은퇴·비활동 상태를 공식 기록대로 정확히 적고 있어, 데이터 자체의 사실 정확도는 2차 수준을 유지한다.",
+    "2차에서 지적한 whyNotable의 낡은 '상태 칸과 관계없이…' 문장은 제거돼 그 감점은 해소됐다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory 표 '2024년 1월' 행",
+     "reason": "\"2년 가까운 부상 공백 뒤 복귀해 호주오픈에 출전했으나\"는 호주오픈이 복귀 무대였던 것처럼 읽히지만, ATP 기사는 그 경기가 복귀 뒤 '10번째 투어 레벨 경기'였다고 적음(아래 부상 섹션은 바르게 씀).",
+     "fix": "\"2년 가까운 부상 공백 뒤 복귀한 이후 투어 레벨 10번째 경기였던 호주오픈 1회전 도중 부상으로 기권\"으로 수정."
+    },
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "페이지 상단 '상태 (Status)' 칸(src/app/players/[slug]/page.tsx 하드코딩 '현역 선수')",
+     "reason": "렌더된 페이지 맨 위 상태 칸이 체크 아이콘과 함께 '현역 선수'라고 표시해 공식 기록(ATP·테니스캐나다): 2026년 1월 은퇴 발표과 어긋난다. 이를 바로잡으려고 longBio 끝에 붙인 안내 문장은 이 페이지에서 렌더되지 않는다: detailedProfile이 있으면 page.tsx는 리드에 oneLineSummary를 쓰고(557행), '왜 주목해야 하는가'에 whyNotable을 쓰며(646행 longBio는 whyNotable이 없을 때만), 796행 longBio 블록은 detailedProfile이 없는 선수용 일반 레이아웃이다. 따라서 독자가 보는 화면에는 '현역 선수' 표시와 이를 정정하는 문장이 함께 있지 않다. 2차 때 whyNotable에 있던 '상태 칸과 관계없이 현역이 아님' 문장도 지금은 빠져 있다.",
+     "fix": "이 선수에게 '현역 선수'를 표시하지 않게 할 것: 상태 라벨을 선수별 데이터로 바꾸는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 그 전까지 이 10개 페이지 배포를 보류. 임시로 정정 문장을 렌더되는 필드(oneLineSummary 끝 또는 whyNotable 첫 문단)로 옮기면 혼동은 줄지만, 상단 라벨 자체가 거짓으로 남는 한 공식 기록과 어긋나는 선수 사실이다."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "HTML <title>(buildPlayerSeoTitle 기본값)",
+     "reason": "메타 제목이 '밀로스 라오니치(Milos Raonic) 프로필 | ATP 플레이스타일·강점'로 바뀌어, 은퇴한 선수를 찾는 검색 의도(커리어 기록·우승·은퇴 시점)를 담지 못하고 현역 선수용 '플레이스타일·강점' 틀이 됐다. 2차 때 통과한 맞춤 제목(SEARCH_METADATA_OVERRIDES)은 제거됐다. player-search-seo.ts 항목의 title/description은 [slug] 렌더러에서 쓰이지 않는다(별칭·focus만 PlayerSearchAliasSection에서 렌더).",
+     "fix": "콘텐츠 범위 안에서 가능한 방법(예: 선수 데이터에 은퇴 정보를 담는 필드가 제목에 쓰이도록 하는 공용 함수 개선은 별도 PR)으로 '…프로필 | 그랜드슬램 n회·은퇴' 형태의 제목을 되살릴 것. 렌더러·공용 함수 수정은 별도 코드 PR."
+    }
+   ],
+   "requiredFixes": [
+    "상단 '상태' 칸이 이 선수에게 '현역 선수'를 표시하지 않도록 할 것(선수별 상태 라벨을 지원하는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 반영 전까지 이 페이지 배포 보류).",
+    "그 전까지의 임시 완화가 필요하면 정정 문장을 longBio가 아니라 렌더되는 oneLineSummary 끝 또는 whyNotable 첫 문단에 둘 것(이것만으로는 거부권이 풀리지 않음).",
+    "은퇴 정보를 담은 메타 제목을 되살릴 방법을 별도 PR로 마련할 것.",
+    "최저점 미달 항목: facts"
+   ]
+  },
+  {
+   "route": "/players/angelique-kerber",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 21,
+    "sources": 15,
+    "usefulness": 19,
+    "depth": 15,
+    "language": 10,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 94,
+   "verdict": "FAIL",
+   "vetoes": [
+    "선수 사실이 공식 기록과 어긋남: 렌더된 상단 '상태' 칸이 '현역 선수'로 표시되나 공식 기록(WTA): 2024년 파리 올림픽 뒤 은퇴. 정정 문장(longBio)은 이 페이지에서 렌더되지 않아 화면 안에서도 바로잡히지 않음."
+   ],
+   "strengths": [
+    "그랜드슬램 3회 우승(2016 호주오픈·US오픈, 2018 윔블던), 2016년 9월 12일 1위·통산 34주, 리우 은메달, 14승/32결승, 683승 378패 등 핵심 기록이 WTA·호주오픈·올림픽 공식 자료와 모두 일치합니다.",
+    "은퇴 시점(2024 파리 올림픽 8강, 2024년 7월 31일 정친원전)과 경기 시간 3시간 4분, 3세트 4-1 리드, 연속 매치 포인트 3개 세이브가 WTA 기사와 일치하고, 상태 라벨 '은퇴 (2024 파리 올림픽)'도 공식 기록과 맞습니다.",
+    "근거 없는 능력치·별칭을 걷어내고 공식 기사 표현과 한 경기 통계(위너 11·범실 5 대 23·24)만 남겨 편집부 해석을 명시적으로 구분했습니다.",
+    "oneLineSummary 리드(상태 칸 바로 아래 렌더)와 본문은 은퇴·비활동 상태를 공식 기록대로 정확히 적고 있어, 데이터 자체의 사실 정확도는 2차 수준을 유지한다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "recentForm 마지막 문단",
+     "reason": "‘은퇴 뒤 코치나 해설 같은 새 역할은 공식 자료로 확인하지 못해 적지 않았습니다’는 사실과 다릅니다. WTA는 2025년 2월 28일 기사에서 케르버가 WTA 500 바트홈부르크 오픈의 스포츠 디렉터가 됐다고 보도했고, 이 기사는 본문이 인용한 WTA 공식 프로필 페이지에도 링크되어 있습니다.",
+     "fix": "해당 문장을 ‘WTA는 2025년 2월 28일 기사에서 케르버가 WTA 500 바트홈부르크 오픈의 스포츠 디렉터(sporting director)를 맡았다고 전했습니다.’로 바꾸고 기사 링크를 붙입니다."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "fanAppeal 둘째 문단·FAQ ‘케르버는 완전히 은퇴했나요?’",
+     "reason": "‘정친원에게 6-7(4), 6-4, 7-6(6)으로 졌습니다’는 승자(정친원) 기준 점수인데 케르버를 주어로 써서, 케르버가 1세트를 타이브레이크로 잃은 것처럼 읽힙니다. 실제로는 케르버가 1세트를 7-6(4)로 땄습니다. 같은 페이지의 2019 호주오픈·2020 자베르전은 패자 기준으로 적어 표기도 일관되지 않습니다.",
+     "fix": "‘정친원에게 7-6(4), 4-6, 6-7(6)으로 졌습니다’로 바꿉니다(FAQ의 ‘정친원에게 6-7(4), 6-4, 7-6(6)으로 진 경기가’도 ‘정친원에게 7-6(4), 4-6, 6-7(6)으로 진 경기가’로)."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "‘지금은 무엇을 하나’를 궁금해할 독자에게 공식적으로 확인되는 은퇴 후 역할(바트홈부르크 스포츠 디렉터)을 빠뜨렸습니다.",
+     "fix": "위 facts 수정과 함께 recentForm에 은퇴 후 역할 한 줄을 추가합니다."
+    },
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "페이지 상단 '상태 (Status)' 칸(src/app/players/[slug]/page.tsx 하드코딩 '현역 선수')",
+     "reason": "렌더된 페이지 맨 위 상태 칸이 체크 아이콘과 함께 '현역 선수'라고 표시해 공식 기록(WTA): 2024년 파리 올림픽 뒤 은퇴과 어긋난다. 이를 바로잡으려고 longBio 끝에 붙인 안내 문장은 이 페이지에서 렌더되지 않는다: detailedProfile이 있으면 page.tsx는 리드에 oneLineSummary를 쓰고(557행), '왜 주목해야 하는가'에 whyNotable을 쓰며(646행 longBio는 whyNotable이 없을 때만), 796행 longBio 블록은 detailedProfile이 없는 선수용 일반 레이아웃이다. 따라서 독자가 보는 화면에는 '현역 선수' 표시와 이를 정정하는 문장이 함께 있지 않다. 2차 때 whyNotable에 있던 '상태 칸과 관계없이 현역이 아님' 문장도 지금은 빠져 있다.",
+     "fix": "이 선수에게 '현역 선수'를 표시하지 않게 할 것: 상태 라벨을 선수별 데이터로 바꾸는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 그 전까지 이 10개 페이지 배포를 보류. 임시로 정정 문장을 렌더되는 필드(oneLineSummary 끝 또는 whyNotable 첫 문단)로 옮기면 혼동은 줄지만, 상단 라벨 자체가 거짓으로 남는 한 공식 기록과 어긋나는 선수 사실이다."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "HTML <title>(buildPlayerSeoTitle 기본값)",
+     "reason": "메타 제목이 '안젤리크 케르버(Angelique Kerber) 프로필 | WTA 플레이스타일·강점'로 바뀌어, 은퇴한 선수를 찾는 검색 의도(커리어 기록·우승·은퇴 시점)를 담지 못하고 현역 선수용 '플레이스타일·강점' 틀이 됐다. 2차 때 통과한 맞춤 제목(SEARCH_METADATA_OVERRIDES)은 제거됐다. player-search-seo.ts 항목의 title/description은 [slug] 렌더러에서 쓰이지 않는다(별칭·focus만 PlayerSearchAliasSection에서 렌더).",
+     "fix": "콘텐츠 범위 안에서 가능한 방법(예: 선수 데이터에 은퇴 정보를 담는 필드가 제목에 쓰이도록 하는 공용 함수 개선은 별도 PR)으로 '…프로필 | 그랜드슬램 n회·은퇴' 형태의 제목을 되살릴 것. 렌더러·공용 함수 수정은 별도 코드 PR."
+    }
+   ],
+   "requiredFixes": [
+    "상단 '상태' 칸이 이 선수에게 '현역 선수'를 표시하지 않도록 할 것(선수별 상태 라벨을 지원하는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 반영 전까지 이 페이지 배포 보류).",
+    "그 전까지의 임시 완화가 필요하면 정정 문장을 longBio가 아니라 렌더되는 oneLineSummary 끝 또는 whyNotable 첫 문단에 둘 것(이것만으로는 거부권이 풀리지 않음).",
+    "은퇴 정보를 담은 메타 제목을 되살릴 방법을 별도 PR로 마련할 것.",
+    "최저점 미달 항목: facts"
+   ]
+  },
+  {
+   "route": "/players/caroline-wozniacki",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 22,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 15,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 93,
+   "verdict": "FAIL",
+   "vetoes": [
+    "선수 사실이 공식 기록과 어긋남: 렌더된 상단 '상태' 칸이 '현역 선수'로 표시되나 WTA 공식 프로필: 비활동(Inactive). 정정 문장(longBio)은 이 페이지에서 렌더되지 않아 화면 안에서도 바로잡히지 않음."
+   ],
+   "strengths": [
+    "1990-07-11 오덴세 출생, 1.77m, 2010-10-11 첫 1위·첫 기간 67주·통산 71주, 타이틀 30개, 2009·2014 US오픈 준우승, 2017 WTA 파이널스 우승, 2018 호주오픈 7-6(2) 3-6 6-4 우승이 WTA·호주오픈 공식 자료와 일치합니다.",
+    "2018 호주오픈 결승의 2시간 49분, 110대 108 포인트, 43번째 출전, 백핸드 범실 6 대 20, 대회 전체 40개/1,006포인트(3.9%) 등 숫자를 공식 분석 기사 그대로 옮겼습니다.",
+    "류마티스 관절염을 다룰 때 2019년 기사(‘건강과 관계없다’)와 2023년 기사(‘한 요인’)를 나란히 인용하고 진단·치료는 다루지 않는다고 밝혀 의료 주장을 피했습니다.",
+    "oneLineSummary 리드(상태 칸 바로 아래 렌더)와 본문은 은퇴·비활동 상태를 공식 기록대로 정확히 적고 있어, 데이터 자체의 사실 정확도는 2차 수준을 유지한다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "whyNotable 첫째 목록 항목",
+     "reason": "‘두 1위 기간 사이의 6년 넘는 간격’은 공식 자료와 맞지 않습니다. WTA 레전드 소개 글은 ‘가장 긴 간격’이라고만 적었고, 호주오픈 공식 결승 기사는 ‘정확히 6년 만의’(in exactly six years) 1위 복귀라고 적었습니다.",
+     "fix": "‘WTA는 두 1위 기간 사이의 6년 넘는 간격이 컴퓨터 랭킹 도입 이후 가장 길었다고 적었습니다.’를 ‘WTA는 두 1위 기간 사이의 간격이 컴퓨터 랭킹 도입 이후 가장 길었다고 적었고, 호주오픈 공식 기사는 정확히 6년 만의 1위 복귀라고 전했습니다.’로 바꿉니다."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "whyNotable 둘째 목록 항목",
+     "reason": "‘WTA는 그를 메이저 단식을 우승한 첫 덴마크 선수로 소개합니다’는 문단 머리에서 근거로 든 레전드 소개 글·공식 프로필에 없는 내용입니다. 이 표현은 WTA 2023년 6월 29일 복귀 발표 기사에 있습니다.",
+     "fix": "‘WTA는 2023년 복귀 발표 기사에서 그를 메이저 단식을 우승한 첫 덴마크 선수로 소개했습니다.’로 바꿉니다."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "recentForm·FAQ ‘보즈니아키는 지금 은퇴 상태인가요?’",
+     "reason": "현재 상태를 묻는 독자에게 가장 직접적인 WTA 기사(2025년 4월 7일: 셋째 임신 발표, 은퇴 미발표, 2025년 미출전, 호주오픈 해설)를 빠뜨렸고, 대신 JS로 불러오는 경기 목록 탭(‘no matches available for this year’)을 근거로 썼습니다. 이 탭은 로딩 실패 때도 같은 문구가 나와 근거로 약합니다.",
+     "fix": "recentForm에 ‘WTA는 2025년 4월 7일 기사에서 보즈니아키가 셋째 아이를 기다리고 있으며 은퇴를 발표하지 않았고, 2025년에는 경기에 나서지 않고 호주오픈 해설을 맡았다고 전했습니다.’를 링크와 함께 추가하고, 경기 목록 탭 링크는 빼거나 보조 근거로만 둡니다."
+    },
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "페이지 상단 '상태 (Status)' 칸(src/app/players/[slug]/page.tsx 하드코딩 '현역 선수')",
+     "reason": "렌더된 페이지 맨 위 상태 칸이 체크 아이콘과 함께 '현역 선수'라고 표시해 WTA 공식 프로필: 비활동(Inactive)과 어긋난다. 이를 바로잡으려고 longBio 끝에 붙인 안내 문장은 이 페이지에서 렌더되지 않는다: detailedProfile이 있으면 page.tsx는 리드에 oneLineSummary를 쓰고(557행), '왜 주목해야 하는가'에 whyNotable을 쓰며(646행 longBio는 whyNotable이 없을 때만), 796행 longBio 블록은 detailedProfile이 없는 선수용 일반 레이아웃이다. 따라서 독자가 보는 화면에는 '현역 선수' 표시와 이를 정정하는 문장이 함께 있지 않다. 2차 때 whyNotable에 있던 '상태 칸과 관계없이 현역이 아님' 문장도 지금은 빠져 있다.",
+     "fix": "이 선수에게 '현역 선수'를 표시하지 않게 할 것: 상태 라벨을 선수별 데이터로 바꾸는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 그 전까지 이 10개 페이지 배포를 보류. 임시로 정정 문장을 렌더되는 필드(oneLineSummary 끝 또는 whyNotable 첫 문단)로 옮기면 혼동은 줄지만, 상단 라벨 자체가 거짓으로 남는 한 공식 기록과 어긋나는 선수 사실이다."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "HTML <title>(buildPlayerSeoTitle 기본값)",
+     "reason": "메타 제목이 '캐롤라인 보즈니아키(Caroline Wozniacki) 프로필 | WTA 플레이스타일·강점'로 바뀌어, 은퇴한 선수를 찾는 검색 의도(커리어 기록·우승·은퇴 시점)를 담지 못하고 현역 선수용 '플레이스타일·강점' 틀이 됐다. 2차 때 통과한 맞춤 제목(SEARCH_METADATA_OVERRIDES)은 제거됐다. player-search-seo.ts 항목의 title/description은 [slug] 렌더러에서 쓰이지 않는다(별칭·focus만 PlayerSearchAliasSection에서 렌더).",
+     "fix": "콘텐츠 범위 안에서 가능한 방법(예: 선수 데이터에 은퇴 정보를 담는 필드가 제목에 쓰이도록 하는 공용 함수 개선은 별도 PR)으로 '…프로필 | 그랜드슬램 n회·은퇴' 형태의 제목을 되살릴 것. 렌더러·공용 함수 수정은 별도 코드 PR."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "meta description(buildPlayerSeoDescription 기본값)",
+     "reason": "localizeCountry가 이 선수의 country 값을 한국어로 바꾸지 못해 설명문에 'Denmark 출신'이 영어로 그대로 나온다. 2차 때는 맞춤 설명문이 이를 가렸다.",
+     "fix": "이 선수 데이터의 country 표기를 다른 선수와 같은 형식으로 맞추거나 localizeCountry 매핑에 'Denmark'를 추가(후자는 별도 코드 PR)."
+    }
+   ],
+   "requiredFixes": [
+    "상단 '상태' 칸이 이 선수에게 '현역 선수'를 표시하지 않도록 할 것(선수별 상태 라벨을 지원하는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 반영 전까지 이 페이지 배포 보류).",
+    "그 전까지의 임시 완화가 필요하면 정정 문장을 longBio가 아니라 렌더되는 oneLineSummary 끝 또는 whyNotable 첫 문단에 둘 것(이것만으로는 거부권이 풀리지 않음).",
+    "은퇴 정보를 담은 메타 제목을 되살릴 방법을 별도 PR로 마련할 것.",
+    "최저점 미달 항목: facts"
+   ]
+  },
+  {
+   "route": "/players/petra-kvitova",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 20,
+    "depth": 15,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 95,
+   "verdict": "FAIL",
+   "vetoes": [
+    "선수 사실이 공식 기록과 어긋남: 렌더된 상단 '상태' 칸이 '현역 선수'로 표시되나 공식 기록(WTA): 2025년 US오픈 뒤 은퇴. 정정 문장(longBio)은 이 페이지에서 렌더되지 않아 화면 안에서도 바로잡히지 않음."
+   ],
+   "strengths": [
+    "1990-03-08 빌로베츠 출생, 1.82m, 최고 2위(2011-10-31), 타이틀 31개(하드 20·잔디 6·클레이 5), WTA 1000 9개, 결승 31승 11패, 본선 514승 258패, GS 128승 59패가 WTA 공식 자료와 일치합니다.",
+    "2011 윔블던(샤라포바 6-3 6-4), 2014 윔블던(부샤드 6-3 6-0, 55분), 2019 호주오픈 준우승(오사카 7-6(2) 5-7 6-4, 페이지는 패자 기준으로 정확히 표기), 리우 동메달(키스 7-5 2-6 6-2)이 공식 기록과 맞습니다.",
+    "2016년 피습 사건을 WTA 2021년 기사 표현(왼손 다섯 손가락, 3시간 45분 수술)으로만 옮기고, 공식 자료끼리 날짜가 다르다(12월 16일 대 12월 20일)는 점을 확인해 ‘2016년 12월’로만 적은 신중함이 돋보입니다. 의료 진단·치료 주장은 없습니다.",
+    "oneLineSummary 리드(상태 칸 바로 아래 렌더)와 본문은 은퇴·비활동 상태를 공식 기록대로 정확히 적고 있어, 데이터 자체의 사실 정확도는 2차 수준을 유지한다."
+   ],
+   "deductions": [
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "whyNotable 셋째 목록 항목·signatureMatch.description",
+     "reason": "‘2위에 통산 27주’와 2014 결승의 ‘첫 서브 득점률 82%·서브 게임 실점 7포인트’는 문단 머리에서 근거로 든 2025년 8월 은퇴 보도·2023년 7월 윔블던 회고 기사, 그리고 signatureMatch.sourceUrl(2023년 기사)에 없고, 2025년 6월 19일 회고 기사에만 있습니다. 사실은 맞지만 출처 연결이 어긋납니다.",
+     "fix": "whyNotable의 ‘WTA는 그가 2위에 통산 27주 머물렀다고 적었습니다.’를 ‘WTA는 2025년 6월 19일 회고 기사에서 그가 2위에 통산 27주 머물렀다고 적었습니다.’로, signatureMatch의 ‘WTA 회고 기사는 그 경기에서’를 ‘WTA 2025년 6월 회고 기사는 그 경기에서’로 바꿉니다."
+    },
+    {
+     "dimension": "facts",
+     "points": 2,
+     "location": "페이지 상단 '상태 (Status)' 칸(src/app/players/[slug]/page.tsx 하드코딩 '현역 선수')",
+     "reason": "렌더된 페이지 맨 위 상태 칸이 체크 아이콘과 함께 '현역 선수'라고 표시해 공식 기록(WTA): 2025년 US오픈 뒤 은퇴과 어긋난다. 이를 바로잡으려고 longBio 끝에 붙인 안내 문장은 이 페이지에서 렌더되지 않는다: detailedProfile이 있으면 page.tsx는 리드에 oneLineSummary를 쓰고(557행), '왜 주목해야 하는가'에 whyNotable을 쓰며(646행 longBio는 whyNotable이 없을 때만), 796행 longBio 블록은 detailedProfile이 없는 선수용 일반 레이아웃이다. 따라서 독자가 보는 화면에는 '현역 선수' 표시와 이를 정정하는 문장이 함께 있지 않다. 2차 때 whyNotable에 있던 '상태 칸과 관계없이 현역이 아님' 문장도 지금은 빠져 있다.",
+     "fix": "이 선수에게 '현역 선수'를 표시하지 않게 할 것: 상태 라벨을 선수별 데이터로 바꾸는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 그 전까지 이 10개 페이지 배포를 보류. 임시로 정정 문장을 렌더되는 필드(oneLineSummary 끝 또는 whyNotable 첫 문단)로 옮기면 혼동은 줄지만, 상단 라벨 자체가 거짓으로 남는 한 공식 기록과 어긋나는 선수 사실이다."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "HTML <title>(buildPlayerSeoTitle 기본값)",
+     "reason": "메타 제목이 '페트라 크비토바(Petra Kvitova) 프로필 | WTA 플레이스타일·강점'로 바뀌어, 은퇴한 선수를 찾는 검색 의도(커리어 기록·우승·은퇴 시점)를 담지 못하고 현역 선수용 '플레이스타일·강점' 틀이 됐다. 2차 때 통과한 맞춤 제목(SEARCH_METADATA_OVERRIDES)은 제거됐다. player-search-seo.ts 항목의 title/description은 [slug] 렌더러에서 쓰이지 않는다(별칭·focus만 PlayerSearchAliasSection에서 렌더).",
+     "fix": "콘텐츠 범위 안에서 가능한 방법(예: 선수 데이터에 은퇴 정보를 담는 필드가 제목에 쓰이도록 하는 공용 함수 개선은 별도 PR)으로 '…프로필 | 그랜드슬램 n회·은퇴' 형태의 제목을 되살릴 것. 렌더러·공용 함수 수정은 별도 코드 PR."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "meta description 끝(oneLineSummary 70자 자르기)",
+     "reason": "buildPlayerSeoDescription이 oneLineSummary를 70자에서 잘라 설명문이 '…체코의 왼'처럼 단어 중간에서 끊긴다.",
+     "fix": "oneLineSummary를 70자 안에서 문장이 끝나도록 줄이거나(예: 은퇴 정보를 앞쪽에 배치), 공용 함수의 자르기 규칙을 단어 경계로 바꿀 것(별도 코드 PR)."
+    }
+   ],
+   "requiredFixes": [
+    "상단 '상태' 칸이 이 선수에게 '현역 선수'를 표시하지 않도록 할 것(선수별 상태 라벨을 지원하는 렌더러 수정을 별도 코드 PR로 먼저 반영하거나, 반영 전까지 이 페이지 배포 보류).",
+    "그 전까지의 임시 완화가 필요하면 정정 문장을 longBio가 아니라 렌더되는 oneLineSummary 끝 또는 whyNotable 첫 문단에 둘 것(이것만으로는 거부권이 풀리지 않음).",
+    "은퇴 정보를 담은 메타 제목을 되살릴 방법을 별도 PR로 마련할 것."
+   ]
+  }
+ ]
+}

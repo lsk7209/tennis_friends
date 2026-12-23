@@ -14,6 +14,8 @@ export type PlayerData = {
   birthDate?: string;
   height?: string;
   rank?: number;
+  // Shown in the profile's status box. Leave unset for active players (shows "현역 선수").
+  careerStatus?: string;
 
   // Rich Content for Enriched Profiles
   detailedProfile?: {
