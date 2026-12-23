@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:26:59.042Z",
+  "updatedAt": "2026-12-16T01:06:14.496Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -3978,6 +3978,239 @@
         "contentHash": "198ef8f1c40eb99015c6ba5f5696baa632abc4a1ee8f08204ef7ea59d88e435a"
       },
       "author": "Risky batch 10 technique and NTRP author (executor)",
+      "checks": [],
+      "deployment": {
+        "gitSha": null,
+        "sourceDigest": null,
+        "runtimeImage": null
+      },
+      "live": {
+        "checkedAt": null,
+        "http": null,
+        "contentMatch": null
+      },
+      "blockers": [
+        "Merge to main, OVH deployment and live-content reconciliation pending"
+      ]
+    },
+    {
+      "slug": "nov26-drop-volley-touch-cushion",
+      "route": "/blog/nov26-drop-volley-touch-cushion",
+      "kind": "new",
+      "baselineCohort": "2026-10-20T15:24:00+09:00",
+      "sourceFiles": [
+        "src/data/blog-posts-november-2026.js",
+        "src/data/blog-content/part33-november-2026.ts"
+      ],
+      "readerQuestion": "드롭 발리를 하면 공이 뜨거나 네트에 걸리는데, 손을 어떻게 쓰고 그 앞에 무엇을 준비해야 하나요?",
+      "differentiation": null,
+      "status": "integrated",
+      "scheduledAt": "2026-11-18T09:00:00+09:00",
+      "before": {
+        "contentHash": "",
+        "score": null,
+        "evidencePath": ""
+      },
+      "after": {
+        "contentHash": "06ec5d7076b59acffa06971ca9ae35c2ea46459db70262da82b03e7f2af1f140",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 94,
+        "vetoes": []
+      },
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--volleys.html",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "Tennis 101: Perfecting the Volley, Elliott Pettit, National Manager of Growth & Innovation for Parent and Youth Orgs, January 01, 2017",
+            "초보자 squeeze and freeze",
+            "중급자: The harder you step and the harder you squeeze the grip, the farther the ball goes",
+            "상급자: You can hit a hard put-away volley or be able to hit a drop volley … softening up your hands as the ball comes in so that it will just barely go over the net"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-a-successful-drop-volley.html",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "Lizanne Jinkerts, tennis professional at the USTA National Campus",
+            "Mechanics aside … before, during and after the shot",
+            "high, deep approach shot (상대를 베이스라인 뒤로)",
+            "split-step, 좌우 반응",
+            "closing the gap … increasing the distance … much stronger position",
+            "날짜 표시 없음, 손·라켓 면·친 뒤·상대가 이미 네트에 있을 때 미언급"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "Juggle Volley: cooperative, touch on volleys, front half of service box, self-volley then volley to partner",
+            "Progression: increase distance from the net",
+            "Teaching Tip: hold the racquet loosely … soft hands … open racquet face",
+            "kids ages 5 through 18, © 2019 USTA(끝 888자는 읽지 않음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-improve-your-tennis-volleys/",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "LTA expert coach Matt Smith",
+            "there's no swing involved / block, punch, high-five",
+            "strings … always be facing your target",
+            "almost touch it while stretching, and take a step back / can't touch the net",
+            "날짜 없음, 드롭 발리 미언급"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/siteassets/roles/further-education/units-12-and-07-tennis-skills-techniques-and-tactics.pdf",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "Volleys: Tap / touch (no swing)",
+            "Racket head above the wrist",
+            "드롭 발리 미언급"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "제24조 g·h항",
+            "제25조 b·e항(provided that the player does not break Rule 24 포함)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "stop or cut down activities that are causing the pain",
+            "Page last reviewed 5 November 2025"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        }
+      ],
+      "review": {
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T10:05:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json",
+        "contentHash": "06ec5d7076b59acffa06971ca9ae35c2ea46459db70262da82b03e7f2af1f140"
+      },
+      "author": "Risky batch 11 drop shot and drop volley author (executor)",
+      "checks": [],
+      "deployment": {
+        "gitSha": null,
+        "sourceDigest": null,
+        "runtimeImage": null
+      },
+      "live": {
+        "checkedAt": null,
+        "http": null,
+        "contentMatch": null
+      },
+      "blockers": [
+        "Merge to main, OVH deployment and live-content reconciliation pending"
+      ]
+    },
+    {
+      "slug": "nov26-practice-match-transfer",
+      "route": "/blog/nov26-practice-match-transfer",
+      "kind": "new",
+      "baselineCohort": "2026-10-20T15:24:00+09:00",
+      "sourceFiles": [
+        "src/data/blog-posts-november-2026.js",
+        "src/data/blog-content/part33-november-2026.ts"
+      ],
+      "readerQuestion": "연습 드릴에서는 잘 되던 샷이 경기에서는 잘 안 나올 때, 무엇을 비교하고 다음 연습을 어떻게 바꿔야 하나?",
+      "differentiation": null,
+      "status": "integrated",
+      "scheduledAt": "2026-11-23T09:00:00+09:00",
+      "before": {
+        "contentHash": "",
+        "score": null,
+        "evidencePath": ""
+      },
+      "after": {
+        "contentHash": "8ae14b281f692dda06b945535ca5dbd31492154277457710f722678939900e40",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 94,
+        "vetoes": []
+      },
+      "sources": [
+        {
+          "official": false,
+          "url": "https://itfcoachingreview.com/index.php/journal/article/download/391/1124/2284",
+          "checkedAt": "2026-12-16T09:50:00+09:00",
+          "claims": [
+            "'Deciding whether a drill ... works, must be framed in the context of transfer to the game environment' 및 드릴이 경기에서 버티지 못하면 학습에 도움이 안 됐다는 문장",
+            "same ball feed/court position/movement solution, 'repetitive technique drills are practicing entirely different skills'",
+            "action fidelity와 functionality 두 조건",
+            "상대와 공의 움직임이 가장 좋은 정보원",
+            "공 배급 위치·속도·회전, 실제 상대의 존재",
+            "'Simplify skills, don't break them down', 가산 점수 등 단순화 예",
+            "반복 연습량 기준 없음, 새 실험 없는 이론 개관, 벽 연습 언급 없음. Indiana University Kokomo, 89호(2023년 4월)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-match-editorial-review.json"
+        },
+        {
+          "official": false,
+          "url": "https://itfcoachingreview.com/index.php/journal/article/download/486/1558/2413",
+          "checkedAt": "2026-12-16T09:50:00+09:00",
+          "claims": [
+            "'serves and returns should not be practised in isolation', 리턴이 들어가면 서버가 다음 타구",
+            "전술 의도 말하기",
+            "0-30에서 시작하는 상황 점수",
+            "윔블던 분석·롤랑가로스 비교와 코칭 문헌 바탕, 잔디 코트 훈련 대상, 시험 결과 없음, 'must be individualised'. Loughborough University, 92호(2024년 4월)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-match-editorial-review.json"
+        },
+        {
+          "official": false,
+          "url": "https://www.playerdevelopment.usta.com/performing-like-you-practice/",
+          "checkedAt": "2026-12-16T09:50:00+09:00",
+          "claims": [
+            "Compete Like a Champion 팟캐스트 대본, 게시일 없음",
+            "래리 라우어 박사(멘탈 스킬 전문가): 'treat the practices as much like a match as possible', 연습 강도를 경기에 가깝게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-match-editorial-review.json"
+        }
+      ],
+      "review": {
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T09:50:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-match-editorial-review.json",
+        "contentHash": "8ae14b281f692dda06b945535ca5dbd31492154277457710f722678939900e40"
+      },
+      "author": "Risky batch 11 match-play and serve recovery author (executor)",
       "checks": [],
       "deployment": {
         "gitSha": null,
@@ -24295,9 +24528,9 @@
         "src/data/blog-posts-aw-300.js",
         "src/data/blog-posts-part20-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 11 match-play and serve recovery author (executor)",
+      "readerQuestion": "혼자 30분 벽치기를 한 뒤, 그 연습이 동호회 경기에서 통했는지 무엇을 언제 어떻게 확인하나?",
       "differentiation": null,
       "before": {
         "contentHash": "25c0a46dbc6aa03ccf3ad90aa01c54fa41d56808d16a5e034c2fa1ae5fd289bd",
@@ -24307,18 +24540,48 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3216cc220bd884dd70d32db90014483ae71564697a414721f2a0c1d1006a4ade",
-        "scores": {},
-        "score": null,
+        "contentHash": "6955c2b0abf99994f4875cb037ce6d6c8577560a04db97cf45822b150515de6c",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-16T09:50:00+09:00",
+          "claims": [
+            "규칙 29(a) 25초·90초·120초, 각 세트 첫 게임 뒤와 타이브레이크 중 연속 진행, 90·120초 ITF 승인 연장",
+            "규칙 29(e) 'The warm-up time shall be a maximum of five (5) minutes, unless otherwise decided by the event organisers'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-match-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/middlestates/youth-progression-at-home--usta-middle-states.html",
+          "checkedAt": "2026-12-16T09:50:00+09:00",
+          "claims": [
+            "2020-04-22 게시",
+            "'Find a wall or garage door where you can maintain a rally', Forehand/Backhand/Volleys rally, 'Count how many consecutive balls you can hit with each stroke'",
+            "별점은 Orange L1·Green L1 선수 대상, 기준 횟수·거리·안전 지침 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-match-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T09:50:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-match-editorial-review.json",
+        "contentHash": "6955c2b0abf99994f4875cb037ce6d6c8577560a04db97cf45822b150515de6c"
       },
       "checks": [],
       "deployment": {
@@ -24332,7 +24595,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -25517,9 +25780,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part20-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 11 match-play and serve recovery author (executor)",
+      "readerQuestion": "서브를 넣은 직후 회복 스텝 연습을 시작하기 전에 무엇을 확인해야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "f6c3f1e947ee4296c75f838ccdf39414c7244da5e5579fdf42fe86c1f2cb39ea",
@@ -25529,18 +25792,89 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d4cc46a8c2201b6518244ef1402a045fc8f740d9e09aa96d6a36d5a28eb14542",
-        "scores": {},
-        "score": null,
+        "contentHash": "23dd7f5e021eb1d27a29a449a5306eed053d9dc465bceafc9fa0130d1dad8fd3",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-16T09:50:00+09:00",
+          "claims": [
+            "규칙 16: 베이스라인 뒤 센터 마크·사이드라인 가상 연장선 사이에 멈춰 섬, 'The service motion is completed at the moment that the player's racket hits or misses the ball.'",
+            "규칙 18: 걷거나 뛰어 위치 변경(작은 발 움직임 허용), 베이스라인/코트, 사이드라인 연장선 바깥, 센터 마크 연장선 접촉은 풋폴트; 사례 1 단식 불가·복식 허용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-match-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-16T09:50:00+09:00",
+          "claims": [
+            "split step: 'small two-foot hop made by players to adjust their footwork as they gauge the path of an oncoming ball'",
+            "serve and volley 정의, 발행일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-match-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-16T09:50:00+09:00",
+          "claims": [
+            "First Four: 'Hit serve, return, and one ground stroke each', 'Server catches fourth ball and starts again', 네 번 뒤 서버 교대",
+            "Goal 'Work on serve and split-step, return and split-step with proper recovery'",
+            "'kids ages 5 through 18', 회복 위치 정의 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-match-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "checkedAt": "2026-12-16T09:50:00+09:00",
+          "claims": [
+            "2018-07-02, 리타 글래드스톤(USTA 내셔널 캠퍼스 헤드 테니스 프로) 이력",
+            "Ready, Rally and Recover: 매번 친 뒤 베이스라인 가운데 home base로, 초급·중급 적합"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-match-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "checkedAt": "2026-12-16T09:50:00+09:00",
+          "claims": [
+            "LTA expert coach Matt Smith: 베이스라인 가운데 준비 자세로 돌아가기, 라켓은 몸 앞",
+            "발행일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-match-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-16T09:50:00+09:00",
+          "claims": [
+            "NHS 111: 매우 아프거나 악화, 체중을 싣지 못하거나 몇 걸음 이상 걷지 못함 등",
+            "999/A&E: 다칠 때 뚝 소리, 모양 변화 등",
+            "Page last reviewed 23 April 2024"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-match-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T09:50:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-match-editorial-review.json",
+        "contentHash": "23dd7f5e021eb1d27a29a449a5306eed053d9dc465bceafc9fa0130d1dad8fd3"
       },
       "checks": [],
       "deployment": {
@@ -25554,7 +25888,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -43925,9 +44259,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 11 drop shot and drop volley author (executor)",
+      "readerQuestion": "드롭샷을 처음 경기에 써 보려는데, 어떤 장면에서 시도하고 그 전에 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c005287b2566b7d79276f79373b91f4d131488bc0a21ea3da5e87e1bdc3d8528",
@@ -43937,18 +44271,108 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a96b88ece8f6bffabd3cb1863348efb5220725b43aecaf7cc8d10da1e5aaa624",
-        "scores": {},
-        "score": null,
+        "contentHash": "6270ec6c96fbb1d7f30e9e071b6579322564f1c7fbf68647e8f74084b7d70f61",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-terms-definitions.html",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "Drop shot: A softly hit ball with lots of backspin that lands near the net after crossing it",
+            "January 01, 2017"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/news/how-to-fix-your-drop-shot-pro-tennis-tips-from-british-star-heather-watson/",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "21 March 2026, 저자 표시 없음",
+            "key weapon in the modern game … draw your opponent forward … win the point outright or exploit the space left open behind them",
+            "영상 목록: When to hit, disguise, change your grip, tips, training drills; 글로 된 세부 요령 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/siteassets/roles/further-education/units-12-and-07-tennis-skills-techniques-and-tactics.pdf",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "전술 표 열 제목 6개(순서대로)",
+            "드롭샷 두 칸 모두 'When opponent is approaching the net' 열: drop shot followed by a topspin lob / dropping the ball short … weak volley or don't like the net position",
+            "'Both players at the back of the court' 열: Hitting a fast aggressive forehand into space 등, 드롭샷 없음",
+            "드롭샷 연습: Student 1 baseline, Student 2 approx. 1m behind baseline, underarm feed past the service line, approx. 1m zone",
+            "지도 포인트 3가지(side and in front of the shoes, high to low, slow the speed)",
+            "disguise 언급 없음, 드롭샷 그립 미지정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "Leave It: use slice on drop shots; Goal: use continental grip for drop shot",
+            "Drop the Dropper: hit a drop shot, then recover to touch the service line with a foot; all shots with continental grip",
+            "kids ages 5 through 18, © 2019"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "제24조 b·g항",
+            "제25조 b항"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "jumping jacks, stationary cycling or running or walking in place for 3 to 5 minutes",
+            "holding each stretch for 30 seconds",
+            "Research studies have shown that cold muscles are more prone to injury",
+            "검토일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "999/A&E 4항목, Do not drive to A&E",
+            "NHS 111 6항목",
+            "See a GP if … getting worse or not feeling better",
+            "PRICE 처음 2~3일, Rest: stop any exercise or activities and try not to put any weight on the injury",
+            "Page last reviewed 23 April 2024"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T10:05:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json",
+        "contentHash": "6270ec6c96fbb1d7f30e9e071b6579322564f1c7fbf68647e8f74084b7d70f61"
       },
       "checks": [],
       "deployment": {
@@ -43962,7 +44386,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -43976,9 +44400,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 11 drop shot and drop volley author (executor)",
+      "readerQuestion": "파트너와 20분이 있을 때 드롭샷 감을 잡으려면 어떤 순서로 연습하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "413b6c284e74befdcf190d976ea77e1629423f5199b872b0c5f2c673415a5356",
@@ -43988,18 +44412,77 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7a6781e60bace7a2ff0604ab32a45cdce8c49d8118c8fea1ea870390e35f1d51",
-        "scores": {},
-        "score": null,
+        "contentHash": "212840008745285d3700bc452a701393efbb37c9539f909d6c58f93537db78d9",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "Warm up with jumping jacks, stationary cycling or running or walking in place for 3 to 5 minutes",
+            "slowly and gently stretch, holding each stretch for 30 seconds",
+            "스트레칭 부위 지정 없음, 검토일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/siteassets/roles/further-education/units-12-and-07-tennis-skills-techniques-and-tactics.pdf",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "Students work in pairs; full singles court or half court singles",
+            "Mark a zone close to the net (approx. 1m deep)",
+            "Student 1 baseline / Student 2 approx. 1m behind the baseline",
+            "underarm feed to land past the service line",
+            "student 2 to be unable to reach it",
+            "Student 2 starts moving forward once Student 1 has hit the ball and not before",
+            "지도 포인트 3가지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "Drop the Dropper: two pairs per half court, service boxes as boundaries, straight ahead, start with a drop-hit, recover to touch the service line with a foot, play to seven then switch",
+            "Goal: all shots with continental grip, make ball stop on bounce",
+            "Progressions: crosscourt; anywhere in the service box as long as you slice",
+            "kids ages 5 through 18, © 2019"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-16T10:05:00+09:00",
+          "claims": [
+            "first 2 to 3 days … PRICE; Rest: stop any exercise or activities and try not to put any weight on the injury",
+            "111 예: cannot put any weight on it or walk more than a few steps",
+            "999 예: heard a crack / odd angle",
+            "Page last reviewed 23 April 2024"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T10:05:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch11-drop-editorial-review.json",
+        "contentHash": "212840008745285d3700bc452a701393efbb37c9539f909d6c58f93537db78d9"
       },
       "checks": [],
       "deployment": {
@@ -44013,7 +44496,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
