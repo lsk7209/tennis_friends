@@ -8,6 +8,13 @@ export type PlayerSearchSeo = {
 };
 
 const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
+  "seongchan-hong": {
+    title: "홍성찬(Seongchan Hong) 프로필 | 2023 데이비스컵 벨기에전 결정 승리·챌린저 결승·최고 139위",
+    description:
+      "홍성찬 선수 프로필. 2023 데이비스컵 예선 벨기에전 5번째 단식 승리(지주 베르흐스 6-3 7-6), 2022 마쓰야마 챌린저 타이틀과 2024년 챌린저 결승 3회, 그랜드슬램 예선 기록, 최고 단식 139위를 ATP·ITF·그랜드슬램 공식 자료로 정리했습니다.",
+    aliases: ["홍성찬","Seongchan Hong","Seong-chan Hong","Hong Seong Chan","Hong Seongchan","홍성찬 테니스","홍성찬 데이비스컵"],
+    focus: "2023 데이비스컵 예선 벨기에전 결정 승리, 2022 마쓰야마 챌린저 타이틀과 2024년 챌린저 결승, 그랜드슬램 예선 기록, 최고 139위와 2026년 순위",
+  },
   "elina-avanesyan": {
     title: "엘리나 아바네샨 프로필 | 2024 이아시 결승·롤랑가로스 16강",
     description:
@@ -1811,18 +1818,12 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
       "스탠퍼드대 출신 미국 오른손잡이 ATP 선수, 커리어 최고 99위, 챌린저 3회 우승, 2026 롤랑가로스 2회전",
   },
   "joao-lucas-reis-da-silva": {
-    title: "주앙 루카스 헤이스 다 시우바 프로필 | 브라질 왼손 클레이코터·끈질긴 랠리 설계",
+    title: "주앙 루카스 헤이스 다 시우바 프로필 | 2025 산타페 챌린저 우승·2026 안토파가스타 챌린저 결승",
     description:
-      "브라질 남미 투어의 탄탄한 왼손 기대주 주앙 루카스 헤이스 다 시우바(Joao Lucas Reis da Silva) 프로필. 깊은 각도의 왼손 탑스핀 포핸드와 끈질긴 베이스라인 수비, 투지 넘치는 랠리 설계력을 확인하세요.",
-    aliases: [
-      "주앙 루카스 헤이스 다 시우바",
-      "헤이스 다 시우바",
-      "Joao Lucas Reis da Silva",
-      "Reis da Silva",
-      "주앙 루카스 테니스",
-    ],
+      "브라질 오른손잡이 주앙 루카스 헤이스 다 시우바(Joao Lucas Reis da Silva) 프로필. 2025년 산타페 챌린저 우승, 2026년 리우오픈 와일드카드 본선과 안토파가스타 챌린저 결승, 그랜드슬램 예선 기록, 커리어 최고 177위를 공식 자료로 정리했습니다.",
+    aliases: ["주앙 루카스 헤이스 다 시우바","헤이스 다 시우바","주앙 루카스 헤이스","Joao Lucas Reis da Silva","João Lucas Reis","Reis da Silva"],
     focus:
-      "브라질 남자 국가대표, 남미 챌린저 다수 결승 진출, 왼손 앵글 활용과 견고한 클레이코트 베이스라이너",
+      "브라질 오른손잡이, 2025 산타페 챌린저 우승, 2026 리우오픈 와일드카드 본선, 2026 안토파가스타 챌린저 결승, 그랜드슬램 예선 기록, 커리어 최고 단식 177위",
   },
   "paula-badosa": {
     title: "파울라 바도사 프로필 | 인디언웰스 우승·세계 2위·허리 부상과 복귀",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:47:04.666038+00:00",
+  "updatedAt": "2026-12-23T18:09:37.307Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -96844,9 +96844,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 49 ATP author H (executor)",
+      "readerQuestion": "주앙 루카스 헤이스 다 시우바는 어떤 선수이고, 챌린저·리우오픈·그랜드슬램 예선 공식 기록은 어떤가요?",
       "differentiation": null,
       "before": {
         "contentHash": "943ce89073929aa7528ae6d9ddd7847173ff7551e3f783540d99e546e6bde00d",
@@ -96857,18 +96857,165 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "8e054380658254aebd51ce59dc65378eea07c90a64ba5935f3e7cfefd32aa4bb",
-        "scores": {},
-        "score": null,
+        "contentHash": "54316710e05176d526b16438032b224215ff299b62eb936235aa09f5d3e19e80",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "Recife, Pernambuco, 1.77m, 오른손",
+            "최고 단식 177·복식 204, 현재 180·500",
+            "타이틀 0/0",
+            "2026 RG 예선 1R Hemery(WC) 승, 2R Gaubas(12) 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/brazil/joao-lucas-reis-da-silva",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "178cm, 오른손, Recife",
+            "단식 180·복식 500(2026-12-09 갱신)",
+            "통산 0승 2패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rioopen.com/en/noticias/news/joao-lucas-reis-receives-wildcard-to-the-main-draw",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2026-02-03 와일드카드, 최고 187위, 200계단 이상 상승",
+            "산타페·코킴보 M25 클레이 우승(연도 없음)",
+            "첫 그랜드슬램은 US오픈 예선",
+            "리우 본선 첫 출전, 예선 3회",
+            "'홈에서 ATP 500 본선' 발언, 데이비스컵 대표팀과 막 도착"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rioopen.com/en/scores/head-to-head/singles/h997/r0a7",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2026 리우 R32 Hanfmann d. Reis da Silva 7-6(3) 6-4",
+            "2000-03-26생, 178cm, 오른손, 투핸드 백핸드, 타이틀 0"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rioopen.com/en/noticias/news/26_02_15_rio-open-begins-with-a-record-number-of-brazilians-in-the-singles-draw",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2월 16일(월) 구스타부 쿠에르텐 코트 야간(7시 이후) 편성"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/prizmic-royer-bratislava-challenger-2025-final",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "산타페 우승, 미돈(7번 시드) 6-4 6-3, 무실세트, 네 번째 결승, 266위(최고보다 7계단 아래)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/scores/current-challenger/antofagasta/2889/results",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "8강 Pucinelli De Almeida 6-4 7-6(1), 4강 Prado Angelo(5) 6-3 6-4, 결승 결과 없음(10-11 저장본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/scores/current-challenger/antofagasta/2889/draws",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "1R Munk Mesa(Q) 6-2 6-2, 2R Justo 7-5(2세트 불분명), 결승 Seyboth Wild(4) vs Reis Da Silva 결과 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/scores/current-challenger/antofagasta/2889/daily-schedule",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "결승 10월 11일(일) Cancha Central, Seyboth Wild(4) vs Reis Da Silva"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/files/rankings-and-stats/atp-challenger-tour-media-guide.pdf",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "Brazil 9-9 … Reis da Silva-1(2026시즌)",
+            "Brunold Tulln 예선 통과 7승/8일, 첫 우승",
+            "안토파가스타 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/articles/news/day-1-mens-qualifying-wins-hassan-faria-rocha",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2026-01-12 Rocha d. Reis da Silva 6-2 6-4"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_QS_draw.pdf",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2026 윔블던 예선 1R Budkov Kjaer [8] d. Reis da Silva 6-4 6-7(6) 6-1"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2025_MQ_draw.pdf",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2025 USO 예선 1R Blockx [11] vs Reis da Silva, Blockx 진출(점수 미표시)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.daviscup.com/es/noticias/reis-debuta-y-abre-la-serie-ante-canada",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "캐나다전 데뷔, 타이 첫 경기(날짜·결과 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T03:08:58+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json",
+        "contentHash": "54316710e05176d526b16438032b224215ff299b62eb936235aa09f5d3e19e80"
       },
       "checks": [],
       "deployment": {
@@ -96882,7 +97029,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106603,9 +106750,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 49 ATP author H (executor)",
+      "readerQuestion": "홍성찬은 어떤 선수이고, 데이비스컵·챌린저·그랜드슬램 예선에서 공식 자료로 확인되는 기록은 무엇인가?",
       "differentiation": null,
       "before": {
         "contentHash": "5ddcade7109e2810dd7a90b417c7287eab4d97cc6f350992855c7b3bfdd1c79b",
@@ -106616,18 +106763,207 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "8e3c80ad4f3fb4a09c753399573a5a3567b3acfc029c1475312f36b7c7325162",
-        "scores": {},
-        "score": null,
+        "contentHash": "4f88a5e79b62b025e63e1bb860e3e26bed890ee1b1c337c5d45f42053b2ea2df",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/31044-s.hong",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "출생지 Gwangwondo, 1.75m, 오른손",
+            "최고 단식 139·복식 359(날짜 없음)",
+            "타이틀 0/0, 롤랑가로스 출전 0회",
+            "백핸드 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/south-korea/seongchan-hong",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "175cm, 오른손, Gwangwondo",
+            "단식 790·복식 2473(2026-12-09 갱신)",
+            "통산 6승 19패, AO 기록 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/players/seongchan-hong/800350401/kor/jt/s/overview/",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "오른손, 선호 하드, 10세 시작, 최고 139(날짜 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/5201/australian-open-juniors-roll-of-honour.pdf",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2015 AO 주니어 결승 Safiullin d. Hong 75 76"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/south-korea-belgium-davis-cup-qualifiers-2023-sunday",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2023-02-05 Hong d. Bergs 6-3 7-6(4)",
+            "237위, 122계단",
+            "첫 0-2 역전",
+            "복식 7-6(3) 7-6(5), 권순우 d. 고팽 3-6 6-1 6-3",
+            "본인 발언"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/olivieri-shelton-win-challenger-tour-titles",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2022 마쓰야마 예선 통과 우승, Wu 6-3 6-2",
+            "첫 챌린저 타이틀, 커리어 최고 252",
+            "8일 7경기, 2010년 이후 세 번째 한국인 챔피언"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/nakashima-martinez-tenerife-challenger-2024-final",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "Gigante d. Hong 6-4 6-1, 논타부리 챌린저 75"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/chidekh-jubb-glasgow-challenger-2024-final",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "Napolitano d. Hong 4-6 6-3 6-3, 2시간 23분"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/kokkinakis-bergs-sarasota-challenger-2024-final",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "Uchiyama d. Hong 7-6(4) 6-3, 세트포인트 2개 저지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/matches/2023/QM121",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2023 RG 예선 1R Gigante d. Hong 7-5 6-4"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/matches/2024/QM117",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2024 RG 예선 1R Couacaud d. Hong 6-7 6-2 6-1"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2023_QS_draw.pdf",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2023 윔블던 예선 1R Watanuki [8] vs Hong, Watanuki 진출"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2024_QS_draw.pdf",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2024 윔블던 예선 1R Hong vs Herbert, Herbert 진출"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2023_MQ_draw.pdf",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2023 USO 예선 1R Hong d. Passaro 7-6(3) 6-4, 2R Daniel [4] 6-2 4-6 6-1"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2024_MQ_draw.pdf",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2024 USO 예선 1R 통과(6-4 6-7(6) 7-5), 2R Jacquet에게 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/9235/2023-davis-cup-qualifiers-preview-notes.pdf",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "1997-06-30 Gangwonto 출생, 237위",
+            "2022 파이널스 Pospisil·Lajovic·Bautista Agut에게 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/11714/2024-davis-cup-qualifiers-preview-notes.pdf",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "224위, 18경기 3승(Ismailov·Statham·Bergs)",
+            "2022·2023 파이널스 6전 전패",
+            "Machac 프로필: 2023 파이널스 조별에서 Hong을 이김"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/17314/2026-davis-cup-qualifiers-2nd-round-preview-notes.pdf",
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "1997-03-18 서울 출생(다른 자료와 차이)",
+            "9월 14일 기준 1285=위",
+            "2015 데뷔, 7시즌 15타이, 4-17(단식 4-15, 복식 0-2)",
+            "2024 Kasnikowski 승, 2024년 이후 첫 경기 가능성",
+            "2026-09-18~19 서울 올림픽공원"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T03:08:58+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch49-HR-editorial-review.json",
+        "contentHash": "4f88a5e79b62b025e63e1bb860e3e26bed890ee1b1c337c5d45f42053b2ea2df"
       },
       "checks": [],
       "deployment": {
@@ -106641,7 +106977,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {

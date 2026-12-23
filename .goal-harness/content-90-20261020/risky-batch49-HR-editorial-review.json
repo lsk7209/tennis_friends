@@ -1,0 +1,483 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-24T03:08:58+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/seongchan-hong, /players/joao-lucas-reis-da-silva (both rendered by src/app/players/[slug]/page.tsx from src/data/players/male.ts; SEO keys seongchan-hong and joao-lucas-reis-da-silva in src/lib/player-search-seo.ts)",
+  "sourceAccess": "WebFetch로 직접 다시 연 자료: rolandgarros.com 선수 페이지 2개와 경기 페이지 2개(2023 QM121, 2024 QM117), ausopen.com 선수 페이지 2개와 2026 예선 1일차 기사, wimbledon.com 2023·2024·2026 예선 대진 PDF, usopen.org 2023·2024·2025 예선 대진 PDF, rioopen.com 와일드카드 기사·맞대결 페이지·2월 15일 기사, atptour.com 기사 5개(2023 벨기에전, 2022 마쓰야마, 2024 방콕·벵갈루루·부산 결승 주간 기사, 2025 산타페 주간 기사), ATP 안토파가스타 결과·대진·일정 페이지(저장본), ATP 챌린저 미디어 가이드 PDF, ITF 데이비스컵 2023·2024·2026 예선 자료 PDF, ITF 호주오픈 주니어 역대 기록 PDF, ITF 홍성찬 선수 페이지, daviscup.com 헤이스 데뷔 기사. 열지 못한 것: ATP 결과 아카이브(robots 차단: 안토파가스타·툴른 2026 결과), ATP 선수 overview/rankings-history/player-activity(빈 템플릿), ATP 툴른 결과 페이지(2025 저장본만 반환). ATP 영상 페이지는 다시 열지 않음(제목 인용만 확인 대상).",
+  "items": [
+    {
+      "route": "/players/seongchan-hong",
+      "contentHash": "4f88a5e79b62b025e63e1bb860e3e26bed890ee1b1c337c5d45f42053b2ea2df",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2023년 데이비스컵 벨기에전 승리(6-3, 7-6(4)), 당시 237위·122계단 차이, 한국의 첫 0-2 역전을 ATP 기사 원문과 정확히 일치하게 옮겼고, '유명한 역전승' 표현은 ATP 영상 제목으로 출처를 바로잡아 이전 리뷰 지적 두 가지를 해결했습니다.",
+        "챌린저 결승 4회(2022 마쓰야마 우승, 2024 방콕 오픈 3·벵갈루루·부산 준우승)의 상대와 스코어가 ATP 주간 기사와 모두 일치하며, 위키 계열 자료의 잘못된 결승(탤러해시·시카고)을 걸러 냈습니다.",
+        "2023·2024 그랜드슬램 예선 6건이 롤랑가로스 경기 페이지와 윔블던·US오픈 공식 예선 대진표와 일치합니다(2023 US오픈 2라운드 다니엘 타로 6-2 4-6 6-1 포함).",
+        "데이비스컵 통산 4승 17패, 4승 상대, 2022·2023 파이널스 전패(마하치 포함)가 ITF 2023·2024·2026 예선 자료와 일치하고, 생년월일·출생지가 자료마다 다르다는 점을 숨기지 않고 밝혔습니다.",
+        "백핸드 형태, 최고 139위 도달 날짜처럼 공식 자료로 확인되지 않는 부분을 '나오지 않는다'고 정직하게 적었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스 '백핸드: 투핸드'",
+          "reason": "저장값 backhand 'Two-handed'가 프로필 박스에 '투핸드'로 표시되지만, 내가 연 롤랑가로스·호주오픈·ITF 선수 페이지 어디에도 백핸드 형태가 없습니다. 본문은 미확인이라고 적어 프로필 박스와 본문이 어긋납니다(반대 자료는 없어 거부 사유는 아님).",
+          "fix": "공식 자료(ATP 바이오·대회 선수 정보)로 백핸드를 확인하거나, 확인 전까지 본문의 '미확인' 문구와 함께 프로필 박스 표시를 검토하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable '최고 순위', recentForm '순위 흐름'",
+          "reason": "최고 단식 139위는 날짜 없는 롤랑가로스·ITF 페이지 값뿐이고 ATP 순위 기록으로 도달 시점을 확인하지 못했습니다. 2024년 2월 224위 이후 어떤 결과로 139위에 올랐는지 공식 근거가 없습니다.",
+          "fix": "ATP 순위 기록이나 ATP 기사에서 139위 도달 주를 찾아 날짜와 함께 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2024년 최고 139위에서 2026년 790~1285위로 떨어진 2025~2026년 활동이 순위 숫자 외에는 비어 있어, 독자가 최근 공백의 이유나 출전 대회를 알 수 없습니다.",
+          "fix": "공식 자료로 확인되는 2025~2026년 출전 대회나 공백 사유(공식 발표가 있을 때만)를 한두 줄 보강하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory '그랜드슬램 남자 단식 예선 기록' 표",
+          "reason": "표는 2023·2024년 롤랑가로스·윔블던·US오픈만 담고, 호주오픈 예선과 2022·2025년 예선은 확인했는지 여부를 독자에게 밝히지 않아 표가 완결된 것처럼 읽힙니다.",
+          "fix": "표 캡션이나 아래 문장에 '호주오픈 예선과 그 밖의 연도는 공식 자료로 확인하지 못함'을 밝히거나, 호주오픈 공식 예선 대진표로 보강하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory/recentForm",
+          "reason": "호주오픈 선수 페이지의 투어 레벨 통산 6승 19패(데이비스컵 포함) 같은 공식 수치와 챌린저 4강 등 중간 단계 기록이 없어 프로 경력의 두께가 결승 4회와 예선 표에 그칩니다.",
+          "fix": "호주오픈 페이지의 통산 전적(6-19)과 확인 가능한 챌린저 주요 성적을 짧게 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "signatureMatch description",
+          "reason": "'이는 독자가 할 기록이며 이 페이지가 계산한 값이 아닙니다' 같은 편집자 해명 문장이 카드 본문에 남아 흐름을 끊습니다(이전 배치에서도 지적된 표현).",
+          "fix": "해당 문장을 지우거나 '영상을 보며 직접 세어 보세요' 정도로 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-hong",
+          "url": "https://www.rolandgarros.com/en-us/players/31044-s.hong",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "출생지 Gwangwondo, 1.75m, 오른손",
+            "최고 단식 139·복식 359(날짜 없음)",
+            "타이틀 0/0, 롤랑가로스 출전 0회",
+            "백핸드 표기 없음"
+          ]
+        },
+        {
+          "id": "ao-hong",
+          "url": "https://ausopen.com/players/south-korea/seongchan-hong",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "175cm, 오른손, Gwangwondo",
+            "단식 790·복식 2473(2026-12-09 갱신)",
+            "통산 6승 19패, AO 기록 없음"
+          ]
+        },
+        {
+          "id": "itf-hong",
+          "url": "https://www.world.tennis/en/players/seongchan-hong/800350401/kor/jt/s/overview/",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "오른손, 선호 하드, 10세 시작, 최고 139(날짜 없음)"
+          ]
+        },
+        {
+          "id": "itf-ao-jr",
+          "url": "https://www.world.tennis/media/5201/australian-open-juniors-roll-of-honour.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2015 AO 주니어 결승 Safiullin d. Hong 75 76"
+          ]
+        },
+        {
+          "id": "atp-dc23",
+          "url": "https://www.atptour.com/en/news/south-korea-belgium-davis-cup-qualifiers-2023-sunday",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2023-02-05 Hong d. Bergs 6-3 7-6(4)",
+            "237위, 122계단",
+            "첫 0-2 역전",
+            "복식 7-6(3) 7-6(5), 권순우 d. 고팽 3-6 6-1 6-3",
+            "본인 발언"
+          ]
+        },
+        {
+          "id": "atp-matsuyama",
+          "url": "https://www.atptour.com/en/news/olivieri-shelton-win-challenger-tour-titles",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2022 마쓰야마 예선 통과 우승, Wu 6-3 6-2",
+            "첫 챌린저 타이틀, 커리어 최고 252",
+            "8일 7경기, 2010년 이후 세 번째 한국인 챔피언"
+          ]
+        },
+        {
+          "id": "atp-bangkok",
+          "url": "https://www.atptour.com/en/news/nakashima-martinez-tenerife-challenger-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "Gigante d. Hong 6-4 6-1, 논타부리 챌린저 75"
+          ]
+        },
+        {
+          "id": "atp-bengaluru",
+          "url": "https://www.atptour.com/en/news/chidekh-jubb-glasgow-challenger-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "Napolitano d. Hong 4-6 6-3 6-3, 2시간 23분"
+          ]
+        },
+        {
+          "id": "atp-busan",
+          "url": "https://www.atptour.com/en/news/kokkinakis-bergs-sarasota-challenger-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "Uchiyama d. Hong 7-6(4) 6-3, 세트포인트 2개 저지"
+          ]
+        },
+        {
+          "id": "rg-qm2023",
+          "url": "https://www.rolandgarros.com/en-us/matches/2023/QM121",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2023 RG 예선 1R Gigante d. Hong 7-5 6-4"
+          ]
+        },
+        {
+          "id": "rg-qm2024",
+          "url": "https://www.rolandgarros.com/en-us/matches/2024/QM117",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2024 RG 예선 1R Couacaud d. Hong 6-7 6-2 6-1"
+          ]
+        },
+        {
+          "id": "wim-q23",
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2023_QS_draw.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2023 윔블던 예선 1R Watanuki [8] vs Hong, Watanuki 진출"
+          ]
+        },
+        {
+          "id": "wim-q24",
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2024_QS_draw.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2024 윔블던 예선 1R Hong vs Herbert, Herbert 진출"
+          ]
+        },
+        {
+          "id": "uso-q23",
+          "url": "https://www.usopen.org/en_US/scores/draws/2023_MQ_draw.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2023 USO 예선 1R Hong d. Passaro 7-6(3) 6-4, 2R Daniel [4] 6-2 4-6 6-1"
+          ]
+        },
+        {
+          "id": "uso-q24",
+          "url": "https://www.usopen.org/en_US/scores/draws/2024_MQ_draw.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2024 USO 예선 1R 통과(6-4 6-7(6) 7-5), 2R Jacquet에게 패"
+          ]
+        },
+        {
+          "id": "itf-dc23",
+          "url": "https://www.world.tennis/media/9235/2023-davis-cup-qualifiers-preview-notes.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "1997-06-30 Gangwonto 출생, 237위",
+            "2022 파이널스 Pospisil·Lajovic·Bautista Agut에게 패"
+          ]
+        },
+        {
+          "id": "itf-dc24",
+          "url": "https://www.world.tennis/media/11714/2024-davis-cup-qualifiers-preview-notes.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "224위, 18경기 3승(Ismailov·Statham·Bergs)",
+            "2022·2023 파이널스 6전 전패",
+            "Machac 프로필: 2023 파이널스 조별에서 Hong을 이김"
+          ]
+        },
+        {
+          "id": "itf-dc26",
+          "url": "https://www.world.tennis/media/17314/2026-davis-cup-qualifiers-2nd-round-preview-notes.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "1997-03-18 서울 출생(다른 자료와 차이)",
+            "9월 14일 기준 1285=위",
+            "2015 데뷔, 7시즌 15타이, 4-17(단식 4-15, 복식 0-2)",
+            "2024 Kasnikowski 승, 2024년 이후 첫 경기 가능성",
+            "2026-09-18~19 서울 올림픽공원"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/joao-lucas-reis-da-silva",
+      "contentHash": "54316710e05176d526b16438032b224215ff299b62eb936235aa09f5d3e19e80",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "저장값 plays를 'Right-handed'로 바로잡아 프로필 박스가 롤랑가로스·호주오픈·리우오픈 공식 페이지와 일치하고, 백핸드 '투핸드'도 리우오픈 공식 선수 정보로 뒷받침됩니다.",
+        "산타페 챌린저 우승(미돈 6-4 6-3, 7번 시드, 무실세트, 네 번째 결승, 우승 뒤 266위·최고보다 7계단 아래)이 ATP 기사와 정확히 일치합니다.",
+        "2026년 안토파가스타 경로 4경기와 결승 대진(10월 11일, 4번 시드 세이보치 빌드)이 ATP 공식 결과·대진·일정 페이지와 일치하며, 공식 페이지에 없는 결승 결과를 사실로 쓰지 않았습니다.",
+        "그랜드슬램 예선 4건(2025 US오픈 블록스, 2026 호주오픈 호샤 2-6 4-6, 롤랑가로스 2회전, 윔블던 부드코프 셰르 4-6 7-6(6) 1-6)이 공식 대진표·기사와 일치합니다.",
+        "이전 리뷰 지적(코킴보 연도 단정, '막 도착했다' 원문, 클레이 태그, 선수 표기, '네 대회 모두' 문장)을 모두 반영했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory '2026년 안토파가스타 챌린저 단식 경로' 표 16강 행",
+          "reason": "'7-5 뒤 상대 기권으로 승'의 기권 여부는 내가 연 ATP 대진표에서 2세트 숫자가 불분명하게만 보여 기권을 확인하지 못했습니다.",
+          "fix": "ATP 결과 페이지에서 'ret.' 표기를 확인한 뒤 유지하거나, 확인되지 않으면 '7-5로 1세트를 딴 뒤 승리(세부 미확인)'로 바꾸세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory '2026년 챌린저 주요 결과' 결승 점수 문장",
+          "reason": "'결승 점수는 ATP 공식 대회 결과 아카이브에서 확인할 수 있습니다'라며 링크한 아카이브 페이지는 robots로 막혀 내가 열 수 없었고, 본문이 결과를 싣지 않은 채 독자에게 확인을 떠넘깁니다. 툴른 경기의 라운드도 공식 근거가 없습니다.",
+          "fix": "공식 결과를 확인할 수 있게 되면 승패·점수를 적고, 그 전에는 '공식 페이지에서 결승 결과를 확인하지 못했다'고 분명히 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "oneLineSummary, growthStory, FAQ '우승 기록이 있나요?'",
+          "reason": "가장 최근이자 가장 큰 결과인 2026년 안토파가스타 결승의 승패가 비어 있고, 미디어 가이드의 '2026시즌 타이틀 1개'만 따로 적혀 있어 독자가 어떤 대회 우승인지 알 수 없습니다.",
+          "fix": "ATP 공식 결과로 안토파가스타 결승 결과를 확인해 요약·FAQ·SEO 제목을 일치시키세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "growthStory 툴른 문단, '네 번째 챌린저 결승'",
+          "reason": "툴른에서 '우승자와 맞붙었다'고만 적어 라운드가 빠졌고, 산타페 이전 준우승 결승 세 번도 대회명이 없어 챌린저 경력 흐름이 흐립니다.",
+          "fix": "ATP 공식 결과·기사로 툴른 경기 라운드와 2025년 이전 챌린저 결승 3회를 확인해 표로 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory '챌린저·ITF 단계'",
+          "reason": "2025년 이전 챌린저 결승 세 번과 ITF 단계 경력이 이름 없이 '앞선 세 번'으로만 처리됩니다.",
+          "fix": "공식 자료로 확인되는 이전 결승을 대회·연도·상대와 함께 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory/whyNotable",
+          "reason": "최고 복식 204위가 숫자로만 나오고 복식 성적(챌린저 복식 결승 등)이 전혀 없어 복식 경력이 비어 있습니다.",
+          "fix": "공식 자료로 확인되는 복식 주요 성적을 한두 줄 추가하거나, 확인 불가를 밝히세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 마지막 문장, growthStory '순위 흐름' 아래 문장",
+          "reason": "'ATP 공식 대진표대로 … 결승까지 올랐습니다'는 어색하고, '두 공식 자료를 나란히 놓으면 … (편집부 정리)'처럼 편집 과정 설명이 본문에 들어가 있습니다.",
+          "fix": "'ATP 공식 대진표에 따르면 결승에 올랐습니다'로 고치고, 편집부 정리 문장은 결론만 짧게 남기세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "oneLineSummary/SEO title vs FAQ",
+          "reason": "요약과 SEO 제목은 2026년을 '안토파가스타 결승'으로 소개하는데 FAQ는 2026시즌 챌린저 타이틀 1개를 적어, '어떤 기록을 남겼나'라는 질문에 일관된 답을 주지 못합니다.",
+          "fix": "결승 결과 확인 뒤 요약·제목·FAQ를 같은 내용으로 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-reis",
+          "url": "https://www.rolandgarros.com/en-us/players/39628-jl.reis-da-silva",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "Recife, Pernambuco, 1.77m, 오른손",
+            "최고 단식 177·복식 204, 현재 180·500",
+            "타이틀 0/0",
+            "2026 RG 예선 1R Hemery(WC) 승, 2R Gaubas(12) 패"
+          ]
+        },
+        {
+          "id": "ao-reis",
+          "url": "https://ausopen.com/players/brazil/joao-lucas-reis-da-silva",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "178cm, 오른손, Recife",
+            "단식 180·복식 500(2026-12-09 갱신)",
+            "통산 0승 2패"
+          ]
+        },
+        {
+          "id": "rio-wc",
+          "url": "https://www.rioopen.com/en/noticias/news/joao-lucas-reis-receives-wildcard-to-the-main-draw",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2026-02-03 와일드카드, 최고 187위, 200계단 이상 상승",
+            "산타페·코킴보 M25 클레이 우승(연도 없음)",
+            "첫 그랜드슬램은 US오픈 예선",
+            "리우 본선 첫 출전, 예선 3회",
+            "'홈에서 ATP 500 본선' 발언, 데이비스컵 대표팀과 막 도착"
+          ]
+        },
+        {
+          "id": "rio-h2h",
+          "url": "https://www.rioopen.com/en/scores/head-to-head/singles/h997/r0a7",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2026 리우 R32 Hanfmann d. Reis da Silva 7-6(3) 6-4",
+            "2000-03-26생, 178cm, 오른손, 투핸드 백핸드, 타이틀 0"
+          ]
+        },
+        {
+          "id": "rio-schedule",
+          "url": "https://www.rioopen.com/en/noticias/news/26_02_15_rio-open-begins-with-a-record-number-of-brazilians-in-the-singles-draw",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2월 16일(월) 구스타부 쿠에르텐 코트 야간(7시 이후) 편성"
+          ]
+        },
+        {
+          "id": "atp-santafe",
+          "url": "https://www.atptour.com/en/news/prizmic-royer-bratislava-challenger-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "산타페 우승, 미돈(7번 시드) 6-4 6-3, 무실세트, 네 번째 결승, 266위(최고보다 7계단 아래)"
+          ]
+        },
+        {
+          "id": "atp-antof-results",
+          "url": "https://www.atptour.com/en/scores/current-challenger/antofagasta/2889/results",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "8강 Pucinelli De Almeida 6-4 7-6(1), 4강 Prado Angelo(5) 6-3 6-4, 결승 결과 없음(10-11 저장본)"
+          ]
+        },
+        {
+          "id": "atp-antof-draws",
+          "url": "https://www.atptour.com/en/scores/current-challenger/antofagasta/2889/draws",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "1R Munk Mesa(Q) 6-2 6-2, 2R Justo 7-5(2세트 불분명), 결승 Seyboth Wild(4) vs Reis Da Silva 결과 없음"
+          ]
+        },
+        {
+          "id": "atp-antof-sched",
+          "url": "https://www.atptour.com/en/scores/current-challenger/antofagasta/2889/daily-schedule",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "결승 10월 11일(일) Cancha Central, Seyboth Wild(4) vs Reis Da Silva"
+          ]
+        },
+        {
+          "id": "atp-ch-guide",
+          "url": "https://www.atptour.com/-/media/files/rankings-and-stats/atp-challenger-tour-media-guide.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "Brazil 9-9 … Reis da Silva-1(2026시즌)",
+            "Brunold Tulln 예선 통과 7승/8일, 첫 우승",
+            "안토파가스타 언급 없음"
+          ]
+        },
+        {
+          "id": "ao-q-day1",
+          "url": "https://ausopen.com/articles/news/day-1-mens-qualifying-wins-hassan-faria-rocha",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2026-01-12 Rocha d. Reis da Silva 6-2 6-4"
+          ]
+        },
+        {
+          "id": "wim-q26",
+          "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_QS_draw.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2026 윔블던 예선 1R Budkov Kjaer [8] d. Reis da Silva 6-4 6-7(6) 6-1"
+          ]
+        },
+        {
+          "id": "uso-q25",
+          "url": "https://www.usopen.org/en_US/scores/draws/2025_MQ_draw.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "2025 USO 예선 1R Blockx [11] vs Reis da Silva, Blockx 진출(점수 미표시)"
+          ]
+        },
+        {
+          "id": "dc-reis",
+          "url": "https://www.daviscup.com/es/noticias/reis-debuta-y-abre-la-serie-ante-canada",
+          "official": true,
+          "checkedAt": "2026-12-24T03:08:58+09:00",
+          "claims": [
+            "캐나다전 데뷔, 타이 첫 경기(날짜·결과 없음)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-24T03:08:58+09:00",
+  "postReviewEdits": []
+}
