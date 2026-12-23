@@ -1,0 +1,325 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-19T21:19:43+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/zizou-bergs, /players/rinky-hijikata, /players/roberto-carballes-baena (branch content/risky-batch-31, src/data/players/male.ts + src/lib/player-search-seo.ts)",
+  "sourceAccess": "WebFetch로 직접 연 자료: 롤랑가로스 공식 선수 페이지 3건(베르그스는 2026-11-10 저장본), ATP 바이오 3건, ATP 기사(오클랜드·스헤르토헨보스·이스트본·상하이·브뤼셀, 델레이비치·도쿄 2023·댈러스·윔블던 2025·파리 2026 4건·도쿄 2026, 키토·마라케시 2023·2024), ATP 미디어 노트 PDF 2건, 모나스티르 챌린저 결과 페이지. 2026년 8월 이후 결승은 atptour.com 한정 WebSearch로 확인. 열지 못한 것: 산티아고 2020 복식 결승 ATP 기사(client_error, 제목만 확인), 브뤼셀 2026 8강 경기 영상 본문(제목만 확인), 모나스티르 결승 최종 결과.",
+  "items": [
+    {
+      "route": "/players/rinky-hijikata",
+      "contentHash": "ecbe32a1574540a6ffe300926c77bf61c4eb0a3523cf2385ce558a275bd7c884",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ATP 투어 복식 결승 5회(2023 호주오픈·도쿄 우승, 2023 델레이비치·2024 댈러스·2025 윔블던 준우승)의 파트너·상대·점수가 ATP 기사 5건과 모두 일치하고, 본문·표·FAQ·longBio·SEO가 일관됩니다.",
+        "롤랑가로스 공식 페이지의 단식·복식 그랜드슬램 표와 대회별 최고 성적(단식 US오픈 4회전 2023 등, 복식 호주오픈 우승 2023·윔블던 준우승 2025)이 정확히 반영됐습니다.",
+        "2026 파리 조코비치전(2-6 6-3 6-3, 83위, 2시간 13분, 세 번째 맞대결 첫 승, 3세트 BP 3개 세이브), 에체베리전, 반 아슈전 점수가 ATP 기사와 일치합니다.",
+        "ATP 바이오 62위와 롤랑가로스 58위의 시점 차이를 숨기지 않고 설명했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자(backhand: Two-handed → '투핸드')",
+          "reason": "롤랑가로스·ATP 바이오에 백핸드 형태가 없어 미확인입니다(반대 자료 없음).",
+          "fix": "공식 자료로 확인하거나 미확인 처리."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable '순위'",
+          "reason": "최고 단식 58위는 날짜 없는 롤랑가로스 페이지 값뿐이고 도달 시점을 공식 순위 자료로 확인하지 않았습니다.",
+          "fix": "파리 이후 ATP 순위 기사로 58위 도달 날짜를 확인해 병기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "signatureMatch date",
+          "reason": "날짜가 '2026년 11월'로만 적혀 있는데 ATP 기사는 11월 4일 경기임을 밝힙니다.",
+          "fix": "'2026년 11월 4일'로 구체화."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "경기 방식은 본인 발언과 바이오 문장 위주라 기록 근거가 얇습니다.",
+          "fix": "파리 기사 등에서 공식 경기 수치(예: 포핸드 위너 29개)를 인용."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "recentForm 끝·whyNotable 순위",
+          "reason": "'이 페이지가 연 공식 자료에는…' 같은 편집 과정 설명이 반복됩니다.",
+          "fix": "확인 기준일만 남기고 메타 서술을 줄이기."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-hijikata",
+          "url": "https://www.rolandgarros.com/en-us/players/41202-r.hijikata",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "1.77m·오른손·시드니, 백핸드 미표기",
+            "최고 단식 58·복식 23, 현재 64",
+            "타이틀 단식 0·복식 2",
+            "단식·복식 그랜드슬램 연도별 표(2022~2026)"
+          ]
+        },
+        {
+          "id": "atp-bio-hijikata",
+          "url": "https://www.atptour.com/en/players/rinky-hijikata/h0bh/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "2026-08-28 갱신, 최고 62위(2024년 8월)",
+            "2023 호주오픈 복식(큐블러, 쿨호프/스쿱스키 격파)",
+            "주니어 9위, UNC 2020~21 올아메리칸, 챌린저 4회, 좋아하는 샷·코트·대회, 우상, 한프만 역전승, 스헤르토헨보스 4강"
+          ]
+        },
+        {
+          "id": "atp-delray-2023",
+          "url": "https://www.atptour.com/en/news/arevalo-rojer-delray-beach-2023-doubles-final",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "2023-02-19 아레발로/로예르가 히지카타/스톨더에 6-3 6-4"
+          ]
+        },
+        {
+          "id": "atp-tokyo-2023",
+          "url": "https://www.atptour.com/en/news/tokyo-antwerp-stockholm-2023-doubles-finals",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "2023-10-22 히지카타/퍼셀이 머리/비너스에 6-4 6-1, 투어 복식 결승 2-1"
+          ]
+        },
+        {
+          "id": "atp-dallas-2024",
+          "url": "https://www.atptour.com/en/news/cordoba-dallas-marseille-2024-week-6-doubles-report",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "2024-02-11 퍼셀/톰프슨이 블럼버그/히지카타에 6-4 2-6 10-8"
+          ]
+        },
+        {
+          "id": "atp-wimbledon-2025",
+          "url": "https://www.atptour.com/en/news/cash-glasspool-wimbledon-2025-doubles-title",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "2025-07-12 캐시/글래스풀이 히지카타/펠에 6-2 7-6(3)"
+          ]
+        },
+        {
+          "id": "atp-paris-djokovic",
+          "url": "https://www.atptour.com/en/news/djokovic-hijikata-paris-2026-wednesday",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "2026-11-04 조코비치에 2-6 6-3 6-3로 3회전 진출, 83위 예선 통과자, 2시간 13분, 세 번째 맞대결 첫 승, BP 3개 세이브, Top-20 승리 4회 모두 2026년"
+          ]
+        },
+        {
+          "id": "atp-paris-r3",
+          "url": "https://www.atptour.com/en/news/shelton-rinderknech-paul-halys-paris-2026-thursday",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "2026-11-05 에체베리에 2-6 6-3 7-5, 첫 마스터스 8강, 2021 가스통 이후 첫 파리 8강 예선 통과자"
+          ]
+        },
+        {
+          "id": "atp-paris-qf",
+          "url": "https://www.atptour.com/en/news/shelton-paul-paris-2026-qf",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "반 아슈에게 4-6 7-6(4) 5-7 패"
+          ]
+        },
+        {
+          "id": "atp-feature-2026",
+          "url": "https://www.atptour.com/en/news/hijikata-paris-2026-feature",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "줄 교체 뒤 서비스·포핸드 향상 발언, 인디언웰스 4회전·퀸스 8강(예선 통과자), '커리어 최고 수준 시즌' 발언"
+          ]
+        },
+        {
+          "id": "atp-tokyo-2026-doubles",
+          "url": "https://www.atptour.com/en/news/china-tokyo-2026-doubles-rolling-report",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "2026 도쿄 복식 우에스기와 와일드카드, 4강 패배"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/roberto-carballes-baena",
+      "contentHash": "ddf4c320fdadc2773482a8a31ce14e8557331e9b92390c8fabd4e78c16ba3d42",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ATP 투어 결승 4회(2018 키토·2023 마라케시 단식 우승, 2024 마라케시 단식 준우승, 2020 산티아고 복식 우승)의 상대·점수가 ATP 기사·미디어 노트와 일치합니다.",
+        "롤랑가로스 공식 페이지의 단식·복식 그랜드슬램 표 전체 연도에서 대회별 최고 성적(복식 AO 2회전 2019·2022, RG 2회전 2018·2023, 윔블던 1회전 2018·2019·2023·2025, US오픈 2회전 2019·2024)을 정확히 옮겨 이전 거부 사유를 해소했습니다.",
+        "주니어 8위와 2011 롤랑가로스 주니어 복식 우승(아르투녜도 마르티나바로와)을 2023년 5월 31일 ATP 미디어 노트로 뒷받침했습니다.",
+        "최고 49위(2023년 4월), 복식 127위, 현재 272위가 공식 자료와 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자(backhand: Two-handed → '투핸드')",
+          "reason": "롤랑가로스·ATP 바이오에 백핸드 형태가 없어 미확인입니다(반대 자료 없음).",
+          "fix": "공식 자료로 확인하거나 미확인 처리."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable 2020 산티아고 항목",
+          "reason": "ATP 기사 본문이 열리지 않아(제목만 확인) 결승 결과는 기사 제목과 결승 전 미디어 노트에만 기대고 점수가 없습니다.",
+          "fix": "ATP 미디어 가이드 결과편 등으로 결승 점수를 확인해 병기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm 모나스티르 항목",
+          "reason": "2026년 12월 13일 모나스티르 챌린저 결승 결과가 없어 독자가 결말을 알 수 없습니다(ATP 결과 페이지 저장본은 경기 진행 중 상태).",
+          "fix": "ATP 결과로 결승 결과를 확인해 추가하거나 '결과 미확인'을 명시."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "FAQ '우승하지 못한 투어 결승도 있나요?'",
+          "reason": "'이 페이지가 연 공식 자료에서 확인한 투어 결승은…'처럼 단서가 붙어 독자가 결승 수가 완결된 것인지 판단하기 어렵습니다.",
+          "fix": "ATP 투어 결승은 단식 3회·복식 1회라고 단정해 적고 근거를 병기."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "경기 방식 서술이 바이오 문장과 시청 질문에 그쳐 얇습니다.",
+          "fix": "ATP 기사 속 본인 발언이나 경기 수치를 1~2개 추가."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 산티아고·FAQ",
+          "reason": "'이 페이지가 연 자료에 없어 적지 않았습니다' 같은 편집 과정 설명이 독자 본문에 남아 있습니다.",
+          "fix": "편집 과정 서술을 줄이고 사실만 간결히 적기."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-carballes",
+          "url": "https://www.rolandgarros.com/en-us/players/26219-r.carballesbaena",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "1.82m·오른손·테네리페, 백핸드 미표기",
+            "최고 단식 49·복식 127, 현재 272",
+            "타이틀 단식 2·복식 1",
+            "단식·복식 그랜드슬램 연도별 표(2016~2025)"
+          ]
+        },
+        {
+          "id": "atp-bio-carballes",
+          "url": "https://www.atptour.com/en/players/roberto-carballes-baena/cf59/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "2025-08-23 갱신, 49위(2023년 4월), 30세 톱50",
+            "키토 2018 예선 통과, 알마그로 2006 발렌시아 이후 첫 스페인 예선 통과 우승",
+            "2014 카사블랑카 고팽전·4강, 2020 RG 샤포발로프 8-6, 2023 US오픈 루네전 14번째 도전 첫 Top10 승",
+            "챌린저 245-152, 결승 13-8, 세비야 2022~2024, 고지대 선호, 그라나다, 페레르, 클레이·롤랑가로스"
+          ]
+        },
+        {
+          "id": "atp-quito-2018",
+          "url": "https://www.atptour.com/en/news/first-time-winner-spotlight-2018-quito-carballes-baena",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "2018-02-11 라모스비놀라스에 6-3 4-6 6-4, 예선 통과, 그라나다 고도 발언"
+          ]
+        },
+        {
+          "id": "atp-marrakech-2023",
+          "url": "https://www.atptour.com/en/news/carballes-baena-muller-marrakech-2023-final",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "2023-04-09 뮐레에 4-6 7-6(3) 6-2, 3시간 2분, 두 번째 타이틀"
+          ]
+        },
+        {
+          "id": "atp-marrakech-2024",
+          "url": "https://www.atptour.com/en/news/berrettini-carballes-baena-marrakech-2024-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "2024-04-07 베레티니에 5-7 2-6 패, 마라케시 9연승 마감"
+          ]
+        },
+        {
+          "id": "atp-santiago-2020-notes",
+          "url": "https://www.atptour.com/-/media/1ad83fd06ca7479a83232b88121bd36b.pdf",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "2020-02-29 산티아고 복식 결승, 상대 아레발로/오마라, 첫 결성·첫 복식 결승 (기사 본문 https://www.atptour.com/en/news/carballes-baena-davidovich-fokina-santiago-2020-doubles-final 은 열리지 않았고 검색 결과 제목 'Win Maiden Doubles Title In Santiago'만 확인)"
+          ]
+        },
+        {
+          "id": "atp-rg-2023-notes",
+          "url": "https://www.atptour.com/-/media/d096908de4e14b6a8b1c22ecdd5183c8.pdf",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "주니어 8위, 2011 RG 주니어 복식 우승(아르투녜도 마르티나바로), 주니어 단식 3회전"
+          ]
+        },
+        {
+          "id": "atp-monastir-2026",
+          "url": "https://www.atptour.com/en/scores/current-challenger/monastir/3163/results",
+          "official": true,
+          "checkedAt": "2026-12-19T21:19:43+09:00",
+          "claims": [
+            "2026-12-07~13, 2번 시드, 4강 베나니에 6-2 6-2, 결승 상대 1번 시드 발쇼(저장본에 결과 미완)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "reviewer-stated reviewedAt was 2026-12-19T21:40:00+09:00; set to the review file's write time",
+  "checkedAt": "2026-12-19T21:19:43+09:00",
+  "postReviewEdits": []
+}

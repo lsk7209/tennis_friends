@@ -1,0 +1,189 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-19T21:20:17+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/yibing-wu (female.ts), /players/mackenzie-mcdonald (new-30.ts), /players/yoshihito-nishioka (male.ts) on branch content/risky-batch-31 (HEAD a07c4eb)",
+  "sourceAccess": "WebFetch로 직접 연 자료: 롤랑가로스 선수 페이지 3개, ATP 바이오 3개(우 2026-08-28, 맥도날드 2026-01-18, 니시오카 2025-08-23 갱신), ATP 뉴스(우: 사라소타 2026, 아카풀코 2026, US오픈 2026 피처; 맥도날드: 2021 재기상, 2023 워싱턴 복식 4강, 2024 신시내티 복식 4강, 휴스턴 2026, 윔블던 예선 2026; 니시오카: 주하이 2023 결승, 애틀랜타 2024 결승, 상하이 2025 영상), 롤랑가로스 댈러스 2023 기사, ausopen.com 니시오카 선수 페이지와 AO 2026 예선 엔트리 기사. ATP player-activity·titles-and-finals 페이지는 빈 템플릿이라 확인 불가. ATP 바이오 갱신일 이후 결승은 WebSearch(allowed_domains atptour.com)로 검색. 레포 확인: 정적 폴더 없음, hexagonStats 없음, 내부 링크(/players/novak-djokovic, jannik-sinner, rafael-nadal, kei-nishikori, /utility/match-video-review-template) 존재, getSmartTags는 우 'Title Winner', 니시오카 'Left-Handed'만 생성(근거 있음).",
+  "items": [
+    {
+      "route": "/players/yibing-wu",
+      "contentHash": "15de3199d00ebc56daf3c30d0075f55b85efb4206e33462848137a13509d61e9",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 단식 최고 성적 표(호주오픈 2회전 2026, 롤랑가로스 2회전 2026, 윔블던 1회전 2023·2026, US오픈 3회전 2022·2026)가 롤랑가로스 공식 선수 페이지 연도별 기록과 정확히 일치합니다.",
+        "댈러스 2023 결승 점수 6-7(4), 7-6(3), 7-6(12)와 매치 포인트 4개, '중국 첫 ATP 챔피언' 표현이 시그니처 매치 sourceUrl(롤랑가로스 기사)과 ATP 바이오로 확인됩니다.",
+        "커리어 최고 54위(2023년 5월), 2019년 3월~2022년 1월 부상 공백, 2022년 3월 1,869위, 2025년 항저우 4강이 ATP 바이오와 일치합니다.",
+        "2026년 사라소타 챌린저 우승(도스타니치 6-1, 4-6, 6-3, 7번째 챌린저 타이틀), 아카풀코 8강, 호주오픈 예선 통과 2회전, 윔블던 조코비치전 1회전 패배, US오픈 월턴·덕워스 승리가 ATP 기사로 확인됩니다.",
+        "hexagonStats가 없고 백핸드 형태가 공식 출처로 확인되지 않았다고 본문에 밝혀 둔 점이 정직합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자 백핸드(투핸드)",
+          "reason": "ATP 바이오와 롤랑가로스 선수 페이지 모두 백핸드 형태를 적지 않아 프로필 상자의 '투핸드'는 공식 출처로 확인되지 않습니다(본문에 고지는 함).",
+          "fix": "공식 출처(그랜드슬램 기사, ATP 기사 등)로 백핸드 형태를 확인해 근거를 달거나, 확인 전까지 상자 표시가 미확인 값이라는 고지를 유지하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "recentForm 마지막 문단(현재 순위 107위)",
+          "reason": "현재 순위 107위는 기준일이 없는 값이고, 2026년 9월 US오픈 이후 시즌(상하이 등) 기록은 확인되지 않아 '은퇴나 장기 휴식 발표 없음' 외의 연말 근황이 비어 있습니다.",
+          "fix": "ATP 랭킹 기준일이 있는 공식 자료(호주오픈 선수 페이지 등)로 순위와 날짜를 함께 적고, 9월 이후 주요 결과를 보완하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable·growthStory 출처 표기",
+          "reason": "핵심 경력 정보 대부분이 2026년 8월 28일 갱신된 ATP 바이오 한 곳에 의존하고, 바이오 갱신일이 본문에 표시되지 않습니다.",
+          "fix": "ATP 바이오 인용 옆에 '2026년 8월 28일 갱신본' 같은 기준일을 적어 주세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm 2026 목록",
+          "reason": "2026년 롤랑가로스 2회전이 표에는 있으나 2026 시즌 목록에서는 빠져 있어 시즌 흐름을 한눈에 보기 어렵습니다.",
+          "fix": "2026 시즌 목록에 롤랑가로스 2회전을 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "fanAppeal 관전 메모표",
+          "reason": "메모표가 다른 선수 페이지와 거의 같은 일반 템플릿이라 이 선수만의 정보 가치가 낮습니다.",
+          "fix": "타이브레이크 전적 등 이 선수 기록과 연결된 항목으로 다듬으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory 부상 공백과 복귀",
+          "reason": "2023년 US오픈 이후 부상으로 시즌을 접은 일, 2024년 6개 대회 출전, 2025년 400위 밖까지 떨어진 뒤 복귀한 과정(ATP 기사에 있음)이 빠져 두 번째 복귀 이야기가 얕습니다.",
+          "fix": "사라소타 기사와 US오픈 2026 기사에 적힌 2023~2025년 공백과 복귀 과정을 한두 문장으로 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 첫 목록(복식 파트너 표기)",
+          "reason": "'복식(쉬 Hsu와 함께)'은 한글 음역과 영문 성만 섞어 누구인지 알기 어렵고 어색합니다.",
+          "fix": "파트너를 '대만의 쉬위슈(Hsu Yu-hsiou)'처럼 공식 자료로 확인한 이름으로 쓰거나 '대만 선수 Hsu와 함께'로 고치세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "독자 질문 '2026년에는 어떤 성적을 냈나'에 대해 9월 US오픈 이후 내용이 없어 답이 연말까지 이어지지 않습니다.",
+          "fix": "9~12월 주요 결과와 기준일이 있는 연말 순위를 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-wu",
+          "url": "https://www.rolandgarros.com/en-us/players/38355-y.wu",
+          "official": true,
+          "checkedAt": "2026-12-19T21:20:17+09:00",
+          "claims": [
+            "출생지 항저우, 1.82m, 오른손잡이, 백핸드 미표기",
+            "최고 단식 54위, 현재 107위",
+            "타이틀 단식 1, 복식 0",
+            "GS 단식 2026 AO 2R/RG 2R/W 1R/USO 3R, 2023 1R/1R/1R/2R, 2022 USO 3R; 복식 2023 RG 2R"
+          ]
+        },
+        {
+          "id": "atp-bio-wu",
+          "url": "https://www.atptour.com/en/players/yibing-wu/wb32/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T21:20:17+09:00",
+          "claims": [
+            "2026-08-28 갱신",
+            "2017 US오픈 주니어 단·복식 우승, 주니어 1위",
+            "2019년 3월~2022년 1월 부상 공백",
+            "2022년 3월 1,869위, 챌린저 3개+오렌지파크 ITF",
+            "2022 US오픈 3회전 첫 중국 남자",
+            "2023년 5월 최고 54위",
+            "2023 댈러스 첫 타이틀(첫 투어 결승)",
+            "2025 항저우 4강",
+            "좋아하는 샷 백핸드, 코트 하드"
+          ]
+        },
+        {
+          "id": "rg-dallas-2023",
+          "url": "https://www.rolandgarros.com/en-us/article/wta-atp-bencic-abu-dhabi-wu-dallas-sinner-potapova-titles",
+          "official": true,
+          "checkedAt": "2026-12-19T21:20:17+09:00",
+          "claims": [
+            "2023-02-14 기사",
+            "이스너전 6-7(4), 7-6(3), 7-6(12)",
+            "매치 포인트 4개",
+            "China's first-ever ATP champion"
+          ]
+        },
+        {
+          "id": "atp-sarasota-2026",
+          "url": "https://www.atptour.com/en/news/wu-yibing-sarasota-challenger-2026-title",
+          "official": true,
+          "checkedAt": "2026-12-19T21:20:17+09:00",
+          "claims": [
+            "2026-04-12 사라소타 도스타니치 6-1, 4-6, 6-3",
+            "7번째 챌린저 타이틀",
+            "AO 2026 예선 통과 2회전",
+            "아카풀코 8강"
+          ]
+        },
+        {
+          "id": "atp-acapulco-2026",
+          "url": "https://www.atptour.com/en/news/zverev-moutet-acapulco-2026-tuesday",
+          "official": true,
+          "checkedAt": "2026-12-19T21:20:17+09:00",
+          "claims": [
+            "예선 통과자 우이빙이 루드를 7-6(2), 7-6(1)로 이김(2026-02-25)"
+          ]
+        },
+        {
+          "id": "atp-uso-2026",
+          "url": "https://www.atptour.com/en/news/wu-us-open-2026-feature",
+          "official": true,
+          "checkedAt": "2026-12-19T21:20:17+09:00",
+          "claims": [
+            "2026-09-04 기사",
+            "US오픈 월턴·덕워스 승리",
+            "윔블던 1회전 조코비치에 4세트 패",
+            "2026년 21번째 대회",
+            "여러 차례 수술·복귀 발언"
+          ]
+        },
+        {
+          "id": "atp-activity-wu",
+          "url": "https://www.atptour.com/players/yibing-wu/wb32/player-activity?matchType=Singles&year=2026&tournament=all",
+          "official": true,
+          "checkedAt": "2026-12-19T21:20:17+09:00",
+          "claims": [
+            "빈 템플릿 — 2026년 결승 여부를 이 페이지로는 확인 불가; ATP 뉴스 검색에서 댈러스 2023 외 투어 결승은 찾지 못함"
+          ]
+        },
+        {
+          "id": "ao-q-entry-2026",
+          "url": "https://ausopen.com/articles/news/qualifying-entry-lists-released-australian-open-2026",
+          "official": true,
+          "checkedAt": "2026-12-19T21:20:17+09:00",
+          "claims": [
+            "호주오픈 2026 예선 엔트리에 Wu Yibing 포함"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "reviewer-stated reviewedAt was 2026-12-19T21:20:00+09:00; set to the review file's write time",
+  "checkedAt": "2026-12-19T21:20:17+09:00",
+  "postReviewEdits": []
+}

@@ -164,16 +164,11 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     focus: "2001 US오픈·2002 윔블던 우승, 연말 세계 1위 2회와 통산 80주, 2016년 1월 호주오픈 단식 은퇴, 2016년부터 맡은 호주 데이비스컵 주장",
   },
   "mackenzie-mcdonald": {
-    title: "맥켄지 맥도날드 프로필 | 나달 격파·미국 ATP 선수",
+    title: "맥켄지 맥도날드 프로필 | 2023 호주오픈 나달전 승리·최고 37위·UCLA 출신",
     description:
-      "맥켄지 맥도날드의 UCLA 출신 배경, 2023 호주 오픈 나달전 승리와 미국 테니스에서의 위치를 정리했습니다.",
-    aliases: [
-      "맥켄지 맥도날드",
-      "매켄지 맥도날드",
-      "Mackenzie McDonald",
-      "McDonald",
-    ],
-    focus: "2023 호주 오픈 나달전, UCLA 출신, 미국 ATP 선수",
+      "미국 선수 맥켄지 맥도날드(Mackenzie McDonald) 프로필. UCLA NCAA 타이틀, 2021 워싱턴 단식 결승, 2022 도쿄 복식 타이틀과 2023 워싱턴·2024 신시내티 복식 결승, 2023 호주오픈 나달전 승리를 ATP·롤랑가로스 공식 자료로 정리했습니다.",
+    aliases: ["맥켄지 맥도날드","매켄지 맥도널드","맥도날드","매키 맥도날드","Mackenzie McDonald","Mackie McDonald","McDonald"],
+    focus: "UCLA에서 투어까지의 경로, 2019년 햄스트링 수술 뒤 복귀, ATP 투어 결승 4회(단식 1·복식 3, 복식 타이틀 1)와 그랜드슬램 단식·복식 최고 성적",
   },
   "yannick-hanfmann": {
     title: "야닉 한프만 프로필 | 청각 장애 극복 스토리·193cm 파워 서브·로마 마스터스 8강",
@@ -614,7 +609,7 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     title: "오사카 나오미 프로필 | 그랜드슬램 단식 4회 우승·일본 선수 첫 세계 1위",
     description:
       "오사카 나오미(Naomi Osaka) WTA 프로필. 2018·2020 US오픈, 2019·2021 호주오픈 우승, 2019년 일본 선수 첫 세계 1위, 2024년 출산 뒤 복귀와 2026년 윔블던 8강을 WTA 공식 자료로 정리했습니다.",
-    aliases: ["오사카 나오미","나오미 오사카","Naomi Osaka","Osaka","大坂なおみ"],
+    aliases: ["오사카 나오미","나오미 오사카","Naomi Osaka","Osaka"],
     focus: "그랜드슬램 단식 4회 우승, 일본 선수 첫 세계 1위(2019), 2024년 복귀 이후 기록",
   },
   "elina-svitolina": {
@@ -887,7 +882,7 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     title: "니시코리 케이 프로필 | 2014 US오픈 준우승·리우 동메달·2026년 은퇴",
     description:
       "니시코리 케이(Kei Nishikori) 프로필. 2014 US오픈 준우승, 2016 리우 올림픽 동메달, ATP 투어 12회 우승, 커리어 최고 4위, 2026년 10월 도쿄 마지막 경기와 은퇴를 ATP 공식 자료로 정리했습니다.",
-    aliases: ["니시코리 케이","니시코리","Kei Nishikori","Nishikori","錦織圭","니시코리 은퇴","니시코리 US오픈"],
+    aliases: ["니시코리 케이","니시코리","Kei Nishikori","Nishikori","니시코리 은퇴","니시코리 US오픈"],
     focus: "2014 US오픈 준우승과 2016 리우 올림픽 동메달, 커리어 최고 4위, 2026년 10월 도쿄 재팬오픈 은퇴 경기",
   },
   "soonwoo-kwon-legacy": {
@@ -1039,17 +1034,11 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     focus: "대학 테니스를 거친 경력, 2023 애틀랜타 결승, 공식 자료로 확인한 그랜드슬램 대회별 최고 성적",
   },
   "rinky-hijikata": {
-    title: "링키 히지카타 프로필 | 호주오픈 복식 우승·US오픈 16강·폭풍 코트 커버리지",
+    title: "린키 히지카타(Rinky Hijikata) 프로필 | 복식 결승 5회·타이틀 2개·2026 파리 8강",
     description:
-      "호주의 에너자이저 링키 히지카타(Rinky Hijikata) 프로필. 2023 호주오픈 남자 복식 챔피언, 2023 US오픈 단식 16강 돌풍, 지치지 않는 기동력과 날카로운 카운터펀칭, 투지 넘치는 올코트 플레이를 정리했습니다.",
-    aliases: [
-      "링키 히지카타",
-      "히지카타",
-      "Rinky Hijikata",
-      "Hijikata",
-      "히지카타 호주오픈",
-    ],
-    focus: "2023 호주오픈 남자 복식 우승, US오픈 단식 16강 돌풍, 초고속 코트 커버리지, 노스캐롤라이나 대학 출신",
+      "호주의 린키 히지카타 프로필. ATP 투어 복식 결승 5회(2023 호주오픈·도쿄 타이틀, 2023 델레이비치·2024 댈러스·2025 윔블던 결승), 2023 US오픈 단식 4회전, 2026 파리 마스터스 8강과 최고 순위를 ATP·롤랑가로스 공식 자료로 정리했습니다.",
+    aliases: ["린키 히지카타","링키 히지카타","히지카타","Rinky Hijikata","Hijikata"],
+    focus: "ATP 투어 복식 결승 5회(타이틀 2: 2023 호주오픈·도쿄 / 결승 진출 3: 2023 델레이비치·2024 댈러스·2025 윔블던), 2023 US오픈 단식 4회전, 2026 파리 8강",
   },
   "pavel-kotov": {
     title: "파벨 코토프 프로필 | 러시아·2023 스톡홀름 결승·커리어 최고 50위",
@@ -1062,7 +1051,7 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     title: "타로 다니엘 프로필 | 2018 이스탄불 우승·2024 오클랜드 결승·커리어 최고 58위",
     description:
       "일본 선수 타로 다니엘(Taro Daniel)의 공식 기록 정리. 2018 이스탄불 ATP 투어 우승, 2018 인디언웰스 조코비치 승리, 2022 호주오픈 3회전, 2024 오클랜드 결승, 커리어 최고 58위를 출처와 함께 담았습니다.",
-    aliases: ["타로 다니엘","다니엘 타로","Taro Daniel","ダニエル太郎","다니엘 타로 테니스"],
+    aliases: ["타로 다니엘","다니엘 타로","Taro Daniel","다니엘 타로 테니스"],
     focus: "2018 이스탄불 우승, 2018 인디언웰스 조코비치 승리, 2024 오클랜드 결승, 커리어 최고 58위",
   },
   "shang-juncheng": {
@@ -1090,18 +1079,12 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
       "2024 호주오픈 부블리크 승리, 커리어 최고 68위, 챌린저 6회 우승, 그랜드슬램 기록",
   },
   "roberto-carballes-baena": {
-    title: "로베르토 카르바예스 바에나 프로필 | ATP 투어 2회 우승·스페인 흙신 수비의 정석",
+    title: "로베르토 카르바예스 바에나 프로필 | ATP 단식 2회·복식 1회 우승·최고 49위",
     description:
-      "스페인 클레이코트 스페셜리스트 로베르토 카르바예스 바에나(Roberto Carballes Baena) 프로필. 키토 및 마라케시 ATP 투어 2회 우승 경력, 지치지 않는 기동력과 상대를 지치게 만드는 끈질긴 베이스라인 방어 전술을 확인하세요.",
-    aliases: [
-      "로베르토 카르바예스 바에나",
-      "카르바예스 바에나",
-      "Roberto Carballes Baena",
-      "Carballes Baena",
-      "바에나",
-    ],
+      "스페인의 로베르토 카르바예스 바에나(Roberto Carballes Baena) 프로필. 2018 키토·2023 마라케시 단식 타이틀, 2024 마라케시 결승, 2020 산티아고 복식 타이틀, 최고 49위(2023년 4월), 그랜드슬램 단식·복식 최고 성적과 2011 롤랑가로스 주니어 복식 우승을 ATP·롤랑가로스 공식 자료로 정리했습니다.",
+    aliases: ["로베르토 카르바예스 바에나","카르바예스 바에나","카르바예스","Roberto Carballes Baena","Carballes Baena"],
     focus:
-      "ATP 투어 2회 우승(키토·마라케시), 스페인 정통 클레이코트 스페셜리스트, 무결점 베이스라인 방어력",
+      "ATP 투어 결승 전체(단식 우승 2·결승 1, 복식 우승 1), 최고 단식 49위·복식 127위, 그랜드슬램 단식·복식 최고 성적, 주니어 세계 8위와 2011 롤랑가로스 주니어 복식 우승",
   },
   "alexander-shevchenko": {
     title: "알렉산더 셰브첸코(Aleksandr Shevchenko) 프로필 | 카자흐스탄·2023 메스 결승·최고 45위",
@@ -1527,7 +1510,7 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     title: "우치지마 모유카 프로필 | 커리어 최고 47위·2026 WTA 125 2회 우승",
     description:
       "우치지마 모유카(Moyuka Uchijima) WTA 프로필. 일본 오른손잡이, 커리어 최고 47위, 2026 안탈리아·생말로 WTA 125 우승, 4대 메이저 최고 성적을 WTA 공식 자료로 정리했습니다.",
-    aliases: ["우치지마 모유카","모유카 우치지마","우치지마","Moyuka Uchijima","内島萌夏"],
+    aliases: ["우치지마 모유카","모유카 우치지마","우치지마","Moyuka Uchijima"],
     focus:
       "커리어 최고 순위, 4대 메이저 최고 성적, 2026 WTA 125 우승과 시즌 결과",
   },
@@ -1599,7 +1582,7 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     title: "왕시위 프로필 | 2018 US오픈 주니어 우승·2023 광저우 우승·2026 롤랑가로스 16강",
     description:
       "왕시위(Wang Xiyu) WTA 프로필. 2001년생 중국 왼손잡이, 2018 US오픈 주니어 우승, 2023 광저우 투어 우승, 커리어 최고 49위, 2026 롤랑가로스 16강을 WTA 공식 자료로 정리했습니다.",
-    aliases: ["왕시위","왕 시위","Wang Xiyu","Xiyu Wang","王曦雨"],
+    aliases: ["왕시위","왕 시위","Wang Xiyu","Xiyu Wang"],
     focus:
       "2018 US오픈 주니어 우승, 2023 광저우 WTA 투어 우승, 2026 롤랑가로스 16강",
   },
@@ -1764,13 +1747,13 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
   "juncheng-shang": {
     title: "상쥔청 프로필 | 2024 청두 ATP 첫 타이틀·커리어 최고 47위",
     description: "상쥔청(Juncheng Shang) ATP 프로필. 2024 청두 첫 ATP 투어 타이틀, 커리어 최고 47위(2024년 10월), 4대 그랜드슬램 최고 성적과 2026년 기록을 ATP·롤랑가로스 공식 자료로 정리했습니다.",
-    aliases: ["상쥔청","상 쥔청","샹쥔청","Juncheng Shang","Shang Juncheng","尚俊程"],
+    aliases: ["상쥔청","상 쥔청","샹쥔청","Juncheng Shang","Shang Juncheng"],
     focus: "2024 청두 첫 ATP 투어 타이틀, 2024 호주오픈·US오픈 3회전, 커리어 최고 47위와 2026년 그랜드슬램 기록",
   },
   "yunchaokete-bu": {
     title: "부윈차오커터 프로필 | 2024 베이징 4강·챌린저 5회 우승",
     description: "부윈차오커터(Yunchaokete Bu) ATP 프로필. 2024 항저우·베이징 4강, 커리어 최고 64위(2025년 4월), 챌린저 5회 우승과 그랜드슬램별 최고 성적을 ATP·롤랑가로스 공식 자료로 정리했습니다.",
-    aliases: ["부윈차오커터","부 윈차오커터","부윈차오커트","Yunchaokete Bu","Buyunchaokete","Bu Yunchaokete","布云朝克特"],
+    aliases: ["부윈차오커터","부 윈차오커터","부윈차오커트","Yunchaokete Bu","Buyunchaokete","Bu Yunchaokete"],
     focus: "2024 항저우·베이징 ATP 투어 4강, 2023 서울 챌린저 우승, 커리어 최고 64위와 그랜드슬램별 최고 성적",
   },
   "alexander-blockx": {
@@ -1788,7 +1771,7 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
   "tseng-chun-hsin": {
     title: "쩡춘신(Tseng Chun-hsin) 프로필 | 2018 주니어 롤랑가로스·윔블던 우승, 커리어 최고 83위",
     description: "대만의 쩡춘신. 2018년 롤랑가로스·윔블던 주니어 단식 우승과 주니어 1위, 2022년 8월 커리어 최고 83위, 4대 그랜드슬램 본선 기록을 공식 자료로 정리했습니다.",
-    aliases: ["쩡춘신","청춘신","Tseng Chun-hsin","Chun-Hsin Tseng","曾俊欣"],
+    aliases: ["쩡춘신","청춘신","Tseng Chun-hsin","Chun-Hsin Tseng"],
     focus: "2018 주니어 그랜드슬램 2관왕과 성인 무대 그랜드슬램·챌린저·투어 기록",
   },
   "terence-atmane": {
@@ -1880,6 +1863,12 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
     description: "권순우 ATP 프로필. 2021 아스타나·2023 애들레이드 ATP 투어 타이틀, 최고 52위, 그랜드슬램 대회별 최고 성적, 2026년 군 복무 중 챌린저 3회 우승을 ATP·롤랑가로스 공식 자료로 정리했습니다.",
     aliases: ["권순우","Soonwoo Kwon","Soon-woo Kwon","Kwon Soon-woo","권순우 테니스"],
     focus: "2021 아스타나·2023 애들레이드 ATP 투어 타이틀, 최고 52위, 그랜드슬램별 최고 성적과 2026년 챌린저 기록",
+  },
+  "yibing-wu": {
+    title: "우이빙 프로필 | 2023 댈러스 ATP 타이틀·US오픈 3회전·부상 복귀",
+    description: "중국 선수 우이빙(Wu Yibing) 프로필. 2017 US오픈 주니어 우승, 부상 공백 뒤 복귀, 2023 댈러스 첫 ATP 투어 타이틀, 커리어 최고 54위, 2026년 US오픈 3회전을 ATP·롤랑가로스 공식 자료로 정리했습니다.",
+    aliases: ["우이빙","우 이빙","Wu Yibing","Yibing Wu"],
+    focus: "2023 댈러스 ATP 투어 타이틀, 2019~2022년 부상 공백과 복귀, 그랜드슬램 단식 최고 성적과 날짜를 밝힌 2026년 기록",
   },
   "madison-keys": {
     title: "매디슨 키스 프로필 | 2025 호주오픈 우승·2017 US오픈 준우승·투어 11회 우승",
@@ -1994,19 +1983,12 @@ const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
       "스페인 ATP 선수, 2022 산티아고 ATP 우승, 2021 키츠뷔엘·2024 에스토릴 결승, 커리어 최고 36위",
   },
   "zizou-bergs": {
-    title: "지주 베르그스 프로필 | 벨기에 열정 테니스·활발한 풋워크와 네트 압박·챌린저 챔피언",
+    title: "지주 베르그스 프로필 | 2026 이스트본 첫 ATP 타이틀·최고 33위·상하이 알카라스전 승리",
     description:
-      "벨기에 테니스의 에너자이저 지주 베르그스(Zizou Bergs) 프로필. 지치지 않는 활발한 풋워크와 적극적인 네트 대시, 경기 흐름을 뒤집는 폭발적인 파이팅과 요넥스 라켓 장비 스펙을 확인하세요.",
-    aliases: [
-      "지주 베르그스",
-      "베르그스",
-      "지주 베르흐스",
-      "Zizou Bergs",
-      "Bergs",
-      "지주 베르그스 테니스",
-    ],
+      "벨기에 선수 지주 베르그스(Zizou Bergs) 프로필. 2025 오클랜드·스헤르토헨보스 결승, 2026 이스트본 첫 ATP 투어 타이틀, 2026 상하이 알카라스전 승리, 그랜드슬램 단식·복식 대회별 최고 성적을 ATP·롤랑가로스 공식 자료로 정리했습니다.",
+    aliases: ["지주 베르그스","지주 베르흐스","베르그스","베르흐스","Zizou Bergs","Bergs"],
     focus:
-      "벨기에 데이비스컵 국가대표, ATP 챌린저 다수 우승, 높은 에너지 레벨과 적극적인 네트 압박 플레이",
+      "ATP 투어 결승 세 번(2025 두 번 결승 진출, 2026 이스트본 타이틀), 그랜드슬램 단식·복식 대회별 최고 성적, 날짜를 밝힌 2026년 기록",
   },
   "thiago-seyboth-wild": {
     title: "치아구 세이보치 빌드 프로필 | 2020 산티아고 우승·2023 롤랑가로스 메드베데프 승리",

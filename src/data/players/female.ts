@@ -3658,77 +3658,12 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     nameEn: "Yibing Wu",
     country: "중국",
     countryFlag: "🇨🇳",
-    image: "/images/players/yibing-wu.svg",
+    image: "/images/players/placeholder-tennis-player.svg",
     gender: "male",
     plays: "Right-handed",
     backhand: "Two-handed",
-    longBio: "중국 남자 테니스의 개척자",
-    detailedProfile: {
-      oneLineSummary: "중국 남자 테니스의 개척자",
-      whyNotable: `<p>Yibing Wu(우이빙) 선수는 중국 출신의 프로 테니스 선수로, 빠른 풋워크와 정확한 리턴이 특징입니다.</p>
-        <div class="highlight-box">
-          <div class="highlight-box-title">🎾 주목 포인트</div>
-          <p>중국 남자 테니스의 개척자. ATP 투어에서 꾸준한 성장세를 보이며 팬들의 기대를 모으고 있습니다.</p>
-        </div>`,
-      playStyle: `<p>우이빙 선수의 플레이 스타일은 빠른 풋워크와 정확한 리턴입니다. 안정적인 오른손 스트로크를 기반으로 경기를 운영합니다. 투핸드 백핸드로 안정적인 수비와 공격을 병행합니다.</p>
-        <p><strong>시그니처 기술:</strong></p>
-        <ul>
-          <li><strong>스트로크:</strong> 빠른 풋워크와 정확한 리턴</li>
-          <li><strong>서브:</strong> 경기 흐름을 주도하는 서비스 게임</li>
-          <li><strong>전술:</strong> 상황에 맞는 유연한 경기 운영</li>
-        </ul>`,
-      hexagonStats: [
-        {
-          name: "서브력",
-          score: 6,
-          description: "서비스 게임의 안정성과 파괴력",
-        },
-        { name: "리턴력", score: 7, description: "상대 서브에 대한 대응 능력" },
-        {
-          name: "스트로크",
-          score: 6,
-          description: "베이스라인에서의 스트로크 능력",
-        },
-        {
-          name: "네트플레이",
-          score: 4,
-          description: "네트 앞에서의 터치와 판단력",
-        },
-        { name: "체력/멘탈", score: 8, description: "체력과 정신력의 조화" },
-        {
-          name: "경기운영",
-          score: 8,
-          description: "전술적 판단과 경기 흐름 제어",
-        },
-      ],
-      growthStory: `<p>우이빙(Yibing Wu) 선수는 중국에서 태어나 어린 시절부터 테니스에 재능을 보였습니다. 주니어 시절부터 국제 대회에서 두각을 나타내며 프로 전향 후에도 꾸준한 성장세를 이어가고 있습니다.</p>
-        <p>ATP 투어에서 경험을 쌓으며 자신만의 플레이 스타일을 확립해 나가고 있으며, 앞으로의 성장이 기대되는 선수입니다.</p>`,
-      signatureMatch: {
-        title: "Yibing Wu의 커리어 베스트 매치",
-        date: "2025",
-        description:
-          "투어 대회에서 상위 랭커를 꺾으며 잠재력을 증명한 경기. 빠른 풋워크와 정확한 리턴을 유감없이 발휘하며 승리를 거머쥐었습니다.",
-      },
-      fanAppeal: `<div class="highlight-box">
-        <div class="highlight-box-title">💫 팬 어필 포인트</div>
-        <p>우이빙 선수는 코트 위에서의 빠른 풋워크와 정확한 리턴뿐만 아니라, 코트 밖에서의 겸손하고 성실한 모습으로 팬들의 사랑을 받고 있습니다.</p>
-      </div>`,
-      recentForm: `<p>우이빙 선수는 최근 시즌에서 꾸준한 경기력을 보여주고 있습니다. ATP 투어 대회에서 안정적인 성적을 거두며 랭킹 상승을 노리고 있습니다. 특히 빠른 풋워크와 정확한 리턴이 더욱 발전하면서 향후 더 큰 무대에서의 활약이 기대됩니다.</p>`,
-      faq: [
-        {
-          question: "우이빙의 국적은?",
-          answer: "중국 출신의 프로 테니스 선수입니다.",
-        },
-        {
-          question: "우이빙의 플레이 스타일은?",
-          answer: "빠른 풋워크와 정확한 리턴이 특징인 ATP 투어 선수입니다.",
-        },
-        {
-          question: "우이빙의 주손은?",
-          answer: "오른손잡이이며, 투핸드 백핸드를 사용합니다.",
-        },
-      ],
-    },
+    longBio: "중국 항저우 출신의 오른손잡이 ATP 선수입니다. 2017년 US오픈 주니어 단식·복식에서 우승했고, 2019년 3월부터 2022년 1월까지 부상으로 쉰 뒤 복귀했습니다. 2023년 2월 댈러스에서 첫 ATP 투어 단식 타이틀을 땄고, 커리어 최고 순위는 2023년 5월의 54위입니다(ATP 공식 바이오).",
+    detailedProfile: {"oneLineSummary":"2023년 댈러스에서 중국 남자 선수 첫 ATP 투어 단식 타이틀을 딴 우이빙, 커리어 최고 54위(2023년 5월).","whyNotable":"<p>우이빙(Wu Yibing, ATP 표기 Yibing Wu)은 중국 항저우 출신의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/38355-y.wu\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.82m, 오른손잡이로 적고 있고 백핸드 형태는 적지 않습니다.</p><ul><li>2017년 US오픈 남자 주니어 단식과 복식(쉬 Hsu와 함께)에서 우승해 주니어 세계 1위에 올랐습니다(<a href=\"https://www.atptour.com/en/players/yibing-wu/wb32/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>).</li><li>2022년 US오픈에서 예선을 거쳐 3회전에 올랐고, ATP 바이오는 그를 이 대회 3회전에 오른 첫 중국 남자 선수로 적었습니다.</li><li>2023년 2월 댈러스에서 존 이스너(John Isner)를 6-7(4), 7-6(3), 7-6(12)로 이기고 첫 ATP 투어 단식 타이틀을 땄습니다. 롤랑가로스 공식 사이트 기사는 그가 매치 포인트 4개를 막았고, 중국의 첫 ATP 투어 챔피언이 됐다고 적었습니다(<a href=\"https://www.rolandgarros.com/en-us/article/wta-atp-bencic-abu-dhabi-wu-dallas-sinner-potapova-titles\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 사이트 2023년 2월 14일 기사</a>).</li><li>커리어 최고 순위는 2023년 5월의 54위입니다(ATP 바이오).</li></ul><p>롤랑가로스 공식 선수 페이지는 투어 단식 타이틀을 1개, 복식 타이틀을 0개로 표시합니다.</p>","playStyle":"<p>이 페이지는 우이빙의 기술을 점수로 매기지 않습니다. 공식 자료에서 확인되는 것은 본인 응답과 경기 기록입니다.</p><ul><li><a href=\"https://www.atptour.com/en/players/yibing-wu/wb32/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에서 본인이 꼽은 가장 좋아하는 샷은 백핸드, 좋아하는 코트는 하드코트입니다. 백핸드를 한 손으로 치는지 두 손으로 치는지는 ATP 바이오와 롤랑가로스 공식 페이지에 적혀 있지 않아, 위 프로필 상자의 백핸드 표시는 공식 출처로 확인되지 않은 값입니다.</li><li>2023년 댈러스 결승은 세 세트 모두 타이브레이크로 끝났습니다(롤랑가로스 공식 사이트 기사의 점수 기준).</li></ul><h3>경기를 볼 때 확인할 점(편집부 정리)</h3><ul><li>타이브레이크에서 첫 두 포인트를 누가 가져가는지 기록해 보세요.</li><li>긴 공백 뒤 복귀한 시즌과 그 이후 시즌의 대회 수를 함께 보면 일정 관리의 차이가 보입니다.</li></ul><p>위 항목은 관찰 방법의 제안이며 우이빙의 경기를 분석한 결과가 아닙니다.</p>","growthStory":"<h3>그랜드슬램 단식 본선 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"우이빙 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>우이빙 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 페이지 기록표 기준, 2026년 12월 19일 열람)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 본선 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2026년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2023년, 2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2022년, 2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/38355-y.wu\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 연도별 기록(2022년, 2023년, 2026년). 같은 페이지에서 그랜드슬램 복식 본선 기록은 2023년 롤랑가로스 2회전입니다.</p><h3>부상 공백과 복귀(ATP 바이오 기준)</h3><ul><li>2019년 3월부터 2022년 1월까지 팔꿈치, 허리, 어깨, 손목 부상으로 경기에 나서지 못했습니다.</li><li>2022년 3월 1,869위에서 출발해 그해 챌린저 3개와 ITF 대회 1개(미국 오렌지파크)에서 우승했습니다.</li><li>2023년 5월 커리어 최고 54위, 2025년 항저우 4강.</li></ul><p>2026년 9월 <a href=\"https://www.atptour.com/en/news/wu-us-open-2026-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>에서 본인은 여러 부위의 수술을 겪었고 커리어에서 이미 여러 번 복귀했다고 말했습니다. 부상 내용은 공식 자료에 적힌 범위만 옮겼습니다.</p>","signatureMatch":{"title":"2023 댈러스 결승 vs 존 이스너","date":"2023년 2월(롤랑가로스 공식 사이트 2월 14일 기사)","description":"우이빙이 존 이스너를 6-7(4), 7-6(3), 7-6(12)로 이기고 첫 ATP 투어 단식 타이틀을 딴 경기입니다. 롤랑가로스 공식 사이트 기사는 그가 매치 포인트 4개를 막았고 중국의 첫 ATP 투어 챔피언이 됐다고 적었습니다. 영상을 볼 때는 세 번의 타이브레이크에서 각자 서비스 포인트를 몇 개씩 지켰는지 직접 세어 보세요. 독자가 할 기록이며 이 페이지가 계산한 값이 아닙니다.","sourceUrl":"https://www.rolandgarros.com/en-us/article/wta-atp-bencic-abu-dhabi-wu-dallas-sinner-potapova-titles"},"fanAppeal":"<p>2026년 윔블던 1회전에서 <a href=\"/players/novak-djokovic\">노박 조코비치</a>에게 네 세트 끝에 졌다고 <a href=\"https://www.atptour.com/en/news/wu-us-open-2026-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사(2026년 9월 4일)</a>가 전합니다. 같은 기사에 따르면 2026년 US오픈이 그해 21번째 대회였고, 본인은 한 해 20개가 넘는 대회는 익숙하지 않다고 말했습니다.</p><h3>우이빙 경기 관전 메모표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"우이빙 경기 관전 메모표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 메모표(편집부 제안, 선수 분석 결과가 아님)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">경기 정보</th><td>공식 결과 페이지에서 대회, 라운드, 상대, 점수 확인</td></tr><tr><th scope=\"row\">타이브레이크</th><td>세트별 타이브레이크 점수와 첫 미니 브레이크를 낸 쪽</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>만든 횟수와 살린 횟수</td></tr></tbody></table></div><p>메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 19일. 아래는 2026년 시즌 기록입니다.</strong></p><ul><li>호주오픈: 예선을 거쳐 2회전(<a href=\"https://www.atptour.com/en/news/wu-yibing-sarasota-challenger-2026-title\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2026년 4월 12일</a>).</li><li>아카풀코 ATP 500 8강(같은 ATP 기사).</li><li>2026년 4월 사라소타 챌린저 결승에서 스테판 도스타니치(Stefan Dostanic)를 6-1, 4-6, 6-3으로 이기고 우승. ATP는 그의 7번째 챌린저 타이틀이라고 적었습니다(같은 기사).</li><li>윔블던 1회전, US오픈 3회전. US오픈에서는 애덤 월턴(Adam Walton)과 제임스 덕워스(James Duckworth)를 이겼습니다(<a href=\"https://www.atptour.com/en/news/wu-us-open-2026-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사, 2026년 9월 4일</a>; 라운드는 <a href=\"https://www.rolandgarros.com/en-us/players/38355-y.wu\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>).</li></ul><p>롤랑가로스 공식 선수 페이지는 2026년 12월 19일 열람 시 현재 단식 순위를 107위로 표시합니다(기준일 표기 없음). 순위는 매주 바뀌므로 경기 전에 공식 페이지에서 다시 확인하세요. 확인한 공식 자료에 은퇴나 장기 휴식 발표는 없습니다.</p>","faq":[{"question":"우이빙의 ATP 투어 단식 타이틀은 몇 개인가요?","answer":"롤랑가로스 공식 선수 페이지 기준 1개입니다. 2023년 2월 댈러스 결승에서 존 이스너를 6-7(4), 7-6(3), 7-6(12)로 이겼습니다."},{"question":"그랜드슬램 최고 성적은?","answer":"US오픈 3회전입니다(2022년, 2026년). 호주오픈과 롤랑가로스는 2026년 2회전, 윔블던은 1회전(2023년, 2026년)이 최고 기록입니다."},{"question":"커리어 최고 순위는?","answer":"ATP 공식 바이오 기준 2023년 5월의 54위입니다."},{"question":"오랫동안 경기에 나오지 않은 적이 있나요?","answer":"ATP 공식 바이오에 따르면 2019년 3월부터 2022년 1월까지 팔꿈치, 허리, 어깨, 손목 부상으로 경기에 나서지 못했습니다."}]},
   },
   "luca-van-assche": {
     name: "루카 반 아셰",
