@@ -1,0 +1,83 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-21T04:09:59+09:00",
+  "reviewStage": "risky_batch39_tool_pages_rereview",
+  "scope": "/utility/ntrp-test (re-review after review-U.json FAIL)",
+  "sourceAccess": "Repo (read-only, branch content/risky-batch-39): src/app/utility/ntrp-test/page.tsx, src/app/utility/ntrp-test/layout.tsx; `git diff content/risky-batch-38 -- src/app/utility/ntrp-test` (only page.tsx changed: the first sentence of 'NTRP 뜻과 등급 기준' was replaced and a USTA link added); `git diff --stat content/risky-batch-38` on src/lib/questions.ts, src/lib/ntrp-results.ts, src/lib/ntrp-result-contract.ts shows no change, so review-U's verified scoring-section findings (15 questions, option numbers 1-5 summed to 15-75, 7 bands from LEGACY_SUM_V2_LEVEL_BANDS, questions 13/14/15 = play style/other sport/peer rating) carry over. Web (WebFetch, 1 fetch): usta.com Understanding NTRP Ratings. The USTA NTRP Ratings FAQs page (checked in review-U on 2026-12-21T04:02+09:00) is carried over for the acronym and the rating-issuance facts.",
+  "items": [
+    {
+      "route": "/utility/ntrp-test",
+      "contentHash": "818bd62ca02445261599e82b0f861b888f6539eda20bbb64a62fe1d1d70a01f7",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 veto 해소: 'NTRP 뜻과 등급 기준' 첫 문장이 USTA 공식 페이지 문구('from 1.5 (beginner) through 7.0 (touring pro)', '0.5 increments')와 정확히 일치하도록 '1.5(입문)부터 7.0(투어 프로)까지 0.5 단위'로 고쳐짐",
+        "정식 명칭(National Tennis Rating Program)과 운영 주체(USTA)를 첫 문장에 넣어 'NTRP 뜻'이라는 제목의 검색 의도를 바로 충족함(정식 명칭은 USTA NTRP FAQ 페이지에서 확인된 사실)",
+        "USTA 공식 안내 페이지로 가는 링크가 본문 출처로 추가되었고, 'USTA 안내 기준'이라는 출처 표기도 문장 안에 들어감",
+        "새 링크에 rel=\"noopener noreferrer\"와 스크린리더용 '(새 창에서 열림)' 안내가 붙어 있어 접근성 처리 양호",
+        "변경되지 않은 '점수 계산 방식과 한계' 섹션은 코드(questions.ts 15문항, ntrp-results.ts 구간표)와 여전히 일치하며, 공식 등급이 아니라는 고지가 메타데이터·본문 모두에 일관되게 유지됨"
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "page.tsx 'NTRP 뜻과 등급 기준' 출처 링크",
+          "reason": "링크된 USTA 'Understanding NTRP Ratings' 페이지는 척도·단위는 뒷받침하지만 정식 명칭(National Tennis Rating Program)은 적혀 있지 않음. 정식 명칭과 공식 등급 산출 방식을 담은 USTA NTRP FAQ 페이지는 링크되지 않아 외부 출처가 1개뿐",
+          "fix": "USTA 'NTRP Ratings FAQs' 페이지 링크를 '점수 계산 방식과 한계' 마지막 항목(공식 등급 확인 방법)에 추가"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "page.tsx '점수 계산 방식과 한계' 두 번째 항목",
+          "reason": "구간 이름만 있고 점수 경계(15-24 1.5, 25-34 2.5, 35-44 3.0, 45-54 3.5, 55-64 4.0, 65-70 4.5, 71-75 5.0+)가 없어 사용자가 점수와 구간의 관계를 확인할 수 없음(review-U에서 지적, 미반영)",
+          "fix": "구간별 점수 범위를 목록이나 표로 추가"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "page.tsx 'NTRP 뜻과 등급 기준'",
+          "reason": "공식 등급을 실제로 받는 방법(USTA 셀프레이트, USTA 리그·NTRP 대회 유효 경기 3회 이상으로 산출되는 컴퓨터 등급, 매년 12월 초 공개)에 대한 설명이 여전히 없음(review-U에서 지적, 미반영)",
+          "fix": "USTA FAQ 기준으로 공식 등급이 정해지는 방식을 1~2문장으로 보강"
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-understanding-ntrp",
+          "url": "https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html",
+          "official": true,
+          "checkedAt": "2026-12-21T00:11:00+09:00",
+          "claims": [
+            "NTRP 척도는 1.5(beginner)부터 7.0(touring pro)까지",
+            "0.5 단위로 나뉨",
+            "USTA 성인 부문 경기로 산출되는 'USTA NTRP Rating' — USTA가 운영",
+            "이 페이지에는 약어의 정식 명칭이 적혀 있지 않음"
+          ]
+        },
+        {
+          "id": "usta-ntrp-faqs",
+          "url": "https://www.usta.com/en/home/play/adult-tennis/programs/national/usta-ntrp-ratings-faqs.print.html",
+          "official": true,
+          "checkedAt": "2026-12-21T04:02:00+09:00",
+          "claims": [
+            "NTRP = National Tennis Rating Program (review-U에서 확인한 내용 이월)",
+            "척도 1.5~7.0, 0.5 단위",
+            "컴퓨터 등급은 USTA 리그·NTRP 대회 유효 경기 3회 이상 필요, 매년 12월 초 공개"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-21T04:09:59+09:00",
+  "postReviewEdits": []
+}

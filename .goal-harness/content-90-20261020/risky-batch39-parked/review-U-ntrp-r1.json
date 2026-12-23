@@ -1,0 +1,215 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-21T04:08:00+09:00",
+  "reviewStage": "risky_batch39_tool_pages",
+  "scope": "/utility/ntrp-test, /utility/tournament-schedule",
+  "sourceAccess": "Repo (read-only, branch content/risky-batch-39): src/app/utility/ntrp-test/{page,layout}.tsx, test/page.tsx, result/page.tsx, src/lib/questions.ts, src/lib/ntrp-results.ts (LEGACY_SUM_V2_LEVEL_BANDS), src/lib/ntrp-result-contract.ts; src/app/utility/tournament-schedule/{page,layout,TournamentScheduleClient}.tsx; existence of src/app/utility/training-planner/page.tsx and src/app/utility/tournament-budget-calculator/page.tsx. Web (WebFetch): usta.com understanding-ntrp-ratings, usta.com usta-ntrp-ratings-faqs (print), usta.com 2025 general-experience-player-guidelines PDF, join.kortennis.or.kr sportsForAllRellyInfo.do?_code=10079, kato.kr/openList, kato.kr/openGame/0331, kata-tennis.com/tournaments. 1 web search.",
+  "items": [
+    {
+      "route": "/utility/ntrp-test",
+      "contentHash": "PENDING_HASH",
+      "scores": {
+        "facts": 20,
+        "sources": 12,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 89,
+      "verdict": "FAIL",
+      "vetoes": [
+        "facts: 'NTRP는 테니스 실력을 1.0부터 7.0까지 나누는 등급 기준입니다' — USTA 공식 페이지 두 곳(Understanding NTRP Ratings, NTRP Ratings FAQs)은 척도를 '1.5 (beginner) through 7.0 (touring pro)'로 명시. 현재 공식 출처와 충돌하는 사실 진술"
+      ],
+      "strengths": [
+        "'점수 계산 방식과 한계' 섹션이 실제 코드와 정확히 일치: 15문항, 선택지 번호 1~5 합산, 15~75점(ntrp-result-contract 검증 범위), 1.5/2.5/3.0/3.5/4.0/4.5/5.0+ 7개 구간(LEGACY_SUM_V2_LEVEL_BANDS), 13번=캐릭터(플레이 성향)·14번=다른 운동·15번=주변 평가 문항 번호까지 일치",
+        "메타데이터·본문·테스트 페이지·결과 페이지 모두에서 '공식 NTRP 등급이 아님'을 일관되게 고지하고, 기술과 무관한 문항이 같은 비중으로 합산된다는 한계를 솔직하게 밝힘",
+        "답변을 서버로 보내지 않고 브라우저에만 저장한다는 개인정보 안내가 테스트 화면에 있음",
+        "테스트 시작 버튼에 aria-describedby로 비공식 안내문을 연결하는 등 접근성 처리 양호"
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 5,
+          "location": "page.tsx 'NTRP 뜻과 등급 기준' 섹션 첫 문장",
+          "reason": "NTRP 범위를 1.0~7.0으로 서술했으나 USTA 공식 안내(Understanding NTRP Ratings, NTRP FAQs)는 1.5(입문)~7.0(투어 프로), 0.5 단위로 명시. 과거 가이드라인에 1.0이 있었을 수는 있으나 현재 공식 출처로 뒷받침되지 않음",
+          "fix": "'NTRP(National Tennis Rating Program)는 USTA가 운영하는 등급 체계로, USTA 안내 기준 1.5(입문)부터 7.0(투어 프로)까지 0.5 단위로 나뉩니다'로 고치고 USTA 출처 링크를 붙일 것"
+        },
+        {
+          "dimension": "sources",
+          "points": 2,
+          "location": "page.tsx '점수 계산 방식과 한계' 마지막 항목",
+          "reason": "'공식 NTRP 등급은 USTA 등 공인 기관의 평가나 대회 기록으로 확인'이라고 하면서 USTA 공식 페이지로 가는 링크가 없음",
+          "fix": "USTA 'Understanding NTRP Ratings' 또는 'NTRP Ratings FAQs' 공식 페이지 링크를 본문에 추가"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "page.tsx 'NTRP 뜻과 등급 기준' 섹션",
+          "reason": "척도 정의를 출처 표시 없이 단정적으로 서술",
+          "fix": "척도 문장에 'USTA 안내 기준' 같은 출처 표기를 넣을 것"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "page.tsx '점수 계산 방식과 한계'",
+          "reason": "구간 이름만 있고 점수 경계(코드상 ≤24 1.5, ≤34 2.5, ≤44 3.0, ≤54 3.5, ≤64 4.0, ≤70 4.5, 그 이상 5.0+)가 없어 사용자가 점수와 구간의 관계를 확인할 수 없음",
+          "fix": "구간별 점수 범위(15–24, 25–34, 35–44, 45–54, 55–64, 65–70, 71–75)를 표나 목록으로 추가"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "page.tsx 'NTRP 뜻과 등급 기준'",
+          "reason": "공식 등급을 실제로 받는 방법(USTA 셀프레이트 설문, 리그·NTRP 대회 3경기 이상으로 산출되는 컴퓨터 등급, 연말 등급 공개)에 대한 설명이 없음",
+          "fix": "USTA FAQ 기준으로 공식 등급이 정해지는 방식을 1~2문장으로 보강"
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "page.tsx h2 'NTRP 뜻과 등급 기준'",
+          "reason": "제목은 'NTRP 뜻'인데 본문에 NTRP의 정식 명칭(National Tennis Rating Program)과 운영 주체가 없음",
+          "fix": "정식 명칭과 USTA 운영 사실을 첫 문장에 넣을 것"
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-understanding-ntrp",
+          "url": "https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html",
+          "official": true,
+          "checkedAt": "2026-12-21T04:00:00+09:00",
+          "claims": [
+            "NTRP 척도는 1.5(beginner)~7.0(touring pro)",
+            "등급은 USTA 성인 리그 경기 결과로 산출, 일부 지역은 USTA 공인 대회 결과 포함",
+            "셀프레이트 경로 안내"
+          ]
+        },
+        {
+          "id": "usta-ntrp-faqs",
+          "url": "https://www.usta.com/en/home/play/adult-tennis/programs/national/usta-ntrp-ratings-faqs.print.html",
+          "official": true,
+          "checkedAt": "2026-12-21T04:02:00+09:00",
+          "claims": [
+            "NTRP = National Tennis Rating Program, 1978년 개발",
+            "척도 1.5~7.0, 0.5 단위",
+            "셀프레이트는 2년 또는 컴퓨터 등급 산출 시까지 유효",
+            "컴퓨터 등급은 USTA 리그·NTRP 대회 유효 경기 3회 이상 필요, 매년 12월 초 공개"
+          ]
+        },
+        {
+          "id": "usta-general-experience-2025",
+          "url": "https://www.usta.com/content/dam/usta/2025-pdfs/general-experience-player-guidelines-3-5-25-.pdf",
+          "official": true,
+          "checkedAt": "2026-12-21T04:04:00+09:00",
+          "claims": [
+            "경력 기반 가이드라인 표는 2.5~7.0만 다룸(1.0 수준 기술 없음)"
+          ]
+        }
+      ],
+      "requiredFixes": [
+        "NTRP 범위 문장을 USTA 공식 안내에 맞게 '1.5(입문)~7.0(투어 프로), 0.5 단위'로 수정하고 정식 명칭(National Tennis Rating Program)과 USTA 운영 사실을 함께 표기",
+        "USTA 공식 NTRP 안내 페이지 링크를 본문에 추가(sources 하한 14 충족 목적)"
+      ]
+    },
+    {
+      "route": "/utility/tournament-schedule",
+      "contentHash": "PENDING_HASH",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "세 링크 모두 주최 단체의 자체 공식 페이지임을 확인: join.kortennis.or.kr(저작권 대한테니스협회, kta@kortennis.or.kr), kato.kr/openList('KATO에서 개최하는 대회 일정 및 대회정보'), kata-tennis.com/tournaments(KATA 월별 공식 대회 일정)",
+        "KATA 공식 페이지가 직접 '참가신청, 대진표 확인, 경기 결과 관리는 공식 운영 파트너인 베이스라인 테니스대회 앱에서 진행'이라고 밝혀 메모의 베이스라인 앱 주장이 뒷받침됨",
+        "KATO 대회 상세(openGame)에 부문별 접수 인원(예: 59/128)·접수마감 표시와 선수변경·환불 마감, 일정 안내가 있어 '부문별 접수 상태와 변경 공지' 메모와 대체로 부합",
+        "이 사이트에서 신청을 받지 않는다는 점, 부문마다 장소·마감이 다를 수 있으니 변경·취소 공지를 확인하라는 한계를 분명히 고지",
+        "내부 링크 /utility/training-planner, /utility/tournament-budget-calculator 모두 src/app에 page.tsx가 존재"
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "TournamentScheduleClient.tsx organizers[KTA]",
+          "reason": "'KTA 공식 일정' 링크가 일정 목록이 아니라 특정 생활체육 대회(_code=10079)의 신청·요강 페이지로 연결됨. 요강·부서별 출전 규정은 있으나 일정 목록 자체는 이 페이지에 없음(메뉴 링크로만 존재)",
+          "fix": "KTA '생활체육 대회일정' 목록 페이지로 링크를 교체하거나, 링크 라벨·메모를 '생활체육 대회 신청·요강'에 맞게 수정"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "TournamentScheduleClient.tsx organizers[KTA].href",
+          "reason": "대회 코드가 박힌 딥링크라 대회가 끝나면 링크 내용이 낡거나 무효가 될 위험",
+          "fix": "대회별 코드가 없는 상시 목록 URL로 교체"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "TournamentScheduleClient.tsx 첫 섹션",
+          "reason": "세 단체가 각각 어떤 대회를 운영하는지(KTA 생활체육 대회, KATO·KATA 동호인 대회)와 어느 곳을 먼저 볼지에 대한 안내가 없음",
+          "fix": "단체별로 어떤 성격의 대회를 다루는지 한 줄씩 추가"
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "페이지 전체",
+          "reason": "참가 부문(예: 개나리부·국화부·신인부 등)과 자격이 단체마다 다르다는 핵심 맥락이 빠져 있고, 메타데이터가 약속한 '참가 부문, 자격, 접수 방법'에 대한 최소한의 설명이 링크에만 의존함",
+          "fix": "부서 명칭이 단체마다 다르고 출전 규정이 개정될 수 있다는 점을 1~2문장으로 보강(구체 규정은 각 공식 페이지 확인 안내 유지)"
+        }
+      ],
+      "sources": [
+        {
+          "id": "kta-sportsforall",
+          "url": "https://join.kortennis.or.kr/sportsForAll/sportsForAllRellyInfo.do?_code=10079",
+          "official": true,
+          "checkedAt": "2026-12-21T03:58:00+09:00",
+          "claims": [
+            "대한테니스협회 운영(저작권 표기·KTA 이메일)",
+            "'생활체육 대회[신청]' 페이지, 상태 '접수중'",
+            "대회요강·부서(신청) 탭과 부서별 출전 규정(2023년 5월 15일 개정) 수록",
+            "대회일정은 별도 메뉴 링크로 존재, 이 페이지 표에는 일정 없음"
+          ]
+        },
+        {
+          "id": "kato-openlist",
+          "url": "https://kato.kr/openList",
+          "official": true,
+          "checkedAt": "2026-12-21T03:58:00+09:00",
+          "claims": [
+            "KATO 개최 대회 일정 및 대회정보 목록",
+            "대회별 접수 상태(종료/대회접수중)와 부문 목록 표시",
+            "대회공지사항은 별도 섹션(kato.kr/tourNotices)"
+          ]
+        },
+        {
+          "id": "kato-opengame-0331",
+          "url": "https://kato.kr/openGame/0331",
+          "official": true,
+          "checkedAt": "2026-12-21T04:05:00+09:00",
+          "claims": [
+            "대회 상세에 부문별 접수 인원(예: 마스터스부 59/128)과 접수마감 표시",
+            "선수변경 및 환불 마감, 일정 안내 수록"
+          ]
+        },
+        {
+          "id": "kata-tournaments",
+          "url": "https://kata-tennis.com/tournaments",
+          "official": true,
+          "checkedAt": "2026-12-21T03:58:00+09:00",
+          "claims": [
+            "KATA 공식 월별 대회 일정과 대회별 상태",
+            "'KATA 공식 대회의 참가신청, 대진표 확인, 경기 결과 관리는 공식 운영 파트너인 베이스라인 테니스대회 앱에서 진행됩니다'",
+            "푸터 'Powered by Baseline'"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ]
+}
