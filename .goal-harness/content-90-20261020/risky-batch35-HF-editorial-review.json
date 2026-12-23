@@ -1,0 +1,124 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-21T03:11:44+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/ugo-humbert (re-review after proposal-HF fix)",
+  "sourceAccess": "Re-read with WebFetch: rolandgarros.com Humbert player page (stored copy 2026-11-27), ATP bio (updated 2026-08-27), ATP news 2025 Marseille final and 2024 Dubai final (stored 2026-11-14). One ATP news search (allowed_domains atptour.com) found no Humbert final after 2026 Eastbourne. Tokyo 2024, Stockholm 2025, Adelaide 2026 and Eastbourne 2026 final articles were not re-opened; their verified findings are carried over from review-C6.json. Repo read: src/data/players/male.ts ugo-humbert entry, src/lib/player-search-seo.ts entry, src/components/players/PlayerArticlePage.tsx, src/app/players/ugo-humbert/page.tsx; internal link /players/alexander-zverev exists.",
+  "items": [
+    {
+      "route": "/players/ugo-humbert",
+      "contentHash": "a037453ec48c93380e4c9a4c9a375341e86acf3939fed424d276b355f44ea14a",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "male.ts의 name이 '위고 욍베르'로 바뀌어 H1·브레드크럼·고정 소제목·본문·SEO 제목의 선수 이름 표기가 하나로 통일됐고, '우고 움베르'·'위고 움베르'는 검색 별칭으로만 남았습니다.",
+        "롤랑가로스 공식 페이지를 다시 열어 확인한 결과(2026년 11월 27일 저장본) 키 1.87m, 왼손잡이, 최고 단식 13위·복식 348위, 현재 38위, 단식 타이틀 7·복식 0, 그랜드슬램 단식·복식 연도별 최고 성적이 페이지와 모두 일치하며, 표 캡션도 같은 저장본 날짜로 정리됐습니다.",
+        "ATP 단식 결승 12회(7승 5패)가 ATP 바이오의 결승 전적 7-5, 2024 두바이 기사(결승 6전 전승), 2026 애들레이드 기사(11번째 결승)와 맞물리고, 이스트본 이후 추가 결승은 ATP 뉴스 검색에서 나오지 않았습니다.",
+        "할레 행이 '대회 중 즈베레프·루블료프에게 승리'로 바뀌어 결승 상대로 오해될 여지가 없어졌고, 도쿄 결승 상대 표기는 사이트의 선수 페이지와 같은 '아서 필스'로 맞췄습니다.",
+        "2025 마르세유(메제도비치 7-6(4) 6-4, 일곱 번째·실내 네 번째 타이틀, 전년 파리 결승 즈베레프 패배)와 2024 두바이(3월 2일 부블리크 6-4 6-3) 기록을 ATP 기사로 다시 확인했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "fanAppeal 첫 문단",
+          "reason": "ATP 바이오는 13연승이 2023년 메스와 2024년 마르세유 타이틀에 걸친 프랑스 실내 하드코트 연승이라고 적는데, 페이지는 '2024년 프랑스 실내 하드코트 13연승 끝에 마르세유에서 우승'이라고 적어 연승 기간을 2024년 한 해로 좁혀 읽히게 합니다.",
+          "fix": "'2023년 메스와 2024년 마르세유 우승을 포함해 프랑스 실내 하드코트에서 13연승을 거뒀다(ATP 바이오)'처럼 기간을 바로잡으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle > 경기 영상을 볼 때 적어 볼 항목",
+          "reason": "관찰 항목이 일반적이고 첫 항목은 독자 자신의 리턴 위치를 적으라는 내용이라 선수 정보와의 연결이 약합니다(이전 리뷰 그대로).",
+          "fix": "공식 자료로 확인된 실내 하드코트 결승 기록과 연결된 관찰 항목으로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory > ATP 투어 단식 결승 표",
+          "reason": "결승 12개 중 2020 오클랜드·안트베르펜, 2021 할레, 2023 메스, 2024 마르세유 결승의 상대·점수·날짜와 2024 파리 결승의 점수·날짜가 비어 있어 표의 깊이가 고르지 않습니다(빠진 사실을 정직하게 비운 것이라 감점에 그침).",
+          "fix": "각 결승의 ATP 결승 기사를 열어 상대·점수·경기일을 채우세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "PlayerArticlePage 소제목 '…은 어떻게 여기까지 왔을까?'",
+          "reason": "공용 컴포넌트가 받침 없는 이름 뒤에도 '은'을 붙여 '위고 욍베르은'이라는 비문이 렌더됩니다. 이 경로 데이터 밖의 사이트 공통 문제라 1점만 감점합니다.",
+          "fix": "컴포넌트에서 이름의 마지막 글자 받침 여부에 따라 은/는을 고르도록 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-humbert",
+          "url": "https://www.rolandgarros.com/en-us/players/36307-u.humbert",
+          "official": true,
+          "checkedAt": "2026-12-20T22:10:00+09:00",
+          "claims": [
+            "메스 출생, 1.87m, 왼손잡이",
+            "최고 단식 13위·복식 348위, 현재 단식 38위",
+            "단식 타이틀 7, 복식 0",
+            "그랜드슬램 단식·복식 연도별 성적 전체(US오픈 복식 기록 없음), WebFetch 저장본 2026-11-27"
+          ]
+        },
+        {
+          "id": "atp-bio-humbert",
+          "url": "https://www.atptour.com/en/players/ugo-humbert/hh26/bio",
+          "official": true,
+          "checkedAt": "2026-12-20T22:11:00+09:00",
+          "claims": [
+            "결승 전적 7-5",
+            "2024년 4월 최고 13위, 2023년 11월 톱20",
+            "2020 오클랜드(21세)·안트베르펜(에번스전 매치 포인트 4개 방어), 2021 할레(6위 즈베레프·7위 루블료프 승), 2023 메스, 2024 두바이·마르세유",
+            "프랑스 실내 하드코트 13연승(메스 2023·마르세유 2024 포함)",
+            "2024 파리 첫 M1000 결승; 바이오 갱신일 2026-08-27"
+          ]
+        },
+        {
+          "id": "atp-marseille25",
+          "url": "https://www.atptour.com/en/news/humbert-medjedovic-marseille-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-20T22:12:00+09:00",
+          "claims": [
+            "2025년 2월 16일 메제도비치에게 7-6(4), 6-4 승리",
+            "일곱 번째 투어 타이틀, 실내 네 번째",
+            "전년 파리 M1000 결승에서 즈베레프에게 패배"
+          ]
+        },
+        {
+          "id": "atp-dubai24",
+          "url": "https://www.atptour.com/en/news/bublik-humbert-dubai-2024-final-saturday",
+          "official": true,
+          "checkedAt": "2026-12-20T22:12:00+09:00",
+          "claims": [
+            "2024년 3월 2일(토) 부블리크에게 6-4, 6-3 승리",
+            "투어 결승 6전 전승"
+          ]
+        },
+        {
+          "id": "atp-news-search",
+          "url": "https://www.atptour.com/en/news/bergs-humbert-eastbourne-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-20T22:13:00+09:00",
+          "claims": [
+            "2026년 6월 28일 이스트본 결승 베르흐스 3-6, 6-1, 6-4 승리(이전 리뷰 확인분 승계)",
+            "ATP 뉴스 검색(atptour.com 한정)에서 이스트본 이후 욍베르 결승 없음"
+          ]
+        }
+      ],
+      "carriedOverFromReviewC6": "2024 도쿄(10월 1일 피스 5-7 7-6(6) 6-3), 2025 스톡홀름(10월 19일 루드 6-2 6-3), 2026 애들레이드(1월 17일 마하치 6-4 6-7(2) 6-2, 11번째 결승) 기사 확인 결과는 review-C6.json에서 승계했습니다.",
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-21T03:11:44+09:00",
+  "postReviewEdits": []
+}

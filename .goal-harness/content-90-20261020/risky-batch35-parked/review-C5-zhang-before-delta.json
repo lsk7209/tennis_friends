@@ -1,0 +1,104 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-20T13:05:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/jack-draper, /players/ben-shelton, /players/zhizhen-zhang (static pages, src/app/players/<slug>/page.tsx -> PlayerArticlePage, male.ts entries; branch content/risky-batch-35)",
+ "sourceAccess": "WebFetch로 직접 다시 연 자료: 롤랑가로스 선수 페이지 3개(드레이퍼·장즈전은 최신, 쉘튼은 2026-10-12 저장본), ATP 바이오 3개(드레이퍼 2026-06-28, 쉘튼 2026-11-15, 장즈전 2026-05-22 갱신본), 드레이퍼 ATP 기사(소피아 준결승·결승, 도하, 인디언웰스, 마드리드, 바르셀로나 2026 기권, 2026년 9월 시즌 종료 발표), 쉘튼 ATP 기사(댈러스·뮌헨·슈투트가르트·몬트리올 2026 결승, US오픈 2026 결과, 파리 2026 결승, 니토 2026 준결승, 휴스턴 2026 복식 결승, 니토 2026 진출), 장즈전 ATP 기사(항저우 2024 결승, 마르세유 2024 복식 리포트, 2025 상하이 특집, 상하이 2026 미디어 노트 PDF). ATP 뉴스 검색으로 드레이퍼 2025년 하반기(퀸스 4강 패배, US오픈 후 2025 시즌 종료 기사 제목 확인)와 쉘튼 2026 추가 결승 여부를 확인. 직접 열지 못한 것: 드레이퍼 애들레이드·슈투트가르트·빈 결승 기사, 쉘튼 2023~2025 결승 기사(도쿄·휴스턴·바젤·뮌헨 2025·토론토), 워싱턴 2023 복식 결승, 2025 니토 기사 — 해당 내용은 내 시간 안에 재확인 못 해 감점에 반영. ATP titles-and-finals 페이지는 빈 템플릿이라 대조 불가.",
+ "items": [
+  {
+   "route": "/players/jack-draper",
+   "contentHash": "PENDING_HASH",
+   "scores": {"facts":25,"sources":15,"usefulness":19,"depth":14,"language":10,"intent":10,"accessibility":5},
+   "total": 98,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "단식 결승 7번(3승 4패)의 날짜·상대·점수가 직접 연 ATP 기사(소피아, 도하, 인디언웰스, 마드리드)와 모두 일치하고, 소피아가 첫 투어 결승이라는 ATP 문구도 확인됩니다.",
+    "그랜드슬램 단식·복식 표가 롤랑가로스 공식 페이지의 연도별 표(2021~2025, 복식 2019 윔블던 1회전)와 정확히 맞습니다.",
+    "2026년 바르셀로나 기권(4월 13일, 에체베리, 3세트 1-4)과 9월 15일 시즌 종료 발표(팔 부상, 8개 대회 8승 7패, 그랜드슬램 전부 불참, 인디언웰스 8강·이스트본 4강)가 ATP 기사와 일치하며 의학적 추측이 없습니다.",
+    "ATP 바이오 내용(2025년 6월 4위, 나달과 함께 이번 세기 톱5 왼손잡이, 주니어 윔블던 결승·주니어 7위, 2021 퀸스 309위 와일드카드 8강, 2022년 톱200·100·50 진입 월, 2024 US오픈 무실세트 4강)을 정확히 옮겼습니다."
+   ],
+   "deductions": [
+    {"dimension":"usefulness","points":1,"location":"recentForm","reason":"2025년 US오픈 뒤 팔 부상으로 2025 시즌을 조기 종료한 사실(ATP 'Jack Draper ends 2025 season due to arm injury')이 빠져 2025년 마드리드 이후 결승이 없는 이유와 2026년 부상의 연속성을 독자가 알기 어렵습니다.","fix":"recentForm 첫 문단 앞에 'ATP에 따르면 2025년 US오픈 뒤 팔 부상으로 2025 시즌을 일찍 마쳤다'는 한 문장과 해당 ATP 기사 링크를 추가하세요."},
+    {"dimension":"depth","points":1,"location":"growthStory/recentForm","reason":"2025년 하반기(퀸스 4강, 윔블던 2회전, US오픈 2회전 후 시즌 종료) 흐름이 표 밖에서 설명되지 않아 톱5 이후의 전개가 얇습니다.","fix":"2025년 하반기 주요 결과를 ATP 기사 근거로 1~2문장 보강하세요."}
+   ],
+   "sources": [
+    {"id":"rg-draper","url":"https://www.rolandgarros.com/en-us/players/40512-j.draper","official":true,"checkedAt":"2026-12-20T12:50:00+09:00","claims":["2001년 서턴 출생, 1.93m, 왼손","최고 4위, 현재 158위, 단식 타이틀 3, 복식 타이틀 0, 최고 복식 202위","그랜드슬램 단식·복식 연도별 표"]},
+    {"id":"atp-bio-draper","url":"https://www.atptour.com/en/players/jack-draper/d0co/bio","official":true,"checkedAt":"2026-12-20T12:51:00+09:00","claims":["2025년 6월 커리어 최고 4위","나달과 함께 이번 세기 톱5 왼손잡이","주니어·2021 퀸스·2022 순위 진입·2024 US오픈 무실세트 4강·퀸스 알카라스전 승리","복식 결승 언급 없음"]},
+    {"id":"atp-sofia-sf","url":"https://www.atptour.com/en/news/sofia-2023-friday","official":true,"checkedAt":"2026-12-20T12:51:00+09:00","claims":["첫 투어 레벨 결승 진출"]},
+    {"id":"atp-sofia-f","url":"https://www.atptour.com/en/news/mannarino-draper-sofia-2023-final","official":true,"checkedAt":"2026-12-20T12:52:00+09:00","claims":["2023-11-11 마나리노 7-6(6), 2-6, 6-3"]},
+    {"id":"atp-doha","url":"https://www.atptour.com/en/news/rublev-draper-doha-2025-final","official":true,"checkedAt":"2026-12-20T12:52:00+09:00","claims":["2025-02-22 루블료프 7-5, 5-7, 6-1"]},
+    {"id":"atp-iw","url":"https://www.atptour.com/en/news/draper-rune-indian-wells-2025-final","official":true,"checkedAt":"2026-12-20T12:52:00+09:00","claims":["2025-03-16 루네 6-2, 6-2, 세 번째 타이틀·첫 마스터스 1000, 7위 톱10 데뷔"]},
+    {"id":"atp-madrid","url":"https://www.atptour.com/en/news/draper-ruud-madrid-2025-final","official":true,"checkedAt":"2026-12-20T12:52:00+09:00","claims":["2025-05-04 루드 7-5, 3-6, 6-4, 첫 클레이 결승"]},
+    {"id":"atp-barcelona-2026","url":"https://www.atptour.com/en/news/draper-barcelona-2026-monday-retirement","official":true,"checkedAt":"2026-12-20T12:51:00+09:00","claims":["2026-04-13 1회전 에체베리 상대 3세트 1-4 부상 기권"]},
+    {"id":"atp-draper-sept-2026","url":"https://www.atptour.com/en/news/draper-announcement-september-2026","official":true,"checkedAt":"2026-12-20T12:51:00+09:00","claims":["2026-09-15 시즌 종료, 장기 팔 부상, 2027년 초 복귀 목표, 8개 대회 8-7, 그랜드슬램 4개 불참, 인디언웰스 8강·이스트본 4강"]}
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/ben-shelton",
+   "contentHash": "PENDING_HASH",
+   "scores": {"facts":24,"sources":14,"usefulness":19,"depth":14,"language":10,"intent":10,"accessibility":5},
+   "total": 96,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "2026년 결승 6번(댈러스·뮌헨·슈투트가르트·몬트리올 우승, US오픈·파리 준우승)의 날짜·상대·점수가 직접 연 ATP 기사와 모두 일치합니다(US오픈은 쉘튼 기준 3-6, 6-7(2), 7-5, 2-6).",
+    "ATP 니토 2026 준결승 기사(11월 21일, 6-3, 3-6, 6-7(1) 패배, 2026년 타이틀 4개, 47승 21패, 첫 투린 4강)와 휴스턴 2026 복식 결승(4월 5일, 루스·마토스, 4-6, 6-4, 10-6, 첫 복식 타이틀)이 정확합니다.",
+    "그랜드슬램 단식·복식 표가 롤랑가로스 표와 일치하고, 롤랑가로스 페이지의 2022 US오픈 본문/표 불일치를 피해 표 기준으로만 서술했습니다.",
+    "ATP 바이오 내용(2026년 9월 4위, 2010년 퀘리 이후 한 시즌 클레이·잔디·하드 타이틀, NCAA 단체 2021·단식 2022, 챌린저 3개, 아버지 브라이언 55위·뉴포트 1991·1992)이 정확합니다."
+   ],
+   "deductions": [
+    {"dimension":"facts","points":1,"location":"growthStory 결승 표(2023~2025)·2025년 설명·signatureMatch","reason":"도쿄 2023, 휴스턴 2024, 바젤 2024, 뮌헨 2025, 토론토 2025 결승과 워싱턴 2023 복식 결승, 2025 니토 기사(US오픈 3회전 어깨 기권, 상하이~투린 3승 3패) 내용은 이번 검토에서 원문을 직접 다시 열지 못해 독립 확인이 끝나지 않았습니다(알려진 기록과 모순은 없음).","fix":"다음 회차에서 해당 ATP 기사 원문의 점수·날짜·'세 번째 타이틀/첫 마스터스 1000 결승' 문구를 재확인해 노트에 남기세요."},
+    {"dimension":"sources","points":1,"location":"recentForm 마지막 문장, whyNotable","reason":"롤랑가로스 페이지가 2026-10-12 저장본이라 '현재 단식 순위 4위'가 두 달 전 값입니다. 저장본 날짜를 밝힌 점은 좋지만 12월 기준 현재 순위로 읽힐 수 있습니다.","fix":"'현재 순위'를 '2026년 11월 파리 결승 기사 기준 4위'처럼 날짜가 분명한 ATP 기사 근거로 바꾸거나 최신 열람본으로 갱신하세요."},
+    {"dimension":"usefulness","points":1,"location":"growthStory 2025년 설명","reason":"2025년 토론토 이후 결승이 없다는 판단이 2025 니토 기사 한 건의 간접 근거에 기대고 있어 독자가 2025년 하반기 흐름을 확인하기 어렵습니다.","fix":"2025년 US오픈 기권과 복귀 시점을 다룬 ATP 기사를 직접 링크하고 한 문장으로 정리하세요."},
+    {"dimension":"depth","points":1,"location":"playStyle","reason":"기술 평가를 하지 않는 원칙은 좋지만 결승 점수 집계 외에 공식 통계(서브 관련 ATP 기록 등) 근거가 없어 플레이 설명이 얇습니다.","fix":"ATP 기사나 공식 통계에 나온 수치가 있으면 출처와 함께 1~2개 추가하세요."}
+   ],
+   "sources": [
+    {"id":"rg-shelton","url":"https://www.rolandgarros.com/en-us/players/47345-b.shelton","official":true,"checkedAt":"2026-12-20T12:50:00+09:00","claims":["2002-10-09 애틀랜타, 1.93m, 왼손","최고 4위, 단식 타이틀 7, 복식 타이틀 1","그랜드슬램 단식·복식 연도별 표(2026-10-12 저장본)"]},
+    {"id":"atp-bio-shelton","url":"https://www.atptour.com/en/players/ben-shelton/s0s1/bio","official":true,"checkedAt":"2026-12-20T12:56:00+09:00","claims":["2026년 9월 커리어 최고 4위","2026 댈러스·뮌헨·슈투트가르트·몬트리올, 2010 퀘리 이후 세 코트 타이틀","NCAA·프로 전향·챌린저 3개·아버지 브라이언"]},
+    {"id":"atp-dallas-2026","url":"https://www.atptour.com/en/news/fritz-shelton-dallas-2026-final","official":true,"checkedAt":"2026-12-20T12:55:00+09:00","claims":["2026-02-15 프리츠 3-6, 6-3, 7-5, 네 번째 타이틀"]},
+    {"id":"atp-munich-2026","url":"https://www.atptour.com/en/news/shelton-cobolli-munich-2026-final","official":true,"checkedAt":"2026-12-20T12:55:00+09:00","claims":["2026-04-19 코볼리 6-2, 7-5, 다섯 번째 타이틀"]},
+    {"id":"atp-stuttgart-2026","url":"https://www.atptour.com/en/news/shelton-fritz-stuttgart-2026-final","official":true,"checkedAt":"2026-12-20T12:55:00+09:00","claims":["2026-06-14 프리츠 6-4, 2-6, 6-4"]},
+    {"id":"atp-montreal-2026","url":"https://www.atptour.com/en/news/shelton-montreal-2026-final-reaction","official":true,"checkedAt":"2026-12-20T12:55:00+09:00","claims":["2026-08-14 나카시마 6-3, 7-6(4), 두 번째 마스터스 1000"]},
+    {"id":"atp-uso-2026","url":"https://www.atptour.com/en/news/us-open-2026-results","official":true,"checkedAt":"2026-12-20T12:55:00+09:00","claims":["2026-09-13 즈베레프 6-3, 7-6(2), 5-7, 6-2"]},
+    {"id":"atp-paris-2026","url":"https://www.atptour.com/en/news/alcaraz-shelton-paris-2026-final-sunday","official":true,"checkedAt":"2026-12-20T12:55:00+09:00","claims":["2026-11-08 알카라스 7-6(5), 7-5, 쉘튼 4위, 캐나다 2025·2026 이후 세 번째 마스터스 1000 도전"]},
+    {"id":"atp-nitto-2026-sf","url":"https://www.atptour.com/en/news/alcaraz-shelton-nitto-atp-finals-2026-saturday","official":true,"checkedAt":"2026-12-20T12:56:00+09:00","claims":["2026-11-21 알카라스 3-6, 6-3, 7-6(1), 2026 타이틀 4개, 47-21, 첫 투린 4강"]},
+    {"id":"atp-houston-dbl-2026","url":"https://www.atptour.com/en/news/shelton-andrade-houston-2026-doubles-final","official":true,"checkedAt":"2026-12-20T12:56:00+09:00","claims":["2026-04-05 루스·마토스 4-6, 6-4, 10-6, 첫 복식 타이틀"]},
+    {"id":"atp-nitto-qual-2026","url":"https://www.atptour.com/en/news/shelton-nitto-atp-finals-2026-qualification","official":true,"checkedAt":"2026-12-20T12:57:00+09:00","claims":["2026-10-18 기준 2026 타이틀 4개(몬트리올·뮌헨·댈러스·슈투트가르트), 추가 결승 언급 없음"]}
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/zhizhen-zhang",
+   "contentHash": "PENDING_HASH",
+   "scores": {"facts":23,"sources":14,"usefulness":19,"depth":14,"language":10,"intent":10,"accessibility":5},
+   "total": 95,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "유일한 투어 단식 결승인 2024년 항저우(9월 24일 화요일, 칠리치 7-6(5), 7-6(5), 첫 투어 결승, 중국 남자 세 번째 타이틀 도전)가 ATP 기사와 정확히 맞습니다.",
+    "마르세유 2024 복식 우승(2월 11일, 마하치와, 니클라스살미넨·루수보리 6-3, 6-4, 중국 첫 ATP 복식 챔피언)이 ATP 리포트와 일치하고 롤랑가로스 복식 타이틀 1개와도 맞습니다.",
+    "그랜드슬램 단식·복식 표가 롤랑가로스 연도별 표와 정확히 일치하며 2025~2026년 기록도 빠짐없이 언급합니다.",
+    "ATP 바이오(톱100 2022년 10월·톱50 2024년 1월·31위 2024년 7월, 마드리드 2023 8강, 올림픽 혼합복식 은메달, 챌린저 4승 3패와 2026 브리즈번)와 상하이 2026 미디어 노트(166위, 6승 13패, 스헤르토헨보스 8강), 2025 어깨 6개월 결장 기사를 정확히 옮겼습니다.",
+    "이름 표기를 외래어 표기법에 맞는 '장즈전'으로 바로잡았습니다."
+   ],
+   "deductions": [
+    {"dimension":"facts","points":1,"location":"growthStory 첫 문단, faq '이름은 어떻게 읽나요?'","reason":"ATP 바이오는 ZZZ 별명의 이유를 '이름에 Z가 세 개라서', '잠자는 것을 좋아해서'라고 적었습니다. '중국 밖 사람들이 부르기 쉬워서라고 직접 설명했다'는 내용은 직접 읽은 바이오에서 확인되지 않습니다.","fix":"'ATP 바이오에 따르면 이름에 Z가 세 개 있어 ZZZ가 됐고, 잠자는 것도 좋아해 잘 맞는 별명이라고 말했다'로 바꾸고 FAQ 답변도 같게 고치세요."},
+    {"dimension":"facts","points":1,"location":"growthStory 목록 첫 항목(2022년 우이빙)","reason":"바이오 원문은 '2021 윔블던 예선 통과'와 '2022 US오픈에서 예선 통과자 우이빙과 함께 본선에 나서 두 대회 본선을 모두 경험한 첫 중국 남자'입니다. 페이지 문장은 2022년에 윔블던과 US오픈 본선에 모두 나선 것처럼 읽히고(롤랑가로스 표상 2022 윔블던 출전 기록 없음), 우이빙까지 '첫 선수'로 묶어 오해 소지가 있습니다.","fix":"'2021년 윔블던 예선을 통과해 본선에 나섰고, 2022년 US오픈에서 예선 통과자 우이빙과 함께 본선에 나서 오픈 시대 처음으로 윔블던과 US오픈 본선을 모두 경험한 중국 남자 선수가 됐다(ATP 바이오)'로 고치세요."},
+    {"dimension":"sources","points":1,"location":"ATP 투어 복식 결승 단락","reason":"'ATP 투어 복식 결승은 이 한 번'은 롤랑가로스 복식 타이틀 수와 검색 결과의 부재에 기댄 판단이며, ATP 결승 목록 페이지로 직접 대조하지 못했습니다. 패배한 복식 결승 유무는 공식 목록으로 확인되지 않았습니다.","fix":"'ATP 기사 검색으로 확인한 복식 결승은 이 한 번'처럼 확인 범위를 밝혀 쓰세요."},
+    {"dimension":"usefulness","points":1,"location":"faq","reason":"FAQ 이름 답변이 근거 없는 별명 설명을 반복해 독자에게 잘못된 정보를 줄 수 있습니다.","fix":"위 사실 수정과 함께 FAQ 답변을 바이오 원문 기준으로 바꾸세요."},
+    {"dimension":"depth","points":1,"location":"recentForm","reason":"2025년 복귀 이후~2026년 순위 하락(31위→159위) 과정이 한두 문장에 그칩니다.","fix":"2025년 시즌 종료 순위나 2026년 주요 출전 대회를 공식 자료로 1~2문장 보강하세요."}
+   ],
+   "sources": [
+    {"id":"rg-zhang","url":"https://www.rolandgarros.com/en-us/players/32885-z.zhang","official":true,"checkedAt":"2026-12-20T12:50:00+09:00","claims":["상하이 출생, 1.93m, 오른손","최고 단식 31위·복식 47위, 현재 159위·358위, 단식 타이틀 0·복식 1","그랜드슬램 단식·복식 연도별 표"]},
+    {"id":"atp-bio-zhang","url":"https://www.atptour.com/en/players/zhizhen-zhang/z371/bio","official":true,"checkedAt":"2026-12-20T13:00:00+09:00","claims":["톱100·톱50·31위 시점","마드리드 2023·로마 2024 8강, 올림픽 은메달, 클레이·잔디 4강","부모·4살·호주·프랑스, ZZZ 별명 이유(Z 세 개, 잠)","2021 윔블던 예선 통과, 2022 US오픈 우이빙","챌린저 4-3, 2026 브리즈번"]},
+    {"id":"atp-hangzhou-2024","url":"https://www.atptour.com/en/news/cilic-zhang-hangzhou-2024-final-tuesday","official":true,"checkedAt":"2026-12-20T12:59:00+09:00","claims":["2024-09-24 칠리치 7-6(5), 7-6(5), 첫 투어 결승"]},
+    {"id":"atp-marseille-dbl-2024","url":"https://www.atptour.com/en/news/cordoba-dallas-marseille-2024-week-6-doubles-report","official":true,"checkedAt":"2026-12-20T12:59:00+09:00","claims":["2024-02-11 마하치·장즈전 6-3, 6-4, 중국 첫 ATP 복식 챔피언"]},
+    {"id":"atp-shanghai-notes-2026","url":"https://www.atptour.com/-/media/f36b675a43b443abb32f5f7f885d8f98.pdf","official":true,"checkedAt":"2026-12-20T13:01:00+09:00","claims":["2026-10-07 기준 166위, 6-13, 스헤르토헨보스 8강, 항저우 2024 첫 투어 결승"]},
+    {"id":"atp-zhang-2025","url":"https://www.atptour.com/en/news/zhang-shanghai-2025-feature","official":true,"checkedAt":"2026-12-20T13:01:00+09:00","claims":["2025-09-30 기사: 어깨 문제로 6개월 결장 후 항저우 복귀"]}
+   ],
+   "requiredFixes": []
+  }
+ ]
+}

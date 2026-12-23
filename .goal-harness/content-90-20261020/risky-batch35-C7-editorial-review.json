@@ -1,0 +1,446 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-21T03:08:17+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/francisco-cerundolo, /players/tommy-paul (전체 검토, proposal-C7); /players/zhizhen-zhang (proposal-ZF 변경 두 문장 재검토, 나머지는 review-C5 결과 승계)",
+  "sourceAccess": "WebFetch로 직접 연 자료: 롤랑가로스 선수 페이지 3개(세룬돌로·폴·장즈전, 최신), ATP 바이오 3개(세룬돌로·폴 2026-08-27, 장즈전 2026-05-22 갱신본), ATP 미디어 노트 PDF 2개(부에노스아이레스 2026, 퀸스 클럽 2026), 세룬돌로 결승 기사 6개(리옹 2023, 2022 첫 우승자 정리, 이스트본 2023, 우마그 2024, 부에노스아이레스 2025·2026, 퀸스 2026), 몬트리올 2026 복식 리포트, 브뤼셀 2026 결과 페이지, 폴 결승 기사 9개(스톡홀름 2021·2024, 아카풀코 2023, 댈러스 2024, 델레이비치 2024·2026, 퀸스 2024, 휴스턴 2026, 함부르크 2026), ATP 올림픽 2024 기사. ATP 뉴스 검색 약 11회로 퀸스 이후 결승(세룬돌로 슈타드·브뤼셀 4강 패배, 폴 상하이·빈 8강)과 복식 결승 여부 확인. 열지 못한 것: olympics.com 기사(robots 차단), ATP 상하이 결과 페이지(robots 차단), 폴 선수 활동 페이지(빈 템플릿), 세룬돌로 2021 부에노스아이레스 결승 스코어 기사. 장즈전 항저우·마르세유·상하이 자료는 review-C5 확인을 승계.",
+  "items": [
+    {
+      "route": "/players/francisco-cerundolo",
+      "contentHash": "c473774f3550b532a1d01cbb03e2476a2091948f730f7e3df2034a2d74b2067c",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ATP 투어 단식 결승 8번(5승 3패)의 대회·상대·스코어·경기일이 ATP 결승 기사와 미디어 노트(부에노스아이레스 2026 전 3승 3패, 퀸스 클럽 전 4승 3패)에 모두 맞습니다.",
+        "롤랑가로스 공식 선수 페이지의 단식·복식 연도별 표에서 대회별 최고 성적과 연도를 빠짐없이 옮겼고, 현재 20위·최고 18위·단식 5·복식 0 타이틀도 일치합니다.",
+        "복식 결승이 없다는 점과 2026 몬트리올 복식 4강(헬리오바라·패튼 6-3, 6-4 승, 루스·마투스에 4-6, 6-7(7) 패)을 ATP 리포트대로 정확히 적었습니다.",
+        "ATP 바이오(2026년 8월 27일 갱신)의 성장 이야기, 2022 마이애미 최저 순위 4강, 가족 정보가 정확합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory 연도별 목록 2023년 항목",
+          "reason": "ATP 바이오는 1995년 잔디 챔피언을 'Frana'(하비에르 프라나)로 적었는데 페이지는 '프랑카'로 써 다른 사람 이름처럼 읽힙니다.",
+          "fix": "'1995년 하비에르 프라나(Javier Frana) 이후 첫 아르헨티나 잔디 코트 챔피언'으로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "결승 표 2021년·2022년 행",
+          "reason": "2022 바스타드 '7월 17일'은 인용한 ATP 2022 첫 우승자 정리 기사에 날짜가 없고, 2021 부에노스아이레스 결승은 연·월과 상대만 있고 스코어·경기일 출처가 없습니다.",
+          "fix": "바스타드 결승 경기일을 적은 ATP 기사나 대회 자료를 링크하거나 '2022년 7월'로 낮추고, 2021 결승은 스코어가 없음을 밝혀 두세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm 첫 문단",
+          "reason": "브뤼셀 8강 승리로 끝나 독자가 대회 결과를 알 수 없습니다. ATP 결과 페이지상 그는 10월 25일 4강에서 탈론 그릭스푸어에게 6-2, 3-6, 6-7(4)로 졌습니다.",
+          "fix": "브뤼셀 4강 패배(그릭스푸어, 6-2, 3-6, 6-7(4))를 한 문장으로 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026년 하반기 흐름에서 7월 슈타드 4강(카스페르 루드를 꺾음) 같은 공식 기록이 빠져 퀸스 클럽 이후 시즌이 얇습니다.",
+          "fix": "슈타드 2026 4강 등 퀸스 이후 주요 성적을 ATP 기사로 1~2문장 보강하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-cerundolo",
+          "url": "https://www.rolandgarros.com/en-us/players/40998-f.cerundolo",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "부에노스아이레스, 1.85m, 오른손",
+            "현재 20위·복식 122위, 최고 18위·복식 120위, 단식 5·복식 0 타이틀",
+            "그랜드슬램 단식·복식 연도별 표(2021~2026)"
+          ]
+        },
+        {
+          "id": "atp-bio-cerundolo",
+          "url": "https://www.atptour.com/en/players/francisco-cerundolo/c0au/bio",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-08-27 갱신, 최고 18위(2025년 5월)",
+            "연도별 결승·타이틀, 2022 마이애미 4강 기록, 1995 Frana 이후 첫 잔디 챔피언",
+            "5살 아카데미, 2018 사우스캐롤라이나, 가족, 포핸드·클레이"
+          ]
+        },
+        {
+          "id": "atp-notes-ba-2026",
+          "url": "https://www.atptour.com/-/media/9bf44d8ec3044f28a8bd503af05036cc.pdf",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-02-15 기준 결승 3승 3패, 2021 슈와르츠만·2025 폰세카에게 패"
+          ]
+        },
+        {
+          "id": "atp-notes-queens-2026",
+          "url": "https://www.atptour.com/-/media/15474024e2df40b58dbd3f61bd07e805.pdf",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-06-21 기준 세룬돌로 4승 3패·폴 5승 5패, 최고 18위·8위"
+          ]
+        },
+        {
+          "id": "atp-lyon-2023",
+          "url": "https://www.atptour.com/en/news/fils-cerundolo-lyon-2023-final-saturday",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2023-05-27(토) 피스 6-3, 7-5"
+          ]
+        },
+        {
+          "id": "atp-bastad-2022",
+          "url": "https://www.atptour.com/en/news/best-of-2022-first-time-winners",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "바스타드 첫 타이틀, 바에스 7-6(4), 6-2(날짜 없음)"
+          ]
+        },
+        {
+          "id": "atp-eastbourne-2023",
+          "url": "https://www.atptour.com/en/news/cerundolo-paul-eastbourne-2023-final",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2023-07-01(토) 폴 상대 6-4, 1-6, 6-4"
+          ]
+        },
+        {
+          "id": "atp-umag-2024",
+          "url": "https://www.atptour.com/en/news/musetti-cerundolo-umag-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2024-07-27 무세티 상대 2-6, 6-4, 7-6(5), 세 번째 타이틀"
+          ]
+        },
+        {
+          "id": "atp-ba-2025",
+          "url": "https://www.atptour.com/en/news/cerundolo-fonseca-buenos-aires-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2025-02-16 폰세카에게 6-4, 7-6(1) 패"
+          ]
+        },
+        {
+          "id": "atp-ba-2026",
+          "url": "https://www.atptour.com/en/news/cerundolo-darderi-buenos-aires-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-02-15 다르데리 상대 6-4, 6-2, 2021·2025 결승 패배"
+          ]
+        },
+        {
+          "id": "atp-queens-2026",
+          "url": "https://www.atptour.com/en/news/cerundolo-paul-queens-club-2026-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-06-21 폴 상대 6-7(4), 6-4, 6-3, 3시간 2분, 다섯 번째·첫 500 타이틀, 첫 아르헨티나 챔피언, 폴 9연승 끊음"
+          ]
+        },
+        {
+          "id": "atp-montreal-dbl-2026",
+          "url": "https://www.atptour.com/en/news/montreal-2026-doubles-rolling-report",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "에체베리와 몬트리올 복식 4강, 헬리오바라·패튼 6-3, 6-4, 루스·마투스에 패"
+          ]
+        },
+        {
+          "id": "atp-brussels-2026",
+          "url": "https://www.atptour.com/en/scores/current/brussels/7485/results",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "8강 시데크 6-2, 6-4 승, 4강 그릭스푸어에게 패(결승 아님)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/tommy-paul",
+      "contentHash": "f1ec256d1a1f75409762abc49ac27e3f318da1f6613d86f3c2208b6d31ae66fb",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ATP 투어 단식 결승 11번(5승 6패) 모두의 상대·스코어·경기일이 ATP 결승 기사와 맞고, 퀸스 클럽 미디어 노트(결승 전 5승 5패)·기사(11번째 결승)와 숫자가 일치합니다.",
+        "롤랑가로스 공식 선수 페이지의 단식(2023 호주오픈 4강, 2025 롤랑가로스 8강, 2024 윔블던 8강, US오픈 4회전 2023·2024·2026)과 복식 최고 성적 표가 정확합니다.",
+        "ATP 바이오(2026년 8월 27일 갱신)의 커리어 최고 8위(2025년 6월), 애거시 이후 첫 기록, 주니어·부상·취미 정보를 정확히 옮겼습니다.",
+        "휴스턴(4월 5일 일요일), 함부르크(5월 23일 토요일), 델레이비치 2024(비로 월요일 연기) 등 경기일을 실제 경기 날짜로 적었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable '복식 기록' 단락",
+          "reason": "'투어 레벨 복식 결승 진출 기록은 없다'는 롤랑가로스 복식 타이틀 0과 검색 결과의 부재에 기댄 판단이며 ATP 결승 목록으로 직접 대조되지 않았습니다(본문은 확인 범위를 밝혀 둠).",
+          "fix": "현재 표현을 유지하되, ATP 결승 목록 페이지를 열 수 있으면 대조해 링크하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "faq '복식 타이틀이 있나요?'",
+          "reason": "복식을 묻는 독자에게 가장 큰 복식 성과인 2024 파리 올림픽 남자 복식 동메달(테일러 프리츠와)을 알려 주지 않습니다.",
+          "fix": "'ATP 복식 타이틀은 없지만 2024 파리 올림픽 남자 복식에서 프리츠와 동메달을 땄다'를 공식 출처(ATP 기사 등)와 함께 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 2024년 항목, recentForm",
+          "reason": "2024 파리 올림픽 남자 복식 동메달이 본문 어디에도 없고, 2026년 하반기(상하이·빈 8강 등) 흐름도 그랜드슬램 표 외에는 비어 있습니다.",
+          "fix": "2024년 항목에 올림픽 복식 동메달을, recentForm에 2026 하반기 주요 성적 1~2문장을 공식 기사로 보강하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-paul",
+          "url": "https://www.rolandgarros.com/en-us/players/33541-t.paul",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "부어히스, 1.85m, 오른손",
+            "현재 13위, 최고 8위·복식 97위, 단식 5·복식 0 타이틀",
+            "그랜드슬램 단식·복식 연도별 표"
+          ]
+        },
+        {
+          "id": "atp-bio-paul",
+          "url": "https://www.atptour.com/en/players/tommy-paul/pl56/bio",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-08-27 갱신, 최고 8위(2025년 6월)",
+            "2021 스톡홀름 첫 결승·타이틀, 2024 세 타이틀, 2026 휴스턴·함부르크",
+            "애거시 2003, 로딕 2009, 토론토 4강, 45승, 부상, 주니어 3위, 스매시, 그린빌 클레이, 로딕·취미·팀",
+            "올림픽은 언급 없음"
+          ]
+        },
+        {
+          "id": "atp-notes-queens-2026",
+          "url": "https://www.atptour.com/-/media/15474024e2df40b58dbd3f61bd07e805.pdf",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "결승 전 5승 5패"
+          ]
+        },
+        {
+          "id": "atp-stockholm-2021",
+          "url": "https://www.atptour.com/en/news/paul-shapovalov-stockholm-2021-final",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2021-11-13(토) 샤포발로프 6-4, 2-6, 6-4, 첫 결승·첫 타이틀"
+          ]
+        },
+        {
+          "id": "atp-acapulco-2023",
+          "url": "https://www.atptour.com/en/news/paul-de-minaur-acapulco-2023-final",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "토요일 밤 결승, 드 미노에게 3-6, 6-4, 6-1 패"
+          ]
+        },
+        {
+          "id": "atp-eastbourne-2023",
+          "url": "https://www.atptour.com/en/news/cerundolo-paul-eastbourne-2023-final",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2023-07-01 세룬돌로에게 패"
+          ]
+        },
+        {
+          "id": "atp-dallas-2024",
+          "url": "https://www.atptour.com/en/news/paul-giron-dallas-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2024-02-11 지론 7-6(3), 5-7, 6-3"
+          ]
+        },
+        {
+          "id": "atp-delray-2024",
+          "url": "https://www.atptour.com/en/news/fritz-paul-delray-beach-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2024-02-19(월, 비로 하루 연기) 프리츠에게 2-6, 3-6"
+          ]
+        },
+        {
+          "id": "atp-queens-2024",
+          "url": "https://www.atptour.com/en/news/paul-musetti-london-2024-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2024-06-23 무세티 6-1, 7-6(8)"
+          ]
+        },
+        {
+          "id": "atp-stockholm-2024",
+          "url": "https://www.atptour.com/en/news/dimitrov-paul-stockholm-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2024-10-20 디미트로프 6-4, 6-3, 1시간 25분, 무실세트, 시즌 세 번째·두 번째 스톡홀름"
+          ]
+        },
+        {
+          "id": "atp-delray-2026",
+          "url": "https://www.atptour.com/en/news/korda-paul-delray-beach-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-02-22 코다에게 4-6, 3-6"
+          ]
+        },
+        {
+          "id": "atp-houston-2026",
+          "url": "https://www.atptour.com/en/news/paul-burruchaga-houston-2026-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "부루차가 6-1, 3-6, 7-5, 챔피언십 포인트 3개, 다섯 번째·첫 클레이 타이틀"
+          ]
+        },
+        {
+          "id": "atp-hamburg-2026",
+          "url": "https://www.atptour.com/en/news/paul-buse-hamburg-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-05-23(토) 예선 통과자 부세에게 6-7(6), 6-4, 3-6"
+          ]
+        },
+        {
+          "id": "atp-queens-2026",
+          "url": "https://www.atptour.com/en/news/cerundolo-paul-queens-club-2026-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "11번째 결승, 세룬돌로에게 패, 9연승 끊김"
+          ]
+        },
+        {
+          "id": "atp-olympics-2024",
+          "url": "https://www.atptour.com/en/news/fritz-paul-lebron-olympics-2024",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "미국이 2024 파리 올림픽 남자 복식 동메달(페이지 누락 확인용)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/zhizhen-zhang",
+      "contentHash": "bcb51d2b64dd1b482dc4647187fdf3dc6e5364a40c355da97acfe62216079a7b",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "바뀐 별명 문장('이름에 Z가 세 개라서 ZZZ')이 ATP 바이오 원문 'it became ZZZ because there are three Zs in my name'과 맞고, FAQ도 같게 고쳐졌습니다.",
+        "바뀐 2021·2022 문장이 바이오('Qualified at 2021 Wimbledon and joined fellow qualifier Wu at 2022 US Open')와 롤랑가로스 표(2021 윔블던 1회전, 2022 US오픈 1회전)에 모두 맞고, 2022 윔블던 본선 출전으로 읽히던 문제가 사라졌습니다.",
+        "이전 전체 검토(review-C5, 95점)에서 확인한 항저우 2024 단식 결승, 마르세유 2024 복식 우승, 그랜드슬램 단식·복식 표, 순위 기록은 그대로 유지됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory 'ATP 투어 복식 결승' 단락, faq 'ATP 투어 타이틀이 있나요?'",
+          "reason": "이전 검토에서 지적한 그대로, '복식 결승은 이 한 번'·'유일한 복식 결승'은 롤랑가로스 복식 타이틀 수와 검색 결과의 부재에 기댄 판단이며 ATP 결승 목록으로 대조되지 않았습니다. 이번 수정에서 바뀌지 않았습니다.",
+          "fix": "'ATP 기사 검색으로 확인한 복식 결승은 이 한 번'처럼 확인 범위를 밝혀 쓰세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "이전 검토와 같이 2025년 복귀 이후 2026년 순위 하락(31위→159위) 과정이 한두 문장에 그칩니다.",
+          "fix": "2025년 시즌 종료 순위나 2026년 주요 출전 대회를 공식 자료로 1~2문장 보강하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-zhang",
+          "url": "https://www.atptour.com/en/players/zhizhen-zhang/z371/bio",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-05-22 갱신본 재확인",
+            "ZZZ: 이름에 Z가 세 개",
+            "2021 윔블던 예선 통과, 2022 US오픈 예선 통과자 Wu와 본선"
+          ]
+        },
+        {
+          "id": "rg-zhang",
+          "url": "https://www.rolandgarros.com/en-us/players/32885-z.zhang",
+          "official": true,
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2021 윔블던 1회전, 2022 US오픈 1회전(그 해 다른 그랜드슬램 기록 없음)",
+            "현재 159위·358위, 최고 31위·47위, 단식 0·복식 1 타이틀",
+            "나머지 그랜드슬램 표는 review-C5 확인과 동일"
+          ]
+        },
+        {
+          "id": "carryover-c5",
+          "url": "https://www.atptour.com/en/news/cilic-zhang-hangzhou-2024-final-tuesday",
+          "official": true,
+          "checkedAt": "2026-12-20T12:59:00+09:00",
+          "claims": [
+            "review-C5에서 확인(이번에 재열람 안 함): 항저우 2024 결승, 마르세유 2024 복식 리포트, 상하이 2026 미디어 노트, 2025 상하이 특집"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-21T03:08:17+09:00",
+  "postReviewEdits": []
+}

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:31:39.582Z",
+  "updatedAt": "2026-12-20T18:12:13.037Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -85049,9 +85049,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 35 ATP author C5 (executor)",
+      "readerQuestion": "벤 쉘튼은 어떤 결승과 그랜드슬램 기록을 가진 선수이고 2026년에는 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "5cc36c8a8ec9a18ec99dd5f1f89b877d344acb41f25c9b1ab6a515a2ef3d1a82",
@@ -85062,18 +85062,130 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "c4ff27448f03b703adf44ab6995693cf46a11b607c8ad71f042e3bc8e519aa80",
-        "scores": {},
-        "score": null,
+        "contentHash": "9034f2185f611c3b9fba0e5f523152e6b7e0c5005aca1e154f6568d9b4038e79",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/47345-b.shelton",
+          "checkedAt": "2026-12-20T12:50:00+09:00",
+          "claims": [
+            "2002-10-09 애틀랜타, 1.93m, 왼손",
+            "최고 4위, 단식 타이틀 7, 복식 타이틀 1",
+            "그랜드슬램 단식·복식 연도별 표(2026-10-12 저장본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/ben-shelton/s0s1/bio",
+          "checkedAt": "2026-12-20T12:56:00+09:00",
+          "claims": [
+            "2026년 9월 커리어 최고 4위",
+            "2026 댈러스·뮌헨·슈투트가르트·몬트리올, 2010 퀘리 이후 세 코트 타이틀",
+            "NCAA·프로 전향·챌린저 3개·아버지 브라이언"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/fritz-shelton-dallas-2026-final",
+          "checkedAt": "2026-12-20T12:55:00+09:00",
+          "claims": [
+            "2026-02-15 프리츠 3-6, 6-3, 7-5, 네 번째 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/shelton-cobolli-munich-2026-final",
+          "checkedAt": "2026-12-20T12:55:00+09:00",
+          "claims": [
+            "2026-04-19 코볼리 6-2, 7-5, 다섯 번째 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/shelton-fritz-stuttgart-2026-final",
+          "checkedAt": "2026-12-20T12:55:00+09:00",
+          "claims": [
+            "2026-06-14 프리츠 6-4, 2-6, 6-4"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/shelton-montreal-2026-final-reaction",
+          "checkedAt": "2026-12-20T12:55:00+09:00",
+          "claims": [
+            "2026-08-14 나카시마 6-3, 7-6(4), 두 번째 마스터스 1000"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/us-open-2026-results",
+          "checkedAt": "2026-12-20T12:55:00+09:00",
+          "claims": [
+            "2026-09-13 즈베레프 6-3, 7-6(2), 5-7, 6-2"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/alcaraz-shelton-paris-2026-final-sunday",
+          "checkedAt": "2026-12-20T12:55:00+09:00",
+          "claims": [
+            "2026-11-08 알카라스 7-6(5), 7-5, 쉘튼 4위, 캐나다 2025·2026 이후 세 번째 마스터스 1000 도전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/alcaraz-shelton-nitto-atp-finals-2026-saturday",
+          "checkedAt": "2026-12-20T12:56:00+09:00",
+          "claims": [
+            "2026-11-21 알카라스 3-6, 6-3, 7-6(1), 2026 타이틀 4개, 47-21, 첫 투린 4강"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/shelton-andrade-houston-2026-doubles-final",
+          "checkedAt": "2026-12-20T12:56:00+09:00",
+          "claims": [
+            "2026-04-05 루스·마토스 4-6, 6-4, 10-6, 첫 복식 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/shelton-nitto-atp-finals-2026-qualification",
+          "checkedAt": "2026-12-20T12:57:00+09:00",
+          "claims": [
+            "2026-10-18 기준 2026 타이틀 4개(몬트리올·뮌헨·댈러스·슈투트가르트), 추가 결승 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-20T20:45:42+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json",
+        "contentHash": "9034f2185f611c3b9fba0e5f523152e6b7e0c5005aca1e154f6568d9b4038e79"
       },
       "checks": [],
       "deployment": {
@@ -85087,7 +85199,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91021,9 +91133,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 35 ATP author C7 (executor)",
+      "readerQuestion": "프란시스코 세룬돌로는 어떤 타이틀과 그랜드슬램 성적을 가진 선수인가?",
       "differentiation": null,
       "before": {
         "contentHash": "6b821846160d12ae7a14691ca1ad27bf2cbf5a84ddd0147f82042d0808e5711b",
@@ -91034,18 +91146,148 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "5bf5181aed9ee8e9e431ebbfa9050eeee51375a97adf57de1fc97cf8fd7111c5",
-        "scores": {},
-        "score": null,
+        "contentHash": "c473774f3550b532a1d01cbb03e2476a2091948f730f7e3df2034a2d74b2067c",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/40998-f.cerundolo",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "부에노스아이레스, 1.85m, 오른손",
+            "현재 20위·복식 122위, 최고 18위·복식 120위, 단식 5·복식 0 타이틀",
+            "그랜드슬램 단식·복식 연도별 표(2021~2026)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/francisco-cerundolo/c0au/bio",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-08-27 갱신, 최고 18위(2025년 5월)",
+            "연도별 결승·타이틀, 2022 마이애미 4강 기록, 1995 Frana 이후 첫 잔디 챔피언",
+            "5살 아카데미, 2018 사우스캐롤라이나, 가족, 포핸드·클레이"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/9bf44d8ec3044f28a8bd503af05036cc.pdf",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-02-15 기준 결승 3승 3패, 2021 슈와르츠만·2025 폰세카에게 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/15474024e2df40b58dbd3f61bd07e805.pdf",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-06-21 기준 세룬돌로 4승 3패·폴 5승 5패, 최고 18위·8위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/fils-cerundolo-lyon-2023-final-saturday",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2023-05-27(토) 피스 6-3, 7-5"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/best-of-2022-first-time-winners",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "바스타드 첫 타이틀, 바에스 7-6(4), 6-2(날짜 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/cerundolo-paul-eastbourne-2023-final",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2023-07-01(토) 폴 상대 6-4, 1-6, 6-4"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/musetti-cerundolo-umag-2024-final",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2024-07-27 무세티 상대 2-6, 6-4, 7-6(5), 세 번째 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/cerundolo-fonseca-buenos-aires-2025-final",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2025-02-16 폰세카에게 6-4, 7-6(1) 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/cerundolo-darderi-buenos-aires-2026-final",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-02-15 다르데리 상대 6-4, 6-2, 2021·2025 결승 패배"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/cerundolo-paul-queens-club-2026-final-sunday",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-06-21 폴 상대 6-7(4), 6-4, 6-3, 3시간 2분, 다섯 번째·첫 500 타이틀, 첫 아르헨티나 챔피언, 폴 9연승 끊음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/montreal-2026-doubles-rolling-report",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "에체베리와 몬트리올 복식 4강, 헬리오바라·패튼 6-3, 6-4, 루스·마투스에 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/scores/current/brussels/7485/results",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "8강 시데크 6-2, 6-4 승, 4강 그릭스푸어에게 패(결승 아님)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-21T03:08:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json",
+        "contentHash": "c473774f3550b532a1d01cbb03e2476a2091948f730f7e3df2034a2d74b2067c"
       },
       "checks": [],
       "deployment": {
@@ -91059,7 +91301,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92846,9 +93088,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 35 ATP author C5 (executor)",
+      "readerQuestion": "잭 드레이퍼는 어떤 타이틀과 그랜드슬램 기록을 가진 선수이고 지금은 어떤 상태인가?",
       "differentiation": null,
       "before": {
         "contentHash": "644c1b67d55ec8165143a8878f7cec783c42ed277895e913744c9ea79365f206",
@@ -92859,18 +93101,113 @@
         "searchSeoHash": "07367cfb2626d4a1445b34fad733c99f09a548a7ca15117ea4e19a20eaacb800"
       },
       "after": {
-        "contentHash": "8568b1518905570eb7f4fabc9e113c50e1851560bc2a3a345cfdcc019eb3b39f",
-        "scores": {},
-        "score": null,
+        "contentHash": "d388f9648fa30ae3436ef8227d68c20f0585b3be6e6a553203562ce624c0fc1e",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/40512-j.draper",
+          "checkedAt": "2026-12-20T12:50:00+09:00",
+          "claims": [
+            "2001년 서턴 출생, 1.93m, 왼손",
+            "최고 4위, 현재 158위, 단식 타이틀 3, 복식 타이틀 0, 최고 복식 202위",
+            "그랜드슬램 단식·복식 연도별 표"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/jack-draper/d0co/bio",
+          "checkedAt": "2026-12-20T12:51:00+09:00",
+          "claims": [
+            "2025년 6월 커리어 최고 4위",
+            "나달과 함께 이번 세기 톱5 왼손잡이",
+            "주니어·2021 퀸스·2022 순위 진입·2024 US오픈 무실세트 4강·퀸스 알카라스전 승리",
+            "복식 결승 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/sofia-2023-friday",
+          "checkedAt": "2026-12-20T12:51:00+09:00",
+          "claims": [
+            "첫 투어 레벨 결승 진출"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/mannarino-draper-sofia-2023-final",
+          "checkedAt": "2026-12-20T12:52:00+09:00",
+          "claims": [
+            "2023-11-11 마나리노 7-6(6), 2-6, 6-3"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/rublev-draper-doha-2025-final",
+          "checkedAt": "2026-12-20T12:52:00+09:00",
+          "claims": [
+            "2025-02-22 루블료프 7-5, 5-7, 6-1"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/draper-rune-indian-wells-2025-final",
+          "checkedAt": "2026-12-20T12:52:00+09:00",
+          "claims": [
+            "2025-03-16 루네 6-2, 6-2, 세 번째 타이틀·첫 마스터스 1000, 7위 톱10 데뷔"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/draper-ruud-madrid-2025-final",
+          "checkedAt": "2026-12-20T12:52:00+09:00",
+          "claims": [
+            "2025-05-04 루드 7-5, 3-6, 6-4, 첫 클레이 결승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/draper-barcelona-2026-monday-retirement",
+          "checkedAt": "2026-12-20T12:51:00+09:00",
+          "claims": [
+            "2026-04-13 1회전 에체베리 상대 3세트 1-4 부상 기권"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/draper-announcement-september-2026",
+          "checkedAt": "2026-12-20T12:51:00+09:00",
+          "claims": [
+            "2026-09-15 시즌 종료, 장기 팔 부상, 2027년 초 복귀 목표, 8개 대회 8-7, 그랜드슬램 4개 불참, 인디언웰스 8강·이스트본 4강"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-20T20:45:42+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json",
+        "contentHash": "d388f9648fa30ae3436ef8227d68c20f0585b3be6e6a553203562ce624c0fc1e"
       },
       "checks": [],
       "deployment": {
@@ -92884,7 +93221,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -102642,9 +102979,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 35 ATP author C6 (executor)",
+      "readerQuestion": "세바스찬 코다는 어떤 타이틀과 결승 기록, 그랜드슬램 성적을 가진 선수인가?",
       "differentiation": null,
       "before": {
         "contentHash": "d30d06da0a066cb2c2de017a1ca565ebe807e91ef27554f483ae89dadcbaeb35",
@@ -102655,18 +102992,81 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "4a407296c497e9811c1865b3b0802dc5a0159c099bba8b47e24568fefd4fc2bf",
-        "scores": {},
-        "score": null,
+        "contentHash": "de80c1d4e2603677eff78b8dc9e9182e48d4dcad4317799512da39ffbb7e3fb2",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/40824-s.korda",
+          "checkedAt": "2026-12-20T21:20:00+09:00",
+          "claims": [
+            "브레이든턴 출생, 1.95m, 오른손잡이",
+            "최고 단식 15위·복식 46위, 현재 103위·499위",
+            "단식 타이틀 3, 복식 1",
+            "그랜드슬램 단식 연도별 성적 전체"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/sebastian-korda/k0ah/bio",
+          "checkedAt": "2026-12-20T21:25:00+09:00",
+          "claims": [
+            "2018 호주오픈 주니어 우승·주니어 1위",
+            "2020 RG 예선 통과 4회전",
+            "2021 파르마 무실세트 우승, 윔블던 데뷔 4회전",
+            "2023 상하이 4강(3위 메드베데프 승)",
+            "2024 워싱턴 우승(아버지 1992 우승 32년 후), 몬트리올 4강(4위 즈베레프 승), 2024년 8월 최고 15위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/arevalo-pavic-claim-indian-wells-doubles-title-2025",
+          "checkedAt": "2026-12-20T21:22:00+09:00",
+          "claims": [
+            "아레발로·파비치가 코다·톰프슨을 6-3, 6-4로 꺾음, 토요일 저녁 경기(3월 16일 게재)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://bnpparibasopen.com/news/men-s-doubles-final-arevalo-and-pavic-claim-maiden-indian-wells-title",
+          "checkedAt": "2026-12-20T21:23:00+09:00",
+          "claims": [
+            "복식 결승 2025년 3월 15일(토) 저녁, 6-3, 6-4"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/korda-cobolli-washington-2024-final",
+          "checkedAt": "2026-12-20T21:33:00+09:00",
+          "claims": [
+            "코볼리에게 4-6, 6-2, 6-0 승리",
+            "두 번째 타이틀, 여덟 번째 투어 단식 결승",
+            "아버지 페트르 1992년 같은 대회 우승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-21T03:08:14+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json",
+        "contentHash": "de80c1d4e2603677eff78b8dc9e9182e48d4dcad4317799512da39ffbb7e3fb2"
       },
       "checks": [],
       "deployment": {
@@ -102680,7 +103080,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -104130,9 +104530,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 35 ATP author C6 (executor)",
+      "readerQuestion": "탈론 그릭스푸르는 어떤 타이틀과 결승 기록, 그랜드슬램 성적을 가진 선수인가?",
       "differentiation": null,
       "before": {
         "contentHash": "9c0feaf945578ea9e92637b4c425015f4fcc1bda3a9fe3a6868b3941d0638024",
@@ -104143,18 +104543,91 @@
         "searchSeoHash": "3ae09e4d943b22cc558e88971e4272cd7d7579fe9355aea305e0a848960848b8"
       },
       "after": {
-        "contentHash": "1ec4fd0a26c21bb0c31327995a30a4423223c531bf80c72cb635a9db47eeff5f",
-        "scores": {},
-        "score": null,
+        "contentHash": "41e3f2dd12695fda66bf6417477d4f245945e4f2ca9ecdf00f47737fa329cd84",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 8,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/33456-t.griekspoor",
+          "checkedAt": "2026-12-20T21:20:00+09:00",
+          "claims": [
+            "하를럼 출생, 1.87m, 오른손잡이",
+            "최고 단식 21위·복식 61위",
+            "단식 타이틀 4, 복식 2",
+            "그랜드슬램 단식·복식 연도별 성적 전체"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/tallon-griekspoor/gj37/bio",
+          "checkedAt": "2026-12-20T21:25:00+09:00",
+          "claims": [
+            "2018 바브린카·2019 하차노프·2022 카라체프 로테르담 승리",
+            "2021 챌린저 결승 8-0, 42승 7패",
+            "2023 푸네·스헤르토헨보스 우승, 11월 최고 21위",
+            "2025 인디언웰스 즈베레프 승, 하세 이후 첫 네덜란드 M1000 8강",
+            "2026 몬트리올 즈베레프 승, 두바이 결승 기권"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/griekspoor-struff-brussels-2026-final-sunday",
+          "checkedAt": "2026-12-20T21:36:00+09:00",
+          "claims": [
+            "2026년 10월 25일(일) 슈트루프에게 4-6, 6-3, 6-4 승리",
+            "네 번째 타이틀, 마요르카 이후 첫 타이틀, 랭킹 60위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/medvedev-griekspoor-dubai-2026-final",
+          "checkedAt": "2026-12-20T21:36:00+09:00",
+          "claims": [
+            "2026년 2월 28일 결승 전 기권, 메드베데프 부전승",
+            "4강 루블료프전에서 왼쪽 햄스트링 부상"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/antwerp-2022-doubles-final",
+          "checkedAt": "2026-12-20T21:33:00+09:00",
+          "claims": [
+            "2022년 10월 23일 판더잔트스휠프와 보파나·미델코프 조에 3-6, 6-3, 10-5 승리",
+            "두 선수 모두 첫 투어 복식 결승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/dubai-acapulco-santiago-2024-week-9-doubles",
+          "checkedAt": "2026-12-20T21:30:00+09:00",
+          "claims": [
+            "2024년 3월 2일 슈트루프와 도디그·크라이첵 조에 6-4, 4-6, 10-6 승리"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-21T03:08:14+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json",
+        "contentHash": "41e3f2dd12695fda66bf6417477d4f245945e4f2ca9ecdf00f47737fa329cd84"
       },
       "checks": [],
       "deployment": {
@@ -104168,7 +104641,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -105221,9 +105694,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 35 ATP author C7 (executor)",
+      "readerQuestion": "토미 폴은 어떤 타이틀과 그랜드슬램 성적을 가진 선수인가?",
       "differentiation": null,
       "before": {
         "contentHash": "1144c357023891ac4c4b701ffd90089559af368707ed326fdf4101a0113e960b",
@@ -105234,18 +105707,167 @@
         "searchSeoHash": "1c96b623fbe4317ac9896faa32bab501c72c79b3cb6e99e98120c37e0ba4eb85"
       },
       "after": {
-        "contentHash": "60a4854bdbb0acb864fc49d4fbd8445d444baa12fec0cdb1db14fb4432f7f7f9",
-        "scores": {},
-        "score": null,
+        "contentHash": "f1ec256d1a1f75409762abc49ac27e3f318da1f6613d86f3c2208b6d31ae66fb",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/33541-t.paul",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "부어히스, 1.85m, 오른손",
+            "현재 13위, 최고 8위·복식 97위, 단식 5·복식 0 타이틀",
+            "그랜드슬램 단식·복식 연도별 표"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/tommy-paul/pl56/bio",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-08-27 갱신, 최고 8위(2025년 6월)",
+            "2021 스톡홀름 첫 결승·타이틀, 2024 세 타이틀, 2026 휴스턴·함부르크",
+            "애거시 2003, 로딕 2009, 토론토 4강, 45승, 부상, 주니어 3위, 스매시, 그린빌 클레이, 로딕·취미·팀",
+            "올림픽은 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/15474024e2df40b58dbd3f61bd07e805.pdf",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "결승 전 5승 5패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/paul-shapovalov-stockholm-2021-final",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2021-11-13(토) 샤포발로프 6-4, 2-6, 6-4, 첫 결승·첫 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/paul-de-minaur-acapulco-2023-final",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "토요일 밤 결승, 드 미노에게 3-6, 6-4, 6-1 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/cerundolo-paul-eastbourne-2023-final",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2023-07-01 세룬돌로에게 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/paul-giron-dallas-2024-final",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2024-02-11 지론 7-6(3), 5-7, 6-3"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/fritz-paul-delray-beach-2024-final",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2024-02-19(월, 비로 하루 연기) 프리츠에게 2-6, 3-6"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/paul-musetti-london-2024-final-sunday",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2024-06-23 무세티 6-1, 7-6(8)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/dimitrov-paul-stockholm-2024-final",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2024-10-20 디미트로프 6-4, 6-3, 1시간 25분, 무실세트, 시즌 세 번째·두 번째 스톡홀름"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/korda-paul-delray-beach-2026-final",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-02-22 코다에게 4-6, 3-6"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/paul-burruchaga-houston-2026-final-sunday",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "부루차가 6-1, 3-6, 7-5, 챔피언십 포인트 3개, 다섯 번째·첫 클레이 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/paul-buse-hamburg-2026-final",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-05-23(토) 예선 통과자 부세에게 6-7(6), 6-4, 3-6"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/cerundolo-paul-queens-club-2026-final-sunday",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "11번째 결승, 세룬돌로에게 패, 9연승 끊김"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/fritz-paul-lebron-olympics-2024",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "미국이 2024 파리 올림픽 남자 복식 동메달(페이지 누락 확인용)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-21T03:08:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json",
+        "contentHash": "f1ec256d1a1f75409762abc49ac27e3f318da1f6613d86f3c2208b6d31ae66fb"
       },
       "checks": [],
       "deployment": {
@@ -105259,7 +105881,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -105388,9 +106010,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 35 ATP author C6 (executor)",
+      "readerQuestion": "위고 욍베르는 어떤 타이틀과 결승 기록, 그랜드슬램 성적을 가진 선수인가?",
       "differentiation": null,
       "before": {
         "contentHash": "3c477b163cd229367084a9296170bb55fbf881a16a48fb8fb10f135782e51668",
@@ -105401,18 +106023,83 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "c63ab6101352848af8ea1e78bb3043688ecdf278cffb930465176a4ee425af4c",
-        "scores": {},
-        "score": null,
+        "contentHash": "a037453ec48c93380e4c9a4c9a375341e86acf3939fed424d276b355f44ea14a",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/36307-u.humbert",
+          "checkedAt": "2026-12-20T22:10:00+09:00",
+          "claims": [
+            "메스 출생, 1.87m, 왼손잡이",
+            "최고 단식 13위·복식 348위, 현재 단식 38위",
+            "단식 타이틀 7, 복식 0",
+            "그랜드슬램 단식·복식 연도별 성적 전체(US오픈 복식 기록 없음), WebFetch 저장본 2026-11-27"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-HF-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/ugo-humbert/hh26/bio",
+          "checkedAt": "2026-12-20T22:11:00+09:00",
+          "claims": [
+            "결승 전적 7-5",
+            "2024년 4월 최고 13위, 2023년 11월 톱20",
+            "2020 오클랜드(21세)·안트베르펜(에번스전 매치 포인트 4개 방어), 2021 할레(6위 즈베레프·7위 루블료프 승), 2023 메스, 2024 두바이·마르세유",
+            "프랑스 실내 하드코트 13연승(메스 2023·마르세유 2024 포함)",
+            "2024 파리 첫 M1000 결승; 바이오 갱신일 2026-08-27"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-HF-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/humbert-medjedovic-marseille-2025-final",
+          "checkedAt": "2026-12-20T22:12:00+09:00",
+          "claims": [
+            "2025년 2월 16일 메제도비치에게 7-6(4), 6-4 승리",
+            "일곱 번째 투어 타이틀, 실내 네 번째",
+            "전년 파리 M1000 결승에서 즈베레프에게 패배"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-HF-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/bublik-humbert-dubai-2024-final-saturday",
+          "checkedAt": "2026-12-20T22:12:00+09:00",
+          "claims": [
+            "2024년 3월 2일(토) 부블리크에게 6-4, 6-3 승리",
+            "투어 결승 6전 전승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-HF-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/bergs-humbert-eastbourne-2026-final",
+          "checkedAt": "2026-12-20T22:13:00+09:00",
+          "claims": [
+            "2026년 6월 28일 이스트본 결승 베르흐스 3-6, 6-1, 6-4 승리(이전 리뷰 확인분 승계)",
+            "ATP 뉴스 검색(atptour.com 한정)에서 이스트본 이후 욍베르 결승 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-HF-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-21T03:11:44+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-HF-editorial-review.json",
+        "contentHash": "a037453ec48c93380e4c9a4c9a375341e86acf3939fed424d276b355f44ea14a"
       },
       "checks": [],
       "deployment": {
@@ -105426,7 +106113,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106917,9 +107604,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 35 ATP author C5 (executor)",
+      "readerQuestion": "장즈전은 어떤 기록을 가진 중국 선수이고 지금은 어떤 상태인가?",
       "differentiation": null,
       "before": {
         "contentHash": "96b2929b7a3a5e0a6b5958ae65c5a0ec46b991004f892f44ef53b3d50c3b1568",
@@ -106930,18 +107617,58 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "74cd8a421d89f66104583b29dd6e4374a1bacc01c2ac7d065003d59f266d3c59",
-        "scores": {},
-        "score": null,
+        "contentHash": "bcb51d2b64dd1b482dc4647187fdf3dc6e5364a40c355da97acfe62216079a7b",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/zhizhen-zhang/z371/bio",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2026-05-22 갱신본 재확인",
+            "ZZZ: 이름에 Z가 세 개",
+            "2021 윔블던 예선 통과, 2022 US오픈 예선 통과자 Wu와 본선"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/32885-z.zhang",
+          "checkedAt": "2026-12-20T14:30:00+09:00",
+          "claims": [
+            "2021 윔블던 1회전, 2022 US오픈 1회전(그 해 다른 그랜드슬램 기록 없음)",
+            "현재 159위·358위, 최고 31위·47위, 단식 0·복식 1 타이틀",
+            "나머지 그랜드슬램 표는 review-C5 확인과 동일"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/cilic-zhang-hangzhou-2024-final-tuesday",
+          "checkedAt": "2026-12-20T12:59:00+09:00",
+          "claims": [
+            "review-C5에서 확인(이번에 재열람 안 함): 항저우 2024 결승, 마르세유 2024 복식 리포트, 상하이 2026 미디어 노트, 2025 상하이 특집"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-21T03:08:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json",
+        "contentHash": "bcb51d2b64dd1b482dc4647187fdf3dc6e5364a40c355da97acfe62216079a7b"
       },
       "checks": [],
       "deployment": {
@@ -106955,7 +107682,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
