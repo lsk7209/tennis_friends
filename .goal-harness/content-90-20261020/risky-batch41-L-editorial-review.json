@@ -1,0 +1,468 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-23T21:49:43+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "batch 41 group L: berrettini (first review) + musetti, tiafoe (re-review after fix)",
+  "sourceAccess": "WebFetch로 직접 재확인: 롤랑가로스 선수 페이지 2개(42340-l.musetti, 35361-f.tiafoe), ATP 기사(신시내티 2025 복식 결승, 홍콩 2026 복식 결승, 홍콩 2026 단식 결승, 리옹 2026 결승, 파리 올림픽 동메달 결정전, 호주오픈 2026 8강 조코비치전, 무세티 2026년 11월 5일 특집, 데이비스컵 2026 결승 복식, 할레 2026 결승, US오픈 2026 4강 셸턴전, 니토 ATP 파이널스 2026 알카라스·코볼리·메드베데프전, 티아포 ATP 파이널스 진출 기사 2026년 11월 6일), ATP 2026 신시내티 결승 미디어 노트 PDF. 요일은 스크립트로 달력 계산 확인. ATP 홍콩 대회 페이지와 ATP 바이오 2개는 이번에 다시 열지 않음(1차 검수에서 확인, 홍콩 250 등급은 복식 결승 기사로 확인). 웹 검색 3회(atptour.com 한정). 내부 링크 6개(/players/carlos-alcaraz, alexander-bublik, taylor-fritz, ben-shelton, jannik-sinner, arthur-fils) 모두 저장소에 존재.",
+  "items": [
+    {
+      "route": "/players/matteo-berrettini",
+      "contentHash": "a615d06e4da194496ee2aa8679f275c32b32ca7bc771b092ffc1368ce2334ba6",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "vetoes": [],
+      "strengths": [
+        "롤랑가로스 공식 페이지의 그랜드슬램 단식·복식 연도별 표와 대회별 최고 성적(호주오픈 4강 2022, 롤랑가로스 8강 2021·2026, 윔블던 결승 2021, US오픈 4강 2019, 복식 AO 1회전 2019·RG 2회전 2019·윔블던 1회전 2018·US오픈 2회전 2018)이 모두 일치합니다.",
+        "2021 마드리드 결승(5월 9일, 7-6(8), 4-6, 3-6)과 2021 윔블던 결승(7-6(4), 4-6, 4-6, 3-6)이 상대·점수 모두 ATP 기사와 결과 페이지와 맞고, 큰 대회 결승은 이 두 개뿐입니다.",
+        "커리어 최고 6위, 단식 타이틀 10개(잔디 4개), 복식 타이틀 2개·복식 최고 105위, 현재 42위, 2026년 22승 18패, 2027 호주오픈 불참 등 수치가 공식 바이오·롤랑가로스 페이지·12월 18일 ATP 기사와 일치합니다.",
+        "부상 이력(2020 탈장·사타구니, 2022년 3월 오른손 수술, 2026 팔꿈치)을 진단이나 예후 해석 없이 공식 문장 그대로 전달했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "whyNotable > ATP 투어 타이틀 합계",
+          "reason": "단식 타이틀 10개는 맞지만 투어 결승 전체 수(결승 전적)가 없어 '결승 합계' 요구를 절반만 충족합니다. 공식 페이지가 전적을 주는지 확인하지 않았습니다.",
+          "fix": "ATP 미디어 노트(대회별 Talking Points PDF 등)에서 '… in finals' 전적을 찾아 날짜와 함께 적거나, 공식 전적을 찾지 못했다고 밝히세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable > 큰 대회 결승 표 출처",
+          "reason": "윔블던 결승 점수를 ATP 결과 페이지(세트 칸이 분리되지 않은 평문)와 회고 기사로만 뒷받침했고 wimbledon.com 등 대회 공식 기록을 쓰지 않았으며 결승 날짜도 비어 있습니다.",
+          "fix": "wimbledon.com 결승 기록이나 ATP 결승 당일 기사로 점수와 경기일(2021년 7월 11일)을 확인해 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "whyNotable > ATP 투어 타이틀 합계, recentForm",
+          "reason": "타이틀 10개 중 퀸스 2개만 이름이 있고, 결승 전적과 2026년 윔블던·US오픈 탈락 상대가 없어 독자가 커리어 규모를 가늠하기 어렵습니다.",
+          "fix": "타이틀 10개의 연도·대회 목록(공식 출처)과 2026년 그랜드슬램 탈락 상대(윔블던 디미트로프 등 ATP 기사)를 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory",
+          "reason": "2018년 첫 타이틀부터 2024년 3개 타이틀(복귀 시즌)까지의 타이틀 흐름이 빠져 연도별 성장사가 비어 있는 해가 있습니다.",
+          "fix": "2018·2019·2024년 타이틀 항목을 공식 출처로 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable > 큰 대회 결승 표",
+          "reason": "'결과' 칸의 '결승 진출(패)'는 표현이 중복되고 어색합니다.",
+          "fix": "'준우승' 또는 '결승 패'처럼 간결하게 쓰세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "playStyle > 경기 영상을 볼 때 적어 볼 항목",
+          "reason": "관찰 체크리스트가 세 선수 페이지에서 거의 같아 이 선수만의 정보 의도와 연결이 약합니다.",
+          "fix": "잔디 42승 12패나 타이브레이크가 결정적이던 마드리드·윔블던 결승과 연결한 항목으로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-berrettini",
+          "url": "https://www.rolandgarros.com/en-us/players/29046-m.berrettini",
+          "official": true,
+          "checkedAt": "2026-12-23T13:05:00+09:00",
+          "claims": [
+            "로마 출신, 1.95m, 오른손",
+            "최고 6위, 현재 42위, 단식 타이틀 10·복식 타이틀 2, 복식 최고 105위",
+            "그랜드슬램 단식·복식 연도별 표(페이지 표와 일치)"
+          ]
+        },
+        {
+          "id": "atp-bio-berrettini",
+          "url": "https://www.atptour.com/en/players/matteo-berrettini/bk40/bio",
+          "official": true,
+          "checkedAt": "2026-12-23T13:05:00+09:00",
+          "claims": [
+            "2026년 8월 27일 갱신, 2022 AO 4강 뒤 최고 6위",
+            "타이틀 10개 중 잔디 4개, 잔디 42-12, 퀸스 2021·2022(첫 두 출전 우승 오픈 시대 최초)",
+            "윔블던 2021 이탈리아 남자 첫 결승·파나타 1976 이후 첫 GS 결승, 4개 GS 모두 8강 첫 이탈리아 남자",
+            "2019 ATP 파이널스 팀 승리·기량발전상, 2020 탈장/사타구니, 2022년 3월 오른손 수술, 2023 유나이티드컵 루드 승리, 데이비스컵 2024·2025 8-0, 2025 몬테카를로 즈베레프 승리"
+          ]
+        },
+        {
+          "id": "atp-madrid21",
+          "url": "https://www.atptour.com/en/news/zverev-berrettini-madrid-2021-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-23T13:05:00+09:00",
+          "claims": [
+            "2021년 5월 9일 즈베레프 6-7(8), 6-4, 6-3 승, 첫 M1000 결승, 8연승"
+          ]
+        },
+        {
+          "id": "atp-wim21-results",
+          "url": "https://www.atptour.com/en/scores/archive/wimbledon/540/2021/results",
+          "official": true,
+          "checkedAt": "2026-12-23T13:05:00+09:00",
+          "claims": [
+            "2021 윔블던 결승 조코비치 승, 세트 숫자 6(6)·6·6·6 대 7·4·4·3 — 7-6(4), 4-6, 4-6, 3-6과 합치"
+          ]
+        },
+        {
+          "id": "atp-berrettini-ao27",
+          "url": "https://www.atptour.com/en/news/berrettini-australian-open-2027-withdrawal",
+          "official": true,
+          "checkedAt": "2026-12-23T13:05:00+09:00",
+          "claims": [
+            "2026년 12월 18일 게시, 팔꿈치 부상으로 2027 AO 불참, 현재 42위, 2026년 22-18, 파리 2회전 욍베르 승리 뒤 기권, 데이비스컵 8강 바바소리와 한국전 복식 승리"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "total": 93,
+      "verdict": "PASS"
+    },
+    {
+      "route": "/players/lorenzo-musetti",
+      "contentHash": "c8cf9a799d7c567a1f314accc4b85f4208014ce366d0a548ed57720c9987e9f7",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "vetoes": [],
+      "strengths": [
+        "1차 검수의 거부 사유였던 2025 신시내티 마스터스 1000 복식 결승(소네고와 함께, 멕티치·램에게 6-4, 3-6, [5-10] 패, 일요일 8월 17일 경기)이 표·성장사·FAQ에 모두 들어갔고, ATP 기사(8월 18일 게시, '일요일' 경기)와 날짜·상대·점수가 일치합니다.",
+        "복식 타이틀 1개가 2026년 1월 11일 홍콩(ATP 250) 소네고와의 우승(하차노프·루블료프 상대 6-4, 2-6, [10-1], 첫 투어 복식 타이틀, 단식 결승 약 한 시간 뒤)으로 ATP 기사와 정확히 맞게 특정됐습니다.",
+        "올림픽 동메달 결정전(2024년 8월 3일 토요일, 오제알리아심 6-4, 1-6, 6-3)과 '대회 도중 즈베레프를 꺾는 등' 표현이 ATP 기사와 맞고, 라운드를 지어내지 않았습니다.",
+        "2026 부상 서술(호주오픈 8강 1월 28일 6-4, 6-3, 1-3 기권·오른쪽 다리 윗부분, 11월 5일 ATP 기사의 롤랑가로스·잔디 시즌 결장과 25위 하락)이 ATP 원문 표현 그대로이며, 롤랑가로스 공식 표(2026 AO 8강·USO 2회전, RG·윔블던 미출전)와도 맞습니다.",
+        "데이비스컵을 결승 표에서 분리해 '이 범위의 결승에서 우승한 적이 없다'는 문장의 모순이 해소됐고, 3승 7패가 홍콩 기사 2승 7패 + 리옹 우승(리옹 기사의 '결승 7연패 마감'과도 일치)이라는 편집부 계산임을 본문과 FAQ에 모두 밝혔습니다.",
+        "그랜드슬램 단식·복식 대회별 최고 성적이 롤랑가로스 공식 연도별 표와 모든 연도까지 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable > 큰 대회 결승 표",
+          "reason": "큰 대회 결승이 두 번뿐이라는 완결성은 ATP 기사 검색에 기대고 있고, ATP 타이틀·결승 공식 목록 페이지(빈 템플릿)로 교차 확인되지 않았습니다. 본문도 '편집부가 확인한 결승은 위 두 번'으로 한정해 정직하게 적었습니다.",
+          "fix": "ATP 타이틀·결승 페이지나 ATP 미디어 노트(결승 전적 표기)를 확보하면 출처로 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm 마지막 항목",
+          "reason": "현재 순위 27위에 기준일이 없고, 같은 섹션의 11월 5일 ATP 기사 '25위' 수치와 함께 놓여 독자가 어느 쪽이 최신인지 판단하기 어렵습니다.",
+          "fix": "ATP 순위 기준일(예: 시즌 종료 순위 발표일)을 확인해 함께 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable > ATP 투어 타이틀과 결승 합계",
+          "reason": "단식 타이틀 3개의 결승 상대·점수가 합계 항목에 없습니다(리옹만 recentForm에 점수가 있음).",
+          "fix": "함부르크·나폴리 결승 상대와 점수를 공식 출처로 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 2026년",
+          "reason": "11월 5일 ATP 기사가 적은 2026년 클레이 시즌 복귀(바르셀로나·마드리드·로마 6승) 흐름이 빠져 부상 사이의 경기력 맥락이 얇습니다.",
+          "fix": "ATP 기사 근거로 클레이 시즌 복귀 성적 한 줄을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "whyNotable > 큰 대회 결승 표",
+          "reason": "마스터스 1000 4강 이상 기록(2025 마드리드·로마 등)의 상대·결과가 없어 큰 대회 성적의 깊이가 결승 2경기에 머뭅니다.",
+          "fix": "바이오에 적힌 2025 클레이 마스터스 4강 결과를 공식 기사로 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable > 복식 타이틀 항목, 결승 표 아래 문단",
+          "reason": "'대회 등급은 ATP 홍콩 대회 페이지의 250 표시 기준', '편집부가 ATP 공식 기사로 확인한 결승은 위 두 번입니다' 같은 검증 과정 메모가 독자 문장에 섞여 있습니다.",
+          "fix": "과정 메모는 줄이고 '(ATP 250, ATP 기사)'처럼 출처 표기로 정리하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "playStyle > 경기 영상을 볼 때 적어 볼 항목",
+          "reason": "관찰 체크리스트가 다른 선수 페이지와 거의 같아 이 선수에 대한 독자 질문과 연결이 약합니다.",
+          "fix": "무세티 경기(예: 클레이 장기 랠리, 2026 부상 복귀 경기)에 맞춘 항목으로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-musetti",
+          "url": "https://www.rolandgarros.com/en-us/players/42340-l.musetti",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "카라라, 1.85m, 오른손, 최고 5위, 현재 27위, 단식 타이틀 3·복식 1, 복식 최고 83위",
+            "그랜드슬램 단식·복식 연도별 표(페이지 표와 일치, 2026 AO QF·USO 2R, RG·W 미출전)"
+          ]
+        },
+        {
+          "id": "atp-cin25-dbl",
+          "url": "https://www.atptour.com/en/news/cincinnati-2025-doubles-final",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "멕티치·램이 무세티·소네고에 4-6, 6-3, 10-5 승, 일요일 경기, 2025년 8월 18일 게시"
+          ]
+        },
+        {
+          "id": "atp-hk26-dbl",
+          "url": "https://www.atptour.com/en/news/brisbane-hong-kong-2026-doubles-finals",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "2026년 1월 11일(일) 홍콩(ATP 250) 무세티·소네고가 하차노프·루블료프에 6-4, 2-6, 10-1 승, 첫 투어 복식 타이틀, 단식 결승 약 1시간 뒤"
+          ]
+        },
+        {
+          "id": "atp-hk26",
+          "url": "https://www.atptour.com/en/news/musetti-bublik-hong-kong-2026-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "2026년 1월 11일 부블리크 7-6(2), 6-3 승, 무세티 '2-7 in tour-level finals', 결승 7연패"
+          ]
+        },
+        {
+          "id": "atp-lyon26",
+          "url": "https://www.atptour.com/en/news/fritz-musetti-lyon-2026-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "2026년 10월 25일 리옹(ATP 250) 프리츠에 6-3, 6-4, 세 번째 타이틀, 결승 7연패 마감, 2022년 이후 첫 타이틀 → 3승 7패 계산 확인"
+          ]
+        },
+        {
+          "id": "atp-oly24-bronze",
+          "url": "https://www.atptour.com/en/news/musetti-auger-aliassime-paris-olympics-2024-bronze-medal-match",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "2024년 8월 3일(토) 오제알리아심에 6-4, 1-6, 6-3, 즈베레프 승리는 대회 중(라운드 미기재), 1924년 이후 이탈리아 첫 테니스 메달"
+          ]
+        },
+        {
+          "id": "atp-ao26-qf",
+          "url": "https://www.atptour.com/en/news/djokovic-musetti-australian-open-2026-qf",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "2026년 1월 28일(수) 8강, 6-4, 6-3, 1-3 상황 기권, 3세트 셋째 게임 오른쪽 다리 윗부분 부상으로 보임"
+          ]
+        },
+        {
+          "id": "atp-feature-nov26",
+          "url": "https://www.atptour.com/en/news/musetti-feature-paris-2026",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "2026년 11월 5일 게시, 또 다른 다리 부상으로 롤랑가로스·잔디 시즌 전체 결장, 25위까지 하락"
+          ]
+        },
+        {
+          "id": "atp-dc26",
+          "url": "https://www.atptour.com/en/news/spain-italy-davis-cup-2026-final-doubles",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "2026년 11월 29일 볼로냐, 무세티·바바소리가 알카라스·그라놀레르스에 6-2, 7-5, 이탈리아 2-1 우승, 무세티 첫 단식 호다르 승"
+          ]
+        },
+        {
+          "id": "atp-search-m1000-dbl",
+          "url": "https://www.atptour.com/en/news/musetti-de-minaur-monte-carlo-2025-saturday",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "ATP 검색(마스터스 복식 결승)에서 신시내티 2025 외 추가 큰 대회 결승 결과 없음(검색 결과 기준)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "total": 93,
+      "verdict": "PASS"
+    },
+    {
+      "route": "/players/frances-tiafoe",
+      "contentHash": "adedbea37af055faa24409bddce7c2024c3032ee0b7121178c0d12cf7520301e",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "vetoes": [],
+      "strengths": [
+        "1차 검수의 거부 사유였던 US오픈 4강 날짜가 2026년 9월 11일(금)로 고쳐졌고, ATP 기사(9월 12일 게시, '금요일 저녁' 경기, 셸턴 4-6, 6-3, 6-3, 7-5 승)와 일치합니다.",
+        "ATP 공식 2026 신시내티 결승 미디어 노트(8월 23일)의 'fifth and biggest ATP Tour title (4-8 in finals)' 문구를 정확히 인용했고, 결승 패배 후 4승 9패를 편집부 계산으로 표기했습니다. 시즌 성적(노트 37-15 → 최종 45-23)과 11월 6일 ATP 기사의 2026년 결승 목록(할레·신시내티·아카풀코)으로 이후 추가 결승이 없음을 확인할 수 있어 계산이 맞습니다.",
+        "니토 ATP 파이널스 조별 리그 3경기(11월 16일 월 알카라스 2-6, 2-6 패, 11월 18일 수 코볼리 7-6(6), 6-0 승, 11월 20일 금 메드베데프 3-6, 4-6 패, 이반 렌들 그룹, 1승 2패 탈락)의 날짜·점수가 ATP 기사 3건과 모두 일치합니다.",
+        "마스터스 1000 결승 두 번(2024년 8월 19일 시너전, 2026년 8월 23일 필스전)과 할레(6월 21일, 프리츠 6-4, 6-4, 250 초과 결승 0승 4패 뒤 첫 우승)가 ATP 기사와 맞습니다.",
+        "그랜드슬램 단식·복식 대회별 최고 성적이 롤랑가로스 공식 연도별 표와 모든 연도까지 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable > 투어 단식 결승 성적",
+          "reason": "4승 9패가 2026년 12월 23일에도 유효하다는 판단은 11월 6일 기사 목록과 시즌 흐름에 기댄 편집부 확인이며 ATP 결승 공식 목록으로 교차 확인되지 않았습니다(본문에 '편집부 확인'으로 정직하게 표기됨).",
+          "fix": "시즌 종료 뒤 ATP 미디어 노트나 타이틀·결승 페이지에서 결승 전적을 확보하면 출처로 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable > 투어 단식 결승 성적",
+          "reason": "2026년 아카풀코 결승을 이름만 들고 결과(플라비오 코볼리에게 패)를 적지 않아 독자가 결승 패배 목록을 이해하기 어렵습니다.",
+          "fix": "ATP 기사(cobolli-tiafoe-acapulco-2026-final)로 아카풀코 결승 상대·결과를 한 줄 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm 마지막 항목",
+          "reason": "현재 순위 8위에 기준일이 없습니다.",
+          "fix": "ATP 시즌 종료 순위 기준일을 확인해 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "whyNotable > ATP 투어 타이틀 합계",
+          "reason": "할레 전 'ATP 250 초과 등급 결승 4패'의 대회·연도가 신시내티 2024 외에는 드러나지 않습니다.",
+          "fix": "나머지 500급 결승 패배의 대회·연도를 공식 출처로 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 2025년",
+          "reason": "2025년 항목이 롤랑가로스 8강 하나뿐입니다.",
+          "fix": "2025년 주요 결과를 공식 출처로 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "선수 이름 표기",
+          "reason": "1차 검수의 필수 수정 항목이었던 한글 표기 통일이 이행되지 않았습니다. 이 페이지는 '프란시스 티아포', 같은 사이트 다른 선수 페이지(male.ts 14곳, new-30.ts 2곳)는 '프랜시스 티아포'로 적어 엇갈립니다.",
+          "fix": "사이트 전체 표기를 하나로 통일하고 다른 쪽은 SEO 별칭으로만 두세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "playStyle > 경기 영상을 볼 때 적어 볼 항목",
+          "reason": "관찰 체크리스트가 신시내티 타이브레이크 한 줄을 빼면 다른 선수 페이지와 거의 같습니다.",
+          "fix": "US오픈·하드코트 경기 특성과 연결한 항목으로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-tiafoe",
+          "url": "https://www.rolandgarros.com/en-us/players/35361-f.tiafoe",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "하이엇츠빌, 1.87m, 오른손, 최고·현재 8위, 단식 타이틀 4·복식 0, 복식 최고 160위",
+            "그랜드슬램 단식·복식 연도별 표(페이지 표와 일치, 2026 AO 3R·RG 4R·W 3R·USO SF)"
+          ]
+        },
+        {
+          "id": "atp-cin26-notes",
+          "url": "https://www.atptour.com/-/media/5176579f37f04165951367c3b09fd6a2.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "2026년 8월 23일 신시내티 Day 11 노트: 'fifth and biggest ATP Tour title (4-8 in finals)', 2026 성적 37-15, 두 번째 M1000 결승"
+          ]
+        },
+        {
+          "id": "atp-uso26-sf",
+          "url": "https://www.atptour.com/en/news/shelton-tiafoe-us-open-2026-sf-friday",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "2026년 9월 12일 게시, 금요일 저녁(9월 11일) 경기, 셸턴 4-6, 6-3, 6-3, 7-5 승"
+          ]
+        },
+        {
+          "id": "atp-atpf26-alcaraz",
+          "url": "https://www.atptour.com/en/news/alcaraz-tiafoe-nitto-atp-finals-2026-monday",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "2026년 11월 16일(월) 알카라스 6-2, 6-2 승, 이반 렌들 그룹, 티아포 데뷔"
+          ]
+        },
+        {
+          "id": "atp-atpf26-cobolli",
+          "url": "https://www.atptour.com/en/news/cobolli-tiafoe-nitto-atp-finals-2026-wednesday",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "2026년 11월 18일(수) 티아포가 코볼리에 7-6(6), 6-0, 첫 승, 그룹 1승 1패"
+          ]
+        },
+        {
+          "id": "atp-atpf26-medvedev",
+          "url": "https://www.atptour.com/en/news/medvedev-tiafoe-nitto-atp-finals-2026-friday",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "2026년 11월 20일(금) 메드베데프 6-3, 6-4 승, 티아포 탈락, 시즌 45-23, 알카라스전 패배 언급"
+          ]
+        },
+        {
+          "id": "atp-qual26",
+          "url": "https://www.atptour.com/en/news/tiafoe-nitto-atp-finals-2026-qualification",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "2026년 11월 6일 게시, 'He won the title in Halle and also made finals in Cincinnati and Acapulco'"
+          ]
+        },
+        {
+          "id": "atp-halle26",
+          "url": "https://www.atptour.com/en/news/fritz-tiafoe-halle-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "2026년 6월 21일 프리츠에 6-4, 6-4, 커리어 최대 타이틀, 앞선 3개 모두 250, 250 초과 결승 0-4"
+          ]
+        },
+        {
+          "id": "atp-aca26-search",
+          "url": "https://www.atptour.com/en/news/cobolli-tiafoe-acapulco-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T14:10:00+09:00",
+          "claims": [
+            "검색 결과 제목: 코볼리가 티아포를 꺾고 아카풀코 2026 우승(할레 전 250 초과 결승 패배와 4-8 전적에 포함됨)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "total": 93,
+      "verdict": "PASS"
+    }
+  ],
+  "reviewStages": [
+    {
+      "file": "review-L.json",
+      "reviewedAt": "2026-12-23T21:40:29+09:00"
+    },
+    {
+      "file": "review-L2.json",
+      "reviewedAt": "2026-12-23T21:49:43+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-23T21:49:43+09:00",
+  "postReviewEdits": []
+}
