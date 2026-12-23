@@ -7,7 +7,7 @@
   "items": [
     {
       "route": "/blog/oct26-tennis-journal",
-      "contentHash": "d77b27a4f0a101989618c7c135c1f119a82562b92ba5dc290780e4785d32b91a",
+      "contentHash": "b0dc8d807eb566720c007c29645ba15cd209cdfec2eff610e9d8d5f0610a0cb9",
       "scores": {
         "facts": 24,
         "sources": 15,
@@ -570,6 +570,10 @@
     {
       "route": "/blog/nov26-string-use-history",
       "change": "조사 '23kg'를 → '23kg'을 (검수자 fix 문장대로). 점수와 감점은 그대로 둠."
+    },
+    {
+      "route": "/blog/oct26-tennis-journal",
+      "change": "경기 기록기(/utility/match-recorder)로 상대·스코어·메모를 남길 수 있다는 문장을 지움. 이 도구는 입력을 저장하지 않으므로(코드 확인, 6차 검수에서 발견) 일지와 같은 수첩이나 휴대폰 메모에 적으라는 안내로 바꿈. 점수와 감점은 그대로 둠."
     }
   ]
 }

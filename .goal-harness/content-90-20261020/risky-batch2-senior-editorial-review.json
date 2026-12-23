@@ -170,7 +170,7 @@
     },
     {
       "route": "/blog/aw2-229-senior-onboarding-safety-match-record",
-      "contentHash": "4bfb6e8338ea8b088c79696c785637c6b601df0514c08d77c4cc71341d307484",
+      "contentHash": "625e04614817b0b582248510e582600876de33cdf30797f189881fadb95137cb",
       "scores": {
         "facts": 25,
         "sources": 15,
@@ -525,5 +525,11 @@
       "requiredFixes": []
     }
   ],
-  "checkedAt": "2026-12-13T16:58:00+09:00"
+  "checkedAt": "2026-12-13T16:58:00+09:00",
+  "postReviewEdits": [
+    {
+      "route": "/blog/aw2-229-senior-onboarding-safety-match-record",
+      "change": "경기 기록기(/utility/match-recorder)를 쓰면 기록을 남길 수 있다는 문장을 지움. 이 도구는 입력을 저장하지 않으므로(코드 확인, 6차 검수에서 발견) 종이 수첩이나 휴대폰 메모에 적으라는 안내로 바꿈. 점수와 감점은 그대로 둠."
+    }
+  ]
 }

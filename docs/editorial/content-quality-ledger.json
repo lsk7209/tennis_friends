@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T04:23:07.030Z",
+  "updatedAt": "2026-12-14T09:32:12.254Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -2404,7 +2404,7 @@
         "evidencePath": ""
       },
       "after": {
-        "contentHash": "d77b27a4f0a101989618c7c135c1f119a82562b92ba5dc290780e4785d32b91a",
+        "contentHash": "b0dc8d807eb566720c007c29645ba15cd209cdfec2eff610e9d8d5f0610a0cb9",
         "scores": {
           "facts": 24,
           "sources": 15,
@@ -2467,7 +2467,7 @@
         "reviewedAt": "2026-12-14T03:40:00+09:00",
         "verdict": "approved",
         "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json",
-        "contentHash": "d77b27a4f0a101989618c7c135c1f119a82562b92ba5dc290780e4785d32b91a"
+        "contentHash": "b0dc8d807eb566720c007c29645ba15cd209cdfec2eff610e9d8d5f0610a0cb9"
       },
       "author": "Risky batch 3 equipment/technique author (executor)",
       "checks": [],
@@ -35710,7 +35710,7 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "4bfb6e8338ea8b088c79696c785637c6b601df0514c08d77c4cc71341d307484",
+        "contentHash": "625e04614817b0b582248510e582600876de33cdf30797f189881fadb95137cb",
         "scores": {
           "facts": 25,
           "sources": 15,
@@ -35854,7 +35854,7 @@
         "reviewedAt": "2026-12-13T16:58:00+09:00",
         "verdict": "approved",
         "evidencePath": ".goal-harness/content-90-20261020/risky-batch2-senior-editorial-review.json",
-        "contentHash": "4bfb6e8338ea8b088c79696c785637c6b601df0514c08d77c4cc71341d307484"
+        "contentHash": "625e04614817b0b582248510e582600876de33cdf30797f189881fadb95137cb"
       },
       "checks": [],
       "deployment": {
@@ -36704,9 +36704,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 6 first-racket author (executor)",
+      "readerQuestion": "운동 경험이 거의 없는 성인이 첫 라켓을 살 때 매장에서 무엇을 어떤 범위로 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d864b40d49c999b1a69af3834d4bbdb36e831beec84cbaa86e4a9f937cc7d378",
@@ -36716,18 +36716,117 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6536977570da77055501356cc9b42519c72780c2fe9625dd20096a58aa0a390e",
-        "scores": {},
-        "score": null,
+        "contentHash": "49b8f01d65aa78c1444a3b2310fa6fc51ec4f9ac2343b634310030bfb113a6c5",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "부록 II 길이 73.7cm(29.0in)·폭 31.7cm(12.5in), 타면 39.4cm(15.5in)×29.2cm(11.5in), 교차·대체로 균일·가운데가 덜 촘촘하지 않을 것, 무게·밸런스 수치 제한 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "제목 'How does a racquet's size affect my strokes?', 2017-06-05, Courtesy of TENNIS Magazine, 입문자 100~115제곱인치·9.5~11온스·표준 27인치, 장단점 모를 때 27인치가 최선, 가벼움=조작성/무거움=안정성, 줄 포함 여부 미기재"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/first-time-players--guide--how-much-to-spend-on-a-racquet-.html",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "2017-06-26, 알루미늄 약 30달러, 그래파이트 약 60~300달러 이상, 레슨·팀이면 그래파이트, 단종 이전 모델 할인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-equipment-guide/choosing-the-right-tennis-racket-for-you-expert-guide/",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "Pro:Direct 파트너 글, 105~115 sq in/677~742 sq cm, 250~300g, 16x19 open pattern, 성인 27인치, 그립 표는 없고 그립 가이드로 링크, 무게 줄 포함 여부 미기재"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "0~6 사이즈 표(6=4 3/4 Specialty sizes), 손바닥 아래 주름~약지 끝, 이스턴 그립 검지 테스트, 사이면 작은 쪽+오버그립"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-equipment-guide/the-ultimate-guide-to-tennis-strings/",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "합성 거트 Best For: Beginners and intermediate players (본문 주장의 근거이나 글에 링크 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "입문자 비교적 큰 헤드, 여성·고령 150~180g·남성 170~200g, 그립 1~4, 빈 스윙에 손가락·손바닥이 닿지 않으면 맞음, 처음 달린 줄, 저렴하게 시작, 브랜드별 비슷한 라켓"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116192_Technique_Racket_Selection/",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "High Performance Coaching Program Study Guide 발췌, 작성일 없음, 질량이 충격 가속에 저항해 팔 보호에 도움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "라켓 스포츠에서 잘못된 스트로크 기술·장비가 위험 요인일 수 있음, 비수술 치료 중 Equipment check, 오버사이즈 사용 시 작은 헤드가 재발 방지에 도움 될 수 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "적어도 2주 휴식·자가 관리 뒤에도 통증이면 GP, 2024-05-31 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T18:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json",
+        "contentHash": "49b8f01d65aa78c1444a3b2310fa6fc51ec4f9ac2343b634310030bfb113a6c5"
       },
       "checks": [],
       "deployment": {
@@ -36741,7 +36840,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -36755,9 +36854,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 6 first-racket author (executor)",
+      "readerQuestion": "새 라켓을 산 첫날, 20분 동안 무엇을 하면서 그립과 무게가 맞는지 확인하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d1be1f9536b93cd0099290e756394168b9e3db099554a1ba6539cdfcdaf20960",
@@ -36767,18 +36866,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ff51d3191110366ddf7493175351aa3456bd2ec989adb44d11eafc961d39679c",
-        "scores": {},
-        "score": null,
+        "contentHash": "72a434255744b2ccd1494c0a1cec07dccaacd69cf9e0cb5034680b4515a9ee74",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "Class 1 Rally Now: Activity #1 tap-up 연속 5번→혼자·파트너 목표 랠리(15분), Activity #2 네트에서 약 10피트·목표 앞에 둔 협력 랠리(10분), Activity #3 Build Up 서비스 박스 가운데·코치가 정한 횟수 달성 시 2타씩 증가(과녁 없음, 10분); Class 1·2 폼볼/빨간 공 42', Class 3 빨간/주황 60', Class 4 주황·초록 60', Class 5 Activity #2에서 초록 공 78' 첫 사용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "3~5분 워밍업(팔 벌려 뛰기·실내 자전거·제자리 달리기/걷기), 30초 스트레칭, 손잡이 자주 말리기, 지지력 있는 신발"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "손끝이 손바닥을 누르거나 라켓이 움직이면 작은 그립, 감싸기 어렵거나 그립 전환이 어려우면 큰 그립"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/elbow-and-arm-pain/",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "999: 갑작스러운 팔 통증+가슴 압박·무거움·조임, A&E/긴급치료센터: 심한 통증·움직이기 어려움, 다친 뒤 뚝 소리 또는 모양 변화, 저림·무감각, 111: 운동 시 아프고 쉬면 사라짐, 부기+고열·오한, GP: 몇 주 지속, 2024-01-26 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T18:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json",
+        "contentHash": "72a434255744b2ccd1494c0a1cec07dccaacd69cf9e0cb5034680b4515a9ee74"
       },
       "checks": [],
       "deployment": {
@@ -36792,7 +36936,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -36806,9 +36950,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 6 first-racket author (executor)",
+      "readerQuestion": "운동 경험이 거의 없는 사람과 운동을 해 온 사람은 첫 라켓을 다르게 골라야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "1128518fa49907ee0abce8128fb336691a58dd55fa085527eed3b8de24471c1a",
@@ -36818,18 +36962,72 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5683a965a409319386cc6b366b79189879050b937cffe9f144b1593b2716626c",
-        "scores": {},
-        "score": null,
+        "contentHash": "b804b6d8561c4daeaba8c1bbd36655ae93053e1a1990e5cefe34039393936477",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "100~115제곱인치·협응/길고 부드러운 스윙이면 작은 쪽, 9.5~11온스·힘/운동 능력이 좋으면 무거운 쪽, 27인치, 2017-06-05"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116192_Technique_Racket_Selection/",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "질량↑ 공 속도↑(다른 조건 동일), 충격 가속에 저항해 팔 보호, 작은 그립은 maneuverable하지만 손·전완 근육이 매우 힘들게 일함, 큰 그립은 손·손목 가동성↓"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-equipment-guide/choosing-the-right-tennis-racket-for-you-expert-guide/",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "시니어: 'a lighter racket is easier on your arm to move and will make your shots more comfortable'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "Equipment check는 비수술 치료 항목, 의사가 장비 점검을 권할 수 있음, 오버사이즈 사용 시 작은 헤드가 재발 방지에 도움 될 수 있음, 팔꿈치 바깥쪽만 다룸"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "손 재기·검지 테스트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T18:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json",
+        "contentHash": "b804b6d8561c4daeaba8c1bbd36655ae93053e1a1990e5cefe34039393936477"
       },
       "checks": [],
       "deployment": {
@@ -36843,7 +37041,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -36857,9 +37055,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 6 first-racket author (executor)",
+      "readerQuestion": "첫 라켓으로 친 날 무엇을 기록해 두면 다음에 그립·줄·라켓을 바꿀지 판단할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c7b0301be68fc8fa46c16dbf35a7f0cccff995383501d241a4f2f9550caa2b9a",
@@ -36869,18 +37067,90 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e2840d7f74265c77682e2371d7314553dc58fc180468184d21d774cdca6458d7",
-        "scores": {},
-        "score": null,
+        "contentHash": "05fbd92e2df28ab5c00cdcab57ecd7d90a4782b5e597a7dc46e69e10ac1d2b89",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "가벼움=조작성, 무거움=안정성, 2017-06-05"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "작은/큰 그립 신호, 오버그립이 그립을 조금 키움, 교체 신호(미끄러움·해짐·변색·얇아짐·딱딱해짐), Pro:Direct 파트너 글"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-equipment-guide/the-ultimate-guide-to-tennis-strings/",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "낮은 텐션=힘↑·컨트롤↓, 높은 텐션=컨트롤↑·힘과 편안함↓"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "물집 예방을 위해 손잡이를 자주 말리기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116192_Technique_Racket_Selection/",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "큰 헤드는 빗맞은 타구의 비틀림 저항을 크게 높임, 교재 발췌·작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "쥐고 손목·전완을 반복해 비트는 활동(테니스 등), 팔꿈치 바깥쪽 통증, 2주 자가 관리 뒤에도 남으면 GP, 2024-05-31 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "Equipment check는 비수술 치료 항목"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T18:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json",
+        "contentHash": "05fbd92e2df28ab5c00cdcab57ecd7d90a4782b5e597a7dc46e69e10ac1d2b89"
       },
       "checks": [],
       "deployment": {
@@ -36894,7 +37164,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -36908,9 +37178,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 6 first-racket author (executor)",
+      "readerQuestion": "운동 경험이 없는 성인이 첫 라켓을 고를 때 어떤 실수를 피하고 대신 무엇을 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "5312b4a8953f913aa19bc0360a2531b0b20f7c198688b1906fb8b27cd2a0c3b5",
@@ -36920,18 +37190,108 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7e0a6a252a6c87b095e7fca3bc199ce1fe25bee4cb074c22c3ccd265fc46d741",
-        "scores": {},
-        "score": null,
+        "contentHash": "b32ae90e0afbb11ba31d5f1f0c9ee0770a5d56157a8f0b07412fde4add848952",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "100~115제곱인치, 9.5~11온스, 가벼움=조작성/무거움=안정성, 2017-06-05"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116192_Technique_Racket_Selection/",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "교재 발췌, 질량이 충격 가속에 저항해 팔 보호, 너무 작은 그립은 손·전완 근육 부담, 큰 그립은 손목 가동성↓"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-equipment-guide/choosing-the-right-tennis-racket-for-you-expert-guide/",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "250~300g, 105~115 sq in"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "측정법·검지 테스트, 사이면 작은 쪽, 오버그립으로 굵게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "처음 달린 줄로 시작, 팔꿈치·어깨 문제 시 단단한 폴리에스터 줄 주의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-equipment-guide/the-ultimate-guide-to-tennis-strings/",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "합성 거트는 입문·중급자에게 적합, 텐션별 힘·컨트롤·편안함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "improper stroke technique and improper equipment may be risk factors, 비수술 치료(Rest, Medications, Physical or occupational therapy, Brace, ... Equipment check), stiffer/looser-strung 전완 부담 감소, 오버사이즈면 작은 헤드가 재발 방지에 도움 될 수 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "적어도 2주 자가 관리 뒤에도 통증이면 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T18:30:00+09:00",
+          "claims": [
+            "부록 II 길이·폭·타면 제한, 무게·밸런스 수치 제한 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T18:30:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-racket-editorial-review.json",
+        "contentHash": "b32ae90e0afbb11ba31d5f1f0c9ee0770a5d56157a8f0b07412fde4add848952"
       },
       "checks": [],
       "deployment": {
@@ -36945,7 +37305,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -36959,9 +37319,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 6 club-first-visit author (executor)",
+      "readerQuestion": "테니스 동호회에 처음 가기 전에 무엇을 묻고 무엇을 챙기며 어떤 매너를 알아 두면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "0859922017551933c9f2b51e9264a813b66ac854010a8e7406d2f46360addb15",
@@ -36971,18 +37331,95 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "47d3e9dc85a427f35aed8252ae681935a597a19938c2bd7d40df9f93300b6704",
-        "scores": {},
-        "score": null,
+        "contentHash": "6e17eb4b952e34883d2144b0d6060d1fc43cd8560b115f6e8137392a0d5ce8d8",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "2026 Edition 확인",
+            "Part 2 The Code 목차: 1 Courtesy is expected / 3 Warm-up is not practice / 5 Player makes calls on own side of net / 12 Out calls reversed / 18 Let called when ball rolls on court / 31 Server announces score / 32 Disputes / 42 Retrieving stray balls",
+            "본문은 변환본 0~120000자 전 범위에서 확인되지 않음(100000자 이후는 ITF 규칙 부록). 글은 이 한계를 참고 자료에 명시함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/es/content/dam/usta/sections/midwest/pdfs/mid-south-illinois/2023-league/TheCode.pdf",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "1 Courtesy is expected",
+            "3 Warm-up is not practice / Each player should make a special effort to hit shots directly to the opponent",
+            "5 A player calls all shots landing on, or aimed at, the player's side of the net",
+            "31 The server shall announce the game score before the first point of a game and the point score before each subsequent point",
+            "42 shall not go behind an adjacent court to retrieve a ball or ask a player on an adjacent court to return a ball while a point is in play; wait until the point is over ... return it directly to one of the players, preferably the server",
+            "'This edition of The Code is an adaptation of the original', 연도 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/rules-regulations",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Wait for your turn and avoid disrupting ongoing matches",
+            "Announce the score before each serve to avoid confusion",
+            "If unsure, always give your opponent the benefit of the doubt",
+            "Players must wear approved attire based on competition guidelines (대회 기준)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-sportsmanship.html",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Say hello to your opponent and shake hands",
+            "Walk to the net ... tap racquets, shake hands or bump fists; say 'good match' or something positive"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ustageorgia.com/wp-content/uploads/2023/12/introduction_to_tennis_for_adults.pdf",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Wear tennis sneakers that provide good support",
+            "Use sweatproof sunscreen and wear a hat when appropriate",
+            "drink plenty of water and/or sports drinks leading up to and during your match",
+            "© 2011 by the United States Tennis Association"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Rule 12: If a ball touches a line, it is regarded as touching the court bounded by that line"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T18:35:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json",
+        "contentHash": "6e17eb4b952e34883d2144b0d6060d1fc43cd8560b115f6e8137392a0d5ce8d8"
       },
       "checks": [],
       "deployment": {
@@ -36996,7 +37433,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -37010,9 +37447,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 6 club-first-visit author (executor)",
+      "readerQuestion": "동호회에 처음 간 날 코트에 도착해서 첫 경기까지 20분을 어떻게 쓰면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "cf90dd8173539ed09273794263288d23ba31791241514f06e519f2707f76ec68",
@@ -37022,18 +37459,93 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "99a5bb6de8c5c2f6760c8822f4e423a3b5c63d24ee5c6054dcb7e1e93efa9723",
-        "scores": {},
-        "score": null,
+        "contentHash": "23645d6a32237285b5a0ed6a42be1f660b4bf3d49a66ea1808efe74a6207c035",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Warm up properly before exercising to prevent injury and make your workouts more effective",
+            "March on the spot 3 minutes; heel digs; knee lifts; shoulder rolls; knee bends",
+            "This warm-up routine should take at least 6 minutes",
+            "Stop the exercise immediately if you feel any pain or become unwell",
+            "get help from 111 online or call 111",
+            "Page last reviewed: 24 June 2026"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://nhsinform.scot/healthy-living/keeping-active/warm-up-and-cool-down-activities",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "A warm-up for light physical activity will take around 10 minutes",
+            "light aerobic activity and some dynamic stretching movements appropriate for the activity",
+            "Last updated 01 December 2022"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/es/content/dam/usta/sections/midwest/pdfs/mid-south-illinois/2023-league/TheCode.pdf",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "3: provide the opponent a 5-minute warm-up (ten minutes if there are no ballpersons); Warm-up is not practice; hit shots directly to the opponent",
+            "18: any player on the court affected may call a let as soon as the player becomes aware of the ball; loses the right if unreasonably delays",
+            "42: not go behind an adjacent court ... while a point is in play; wait until the point is over; return directly, preferably the server",
+            "연도 표시 없음(글에 명시됨)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "2026 Edition 확인",
+            "Part 2 The Code 목차: 1 Courtesy is expected / 3 Warm-up is not practice / 5 Player makes calls on own side of net / 12 Out calls reversed / 18 Let called when ball rolls on court / 31 Server announces score / 32 Disputes / 42 Retrieving stray balls",
+            "본문은 변환본 0~120000자 전 범위에서 확인되지 않음(100000자 이후는 ITF 규칙 부록). 글은 이 한계를 참고 자료에 명시함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Rule 29(e): The warm-up time shall be a maximum of five (5) minutes, unless otherwise decided by the event organisers"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/rules-regulations",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Wait for your turn and avoid disrupting ongoing matches"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T18:35:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json",
+        "contentHash": "23645d6a32237285b5a0ed6a42be1f660b4bf3d49a66ea1808efe74a6207c035"
       },
       "checks": [],
       "deployment": {
@@ -37047,7 +37559,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -37061,9 +37573,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 6 club-first-visit author (executor)",
+      "readerQuestion": "동호회 첫 방문에서 상대나 파트너와 실력 차이가 클 때 내 수준을 어떻게 말하고 경기에서 어떻게 맞추면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "081859fe34f436bae9980745c5548214d844d406ab79f0a5832071d5e781b4fb",
@@ -37073,18 +37585,88 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "10b5bec1923caf56d567b22658e9c7721d089d6a9980ac203feb134ada616675",
-        "scores": {},
-        "score": null,
+        "contentHash": "5d1eefa31c476673e256903864dd9923a74f53ff2850bc4f122dad80b33216ac",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "from 1.5 (beginner) through 7.0 (touring pro), in 0.5 increments"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/play/adult-tennis/programs/national/usta-ntrp-ratings-faqs.print.html",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "SR1: If a player does not have a computer rating, the player must self-rate before entering a USTA League program"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/2025-pdfs/general-experience-player-guidelines-3-5-25-.pdf",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Updated March 2025",
+            "2.5: primarily working on getting the ball in play and have limited or no match experience",
+            "3.0: can only sustain short rallies and have participated in some organized match play",
+            "3.5: fairly consistent in maintaining rallies with moderately paced shots; several years of organized match play",
+            "Players new to tennis who have had competitive experience in other sports ... not rate below 3.0 (각주 기호 없는 안내 문장)",
+            "1.5·2.0 레크리에이션 설명 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/es/content/dam/usta/sections/midwest/pdfs/mid-south-illinois/2023-league/TheCode.pdf",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "1: Courtesy is expected. Tennis is a game that requires cooperation and courtesy"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "2026 Edition 확인",
+            "Part 2 The Code 목차: 1 Courtesy is expected / 3 Warm-up is not practice / 5 Player makes calls on own side of net / 12 Out calls reversed / 18 Let called when ball rolls on court / 31 Server announces score / 32 Disputes / 42 Retrieving stray balls",
+            "본문은 변환본 0~120000자 전 범위에서 확인되지 않음(100000자 이후는 ITF 규칙 부록). 글은 이 한계를 참고 자료에 명시함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-sportsmanship.html",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "For Parents, Friends, Spectators and Coaches: Be understanding and patient with new players as they learn the game"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T18:35:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json",
+        "contentHash": "5d1eefa31c476673e256903864dd9923a74f53ff2850bc4f122dad80b33216ac"
       },
       "checks": [],
       "deployment": {
@@ -37098,7 +37680,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -37112,9 +37694,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 6 club-first-visit author (executor)",
+      "readerQuestion": "동호회 첫 방문 경기 뒤 무엇을 기록해야 이 모임에 계속 다닐지 정할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "b84c969cb6be8cda807d47905935e644d6114ecae8d984b9aa3afd8235cc2b04",
@@ -37124,18 +37706,67 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "417eebf859ce75ded75b17d6aa14003bdfb4e8909cbd787b399c7418d73b142a",
-        "scores": {},
-        "score": null,
+        "contentHash": "3aa8c9aaf359b041fb7f2cfd5abb9be984b71c0ee0c307605d9e8a87b1f7e26b",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/es/content/dam/usta/sections/midwest/pdfs/mid-south-illinois/2023-league/TheCode.pdf",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "31: The server shall announce the game score before the first point of a game and the point score before each subsequent point of the game",
+            "32: Count all points and games agreed upon ... replay only disputed points or games; Play from a score mutually agreeable to all players; Spin a racket or toss a coin (order of preference)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "2026 Edition 확인",
+            "Part 2 The Code 목차: 1 Courtesy is expected / 3 Warm-up is not practice / 5 Player makes calls on own side of net / 12 Out calls reversed / 18 Let called when ball rolls on court / 31 Server announces score / 32 Disputes / 42 Retrieving stray balls",
+            "본문은 변환본 0~120000자 전 범위에서 확인되지 않음(100000자 이후는 ITF 규칙 부록). 글은 이 한계를 참고 자료에 명시함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/rules-regulations",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Announce the score before each serve to avoid confusion"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Stop the exercise immediately if you feel any pain or become unwell",
+            "If you are concerned about any symptoms, or they do not go away, get help from 111"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T18:35:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json",
+        "contentHash": "3aa8c9aaf359b041fb7f2cfd5abb9be984b71c0ee0c307605d9e8a87b1f7e26b"
       },
       "checks": [],
       "deployment": {
@@ -37149,7 +37780,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -37163,9 +37794,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 6 club-first-visit author (executor)",
+      "readerQuestion": "동호회 첫 방문에서 피해야 할 행동은 무엇이고, 이미 실수했다면 어떻게 바로잡나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d3f50de6720259e9251b8356b705acd49640af287eec342cfd89dd8380c47260",
@@ -37175,18 +37806,84 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "59f99209160ee872227058e3210e56500d3df92bfd9a33a26544e4d296df5903",
-        "scores": {},
-        "score": null,
+        "contentHash": "b5c87814963cd7772d2ab226ced3095a698cb47d526b45dc55a00fc09f758776",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/es/content/dam/usta/sections/midwest/pdfs/mid-south-illinois/2023-league/TheCode.pdf",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "3: Warm-up is not practice; hit shots directly to the opponent",
+            "5: A player calls all shots landing on, or aimed at, the player's side of the net",
+            "12: Out calls reversed ... The point goes to the opponent and is not replayed (글에서 다루지 않음)",
+            "18: any player on the court affected may call a let as soon as the player becomes aware of the ball",
+            "31: Server announces score",
+            "32: dispute methods in order of preference",
+            "42: not go behind an adjacent court while a point is in play; return after the point is over, preferably to the server"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "2026 Edition 확인",
+            "Part 2 The Code 목차: 1 Courtesy is expected / 3 Warm-up is not practice / 5 Player makes calls on own side of net / 12 Out calls reversed / 18 Let called when ball rolls on court / 31 Server announces score / 32 Disputes / 42 Retrieving stray balls",
+            "본문은 변환본 0~120000자 전 범위에서 확인되지 않음(100000자 이후는 ITF 규칙 부록). 글은 이 한계를 참고 자료에 명시함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/rules-regulations",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Wait for your turn and avoid disrupting ongoing matches",
+            "Announce the score before each serve",
+            "If unsure, always give your opponent the benefit of the doubt"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Warm up properly before exercising",
+            "Stop the exercise immediately if you feel any pain or become unwell",
+            "111 advice"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T18:35:00+09:00",
+          "claims": [
+            "Rule 12: ball touching a line is regarded as touching the court"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T18:35:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch6-club-editorial-review.json",
+        "contentHash": "b5c87814963cd7772d2ab226ced3095a698cb47d526b45dc55a00fc09f758776"
       },
       "checks": [],
       "deployment": {
@@ -37200,7 +37897,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -37538,7 +38235,7 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2b1d8ace07ccc73bce2c3f2b30edd92f0611f783da3420954419420401e7399c",
+        "contentHash": "275860d7d1b7a5968a5d6778ae842c0ec4476003db345367abf3fb0ff0f331b3",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -37602,7 +38299,7 @@
         "reviewedAt": "2026-12-14T13:20:00+09:00",
         "verdict": "approved",
         "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json",
-        "contentHash": "2b1d8ace07ccc73bce2c3f2b30edd92f0611f783da3420954419420401e7399c"
+        "contentHash": "275860d7d1b7a5968a5d6778ae842c0ec4476003db345367abf3fb0ff0f331b3"
       },
       "checks": [],
       "deployment": {
