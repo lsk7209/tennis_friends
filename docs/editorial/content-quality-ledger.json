@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:58:26.764Z",
+  "updatedAt": "2026-12-13T18:42:23.581Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -2370,6 +2370,586 @@
         "contentHash": "7f225030f17fff881a0b3f454ebac5fcdcef7b8d328e49f748026584833159b5"
       },
       "author": "Risky batch 2 health/equipment author (executor)",
+      "checks": [],
+      "deployment": {
+        "gitSha": null,
+        "sourceDigest": null,
+        "runtimeImage": null
+      },
+      "live": {
+        "checkedAt": null,
+        "http": null,
+        "contentMatch": null
+      },
+      "blockers": [
+        "Merge to main, OVH deployment and live-content reconciliation pending"
+      ]
+    },
+    {
+      "slug": "oct26-tennis-journal",
+      "route": "/blog/oct26-tennis-journal",
+      "kind": "new",
+      "baselineCohort": "2026-10-20T15:24:00+09:00",
+      "sourceFiles": [
+        "src/data/blog-content/part32-october-2026.ts",
+        "src/data/blog-posts-october-2026.js"
+      ],
+      "readerQuestion": "레슨과 게임이 끝난 뒤 짧게 무엇을 기록하고, 모인 기록을 어떻게 다시 읽어야 다음 연습 방향을 잡을 수 있나요?",
+      "differentiation": null,
+      "status": "integrated",
+      "scheduledAt": "2026-10-30T09:00:00+09:00",
+      "before": {
+        "contentHash": "",
+        "score": null,
+        "evidencePath": ""
+      },
+      "after": {
+        "contentHash": "d77b27a4f0a101989618c7c135c1f119a82562b92ba5dc290780e4785d32b91a",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
+        "vetoes": []
+      },
+      "sources": [
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/habits_for_tennis_success_enhance_self-awareness_and_learning_",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "Dr. Larry Lauer, 2017-01-13",
+            "의도 설정·계획 실행·되돌아보기",
+            "가장 큰 배움은 되돌아볼 때",
+            "일기 쓰기는 생각 정리에 좋은 방법",
+            "하루 마지막 10~15분 되짚기",
+            "외면·자책은 도움 안 됨",
+            "SMART, 효과적 목표는 의욕↑·비효과적 목표는 의욕↓",
+            "코치가 선수에게 피드백에 열린 태도를 가르치기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/netgen/summer-challenge/NetGeneration_Player_Journal.pdf",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "세션 유형(누구와·경기/연습)",
+            "배우거나 나아진 것, 기억에 남는 샷·순간",
+            "다음에 연습할 것",
+            "에너지 상태",
+            "© 2018 USTA/NetGeneration"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "PRICE 처음 2~3일, 얼음 최대 20분·2~3시간마다",
+            "처음 며칠 열·음주·마사지 피하기",
+            "약 2주, 달리기 등 격한 운동 최대 8주 피하기",
+            "111 서둘러 진료 6항목",
+            "999·A&E 4항목(피부색 변화 '또는' 차가움), A&E에 직접 운전 금지",
+            "2024-04-23 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        }
+      ],
+      "review": {
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T03:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json",
+        "contentHash": "d77b27a4f0a101989618c7c135c1f119a82562b92ba5dc290780e4785d32b91a"
+      },
+      "author": "Risky batch 3 equipment/technique author (executor)",
+      "checks": [],
+      "deployment": {
+        "gitSha": null,
+        "sourceDigest": null,
+        "runtimeImage": null
+      },
+      "live": {
+        "checkedAt": null,
+        "http": null,
+        "contentMatch": null
+      },
+      "blockers": [
+        "Merge to main, OVH deployment and live-content reconciliation pending"
+      ]
+    },
+    {
+      "slug": "nov26-racket-lead-tape-customization",
+      "route": "/blog/nov26-racket-lead-tape-customization",
+      "kind": "new",
+      "baselineCohort": "2026-10-20T15:24:00+09:00",
+      "sourceFiles": [
+        "src/data/blog-content/part33-november-2026.ts",
+        "src/data/blog-posts-november-2026.js"
+      ],
+      "readerQuestion": "라켓에 납 테이프를 붙이려는데, 규칙상 괜찮은지, 위치마다 무엇이 바뀌는지, 처음에는 어떻게 붙이고 기록해야 하나요?",
+      "differentiation": null,
+      "status": "integrated",
+      "scheduledAt": "2026-11-14T09:00:00+09:00",
+      "before": {
+        "contentHash": "",
+        "score": null,
+        "evidencePath": ""
+      },
+      "after": {
+        "contentHash": "5f5561c6fbffcdf760db6157fdece06f3db5f8e0f712bd5c3ba7df16dbf35253",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
+        "vetoes": []
+      },
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "제4조: 라켓은 부록 II 기준 준수",
+            "부록 II(d): 부착물·돌출물·장치 제한, 마모·진동 및 '프레임에 한한 무게 분배' 예외, 크기·위치의 적절성, 포인트 중 성능 영향 성질 변경 금지",
+            "무게 한도·위치 기준 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.head.com/en_US/tennis/how-tos/how-to-choose-a-tennis-racquet-in-10-steps",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "납 테이프로 무게 추가 가능, 감량은 거의 불가능",
+            "무게는 줄 없이 g·온스로 측정",
+            "무거운 라켓은 힘·안정감↑, 충격↓",
+            "밸런스 >350mm 헤드헤비, <330mm 헤드라이트, 330~350 이븐",
+            "스윙웨이트 270~340, 높을수록 힘·안정감↑ 긴 경기에서 더 지침"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://gammasports.com/products/lead-tape-0-25-x-72",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "1/4인치 폭, 0.25g/inch",
+            "12시 파워·스윙웨이트, 3·9시 안정감·스위트스폿, 손잡이 컨트롤·밸런스",
+            "Prop 65 납 경고"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://epa.gov/lead/actions",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "납 접촉 가능 활동 뒤 어른도 손 씻기",
+            "어린이 성장기 몸은 납 피해에 특히 취약"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "라켓 스포츠의 잘못된 스트로크 기술·장비가 위험 요인일 수 있음",
+            "의사가 장비 점검을 권할 수 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "증상을 심하게 하는 활동 피하기·줄이기",
+            "자가 관리 2주 이상에도 아프면 GP",
+            "집에서 6주 뒤 물리치료",
+            "2024-05-31 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        }
+      ],
+      "review": {
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T03:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json",
+        "contentHash": "5f5561c6fbffcdf760db6157fdece06f3db5f8e0f712bd5c3ba7df16dbf35253"
+      },
+      "author": "Risky batch 3 equipment/technique author (executor)",
+      "checks": [],
+      "deployment": {
+        "gitSha": null,
+        "sourceDigest": null,
+        "runtimeImage": null
+      },
+      "live": {
+        "checkedAt": null,
+        "http": null,
+        "contentMatch": null
+      },
+      "blockers": [
+        "Merge to main, OVH deployment and live-content reconciliation pending"
+      ]
+    },
+    {
+      "slug": "nov26-string-use-history",
+      "route": "/blog/nov26-string-use-history",
+      "kind": "new",
+      "baselineCohort": "2026-10-20T15:24:00+09:00",
+      "sourceFiles": [
+        "src/data/blog-content/part33-november-2026.ts",
+        "src/data/blog-posts-november-2026.js"
+      ],
+      "readerQuestion": "스트링을 언제 다시 매야 할지 날짜만으로 판단하기 어려울 때, 무엇을 기록하고 작업자에게 어떻게 상담해야 하나요?",
+      "differentiation": null,
+      "status": "integrated",
+      "scheduledAt": "2026-11-09T09:00:00+09:00",
+      "before": {
+        "contentHash": "",
+        "score": null,
+        "evidencePath": ""
+      },
+      "after": {
+        "contentHash": "41ef9370d6cbcdf38594da93923f818ca614a8383e18d4c88e92949eafcf0dc0",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
+        "vetoes": []
+      },
+      "sources": [
+        {
+          "official": true,
+          "url": "https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "3개월에 한 번 다시 매기 권장(큰 텐션 저하·계절·기온 변화 영향 회피)",
+            "2024-11-27 Updated 표기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "주당 횟수=연간 횟수 경험칙과 한계(주 1회 미만 미고려, 충분히 자주 아님)",
+            "기계에서 내려온 순간부터 텐션 저하",
+            "폴리는 대체로 멀티보다 텐션을 빨리 잃음",
+            "여러 자루면 다른 라켓도 느리게 텐션·탄력 저하",
+            "텐션 저하 시 컨트롤·탑스핀 손실(특히 폴리)",
+            "노칭",
+            "거트·멀티 보풀, 폴리는 보풀 없음",
+            "탄력 상실·딱딱하거나 죽은 느낌·팔에 거침",
+            "줄 밀림 언급 없음",
+            "2023-02-15"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "제4조 사례 4: 주최 측이 금지하지 않는 한 줄 끊어진 라켓으로 계속 경기 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "증상을 심하게 하는 활동 피하기·줄이기",
+            "자가 관리 2주 이상에도 아프면 GP",
+            "집에서 6주 뒤 물리치료",
+            "2024-05-31 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        }
+      ],
+      "review": {
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T03:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json",
+        "contentHash": "41ef9370d6cbcdf38594da93923f818ca614a8383e18d4c88e92949eafcf0dc0"
+      },
+      "author": "Risky batch 3 equipment/technique author (executor)",
+      "checks": [],
+      "deployment": {
+        "gitSha": null,
+        "sourceDigest": null,
+        "runtimeImage": null
+      },
+      "live": {
+        "checkedAt": null,
+        "http": null,
+        "contentMatch": null
+      },
+      "blockers": [
+        "Merge to main, OVH deployment and live-content reconciliation pending"
+      ]
+    },
+    {
+      "slug": "nov26-clay-to-indoor-shoe-transition",
+      "route": "/blog/nov26-clay-to-indoor-shoe-transition",
+      "kind": "new",
+      "baselineCohort": "2026-10-20T15:24:00+09:00",
+      "sourceFiles": [
+        "src/data/blog-content/part33-november-2026.ts",
+        "src/data/blog-posts-november-2026.js"
+      ],
+      "readerQuestion": "야외 클레이 코트에서 신던 테니스화로 실내 코트에 갈 때, 흙은 어떻게 털고 신발은 따로 써야 하며, 미끄러져 다치면 어떻게 해야 하나요?",
+      "differentiation": null,
+      "status": "integrated",
+      "scheduledAt": "2026-11-26T09:00:00+09:00",
+      "before": {
+        "contentHash": "",
+        "score": null,
+        "evidencePath": ""
+      },
+      "after": {
+        "contentHash": "88ca08e73bbed5df9cdecfda52717f8b41cecde662939360871cff9d775e5533",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
+        "vetoes": []
+      },
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.head.com/en/tennis/all-about-tennis/everything-you-need-to-know-about-clay-court-tennis-shoes",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "헤링본 밑창: 접지·흙이 빠져나가게 함",
+            "라켓으로 밑창을 두드려 흙 털기",
+            "클레이화 밑창은 하드코트화만큼 내구성 없어 하드 코트에서 빨리 닳음",
+            "두 표면이면 한 켤레씩",
+            "정기 세척, 붉은 흙+열·습기로 메시 약화",
+            "날짜 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.asics.com/se/en-se/tennis-advice/guide-to-tennis-shoes/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "클레이화: 홈에서 흙 배출·자국 없음",
+            "하드코트화: 하드 코트의 부담을 견디는 튼튼한(tough) 밑창",
+            "2022-01-08"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.asics.com/ch/en-ch/tennis-advice/choosing-the-right-tennis-shoes/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "실내 테니스화는 자국을 남기지 않도록 완전히 매끈한 밑창",
+            "카펫·인조잔디·모래·옴니 언급 없음",
+            "2022-04-21"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "발목 부상 예방에 잘 받쳐 주는 테니스화",
+            "팔벌려뛰기·제자리 달리기 등 3~5분 워밍업 뒤 스트레칭",
+            "서브·오버헤드에서 불필요하게 허리 젖히지 않기, 무릎 굽히고 뒤꿈치 들기",
+            "발 앞부분(볼) 착지는 아킬레스건 부상 위험"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/en/staying-healthy/athletic-shoes/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "테니스 선수는 테니스 매장에서 구입",
+            "쿠션은 쓰지 않아도 시간이 지나면 효과 저하",
+            "교체 기준은 러닝화(마일)만"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "PRICE 처음 2~3일, 얼음 최대 20분·2~3시간마다",
+            "처음 며칠 열·음주·마사지 피하기",
+            "약 2주, 달리기 등 격한 운동 최대 8주 피하기",
+            "111 서둘러 진료 6항목",
+            "999·A&E 4항목(피부색 변화 '또는' 차가움), A&E에 직접 운전 금지",
+            "2024-04-23 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        }
+      ],
+      "review": {
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T03:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json",
+        "contentHash": "88ca08e73bbed5df9cdecfda52717f8b41cecde662939360871cff9d775e5533"
+      },
+      "author": "Risky batch 3 equipment/technique author (executor)",
+      "checks": [],
+      "deployment": {
+        "gitSha": null,
+        "sourceDigest": null,
+        "runtimeImage": null
+      },
+      "live": {
+        "checkedAt": null,
+        "http": null,
+        "contentMatch": null
+      },
+      "blockers": [
+        "Merge to main, OVH deployment and live-content reconciliation pending"
+      ]
+    },
+    {
+      "slug": "nov26-lob-defense-overhead-scissor-kick",
+      "route": "/blog/nov26-lob-defense-overhead-scissor-kick",
+      "kind": "new",
+      "baselineCohort": "2026-10-20T15:24:00+09:00",
+      "sourceFiles": [
+        "src/data/blog-content/part33-november-2026.ts",
+        "src/data/blog-posts-november-2026.js"
+      ],
+      "readerQuestion": "머리 위로 넘어가는 깊은 로브를 시저스 킥으로 칠지 바운드시킬지 어떻게 정하고, 시저스 킥은 어떤 발 순서로 안전하게 익혀야 하나요?",
+      "differentiation": null,
+      "status": "integrated",
+      "scheduledAt": "2026-11-21T09:00:00+09:00",
+      "before": {
+        "contentHash": "",
+        "score": null,
+        "evidencePath": ""
+      },
+      "after": {
+        "contentHash": "5e08defc2af8da7a292fbc2c7fece9259d595a4d0407806fca775a247d64d1f7",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
+        "vetoes": []
+      },
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "Ben Zaiser, USTA 내셔널 캠퍼스 헤드 프로",
+            "머리 위가 아니라 머리 앞에서 치기",
+            "반대 손바닥으로 머리 위·몸 약간 앞에서 막기→손가락 위로 잡기, 위치·풋워크 향상",
+            "날짜 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://us.humankinetics.com/blogs/excerpt/how-to-execute-a-perfect-overhead-smash",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "Championship Tennis(Giampaolo·Levey)",
+            "발·무릎·배꼽·어깨를 옆 펜스로 돌리기",
+            "팔꿈치 먼저, 팔을 펴 손가락으로 공 가리키기",
+            "시저스 킥 미언급"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "발목 부상 예방에 잘 받쳐 주는 테니스화",
+            "팔벌려뛰기·제자리 달리기 등 3~5분 워밍업 뒤 스트레칭",
+            "서브·오버헤드에서 불필요하게 허리 젖히지 않기, 무릎 굽히고 뒤꿈치 들기",
+            "발 앞부분(볼) 착지는 아킬레스건 부상 위험"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "PRICE 처음 2~3일, 얼음 최대 20분·2~3시간마다",
+            "처음 며칠 열·음주·마사지 피하기",
+            "약 2주, 달리기 등 격한 운동 최대 8주 피하기",
+            "111 서둘러 진료 6항목",
+            "999·A&E 4항목(피부색 변화 '또는' 차가움), A&E에 직접 운전 금지",
+            "2024-04-23 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "checkedAt": "2026-12-14T03:40:00+09:00",
+          "claims": [
+            "부드럽게 움직이기, 완전히 쓰지 않기 금지, 악화시키는 일 하지 않기",
+            "GP: 2주 지나도 안 낫거나 악화, 움직이기 매우 어려움",
+            "서둘러 진료 9항목 전체",
+            "A&E·999 목록 없음",
+            "2023-05-22 검토, 다음 예정 2026-05-22"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json"
+        }
+      ],
+      "review": {
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T03:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-mixed-editorial-review.json",
+        "contentHash": "5e08defc2af8da7a292fbc2c7fece9259d595a4d0407806fca775a247d64d1f7"
+      },
+      "author": "Risky batch 3 equipment/technique author (executor)",
       "checks": [],
       "deployment": {
         "gitSha": null,
@@ -34109,9 +34689,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 3 junior author (executor)",
+      "readerQuestion": "아이가 지금 테니스를 시작해도 될지, 등록 전에 부모가 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3fae394fa31dd724ca8ae6ca189d32d98d36177b854542c237e2e61c93771498",
@@ -34121,18 +34701,108 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "b320c1f10b94bf542d9f2ef920e1510b833bc0ccccf7bb3265edf25a2d9bb7f6",
-        "scores": {},
-        "score": null,
+        "contentHash": "d694ee0f89bc5c76f3a4232c838883a53dea1848494564f70b97ccece5b681ed",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "ITF 2026 규칙 부록 VIII: 10세 이하 대회는 부록 I의 다른 공 사용 불가, 빨간 공 8세까지·주황 8~10세·초록 9~10세 상급 선수 권장, 빨간 코트 10.97~12.80m×4.27~6.10m, 주황 코트 17.68~18.29m×6.10~8.23m, 라켓 23인치(58.4cm) 이하/23~25인치/25~26인치(66.0cm), 초록은 정규 코트, 매치 타이브레이크 한 번·짧은 세트 등 짧은 경기 방식 허용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "첫 레슨부터 서브·랠리·점수, 처음 배우는 선수와 함께하는 코치의 느린 공 사용이 핵심, Tennis10s=10세 이하·작은 코트·느린 빨강·주황·초록 공, 빨강 75%·주황 50%·초록 25% 느림(각주 'estimated ball speed'), 일반 시작 나이 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play-compete/lta-youth",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "4~18세 프로그램, 블루 4-6, 레드 6-8, 오렌지 8-9, 그린 9-10, 옐로 10+"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/play/get-kids-involved-in-tennis/perfect-match.html",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "폼·펠트 빨간 공으로 시작, 주니어 라켓은 아이 체격에 맞게 여러 길이"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "2024-01-22 발표, Brenner 박사는 보고서 저자 중 한 명, '일부 청소년이 부모·코치 등에게서 결과로만 성공을 재라는 압박을 느낄 수 있다', 번아웃 위험요인=과도한 훈련량·과잉 일정, 권고: 자율성·내적 동기, 참여와 노력으로 성공 재기, 부모·코치·또래와 긍정적 경험, 나이에 맞는 게임으로 재미, 과훈련 동반 신호(지속 피로·수면 장애·기분 변화), 신호 시 원인 요소 수정과 필요시 정신건강 전문가"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "워밍업, 수분, 보호 장비·신발, 장비 바르게 쓰기, 통증 참고 계속하게 하지 않기, 지속·경기력 영향 증상은 진찰, 1년 내내 한 종목 금지·휴식과 다른 종목, 비현실적 기대→경고 신호 무시, '부모와 코치가 알아야 할' 과사용 신호 4가지(활동할수록 심해지는 통증·붓기·자세나 기술 변화·연습 흥미 저하), 뇌진탕 증상 6가지와 '많은 뇌진탕은 의식 소실과 무관', 머리·목 큰 충격은 orthopaedic specialist 평가, 의료 전문가 허락 전 복귀 금지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "응급실 신호 7가지(호흡 곤란, 세게 부딪히거나 넘어진 뒤 의식 없음·혼란·힘 빠짐, 심한 출혈·피 섞인 기침, 뼈·치아·관절 손상 징후, 어느 쪽 다리로도 체중을 못 싣거나 아프지 않게 못 걸음, 저림·따끔거림·힘 빠짐·차가운 느낌, 가라앉지 않는 빠른 심장박동), 2024-01-17 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6251",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "만 3~5세 매일 다양한 신체활동; 만 6~18세 매일 총 60분 이상 유산소, 고강도 유산소·뼈 성장·근력 각 주 3일 이상(2026-07-27 업데이트)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-children-and-young-people/",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "5~18세 주간 평균 하루 60분 이상 중·고강도, 여러 종류·강도의 활동, 중강도 예로 축구·테니스(2024-10-23 검토)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T03:39:34+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json",
+        "contentHash": "d694ee0f89bc5c76f3a4232c838883a53dea1848494564f70b97ccece5b681ed"
       },
       "checks": [],
       "deployment": {
@@ -34146,7 +34816,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -34160,9 +34830,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 3 junior author (executor)",
+      "readerQuestion": "테니스를 막 시작한 아이와 부모가 레슨 밖에서 20분을 함께 보낸다면 어떤 순서로 하고, 언제 멈춰야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "9f122d035478cf2ed0391373c529ce12b581a2651932cba57d3a23147877be62",
@@ -34172,18 +34842,99 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "eb74eca8f290cb854b573cd370c611c4311df4a31d2c97710b91b053db323ed0",
-        "scores": {},
-        "score": null,
+        "contentHash": "f043355d51c930f0e346bbfdf4116b017d7dbb68f1947c3f8bdf98aed191d29c",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "워밍업, 수분, 보호 장비·신발, 장비 바르게 쓰기, 통증 참고 계속하게 하지 않기, 지속·경기력 영향 증상은 진찰, 1년 내내 한 종목 금지·휴식과 다른 종목, 비현실적 기대→경고 신호 무시, '부모와 코치가 알아야 할' 과사용 신호 4가지(활동할수록 심해지는 통증·붓기·자세나 기술 변화·연습 흥미 저하), 뇌진탕 증상 6가지와 '많은 뇌진탕은 의식 소실과 무관', 머리·목 큰 충격은 orthopaedic specialist 평가, 의료 전문가 허락 전 복귀 금지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "첫 레슨부터 서브·랠리·점수, 처음 배우는 선수와 함께하는 코치의 느린 공 사용이 핵심, Tennis10s=10세 이하·작은 코트·느린 빨강·주황·초록 공, 빨강 75%·주황 50%·초록 25% 느림(각주 'estimated ball speed'), 일반 시작 나이 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/play/get-kids-involved-in-tennis/perfect-match.html",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "폼·펠트 빨간 공으로 시작, 주니어 라켓은 아이 체격에 맞게 여러 길이"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "2024-01-22 발표, Brenner 박사는 보고서 저자 중 한 명, '일부 청소년이 부모·코치 등에게서 결과로만 성공을 재라는 압박을 느낄 수 있다', 번아웃 위험요인=과도한 훈련량·과잉 일정, 권고: 자율성·내적 동기, 참여와 노력으로 성공 재기, 부모·코치·또래와 긍정적 경험, 나이에 맞는 게임으로 재미, 과훈련 동반 신호(지속 피로·수면 장애·기분 변화), 신호 시 원인 요소 수정과 필요시 정신건강 전문가"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/pages/Preventing-Overuse-Injuries.aspx",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "과사용 4단계(1단계 운동 뒤 특정 부위 통증~4단계 쉬어도 아픈 만성 통증), 붓기·멍이 없을 수 있음, 주 5~6일 넘게 요구하지 않기, 해당 종목에서 연 적어도 2~3개월 쉬기, 학생 선수 주간 부하 10~20% 넘게 늘리지 않기(하루 1시간 농구 선수→12분 예), 시즌당 1팀, 2024-01-22 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "응급실 신호 7가지(호흡 곤란, 세게 부딪히거나 넘어진 뒤 의식 없음·혼란·힘 빠짐, 심한 출혈·피 섞인 기침, 뼈·치아·관절 손상 징후, 어느 쪽 다리로도 체중을 못 싣거나 아프지 않게 못 걸음, 저림·따끔거림·힘 빠짐·차가운 느낌, 가라앉지 않는 빠른 심장박동), 2024-01-17 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play-compete/lta-youth",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "4~18세 프로그램, 블루 4-6, 레드 6-8, 오렌지 8-9, 그린 9-10, 옐로 10+"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6251",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "만 3~5세 매일 다양한 신체활동; 만 6~18세 매일 총 60분 이상 유산소, 고강도 유산소·뼈 성장·근력 각 주 3일 이상(2026-07-27 업데이트)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T03:39:34+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json",
+        "contentHash": "f043355d51c930f0e346bbfdf4116b017d7dbb68f1947c3f8bdf98aed191d29c"
       },
       "checks": [],
       "deployment": {
@@ -34197,7 +34948,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -34211,9 +34962,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 3 junior author (executor)",
+      "readerQuestion": "일찍 테니스를 시작한 아이와 10세가 넘어 늦게 시작한 아이는 접근 방법이 어떻게 달라야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c84e372b3c4a2e81cb5aa8bccb1583ca3bbca8e4cbd1e757588f5da2bf6f5af6",
@@ -34223,18 +34974,99 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "579fdc4eb76d0931136f223cd71333ce87d5d87921f2d59390c8634ff96cfb04",
-        "scores": {},
-        "score": null,
+        "contentHash": "b3aa41809652fc91790d90040e5573accd802d53dd8b060480af46ae8e79da10",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "ITF 2026 규칙 부록 VIII: 10세 이하 대회는 부록 I의 다른 공 사용 불가, 빨간 공 8세까지·주황 8~10세·초록 9~10세 상급 선수 권장, 빨간 코트 10.97~12.80m×4.27~6.10m, 주황 코트 17.68~18.29m×6.10~8.23m, 라켓 23인치(58.4cm) 이하/23~25인치/25~26인치(66.0cm), 초록은 정규 코트, 매치 타이브레이크 한 번·짧은 세트 등 짧은 경기 방식 허용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "첫 레슨부터 서브·랠리·점수, 처음 배우는 선수와 함께하는 코치의 느린 공 사용이 핵심, Tennis10s=10세 이하·작은 코트·느린 빨강·주황·초록 공, 빨강 75%·주황 50%·초록 25% 느림(각주 'estimated ball speed'), 일반 시작 나이 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play-compete/lta-youth",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "4~18세 프로그램, 블루 4-6, 레드 6-8, 오렌지 8-9, 그린 9-10, 옐로 10+"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/play/youth-tennis/programs/midwest/youth-progression.html",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "주황→초록 이동 선택지: 9세가 됨 / 주황 플레이 포인트 1,000점(주황 공 이벤트 10회 참가) / 코치 평가 85%(7~8세만); 미드웨스트 한정이라는 말 없이 ADM과 정렬된다고만 설명"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6805065",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "Jayanthi 외 2019 JAT 54(10): AAP·AMSSM·AOSSM 전문화를 청소년기 후반까지 지연 지지, 청소년기 전 전문화의 과사용·번아웃 위험 합의, 위험 나이 미상, Pasulka 환자-대조군(무용·체조·테니스 등 개인 기술 종목이 팀 종목보다 어린 나이 고도 전문화 가능성 높음), USTA 주니어 540명(전년 부상·연습량↔의학적 기권, 전문화 나이 보정 시 관련성 사라짐→훈련량과 밀접), 다양한 종목 경험이 장기 성공·즐거움에 도움으로 여겨짐"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.ais.gov.au/__data/assets/pdf_file/0005/716747/Sport-Specialisation-in-Young-Athletes-Position-Statement.pdf",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "ASMC(AIS·AMA·ACSEP·SMA) 입장문: 12세 미만 다양한 활동, 전문화 12세 이후, 자유 놀이 인정, 조직 운동 주당 시간≤나이(예: 10세 모든 종목 합쳐 주 10시간), 전체 주 16시간 이하, 조직 운동:자유 놀이 2:1 '초과 금지', 성인기 정점 종목에서 리듬체조 외 조기 전문화의 엘리트 이점 근거 없음, 본문에 테니스 언급 없음, 발행 연도 미표기·'For review 2022'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "워밍업, 수분, 보호 장비·신발, 장비 바르게 쓰기, 통증 참고 계속하게 하지 않기, 지속·경기력 영향 증상은 진찰, 1년 내내 한 종목 금지·휴식과 다른 종목, 비현실적 기대→경고 신호 무시, '부모와 코치가 알아야 할' 과사용 신호 4가지(활동할수록 심해지는 통증·붓기·자세나 기술 변화·연습 흥미 저하), 뇌진탕 증상 6가지와 '많은 뇌진탕은 의식 소실과 무관', 머리·목 큰 충격은 orthopaedic specialist 평가, 의료 전문가 허락 전 복귀 금지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "2024-01-22 발표, Brenner 박사는 보고서 저자 중 한 명, '일부 청소년이 부모·코치 등에게서 결과로만 성공을 재라는 압박을 느낄 수 있다', 번아웃 위험요인=과도한 훈련량·과잉 일정, 권고: 자율성·내적 동기, 참여와 노력으로 성공 재기, 부모·코치·또래와 긍정적 경험, 나이에 맞는 게임으로 재미, 과훈련 동반 신호(지속 피로·수면 장애·기분 변화), 신호 시 원인 요소 수정과 필요시 정신건강 전문가"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T03:39:34+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json",
+        "contentHash": "b3aa41809652fc91790d90040e5573accd802d53dd8b060480af46ae8e79da10"
       },
       "checks": [],
       "deployment": {
@@ -34248,7 +35080,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -34262,9 +35094,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 3 junior author (executor)",
+      "readerQuestion": "아이의 첫 미니게임 뒤에 부모는 승패 대신 무엇을 기록하고, 그 기록으로 다음 목표를 어떻게 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "e82e38d5a0d6654a3205bdf67658c7591e54bf774dea518b33726e7b4200e4d0",
@@ -34274,18 +35106,90 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "fbacdb7a6d997ef0c3db3343ce2fd4ab4b8f12525d60a35815efdb0ddd5db596",
-        "scores": {},
-        "score": null,
+        "contentHash": "809ba66fd96df7c4f71205b2248838c17ce45a740d61bcf721d11a70ff1ed021",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "첫 레슨부터 서브·랠리·점수, 처음 배우는 선수와 함께하는 코치의 느린 공 사용이 핵심, Tennis10s=10세 이하·작은 코트·느린 빨강·주황·초록 공, 빨강 75%·주황 50%·초록 25% 느림(각주 'estimated ball speed'), 일반 시작 나이 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "ITF 2026 규칙 부록 VIII: 10세 이하 대회는 부록 I의 다른 공 사용 불가, 빨간 공 8세까지·주황 8~10세·초록 9~10세 상급 선수 권장, 빨간 코트 10.97~12.80m×4.27~6.10m, 주황 코트 17.68~18.29m×6.10~8.23m, 라켓 23인치(58.4cm) 이하/23~25인치/25~26인치(66.0cm), 초록은 정규 코트, 매치 타이브레이크 한 번·짧은 세트 등 짧은 경기 방식 허용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/parents-area/help-your-child-improve/",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "LTA Youth Matchplay: 10세 이하 아이를 위한 짧은(quick) 대회 소개"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "2024-01-22 발표, Brenner 박사는 보고서 저자 중 한 명, '일부 청소년이 부모·코치 등에게서 결과로만 성공을 재라는 압박을 느낄 수 있다', 번아웃 위험요인=과도한 훈련량·과잉 일정, 권고: 자율성·내적 동기, 참여와 노력으로 성공 재기, 부모·코치·또래와 긍정적 경험, 나이에 맞는 게임으로 재미, 과훈련 동반 신호(지속 피로·수면 장애·기분 변화), 신호 시 원인 요소 수정과 필요시 정신건강 전문가"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "워밍업, 수분, 보호 장비·신발, 장비 바르게 쓰기, 통증 참고 계속하게 하지 않기, 지속·경기력 영향 증상은 진찰, 1년 내내 한 종목 금지·휴식과 다른 종목, 비현실적 기대→경고 신호 무시, '부모와 코치가 알아야 할' 과사용 신호 4가지(활동할수록 심해지는 통증·붓기·자세나 기술 변화·연습 흥미 저하), 뇌진탕 증상 6가지와 '많은 뇌진탕은 의식 소실과 무관', 머리·목 큰 충격은 orthopaedic specialist 평가, 의료 전문가 허락 전 복귀 금지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/pages/Preventing-Overuse-Injuries.aspx",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "과사용 4단계(1단계 운동 뒤 특정 부위 통증~4단계 쉬어도 아픈 만성 통증), 붓기·멍이 없을 수 있음, 주 5~6일 넘게 요구하지 않기, 해당 종목에서 연 적어도 2~3개월 쉬기, 학생 선수 주간 부하 10~20% 넘게 늘리지 않기(하루 1시간 농구 선수→12분 예), 시즌당 1팀, 2024-01-22 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "응급실 신호 7가지(호흡 곤란, 세게 부딪히거나 넘어진 뒤 의식 없음·혼란·힘 빠짐, 심한 출혈·피 섞인 기침, 뼈·치아·관절 손상 징후, 어느 쪽 다리로도 체중을 못 싣거나 아프지 않게 못 걸음, 저림·따끔거림·힘 빠짐·차가운 느낌, 가라앉지 않는 빠른 심장박동), 2024-01-17 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T03:39:34+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json",
+        "contentHash": "809ba66fd96df7c4f71205b2248838c17ce45a740d61bcf721d11a70ff1ed021"
       },
       "checks": [],
       "deployment": {
@@ -34299,7 +35203,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -34313,9 +35217,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 3 junior author (executor)",
+      "readerQuestion": "아이에게 테니스를 시작시킬 때 부모가 시작 나이와 연습량에 대해 피해야 할 판단은 무엇이고, 대신 무엇을 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "447dfe7ceb7edaf3286490ba84de57545e222d832deaa0cd47e91a7416092e97",
@@ -34325,18 +35229,99 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a408c2143a97603b88809a02798c089010a5a1e31748496ad07c98a508aa0352",
-        "scores": {},
-        "score": null,
+        "contentHash": "27eb4cf3422c9558bec5155ca399f55eed59663466143eb18ca7a7918992530d",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "첫 레슨부터 서브·랠리·점수, 처음 배우는 선수와 함께하는 코치의 느린 공 사용이 핵심, Tennis10s=10세 이하·작은 코트·느린 빨강·주황·초록 공, 빨강 75%·주황 50%·초록 25% 느림(각주 'estimated ball speed'), 일반 시작 나이 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "ITF 2026 규칙 부록 VIII: 10세 이하 대회는 부록 I의 다른 공 사용 불가, 빨간 공 8세까지·주황 8~10세·초록 9~10세 상급 선수 권장, 빨간 코트 10.97~12.80m×4.27~6.10m, 주황 코트 17.68~18.29m×6.10~8.23m, 라켓 23인치(58.4cm) 이하/23~25인치/25~26인치(66.0cm), 초록은 정규 코트, 매치 타이브레이크 한 번·짧은 세트 등 짧은 경기 방식 허용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/pages/Preventing-Overuse-Injuries.aspx",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "과사용 4단계(1단계 운동 뒤 특정 부위 통증~4단계 쉬어도 아픈 만성 통증), 붓기·멍이 없을 수 있음, 주 5~6일 넘게 요구하지 않기, 해당 종목에서 연 적어도 2~3개월 쉬기, 학생 선수 주간 부하 10~20% 넘게 늘리지 않기(하루 1시간 농구 선수→12분 예), 시즌당 1팀, 2024-01-22 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.ais.gov.au/__data/assets/pdf_file/0005/716747/Sport-Specialisation-in-Young-Athletes-Position-Statement.pdf",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "ASMC(AIS·AMA·ACSEP·SMA) 입장문: 12세 미만 다양한 활동, 전문화 12세 이후, 자유 놀이 인정, 조직 운동 주당 시간≤나이(예: 10세 모든 종목 합쳐 주 10시간), 전체 주 16시간 이하, 조직 운동:자유 놀이 2:1 '초과 금지', 성인기 정점 종목에서 리듬체조 외 조기 전문화의 엘리트 이점 근거 없음, 본문에 테니스 언급 없음, 발행 연도 미표기·'For review 2022'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "워밍업, 수분, 보호 장비·신발, 장비 바르게 쓰기, 통증 참고 계속하게 하지 않기, 지속·경기력 영향 증상은 진찰, 1년 내내 한 종목 금지·휴식과 다른 종목, 비현실적 기대→경고 신호 무시, '부모와 코치가 알아야 할' 과사용 신호 4가지(활동할수록 심해지는 통증·붓기·자세나 기술 변화·연습 흥미 저하), 뇌진탕 증상 6가지와 '많은 뇌진탕은 의식 소실과 무관', 머리·목 큰 충격은 orthopaedic specialist 평가, 의료 전문가 허락 전 복귀 금지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "응급실 신호 7가지(호흡 곤란, 세게 부딪히거나 넘어진 뒤 의식 없음·혼란·힘 빠짐, 심한 출혈·피 섞인 기침, 뼈·치아·관절 손상 징후, 어느 쪽 다리로도 체중을 못 싣거나 아프지 않게 못 걸음, 저림·따끔거림·힘 빠짐·차가운 느낌, 가라앉지 않는 빠른 심장박동), 2024-01-17 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6251",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "만 3~5세 매일 다양한 신체활동; 만 6~18세 매일 총 60분 이상 유산소, 고강도 유산소·뼈 성장·근력 각 주 3일 이상(2026-07-27 업데이트)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "checkedAt": "2026-12-14T03:35:00+09:00",
+          "claims": [
+            "2024-01-22 발표, Brenner 박사는 보고서 저자 중 한 명, '일부 청소년이 부모·코치 등에게서 결과로만 성공을 재라는 압박을 느낄 수 있다', 번아웃 위험요인=과도한 훈련량·과잉 일정, 권고: 자율성·내적 동기, 참여와 노력으로 성공 재기, 부모·코치·또래와 긍정적 경험, 나이에 맞는 게임으로 재미, 과훈련 동반 신호(지속 피로·수면 장애·기분 변화), 신호 시 원인 요소 수정과 필요시 정신건강 전문가"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T03:39:34+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch3-junior-editorial-review.json",
+        "contentHash": "27eb4cf3422c9558bec5155ca399f55eed59663466143eb18ca7a7918992530d"
       },
       "checks": [],
       "deployment": {
@@ -34350,7 +35335,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {

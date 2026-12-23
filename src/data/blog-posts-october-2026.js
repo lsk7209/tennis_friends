@@ -519,7 +519,7 @@ export const october2026ScheduledPosts = [
     "date": "2026-10-28",
     "scheduledAt": "2026-10-28T09:00:00+09:00",
     "readTime": "6분",
-    updatedAt: "2026-12-13",
+    "updatedAt": "2026-12-13",
     "badgeColor": "bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-300",
     "categoryColor": "bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-300",
     "tags": [
@@ -539,7 +539,7 @@ export const october2026ScheduledPosts = [
     "date": "2026-10-29",
     "scheduledAt": "2026-10-29T09:00:00+09:00",
     "readTime": "6분",
-    updatedAt: "2026-12-13",
+    "updatedAt": "2026-12-13",
     "badgeColor": "bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-300",
     "categoryColor": "bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-300",
     "tags": [
@@ -553,12 +553,13 @@ export const october2026ScheduledPosts = [
     "id": "oct26-30",
     "slug": "oct26-tennis-journal",
     "title": "테니스 일지 쓰는 법: 5분 기록으로 연습 방향 잡기",
-    "excerpt": "레슨과 게임이 끝난 뒤 5분 안에 남길 수 있는 테니스 일지 항목과 한 달 뒤 기록을 다시 보는 방법을 정리했습니다.",
+    "excerpt": "레슨과 게임이 끝난 뒤 5분 안에 적는 네 칸 테니스 일지와 한 달 뒤 다시 읽는 순서를 USTA 선수 육성 자료의 되돌아보기 권고를 참고해 정리했습니다.",
     "badge": "입문 시리즈",
     "category": "입문 가이드",
     "date": "2026-10-30",
     "scheduledAt": "2026-10-30T09:00:00+09:00",
     "readTime": "6분",
+    "updatedAt": "2026-12-13",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300",
     "tags": [
