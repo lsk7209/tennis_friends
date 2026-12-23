@@ -1,0 +1,1214 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-24T00:16:26+09:00",
+  "reviewStage": "delta-after-followup-fix",
+  "scope": "Delta re-review of 5 already-approved player pages on branch content/risky-batch-47 (uncommitted working tree) against content/risky-batch-46: /players/jannik-sinner, /players/carlos-alcaraz, /players/novak-djokovic, /players/brandon-nakashima, /players/yannick-hanfmann. Files: src/data/players/male.ts (3 lines: sinner, brandon-nakashima, yannick-hanfmann entries) and src/lib/player-search-seo.ts (carlos-alcaraz title, novak-djokovic description). SVGs under public/ ignored as instructed.",
+  "sourceAccess": "Read-only. Ran git -C /home/claude/tennis_friends diff content/risky-batch-46 -- src (plus a word-level diff). Only changes: (1) Sinner 2025 Roland-Garros final row 6-7(10-2) -> 6-7(2-10); (2) Alcaraz SEO title '그랜드슬램 7회·ATP 30승 기록' -> '그랜드슬램 7회·ATP 단식 타이틀 30개'; (3) Djokovic SEO description '통산 102승' -> '투어 단식 우승 통산 102회'; (4) 케크마노비치 -> 케츠마노비치, 3 mentions (Nakashima entry and Hanfmann entry); no other src change. 케크마노비치 no longer appears in male.ts; the one remaining occurrence in player-search-seo.ts is an unchanged search alias on the miomir-kecmanovic entry, which is intentional. Confirmed the Kecmanovic stored name is '미오미르 케츠마노비치' (male.ts). For each route read docs/editorial/content-quality-ledger.json (after.scores, after.score, after.contentHash, review.evidencePath) and the matching item in that evidence file; ledger and evidence agree for all 5. Scores, strengths, deductions and official sources carried over unchanged, except: removed Sinner's facts deduction about the tiebreak notation (+1 facts) and reworded Sinner's language deduction to drop the now-fixed notation part while keeping its point for repeated parenthetical citations; removed Alcaraz's and Djokovic's language deductions about '승' wording (+1 language each). One strength line per item notes the follow-up fix. Earlier official sources were NOT re-opened because only the listed text changed; their urls, checkedAt and claims are kept as in the prior evidence. No web access used. Deduction sums per dimension checked by script against (max - score), max facts 25, sources 15, usefulness 20, depth 15, language 10, intent 10, accessibility 5; totals checked as the sum of scores.",
+  "items": [
+    {
+      "route": "/players/jannik-sinner",
+      "contentHash": "e206da18fa0e98b8b416aa77eb6ec6cc43d82c82895495ffa0d57904d390fcee",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 7회, 마스터스 1000 14회, ATP 파이널스 3회, 넥스트젠 1회 결승을 모두 공식 기사와 직접 대조했습니다. 상대, 점수, 승패, 결승 날짜(일까지 적은 행)가 모두 맞습니다.",
+        "그랜드슬램 대회별 최고 성적과 2026년 연도별 성적이 롤랑가로스 공식 선수 페이지 표와 일치하고, 2025년 롤랑가로스·US오픈 결승 진출도 빠짐없이 들어 있습니다.",
+        "투어 타이틀 30개, 마스터스 1000 10개, ATP 파이널스 2개 같은 통산 숫자에 각각 날짜와 공식 출처가 붙어 있습니다. 결승 횟수를 편집부가 직접 셌다는 점도 정직하게 밝혔습니다.",
+        "2026년 무릎 부상으로 시즌을 마친 사실을 ATP 기사 그대로 전하고, 은퇴가 아니며 복귀 시점이 나와 있지 않다고 과장 없이 적었습니다.",
+        "2026년 마스터스 1000 복식 출전(몬테카를로 기권, 인디언웰스)을 확인한 결과, 마스터스 1000급 이상 복식 결승이 없다는 페이지 서술과 어긋나지 않았습니다.",
+        "표에 caption, scope, role=region, aria-label이 모두 달려 있어 접근성이 좋습니다.",
+        "후속 수정: 2025 롤랑가로스 결승 5세트 타이브레이크가 시너 기준 6-7(2-10)으로 바뀌어, '점수는 모두 시너 쪽에서 적었다'는 표 머리말과 이제 일치합니다(알카라스 7-6(10-2) 승)."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory > 통산 기록(2026년 12월 기준 공식 자료)",
+          "reason": "이 등급 기준은 공식 페이지가 결승 성적을 주면 그 통산 결승 기록을 적도록 요구합니다. ATP 2026년 11월 22일 빅 타이틀 기사(alcaraz-nitto-atp-finals-2026-big-titles)는 시너의 투어 레벨 단식 결승 성적을 30승 9패(Infosys ATP Win/Loss Index)로, 빅 타이틀을 17개로 적었는데 페이지에는 둘 다 없습니다. 틀린 숫자는 아니므로 거부 사유가 아니라 감점입니다.",
+          "fix": "통산 기록 목록에 '투어 레벨 단식 결승 30승 9패, 빅 타이틀 17개(그랜드슬램 5·ATP 파이널스 2·마스터스 1000 10), ATP 기사 2026년 11월 22일' 항목을 출처 링크와 함께 넣으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "그랜드슬램·마스터스 1000·ATP 파이널스 결승 표의 2025년 여섯 행",
+          "reason": "2025년 로마·롤랑가로스·윔블던·신시내티·US오픈·ATP 파이널스 결승 여섯 개를 모두 날짜가 없는 시즌 결산 기사 한 편에 기대고 있습니다. 결승마다 날짜가 적힌 공식 출처(ATP 결승 기사, 대회 공식 기사, 2025 니토 ATP 파이널스 결과 기사)가 따로 있습니다.",
+          "fix": "각 행에 해당 결승의 ATP 기사나 대회 공식 기사를 출처로 다세요. 예: ATP 파이널스는 nitto-atp-finals-2025-results 기사(2025년 11월 16일, 7-6(4), 7-5)."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "결승 표 2025년 행(로마·롤랑가로스·윔블던·신시내티·US오픈·ATP 파이널스)",
+          "reason": "결승이 열린 날짜를 연·월로만 적었습니다. 정직하게 생략했으므로 감점만 합니다. 공식 자료에서 날짜를 확인할 수 있습니다. 예: 2025 ATP 파이널스는 11월 16일(ATP 결과 기사), 윔블던은 7월 13일, US오픈은 9월 7일(ATP 결산 기사에 실린 게시물 날짜).",
+          "fix": "결승 기사로 결승 날짜를 확인해 '2025년 7월 13일'처럼 일까지 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "통산 기록 > 세계 1위 주수, FAQ 3번",
+          "reason": "92주는 ATP 2026년 10월 7일 결산 기사의 숫자이고 기준 날짜도 붙어 있습니다. 하지만 같은 기사가 적은 '니토 ATP 파이널스 시작 때 1위를 내줬다'는 사실은 빠졌습니다. 그래서 독자는 그가 언제 1위에서 내려왔는지, 92주가 최종 숫자인지 알 수 없습니다(현재 순위 2위만 적혀 있음).",
+          "fix": "'ATP 결산 기사는 2026년 니토 ATP 파이널스 시작 때 1위를 내줬다고 적었다'는 문장을 넣고, 최종 1위 주수는 ATP 공식 자료로 다시 확인해 기준일과 함께 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "플레이 스타일 섹션이 오른손잡이, 좋아하는 샷 백핸드, 코트별 마스터스 기록 세 가지뿐입니다. 공식 경기 기사에서 확인할 수 있는 결승 경기 내용(서브·리턴 통계 등)을 쓰지 않았습니다.",
+          "fix": "이미 인용한 결승 기사에서 공식 경기 통계(예: 서브 포인트 획득률, 브레이크 포인트)를 한두 개 출처와 함께 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "결승 상대(알카라스·즈베레프·메드베데프·조코비치·프리츠·디 미노어 등)의 사이트 내부 프로필 링크가 하나도 없습니다. 다른 탑 선수 페이지(알카라스)와 비교하면 사이트 안에서 이어 읽을 경로가 부족합니다.",
+          "fix": "fanAppeal 끝에 저장소에 있는 /players/carlos-alcaraz, /players/alexander-zverev, /players/daniil-medvedev, /players/novak-djokovic 링크를 넣으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable·통산 기록·FAQ",
+          "reason": "'(ATP 바이오)'라는 괄호 출처가 한 섹션 안에서 너무 자주 되풀이돼 문장 흐름이 끊깁니다. (첫 검토에서 함께 지적한 점수 기준 문구와 2025 롤랑가로스 타이브레이크 표기의 어긋남은 6-7(2-10)으로 고쳐져 해소됐고, 이 감점은 괄호 출처 반복만으로 유지합니다. 그 행만 양쪽 점수를 적고 다른 행은 진 쪽 점수만 적는 형식 차이는 남아 있습니다.)",
+          "fix": "목록 끝에 출처를 한 번에 몰아 적으세요. 원하면 2025 롤랑가로스 행을 다른 행과 같은 6-7(2) 형식으로 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-player",
+          "url": "https://www.rolandgarros.com/en-us/players/39723-j.sinner",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2001년 산 칸디도 출생, 1.9m, 오른손",
+            "현재 단식 2위, 최고 1위",
+            "단식 타이틀 30, 복식 타이틀 1, 복식 최고 124위",
+            "그랜드슬램 단식 연도별 표 2019~2026(복식 표 없음) - 페이지의 대회별 최고 성적 표와 일치"
+          ]
+        },
+        {
+          "id": "atp-bio",
+          "url": "https://www.atptour.com/en/players/jannik-sinner/s0ag/bio",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2026년 9월 18일 갱신",
+            "2024년 6월 22세 이탈리아 최초 1위, 89주",
+            "이탈리아 오픈 시대 최다 30개 타이틀",
+            "그랜드슬램 5개, 마스터스 1000 10개 목록",
+            "ATP 파이널스 2024·2025 무실세트",
+            "데이비스컵 2023·2024",
+            "6연속 마스터스 1000, 골든 마스터스",
+            "2025 4대 결승 최연소",
+            "세스토, 백핸드",
+            "하드코트 마스터스 6개"
+          ]
+        },
+        {
+          "id": "atp-recap-2026",
+          "url": "https://www.atptour.com/en/news/sinner-2026-season-recap",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2026년 44승 3패, 타이틀 6개, 1위 92주, 마지막 출전 윔블던, 니토 ATP 파이널스 시작 때 1위 내줌"
+          ]
+        },
+        {
+          "id": "atp-injury-2026",
+          "url": "https://www.atptour.com/en/news/sinner-2026-injury-announcement-october",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2026년 10월 6일 무릎 치료로 시즌 종료, 북미·아시아 시즌 기권, 수술·복귀 시점 언급 없음"
+          ]
+        },
+        {
+          "id": "atp-rivalry-2025",
+          "url": "https://www.atptour.com/en/news/best-of-2025-rivalries-alcaraz-sinner",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2025년 알카라스와 결승 6회, 점수 전부, 알카라스 4승"
+          ]
+        },
+        {
+          "id": "atp-bigtitles-2026",
+          "url": "https://www.atptour.com/en/news/alcaraz-nitto-atp-finals-2026-big-titles",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "시너 빅 타이틀 17개, 투어 레벨 결승 30승 9패(페이지에 없음)"
+          ]
+        },
+        {
+          "id": "atp-wimb-2026",
+          "url": "https://www.atptour.com/en/news/sinner-zverev-wimbledon-2026-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2026년 7월 12일 즈베레프 6-7(7), 7-6(2), 6-3, 6-4, 그랜드슬램 결승 5승 2패"
+          ]
+        },
+        {
+          "id": "atp-rome-2026",
+          "url": "https://www.atptour.com/en/news/sinner-ruud-rome-2026-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2026년 5월 17일 루드 6-4, 6-4, 10번째 마스터스 1000, 골든 마스터스"
+          ]
+        },
+        {
+          "id": "atp-madrid-2026",
+          "url": "https://www.atptour.com/en/news/sinner-zverev-madrid-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2026년 5월 3일 즈베레프 6-1, 6-2"
+          ]
+        },
+        {
+          "id": "atp-mc-2026",
+          "url": "https://www.atptour.com/en/news/alcaraz-sinner-monte-carlo-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2026년 4월 12일 알카라스 7-6(5), 6-3, 첫 클레이 마스터스 1000"
+          ]
+        },
+        {
+          "id": "atp-iw-2026",
+          "url": "https://www.atptour.com/en/news/sinner-medvedev-indian-wells-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2026년 3월 15일 메드베데프 7-6(6), 7-6(4), 하드코트 마스터스 6개"
+          ]
+        },
+        {
+          "id": "atp-miami-2026",
+          "url": "https://www.atptour.com/en/news/sinner-lehecka-miami-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2026년 3월 29일 레헤치카 6-4, 6-4"
+          ]
+        },
+        {
+          "id": "atp-paris-2025",
+          "url": "https://www.atptour.com/en/news/sinner-auger-aliassime-paris-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2025년 11월 2일 오제알리아심 6-4, 7-6(4), 23번째 타이틀"
+          ]
+        },
+        {
+          "id": "atp-finals-2025",
+          "url": "https://www.atptour.com/en/news/nitto-atp-finals-2025-results",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2025년 11월 16일 알카라스 7-6(4), 7-5"
+          ]
+        },
+        {
+          "id": "atp-finals-2024",
+          "url": "https://www.atptour.com/en/news/sinner-fritz-nitto-atp-finals-sunday-2",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2024년 11월 17일 프리츠 6-4, 6-4"
+          ]
+        },
+        {
+          "id": "atp-finals-2023",
+          "url": "https://www.atptour.com/en/news/djokovic-sinner-turin-2023-final",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2023년 11월 19일 조코비치에게 3-6, 3-6"
+          ]
+        },
+        {
+          "id": "atp-nextgen-2019",
+          "url": "https://www.atptour.com/en/news/de-minaur-sinner-milan-2019-saturday",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2019년 11월 9일 디 미노어 4-2, 4-1, 4-2, 18세 95위, 450계단 이상 상승, 톱100 최연소"
+          ]
+        },
+        {
+          "id": "atp-shanghai-2024",
+          "url": "https://www.atptour.com/en/news/djokovic-sinner-shanghai-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2024년 10월 13일 조코비치 7-6(4), 6-3"
+          ]
+        },
+        {
+          "id": "atp-cin-2024",
+          "url": "https://www.atptour.com/en/news/sinner-tiafoe-cincinnati-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2024년 8월 19일(월) 티아포 7-6(4), 6-2"
+          ]
+        },
+        {
+          "id": "atp-miami-2024",
+          "url": "https://www.atptour.com/en/news/sinner-dimitrov-miami-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2024년 3월 31일 디미트로프 6-3, 6-1"
+          ]
+        },
+        {
+          "id": "atp-toronto-2023",
+          "url": "https://www.atptour.com/en/news/de-minaur-sinner-toronto-2023-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2023년 8월 13일 디 미노어 6-4, 6-1(본문), 첫 마스터스 1000"
+          ]
+        },
+        {
+          "id": "atp-miami-2023",
+          "url": "https://www.atptour.com/en/news/medvedev-sinner-miami-2023-final",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2023년 4월 2일 메드베데프에게 5-7, 3-6"
+          ]
+        },
+        {
+          "id": "atp-miami-2021",
+          "url": "https://www.atptour.com/en/news/hurkacz-sinner-miami-2021-day-12-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2021년 4월 4일 후르카치에게 6-7(4), 4-6"
+          ]
+        },
+        {
+          "id": "atp-uso-2024",
+          "url": "https://www.atptour.com/en/news/sinner-fritz-us-open-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2024년 9월 8일 프리츠 6-3, 6-4, 7-5"
+          ]
+        },
+        {
+          "id": "atp-ao-2025",
+          "url": "https://www.atptour.com/en/news/sinner-zverev-australian-open-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2025년 1월 26일 즈베레프 6-3, 7-6(4), 6-3"
+          ]
+        },
+        {
+          "id": "ao-2024",
+          "url": "https://ausopen.com/articles/news/sinner-winner-italian-takes-first-major-ao-2024",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2024년 1월 28일 메드베데프 3-6, 3-6, 6-4, 6-4, 6-3, 로드 레이버 아레나, 두 세트 열세 역전(signatureMatch)"
+          ]
+        },
+        {
+          "id": "atp-mc-2026-doubles",
+          "url": "https://www.atptour.com/en/news/granollers-zeballos-melo-zverev-monte-carlo-2026-doubles-tuesday",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2026 몬테카를로 복식: 시너·베르흐스는 물집으로 기권했고, 결승은 크라비츠·퓌츠 대 아레발로·파비치였음(마스터스 1000 복식 결승 없음)"
+          ]
+        },
+        {
+          "id": "atp-iw-2026-doubles",
+          "url": "https://www.atptour.com/en/news/sinner-opelka-indian-wells-doubles-2026",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2026 인디언웰스 복식(오펠카와 출전) 1회전 상대가 1번 시드, 기사에 언급된 복식 타이틀은 2021 애틀랜타(ATP 250, 목록 대상 아님) 하나뿐"
+          ]
+        },
+        {
+          "id": "atp-mc-2026-notes",
+          "url": "https://www.atptour.com/-/media/84f16e3b92d3463f97a33d3ff53542b9.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T21:00:00+09:00",
+          "claims": [
+            "2026 몬테카를로 미디어 노트: 시너 마스터스 1000 결승 표(일부), 몬테카를로 전 투어 타이틀 26개 -> 이후 4개 더해 30개와 일치, 2025 롤랑가로스 점수 7-6(2) 표기"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/carlos-alcaraz",
+      "contentHash": "b14f2d062d7b070bab67f8deb27e2bea02882aa2ac04a7708d562d7051432bc4",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 결승 8회, 마스터스 1000 결승 11회, ATP 파이널스 결승 2회, 올림픽 결승 1회가 모두 들어 있고 상대·점수·결과가 공식 자료와 일치한다. 이 결승 수는 ATP 바이오의 결승 성적 7-1, 9-2와도 맞는다.",
+        "통산 타이틀 30개, 투어 결승 30승 9패, 빅 타이틀 17개를 날짜가 있는 ATP 공식 기사로 뒷받침했다. 미디어 노트의 26-8에 2026년 결승 성적(몬테카를로 패, 이후 4승)을 더해도 30-9가 되어 서로 맞는다.",
+        "그랜드슬램 단식 연도별 표(2021~2026)와 대회별 최고 성적이 롤랑가로스 공식 선수 페이지와 칸마다 일치한다. 복식 타이틀 0개, 최고 복식 순위 519위도 정확하다.",
+        "편집부가 직접 센 숫자와 정리한 항목을 따로 표시했다. '모든 결승'을 담았다고 주장하지 않았고, 500·250 목록이 일부임을 밝혔다. 국가 대항전은 큰 대회 결승 표에서 뺐다.",
+        "근거 없는 기술 평가와 수식어를 모두 지웠다. 표마다 caption·scope·aria-label이 있고, 내부 링크 6개가 모두 저장소에 존재한다.",
+        "후속 수정: SEO 제목이 'ATP 단식 타이틀 30개'로 바뀌어 경기 승수로 오해될 여지가 없어졌고, 본문의 ATP 단식 타이틀 30개와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory > 마스터스 1000 단식 결승 표(2022~2025년 9행), 그랜드슬램 결승 표 2022 US오픈·2025 US오픈 행",
+          "reason": "결승 날짜가 연도 또는 월만 적혀 있다. ATP 미디어 노트 표에는 일자가 없지만, 2022 US오픈 결승은 작성자가 인용한 ATP 기사(2023년 5월 5일)에도 2022년 9월 11일로 나와 있다. 각 결승의 ATP 기사에도 일자가 있다. 표시하지 않았다고 밝힌 생략이라 거부권 사유는 아니지만, 최상위 선수 기준 표로는 정밀도가 떨어진다.",
+          "fix": "2022 US오픈 행을 '2022년 9월 11일'로 고치고, 마스터스 1000 결승 9행과 2025 US오픈 결승에도 결승 경기일을 ATP 결승 기사로 확인해 넣을 것."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "ATP 파이널스·올림픽 결승 표 2026년 행, 그랜드슬램 결승 표 2025 US오픈 출처",
+          "reason": "ATP 2026 파이널스 결승 기사는 타이브레이크를 7-6(6)과 7-6(7)로 서로 다르게 적었는데, 페이지는 그 기사를 '통산 30번째 타이틀' 근거로 인용하면서 이 불일치를 알리지 않는다(우승 스토리 기사의 7-6(7)를 씀). 2025 US오픈 점수 근거인 공식 대진표 PDF도 결승 줄 점수가 'Champion' 표기와 엇갈린다. 결과와 점수는 맞지만 출처로는 약하다.",
+          "fix": "2026 파이널스 행에 '7-6(7), 우승 스토리 기사 기준'이라고 적고, 2025 US오픈 점수 출처를 점수가 일관된 ATP 또는 US오픈 결승 기사로 바꿀 것."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "ATP 투어 타이틀·결승 통산 > ATP 500·250 타이틀 선별 목록",
+          "reason": "통산 30개 타이틀의 등급별 내역(빅 타이틀 17개 외 13개)이 없다. 2026 도쿄 우승은 결승 상대(이르지 레헤치카)도 적지 않았다. 독자가 500·250 타이틀 규모를 알기 어렵다.",
+          "fix": "'30개 중 그랜드슬램 7·파이널스 1·마스터스 1000 9, 나머지 13개는 ATP 500·250(편집부 계산)'처럼 출처를 밝힌 계산 문장을 넣고, 도쿄 2026 결승 상대를 ATP 결승 기사로 확인해 적을 것."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 2026년 항목, recentForm, FAQ '2026년 시즌은 어땠나요?'",
+          "reason": "롤랑가로스 공식 기사(2026년 4월 24일)에 따르면 손목 부상으로 마드리드에도 나서지 않았고 바르셀로나는 2회전 전에 기권했는데, 페이지는 로마·롤랑가로스만 적었다. 2026년 11월 29일 데이비스컵 결승(단식 승리, 복식 패배, 스페인 준우승, ATP 기사)도 시즌 요약에서 빠졌다. 2025 US오픈 혼합복식 출전처럼 큰 대회 복식에 나간 기록도 언급하지 않아 '복식 기록' 절이 얇다.",
+          "fix": "부상 기간에 빠진 대회를 바르셀로나 기권과 마드리드 불참까지 넣어 고치고, 데이비스컵 결승 결과를 표 밖에 한 문장으로 넣을 것. 큰 대회 복식 출전은 확인한 것만 짧게 적을 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-player",
+          "url": "https://www.rolandgarros.com/en-us/players/44408-c.alcaraz",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "생년월일·출생지·키 1.82m·오른손잡이·코치",
+            "최고 1위, 현재 3위, 단식 타이틀 30, 복식 0, 최고 복식 519위",
+            "그랜드슬램 단식 2021~2026 연도별 표(대회별 최고 성적), 복식 그랜드슬램 표 없음 (WebFetch 저장본 2026-11-28)"
+          ]
+        },
+        {
+          "id": "atp-bio",
+          "url": "https://www.atptour.com/en/players/carlos-alcaraz/a0e2/bio",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-11-16 갱신, 1위 66주, 2022년 9월 19세 최연소·첫 10대 1위",
+            "그랜드슬램 결승 7-1, 마스터스 1000 결승 9-2(패: 2023 신시내티, 2026 몬테카를로)",
+            "2024 올림픽 은메달, 2022 리우·마이애미·마드리드, 마드리드 나달·조코비치 연속 격파, 2023 신시내티 3시간 49분"
+          ]
+        },
+        {
+          "id": "atp-mc26-notes",
+          "url": "https://www.atptour.com/-/media/84f16e3b92d3463f97a33d3ff53542b9.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "마스터스 1000 결승 2022~2025 9회 연도·상대·점수(8-1)",
+            "2026 몬테카를로 전 투어 결승 26-8, 시즌 21-2"
+          ]
+        },
+        {
+          "id": "atp-bigtitles",
+          "url": "https://www.atptour.com/en/news/alcaraz-nitto-atp-finals-2026-big-titles",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "빅 타이틀 17(GS 7, 파이널스 1, M1000 9), 투어 결승 30-9(시너도 30-9), 2026 결승 6-1, 올림픽 금만 없음, 세계 3위"
+          ]
+        },
+        {
+          "id": "atp-atpf26-final",
+          "url": "https://www.atptour.com/en/news/alcaraz-zverev-nitto-atp-finals-2026-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-11-22 결승, 시즌 6번째·통산 30번째 타이틀, 즈베레프 1위·알카라스 3위 (타이브레이크 7-6(6)/7-6(7) 표기 혼재)"
+          ]
+        },
+        {
+          "id": "atp-atpf26-story",
+          "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-champion-story",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "결승 6-2, 7-6(7), 5전 전승, 시즌 6번째·통산 30번째"
+          ]
+        },
+        {
+          "id": "atp-paris26",
+          "url": "https://www.atptour.com/en/news/alcaraz-shelton-paris-2026-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-11-08 파리 결승 쉘튼 7-6(5), 7-5, 9번째 마스터스 1000, 파리 첫 우승"
+          ]
+        },
+        {
+          "id": "atp-mc26",
+          "url": "https://www.atptour.com/en/news/alcaraz-sinner-monte-carlo-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-04-12 몬테카를로 결승 시너 7-6(5), 6-3 승리(알카라스 패), 시너 1위 복귀, 알카라스 66주, 인디언웰스 4강 메드베데프전 패배로 16-0 출발이 끝남"
+          ]
+        },
+        {
+          "id": "atp-uso26-qf",
+          "url": "https://www.atptour.com/en/news/alcaraz-shelton-us-open-2026-qf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-09-08 8강 쉘튼에게 7-6(5), 1-6, 3-6, 6-1, 6-7(7) 패, 새벽 3시 33분 종료, 4개월 부상 공백 뒤 첫 대회"
+          ]
+        },
+        {
+          "id": "atp-ao26-final",
+          "url": "https://www.atptour.com/en/news/alcaraz-djokovic-australian-open-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-02-01 호주오픈 결승 조코비치 2-6, 6-2, 6-3, 7-5, 메이저 결승 조코비치전 3-0"
+          ]
+        },
+        {
+          "id": "atp-ao26-cgs",
+          "url": "https://www.atptour.com/en/news/alcaraz-australian-open-2026-career-grand-slam",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "커리어 그랜드슬램 22세 272일, 그랜드슬램 결승 7-1"
+          ]
+        },
+        {
+          "id": "rg-withdraw26",
+          "url": "https://www.rolandgarros.com/en-us/article/withdraw-carlos-alcaraz-edition-2026-back-to-back-champion-careful-wrist",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-04-24 오른쪽 손목 부상으로 로마·롤랑가로스 불참 발표, 마드리드 불참·바르셀로나 기권도 기재"
+          ]
+        },
+        {
+          "id": "atp-vienna26",
+          "url": "https://www.atptour.com/en/news/alcaraz-de-minaur-vienna-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-11-01 빈 결승 드 미노 6-1, 6-4, 시즌 네 번째 타이틀, 도하·도쿄 ATP 500 우승"
+          ]
+        },
+        {
+          "id": "atp-doha26",
+          "url": "https://www.atptour.com/en/news/alcaraz-fils-doha-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-02-21 도하 결승 필스 6-2, 6-1, 통산 26번째 타이틀"
+          ]
+        },
+        {
+          "id": "atp-20bday",
+          "url": "https://www.atptour.com/en/news/carlos-alcaraz-20-birthday-stats",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2022 US오픈 결승 루드 6-4, 2-6, 7-6(1), 6-3, 2022년 9월 11일"
+          ]
+        },
+        {
+          "id": "atp-w23",
+          "url": "https://www.atptour.com/en/news/alcaraz-djokovic-wimbledon-2023-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2023-07-16 윔블던 결승 1-6, 7-6(6), 6-1, 3-6, 6-4, 4시간 42분"
+          ]
+        },
+        {
+          "id": "rg-2024-final",
+          "url": "https://www.rolandgarros.com/en-us/article/rg2024-alcarazs-dreams-inked-into-history",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2024-06-09 롤랑가로스 결승 즈베레프 6-3, 2-6, 5-7, 6-1, 6-2"
+          ]
+        },
+        {
+          "id": "atp-3surface",
+          "url": "https://www.atptour.com/en/news/alcaraz-roland-garros-2024-three-surface-history",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2024-06-09, 세 코트 메이저 타이틀 최연소 남자 선수"
+          ]
+        },
+        {
+          "id": "atp-w24",
+          "url": "https://www.atptour.com/en/news/alcaraz-djokovic-wimbledon-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2024-07-14 윔블던 결승 6-2, 6-2, 7-6(4)"
+          ]
+        },
+        {
+          "id": "rg-2025-final",
+          "url": "https://www.rolandgarros.com/en-us/article/rg2025-mens-final-sinner-alcaraz",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2025-06-08 결승 점수, 5시간 29분, 오픈 시대 최장 RG 남자 결승, 4세트 3-5 서비스 게임에서 챔피언십 포인트 3개 세이브, 첫 두 세트 열세 역전승 (signatureMatch)"
+          ]
+        },
+        {
+          "id": "atp-w25",
+          "url": "https://www.atptour.com/en/news/alcaraz-sinner-wimbledon-2025-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2025-07-13 윔블던 결승 시너에게 6-4, 4-6, 4-6, 4-6 패"
+          ]
+        },
+        {
+          "id": "uso-2025-draw",
+          "url": "https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2025 US오픈 우승, Champion 표기 6-2, 3-6, 6-1, 6-4 (결승 줄 점수는 엇갈림)"
+          ]
+        },
+        {
+          "id": "atp-oly24",
+          "url": "https://www.atptour.com/en/news/djokovic-alcaraz-paris-olympics-2024-gold-medal-match",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2024-08-04 금메달 결정전 조코비치에게 6-7(3), 6-7(2) 패, 1988년 이후 최연소 금메달 결정전 남자 선수"
+          ]
+        },
+        {
+          "id": "atp-atpf25",
+          "url": "https://www.atptour.com/en/news/alcaraz-sinner-nitto-atp-finals-2025-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2025-11-16 파이널스 결승 시너에게 6-7(4), 5-7 패"
+          ]
+        },
+        {
+          "id": "atp-ye25",
+          "url": "https://www.atptour.com/-/media/sites/atp-tour/press/press-releases/2025-year-end-rankings-release.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "연말 1위 2022·2025, 2025년 투어 최다 8개 타이틀, 9개 대회 연속 결승"
+          ]
+        },
+        {
+          "id": "atp-dc26",
+          "url": "https://www.atptour.com/en/news/spain-italy-davis-cup-2026-final-doubles",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-11-29 데이비스컵 결승 스페인 1-2 패, 알카라스 단식 승·복식 패 (페이지에 없음)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/novak-djokovic",
+      "contentHash": "f10fabad95f18866b69a86f3bae80eed0e8e6ed636399ac260fa269d1e359527",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 결승 38경기(24승 14패)의 상대·결과·스코어가 ITF 경기 노트와 ATP 2026 호주오픈 결승 기사와 한 줄도 어긋나지 않습니다.",
+        "마스터스 1000 결승 60경기(40승 20패) 표가 2019 ATP 미디어 가이드의 2007~2018년 결승 47회와 상대·결과가 모두 일치하고, 대회별 우승 수(파리 7, 마이애미 6, 로마 6, 인디언웰스 5 등)도 공식 합계와 맞습니다.",
+        "ATP 파이널스 결승 9회와 2014년 부전승 표기가 니토 ATP 파이널스 공식 역대 결과와 일치합니다.",
+        "통산 102승, 1위 428주, 연말 1위 8회, 키(ATP 1.88m vs 롤랑가로스 1.87m) 차이까지 기준일과 출처를 밝혀 적었습니다.",
+        "스코어를 확인하지 못한 결승 세 경기는 지어내지 않고 '공식 자료로 확인하지 못해 싣지 않음'이라고 정직하게 표기했습니다.",
+        "표마다 caption과 scope가 있어 스크린리더 사용자도 결승 기록을 읽을 수 있습니다.",
+        "후속 수정: SEO 설명이 '투어 단식 우승 통산 102회'로 바뀌어 본문의 투어 레벨 단식 타이틀 102개와 같은 뜻으로 읽힙니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory > ATP 마스터스 1000 단식 결승 표(2008 로마, 2018 상하이, 2020 로마)",
+          "reason": "세 결승의 상대와 결과는 맞지만(2019 ATP 미디어 가이드 표·ATP 로마 기록 기사로 확인) 스코어가 빠져 있습니다. 표기는 정직하지만 큰 대회 결승 표의 기준(스코어 포함)에 못 미칩니다.",
+          "fix": "2008 로마(바브린카전), 2018 상하이(초리치전), 2020 로마(슈와르츠만전) 스코어를 ATP 결승 기사나 대회 공식 역대 결과에서 찾아 채우세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable > 'ATP 복식 타이틀 1개, 최고 복식 순위 114위'",
+          "reason": "ATP 2018 미디어 가이드는 복식 타이틀 1개와 준우승 1회를 적지만, 페이지는 복식 결승 기록(타이틀 대회, 준우승 대회)을 공식 자료로 밝히지 않아 큰 대회 복식 결승이 없다는 점을 독자가 확인할 수 없습니다. 검수자도 두 복식 결승의 대회 등급을 공식 목록으로 확인하지 못했습니다.",
+          "fix": "복식 타이틀(2010 퀸스클럽, 요나탄 에를리히와)과 준우승 대회를 공식 자료로 확인해 대회명·연도와 함께 적고, 마스터스 1000 이상 복식 결승이 없음을 근거와 함께 밝히세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm > 2026년 파리 마스터스 항목",
+          "reason": "바셰로전 승리와 'ATP 파이널스 진출에 레이스 9위 안이 필요했다'까지만 적고, 다음 경기에서 리키 히지카타에게 2-6, 6-3, 6-3(조코비치 기준 6-2, 3-6, 3-6)으로 져 파이널스 진출이 사실상 무산된 결과(ATP 2026년 11월 4일 기사)가 빠져 독자가 결말을 알 수 없습니다. 2026년 신시내티·상하이 2회전 탈락, 롤랑가로스 3회전, US오픈 1회전도 언급이 없습니다.",
+          "fix": "파리 2회전 히지카타전 패배와 파이널스 미진출을 추가하고, 2026년 그랜드슬램 4개 대회 성적(호주오픈 준우승, 롤랑가로스 3회전, 윔블던 4강, US오픈 1회전)을 한 줄로 정리하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory/whyNotable 복식 부분",
+          "reason": "복식은 그랜드슬램 복식 표만 있고, 투어 복식 활동(유일한 타이틀, 2026 인디언웰스 치치파스와의 복식 출전 등)은 다루지 않아 '단식·복식 큰 대회 결승' 기준에서 복식 쪽 설명이 얇습니다.",
+          "fix": "복식 경력 한 단락(타이틀 1개의 대회·연도, 준우승 1회, 최근 마스터스 복식 출전 결과)을 공식 출처와 함께 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-ao26-notes",
+          "url": "https://www.world.tennis/media/15851/2026-australian-open-mens-singles-final-match-notes.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "그랜드슬램 결승 37경기(2007~2024) 상대·결과·스코어 전부, 결승 24승 13패(2026 결승 전), 2008 동메달·2024 금메달, 데이비스컵 46승 16패"
+          ]
+        },
+        {
+          "id": "atp-ao26-final",
+          "url": "https://www.atptour.com/en/news/alcaraz-djokovic-australian-open-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2026년 2월 1일 호주오픈 결승 알카라스 2-6, 6-2, 6-3, 7-5, 호주오픈 결승 11번 중 첫 패배 → 38회 24승 14패"
+          ]
+        },
+        {
+          "id": "rg-player",
+          "url": "https://www.rolandgarros.com/en-us/players/9801-n.djokovic",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "키 1.87m, 단식 타이틀 102·복식 1, 최고 복식 114위, 현재 12위, 그랜드슬램 단식 연도별 표(2026 호주오픈 준우승·RG 3회전·윔블던 4강·US오픈 1회전), 복식 표(2006·2007) — 페이지 표와 일치"
+          ]
+        },
+        {
+          "id": "atp-beijing-count",
+          "url": "https://www.atptour.com/en/news/djokovic-beijing-2026-title-count",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2026년 10월 7일 기사: 통산 102회, 그랜드슬램 24, 마스터스 1000 40, ATP 파이널스 7, 코너스 109·페더러 103"
+          ]
+        },
+        {
+          "id": "atp-beijing-final",
+          "url": "https://www.atptour.com/en/news/djokovic-de-minaur-beijing-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2026년 10월 6일(화) 결승 7-6(3), 1-0 디 미노어 기권, 102번째·베이징 7번째, 하드코트 73개, 21시즌 연속 우승, 2026년 신체·건강 문제 발언"
+          ]
+        },
+        {
+          "id": "atp-bio",
+          "url": "https://www.atptour.com/en/players/novak-djokovic/d643/bio",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2026년 8월 26일 갱신, 1위 428주(남녀 최다), 연말 1위 8회, 100번째 우승 2025 제네바, 동생 마르코·조르제와 복식"
+          ]
+        },
+        {
+          "id": "atp-mg26",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2026/2026-atp-media-guide-player-bios-birthdays.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "1987년 5월 22일 베오그라드, 1.88m, 오른손·양손 백핸드, 2011년 7월 4일 첫 1위, 101승(하드 72·클레이 21·잔디 8)"
+          ]
+        },
+        {
+          "id": "atp-m1000-stats",
+          "url": "https://www.atptour.com/-/media/9584aec066244f959301ae510335d1f0.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "마스터스 1000 결승 60·우승 40(2025년 7월 27일 기준), 인디언웰스 5·마이애미 6·상하이 4·파리 7"
+          ]
+        },
+        {
+          "id": "atp-cincy26-notes",
+          "url": "https://www.atptour.com/-/media/697e57689da4484492c4fd06d48466bf.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2026년 8월 신시내티 미디어 노트: 마스터스 1000 결승 60·우승 40, 신시내티 결승 8회 상대·스코어(2008, 2009, 2011, 2012, 2015, 2018, 2020, 2023)"
+          ]
+        },
+        {
+          "id": "atp-mg19-records",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2019/2019-atp-media-guide-records-results.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2007~2018 마스터스 1000 결승 47회 전부의 우승자·준우승자(스코어 없음) — 페이지 표 47행과 상대·결과 일치"
+          ]
+        },
+        {
+          "id": "rpm-2006-2015",
+          "url": "https://www.rolexparismasters.com/en/news/article/40-years-rolex-paris-masters-anniversary-celebration-series-decade-2006-2015-novak-djokovic",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "파리 결승 2009 몽피스·2013 페레르·2014 라오니치·2015 머리 스코어"
+          ]
+        },
+        {
+          "id": "rpm-2016-2025",
+          "url": "https://www.rolexparismasters.com/en/news/article/40-years-rolex-paris-masters-anniversary-celebration-series-decade-2016-2025-novak-djokovic",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "파리 결승 2018 하차노프·2019 샤포발로프·2021 메드베데프·2022 루네·2023 디미트로프 스코어"
+          ]
+        },
+        {
+          "id": "atp-shanghai16-notes",
+          "url": "https://www.atptour.com/-/media/b8a1c6dff0e34c159e420601cea7bf09.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "상하이 결승 2012 머리·2013 델 포트로·2015 송가 스코어"
+          ]
+        },
+        {
+          "id": "atp-canada24-notes",
+          "url": "https://www.atptour.com/-/media/76064e09e0e54d1da59c4c71125850bb.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "캐나다 결승 2011 피시·2012 가스케·2015 머리·2016 니시코리 스코어"
+          ]
+        },
+        {
+          "id": "atp-nadal-11-20",
+          "url": "https://www.atptour.com/en/news/rivalries-nadal-djokovic-11-to-20",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2009 로마 7-6(2), 6-2 / 2009 몬테카를로 6-3, 2-6, 6-1(나달 승)"
+          ]
+        },
+        {
+          "id": "atp-nadal-41-60",
+          "url": "https://www.atptour.com/en/news/rivalries-nadal-djokovic",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2014 로마, 2019 로마, 2021 로마, 2020 롤랑가로스 결승 스코어"
+          ]
+        },
+        {
+          "id": "atp-rome26-preview",
+          "url": "https://www.atptour.com/en/news/djokovic-rome-2026-results-stats-titles-records-draw",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "로마 우승 6회와 결승 상대(2008 바브린카, 2020 슈와르츠만 포함), 스코어 없음"
+          ]
+        },
+        {
+          "id": "atp-tsitsipas",
+          "url": "https://www.atptour.com/en/news/djokovic-tsitsipas-budding-rivalry",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2019 마드리드 결승 6-3, 6-4"
+          ]
+        },
+        {
+          "id": "atp-rome23",
+          "url": "https://www.atptour.com/en/news/rome-2023-atp-masters-1000-history-draw-schedule",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2022 로마 결승 치치파스 6-0, 7-6(5)"
+          ]
+        },
+        {
+          "id": "atp-shanghai24",
+          "url": "https://www.atptour.com/en/news/djokovic-sinner-shanghai-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2024년 10월 13일 상하이 결승 시너 7-6(4), 6-3"
+          ]
+        },
+        {
+          "id": "atp-miami25",
+          "url": "https://www.atptour.com/en/news/djokovic-mensik-miami-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2025 마이애미 결승 멘시크 7-6(4), 7-6(4)"
+          ]
+        },
+        {
+          "id": "nitto-results",
+          "url": "https://www.nittoatpfinals.com/en/heritage/results-2000-2023",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "ATP 파이널스 결승 9회(2008, 2012, 2013, 2014 부전승, 2015, 2016, 2018, 2022, 2023) 상대·스코어"
+          ]
+        },
+        {
+          "id": "atp-olympics24",
+          "url": "https://www.atptour.com/en/news/djokovic-alcaraz-paris-olympics-2024-gold-medal-match",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2024년 8월 4일 올림픽 결승 7-6(3), 7-6(2), 골든 슬램, 37세"
+          ]
+        },
+        {
+          "id": "atp-rival26",
+          "url": "https://www.atptour.com/en/news/best-of-2026-rivalries-djokovic-sinner",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2026 호주오픈 준결승 승리(3-6, 6-3, 4-6, 6-4, 6-4), 윔블던 준결승 패배(4-6, 4-6, 4-6)"
+          ]
+        },
+        {
+          "id": "atp-basel26",
+          "url": "https://www.atptour.com/en/news/djokovic-struff-basel-2026-thursday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2026년 10월 29일(목) 슈트루프에게 7-6(4), 5-7, 6-7(5) 패"
+          ]
+        },
+        {
+          "id": "atp-paris26-hijikata",
+          "url": "https://www.atptour.com/en/news/djokovic-hijikata-paris-2026-wednesday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2026년 11월 4일 히지카타에게 패, 파이널스 진출 사실상 무산(페이지에 없음)"
+          ]
+        },
+        {
+          "id": "atp-mg18-bios",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2018/2018-atp-media-guide-player-bios-a-to-d.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "복식 타이틀 1·준우승 1, 최고 복식 114위(2009년 11월 30일)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/brandon-nakashima",
+      "contentHash": "ea5a74a64600143c9f1ead49d47432545d74a36fb3a2328cde7bdf69dda87072",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "롤랑가로스 공식 선수 페이지의 단식·복식 그랜드슬램 기록(2020~2026)과 페이지 표가 모든 대회·연도에서 일치합니다.",
+        "단식 결승 다섯 번(2021 로스카보스·애틀랜타, 2022 샌디에이고 우승, 2026 브리즈번·몬트리올)이 ATP 몬트리올 준결승 기사의 '다섯 번째 투어 레벨 결승'과 맞고, 브리즈번·몬트리올 점수와 상대도 ATP 기사와 같습니다.",
+        "2025 델레이비치 복식 우승(케크마노비치, 해리슨·킹 조 상대 7-6(3), 1-6, 10-3)이 ATP 기사와 일치하고, 롤랑가로스 페이지의 복식 타이틀 1개와도 맞습니다.",
+        "대표 경기 카드(2022 샌디에이고 결승, 6-4 6-4, 21살, 세 번째 결승이자 그해 첫 결승, 지론 3번 시드)가 sourceUrl 기사와 정확히 일치합니다.",
+        "후속 수정: 결승 상대 표기를 '케츠마노비치'로 바꿔 승인된 /players/miomir-kecmanovic 페이지의 저장 이름 '미오미르 케츠마노비치'와 맞췄습니다. 점수 변화 없음."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ '커리어 최고 순위' / whyNotable",
+          "reason": "최고 16위는 맞지만(ATP 2026년 9월 25일 레이버컵 기사가 'career-high World No. 16'으로 확인), 페이지가 인용한 ATP 바이오(2026년 8월 27일 갱신)는 'career-high No. 17'로 적고 있어 독자가 두 공식 자료의 차이를 알 수 없습니다.",
+          "fix": "최고 16위의 근거로 ATP 레이버컵 기사(2026년 9월 25일, 당시 커리어 하이 16위)를 추가하고, ATP 바이오의 17위는 8월 시점 기록이라고 한 줄 밝히세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "FAQ '커리어 최고 순위'",
+          "reason": "최고 순위의 달성 시점을 보여 주는 공식 자료를 연결하지 않았습니다(롤랑가로스 페이지는 날짜가 없음).",
+          "fix": "레이버컵 ATP 기사 링크를 최고 순위 문장에 붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable 결승 표",
+          "reason": "2021년 로스카보스·애틀랜타 결승의 상대와 점수가 비어 있어 표가 다른 행보다 정보가 적습니다.",
+          "fix": "ATP 기사로 두 결승의 상대·점수를 확인해 채우거나, 바이오에 결과가 없다고 명시하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 확인할 점'",
+          "reason": "관찰 항목이 이 선수에 특화되지 않은 일반 문장이라 깊이를 더하지 못합니다.",
+          "fix": "공식 기사에 나온 이 선수의 실제 경기 장면(예: 몬트리올 결승 2세트 타이브레이크)과 연결해 다시 쓰세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable·signatureMatch·FAQ",
+          "reason": "Marcos Giron을 '마커스 지론'으로 적었습니다. Marcos는 '마르코스'가 맞습니다.",
+          "fix": "'마르코스 지론'으로 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-nakashima",
+          "url": "https://www.rolandgarros.com/en-us/players/41418-b.nakashima",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "샌디에이고 출생, 1.87m, 오른손",
+            "최고 16위, 현재 19위, 단식 1·복식 1 타이틀",
+            "그랜드슬램 단식·복식 연도별 기록 전부"
+          ]
+        },
+        {
+          "id": "atp-bio-nakashima",
+          "url": "https://www.atptour.com/en/players/brandon-nakashima/n0ae/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "2026년 8월 27일 갱신, 커리어 하이 17위(8월) 표기",
+            "2021 로스카보스·애틀랜타 결승, 2022 샌디에이고 우승, 2022 넥스트 젠 5-0 우승·2021 4강",
+            "부모 배경, 2019 ACC 신입생, 로딕·피시 기록, 2026 몬트리올 결승·신시내티 4강"
+          ]
+        },
+        {
+          "id": "atp-sd-2022",
+          "url": "https://www.atptour.com/en/news/nakashima-giron-san-diego-2022-final",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "signatureMatch: 6-4 6-4, 21살, 세 번째 결승, 지론 3번 시드"
+          ]
+        },
+        {
+          "id": "atp-brisbane-2026",
+          "url": "https://www.atptour.com/en/news/medvedev-nakashima-brisbane-2026-sunday",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "브리즈번 결승 2-6, 6-7(1), 라이브 31위"
+          ]
+        },
+        {
+          "id": "atp-montreal-sf",
+          "url": "https://www.atptour.com/en/news/jodar-nakashima-montreal-2026-wednesday",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "다섯 번째 투어 결승·ATP 250 초과 첫 결승, 인용문"
+          ]
+        },
+        {
+          "id": "atp-montreal-f",
+          "url": "https://www.atptour.com/en/news/shelton-nakashima-montreal-2026-thursday-final",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "몬트리올 결승 3-6, 6-7(4)"
+          ]
+        },
+        {
+          "id": "atp-delray-dbl",
+          "url": "https://www.atptour.com/en/news/kecmanovic-nakashima-delray-beach-2025-doubles-final",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "2025 델레이비치 복식 우승, 첫 복식 결승"
+          ]
+        },
+        {
+          "id": "atp-lavercup",
+          "url": "https://www.atptour.com/en/news/ruud-cerundolo-mensik-nakashima-laver-cup-2026-friday",
+          "official": true,
+          "checkedAt": "2026-12-19T21:50:35+09:00",
+          "claims": [
+            "멘시크전 6-1 3-6 10-7, 1-1, 커리어 하이 16위"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/yannick-hanfmann",
+      "contentHash": "9330851ac0b1ecab582f92519561e32e7f2e9183edb9778d0b2c52f0ccdada3e",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "산티아고 2026 결승 날짜가 3월 1일(일)로 정정됐고 결승 3회 모두 상대·점수가 공식 자료와 맞습니다(그슈타드 2017 4-6, 5-7은 스위스 오픈 그슈타드 공식 역대 결과로 확인).",
+        "슈투트가르트 복식 우승(2026년 6월 14일, 7-6(2) 3-6 11-9, '잔디 코트 ATP 250')이 ATP 결승 기사 원문으로 뒷받침되고 롤랑가로스 페이지의 복식 타이틀 1개와 일치합니다.",
+        "그랜드슬램 단식·복식 최고 성적과 연도가 롤랑가로스 공식 선수 페이지와 모두 일치합니다.",
+        "후속 수정: 결승 상대 표기를 '케츠마노비치'로 바꿔 승인된 /players/miomir-kecmanovic 페이지의 저장 이름 '미오미르 케츠마노비치'와 맞췄습니다. 점수 변화 없음."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "playStyle·growthStory(바이오 인용)",
+          "reason": "USC NCAA 우승 2회, 몽피스·치치파스전 승리, 로마 2023 8강 등 바이오 인용은 이번 검토에서 바이오를 다시 열어 대조하지 못했습니다.",
+          "fix": "다음 갱신 때 바이오 원문과 대조하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "결승 기록",
+          "reason": "2026년 8월 이후 결승 부재는 검색 기준이며 이를 닫는 공식 문장이 없습니다.",
+          "fix": "최신 바이오나 시즌 결산으로 확인하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm·FAQ 현재 순위",
+          "reason": "현재 순위를 '2026년 12월 2일 저장본' 기준으로 적었습니다(오늘 확인한 페이지도 66위라 틀리지는 않음).",
+          "fix": "확인 날짜를 최신 열람일로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "playStyle",
+          "reason": "공식 기록 외에 경기 방식 설명이 얕습니다.",
+          "fix": "공식 인터뷰 속 발언으로 한두 문장 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "괄호 출처 표기가 반복돼 읽기가 무겁습니다.",
+          "fix": "출처를 문단 끝으로 모으세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "fanAppeal",
+          "reason": "팬 포인트가 짧아 독자 질문에 대한 답이 약합니다.",
+          "fix": "대학 테니스 경로 등 공식 기록 기반 포인트를 보강하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "recentForm 표",
+          "reason": "그랜드슬램 표의 table-wrapper에 role=\"region\"·aria-label·tabindex가 없어 키보드 스크롤 접근이 다른 표보다 약합니다.",
+          "fix": "표 래퍼에 role=\"region\", aria-label, tabindex=\"0\"를 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-hanfmann",
+          "url": "https://www.rolandgarros.com/en-us/players/22568-y.hanfmann",
+          "official": true,
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "키 1.93m, 오른손, 카를스루에 출생",
+            "최고 단식 45위·복식 81위, 현재 단식 66위",
+            "단식 타이틀 0·복식 1",
+            "그랜드슬램 단식·복식 연도별 표"
+          ]
+        },
+        {
+          "id": "atp-santiago-2026",
+          "url": "https://www.atptour.com/en/news/darderi-hanfmann-santiago-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "결승 일요일, 6-7(6) 5-7 패, 결승 0승 3패"
+          ]
+        },
+        {
+          "id": "atp-stuttgart-2026-dbl",
+          "url": "https://www.atptour.com/en/news/hanfmann-struff-stuttgart-2026-doubles-final",
+          "official": true,
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "일요일(게재 6월 14일), 글린카·사켈라리디스 상대 7-6(2) 3-6 11-9, 'grass-court ATP 250 event', 첫 투어 복식 결승"
+          ]
+        },
+        {
+          "id": "gstaad",
+          "url": "https://swissopengstaad.ch/tournament/about-the-tournament/?lang=en",
+          "official": true,
+          "checkedAt": "2026-12-20T21:55:00+09:00",
+          "claims": [
+            "2017 결승 포니니 d. 한프만 6-4, 7-5"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-24T00:16:26+09:00",
+  "postReviewEdits": []
+}
