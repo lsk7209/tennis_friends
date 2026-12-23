@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:41:39.053Z",
+  "updatedAt": "2026-12-18T10:54:35.637Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -91995,9 +91995,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 22 WTA author B (executor)",
+      "readerQuestion": "라우라 지게문트(Laura Siegemund)는 단식·복식에서 어떤 기록을 냈고, 그랜드슬램 최고 성적과 2026년 근황은 어떤가?",
       "differentiation": null,
       "before": {
         "contentHash": "5cdf78b0e5b5d729618a55e97fbd7fdda20dc420c86289991d6765045356bc60",
@@ -92008,18 +92008,61 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "bb7a9b2b9a42d43301006541651b369ed4cca2c87730ac2c091d8966a53eff5d",
-        "scores": {},
-        "score": null,
+        "contentHash": "5b80d3f05dd7a6f0524fc933dfc5eb9c8d30e8ab0a6b8a84f21363c4e4d35eb1",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/310926/laura-siegemund",
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "기본 정보",
+            "단식 우승 2회·준우승 3회",
+            "그랜드슬램 8강 2회",
+            "복식·혼합복식 우승",
+            "리우 올림픽 8강",
+            "2025 우한 8강",
+            "2026 복식 준우승",
+            "Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/310926/laura-siegemund/record",
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "그랜드슬램 대회별 최고 성적"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/1443051/insider-podcast-laura-siegemund-returns-ready-to-psych-you-out",
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "오른쪽 무릎 전방십자인대 파열"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T19:54:14+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json",
+        "contentHash": "5b80d3f05dd7a6f0524fc933dfc5eb9c8d30e8ab0a6b8a84f21363c4e4d35eb1"
       },
       "checks": [],
       "deployment": {
@@ -92033,7 +92076,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -94994,9 +95037,9 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 22 WTA author A (executor)",
+      "readerQuestion": "오사카 나오미는 어떤 메이저 기록을 갖고 있고, 출산 뒤 복귀한 2024~2026년에는 어떤 결과를 냈나?",
       "differentiation": null,
       "before": {
         "contentHash": "fd7c2ff68665d0bb07eb53776e9c4229d9dc6f190b8727e3221af3d7a1eac8e1",
@@ -95007,18 +95050,60 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "3be6837f2ac32a55a46e1ac7c929da32378d8d1930222c25f04fc9b687f37b74",
-        "scores": {},
-        "score": null,
+        "contentHash": "b1f27ca9c6e54e4c9ee2cd54f1ef08781173b34426de3a31e723233a33750f07",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/319998/naomi-osaka",
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "1997-10-16 오사카 출생, 1.80m, 오른손잡이",
+            "GS 4회 우승 연도, 일본 선수 첫 1위",
+            "우승 7회·준우승 7회(2026 바트홈부르크, 2025 몬트리올·오클랜드)",
+            "단식 17위, Inactive 표시",
+            "백핸드 정보 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/319998/naomi-osaka/record",
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "AO 우승 2019·2021, RG R16 2026, 윔블던 QF 2026, USO 우승 2018·2020"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/3775899/naomi-osaka-set-to-begin-comeback-at-brisbane-international",
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "2023년 7월 딸 샤이 출산",
+            "2022 도레이 팬퍼시픽 이후 불참",
+            "12월 31일 시작 WTA 500 브리즈번 복귀 예고"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T19:51:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json",
+        "contentHash": "b1f27ca9c6e54e4c9ee2cd54f1ef08781173b34426de3a31e723233a33750f07"
       },
       "checks": [],
       "deployment": {
@@ -95032,7 +95117,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -95046,9 +95131,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 22 WTA author A (executor)",
+      "readerQuestion": "한나래는 어떤 선수이고, 그랜드슬램·WTA 투어에서 공식 기록으로 확인되는 성적은 무엇인가?",
       "differentiation": null,
       "before": {
         "contentHash": "e29d99b4d13d06218413311c919bfba6caf6fc46632eca55f95fdd2da75cbc65",
@@ -95059,18 +95144,49 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "c58599b525ccdb760fcdae9e891283d9063a2dac47b5d33e7b78abc9aec1e72c",
-        "scores": {},
-        "score": null,
+        "contentHash": "2fa047b458fecc66ddf184cbed467aca68ca0accbdb23a97e85f558a8b73c436",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/315159/na-lae-han",
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "1992-07-06 인천 출생, 1.65m, 왼손잡이",
+            "2018 서울 복식 우승(w/Choi)",
+            "Inactive 표시, 현재 순위 미표시, Career High 149"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/315159/na-lae-han/record",
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "AO R128 2020, RG·윔블던 미출전, USO R128 2023",
+            "최고 복식 95위(07 Nov 22)",
+            "2021·2023 WTA 125 복식 우승 기록"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T19:51:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json",
+        "contentHash": "2fa047b458fecc66ddf184cbed467aca68ca0accbdb23a97e85f558a8b73c436"
       },
       "checks": [],
       "deployment": {
@@ -95084,7 +95200,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -96543,9 +96659,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 22 WTA author A (executor)",
+      "readerQuestion": "레베카 마사로바는 어느 나라 선수이고, 공식 기록으로 확인되는 대표 성적은 무엇인가?",
       "differentiation": null,
       "before": {
         "contentHash": "02d5aff67d238df946dbdd65838e7ff116823996d9a7552f357b0593f49e2c62",
@@ -96556,18 +96672,47 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "e39e86ed8ac27aad87ecde06a421a0c425f10983d1051d68b3ae82e678941e05",
-        "scores": {},
-        "score": null,
+        "contentHash": "2f751a93b70cc33a920d80d0407e4b6fa84d2b4668601b78cb175f0d1b81803f",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/322087/rebeka-masarova",
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "1999-08-06 바젤 출생, 1.86m, 오른손잡이, SUI",
+            "2016 RG 주니어 우승, 2023 오클랜드 준우승, 최고 62위(2023년 12월)",
+            "2026 오스틴 8강·콜리나 125 우승, 134위, Inactive, 6개 언어"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/322087/rebeka-masarova/record",
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "GS 최고 성적 표 전체"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T19:51:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json",
+        "contentHash": "2f751a93b70cc33a920d80d0407e4b6fa84d2b4668601b78cb175f0d1b81803f"
       },
       "checks": [],
       "deployment": {
@@ -96581,7 +96726,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -98738,9 +98883,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 22 WTA author A (executor)",
+      "readerQuestion": "장수정은 어떤 경력을 가진 선수이고, 공식 기록으로 확인되는 최고 순위와 대표 성적은 무엇인가?",
       "differentiation": null,
       "before": {
         "contentHash": "c030f882f8d9cb6608f4999b738b45d05e3918e2d2fedcbe48e58f65fe87b6e2",
@@ -98751,18 +98896,48 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "3c1cb26b34a4dabf2bc4d6aee340b0a52bc5f17d90c9eff8a261a98afc4a1ee4",
-        "scores": {},
-        "score": null,
+        "contentHash": "fc94b90e5929a26412c7a300ec5177eed51897923d94426c317f1a95383814d1",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/317065/su-jeong-jang",
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "1995-03-13생, 오른손잡이",
+            "2009 데뷔, 2014~17 페드컵",
+            "2022 바스타드 125 우승(vs 마사로바), 114위 7월 11일",
+            "연도별 요약, Inactive, 복식 608위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/317065/-su-jeong-jang-/record",
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "AO R128 2022, RG·윔블던·USO 미출전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T19:51:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json",
+        "contentHash": "fc94b90e5929a26412c7a300ec5177eed51897923d94426c317f1a95383814d1"
       },
       "checks": [],
       "deployment": {
@@ -98776,7 +98951,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -98947,9 +99122,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 22 WTA author B (executor)",
+      "readerQuestion": "타티아나 마리아는 2022년 윔블던 4강과 2025년 퀸즈 우승 등 어떤 기록을 냈고, 2026년에는 어떤 결과를 냈나?",
       "differentiation": null,
       "before": {
         "contentHash": "443831c97260d6dad2840ba30a860d87a01d608d3c0bd2596a23d983c11e5ff9",
@@ -98960,18 +99135,54 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "b60cd118f4818ec142f82ee929c6347b89fafed1f99f299d901fd701d382b96a",
-        "scores": {},
-        "score": null,
+        "contentHash": "8cba7218c67ff5aeda31fd2a4e620c0ef235722940c435f45945ee0cf6f19da4",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/310440/-tatjana-maria-",
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "기본 정보",
+            "커리어 최고 36위(2025-07-14)",
+            "원핸드 백핸드 전환",
+            "단식 4회 우승",
+            "2022 윔블던 4강",
+            "2025 퀸즈 우승 맥락",
+            "2026 이스트본 준우승",
+            "WTA 125 기록",
+            "Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/310440/-tatjana-maria-/record",
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "그랜드슬램 대회별 최고 성적",
+            "2026 US오픈 2회전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T19:54:14+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json",
+        "contentHash": "8cba7218c67ff5aeda31fd2a4e620c0ef235722940c435f45945ee0cf6f19da4"
       },
       "checks": [],
       "deployment": {
@@ -98985,7 +99196,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -99737,9 +99948,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 22 WTA author B (executor)",
+      "readerQuestion": "바르바라 그라체바는 어떤 대회에서 가장 좋은 성적을 냈고, 그랜드슬램 최고 성적과 최근 근황은 어떤가?",
       "differentiation": null,
       "before": {
         "contentHash": "3699eb390235b2c1f13b9801a5cfd47f6e504f21a7327cae235d2178257c854e",
@@ -99750,18 +99961,51 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "190554c3da3971c502617499a9677dfea826408f340b50997652e616666a267e",
-        "scores": {},
-        "score": null,
+        "contentHash": "3cd8bfc0c2c16f85d9e2d69e51b9bd663629fd9e233805e7fb39d49478e6d36c",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/325836/varvara-gracheva",
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "기본 정보·국적",
+            "커리어 최고 39위",
+            "2023 오스틴 결승",
+            "2024 롤랑가로스 16강",
+            "2025 신시내티 8강·이스트본 4강",
+            "2023 인디언웰스·마이애미 16강",
+            "Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/325836/varvara-gracheva/record",
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "그랜드슬램 대회별 최고 성적"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T19:54:14+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json",
+        "contentHash": "3cd8bfc0c2c16f85d9e2d69e51b9bd663629fd9e233805e7fb39d49478e6d36c"
       },
       "checks": [],
       "deployment": {
@@ -99775,7 +100019,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -100169,9 +100413,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 22 WTA author B (executor)",
+      "readerQuestion": "빅토리야 토모바는 어떤 기록을 냈고, 그랜드슬램 최고 성적과 최근 출전 상황은 어떤가?",
       "differentiation": null,
       "before": {
         "contentHash": "75a4171265d1a647de0ad0e9f7398deeb8abb7bbcb4df1f19c47cbcf6e4e2ef2",
@@ -100182,18 +100426,51 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "6a7b8fca8c092ea0372d4f4da725e7fbbfb1fd172310befc955faec723c51a4d",
-        "scores": {},
-        "score": null,
+        "contentHash": "77ae42e2309b6dbd58805f006aa87ad1efa0ffd322aae42aae9b542908cd9b09",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/317584/viktoriya-tomova",
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "표기 이름",
+            "기본 정보",
+            "커리어 최고 46위(2024-07-29)",
+            "2023 시카고 WTA 125 우승",
+            "2024 바트홈부르크·라바트 4강",
+            "2021·2022 기록",
+            "Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/317584/viktoriya-tomova/record",
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "그랜드슬램 대회별 최고 성적"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T19:54:14+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json",
+        "contentHash": "77ae42e2309b6dbd58805f006aa87ad1efa0ffd322aae42aae9b542908cd9b09"
       },
       "checks": [],
       "deployment": {
@@ -100207,7 +100484,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -100274,9 +100551,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 22 WTA author A (executor)",
+      "readerQuestion": "왕시위는 어떤 선수이고, 주니어 시절과 2026년까지 공식 기록으로 확인되는 대표 성적은 무엇인가?",
       "differentiation": null,
       "before": {
         "contentHash": "ba67eefd115932d62f927640809e084fadcc33b5a2212aa32909acd1838eb0fe",
@@ -100287,18 +100564,57 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "532f6e4501fcc0619f966dd800c479b6a79afc3a8cf00f5dae3303aa48a51a5c",
-        "scores": {},
-        "score": null,
+        "contentHash": "41b8980d0b03900f4c6fa32788a14a0119adf974e9e5b64200d5e9761c99c1d3",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326160/xiyu-wang",
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "2001-03-28 타이싱 출생, 1.82m, 왼손잡이",
+            "2023 광저우 우승, 2024 오스틴 준우승, 125 준우승 2회",
+            "최고 49위(2023-01-09), 83위, Inactive, 2026 RG 예선 통과 R16, 하드코트·8세"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326160/xiyu-wang/record",
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "AO R64 2022·2025, RG R16 2026, 윔블던 R128 2022~24, USO R32 2022",
+            "현재 순위 100위 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/1439572/wang-xiyu-wins-us-open-junior-title-americans-gauff-mcnally-take-doubles",
+          "checkedAt": "2026-12-18T19:51:40+09:00",
+          "claims": [
+            "2018-09-09 US오픈 주니어 우승, 뷔렐 7-6(4) 6-2, 중국 첫 GS 주니어 여자 단식 우승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T19:51:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-A-editorial-review.json",
+        "contentHash": "41b8980d0b03900f4c6fa32788a14a0119adf974e9e5b64200d5e9761c99c1d3"
       },
       "checks": [],
       "deployment": {
@@ -100312,7 +100628,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -100825,9 +101141,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 22 WTA author B (executor)",
+      "readerQuestion": "주린(Zhu Lin)은 어떤 대회에서 우승·준우승했고, 그랜드슬램 최고 성적과 최근 출전 상황은 어떤가?",
       "differentiation": null,
       "before": {
         "contentHash": "dcd4e70c1ecbb265b859666c9866375245ea167c8704583d727b190fedeb97cb",
@@ -100838,18 +101154,60 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "890751122c3d5710872e1005c5e83e36754e4c27fd5ad20b8f0428a46e1e0420",
-        "scores": {},
-        "score": null,
+        "contentHash": "e0724c15fbc2aaa08b757c283a3f6cb0e9865ed4a06dea195b3def1bfc74ffcd",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 90,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/317306/lin-zhu",
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "생년월일·출생지·키·손잡이",
+            "커리어 최고 31위",
+            "후아힌 우승·오사카/후아힌 준우승",
+            "2021 서울 WTA 125",
+            "2025 닝보·몬트리올",
+            "2024 윔블던 3회전",
+            "Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/articles/news/breakout-stars-australian-open-2023",
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "2023 호주오픈 16강(사카리·타이히만 격파, 아자렌카에게 패배)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/en_US/scores/draws/2023_WS_draw.pdf",
+          "checkedAt": "2026-12-18T19:54:14+09:00",
+          "claims": [
+            "2023 US오픈 3회전 진출"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-18T19:54:14+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch22-B-editorial-review.json",
+        "contentHash": "e0724c15fbc2aaa08b757c283a3f6cb0e9865ed4a06dea195b3def1bfc74ffcd"
       },
       "checks": [],
       "deployment": {
@@ -100863,7 +101221,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {

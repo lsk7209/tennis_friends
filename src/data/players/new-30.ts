@@ -171,28 +171,8 @@ export const NEW_30_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "메이저 4회 우승자. 2023년 출산 후 2024년 투어 복귀, 아시아 여자 테니스의 얼굴입니다.",
-    detailedProfile: {
-      oneLineSummary:
-        "메이저 4회 우승 후 모성과 복귀로 다시 무대에 선 일본계 스타.",
-      playStyle:
-        "<p>190cm 가까운 장신에서 내리꽂는 서브와 폭발적인 포핸드가 무기. 복귀 후에는 랠리 패턴의 변형을 늘리고 서비스 게임 성공률을 높이는 방향으로 조정 중입니다.</p>",
-      hexagonStats: [
-        { name: "서브", score: 10 },
-        { name: "포핸드", score: 9.5 },
-        { name: "파워", score: 9.5 },
-        { name: "멘탈", score: 7.5 },
-        { name: "수비", score: 7.5 },
-        { name: "창의성", score: 7 },
-      ],
-      faq: [
-        {
-          question: "오사카의 메이저 우승 기록은?",
-          answer:
-            "2018·2020 US 오픈, 2019·2021 호주 오픈 총 4회 우승(2026년 4월 기준).",
-        },
-      ],
-    },
+      "일본의 WTA 선수입니다. 1997년 10월 16일 오사카에서 태어났고, 2018·2020 US오픈과 2019·2021 호주오픈 단식에서 우승했습니다. 2019년 호주오픈 뒤 일본 선수 처음으로 세계 1위에 올랐고, 2023년 7월 출산 뒤 2024년 브리즈번에서 투어에 복귀했습니다.",
+    detailedProfile: {"oneLineSummary":"US오픈 2회(2018·2020)와 호주오픈 2회(2019·2021) 단식 우승, 일본 선수 첫 WTA 1위에 오른 선수.","whyNotable":"<p>오사카 나오미(Naomi Osaka)는 일본의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/319998/naomi-osaka\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1997년 10월 16일 일본 오사카에서 태어났고, 키는 1.80m, 오른손잡이입니다.</p><ul><li>그랜드슬램 단식 4회 우승: 2018년 US오픈(첫 메이저), 2019년 호주오픈, 2020년 US오픈, 2021년 호주오픈(결승 상대 제니퍼 브레이디).</li><li>2019년 호주오픈 우승 뒤 일본 선수로는 처음 WTA 세계 1위에 올랐습니다(공식 프로필).</li><li>공식 프로필의 경력 하이라이트는 단식 우승 7회, 준우승 7회를 적고 있습니다. 가장 최근 준우승은 2026년 바트홈부르크입니다.</li></ul><p>2026년 12월 확인한 WTA 공식 프로필은 단식 순위를 17위로 표기합니다. 순위는 매주 바뀌므로 경기를 보기 전에 프로필에서 다시 확인하세요. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>WTA 공식 프로필이 확인해 주는 기본 정보는 오른손잡이, 키 1.80m입니다. 백핸드 형태는 프로필에 적혀 있지 않습니다. 경기 스타일을 수치나 등급으로 평가한 공식 자료는 이 페이지에서 쓰지 않았습니다.</p><h3>오사카 경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>하드코트 메이저 4회 우승을 한 선수가 2026년 롤랑가로스(4회전)와 윔블던(8강)에서 어디까지 갔는지, 대회별 기록을 비교해 보세요.</li><li>출산 휴식 뒤 복귀한 2024년 이후 결승 기록(2025년 오클랜드·몬트리올, 2026년 바트홈부르크 준우승)을 시즌별로 정리해 보면 복귀 과정이 보입니다.</li></ul>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"오사카 그랜드슬램 최고 성적\" tabindex=\"0\"><table><caption>오사카 나오미 그랜드슬램 대회별 최고 성적(WTA 기록 페이지, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>우승</td><td>2019, 2021</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4회전(16강)</td><td>2026</td></tr><tr><th scope=\"row\">윔블던</th><td>8강</td><td>2026</td></tr><tr><th scope=\"row\">US오픈</th><td>우승</td><td>2018, 2020</td></tr></tbody></table></div><p>표의 라운드 표기는 WTA 기록 페이지의 표기(R128=1회전, R64=2회전, R32=3회전, R16=4회전)를 한국어로 옮긴 것입니다.</p><h3>휴식과 복귀</h3><p><a href=\"https://www.wtatennis.com/news/3775899/naomi-osaka-set-to-begin-comeback-at-brisbane-international\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>에 따르면 오사카는 2022년 도쿄(도레이 팬퍼시픽) 대회 이후 투어 대회에 나오지 않았고, 2023년 7월 딸 샤이(Shai)를 낳았습니다. 같은 기사는 그가 12월 31일 시작하는 WTA 500 브리즈번 인터내셔널에서 2024 시즌을 시작한다고 전했습니다.</p><p>근거 자료: <a href=\"https://www.wtatennis.com/players/319998/naomi-osaka\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/players/319998/naomi-osaka/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 페이지</a>, <a href=\"https://www.wtatennis.com/news/3775899/naomi-osaka-set-to-begin-comeback-at-brisbane-international\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2024 복귀 예고 기사</a>.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월.</strong></p><ul><li>2026년 롤랑가로스 4회전, 2026년 윔블던 8강(<a href=\"https://www.wtatennis.com/players/319998/naomi-osaka/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 페이지</a>).</li><li>2026년 바트홈부르크 준우승(공식 프로필 경력 하이라이트).</li><li>2026년 12월 확인한 공식 프로필 단식 순위 17위.</li></ul><p>공식 프로필 사진 옆에는 ‘Inactive’라는 표시가 있지만, 페이지에 그 뜻은 설명돼 있지 않습니다.</p>","faq":[{"question":"오사카 나오미의 그랜드슬램 단식 우승은 몇 번인가요?","answer":"4번입니다. 2018년과 2020년 US오픈, 2019년과 2021년 호주오픈에서 우승했습니다(WTA 공식 프로필·기록 페이지)."},{"question":"세계 1위에 오른 적이 있나요?","answer":"네. WTA 공식 프로필은 2019년 호주오픈 우승 뒤 일본 선수로는 처음 세계 1위에 올랐다고 적고 있습니다. 1위 유지 기간은 이 페이지에서 확인하지 못했습니다."},{"question":"출산 뒤 언제 복귀했나요?","answer":"WTA 기사에 따르면 2023년 7월 딸을 낳았고, 2024 시즌을 브리즈번 인터내셔널에서 시작했습니다."}]},
   },
   "victoria-azarenka": {
     name: "빅토리아 아자렌카",
