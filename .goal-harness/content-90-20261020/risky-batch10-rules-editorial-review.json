@@ -1,0 +1,539 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-16T09:25:00+09:00",
+  "reviewStage": "risky_batch10_integrated_source",
+  "scope": "/blog/nov26-doubles-australian-formation, /blog/nov26-end-of-year-club-tournament, /blog/nov26-tiebreak-pressure-routines, /blog/nov26-uneven-doubles-agreement, /blog/nov26-indoor-court-ventilation-tactics",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ITF 2026 Rules of Tennis PDF(규칙 2, 5(b), 6, 10, 13, 14, 15, 16, 17, 19, 24(a)(d)(l), 26 사례 1~5, 27 원칙·(a)(b)(c)(d)(e), 29 및 주석, 부록 VI, 부록 X와 부록 목록), USTA Australian Formation/Down the Line/Defeating the I-Formation/What's the call/Light Interference/Green light yellow light/Ask a coach(Bratek) 페이지, USTA Level 7 One-Day Tournaments PDF, USTA The Code PDF(텍사스 지부 게시본), LTA Four easy fixes/Essential doubles tactics and hand signals/Louis Cayer 인터뷰/Beginner doubles tips/코트 표면 안내(prod.lta.org.uk), ITF 2023 Technical Booklet PDF. 저장소에서 렌더링 항목(blog-posts-november-2026.js, part33-november-2026.ts)이 제안서와 일치함을 확인했고, 내부 링크 대상의 제목·게시일과 /utility/doubles-rotation-generator 코드(src/lib/doubles-rotation.ts 한도 4~24명·1~6면·1~12라운드, 저장 없음, 실력 균형 미고려, 파트너 반복은 감점 방식)를 확인했으며, npm run -s audit:november-editorial이 status ok로 통과했습니다. 열지 못한 출처는 없습니다. USTA 자이저 오스트레일리안 포메이션 영상 내용은 쿠키 동의가 필요해 확인하지 못했습니다(본문도 이를 밝힘).",
+  "items": [
+    {
+      "route": "/blog/nov26-doubles-australian-formation",
+      "contentHash": "65dfc7a6a97b0ebef1e0d47e9a80eb2dbe8bc567272e97bdbdf73f9ce00bad8f",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 자이저의 정의(전위는 상대 네트 플레이어 맞은편, 서버는 코트 가운데 가까이)를 원문 범위대로 옮기고, 원문이 말하지 않는 서버 이동·리턴 차단은 편집부 권고로 분리했습니다.",
+        "ITF 규칙 16(서버 위치), 19(d)(서브가 파트너에 닿으면 폴트), 24(a)·(l), 14·15를 조항 번호와 함께 정확히 인용했고, USTA 문답이 I 포메이션 질문이었다는 범위도 밝혔습니다.",
+        "LTA 코켈·스미스의 직함과 신호 의미(펼친 손/주먹, 적어도 두 가지 신호)를 원문대로 옮기고, 오스트레일리안 포메이션을 다루지 않는다는 한계를 표시했습니다.",
+        "듀스·애드 코트 위치 설명이 실제 코트 기하와 맞고, 처음 쓰기 전 맞출 다섯 가지 표가 근거 칸과 편집부 권고 칸을 나눠 실제로 쓸 수 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "규칙이 정한 것과 정하지 않은 것 > 파트너 위치(규칙 26 사례 5), 표 '전위 자리' 행",
+          "reason": "ITF 규칙 26 사례 5의 결정문에는 '다만 상대를 방해하면 방해 규칙을 적용한다'는 단서가 붙어 있는데, 본문과 표는 '어디에나 설 수 있다'만 옮겨 단서를 빠뜨렸습니다.",
+          "fix": "'어디에나 설 수 있습니다. 다만 상대를 방해하는 경우에는 방해 규칙(규칙 26)이 적용됩니다'처럼 사례 5의 단서를 함께 적으세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "표 '서버 출발 자리' 행, 첫 h2 셋째 문장",
+          "reason": "자이저 원문은 서버가 'closer to the middle of the court'에 선다고만 하는데 표는 '센터 마크 가까이(USTA 자이저)'로 출처를 달았습니다. 또 '이 글의 본문은 세 문장'이라 했지만 본문(body)은 두 문장이고 세 문장은 머리말을 포함한 수입니다.",
+          "fix": "표를 '코트 가운데 가까이(USTA 자이저)'로 고치고, 센터 마크와의 관계는 규칙 16 설명으로만 다루세요. 문장 수 언급은 지우거나 '머리말을 포함해 세 문장'으로 정확히 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "오스트레일리안 포메이션은 어떤 대형인가 > 둘째 문단",
+          "reason": "듀스 코트 위치만 풀어 쓰고 애드 코트는 '좌우가 반대'라는 한 문장뿐이라, 처음 쓰는 독자가 애드 코트에서 서버·전위·비는 쪽을 바로 확인하기 어렵습니다.",
+          "fix": "듀스/애드 코트별로 서버 출발 자리, 전위 자리, 서브 뒤 서버가 맡을 쪽을 한 줄씩 적은 작은 표(편집부 설명)를 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "리시버에게 무엇이 달라지나",
+          "reason": "리시브 팀이 이 대형에 어떻게 대응할 수 있는지(다운더라인, 로브)는 나열만 하고, 서버가 빈 쪽까지 가야 하는 이동 부담과 서브 코스 선택의 관계는 출처 범위 안에서도 더 다루지 않았습니다.",
+          "fix": "출처가 말하는 범위(코켈의 리턴 원칙, 자이저의 다운더라인 설명) 안에서 서버 이동 부담과 서브 코스 약속을 연결한 문단을 편집부 권고로 덧붙이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "첫 h2 첫 문단 마지막 문장, 도입 문단",
+          "reason": "'쿠키 동의 없이는 재생되지 않는 영상에 있어 편집부가 텍스트로 확인하지 못했습니다' 같은 작업 과정 설명이 독자용 본문에 들어가 있고 '(편집부 설명)' 표시가 자주 반복돼 읽기 흐름을 끊습니다.",
+          "fix": "확인 과정 설명은 참고 자료 목록의 해당 항목에 한 번만 짧게 남기고 본문에서는 빼세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "규칙 14·15 순서와 리턴 뒤 누구나 칠 수 있음",
+            "규칙 16 서버 발 위치",
+            "규칙 19(d) 서브가 서버 파트너에 닿으면 폴트",
+            "규칙 24(a) 연속 폴트, 24(l) 두 선수가 함께 공을 건드리면 실점",
+            "규칙 26 사례 5 파트너 위치(방해 단서 포함 확인)"
+          ]
+        },
+        {
+          "id": "usta-zaiser-australian",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--australian-formation-doubles.html",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "2019-11-21, Head Tennis Professional at the USTA National Campus 벤 자이저",
+            "전위는 상대 네트 플레이어 맞은편, 서버는 코트 가운데 가까이",
+            "머리말 1문장+본문 2문장, 영상은 쿠키 동의 필요"
+          ]
+        },
+        {
+          "id": "usta-whats-the-call",
+          "url": "https://www.usta.com/en/home/improve/tennis-rules/national/what-s-the-call--hitting-my-doubles-partner-with-a-serve.html",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "2020-02-20, I 포메이션 질문, 서브가 파트너에 맞으면 폴트·첫 서브라 한 번 더"
+          ]
+        },
+        {
+          "id": "usta-down-the-line",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--hitting-down-the-line-in-doubles.html",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "2020-01-07, 다운더라인은 확률 낮은 선택일 수 있지만 꼭 그렇지는 않음"
+          ]
+        },
+        {
+          "id": "usta-i-formation",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--defeating-the-i-formation.html",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "2019-09-20, I 포메이션 네트 플레이어는 가운데에서 출발, 리시버는 어느 쪽으로 갈지 모름"
+          ]
+        },
+        {
+          "id": "lta-four-fixes",
+          "url": "https://www.lta.org.uk/advantage-home/content/four-easy-fixes-to-help-you-win-more-doubles-matches/",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "LTA Accredited Level 4 Coach and doubles specialist 소피 코켈, 날짜 없음",
+            "리턴은 네트 플레이어에게서 가능한 한 멀리, 확실할 때 다운더라인, 아니면 크로스"
+          ]
+        },
+        {
+          "id": "lta-hand-signals",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "LTA expert tennis coach 매트 스미스, 날짜 없음",
+            "서브마다 보통 적어도 두 신호, 펼친 손=가로채기, 주먹=자리 지키기, 손가락으로 서브 코스",
+            "오스트레일리안 포메이션 언급 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/nov26-end-of-year-club-tournament",
+      "contentHash": "40b234dd919a182939678df58642cc1a669f10e8cdd2ec192e99b08d0929cc4d",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 규칙 6(세트 방식 사전 공지)과 부록 VI(노애드의 리시브 선택·복식 위치 고정·혼합 복식 규정, 짧은 세트 4-4/3-3, 10점 매치 타이브레이크)를 원문과 맞게 옮겼습니다.",
+        "핸디캡이 ITF 규칙에 없다는 점을 확인한 범위로 밝히고, 15-0 핸디캡·부서 나누기·파트너 순환을 모두 편집부 예시로 표시했습니다.",
+        "USTA Level 7 매뉴얼의 내용(탈락 없는 라운드로빈, 6~7명 회피, 항상 노애드, 9포인트 타이브레이크, 게임당 1점, 5분 점수 보고, 시상, 다과 비용)을 시간제 라운드로빈 맥락과 함께 정확히 인용하고 미국 자료임을 밝혔습니다.",
+        "인원·코트별 경기 수 계산(10명 2면 5라운드=1인당 4경기, 6팀 두 조=6경기 등)이 산수로 맞고, 시간 추정은 지어내지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "인원과 코트로 경기 수 계산하기 > 표 아래 생성기 설명",
+          "reason": "생성기 코드는 파트너 반복을 감점해 줄이는 방식(화면 문구 '파트너 반복을 가장 크게… 감점')이라 인원·라운드에 따라 반복이 생길 수 있는데, 본문은 '같은 파트너가 반복되지 않게 배치합니다'라고 단정합니다.",
+          "fix": "'같은 파트너가 되도록 반복되지 않게(반복을 줄이도록) 배치합니다. 인원이 적거나 라운드가 많으면 반복될 수 있습니다'로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "당일 운영과 정산 > 마지막 문단",
+          "reason": "공지문에 넣을 항목이 문단 속 나열로만 있어 운영진이 바로 복사해 쓸 수 있는 체크리스트 형태가 아닙니다.",
+          "fix": "날짜·장소, 목적, 진행 방식, 점수 방식(노애드·세트 길이·동점 처리), 핸디캡 여부, 참가비 항목·환불 기준을 ul 목록(편집부 권고)으로 정리하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "점수 방식 표 '짧은 세트' 행, '게임 수 합산' 행",
+          "reason": "USTA 매뉴얼의 9포인트 타이브레이크가 ITF 부록 VI에 없는 방식이라는 점을 짚지 않아 두 자료를 섞어 읽을 수 있고, 동점 처리도 예시 두 개만 들 뿐 장단점을 설명하지 않습니다.",
+          "fix": "'9포인트 타이브레이크는 ITF 규칙·부록 VI에 없는 USTA 매뉴얼의 방식'이라고 한 줄 덧붙이고, 동점 처리 예시의 차이(맞대결은 3팀 이상 동점에서 순환이 생길 수 있음 등)를 편집부 설명으로 보강하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "규칙 5(b) 타이브레이크, 6 세트 방식 사전 공지, 10 코트 체인지",
+            "부록 VI 노애드(리시브 쪽 선택, 복식 위치 변경 불가, 혼합 복식 같은 성별), 짧은 세트(4-4, 재량으로 3-3), 10점 매치 타이브레이크(마지막 세트 대신, 먼저 10점·2점 차)",
+            "핸디캡 점수 방식 없음"
+          ]
+        },
+        {
+          "id": "usta-level7-manual",
+          "url": "https://www.usta.com/content/dam/usta/2021-pdfs/USTA-Adult-Tournaments-Level-7-manual.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "탈락 없는 라운드로빈, 코트·그룹 크기, 대기 인원 1~2명",
+            "시간제 라운드로빈: 6~7명 회피, 라운드 사이 5분 점수 보고",
+            "항상 노애드, 4게임 세트 3-3에서 9포인트 타이브레이크, 10점 매치 타이브레이크",
+            "게임당 1점, 순위 동점 처리 없음, NTRP 등급, 혼자 신청·파트너 순환, 점수판, 시상, 다과 비용, 발행 연도 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/nov26-tiebreak-pressure-routines",
+      "contentHash": "011be5f1b60d2a78914c9b6707bd54429e4a39f5ac7f0077015ea09625b0d9f5",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "규칙 5(b)(7점·2점 차, 첫 포인트 뒤 두 포인트씩, 복식 순서 유지, 다음 세트 첫 게임 리시브), 6, 10, 17, 29(25초, 쉬지 않고 체인지)를 원문과 일치하게 정리했습니다.",
+        "복식 타이브레이크 순서표와 '점수 합 짝수=오른쪽' 확인법이 규칙 17·10에서 정확히 도출되며, 편집부가 풀어 쓴 것임을 표시했습니다.",
+        "라우어 박사의 직함·날짜와 초록 루틴 네 단계, 노란 루틴(0-30 예, '숨 쉬고 믿기')을 원문대로 옮기고, 효과 수치나 연구가 없고 타이브레이크 전용 글이 아니라는 한계를 밝혔습니다.",
+        "The Code 31·32항의 점수 부르기와 다툼 해결 순서(타이브레이크 서버 동전 던지기 포함)를 정확히 옮기고 미국 지침임을 표시했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "복식 타이브레이크 순서표 예시 > 마지막 문단(규칙 27 설명), FAQ 3",
+          "reason": "규칙 27(e)는 바뀐 리시브 순서를 그 게임 끝까지 유지한 뒤 '그 세트의 다음 리시브 게임에서 원래 순서로 돌아간다'고 정하는데 뒷부분이 빠졌고, 27(b) 코트 끝 오류에서 '그 전 폴트는 인정되지 않는다'는 단서도 빠졌습니다. 일부만 옮긴다는 표시도 27(d)에만 있습니다.",
+          "fix": "27(e)에 '다음 리시브 게임부터 원래 순서로 돌아갑니다'를, 27(b)에 '그 전에 나온 폴트는 무효'를 덧붙이거나, 27 전체에 대해 일부만 옮겼으니 원문을 확인하라고 한 번에 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "복식 타이브레이크 순서표 예시 > '점수 합 짝수=오른쪽' 문단 다음",
+          "reason": "독자에게 서브하는 쪽 확인법을 주면서 정작 서브하는 쪽을 틀렸을 때의 처리(규칙 27(a): 알게 된 즉시 바로잡고, 그 전 폴트는 그대로 인정)를 빠뜨렸습니다. 타이브레이크에서 가장 실용적인 오류 경우입니다.",
+          "fix": "규칙 27(a)를 한 문장으로 추가하세요: '틀린 쪽에서 서브했다면 알게 된 즉시 점수에 맞는 쪽으로 옮기고, 그 전에 나온 폴트는 그대로 인정됩니다.'"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "포인트 사이 루틴: 25초 안에 할 수 있는 것",
+          "reason": "네 단계를 25초 안에 쓰라고 권하지만, 규칙 29의 25초가 '포인트가 끝난 순간부터 다음 첫 서브를 칠 때까지'라는 기준(규칙 29 주석)과 리시버 쪽에서의 적용은 설명하지 않아 시간 배분이 막연합니다.",
+          "fix": "규칙 29 주석의 시간 기준을 한 줄 인용하고, 서버·리시버 각각 네 단계를 어느 시점에 하는지 편집부 예시로 짧게 나누세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "규칙 5(b) 타이브레이크 진행·복식 순서·다음 세트",
+            "규칙 6 6-6 타이브레이크, 사전 공지",
+            "규칙 10 여섯 포인트마다 체인지, 규칙 17 타이브레이크 서브하는 쪽",
+            "규칙 27 원칙과 (a)(b)(d)(e)",
+            "규칙 29 포인트 사이 25초(주석: 포인트 종료~다음 첫 서브), 타이브레이크 중 쉬지 않고 체인지",
+            "부록 VI 첫 포인트 뒤·네 포인트마다 체인지 대안"
+          ]
+        },
+        {
+          "id": "usta-lauer-routines",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/green-light--yellow-light--routines-to-succeed-on-the-tennis-cou.html",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "2021-11-04, Dr. Larry Lauer, Mental Skills Specialist, USTA Player and Coach Development",
+            "초록 루틴 Respond·Recover·Refocus·Ready, 회복 단계 목표",
+            "노란 루틴 0-30 예, Breathe and believe, see-erase-replace, 발 움직이기",
+            "타이브레이크 언급·연구 인용 없음"
+          ]
+        },
+        {
+          "id": "usta-the-code",
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "31항 서버의 게임·포인트 스코어 선언",
+            "32항 다툼 해결 선호 순서, 타이브레이크 서버 다툼 시 동전 던지기, 날짜 표시 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/nov26-uneven-doubles-agreement",
+      "contentHash": "7387e07ce3237a7f5a1c1bc301a98f87a3f5443845bbf316b382e47715340e7e",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 규칙 14·15·24(l)로 규칙이 정한 범위(리턴 뒤 누구나 칠 수 있음, 함께 건드리면 실점)만 말하고, 가운데 공·로브·조언 방식은 두 사람이 정할 몫으로 분명히 나눴습니다.",
+        "브라텍의 자격(CMPC), 칼럼 날짜, 대회 선수 대상 글이라는 범위, '괜찮아'/'생각은 맞았어(Right idea)' 같은 문구를 원문대로 옮겼습니다.",
+        "LTA 카이에·스미스의 '매 포인트 뒤 루틴/대화' 조언을 정확히 인용하고, 실력 차이를 따로 다룬 공식 자료는 찾지 못했다고 적용 범위를 밝혔습니다.",
+        "장면별 합의 예시 표와 '장면으로 말하기, 한 번에 하나만 바꾸기' 같은 행동 지침이 구체적이고 모두 편집부 예시·권고로 표시됐습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "경기 전 2분: 세 가지만 묻습니다 > 목록 아래 문단, 표 '리턴이 불안할 때' 행",
+          "reason": "브라텍 원문의 조건은 '그 선수의 서브에 크로스로 리턴할 수 없을 것 같고 파트너가 공에 맞을까 걱정될 때'인데, 본문은 '리턴에 자신이 없으면'으로 넓혀 조건을 빠뜨렸습니다.",
+          "fix": "'상대 서브를 크로스로 리턴하기 어렵고 전위 파트너가 공에 맞을까 걱정된다면'처럼 원문 조건을 살려 적고, 표의 같은 행에도 반영하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "포인트 사이와 게임 사이에 고치는 법 > '수정은 게임 사이에' 항목",
+          "reason": "'수정은 게임 사이로 미룬다'는 편집부 권고 뒤에 '브라텍도 포인트를 시작할 때 무엇을 하려는지 알리는 것을 가장 간단한 방법으로 듭니다'를 '도'로 붙여, 브라텍이 이 권고를 뒷받침하는 것처럼 읽힙니다. 원문은 포인트 시작 때 계획을 알리라는 내용일 뿐 수정 시점은 말하지 않습니다.",
+          "fix": "이 문장을 '포인트 사이에는 다음 포인트 계획만 짧게' 부분에 붙이고 '도'를 빼, 브라텍이 말한 범위(포인트 시작 때 하려는 것 알리기)만 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "경기 전 2분: 세 가지만 묻습니다",
+          "reason": "파트너가 질문에 답하지 않거나 두 사람 의견이 갈릴 때의 기본값이 없어, 대화가 막히는 경우 독자가 어떻게 할지 알 수 없습니다.",
+          "fix": "의견이 갈리면 그날은 '먼저 부른 사람'처럼 한 가지 기본값만 쓰고 첫 게임 뒤 다시 정한다는 식의 편집부 권고를 한 줄 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "규칙이 정한 것은 많지 않습니다",
+          "reason": "규칙 14·15가 '누가 먼저 서브할지, 누가 어느 쪽에서 첫 포인트를 받을지'를 팀이 정하게 한다는 점은 실력 차이 조합에서 바로 합의할 수 있는 핵심 선택인데, 순서가 이어진다는 말만 하고 이 선택을 대화 항목으로 다루지 않았습니다.",
+          "fix": "규칙 14·15가 팀에게 맡긴 선택(첫 서버, 리시브 쪽)을 경기 전 합의 항목에 하나 넣고, 선택 기준은 편집부 권고로 표시하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "포인트 사이와 게임 사이에 고치는 법 > 첫 문단 LTA 링크 뒤",
+          "reason": "링크 텍스트가 '(영문, 새 창)'으로 끝나는데 조사가 '는'이라, 같은 글과 다른 글에서 쓴 '…(영문, 새 창)</a>은' 표기와 어긋나고 받침 규칙에도 맞지 않습니다.",
+          "fix": "'(영문, 새 창)</a>는'을 '(영문, 새 창)</a>은'으로 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "규칙 14 서브 순서(첫 게임 서버는 팀이 정함)",
+            "규칙 15 리시브 순서(첫 포인트 리시버는 팀이 정함), 리턴 뒤 누구나 칠 수 있음",
+            "규칙 24(l) 두 선수가 함께 공을 건드리면 실점"
+          ]
+        },
+        {
+          "id": "usta-tx-bratek",
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "2024-11-24, 바이라인 Kat Kaliski, 인터뷰이 브랜디 브라텍(CMPC)",
+            "강점과 칠 수 없는 샷 나누기, 서브 코스 알리기",
+            "크로스 리턴이 어렵고 파트너가 걱정될 때 뒤로 물러서 달라고 하기(조건 확인), 서브 때 베이스라인까지",
+            "'Focusing on who missed…', 'It's okay'/'Right idea', 포인트 시작 때 계획 알리기, 같은 사람과 칠수록 쉬워짐",
+            "대회 선수 중심 글"
+          ]
+        },
+        {
+          "id": "lta-cayer",
+          "url": "https://www.lta.org.uk/advantage-home/content/how-to-improve-your-doubles-skills-your-questions-answered-by-expert-lta-coach-louis-cayer/",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "날짜 없음, expert LTA coach 루이 카이에",
+            "매 포인트 뒤 루틴, 칭찬과 격려"
+          ]
+        },
+        {
+          "id": "lta-beginner-doubles",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/beginner-doubles-tips-for-playing-with-your-friends",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "날짜 없음, expert coach 매트 스미스",
+            "매 포인트 뒤 파트너와 이야기하기"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/nov26-indoor-court-ventilation-tactics",
+      "contentHash": "f194cd291aa0cbab8769a358a239e461960596c2437dd1dab20589f2bff68470",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 규칙 2(영구 설비물에 '코트 주변과 위쪽의 모든 설비' 포함)와 규칙 13·24(d)의 바운드 전/후 판정을 정확히 구분했고, USTA 'Light Interference' 문답과도 일치합니다.",
+        "부록 X의 권장 최소 거리(6.40m/5.48m, 3.66m/3.05m)와 네트 위치 천장 9.0m를 숫자와 단위까지 원문대로 옮기고 실제 시설은 다를 수 있다고 밝혔습니다.",
+        "'실내라서 빠르다'는 원래 주장을 버리고 ITF CPR 다섯 단계(받침 재료에 따라 달라질 수 있음)와 LTA 표면 안내로 표면 관찰을 권해, 근거 없는 물리·건강 주장을 모두 제거했습니다.",
+        "규칙 29의 웜업 5분을 '주최 측이 달리 정하지 않는 한'이라는 단서와 함께 옮겼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "천장 높이와 로브 첫 문단, FAQ 3, 참고한 자료 ITF 항목",
+          "reason": "부록 X의 제목은 'Suggestions on how to mark out a court'이고 거리·천장 높이는 'As a guide'로 적힌 권장값인데, 본문과 FAQ는 이를 '코트를 만들 때/시설을 지을 때의 권장값'으로 바꿔 불러 원문에 없는 성격을 붙였습니다.",
+          "fix": "'ITF 규칙 부록 X(코트 표시 방법 안내)가 지침으로 제시하는 권장 최소값'으로 고치고, '경기 규칙 조항이 아니라 부록의 지침'이라고만 설명하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "바운드가 낯설다면 '실내'보다 표면을 봅니다, 참고한 자료",
+          "reason": "LTA 표면 안내를 정식 사이트(www.lta.org.uk)가 아닌 prod.lta.org.uk 호스트로 링크했고, ITF 기술 안내서는 2023년판(효력 기간 2023년)임을 본문에서 밝히지 않아 최신 자료처럼 읽힙니다.",
+          "fix": "LTA 링크를 www.lta.org.uk의 같은 경로로 바꾸고(열리는지 확인), ITF 안내서는 '2023년판 기준'이라고 본문에 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "뒤 공간과 옆 공간 > 마지막 문단 마지막 문장",
+          "reason": "'벽이나 시설물에 부딪혀 다쳤다면 경기를 멈추고 시설에 알리세요'에서 끝나, 언제 의료기관 진료를 받아야 하는지 안내가 없습니다.",
+          "fix": "'통증이 심하거나 붓기·움직이기 어려움이 있으면 그날 의료기관(정형외과 등)에 문의하거나 진료를 받으세요(편집부 권고)'처럼 진단·치료 약속 없이 진료 안내를 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "환기와 온도는 시설에 묻습니다",
+          "reason": "글 주소(ventilation-tactics)가 가리키는 환기·온도 주제가 '시설에 묻고 물을 챙기라'는 세 문장뿐이라, 독자가 경기 전에 시설에 무엇을 물어볼지 구체적이지 않습니다.",
+          "fix": "건강·성능 효과를 단정하지 않는 범위에서 시설에 확인할 질문(환기 가동 시간, 실내 온도 설정, 결로·바닥 미끄러움 대처)을 편집부 권고 목록으로 추가하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목·요약",
+          "reason": "슬러그와 원래 주제는 실내 환기·환경 적응인데 새 제목과 요약은 설비물 판정과 뒤 공간 위주로 바뀌어, 환기를 찾아온 독자의 질문에는 짧게만 답합니다.",
+          "fix": "제목이나 요약에 '환기·온도는 시설에 확인할 것'을 한 구절 넣고, 위 depth 수정으로 해당 섹션을 보강하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "규칙 2 영구 설비물 정의",
+            "규칙 13 바운드 뒤 설비물=친 사람 득점, 바운드 전=친 사람 실점",
+            "규칙 16 서버 위치, 24(d)",
+            "규칙 29 웜업 최대 5분(주최 측 결정 시 예외)",
+            "부록 X(Suggestions on how to mark out a court): As a guide 6.40m/3.66m, 5.48m/3.05m, 네트 위치 천장 9.0m"
+          ]
+        },
+        {
+          "id": "usta-light-interference",
+          "url": "https://www.usta.com/en/home/improve/tennis-rules/national/when-the-ball-hits-a-permanent-fixture-on-the-court.html",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "날짜 없음, 높은 로브가 천장 조명에 맞은 뒤 상대 코트에 떨어진 질문",
+            "실내 조명·천장 팬에 맞으면 친 사람 실점, 묘기 샷은 웜업 때(농담조)"
+          ]
+        },
+        {
+          "id": "itf-technical-booklet-2023",
+          "url": "https://www.itftennis.com/media/4420/2023-technical-booklet.pdf",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "CPR은 공-표면 상호작용 측정, 카테고리 1(느림)~5(빠름)",
+            "CPR은 받침 재료에 따라 달라질 수 있음",
+            "실내·야외 구분 없음"
+          ]
+        },
+        {
+          "id": "lta-surface-guide",
+          "url": "https://prod.lta.org.uk/play/tennis-tips-and-techniques/hard-clay-grass-and-astroturf-tennis-court-surface-guide/",
+          "official": true,
+          "checkedAt": "2026-12-16T09:25:00+09:00",
+          "claims": [
+            "하드코트 true bounce, 표에 Medium to fast",
+            "페인트의 모래가 많을수록 느려짐",
+            "실내 코트 언급 없음, 날짜 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-16T09:25:00+09:00",
+  "postReviewEdits": [
+    {
+      "route": "/blog/nov26-doubles-australian-formation",
+      "change": "검수자 지적대로 규칙 26 사례 5에 상대를 방해하면 방해 규칙을 적용한다는 단서를 붙이고, 표의 서버 출발 자리를 자이저 원문대로 코트 가운데 가까이로 고침",
+      "note": "점수와 감점은 그대로 둠"
+    },
+    {
+      "route": "/blog/nov26-end-of-year-club-tournament",
+      "change": "검수자 지적대로 로테이션 생성기 설명을 같은 파트너 반복을 줄이도록 배치하며 인원이 적으면 반복될 수 있다로 고침",
+      "note": "점수와 감점은 그대로 둠"
+    },
+    {
+      "route": "/blog/nov26-tiebreak-pressure-routines",
+      "change": "검수자 지적대로 규칙 27(e)에 다음 리시브 게임부터 원래 순서로 돌아간다는 내용을 더하고, 규칙 27은 일부만 옮겼으니 다른 경우와 폴트 처리는 원문을 확인하라고 본문과 FAQ에 적음",
+      "note": "점수와 감점은 그대로 둠"
+    },
+    {
+      "route": "/blog/nov26-uneven-doubles-agreement",
+      "change": "검수자 지적대로 브라텍 조언에 크로스 리턴이 어렵고 전위가 공에 맞을까 걱정될 때라는 조건을 본문과 표에 살리고, 포인트 시작 때 알리기 문장을 포인트 사이 항목에 붙이고, 링크 뒤 조사를 은으로 고침",
+      "note": "점수와 감점은 그대로 둠"
+    },
+    {
+      "route": "/blog/nov26-indoor-court-ventilation-tactics",
+      "change": "검수자 지적대로 부록 X를 코트 표시 방법 안내가 지침으로 제시하는 권장 최소값으로 본문과 FAQ에서 고치고, LTA 링크 호스트를 www.lta.org.uk로 바꿈",
+      "note": "점수와 감점은 그대로 둠"
+    }
+  ]
+}
