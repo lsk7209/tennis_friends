@@ -1,0 +1,509 @@
+{
+  "author": "Risky batch 23 WTA author B (executor)",
+  "createdAt": "2026-12-18T11:10:00+09:00",
+  "items": [
+    {
+      "route": "/players/marina-stakusic",
+      "readerQuestion": "캐나다의 마리나 스타쿠식은 어떤 공식 기록을 가진 선수이고, 지금 순위는 어떻게 확인하나?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "marina-stakusic",
+          "field": "image",
+          "newValue": "/images/players/placeholder-tennis-player.svg"
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "marina-stakusic",
+          "field": "longBio",
+          "newValue": "2004년 11월 27일생 캐나다 선수. 2023년 빌리 진 킹 컵 파이널스 정상에 오른 캐나다 대표팀의 일원이었고, 2024년 탐피코 WTA 125 단식 타이틀을 땄습니다. WTA 공식 프로필 기준 커리어 최고 순위는 114위입니다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "marina-stakusic",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2024년 탐피코 WTA 125 타이틀을 딴 2004년생 캐나다 선수 마리나 스타쿠식.",
+            "whyNotable": "<p>마리나 스타쿠식(Marina Stakusic)은 캐나다의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/329614/marina-stakusic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2004년 11월 27일생입니다. 같은 프로필은 키와 주로 쓰는 손을 표기하지 않습니다.</p><p>WTA 프로필 소개 글이 꼽는 경력의 주요 장면은 다음과 같습니다.</p><ul><li>2023년 빌리 진 킹 컵 파이널스에서 정상에 오른 캐나다 대표팀의 일원</li><li>2024년 탐피코 WTA 125 대회에서 첫 WTA 125 단식 타이틀</li><li>2024년 과달라하라에서 첫 WTA 투어 8강</li><li>2024년 윔블던에서 예선을 거쳐 그랜드슬램 본선 데뷔</li><li>2024년 5월 200위 안, 2024년 8월 150위 안 진입</li></ul><p>WTA 프로필은 커리어 최고 단식 순위를 114위로 표기하며, 날짜는 적지 않았습니다. 투어 단식 타이틀은 0개로 표기되어 있습니다.</p>",
+            "playStyle": "<p>WTA 공식 프로필과 기록 페이지는 스타쿠식의 경기 방식을 설명하는 글이나 통계 해설을 싣고 있지 않습니다. 그래서 이 페이지는 경기 스타일을 단정해 적지 않고, 공식 기록으로 확인되는 결과만 정리합니다.</p><h3>경기를 볼 때 기록해 볼 항목 (편집부 정리)</h3><ul><li>첫 두 게임에서 랠리가 몇 번째 공에서 끝나는지</li><li>자신이 리드할 때와 쫓길 때 랠리 길이가 달라지는지</li><li>세트를 내준 뒤 다음 세트 첫 게임에서 무엇을 바꾸는지</li></ul><p>이 목록은 관전 메모를 위한 제안이며, 스타쿠식의 기술을 분석한 결과가 아닙니다.</p>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"스타쿠식 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>스타쿠식 그랜드슬램 단식 최고 성적(WTA 기록 페이지, 2026년 9월 29일 사본)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전(128강)</td><td>2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>본선 출전 기록 없음</td><td>-</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전(128강)</td><td>2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>본선 출전 기록 없음</td><td>-</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/329614/marina-stakusic/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(record) 페이지</a>. 같은 페이지는 2024년 탐피코 WTA 125 결승에서 아나 블린코바를 6-4, 2-6, 6-4로 이긴 기록과, 2025년 오스틴 WTA 125 결승에서 레나타 사라수아에게 6-4, 3-6, 6-3으로 진 기록을 보여 줍니다.</p><h3>단계별로 본 경력</h3><ul><li>2023년: 캐나다 대표팀의 빌리 진 킹 컵 파이널스 정상(WTA 프로필 소개 글)</li><li>2024년: 탐피코 WTA 125 타이틀, 과달라하라 투어 첫 8강, 윔블던 본선 데뷔</li><li>2025년: 오스틴 WTA 125 결승 진출</li><li>2026년: 호주오픈 본선 1회전 출전</li></ul>",
+            "signatureMatch": {
+              "title": "2024 탐피코 WTA 125 결승: 아나 블린코바전 승리",
+              "date": "2024",
+              "description": "첫 WTA 125 단식 타이틀을 확정한 경기입니다. WTA 기록 페이지에 따르면 결승에서 아나 블린코바를 6-4, 2-6, 6-4로 이겼습니다.",
+              "sourceUrl": "https://www.wtatennis.com/players/329614/marina-stakusic/record"
+            },
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><p>두 공식 페이지의 순위 표기가 다릅니다. <a href=\"https://www.wtatennis.com/players/329614/marina-stakusic\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a> 첫 화면은 단식 133위를 표시했고, <a href=\"https://www.wtatennis.com/players/329614/marina-stakusic/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 페이지</a>의 2026년 9월 29일 사본은 단식 198위를 표시했습니다. 순위는 매주 바뀌므로 경기를 보기 전에 프로필에서 다시 확인하세요.</p><p>2026년 기록으로는 호주오픈 본선 1회전 출전이 WTA 기록 페이지에 올라 있습니다. 프로필의 최근 경기 목록은 '올해 경기 없음'으로 표시되어 있고, 사진 아래에는 별도 설명 없이 'Inactive' 표시가 보입니다.</p>",
+            "faq": [
+              {
+                "question": "마리나 스타쿠식은 어느 나라 선수인가요?",
+                "answer": "캐나다 선수입니다. WTA 공식 프로필에 따르면 2004년 11월 27일생입니다."
+              },
+              {
+                "question": "WTA 투어 단식 타이틀이 있나요?",
+                "answer": "WTA 공식 프로필은 투어 단식 타이틀을 0개로 표기합니다. 대신 2024년 탐피코 WTA 125 대회에서 단식 타이틀을 땄고, 2025년 오스틴 WTA 125 대회에서는 결승에 올랐습니다."
+              },
+              {
+                "question": "그랜드슬램 본선 성적은 어떤가요?",
+                "answer": "WTA 기록 페이지(2026년 9월 29일 사본) 기준으로 2024년 윔블던과 2026년 호주오픈 본선에 나가 두 번 모두 1회전에서 졌습니다. 롤랑가로스와 US오픈 본선 기록은 없습니다."
+              },
+              {
+                "question": "커리어 최고 순위는 몇 위인가요?",
+                "answer": "WTA 공식 프로필은 커리어 최고 단식 순위를 114위로 표기합니다. 날짜는 프로필에 나와 있지 않습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "marina-stakusic",
+          "field": "title",
+          "newValue": "마리나 스타쿠식 프로필 | 캐나다·2024 탐피코 WTA 125 타이틀·최고 114위"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "marina-stakusic",
+          "field": "description",
+          "newValue": "마리나 스타쿠식(Marina Stakusic) 프로필. 2004년생 캐나다 선수로 2024년 탐피코 WTA 125 단식 타이틀, 2023년 빌리 진 킹 컵 파이널스 대표팀, 그랜드슬램 본선 기록을 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "marina-stakusic",
+          "field": "aliases",
+          "newValue": [
+            "Marina Stakusic",
+            "스타쿠식",
+            "마리나 스타쿠식"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "marina-stakusic",
+          "field": "focus",
+          "newValue": "2024 탐피코 WTA 125 타이틀, 2025 오스틴 WTA 125 결승 진출, 2023 빌리 진 킹 컵 캐나다 대표팀, 커리어 최고 114위"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329614/marina-stakusic",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "Date of birth November 27, 2004",
+            "Current singles ranking 133 (as displayed)",
+            "Career high 114",
+            "2024 first WTA 125 title at Tampico; first WTA quarterfinal at Guadalajara; Grand Slam main-draw debut at Wimbledon through qualifying",
+            "Part of Canada team that won 2023 Billie Jean King Cup Finals",
+            "Top 200 in May 2024, top 150 in August 2024",
+            "Singles titles 0; no matches for this year"
+          ],
+          "limitations": "Height, plays and backhand are N/A; no date for the career high; the copy's retrieval date is not visible, so the 133 ranking cannot be dated precisely."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329614/marina-stakusic/record",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "Rank 198 on the 2026-09-29 copy",
+            "Tampico 125 2024 title, d. A. Blinkova 6-4, 2-6, 6-4",
+            "Austin 125 2025 runner-up, lost to R. Zarazua 6-4, 3-6, 6-3",
+            "AO R128 2026; Wimbledon R128 2024; no RG or US Open main-draw appearances",
+            "'Inactive' label beneath photo"
+          ],
+          "limitations": "Stored copy dated 2026-09-29; results after that date not covered."
+        }
+      ],
+      "removedClaims": [
+        "'캐나다의 차세대 여성 선수' 등 근거 없는 평가",
+        "'공격적 포핸드와 서브' 스타일 단정",
+        "hexagonStats 수치 평가 전체",
+        "근거 없는 '커리어 베스트 매치(2025)', 팬 어필, 최근 폼 서술"
+      ],
+      "notes": "Renders from src/data/players/female.ts (no static folder, not in new-30/scheduled-20). No player-search-seo entry exists: integrator creates stub. detailedProfile replaced whole (hexagonStats and fanAppeal intentionally omitted). WTA pages do not state plays/backhand/height for her: stored plays 'Right-handed' and backhand 'Two-handed' are unverified and left unchanged. The two WTA pages show different current ranks (profile 133, undated; record page copy of 2026-09-29: 198); text reports both. The 'Inactive' label appears on every WTA profile I opened in this batch, including a top-35 player, so it may be a page template element; reader text mentions it neutrally per brief. Tag words avoided because she has no tour-level title (WTA 125 only)."
+    },
+    {
+      "route": "/players/oceane-dodin",
+      "readerQuestion": "프랑스의 오세안 도댕은 어떤 선수이고, 공식 기록상 가장 큰 성적은 무엇인가?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "oceane-dodin",
+          "field": "image",
+          "newValue": "/images/players/placeholder-tennis-player.svg"
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "oceane-dodin",
+          "field": "plays",
+          "newValue": "Right-handed"
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "oceane-dodin",
+          "field": "longBio",
+          "newValue": "1996년 10월 24일 프랑스 릴에서 태어난 오른손잡이 선수. 2016년 퀘벡시티에서 투어 단식 우승을 했고, 2017년 6월 커리어 최고 46위에 올랐으며, 2024년 호주오픈에서 16강에 진출했습니다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "oceane-dodin",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2016년 퀘벡시티에서 투어 우승, 2024 호주오픈 16강에 오른 프랑스 선수 오세안 도댕.",
+            "whyNotable": "<p>오세안 도댕(Océane Dodin)은 프랑스의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/319436/oceane-dodin\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1996년 10월 24일 프랑스 릴에서 태어났고, 키는 1.83m, 오른손잡이입니다. 커리어 최고 단식 순위는 2017년 6월 12일의 46위입니다.</p><p>공식 기록에서 확인되는 큰 결과는 두 가지입니다.</p><ul><li>2016년 퀘벡시티(Coupe Banque Nationale)에서 투어 단식 우승. 결승 상대는 로런 데이비스였습니다.</li><li>2024년 호주오픈 4회전(16강) 진출. 그녀의 그랜드슬램 단식 최고 성적입니다.</li></ul><p>WTA 프로필 소개 글에 따르면 아버지 프레데릭 도댕이 코치를 맡고 있고, 프랑스 테니스 연맹의 지원을 받으며 프랑스에서 훈련해 왔습니다.</p>",
+            "playStyle": "<p>WTA 공식 프로필의 소개 글에서 본인이 밝힌 선호는 이렇습니다. 가장 좋아하는 코트는 하드코트, 가장 좋아하는 샷은 서브입니다. 테니스 우상으로는 마리아 샤라포바와 로저 페더러를 꼽았습니다.</p><p>이는 선수 본인의 선호이며, 서브 통계나 경기 분석 자료는 아닙니다. 공식 기록에서도 그랜드슬램 최고 성적(2024 호주오픈 16강)과 투어 타이틀(2016 퀘벡시티)이 모두 하드코트 대회에서 나왔습니다.</p><h3>경기를 볼 때 기록해 볼 항목 (편집부 정리)</h3><ul><li>첫 서브가 들어갔을 때와 두 번째 서브일 때 포인트 결과가 어떻게 다른지</li><li>서비스 게임에서 첫 포인트를 잃은 뒤 게임을 지키는 비율</li></ul><p>이 목록은 관전 메모를 위한 제안이며, 도댕의 기술을 평가한 결과가 아닙니다.</p>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"도댕 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>도댕 그랜드슬램 단식 최고 성적(WTA 기록 페이지, 2026년 12월 18일 갱신본)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4회전(16강)</td><td>2024년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전(64강)</td><td>2017년, 2023년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전(128강)</td><td>2017년, 2022년, 2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전(64강)</td><td>2015년, 2017년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/319436/oceane-dodin/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(record) 페이지</a>. 같은 페이지는 그랜드슬램 단식 통산 9승 22패, WTA 125 대회 4강 세 번(2014년, 2022년 두 번)을 보여 줍니다.</p><h3>단계별로 본 경력</h3><ul><li>2016년: 퀘벡시티 투어 단식 우승</li><li>2017년: 6월 12일 커리어 최고 46위. 그해 네 메이저 본선에 모두 출전</li><li>2024년: 호주오픈 16강</li><li>2025년: WTA 프로필에 따르면 9월에야 시즌 첫 대회(ITF 대회, 이어 WTA 125 앙제·리모주)에 나섰습니다. 프로필은 그 이유를 적지 않았습니다.</li></ul>",
+            "signatureMatch": {
+              "title": "2016 퀘벡시티 결승: 첫 투어 단식 우승",
+              "date": "2016",
+              "description": "WTA 기록 페이지에 따르면 퀘벡시티(Coupe Banque Nationale) 결승에서 로런 데이비스를 꺾고 투어 단식 타이틀을 땄습니다.",
+              "sourceUrl": "https://www.wtatennis.com/players/319436/oceane-dodin/record"
+            },
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><p><a href=\"https://www.wtatennis.com/players/319436/oceane-dodin\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>과 <a href=\"https://www.wtatennis.com/players/319436/oceane-dodin/record\" target=\"_blank\" rel=\"noopener noreferrer\">기록 페이지</a>는 단식 256위를 표시합니다. 순위는 매주 바뀌므로 경기를 보기 전에 프로필에서 다시 확인하세요.</p><p>프로필의 최근 경기 목록은 '올해 경기 없음'으로 표시되어 있고, 사진 옆에는 별도 설명 없이 'Inactive' 표시가 있습니다. 같은 프로필의 뉴스 목록에는 프라하에서 와일드카드로 나온 10대 선수 옥티아브레바를 꺾고 2024년 이후 첫 WTA 승리를 거뒀다는 영상 제목이 올라 있습니다.</p>",
+            "faq": [
+              {
+                "question": "오세안 도댕은 왼손잡이인가요?",
+                "answer": "아닙니다. WTA 공식 프로필은 오른손잡이로 표기합니다. 키는 1.83m, 생년월일은 1996년 10월 24일입니다."
+              },
+              {
+                "question": "투어 단식 우승 기록이 있나요?",
+                "answer": "있습니다. WTA 기록 페이지에 따르면 2016년 퀘벡시티 대회 결승에서 로런 데이비스를 꺾고 우승했습니다."
+              },
+              {
+                "question": "그랜드슬램 최고 성적은 무엇인가요?",
+                "answer": "2024년 호주오픈 4회전(16강)입니다. 롤랑가로스와 US오픈에서는 2회전, 윔블던에서는 1회전이 최고 성적입니다."
+              },
+              {
+                "question": "커리어 최고 순위는요?",
+                "answer": "WTA 공식 프로필 기준 2017년 6월 12일의 단식 46위입니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "oceane-dodin",
+          "field": "title",
+          "newValue": "오세안 도댕 프로필 | 프랑스·2016 퀘벡시티 우승·2024 호주오픈 16강·최고 46위"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "oceane-dodin",
+          "field": "description",
+          "newValue": "오세안 도댕(Oceane Dodin) 프로필. 1996년생 프랑스 오른손잡이 선수로 2016년 퀘벡시티 투어 우승, 2017년 커리어 최고 46위, 2024년 호주오픈 16강과 그랜드슬램 기록을 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "oceane-dodin",
+          "field": "aliases",
+          "newValue": [
+            "Oceane Dodin",
+            "Océane Dodin",
+            "도댕",
+            "오세안 도댕",
+            "오세앙 도댕"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "oceane-dodin",
+          "field": "focus",
+          "newValue": "2016 퀘벡시티 투어 우승, 2024 호주오픈 16강, 커리어 최고 46위(2017년 6월 12일), 키 1.83m 오른손잡이"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/319436/oceane-dodin",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "Birthday October 24, 1996; birthplace Lille, France",
+            "Height 6'0\" (1.83m); plays right-handed",
+            "Current singles rank 256; career high No. 46 on June 12, 2017",
+            "Coached by father Frederic Dodin; trained in France supported by the French federation",
+            "Favorite surface hardcourt; favorite shot the serve; idols Sharapova and Federer",
+            "2025 first tournaments began in September (ITF, then WTA 125 Angers and Limoges)",
+            "News item: Dodin tops teenage wild card Oktiabreva in Prague; first WTA win since 2024",
+            "No matches available this year; 'Inactive' label"
+          ],
+          "limitations": "No backhand type; the Prague news item is dated only relatively ('4mo ago'); no reason given for the 2025 late start."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/319436/oceane-dodin/record",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "2016 Quebec City title, d. L. Davis",
+            "GS bests: AO R16 2024; RG R64 2017, 2023; Wimbledon R128 2017, 2022, 2024; USO R64 2015, 2017",
+            "GS singles W/L 9/22",
+            "Three WTA 125 semifinals (2014, 2022 x2)",
+            "Rank 256; page updated 18 Dec 2026"
+          ],
+          "limitations": "Final score of the 2016 Quebec City final not given."
+        }
+      ],
+      "removedClaims": [
+        "'왼손잡이 파워 히터', '왼손 특유의 각도와 폭발적 포핸드' (WTA 프로필은 오른손잡이로 표기)",
+        "stored plays 'Left-handed' (corrected)",
+        "hexagonStats 수치 평가 전체",
+        "근거 없는 성장 서사·최근 폼·팬 어필 문구"
+      ],
+      "notes": "Renders from src/data/players/female.ts. WTA has two IDs for her (206219 returns an empty template; 319436 is the real profile). plays corrected to Right-handed per WTA profile; backhand not stated officially, stored 'Two-handed' left unchanged and unverified. '우승' and '서브' tags are supported (2016 Quebec City tour title; bio says favorite shot is the serve). Long-known health issues were not covered because no official source was opened for them. 'Inactive' label appears on all profiles checked; mentioned neutrally."
+    },
+    {
+      "route": "/players/renata-zarazua",
+      "readerQuestion": "멕시코의 레나타 사라수아는 어떤 공식 기록을 가진 선수이고, 2026년 시즌은 어땠나?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "renata-zarazua",
+          "field": "image",
+          "newValue": "/images/players/placeholder-tennis-player.svg"
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "renata-zarazua",
+          "field": "longBio",
+          "newValue": "1997년 9월 30일 멕시코시티에서 태어난 오른손잡이 선수. WTA 125 단식 타이틀 3개(2023 몬테비데오, 2024 찰스턴, 2025 오스틴)를 땄고, 2024년 11월 커리어 최고 51위에 올랐습니다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "renata-zarazua",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "WTA 125 단식 타이틀 3개와 커리어 최고 51위(2024년 11월)를 기록한 멕시코 선수.",
+            "whyNotable": "<p>레나타 사라수아(Renata Zarazúa)는 멕시코의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/320716/renata-zarazua\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1997년 9월 30일 멕시코시티에서 태어났고, 키는 1.60m, 오른손잡이입니다. 커리어 최고 단식 순위는 2024년 11월의 51위입니다.</p><p>공식 기록에서 확인되는 주요 결과는 다음과 같습니다.</p><ul><li>WTA 125 단식 타이틀 3개: 2023년 몬테비데오, 2024년 찰스턴, 2025년 오스틴</li><li>네 개 그랜드슬램 모두에서 단식 2회전(64강) 진출</li><li>2025년 호주오픈 복식 8강</li></ul><p>WTA 프로필은 투어 단식 타이틀을 0개로 표기합니다. 위 세 타이틀은 그보다 한 단계 아래인 WTA 125 대회 기록입니다. 프로필 소개 글에 따르면 오빠 파트리시오 사라수아가 코치를 맡고 있습니다.</p>",
+            "playStyle": "<p>WTA 공식 프로필과 기록 페이지에는 사라수아의 경기 방식을 해설한 글이나 통계 분석이 없습니다. 그래서 이 페이지는 스타일을 단정하지 않고 공식 결과만 정리합니다.</p><p>공식 기록에서 읽을 수 있는 점은 꾸준함의 범위입니다. 2024년부터 2026년까지 네 메이저 본선에 해마다 출전했고, 2025년에는 호주오픈·윔블던·US오픈에서 모두 2회전에 올랐습니다.</p><h3>경기를 볼 때 기록해 볼 항목 (편집부 정리)</h3><ul><li>긴 랠리(9구 이상)에서 이긴 포인트와 진 포인트의 수</li><li>세트 초반 브레이크를 당한 뒤 바로 되찾는 게임이 있는지</li></ul><p>이 목록은 관전 메모를 위한 제안이며, 사라수아의 기술을 평가한 결과가 아닙니다.</p>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"사라수아 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>사라수아 그랜드슬램 단식 최고 성적(WTA 기록 페이지, 2026년 11월 5일 사본)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전(64강)</td><td>2025년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전(64강)</td><td>2020년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전(64강)</td><td>2025년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전(64강)</td><td>2024년, 2025년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/320716/renata-zarazua/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(record) 페이지</a>. 같은 페이지는 그랜드슬램 단식 통산 5승 13패, 2026년 네 메이저 모두 1회전 출전, 복식 최고 성적으로 2025년 호주오픈 8강을 보여 줍니다.</p><h3>단계별로 본 경력</h3><ul><li>2020년: 롤랑가로스 2회전</li><li>2023년: 몬테비데오 WTA 125 단식 타이틀</li><li>2024년: 찰스턴 WTA 125 단식 타이틀, US오픈 2회전, 11월 커리어 최고 51위</li><li>2025년: 오스틴 WTA 125 단식 타이틀(결승 상대 마리나 스타쿠식), 호주오픈·윔블던·US오픈 2회전, 호주오픈 복식 8강</li></ul>",
+            "signatureMatch": {
+              "title": "2025 오스틴 WTA 125 결승: 마리나 스타쿠식전 승리",
+              "date": "2025",
+              "description": "세 번째 WTA 125 단식 타이틀을 딴 경기입니다. 상대 선수의 WTA 기록 페이지에 따르면 사라수아가 6-4, 3-6, 6-3으로 이겼습니다.",
+              "sourceUrl": "https://www.wtatennis.com/players/329614/marina-stakusic/record"
+            },
+            "recentForm": "<p><strong>자료 확인: 2026년 11월 29일 사본 기준.</strong></p><p><a href=\"https://www.wtatennis.com/players/320716/renata-zarazua\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 단식 115위를 표시합니다(2026년 11월 5일 기록 페이지 사본은 97위). 순위는 매주 바뀌므로 경기를 보기 전에 프로필에서 다시 확인하세요.</p><p>WTA 프로필 뉴스 목록에 오른 2026년 후반 경기는 다음과 같습니다. 서울에서 첫 경기에서 안나 본다르에게 졌고, 베이징에서는 세트 포인트 세 개를 막고 본다르를 이겼다가 아리나 사발렌카에게 졌습니다. 홈 대회인 과달라하라에서는 캐롤라인 돌러하이드에게, 몬테레이에서는 클라라 타우손에게 졌습니다. 2026년 네 메이저 대회에서는 모두 1회전에서 탈락했습니다.</p><p>프로필의 최근 경기 목록은 '올해 경기 없음'으로 표시되어 있고, 사진 옆에는 별도 설명 없이 'Inactive' 표시가 있습니다.</p>",
+            "faq": [
+              {
+                "question": "레나타 사라수아는 어느 나라 선수인가요?",
+                "answer": "멕시코 선수입니다. WTA 공식 프로필에 따르면 1997년 9월 30일 멕시코시티에서 태어났고 키는 1.60m, 오른손잡이입니다."
+              },
+              {
+                "question": "커리어 최고 순위는 몇 위인가요?",
+                "answer": "WTA 공식 프로필 기준 2024년 11월의 단식 51위입니다."
+              },
+              {
+                "question": "타이틀 기록이 있나요?",
+                "answer": "WTA 투어 단식 타이틀은 0개입니다. WTA 125 대회에서는 2023년 몬테비데오, 2024년 찰스턴, 2025년 오스틴에서 단식 타이틀을 땄습니다."
+              },
+              {
+                "question": "그랜드슬램 최고 성적은 무엇인가요?",
+                "answer": "단식은 네 대회 모두 2회전(64강)입니다. 호주오픈과 윔블던은 2025년, 롤랑가로스는 2020년, US오픈은 2024년과 2025년입니다. 복식은 2025년 호주오픈 8강이 최고 성적입니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "renata-zarazua",
+          "field": "title",
+          "newValue": "레나타 사라수아 프로필 | 멕시코·WTA 125 타이틀 3개·최고 51위"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "renata-zarazua",
+          "field": "description",
+          "newValue": "레나타 사라수아(Renata Zarazua) 프로필. 1997년생 멕시코 선수로 WTA 125 단식 타이틀 3개, 2024년 11월 커리어 최고 51위, 네 메이저 2회전 기록과 2026년 시즌을 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "renata-zarazua",
+          "field": "aliases",
+          "newValue": [
+            "Renata Zarazua",
+            "Renata Zarazúa",
+            "사라수아",
+            "레나타 자라주아",
+            "레나타 사라수아"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "renata-zarazua",
+          "field": "focus",
+          "newValue": "WTA 125 단식 타이틀 3개(몬테비데오·찰스턴·오스틴), 커리어 최고 51위(2024년 11월), 네 메이저 2회전, 2025 호주오픈 복식 8강"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/320716/renata-zarazua",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "Birthday September 30, 1997; Mexico City",
+            "Height 5'3\" (1.60 m); right-handed",
+            "Current singles rank 115 (copy 2026-11-29); career high 51 in November 2024",
+            "Singles titles 0; WTA 125 titles Montevideo 2023, Charleston 2024, Austin 2025",
+            "Coached by older brother Patricio Zarazua",
+            "2026 news: Seoul first-round loss to Bondar; Beijing win over Bondar after saving three set points; loss to Sabalenka in Beijing; Guadalajara loss to Dolehide; Monterrey loss to Tauson",
+            "No matches this year; 'Inactive' label"
+          ],
+          "limitations": "No backhand type; news items give no rounds or scores, so rounds are not stated except where the item says first round/opener."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/320716/renata-zarazua/record",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "Rank 97 on 2026-11-05 copy",
+            "GS singles bests R64: AO 2025, RG 2020, Wimbledon 2025, USO 2024 and 2025; 2026 R128 at all four; GS W/L 5/13",
+            "Doubles best: AO quarterfinal 2025"
+          ],
+          "limitations": "Stored copy dated 2026-11-05."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329614/marina-stakusic/record",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "Austin 125 2025 final: Stakusic lost to R. Zarazua 6-4, 3-6, 6-3"
+          ],
+          "limitations": "Opponent's record page; copy dated 2026-09-29."
+        }
+      ],
+      "removedClaims": [
+        "'멕시코 여자 테니스의 선구자' (공식 근거 없음)",
+        "'투지와 근성의 플레이', '서비스 게임 주도' 스타일 단정",
+        "hexagonStats 수치 평가 전체",
+        "근거 없는 커리어 베스트 매치·팬 어필·최근 폼 서술"
+      ],
+      "notes": "Renders from src/data/players/female.ts. Real WTA ID 320716 (318416 shows another player's name). plays Right-handed confirmed; backhand not stated, stored value left. Profile (rank 115, 2026-11-29 copy) and record page (rank 97, 2026-11-05 copy) differ; text names both pages. In the Beijing 'opener' news the item says she lost to Sabalenka in the opener while another headline says she beat Bondar in Beijing; I wrote the win then the Sabalenka loss without rounds — integrator/reviewer may prefer to drop the Beijing sentence if the order is doubted. No tour-level title, so '우승' and other tag words avoided in tagged fields."
+    },
+    {
+      "route": "/players/sara-bejlek",
+      "readerQuestion": "체코의 사라 베일렉은 어떤 선수이고, 2026년 아부다비 우승을 포함해 공식 기록은 어떤가?",
+      "changes": [
+        {
+          "file": "src/data/players/female.ts",
+          "key": "sara-bejlek",
+          "field": "image",
+          "newValue": "/images/players/placeholder-tennis-player.svg"
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "sara-bejlek",
+          "field": "plays",
+          "newValue": "Left-handed"
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "sara-bejlek",
+          "field": "longBio",
+          "newValue": "2006년 1월 31일 체코 즈노이모에서 태어난 왼손잡이 선수. 2026년 아부다비 WTA 500에서 첫 투어 단식 우승을 했고, WTA 125 단식 타이틀 4개를 땄습니다. WTA 공식 프로필 기준 커리어 최고 순위는 28위입니다."
+        },
+        {
+          "file": "src/data/players/female.ts",
+          "key": "sara-bejlek",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2026년 아부다비 WTA 500 우승, 커리어 최고 28위에 오른 2006년생 체코 왼손잡이 선수.",
+            "whyNotable": "<p>사라 베일렉(Sára Bejlek)은 체코의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/330375/sara-bejlek\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2006년 1월 31일 체코 즈노이모에서 태어났고, 키는 1.63m, 왼손잡이입니다. 커리어 최고 단식 순위는 28위입니다.</p><p>공식 기록에서 확인되는 주요 결과는 다음과 같습니다.</p><ul><li>2026년 아부다비 WTA 500 우승, 첫 투어 단식 타이틀</li><li>WTA 125 단식 타이틀 4개: 2023년 콜리나, 2025년 렌데·마카르스카·케레타로</li><li>롤랑가로스 2회전(2025년, 2026년), 그랜드슬램 단식 최고 성적</li></ul><p>코치는 야쿠프 카호운이며, 페트라 크비토바와 어린 시절 우상인 라파엘 나달을 영감의 대상으로 꼽았다고 프로필은 적고 있습니다.</p>",
+            "playStyle": "<p><a href=\"https://www.wtatennis.com/players/330375/sara-bejlek\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>의 소개 글은 베일렉의 경기를 이렇게 설명합니다. 키가 163cm가 되지 않는 그는 테니스 지능, 다양한 샷, 왼손잡이의 각도, 슬라이스와 수비로 더 큰 상대를 이긴다는 것입니다.</p><p>이는 WTA의 소개 글이며, 이 페이지가 통계로 확인한 결과는 아닙니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>왼손잡이 각도를 쓰는 샷은 주로 어느 코스로 가는가? 상대 백핸드 쪽 바깥인가?</li><li>슬라이스는 수세에서만 나오는가, 랠리 속도를 바꿀 때도 나오는가?</li><li>키 큰 상대의 강한 샷을 받을 때 베이스라인 뒤로 얼마나 물러서는가?</li></ul>",
+            "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"베일렉 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>베일렉 그랜드슬램 단식 최고 성적(WTA 기록 페이지, 2026년 10월 23일 갱신본)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전(128강)</td><td>2023~2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전(64강)</td><td>2025년, 2026년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전(128강)</td><td>2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전(128강)</td><td>2022년, 2026년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/330375/sara-bejlek/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(record) 페이지</a>. 같은 페이지는 그랜드슬램 단식 통산 2승 10패를 보여 줍니다.</p><h3>단계별로 본 경력</h3><ul><li>2022년: US오픈 본선 데뷔</li><li>2023년: 콜리나 WTA 125 단식 타이틀</li><li>2025년: WTA 125 단식 타이틀 3개(렌데, 마카르스카, 케레타로), 롤랑가로스 2회전</li><li>2026년: 아부다비 WTA 500 우승, 롤랑가로스 2회전, 네 메이저 모두 본선 출전</li></ul>",
+            "signatureMatch": {
+              "title": "2026 아부다비 WTA 500: 첫 투어 단식 우승",
+              "date": "2026",
+              "description": "WTA 공식 프로필과 기록 페이지는 2026년 아부다비(WTA 500)를 베일렉의 첫 투어 단식 타이틀로 올려 두었습니다.",
+              "sourceUrl": "https://www.wtatennis.com/players/330375/sara-bejlek/record"
+            },
+            "recentForm": "<p><strong>자료 확인: 2026년 11월 30일 사본 기준.</strong></p><p><a href=\"https://www.wtatennis.com/players/330375/sara-bejlek\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>은 단식 33위를 표시합니다(2026년 10월 23일 기록 페이지는 32위). 순위는 매주 바뀌므로 경기를 보기 전에 프로필에서 다시 확인하세요.</p><p>2026년은 아부다비 WTA 500 우승으로 첫 투어 타이틀을 딴 시즌입니다. 프로필 뉴스 목록에는 닝보 대회 8강에서 같은 체코의 마리 부즈코바에게 졌다는 기사가 올라 있습니다. 그랜드슬램에서는 롤랑가로스 2회전, 나머지 세 대회 1회전을 기록했습니다.</p><p>프로필의 최근 경기 목록은 '올해 경기 없음'으로 표시되어 있고, 사진 아래에는 별도 설명 없이 'Inactive' 표시가 있습니다.</p>",
+            "faq": [
+              {
+                "question": "사라 베일렉은 왼손잡이인가요?",
+                "answer": "네. WTA 공식 프로필은 왼손잡이로 표기합니다. 키는 1.63m, 생년월일은 2006년 1월 31일입니다."
+              },
+              {
+                "question": "투어 우승 기록이 있나요?",
+                "answer": "2026년 아부다비 WTA 500 대회에서 첫 투어 단식 우승을 했습니다. WTA 125 대회에서는 단식 타이틀 4개(2023 콜리나, 2025 렌데·마카르스카·케레타로)를 땄습니다."
+              },
+              {
+                "question": "그랜드슬램 최고 성적은 무엇인가요?",
+                "answer": "롤랑가로스 2회전(2025년, 2026년)입니다. 호주오픈, 윔블던, US오픈에서는 1회전이 최고 성적입니다."
+              },
+              {
+                "question": "커리어 최고 순위는요?",
+                "answer": "WTA 공식 프로필 기준 단식 28위입니다. 2026년 11월 30일 사본의 현재 순위는 33위였습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "sara-bejlek",
+          "field": "title",
+          "newValue": "사라 베일렉 프로필 | 체코 왼손잡이·2026 아부다비 WTA 500 우승·최고 28위"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "sara-bejlek",
+          "field": "description",
+          "newValue": "사라 베일렉(Sara Bejlek) 프로필. 2006년생 체코 왼손잡이로 2026년 아부다비 WTA 500 우승, WTA 125 타이틀 4개, 커리어 최고 28위, 그랜드슬램 기록을 WTA 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "sara-bejlek",
+          "field": "aliases",
+          "newValue": [
+            "Sara Bejlek",
+            "Sára Bejlek",
+            "베일렉",
+            "사라 베일레크",
+            "사라 베일렉"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "sara-bejlek",
+          "field": "focus",
+          "newValue": "2026 아부다비 WTA 500 우승, WTA 125 타이틀 4개, 커리어 최고 28위, 롤랑가로스 2회전(2025·2026), 키 1.63m 왼손잡이"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/330375/sara-bejlek",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "Date of birth 31 January 2006; Znojmo, Czech Republic",
+            "Height 5'3\" (1.63 m); plays left-handed",
+            "Current singles rank 33 (copy 2026-11-30); career high 28",
+            "Coached by Jakub Kahoun",
+            "Under 5'3\", uses tennis IQ, shot variety, left-handed angles, slice and defense to beat taller opponents",
+            "Cites Petra Kvitova and childhood idol Rafael Nadal",
+            "Singles title Abu Dhabi 2026; WTA 125 titles Makarska, Rende, Queretaro (2025), Colina (2023)",
+            "News: Bouzkova triumphs over Bejlek in all-Czech quarterfinal derby in Ningbo",
+            "No matches this year; 'Inactive' label"
+          ],
+          "limitations": "Career-high date shown as 'September 14' without a year, so no date is given in the text; no backhand type; Abu Dhabi final opponent/score not opened."
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/330375/sara-bejlek/record",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "Rank 32 (page updated 23 Oct 2026)",
+            "Abu Dhabi 2026 WTA 500 winner; 4 WTA 125 titles",
+            "GS: AO R128 2023-2026; RG R64 2025, 2026 (R128 2023); Wimbledon R128 2026; USO R128 2022, 2026; GS W/L 2/10"
+          ],
+          "limitations": "Updated 2026-10-23; later results not covered."
+        }
+      ],
+      "removedClaims": [
+        "'체코의 10대 유망주' (2026년 기준 20세)",
+        "stored plays 'Right-handed' (WTA 프로필은 왼손잡이)",
+        "'공격적 스트로크와 승부 근성' 스타일 단정",
+        "hexagonStats 수치 평가 전체",
+        "근거 없는 커리어 베스트 매치·팬 어필·최근 폼 서술"
+      ],
+      "notes": "Renders from src/data/players/female.ts. Real WTA ID 330375 (403681 returns an empty template). plays corrected to Left-handed per WTA profile; backhand not stated officially, stored 'Two-handed' left unchanged and unverified. Tags: '우승' supported (Abu Dhabi 2026 tour title), '수비' supported by WTA bio ('defense'). Korean spelling of Bouzkova as 마리 부즈코바 (first name Marie per common usage; WTA news headline gives only the surname)."
+    }
+  ]
+}
