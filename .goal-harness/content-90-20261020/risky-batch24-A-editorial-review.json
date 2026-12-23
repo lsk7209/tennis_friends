@@ -1,0 +1,370 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-18T21:45:34+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/maya-joint, /players/lois-boisson, /players/victoria-mboko, /players/alexandra-eala, /players/iva-jovic (src/data/players/female.ts 렌더링; scheduled-20.ts·new-30.ts에 해당 슬러그 데이터 없음(new-30.ts의 victoria-mboko는 나바로 페이지 내부 링크뿐), src/app/players 아래 정적 폴더 없음; player-search-seo.ts 항목 확인; getSmartTags는 다섯 명 모두 'Title Winner'만 생성되며 근거 있음)",
+  "sourceAccess": "WebFetch로 직접 연 자료: WTA 프로필(330544 maya-joint, 328884 lois-boisson, 331006 victoria-mboko, 330332/x(이알라), 332285 iva-jovic), WTA 기록 페이지(330544, 328884, 331006, 330332, 332285, 401041), WTA 기사(4582300 서울 결승, 4518167 음보코 부상, 4553195 워싱턴 결승). 일부는 WebFetch 저장본(2026-09-21~12-17)으로 반환됨. 333034는 다른 선수(곰비토바) 페이지라 사용하지 않음. 401041 기록 페이지는 그랜드슬램 기록 없음으로 표시됨. 백핸드 형태를 적은 공식 자료는 찾지 못함.",
+  "items": [
+    {
+      "route": "/players/maya-joint",
+      "contentHash": "5ed87e41cc565a6a061c243aef1f4e2f8ad334db3851c76bbe3fc6c4a6cbc3e7",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "생년월일·출생지·키·손잡이·국적과 2025 라바트·이스트본 WTA 250 우승, 2026 서울 준우승, 최고 28위(2026년 2월 16일)가 WTA 프로필·기록 페이지와 일치합니다.",
+        "그랜드슬램 표의 네 대회 최고 성적(호주·롤랑가로스 128강, 윔블던·US오픈 64강)과 연도가 기록 페이지와 정확히 같습니다.",
+        "서울 결승 점수·2-0 리드·실책 41개·위너 12개가 WTA 기사와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자(백핸드)",
+          "reason": "프로필 상자에 '투핸드'가 표시되지만 WTA 공식 프로필·기록 페이지에는 백핸드 형태가 없어 공식 근거가 없습니다(반박 자료도 없어 거부권은 아님).",
+          "fix": "공식 출처(그랜드슬램 선수 페이지·WTA 기사 등)로 확인하거나, 확인 전까지 백핸드 표시를 숨길 수 있는지 검토하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "도쿄·베이징·홍콩 경기는 프로필의 기사 제목 목록만 근거로 하고 기사 본문을 열지 않았습니다(제목과 내용은 일치함).",
+          "fix": "해당 WTA 기사 본문 링크를 직접 달아 주세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 확인할 점'",
+          "reason": "관전 포인트가 어느 선수에게나 쓸 수 있는 일반적인 문장이라 실제 관전에 주는 도움이 적습니다.",
+          "fix": "공식 기사에 나온 구체적 경기 장면(점수 흐름·통계)과 연결한 관전 포인트로 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "사이트 안 다른 선수 페이지로 가는 내부 링크가 하나도 없습니다.",
+          "fix": "결승·주요 승리 상대 가운데 사이트에 있는 선수 페이지(/players/...)를 확인해 링크하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "공식 프로필이 손잡이만 확인해 준다는 이유로 경기 방식 설명이 거의 비어 있습니다.",
+          "fix": "WTA 경기 기사에서 경기 내용 묘사를 인용해 보강하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 2026년 행",
+          "reason": "2026 시즌이 한 줄 나열에 그쳐 흐름(순위 변화·주요 승패)을 알기 어렵습니다.",
+          "fix": "주요 대회별 결과와 순위 변화를 날짜와 함께 2~3문장으로 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 복식 항목",
+          "reason": "'같은 페이지의 통계 상자는 복식 타이틀을 2개로 표시해 서로 맞지 않습니다'는 출처 점검 메모에 가까워 독자에게 혼란을 줍니다.",
+          "fix": "경력 요약 기준 복식 우승 3회를 적고, 불일치 설명은 짧은 각주로 줄이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "페이지 첫머리",
+          "reason": "독자 질문(현재 상태·최고 성적)에 바로 답하는 요약이 없고 정보가 여러 섹션에 흩어져 있습니다.",
+          "fix": "whyNotable 첫 문단에 그랜드슬램 최고 성적·최고 순위·현재 상태를 한 문장으로 모으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-joint",
+          "url": "https://www.wtatennis.com/players/330544/maya-joint",
+          "official": true,
+          "checkedAt": "2026-12-18T21:45:34+09:00",
+          "claims": [
+            "출생·키·손잡이·AUS",
+            "단식 우승 2025 라바트·이스트본, 2026 서울 준우승, 2024 WTA125 바르샤바 준우승",
+            "복식 우승 3건과 통계 상자 2개 불일치",
+            "최고 28위 2월 16일(2026 항목), 2025년 32위 마감, 톱100·톱50 첫 진입",
+            "코치 크리스 마호니, 유치원 때 시작, 아버지 스쿼시",
+            "Inactive 표시, 복식 26위",
+            "홍콩 사카리전·도쿄 치르스테아·부크사전·베이징 크라우스전 기사 제목"
+          ]
+        },
+        {
+          "id": "wta-joint-record",
+          "url": "https://www.wtatennis.com/players/330544/maya-joint/record",
+          "official": true,
+          "checkedAt": "2026-12-18T21:45:34+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적 4개 대회",
+            "라바트·이스트본 WTA 250",
+            "서울 2026 결승 버렐 6-4 6-2"
+          ]
+        },
+        {
+          "id": "wta-seoul-final",
+          "url": "https://www.wtatennis.com/news/4582300/birrell-wins-first-wta-tour-singles-title-in-all-australian-final",
+          "official": true,
+          "checkedAt": "2026-12-18T21:45:34+09:00",
+          "claims": [
+            "2026-09-27 서울 결승 6-4 6-2, 2-0 리드, 실책 41·위너 12"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/victoria-mboko",
+      "contentHash": "a8384c136e18da5ea4da27dec46b92921b49bb74e97c9e664866220b97b1035f",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 8,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2025 몬트리올(WTA 1000)·홍콩(WTA 250) 우승, 2026 애들레이드·스트라스부르·도하 준우승, 최고 9위(2026년 3월, 2월 16일 톱10)가 WTA 프로필·기록과 일치합니다.",
+        "careerStatus '부상으로 2026 시즌 조기 종료 (2026년 6월 퀸즈 클럽)'은 WTA 기사(6월 12일, 퀸즈 2회전 플리스코바전 왼쪽 무릎 부상)와 프로필의 'missed remainder of season' 문구로 뒷받침되며, 이후 공식 소식(토론토 불참 등)도 이와 어긋나지 않습니다.",
+        "그랜드슬램 표(호주 16강, 롤랑가로스 32강, 윔블던 64강, US오픈 128강)가 기록 페이지와 같습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자(백핸드)",
+          "reason": "프로필 상자에 '투핸드'가 표시되지만 WTA 공식 프로필·기록 페이지에는 백핸드 형태가 없어 공식 근거가 없습니다(반박 자료도 없어 거부권은 아님).",
+          "fix": "공식 출처(그랜드슬램 선수 페이지·WTA 기사 등)로 확인하거나, 확인 전까지 백핸드 표시를 숨길 수 있는지 검토하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "careerStatus·recentForm",
+          "reason": "WTA 기사는 '잔디 시즌 잔여 일정'만 결장한다고 썼고, '남은 시즌 전체 결장'은 프로필 문구에만 근거합니다. 본문은 이 차이를 구분하지 않습니다.",
+          "fix": "'부상 직후 기사는 잔디 시즌 결장을, WTA 프로필은 남은 시즌 결장을 기록'처럼 근거별로 나눠 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 확인할 점'",
+          "reason": "관전 포인트가 어느 선수에게나 쓸 수 있는 일반적인 문장이라 실제 관전에 주는 도움이 적습니다.",
+          "fix": "공식 기사에 나온 구체적 경기 장면(점수 흐름·통계)과 연결한 관전 포인트로 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "사이트 안 다른 선수 페이지로 가는 내부 링크가 하나도 없습니다.",
+          "fix": "결승·주요 승리 상대 가운데 사이트에 있는 선수 페이지(/players/...)를 확인해 링크하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "공식 프로필이 손잡이만 확인해 준다는 이유로 경기 방식 설명이 거의 비어 있습니다.",
+          "fix": "WTA 경기 기사에서 경기 내용 묘사를 인용해 보강하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 2026년 행",
+          "reason": "2026 시즌이 한 줄 나열에 그쳐 흐름(순위 변화·주요 승패)을 알기 어렵습니다.",
+          "fix": "주요 대회별 결과와 순위 변화를 날짜와 함께 2~3문장으로 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "'(2026년 ...월 ...일 저장본, 12월 18일 확인)'처럼 수집 도구의 캐시 사정을 드러내는 편집용 문구가 독자 문장에 남아 있습니다.",
+          "fix": "'2026년 12월 18일 확인' 등 독자용 확인 날짜만 남기세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable·signatureMatch",
+          "reason": "코코 '고프'로 적었지만 사이트의 다른 페이지(엠마 나바로 등)는 '가우프'로 표기해 이름 표기가 일관되지 않습니다.",
+          "fix": "사이트 표기에 맞춰 '코코 가우프'로 통일하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "페이지 첫머리",
+          "reason": "독자 질문(현재 상태·최고 성적)에 바로 답하는 요약이 없고 정보가 여러 섹션에 흩어져 있습니다.",
+          "fix": "whyNotable 첫 문단에 그랜드슬램 최고 성적·최고 순위·현재 상태를 한 문장으로 모으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-mboko",
+          "url": "https://www.wtatennis.com/players/331006/victoria-mboko",
+          "official": true,
+          "checkedAt": "2026-12-18T21:45:34+09:00",
+          "claims": [
+            "출생 2006-08-26 샬럿, 토론토 이주, 1.80m, 오른손, CAN",
+            "2025 몬트리올(WTA 1000, 18세 와일드카드, 2위 가우프 격파)·홍콩 우승, 18위 마감",
+            "2026 애들레이드·스트라스부르·도하(WTA 1000) 준우승, IW·마이애미 8강, 2월 16일 톱10·3월 9위",
+            "퀸즈 무릎 부상, 남은 시즌 결장, 현재 21위, Inactive",
+            "코치 피세테, 소베이스 스타디움"
+          ]
+        },
+        {
+          "id": "wta-mboko-record",
+          "url": "https://www.wtatennis.com/players/331006/victoria-mboko/record",
+          "official": true,
+          "checkedAt": "2026-12-18T21:45:34+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적 4개 대회",
+            "결승 기록(애들레이드·도하·스트라스부르·파르마 125)"
+          ]
+        },
+        {
+          "id": "wta-mboko-injury",
+          "url": "https://www.wtatennis.com/news/4518167/mboko-withdraws-from-wimbledon-due-to-knee-injury",
+          "official": true,
+          "checkedAt": "2026-12-18T21:45:34+09:00",
+          "claims": [
+            "2026-06-12, 퀸즈 2회전 플리스코바전 왼쪽 무릎(MCL), 윔블던·잔디 시즌 결장"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/alexandra-eala",
+      "contentHash": "971d6a438ad551e2cd69e026b54ba5778b9b79fb4857b99de0c48ac46b700d8c",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2026 워싱턴 WTA 500 우승(페굴라 4-6 6-4 6-0, 필리핀 첫 투어 단식 타이틀), 2025 이스트본·2026 홍콩 준우승, WTA 125 과달라하라·버밍엄 우승이 공식 자료와 일치합니다.",
+        "그랜드슬램 표(호주·롤랑가로스 128강, 윔블던 16강, US오픈 32강)가 기록 페이지와 같고, 왼손잡이 저장값도 프로필과 일치합니다.",
+        "최고 15위 날짜가 없다는 점을 밝히고 과장하지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 상자(백핸드)",
+          "reason": "프로필 상자에 '투핸드'가 표시되지만 WTA 공식 프로필·기록 페이지에는 백핸드 형태가 없어 공식 근거가 없습니다(반박 자료도 없어 거부권은 아님).",
+          "fix": "공식 출처(그랜드슬램 선수 페이지·WTA 기사 등)로 확인하거나, 확인 전까지 백핸드 표시를 숨길 수 있는지 검토하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "whyNotable 2025 마이애미 항목",
+          "reason": "'5위 키스, 2위 시비옹테크를 연달아 꺾었습니다'의 '연달아'는 WTA 프로필에 없는 표현으로, 두 경기가 연속 라운드였는지 확인되지 않습니다.",
+          "fix": "'연달아'를 빼고 '당시 5위 키스와 2위 시비옹테크를 꺾었습니다'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "본문의 WTA 프로필 링크 3곳·recentForm",
+          "reason": "공식 프로필 링크가 'https://www.wtatennis.com/players/330332/x'로 되어 있어 독자에게 신뢰도가 떨어져 보이고, 오클랜드 출전 소식은 다른 선수(요비치) 프로필의 기사 제목에 의존합니다.",
+          "fix": "링크를 '/players/330332/alexandra-eala'로 바꾸고, 오클랜드 출전은 해당 WTA 기사 링크로 직접 인용하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "playStyle '경기를 볼 때 확인할 점'",
+          "reason": "관전 포인트가 어느 선수에게나 쓸 수 있는 일반적인 문장이라 실제 관전에 주는 도움이 적습니다.",
+          "fix": "공식 기사에 나온 구체적 경기 장면(점수 흐름·통계)과 연결한 관전 포인트로 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "사이트 안 다른 선수 페이지로 가는 내부 링크가 하나도 없습니다.",
+          "fix": "결승·주요 승리 상대 가운데 사이트에 있는 선수 페이지(/players/...)를 확인해 링크하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "공식 프로필이 손잡이만 확인해 준다는 이유로 경기 방식 설명이 거의 비어 있습니다.",
+          "fix": "WTA 경기 기사에서 경기 내용 묘사를 인용해 보강하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 2026년 행",
+          "reason": "2026 시즌이 한 줄 나열에 그쳐 흐름(순위 변화·주요 승패)을 알기 어렵습니다.",
+          "fix": "주요 대회별 결과와 순위 변화를 날짜와 함께 2~3문장으로 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "'(2026년 ...월 ...일 저장본, 12월 18일 확인)'처럼 수집 도구의 캐시 사정을 드러내는 편집용 문구가 독자 문장에 남아 있습니다.",
+          "fix": "'2026년 12월 18일 확인' 등 독자용 확인 날짜만 남기세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "페이지 첫머리",
+          "reason": "독자 질문(현재 상태·최고 성적)에 바로 답하는 요약이 없고 정보가 여러 섹션에 흩어져 있습니다.",
+          "fix": "whyNotable 첫 문단에 그랜드슬램 최고 성적·최고 순위·현재 상태를 한 문장으로 모으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-eala",
+          "url": "https://www.wtatennis.com/players/330332/x",
+          "official": true,
+          "checkedAt": "2026-12-18T21:45:34+09:00",
+          "claims": [
+            "출생 2005-05-23 케손시티, 1.75m, 왼손, PHI",
+            "2025 마이애미 와일드카드 4강(키스·시비옹테크), 필리핀 첫 WTA 1000 4강·첫 톱100, 50위 마감",
+            "2026 워싱턴 우승·버밍엄 125 우승·홍콩 준우승(리우), 최고 15위(날짜 없음), 현재 15위, Inactive",
+            "코치 호안 보스크, 나달 아카데미, 4살 시작, 연도별 경력"
+          ]
+        },
+        {
+          "id": "wta-eala-record",
+          "url": "https://www.wtatennis.com/players/330332/alexandra-eala/record",
+          "official": true,
+          "checkedAt": "2026-12-18T21:45:34+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적 4개 대회",
+            "워싱턴 WTA 500, 홍콩·이스트본 WTA 250 결승, 125 타이틀 2개"
+          ]
+        },
+        {
+          "id": "wta-eala-dc",
+          "url": "https://www.wtatennis.com/news/4553195/eala-completes-pegula-comeback-to-win-washington-first-wta-title-for-the-philippines",
+          "official": true,
+          "checkedAt": "2026-12-18T21:45:34+09:00",
+          "claims": [
+            "2026-08-03, 페굴라 4-6 6-4 6-0, 비로 중단 시 페굴라 리드, 필리핀 첫 WTA 투어 챔피언"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "Set by the integrator to the time the review file was written (2026-12-18T21:45:34+09:00); the reviewer wrote 2026-12-18T22:30:00+09:00.",
+  "checkedAt": "2026-12-18T21:45:34+09:00",
+  "postReviewEdits": []
+}

@@ -1,0 +1,365 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-18T21:43:39+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/polina-kudermetova, /players/taylah-preston, /players/jule-niemeier, /players/clervie-ngounoue (proposal-B.json 중 4개 경로, branch content/risky-batch-24의 src/data/players/female.ts·src/lib/player-search-seo.ts 기준)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: 네 선수의 WTA 공식 프로필과 /record 페이지(8개), WTA 베이징 기사(2026-10-02), WTA 윔블던 주니어 기사(2023-07-16). WebFetch가 돌려준 프로필은 저장본(쿠데르메토바 2026-12-10, 프레스턴 2026-11-10, 니마이어 2026-11-16, 응구누에 2026-11-30 UTC)이고, 프레스턴 기록 페이지는 2026-09-25 갱신본이었음. 네 경로 모두 정적 폴더 없음, scheduled-20.ts·new-30.ts·male.ts에 슬러그 없음, 내부 링크 13개 대상 모두 존재 확인. 백핸드 형태를 적은 공식 출처는 네 선수 모두 찾지 못함. getSmartTags 점검: 네 페이지 모두 'Title Winner'만 추가로 붙음.",
+  "items": [
+    {
+      "route": "/players/polina-kudermetova",
+      "contentHash": "804c2a7371a263568a3e17c3ffd6d61291a27f36c31bf57830ac71624bdcd93f",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "WTA 공식 프로필이 UZB로 표시한 국적을 country·국기·본문·FAQ에 일관되게 반영했고, 예전 Russia 표기와 근거 없는 플레이 스타일 문구를 지웠습니다.",
+        "WTA 기록 페이지의 그랜드슬램 최고 성적(호주오픈 64강 2026, 롤랑가로스 128강 2025, 윔블던 128강 2025·2026, US오픈 64강 2025)이 표에 빠짐없이 들어 있습니다.",
+        "커리어 최고 54위(2025년 4월 14일), 2025 브리즈번 결승(사발렌카에게 패), 2026 광저우 복식 우승, 단식 타이틀 0이 공식 프로필과 일치합니다.",
+        "'Inactive' 표시를 해석하지 않고 그대로 전했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드 '투핸드')",
+          "reason": "저장값 backhand 'Two-handed'가 화면 프로필 박스에 '투핸드'로 표시되지만, 쿠데르메토바의 WTA 공식 프로필·기록 페이지에는 백핸드 형태가 없어 공식 출처로 확인되지 않음(반박하는 출처도 찾지 못해 거부권은 아님).",
+          "fix": "백핸드 형태를 적은 공식 출처(그랜드슬램 선수 페이지·WTA 기사 등)를 찾아 근거로 남기거나, 확인 전까지 프로필 박스가 백핸드를 단정하지 않도록 처리."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable 목록·연도별 표 2025년·signatureMatch",
+          "reason": "프로필 문장은 'R16에서 9위 카사트키나를 꺾고 첫 톱10 승리'라고만 적고 대회명을 직접 붙이지 않는데, 페이지는 이를 '브리즈번 16강'으로 단정함(같은 2025년 단락의 브리즈번 결승 문장에서 추론).",
+          "fix": "브리즈번 대회 공식 대진표나 WTA 경기 기사로 카사트키나전이 브리즈번 16강이었음을 확인해 출처로 달거나, '2025년 16강에서 카사트키나를 꺾고 첫 톱10 승리'처럼 프로필 문장 그대로 적기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle·fanAppeal 관전 기록표",
+          "reason": "플레이 스타일 정보가 '오른손잡이' 한 줄뿐이고, 관전 체크 항목과 예시 메모가 다른 선수 페이지와 거의 같은 일반 템플릿이라 이 선수만의 실용 정보가 적음.",
+          "fix": "WTA 경기 기사(브리즈번 결승·첸나이 8강 등)에서 공식적으로 확인되는 경기 장면·통계를 한두 개 인용해 관전 포인트를 이 선수에 맞게 구체화."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory·recentForm",
+          "reason": "연도별 표가 프로필 문장을 옮긴 수준이고, 2025년 54위 이후 87위까지의 하락 흐름이나 2026년 WTA 125 결승 2회의 의미 같은 맥락 설명이 없음.",
+          "fix": "공식 순위 기록(WTA 랭킹 페이지)으로 2025~2026년 순위 흐름을 한 문단 보강."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "FAQ '어느 나라 선수인가요?'",
+          "reason": "독자 질문(어느 나라 선수인가)에 UZB 표시만 답하고, 예전에 러시아 선수로 알려졌던 점과 국적 표기가 바뀌었다는 사실을 언급하지 않아 검색 독자의 혼란을 풀어 주지 못함.",
+          "fix": "'예전 자료에는 러시아로 표기된 경우가 있으나 현재 WTA 공식 프로필은 UZB로 표시한다(변경 시점·경위는 프로필에 없음)'는 문장을 추가."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile-kudermetova",
+          "url": "https://www.wtatennis.com/players/328897/polina-kudermetova",
+          "official": true,
+          "checkedAt": "2026-12-18T21:43:39+09:00",
+          "claims": [
+            "국적 UZB",
+            "2003년 6월 4일생·오른손잡이·코치 Sultanov·베로니카의 동생",
+            "커리어 최고 54위(2025년 4월 14일)·현재 87위·단식 타이틀 0·Inactive 표시",
+            "2025 브리즈번 예선 통과 후 결승(사발렌카에게 패)·R16 카사트키나전 첫 톱10 승리·첫 톱100",
+            "2026 첸나이 8강(Tjen에게 패)·WTA 125 오에이라스·캔버라 결승·광저우 복식 우승(티모페예바)",
+            "2019~2024 연도별 소개(서울 8강 Wickmayer, 산바르톨로메 결승 Rus 등)"
+          ]
+        },
+        {
+          "id": "wta-record-kudermetova",
+          "url": "https://www.wtatennis.com/players/328897/polina-kudermetova/record",
+          "official": true,
+          "checkedAt": "2026-12-18T21:43:39+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적 4개 대회 전부",
+            "WTA 1000 32강·WTA 500 결승·WTA 125 결승 2회"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "total": 93
+    },
+    {
+      "route": "/players/taylah-preston",
+      "contentHash": "871f599587dd667b9810ebd3e16b7b52fd0001010bbae8f359e4934aa17c325b",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "WTA 기록 페이지의 그랜드슬램 최고 성적(호주오픈·US오픈 64강 2026, 롤랑가로스·윔블던 본선 없음)이 표에 정확히 들어 있습니다.",
+        "2026 WTA 125 밴쿠버 단식 우승, 2024 푸에르토바야르타 준우승(케슬러), 2025 칸쿤 복식 우승, 단식 투어 타이틀 0을 공식 프로필의 Career Highlights와 맞게 구분했습니다.",
+        "베이징 WTA 1000 데뷔 3회전과 파리전 7-6(4), 6-1을 2026년 10월 2일 WTA 기사로 정확히 인용했습니다.",
+        "생년월일·국적·오른손잡이가 공식 프로필과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드 '투핸드')",
+          "reason": "저장값 backhand 'Two-handed'가 화면 프로필 박스에 '투핸드'로 표시되지만, 프레스턴의 WTA 공식 프로필·기록 페이지에는 백핸드 형태가 없어 공식 출처로 확인되지 않음(반박하는 출처도 찾지 못해 거부권은 아님).",
+          "fix": "백핸드 형태를 적은 공식 출처(그랜드슬램 선수 페이지·WTA 기사 등)를 찾아 근거로 남기거나, 확인 전까지 프로필 박스가 백핸드를 단정하지 않도록 처리."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable·FAQ '커리어 최고 순위는?'",
+          "reason": "WTA 프로필의 Career High 칸은 83위지만 같은 페이지 소개 문장은 '2024년 3월 134위가 커리어 최고'라고 적어 서로 다름. 페이지는 83위만 쓰고 공식 페이지 안의 이 불일치를 독자에게 알리지 않음. 또 기록 페이지 사본은 2026년 9월 25일 갱신본(WTA 1000 '출전 없음')인데 표 캡션은 '2026년 12월 18일 확인'으로만 적음.",
+          "fix": "83위에 '프로필 소개 문장은 옛 수치(2024년 3월 134위)를 적고 있다'는 각주를 달고, 기록 표 캡션에 기록 페이지의 마지막 갱신일을 함께 표시."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle·fanAppeal 관전 기록표",
+          "reason": "플레이 스타일 정보가 '오른손잡이'뿐이고 관전 체크 항목이 일반 템플릿에 가까움.",
+          "fix": "WTA 베이징·서울 기사에서 확인되는 경기 장면(세트 포인트 세이브, 5-2 열세 역전 등)을 관전 포인트로 구체화."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory 2025~2026년",
+          "reason": "2026년 WTA 250 4강이 어느 대회인지, 서울에서 1번 시드 오스타펜코를 꺾은 경기의 연도·라운드 같은 핵심 맥락이 비어 있음.",
+          "fix": "서울 오스타펜코전 WTA 기사 본문을 열어 연도·라운드를 확인해 연도별 표에 넣고, WTA 250 4강 대회명을 공식 기록으로 보강."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "서울 오스타펜코전 기사를 언급하지만 날짜를 적지 않아 '최근 흐름'으로서 시점을 알 수 없음.",
+          "fix": "기사 게재일을 확인해 날짜를 적거나 문장을 삭제."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile-preston",
+          "url": "https://www.wtatennis.com/players/330291/taylah-preston",
+          "official": true,
+          "checkedAt": "2026-12-18T21:43:39+09:00",
+          "claims": [
+            "2005년 10월 27일생·AUS·오른손잡이",
+            "Career High 83(날짜 없음, 소개 문장은 2024년 3월 134위)·현재 91위·Inactive",
+            "2026 밴쿠버 WTA 125 우승·2024 푸에르토바야르타 준우승·2025 칸쿤 복식 우승(Joint)",
+            "2020 퍼스 데뷔·2022 스헤르토헨보스 예선 통과 본선(Hartono에게 패)·2023 ITF 4승·2024 샌디에이고 프레흐전 첫 톱50 승리",
+            "뉴스 목록: 서울 오스타펜코전"
+          ]
+        },
+        {
+          "id": "wta-record-preston",
+          "url": "https://www.wtatennis.com/players/330291/taylah-preston/record",
+          "official": true,
+          "checkedAt": "2026-12-18T21:43:39+09:00",
+          "claims": [
+            "호주오픈·US오픈 64강(2026)·롤랑가로스·윔블던 출전 없음",
+            "WTA 125 우승·WTA 250 4강(2026)·WTA 500 16강(2024)"
+          ]
+        },
+        {
+          "id": "wta-beijing-2026",
+          "url": "https://www.wtatennis.com/news/4585466/around-beijings-grounds-taylah-preston-highlights-upset-filled-day-while-czechs-dominate-bejlek-muchova-noskova-bartunkova",
+          "official": true,
+          "checkedAt": "2026-12-18T21:43:39+09:00",
+          "claims": [
+            "2026년 10월 2일 기사, WTA 1000 데뷔 3회전, 코르파치·22번 시드 파리 격파, 7-6(4) 6-1"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "total": 93
+    },
+    {
+      "route": "/players/jule-niemeier",
+      "contentHash": "515264cbfce2b4e2e1b2aa501533174f7f21faa7e3470d03a6889dd2db44d83b",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "WTA 기록 페이지의 그랜드슬램 최고 성적(호주오픈 64강 2025, 롤랑가로스 128강 2022·2023·2024, 윔블던 8강 2022, US오픈 16강 2022)이 모두 표에 있습니다.",
+        "윔블던 8강 패배 상대(마리아), US오픈 16강 패배 상대(우승자 시비옹테크), 2024 US오픈 3회전(정친원), 2023 베를린 1회전 자베르전 등 상대·라운드가 프로필 문장과 정확히 일치합니다.",
+        "출생지·키·거주지·커리어 최고 61위(날짜 없음)를 공식 프로필 그대로 옮기고, 날짜가 없다는 사실도 밝혔습니다.",
+        "2025·2026년 소개 단락이 없다는 점과 'Inactive' 표시를 해석 없이 전했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드 '투핸드')",
+          "reason": "저장값 backhand 'Two-handed'가 화면 프로필 박스에 '투핸드'로 표시되지만, 니마이어의 WTA 공식 프로필·기록 페이지에는 백핸드 형태가 없어 공식 출처로 확인되지 않음(반박하는 출처도 찾지 못해 거부권은 아님).",
+          "fix": "백핸드 형태를 적은 공식 출처(그랜드슬램 선수 페이지·WTA 기사 등)를 찾아 근거로 남기거나, 확인 전까지 프로필 박스가 백핸드를 단정하지 않도록 처리."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle·fanAppeal 관전 기록표",
+          "reason": "관전 포인트가 일반 템플릿에 가깝고, 프로필이 언급한 슬라이스·드롭샷 선호 같은 이 선수 고유 정보가 활용되지 않음.",
+          "fix": "프로필의 '슬라이스·드롭샷을 즐긴다' 문장을 출처와 함께 넣고 관전 항목에 연결."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory 2022년·2024년 이후",
+          "reason": "2022년 로잔 8강·클루지나포카 8강·W60 자그레브 우승, 2021년 프라하 ITF 우승 등 프로필에 있는 기록이 빠졌고, 2025년 이후 449위까지 내려간 흐름은 설명이 없음.",
+          "fix": "빠진 2021~2022년 기록을 연도별 표에 추가하고, 공식 랭킹 기록으로 2025~2026년 순위 흐름을 한 줄 보강."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile-niemeier",
+          "url": "https://www.wtatennis.com/players/325940/jule-niemeier",
+          "official": true,
+          "checkedAt": "2026-12-18T21:43:39+09:00",
+          "claims": [
+            "1999년 8월 12일 도르트문트 출생·1.78m·오른손잡이·레겐스부르크 거주",
+            "커리어 최고 61위·현재 449위·단식 타이틀 0·Inactive",
+            "2022 윔블던 8강(Maria)·US오픈 R16(우승자 Swiatek)·2022년 5월 9일 94위 첫 톱100·마카르스카 WTA 125 우승",
+            "2023 베를린 예선 통과자로 1회전 자베르 격파(세 번째 톱10 승리)·2024 US오픈 3회전(Q.Zheng)",
+            "2021 스트라스부르 4강(Krejcikova)·2회전 46위 Rogers·2019 뉘른베르크 1회전(Kr. Pliskova)·2018 카르텐키르헨"
+          ]
+        },
+        {
+          "id": "wta-record-niemeier",
+          "url": "https://www.wtatennis.com/players/325940/jule-niemeier/record",
+          "official": true,
+          "checkedAt": "2026-12-18T21:43:39+09:00",
+          "claims": [
+            "그랜드슬램 최고 성적 4개 대회 전부",
+            "WTA 125 우승(2022)·WTA 250 4강 2회(2021)·WTA 1000 32강(2023)",
+            "최근 그랜드슬램 출전 2025 호주오픈 64강"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "total": 95
+    },
+    {
+      "route": "/players/clervie-ngounoue",
+      "contentHash": "336184ec271de38af365ceb89ab5bded99daf5bc7a91a2315d3d1bb267b8910a",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2023 윔블던 여자 주니어 단식 우승(바르툰코바 6-2, 6-2)을 2023년 7월 16일 WTA 기사로 정확히 인용했습니다.",
+        "WTA 기록 페이지의 그랜드슬램 기록(US오픈 128강 2023·2025, 나머지 세 대회 본선 없음)이 표에 정확히 들어 있습니다.",
+        "커리어 최고 169위(2025년 11월 10일), 2024 ITF 3승, 2025 신시내티 뱁티스트전 투어 첫 승이 공식 프로필과 일치합니다.",
+        "현재 단식 순위가 표시되지 않고 복식 302위만 있다는 점, 'Inactive' 표시를 해석 없이 전했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(백핸드 '투핸드')",
+          "reason": "저장값 backhand 'Two-handed'가 화면 프로필 박스에 '투핸드'로 표시되지만, 응구누에의 WTA 공식 프로필·기록 페이지에는 백핸드 형태가 없어 공식 출처로 확인되지 않음(반박하는 출처도 찾지 못해 거부권은 아님).",
+          "fix": "백핸드 형태를 적은 공식 출처(그랜드슬램 선수 페이지·WTA 기사 등)를 찾아 근거로 남기거나, 확인 전까지 프로필 박스가 백핸드를 단정하지 않도록 처리."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory 2023년·fanAppeal",
+          "reason": "프로필은 상대를 성(Saville, Volynets)으로만 적는데 페이지는 '다리아 새빌'처럼 이름까지 붙임. 사실 자체는 맞을 가능성이 높지만 열어 본 공식 출처에는 이름이 없음.",
+          "fix": "US오픈 2023 공식 대진표 등으로 상대 이름을 확인해 출처로 달거나, 프로필대로 성만 적기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle·fanAppeal 관전 기록표",
+          "reason": "플레이 스타일 정보가 '오른손잡이'뿐이고 관전 항목이 일반 템플릿에 가까움.",
+          "fix": "WTA 신시내티·인디언웰스 기사에서 공식 확인되는 경기 장면을 관전 포인트로 연결."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "growthStory 2026년",
+          "reason": "2026년 기록 단락이 전혀 없고, 기록 페이지에 있는 2026년 복식 WTA 500·125 8강도 다루지 않아 최근 1년이 비어 있음.",
+          "fix": "기록 페이지의 2026년 복식 결과와 단식 출전 여부를 한 줄 추가."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "fanAppeal '함께 볼 선수 프로필'",
+          "reason": "링크 텍스트는 '엘리서 메르턴스'인데 연결된 사이트 내 프로필 이름은 '엘리스 메르텐스'로 표기가 서로 다름.",
+          "fix": "사이트 내 표기('엘리스 메르텐스')로 통일하거나 두 프로필의 표기를 함께 맞추기."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "[slug] 페이지 스마트 태그",
+          "reason": "getSmartTags가 본문의 '우승'을 읽어 'Title Winner' 태그를 붙이는데, 응구누에의 우승은 주니어·ITF 대회뿐이고 WTA 단식·복식 타이틀은 없어 태그가 독자에게 과장되게 읽힐 수 있음.",
+          "fix": "태그 규칙을 WTA 타이틀 기준으로 바꾸거나, 이 선수에는 'Title Winner' 태그가 나오지 않도록 처리."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile-ngounoue",
+          "url": "https://www.wtatennis.com/players/330788/clervie-ngounoue",
+          "official": true,
+          "checkedAt": "2026-12-18T21:43:39+09:00",
+          "claims": [
+            "2006년 7월 19일생·USA·오른손잡이",
+            "커리어 최고 169위(11월 10일, 2025년 단락)·단식 순위 미표시·복식 302위·Inactive",
+            "2021 US오픈 예선 와일드카드·2022 마라케시·오스틴 결승·2023 US오픈 본선 데뷔(Saville)·샌디에이고(Volynets)",
+            "2024 나폴리·댈러스·산토도밍고 ITF 우승·2025 인디언웰스(Azarenka)·신시내티 뱁티스트전 첫 승·US오픈(Kalinskaya)",
+            "뉴스 목록: 신시내티 2회전 메르턴스전"
+          ]
+        },
+        {
+          "id": "wta-record-ngounoue",
+          "url": "https://www.wtatennis.com/players/330788/clervie-ngounoue/record",
+          "official": true,
+          "checkedAt": "2026-12-18T21:43:39+09:00",
+          "claims": [
+            "US오픈 128강(2023·2025)·다른 그랜드슬램 본선 없음",
+            "WTA 1000 64강·WTA 500 32강·WTA 125 16강"
+          ]
+        },
+        {
+          "id": "wta-wimbledon-junior-2023",
+          "url": "https://www.wtatennis.com/news/3592738/ngounoue-storms-to-first-junior",
+          "official": true,
+          "checkedAt": "2026-12-18T21:43:39+09:00",
+          "claims": [
+            "2023년 7월 16일, 윔블던 여자 주니어 단식 결승 바르툰코바(체코) 6-2 6-2, 첫 주니어 그랜드슬램 단식 타이틀"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "total": 92
+    }
+  ],
+  "reviewedAtNote": "Set by the integrator to the time the review file was written (2026-12-18T21:43:39+09:00); the reviewer wrote 2026-12-18T21:46:00+09:00.",
+  "checkedAt": "2026-12-18T21:43:39+09:00",
+  "postReviewEdits": []
+}
