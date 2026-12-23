@@ -1,0 +1,455 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-17T23:41:01+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/katie-boulter, /players/leylah-fernandez, /players/lulu-sun, /players/mccartney-kessler, /players/moyuka-uchijima (branch content/risky-batch-21, src/data/players/female.ts + src/lib/player-search-seo.ts; no static folders, no new-30/scheduled-20 overrides)",
+  "sourceAccess": "WebFetch로 직접 재확인: 다섯 선수의 WTA 프로필과 /record 페이지 전부, WTA 매치 노트 PDF 4개(2026/1154_F 볼터, 2026/1152_F 페르난데스, 2025/1023_QF 룰루 선, 2025/2082_F 케슬러). 케슬러(2026-11-29)·우치지마(2026-11-04) 프로필은 저장본만 반환됨. 케슬러·우치지마 백핸드 종류를 밝힌 공식 출처는 찾지 못함. 내부 링크 대상(/players/emma-raducanu, bianca-andreescu, coco-gauff, jessica-pegula)은 저장소에 존재.",
+  "items": [
+    {
+      "route": "/players/katie-boulter",
+      "contentHash": "65db1b2757f5728d2c865b6df07345e5924a3c7b18b27d6586b07b98be2cb717",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "생년월일(1996-08-01)·출생지(레스터)·키 1.82m·오른손·커리어 최고 23위(2024-11-04)가 WTA 프로필과 일치합니다.",
+        "4대 메이저 최고 성적 표(호주 64강 2019·2024·2025, 롤랑가로스 64강 2025·2026, 윔블던 32강 2022·2023, US오픈 32강 2023)가 WTA 기록 페이지와 정확히 일치하며 누락이 없습니다.",
+        "투핸드 백핸드를 WTA 공식 매치 노트(2026 오스트라바 결승)로 확인해 프로필 박스 값과 본문이 일치합니다.",
+        "'Inactive' 표시를 해석 없이 언급했고, 표 캡션·scope·aria-label로 접근성을 갖췄습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "signatureMatch 설명",
+          "reason": "매치 노트는 결승 전 자료로 'Seeking her 4th career WTA singles title'이라고만 적었는데, 본문은 '이 우승이 네 번째 타이틀이 된다고 적었다'고 옮겨 출처 문구를 약간 바꿨음.",
+          "fix": "'매치 노트는 볼터가 네 번째 WTA 단식 타이틀에 도전한다고 적었고, 기록 페이지는 우승으로 표기합니다'로 수정."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable 타이틀 문단",
+          "reason": "WTA 기록·프로필에 있는 2024 홍콩 결승(슈나이더에게 패) 준우승이 빠져 결승 기록이 불완전함.",
+          "fix": "'2024년 홍콩 결승에서는 다이아나 슈나이더에게 졌습니다(WTA 기록 페이지)' 한 문장 추가."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "'경기를 볼 때 확인할 점' 세 질문이 선수와 무관한 공통 템플릿이라 이 선수만의 깊이를 더하지 못함.",
+          "fix": "공식 기록(표면별 성적, 결승 상대 등)에 근거해 이 선수에게 맞는 관찰 포인트로 바꾸거나 한 문단으로 줄임."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle 첫 문단",
+          "reason": "'서브 속도나 기술 수준을 평가하는 표현은 공식 출처가 없어 넣지 않았습니다'는 편집 과정 설명이라 독자 본문에 어색함.",
+          "fix": "해당 문장 삭제."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile",
+          "url": "https://www.wtatennis.com/players/319125/katie-boulter",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "출생·키·오른손",
+            "커리어 최고 23위(2024-11-04)",
+            "타이틀 2023·2024 노팅엄, 2024 샌디에이고, 2026 오스트라바, 2025 파리 WTA 125",
+            "2026 오사카·런던 4강, 리바키나전 다섯 번째 톱10 승리",
+            "2019 허리 피로골절, 코치 마이클 조이스",
+            "현재 49위, Inactive 표시"
+          ]
+        },
+        {
+          "id": "wta-record",
+          "url": "https://www.wtatennis.com/players/319125/katie-boulter/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "4대 메이저 최고 성적",
+            "2026 오스트라바 5-7 6-2 6-1 vs 코르파치",
+            "2024 홍콩 결승(페이지 누락 항목)"
+          ]
+        },
+        {
+          "id": "wta-mn-ostrava-2026",
+          "url": "https://wtafiles.wtatennis.com/pdf/matchnotes/2026/1154_F.pdf",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "Right-handed (two-/double-handed backhand)",
+            "볼터 120위·코르파치 124위",
+            "4번째 타이틀 도전"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/leylah-fernandez",
+      "contentHash": "94cb70eaea0861a5648920294bc0b03ba72678e3c8b8b5b5b751b1b511171ca8",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2021 US오픈 준우승(라두카누), 2022 롤랑가로스 8강 등 4대 메이저 최고 성적이 WTA 기록 페이지와 모두 일치합니다.",
+        "단식 타이틀 6개 목록과 2026 싱가포르 우승(깁슨 7-5 6-0), 닝보·도쿄 준우승이 기록 페이지와 맞습니다.",
+        "왼손·투핸드 백핸드를 2026 싱가포르 결승 매치 노트로 확인했고 프로필 박스 값과 일치합니다.",
+        "2022 오른발 피로골절을 진단·치료 해석 없이 공식 프로필 문구대로만 전했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable/recentForm",
+          "reason": "WTA 기록 페이지의 단식 준우승 중 2024 이스트본(카사트키나), 2020 아카풀코(왓슨)가 빠져 결승 기록이 불완전함.",
+          "fix": "두 준우승을 한 문장으로 추가."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "'경기를 볼 때 확인할 점' 세 질문이 선수와 무관한 공통 템플릿이라 이 선수만의 깊이를 더하지 못함.",
+          "fix": "공식 기록(표면별 성적, 결승 상대 등)에 근거해 이 선수에게 맞는 관찰 포인트로 바꾸거나 한 문단으로 줄임."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle 첫 문단 / fanAppeal",
+          "reason": "'투지나 관중 호응 같은 평가 표현은 공식 출처가 없어 넣지 않았습니다'는 이전 판을 전제로 한 편집 메모이며, '에마 라두카누' 표기가 볼터 페이지의 '엠마 라두카누'와 달라 사이트 내 표기가 흔들림.",
+          "fix": "편집 메모 문장 삭제, 라두카누 한글 표기를 사이트 전체에서 하나로 통일."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "playStyle 첫 문단",
+          "reason": "독자 질문(성적·2026 시즌)과 무관한 편집 과정 설명이 본문에 노출됨.",
+          "fix": "해당 문장 삭제."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile",
+          "url": "https://www.wtatennis.com/players/326735/leylah-fernandez",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "출생·키·왼손",
+            "커리어 최고 13위(날짜 미표기)",
+            "타이틀 6개 목록",
+            "2026 싱가포르 우승·닝보·도쿄 준우승",
+            "2023 RG 복식 준우승, 2025 US오픈 복식 8강",
+            "2022 오른발 3등급 피로골절, 2023 BJK컵",
+            "코치 호르헤, 현재 18위, Inactive"
+          ]
+        },
+        {
+          "id": "wta-record",
+          "url": "https://www.wtatennis.com/players/326735/leylah-fernandez/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "4대 메이저 최고 성적",
+            "2021 US오픈 결승 vs 라두카누",
+            "2026 싱가포르 7-5 6-0"
+          ]
+        },
+        {
+          "id": "wta-mn-singapore-2026",
+          "url": "https://wtafiles.wtatennis.com/pdf/matchnotes/2026/1152_F.pdf",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "Left-Handed (two-handed backhand)",
+            "9월 27일, 31위 vs 63위 깁슨, WTA 500, 결승 전 5개 타이틀"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/lulu-sun",
+      "contentHash": "9a286d9da439348ddf7cda797c7b236c40fc0bf2eda6402a2bcadae747a2bdb8",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2024 윔블던 예선 통과 8강·오픈 시대 뉴질랜드 여자 최초를 WTA 프로필 문구대로 정확히 전했습니다.",
+        "4대 메이저 최고 성적(호주 128강 2024·2025·2026, 롤랑가로스 128강 2025, 윔블던 8강 2024, US오픈 64강 2025)이 기록 페이지와 일치합니다.",
+        "왼손·투핸드 백핸드: 매치 노트(2025 광저우 8강)를 직접 확인한 결과 'Plays Right Handed'는 상대 맥널리 칸의 문구였고, 선 칸은 'Left-handed (two-handed backhand)'로 페이지 내용이 맞습니다.",
+        "커리어 최고 39위의 날짜를 프로필이 '9월까지'로만 적은 점을 그대로 밝혀 과장하지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "growthStory 마지막 문단",
+          "reason": "'미국 대학 테니스'로만 적어, 프로필에 있는 텍사스대·2021 NCAA 단체전 결승 결정 경기 같은 구체 정보가 빠짐.",
+          "fix": "'텍사스대에서 뛰며 2021 NCAA 단체전 결승의 결정 경기를 이겼습니다(WTA 프로필)' 추가."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "'경기를 볼 때 확인할 점' 세 질문이 선수와 무관한 공통 템플릿이라 이 선수만의 깊이를 더하지 못함.",
+          "fix": "공식 기록(표면별 성적, 결승 상대 등)에 근거해 이 선수에게 맞는 관찰 포인트로 바꾸거나 한 문단으로 줄임."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle 첫 문단",
+          "reason": "'그 밖의 스타일 평가는 공식 출처가 없어 넣지 않았습니다'는 편집 과정 설명임.",
+          "fix": "해당 문장 삭제."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile",
+          "url": "https://www.wtatennis.com/players/324576/lulu-sun",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "출생·키·왼손",
+            "국적 변경(2024)",
+            "윔블던 8강 예선 통과·NZ 최초",
+            "커리어 최고 39위(9월까지)",
+            "몬테레이·광저우 준우승, 징산 125 우승",
+            "코치 미로 흐르바틴, 2026 생말로 복식 4강",
+            "현재 391위, Inactive"
+          ]
+        },
+        {
+          "id": "wta-record",
+          "url": "https://www.wtatennis.com/players/324576/lulu-sun/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "4대 메이저 최고 성적",
+            "2026 최고 오스틴·일클리 125 16강"
+          ]
+        },
+        {
+          "id": "wta-mn-guangzhou-2025",
+          "url": "https://wtafiles.wtatennis.com/pdf/matchnotes/2025/1023_QF.pdf",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "Left-handed (two-handed backhand)",
+            "2001-04-14 생, 커리어 최고 39위"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/mccartney-kessler",
+      "contentHash": "860a40d922eecb402db8ab48be1151af7cd5091e6b81dc72fc08422b2389a88c",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "단식 타이틀(2024 클리블랜드, 2025 호바트·노팅엄)과 2024 푸에르토바야르타 WTA 125, 2025 오스틴 준우승(페굴라 7-5 6-2)이 기록 페이지와 일치합니다.",
+        "4대 메이저 최고 성적(모두 64강)이 WTA 기록 페이지와 정확히 일치합니다.",
+        "'매카트니'는 외래어 표기 관행(폴 매카트니)에 맞는 자연스러운 표기이며 옛 표기 '맥카트니'를 aliases에 남겼습니다.",
+        "백핸드 종류를 공식 확인되지 않은 사실로 정직하게 다뤘습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand)",
+          "reason": "저장값 'Two-handed'로 박스에 '투핸드'가 표시되지만 공식 출처가 없고, 본문·FAQ는 '확인되지 않았다'고 해 같은 페이지 안에서 상충함.",
+          "fix": "공식 출처(WTA 매치 노트 등)로 확인하거나, 확인 전까지 박스가 미확인으로 보이도록 처리."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "recentForm 2026 요약",
+          "reason": "2026 최고 성적을 '아부다비와 이스트본 8강'으로만 적었으나 기록 페이지에는 찰스턴(WTA 500)과 오스틴 125 8강도 있음.",
+          "fix": "'아부다비·찰스턴·이스트본 8강(그리고 오스틴 WTA 125 8강)'으로 수정."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable·recentForm 프로필 인용",
+          "reason": "WTA 프로필은 2026-11-29 저장본으로만 열려 실시간 화면이 아님(순위 109 vs 기록 108).",
+          "fix": "프로필 확인 시점을 본문에 명시하거나 실시간 화면으로 재확인."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable",
+          "reason": "프로필에 있는 커리어 최고 30위 도달 시점(2025년 6월 30일)을 빼 독자가 시기를 알 수 없음.",
+          "fix": "'2025년 6월 30일 30위'를 프로필 표기 그대로 추가(연도 확인 후)."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "'경기를 볼 때 확인할 점' 세 질문이 선수와 무관한 공통 템플릿이라 이 선수만의 깊이를 더하지 못함.",
+          "fix": "공식 기록(표면별 성적, 결승 상대 등)에 근거해 이 선수에게 맞는 관찰 포인트로 바꾸거나 한 문단으로 줄임."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile",
+          "url": "https://www.wtatennis.com/players/326678/mccartney-kessler",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "출생·키·오른손",
+            "커리어 최고 30위",
+            "타이틀 목록, 2025 몬트리올 복식(고프)",
+            "2026 노팅엄 1회전 패, 이스트본 8강, 윔블던 사발렌카전 5-2 리드 후 패",
+            "코치 맥클레인 케슬러, Inactive(2026-11-29 저장본)"
+          ]
+        },
+        {
+          "id": "wta-record",
+          "url": "https://www.wtatennis.com/players/326678/mccartney-kessler/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "4대 메이저 최고 성적",
+            "타이틀·결승 스코어",
+            "2026 8강 4개(아부다비·찰스턴·이스트본·오스틴125)",
+            "현재 108위"
+          ]
+        },
+        {
+          "id": "wta-mn-austin-2025",
+          "url": "https://wtafiles.wtatennis.com/pdf/matchnotes/2025/2082_F.pdf",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "Plays Right-handed, 백핸드 미표기"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/players/moyuka-uchijima",
+      "contentHash": "9ca7b90c5eead69b9f95adcc3c53be593e9ed7f4ecab2a7c70767f4d9477157c",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "출생(2001-08-11 쿠알라룸푸르)·키 1.74m·오른손·커리어 최고 47위가 WTA 프로필과 일치합니다.",
+        "4대 메이저 최고 성적과 2026 WTA 125 안탈리아·생말로 우승(6-7(2) 6-3 6-1), 두 번째 안탈리아 125 4강을 기록 페이지에서 확인했습니다.",
+        "'우치지마 모유카'는 한국 언론의 일본인 성-이름 순서에 맞고, 옛 표기 '모유카 우치지마'를 aliases에 남겼습니다.",
+        "WTA 투어 단식 타이틀이 없다는 점을 정확히 구분했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand)",
+          "reason": "박스에 '투핸드'가 표시되지만 공식 출처가 없고 본문·FAQ는 '확인되지 않았다'고 해 상충함.",
+          "fix": "공식 출처로 확인하거나 확인 전까지 박스가 미확인으로 보이도록 처리."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "recentForm·fanAppeal 프로필 인용",
+          "reason": "WTA 프로필은 2026-11-04 저장본으로만 열림(123위 vs 기록 119위).",
+          "fix": "확인 시점을 명시하거나 실시간 화면으로 재확인."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "whyNotable 커리어 최고 문단",
+          "reason": "커리어 최고 47위의 계기인 2025 마드리드(WTA 1000) 8강과 3회전 페굴라(당시 3위) 상대 첫 톱10 승리가 WTA 프로필에 있는데 빠져 '마드리드 선전'이 무엇인지 알 수 없음.",
+          "fix": "'2025년 마드리드에서 3회전 페굴라를 꺾어 첫 톱10 승리를 거두고 첫 WTA 1000 8강에 올랐으며 스비톨리나에게 졌습니다(WTA 프로필)'를 추가."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "'경기를 볼 때 확인할 점' 세 질문이 선수와 무관한 공통 템플릿이라 이 선수만의 깊이를 더하지 못함.",
+          "fix": "공식 기록(표면별 성적, 결승 상대 등)에 근거해 이 선수에게 맞는 관찰 포인트로 바꾸거나 한 문단으로 줄임."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "signatureMatch",
+          "reason": "대표 경기로 WTA 125 우승만 다루고 날짜가 '2026'뿐이라 커리어 최대 성과(마드리드 8강)를 반영하지 못함.",
+          "fix": "대표 경기를 2025 마드리드 페굴라전(첫 톱10 승리)으로 바꾸거나 날짜를 구체화."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-profile",
+          "url": "https://www.wtatennis.com/players/327241/moyuka-uchijima",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "출생·키·오른손",
+            "커리어 최고 47위(2025 마드리드 뒤)",
+            "2025 마드리드 8강·페굴라전 첫 톱10 승리(페이지 누락)",
+            "2024 주장 복식 우승",
+            "2026 첸나이·도쿄·오사카·서울 결과",
+            "코치 티모시 니컬스, Inactive(2026-11-04 저장본)"
+          ]
+        },
+        {
+          "id": "wta-record",
+          "url": "https://www.wtatennis.com/players/327241/moyuka-uchijima/record",
+          "official": true,
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "4대 메이저 최고 성적",
+            "2026 안탈리아#1·생말로 125 우승, 안탈리아#2 4강",
+            "투어 단식 결승 없음, 현재 119위"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewedAtNote": "Set by the integrator to the time the review file was written (2026-12-17T23:41:01+09:00); the reviewer wrote 2026-12-17T23:41:00+09:00.",
+  "checkedAt": "2026-12-17T23:41:01+09:00",
+  "postReviewEdits": []
+}

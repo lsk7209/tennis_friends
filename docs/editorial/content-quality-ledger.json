@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:30:38.665Z",
+  "updatedAt": "2026-12-17T14:41:39.053Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -91623,9 +91623,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 21 WTA author A (executor)",
+      "readerQuestion": "케이티 볼터는 어떤 타이틀과 메이저 성적을 냈고, 2026년 시즌은 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "3342cc8a45251d9d30b21b5bd7b38834e2a74a8061bd79145b419572a327155a",
@@ -91636,18 +91636,63 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "faf2a3de615dcda4bd85c9a42b34235aa35e06bfa078887032daf7bbf4ed63fe",
-        "scores": {},
-        "score": null,
+        "contentHash": "65db1b2757f5728d2c865b6df07345e5924a3c7b18b27d6586b07b98be2cb717",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/319125/katie-boulter",
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "출생·키·오른손",
+            "커리어 최고 23위(2024-11-04)",
+            "타이틀 2023·2024 노팅엄, 2024 샌디에이고, 2026 오스트라바, 2025 파리 WTA 125",
+            "2026 오사카·런던 4강, 리바키나전 다섯 번째 톱10 승리",
+            "2019 허리 피로골절, 코치 마이클 조이스",
+            "현재 49위, Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/319125/katie-boulter/record",
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "4대 메이저 최고 성적",
+            "2026 오스트라바 5-7 6-2 6-1 vs 코르파치",
+            "2024 홍콩 결승(페이지 누락 항목)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://wtafiles.wtatennis.com/pdf/matchnotes/2026/1154_F.pdf",
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "Right-handed (two-/double-handed backhand)",
+            "볼터 120위·코르파치 124위",
+            "4번째 타이틀 도전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:41:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json",
+        "contentHash": "65db1b2757f5728d2c865b6df07345e5924a3c7b18b27d6586b07b98be2cb717"
       },
       "checks": [],
       "deployment": {
@@ -91661,7 +91706,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92133,9 +92178,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 21 WTA author A (executor)",
+      "readerQuestion": "레일라 페르난데스는 2021 US오픈 준우승 이후 어떤 기록을 냈고, 2026년 시즌은 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "1d20279823c66818cc40fdc453f0cd98f9e36ac85e75aace0aeb1a03600ede27",
@@ -92146,18 +92191,63 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "c6073a03cb936de03632ce39ebbb53824f9b78d2801f0c5d8cbc42713bea33b1",
-        "scores": {},
-        "score": null,
+        "contentHash": "94cb70eaea0861a5648920294bc0b03ba72678e3c8b8b5b5b751b1b511171ca8",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326735/leylah-fernandez",
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "출생·키·왼손",
+            "커리어 최고 13위(날짜 미표기)",
+            "타이틀 6개 목록",
+            "2026 싱가포르 우승·닝보·도쿄 준우승",
+            "2023 RG 복식 준우승, 2025 US오픈 복식 8강",
+            "2022 오른발 3등급 피로골절, 2023 BJK컵",
+            "코치 호르헤, 현재 18위, Inactive"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326735/leylah-fernandez/record",
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "4대 메이저 최고 성적",
+            "2021 US오픈 결승 vs 라두카누",
+            "2026 싱가포르 7-5 6-0"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://wtafiles.wtatennis.com/pdf/matchnotes/2026/1152_F.pdf",
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "Left-Handed (two-handed backhand)",
+            "9월 27일, 31위 vs 63위 깁슨, WTA 500, 결승 전 5개 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:41:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json",
+        "contentHash": "94cb70eaea0861a5648920294bc0b03ba72678e3c8b8b5b5b751b1b511171ca8"
       },
       "checks": [],
       "deployment": {
@@ -92171,7 +92261,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92942,9 +93032,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 21 WTA author A (executor)",
+      "readerQuestion": "룰루 선은 2024 윔블던 8강 이후 어떤 기록을 냈고, 지금은 어떤 상황인가?",
       "differentiation": null,
       "before": {
         "contentHash": "ce8d825bab401ae7cdb83d2ab13de97ad5b82d2db487e7062bfb4a1475a2334c",
@@ -92955,18 +93045,62 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "6f6d6d5ac6849f2352631a17160f0efc896b4950f5ff93b0d49485fedcd36b62",
-        "scores": {},
-        "score": null,
+        "contentHash": "9a286d9da439348ddf7cda797c7b236c40fc0bf2eda6402a2bcadae747a2bdb8",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/324576/lulu-sun",
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "출생·키·왼손",
+            "국적 변경(2024)",
+            "윔블던 8강 예선 통과·NZ 최초",
+            "커리어 최고 39위(9월까지)",
+            "몬테레이·광저우 준우승, 징산 125 우승",
+            "코치 미로 흐르바틴, 2026 생말로 복식 4강",
+            "현재 391위, Inactive"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/324576/lulu-sun/record",
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "4대 메이저 최고 성적",
+            "2026 최고 오스틴·일클리 125 16강"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://wtafiles.wtatennis.com/pdf/matchnotes/2025/1023_QF.pdf",
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "Left-handed (two-handed backhand)",
+            "2001-04-14 생, 커리어 최고 39위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:41:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json",
+        "contentHash": "9a286d9da439348ddf7cda797c7b236c40fc0bf2eda6402a2bcadae747a2bdb8"
       },
       "checks": [],
       "deployment": {
@@ -92980,7 +93114,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -94359,9 +94493,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 21 WTA author A (executor)",
+      "readerQuestion": "매카트니 케슬러는 어떤 타이틀을 땄고, 2026년 시즌은 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "d6caad3fae2e80790f277ffeeb1c66ef7606b3fb3a38199aafe7659f29f7daed",
@@ -94372,18 +94506,61 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "c4e8509be4d2d4895b2858d4f5850a70f40fd395f9a30f263e1201849e8063bf",
-        "scores": {},
-        "score": null,
+        "contentHash": "860a40d922eecb402db8ab48be1151af7cd5091e6b81dc72fc08422b2389a88c",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326678/mccartney-kessler",
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "출생·키·오른손",
+            "커리어 최고 30위",
+            "타이틀 목록, 2025 몬트리올 복식(고프)",
+            "2026 노팅엄 1회전 패, 이스트본 8강, 윔블던 사발렌카전 5-2 리드 후 패",
+            "코치 맥클레인 케슬러, Inactive(2026-11-29 저장본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326678/mccartney-kessler/record",
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "4대 메이저 최고 성적",
+            "타이틀·결승 스코어",
+            "2026 8강 4개(아부다비·찰스턴·이스트본·오스틴125)",
+            "현재 108위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://wtafiles.wtatennis.com/pdf/matchnotes/2025/2082_F.pdf",
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "Plays Right-handed, 백핸드 미표기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:41:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json",
+        "contentHash": "860a40d922eecb402db8ab48be1151af7cd5091e6b81dc72fc08422b2389a88c"
       },
       "checks": [],
       "deployment": {
@@ -94397,7 +94574,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -94731,9 +94908,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 21 WTA author A (executor)",
+      "readerQuestion": "우치지마 모유카는 어떤 성적을 냈고, 2026년 시즌은 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "d469d3124518dc0c7e67afc3b68fff5e444b089b5e9398e530323ab736585570",
@@ -94744,18 +94921,52 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "24e74ffc3ed73aac995d0eeb8e5b955340ba0b066abdbb38e0be7523454ac290",
-        "scores": {},
-        "score": null,
+        "contentHash": "9ca7b90c5eead69b9f95adcc3c53be593e9ed7f4ecab2a7c70767f4d9477157c",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/327241/moyuka-uchijima",
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "출생·키·오른손",
+            "커리어 최고 47위(2025 마드리드 뒤)",
+            "2025 마드리드 8강·페굴라전 첫 톱10 승리(페이지 누락)",
+            "2024 주장 복식 우승",
+            "2026 첸나이·도쿄·오사카·서울 결과",
+            "코치 티모시 니컬스, Inactive(2026-11-04 저장본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/327241/moyuka-uchijima/record",
+          "checkedAt": "2026-12-17T23:41:01+09:00",
+          "claims": [
+            "4대 메이저 최고 성적",
+            "2026 안탈리아#1·생말로 125 우승, 안탈리아#2 4강",
+            "투어 단식 결승 없음, 현재 119위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:41:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-A-editorial-review.json",
+        "contentHash": "9ca7b90c5eead69b9f95adcc3c53be593e9ed7f4ecab2a7c70767f4d9477157c"
       },
       "checks": [],
       "deployment": {
@@ -94769,7 +94980,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -95246,9 +95457,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 21 WTA author B (executor)",
+      "readerQuestion": "올가 다닐로비치는 어떤 기록을 가진 선수이고, 그랜드슬램 최고 성적은 무엇인가?",
       "differentiation": null,
       "before": {
         "contentHash": "d189bbf8828735f07d6657fa1cd7dea288bff1c42561945c710cca87591b5514",
@@ -95259,18 +95470,49 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "0aa58d114ea3aa79aa985b6ea1d8bdd956fcf43457c105cba445dfc27a071f8b",
-        "scores": {},
-        "score": null,
+        "contentHash": "07ab83f211a557629748d119b8688effab0095f64f53fb50ceada114b035354c",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/324934/olga-danilovic",
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "생년월일·출생지·키 1.82m·왼손잡이·SRB",
+            "단식 우승 2018 모스크바·2024 광저우, 준우승 2022 로잔·2025 루앙, WTA 125 2025 안탈리아 2·2023 보스타드, 복식 2018 타슈켄트·2022 로잔",
+            "2023 롤랑가로스 3회전(자베르), 2024 롤랑가로스 16강, 2025 호주오픈 16강(바도사), 루앙 결승(스비톨리나)",
+            "Career High 칸 32(날짜 없음), Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/324934/olga-danilovic/record",
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "그랜드슬램 단식 최고: AO R16 2025, RG R16 2024, W R64 2025, USO R64 2021",
+            "현재 단식 순위 403(2026-12-17 갱신)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:41:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-B-editorial-review.json",
+        "contentHash": "07ab83f211a557629748d119b8688effab0095f64f53fb50ceada114b035354c"
       },
       "checks": [],
       "deployment": {
@@ -95284,7 +95526,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -95871,9 +96113,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 21 WTA author B (executor)",
+      "readerQuestion": "페이턴 스턴스는 어떤 우승과 그랜드슬램 성적을 가진 선수인가?",
       "differentiation": null,
       "before": {
         "contentHash": "b470679d240cdc7aba16c081b49601c644e0c73d8f6a98b3af2c03da3f7cbc06",
@@ -95884,18 +96126,57 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "3f64f25428bfd2bb6677db206150d01d141c14176a6c6fd33b316371827b6624",
-        "scores": {},
-        "score": null,
+        "contentHash": "3839c2868aa3ac7dafd8f2af498a138fe72b80c984cec68ae0f43a449c8282a7",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/327573/peyton-stearns",
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "2001-10-08 신시내티, 1.73m, 오른손잡이, USA, Inactive",
+            "우승 2024 라바트·2026 오스틴, 준우승 2023 보고타·2026 과달라하라",
+            "2025 로마 4강, 커리어 최고 28위 5월 19일, 두바이 정친원·로마 키스 승리",
+            "2024 톱50 마감(48위), 2023 US오픈 16강, 2026 멤피스 8강·호주오픈 3회전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/327573/peyton-stearns/record",
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "그랜드슬램 단식 최고 4개 대회, WTA 1000 최고 4강(2025); 갱신 2026-10-25 저장본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://wtafiles.wtatennis.com/pdf/matchnotes/2026/2082_F.pdf",
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "오른손잡이, 1.73m, 2001-10-08, 결승 상대 Taylor Townsend; 백핸드 미기재"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:41:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-B-editorial-review.json",
+        "contentHash": "3839c2868aa3ac7dafd8f2af498a138fe72b80c984cec68ae0f43a449c8282a7"
       },
       "checks": [],
       "deployment": {
@@ -95909,7 +96190,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -96781,9 +97062,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 21 WTA author B (executor)",
+      "readerQuestion": "로빈 몽고메리는 어떤 성적을 낸 선수이고 지금 어떤 상황인가?",
       "differentiation": null,
       "before": {
         "contentHash": "299570b82fda4d272d6ffecd9380723f109f5e6b013be890403d1c4337137a2b",
@@ -96794,18 +97075,47 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "647cecd4d6e0632f2c54a84f40db7a27a6e87697fd46da1eaf45d97a58a127d4",
-        "scores": {},
-        "score": null,
+        "contentHash": "0d1df8cc413e2b214d816d39d21548c321cc6b58dc9e3ff38edc70fd912575da",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 8,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329408/robin-montgomery",
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "2004-09-05, 1.78m, 왼손잡이, USA, 출생지 '-', Inactive, Career High 95(날짜 없음)",
+            "2026 스헤르토헨보스 우승, 2026 US오픈 복식 준우승(Krueger)",
+            "2019 카슨 데뷔 8강, 2021 W25 라스베이거스, 2023 마이애미 2회전, 2024 마드리드·윔블던, 2025 오클랜드 4강·부상"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329408/robin-montgomery/record",
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "그랜드슬램 단식 최고 4개 대회, 복식 US오픈 결승 2026; 갱신 2026-11-03 저장본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:41:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-B-editorial-review.json",
+        "contentHash": "0d1df8cc413e2b214d816d39d21548c321cc6b58dc9e3ff38edc70fd912575da"
       },
       "checks": [],
       "deployment": {
@@ -96819,7 +97129,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -97998,9 +98308,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 21 WTA author B (executor)",
+      "readerQuestion": "소나이 카르탈은 어떤 성적을 냈고, 2026년 부상 뒤 어떻게 돌아왔나?",
       "differentiation": null,
       "before": {
         "contentHash": "01e0ca28e0070dfb81f26333083937ebef0bc353ff7a701665c378396f8a6d01",
@@ -98011,18 +98321,47 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "d815f0c8b8542f15a19249aacb4ff7c5366d2158c07b4bc41b2e708f03628a1a",
-        "scores": {},
-        "score": null,
+        "contentHash": "c8a24ff61c5aaffd678787da4f313bb57997cb52bfad29324feb200df886168b",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 8,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329918/sonay-kartal",
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "2001-10-28 시드컵, 1.63m, 오른손잡이, GBR, Inactive",
+            "커리어 최고 44위 2025-07-14",
+            "2024 모나스티르 우승, 2025 윔블던 16강(파블류첸코바), 베이징 8강(노스코바), 2026 허리 부상 6개월·9월 복귀·우한 결승(Chwalinska)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329918/sonay-kartal/record",
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "그랜드슬램 단식 최고 4개 대회; 갱신 2026-10-16 저장본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:41:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-B-editorial-review.json",
+        "contentHash": "c8a24ff61c5aaffd678787da4f313bb57997cb52bfad29324feb200df886168b"
       },
       "checks": [],
       "deployment": {
@@ -98036,7 +98375,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -100248,9 +100587,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 21 WTA author B (executor)",
+      "readerQuestion": "율리야 푸틴체바는 어떤 우승과 그랜드슬램 성적을 가진 선수인가?",
       "differentiation": null,
       "before": {
         "contentHash": "4e853a71deab2a5ab589b2b6d7ccf157cc2da1b373411e669483f2f143b8494c",
@@ -100261,18 +100600,47 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "391d79e13f654e8846bfa374a5ea198b8b884596c3aeb7b26a1f2ce6f10c5e9a",
-        "scores": {},
-        "score": null,
+        "contentHash": "bebbd4e1b3a369f910aefbb1bf8c0c510d18229fcf19b5c4d3fb12ab22d56c6a",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/317683/yulia-putintseva",
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "1995-01-07 모스크바, 2012년 5월 카자흐스탄 전환, 1.63m, 오른손잡이, KAZ, Inactive",
+            "우승 2024 버밍엄·2021 부다페스트·2019 뉘른베르크, 준우승 2021 누르술탄·2018 광저우·2017 상트페테르부르크",
+            "2020 US오픈 8강(카자흐 여자 최초)·로마 8강, 2024 윔블던 시비옹테크전, 2025-01-27 20위, 애들레이드 4강, 2026 호주오픈 16강·이아시 8강·보스타드 4강, 12년 연속 톱75"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/317683/yulia-putintseva/record",
+          "checkedAt": "2026-12-17T23:41:17+09:00",
+          "claims": [
+            "그랜드슬램 단식 최고 4개 대회, WTA 1000 최고 8강; 갱신 2026-12-17"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:41:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch21-B-editorial-review.json",
+        "contentHash": "bebbd4e1b3a369f910aefbb1bf8c0c510d18229fcf19b5c4d3fb12ab22d56c6a"
       },
       "checks": [],
       "deployment": {
@@ -100286,7 +100654,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
