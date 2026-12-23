@@ -1,0 +1,119 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-18T23:11:02+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/billy-harris (branch content/risky-batch-27, commit 418fd32; src/data/players/male.ts 'billy-harris' + src/lib/player-search-seo.ts 'billy-harris'; no static folder under src/app/players; hexagonStats/signatureMatch absent)",
+ "sourceAccess": "WebFetch로 직접 다시 읽음: ATP 바이오(hd68/bio, 2025년 8월 23일 갱신본), ATP 기사 harris-united-cup-2025-feature(2024년 12월 29일), 롤랑가로스 공식 선수 페이지(31039-b.harris), LTA 기사(2023년 3월, 레스 프랑케세스 델 바예스 ATP 챌린저 결승). 웹 검색으로 2025 호주오픈은 예선 탈락 보도만 확인(롤랑가로스 기록표의 '-'와 일치). 백핸드 형태를 명시한 공식 자료는 찾지 못함(ATP 바이오는 '좋아하는 샷: 백핸드'만 적음).",
+ "items": [
+  {
+   "route": "/players/billy-harris",
+   "contentHash": "PENDING_HASH",
+   "scores": {"facts": 24, "sources": 14, "usefulness": 18, "depth": 13, "language": 9, "intent": 9, "accessibility": 5},
+   "total": 92,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "지난 리뷰의 두 지적이 고쳐졌습니다: whyNotable은 이제 ATP 기사(2024년 12월 29일)의 'Entering the 2024 season, Harris had never climbed higher than World No. 199'와 같은 뜻으로 '2024년 시즌 전까지 최고 순위 199위'라고 적고, growthStory는 레스 프랑케세스 델 바예스 결승을 '챌린저'로 명시합니다(ATP 바이오의 챌린저 기록 항목, LTA 기사 'ATP Challenger final'과 일치).",
+    "최고 101위(2024년 9월), 톱500(2021년 12월)·톱200(2023년 12월), ITF 결승 5승 6패와 2022 M25 노팅엄, 2023 소피아 예선 통과 투어 데뷔·휘슬러전 첫 승, 2024 퀸즈 와일드카드로 32위 에체베리 격파(커리어 최대 승리)·첫 ATP 8강, 다음 주 이스트본 첫 ATP 4강이 모두 ATP 바이오와 일치합니다.",
+    "밴 생활(약 3년 반, 침대와 줄 매는 기계, 주차장·길가 숙박), 기사 시점 29세, 유나이티드컵 영국 남자 단식 1번 선수가 ATP 기사와 일치합니다.",
+    "출생지 노팅엄, 1.93m, 오른손, 현재 166위·최고 101위, 그랜드슬램 단식 기록(2024 윔블던 1회전, 2025 윔블던 2회전·US오픈 1회전, 2026 윔블던 1회전)과 호주오픈·롤랑가로스 본선 기록 없음이 롤랑가로스 공식 페이지와 일치해, 그랜드슬램 최고 성적 누락이나 라운드 오류가 없습니다.",
+    "옛 글의 근거 없는 서브 속도·능력치·시그니처 매치가 모두 빠졌고, getSmartTags가 붙일 태그는 'Grass Court'(퀸즈·이스트본 잔디 성과로 뒷받침됨) 정도로 근거 없는 스타일 태그가 없습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "선수 프로필 박스 '백핸드' 및 개요 탭 'Play Style' 템플릿 카드",
+     "reason": "본문은 공식 페이지에 백핸드 형태가 나오지 않는다고 밝히는데, 프로필 박스는 저장값 Two-handed로 '투핸드'를 표시하고 템플릿 카드는 '안정적인 투핸드 백핸드를 구사합니다. Great Britain 테니스의 특징을 잘 보여주는 선수 중 한 명입니다'라고 단정합니다. 이를 확인하거나 반박하는 공식 자료를 찾지 못했습니다(ATP 바이오는 '좋아하는 샷: 백핸드'만 적음).",
+     "fix": "해리스의 투핸드 백핸드를 명시한 공식 자료(ATP·LTA 기사, 대회 공식 페이지 등)를 찾아 출처로 기록하거나, 확인 전에는 템플릿 카드가 백핸드 형태와 '국가 테니스의 특징' 문장을 단정하지 않도록 처리합니다."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "선수 프로필 박스 '백핸드'",
+     "reason": "프로필 박스의 백핸드 값에 연결된 공식 출처가 없습니다.",
+     "fix": "백핸드 값의 공식 근거를 확보해 제안서 출처 목록에 추가합니다."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "playStyle - 관전 메모표",
+     "reason": "관전 메모표는 어느 선수에게나 쓸 수 있는 일반 양식이라 이 선수만의 정보 가치가 낮습니다.",
+     "fix": "공식 경기 기록(예: 2024 퀸즈·이스트본 공식 매치 스탯)에서 확인되는 이 선수의 관전 포인트를 출처와 함께 1~2개로 바꾸거나 보강합니다."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "growthStory / recentForm",
+     "reason": "ATP 바이오에 있는 챌린저 통산 64승 68패·결승 0승 2패(본문은 결승 1회만 언급), 롤랑가로스 페이지의 복식 최고 265위·윔블던 복식 기록이 빠졌고, 2025년 하반기~2026년 투어 결과와 그랜드슬램 경기의 상대가 없습니다.",
+     "fix": "챌린저 통산 기록·결승 2회, 복식 최고 순위 등 공식 페이지에 있는 수치를 출처와 함께 추가하고, 2025년 윔블던 2회전 진출 경기의 상대를 대회 공식 대진표로 확인해 넣습니다."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "playStyle 첫 단락",
+     "reason": "'공식 자료가 경기 방식을 따로 평가하지 않아, 이 페이지는 서비스 속도나 능력치 점수를 싣지 않았습니다'는 제작 과정 설명이라 독자용 본문에서 편집자 메모처럼 읽힙니다.",
+     "fix": "독자 관점 문장으로 바꾸거나(예: '공식 자료에는 경기 방식 평가가 없습니다') 한 문장으로 줄입니다."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "playStyle 섹션",
+     "reason": "'어떤 선수인가' 중 경기 스타일 부분은 잔디 성과 한 줄과 일반 메모표로 대신해 답이 약합니다.",
+     "fix": "공식 기사에서 확인되는 경기 특징(본인 인터뷰 인용 등)을 출처와 함께 추가합니다."
+    }
+   ],
+   "sources": [
+    {
+     "id": "atp-bio-harris",
+     "url": "https://www.atptour.com/en/players/billy-harris/hd68/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T23:11:02+09:00",
+     "claims": [
+      "2025년 8월 23일 갱신",
+      "최고 101위(2024년 9월), 톱500 2021년 12월, 톱200 2023년 12월",
+      "ITF 172승 131패(결승 5승 6패), 최근 우승 2022 M25 노팅엄",
+      "챌린저 64승 68패(결승 0승 2패), 2023 레스 프랑케세스 델 바예스 예선 통과 4강·결승(챌린저 기록 항목)",
+      "2023 소피아 예선 통과 투어 데뷔, 1회전 휘슬러전 첫 투어 승리",
+      "2024 퀸즈 와일드카드 1회전 32위 에체베리전(커리어 최대 승리), 첫 ATP 8강; 연속 주 이스트본 첫 4강",
+      "좋아하는 샷: 백핸드(형태 미기재)"
+     ]
+    },
+    {
+     "id": "atp-harris-united-cup",
+     "url": "https://www.atptour.com/en/news/harris-united-cup-2025-feature",
+     "official": true,
+     "checkedAt": "2026-12-18T23:11:02+09:00",
+     "claims": [
+      "기사 날짜 2024년 12월 29일",
+      "약 3년 반 밴으로 유럽 순회, 침대와 줄 매는 기계, 주차장·길가 숙박",
+      "2024 시즌 전 최고 199위, 9월 최고 101위",
+      "기사 시점 29세, 유나이티드컵 영국 남자 단식 1번 선수"
+     ]
+    },
+    {
+     "id": "rg-harris",
+     "url": "https://www.rolandgarros.com/en-us/players/31039-b.harris",
+     "official": true,
+     "checkedAt": "2026-12-18T23:11:02+09:00",
+     "claims": [
+      "출생지 노팅엄, 1.93m, 오른손(백핸드 미기재)",
+      "현재 단식 166위, 최고 101위, 타이틀 0",
+      "그랜드슬램 단식: 2024 W 1R, 2025 W 2R·US 1R, 2026 W 1R, 호주오픈·롤랑가로스 본선 없음",
+      "복식 최고 265위"
+     ]
+    },
+    {
+     "id": "lta-franqueses-2023",
+     "url": "https://www.lta.org.uk/news/2023/march/liam-broady-billy-harris-finish-runners-up-in-atp-challenger-finals/",
+     "official": true,
+     "checkedAt": "2026-12-18T23:11:02+09:00",
+     "claims": [
+      "2023 레스 프랑케세스 델 바예스는 ATP 챌린저 대회이며 해리스의 첫 챌린저 결승(그르니에에게 6-3 1-6 6-7(3) 패)"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  }
+ ]
+}

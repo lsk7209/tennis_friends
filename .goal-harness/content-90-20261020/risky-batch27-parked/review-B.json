@@ -1,0 +1,713 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-18T23:10:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/botic-van-de-zandschulp, /players/camilo-ugo-carabelli, /players/christopher-eubanks, /players/coleman-wong, /players/dino-prizmic (branch content/risky-batch-27, src/data/players/male.ts + src/lib/player-search-seo.ts; no static folders, hexagonStats removed)",
+ "sourceAccess": "WebFetch로 직접 열람: ATP 바이오(van de Zandschulp v812, Ugo Carabelli u182, Coleman Wong w0bh, Prizmic p0hw), ATP 기사(eubanks-retirement-november-2025, eubanks-wimbledon-2023-longform-feature, five-things-to-know-about-botic-van-de-zandschulp-us-open-2026, coleman-wong-miami-2025-feature), 롤랑가로스 선수 프로필 5개와 경기 페이지 2026 SM051·SM054, 호주오픈 선수 프로필 4개(Wong 제외), 윔블던 대진표 PDF 2022·2023·2025·2026, US오픈 대진표 PDF 2023·2024·2025·2026. 열지 못함: US오픈 2022 대진표 PDF(사이트 오류), Wong 호주오픈 프로필(시간 부족), 넥스트젠 기사·RG 2023 주니어 결승 기사 본문(미열람). 비공식 교차 확인: tennis-x(유뱅크스 메이저 기록), RTHK 검색 결과 제목(웡-루블료프).",
+ "items": [
+  {
+   "route": "/players/christopher-eubanks",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 94,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "2025년 11월 17일 ATP 기사로 은퇴 발표와 '완전한 끝인지는 확실치 않다'는 본인 단서를 함께 정확히 전하고, 상태 박스도 '은퇴 (2025년 11월 발표)'로 맞췄습니다.",
+    "2023 윔블던 2~4회전 상대(노리·오코넬·치치파스)와 8강 메드베데프 패배가 공식 대진표와 일치합니다.",
+    "백핸드 '원핸드' 표기를 2023-07-12 ATP 장문 기사의 아버지 인용('나중에 백핸드에서 한 손을 뗐다')으로 근거를 밝혀 설명했고, 기사 원문이 이를 뒷받침합니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory 표 US오픈 행",
+     "reason": "US오픈 최고 성적 2회전 자체는 맞지만 연도가 2023만 적혀 있습니다. 2022년 US오픈에서도 2회전에 오른 것으로 보이며(비공식 기록 집계 확인), 표의 연도 목록이 불완전합니다.",
+     "fix": "usopen.org 2022 결과로 확인한 뒤 '2회전 (2022, 2023)'으로 연도를 보완하세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "growthStory 표 US오픈 행",
+     "reason": "2023 US오픈 2회전 봉지전 패배 근거가 판독이 모호한 대진표 PDF 하나뿐이고, 점수 줄도 어긋나게 읽힙니다.",
+     "fix": "usopen.org 경기 결과 페이지나 ATP 기사처럼 라운드와 상대가 분명한 공식 자료를 함께 붙이세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "playStyle",
+     "reason": "관전 팁이 선수와 직접 관련이 약한 일반론입니다.",
+     "fix": "잔디 성과·서브 게임 지표 등 공식 기록에서 확인되는 그의 특징과 연결된 팁으로 바꾸세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "2024~2025 시즌 흐름(순위 하락, 출전 축소)이 거의 없어 은퇴에 이르는 과정이 비어 있습니다.",
+     "fix": "공식 자료로 확인되는 2024~2025 주요 결과 1~2줄을 추가하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable",
+     "reason": "'프로필 칸의 원핸드 표기는 이 설명을 따른 것입니다'는 편집 과정 설명에 가까운 문장입니다.",
+     "fix": "'아버지 인터뷰에 따르면 그는 한 손 백핸드를 칩니다'처럼 독자용 문장으로 바꾸세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "recentForm",
+     "reason": "'지금도 뛰나요'에 대해 은퇴 발표 이후 실제 출전 여부(2025년 11월 이후)는 확인하지 않았습니다.",
+     "fix": "은퇴 발표 이후 공식 출전 기록이 없다는 점을 확인해 한 줄로 밝히세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "atp-retire",
+     "url": "https://www.atptour.com/en/news/eubanks-retirement-november-2025",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2025-11-17 인스타그램 은퇴 발표, 'Is this absolutely the end?! Tough to say for certain'",
+      "2015 애틀랜타 데뷔, 2017 첫 승, 2023 마이애미 8강, 마요르카 유일한 타이틀, 윔블던 8강, 최고 29위, ACC 올해의 선수 2회 언급"
+     ]
+    },
+    {
+     "id": "atp-2023-feature",
+     "url": "https://www.atptour.com/en/news/eubanks-wimbledon-2023-longform-feature",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2023-07-12 기사, 아버지 인용: 양손으로 배웠고 나중에 백핸드에서 한 손을 뗌(원핸드 백핸드 뒷받침)"
+     ]
+    },
+    {
+     "id": "rg-profile",
+     "url": "https://www.rolandgarros.com/en-us/players/31798-c.eubanks",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "애틀랜타 출생, 2.0m, 오른손, 최고 29위, RG 2023·2024 1회전"
+     ]
+    },
+    {
+     "id": "ao-profile",
+     "url": "https://ausopen.com/players/united-states-america/christopher-eubanks",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "201cm, 오른손, AO 최고 2회전(2023, 2024), 4회 출전"
+     ]
+    },
+    {
+     "id": "wimb-2023",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2023_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2023 윔블던 몬테이루·노리·오코넬·치치파스 승, 8강 메드베데프 패"
+     ]
+    },
+    {
+     "id": "uso-2023",
+     "url": "https://www.usopen.org/en_US/scores/draws/2023_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2023 US오픈 2회전 봉지에게 패(대진 위치 판독)"
+     ]
+    },
+    {
+     "id": "uso-2024",
+     "url": "https://www.usopen.org/en_US/scores/draws/2024_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2024 US오픈 1회전 패(최고 성적 아님 확인)"
+     ]
+    },
+    {
+     "id": "wimb-2025",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2025_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2025 윔블던 1회전 예스퍼 더 용에게 패"
+     ]
+    },
+    {
+     "id": "tennisx",
+     "url": "https://www.tennis-x.com/grand-slam-record/christopher-eubanks.php",
+     "official": false,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "US오픈 2022·2023 2회전, 다른 해 1회전(교차 확인용 비공식)"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/botic-van-de-zandschulp",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 94,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "메이저 최고 성적 4개(AO 3회전 2022·2026, RG 3회전 2022, 윔블던 4회전 2022 나달 패, US오픈 8강 2021·2026)가 공식 프로필·대진표와 모두 일치합니다.",
+    "2026 US오픈 8강 즈베레프 패배, 4회전 제아전 5시간 13분 매치포인트 세이브가 공식 대진표·ATP 기사와 맞습니다.",
+    "ATP 기사 안의 모순된 순위 문단을 쓰지 않고 순위에 기준일을 붙여 신중하게 처리했습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "faq '메이저 최고 성적'",
+     "reason": "'2026년에는 본선 직행으로 8강'이라는 출전 경로는 열람한 공식 자료 어디에도 적혀 있지 않습니다.",
+     "fix": "2026 US오픈 엔트리 자료로 확인하거나 '본선 직행' 표현을 빼세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "recentForm·표 윔블던/US오픈",
+     "reason": "윔블던·US오픈 결과가 판독이 까다로운 대진표 PDF에만 기대고 있습니다(2022 윔블던 PDF는 1·2회전 판독 불가).",
+     "fix": "대회 공식 경기 결과 페이지를 보조 근거로 추가하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "playStyle",
+     "reason": "관전 팁이 일반론이고 선수 특성과의 연결이 약합니다.",
+     "fix": "장기전 기록(5시간 13분 경기)과 직접 연결되는 관전 포인트로 다듬으세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "whyNotable",
+     "reason": "2022 뮌헨 결승 상대(루네)를 적지 않고 2024 US오픈 3회전 메드베데프 패 등 흐름이 빠져 있습니다.",
+     "fix": "2022 뮌헨 결승 상대와 2024 US오픈 이후 결과를 한 줄씩 보강하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "faq '이름은 어떻게 읽나요?'",
+     "reason": "'반 데 잔드스휠프' 등 표기 언급은 좋지만 페이지 내 표기 원칙 설명이 없습니다.",
+     "fix": "대표 표기를 왜 '반 더 잔츠슐프'로 했는지 한 문장 덧붙이세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "oneLineSummary",
+     "reason": "2024 알카라스 승리·데이비스컵 나달 승리 같은 핵심 장면이 요약에 빠져 독자 질문 일부만 답합니다.",
+     "fix": "요약 또는 첫 문단에 두 승리를 짧게 넣으세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "atp-bio",
+     "url": "https://www.atptour.com/en/players/botic-van%20de%20zandschulp/v812/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2021 메이저 예선 11승 1패, 오픈 시대 예선 통과자 세 번째 US오픈 8강, 2004년 이후 네덜란드 남자 첫 메이저 8강",
+      "2022·2023 뮌헨 결승(루드 7위·프리츠 10위 승), 2023 결승 루네 패, 2022년 8월 최고 22위",
+      "2024 US오픈 2회전 3위 알카라스 승(커리어 최대), 데이비스컵 나달 승, 네덜란드 첫 결승; 타이틀 언급 없음"
+     ]
+    },
+    {
+     "id": "atp-uso26",
+     "url": "https://www.atptour.com/en/news/five-things-to-know-about-botic-van-de-zandschulp-us-open-2026",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2026-09-08 기사, 두 번째 메이저 8강, 제아전 매치포인트 세이브 5시간 13분, 2021 메드베데프 패"
+     ]
+    },
+    {
+     "id": "uso-2026",
+     "url": "https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2026 US오픈 8강 즈베레프에게 패"
+     ]
+    },
+    {
+     "id": "wimb-2022",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2022_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2022 윔블던 3회전 가스케 승, 4회전 나달 패"
+     ]
+    },
+    {
+     "id": "wimb-2026",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2026 윔블던 2회전 사피울린 패"
+     ]
+    },
+    {
+     "id": "rg-profile",
+     "url": "https://www.rolandgarros.com/en-us/players/30238-b.van%20de%20zandschulp",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "바게닝겐, 1.9m, 오른손, 최고 22위, 현재 40위, RG 최고 3회전(2022)"
+     ]
+    },
+    {
+     "id": "ao-profile",
+     "url": "https://ausopen.com/players/netherlands/botic-van-de-zandschulp",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "191cm, 오른손, 2026-10-21 38위, AO 최고 3회전(2022, 2026)"
+     ]
+    },
+    {
+     "id": "uso-2024",
+     "url": "https://www.usopen.org/en_US/scores/draws/2024_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2024 US오픈 3회전 메드베데프 패(최고 성적 아님)"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/camilo-ugo-carabelli",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 8,
+    "accessibility": 5
+   },
+   "total": 91,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "커리어 최고 43위(2025년 8월), 100위·50위 진입 시점, 2024 챌린저 49승 16패와 3개 타이틀이 ATP 바이오와 정확히 일치합니다.",
+    "2022 롤랑가로스 예선 무실세트 통과와 카라체프전 5세트 타이브레이크 승리를 바이오 그대로 옮겼고, 리우 대회 연도는 출처에 없다고 솔직히 밝혔습니다.",
+    "2026 롤랑가로스 2회전 루블료프전, 2025 윔블던 1회전 등 메이저 결과가 공식 자료와 맞습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory 표 US오픈 행",
+     "reason": "2022 US오픈 본선 출전·결과를 확인하지 못한 채(작성자도 인정) US오픈 최고 성적을 '1회전 (2024, 2025, 2026)'으로 적었습니다. 2022년에 2회전 이상이었다면 표가 틀립니다.",
+     "fix": "usopen.org 2022 결과로 출전 여부를 확인하고 표를 확정하세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "표 US오픈 행 근거",
+     "reason": "근거 칸이 '2024 US오픈 대진표 등'으로 뭉뚱그려져 2025·2026 근거가 링크되지 않았습니다.",
+     "fix": "2025·2026 대진표 링크를 각각 붙이세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "playStyle",
+     "reason": "경기 방식 정보가 사실상 없고 '경기 수가 많다'는 관찰과 일반적인 회복 조언뿐입니다.",
+     "fix": "공식 기록에서 확인되는 표면별 성적(클레이 4강 2회 등)을 근거와 함께 정리하세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "recentForm·growthStory",
+     "reason": "바스타드·우마그 4강의 상대·연도 맥락, 2026 시즌 투어 성적이 빠져 있습니다.",
+     "fix": "2025~2026 투어 주요 결과를 공식 자료로 2~3줄 보강하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "playStyle",
+     "reason": "'동호인에게 주는 시사점(편집부 정리)'이 본문과 동떨어진 일반 조언입니다.",
+     "fix": "선수 기록과 이어지는 문장으로 바꾸거나 삭제하세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 2,
+     "location": "프로필 상단 태그(getSmartTags)",
+     "reason": "본문의 '챌린저 우승' 단어 때문에 'Title Winner' 태그가 붙지만 ATP 투어 우승은 없습니다(ATP 바이오에 타이틀 없음). 독자가 투어 우승자로 오해할 수 있습니다.",
+     "fix": "whyNotable·longBio의 '우승'을 '챌린저 타이틀'처럼 태그를 유발하지 않는 표현으로 바꾸거나 태그 로직을 투어 타이틀 기준으로 고치세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "atp-bio",
+     "url": "https://www.atptour.com/en/players/camilo-ugo-carabelli/u182/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2022년 1월 200위·8월 100위, 2025년 7월 50위(바스타드·우마그 4강), 최고 43위 2025년 8월",
+      "리우 럭키 루저 첫 8강·4강(연도 없음), 2022 RG 예선 무실세트·카라체프 5세트 타이브레이크 승",
+      "2024 챌린저 49승 16패 최다승, 피라시카바·산타크루스·비야마리아, 주니어 70위·단식 2·복식 4"
+     ]
+    },
+    {
+     "id": "rg-profile",
+     "url": "https://www.rolandgarros.com/en-us/players/38437-c.ugo%20carabelli",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "부에노스아이레스, 1.85m, 오른손, 최고 43위, RG 2022·2026 2회전, 2025 1회전"
+     ]
+    },
+    {
+     "id": "rg-2026-sm051",
+     "url": "https://www.rolandgarros.com/fr-fr/matches/2026/SM051",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2026 RG 2회전 루블료프전"
+     ]
+    },
+    {
+     "id": "ao-profile",
+     "url": "https://ausopen.com/players/argentina/camilo-ugo-carabelli",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "185cm, 2026-12-09 65위, 최고 43위, AO 최고 1회전(2025, 2026)"
+     ]
+    },
+    {
+     "id": "wimb-2025",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2025_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2025 윔블던 1회전 히론 패"
+     ]
+    },
+    {
+     "id": "wimb-2026",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2026 윔블던 1회전 메리다 패"
+     ]
+    },
+    {
+     "id": "uso-2024",
+     "url": "https://www.usopen.org/en_US/scores/draws/2024_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2024 US오픈 1회전 프리츠 패"
+     ]
+    },
+    {
+     "id": "uso-2025",
+     "url": "https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2025 US오픈 1회전 탈락"
+     ]
+    },
+    {
+     "id": "uso-2026",
+     "url": "https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2026 US오픈 1회전 스트루프 패"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/coleman-wong",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 25,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 8,
+    "accessibility": 5
+   },
+   "total": 92,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "오픈 시대 홍콩 남자 첫 메이저 본선(2025 US오픈 예선 통과)과 3회전 진출, 마이애미 14위 셸턴전 첫 톱20 승리가 ATP 바이오와 정확히 일치합니다.",
+    "커리어 최고 순위가 롤랑가로스 프로필(84위)과 ATP 바이오 8월 업데이트(92위)로 다른 점을 숨기지 않고 출처·날짜와 함께 밝혔습니다.",
+    "나달 아카데미 훈련 거점 서술이 2025-03-22 ATP 기사와 맞습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "표 US오픈 행",
+     "reason": "2025 US오픈 3회전 상대 루블료프가 공식 대진표 PDF에서 모호하게 판독됩니다(자동 판독은 오제알리아심으로 읽기도 함). 비공식 보도로는 루블료프가 맞습니다.",
+     "fix": "usopen.org 경기 결과 페이지 등 상대가 분명한 공식 자료를 근거로 추가하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "playStyle",
+     "reason": "경기 방식 정보가 없고 관전 팁이 일반론입니다.",
+     "fix": "공식 기사에서 확인되는 그의 특징(예: 나달 아카데미 훈련, 장신 1.9m)을 경기 관전 포인트와 연결하세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "표·recentForm",
+     "reason": "2026 US오픈 1회전(폴 패), 호주오픈·윔블던 본선 기록 없음이 표에 드러나지 않아 메이저 이력 전체 그림이 부족합니다.",
+     "fix": "표 아래에 '호주오픈·윔블던은 본선 기록 없음(예선만)'과 2026 US오픈 결과를 한 줄 추가하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "growthStory",
+     "reason": "'주장(九江)'처럼 한자 병기가 낯설고 지명 표기 설명이 없습니다.",
+     "fix": "'주장(Jiujiang, 중국)'처럼 영문·국가를 병기하세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 2,
+     "location": "프로필 상단 태그(getSmartTags)",
+     "reason": "'첫 챌린저 우승' 문구 때문에 'Title Winner' 태그가 붙지만 ATP 투어 우승은 없습니다.",
+     "fix": "'우승' 대신 '챌린저 타이틀' 표현을 쓰거나 태그 로직을 투어 타이틀 기준으로 고치세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "atp-bio",
+     "url": "https://www.atptour.com/en/players/coleman-wong/w0bh/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "주니어 11위, 2021 US오픈·2022 호주오픈 주니어 복식 우승",
+      "2023 500위·2024 200위·2026년 8월 92위로 100위 진입, 홍콩대 온라인 수업",
+      "2025 US오픈 예선 통과·오픈 시대 홍콩 남자 첫 본선·3회전, 마이애미 14위 셸턴 승",
+      "로스카보스 4강, 홍콩·델레이비치 8강, 주장 첫 챌린저 우승, 챌린저 77승 60패(결승 1승 5패)"
+     ]
+    },
+    {
+     "id": "rg-profile",
+     "url": "https://www.rolandgarros.com/en-us/players/45200-c.wong",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "홍콩 출생, 1.9m, 오른손, 최고 84위, 현재 85위, RG 2026 1회전"
+     ]
+    },
+    {
+     "id": "atp-miami",
+     "url": "https://www.atptour.com/en/news/coleman-wong-miami-2025-feature",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2025-03-22 기사, 나달 아카데미 거점 훈련"
+     ]
+    },
+    {
+     "id": "uso-2025",
+     "url": "https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2025 US오픈 3회전 탈락(상대 판독 모호)"
+     ]
+    },
+    {
+     "id": "uso-2026",
+     "url": "https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2026 US오픈 1회전 폴 패"
+     ]
+    },
+    {
+     "id": "wimb-2026",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2026 윔블던 본선 명단에 없음"
+     ]
+    },
+    {
+     "id": "rthk",
+     "url": "https://news.rthk.hk/rthk/en/component/k2/1820552-20250831.htm",
+     "official": false,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2025 US오픈 3회전 루블료프에게 패(검색 결과 제목, 비공식 교차 확인)"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/dino-prizmic",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 13,
+    "language": 9,
+    "intent": 8,
+    "accessibility": 5
+   },
+   "total": 91,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "메이저 본선 최고 성적(AO 1회전 2024·2026, RG 2026 2회전 폰세카 패, 윔블던 2026 2회전 오제알리아심 패, US오픈 2026 2회전 폴 패)이 공식 프로필·경기 기록·대진표와 모두 일치합니다.",
+    "2023 롤랑가로스 주니어 우승과 '2005 칠리치 이후 크로아티아 첫 우승', 커리어 최고 70위(2026년 6월)가 ATP 바이오와 맞습니다.",
+    "키 표기 차이(RG 1.87m, AO 188cm)를 둘 다 밝혀 투명합니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "longBio·whyNotable·faq 조코비치전",
+     "reason": "ATP 바이오는 '4위 조코비치를 꺾고 로마 4회전'이라고만 적어 이 승리가 2026년 로마에서 나왔다는 연도·대회 연결이 바이오 문장으로는 분명하지 않습니다(작성자도 대회를 특정하지 않았다고 했지만 longBio는 '2026년 ... 로마'로 묶었습니다).",
+     "fix": "2026 로마 대진표나 ATP 기사로 연도·대회를 확인하거나 문장을 바이오 표현대로 풀어 쓰세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "growthStory 넥스트젠·whyNotable 주니어 우승",
+     "reason": "넥스트젠 파이널스 출전 자격과 주니어 우승 기사는 기사 제목만 보고 인용했습니다.",
+     "fix": "기사 본문을 열어 확인한 내용으로 근거를 보강하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "playStyle",
+     "reason": "경기 방식 정보가 없고 '젊은 선수의 경기' 관전 팁이 일반론입니다.",
+     "fix": "공식 기록에서 확인되는 특징(마스터스 상위 랭커 승리 등)과 연결된 관전 포인트로 바꾸세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 2,
+     "location": "recentForm",
+     "reason": "2026 로마 4회전 이후 흐름과 2025 넥스트젠 파이널스 성적이 빠져 있습니다.",
+     "fix": "공식 자료로 확인되는 2025 넥스트젠 결과와 2026 하반기 주요 결과를 보강하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "이름 표기",
+     "reason": "원어 Prižmić 발음상 '프리즈미치'와 '프리지미치' 등 표기 근거 설명이 없습니다.",
+     "fix": "대표 표기 원칙을 FAQ나 본문에 한 문장 적으세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 2,
+     "location": "프로필 상단 태그(getSmartTags)",
+     "reason": "'주니어 단식에서 우승' 문구 때문에 'Title Winner' 태그가 붙지만 ATP 투어 우승은 없습니다.",
+     "fix": "'우승'을 '주니어 타이틀' 등으로 바꾸거나 태그 로직을 투어 타이틀 기준으로 고치세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "atp-bio",
+     "url": "https://www.atptour.com/en/players/dino-prizmic/p0hw/bio",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "주니어 8위, 2023 RG 주니어 우승·2005 칠리치 이후 크로아티아 첫 우승",
+      "2023년 8월 200위, 2026년 4월 100위, 2026년 6월 최고 70위, 4위 조코비치 승(커리어 최대)·로마 4회전",
+      "2025 마드리드 베레티니·6위 셸턴 승 3회전, 2022 우마그 WC 데뷔, 2024 AO 예선 통과 1회전 조코비치 패",
+      "챌린저 69승 40패(결승 3승 4패), 2025년 5~8월 5연속 결승, 자그레브·브라티슬라바 우승"
+     ]
+    },
+    {
+     "id": "rg-profile",
+     "url": "https://www.rolandgarros.com/en-us/players/47952-d.prizmic",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "스플리트, 1.87m, 오른손, 최고 70위, 현재 88위, RG 2026 2회전 유일 출전"
+     ]
+    },
+    {
+     "id": "rg-2026-sm054",
+     "url": "https://www.rolandgarros.com/en-us/matches/2026/SM054",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2026 RG 2회전 폰세카에게 패"
+     ]
+    },
+    {
+     "id": "ao-profile",
+     "url": "https://ausopen.com/players/croatia/dino-prizmic",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "188cm, 2026-12-09 88위, 최고 70위, AO 최고 1회전(2024, 2026)"
+     ]
+    },
+    {
+     "id": "wimb-2026",
+     "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2026 윔블던 2회전 오제알리아심 패"
+     ]
+    },
+    {
+     "id": "uso-2026",
+     "url": "https://www.usopen.org/en_US/scores/draws/2026_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2026 US오픈 2회전 폴 패"
+     ]
+    },
+    {
+     "id": "uso-2025",
+     "url": "https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf",
+     "official": true,
+     "checkedAt": "2026-12-18T23:10:00+09:00",
+     "claims": [
+      "2025 US오픈 1회전 탈락"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  }
+ ]
+}

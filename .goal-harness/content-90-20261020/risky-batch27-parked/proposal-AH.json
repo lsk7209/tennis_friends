@@ -1,0 +1,89 @@
+{
+  "author": "Risky batch 27 integrator fix (executor)",
+  "createdAt": "2026-12-18T23:10:00+09:00",
+  "items": [
+    {
+      "route": "/players/billy-harris",
+      "readerQuestion": "빌리 해리스는 어떤 경력을 거쳐 투어에 올라왔고, 공식 기록으로 확인되는 성적은 무엇인가?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "billy-harris",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "영국 선수로, 2024년 이스트본에서 첫 ATP 투어 4강에 올랐고 같은 해 9월 단식 최고 101위를 기록했습니다.",
+            "whyNotable": "<p>빌리 해리스(Billy Harris)는 영국 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/31039-b.harris\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>에 따르면 출생지는 노팅엄, 키 1.93m, 오른손잡이입니다. 백핸드 형태는 페이지에 나오지 않습니다.</p><p><a href=\"https://www.atptour.com/en/news/harris-united-cup-2025-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사(2024년 12월 29일)</a>에 따르면 그는 침대와 줄 매는 기계를 실은 밴으로 약 3년 반 동안 유럽을 돌며 주차장이나 길가에서 자면서 대회에 나갔습니다. 같은 기사에 따르면 2024년 시즌 전까지 그의 최고 순위는 199위였고, 그해 9월 최고 101위까지 올랐습니다.</p>",
+            "playStyle": "<p>공식 자료가 해리스의 경기 방식을 따로 평가하지 않아, 이 페이지는 서비스 속도나 능력치 점수를 싣지 않았습니다. 다만 <a href=\"https://www.atptour.com/en/players/billy-harris/hd68/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에 적힌 투어 레벨 주요 성과(퀸즈 8강, 이스트본 4강)는 모두 2024년 잔디 코트 대회에서 나왔습니다.</p><h3>관전 메모표 (편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"관전 메모표\" tabindex=\"0\"><table><caption>경기를 볼 때 직접 채우는 메모표(편집부 제안, 선수 분석 결과가 아님)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">첫 서비스 포인트</th><td>첫 서비스가 들어간 포인트의 득실</td></tr><tr><th scope=\"row\">세컨드 서비스 포인트</th><td>세컨드 서비스 포인트의 득실</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>만든 횟수와 살린 횟수</td></tr></tbody></table></div><p>위 표는 관전용 편집부 제안이며, 이 선수의 기술을 분석한 결과가 아닙니다.</p>",
+            "growthStory": "<p><a href=\"https://www.atptour.com/en/players/billy-harris/hd68/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2025년 8월 23일 갱신)의 주요 기록입니다.</p><ul><li>2021년 12월 톱500, 2023년 12월 톱200 진입</li><li>ITF 월드 테니스 투어 결승 5승 6패, 가장 최근 ITF 우승은 2022년 M25 노팅엄</li><li>2023년: 소피아에서 투어 데뷔, 1회전에서 휘슬러(Huesler)를 꺾고 투어 첫 승. 레스 프랑케세스 델 바예스 챌린저에서 예선 통과 후 결승 진출</li><li>2024년: 퀸즈 클럽에 와일드카드로 나가 1회전에서 세계 32위 에체베리(Etcheverry)를 꺾고(바이오는 커리어 최대 승리라고 적음) 첫 ATP 8강, 다음 주 이스트본에서 첫 ATP 4강, 9월 최고 101위</li></ul><p>2024년 12월 기사 시점에 그는 유나이티드컵 영국 대표팀의 남자 단식 1번 선수였습니다(<a href=\"https://www.atptour.com/en/news/harris-united-cup-2025-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"해리스 그랜드슬램 단식 본선 최고 성적\" tabindex=\"0\"><table><caption>빌리 해리스 그랜드슬램 단식 본선 최고 성적(롤랑가로스 공식 선수 페이지 기록표 기준)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 본선 최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2025년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>2025년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/31039-b.harris\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 연도별 그랜드슬램 단식 기록(2024~2026년). 이 표에는 호주오픈과 롤랑가로스 단식 본선 기록이 없습니다.</p>",
+            "fanAppeal": "<p>밴에서 생활하며 하위 투어를 돈 끝에 20대 후반에 톱100 문턱까지 올라온 경력이 이 선수의 가장 큰 이야깃거리입니다(<a href=\"https://www.atptour.com/en/news/harris-united-cup-2025-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>는 기사 시점 나이를 29세로 적음).</p>",
+            "recentForm": "<p><a href=\"https://www.rolandgarros.com/en-us/players/31039-b.harris\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>(2026년 12월 18일 확인)의 그랜드슬램 단식 기록은 2024년 윔블던 1회전, 2025년 윔블던 2회전·US오픈 1회전, 2026년 윔블던 1회전이고, 같은 페이지에 현재 단식 순위 166위(날짜 표기 없음)와 최고 101위가 나옵니다. 은퇴 발표는 공식 자료에서 찾지 못했습니다.</p>",
+            "faq": [
+              {
+                "question": "빌리 해리스의 최고 순위는?",
+                "answer": "ATP 공식 바이오에 따르면 2024년 9월의 101위입니다. 롤랑가로스 공식 선수 페이지도 최고 순위를 101위로 적고 있습니다."
+              },
+              {
+                "question": "밴에서 살았다는 이야기는 사실인가요?",
+                "answer": "ATP 기사(2024년 12월 29일)에 따르면 침대와 줄 매는 기계를 실은 밴으로 약 3년 반 동안 유럽을 돌며 대회에 나갔습니다."
+              },
+              {
+                "question": "ATP 투어 최고 성적은?",
+                "answer": "ATP 공식 바이오 기준 2024년 이스트본 4강입니다. 그 전 주 퀸즈 클럽에서는 첫 ATP 8강에 올랐습니다."
+              },
+              {
+                "question": "그랜드슬램 최고 성적은?",
+                "answer": "롤랑가로스 공식 선수 페이지 기준 2025년 윔블던 2회전입니다."
+              }
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/billy-harris/hd68/bio",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "최고 101위(2024년 9월)",
+            "2021년 12월 톱500, 2023년 12월 톱200",
+            "ITF 결승 5승 6패, 최근 ITF 우승 2022 M25 노팅엄",
+            "2023 소피아 투어 데뷔·휘슬러 격파 첫 승, 레스 프랑케세스 델 바예스 예선 통과 4강·결승",
+            "2024 퀸즈 와일드카드, 32위 에체베리 격파(최대 승리), 첫 ATP 8강; 다음 주 이스트본 첫 ATP 4강"
+          ],
+          "limitations": "2025년 8월 23일 갱신본이라 그 이후 기록 없음. 출생 정보·키·손·그랜드슬램 기록 없음. 레스 프랑케세스 델 바예스 대회 등급은 바이오에 명시되지 않음."
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/31039-b.harris",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "출생지 노팅엄, 키 1.93m, 오른손잡이",
+            "최고 101위, 현재 166위(날짜 없음)",
+            "그랜드슬램 단식 기록 2024 W 1R, 2025 W 2R·US 1R, 2026 W 1R",
+            "롤랑가로스 출전 0회"
+          ],
+          "limitations": "현재 순위 날짜 없음. 백핸드 미기재. 표의 열 순서는 헤더로 추정."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/harris-united-cup-2025-feature",
+          "checkedAt": "2026-12-18",
+          "claims": [
+            "약 3년 반 동안 침대와 줄 매는 기계를 실은 밴으로 유럽을 돌며 주차장·길가에서 잠",
+            "2024년 199위로 시작해 9월 최고 101위",
+            "기사 시점 29세",
+            "유나이티드컵 영국 남자 단식 1번 선수"
+          ],
+          "limitations": "출신지, 유나이티드컵 결과는 기사에 없음."
+        }
+      ],
+      "removedClaims": [
+        "SEO의 '강철 서브', '193cm 장신에서 뿜어 나오는 강력한 서브', '지치지 않는 코트 커버리지', '캠핑 밴'·'인간 승리' 과장 표현",
+        "'늦은 성장세', '실전형 운영' 등 근거 없는 스타일 평가",
+        "hexagonStats 능력치 점수 전체",
+        "날짜·상대 없는 '2024 투어 본선 돌파 경기' signatureMatch"
+      ],
+      "notes": "male.ts의 billy-harris 항목이 렌더링됨. backhand 'Two-handed'는 공식 자료로 확인 못 해 바꾸지 않음. ATP 바이오가 2025년 8월 갱신본이라 2025년 9월 이후 투어 기록은 롤랑가로스 페이지의 그랜드슬램 기록만 반영. 레스 프랑케세스 델 바예스 결승은 대회 등급을 본문에 적지 않음(바이오가 등급을 명시하지 않음). 통합자 수정(1차 검수 지적): 199위 문장을 시즌 전 최고 순위로 고침, 레스 프랑케세스 델 바예스 결승을 챌린저로 명시."
+    }
+  ]
+}
