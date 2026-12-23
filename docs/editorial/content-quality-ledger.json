@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:50:18.126Z",
+  "updatedAt": "2026-12-23T13:16:33.845Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -81578,9 +81578,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 42 ATP author N (executor)",
+      "readerQuestion": "다비도비치 포키나는 어떤 큰 대회 결승에 올랐고, 타이틀과 그랜드슬램 최고 성적은 어떻게 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "81c2fb9634207f9e901dc28c247991f068049d6359579402b42cd22ef2a94023",
@@ -81591,18 +81591,84 @@
         "searchSeoHash": "c0890d7decd2a9e3e4eb83be2efafa4b99b652eb9cbc4f69120cded0e3507be3"
       },
       "after": {
-        "contentHash": "7af22bf78f59eadd4c10e7e0e7e369e8c2a715117d913b55d4faf166cc10e28d",
-        "scores": {},
-        "score": null,
+        "contentHash": "7c5bc23b9cb0b0f0d59592a03d60146e0712af487e040ab0f1e6f7984fe06a24",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/39036-a.davidovich%20fokina",
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "말라가, 1.80m, 오른손",
+            "최고 단식 13·복식 196, 현재 16위",
+            "단식 3·복식 1 타이틀",
+            "그랜드슬램 단식·복식 연도별 표",
+            "소개글 'versatile style'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/alejandro-davidovich-fokina/dh50/bio",
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2017 윔블던 주니어 우승",
+            "라 칼라 델 모랄·11살부터 아기레 코치",
+            "2021 RG 첫 8강, 2022 몬테카를로 첫 결승",
+            "2025 7월 톱20, 결승 4회(델레이비치·워싱턴·바젤), 11월 최고 14위",
+            "2026 마요르카 여섯 번째 결승에서 첫 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/tsitsipas-davidovich-fokina-monte-carlo-2022-final",
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2022-04-17(일) 치치파스 6-3, 7-6(3), 첫 투어 결승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/jodar-davidovich-fokina-shanghai-2026-final",
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2026-10-18(일) 호다르에 1-6, 7-6(5), 6-4",
+            "세 번째이자 가장 큰 타이틀",
+            "첫 다섯 결승 패·최근 세 결승 승",
+            "커리어 최고 13위",
+            "청두 우승은 허리 부상 두 달 공백 뒤 복귀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/davidovich-fokina-shanghai-2026-final-reaction",
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "한 세트·한 브레이크 열세 역전, 세 대회에서 청두·상하이 두 번 우승, 첫 마스터스 1000"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-23T22:16:04+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json",
+        "contentHash": "7c5bc23b9cb0b0f0d59592a03d60146e0712af487e040ab0f1e6f7984fe06a24"
       },
       "checks": [],
       "deployment": {
@@ -81616,7 +81682,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -81903,9 +81969,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 42 ATP author M (executor)",
+      "readerQuestion": "알렉스 드 미노는 어떤 큰 대회 결승에 올랐고, 타이틀과 그랜드슬램 최고 성적은 어떻게 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c68a0ed40043b9094dd313a041e599112e9f66e0c5e1aa9b53c41c26c44fb629",
@@ -81916,18 +81982,108 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "770b243d4bfb75b918a8d6a1bcd30673507e46b43ffb9af350bac60395b26920",
-        "scores": {},
-        "score": null,
+        "contentHash": "8f35d52c103b9b0aa164e249383d6c17cda459f2d05bebf6ec606cc8b516e8f0",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/36276-a.de-minaur",
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "출생지 시드니, 1.82m, 오른손",
+            "현재 11위, 최고 5위",
+            "단식 11·복식 1 타이틀",
+            "그랜드슬램 단식·복식 연도별 표"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/alex-de-minaur/dh58/bio",
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2026-08-26 갱신, 2026년 7월 최고 5위, 11개 타이틀",
+            "2018 신인상, 2020 신시내티 복식(카레뇨 부스타), 2020 US오픈 첫 8강",
+            "2022 데이비스컵 6-1, 2023 아카풀코·토론토, 2024 연말 9위, 4개 대회 연속 8강(2024 RG·W·USO+2025 AO)",
+            "2025 워싱턴 챔피언십 포인트 3개, 연말 7위, 56승, 파이널스 2024·2025, 레이버컵 2022·2025, 넥스트젠 준우승 2회"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/de-minaur-sinner-toronto-2023-sunday-final",
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2023-08-13(일) 시너 6-4, 6-1 승(본문)",
+            "첫 마스터스 1000 결승, 이전 8강 없음, '돌파구 주간', 로스카보스 결승 후 첫 연속 결승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/news/2020/08/30/alex-de-minaur-claims-first-atp-doubles-title",
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2020 웨스턴앤서던오픈 복식 우승, 카레뇨 부스타와, 머리·스쿱스키 상대 6-2, 7-5"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/alcaraz-de-minaur-vienna-2026-final",
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2026-11-01(일) 알카라스 6-1, 6-4 승",
+            "결승 전 실내 10전 전승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/de-minaur-beijing-2026-final-reaction",
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "베이징 결승 6-7(3), 0-1에서 사타구니(내전근) 부상 기권",
+            "로테르담이 11번째 타이틀, 스헤르토헨보스 결승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/zverev-de-minaur-shanghai-2026-qf",
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2026-10-15 상하이 8강 즈베레프 6-4, 6-4 승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-results",
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2026 파이널스 결승 알카라스-즈베레프, 복식 아리바주·올리베티(드 미노 결승 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-23T22:16:04+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json",
+        "contentHash": "8f35d52c103b9b0aa164e249383d6c17cda459f2d05bebf6ec606cc8b516e8f0"
       },
       "checks": [],
       "deployment": {
@@ -81941,7 +82097,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91099,9 +91255,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 42 ATP author N (executor)",
+      "readerQuestion": "펠릭스 오제 알리아심은 어떤 큰 대회 결승에 올랐고, 그랜드슬램 최고 성적과 커리어 최고 순위는 어떻게 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "58f268f560b7340a6a872aad83d1dc66cd92ec2ab850d8b4ac8c77733b47c5f0",
@@ -91112,18 +91268,98 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "f2287c9020b01baa0709e5fd4090754a5838267a5db7085a30ed07f42d72846f",
-        "scores": {},
-        "score": null,
+        "contentHash": "9cfc71c8f77e382ee4c9c336cbb7dcaf6c47210cc11a44a39c049480b58b2b2d",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/36701-f.auger-aliassime",
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "생년월일 2000-08-08 몬트리올, 1.93m, 오른손",
+            "최고 단식 4·복식 60, 현재 17위",
+            "단식 9·복식 1 타이틀",
+            "그랜드슬램 단식·복식 연도별 표(2026: 호주 1R, RG QF, 윔블던 QF, US 2R)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/felix-auger-aliassime/ag37/bio",
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2026년 6월 커리어 최고 4위(2026-08-26 갱신)",
+            "2021 US오픈 캐나다 남자 첫 4강",
+            "2019 리우 최연소 ATP 500 결승",
+            "2022 60승·로테르담/피렌체/안트베르펜/바젤·팀 우승",
+            "2025 애들레이드·몽펠리에·브뤼셀, ATP 파이널스 4강",
+            "포핸드·하드코트, 포인트당 5달러 기부, 피아노·캐나디언스·코나커상"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/rublev-felix-madrid-2024-sunday-final",
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2024-05-05(일) 루블료프 4-6, 7-5, 7-5 승, FAA 첫 마스터스 1000 결승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/sinner-auger-aliassime-paris-2025-final",
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2025-11-02(일) 시너 6-4, 7-6(4), FAA 두 번째 마스터스 1000 결승, 2세트 BP 5개 모두 방어"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/auger-aliassime-mannarino-montpellier-2026-final",
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2026-02-08(일) 마나리노에 6-3, 7-6(4), 9번째 타이틀, 실내 하드 8번째, 라오니치 추월"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/auger-aliassime-dabrowski-koolhof-schuurs-olympics-2024-friday",
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2024 올림픽 혼합복식 동메달(결승 아님) — 페이지 누락 확인용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/djokovic-auger-aliassime-wimbledon-2026-tuesday",
+          "checkedAt": "2026-12-23T14:00:00+09:00",
+          "claims": [
+            "2026 윔블던 8강(조코비치에게 패) — ATP 검색 결과 제목으로 확인, 본문 미열람"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-23T22:16:04+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json",
+        "contentHash": "9cfc71c8f77e382ee4c9c336cbb7dcaf6c47210cc11a44a39c049480b58b2b2d"
       },
       "checks": [],
       "deployment": {
@@ -91137,7 +91373,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91853,9 +92089,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 42 ATP author N (executor)",
+      "readerQuestion": "가엘 몽피스는 언제 은퇴했고, 어떤 큰 대회 결승과 그랜드슬램 성적을 남겼나요?",
       "differentiation": null,
       "before": {
         "contentHash": "6b4985982ff3779dedbc73e6822f3992cc9ff69336bc3e9fe185b628d5ff89da",
@@ -91866,18 +92102,120 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "8baeae50ea49f13faaac6bea4cd2065092ed4cc0ad9a9278e0d14f40e105cdba",
-        "scores": {},
-        "score": null,
+        "contentHash": "43cf58bccd020023485d1396ca39e7488f59f385374b3e938b3ec097f740e0b8",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/9525-g.monfils",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "파리, 1.93m, 오른손, 최고 단식 6·복식 155, 현재 순위 없음, 단식 13·복식 0 타이틀",
+            "그랜드슬램 단식·복식 연도별 표(2026 호주 1R, RG 1R, 윔블던 -, US 2R), 대회별 최고 성적"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/monfils-retirement-tribute-2026",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "제목 'Gael Monfils: Two decades of La Monf magic', 2026-11-03 게시",
+            "쇼·코트 기하학, 전 세계 관중 인용",
+            "2025년 10월 마지막 시즌 발표, 2005 소포트, 2008 RG 4강, RG 19회 40승, 메이저 8강 10회, 2016 최고 6위, RG·US 4강, 2025 오클랜드 38세, 2004 주니어 메이저 3연속·주니어 1위, 2016 파이널스, 마스터스 1000 결승 파리 2회·몬테카를로"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/monfils-paris-2026-farewell-ceremony",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2026-11-03(화) 고별 행사, 프로 22년, 최고 6위(2016), 13 타이틀, 그 밖의 결승 22번, 588승, 마스터스 1000 146승(프랑스 최다), 마지막 투어 경기 US오픈 2회전 티엔전, '작별 인사가 매우 어려운 순간' 인용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/monfils-us-open-2026-farewell",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2회전 티엔 6-3, 6-4, 6-3 승, 경기일 '목요일'(9월 4일 게시), US오픈 18회 34승 18패, 스위스 회사 자산관리 계약"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/amp/en_US/news/articles/2026-09-02/2026_us_open_match_preview_learner_tien_vs_gael_monfils.html",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "9월 2일(수) 게시, 2회전 목요일(9월 3일)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/amp/en_US/news/articles/2026-09-03/who_won_on_thursday_at_the_2026_us_open_results_and_highlights.html",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2026-09-03(목) 결과: 티엔이 몽피스를 꺾어 그랜드슬램 커리어 종료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolexparismasters.com/en/news/article/40-years-rolex-paris-masters-anniversary-celebration-series-decade-2006-2015-novak-djokovic",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2009 조코비치 6-2, 5-7, 7-6(3), 2010 쇠데를링 6-1, 7-6(1)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://montecarlotennismasters.com/en/live-now-nadal-leads-monfils/",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "나달 7-5, 5-7, 6-0, 흐린 일요일, 여섯 번째 세트 포인트·73분, 세 번째 브레이크 6-5, 마지막 세트 6-0"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/monfils-reaction-monte-carlo-2026-tuesday",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2026-04-07 게시: 2016년 결승 진출 후 나달에게 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/nadal-reflects-on-monte-carlo-2016-title",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "나달-몽피스 7-5, 5-7, 6-0"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-23T22:16:04+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-N-editorial-review.json",
+        "contentHash": "43cf58bccd020023485d1396ca39e7488f59f385374b3e938b3ec097f740e0b8"
       },
       "checks": [],
       "deployment": {
@@ -91891,7 +92229,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92127,9 +92465,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 42 ATP author M (executor)",
+      "readerQuestion": "그리고르 디미트로프는 어떤 큰 대회에서 우승·결승을 했고, 지금은 어떤 상태인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "194dbb421385518632f2fd930ad2d3b4b920bff85a1602feb01011a91b7ba65e",
@@ -92140,18 +92478,125 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "103cc845ec4b81c0f6f01ad28ec7cf4b9ac580c97f1633f447a0685d6f5afbd6",
-        "scores": {},
-        "score": null,
+        "contentHash": "4ceedfd3d92c88545f81c0c99ed25f8b4fbbe64aa19e9653c9d3557568233430",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/19689-g.dimitrov",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "하스코보, 1.9m, 오른손",
+            "현재 137위, 최고 3위, 단식 9·복식 0 타이틀",
+            "그랜드슬램 단식 최고: 호주 SF 2017, RG QF 2024, 윔블던 SF 2014, US SF 2019; 2026 호주 1R·RG 없음·윔블던 4R·US 1R",
+            "복식 최고: 호주 3R 2013, RG 2R 2013, 윔블던 2R 2011·2013, US 1R 2011"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/grigor-dimitrov/d875/bio",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2026-08-29 갱신, 2017년 말 최고 3위, 9개 타이틀, 주니어 1위, 불가리아 최고 순위·유일 챔피언, 연말 톱10 2017(3위)·2024(10위)",
+            "2013 마드리드 조코비치 승, 마스터스 1000 4강 12회·결승 2017 신시내티·2023 파리·2024 마이애미",
+            "2017 파이널스 5-0(1978 매켄로 이후 첫 데뷔 선수), 2019 US오픈 78위로 페더러 격파",
+            "아버지 디미타르 코치, 백핸드 다운더라인·하드·잔디·윔블던, 하스코보 명예시민 2016, 인공호흡기 2020, 어린이 재단, 감사 세 가지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/dimitrov-kyrgios-cincinnati-2017-final",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2017-08-20(일) 키리오스 6-3, 7-5, 첫 마스터스 1000, 그해 세 번째 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/dimitrov-goffin-nitto-atp-finals-2017-sunday-final-atp/",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2017-11-19(일) 고팽 7-5, 4-6, 6-3, 5-0, 그해 네 번째·통산 여덟 번째, 연말 최고 3위 예정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/djokovic-dimitrov-paris-2023-sunday-final",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2023-11-05(일) 조코비치 6-4, 6-3"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/sinner-dimitrov-miami-2024-final",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2024-03-31(일) 시너 6-3, 6-1, 세 번째 마스터스 1000 결승, 브리즈번 2024로 6년 만의 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/dimitrov-atmane-indian-wells-2026-thursday",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2026-03-05(목) 1회전 아트만 6-4, 5-7, 6-4, 2회전 1번 시드 알카라스"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/dimitrov-wimbledon-2026-feature",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2025-07-07 시너전 6-3, 7-5, 2-2 오른쪽 가슴 근육 부상 기권",
+            "10월 말 파리 복귀, 2회전 전 기권",
+            "2026 호주 시즌 1승, 인디언웰스 아트만 승→알카라스 패, 마요르카 ATP 250 8강(2026-06-28 게시)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/dimitrov-berrettini-wimbledon-2026-saturday",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2026-07-04(토) 베레티니 6-3, 6-4, 3-6, 5-7, 6-3, 4회전 진출, 와일드카드, 146위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/dimitrov-fery-wimbledon-2026-r4-monday",
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2026-07-06(월) 4회전 와일드카드 아서 페리 7-5, 3-6, 4-6, 6-4, 7-6(10-7) 승, 페리 8강"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-23T22:16:04+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json",
+        "contentHash": "4ceedfd3d92c88545f81c0c99ed25f8b4fbbe64aa19e9653c9d3557568233430"
       },
       "checks": [],
       "deployment": {
@@ -92165,7 +92610,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92624,9 +93069,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 42 ATP author M (executor)",
+      "readerQuestion": "홀게르 루네는 어떤 큰 대회 결승에 올랐고, 아킬레스건 부상 뒤 지금은 어떤 상태인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "f641fbb3acb41671d7fd71816c3d28dd4c89a8d1a7cd38d77ba89ec5b972dfd5",
@@ -92637,18 +93082,79 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "0a4007a0e2a065ff0f5eb5c9d8613d79d72cfe85980a1780e2fa8331f60a5dfc",
-        "scores": {},
-        "score": null,
+        "contentHash": "515520f2e9a0d6cb7f9e388cf5080e81d9e165ec42bb9783564bdbf8ba472787",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/43970-h.rune",
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "겐토프테, 1.87m, 오른손",
+            "현재 321위, 최고 4위",
+            "단식 5·복식 0 타이틀",
+            "그랜드슬램 단식 연도별 표, 복식 2022 US오픈 2R만"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/holger-rune/r0dg/bio",
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2025-08-19 갱신",
+            "6세 누나 따라 시작, 알카라스보다 6일 먼저 출생",
+            "2022 신인상, 1·5·11월 톱100·50·10, 1973년 이후 덴마크 최고 순위",
+            "2022 파리 19세 우승, 1990 이후 파이널스 외 대회 톱10 5승 최초, RG 8강 덴마크 최초·오픈 시대 최초 GS 8강",
+            "2022 산레모 다섯 번째 챌린저, 몬테카를로·로마 준우승, 2023 로마 조코비치 격파, 2023년 8월 최고 4위, RG(루드)·윔블던(알카라스) 8강, 톱5 8-14"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/draper-rune-indian-wells-2025-final",
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2025-03-16(일) 드레이퍼 6-2, 6-2 승, 루네 다섯 번째 타이틀 도전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/stockholm-2026-tuesday-report",
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2026-11-10(화) 베르흐스 6-3, 6-4, 406위, 5회 타이틀, 2022 스톡홀름 우승, 2025 스톡홀름 4강 아킬레스건 부상·수술·11개월 결장"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/stockholm-2026-thursday-report-qfs",
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2026-11-12(목) 프리츠와 8강 전 오른쪽 다리 부상 기권"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-23T22:16:04+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch42-M-editorial-review.json",
+        "contentHash": "515520f2e9a0d6cb7f9e388cf5080e81d9e165ec42bb9783564bdbf8ba472787"
       },
       "checks": [],
       "deployment": {
@@ -92662,7 +93168,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {

@@ -558,71 +558,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     },
     'alex-de-minaur': {
         name: '알렉스 드 미노', nameEn: 'Alex de Minaur', country: 'Australia', countryFlag: '🇦🇺', image: '/images/players/alex-de-minaur.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '스피드 데몬(Speed Demon)이라는 별명처럼 투어에서 가장 빠른 발을 가진 선수로 평가받으며, 끈질긴 수비와 카운터 펀치로 상대를 지치게 만듭니다.',
-        detailedProfile: {
-            oneLineSummary: '그랜드슬램 우승 후보들을 사냥하는 "거인 킬러", 코트 위에서 가장 빠른 사나이.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏎️ "스피드 데몬(Speed Demon)"</div>
-                    <p>알렉스 드 미노의 트레이드마크는 <strong>타의 추종을 불허하는 스피드</strong>입니다. 도저히 잡을 수 없을 것 같은 공을 기어코 쫓아가 받아넘기는 그의 플레이는 상대방에게 "벽을 상대하는 것 같다"는 절망감을 줍니다.</p>
-                </div>
-                <p>183cm, 69kg의 왜소한 체격에도 불구하고 조코비치, 나달, 알카라스 등 거물급 선수들을 차례로 격파하며 <strong>'거인 킬러(Giant Killer)'</strong>로서 명성을 떨치고 있습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"최고의 수비형 카운터 펀처"</strong></p>
-                <p>드 미노의 테니스는 '발'로 합니다. 탁월한 코트 커버리지를 바탕으로 상대의 실수를 유도하고, 기습적인 카운터 샷으로 득점합니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">😈 드 미노의 3가지 "악마적 능력"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>미친 발빠름:</strong> 농담이 아니라 정말 투어에서 제일 빠릅니다. 드롭샷 수비, 좌우 커버 모든 면에서 만점입니다.</li>
-                        <li><strong>플랫 샷:</strong> 네트를 스치듯 낮게 깔리는 플랫성 스트로크는 바운드 후에도 낮게 깔려, 키 큰 선수들이 치기 매우 까다롭습니다.</li>
-                        <li><strong>리턴 에이스:</strong> 빠른 반사 신경으로 서브를 예측하고, 리턴부터 공격적으로 밀어붙여 상대의 서브 게임을 브레이크합니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '스피드 (Speed)', score: 10, description: 'ATP 투어 공식 "가장 빠른 선수" 중 한 명.' },
-                { name: '체력 (Stamina)', score: 9.5, description: '5세트 내내 전력 질주가 가능한 무한 동력.' },
-                { name: '멘탈 (Mental)', score: 9, description: '절대 포기하지 않는 끈질긴 승부 근성.' },
-                { name: '리턴 (Return)', score: 9, description: '상대의 서브 게임을 가장 잘 깨는 선수 중 하나.' },
-                { name: '백핸드 (Backhand)', score: 8.5, description: '안정적이고 견고한 수비의 핵심.' },
-                { name: '파워 (Power)', score: 7, description: '스피드로 커버하지만 결정적인 한 방 파워는 아쉬움.' }
-            ],
-            growthStory: `
-                <p>우루과이인 아버지와 스페인인 어머니 사이에서 호주 시드니에서 태어났습니다. 어릴 적 스페인으로 이주하여 클레이와 하드 코트를 모두 경험하며 자랐습니다.</p>
-                <p>주니어 시절 왜소한 체격 때문에 "프로에서 성공하기 힘들 것"이라는 편견이 있었지만, 호주의 전설 <strong>레이튼 휴이트</strong>가 그의 재능을 알아보고 멘토를 자처하며 급성장했습니다. 휴이트의 투지와 끈기를 그대로 물려받아 '리틀 휴이트'로 불리기도 합니다.</p>
-            `,
-            signatureMatch: {
-                title: '2023 유나이티드 컵 vs 라파엘 나달',
-                date: '2023. 01. 02',
-                description: '자신의 홈 그라운드인 호주에서 "클레이의 황제" 나달을 꺾은 인생 경기. 1세트를 내주었지만 포기하지 않고 끈질기게 물고 늘어져 2-1 역전승을 거두며 전 세계에 자신의 이름을 각인시켰습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">💕 테니스계의 공식 커플</div>
-                    <p>영국의 미녀 테니스 스타 <strong>케이티 볼터(Katie Boulter)</strong>와 공개 연애 중입니다. 윔블던 등 주요 대회에서 서로의 경기를 응원하는 모습이 자주 포착되며 팬들의 부러움을 사고 있습니다.</p>
-                </div>
-                <p>경기 중에는 표정 변화 없는 '악마(Demon)' 같지만, 팬 서비스가 매우 좋고 인터뷰에서는 늘 겸손한 태도를 보여 '호감형 선수'로 통합니다.</p>
-            `,
-            recentForm: `
-                <p><strong>"Top 10의 자격 증명"</strong></p>
-                <p>2024년 들어 더욱 공격적인 테니스를 장착하며 커리어 하이(세계 랭킹 10위 진입)를 경신했습니다. 프랑스 오픈 8강, 윔블던 8강 등 메이저 대회에서도 꾸준히 성적을 내며 '반짝 스타'가 아님을 증명했습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '알렉스 드 미노의 별명 "Demon"은 무슨 뜻인가요?',
-                    answer: '그의 성 "de Minaur"의 발음이 "Demon(악마)"과 비슷해서 붙여진 별명입니다. 또한 코트 위에서 지치지 않고 상대를 끈질기게 괴롭히는 플레이 스타일과도 잘 어울려 팬들이 애칭으로 부르고 있습니다.'
-                },
-                {
-                    question: '드 미노와 케이티 볼터는 언제부터 사귀었나요?',
-                    answer: '두 선수는 2020년부터 교제를 시작한 것으로 알려져 있습니다. 드 미노가 우승 후 카메라 렌즈에 볼터의 이니셜 "KT"를 적는 등 남다른 애정을 과시하며 테니스계의 대표적인 장수 커플로 사랑받고 있습니다.'
-                },
-                {
-                    question: '드 미노는 호주 선수인가요 스페인 선수인가요?',
-                    answer: '국적은 "호주(Australia)"입니다. 하지만 스페인 마드리드에서 오랜 기간 거주하며 훈련했기 때문에 스페인어에도 능통하고 클레이 코트에도 익숙합니다. 데이비스 컵 등 국가대항전에는 항상 호주 대표로 출전하여 엄청난 애국심을 보여줍니다.'
-                }
-            ]
-        }
+        longBio: "호주 시드니 출신의 오른손잡이 선수. 2023년 토론토 마스터스 1000 결승에 올랐고, 2020년 신시내티 마스터스 1000 복식에서 우승했습니다. 그랜드슬램 단식은 네 대회 모두 8강이 최고이며, 2026년 7월 커리어 최고 단식 5위에 올랐습니다. ATP 투어 단식 타이틀은 11개입니다(2026년 12월 롤랑가로스 공식 선수 페이지 기준).",
+        detailedProfile: {"oneLineSummary":"2023년 토론토 마스터스 1000 결승에 오르고 2026년 7월 커리어 최고 단식 5위를 찍은 호주의 알렉스 드 미노, ATP 투어 단식 타이틀 11개.","whyNotable":"<p>알렉스 드 미노(Alex de Minaur)는 호주 시드니 출신의 오른손잡이 선수입니다(<a href=\"https://www.rolandgarros.com/en-us/players/36276-a.de-minaur\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>, 키 1.82m). <a href=\"https://www.atptour.com/en/players/alex-de-minaur/dh58/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 26일 갱신본)에 따르면 2026년 로테르담에서 우승하고 같은 해 7월 커리어 최고 단식 5위에 올랐으며, ATP 투어 단식 타이틀은 11개입니다. 같은 바이오는 2024년을 세계 9위, 2025년을 세계 7위로 마쳤고 2024~2025년 Nitto ATP 파이널스 단식 출전권을 땄다고 적었습니다.</p><h3>그랜드슬램·마스터스 1000·ATP 파이널스·올림픽 결승</h3><div class=\"table-wrapper\"><table><caption>알렉스 드 미노의 그랜드슬램·마스터스 1000·ATP 파이널스·올림픽 결승(단식·복식)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과·상대·스코어</th></tr></thead><tbody><tr><th scope=\"row\">2020년 8월</th><td>신시내티 마스터스 1000 복식(파트너 파블로 카레뇨 부스타)</td><td>우승, 제이미 머리(Jamie Murray)·닐 스쿱스키(Neal Skupski) 조 상대 6-2, 7-5</td></tr><tr><th scope=\"row\">2023년 8월 13일</th><td>토론토 마스터스 1000 단식</td><td>결승 진출, 야닉 시너(Jannik Sinner)에게 4-6, 1-6 패</td></tr></tbody></table></div><p>출처: 단식은 <a href=\"https://www.atptour.com/en/news/de-minaur-sinner-toronto-2023-sunday-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2023년 토론토 결승 기사</a>(이 결승이 그의 첫 마스터스 1000 결승이었다고 적음), 복식은 <a href=\"https://www.tennis.com.au/news/2020/08/30/alex-de-minaur-claims-first-atp-doubles-title\" target=\"_blank\" rel=\"noopener noreferrer\">테니스 오스트레일리아 2020년 8월 기사</a>와 ATP 공식 바이오(신시내티에서 카레뇨 부스타와 첫 ATP 투어 복식 타이틀). ATP 바이오는 이와 별도로 21세 이하 선수 대회인 Next Gen ATP 파이널스에서 두 번 준우승했다고 적었습니다.</p>","playStyle":"<p>공식 자료는 선수의 기술을 점수로 매기지 않으므로 이 페이지도 샷별 평가를 하지 않습니다. <a href=\"https://www.atptour.com/en/news/alcaraz-de-minaur-vienna-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 빈 결승 기사</a>는 그가 결승 전까지 2026년 실내 경기 10전 전승이었다고 적었습니다. 실내 하드 코트에서 강했던 해였다는 사실 정도가 공식 기록으로 확인되는 부분입니다.</p><h3>경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\"><table><caption>랠리가 긴 경기를 볼 때 쓰는 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><td>9구 이상 긴 랠리</td><td>이긴 쪽을 게임마다 표시</td></tr><tr><td>브레이크 포인트</td><td>만든 수와 살린 수 기록</td></tr><tr><td>상대 두 번째 서비스 리턴</td><td>포인트를 이긴 경우만 표시</td></tr></tbody></table></div>","growthStory":"<p><a href=\"https://www.atptour.com/en/players/alex-de-minaur/dh58/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 2018년 동료 선수 투표로 ATP 올해의 신인에 뽑혔고, 2020년 US오픈에서 첫 그랜드슬램 8강에 올랐습니다. 2022년에는 데이비스컵에서 6승 1패를 거두며 호주의 2003년 이후 첫 결승 진출을 이끌었고, 2023년 아카풀코(ATP 500)에서 우승한 뒤 토론토에서 처음으로 마스터스 1000 8강·4강·결승에 올랐습니다. 2024년에는 아카풀코 우승을 지키고 롤랑가로스·윔블던·US오픈을 포함한 그랜드슬램 4개 대회 연속 8강에 올랐습니다. 2025년에는 워싱턴에서 챔피언십 포인트 3개를 막고 우승했고, 시즌 56승으로 개인 최다승을 기록했습니다.</p><h3>투어 결승 공식 집계</h3><ul><li>ATP 투어 단식 타이틀 11개, 복식 타이틀 1개: <a href=\"https://www.rolandgarros.com/en-us/players/36276-a.de-minaur\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>(2026년 12월 23일 확인). ATP 공식 바이오(2026년 8월 26일 갱신)도 단식 타이틀 11개로 적었습니다.</li><li>이름이 확인되는 ATP 500·250 우승(일부 선택): 2023년·2024년 아카풀코, 2025년 워싱턴(ATP 바이오), 2026년 로테르담(결승 펠릭스 오제알리아심 상대 6-3, 6-2, <a href=\"https://www.atptour.com/en/news/de-minaur-auger-aliassime-rotterdam-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>).</li><li>이름이 확인되는 ATP 500·250 결승 패배(일부 선택): 2023년 로스카보스(ATP 토론토 결승 기사), 2026년 스헤르토헨보스(카밀 마이흐르자크에게 패), 2026년 베이징(노박 조코비치 상대 6-7(3), 0-1에서 사타구니 부상으로 기권, <a href=\"https://www.atptour.com/en/news/de-minaur-beijing-2026-final-reaction\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>), 2026년 빈(카를로스 알카라스에게 1-6, 4-6 패, 2026년 11월 1일, <a href=\"https://www.atptour.com/en/news/alcaraz-de-minaur-vienna-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>).</li></ul>","signatureMatch":{"title":"2023 토론토 마스터스 1000 결승 vs 야닉 시너","date":"2023년 8월 13일","description":"드 미노가 처음 오른 마스터스 1000 결승입니다. 야닉 시너(Jannik Sinner)에게 4-6, 1-6으로 졌지만, ATP 기사에 따르면 그는 이 주 전까지 마스터스 1000 8강에 오른 적이 없었고 이 대회를 '돌파구가 된 한 주'라고 표현했습니다. 직전 주 로스카보스 결승에 이어 처음으로 2주 연속 투어 결승에 오른 대회이기도 합니다.","sourceUrl":"https://www.atptour.com/en/news/de-minaur-sinner-toronto-2023-sunday-final"},"fanAppeal":"<p>호주 대표로서의 꾸준한 팀 경기 기록이 팬들의 관심을 끕니다. <a href=\"https://www.atptour.com/en/players/alex-de-minaur/dh58/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 그는 2022년 데이비스컵에서 6승 1패로 호주를 결승에 올려놓았고, 유나이티드컵에서 2023년 당시 세계 2위 라파엘 나달, 2024년 당시 세계 1위 노박 조코비치를 꺾었습니다. 같은 바이오는 그가 2022년과 2025년 레이버컵에서 팀 월드 우승에 힘을 보탰다고 적었습니다.</p>","recentForm":"<p>2026년 시즌은 2월 로테르담 우승으로 시작해 7월 커리어 최고 5위까지 올랐습니다(<a href=\"https://www.atptour.com/en/players/alex-de-minaur/dh58/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>). 10월 베이징 결승에서 사타구니 부상으로 기권했고, 이어 열린 상하이 마스터스 1000에서는 8강에서 알렉산더 즈베레프에게 졌습니다(<a href=\"https://www.atptour.com/en/news/zverev-de-minaur-shanghai-2026-qf\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 11월 1일 빈 결승에서는 카를로스 알카라스에게 졌습니다. <a href=\"https://www.rolandgarros.com/en-us/players/36276-a.de-minaur\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 2026년 그랜드슬램 단식 성적을 호주오픈 8강, 롤랑가로스 3회전, 윔블던 4회전, US오픈 2회전으로 표시하고, 2026년 12월 23일 확인 시점 단식 순위를 11위로 보여 줍니다.</p><div class=\"table-wrapper\"><table><caption>알렉스 드 미노 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 23일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>8강</td><td>2025년, 2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>8강</td><td>2024년</td></tr><tr><th scope=\"row\">윔블던</th><td>8강</td><td>2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>8강</td><td>2020년, 2024년, 2025년</td></tr></tbody></table></div><div class=\"table-wrapper\"><table><caption>알렉스 드 미노 그랜드슬램 복식 대회별 최고 성적(같은 페이지 복식 표)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>2017년, 2021년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2020년, 2021년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2019년, 2021년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2019년</td></tr></tbody></table></div>","faq":[{"question":"알렉스 드 미노의 ATP 투어 타이틀은 몇 개인가요?","answer":"2026년 12월 23일 확인한 롤랑가로스 공식 선수 페이지 기준 단식 11개, 복식 1개입니다. 복식 타이틀은 2020년 신시내티 마스터스 1000에서 파블로 카레뇨 부스타와 함께 딴 것입니다."},{"question":"마스터스 1000 단식 결승에 오른 적이 있나요?","answer":"2023년 토론토에서 처음 결승에 올라 야닉 시너에게 4-6, 1-6으로 졌습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"ATP 공식 바이오(2026년 8월 갱신) 기준 2026년 7월의 단식 5위입니다."},{"question":"그랜드슬램 최고 성적은 무엇인가요?","answer":"단식은 네 대회 모두 8강이 최고입니다. 호주오픈 2025년·2026년, 롤랑가로스 2024년, 윔블던 2024년, US오픈 2020년·2024년·2025년입니다. 복식은 롤랑가로스·윔블던·US오픈 2회전이 최고입니다."}]}
     },
     'taylor-fritz': {
         name: '테일러 프리츠', nameEn: 'Taylor Fritz', country: 'United States', countryFlag: '🇺🇸', image: '/images/players/taylor-fritz.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
@@ -732,139 +669,13 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
 },
     'holger-rune': {
         name: '홀게르 루네', nameEn: 'Holger Rune', country: 'Denmark', countryFlag: '🇩🇰', image: '/images/players/holger-rune.png', gender: 'male', plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '덴마크의 악동이자 슈퍼 루키. 폭발적인 에너지와 다재다능한 기술, 그리고 거침없는 승부욕으로 단숨에 톱 랭커로 도약했습니다.',
-        detailedProfile: {
-            oneLineSummary: '코트 위의 악동이자 천재, 승부욕으로 무장한 덴마크의 "다이너마이트".',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🧨 "덴마크 다이너마이트"의 폭발력</div>
-                    <p>홀게르 루네는 2022 파리 마스터스 결승에서 '테니스 황제' <strong>노박 조코비치</strong>를 꺾고 19세의 나이로 우승을 차지하며 전 세계를 충격에 빠뜨렸습니다. 이 대회에서만 5명의 Top 10 선수를 연달아 격파하는 도장 깨기를 보여주었습니다.</p>
-                </div>
-                <p>거침없는 언행과 불같은 성격으로 '악동' 이미지가 있지만, 그 이면에는 누구보다 테니스에 진심인 열정과 승부욕이 숨어 있습니다. 알카라스, 시너와 함께 남자 테니스의 미래를 이끌 차세대 '빅3' 후보로 꼽힙니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"공격적 올라운더 (Aggressive All-Rounder)"</strong></p>
-                <p>루네는 빠른 발과 강력한 샷을 바탕으로 상대를 끊임없이 압박합니다. 베이스라인 뒤에 머물기보다는 기회가 생기면 과감하게 네트로 대시하는 플레이를 즐깁니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">⚡ 루네의 3가지 "폭주 모드"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>백핸드 다운더라인:</strong> 그의 필살기입니다. 투어 통틀어 가장 위협적인 백핸드 중 하나로 평가받으며, 언제 어디서든 위너를 꽂아 넣습니다.</li>
-                        <li><strong>예측 불허 드롭샷:</strong> 강력한 스트로크 대결 중에 갑자기 툭 떨어뜨리는 드롭샷은 상대의 타이밍을 완벽하게 뺏습니다.</li>
-                        <li><strong>쇼맨십 에너지:</strong> 관중의 호응을 유도하고 분위기를 자신의 것으로 가져오는 능력이 탁월합니다. 미친 듯이 뛰어다니며 에너지를 발산합니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '백핸드 (Backhand)', score: 10, description: '조코비치급의 완벽한 백핸드.' },
-                { name: '스피드 (Speed)', score: 9, description: '폭발적인 순간 스피드와 민첩성.' },
-                { name: '멘탈 (Mental)', score: 8.5, description: '지기 싫어하는 엄청난 승부욕(가끔 과열됨).' },
-                { name: '창의성 (Creativity)', score: 9, description: '드롭샷, 넷 플레이 등 다양한 옵션 보유.' },
-                { name: '포핸드 (Forehand)', score: 8.5, description: '강력하지만 가끔 기복이 있음.' },
-                { name: '서브 (Serve)', score: 8, description: '계속 발전하고 있는 무기.' }
-            ],
-            growthStory: `
-                <p>덴마크 코펜하겐 출신으로, 누나를 따라 6살 때 테니스를 시작했습니다. 어릴 때부터 '세계 1위'가 되겠다는 목표가 확고했습니다. 심지어 어릴 때 자신의 방에 나달과 페더러의 사진을 붙여놓고 그들을 이기는 상상을 했다고 합니다.</p>
-                <p>주니어 세계 1위를 거쳐 프로 데뷔 후에도 빠르게 랭킹을 올렸습니다. 2022년 프랑스 오픈 8강, 파리 마스터스 우승 등으로 단숨에 Top 10에 진입했습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2022 파리 마스터스 결승 vs 노박 조코비치',
-                date: '2022. 11. 06',
-                description: '루네의 이름을 전 세계에 알린 인생 경기. 디펜딩 챔피언 조코비치를 상대로 3세트 접전 끝에 2-1 역전승을 거뒀습니다. 마지막 게임에서 무려 6번의 브레이크 포인트를 막아내며 우승을 확정 짓는 장면은 대회의 하이라이트였습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🧢 거꾸로 쓴 모자와 반바지</div>
-                    <p>항상 모자를 거꾸로 쓰고, 짧은 반바지를 걷어 올리며 열정적으로 뛰는 모습은 그의 트레이드마크입니다. 젊고 반항적인 이미지 덕분에 10대, 20대 팬들에게 인기가 많습니다.</p>
-                </div>
-                <p>SNS를 통해 자신의 훈련 영상이나 일상을 자주 공유하며 팬들과 활발하게 소통합니다.</p>
-            `,
-            recentForm: `
-                <p><strong>"성장통과 재도약"</strong></p>
-                <p>최근 잦은 코치진 교체(베커, 무라토글루 등)로 다소 불안정한 모습을 보였으나, 2024년 들어 다시 안정을 찾고 있습니다. 여전히 최고의 재능을 가진 선수임에는 의심의 여지가 없으며, 멘탈적인 성숙이 더해진다면 언제든 메이저 우승을 노릴 수 있습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '루네는 왜 "배드 보이"라고 불리나요?',
-                    answer: '경기 중 심판 판정에 거칠게 항의하거나 감정을 여과 없이 표출하는 모습, 그리고 과거 라커룸에서의 작은 언쟁 등으로 인해 그런 이미지가 생겼습니다. 하지만 이는 승리에 대한 집착과 열정의 표현이기도 하여, 호불호가 갈리지만 확실한 스타성을 보여줍니다.'
-                },
-                {
-                    question: '루네의 코치는 누구인가요?',
-                    answer: '루네는 패트릭 무라토글루, 보리스 베커 등 전설적인 코치들과 함께 일했습니다. 코치진 교체가 잦은 편인데, 이는 자신에게 가장 잘 맞는 최적의 지도 방식을 찾기 위한 과정이라고 밝힌 바 있습니다.'
-                },
-                {
-                    question: '루네의 백핸드는 왜 특별한가요?',
-                    answer: '그의 투핸드 백핸드는 매우 플랫하고 정확하며, 타이밍이 빠릅니다. 특히 다운더라인으로 꽂아 넣는 백핸드는 예측이 거의 불가능해 상대방이 꼼짝없이 당하는 경우가 많습니다. 조코비치 이후 최고의 백핸드라는 평가도 있습니다.'
-                }
-            ]
-        }
+        longBio: "덴마크 겐토프테 출신의 오른손잡이 선수. 2022년 파리 마스터스 1000에서 노박 조코비치를 꺾고 우승했고, 2023년 몬테카를로·로마, 2025년 인디언웰스 마스터스 1000 결승에 올랐습니다. 2023년 8월 커리어 최고 단식 4위를 기록했으며, ATP 투어 단식 타이틀은 5개입니다(2026년 12월 롤랑가로스 공식 선수 페이지 기준). 2025년 스톡홀름에서 아킬레스건을 다쳐 수술을 받았고, 2026년 11월 스톡홀름 1회전에서 승리했습니다.",
+        detailedProfile: {"oneLineSummary":"2022년 파리 마스터스 1000에서 조코비치를 꺾고 우승했고 2023년 8월 커리어 최고 단식 4위에 오른 덴마크의 홀게르 루네, ATP 단식 타이틀 5개.","whyNotable":"<p>홀게르 루네(Holger Rune)는 덴마크 겐토프테 출신의 오른손잡이 선수입니다(<a href=\"https://www.rolandgarros.com/en-us/players/43970-h.rune\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>, 키 1.87m). <a href=\"https://www.atptour.com/en/players/holger-rune/r0dg/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 그는 2022년 19세에 파리 마스터스 1000에서 우승했고, 같은 해 롤랑가로스 8강에 올라 오픈 시대 덴마크 남자 선수 최초의 그랜드슬램 8강 진출자가 됐습니다. 같은 바이오는 2023년 8월 커리어 최고 단식 4위에 올랐다고 적었습니다. ATP 투어 단식 타이틀은 5개입니다(롤랑가로스 공식 선수 페이지, 2026년 12월 23일 확인).</p><h3>그랜드슬램·마스터스 1000·ATP 파이널스·올림픽 결승</h3><div class=\"table-wrapper\"><table><caption>홀게르 루네의 그랜드슬램·마스터스 1000·ATP 파이널스·올림픽 결승(단식)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과·상대·스코어</th></tr></thead><tbody><tr><th scope=\"row\">2022년 11월 6일</th><td>파리 마스터스 1000</td><td>우승, 노박 조코비치(Novak Djokovic) 상대 3-6, 6-3, 7-5</td></tr><tr><th scope=\"row\">2023년 4월 16일</th><td>몬테카를로 마스터스 1000</td><td>결승 진출, 안드레이 루블레프(Andrey Rublev)에게 7-5, 2-6, 5-7 패</td></tr><tr><th scope=\"row\">2023년 5월 21일</th><td>로마 마스터스 1000</td><td>결승 진출, 다닐 메드베데프(Daniil Medvedev)에게 5-7, 5-7 패</td></tr><tr><th scope=\"row\">2025년 3월 16일</th><td>인디언웰스 마스터스 1000</td><td>결승 진출, 잭 드레이퍼(Jack Draper)에게 2-6, 2-6 패</td></tr></tbody></table></div><p>출처: <a href=\"https://www.atptour.com/en/news/djokovic-rune-paris-2022-sunday-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2022년 파리 결승 기사</a>, <a href=\"https://www.atptour.com/en/news/rublev-rune-monte-carlo-2023-sunday-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2023년 몬테카를로 결승 기사</a>, <a href=\"https://www.atptour.com/en/news/medvedev-rune-rome-2023-final-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2023년 로마 결승 기사</a>, <a href=\"https://www.atptour.com/en/news/draper-rune-indian-wells-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2025년 인디언웰스 결승 기사</a>. ATP 공식 바이오도 2022~2023년 마스터스 1000에서 몬테카를로와 로마 준우승을 기록했다고 적었습니다. 롤랑가로스 공식 선수 페이지 기준 ATP 복식 타이틀은 없습니다.</p>","playStyle":"<p>공식 자료는 선수의 기술을 점수로 매기지 않으므로 이 페이지도 샷별 평가를 하지 않습니다. 공식 기록으로 확인되는 경향은 큰 대회에서 상위 랭커를 상대로 낸 결과입니다. <a href=\"https://www.atptour.com/en/players/holger-rune/r0dg/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 그는 2022년 파리에서 톱10 선수를 다섯 명 꺾고 우승했는데, 이는 1990년 투어 출범 이후 ATP 파이널스가 아닌 대회에서 처음 나온 기록이었고, 2023년 로마에서는 세계 1위 조코비치를 꺾었습니다. 같은 바이오는 그의 톱5 상대 전적을 8승 14패로 적었습니다(바이오 기준 시점).</p><h3>경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\"><table><caption>부상 복귀 선수의 경기를 볼 때 쓰는 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><td>3세트째 첫 서비스 게임</td><td>지킨 게임과 내준 게임 표시</td></tr><tr><td>좌우로 크게 뛰는 랠리</td><td>이긴 포인트와 진 포인트 구분</td></tr><tr><td>메디컬 타임아웃</td><td>있었는지, 몇 세트였는지 기록</td></tr></tbody></table></div>","growthStory":"<p><a href=\"https://www.atptour.com/en/players/holger-rune/r0dg/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 그는 누나를 따라 여섯 살에 테니스를 시작했습니다. 2022년 1월 톱100, 5월 톱50, 11월 톱10에 들며 1973년 ATP 랭킹 도입 이후 덴마크 선수 최고 순위를 세웠고, 그해 산레모 챌린저에서 다섯 번째 챌린저 타이틀을 땄습니다. 같은 해 파리 우승 직후 커리어 최고 10위에 올랐고(<a href=\"https://www.atptour.com/en/news/djokovic-rune-paris-2022-sunday-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>), 동료 선수 투표로 ATP 올해의 신인에 뽑혔습니다. 2023년에는 롤랑가로스 8강(카스페르 루드에게 패)과 윔블던 8강(카를로스 알카라스에게 패)에 올랐습니다(ATP 바이오).</p><h3>투어 결승 공식 집계</h3><ul><li>ATP 투어 단식 타이틀 5개, 복식 타이틀 0개: <a href=\"https://www.rolandgarros.com/en-us/players/43970-h.rune\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>(2026년 12월 23일 확인). <a href=\"https://www.atptour.com/en/news/stockholm-2026-tuesday-report\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 스톡홀름 기사</a>도 그를 ATP 투어 타이틀 5회 우승자로 소개합니다.</li><li>2025년 인디언웰스 결승은 다섯 번째 투어 타이틀에 도전한 경기였습니다(<a href=\"https://www.atptour.com/en/news/draper-rune-indian-wells-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</li><li>이름이 확인되는 ATP 250 우승(일부 선택): 2022년 스톡홀름(ATP 2026년 스톡홀름 기사).</li></ul>","signatureMatch":{"title":"2022 파리 마스터스 1000 결승 vs 노박 조코비치","date":"2022년 11월 6일","description":"루네는 첫 세트를 3-6으로 내준 뒤 6-3, 7-5로 뒤집고 노박 조코비치(Novak Djokovic)를 꺾어 첫 마스터스 1000 타이틀을 땄습니다. ATP 기사에 따르면 이 우승으로 다음 날 커리어 최고 10위에 올랐습니다.","sourceUrl":"https://www.atptour.com/en/news/djokovic-rune-paris-2022-sunday-final"},"fanAppeal":"<p>덴마크 테니스의 기록을 새로 쓴 선수라는 점이 팬들의 관심을 끕니다. <a href=\"https://www.atptour.com/en/players/holger-rune/r0dg/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>는 그가 롤랑가로스 8강에 오른 첫 덴마크 남자 선수이자 오픈 시대 첫 덴마크 남자 그랜드슬램 8강 진출자라고 적었습니다. 같은 바이오에는 그가 카를로스 알카라스보다 엿새 먼저 태어났다는 이야기도 실려 있습니다.</p>","recentForm":"<p><a href=\"https://www.atptour.com/en/news/stockholm-2026-tuesday-report\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 스톡홀름 기사</a>에 따르면 그는 2025년 스톡홀름 4강에서 아킬레스건을 크게 다쳐 수술을 받았고 11개월 동안 실전에 나서지 못했습니다. 2026년 11월 10일 스톡홀름 1회전에서 8번 시드 지주 베르흐스(Zizou Bergs)를 6-3, 6-4로 꺾었고(당시 랭킹 406위), 11월 12일 테일러 프리츠와의 8강을 앞두고 오른쪽 다리 부상으로 기권했습니다(<a href=\"https://www.atptour.com/en/news/stockholm-2026-thursday-report-qfs\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). <a href=\"https://www.rolandgarros.com/en-us/players/43970-h.rune\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 2025년 그랜드슬램 단식 성적을 호주오픈·롤랑가로스 4회전, 윔블던 1회전, US오픈 2회전으로 표시하고 2026년 본선 기록은 없으며, 2026년 12월 23일 확인 시점 단식 순위를 321위로 보여 줍니다.</p><div class=\"table-wrapper\"><table><caption>홀게르 루네 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 23일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4회전</td><td>2023년, 2025년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>8강</td><td>2022년, 2023년</td></tr><tr><th scope=\"row\">윔블던</th><td>8강</td><td>2023년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2022년</td></tr></tbody></table></div><p>그랜드슬램 복식은 같은 페이지 기준 2022년 US오픈 2회전이 유일한 본선 기록이자 최고 성적입니다.</p>","faq":[{"question":"홀게르 루네의 가장 큰 타이틀은 무엇인가요?","answer":"2022년 파리 마스터스 1000 우승입니다. 결승에서 노박 조코비치를 3-6, 6-3, 7-5로 꺾었습니다."},{"question":"ATP 투어 타이틀은 몇 개인가요?","answer":"2026년 12월 23일 확인한 롤랑가로스 공식 선수 페이지 기준 단식 5개이고, 복식 타이틀은 없습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"ATP 공식 바이오 기준 2023년 8월의 단식 4위입니다."},{"question":"부상에서 돌아왔나요?","answer":"ATP 기사에 따르면 2025년 스톡홀름 4강에서 아킬레스건을 다친 뒤 수술 후 11개월 동안 실전에 나서지 못했습니다. 2026년 11월 스톡홀름 1회전에서 승리했지만 8강을 앞두고 오른쪽 다리 부상으로 기권했습니다."},{"question":"그랜드슬램 최고 성적은 무엇인가요?","answer":"단식은 롤랑가로스 2022년·2023년 8강, 윔블던 2023년 8강이 최고입니다. 호주오픈은 2023년·2025년 4회전, US오픈은 2022년 3회전이 최고입니다. 복식은 2022년 US오픈 2회전입니다."}]}
     },
     'grigor-dimitrov': {
         name: '그리고르 디미트로프', nameEn: 'Grigor Dimitrov', country: 'Bulgaria', countryFlag: '🇧🇬', image: '/images/players/grigor-dimitrov.png', gender: 'male', plays: 'Right-handed', backhand: 'One-handed',
-        longBio: '베이비 페더러라는 별명처럼 가장 아름다운 폼을 가진 선수 중 하나. 유려한 원핸드 백핸드와 다채로운 기술로 제2의 전성기를 맞이했습니다.',
-        detailedProfile: {
-            oneLineSummary: '제2의 전성기를 맞이한 "베이비 페더러", 가장 우아하고 기술적인 원핸드 백핸더.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🦢 코트 위의 "우아한 백조"</div>
-                    <p>로저 페더러를 연상시키는 부드러운 폼과 우아한 <strong>원핸드 백핸드</strong> 덕분에 '베이비 페더러'라는 별명으로 불렸습니다. 30대에 접어들어 신체 능력과 경험이 조화를 이루며 '회춘 모드'를 발동, 다시 Top 10에 복귀하여 제2의 전성기를 누리고 있습니다.</p>
-                </div>
-                <p>투어에서 가장 잘생긴 선수 중 한 명으로 꼽히며, 코트 안팎에서의 매너와 스타일리시한 외모로 많은 팬을 보유하고 있습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"올라운드 테크니션 (All-round Technician)"</strong></p>
-                <p>코트 위의 모든 기술을 최상급으로 구사할 수 있습니다. 강력한 서브, 날카로운 슬라이스, 파워풀한 탑스핀, 그리고 섬세한 발리까지 모든 샷이 교과서적입니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎨 디미트로프의 3가지 "예술적 터치"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>명품 원핸드 백핸드:</strong> 그의 상징입니다. 직선으로 뻗어나가는 다운더라인과 낮게 깔리는 슬라이스를 자유자재로 구사하여 상대의 타이밍을 뺏습니다.</li>
-                        <li><strong>곡예사 수비:</strong> 유연한 신체를 이용해 믿기 힘든 수비 장면을 연출하곤 합니다. 다이빙 샷이나 스플릿 스텝은 하나의 예술 동작 같습니다.</li>
-                        <li><strong>강력한 서브:</strong> 부드러운 폼에서 나오는 시속 210km 이상의 서브는 그의 숨겨진 필살기입니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '테크닉 (Technique)', score: 10, description: '모든 샷을 완벽한 폼으로 구사.' },
-                { name: '백핸드 (Backhand)', score: 9.5, description: '가장 아름답고 위협적인 원핸드 백핸드.' },
-                { name: '운동신경 (Athleticism)', score: 9.5, description: '유연성과 탄력이 최상급.' },
-                { name: '서브 (Serve)', score: 8.5, description: '기복이 있지만 터지면 막을 수 없음.' },
-                { name: '멘탈 (Mental)', score: 8, description: '경험이 쌓이며 위기관리 능력이 좋아짐.' },
-                { name: '체력 (Stamina)', score: 8.5, description: '나이가 무색할 만큼 철저한 자기관리.' }
-            ],
-            growthStory: `
-                <p>불가리아 하스코보 출신으로, 주니어 시절부터 '천재'로 불렸습니다. 2008년 윔블던, US 오픈 주니어 우승을 휩쓸며 혜성처럼 등장했습니다.</p>
-                <p>2017년 ATP 파이널스 우승으로 세계 3위까지 올랐으나 이후 부진과 부상으로 랭킹이 하락했습니다. 하지만 포기하지 않고 폼을 교정하고 체력을 보완하여 2023-2024 시즌 화려하게 부활했습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2017 ATP 파이널스 결승 vs 다비드 고팽',
-                date: '2017. 11. 19',
-                description: '디미트로프 커리어의 정점. 왕중왕전인 파이널스에서 전승 우승을 차지하며 세계 3위를 확정 지었습니다. 이 대회 우승으로 그는 "Big 3" 다음가는 실력자임을 증명했습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🕴️ 테니스계의 "패션 아이콘"</div>
-                    <p>나이키 등 주요 브랜드의 모델로 활동할 만큼 뛰어난 패션 감각과 외모를 자랑합니다. 마리아 샤라포바 등 유명 스타들과의 연애로도 화제를 모았지만, 지금은 테니스에 집중하며 '멋있게 늙어가는 선수'의 표본이 되었습니다.</p>
-                </div>
-                <p>인터뷰할 때의 중저음 목소리와 젠틀한 매너는 여심을 저격하는 포인트입니다.</p>
-            `,
-            recentForm: `
-                <p><strong>"회춘한 베테랑"</strong></p>
-                <p>2024년 마이애미 오픈에서 알카라스, 즈베레프 등 젊은 강자들을 연파하고 결승에 오르는 기염을 토했습니다. 전성기 못지않은 몸놀림과 더욱 노련해진 경기 운영으로 투어의 다크호스로 군림하고 있습니다.</p>
-            `,
-            faq: [
-                {
-                    question: '디미트로프는 왜 "베이비 페더러"라고 불리나요?',
-                    answer: '프로 데뷔 초기, 서브 준비 동작부터 포핸드, 그리고 원핸드 백핸드까지 로저 페더러의 폼과 매우 흡사했습니다. 페더러의 우아함을 빼닮았다는 의미에서 "베이비 페더러"라는 별명이 붙었지만, 이제는 자신만의 스타일을 확립했습니다.'
-                },
-                {
-                    question: '디미트로프의 원핸드 백핸드는 장점인가요?',
-                    answer: '현대 테니스에서 원핸드 백핸드는 높은 공 처리에 불리하여 사라지는 추세지만, 디미트로프는 이를 완벽한 슬라이스와 타이밍으로 극복했습니다. 오히려 예측하기 힘든 샷 앵글과 다양성을 만들어내는 그의 가장 강력한 무기입니다.'
-                },
-                {
-                    question: '디미트로프는 결혼했나요?',
-                    answer: '아직 결혼하지 않았습니다. 과거 마리아 샤라포바, 니콜 셰르징거 등 유명인들과 교제하며 화제를 모았으나, 현재는 공식적으로 알려진 연인은 없으며 테니스 커리어에 집중하고 있습니다.'
-                }
-            ]
-        }
+        longBio: "불가리아 하스코보 출신의 오른손잡이 선수. 2017년 신시내티 마스터스 1000과 Nitto ATP 파이널스에서 우승하고 그해 말 커리어 최고 단식 3위에 올랐습니다. 2023년 파리, 2024년 마이애미 마스터스 1000 결승에 올랐고, 그랜드슬램 단식은 윔블던(2014년)·호주오픈(2017년)·US오픈(2019년) 4강이 최고입니다. ATP 투어 단식 타이틀은 9개입니다(2026년 12월 롤랑가로스 공식 선수 페이지 기준).",
+        detailedProfile: {"oneLineSummary":"2017년 Nitto ATP 파이널스와 신시내티 마스터스 1000을 제패하고 커리어 최고 단식 3위에 오른 불가리아의 그리고르 디미트로프, ATP 단식 타이틀 9개.","whyNotable":"<p>그리고르 디미트로프(Grigor Dimitrov)는 불가리아 하스코보 출신의 오른손잡이 선수입니다(<a href=\"https://www.rolandgarros.com/en-us/players/19689-g.dimitrov\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>, 키 1.90m). <a href=\"https://www.atptour.com/en/players/grigor-dimitrov/d875/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>는 그를 주니어 세계 1위 출신, 불가리아 역사상 최고 순위 선수이자 유일한 불가리아인 ATP 챔피언으로 소개하고, 2017년 말 커리어 최고 단식 3위에 올랐다고 적었습니다. 같은 바이오에 따르면 ATP 투어 단식 타이틀은 9개이고, 2017년(3위)과 2024년(10위)을 세계 톱10으로 마쳤습니다.</p><h3>그랜드슬램·마스터스 1000·ATP 파이널스·올림픽 결승</h3><div class=\"table-wrapper\"><table><caption>그리고르 디미트로프의 그랜드슬램·마스터스 1000·ATP 파이널스·올림픽 결승(단식)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과·상대·스코어</th></tr></thead><tbody><tr><th scope=\"row\">2017년 8월 20일</th><td>신시내티 마스터스 1000</td><td>우승, 닉 키리오스(Nick Kyrgios) 상대 6-3, 7-5</td></tr><tr><th scope=\"row\">2017년 11월 19일</th><td>Nitto ATP 파이널스(런던)</td><td>우승, 다비드 고팽(David Goffin) 상대 7-5, 4-6, 6-3</td></tr><tr><th scope=\"row\">2023년 11월 5일</th><td>파리 마스터스 1000</td><td>결승 진출, 노박 조코비치(Novak Djokovic)에게 4-6, 3-6 패</td></tr><tr><th scope=\"row\">2024년 3월 31일</th><td>마이애미 마스터스 1000</td><td>결승 진출, 야닉 시너(Jannik Sinner)에게 3-6, 1-6 패</td></tr></tbody></table></div><p>출처: <a href=\"https://www.atptour.com/en/news/dimitrov-kyrgios-cincinnati-2017-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2017년 신시내티 결승 기사</a>, <a href=\"https://www.atptour.com/en/news/dimitrov-goffin-nitto-atp-finals-2017-sunday-final-atp/\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2017년 파이널스 결승 기사</a>, <a href=\"https://www.atptour.com/en/news/djokovic-dimitrov-paris-2023-sunday-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2023년 파리 결승 기사</a>, <a href=\"https://www.atptour.com/en/news/sinner-dimitrov-miami-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 마이애미 결승 기사</a>. 마이애미 기사는 이 결승이 그의 세 번째 마스터스 1000 결승이었다고 적었고, ATP 공식 바이오도 마스터스 1000 결승을 2017년 신시내티, 2023년 파리, 2024년 마이애미 세 번으로 정리합니다. 롤랑가로스 공식 선수 페이지 기준 ATP 복식 타이틀은 없습니다.</p>","playStyle":"<p>공식 자료는 선수의 기술을 점수로 매기지 않으므로 이 페이지도 샷별 평가를 하지 않습니다. <a href=\"https://www.atptour.com/en/players/grigor-dimitrov/d875/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 적힌 본인 답변으로는 가장 좋아하는 샷이 백핸드 다운더라인이고, 선호하는 코트는 하드와 잔디, 가장 좋아하는 대회는 윔블던입니다. 그랜드슬램 단식에서 4강에 오른 세 번도 하드 코트(2017년 호주오픈, 2019년 US오픈)와 잔디(2014년 윔블던)였습니다.</p><h3>그랜드슬램 단식 4강과 코트 종류</h3><div class=\"table-wrapper\"><table><caption>그리고르 디미트로프의 그랜드슬램 단식 4강(롤랑가로스 공식 선수 페이지 표 기준)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">코트</th></tr></thead><tbody><tr><th scope=\"row\">2014년</th><td>윔블던</td><td>잔디</td></tr><tr><th scope=\"row\">2017년</th><td>호주오픈</td><td>하드</td></tr><tr><th scope=\"row\">2019년</th><td>US오픈</td><td>하드</td></tr></tbody></table></div><p>ATP 공식 바이오의 본인 답변(선호 코트 하드·잔디)과 <a href=\"https://www.rolandgarros.com/en-us/players/19689-g.dimitrov\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 4강 기록이 같은 방향을 가리킵니다(편집부 정리).</p>","growthStory":"<p><a href=\"https://www.atptour.com/en/players/grigor-dimitrov/d875/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 그는 테니스 코치인 아버지 디미타르에게서 아주 어릴 때 테니스를 배웠습니다. 2013년 마드리드 마스터스 1000에서 세계 1위 조코비치를 꺾었고, 2014년 윔블던에서 첫 그랜드슬램 4강에 올랐습니다. 2017년에는 신시내티에서 첫 마스터스 1000 타이틀을 땄고(<a href=\"https://www.atptour.com/en/news/dimitrov-kyrgios-cincinnati-2017-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>: 그해 세 번째 타이틀), 11월 런던 Nitto ATP 파이널스에서 5전 전승으로 우승했습니다. <a href=\"https://www.atptour.com/en/news/dimitrov-goffin-nitto-atp-finals-2017-sunday-final-atp/\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 파이널스 결승 기사</a>는 이것이 그해 네 번째이자 통산 여덟 번째 타이틀이었다고 적었습니다. 2019년 US오픈에서는 세계 78위로 8강에서 로저 페더러를 꺾고 4강에 올랐습니다(ATP 바이오).</p><h3>투어 결승 공식 집계</h3><ul><li>ATP 투어 단식 타이틀 9개, 복식 타이틀 0개: <a href=\"https://www.rolandgarros.com/en-us/players/19689-g.dimitrov\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>(2026년 12월 23일 확인). ATP 공식 바이오(2026년 8월 29일 갱신본)도 9개로 적었습니다.</li><li>2017년 파이널스 우승이 통산 8번째 타이틀이었고(<a href=\"https://www.atptour.com/en/news/dimitrov-goffin-nitto-atp-finals-2017-sunday-final-atp/\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>), 2024년 1월 브리즈번 우승으로 6년 만에 타이틀을 추가했습니다(<a href=\"https://www.atptour.com/en/news/sinner-dimitrov-miami-2024-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 마이애미 결승 기사</a>).</li><li>마스터스 1000 4강은 12번입니다(ATP 바이오).</li></ul>","signatureMatch":{"title":"2017 Nitto ATP 파이널스 결승 vs 다비드 고팽","date":"2017년 11월 19일","description":"디미트로프는 런던 결승에서 다비드 고팽(David Goffin)을 7-5, 4-6, 6-3으로 꺾고 5전 전승으로 우승했습니다. ATP 기사에 따르면 이 우승은 그해 네 번째이자 통산 여덟 번째 타이틀이었고, 그는 연말 랭킹에서 커리어 최고 3위에 오를 예정이었습니다. ATP 바이오는 그가 1978년 존 매켄로 이후 처음으로 5전 전승으로 우승한 파이널스 첫 출전 선수라고 적었습니다.","sourceUrl":"https://www.atptour.com/en/news/dimitrov-goffin-nitto-atp-finals-2017-sunday-final-atp/"},"fanAppeal":"<p>고향과 이어진 활동이 팬들에게 알려져 있습니다. <a href=\"https://www.atptour.com/en/players/grigor-dimitrov/d875/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 그는 2016년 고향 하스코보의 명예시민이 됐고, 2020년 코로나19 시기에 하스코보 병원에 인공호흡기를 기부했으며, 주로 어린이를 돕는 불가리아 안팎의 재단을 후원합니다. 같은 바이오에는 매일 밤 감사한 일 세 가지를 적는다는 습관도 소개돼 있습니다.</p>","recentForm":"<p><a href=\"https://www.atptour.com/en/news/dimitrov-wimbledon-2026-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 윔블던 특집 기사</a>에 따르면 그는 2025년 7월 7일 윔블던 4회전에서 야닉 시너에게 6-3, 7-5, 2-2로 앞서다 오른쪽 가슴 근육 부상으로 기권했고, 10월 말 파리에서 복귀했지만 2회전 전에 기권했습니다. 같은 기사에 따르면 2026년에는 1월 호주 시즌에서 1승에 그쳤고, 인디언웰스에서 테렌스 아트만(Terence Atmane)을 이긴 뒤 카를로스 알카라스(Carlos Alcaraz)에게 졌으며, 마요르카(ATP 250)에서 8강에 올랐습니다. <a href=\"https://www.atptour.com/en/news/dimitrov-atmane-indian-wells-2026-thursday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 인디언웰스 기사</a>에 따르면 아트만전은 2026년 3월 5일(목) 1회전이었고 6-4, 5-7, 6-4로 이겨 2회전에서 1번 시드 알카라스와 만나게 됐습니다. 2026년 윔블던에는 와일드카드로 나서 2회전에서 멘시크(Mensik)를 꺾었고(<a href=\"https://www.wimbledon.com/en_GB/news/wimbledon_2026_2R_mensik_dimitrov\" target=\"_blank\" rel=\"noopener noreferrer\">윔블던 공식 기사</a>), 7월 4일 3회전에서 마테오 베레티니를 6-3, 6-4, 3-6, 5-7, 6-3으로 이겨 4회전에 올랐습니다(<a href=\"https://www.atptour.com/en/news/dimitrov-berrettini-wimbledon-2026-saturday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 7월 6일(월) 4회전에서는 와일드카드 아서 페리(Arthur Fery)에게 졌습니다. <a href=\"https://www.atptour.com/en/news/dimitrov-fery-wimbledon-2026-r4-monday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>에 따르면 페리가 7-5, 3-6, 4-6, 6-4, 7-6(10-7)으로 이겨 8강에 올랐습니다. <a href=\"https://www.rolandgarros.com/en-us/players/19689-g.dimitrov\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 2026년 그랜드슬램 단식 성적을 호주오픈 1회전, 윔블던 4회전, US오픈 1회전으로 표시하고(롤랑가로스는 본선 기록 없음), 2026년 12월 23일 확인 시점 단식 순위를 137위로 보여 줍니다. 은퇴를 알린 공식 발표는 찾지 못했습니다.</p><div class=\"table-wrapper\"><table><caption>그리고르 디미트로프 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 23일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4강</td><td>2017년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>8강</td><td>2024년</td></tr><tr><th scope=\"row\">윔블던</th><td>4강</td><td>2014년</td></tr><tr><th scope=\"row\">US오픈</th><td>4강</td><td>2019년</td></tr></tbody></table></div><div class=\"table-wrapper\"><table><caption>그리고르 디미트로프 그랜드슬램 복식 대회별 최고 성적(같은 페이지 복식 표)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2013년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2013년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2011년, 2013년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>2011년</td></tr></tbody></table></div>","faq":[{"question":"디미트로프의 가장 큰 타이틀은 무엇인가요?","answer":"2017년 Nitto ATP 파이널스 우승입니다. 결승에서 다비드 고팽을 7-5, 4-6, 6-3으로 꺾었습니다. 같은 해 신시내티 마스터스 1000에서도 닉 키리오스를 6-3, 7-5로 이기고 우승했습니다."},{"question":"ATP 투어 타이틀은 몇 개인가요?","answer":"2026년 12월 23일 확인한 롤랑가로스 공식 선수 페이지와 ATP 공식 바이오 기준 단식 9개입니다. 복식 타이틀은 없습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"단식 3위입니다. ATP 공식 바이오는 2017년 말에 이 순위에 올랐다고 적었습니다."},{"question":"그랜드슬램 최고 성적은 무엇인가요?","answer":"단식은 2014년 윔블던, 2017년 호주오픈, 2019년 US오픈 4강이고, 롤랑가로스는 2024년 8강이 최고입니다. 복식은 2013년 호주오픈 3회전이 최고입니다."},{"question":"2026년 윔블던에서는 어디까지 올랐나요?","answer":"와일드카드로 나서 4회전에 올랐습니다. 7월 4일 3회전에서 마테오 베레티니를 6-3, 6-4, 3-6, 5-7, 6-3으로 이겼고, 7월 6일 4회전에서 와일드카드 아서 페리에게 5세트 끝에 졌습니다(ATP 기사)."}]}
     },
     'ben-shelton': {
         name: '벤 쉘튼', nameEn: 'Ben Shelton', country: 'United States', countryFlag: '🇺🇸', image: '/images/players/ben-shelton.png', gender: 'male', plays: 'Left-handed', backhand: 'Two-handed',
@@ -919,70 +730,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'alejandro-davidovich-fokina': {
         name: '알레한드로 다비도비치 포키나', nameEn: 'Alejandro Davidovich Fokina', country: 'Spain', countryFlag: '🇪🇸', image: '/images/players/alejandro-davidovich-fokina.png', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '다이빙 샷의 장인. 코트 위에서 몸을 아끼지 않는 허슬 플레이와 팬들을 열광시키는 쇼맨십으로 유명한 스페인의 재능입니다.',
-        detailedProfile: {
-            oneLineSummary: '코트 위를 날아다니는 "다이빙 샷"의 달인, 예측 불가능한 스페인의 야생마.',
-            whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🐬 "코트 위의 돌고래"</div>
-                    <p>다른 선수들은 포기할 공을 몸을 날려 받아내는 <strong>다이빙 샷</strong>이 그의 트레이드마크입니다. 클레이 코트뿐만 아니라 하드 심지어 잔디 코트에서도 다이빙을 서슴지 않는 열정을 보여줍니다. "Foki"라는 애칭으로 불리며 팬들에게 즐거움을 선사합니다.</p>
-                </div>
-                <p>주니어 윔블던 챔피언 출신으로, 2022년 몬테카를로 마스터스에서 조코비치를 꺾고 결승에 오르며 잠재력을 폭발시켰습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"창의적 공격형 베이스라이너"</strong></p>
-                <p>정형화되지 않은, 날것 그대로의 테니스를 구사합니다. 드롭샷을 매우 자주 시도하며, 언더암 서브도 기습적으로 사용합니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎭 포키의 3가지 "서프라이즈"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>무한 드롭샷:</strong> 투어에서 드롭샷을 가장 사랑하는 선수 중 한 명입니다. 상대가 베이스라인 뒤로 물러나면 여지없이 짧은 공을 놓습니다.</li>
-                        <li><strong>곡예사 수비:</strong> 몸을 사리지 않는 다이빙과 슬라이딩으로 믿을 수 없는 수비 장면을 만들어냅니다. 하이라이트 필름 제조기입니다.</li>
-                        <li><strong>감정 표현:</strong> 기쁠 때나 화날 때나 감정을 숨기지 않습니다. 라켓을 던지거나 포효하는 등 다혈질적인 면모도 있습니다.</li>
-                    </ul>
-                </div>
-            `,
-            hexagonStats: [
-                { name: '창의성 (Creativity)', score: 9.5, description: '뻔한 샷을 거부함.' },
-                { name: '운동신경 (Athleticism)', score: 9.5, description: '다이빙 샷이 가능한 유연성.' },
-                { name: '백핸드 (Backhand)', score: 8.5, description: '다운더라인이 매우 날카로움.' },
-                { name: '멘탈 (Mental)', score: 6.5, description: '감정 기복이 심해 자멸하기도 함.' },
-                { name: '서브 (Serve)', score: 7.5, description: '평균적인 수준.' },
-                { name: '체력 (Stamina)', score: 8, description: '마라톤 매치를 자주 함.' }
-            ],
-            growthStory: `
-                <p>스페인 말라가에서 러시아인 아버지와 스웨덴인 어머니 사이에서 태어났습니다. 2017년 윔블던 주니어 우승을 차지하며 스페인 테니스의 유망주로 떠올랐습니다.</p>
-                <p>프로 전향 후 꾸준히 성장하여 2022년 몬테카를로 준우승으로 세계적인 주목을 받았습니다. 동물 애호가로도 유명하며 유기견 입양 캠페인 'Adoptas.org'를 운영하고 있습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2022 몬테카를로 마스터스 2회전 vs 노박 조코비치',
-                date: '2022. 04. 12',
-                description: '그의 이름을 전 세계에 알린 경기. 세계 1위 조코비치를 상대로 끊임없는 드롭샷과 변칙 플레이로 괴롭힌 끝에 2-1 승리를 거뒀습니다. 이 승리를 발판으로 결승까지 진출하는 기염을 토했습니다.'
-            },
-            fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🐶 "동물 사랑꾼"</div>
-                    <p>유기 동물을 돕는 재단(Adoptas.org)을 직접 설립하여 운영할 정도로 동물을 사랑합니다. 코트 밖에서의 따뜻한 마음씨가 팬들에게 큰 감동을 줍니다.</p>
-                </div>
-            `,
-            recentForm: `
-                <p><strong>"안정감을 찾는 중"</strong></p>
-                <p>폭발력은 입증되었으나 기복을 줄이는 것이 과제입니다. 2023년 캐나다 마스터스 4강 등 굵직한 성적을 내고 있으며, 멘탈만 잡히면 탑 10도 가능한 재능입니다.</p>
-            `,
-            faq: [
-                {
-                    question: '왜 하드 코트에서도 다이빙을 하나요?',
-                    answer: '그는 "공을 살리기 위해서라면 본능적으로 몸이 먼저 반응한다"고 말합니다. 부상의 위험이 있지만, 그의 트레이드마크가 된 플레이 스타일입니다.'
-                },
-                {
-                    question: '국적은 스페인인데 이름이 러시아식인가요?',
-                    answer: '아버지가 러시아 출신 복서였고, 어머니도 러시아계 스웨덴인입니다. 부모님이 스페인에 정착하여 그를 낳았기 때문에 스페인 국적을 가지게 되었습니다.'
-                },
-                {
-                    question: '언더암 서브를 자주 하나요?',
-                    answer: '네, 닉 키리오스, 알렉산더 부블릭과 함께 투어에서 언더암 서브를 가장 잘 활용하는 선수 중 한 명입니다. 상대의 리턴 위치가 멀리 떨어져 있을 때 기습적으로 구사합니다.'
-                }
-            ]
-        }
+        longBio: "스페인 말라가 출신의 오른손잡이 선수. 2017년 윔블던 주니어 단식 챔피언으로, 2021년 롤랑가로스 8강, 2022년 몬테카를로 마스터스 1000 결승에 올랐습니다. 2026년 마요르카·청두에 이어 상하이 마스터스 1000에서 우승했고, 커리어 최고 단식 순위는 13위입니다(2026년 12월 ATP·롤랑가로스 공식 자료 기준).",
+        detailedProfile: {"oneLineSummary":"2026년 상하이 마스터스 1000 챔피언이자 2022년 몬테카를로 결승 진출자인 스페인의 알레한드로 다비도비치 포키나.","whyNotable":"<p>알레한드로 다비도비치 포키나(Alejandro Davidovich Fokina)는 스페인 말라가 출신의 오른손잡이 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/39036-a.davidovich%20fokina\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.80m, 최고 단식 순위 13위, 최고 복식 순위 196위, ATP 투어 단식 타이틀 3개와 복식 타이틀 1개를 표시합니다(2026년 12월 23일 확인).</p><ul><li><a href=\"https://www.atptour.com/en/players/alejandro-davidovich-fokina/dh50/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 2017년 윔블던 주니어 남자 단식에서 우승했습니다.</li><li><a href=\"https://www.atptour.com/en/news/jodar-davidovich-fokina-shanghai-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 상하이 결승 기사</a>에 따르면 투어 결승 첫 다섯 번을 모두 진 뒤 2026년 마요르카, 청두, 상하이에서 세 번 연속 우승했습니다.</li></ul><h3>그랜드슬램·마스터스 1000·ATP 파이널스·올림픽 결승</h3><div class=\"table-wrapper\"><table><caption>알레한드로 다비도비치 포키나의 그랜드슬램·마스터스 1000·ATP 파이널스·올림픽 결승(단식)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과·상대·스코어</th></tr></thead><tbody><tr><th scope=\"row\">2022년</th><td>몬테카를로 마스터스 1000</td><td>결승 진출, 스테파노스 치치파스(Stefanos Tsitsipas)에게 3-6, 6-7(3) 패(4월 17일, <a href=\"https://www.atptour.com/en/news/tsitsipas-davidovich-fokina-monte-carlo-2022-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>)</td></tr><tr><th scope=\"row\">2026년</th><td>상하이 마스터스 1000</td><td>우승, 라파엘 호다르(Rafael Jodar)에게 1-6, 7-6(5), 6-4 승(10월 18일, <a href=\"https://www.atptour.com/en/news/jodar-davidovich-fokina-shanghai-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>)</td></tr></tbody></table></div><p>그랜드슬램 결승과 이 등급의 복식 결승 기록은 없습니다(롤랑가로스 공식 선수 페이지의 그랜드슬램 단식·복식 표 기준).</p>","playStyle":"<p>공식 자료는 선수의 기술을 점수로 매기지 않으므로 이 페이지도 샷별 평가를 하지 않습니다. <a href=\"https://www.rolandgarros.com/en-us/players/39036-a.davidovich%20fokina\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 소개글은 그의 경기 방식을 클레이와 빠른 코트에서 모두 통하는 다재다능한 스타일로 설명합니다. 실제로 첫 결승은 클레이(2022년 몬테카를로), 첫 마스터스 1000 우승은 하드 코트(2026년 상하이)에서 나왔습니다.</p><h3>경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\"><table><caption>역전 흐름을 볼 때 쓰는 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">세트를 내준 뒤 첫 서비스 게임</th><td>지킨 게임과 내준 게임 표시</td></tr><tr><th scope=\"row\">타이브레이크</th><td>세트마다 점수 흐름 적기</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>만든 수와 살린 수 기록</td></tr></tbody></table></div>","growthStory":"<p><a href=\"https://www.atptour.com/en/players/alejandro-davidovich-fokina/dh50/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 6월 29일 갱신본)에 따르면 라 칼라 델 모랄에서 테니스를 시작했고, 11살부터 푸엔히롤라에서 호르헤 아기레 코치와 훈련했습니다. 2021년 롤랑가로스에서 첫 그랜드슬램 8강에 올랐고, 2022년 몬테카를로에서 첫 투어 결승에 진출했습니다. 2025년에는 7월 처음 톱20에 들고 투어 결승 네 번(델레이비치, 워싱턴, 바젤 포함)을 치렀으며, 11월 당시 커리어 최고 14위에 올랐습니다. 2026년 마요르카에서 여섯 번째 결승 만에 첫 투어 타이틀을 땄습니다.</p><h3>투어 결승 공식 집계</h3><ul><li>ATP 투어 단식 타이틀 3개, 복식 타이틀 1개: <a href=\"https://www.rolandgarros.com/en-us/players/39036-a.davidovich%20fokina\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>(2026년 12월 23일 확인)</li><li>단식 투어 결승 성적은 3승 5패입니다. ATP 상하이 결승 기사의 \"첫 다섯 번의 결승을 졌고, 최근 세 번을 이겼다\"는 문장을 바탕으로 이 페이지가 계산한 것입니다.</li><li>단식 타이틀 3개: 2026년 마요르카, 청두(ATP 250), 상하이(마스터스 1000)</li></ul>","signatureMatch":{"title":"2026 상하이 마스터스 1000 결승 vs 라파엘 호다르","date":"2026년 10월 18일","description":"다비도비치 포키나는 라파엘 호다르(Rafael Jodar)를 1-6, 7-6(5), 6-4로 꺾고 첫 마스터스 1000 타이틀을 땄습니다. ATP 기사는 이것이 그의 세 번째이자 가장 큰 투어 타이틀이며, 이 결과로 커리어 최고 13위에 오르게 됐다고 전했습니다.","sourceUrl":"https://www.atptour.com/en/news/jodar-davidovich-fokina-shanghai-2026-final"},"fanAppeal":"<p>오래 기다린 첫 우승 이야기가 팬들의 관심을 끕니다. <a href=\"https://www.atptour.com/en/news/davidovich-fokina-shanghai-2026-final-reaction\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 상하이 우승 소감 기사</a>에 따르면 그는 결승에서 한 세트와 한 브레이크를 뒤진 상황을 뒤집었고, 세 대회 사이에 청두와 상하이에서 두 번 우승했습니다.</p>","recentForm":"<p><a href=\"https://www.atptour.com/en/news/jodar-davidovich-fokina-shanghai-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>에 따르면 2026년 10월 18일 상하이 우승으로 커리어 최고 13위에 올랐습니다. <a href=\"https://www.rolandgarros.com/en-us/players/39036-a.davidovich%20fokina\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 연도별 표에 따르면 2026년 그랜드슬램 단식 성적은 호주오픈 3회전, 롤랑가로스 2회전, 윔블던 4회전이고, 같은 페이지는 2026년 12월 23일 확인 시점 단식 순위를 16위로 표시합니다.</p><div class=\"table-wrapper\"><table><caption>알레한드로 다비도비치 포키나 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 23일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4회전</td><td>2025년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>8강</td><td>2021년</td></tr><tr><th scope=\"row\">윔블던</th><td>4회전</td><td>2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>4회전</td><td>2020년, 2022년</td></tr></tbody></table></div><div class=\"table-wrapper\"><table><caption>알레한드로 다비도비치 포키나 그랜드슬램 복식 대회별 최고 성적(같은 페이지 복식 표)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>2022년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전</td><td>2021년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2023년</td></tr></tbody></table></div><p>같은 페이지의 복식 표에는 US오픈 복식 본선 기록이 없습니다.</p>","faq":[{"question":"다비도비치 포키나의 ATP 투어 타이틀은 몇 개인가요?","answer":"롤랑가로스 공식 선수 페이지(2026년 12월 23일 확인) 기준 단식 3개, 복식 1개입니다. 단식은 모두 2026년에 땄습니다(마요르카, 청두, 상하이)."},{"question":"마스터스 1000 결승 성적은 어떤가요?","answer":"2022년 몬테카를로 결승에서 스테파노스 치치파스에게 3-6, 6-7(3)로 졌고, 2026년 상하이 결승에서 라파엘 호다르를 1-6, 7-6(5), 6-4로 꺾고 우승했습니다."},{"question":"그랜드슬램 단식 최고 성적은 무엇인가요?","answer":"2021년 롤랑가로스 8강입니다. 호주오픈(2025년), 윔블던(2026년), US오픈(2020년, 2022년)은 4회전이 최고입니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"단식 13위입니다. ATP 기사는 2026년 10월 상하이 우승 뒤 13위에 오른다고 전했고, 롤랑가로스 공식 선수 페이지도 최고 단식 순위를 13위로 표시합니다."}]}
     },
     'alex-michelsen': {
         name: '알렉스 미첼슨', nameEn: 'Alex Michelsen', country: 'United States', countryFlag: '🇺🇸', image: '/images/players/alex-michelsen.png', gender: 'male',
@@ -1751,63 +1500,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
     'gael-monfils': {
         name: '가엘 몽피스', nameEn: 'Gael Monfils', country: 'France', countryFlag: '🇫🇷', image: '/images/players/gael-monfils.png', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '코트 위의 쇼맨 "La Monf". 믿을 수 없는 운동신경과 화려한 플레이로 관중들을 열광시키는 테니스계 최고의 엔터테이너입니다.',
-        detailedProfile: {
-            faq: [
-                {
-                    question: "가엘 몽피스 선수의 플레이 스타일은 어떤가요?",
-                    answer: "가엘 몽피스 선수는 독특하고 강력한 플레이 스타일을 가지고 있으며, 팬들에게 깊은 인상을 주는 경기를 펼칩니다."
-                },
-                {
-                    question: "가엘 몽피스 선수의 주요 성과는 무엇인가요?",
-                    answer: "다양한 투어 대회에서 우수한 성적을 거두었으며, 꾸준히 상위 랭킹을 유지하고 있는 톱 클래스 선수입니다."
-                },
-                {
-                    question: "가엘 몽피스 선수는 어떤 국적의 선수인가요?",
-                    answer: "국제 무대에서 자국을 대표하여 활약하고 있는 자랑스러운 테니스 선수입니다."
-                },
-                {
-                    question: "가엘 몽피스 선수에 대한 재미있는 사실이 있나요?",
-                    answer: "경기장 밖에서도 팬들과 적극적으로 소통하며, 테니스 외에도 다양한 관심사를 가지고 있는 매력적인 선수입니다."
-                }
-            ],
-            oneLineSummary: '중력을 거스르는 점프와 믿을 수 없는 샷, 테니스 역사상 최고의 "슈퍼 히어로" 엔터테이너.',
-            whyNotable: `
-                <p><strong>"La Monf, 코트 위의 예술가"</strong></p>
-                <p>가엘 몽피스는 승패를 떠나 가장 보고 싶은 경기를 하는 선수입니다. 슬라이딩하며 치는 샷, 360도 회전 스매싱 등 묘기에 가까운 플레이로 관중들을 매료시킵니다.</p>
-                <p>단순한 쇼맨이 아니라 세계 랭킹 6위까지 올랐던 실력파이며, 30대 후반까지 투어 우승을 차지할 만큼 자기 관리가 철저했던 "살아있는 전설"이며, 2026 시즌을 끝으로 은퇴한다고 발표했습니다(ATP 기준).</p>
-            `,
-            playStyle: `
-                <p><strong>"카운터 펀처 + 아크로바틱 디펜더"</strong></p>
-                <p>엄청난 스피드와 탄력을 바탕으로 불가능해 보이는 공을 건져냅니다. 수비 위주의 플레이를 하다가 기습적으로 터뜨리는 강력한 포핸드는 그의 전매특허입니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>운동신경:</strong> NBA 선수를 연상시키는 점프력과 유연성은 타의 추종을 불허합니다.</li>
-                    <li><strong>포핸드:</strong> 시속 190km가 넘는 포핸드 위너를 칠 수 있는 파워를 감추고 있습니다.</li>
-                    <li><strong>쇼맨십:</strong> 관중의 호응을 유도하고 즐기는 스타성은 경기 분위기를 순식간에 반전시킵니다.</li>
-                </ul>
-            `,
-            hexagonStats: [
-                { name: '스피드 (Speed)', score: 10, description: '순간 스피드와 점프력은 역대 최고 수준.' },
-                { name: '엔터테인먼트 (Showmanship)', score: 10, description: '관중을 미치게 만드는 스타성.' },
-                { name: '수비 (Defense)', score: 9.5, description: '코트 어디서든 공을 넘겨보냄.' },
-                { name: '서브 (Serve)', score: 9, description: '최고 235km/h에 달하는 강서브 보유.' },
-                { name: '집중력 (Focus)', score: 7, description: '분위기에 휩쓸려 경기를 내줄 때가 있음.' },
-                { name: '전술 (Tactics)', score: 7.5, description: '본능에 의존하는 경향이 강함.' }
-            ],
-            growthStory: `
-                <p>프랑스 파리 출신으로 아버지는 과들루프, 어머니는 마르티니크 출신입니다. 주니어 시절 3개 그랜드슬램을 석권하며 '천재' 소리를 들었습니다.</p>
-                <p>프로 데뷔 후 잦은 부상으로 기대만큼의 성적을 못 냈다는 평도 있지만, 20년 가까이 Top 100을 유지하며 롱런하고 있습니다. 동료 선수 엘리나 스비톨리나와 결혼하여 '테니스 부부'로도 유명합니다.</p>
-            `,
-            signatureMatch: {
-                title: '2014 US 오픈 8강 vs 로저 페더러',
-                date: '2014. 09. 05',
-                description: '비록 2-3으로 역전패했지만, 몽피스의 재능이 폭발한 경기. 페더러를 벼랑 끝까지 몰아붙이며 매치 포인트까지 잡았던, US 오픈 역사상 가장 재미있는 경기 중 하나로 꼽힙니다.'
-            },
-            recentForm: `
-                <p><strong>"즐기는 베테랑"</strong></p>
-                <p>2023년 스톡홀름 오픈 우승으로 12년 연속 투어 결승 진출 기록을 세웠습니다. 승패에 연연하기보다 테니스 자체를 즐기며 황혼기를 불태우고 있습니다.</p>
-            `
-        }
+        longBio: "프랑스 파리 출신의 오른손잡이 선수로, 2026 시즌을 끝으로 은퇴했습니다. 2008년 롤랑가로스와 2016년 US오픈에서 4강에 올랐고, 마스터스 1000 결승에 세 번(2009·2010년 파리, 2016년 몬테카를로) 진출했습니다. ATP 투어 단식 타이틀은 13개, 커리어 최고 순위는 2016년 6위입니다(ATP 공식 기사 기준).",
+        detailedProfile: {"oneLineSummary":"2026 시즌을 끝으로 은퇴한 프랑스의 가엘 몽피스, ATP 투어 단식 타이틀 13개와 커리어 최고 6위(2016년)를 남겼습니다.","whyNotable":"<p>가엘 몽피스(Gael Monfils)는 프랑스 파리 출신의 오른손잡이 선수였습니다. <a href=\"https://www.atptour.com/en/news/monfils-retirement-tribute-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 헌정 기사</a>에 따르면 그는 2025년 10월 2026 시즌을 마지막 시즌으로 삼겠다고 발표했고, <a href=\"https://www.atptour.com/en/news/monfils-us-open-2026-farewell\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>에 따르면 2026년 9월 3일(목) US오픈 2회전에서 러너 티엔(Learner Tien)에게 3-6, 4-6, 3-6으로 지며 그랜드슬램 커리어를 마쳤습니다(경기일: <a href=\"https://www.usopen.org/amp/en_US/news/articles/2026-09-02/2026_us_open_match_preview_learner_tien_vs_gael_monfils.html\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 공식 프리뷰</a>는 2회전이 목요일이라고 적었고, <a href=\"https://www.usopen.org/amp/en_US/news/articles/2026-09-03/who_won_on_thursday_at_the_2026_us_open_results_and_highlights.html\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 공식 9월 3일 목요일 결과 기사</a>가 티엔의 승리를 전했습니다). <a href=\"https://www.atptour.com/en/news/monfils-paris-2026-farewell-ceremony\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 파리 고별 행사 기사</a>에 따르면 이 경기가 그의 마지막 투어 경기였습니다. 2026년 11월 3일 롤렉스 파리 마스터스에서 고별 행사가 열렸습니다(<a href=\"https://www.atptour.com/en/news/monfils-paris-2026-farewell-ceremony\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</p><ul><li><a href=\"https://www.atptour.com/en/news/monfils-paris-2026-farewell-ceremony\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 파리 고별 행사 기사</a>: 프로 22년, 커리어 최고 6위(2016년), 투어 타이틀 13개, 그 밖의 투어 결승 22번, 투어 588승, 마스터스 1000 146승(프랑스 선수 최다)</li><li><a href=\"https://www.atptour.com/en/news/monfils-retirement-tribute-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 헌정 기사</a>: 2004년 주니어 메이저 첫 세 대회를 우승하고 주니어 세계 1위로 시즌을 마쳤고, 2016년 ATP 파이널스에 출전했습니다.</li></ul><h3>그랜드슬램·마스터스 1000·ATP 파이널스·올림픽 결승</h3><div class=\"table-wrapper\"><table><caption>가엘 몽피스의 그랜드슬램·마스터스 1000·ATP 파이널스·올림픽 결승(단식)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과·상대·스코어</th></tr></thead><tbody><tr><th scope=\"row\">2009년</th><td>파리 마스터스 1000</td><td>결승 진출, 노바크 조코비치(Novak Djokovic)에게 2-6, 7-5, 6-7(3) 패(<a href=\"https://www.rolexparismasters.com/en/news/article/40-years-rolex-paris-masters-anniversary-celebration-series-decade-2006-2015-novak-djokovic\" target=\"_blank\" rel=\"noopener noreferrer\">롤렉스 파리 마스터스 공식 기사</a>)</td></tr><tr><th scope=\"row\">2010년</th><td>파리 마스터스 1000</td><td>결승 진출, 로빈 쇠데를링(Robin Söderling)에게 1-6, 6-7(1) 패(같은 기사)</td></tr><tr><th scope=\"row\">2016년</th><td>몬테카를로 마스터스 1000</td><td>결승 진출, 라파엘 나달(Rafael Nadal)에게 5-7, 7-5, 0-6 패(스코어: <a href=\"https://montecarlotennismasters.com/en/live-now-nadal-leads-monfils/\" target=\"_blank\" rel=\"noopener noreferrer\">몬테카를로 마스터스 공식 결승 기사</a>·<a href=\"https://www.atptour.com/en/news/nadal-reflects-on-monte-carlo-2016-title\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>, 연도: <a href=\"https://www.atptour.com/en/news/monfils-reaction-monte-carlo-2026-tuesday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 4월 기사</a>)</td></tr></tbody></table></div><p>ATP 헌정 기사도 마스터스 1000 결승을 이 세 번(2009년·2010년 파리, 몬테카를로)으로 적었고, <a href=\"https://www.atptour.com/en/news/monfils-reaction-monte-carlo-2026-tuesday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 몬테카를로 기사</a>는 몬테카를로 결승이 2016년이었다고 밝혔습니다. <a href=\"https://www.rolandgarros.com/en-us/players/9525-g.monfils\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 그랜드슬램 표 기준으로 단식 결승은 없고, 복식은 2회전이 최고입니다. 같은 페이지 기준 ATP 복식 타이틀은 0개입니다. 이 표는 단식 결승만 담았습니다.</p>","playStyle":"<p>공식 자료는 선수의 기술을 점수로 매기지 않으므로 이 페이지도 샷별 평가를 하지 않습니다. ATP는 2026년 11월 3일 헌정 기사에 \"Gael Monfils: Two decades of La Monf magic\"(가엘 몽피스: 20년에 걸친 La Monf의 마법)이라는 제목을 달았습니다(<a href=\"https://www.atptour.com/en/news/monfils-retirement-tribute-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 헌정 기사</a>). 같은 기사는 그가 \"몸의 한계와 코트의 기하학을 시험하며 쇼를 펼치는 것을 좋아했다\"고, 또 \"전 세계 관중을 사로잡는 것을 무엇보다 좋아했다\"고 적었습니다.</p><h3>경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\"><table><caption>긴 랠리를 볼 때 쓰는 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">10구 이상 랠리</th><td>이긴 수와 진 수 표시</td></tr><tr><th scope=\"row\">수비에서 공격으로 바뀐 포인트</th><td>장면과 점수 적기</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>만든 수와 살린 수 기록</td></tr></tbody></table></div>","growthStory":"<p><a href=\"https://www.atptour.com/en/news/monfils-retirement-tribute-2026\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 헌정 기사</a>에 따르면 2005년 소포트에서 첫 투어 타이틀을 땄고, 2008년 롤랑가로스에서 첫 그랜드슬램 4강에 올랐습니다. 롤랑가로스에서는 19번 출전해 40승을 거뒀고, 그랜드슬램 8강에 모두 10번 올랐습니다. 2016년 커리어 최고 6위에 올랐고 같은 해 US오픈 4강에 진출했으며, 2025년 38세에 오클랜드에서 우승했습니다.</p><h3>투어 결승 공식 집계</h3><ul><li>ATP 투어 단식 타이틀 13개, 복식 타이틀 0개: <a href=\"https://www.rolandgarros.com/en-us/players/9525-g.monfils\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>(2026년 12월 23일 확인)</li><li>투어 결승 성적 13승 22패: <a href=\"https://www.atptour.com/en/news/monfils-paris-2026-farewell-ceremony\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 파리 고별 행사 기사</a>(2026년 11월)의 \"타이틀 13개, 그 밖의 결승 22번\"을 바탕으로 이 페이지가 계산한 것입니다.</li><li>위에 이름을 든 소포트(2005년), 오클랜드(2025년) 타이틀은 공식 기사에 나온 것 중 일부입니다.</li></ul>","signatureMatch":{"title":"2016 몬테카를로 마스터스 1000 결승 vs 라파엘 나달","date":"2016년(결승은 일요일)","description":"몽피스는 2016년 몬테카를로 마스터스 1000 결승에서 라파엘 나달(Rafael Nadal)에게 5-7, 7-5, 0-6으로 졌습니다(<a href=\"https://www.atptour.com/en/news/monfils-reaction-monte-carlo-2026-tuesday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 4월 기사</a>가 2016년 결승 진출과 나달전 패배를 확인). <a href=\"https://montecarlotennismasters.com/en/live-now-nadal-leads-monfils/\" target=\"_blank\" rel=\"noopener noreferrer\">몬테카를로 마스터스 공식 결승 기사</a>에 따르면 흐린 일요일 오후에 열린 이 경기에서 나달은 여섯 번째 세트 포인트 끝에 73분 만에 첫 세트를 7-5로 가져갔고, 몽피스는 강한 포핸드로 맞서 2세트에서 세 번째 브레이크로 6-5를 만든 뒤 서비스 게임을 지켜 세트를 따냈습니다. 마지막 세트는 나달이 6-0으로 이겼습니다. ATP 헌정 기사는 이 대회를 그의 마스터스 1000 결승 세 번 가운데 하나로 꼽았습니다.","sourceUrl":"https://montecarlotennismasters.com/en/live-now-nadal-leads-monfils/"},"fanAppeal":"<p><a href=\"https://www.atptour.com/en/news/monfils-paris-2026-farewell-ceremony\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>에 따르면 2026년 11월 3일 파리 마스터스 센터 코트에서 열린 고별 행사에서 그는 \"작별 인사를 하기가 매우 어려운 순간\"이라고 말했습니다. <a href=\"https://www.atptour.com/en/news/monfils-us-open-2026-farewell\" target=\"_blank\" rel=\"noopener noreferrer\">ATP US오픈 기사</a>는 그가 은퇴 뒤 스위스 자산관리 회사와 계약해 금융 분야 일을 할 계획이라고 전했습니다.</p>","recentForm":"<p>은퇴한 선수이므로 현재 순위는 적지 않습니다. <a href=\"https://www.rolandgarros.com/en-us/players/9525-g.monfils\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 연도별 표에 따르면 마지막 시즌인 2026년 그랜드슬램 단식 성적은 호주오픈·롤랑가로스 1회전, US오픈 2회전이었습니다. <a href=\"https://www.atptour.com/en/news/monfils-paris-2026-farewell-ceremony\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 파리 고별 행사 기사</a>에 따르면 마지막 투어 경기는 2026년 9월 3일(목) US오픈 2회전 러너 티엔전이었습니다(경기일은 <a href=\"https://www.usopen.org/amp/en_US/news/articles/2026-09-02/2026_us_open_match_preview_learner_tien_vs_gael_monfils.html\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 공식 프리뷰</a> 기준). <a href=\"https://www.atptour.com/en/news/monfils-us-open-2026-farewell\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>에 따르면 US오픈 본선 18번 출전 성적은 34승 18패입니다.</p><div class=\"table-wrapper\"><table><caption>가엘 몽피스 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 23일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>8강</td><td>2016년, 2022년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4강</td><td>2008년</td></tr><tr><th scope=\"row\">윔블던</th><td>4회전</td><td>2018년</td></tr><tr><th scope=\"row\">US오픈</th><td>4강</td><td>2016년</td></tr></tbody></table></div><div class=\"table-wrapper\"><table><caption>가엘 몽피스 그랜드슬램 복식 대회별 최고 성적(같은 페이지 복식 표)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>2006년, 2014년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2007년, 2010년</td></tr><tr><th scope=\"row\">US오픈</th><td>1회전</td><td>2005년, 2010년, 2011년</td></tr></tbody></table></div><p>같은 페이지의 복식 표에는 윔블던 복식 본선 기록이 없습니다.</p>","faq":[{"question":"가엘 몽피스는 은퇴했나요?","answer":"네. ATP는 2025년 10월 그가 2026 시즌을 마지막으로 삼겠다고 발표했다고 전했습니다. 2026년 9월 3일(목) US오픈 2회전에서 러너 티엔에게 진 경기가 마지막 투어 경기였고, 11월 3일 파리 마스터스에서 고별 행사가 열렸습니다."},{"question":"ATP 투어 단식 타이틀은 몇 개인가요?","answer":"13개입니다(ATP 기사, 롤랑가로스 공식 선수 페이지). 첫 타이틀은 2005년 소포트, 마지막으로 이름이 확인되는 타이틀은 2025년 오클랜드입니다."},{"question":"마스터스 1000 결승에 오른 적이 있나요?","answer":"세 번 올랐습니다. 2009년 파리에서 노바크 조코비치에게, 2010년 파리에서 로빈 쇠데를링에게, 2016년 몬테카를로에서 라파엘 나달에게 졌습니다. 세 번 모두 결승 진출에 그쳤습니다."},{"question":"그랜드슬램 단식 최고 성적은 무엇인가요?","answer":"롤랑가로스 4강(2008년)과 US오픈 4강(2016년)입니다. 호주오픈은 8강(2016년, 2022년), 윔블던은 4회전(2018년)이 최고입니다."}]}
     },
     'matteo-berrettini': {
         name: '마테오 베레티니', nameEn: 'Matteo Berrettini', country: 'Italy', countryFlag: '🇮🇹', image: '/images/players/matteo-berrettini.png', gender: 'male',
@@ -1819,63 +1513,8 @@ export const MALE_PLAYERS: Record<string, PlayerData> = {
         image: '/images/players/felix-auger-aliassime.png',
         name: '펠릭스 오제 알리아심', nameEn: 'Felix Auger-Aliassime', country: 'Canada', countryFlag: '🇨🇦', gender: 'male',
         plays: 'Right-handed', backhand: 'Two-handed',
-        longBio: '캐나다의 차세대 리더. 완벽한 신체 조건과 성실함, 그리고 폭발적인 재능을 겸비한 "FA2". 토니 나달의 지도를 받으며 계속 성장 중입니다.',
-        detailedProfile: {
-            faq: [
-                {
-                    question: "펠릭스 오제 알리아심 선수의 플레이 스타일은 어떤가요?",
-                    answer: "펠릭스 오제 알리아심 선수는 독특하고 강력한 플레이 스타일을 가지고 있으며, 팬들에게 깊은 인상을 주는 경기를 펼칩니다."
-                },
-                {
-                    question: "펠릭스 오제 알리아심 선수의 주요 성과는 무엇인가요?",
-                    answer: "다양한 투어 대회에서 우수한 성적을 거두었으며, 꾸준히 상위 랭킹을 유지하고 있는 톱 클래스 선수입니다."
-                },
-                {
-                    question: "펠릭스 오제 알리아심 선수는 어떤 국적의 선수인가요?",
-                    answer: "국제 무대에서 자국을 대표하여 활약하고 있는 자랑스러운 테니스 선수입니다."
-                },
-                {
-                    question: "펠릭스 오제 알리아심 선수에 대한 재미있는 사실이 있나요?",
-                    answer: "경기장 밖에서도 팬들과 적극적으로 소통하며, 테니스 외에도 다양한 관심사를 가지고 있는 매력적인 선수입니다."
-                }
-            ],
-            oneLineSummary: '나달의 스승 토니 나달이 선택한 재능, 완벽한 피지컬과 성실함으로 무장한 캐나다의 영건.',
-            whyNotable: `
-                <p><strong>"준비된 슈퍼스타"</strong></p>
-                <p>펠릭스 오제 알리아심은 주니어 시절부터 '완성형 선수'로 평가받았습니다. ATP 투어 결승에서 8연패를 당하는 불운의 징크스도 있었지만, 이를 극복하고 2022년 한 해에만 4승을 쓸어 담으며 알을 깨고 나왔습니다.</p>
-                <p>라파엘 나달을 키워낸 '토니 나달'이 코치로 합류했다는 사실만으로도 그의 잠재력이 얼마나 큰지 알 수 있습니다.</p>
-            `,
-            playStyle: `
-                <p><strong>"다재다능한 올라운더 (Athletic All-Rounder)"</strong></p>
-                <p>큰 키(193cm)와 유연함, 스피드를 모두 갖춘 완벽한 피지컬에서 나오는 테니스를 구사합니다. 특별한 약점이 없는 것이 강점입니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>서브:</strong> 매우 부드러운 폼에서 나오는 강서브는 정확도와 파워를 모두 겸비했습니다.</li>
-                    <li><strong>포핸드:</strong> 타점을 앞에서 잡아 채는 공격적인 포핸드로 경기를 주도합니다.</li>
-                    <li><strong>움직임:</strong> 큰 키에도 불구하고 풋워크가 매우 가볍고 빠릅니다.</li>
-                </ul>
-            `,
-            hexagonStats: [
-                { name: '피지컬 (Physicality)', score: 9.5, description: '현대 테니스에 최적화된 신체 조건.' },
-                { name: '서브 (Serve)', score: 9, description: '에이스 생산 능력이 탁월함.' },
-                { name: '포핸드 (Forehand)', score: 9, description: '공격의 시발점이자 마무리 무기.' },
-                { name: '스피드 (Speed)', score: 9, description: '코트 커버리지가 매우 좋음.' },
-                { name: '멘탈 (Mental)', score: 8, description: '결승전 징크스는 극복했으나 기복이 있음.' },
-                { name: '백핸드 (Backhand)', score: 8, description: '견고하지만 결정력은 포핸드보다 낮음.' }
-            ],
-            growthStory: `
-                <p>캐나다 몬트리올 출신으로 아버지는 토고, 어머니는 캐나다인입니다. 14세에 챌린저 투어 본선 승리를 거두며 최연소 기록을 갈아치웠습니다.</p>
-                <p>데뷔 초 '결승전 전패'라는 꼬리표가 따라다녔으나, 끊임없는 노력과 멘탈 관리로 2022년 로테르담 오픈에서 첫 우승을 차지하며 징크스를 깼습니다. 캐나다 국가대표로서 데이비스 컵 우승을 이끌기도 했습니다.</p>
-            `,
-            signatureMatch: {
-                title: '2022 US 오픈 2라운드 vs 잭 드레이퍼',
-                date: '2022. 09. 01',
-                description: '그의 잠재력이 폭발했던 시기. 압도적인 기량으로 상대를 제압하며 생애 첫 그랜드슬램 4강(2021 US 오픈)에 이어 꾸준한 메이저 경쟁력을 증명했습니다.'
-            },
-            recentForm: `
-                <p><strong>"재도약 준비"</strong></p>
-                <p>2023년 부상 등으로 잠시 주춤하며 랭킹이 떨어졌지만, 2024년 마드리드 마스터스 결승에 진출하며 다시 폼을 끌어올리고 있습니다. 언제든 Top 5에 복귀할 수 있는 저력을 가진 선수입니다.</p>
-            `
-        }
+        longBio: "캐나다 몬트리올 출신의 오른손잡이 선수. 2024년 마드리드와 2025년 파리 마스터스 1000 결승에 올랐고, US오픈 4강(2021년, 2025년)이 그랜드슬램 최고 성적입니다. 2026년 6월 커리어 최고 단식 4위에 올랐으며 ATP 투어 단식 타이틀은 9개입니다(2026년 12월 ATP 바이오·롤랑가로스 공식 선수 페이지 기준).",
+        detailedProfile: {"oneLineSummary":"캐나다의 펠릭스 오제 알리아심, 2024년 마드리드와 2025년 파리 마스터스 1000 결승 진출, 2026년 6월 커리어 최고 단식 4위.","whyNotable":"<p>펠릭스 오제 알리아심(Felix Auger-Aliassime)은 2000년 8월 8일 캐나다 몬트리올에서 태어난 오른손잡이 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/36701-f.auger-aliassime\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.93m, 최고 단식 순위 4위, 최고 복식 순위 60위, ATP 투어 단식 타이틀 9개와 복식 타이틀 1개를 표시합니다(2026년 12월 23일 확인).</p><ul><li><a href=\"https://www.atptour.com/en/players/felix-auger-aliassime/ag37/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 26일 갱신본)에 따르면 2026년 6월 롤랑가로스 8강 뒤 커리어 최고 4위에 올랐습니다.</li><li>같은 바이오는 그가 2021년 캐나다 남자 선수로 처음 US오픈 단식 4강에 올랐다고 적었습니다.</li><li>2026년 2월 몽펠리에 우승으로 오픈 시대 캐나다 선수 최다 투어 타이틀 기록에서 밀로시 라오니치를 넘어섰습니다(<a href=\"https://www.atptour.com/en/news/auger-aliassime-mannarino-montpellier-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>).</li></ul><h3>그랜드슬램·마스터스 1000·ATP 파이널스·올림픽 결승</h3><div class=\"table-wrapper\"><table><caption>펠릭스 오제 알리아심의 그랜드슬램·마스터스 1000·ATP 파이널스·올림픽 결승(단식)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과·상대·스코어</th></tr></thead><tbody><tr><th scope=\"row\">2024년</th><td>마드리드 마스터스 1000</td><td>결승 진출, 안드레이 루블료프(Andrey Rublev)에게 6-4, 5-7, 5-7 패(5월 5일, <a href=\"https://www.atptour.com/en/news/rublev-felix-madrid-2024-sunday-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>)</td></tr><tr><th scope=\"row\">2025년</th><td>파리 마스터스 1000</td><td>결승 진출, 야닉 시너(Jannik Sinner)에게 4-6, 6-7(4) 패(11월 2일, <a href=\"https://www.atptour.com/en/news/sinner-auger-aliassime-paris-2025-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>)</td></tr></tbody></table></div><p>ATP 바이오에 따르면 2025년에는 ATP 파이널스에서 4강에 올랐습니다. 그랜드슬램 결승과 이 등급의 복식 결승 기록은 없습니다(롤랑가로스 공식 선수 페이지의 그랜드슬램 단식·복식 표 기준).</p>","playStyle":"<p>공식 자료는 선수의 기술을 점수로 매기지 않으므로 이 페이지도 샷별 평가를 하지 않습니다. <a href=\"https://www.atptour.com/en/players/felix-auger-aliassime/ag37/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에서 본인이 꼽은 좋아하는 샷은 포핸드, 좋아하는 코트는 하드 코트입니다. <a href=\"https://www.atptour.com/en/news/auger-aliassime-mannarino-montpellier-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2026년 몽펠리에 결승 기사</a>는 9개 타이틀 중 8개가 실내 하드 코트에서 나왔다고 전했습니다.</p><h3>경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\"><table><caption>실내 하드 코트 경기를 볼 때 쓰는 기록표(빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th></tr></thead><tbody><tr><th scope=\"row\">첫 서비스 뒤 포인트</th><td>게임마다 이긴 수와 진 수 표시</td></tr><tr><th scope=\"row\">포핸드로 끝난 포인트</th><td>위너와 실수를 나눠 적기</td></tr><tr><th scope=\"row\">브레이크 포인트</th><td>만든 수와 살린 수 기록</td></tr></tbody></table></div>","growthStory":"<p><a href=\"https://www.atptour.com/en/players/felix-auger-aliassime/ag37/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 다섯 살 때 테니스 코치인 아버지와 함께 테니스를 시작했습니다. 2019년에는 리우데자네이루에서 ATP 500 최연소 결승 진출 기록을 세웠고, 2022년에는 로테르담에 이어 피렌체·안트베르펜·바젤에서 3주 연속 우승하며 한 시즌 60승을 올렸습니다. 같은 해 ATP컵, 레이버컵, 데이비스컵 단체 우승에도 함께했습니다. 2025년에는 애들레이드·몽펠리에·브뤼셀에서 우승했습니다.</p><h3>투어 타이틀 공식 집계</h3><ul><li>ATP 투어 단식 타이틀 9개, 복식 타이틀 1개: <a href=\"https://www.rolandgarros.com/en-us/players/36701-f.auger-aliassime\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>(2026년 12월 23일 확인)</li><li>9번째 타이틀은 2026년 2월 8일 몽펠리에 결승에서 아드리안 마나리노(Adrian Mannarino)를 6-3, 7-6(4)으로 꺾고 딴 것입니다(<a href=\"https://www.atptour.com/en/news/auger-aliassime-mannarino-montpellier-2026-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>).</li><li>위에 이름을 든 500·250 대회 타이틀은 공식 자료에 나온 것 중 일부입니다.</li></ul>","signatureMatch":{"title":"2025 파리 마스터스 1000 결승 vs 야닉 시너","date":"2025년 11월 2일","description":"오제 알리아심은 두 번째 마스터스 1000 결승에서 야닉 시너(Jannik Sinner)에게 4-6, 6-7(4)로 졌습니다. ATP 기사는 그가 2세트에서 맞은 브레이크 포인트 5개를 모두 막았다고 전했습니다.","sourceUrl":"https://www.atptour.com/en/news/sinner-auger-aliassime-paris-2025-final"},"fanAppeal":"<p><a href=\"https://www.atptour.com/en/players/felix-auger-aliassime/ag37/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>는 그가 아버지의 고향 토고의 어린이 교육을 돕기 위해 BNP 파리바 오픈에서 딴 포인트마다 5달러를 기부해 왔다고 소개합니다. 같은 바이오에 따르면 피아노를 치고, 아이스하키 팀 몬트리올 캐나디언스를 응원하며, 2022년 캐나다 올해의 남자 선수상(라이어널 코나커상)을 받았습니다.</p>","recentForm":"<p><a href=\"https://www.rolandgarros.com/en-us/players/36701-f.auger-aliassime\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>의 연도별 표에 따르면 2026년 그랜드슬램 단식 성적은 호주오픈 1회전, 롤랑가로스·윔블던 8강, US오픈 2회전입니다. 같은 페이지는 2026년 12월 23일 확인 시점 단식 순위를 17위로 표시합니다.</p><div class=\"table-wrapper\"><table><caption>펠릭스 오제 알리아심 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 23일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>8강</td><td>2022년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>8강</td><td>2026년</td></tr><tr><th scope=\"row\">윔블던</th><td>8강</td><td>2021년, 2026년</td></tr><tr><th scope=\"row\">US오픈</th><td>4강</td><td>2021년, 2025년</td></tr></tbody></table></div><div class=\"table-wrapper\"><table><caption>펠릭스 오제 알리아심 그랜드슬램 복식 대회별 최고 성적(같은 페이지 복식 표)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>2021년</td></tr></tbody></table></div><p>같은 페이지의 복식 표에는 롤랑가로스·윔블던·US오픈 복식 본선 기록이 없습니다.</p>","faq":[{"question":"펠릭스 오제 알리아심의 ATP 투어 단식 타이틀은 몇 개인가요?","answer":"롤랑가로스 공식 선수 페이지(2026년 12월 23일 확인) 기준 단식 9개, 복식 1개입니다. 9번째 단식 타이틀은 2026년 2월 몽펠리에에서 땄습니다."},{"question":"마스터스 1000 결승에 오른 적이 있나요?","answer":"두 번 올랐습니다. 2024년 마드리드에서 안드레이 루블료프에게 6-4, 5-7, 5-7로, 2025년 파리에서 야닉 시너에게 4-6, 6-7(4)로 졌습니다."},{"question":"그랜드슬램 단식 최고 성적은 무엇인가요?","answer":"US오픈 4강(2021년, 2025년)입니다. 호주오픈(2022년), 롤랑가로스(2026년), 윔블던(2021년, 2026년)은 8강이 최고입니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"ATP 공식 바이오에 따르면 2026년 6월 단식 4위입니다. 롤랑가로스 공식 선수 페이지의 최고 복식 순위는 60위입니다."}]}
     },
 
     'denis-shapovalov': {

@@ -1,0 +1,439 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-23T22:16:04+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "batch 42 group M (failed route re-reviewed after fix in review-R2.json)",
+  "sourceAccess": "Re-read with WebFetch: rolandgarros.com player pages (Dimitrov 19689, Monfils 9525); ATP Dimitrov bio; ATP articles on Cincinnati 2017, Finals 2017, Paris 2023, Miami 2024 finals, Indian Wells 2026 (Atmane), Wimbledon 2026 feature, Berrettini 3R and Fery 4R; ATP Monfils tribute, Paris farewell ceremony, US Open 2026 farewell, Monte-Carlo 2026 reaction, Nadal Monte-Carlo 2016; usopen.org Tien-Monfils preview and Thursday 3 Sep results; montecarlotennismasters.com final report; rolexparismasters.com 40-years article. ATP news searches for Dimitrov and Monfils doubles finals found no Masters 1000/Slam/Finals/Olympic doubles final (both 0 doubles titles on RG pages). Not re-opened: wimbledon.com Mensik article (accepted from first review; content now only uses the surname).",
+  "items": [
+    {
+      "route": "/players/alex-de-minaur",
+      "contentHash": "8f35d52c103b9b0aa164e249383d6c17cda459f2d05bebf6ec606cc8b516e8f0",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "큰 대회 결승표(2023 토론토 단식 준우승 4-6, 1-6, 2020 신시내티 복식 우승 6-2, 7-5)가 ATP·테니스 오스트레일리아 기사와 일치하고, 2026년 파리 결승(알카라스-셸턴)과 파이널스 결승(알카라스-즈베레프)에도 드 미노가 없어 누락이 없습니다.",
+        "그랜드슬램 단식·복식 대회별 최고 성적과 연도가 롤랑가로스 공식 선수 페이지 표와 모두 일치합니다.",
+        "단식 타이틀 11개·복식 1개, 커리어 최고 5위(2026년 7월)가 RG 페이지와 ATP 바이오(2026-08-26 갱신)로 확인되고, 빈·베이징·스헤르토헨보스·상하이 등 바이오 이후 경기도 ATP 기사와 날짜·스코어가 맞습니다.",
+        "'모든 결승'을 나열한다고 주장하지 않고 500·250 결승은 '일부 선택'이라고 정직하게 표시했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory 첫 문단 '2024년에는 ... 그랜드슬램 4개 대회 연속 8강'",
+          "reason": "ATP 바이오의 4개 대회 연속 8강은 2024 롤랑가로스·윔블던·US오픈과 2025 호주오픈입니다. 2024년 문장 안에 넣어 2024년에 4개 대회 모두 8강에 오른 것처럼 읽힙니다(2024 호주오픈은 4회전).",
+          "fix": "'2024년 롤랑가로스·윔블던·US오픈과 2025년 호주오픈까지 그랜드슬램 4개 대회 연속 8강'으로 고치기."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory '투어 결승 공식 집계' 결승 패배 목록의 2026년 스헤르토헨보스",
+          "reason": "마이흐르자크에게 진 결승에 직접 출처 링크가 없습니다(검토자는 ATP 결승 기사 제목으로 확인).",
+          "fix": "ATP 기사 https://www.atptour.com/en/news/de-minaur-majchrzak-shertogenbosch-2026-final-report 링크를 붙이기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "growthStory 공식 집계 / recentForm",
+          "reason": "투어 결승 총수나 결승 전적 같은 공식 집계가 없고(타이틀 수만 있음), ATP 기사가 언급한 2026년 토리노(파이널스) 레이스·출전 여부가 최근 흐름에 빠져 있습니다.",
+          "fix": "공식 페이지에서 결승 총수를 확인할 수 있으면 날짜와 함께 추가하고, 2026년 파이널스 출전 결과를 ATP 기사로 한 줄 보태기."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 500·250 목록",
+          "reason": "2019~2022년 타이틀(시드니·주하이·애틀랜타·안탈리아·이스트본 등)과 2024년 스헤르토헨보스 우승이 이름으로 나오지 않아 11개 중 5개만 추적됩니다.",
+          "fix": "나머지 타이틀을 공식 페이지로 확인해 연도·대회만이라도 나열하기(선택)."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle '경기 관전 기록표(편집부 정리)'",
+          "reason": "선수와 무관한 일반 관전 기록표가 분량을 채우는 성격이고, 한국어 표기 '드 미노'는 국내 매체 표기(드미노어 등)와 달라 검색 독자에게 낯섭니다.",
+          "fix": "관전표를 줄이거나 선수 기록과 연결하고, 본문 첫 언급에 다른 표기를 괄호로 병기하기."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-deminaur",
+          "url": "https://www.rolandgarros.com/en-us/players/36276-a.de-minaur",
+          "official": true,
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "출생지 시드니, 1.82m, 오른손",
+            "현재 11위, 최고 5위",
+            "단식 11·복식 1 타이틀",
+            "그랜드슬램 단식·복식 연도별 표"
+          ]
+        },
+        {
+          "id": "atp-bio-deminaur",
+          "url": "https://www.atptour.com/en/players/alex-de-minaur/dh58/bio",
+          "official": true,
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2026-08-26 갱신, 2026년 7월 최고 5위, 11개 타이틀",
+            "2018 신인상, 2020 신시내티 복식(카레뇨 부스타), 2020 US오픈 첫 8강",
+            "2022 데이비스컵 6-1, 2023 아카풀코·토론토, 2024 연말 9위, 4개 대회 연속 8강(2024 RG·W·USO+2025 AO)",
+            "2025 워싱턴 챔피언십 포인트 3개, 연말 7위, 56승, 파이널스 2024·2025, 레이버컵 2022·2025, 넥스트젠 준우승 2회"
+          ]
+        },
+        {
+          "id": "atp-toronto-2023",
+          "url": "https://www.atptour.com/en/news/de-minaur-sinner-toronto-2023-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2023-08-13(일) 시너 6-4, 6-1 승(본문)",
+            "첫 마스터스 1000 결승, 이전 8강 없음, '돌파구 주간', 로스카보스 결승 후 첫 연속 결승"
+          ]
+        },
+        {
+          "id": "ta-cincy-2020",
+          "url": "https://www.tennis.com.au/news/2020/08/30/alex-de-minaur-claims-first-atp-doubles-title",
+          "official": true,
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2020 웨스턴앤서던오픈 복식 우승, 카레뇨 부스타와, 머리·스쿱스키 상대 6-2, 7-5"
+          ]
+        },
+        {
+          "id": "atp-vienna-2026",
+          "url": "https://www.atptour.com/en/news/alcaraz-de-minaur-vienna-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2026-11-01(일) 알카라스 6-1, 6-4 승",
+            "결승 전 실내 10전 전승"
+          ]
+        },
+        {
+          "id": "atp-beijing-2026",
+          "url": "https://www.atptour.com/en/news/de-minaur-beijing-2026-final-reaction",
+          "official": true,
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "베이징 결승 6-7(3), 0-1에서 사타구니(내전근) 부상 기권",
+            "로테르담이 11번째 타이틀, 스헤르토헨보스 결승"
+          ]
+        },
+        {
+          "id": "atp-shanghai-2026",
+          "url": "https://www.atptour.com/en/news/zverev-de-minaur-shanghai-2026-qf",
+          "official": true,
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2026-10-15 상하이 8강 즈베레프 6-4, 6-4 승"
+          ]
+        },
+        {
+          "id": "atp-finals-2026-results",
+          "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-results",
+          "official": true,
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2026 파이널스 결승 알카라스-즈베레프, 복식 아리바주·올리베티(드 미노 결승 없음)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/grigor-dimitrov",
+      "contentHash": "4ceedfd3d92c88545f81c0c99ed25f8b4fbbe64aa19e9653c9d3557568233430",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 검토의 거부 사유였던 인디언웰스 서술이 고쳐졌습니다: ATP 기사대로 2026년 3월 5일(목) 1회전에서 아트만을 6-4, 5-7, 6-4로 이기고 2회전에서 1번 시드 알카라스를 만났으며, ATP 특집 기사대로 알카라스에게 졌다고 적었고, '3회전·최고 성적' 표현은 사라졌습니다.",
+        "2026 윔블던 4회전 패배(7월 6일 월요일, 와일드카드 아서 페리에게 7-5, 3-6, 4-6, 6-4, 7-6(10-7)로 패배)가 ATP 기사와 날짜·스코어·상대 이름까지 일치합니다. 3회전 베레티니전(7월 4일 토요일)도 맞습니다.",
+        "큰 대회 결승 표 4건(2017 신시내티 8월 20일 6-3, 7-5 / 2017 파이널스 11월 19일 7-5, 4-6, 6-3 / 2023 파리 11월 5일 4-6, 3-6 / 2024 마이애미 3월 31일 3-6, 1-6)이 ATP 결승 기사 4건, ATP 바이오의 마스터스 1000 결승 3회 정리와 모두 맞습니다.",
+        "그랜드슬램 단식·복식 최고 성적과 연도, 2026년 슬램 성적(호주 1R, 윔블던 4R, US 1R), 현재 137위·최고 3위·단식 9·복식 0 타이틀이 롤랑가로스 공식 선수 페이지와 일치합니다.",
+        "'야쿠프 멘시크'를 공식 페이지에 나온 대로 '멘시크(Mensik)'로 줄였고, 관전용 빈 표를 공식 기록과 연결된 4강 표로 바꿨습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory 첫 문장 '아버지 디미타르에게서 아주 어릴 때 테니스를 배웠습니다'",
+          "reason": "검토자가 연 ATP 바이오에는 아버지가 테니스 코치라는 사실만 확인되고 '아주 어릴 때 배웠다'는 표현은 확인하지 못했습니다(경미).",
+          "fix": "'ATP 바이오에 따르면 아버지 디미타르는 테니스 코치입니다'처럼 바이오에 있는 사실만 남기기."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory '투어 결승 공식 집계'",
+          "reason": "타이틀 수(9)는 공식 출처가 있지만 투어 결승 총수·결승 전적의 공식 출처는 여전히 없습니다. 인디언웰스 패배 라운드도 두 기사를 조합한 것이라(1회전 승리 기사+알카라스 패배 특집) 단일 출처가 없습니다.",
+          "fix": "ATP 기사나 대회 자료에서 결승 총수를 찾으면 날짜와 함께 추가하고, 인디언웰스 2회전 결과를 적은 공식 페이지가 있으면 링크하기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "growthStory 집계",
+          "reason": "결승 총수나 결승 전적이 없어 500/250급 경력 규모를 가늠하기 어렵습니다.",
+          "fix": "공식 결승 총수를 확인해 넣기(선택)."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 집계",
+          "reason": "타이틀 9개 중 신시내티·파이널스·브리즈번(2024)만 이름이 나와 나머지를 추적할 수 없습니다.",
+          "fix": "공식 페이지로 확인한 나머지 타이틀을 연도·대회로 나열하기(선택)."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle '그랜드슬램 단식 4강과 코트 종류' 표 아래 문장",
+          "reason": "'선호 코트와 4강 기록이 같은 방향을 가리킵니다'는 표 세 줄로 뒷받침하기엔 정보가 적은 편집부 해석입니다.",
+          "fix": "해석 문장을 줄이거나 '세 번의 4강은 하드 2번, 잔디 1번이었습니다'처럼 사실로만 적기."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-dimitrov",
+          "url": "https://www.rolandgarros.com/en-us/players/19689-g.dimitrov",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "하스코보, 1.9m, 오른손",
+            "현재 137위, 최고 3위, 단식 9·복식 0 타이틀",
+            "그랜드슬램 단식 최고: 호주 SF 2017, RG QF 2024, 윔블던 SF 2014, US SF 2019; 2026 호주 1R·RG 없음·윔블던 4R·US 1R",
+            "복식 최고: 호주 3R 2013, RG 2R 2013, 윔블던 2R 2011·2013, US 1R 2011"
+          ]
+        },
+        {
+          "id": "atp-bio",
+          "url": "https://www.atptour.com/en/players/grigor-dimitrov/d875/bio",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2026-08-29 갱신, 2017년 말 최고 3위, 9개 타이틀, 주니어 1위, 불가리아 최고 순위·유일 챔피언, 연말 톱10 2017(3위)·2024(10위)",
+            "2013 마드리드 조코비치 승, 마스터스 1000 4강 12회·결승 2017 신시내티·2023 파리·2024 마이애미",
+            "2017 파이널스 5-0(1978 매켄로 이후 첫 데뷔 선수), 2019 US오픈 78위로 페더러 격파",
+            "아버지 디미타르 코치, 백핸드 다운더라인·하드·잔디·윔블던, 하스코보 명예시민 2016, 인공호흡기 2020, 어린이 재단, 감사 세 가지"
+          ]
+        },
+        {
+          "id": "atp-cin-2017",
+          "url": "https://www.atptour.com/en/news/dimitrov-kyrgios-cincinnati-2017-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2017-08-20(일) 키리오스 6-3, 7-5, 첫 마스터스 1000, 그해 세 번째 타이틀"
+          ]
+        },
+        {
+          "id": "atp-finals-2017",
+          "url": "https://www.atptour.com/en/news/dimitrov-goffin-nitto-atp-finals-2017-sunday-final-atp/",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2017-11-19(일) 고팽 7-5, 4-6, 6-3, 5-0, 그해 네 번째·통산 여덟 번째, 연말 최고 3위 예정"
+          ]
+        },
+        {
+          "id": "atp-paris-2023",
+          "url": "https://www.atptour.com/en/news/djokovic-dimitrov-paris-2023-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2023-11-05(일) 조코비치 6-4, 6-3"
+          ]
+        },
+        {
+          "id": "atp-miami-2024",
+          "url": "https://www.atptour.com/en/news/sinner-dimitrov-miami-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2024-03-31(일) 시너 6-3, 6-1, 세 번째 마스터스 1000 결승, 브리즈번 2024로 6년 만의 타이틀"
+          ]
+        },
+        {
+          "id": "atp-iw-2026",
+          "url": "https://www.atptour.com/en/news/dimitrov-atmane-indian-wells-2026-thursday",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2026-03-05(목) 1회전 아트만 6-4, 5-7, 6-4, 2회전 1번 시드 알카라스"
+          ]
+        },
+        {
+          "id": "atp-w26-feature",
+          "url": "https://www.atptour.com/en/news/dimitrov-wimbledon-2026-feature",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2025-07-07 시너전 6-3, 7-5, 2-2 오른쪽 가슴 근육 부상 기권",
+            "10월 말 파리 복귀, 2회전 전 기권",
+            "2026 호주 시즌 1승, 인디언웰스 아트만 승→알카라스 패, 마요르카 ATP 250 8강(2026-06-28 게시)"
+          ]
+        },
+        {
+          "id": "atp-berrettini-2026",
+          "url": "https://www.atptour.com/en/news/dimitrov-berrettini-wimbledon-2026-saturday",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2026-07-04(토) 베레티니 6-3, 6-4, 3-6, 5-7, 6-3, 4회전 진출, 와일드카드, 146위"
+          ]
+        },
+        {
+          "id": "atp-fery-2026",
+          "url": "https://www.atptour.com/en/news/dimitrov-fery-wimbledon-2026-r4-monday",
+          "official": true,
+          "checkedAt": "2026-12-23T22:30:00+09:00",
+          "claims": [
+            "2026-07-06(월) 4회전 와일드카드 아서 페리 7-5, 3-6, 4-6, 6-4, 7-6(10-7) 승, 페리 8강"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/holger-rune",
+      "contentHash": "515520f2e9a0d6cb7f9e388cf5080e81d9e165ec42bb9783564bdbf8ba472787",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "마스터스 1000 결승 4개(2022 파리 우승 3-6, 6-3, 7-5, 2023 몬테카를로·로마, 2025 인디언웰스 준우승)의 날짜·상대·스코어가 ATP 결승 기사와 일치하고, 복식 큰 대회 결승이 없다는 점도 RG 페이지(복식 타이틀 0, 복식 본선 1회)와 맞습니다.",
+        "그랜드슬램 단식·복식 최고 성적과 연도가 롤랑가로스 공식 선수 페이지 표와 일치합니다.",
+        "아킬레스건 부상·스톡홀름 2026(11월 10일 베르흐스전 6-3, 6-4, 11월 12일 8강 전 오른쪽 다리 부상 기권)이 ATP 기사와 날짜까지 맞습니다.",
+        "ATP 바이오의 덴마크 최초 기록과 파리 톱10 5승 기록을 원문 그대로 옮겼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "playStyle '톱5 상대 전적을 8승 14패(바이오 기준 시점)'",
+          "reason": "이 수치는 2025년 8월 19일 갱신 바이오 기준인데 시점을 적지 않아 2026년 현재 전적처럼 읽힐 수 있습니다.",
+          "fix": "'2025년 8월 갱신 ATP 바이오 기준 8승 14패'로 날짜를 밝히기."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "growthStory '투어 결승 공식 집계'",
+          "reason": "5개 타이틀 중 파리·스톡홀름(2022)만 출처로 추적되고 뮌헨 2022·2023, 바르셀로나 2025는 공식 페이지로 연결되지 않습니다. 결승 총수도 공식 집계가 없습니다.",
+          "fix": "나머지 타이틀을 ATP 결승 기사로 확인해 링크하거나, 최소한 공식 결승 총수를 날짜와 함께 추가하기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm / FAQ '부상에서 돌아왔나요?'",
+          "reason": "11개월 결장 뒤 2026년 9월 데이비스컵 복귀 여부가 빠져 있어 복귀 시점이 2026년 11월 스톡홀름처럼 읽힙니다.",
+          "fix": "공식 기사(데이비스컵 복귀)를 확인해 복귀 시점을 한 줄 보태거나 '투어 대회 복귀'로 표현을 좁히기."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 500·250 목록",
+          "reason": "500·250 타이틀·결승은 스톡홀름 2022 하나만 이름이 나와 깊이가 얕습니다.",
+          "fix": "뮌헨·바르셀로나 우승 등 확인 가능한 항목을 연도와 함께 추가하기(선택)."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "playStyle '경기 관전 기록표(편집부 정리)'",
+          "reason": "일반적인 관전 기록표가 분량을 채우는 성격이고 '메디컬 타임아웃' 항목은 선수 부상 이력과 엮여 다소 어색합니다.",
+          "fix": "표를 줄이거나 공식 기록 중심 문장으로 대체하기."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-rune",
+          "url": "https://www.rolandgarros.com/en-us/players/43970-h.rune",
+          "official": true,
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "겐토프테, 1.87m, 오른손",
+            "현재 321위, 최고 4위",
+            "단식 5·복식 0 타이틀",
+            "그랜드슬램 단식 연도별 표, 복식 2022 US오픈 2R만"
+          ]
+        },
+        {
+          "id": "atp-bio-rune",
+          "url": "https://www.atptour.com/en/players/holger-rune/r0dg/bio",
+          "official": true,
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2025-08-19 갱신",
+            "6세 누나 따라 시작, 알카라스보다 6일 먼저 출생",
+            "2022 신인상, 1·5·11월 톱100·50·10, 1973년 이후 덴마크 최고 순위",
+            "2022 파리 19세 우승, 1990 이후 파이널스 외 대회 톱10 5승 최초, RG 8강 덴마크 최초·오픈 시대 최초 GS 8강",
+            "2022 산레모 다섯 번째 챌린저, 몬테카를로·로마 준우승, 2023 로마 조코비치 격파, 2023년 8월 최고 4위, RG(루드)·윔블던(알카라스) 8강, 톱5 8-14"
+          ]
+        },
+        {
+          "id": "atp-iw-2025",
+          "url": "https://www.atptour.com/en/news/draper-rune-indian-wells-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2025-03-16(일) 드레이퍼 6-2, 6-2 승, 루네 다섯 번째 타이틀 도전"
+          ]
+        },
+        {
+          "id": "atp-stockholm-2026-tue",
+          "url": "https://www.atptour.com/en/news/stockholm-2026-tuesday-report",
+          "official": true,
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2026-11-10(화) 베르흐스 6-3, 6-4, 406위, 5회 타이틀, 2022 스톡홀름 우승, 2025 스톡홀름 4강 아킬레스건 부상·수술·11개월 결장"
+          ]
+        },
+        {
+          "id": "atp-stockholm-2026-thu",
+          "url": "https://www.atptour.com/en/news/stockholm-2026-thursday-report-qfs",
+          "official": true,
+          "checkedAt": "2026-12-23T22:00:00+09:00",
+          "claims": [
+            "2026-11-12(목) 프리츠와 8강 전 오른쪽 다리 부상 기권"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewStages": [
+    {
+      "file": "review-M.json",
+      "reviewedAt": "2026-12-23T22:04:42+09:00"
+    },
+    {
+      "file": "review-R2.json",
+      "reviewedAt": "2026-12-23T22:16:04+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-23T22:16:04+09:00",
+  "postReviewEdits": []
+}
