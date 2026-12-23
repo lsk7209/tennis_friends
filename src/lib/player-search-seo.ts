@@ -8,6 +8,20 @@ export type PlayerSearchSeo = {
 };
 
 const PLAYER_SEARCH_SEO: Record<string, PlayerSearchSeo> = {
+  "elina-avanesyan": {
+    title: "엘리나 아바네샨 프로필 | 2024 이아시 결승·롤랑가로스 16강",
+    description:
+      "아르메니아의 엘리나 아바네샨(Elina Avanesyan) 프로필. 2024년 이아시 WTA 250 결승, 롤랑가로스 2023·2024년 16강, 커리어 최고 36위(2025년 3월), 그랜드슬램 단식·복식 기록을 WTA·대회 공식 자료로 정리했습니다.",
+    aliases: ["엘리나 아바네샨","엘레나 아바네샨","아바네샨","Elina Avanesyan","Avanesyan"],
+    focus: "2024년 이아시 WTA 250 결승, 롤랑가로스 2년 연속 16강, 2024년 8월 아르메니아 대표 전환, 2026년 함부르크 4강",
+  },
+  "yue-yuan": {
+    title: "위안 위에(Yuan Yue) 프로필 | 2024 오스틴 우승·커리어 최고 36위",
+    description:
+      "중국의 위안 위에(Yuan Yue, Yue Yuan) WTA 프로필. 2024 오스틴 단식 우승과 2023 서울 결승, 닝보·오스틴 복식 우승, 2022 US오픈 3회전, 커리어 최고 36위를 WTA 공식 자료로 정리했습니다.",
+    aliases: ["위안 위에","위안위에","위안 웨","Yuan Yue","Yue Yuan","위안 위에 프로필"],
+    focus: "2024 오스틴 결승(왕시위전), 2023 서울 결승, 복식 타이틀 2개, 그랜드슬램 단식·복식 최고 성적, 2026년 12월 기준 순위",
+  },
   "dominic-thiem": {
     title: "도미니크 티엠·팀 프로필 | 2020 US오픈 우승·2024년 은퇴",
     description:

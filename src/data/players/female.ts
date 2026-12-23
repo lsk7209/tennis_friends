@@ -3067,9 +3067,9 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
       "1999년 8월 6일 스위스 바젤에서 태어난 WTA 선수입니다. 2016년 롤랑가로스 주니어 단식에서 우승했고, 2023년 오클랜드에서 첫 투어 결승(준우승)에 올랐으며 같은 해 12월 커리어 최고 62위를 기록했습니다. 2018년 초부터 스페인 국적으로 뛰다가 2024년 12월 스위스 국적으로 돌아갔습니다.",
     detailedProfile: {"oneLineSummary":"2016 롤랑가로스 주니어 우승, 2023 오클랜드 준우승을 거둔 선수로 2024년 말 스위스 국적으로 복귀했습니다.","whyNotable":"<p>레베카 마사로바(Rebeka Masarova)는 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/322087/rebeka-masarova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1999년 8월 6일 스위스 바젤에서 태어났고, 키는 1.86m, 오른손잡이이며 현재 국적 표기는 스위스(SUI)입니다.</p><ul><li>2016년 롤랑가로스 주니어 여자 단식 우승(결승 상대 페르부시나, 공식 프로필).</li><li>2023년 오클랜드에서 첫 투어 결승에 올라 <a href=\"/players/coco-gauff\">코코 고프</a>에게 졌습니다(공식 프로필).</li><li>커리어 최고 순위 62위(2023년 12월, 공식 프로필).</li><li>2026년 오스틴 8강, 콜리나 WTA 125 대회에서 첫 WTA 125 단식 우승(결승 상대 로메로 고르마스).</li></ul><p>스위스 공영방송 <a href=\"https://www.srf.ch/sport/tennis/wta-tour/7-jahre-nach-abkehr-zu-spanien-masarova-schlaegt-wieder-fuer-die-schweiz-auf\" target=\"_blank\" rel=\"noopener noreferrer\">SRF의 2024년 12월 25일 보도</a>에 따르면 그는 2018년 초부터 스페인 국적으로 뛰다가 2024년 12월 다시 스위스 국기를 달기로 했습니다. 2026년 12월 확인한 WTA 공식 프로필의 단식 순위는 134위입니다. 외부 출처 링크는 새 창에서 열립니다.</p>","playStyle":"<p>WTA 공식 프로필이 확인해 주는 기본 정보는 오른손잡이, 키 1.86m입니다. 프로필에는 독일어·프랑스어·슬로바키아어·영어·스페인어·카탈루냐어를 한다는 소개가 있습니다. 백핸드 형태와 경기 스타일을 설명한 공식 자료는 이번에 확인하지 못했습니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"마사로바 그랜드슬램 최고 성적\" tabindex=\"0\"><table><caption>마사로바 그랜드슬램 대회별 단식 최고 성적(WTA 기록 페이지, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2024</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전</td><td>2023, 2024</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2023</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2021, 2023</td></tr></tbody></table></div><p>표의 라운드 표기는 WTA 기록 페이지의 표기(R128=1회전, R64=2회전, R32=3회전, R16=4회전)를 한국어로 옮긴 것입니다.</p><p>근거 자료: <a href=\"https://www.wtatennis.com/players/322087/rebeka-masarova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/players/322087/rebeka-masarova/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 페이지</a>, <a href=\"https://www.srf.ch/sport/tennis/wta-tour/7-jahre-nach-abkehr-zu-spanien-masarova-schlaegt-wieder-fuer-die-schweiz-auf\" target=\"_blank\" rel=\"noopener noreferrer\">SRF 2024년 12월 25일 보도(독일어)</a>.</p>","signatureMatch":{"title":"2023 오클랜드 결승 vs 코코 고프","date":"2023년 1월","description":"WTA 공식 프로필은 마사로바가 2023년 오클랜드에서 커리어 첫 투어 결승에 올랐고 결승에서 코코 고프에게 졌다고 적고 있습니다. 스코어는 이 페이지에서 확인하지 않았으니 공식 프로필에서 확인하세요.","sourceUrl":"https://www.wtatennis.com/players/322087/rebeka-masarova"},"recentForm":"<p><strong>자료 확인: 2026년 12월.</strong></p><ul><li>2026년 오스틴 8강(이 대회 준우승자 타운센드에게 패).</li><li>2026년 콜리나 WTA 125 단식 우승.</li><li>2026년 12월 확인한 공식 프로필 단식 순위 134위.</li></ul><p><a href=\"https://www.wtatennis.com/players/322087/rebeka-masarova\" target=\"_blank\" rel=\"noopener noreferrer\">공식 프로필</a> 사진 옆에는 ‘Inactive’ 표시가 있지만, 페이지에 그 뜻은 설명돼 있지 않습니다.</p>","faq":[{"question":"마사로바는 스페인 선수인가요, 스위스 선수인가요?","answer":"2026년 12월 WTA 공식 프로필의 국적 표기는 스위스(SUI)입니다. SRF 보도에 따르면 2018년 초부터 스페인 국적으로 뛰었고 2024년 12월 스위스로 돌아가기로 했습니다."},{"question":"투어 결승에 오른 적이 있나요?","answer":"네. WTA 공식 프로필에 따르면 2023년 오클랜드에서 첫 투어 결승에 올라 코코 고프에게 졌습니다."},{"question":"주니어 시절 대표 성적은 무엇인가요?","answer":"2016년 롤랑가로스 주니어 여자 단식 우승입니다(WTA 공식 프로필)."}]},
   },
-  "elena-avanesyan": {
-    name: "엘레나 아바네샨",
-    nameEn: "Elena Avanesyan",
+  "elina-avanesyan": {
+    name: "엘리나 아바네샨",
+    nameEn: "Elina Avanesyan",
     country: "Armenia",
     countryFlag: "🇦🇲",
     image: "/images/players/elena-avanesyan.png",
@@ -3077,66 +3077,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "엘레나 아바네샨는 아르메니아 출신의 여자 프로 테니스 선수다. 한 단계씩 성장 폭을 넓혀가는 투어형 선수다. 끈질긴 랠리와 집중력 있는 수비를 앞세워 투어 무대에서 경쟁력을 넓혀가고 있다.",
-    detailedProfile: {
-      oneLineSummary:
-        "아르메니아 출신의 여자 프로 선수로, 끈질긴 랠리와 집중력 있는 수비가 돋보이는 투어 자원이다.",
-      whyNotable: `<p>엘레나 아바네샨는 한 단계씩 성장 폭을 넓혀가는 투어형 선수다. 폭발적인 하이라이트 한 장면만으로 설명되기보다, 자신의 장점을 반복 가능한 패턴으로 연결해 경기의 흐름을 만들어 간다는 점에서 가치가 크다.</p>`,
-      playStyle: `<p>엘레나 아바네샨의 플레이는 끈질긴 랠리와 집중력 있는 수비를 앞세운 전개로 정리할 수 있다. 오른손 플레이어답게 코스 선택과 타점 조절이 분명하며, 서브 이후 첫 두세 번의 볼 교환에서 주도권을 잡는 장면이 자주 나온다.</p>`,
-      growthStory: `<p>엘레나 아바네샨는 투어 레벨 경험을 쌓으면서 경기 운영의 완성도를 끌어올리는 단계에 있다. 단기적인 이변보다 시즌 전체를 통해 랭킹과 매치 경쟁력을 높여 가는 성장 곡선이 더 중요한 선수다.</p>`,
-      signatureMatch: {
-        title: "2024 클레이 접전 경기",
-        date: "2024",
-        description:
-          "쉽게 포인트를 내주지 않는 수비 밀도로 상대를 지치게 만든 경기 운영이 돋보였다.",
-      },
-      hexagonStats: [
-        {
-          name: "서브",
-          score: 6.8,
-          description: "첫 서브의 안정감과 무료 포인트 생산력.",
-        },
-        {
-          name: "포핸드",
-          score: 7.4,
-          description: "주도권을 잡는 핵심 공격 수단.",
-        },
-        {
-          name: "백핸드",
-          score: 7.6,
-          description: "랠리 균형과 방향 전환 완성도.",
-        },
-        {
-          name: "움직임",
-          score: 8.2,
-          description: "코트 커버와 타점 진입 속도.",
-        },
-        {
-          name: "리턴",
-          score: 7.8,
-          description: "상대 서브를 중립 이상으로 돌려놓는 능력.",
-        },
-        {
-          name: "멘탈",
-          score: 8.0,
-          description: "접전 상황에서의 선택과 집중력.",
-        },
-      ],
-      fanAppeal: `<p>꾸준히 발전하는 수비형 자원을 좋아하는 팬에게 안정적인 기대치를 준다.</p>`,
-      recentForm: `<p>최근 흐름에서는 랠리 안정감과 패턴 선택의 일관성이 핵심 지표다. 일정이 누적되는 구간에서 기본기가 유지되면 상위권 선수와의 경기에서도 충분히 변수로 작용할 수 있다.</p>`,
-      faq: [
-        {
-          question: "엘레나 아바네샨의 가장 큰 강점은 무엇인가요?",
-          answer:
-            "끈질긴 랠리와 집중력 있는 수비가 가장 큰 강점이다. 무리한 변칙보다 자신이 잘하는 전개를 반복해 상대를 흔드는 방식에서 강점이 분명하다.",
-        },
-        {
-          question: "엘레나 아바네샨를 볼 때 체크할 포인트는 무엇인가요?",
-          answer:
-            "오른손 플레이어로서의 코스 선택, 서브 다음 볼의 연결, 그리고 위기 상황에서도 템포를 유지하는지를 보면 이 선수의 경기 수준을 빠르게 파악할 수 있다.",
-        },
-      ],
-    },
+      "엘리나 아바네샨은 2002년 9월 17일 러시아 퍄티고르스크에서 태어난 아르메니아 국적의 WTA 선수입니다(2024년 8월부터 아르메니아 대표). 2024년 이아시(WTA 250) 결승에 올랐고, 롤랑가로스에서 2023·2024년 4회전(16강)까지 갔습니다. WTA 공식 프로필 기준 커리어 최고 단식 순위는 36위(2025년 3월 17일)입니다.",
+    detailedProfile: {"oneLineSummary":"2024년 이아시(WTA 250) 결승 진출, 롤랑가로스 2년 연속 16강을 기록한 아르메니아의 엘리나 아바네샨.","whyNotable":"<p>엘리나 아바네샨(Elina Avanesyan)은 아르메니아 국적의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/327620/elina-avanesyan\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2002년 9월 17일 러시아 퍄티고르스크에서 태어났고, 키는 1.72m, 오른손잡이입니다. <a href=\"https://www.wtatennis.com/news/4082200/avanesyan-makes-history-for-armenia-with-defeat-of-andreescu-in-cincinnati\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사(2024년 8월 14일)</a>는 아르메니아인 부모에게서 태어난 그가 2024년 8월 6일 아르메니아 국적 취득을 알리고, 그 주 신시내티 대회부터 아르메니아 대표로 뛰었다고 전합니다.</p><ul><li>커리어 최고 단식 순위: 36위(2025년 3월 17일, WTA 프로필).</li><li>WTA 투어 결승: 1회(2024년 이아시, WTA 250). WTA 단식·복식 타이틀은 없습니다.</li><li>그랜드슬램 최고 성적: 롤랑가로스 4회전(16강), 2023년과 2024년.</li><li>2023년 WTA 신인상(Newcomer of the Year) 후보(WTA 프로필).</li></ul>","playStyle":"<p>공식 자료로 확인되는 경기 관련 정보는 오른손잡이라는 점입니다. WTA 프로필과 롤랑가로스·호주오픈 선수 페이지는 백핸드 형태(한 손/두 손)를 적지 않습니다. 이 페이지는 별도의 기술 평가나 수치 점수를 매기지 않습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>긴 랠리가 이어질 때 코스를 바꾸는 시점이 언제인가?</li><li>세트를 내준 뒤 다음 세트 첫 게임들을 어떻게 시작하는가?</li><li>3세트 경기 후반에도 움직임이 유지되는가? (2024년 이아시 결승은 3세트 도중 근육 경련으로 기권했습니다.)</li></ul><p>위 질문은 편집부가 제안하는 관찰 방법이며 선수에 대한 평가가 아닙니다.</p>","growthStory":"<h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"아바네샨 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>엘리나 아바네샨 그랜드슬램 단식 최고 성적 (롤랑가로스·WTA 공식 기록, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전</td><td>2024년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4회전(16강)</td><td>2023년, 2024년</td></tr><tr><th scope=\"row\">윔블던</th><td>2회전</td><td>2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2023년</td></tr></tbody></table></div><p>단식 본선 출전 연도는 호주오픈 2024·2025년, 롤랑가로스 2023·2024·2025년, 윔블던 2024·2025년, US오픈 2022~2025년입니다. 2025년에는 네 대회 모두 1회전에서 졌고, 2026년 윔블던과 US오픈 본선 대진표에는 이름이 없습니다.</p><h3>그랜드슬램 복식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"아바네샨 그랜드슬램 복식 최고 성적\" tabindex=\"0\"><table><caption>엘리나 아바네샨 그랜드슬램 복식 최고 성적 (롤랑가로스 공식 선수 페이지, 2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2024년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2024년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2024년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2023년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.rolandgarros.com/en-us/players/42559-e.avanesyan\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>, <a href=\"https://www.wtatennis.com/players/327620/elina-avanesyan/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록 페이지</a>, <a href=\"https://ausopen.com/players/armenia/elina-avanesyan\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>, <a href=\"https://www.wimbledon.com/en_GB/scores/draws/2026_LS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2026 윔블던 여자 단식 대진표</a>, <a href=\"https://www.usopen.org/en_US/scores/draws/2026_WS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2026 US오픈 여자 단식 대진표</a>. 복식 커리어 최고 순위는 163위입니다(롤랑가로스·호주오픈 선수 페이지, 날짜 표기 없음).</p><h3>WTA 투어 결승 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"아바네샨 WTA 투어 결승\" tabindex=\"0\"><table><caption>엘리나 아바네샨 WTA 투어 결승 (단식·복식 전체)</caption><thead><tr><th scope=\"col\">날짜</th><th scope=\"col\">대회(등급)</th><th scope=\"col\">상대</th><th scope=\"col\">결과·스코어(아바네샨 기준)</th></tr></thead><tbody><tr><th scope=\"row\">2024년 7월 26일</th><td>이아시(WTA 250), 단식</td><td>미라 안드레예바(Mirra Andreeva)</td><td>패, 7-5 5-7 0-4 기권</td></tr></tbody></table></div><p><a href=\"https://www.wtatennis.com/players/327620/elina-avanesyan/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 페이지</a>에 오른 WTA 투어 결승은 이 한 경기이고, 복식 결승과 WTA 125 결승은 없습니다(WTA 125 단식 최고 성적은 2023년과 2026년 4강). 롤랑가로스 선수 페이지도 단식·복식 타이틀을 0으로 표시합니다. ITF 서킷에서는 단식 5회, 복식 9회 우승했습니다(WTA 프로필).</p><h3>연도별 주요 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"아바네샨 연도별 기록\" tabindex=\"0\"><table><caption>엘리나 아바네샨 연도별 주요 기록 (WTA 공식 프로필 외)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2017년</th><td>러시아 ITF 대회에서 프로 데뷔</td></tr><tr><th scope=\"row\">2019년</th><td>9월 카자흐스탄 심켄트 W25에서 첫 ITF 우승</td></tr><tr><th scope=\"row\">2021년</th><td>47승 19패, ITF 결승 7회</td></tr><tr><th scope=\"row\">2022년</th><td>보고타에서 첫 WTA 8강, US오픈 본선 데뷔(1회전)</td></tr><tr><th scope=\"row\">2023년</th><td>롤랑가로스 16강(무호바에게 패배), 베를린·부다페스트·로잔 8강, 당시 커리어 최고 63위, WTA 신인상 후보</td></tr><tr><th scope=\"row\">2024년</th><td>호주오픈에서 사카리를 꺾고 첫 톱10 승리, 롤랑가로스 3회전에서 7번 시드 정친원(Zheng Qinwen) 상대 3-6 6-3 7-6[6] 승리 후 16강, 7월 이아시 첫 WTA 결승, 8월 신시내티부터 아르메니아 대표, 첫 톱50 시즌 마감</td></tr><tr><th scope=\"row\">2025년</th><td>호바트·메리다 4강, 3월 17일 커리어 최고 36위</td></tr><tr><th scope=\"row\">2026년</th><td>함부르크 대회에 예선 통과자로 출전해 4강 진출(안나 본다르에게 7-6(3) 4-6 6-7(2) 패배)</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/327620/elina-avanesyan\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>, <a href=\"https://www.wtatennis.com/news/4031826/svitolina-advances-avanesyan-topples-zheng-at-roland-garros\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 롤랑가로스 2024 기사</a>, <a href=\"https://www.wtatennis.com/news/4082200/avanesyan-makes-history-for-armenia-with-defeat-of-andreescu-in-cincinnati\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 신시내티 2024 기사</a>, <a href=\"https://www.wtatennis.com/videos/4547263/bondar-wins-329-epic-vs-avanesyan-makes-second-straight-hamburg-final\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 함부르크 2026 영상 설명</a>.</p>","signatureMatch":{"title":"2024 이아시(WTA 250) 결승: 미라 안드레예바전","date":"2024년 7월 26일","description":"아바네샨의 첫 WTA 투어 결승입니다. WTA 기사에 따르면 아바네샨이 1시간 넘게 걸린 첫 세트를 7-5로 가져갔지만 2세트를 5-7로 내줬고, 3세트 0-4에서 다리 아래쪽 근육 경련으로 기권했습니다. 두 선수 모두 첫 투어 결승이었고, 안드레예바는 이 경기로 첫 WTA 타이틀을 얻었습니다.","sourceUrl":"https://www.wtatennis.com/news/4068581/mirra-andreeva-captures-first-wta-title-as-avanesyan-retires-in-iasi"},"fanAppeal":"<p>러시아에서 아르메니아인 부모에게서 태어나 2024년 8월부터 아르메니아 대표로 뛰고 있습니다. <a href=\"https://www.wtatennis.com/news/4082200/avanesyan-makes-history-for-armenia-with-defeat-of-andreescu-in-cincinnati\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>는 그가 WTA 투어 본선에 나선 첫 아르메니아 대표 선수라고 소개했고, 같은 대회 1회전에서 비앙카 안드레스쿠(Bianca Andreescu)를 6-4 7-5로, 2회전에서 8번 시드 옐레나 오스타펜코(Jelena Ostapenko)를 2-6 6-2 6-2로 이겼습니다.</p><p>예선부터 올라와 큰 대회 본선에서 결과를 내는 경우가 있으니, 대회 예선 대진도 함께 확인해 보세요(편집부 정리).</p>","recentForm":"<p><a href=\"https://ausopen.com/players/armenia/elina-avanesyan\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 2026년 12월 23일(멜버른 시간) 갱신 기준 단식 순위를 156위로, 2026년 단식 성적을 5승 4패로 표시합니다. 같은 시기 롤랑가로스 선수 페이지도 156위입니다. 2026년 그랜드슬램 단식 본선 기록은 롤랑가로스·윔블던·US오픈 공식 자료에 없습니다.</p><p>2026년 가장 눈에 띈 결과는 함부르크 대회 4강입니다. 예선 통과자로 출전해 4강에서 안나 본다르(Anna Bondar)에게 3시간 29분 접전 끝에 7-6(3) 4-6 6-7(2)로 졌습니다(<a href=\"https://www.wtatennis.com/videos/4547263/bondar-wins-329-epic-vs-avanesyan-makes-second-straight-hamburg-final\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 영상 설명</a>). 2025년 3월 커리어 최고 36위에 오른 뒤 순위가 내려간 상태입니다.</p><p><a href=\"https://www.wtatennis.com/players/327620/elina-avanesyan\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에는 'Inactive' 표시가 있지만 그 뜻은 페이지에 설명돼 있지 않고, 은퇴 발표도 공식 자료에서 찾지 못했습니다. 순위는 매주 바뀌므로 최신 순위는 공식 페이지에서 확인하세요.</p>","faq":[{"question":"엘리나 아바네샨은 어느 나라 선수인가요?","answer":"아르메니아 대표입니다. 2002년 러시아 퍄티고르스크에서 아르메니아인 부모에게서 태어났고, WTA 기사에 따르면 2024년 8월 6일 아르메니아 국적 취득을 알린 뒤 그 주 신시내티 대회부터 아르메니아 대표로 뛰었습니다."},{"question":"WTA 투어 우승 기록이 있나요?","answer":"WTA 단식·복식 타이틀은 없습니다. WTA 투어 결승은 2024년 7월 26일 이아시(WTA 250) 결승 한 번으로, 미라 안드레예바를 상대로 7-5 5-7 0-4에서 기권했습니다. ITF 서킷에서는 단식 5회, 복식 9회 우승했습니다."},{"question":"그랜드슬램 최고 성적은?","answer":"단식은 롤랑가로스 4회전(16강, 2023년과 2024년)이 최고입니다. 호주오픈은 2024년 3회전, 윔블던은 2024년 2회전, US오픈은 2023년 2회전이 최고입니다. 복식은 2023년 US오픈 3회전이 최고입니다."},{"question":"커리어 최고 순위는?","answer":"WTA 공식 프로필 기준 단식 36위(2025년 3월 17일)입니다. 복식 최고 순위는 163위입니다."},{"question":"백핸드는 투핸드인가요?","answer":"WTA, 롤랑가로스, 호주오픈 공식 페이지 모두 백핸드 형태를 적지 않아 공식 확인되지 않았습니다. 오른손잡이라는 점은 공식 확인됩니다."}]},
   },
   "moyuka-uchijima": {
     name: "우치지마 모유카",
@@ -3695,79 +3637,14 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
   "yue-yuan": {
     name: "위안 위에",
     nameEn: "Yue Yuan",
-    country: "중국",
+    country: "China",
     countryFlag: "🇨🇳",
-    image: "/images/players/yue-yuan.svg",
+    image: "/images/players/placeholder-tennis-player.svg",
     gender: "female",
     plays: "Right-handed",
     backhand: "Two-handed",
-    longBio: "중국 테니스의 꾸준한 성장주",
-    detailedProfile: {
-      oneLineSummary: "중국 테니스의 꾸준한 성장주",
-      whyNotable: `<p>Yue Yuan(위안 위에) 선수는 중국 출신의 프로 테니스 선수로, 안정적 베이스라인과 멘탈이 특징입니다.</p>
-        <div class="highlight-box">
-          <div class="highlight-box-title">🎾 주목 포인트</div>
-          <p>중국 테니스의 꾸준한 성장주. WTA 투어에서 꾸준한 성장세를 보이며 팬들의 기대를 모으고 있습니다.</p>
-        </div>`,
-      playStyle: `<p>위안 위에 선수의 플레이 스타일은 안정적 베이스라인과 멘탈입니다. 안정적인 오른손 스트로크를 기반으로 경기를 운영합니다. 투핸드 백핸드로 안정적인 수비와 공격을 병행합니다.</p>
-        <p><strong>시그니처 기술:</strong></p>
-        <ul>
-          <li><strong>스트로크:</strong> 안정적 베이스라인과 멘탈</li>
-          <li><strong>서브:</strong> 경기 흐름을 주도하는 서비스 게임</li>
-          <li><strong>전술:</strong> 상황에 맞는 유연한 경기 운영</li>
-        </ul>`,
-      hexagonStats: [
-        {
-          name: "서브력",
-          score: 6,
-          description: "서비스 게임의 안정성과 파괴력",
-        },
-        { name: "리턴력", score: 8, description: "상대 서브에 대한 대응 능력" },
-        {
-          name: "스트로크",
-          score: 8,
-          description: "베이스라인에서의 스트로크 능력",
-        },
-        {
-          name: "네트플레이",
-          score: 6,
-          description: "네트 앞에서의 터치와 판단력",
-        },
-        { name: "체력/멘탈", score: 8, description: "체력과 정신력의 조화" },
-        {
-          name: "경기운영",
-          score: 5,
-          description: "전술적 판단과 경기 흐름 제어",
-        },
-      ],
-      growthStory: `<p>위안 위에(Yue Yuan) 선수는 중국에서 태어나 어린 시절부터 테니스에 재능을 보였습니다. 주니어 시절부터 국제 대회에서 두각을 나타내며 프로 전향 후에도 꾸준한 성장세를 이어가고 있습니다.</p>
-        <p>WTA 투어에서 경험을 쌓으며 자신만의 플레이 스타일을 확립해 나가고 있으며, 앞으로의 성장이 기대되는 선수입니다.</p>`,
-      signatureMatch: {
-        title: "Yue Yuan의 커리어 베스트 매치",
-        date: "2025",
-        description:
-          "투어 대회에서 상위 랭커를 꺾으며 잠재력을 증명한 경기. 안정적 베이스라인과 멘탈을 유감없이 발휘하며 승리를 거머쥐었습니다.",
-      },
-      fanAppeal: `<div class="highlight-box">
-        <div class="highlight-box-title">💫 팬 어필 포인트</div>
-        <p>위안 위에 선수는 코트 위에서의 안정적 베이스라인과 멘탈뿐만 아니라, 코트 밖에서의 겸손하고 성실한 모습으로 팬들의 사랑을 받고 있습니다.</p>
-      </div>`,
-      recentForm: `<p>위안 위에 선수는 최근 시즌에서 꾸준한 경기력을 보여주고 있습니다. WTA 투어 대회에서 안정적인 성적을 거두며 랭킹 상승을 노리고 있습니다. 특히 안정적 베이스라인과 멘탈이 더욱 발전하면서 향후 더 큰 무대에서의 활약이 기대됩니다.</p>`,
-      faq: [
-        {
-          question: "위안 위에의 국적은?",
-          answer: "중국 출신의 프로 테니스 선수입니다.",
-        },
-        {
-          question: "위안 위에의 플레이 스타일은?",
-          answer: "안정적 베이스라인과 멘탈이 특징인 WTA 투어 선수입니다.",
-        },
-        {
-          question: "위안 위에의 주손은?",
-          answer: "오른손잡이이며, 투핸드 백핸드를 사용합니다.",
-        },
-      ],
-    },
+    longBio: "중국의 WTA 선수 위안 위에(Yuan Yue, WTA 표기 Yue Yuan). 1998년 9월 25일 양저우 출생, 오른손잡이. 2024년 3월 오스틴에서 WTA 투어 단식 첫 타이틀, 2023년 서울 결승 진출, 복식 타이틀 2개(2024 닝보, 2025 오스틴), 2024년 5월 커리어 최고 36위, 2022 US오픈 3회전(WTA 공식 프로필·기사 기준).",
+    detailedProfile: {"oneLineSummary":"2024년 오스틴에서 WTA 투어 첫 단식 타이틀을 딴 중국 선수 위안 위에, 커리어 최고 36위(2024년 5월).","whyNotable":"<p>위안 위에(Yuan Yue, WTA 표기 Yue Yuan)는 중국의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/324325/yue-yuan\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 9월 30일 저장본, 2026년 12월 23일 확인)에 따르면 1998년 9월 25일 중국 양저우에서 태어났고, 키는 1.78m, 오른손잡이입니다. <a href=\"https://www.rolandgarros.com/en-us/players/38349-Y.Yuan\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키를 1.77m로 적고 있습니다. 두 페이지 모두 백핸드 형태는 적지 않았습니다.</p><ul><li>WTA 투어 단식: 2023년 서울 결승 진출, 2024년 오스틴 우승(<a href=\"https://www.wtatennis.com/news/3921438/yuan-battles-to-first-career-title-in-austin\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 결승 기사</a>).</li><li>WTA 투어 복식: 2024년 닝보 우승(파트너 데미 슈르스), 2025년 오스틴 우승(파트너 안나 블린코바).</li><li>커리어 최고 순위: 단식 36위(WTA 프로필의 2024년 소개에 \"5월\"로 적힘), 복식 57위(롤랑가로스 선수 페이지, 날짜 없음).</li><li>그랜드슬램 단식 최고 성적: 2022년 US오픈 3회전.</li></ul><p>위안 위에는 2024년 3월 오스틴 결승에서 같은 중국의 <a href=\"/players/wang-xiyu\">왕시위</a>를 꺾고 첫 투어 단식 타이틀을 땄고, 같은 해 5월 커리어 최고 36위에 올랐습니다. WTA 프로필은 2024년을 그의 가장 좋은 시즌으로 소개하며, 이해 인디언웰스에서 처음 WTA 1000 대회 8강에 올랐다고 적고 있습니다.</p>","playStyle":"<p>이 페이지는 위안 위에의 기술에 점수를 매기지 않습니다. <a href=\"https://www.wtatennis.com/players/324325/yue-yuan\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>이 확인해 주는 경기 관련 정보는 오른손잡이라는 점이며, 백핸드 형태는 적혀 있지 않습니다. 프로필에는 열 살에 테니스를 시작했고 좋아하는 선수가 로저 페더러라는 소개가 있습니다.</p><h3>경기 영상을 볼 때 확인할 점(편집부 정리)</h3><ul><li>2024년 오스틴 결승(왕시위전)의 2세트 타이브레이크에서 포인트마다 랠리가 몇 구에서 끝났는지 세어 보세요.</li><li>WTA 기사에 따르면 이 결승은 일곱 번째 챔피언십 포인트에서 끝났습니다. 앞선 챔피언십 포인트와 마지막 포인트에서 첫 공의 방향이 달랐는지 적어 보세요.</li></ul><p>이는 기록 방법의 제안이며 위안 위에의 경기를 분석한 결과가 아닙니다.</p>","growthStory":"<h3>WTA 결승 기록(단식·복식)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"위안 위에 WTA 투어 결승 기록\" tabindex=\"0\"><table><caption>위안 위에 WTA 투어 결승 기록(WTA 공식 프로필·기사, 2026년 12월 23일 확인)</caption><thead><tr><th scope=\"col\">날짜(경기일)</th><th scope=\"col\">대회</th><th scope=\"col\">종목</th><th scope=\"col\">결과</th><th scope=\"col\">상대(파트너)</th><th scope=\"col\">점수</th></tr></thead><tbody><tr><th scope=\"row\">2023년 10월 15일</th><td>서울(하나은행 코리아오픈)</td><td>단식</td><td>결승 진출</td><td><a href=\"/players/jessica-pegula\">제시카 페굴라</a>(Jessica Pegula)</td><td>2-6, 3-6</td></tr><tr><th scope=\"row\">2024년 3월 3일</th><td>오스틴(ATX 오픈, WTA 250)</td><td>단식</td><td>우승</td><td><a href=\"/players/wang-xiyu\">왕시위</a>(Wang Xiyu)</td><td>6-4, 7-6(4)</td></tr><tr><th scope=\"row\">2024년 10월 20일</th><td>닝보</td><td>복식</td><td>우승</td><td>니콜 멜리차르마르티네스(Nicole Melichar-Martinez)·엘런 페레스(Ellen Perez) / 파트너 데미 슈르스(Demi Schuurs)</td><td>6-3, 6-3</td></tr><tr><th scope=\"row\">2025년 3월 2일</th><td>오스틴(ATX 오픈)</td><td>복식</td><td>우승</td><td><a href=\"/players/mccartney-kessler\">매카트니 케슬러</a>(McCartney Kessler)·장솨이(Zhang Shuai) / 파트너 안나 블린코바(Anna Blinkova)</td><td>3-6, 6-1, [10-4]</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/news/3738267/pegula-wins-seoul-to-capture-second-title-of-the-season\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2023 서울 결승 기사</a>와 <a href=\"https://www.wtatennis.com/tournaments/1024/seoul/2023/scores/LS001\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 서울 결승 경기 페이지</a>(경기일), <a href=\"https://www.wtatennis.com/news/3921438/yuan-battles-to-first-career-title-in-austin\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2024 오스틴 결승 기사</a>, <a href=\"https://wtatennis.com/news/4152267/kasatkina-overcomes-andreeva-in-ningbo-to-win-second-title-of-season\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2024 닝보 결승 기사</a>, <a href=\"https://www.wtatennis.com/news/4226496/pegula-tops-kessler-in-austin-for-first-title-of-season\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2025 오스틴 결승 기사</a>. 2023년 서울 기사는 위안 위에가 이 대회에서 처음 WTA 8강, 4강, 결승에 올랐다고 적었고, 2024년 오스틴 기사는 이 우승을 그의 두 번째 WTA 결승이자 첫 투어 타이틀로 소개했습니다. 닝보 기사는 슈르스와 위안 위에가 이 대회에서 처음 짝을 이뤘다고 적었습니다.</p><h3>WTA 125 결승</h3><p>WTA 공식 프로필은 WTA 125 결승 1회를 적고 있습니다. 2019년 8월 4일 카를스루에(WTA 125) 복식 결승으로, 파트너는 한신윈(Han Xinyun)이었고 결과는 결승 진출입니다. <a href=\"https://wtafiles.wtatennis.com/pdf/draws/2019/2004/MDD.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">대회 공식 복식 대진표</a>에는 라라 아루아바레나(Lara Arruabarrena)·레나타 보라초바(Renata Voráčová) 조가 우승 팀으로 적혀 있습니다. 경기일은 <a href=\"https://www.wtatennis.com/tournaments/2004/karlsruhe-125/2019/scores/LD001\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 결승 경기 페이지</a>의 날짜입니다. WTA 125 단식 결승은 프로필에 없습니다.</p><h3>그랜드슬램 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"위안 위에 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>위안 위에 그랜드슬램 단식 최고 성적(WTA 기록 페이지·롤랑가로스 선수 페이지·2026년 대진표, 2026년 12월 23일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>1회전</td><td>2023·2024·2025·2026년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>1회전</td><td>2024·2025년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2022·2023·2024·2025년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2022년</td></tr></tbody></table></div><div class=\"table-wrapper\" role=\"region\" aria-label=\"위안 위에 그랜드슬램 복식 최고 성적\" tabindex=\"0\"><table><caption>위안 위에 그랜드슬램 복식 최고 성적(롤랑가로스 선수 페이지 복식 표·WTA 기록 페이지, 2026년 12월 23일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2024·2025년</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2024·2025년</td></tr><tr><th scope=\"row\">윔블던</th><td>1회전</td><td>2024·2025년</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2025년</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/324325/yue-yuan/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a>, <a href=\"https://www.rolandgarros.com/en-us/players/38349-Y.Yuan\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>. 2022년 US오픈 3회전에서는 제시카 페굴라에게 2-6, 7-6(6), 0-6으로 졌습니다. 2026년 호주오픈 1회전 상대는 <a href=\"/players/iga-swiatek\">이가 시비옹테크</a>(6-7(5), 3-6 패)였습니다. 2026년 <a href=\"https://www.wimbledon.com/en_GB/scores/draws/2026_LS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">윔블던 여자 단식 대진표</a>와 <a href=\"https://www.usopen.org/en_US/scores/draws/2026_WS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">US오픈 여자 단식 대진표</a>에는 이름이 없고, 롤랑가로스 선수 페이지에는 2026년 예선 1회전 기록만 있습니다.</p><h3>연도별 주요 기록</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"위안 위에 연도별 주요 기록\" tabindex=\"0\"><table><caption>위안 위에 연도별 주요 기록(WTA 공식 프로필, 2026년 12월 23일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2022년</th><td>ITF W60+H 트랄라곤, ITF W60 라스베이거스 우승. 10월 처음 톱100 진입. US오픈 3회전(페굴라에게 패배)</td></tr><tr><th scope=\"row\">2023년</th><td>호주오픈 본선 데뷔(1회전 <a href=\"/players/maria-sakkari\">마리아 사카리</a>에게 패배), ITF 10만 달러 다카사키 우승, 서울 결승 진출, 시즌 87위로 마감</td></tr><tr><th scope=\"row\">2024년</th><td>오스틴 첫 투어 단식 타이틀, 인디언웰스 첫 WTA 1000 8강, 5월 커리어 최고 36위, 닝보 복식 우승</td></tr><tr><th scope=\"row\">2025년</th><td>스헤르토헨보스 8강(우승자 <a href=\"/players/elise-mertens\">엘리스 메르텐스</a>에게 패배), 브리즈번·닝보 16강, 오스틴 복식 우승</td></tr></tbody></table></div><p>근거: <a href=\"https://www.wtatennis.com/players/324325/yue-yuan\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>의 연도별 소개. 프로필은 2025년 스헤르토헨보스 8강을 그해 잔디 코트 최고 성적으로 적었습니다.</p>","signatureMatch":{"title":"2024 오스틴(ATX 오픈) 단식 결승: 위안 위에 6-4, 7-6(4) 왕시위","date":"2024년 3월 3일","description":"WTA 결승 기사에 따르면 8번 시드 위안 위에는 6번 시드 왕시위를 2시간 13분 만에 6-4, 7-6(4)으로 꺾고 투어 첫 단식 타이틀을 땄습니다. 일곱 번째 챔피언십 포인트에서 경기를 끝냈고, 기사는 이 결승을 그의 두 번째 WTA 결승으로 소개했습니다. 첫 결승은 2023년 10월 서울(제시카 페굴라에게 패배)이었습니다.","sourceUrl":"https://www.wtatennis.com/news/3921438/yuan-battles-to-first-career-title-in-austin"},"fanAppeal":"<p>함께 볼 선수 프로필: <a href=\"/players/wang-xiyu\">왕시위</a>(2024 오스틴 결승 상대), <a href=\"/players/jessica-pegula\">제시카 페굴라</a>(2023 서울 결승, 2022 US오픈 3회전 상대), <a href=\"/players/mccartney-kessler\">매카트니 케슬러</a>(2025 오스틴 복식 결승 상대).</p><h3>위안 위에 경기 관전 기록표(편집부 정리)</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"위안 위에 경기 관전 기록표\" tabindex=\"0\"><table><caption>위안 위에 경기 관전 기록표(편집부 정리, 빈 칸은 직접 채우기)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">기록 방법</th><th scope=\"col\">예시 메모</th></tr></thead><tbody><tr><th scope=\"row\">경기·날짜</th><td>WTA 공식 기록에서 대회, 라운드, 상대, 점수를 먼저 확인</td><td>“대회명 연도 라운드”</td></tr><tr><th scope=\"row\">랠리 길이</th><td>게임마다 4구 이하로 끝난 포인트 수</td><td>“1세트 5/10”</td></tr><tr><th scope=\"row\">결정적 포인트</th><td>브레이크 포인트·세트 포인트에서 먼저 주도권을 잡은 쪽</td><td>“선수 2, 상대 3”</td></tr></tbody></table></div><p>예시 메모는 기록 형식을 보여 주기 위한 것이며 실제 경기 분석 결과가 아닙니다. 메모를 정리할 때는 <a href=\"/utility/match-video-review-template\">경기 영상 복기 템플릿</a>을 함께 쓰면 편합니다.</p>","recentForm":"<p><strong>자료 확인: 2026년 12월 23일.</strong></p><ul><li><a href=\"https://wtafiles.wtatennis.com/pdf/rankings/Singles_Numeric.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 단식 순위표</a>(2026년 12월 21일 자)에서 위안 위에는 169위입니다.</li><li>2026년 10월 2일 자 <a href=\"https://wtafiles.wtatennis.com/pdf/matchnotes/2026/1020_3.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 베이징(차이나오픈) 매치 노트</a>에 따르면 와일드카드로 출전해 1회전에서 올렉산드라 올리이니코바(Oleksandra Oliynykova)를 6-2, 6-3으로 이겼고, 2회전에서 <a href=\"/players/mirra-andreeva\">미라 안드레바</a>와 만날 예정이었습니다. 같은 노트는 당시 순위를 135위로 적었습니다.</li><li><a href=\"https://www.wtatennis.com/players/324325/yue-yuan\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>(2026년 9월 30일 저장본)에는 'Inactive' 표시가 있습니다. 이 표시의 뜻은 페이지에 설명되어 있지 않으며, 은퇴나 부상에 대한 언급은 없습니다.</li><li>2026년 그랜드슬램 단식 본선은 호주오픈 1회전(이가 시비옹테크에게 패배)이 유일합니다.</li></ul><p>순위와 출전 상태는 WTA 공식 프로필에서 다시 확인하세요.</p>","faq":[{"question":"위안 위에의 WTA 타이틀은 몇 개인가요?","answer":"WTA 투어 단식 1개(2024년 오스틴)와 복식 2개(2024년 닝보, 2025년 오스틴)입니다. 단식 결승에는 2023년 서울까지 두 번 올랐습니다."},{"question":"커리어 최고 순위는?","answer":"WTA 공식 프로필 기준 단식 36위로, 2024년 5월에 올랐습니다. 롤랑가로스 공식 선수 페이지는 복식 최고를 57위로 적고 있습니다."},{"question":"그랜드슬램 최고 성적은?","answer":"단식은 2022년 US오픈 3회전이 최고이고, 호주오픈·롤랑가로스·윔블던은 1회전입니다. 복식은 2025년 US오픈 3회전이 최고입니다."},{"question":"Yuan Yue와 Yue Yuan은 같은 선수인가요?","answer":"네. WTA 선수 페이지는 Yue Yuan으로, WTA 기사와 매치 노트는 Yuan Yue로 적습니다. 이 사이트는 위안 위에로 표기합니다."}]},
   },
   "renata-zarazua": {
     name: "레나타 사라수아",
