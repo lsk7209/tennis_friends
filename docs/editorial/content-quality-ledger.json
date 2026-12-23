@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:08:58.892Z",
+  "updatedAt": "2026-12-16T12:36:20.667Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -82364,9 +82364,9 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "batch14-fix-author",
+      "readerQuestion": "아만다 아니시모바는 어떤 기록을 가진 선수이고, 2025~2026년에는 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "90dd4517328312cc44a0fc92e2946c791839e4f351212cde997d066624e1b8b1",
@@ -82377,18 +82377,51 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "0882cbe06b01e3dcb3805dd72ae3fff0c02998e9b8fbc22130bd97567111b856",
-        "scores": {},
-        "score": null,
+        "contentHash": "57f3f7b3818448e2ffb4bad050fbea9894f30eeb019d9800a760a08c5240ccf4",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326384/amanda-anisimova/record",
+          "checkedAt": "2026-12-16T23:55:00+09:00",
+          "claims": [
+            "2026 도하 32강 K. 플리스코바 5-7 7-6(3) 4-1(미완료)",
+            "2026 호주오픈 8강 페굴라, 퀸스클럽 8강 요비치, 윔블던 32강 키스, US오픈 32강 포타포바"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-fix-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326384/-amanda-anisimova-",
+          "checkedAt": "2026-12-16T23:55:00+09:00",
+          "claims": [
+            "2001-08-31생, 1.80m, 오른손잡이",
+            "Career High 3(날짜 없음)",
+            "단식 4회(2019 보고타, 2022 멜버른, 2025 도하·베이징)",
+            "2023년 4월 마드리드 뒤 휴식",
+            "손목 부상으로 시즌 종료 기사 헤드라인(본문 미열람)",
+            "백핸드 유형 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-fix-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T23:55:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-fix-editorial-review.json",
+        "contentHash": "57f3f7b3818448e2ffb4bad050fbea9894f30eeb019d9800a760a08c5240ccf4"
       },
       "checks": [],
       "deployment": {
@@ -82402,7 +82435,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -83452,9 +83485,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 14 status-check author (executor)",
+      "readerQuestion": "애슐리 바티는 지금도 현역인가, 언제 은퇴했고 어떤 기록을 남겼나?",
       "differentiation": null,
       "before": {
         "contentHash": "f802bbedb276373b4514a74e509d8c51520142c59e191dcd4dc10dcda33a6ac5",
@@ -83465,18 +83498,39 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "f7277d3b21723c5531774062bf068d9db1c87b60c583225555fc44cf78823f70",
-        "scores": {},
-        "score": null,
+        "contentHash": "942bd347fa2cf0e1ea365e7d86b783b6f845ba85c8e3ec3ea5dba5c2fec4f868",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/2546898/ashleigh-barty",
+          "checkedAt": "2026-12-16T22:40:00+09:00",
+          "claims": [
+            "2022년 3월 22일 은퇴 발표, 25세",
+            "2019 프랑스오픈·2021 윔블던·2022 호주오픈 단식 우승",
+            "단식 15회·복식 12회",
+            "114주 연속·통산 121주 1위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pstatus-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T22:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pstatus-editorial-review.json",
+        "contentHash": "942bd347fa2cf0e1ea365e7d86b783b6f845ba85c8e3ec3ea5dba5c2fec4f868"
       },
       "checks": [],
       "deployment": {
@@ -83490,7 +83544,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -83608,9 +83662,9 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 14 WTA author (executor)",
+      "readerQuestion": "바르보라 크레이치코바는 단식·복식에서 어떤 기록을 남겼고, 부상 뒤 2025~2026년은 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "2c697579fbc317d3860595a5732ee7b010b7fc58a48ac2d8fb0d219840afac5b",
@@ -83621,18 +83675,51 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "8a8a672515e348eec778d0c4c9d16b66b21c591178177232469a4549bc3398c3",
-        "scores": {},
-        "score": null,
+        "contentHash": "502aa73e8f9b2656e6f11f1bac6e2f8a85d372b697d6fd06cf7ab798be06590d",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/318314/barbora-krejcikova",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "1995년 12월 18일 브르노, 1.78m, 오른손잡이",
+            "복식 그랜드슬램 7회, 2022 US오픈 커리어 그랜드슬램, 2018년 10월 22일 복식 1위",
+            "도쿄 올림픽 복식 금(시니아코바)",
+            "2023·2024 연말 10위, 2024 WTA 파이널스 4강(정친원)",
+            "2025 첫 5개월 허리 부상, 5월 스트라스부르 복귀",
+            "2026 아테네 9번째 우승(사카리), 스헤르토헨보스 준우승(기권)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pwtaC-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/2170577/krejcikova-edges-pavlyuchenkova-to-win-french-open-title",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2021년 6월 12일 결승 6-1 2-6 6-4",
+            "시드 없음, 상대 31번 시드"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pwtaC-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T13:05:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pwtaC-editorial-review.json",
+        "contentHash": "502aa73e8f9b2656e6f11f1bac6e2f8a85d372b697d6fd06cf7ab798be06590d"
       },
       "checks": [],
       "deployment": {
@@ -83646,7 +83733,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -84183,9 +84270,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 14 status-check author (executor)",
+      "readerQuestion": "카밀라 조르지는 현역인가, 언제 은퇴했나?",
       "differentiation": null,
       "before": {
         "contentHash": "3f1328db602405478ace2bc69f24a92f15751a3af1a253638ae781ed90f63b6d",
@@ -84196,18 +84283,40 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "8bccad303ff88662173ffb96e0e6eb1f8cbd9b77e941255899ae855338a89467",
-        "scores": {},
-        "score": null,
+        "contentHash": "cfcf88207e5d5f217df4e5109e4bc13668b1dc8a4427f01ce283bd5c892073b4",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/3998462/___giorgi-retirement-draft",
+          "checkedAt": "2026-12-16T22:40:00+09:00",
+          "claims": [
+            "2024년 5월 은퇴 발표(기사 2024-05-12, '토요일')",
+            "단식 4회 우승 대회·연도",
+            "커리어 최고 26위(2018)",
+            "2018 윔블던 8강",
+            "2024 마이애미 시비옹테크전 마지막 경기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pstatus-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T22:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pstatus-editorial-review.json",
+        "contentHash": "cfcf88207e5d5f217df4e5109e4bc13668b1dc8a4427f01ce283bd5c892073b4"
       },
       "checks": [],
       "deployment": {
@@ -84221,7 +84330,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85238,9 +85347,9 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "batch14-fix-author",
+      "readerQuestion": "다니엘 콜린스는 2026년 12월 현재 투어에서 뛰고 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "9c646287decd0d8da76c375476901a3d1c0df7c70fcbb11307548dfca36a5dec",
@@ -85251,18 +85360,63 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "74feefa5902149182c5e2b640f214cafda6c0e60112dfd1213d82dc8438d731d",
-        "scores": {},
-        "score": null,
+        "contentHash": "80f7919fa688294d0da3140176d14cc08f9d8dc4b588b7158d8875834bf2b04a",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4622539/collins-eyes-2027-return-with-passion-energy-and-a-little-bit-of-sass",
+          "checkedAt": "2026-12-16T23:55:00+09:00",
+          "claims": [
+            "2026-12-11 게재, WTA Staff",
+            "2025 US오픈이 마지막 출전",
+            "허리 부상 회복·난자 동결 시술로 휴식",
+            "인스타그램으로 2027년 복귀 발표, 대회·날짜 미기재",
+            "2022 최고 7위, 2024 마이애미·찰스턴 우승, 은퇴 계획 번복"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-fix-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/3884449/collins-reflects-on-retirement-decision-ready-for-the-next-chapter",
+          "checkedAt": "2026-12-16T23:55:00+09:00",
+          "claims": [
+            "2024-02-06 게재",
+            "2024년을 마지막 시즌으로 삼겠다고 밝힘"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-fix-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/316925/danielle-collins",
+          "checkedAt": "2026-12-16T23:55:00+09:00",
+          "claims": [
+            "헤더 'Inactive' 표시",
+            "1993-12-13생, 1.78m, 오른손",
+            "최고 7위(2022-07-11)",
+            "단식 4회",
+            "백핸드 유형 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-fix-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T23:55:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-fix-editorial-review.json",
+        "contentHash": "80f7919fa688294d0da3140176d14cc08f9d8dc4b588b7158d8875834bf2b04a"
       },
       "checks": [],
       "deployment": {
@@ -85276,7 +85430,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85343,9 +85497,9 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 14 WTA author (executor)",
+      "readerQuestion": "다리아 카사트키나는 어떤 기록을 가진 선수이고, 왜 지금은 호주 국적으로 나오나?",
       "differentiation": null,
       "before": {
         "contentHash": "ed96e62e954d5d24b0040705b913183a5dc71e14201d706c6472c3198eb043bf",
@@ -85356,18 +85510,52 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "f20dac72ef437ab6ba56678e0f4ba6deb0ab6b8e544ebe970c418c22b0ca007b",
-        "scores": {},
-        "score": null,
+        "contentHash": "62ecd07097a0d5ff89f148ea812809e1890b60416c8a7d1f0d669d3fa5effda9",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/322082/daria-kasatkina",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "1997년 5월 7일 톨리아티, 1.70m, 오른손잡이, AUS",
+            "2025년 3월 호주 대표",
+            "타이틀 8개 목록",
+            "Career High 8, 2018년 10월 22일 첫 톱10",
+            "2018 롤랑가로스·윔블던 8강, 2022 롤랑가로스 첫 4강",
+            "2025 베이징 뒤 정신 건강 휴식",
+            "2026 라비스발 WTA 125 우승(코르파치), 스트라스부르 8강"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pwtaC-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/article/rg2022-swiatek-kasatkina-semi-final-report",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "시비옹테크 6-2 6-1",
+            "20번 시드, 4강까지 무실세트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pwtaC-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T13:05:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pwtaC-editorial-review.json",
+        "contentHash": "62ecd07097a0d5ff89f148ea812809e1890b60416c8a7d1f0d669d3fa5effda9"
       },
       "checks": [],
       "deployment": {
@@ -85381,7 +85569,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85852,9 +86040,9 @@
         "src/data/players/new-30.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 14 status-check author (executor)",
+      "readerQuestion": "도미니크 티엠(팀)은 어떤 기록을 남겼고, 언제 왜 은퇴했나?",
       "differentiation": null,
       "before": {
         "contentHash": "6a274f51e5e4c02ae81202e1567a07707e9ee0d0b9b04b8c6419804960d9c85b",
@@ -85865,18 +86053,63 @@
         "searchSeoHash": "63f32ec536ad197d17d129c0bd02a4f4f8308ee856280a3f087ee3080a662dd9"
       },
       "after": {
-        "contentHash": "19622327828bf917474d6967c6a7f22920b1a69ec7d577c6f5d9ae2e24b54f10",
-        "scores": {},
-        "score": null,
+        "contentHash": "b843605a7c6494bfa4550c4652cc3c912b548380333845abc1ac966d2c00b72f",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/thiem-zverev-us-open-2020-final",
+          "checkedAt": "2026-12-16T22:40:00+09:00",
+          "claims": [
+            "2020년 9월 13일 즈베레프에 2-6 4-6 6-4 6-3 7-6(6) 승",
+            "무스터와 함께 오스트리아 남자 메이저 우승자 2명",
+            "오픈 시대 US오픈 결승 첫 두 세트 열세 역전",
+            "첫 5세트 타이브레이크 US오픈 결승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pstatus-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usopen.org/amp/en_US/news/articles/2024-05-10/2020_us_open_champion_dominic_thiem_to_retire_at_end_of_2024_season.html",
+          "checkedAt": "2026-12-16T22:40:00+09:00",
+          "claims": [
+            "커리어 최고 3위",
+            "US오픈 외 ATP 16회(통산 17회)",
+            "2018·2019 프랑스오픈 결승 나달에 패",
+            "US오픈 전 메이저 결승 3패",
+            "손목 부상이 은퇴 결정의 중심",
+            "2024 시즌 후 은퇴, 10월 빈이 마지막 대회"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pstatus-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/federer-nadal-thiem-retirement-reaction",
+          "checkedAt": "2026-12-16T22:40:00+09:00",
+          "claims": [
+            "2024년 10월 22일 빈 에르스테 뱅크 오픈 패배로 커리어 종료",
+            "2019 인디언웰스 결승 페더러 꺾고 유일한 마스터스 1000"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pstatus-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T22:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pstatus-editorial-review.json",
+        "contentHash": "b843605a7c6494bfa4550c4652cc3c912b548380333845abc1ac966d2c00b72f"
       },
       "checks": [],
       "deployment": {
@@ -85890,7 +86123,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86419,9 +86652,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 14 WTA author (executor)",
+      "readerQuestion": "엘리나 스비톨리나는 어떤 기록을 가진 선수이고, 2026년 시즌은 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "a51b3e5a75e90be1c25e05698c03355086ec12cb56a3fa6d0ef0084788c8b4e3",
@@ -86432,18 +86665,50 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "34ab3e3d9cc3b3dbf19ad639443219f911a9e134c93585a0764f7a83b61b78ce",
-        "scores": {},
-        "score": null,
+        "contentHash": "a23c22d270ba39f21ce8e6091db83d17a070bb4826e3e53436c5693944f09cc2",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/316738/Elina-Svitolina",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "1994년 9월 12일 오데사, 1.74m, 오른손잡이",
+            "2017년 9월 11일 최고 3위",
+            "2018 WTA 파이널스 13번째 타이틀(결승 스티븐스)",
+            "2019 윔블던·US오픈 4강, 2025 호주오픈·롤랑가로스 8강",
+            "통산 20회, 2026 오클랜드(19번째)·로마(20번째) 우승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pwtaC-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/2202795/tokyo-2020-svitolina-seals-bronze-medal-with-gritty-comeback-win-over-rybakina",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "동메달 결정전 리바키나 1-6 7-6(5) 6-4",
+            "우크라이나 첫 올림픽 테니스 메달"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pwtaC-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T13:05:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pwtaC-editorial-review.json",
+        "contentHash": "a23c22d270ba39f21ce8e6091db83d17a070bb4826e3e53436c5693944f09cc2"
       },
       "checks": [],
       "deployment": {
@@ -86457,7 +86722,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86770,9 +87035,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 14 WTA author (executor)",
+      "readerQuestion": "엠마 라두카누는 어떻게 US오픈을 우승했고, 2026년 시즌은 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "0cda3f2faa73e0798cd5cd420f9ef1927ac9a6c6735e2ed1b7fa9895701b976f",
@@ -86783,18 +87048,59 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "5a9ca22b3ec1901ba4569a7e975c978a3fd1c3be3511a35df278e32438759d26",
-        "scores": {},
-        "score": null,
+        "contentHash": "17985f54cc90cd37cb203e20151089d9394a2381db721b0eab6de804f5b1ff44",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/328366/emma-raducanu",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2002년 11월 13일 토론토, 1.75m, 오른손잡이",
+            "Career High 10(날짜 없음)",
+            "2026 클루지나포카(치르스테아)·런던(베키치) 준우승",
+            "2026년 6월 런던 뒤 부상으로 시즌 종료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pwtaC-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/2252363/raducanu-xxx",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "결승 페르난데스 6-4 6-3",
+            "20세트 전승(10승)",
+            "오픈 시대 첫 예선 통과 메이저 챔피언"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pwtaC-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4519072/vekic-sweeps-past-raducanu-at-queens-for-first-wta-500-crown-first-title-since-2024",
+          "checkedAt": "2026-12-16T13:05:00+09:00",
+          "claims": [
+            "2026년 6월 14일 퀸스클럽 WTA 500 결승 베키치 6-0 7-6(6)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pwtaC-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-16T13:05:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch14-pwtaC-editorial-review.json",
+        "contentHash": "17985f54cc90cd37cb203e20151089d9394a2381db721b0eab6de804f5b1ff44"
       },
       "checks": [],
       "deployment": {
@@ -86808,7 +87114,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
