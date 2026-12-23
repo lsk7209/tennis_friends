@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:14:08.187Z",
+  "updatedAt": "2026-12-17T14:30:38.665Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -90529,9 +90529,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 20 WTA author A (executor)",
+      "readerQuestion": "옐레나 오스타펜코는 어떤 메이저 기록을 가졌고 2026년 시즌은 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "98e1f75007af94c2349bff1f4a2e10d97374985ad9a87b9b93864266673986c1",
@@ -90542,18 +90542,52 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "524f8d199fbaa7d66377c48ff7ddfa8c5a0a3379d943eff161a0fc3cca8cb1af",
-        "scores": {},
-        "score": null,
+        "contentHash": "7262a12b4b6bd63da6281324200e8357e40d8384495bacda86013841a9640597",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/319939/jelena-ostapenko",
+          "checkedAt": "2026-12-17T23:25:49+09:00",
+          "claims": [
+            "생년월일·출생지·키·오른손",
+            "커리어 최고 5위(2018-03-19)",
+            "단식 타이틀 9개 목록",
+            "2026 연말 25위·5년 연속 톱25",
+            "2026 윔블던 혼합복식 우승(아레발로)",
+            "브리즈번 복식 우승·WTA 파이널스",
+            "Inactive 표시",
+            "좋아하는 샷: 서브·백핸드"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/319939/jelena-ostapenko/record",
+          "checkedAt": "2026-12-17T23:25:49+09:00",
+          "claims": [
+            "그랜드슬램 단식 최고 성적 4개 대회"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:25:49+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-A-editorial-review.json",
+        "contentHash": "7262a12b4b6bd63da6281324200e8357e40d8384495bacda86013841a9640597"
       },
       "checks": [],
       "deployment": {
@@ -90567,7 +90601,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91503,9 +91537,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 20 WTA author A (executor)",
+      "readerQuestion": "카테리나 시니아코바는 복식·단식에서 어떤 기록을 가졌고 2026년에는 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "d57e1e6c7ec156bca5face3ef8a25c391c4c4d8f5f9cfba97ab48a84dec21e97",
@@ -91516,18 +91550,52 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "499c810640519d3af31eee8c339b6fa1018eee727d13dad41067edb4d19e39df",
-        "scores": {},
-        "score": null,
+        "contentHash": "bcb25aa0c2356e3b77ee9e208c1c79b729f5dec336dd79d8fbeb938235c25e78",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/320301/katerina-siniakova",
+          "checkedAt": "2026-12-17T23:25:49+09:00",
+          "claims": [
+            "생년월일·출생지·키·오른손",
+            "복식 1위·연말 복식 1위 6회",
+            "여자복식 메이저 12회와 파트너",
+            "올림픽 금 2개",
+            "2025 윔블던 혼합복식",
+            "단식 타이틀 6개·커리어 최고 27위",
+            "2026 오사카 우승·복식 8개 타이틀·WTA 파이널스",
+            "Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/320301/katerina-siniakova/record",
+          "checkedAt": "2026-12-17T23:25:49+09:00",
+          "claims": [
+            "단식·복식 그랜드슬램 최고 성적"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:25:49+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-A-editorial-review.json",
+        "contentHash": "bcb25aa0c2356e3b77ee9e208c1c79b729f5dec336dd79d8fbeb938235c25e78"
       },
       "checks": [],
       "deployment": {
@@ -91541,7 +91609,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92117,9 +92185,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 20 WTA author A (executor)",
+      "readerQuestion": "린다 노스코바는 어떤 선수이고 2026년 윔블던 우승까지 어떤 기록을 냈나?",
       "differentiation": null,
       "before": {
         "contentHash": "2071ca7de2c8dae164e5ee243d21ea4e52e2e95507e9c15342f095ada8d13c29",
@@ -92130,18 +92198,62 @@
         "searchSeoHash": "4ac3e8e031fe11bc5407a7a6e8f69daa0e2ca3e40cb6ac3c0bc1642fcd1dda06"
       },
       "after": {
-        "contentHash": "90b3fffc4b6b32b69cfe6574f7e07e8b7f9b5f2de96b74f97e0e486e4b8fc90f",
-        "scores": {},
-        "score": null,
+        "contentHash": "6f9a3d0334516803ee3234a53159f1424e6eede9d6359d7a67a8475fbbec99c6",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329668/lindanoskova",
+          "checkedAt": "2026-12-17T23:25:49+09:00",
+          "claims": [
+            "생년월일·출생지·키·오른손",
+            "현재 7위·커리어 최고 6위(8월)",
+            "타이틀 통계 2 vs 하이라이트 3",
+            "2026 베를린·인디언웰스·WTA 파이널스·복식 2개",
+            "2021 롤랑가로스 주니어 우승",
+            "Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/329668/linda-noskova/record",
+          "checkedAt": "2026-12-17T23:25:49+09:00",
+          "claims": [
+            "그랜드슬램 단식 최고 성적"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4533700/at-21-linda-noskova-caps-brilliant-fortnight-to-become-youngest-wimbledon-champion-in-15-years-defeats-karolina-muchova",
+          "checkedAt": "2026-12-17T23:25:49+09:00",
+          "claims": [
+            "2026 윔블던 결승 날짜·점수·상대",
+            "크비토바 이후 최연소",
+            "키르스테아전 매치 포인트 세이브",
+            "챔피언십 포인트 5개·인용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:25:49+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-A-editorial-review.json",
+        "contentHash": "6f9a3d0334516803ee3234a53159f1424e6eede9d6359d7a67a8475fbbec99c6"
       },
       "checks": [],
       "deployment": {
@@ -92155,7 +92267,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92222,9 +92334,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 20 WTA author A (executor)",
+      "readerQuestion": "류드밀라 삼소노바는 어떤 타이틀과 메이저 성적을 냈고 2026년엔 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "e9a9a8e3fc759db2ad3698825cd883d8a8e12b22fb1cc67b753c30b0cc06d95a",
@@ -92235,18 +92347,50 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "2e886ede4191eaf876170ef4092fd3106eb9baf7ae50ae7f7cb31334c7dc6065",
-        "scores": {},
-        "score": null,
+        "contentHash": "bf8b15da79d8acecb7401cac1b83391473f5ebe1069048e4c99c217be090b5ce",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/322222/liudmila-samsonova",
+          "checkedAt": "2026-12-17T23:25:49+09:00",
+          "claims": [
+            "생년월일·출생지·키·오른손",
+            "현재 40위·커리어 최고 12위",
+            "단식 타이틀 5개",
+            "2025 윔블던 첫 메이저 8강",
+            "2026 과달라하라·브리즈번·아부다비·워싱턴·슈투트가르트 복식·우한",
+            "Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/322222/liudmila-samsonova/record",
+          "checkedAt": "2026-12-17T23:25:49+09:00",
+          "claims": [
+            "그랜드슬램 단식 최고 성적"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:25:49+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-A-editorial-review.json",
+        "contentHash": "bf8b15da79d8acecb7401cac1b83391473f5ebe1069048e4c99c217be090b5ce"
       },
       "checks": [],
       "deployment": {
@@ -92260,7 +92404,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -93028,9 +93172,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 20 WTA author A (executor)",
+      "readerQuestion": "마그다 리네트는 어떤 메이저 기록과 타이틀을 가졌고 2026년에도 활동했나?",
       "differentiation": null,
       "before": {
         "contentHash": "f350a53383b89c0372122c09af3b7efcea785d77fce9df78b35c0b1e03e0dbe4",
@@ -93041,18 +93185,50 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "4303f20a75eba443bc48be12e587a6ffd082ad67a13bcd2cf548afb34f37a3d9",
-        "scores": {},
-        "score": null,
+        "contentHash": "42c6319cc542478f9bda55ba49069860c6341f9c8b2c5b3a43f0ef6542c1ce84",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/315130/magda-linette",
+          "checkedAt": "2026-12-17T23:25:49+09:00",
+          "claims": [
+            "생년월일·출생지·키·오른손",
+            "현재 43위·커리어 최고 19위(2023-03-20)",
+            "단식 타이틀 4개·복식 타이틀 2개",
+            "2021 무릎 부상 시즌 시작",
+            "2026 첸나이 우승·스헤르토헨보스 4강·오클랜드·호바트 8강·12년 연속 톱100",
+            "은퇴 언급 없음·Inactive 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/315130/magda-linette/record",
+          "checkedAt": "2026-12-17T23:25:49+09:00",
+          "claims": [
+            "그랜드슬램 단식 최고 성적"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:25:49+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-A-editorial-review.json",
+        "contentHash": "42c6319cc542478f9bda55ba49069860c6341f9c8b2c5b3a43f0ef6542c1ce84"
       },
       "checks": [],
       "deployment": {
@@ -93066,7 +93242,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -93132,9 +93308,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 20 fix author S (executor)",
+      "readerQuestion": "마리아 사카리는 어떤 기록을 가진 선수이고 2026년 시즌은 어땠나?",
       "differentiation": null,
       "before": {
         "contentHash": "330271e07b0a71d2a69dc92783ac538cf7ab8d5dd9cba2deb29656c0ae89fe5d",
@@ -93145,18 +93321,78 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "29023b87908c66029608508cb3577e3ac730ba5fa7d0d02eb9f91b9449518093",
-        "scores": {},
-        "score": null,
+        "contentHash": "c23c49f387184e36e88536af6c2c9341ff7fe1cd03321cb48544001797344cee",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/318312/maria-sakkari",
+          "checkedAt": "2026-12-17T23:29:59+09:00",
+          "claims": [
+            "1995-07-25 아테네 출생, 1.72m, 오른손",
+            "커리어 최고 3위 2022-03-21",
+            "현재 단식 29위(2026-12-06 저장본, 기준일 미표시)",
+            "Inactive 표시",
+            "타이틀 2019 라바트·2023 과달라하라(WTA 1000)",
+            "2026 도하 4강(파올리니·시비옹테크 승, 우승자 무호바에 패)",
+            "2026 아테네(WTA 250) 결승 크레이치코바에 패",
+            "2026 홍콩 4강 이알라에 패",
+            "백핸드 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/318312/maria-sakkari/record",
+          "checkedAt": "2026-12-17T23:29:59+09:00",
+          "claims": [
+            "호주오픈 16강(2020·2022)",
+            "롤랑가로스 4강(2021)",
+            "윔블던 32강(2017·2019·2022·2024·2026)",
+            "US오픈 4강(2021)",
+            "2026-10-14 저장본(순위 35는 본문에 미사용)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://wtafiles.wtatennis.com/pdf/matchnotes/2026/1003_SF.pdf",
+          "checkedAt": "2026-12-17T23:29:59+09:00",
+          "claims": [
+            "'Right-handed (two-handed backhand)'",
+            "2026 카타르 토탈에너지스 오픈(WTA 1000, 2026-02-08~14) 4강",
+            "파올리니·시비옹테크 승리"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-S-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://wtafiles.wtatennis.com/pdf/matchnotes/2026/1175_F.pdf",
+          "checkedAt": "2026-12-17T23:29:59+09:00",
+          "claims": [
+            "'Plays Right-handed (two-handed backhand)'",
+            "아테네 대회 2026-07-13~19 결승, 상대 크레이치코바"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-S-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:29:59+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-S-editorial-review.json",
+        "contentHash": "c23c49f387184e36e88536af6c2c9341ff7fe1cd03321cb48544001797344cee"
       },
       "checks": [],
       "deployment": {
@@ -93170,7 +93406,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -93531,9 +93767,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 20 WTA author B (executor)",
+      "readerQuestion": "마르케타 본드로우소바는 어떤 큰 대회 기록을 가졌고, 부상 이후 2026년 현재 상태는 어떤가?",
       "differentiation": null,
       "before": {
         "contentHash": "a44b813fdff51e0e40cf20dcf14f04601b0a15c4d1e2a2e0d8a48acf2b250227",
@@ -93544,18 +93780,52 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "b7f0159849398a905da57ba440587c1d378a4a9a935e5cd1d94db78357d1d1fe",
-        "scores": {},
-        "score": null,
+        "contentHash": "d151ca7332f87f5d47b6ba482fe58daf71bb1d19e517b47d793d01b0f6f1bbad",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/323027/marketa-vondrousova",
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "1999-06-28 소콜로프, 1.72m, 왼손",
+            "커리어 최고 6위(날짜 없음)",
+            "타이틀 2017 비엘·2023 윔블던·2025 베를린",
+            "2021 도쿄 은메달(벤치치에게 패)",
+            "2019·2022 손목, 2024·2025 어깨 부상",
+            "Inactive, 현재 667위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/323027/marketa-vondrousova/record",
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "메이저 최고 성적 4개",
+            "단식 668위, Inactive",
+            "2026 애들레이드 16강 vs 버렐 점수 '-'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:25:44+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-B-editorial-review.json",
+        "contentHash": "d151ca7332f87f5d47b6ba482fe58daf71bb1d19e517b47d793d01b0f6f1bbad"
       },
       "checks": [],
       "deployment": {
@@ -93569,7 +93839,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -93583,9 +93853,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 20 WTA author B (executor)",
+      "readerQuestion": "마르타 코스튜크는 2026년에 어떤 성적을 냈고 그랜드슬램 최고 기록은 무엇인가?",
       "differentiation": null,
       "before": {
         "contentHash": "33e02467fed99c25d679047bbb4f0c5c68ff65ab450341433cfcb89b78d8d81f",
@@ -93596,18 +93866,51 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "7c21ff68b3cf6027896d4bc22b5da590bc0be86058cf418336eb5c41a1d2f1cf",
-        "scores": {},
-        "score": null,
+        "contentHash": "2ae64b7c5532a534c9ce8bb7440a21c98e2d9fc65d3d999d724a8d0a3e7ce5fa",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326482/marta-kostyuk",
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "2002-06-28 키이우, 1.75m, 오른손",
+            "커리어 최고 10위 2026년 9월",
+            "타이틀 2023 오스틴·2026 루앙·2026 마드리드, 통계 박스 2",
+            "2026 브리즈번 준우승, 파이널스 대체 출전 0-3",
+            "Inactive"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/326482/marta-kostyuk/record",
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "메이저 최고 성적 4개",
+            "단식 10위, Inactive",
+            "파이널스 노스코바에게 6-2 6-4 패"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:25:44+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-B-editorial-review.json",
+        "contentHash": "2ae64b7c5532a534c9ce8bb7440a21c98e2d9fc65d3d999d724a8d0a3e7ce5fa"
       },
       "checks": [],
       "deployment": {
@@ -93621,7 +93924,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -97610,9 +97913,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 20 WTA author B (executor)",
+      "readerQuestion": "소피아 케닌의 메이저 기록은 무엇이고 2025~2026년에는 어떤 결과를 냈나?",
       "differentiation": null,
       "before": {
         "contentHash": "c70640947c21794b4783a8457a791de7228c37202d57905dbfdf87b39ff218ea",
@@ -97623,18 +97926,51 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "010ae112832e2cb16f09b2d92324825561deb4f148cf4dd7327ae328e8065239",
-        "scores": {},
-        "score": null,
+        "contentHash": "d96a4402f5b527f4c800933164ac394218c89b11fadaf30ab2ab53e589bb14c7",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/320942/sofia-kenin",
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "1998-11-14 모스크바, 1.70m, 오른손",
+            "커리어 최고 4위 2020-03-09",
+            "타이틀 5개",
+            "2025 찰스턴 결승·도쿄 4강·두바이/호바트 8강",
+            "2026 US오픈 비너스 승·페굴라 패",
+            "Inactive"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/320942/sofia-kenin/record",
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "메이저 최고 성적 4개",
+            "단식 순위 미표시, 복식 68위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:25:44+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-B-editorial-review.json",
+        "contentHash": "d96a4402f5b527f4c800933164ac394218c89b11fadaf30ab2ab53e589bb14c7"
       },
       "checks": [],
       "deployment": {
@@ -97648,7 +97984,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -99237,9 +99573,9 @@
         "src/data/players/female.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 20 WTA author B (executor)",
+      "readerQuestion": "베로니카 쿠데르메토바는 단식·복식에서 어떤 기록을 냈고, 2026년에는 왜 투어에 없었나?",
       "differentiation": null,
       "before": {
         "contentHash": "ae07f44b5ec168a740bef0288ab2e26f9200804b78eca125c2d2d16ec2375317",
@@ -99250,18 +99586,64 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "3252a6f8a4e4d82cf9ea6c38e6c8b68be4908d3993be285fa7e3c3bd1dddfdc9",
-        "scores": {},
-        "score": null,
+        "contentHash": "4c5e4f6f806788192a852ba34a38f7d0aa66470e901f84d3cb0318b9868d7c43",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/319526/veronika-kudermetova",
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "1997-04-24 카잔, 1.75m, 오른손",
+            "단식 최고 9위",
+            "타이틀 2021 찰스턴·2023 도쿄",
+            "2025 윔블던 복식, 2022·2025 파이널스 복식",
+            "2022 롤랑가로스 첫 메이저 8강",
+            "Inactive"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/players/319526/veronika-kudermetova/record",
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "메이저 최고 성적 4개",
+            "복식 최고 2위 2022-06-06"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4623745/veronika-kudermetova-celebrates-birth-of-her-son-welcome-to-the-world-alexander",
+          "checkedAt": "2026-12-17T23:25:44+09:00",
+          "claims": [
+            "2026-12-14 게재",
+            "2026 시즌 전체 불참",
+            "9월 말 임신 발표",
+            "12월 4일 알렉산더 출생, 남편 세르게이 데메힌",
+            "복귀 계획 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-17T23:25:44+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch20-B-editorial-review.json",
+        "contentHash": "4c5e4f6f806788192a852ba34a38f7d0aa66470e901f84d3cb0318b9868d7c43"
       },
       "checks": [],
       "deployment": {
@@ -99275,7 +99657,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {

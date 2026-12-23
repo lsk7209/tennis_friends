@@ -527,86 +527,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Left-handed",
     backhand: "Two-handed",
     longBio:
-      "2023 윔블던 챔피언. 왼손잡이 특유의 각도 깊은 서브와 정교한 드롭샷, 그리고 창의적인 플레이로 상대를 무너뜨리는 테크니션입니다.",
-    detailedProfile: {
-      oneLineSummary:
-        '언시드(Unseeded)의 기적을 쓴 윔블던 챔피언, 상대의 타이밍을 뺏는 "왼손 마법사".',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏆 "역사를 쓴 언시드 챔피언"</div>
-                    <p>2023년 윔블던에서 시드 배정을 받지 못한 선수 최초로 여자 단식 우승을 차지하는 기염을 토했습니다. 손목 수술로 인해 랭킹이 떨어졌던 그녀는, 아무도 예상하지 못한 순간에 가장 화려하게 부활했습니다.</p>
-                </div>
-                <p>온몸을 뒤덮은 타투와 쿨한 성격으로도 유명하며, 힘으로만 승부하는 현대 테니스에서 '감각'과 '터치'로도 정상에 설 수 있음을 증명했습니다.</p>
-            `,
-      playStyle: `
-                <p><strong>"교활한 왼손잡이 (Crafty Lefty)"</strong></p>
-                <p>상대가 가장 싫어하는 스타일입니다. 강타보다는 루프가 큰 탑스핀, 낮은 슬라이스, 그리고 기습적인 드롭샷을 섞어 상대를 혼란에 빠뜨립니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇨🇿 마르케타의 3가지 "무기"</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>드롭샷:</strong> 투어 최고 수준입니다. 예비 동작 없이 툭 떨어뜨리는 드롭샷은 알고도 당합니다.</li>
-                        <li><strong>왼손 서브:</strong> 코트 밖으로 많이 휘어져 나가는 슬라이스 서브는 리턴하기 매우 까다롭습니다.</li>
-                        <li><strong>움직임:</strong> 예측력이 좋아 코트 커버 범위가 넓고, 수비 후 역습에 능합니다.</li>
-                    </ul>
-                </div>
-            `,
-      hexagonStats: [
-        { name: "터치 (Touch)", score: 10, description: "손목 감각은 타고남." },
-        {
-          name: "창의성 (Creativity)",
-          score: 9.5,
-          description: "정형화되지 않은 플레이.",
-        },
-        { name: "수비 (Defense)", score: 9, description: "끈질기게 받아넘김." },
-        {
-          name: "서브 (Serve)",
-          score: 8.5,
-          description: "다양한 구질로 승부.",
-        },
-        {
-          name: "멘탈 (Mental)",
-          score: 8.5,
-          description: "결승전에서 보여준 침착함.",
-        },
-        { name: "파워 (Power)", score: 6.5, description: "파워 히터는 아님." },
-      ],
-      growthStory: `
-                <p>체코 소콜로프 출신입니다. 주니어 시절 세계 1위를 기록할 만큼 재능은 확실했습니다. 2019년 19세의 나이로 프랑스 오픈 준우승을 차지하며 주목받았지만, 이후 잦은 손목 부상으로 투어를 떠나 있어야 했습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2023 윔블던 결승 vs 온스 자베르",
-        date: "2023. 07. 15",
-        description:
-          "모두가 자베르의 우승을 예상했지만, 본드로우소바는 냉정하고 침착했습니다. 자베르의 범실을 유도하고 결정적인 순간 드롭샷과 로브로 포인트를 따내며 2-0 완승을 거뒀습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎨 "타투 매니아"</div>
-                    <p>팔과 다리에 의미 있는 타투를 많이 새겼습니다. "타투는 나 자신을 표현하는 예술"이라고 말하며, 그녀의 자유분방한 플레이 스타일과도 잘 어울립니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"Top 10 안착"</strong></p>
-                <p>윔블던 우승 이후 꾸준히 상위권을 유지하고 있습니다. 다만 그랜드슬램 우승자로서의 부담감을 이겨내고 꾸준함을 증명하는 것이 과제입니다.</p>
-            `,
-      faq: [
-        {
-          question: "왜 타투를 많이 하나요?",
-          answer:
-            '16살 때부터 타투를 시작했고, 중요한 순간이나 기억하고 싶은 것들을 몸에 새긴다고 합니다. "No Rain, No Flowers"라는 문구가 유명합니다.',
-        },
-        {
-          question: "남편도 테니스 선수인가요?",
-          answer:
-            "아니요, 남편 스테판 시메크는 IT 전문가입니다. 2022년 결혼했고, 본드로우소바가 부상으로 쉴 때 큰 힘이 되어주었다고 합니다.",
-        },
-        {
-          question: "왜 고양이 집사로 유명한가요?",
-          answer:
-            '고양이 "Frankie"를 키우는데, 윔블던 기간 동안 고양이 돌보미를 고용해야 했다고 인터뷰에서 밝혀 화제가 되었습니다.',
-        },
-      ],
-    },
+      "체코의 왼손잡이 WTA 선수입니다. 2023년 윔블던 단식 우승, 2019년 롤랑가로스 준우승, 2021년 도쿄 올림픽 단식 은메달을 기록했습니다(WTA 공식 프로필 기준).",
+    detailedProfile: {"oneLineSummary":"2023년 윔블던 단식 우승, 2019년 롤랑가로스 준우승, 2021 도쿄 올림픽 단식 은메달을 딴 체코의 왼손잡이 선수.","whyNotable":"<p>마르케타 본드로우소바(Markéta Vondroušová)는 체코 선수입니다. <a href=\"https://www.wtatennis.com/players/323027/marketa-vondrousova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1999년 6월 28일 체코 소콜로프에서 태어났고, 키는 1.72m, 왼손잡이입니다. 커리어 최고 단식 순위는 6위입니다(프로필에 날짜 표기 없음).</p><p>프로필이 밝히는 단식 타이틀은 2017년 비엘, 2023년 윔블던, 2025년 베를린 세 개이며, 2021년 도쿄 올림픽 단식에서는 결승에서 벨린다 벤치치에게 져 은메달을 땄습니다.</p><p>WTA 공식 프로필은 백핸드 종류(원핸드·투핸드)를 표기하지 않으므로, 이 페이지는 백핸드 종류를 공식 확인된 사실로 다루지 않습니다.</p>","playStyle":"<p>WTA 공식 자료에서 이 페이지가 확인한 경기 스타일 설명은 왼손잡이라는 점뿐입니다. 드롭샷·서브 구질 등에 대한 이전 문구는 공식 출처를 확인하지 못해 뺐습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>첫 서브가 들어간 포인트와 아닌 포인트에서 랠리 길이가 어떻게 달라지는가?</li><li>중요한 점수(30-30, 브레이크 포인트)에서 어떤 구질을 고르는가?</li><li>같은 패턴으로 두 포인트를 잃은 뒤 전술을 바꾸는가?</li></ul><p>이 질문들은 편집부의 관찰 방법 제안이며, 선수의 기술을 평가한 결과가 아닙니다.</p>","growthStory":"<p>WTA 공식 프로필의 4대 메이저 단식 최고 성적을 정리했습니다(2026년 12월 17일 확인).</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"본드로우소바 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>본드로우소바 그랜드슬램 단식 최고 성적</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적(연도)</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>16강 (2021)</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>준우승 (2019)</td></tr><tr><th scope=\"row\">윔블던</th><td>우승 (2023)</td></tr><tr><th scope=\"row\">US오픈</th><td>8강 (2023, 2025)</td></tr></tbody></table></div><p>출처: <a href=\"https://www.wtatennis.com/players/323027/marketa-vondrousova/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a>. 프로필은 부상 이력도 적고 있습니다. 2019년 왼쪽 손목 부상으로 시즌을 일찍 마쳤고, 2022년 하반기 대부분을 왼쪽 손목 부상으로 쉬었으며, 2024년에는 어깨 부상으로 윔블던 뒤 시즌을 마쳤습니다. 2025년에는 어깨 문제로 약 3개월을 쉰 뒤 5월에 복귀해 6월 베를린에서 우승했습니다. 이 페이지는 진단이나 치료 내용은 다루지 않습니다.</p>","signatureMatch":{"title":"2023 윔블던 여자 단식 우승","date":"2023","description":"WTA 공식 프로필의 타이틀 목록과 기록 페이지가 2023년 윔블던 단식 우승을 표기합니다. 본드로우소바의 유일한 그랜드슬램 단식 우승입니다.","sourceUrl":"https://www.wtatennis.com/players/323027/marketa-vondrousova/record"},"fanAppeal":"<p>체코 소콜로프 출신이며, 메이저 단식 결승에 두 번(2019 롤랑가로스, 2023 윔블던) 올랐습니다. 사생활에 관한 이전 문구(타투, 가족, 반려동물 이야기)는 공식 출처를 확인하지 못해 뺐습니다.</p>","recentForm":"<p>2026년 12월 17일 확인한 <a href=\"https://www.wtatennis.com/players/323027/marketa-vondrousova/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록 페이지</a>는 단식 순위를 668위로 표기하고, 선수 이름 옆에 'Inactive' 표시를 두고 있습니다. WTA는 이 표시의 이유를 설명하지 않으므로 이 페이지도 해석하지 않습니다. 같은 페이지 경기 기록에서 2026년 마지막 항목은 애들레이드 인터내셔널 16강(상대 킴벌리 버렐)이며 점수는 표시되지 않았습니다. 순위와 상태는 바뀔 수 있으니 공식 프로필에서 다시 확인하세요.</p>","faq":[{"question":"본드로우소바의 그랜드슬램 우승은 몇 번인가요?","answer":"WTA 공식 프로필 기준 단식 그랜드슬램 우승은 2023년 윔블던 한 번입니다. 2019년 롤랑가로스에서는 준우승했습니다."},{"question":"올림픽 메달이 있나요?","answer":"WTA 공식 프로필에 따르면 2021년 도쿄 올림픽 여자 단식에서 은메달을 땄습니다. 결승에서 벨린다 벤치치에게 졌습니다."},{"question":"지금 은퇴했나요?","answer":"2026년 12월 17일 확인한 WTA 공식 프로필은 은퇴를 발표하지 않았고, 'Inactive' 표시와 단식 668위를 보여 줍니다. 표시의 이유는 공식 설명이 없어 알 수 없습니다."}]},
   },
   "maria-sakkari-legacy": {
     image: "/images/players/maria-sakkari.png",
@@ -716,85 +638,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "코트 위의 폭주기관차. 모든 공을 위너로 만들겠다는 듯한 공격적인 풀스윙 샷을 구사하며, 컨디션이 좋은 날에는 누구도 막을 수 없는 파괴력을 보여줍니다. 2017 롤랑가로스 챔피언.",
-    detailedProfile: {
-      faq: [
-        {
-          question: "옐레나 오스타펜코 선수의 플레이 스타일은 어떤가요?",
-          answer:
-            "옐레나 오스타펜코 선수는 독특하고 강력한 플레이 스타일을 가지고 있으며, 팬들에게 깊은 인상을 주는 경기를 펼칩니다.",
-        },
-        {
-          question: "옐레나 오스타펜코 선수의 주요 성과는 무엇인가요?",
-          answer:
-            "다양한 투어 대회에서 우수한 성적을 거두었으며, 꾸준히 상위 랭킹을 유지하고 있는 톱 클래스 선수입니다.",
-        },
-        {
-          question: "옐레나 오스타펜코 선수는 어떤 국적의 선수인가요?",
-          answer:
-            "국제 무대에서 자국을 대표하여 활약하고 있는 자랑스러운 테니스 선수입니다.",
-        },
-        {
-          question: "옐레나 오스타펜코 선수에 대한 재미있는 사실이 있나요?",
-          answer:
-            "경기장 밖에서도 팬들과 적극적으로 소통하며, 테니스 외에도 다양한 관심사를 가지고 있는 매력적인 선수입니다.",
-        },
-      ],
-      oneLineSummary:
-        '모 아니면 도, 들어가는 날은 아무도 막을 수 없는 "코트 위의 폭주기관차".',
-      whyNotable: `
-                <p><strong>"가장 예측 불가능한 선수"</strong></p>
-                <p>옐레나 오스타펜코는 투어에서 가장 화끈한 공격 테니스를 구사합니다. 2017년 롤랑가로스에서 시드도 받지 못한 20세의 나이로 우승하며 세계를 놀라게 했습니다. 실수가 쏟아지다가도, 긁히는 날에는 세계 1위도 압도적인 스코어로 이겨버리는 도깨비 같은 매력의 소유자입니다.</p>
-                <p>솔직하고 거침없는 성격과 화려한 패션으로도 많은 화제(와 논란)를 몰고 다닙니다.</p>
-            `,
-      playStyle: `
-                <p><strong>"극단적인 공격형 (High Risk High Reward)"</strong></p>
-                <p>수비는 생각하지 않습니다. 리턴부터 위너를 노리고 풀스윙을 날립니다. 볼 스도가 남자 선수들 평균보다 빠를 때도 있을 정도로 강력합니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>스트로크:</strong> 포핸드, 백핸드 모두 플랫하게 때리며, 라인 근처를 집요하게 노립니다.</li>
-                    <li><strong>리턴:</strong> 상대의 서브가 약하면 지체 없이 위너성 리턴을 날립니다.</li>
-                    <li><strong>기복:</strong> 컨디션에 따라 위너 50개, 에러 50개를 기록하기도 하는 극단적인 경기를 보여줍니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        {
-          name: "파워 (Power)",
-          score: 10,
-          description: "남자 선수에 버금가는 샷 스피드.",
-        },
-        {
-          name: "공격성 (Aggression)",
-          score: 10,
-          description: "무조건 공격 앞으로.",
-        },
-        { name: "서브 (Serve)", score: 7, description: "더블 폴트가 잦음." },
-        {
-          name: "안정성 (Consistency)",
-          score: 4,
-          description: "극심한 기복이 약점.",
-        },
-        { name: "멘탈 (Mental)", score: 6, description: "감정 기복이 심함." },
-        {
-          name: "수비 (Defense)",
-          score: 5,
-          description: "수비보다는 공격으로 해결하려 함.",
-        },
-      ],
-      growthStory: `
-                <p>라트비아 리가 출신으로, 어머니의 지도로 5세 때 테니스를 시작했습니다. 어릴 때 볼룸 댄스를 배운 덕분에 풋워크가 의외로 좋습니다.</p>
-                <p>2017년 프랑스 오픈 깜짝 우승으로 스타덤에 올랐습니다. 이후 기복 논란에 시달렸지만, 복식에서도 그랜드슬램 타이틀을 따내며 다재다능함을 증명했습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2017 프랑스 오픈 결승 vs 시모나 할렙",
-        date: "2017. 06. 10",
-        description:
-          '그녀의 인생을 바꿀 경기. 당시 최강의 수비력을 자랑하던 할렙을 상대로, 무려 54개의 위너(할렙 8개)를 쏟아부으며 2-1 역전승을 거뒀습니다. "공격이 최선의 수비"임을 증명한 명승부였습니다.',
-      },
-      recentForm: `
-                <p><strong>"여전한 파괴력"</strong></p>
-                <p>2024년 초반 2개 대회에서 우승하며 부활을 알렸습니다. 여전히 기복은 있지만, 긁히는 날의 오스타펜코는 투어에서 가장 두려운 존재입니다.</p>
-            `,
-    },
+      "라트비아의 WTA 선수로 2017년 롤랑가로스 단식에서 우승했습니다. WTA 공식 프로필 기준 단식 타이틀 9개, 커리어 최고 단식 5위이며 2026년 윔블던 혼합복식에서도 우승했습니다.",
+    detailedProfile: {"oneLineSummary":"2017년 롤랑가로스에서 우승한 라트비아 선수로, 2026년 윔블던 혼합복식에서도 우승했습니다.","whyNotable":"<p>옐레나 오스타펜코(Jelena Ostapenko)는 라트비아의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/319939/jelena-ostapenko\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 확인)에 따르면 1997년 6월 8일 리가에서 태어났고 키는 1.77m, 오른손잡이입니다.</p><ul><li>2017년 롤랑가로스 단식 우승.</li><li>같은 프로필 기준 단식 타이틀 9개: 2017 롤랑가로스·서울, 2019 룩셈부르크, 2021 이스트본, 2022 두바이, 2023 버밍엄, 2024 애들레이드·린츠, 2025 슈투트가르트.</li><li>프로필은 커리어 최고 단식 순위를 5위(3월 19일)로 표기하며, 프로필 본문 흐름상 2018년입니다.</li><li>2026년 윔블던 혼합복식에서 마르셀로 아레발로와 우승했습니다.</li></ul><p>순위는 매주 바뀌므로 경기를 보기 전에 공식 프로필을 다시 확인하세요. WTA 공식 프로필은 오른손잡이라고만 적고 백핸드 유형(한 손/두 손)은 밝히지 않아, 이 페이지는 백핸드 유형을 공식 확인된 사실로 다루지 않습니다.</p>","playStyle":"<p>이 페이지는 공식 자료로 확인할 수 없는 샷 속도나 위너 수치를 쓰지 않습니다. WTA 공식 프로필은 그가 좋아하는 샷(favorite shot)으로 백핸드를 꼽습니다. 그 밖의 경기 스타일 평가는 공식 근거를 확인하지 못해 싣지 않았습니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>포인트를 끝낸 공은 위너인가, 상대 실수인가?</li><li>세트가 기울었을 때 랠리 길이나 코스 선택이 달라지는가?</li><li>한 경기에서 두세 가지 항목만 정해 직접 세어 보세요. 이 페이지가 계산한 수치가 아니라 독자가 기록할 항목입니다.</li></ul>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"오스타펜코 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>오스타펜코 그랜드슬램 단식 최고 성적(WTA record 페이지, 2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>8강</td><td>2023</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>우승</td><td>2017</td></tr><tr><th scope=\"row\">윔블던</th><td>4강</td><td>2018</td></tr><tr><th scope=\"row\">US오픈</th><td>8강</td><td>2023</td></tr></tbody></table></div><p>출처: <a href=\"https://www.wtatennis.com/players/319939/jelena-ostapenko/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 record 페이지</a>. 복식에서는 WTA 프로필의 하이라이트 목록이 2024년 US오픈 여자복식 우승, 2024·2025년 호주오픈과 2025년 윔블던 여자복식 준우승을 적고 있습니다.</p>","signatureMatch":{"title":"2017 롤랑가로스 우승","date":"2017년","description":"WTA 공식 프로필과 record 페이지가 오스타펜코의 그랜드슬램 단식 최고 성적으로 2017년 롤랑가로스 우승을 적고 있습니다. 이 페이지는 결승 점수나 위너 수를 공식 기사로 확인하지 못해 싣지 않았습니다. 경기 영상을 볼 때는 3세트에서 포인트를 끝낸 방식(위너, 상대 실수)을 직접 세어 보세요.","sourceUrl":"https://www.wtatennis.com/players/319939/jelena-ostapenko/record"},"recentForm":"<p><strong>자료 확인: 2026년 12월 17일.</strong></p><p><a href=\"https://www.wtatennis.com/players/319939/jelena-ostapenko\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>의 2026년 정리에 따르면 오스타펜코는 단식에서 도하·우한(WTA 1000)과 이스트본 4강에 올랐고, 2026년을 25위로 마쳐 5년 연속 톱25로 시즌을 끝냈습니다. 복식에서는 셰수웨이와 브리즈번에서 우승하고 WTA 파이널스에 출전했으며, 윔블던 혼합복식에서 아레발로와 우승했습니다. 프로필 사진 옆에 'Inactive' 표시가 보이지만 페이지에 그 뜻은 설명되어 있지 않습니다.</p>","faq":[{"question":"오스타펜코의 메이저 단식 우승은 몇 번인가요?","answer":"WTA 공식 record 페이지 기준 1번입니다. 2017년 롤랑가로스입니다. 다른 메이저 최고 성적은 윔블던 4강(2018), 호주오픈·US오픈 8강(2023)입니다."},{"question":"오스타펜코의 백핸드는 한 손인가요, 두 손인가요?","answer":"WTA 공식 프로필은 백핸드 유형을 밝히지 않습니다. 프로필은 백핸드를 좋아하는 샷으로 꼽을 뿐이어서, 이 페이지는 유형을 공식 확인된 사실로 적지 않았습니다."},{"question":"지금 순위는 몇 위인가요?","answer":"WTA 공식 프로필의 2026년 정리는 그가 2026년을 25위로 마쳤다고 적습니다. 순위는 매주 바뀌므로 공식 프로필에서 최신 값을 확인하세요."}]},
   },
   "naomi-osaka": {
     image: "/images/players/naomi-osaka.png",
@@ -2175,69 +2020,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "강력한 서브와 포핸드를 앞세운 공격형 플레이어. 하드 코트에서 특히 위력적이며, WTA 투어 타이틀을 여러 차례 차지한 실력자입니다.",
-    detailedProfile: {
-      oneLineSummary:
-        '이탈리아에서 자란 러시아의 "파워 히터", 폭발적인 서브와 포핸드의 소유자.',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🚀 "붐-붐(Boom-Boom) 테니스"</div>
-                    <p>WTA 투어에서 가장 강력한 <strong>'원투 펀치(서브+포핸드)'</strong>를 가진 선수 중 한 명입니다. 컨디션이 좋은 날에는 누구도 그녀의 공을 건드리지 못할 정도로 압도적인 화력을 뿜어냅니다.</p>
-                    <p>2022년 도쿄, 클리블랜드, 워싱턴 대회 등을 휩쓸며 단기간에 랭킹을 수직 상승시킨 '우승 청부사' 기질이 있습니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"공격적 올라운더"</strong></p>
-                <p>큰 키(182cm)에서 내리꽂는 서브가 일품입니다. 베이스라인 뒤로 물러나지 않고 앞에서 공을 처리하며 경기를 주도합니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>포핸드:</strong> 엄청난 스피드와 회전이 걸린 포핸드 위너를 양산합니다.</li>
-                    <li><strong>드롭샷:</strong> 파워만 있는 것이 아니라, 허를 찌르는 드롭샷으로 상대를 묶어두는 센스도 갖췄습니다.</li>
-                    <li><strong>기복:</strong> 강력한 무기가 있지만, 정교함이 떨어지는 날엔 에러가 쏟아집니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "파워 (Power)", score: 9.5, description: "투어 최상급." },
-        { name: "서브 (Serve)", score: 9, description: "가장 큰 무기." },
-        { name: "포핸드 (Forehand)", score: 9, description: "파괴적임." },
-        { name: "이동 (Movement)", score: 7, description: "키에 비해 민첩." },
-        { name: "멘탈 (Mental)", score: 7.5, description: "결승전에 강함." },
-        {
-          name: "안정성 (Consistency)",
-          score: 6.5,
-          description: "기복이 숙제.",
-        },
-      ],
-      growthStory: `
-                <p>러시아에서 태어났지만, 아버지를 따라 1살 때 이탈리아로 이주하여 성장했습니다. 한때 이탈리아 국적 취득을 고려하기도 했으나 러시아 국적으로 활동 중입니다. 이탈리아어에 능통하며, 플레이 스타일도 이탈리아 선수들처럼 창의적인 면이 섞여 있습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2023 몬트리올 마스터스 4강 vs 엘레나 리바키나",
-        date: "2023. 08. 13",
-        description:
-          "진정한 파워 대결. 리바키나를 상대로 힘에서 전혀 밀리지 않고 오히려 압도하며 역전승을 거뒀습니다. 이 승리로 생애 첫 WTA 1000 결승에 진출했습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🎧 "헤드폰 소녀"</div>
-                    <p>경기장에 입장할 때 항상 큰 헤드폰을 끼고 비트가 강한 음악을 들으며 집중하는 모습이 트레이드마크입니다. 시크해 보이지만 팬 서비스는 다정한 편입니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"Top 15 안착"</strong></p>
-                <p>2023년 하반기 폭발적인 상승세 이후 2024년에는 다소 주춤했지만, 여전히 Top 20 안쪽을 유지하고 있습니다. 잔디 코트 시즌에 특히 강해 다가올 윔블던에서의 활약이 기대됩니다.</p>
-            `,
-      faq: [
-        {
-          question: "삼소노바는 이탈리아어 가능한가요?",
-          answer:
-            "네, 원어민 수준입니다. 인터뷰도 이탈리아어로 유창하게 진행하곤 합니다.",
-        },
-        {
-          question: "그녀의 별명은?",
-          answer: '팬들은 줄여서 "루다(Liuda)"라고 부릅니다.',
-        },
-      ],
-    },
+      "러시아 출생 WTA 선수로 단식 타이틀 5개(2021~2024)를 땄고 2025년 윔블던에서 첫 메이저 8강에 올랐습니다. WTA 공식 프로필 기준 커리어 최고 단식 12위입니다.",
+    detailedProfile: {"oneLineSummary":"2025년 윔블던에서 첫 메이저 8강에 오른 러시아 출생 WTA 선수로, 단식 타이틀 5개를 땄습니다.","whyNotable":"<p>류드밀라 삼소노바(Liudmila Samsonova)는 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/322222/liudmila-samsonova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 10일 저장본 확인)에 따르면 1998년 11월 11일 러시아 올레네고르스크에서 태어났고 키는 1.82m, 오른손잡이입니다.</p><ul><li>단식 타이틀 5개: 2021 베를린, 2022 워싱턴·클리블랜드·도쿄, 2024 스헤르토헨보스.</li><li>커리어 최고 단식 순위 12위(프로필에 날짜 미표기).</li><li>2025년 윔블던 8강 — 프로필은 이를 첫 메이저 8강이라고 적습니다.</li></ul><p>같은 프로필은 현재 단식 순위를 40위로 표기합니다. 순위는 매주 바뀝니다. WTA 공식 프로필은 오른손잡이라고만 적고 백핸드 유형(한 손/두 손)은 밝히지 않아, 이 페이지는 백핸드 유형을 공식 확인된 사실로 다루지 않습니다.</p>","playStyle":"<p>이 페이지는 공식 근거를 확인하지 못한 샷 속도나 스타일 평가를 싣지 않습니다. 2026년 워싱턴에서 매디슨 키스에게 첫 세트를 내준 뒤 역전승한 경기가 WTA 프로필 뉴스에 소개되어 있어, 세트를 내준 뒤 경기 운영이 어떻게 달라지는지 영상으로 비교해 보기 좋습니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>포인트를 끝낸 공은 위너인가, 상대 실수인가?</li><li>세트가 기울었을 때 랠리 길이나 코스 선택이 달라지는가?</li><li>한 경기에서 두세 가지 항목만 정해 직접 세어 보세요. 이 페이지가 계산한 수치가 아니라 독자가 기록할 항목입니다.</li></ul>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"삼소노바 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>삼소노바 그랜드슬램 단식 최고 성적(WTA record 페이지, 2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2021·2022·2023·2025</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>16강</td><td>2025</td></tr><tr><th scope=\"row\">윔블던</th><td>8강</td><td>2025</td></tr><tr><th scope=\"row\">US오픈</th><td>16강</td><td>2022·2024</td></tr></tbody></table></div><p>출처: <a href=\"https://www.wtatennis.com/players/322222/liudmila-samsonova/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 record 페이지</a>.</p>","signatureMatch":{"title":"2025 윔블던 8강 진출","date":"2025년","description":"WTA 공식 프로필은 2025년 윔블던 8강을 삼소노바의 첫 그랜드슬램 8강이라고 적고, record 페이지도 이를 그의 메이저 단식 최고 성적으로 표기합니다. 상대와 점수는 이 페이지에서 확인하지 않았습니다.","sourceUrl":"https://www.wtatennis.com/players/322222/liudmila-samsonova/record"},"recentForm":"<p><strong>자료 확인: 2026년 12월 17일(WTA 프로필 2026년 12월 10일 저장본).</strong></p><p><a href=\"https://www.wtatennis.com/players/322222/liudmila-samsonova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>의 2026년 뉴스에 따르면 삼소노바는 과달라하라 4강(스턴스에게 패), 브리즈번·아부다비·워싱턴 8강에 올랐고, 슈투트가르트에서 멜리차르마르티네스와 복식 우승을 했습니다. 우한 1회전에서 시니아코바를 이긴 뒤 스비톨리나에게 졌습니다. 프로필 사진 옆에 'Inactive' 표시가 있으나 설명은 없습니다.</p>","faq":[{"question":"삼소노바의 메이저 최고 성적은?","answer":"WTA 공식 record 페이지 기준 2025년 윔블던 8강입니다. 롤랑가로스는 2025년 16강, US오픈은 2022·2024년 16강, 호주오픈은 2회전이 최고입니다."},{"question":"단식 타이틀은 몇 개인가요?","answer":"WTA 공식 프로필 기준 5개입니다. 2021 베를린, 2022 워싱턴·클리블랜드·도쿄, 2024 스헤르토헨보스입니다."},{"question":"국적 표기는 어떻게 되나요?","answer":"WTA 공식 프로필은 출생지를 러시아 올레네고르스크로만 적고 국적 항목을 따로 보여 주지 않았습니다. 사이트의 국가 표시는 기존 데이터의 Russia를 유지합니다."}]},
   },
   "veronika-kudermetova": {
     name: "베로니카 쿠데르메토바",
@@ -2249,69 +2033,9 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "단식과 복식 모두 세계 수준인 올라운더. 안정적인 스트로크와 네트 플레이 능력을 겸비하여 어떤 상황에서도 견고한 경기를 펼칩니다.",
-    detailedProfile: {
-      oneLineSummary:
-        '단식과 복식 모두 Top 10을 찍어본 "완성형 올라운더", 러시아의 조용한 실력자.',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">👥 "복식 여제에서 단식 강자로"</div>
-                    <p>엘레나 베스니나와 함께 2020 도쿄 올림픽 복식 4위를 기록하고, 2022년 WTA 파이널스 복식 우승을 차지하는 등 복식 스페셜리스트로 먼저 이름을 알렸습니다. 하지만 이후 탄탄한 기본기를 바탕으로 단식에서도 Top 10(최고 9위)에 오르며 '투 잡' 모두 성공한 케이스입니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"안정적인 올라운드 플레이"</strong></p>
-                <p>약점이 없는 육각형 선수입니다. 강력한 서브와 스트로크, 그리고 복식 경험에서 나오는 발리 능력까지 갖췄습니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>서브:</strong> 에이스를 많이 기록하는 편이며, 첫 서브 성공률도 높습니다.</li>
-                    <li><strong>네트 플레이:</strong> 기회가 오면 주저 없이 네트로 대시하여 포인트를 마무리합니다.</li>
-                    <li><strong>백핸드:</strong> 다운더라인 백핸드가 매우 정확합니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "밸런스 (Balance)", score: 9.5, description: "빈틈이 없음." },
-        { name: "네트 (Net)", score: 9, description: "복식 최상급 스킬." },
-        { name: "서브 (Serve)", score: 8.5, description: "강력함." },
-        { name: "파워 (Power)", score: 8, description: "평균 이상." },
-        { name: "멘탈 (Mental)", score: 7, description: "가끔 흔들림." },
-        {
-          name: "체력 (Stamina)",
-          score: 8.5,
-          description: "단/복식 병행 가능.",
-        },
-      ],
-      growthStory: `
-                <p>러시아 카잔 출신의 스포츠 가족(아버지가 아이스하키 챔피언)에서 태어났습니다. 8살 때 테니스를 시작했으며, 남편인 세르게이 데메킨이 전담 코치를 맡고 있습니다. 부부의 호흡으로 꾸준히 성적을 내고 있습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2022 롤랑가로스 8강 vs 파울라 바도사",
-        date: "2022. 05. 30",
-        description:
-          "메이저 대회 첫 8강 진출. 3회전에서 바도사가 기권하긴 했으나, 그전까지 보여준 완벽한 경기 운영은 그녀가 클레이 코트에서도 강하다는 것을 증명했습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">👜 "아르마니 모델"</div>
-                    <p>엠포리오 아르마니(EA7)의 후원을 받는 대표적인 선수로, 모델 같은 비율과 우아한 경기복 핏을 자랑합니다. 코트 위에서 가장 스타일리시한 선수 중 한 명입니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"숨 고르기"</strong></p>
-                <p>2023년 도쿄 오픈 우승 이후 2024년에는 다소 랭킹이 하락(Top 30~40)했으나, 기본기가 워낙 탄탄하여 언제든지 치고 올라올 수 있는 저력이 있습니다.</p>
-            `,
-      faq: [
-        {
-          question: "쿠데르메토바의 남편은 누구?",
-          answer:
-            "그녀의 코치인 세르게이 데메킨입니다. 데메킨은 과거 즈보나레바 등을 지도했던 유명 코치이자 모델 출신입니다.",
-        },
-        {
-          question: "가장 좋아하는 샷은?",
-          answer:
-            "서브와 발리 콤비네이션을 즐깁니다. 현대 여자 테니스에서 보기 드문 클래식한 전술을 구사합니다.",
-        },
-      ],
-    },
+      "러시아의 WTA 선수입니다. 단식 커리어 최고 9위, 복식 최고 2위이며 2025년 윔블던과 WTA 파이널스 복식에서 우승했습니다. 2026 시즌은 출산으로 쉬었습니다(WTA 공식 자료 기준).",
+    detailedProfile: {"oneLineSummary":"단식 커리어 최고 9위, 2025년 윔블던과 WTA 파이널스 복식 우승을 거둔 러시아 선수로 2026 시즌은 출산으로 쉬었다.","whyNotable":"<p>베로니카 쿠데르메토바(Veronika Kudermetova)는 러시아 선수입니다. <a href=\"https://www.wtatennis.com/players/319526/veronika-kudermetova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1997년 4월 24일 카잔에서 태어났고, 키는 1.75m, 오른손잡이입니다. 단식 커리어 최고 순위는 9위(프로필에 날짜 없음), 복식 커리어 최고 순위는 2위(2022년 6월 6일, <a href=\"https://www.wtatennis.com/players/319526/veronika-kudermetova/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 페이지</a>)입니다.</p><p>단식 타이틀은 2021년 찰스턴, 2023년 도쿄입니다. 복식에서는 엘리스 메르텐스와 함께 2022년과 2025년 WTA 파이널스, 2025년 윔블던에서 우승했습니다. 윔블던은 그의 첫 그랜드슬램 복식 타이틀입니다.</p><p>WTA 공식 프로필은 백핸드 종류(원핸드·투핸드)를 표기하지 않으므로, 이 페이지는 백핸드 종류를 공식 확인된 사실로 다루지 않습니다.</p>","playStyle":"<p>공식 자료에서 확인한 점은 오른손잡이이며 단식과 복식을 함께 뛰어 복식에서 더 큰 타이틀을 땄다는 사실입니다. 이전의 '완성형 올라운더' 같은 평가는 출처가 없어 뺐습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>첫 서브가 들어간 포인트와 아닌 포인트에서 랠리 길이가 어떻게 달라지는가?</li><li>중요한 점수(30-30, 브레이크 포인트)에서 어떤 구질을 고르는가?</li><li>같은 패턴으로 두 포인트를 잃은 뒤 전술을 바꾸는가?</li></ul><p>이 질문들은 편집부의 관찰 방법 제안이며, 선수의 기술을 평가한 결과가 아닙니다.</p>","growthStory":"<p>WTA 공식 기록 페이지의 4대 메이저 단식 최고 성적입니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"쿠데르메토바 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>쿠데르메토바 그랜드슬램 단식 최고 성적</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적(연도)</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>16강 (2025)</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>8강 (2022)</td></tr><tr><th scope=\"row\">윔블던</th><td>64강 (2019, 2023, 2025)</td></tr><tr><th scope=\"row\">US오픈</th><td>16강 (2022)</td></tr></tbody></table></div><p>출처: <a href=\"https://www.wtatennis.com/players/319526/veronika-kudermetova/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a>. 2022년 롤랑가로스 8강이 첫 그랜드슬램 단식 8강입니다(WTA 프로필).</p>","signatureMatch":{"title":"2025 윔블던 여자 복식 우승 (엘리스 메르텐스와)","date":"2025","description":"WTA 공식 프로필은 2025년 윔블던 복식 우승을 쿠데르메토바의 첫 그랜드슬램 복식 타이틀로 적고 있습니다. 같은 해 메르텐스와 WTA 파이널스 복식도 우승했습니다.","sourceUrl":"https://www.wtatennis.com/players/319526/veronika-kudermetova"},"fanAppeal":"<p>단식 톱10(커리어 최고 9위)과 복식 세계 2위를 모두 경험한 선수입니다(WTA 공식 프로필 기준).</p>","recentForm":"<p>WTA의 <a href=\"https://www.wtatennis.com/news/4623745/veronika-kudermetova-celebrates-birth-of-her-son-welcome-to-the-world-alexander\" target=\"_blank\" rel=\"noopener noreferrer\">2026년 12월 14일 기사</a>에 따르면 쿠데르메토바는 2025년 이후 2026 시즌 전체를 쉬었고, 9월 말 임신 사실을 알린 뒤 12월 4일 남편 세르게이 데메힌과의 사이에서 첫 아이 알렉산더를 낳았습니다. 복귀 시점은 공식 발표가 없어 적지 않습니다. 공식 프로필은 'Inactive' 표시와 함께 단식 현재 순위를 표시하지 않습니다(2026년 12월 확인).</p>","faq":[{"question":"2026년에 왜 경기에 나오지 않았나요?","answer":"WTA의 2026년 12월 14일 기사에 따르면 2026 시즌 전체를 쉬었고, 2026년 12월 4일 첫 아이를 출산했습니다. 복귀 시점은 공식 발표가 없습니다."},{"question":"복식 성적은 어느 정도인가요?","answer":"WTA 공식 자료 기준 복식 커리어 최고 2위(2022년 6월 6일)이며, 엘리스 메르텐스와 2025 윔블던, 2022·2025 WTA 파이널스에서 우승했습니다."},{"question":"단식 그랜드슬램 최고 성적은?","answer":"WTA 기록 페이지 기준 2022년 롤랑가로스 8강입니다. 호주오픈(2025)과 US오픈(2022)에서는 16강에 올랐습니다."}]},
+    careerStatus: "출산으로 2026 시즌 불참 (WTA 2026년 12월 기사)"
   },
   "elise-mertens": {
     name: "엘리스 메르텐스",
@@ -2488,65 +2212,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "현역 최고의 복식 여제 중 한 명. 그랜드슬램 복식 전관왕(골든 슬램)을 달성했으며, 단식에서도 특유의 투지와 네트 플레이로 경쟁력을 보여줍니다.",
-    detailedProfile: {
-      oneLineSummary:
-        '복식 커리어 골든 슬램 달성, 단식까지 섭렵한 체코의 "파마머리 전사".',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏆 "복식의 살아있는 전설"</div>
-                    <p>바르보라 크레이치코바와 짝을 이뤄 4대 그랜드슬램과 올림픽 금메달(2020 도쿄)을 모두 휩쓴 <strong>'커리어 골든 슬램'</strong> 달성자입니다. 2024 파리 올림픽에서는 혼합 복식 금메달까지 추가하며 복식 테니스의 신(God)으로 등극했습니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"네트 플레이의 달인"</strong></p>
-                <p>단식에서도 복식처럼 플레이합니다. 기회만 되면 네트로 대시하여 발리로 끊어냅니다. 코트 커버 범위가 넓고 반응 속도가 동물적입니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>발리:</strong> 투어 전체를 통틀어 가장 발리를 잘하는 선수 중 한 명입니다.</li>
-                    <li><strong>투지:</strong> 공 하나하나에 목숨을 건 듯 소리를 지르며 뜁니다. 승부욕이 엄청납니다.</li>
-                    <li><strong>무브먼트:</strong> 예측 불가능한 공도 몸을 날려 받아냅니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "복식 (Doubles)", score: 10, description: "GOAT 레벨." },
-        { name: "네트 (Net)", score: 10, description: "환상적임." },
-        { name: "투지 (Spirit)", score: 9.5, description: "전사 그 자체." },
-        { name: "체력 (Stamina)", score: 9, description: "단/복식 모두 소화." },
-        { name: "서브 (Serve)", score: 6.5, description: "약점." },
-        { name: "멘탈 (Mental)", score: 7, description: "자책이 심함." },
-      ],
-      growthStory: `
-                <p>체코 흐라데츠크랄로베 출신입니다. 러시아인 아버지와 체코인 어머니 사이에서 태어났습니다. 주니어 시절부터 크레이치코바와 호흡을 맞춰 세계를 제패했으며, 성인이 되어서도 그 파트너십을 이어가 전설을 썼습니다. (2024년 잠시 결별 후 각자의 길을 걷고 있습니다.)</p>
-            `,
-      signatureMatch: {
-        title: "2024 프랑스 오픈 복식 결승",
-        date: "2024. 06. 09",
-        description:
-          '코코 가우프와 짝을 이뤄 우승한 경기. 크레이치코바가 아닌 새로운 파트너와도 메이저 우승을 차지하며, 자신이 "복식의 치트키"임을 증명했습니다.',
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🦁 "사자머리"</div>
-                    <p>풍성한 뽀글머리(파마머리)가 트레이드마크입니다. 코트 위에서 감정을 격렬하게 표현하는 모습이 마치 사자가 포효하는 것 같아 인상적입니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"단식 랭킹 상승세"</strong></p>
-                <p>복식에 가려져 있었지만, 최근 단식에서도 투어 우승(2023 바트홈부르크, 난창)을 차지하며 Top 30~40위권을 유지하고 있습니다. 이제는 단식 선수로서의 명성도 쌓아가고 있습니다.</p>
-            `,
-      faq: [
-        {
-          question: "시니아코바의 복식 파트너는?",
-          answer:
-            "오랫동안 바르보라 크레이치코바와 짝이었으나, 2024년부터는 코코 가우프, 타일러 타운센드 등 다양한 선수와 호흡을 맞추고 있습니다.",
-        },
-        {
-          question: "그녀의 남자 친구는?",
-          answer:
-            "동료 테니스 선수인 토마스 마하치(Tomas Machac)와 공개 연애 중이며, 파리 올림픽 혼합 복식에서 함께 금메달을 따 영화 같은 스토리를 만들었습니다.",
-        },
-      ],
-    },
+      "체코의 WTA 선수로 그랜드슬램 여자복식 12회 우승, 올림픽 금메달 2개(2021 여자복식, 2024 혼합복식)를 기록했습니다. 2026년 12월 WTA 공식 프로필 기준 복식 1위입니다.",
+    detailedProfile: {"oneLineSummary":"2026년 12월 WTA 프로필 기준 복식 세계 1위인 체코 선수로, 여자복식 메이저 12회 우승 기록을 가졌습니다.","whyNotable":"<p>카테리나 시니아코바(Kateřina Siniaková)는 체코의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/320301/katerina-siniakova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 17일 확인)에 따르면 1996년 5월 10일 흐라데츠크랄로베에서 태어났고 키는 1.74m, 오른손잡이입니다.</p><ul><li>같은 프로필은 현재 복식 순위를 1위로 표기하고, 2018·2021·2022·2024·2025·2026년을 연말 복식 1위로 마쳤다고 적습니다.</li><li>그랜드슬램 여자복식 우승 12회 — 바르보라 크레이치코바와 7회(2018 롤랑가로스·윔블던, 2021 롤랑가로스, 2022 호주오픈·윔블던·US오픈, 2023 호주오픈), 코코 고프와 1회(2024 롤랑가로스), 테일러 타운센드와 4회(2024 윔블던, 2025 호주오픈, 2026 롤랑가로스·US오픈).</li><li>올림픽 금메달 2개: 2021년 도쿄 여자복식(크레이치코바), 2024년 파리 혼합복식(토마시 마하치).</li><li>2025년 윔블던 혼합복식 우승(세바스티안 페르베이크).</li></ul><p>WTA 공식 프로필은 오른손잡이라고만 적고 백핸드 유형(한 손/두 손)은 밝히지 않아, 이 페이지는 백핸드 유형을 공식 확인된 사실로 다루지 않습니다.</p>","playStyle":"<p>이 페이지는 공식 근거를 확인하지 못한 플레이 스타일 평가를 싣지 않습니다. 복식 기록이 두드러지므로, 복식 경기를 볼 때 파트너와의 위치 이동을 관찰해 보는 것을 권합니다.</p><h3>복식 경기 관찰 질문 (편집부 정리)</h3><ul><li>리턴 게임에서 네트 쪽 선수는 어느 시점에 움직이는가?</li><li>로브를 맞았을 때 두 선수가 자리를 어떻게 바꾸는가?</li><li>같은 패턴으로 두 포인트를 잃은 뒤 위치를 바꾸는가?</li></ul><p>이는 관찰 방법의 제안이며 시니아코바의 기술을 분석한 결과가 아닙니다.</p>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"시니아코바 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>시니아코바 그랜드슬램 단식 최고 성적(WTA record 페이지, 2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2015·2018·2024·2026</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>16강</td><td>2019</td></tr><tr><th scope=\"row\">윔블던</th><td>3회전</td><td>2016·2018·2021</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2018</td></tr></tbody></table></div><p>출처: <a href=\"https://www.wtatennis.com/players/320301/katerina-siniakova/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 record 페이지</a>. 단식에서는 WTA 프로필 기준 타이틀 6개(2017 선전·보스타드, 2022 포르토로즈, 2023 바트홈부르크·난창, 2026 오사카)를 땄고, 커리어 최고 단식 순위는 27위로 표기됩니다(날짜 미표기).</p>","signatureMatch":{"title":"2026 US오픈 여자복식 우승 (타운센드와)","date":"2026년","description":"WTA 공식 프로필의 그랜드슬램 기록 목록에 따르면 시니아코바는 2026년 롤랑가로스와 US오픈 여자복식에서 테일러 타운센드와 우승했고, 이로써 여자복식 메이저 우승이 12회가 되었습니다. 결승 상대와 점수는 이 페이지에서 확인하지 않았습니다.","sourceUrl":"https://www.wtatennis.com/players/320301/katerina-siniakova"},"recentForm":"<p><strong>자료 확인: 2026년 12월 17일.</strong></p><p><a href=\"https://www.wtatennis.com/players/320301/katerina-siniakova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에 따르면 시니아코바는 2026년 오사카에서 단식 타이틀을 땄고, 복식에서 타운센드와 롤랑가로스·US오픈을 우승했습니다. 프로필은 2026년 복식 타이틀을 8개로, 연말 복식 순위를 1위로 표기하며, WTA 파이널스에서 타운센드와 함께 우승한 영상을 소개합니다. 프로필 사진 옆에 'Inactive' 표시가 있으나 설명은 없습니다.</p>","faq":[{"question":"시니아코바는 단식 선수인가요, 복식 선수인가요?","answer":"둘 다 뜁니다. 다만 기록은 복식이 두드러집니다. WTA 공식 프로필 기준 여자복식 메이저 12회 우승, 올림픽 금메달 2개가 있고, 단식 메이저 최고 성적은 2019년 롤랑가로스 16강입니다."},{"question":"골든 슬램을 달성했나요?","answer":"WTA 공식 프로필의 목록으로 보면 그는 네 메이저 여자복식과 2021년 도쿄 올림픽 여자복식 금메달을 모두 땄습니다. 다만 프로필이 이를 '골든 슬램'이라는 용어로 부르는지는 이 페이지에서 확인하지 않았습니다."},{"question":"지금 복식 순위는?","answer":"2026년 12월 17일 확인한 WTA 공식 프로필은 복식 1위로 표기합니다. 순위는 매주 바뀌므로 공식 프로필에서 다시 확인하세요."}]},
   },
   "caroline-garcia-legacy": {
     name: "카롤린 가르시아",
@@ -2667,69 +2334,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "성실함의 대명사. 30대에 접어들어 2023 호주 오픈 4강에 진출하며 커리어 하이를 찍은 대기만성형 플레이어입니다.",
-    detailedProfile: {
-      oneLineSummary:
-        '30대에 커리어 하이를 찍은 폴란드의 "대기만성", 노력의 아이콘.',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">⏳ "늦게 핀 꽃이 더 아름답다"</div>
-                    <p>이가 시비옹테크의 그늘에 가려져 있던 폴란드의 2인자였으나, 2023 호주 오픈에서 기적 같은 4강 진출을 이뤄내며 전 세계를 놀라게 했습니다. 30세가 넘은 나이에 전성기를 맞이한 그녀의 스토리는 많은 이들에게 영감을 줍니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"안정적인 카운터 펀처"</strong></p>
-                <p>매우 교과서적인 폼을 가지고 있습니다. 무리하지 않고 코스 구석구석을 찌르는 정교한 플레이가 강점입니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>백핸드:</strong> 다운더라인 백핸드는 그녀의 필살기입니다.</li>
-                    <li><strong>이동:</strong> 발이 빠르고 코트 커버가 넓습니다.</li>
-                    <li><strong>전략:</strong> 상대의 약점을 파고드는 지능적인 플레이를 합니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "노력 (Effort)", score: 10, description: "성실함 그 자체." },
-        { name: "백핸드 (Backhand)", score: 9, description: "매우 정확함." },
-        { name: "이동 (Movement)", score: 8.5, description: "민첩함." },
-        { name: "멘탈 (Mental)", score: 8, description: "차분함." },
-        {
-          name: "파워 (Power)",
-          score: 6.5,
-          description: "결정력은 다소 부족.",
-        },
-        { name: "서브 (Serve)", score: 7, description: "평균적." },
-      ],
-      growthStory: `
-                <p>폴란드 포즈난 출신입니다. 아버지도 테니스 코치입니다. 주니어 시절부터 두각을 나타냈으나, 성인 무대에서는 오랫동안 Top 50-100 사이를 오가는 평범한 선수였습니다. 하지만 포기하지 않고 꾸준히 노력한 끝에 30대에 빛을 보게 되었습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2023 호주 오픈 8강 vs 카롤리나 플리스코바",
-        date: "2023. 01. 25",
-        description:
-          "생애 첫 메이저 4강 확정. 강서브를 자랑하는 전 세계 1위 플리스코바를 상대로 리턴과 스트로크 대결에서 완승(6-3, 7-5)을 거뒀습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">☺️ "옆집 언니"</div>
-                    <p>친근하고 소탈한 성격으로 팬들과 적극적으로 소통합니다. SNS에 올리는 유머러스한 게시물들이 화제가 되기도 합니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"제2의 전성기 지속"</strong></p>
-                <p>2024년에도 프라하 오픈 우승(클레이)을 차지하며 건재함을 과시했습니다. 하드, 잔디, 클레이를 가리지 않고 고른 성적을 내고 있습니다.</p>
-            `,
-      faq: [
-        {
-          question: "리네트의 취미는?",
-          answer:
-            "패션과 여행에 관심이 많으며, 특히 신발(스니커즈) 수집을 좋아한다고 합니다.",
-        },
-        {
-          question: "시비옹테크와의 관계는?",
-          answer:
-            "매우 좋습니다. 빌리 진 킹 컵 등 국가대항전에서 함께 폴란드를 대표해 뛰며 서로를 응원합니다.",
-        },
-      ],
-    },
+      "폴란드의 WTA 선수로 2023년 호주오픈 4강, 2023년 3월 커리어 최고 단식 19위를 기록했습니다. 2026년 첸나이에서 네 번째 WTA 단식 타이틀을 땄습니다.",
+    detailedProfile: {"oneLineSummary":"2023년 호주오픈 4강에 오른 폴란드 선수로, 2026년 1월 첸나이에서 네 번째 단식 타이틀을 땄습니다.","whyNotable":"<p>마그다 리네트(Magda Linette)는 폴란드의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/315130/magda-linette\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 17일 확인)에 따르면 1992년 2월 12일 포즈난에서 태어났고 키는 1.71m, 오른손잡이입니다.</p><ul><li>2023년 호주오픈 4강 — 그의 메이저 단식 최고 성적입니다.</li><li>커리어 최고 단식 순위 19위(2023년 3월 20일).</li><li>WTA 단식 타이틀 4개: 2019 브롱크스, 2020 후아힌, 2024 프라하, 2026 첸나이.</li><li>복식 타이틀 2개: 2022 찰스턴(클레파치와), 2022 이스트본(크루니치와).</li></ul><p>같은 프로필은 현재 단식 순위를 43위로 표기합니다. 순위는 매주 바뀝니다. WTA 공식 프로필은 오른손잡이라고만 적고 백핸드 유형(한 손/두 손)은 밝히지 않아, 이 페이지는 백핸드 유형을 공식 확인된 사실로 다루지 않습니다.</p>","playStyle":"<p>이 페이지는 공식 근거를 확인하지 못한 스타일 평가를 싣지 않습니다. 30대에 커리어 최고 순위와 메이저 4강을 기록했다는 점은 날짜로 확인됩니다(1992년생, 2023년 3월 커리어 최고 19위).</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>포인트를 끝낸 공은 위너인가, 상대 실수인가?</li><li>세트가 기울었을 때 랠리 길이나 코스 선택이 달라지는가?</li><li>한 경기에서 두세 가지 항목만 정해 직접 세어 보세요. 이 페이지가 계산한 수치가 아니라 독자가 기록할 항목입니다.</li></ul>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"리네트 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>리네트 그랜드슬램 단식 최고 성적(WTA record 페이지 저장본, 2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4강</td><td>2023</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2017·2021·2026</td></tr><tr><th scope=\"row\">윔블던</th><td>3회전</td><td>2019·2021·2023</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2020</td></tr></tbody></table></div><p>출처: <a href=\"https://www.wtatennis.com/players/315130/magda-linette/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 record 페이지</a>. WTA 프로필은 2021년 무릎 부상으로 시즌을 3월 마이애미에서야 시작했다고 적고 있습니다.</p>","signatureMatch":{"title":"2023 호주오픈 4강 진출","date":"2023년 1월","description":"WTA 공식 프로필과 record 페이지가 리네트의 메이저 단식 최고 성적으로 2023년 호주오픈 4강을 적고 있습니다. 같은 해 3월 20일 그는 커리어 최고 19위에 올랐습니다. 4강 상대와 점수는 이 페이지에서 확인하지 않았습니다.","sourceUrl":"https://www.wtatennis.com/players/315130/magda-linette/record"},"recentForm":"<p><strong>자료 확인: 2026년 12월 17일.</strong></p><p><a href=\"https://www.wtatennis.com/players/315130/magda-linette\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에 따르면 리네트는 2026년 첸나이 결승에서 디펜딩 챔피언 자니스 첸을 꺾고 네 번째 단식 타이틀을 땄고, 스헤르토헨보스 4강, 오클랜드·호바트 8강에 올랐습니다. 2026년을 43위로 마쳐 12년 연속 연말 톱100을 유지했습니다. 은퇴 발표는 프로필에 없습니다. 프로필 사진 옆에 'Inactive' 표시가 있으나 설명은 없습니다.</p>","faq":[{"question":"리네트의 메이저 최고 성적은?","answer":"WTA 공식 record 페이지 기준 2023년 호주오픈 4강입니다. 롤랑가로스·윔블던·US오픈은 3회전이 최고입니다."},{"question":"커리어 최고 순위는?","answer":"WTA 공식 프로필 기준 단식 19위이며, 2023년 3월 20일에 올랐습니다."},{"question":"2026년에도 뛰었나요?","answer":"네. WTA 공식 프로필에 따르면 2026년 첸나이에서 우승했고, 2026년을 43위로 마쳤습니다. 프로필에 은퇴 발표는 없습니다."}]},
   },
   "sofia-kenin": {
     name: "소피아 케닌",
@@ -2741,65 +2347,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "2020 호주 오픈 챔피언. 작은 체구에도 불구하고 뛰어난 타이밍과 코트 커버력, 그리고 강한 승부근성이 돋보이는 선수입니다.",
-    detailedProfile: {
-      oneLineSummary:
-        '2020 호주 오픈 챔피언, 거인들을 쓰러뜨리는 "소닉(Sonic)" 같은 스피드와 기술.',
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏆 "언더독의 반란"</div>
-                    <p>2020년 호주 오픈에서 21세의 나이로 우승하며 세계를 깜짝 놀라게 했습니다. 결승에서 가르비녜 무구루사를 꺾었고, 같은 해 롤랑가로스에서도 준우승을 차지하며 "원 히트 원더"가 아님을 증명했습니다. 독특한 플레이 스타일과 불타는 승부욕으로 유명합니다.</p>
-                </div>
-            `,
-      playStyle: `
-                <p><strong>"지능적인 카운터 펀처"</strong></p>
-                <p>힘으로 제압하기보다는 타이밍과 코스로 승부합니다. 공을 라이징(바운드되자마자)으로 처리하여 상대의 시간을 뺏는 능력이 탁월합니다.</p>
-                <ul class="list-disc pl-5 my-4 space-y-2">
-                    <li><strong>드롭샷:</strong> 투어 최고 수준의 드롭샷을 구사합니다. 예측할 수 없는 타이밍에 툭 떨어뜨립니다.</li>
-                    <li><strong>백핸드:</strong> 다운더라인 백핸드가 매우 정확하며 위너를 많이 만들어냅니다.</li>
-                    <li><strong>서브:</strong> 토스 높이가 일정하지 않아 읽기 어렵지만, 이로 인해 서브 난조를 겪기도 합니다.</li>
-                </ul>
-            `,
-      hexagonStats: [
-        { name: "기술 (Technique)", score: 9.5, description: "드롭샷 장인." },
-        { name: "멘탈 (Mental)", score: 8, description: "승부욕이 강함." },
-        { name: "스피드 (Speed)", score: 9, description: "다람쥐처럼 빠름." },
-        { name: "타이밍 (Timing)", score: 9.5, description: "박자 뺏기." },
-        { name: "파워 (Power)", score: 6.5, description: "평범함." },
-        { name: "서브 (Serve)", score: 6, description: "기복이 심함." },
-      ],
-      growthStory: `
-                <p>러시아 모스크바에서 태어났지만 어릴 때 가족과 함께 미국으로 이주했습니다. '테니스 신동'으로 불리며 각종 TV 쇼에 출연했고, 5살 때 킴 클리스터스의 손을 잡고 경기장에 입장한 영상이 유명합니다. 아버지 알렉스 케닌의 독특한 지도를 받으며 성장했습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2020 호주 오픈 결승 vs 가르비녜 무구루사",
-        date: "2020. 02. 01",
-        description:
-          "그랜드슬램 우승의 순간. 첫 메이저 결승임에도 전혀 주눅 들지 않고, 3세트 중요한 순간마다 위너를 터뜨리며 역전승(4-6, 6-2, 6-2)을 거뒀습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇺🇸 "아메리칸 드림"</div>
-                    <p>이민자 가정에서 성공 신화를 쓴 주인공입니다. 경기 중 끊임없이 혼잣말을 하거나 라켓을 던지는 등 감정 표현이 솔직하여 팬들의 호불호가 갈리지만, 그만큼 열정적입니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"부진 탈출 중"</strong></p>
-                <p>우승 이후 긴 슬럼프와 부상을 겪으며 랭킹이 400위권까지 떨어졌었으나, 2023 윔블던 3회전, 샌디에이고 준우승 등으로 다시 Top 50에 복귀하며 부활의 신호탄을 쏘아 올렸습니다.</p>
-            `,
-      faq: [
-        {
-          question: "케닌의 별명은?",
-          answer:
-            '"소닉(Sonic)"입니다. 닌텐도 캐릭터 소닉처럼 빠르고 에너지가 넘쳐서 붙여진 별명입니다.',
-        },
-        {
-          question: "그녀의 코치는?",
-          answer:
-            "아버지 알렉스 케닌과 오랫동안 함께했으나, 성적 부진으로 인해 결별과 재결합을 반복하고 있습니다.",
-        },
-      ],
-    },
+      "미국의 WTA 선수입니다. 2020년 호주오픈 단식 우승과 롤랑가로스 준우승을 기록했고, 커리어 최고 순위는 4위(2020년 3월 9일)입니다(WTA 공식 프로필 기준).",
+    detailedProfile: {"oneLineSummary":"2020년 호주오픈 우승과 롤랑가로스 준우승, 커리어 최고 4위를 기록한 미국 선수.","whyNotable":"<p>소피아 케닌(Sofia Kenin)은 미국 선수입니다. <a href=\"https://www.wtatennis.com/players/320942/sofia-kenin\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1998년 11월 14일 러시아 모스크바에서 태어났고, 키는 1.70m, 오른손잡이입니다. 커리어 최고 단식 순위는 4위로, 2020년 3월 9일 처음 올랐습니다.</p><p>단식 타이틀은 5개입니다: 2019년 호바트·마요르카·광저우, 2020년 호주오픈·리옹.</p><p>WTA 공식 프로필은 백핸드 종류(원핸드·투핸드)를 표기하지 않으므로, 이 페이지는 백핸드 종류를 공식 확인된 사실로 다루지 않습니다.</p>","playStyle":"<p>WTA 공식 자료에서 이 페이지가 확인한 스타일 정보는 오른손잡이라는 점뿐입니다. '소닉 같은 스피드' 등 이전 비유는 출처가 없어 뺐습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>첫 서브가 들어간 포인트와 아닌 포인트에서 랠리 길이가 어떻게 달라지는가?</li><li>중요한 점수(30-30, 브레이크 포인트)에서 어떤 구질을 고르는가?</li><li>같은 패턴으로 두 포인트를 잃은 뒤 전술을 바꾸는가?</li></ul><p>이 질문들은 편집부의 관찰 방법 제안이며, 선수의 기술을 평가한 결과가 아닙니다.</p>","growthStory":"<p>WTA 공식 기록 페이지의 4대 메이저 단식 최고 성적입니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"케닌 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>케닌 그랜드슬램 단식 최고 성적</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적(연도)</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>우승 (2020)</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>준우승 (2020)</td></tr><tr><th scope=\"row\">윔블던</th><td>32강 (2023)</td></tr><tr><th scope=\"row\">US오픈</th><td>16강 (2020)</td></tr></tbody></table></div><p>출처: <a href=\"https://www.wtatennis.com/players/320942/sofia-kenin/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a>(2026년 12월 17일 확인).</p>","signatureMatch":{"title":"2020 호주오픈 여자 단식 우승","date":"2020","description":"WTA 공식 프로필은 2020년 호주오픈을 케닌의 그랜드슬램 단식 우승으로 표기합니다. 같은 해 롤랑가로스에서는 준우승했습니다.","sourceUrl":"https://www.wtatennis.com/players/320942/sofia-kenin/record"},"fanAppeal":"<p>모스크바에서 태어나 미국 국적으로 뛰고 있으며, 2020년 한 해에 메이저 결승 두 번(호주오픈 우승, 롤랑가로스 준우승)에 올랐습니다(WTA 공식 프로필 기준).</p>","recentForm":"<p><a href=\"https://www.wtatennis.com/players/320942/sofia-kenin\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에 따르면 2025년 찰스턴 결승에서 제시카 페굴라에게 졌고, 도쿄 4강(우승자 벨린다 벤치치에게 패), 두바이·호바트 8강에 올랐습니다. 2026년 US오픈에서는 1회전에서 비너스 윌리엄스를 이긴 뒤 2회전에서 페굴라에게 졌습니다.</p><p>2026년 12월 17일 확인 당시 공식 기록 페이지는 단식 현재 순위를 표시하지 않았고(복식 68위만 표기), 'Inactive' 표시를 두고 있습니다. WTA가 이 표시의 이유를 설명하지 않으므로 해석하지 않습니다.</p>","faq":[{"question":"케닌의 그랜드슬램 우승은 무엇인가요?","answer":"WTA 공식 프로필 기준 2020년 호주오픈 단식 우승입니다. 같은 해 롤랑가로스에서는 준우승했습니다."},{"question":"커리어 최고 순위는 몇 위인가요?","answer":"WTA 공식 프로필에 따르면 4위이며, 2020년 3월 9일 처음 올랐습니다."},{"question":"케닌은 어느 나라 선수인가요?","answer":"미국 국적으로 뛰며, WTA 프로필상 출생지는 러시아 모스크바입니다."}]},
   },
   "paula-badosa": {
     name: "파울라 바도사",
@@ -4695,94 +4244,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "린다 노스코바는 체코 테니스의 찬란한 전통을 이어갈 차세대 스타로, 강력한 서브와 공격적인 베이스라인 플레이가 특징인 선수입니다. 2024년 호주오픈에서 세계 1위를 꺾으며 큰 주목을 받았습니다.",
-    detailedProfile: {
-      oneLineSummary:
-        "체코 테니스의 전통을 잇는 넥스트젠 스타, 강력한 서브와 대담한 플레이의 소유자.",
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇨🇿 체코 테니스의 새로운 희망</div>
-                    <p>2024년 호주오픈에서 당시 세계 1위 이가 시비옹텍을 꺾는 파란을 일으키며 세계 테니스 팬들에게 이름을 알렸습니다. 체코의 풍부한 테니스 유산을 물려받아 미래가 촉망되는 선수입니다.</p>
-                </div>
-                <p>크바르토바, 무호바 등 체코 선배들의 뒤를 이어 차세대 체코 테니스를 이끌어갈 핵심 선수로 기대받고 있습니다.</p>
-            `,
-      playStyle: `
-                <p><strong>"공격형 빅 서버 (The Aggressive Big Server)"</strong></p>
-                <p>노스코바의 가장 큰 무기는 강력한 서브입니다. 10대 선수답지 않은 서브 파워와 정확성을 갖추고 있으며, 이를 기반으로 공격적인 베이스라인 테니스를 전개합니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">⚡ 핵심 강점</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>강력한 서브:</strong> 동세대 선수 중 최고 수준의 서브 파워</li>
-                        <li><strong>공격적 포핸드:</strong> 서브 이후 포핸드로 이어지는 공격 패턴</li>
-                        <li><strong>빅 매치 기질:</strong> 큰 무대에서 실력을 발휘하는 담대함</li>
-                    </ul>
-                </div>
-            `,
-      hexagonStats: [
-        {
-          name: "서브 (Serve)",
-          score: 9,
-          description: "연령대 대비 최고 수준의 서브 파워와 정확성.",
-        },
-        {
-          name: "포핸드 (Forehand)",
-          score: 8.5,
-          description: "서브와 연계된 강력한 포핸드 공격.",
-        },
-        {
-          name: "멘탈 (Mental)",
-          score: 8,
-          description: "세계 1위도 꺾을 수 있는 대담한 정신력.",
-        },
-        {
-          name: "파워 (Power)",
-          score: 8.5,
-          description: "전반적으로 파워풀한 샷을 구사.",
-        },
-        {
-          name: "백핸드 (Backhand)",
-          score: 7.5,
-          description: "양손 백핸드로 안정적인 랠리 가능.",
-        },
-        {
-          name: "수비 (Defense)",
-          score: 7,
-          description: "공격에 비해 수비력은 발전이 필요.",
-        },
-      ],
-      growthStory: `
-                <p>체코 프레로프 출신으로, 체코의 풍부한 테니스 인프라 속에서 성장했습니다. 주니어 시절 2021년 롤랑가로스 주니어 대회 우승을 차지하며 일찌감치 재능을 인정받았습니다.</p>
-                <p>프로 전향 후 빠르게 WTA 투어에 적응했으며, 2024년 호주오픈에서 시비옹텍을 꺾는 대이변을 연출하며 톱 선수로의 도약을 알렸습니다. 체코 테니스의 전통적인 강점인 기술적 완성도에 현대적인 파워를 결합한 스타일이 특징입니다.</p>
-            `,
-      signatureMatch: {
-        title: "2024 호주오픈 3라운드 vs 시비옹텍",
-        date: "2024. 01. 20",
-        description:
-          "당시 세계 1위 이가 시비옹텍을 <strong>6-3, 6-4</strong>로 꺾는 대이변을 연출했습니다. 강력한 서브와 대담한 공격 플레이로 세계 최고의 선수를 완전히 압도한 경기였습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🌟 체코 테니스의 미래</div>
-                    <p>체코는 나브라틸로바부터 크바르토바까지 위대한 여자 테니스 선수를 배출해온 나라입니다. 노스코바는 이 전통을 이어갈 차세대 스타로, 강력한 서브와 대담한 플레이로 팬들의 기대를 모으고 있습니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"그랜드슬램 타이틀을 향한 도전"</strong></p>
-                <p>꾸준히 랭킹을 올리며 톱 30에 안착했습니다. 서브를 중심으로 한 공격적 테니스가 더욱 완성되고 있으며, 그랜드슬램 깊은 라운드 진출이 기대되는 선수입니다.</p>
-            `,
-      faq: [
-        {
-          question: "노스코바가 시비옹텍을 꺾은 경기가 왜 중요한가요?",
-          answer:
-            "2024 호주오픈에서 당시 압도적인 세계 1위였던 시비옹텍을 스트레이트로 꺾으며, 젊은 세대가 톱 선수들과 충분히 경쟁할 수 있음을 증명한 상징적인 경기입니다.",
-        },
-        {
-          question: "체코가 테니스 강국인 이유는?",
-          answer:
-            "체코는 나브라틸로바, 랜들, 크바르토바, 사파르쥬바 등 수많은 전설적 선수를 배출한 테니스 강국입니다. 뛰어난 유소년 시스템과 테니스 문화가 깊이 뿌리내린 나라입니다.",
-        },
-      ],
-    },
+      "체코의 2004년생 WTA 선수로 2026년 7월 윔블던에서 첫 메이저 단식 우승을 했습니다. 2024년 호주오픈 8강, 2026년 베를린 우승, 2026년 8월 커리어 최고 6위를 기록했습니다.",
+    detailedProfile: {"oneLineSummary":"2026년 7월 윔블던에서 첫 메이저 단식 우승을 차지한 2004년생 체코 선수입니다.","whyNotable":"<p>린다 노스코바(Linda Nosková)는 체코의 WTA 선수입니다. <a href=\"https://www.wtatennis.com/players/329668/lindanoskova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>(2026년 12월 확인)에 따르면 2004년 11월 17일 브세틴에서 태어났고 키는 1.79m, 오른손잡이입니다.</p><ul><li>2026년 7월 11일 윔블던 결승에서 같은 체코의 카롤리나 무호바를 6-2, 5-7, 6-3으로 꺾고 첫 메이저 단식 우승을 했습니다. <a href=\"https://www.wtatennis.com/news/4533700/at-21-linda-noskova-caps-brilliant-fortnight-to-become-youngest-wimbledon-champion-in-15-years-defeats-karolina-muchova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기사</a>는 그를 2011년 페트라 크비토바 이후 가장 어린 윔블던 챔피언이라고 썼습니다.</li><li>2026년 베를린 단식 우승, 2024년 몬테레이 단식 우승.</li><li>2026년 6월 처음 톱10에 들었고 8월 커리어 최고 6위에 올랐다고 프로필은 적습니다(정확한 날짜 미표기).</li><li>2021년 롤랑가로스 주니어 여자단식 우승.</li></ul><p>2026년 12월 확인한 WTA 공식 프로필은 현재 단식 순위를 7위로 표기합니다. 순위는 매주 바뀝니다. WTA 공식 프로필은 오른손잡이라고만 적고 백핸드 유형(한 손/두 손)은 밝히지 않아, 이 페이지는 백핸드 유형을 공식 확인된 사실로 다루지 않습니다.</p>","playStyle":"<p>이 페이지는 공식 근거를 확인하지 못한 샷 속도나 스타일 평가를 싣지 않습니다. 확인된 장면 하나는 <a href=\"https://www.wtatennis.com/news/4533700/at-21-linda-noskova-caps-brilliant-fortnight-to-become-youngest-wimbledon-champion-in-15-years-defeats-karolina-muchova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 윔블던 결승 기사</a>에 있습니다. 노스코바는 3회전에서 소라나 키르스테아를 상대로 매치 포인트를 막고 이겼고, 결승에서는 무호바가 챔피언십 포인트 다섯 개를 막은 뒤 여섯 번째에서 경기를 끝냈습니다. 노스코바는 “마지막 매치 포인트에서는 매치 포인트인 줄도 몰랐다”고 말했습니다.</p><h3>경기를 볼 때 확인할 질문 (편집부 정리)</h3><ul><li>포인트를 끝낸 공은 위너인가, 상대 실수인가?</li><li>세트가 기울었을 때 랠리 길이나 코스 선택이 달라지는가?</li><li>한 경기에서 두세 가지 항목만 정해 직접 세어 보세요. 이 페이지가 계산한 수치가 아니라 독자가 기록할 항목입니다.</li></ul>","growthStory":"<div class=\"table-wrapper\" role=\"region\" aria-label=\"노스코바 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>노스코바 그랜드슬램 단식 최고 성적(WTA record 페이지, 2026년 12월 17일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">단식 최고 성적</th><th scope=\"col\">연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>8강</td><td>2024</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2023·2024</td></tr><tr><th scope=\"row\">윔블던</th><td>우승</td><td>2026</td></tr><tr><th scope=\"row\">US오픈</th><td>8강</td><td>2026</td></tr></tbody></table></div><p>출처: <a href=\"https://www.wtatennis.com/players/329668/linda-noskova/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 record 페이지</a>. 2024년 호주오픈 8강은 그의 첫 메이저 8강으로, 다얀나 야스트렘스카에게 졌다고 WTA 프로필은 적습니다.</p>","signatureMatch":{"title":"2026 윔블던 결승 vs 카롤리나 무호바","date":"2026년 7월 11일","description":"노스코바가 6-2, 5-7, 6-3으로 이긴 첫 메이저 결승입니다. WTA 기사에 따르면 체코 선수끼리 맞붙은 결승이었고, 무호바는 챔피언십 포인트 다섯 개를 막았지만 노스코바가 여섯 번째에서 경기를 끝냈습니다. 기사는 그를 2011년 크비토바 이후 가장 어린 윔블던 챔피언이라고 소개했습니다.","sourceUrl":"https://www.wtatennis.com/news/4533700/at-21-linda-noskova-caps-brilliant-fortnight-to-become-youngest-wimbledon-champion-in-15-years-defeats-karolina-muchova"},"recentForm":"<p><strong>자료 확인: 2026년 12월 17일.</strong></p><p><a href=\"https://www.wtatennis.com/players/329668/lindanoskova\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>의 2026년 정리에 따르면 노스코바는 베를린 단식(결승 상대 제시카 페굴라)과 윔블던에서 우승했고, 인디언웰스 4강, WTA 파이널스 첫 출전 4강(엘리나 스비톨리나에게 패)을 기록했습니다. 복식에서는 베를린(알렉산드로바와)과 신시내티(부즈코바와)에서 우승했습니다. record 페이지는 2026년 US오픈 8강을 적고 있습니다. 프로필 사진 옆에 'Inactive' 표시가 있으나 설명은 없습니다.</p>","faq":[{"question":"노스코바의 메이저 최고 성적은?","answer":"2026년 윔블던 우승입니다. WTA 공식 record 페이지 기준 다른 메이저 최고 성적은 호주오픈 8강(2024), US오픈 8강(2026), 롤랑가로스 2회전(2023·2024)입니다."},{"question":"노스코바의 단식 타이틀은 몇 개인가요?","answer":"WTA 프로필의 경력 하이라이트는 2024 몬테레이, 2026 베를린, 2026 윔블던 3개를 적고 있습니다. 같은 페이지의 통계 상자는 2로 표기해 서로 다르므로, 이 페이지는 하이라이트 목록을 따랐습니다."},{"question":"지금 순위는?","answer":"2026년 12월 확인한 WTA 공식 프로필은 7위, 커리어 최고는 2026년 8월의 6위로 표기합니다. 최신 순위는 공식 프로필에서 확인하세요."}]},
   },
   "donna-vekic": {
     name: "도나 베키치",
@@ -4992,94 +4455,8 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     plays: "Right-handed",
     backhand: "Two-handed",
     longBio:
-      "마르타 코스튜크는 우크라이나를 대표하는 여자 테니스 선수로, 15세에 호주오픈 본선 3라운드에 진출하며 일찍이 재능을 인정받았습니다. 전쟁이라는 어려운 환경 속에서도 조국을 대표해 코트에 서는 강인한 선수입니다.",
-    detailedProfile: {
-      oneLineSummary:
-        "전쟁 속에서도 조국의 국기를 들고 코트에 서는 우크라이나 여자 테니스의 자존심.",
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇺🇦 우크라이나 테니스의 상징</div>
-                    <p>15세에 호주오픈 본선 3라운드에 진출하며 신동으로 주목받았고, 이후 꾸준한 성장으로 WTA 톱 30에 진입했습니다. 러시아-우크라이나 전쟁 속에서도 우크라이나를 대표해 투어에 참가하며 조국의 희망이 되고 있습니다.</p>
-                </div>
-                <p>코트 위에서 보여주는 투지와 결단력은 어려운 환경을 극복해온 그녀의 삶을 반영합니다.</p>
-            `,
-      playStyle: `
-                <p><strong>"투지의 카운터 펀처 (The Gritty Counter-Puncher)"</strong></p>
-                <p>코스튜크는 뛰어난 수비력을 바탕으로 상대의 실수를 유도하며, 기회가 오면 날카로운 카운터 공격을 펼치는 스타일입니다. 빠른 발과 끈질긴 수비로 긴 랠리를 버텨내는 능력이 뛰어납니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">⚡ 핵심 강점</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>뛰어난 수비력:</strong> 빠른 발과 끈기로 어려운 볼도 살려냄</li>
-                        <li><strong>카운터 어택:</strong> 수비에서 공격으로 전환하는 능력</li>
-                        <li><strong>강한 투지:</strong> 어떤 상황에서도 포기하지 않는 정신력</li>
-                    </ul>
-                </div>
-            `,
-      hexagonStats: [
-        {
-          name: "수비 (Defense)",
-          score: 9,
-          description: "투어 최상위급의 수비력과 코트 커버리지.",
-        },
-        {
-          name: "멘탈 (Mental)",
-          score: 9,
-          description: "전쟁이라는 상황에서도 흔들리지 않는 강인함.",
-        },
-        {
-          name: "이동속도 (Movement)",
-          score: 8.5,
-          description: "빠른 발과 뛰어난 반응속도.",
-        },
-        {
-          name: "백핸드 (Backhand)",
-          score: 8,
-          description: "안정적인 양손 백핸드로 랠리 유지.",
-        },
-        {
-          name: "포핸드 (Forehand)",
-          score: 7.5,
-          description: "카운터 공격 시 위력적인 포핸드.",
-        },
-        {
-          name: "서브 (Serve)",
-          score: 7,
-          description: "꾸준히 개선 중인 서브 게임.",
-        },
-      ],
-      growthStory: `
-                <p>우크라이나 키이우 출신으로, 어린 시절부터 테니스에 재능을 보이며 주니어 무대에서 두각을 나타냈습니다. 15세에 호주오픈 본선에서 활약하며 세계적인 주목을 받았습니다.</p>
-                <p>2022년 러시아-우크라이나 전쟁 발발 이후, 조국을 떠나 투어를 이어가야 하는 힘든 상황에서도 꺾이지 않고 경기에 임하며 우크라이나의 자존심을 지키고 있습니다. 경기 후 러시아 선수와의 악수를 거부하며 자신의 입장을 분명히 한 모습도 화제가 되었습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2023 US오픈 4라운드 진출",
-        date: "2023. 09",
-        description:
-          "그랜드슬램에서 4라운드까지 진출하며 톱 선수들과 경쟁할 수 있는 실력을 증명했습니다. 어려운 환경에서도 최고의 경기력을 보여준 의미 있는 대회였습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">💙💛 조국을 위한 투혼</div>
-                    <p>전쟁이라는 극한 상황에서도 코트 위에 서서 우크라이나의 이름을 알리는 코스튜크는 단순한 스포츠 선수를 넘어선 존재입니다. 그녀의 매 경기는 우크라이나 국민들에게 희망과 용기를 전달합니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"어려움을 딛고 선 우크라이나의 전사"</strong></p>
-                <p>전쟁 속에서도 투어를 이어가며 톱 30 안에서 안정적인 성적을 유지하고 있습니다. 정신적으로 더 강해진 모습을 보이며 그랜드슬램에서의 더 큰 성과가 기대됩니다.</p>
-            `,
-      faq: [
-        {
-          question: "코스튜크 선수는 전쟁에 대해 어떤 입장인가요?",
-          answer:
-            "우크라이나의 입장을 강력히 지지하며, 경기 후 러시아/벨라루스 선수와의 악수를 거부하는 등 분명한 입장을 보이고 있습니다. 상금의 일부를 우크라이나 지원에 기부하기도 합니다.",
-        },
-        {
-          question: "코스튜크 선수의 주요 성적은?",
-          answer:
-            "15세에 호주오픈 본선 3라운드 진출, WTA 톱 30 진입, 다수의 그랜드슬램 4라운드 진출 등이 주요 성적입니다.",
-        },
-      ],
-    },
+      "우크라이나의 WTA 선수입니다. 2026년 마드리드 오픈 우승, 롤랑가로스·윔블던 4강을 기록했고 2026년 9월 처음 톱10에 들었습니다(WTA 공식 자료 기준).",
+    detailedProfile: {"oneLineSummary":"2026년 마드리드 오픈 우승과 롤랑가로스·윔블던 4강, 2026년 9월 첫 톱10 진입을 이룬 우크라이나 선수.","whyNotable":"<p>마르타 코스튜크(Marta Kostyuk)는 우크라이나 선수입니다. <a href=\"https://www.wtatennis.com/players/326482/marta-kostyuk\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 2002년 6월 28일 키이우에서 태어났고, 키는 1.75m, 오른손잡이입니다. 커리어 최고 단식 순위는 10위이며, 프로필은 2026년 9월 처음 톱10에 들었다고 적고 있습니다.</p><p><a href=\"https://www.wtatennis.com/players/326482/marta-kostyuk/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 기록 페이지</a>의 대회 기록에는 2023년 오스틴, 2026년 루앙, 2026년 마드리드 오픈 단식 우승이 있습니다. 같은 페이지 통계 박스는 단식 타이틀을 2로 표기해 기록 목록(3개)과 맞지 않으며, WTA는 그 이유를 설명하지 않습니다.</p><p>WTA 공식 프로필은 백핸드 종류(원핸드·투핸드)를 표기하지 않으므로, 이 페이지는 백핸드 종류를 공식 확인된 사실로 다루지 않습니다.</p>","playStyle":"<p>WTA 공식 자료에서 이 페이지가 확인한 스타일 정보는 오른손잡이라는 점뿐입니다. 출처 없는 스타일 평가는 넣지 않았습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>첫 서브가 들어간 포인트와 아닌 포인트에서 랠리 길이가 어떻게 달라지는가?</li><li>중요한 점수(30-30, 브레이크 포인트)에서 어떤 구질을 고르는가?</li><li>같은 패턴으로 두 포인트를 잃은 뒤 전술을 바꾸는가?</li></ul><p>이 질문들은 편집부의 관찰 방법 제안이며, 선수의 기술을 평가한 결과가 아닙니다.</p>","growthStory":"<p>WTA 공식 기록 페이지의 4대 메이저 단식 최고 성적입니다(2026년 12월 17일 확인).</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"코스튜크 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>코스튜크 그랜드슬램 단식 최고 성적</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적(연도)</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>8강 (2024)</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4강 (2026)</td></tr><tr><th scope=\"row\">윔블던</th><td>4강 (2026)</td></tr><tr><th scope=\"row\">US오픈</th><td>16강 (2025, 2026)</td></tr></tbody></table></div><p>출처: <a href=\"https://www.wtatennis.com/players/326482/marta-kostyuk/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a>.</p>","signatureMatch":{"title":"2026 마드리드 오픈 우승","date":"2026","description":"WTA 공식 기록 페이지는 2026년 무투아 마드리드 오픈 단식 우승을 표기합니다. 같은 해 롤랑가로스와 윔블던에서 모두 4강에 올랐습니다.","sourceUrl":"https://www.wtatennis.com/players/326482/marta-kostyuk/record"},"fanAppeal":"<p>키이우 출신으로 우크라이나 국적으로 뜁니다. 2026년 WTA 파이널스에 출전했습니다(WTA 기록 페이지).</p>","recentForm":"<p>2026년 12월 17일 확인한 <a href=\"https://www.wtatennis.com/players/326482/marta-kostyuk/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록 페이지</a>는 단식 순위를 10위로 표기합니다. 같은 페이지에 따르면 2026년 WTA 파이널스에서 린다 노스코바에게 6-2 6-4로 졌습니다. 페이지에는 'Inactive' 표시도 있지만 WTA가 이유를 설명하지 않아 해석하지 않습니다. 순위는 매주 바뀌니 공식 프로필에서 다시 확인하세요.</p>","faq":[{"question":"코스튜크의 그랜드슬램 최고 성적은?","answer":"WTA 기록 페이지 기준 2026년 롤랑가로스와 윔블던 4강입니다. 호주오픈 최고는 2024년 8강, US오픈 최고는 16강(2025, 2026)입니다."},{"question":"톱10에 든 적이 있나요?","answer":"WTA 공식 프로필에 따르면 2026년 9월 처음 톱10에 들었고 커리어 최고는 10위입니다."},{"question":"단식 타이틀은 몇 개인가요?","answer":"WTA 기록 페이지의 대회 기록에는 2023 오스틴, 2026 루앙, 2026 마드리드 우승이 있습니다. 같은 페이지 통계 박스는 2로 표기해 서로 맞지 않습니다."}]},
   },
   "leylah-fernandez": {
     name: "레일라 페르난데스",
@@ -5188,96 +4565,10 @@ export const FEMALE_PLAYERS: Record<string, PlayerData> = {
     image: "/images/players/maria-sakkari.png",
     gender: "female",
     plays: "Right-handed",
-    backhand: "One-handed",
+    backhand: "Two-handed",
     longBio:
-      "마리아 사카리는 그리스 여자 테니스의 간판 선수로, 뛰어난 체력과 공격적인 플레이로 WTA 톱 10까지 올랐던 실력파입니다. 스포츠 명문 가문 출신으로, 그리스 테니스의 위상을 세계 무대에서 높이고 있습니다.",
-    detailedProfile: {
-      oneLineSummary:
-        "그리스 여자 테니스 역사상 최고의 선수, 철인 같은 체력과 투지의 아이콘.",
-      whyNotable: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🇬🇷 그리스 여자 테니스의 역사를 쓰다</div>
-                    <p>세계 랭킹 3위까지 올랐던 사카리는 그리스 여자 테니스 역사상 최고 랭킹을 기록한 선수입니다. 그랜드슬램 준결승에 여러 차례 진출하며 그리스 테니스의 위상을 전 세계에 알렸습니다.</p>
-                </div>
-                <p>어머니 안젤리키 카넬로풀루가 전 그리스 대표 테니스 선수였으며, 스포츠 명문 가문의 DNA를 이어받아 정상급 선수로 성장했습니다.</p>
-            `,
-      playStyle: `
-                <p><strong>"철인 파이터 (The Iron Fighter)"</strong></p>
-                <p>사카리의 가장 큰 강점은 투어 최고 수준의 체력과 피트니스입니다. 한 손 백핸드를 구사하는 여자 선수로서 독특한 존재감을 가지고 있으며, 강력한 서브와 공격적인 포핸드로 상대를 압박합니다.</p>
-                <div class="highlight-box">
-                    <div class="highlight-box-title">⚡ 핵심 강점</div>
-                    <ul class="list-disc pl-5 my-0 space-y-2">
-                        <li><strong>체력:</strong> WTA 투어 최고 수준의 피트니스와 지구력</li>
-                        <li><strong>한 손 백핸드:</strong> 여자 투어에서 희귀한 한 손 백핸드의 소유자</li>
-                        <li><strong>서브 파워:</strong> 강력한 서브로 프리 포인트 확보</li>
-                    </ul>
-                </div>
-            `,
-      hexagonStats: [
-        {
-          name: "체력 (Fitness)",
-          score: 9.5,
-          description: "WTA 투어 최정상급의 체력과 피트니스.",
-        },
-        {
-          name: "서브 (Serve)",
-          score: 8.5,
-          description: "파워풀한 서브로 에이스를 양산.",
-        },
-        {
-          name: "포핸드 (Forehand)",
-          score: 8.5,
-          description: "공격적이고 강력한 포핸드 위너.",
-        },
-        {
-          name: "투지 (Fighting Spirit)",
-          score: 9,
-          description: "절대 포기하지 않는 투지와 근성.",
-        },
-        {
-          name: "백핸드 (Backhand)",
-          score: 7.5,
-          description: "한 손 백핸드로 독특한 변화구 보유.",
-        },
-        {
-          name: "안정성 (Consistency)",
-          score: 7,
-          description: "가끔 기복이 있지만 전반적으로 안정.",
-        },
-      ],
-      growthStory: `
-                <p>그리스 아테네 출신으로, 어머니 안젤리키 카넬로풀루가 전 그리스 대표 테니스 선수이자 체조 선수였습니다. 스포츠 명문 가문에서 자라며 자연스럽게 테니스를 시작했습니다.</p>
-                <p>2010년대 후반부터 WTA 투어에서 두각을 나타내기 시작했고, 2021-2022시즌에 폭발적으로 성장하며 세계 랭킹 3위까지 올랐습니다. 롤랑가로스와 US오픈 준결승 진출 등 그랜드슬램에서도 좋은 성적을 거두며 그리스 테니스의 아이콘이 되었습니다.</p>
-            `,
-      signatureMatch: {
-        title: "2021 롤랑가로스 준결승 vs 크레이치코바",
-        date: "2021. 06. 10",
-        description:
-          "그리스 여자 선수 최초로 그랜드슬램 준결승에 진출한 역사적인 순간이었습니다. 비록 패했지만, 그리스 테니스의 새로운 가능성을 보여준 의미 있는 대회였습니다.",
-      },
-      fanAppeal: `
-                <div class="highlight-box">
-                    <div class="highlight-box-title">🏛️ 그리스의 테니스 여전사</div>
-                    <p>코트 위에서 보여주는 전사 같은 투지와 철인 같은 체력은 고대 그리스 운동선수를 연상시킵니다. SNS에서도 활발히 활동하며 팬들과 소통하고, 뛰어난 패션 센스로도 주목받는 선수입니다.</p>
-                </div>
-            `,
-      recentForm: `
-                <p><strong>"경험을 무기로 한 재도약"</strong></p>
-                <p>톱 10에서 내려온 뒤 다시 랭킹을 끌어올리기 위해 노력하고 있습니다. 풍부한 그랜드슬램 경험과 뛰어난 체력을 바탕으로 언제든 톱 10에 복귀할 수 있는 잠재력을 가지고 있습니다.</p>
-            `,
-      faq: [
-        {
-          question: "사카리 선수가 한 손 백핸드를 쓰는 이유는?",
-          answer:
-            "여자 투어에서 한 손 백핸드는 매우 드문데, 사카리는 어린 시절부터 자연스럽게 한 손 백핸드를 익혔습니다. 이는 그녀의 독특한 강점 중 하나로, 슬라이스와 변화구에서 큰 장점이 됩니다.",
-        },
-        {
-          question: "사카리 선수의 어머니도 운동선수였나요?",
-          answer:
-            "네, 어머니 안젤리키 카넬로풀루는 전 그리스 대표 테니스 선수이자 체조 선수였습니다. 스포츠 명문 가문의 DNA를 이어받아 뛰어난 운동 능력과 체력을 갖추게 되었습니다.",
-        },
-      ],
-    },
+      "그리스의 WTA 선수입니다. 오른손잡이·투핸드 백핸드이며, 커리어 최고 3위(2022년 3월 21일), 2021년 롤랑가로스·US오픈 4강, 단식 타이틀 2개(2019 라바트, 2023 과달라하라)를 기록했습니다(WTA 공식 프로필·매치 노트 기준).",
+    detailedProfile: {"oneLineSummary":"커리어 최고 3위(2022년 3월 21일), 2021년 롤랑가로스·US오픈 4강을 기록한 그리스 선수.","whyNotable":"<p>마리아 사카리(Maria Sakkari)는 그리스 선수입니다. <a href=\"https://www.wtatennis.com/players/318312/maria-sakkari\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 선수 프로필</a>에 따르면 1995년 7월 25일 아테네에서 태어났고, 키는 1.72m, 오른손잡이입니다. 커리어 최고 단식 순위는 3위로 2022년 3월 21일 처음 올랐습니다.</p><p>단식 타이틀은 2019년 라바트와 2023년 과달라하라(WTA 1000)입니다.</p><p>백핸드는 투핸드입니다. WTA가 대회마다 내는 공식 매치 노트(<a href=\"https://wtafiles.wtatennis.com/pdf/matchnotes/2026/1003_SF.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2026 도하 4강</a>, <a href=\"https://wtafiles.wtatennis.com/pdf/matchnotes/2026/1175_F.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2026 아테네 결승</a>)가 사카리를 \"Right-handed (two-handed backhand)\"로 적고 있습니다.</p>","playStyle":"<p>WTA 공식 자료로 확인한 스타일 정보는 오른손잡이, 투핸드 백핸드라는 점입니다(<a href=\"https://wtafiles.wtatennis.com/pdf/matchnotes/2026/1175_F.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 2026 아테네 결승 매치 노트</a>). '철인 같은 체력' 같은 이전 표현은 출처가 없어 뺐습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>오른손 포핸드와 투핸드 백핸드 중 어느 쪽으로 랠리를 주도하려 하는가?</li><li>2021년 4강에 오른 클레이(롤랑가로스)·하드(US오픈)와 32강이 최고인 잔디(윔블던)에서 랠리 길이나 서브 뒤 첫 공 선택이 달라 보이는가?</li><li>중요한 점수(30-30, 브레이크 포인트)에서 어떤 구질을 고르는가?</li></ul><p>이 질문들은 편집부가 제안하는 관찰 방법이며, 선수의 기술을 평가한 결과가 아닙니다. 표면별 성적은 아래 메이저 표를 기준으로 했습니다.</p>","growthStory":"<p>WTA 공식 기록 페이지의 4대 메이저 단식 최고 성적입니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"사카리 그랜드슬램 단식 최고 성적\" tabindex=\"0\"><table><caption>사카리 그랜드슬램 단식 최고 성적</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적(연도)</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>16강 (2020, 2022)</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4강 (2021)</td></tr><tr><th scope=\"row\">윔블던</th><td>32강 (2017, 2019, 2022, 2024, 2026)</td></tr><tr><th scope=\"row\">US오픈</th><td>4강 (2021)</td></tr></tbody></table></div><p>출처: <a href=\"https://www.wtatennis.com/players/318312/maria-sakkari/record\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 기록(Record) 페이지</a>.</p>","signatureMatch":{"title":"2021 롤랑가로스·US오픈 4강","date":"2021","description":"WTA 공식 기록 페이지는 2021년 롤랑가로스와 US오픈 두 대회 모두 4강을 사카리의 메이저 최고 성적으로 표기합니다.","sourceUrl":"https://www.wtatennis.com/players/318312/maria-sakkari/record"},"fanAppeal":"<p>아테네 출신으로, 2026년 고향 아테네 대회(WTA 250, 2026년 7월 13~19일)에서 결승에 올라 바르보라 크레이치코바에게 졌습니다(WTA 공식 프로필, WTA 아테네 결승 매치 노트).</p>","recentForm":"<p><a href=\"https://www.wtatennis.com/players/318312/maria-sakkari\" target=\"_blank\" rel=\"noopener noreferrer\">WTA 공식 프로필</a>에 따르면 사카리는 2026년 도하(WTA 1000)에서 이가 시비옹테크, 자스민 파올리니를 꺾고 4강에 올라 우승자 카롤리나 무호바에게 졌고, 고향 아테네 대회(WTA 250) 결승에서 바르보라 크레이치코바에게 졌으며, 홍콩 대회 4강에서 알렉산드라 이알라에게 졌습니다.</p><p>2026년 12월 6일에 저장된 WTA 공식 프로필 화면은 '현재 단식 순위(Current Singles Rank)' 29위를 표시했습니다. WTA가 이 숫자의 기준일을 함께 적지 않았고 순위는 매주 바뀌므로, 최신 순위는 위 공식 프로필에서 직접 확인하세요. 같은 화면에는 'Inactive' 표시도 있지만 WTA가 이유를 설명하지 않아 이 페이지는 해석하지 않습니다.</p>","faq":[{"question":"사카리의 커리어 최고 순위는?","answer":"WTA 공식 프로필 기준 3위이며, 2022년 3월 21일 처음 올랐습니다."},{"question":"그랜드슬램 최고 성적은?","answer":"2021년 롤랑가로스와 US오픈 4강입니다(WTA 기록 페이지)."},{"question":"단식 타이틀은 몇 개인가요?","answer":"WTA 프로필 하이라이트 기준 2019년 라바트와 2023년 과달라하라 두 개입니다."},{"question":"사카리는 원핸드 백핸드인가요, 투핸드 백핸드인가요?","answer":"투핸드입니다. WTA 공식 매치 노트(2026 도하 4강, 2026 아테네 결승)가 \"Right-handed (two-handed backhand)\"로 표기합니다."},{"question":"지금 순위는 몇 위인가요?","answer":"2026년 12월 6일에 저장된 WTA 공식 프로필 화면은 현재 단식 순위 29위를 표시했습니다. 순위는 매주 바뀌므로 WTA 공식 프로필에서 최신 값을 확인하세요."}]},
   },
   "caroline-garcia": {
     name: "카롤린 가르시아",
