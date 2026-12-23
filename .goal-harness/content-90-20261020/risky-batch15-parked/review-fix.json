@@ -1,0 +1,295 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-17T20:50:00+09:00",
+ "reviewStage": "risky_batch15_fix_rereview",
+ "scope": "/players/martina-hingis, /players/serena-williams — 현재 작업 트리 기준(src/data/players/female.ts 커밋되지 않은 수정 포함) 실제 렌더 객체와 src/lib/player-search-seo.ts 항목. 두 슬러그 모두 male.ts·new-30.ts·scheduled-20.ts에 덮어쓰기 없음, src/app/players 아래 정적 폴더 없음 확인. 내부 링크(/players/venus-williams, ajla-tomljanovic, garbine-muguruza, simona-halep, karolina-muchova, kim-clijsters, serena-williams) 모두 데이터에 존재.",
+ "sourceAccess": "WebFetch로 직접 다시 연 자료: WTA 프로필 2개(세레나 players/230234 — Inactive·복식 513위·2026년 1승 3패 확인, 힝기스 legends/80301 — 복식 1위 89주·동시 1위 27주·Retired 확인), WTA 레전드 소개 글 2개, WTA 힝기스 2017 기록 기사·은퇴 기사, tennisfame.com 힝기스, tennis.com.au 2012 윔블던, usta.com 2017 호주오픈, world.tennis 2022 기사, olympics.com 2022 US오픈, WTA 2022 톰리아노비치 기사, ausopen.com 2026 복귀 기사, lta.org.uk 2026 퀸스, WTA 2026 기사 4개(베를린 예고·윔블던·US오픈 예고·US오픈 결과). 열지 못한 자료: wtatennis.com/news/1979708(힝기스 호주오픈 회고, client_error 2회) — 힝기스 sources 감점에 반영. 세레나 베를린 2026 결과 공식 페이지는 찾지 않음(페이지도 미기재).",
+ "items": [
+  {
+   "route": "/players/martina-hingis",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 25,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 9,
+    "intent": 10,
+    "accessibility": 5
+   },
+   "total": 96,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "1차 리뷰의 비토 두 건이 해소됐습니다. WTA 레전드 프로필을 다시 열어 복식 1위 89주, 단식·복식 동시 1위 27주(비연속)를 확인했고, 페이지는 두 곳(growthStory·FAQ) 모두 89주로, whyNotable은 27주로 고치면서 2017년 기사 수치(70주·29주)는 출처와 시점을 밝혀 구분했습니다.",
+    "명예의 전당 인용을 원문('her forehand or two-handed')에 맞춰 '포핸드나 양손 샷'으로 고쳐 백핸드로 특정하지 않습니다.",
+    "1980-09-30 코시체, 1.70m, 오른손, 1997-03-31 첫 1위, 단식 209주, 43/64개, Retired 표시가 WTA 프로필과 일치하고, 16세 최연소 1위·연말 1위 1997·1999·2000·1996 수코바와 윔블던 복식·혼합 7회·단식 결승 7회·12개 결승이 2017년 WTA 기록 기사와 일치합니다.",
+    "세 번의 은퇴(2003년 2월 발목·엉덩이, 2005 복귀·2007, 2017-10-29 WTA 파이널스 복식 4강·찬융란)와 복귀 후 28개·2017년 9개, 리우 은메달을 명예의 전당·WTA 은퇴 기사로 확인했습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "growthStory 표 1998·1999·2000~2002행, signatureMatch sourceUrl",
+     "reason": "호주오픈 결승 점수(1998 마르티네스 6-3 6-3, 1999 모레스모 6-2 6-3)와 2000~2002 결승 상대의 근거인 WTA 호주오픈 회고 기사(wtatennis.com/news/1979708)가 이번 리뷰에서 열리지 않아(client_error 2회) 직접 재확인하지 못했습니다. 1차 리뷰(2026-12-16)는 일치로 확인했고, 결승 연도 자체는 2017년 WTA 기록 기사로 확인됩니다.",
+     "fix": "호주오픈 공식 사이트(ausopen.com)의 역대 결승 기록 등 두 번째 공식 출처를 함께 링크하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "signatureMatch date",
+     "reason": "날짜가 '1997년 호주오픈'으로만 적혀 있어 1차 리뷰 권고가 반영되지 않았습니다.",
+     "fix": "공식 자료로 결승 날짜(1997년 1월 25일)를 확인해 적으세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "playStyle",
+     "reason": "경기 방식 설명이 공식 소개 글의 표현에만 기대고, 결승 기사에 남은 숫자 기록(에이스·범실·위너 등)이 없습니다.",
+     "fix": "공식 결승 기사의 통계 하나를 추가하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "fanAppeal 둘째 단락",
+     "reason": "'세 종목에 걸친 메이저 결승 12곳을 모두 밟았다'는 표현이 '4대 메이저 × 3종목 모두 결승 진출'이라는 뜻을 바로 전달하지 못합니다.",
+     "fix": "'단식·복식·혼합복식 세 종목 모두 4대 메이저 결승에 올랐다(12개 결승)'로 풀어 쓰세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-legends-profile",
+     "url": "https://www.wtatennis.com/legends/80301/martina-hingis",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "Retired(및 Inactive) 표시, 1980-09-30 코시체, 1.70m, 오른손, 1997-03-31 1위, 단식 1위 209주, 복식 1위 89주, 동시 1위 27주(비연속), 43개 단식·64개 복식, 메이저 25회, 롤랑가로스 단식 무관"
+     ]
+    },
+    {
+     "id": "wta-numbers-2017",
+     "url": "https://www.wtatennis.com/news/1415515/behind-the-numbers-martina-hingis-spectacular-career",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "2017-10-26, 동시 1위 29주·나브라틸로바 103주, 16세 최연소 1위, 연말 1위 1997·1999·2000, 1996 수코바와 윔블던 복식 최연소 메이저, 혼합 7회, 단식 결승 7회 목록, 2016 RG 혼합 결승으로 12개 결승 완성"
+     ]
+    },
+    {
+     "id": "wta-retire-2017",
+     "url": "https://www.wtatennis.com/news/1415440/its-official-martina-hingis-retires-from-professional-tennis",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "2017-10-29, WTA 파이널스 싱가포르 복식 4강(찬융란), 2017년 9개, 복귀 후 28개, 공동 1위, 복식 1위 '70주(진행 중)'"
+     ]
+    },
+    {
+     "id": "wta-legend-bio",
+     "url": "https://www.wtatennis.com/news/4487568/legend-bio-martina-hingis",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "2026-04-14 게시, 나브라틸로바 이름, 어머니 멜라니 몰리토르 코치, 16세 3개월 26일 20세기 최연소 메이저 챔피언, 1997년 12개·.938, court craft·timing·touch"
+     ]
+    },
+    {
+     "id": "ithf",
+     "url": "https://www.tennisfame.com/hall-of-famers/inductees/Martina-Hingis",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "25회 메이저, 2013 헌액, 2003년 2월 발목·엉덩이 부상 은퇴, 2005 복귀, 2007 은퇴, 리우 복식 은메달(바친스키), 이른 타이밍·베이스라인 안쪽, 'forehand or two-handed', 전술·전략, 손과 눈의 협응"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/serena-williams",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 94,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "1차 리뷰가 지적한 에이스 차이 계산을 '89개 기록을 넘어섰다(차이는 13개)'로 바로잡아, 원문(Tennis Australia)의 '14개' 계산 오류를 옮기지 않으면서 원문 수치(17·102·89)는 그대로 지켰습니다.",
+    "recentForm 끝에 2026년 12월 16일 확인 시점 WTA 프로필의 'Inactive'(비활동) 표시를 밝히고, 상태 칸을 은퇴로 적지 않은 근거(2026년 6~9월 공식 출전 기록)를 함께 적었습니다. WTA 프로필을 다시 열어 'Inactive' 표시와 복식 랭킹 513위, 2026년 1승 3패를 확인했습니다.",
+    "생년월일·출생지·키·오른손, 메이저 23회 연도 목록, 319주·186주(그라프 타이), 35세 230일 최고령 1위, 73개·858승 156패, 올림픽 금 4개가 WTA 프로필·레전드 소개 글과 모두 일치합니다.",
+    "2026년 복귀 경기(퀸스 7-6(2), 6-2 승, 윔블던 단식 3-6, 7-6(6), 3-6 패, 신시내티·US오픈 복식 1회전 패)와 2022년 US오픈 고별전(5-7, 7-6(4), 1-6, 3시간 5분)을 LTA·WTA·호주오픈·올림픽 공식 기사로 날짜까지 직접 확인했습니다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "상태 박스('현역 선수')",
+     "reason": "WTA 공식 프로필이 'Inactive'로 표시하는데 상태 칸은 '현역 선수'로 나옵니다. 본문 recentForm에서 차이를 밝혔고 2026년 공식 출전 기록이 있어 비토는 아니지만, 상태 칸만 보는 독자에게는 공식 표기와 다르게 읽힙니다.",
+     "fix": "careerStatus를 '현역 (2026년 복식 복귀, WTA 프로필 Inactive 표시)'처럼 공식 표기를 함께 담은 문구로 지정하는 것을 검토하세요."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "recentForm > 베를린(6월)",
+     "reason": "베를린 출전 결과를 공식 자료로 확인하지 못했다고만 적었고, 출전 여부 자체도 결과 페이지로 확인되지 않았습니다(이번 리뷰에서도 미확인).",
+     "fix": "WTA 베를린 결과 기사로 출전·결과를 확인해 적거나, '출전 예정 보도만 확인'이라고 명확히 하세요."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "recentForm 첫 단락",
+     "reason": "WTA 프로필에 나온 2026년 성적(1승 3패)을 한 줄 요약으로 주지 않아 독자가 대회별 결과를 직접 합쳐야 합니다.",
+     "fix": "recentForm 첫머리에 'WTA 프로필 기준 2026년 1승 3패, 출전 대회 4개' 같은 요약 한 줄을 넣으세요."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "playStyle",
+     "reason": "경기 방식 설명이 2012 윔블던 에이스와 2026년 한 포인트, 2013년 시즌 기록에 치우쳐 리턴·베이스라인 플레이 등 다른 특징 근거가 없습니다.",
+     "fix": "공식 결승 기사에 남은 리턴·랠리 관련 통계를 한두 문장 추가하세요."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "fanAppeal 결승 상대 목록",
+     "reason": "'가르비녜 무구루사(2015 윔블던 우승·2016 롤랑가로스 준우승)'가 무구루사의 성적처럼 읽힙니다(실제로는 세레나 기준). 1차 리뷰 지적이 수정되지 않았습니다.",
+     "fix": "'(세레나가 2015 윔블던 결승에서 승리, 2016 롤랑가로스 결승에서 패)'처럼 주어를 밝히세요."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "FAQ '세레나 윌리엄스는 은퇴했나요?'",
+     "reason": "본문에는 Inactive 표시를 적었지만 '은퇴했나요?' FAQ 답에는 빠져 있어, FAQ만 읽는 독자에게 답이 불완전합니다.",
+     "fix": "FAQ 답 끝에 '2026년 12월 16일 확인 시점 WTA 프로필에는 Inactive(비활동) 표시가 있다'는 문장을 더하세요."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-profile",
+     "url": "https://www.wtatennis.com/players/230234/serena-williams/",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "상태 Inactive, 1981-09-26 새기노, 1.75m, 오른손, 메이저 23회 연도별 목록, 73개·858-156, 319주·186주, 최고령 1위, 올림픽 금 4개, 복식 랭킹 513위, 2026년 1승 3패"
+     ]
+    },
+    {
+     "id": "wta-legend",
+     "url": "https://www.wtatennis.com/news/4487583/legend-bio-serena-williams",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "2026-04-14 게시, 2002년 20세 첫 1위, 2013년 78승 4패·11개, 결승 승률 74.5%, 비너스와 메이저 복식 14회, 올림픽 복식 금 3, 커리어 골든 슬램, 오픈 시대 여자 최다"
+     ]
+    },
+    {
+     "id": "ta-2012",
+     "url": "https://tennis.com.au/news/2012/07/08/serena-wins-fifth-wimbledon-title",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "2012 윔블던 결승 6-1 5-7 6-2, 에이스 17개·대회 102개, 2010년 89개(원문은 '14개 많다'로 오기, 페이지는 13개로 정정)"
+     ]
+    },
+    {
+     "id": "usta-2017",
+     "url": "https://www.usta.com/en/home/pro/pro-media---news/serena-tops-venus-for-record-23rd-major-title.html",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "2017-01-28, 6-4 6-4, 1시간 22분, 무실세트, 35세 최고령 메이저 우승, 1위 복귀"
+     ]
+    },
+    {
+     "id": "itf-2022",
+     "url": "https://www.world.tennis/en/news-and-media/articles/serena-i-m-here-to-tell-you-that-i-m-evolving-away-from-tennis/",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "2022-08-09, '은퇴라는 말을 좋아한 적 없다', evolving away from tennis, 세레나 벤처스, 2017 호주오픈 당시 임신 두 달"
+     ]
+    },
+    {
+     "id": "olympics-2022",
+     "url": "https://olympics.com/en/news/serena-williams-2022-us-open-tennis-goodbye",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "2022-09-02 아서 애시, 톰리아노비치 7-5 6-7(4) 6-1 승, 3시간 5분, fun ride"
+     ]
+    },
+    {
+     "id": "wta-2022-tomljanovic",
+     "url": "https://www.wtatennis.com/news/2776442/inspired-by-serena-tomljanovic-aims-to-dream-bigger",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "세레나의 US오픈 최장 경기(3시간 5분)"
+     ]
+    },
+    {
+     "id": "ao-comeback",
+     "url": "https://ausopen.com/articles/news/serena-williams-confirms-comeback-tennis",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "2026-06-02 게시, 6월 1일 소셜미디어로 복귀 확인, 퀸스 복식이 2022년 9월 이후 첫 공식 경기, 2025년 12월 ITIA 도핑 검사 풀 재등록 보도·2026년 2월 공식 복귀"
+     ]
+    },
+    {
+     "id": "lta-queens",
+     "url": "https://www.lta.org.uk/fan-zone/hsbc-championships/news/hsbc-championships-2026-serena-williams-secures-comeback-victory-with-victoria-mboko-in-womens-doubles",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "2026-06-09, 음보코와 라우틀리프·멜리차르마르티네스에 7-6(2) 6-2 승"
+     ]
+    },
+    {
+     "id": "wta-berlin",
+     "url": "https://www.wtatennis.com/news/4517543/serena-williams-to-play-with-karolina-muchova-in-berlin-could-meet-jessica-pegula-and-coco-gauff-in-semis",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "2026-06-13, 연속 에이스 뒤 113마일 서브로 경기 종료, 음보코 무릎 부상 기권, 베를린 무호바와 복식 출전 예정"
+     ]
+    },
+    {
+     "id": "wta-wimbledon",
+     "url": "https://www.wtatennis.com/news/4530683",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "2026-07-04, 조인트 6-3 6-7(6) 6-3 승, 약 4년 만의 단식, 1세트 후반 무릎, 비너스와 복식 기권"
+     ]
+    },
+    {
+     "id": "wta-uso-preview",
+     "url": "https://www.wtatennis.com/news/4570897/serena-venus-to-face-chan-joint-in-us-open-doubles-first-round",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "2026-09-02, 신시내티 1회전 코스튜크·스턴스에 6-2 1-6 [10-8] 패"
+     ]
+    },
+    {
+     "id": "wta-uso",
+     "url": "https://www.wtatennis.com/news/4572343/hao-ching-chan-maya-joint-spoil-venus-and-serena-williams-us-open-doubles-return-in-classic",
+     "official": true,
+     "checkedAt": "2026-12-17T20:50:00+09:00",
+     "claims": [
+      "2026-09-05, 잔하오칭·조인트 6-3 6-7(6) 7-6[7] 승(세 세트)"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  }
+ ]
+}

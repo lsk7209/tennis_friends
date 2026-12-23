@@ -1,0 +1,696 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-16T22:16:00+09:00",
+ "reviewStage": "risky_batch15_integrated_source",
+ "scope": "/players/rafael-nadal, /players/lleyton-hewitt, /players/stan-wawrinka, /players/jiri-vesely, /players/maria-sharapova (effective objects: new-30.ts for nadal/hewitt/wawrinka, female.ts for vesely/sharapova; player-search-seo.ts entries; dynamic route src/app/players/[slug]/page.tsx, no static folders)",
+ "sourceAccess": "WebFetch로 직접 다시 읽음: ATP 나달 은퇴 보도자료 PDF, 2017 ATP 미디어 가이드 L~Q(나달)·R~Z(바브린카·베셀리) PDF, rolandgarros.com 나달 기록·명판·알카라스·바브린카 헌정 기사와 베셀리 프로필, ausopen.com 2022 결승 기사·남자 단식 역대 기록·2016 휴이트 회고·2018 복식 기사, atptour.com 2024 데이비스컵 기사·바브린카 2025/2026 기사·바브린카/베셀리/휴이트 bio, tennisfame.com 휴이트 소개·2025 헌액자, world.tennis 휴이트 헌액 기사, tennis.com.au 휴이트 프로필·2026년 2월/9월 데이비스컵 자료, 두바이 대회 공식 기사, ATP 2022 두바이 결승 기사, 이탈리아테니스연맹 2026 트렌토 M25 대진표 PDF, wtatennis.com 샤라포바 프로필·기록·은퇴·헌액·레전드·2017년 8월·슈투트가르트·2004 윔블던 기사. 베셀리 은퇴 여부는 웹 검색(tennis365 2026 은퇴 선수 기사 포함)으로 추가 확인했으나 은퇴 발표 없음. 열지 못하거나 확인하지 못한 것: 2016 호주오픈 페레르 순위 근거, 윔블던·US오픈 결승 연도/점수(페이지가 비워 둔 항목), 베셀리 2026년 2월 이후 출전 기록.",
+ "items": [
+  {
+   "route": "/players/rafael-nadal",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 25,
+    "sources": 15,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 9,
+    "intent": 10,
+    "accessibility": 5
+   },
+   "total": 97,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "22회 그랜드슬램, 92회 우승, 1,080승, 마스터스 1000 36회, 1위 209주와 첫 1위 날짜, 연말 1위 연도, 912주 연속 톱10 등 핵심 숫자가 ATP 은퇴 보도자료와 모두 일치한다.",
+    "롤랑가로스 112승 4패, 112승 중 90승 무실세트, 14번 결승 전승, 네 번의 패배 상대와 연도가 롤랑가로스 공식 기사와 일치한다.",
+    "마지막 경기(2024년 11월 19일 반 더 잔츠슐프에게 4-6 4-6, 데이비스컵 29연승 종료, 스페인 1-2 탈락)가 ATP 기사와 정확히 맞고, careerStatus 표시도 이와 일치한다.",
+    "2022 호주오픈 결승 점수·5시간 28분·두 세트 열세 역전 첫 사례가 호주오픈 공식 기사와 맞고, 표에 caption·scope·aria-label이 있어 접근성이 좋다."
+   ],
+   "deductions": [
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "whyNotable 그랜드슬램 표(윔블던·US오픈 행)",
+     "reason": "윔블던 2회·US오픈 4회의 우승 연도를 '확인하지 않음'으로 비워 두어 독자가 가장 기본적으로 찾는 정보가 빠졌다.",
+     "fix": "wimbledon.com·usopen.org 역대 우승자 페이지를 직접 확인해 윔블던(2008, 2010)과 US오픈(2010, 2013, 2017, 2019) 연도를 출처와 함께 채운다."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "growthStory 연도별 표",
+     "reason": "2008 윔블던 결승, 2010 시즌(3개 메이저 연속 우승) 등 하드·잔디 코트 대표 기록이 표에서 빠져 클레이 외 경력의 깊이가 얕다.",
+     "fix": "공식 대회 사이트로 확인한 2008 윔블던·2010 US오픈 우승 행을 추가한다."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "whyNotable·playStyle·growthStory 곳곳",
+     "reason": "'이 페이지는 ~을 다루지 않습니다', '이번 확인 범위' 같은 메타 문장이 반복돼 읽는 흐름을 끊는다.",
+     "fix": "면책 문장은 페이지 하단 한 곳에 모으고 본문에서는 삭제한다."
+    }
+   ],
+   "sources": [
+    {
+     "id": "atp-pr-2024",
+     "url": "https://www.atptour.com/-/media/sites/atp-tour/press/press-releases/rafael-nadal-announces-end-of-storied-career.pdf",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "22회 메이저(호주 2·RG 14·윔블던 2·US 4)",
+      "92회 우승·1,080승·마스터스 36회·19시즌 연속 우승",
+      "1위 209주, 2008-08-18 첫 1위(22세), 연말 1위 5회, 56주 연속(2010-06-07~2011-07-03)",
+      "912주 연속 톱10, 클레이 63회, 올림픽 금 2개, 커리어 그랜드슬램 2회",
+      "에드베리상 2010·2018~21, 로레우스 2011·2021, 선수자문위 2010~12·2019~22, 2024-10-10 발표"
+     ]
+    },
+    {
+     "id": "rg-numbers",
+     "url": "https://www.rolandgarros.com/en-us/article/rafael-nadal-numbers-figures-14-roland-garros-records-clay-victories",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "112승 4패, 90승 무실세트, 결승 14전 전승",
+      "패배: 쇠데를링 2009, 조코비치 2015·2021, 즈베레프 2024",
+      "우승 연도 14개, 2005 푸에르타(19세), 2022 루드(36세), 기사 2024-11-20"
+     ]
+    },
+    {
+     "id": "ao-2022-final",
+     "url": "https://ausopen.com/articles/match-report/alone-top-nadal-wins-record-21st-major-singles-title",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2-6 6-7(5) 6-4 6-4 7-5, 5시간 28분, 메이저 결승 두 세트 열세 첫 역전, 5세트 2-2 포핸드 브레이크, 6개월 공백"
+     ]
+    },
+    {
+     "id": "ao-honour-roll",
+     "url": "https://ausopen.com/history/honour-roll/mens-singles",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2009 결승 7-5 3-6 7-6(3) 3-6 6-2",
+      "2017 결승 페더러 6-4 3-6 6-1 3-6 6-3"
+     ]
+    },
+    {
+     "id": "atp-dc-2024",
+     "url": "https://www.atptour.com/en/news/nadal-vdz-davis-cup-2024-tuesday",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2024-11-19 반 더 잔츠슐프 6-4 6-4, 데이비스컵 29연승 종료, 복식 패배, 네덜란드 2-1"
+     ]
+    },
+    {
+     "id": "atp-media-guide-2017-lq",
+     "url": "https://www.atptour.com/-/media/files/media-guide/2017/2017-atp-media-guide-player-bios-l-to-q.pdf",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "1986-06-03 마나코르, 1.85m, 왼손·양손 백핸드, 글씨는 오른손",
+      "9~10세 삼촌 권유로 원핸드 포핸드",
+      "데이비스컵 2004 미국 3-2, 2009 체코 5-0, 2011 아르헨티나 3-1, 2008 결승 불출전",
+      "베이징 결승 F. 곤살레스, 리우 단식 4위"
+     ]
+    },
+    {
+     "id": "rg-plaque",
+     "url": "https://www.rolandgarros.com/en-us/article/rafael-nadal-plaque-philippe-chatrier-tribute-legend-one-year-anniversary",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2025-05-25 흰 대리석 명판(발자국·14), 네트 기둥 옆, 페더러·조코비치·머리 참석"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/lleyton-hewitt",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 23,
+    "sources": 14,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 9,
+    "intent": 10,
+    "accessibility": 5
+   },
+   "total": 94,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "2001 US오픈(샘프러스 7-6(4) 6-1 6-1)·2002 윔블던, 연말 1위 2회, 1위 80주, 30회 우승, 616승 262패, 데이비스컵 1999·2003이 명예의 전당 소개문과 모두 일치한다.",
+    "은퇴 시점을 '2016년 1월 단식 은퇴'로 쓰고 2018 호주오픈 복식 8강(카발·파라 6-4 7-5)을 별도로 밝혀, 공식 기록과 어긋나지 않게 처리했다.",
+    "최연소 1위 기록(20세 8개월 26일)과 알카라스의 경신을 롤랑가로스 공식 기사로, 2026년 데이비스컵 주장 역할을 테니스 오스트레일리아 2026년 2월·9월 자료로 확인했다.",
+    "1997년 15세 최연소 예선 통과, 2016년 7번째 데이비스컵 주장, 2022년 7월 헌액 연기 등 세부 사실도 공식 출처와 맞는다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "growthStory 2016년 행('다비드 페레르(당시 세계 8위)')",
+     "reason": "페레르의 당시 순위 '세계 8위'는 근거로 든 명예의 전당·호주오픈·ITF 자료 어디에도 없어 확인되지 않은 순위 주장이다.",
+     "fix": "호주오픈 2016 공식 대진표에서 시드·순위를 확인해 '8번 시드' 등으로 고치거나, 확인하지 못하면 괄호를 삭제한다."
+    },
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "playStyle 첫 문단(ITF 헌액 기사 인용)",
+     "reason": "ITF 기사의 표현은 'never-say-never attitude'인데 '결코 포기하지 않는 태도'로 옮겨 원문과 의미가 다르게 인용됐다.",
+     "fix": "'불가능은 없다는 태도(never-say-never)' 등 원문에 맞게 고치고 영어 원문을 괄호로 병기한다."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "whyNotable·fanAppeal(테니스 오스트레일리아 선수 프로필 인용)",
+     "reason": "인용한 테니스 오스트레일리아 프로필은 여전히 '언젠가 데이비스컵 주장을 맡고 싶다'고 적힌 오래된 문서이고 2001 마스터스컵 개최지도 표기가 엇갈려, 현재 역할 근거로 쓰기에 신뢰도가 낮다.",
+     "fix": "프로필 인용은 출생·키·러버 최다승에만 한정하고, 주장 관련 서술은 ITF 기사와 2026년 테니스 오스트레일리아 기사로만 뒷받침한다고 명시한다."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "whyNotable 그랜드슬램 결승 표",
+     "reason": "2002 윔블던 결승 점수와 2004 US오픈 결승 상대를 비워 두어 표가 불완전하다.",
+     "fix": "wimbledon.com·usopen.org 공식 기록을 확인해 2002 윔블던 결승 점수와 2004 US오픈 결승 상대(로저 페더러)·점수를 채운다."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "growthStory 2003~2016년 구간",
+     "reason": "2005 호주오픈 이후 10년 가까운 구간이 부상 한 줄로만 처리돼 경력 후반부 설명이 얕다.",
+     "fix": "공식 자료로 확인 가능한 2005년 이후 주요 성적(예: 마지막 투어 타이틀)을 한두 행 추가한다."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "본문 곳곳의 면책 문장",
+     "reason": "'이 페이지는 ~을 다루지 않습니다'류 메타 문장이 반복된다.",
+     "fix": "면책 문장을 하단 한 곳으로 모은다."
+    }
+   ],
+   "sources": [
+    {
+     "id": "ithf-hewitt",
+     "url": "https://www.tennisfame.com/hall-of-famers/inductees/lleyton-hewitt",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2001 US오픈 샘프러스 7-6(4) 6-1 6-1, 2002 윔블던 날반디안, 2004 US오픈·2005 호주오픈 준우승",
+      "2000 US오픈 복식(미르니)",
+      "연말 1위 2001·2002, 1973년 이후 첫 호주 선수, 20세 8개월 최연소 연말 1위",
+      "1위 80주, 30회 우승, 616-262",
+      "데이비스컵 1999 프랑스·2003 스페인, 2003 4강 페더러 두 세트 열세 역전, 2005년 이후 무릎·허리·고관절·발가락 부상, 2021 헌액자"
+     ]
+    },
+    {
+     "id": "ta-profile",
+     "url": "https://www.tennis.com.au/player-profiles/lleyton-hewitt",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "1981-02-24 애들레이드, 180cm, 오른손",
+      "호주 데이비스컵 최다 러버 승리",
+      "1999 결승 프랑스 3-2",
+      "2024 파리 올림픽 스토서와 공동 주장"
+     ]
+    },
+    {
+     "id": "atp-bio-hewitt",
+     "url": "https://www.atptour.com/en/players/lleyton-hewitt/h432/bio",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "1998년 16세 프로 전향"
+     ]
+    },
+    {
+     "id": "itf-hof-2022",
+     "url": "https://www.world.tennis/en/news-and-media/articles/hewitt-cements-legacy-with-international-tennis-hall-of-fame-induction/",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2022-07-16 기사, fiery competitor, 2016년 7번째 데이비스컵 주장, 이동 제한으로 2022년 헌액"
+     ]
+    },
+    {
+     "id": "ao-2016-farewell",
+     "url": "https://ausopen.com/history/memorable-moments/2016-lleyton-says-farewell",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2016 2회전 페레르에게 패, 1997년 15세 최연소 예선 통과, 키리오스 인용"
+     ]
+    },
+    {
+     "id": "ao-2018-doubles",
+     "url": "https://ausopen.com/articles/news/mens-doubles-wrap-aussie-mates-wave-goodbye",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2018 호주오픈 복식 8강, 카발·파라 6-4 7-5"
+     ]
+    },
+    {
+     "id": "ao-honour-roll",
+     "url": "https://ausopen.com/history/honour-roll/mens-singles",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2005 결승 사핀 1-6 6-3 6-4 6-4"
+     ]
+    },
+    {
+     "id": "rg-alcaraz-2022",
+     "url": "https://www.rolandgarros.com/en-us/article/carlos-alcaraz-us-open-2022-world-number-one-career-statistics",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "휴이트 최연소 1위 기록 20세 8개월 26일, 2022-09-19 기사"
+     ]
+    },
+    {
+     "id": "ta-2026-ecuador",
+     "url": "https://www.tennis.com.au/fan-zone/news/2026/02/07/australia-prepares-for-davis-cup-challenge-in-ecuador",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2026-02-07 주장 휴이트"
+     ]
+    },
+    {
+     "id": "ta-2026-poland",
+     "url": "https://www.tennis.com.au/fan-zone/team-australia/davis-cup/brisbane-2026-world-group-i--australia-v-poland",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2026년 9월 19~20일 브리즈번, 주장 휴이트"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/stan-wawrinka",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 25,
+    "sources": 15,
+    "usefulness": 19,
+    "depth": 14,
+    "language": 9,
+    "intent": 10,
+    "accessibility": 5
+   },
+   "total": 97,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "2026년 은퇴 과정(2025-12-19 '2026년이 마지막 해' 발표, 2026-10-27 바젤에서 8번 시드 레헤츠카에게 5-7 6-7(2) 패)이 ATP 기사 두 건과 롤랑가로스 헌정 기사로 정확히 확인되고 careerStatus와 일치한다.",
+    "16회 우승·590승·몬테카를로 2014, 세 결승 모두 당시 1위 격파, ATP 파이널스 4회(처음 3회 4강), 2026 호주오픈 40세 3회전(1978 로즈웰 이후 최고령)이 ATP 기사와 맞는다.",
+    "생년월일·1.83m·원핸드, 2014-01-27 커리어 최고 3위, 2003 그슈타트 데뷔, 베이징 복식 결승 상대, 2014 데이비스컵 3-1이 2017 ATP 미디어 가이드와 일치한다.",
+    "원핸드 백핸드 평가를 롤랑가로스 기사 필자의 표현으로 명시하고 우열 판단을 피해 서술이 공정하다."
+   ],
+   "deductions": [
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "whyNotable 그랜드슬램 결승 표(2015 롤랑가로스·2016 US오픈·2017 롤랑가로스 행)",
+     "reason": "세 결승의 점수를 '확인 범위 밖'으로 비워 두어 표의 실용성이 떨어진다.",
+     "fix": "rolandgarros.com·usopen.org 공식 기록에서 2015 RG(4-6 6-4 6-3 6-4)·2016 US오픈(6-7 6-4 7-5 6-3)·2017 RG 결승 점수를 확인해 채운다."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "signatureMatch",
+     "reason": "대표 경기 날짜가 '2014년 1월'로만 적혀 있고 경기 맥락(나달의 경기 중 부상 등)이 빠져 설명이 얕다.",
+     "fix": "호주오픈 공식 기록으로 날짜(2014년 1월 26일)를 확인해 적고, 공식 기사로 확인되는 경기 맥락을 한두 문장 보탠다."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "본문 곳곳의 면책 문장",
+     "reason": "'이 페이지는 ~을 판단하지 않습니다'류 메타 문장이 반복돼 흐름을 끊는다.",
+     "fix": "면책 문장을 하단 한 곳으로 모은다."
+    }
+   ],
+   "sources": [
+    {
+     "id": "atp-retire-2026",
+     "url": "https://www.atptour.com/en/news/wawrinka-retirement-basel-2026",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2026-10-27 바젤 레헤츠카(8번 시드)에게 패",
+      "16회 우승(메이저 3·몬테카를로 2014), 590승",
+      "세 메이저 결승 모두 당시 1위 격파",
+      "ATP 파이널스 4회(2013~16), 처음 3회 4강",
+      "2026 호주오픈 40세 3회전, 1978 로즈웰 이후 최고령",
+      "2008 올림픽 복식 금, 2014 데이비스컵"
+     ]
+    },
+    {
+     "id": "rg-tribute-2026",
+     "url": "https://www.rolandgarros.com/en-us/article/tribute-stan-wawrinka-career-grand-slam-titles-perseverance-hard-work",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2026-10-29 기사, 레헤츠카 7-5 7-6(2)",
+      "170주 톱5(2014-01~2017-08)",
+      "백핸드 '아름다운 만큼 파괴적', 100% 인용",
+      "2017 RG 결승이 네 번째 메이저 결승",
+      "12월 19일 제네바 고별 시범 경기"
+     ]
+    },
+    {
+     "id": "atp-announce-2025",
+     "url": "https://www.atptour.com/en/news/wawrinka-2026-retirement-announcement",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2025-12-19 '2026 will be my last year on tour'",
+      "유나이티드컵 퍼스로 시즌 시작",
+      "첫 우승 우마그 2006, 마지막 제네바 2017, 머리 상대 10승"
+     ]
+    },
+    {
+     "id": "atp-media-guide-2017-rz",
+     "url": "https://www.atptour.com/-/media/files/media-guide/2017/2017-atp-media-guide-player-bios-r-to-z.pdf",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "1985-03-28 로잔, 1.83m, 오른손·원핸드",
+      "2014-01-27 최고 3위",
+      "8세 시작, 2003 그슈타트 와일드카드 데뷔",
+      "2008 복식 결승 아스펠린·요한손, 2014 데이비스컵 프랑스 3-1"
+     ]
+    },
+    {
+     "id": "atp-bio-wawrinka",
+     "url": "https://www.atptour.com/en/players/stan-wawrinka/w367/bio",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "별명 Stan the Man·Stanimal",
+      "2013 올해의 스위스인, 2015 스위스 올해의 남자 선수, 선수위원회 2014~16",
+      "부모의 유기농 농장, 로잔 아이스하키 팬, 2012 기수",
+      "2017 왼무릎 수술로 US오픈 불참, 2021 왼발 수술"
+     ]
+    },
+    {
+     "id": "ao-honour-roll",
+     "url": "https://ausopen.com/history/honour-roll/mens-singles",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2014 결승 나달 6-3 6-2 3-6 6-3"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/jiri-vesely",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 24,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 14,
+    "language": 9,
+    "intent": 9,
+    "accessibility": 5
+   },
+   "total": 93,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "생년월일·프르지브람·1.98m·왼손 양손 백핸드, 2015-04-27 최고 35위, 2015 오클랜드 예선 통과 우승, 부쿠레슈티 준우승, 2016 몬테카를로 조코비치 승리가 2017 ATP 미디어 가이드와 일치한다.",
+    "2022 두바이 8강 조코비치전(6-4 7-6, 메드베데프의 1위 등극)과 결승 루블레프 6-3 6-4, 조코비치 인용문이 대회 공식 사이트와 ATP 기사로 정확히 확인된다.",
+    "'현역 선수' 표시를 이탈리아테니스연맹 공식 대진표(2026년 2월 트렌토 M25, 예선 통과로 출전, 포텐차에게 패)로 뒷받침하고, 12월 시점 활동은 확인하지 못했다고 본문에 정직하게 밝혔다. 웹 검색으로도 은퇴 발표는 찾지 못했다.",
+    "2022년 햄스트링 부상과 2023년 4월 복귀를 ATP 소개 갱신일과 함께 적고 진단·치료는 다루지 않았다."
+   ],
+   "deductions": [
+    {
+     "dimension": "facts",
+     "points": 1,
+     "location": "프로필 박스 상태('현역 선수')",
+     "reason": "상태 박스는 단정적으로 '현역 선수'라고 보여 주지만 확인된 마지막 출전은 2026년 2월로 10개월 전이며 본문도 12월 활동 여부를 확인하지 못했다고 적어, 박스와 본문의 확신 수준이 다르다.",
+     "fix": "가능하면 itftennis.com 선수 페이지 등에서 2026년 후반 출전 기록을 확인해 recentForm에 추가하고, 확인되지 않으면 careerStatus를 '현역(2026년 2월 ITF 대회 출전 확인)'처럼 근거 시점을 담아 설정한다."
+    },
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "whyNotable·faq('조코비치에게 진 적이 없다')",
+     "reason": "조코비치 상대 무패·사핀과 둘뿐이라는 주장은 2023년 8월 이후 갱신되지 않은 ATP 소개에만 기대며, 그 소개 자체도 근거를 밝히지 않는다.",
+     "fix": "ATP 상대 전적(H2H) 페이지 등 별도 공식 기록으로 교차 확인하거나, 'ATP 소개(2023년 8월 기준)에 따르면'으로 시점을 본문에도 명시한다."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 2,
+     "location": "recentForm",
+     "reason": "독자 질문('지금도 뛰고 있나')에 대해 2026년 2월 이후 정보가 없고, 대진표에 있던 랭킹 표기 등 현재 위치를 가늠할 단서도 제시하지 않아 답이 부분적이다.",
+     "fix": "2026년 후반 공식 대진표·ITF 기록을 추가로 찾아 넣거나, 2026년 2월 대진표의 랭킹 표기(1210)를 '대진표 표기 기준'으로 조건을 달아 제시한다."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "growthStory 2023~2026년 구간",
+     "reason": "2023년 복귀 이후 2026년 2월까지 약 3년이 비어 있어 최근 경력 설명이 얕다.",
+     "fix": "2023~2025년 공식 대회 기록(챌린저·ITF 대진표 등)에서 확인 가능한 출전을 한두 행 추가한다."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "본문 곳곳의 면책 문장",
+     "reason": "'이 페이지는 ~을 단정하지 않습니다'류 메타 문장이 반복된다.",
+     "fix": "면책 문장을 하단 한 곳으로 모은다."
+    },
+    {
+     "dimension": "intent",
+     "points": 1,
+     "location": "faq 첫 문항·recentForm",
+     "reason": "검색 의도의 핵심인 현재 활동 여부에 대해 '찾지 못했다'로 끝나 의도 충족이 완전하지 않다.",
+     "fix": "위 usefulness 수정과 함께 최신 출전 근거를 보강한다."
+    }
+   ],
+   "sources": [
+    {
+     "id": "atp-media-guide-2017-rz",
+     "url": "https://www.atptour.com/-/media/files/media-guide/2017/2017-atp-media-guide-player-bios-r-to-z.pdf",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "1993-07-10 프르지브람(Pribran 표기), 1.98m, 왼손·양손 백핸드",
+      "2015-04-27 최고 35위, 부쿠레슈티 결승 가르시아로페스에게 패",
+      "2011 주니어 연말 1위, 2013 데이비스컵 스위스전 데뷔",
+      "2016 몬테카를로 조코비치 격파(첫 톱10 승리), 3회전 몽피스 패",
+      "2015 오클랜드 예선 통과 우승"
+     ]
+    },
+    {
+     "id": "atp-bio-vesely",
+     "url": "https://www.atptour.com/en/players/jiri-vesely/v708/bio",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "최고 35위(2015), 2013년 19세 톱100, 2013 올해의 신인",
+      "푸네 2020 이바시카·베란키스전 매치포인트 세이브",
+      "조코비치 2승 무패·사핀과 둘뿐(출처 미표기)",
+      "윔블던 4회전 2016(베르디흐 5세트)·2018",
+      "2세 독일 이주, 볼프스부르크·괴팅겐 10년, 4세 벽치기, 3개 언어, 우상, 서브, 슬라비아 프라하",
+      "2022 햄스트링(마라케시·뉴포트), 2023-04 오스트라바 챌린저 8강 복귀, 2023-08-21 갱신, 은퇴 언급 없음"
+     ]
+    },
+    {
+     "id": "rg-profile-vesely",
+     "url": "https://www.rolandgarros.com/en-us/players/21741-j.vesely",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "단식 2·복식 2회 우승, 최고 35위, RG 최고 2017 3회전, 11회 출전"
+     ]
+    },
+    {
+     "id": "dubai-2022-qf",
+     "url": "https://dubaidutyfreetennischampionships.com/jiri-vesely-stuns-novak-djokovic-at-dubai-duty-free-tennis-championships",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2022-02-24 예선 통과자 베셀리 6-4 7-6 조코비치, 메드베데프 1위 등극, 조코비치·베셀리 인용"
+     ]
+    },
+    {
+     "id": "atp-dubai-final-2022",
+     "url": "https://www.atptour.com/en/news/rublev-vesely-dubai-2022-final-saturday",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2022-02-26 루블레프 6-3 6-4, 칠리치·바우티스타 아굿·조코비치·샤포발로프 격파, 투어 2회 우승자"
+     ]
+    },
+    {
+     "id": "fit-trento-m25-2026",
+     "url": "https://www.supertennis.tv/media/FIT/Federtennis/News/Allegati_Pdf/ITF_Italiani/20260219_MDS.pdf",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2026년 2월 16일 주 트렌토 M25 본선 Q VESELY Jiri(CZE), 1회전 포텐차에게 3-6 6-4 6-4 패"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  },
+  {
+   "route": "/players/maria-sharapova",
+   "contentHash": "PENDING_HASH",
+   "scores": {
+    "facts": 25,
+    "sources": 14,
+    "usefulness": 18,
+    "depth": 14,
+    "language": 9,
+    "intent": 10,
+    "accessibility": 5
+   },
+   "total": 95,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "1987-04-19 냐간·1.88m·오른손, 645승 171패·36회 우승·상금 38,777,962달러, 은퇴 상태가 WTA 공식 프로필과 일치한다.",
+    "2004 윔블던(6-1 6-4)·2006 US오픈(6-4 6-4)·2008 호주오픈(7-5 6-3, 91분) 점수, 1994년 700달러 이주, 2003 올해의 신인, 2008 어깨 수술과 약 10개월 공백이 WTA 명예의 전당 헌액 기사와 맞는다.",
+    "1위 기간이 WTA 자료끼리 21주(2020 기록 기사)와 18주(현행 프로필·2026 레전드 소개)로 엇갈리는 점을 실제로 확인되는 대로 밝혔고, 커리어 그랜드슬램 '10명'(명예의 전당)과 '오픈 시대 7명'(WTA 2025)을 출처별로 구분했다.",
+    "은퇴 발표(2020-02-26, 보그·배니티 페어, 32세)와 자격 정지(15개월, 2017년 4월 복귀, 슈투트가르트 마카로바 7-5 6-1)를 사유 세부 없이 공식 기사 사실만으로 서술했다."
+   ],
+   "deductions": [
+    {
+     "dimension": "sources",
+     "points": 1,
+     "location": "프로필 박스(백핸드 '투핸드')·playStyle 마지막 문단",
+     "reason": "페이지가 스스로 'WTA 프로필에는 백핸드 칸이 없다'고 적었는데 프로필 박스는 데이터의 backhand 값으로 '투핸드'를 보여 주며, 이를 뒷받침하는 공식 출처가 페이지에 없다.",
+     "fix": "양손 백핸드를 서술한 WTA 기사 등 공식 출처를 찾아 playStyle에 인용하거나, playStyle의 해당 문장을 박스 표시와 모순되지 않게 고친다."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "whyNotable 그랜드슬램 표(2012·2014 롤랑가로스 행)",
+     "reason": "2012 롤랑가로스 결승 점수를 '확인 범위 밖'으로 비웠고 2014 결승도 점수 없이 '3세트'로만 적어 표가 불완전하다.",
+     "fix": "rolandgarros.com 공식 기록에서 2012(6-3 6-2)·2014(6-4 6-7 6-4) 결승 점수를 확인해 채운다."
+    },
+    {
+     "dimension": "usefulness",
+     "points": 1,
+     "location": "faq '세계 1위는 몇 주였나요?'",
+     "reason": "WTA 자료 간 불일치를 알리기만 하고 독자가 쓸 수 있는 기준을 제시하지 않는다.",
+     "fix": "두 수치를 유지하되 '2020년 은퇴 당시 WTA 기록 기사 기준 21주'처럼 기준 시점과 함께 어느 수치가 어떤 자료인지 표 형태로 정리한다."
+    },
+    {
+     "dimension": "depth",
+     "points": 1,
+     "location": "signatureMatch",
+     "reason": "대표 경기 날짜가 '2004년'으로만 적혀 있어 구체성이 떨어진다.",
+     "fix": "wimbledon.com 기록으로 결승 날짜(2004년 7월 3일)를 확인해 적는다."
+    },
+    {
+     "dimension": "language",
+     "points": 1,
+     "location": "본문 곳곳의 면책 문장",
+     "reason": "'이 페이지는 ~을 다루지 않습니다'류 메타 문장이 반복된다.",
+     "fix": "면책 문장을 하단 한 곳으로 모은다."
+    }
+   ],
+   "sources": [
+    {
+     "id": "wta-profile",
+     "url": "https://www.wtatennis.com/players/310137/maria-sharapova",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "1987-04-19 냐간, 1.88m, 오른손, 백핸드 칸 없음",
+      "Retired/Inactive, 645-171, 36회, 38,777,962달러, 소개문 1위 18주, 2022년 아들 출생"
+     ]
+    },
+    {
+     "id": "wta-by-numbers",
+     "url": "https://www.wtatennis.com/news/1625972/sharapova-by-the-numbers-the-best-stats-from-a-glittering-career",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "1위 21주, 2005-08-22 주 18세 125일",
+      "메이저 5회/결승 10회, 오픈 시대 6번째·통산 10번째 커리어 슬램",
+      "36회/결승 59회, 2004 WTA 파이널스 세레나 격파, 2012 준우승, 런던 은메달",
+      "2015 페드컵 2승·체코 3-2, 상금 역대 3위, 마지막 경기 2020 호주오픈"
+     ]
+    },
+    {
+     "id": "wta-hof-2025",
+     "url": "https://www.wtatennis.com/news/4345272/maria-sharapova-always-found-a-way-back-and-now-she-finds-her-way-to-the-hall-of-fame",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2025-08-22 기사, 결승 점수 3건과 2014 RG 3시간 넘는 3세트",
+      "1994년 7세 700달러, 2000 에디 허 16세부(13세), 14세 생일 프로, 16세 톱50, 2003 신인상",
+      "오픈 시대 7명, 회전근개 파열 수술·약 10개월·2009년 봄 복귀, 'I had my doubts', 에넹 인용, iron will"
+     ]
+    },
+    {
+     "id": "wta-retire-2020",
+     "url": "https://www.wtatennis.com/news/1625831/maria-sharapova-retires-from-tennis",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2020-02-26 보그·배니티 페어, 32세, 인용문, 2019년 마지막 어깨 수술"
+     ]
+    },
+    {
+     "id": "ithf-class-2025",
+     "url": "https://www.tennisfame.com/class-of-2025",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "커리어 단식 그랜드슬램 10명 중 1명, 1위 5차례, 2025년 8월 21~23일 뉴포트 헌액"
+     ]
+    },
+    {
+     "id": "wta-legend-bio",
+     "url": "https://www.wtatennis.com/news/4487585/legend-bio-maria-sharapova",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "2026-04-14, powerful baseline game, relentless competitive drive, 1위 18주, cow on ice"
+     ]
+    },
+    {
+     "id": "wta-2017-aug",
+     "url": "https://www.wtatennis.com/news/1417159/sharapova-i-never-really-thought-that-id-play-past-the-rio-olympics",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "15개월 자격 정지, 2017년 4월 복귀"
+     ]
+    },
+    {
+     "id": "wta-stuttgart-2017",
+     "url": "https://www.wtatennis.com/news/maria-sharapova-sails-past-russian-ekaterina-makarova-stuttgart-porsche-tennis-grand-prix-anett-kontaveit-next",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "슈투트가르트 마카로바 7-5 6-1, 8강"
+     ]
+    },
+    {
+     "id": "wta-2004-wimbledon",
+     "url": "https://www.wtatennis.com/news/1721531/sharapova-soars-to-first-slam-title-at-wimbledon",
+     "official": true,
+     "checkedAt": "2026-12-16T22:14:00+09:00",
+     "claims": [
+      "13번 시드, 1번 시드 세레나, 11연승, 'Usually my lobs suck', 2005년 러시아 첫 1위"
+     ]
+    }
+   ],
+   "requiredFixes": []
+  }
+ ]
+}
