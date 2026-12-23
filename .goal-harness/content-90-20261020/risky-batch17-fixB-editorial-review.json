@@ -1,0 +1,219 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-17T21:31:00+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/thanasi-kokkinakis, /players/aslan-karatsev 재검토 (커밋 b3233a6, male.ts 객체와 player-search-seo.ts 항목, [slug] 동적 렌더, 두 슬러그 모두 정적 폴더 없음 확인)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: 테니스 오스트레일리아 2022-01-15 애들레이드 인터내셔널 2 결승 기사, ATP 2026-01-12 애들레이드 기사(코키나키스 투어 타이틀 1회), ATP 카라체프 선수 소개(2024-05-23 갱신; 백핸드·주손·키·출생일 기재 없음). 1차 검토에서 읽은 호주오픈 2021·2022 기사, 테니스 오스트레일리아 2026-07-10·08-28 기사, ATP es US오픈 기사는 내용 변경이 없어 결과를 이어받음. 열지 못함: 2023 ATP 미디어 가이드(시간 제한), 카라체프 백핸드·주손을 적은 공식 페이지.",
+  "items": [
+    {
+      "route": "/players/thanasi-kokkinakis",
+      "contentHash": "fcc4363021741c56af08f281bab7c7dc0bb412b7ff1955c36b5f302207f1ff32",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "단식 우승을 2022년 1월 15일 애들레이드 인터내셔널 2 결승 린데르크네슈전 6-7(6), 7-6(5), 6-3으로 명시했고, 테니스 오스트레일리아 기사에서 대회명·날짜·점수를 직접 확인했습니다.",
+        "ATP 2026년 1월 12일 기사가 이 우승을 그의 유일한 ATP 투어 타이틀로 적고 있어 '단식 우승 1회'가 최신 공식 자료로 뒷받침됩니다.",
+        "근거가 약했던 커리어 최고 순위(69위) 문장과 표 행을 삭제해 1차 검토의 사실 문제를 해소했습니다.",
+        "2022 호주오픈 복식 우승, 2026 윔블던 복식 4강, 2026 US오픈 부상 기권은 1차 검토에서 공식 기사로 확인된 그대로입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "whyNotable 첫 문단·growthStory 1996년 행",
+          "reason": "출생일·출생지·키 1.93m·오른손·투핸드를 2023 ATP 미디어 가이드 하나로만 인용했고 검토자는 시간 제한으로 그 PDF를 열어 확인하지 못했습니다.",
+          "fix": "검토 가능한 다른 공식 자료(ATP 선수 페이지, 호주오픈 선수 프로필 등)를 추가해 신체 정보를 교차 확인하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable·growthStory 근거 자료",
+          "reason": "신체 정보 출처가 2023년 미디어 가이드 하나뿐입니다.",
+          "fix": "최신 공식 프로필 출처를 하나 더 다세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle > 경기 영상을 볼 때 적어 볼 항목",
+          "reason": "여러 선수 페이지에 같은 관찰표가 이름만 바뀌어 반복되어 선수별 실용 정보가 약합니다(1차 검토 이어받음).",
+          "fix": "공식 자료로 확인된 이 선수의 특징(예: 복식 성적)에 맞춘 관찰 항목으로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "signatureMatch",
+          "reason": "대표 경기 맥락이 공식 자료 미확인으로 제한됩니다(1차 검토 이어받음).",
+          "fix": "대회 공식 기록에서 라운드와 세트 점수를 확인해 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable 마지막 문단",
+          "reason": "확인 한계 안내 문구 반복으로 읽는 흐름이 끊깁니다(1차 검토 이어받음).",
+          "fix": "확인 한계 문구를 출처 문단 한 곳으로 모으세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "whyNotable/growthStory/FAQ",
+          "reason": "핵심 수치가 본문·표·FAQ에 반복되어 답이 분산됩니다(1차 검토 이어받음).",
+          "fix": "FAQ와 본문 중복을 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta-2022-adelaide",
+          "url": "https://www.tennis.com.au/adelaide-international/news/2022/01/kokkinakis-completes-adelaide-fairytale",
+          "official": true,
+          "checkedAt": "2026-12-17T21:31:00+09:00",
+          "claims": [
+            "2022-01-15 애들레이드 인터내셔널 2 단식 우승, 첫 ATP 타이틀",
+            "결승 린데르크네슈 6-7(6) 7-6(5) 6-3"
+          ]
+        },
+        {
+          "id": "atp-2026-adelaide",
+          "url": "https://www.atptour.com/en/news/korda-kokkinakis-adelaide-2026-monday",
+          "official": true,
+          "checkedAt": "2026-12-17T21:31:00+09:00",
+          "claims": [
+            "ATP 투어 타이틀 1회(2022 애들레이드), 기사 날짜 2026-01-12"
+          ]
+        },
+        {
+          "id": "ao-2022-md",
+          "url": "https://ausopen.com/articles/match-report/mens-doubles-kokkinakis-kyrgios-finish-wild-ride-title",
+          "official": true,
+          "checkedAt": "2026-12-17T21:31:00+09:00",
+          "claims": [
+            "2022-01-29 결승 에브덴·퍼셀 7-5 6-3",
+            "오픈 시대 첫 와일드카드 팀 우승"
+          ]
+        },
+        {
+          "id": "ta-2026-07",
+          "url": "https://www.tennis.com.au/fan-zone/news/2026/07/10/kokkinakis-eager-for-american-singles-return",
+          "official": true,
+          "checkedAt": "2026-12-17T21:31:00+09:00",
+          "claims": [
+            "2026 윔블던 복식 4강(코바체비치)",
+            "단식 1회전 부블리크에게 5세트 패"
+          ]
+        },
+        {
+          "id": "atp-es-usopen",
+          "url": "https://www.atptour.com/es/news/us-open-2026-primera-ronda-cambio-rival-jodar",
+          "official": true,
+          "checkedAt": "2026-12-17T21:31:00+09:00",
+          "claims": [
+            "2026-09-01 부상 기권, 현역 상태 뒷받침"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/aslan-karatsev",
+      "contentHash": "a0235e95a0861e03e06b637fd484905ce6dc0d593c2ce0fd93737f3d8209cc84",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "상태 박스가 '최근 공식 출전 기록 미확인 (ATP 소개 2024년 5월 갱신)'으로 바뀌어, 검토자가 다시 연 ATP 소개의 갱신일(2024-05-23)과 정확히 맞고 본문 recentForm·FAQ의 '현역·은퇴로 단정하지 않음'과도 일치합니다.",
+        "검증되지 않던 출생일·출생지·키를 본문에서 삭제했습니다.",
+        "2021 호주오픈 4강(114위, 디미트로프전 2-6 6-4 6-1 6-2), 투어 3회 우승(두바이·모스크바 2021, 시드니 2022), 최고 14위, 2023 마드리드 4강은 1차 검토에서 공식 자료로 확인된 그대로이며, 내부 링크 /players/grigor-dimitrov가 존재합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 2,
+          "location": "프로필 박스(backhand 'Two-handed' → '투핸드', plays 'Right-handed')",
+          "reason": "본문에서 신체 정보는 지웠지만 프로필 박스는 여전히 '투핸드'와 오른손을 표시합니다. 검토자가 다시 연 ATP 소개에는 백핸드·주손 기재가 없고, 이를 적은 공식 자료를 확인하지 못했습니다. 공식 기록과 어긋나는 증거는 없어 거부권 대상은 아니지만 미확인 표시 정보입니다.",
+          "fix": "ATP 선수 개요나 미디어 가이드 등 공식 자료로 백핸드·주손을 확인해 출처를 달거나, 확인 전까지 표시 방식을 조정하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "프로필 박스·전체",
+          "reason": "가장 최근 공식 출처가 2024년 5월이고, 프로필 박스 정보에 대응하는 공식 출처가 없습니다. 다만 careerStatus가 이 한계를 명시해 1차 검토보다 1점 회복했습니다.",
+          "fix": "2025~2026 대회 공식 기록이나 프로필 박스 정보를 담은 공식 페이지를 출처로 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle > 경기 영상을 볼 때 적어 볼 항목",
+          "reason": "여러 선수 페이지에 같은 관찰표가 반복됩니다(1차 검토 이어받음).",
+          "fix": "선수별 특징에 맞춘 관찰 항목으로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "signatureMatch·recentForm",
+          "reason": "2024년 이후 기록이 없어 현재 맥락이 얕습니다(1차 검토 이어받음).",
+          "fix": "공식 대회 기록으로 최근 출전 여부를 확인해 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "whyNotable·recentForm",
+          "reason": "확인 한계 안내 문구가 반복됩니다(1차 검토 이어받음).",
+          "fix": "확인 한계 문구를 한 곳으로 모으세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "whyNotable/growthStory/FAQ",
+          "reason": "핵심 수치가 본문·표·FAQ에 반복됩니다(1차 검토 이어받음).",
+          "fix": "FAQ와 본문 중복을 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-karatsev-bio",
+          "url": "https://www.atptour.com/en/players/wikidata/kc56/bio",
+          "official": true,
+          "checkedAt": "2026-12-17T21:31:00+09:00",
+          "claims": [
+            "마지막 갱신 2024-05-23(careerStatus 문구와 일치)",
+            "두바이·모스크바 2021, 시드니 2022 우승, 최고 14위, 2023 마드리드 4강",
+            "백핸드·주손·키·출생일 기재 없음"
+          ]
+        },
+        {
+          "id": "ao-2021-karatsev",
+          "url": "https://ausopen.com/articles/match-report/karatsev-makes-history-run-semis",
+          "official": true,
+          "checkedAt": "2026-12-17T21:31:00+09:00",
+          "claims": [
+            "2021 호주오픈 114위로 4강",
+            "8강 디미트로프 2-6 6-4 6-1 6-2",
+            "오픈 시대 첫 그랜드슬램 본선 데뷔 4강"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "reviewedAt set by the integrator to the time the review run finished (reviewer wrote 2026-12-17T21:58:00+09:00); source checkedAt aligned, unchanged findings carried over from the same-day vtB review.",
+  "checkedAt": "2026-12-17T21:31:00+09:00",
+  "postReviewEdits": []
+}
