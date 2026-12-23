@@ -1,0 +1,88 @@
+{
+ "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+ "reviewedAt": "2026-12-20T20:05:00+09:00",
+ "reviewStage": "risky_batch16_integrated_source",
+ "scope": "/players/sebastian-baez (static page, src/app/players/sebastian-baez/page.tsx -> PlayerArticlePage, male.ts entry), /players/yoshihito-nishioka ([slug] page with profile box, male.ts entry); SEO entries in src/lib/player-search-seo.ts",
+ "sourceAccess": "WebFetch로 직접 다시 연 자료: rolandgarros.com 선수 페이지 2개(바에즈 40442, 니시오카 26310), ATP 바이오 2개(바에즈 2026-08-28 갱신, 니시오카 2025-08-23 갱신), ATP 기사: 2022 산티아고 결승, best-of-2022 first-time winners, 2024 산티아고(es) 결승, 2025 리우 결승, 2025 산티아고 결승, 2025 부쿠레슈티 4강·결승, 2026 오클랜드 4강·결승, 니시오카 2018 선전 기사, 2022 서울 결승, 2023 주하이 결승, 2024 애틀랜타 결승, 2023 워싱턴 대회 안내 기사, 오펠카 ATP 바이오, 2025 상하이 루블레프전 ATP 영상 페이지; ausopen.com 니시오카 선수 페이지와 2026 예선 엔트리 기사. 비공식 통계 사이트(tennismylife) 한 곳은 2026년 활동 감만 보려고 열었고 근거로 쓰지 않음. atptour.com 선수 overview·titles 페이지는 열지 않음(빈 템플릿).",
+ "items": [
+  {
+   "route": "/players/sebastian-baez",
+   "contentHash": "PENDING_HASH",
+   "scores": {"facts": 20, "sources": 14, "usefulness": 18, "depth": 14, "language": 10, "intent": 9, "accessibility": 5},
+   "total": 90,
+   "verdict": "FAIL",
+   "vetoes": [
+    "2025년 4월 6일 부쿠레슈티(Tiriac Open) ATP 투어 단식 결승에서 플라비오 코볼리(Flavio Cobolli)에게 4-6, 4-6으로 진 기록이 빠져 있습니다(ATP 기사 baez-cobolli-bucharest-2025-final, baez-fucsovics-bucharest-2025-sfs: 2025년 세 번째 결승). 그래서 페이지 전체의 'ATP 투어 단식 결승 11회, 7승 4패'는 공식 기록(결승 12회, 7승 5패)과 어긋납니다."
+   ],
+   "strengths": [
+    "롤랑가로스 공식 페이지의 그랜드슬램 단식·복식 연도별 기록과 대회별 최고 성적(연도 포함)이 표에 정확히 옮겨져 있습니다.",
+    "결승 표의 상대·점수·결과(2022 산티아고 마르티네스, 2022 바스타드 세룬돌로, 2025 산티아고 제레, 2026 오클랜드 멘시크 등)가 열어 본 ATP 기사와 일치합니다.",
+    "커리어 최고 18위(2024년 6월), 2018년 3월 주니어 1위, 유스 올림픽 복식 금메달, 2026년 개막 7연승 등 바이오 사실이 정확하고 출처가 문장마다 붙어 있습니다.",
+    "에스토릴 'Why not me?' 일화가 ATP 기사 내용 그대로 정리돼 있어 읽을거리가 있습니다."
+   ],
+   "deductions": [
+    {"dimension": "facts", "points": 4, "location": "ATP 투어 단식 결승 전체 표·캡션, oneLineSummary, longBio, FAQ 1·2번, SEO title/description/focus", "reason": "2025 부쿠레슈티 결승 패배(코볼리, 4-6 4-6)가 빠져 결승 수와 승패(11회, 7승 4패)가 공식 기록(12회, 7승 5패)과 다릅니다.", "fix": "표에 '2025 | 부쿠레슈티 | 결승 패배 | 플라비오 코볼리(Flavio Cobolli) | 6-4, 6-4 (코볼리 승)'을 2025 산티아고 다음 줄에 넣고, 캡션·요약·longBio·FAQ·SEO의 숫자를 결승 12회, 7승 5패, 결승 패배 5회로 모두 고치세요."},
+    {"dimension": "facts", "points": 1, "location": "결승 표 아래 문단 마지막 문장", "reason": "'그 뒤 2025년 산티아고와 2026년 오클랜드 결승에서 져 7승 4패가 됐습니다'는 부쿠레슈티를 빠뜨린 잘못된 누적 계산입니다.", "fix": "'그 뒤 2025년 산티아고·부쿠레슈티와 2026년 오클랜드 결승에서 져 7승 5패가 됐습니다'로 고치고 부쿠레슈티 결승 ATP 기사 링크를 출처 목록에 더하세요."},
+    {"dimension": "sources", "points": 1, "location": "결승 출처 목록", "reason": "2025 리우 이후 결승을 ATP 뉴스로 끝까지 확인하지 않아 2025년 결승 3회(ATP 4강 기사가 명시) 중 하나가 빠졌습니다.", "fix": "https://www.atptour.com/en/news/baez-cobolli-bucharest-2025-final 을 출처에 넣으세요."},
+    {"dimension": "usefulness", "points": 2, "location": "FAQ 'ATP 투어 결승에서 진 적이 있나요?'", "reason": "결승 패배를 네 번이라고 답해 독자가 가장 많이 찾는 질문에 틀린 답을 줍니다.", "fix": "'다섯 번 있습니다. 2022 산티아고(마르티네스), 2022 바스타드(세룬돌로), 2025 산티아고(제레), 2025 부쿠레슈티(코볼리), 2026 오클랜드(멘시크)'로 고치세요."},
+    {"dimension": "depth", "points": 1, "location": "growthStory 2025년 항목", "reason": "2025년 시즌이 리우·산티아고만 있고 4월 부쿠레슈티 결승이 빠져 그해 흐름이 덜 설명됩니다.", "fix": "2025년 항목에 '4월 부쿠레슈티 결승에서 플라비오 코볼리에게 패배'를 더하세요."},
+    {"dimension": "intent", "points": 1, "location": "페이지 전체(독자 질문: 어떤 타이틀을 땄고 결승 기록은)", "reason": "핵심 질문인 결승 기록 숫자가 틀려 독자 의도를 완전히 충족하지 못합니다.", "fix": "위 수정으로 결승 12회, 7승 5패를 일관되게 반영하세요."}
+   ],
+   "sources": [
+    {"id": "rg-baez", "url": "https://www.rolandgarros.com/en-us/players/40442-s.baez", "official": true, "checkedAt": "2026-12-20T19:45:00+09:00", "claims": ["키 1.70m, 오른손잡이, 부에노스아이레스", "현재 53위, 최고 18위", "단식 타이틀 7, 복식 0", "그랜드슬램 단식·복식 연도별 기록 2022~2026"]},
+    {"id": "atp-bio-baez", "url": "https://www.atptour.com/en/players/sebastian-baez/b0bi/bio", "official": true, "checkedAt": "2026-12-20T19:46:00+09:00", "claims": ["2018년 3월 주니어 1위, 롤랑가로스 주니어 결승, 유스 올림픽 복식 금(디아스 아코스타), 니토 ATP 파이널스 히팅 파트너", "2021 챌린저 결승 6-3", "2023 12연승, US오픈 첫 3회전", "2024년 3월 톱20, 6월 최고 18위", "2026 7-0 출발, 프리츠(9위)·셸턴(8위) 승, 오클랜드 결승"]},
+    {"id": "atp-bucharest-2025-final", "url": "https://www.atptour.com/en/news/baez-cobolli-bucharest-2025-final", "official": true, "checkedAt": "2026-12-20T19:52:00+09:00", "claims": ["2025년 4월 6일 부쿠레슈티 결승 코볼리 6-4, 6-4 승(바에즈 결승 패배) — 페이지에서 누락"]},
+    {"id": "atp-bucharest-2025-sf", "url": "https://www.atptour.com/en/news/baez-fucsovics-bucharest-2025-sfs", "official": true, "checkedAt": "2026-12-20T19:51:00+09:00", "claims": ["바에즈 2025년 세 번째 ATP 투어 결승 진출"]},
+    {"id": "atp-santiago-2022", "url": "https://www.atptour.com/en/news/baez-martinez-santiago-2022-final-sunday", "official": true, "checkedAt": "2026-12-20T19:55:00+09:00", "claims": ["2022년 2월 27일 첫 투어 결승, 마르티네스 4-6 6-4 6-4 승"]},
+    {"id": "atp-best-2022", "url": "https://www.atptour.com/en/news/best-of-2022-first-time-winners", "official": true, "checkedAt": "2026-12-20T19:55:00+09:00", "claims": ["에스토릴 티아포 6-3 6-2, 'Why not me?' 일화", "바스타드 세룬돌로 7-6(4) 6-2 승"]},
+    {"id": "atp-santiago-2024", "url": "https://www.atptour.com/es/news/santiago-2024-report-final-baez-tabilo", "official": true, "checkedAt": "2026-12-20T19:56:00+09:00", "claims": ["타빌로 3-6 6-0 6-4, 여섯 번째 타이틀, 결승 6승 2패"]},
+    {"id": "atp-rio-2025", "url": "https://www.atptour.com/en/news/baez-muller-rio-de-janeiro-2025-final-sunday", "official": true, "checkedAt": "2026-12-20T19:56:00+09:00", "claims": ["2025년 2월 23일 뮐레르 6-2 6-3, 일곱 번째 타이틀, 결승 7승 2패"]},
+    {"id": "atp-santiago-2025", "url": "https://www.atptour.com/en/news/djere-baez-santiago-2025-final", "official": true, "checkedAt": "2026-12-20T19:55:00+09:00", "claims": ["제레 6-4 3-6 7-5 승"]},
+    {"id": "atp-auckland-2026", "url": "https://www.atptour.com/en/news/mensik-baez-auckland-2026-final", "official": true, "checkedAt": "2026-12-20T19:49:00+09:00", "claims": ["2026년 1월 17일 멘시크 6-3 7-6(7) 승, 바에즈 시즌 첫 7경기 승"]},
+    {"id": "atp-auckland-2026-sf", "url": "https://www.atptour.com/en/news/baez-auckland-2026-friday", "official": true, "checkedAt": "2026-12-20T19:49:00+09:00", "claims": ["셸턴 세계 8위, 'double duty'는 단식 두 경기(복식 아님)"]}
+   ],
+   "requiredFixes": [
+    "결승 표에 2025 부쿠레슈티 결승 패배(플라비오 코볼리, 6-4, 6-4 코볼리 승, 2025년 4월 6일)를 추가하세요.",
+    "캡션·oneLineSummary·longBio·FAQ 1·2번·SEO title/description/focus·결승 표 아래 누적 문장의 숫자를 결승 12회, 7승 5패, 결승 패배 5회로 모두 맞추세요.",
+    "growthStory 2025년 항목에 부쿠레슈티 결승을 넣고 출처 목록에 ATP 부쿠레슈티 결승 기사를 더하세요.",
+    "수정 뒤 2025년 5월~2026년 12월에 다른 투어 결승(단식·복식)이 없는지 ATP 뉴스로 다시 확인하세요."
+   ]
+  },
+  {
+   "route": "/players/yoshihito-nishioka",
+   "contentHash": "PENDING_HASH",
+   "scores": {"facts": 24, "sources": 14, "usefulness": 19, "depth": 14, "language": 9, "intent": 10, "accessibility": 5},
+   "total": 95,
+   "verdict": "PASS",
+   "vetoes": [],
+   "strengths": [
+    "롤랑가로스 공식 페이지의 그랜드슬램 복식 연도별 기록(윔블던 2018·2021 1회전 포함)이 표 전체로 옮겨져 지난 리뷰의 누락이 해결됐습니다.",
+    "투어 단식 결승 6회(3승 3패)의 상대·점수가 열어 본 ATP 기사(선전, 워싱턴, 서울, 주하이, 애틀랜타)와 오펠카 바이오와 일치하고, ATP가 주하이를 다섯 번째 결승으로 적은 점과도 맞습니다.",
+    "그랜드슬램 단식 최고 성적(호주오픈·롤랑가로스 4회전 2023, 윔블던 2회전 2021·2024, US오픈 2회전 2015·2019)과 최고 24위(2023년 6월)가 공식 자료와 일치합니다.",
+    "2026년 근황을 호주오픈 공식 페이지 순위·상금과 예선 엔트리 기사로만 말하고, 경기 기록이 없다는 한계를 숨기지 않습니다.",
+    "백핸드 형태가 공식 자료에 없다는 점을 본문에서 밝혀 프로필 상자 값의 한계를 독자에게 알립니다."
+   ],
+   "deductions": [
+    {"dimension": "facts", "points": 1, "location": "프로필 상자 '백핸드'와 [slug] 템플릿 Play Style 카드('안정적인 투핸드 백핸드를 구사합니다')", "reason": "ATP 바이오·롤랑가로스·호주오픈 페이지 어디에도 백핸드 형태가 없어 투핸드 표시가 공식 출처로 확인되지 않은 채 사실처럼 렌더링됩니다(본문에서 미확인이라고 밝힌 점은 인정).", "fix": "그랜드슬램 대회 선수 페이지나 ATP·ITF 기사 등 공식 자료에서 백핸드 형태를 확인해 근거를 붙이세요."},
+    {"dimension": "sources", "points": 1, "location": "growthStory 2025년 항목, recentForm(상하이 루블레프전)", "reason": "2025 상하이 루블레프전 근거가 라운드·점수가 없는 ATP 영상 페이지뿐입니다.", "fix": "ATP 상하이 2025 기사나 대진 PDF를 찾아 라운드와 점수를 확인해 붙이세요."},
+    {"dimension": "usefulness", "points": 1, "location": "ATP 투어 단식 결승 전체 표(2018 선전, 2020 델레이비치 점수 칸)", "reason": "두 결승의 점수가 '3세트 승리', '오펠카 승'으로만 적혀 다른 결승과 정보 수준이 다릅니다.", "fix": "공식 결과 페이지나 대회 기사로 두 결승의 세트 점수를 확인해 넣으세요."},
+    {"dimension": "depth", "points": 1, "location": "recentForm", "reason": "2026년 시즌은 순위·상금·엔트리 명단뿐이고 실제 출전 대회·경기 기록이 없어 최근 상황 설명이 얕습니다.", "fix": "공식 결과(ATP·데이비스컵·대회 사이트)로 2026년 출전 기록을 하나라도 확인해 넣으세요."},
+    {"dimension": "language", "points": 1, "location": "growthStory 2019년 항목", "reason": "'니시코리 게이'로 적었지만 링크된 선수 페이지 이름은 '니시코리 케이'여서 같은 사이트 안에서 표기가 다릅니다.", "fix": "'니시코리 케이'로 통일하세요."}
+   ],
+   "sources": [
+    {"id": "rg-nishioka", "url": "https://www.rolandgarros.com/en-us/players/26310-y.nishioka", "official": true, "checkedAt": "2026-12-20T19:45:00+09:00", "claims": ["키 1.7m, 왼손잡이, 미에현", "최고 단식 24위, 복식 210위, 현재 순위 '-'", "단식 타이틀 3, 복식 0", "그랜드슬램 단식 2014~2025, 복식 2018~2024 연도별 기록"]},
+    {"id": "atp-bio-nishioka", "url": "https://www.atptour.com/en/players/yoshihito-nishioka/n732/bio", "official": true, "checkedAt": "2026-12-20T19:46:00+09:00", "claims": ["2017년 3월 24일 마이애미 왼쪽 ACL 파열·시즌 아웃", "2018 선전 171위 예선 통과 우승, 샤포발로프전 매치 포인트 2개 막음", "2019 신시내티 예선 통과 8강, 니시코리 승", "2020 호주 적십자 10,015달러 기부, 델레이비치 결승", "2022 서울에서 2위 루드 승, 두 번째 타이틀", "2023년 6월 최고 24위, 첫 그랜드슬램 4회전 두 번", "좋아하는 샷 백핸드·코트 하드, 아버지 노리오, 코치 형제 야스오"]},
+    {"id": "atp-shenzhen-2018", "url": "https://www.atptour.com/en/news/nishioka-wants-to-share-spotlight-with-nishikori", "official": true, "checkedAt": "2026-12-20T19:58:00+09:00", "claims": ["선전 결승 에르베르에게 3세트 승"]},
+    {"id": "atp-opelka-bio", "url": "https://www.atptour.com/en/players/reilly-opelka/o522/bio", "official": true, "checkedAt": "2026-12-20T19:58:00+09:00", "claims": ["2020 델레이비치 결승 오펠카가 니시오카에게 승(점수 없음)"]},
+    {"id": "atp-washington-history", "url": "https://www.atptour.com/en/news/washington-2023-atp-500-history-draw-schedule", "official": true, "checkedAt": "2026-12-20T19:58:00+09:00", "claims": ["2022 워싱턴 결승 키리오스 6-4 6-3 승"]},
+    {"id": "atp-seoul-2022", "url": "https://www.atptour.com/en/news/shapovalov-nishioka-seoul-2022-sunday-final", "official": true, "checkedAt": "2026-12-20T19:59:00+09:00", "claims": ["2022년 10월 2일 샤포발로프에게 6-4 7-6(5) 승, 두 번째 타이틀"]},
+    {"id": "atp-zhuhai-2023", "url": "https://www.atptour.com/en/news/khachanov-nishioka-zhuhai-2023-final", "official": true, "checkedAt": "2026-12-20T19:57:00+09:00", "claims": ["2023년 9월 26일 하차노프 7-6(2) 6-1 승, 다섯 번째 투어 결승"]},
+    {"id": "atp-atlanta-2024", "url": "https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final", "official": true, "checkedAt": "2026-12-20T19:57:00+09:00", "claims": ["4번 시드 톰프슨에게 4-6 7-6(2) 6-2 승, 세 번째 타이틀", "6-4 4-5에서 첫 중단, 4시간 30분 넘는 두 번째 중단, 월요일 0시 37분 종료"]},
+    {"id": "atp-shanghai-2025-video", "url": "https://www.atptour.com/en/video/highlights-nishioka-upsets-rublev-in-shanghai-2025", "official": true, "checkedAt": "2026-12-20T19:59:00+09:00", "claims": ["2025 상하이에서 13번 시드 루블레프 승"]},
+    {"id": "ao-nishioka", "url": "https://ausopen.com/players/japan/yoshihito-nishioka", "official": true, "checkedAt": "2026-12-20T19:59:00+09:00", "claims": ["단식 순위 1030위(09/12/2026 멜버른 시간 갱신), 올해 누적 단식 상금 61,760달러, 타이틀 3, 왼손잡이, 170cm, 미에"]},
+    {"id": "ao-quali-2026", "url": "https://ausopen.com/articles/news/qualifying-entry-lists-released-australian-open-2026", "official": true, "checkedAt": "2026-12-20T19:59:00+09:00", "claims": ["2025년 12월 24일 기사, 남자 예선 엔트리에 니시오카 포함"]}
+   ],
+   "requiredFixes": []
+  }
+ ]
+}

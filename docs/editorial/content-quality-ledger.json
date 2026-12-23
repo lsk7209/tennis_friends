@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:37:41.479Z",
+  "updatedAt": "2026-12-20T19:02:20.687Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -94385,9 +94385,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 38 ATP author T (executor)",
+      "readerQuestion": "조던 톰슨은 어떤 기록을 가진 선수이고 그랜드슬램에서 어디까지 올랐나?",
       "differentiation": null,
       "before": {
         "contentHash": "ff66cdba630034131a75afea84b2fd5b3e9b802a36dc2dd01106af12b1a624d8",
@@ -94398,18 +94398,194 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "7c1080b302ef94d3e12b9e21590765aa0942ecdbd064383b430edc856ddcfcf5",
-        "scores": {},
-        "score": null,
+        "contentHash": "774e4ec386853a724d6f97bacd4c78a935785df15b1c975fb41777dad10b4e65",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/28635-j.thompson",
+          "checkedAt": "2026-12-20T21:04:00+09:00",
+          "claims": [
+            "시드니, 1.82m, 오른손, 최고 단식 26·복식 3, 현재 순위 미표시",
+            "타이틀 단식 1·복식 8",
+            "그랜드슬램 단식·복식 연도별 표(2014~2026) — 페이지 표와 전부 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/jordan-thompson/tc61/bio",
+          "checkedAt": "2026-12-20T21:05:00+09:00",
+          "claims": [
+            "2026년 1월 18일 갱신",
+            "단식 최고 26위(2024년 11월), 복식 최고 3위(2024)",
+            "2017 퀸스 LL로 머리 승리, 2018 1-11·챌린저 52-17(결승 3-5), 2019 톱50·첫 결승, 2020 US오픈 4R, 2023 두 번째 결승·치치파스 승, 2024 로스카보스 단·복식, 파리 8강, US오픈 4R, US오픈 복식 우승, 윔블던 복식 결승(CP 3개), ATP 파이널스 복식 4강, 2025 윔블던 4R"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/thompson-ruud-los-cabos-2024-final",
+          "checkedAt": "2026-12-20T21:05:00+09:00",
+          "claims": [
+            "토요일 밤 루드 6-3 7-6(4), 세 번째 투어 결승, 퍼셀과 복식 우승(에스코바르/네도베소프 7-5 7-6(2))"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/thompson-los-cabos-2024-three-matches-two-titles",
+          "checkedAt": "2026-12-20T21:09:00+09:00",
+          "claims": [
+            "복식 결승 2월 25일(일) 새벽 2시 55분 종료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final",
+          "checkedAt": "2026-12-20T21:05:00+09:00",
+          "claims": [
+            "니시오카 4-6 7-6(2) 6-2 승, 비로 중단 후 월요일 0시 37분 종료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/shang-thompson-atlanta-2024-sf",
+          "checkedAt": "2026-12-20T21:09:00+09:00",
+          "claims": [
+            "2024년 7월 27일(토) 커리어 네 번째 투어 결승 진출"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/d45e9df3f87a4f558da1eed673dee94f.pdf",
+          "checkedAt": "2026-12-20T21:05:00+09:00",
+          "claims": [
+            "2019 마나리노 7-6(7) 6-3, 2023 흐리크스포르 6-7(4) 7-6(3) 6-3, 2025 복식 에브던/톰슨 우승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/47476243929444639cdd200b47958982.pdf",
+          "checkedAt": "2026-12-20T21:06:00+09:00",
+          "claims": [
+            "2021 오펠카/시너 d. 존슨/톰슨 6-4 6-7(6) [10-3]",
+            "2023 래먼스/위드로 d. 퍼셀/톰슨 7-6(3) 7-6(4)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/dbe73f4ce72f40938fcd7ce99509cc94.pdf",
+          "checkedAt": "2026-12-20T21:06:00+09:00",
+          "claims": [
+            "2024년 2월 11일 기준 톰슨 투어 복식 결승 2-2, 2017 브리즈번(코키나키스)·2023 휴스턴 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/purcell-thompson-cash-patten-houston-2023-doubles-final",
+          "checkedAt": "2026-12-20T21:06:00+09:00",
+          "claims": [
+            "2023년 4월 9일(일) 캐시/패튼 4-6 6-4 10-5, 2017 브리즈번 이후 두 번째 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/wimbledon-doubles-final-2024-saturday",
+          "checkedAt": "2026-12-20T21:06:00+09:00",
+          "claims": [
+            "2024년 7월 13일(토) 헬리오바라/패튼 6-7(7) 7-6(8) 7-6(11-9), 챔피언십 포인트 3개 세이브"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/cordoba-dallas-marseille-2024-week-6-doubles-report",
+          "checkedAt": "2026-12-20T21:07:00+09:00",
+          "claims": [
+            "일요일 결승 블럼버그/히지카타 6-4 2-6 10-8"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/houston-marrakech-2024-saturday-doubles-final",
+          "checkedAt": "2026-12-20T21:07:00+09:00",
+          "claims": [
+            "블럼버그/피어스 7-5 6-1, 다섯 번째 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/korda-thompson-madrid-2024-doubles-final",
+          "checkedAt": "2026-12-20T21:07:00+09:00",
+          "claims": [
+            "2024년 5월 4일(토) 베하르/파블라세크 6-3 7-6(7), 여섯 번째 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/us-open-2024-doubles-final",
+          "checkedAt": "2026-12-20T21:07:00+09:00",
+          "claims": [
+            "2024년 9월 7일(토) 크라비츠/퓌츠 6-4 7-6(4)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/s-hertogenbosch-stuttgart-2025-doubles-finals",
+          "checkedAt": "2026-12-20T21:07:00+09:00",
+          "claims": [
+            "2025년 6월 14일(토) 캐시/글래스풀 6-4 3-6 10-7, 여덟 번째 복식 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/arevalo-pavic-claim-indian-wells-doubles-title-2025",
+          "checkedAt": "2026-12-20T21:07:00+09:00",
+          "claims": [
+            "2025년 3월 15일(토) 아레발로/파비치 6-3 6-4"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/files/media-guide/2026/2026-atp-media-guide-rankings-stats-results-updated.pdf",
+          "checkedAt": "2026-12-20T21:07:00+09:00",
+          "claims": [
+            "2025년 톰슨 투어 결승: 복식 인디언웰스(패)·스헤르토헨보스(우승), 단식 결승 없음(본문 앞 100,000자 범위)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-21T04:01:46+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json",
+        "contentHash": "774e4ec386853a724d6f97bacd4c78a935785df15b1c975fb41777dad10b4e65"
       },
       "checks": [],
       "deployment": {
@@ -94423,7 +94599,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -103054,9 +103230,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 38 fix author (executor)",
+      "readerQuestion": "아르헨티나 선수 세바스티안 바에즈는 어떤 타이틀을 땄고 그랜드슬램 성적은 어떤가?",
       "differentiation": null,
       "before": {
         "contentHash": "e25b5db053e3ba418dcc68d1a8a7bc179268eb3978f28bb1e924a42f6a99dbd9",
@@ -103067,18 +103243,73 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "3bcc1d887163beec36f14c6311be1a473ba5d0a6027abf533d1d05a83f4550d4",
-        "scores": {},
-        "score": null,
+        "contentHash": "63619600be3e2d439e6389dc7dac98f1f752940b3b6ab97a46e093db1d70de9f",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/baez-cobolli-bucharest-2025-final",
+          "checkedAt": "2026-12-20T21:02:00+09:00",
+          "claims": [
+            "2025년 4월 6일(일) 부쿠레슈티 결승 코볼리 6-4, 6-4 승(바에즈 결승 패배)",
+            "기사 속 '8개 타이틀' 표기는 다른 공식 자료와 불일치 — 페이지는 인용하지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/6c7b2d127664433b90d2dd430f49dd99.pdf",
+          "checkedAt": "2026-12-20T21:02:00+09:00",
+          "claims": [
+            "2026년 2월 14일 기준 투어 결승 전적 7-5, 13번째 투어 결승 도전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/40442-s.baez",
+          "checkedAt": "2026-12-20T21:02:00+09:00",
+          "claims": [
+            "(이전 리뷰 2026-12-20 19:45 검증 승계) 키 1.70m, 오른손, 최고 18위, 단식 타이틀 7·복식 0, 그랜드슬램 단식·복식 표"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/sebastian-baez/b0bi/bio",
+          "checkedAt": "2026-12-20T21:02:00+09:00",
+          "claims": [
+            "(이전 리뷰 검증 승계) 2018 주니어 1위, 2024년 6월 최고 18위, 2026 개막 7연승·오클랜드 결승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/baez-muller-rio-de-janeiro-2025-final-sunday",
+          "checkedAt": "2026-12-20T21:02:00+09:00",
+          "claims": [
+            "(이전 리뷰 검증 승계) 2025 리우 뮐레르 6-2 6-3, 일곱 번째 타이틀, 결승 7-2; 나머지 결승(2022 산티아고·에스토릴·바스타드, 2024 산티아고, 2025 산티아고, 2026 오클랜드)도 이전 리뷰에서 ATP 기사로 확인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-21T04:01:46+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json",
+        "contentHash": "63619600be3e2d439e6389dc7dac98f1f752940b3b6ab97a46e093db1d70de9f"
       },
       "checks": [],
       "deployment": {
@@ -103092,7 +103323,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -107432,9 +107663,9 @@
         "src/data/players/male.ts",
         "src/lib/player-search-seo.ts"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 38 ATP author P2 (executor)",
+      "readerQuestion": "요시히토 니시오카는 어떤 타이틀과 결승 기록을 가졌고, 최근에는 어떤가?",
       "differentiation": null,
       "before": {
         "contentHash": "11b1ef0892fde7020a786d74df910cb1d38aabbf647d98e65c0bd21c2780137e",
@@ -107445,18 +107676,136 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "422c924f467ee93511382b65f3d8ff54808fbf8a75fd76e693f0ad77aace5dc1",
-        "scores": {},
-        "score": null,
+        "contentHash": "2c9cb2567979b84333ba3a481b33e8340b05013bb1f910fe96c8d5d95218fc04",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/26310-y.nishioka",
+          "checkedAt": "2026-12-20T19:45:00+09:00",
+          "claims": [
+            "키 1.7m, 왼손잡이, 미에현",
+            "최고 단식 24위, 복식 210위, 현재 순위 '-'",
+            "단식 타이틀 3, 복식 0",
+            "그랜드슬램 단식 2014~2025, 복식 2018~2024 연도별 기록"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/yoshihito-nishioka/n732/bio",
+          "checkedAt": "2026-12-20T19:46:00+09:00",
+          "claims": [
+            "2017년 3월 24일 마이애미 왼쪽 ACL 파열·시즌 아웃",
+            "2018 선전 171위 예선 통과 우승, 샤포발로프전 매치 포인트 2개 막음",
+            "2019 신시내티 예선 통과 8강, 니시코리 승",
+            "2020 호주 적십자 10,015달러 기부, 델레이비치 결승",
+            "2022 서울에서 2위 루드 승, 두 번째 타이틀",
+            "2023년 6월 최고 24위, 첫 그랜드슬램 4회전 두 번",
+            "좋아하는 샷 백핸드·코트 하드, 아버지 노리오, 코치 형제 야스오"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/nishioka-wants-to-share-spotlight-with-nishikori",
+          "checkedAt": "2026-12-20T19:58:00+09:00",
+          "claims": [
+            "선전 결승 에르베르에게 3세트 승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/reilly-opelka/o522/bio",
+          "checkedAt": "2026-12-20T19:58:00+09:00",
+          "claims": [
+            "2020 델레이비치 결승 오펠카가 니시오카에게 승(점수 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/washington-2023-atp-500-history-draw-schedule",
+          "checkedAt": "2026-12-20T19:58:00+09:00",
+          "claims": [
+            "2022 워싱턴 결승 키리오스 6-4 6-3 승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/shapovalov-nishioka-seoul-2022-sunday-final",
+          "checkedAt": "2026-12-20T19:59:00+09:00",
+          "claims": [
+            "2022년 10월 2일 샤포발로프에게 6-4 7-6(5) 승, 두 번째 타이틀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/khachanov-nishioka-zhuhai-2023-final",
+          "checkedAt": "2026-12-20T19:57:00+09:00",
+          "claims": [
+            "2023년 9월 26일 하차노프 7-6(2) 6-1 승, 다섯 번째 투어 결승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final",
+          "checkedAt": "2026-12-20T19:57:00+09:00",
+          "claims": [
+            "4번 시드 톰프슨에게 4-6 7-6(2) 6-2 승, 세 번째 타이틀",
+            "6-4 4-5에서 첫 중단, 4시간 30분 넘는 두 번째 중단, 월요일 0시 37분 종료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/video/highlights-nishioka-upsets-rublev-in-shanghai-2025",
+          "checkedAt": "2026-12-20T19:59:00+09:00",
+          "claims": [
+            "2025 상하이에서 13번 시드 루블레프 승"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/players/japan/yoshihito-nishioka",
+          "checkedAt": "2026-12-20T19:59:00+09:00",
+          "claims": [
+            "단식 순위 1030위(09/12/2026 멜버른 시간 갱신), 올해 누적 단식 상금 61,760달러, 타이틀 3, 왼손잡이, 170cm, 미에"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-N-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://ausopen.com/articles/news/qualifying-entry-lists-released-australian-open-2026",
+          "checkedAt": "2026-12-20T19:59:00+09:00",
+          "claims": [
+            "2025년 12월 24일 기사, 남자 예선 엔트리에 니시오카 포함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-N-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-21T03:54:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-N-editorial-review.json",
+        "contentHash": "2c9cb2567979b84333ba3a481b33e8340b05013bb1f910fe96c8d5d95218fc04"
       },
       "checks": [],
       "deployment": {
@@ -107470,7 +107819,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {

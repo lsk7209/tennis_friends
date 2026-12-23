@@ -1,0 +1,343 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-21T04:01:46+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/sebastian-baez (재검토, 정적 페이지 → PlayerArticlePage, male.ts 항목 + player-search-seo.ts; 수정안 fix/proposal-B.json), /players/jordan-thompson (전체 검토, 정적 페이지 → PlayerArticlePage, male.ts 항목 + player-search-seo.ts; 저자안 proposal-T.json)",
+  "sourceAccess": "WebFetch로 직접 연 자료: ATP 2025 부쿠레슈티 결승 기사(저장본), ATP 2026 부에노스아이레스 미디어 노트 PDF; 톰슨 — 롤랑가로스 선수 페이지, ATP 바이오(2026-01-18 갱신), ATP 기사(2024 로스카보스 결승·3경기 2타이틀, 2024 애틀랜타 4강·결승, 2023 휴스턴 복식, 2024 댈러스 주간 복식, 2024 휴스턴, 2024 마드리드, 2024 윔블던 복식 결승, 2024 US오픈 복식 결승, 2025 인디언웰스 복식, 2025 스헤르토헨보스 복식), ATP 미디어 노트(2024 댈러스, 2024 애틀랜타, 2026 스헤르토헨보스), 2026 ATP 미디어 가이드(앞 100,000자). 바에즈의 롤랑가로스 페이지·ATP 바이오·나머지 결승 기사는 같은 날 이전 리뷰(review-P2.json)의 검증을 승계. ATP 선수 activity 페이지는 빈 템플릿이라 2026 시즌 전체 결과는 열지 못함. 웹 검색 3회.",
+  "items": [
+    {
+      "route": "/players/sebastian-baez",
+      "contentHash": "63619600be3e2d439e6389dc7dac98f1f752940b3b6ab97a46e093db1d70de9f",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "지난 리뷰의 거부 사유였던 2025년 4월 6일 부쿠레슈티 결승 패배(플라비오 코볼리, 4-6 4-6)가 결승 표에 들어갔고, ATP 결승 기사와 상대·점수·날짜가 일치합니다.",
+        "캡션·oneLineSummary·whyNotable·누적 문장·growthStory·FAQ·longBio·SEO title/description/focus가 모두 '결승 12회, 7승 5패, 결승 패배 5회'로 통일됐고 '11회'·'7승 4패' 잔존 표현이 없습니다.",
+        "ATP 2026 부에노스아이레스 미디어 노트(2026년 2월 14일)가 '13번째 투어 결승 도전, 결승 전적 7-5'라고 적어 페이지의 12회(오클랜드 2026까지)와 정확히 맞습니다.",
+        "롤랑가로스 공식 페이지의 그랜드슬램 단식·복식 기록, 커리어 최고 18위(2024년 6월), 주니어 1위·유스 올림픽 복식 금 등 이전 리뷰에서 검증된 사실이 그대로 유지됩니다.",
+        "부쿠레슈티 기사 속 'eight ATP Tour titles'처럼 다른 공식 자료와 어긋나는 수치를 인용하지 않고 롤랑가로스 페이지(7개)와 2025 리우 기사(일곱 번째 타이틀)를 따랐습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "결승 표 아래 출처 문단·recentForm",
+          "reason": "2026년 2월 이후 추가 투어 결승이 없다는 점은 롤랑가로스 타이틀 수(7)와 뉴스 검색으로만 간접 확인되며, 이를 직접 보여 주는 공식 시즌 결과 자료가 본문에 없습니다.",
+          "fix": "2027 ATP 미디어 가이드 등 2026 시즌 결과 자료가 나오면 '2026년 결승은 오클랜드 1회'를 그 자료로 출처 표시하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026년은 오클랜드 결승과 그랜드슬램 성적만 있고 시즌 중반 이후 흐름(클레이 시즌 등)이 비어 있어 '요즘 어떤가'라는 질문에 답이 얇습니다.",
+          "fix": "ATP 기사로 확인되는 2026년 주요 결과(예: 부에노스아이레스 4강)를 날짜와 함께 한두 줄 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 2026년 항목",
+          "reason": "2026년 항목이 1월(유나이티드컵·오클랜드)에서 끝나 시즌 전체 서사가 부족합니다.",
+          "fix": "공식 기사로 확인되는 2026년 2월 이후 주요 성적을 1~2개 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bucharest-2025-final",
+          "url": "https://www.atptour.com/en/news/baez-cobolli-bucharest-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-20T21:02:00+09:00",
+          "claims": [
+            "2025년 4월 6일(일) 부쿠레슈티 결승 코볼리 6-4, 6-4 승(바에즈 결승 패배)",
+            "기사 속 '8개 타이틀' 표기는 다른 공식 자료와 불일치 — 페이지는 인용하지 않음"
+          ]
+        },
+        {
+          "id": "atp-ba-2026-notes",
+          "url": "https://www.atptour.com/-/media/6c7b2d127664433b90d2dd430f49dd99.pdf",
+          "official": true,
+          "checkedAt": "2026-12-20T21:02:00+09:00",
+          "claims": [
+            "2026년 2월 14일 기준 투어 결승 전적 7-5, 13번째 투어 결승 도전"
+          ]
+        },
+        {
+          "id": "rg-baez",
+          "url": "https://www.rolandgarros.com/en-us/players/40442-s.baez",
+          "official": true,
+          "checkedAt": "2026-12-20T21:02:00+09:00",
+          "claims": [
+            "(이전 리뷰 2026-12-20 19:45 검증 승계) 키 1.70m, 오른손, 최고 18위, 단식 타이틀 7·복식 0, 그랜드슬램 단식·복식 표"
+          ]
+        },
+        {
+          "id": "atp-bio-baez",
+          "url": "https://www.atptour.com/en/players/sebastian-baez/b0bi/bio",
+          "official": true,
+          "checkedAt": "2026-12-20T21:02:00+09:00",
+          "claims": [
+            "(이전 리뷰 검증 승계) 2018 주니어 1위, 2024년 6월 최고 18위, 2026 개막 7연승·오클랜드 결승"
+          ]
+        },
+        {
+          "id": "atp-finals-articles",
+          "url": "https://www.atptour.com/en/news/baez-muller-rio-de-janeiro-2025-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-20T21:02:00+09:00",
+          "claims": [
+            "(이전 리뷰 검증 승계) 2025 리우 뮐레르 6-2 6-3, 일곱 번째 타이틀, 결승 7-2; 나머지 결승(2022 산티아고·에스토릴·바스타드, 2024 산티아고, 2025 산티아고, 2026 오클랜드)도 이전 리뷰에서 ATP 기사로 확인"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/jordan-thompson",
+      "contentHash": "774e4ec386853a724d6f97bacd4c78a935785df15b1c975fb41777dad10b4e65",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "투어 단식 결승 4회(2019·2023 스헤르토헨보스 패, 2024 로스카보스 우승, 2024 애틀랜타 패)가 ATP 기사·미디어 노트의 상대·점수와 모두 일치하고, ATP 4강 기사의 '네 번째 투어 결승' 표현과도 맞습니다.",
+        "복식 결승 12회(우승 8, 준우승 4)가 전부 공식 자료와 일치합니다: 댈러스 미디어 노트의 '결승 전 2승 2패', 휴스턴 2024 '다섯 번째', 마드리드 '여섯 번째', 스헤르토헨보스 2025 '여덟 번째' 타이틀 표기로 누적이 맞물리고, 롤랑가로스 페이지의 복식 타이틀 8개와도 같습니다.",
+        "경기일을 기사 게시일이 아닌 실제 경기일로 적었습니다(로스카보스 단식 2월 24일 토, 복식 2월 25일 새벽 2시 55분 종료, 애틀랜타 2024 결승 29일 0시 37분 종료, 인디언웰스 2025 3월 15일 토, 스헤르토헨보스 2025 6월 14일 토, 윔블던 2024 7월 13일, US오픈 2024 9월 7일).",
+        "그랜드슬램 단식·복식 대회별 최고 성적과 해당 연도가 롤랑가로스 공식 페이지 연도별 표와 모든 행에서 일치합니다.",
+        "커리어 최고 단식 26위(2024년 11월)·복식 3위(2024년), 2017 퀸스 러키 루저로 머리 승리 등 바이오 사실이 정확합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "ATP 투어 복식·단식 결승 표, recentForm",
+          "reason": "2026년 1월 호주오픈 이후 투어 결승이 없다는 점을 공식 시즌 결과로 끝까지 확인할 수 없습니다(ATP 바이오 2026년 1월 18일 갱신, 롤랑가로스 페이지는 2026년 호주오픈만 표시, 2026년 6월 스헤르토헨보스 미디어 노트에 새 결승 없음). 반대 증거는 찾지 못했습니다.",
+          "fix": "2027 ATP 미디어 가이드(2026 시즌 결과)가 나오면 2026년 결승 0회를 확인해 표 캡션에 기준일과 함께 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "복식 결승 표 2017년 브리즈번 행",
+          "reason": "2017 브리즈번 우승은 휴스턴 2023 기사와 댈러스 미디어 노트의 간접 언급으로만 확인되고 결승 상대·점수를 보여 주는 직접 자료가 없습니다.",
+          "fix": "ATP 2017 브리즈번 복식 결승 기사나 브리즈번 미디어 노트를 찾아 상대·점수와 함께 출처를 붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "playStyle '경기 영상을 볼 때 적어 볼 항목'·recentForm",
+          "reason": "관찰 체크리스트는 톰슨 고유 정보가 아닌 일반론이고, 2026년 호주오픈 이후 공백(부상·출전 여부)은 설명이 없어 현재 상황을 알고 싶은 독자에게 답이 부족합니다.",
+          "fix": "체크리스트를 줄이고, 공식 자료로 확인되는 2025~2026년 출전 상황(예: 2025 윔블던 기권 이후 복귀 경과)을 날짜와 함께 한두 줄 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "복식 결승 표 2017 브리즈번·2024 휴스턴 행",
+          "reason": "2017 브리즈번은 상대·점수·날짜가, 2024 휴스턴은 경기 날짜가 빠져 다른 행보다 정보가 얇습니다.",
+          "fix": "공식 기사로 확인해 상대·점수·경기일을 채우세요(휴스턴 2024 결승은 토요일 경기)."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "복식 결승 표·FAQ",
+          "reason": "Sebastian Korda를 '서배스천 코다'로 표기해 국내에서 흔한 '세바스찬 코다' 표기와 달라 검색·인식에 불리합니다.",
+          "fix": "'세바스찬 코다(Sebastian Korda)'처럼 통용 표기로 바꾸거나 첫 등장에 병기하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "playStyle 후반",
+          "reason": "독자 질문(타이틀·결승·그랜드슬램 기록)과 무관한 동호인용 관찰 과제가 비중을 차지합니다.",
+          "fix": "관찰 과제를 한 문장으로 줄이고 기록 정보에 집중하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-thompson",
+          "url": "https://www.rolandgarros.com/en-us/players/28635-j.thompson",
+          "official": true,
+          "checkedAt": "2026-12-20T21:04:00+09:00",
+          "claims": [
+            "시드니, 1.82m, 오른손, 최고 단식 26·복식 3, 현재 순위 미표시",
+            "타이틀 단식 1·복식 8",
+            "그랜드슬램 단식·복식 연도별 표(2014~2026) — 페이지 표와 전부 일치"
+          ]
+        },
+        {
+          "id": "atp-bio-thompson",
+          "url": "https://www.atptour.com/en/players/jordan-thompson/tc61/bio",
+          "official": true,
+          "checkedAt": "2026-12-20T21:05:00+09:00",
+          "claims": [
+            "2026년 1월 18일 갱신",
+            "단식 최고 26위(2024년 11월), 복식 최고 3위(2024)",
+            "2017 퀸스 LL로 머리 승리, 2018 1-11·챌린저 52-17(결승 3-5), 2019 톱50·첫 결승, 2020 US오픈 4R, 2023 두 번째 결승·치치파스 승, 2024 로스카보스 단·복식, 파리 8강, US오픈 4R, US오픈 복식 우승, 윔블던 복식 결승(CP 3개), ATP 파이널스 복식 4강, 2025 윔블던 4R"
+          ]
+        },
+        {
+          "id": "atp-loscabos-2024",
+          "url": "https://www.atptour.com/en/news/thompson-ruud-los-cabos-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-20T21:05:00+09:00",
+          "claims": [
+            "토요일 밤 루드 6-3 7-6(4), 세 번째 투어 결승, 퍼셀과 복식 우승(에스코바르/네도베소프 7-5 7-6(2))"
+          ]
+        },
+        {
+          "id": "atp-loscabos-2024-3matches",
+          "url": "https://www.atptour.com/en/news/thompson-los-cabos-2024-three-matches-two-titles",
+          "official": true,
+          "checkedAt": "2026-12-20T21:09:00+09:00",
+          "claims": [
+            "복식 결승 2월 25일(일) 새벽 2시 55분 종료"
+          ]
+        },
+        {
+          "id": "atp-atlanta-2024-final",
+          "url": "https://www.atptour.com/en/news/nishioka-thompson-atlanta-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-20T21:05:00+09:00",
+          "claims": [
+            "니시오카 4-6 7-6(2) 6-2 승, 비로 중단 후 월요일 0시 37분 종료"
+          ]
+        },
+        {
+          "id": "atp-atlanta-2024-sf",
+          "url": "https://www.atptour.com/en/news/shang-thompson-atlanta-2024-sf",
+          "official": true,
+          "checkedAt": "2026-12-20T21:09:00+09:00",
+          "claims": [
+            "2024년 7월 27일(토) 커리어 네 번째 투어 결승 진출"
+          ]
+        },
+        {
+          "id": "atp-shertogenbosch-2026-notes",
+          "url": "https://www.atptour.com/-/media/d45e9df3f87a4f558da1eed673dee94f.pdf",
+          "official": true,
+          "checkedAt": "2026-12-20T21:05:00+09:00",
+          "claims": [
+            "2019 마나리노 7-6(7) 6-3, 2023 흐리크스포르 6-7(4) 7-6(3) 6-3, 2025 복식 에브던/톰슨 우승"
+          ]
+        },
+        {
+          "id": "atp-atlanta-2024-notes",
+          "url": "https://www.atptour.com/-/media/47476243929444639cdd200b47958982.pdf",
+          "official": true,
+          "checkedAt": "2026-12-20T21:06:00+09:00",
+          "claims": [
+            "2021 오펠카/시너 d. 존슨/톰슨 6-4 6-7(6) [10-3]",
+            "2023 래먼스/위드로 d. 퍼셀/톰슨 7-6(3) 7-6(4)"
+          ]
+        },
+        {
+          "id": "atp-dallas-2024-notes",
+          "url": "https://www.atptour.com/-/media/dbe73f4ce72f40938fcd7ce99509cc94.pdf",
+          "official": true,
+          "checkedAt": "2026-12-20T21:06:00+09:00",
+          "claims": [
+            "2024년 2월 11일 기준 톰슨 투어 복식 결승 2-2, 2017 브리즈번(코키나키스)·2023 휴스턴 타이틀"
+          ]
+        },
+        {
+          "id": "atp-houston-2023",
+          "url": "https://www.atptour.com/en/news/purcell-thompson-cash-patten-houston-2023-doubles-final",
+          "official": true,
+          "checkedAt": "2026-12-20T21:06:00+09:00",
+          "claims": [
+            "2023년 4월 9일(일) 캐시/패튼 4-6 6-4 10-5, 2017 브리즈번 이후 두 번째 타이틀"
+          ]
+        },
+        {
+          "id": "atp-wimbledon-2024-dbl",
+          "url": "https://www.atptour.com/en/news/wimbledon-doubles-final-2024-saturday",
+          "official": true,
+          "checkedAt": "2026-12-20T21:06:00+09:00",
+          "claims": [
+            "2024년 7월 13일(토) 헬리오바라/패튼 6-7(7) 7-6(8) 7-6(11-9), 챔피언십 포인트 3개 세이브"
+          ]
+        },
+        {
+          "id": "atp-dallas-2024",
+          "url": "https://www.atptour.com/en/news/cordoba-dallas-marseille-2024-week-6-doubles-report",
+          "official": true,
+          "checkedAt": "2026-12-20T21:07:00+09:00",
+          "claims": [
+            "일요일 결승 블럼버그/히지카타 6-4 2-6 10-8"
+          ]
+        },
+        {
+          "id": "atp-houston-2024",
+          "url": "https://www.atptour.com/en/news/houston-marrakech-2024-saturday-doubles-final",
+          "official": true,
+          "checkedAt": "2026-12-20T21:07:00+09:00",
+          "claims": [
+            "블럼버그/피어스 7-5 6-1, 다섯 번째 타이틀"
+          ]
+        },
+        {
+          "id": "atp-madrid-2024",
+          "url": "https://www.atptour.com/en/news/korda-thompson-madrid-2024-doubles-final",
+          "official": true,
+          "checkedAt": "2026-12-20T21:07:00+09:00",
+          "claims": [
+            "2024년 5월 4일(토) 베하르/파블라세크 6-3 7-6(7), 여섯 번째 타이틀"
+          ]
+        },
+        {
+          "id": "atp-uso-2024",
+          "url": "https://www.atptour.com/en/news/us-open-2024-doubles-final",
+          "official": true,
+          "checkedAt": "2026-12-20T21:07:00+09:00",
+          "claims": [
+            "2024년 9월 7일(토) 크라비츠/퓌츠 6-4 7-6(4)"
+          ]
+        },
+        {
+          "id": "atp-shertogenbosch-2025",
+          "url": "https://www.atptour.com/en/news/s-hertogenbosch-stuttgart-2025-doubles-finals",
+          "official": true,
+          "checkedAt": "2026-12-20T21:07:00+09:00",
+          "claims": [
+            "2025년 6월 14일(토) 캐시/글래스풀 6-4 3-6 10-7, 여덟 번째 복식 타이틀"
+          ]
+        },
+        {
+          "id": "atp-iw-2025",
+          "url": "https://www.atptour.com/en/news/arevalo-pavic-claim-indian-wells-doubles-title-2025",
+          "official": true,
+          "checkedAt": "2026-12-20T21:07:00+09:00",
+          "claims": [
+            "2025년 3월 15일(토) 아레발로/파비치 6-3 6-4"
+          ]
+        },
+        {
+          "id": "atp-media-guide-2026",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2026/2026-atp-media-guide-rankings-stats-results-updated.pdf",
+          "official": true,
+          "checkedAt": "2026-12-20T21:07:00+09:00",
+          "claims": [
+            "2025년 톰슨 투어 결승: 복식 인디언웰스(패)·스헤르토헨보스(우승), 단식 결승 없음(본문 앞 100,000자 범위)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-21T04:01:46+09:00",
+  "postReviewEdits": []
+}

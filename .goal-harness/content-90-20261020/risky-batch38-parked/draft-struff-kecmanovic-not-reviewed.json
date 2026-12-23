@@ -1,0 +1,407 @@
+{
+  "author": "Risky batch 38 ATP author P1 (executor)",
+  "createdAt": "2026-12-21T03:45:51+09:00",
+  "items": [
+    {
+      "route": "/players/jan-lennard-struff",
+      "readerQuestion": "얀레나르트 스트루프는 어떤 기록을 남겼고 최근 성적은 어떤가?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "jan-lennard-struff",
+          "field": "name",
+          "newValue": "얀레나르트 스트루프"
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "jan-lennard-struff",
+          "field": "longBio",
+          "newValue": "독일 바르슈타인 출신 오른손잡이 선수(키 1.93m)입니다. 2024년 뮌헨에서 테일러 프리츠를 이기고 첫 ATP 투어 단식 타이틀을 땄고, 2026년 윔블던에서 36세에 첫 그랜드슬램 8강에 올랐습니다. ATP 바이오 기준 단식 커리어 최고는 21위(2023년 6월)입니다."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "jan-lennard-struff",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2026년 윔블던에서 36세에 첫 그랜드슬램 8강에 오른 독일의 얀레나르트 스트루프, 2024년 뮌헨 ATP 투어 단식 타이틀.",
+            "whyNotable": "<p>얀레나르트 스트루프(Jan-Lennard Struff)는 독일 바르슈타인 출신의 오른손잡이 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/23386-jl.struff\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.93m, 최고 단식 순위 21위, 최고 복식 순위 21위, 현재 단식 순위 39위를 표시합니다(2026년 12월 20일 확인).</p><ul><li><a href=\"https://www.atptour.com/en/players/jan-lennard-struff/sl28/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 2026년 윔블던에서 8강에 올라, 오픈 시대 남자 선수 가운데 가장 많은 나이(36세)에 첫 그랜드슬램 8강에 오른 선수가 되었습니다.</li><li>2024년 4월 뮌헨 결승에서 테일러 프리츠(Taylor Fritz)를 7-5, 6-3으로 이기고 첫 ATP 투어 단식 타이틀을 땄습니다. ATP 기사는 이 결승이 그의 네 번째 투어 단식 결승이라고 적었습니다(<a href=\"https://www.atptour.com/en/news/fritz-struff-munich-2024-sunday-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>).</li><li>단식 커리어 최고는 2023년 6월의 21위입니다(ATP 바이오).</li></ul>",
+            "playStyle": "<p>이 페이지는 스트루프의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 기본 정보는 오른손잡이, 키 1.93m입니다(롤랑가로스 공식 선수 페이지).</p><p>복식 커리어 최고도 21위이고 2018년 호주오픈 남자 복식 4강에 올랐다는 점(롤랑가로스 공식 선수 페이지)에서, 단식과 복식을 함께 뛰어 온 선수라는 것을 알 수 있습니다(편집부 정리).</p><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>내 서비스 게임에서 첫 서비스가 들어갔을 때와 아닐 때 포인트를 따로 세기</li><li>랠리를 4회 이하, 5~8회, 9회 이상으로 나눠 누가 이겼는지 표시하기</li><li>브레이크 포인트 상황에서 어느 쪽으로 서비스를 넣었는지 적기</li></ul><p>이 항목은 관찰 기준의 예시일 뿐 선수를 평가한 결과가 아닙니다. 같은 표를 동호회 경기에 쓰면 내가 어디서 점수를 잃는지 알 수 있습니다.</p>",
+            "growthStory": "<p>ATP 바이오와 ATP 결승 기사에 적힌 주요 장면을 정리했습니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"얀레나르트 스트루프 ATP 투어 단식 결승(ATP 기사·바이오 기준, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>얀레나르트 스트루프 ATP 투어 단식 결승(ATP 기사·바이오 기준, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회</th><th scope=\"col\">결과</th></tr></thead><tbody><tr><th scope=\"row\">2021년</th><td>뮌헨</td><td>결승 진출(첫 투어 단식 결승, 홈 대회)</td></tr><tr><th scope=\"row\">2023년</th><td>마드리드 마스터스 1000</td><td>러키 루저로 출전해 결승 진출, 카를로스 알카라스(Carlos Alcaraz)에게 4-6, 6-3, 3-6 패배(2023년 5월 7일)</td></tr><tr><th scope=\"row\">2023년</th><td>슈투트가르트</td><td>결승 진출, 3세트 타이브레이크에서 챔피언십 포인트 1개를 잡고도 프랜시스 티아포(Frances Tiafoe)에게 6-4, 6-7(1), 6-7(8) 패배(2023년 6월 18일)</td></tr><tr><th scope=\"row\">2024년</th><td>뮌헨</td><td>우승, 테일러 프리츠에게 7-5, 6-3 승리(네 번째 결승, 첫 타이틀)</td></tr><tr><th scope=\"row\">2026년</th><td>브뤼셀</td><td>결승 진출, 탈론 흐리크스포르(Tallon Griekspoor)에게 6-4, 3-6, 4-6 패배</td></tr></tbody></table></div><p>ATP 기사(2024년 4월 21일)는 뮌헨 타이틀 전 세 번의 결승에서 모두 졌다고 적었고, ATP 바이오는 그가 역대 세 번째로 나이 많은 첫 ATP 타이틀 획득자가 되었다고 적었습니다.</p><h3>ATP 투어 복식 결승(ATP 기사로 확인한 경기)</h3><p>ATP 기사(2026년 6월)는 슈투트가르트 우승을 스트루프의 다섯 번째 ATP 투어 복식 타이틀로 적었습니다. 아래 표는 그 가운데 ATP 기사로 대회·상대를 확인한 결승만 담았습니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"얀레나르트 스트루프 ATP 투어 복식 결승(ATP 기사 기준, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>얀레나르트 스트루프 ATP 투어 복식 결승(ATP 기사 기준, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회·파트너</th><th scope=\"col\">결과</th></tr></thead><tbody><tr><th scope=\"row\">2018년</th><td>도쿄, 벤 매클라클런(Ben McLachlan)과</td><td>우승, 결승에서 레이븐 클라센(Raven Klaasen)·마이클 비너스(Michael Venus)에게 6-4, 7-5 승리(첫 투어 타이틀)</td></tr><tr><th scope=\"row\">2024년</th><td>두바이, 탈론 흐리크스포르(Tallon Griekspoor)와</td><td>우승, 결승(3월 2일)에서 이반 도디그(Ivan Dodig)·오스틴 크라이첵(Austin Krajicek)에게 6-4, 4-6, 10-6 승리(ATP 기사 기준 네 번째 투어 복식 타이틀)</td></tr><tr><th scope=\"row\">2026년</th><td>슈투트가르트, 야니크 한프만(Yannick Hanfmann)과</td><td>우승, 결승(6월 14일)에서 다닐 글린카(Daniil Glinka)·스테파노스 사켈라리디스(Stefanos Sakellaridis)에게 7-6(2), 3-6, 11-9 승리(다섯 번째 투어 복식 타이틀, 하드코트 밖 첫 타이틀)</td></tr></tbody></table></div><h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"얀레나르트 스트루프 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>얀레나르트 스트루프 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2018, 2024</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>4회전</td><td>2019, 2021</td></tr><tr><th scope=\"row\">윔블던</th><td>8강</td><td>2026</td></tr><tr><th scope=\"row\">US오픈</th><td>4회전</td><td>2025</td></tr></tbody></table></div><h3>그랜드슬램 복식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"얀레나르트 스트루프 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>얀레나르트 스트루프 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4강</td><td>2018</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2021</td></tr><tr><th scope=\"row\">윔블던</th><td>8강</td><td>2018</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2014, 2020, 2026</td></tr></tbody></table></div>",
+            "signatureMatch": {
+              "title": "2024 뮌헨 결승 vs 테일러 프리츠",
+              "date": "2024년 4월 21일",
+              "description": "스트루프는 홈 대회 뮌헨 결승에서 테일러 프리츠(Taylor Fritz)를 7-5, 6-3으로 이기고 첫 ATP 투어 단식 타이틀을 땄습니다. ATP 기사는 이 경기가 그의 네 번째 투어 단식 결승이었고, 앞선 세 번은 모두 졌다고 적었습니다. 영상을 볼 때는 1세트 5-5 이후 게임에서 첫 서비스 성공 여부를 세어 보세요(편집부 제안).",
+              "sourceUrl": "https://www.atptour.com/en/news/fritz-struff-munich-2024-sunday-final"
+            },
+            "fanAppeal": "<p>세 번의 결승에서 진 뒤 2024년에 첫 타이틀을 땄고, 2026년에는 36세에 첫 그랜드슬램 8강에 올랐습니다(ATP 바이오, <a href=\"https://www.atptour.com/en/news/fritz-struff-munich-2024-sunday-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>). 오랜 시간 투어에 남아 기록을 새로 쓰는 모습이 팬들이 그를 응원하는 이유 가운데 하나입니다(편집부 정리).</p><p>함께 볼 만한 프로필: <a href=\"/players/taylor-fritz\">테일러 프리츠</a>, <a href=\"/players/carlos-alcaraz\">카를로스 알카라스</a>, <a href=\"/players/frances-tiafoe\">프랜시스 티아포</a>, 2026년 브뤼셀 4강에서 이긴 <a href=\"/players/arthur-fils\">아서 필스</a>.</p>",
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 20일.</strong></p><ul><li>2026년 윔블던 단식 8강(ATP 바이오, 롤랑가로스 공식 선수 페이지).</li><li>2026년 10월 브뤼셀에서 4강에서 아서 필스를 이기고 결승에 올랐고, 10월 25일 결승에서 탈론 흐리크스포르에게 6-4, 3-6, 4-6으로 졌습니다(<a href=\"https://www.atptour.com/en/news/griekspoor-struff-brussels-2026-final-sunday\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>).</li><li>롤랑가로스 공식 선수 페이지(2026년 12월 20일 확인)는 현재 단식 순위를 39위로 표시합니다.</li></ul><p>순위는 매주 바뀌므로 <a href=\"https://www.atptour.com/en/players/jan-lennard-struff/sl28/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 사이트</a>에서 확인하세요.</p>",
+            "faq": [
+              {
+                "question": "스트루프의 ATP 투어 단식 타이틀은 몇 개인가요?",
+                "answer": "ATP 공식 자료로 확인한 타이틀은 2024년 뮌헨 1개입니다. 2026년 브뤼셀 결승 기사도 그가 두 번째 ATP 투어 타이틀에 도전했다고 적었습니다."
+              },
+              {
+                "question": "그랜드슬램 단식 최고 성적은요?",
+                "answer": "2026년 윔블던 8강입니다. 롤랑가로스는 2019년과 2021년 4회전, US오픈은 2025년 4회전, 호주오픈은 2018년과 2024년 2회전이 최고입니다(롤랑가로스 공식 선수 페이지)."
+              },
+              {
+                "question": "커리어 최고 순위는요?",
+                "answer": "ATP 바이오 기준 단식 21위(2023년 6월)입니다. 롤랑가로스 공식 선수 페이지는 복식 최고 순위도 21위로 표시합니다."
+              },
+              {
+                "question": "투어 단식 결승은 몇 번 올랐나요?",
+                "answer": "ATP 기사로 확인한 결승은 5번입니다. 2021년 뮌헨, 2023년 마드리드와 슈투트가르트, 2024년 뮌헨(우승), 2026년 브뤼셀입니다."
+              },
+              {
+                "question": "복식 타이틀도 있나요?",
+                "answer": "네. ATP 기사에 따르면 2026년 6월 슈투트가르트(야니크 한프만과)가 다섯 번째 ATP 투어 복식 타이틀입니다. 2018년 도쿄(벤 매클라클런과)가 첫 투어 타이틀이고, 2024년 두바이(탈론 흐리크스포르와)도 여기에 들어갑니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "jan-lennard-struff",
+          "field": "title",
+          "newValue": "얀레나르트 스트루프 프로필 | 2026 윔블던 8강·2024 뮌헨 타이틀·그랜드슬램 기록"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "jan-lennard-struff",
+          "field": "description",
+          "newValue": "독일 선수 얀레나르트 스트루프(Jan-Lennard Struff) 프로필. 2026 윔블던 8강, 2024 뮌헨 첫 ATP 투어 단식 타이틀, 투어 단식 결승 5회, 그랜드슬램 단식·복식 최고 성적을 ATP·롤랑가로스 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "jan-lennard-struff",
+          "field": "aliases",
+          "newValue": [
+            "얀레나르트 스트루프",
+            "얀 레나르트 슈트루프",
+            "스트루프",
+            "슈트루프",
+            "Jan-Lennard Struff"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "jan-lennard-struff",
+          "field": "focus",
+          "newValue": "2026 윔블던 8강, 2024 뮌헨 ATP 투어 단식 타이틀, ATP 투어 단식 결승, 그랜드슬램 단식·복식 최고 성적"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/jan-lennard-struff/sl28/bio",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "Career-high singles No. 21 in June 2023 after Stuttgart final",
+            "2021 Munich first ATP final",
+            "2023 Madrid Masters 1000 final as lucky loser",
+            "2024 Munich first title; third-oldest first-time ATP champion",
+            "R16 at Roland Garros 2019 and 2021, US Open 2025",
+            "2026 Wimbledon QF: oldest man in Open Era to reach first Grand Slam QF, at 36"
+          ],
+          "limitations": "Stored copy 2026-11-25 (bio updated 2026-08-27). No birth date. Does not give 2021 Munich opponent."
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/23386-jl.struff",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "Birthplace Warstein, height 1.93m, plays right",
+            "Best singles 21, best doubles 21, current singles 39",
+            "Grand Slam singles and doubles best results with years"
+          ],
+          "limitations": "Year lists read through a summarising fetch."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/fritz-struff-munich-2024-sunday-final",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "Beat Taylor Fritz 7-5, 6-3 on 21 April 2024",
+            "Fourth tour-level final, first title; lost 2023 Madrid final to Alcaraz as lucky loser and 2023 Stuttgart final to Tiafoe after holding a match point; 2021 Munich final"
+          ],
+          "limitations": "Does not name 2021 Munich opponent."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/griekspoor-struff-brussels-2026-final-sunday",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "Lost 2026 Brussels final to Tallon Griekspoor 4-6, 6-3, 6-4 (Griekspoor first) on 25 October 2026",
+            "Was seeking his second ATP Tour crown"
+          ],
+          "limitations": "No finals count."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/struff-fils-brussels-2026-saturday-sf",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "Beat Arthur Fils in Brussels 2026 semifinal"
+          ],
+          "limitations": "Search-result headline only; article body not opened."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/alcaraz-struff-madrid-2023-final-sunday",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2023년 5월 7일 마드리드 결승에서 카를로스 알카라스에게 4-6, 6-3, 3-6 패배"
+          ],
+          "limitations": "결승 한 경기 결과만 뒷받침"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/struff-tiafoe-stuttgart-2023-final-sunday",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2023년 슈투트가르트 결승에서 챔피언십 포인트 1개를 잡고도 프랜시스 티아포에게 6-4, 6-7(1), 6-7(8) 패배",
+            "2021년 뮌헨과 2023년 마드리드 결승 진출"
+          ],
+          "limitations": "결승 한 경기 결과만 뒷받침"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/tokyo-2018-doubles-final",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2018 Tokyo doubles title with Ben McLachlan vs Raven Klaasen/Michael Venus 6-4, 7-5; first tour-level title"
+          ],
+          "limitations": "No calendar date in text (year from event name 2018 Rakuten Japan Open)"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/dubai-acapulco-santiago-2024-week-9-doubles",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2024 Dubai doubles title with Griekspoor vs Dodig/Krajicek 6-4, 4-6, 10-6 on 2 March 2024",
+            "Struff has won four tour-level doubles titles"
+          ],
+          "limitations": "No list of the other titles or lost finals"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/hanfmann-struff-stuttgart-2026-doubles-final",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2026 Stuttgart doubles title with Hanfmann vs Glinka/Sakellaridis 7-6(2), 3-6, 11-9 on 14 June 2026",
+            "fifth ATP Tour doubles title, first on a surface other than hard"
+          ],
+          "limitations": "No list of earlier titles"
+        }
+      ],
+      "removedClaims": [
+        "기존 longBio·detailedProfile의 미검증 서술 전체",
+        "hexagonStats 점수",
+        "signatureMatch(날짜·상대 없는 기존 항목)",
+        "2021 뮌헨 결승 상대 니콜로즈 바실라시빌리(열어 본 공식 페이지 없음)"
+      ],
+      "notes": "렌더: 정적 폴더 src/app/players/jan-lennard-struff/page.tsx → PlayerArticlePage, male.ts 항목. 2021 뮌헨 결승 상대(알렉산더 즈베레프로 기억)는 공식 기사를 열지 않아 생략. 2024년 4월~2026년 10월 사이 다른 단식 결승(예: 2025년)과 투어 복식 결승은 ATP 뉴스로 전수 검색하지 못함 — 리뷰 전 확인 필요. 브뤼셀 4강 필스전은 검색 결과 제목만 확인(본문 미열람). 출생일 미기재. 이름: 저장된 name을 \"얀레나르트 스트루프\"로 바꾸는 change 포함(본문·SEO 표기 통일, 기존 표기는 aliases에 유지). [완성 단계 2026-12-20] 마드리드 2023·슈투트가르트 2023 점수를 ATP 결승 기사로 추가하고, 슈투트가르트를 '매치 포인트'에서 기사대로 '챔피언십 포인트 1개'로 고침. 2021 뮌헨 결승 상대 바실라시빌리는 ATP 검색 결과(경기 통계 페이지 제목 'N. Basilashvili vs. J. Struff Munich 2021 Finals'와 스페인어 ATP 기사 제목)로만 확인했고 본문·점수는 열지 못해 점수 없이 이름만 씀 — 리뷰어가 엄격하면 이름도 빼야 함. 2025년 단식 결승과 투어 복식 결승은 전수 확인하지 못함. 복식 결승 목록을 공식 자료로 완성하지 못했으므로 이 선수는 빼는 것을 권함. [C1 2026-12-20] 2021 뮌헨 결승 상대 이름은 연 공식 페이지가 없어 삭제(바이오 2026-08-27 갱신본에도 상대 없음). 복식 타이틀 3개(2018 도쿄, 2024 두바이, 2026 슈투트가르트)를 ATP 기사로 추가. INCOMPLETE: ATP 기사상 투어 복식 타이틀 5개 중 2개(2018년~2024년 2월 사이)와 패한 복식 결승 전체를 공식 페이지로 확인하지 못함. 2025년 단식 결승은 찾지 못함. 롤랑가로스 페이지는 이번 패스에서 다시 열지 못함. [P1 2026-12-20] ATP 바이오(2026-08-27 갱신본)에 2021 뮌헨 결승 상대·점수와 복식 기록이 없음을 다시 확인. 두바이 2024 기사(\"four tour-level doubles titles\")와 슈투트가르트 2026 기사(\"fifth ATP Tour doubles crown\")를 다시 열어 확인. ATP 뉴스 검색(4회)으로 2018~2024년 사이 나머지 타이틀 2개와 패한 복식 결승을 찾지 못함. 롤랑가로스 페이지 재확인 못 함. INCOMPLETE: 투어 복식 타이틀 5개 중 2개(2018년 10월~2024년 2월)와 패한 복식 결승 전체, 2021 뮌헨 단식 결승 상대·점수를 공식 페이지로 확인하지 못함."
+    },
+    {
+      "route": "/players/miomir-kecmanovic",
+      "readerQuestion": "미오미르 케츠마노비치는 어떤 타이틀과 그랜드슬램 기록을 가진 선수인가?",
+      "changes": [
+        {
+          "file": "src/data/players/male.ts",
+          "key": "miomir-kecmanovic",
+          "field": "name",
+          "newValue": "미오미르 케츠마노비치"
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "miomir-kecmanovic",
+          "field": "longBio",
+          "newValue": "세르비아 베오그라드 출신 오른손잡이 선수(키 1.82m)입니다. ATP 투어 단식 결승 5번 가운데 2020년 키츠뷔엘과 2025년 델레이비치에서 타이틀을 땄고, 복식에서도 2022년 로스카보스와 2025년 델레이비치 타이틀이 있습니다. ATP 바이오 기준 단식 커리어 최고는 27위(2023년 1월)입니다."
+        },
+        {
+          "file": "src/data/players/male.ts",
+          "key": "miomir-kecmanovic",
+          "field": "detailedProfile",
+          "newValue": {
+            "oneLineSummary": "2020년 키츠뷔엘과 2025년 델레이비치에서 ATP 투어 단식 타이틀을 딴 세르비아의 미오미르 케츠마노비치.",
+            "whyNotable": "<p>미오미르 케츠마노비치(Miomir Kecmanovic)는 세르비아 베오그라드 출신의 오른손잡이 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/38353-m.kecmanovic\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 키 1.82m, 최고 단식 순위 27위, 현재 단식 순위 63위, 최고 복식 순위 127위를 표시합니다(2026년 12월 20일 확인).</p><ul><li><a href=\"https://www.atptour.com/en/players/miomir-kecmanovic/ki95/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>에 따르면 단식 커리어 최고는 2023년 1월의 27위입니다.</li><li>ATP 투어 단식 타이틀은 2020년 키츠뷔엘(첫 타이틀)과 2025년 델레이비치입니다. 2025년 델레이비치 결승에서는 알레한드로 다비도비치 포키나(Alejandro Davidovich Fokina)를 상대로 챔피언십 포인트 2개를 막고 3-6, 6-1, 7-5로 이겼습니다(<a href=\"https://www.atptour.com/en/news/kecmanovic-davidovich-fokina-2025-delray-beach-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 결승 기사</a>).</li><li>주니어 시절 2015년 오렌지볼에서 우승했고 2016년을 주니어 세계 1위로 마쳤습니다(ATP 바이오).</li></ul>",
+            "playStyle": "<p>이 페이지는 케츠마노비치의 기술에 점수를 매기지 않습니다. 공식 자료로 확인한 기본 정보는 오른손잡이, 키 1.82m입니다(롤랑가로스 공식 선수 페이지).</p><p>ATP 바이오는 2022년에 개인 최다인 38승을 거둔 시즌을 가장 좋은 해로 꼽고, 그해 인디언웰스와 마이애미 마스터스 1000에서 모두 8강에 올랐다고 적었습니다.</p><h3>경기 영상을 볼 때 적어 볼 항목(편집부 정리)</h3><ul><li>내 서비스 게임에서 첫 서비스가 들어갔을 때와 아닐 때 포인트를 따로 세기</li><li>랠리를 4회 이하, 5~8회, 9회 이상으로 나눠 누가 이겼는지 표시하기</li><li>브레이크 포인트 상황에서 어느 쪽으로 서비스를 넣었는지 적기</li></ul><p>이 항목은 관찰 기준의 예시일 뿐 선수를 평가한 결과가 아닙니다. 같은 표를 동호회 경기에 쓰면 내가 어디서 점수를 잃는지 알 수 있습니다.</p>",
+            "growthStory": "<p>ATP 바이오와 ATP 결승 기사에 적힌 주요 장면을 정리했습니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"미오미르 케츠마노비치 주요 기록(ATP 공식 바이오·기사, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>미오미르 케츠마노비치 주요 기록(ATP 공식 바이오·기사, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">기록</th></tr></thead><tbody><tr><th scope=\"row\">2015년</th><td>오렌지볼 주니어 우승</td></tr><tr><th scope=\"row\">2016년</th><td>주니어 세계 1위로 시즌 마감</td></tr><tr><th scope=\"row\">2019년</th><td>안탈리아에서 첫 ATP 투어 단식 결승, 로렌초 소네고(Lorenzo Sonego)에게 7-6(5), 6-7(5), 1-6 패배(챔피언십 포인트를 잡았으나 역전패), 인디언웰스 8강(러키 루저), 넥스트 젠 ATP 파이널스 4강(우승자 야닉 시너에게 패배)</td></tr><tr><th scope=\"row\">2020년</th><td>키츠뷔엘에서 첫 ATP 투어 단식 타이틀, 결승에서 야니크 한프만(Yannick Hanfmann)에게 6-4, 6-4 승리</td></tr><tr><th scope=\"row\">2022년</th><td>호주오픈 4회전, 인디언웰스·마이애미 8강, 시즌 38승(개인 최다)</td></tr><tr><th scope=\"row\">2023년</th><td>1월 커리어 최고 27위, 델레이비치 결승(2월 19일 테일러 프리츠(Taylor Fritz)에게 0-6, 7-5, 2-6 패배), 에스토릴 결승(4월 9일 캐스퍼 루드(Casper Ruud)에게 2-6, 6-7(3) 패배)</td></tr><tr><th scope=\"row\">2025년</th><td>델레이비치 타이틀, 결승에서 다비도비치 포키나에게 3-6, 6-1, 7-5 승리</td></tr><tr><th scope=\"row\">2026년</th><td>아카풀코에서 당시 4위 알렉산더 즈베레프(Alexander Zverev)를 이김(바이오가 꼽은 최고의 승리)</td></tr></tbody></table></div><p>정리하면 ATP 기사로 확인한 투어 단식 결승은 5번(2019년 안탈리아, 2020년 키츠뷔엘 우승, 2023년 델레이비치, 2023년 에스토릴, 2025년 델레이비치 우승)이고 타이틀은 2개입니다.</p><h3>ATP 투어 복식 결승(ATP 기사로 확인한 경기)</h3><p>ATP 기사(2025년 2월)는 델레이비치 우승으로 그를 투어 복식 타이틀 2개, 투어 복식 결승 2승 1패로 적었습니다. 아래 표는 대회를 확인한 타이틀 2개입니다.</p><div class=\"table-wrapper\" role=\"region\" aria-label=\"미오미르 케츠마노비치 ATP 투어 복식 결승(ATP 기사 기준, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>미오미르 케츠마노비치 ATP 투어 복식 결승(ATP 기사 기준, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">연도</th><th scope=\"col\">대회·파트너</th><th scope=\"col\">결과</th></tr></thead><tbody><tr><th scope=\"row\">2022년</th><td>로스카보스, 윌리엄 블럼버그(William Blumberg)와</td><td>우승</td></tr><tr><th scope=\"row\">2025년</th><td>델레이비치, 브랜던 나카시마(Brandon Nakashima)와</td><td>우승, 결승(2월 16일)에서 크리스천 해리슨(Christian Harrison)·에번 킹(Evan King)에게 7-6(3), 1-6, 10-3 승리(같은 주 단식 타이틀과 함께)</td></tr></tbody></table></div><h3>그랜드슬램 단식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"미오미르 케츠마노비치 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>미오미르 케츠마노비치 그랜드슬램 단식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>4회전</td><td>2022, 2024</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전</td><td>2022</td></tr><tr><th scope=\"row\">윔블던</th><td>3회전</td><td>2022, 2024, 2025</td></tr><tr><th scope=\"row\">US오픈</th><td>2회전</td><td>2019, 2020, 2022, 2024</td></tr></tbody></table></div><h3>그랜드슬램 복식 최고 성적</h3><div class=\"table-wrapper\" role=\"region\" aria-label=\"미오미르 케츠마노비치 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)\" tabindex=\"0\"><table><caption>미오미르 케츠마노비치 그랜드슬램 복식 대회별 최고 성적(롤랑가로스 공식 선수 페이지, 2026년 12월 20일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">최고 성적</th><th scope=\"col\">해당 연도</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전</td><td>2021</td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전</td><td>2019, 2022</td></tr><tr><th scope=\"row\">US오픈</th><td>3회전</td><td>2019</td></tr></tbody></table></div><p>같은 페이지에 윔블던 복식 본선 기록은 표시되지 않습니다.</p>",
+            "signatureMatch": {
+              "title": "2025 델레이비치 결승 vs 알레한드로 다비도비치 포키나",
+              "date": "2025년 2월 16일",
+              "description": "케츠마노비치는 델레이비치 결승에서 알레한드로 다비도비치 포키나(Alejandro Davidovich Fokina)를 상대로 챔피언십 포인트 2개를 막고 3-6, 6-1, 7-5로 이겨 두 번째 ATP 투어 단식 타이틀을 땄습니다(ATP 기사). 영상을 볼 때는 3세트 막판 챔피언십 포인트 상황에서 랠리 길이를 세어 보세요(편집부 제안).",
+              "sourceUrl": "https://www.atptour.com/en/news/kecmanovic-davidovich-fokina-2025-delray-beach-final"
+            },
+            "fanAppeal": "<p>주니어 세계 1위(2016년)로 시작해 2025년 델레이비치 결승에서 챔피언십 포인트 2개를 막고 타이틀을 딴 뒤 같은 대회 복식 타이틀까지 딴 장면이 대표적인 이야기입니다(ATP 바이오, <a href=\"https://www.atptour.com/en/news/kecmanovic-davidovich-fokina-2025-delray-beach-final\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 기사</a>, 편집부 정리).</p><p>함께 볼 만한 프로필: <a href=\"/players/jannik-sinner\">야닉 시너</a>, <a href=\"/players/taylor-fritz\">테일러 프리츠</a>, <a href=\"/players/casper-ruud\">캐스퍼 루드</a>, <a href=\"/players/alexander-zverev\">알렉산더 즈베레프</a>.</p>",
+            "recentForm": "<p><strong>자료 확인: 2026년 12월 20일.</strong></p><ul><li>2026년 아카풀코에서 당시 4위 알렉산더 즈베레프를 이겼습니다(ATP 바이오).</li><li>2026년 롤랑가로스 단식은 2회전이었습니다(롤랑가로스 공식 선수 페이지).</li><li>롤랑가로스 공식 선수 페이지(2026년 12월 20일 확인)는 현재 단식 순위를 63위로 표시합니다.</li></ul><p>순위는 매주 바뀌므로 <a href=\"https://www.atptour.com/en/players/miomir-kecmanovic/ki95/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 사이트</a>에서 확인하세요.</p>",
+            "faq": [
+              {
+                "question": "케츠마노비치의 ATP 투어 단식 타이틀은요?",
+                "answer": "2020년 키츠뷔엘과 2025년 델레이비치, 2개입니다(ATP 바이오·기사)."
+              },
+              {
+                "question": "투어 단식 결승은 몇 번 올랐나요?",
+                "answer": "ATP 기사로 확인한 결승은 5번입니다. 2019년 안탈리아(로렌초 소네고에게 패배), 2020년 키츠뷔엘(우승), 2023년 델레이비치와 에스토릴(결승 진출), 2025년 델레이비치(우승)입니다."
+              },
+              {
+                "question": "커리어 최고 순위는요?",
+                "answer": "ATP 바이오 기준 단식 27위(2023년 1월)입니다."
+              },
+              {
+                "question": "그랜드슬램 단식 최고 성적은요?",
+                "answer": "호주오픈 4회전(2022년, 2024년)입니다. 롤랑가로스는 2022년 3회전, 윔블던은 2022·2024·2025년 3회전, US오픈은 2회전이 최고입니다(롤랑가로스 공식 선수 페이지)."
+              },
+              {
+                "question": "주니어 시절 성적은요?",
+                "answer": "ATP 바이오에 따르면 2015년 오렌지볼 주니어 타이틀을 땄고 2016년을 주니어 세계 1위로 마쳤습니다."
+              },
+              {
+                "question": "복식 타이틀도 있나요?",
+                "answer": "네. ATP 기사에 따르면 2022년 로스카보스(윌리엄 블럼버그와)와 2025년 델레이비치(브랜던 나카시마와)에서 투어 복식 타이틀을 땄습니다."
+              }
+            ]
+          }
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "miomir-kecmanovic",
+          "field": "title",
+          "newValue": "미오미르 케츠마노비치 프로필 | ATP 투어 단식 2승·2025 델레이비치·그랜드슬램 기록"
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "miomir-kecmanovic",
+          "field": "description",
+          "newValue": "세르비아 선수 미오미르 케츠마노비치(Miomir Kecmanovic) 프로필. 2020 키츠뷔엘·2025 델레이비치 ATP 투어 단식 타이틀, 투어 단식 결승 5회, 복식 타이틀, 커리어 최고 27위, 그랜드슬램 단식·복식 최고 성적을 ATP·롤랑가로스 공식 자료로 정리했습니다."
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "miomir-kecmanovic",
+          "field": "aliases",
+          "newValue": [
+            "미오미르 케츠마노비치",
+            "미오미르 케크마노비치",
+            "케츠마노비치",
+            "Miomir Kecmanovic"
+          ]
+        },
+        {
+          "file": "src/lib/player-search-seo.ts",
+          "key": "miomir-kecmanovic",
+          "field": "focus",
+          "newValue": "2020 키츠뷔엘·2025 델레이비치 ATP 투어 단식 타이틀, 커리어 최고 27위, 그랜드슬램 단식·복식 최고 성적"
+        }
+      ],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/players/miomir-kecmanovic/ki95/bio",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "Career-high No. 27 in January 2023",
+            "Titles 2020 Kitzbuhel and 2025 Delray Beach; lost 2023 finals Delray Beach (Fritz) and Estoril (Ruud)",
+            "2022 AO R4; IW QF 2019 (lucky loser) and 2022, Miami QF 2022; 38 wins in 2022",
+            "Beat No. 4 Zverev at 2026 Acapulco",
+            "2019 Next Gen ATP Finals SF lost to Sinner",
+            "2015 Orange Bowl; 2016 year-end junior No. 1"
+          ],
+          "limitations": "Stored copy 2026-12-02 (updated 2026-08-28). No birth date; Kitzbuhel final opponent not named."
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/players/38353-m.kecmanovic",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "Birthplace Belgrade, height 1.82m, plays right",
+            "Best singles 27, current 63, best doubles 127",
+            "Grand Slam singles and doubles best results with years; RG 2026 2nd round"
+          ],
+          "limitations": "Read through a summarising fetch."
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/kecmanovic-davidovich-fokina-2025-delray-beach-final",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "Beat Davidovich Fokina 3-6, 6-1, 7-5 on 16 February 2025, saving two championship points",
+            "second ATP Tour title, first since Kitzbuhel 2020; runner-up in Delray Beach and Estoril in 2023"
+          ],
+          "limitations": "Does not mention the Antalya final"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/kecmanovic-hanfmann-kitzbuhel-2020-sunday",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2020년 키츠뷔엘 결승에서 야니크 한프만에게 6-4, 6-4 승리"
+          ],
+          "limitations": "기사에 날짜는 '일요일'로만 적힘"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/fritz-kecmanovic-delray-beach-2023-final",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2023년 2월 19일 델레이비치 결승에서 테일러 프리츠에게 0-6, 7-5, 2-6 패배"
+          ],
+          "limitations": "결승 한 경기 결과만 뒷받침"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/ruud-kecmanovic-estoril-2023-final",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2023년 4월 9일 에스토릴 결승에서 캐스퍼 루드에게 2-6, 6-7(3) 패배"
+          ],
+          "limitations": "결승 한 경기 결과만 뒷받침"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/kecmanovic-sonego-antalya-2019-final",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "Lorenzo Sonego beat Kecmanovic 6-7(5), 7-6(5), 6-1 in the Antalya final after saving championship point",
+            "Kecmanovic was playing his maiden ATP Tour championship match"
+          ],
+          "limitations": "Article text gives no year or calendar date; 2019 taken from the ATP article URL and fits \"maiden final\" before 2020 Kitzbuhel"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/kecmanovic-nakashima-delray-beach-2025-doubles-final",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "2025 Delray Beach doubles title with Brandon Nakashima, beat Christian Harrison/Evan King 7-6(3), 1-6, 10-3 in a Sunday final (article dated 17 February 2025, so the final was Sunday 16 February 2025)",
+            "Kecmanovic now a two-time ATP Tour doubles champion, 2-1 in tour-level finals; won 2022 Los Cabos with William Blumberg"
+          ],
+          "limitations": "Does not name the lost doubles final or 2022 Los Cabos opponents"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/miomir-kecmanovic-feature-august-2019",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "Antalya was Kecmanovic's biggest moment of the year (2019 article): his first ATP Tour final, lost to Lorenzo Sonego after holding championship point"
+          ],
+          "limitations": "Year is from the August 2019 article's 'this year' framing; no score"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/sonego-first-time-winner-spotlight-antalya-2019",
+          "checkedAt": "2026-12-20",
+          "claims": [
+            "Sonego faced championship point against Miomir Kecmanovic in the Antalya final; article set in 2019 season"
+          ],
+          "limitations": "No calendar date"
+        }
+      ],
+      "removedClaims": [
+        "기존 미검증 서술 전체",
+        "hexagonStats",
+        "날짜 없는 signatureMatch",
+        "델레이비치 2025 기사가 '4번 결승, 2번 우승'으로 적었다는 문장(기사에 없음)"
+      ],
+      "notes": "렌더: 정적 폴더 src/app/players/miomir-kecmanovic/page.tsx → PlayerArticlePage, male.ts 항목. 2025년 2월 이후(2026 포함) 추가 단식 결승 여부와 투어 복식 결승(검색 결과 제목에 2025 델레이비치 복식 타이틀 with Brandon Nakashima가 보였으나 본문 미열람으로 본문에 쓰지 않음)은 리뷰 전 ATP 뉴스로 확인 필요. 키츠뷔엘 2020 결승 상대 미확인으로 생략. 출생일 미기재. 이름: 저장된 name을 \"미오미르 케츠마노비치\"로 바꾸는 change 포함(본문·SEO 표기 통일, 기존 표기는 aliases에 유지). [완성 단계 2026-12-20] 단식 결승 4회(2020 키츠뷔엘 우승, 2023 델레이비치·에스토릴 결승, 2025 델레이비치 우승) 전부 ATP 결승 기사로 상대·점수 확인 — 델레이비치 2025 기사의 '4번 결승, 2번 우승'과 일치. 2026년 ATP 검색에서 투어 단식 결승은 찾지 못함(발렌시아 챌린저 175 타이틀 기사는 제목만 봐서 본문에 쓰지 않음). 경고: 2025 델레이비치 복식 타이틀(브랜던 나카시마와, 검색 제목)과 기타 투어 복식 결승은 본문을 열지 못해 목록에 없음 — 복식 결승 목록이 불완전하므로 이 선수는 빼는 것을 권함. [C1 2026-12-20] 누락됐던 2019년 안탈리아 단식 결승(소네고에게 패배, ATP 기사 '첫 투어 결승')을 추가해 단식 결승 5회·타이틀 2개로 고침. A2의 '4번 결승, 2번 우승' 문장은 기사에 없어 삭제. 안탈리아 연도 2019는 기사 본문이 아니라 ATP 기사 URL에서 온 것 — 리뷰 전 확인 권장. 복식 타이틀 2개(2022 로스카보스, 2025 델레이비치) 추가. INCOMPLETE: ATP 기사상 복식 결승 2승 1패 중 패한 결승 1개(2025년 2월 이전)와 2025년 2월 이후 복식 결승을 공식 페이지로 확인하지 못함. 2026년 투어 단식 결승은 바이오(2026-08-28 갱신)와 검색에서 찾지 못함. 롤랑가로스 페이지는 이번 패스에서 다시 열지 못함. [P1 2026-12-20] 안탈리아 결승 연도 2019를 ATP 기사 본문으로 확인(2019년 8월 특집 기사가 안탈리아를 \"올해\" 가장 큰 순간이자 첫 투어 결승으로 적음; 소네고 First-Time Winner Spotlight도 2019 시즌). 델레이비치 2025 복식 결승 날짜를 기사 게시일(2월 17일)이 아니라 경기일인 일요일 2월 16일로 고침. ATP 바이오(2026-08-28 갱신본)에는 복식 기록 없음. 2026년 단식은 발렌시아 챌린저 175 타이틀 기사 제목만 봤고 열지 않아 본문에 없음. 롤랑가로스 페이지 재확인 못 함. INCOMPLETE: ATP 기사상 복식 결승 2승 1패 중 패한 결승 1개(2025년 2월 이전)를 찾지 못했고, 2025년 2월 이후 투어 복식 결승 여부를 공식 페이지로 확인하지 못함."
+    }
+  ]
+}
