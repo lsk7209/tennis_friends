@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:38:09.207Z",
+  "updatedAt": "2026-12-14T04:23:07.030Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -37214,9 +37214,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 5 self-call author (executor)",
+      "readerQuestion": "심판 없는 동호인 경기에서 라인 콜 기준은 무엇이고, 경기 시작 전에 상대와 무엇을 맞춰 두면 좋을까?",
       "differentiation": null,
       "before": {
         "contentHash": "7b6d222b8442aca0f224c8ebb3e24ef863f4ceb09c5587b9649bbaf2bef379be",
@@ -37226,18 +37226,71 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "9e366eacd4ea509368a4201c4bf05f123e351b0031934368f868d609c5b73cb5",
-        "scores": {},
-        "score": null,
+        "contentHash": "28b21b4f6446c96e20da12caa5ffc000fc96dc1c08bb1d0683d256f05a5d8994",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "제12조 라인에 닿은 공은 그 라인이 둘러싼 코트에 닿은 것으로 봄(원문 확인)",
+            "부록 I~XII 목록: 부록 V는 Advertising, 부록 VI 대체 절차·점수 방식, 부록 VII 코트 오피셜 역할",
+            "부록 VII: 라인 심판이 콜하지 못하고 주심도 사실 판단을 못 하면 포인트 다시",
+            "'unofficiated/without officials/self-call' 등 심판 없는 경기 셀프콜 절차 조항은 2026년판에 없음(검색 확인) — 페이지의 '찾지 못했다' 서술과 일치",
+            "제29조: 원칙적으로 경기는 연속, 포인트 사이 최대 25초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "2026 Edition(© 2026 USTA) 확인",
+            "Part 2 The Code 목차 1~46번 제목 확인: 5·6·7·8·9·10·11·12·13·14·15·16·17·18·21·24·28·31·32·33·41번 제목이 페이지 인용과 일치",
+            "본문은 WebFetch 변환이 12만 자에서 잘려 reviewer도 읽지 못함(오프셋 100000 이후는 Part 1 부록)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/es/content/dam/usta/sections/midwest/pdfs/mid-south-illinois/2023-league/TheCode.pdf",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "1·2·5·6·7·8·9·10·11·12·13·14·15·16·17·18·21·24·28·31·32·33·41번 본문을 직접 대조: 페이지 인용 내용과 일치",
+            "12번 서브 예외(네트 맞은 서브 폴트 콜 번복 시 서브 두 번), 21번 상대는 네트를 넘어 자국 확인 불가, 28번 'rudeness ... form of gamesmanship', 41번 'a pattern of bad calls'·경기 거부 가능 확인",
+            "문서에 발행 연도 표기 없음('This edition of The Code is an adaptation of the original')"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tennis-rules/national/what-s-the-score.html",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "usta.com 본사 페이지가 스코어 분쟁 3단계를 The Code 32번으로 소개 — 32번 내용 교차 확인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T13:20:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json",
+        "contentHash": "28b21b4f6446c96e20da12caa5ffc000fc96dc1c08bb1d0683d256f05a5d8994"
       },
       "checks": [],
       "deployment": {
@@ -37251,7 +37304,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -37265,9 +37318,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 5 self-call author (executor)",
+      "readerQuestion": "셀프콜 경기에서 콜을 침착하고 정확하게 하는 습관을 파트너와 20분 안에 어떻게 연습할까?",
       "differentiation": null,
       "before": {
         "contentHash": "8e62960f5b159159561080fb803a658e63bedcb4ae56fff94eddb46fac3d45b3",
@@ -37277,18 +37330,71 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "b3741df76edbdfa4b02370eae42d847a65fdb09b8447bfdc39da735319178125",
-        "scores": {},
-        "score": null,
+        "contentHash": "8cfe5b48341971b7b69479139f561fe3a30ef0a68b9b626e7523a6a98e534064",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "제12조 라인에 닿은 공은 그 라인이 둘러싼 코트에 닿은 것으로 봄(원문 확인)",
+            "부록 I~XII 목록: 부록 V는 Advertising, 부록 VI 대체 절차·점수 방식, 부록 VII 코트 오피셜 역할",
+            "부록 VII: 라인 심판이 콜하지 못하고 주심도 사실 판단을 못 하면 포인트 다시",
+            "'unofficiated/without officials/self-call' 등 심판 없는 경기 셀프콜 절차 조항은 2026년판에 없음(검색 확인) — 페이지의 '찾지 못했다' 서술과 일치",
+            "제29조: 원칙적으로 경기는 연속, 포인트 사이 최대 25초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "2026 Edition(© 2026 USTA) 확인",
+            "Part 2 The Code 목차 1~46번 제목 확인: 5·6·7·8·9·10·11·12·13·14·15·16·17·18·21·24·28·31·32·33·41번 제목이 페이지 인용과 일치",
+            "본문은 WebFetch 변환이 12만 자에서 잘려 reviewer도 읽지 못함(오프셋 100000 이후는 Part 1 부록)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/es/content/dam/usta/sections/midwest/pdfs/mid-south-illinois/2023-league/TheCode.pdf",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "1·2·5·6·7·8·9·10·11·12·13·14·15·16·17·18·21·24·28·31·32·33·41번 본문을 직접 대조: 페이지 인용 내용과 일치",
+            "12번 서브 예외(네트 맞은 서브 폴트 콜 번복 시 서브 두 번), 21번 상대는 네트를 넘어 자국 확인 불가, 28번 'rudeness ... form of gamesmanship', 41번 'a pattern of bad calls'·경기 거부 가능 확인",
+            "문서에 발행 연도 표기 없음('This edition of The Code is an adaptation of the original')"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tennis-rules/national/what-s-the-score.html",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "usta.com 본사 페이지가 스코어 분쟁 3단계를 The Code 32번으로 소개 — 32번 내용 교차 확인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T13:20:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json",
+        "contentHash": "8cfe5b48341971b7b69479139f561fe3a30ef0a68b9b626e7523a6a98e534064"
       },
       "checks": [],
       "deployment": {
@@ -37302,7 +37408,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -37316,9 +37422,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 5 self-call author (executor)",
+      "readerQuestion": "셀프콜을 처음 하는 사람과 익숙한 사람은 각각 어떤 규범을 다시 확인해야 하고, 구력 차이가 나는 상대와는 어떻게 맞출까?",
       "differentiation": null,
       "before": {
         "contentHash": "c1e2eeb9c9f027b6440d610abdb734678ef61147f421c3f1bb8edf1ce2fd55df",
@@ -37328,18 +37434,71 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5abb177eefea0620119fdfee40c4bcdfdecda0f66677ec18d542cc7720695e54",
-        "scores": {},
-        "score": null,
+        "contentHash": "cd509ce2e33120e43e4e0b9b5cc8a8b06a91119471d12c7ac3d206ff89906309",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "제12조 라인에 닿은 공은 그 라인이 둘러싼 코트에 닿은 것으로 봄(원문 확인)",
+            "부록 I~XII 목록: 부록 V는 Advertising, 부록 VI 대체 절차·점수 방식, 부록 VII 코트 오피셜 역할",
+            "부록 VII: 라인 심판이 콜하지 못하고 주심도 사실 판단을 못 하면 포인트 다시",
+            "'unofficiated/without officials/self-call' 등 심판 없는 경기 셀프콜 절차 조항은 2026년판에 없음(검색 확인) — 페이지의 '찾지 못했다' 서술과 일치",
+            "제29조: 원칙적으로 경기는 연속, 포인트 사이 최대 25초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "2026 Edition(© 2026 USTA) 확인",
+            "Part 2 The Code 목차 1~46번 제목 확인: 5·6·7·8·9·10·11·12·13·14·15·16·17·18·21·24·28·31·32·33·41번 제목이 페이지 인용과 일치",
+            "본문은 WebFetch 변환이 12만 자에서 잘려 reviewer도 읽지 못함(오프셋 100000 이후는 Part 1 부록)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/es/content/dam/usta/sections/midwest/pdfs/mid-south-illinois/2023-league/TheCode.pdf",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "1·2·5·6·7·8·9·10·11·12·13·14·15·16·17·18·21·24·28·31·32·33·41번 본문을 직접 대조: 페이지 인용 내용과 일치",
+            "12번 서브 예외(네트 맞은 서브 폴트 콜 번복 시 서브 두 번), 21번 상대는 네트를 넘어 자국 확인 불가, 28번 'rudeness ... form of gamesmanship', 41번 'a pattern of bad calls'·경기 거부 가능 확인",
+            "문서에 발행 연도 표기 없음('This edition of The Code is an adaptation of the original')"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tennis-rules/national/what-s-the-score.html",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "usta.com 본사 페이지가 스코어 분쟁 3단계를 The Code 32번으로 소개 — 32번 내용 교차 확인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T13:20:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json",
+        "contentHash": "cd509ce2e33120e43e4e0b9b5cc8a8b06a91119471d12c7ac3d206ff89906309"
       },
       "checks": [],
       "deployment": {
@@ -37353,7 +37512,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -37367,9 +37526,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 5 self-call author (executor)",
+      "readerQuestion": "셀프콜 경기에서 콜이나 스코어가 엇갈린 뒤 무엇을 어떻게 기록해야 다음 경기에 쓸 수 있을까?",
       "differentiation": null,
       "before": {
         "contentHash": "cc85558bd34ca67d21d58e3ddd6b8329085020acb1d29a893d8e90a6f1d1df11",
@@ -37379,18 +37538,71 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c0d2594ee715afde6c70e6d060c12eff89d4ce90a53c540bef7256122fe1c6aa",
-        "scores": {},
-        "score": null,
+        "contentHash": "2b1d8ace07ccc73bce2c3f2b30edd92f0611f783da3420954419420401e7399c",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "제12조 라인에 닿은 공은 그 라인이 둘러싼 코트에 닿은 것으로 봄(원문 확인)",
+            "부록 I~XII 목록: 부록 V는 Advertising, 부록 VI 대체 절차·점수 방식, 부록 VII 코트 오피셜 역할",
+            "부록 VII: 라인 심판이 콜하지 못하고 주심도 사실 판단을 못 하면 포인트 다시",
+            "'unofficiated/without officials/self-call' 등 심판 없는 경기 셀프콜 절차 조항은 2026년판에 없음(검색 확인) — 페이지의 '찾지 못했다' 서술과 일치",
+            "제29조: 원칙적으로 경기는 연속, 포인트 사이 최대 25초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "2026 Edition(© 2026 USTA) 확인",
+            "Part 2 The Code 목차 1~46번 제목 확인: 5·6·7·8·9·10·11·12·13·14·15·16·17·18·21·24·28·31·32·33·41번 제목이 페이지 인용과 일치",
+            "본문은 WebFetch 변환이 12만 자에서 잘려 reviewer도 읽지 못함(오프셋 100000 이후는 Part 1 부록)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/es/content/dam/usta/sections/midwest/pdfs/mid-south-illinois/2023-league/TheCode.pdf",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "1·2·5·6·7·8·9·10·11·12·13·14·15·16·17·18·21·24·28·31·32·33·41번 본문을 직접 대조: 페이지 인용 내용과 일치",
+            "12번 서브 예외(네트 맞은 서브 폴트 콜 번복 시 서브 두 번), 21번 상대는 네트를 넘어 자국 확인 불가, 28번 'rudeness ... form of gamesmanship', 41번 'a pattern of bad calls'·경기 거부 가능 확인",
+            "문서에 발행 연도 표기 없음('This edition of The Code is an adaptation of the original')"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tennis-rules/national/what-s-the-score.html",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "usta.com 본사 페이지가 스코어 분쟁 3단계를 The Code 32번으로 소개 — 32번 내용 교차 확인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T13:20:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json",
+        "contentHash": "2b1d8ace07ccc73bce2c3f2b30edd92f0611f783da3420954419420401e7399c"
       },
       "checks": [],
       "deployment": {
@@ -37404,7 +37616,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -37418,9 +37630,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 5 self-call author (executor)",
+      "readerQuestion": "셀프콜 경기에서 콜이 엇갈렸을 때 상황을 키우는 행동은 무엇이고, 대신 어떻게 말하고 행동하면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "0f6342b61da28bcb00840258ad63f161f6b259dcb81ce9e1948af342945d3639",
@@ -37430,18 +37642,71 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "46d1320b123d87a41c1ed06cf923fa0d148e3c52758d90d854b5d7b885706083",
-        "scores": {},
-        "score": null,
+        "contentHash": "ce63af42164d6effdd6e36ac6e37dbc53b673953a5e71ee62ce2c47d72641dcf",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "제12조 라인에 닿은 공은 그 라인이 둘러싼 코트에 닿은 것으로 봄(원문 확인)",
+            "부록 I~XII 목록: 부록 V는 Advertising, 부록 VI 대체 절차·점수 방식, 부록 VII 코트 오피셜 역할",
+            "부록 VII: 라인 심판이 콜하지 못하고 주심도 사실 판단을 못 하면 포인트 다시",
+            "'unofficiated/without officials/self-call' 등 심판 없는 경기 셀프콜 절차 조항은 2026년판에 없음(검색 확인) — 페이지의 '찾지 못했다' 서술과 일치",
+            "제29조: 원칙적으로 경기는 연속, 포인트 사이 최대 25초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "2026 Edition(© 2026 USTA) 확인",
+            "Part 2 The Code 목차 1~46번 제목 확인: 5·6·7·8·9·10·11·12·13·14·15·16·17·18·21·24·28·31·32·33·41번 제목이 페이지 인용과 일치",
+            "본문은 WebFetch 변환이 12만 자에서 잘려 reviewer도 읽지 못함(오프셋 100000 이후는 Part 1 부록)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/es/content/dam/usta/sections/midwest/pdfs/mid-south-illinois/2023-league/TheCode.pdf",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "1·2·5·6·7·8·9·10·11·12·13·14·15·16·17·18·21·24·28·31·32·33·41번 본문을 직접 대조: 페이지 인용 내용과 일치",
+            "12번 서브 예외(네트 맞은 서브 폴트 콜 번복 시 서브 두 번), 21번 상대는 네트를 넘어 자국 확인 불가, 28번 'rudeness ... form of gamesmanship', 41번 'a pattern of bad calls'·경기 거부 가능 확인",
+            "문서에 발행 연도 표기 없음('This edition of The Code is an adaptation of the original')"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tennis-rules/national/what-s-the-score.html",
+          "checkedAt": "2026-12-14T13:20:00+09:00",
+          "claims": [
+            "usta.com 본사 페이지가 스코어 분쟁 3단계를 The Code 32번으로 소개 — 32번 내용 교차 확인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T13:20:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-selfcall-editorial-review.json",
+        "contentHash": "ce63af42164d6effdd6e36ac6e37dbc53b673953a5e71ee62ce2c47d72641dcf"
       },
       "checks": [],
       "deployment": {
@@ -37455,7 +37720,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -37469,9 +37734,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 5 court-noshow author (executor)",
+      "readerQuestion": "공공 코트나 동호회 코트를 예약하기 전에 노쇼·취소 문제를 피하려면 무엇을 어디서 확인해야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "86178f01c5be3a1ed490f58713efe98ea937dc2bc723fac5919db1137aa2fbb4",
@@ -37481,18 +37746,55 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "cab2abe66d47e2a01f9fa14802f1d76b92fc607e5a06024484c988d03e743ef9",
-        "scores": {},
-        "score": null,
+        "contentHash": "82c39be0cdfd2fff800692a0461ffc84a122d575ce1bbae8a56f391b618274c1",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251222165235004651",
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "A코트 취소기한·환불 공제율·2시간 입금·변경 불가·우천 규정·양도 금지·예약자 본인 확인",
+            "이용기간 2026.01.01~2026.09.30, 예약마감 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S211228114752595461",
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "B코트 서비스종료, 취소기간 '이용기간시작일 10일 전까지'(본문은 7일 전 30%·2일 전 80% 공제, 하루 전·당일 불가)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://mediahub.seoul.go.kr/archives/2000926",
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "2021-03-19 기사: 서울시 산하기관·25개 자치구 공공서비스 온라인 예약·결제, 체육시설(축구장, 테니스장 등)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T13:25:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json",
+        "contentHash": "82c39be0cdfd2fff800692a0461ffc84a122d575ce1bbae8a56f391b618274c1"
       },
       "checks": [],
       "deployment": {
@@ -37506,7 +37808,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -37520,9 +37822,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 5 court-noshow author (executor)",
+      "readerQuestion": "코트 예약 당일 늦어지거나 못 가게 됐을 때 노쇼가 되지 않으려면 출발 전에 무엇을 어떤 순서로 해야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "542a316968bacaa7120e1e382accd879b17567948e9d7883797aebc40b5cd48a",
@@ -37532,18 +37834,57 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6dba62743ed5fba4d11fd43a5031395e1dd69781068944b8e63a2b84ffb3e796",
-        "scores": {},
-        "score": null,
+        "contentHash": "0e4213121c90e2be352341961ec4fafc416e834a59608b178ee74842cd431fd6",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251222165235004651",
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "취소기한 이용기간시작일 1일 전까지, 우천 당일 취소·2시간 전 강수량, 예약자 본인 확인·불참 시 대관 취소, 타인 명의·양도·대리 이용 불허, 2026년 1~9월 이용분·예약마감"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "29조 (e)항: 워밍업 최대 5분, 대회 주최 측이 달리 정할 수 있음",
+            "규칙 본문에 지각 처리 조항 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/2026-pdfs/2026-adult-tournament-and-family-regulations-final.pdf",
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "amended through December 31, 2025",
+            "VIII.B 20~30분 시간제(게임 방식) 경기: 5분 이하 loss of toss+1게임, 5:01~10분 +1게임 2포인트, 10:01~15분 +2게임, 15분 초과 default",
+            "다른 경기 방식은 Table 16"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T13:25:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json",
+        "contentHash": "0e4213121c90e2be352341961ec4fafc416e834a59608b178ee74842cd431fd6"
       },
       "checks": [],
       "deployment": {
@@ -37557,7 +37898,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -37571,9 +37912,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 5 court-noshow author (executor)",
+      "readerQuestion": "동호회 코트 노쇼 규칙을 두고 신입 회원과 운영진이 오해하지 않으려면 각자 무엇을 확인하고 알려야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "7fabdfa3c541998b54bfa909c05a21c4547ecbc948c38324d2a39b557c92f547",
@@ -37583,18 +37924,36 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "1c1d51779df8a44d45e8b9bee1eb767b21135b09e108c14225c10c54bc2b37c1",
-        "scores": {},
-        "score": null,
+        "contentHash": "a470893bbda4c076c26306206eda2043133cc85b36ec944275dd71b84639793f",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251222165235004651",
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "예약자 본인 당일 확인·불참 시 대관 취소, 타인 명의·양도·대리 이용 불허, 6~3일 전 10%·2~1일 전 30% 공제, 2026년 1~9월 이용분·예약마감"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T13:25:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json",
+        "contentHash": "a470893bbda4c076c26306206eda2043133cc85b36ec944275dd71b84639793f"
       },
       "checks": [],
       "deployment": {
@@ -37608,7 +37967,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -37622,9 +37981,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 5 court-noshow author (executor)",
+      "readerQuestion": "동호회에서 노쇼나 늦은 취소가 생겼을 때 운영진은 무엇을 어떻게 기록하고, 누구에게까지 보여 줘야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "757a03a7ba5a05b023c308331f5200bbaf1786e4f784acd17ec3e3152d71c91c",
@@ -37634,18 +37993,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "dc78458a2a15eb7a4a3289789b581e0998cc17986b35f3118960c55dba1589a2",
-        "scores": {},
-        "score": null,
+        "contentHash": "8d2557e95122dd4faec88943608b215446cad1e1330a9f1924d8d3f78dbada1a",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251222165235004651",
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "사용일 7일 전까지(또는 예약당일) 전액, 6~3일 전 10%, 2~1일 전 30% 공제, 2026년 1~9월 이용분·예약마감"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/2026-pdfs/2026-adult-tournament-and-family-regulations-final.pdf",
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "amended through December 31, 2025",
+            "VIII.B 20~30분 시간제(게임 방식) 경기: 5분 이하 loss of toss+1게임, 5:01~10분 +1게임 2포인트, 10:01~15분 +2게임, 15분 초과 default",
+            "다른 경기 방식은 Table 16"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T13:25:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json",
+        "contentHash": "8d2557e95122dd4faec88943608b215446cad1e1330a9f1924d8d3f78dbada1a"
       },
       "checks": [],
       "deployment": {
@@ -37659,7 +38047,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -37673,9 +38061,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part25-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 5 court-noshow author (executor)",
+      "readerQuestion": "코트 예약에서 본의 아니게 노쇼나 손해로 이어지는 실수는 무엇이고, 대신 어떻게 해야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "aef541c69d07380ce9fbc1a5617f7609e2adc7838967c7271c72b7b48f0bc03c",
@@ -37685,18 +38073,56 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d7f011ae758a3292200913aaca5d725a176cacfa768da657d40e47ee6e747def",
-        "scores": {},
-        "score": null,
+        "contentHash": "f2abb9bcee2999326c522ea665f69058d05d40379a4a16aad56f7f2d7e5b8f5d",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251222165235004651",
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "A코트 취소기한·공제율·우천 규정·양도 금지·예약자 확인·2시간 입금·변경 불가, 2026년 1~9월 이용분·예약마감"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S211228114752595461",
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "B코트 서비스종료(이용기간 2022.01.01~2025.11.26), 취소기간 10일 전까지, 7일 전 30%·2일 전 80% 공제, 하루 전·당일 불가, 우천 당일 취소·예보 사전 취소 없음, 양도·양수 불가, 2시간 내 입금, 변경 불가"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/2026-pdfs/2026-adult-tournament-and-family-regulations-final.pdf",
+          "checkedAt": "2026-12-14T13:25:00+09:00",
+          "claims": [
+            "amended through December 31, 2025",
+            "VIII.B 20~30분 시간제(게임 방식) 경기: 5분 이하 loss of toss+1게임, 5:01~10분 +1게임 2포인트, 10:01~15분 +2게임, 15분 초과 default",
+            "다른 경기 방식은 Table 16"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-14T13:25:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch5-noshow-editorial-review.json",
+        "contentHash": "f2abb9bcee2999326c522ea665f69058d05d40379a4a16aad56f7f2d7e5b8f5d"
       },
       "checks": [],
       "deployment": {
@@ -37710,7 +38136,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "Merge to main, OVH deployment and live-content reconciliation pending"
       ]
     },
     {
