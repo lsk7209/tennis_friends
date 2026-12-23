@@ -1,0 +1,318 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-23T23:38:39+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/novak-djokovic (proposal-T.json + fix/proposal-T2.json growthStory; static page src/app/players/novak-djokovic/page.tsx -> PlayerArticlePage with male.ts entry; SEO entry in src/lib/player-search-seo.ts; no new-30.ts entry)",
+  "sourceAccess": "Re-read myself with WebFetch (all opened; several served as stored copies dated Nov-Dec 2026): ITF 2026 AO final match notes PDF, Roland-Garros player page, ATP bio (26 Aug 2026), ATP 2026 media guide bios, ATP 2018 media guide bios A-D, ATP 2019 media guide records PDF (Masters finals tables, no scores), ATP Masters 1000 stats PDF (27 Jul 2025), ATP Cincinnati 2026 media notes, ATP Shanghai 2016 and Canada 2024 media notes, Rolex Paris Masters 2006-2015 and 2016-2025 Djokovic articles, Nitto ATP Finals results 2000-2023, and ATP articles: Beijing 2026 title count, Beijing 2026 final, AO 2026 final, Paris Olympics 2024 final, best-of-2026 Djokovic-Sinner rivalry, Basel 2026 Struff, Paris 2026 Hijikata, Shanghai 2024 final, Miami 2025 final, Tsitsipas rivalry (2019 Madrid), Rome 2023 guide (2022 final), Rome 2026 records preview, Nadal rivalry 11-20 and 41-60. ROWS CHECKED: Grand Slam table all 38 rows (opponent, result, score; 2007-2024 vs ITF notes, 2026 vs ATP article). ATP Finals all 9 rows (Nitto results). Olympics 1 row (ATP article, 4 Aug 2024). Masters 2019-2026 all 13 rows: 2019 Madrid, 2019 Rome, 2019 Paris, 2020 Cincinnati, 2020 Rome (opponent/result only; score omitted on page), 2021 Rome, 2021 Paris, 2022 Rome, 2022 Paris (6 Nov), 2023 Cincinnati, 2023 Paris, 2024 Shanghai (13 Oct), 2025 Miami - all match. Older Masters: all 47 rows 2007-2018 checked for opponent and result against the 2019 media guide table (47 finals, all match); scores checked for 21 older rows: Cincinnati 2008, 2009, 2011, 2012, 2015, 2018; Paris 2009, 2013, 2014, 2015, 2018; Shanghai 2012, 2013, 2015; Canada 2011, 2012, 2015, 2016; Rome 2009, Monte-Carlo 2009, Rome 2014 - all match. Not score-checked: other pre-2019 rows (e.g. 2007 IW/Miami/Montreal, 2008 IW, 2011 IW/Miami/Madrid/Rome, 2012 Miami/MC/Rome, 2013 MC, 2014 IW/Miami, 2015 IW/Miami/MC/Rome, 2016 IW/Miami/Madrid/Rome, 2017 Rome) - they agree with my own knowledge but I did not open a page for each. 2026 Masters: ATP searches show Djokovic lost Cincinnati R2 (Tirante), Shanghai R2 (Hurkacz), Paris R2 (Hijikata) and Indian Wells doubles with Tsitsipas to Rinderknech/Vacherot, so no 2026 Masters final; 60/40 stands. Totals confirmed by script on the tables: GS 38 rows 24-14, Masters 60 rows 40-20 (per-event wins IW5 Mia6 MC2 Mad3 Rome6 Can4 Cin3 Sha4 Par7), Finals 9 rows 7-2, Olympics 1-0; 72 big titles; 7 five-set GS finals. Doubles: ATP 2018 media guide gives 1 doubles title and 1 final; ATP player-activity doubles page renders empty; a web search points to 2010 Queen's (with Erlich) as the title, not Masters level; I could not open an official list naming the one doubles runner-up event, so absence of a Masters doubles final is supported but not fully proven. 8 web searches used.",
+  "items": [
+    {
+      "route": "/players/novak-djokovic",
+      "contentHash": "526989bd08c460e468645cb45d411d2031771166cbe1ec0fa005cb84ebde1af4",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 결승 38경기(24승 14패)의 상대·결과·스코어가 ITF 경기 노트와 ATP 2026 호주오픈 결승 기사와 한 줄도 어긋나지 않습니다.",
+        "마스터스 1000 결승 60경기(40승 20패) 표가 2019 ATP 미디어 가이드의 2007~2018년 결승 47회와 상대·결과가 모두 일치하고, 대회별 우승 수(파리 7, 마이애미 6, 로마 6, 인디언웰스 5 등)도 공식 합계와 맞습니다.",
+        "ATP 파이널스 결승 9회와 2014년 부전승 표기가 니토 ATP 파이널스 공식 역대 결과와 일치합니다.",
+        "통산 102승, 1위 428주, 연말 1위 8회, 키(ATP 1.88m vs 롤랑가로스 1.87m) 차이까지 기준일과 출처를 밝혀 적었습니다.",
+        "스코어를 확인하지 못한 결승 세 경기는 지어내지 않고 '공식 자료로 확인하지 못해 싣지 않음'이라고 정직하게 표기했습니다.",
+        "표마다 caption과 scope가 있어 스크린리더 사용자도 결승 기록을 읽을 수 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory > ATP 마스터스 1000 단식 결승 표(2008 로마, 2018 상하이, 2020 로마)",
+          "reason": "세 결승의 상대와 결과는 맞지만(2019 ATP 미디어 가이드 표·ATP 로마 기록 기사로 확인) 스코어가 빠져 있습니다. 표기는 정직하지만 큰 대회 결승 표의 기준(스코어 포함)에 못 미칩니다.",
+          "fix": "2008 로마(바브린카전), 2018 상하이(초리치전), 2020 로마(슈와르츠만전) 스코어를 ATP 결승 기사나 대회 공식 역대 결과에서 찾아 채우세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable > 'ATP 복식 타이틀 1개, 최고 복식 순위 114위'",
+          "reason": "ATP 2018 미디어 가이드는 복식 타이틀 1개와 준우승 1회를 적지만, 페이지는 복식 결승 기록(타이틀 대회, 준우승 대회)을 공식 자료로 밝히지 않아 큰 대회 복식 결승이 없다는 점을 독자가 확인할 수 없습니다. 검수자도 두 복식 결승의 대회 등급을 공식 목록으로 확인하지 못했습니다.",
+          "fix": "복식 타이틀(2010 퀸스클럽, 요나탄 에를리히와)과 준우승 대회를 공식 자료로 확인해 대회명·연도와 함께 적고, 마스터스 1000 이상 복식 결승이 없음을 근거와 함께 밝히세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm > 2026년 파리 마스터스 항목",
+          "reason": "바셰로전 승리와 'ATP 파이널스 진출에 레이스 9위 안이 필요했다'까지만 적고, 다음 경기에서 리키 히지카타에게 2-6, 6-3, 6-3(조코비치 기준 6-2, 3-6, 3-6)으로 져 파이널스 진출이 사실상 무산된 결과(ATP 2026년 11월 4일 기사)가 빠져 독자가 결말을 알 수 없습니다. 2026년 신시내티·상하이 2회전 탈락, 롤랑가로스 3회전, US오픈 1회전도 언급이 없습니다.",
+          "fix": "파리 2회전 히지카타전 패배와 파이널스 미진출을 추가하고, 2026년 그랜드슬램 4개 대회 성적(호주오픈 준우승, 롤랑가로스 3회전, 윔블던 4강, US오픈 1회전)을 한 줄로 정리하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory/whyNotable 복식 부분",
+          "reason": "복식은 그랜드슬램 복식 표만 있고, 투어 복식 활동(유일한 타이틀, 2026 인디언웰스 치치파스와의 복식 출전 등)은 다루지 않아 '단식·복식 큰 대회 결승' 기준에서 복식 쪽 설명이 얇습니다.",
+          "fix": "복식 경력 한 단락(타이틀 1개의 대회·연도, 준우승 1회, 최근 마스터스 복식 출전 결과)을 공식 출처와 함께 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "src/lib/player-search-seo.ts > description '통산 102승'",
+          "reason": "'102승'은 경기 승수로 읽힐 수 있어 투어 단식 우승 102회라는 뜻이 흐려집니다.",
+          "fix": "'투어 단식 우승 102회'로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-ao26-notes",
+          "url": "https://www.world.tennis/media/15851/2026-australian-open-mens-singles-final-match-notes.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "그랜드슬램 결승 37경기(2007~2024) 상대·결과·스코어 전부, 결승 24승 13패(2026 결승 전), 2008 동메달·2024 금메달, 데이비스컵 46승 16패"
+          ]
+        },
+        {
+          "id": "atp-ao26-final",
+          "url": "https://www.atptour.com/en/news/alcaraz-djokovic-australian-open-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2026년 2월 1일 호주오픈 결승 알카라스 2-6, 6-2, 6-3, 7-5, 호주오픈 결승 11번 중 첫 패배 → 38회 24승 14패"
+          ]
+        },
+        {
+          "id": "rg-player",
+          "url": "https://www.rolandgarros.com/en-us/players/9801-n.djokovic",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "키 1.87m, 단식 타이틀 102·복식 1, 최고 복식 114위, 현재 12위, 그랜드슬램 단식 연도별 표(2026 호주오픈 준우승·RG 3회전·윔블던 4강·US오픈 1회전), 복식 표(2006·2007) — 페이지 표와 일치"
+          ]
+        },
+        {
+          "id": "atp-beijing-count",
+          "url": "https://www.atptour.com/en/news/djokovic-beijing-2026-title-count",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2026년 10월 7일 기사: 통산 102회, 그랜드슬램 24, 마스터스 1000 40, ATP 파이널스 7, 코너스 109·페더러 103"
+          ]
+        },
+        {
+          "id": "atp-beijing-final",
+          "url": "https://www.atptour.com/en/news/djokovic-de-minaur-beijing-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2026년 10월 6일(화) 결승 7-6(3), 1-0 디 미노어 기권, 102번째·베이징 7번째, 하드코트 73개, 21시즌 연속 우승, 2026년 신체·건강 문제 발언"
+          ]
+        },
+        {
+          "id": "atp-bio",
+          "url": "https://www.atptour.com/en/players/novak-djokovic/d643/bio",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2026년 8월 26일 갱신, 1위 428주(남녀 최다), 연말 1위 8회, 100번째 우승 2025 제네바, 동생 마르코·조르제와 복식"
+          ]
+        },
+        {
+          "id": "atp-mg26",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2026/2026-atp-media-guide-player-bios-birthdays.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "1987년 5월 22일 베오그라드, 1.88m, 오른손·양손 백핸드, 2011년 7월 4일 첫 1위, 101승(하드 72·클레이 21·잔디 8)"
+          ]
+        },
+        {
+          "id": "atp-m1000-stats",
+          "url": "https://www.atptour.com/-/media/9584aec066244f959301ae510335d1f0.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "마스터스 1000 결승 60·우승 40(2025년 7월 27일 기준), 인디언웰스 5·마이애미 6·상하이 4·파리 7"
+          ]
+        },
+        {
+          "id": "atp-cincy26-notes",
+          "url": "https://www.atptour.com/-/media/697e57689da4484492c4fd06d48466bf.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2026년 8월 신시내티 미디어 노트: 마스터스 1000 결승 60·우승 40, 신시내티 결승 8회 상대·스코어(2008, 2009, 2011, 2012, 2015, 2018, 2020, 2023)"
+          ]
+        },
+        {
+          "id": "atp-mg19-records",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2019/2019-atp-media-guide-records-results.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2007~2018 마스터스 1000 결승 47회 전부의 우승자·준우승자(스코어 없음) — 페이지 표 47행과 상대·결과 일치"
+          ]
+        },
+        {
+          "id": "rpm-2006-2015",
+          "url": "https://www.rolexparismasters.com/en/news/article/40-years-rolex-paris-masters-anniversary-celebration-series-decade-2006-2015-novak-djokovic",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "파리 결승 2009 몽피스·2013 페레르·2014 라오니치·2015 머리 스코어"
+          ]
+        },
+        {
+          "id": "rpm-2016-2025",
+          "url": "https://www.rolexparismasters.com/en/news/article/40-years-rolex-paris-masters-anniversary-celebration-series-decade-2016-2025-novak-djokovic",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "파리 결승 2018 하차노프·2019 샤포발로프·2021 메드베데프·2022 루네·2023 디미트로프 스코어"
+          ]
+        },
+        {
+          "id": "atp-shanghai16-notes",
+          "url": "https://www.atptour.com/-/media/b8a1c6dff0e34c159e420601cea7bf09.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "상하이 결승 2012 머리·2013 델 포트로·2015 송가 스코어"
+          ]
+        },
+        {
+          "id": "atp-canada24-notes",
+          "url": "https://www.atptour.com/-/media/76064e09e0e54d1da59c4c71125850bb.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "캐나다 결승 2011 피시·2012 가스케·2015 머리·2016 니시코리 스코어"
+          ]
+        },
+        {
+          "id": "atp-nadal-11-20",
+          "url": "https://www.atptour.com/en/news/rivalries-nadal-djokovic-11-to-20",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2009 로마 7-6(2), 6-2 / 2009 몬테카를로 6-3, 2-6, 6-1(나달 승)"
+          ]
+        },
+        {
+          "id": "atp-nadal-41-60",
+          "url": "https://www.atptour.com/en/news/rivalries-nadal-djokovic",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2014 로마, 2019 로마, 2021 로마, 2020 롤랑가로스 결승 스코어"
+          ]
+        },
+        {
+          "id": "atp-rome26-preview",
+          "url": "https://www.atptour.com/en/news/djokovic-rome-2026-results-stats-titles-records-draw",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "로마 우승 6회와 결승 상대(2008 바브린카, 2020 슈와르츠만 포함), 스코어 없음"
+          ]
+        },
+        {
+          "id": "atp-tsitsipas",
+          "url": "https://www.atptour.com/en/news/djokovic-tsitsipas-budding-rivalry",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2019 마드리드 결승 6-3, 6-4"
+          ]
+        },
+        {
+          "id": "atp-rome23",
+          "url": "https://www.atptour.com/en/news/rome-2023-atp-masters-1000-history-draw-schedule",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2022 로마 결승 치치파스 6-0, 7-6(5)"
+          ]
+        },
+        {
+          "id": "atp-shanghai24",
+          "url": "https://www.atptour.com/en/news/djokovic-sinner-shanghai-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2024년 10월 13일 상하이 결승 시너 7-6(4), 6-3"
+          ]
+        },
+        {
+          "id": "atp-miami25",
+          "url": "https://www.atptour.com/en/news/djokovic-mensik-miami-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2025 마이애미 결승 멘시크 7-6(4), 7-6(4)"
+          ]
+        },
+        {
+          "id": "nitto-results",
+          "url": "https://www.nittoatpfinals.com/en/heritage/results-2000-2023",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "ATP 파이널스 결승 9회(2008, 2012, 2013, 2014 부전승, 2015, 2016, 2018, 2022, 2023) 상대·스코어"
+          ]
+        },
+        {
+          "id": "atp-olympics24",
+          "url": "https://www.atptour.com/en/news/djokovic-alcaraz-paris-olympics-2024-gold-medal-match",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2024년 8월 4일 올림픽 결승 7-6(3), 7-6(2), 골든 슬램, 37세"
+          ]
+        },
+        {
+          "id": "atp-rival26",
+          "url": "https://www.atptour.com/en/news/best-of-2026-rivalries-djokovic-sinner",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2026 호주오픈 준결승 승리(3-6, 6-3, 4-6, 6-4, 6-4), 윔블던 준결승 패배(4-6, 4-6, 4-6)"
+          ]
+        },
+        {
+          "id": "atp-basel26",
+          "url": "https://www.atptour.com/en/news/djokovic-struff-basel-2026-thursday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2026년 10월 29일(목) 슈트루프에게 7-6(4), 5-7, 6-7(5) 패"
+          ]
+        },
+        {
+          "id": "atp-paris26-hijikata",
+          "url": "https://www.atptour.com/en/news/djokovic-hijikata-paris-2026-wednesday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "2026년 11월 4일 히지카타에게 패, 파이널스 진출 사실상 무산(페이지에 없음)"
+          ]
+        },
+        {
+          "id": "atp-mg18-bios",
+          "url": "https://www.atptour.com/-/media/files/media-guide/2018/2018-atp-media-guide-player-bios-a-to-d.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:55:00+09:00",
+          "claims": [
+            "복식 타이틀 1·준우승 1, 최고 복식 114위(2009년 11월 30일)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-23T23:38:39+09:00",
+  "postReviewEdits": []
+}
