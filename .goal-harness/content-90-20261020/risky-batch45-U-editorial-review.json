@@ -1,0 +1,313 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-23T23:27:01+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/carlos-alcaraz (proposal-U.json; static page src/app/players/carlos-alcaraz/page.tsx -> PlayerArticlePage with male.ts entry; SEO entry in src/lib/player-search-seo.ts)",
+  "sourceAccess": "Re-read myself with WebFetch: Roland-Garros player page (served as stored copy retrieved 2026-11-28), ATP bio (updated 2026-11-16), 2026 Monte-Carlo ATP media-notes PDF, the 2025 year-end rankings PDF, the 2025 US Open men's singles draw PDF, two Roland-Garros articles (2024 final, 2025 final), the 2026 Roland-Garros withdrawal article, and 18 ATP news articles listed under sources. All of them opened. ATP WebSearch (4 searches) for doubles finals and 2026 finals found no Masters 1000, Grand Slam, ATP Finals or Olympic doubles final; a best doubles ranking of 519 rules one out. It surfaced the 2026 Tokyo final (vs Lehecka) and the 2026 Davis Cup final. I did not open the ATP titles-and-finals page (it renders empty in WebFetch).",
+  "items": [
+    {
+      "route": "/players/carlos-alcaraz",
+      "contentHash": "ce2f0c0417550d9d201c709faf97f4836bfcca06d16c2798d4706206742f49e1",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 결승 8회, 마스터스 1000 결승 11회, ATP 파이널스 결승 2회, 올림픽 결승 1회가 모두 들어 있고 상대·점수·결과가 공식 자료와 일치한다. 이 결승 수는 ATP 바이오의 결승 성적 7-1, 9-2와도 맞는다.",
+        "통산 타이틀 30개, 투어 결승 30승 9패, 빅 타이틀 17개를 날짜가 있는 ATP 공식 기사로 뒷받침했다. 미디어 노트의 26-8에 2026년 결승 성적(몬테카를로 패, 이후 4승)을 더해도 30-9가 되어 서로 맞는다.",
+        "그랜드슬램 단식 연도별 표(2021~2026)와 대회별 최고 성적이 롤랑가로스 공식 선수 페이지와 칸마다 일치한다. 복식 타이틀 0개, 최고 복식 순위 519위도 정확하다.",
+        "편집부가 직접 센 숫자와 정리한 항목을 따로 표시했다. '모든 결승'을 담았다고 주장하지 않았고, 500·250 목록이 일부임을 밝혔다. 국가 대항전은 큰 대회 결승 표에서 뺐다.",
+        "근거 없는 기술 평가와 수식어를 모두 지웠다. 표마다 caption·scope·aria-label이 있고, 내부 링크 6개가 모두 저장소에 존재한다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "growthStory > 마스터스 1000 단식 결승 표(2022~2025년 9행), 그랜드슬램 결승 표 2022 US오픈·2025 US오픈 행",
+          "reason": "결승 날짜가 연도 또는 월만 적혀 있다. ATP 미디어 노트 표에는 일자가 없지만, 2022 US오픈 결승은 작성자가 인용한 ATP 기사(2023년 5월 5일)에도 2022년 9월 11일로 나와 있다. 각 결승의 ATP 기사에도 일자가 있다. 표시하지 않았다고 밝힌 생략이라 거부권 사유는 아니지만, 최상위 선수 기준 표로는 정밀도가 떨어진다.",
+          "fix": "2022 US오픈 행을 '2022년 9월 11일'로 고치고, 마스터스 1000 결승 9행과 2025 US오픈 결승에도 결승 경기일을 ATP 결승 기사로 확인해 넣을 것."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "ATP 파이널스·올림픽 결승 표 2026년 행, 그랜드슬램 결승 표 2025 US오픈 출처",
+          "reason": "ATP 2026 파이널스 결승 기사는 타이브레이크를 7-6(6)과 7-6(7)로 서로 다르게 적었는데, 페이지는 그 기사를 '통산 30번째 타이틀' 근거로 인용하면서 이 불일치를 알리지 않는다(우승 스토리 기사의 7-6(7)를 씀). 2025 US오픈 점수 근거인 공식 대진표 PDF도 결승 줄 점수가 'Champion' 표기와 엇갈린다. 결과와 점수는 맞지만 출처로는 약하다.",
+          "fix": "2026 파이널스 행에 '7-6(7), 우승 스토리 기사 기준'이라고 적고, 2025 US오픈 점수 출처를 점수가 일관된 ATP 또는 US오픈 결승 기사로 바꿀 것."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "ATP 투어 타이틀·결승 통산 > ATP 500·250 타이틀 선별 목록",
+          "reason": "통산 30개 타이틀의 등급별 내역(빅 타이틀 17개 외 13개)이 없다. 2026 도쿄 우승은 결승 상대(이르지 레헤치카)도 적지 않았다. 독자가 500·250 타이틀 규모를 알기 어렵다.",
+          "fix": "'30개 중 그랜드슬램 7·파이널스 1·마스터스 1000 9, 나머지 13개는 ATP 500·250(편집부 계산)'처럼 출처를 밝힌 계산 문장을 넣고, 도쿄 2026 결승 상대를 ATP 결승 기사로 확인해 적을 것."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "growthStory 2026년 항목, recentForm, FAQ '2026년 시즌은 어땠나요?'",
+          "reason": "롤랑가로스 공식 기사(2026년 4월 24일)에 따르면 손목 부상으로 마드리드에도 나서지 않았고 바르셀로나는 2회전 전에 기권했는데, 페이지는 로마·롤랑가로스만 적었다. 2026년 11월 29일 데이비스컵 결승(단식 승리, 복식 패배, 스페인 준우승, ATP 기사)도 시즌 요약에서 빠졌다. 2025 US오픈 혼합복식 출전처럼 큰 대회 복식에 나간 기록도 언급하지 않아 '복식 기록' 절이 얇다.",
+          "fix": "부상 기간에 빠진 대회를 바르셀로나 기권과 마드리드 불참까지 넣어 고치고, 데이비스컵 결승 결과를 표 밖에 한 문장으로 넣을 것. 큰 대회 복식 출전은 확인한 것만 짧게 적을 것."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "SEO title(src/lib/player-search-seo.ts)",
+          "reason": "'그랜드슬램 7회·ATP 30승 기록'의 '30승'은 경기 30승으로도 읽힌다. 본문에서는 30이 타이틀 수이고 '30승 9패'는 결승 성적이라 독자가 헷갈릴 수 있다.",
+          "fix": "'ATP 단식 타이틀 30개'로 바꿀 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-player",
+          "url": "https://www.rolandgarros.com/en-us/players/44408-c.alcaraz",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "생년월일·출생지·키 1.82m·오른손잡이·코치",
+            "최고 1위, 현재 3위, 단식 타이틀 30, 복식 0, 최고 복식 519위",
+            "그랜드슬램 단식 2021~2026 연도별 표(대회별 최고 성적), 복식 그랜드슬램 표 없음 (WebFetch 저장본 2026-11-28)"
+          ]
+        },
+        {
+          "id": "atp-bio",
+          "url": "https://www.atptour.com/en/players/carlos-alcaraz/a0e2/bio",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-11-16 갱신, 1위 66주, 2022년 9월 19세 최연소·첫 10대 1위",
+            "그랜드슬램 결승 7-1, 마스터스 1000 결승 9-2(패: 2023 신시내티, 2026 몬테카를로)",
+            "2024 올림픽 은메달, 2022 리우·마이애미·마드리드, 마드리드 나달·조코비치 연속 격파, 2023 신시내티 3시간 49분"
+          ]
+        },
+        {
+          "id": "atp-mc26-notes",
+          "url": "https://www.atptour.com/-/media/84f16e3b92d3463f97a33d3ff53542b9.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "마스터스 1000 결승 2022~2025 9회 연도·상대·점수(8-1)",
+            "2026 몬테카를로 전 투어 결승 26-8, 시즌 21-2"
+          ]
+        },
+        {
+          "id": "atp-bigtitles",
+          "url": "https://www.atptour.com/en/news/alcaraz-nitto-atp-finals-2026-big-titles",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "빅 타이틀 17(GS 7, 파이널스 1, M1000 9), 투어 결승 30-9(시너도 30-9), 2026 결승 6-1, 올림픽 금만 없음, 세계 3위"
+          ]
+        },
+        {
+          "id": "atp-atpf26-final",
+          "url": "https://www.atptour.com/en/news/alcaraz-zverev-nitto-atp-finals-2026-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-11-22 결승, 시즌 6번째·통산 30번째 타이틀, 즈베레프 1위·알카라스 3위 (타이브레이크 7-6(6)/7-6(7) 표기 혼재)"
+          ]
+        },
+        {
+          "id": "atp-atpf26-story",
+          "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-champion-story",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "결승 6-2, 7-6(7), 5전 전승, 시즌 6번째·통산 30번째"
+          ]
+        },
+        {
+          "id": "atp-paris26",
+          "url": "https://www.atptour.com/en/news/alcaraz-shelton-paris-2026-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-11-08 파리 결승 쉘튼 7-6(5), 7-5, 9번째 마스터스 1000, 파리 첫 우승"
+          ]
+        },
+        {
+          "id": "atp-mc26",
+          "url": "https://www.atptour.com/en/news/alcaraz-sinner-monte-carlo-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-04-12 몬테카를로 결승 시너 7-6(5), 6-3 승리(알카라스 패), 시너 1위 복귀, 알카라스 66주, 인디언웰스 4강 메드베데프전 패배로 16-0 출발이 끝남"
+          ]
+        },
+        {
+          "id": "atp-uso26-qf",
+          "url": "https://www.atptour.com/en/news/alcaraz-shelton-us-open-2026-qf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-09-08 8강 쉘튼에게 7-6(5), 1-6, 3-6, 6-1, 6-7(7) 패, 새벽 3시 33분 종료, 4개월 부상 공백 뒤 첫 대회"
+          ]
+        },
+        {
+          "id": "atp-ao26-final",
+          "url": "https://www.atptour.com/en/news/alcaraz-djokovic-australian-open-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-02-01 호주오픈 결승 조코비치 2-6, 6-2, 6-3, 7-5, 메이저 결승 조코비치전 3-0"
+          ]
+        },
+        {
+          "id": "atp-ao26-cgs",
+          "url": "https://www.atptour.com/en/news/alcaraz-australian-open-2026-career-grand-slam",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "커리어 그랜드슬램 22세 272일, 그랜드슬램 결승 7-1"
+          ]
+        },
+        {
+          "id": "rg-withdraw26",
+          "url": "https://www.rolandgarros.com/en-us/article/withdraw-carlos-alcaraz-edition-2026-back-to-back-champion-careful-wrist",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-04-24 오른쪽 손목 부상으로 로마·롤랑가로스 불참 발표, 마드리드 불참·바르셀로나 기권도 기재"
+          ]
+        },
+        {
+          "id": "atp-vienna26",
+          "url": "https://www.atptour.com/en/news/alcaraz-de-minaur-vienna-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-11-01 빈 결승 드 미노 6-1, 6-4, 시즌 네 번째 타이틀, 도하·도쿄 ATP 500 우승"
+          ]
+        },
+        {
+          "id": "atp-doha26",
+          "url": "https://www.atptour.com/en/news/alcaraz-fils-doha-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-02-21 도하 결승 필스 6-2, 6-1, 통산 26번째 타이틀"
+          ]
+        },
+        {
+          "id": "atp-20bday",
+          "url": "https://www.atptour.com/en/news/carlos-alcaraz-20-birthday-stats",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2022 US오픈 결승 루드 6-4, 2-6, 7-6(1), 6-3, 2022년 9월 11일"
+          ]
+        },
+        {
+          "id": "atp-w23",
+          "url": "https://www.atptour.com/en/news/alcaraz-djokovic-wimbledon-2023-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2023-07-16 윔블던 결승 1-6, 7-6(6), 6-1, 3-6, 6-4, 4시간 42분"
+          ]
+        },
+        {
+          "id": "rg-2024-final",
+          "url": "https://www.rolandgarros.com/en-us/article/rg2024-alcarazs-dreams-inked-into-history",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2024-06-09 롤랑가로스 결승 즈베레프 6-3, 2-6, 5-7, 6-1, 6-2"
+          ]
+        },
+        {
+          "id": "atp-3surface",
+          "url": "https://www.atptour.com/en/news/alcaraz-roland-garros-2024-three-surface-history",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2024-06-09, 세 코트 메이저 타이틀 최연소 남자 선수"
+          ]
+        },
+        {
+          "id": "atp-w24",
+          "url": "https://www.atptour.com/en/news/alcaraz-djokovic-wimbledon-2024-final",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2024-07-14 윔블던 결승 6-2, 6-2, 7-6(4)"
+          ]
+        },
+        {
+          "id": "rg-2025-final",
+          "url": "https://www.rolandgarros.com/en-us/article/rg2025-mens-final-sinner-alcaraz",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2025-06-08 결승 점수, 5시간 29분, 오픈 시대 최장 RG 남자 결승, 4세트 3-5 서비스 게임에서 챔피언십 포인트 3개 세이브, 첫 두 세트 열세 역전승 (signatureMatch)"
+          ]
+        },
+        {
+          "id": "atp-w25",
+          "url": "https://www.atptour.com/en/news/alcaraz-sinner-wimbledon-2025-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2025-07-13 윔블던 결승 시너에게 6-4, 4-6, 4-6, 4-6 패"
+          ]
+        },
+        {
+          "id": "uso-2025-draw",
+          "url": "https://www.usopen.org/en_US/scores/draws/2025_MS_draw.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2025 US오픈 우승, Champion 표기 6-2, 3-6, 6-1, 6-4 (결승 줄 점수는 엇갈림)"
+          ]
+        },
+        {
+          "id": "atp-oly24",
+          "url": "https://www.atptour.com/en/news/djokovic-alcaraz-paris-olympics-2024-gold-medal-match",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2024-08-04 금메달 결정전 조코비치에게 6-7(3), 6-7(2) 패, 1988년 이후 최연소 금메달 결정전 남자 선수"
+          ]
+        },
+        {
+          "id": "atp-atpf25",
+          "url": "https://www.atptour.com/en/news/alcaraz-sinner-nitto-atp-finals-2025-sunday",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2025-11-16 파이널스 결승 시너에게 6-7(4), 5-7 패"
+          ]
+        },
+        {
+          "id": "atp-ye25",
+          "url": "https://www.atptour.com/-/media/sites/atp-tour/press/press-releases/2025-year-end-rankings-release.pdf",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "연말 1위 2022·2025, 2025년 투어 최다 8개 타이틀, 9개 대회 연속 결승"
+          ]
+        },
+        {
+          "id": "atp-dc26",
+          "url": "https://www.atptour.com/en/news/spain-italy-davis-cup-2026-final-doubles",
+          "official": true,
+          "checkedAt": "2026-12-23T23:40:00+09:00",
+          "claims": [
+            "2026-11-29 데이비스컵 결승 스페인 1-2 패, 알카라스 단식 승·복식 패 (페이지에 없음)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-23T23:27:01+09:00",
+  "postReviewEdits": []
+}
