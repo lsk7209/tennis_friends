@@ -1,0 +1,168 @@
+{
+ "author": "Risky batch 25 fix author (executor)",
+ "createdAt": "2026-12-18T23:10:00+09:00",
+ "items": [
+  {
+   "route": "/players/henrique-rocha",
+   "readerQuestion": "엔히크 호샤는 어떤 선수이고, 공식 기록으로 확인되는 대표 성적은 무엇인가?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "henrique-rocha",
+     "field": "longBio",
+     "newValue": "포르투갈 포르투 출신의 오른손잡이 선수입니다. 무르시아 ATP 챌린저에서 첫 단식 정상에 오른 뒤 2024년 3월 200위 안에 들었고, 2024년 데이비스컵에서 카스페르 루드를 이겼으며, 2025년 롤랑가로스에서 예선을 통과해 3회전에 올랐습니다. ATP의 2026 챌린저 통계 자료는 그의 2026시즌 챌린저 단식 타이틀을 3개로 집계했고, 롤랑가로스 공식 선수 페이지는 단식 커리어 최고 순위를 99위로 표시합니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "henrique-rocha",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "2025 롤랑가로스에 예선을 거쳐 3회전까지 오른 포르투갈 포르투 출신의 오른손잡이 선수.",
+      "whyNotable": "<p>엔히크 호샤(Henrique Rocha)는 포르투갈 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/47289-h.rocha\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 출생지를 포르투, 키를 1.80m, 오른손잡이로 적고 있습니다(2026년 12월 확인, 생년월일은 표기 없음).</p><p><a href=\"https://www.atptour.com/en/players/henrique-rocha/r0go/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2025년 5월 24일 갱신본)에 적힌 주요 기록은 다음과 같습니다.</p><ul><li>2023년 에스토릴에서 예선을 통과해 ATP 투어 데뷔</li><li>무르시아 ATP 챌린저에서 첫 단식 정상에 오른 뒤 2024년 3월 처음 200위 안 진입</li><li>2024년 데이비스컵 노르웨이전에서 당시 9위 카스페르 루드를 이김(바이오는 이를 커리어 최대 승리로 표기)</li><li>2025년 롤랑가로스에서 예선을 통과해 그랜드슬램 본선 데뷔</li></ul><p>ATP가 2026년 11월 16일 갱신한 <a href=\"https://www.atptour.com/~/media/files/rankings-and-stats/atp-challenger-tour-media-guide\" target=\"_blank\" rel=\"noopener noreferrer\">2026 ATP 챌린저 통계 자료</a>는 2026시즌 챌린저 단식 타이틀 순위표에 호샤를 3개로 올리고, 포르투갈 선수가 2026년에 따낸 챌린저 타이틀 4개 가운데 3개를 호샤의 것으로 적었습니다. 같은 자료의 ‘ATP 랭킹 100위 안 첫 진입’ 표에는 그의 첫 진입일이 10월 26일로 올라 있습니다. 이 자료에는 각 타이틀의 대회 이름이 나와 있지 않습니다.</p><p><a href=\"https://www.rolandgarros.com/en-us/players/47289-h.rocha\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 단식 커리어 최고 순위(Best singles ranking)를 99위로 표시합니다(2026년 12월 18일 확인). 이 페이지에는 99위에 오른 날짜가 적혀 있지 않습니다.</p><p><a href=\"https://ausopen.com/players/portugal/henrique-rocha\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 2026년 12월 9일(멜버른 시간) 갱신 기준 단식 순위를 116위로 표시했습니다. 이 값은 그날의 순위이며 커리어 최고 순위가 아닙니다.</p>",
+      "playStyle": "<p>호샤의 경기에 대해 공식 자료에 남은 말은 주로 코치들의 평가입니다. <a href=\"https://www.atptour.com/en/news/rocha-challenger-2024-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 9월 4일 기사</a>에서 당시 코치 페드루 소자(Pedro Sousa)는 15세 때의 그를 두고 “포핸드와 순간적인 폭발력이 15세 아이로서는 아주 좋고 인상적이었다(His forehand, his explosion were very good and impressive for a kid who was 15)”고 말했습니다.</p><p><a href=\"https://www.atptour.com/en/news/rocha-roland-garros-2025-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2025년 5월 31일 기사</a>에서는 코치 안드레 로페스(Andre Lopes)가 “His shots are really, really fast and he can play really hard”(샷이 정말, 정말 빠르고 아주 세게 칠 수 있다)고 말했고, 롤랑가로스에서의 상승세를 “He's breaking his own barriers, setting challenges day by day”(스스로의 한계를 깨며 날마다 새 목표를 세우고 있다)라고 표현했습니다.</p><p>두 말은 각 코치의 개인 평가이며, 구속이나 통계로 확인된 수치가 아닙니다. 백핸드가 한 손인지 두 손인지는 이 페이지가 연 공식 자료에 적혀 있지 않습니다.</p>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"호샤 그랜드슬램 결과\" tabindex=\"0\"><table><caption>호샤 그랜드슬램 본선 최고 성적(2026년 12월 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">본선 최고 성적</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">롤랑가로스</th><td>2025년 3회전(예선 통과)</td><td>롤랑가로스 선수 페이지·ATP 2025년 5월 31일 기사</td></tr></tbody></table></div><p>ATP 기사에 따르면 2025년 롤랑가로스에서 그는 예선 마지막 라운드에서 뤼카 방 아슈를 이겼고, 본선 1회전에서 니콜로즈 바실라시빌리를 5세트 끝에, 2회전에서 그해 마이애미 우승자 야쿠프 멘시크를 두 세트를 먼저 내준 뒤 5세트 끝에 이겼습니다. 같은 기사는 그가 3회전에서 알렉산더 부블리크와 만난다고 전했고, 롤랑가로스 선수 페이지는 그해 최종 성적을 3회전으로 적고 있습니다.</p><h3>성장 과정</h3><p><a href=\"https://www.atptour.com/en/news/rocha-challenger-2024-feature\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 2024년 9월 기사</a>에 따르면 그는 포르투 출신으로, 15세에 약 300km 떨어진 리스본으로 옮겨 포르투갈 테니스협회에서 훈련했습니다. ATP 바이오는 그와 누누 마르케스가 1978년 이후 ATP 챌린저 우승을 거둔 포르투갈 10대 선수 두 명이라고 적고 있습니다.</p>",
+      "signatureMatch": {
+       "title": "2025 롤랑가로스 2회전 vs 야쿠프 멘시크",
+       "date": "2025년 5월",
+       "description": "ATP 2025년 5월 31일 기사에 따르면 호샤는 이 경기에서 두 세트를 먼저 내준 뒤 5세트 끝에 그해 마이애미 우승자 야쿠프 멘시크를 이겼습니다. 코치 안드레 로페스는 같은 기사에서 두 세트를 내주고 3세트에서도 브레이크를 당한 상황이라 역전이 매우 어려웠다고 돌아봤습니다. 예선을 거쳐 처음 나선 그랜드슬램 본선에서 3회전에 오른 승리입니다.",
+       "sourceUrl": "https://www.atptour.com/en/news/rocha-roland-garros-2025-feature"
+      },
+      "fanAppeal": "<p>호샤는 국가대항전에서 이름을 알린 선수입니다. <a href=\"https://www.atptour.com/en/players/henrique-rocha/r0go/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>는 2024년 데이비스컵 노르웨이전에서 당시 9위 카스페르 루드를 이긴 경기를 그의 커리어 최대 승리로 적었습니다. 같은 바이오는 그가 2025년 롤랑가로스에서 1991년 롤랑가로스의 누누 마르케스 이후 그랜드슬램 경기에 나선 가장 어린 포르투갈 남자 선수가 됐다고 적고 있습니다.</p><p>2024년 ATP 챌린저 오스트라바에서는 파리아(Faria)와 짝을 이뤄 복식 우승도 거뒀습니다(ATP 바이오).</p>",
+      "recentForm": "<p><strong>자료 확인: 2026년 12월 18일.</strong></p><p>ATP의 <a href=\"https://www.atptour.com/~/media/files/rankings-and-stats/atp-challenger-tour-media-guide\" target=\"_blank\" rel=\"noopener noreferrer\">2026 ATP 챌린저 통계 자료</a>(2026년 11월 16일 갱신)는 2026시즌 그의 챌린저 단식 우승을 3회로 집계했습니다. <a href=\"https://ausopen.com/players/portugal/henrique-rocha\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 2026년 12월 9일 갱신 기준 단식 순위를 116위로, 호주오픈 출전 종목을 남자 단식 예선으로 표시하고 있습니다. <a href=\"https://www.rolandgarros.com/en-us/players/47289-h.rocha\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 선수 페이지</a>에 따르면 그는 2026년 롤랑가로스 남자 단식 예선에 11번 시드로 나서 1회전에서 졸탄 피로시(헝가리)를 6-4 7-6(4)로 이겼고, 2회전에서 보르나 고요(크로아티아)에게 3-6 6-3 6-7(9)로 졌습니다. 은퇴나 장기 공백을 알린 공식 발표는 찾지 못했습니다. 최신 순위는 ATP 공식 사이트에서 직접 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "엔히크 호샤는 어느 나라 선수인가요?",
+        "answer": "포르투갈 선수입니다. 롤랑가로스 공식 선수 페이지는 출생지를 포르투로 적고 있습니다. 포르투갈어 발음에 가깝게 ‘엔히크 호샤’로 표기했으며, 영문 표기는 Henrique Rocha입니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은 무엇인가요?",
+        "answer": "이 페이지가 확인한 공식 자료 기준으로 2025년 롤랑가로스 3회전입니다. 예선을 통과한 뒤 본선에서 니콜로즈 바실라시빌리와 야쿠프 멘시크를 이겼습니다."
+       },
+       {
+        "question": "2026년에는 어떤 성적을 냈나요?",
+        "answer": "ATP의 2026 챌린저 통계 자료(2026년 11월 16일 갱신)는 그의 2026시즌 챌린저 단식 우승을 3회로 집계했고, ATP 랭킹 100위 안 첫 진입일을 10월 26일로 적었습니다. 롤랑가로스 공식 선수 페이지는 단식 커리어 최고 순위를 99위로 표시하며, 그 순위에 오른 날짜는 적혀 있지 않습니다. 같은 페이지에 따르면 2026년 롤랑가로스에서는 예선 1회전에서 졸탄 피로시를 이기고 2회전에서 보르나 고요에게 졌습니다. 호주오픈 공식 선수 페이지는 2026년 12월 9일 기준 단식 116위로 표시했습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "henrique-rocha",
+     "field": "title",
+     "newValue": "엔히크 호샤(Henrique Rocha) 프로필 | 2025 롤랑가로스 3회전·데이비스컵 루드전 승리"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "henrique-rocha",
+     "field": "description",
+     "newValue": "포르투갈의 엔히크 호샤. 2025 롤랑가로스 예선 통과 후 3회전, 2024 데이비스컵 카스페르 루드전 승리, 2026시즌 챌린저 단식 3회 우승을 공식 자료로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "henrique-rocha",
+     "field": "aliases",
+     "newValue": [
+      "엔히크 호샤",
+      "헨리케 로샤",
+      "Henrique Rocha",
+      "호샤"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "henrique-rocha",
+     "field": "focus",
+     "newValue": "2025 롤랑가로스 3회전, 2024 데이비스컵 루드전 승리, 2026시즌 챌린저 3회 우승, 롤랑가로스 공식 페이지 기준 커리어 최고 99위 등 공식 자료로 확인한 기록"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/henrique-rocha/r0go/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2023년 에스토릴 예선 통과로 ATP 투어 데뷔",
+      "무르시아 첫 챌린저 우승 뒤 2024년 3월 200위 진입",
+      "2024 데이비스컵 노르웨이전 9위 루드에게 승리(커리어 최대 승리)",
+      "2025 롤랑가로스 예선 통과로 그랜드슬램 본선 데뷔",
+      "1991 롤랑가로스 마르케스 이후 그랜드슬램 경기에 나선 가장 어린 포르투갈 남자 선수",
+      "1978년 이후 챌린저 우승 포르투갈 10대는 호샤와 누누 마르케스뿐",
+      "2024 오스트라바 챌린저 복식 우승(파리아와)"
+     ],
+     "limitations": "2025년 5월 24일 갱신본. 이 갱신본의 커리어 최고(2025년 2월 155위)는 이후 순위와 맞지 않아 쓰지 않음. 2025년 6월 이후 성적, 생년월일, 백핸드 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/~/media/files/rankings-and-stats/atp-challenger-tour-media-guide",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026시즌 챌린저 단식 우승(타이틀) 순위표에 호샤 3회",
+      "포르투갈 2026 챌린저 우승 4회 중 호샤 3회",
+      "ATP 랭킹 100위 안 첫 진입 표에 10월 26일(원문 표 제목은 스폰서명 'PIF'가 붙은 ATP 랭킹)"
+     ],
+     "limitations": "2026년 11월 16일 갱신. 우승 대회 이름·커리어 최고 순위 없음(커리어 최고는 롤랑가로스 선수 페이지로 적음). 100위 진입 표에는 연도가 따로 적혀 있지 않고 2026 자료 안에 있음. 표면별 열 배치가 불분명해 표면은 쓰지 않음."
+    },
+    {
+     "official": true,
+     "url": "https://ausopen.com/players/portugal/henrique-rocha",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2026년 12월 9일 갱신 기준 단식 116위",
+      "호주오픈 출전 종목 남자 단식 예선",
+      "포르투 출생, 180cm, 오른손"
+     ],
+     "limitations": "커리어 최고 순위·백핸드 없음. 예선 출전 연도·결과 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/47289-h.rocha",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 포르투, 키 1.80m, 오른손잡이",
+      "단식 커리어 최고 순위(Best singles ranking) 99위",
+      "롤랑가로스 최고 성적 2025년 3회전",
+      "2026 롤랑가로스 예선 11번 시드, 1회전 졸탄 피로시에게 6-4 7-6(4) 승",
+      "2026 롤랑가로스 예선 2회전 보르나 고요에게 3-6 6-3 6-7(9) 패",
+      "현재 단식 순위 표시 116위(날짜 없음)"
+     ],
+     "limitations": "2026년 12월 18일 WebFetch로 직접 열어 봄. 페이지에 갱신일이 없음. 커리어 최고 99위에 오른 날짜·달 없음. 2026 예선 경기에는 승자 표시가 없고 점수가 'H.Rocha (11) 6 77 / Z.Piros 4 64', 'H.Rocha (11) 3 6 69 / B.Gojo 6 3 711'처럼 위첨자 타이브레이크 점수가 붙은 형태로 나와, 승패와 타이브레이크 점수는 이 표기를 읽어 정리함. 생년월일·백핸드 없음. 투어 단식 타이틀 0개로 표시(챌린저 타이틀은 별도)."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/rocha-roland-garros-2025-feature",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "예선 최종전 방 아슈 승리, 1회전 바실라시빌리 5세트 승리, 2회전 멘시크에게 두 세트 뒤진 뒤 5세트 승리, 3회전 부블리크와 대결 예정",
+      "안드레 로페스: \"His shots are really, really fast and he can play really hard\"",
+      "안드레 로페스: \"He's breaking his own barriers, setting challenges day by day\"",
+      "두 세트와 3세트 브레이크까지 내준 상황에서의 역전이 매우 어려웠다는 로페스의 회고"
+     ],
+     "limitations": "2025년 5월 31일 기사, 3회전 경기 전이라 부블리크전 점수 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/rocha-challenger-2024-feature",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "포르투에서 약 300km 떨어진 리스본으로 15세에 옮겨 포르투갈 테니스협회에서 훈련",
+      "페드루 소자: \"His forehand, his explosion were very good and impressive for a kid who was 15\""
+     ],
+     "limitations": "2024년 9월 4일 기사. 경기력 수치 없음."
+    }
+   ],
+   "removedClaims": [
+    "‘커리어 최고 순위와 그 시점은 이 페이지가 연 공식 자료에 적혀 있지 않다’(FAQ)·‘우승한 대회 이름과 커리어 최고 순위는 이 자료에 없어 적지 않았다’(whyNotable) — 롤랑가로스 공식 선수 페이지가 커리어 최고 99위를 표시하므로 삭제하고 99위로 교체",
+    "recentForm의 ‘점수 표기가 깨져 있어 결과는 이 페이지에서 적지 않는다’ — 롤랑가로스 선수 페이지의 점수로 승패와 세트 점수를 적음",
+    "‘PIF ATP 랭킹’ 표기 → ‘ATP 랭킹’",
+    "태그 집계 대상 필드(longBio·whyNotable)의 ‘우승’ 표현 → ‘정상’·‘타이틀’로 바꿔 Title Winner 태그가 붙지 않게 함(롤랑가로스 페이지는 투어 단식 타이틀 0개)",
+    "커리어 최고 2025년 2월 155위(본문·FAQ) — 이후 순위와 맞지 않아 삭제, 대체 수치는 공식 페이지에서 찾지 못해 커리어 최고 수치 전부 삭제",
+    "안드레 로페스 인용의 의역(“샷이 정말 빠르고, 아주 세게 칠 수 있다”) → 원문 그대로 인용으로 교체",
+    "페드루 소자 “His power is not normal” 인용(‘파워’ 번역어가 Aggressive 태그를 유발) → 같은 기사의 포핸드 관련 발언으로 교체",
+    "관전 기록표(일반 템플릿) 삭제",
+    "‘먼저 강하게 치는 공과 버티는 공’ 관찰 제안 삭제",
+    "2026 윔블던·US오픈 본선 대진표 관련 문장(그랜드슬램 행 없는 대회에 대한 언급) 삭제"
+   ],
+   "notes": "렌더: 정적 폴더 없음 → [slug]가 male.ts의 henrique-rocha 엔트리를 렌더. hexagonStats 없음. careerStatus 미설정(은퇴·공백 공식 발표 없음). backhand 공식 표기 없음 → 저장값 유지, plays Right-handed는 롤랑가로스·호주오픈 페이지와 일치. 커리어 최고: 2026년 12월 18일 롤랑가로스 공식 선수 페이지를 직접 열어 'Best singles ranking 99'를 확인함. 달·날짜는 어떤 공식 페이지에서도 확인하지 못해 적지 않음(ATP 바이오 2025-05-24 갱신본의 155위는 낡아 쓰지 않음). 2026 롤랑가로스 예선: 페이지에 승자 표시는 없고 점수가 위첨자 타이브레이크 붙은 형태('6 77'/'4 64', '3 6 69'/'6 3 711')로 나와 6-4 7-6(4) 승, 3-6 6-3 6-7(9) 패로 읽음. 그 뒤 본선 진출 여부(럭키 루저 등)는 쓰지 않음. 그랜드슬램 표는 롤랑가로스 행만 유지(2차 리뷰가 호주오픈·윔블던·US오픈 본선 기록 없음을 공식 대진표로 확인). 태그: longBio·whyNotable·playStyle·oneLineSummary에 서브/에이스/클레이/잔디/공격/파워/수비/끈질긴/네트/발리/우승/title/신성/유망주/베테랑 없음 → 태그는 기본 'Pro Player'만. growthStory·fanAppeal·recentForm·FAQ의 '우승'은 태그 계산에 쓰이지 않으며 챌린저·데이비스컵·복식 우승으로 공식 근거 있음. 2026 챌린저 타이틀 3개의 대회 이름은 이번에도 공식 페이지로 확인하지 못함(리뷰의 depth 지적은 미해결)."
+  }
+ ]
+}
