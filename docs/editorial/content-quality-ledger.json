@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:10:31.388Z",
+  "updatedAt": "2026-12-23T12:23:54.553Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -81969,7 +81969,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "b233eb8e9ba47d7771f1756b1843dacd4976ea3b681a3b5849a1e28b39c6d1dd",
+        "contentHash": "bb31056ac3ad958b3362cba3babfcb71757cf61d32361c3ffee538175b00e9c1",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -81992,7 +81992,7 @@
             "최고 단식 30위·복식 67위, 타이틀 0",
             "그랜드슬램 단식·복식 연도별 기록"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-A-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -82003,7 +82003,7 @@
             "최고 30위 2025년 7월",
             "프리츠 이후 최연소 미국인 결승, 3세 시작, 첫 톱50 2024년 8월, 드 미노 상대 첫 톱10 승리, 몽피스·백핸드·하드·윔블던, 2022 윔블던 주니어 복식"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-A-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -82012,15 +82012,15 @@
           "claims": [
             "US오픈 4회전 7-6, 6-4, 6-4, 27번 시드, 첫 그랜드슬램 8강"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-A-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-19T21:51:03+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-A-editorial-review.json",
-        "contentHash": "b233eb8e9ba47d7771f1756b1843dacd4976ea3b681a3b5849a1e28b39c6d1dd"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "bb31056ac3ad958b3362cba3babfcb71757cf61d32361c3ffee538175b00e9c1"
       },
       "checks": [],
       "deployment": {
@@ -82671,7 +82671,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "60cce0b2dc4aa7d37699613748ea06e0ebdb1fc12056f988044ea1e4a164c004",
+        "contentHash": "3be5d151a2853a83d9b3ad398717351ff7d2603c49f48c0ad8db44e824313d6d",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -82694,7 +82694,7 @@
             "최고 단식 19위·복식 118위, 타이틀 단식 3·복식 1",
             "그랜드슬램 단식·복식 연도별 기록"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-A-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -82705,7 +82705,7 @@
             "최고 19위 2025년 8월",
             "조코비치 상대 최대 승리, 2019 예선 10회 통과, 5세 시작, 주니어 2위, 디미트로프전 매치 포인트 3개"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-A-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -82714,15 +82714,15 @@
           "claims": [
             "결승 6-2, 6-4, 2024년 8월 13일 기사, 휴잇 이후, 톱20 5승, 62위 출전"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-A-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-19T21:51:03+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-A-editorial-review.json",
-        "contentHash": "60cce0b2dc4aa7d37699613748ea06e0ebdb1fc12056f988044ea1e4a164c004"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "3be5d151a2853a83d9b3ad398717351ff7d2603c49f48c0ad8db44e824313d6d"
       },
       "checks": [],
       "deployment": {
@@ -84019,7 +84019,7 @@
         "searchSeoHash": "fc21fc409b9c56de7c08e4de6e77f000ddd0ca74556d627f3c4f950e4dcfcd40"
       },
       "after": {
-        "contentHash": "b8dfa66a4c3767fbf50a35e63d0f5bcf98d48bf0c777501f52a70ff3d95772d3",
+        "contentHash": "8aedce1517f9f57575d21ea5a2576bea35ec079dabab8b250dae465e554147f1",
         "scores": {
           "facts": 24,
           "sources": 15,
@@ -84043,7 +84043,7 @@
             "그랜드슬램 단식 연도별: 2023 RG 1R·W 1R·USO 2R; 2024 AO 2R·RG 1R·W 4R·USO 2R; 2025 AO 3R·RG 3R; 2026 W 2R·USO 1R",
             "그랜드슬램 복식: 2023 RG 1R·W 2R·USO 1R, 2024 USO 1R, 호주오픈 없음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84052,7 +84052,7 @@
           "claims": [
             "2026년 11월 23일 랭킹에서 한 계단 올라 커리어 최고 6위(저장본, 2026-12-19 수집)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84065,7 +84065,7 @@
             "2023 넥스트 젠 결승 패배(메제도비치), 2026 마이애미·마드리드 4강, 몽피스 이후 첫 프랑스인 파이널스 출전",
             "우상 페더러, 이후 조코비치·나달; 꿈 인용문"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84075,7 +84075,7 @@
             "2026년 8월 23일 티아포 상대 6-3, 1-6, 6-0",
             "다섯 번째 ATP 투어 트로피, 첫 마스터스 1000, 2014년 이후 첫 프랑스인 마스터스 1000 챔피언, 커리어 최고 11위 상승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84084,7 +84084,7 @@
           "claims": [
             "2024년 7월 21일 즈베레프 상대 6-3, 3-6, 7-6(1), 통산 두 번째 투어 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84093,7 +84093,7 @@
           "claims": [
             "도쿄 2024 결승 욍베르 상대 5-7, 7-6(6), 6-3, 챔피언십 포인트 극복, 통산 세 번째 투어 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84102,7 +84102,7 @@
           "claims": [
             "도하 2026 4강 멘식 상대 승리, 도쿄 2024 이후 첫 투어 결승, 등 부상 8개월"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84111,7 +84111,7 @@
           "claims": [
             "2026년 2월 22일 알카라스가 50분 만에 3게임만 내주고 승리"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84120,7 +84120,7 @@
           "claims": [
             "2026년 4월 19일 루블레프 상대 6-2, 7-6(2), 도쿄 2024 이후 첫 타이틀, 8개월 부상 인용문"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84129,7 +84129,7 @@
           "claims": [
             "2023년 10월 22일 버블릭이 6-4, 6-4로 승리"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84138,7 +84138,7 @@
           "claims": [
             "브뤼셀 2026 8강 미첼슨 상대 승리, 4강 스트루프에게 패배, 시즌 여섯 번째 투어 4강"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84147,7 +84147,7 @@
           "claims": [
             "2026년 11월 17일 조다르 상대 4-6, 6-2, 6-2, 첫 경기 셸턴에게 패배, 그 주 커리어 최고 7위"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84157,7 +84157,7 @@
             "2026년 11월 19일 즈베레프 6-4, 7-6(6) 승리, 필스 탈락",
             "즈베레프: 힘이 커서 매우 어려운 상대"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84166,7 +84166,7 @@
           "claims": [
             "2021 RG 주니어 단식 결승 반 아쉬가 필스를 6-4, 6-2로 꺾음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84175,7 +84175,7 @@
           "claims": [
             "2026년 1월 3일 기사: 등 부상 회복으로 1월 대회·호주오픈 불참"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84184,7 +84184,7 @@
           "claims": [
             "2026년 5월 23일 기사: 로마에서 엉덩이 쪽 통증, 2주 연습 불가, 허리·엉덩이·장요근 중 어디인지 모름"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84193,7 +84193,7 @@
           "claims": [
             "2024년 5월 19일 보르도 챌린저 결승 마르티네스 상대 6-2, 6-3, 통산 두 번째 챌린저 타이틀(페이지 누락, 감점 근거)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84202,15 +84202,15 @@
           "claims": [
             "2025년 6월~2026년 2월 등 부상 공백(토론토 제외), 2026 도하 결승·마이애미 4강·바르셀로나·신시내티 타이틀, 롤랑가로스 불참"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-20T19:45:12+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-FIX-editorial-review.json",
-        "contentHash": "b8dfa66a4c3767fbf50a35e63d0f5bcf98d48bf0c777501f52a70ff3d95772d3"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "8aedce1517f9f57575d21ea5a2576bea35ec079dabab8b250dae465e554147f1"
       },
       "checks": [],
       "deployment": {
@@ -84252,7 +84252,7 @@
         "searchSeoHash": "9b1b57da329a77c806ac2a1a2123c0ee68a89584119318d7879ba9fdec534757"
       },
       "after": {
-        "contentHash": "abfa1abd9d104f8ceb1a37199a40d0eea63e9817541cfb8ecc5fccb0b3a2d912",
+        "contentHash": "3d34a5b6edbb475c48d1470a90c215dd1d88005802cfde2bfbf3e3de54f8ab6c",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -84275,7 +84275,7 @@
             "최고 단식 24위·복식 95위, 타이틀 0/0",
             "그랜드슬램 단식·복식 연도별 기록"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-A-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84286,7 +84286,7 @@
             "최고 24위 2026년 5월",
             "아홉 번째 프랑스인 M1000 결승, 텍사스 A&M, 매치 포인트 세이브, 셸턴·즈베레프 승리, 부모"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-A-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84295,7 +84295,7 @@
           "claims": [
             "상하이 결승 바슈로 승 4-6, 6-3, 6-3(랑데르크네슈 기준 6-4, 3-6, 3-6), 2025년 10월 12일, 사촌"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-A-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -84304,15 +84304,15 @@
           "claims": [
             "26계단 상승·커리어 최고 28위 예상, 'stopping tennis' 인용"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-A-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-19T21:51:03+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-A-editorial-review.json",
-        "contentHash": "abfa1abd9d104f8ceb1a37199a40d0eea63e9817541cfb8ecc5fccb0b3a2d912"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "3d34a5b6edbb475c48d1470a90c215dd1d88005802cfde2bfbf3e3de54f8ab6c"
       },
       "checks": [],
       "deployment": {
@@ -85062,7 +85062,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "9034f2185f611c3b9fba0e5f523152e6b7e0c5005aca1e154f6568d9b4038e79",
+        "contentHash": "09cfa6bad53518b3a089958e636377d46c5ae244fbd6e855277528615153f6ca",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -85085,7 +85085,7 @@
             "최고 4위, 단식 타이틀 7, 복식 타이틀 1",
             "그랜드슬램 단식·복식 연도별 표(2026-10-12 저장본)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85096,7 +85096,7 @@
             "2026 댈러스·뮌헨·슈투트가르트·몬트리올, 2010 퀘리 이후 세 코트 타이틀",
             "NCAA·프로 전향·챌린저 3개·아버지 브라이언"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85105,7 +85105,7 @@
           "claims": [
             "2026-02-15 프리츠 3-6, 6-3, 7-5, 네 번째 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85114,7 +85114,7 @@
           "claims": [
             "2026-04-19 코볼리 6-2, 7-5, 다섯 번째 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85123,7 +85123,7 @@
           "claims": [
             "2026-06-14 프리츠 6-4, 2-6, 6-4"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85132,7 +85132,7 @@
           "claims": [
             "2026-08-14 나카시마 6-3, 7-6(4), 두 번째 마스터스 1000"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85141,7 +85141,7 @@
           "claims": [
             "2026-09-13 즈베레프 6-3, 7-6(2), 5-7, 6-2"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85150,7 +85150,7 @@
           "claims": [
             "2026-11-08 알카라스 7-6(5), 7-5, 쉘튼 4위, 캐나다 2025·2026 이후 세 번째 마스터스 1000 도전"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85159,7 +85159,7 @@
           "claims": [
             "2026-11-21 알카라스 3-6, 6-3, 7-6(1), 2026 타이틀 4개, 47-21, 첫 투린 4강"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85168,7 +85168,7 @@
           "claims": [
             "2026-04-05 루스·마토스 4-6, 6-4, 10-6, 첫 복식 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85177,15 +85177,15 @@
           "claims": [
             "2026-10-18 기준 2026 타이틀 4개(몬트리올·뮌헨·댈러스·슈투트가르트), 추가 결승 언급 없음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-20T20:45:42+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json",
-        "contentHash": "9034f2185f611c3b9fba0e5f523152e6b7e0c5005aca1e154f6568d9b4038e79"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "09cfa6bad53518b3a089958e636377d46c5ae244fbd6e855277528615153f6ca"
       },
       "checks": [],
       "deployment": {
@@ -85666,7 +85666,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "264d4f9dd42575f8a4ac5e71eba96ad7916e75548f8a81e3de53520660e5340b",
+        "contentHash": "1096d4e1cee6631c7697ff11031aeb8149eaa13cc3e0c4f58fa5052e7bbdcca4",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -85689,7 +85689,7 @@
             "최고 16위, 현재 19위, 단식 1·복식 1 타이틀",
             "그랜드슬램 단식·복식 연도별 기록 전부"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85700,7 +85700,7 @@
             "2021 로스카보스·애틀랜타 결승, 2022 샌디에이고 우승, 2022 넥스트 젠 5-0 우승·2021 4강",
             "부모 배경, 2019 ACC 신입생, 로딕·피시 기록, 2026 몬트리올 결승·신시내티 4강"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85709,7 +85709,7 @@
           "claims": [
             "signatureMatch: 6-4 6-4, 21살, 세 번째 결승, 지론 3번 시드"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85718,7 +85718,7 @@
           "claims": [
             "브리즈번 결승 2-6, 6-7(1), 라이브 31위"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85727,7 +85727,7 @@
           "claims": [
             "다섯 번째 투어 결승·ATP 250 초과 첫 결승, 인용문"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85736,7 +85736,7 @@
           "claims": [
             "몬트리올 결승 3-6, 6-7(4)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85745,7 +85745,7 @@
           "claims": [
             "2025 델레이비치 복식 우승, 첫 복식 결승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -85754,15 +85754,15 @@
           "claims": [
             "멘시크전 6-1 3-6 10-7, 1-1, 커리어 하이 16위"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-19T21:51:44+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json",
-        "contentHash": "264d4f9dd42575f8a4ac5e71eba96ad7916e75548f8a81e3de53520660e5340b"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "1096d4e1cee6631c7697ff11031aeb8149eaa13cc3e0c4f58fa5052e7bbdcca4"
       },
       "checks": [],
       "deployment": {
@@ -87390,7 +87390,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "4cf9cd093f147be607db60a76b70fc341805caebc95e7e76285ecdf637b4f846",
+        "contentHash": "63c1a04f12bed3735d03326bfc26bb14ef43c937cca824e930b9ec45a0205110",
         "scores": {
           "facts": 25,
           "sources": 14,
@@ -87413,7 +87413,7 @@
             "최고 30위, 현재 110위, 단식·복식 타이틀 0",
             "그랜드슬램 단식·복식 연도별 기록 전부"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -87424,7 +87424,7 @@
             "2017 브레스트, 2020 도하 가스케 기록, 2022 US오픈 럭키 루저 4회전, 2022 51위",
             "2024 RG 4회전·올림픽 3회전, 2025년 7월 톱50, 로마 루네·퀸스 프리츠"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -87433,7 +87433,7 @@
           "claims": [
             "도하 2020 결승 루블레프에게 패, 마요르카가 두 번째 결승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -87442,7 +87442,7 @@
           "claims": [
             "마요르카 결승 7-5 7-6(3) 크리에크스푸르 승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -87451,7 +87451,7 @@
           "claims": [
             "signatureMatch: 7-5 4-6 6-3, 2시간 29분, 세 번째 결승, 무실세트, 커리어 하이 예정"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -87460,7 +87460,7 @@
           "claims": [
             "언더암 서비스 설명, 스쿨케이트·마이클 정, 37위"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -87469,15 +87469,15 @@
           "claims": [
             "리옹 6-2 6-7(5) 7-6(4), 3시간 21분, 손목 부상, 94위, 9-19, 인용문"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-19T21:51:44+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json",
-        "contentHash": "4cf9cd093f147be607db60a76b70fc341805caebc95e7e76285ecdf637b4f846"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "63c1a04f12bed3735d03326bfc26bb14ef43c937cca824e930b9ec45a0205110"
       },
       "checks": [],
       "deployment": {
@@ -90955,7 +90955,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "4ea85fd3654eccede9c5f9d78210c178431d2f7ba5a7ad27324ab24ac9e5764f",
+        "contentHash": "c1eaf580a7b04ba64729dd999ca2a69ad547b04682aa7f83dbcd03273cc3d734",
         "scores": {
           "facts": 24,
           "sources": 15,
@@ -90978,7 +90978,7 @@
             "최고 6위, 현재 7위, 단식 3·복식 0 타이틀",
             "그랜드슬램 단식·복식 연도별 기록 전부"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -90989,7 +90989,7 @@
             "주니어 8위, 2020 RG 주니어 복식 우승, 2021 파르마 데뷔",
             "2024 워싱턴 결승, 2025 부쿠레슈티·함부르크 우승, 2026 뮌헨·RG 결승, 윔블던 8강 2회"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -90998,7 +90998,7 @@
           "claims": [
             "signatureMatch 점수·시간·시드·톱10 데뷔·파나타/시너 언급"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91007,7 +91007,7 @@
           "claims": [
             "함부르크 6-2 6-4, ATP 500, 부쿠레슈티 첫 클레이 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91016,7 +91016,7 @@
           "claims": [
             "아카풀코 7-6(4) 6-4, 세 번째·첫 하드 타이틀, 알카라스·시너·피스"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91025,7 +91025,7 @@
           "claims": [
             "뮌헨 결승 2-6 5-7, 4강 즈베레프 승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91034,7 +91034,7 @@
           "claims": [
             "알카라스전 4-6 1-6, 라운드로빈 0-3"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91043,15 +91043,15 @@
           "claims": [
             "무나르전 1-6 7-6(5) 7-5, 이탈리아 3년 연속 우승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-19T21:51:44+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json",
-        "contentHash": "4ea85fd3654eccede9c5f9d78210c178431d2f7ba5a7ad27324ab24ac9e5764f"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "c1eaf580a7b04ba64729dd999ca2a69ad547b04682aa7f83dbcd03273cc3d734"
       },
       "checks": [],
       "deployment": {
@@ -91146,7 +91146,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "c473774f3550b532a1d01cbb03e2476a2091948f730f7e3df2034a2d74b2067c",
+        "contentHash": "3f05be4672752e02da0d32e32cd12c2cc1ee435bf907475f465017ff0e8a3e7f",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -91169,7 +91169,7 @@
             "현재 20위·복식 122위, 최고 18위·복식 120위, 단식 5·복식 0 타이틀",
             "그랜드슬램 단식·복식 연도별 표(2021~2026)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91180,7 +91180,7 @@
             "연도별 결승·타이틀, 2022 마이애미 4강 기록, 1995 Frana 이후 첫 잔디 챔피언",
             "5살 아카데미, 2018 사우스캐롤라이나, 가족, 포핸드·클레이"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91189,7 +91189,7 @@
           "claims": [
             "2026-02-15 기준 결승 3승 3패, 2021 슈와르츠만·2025 폰세카에게 패"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91198,7 +91198,7 @@
           "claims": [
             "2026-06-21 기준 세룬돌로 4승 3패·폴 5승 5패, 최고 18위·8위"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91207,7 +91207,7 @@
           "claims": [
             "2023-05-27(토) 피스 6-3, 7-5"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91216,7 +91216,7 @@
           "claims": [
             "바스타드 첫 타이틀, 바에스 7-6(4), 6-2(날짜 없음)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91225,7 +91225,7 @@
           "claims": [
             "2023-07-01(토) 폴 상대 6-4, 1-6, 6-4"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91234,7 +91234,7 @@
           "claims": [
             "2024-07-27 무세티 상대 2-6, 6-4, 7-6(5), 세 번째 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91243,7 +91243,7 @@
           "claims": [
             "2025-02-16 폰세카에게 6-4, 7-6(1) 패"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91252,7 +91252,7 @@
           "claims": [
             "2026-02-15 다르데리 상대 6-4, 6-2, 2021·2025 결승 패배"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91261,7 +91261,7 @@
           "claims": [
             "2026-06-21 폴 상대 6-7(4), 6-4, 6-3, 3시간 2분, 다섯 번째·첫 500 타이틀, 첫 아르헨티나 챔피언, 폴 9연승 끊음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91270,7 +91270,7 @@
           "claims": [
             "에체베리와 몬트리올 복식 4강, 헬리오바라·패튼 6-3, 6-4, 루스·마투스에 패"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91279,15 +91279,15 @@
           "claims": [
             "8강 시데크 6-2, 6-4 승, 4강 그릭스푸어에게 패(결승 아님)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-21T03:08:17+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json",
-        "contentHash": "c473774f3550b532a1d01cbb03e2476a2091948f730f7e3df2034a2d74b2067c"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "3f05be4672752e02da0d32e32cd12c2cc1ee435bf907475f465017ff0e8a3e7f"
       },
       "checks": [],
       "deployment": {
@@ -91724,7 +91724,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "daa01639a3b05411c66d01be8991f6b444410259b323c36f4a6d05601a027233",
+        "contentHash": "df87ddf50353a9a797f43030b943030a4fbd6270ae626cbe763a18cb06fdfd22",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -91750,7 +91750,7 @@
             "바젤 서비스 게임 60/60, 오제알리아심(19위)·루네(14위) 격파, 톱20 상대 6승 1패",
             "2024년 205위 출발, 5월 톱100, 7월 톱50"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91762,7 +91762,7 @@
             "타이틀 2·0",
             "GS 단식·복식 2023~2026 연도별 표"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91771,7 +91771,7 @@
           "claims": [
             "2024년 5월 25일 에체베리 6-4 1-6 7-6(7), 매치 포인트 방어, 네 번째 투어 대회, 고향 리옹"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91780,7 +91780,7 @@
           "claims": [
             "2024년 10월 27일 6번 시드 셸턴 6-4 7-6(4), 87분, 50위→31위 예정, 1975년 이후 최저 순위 우승자, 두 번째 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -91789,15 +91789,15 @@
           "claims": [
             "2026년 10월 26일: 148위, 6월 이후 투어 승리 없음, 바젤 예선 통과, 아홉 살 때부터 친구, 피스의 신뢰 발언"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-20T20:30:51+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json",
-        "contentHash": "daa01639a3b05411c66d01be8991f6b444410259b323c36f4a6d05601a027233"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "df87ddf50353a9a797f43030b943030a4fbd6270ae626cbe763a18cb06fdfd22"
       },
       "checks": [],
       "deployment": {
@@ -92387,17 +92387,17 @@
         "searchSeoHash": "ea2cf8219bf551d0e300b915b0ed87547fbd1a0805ebaa30e11dae2ab2274093"
       },
       "after": {
-        "contentHash": "29bbca8499362533e3a48358453c27251dd6dd4e7a80c356d533299d2499d204",
+        "contentHash": "70200dfa72a0a7861c3d9c1b24de496ada0a2560d591689722e4f692c65ce8b2",
         "scores": {
           "facts": 24,
           "sources": 14,
           "usefulness": 19,
           "depth": 13,
-          "language": 9,
+          "language": 10,
           "intent": 9,
           "accessibility": 5
         },
-        "score": 93,
+        "score": 94,
         "vetoes": []
       },
       "sources": [
@@ -92412,7 +92412,7 @@
             "1.95m, 폴란드 브로츠와프, 오른손",
             "은퇴·비활동 표시 없음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch36-HZ-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -92426,15 +92426,15 @@
             "196cm, 브로츠와프, 오른손",
             "은퇴 언급 없음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch36-HZ-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-21T03:17:33+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch36-HZ-editorial-review.json",
-        "contentHash": "29bbca8499362533e3a48358453c27251dd6dd4e7a80c356d533299d2499d204"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "70200dfa72a0a7861c3d9c1b24de496ada0a2560d591689722e4f692c65ce8b2"
       },
       "reviewHistory": [
         {
@@ -93064,7 +93064,7 @@
         "searchSeoHash": "07367cfb2626d4a1445b34fad733c99f09a548a7ca15117ea4e19a20eaacb800"
       },
       "after": {
-        "contentHash": "d388f9648fa30ae3436ef8227d68c20f0585b3be6e6a553203562ce624c0fc1e",
+        "contentHash": "f2c9296ef815295ddd50f96695860be35e98a60867bdf6044cba67cc23e6179d",
         "scores": {
           "facts": 25,
           "sources": 15,
@@ -93087,7 +93087,7 @@
             "최고 4위, 현재 158위, 단식 타이틀 3, 복식 타이틀 0, 최고 복식 202위",
             "그랜드슬램 단식·복식 연도별 표"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93099,7 +93099,7 @@
             "주니어·2021 퀸스·2022 순위 진입·2024 US오픈 무실세트 4강·퀸스 알카라스전 승리",
             "복식 결승 언급 없음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93108,7 +93108,7 @@
           "claims": [
             "첫 투어 레벨 결승 진출"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93117,7 +93117,7 @@
           "claims": [
             "2023-11-11 마나리노 7-6(6), 2-6, 6-3"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93126,7 +93126,7 @@
           "claims": [
             "2025-02-22 루블료프 7-5, 5-7, 6-1"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93135,7 +93135,7 @@
           "claims": [
             "2025-03-16 루네 6-2, 6-2, 세 번째 타이틀·첫 마스터스 1000, 7위 톱10 데뷔"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93144,7 +93144,7 @@
           "claims": [
             "2025-05-04 루드 7-5, 3-6, 6-4, 첫 클레이 결승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93153,7 +93153,7 @@
           "claims": [
             "2026-04-13 1회전 에체베리 상대 3세트 1-4 부상 기권"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93162,15 +93162,15 @@
           "claims": [
             "2026-09-15 시즌 종료, 장기 팔 부상, 2027년 초 복귀 목표, 8개 대회 8-7, 그랜드슬램 4개 불참, 인디언웰스 8강·이스트본 4강"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-20T20:45:42+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C5-editorial-review.json",
-        "contentHash": "d388f9648fa30ae3436ef8227d68c20f0585b3be6e6a553203562ce624c0fc1e"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "f2c9296ef815295ddd50f96695860be35e98a60867bdf6044cba67cc23e6179d"
       },
       "checks": [],
       "deployment": {
@@ -93308,7 +93308,7 @@
         "searchSeoHash": "e59bb99290e6e7f9a5993d4cd6fcdee296aff67eeecb5466da8cba1f92d24480"
       },
       "after": {
-        "contentHash": "5dc7e7b8ce509eb79eddc0e173946942d4b786c03fc00087dd50e466cb41faf2",
+        "contentHash": "d704bbf86f99a98e070c8acb922f0a83963c7f7c0621183efb56f1b289d84dfe",
         "scores": {
           "facts": 25,
           "sources": 15,
@@ -93331,7 +93331,7 @@
             "최고 12위, 현재 15위, 단식 2·복식 0 타이틀",
             "그랜드슬램 단식·복식 연도별 기록 전부"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93342,7 +93342,7 @@
             "2024 도하 결승, 2025 마이애미·2026 오클랜드 우승",
             "2022 AO 주니어 결승, 2023 프라하 챌린저, 2023 US오픈 3회전"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93351,7 +93351,7 @@
           "claims": [
             "도하 결승 하차노프 7-6(12) 6-4, 18살, 머레이·루블레프·몽피스 승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93360,7 +93360,7 @@
           "claims": [
             "signatureMatch 점수·나이·두 번째 최연소·24위·390위"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93369,7 +93369,7 @@
           "claims": [
             "오클랜드 6-3 7-6(7), 두 번째 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93378,7 +93378,7 @@
           "claims": [
             "RG 4강 즈베레프 7-5 6-2 3-6 6-3, 8강 폰세카"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93387,7 +93387,7 @@
           "claims": [
             "나카시마전 1-6 6-3 7-10, 팀 유럽"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93396,15 +93396,15 @@
           "claims": [
             "무세티전 3-6 4-6, 준결승, 2026년 11월 27일"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-19T21:51:44+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json",
-        "contentHash": "5dc7e7b8ce509eb79eddc0e173946942d4b786c03fc00087dd50e466cb41faf2"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "d704bbf86f99a98e070c8acb922f0a83963c7f7c0621183efb56f1b289d84dfe"
       },
       "checks": [],
       "deployment": {
@@ -93660,7 +93660,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "1cc1e3dd5e9cd88dd351f2d8ebf5219fd8d2a6d054186481af565aedfc8acf49",
+        "contentHash": "2926aa52af0bd64625d97c83216569ca1c473e4a38eb0b859709424971590824",
         "scores": {
           "facts": 24,
           "sources": 15,
@@ -93683,7 +93683,7 @@
             "최고 33위, 현재 70위, 단식·복식 타이틀 0",
             "그랜드슬램 단식·복식 연도별 기록 전부"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93694,7 +93694,7 @@
             "2021 마르베야 결승, 즈베레프·루드 승리, 챌린저 10-8, 바트 발터스도르프",
             "주니어 기록, 2018 넥스트 젠 4강, 2019 52위, 2025년 7월 톱50, 윔블던 부블리크"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93703,7 +93703,7 @@
           "claims": [
             "2회전 11연패와 윔블던 3회전, 공격적 플레이, 의사 인용, 안도라"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93712,7 +93712,7 @@
           "claims": [
             "signatureMatch 점수·64위 예선·16포인트·수비 묘사"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -93721,15 +93721,15 @@
           "claims": [
             "코볼리전 6-1 6-7(5) 5-7"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-19T21:51:44+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch32-B-editorial-review.json",
-        "contentHash": "1cc1e3dd5e9cd88dd351f2d8ebf5219fd8d2a6d054186481af565aedfc8acf49"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "2926aa52af0bd64625d97c83216569ca1c473e4a38eb0b859709424971590824"
       },
       "checks": [],
       "deployment": {
@@ -93999,7 +93999,7 @@
         "searchSeoHash": "7c427f2a123867430713839f252ded921459954b83b0f3329bae98652061e3bb"
       },
       "after": {
-        "contentHash": "476b7bfd8c81e5bd9e75b975bc246cc696d32ea61eba19dfc2ee653ce118bf2e",
+        "contentHash": "c5a876e6041e8eddd2256022ace0b672bd2f29a90e6c1a3fb2e03d34451d0a3c",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -94024,7 +94024,7 @@
             "2019 윔블던 주니어 복식 우승",
             "2022 로테르담 4강(예선), 넥스트젠 준우승; 2024 IW 8강·마드리드 4강"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94035,7 +94035,7 @@
             "단식 최고 12위, 복식 최고 133위, 타이틀 2·0",
             "GS 단식 2022~2026·복식 2022~2024 연도별 표"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94044,7 +94044,7 @@
           "claims": [
             "2024년 1월 13일 7번 시드, 드레이퍼에 4-6 6-4 6-3, 2020 베셀리 이후 첫 체코 우승, 23위 예정"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94053,7 +94053,7 @@
           "claims": [
             "2025년 1월 5일 1세트 4-1 오펠카 기권, 슈테파네크 이후 두 번째 체코 우승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94062,7 +94062,7 @@
           "claims": [
             "2025년 6월 22일 알카라스 7-5 6-7(5) 6-2, 'I gave everything I had...' 발언"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94071,7 +94071,7 @@
           "claims": [
             "2026년 3월 29일 시너 6-4 6-4, 첫 마스터스 1000 결승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94080,7 +94080,7 @@
           "claims": [
             "2026년 10월 6일(화) 알카라스 7-6(4) 6-4"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94089,7 +94089,7 @@
           "claims": [
             "2026년 11월 1일 바슈로에 6-2 3-6 3-6 패, 21위→15위 예정"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94098,15 +94098,15 @@
           "claims": [
             "2023년 6월 25일 프리츠/레헤츠카, 도디그/크라이첵에 6-4 6-7(5) 10-3 패"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-20T20:30:51+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json",
-        "contentHash": "476b7bfd8c81e5bd9e75b975bc246cc696d32ea61eba19dfc2ee653ce118bf2e"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "c5a876e6041e8eddd2256022ace0b672bd2f29a90e6c1a3fb2e03d34451d0a3c"
       },
       "checks": [],
       "deployment": {
@@ -94256,7 +94256,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "9b15880f59c5cc00d32d0a961ac9c5bba9ed4552225d63d2ae57576ad3c58912",
+        "contentHash": "dec97037e97a1b617d9d06d71ee18fd1adaecdc4d363d1017b915f6e462b0367",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -94284,7 +94284,7 @@
             "2026 몬테카를로 첫 마스터스 8강",
             "리우 오픈 10분 거리"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-D-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94296,15 +94296,15 @@
             "그랜드슬램 단식 2025~2026 표",
             "복식 그랜드슬램 표 없음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-D-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-20T20:30:08+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-D-editorial-review.json",
-        "contentHash": "9b15880f59c5cc00d32d0a961ac9c5bba9ed4552225d63d2ae57576ad3c58912"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "dec97037e97a1b617d9d06d71ee18fd1adaecdc4d363d1017b915f6e462b0367"
       },
       "checks": [],
       "deployment": {
@@ -94398,7 +94398,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "774e4ec386853a724d6f97bacd4c78a935785df15b1c975fb41777dad10b4e65",
+        "contentHash": "01de7e98758ed53cecd601f133b12f7ae76b66bf166ff9ade4719912d25390eb",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -94421,7 +94421,7 @@
             "타이틀 단식 1·복식 8",
             "그랜드슬램 단식·복식 연도별 표(2014~2026) — 페이지 표와 전부 일치"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94432,7 +94432,7 @@
             "단식 최고 26위(2024년 11월), 복식 최고 3위(2024)",
             "2017 퀸스 LL로 머리 승리, 2018 1-11·챌린저 52-17(결승 3-5), 2019 톱50·첫 결승, 2020 US오픈 4R, 2023 두 번째 결승·치치파스 승, 2024 로스카보스 단·복식, 파리 8강, US오픈 4R, US오픈 복식 우승, 윔블던 복식 결승(CP 3개), ATP 파이널스 복식 4강, 2025 윔블던 4R"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94441,7 +94441,7 @@
           "claims": [
             "토요일 밤 루드 6-3 7-6(4), 세 번째 투어 결승, 퍼셀과 복식 우승(에스코바르/네도베소프 7-5 7-6(2))"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94450,7 +94450,7 @@
           "claims": [
             "복식 결승 2월 25일(일) 새벽 2시 55분 종료"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94459,7 +94459,7 @@
           "claims": [
             "니시오카 4-6 7-6(2) 6-2 승, 비로 중단 후 월요일 0시 37분 종료"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94468,7 +94468,7 @@
           "claims": [
             "2024년 7월 27일(토) 커리어 네 번째 투어 결승 진출"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94477,7 +94477,7 @@
           "claims": [
             "2019 마나리노 7-6(7) 6-3, 2023 흐리크스포르 6-7(4) 7-6(3) 6-3, 2025 복식 에브던/톰슨 우승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94487,7 +94487,7 @@
             "2021 오펠카/시너 d. 존슨/톰슨 6-4 6-7(6) [10-3]",
             "2023 래먼스/위드로 d. 퍼셀/톰슨 7-6(3) 7-6(4)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94496,7 +94496,7 @@
           "claims": [
             "2024년 2월 11일 기준 톰슨 투어 복식 결승 2-2, 2017 브리즈번(코키나키스)·2023 휴스턴 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94505,7 +94505,7 @@
           "claims": [
             "2023년 4월 9일(일) 캐시/패튼 4-6 6-4 10-5, 2017 브리즈번 이후 두 번째 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94514,7 +94514,7 @@
           "claims": [
             "2024년 7월 13일(토) 헬리오바라/패튼 6-7(7) 7-6(8) 7-6(11-9), 챔피언십 포인트 3개 세이브"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94523,7 +94523,7 @@
           "claims": [
             "일요일 결승 블럼버그/히지카타 6-4 2-6 10-8"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94532,7 +94532,7 @@
           "claims": [
             "블럼버그/피어스 7-5 6-1, 다섯 번째 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94541,7 +94541,7 @@
           "claims": [
             "2024년 5월 4일(토) 베하르/파블라세크 6-3 7-6(7), 여섯 번째 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94550,7 +94550,7 @@
           "claims": [
             "2024년 9월 7일(토) 크라비츠/퓌츠 6-4 7-6(4)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94559,7 +94559,7 @@
           "claims": [
             "2025년 6월 14일(토) 캐시/글래스풀 6-4 3-6 10-7, 여덟 번째 복식 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94568,7 +94568,7 @@
           "claims": [
             "2025년 3월 15일(토) 아레발로/파비치 6-3 6-4"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94577,15 +94577,15 @@
           "claims": [
             "2025년 톰슨 투어 결승: 복식 인디언웰스(패)·스헤르토헨보스(우승), 단식 결승 없음(본문 앞 100,000자 범위)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-21T04:01:46+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json",
-        "contentHash": "774e4ec386853a724d6f97bacd4c78a935785df15b1c975fb41777dad10b4e65"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "01de7e98758ed53cecd601f133b12f7ae76b66bf166ff9ade4719912d25390eb"
       },
       "checks": [],
       "deployment": {
@@ -94793,7 +94793,7 @@
         "searchSeoHash": "cbb394b8b9b9b787f13578bca65a141b08de6f4a52c62045c83e80408fde8b7e"
       },
       "after": {
-        "contentHash": "d6424756f55de11290495e746e65ca57250a1785b6dead5e66df3155077a75ff",
+        "contentHash": "a1b25a083174c2c1b9bce7bca51ecba046bd1de403500629e10cd16fedd23326",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -94816,7 +94816,7 @@
             "그랜드슬램 단식 연도별: AO SF 2023, RG QF 2019·2023, W QF 2021·2025, USO SF 2022·2026, 2026년 AO·RG·W 3회전",
             "그랜드슬램 복식: AO 2R 2017, RG 2R 2017(2018 1R), USO 3R 2017, 윔블던 없음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94828,7 +94828,7 @@
             "4개 그랜드슬램 모두 8강, 2022 USO·2023 AO 4강",
             "2025년 토론토 결승까지 서술, 2026년 결승 언급 없음(2026-11-28 저장본)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94837,7 +94837,7 @@
           "claims": [
             "2024-10-20 알마티 결승 디알로에 6-2 5-7 6-3, 일곱 번째 타이틀, 'tour-level finals 7-2'"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94846,7 +94846,7 @@
           "claims": [
             "2025-08-07(목) 토론토 결승 셸턴이 6-7(5) 6-4 7-6(3)으로 승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94855,7 +94855,7 @@
           "claims": [
             "토론토 결승 전 타이틀 7개(우승하면 여덟 번째)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94864,7 +94864,7 @@
           "claims": [
             "2026-09-11(금) US오픈 4강 즈베레프 6-3 7-6(7) 7-6(6) 승, 하차노프 세 번째 그랜드슬램 4강"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94873,7 +94873,7 @@
           "claims": [
             "2025 베이징 복식 결승이 여섯 번째 ATP 투어 복식 결승(그 전 1-4), 2018 마이애미·2019 파리 결승 패, 2023 마드리드 우승, 2025 홍콩 결승 패 — 페이지 복식 표와 일치"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94882,7 +94882,7 @@
           "claims": [
             "2026 도하 결승은 알카라스-피스(하차노프는 8강 패, ATP 하이라이트 제목) — 2026 결승 누락 여부 확인용(검색 결과 목록)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94891,7 +94891,7 @@
           "claims": [
             "2026 알마티 결승은 메드베데프-바실라시빌리 — 하차노프 결승 없음 확인용(검색 결과 제목)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -94900,15 +94900,15 @@
           "claims": [
             "2026 인디언웰스 복식 결승은 안드레오치·기나르 d. 랭데르크네슈·바셰로 — 하차노프·루블료프 결승 아님"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-21T03:37:09+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json",
-        "contentHash": "d6424756f55de11290495e746e65ca57250a1785b6dead5e66df3155077a75ff"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "a1b25a083174c2c1b9bce7bca51ecba046bd1de403500629e10cd16fedd23326"
       },
       "checks": [],
       "deployment": {
@@ -96235,7 +96235,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "2eea23aebcce585cd8366dd4658cb2e3139a8570cc28ddbf1a03d455215174f6",
+        "contentHash": "5007f9a4ca8b0c41cf7e6af86f0e0563964d16f418df7ca64508d7483f24bc08",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -96264,7 +96264,7 @@
             "백핸드·하드 코트",
             "넥스트젠 2024 결승, 2025 우승, 첫 왼손잡이 챔피언"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-D-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -96275,15 +96275,15 @@
             "단식 타이틀 2, 복식 0, 최고 12위, 현재 22위",
             "그랜드슬램 단식·복식 표"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-D-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-20T20:30:08+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-D-editorial-review.json",
-        "contentHash": "2eea23aebcce585cd8366dd4658cb2e3139a8570cc28ddbf1a03d455215174f6"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "5007f9a4ca8b0c41cf7e6af86f0e0563964d16f418df7ca64508d7483f24bc08"
       },
       "checks": [],
       "deployment": {
@@ -97037,7 +97037,7 @@
         "searchSeoHash": "ec6d026ed097f4e14a0529622165790de942fd37ec1db17c299d6323ef764f46"
       },
       "after": {
-        "contentHash": "16d7fd57de801821976e9534048322a668f0d9fe35145ba4ad47bfbd54f72bee",
+        "contentHash": "c504a9976caac7f9437d261d212b69431fc1ea68cafc77899f3a6a1ef76237bb",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -97061,7 +97061,7 @@
             "단식 타이틀 5·복식 0",
             "그랜드슬램 단식·복식 2024~2026년 표"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -97070,7 +97070,7 @@
           "claims": [
             "결승은 일요일(게재 2026년 3월 2일), 7-6(6) 7-5, 다섯 번째 타이틀, 결승 5승 1패"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -97079,7 +97079,7 @@
           "claims": [
             "2024년 6월 18일 게재, 비야 헤셀 출생, 11살 이탈리아 이주, 6~7살 아버지와 자전거 타고 가서 함께 침, 아버지 코치로 톱40"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -97088,15 +97088,15 @@
           "claims": [
             "ATP 검색에서 바스타드 2026 이후 결승 결과 없음(알마티 2026 8강 탈락 영상 등)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-20T20:17:14+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json",
-        "contentHash": "16d7fd57de801821976e9534048322a668f0d9fe35145ba4ad47bfbd54f72bee"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "c504a9976caac7f9437d261d212b69431fc1ea68cafc77899f3a6a1ef76237bb"
       },
       "checks": [],
       "deployment": {
@@ -98083,7 +98083,7 @@
         "searchSeoHash": "3bd39990bd811338c5aace5e1accc014a2a7d76165fe627465882bc3cf462ea6"
       },
       "after": {
-        "contentHash": "b65269305d35f3746b21b63d47387a2c48830a446a0ef646720155d69c23f0f0",
+        "contentHash": "cd0f024378856e8b28bd85d7f747cf77687c3a8035a7c8a8ae4a20069c937241",
         "scores": {
           "facts": 23,
           "sources": 14,
@@ -98107,7 +98107,7 @@
             "2014 US오픈 주니어 우승, 2013 카토비체 예선 데뷔, 2019 토론토 4강·톱100",
             "2026 연말 24위 첫 연말 톱25, Inactive 표시, 닝보 뉴스"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-I-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -98117,7 +98117,7 @@
             "최고 단식 21위·복식 15위, 타이틀 4·7",
             "그랜드슬램 단식·복식 연도별 성적과 대회별 최고 성적"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-I-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -98126,7 +98126,7 @@
           "claims": [
             "2026-06-21 결승 7-6(5) 4-6 6-2, 네 번째·첫 잔디 타이틀, 첫 맞대결, 2시간 57분 시즌 최장, 보고타 2시간 50분, 결승 4승 6패"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-I-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -98137,7 +98137,7 @@
             "2015 WTA 250 승격 이후 첫 2회 우승",
             "체코 밖 결승 0승 6패, 이전 결승 5번 3세트, 결승 3세트 첫 승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-I-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -98147,15 +98147,15 @@
             "2026년 7월 20일 시작 프라하 대회 전주 커리어 최고 21위",
             "타이틀 4개"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-I-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-21T03:32:39+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-I-editorial-review.json",
-        "contentHash": "b65269305d35f3746b21b63d47387a2c48830a446a0ef646720155d69c23f0f0"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "cd0f024378856e8b28bd85d7f747cf77687c3a8035a7c8a8ae4a20069c937241"
       },
       "checks": [],
       "deployment": {
@@ -98548,7 +98548,7 @@
         "searchSeoHash": "d3c51591ccbf577e13296e6dd5c4d332b7921ab98f01506b9e4d9fc67d433586"
       },
       "after": {
-        "contentHash": "6eedc28ba2197f3469885054aec7954184487a214dc05827f9643e0cf110acab",
+        "contentHash": "ca734d89f1f9c6aff2373ade977456a660241266cba28e7ae1a0eba57f03c6ae",
         "scores": {
           "facts": 25,
           "sources": 14,
@@ -98574,7 +98574,7 @@
             "2026 마이애미 8강(예선), 로마 8강(럭키 루저, 클레이 0-8, 무실세트)",
             "챌린저 올비아·오를레앙, 투어 결승 없음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-D-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -98585,7 +98585,7 @@
             "타이틀 0/0, 최고 55, 현재 71",
             "그랜드슬램 단식 표"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-D-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -98596,15 +98596,15 @@
             "전승, 알카라스 이후 두 번째 스페인 챔피언",
             "즈베레프·메드베데프에게 세트 획득, 할머니 헌정"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-D-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-20T20:30:08+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-D-editorial-review.json",
-        "contentHash": "6eedc28ba2197f3469885054aec7954184487a214dc05827f9643e0cf110acab"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "ca734d89f1f9c6aff2373ade977456a660241266cba28e7ae1a0eba57f03c6ae"
       },
       "checks": [],
       "deployment": {
@@ -98908,7 +98908,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "aa5c3e25e3b8b45ce925625157397063d51f83c7faeb018a796b02cd7a3b9954",
+        "contentHash": "fcb89ec1cf1673ecd8549dae5087b800ab79a719d96a554a2ba75d0aacb50ec0",
         "scores": {
           "facts": 24,
           "sources": 15,
@@ -98932,7 +98932,7 @@
             "단식·복식 타이틀 0",
             "그랜드슬램 단식(2023~2026)·복식(2023, 2024, 2026) 연도별 표"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -98946,7 +98946,7 @@
             "투어 결승 기록 없음",
             "갱신 2026-08-27"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -98959,7 +98959,7 @@
             "후르카츠 전 세계 6위",
             "커리어 최고 29위로 표기(불일치)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -98968,15 +98968,15 @@
           "claims": [
             "2026년 6월 5일 RG 4강 직전 바이러스성 질환으로 기권, 코볼리 결승 진출"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-20T20:07:56+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json",
-        "contentHash": "aa5c3e25e3b8b45ce925625157397063d51f83c7faeb018a796b02cd7a3b9954"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "fcb89ec1cf1673ecd8549dae5087b800ab79a719d96a554a2ba75d0aacb50ec0"
       },
       "checks": [],
       "deployment": {
@@ -100068,7 +100068,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "ec7bd7bbc1548e4e61f1b5dae8f88f58752c284b589aabe35f5a82e2ce014849",
+        "contentHash": "073ac8241cc2f72b5de740f05a1e9a84f5d15ea4d0ccf085e94e1ed3c36a78cd",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -100090,7 +100090,7 @@
             "2018 상파울루 결승 포니니 1-6 6-1 6-4 승(자리 패), 일요일",
             "첫 투어 결승, 22세, 다음 월요일 61위"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-D-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -100101,7 +100101,7 @@
             "최고 단식 16, 복식 40, 단식 타이틀 3, 복식 2",
             "그랜드슬램 단식·복식 연도별 표"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-D-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -100114,7 +100114,7 @@
             "피욜 가족, 부모 배구, 주니어 최고 8위",
             "2023 롤랑가로스·2025 윔블던 4회전"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-D-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -100125,15 +100125,15 @@
             "복식 첫 결승 2018 키토 우승, 준우승 없음",
             "2018 연말 43위, 곤살레스 2009년 11위 이후 첫 톱50"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-D-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-20T20:30:08+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-D-editorial-review.json",
-        "contentHash": "ec7bd7bbc1548e4e61f1b5dae8f88f58752c284b589aabe35f5a82e2ce014849"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "073ac8241cc2f72b5de740f05a1e9a84f5d15ea4d0ccf085e94e1ed3c36a78cd"
       },
       "checks": [],
       "deployment": {
@@ -103243,7 +103243,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "63619600be3e2d439e6389dc7dac98f1f752940b3b6ab97a46e093db1d70de9f",
+        "contentHash": "7085a19cdd9e937cab72dc6e69f8a4864655ea261029f5c8cf88eccd50c63072",
         "scores": {
           "facts": 25,
           "sources": 14,
@@ -103265,7 +103265,7 @@
             "2025년 4월 6일(일) 부쿠레슈티 결승 코볼리 6-4, 6-4 승(바에즈 결승 패배)",
             "기사 속 '8개 타이틀' 표기는 다른 공식 자료와 불일치 — 페이지는 인용하지 않음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -103274,7 +103274,7 @@
           "claims": [
             "2026년 2월 14일 기준 투어 결승 전적 7-5, 13번째 투어 결승 도전"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -103283,7 +103283,7 @@
           "claims": [
             "(이전 리뷰 2026-12-20 19:45 검증 승계) 키 1.70m, 오른손, 최고 18위, 단식 타이틀 7·복식 0, 그랜드슬램 단식·복식 표"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -103292,7 +103292,7 @@
           "claims": [
             "(이전 리뷰 검증 승계) 2018 주니어 1위, 2024년 6월 최고 18위, 2026 개막 7연승·오클랜드 결승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -103301,15 +103301,15 @@
           "claims": [
             "(이전 리뷰 검증 승계) 2025 리우 뮐레르 6-2 6-3, 일곱 번째 타이틀, 결승 7-2; 나머지 결승(2022 산티아고·에스토릴·바스타드, 2024 산티아고, 2025 산티아고, 2026 오클랜드)도 이전 리뷰에서 ATP 기사로 확인"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-21T04:01:46+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch38-BT-editorial-review.json",
-        "contentHash": "63619600be3e2d439e6389dc7dac98f1f752940b3b6ab97a46e093db1d70de9f"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "7085a19cdd9e937cab72dc6e69f8a4864655ea261029f5c8cf88eccd50c63072"
       },
       "checks": [],
       "deployment": {
@@ -103351,17 +103351,17 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "de80c1d4e2603677eff78b8dc9e9182e48d4dcad4317799512da39ffbb7e3fb2",
+        "contentHash": "ebbfd67caf1d1710551f3de101828429f88c351ab932dbf4cd6dd663a74fe69b",
         "scores": {
           "facts": 24,
           "sources": 14,
           "usefulness": 19,
           "depth": 14,
-          "language": 9,
+          "language": 10,
           "intent": 9,
           "accessibility": 5
         },
-        "score": 94,
+        "score": 95,
         "vetoes": []
       },
       "sources": [
@@ -103375,7 +103375,7 @@
             "단식 타이틀 3, 복식 1",
             "그랜드슬램 단식 연도별 성적 전체"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -103388,7 +103388,7 @@
             "2023 상하이 4강(3위 메드베데프 승)",
             "2024 워싱턴 우승(아버지 1992 우승 32년 후), 몬트리올 4강(4위 즈베레프 승), 2024년 8월 최고 15위"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -103397,7 +103397,7 @@
           "claims": [
             "아레발로·파비치가 코다·톰프슨을 6-3, 6-4로 꺾음, 토요일 저녁 경기(3월 16일 게재)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -103406,7 +103406,7 @@
           "claims": [
             "복식 결승 2025년 3월 15일(토) 저녁, 6-3, 6-4"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -103417,15 +103417,15 @@
             "두 번째 타이틀, 여덟 번째 투어 단식 결승",
             "아버지 페트르 1992년 같은 대회 우승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-21T03:08:14+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json",
-        "contentHash": "de80c1d4e2603677eff78b8dc9e9182e48d4dcad4317799512da39ffbb7e3fb2"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "ebbfd67caf1d1710551f3de101828429f88c351ab932dbf4cd6dd663a74fe69b"
       },
       "checks": [],
       "deployment": {
@@ -103467,7 +103467,7 @@
         "searchSeoHash": "62dc3047576792edf328ed2f11c93fdfddbde2716d5ffb5d7dcb10f12e16c171"
       },
       "after": {
-        "contentHash": "68ceadaf562c878485d8b467468b9959c2dc145a110d4b1e570b9c143506ea77",
+        "contentHash": "ea6d2a5d1a49e821a3a134f8d5a93736b2edc4f7e8ada1a2b6b962adafb8db1c",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -103491,7 +103491,7 @@
             "단식·복식 타이틀 0",
             "그랜드슬램 단식(2017, 2022~2026)·복식(2023~2024) 연도별 표"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -103506,7 +103506,7 @@
             "2024 마요르카 첫 투어 결승",
             "갱신 2026-05-22"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -103515,7 +103515,7 @@
           "claims": [
             "2024년 6월 29일 마요르카 결승 타빌로에 3-6, 4-6 패배, 잔디, 첫 투어 타이틀 도전"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -103524,15 +103524,15 @@
           "claims": [
             "2026년 5월 9일 시너가 오프너를 6-3, 6-4로 꺾고 3회전 진출(= 2회전 경기)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-20T20:07:56+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-C2-editorial-review.json",
-        "contentHash": "68ceadaf562c878485d8b467468b9959c2dc145a110d4b1e570b9c143506ea77"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "ea6d2a5d1a49e821a3a134f8d5a93736b2edc4f7e8ada1a2b6b962adafb8db1c"
       },
       "checks": [],
       "deployment": {
@@ -104902,17 +104902,17 @@
         "searchSeoHash": "3ae09e4d943b22cc558e88971e4272cd7d7579fe9355aea305e0a848960848b8"
       },
       "after": {
-        "contentHash": "41e3f2dd12695fda66bf6417477d4f245945e4f2ca9ecdf00f47737fa329cd84",
+        "contentHash": "de765897abee95f3d1e90ee38d6857208a5bcd98a76d514291f340ab1b95441c",
         "scores": {
           "facts": 23,
           "sources": 14,
           "usefulness": 19,
           "depth": 14,
-          "language": 8,
+          "language": 9,
           "intent": 9,
           "accessibility": 5
         },
-        "score": 92,
+        "score": 93,
         "vetoes": []
       },
       "sources": [
@@ -104926,7 +104926,7 @@
             "단식 타이틀 4, 복식 2",
             "그랜드슬램 단식·복식 연도별 성적 전체"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -104939,7 +104939,7 @@
             "2025 인디언웰스 즈베레프 승, 하세 이후 첫 네덜란드 M1000 8강",
             "2026 몬트리올 즈베레프 승, 두바이 결승 기권"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -104949,7 +104949,7 @@
             "2026년 10월 25일(일) 슈트루프에게 4-6, 6-3, 6-4 승리",
             "네 번째 타이틀, 마요르카 이후 첫 타이틀, 랭킹 60위"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -104959,7 +104959,7 @@
             "2026년 2월 28일 결승 전 기권, 메드베데프 부전승",
             "4강 루블료프전에서 왼쪽 햄스트링 부상"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -104969,7 +104969,7 @@
             "2022년 10월 23일 판더잔트스휠프와 보파나·미델코프 조에 3-6, 6-3, 10-5 승리",
             "두 선수 모두 첫 투어 복식 결승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -104978,15 +104978,15 @@
           "claims": [
             "2024년 3월 2일 슈트루프와 도디그·크라이첵 조에 6-4, 4-6, 10-6 승리"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-21T03:08:14+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C6-editorial-review.json",
-        "contentHash": "41e3f2dd12695fda66bf6417477d4f245945e4f2ca9ecdf00f47737fa329cd84"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "de765897abee95f3d1e90ee38d6857208a5bcd98a76d514291f340ab1b95441c"
       },
       "checks": [],
       "deployment": {
@@ -105845,7 +105845,7 @@
         "searchSeoHash": "0f47adda9863c4437a80abd51f96ae536ba9740381f11715fa0380f2c68b6c1e"
       },
       "after": {
-        "contentHash": "a15cf04edff434ae2ea6d4ea8bd45ccbe4d9f4dcaa8f189aa64ddef19ec2a3b7",
+        "contentHash": "220c7de50ac30190e25cdebd095e655f138120880bd7dd4d0f0b4173440d5b8d",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -105869,7 +105869,7 @@
             "단식 타이틀 2·복식 1",
             "그랜드슬램 단식·복식 최고 성적과 2026년 성적"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -105878,7 +105878,7 @@
           "claims": [
             "토요일 결승(게재 2025년 3월 2일), 7-6(6) 6-2, 첫 투어 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -105887,7 +105887,7 @@
           "claims": [
             "2024년 2월 11일(일) 마하츠·장즈전 d. 니클라스살미넨·루수부오리 6-3 6-4"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -105896,7 +105896,7 @@
           "claims": [
             "2025년 1월 2일, 바체크·마하츠 발언"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -105905,15 +105905,15 @@
           "claims": [
             "2025년 3월 2일, 무관 최고 순위로 아카풀코 도착, 세 번째 체코 ATP 500 우승자, '예측하기 어려운 경기' 발언"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-20T20:17:14+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json",
-        "contentHash": "a15cf04edff434ae2ea6d4ea8bd45ccbe4d9f4dcaa8f189aa64ddef19ec2a3b7"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "220c7de50ac30190e25cdebd095e655f138120880bd7dd4d0f0b4173440d5b8d"
       },
       "checks": [],
       "deployment": {
@@ -106066,7 +106066,7 @@
         "searchSeoHash": "1c96b623fbe4317ac9896faa32bab501c72c79b3cb6e99e98120c37e0ba4eb85"
       },
       "after": {
-        "contentHash": "f1ec256d1a1f75409762abc49ac27e3f318da1f6613d86f3c2208b6d31ae66fb",
+        "contentHash": "785043a1a220124d7cfb5aafbe7bf8873d3ca2e42a4e486616618b8761469cdf",
         "scores": {
           "facts": 25,
           "sources": 14,
@@ -106089,7 +106089,7 @@
             "현재 13위, 최고 8위·복식 97위, 단식 5·복식 0 타이틀",
             "그랜드슬램 단식·복식 연도별 표"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106101,7 +106101,7 @@
             "애거시 2003, 로딕 2009, 토론토 4강, 45승, 부상, 주니어 3위, 스매시, 그린빌 클레이, 로딕·취미·팀",
             "올림픽은 언급 없음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106110,7 +106110,7 @@
           "claims": [
             "결승 전 5승 5패"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106119,7 +106119,7 @@
           "claims": [
             "2021-11-13(토) 샤포발로프 6-4, 2-6, 6-4, 첫 결승·첫 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106128,7 +106128,7 @@
           "claims": [
             "토요일 밤 결승, 드 미노에게 3-6, 6-4, 6-1 패"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106137,7 +106137,7 @@
           "claims": [
             "2023-07-01 세룬돌로에게 패"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106146,7 +106146,7 @@
           "claims": [
             "2024-02-11 지론 7-6(3), 5-7, 6-3"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106155,7 +106155,7 @@
           "claims": [
             "2024-02-19(월, 비로 하루 연기) 프리츠에게 2-6, 3-6"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106164,7 +106164,7 @@
           "claims": [
             "2024-06-23 무세티 6-1, 7-6(8)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106173,7 +106173,7 @@
           "claims": [
             "2024-10-20 디미트로프 6-4, 6-3, 1시간 25분, 무실세트, 시즌 세 번째·두 번째 스톡홀름"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106182,7 +106182,7 @@
           "claims": [
             "2026-02-22 코다에게 4-6, 3-6"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106191,7 +106191,7 @@
           "claims": [
             "부루차가 6-1, 3-6, 7-5, 챔피언십 포인트 3개, 다섯 번째·첫 클레이 타이틀"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106200,7 +106200,7 @@
           "claims": [
             "2026-05-23(토) 예선 통과자 부세에게 6-7(6), 6-4, 3-6"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106209,7 +106209,7 @@
           "claims": [
             "11번째 결승, 세룬돌로에게 패, 9연승 끊김"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106218,15 +106218,15 @@
           "claims": [
             "미국이 2024 파리 올림픽 남자 복식 동메달(페이지 누락 확인용)"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-21T03:08:17+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json",
-        "contentHash": "f1ec256d1a1f75409762abc49ac27e3f318da1f6613d86f3c2208b6d31ae66fb"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "785043a1a220124d7cfb5aafbe7bf8873d3ca2e42a4e486616618b8761469cdf"
       },
       "checks": [],
       "deployment": {
@@ -106382,17 +106382,17 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "a037453ec48c93380e4c9a4c9a375341e86acf3939fed424d276b355f44ea14a",
+        "contentHash": "e32d3a857c225efd2f5be7a3476bbe244457e72d726f09b9cd803e0fa2294b2e",
         "scores": {
           "facts": 24,
           "sources": 15,
           "usefulness": 19,
           "depth": 13,
-          "language": 9,
+          "language": 10,
           "intent": 10,
           "accessibility": 5
         },
-        "score": 95,
+        "score": 96,
         "vetoes": []
       },
       "sources": [
@@ -106406,7 +106406,7 @@
             "단식 타이틀 7, 복식 0",
             "그랜드슬램 단식·복식 연도별 성적 전체(US오픈 복식 기록 없음), WebFetch 저장본 2026-11-27"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-HF-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106419,7 +106419,7 @@
             "프랑스 실내 하드코트 13연승(메스 2023·마르세유 2024 포함)",
             "2024 파리 첫 M1000 결승; 바이오 갱신일 2026-08-27"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-HF-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106430,7 +106430,7 @@
             "일곱 번째 투어 타이틀, 실내 네 번째",
             "전년 파리 M1000 결승에서 즈베레프에게 패배"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-HF-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106440,7 +106440,7 @@
             "2024년 3월 2일(토) 부블리크에게 6-4, 6-3 승리",
             "투어 결승 6전 전승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-HF-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106450,15 +106450,15 @@
             "2026년 6월 28일 이스트본 결승 베르흐스 3-6, 6-1, 6-4 승리(이전 리뷰 확인분 승계)",
             "ATP 뉴스 검색(atptour.com 한정)에서 이스트본 이후 욍베르 결승 없음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-HF-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-21T03:11:44+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-HF-editorial-review.json",
-        "contentHash": "a037453ec48c93380e4c9a4c9a375341e86acf3939fed424d276b355f44ea14a"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "e32d3a857c225efd2f5be7a3476bbe244457e72d726f09b9cd803e0fa2294b2e"
       },
       "checks": [],
       "deployment": {
@@ -106500,7 +106500,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "eba9a5179a4db13e380c663cb0074c86d95956f4a79adb294e9d8d9dc22fe120",
+        "contentHash": "92f087ea2d7a63b17447221b30db9274adc9be32cef97df3a6ac325114380dc9",
         "scores": {
           "facts": 23,
           "sources": 14,
@@ -106525,7 +106525,7 @@
             "204위로 상하이 우승, 모나코 첫 투어 타이틀",
             "2026 몬테카를로 4강, 호주오픈 3회전"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106537,7 +106537,7 @@
             "타이틀 단식 2, 복식 0",
             "GS 단식 2026 AO 3R·RG 2R·USO 3R, 2024 RG 1R; 복식 2026 AO 1R"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106546,7 +106546,7 @@
           "claims": [
             "2025년 10월 12일 결승 바슈로[Q] def. 랭데르크네슈 46 63 63, 사촌"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106558,7 +106558,7 @@
             "두 번째 투어 타이틀, 2009년 이후 모나코 첫 ATP 500",
             "실내 9승 1패, 당시 31위"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -106567,15 +106567,15 @@
           "claims": [
             "2026년 10월 9일 기사: 커리어 최고 14위, 2026 몬테카를로·도쿄 4강"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-20T20:30:51+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch34-E-editorial-review.json",
-        "contentHash": "eba9a5179a4db13e380c663cb0074c86d95956f4a79adb294e9d8d9dc22fe120"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "92f087ea2d7a63b17447221b30db9274adc9be32cef97df3a6ac325114380dc9"
       },
       "checks": [],
       "deployment": {
@@ -107208,7 +107208,7 @@
         "searchSeoHash": "a19fd43231eaae5c611db604fa7ea2ad629a833fcd2e015446d33fbc130b161f"
       },
       "after": {
-        "contentHash": "f2d67b8c97ad7b06c91394a0684354f6ae551dffa96194b290bcc27ce67aa1b2",
+        "contentHash": "4abf627ec35f79d74dfb1a17588c0b5e7040b0c80a96a1e52310fd73b9f7eb96",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -107235,7 +107235,7 @@
             "홍콩 루지치전 뉴스(루지치가 8강 진출)",
             "재확인(2026-12-03 저장본): 'Ruzic bests Wang Xinyu in Hong Kong three-setter; into fourth QF of 2026' — 루지치가 이 승리로 8강 진출, 즉 왕신위는 16강(32강 드로의 2회전)에서 패"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -107244,7 +107244,7 @@
           "claims": [
             "그랜드슬램 단식: AO 2026 R16, RG 2023·2024 R32, W 2024 R16, USO 2023 R16"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -107254,7 +107254,7 @@
             "최고 단식 30위·복식 16위, 복식 타이틀 4",
             "그랜드슬램 단식·복식 연도별 성적과 대회별 최고 성적"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -107263,7 +107263,7 @@
           "claims": [
             "2023-06-11 결승 1-6 7-6(5) 6-1, 10번 시드 페르난데스·타운센드, 21세 첫 그랜드슬램, 세 번째 그랜드슬램 복식, 팀 두 번째 대회, be aggressive"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -107272,7 +107272,7 @@
           "claims": [
             "2025-06-22(일) 베를린 결승 본드로우쇼바 7-6(10) 4-6 6-2 승, 왕신위 예선 통과 — 페이지 표의 6-7(10), 6-4, 2-6 패와 일치"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -107281,15 +107281,15 @@
           "claims": [
             "2026-01-11(일) 오클랜드 결승 스비톨리나가 7번 시드 왕신위에 6-3 7-6(6) 승 — 페이지 표의 3-6, 6-7(6) 패와 일치"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-21T03:37:09+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch37-K-editorial-review.json",
-        "contentHash": "f2d67b8c97ad7b06c91394a0684354f6ae551dffa96194b290bcc27ce67aa1b2"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "4abf627ec35f79d74dfb1a17588c0b5e7040b0c80a96a1e52310fd73b9f7eb96"
       },
       "checks": [],
       "deployment": {
@@ -107422,7 +107422,7 @@
         "searchSeoHash": "ae2769008dc1cdfecbfe3b4670a5941b42c37da0f540a078e1a2c5cc93b5e601"
       },
       "after": {
-        "contentHash": "f323824b23013e467f72fc7cb8283c61025128d6385246779656ee216909afd9",
+        "contentHash": "ab8ee71ada2a955da58007456eb0af894d76e97e7e06287d4438047a67b3c721",
         "scores": {
           "facts": 24,
           "sources": 14,
@@ -107446,7 +107446,7 @@
             "단식 타이틀 0·복식 1",
             "그랜드슬램 단식·복식 연도별 표"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -107455,7 +107455,7 @@
           "claims": [
             "결승 일요일, 6-7(6) 5-7 패, 결승 0승 3패"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -107464,7 +107464,7 @@
           "claims": [
             "일요일(게재 6월 14일), 글린카·사켈라리디스 상대 7-6(2) 3-6 11-9, 'grass-court ATP 250 event', 첫 투어 복식 결승"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -107473,15 +107473,15 @@
           "claims": [
             "2017 결승 포니니 d. 한프만 6-4, 7-5"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-20T20:17:14+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch33-FIX-editorial-review.json",
-        "contentHash": "f323824b23013e467f72fc7cb8283c61025128d6385246779656ee216909afd9"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "ab8ee71ada2a955da58007456eb0af894d76e97e7e06287d4438047a67b3c721"
       },
       "checks": [],
       "deployment": {
@@ -108164,7 +108164,7 @@
         "searchSeoHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
       },
       "after": {
-        "contentHash": "bcb51d2b64dd1b482dc4647187fdf3dc6e5364a40c355da97acfe62216079a7b",
+        "contentHash": "7bd96118ccf83b81b77ca59e53793aac057c250fa9e8165d1d940d3cf6149b02",
         "scores": {
           "facts": 25,
           "sources": 14,
@@ -108187,7 +108187,7 @@
             "ZZZ: 이름에 Z가 세 개",
             "2021 윔블던 예선 통과, 2022 US오픈 예선 통과자 Wu와 본선"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -108198,7 +108198,7 @@
             "현재 159위·358위, 최고 31위·47위, 단식 0·복식 1 타이틀",
             "나머지 그랜드슬램 표는 review-C5 확인과 동일"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         },
         {
           "official": true,
@@ -108207,15 +108207,15 @@
           "claims": [
             "review-C5에서 확인(이번에 재열람 안 함): 항저우 2024 결승, 마르세유 2024 복식 리포트, 상하이 2026 미디어 노트, 2025 상하이 특집"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-21T03:08:17+09:00",
+        "reviewedAt": "2026-12-23T21:23:29+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch35-C7-editorial-review.json",
-        "contentHash": "bcb51d2b64dd1b482dc4647187fdf3dc6e5364a40c355da97acfe62216079a7b"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch40-particle-refresh-editorial-review.json",
+        "contentHash": "7bd96118ccf83b81b77ca59e53793aac057c250fa9e8165d1d940d3cf6149b02"
       },
       "checks": [],
       "deployment": {

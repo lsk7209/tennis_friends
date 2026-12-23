@@ -7,6 +7,7 @@ import BreadcrumbSchema from "@/components/seo/BreadcrumbSchema";
 import PersonSchema from "@/components/seo/PersonSchema";
 import { PLAYERS_DB } from "@/data/players";
 import { getSiteUrl } from "@/lib/site";
+import { withKoreanParticle } from "@/lib/korean-particle";
 import { Crown, Target, Zap, Star, BookOpen, ExternalLink } from "lucide-react";
 
 interface Props {
@@ -78,7 +79,7 @@ export default function PlayerArticlePage({ slug }: Props) {
     { id: "play-style", text: "이 선수는 어떤 유형의 플레이어인가?", depth: 2 },
     {
       id: "growth-story",
-      text: `${player.name}은 어떻게 여기까지 왔을까?`,
+      text: `${withKoreanParticle(player.name, "은/는")} 어떻게 여기까지 왔을까?`,
       depth: 2,
     },
     {
@@ -266,7 +267,7 @@ export default function PlayerArticlePage({ slug }: Props) {
             {/* 성장 스토리 */}
             <h2 id="growth-story" className="flex items-center gap-2 mt-12">
               <Star className="w-6 h-6 text-blue-500" />
-              {player.name}은 어떻게 여기까지 왔을까?
+              {withKoreanParticle(player.name, "은/는")} 어떻게 여기까지 왔을까?
             </h2>
             {dp.growthStory ? (
               <div
