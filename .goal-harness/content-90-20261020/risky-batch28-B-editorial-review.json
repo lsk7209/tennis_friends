@@ -1,0 +1,291 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-19T19:40:14+09:00",
+  "reviewStage": "risky_batch16_integrated_source",
+  "scope": "/players/hamad-medjedovic, /players/hugo-gaston, /players/jacob-fearnley, /players/joao-lucas-reis-da-silva, /players/laslo-djere (branch content/risky-batch-28, src/data/players/male.ts + src/lib/player-search-seo.ts; no static folders, not in new-30.ts/female.ts; hexagonStats and old invented text absent from all five entries)",
+  "sourceAccess": "WebFetch로 직접 읽음: rolandgarros.com 선수 프로필 5개(제레·메제도비치·가스통·펀리·헤이스 다 시우바; 메제도비치 2026-11-11, 헤이스 다 시우바 2026-10-10 저장본), ausopen.com 헤이스 다 시우바 프로필, ATP 바이오 4개(제레 2026-01-18, 메제도비치 2026-08-28, 가스통 2026-08-29, 펀리 2026-08-29), ATP 기사 4개(메제도비치 제다 2024, 제레-바브린카 AO 2026, 펀리 뉴포트 2026, 가스통 RG 2020), rolandgarros.com 2026 비시드 전망 기사, ausopen.com 2026 예선 1일차 기사. 헤이스 다 시우바 ATP 바이오는 내용 없음(템플릿만). 백핸드 형태를 적은 공식 페이지는 다섯 명 모두 찾지 못함.",
+  "items": [
+    {
+      "route": "/players/laslo-djere",
+      "contentHash": "db9e6dd79544e89670b051aee0d4d6980a4e5ec9aff1c58b7ea5a118c1bda808",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ATP 단식 타이틀 3개(2019 리우·2020 사르디니아·2025 산티아고)와 커리어 최고 27위(2019년 6월)가 ATP 공식 바이오와 일치하고, 롤랑가로스 프로필도 타이틀 3개·최고 27위를 보여 줍니다.",
+        "그랜드슬램 최고 성적표(호주오픈 2회전 2023, 롤랑가로스 3회전 2019·2021, 윔블던 3회전 2023, US오픈 3회전 2023)가 롤랑가로스 공식 연도별 기록과 정확히 일치합니다.",
+        "2026 호주오픈 1회전 바브린카전 점수(5-7, 6-3, 6-4, 7-6(4))와 날짜가 ATP 기사와 맞고, 은퇴 여부를 추측하지 않고 확인 범위를 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand)",
+          "reason": "프로필 박스에 '투핸드'가 표시되지만 롤랑가로스·ATP 바이오 어디에도 백핸드 형태가 없어 공식 확인이 되지 않습니다.",
+          "fix": "백핸드를 적은 공식 자료(대회 선수 페이지, ATP 기사)를 찾아 근거를 달거나, 확인되지 않았다는 점을 본문에 밝히십시오."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "whyNotable/recentForm",
+          "reason": "ATP 바이오가 2026년 1월 18일 갱신본이라 이후 시즌(2026 롤랑가로스 이후 공백)의 사유를 공식 자료로 뒷받침하지 못합니다.",
+          "fix": "2026년 하반기 ATP 기사나 대회 엔트리 자료로 활동 상태를 한 번 더 확인해 출처를 추가하십시오."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026년 1월 이후 경기 기록이 없다는 사실만 있고 독자가 현재 상태를 판단할 정보가 부족합니다.",
+          "fix": "공식 자료로 확인되는 최근 출전·결장 정보를 보강하십시오."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "whyNotable",
+          "reason": "ATP 투어 결승은 2022 윈스턴세일럼만 언급하고 전체 결승 기록(준우승 횟수)은 정리하지 않았습니다.",
+          "fix": "ATP 공식 기록으로 투어 결승 전체(우승·준우승)를 표로 정리하십시오."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-djere",
+          "url": "https://www.rolandgarros.com/en-us/players/28518-l.djere",
+          "official": true,
+          "checkedAt": "2026-12-19T19:40:14+09:00",
+          "claims": [
+            "센타 출생, 1.87m, 오른손",
+            "최고 27위, 단식 타이틀 3",
+            "그랜드슬램 연도별 성적(2016~2026)"
+          ]
+        },
+        {
+          "id": "atp-bio-djere",
+          "url": "https://www.atptour.com/en/players/laslo-djere/db63/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T19:40:14+09:00",
+          "claims": [
+            "타이틀 3개와 연도",
+            "2019년 6월 27위",
+            "리우 우승을 부모님께 바침·톱30 진입",
+            "2022 윈스턴세일럼 결승, 하드 15승 44패",
+            "2023 오클랜드 3위 루드 격파",
+            "부모·여동생·언어·5세 시작·선호 코트/샷/대회/우상"
+          ]
+        },
+        {
+          "id": "atp-ao26-djere",
+          "url": "https://www.atptour.com/en/news/wawrinka-djere-australian-open-2026-monday",
+          "official": true,
+          "checkedAt": "2026-12-19T19:40:14+09:00",
+          "claims": [
+            "2026 AO 1회전 바브린카 5-7 6-3 6-4 7-6(4) 승"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/hamad-medjedovic",
+      "contentHash": "eec5d24ca1ee98ca1bb3de3c4b9c3272f0369fbe8d9187fa8a8a0d0e5d7b9857",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2023 넥스트젠 ATP 파이널스 무패 우승(결승 1번 시드 피스), 2024 베오그라드 결승(샤포발로프에게 패), 2025 마르세유 결승, 2026년 5월 최고 56위가 ATP 바이오·ATP 기사와 모두 일치합니다.",
+        "그랜드슬램 최고 성적표(AO 2회전 2026, RG 3회전 2025, 윔블던·US오픈 1회전)와 연도 목록이 롤랑가로스 공식 기록과 정확히 맞습니다.",
+        "2026 클레이 시즌(나폴리 챌린저 우승, 바르셀로나 4강·3번 시드 드 미노르 격파, 로마 첫 마스터스 4회전, 27번 시드 폰세카)이 롤랑가로스 공식 기사 표현 그대로 옮겨졌습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand)",
+          "reason": "'투핸드' 표시를 뒷받침하는 공식 자료가 없습니다(RG 프로필·ATP 바이오 모두 미기재).",
+          "fix": "백핸드를 적은 공식 자료를 찾아 근거를 달거나 미확인임을 밝히십시오."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "whyNotable(2025 마르세유)",
+          "reason": "2025 마르세유 결승의 상대와 결과를 적지 않아 독자가 결승 성적을 온전히 알 수 없습니다.",
+          "fix": "ATP 공식 결과 페이지나 기사로 결승 상대·스코어를 확인해 추가하십시오."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "플레이 스타일 설명이 바이오의 선호 샷·코트와 기사 한 구절에 그쳐 깊이가 얕습니다.",
+          "fix": "공식 기사에서 확인되는 경기 특징(예: 포핸드 묘사 'savagely whipping forehand')을 출처와 함께 보강하십시오."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-medjedovic",
+          "url": "https://www.rolandgarros.com/en-us/players/45423-h.medjedovic",
+          "official": true,
+          "checkedAt": "2026-12-19T19:40:14+09:00",
+          "claims": [
+            "노비파자르 출생, 1.87m, 오른손",
+            "최고 56위, 단식 타이틀 0",
+            "그랜드슬램 연도별 성적(2023~2026)"
+          ]
+        },
+        {
+          "id": "atp-bio-medjedovic",
+          "url": "https://www.atptour.com/en/players/hamad-medjedovic/m0jf/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T19:40:14+09:00",
+          "claims": [
+            "2023 넥스트젠 우승",
+            "베오그라드·마르세유 결승",
+            "2026년 5월 56위, 2025년 1월 톱100",
+            "챌린저 결승 6승 1패와 우승 대회",
+            "주니어 최고 9위, 베를린·뉴델리 우승, 10세 베오그라드 이주, 코치 트로이츠키",
+            "최고 샷 포핸드, 선호 코트 클레이"
+          ]
+        },
+        {
+          "id": "atp-jeddah-2024",
+          "url": "https://www.atptour.com/en/news/medjedovic-feature-jeddah-2024",
+          "official": true,
+          "checkedAt": "2026-12-19T19:40:14+09:00",
+          "claims": [
+            "무패 우승·결승 피스(1번 시드)",
+            "베오그라드 결승 샤포발로프에게 패",
+            "'best memories of my life' 인용",
+            "2024 질병·부상"
+          ]
+        },
+        {
+          "id": "rg-2026-unseeded",
+          "url": "https://www.rolandgarros.com/en-us/article/2026-edition-10-dangerous-unseeded-mens-hopes",
+          "official": true,
+          "checkedAt": "2026-12-19T19:40:14+09:00",
+          "claims": [
+            "나폴리 챌린저 우승",
+            "바르셀로나 4강·3번 시드 드 미노르",
+            "로마 첫 마스터스 4회전, 27번 시드 폰세카 'outmuscled'"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/players/jacob-fearnley",
+      "contentHash": "e43cea9262aad355f2a61a6871a12d37078d274841ac92a88bca24672ea13ee1",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "TCU 5년·ITA 올아메리칸 4회·전국 우승, 2023년 7월 무순위→2024년 6월 500위·8월 200위·9월 100위, 2024 챌린저 27승 3패와 4개 우승이 ATP 바이오와 정확히 일치합니다.",
+        "그랜드슬램 최고 성적표(AO·RG 3회전 2025, 윔블던 2회전 2024·2026, US오픈 2회전 2025·2026)가 롤랑가로스 공식 연도별 기록과 맞습니다.",
+        "2026 뉴포트 챌린저 결승(4번 시드 월턴, 챔피언십 포인트 6개 저지, 5-7 7-6(8) 6-4, 챌린저 결승 5전 전승)이 ATP 기사와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "프로필 박스(backhand)",
+          "reason": "'투핸드' 표시를 뒷받침하는 공식 자료가 없습니다.",
+          "fix": "공식 근거를 찾아 달거나 미확인임을 밝히십시오."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "playStyle 관찰 항목 → 스마트 태그",
+          "reason": "편집부 관찰 항목의 '잔디', '클레이', '네트 접근' 단어 때문에 getSmartTags가 Grass Court·Clay Specialist·Net Player 태그를 붙이는데, 본문 스스로 플레이 스타일 공식 분석이 없다고 밝혀 근거 없는 태그가 됩니다.",
+          "fix": "관찰 항목 문구를 '잔디·클레이' 대신 '코트 표면별', '네트 접근' 대신 '앞으로 나오는 빈도' 등으로 바꾸어 근거 없는 태그가 나오지 않게 하십시오."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "플레이 스타일 섹션에 공식 출처가 하나도 없습니다.",
+          "fix": "ATP·대회 공식 기사 중 경기 특징을 다룬 자료를 찾아 연결하십시오."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "recentForm",
+          "reason": "2026년 시즌 기록이 뉴포트 챌린저와 그랜드슬램뿐이라 투어 레벨 성적 흐름을 알기 어렵습니다.",
+          "fix": "공식 자료로 확인되는 2026 투어 레벨 주요 결과를 추가하십시오."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "playStyle",
+          "reason": "플레이 스타일 내용이 사실상 비어 있습니다.",
+          "fix": "공식 기사 기반 설명을 보강하십시오."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rg-fearnley",
+          "url": "https://www.rolandgarros.com/en-us/players/43003-j.fearnley",
+          "official": true,
+          "checkedAt": "2026-12-19T19:40:14+09:00",
+          "claims": [
+            "우스터 출생, 1.82m, 오른손",
+            "최고 49위, 타이틀 0",
+            "그랜드슬램 연도별 성적(2024~2026)"
+          ]
+        },
+        {
+          "id": "atp-bio-fearnley",
+          "url": "https://www.atptour.com/en/players/jacob-fearnley/f0by/bio",
+          "official": true,
+          "checkedAt": "2026-12-19T19:40:14+09:00",
+          "claims": [
+            "TCU·올아메리칸·전국 우승",
+            "순위 이정표와 2025년 6월 49위",
+            "2024 챌린저 27-3, 4개 우승",
+            "2024 윔블던 첫 승·조코비치에게 2회전 패",
+            "2025 AO 키리오스·RG 바브린카 격파 3회전",
+            "2025 퀸스 첫 8강",
+            "주니어 시너·알카라스 격파, 주니어 최고 27위"
+          ]
+        },
+        {
+          "id": "atp-newport-2026",
+          "url": "https://www.atptour.com/en/news/fearnley-newport-challenger-2026-title",
+          "official": true,
+          "checkedAt": "2026-12-19T19:40:14+09:00",
+          "claims": [
+            "2026년 7월 13일 뉴포트 챌린저 우승 상세"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "reviewedAtNote": "reviewer-stated reviewedAt was 2026-12-19T19:40:00+09:00; set to the review file's write time",
+  "checkedAt": "2026-12-19T19:40:14+09:00",
+  "postReviewEdits": []
+}

@@ -1,0 +1,638 @@
+{
+ "author": "Risky batch 28 ATP group A author (executor)",
+ "createdAt": "2026-12-18T14:35:00+09:00",
+ "items": [
+  {
+   "route": "/players/dominik-koepfer",
+   "readerQuestion": "도미니크 쾨퍼는 어떤 선수이고, 공식 기록으로 확인되는 최고 성적과 현재 상황은 무엇인가?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "dominik-koepfer",
+     "field": "name",
+     "newValue": "도미니크 쾨퍼"
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "dominik-koepfer",
+     "field": "longBio",
+     "newValue": "독일의 왼손잡이 ATP 선수입니다. 미국 툴레인대학교에서 대학 테니스를 했고, ATP 공식 바이오 기준 커리어 최고 순위는 2024년 3월 49위, 그랜드슬램 최고 성적은 2019년 US오픈 4회전(예선 통과)입니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "dominik-koepfer",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "미국 툴레인대 출신 독일 왼손잡이, 커리어 최고 49위(2024년 3월)와 2019 US오픈 16강 기록.",
+      "whyNotable": "<p>도미니크 쾨퍼(Dominik Koepfer)는 독일의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/32094-D.Koepfer\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 출생지를 독일 푸르트방겐, 키를 1.80m, 왼손잡이로 표기합니다. <a href=\"https://ausopen.com/players/germany/dominik-koepfer\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>도 키 180cm, 왼손잡이로 같습니다.</p><p><a href=\"https://www.atptour.com/en/players/dominik-koepfer/ke73/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2024년 8월 23일 갱신)에 따르면 2013~2016년 미국 툴레인대학교에서 대학 테니스를 했고, 2016년부터 2021년까지 6시즌 연속 연말 순위를 끌어올려 2019년 100위 안, 2021년 50위 안에 들었습니다. 커리어 최고 순위는 2024년 3월의 49위입니다.</p><ul><li>2019년 US오픈: 예선 통과자로 4회전(16강) 진출</li><li>2020년 로마(마스터스 1000): 첫 마스터스 1000 본선에서 8강 진출, 당시 9위 가엘 몽피스(Monfils)를 이긴 것을 바이오는 커리어 최대 승리로 적었습니다</li><li>2021년: 아카풀코 4강(무실세트), 롤랑가로스·윔블던·도쿄 올림픽 3회전</li><li>2024년: 파리 올림픽 3회전</li></ul><p>ATP 바이오에는 ATP 투어 단식 우승 기록이 나오지 않습니다.</p>",
+      "playStyle": "<p>공식 자료로 확인되는 경기 특징은 많지 않습니다. 롤랑가로스와 호주오픈 공식 페이지가 확인해 주는 것은 왼손잡이라는 점이고, <a href=\"https://www.atptour.com/en/players/dominik-koepfer/ke73/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>의 본인 소개란에는 좋아하는 샷이 백핸드, 좋아하는 코트가 클레이로 적혀 있습니다. 백핸드를 한 손으로 치는지 두 손으로 치는지는 이번에 연 공식 페이지에 나오지 않습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>왼손 서비스가 듀스 코트와 애드 코트에서 어디로 가는지 세트별로 적어 보기</li><li>상대 백핸드 쪽으로 보내는 대각 랠리가 몇 번 이어지는지 세어 보기</li><li>동호회에서 왼손잡이와 칠 때: 리턴 위치를 한 걸음 옮겨 보고 결과를 기록하기</li></ul>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"쾨퍼 그랜드슬램 단식 결과(공식 페이지 기준, 2026년 12월 18일 확인)\" tabindex=\"0\"><table><caption>쾨퍼 그랜드슬램 단식 결과(공식 페이지 기준, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">공식 페이지에서 확인한 결과</th><th scope=\"col\">출처</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전(2021년, 2022년)이 최고 성적, 통산 5회 출전</td><td><a href=\"https://ausopen.com/players/germany/dominik-koepfer\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 선수 페이지</a></td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전(2021년)이 최고 성적. 2020년 2회전, 2024년 1회전</td><td><a href=\"https://www.rolandgarros.com/en-us/players/32094-D.Koepfer\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 선수 페이지</a></td></tr><tr><th scope=\"row\">윔블던</th><td>3회전(2021년)</td><td><a href=\"https://www.atptour.com/en/players/dominik-koepfer/ke73/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a></td></tr><tr><th scope=\"row\">US오픈</th><td>4회전(2019년, 예선 통과)</td><td><a href=\"https://www.atptour.com/en/players/dominik-koepfer/ke73/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a></td></tr></tbody></table></div><p>2023년 US오픈에서는 1회전에서 알카라스(Alcaraz)를 만나 2-6, 2-3에서 기권했습니다(<a href=\"https://www.usopen.org/en_US/scores/draws/2023_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2023 US오픈 남자 단식 대진표 PDF</a>). 2022년에는 왼팔 부상으로 첫 5개월 동안 4개 대회만 뛰었다고 ATP 바이오는 적었습니다.</p>",
+      "recentForm": "<p>2026년 12월 18일 확인한 <a href=\"https://ausopen.com/players/germany/dominik-koepfer\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 단식 순위를 1085위(멜버른 시간 2026년 2월 13일 갱신)로 표기하고, <a href=\"https://www.rolandgarros.com/en-us/players/32094-D.Koepfer\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 현재 순위 칸을 비워 둡니다. 이번에 확인한 공식 페이지에서 은퇴 발표는 찾지 못했기 때문에 이 페이지는 은퇴로 표기하지 않습니다. 최근 대회 출전 여부는 ATP 공식 사이트에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "쾨퍼는 ATP 투어에서 우승한 적이 있나요?",
+        "answer": "2024년 8월 갱신된 ATP 공식 바이오에는 ATP 투어 단식 우승 기록이 나오지 않습니다. 투어 최고 성적으로는 2020년 로마 8강, 2021년 아카풀코와 2023년 로스카보스 4강이 적혀 있습니다."
+       },
+       {
+        "question": "그랜드슬램 최고 성적은 무엇인가요?",
+        "answer": "ATP 공식 바이오에 따르면 2019년 US오픈에서 예선을 통과해 4회전(16강)까지 올랐습니다."
+       },
+       {
+        "question": "커리어 최고 순위는 몇 위인가요?",
+        "answer": "ATP 공식 바이오 기준 2024년 3월의 49위입니다. 롤랑가로스와 호주오픈 공식 페이지도 최고 순위를 49위로 표기합니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "dominik-koepfer",
+     "field": "title",
+     "newValue": "도미니크 쾨퍼 프로필 | 독일 왼손잡이·커리어 최고 49위·2019 US오픈 16강"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "dominik-koepfer",
+     "field": "description",
+     "newValue": "도미니크 쾨퍼(Dominik Koepfer) 프로필. 툴레인대 출신 독일 왼손잡이 ATP 선수의 커리어 최고 49위(2024년 3월), 2019 US오픈 4회전 등 그랜드슬램 결과를 공식 페이지 기준으로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "dominik-koepfer",
+     "field": "aliases",
+     "newValue": [
+      "도미니크 쾨퍼",
+      "도미닉 쾨퍼",
+      "쾨퍼",
+      "Dominik Koepfer",
+      "Koepfer"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "dominik-koepfer",
+     "field": "focus",
+     "newValue": "독일 왼손잡이 ATP 선수, 툴레인대 출신, 커리어 최고 49위, 2019 US오픈 4회전"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/dominik-koepfer/ke73/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2013~2016년 툴레인대 대학 테니스",
+      "2016~2021년 6시즌 연속 연말 순위 상승, 2019년 100위 안, 2021년 50위 안",
+      "커리어 최고 49위(2024년 3월)",
+      "2019 US오픈 예선 통과 후 4회전",
+      "2020 로마 8강, 9위 몽피스 상대 승리가 커리어 최대 승리",
+      "2021 아카풀코 4강(무실세트), 롤랑가로스·윔블던·도쿄 올림픽 3회전",
+      "2022 왼팔 부상으로 첫 5개월 4개 대회",
+      "2023 로스카보스 4강",
+      "2024 파리 올림픽 3회전",
+      "좋아하는 샷 백핸드, 좋아하는 코트 클레이",
+      "ATP 단식 우승 기록 없음"
+     ],
+     "limitations": "2024년 8월 23일 갱신본. 생년월일·키·백핸드 형태·2024년 9월 이후 기록·현재 순위는 없음. 몽피스는 성만 나와 본문도 성만 표기."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/32094-D.Koepfer",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 푸르트방겐",
+      "키 1.80m, 왼손잡이",
+      "최고 순위 49위",
+      "롤랑가로스 2020 2회전, 2021 3회전, 2024 1회전"
+     ],
+     "limitations": "생년월일과 백핸드 형태 없음. 현재 순위 칸은 비어 있음. 예선 기록은 없음."
+    },
+    {
+     "official": true,
+     "url": "https://ausopen.com/players/germany/dominik-koepfer",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "키 180cm, 왼손잡이",
+      "단식 순위 1085위(2026년 2월 13일 갱신)",
+      "호주오픈 최고 2회전(2021, 2022), 5회 출전"
+     ],
+     "limitations": "연도별 라운드 전체는 없음. 은퇴 여부는 언급 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.usopen.org/en_US/scores/draws/2023_MS_draw.pdf",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2023 US오픈 1회전 알카라스전 6-2, 3-2 기권(쾨퍼 기권)"
+     ],
+     "limitations": "2023년 대진표만 확인함."
+    }
+   ],
+   "removedClaims": [
+    "'독일의 파이터', '끈질긴 랠리와 투지' 같은 출처 없는 성향 평가",
+    "hexagonStats 수치 평점 전체",
+    "출처·날짜 없는 signatureMatch",
+    "현재형 '현역 선수' 활동 묘사(공식 페이지가 2026년 2월 순위 1085위만 보여 줌)"
+   ],
+   "notes": "male.ts 엔트리가 렌더링됨(정적 폴더·new-30.ts 없음). backhand 저장값 'Two-handed'는 공식 페이지에서 확인하지 못했고 반박하는 공식 페이지도 없어 그대로 둠(본문에서 미확인이라고 밝힘). plays 'Left-handed'는 RG·AO 페이지와 일치. 은퇴 공식 발표를 찾지 못해 careerStatus는 넣지 않음. 생년월일은 공식 페이지에서 찾지 못해 본문에 넣지 않음. 윔블던·US오픈 행은 ATP 바이오가 적은 결과로, 모든 연도의 대진표 PDF를 열어 보지는 못함(2023 US오픈만 확인)."
+  },
+  {
+   "route": "/players/emil-ruusuvuori",
+   "readerQuestion": "에밀 루수부오리는 어떤 기록을 남긴 선수이고 지금은 어떤 상황인가?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "emil-ruusuvuori",
+     "field": "longBio",
+     "newValue": "핀란드 헬싱키 출신 ATP 선수입니다. ATP 공식 바이오 기준 커리어 최고 순위는 2023년 4월 37위이고, 2022년 푸네에서 첫 ATP 투어 결승에 올랐으며 2023년 마이애미 마스터스 1000 8강에 진출했습니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "emil-ruusuvuori",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "핀란드 헬싱키 출신 ATP 선수, 커리어 최고 37위(2023년 4월)와 2023 마이애미 마스터스 8강 기록.",
+      "whyNotable": "<p>에밀 루수부오리(Emil Ruusuvuori)는 핀란드의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/37670-e.ruusuvuori\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 출생지를 헬싱키, 키를 1.87m, 오른손잡이로 표기하고, <a href=\"https://ausopen.com/players/finland/emil-ruusuvuori\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 키를 188cm로 적습니다.</p><p><a href=\"https://www.atptour.com/en/players/emil-ruusuvuori/rh24/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2025년 8월 23일 갱신)에 나온 주요 기록은 다음과 같습니다.</p><ul><li>2019년: 페르가나·마요르카·글래스고·헬싱키 챌린저 우승(챌린저 단식 36승 12패), 데이비스컵에서 당시 5위 팀(Thiem) 상대 승리</li><li>2021년: 마이애미 마스터스 1000 4회전, 당시 7위 즈베레프(Zverev) 상대 승리</li><li>2022년: 푸네에서 첫 ATP 투어 결승 진출, 시즌 투어 35승</li><li>2023년: 마이애미 마스터스 1000 8강. 바이오는 2013년 야르코 니에미넨 이후 핀란드 선수로 처음이라고 적었습니다. 같은 해 스헤르토헨보스에서 당시 9위 시너(Sinner), 신시내티에서 당시 8위 루블료프(Rublev)를 이겼습니다</li></ul><p>커리어 최고 순위는 2023년 4월의 37위입니다(ATP 바이오).</p>",
+      "playStyle": "<p>이번에 연 공식 페이지는 루수부오리의 기술을 평가하지 않습니다. 확인되는 사실은 오른손잡이라는 점(롤랑가로스·호주오픈 공식 페이지)뿐이고, 백핸드 형태는 공식 페이지에 나오지 않습니다. 그래서 이 페이지는 샷별 평가를 싣지 않습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>상위 랭커를 이긴 경기(예: 2023년 스헤르토헨보스 시너(Sinner)전)를 다시 볼 때 서비스 게임에서 첫 공격 샷이 몇 번째 타구에 나오는지 적어 보기</li><li>랠리가 길어질 때 방향 전환을 포핸드와 백핸드 중 어느 쪽으로 더 자주 하는지 세어 보기</li></ul>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"루수부오리 그랜드슬램 단식 결과(공식 페이지 기준, 2026년 12월 18일 확인)\" tabindex=\"0\"><table><caption>루수부오리 그랜드슬램 단식 결과(공식 페이지 기준, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">공식 페이지에서 확인한 결과</th><th scope=\"col\">출처</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전이 최고 성적(2021년, 2023년, 2024년), 통산 4회 출전</td><td><a href=\"https://ausopen.com/players/finland/emil-ruusuvuori\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 선수 페이지</a></td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전이 최고 성적(2022년, 2023년). 2020·2021·2024년 1회전, 2025년 불참</td><td><a href=\"https://www.rolandgarros.com/en-us/players/37670-e.ruusuvuori\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 선수 페이지</a></td></tr></tbody></table></div><p><a href=\"https://www.atptour.com/en/players/emil-ruusuvuori/rh24/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>에 따르면 그랜드슬램 본선 데뷔는 2020년 US오픈이었고, 첫 경기에서 베데네(Bedene)를 이겼습니다.</p>",
+      "fanAppeal": "<p>루수부오리는 2025년 5월 20일 ATP 공식 사이트의 <a href=\"https://www.atptour.com/en/news/emil-ruusuvuori-my-point-2025\" target=\"_blank\" rel=\"noopener noreferrer\">‘My Point’ 기고</a>에서 자신의 정신 건강 경험을 직접 밝혔습니다. 기사에 따르면 2024년 몬트리올 기권 뒤 4개월 반 동안 라켓을 잡지 않았고, 2025년 2월 테네리페 챌린저로 복귀했습니다. 이 페이지는 본인이 공개한 내용만 옮기며 그 이상을 해석하지 않습니다.</p>",
+      "recentForm": "<p>2026년 12월 18일 확인한 <a href=\"https://ausopen.com/players/finland/emil-ruusuvuori\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 단식 순위를 1284위(멜버른 시간 2026년 11월 6일 갱신)로 표기합니다. <a href=\"https://www.rolandgarros.com/en-us/players/37670-e.ruusuvuori\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>에는 2025년 불참이 표시되고 2026년 기록이 없습니다. 이번에 확인한 공식 페이지에서 은퇴 발표는 찾지 못해 은퇴로 표기하지 않습니다. 출전 상황은 ATP 공식 사이트에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "루수부오리의 커리어 최고 순위는 몇 위인가요?",
+        "answer": "ATP 공식 바이오 기준 2023년 4월의 37위입니다. 롤랑가로스와 호주오픈 공식 페이지도 최고 순위를 37위로 표기합니다."
+       },
+       {
+        "question": "ATP 투어 결승에 오른 적이 있나요?",
+        "answer": "ATP 공식 바이오에 따르면 2022년 푸네에서 첫 ATP 투어 결승에 올랐습니다. 챌린저 대회에서는 2019년에 4번 우승했습니다."
+       },
+       {
+        "question": "키는 얼마인가요?",
+        "answer": "롤랑가로스 공식 페이지는 1.87m, 호주오픈 공식 페이지는 188cm로 표기해 1cm 차이가 있습니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "emil-ruusuvuori",
+     "field": "title",
+     "newValue": "에밀 루수부오리 프로필 | 핀란드 ATP 선수·커리어 최고 37위·2023 마이애미 8강"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "emil-ruusuvuori",
+     "field": "description",
+     "newValue": "에밀 루수부오리(Emil Ruusuvuori) 프로필. 핀란드 헬싱키 출신 ATP 선수의 커리어 최고 37위(2023년 4월), 2022 푸네 결승 진출, 2023 마이애미 8강과 그랜드슬램 결과를 공식 페이지 기준으로 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "emil-ruusuvuori",
+     "field": "aliases",
+     "newValue": [
+      "에밀 루수부오리",
+      "루수부오리",
+      "Emil Ruusuvuori",
+      "Ruusuvuori"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "emil-ruusuvuori",
+     "field": "focus",
+     "newValue": "핀란드 ATP 선수, 커리어 최고 37위, 2022 푸네 결승 진출, 2023 마이애미 마스터스 8강"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/emil-ruusuvuori/rh24/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "커리어 최고 37위(2023년 4월)",
+      "2023 마이애미 8강, 2013년 니에미넨 이후 핀란드 선수 처음",
+      "2019 페르가나·마요르카·글래스고·헬싱키 챌린저 우승, 챌린저 36승 12패",
+      "2019 데이비스컵 5위 팀 상대 승리",
+      "2020 US오픈 그랜드슬램 데뷔, 베데네 상대 승리",
+      "2021 마이애미 4회전, 7위 즈베레프 상대 승리",
+      "2022 푸네 첫 투어 결승, 투어 35승",
+      "2023 스헤르토헨보스 9위 시너, 신시내티 8위 루블료프 상대 승리"
+     ],
+     "limitations": "2025년 8월 23일 갱신본. 생년월일·키·백핸드 형태·윔블던/US오픈 최고 성적·현재 순위는 없음. 팀·즈베레프·시너·루블료프·베데네는 성만 나와 본문도 성만 표기."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/37670-e.ruusuvuori",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 헬싱키",
+      "키 1.87m, 오른손잡이",
+      "최고 순위 37위",
+      "롤랑가로스 2020·2021 1회전, 2022·2023 2회전, 2024 1회전, 2025 불참"
+     ],
+     "limitations": "생년월일·백핸드 형태 없음. 현재 순위 표시 없음."
+    },
+    {
+     "official": true,
+     "url": "https://ausopen.com/players/finland/emil-ruusuvuori",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "키 188cm, 오른손잡이",
+      "단식 순위 1284위(2026년 11월 6일 갱신)",
+      "호주오픈 최고 2회전(2021, 2023, 2024), 4회 출전"
+     ],
+     "limitations": "은퇴 여부 언급 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/news/emil-ruusuvuori-my-point-2025",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2025년 5월 20일 기고",
+      "2024년 몬트리올 기권 뒤 4개월 반 라켓을 잡지 않음",
+      "2025년 2월 테네리페 챌린저로 복귀"
+     ],
+     "limitations": "2025년 5월 시점 본인 기고. 2026년 상황은 다루지 않음."
+    }
+   ],
+   "removedClaims": [
+    "'아이스맨', '포커페이스', '교과서적인 폼' 등 출처 없는 별명·평가",
+    "5세 배드민턴, 2017 ITF 주니어 마스터스 우승, '핀란드 역대 최고 랭킹 2위' 주장",
+    "드럼 취미, 군 복무, 실내 대회 성적이 더 좋다는 FAQ",
+    "'Top 50 안착, 40~50위권 유지' 현재형 서술",
+    "hexagonStats 수치 평점, 출처 없는 signatureMatch(바우티스타 아굿 승리 포함)",
+    "SEO 문구의 '고속 플랫 스트로크', '핀란드 1위'"
+   ],
+   "notes": "male.ts 엔트리가 렌더링됨. backhand 'Two-handed'는 공식 페이지에서 확인하지 못했고 반박하는 공식 페이지도 없어 유지(본문에 미확인 명시). AO 순위 1284위(2026년 11월 6일)와 2025년 ATP 기고로 장기 이탈은 보이지만 공식 은퇴 발표를 찾지 못해 careerStatus는 넣지 않음. 윔블던·US오픈 최고 성적은 공식 페이지로 확인하지 못해 표에서 뺌(통합 전 윔블던·US오픈 대진표 PDF 확인 권장). 키는 RG 1.87m, AO 188cm로 두 공식 페이지가 다름. 정신 건강 내용은 본인 기고 범위로만 서술."
+  },
+  {
+   "route": "/players/fabian-marozsan",
+   "readerQuestion": "파비안 마로잔은 어떤 선수이고, 알카라스전 승리 외에 공식 기록으로 확인되는 성적은 무엇인가?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "fabian-marozsan",
+     "field": "name",
+     "newValue": "파비안 마로잔"
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "fabian-marozsan",
+     "field": "longBio",
+     "newValue": "헝가리 부다페스트 출신 ATP 선수입니다. 2023년 로마 마스터스 1000에서 예선을 통과해 당시 2위 알카라스(Alcaraz)를 이겼고, ATP 공식 바이오 기준 커리어 최고 순위는 2024년 5월 36위입니다. 호주오픈에서는 2024~2026년 3년 연속 3회전에 올랐습니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "fabian-marozsan",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "헝가리 부다페스트 출신 ATP 선수, 2023년 로마에서 알카라스를 이겼고 커리어 최고 36위(2024년 5월).",
+      "whyNotable": "<p>파비안 마로잔(Fabian Marozsán)은 헝가리의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/41365-f.marozsan\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 출생지 부다페스트, 키 1.93m, 오른손잡이로 표기하고, <a href=\"https://ausopen.com/players/hungary/fabian-marozsan\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>도 키 193cm, 오른손잡이로 같습니다.</p><p><a href=\"https://www.atptour.com/en/players/fabian-marozsan/m0ci/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 28일 갱신)에 나온 주요 기록입니다.</p><ul><li>2023년: 첫 ATP 투어 무대인 로마 마스터스 1000에서 예선 통과 후 당시 2위 알카라스(Alcaraz)를 이기고 4회전 진출. 바이오는 이를 커리어 최대 승리로 적었습니다. 같은 해 상하이 마스터스 1000 8강</li><li>2024년: 5월 커리어 최고 36위. 바이오는 1973년 이후 50위 안에 든 네 번째 헝가리 선수라고 적었습니다. 마이애미 마스터스 1000에서 당시 7위 루네(Rune), 10위 드미노(de Minaur)를 이기고 8강</li><li>2025년: 뮌헨에서 첫 ATP 투어 4강</li><li>2026년: 오클랜드·부쿠레슈티·마요르카 4강</li></ul><p>ATP 바이오에는 ATP 투어 단식 우승 기록이 없고, 챌린저 우승은 바냐루카(2022년), 안탈리아·페루자(2023년) 3회입니다.</p>",
+      "playStyle": "<p><a href=\"https://www.atptour.com/en/players/fabian-marozsan/m0ci/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>의 본인 소개란에는 좋아하는 샷이 드롭샷, 좋아하는 코트가 클레이로 적혀 있습니다. 이는 본인의 선호이며 기술 평가가 아닙니다. 백핸드 형태는 이번에 연 공식 페이지에 나오지 않습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>드롭샷이 어떤 점수 상황에서 나오는지(앞설 때, 쫓길 때) 표시해 보기</li><li>상위 랭커와의 경기에서 첫 세트와 마지막 세트의 범실 수를 비교해 보기</li><li>동호회 경기에 옮긴다면: 드롭샷을 친 포인트의 득점·실점을 따로 적어 본인 성공률을 확인하기</li></ul>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"마로잔 그랜드슬램 단식 결과(공식 페이지 기준, 2026년 12월 18일 확인)\" tabindex=\"0\"><table><caption>마로잔 그랜드슬램 단식 결과(공식 페이지 기준, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">공식 페이지에서 확인한 결과</th><th scope=\"col\">출처</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>3회전이 최고 성적(2024년, 2025년, 2026년), 통산 3회 출전</td><td><a href=\"https://ausopen.com/players/hungary/fabian-marozsan\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 선수 페이지</a></td></tr><tr><th scope=\"row\">롤랑가로스</th><td>2회전이 최고 성적(2024년, 2025년). 2026년 1회전, 2023년 불참</td><td><a href=\"https://www.rolandgarros.com/en-us/players/41365-f.marozsan\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 선수 페이지</a></td></tr><tr><th scope=\"row\">US오픈</th><td>2023년 2회전(첫 그랜드슬램 본선 승리)</td><td><a href=\"https://www.usopen.org/en_US/scores/draws/2023_MS_draw.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">2023 US오픈 대진표 PDF</a>, <a href=\"https://www.atptour.com/en/players/fabian-marozsan/m0ci/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a></td></tr></tbody></table></div><p>2022년 바냐루카 챌린저 우승, 같은 해 브라티슬라바 챌린저 결승에서 같은 헝가리의 푹소비치(Fucsovics)에게 졌습니다(ATP 바이오는 이를 첫 헝가리 선수끼리의 챌린저 결승으로 적음). 챌린저 결승 전적은 3승 1패입니다.</p>",
+      "recentForm": "<p>2026년 12월 18일 확인한 <a href=\"https://ausopen.com/players/hungary/fabian-marozsan\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 단식 순위를 63위(멜버른 시간 2026년 11월 11일 갱신)로 표기합니다. 2026년에는 호주오픈 3회전, 오클랜드·부쿠레슈티·마요르카 4강을 기록했습니다(<a href=\"https://www.atptour.com/en/players/fabian-marozsan/m0ci/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>). 순위는 매주 바뀌므로 ATP 공식 사이트에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "마로잔이 알카라스를 이긴 경기는 언제인가요?",
+        "answer": "ATP 공식 바이오에 따르면 2023년 로마 마스터스 1000에서 예선을 통과해 당시 세계 2위 알카라스(Alcaraz)를 이겼고, 4회전까지 올랐습니다."
+       },
+       {
+        "question": "ATP 투어 우승이 있나요?",
+        "answer": "2026년 8월 갱신된 ATP 공식 바이오에는 ATP 투어 단식 우승이 없습니다. 투어 최고 성적은 2023년 상하이와 2024년 마이애미 마스터스 8강, 2025~2026년 투어 4강들이고, 챌린저 우승은 3회입니다."
+       },
+       {
+        "question": "커리어 최고 순위는 몇 위인가요?",
+        "answer": "ATP 공식 바이오 기준 2024년 5월의 36위입니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "fabian-marozsan",
+     "field": "title",
+     "newValue": "파비안 마로잔 프로필 | 헝가리 ATP 선수·2023 로마 알카라스전 승리·커리어 최고 36위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "fabian-marozsan",
+     "field": "description",
+     "newValue": "파비안 마로잔(Fabian Marozsan) 프로필. 2023 로마에서 알카라스를 이긴 헝가리 선수의 커리어 최고 36위(2024년 5월), 호주오픈 3년 연속 3회전 등 공식 기록을 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "fabian-marozsan",
+     "field": "aliases",
+     "newValue": [
+      "파비안 마로잔",
+      "마로잔",
+      "Fabian Marozsan",
+      "Fabian Marozsán",
+      "Marozsan"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "fabian-marozsan",
+     "field": "focus",
+     "newValue": "헝가리 ATP 선수, 2023 로마 알카라스전 승리, 커리어 최고 36위, 호주오픈 3회전"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/fabian-marozsan/m0ci/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2023 로마 예선 통과, 2위 알카라스 상대 승리(커리어 최대 승리), 4회전",
+      "2023 상하이 8강",
+      "2024년 5월 커리어 최고 36위, 1973년 이후 50위 안에 든 네 번째 헝가리 선수",
+      "2024 마이애미 7위 루네·10위 드미노 상대 승리, 8강",
+      "2025 뮌헨 첫 투어 4강",
+      "2026 오클랜드·부쿠레슈티·마요르카 4강",
+      "호주오픈 2024~2026 3회전",
+      "2023 US오픈 첫 그랜드슬램 본선 승리",
+      "챌린저 우승 바냐루카(2022)·안탈리아·페루자(2023), 결승 3승 1패, 2022 브라티슬라바 결승에서 푹소비치에게 패",
+      "좋아하는 샷 드롭샷, 좋아하는 코트 클레이",
+      "ATP 투어 단식 우승 없음"
+     ],
+     "limitations": "2026년 8월 28일 갱신본(저장본 2026년 12월 6일). 생년월일·백핸드 형태 없음. 루네·드미노·푹소비치의 이름은 성만 나옴(본문도 성만 표기)."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/41365-f.marozsan",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 부다페스트",
+      "키 1.93m, 오른손잡이",
+      "최고 순위 36위",
+      "롤랑가로스 2024·2025 2회전, 2026 1회전, 2023 불참"
+     ],
+     "limitations": "현재 순위 62위가 표시되나 날짜 없음(본문에는 미사용)."
+    },
+    {
+     "official": true,
+     "url": "https://ausopen.com/players/hungary/fabian-marozsan",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "키 193cm, 오른손잡이",
+      "단식 순위 63위(2026년 11월 11일 갱신)",
+      "호주오픈 최고 3회전(2024, 2025, 2026), 3회 출전"
+     ],
+     "limitations": "연도별 상세 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.usopen.org/en_US/scores/draws/2023_MS_draw.pdf",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "2023 US오픈 2회전 진출(2회전에서 마나리노에게 패)"
+     ],
+     "limitations": "2024~2026년 US오픈 대진표는 열어 보지 못함."
+    }
+   ],
+   "removedClaims": [
+    "기존 본문의 출처 없는 성향 평가·별명·signatureMatch",
+    "hexagonStats 수치 평점 전체",
+    "출처 없는 서비스 속도·기록성 주장"
+   ],
+   "notes": "male.ts 엔트리가 렌더링됨. backhand 'Two-handed'는 공식 페이지에서 확인하지 못했고 반박하는 공식 페이지도 없어 유지. 현역(2026년 투어 4강 기록, AO 순위 2026년 11월)이라 careerStatus 없음. 윔블던 최고 성적은 공식 페이지로 확인하지 못해 표에서 뺌. US오픈은 2023년 대진표만 확인했으므로 2024~2026년 US오픈 결과가 2회전보다 좋았는지 통합 전 대진표 PDF로 확인 필요."
+  },
+  {
+   "route": "/players/francisco-comesana",
+   "readerQuestion": "프란시스코 코메사냐는 어떤 선수이고, 루블료프·즈베레프를 이긴 기록 외에 공식적으로 확인되는 성적은 무엇인가?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "francisco-comesana",
+     "field": "longBio",
+     "newValue": "아르헨티나 마르델플라타 출신 ATP 선수입니다. 2024년 윔블던 본선 데뷔전에서 안드레이 루블료프를 이겼고, 2025년 리우데자네이루 8강에서 당시 2위 즈베레프를 이겼습니다. ATP 공식 바이오 기준 커리어 최고 순위는 2025년 8월 54위입니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "francisco-comesana",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "아르헨티나 마르델플라타 출신 ATP 선수, 2024 윔블던 데뷔전에서 루블료프를 이겼고 커리어 최고 54위.",
+      "whyNotable": "<p>프란시스코 코메사냐(Francisco Comesaña)는 아르헨티나의 ATP 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/42330-f.comesana\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 출생지 마르델플라타, 키 1.77m, 오른손잡이로, <a href=\"https://ausopen.com/players/argentina/francisco-comesana\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 키 178cm, 오른손잡이로 표기합니다.</p><p><a href=\"https://www.atptour.com/en/players/francisco-comesana/c0df/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>(2026년 8월 28일 갱신)의 주요 기록입니다.</p><ul><li>2023년: 6월 200위 안 진입, 챌린저 45승 21패로 그해 챌린저 최다승. 비첸차·리베레츠 챌린저 우승, 스코페·산타크루스 챌린저 결승 진출</li><li>2024년: 4월 100위 안 진입. 그랜드슬램 본선 데뷔인 윔블던 1회전에서 안드레이 루블료프(Andrey Rublev)를 이겨 첫 투어 승리이자 첫 톱10 승리를 거두고 2회전도 이겼습니다. US오픈 3회전</li><li>2025년: 리우데자네이루에서 첫 ATP 투어 8강·4강, 8강에서 당시 2위 즈베레프(Zverev)를 이긴 것이 바이오가 적은 최대 승리. 신시내티 마스터스 1000 4회전 뒤 8월 커리어 최고 54위</li><li>2026년: 롤랑가로스 3회전, 베레티니(Berrettini)에게 매치포인트 2개를 잡고도 마지막 세트 타이브레이크에서 패</li></ul>",
+      "playStyle": "<p><a href=\"https://www.atptour.com/en/players/francisco-comesana/c0df/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>는 어린 시절 축구를 좋아하다 일곱 살에 친구가 건넨 라켓으로 테니스를 시작했고, 매일 몇 시간씩 벽치기를 했다고 적었습니다. 기술 평가는 이번에 연 공식 페이지에 없고, 백핸드 형태도 나오지 않습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>상위 랭커와의 경기에서 리턴 게임 첫 두 포인트를 어떻게 시작하는지 적어 보기</li><li>긴 랠리 끝에 포인트를 끝내는 샷이 포핸드인지 백핸드인지 세어 보기</li><li>동호회 연습에 옮긴다면: 벽치기 시간을 정해 두고 연속 몇 번 이어지는지 기록하기</li></ul>",
+      "growthStory": "<div class=\"table-wrapper\" role=\"region\" aria-label=\"코메사냐 그랜드슬램 단식 결과(공식 페이지 기준, 2026년 12월 18일 확인)\" tabindex=\"0\"><table><caption>코메사냐 그랜드슬램 단식 결과(공식 페이지 기준, 2026년 12월 18일 확인)</caption><thead><tr><th scope=\"col\">대회</th><th scope=\"col\">공식 페이지에서 확인한 결과</th><th scope=\"col\">출처</th></tr></thead><tbody><tr><th scope=\"row\">호주오픈</th><td>2회전이 최고 성적(2026년), 통산 2회 출전</td><td><a href=\"https://ausopen.com/players/argentina/francisco-comesana\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 선수 페이지</a></td></tr><tr><th scope=\"row\">롤랑가로스</th><td>3회전이 최고 성적(2026년). 2025년 1회전, 2024년 불참</td><td><a href=\"https://www.rolandgarros.com/en-us/players/42330-f.comesana\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 선수 페이지</a></td></tr><tr><th scope=\"row\">윔블던</th><td>3회전(2024년, 그랜드슬램 본선 데뷔에서 2승)</td><td><a href=\"https://www.atptour.com/en/players/francisco-comesana/c0df/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a></td></tr><tr><th scope=\"row\">US오픈</th><td>3회전(2024년)</td><td><a href=\"https://www.atptour.com/en/players/francisco-comesana/c0df/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a></td></tr></tbody></table></div>",
+      "recentForm": "<p>2026년 12월 18일 확인한 <a href=\"https://ausopen.com/players/argentina/francisco-comesana\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 단식 순위를 138위(멜버른 시간 2026년 12월 9일 갱신)로 표기합니다. 2026년에는 호주오픈 2회전, 롤랑가로스 3회전을 기록했습니다. 순위는 매주 바뀌므로 ATP 공식 사이트에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "코메사냐가 루블료프를 이긴 경기는 언제인가요?",
+        "answer": "ATP 공식 바이오에 따르면 그랜드슬램 본선 데뷔인 2024년 윔블던 1회전에서 안드레이 루블료프를 이겼습니다. 첫 투어 승리이자 첫 톱10 상대 승리였습니다."
+       },
+       {
+        "question": "커리어 최고 순위는 몇 위인가요?",
+        "answer": "ATP 공식 바이오 기준 2025년 8월의 54위입니다. 신시내티 마스터스 1000 4회전 직후였습니다."
+       },
+       {
+        "question": "ATP 투어 우승이 있나요?",
+        "answer": "2026년 8월 갱신된 ATP 공식 바이오에는 ATP 투어 단식 우승이 없습니다. 챌린저 우승은 2023년 비첸차와 리베레츠 두 번입니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "francisco-comesana",
+     "field": "title",
+     "newValue": "프란시스코 코메사냐 프로필 | 아르헨티나 ATP 선수·2024 윔블던 루블료프전 승리·커리어 최고 54위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "francisco-comesana",
+     "field": "description",
+     "newValue": "프란시스코 코메사냐(Francisco Comesana) 프로필. 2024 윔블던 데뷔전 루블료프 상대 승리, 2025 리우 즈베레프 상대 승리, 커리어 최고 54위(2025년 8월) 등 공식 기록을 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "francisco-comesana",
+     "field": "aliases",
+     "newValue": [
+      "프란시스코 코메사냐",
+      "코메사냐",
+      "Francisco Comesana",
+      "Francisco Comesaña",
+      "Comesana"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "francisco-comesana",
+     "field": "focus",
+     "newValue": "아르헨티나 ATP 선수, 2024 윔블던 루블료프전 승리, 2025 리우 즈베레프전 승리, 커리어 최고 54위"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/francisco-comesana/c0df/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "일곱 살에 테니스 시작, 어린 시절 축구 선호, 벽치기 연습",
+      "2023년 6월 200위 안, 챌린저 45승 21패 최다승, 비첸차·리베레츠 우승, 스코페·산타크루스 결승",
+      "2024년 4월 100위 안",
+      "2024 윔블던(그랜드슬램 본선 데뷔) 1회전 루블료프 상대 승리, 첫 투어·톱10 승리, 2회전 승리",
+      "2024 US오픈 3회전",
+      "2025 리우 첫 투어 8강·4강, 8강에서 2위 즈베레프 상대 승리",
+      "2025년 8월 커리어 최고 54위(신시내티 4회전 뒤)",
+      "2026 롤랑가로스 3회전, 베레티니 상대 매치포인트 2개, 마지막 세트 타이브레이크 패"
+     ],
+     "limitations": "2026년 8월 28일 갱신본(저장본 2026년 10월 9일). 생년월일·백핸드 형태 없음. 2025년 윔블던·US오픈 결과는 없음. 즈베레프·베레티니는 성만 나와 본문도 성만 표기."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/42330-f.comesana",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 마르델플라타",
+      "키 1.77m, 오른손잡이",
+      "최고 순위 54위",
+      "롤랑가로스 2026 3회전, 2025 1회전, 2024 불참"
+     ],
+     "limitations": "현재 순위 128위 표시는 날짜 없음(본문 미사용)."
+    },
+    {
+     "official": true,
+     "url": "https://ausopen.com/players/argentina/francisco-comesana",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "키 178cm, 오른손잡이",
+      "단식 순위 138위(2026년 12월 9일 갱신)",
+      "호주오픈 최고 2회전(2026), 2회 출전"
+     ],
+     "limitations": "연도별 상세 없음."
+    }
+   ],
+   "removedClaims": [
+    "'클레이 기반 수비력', '리듬 유지' 등 출처 없는 성향 서술",
+    "'상위 레벨 적응이 기대된다'는 평가",
+    "hexagonStats·signatureMatch 등 출처 없는 항목"
+   ],
+   "notes": "male.ts 엔트리가 렌더링됨. backhand 'Two-handed'는 공식 페이지에서 확인하지 못했고 반박하는 공식 페이지도 없어 유지. 현역(2026년 AO·RG 출전, AO 순위 2026년 12월)이라 careerStatus 없음. 윔블던·US오픈 행은 ATP 바이오가 적은 2024년 결과이며, 2025·2026년 윔블던과 2025·2026년 US오픈 대진표를 열어 보지 못함 — 통합 전 그보다 좋은 결과가 없는지 확인 권장. 키는 RG 1.77m, AO 178cm로 다름(본문에 둘 다 표기). 이름은 공식 표기 Comesaña의 ñ를 본문에서 한 번 사용."
+  },
+  {
+   "route": "/players/duje-ajdukovic",
+   "readerQuestion": "두예 아이두코비치는 어떤 선수이고, 공식 기록으로 확인되는 순위와 이력은 무엇인가?",
+   "changes": [
+    {
+     "file": "src/data/players/male.ts",
+     "key": "duje-ajdukovic",
+     "field": "longBio",
+     "newValue": "크로아티아 스플리트 출신 오른손잡이 테니스 선수입니다. 롤랑가로스와 ITF 공식 페이지 기준 단식 최고 순위는 105위이며, 열여섯 살에 이탈리아 보르디게라로 건너가 훈련했습니다."
+    },
+    {
+     "file": "src/data/players/male.ts",
+     "key": "duje-ajdukovic",
+     "field": "detailedProfile",
+     "newValue": {
+      "oneLineSummary": "크로아티아 스플리트 출신 ATP 선수, 공식 페이지 기준 커리어 최고 105위를 기록한 오른손잡이.",
+      "whyNotable": "<p>두예 아이두코비치(Duje Ajduković)는 크로아티아의 테니스 선수입니다. <a href=\"https://www.rolandgarros.com/en-us/players/42310-d.ajdukovic\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 선수 페이지</a>는 출생지 스플리트, 키 1.87m, 오른손잡이, 최고 순위 105위로 표기하고, <a href=\"https://ausopen.com/players/croatia/duje-ajdukovic\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 키 188cm, 오른손잡이로 적습니다. <a href=\"https://www.world.tennis/en/players/duje-ajdukovic/800374468/cro/mt/s/overview/\" target=\"_blank\" rel=\"noopener noreferrer\">ITF(World Tennis) 공식 선수 페이지</a>도 단식 최고 105위, 오른손잡이로 표기합니다.</p><p><a href=\"https://www.atptour.com/en/players/duje-ajdukovic/a0cj/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 공식 바이오</a>의 개인 소개란에 따르면 누나를 따라 다섯 살에 테니스를 시작했고, 열여섯 살에 크로아티아를 떠나 이탈리아 보르디게라에서 훈련했습니다. 테니스를 가장 많이 가르쳐 준 사람으로 리카르도 피아티(Riccardo Piatti)와 안드레아 볼피니(Andrea Volpini)를 꼽았습니다.</p>",
+      "playStyle": "<p><a href=\"https://www.atptour.com/en/players/duje-ajdukovic/a0cj/bio\" target=\"_blank\" rel=\"noopener noreferrer\">ATP 바이오</a>의 본인 소개란에는 좋아하는 샷이 백핸드, 좋아하는 코트가 클레이, 좋아하는 대회가 롤랑가로스로 적혀 있습니다. 어린 시절 우상은 다비드 날반디안(David Nalbandian)이었다고 합니다. 이는 본인 선호이며 기술 평가가 아니고, 백핸드를 한 손으로 치는지 두 손으로 치는지는 공식 페이지에 나오지 않습니다.</p><h3>경기를 볼 때 확인할 점 (편집부 정리)</h3><ul><li>백핸드를 좋아하는 샷으로 꼽은 선수인 만큼, 랠리에서 백핸드 다운더라인이 몇 번 나오는지 세어 보기</li><li>클레이 대회와 하드 대회에서 랠리 길이가 어떻게 달라지는지 비교해 보기</li></ul>",
+      "growthStory": "<p>이번에 확인한 공식 페이지에서 그랜드슬램 본선 기록은 나오지 않았습니다. <a href=\"https://www.rolandgarros.com/en-us/players/42310-d.ajdukovic\" target=\"_blank\" rel=\"noopener noreferrer\">롤랑가로스 공식 페이지</a>는 롤랑가로스 출전 0회로 표기하고, <a href=\"https://ausopen.com/players/croatia/duje-ajdukovic\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 페이지</a>의 호주오픈 기록란은 비어 있습니다. 이 페이지는 공식 페이지로 확인한 커리어 최고 105위와 출생지·신체 정보만 기록으로 싣습니다.</p>",
+      "recentForm": "<p>2026년 12월 18일 확인한 <a href=\"https://ausopen.com/players/croatia/duje-ajdukovic\" target=\"_blank\" rel=\"noopener noreferrer\">호주오픈 공식 선수 페이지</a>는 단식 순위를 361위(멜버른 시간 2026년 12월 9일 갱신)로 표기합니다. 은퇴 발표는 찾지 못했습니다. 순위는 매주 바뀌므로 ATP 공식 사이트에서 다시 확인하세요.</p>",
+      "faq": [
+       {
+        "question": "아이두코비치의 커리어 최고 순위는 몇 위인가요?",
+        "answer": "롤랑가로스 공식 선수 페이지와 ITF(World Tennis) 공식 페이지 모두 단식 최고 순위를 105위로 표기합니다. 달성 시점은 이번에 확인한 공식 페이지에 나오지 않습니다."
+       },
+       {
+        "question": "어디에서 훈련했나요?",
+        "answer": "ATP 공식 바이오의 개인 소개란에 따르면 열여섯 살에 크로아티아를 떠나 이탈리아 보르디게라에서 훈련했습니다."
+       },
+       {
+        "question": "키는 얼마인가요?",
+        "answer": "롤랑가로스 공식 페이지는 1.87m, 호주오픈 공식 페이지는 188cm로 표기합니다."
+       }
+      ]
+     }
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "duje-ajdukovic",
+     "field": "title",
+     "newValue": "두예 아이두코비치 프로필 | 크로아티아 스플리트 출신·커리어 최고 105위"
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "duje-ajdukovic",
+     "field": "description",
+     "newValue": "두예 아이두코비치(Duje Ajdukovic) 프로필. 크로아티아 스플리트 출신 오른손잡이 선수의 커리어 최고 105위, 이탈리아 보르디게라 훈련 이력 등 공식 페이지로 확인한 정보를 정리했습니다."
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "duje-ajdukovic",
+     "field": "aliases",
+     "newValue": [
+      "두예 아이두코비치",
+      "아이두코비치",
+      "Duje Ajdukovic",
+      "Duje Ajduković",
+      "Ajdukovic"
+     ]
+    },
+    {
+     "file": "src/lib/player-search-seo.ts",
+     "key": "duje-ajdukovic",
+     "field": "focus",
+     "newValue": "크로아티아 테니스 선수, 커리어 최고 105위, 스플리트 출신, 이탈리아 보르디게라 훈련"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.atptour.com/en/players/duje-ajdukovic/a0cj/bio",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "누나를 따라 다섯 살에 테니스 시작",
+      "열여섯 살에 이탈리아 보르디게라에서 훈련",
+      "리카르도 피아티와 안드레아 볼피니가 가장 많이 가르쳐 줌",
+      "좋아하는 샷 백핸드, 좋아하는 코트 클레이, 좋아하는 대회 롤랑가로스",
+      "어린 시절 우상 다비드 날반디안"
+     ],
+     "limitations": "개인 소개란만 있음(저장본 2026년 10월 8일). 순위·성적·생년월일·백핸드 형태 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.rolandgarros.com/en-us/players/42310-d.ajdukovic",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "출생지 스플리트",
+      "키 1.87m, 오른손잡이",
+      "최고 순위 105위",
+      "롤랑가로스 출전 0회"
+     ],
+     "limitations": "달성 시점·백핸드 형태 없음. 현재 순위 361위는 날짜 없음."
+    },
+    {
+     "official": true,
+     "url": "https://ausopen.com/players/croatia/duje-ajdukovic",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "키 188cm, 오른손잡이",
+      "단식 순위 361위(2026년 12월 9일 갱신)"
+     ],
+     "limitations": "호주오픈 기록란이 비어 있음. 커리어 최고 순위 없음."
+    },
+    {
+     "official": true,
+     "url": "https://www.world.tennis/en/players/duje-ajdukovic/800374468/cro/mt/s/overview/",
+     "checkedAt": "2026-12-18",
+     "claims": [
+      "단식 최고 105위",
+      "오른손잡이"
+     ],
+     "limitations": "타이틀 탭 내용은 읽지 못함."
+    }
+   ],
+   "removedClaims": [
+    "'2024년 투어 무대에서 혜성처럼 등장해 나달과 대등한 경기' 주장(공식 출처로 확인하지 못함)",
+    "'크로아티아의 숨은 진주' 등 평가",
+    "hexagonStats 수치 평점, 출처 없는 signatureMatch"
+   ],
+   "notes": "male.ts 엔트리가 렌더링됨. backhand 'Two-handed'는 공식 페이지에서 확인하지 못했고 반박하는 공식 페이지도 없어 유지. ATP 바이오는 성적란이 비어 있어 ATP/챌린저 결승·우승은 싣지 않음(2024년 배스타드 등 투어 결과는 공식 대회 페이지로 확인 못해 제외). RG·AO 공식 페이지 모두 그랜드슬램 본선 기록이 없어 그랜드슬램 표를 넣지 않음 — 윔블던·US오픈 본선 출전 여부는 확인하지 못함. 은퇴 발표 없음, AO 순위 2026년 12월 9일 갱신으로 careerStatus 없음."
+  }
+ ]
+}
