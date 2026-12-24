@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:06:11.116Z",
+  "updatedAt": "2026-12-24T11:58:29.519Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -33591,9 +33591,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 52 ankle author (executor)",
+      "readerQuestion": "클레이 코트에서 처음 슬라이드를 해 보기 전에 발목·신발·코트에서 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "b6492da13d081ba26622159c54a4fff91814e4231ab064c69a00594435c63479",
@@ -33603,18 +33603,96 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2c00bf29e2a5b57f6f4737851a4691d86034e2e79f528161b2ec93e739eaa23a",
-        "scores": {},
-        "score": null,
+        "contentHash": "0991ecfc7ed477c75ff7f1251f1e73ab017c44fce9b59d5f1222942dc92ac4d9",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "느슨한 클레이 표면에서 멈추기·방향 전환이 어려워 슬라이드",
+            "부자연스러운 동작이라 코트에서 더 연습할 만함",
+            "헤링본이 큰 클레이 전용화",
+            "게시 날짜 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/news/playing-on-clay-top-tips-with-heather-watson-jay-clarke-and-arthur-fery/",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "2020년 9월 25일 기사",
+            "왓슨: 무게중심 중립, 미끄러지며 샷에 들어가기, 무릎이 발끝을 넘으면 크게 다칠 수 있음",
+            "페리: 미끄러질 다리에 체중, 미끄러진 다음 치기, 아니면 균형을 잃음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/sprained-ankle/symptoms-causes/syc-20353225",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "위험 요인 5가지",
+            "약하거나 다친 적 있는 발목에 보호대·테이프",
+            "통증과 붓기가 있고 염좌라고 생각되면 의료진 연락, 인대 파열·골절 가능성",
+            "페이지 날짜 2026-06-19"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/ankle-pain/basics/when-to-see-doctor/sym-20050796",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "2~5일 자가 관리 뒤에도 계속되는 붓기",
+            "몇 주 지나도 낫지 않는 통증",
+            "페이지 날짜 2025-02-21"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "2주 뒤 대부분 나아짐, 격한 운동 최대 8주 피하기",
+            "GP: 자가 관리 후 악화 또는 미호전",
+            "111: 체중을 전혀 싣지 못하거나 몇 걸음 넘게 걷지 못함",
+            "검토 2024-04-23, 다음 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "3~5분 워밍업 뒤 천천히 스트레칭",
+            "잘 받쳐 주는 테니스화로 발목 부상 예방",
+            "고르지 않은 바닥 문구는 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T16:34:02+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json",
+        "contentHash": "0991ecfc7ed477c75ff7f1251f1e73ab017c44fce9b59d5f1222942dc92ac4d9"
       },
       "checks": [],
       "deployment": {
@@ -33628,7 +33706,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -33642,9 +33720,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 52 ankle author (executor); Risky batch 52 fix author (executor)",
+      "readerQuestion": "클레이 코트 적응 첫날 20분을 어떤 순서로 쓰면 발목을 덜 무리하며 슬라이드를 연습할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "234dfc1cdbeb8db111b13e8f900fae6ace63edbad67d89db20cb4b53ddeded13",
@@ -33654,18 +33732,72 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5f711b78c6e0770d920a79102a358be36c4079c613ade7189b5f208f46e6ab33",
-        "scores": {},
-        "score": null,
+        "contentHash": "7f0315e1f522943efa236a1c1ea2003ad1461cc8431c60eaca39f2021ef164fe",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "PRICE(Protection: 보조대나 받쳐 주는 신발 / Rest / Ice 2~3시간마다 최대 20분 / Compression / Elevate), 처음 며칠 열·음주·마사지 피하기, 999/A&E 기준 4개, 111 기준 6개, 직접 운전 금지, 워밍업 부족·지친 근육이 흔한 원인, 2024-04-23 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/ankle-pain/basics/when-to-see-doctor/sym-20050796",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "즉시 진료 기준(심한 통증·붓기, 악화되는 통증, 열린 상처·변형, 감염 신호·37.8도 초과 발열, 체중 부하 불가), 진료 예약 기준(2~5일 뒤에도 계속되는 붓기, 몇 주 뒤에도 계속되는 통증), 2025-02-21"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "차가운 근육이 다치기 쉬움, 3~5분 워밍업, 스트레칭 30초 유지, 잘 받쳐 주는 테니스화, 검토 날짜 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "슬라이드는 부자연스러운 동작이라 코트에서 더 연습할 만함, 더 체력적인 표면일 수 있음, 게시 날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/news/playing-on-clay-top-tips-with-heather-watson-jay-clarke-and-arthur-fery/",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "헤더 왓슨: 무릎이 발끝을 넘지 않게, 친 뒤가 아니라 미끄러지며 샷에 들어가기, 2020-09-25"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T20:57:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json",
+        "contentHash": "7f0315e1f522943efa236a1c1ea2003ad1461cc8431c60eaca39f2021ef164fe"
       },
       "checks": [],
       "deployment": {
@@ -33679,7 +33811,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -33693,9 +33825,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 52 ankle author (executor)",
+      "readerQuestion": "클레이 실력이 오르면서 슬라이드를 더 쓰게 될 때, 발목과 관련해 무엇을 다르게 점검해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f32299e2d8da2deee3c72f8369471d977cb7957586bac877f66eed57504bba80",
@@ -33705,18 +33837,84 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7bce38a37d5ef9bf05a442b4b0af948cc0ecf5f5baebabc414dc4bac9ba28d14",
-        "scores": {},
-        "score": null,
+        "contentHash": "e3a0cfaacff3877843be5d1cb4ebc6b9d450e2dd9160c6d90634aa7e0a7618ca",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/sprained-ankle/symptoms-causes/syc-20353225",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "몸이 준비된 활동만, 근력·유연성 유지, 균형 운동",
+            "이전 부상은 재부상 위험을 높임",
+            "합병증: 반복 염좌, 계속되는 통증, 약하거나 불안정한 발목",
+            "2026-06-19"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/sprained-ankle/",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "재활 3단계와 2단계 내용(가동 범위, 등척성 근력, 고유수용감각)",
+            "비틀지 않는 활동부터 복귀",
+            "가벼운 염좌 2주, 심한 손상 6~12주",
+            "불완전한 재활이 만성 불안정의 가장 흔한 원인",
+            "눈 감고 한 발 서기, 밸런스 보드"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "대체로 느려 긴 랠리가 많음",
+            "체력 소모가 큰 표면일 수 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "지친 근육이 흔한 원인",
+            "GP: 자가 관리 후 악화 또는 미호전",
+            "111: 매우 뻣뻣하거나 움직이기 어려움",
+            "격한 운동 최대 8주 피하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/ankle-pain/basics/when-to-see-doctor/sym-20050796",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "2~5일 붓기",
+            "몇 주 지나도 낫지 않는 통증"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T16:34:02+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json",
+        "contentHash": "e3a0cfaacff3877843be5d1cb4ebc6b9d450e2dd9160c6d90634aa7e0a7618ca"
       },
       "checks": [],
       "deployment": {
@@ -33730,7 +33928,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -33744,9 +33942,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 52 ankle author (executor)",
+      "readerQuestion": "클레이 경기 중 슬라이드하다 발목이 불편했을 때, 무엇을 기록하고 언제 기록 대신 진료를 받아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "374445afcb1cca665a17ff11be9f4aeed0d46797e73e8b0e81832c967ce7086e",
@@ -33756,18 +33954,70 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f3eb138333a564bd23616012ef2ad220d6a5fb877f45f166adc1127d73ed6930",
-        "scores": {},
-        "score": null,
+        "contentHash": "ddafa0514c1451f173c89957e4c749f28e216fed680c0729deb85a570ab3050b",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "처음 2~3일 운동·활동 중단, 체중 싣지 않기",
+            "지친 근육이 흔한 원인",
+            "999/A&E 4가지, 직접 운전 금지",
+            "111 기준 6가지",
+            "얼음 행주로 감싸 2~3시간마다 최대 20분, 처음 며칠 열·음주·마사지 피하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/sprained-ankle/symptoms-causes/syc-20353225",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "증상 목록",
+            "위험 요인(맞지 않는 신발, 고르지 않은 바닥, 이전 부상)",
+            "합병증 반복 염좌",
+            "인대 파열·골절 가능성 확인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/ankle-pain/basics/when-to-see-doctor/sym-20050796",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "2~5일 붓기 → 진료 예약"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/sprained-ankle/",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "고르지 않은 바닥에서 주의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T16:34:02+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json",
+        "contentHash": "ddafa0514c1451f173c89957e4c749f28e216fed680c0729deb85a570ab3050b"
       },
       "checks": [],
       "deployment": {
@@ -33781,7 +34031,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -33795,9 +34045,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 52 ankle author (executor)",
+      "readerQuestion": "클레이에서 슬라이드하거나 발목을 접질렸을 때 동호인이 흔히 하는 실수는 무엇이고 대신 무엇을 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d53e1be11ddaaba4fd0f1ba249e36d4ed528a93aa69ba2144289a1889424c05c",
@@ -33807,18 +34057,100 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "53ce59ca9165f8b32bcd980cb238bfad6c87c4016642f9c28209677156d47709",
-        "scores": {},
-        "score": null,
+        "contentHash": "e59aa49ce4e98bd35300fd5c6add70b92e355e53f5ca648f951dbeae87c8f4a8",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/ankle-pain/basics/when-to-see-doctor/sym-20050796",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "곧바로 진료 기준 5가지(37.8℃ 포함)",
+            "진료 예약 기준 2가지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "처음 2~3일 운동·활동 중단, 체중 싣지 않기",
+            "처음 며칠 열·음주·마사지 피하기",
+            "얼음 행주로 감싸 최대 20분",
+            "2주·최대 8주",
+            "워밍업 부족이 흔한 원인",
+            "999 기준 4가지, 직접 운전하지 말고 부탁하거나 구급차"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/sprained-ankle/symptoms-causes/syc-20353225",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "위험 요인",
+            "보호대·테이프와 균형 운동, 워밍업, 맞는 신발, 몸이 준비된 활동"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/sprained-ankle/",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "얼음 20~30분, 피부에 바로 대지 말고 수건으로",
+            "비틀지 않는 활동부터 복귀",
+            "불완전한 재활과 만성 불안정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "차가운 근육, 3~5분 워밍업과 스트레칭"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "무릎 관절에 대체로 더 너그러움",
+            "체력 소모가 큰 표면"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/news/playing-on-clay-top-tips-with-heather-watson-jay-clarke-and-arthur-fery/",
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "미끄러지며 샷에 들어가기, 무릎이 발끝을 넘지 않기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T16:34:02+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-A1-editorial-review.json",
+        "contentHash": "e59aa49ce4e98bd35300fd5c6add70b92e355e53f5ca648f951dbeae87c8f4a8"
       },
       "checks": [],
       "deployment": {
@@ -33832,7 +34164,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -34356,9 +34688,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 52 hydration author (executor); Risky batch 52 fix author (executor)",
+      "readerQuestion": "더운 날 처음 테니스를 치러 가기 전에 무엇을 확인하고 챙겨야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "40b8dab39571b546cdbba33a727e0ef2e9c802df178f213e19f3e753321b15cc",
@@ -34368,18 +34700,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "8350e7fb3a3747bc8d49a5349a96805c42271aa9e0206a9ce1510f2d6da2be9e",
-        "scores": {},
-        "score": null,
+        "contentHash": "76c23b77be7cb90c10cebc9c58cd5cb578bfff65f63de00772ced7a83cfff351",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "2026-07-28 보도자료: 갈증 없어도 규칙적으로 물, 신장질환자 의사 상담, 헐렁하고 밝은 옷, 양산·모자, 가장 더운 시간대 운동 자제, 갑자기 더워지면 강도 조절"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "활동 전 약 1/2리터(2컵)·20분마다 한 컵, 갈증 기다리지 않기, 가장 힘든 활동은 가장 시원한 시간대, 통풍되는 곳 휴식, 챙이 큰 모자, 열탈진 주요 증상, 열사병 증상(의식저하·땀이 안 남)·심뇌혈관 질환 증상 시 119, 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 먹이지 않기, 열사병 의심 시 물을 먹이지 말고 119(자주하는 질문), 2026-08-03 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "이른·늦은 시간 일정, 헐렁하고 밝은 옷, 자외선 차단제, 천천히 시작, 목마를 때까지 기다리지 않기, 동료 살피기, 기절할 것 같거나 힘이 빠지면 중단, 경련은 초기 신호일 수 있음, 증상 시 즉시 진료, 2024-06-25 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "열탈진 증상·네 단계 처치(냉찜질 포함)·30분 기준·NHS 111 기준·999 열사병 신호 8개(원문 'confusion and lack of coordination' 포함)·대기 중 처치·직접 운전 금지·위험군·예방, 2026-05-28 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T20:57:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json",
+        "contentHash": "76c23b77be7cb90c10cebc9c58cd5cb578bfff65f63de00772ced7a83cfff351"
       },
       "checks": [],
       "deployment": {
@@ -34393,7 +34770,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -34407,9 +34784,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 52 hydration author (executor); Risky batch 52 fix author (executor)",
+      "readerQuestion": "더운 날 20분 연습을 할 때 언제 물을 마시고 언제 쉬어야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "1801cdceec257f5bc142a1571afbe0e94d344c163ff696c7c0373ef1036d8e50",
@@ -34419,18 +34796,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "fd8dc7182c4ababfad62e9e3c1615adc618afb6370497462dd1ecca29c352bd9",
-        "scores": {},
-        "score": null,
+        "contentHash": "76a121bcb56c4eeb7668d4576cf54da7662459745b7d87c932af9d6980d584ca",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "활동 전 약 1/2리터(2컵)·20분마다 한 컵, 갈증 기다리지 않기, 가장 힘든 활동은 가장 시원한 시간대, 통풍되는 곳 휴식, 챙이 큰 모자, 열탈진 주요 증상, 열사병 증상(의식저하·땀이 안 남)·심뇌혈관 질환 증상 시 119, 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 먹이지 않기, 열사병 의심 시 물을 먹이지 말고 119(자주하는 질문), 2026-08-03 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "2026-07-28 보도자료: 갈증 없어도 규칙적으로 물, 신장질환자 의사 상담, 헐렁하고 밝은 옷, 양산·모자, 가장 더운 시간대 운동 자제, 갑자기 더워지면 강도 조절"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "이른·늦은 시간 일정, 헐렁하고 밝은 옷, 자외선 차단제, 천천히 시작, 목마를 때까지 기다리지 않기, 동료 살피기, 기절할 것 같거나 힘이 빠지면 중단, 경련은 초기 신호일 수 있음, 증상 시 즉시 진료, 2024-06-25 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "복식 테니스 중간 강도·단식 고강도, 말하기 테스트, 2025-12-04 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "열경련 처치(물·간식·탄수화물-전해질 음료 15~20분마다, 소금 알약 피하기), 의료 도움 기준 3개(심장 문제, 저나트륨 식이, 1시간 내 미소실), 노동자 대상, 2026-03-03 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "열탈진 증상·네 단계 처치(냉찜질 포함)·30분 기준·NHS 111 기준·999 열사병 신호 8개(원문 'confusion and lack of coordination' 포함)·대기 중 처치·직접 운전 금지·위험군·예방, 2026-05-28 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T20:57:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json",
+        "contentHash": "76a121bcb56c4eeb7668d4576cf54da7662459745b7d87c932af9d6980d584ca"
       },
       "checks": [],
       "deployment": {
@@ -34444,7 +34884,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -34458,9 +34898,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 52 hydration author (executor); Risky batch 52 fix author (executor)",
+      "readerQuestion": "여름 수분 보충은 초보와 중급이 어떻게 다르게 접근해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "8eebda3df4618b5ca83748fa257e40a23a57739b5ab35ae6d176c47ae02cfafa",
@@ -34470,18 +34910,72 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2e497d7f008c85a60253a577e8d9982595bbb2bcd56b6739dde1b099c506ea0c",
-        "scores": {},
-        "score": null,
+        "contentHash": "15d0d19c27d7398deba1a77af8f67a31d693e90801c3805c46c64bd97c30fbe3",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "복식 테니스 중간 강도·단식 고강도, 말하기 테스트, 2025-12-04 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "활동 전 약 1/2리터(2컵)·20분마다 한 컵, 갈증 기다리지 않기, 가장 힘든 활동은 가장 시원한 시간대, 통풍되는 곳 휴식, 챙이 큰 모자, 열탈진 주요 증상, 열사병 증상(의식저하·땀이 안 남)·심뇌혈관 질환 증상 시 119, 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 먹이지 않기, 열사병 의심 시 물을 먹이지 말고 119(자주하는 질문), 2026-08-03 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "2026-07-28 보도자료: 갈증 없어도 규칙적으로 물, 신장질환자 의사 상담, 헐렁하고 밝은 옷, 양산·모자, 가장 더운 시간대 운동 자제, 갑자기 더워지면 강도 조절"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "이른·늦은 시간 일정, 헐렁하고 밝은 옷, 자외선 차단제, 천천히 시작, 목마를 때까지 기다리지 않기, 동료 살피기, 기절할 것 같거나 힘이 빠지면 중단, 경련은 초기 신호일 수 있음, 증상 시 즉시 진료, 2024-06-25 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "열탈진 증상·네 단계 처치(냉찜질 포함)·30분 기준·NHS 111 기준·999 열사병 신호 8개(원문 'confusion and lack of coordination' 포함)·대기 중 처치·직접 운전 금지·위험군·예방, 2026-05-28 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T20:57:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json",
+        "contentHash": "15d0d19c27d7398deba1a77af8f67a31d693e90801c3805c46c64bd97c30fbe3"
       },
       "checks": [],
       "deployment": {
@@ -34495,7 +34989,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -34509,9 +35003,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 52 hydration author (executor); Risky batch 52 fix author (executor)",
+      "readerQuestion": "더운 날 경기 중과 경기 후에 수분과 몸 상태를 무엇을 어떻게 기록해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d29dc14df0f5d34a7670ab7468f53c75741063e587f36527bf3604eae77f7bf5",
@@ -34521,18 +35015,90 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7cfde4c2dee862f9889cf5a011d0c10ecfdbaaad5330a3361f98654988523a9b",
-        "scores": {},
-        "score": null,
+        "contentHash": "32a49f89e4986003a3fbafa5156f8851bd379e0bef46d427380c7b50b9dae547",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "Rule 29: 25초, 90초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없음, 120초, ITF 승인 연장, 장비(라켓 제외) 추가 시간, 컨디션 회복 시간 없음, 3분 메디컬 타임아웃, 사전 공지 시 화장실·복장 휴식, 사전 공지 시 최대 10분 휴식(5세트 3세트 뒤·3세트 2세트 뒤)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "탈수 증상, 소변 옅은 색, 카페인·술 피하기, 물·희석 무가당 음료(예방 섹션), 긴급 GP/111 기준, 999 기준과 '탈수 신호가 있으면서' 조건, 직접 운전 금지, 2026-05-01 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "열탈진 증상·네 단계 처치(냉찜질 포함)·30분 기준·NHS 111 기준·999 열사병 신호 8개(원문 'confusion and lack of coordination' 포함)·대기 중 처치·직접 운전 금지·위험군·예방, 2026-05-28 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "열경련 처치(물·간식·탄수화물-전해질 음료 15~20분마다, 소금 알약 피하기), 의료 도움 기준 3개(심장 문제, 저나트륨 식이, 1시간 내 미소실), 노동자 대상, 2026-03-03 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "이른·늦은 시간 일정, 헐렁하고 밝은 옷, 자외선 차단제, 천천히 시작, 목마를 때까지 기다리지 않기, 동료 살피기, 기절할 것 같거나 힘이 빠지면 중단, 경련은 초기 신호일 수 있음, 증상 시 즉시 진료, 2024-06-25 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "2026-07-28 보도자료: 갈증 없어도 규칙적으로 물, 신장질환자 의사 상담, 헐렁하고 밝은 옷, 양산·모자, 가장 더운 시간대 운동 자제, 갑자기 더워지면 강도 조절"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "활동 전 약 1/2리터(2컵)·20분마다 한 컵, 갈증 기다리지 않기, 가장 힘든 활동은 가장 시원한 시간대, 통풍되는 곳 휴식, 챙이 큰 모자, 열탈진 주요 증상, 열사병 증상(의식저하·땀이 안 남)·심뇌혈관 질환 증상 시 119, 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 먹이지 않기, 열사병 의심 시 물을 먹이지 말고 119(자주하는 질문), 2026-08-03 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T20:57:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json",
+        "contentHash": "32a49f89e4986003a3fbafa5156f8851bd379e0bef46d427380c7b50b9dae547"
       },
       "checks": [],
       "deployment": {
@@ -34546,7 +35112,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -34560,9 +35126,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 52 hydration author (executor); Risky batch 52 fix author (executor)",
+      "readerQuestion": "여름 테니스에서 수분 보충과 더위 대응 때 흔히 하는 실수는 무엇이고 대신 무엇을 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "b84385c15e4c5f91786663510bb8fdc764b677209dc9701efe189ce42b80104d",
@@ -34572,18 +35138,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a6a2bfb95b21328e720e004aca5a61ed7e70dc8676a973c6be9bf6ef90c2d301",
-        "scores": {},
-        "score": null,
+        "contentHash": "e5b98ff84956e2c390b882894b720cc7b13eaa2aa10df0cb0a399fedf776287d",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "2026-07-28 보도자료: 갈증 없어도 규칙적으로 물, 신장질환자 의사 상담, 헐렁하고 밝은 옷, 양산·모자, 가장 더운 시간대 운동 자제, 갑자기 더워지면 강도 조절"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "활동 전 약 1/2리터(2컵)·20분마다 한 컵, 갈증 기다리지 않기, 가장 힘든 활동은 가장 시원한 시간대, 통풍되는 곳 휴식, 챙이 큰 모자, 열탈진 주요 증상, 열사병 증상(의식저하·땀이 안 남)·심뇌혈관 질환 증상 시 119, 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 먹이지 않기, 열사병 의심 시 물을 먹이지 말고 119(자주하는 질문), 2026-08-03 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "이른·늦은 시간 일정, 헐렁하고 밝은 옷, 자외선 차단제, 천천히 시작, 목마를 때까지 기다리지 않기, 동료 살피기, 기절할 것 같거나 힘이 빠지면 중단, 경련은 초기 신호일 수 있음, 증상 시 즉시 진료, 2024-06-25 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "열경련 처치(물·간식·탄수화물-전해질 음료 15~20분마다, 소금 알약 피하기), 의료 도움 기준 3개(심장 문제, 저나트륨 식이, 1시간 내 미소실), 노동자 대상, 2026-03-03 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "열탈진 증상·네 단계 처치(냉찜질 포함)·30분 기준·NHS 111 기준·999 열사병 신호 8개(원문 'confusion and lack of coordination' 포함)·대기 중 처치·직접 운전 금지·위험군·예방, 2026-05-28 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "탈수 증상, 소변 옅은 색, 카페인·술 피하기, 물·희석 무가당 음료(예방 섹션), 긴급 GP/111 기준, 999 기준과 '탈수 신호가 있으면서' 조건, 직접 운전 금지, 2026-05-01 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T20:57:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json",
+        "contentHash": "e5b98ff84956e2c390b882894b720cc7b13eaa2aa10df0cb0a399fedf776287d"
       },
       "checks": [],
       "deployment": {
@@ -34597,7 +35226,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
