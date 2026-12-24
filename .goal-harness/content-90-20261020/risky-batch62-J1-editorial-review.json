@@ -1,0 +1,90 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T06:12:03+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/junior-parent-tennis-guide, /blog/junior-racket-length-weight-monthly-check, /blog/aw-132-junior, /blog/aw-218-junior-beginner, /blog/tennis-junior-training-roadmap (branch content/risky-batch-62 working tree; proposal-J)",
+  "sourceAccess": "WebFetch로 직접 다시 연 자료: ITF 2026 Rules of Tennis PDF(부록 II·VIII, 부록 VIII 제목과 대회 적용 문구), ITF Tennis Play and Stay, NHS 5~18세 신체활동 지침, AAP HealthyChildren Preventing Overuse Injuries(4단계·주 5~6일·2~3개월·1팀·10~20%·PPE 전체 문장), AAP HealthyChildren After a Sports Injury(응급실 7개 신호·도입 문장·갱신일), AAP 2024-01-22 보도자료, AAOS OrthoInfo A Guide to Safety for Young Athletes, USTA Safe Play Policy Highlights(전자 연락·탈의실·차량·일대일·마사지·신고 문장 전체), 보건복지부 아동학대 예방 페이지. 일부 WebFetch 응답은 2026-12-23~24 UTC 저장본에서 제공됨. 열지 못한 자료 없음.",
+  "items": [
+    {
+      "route": "/blog/junior-racket-length-weight-monthly-check",
+      "contentHash": "34079f41abeec0134f62babe4d4d3bb9ebbe5ab50fd165efca2f15610e1a2ee8",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 2026 규칙 부록 VIII의 공 단계별 나이·라켓 길이(빨간 23인치까지, 주황 23~25인치, 초록 9~10세 상급 선수 25~26인치·정규 코트)와 부록 II 상한(73.7cm/29.0인치, 31.7cm/12.5인치)이 원문과 정확히 일치합니다.",
+        "부록 VIII이 '10세 이하 대회' 규정이라는 점과 주니어 라켓 무게 기준이 규칙에 없다는 점을 정확히 밝히고, 소매점 나이·키 표를 걷어냈습니다.",
+        "진찰 기준은 AAOS 원문 구조('계속되거나' 또는 '운동 능력에 영향') 그대로 하나라도 해당하면으로 썼고, AAP 과사용 4단계도 원문 순서·내용과 일치합니다.",
+        "통증이 있으면 장비 교체보다 진료가 먼저라는 순서를 기록표·판단 순서·FAQ에 일관되게 넣었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "한 달에 한 번 적는 기록표",
+          "reason": "'라켓 길이·무게 표기'를 적으라고 하면서 표기가 없거나 지워진 라켓의 길이를 재는 방법(ITF 규칙의 '전체 길이' 기준)을 알려 주지 않아, 중고·물려받은 라켓을 가진 부모가 바로 쓰기 어렵습니다.",
+          "fix": "부록 II의 '전체 길이(overall length)' 개념으로 그립 끝에서 헤드 끝까지 재면 된다는 설명을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "무게와 균형은 제조사 표기로 기록",
+          "reason": "제조사 무게 표기가 스트링 포함 여부에 따라 다를 수 있다는 점 등 표기를 비교할 때의 주의점이 없어 '길이와 무게를 함께 비교'하라는 권고의 깊이가 얕습니다.",
+          "fix": "제조사 페이지에서 무게 표기 조건(스트링 유무 등)을 함께 적도록 한 줄 추가하세요(특정 수치 처방은 하지 말 것)."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T06:12:03+09:00",
+          "claims": [
+            "부록 VIII 제목 '10 and under tennis competition'",
+            "빨간 공 8세까지·23인치(58.4cm)까지",
+            "주황 공 8~10세·23~25인치(58.4~63.5cm)",
+            "초록 공 9~10세 상급 선수·25~26인치(63.5~66.0cm)·정규 코트",
+            "부록 II 전체 길이 73.7cm(29.0인치)·너비 31.7cm(12.5인치) 상한",
+            "주니어 라켓 무게 기준 없음"
+          ]
+        },
+        {
+          "id": "ortho",
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "official": true,
+          "checkedAt": "2026-12-25T06:12:03+09:00",
+          "claims": [
+            "통증을 참고 계속하게 하지 않기",
+            "증상이 계속되거나 운동 능력에 영향을 주면 진찰"
+          ]
+        },
+        {
+          "id": "overuse",
+          "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/pages/Preventing-Overuse-Injuries.aspx",
+          "official": true,
+          "checkedAt": "2026-12-25T06:12:03+09:00",
+          "claims": [
+            "과사용 부상 4단계 원문",
+            "2024-01-22 갱신"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "렌더링: blog-posts.js 시드 인덱스 53 → 실제 게시 2026-05-14T10:00+09:00(시드의 date 2026-05-15·scheduledAt은 무시됨). part26 새 항목이 part8-bulk-03 본문을 덮음. LOW_QUALITY 목록에 없음.",
+        "내부 링크 aw2-221(2026-04-13)·aw2-222(2026-04-14) 존재·선행 게시 확인.",
+        "'주황 공 수업 아이에게 초록 공 길이 라켓은 짝과 맞지 않는다'는 편집부 해석으로 표시되어 있어 사실 감점하지 않음."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T06:12:03+09:00",
+  "postReviewEdits": []
+}

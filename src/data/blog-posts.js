@@ -433,13 +433,13 @@ const scheduledPostSeeds = [
   },
   {
     id: "junior-parent-tennis-guide",
-    title: "주니어 테니스 부모 가이드 — 레슨보다 중요한 기준",
-    excerpt:
-      "주니어 테니스는 빨리 이기는 것보다 오래 즐기고 다치지 않는 구조가 먼저입니다. 부모가 봐야 할 기준을 정리했습니다.",
+    title: "주니어 테니스 부모 가이드: 레슨을 고르기 전에 확인할 안전·소통 기준",
+    excerpt: "개인 레슨 장소, 코치와 아이의 연락 방식, 아플 때 멈추는 약속을 먼저 물어보세요. USTA Safe Play 항목을 옮긴 상담 질문표, NHS·AAP 활동 기준, 보건복지부의 아동학대 신고 안내(112)를 정리했습니다.",
     category: "입문 가이드",
-    tags: ["주니어 테니스", "부모 가이드", "레슨", "성장"],
+    tags: ["주니어 테니스", "부모 가이드", "아동 보호", "레슨 고르기"],
     date: "2026-05-11",
     scheduledAt: "2026-05-11T07:00:00+09:00",
+    updatedAt: "2026-12-25T08:00:00+09:00",
   },
   {
     id: "senior-tennis-injury-safe-guide",
@@ -583,13 +583,13 @@ const scheduledPostSeeds = [
   },
   {
     id: "junior-racket-length-weight-monthly-check",
-    title: "주니어 라켓 길이와 무게 한 달 점검 노트",
-    excerpt:
-      "주니어 라켓은 나이표만으로 고르기 어렵습니다. 키, 스윙, 회복, 통증 신호를 한 달 단위로 점검하세요.",
+    title: "주니어 라켓 한 달 점검 기록표: ITF 규칙의 공 단계별 길이로 보는 교체 판단",
+    excerpt: "ITF 규칙 부록 VIII의 공 단계별 라켓 길이를 기준선으로, 한 달에 한 번 공 단계·제조사 표기 무게·준비 자세·아이의 말·통증을 적는 기록표와 바꿀지 판단하는 순서를 정리했습니다.",
     category: "장비 가이드",
-    tags: ["주니어 라켓", "라켓 길이", "라켓 무게", "주니어 테니스"],
+    tags: ["주니어 라켓", "라켓 길이", "ITF 규칙", "월간 점검"],
     date: "2026-05-15",
     scheduledAt: "2026-05-15T02:10:00+09:00",
+    updatedAt: "2026-12-25T08:00:00+09:00",
   },
   {
     id: "tennis-elbow-string-choice-traps",
@@ -4583,9 +4583,9 @@ export const allBlogPosts = [
   {
     id: "tennis-racket-100k-beginner",
     slug: "tennis-racket-100k-beginner",
-    tags: ["테니스 라켓", "입문자", "2026"],
-    title: "10만원대 입문자 테니스 라켓 추천 2026",
-    excerpt: "무게·헤드사이즈 기준과 2026 주요 모델 비교.",
+    tags: ["테니스 라켓", "입문자", "라켓 사양"],
+    title: "10만원대 입문 라켓, 모델명보다 먼저 볼 사양 비교법",
+    excerpt: "특정 모델이나 가격을 추천하지 않고, ITF 규격과 USTA·Tennis Australia 자료로 길이·헤드·무게·그립을 비교하는 순서와 후보 기록표를 정리했습니다.",
     badge: "신규",
     category: "장비",
     date: "2026-04-24",
@@ -5297,9 +5297,8 @@ export const allBlogPosts = [
   {
     id: "tennis-junior-training-roadmap",
     slug: "tennis-junior-training-roadmap",
-    title: "주니어 테니스 성장 로드맵",
-    excerpt:
-      "주니어 선수가 단계별로 무엇을 우선 학습해야 하는지 로드맵 형태로 정리했습니다.",
+    title: "주니어 테니스 성장 로드맵: 공 단계별로 보는 순서와 멈춤 신호",
+    excerpt: "ITF 규칙 부록 VIII의 빨간·주황·초록 공 단계와 코트·라켓 길이, NHS·AAP 활동 기준, AAOS 과사용 신호, AAP 응급실 신호로 주니어 테니스의 단계별 순서와 멈출 때를 정리했습니다. 단계별 기간이나 결과는 약속하지 않습니다.",
     badge: "신규",
     category: "테니스 훈련",
     date: "2026-03-07",
@@ -5308,6 +5307,7 @@ export const allBlogPosts = [
       "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     categoryColor:
       "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    tags: ["주니어 테니스", "공 단계", "ITF 규칙", "과사용 신호"],
   },
   {
     id: "tennis-adult-beginner-first-90-days",
@@ -5479,9 +5479,8 @@ export const allBlogPosts = [
     id: "tennis-starting-complete-guide",
     slug: "tennis-starting-complete-guide",
     tags: ["입문", "테린이", "가이드"],
-    title: "테니스 시작하기 완벽 가이드 2026 — 비용, 준비물, 레슨, 용어 총정리",
-    excerpt:
-      "테린이 탈출을 위한 A to Z. 라켓 구매 비용부터 레슨비, 필수 용어, 코트 매너, 그리고 1년 성장 로드맵까지.",
+    title: "테니스 시작하기 가이드 — 준비물, 라켓 사양, 레슨 고르기, 기본 용어",
+    excerpt: "준비물, 라켓 사양 보는 법, 레슨장 확인 질문, ITF 규칙에 나오는 기본 용어와 코트 매너, 첫 게임까지의 단계별 체크를 정리했습니다.",
     badge: "필독",
     category: "테니스 초보자",
     date: "2026-02-20",
@@ -5494,10 +5493,9 @@ export const allBlogPosts = [
   {
     id: "tennis-lesson-cost-guide",
     slug: "tennis-lesson-cost-guide",
-    tags: ["레슨비", "테니스 비용", "입문"],
-    title: "2026년 테니스 레슨 비용 완전 정복 — 실내 vs 실외 가격 비교",
-    excerpt:
-      "테니스 레슨 비용이 궁금하신가요? 서울, 경기 및 전국 평균 실내/실외 테니스장 레슨비를 1:1, 그룹 레슨별로 상세하게 비교해드립니다.",
+    tags: ["레슨비", "테니스 비용", "입문", "등록 전 확인"],
+    title: "테니스 레슨 비용 확인법 — 개인·그룹·실내·실외 등록 전 질문표",
+    excerpt: "레슨비는 금액보다 비교 단위가 먼저입니다. 1회 실제 레슨 시간, 코트비 포함 여부, 보강·환불 조건을 같은 질문으로 비교하는 방법과 첫 달 예산 기록표를 정리했습니다.",
     badge: "인기 글",
     category: "테니스 초보자",
     date: "2026-02-10",

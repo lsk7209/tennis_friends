@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:49:37.915Z",
+  "updatedAt": "2026-12-24T21:27:45.318Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -16182,12 +16182,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part11-article-writer-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 62 junior author (executor); Risky batch 62 fix author (executor)",
+      "readerQuestion": "주니어 테니스에서 아이가 아프거나, 코치 연락이 걱정되거나, 대회 제안을 받았을 때 부모는 무엇부터 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "99c3b0aba7a438678884a75176a38efccc989f2bc30590804406274d1b976425",
@@ -16197,18 +16197,100 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "539d5d3d543bd653762ffee1b5210c88e43d77b6ecd0b832469068178c87dc12",
-        "scores": {},
-        "score": null,
+        "contentHash": "186e5e4b786d34d7a8d3741bc2a8c5ff26db9f28f652b6600e45b20961f3ee76",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "work through the pain 금지",
+            "persists or affects athletic performance → 진찰",
+            "흥미 저하는 과사용 신호",
+            "뇌진탕 증상 6개, 의식 소실 없는 뇌진탕",
+            "significant impact to the head and neck → orthopaedic specialist 평가",
+            "cleared by a health professional 전 복귀 금지",
+            "회복 중 두 번째 충격 → serious neurological consequences"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "Go to the nearest emergency room 도입문",
+            "응급실 신호 7개 전체",
+            "regular doctor 알리기",
+            "2024-01-17 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/safe-play/safe-play-policy-highlights-for-parents-and-players.html",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "H1 'USTA Safe Play Proactive Policy Highlights for Participants'",
+            "전자 연락 참조 대상(보호자·부모, 다른 성인 가족, 프로그램·행사·대회의 다른 성인)·professional",
+            "observable and interruptible, 응급 예외",
+            "같은 팀 선수 제외, 친족 아닌 어른 탈의 공간 단독 동석 금지",
+            "현지 당국·U.S. Center for SafeSport 즉시 신고"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://mohw.go.kr/menu.es?mid=a10711050100",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "신고전화 112",
+            "누구든지 알게 된 경우나 의심이 있는 경우 시도·시군구·수사기관 신고"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "과훈련 설명",
+            "modify the causative factors, mental health professional",
+            "participation and effort"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/pages/Preventing-Overuse-Injuries.aspx",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "5-6일 초과 요구 금지",
+            "2~3개월 휴식",
+            "1 team during a season",
+            "10~20% 권고"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T06:27:11+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json",
+        "contentHash": "186e5e4b786d34d7a8d3741bc2a8c5ff26db9f28f652b6600e45b20961f3ee76"
       },
       "checks": [],
       "deployment": {
@@ -16222,7 +16304,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -20752,12 +20834,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part11-article-writer-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 62 junior author (executor); Risky batch 62 fix author (executor)",
+      "readerQuestion": "아이가 처음 배우는 단계에서 대회를 시작하는 단계로 넘어갈 때 부모 체크리스트는 무엇이 달라지나요?",
       "differentiation": null,
       "before": {
         "contentHash": "4afb44d03d75436b0b19f6e9638b84f39fde92161b30441f9b02d81d837d469f",
@@ -20767,18 +20849,96 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d3ae09e10991607998558fb25ba75458d7a9e8d8f52d1e7761c88e95d702f01b",
-        "scores": {},
-        "score": null,
+        "contentHash": "b16d8683d002b772c3af405eedbaa8ac56ae00a14fcf1b2644ceca666cb437b8",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/pages/Preventing-Overuse-Injuries.aspx",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "PPE 'at least 6 weeks before the season or class session begins'",
+            "1 team during a season",
+            "5-6 days a week 초과 요구 금지",
+            "2 to 3 months off",
+            "학생 선수 10~20% 권고(One recommendation)",
+            "2024-01-22 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "부록 VIII 초록 공 9~10세 advanced players·full size court",
+            "부록 VIII 10세 이하 대회 공 종류 제한"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "serve, rally and score from their first lesson",
+            "코치의 느린 공 사용이 핵심",
+            "빨간 75%·주황 50%·초록 25% (estimated)",
+            "10세 이하 smaller courts, Red·Orange·Green"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "work through the pain 금지",
+            "한 종목 1년 내내 금지",
+            "과사용 신호 4개",
+            "persists or affects athletic performance → 진찰"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "2024-01-22",
+            "persistent fatigue, impaired sleep, alterations in mood",
+            "modify the causative factors, mental health professional",
+            "participation and effort / pressure to measure success only by performance"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "링크된 aw2-222가 옮긴 응급실 신호 7개 대조용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T06:27:11+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json",
+        "contentHash": "b16d8683d002b772c3af405eedbaa8ac56ae00a14fcf1b2644ceca666cb437b8"
       },
       "checks": [],
       "deployment": {
@@ -20792,7 +20952,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -50624,12 +50784,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part5-scheduled.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 62 junior author (executor); Risky batch 62 fix author (executor)",
+      "readerQuestion": "아이를 테니스 레슨에 보내기 전에 부모는 코치와 클럽에서 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "13f9ba7affa8bfc13da569a0ef5d51b8591188c39ab317c3fa46af9088f09c92",
@@ -50639,18 +50799,96 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "22df8e6ae5d628af29c3680ef4678bef2290a9cbb7beac031bf417164abd2e25",
-        "scores": {},
-        "score": null,
+        "contentHash": "acb6a695ab19046e89097c0b8d792192c958b9a2bcddfe691b82dd5ded2ff00c",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/safe-play/safe-play-policy-highlights-for-parents-and-players.html",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "H1 제목",
+            "observable and interruptible",
+            "전자 연락 참조 대상·professional",
+            "차량: 부모·보호자 제외, 응급 외 단둘이 금지",
+            "같은 팀 선수 제외 탈의 공간 단독 동석 금지, 녹화 금지",
+            "마사지: 코치 아닌 면허·자격자, 두 번째 Safe Play 승인 성인 같은 방"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-children-and-young-people/",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "average of at least 60 minutes ... a day across the week",
+            "2 types of physical activity each week(유산소, 근육·뼈 강화)",
+            "앉거나 누워 있는 시간 줄이기",
+            "2024-10-23 검토, 2027-10-23 다음 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/pages/Preventing-Overuse-Injuries.aspx",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "5-6일 초과 요구 금지",
+            "2~3개월 휴식",
+            "2024-01-22 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "participation and effort",
+            "pressure to measure success only by performance"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://mohw.go.kr/menu.es?mid=a10711050100",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "112",
+            "시도·시군구·수사기관 신고(특례법 제10조)",
+            "신고의무자 직군",
+            "아동복지법 제3조 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "work through the pain 금지",
+            "persists or affects athletic performance → 진찰"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T06:27:11+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json",
+        "contentHash": "acb6a695ab19046e89097c0b8d792192c958b9a2bcddfe691b82dd5ded2ff00c"
       },
       "checks": [],
       "deployment": {
@@ -50664,7 +50902,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -50674,12 +50912,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part8-bulk-03.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 62 junior author (executor)",
+      "readerQuestion": "아이 라켓이 지금도 맞는지 한 달에 한 번 무엇을 보고 기록하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "00853976a98fbb1d224c237a3e923e01d4842d634fbcb25423e63cd51801f48e",
@@ -50689,18 +50927,61 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "1b6467b50e300ef2ff1406c2ee9cce872c1bd95fcadd3be8a2da34e64be014de",
-        "scores": {},
-        "score": null,
+        "contentHash": "34079f41abeec0134f62babe4d4d3bb9ebbe5ab50fd165efca2f15610e1a2ee8",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T06:12:03+09:00",
+          "claims": [
+            "부록 VIII 제목 '10 and under tennis competition'",
+            "빨간 공 8세까지·23인치(58.4cm)까지",
+            "주황 공 8~10세·23~25인치(58.4~63.5cm)",
+            "초록 공 9~10세 상급 선수·25~26인치(63.5~66.0cm)·정규 코트",
+            "부록 II 전체 길이 73.7cm(29.0인치)·너비 31.7cm(12.5인치) 상한",
+            "주니어 라켓 무게 기준 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-J1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-25T06:12:03+09:00",
+          "claims": [
+            "통증을 참고 계속하게 하지 않기",
+            "증상이 계속되거나 운동 능력에 영향을 주면 진찰"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-J1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/pages/Preventing-Overuse-Injuries.aspx",
+          "checkedAt": "2026-12-25T06:12:03+09:00",
+          "claims": [
+            "과사용 부상 4단계 원문",
+            "2024-01-22 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-J1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T06:12:03+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-J1-editorial-review.json",
+        "contentHash": "34079f41abeec0134f62babe4d4d3bb9ebbe5ab50fd165efca2f15610e1a2ee8"
       },
       "checks": [],
       "deployment": {
@@ -50714,7 +50995,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -66873,9 +67154,9 @@
         "src/data/blog-content/part3.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 62 junior author (executor); Risky batch 62 fix author (executor)",
+      "readerQuestion": "주니어 테니스는 어떤 순서로 단계를 밟고, 단계마다 부모는 무엇을 봐야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3b9ad1e6b0a89a2a29d30c27cac726562a70f508d3a87412dc9c09ffd8a6f1ac",
@@ -66885,18 +67166,94 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3ee6ec081dd3854ee44ab0a159e898fc6f2d46830cee1107b36d14b98c5f4556",
-        "scores": {},
-        "score": null,
+        "contentHash": "c4722be562c6e09535c0d9dd93b4b07fb5d47204431de2913eeeb5099cc6856d",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "제1조 23.77m·8.23m(단식)",
+            "부록 VIII 빨간 8세까지·23인치, 주황 8~10세·23~25인치, 초록 9~10세 상급·25~26인치·정규 코트",
+            "빨간 코트 10.97~12.80m × 4.27~6.10m, 주황 17.68~18.29m × 6.10~8.23m",
+            "부록 II 전체 길이 29.0인치(73.7cm) 이하"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "첫 수업부터 serve, rally, score",
+            "느린 공 핵심",
+            "75%·50%·25% 추정치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-children-and-young-people/",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "한 주 평균 하루 60분",
+            "두 종류 활동",
+            "2024-10-23 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/pages/Preventing-Overuse-Injuries.aspx",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "5-6일 초과 요구 금지",
+            "2~3개월 휴식",
+            "2024-01-22 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "응급실 신호 7개 전체·도입문",
+            "2024-01-17 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-25T06:27:11+09:00",
+          "claims": [
+            "work through the pain 금지",
+            "과사용 신호 4개",
+            "persists or affects athletic performance → 진찰",
+            "한 종목 1년 내내 금지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T06:27:11+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-FIX-editorial-review.json",
+        "contentHash": "c4722be562c6e09535c0d9dd93b4b07fb5d47204431de2913eeeb5099cc6856d"
       },
       "checks": [],
       "deployment": {
@@ -66910,7 +67267,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -68573,9 +68930,9 @@
         "src/data/blog-content/part1.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 62 money author (executor)",
+      "readerQuestion": "테니스 레슨을 등록하기 전에 레슨비를 어떻게 비교하고 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "49e8e952bbb3944513e6667fec668166b7f7c69b793969175305f12ea80e94c5",
@@ -68585,18 +68942,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c428f6925a3d24ba498c8e484e50eb7089819e2b5bffb277757037de79ce93d1",
-        "scores": {},
-        "score": null,
+        "contentHash": "b48eed5b32680d7db0be8aecb0532871c6a89fd26786b18fc3884219457e4429",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251210151352980059",
+          "checkedAt": "2026-12-25T06:10:41+09:00",
+          "claims": [
+            "이용요금 '유료' 표시",
+            "시설이용료 납부는 각 관리기관 규정에 준함",
+            "이용기간 2026.05.15~2026.12.31",
+            "금액·환불·양도·강습 규정은 페이지에 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T06:10:41+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json",
+        "contentHash": "b48eed5b32680d7db0be8aecb0532871c6a89fd26786b18fc3884219457e4429"
       },
       "checks": [],
       "deployment": {
@@ -68610,7 +68988,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -73006,9 +73384,9 @@
         "src/data/blog-content/part4-new30.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 62 money author (executor)",
+      "readerQuestion": "10만 원대 예산으로 첫 테니스 라켓을 고를 때 무엇을 기준으로 비교해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "9cf1d36a2b4dec6954771e7646c5b4b4933e347257d9b4d8cee1b1a94bd73ca9",
@@ -73018,18 +73396,60 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "168c478109cecec35e2d3d56a7e2e9c1926dd4d9ff9abc1a5958d70b8371003a",
-        "scores": {},
-        "score": null,
+        "contentHash": "4cd53d59523354f40ac02501047404c578f6c3f6b63e6f218fdfa042b39f7bb2",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T06:10:41+09:00",
+          "claims": [
+            "부록 II 라켓 길이·폭·타구면 최대치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "checkedAt": "2026-12-25T06:10:41+09:00",
+          "claims": [
+            "헤드 크기 성격과 100~115 sq in",
+            "무게 성격과 9.5~11oz, 강한 선수는 무거운 쪽",
+            "길이 성격(통설)과 27인치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet",
+          "checkedAt": "2026-12-25T06:10:41+09:00",
+          "claims": [
+            "입문자 큰 헤드·넓은 스위트 스폿",
+            "그립 사이즈=손잡이 두께, 빈 스윙으로 손가락·손바닥 닿지 않는지",
+            "입문자는 기본 스트링으로 시작",
+            "저렴한 라켓으로 시작해 업그레이드",
+            "무게 범위 150~200g대(본문 미사용)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T06:10:41+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json",
+        "contentHash": "4cd53d59523354f40ac02501047404c578f6c3f6b63e6f218fdfa042b39f7bb2"
       },
       "checks": [],
       "deployment": {
@@ -73043,7 +73463,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -78267,9 +78687,9 @@
         "src/data/blog-content/part1.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 62 money author (executor)",
+      "readerQuestion": "테니스를 처음 시작할 때 무엇을 준비하고 어디서부터 배워야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "88e1e089d67ba70dad6bb1f240abb80cbb80ac16cb4160c8ec00a65b49679065",
@@ -78279,18 +78699,78 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "289494cce53dd1c1bb1c8641a1944a088e0322deabbddae53571948e0c6c46c9",
-        "scores": {},
-        "score": null,
+        "contentHash": "36ee6c5b58b0915754853e411b855bad37cf3cb278420a513e67322dbf58750c",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T06:10:41+09:00",
+          "claims": [
+            "부록 II 라켓 길이·폭·타구면 규격",
+            "규칙 5a 듀스·연속 2포인트",
+            "규칙 18 풋 폴트",
+            "규칙 19 폴트 열거",
+            "규칙 22a 서비스 렛, 서비스 다시 함",
+            "규칙 23 두 번째 서비스 서비스 렛 예외",
+            "규칙 24a 연속 두 번 폴트 실점",
+            "부록 VI No-Ad 대안 점수 방식 존재"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/midwest/chicago/how-to-start-playing-tennis--or-pick-the-racquet-up-again-.html",
+          "checkedAt": "2026-12-25T06:10:41+09:00",
+          "claims": [
+            "라켓과 공이 기본",
+            "지지력 있고 검은 밑창이 아닌 운동화",
+            "친구의 쓰지 않는 라켓, 센터·매장 소액 데모",
+            "2020-06-25, aSweatLife 제휴 기사"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play-compete/getting-started/adult-tennis/",
+          "checkedAt": "2026-12-25T06:10:41+09:00",
+          "claims": [
+            "라켓·공·함께 칠 사람",
+            "느린 compression ball이 시작을 쉽게 함",
+            "동기·실력과 관계없이 누구나"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "checkedAt": "2026-12-25T06:10:41+09:00",
+          "claims": [
+            "입문자 헤드 100~115 sq in",
+            "무게 9.5~11oz, 힘이 있으면 무거운 쪽",
+            "표준 27인치",
+            "2017-06-05, TENNIS Magazine 제공"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T06:10:41+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json",
+        "contentHash": "36ee6c5b58b0915754853e411b855bad37cf3cb278420a513e67322dbf58750c"
       },
       "checks": [],
       "deployment": {
@@ -78304,7 +78784,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85053,12 +85533,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part14-title100.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 62 money author (executor)",
+      "readerQuestion": "중고 라켓을 판매 사진으로 고를 때 사진만으로 확인하기 어려운 것은 무엇이고, 무엇을 요청해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c1ed7aa8fd655d8afa5facacba212246de5fe31bc3bed8e462d8e1b9c3bcb70c",
@@ -85068,18 +85548,57 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "9e0e2af8a4272b18af321a965bdbd5257cccac7e43f7e0458eb76f5f7de68775",
-        "scores": {},
-        "score": null,
+        "contentHash": "107587d9d2a12e687acaa513e1264e9379cbf782e9f2091fca933a9670a6feda",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/2850/2-1-1-2/parsed/content.view.html",
+          "checkedAt": "2026-12-25T06:10:41+09:00",
+          "claims": [
+            "중고거래 구매 피해 예방수칙 8가지",
+            "출처: 방송통신위원회 2023년 온라인피해상담사례집"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/2850/1-1-1-1/parsed/content.view.html",
+          "checkedAt": "2026-12-25T06:10:41+09:00",
+          "claims": [
+            "중고거래 정의(비사업자 개인 간 유상 거래, 플랫폼 요건)",
+            "개인 간 거래 분쟁해결기준 마련(2025-09-30 보도자료)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/2173/rackets-and-strings-racket-anatomy.pdf",
+          "checkedAt": "2026-12-25T06:10:41+09:00",
+          "claims": [
+            "그로밋: 줄 보호용 프레임 구멍 슬리브",
+            "범퍼가드: 프레임과 줄 보호 재료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T06:10:41+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json",
+        "contentHash": "107587d9d2a12e687acaa513e1264e9379cbf782e9f2091fca933a9670a6feda"
       },
       "checks": [],
       "deployment": {
@@ -85093,7 +85612,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -89621,9 +90140,9 @@
         "src/data/blog-content/part30-reviewed-september-2026.ts",
         "src/data/blog-posts-reviewed-september-2026.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 62 money author (executor)",
+      "readerQuestion": "중고 라켓을 받을 때 그로밋·범퍼 마모와 프레임 손상 의심을 어떻게 구분해 기록하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "dd803a7276a65c11fd8d09e45e2b93b746fd24a0f80c5649af5630f26a4ac343",
@@ -89633,18 +90152,57 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "effbaa484a545512929a7519d68694ddc2f90d8ae1682bf0c9a4f4586d827e27",
-        "scores": {},
-        "score": null,
+        "contentHash": "2da8e77d9d187917e51ffcb0272c5483d08b1a4b71389b200294ab45fa93690e",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/2173/rackets-and-strings-racket-anatomy.pdf",
+          "checkedAt": "2026-12-25T06:10:41+09:00",
+          "claims": [
+            "그로밋·범퍼가드 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/when-is-it-time-for-a-new-tennis-racquet.html",
+          "checkedAt": "2026-12-25T06:10:41+09:00",
+          "claims": [
+            "눈에 보이는 균열은 교체 신호",
+            "최소 2년 사용 제안(본문은 일률 적용하지 않는다고 명시)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/2850/2-1-1-2/parsed/content.view.html",
+          "checkedAt": "2026-12-25T06:10:41+09:00",
+          "claims": [
+            "직접 만나 확인 후 대금 지급",
+            "낮 시간 공공장소 직거래",
+            "가급적 안전결제서비스"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T06:10:41+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch62-M1-editorial-review.json",
+        "contentHash": "2da8e77d9d187917e51ffcb0272c5483d08b1a4b71389b200294ab45fa93690e"
       },
       "checks": [],
       "deployment": {
@@ -89658,7 +90216,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
