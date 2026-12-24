@@ -1,0 +1,660 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-24T20:57:39+09:00",
+  "reviewStage": "risky_batch52_fix",
+  "scope": "/blog/aw2-122-ankle-clay-slide-twenty-min-routine, /blog/aw2-136-summer-hydration-beginner-checklist, /blog/aw2-137-summer-hydration-twenty-min-routine, /blog/aw2-138-summer-hydration-level-gap, /blog/aw2-139-summer-hydration-match-record, /blog/aw2-140-summer-hydration-common-mistakes. 최종 텍스트는 /home/claude/tennis_friends(content/risky-batch-52, 미커밋 작업 트리)의 src/data/blog-content/part22-quality-rewrites.ts(summary·highlight·content·faq)와 src/data/blog-posts-part22-overrides.js(title·excerpt·tags)에서 직접 읽음. aw2-122 FAQ 마지막 답의 통합 추가 문장 포함 확인. FIXA·FIXH 제안서는 검증 대상으로만 참고.",
+  "sourceAccess": "WebFetch로 직접 다시 읽음(일부는 서비스가 2026-12-20~24 저장본으로 응답): NHS Heat exhaustion and heatstroke(999 목록은 단어 단위 원문 재확인), NHS Dehydration, NHS Sprains and strains(PRICE 5항목 재확인), Mayo Clinic Ankle pain When to see a doctor, AAOS OrthoInfo Tennis Injury Prevention, LTA 클레이 두 페이지, CDC Heat and Athletes, CDC/NIOSH Heat-related Illnesses, CDC Measuring Physical Activity Intensity, 질병관리청 국가건강정보포털 cntnts_sn=3848(응급조치·자주하는 질문·기존 질환자 관리), 질병관리청 2026-07-28 보도자료, ITF 2026 Rules of Tennis PDF Rule 29. 열지 못한 자료 없음. 내부 링크 /blog/aw2-227-senior-onboarding-safety-twenty-min-routine 존재 확인.",
+  "items": [
+    {
+      "route": "/blog/aw2-122-ankle-clay-slide-twenty-min-routine",
+      "contentHash": "7f0315e1f522943efa236a1c1ea2003ad1461cc8431c60eaca39f2021ef164fe",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 999/A&E 기준 4개와 111 기준 6개를 원문과 단어 단위로 대조했을 때 빠짐·축소·'그리고/또는' 오류가 없고, '하나만 있어도'를 명시했습니다.",
+        "요약·발췌·FAQ 마지막 답의 119·진료 문장이 본문 기준과 일치하며, 통합 단계에서 더한 FAQ 문장도 기준을 넓히지도 좁히지도 않습니다.",
+        "20분 배분을 편집부 예시로 분명히 표시하고 AAOS 3~5분·30초, LTA 팁을 출처대로 옮겼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "루틴 중 발목을 접질렸다면 / '보호와 휴식' 항목",
+          "reason": "NHS PRICE의 Protection은 '보조대나 발·발목을 받쳐 주는 신발로 다친 부위 보호'이고, 글에 적힌 '운동·활동을 멈추고 체중을 싣지 않기'는 Rest입니다. '보호와 휴식'이라고 묶으면서 보호의 실제 내용이 빠졌습니다.",
+          "fix": "'보호: 보조대나 발목을 받쳐 주는 신발로 다친 부위를 보호합니다. 휴식: 운동과 활동을 멈추고 체중을 싣지 않도록 합니다.'로 나누세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "며칠 관리한 뒤에도 확인할 것 / 참고한 자료(Mayo)",
+          "reason": "메이오 클리닉 페이지를 인용하면서 그 페이지의 즉시 진료 기준 가운데 NHS 목록에 없는 '열린 상처가 있을 때'와 '피부색 변화·열감·압통 같은 감염 신호'는 옮기지 않았습니다. 참고 자료에서 'NHS 기준을 따랐다'고 밝혀 기준을 좁혔다고 오해되지는 않지만, 슬라이드로 생긴 상처가 함께 있는 경우의 안내가 빠집니다.",
+          "fix": "NHS 응급·긴급 목록 뒤에 '메이오 클리닉은 열린 상처가 있거나 붓기·열감·압통 같은 감염 신호가 있을 때도 곧바로 진료를 받으라고 합니다' 한 문장을 더하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "루틴 중 발목을 접질렸다면",
+          "reason": "접질린 뒤 언제, 무엇을 확인하고 클레이 슬라이드 연습을 다시 시작할지 안내가 없어 20분 루틴 독자의 다음 질문이 남습니다.",
+          "fix": "'통증 없이 걷고 체중을 실을 수 있게 된 뒤, 공 없는 짧은 슬라이드부터 다시 시작하고, 불확실하면 진료한 의료진에게 복귀 시점을 물으세요(편집부 권고)'처럼 근거 표시와 함께 짧게 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "클레이 적응 20분 예시 / 8~18분 구간",
+          "reason": "슬라이드 동작 근거가 LTA 선수 팁 두 줄에 한정됩니다(편집부 예시로 표시는 됨).",
+          "fix": "LTA·코치 자료에서 동호인용 슬라이드 단계 설명을 하나 더 찾아 보강하거나 한계 문장을 유지하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요",
+          "reason": "999·111·메이오 기준이 세 목록으로 이어지고 항목 끝이 '-거나'로 반복돼 읽는 흐름이 무겁습니다.",
+          "fix": "목록 항목 끝을 '-다' 또는 명사형으로 통일하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs_sprain",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "PRICE(Protection: 보조대나 받쳐 주는 신발 / Rest / Ice 2~3시간마다 최대 20분 / Compression / Elevate), 처음 며칠 열·음주·마사지 피하기, 999/A&E 기준 4개, 111 기준 6개, 직접 운전 금지, 워밍업 부족·지친 근육이 흔한 원인, 2024-04-23 검토"
+          ]
+        },
+        {
+          "id": "mayo",
+          "url": "https://www.mayoclinic.org/symptoms/ankle-pain/basics/when-to-see-doctor/sym-20050796",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "즉시 진료 기준(심한 통증·붓기, 악화되는 통증, 열린 상처·변형, 감염 신호·37.8도 초과 발열, 체중 부하 불가), 진료 예약 기준(2~5일 뒤에도 계속되는 붓기, 몇 주 뒤에도 계속되는 통증), 2025-02-21"
+          ]
+        },
+        {
+          "id": "aaos",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "차가운 근육이 다치기 쉬움, 3~5분 워밍업, 스트레칭 30초 유지, 잘 받쳐 주는 테니스화, 검토 날짜 표시 없음"
+          ]
+        },
+        {
+          "id": "lta1",
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "슬라이드는 부자연스러운 동작이라 코트에서 더 연습할 만함, 더 체력적인 표면일 수 있음, 게시 날짜 없음"
+          ]
+        },
+        {
+          "id": "lta2",
+          "url": "https://www.lta.org.uk/news/playing-on-clay-top-tips-with-heather-watson-jay-clarke-and-arthur-fery/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "헤더 왓슨: 무릎이 발끝을 넘지 않게, 친 뒤가 아니라 미끄러지며 샷에 들어가기, 2020-09-25"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-136-summer-hydration-beginner-checklist",
+      "contentHash": "76c23b77be7cb90c10cebc9c58cd5cb578bfff65f63de00772ced7a83cfff351",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 999 열사병 신호 8개를 원문 순서·조건 그대로 실었고, 30분 기준이 첫 항목임을 따로 설명해 30분을 기다리라는 뜻으로 읽히지 않습니다.",
+        "모자 FAQ가 질병관리청 보도자료·국가건강정보포털과 일치하도록 고쳐졌고, 위험군(어린이·노인·당뇨병·심장 문제)과 신장질환자 상담이 정확합니다.",
+        "출발 전 체크리스트 표와 가방·도착 직후 할 일이 첫 연습 독자에게 바로 쓸 수 있는 형태입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'30분 안에 식힐 수 있으면 열탈진은 대개 응급 처치가 필요하지 않지만' 문장",
+          "reason": "NHS 원문은 'does not usually need emergency medical help'(응급 의료 도움)입니다. 한국어 '응급 처치'는 보통 현장 응급조치(first aid)를 뜻해, 바로 앞에서 안내한 네 단계 처치가 필요 없다는 뜻으로 오해될 수 있습니다. 119 기준 목록이 완전하므로 진료 시점을 바꾸지는 않아 거부 사유로 보지 않았습니다.",
+          "fix": "'대개 119나 응급실 같은 응급 의료가 필요하지 않지만'으로 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "열사병 신호 / 119를 기다리는 동안 문단",
+          "reason": "질병관리청 국가건강정보포털은 의식이 뚜렷하고 부르는 말에 명료하게 답할 때에만 물을 먹이고, 의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되면 물을 먹이지 말고 즉시 119에 연락하라고 합니다. 이 글은 열탈진 처치로 '물을 충분히 마시게'를 안내하지만 119 대기 처치에는 이 경고가 없어, 혼란스러워하는 사람에게도 물을 먹이는 실수를 막지 못합니다. 진료·119 시점을 바꾸지는 않아 거부 사유로 보지 않았습니다.",
+          "fix": "119 대기 문단에 '의식이 흐리거나 혼란스러워하면 물을 먹이지 말고, 의식이 뚜렷하고 대답이 분명할 때만 물을 줍니다(질병관리청)' 한 문장을 넣으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요 / 질병관리청 119 문장",
+          "reason": "119 기준인 '심뇌혈관 질환 증상'이 무엇인지 적지 않아 초보가 알아보기 어렵습니다. 같은 포털은 흉통, 두통, 의식저하, 마비, 감각이상, 어눌한 말투 등을 예로 듭니다.",
+          "fix": "'심뇌혈관 질환 증상(갑작스러운 가슴 답답함·숨참, 두통, 마비나 감각 이상, 어눌한 말투 등)'으로 예시를 붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "열사병 신호 목록·119 대기 문단·맺음 문단",
+          "reason": "열사병 신호 8개, 대기 처치 문단, 맺음 문단이 여름 수분 글 다섯 편에서 글자 그대로 같고 열탈진 증상 문장도 네 편에 반복됩니다. 기준을 좁히지 않으려는 의도된 공유라 감점은 최소로 두었으며, 각 글의 핵심(표·예시·규칙 정리)은 서로 다릅니다.",
+          "fix": "공유 목록은 유지하되, 목록 앞 도입 한 문장을 각 글의 상황(첫 연습, 20분 연습, 단식 경기, 경기 기록, 실수)에 맞게 바꾸면 중복감이 줄어듭니다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요",
+          "reason": "'CDC 안내의 문장입니다'처럼 출처를 문장 뒤에 따로 붙이는 끝맺음과 '~라고 합니다' 반복이 남아 목록이 딱딱합니다.",
+          "fix": "출처를 문장 안으로 넣어 'CDC는 ~하라고 합니다' 한 번으로 정리하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kdca_press",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "2026-07-28 보도자료: 갈증 없어도 규칙적으로 물, 신장질환자 의사 상담, 헐렁하고 밝은 옷, 양산·모자, 가장 더운 시간대 운동 자제, 갑자기 더워지면 강도 조절"
+          ]
+        },
+        {
+          "id": "kdca_portal",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "활동 전 약 1/2리터(2컵)·20분마다 한 컵, 갈증 기다리지 않기, 가장 힘든 활동은 가장 시원한 시간대, 통풍되는 곳 휴식, 챙이 큰 모자, 열탈진 주요 증상, 열사병 증상(의식저하·땀이 안 남)·심뇌혈관 질환 증상 시 119, 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 먹이지 않기, 열사병 의심 시 물을 먹이지 말고 119(자주하는 질문), 2026-08-03 업데이트"
+          ]
+        },
+        {
+          "id": "cdc_ath",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "이른·늦은 시간 일정, 헐렁하고 밝은 옷, 자외선 차단제, 천천히 시작, 목마를 때까지 기다리지 않기, 동료 살피기, 기절할 것 같거나 힘이 빠지면 중단, 경련은 초기 신호일 수 있음, 증상 시 즉시 진료, 2024-06-25 검토"
+          ]
+        },
+        {
+          "id": "nhs_heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "열탈진 증상·네 단계 처치(냉찜질 포함)·30분 기준·NHS 111 기준·999 열사병 신호 8개(원문 'confusion and lack of coordination' 포함)·대기 중 처치·직접 운전 금지·위험군·예방, 2026-05-28 검토"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-137-summer-hydration-twenty-min-routine",
+      "contentHash": "76a121bcb56c4eeb7668d4576cf54da7662459745b7d87c932af9d6980d584ca",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "질병관리청 1/2리터·20분마다 한 컵 수치를 일반 안내로 한정하고 신장질환자 상담을 붙였습니다.",
+        "NIOSH 열경련 의료 도움 기준 3개(심장 문제·저나트륨 식이·1시간)가 본문과 FAQ 모두에 온전히 들어갔고, NHS 열사병 신호 8개와 '30분을 채우지 않고 바로 연락' 설명이 정확합니다.",
+        "시간대별 표가 시작 전·중간·끝난 뒤로 나뉘어 20분 연습에 그대로 쓸 수 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'30분 안에 식힐 수 있으면 열탈진은 대개 응급 처치가 필요하지 않지만' 문장",
+          "reason": "NHS 원문은 'does not usually need emergency medical help'(응급 의료 도움)입니다. 한국어 '응급 처치'는 보통 현장 응급조치(first aid)를 뜻해, 바로 앞에서 안내한 네 단계 처치가 필요 없다는 뜻으로 오해될 수 있습니다. 119 기준 목록이 완전하므로 진료 시점을 바꾸지는 않아 거부 사유로 보지 않았습니다.",
+          "fix": "'대개 119나 응급실 같은 응급 의료가 필요하지 않지만'으로 바꾸세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "근육 경련(쥐)이 왔을 때",
+          "reason": "경련 의료 기준의 출처가 노동자 대상 NIOSH 자료입니다. 한계를 밝히고 '애매하면 진료'로 넓혀 두었지만, 운동 맥락의 근거는 CDC 한 문장뿐입니다.",
+          "fix": "운동 맥락 공공 자료(예: 스포츠의학 단체의 열경련 안내)를 하나 더 찾으면 보강하고, 없으면 현재 한계 문장을 유지하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "열사병 신호 / 119를 기다리는 동안 문단",
+          "reason": "질병관리청 국가건강정보포털은 의식이 뚜렷하고 부르는 말에 명료하게 답할 때에만 물을 먹이고, 의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되면 물을 먹이지 말고 즉시 119에 연락하라고 합니다. 이 글은 열탈진 처치로 '물을 충분히 마시게'를 안내하지만 119 대기 처치에는 이 경고가 없어, 혼란스러워하는 사람에게도 물을 먹이는 실수를 막지 못합니다. 진료·119 시점을 바꾸지는 않아 거부 사유로 보지 않았습니다.",
+          "fix": "119 대기 문단에 '의식이 흐리거나 혼란스러워하면 물을 먹이지 말고, 의식이 뚜렷하고 대답이 분명할 때만 물을 줍니다(질병관리청)' 한 문장을 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "열사병 신호 목록·119 대기 문단·맺음 문단",
+          "reason": "열사병 신호 8개, 대기 처치 문단, 맺음 문단이 여름 수분 글 다섯 편에서 글자 그대로 같고 열탈진 증상 문장도 네 편에 반복됩니다. 기준을 좁히지 않으려는 의도된 공유라 감점은 최소로 두었으며, 각 글의 핵심(표·예시·규칙 정리)은 서로 다릅니다.",
+          "fix": "공유 목록은 유지하되, 목록 앞 도입 한 문장을 각 글의 상황(첫 연습, 20분 연습, 단식 경기, 경기 기록, 실수)에 맞게 바꾸면 중복감이 줄어듭니다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "20분 연습 시간 배분 예시 / 표 캡션",
+          "reason": "캡션은 '오른쪽 열은 편집부 예시, 근거 열은 질병관리청·CDC 안내'라고 하지만 실제 오른쪽 열은 근거 열이고 편집부 예시는 가운데 '할 일' 열입니다.",
+          "fix": "캡션을 '가운데 열은 편집부 예시, 오른쪽 열은 질병관리청·CDC 안내'로 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kdca_portal",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "활동 전 약 1/2리터(2컵)·20분마다 한 컵, 갈증 기다리지 않기, 가장 힘든 활동은 가장 시원한 시간대, 통풍되는 곳 휴식, 챙이 큰 모자, 열탈진 주요 증상, 열사병 증상(의식저하·땀이 안 남)·심뇌혈관 질환 증상 시 119, 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 먹이지 않기, 열사병 의심 시 물을 먹이지 말고 119(자주하는 질문), 2026-08-03 업데이트"
+          ]
+        },
+        {
+          "id": "kdca_press",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "2026-07-28 보도자료: 갈증 없어도 규칙적으로 물, 신장질환자 의사 상담, 헐렁하고 밝은 옷, 양산·모자, 가장 더운 시간대 운동 자제, 갑자기 더워지면 강도 조절"
+          ]
+        },
+        {
+          "id": "cdc_ath",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "이른·늦은 시간 일정, 헐렁하고 밝은 옷, 자외선 차단제, 천천히 시작, 목마를 때까지 기다리지 않기, 동료 살피기, 기절할 것 같거나 힘이 빠지면 중단, 경련은 초기 신호일 수 있음, 증상 시 즉시 진료, 2024-06-25 검토"
+          ]
+        },
+        {
+          "id": "cdc_int",
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "복식 테니스 중간 강도·단식 고강도, 말하기 테스트, 2025-12-04 검토"
+          ]
+        },
+        {
+          "id": "niosh",
+          "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "열경련 처치(물·간식·탄수화물-전해질 음료 15~20분마다, 소금 알약 피하기), 의료 도움 기준 3개(심장 문제, 저나트륨 식이, 1시간 내 미소실), 노동자 대상, 2026-03-03 검토"
+          ]
+        },
+        {
+          "id": "nhs_heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "열탈진 증상·네 단계 처치(냉찜질 포함)·30분 기준·NHS 111 기준·999 열사병 신호 8개(원문 'confusion and lack of coordination' 포함)·대기 중 처치·직접 운전 금지·위험군·예방, 2026-05-28 검토"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-138-summer-hydration-level-gap",
+      "contentHash": "15d0d19c27d7398deba1a77af8f67a31d693e90801c3805c46c64bd97c30fbe3",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 999 열사병 신호 8개가 모두 들어가 1차 리뷰의 기준 축소가 해소됐고, 열탈진 증상과 NHS 111 기준도 정확합니다.",
+        "CDC 강도 분류(복식 중간·단식 고강도)와 말하기 테스트를 원문대로 옮겨 레벨 차이를 '노출 차이'로 설명한 논리가 출처와 맞습니다.",
+        "레벨과 상관없이 같은 중단 기준을 쓰라는 결론이 분명합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "하루 2경기 날의 일정 예시",
+          "reason": "다경기 일정 자체에는 출처가 없고 편집부 예시로만 표시됩니다(물 양 수치만 질병관리청).",
+          "fix": "표시는 유지하고, 대회 운영 측 더위 정책 같은 근거를 찾으면 한 줄 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "열사병 신호 / 119를 기다리는 동안 문단",
+          "reason": "질병관리청 국가건강정보포털은 의식이 뚜렷하고 부르는 말에 명료하게 답할 때에만 물을 먹이고, 의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되면 물을 먹이지 말고 즉시 119에 연락하라고 합니다. 이 글은 열탈진 처치로 '물을 충분히 마시게'를 안내하지만 119 대기 처치에는 이 경고가 없어, 혼란스러워하는 사람에게도 물을 먹이는 실수를 막지 못합니다. 진료·119 시점을 바꾸지는 않아 거부 사유로 보지 않았습니다.",
+          "fix": "119 대기 문단에 '의식이 흐리거나 혼란스러워하면 물을 먹이지 말고, 의식이 뚜렷하고 대답이 분명할 때만 물을 줍니다(질병관리청)' 한 문장을 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "열사병 신호 목록·119 대기 문단·맺음 문단",
+          "reason": "열사병 신호 8개, 대기 처치 문단, 맺음 문단이 여름 수분 글 다섯 편에서 글자 그대로 같고 열탈진 증상 문장도 네 편에 반복됩니다. 기준을 좁히지 않으려는 의도된 공유라 감점은 최소로 두었으며, 각 글의 핵심(표·예시·규칙 정리)은 서로 다릅니다.",
+          "fix": "공유 목록은 유지하되, 목록 앞 도입 한 문장을 각 글의 상황(첫 연습, 20분 연습, 단식 경기, 경기 기록, 실수)에 맞게 바꾸면 중복감이 줄어듭니다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "제목·요약",
+          "reason": "'원칙은 같고 노출이 다르다'의 '노출'이 더위에 노출되는 강도·시간이라는 뜻임을 본문 첫 문단까지 읽어야 알 수 있습니다.",
+          "fix": "제목이나 요약 첫 문장에 '더위 속 운동 강도와 시간'처럼 풀어 쓰세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc_int",
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "복식 테니스 중간 강도·단식 고강도, 말하기 테스트, 2025-12-04 검토"
+          ]
+        },
+        {
+          "id": "kdca_portal",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "활동 전 약 1/2리터(2컵)·20분마다 한 컵, 갈증 기다리지 않기, 가장 힘든 활동은 가장 시원한 시간대, 통풍되는 곳 휴식, 챙이 큰 모자, 열탈진 주요 증상, 열사병 증상(의식저하·땀이 안 남)·심뇌혈관 질환 증상 시 119, 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 먹이지 않기, 열사병 의심 시 물을 먹이지 말고 119(자주하는 질문), 2026-08-03 업데이트"
+          ]
+        },
+        {
+          "id": "kdca_press",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "2026-07-28 보도자료: 갈증 없어도 규칙적으로 물, 신장질환자 의사 상담, 헐렁하고 밝은 옷, 양산·모자, 가장 더운 시간대 운동 자제, 갑자기 더워지면 강도 조절"
+          ]
+        },
+        {
+          "id": "cdc_ath",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "이른·늦은 시간 일정, 헐렁하고 밝은 옷, 자외선 차단제, 천천히 시작, 목마를 때까지 기다리지 않기, 동료 살피기, 기절할 것 같거나 힘이 빠지면 중단, 경련은 초기 신호일 수 있음, 증상 시 즉시 진료, 2024-06-25 검토"
+          ]
+        },
+        {
+          "id": "nhs_heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "열탈진 증상·네 단계 처치(냉찜질 포함)·30분 기준·NHS 111 기준·999 열사병 신호 8개(원문 'confusion and lack of coordination' 포함)·대기 중 처치·직접 운전 금지·위험군·예방, 2026-05-28 검토"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-139-summer-hydration-match-record",
+      "contentHash": "32a49f89e4986003a3fbafa5156f8851bd379e0bef46d427380c7b50b9dae547",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 2026 Rule 29를 PDF 원문과 대조했을 때 25초·90초·120초, 세트 첫 게임 뒤·타이브레이크 휴식 없음, 메디컬 타임아웃 3분, 사전 공지 10분 휴식(3세트 2세트 뒤·5세트 3세트 뒤), 화장실·복장, 장비 추가 시간, ITF 승인 연장이 모두 정확합니다.",
+        "NHS 탈수 긴급 기준 4개와 999 기준 5개('탈수 신호가 있으면서' 조건 포함), 열사병 신호 8개가 원문과 일치하고, 기록표 '경기 직후' 행이 30분 초과 시 119로 바로 연결됩니다.",
+        "기록표와 가상 예시, 기록을 다음 경기 결정으로 바꾸는 법이 다른 글과 구별되는 실용적 내용입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "경기 후: 탈수 신호 / 응급 목록 첫 항목",
+          "reason": "NHS 탈수 999 기준의 피부·입술·혀 색 변화에는 갈색이나 검은 피부에서는 알아보기 어려울 수 있다는 주석이 있는데 빠졌습니다. 같은 글의 열사병 목록에는 피부색 주석을 넣어 일관성도 어긋납니다.",
+          "fix": "첫 항목에 '(갈색이나 검은 피부에서는 알아보기 어려울 수 있으니 손바닥·발바닥이나 입술 안쪽도 보세요, NHS)'처럼 원문 주석을 옮기세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "열사병 신호 / 119를 기다리는 동안 문단",
+          "reason": "질병관리청 국가건강정보포털은 의식이 뚜렷하고 부르는 말에 명료하게 답할 때에만 물을 먹이고, 의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되면 물을 먹이지 말고 즉시 119에 연락하라고 합니다. 이 글은 열탈진 처치로 '물을 충분히 마시게'를 안내하지만 119 대기 처치에는 이 경고가 없어, 혼란스러워하는 사람에게도 물을 먹이는 실수를 막지 못합니다. 진료·119 시점을 바꾸지는 않아 거부 사유로 보지 않았습니다.",
+          "fix": "119 대기 문단에 '의식이 흐리거나 혼란스러워하면 물을 먹이지 말고, 의식이 뚜렷하고 대답이 분명할 때만 물을 줍니다(질병관리청)' 한 문장을 넣으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "가상 기록 예시 / 체인지오버 행",
+          "reason": "'3세트 경기'에서 2세트까지 진행했는데 쉬는 체인지오버가 '네 번'뿐인 것은 6-0, 6-0에 가까운 경우에만 가능해 실제 기록 예시로는 현실감이 떨어집니다.",
+          "fix": "세트 점수(예: 6-4, 3-6)를 함께 적고 그 점수에 맞는 체인지오버 횟수로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "열사병 신호 목록·119 대기 문단·맺음 문단",
+          "reason": "열사병 신호 8개, 대기 처치 문단, 맺음 문단이 여름 수분 글 다섯 편에서 글자 그대로 같고 열탈진 증상 문장도 네 편에 반복됩니다. 기준을 좁히지 않으려는 의도된 공유라 감점은 최소로 두었으며, 각 글의 핵심(표·예시·규칙 정리)은 서로 다릅니다.",
+          "fix": "공유 목록은 유지하되, 목록 앞 도입 한 문장을 각 글의 상황(첫 연습, 20분 연습, 단식 경기, 경기 기록, 실수)에 맞게 바꾸면 중복감이 줄어듭니다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "규칙상 쉬는 시간이 생기는 지점",
+          "reason": "Rule 29 예외 네 가지가 기본 규칙 목록 뒤에 또 하나의 목록으로 이어져 '기록을 남길 틈'이라는 섹션 목적에 비해 깁니다.",
+          "fix": "예외 목록은 '대회 요강에 따라 생길 수 있는 휴식' 한 문단으로 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "Rule 29: 25초, 90초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없음, 120초, ITF 승인 연장, 장비(라켓 제외) 추가 시간, 컨디션 회복 시간 없음, 3분 메디컬 타임아웃, 사전 공지 시 화장실·복장 휴식, 사전 공지 시 최대 10분 휴식(5세트 3세트 뒤·3세트 2세트 뒤)"
+          ]
+        },
+        {
+          "id": "nhs_dehyd",
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "탈수 증상, 소변 옅은 색, 카페인·술 피하기, 물·희석 무가당 음료(예방 섹션), 긴급 GP/111 기준, 999 기준과 '탈수 신호가 있으면서' 조건, 직접 운전 금지, 2026-05-01 검토"
+          ]
+        },
+        {
+          "id": "nhs_heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "열탈진 증상·네 단계 처치(냉찜질 포함)·30분 기준·NHS 111 기준·999 열사병 신호 8개(원문 'confusion and lack of coordination' 포함)·대기 중 처치·직접 운전 금지·위험군·예방, 2026-05-28 검토"
+          ]
+        },
+        {
+          "id": "niosh",
+          "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "열경련 처치(물·간식·탄수화물-전해질 음료 15~20분마다, 소금 알약 피하기), 의료 도움 기준 3개(심장 문제, 저나트륨 식이, 1시간 내 미소실), 노동자 대상, 2026-03-03 검토"
+          ]
+        },
+        {
+          "id": "cdc_ath",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "이른·늦은 시간 일정, 헐렁하고 밝은 옷, 자외선 차단제, 천천히 시작, 목마를 때까지 기다리지 않기, 동료 살피기, 기절할 것 같거나 힘이 빠지면 중단, 경련은 초기 신호일 수 있음, 증상 시 즉시 진료, 2024-06-25 검토"
+          ]
+        },
+        {
+          "id": "kdca_press",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "2026-07-28 보도자료: 갈증 없어도 규칙적으로 물, 신장질환자 의사 상담, 헐렁하고 밝은 옷, 양산·모자, 가장 더운 시간대 운동 자제, 갑자기 더워지면 강도 조절"
+          ]
+        },
+        {
+          "id": "kdca_portal",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "활동 전 약 1/2리터(2컵)·20분마다 한 컵, 갈증 기다리지 않기, 가장 힘든 활동은 가장 시원한 시간대, 통풍되는 곳 휴식, 챙이 큰 모자, 열탈진 주요 증상, 열사병 증상(의식저하·땀이 안 남)·심뇌혈관 질환 증상 시 119, 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 먹이지 않기, 열사병 의심 시 물을 먹이지 말고 119(자주하는 질문), 2026-08-03 업데이트"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-140-summer-hydration-common-mistakes",
+      "contentHash": "e5b98ff84956e2c390b882894b720cc7b13eaa2aa10df0cb0a399fedf776287d",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "질병관리청의 '의식이 없으면 절대 물을 먹이지 않기'와 '열사병 의심 시 물을 먹이지 말고 즉시 119'를 원문대로 옮겨 다섯 편 가운데 응급 처치 경고가 가장 완전합니다.",
+        "NIOSH 의료 도움 기준 3개가 FAQ와 본문에 모두 있고, 술 FAQ가 NHS 탈수 페이지의 예방·처치 섹션을 구분해 정확히 인용합니다.",
+        "실수 9가지 표가 실수·대신 할 일·근거로 나뉘어 한눈에 쓰기 좋습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ '열탈진과 열사병은 어떻게 다른가요?' 30분 문장",
+          "reason": "NHS 원문은 'does not usually need emergency medical help'(응급 의료 도움)입니다. 한국어 '응급 처치'는 보통 현장 응급조치(first aid)를 뜻해, 바로 앞에서 안내한 네 단계 처치가 필요 없다는 뜻으로 오해될 수 있습니다. 119 기준 목록이 완전하므로 진료 시점을 바꾸지는 않아 거부 사유로 보지 않았습니다.",
+          "fix": "'대개 119나 응급실 같은 응급 의료가 필요하지 않지만'으로 바꾸세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "실수 표 경련 행, FAQ '쥐가 났을 때'",
+          "reason": "경련 관련 근거가 노동자 대상 NIOSH 자료입니다(참고용임을 표시했음).",
+          "fix": "운동 맥락 자료를 찾으면 보강하고, 없으면 표시를 유지하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "열사병 신호 목록·119 대기 문단·맺음 문단",
+          "reason": "열사병 신호 8개, 대기 처치 문단, 맺음 문단이 여름 수분 글 다섯 편에서 글자 그대로 같고 열탈진 증상 문장도 네 편에 반복됩니다. 기준을 좁히지 않으려는 의도된 공유라 감점은 최소로 두었으며, 각 글의 핵심(표·예시·규칙 정리)은 서로 다릅니다.",
+          "fix": "공유 목록은 유지하되, 목록 앞 도입 한 문장을 각 글의 상황(첫 연습, 20분 연습, 단식 경기, 경기 기록, 실수)에 맞게 바꾸면 중복감이 줄어듭니다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요 / 대기 문단",
+          "reason": "'응급 전화를 받는 사람이 할 일을 알려 준다고 NHS가 안내하므로, 119 상담원의 안내를 따르세요'가 길고 어색하며 'NHS는 ~라고 합니다' 반복이 많습니다.",
+          "fix": "'119 상담원이 할 일을 안내해 주니 그대로 따르세요'로 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kdca_press",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "2026-07-28 보도자료: 갈증 없어도 규칙적으로 물, 신장질환자 의사 상담, 헐렁하고 밝은 옷, 양산·모자, 가장 더운 시간대 운동 자제, 갑자기 더워지면 강도 조절"
+          ]
+        },
+        {
+          "id": "kdca_portal",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "활동 전 약 1/2리터(2컵)·20분마다 한 컵, 갈증 기다리지 않기, 가장 힘든 활동은 가장 시원한 시간대, 통풍되는 곳 휴식, 챙이 큰 모자, 열탈진 주요 증상, 열사병 증상(의식저하·땀이 안 남)·심뇌혈관 질환 증상 시 119, 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 먹이지 않기, 열사병 의심 시 물을 먹이지 말고 119(자주하는 질문), 2026-08-03 업데이트"
+          ]
+        },
+        {
+          "id": "cdc_ath",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "이른·늦은 시간 일정, 헐렁하고 밝은 옷, 자외선 차단제, 천천히 시작, 목마를 때까지 기다리지 않기, 동료 살피기, 기절할 것 같거나 힘이 빠지면 중단, 경련은 초기 신호일 수 있음, 증상 시 즉시 진료, 2024-06-25 검토"
+          ]
+        },
+        {
+          "id": "niosh",
+          "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "열경련 처치(물·간식·탄수화물-전해질 음료 15~20분마다, 소금 알약 피하기), 의료 도움 기준 3개(심장 문제, 저나트륨 식이, 1시간 내 미소실), 노동자 대상, 2026-03-03 검토"
+          ]
+        },
+        {
+          "id": "nhs_heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "열탈진 증상·네 단계 처치(냉찜질 포함)·30분 기준·NHS 111 기준·999 열사병 신호 8개(원문 'confusion and lack of coordination' 포함)·대기 중 처치·직접 운전 금지·위험군·예방, 2026-05-28 검토"
+          ]
+        },
+        {
+          "id": "nhs_dehyd",
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "official": true,
+          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "claims": [
+            "탈수 증상, 소변 옅은 색, 카페인·술 피하기, 물·희석 무가당 음료(예방 섹션), 긴급 GP/111 기준, 999 기준과 '탈수 신호가 있으면서' 조건, 직접 운전 금지, 2026-05-01 검토"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-24T20:57:39+09:00",
+  "postReviewEdits": []
+}

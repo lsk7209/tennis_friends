@@ -1,0 +1,523 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-24T16:34:02+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/aw2-121-ankle-clay-slide-beginner-checklist, /blog/aw2-122-ankle-clay-slide-twenty-min-routine, /blog/aw2-123-ankle-clay-slide-level-gap, /blog/aw2-124-ankle-clay-slide-match-record, /blog/aw2-125-ankle-clay-slide-common-mistakes (rendered entries in src/data/blog-content/part22-quality-rewrites.ts and src/data/blog-posts-part22-overrides.js; repo text matches proposal-A.json field for field)",
+  "sourceAccess": "Re-read with WebFetch on 2026-12-24: NHS Sprains and strains (999/111/GP lists, PRICE, recovery, causes, review dates), Mayo Clinic Ankle pain when to see a doctor (immediate and office-visit lists, date), Mayo Clinic Sprained ankle symptoms and causes (symptoms, when to see a doctor, risk factors, complications, prevention, date), AAOS OrthoInfo Tennis Injury Prevention, AAOS OrthoInfo Sprained Ankle (rehab phases, durations, ice, instability), LTA Playing on clay guide, LTA 2020 top tips article, HEAD clay court shoe article. Some fetches came from a stored copy dated 2026-12-18 to 2026-12-24. Nothing failed to open. HEAD marked non-official (manufacturer). Internal links and src/app/utility/shoe-wear-tracker checked in the repo.",
+  "items": [
+    {
+      "route": "/blog/aw2-121-ankle-clay-slide-beginner-checklist",
+      "contentHash": "0991ecfc7ed477c75ff7f1251f1e73ab017c44fce9b59d5f1222942dc92ac4d9",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "진료 기준 5개 항목이 메이오 클리닉 두 페이지와 NHS 원문의 조건(통증과 붓기·2~5일 붓기·몇 주 통증·자가 관리 후 악화 또는 미호전·체중 불가 또는 몇 걸음 넘게 걷기 어려움)과 접속어까지 일치합니다.",
+        "LTA 선수 팁(왓슨의 무게중심·미끄러지며 들어가기·무릎이 발끝을 넘지 않기, 페리의 미끄러질 다리에 체중 싣기)을 원문대로 옮기고 프로 선수 조언이라는 한계를 밝혔습니다.",
+        "점검표의 '확인 방법·해당하면' 열이 편집부 예시임을 표 아래에 명시하고, 횟수·거리 기준이 없다는 점을 숨기지 않았습니다.",
+        "내부 링크 /blog/aw2-111-knee-sidestep-load-beginner-checklist가 존재하며 링크 문구가 그 글 제목과 같습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "첫 슬라이드 전 체크리스트 표 '코트 바닥' 행 근거 열",
+          "reason": "'Mayo Clinic·AAOS: 고르지 않은 바닥에서 특히 주의'라고 했지만, 이 글이 인용한 AAOS 페이지(Tennis Injury Prevention)에는 고르지 않은 바닥 문구가 없습니다. 해당 문구는 인용하지 않은 AAOS Sprained Ankle 페이지에 있습니다.",
+          "fix": "근거를 'Mayo Clinic'만 남기거나, AAOS Sprained Ankle 페이지를 참고 자료에 추가하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 목록",
+          "reason": "위 '코트 바닥' 행의 AAOS 근거가 참고 자료 목록의 AAOS 페이지와 맞지 않아 출처 추적이 끊깁니다.",
+          "fix": "AAOS Sprained Ankle(orthoinfo.org/diseases--conditions/sprained-ankle/)을 목록에 넣고 '고르지 않은 바닥 주의'를 그 항목에 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요",
+          "reason": "첫 슬라이드를 시도하다 실제로 발목이 꺾였을 때 볼 NHS 응급 신호('뚝' 소리, 모양 변화, 저림, 피부색 변화·차가움)가 이 글에는 없어 독자가 다른 글을 찾아야 합니다.",
+          "fix": "'시도 중 접질렸다면' 한 줄과 NHS 응급 신호 4가지(하나라도 해당하면)와 직접 운전 금지를 추가하거나 aw2-122 글로 연결하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "건강 근거가 일반 발목 염좌 자료라 클레이 슬라이드 특유의 내용은 LTA 두 페이지에 한정됩니다. 이 한계는 밝혔으나 깊이는 제한적입니다.",
+          "fix": "현재 수준을 유지하되, 공식 근거가 없는 부분은 지금처럼 편집부 예시로 표시하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "참고한 자료 아래 날짜 문단",
+          "reason": "검토 날짜 나열이 길고 반복적이라 읽기 흐름이 끊깁니다.",
+          "fix": "날짜 정보를 각 참고 자료 항목 끝으로 옮겨 문단을 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ltaClay",
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "느슨한 클레이 표면에서 멈추기·방향 전환이 어려워 슬라이드",
+            "부자연스러운 동작이라 코트에서 더 연습할 만함",
+            "헤링본이 큰 클레이 전용화",
+            "게시 날짜 표시 없음"
+          ]
+        },
+        {
+          "id": "ltaTips",
+          "url": "https://www.lta.org.uk/news/playing-on-clay-top-tips-with-heather-watson-jay-clarke-and-arthur-fery/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "2020년 9월 25일 기사",
+            "왓슨: 무게중심 중립, 미끄러지며 샷에 들어가기, 무릎이 발끝을 넘으면 크게 다칠 수 있음",
+            "페리: 미끄러질 다리에 체중, 미끄러진 다음 치기, 아니면 균형을 잃음"
+          ]
+        },
+        {
+          "id": "mayoSprain",
+          "url": "https://www.mayoclinic.org/diseases-conditions/sprained-ankle/symptoms-causes/syc-20353225",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "위험 요인 5가지",
+            "약하거나 다친 적 있는 발목에 보호대·테이프",
+            "통증과 붓기가 있고 염좌라고 생각되면 의료진 연락, 인대 파열·골절 가능성",
+            "페이지 날짜 2026-06-19"
+          ]
+        },
+        {
+          "id": "mayoPain",
+          "url": "https://www.mayoclinic.org/symptoms/ankle-pain/basics/when-to-see-doctor/sym-20050796",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "2~5일 자가 관리 뒤에도 계속되는 붓기",
+            "몇 주 지나도 낫지 않는 통증",
+            "페이지 날짜 2025-02-21"
+          ]
+        },
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "2주 뒤 대부분 나아짐, 격한 운동 최대 8주 피하기",
+            "GP: 자가 관리 후 악화 또는 미호전",
+            "111: 체중을 전혀 싣지 못하거나 몇 걸음 넘게 걷지 못함",
+            "검토 2024-04-23, 다음 2027-04-23"
+          ]
+        },
+        {
+          "id": "head",
+          "url": "https://www.head.com/en/tennis/all-about-tennis/everything-you-need-to-know-about-clay-court-tennis-shoes",
+          "official": false,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "헤링본 밑창, 접지·안정감, 흙이 빠짐",
+            "클레이에서 자주 치면 클레이화 권장"
+          ]
+        },
+        {
+          "id": "aaosTennis",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "3~5분 워밍업 뒤 천천히 스트레칭",
+            "잘 받쳐 주는 테니스화로 발목 부상 예방",
+            "고르지 않은 바닥 문구는 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-123-ankle-clay-slide-level-gap",
+      "contentHash": "e3a0cfaacff3877843be5d1cb4ebc6b9d450e2dd9160c6d90634aa7e0a7618ca",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "실력 수준별 부상 비교 자료가 없다는 점을 첫 문단·요약·FAQ에서 분명히 밝혀 근거 없는 레벨 비교를 피했습니다.",
+        "AAOS 재활 3단계(가동 범위·근력·고유수용감각, 비틀지 않는 활동부터 복귀, 가벼운 염좌 2주·심한 손상 6~12주, 불완전한 재활이 만성 불안정의 가장 흔한 원인)가 원문과 일치합니다.",
+        "메이오가 '약하거나 불안정한 발목'을 진료 기준이 아닌 합병증으로만 쓴 점을 구분해 편집부 권고로 표시했습니다.",
+        "HEAD의 '클레이화 밑창은 하드코트화만큼 오래가지 않는 편' 문장을 정확히 옮겼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "단계 변화별 점검표 '흔히 보이는 변화' 열",
+          "reason": "표의 한 열 전체가 근거 없는 편집부 관찰이라, 출처 열과 나란히 놓이면 사실처럼 읽힐 여지가 있습니다(표 아래에 표시는 함).",
+          "fix": "열 제목에 '예시'를 넣거나 '예: …' 형식으로 바꿔 관찰이 통계가 아님을 표 안에서도 드러내세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "다친 적 있는 발목으로 단계를 올릴 때",
+          "reason": "'한 번에 하나만 바꾸기' 4단계가 일반적이라 클레이 슬라이드에 특화된 판단 도움은 제한적이고, 독자의 원래 질문(레벨 차이)에는 '자료 없음'으로만 답합니다.",
+          "fix": "슬라이드 단계에 맞춘 예(공 없는 슬라이드→쉬운 공→랠리 속 슬라이드)를 편집부 예시로 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "단계가 올라갈 때 발목에 걸리는 조건",
+          "reason": "레벨 변화에 대한 근거가 '편집부 관찰'에 의존합니다.",
+          "fix": "관찰임을 유지하되, 확인 가능한 공식 자료가 없다는 점을 지금처럼 밝혀 두세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 여러 곳",
+          "reason": "'편집부의 관찰입니다', '편집부의 적용입니다', '편집부 권고입니다' 같은 문장 끝맺음이 반복돼 읽기가 딱딱합니다.",
+          "fix": "표시는 괄호 한 번이나 표 캡션으로 모아 반복을 줄이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목·슬러그(level-gap)",
+          "reason": "레벨 차이를 묻는 검색 의도에 '비교 자료 없음'으로 방향을 바꿔 답하므로 의도 일치가 일부에 그칩니다.",
+          "fix": "첫 문단에 '레벨이 아니라 바뀌는 조건을 보라'는 이유를 한 줄 더 분명히 적으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "mayoSprain",
+          "url": "https://www.mayoclinic.org/diseases-conditions/sprained-ankle/symptoms-causes/syc-20353225",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "몸이 준비된 활동만, 근력·유연성 유지, 균형 운동",
+            "이전 부상은 재부상 위험을 높임",
+            "합병증: 반복 염좌, 계속되는 통증, 약하거나 불안정한 발목",
+            "2026-06-19"
+          ]
+        },
+        {
+          "id": "aaosSprain",
+          "url": "https://www.orthoinfo.org/diseases--conditions/sprained-ankle/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "재활 3단계와 2단계 내용(가동 범위, 등척성 근력, 고유수용감각)",
+            "비틀지 않는 활동부터 복귀",
+            "가벼운 염좌 2주, 심한 손상 6~12주",
+            "불완전한 재활이 만성 불안정의 가장 흔한 원인",
+            "눈 감고 한 발 서기, 밸런스 보드"
+          ]
+        },
+        {
+          "id": "ltaClay",
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "대체로 느려 긴 랠리가 많음",
+            "체력 소모가 큰 표면일 수 있음"
+          ]
+        },
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "지친 근육이 흔한 원인",
+            "GP: 자가 관리 후 악화 또는 미호전",
+            "111: 매우 뻣뻣하거나 움직이기 어려움",
+            "격한 운동 최대 8주 피하기"
+          ]
+        },
+        {
+          "id": "mayoPain",
+          "url": "https://www.mayoclinic.org/symptoms/ankle-pain/basics/when-to-see-doctor/sym-20050796",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "2~5일 붓기",
+            "몇 주 지나도 낫지 않는 통증"
+          ]
+        },
+        {
+          "id": "head",
+          "url": "https://www.head.com/en/tennis/all-about-tennis/everything-you-need-to-know-about-clay-court-tennis-shoes",
+          "official": false,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "클레이화 밑창은 하드코트화만큼 오래가지 않는 편, 하드 코트에서 빨리 닳을 수 있음",
+            "두 표면이면 각각 한 켤레"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-124-ankle-clay-slide-match-record",
+      "contentHash": "ddafa0514c1451f173c89957e4c749f28e216fed680c0729deb85a570ab3050b",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "진료 기준 섹션이 NHS 999 기준 4가지와 111 기준 6가지를 빠짐없이 싣고 '하나만 있어도 해당'과 직접 운전 금지를 명시해, 접속어·범위가 원문과 일치합니다.",
+        "기록표가 메이오 클리닉 증상 목록('뚝' 하는 느낌, 체중을 실을 때 통증, 붓기, 멍, 움직임 제한, 불안정감)과 진료 기준에 맞춰 설계됐고, 기록이 진단이 아니라는 점을 여러 번 밝혔습니다.",
+        "꺾인 방향 칸에 '방향으로 부상 정도를 스스로 정하지 않음'을 넣어 자가 판정을 막았습니다.",
+        "이 글로 들어오는 part33 글의 링크 문구('클레이 경기 중 발목 신호 기록법')와 주제가 이어집니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "클레이 발목 신호 기록표 '붓기·멍·저림' 행",
+          "reason": "'NHS는 큰 붓기·멍, 저림이나 따끔거림을 도움이 필요한 신호로 봄'은 NHS에서 단계가 다른 두 기준(큰 붓기·멍은 111, 저림·따끔거림은 999 응급)을 한데 묶어 응급도를 낮춰 읽히게 합니다. 아래 진료 기준 섹션에서는 올바르게 구분돼 있어 거부 사유까지는 아닙니다.",
+          "fix": "'저림·따끔거림은 NHS 응급 신호, 큰 붓기·멍은 서둘러 도움을 받을 신호'로 나눠 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 아래 날짜 문단",
+          "reason": "인용하지 않은 HEAD 페이지의 날짜 표시 여부를 적어 목록과 맞지 않습니다.",
+          "fix": "HEAD 언급을 지우세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "경기 중 발목을 접질렸다면 먼저 할 일",
+          "reason": "'그 경기를 마치는 것을 망설이지 마세요'는 '경기를 끝까지 하라'로도 읽힐 수 있어, 멈추라는 핵심 행동이 흐려집니다.",
+          "fix": "'그 자리에서 경기를 중단하는 것을 망설이지 마세요'로 고치세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "기록 양식 자체의 근거는 없고 출처 기준을 옮긴 편집부 양식이라는 한계가 있습니다(표시는 됨).",
+          "fix": "현재 표시를 유지하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "경기 중 발목을 접질렸다면 먼저 할 일",
+          "reason": "위 '마치다' 표현의 중의성.",
+          "fix": "'중단하다'로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "처음 2~3일 운동·활동 중단, 체중 싣지 않기",
+            "지친 근육이 흔한 원인",
+            "999/A&E 4가지, 직접 운전 금지",
+            "111 기준 6가지",
+            "얼음 행주로 감싸 2~3시간마다 최대 20분, 처음 며칠 열·음주·마사지 피하기"
+          ]
+        },
+        {
+          "id": "mayoSprain",
+          "url": "https://www.mayoclinic.org/diseases-conditions/sprained-ankle/symptoms-causes/syc-20353225",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "증상 목록",
+            "위험 요인(맞지 않는 신발, 고르지 않은 바닥, 이전 부상)",
+            "합병증 반복 염좌",
+            "인대 파열·골절 가능성 확인"
+          ]
+        },
+        {
+          "id": "mayoPain",
+          "url": "https://www.mayoclinic.org/symptoms/ankle-pain/basics/when-to-see-doctor/sym-20050796",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "2~5일 붓기 → 진료 예약"
+          ]
+        },
+        {
+          "id": "aaosSprain",
+          "url": "https://www.orthoinfo.org/diseases--conditions/sprained-ankle/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "고르지 않은 바닥에서 주의"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-125-ankle-clay-slide-common-mistakes",
+      "contentHash": "e59aa49ce4e98bd35300fd5c6add70b92e355e53f5ca648f951dbeae87c8f4a8",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "메이오 클리닉 '곧바로 진료' 기준 5개(심한 통증이나 붓기, 악화되는 통증, 열린 상처나 변형, 감염 징후 또는 37.8℃ 넘는 열, 체중 불가)를 원문 접속어대로 각각 독립 항목으로 옮겼습니다.",
+        "얼음 시간이 NHS(최대 20분)와 AAOS(20~30분)에서 다르다는 점을 밝히고 더 보수적인 쪽을 택했습니다.",
+        "LTA의 '무릎 관절에 더 너그러움'을 발목으로 넓히지 않고 무릎에 한정해 전한 점이 정확합니다.",
+        "/utility/shoe-wear-tracker는 실제로 밑창·쿠셔닝·갑피 점검 카드와 교체 판단 질문을 보여 주는 정적 가이드 페이지이며, '밑창 점검 항목을 한 화면으로 볼 수 있다'는 링크 설명이 그 기능과 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "실수와 대신 할 일 표 아래 문단의 /utility/shoe-wear-tracker 링크",
+          "reason": "링크 문장 자체는 정확하지만, 연결된 도구 페이지에는 '정기적으로 마모 상태를 확인하면 미끄러짐과 부상 위험을 줄일 수 있습니다'라는 근거 없는 예방 문구가 있어 이 글의 '예방을 약속하지 않음' 원칙과 어긋나는 곳으로 독자를 보냅니다.",
+          "fix": "도구 페이지 문구를 별도로 고치거나, 링크 문장에 '점검 목록일 뿐 부상 예방 근거는 아님'을 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "표 '닳은 클레이화로 하드 코트까지 오가기' 행",
+          "reason": "'밑창 무늬를 수시로 본다'가 무엇을 보면 바꿀 때인지 기준 없이 끝납니다.",
+          "fix": "HEAD 근거 범위에서 '무늬가 매끈해져 흙이 빠지지 않으면'처럼 볼 지점을 예시로 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "흔한 오해 두 가지",
+          "reason": "오해가 두 가지뿐이고 클레이 특유 근거는 LTA 한정입니다.",
+          "fix": "현재 수준 유지 가능, 필요하면 근거 있는 오해만 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "summary·excerpt",
+          "reason": "실수 8가지를 한 문장에 나열해 메타 설명이 길고 읽기 어렵습니다.",
+          "fix": "대표 실수 3~4개만 남기고 '등 8가지'로 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "mayoPain",
+          "url": "https://www.mayoclinic.org/symptoms/ankle-pain/basics/when-to-see-doctor/sym-20050796",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "곧바로 진료 기준 5가지(37.8℃ 포함)",
+            "진료 예약 기준 2가지"
+          ]
+        },
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "처음 2~3일 운동·활동 중단, 체중 싣지 않기",
+            "처음 며칠 열·음주·마사지 피하기",
+            "얼음 행주로 감싸 최대 20분",
+            "2주·최대 8주",
+            "워밍업 부족이 흔한 원인",
+            "999 기준 4가지, 직접 운전하지 말고 부탁하거나 구급차"
+          ]
+        },
+        {
+          "id": "mayoSprain",
+          "url": "https://www.mayoclinic.org/diseases-conditions/sprained-ankle/symptoms-causes/syc-20353225",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "위험 요인",
+            "보호대·테이프와 균형 운동, 워밍업, 맞는 신발, 몸이 준비된 활동"
+          ]
+        },
+        {
+          "id": "aaosSprain",
+          "url": "https://www.orthoinfo.org/diseases--conditions/sprained-ankle/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "얼음 20~30분, 피부에 바로 대지 말고 수건으로",
+            "비틀지 않는 활동부터 복귀",
+            "불완전한 재활과 만성 불안정"
+          ]
+        },
+        {
+          "id": "aaosTennis",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "차가운 근육, 3~5분 워밍업과 스트레칭"
+          ]
+        },
+        {
+          "id": "head",
+          "url": "https://www.head.com/en/tennis/all-about-tennis/everything-you-need-to-know-about-clay-court-tennis-shoes",
+          "official": false,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "클레이화 밑창은 하드코트에서 빨리 닳을 수 있음, 표면별 한 켤레씩, 교체 주기 없음"
+          ]
+        },
+        {
+          "id": "ltaClay",
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "무릎 관절에 대체로 더 너그러움",
+            "체력 소모가 큰 표면"
+          ]
+        },
+        {
+          "id": "ltaTips",
+          "url": "https://www.lta.org.uk/news/playing-on-clay-top-tips-with-heather-watson-jay-clarke-and-arthur-fery/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:22:30+09:00",
+          "claims": [
+            "미끄러지며 샷에 들어가기, 무릎이 발끝을 넘지 않기"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-24T16:34:02+09:00",
+  "postReviewEdits": []
+}
