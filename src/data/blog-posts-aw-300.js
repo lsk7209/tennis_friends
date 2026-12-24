@@ -2582,18 +2582,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-145-recovery-5",
     "slug": "aw-145-recovery-5",
-    "tags": [
-      "부상 예방",
-      "다음날 근육통",
-      "부상 예방 다음날",
-      "테니스프렌즈"
-    ],
-    "title": "다음날 근육통 줄이는 회복 — 바로 고칠 기준 5가지",
-    "excerpt": "'운동량과 회복 시간' 기준으로 코트에서 바로 점검하는 부상 예방 실전 가이드.",
+    "tags": ["근육통","지연성 근육통","테니스 회복","진료 기준"],
+    "title": "테니스 다음 날 근육통, 진료가 필요한지 확인하는 기준 5가지",
+    "excerpt": "다음 날 뻐근함이 흔한 근육통인지 시작 시점, 지속 기간, 통증 느낌, 붓기, 소변 색으로 확인하는 표를 Cleveland Clinic 자료로 정리했습니다. 근육통을 줄여 준다고 약속하지 않으며, 치는 도중 아프면 그날은 그만두는 원칙과 다쳤을 때의 NHS 기준을 함께 담았습니다.",
     "badge": "신규 가이드",
     "category": "부상 예방",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T09:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },
@@ -3302,18 +3298,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-185-injury-injury",
     "slug": "aw-185-injury-injury",
-    "tags": [
-      "부상 예방",
-      "엘보 통증",
-      "부상 예방 엘보",
-      "테니스프렌즈"
-    ],
-    "title": "엘보 통증 전조 신호 자주 나오는 실수",
-    "excerpt": "'강도 조절과 중단 기준' 기준으로 코트에서 바로 점검하는 부상 예방 실전 가이드.",
+    "tags": ["테니스 엘보","팔꿈치 통증","흔한 실수","진료 기준"],
+    "title": "엘보 통증 전조 신호, 동호인이 자주 하는 실수 5가지",
+    "excerpt": "아파도 게임을 끝까지 치거나 보호대만 믿고 평소처럼 치는 실수를 NHS·AAOS·Mayo Clinic 안내와 비교하고, 대신 할 일과 진료 기준을 정리했습니다.",
     "badge": "신규 가이드",
     "category": "부상 예방",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T09:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },
@@ -4575,18 +4567,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-256-injury-serve",
     "slug": "aw-256-injury-serve",
-    "tags": [
-      "서브 기술",
-      "어깨 통증",
-      "서브 기술 어깨",
-      "테니스프렌즈"
-    ],
-    "title": "어깨 통증 전 서브 볼륨 관리 실전 적용 순서",
-    "excerpt": "'첫 발 위치와 몸통 회전 순서' 기준으로 코트에서 바로 점검하는 서브 기술 실전 가이드.",
+    "tags": ["서브","어깨 통증","연습량","진료 기준"],
+    "title": "어깨 통증 전 서브 볼륨 관리: 연습 전·중·후 5단계 순서",
+    "excerpt": "서브 개수 기준은 공식 자료에 없습니다. AAOS·NHS 안내로 연습 전 확인부터 다음 날 판단까지 서브 연습량 관리 순서와 진료 기준을 정리했습니다.",
     "badge": "신규 가이드",
     "category": "서브 기술",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T09:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300"
   },
@@ -4845,18 +4833,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-271-injury-injury-20",
     "slug": "aw-271-injury-injury-20",
-    "tags": [
-      "부상 예방",
-      "엘보 통증",
-      "부상 예방 엘보",
-      "테니스프렌즈"
-    ],
-    "title": "엘보 통증 전조 신호 20분 루틴으로 만드는 법",
-    "excerpt": "'운동량과 회복 시간' 기준으로 코트에서 바로 점검하는 부상 예방 실전 가이드.",
+    "tags": ["테니스 엘보","팔꿈치 통증","연습 루틴","부상 관리"],
+    "title": "엘보 통증 신호를 확인하는 20분 연습 루틴: 시간표와 멈추는 기준",
+    "excerpt": "연습 첫 20분을 단계로 나눠 팔꿈치 바깥쪽 통증을 확인하는 예시 루틴입니다. 치는 도중 아프면 그날은 그만두고, 2주 쉬어도 아프면 진료를 받는 NHS 기준을 담았습니다. 엘보를 막아 준다고 약속하지 않습니다.",
     "badge": "신규 가이드",
     "category": "부상 예방",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T09:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },

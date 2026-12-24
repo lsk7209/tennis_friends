@@ -19,9 +19,9 @@ export const homeBlogPosts = [
     date: "2025-01-26"
   },
   {
-    title: "겨울 테니스 훈련법 — 부상 없이 감각 유지하기",
+    title: "겨울 테니스 훈련법 — 추운 날 워밍업 순서와 멈출 신호",
     category: "건강 & 피트니스",
-    description: "추운 날에는 강도보다 체온, 관절 가동성, 짧은 랠리 품질을 먼저 지키는 훈련 설계가 필요합니다.",
+    description: "추운 날 테니스의 준비, 워밍업 순서, 바로 멈춰야 할 신호를 AAOS·Mayo Clinic 안내로 정리했습니다.",
     href: "/blog/winter-tennis-training",
     color: "bg-blue-100 text-blue-800",
     readTime: "8분",
@@ -118,9 +118,9 @@ export const homeBlogPosts = [
     date: "2026-05-05"
   },
   {
-    title: "테니스 엘보 예방 — 통증 전 체크해야 할 6가지",
+    title: "테니스 엘보 위험 요인 점검 — 공식 자료가 꼽는 6가지",
     category: "건강 & 피트니스",
-    description: "엘보 통증은 스트링, 그립, 임팩트 지연, 회복 부족이 누적된 결과일 수 있습니다. 통증 전 기준을 확인하세요.",
+    description: "확실한 예방법 대신, 공식 자료가 꼽는 위험 요인을 6가지 점검 항목과 진료 기준으로 정리했습니다.",
     href: "/blog/tennis-elbow-prevention",
     color: "bg-primary/20 text-primary",
     readTime: "8분",
