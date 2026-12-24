@@ -318,12 +318,13 @@ export const articleWriterPart22PostOverrides = [
   },
   {
     "slug": "aw2-132-static-cooldown-5min-twenty-min-routine",
-    "title": "경기 후 20분 회복, 쿨다운 배치하는 법",
-    "excerpt": "경기나 연습이 끝난 뒤 20분을 어떻게 나눠 쓰면 5분 정적 쿨다운을 효과적으로 활용할 수 있는지 정리했습니다.",
+    "title": "경기 직후 20분 정리 루틴: 걷기, 정적 스트레칭 5분, 메모 순서",
+    "excerpt": "경기가 끝난 뒤 20분을 걷기, 정적 스트레칭 5분, 물 마시기, 아픈 곳 메모로 나누는 예시입니다. AHA·Mayo Clinic·SMA 자료를 따랐고, 바로 119로 가야 할 신호를 NHS 기준으로 덧붙였습니다.",
     "category": "컨디션 관리",
-    "tags": ["정적 쿨다운","경기 후 회복","호흡 정리"],
+    "tags": ["정적 쿨다운","경기 후 정리","스트레칭"],
     "date": "2026-05-08",
     "scheduledAt": "2026-05-08T03:00:00+09:00",
+    "updatedAt": "2026-12-25T08:00:00+09:00"
   },
   {
     "slug": "aw2-133-static-cooldown-5min-level-gap",

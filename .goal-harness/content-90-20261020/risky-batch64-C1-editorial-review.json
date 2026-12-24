@@ -1,0 +1,428 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T07:27:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/tennis-cooldown-after-match-equipment-setup, /blog/tennis-cooldown-after-match-monthly-review, /blog/tennis-cooldown-after-match-partner-drill, /blog/tennis-cooldown-after-match-pressure-situation, /blog/tennis-cooldown-after-match-record-metrics (bodies: src/data/blog-content/part26-quality-rewrites.ts new entries; metadata: src/data/blog-posts.js scheduledPostSeedsPart3 id: seeds)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음(2026-12-25 KST): AAOS OrthoInfo Safe Exercise(쿨다운·스트레칭·휴식·First Aid 'See your doctor if' 3항목, RICE 20분/20분), AAOS OrthoInfo Tennis Injury Prevention, NHS Sprains and strains(GP·111·999 목록과 주석, PRICE, 검토일 2024-04-23), Cleveland Clinic DOMS(치료·예방 문단, 진료 4항목, 2025-12-19), NHS inform Pain and injuries after exercise(nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/... 주소로 열림, 2~5일·5일 넘으면 GP, 2024-04-29; 999/111 목록은 페이지에 없음), CDC About Sleep(연령별 시간·습관, 2023-11-20), Sports Medicine Australia tennis fact sheet(1999 작성, 2008 갱신·재인쇄). nhsinform.scot의 .../injuries/muscle-bone-and-joints-injuries/... 옛 주소는 열리지 않았으나 본문이 쓴 주소로는 열림. 열지 못한 자료 없음.",
+  "items": [
+    {
+      "route": "/blog/tennis-cooldown-after-match-equipment-setup",
+      "contentHash": "4d1be6984f007acd8946524b05562f1eaf8940dd77e46a6b4475aa1d30b017bb",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "물품마다 '쓰는 상황'과 '쓰지 않을 상황'을 다음 날 근육통과 막 다친 곳으로 나눈 각도가 슬러그(장비 세팅)에 맞고, 시리즈 안에서 유일하게 NHS 111 목록까지 담았습니다.",
+        "NHS 999 목록 4항목(감각 없음/따끔거림/저림 분리 포함)과 엑스레이·직접 운전 금지·약 챙기기 주석, 111 목록 6항목('체온이 매우 높거나, 덥거나 춥거나 떨리는')이 원문 구조와 일치합니다.",
+        "압박 의류·브랜드·회복 % 같은 근거 없는 주장을 명시적으로 빼고, 어떤 물품도 부상·근육통을 막는다고 확인되지 않았다고 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "결정 규칙 1번, 참고한 자료 목록",
+          "reason": "SMA 원문은 'injury or illness'인데 '경기 중 아프기 시작했다면' 규칙의 근거로 써서 통증 중단 규칙을 SMA에 돌렸고, 참고 자료의 AAOS 안전한 운동 설명에 본문에서 쓰지 않은 '다친 뒤 진료 기준 3가지, 서서히 늘리기, 정기적인 휴식일'을 적었습니다.",
+          "fix": "SMA 원문은 'Stop playing if you experience an injury or illness'이므로 '다치거나 병이 나면(몸이 아프면) 경기를 멈추라'로 옮기고, '경기 중 통증이 생기면 그날 경기를 끝낸다'는 규칙은 편집부 원칙(또는 AAOS 'pain is a good reason to not exercise')으로 따로 표시하세요. 참고 자료의 AAOS 설명은 본문에서 실제로 쓴 쿨다운·스트레칭 기준만 남기세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "표 '얼음팩과 얇은 수건' 행, FAQ '얼음팩은 얼마나'",
+          "reason": "같은 글이 인용한 AAOS 안전한 운동 페이지의 응급처치(RICE)는 '20분 대고 20분 떼기', 피부에 직접 대지 않기를 안내해 NHS의 '최대 20분, 2~3시간마다'와 간격이 다른데, 이 차이를 밝히지 않았습니다(스트레칭 10~20초 대 30초 차이는 다른 글에서 밝힌 방식과 대조됨).",
+          "fix": "FAQ나 표 아래에 'AAOS 응급처치는 20분 대고 20분 떼기, 얼음을 피부에 직접 대지 않기를 안내해 NHS와 간격이 다르다'는 한 문장을 넣고 어느 쪽이 낫다고 하지 마세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-sprains-strains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "PRICE 첫 2~3일, 얼음 최대 20분·2~3시간마다, 압박은 낮 동안 붕대",
+            "처음 이틀 정도 열·술·마사지 피하기",
+            "999 4항목과 엑스레이·운전 금지·약 주석(원문 대조)",
+            "111 6항목('You've had an injury and' 아래)",
+            "스스로 관리해도 심해지거나 나아지지 않으면 GP",
+            "검토일 2024-04-23"
+          ]
+        },
+        {
+          "id": "cleveland-doms",
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "1~3일 뒤 시작, 5일 넘기는 일 드묾",
+            "휴식이 대개 가장 좋은 방법, 냉·온찜질·마사지·폼롤러·가벼운 스트레칭과 짧은 걷기",
+            "근육통만을 위한 특별한 치료는 없음",
+            "업데이트 2025-12-19"
+          ]
+        },
+        {
+          "id": "aaos-safe-exercise",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise/",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "쿨다운은 준비운동의 두 배, 멈추기 전 최소 10분",
+            "스트레칭 10~20초, 반동 금지",
+            "(미언급) 응급처치 RICE 20분 대고 20분 떼기"
+          ]
+        },
+        {
+          "id": "aaos-tennis-injury-prevention",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "의료진에게 연락할 계획 세우기"
+          ]
+        },
+        {
+          "id": "sma-tennis",
+          "url": "https://sma.org.au/resources/sport-fact-sheets/tennis/",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "경기 전·중·후 물 마시기",
+            "Stop playing if you experience an injury or illness",
+            "1999 작성, 2008 갱신·재인쇄"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "본문은 part26-quality-rewrites.ts 새 항목(index.ts에서 PART26이 마지막으로 펼쳐져 part10 템플릿을 덮음), 메타데이터는 blog-posts.js scheduledPostSeedsPart3의 id: 시드에서 렌더링됨을 확인했습니다. 본문 <details> FAQ 3개와 faq 필드 3개가 글자 단위로 일치합니다.",
+        "내부 링크 /blog/tennis-hydration-match-plan-equipment-setup(2026-06-30 게시, batch57 최종 99점 PASS)은 이 글(2026-07-04 06:00)보다 먼저 게시됨.",
+        "쿨다운·스트레칭이 근육통이나 부상을 예방한다는 주장은 없습니다."
+      ]
+    },
+    {
+      "route": "/blog/tennis-cooldown-after-match-monthly-review",
+      "contentHash": "a68e21b5497beb4e33ea0e554f7500ab386228252f1557ace15f8e846ea2ef2f",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "4요소(시간·강도 줄이기·스트레칭 방식·쉬는 날)를 AAOS 원문 기준과 나란히 두고 '다음 달에는 한 가지만 바꾼다'는 월간 각도가 슬러그에 맞습니다.",
+        "퍼센트 증량 규칙이 원문에 없다고 밝히고, AAOS 두 페이지의 스트레칭 시간 차이(10~20초 대 30초)를 숨기지 않았습니다.",
+        "Cleveland Clinic 진료 기준 4가지를 모두 '하나라도 해당하면'으로 옮겼고, 경기 중 아프면 그날 경기를 끝낸다는 원칙이 본문·FAQ·하이라이트에서 일관됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'근육통 일수도 함께 셉니다' 둘째 문단",
+          "reason": "'Cleveland Clinic은 쿨다운이 근육 회복을 돕고'라고 했지만 원문은 'Stretching and cooling down ... will help your body transition from an active state to a resting state. This gives your muscles more time to recover'로, 쿨다운이 회복을 돕는다고 단정하지 않고 근육이 회복할 시간을 더 준다고만 합니다.",
+          "fix": "'Cleveland Clinic은 운동 뒤 스트레칭과 쿨다운이 몸을 활동 상태에서 쉬는 상태로 넘어가게 도와 근육이 회복할 시간을 더 준다고 하고'로 원문대로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 NHS 염좌·근육 긴장 항목",
+          "reason": "참고 자료 설명에 '응급·당일 진료 기준'을 적었지만 본문에는 NHS 999·111 목록이 없고 GP 한 줄만 있습니다.",
+          "fix": "참고 자료 설명을 '스스로 관리해도 심해지거나 나아지지 않으면 GP'로 줄이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "4주 쿨다운 점검표 '쿨다운 시간' 행",
+          "reason": "원 기준은 '준비운동의 두 배 정도'인데 세는 법은 '쿨다운을 준비운동보다 길게 한 날 수'라서 기준보다 낮은 문턱으로 세게 됩니다.",
+          "fix": "세는 법을 '쿨다운이 준비운동의 두 배 정도(예: 5분이면 10분)였던 날 수 / 친 날 수'로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'이럴 땐 운동을 멈추고 진료를 받으세요'",
+          "reason": "NHS inform 5일 기준 + Cleveland Clinic 4항목 + AAOS 3항목 블록이 형제 글 record-metrics와 거의 글자 그대로 같습니다(배치 50 교훈: 시리즈마다 진료 블록을 주제에 맞게).",
+          "fix": "월간 점검 맥락으로 다듬으세요. 예: '지난달 같은 부위가 몇 주째 아팠다면'처럼 AAOS '증상이 계속됨'을 월간 관점에서 앞세우고, 형제 글과 겹치는 문장은 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-safe-exercise",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise/",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "쿨다운 두 배·최소 10분",
+            "스트레칭 10~20초·반동 금지",
+            "서서히 늘리기(퍼센트 없음)",
+            "정기 휴식일, 'Fatigue, significant muscle soreness, and pain are good reasons to not exercise'",
+            "See your doctor if: severe pain / cannot move or put weight / symptoms persist"
+          ]
+        },
+        {
+          "id": "aaos-tennis-injury-prevention",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "스트레칭 각 30초"
+          ]
+        },
+        {
+          "id": "cleveland-doms",
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "1~3일 뒤 시작, 5일 넘기는 일 드묾",
+            "쿨다운 문장 원문(회복할 시간을 더 줌), 갑자기 멈추면 위험 증가, 늘 막을 수는 없음",
+            "휴식해도 나아지지 않으면 진료, 4항목"
+          ]
+        },
+        {
+          "id": "nhs-inform-pain-after-exercise",
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "보통 2~5일 안에 사라짐",
+            "5일 넘게 계속되거나 심해지면 GP",
+            "근육통이 있어도 운동할 수 있지만 며칠 기다리는 편이 보통 나음",
+            "업데이트 2024-04-29"
+          ]
+        },
+        {
+          "id": "nhs-sprains-strains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "스스로 관리해도 심해지거나 나아지지 않으면 GP"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "본문은 part26-quality-rewrites.ts 새 항목(index.ts에서 PART26이 마지막으로 펼쳐져 part10 템플릿을 덮음), 메타데이터는 blog-posts.js scheduledPostSeedsPart3의 id: 시드에서 렌더링됨을 확인했습니다. 본문 <details> FAQ 3개와 faq 필드 3개가 글자 단위로 일치합니다.",
+        "내부 링크 /blog/aw2-144-doms-light-day-match-record(2026-05-10 게시, batch54 최종 97점 PASS)는 이 글(2026-07-04 16:00)보다 먼저 게시됨.",
+        "AAOS '충분한 이유'는 원문 'good reasons'의 다소 강한 번역이지만 의미를 바꾸지 않아 감점하지 않았습니다."
+      ]
+    },
+    {
+      "route": "/blog/tennis-cooldown-after-match-partner-drill",
+      "contentHash": "e90858acc0e16ad43a9ab36850abe5edb9ccb1feacb2bc1ae8d24af8f8aebf51",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "'밀어 주지 말고 시간을 재 준다'는 역할 구분이 슬러그(파트너 드릴)에 맞는 고유한 각도이며, 파트너 보조 스트레칭을 다룬 공식 자료가 없다고 정직하게 밝혔습니다.",
+        "NHS 999 목록과 엑스레이·직접 운전 금지·약 챙기기 주석이 원문대로이고, 파트너가 할 일을 '운전하지 않게 하고 119 부르기'로 구체화했습니다.",
+        "AAOS '최소 10분'과 편집부의 '대화가 편해질 때까지'를 구분해 표시하고, 다친 곳을 주물러 주는 것도 NHS의 마사지 회피에 해당한다고 연결했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "표 4단계 '한마디 확인' 근거 열, FAQ 3번, 참고한 자료",
+          "reason": "SMA 원문 'injury or illness'를 '다치거나 아프면'으로 옮겨 '아픈 데 있어?'라는 통증 확인의 근거로 썼고, 참고 자료의 AAOS 설명에 본문에 없는 '서서히 늘리기, 정기적인 휴식일'을 적었습니다.",
+          "fix": "SMA 원문은 'Stop playing if you experience an injury or illness'이므로 '다치거나 병이 나면(몸이 아프면) 경기를 멈추라'로 옮기고, '경기 중 통증이 생기면 그날 경기를 끝낸다'는 규칙은 편집부 원칙(또는 AAOS 'pain is a good reason to not exercise')으로 따로 표시하세요. 참고 자료의 AAOS 설명은 본문에서 쓴 항목만 남기세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'이럴 땐 운동을 멈추고 진료를 받으세요'",
+          "reason": "AAOS 3항목 + NHS 999 4항목·주석 블록이 형제 글 pressure-situation과 글자 그대로 같고, 파트너 스트레칭을 빼는 근거로 가장 직접적인 AAOS 문장('Never stretch to the point of pain, always maintain control')을 쓰지 않았습니다.",
+          "fix": "파트너 맥락(예: 파트너가 대신 판단하지 않고 본 것을 말해 주기, 운전 대신 해 주기)을 진료 블록 앞에 두어 형제 글과 문장을 다르게 하고, '통증이 느껴지는 지점까지 늘리지 말고 늘 스스로 조절하라(AAOS)'를 파트너 보조 스트레칭 제외 근거에 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-safe-exercise",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise/",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "쿨다운 두 배·최소 10분",
+            "10~20초·반동 금지",
+            "See your doctor if 3항목",
+            "(미사용) Never stretch to the point of pain, always maintain control"
+          ]
+        },
+        {
+          "id": "aaos-tennis-injury-prevention",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "스트레칭 각 30초"
+          ]
+        },
+        {
+          "id": "sma-tennis",
+          "url": "https://sma.org.au/resources/sport-fact-sheets/tennis/",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "Always warm up, stretch and cool down",
+            "물 경기 전·중·후",
+            "Stop playing if you experience an injury or illness"
+          ]
+        },
+        {
+          "id": "nhs-sprains-strains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "PRICE 첫 2~3일, 처음 이틀 열·술·마사지 피하기",
+            "999 4항목과 주석"
+          ]
+        },
+        {
+          "id": "cleveland-doms",
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "1~3일 뒤 시작",
+            "가벼운 스트레칭·짧은 걷기, 강한 운동은 피하기",
+            "진료 4항목"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "본문은 part26-quality-rewrites.ts 새 항목(index.ts에서 PART26이 마지막으로 펼쳐져 part10 템플릿을 덮음), 메타데이터는 blog-posts.js scheduledPostSeedsPart3의 id: 시드에서 렌더링됨을 확인했습니다. 본문 <details> FAQ 3개와 faq 필드 3개가 글자 단위로 일치합니다.",
+        "내부 링크 없음.",
+        "NHS 111 목록은 싣지 않았지만 AAOS 3항목이 주요 기준을 덮어 감점하지 않았습니다."
+      ]
+    },
+    {
+      "route": "/blog/tennis-cooldown-after-match-record-metrics",
+      "contentHash": "4acd949e1c6e4fe9ee145d7bc0a3f04cb46d208a803c34456bcbedc8a29c5921",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "점수 대신 '있음/없음'으로 며칠째인지 세게 해 Cleveland Clinic·NHS inform 기간 기준과 바로 비교할 수 있게 한 설계가 슬러그(기록 지표)에 맞습니다.",
+        "가상 예시를 '실제 데이터 아님'으로 두 번 표시하고, 경기 종류와 수면이 함께 달라지면 원인을 알 수 없다는 해석 한계를 예시로 보여 줍니다.",
+        "CDC 수면 시간(18~60세 7시간 이상, 61~64세 7~9시간, 65세 이상 7~8시간)과 수면 습관 문장이 원문과 일치하고, 수면과 쿨다운의 관계를 주장하지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "기록 항목 표 '경기 중 통증' 행 '비교할 기준'",
+          "reason": "SMA 원문 'Stop playing if you experience an injury or illness'를 '다치거나 아프면 경기 중단'으로 옮겨 경기 중 통증 칸의 기준으로 삼았습니다. SMA는 통증이 아니라 부상이나 병을 말합니다.",
+          "fix": "SMA 원문은 'Stop playing if you experience an injury or illness'이므로 '다치거나 병이 나면(몸이 아프면) 경기를 멈추라'로 옮기고, '경기 중 통증이 생기면 그날 경기를 끝낸다'는 규칙은 편집부 원칙(또는 AAOS 'pain is a good reason to not exercise')으로 따로 표시하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'기록을 읽을 때 지킬 것' 3번째 항목",
+          "reason": "'기준에서 벗어난 날'의 예로 '쿨다운이 준비운동보다 짧았던 날'을 들어, 표의 기준('준비운동의 두 배 정도')보다 낮은 문턱을 씁니다.",
+          "fix": "'쿨다운이 준비운동의 두 배에 못 미친 날'로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'이럴 땐 운동을 멈추고 진료를 받으세요'",
+          "reason": "NHS inform 5일 + Cleveland Clinic 4항목 + AAOS 3항목 블록이 형제 글 monthly-review와 거의 같습니다.",
+          "fix": "기록표 칸별(근육통 기간·소변 색·경기 중 통증) 맥락은 유지하되, 월간 점검 글과 겹치는 문장을 줄이고 기록 글에 고유한 표현으로 다듬으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-safe-exercise",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise/",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "쿨다운 두 배·최소 10분",
+            "See your doctor if 3항목"
+          ]
+        },
+        {
+          "id": "sma-tennis",
+          "url": "https://sma.org.au/resources/sport-fact-sheets/tennis/",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "Stop playing if you experience an injury or illness"
+          ]
+        },
+        {
+          "id": "cleveland-doms",
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "1~3일 뒤 시작, 5일 넘기는 일 드묾",
+            "갑자기 멈추면 위험 증가, 늘 막을 수는 없음",
+            "진료 4항목"
+          ]
+        },
+        {
+          "id": "nhs-inform-pain-after-exercise",
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "보통 2~5일 안에 사라짐",
+            "5일 넘게 계속되거나 심해지면 GP",
+            "업데이트 2024-04-29"
+          ]
+        },
+        {
+          "id": "cdc-about-sleep",
+          "url": "https://www.cdc.gov/sleep/about/index.html",
+          "official": true,
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "연령별 성인 수면 시간",
+            "같은 시간에 자고 일어나기, 자기 전 큰 식사·술 피하기, 오후·저녁 카페인 피하기",
+            "검토일 2023-11-20"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "본문은 part26-quality-rewrites.ts 새 항목(index.ts에서 PART26이 마지막으로 펼쳐져 part10 템플릿을 덮음), 메타데이터는 blog-posts.js scheduledPostSeedsPart3의 id: 시드에서 렌더링됨을 확인했습니다. 본문 <details> FAQ 3개와 faq 필드 3개가 글자 단위로 일치합니다.",
+        "내부 링크 /blog/aw2-144-doms-light-day-match-record(2026-05-10 게시, batch54 최종 97점 PASS)는 이 글(2026-07-03 20:00)보다 먼저 게시됨. 두 글 모두 근육통 일수 기록을 다루지만 이 글은 쿨다운 분·수면을 함께 적는 각도로 구별되고 링크로 역할을 나눴습니다.",
+        "경기 중 통증이 있으면 그날 경기를 끝낸다는 원칙이 표·본문에서 일관됩니다."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T07:27:00+09:00",
+  "postReviewEdits": []
+}
