@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:26:40.545Z",
+  "updatedAt": "2026-12-24T19:04:42.971Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -64090,12 +64090,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 58 junior-senior author A (executor)",
+      "readerQuestion": "주니어 세션과 시니어 세션을 처음 여는 날, 코트에 들어가기 전에 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "be07db3c7555069e76b328d40c78d8421006da3024245f6aa92ca034d3ada218",
@@ -64105,18 +64105,114 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "348d47f61e8e3d7cf73024dbd79b3d35d150aaf81024a64068e5fe3cd5e84236",
-        "scores": {},
-        "score": null,
+        "contentHash": "12265e60a0dd03fe1607902848b650da08c90a45188bbe99ae4bc4340e8cb04a",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "65세 이상 4개 권고(매일 활동, 근력·균형·유연성 주 2일, 150분/75분, 앉아 있는 시간 줄이기)",
+            "'Speak to a GP first if you have not exercised for some time, or if you have medical conditions or concerns.'(or 구조)",
+            "중간 강도 = 말은 되지만 노래는 못 함",
+            "테니스 언급 없음",
+            "2024-08-15 검토, 다음 검토 2027-08-15"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/physical-activity-basics/adding-older-adults",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "'Ask your doctor if your health condition limits your ability to be active in any way.'",
+            "병·여행으로 쉬었다가 낮은 수준부터 다시 시작",
+            "균형 예: 한 발로 서기",
+            "테니스 언급 없음",
+            "2025-12-04 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "참가 전 스포츠 신체검사가 잠재적 문제를 거르는 데 매우 유용할 수 있음",
+            "Always warm up / Stay hydrated / 장비를 올바르게 쓰는 법",
+            "'never be instructed or allowed to work through the pain', 'Avoid playing when very tired or in pain'",
+            "증상이 지속되거나 경기력에 영향을 주면 의사 진찰(or 구조)",
+            "검토 날짜 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "느린 공 사용이 캠페인의 핵심",
+            "빨강 75%·주황 50%·초록 25% 느림",
+            "첫 레슨부터 serve, rally and score",
+            "Tennis Xpress 성인 입문 프로그램",
+            "초록 단계 코트 23.77x8.23m(정규 코트)",
+            "시니어 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/tips-getting-and-staying-active-you-age",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "낮은 강도로 시작",
+            "워밍업·쿨다운 권장",
+            "잘 맞고 지지하는 미끄럼 방지 밑창 신발, 움직이기 편한 옷",
+            "증상별 중단·119 목록 없음",
+            "2025-01-14 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "'Call 999 if' 5개 항목(조이거나 짓누르는 가슴 통증 / 팔·목·턱으로 퍼지는 가슴 통증 / severe difficulty breathing – gasping, choking or not able to get words out / 창백·파랑·회색 입술·피부, 갈색·검은 피부는 손바닥 / 쓰러져 정상 반응 없음)",
+            "'Do not drive yourself to A&E.'",
+            "2026-03-31 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "응급실 7개 신호: Struggling to breathe / Unconscious, confused or weak after a hard hit or fall / Bleeding heavily or coughing up blood / signs of broken bones, teeth or joints / Unable to put weight on either leg or walk without pain / numbness, tingling, weakness or cold sensations / fast heartbeat that won't slow down",
+            "2024-01-17 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:46:07+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json",
+        "contentHash": "12265e60a0dd03fe1607902848b650da08c90a45188bbe99ae4bc4340e8cb04a"
       },
       "checks": [],
       "deployment": {
@@ -64130,7 +64226,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64140,12 +64236,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 58 junior-senior author A (executor)",
+      "readerQuestion": "주니어 세션과 시니어 세션을 짤 때 성인반 기준을 그대로 쓰면 어떤 실수가 생기고, 무엇으로 바꿔야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "fbc9c581ef8d2d3280f019e5bbeac4ccf36c6679b9ba01feda22fb8088053a21",
@@ -64155,18 +64251,128 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6e5c98ed091780d13c2b502534ba85ed8023f1f80b9fa70cba7a2de8262a4283",
-        "scores": {},
-        "score": null,
+        "contentHash": "d3435caae423421221c58d82b7234c5ab0876860cff146b2ba897023c33f9549",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "느린 공 사용이 캠페인의 핵심",
+            "빨강 75%·주황 50%·초록 25% 느림",
+            "첫 레슨부터 serve, rally and score",
+            "Tennis Xpress 성인 입문 프로그램",
+            "초록 단계 코트 23.77x8.23m(정규 코트)",
+            "시니어 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "규칙 29: 25초/90초(세트 첫 게임 뒤·타이브레이크 휴식 없음)/120초, 체력 회복 추가 시간 없음, 3분 메디컬 타임아웃 1회, 워밍업 최대 5분",
+            "규칙 문서 어디에도 근육 경련(cramp) 언급 없음",
+            "부록 I: 빨강 폼 25.0-43.0g·8.00-9.00cm·85-105cm, 빨강 일반 36.0-49.0g·7.00-8.00cm·90-105cm, 주황 36.0-46.9g·6.00-6.86cm·105-120cm, 초록 47.0-51.5g·6.30-6.86cm·120-135cm, 색 표시, 무압구는 2형 공 각주",
+            "부록 VIII: 세 단계 공만 허용, 빨강 코트 10.97-12.80m x 4.27-6.10m·네트 0.800-0.838m, 주황 17.68-18.29m x 6.10-8.23m·네트 0.800-0.914m, 라켓 23인치 이하/23-25/25-26인치, 짧은 경기 방식, 시간 제한 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "참가 전 스포츠 신체검사가 잠재적 문제를 거르는 데 매우 유용할 수 있음",
+            "Always warm up / Stay hydrated / 장비를 올바르게 쓰는 법",
+            "'never be instructed or allowed to work through the pain', 'Avoid playing when very tired or in pain'",
+            "증상이 지속되거나 경기력에 영향을 주면 의사 진찰(or 구조)",
+            "검토 날짜 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/tips-getting-and-staying-active-you-age",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "낮은 강도로 시작",
+            "워밍업·쿨다운 권장",
+            "잘 맞고 지지하는 미끄럼 방지 밑창 신발, 움직이기 편한 옷",
+            "증상별 중단·119 목록 없음",
+            "2025-01-14 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/pages/Preventing-Overuse-Injuries.aspx",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "주 5~6일 초과 요구 금지",
+            "한 종목에서 연 최소 2~3개월 휴식",
+            "주간 훈련량 10~20% 이상 늘리지 않기('One recommendation')",
+            "과사용 통증 4단계",
+            "2024-01-22 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/physical-activity-basics/adding-older-adults",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "'Ask your doctor if your health condition limits your ability to be active in any way.'",
+            "병·여행으로 쉬었다가 낮은 수준부터 다시 시작",
+            "균형 예: 한 발로 서기",
+            "테니스 언급 없음",
+            "2025-12-04 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "65세 이상 4개 권고(매일 활동, 근력·균형·유연성 주 2일, 150분/75분, 앉아 있는 시간 줄이기)",
+            "'Speak to a GP first if you have not exercised for some time, or if you have medical conditions or concerns.'(or 구조)",
+            "중간 강도 = 말은 되지만 노래는 못 함",
+            "테니스 언급 없음",
+            "2024-08-15 검토, 다음 검토 2027-08-15"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "응급실 7개 신호: Struggling to breathe / Unconscious, confused or weak after a hard hit or fall / Bleeding heavily or coughing up blood / signs of broken bones, teeth or joints / Unable to put weight on either leg or walk without pain / numbness, tingling, weakness or cold sensations / fast heartbeat that won't slow down",
+            "2024-01-17 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:46:07+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json",
+        "contentHash": "d3435caae423421221c58d82b7234c5ab0876860cff146b2ba897023c33f9549"
       },
       "checks": [],
       "deployment": {
@@ -64180,7 +64386,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64190,12 +64396,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 58 junior-senior author A (executor); Risky batch 58 fix author (executor)",
+      "readerQuestion": "주니어 세션과 시니어 세션의 기준은 공식 지침에서 실제로 어떻게 다르고, 세션 설계에 어떻게 옮기나요?",
       "differentiation": null,
       "before": {
         "contentHash": "eb239535763182611fd617d84637b556f623f469bd32dfff814a0f6e923ed420",
@@ -64205,18 +64411,136 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e0306b614607ef35be52f4ae4747295e5755525175e36b178d50d7287694dffd",
-        "scores": {},
-        "score": null,
+        "contentHash": "44772cec0269252e2ebd5828f8dcac78831f54c792fe3f58bc3d63cb30ddb77d",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "5~17세 하루 평균 60분, 고강도·근육·뼈 주 3일",
+            "65세 이상 균형·근력 중심 복합 활동 주 3일 이상(낙상 예방)",
+            "2021-09-01 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-children-and-young-people/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "5~18세 한 주 평균 하루 60분 이상 중간~고강도",
+            "여러 종류와 강도, 근육·뼈",
+            "중간 강도 예 'football or tennis'",
+            "중간 강도 설명(심박·숨·더워짐)",
+            "장애 아동 근력·균형 주 3회",
+            "2024-10-23 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "65세 이상 4항목(매일 가벼운 활동, 근력·균형·유연성 주 2일, 150분/75분, 앉아 있는 시간)",
+            "GP 먼저 상의 조건(or 구조)",
+            "넘어짐 걱정 시 strength, balance and flexibility",
+            "가벼운 활동 정의와 예",
+            "중간 강도 talk but not sing, 고강도 few words",
+            "테니스 언급 없음",
+            "2024-08-15 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/physical-activity-basics/adding-older-adults",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "주간 권고(150/75분, 근력 2일, 한 발 서기 등 균형)",
+            "넘어질 위험 감소 이점",
+            "비활동·과체중·건강 걱정 → 고강도 전 의사",
+            "건강 상태가 활동을 제한하는지 의사에게 묻기",
+            "병·여행 뒤 낮은 수준에서 재시작",
+            "2025-12-04 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "참가 전 신체검사 유용",
+            "Always warm up / Stay hydrated / Avoid playing when very tired or in pain / 장비 사용법",
+            "과사용 신호 4가지",
+            "overuse injuries ... as soon as possible",
+            "Most acute injuries should be evaluated by a doctor",
+            "symptom that persists or that affects their athletic performance → examined by a doctor",
+            "work through the pain 금지",
+            "win at all costs → can lead to injuries, 비현실적 기대",
+            "한 종목 연중 금지·휴식과 다른 종목·팀 수 제한",
+            "검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "빨강 75%·주황 50%·초록 25% 느림(추정)",
+            "첫 레슨부터 serve, rally and score",
+            "코치의 느린 공 사용이 핵심",
+            "초록 코트 23.77×8.23m",
+            "Tennis Xpress는 느린 공으로 성인 입문",
+            "시니어 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "'Go to the nearest emergency room if your young athlete is:' 7항목",
+            "911 문장 없음(119는 국내 적용)",
+            "1/17/2024 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "999 기준 5항목('Call 999 if' 각각 단독, 호흡 항목은 gasping, choking or not able to get words out)",
+            "피부색 항목의 손바닥 각주, 직접 운전 금지",
+            "111 기준 3항목(갑자기 평소보다 숨참 / 가슴 통증+메스꺼움·구토 / 가슴 통증+빠름·느림·건너뜀·fluttering)",
+            "2026-03-31 검토, 다음 2029-03-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:04:05+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json",
+        "contentHash": "44772cec0269252e2ebd5828f8dcac78831f54c792fe3f58bc3d63cb30ddb77d"
       },
       "checks": [],
       "deployment": {
@@ -64230,7 +64554,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64240,12 +64564,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 58 junior-senior author A (executor); Risky batch 58 fix author (executor)",
+      "readerQuestion": "주니어 세션과 시니어 세션 전에 공, 코트, 라켓, 신발을 무엇을 기준으로 점검해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "8fbf278a6856dac4d68d05b00696bc268277bc0d0bf7b3f98ce835bc890a5c55",
@@ -64255,18 +64579,108 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d136162382ce86441274f735fbcc985d594394d942cf7de38651f9456707c552",
-        "scores": {},
-        "score": null,
+        "contentHash": "85df7e5999b8f84621ae6c8e76e7f0d55db19da09107d4dbee36981fc10f032e",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "규칙 29: 25초·90초·세트 첫 게임 뒤와 타이브레이크 예외·120초·회복용 추가 시간 없음·3분 메디컬 타임아웃",
+            "부록 I 단계별 공 무게·지름·바운드·색 표시, 무압구는 2형 고지대 각주",
+            "부록 VIII 빨강·주황 코트 크기·네트 높이, 초록은 full size court, 라켓 길이 23/25/26인치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "빨강 75%·주황 50%·초록 25% 느림(추정)",
+            "첫 레슨부터 serve, rally and score",
+            "코치의 느린 공 사용이 핵심",
+            "초록 코트 23.77×8.23m",
+            "Tennis Xpress는 느린 공으로 성인 입문",
+            "시니어 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/tips-getting-and-staying-active-you-age",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "신발: 잘 맞고 받쳐 주고 nonskid soles",
+            "옷: 움직이기 편함",
+            "워밍업·쿨다운으로 부상 예방",
+            "낮은 강도로 시작해 빈도·강도·시간을 서서히 늘리기",
+            "기기(걸음 수 측정기)나 손 기록, 매일 기록이 주간 목표 진행에 유용",
+            "증상별 중단 목록 없음",
+            "2025-01-14 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "참가 전 신체검사 유용",
+            "Always warm up / Stay hydrated / Avoid playing when very tired or in pain / 장비 사용법",
+            "과사용 신호 4가지",
+            "overuse injuries ... as soon as possible",
+            "Most acute injuries should be evaluated by a doctor",
+            "symptom that persists or that affects their athletic performance → examined by a doctor",
+            "work through the pain 금지",
+            "win at all costs → can lead to injuries, 비현실적 기대",
+            "한 종목 연중 금지·휴식과 다른 종목·팀 수 제한",
+            "검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "'Go to the nearest emergency room if your young athlete is:' 7항목",
+            "911 문장 없음(119는 국내 적용)",
+            "1/17/2024 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "999 기준 5항목('Call 999 if' 각각 단독, 호흡 항목은 gasping, choking or not able to get words out)",
+            "피부색 항목의 손바닥 각주, 직접 운전 금지",
+            "111 기준 3항목(갑자기 평소보다 숨참 / 가슴 통증+메스꺼움·구토 / 가슴 통증+빠름·느림·건너뜀·fluttering)",
+            "2026-03-31 검토, 다음 2029-03-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:04:05+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json",
+        "contentHash": "85df7e5999b8f84621ae6c8e76e7f0d55db19da09107d4dbee36981fc10f032e"
       },
       "checks": [],
       "deployment": {
@@ -64280,7 +64694,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64290,12 +64704,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 58 junior-senior author A (executor)",
+      "readerQuestion": "주니어와 시니어가 실제 경기를 할 때 쉬는 시간과 경기 방식, 중단 기준을 어떻게 정해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "aecad9f731a2369461d29c1378d73c0bbc67682884e6f7ccdf4e2f48104fe1af",
@@ -64305,18 +64719,139 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "41fc40fa8db2ad787973932f77e22761a9e862cdc4cf9507d280e9c9f26d107a",
-        "scores": {},
-        "score": null,
+        "contentHash": "aeae1187dde7c05dd0c5cf409289e9ab84f65500c0708952d132a32e99c8c79c",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "규칙 29: 25초/90초(세트 첫 게임 뒤·타이브레이크 휴식 없음)/120초, 체력 회복 추가 시간 없음, 3분 메디컬 타임아웃 1회, 워밍업 최대 5분",
+            "규칙 문서 어디에도 근육 경련(cramp) 언급 없음",
+            "부록 I: 빨강 폼 25.0-43.0g·8.00-9.00cm·85-105cm, 빨강 일반 36.0-49.0g·7.00-8.00cm·90-105cm, 주황 36.0-46.9g·6.00-6.86cm·105-120cm, 초록 47.0-51.5g·6.30-6.86cm·120-135cm, 색 표시, 무압구는 2형 공 각주",
+            "부록 VIII: 세 단계 공만 허용, 빨강 코트 10.97-12.80m x 4.27-6.10m·네트 0.800-0.838m, 주황 17.68-18.29m x 6.10-8.23m·네트 0.800-0.914m, 라켓 23인치 이하/23-25/25-26인치, 짧은 경기 방식, 시간 제한 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "느린 공 사용이 캠페인의 핵심",
+            "빨강 75%·주황 50%·초록 25% 느림",
+            "첫 레슨부터 serve, rally and score",
+            "Tennis Xpress 성인 입문 프로그램",
+            "초록 단계 코트 23.77x8.23m(정규 코트)",
+            "시니어 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "참가 전 스포츠 신체검사가 잠재적 문제를 거르는 데 매우 유용할 수 있음",
+            "Always warm up / Stay hydrated / 장비를 올바르게 쓰는 법",
+            "'never be instructed or allowed to work through the pain', 'Avoid playing when very tired or in pain'",
+            "증상이 지속되거나 경기력에 영향을 주면 의사 진찰(or 구조)",
+            "검토 날짜 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/pages/Preventing-Overuse-Injuries.aspx",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "주 5~6일 초과 요구 금지",
+            "한 종목에서 연 최소 2~3개월 휴식",
+            "주간 훈련량 10~20% 이상 늘리지 않기('One recommendation')",
+            "과사용 통증 4단계",
+            "2024-01-22 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "65세 이상 4개 권고(매일 활동, 근력·균형·유연성 주 2일, 150분/75분, 앉아 있는 시간 줄이기)",
+            "'Speak to a GP first if you have not exercised for some time, or if you have medical conditions or concerns.'(or 구조)",
+            "중간 강도 = 말은 되지만 노래는 못 함",
+            "테니스 언급 없음",
+            "2024-08-15 검토, 다음 검토 2027-08-15"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/physical-activity-basics/adding-older-adults",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "'Ask your doctor if your health condition limits your ability to be active in any way.'",
+            "병·여행으로 쉬었다가 낮은 수준부터 다시 시작",
+            "균형 예: 한 발로 서기",
+            "테니스 언급 없음",
+            "2025-12-04 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/tips-getting-and-staying-active-you-age",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "낮은 강도로 시작",
+            "워밍업·쿨다운 권장",
+            "잘 맞고 지지하는 미끄럼 방지 밑창 신발, 움직이기 편한 옷",
+            "증상별 중단·119 목록 없음",
+            "2025-01-14 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "'Call 999 if' 5개 항목(조이거나 짓누르는 가슴 통증 / 팔·목·턱으로 퍼지는 가슴 통증 / severe difficulty breathing – gasping, choking or not able to get words out / 창백·파랑·회색 입술·피부, 갈색·검은 피부는 손바닥 / 쓰러져 정상 반응 없음)",
+            "'Do not drive yourself to A&E.'",
+            "2026-03-31 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/After-a-Sports-Injury-When-to-See-the-Doctor.aspx",
+          "checkedAt": "2026-12-25T03:50:00+09:00",
+          "claims": [
+            "응급실 7개 신호: Struggling to breathe / Unconscious, confused or weak after a hard hit or fall / Bleeding heavily or coughing up blood / signs of broken bones, teeth or joints / Unable to put weight on either leg or walk without pain / numbness, tingling, weakness or cold sensations / fast heartbeat that won't slow down",
+            "2024-01-17 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:46:07+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-A1-editorial-review.json",
+        "contentHash": "aeae1187dde7c05dd0c5cf409289e9ab84f65500c0708952d132a32e99c8c79c"
       },
       "checks": [],
       "deployment": {
@@ -64330,7 +64865,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64340,12 +64875,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 58 junior-senior author B (executor); Risky batch 58 fix author (executor)",
+      "readerQuestion": "주니어와 시니어를 함께 지도할 때 한 달에 한 번 무엇을 어떤 순서로 점검하고 다음 달 계획을 어떻게 고칠까?",
       "differentiation": null,
       "before": {
         "contentHash": "1cbfe8c1738987ded89c5b248f1ba3eedbc836b82863ce384b0bc7d7f7a3a387",
@@ -64355,18 +64890,142 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "dbdf24aa499cad4ca9d4c4af2de78b98151acbe6b7a0ad7bff9a9995bb7dbf2d",
-        "scores": {},
-        "score": null,
+        "contentHash": "b3c1a5df6bcb7c1a4942d865d06ccfcfa12409a3620695512ce9ce8d39b7c10b",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "2024-01-22 발표",
+            "measure success only by performance 압박 우려",
+            "참여와 노력으로 성공 재기, 자율성과 내적 동기",
+            "과훈련: 지속 피로·잠 문제·기분 변화 동반",
+            "원인 수정, 필요 시 정신건강 전문가",
+            "주 5~6일·연 2~3개월 휴식 수치는 이 발표문에 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "참가 전 신체검사 유용",
+            "Always warm up / Stay hydrated / Avoid playing when very tired or in pain / 장비 사용법",
+            "과사용 신호 4가지",
+            "overuse injuries ... as soon as possible",
+            "Most acute injuries should be evaluated by a doctor",
+            "symptom that persists or that affects their athletic performance → examined by a doctor",
+            "work through the pain 금지",
+            "win at all costs → can lead to injuries, 비현실적 기대",
+            "한 종목 연중 금지·휴식과 다른 종목·팀 수 제한",
+            "검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/physical-activity-basics/adding-older-adults",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "주간 권고(150/75분, 근력 2일, 한 발 서기 등 균형)",
+            "넘어질 위험 감소 이점",
+            "비활동·과체중·건강 걱정 → 고강도 전 의사",
+            "건강 상태가 활동을 제한하는지 의사에게 묻기",
+            "병·여행 뒤 낮은 수준에서 재시작",
+            "2025-12-04 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "65세 이상 4항목(매일 가벼운 활동, 근력·균형·유연성 주 2일, 150분/75분, 앉아 있는 시간)",
+            "GP 먼저 상의 조건(or 구조)",
+            "넘어짐 걱정 시 strength, balance and flexibility",
+            "가벼운 활동 정의와 예",
+            "중간 강도 talk but not sing, 고강도 few words",
+            "테니스 언급 없음",
+            "2024-08-15 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-children-and-young-people/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "5~18세 한 주 평균 하루 60분 이상 중간~고강도",
+            "여러 종류와 강도, 근육·뼈",
+            "중간 강도 예 'football or tennis'",
+            "중간 강도 설명(심박·숨·더워짐)",
+            "장애 아동 근력·균형 주 3회",
+            "2024-10-23 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/tips-getting-and-staying-active-you-age",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "신발: 잘 맞고 받쳐 주고 nonskid soles",
+            "옷: 움직이기 편함",
+            "워밍업·쿨다운으로 부상 예방",
+            "낮은 강도로 시작해 빈도·강도·시간을 서서히 늘리기",
+            "기기(걸음 수 측정기)나 손 기록, 매일 기록이 주간 목표 진행에 유용",
+            "증상별 중단 목록 없음",
+            "2025-01-14 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "999 기준 5항목('Call 999 if' 각각 단독, 호흡 항목은 gasping, choking or not able to get words out)",
+            "피부색 항목의 손바닥 각주, 직접 운전 금지",
+            "111 기준 3항목(갑자기 평소보다 숨참 / 가슴 통증+메스꺼움·구토 / 가슴 통증+빠름·느림·건너뜀·fluttering)",
+            "2026-03-31 검토, 다음 2029-03-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "999/A&E 4항목",
+            "111 'You've had an injury and' 6항목",
+            "GP 기준(getting worse or not feeling better)",
+            "After 2 weeks, most sprains and strains will feel better",
+            "2024-04-23 검토, 다음 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:04:05+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json",
+        "contentHash": "b3c1a5df6bcb7c1a4942d865d06ccfcfa12409a3620695512ce9ce8d39b7c10b"
       },
       "checks": [],
       "deployment": {
@@ -64380,7 +65039,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64390,12 +65049,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 58 junior-senior author B (executor); Risky batch 58 fix author (executor)",
+      "readerQuestion": "아이와 시니어가 한 코트에서 함께 연습할 때 공·드릴·역할과 보호 원칙을 어떻게 맞출까?",
       "differentiation": null,
       "before": {
         "contentHash": "7a006d5bf862ed30d3950a4855e656033dbc73357cada4a00950b99616b965a6",
@@ -64405,18 +65064,149 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "79105bfe28041f1aa796a476108782c5129547a40937325908100be47a98e675",
-        "scores": {},
-        "score": null,
+        "contentHash": "c762ae251d11170ce02a277c67388cb4f5761eed729d58a66e4fbe1bdff0df7f",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "빨강 75%·주황 50%·초록 25% 느림(추정)",
+            "첫 레슨부터 serve, rally and score",
+            "코치의 느린 공 사용이 핵심",
+            "초록 코트 23.77×8.23m",
+            "Tennis Xpress는 느린 공으로 성인 입문",
+            "시니어 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "규칙 29: 25초·90초·세트 첫 게임 뒤와 타이브레이크 예외·120초·회복용 추가 시간 없음·3분 메디컬 타임아웃",
+            "부록 I 단계별 공 무게·지름·바운드·색 표시, 무압구는 2형 고지대 각주",
+            "부록 VIII 빨강·주황 코트 크기·네트 높이, 초록은 full size court, 라켓 길이 23/25/26인치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/safe-play/safe-play-policy-highlights-for-parents-and-players.html",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "일대일은 observable and interruptible location",
+            "개인 레슨 보호자 참관 허용",
+            "메시지에 보호자 사본",
+            "혈연 아닌 미성년자와 단독 차량 금지",
+            "학대 의심은 immediately to the local authorities and to the U.S. Center for SafeSport",
+            "정책 날짜 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://mohw.go.kr/menu.es?mid=a10711050100",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "누구든지 아동학대범죄를 알게 된 경우나 의심이 있는 경우 시도, 시군구 또는 수사기관에 신고할 수 있음",
+            "아동학대 신고전화 112",
+            "1391은 이 페이지에 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "65세 이상 4항목(매일 가벼운 활동, 근력·균형·유연성 주 2일, 150분/75분, 앉아 있는 시간)",
+            "GP 먼저 상의 조건(or 구조)",
+            "넘어짐 걱정 시 strength, balance and flexibility",
+            "가벼운 활동 정의와 예",
+            "중간 강도 talk but not sing, 고강도 few words",
+            "테니스 언급 없음",
+            "2024-08-15 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "2024-01-22 발표",
+            "measure success only by performance 압박 우려",
+            "참여와 노력으로 성공 재기, 자율성과 내적 동기",
+            "과훈련: 지속 피로·잠 문제·기분 변화 동반",
+            "원인 수정, 필요 시 정신건강 전문가",
+            "주 5~6일·연 2~3개월 휴식 수치는 이 발표문에 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "참가 전 신체검사 유용",
+            "Always warm up / Stay hydrated / Avoid playing when very tired or in pain / 장비 사용법",
+            "과사용 신호 4가지",
+            "overuse injuries ... as soon as possible",
+            "Most acute injuries should be evaluated by a doctor",
+            "symptom that persists or that affects their athletic performance → examined by a doctor",
+            "work through the pain 금지",
+            "win at all costs → can lead to injuries, 비현실적 기대",
+            "한 종목 연중 금지·휴식과 다른 종목·팀 수 제한",
+            "검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "999 기준 5항목('Call 999 if' 각각 단독, 호흡 항목은 gasping, choking or not able to get words out)",
+            "피부색 항목의 손바닥 각주, 직접 운전 금지",
+            "111 기준 3항목(갑자기 평소보다 숨참 / 가슴 통증+메스꺼움·구토 / 가슴 통증+빠름·느림·건너뜀·fluttering)",
+            "2026-03-31 검토, 다음 2029-03-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "999/A&E 4항목",
+            "111 'You've had an injury and' 6항목",
+            "GP 기준(getting worse or not feeling better)",
+            "After 2 weeks, most sprains and strains will feel better",
+            "2024-04-23 검토, 다음 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:04:05+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json",
+        "contentHash": "c762ae251d11170ce02a277c67388cb4f5761eed729d58a66e4fbe1bdff0df7f"
       },
       "checks": [],
       "deployment": {
@@ -64430,7 +65220,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64440,12 +65230,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 58 junior-senior author B (executor); Risky batch 58 fix author (executor)",
+      "readerQuestion": "주니어와 시니어의 연습 시간 배분은 왜 다르고, 한 주 안에서 테니스를 어디에 두어야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "ff4d8b984a56d49fcceb8b2ecf71457b5e940a9c621726c94f2642bf690a26ec",
@@ -64455,18 +65245,115 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "06e3f6c0a155546b430bc4b313001f25c2ef206975a95f25a5caa7e56ccf7cae",
-        "scores": {},
-        "score": null,
+        "contentHash": "bdefc681c29cd1b0260eed4a734a76b1c312d1df4966ba16e23b213f125ebe35",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-children-and-young-people/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "5~18세 한 주 평균 하루 60분 이상 중간~고강도",
+            "여러 종류와 강도, 근육·뼈",
+            "중간 강도 예 'football or tennis'",
+            "중간 강도 설명(심박·숨·더워짐)",
+            "장애 아동 근력·균형 주 3회",
+            "2024-10-23 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "65세 이상 4항목(매일 가벼운 활동, 근력·균형·유연성 주 2일, 150분/75분, 앉아 있는 시간)",
+            "GP 먼저 상의 조건(or 구조)",
+            "넘어짐 걱정 시 strength, balance and flexibility",
+            "가벼운 활동 정의와 예",
+            "중간 강도 talk but not sing, 고강도 few words",
+            "테니스 언급 없음",
+            "2024-08-15 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/physical-activity-basics/adding-older-adults",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "주간 권고(150/75분, 근력 2일, 한 발 서기 등 균형)",
+            "넘어질 위험 감소 이점",
+            "비활동·과체중·건강 걱정 → 고강도 전 의사",
+            "건강 상태가 활동을 제한하는지 의사에게 묻기",
+            "병·여행 뒤 낮은 수준에서 재시작",
+            "2025-12-04 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "참가 전 신체검사 유용",
+            "Always warm up / Stay hydrated / Avoid playing when very tired or in pain / 장비 사용법",
+            "과사용 신호 4가지",
+            "overuse injuries ... as soon as possible",
+            "Most acute injuries should be evaluated by a doctor",
+            "symptom that persists or that affects their athletic performance → examined by a doctor",
+            "work through the pain 금지",
+            "win at all costs → can lead to injuries, 비현실적 기대",
+            "한 종목 연중 금지·휴식과 다른 종목·팀 수 제한",
+            "검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/tips-getting-and-staying-active-you-age",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "신발: 잘 맞고 받쳐 주고 nonskid soles",
+            "옷: 움직이기 편함",
+            "워밍업·쿨다운으로 부상 예방",
+            "낮은 강도로 시작해 빈도·강도·시간을 서서히 늘리기",
+            "기기(걸음 수 측정기)나 손 기록, 매일 기록이 주간 목표 진행에 유용",
+            "증상별 중단 목록 없음",
+            "2025-01-14 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "999 기준 5항목('Call 999 if' 각각 단독, 호흡 항목은 gasping, choking or not able to get words out)",
+            "피부색 항목의 손바닥 각주, 직접 운전 금지",
+            "111 기준 3항목(갑자기 평소보다 숨참 / 가슴 통증+메스꺼움·구토 / 가슴 통증+빠름·느림·건너뜀·fluttering)",
+            "2026-03-31 검토, 다음 2029-03-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:04:05+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json",
+        "contentHash": "bdefc681c29cd1b0260eed4a734a76b1c312d1df4966ba16e23b213f125ebe35"
       },
       "checks": [],
       "deployment": {
@@ -64480,7 +65367,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64490,12 +65377,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 58 junior-senior author B (executor); Risky batch 58 fix author (executor)",
+      "readerQuestion": "점수가 걸린 긴장되는 경기에서 주니어와 시니어는 각각 무엇을 미리 정하고 언제 멈춰야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "14ffeb60d17a30852402119f2e649e92811fa192e65568bbc3f4cebce8b74842",
@@ -64505,18 +65392,123 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "529469884de645d3ded745b0841e198daa4e0426d63d549a56f9221f66089ce0",
-        "scores": {},
-        "score": null,
+        "contentHash": "2d5e73ac4c0ef87e28f607dfb729344d19b1c168077296360b7c37f120455788",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "2024-01-22 발표",
+            "measure success only by performance 압박 우려",
+            "참여와 노력으로 성공 재기, 자율성과 내적 동기",
+            "과훈련: 지속 피로·잠 문제·기분 변화 동반",
+            "원인 수정, 필요 시 정신건강 전문가",
+            "주 5~6일·연 2~3개월 휴식 수치는 이 발표문에 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "참가 전 신체검사 유용",
+            "Always warm up / Stay hydrated / Avoid playing when very tired or in pain / 장비 사용법",
+            "과사용 신호 4가지",
+            "overuse injuries ... as soon as possible",
+            "Most acute injuries should be evaluated by a doctor",
+            "symptom that persists or that affects their athletic performance → examined by a doctor",
+            "work through the pain 금지",
+            "win at all costs → can lead to injuries, 비현실적 기대",
+            "한 종목 연중 금지·휴식과 다른 종목·팀 수 제한",
+            "검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "65세 이상 4항목(매일 가벼운 활동, 근력·균형·유연성 주 2일, 150분/75분, 앉아 있는 시간)",
+            "GP 먼저 상의 조건(or 구조)",
+            "넘어짐 걱정 시 strength, balance and flexibility",
+            "가벼운 활동 정의와 예",
+            "중간 강도 talk but not sing, 고강도 few words",
+            "테니스 언급 없음",
+            "2024-08-15 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/physical-activity-basics/adding-older-adults",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "주간 권고(150/75분, 근력 2일, 한 발 서기 등 균형)",
+            "넘어질 위험 감소 이점",
+            "비활동·과체중·건강 걱정 → 고강도 전 의사",
+            "건강 상태가 활동을 제한하는지 의사에게 묻기",
+            "병·여행 뒤 낮은 수준에서 재시작",
+            "2025-12-04 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "규칙 29: 25초·90초·세트 첫 게임 뒤와 타이브레이크 예외·120초·회복용 추가 시간 없음·3분 메디컬 타임아웃",
+            "부록 I 단계별 공 무게·지름·바운드·색 표시, 무압구는 2형 고지대 각주",
+            "부록 VIII 빨강·주황 코트 크기·네트 높이, 초록은 full size court, 라켓 길이 23/25/26인치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "서기·앉기·눕기, 코로 들이쉬고 입으로 내쉬기",
+            "1~5 세기, 처음엔 5까지 못 셀 수 있음",
+            "최소 5분, 매일 할 때 가장 도움",
+            "2026-06-12 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "999 기준 5항목('Call 999 if' 각각 단독, 호흡 항목은 gasping, choking or not able to get words out)",
+            "피부색 항목의 손바닥 각주, 직접 운전 금지",
+            "111 기준 3항목(갑자기 평소보다 숨참 / 가슴 통증+메스꺼움·구토 / 가슴 통증+빠름·느림·건너뜀·fluttering)",
+            "2026-03-31 검토, 다음 2029-03-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:04:05+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json",
+        "contentHash": "2d5e73ac4c0ef87e28f607dfb729344d19b1c168077296360b7c37f120455788"
       },
       "checks": [],
       "deployment": {
@@ -64530,7 +65522,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64540,12 +65532,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 58 junior-senior author B (executor); Risky batch 58 fix author (executor)",
+      "readerQuestion": "주니어와 시니어의 세션을 기록할 때 매번 무엇을 적고 한 주에 무엇을 합계 내야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "412b4c7faf055ba01e9f0fdaafc743e5cd9b12a7e87ceb0b44ef59c5e2cedde1",
@@ -64555,18 +65547,156 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "12d7e92e7ea98398fd05790830b8ef16e5fa61a75addb18cfc34dde4bf21cc1d",
-        "scores": {},
-        "score": null,
+        "contentHash": "197d9ddca47e2e21c6c0610f7e26c1b4a0e25e11066941a5a6d8ee02cc5aff2b",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/tips-getting-and-staying-active-you-age",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "신발: 잘 맞고 받쳐 주고 nonskid soles",
+            "옷: 움직이기 편함",
+            "워밍업·쿨다운으로 부상 예방",
+            "낮은 강도로 시작해 빈도·강도·시간을 서서히 늘리기",
+            "기기(걸음 수 측정기)나 손 기록, 매일 기록이 주간 목표 진행에 유용",
+            "증상별 중단 목록 없음",
+            "2025-01-14 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/a-guide-to-safety-for-young-athletes",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "참가 전 신체검사 유용",
+            "Always warm up / Stay hydrated / Avoid playing when very tired or in pain / 장비 사용법",
+            "과사용 신호 4가지",
+            "overuse injuries ... as soon as possible",
+            "Most acute injuries should be evaluated by a doctor",
+            "symptom that persists or that affects their athletic performance → examined by a doctor",
+            "work through the pain 금지",
+            "win at all costs → can lead to injuries, 비현실적 기대",
+            "한 종목 연중 금지·휴식과 다른 종목·팀 수 제한",
+            "검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://aap.org/en/news-room/news-releases/aap/2023/american-academy-of-pediatrics-highlights-causes-of-injury-overtraining-and-burnout-in-youth-sports",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "2024-01-22 발표",
+            "measure success only by performance 압박 우려",
+            "참여와 노력으로 성공 재기, 자율성과 내적 동기",
+            "과훈련: 지속 피로·잠 문제·기분 변화 동반",
+            "원인 수정, 필요 시 정신건강 전문가",
+            "주 5~6일·연 2~3개월 휴식 수치는 이 발표문에 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/growing-the-game/itf-tennis-play-and-stay/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "빨강 75%·주황 50%·초록 25% 느림(추정)",
+            "첫 레슨부터 serve, rally and score",
+            "코치의 느린 공 사용이 핵심",
+            "초록 코트 23.77×8.23m",
+            "Tennis Xpress는 느린 공으로 성인 입문",
+            "시니어 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-children-and-young-people/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "5~18세 한 주 평균 하루 60분 이상 중간~고강도",
+            "여러 종류와 강도, 근육·뼈",
+            "중간 강도 예 'football or tennis'",
+            "중간 강도 설명(심박·숨·더워짐)",
+            "장애 아동 근력·균형 주 3회",
+            "2024-10-23 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "65세 이상 4항목(매일 가벼운 활동, 근력·균형·유연성 주 2일, 150분/75분, 앉아 있는 시간)",
+            "GP 먼저 상의 조건(or 구조)",
+            "넘어짐 걱정 시 strength, balance and flexibility",
+            "가벼운 활동 정의와 예",
+            "중간 강도 talk but not sing, 고강도 few words",
+            "테니스 언급 없음",
+            "2024-08-15 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/physical-activity-basics/adding-older-adults",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "주간 권고(150/75분, 근력 2일, 한 발 서기 등 균형)",
+            "넘어질 위험 감소 이점",
+            "비활동·과체중·건강 걱정 → 고강도 전 의사",
+            "건강 상태가 활동을 제한하는지 의사에게 묻기",
+            "병·여행 뒤 낮은 수준에서 재시작",
+            "2025-12-04 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "999/A&E 4항목",
+            "111 'You've had an injury and' 6항목",
+            "GP 기준(getting worse or not feeling better)",
+            "After 2 weeks, most sprains and strains will feel better",
+            "2024-04-23 검토, 다음 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "checkedAt": "2026-12-25T04:00:00+09:00",
+          "claims": [
+            "999 기준 5항목('Call 999 if' 각각 단독, 호흡 항목은 gasping, choking or not able to get words out)",
+            "피부색 항목의 손바닥 각주, 직접 운전 금지",
+            "111 기준 3항목(갑자기 평소보다 숨참 / 가슴 통증+메스꺼움·구토 / 가슴 통증+빠름·느림·건너뜀·fluttering)",
+            "2026-03-31 검토, 다음 2029-03-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:04:05+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch58-FIX-editorial-review.json",
+        "contentHash": "197d9ddca47e2e21c6c0610f7e26c1b4a0e25e11066941a5a6d8ee02cc5aff2b"
       },
       "checks": [],
       "deployment": {
@@ -64580,7 +65710,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
