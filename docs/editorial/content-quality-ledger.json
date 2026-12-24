@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:09:37.307Z",
+  "updatedAt": "2026-12-24T02:23:41.159Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -31011,9 +31011,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 50 tennis-elbow author (executor); Risky batch 50 fix author (executor)",
+      "readerQuestion": "테니스를 막 시작했는데 팔꿈치 바깥쪽 신호를 놓치지 않으려면 언제 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "998c46b157c490f6866740bb0b2b5e2d7aef40f934d24bf189135ffb8092419b",
@@ -31023,18 +31023,112 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "229f66d0d0138420f6021ac9b145d1d8b8174ad58f267c6b8c7ab5cf60ca7f07",
-        "scores": {},
-        "score": null,
+        "contentHash": "127dfb87f58528b92c5c3e0a26fea891f1b7e823ec83d9a5a3fbb5fe8865c066",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "2022-04-27 게재",
+            "새 압력구 선택, old·wet·pressureless 공 피하기(수정 후 번역 정확)",
+            "너무 작거나 큰 그립은 비틀림을 막으려고 라켓을 너무 꽉 쥐게 함",
+            "유연한 라켓은 빗맞은 공에서 팔에 부드러움, 비교적 낮은 장력이 팔에 나음",
+            "백핸드가 대개 통증 유발",
+            "몸 앞 타점, 곧고 단단한 손목",
+            "훈련량 점진 증가, 워밍업·스트레칭",
+            "예방이 항상 가능하지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "Bauer·Tillman, 2017",
+            "올바른 그립 크기 선택과 쥐는 기술에 대한 전문가 상담(본문은 둘을 합쳐 요약)",
+            "팔꿈치 통증 시 활동 중단",
+            "팔꿈치 병변 최소 43가지, 오진이 흔한 문제"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "증상이 서서히 생김, 바깥쪽 통증·화끈거림, 약한 쥐는 힘, 라켓 쥐기·렌치·악수에서 악화",
+            "대부분 30~50세",
+            "더 단단한 라켓·느슨한 줄이 전완 부담을 줄이는 경우가 많음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/tennis-elbow/symptoms-causes/syc-20351987",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "통증이 전완·손목으로 퍼짐",
+            "악수·쥐기, 문손잡이, 커피잔 들기 어려움",
+            "30~60세에 가장 흔함",
+            "특히 백핸드를 나쁜 자세로"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "증상을 악화시키는 활동 피하거나 줄이기",
+            "최소 2주 휴식·자가 관리 후에도 아프면 GP",
+            "6주 자가 관리 후 물리치료",
+            "2024-05-31 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "응급: 비정상적 각도·심한 변형, 뼈가 보임",
+            "가능한 빨리: 갑작스러운 손상(특히 뚝 소리), 심한 통증·붓기·멍, 움직이기·손바닥 돌리기 어려움",
+            "예약: 집 관리 후에도 지속, 쓰지 않을 때 통증, 붉어짐·붓기·통증 악화"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "팔·손가락 따끔거림은 목 신경 압박(경추증)이나 손목터널증후군 같은 다른 상태 시사",
+            "코치에게 기술·라켓 그립 크기 조언",
+            "2025년 4월 발행"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T11:22:51+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json",
+        "contentHash": "127dfb87f58528b92c5c3e0a26fea891f1b7e823ec83d9a5a3fbb5fe8865c066"
       },
       "checks": [],
       "deployment": {
@@ -31048,7 +31142,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -31062,9 +31156,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 50 tennis-elbow author (executor)",
+      "readerQuestion": "팔꿈치가 가끔 신경 쓰이는데 코트 첫 20분을 어떻게 나누고, 언제 멈춰야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "e9bd9ae6f71344c422613a93a35a6129ef2a99eb174b7577df099487567b0475",
@@ -31074,18 +31168,109 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "0b7c74d75c1a9d756a2ef83d2f6e7960e5b52dadfa7fcf0cfcb26862fb842cd7",
-        "scores": {},
-        "score": null,
+        "contentHash": "cd66d109d5b836929c36a539f67251690975df6f48cbba49f69d91ea0df05e7a",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "훈련량 점진 증가, 워밍업·스트레칭",
+            "몸 앞 타점, 곧고 단단한 손목",
+            "백핸드가 대개 통증 유발",
+            "예방이 항상 가능하지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "새 활동은 천천히 시작, 강도는 천천히",
+            "팔꿈치 통증 시 활동 중단"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "활동 피하거나 줄이기",
+            "2주 자가 관리 후 GP",
+            "6주 가정 치료 후 물리치료 도움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "약한 쥐는 힘, 라켓 쥐기 등 전완 활동에서 악화",
+            "전완 뒤쪽 중심 보호대가 근육·힘줄을 쉬게 해 증상 완화"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/tennis-elbow/symptoms-causes/syc-20351987",
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "쥐기·문손잡이·커피잔 들기 어려움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "응급: 비정상적 각도·심한 변형, 뼈가 보임",
+            "가능한 빨리: 갑작스러운 손상(특히 뚝 소리), 심한 통증·붓기·멍, 움직이기·손바닥 돌리기 어려움",
+            "예약: 집 관리 후에도 지속, 쓰지 않을 때 통증, 붉어짐·붓기·통증 악화"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "팔·손가락 따끔거림은 목 신경 압박(경추증)이나 손목터널증후군 같은 다른 상태 시사",
+            "2025년 4월 발행"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "활동을 서서히 늘려 힘줄과 근육이 강해지게 하는 것이 중요"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T11:17:43+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json",
+        "contentHash": "cd66d109d5b836929c36a539f67251690975df6f48cbba49f69d91ea0df05e7a"
       },
       "checks": [],
       "deployment": {
@@ -31099,7 +31284,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -31113,9 +31298,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 50 tennis-elbow author (executor); Risky batch 50 fix author (executor)",
+      "readerQuestion": "입문자와 구력 있는 동호인은 팔꿈치 신호가 올 때 각각 무엇을 먼저 돌아봐야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "5abf028d7d5c420730a9acbee3830726c9b319fce14477cdef749f1155b419e6",
@@ -31125,18 +31310,111 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ce2a37889cadccba2f2a553cad156a4515346a0ba94bd17ecf91e6bb6e8edc62",
-        "scores": {},
-        "score": null,
+        "contentHash": "788f8c70df9bca0eb4a0eb8c0707a93ac2cf2263ebe5e51c5893a2ed45de1fae",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "팔꿈치 힘줄 부상을 겪기 쉬운 사람의 특성: 35세 이상, 주 3회 이상 높은 활동량, 1회 30분 이상, 부담이 큰 기술, 낮은 체력(원문 확인, 본문 수치 일치)",
+            "양손 백핸드가 팔꿈치 부담을 크게 줄이고 부상 가능성 낮춤",
+            "새 활동은 천천히, 강도도 천천히",
+            "테니스 원인은 5%, 대부분 망치·드라이버 같은 도구 과사용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/tennis-elbow/symptoms-causes/syc-20351987",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "라켓 스포츠가 위험을 높이고 나쁜 자세·장비가 더 높임",
+            "하루 2시간 넘는 플레이가 위험을 높임",
+            "백핸드를 나쁜 자세로",
+            "30~60세",
+            "배관공·페인트공·목수·정육점·요리사"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "라켓 스포츠에서 부적절한 스트로크 기술과 장비가 위험 요인일 수 있음",
+            "30~50세",
+            "페인트공·배관공·목수, 자동차 노동자·요리사·정육점이 더 자주 걸림",
+            "더 단단한 라켓·느슨한 줄"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "백핸드가 대개 통증 유발",
+            "너무 작거나 큰 그립",
+            "유연한 라켓·비교적 낮은 장력",
+            "훈련량 점진 증가",
+            "양손 백핸드 장단점은 코치와 상의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "증상을 악화시키는 활동 피하거나 줄이기",
+            "최소 2주 휴식·자가 관리 후에도 아프면 GP",
+            "6주 자가 관리 후 물리치료",
+            "2024-05-31 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "응급: 비정상적 각도·심한 변형, 뼈가 보임",
+            "가능한 빨리: 갑작스러운 손상(특히 뚝 소리), 심한 통증·붓기·멍, 움직이기·손바닥 돌리기 어려움",
+            "예약: 집 관리 후에도 지속, 쓰지 않을 때 통증, 붉어짐·붓기·통증 악화"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "팔·손가락 따끔거림은 목 신경 압박(경추증)이나 손목터널증후군 같은 다른 상태 시사",
+            "코치에게 기술·라켓 그립 크기 조언",
+            "2025년 4월 발행"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T11:22:51+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json",
+        "contentHash": "788f8c70df9bca0eb4a0eb8c0707a93ac2cf2263ebe5e51c5893a2ed45de1fae"
       },
       "checks": [],
       "deployment": {
@@ -31150,7 +31428,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -31164,9 +31442,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 50 tennis-elbow author (executor)",
+      "readerQuestion": "경기 중 팔꿈치가 불편했을 때 무엇을 적어 두고, 그 기록으로 언제 경기를 줄이거나 진료를 받아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "a64814a0f75f7c3232ccb7f079bc7b787e0eefc94698914f8556ccec54338596",
@@ -31176,18 +31454,102 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f9a182e53ccc5ad4646c1f522b3ff0c68d2b95e3e730cf6bb4b0f98367415380",
-        "scores": {},
-        "score": null,
+        "contentHash": "c5ce5636e107c4d6995e198fd62d1046edbbddb317974a8c7ffb4d5bc8cf7f00",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "활동 피하거나 줄이기",
+            "2주 자가 관리 후 GP",
+            "6주 후 물리치료 도움",
+            "대개 쉬면 낫지만 1년 넘게 지속 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/tennis-elbow/symptoms-causes/syc-20351987",
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "전완·손목으로 퍼짐",
+            "쥐기·문손잡이·커피잔",
+            "하루 2시간 넘는 플레이",
+            "백핸드를 나쁜 자세로"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "증상이 서서히 생김",
+            "회복 첫 단계: 몇 주간 운동·중노동 중단 또는 감소",
+            "악수에서 악화"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "백핸드가 대개 통증 유발",
+            "그립 크기·줄 장력·라켓·공 상태"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "응급: 비정상적 각도·심한 변형, 뼈가 보임",
+            "가능한 빨리: 갑작스러운 손상(특히 뚝 소리), 심한 통증·붓기·멍, 움직이기·손바닥 돌리기 어려움",
+            "예약: 집 관리 후에도 지속, 쓰지 않을 때 통증, 붉어짐·붓기·통증 악화"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "팔·손가락 따끔거림은 목 신경 압박(경추증)이나 손목터널증후군 같은 다른 상태 시사",
+            "2025년 4월 발행"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "전문 코치에게 기술·라켓 그립 크기 조언 받기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T11:17:43+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-E1-editorial-review.json",
+        "contentHash": "c5ce5636e107c4d6995e198fd62d1046edbbddb317974a8c7ffb4d5bc8cf7f00"
       },
       "checks": [],
       "deployment": {
@@ -31201,7 +31563,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -31215,9 +31577,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 50 tennis-elbow author (executor); Risky batch 50 fix author (executor)",
+      "readerQuestion": "팔꿈치가 뻐근할 때 동호인이 반복하기 쉬운 실수는 무엇이고 대신 무엇을 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3977428782903cd93dec953a56d280dcf2f46e93335addf5ab2fa367a0c391f6",
@@ -31227,18 +31589,106 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "9a19eafc5e5fd400d4ce9902fb8cb0629821199427769138d6b3eb87309442fe",
-        "scores": {},
-        "score": null,
+        "contentHash": "375388dc2a5293019a285d6008bd392161c4a3e05c8d15492c881504288fbd2b",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "회복 첫 단계: 몇 주간 스포츠·통증 유발 활동 중단 또는 감소(원문 확인)",
+            "전완 뒤쪽 중심 보호대가 근육·힘줄을 쉬게 해 증상 완화(원문 확인)",
+            "보호대를 차고 평소처럼 쳐도 된다는 언급 없음(확인)",
+            "더 단단한 라켓·느슨한 줄"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "활동 시 엘보 클래스프 착용 가능, 착용 중 일시적 완화, 통증을 악화시키는 활동 때만 착용(원문 확인)",
+            "평소 양을 유지해도 된다는 언급 없음(확인)",
+            "활동을 서서히 늘려 힘줄·근육 강화",
+            "팔·손가락 따끔거림은 경추증·손목터널증후군 같은 다른 상태 시사",
+            "2025년 4월 발행"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "완전 휴식이 필요한 경우와 훈련 조정·경기 중단으로 조절되는 경우",
+            "유연한 라켓·비교적 낮은 장력",
+            "새 압력구 선택, old·wet·pressureless 공 피하기(수정 후 번역 정확)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "강도 천천히, 통증 시 활동 중단",
+            "팔꿈치 병변 최소 43가지",
+            "대부분 망치·드라이버 같은 도구 과사용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/tennis-elbow/symptoms-causes/syc-20351987",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "과사용·근육 긴장과 연결되나 원인이 잘 밝혀지지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "증상을 악화시키는 활동 피하거나 줄이기",
+            "최소 2주 휴식·자가 관리 후에도 아프면 GP",
+            "6주 자가 관리 후 물리치료",
+            "2024-05-31 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "응급: 비정상적 각도·심한 변형, 뼈가 보임",
+            "가능한 빨리: 갑작스러운 손상(특히 뚝 소리), 심한 통증·붓기·멍, 움직이기·손바닥 돌리기 어려움",
+            "예약: 집 관리 후에도 지속, 쓰지 않을 때 통증, 붉어짐·붓기·통증 악화"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T11:22:51+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json",
+        "contentHash": "375388dc2a5293019a285d6008bd392161c4a3e05c8d15492c881504288fbd2b"
       },
       "checks": [],
       "deployment": {
@@ -31252,7 +31702,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -31266,9 +31716,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 50 shoulder author (executor)",
+      "readerQuestion": "서브·스매시를 처음 배우기 전에 어깨 상태를 어떻게 점검하고, 어떤 경우에 레슨보다 진료를 먼저 받아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "4158b35648c1663d8ec733826a493679a5c717c22c70589bfc352e3777ed4b4d",
@@ -31278,18 +31728,103 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "fb641252cdacb511ba920e4d6d9eb59c99d4286f88f8f8f5ee8e126c6d2b3a53",
-        "scores": {},
-        "score": null,
+        "contentHash": "74a20a266c643c044008b38a713f8b06c1d5114692ad900b483e34e899f68100",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "수영·야구·테니스·배구 등 머리 위로 팔을 쓰는 젊은 선수가 특히 위험(원문 확인)",
+            "팔을 들 때·내릴 때 통증, 통증은 대개 밤에 가장 심함(원문 확인)",
+            "환자들이 초기에 치료를 받지 않는 경우가 많음(원문 확인)",
+            "검토 날짜 표시 없음(확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "어깨 깊은 곳의 둔한 통증, 수면 방해, 머리 빗기·등 뒤로 손 뻗기 어려움, 팔 힘 빠짐(원문 확인)",
+            "부상 직후 팔에 힘이 빠지면 바로 진료(원문 확인)",
+            "테니스는 특정 손상이 흔한 운동 예시, 회전근개 파열은 50세 이상에서 가장 흔함, 2025-05-22 게시(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "차가운 근육은 다치기 쉬움, 3~5분 몸 데우기, 스트레칭 30초 유지(원문 확인)",
+            "서브·스매시 때 허리를 불필요하게 젖히지 말고 무릎 굽히고 뒤꿈치 들기(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "빈도·강도·시간을 천천히 늘리기, 정기적인 휴식일(원문 확인)",
+            "피로·심한 근육통·통증은 운동하지 않을 이유(원문 확인)",
+            "쿨다운은 웜업의 두 배, 최소 10분 강도 낮추기, 통증이 생길 만큼 늘이지 않고 반동 금지(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "자격 있는 코치에게 배우기, 한 가지 샷의 지나친 반복 피하기와 그라운드스트로크·서브·리턴·스매시·발리 고르게 연습(원문 확인)",
+            "신체 능력에 맞는 라켓, 팔·어깨 문제가 있으면 라켓·텐션 전문가 조언, 관절 부상 이력이면 테이핑·보조기 조언(원문 확인)",
+            "부상 시 경기 중단, 완전히 재활한 뒤 복귀, 1999년 작성·2008년 재발간(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "부드럽게 계속 움직이기, 어깨를 완전히 쓰지 않으면 낫지 않을 수 있음, 악화 활동·스스로 만든 강한 운동·무거운 기구 피하기(원문 확인)",
+            "냉찜질·온찜질 각각 최대 20분, 파라세타몰·이부프로펜(원문 확인)",
+            "2주 기준, 긴급 GP/NHS 111 신호 9가지(원문 확인), 2023-05-22 검토·2026-05-22 검토 예정일 경과(확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://hiowhealthcare.nhs.uk/msk/self-help/shoulder",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "크게 다쳤거나 통증이 매우 심하면 응급실(원문 확인)",
+            "일을 짧게 나눠 자주 쉬며 하기, 6주 자가관리 뒤 개선 없으면 GP·물리치료사(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T11:17:43+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json",
+        "contentHash": "74a20a266c643c044008b38a713f8b06c1d5114692ad900b483e34e899f68100"
       },
       "checks": [],
       "deployment": {
@@ -31303,7 +31838,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -31317,9 +31852,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 50 shoulder author (executor)",
+      "readerQuestion": "서브를 집중해서 연습하는 날, 어깨 신호를 확인하며 20분을 어떻게 나누고 언제 멈춰야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f6457ca62e2ed7b63a6f58d79378f4657a0e0f55c06d785d05c4be798d98dbce",
@@ -31329,18 +31864,111 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "9b9b713ced8e9ce19f3355464064f9a08e524b3f072a174f6f14c7cfbe61b9bd",
-        "scores": {},
-        "score": null,
+        "contentHash": "260e25f978150beda4e190109977cc45e8bf4853380d5cb29cc7b2c9e95033d9",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "차가운 근육은 다치기 쉬움, 3~5분 몸 데우기, 스트레칭 30초 유지(원문 확인)",
+            "서브·스매시 때 허리를 불필요하게 젖히지 말고 무릎 굽히고 뒤꿈치 들기(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--the-10-minute-warm-up.html",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "10단계 워밍업: 미니 테니스로 시작, 9단계 서브·리턴·다음 샷, 10단계 역할 교대(원문 확인)",
+            "2021-01-26 게시, 어깨 언급 없음(확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "자격 있는 코치에게 배우기, 한 가지 샷의 지나친 반복 피하기와 그라운드스트로크·서브·리턴·스매시·발리 고르게 연습(원문 확인)",
+            "신체 능력에 맞는 라켓, 팔·어깨 문제가 있으면 라켓·텐션 전문가 조언, 관절 부상 이력이면 테이핑·보조기 조언(원문 확인)",
+            "부상 시 경기 중단, 완전히 재활한 뒤 복귀, 1999년 작성·2008년 재발간(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "빈도·강도·시간을 천천히 늘리기, 정기적인 휴식일(원문 확인)",
+            "피로·심한 근육통·통증은 운동하지 않을 이유(원문 확인)",
+            "쿨다운은 웜업의 두 배, 최소 10분 강도 낮추기, 통증이 생길 만큼 늘이지 않고 반동 금지(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "부상·수술 뒤 의사 감독 아래 하는 컨디셔닝 프로그램, 회복 뒤 유지 프로그램으로 이어갈 수 있음(원문 확인)",
+            "운동 중 통증이 없어야 하고 통증이 있으면 의사·물리치료사와 상의(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "부드럽게 계속 움직이기, 어깨를 완전히 쓰지 않으면 낫지 않을 수 있음, 악화 활동·스스로 만든 강한 운동·무거운 기구 피하기(원문 확인)",
+            "냉찜질·온찜질 각각 최대 20분, 파라세타몰·이부프로펜(원문 확인)",
+            "2주 기준, 긴급 GP/NHS 111 신호 9가지(원문 확인), 2023-05-22 검토·2026-05-22 검토 예정일 경과(확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://hiowhealthcare.nhs.uk/msk/self-help/shoulder",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "크게 다쳤거나 통증이 매우 심하면 응급실(원문 확인)",
+            "일을 짧게 나눠 자주 쉬며 하기, 6주 자가관리 뒤 개선 없으면 GP·물리치료사(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "어깨 깊은 곳의 둔한 통증, 수면 방해, 머리 빗기·등 뒤로 손 뻗기 어려움, 팔 힘 빠짐(원문 확인)",
+            "부상 직후 팔에 힘이 빠지면 바로 진료(원문 확인)",
+            "테니스는 특정 손상이 흔한 운동 예시, 회전근개 파열은 50세 이상에서 가장 흔함, 2025-05-22 게시(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T11:17:43+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json",
+        "contentHash": "260e25f978150beda4e190109977cc45e8bf4853380d5cb29cc7b2c9e95033d9"
       },
       "checks": [],
       "deployment": {
@@ -31354,7 +31982,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -31368,9 +31996,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 50 shoulder author (executor)",
+      "readerQuestion": "초보자와 경기가 잦은 중급자는 어깨 부담이 쌓이는 지점이 어떻게 다르고, 지금 단계에서 무엇부터 바꿔야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "b465518e636cf0d1b8290a3c12ff383607685a1fb80bd7240e369e24ea273810",
@@ -31380,18 +32008,113 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "beac61b8050d60891bf5c75d627544fb7b76fb26b292c2b9a0f0d390abfcc760",
-        "scores": {},
-        "score": null,
+        "contentHash": "7016060745c60a78bcb344ae4fa66170140f39ee809112292f5d8ab35bf737bd",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "어깨 깊은 곳의 둔한 통증, 수면 방해, 머리 빗기·등 뒤로 손 뻗기 어려움, 팔 힘 빠짐(원문 확인)",
+            "부상 직후 팔에 힘이 빠지면 바로 진료(원문 확인)",
+            "테니스는 특정 손상이 흔한 운동 예시, 회전근개 파열은 50세 이상에서 가장 흔함, 2025-05-22 게시(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.csp.org.uk/conditions/shoulder-pain/causes-shoulder-pain",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "중년에 회전근개 힘줄 통증이 흔함(원문 확인)",
+            "2019-09-25 마지막 검토(확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "수영·야구·테니스·배구 등 머리 위로 팔을 쓰는 젊은 선수가 특히 위험(원문 확인)",
+            "팔을 들 때·내릴 때 통증, 통증은 대개 밤에 가장 심함(원문 확인)",
+            "환자들이 초기에 치료를 받지 않는 경우가 많음(원문 확인)",
+            "검토 날짜 표시 없음(확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "차가운 근육은 다치기 쉬움, 3~5분 몸 데우기, 스트레칭 30초 유지(원문 확인)",
+            "서브·스매시 때 허리를 불필요하게 젖히지 말고 무릎 굽히고 뒤꿈치 들기(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "빈도·강도·시간을 천천히 늘리기, 정기적인 휴식일(원문 확인)",
+            "피로·심한 근육통·통증은 운동하지 않을 이유(원문 확인)",
+            "쿨다운은 웜업의 두 배, 최소 10분 강도 낮추기, 통증이 생길 만큼 늘이지 않고 반동 금지(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "자격 있는 코치에게 배우기, 한 가지 샷의 지나친 반복 피하기와 그라운드스트로크·서브·리턴·스매시·발리 고르게 연습(원문 확인)",
+            "신체 능력에 맞는 라켓, 팔·어깨 문제가 있으면 라켓·텐션 전문가 조언, 관절 부상 이력이면 테이핑·보조기 조언(원문 확인)",
+            "부상 시 경기 중단, 완전히 재활한 뒤 복귀, 1999년 작성·2008년 재발간(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "부드럽게 계속 움직이기, 어깨를 완전히 쓰지 않으면 낫지 않을 수 있음, 악화 활동·스스로 만든 강한 운동·무거운 기구 피하기(원문 확인)",
+            "냉찜질·온찜질 각각 최대 20분, 파라세타몰·이부프로펜(원문 확인)",
+            "2주 기준, 긴급 GP/NHS 111 신호 9가지(원문 확인), 2023-05-22 검토·2026-05-22 검토 예정일 경과(확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://hiowhealthcare.nhs.uk/msk/self-help/shoulder",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "크게 다쳤거나 통증이 매우 심하면 응급실(원문 확인)",
+            "일을 짧게 나눠 자주 쉬며 하기, 6주 자가관리 뒤 개선 없으면 GP·물리치료사(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T11:17:43+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json",
+        "contentHash": "7016060745c60a78bcb344ae4fa66170140f39ee809112292f5d8ab35bf737bd"
       },
       "checks": [],
       "deployment": {
@@ -31405,7 +32128,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -31419,9 +32142,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 50 shoulder author (executor); Risky batch 50 fix author (executor)",
+      "readerQuestion": "경기 중 어깨가 불편해질 때, 서브 게임 수와 함께 무엇을 언제 적어 두면 다음 경기와 진료에 쓸 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "650b8f7fb70e55a6118f26f93af3d8f0aca046737ec0d81c610520421b292777",
@@ -31431,18 +32154,109 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d3c9ddbb88c19692658d918f9315eade9e8c3b6be41bd8c45f2394fc6420b4a3",
-        "scores": {},
-        "score": null,
+        "contentHash": "6f8f2041373f68f03ff39b7de86d31937342f72f2f730d6021c583bc601fe415",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "규칙 10: 각 세트 첫째·셋째 및 이후 홀수 게임 뒤 엔드 교체, 세트 게임 수가 짝수면 다음 세트 첫 게임 뒤 교체(원문 확인)",
+            "규칙 29(a): 게임 뒤 엔드 교체 시 최대 90초, 단 각 세트 첫 게임 뒤와 타이브레이크 중에는 휴식 없이 계속 진행하며 엔드 교체(원문 확인)",
+            "규칙 29(a): 각 세트가 끝나면 최대 120초 세트 휴식(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "테니스 등 머리 위로 팔을 쓰는 젊은 선수가 특히 위험",
+            "팔을 들 때·내릴 때 통증",
+            "통증은 대개 밤에 가장 심함",
+            "진행하면 힘·움직임 감소",
+            "검토 날짜 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "어깨 깊은 곳의 둔한 통증, 수면 방해, 머리 빗기·등 뒤로 손 뻗기 어려움, 팔 힘 빠짐",
+            "부상 직후 팔에 힘이 빠지면 바로 진료",
+            "테니스 등 특정 운동과 연관, 회전근개 파열은 50세 이상에서 가장 흔함",
+            "2025-05-22 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "빈도·강도·시간을 천천히 늘리기",
+            "피로·심한 근육통·통증은 운동하지 않을 이유",
+            "통증이 생길 만큼 늘이지 않기, 쿨다운은 웜업의 두 배·최소 10분"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "자격 있는 코치에게 배우기, 한 가지 샷의 지나친 반복 피하기",
+            "팔·어깨 부상이 있으면 라켓·텐션 전문가 조언",
+            "부상 시 경기 중단, 완전히 재활한 뒤 복귀",
+            "1999년 작성·2008년 재발간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "부드럽게 계속 움직이기, 악화 활동·스스로 만든 강한 운동 피하기",
+            "2주 기준·팔 움직이기 매우 어려우면 GP",
+            "긴급 GP/NHS 111 신호 9가지",
+            "2023-05-22 검토, 다음 검토 예정 2026-05-22(경과)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://hiowhealthcare.nhs.uk/msk/self-help/shoulder",
+          "checkedAt": "2026-12-24T11:25:00+09:00",
+          "claims": [
+            "크게 다쳤거나 통증이 매우 심하면 응급실",
+            "혹·붓기, 열과 함께 붉어진 피부, 부상 뒤 모양 변화·팔 들기 어려움은 서둘러 진료",
+            "6주 자가관리 뒤 개선 없으면 GP·물리치료사"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T11:22:51+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-FIX-editorial-review.json",
+        "contentHash": "6f8f2041373f68f03ff39b7de86d31937342f72f2f730d6021c583bc601fe415"
       },
       "checks": [],
       "deployment": {
@@ -31456,7 +32270,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -31470,9 +32284,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 50 shoulder author (executor)",
+      "readerQuestion": "어깨가 불편한데도 서브 연습에서 반복하는 습관은 무엇이고, 각각 무엇으로 바꿔 볼 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "9283a32a2af1a39d8d964e6e29b0812ff7a0cc29eb0bf0044216839e9661b346",
@@ -31482,18 +32296,113 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "054a987ad71027467468ac96c2fdaf8500d2008ac13297fe7370bb13cb0e8280",
-        "scores": {},
-        "score": null,
+        "contentHash": "1392b090a49141e2b87b63507db78940f0f49434904b65924386ca607d8e781b",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "부드럽게 계속 움직이기, 어깨를 완전히 쓰지 않으면 낫지 않을 수 있음, 악화 활동·스스로 만든 강한 운동·무거운 기구 피하기(원문 확인)",
+            "냉찜질·온찜질 각각 최대 20분, 파라세타몰·이부프로펜(원문 확인)",
+            "2주 기준, 긴급 GP/NHS 111 신호 9가지(원문 확인), 2023-05-22 검토·2026-05-22 검토 예정일 경과(확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "차가운 근육은 다치기 쉬움, 3~5분 몸 데우기, 스트레칭 30초 유지(원문 확인)",
+            "서브·스매시 때 허리를 불필요하게 젖히지 말고 무릎 굽히고 뒤꿈치 들기(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--the-10-minute-warm-up.html",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "10단계 워밍업: 미니 테니스로 시작, 9단계 서브·리턴·다음 샷, 10단계 역할 교대(원문 확인)",
+            "2021-01-26 게시, 어깨 언급 없음(확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "자격 있는 코치에게 배우기, 한 가지 샷의 지나친 반복 피하기와 그라운드스트로크·서브·리턴·스매시·발리 고르게 연습(원문 확인)",
+            "신체 능력에 맞는 라켓, 팔·어깨 문제가 있으면 라켓·텐션 전문가 조언, 관절 부상 이력이면 테이핑·보조기 조언(원문 확인)",
+            "부상 시 경기 중단, 완전히 재활한 뒤 복귀, 1999년 작성·2008년 재발간(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "수영·야구·테니스·배구 등 머리 위로 팔을 쓰는 젊은 선수가 특히 위험(원문 확인)",
+            "팔을 들 때·내릴 때 통증, 통증은 대개 밤에 가장 심함(원문 확인)",
+            "환자들이 초기에 치료를 받지 않는 경우가 많음(원문 확인)",
+            "검토 날짜 표시 없음(확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "빈도·강도·시간을 천천히 늘리기, 정기적인 휴식일(원문 확인)",
+            "피로·심한 근육통·통증은 운동하지 않을 이유(원문 확인)",
+            "쿨다운은 웜업의 두 배, 최소 10분 강도 낮추기, 통증이 생길 만큼 늘이지 않고 반동 금지(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://hiowhealthcare.nhs.uk/msk/self-help/shoulder",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "크게 다쳤거나 통증이 매우 심하면 응급실(원문 확인)",
+            "일을 짧게 나눠 자주 쉬며 하기, 6주 자가관리 뒤 개선 없으면 GP·물리치료사(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "어깨 깊은 곳의 둔한 통증, 수면 방해, 머리 빗기·등 뒤로 손 뻗기 어려움, 팔 힘 빠짐(원문 확인)",
+            "부상 직후 팔에 힘이 빠지면 바로 진료(원문 확인)",
+            "테니스는 특정 손상이 흔한 운동 예시, 회전근개 파열은 50세 이상에서 가장 흔함, 2025-05-22 게시(원문 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T11:17:43+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch50-S1-editorial-review.json",
+        "contentHash": "1392b090a49141e2b87b63507db78940f0f49434904b65924386ca607d8e781b"
       },
       "checks": [],
       "deployment": {
@@ -31507,7 +32416,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

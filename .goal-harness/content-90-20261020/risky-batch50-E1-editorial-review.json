@@ -1,0 +1,236 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-24T11:17:43+09:00",
+  "reviewStage": "risky_batch50_integrated_source",
+  "scope": "/blog/aw2-101-tennis-elbow-early-signal-beginner-checklist, /blog/aw2-102-tennis-elbow-early-signal-twenty-min-routine, /blog/aw2-103-tennis-elbow-early-signal-level-gap, /blog/aw2-104-tennis-elbow-early-signal-match-record, /blog/aw2-105-tennis-elbow-early-signal-common-mistakes (content/summary/highlight/faq/tags from src/data/blog-content/part22-quality-rewrites.ts; title/excerpt/tags from src/data/blog-posts-part22-overrides.js; repo content matched proposal-E.json exactly)",
+  "sourceAccess": "Re-read with WebFetch on 2026-12-24: AAOS OrthoInfo tennis elbow page; Mayo Clinic tennis elbow symptoms-causes; Mayo Clinic elbow pain (when to see a doctor); NHS tennis elbow (last reviewed 31 May 2024); ITF/World Tennis 'Injury clinic: tennis elbow' (27 Apr 2022, no author); ACSM Bauer & Tillman 2017 PDF; RJAH tennis elbow print-friendly PDF (April 2025). Some WebFetch results came from cached copies (Mayo elbow-pain copy dated 2026-12-09, AAOS and ACSM copy dates not stated). All seven opened; none failed. Internal links checked in repo: aw2-236, aw2-232, aw2-263, aw2-239, aw2-270 all exist with past publish dates.",
+  "items": [
+    {
+      "route": "/blog/aw2-102-tennis-elbow-early-signal-twenty-min-routine",
+      "contentHash": "cd66d109d5b836929c36a539f67251690975df6f48cbba49f69d91ea0df05e7a",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "분 배분이 편집부 예시이며 어떤 자료도 이 순서의 예방 효과를 보여 주지 않는다는 점을 도입부·요약·FAQ에서 일관되게 밝혀 처방처럼 읽히지 않습니다.",
+        "인용한 ITF(점진 증가·워밍업·타점), ACSM(천천히 시작·통증 시 중단), RJAH(활동을 서서히 늘려 힘줄·근육 강화), AAOS(전완 뒤쪽 보호대로 근육·힘줄 휴식) 문장이 모두 원문과 일치합니다.",
+        "구간마다 확인할 신호와 멈춤 규칙을 짝지어 '신호를 확인하며 치는 순서'라는 독자 의도에 정확히 답합니다.",
+        "루틴이 치료가 아니며 치료 여부는 의료진이 정한다고 명시해 치료 약속이 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'이럴 땐 운동을 멈추고 진료를 받으세요' 섹션",
+          "reason": "진료 기준 목록 네 항목과 마지막 안내 문단이 aw2-101~105 다섯 글에서 문장 단위로 똑같이 반복됩니다. 내용은 정확하지만 클러스터 전체가 같은 블록을 공유해 글마다 고유한 깊이가 줄고, 대량 생성 콘텐츠처럼 보일 수 있습니다.",
+          "fix": "응급·조기 진료 기준은 유지하되 첫 문장과 마지막 문단을 글 주제(점검표/20분 루틴/실력 단계/기록표/실수)에 맞게 바꾸고, 예컨대 기록표 글은 '기록표 중 어느 칸이 진료 신호인지'처럼 해당 글의 도구와 연결해 서술하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-injury-clinic-2022",
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "훈련량 점진 증가, 워밍업·스트레칭",
+            "몸 앞 타점, 곧고 단단한 손목",
+            "백핸드가 대개 통증 유발",
+            "예방이 항상 가능하지 않음"
+          ]
+        },
+        {
+          "id": "acsm-2017",
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "새 활동은 천천히 시작, 강도는 천천히",
+            "팔꿈치 통증 시 활동 중단"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "활동 피하거나 줄이기",
+            "2주 자가 관리 후 GP",
+            "6주 가정 치료 후 물리치료 도움"
+          ]
+        },
+        {
+          "id": "aaos-orthoinfo",
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "official": true,
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "약한 쥐는 힘, 라켓 쥐기 등 전완 활동에서 악화",
+            "전완 뒤쪽 중심 보호대가 근육·힘줄을 쉬게 해 증상 완화"
+          ]
+        },
+        {
+          "id": "mayo-tennis-elbow",
+          "url": "https://www.mayoclinic.org/diseases-conditions/tennis-elbow/symptoms-causes/syc-20351987",
+          "official": true,
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "쥐기·문손잡이·커피잔 들기 어려움"
+          ]
+        },
+        {
+          "id": "mayo-elbow-pain",
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "official": true,
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "응급: 비정상적 각도·심한 변형, 뼈가 보임",
+            "가능한 빨리: 갑작스러운 손상(특히 뚝 소리), 심한 통증·붓기·멍, 움직이기·손바닥 돌리기 어려움",
+            "예약: 집 관리 후에도 지속, 쓰지 않을 때 통증, 붉어짐·붓기·통증 악화"
+          ]
+        },
+        {
+          "id": "rjah-2025",
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "팔·손가락 따끔거림은 목 신경 압박(경추증)이나 손목터널증후군 같은 다른 상태 시사",
+            "2025년 4월 발행"
+          ]
+        },
+        {
+          "id": "rjah-2025",
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "활동을 서서히 늘려 힘줄과 근육이 강해지게 하는 것이 중요"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-104-tennis-elbow-early-signal-match-record",
+      "contentHash": "c5ce5636e107c4d6995e198fd62d1046edbbddb317974a8c7ffb4d5bc8cf7f00",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "일곱 칸 각각에 '왜 적나'를 자료 문장으로 붙였고, AAOS(서서히 시작, 몇 주간 활동 중단·감소), Mayo(전완·손목으로 퍼짐, 하루 2시간), NHS(2주·6주·1년 이상 지속 가능), RJAH(따끔거림은 다른 상태 시사, 코치에게 기술·그립 조언) 인용이 모두 원문과 일치합니다.",
+        "가상 예시 한 줄과 '기록을 보고 다음 행동 정하기' 규칙이 있어 독자가 바로 따라 쓸 수 있습니다.",
+        "기록이 진단 도구가 아니고 의미는 의료진이 판단한다고 반복해 자가 진단을 막습니다.",
+        "제목의 '일곱 칸'이 표의 7개 행과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'이럴 땐 운동을 멈추고 진료를 받으세요' 섹션",
+          "reason": "진료 기준 목록 네 항목과 마지막 안내 문단이 aw2-101~105 다섯 글에서 문장 단위로 똑같이 반복됩니다. 내용은 정확하지만 클러스터 전체가 같은 블록을 공유해 글마다 고유한 깊이가 줄고, 대량 생성 콘텐츠처럼 보일 수 있습니다.",
+          "fix": "응급·조기 진료 기준은 유지하되 첫 문장과 마지막 문단을 글 주제(점검표/20분 루틴/실력 단계/기록표/실수)에 맞게 바꾸고, 예컨대 기록표 글은 '기록표 중 어느 칸이 진료 신호인지'처럼 해당 글의 도구와 연결해 서술하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "활동 피하거나 줄이기",
+            "2주 자가 관리 후 GP",
+            "6주 후 물리치료 도움",
+            "대개 쉬면 낫지만 1년 넘게 지속 가능"
+          ]
+        },
+        {
+          "id": "mayo-tennis-elbow",
+          "url": "https://www.mayoclinic.org/diseases-conditions/tennis-elbow/symptoms-causes/syc-20351987",
+          "official": true,
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "전완·손목으로 퍼짐",
+            "쥐기·문손잡이·커피잔",
+            "하루 2시간 넘는 플레이",
+            "백핸드를 나쁜 자세로"
+          ]
+        },
+        {
+          "id": "aaos-orthoinfo",
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "official": true,
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "증상이 서서히 생김",
+            "회복 첫 단계: 몇 주간 운동·중노동 중단 또는 감소",
+            "악수에서 악화"
+          ]
+        },
+        {
+          "id": "itf-injury-clinic-2022",
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "백핸드가 대개 통증 유발",
+            "그립 크기·줄 장력·라켓·공 상태"
+          ]
+        },
+        {
+          "id": "mayo-elbow-pain",
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "official": true,
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "응급: 비정상적 각도·심한 변형, 뼈가 보임",
+            "가능한 빨리: 갑작스러운 손상(특히 뚝 소리), 심한 통증·붓기·멍, 움직이기·손바닥 돌리기 어려움",
+            "예약: 집 관리 후에도 지속, 쓰지 않을 때 통증, 붉어짐·붓기·통증 악화"
+          ]
+        },
+        {
+          "id": "rjah-2025",
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "팔·손가락 따끔거림은 목 신경 압박(경추증)이나 손목터널증후군 같은 다른 상태 시사",
+            "2025년 4월 발행"
+          ]
+        },
+        {
+          "id": "rjah-2025",
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T12:30:00+09:00",
+          "claims": [
+            "전문 코치에게 기술·라켓 그립 크기 조언 받기"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-24T11:17:43+09:00",
+  "postReviewEdits": []
+}

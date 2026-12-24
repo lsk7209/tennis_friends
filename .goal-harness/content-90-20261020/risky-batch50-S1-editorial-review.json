@@ -1,0 +1,611 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-24T11:17:43+09:00",
+  "reviewStage": "risky_batch50_integrated_source",
+  "scope": "/blog/aw2-106-shoulder-impact-pain-beginner-checklist, /blog/aw2-107-shoulder-impact-pain-twenty-min-routine, /blog/aw2-108-shoulder-impact-pain-level-gap, /blog/aw2-109-shoulder-impact-pain-match-record, /blog/aw2-110-shoulder-impact-pain-common-mistakes (rendered from src/data/blog-content/part22-quality-rewrites.ts and src/data/blog-posts-part22-overrides.js, branch content/risky-batch-50 working tree; no part23~26 override or rewrite holds these slugs)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ITF 2026 Rules of Tennis PDF(규칙 10·29), AAOS OrthoInfo 어깨 충돌/회전근개 건염, AAOS Tennis Injury Prevention, AAOS Safe Exercise, AAOS Rotator Cuff and Shoulder Conditioning Program, Mayo Clinic Rotator cuff injury, NHS Shoulder pain(찜질·진통제 문장 재확인 포함), Hampshire and Isle of Wight Healthcare NHS shoulder self-help, CSP causes of shoulder pain, Sports Medicine Australia Tennis, USTA 10-minute warm-up. 열지 못한 자료 없음. 일부 응답은 WebFetch 저장본(2026-12-23 UTC 수집)이었음. 내부 링크 aw2-232~235는 blog-posts-aw-part12.js와 part24 overrides에 존재하고 링크 문구가 현재 제목과 일치함을 확인.",
+  "items": [
+    {
+      "route": "/blog/aw2-106-shoulder-impact-pain-beginner-checklist",
+      "contentHash": "74a20a266c643c044008b38a713f8b06c1d5114692ad900b483e34e899f68100",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "AAOS·Mayo·SMA·NHS 인용이 원문과 일치하고, 근거 열과 편집부 권고를 표에서 분명히 나눴습니다.",
+        "첫 서브 레슨 전이라는 독자 상황에 맞춰 '시작 전 확인 → 첫날 지킬 것 → 멈출 신호' 순서로 바로 쓸 수 있게 정리했습니다.",
+        "서브 개수 공식 기준이 없다는 점을 숨기지 않고 밝혀 근거 없는 수치를 피했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "summary 및 표 아래 문단",
+          "reason": "summary와 표 아래 문단은 위 세 항목 중 하나라도 해당되면 '레슨보다 진료가 먼저'라고 하지만, 표 첫 줄(지금 어깨가 아픈가)의 조치는 NHS 기준대로 '서브는 미루고 2주가 지나도 낫지 않으면 진료'입니다. 요약이 근거보다 강하게 말합니다.",
+          "fix": "summary를 '첫 줄은 서브를 미루고 2주 넘게 이어지면 진료, 밤 통증·일상 동작 불편은 레슨 전에 진료(편집부 권고)'처럼 표와 같은 기준으로 맞추세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "라켓이 몸에 맞는가 행",
+          "reason": "'너무 무겁게 느껴지지 않는지'라는 기준만 있어 독자가 무엇을 확인할지 판단하기 어렵습니다.",
+          "fix": "코치에게 물어볼 구체 질문(무게·그립 크기·스트링 텐션을 바꿔야 하는지)으로 바꾸고, 근거가 없는 수치는 넣지 마세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "첫 레슨 날 지킬 세 가지",
+          "reason": "첫날 서브를 어떤 단계(동작 나눠 배우기, 약한 속도 등)로 시작하는지 설명이 없어 '적은 개수' 외에 구체적 진행 감각이 부족합니다.",
+          "fix": "편집부 예시로 표시해 '토스·동작 연습 → 약한 서브' 같은 단계 예를 한 문단 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'(편집부 권고)', '(편집부 예시)', '(영문, 새 창)' 꼬리표가 문단마다 붙어 읽는 흐름이 자주 끊깁니다.",
+          "fix": "편집부 제안임을 표 캡션이나 섹션 첫 문장에서 한 번 밝히고 문장별 꼬리표는 줄이세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료",
+          "reason": "핵심 행동 원칙 상당수가 1999년 작성·2008년 재발간된 SMA 자료와 검토 예정일(2026-05-22)이 지난 NHS 페이지에 기대고 있습니다. 한계는 본문에 밝혔지만 최신성이 떨어집니다.",
+          "fix": "NHS 페이지가 재검토되면 날짜를 갱신하고, SMA 원칙은 최근 검토된 스포츠의학 자료(예: AAOS 등)로 함께 뒷받침하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요",
+          "reason": "같은 시리즈 다섯 글에 네 문단짜리 진료 신호 블록이 글자 그대로 반복되어, 이 글만의 질문에 쓰일 지면을 차지하고 근접 중복 콘텐츠로 보일 수 있습니다.",
+          "fix": "핵심 신호 두세 줄만 남기고 이 글 주제(해당 글의 상황)에 맞춘 문장으로 바꾸거나, 전체 목록은 한 글에만 두고 나머지는 요약 후 내부 링크로 연결하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-imp",
+          "url": "https://www.orthoinfo.org/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "수영·야구·테니스·배구 등 머리 위로 팔을 쓰는 젊은 선수가 특히 위험(원문 확인)",
+            "팔을 들 때·내릴 때 통증, 통증은 대개 밤에 가장 심함(원문 확인)",
+            "환자들이 초기에 치료를 받지 않는 경우가 많음(원문 확인)",
+            "검토 날짜 표시 없음(확인)"
+          ]
+        },
+        {
+          "id": "mayo-rc",
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "어깨 깊은 곳의 둔한 통증, 수면 방해, 머리 빗기·등 뒤로 손 뻗기 어려움, 팔 힘 빠짐(원문 확인)",
+            "부상 직후 팔에 힘이 빠지면 바로 진료(원문 확인)",
+            "테니스는 특정 손상이 흔한 운동 예시, 회전근개 파열은 50세 이상에서 가장 흔함, 2025-05-22 게시(원문 확인)"
+          ]
+        },
+        {
+          "id": "aaos-tennis",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "차가운 근육은 다치기 쉬움, 3~5분 몸 데우기, 스트레칭 30초 유지(원문 확인)",
+            "서브·스매시 때 허리를 불필요하게 젖히지 말고 무릎 굽히고 뒤꿈치 들기(원문 확인)"
+          ]
+        },
+        {
+          "id": "aaos-safe",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "빈도·강도·시간을 천천히 늘리기, 정기적인 휴식일(원문 확인)",
+            "피로·심한 근육통·통증은 운동하지 않을 이유(원문 확인)",
+            "쿨다운은 웜업의 두 배, 최소 10분 강도 낮추기, 통증이 생길 만큼 늘이지 않고 반동 금지(원문 확인)"
+          ]
+        },
+        {
+          "id": "sma",
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "자격 있는 코치에게 배우기, 한 가지 샷의 지나친 반복 피하기와 그라운드스트로크·서브·리턴·스매시·발리 고르게 연습(원문 확인)",
+            "신체 능력에 맞는 라켓, 팔·어깨 문제가 있으면 라켓·텐션 전문가 조언, 관절 부상 이력이면 테이핑·보조기 조언(원문 확인)",
+            "부상 시 경기 중단, 완전히 재활한 뒤 복귀, 1999년 작성·2008년 재발간(원문 확인)"
+          ]
+        },
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "부드럽게 계속 움직이기, 어깨를 완전히 쓰지 않으면 낫지 않을 수 있음, 악화 활동·스스로 만든 강한 운동·무거운 기구 피하기(원문 확인)",
+            "냉찜질·온찜질 각각 최대 20분, 파라세타몰·이부프로펜(원문 확인)",
+            "2주 기준, 긴급 GP/NHS 111 신호 9가지(원문 확인), 2023-05-22 검토·2026-05-22 검토 예정일 경과(확인)"
+          ]
+        },
+        {
+          "id": "hiow",
+          "url": "https://hiowhealthcare.nhs.uk/msk/self-help/shoulder",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "크게 다쳤거나 통증이 매우 심하면 응급실(원문 확인)",
+            "일을 짧게 나눠 자주 쉬며 하기, 6주 자가관리 뒤 개선 없으면 GP·물리치료사(원문 확인)"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/blog/aw2-107-shoulder-impact-pain-twenty-min-routine",
+      "contentHash": "260e25f978150beda4e190109977cc45e8bf4853380d5cb29cc7b2c9e95033d9",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "시간 배분이 처방이 아닌 예시이고 부상 예방 근거가 없다고 머리말·하이라이트에서 정직하게 밝혔습니다.",
+        "구간마다 확인 질문과 '예'일 때의 행동을 붙여 서브 연습 날 바로 쓸 수 있습니다.",
+        "AAOS 쿨다운(웜업의 두 배, 최소 10분)과 회전근개 프로그램의 성격(의사 감독, 통증 없이)을 원문대로 옮겼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "서브 연습 날 20분 예시 첫 문단과 표 0~5분 행",
+          "reason": "USTA 워밍업은 10단계 중 9단계에 서브·리턴·다음 샷을 두고 10단계에서 역할을 바꿉니다. '마지막에 둔다'는 대체로 맞지만 정확하지 않고, AAOS의 '스트레칭 30초 유지'는 어깨·등에 한정된 지시가 아닌데 표에서 어깨·등 스트레칭 지시처럼 붙였습니다.",
+          "fix": "'USTA는 서브·리턴을 워밍업 끝부분에 둡니다'로 고치고, 0~5분 행은 '스트레칭은 한 자세 30초 유지(AAOS 일반 원칙)'로 출처 범위를 밝히세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "표 10~13분·15~18분 행과 FAQ 첫 질문",
+          "reason": "'미리 정한 적은 개수'가 끝까지 정의되지 않아 혼자 연습하는 독자는 첫 세트를 어떻게 정할지 기준이 없습니다.",
+          "fix": "근거 수치가 없다는 점은 유지하되, 코치가 없을 때 개수를 정하는 방법(예: 이전 연습보다 늘리지 않기, 아프지 않았던 개수에서 시작)을 편집부 권고로 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "20분 뒤: 바로 짐을 싸지 않기",
+          "reason": "제목은 20분 구성이지만 AAOS 기준 쿨다운을 넣으면 실제로 30분이 되는데, 이 차이를 독자가 일정에 어떻게 반영할지 설명이 없습니다.",
+          "fix": "'코트 시간 20분 + 코트 밖 쿨다운 10분'처럼 전체 시간을 한 줄로 정리하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'(편집부 권고)', '(편집부 예시)', '(영문, 새 창)' 꼬리표가 문단마다 붙어 읽는 흐름이 자주 끊깁니다.",
+          "fix": "편집부 제안임을 표 캡션이나 섹션 첫 문장에서 한 번 밝히고 문장별 꼬리표는 줄이세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료",
+          "reason": "핵심 행동 원칙 상당수가 1999년 작성·2008년 재발간된 SMA 자료와 검토 예정일(2026-05-22)이 지난 NHS 페이지에 기대고 있습니다. 한계는 본문에 밝혔지만 최신성이 떨어집니다.",
+          "fix": "NHS 페이지가 재검토되면 날짜를 갱신하고, SMA 원칙은 최근 검토된 스포츠의학 자료(예: AAOS 등)로 함께 뒷받침하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요",
+          "reason": "같은 시리즈 다섯 글에 네 문단짜리 진료 신호 블록이 글자 그대로 반복되어, 이 글만의 질문에 쓰일 지면을 차지하고 근접 중복 콘텐츠로 보일 수 있습니다.",
+          "fix": "핵심 신호 두세 줄만 남기고 이 글 주제(해당 글의 상황)에 맞춘 문장으로 바꾸거나, 전체 목록은 한 글에만 두고 나머지는 요약 후 내부 링크로 연결하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-tennis",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "차가운 근육은 다치기 쉬움, 3~5분 몸 데우기, 스트레칭 30초 유지(원문 확인)",
+            "서브·스매시 때 허리를 불필요하게 젖히지 말고 무릎 굽히고 뒤꿈치 들기(원문 확인)"
+          ]
+        },
+        {
+          "id": "usta",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--the-10-minute-warm-up.html",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "10단계 워밍업: 미니 테니스로 시작, 9단계 서브·리턴·다음 샷, 10단계 역할 교대(원문 확인)",
+            "2021-01-26 게시, 어깨 언급 없음(확인)"
+          ]
+        },
+        {
+          "id": "sma",
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "자격 있는 코치에게 배우기, 한 가지 샷의 지나친 반복 피하기와 그라운드스트로크·서브·리턴·스매시·발리 고르게 연습(원문 확인)",
+            "신체 능력에 맞는 라켓, 팔·어깨 문제가 있으면 라켓·텐션 전문가 조언, 관절 부상 이력이면 테이핑·보조기 조언(원문 확인)",
+            "부상 시 경기 중단, 완전히 재활한 뒤 복귀, 1999년 작성·2008년 재발간(원문 확인)"
+          ]
+        },
+        {
+          "id": "aaos-safe",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "빈도·강도·시간을 천천히 늘리기, 정기적인 휴식일(원문 확인)",
+            "피로·심한 근육통·통증은 운동하지 않을 이유(원문 확인)",
+            "쿨다운은 웜업의 두 배, 최소 10분 강도 낮추기, 통증이 생길 만큼 늘이지 않고 반동 금지(원문 확인)"
+          ]
+        },
+        {
+          "id": "aaos-rc",
+          "url": "https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "부상·수술 뒤 의사 감독 아래 하는 컨디셔닝 프로그램, 회복 뒤 유지 프로그램으로 이어갈 수 있음(원문 확인)",
+            "운동 중 통증이 없어야 하고 통증이 있으면 의사·물리치료사와 상의(원문 확인)"
+          ]
+        },
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "부드럽게 계속 움직이기, 어깨를 완전히 쓰지 않으면 낫지 않을 수 있음, 악화 활동·스스로 만든 강한 운동·무거운 기구 피하기(원문 확인)",
+            "냉찜질·온찜질 각각 최대 20분, 파라세타몰·이부프로펜(원문 확인)",
+            "2주 기준, 긴급 GP/NHS 111 신호 9가지(원문 확인), 2023-05-22 검토·2026-05-22 검토 예정일 경과(확인)"
+          ]
+        },
+        {
+          "id": "hiow",
+          "url": "https://hiowhealthcare.nhs.uk/msk/self-help/shoulder",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "크게 다쳤거나 통증이 매우 심하면 응급실(원문 확인)",
+            "일을 짧게 나눠 자주 쉬며 하기, 6주 자가관리 뒤 개선 없으면 GP·물리치료사(원문 확인)"
+          ]
+        },
+        {
+          "id": "mayo-rc",
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "어깨 깊은 곳의 둔한 통증, 수면 방해, 머리 빗기·등 뒤로 손 뻗기 어려움, 팔 힘 빠짐(원문 확인)",
+            "부상 직후 팔에 힘이 빠지면 바로 진료(원문 확인)",
+            "테니스는 특정 손상이 흔한 운동 예시, 회전근개 파열은 50세 이상에서 가장 흔함, 2025-05-22 게시(원문 확인)"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/blog/aw2-108-shoulder-impact-pain-level-gap",
+      "contentHash": "7016060745c60a78bcb344ae4fa66170140f39ee809112292f5d8ab35bf737bd",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "단계별 차이가 편집부 관찰이라는 점을 캡션·머리말·하이라이트에서 일관되게 밝혀 근거를 과장하지 않았습니다.",
+        "나이와 이미 있는 증상을 실력 단계보다 먼저 보라고 배치해 안전 우선 순서가 분명합니다.",
+        "'한 번에 하나만 바꾸기'와 단계별 우선순위를 제시해 독자가 다음 행동을 고를 수 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "먼저 볼 것: 나이",
+          "reason": "Mayo의 '회전근개 파열은 50세 이상에서 가장 흔함'과 CSP의 '중년에 힘줄 통증이 흔함'은 유병 정보인데, 이를 '같은 연습량이 더 부담일 수 있다'로 잇는 부분은 편집부 추론입니다. 권고 표시는 있으나 근거 문장과 바로 붙어 있어 원문 주장처럼 읽힐 수 있습니다.",
+          "fix": "'두 자료는 연습량을 말하지 않지만, 편집부는 이 나이대라면 늘리는 속도를 늦추길 권합니다'처럼 근거와 추론을 문장으로 분리하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "단계별로 부담이 쌓이기 쉬운 지점 표",
+          "reason": "독자 질문의 핵심인 '단계별로 어떻게 다른가'에 답하는 입문·중급 열이 모두 근거 없는 편집부 관찰이라, 실제 차이에 대한 확인된 정보는 없습니다.",
+          "fix": "단계별 차이를 다룬 신뢰할 만한 자료를 찾으면 인용하고, 없다면 표 위에 '두 열은 점검 질문 예시'라고 용도를 바꿔 쓰고 각 칸을 독자가 스스로 확인할 질문 형태로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "지금 단계에서 하나만 바꾼다면",
+          "reason": "'2~3번 연습한 뒤 반응 확인'에서 무엇을 확인할지(밤 통증, 일상 동작, 다음 날 뻐근함 등) 기준이 빠져 있습니다.",
+          "fix": "같은 시리즈의 기록 항목(밤 통증·일상 동작·0~3 단계)과 연결해 확인할 항목을 명시하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'(편집부 권고)', '(편집부 예시)', '(영문, 새 창)' 꼬리표가 문단마다 붙어 읽는 흐름이 자주 끊깁니다.",
+          "fix": "편집부 제안임을 표 캡션이나 섹션 첫 문장에서 한 번 밝히고 문장별 꼬리표는 줄이세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료",
+          "reason": "핵심 행동 원칙 상당수가 1999년 작성·2008년 재발간된 SMA 자료와 검토 예정일(2026-05-22)이 지난 NHS 페이지에 기대고 있습니다. 한계는 본문에 밝혔지만 최신성이 떨어집니다.",
+          "fix": "NHS 페이지가 재검토되면 날짜를 갱신하고, SMA 원칙은 최근 검토된 스포츠의학 자료(예: AAOS 등)로 함께 뒷받침하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요",
+          "reason": "같은 시리즈 다섯 글에 네 문단짜리 진료 신호 블록이 글자 그대로 반복되어, 이 글만의 질문에 쓰일 지면을 차지하고 근접 중복 콘텐츠로 보일 수 있습니다.",
+          "fix": "핵심 신호 두세 줄만 남기고 이 글 주제(해당 글의 상황)에 맞춘 문장으로 바꾸거나, 전체 목록은 한 글에만 두고 나머지는 요약 후 내부 링크로 연결하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "mayo-rc",
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "어깨 깊은 곳의 둔한 통증, 수면 방해, 머리 빗기·등 뒤로 손 뻗기 어려움, 팔 힘 빠짐(원문 확인)",
+            "부상 직후 팔에 힘이 빠지면 바로 진료(원문 확인)",
+            "테니스는 특정 손상이 흔한 운동 예시, 회전근개 파열은 50세 이상에서 가장 흔함, 2025-05-22 게시(원문 확인)"
+          ]
+        },
+        {
+          "id": "csp",
+          "url": "https://www.csp.org.uk/conditions/shoulder-pain/causes-shoulder-pain",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "중년에 회전근개 힘줄 통증이 흔함(원문 확인)",
+            "2019-09-25 마지막 검토(확인)"
+          ]
+        },
+        {
+          "id": "aaos-imp",
+          "url": "https://www.orthoinfo.org/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "수영·야구·테니스·배구 등 머리 위로 팔을 쓰는 젊은 선수가 특히 위험(원문 확인)",
+            "팔을 들 때·내릴 때 통증, 통증은 대개 밤에 가장 심함(원문 확인)",
+            "환자들이 초기에 치료를 받지 않는 경우가 많음(원문 확인)",
+            "검토 날짜 표시 없음(확인)"
+          ]
+        },
+        {
+          "id": "aaos-tennis",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "차가운 근육은 다치기 쉬움, 3~5분 몸 데우기, 스트레칭 30초 유지(원문 확인)",
+            "서브·스매시 때 허리를 불필요하게 젖히지 말고 무릎 굽히고 뒤꿈치 들기(원문 확인)"
+          ]
+        },
+        {
+          "id": "aaos-safe",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "빈도·강도·시간을 천천히 늘리기, 정기적인 휴식일(원문 확인)",
+            "피로·심한 근육통·통증은 운동하지 않을 이유(원문 확인)",
+            "쿨다운은 웜업의 두 배, 최소 10분 강도 낮추기, 통증이 생길 만큼 늘이지 않고 반동 금지(원문 확인)"
+          ]
+        },
+        {
+          "id": "sma",
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "자격 있는 코치에게 배우기, 한 가지 샷의 지나친 반복 피하기와 그라운드스트로크·서브·리턴·스매시·발리 고르게 연습(원문 확인)",
+            "신체 능력에 맞는 라켓, 팔·어깨 문제가 있으면 라켓·텐션 전문가 조언, 관절 부상 이력이면 테이핑·보조기 조언(원문 확인)",
+            "부상 시 경기 중단, 완전히 재활한 뒤 복귀, 1999년 작성·2008년 재발간(원문 확인)"
+          ]
+        },
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "부드럽게 계속 움직이기, 어깨를 완전히 쓰지 않으면 낫지 않을 수 있음, 악화 활동·스스로 만든 강한 운동·무거운 기구 피하기(원문 확인)",
+            "냉찜질·온찜질 각각 최대 20분, 파라세타몰·이부프로펜(원문 확인)",
+            "2주 기준, 긴급 GP/NHS 111 신호 9가지(원문 확인), 2023-05-22 검토·2026-05-22 검토 예정일 경과(확인)"
+          ]
+        },
+        {
+          "id": "hiow",
+          "url": "https://hiowhealthcare.nhs.uk/msk/self-help/shoulder",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "크게 다쳤거나 통증이 매우 심하면 응급실(원문 확인)",
+            "일을 짧게 나눠 자주 쉬며 하기, 6주 자가관리 뒤 개선 없으면 GP·물리치료사(원문 확인)"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/blog/aw2-110-shoulder-impact-pain-common-mistakes",
+      "contentHash": "1392b090a49141e2b87b63507db78940f0f49434904b65924386ca607d8e781b",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "서브·머리 위 스윙 습관만 골라 시리즈의 일반 습관 글(aw2-235)과 겹치지 않게 범위를 좁혔습니다.",
+        "NHS의 찜질·진통제 안내(각 20분, 파라세타몰·이부프로펜)를 정확히 옮기면서 '아이싱 생략이 실수'라는 구 버전의 근거 없는 주장을 바로잡았습니다.",
+        "'아예 안 쓰기'라는 반대 방향 실수와 '스스로 만든 강한 운동 피하기'를 함께 다뤄 균형이 좋습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "표 '몸이 식은 채 서브부터 침' 행",
+          "reason": "USTA 워밍업은 서브·리턴을 10단계 중 9단계에 두고 마지막 10단계는 역할 교대입니다. '마지막 순서'는 정확하지 않습니다.",
+          "fix": "'USTA 워밍업은 서브·리턴을 끝부분에 둡니다'로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "아이싱과 진통제에 대한 오해",
+          "reason": "NHS는 진통제를 '계속 움직일 수 있도록' 쓰라고 안내하는데, 이 맥락(일상 움직임 유지)과 서브 연습 지속의 차이를 독자가 구분할 수 있게 짚지 않았습니다.",
+          "fix": "'NHS가 말하는 진통제 사용은 일상 움직임을 유지하기 위한 것이지 서브 연습을 이어 가기 위한 것이 아니다'라는 한 문장을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "서브 습관 여섯 가지 표",
+          "reason": "'세게 치려고 허리를 활처럼 젖힘' 등 기술 습관을 스스로 알아차리는 방법(영상 촬영 각도 등)이 없어 바꿔 볼 것이 코치 의존으로만 끝납니다.",
+          "fix": "코치가 없을 때 확인하는 방법(옆에서 영상 촬영해 무릎 굽힘 확인 등)을 편집부 예시로 덧붙이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'(편집부 권고)', '(편집부 예시)', '(영문, 새 창)' 꼬리표가 문단마다 붙어 읽는 흐름이 자주 끊깁니다.",
+          "fix": "편집부 제안임을 표 캡션이나 섹션 첫 문장에서 한 번 밝히고 문장별 꼬리표는 줄이세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료",
+          "reason": "핵심 행동 원칙 상당수가 1999년 작성·2008년 재발간된 SMA 자료와 검토 예정일(2026-05-22)이 지난 NHS 페이지에 기대고 있습니다. 한계는 본문에 밝혔지만 최신성이 떨어집니다.",
+          "fix": "NHS 페이지가 재검토되면 날짜를 갱신하고, SMA 원칙은 최근 검토된 스포츠의학 자료(예: AAOS 등)로 함께 뒷받침하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요",
+          "reason": "같은 시리즈 다섯 글에 네 문단짜리 진료 신호 블록이 글자 그대로 반복되어, 이 글만의 질문에 쓰일 지면을 차지하고 근접 중복 콘텐츠로 보일 수 있습니다.",
+          "fix": "핵심 신호 두세 줄만 남기고 이 글 주제(해당 글의 상황)에 맞춘 문장으로 바꾸거나, 전체 목록은 한 글에만 두고 나머지는 요약 후 내부 링크로 연결하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "부드럽게 계속 움직이기, 어깨를 완전히 쓰지 않으면 낫지 않을 수 있음, 악화 활동·스스로 만든 강한 운동·무거운 기구 피하기(원문 확인)",
+            "냉찜질·온찜질 각각 최대 20분, 파라세타몰·이부프로펜(원문 확인)",
+            "2주 기준, 긴급 GP/NHS 111 신호 9가지(원문 확인), 2023-05-22 검토·2026-05-22 검토 예정일 경과(확인)"
+          ]
+        },
+        {
+          "id": "aaos-tennis",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "차가운 근육은 다치기 쉬움, 3~5분 몸 데우기, 스트레칭 30초 유지(원문 확인)",
+            "서브·스매시 때 허리를 불필요하게 젖히지 말고 무릎 굽히고 뒤꿈치 들기(원문 확인)"
+          ]
+        },
+        {
+          "id": "usta",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--the-10-minute-warm-up.html",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "10단계 워밍업: 미니 테니스로 시작, 9단계 서브·리턴·다음 샷, 10단계 역할 교대(원문 확인)",
+            "2021-01-26 게시, 어깨 언급 없음(확인)"
+          ]
+        },
+        {
+          "id": "sma",
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "자격 있는 코치에게 배우기, 한 가지 샷의 지나친 반복 피하기와 그라운드스트로크·서브·리턴·스매시·발리 고르게 연습(원문 확인)",
+            "신체 능력에 맞는 라켓, 팔·어깨 문제가 있으면 라켓·텐션 전문가 조언, 관절 부상 이력이면 테이핑·보조기 조언(원문 확인)",
+            "부상 시 경기 중단, 완전히 재활한 뒤 복귀, 1999년 작성·2008년 재발간(원문 확인)"
+          ]
+        },
+        {
+          "id": "aaos-imp",
+          "url": "https://www.orthoinfo.org/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "수영·야구·테니스·배구 등 머리 위로 팔을 쓰는 젊은 선수가 특히 위험(원문 확인)",
+            "팔을 들 때·내릴 때 통증, 통증은 대개 밤에 가장 심함(원문 확인)",
+            "환자들이 초기에 치료를 받지 않는 경우가 많음(원문 확인)",
+            "검토 날짜 표시 없음(확인)"
+          ]
+        },
+        {
+          "id": "aaos-safe",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "빈도·강도·시간을 천천히 늘리기, 정기적인 휴식일(원문 확인)",
+            "피로·심한 근육통·통증은 운동하지 않을 이유(원문 확인)",
+            "쿨다운은 웜업의 두 배, 최소 10분 강도 낮추기, 통증이 생길 만큼 늘이지 않고 반동 금지(원문 확인)"
+          ]
+        },
+        {
+          "id": "hiow",
+          "url": "https://hiowhealthcare.nhs.uk/msk/self-help/shoulder",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "크게 다쳤거나 통증이 매우 심하면 응급실(원문 확인)",
+            "일을 짧게 나눠 자주 쉬며 하기, 6주 자가관리 뒤 개선 없으면 GP·물리치료사(원문 확인)"
+          ]
+        },
+        {
+          "id": "mayo-rc",
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "official": true,
+          "checkedAt": "2026-12-24T11:12:45+09:00",
+          "claims": [
+            "어깨 깊은 곳의 둔한 통증, 수면 방해, 머리 빗기·등 뒤로 손 뻗기 어려움, 팔 힘 빠짐(원문 확인)",
+            "부상 직후 팔에 힘이 빠지면 바로 진료(원문 확인)",
+            "테니스는 특정 손상이 흔한 운동 예시, 회전근개 파열은 50세 이상에서 가장 흔함, 2025-05-22 게시(원문 확인)"
+          ]
+        }
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-24T11:17:43+09:00",
+  "postReviewEdits": []
+}
