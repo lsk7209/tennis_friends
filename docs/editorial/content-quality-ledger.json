@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:27:45.318Z",
+  "updatedAt": "2026-12-24T22:06:11.332Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -62828,12 +62828,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 63 hardcourt author A (executor)",
+      "readerQuestion": "하드코트를 처음 치거나 옮겨 온 첫 몇 주에, 몸에 무리가 가기 전 무엇을 확인하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "9b1c98e6c63e459a7814e967481dba559445867fa6d658fdfe19673d92afd21e",
@@ -62843,18 +62843,62 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6412216e4630be9400125c7fd80556d524b480c8c3341bf79085ddbd93eee219",
-        "scores": {},
-        "score": null,
+        "contentHash": "86c7747584b83b299f9f342f5099b85fb9cfdf74377ad33283cacbda8b0a0315",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T06:48:33+09:00",
+          "claims": [
+            "몸풀기 3~5분(팔벌려뛰기·실내 자전거·제자리 뛰기나 걷기), 스트레칭 30초",
+            "지지력 좋은 테니스화, 양말 두 켤레나 패드 양말",
+            "탄력 없는 딱딱한 코트(시멘트·아스팔트·합성) 되도록 피하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T06:48:33+09:00",
+          "claims": [
+            "기존 질환·부상을 안고 경기하지 말고 의심되면 의사와 상의",
+            "다치거나 몸이 안 좋아지면 멈춤, 다친 선수는 응급처치 인력·스포츠의학 전문가에게 빨리 도움",
+            "표면 점검, 신발 전문가 조언"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-25T06:48:33+09:00",
+          "claims": [
+            "DOMS 1~3일 뒤 시작, 보통 며칠, 5일 넘는 일 드묾, 일주일 이상이면 부상 가능",
+            "아픈 근육으로 강한 운동 피하기",
+            "쉬어도 낫지 않으면 진료 + 4개 독립 기준",
+            "구획증후군·횡문근융해증 의심 시 응급실",
+            "Last updated 12/19/2025"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-A1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T06:48:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-A1-editorial-review.json",
+        "contentHash": "86c7747584b83b299f9f342f5099b85fb9cfdf74377ad33283cacbda8b0a0315"
       },
       "checks": [],
       "deployment": {
@@ -62868,7 +62912,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -62878,12 +62922,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 63 hardcourt author A (executor); Risky batch 63 fix author (executor)",
+      "readerQuestion": "하드코트에서 꾸준히 치는데, 회복 관리에서 내가 흔히 하는 실수는 무엇이고 어떻게 고치나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3d7de6a14a4ec85e5546dc986c7541c3aa0f7ae7e9446b9b67d4273c7d14413c",
@@ -62893,18 +62937,83 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e7819cb10909c19eed0cc575e93fefc4418db40ed76de068a37b3f1bb89a1644",
-        "scores": {},
-        "score": null,
+        "contentHash": "35fb7c0c730f0a9c59f135cfc295759905c1b491e32d1bfb0d003944385f3182",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "999·응급실 머리말(조건 없음) 4항목과 주석(엑스레이·직접 운전 금지·다른 사람 운전 또는 구급차·복용약)",
+            "111 'You've had an injury and:' 6항목, 마지막 'you also have a very high temperature, or feel hot, cold or shivery'(어느 하나)",
+            "GP: 심해지거나 나아지지 않음",
+            "PRICE 첫 2~3일, 얼음 최대 20분·2~3시간마다",
+            "처음 이틀 정도(first couple of days) 열·술·마사지 피하기",
+            "2주·최대 8주",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "쉬어도 낫지 않으면 진료 + 4항목(일주일 넘음/날카롭고 지속/근육 주변 심한 붓기/진하거나 피 섞인 소변)",
+            "1~3일 뒤 시작, 5일 넘는 경우 드묾, 일주일 이상이면 근육 긴장 가능",
+            "아픈 근육 강한 운동 피하기, 매일 운동하면 강도 낮추고 다른 근육",
+            "새 활동에 천천히 적응, 정리운동 역할",
+            "구획증후군·횡문근융해증은 응급(증상 목록 없음)",
+            "2025-12-19 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/sprained-ankle/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "진찰 기준: 보존적 치료에도 몇 주 붓거나 아픔 / 체중 싣기 어려움(심한 염좌·골절 배제)",
+            "증상: 불안정감·힘없이 꺾이는 느낌",
+            "이른 복귀에 테이핑·보호대가 필요할 수 있음",
+            "테니스 같은 방향 전환 운동은 마지막 단계",
+            "검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "위험 요인 'Different court surfaces', 표면 이름(플렉시쿠션·플렉시페이브·클레이 등)",
+            "Avoid playing with a pre-existing illness or injury",
+            "Stop playing if you experience an injury or illness / 빠른 도움 / 완전 재활 뒤 복귀",
+            "신발 전문가 조언, 관절 부상 이력자 테이핑·보호대 전문가 조언",
+            "경기 전·중·후 물, 표면 점검",
+            "1999년 4월 작성, 2008년 갱신·재인쇄, 쥐 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:05:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json",
+        "contentHash": "35fb7c0c730f0a9c59f135cfc295759905c1b491e32d1bfb0d003944385f3182"
       },
       "checks": [],
       "deployment": {
@@ -62918,7 +63027,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -62928,12 +63037,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 63 hardcourt author A (executor); Risky batch 63 fix author (executor)",
+      "readerQuestion": "하드코트와 클레이코트는 몸 회복 부담이 정말 다른가요, 무엇이 확인된 사실인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "bd9650fa38c1e6b5903569db80c340d4a35ee4adf86b3d1a16506729a1c0924b",
@@ -62943,18 +63052,91 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ddaf4ea4b6e8d43c7e5ea56c1a8c799a2b312722c7dc329dfeb6abfeda8b00fd",
-        "scores": {},
-        "score": null,
+        "contentHash": "45bd08d3abc5b9a7a919d10042f24d98543d2a443157b1fd829e4f53b82ba036",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "111 5항목, 감염 항목 '(very high temperature (or feel hot, cold or shivery)) and redness or heat around your knee'",
+            "999 상자 없음",
+            "GP: 몇 주 안에 나아지지 않음",
+            "자가 관리(체중 덜 싣기, 얼음 최대 20분·2~3시간마다, 진통제)",
+            "2023-12-21 검토, 다음 검토 예정일 2026-12-21 경과"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "위험 요인 'Different court surfaces', 표면 이름(플렉시쿠션·플렉시페이브·클레이 등)",
+            "Avoid playing with a pre-existing illness or injury",
+            "Stop playing if you experience an injury or illness / 빠른 도움 / 완전 재활 뒤 복귀",
+            "신발 전문가 조언, 관절 부상 이력자 테이핑·보호대 전문가 조언",
+            "경기 전·중·후 물, 표면 점검",
+            "1999년 4월 작성, 2008년 갱신·재인쇄, 쥐 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/about-us/tennis-tech/classified-surfaces/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "코트 페이스 등급만으로 1~5 분류, 승인·보증 아님"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "Rule 29a 25초·90초(세트 첫 게임 뒤·타이브레이크 예외)·120초, 시간은 포인트 끝~다음 첫 서브, 90·120초 연장 신청",
+            "29c 회복용 추가 시간 없음, 3분 메디컬 타임아웃 한 번, 사전 공지 시 화장실·옷 갈아입기",
+            "29d 사전 공지 시 최대 10분 휴식(3세트 경기 2세트 뒤, 5세트 경기 3세트 뒤)",
+            "29e 워밍업 최대 5분",
+            "'treatable medical condition' 정의 없음, 쥐 언급 없음",
+            "부록 I 안의 코트 페이스 분류: 클레이 대부분 1, 아크릴 대부분 3, 잔디 대부분 5"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "탄력 없는 하드코트(시멘트·아스팔트·합성) 되도록 피하기",
+            "하드코트에서 허리(lower back) 부상 예방용 뒤꿈치 인서트",
+            "지지력 좋은 테니스화, 양말 두 켤레나 패드 양말, 손잡이 닦기",
+            "몸풀기 3~5분, 스트레칭 30초",
+            "가벼운 부상 응급처치·의료진 연락 계획",
+            "검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:05:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json",
+        "contentHash": "45bd08d3abc5b9a7a919d10042f24d98543d2a443157b1fd829e4f53b82ba036"
       },
       "checks": [],
       "deployment": {
@@ -62968,7 +63150,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -62978,12 +63160,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 63 hardcourt author A (executor); Risky batch 63 fix author (executor)",
+      "readerQuestion": "하드코트에서 신발·양말·깔창·보호대를 어떻게 점검하고, 장비로 해결할 수 없는 신호는 무엇인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "070adcea2fc85391bca43159a8cd390d929ac76ece168f6a9e6c34eaa7982d2d",
@@ -62993,18 +63175,107 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2417edfaeef116c099312a78b74f96ef5cfcd4e360273e69c40c6ff577efa991",
-        "scores": {},
-        "score": null,
+        "contentHash": "573ef402b28e69f1722fd72aaddfaed50e79cb25459675ee914f12649797b8f4",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "코트화: 단단한 밑창, 부드러운 가죽, 모든 방향 안정성",
+            "평소 양말로 신어 보기",
+            "교체 숫자는 러닝화 주행 거리뿐"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "탄력 없는 하드코트(시멘트·아스팔트·합성) 되도록 피하기",
+            "하드코트에서 허리(lower back) 부상 예방용 뒤꿈치 인서트",
+            "지지력 좋은 테니스화, 양말 두 켤레나 패드 양말, 손잡이 닦기",
+            "몸풀기 3~5분, 스트레칭 30초",
+            "가벼운 부상 응급처치·의료진 연락 계획",
+            "검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "위험 요인 'Different court surfaces', 표면 이름(플렉시쿠션·플렉시페이브·클레이 등)",
+            "Avoid playing with a pre-existing illness or injury",
+            "Stop playing if you experience an injury or illness / 빠른 도움 / 완전 재활 뒤 복귀",
+            "신발 전문가 조언, 관절 부상 이력자 테이핑·보호대 전문가 조언",
+            "경기 전·중·후 물, 표면 점검",
+            "1999년 4월 작성, 2008년 갱신·재인쇄, 쥐 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/sprained-ankle/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "진찰 기준: 보존적 치료에도 몇 주 붓거나 아픔 / 체중 싣기 어려움(심한 염좌·골절 배제)",
+            "증상: 불안정감·힘없이 꺾이는 느낌",
+            "이른 복귀에 테이핑·보호대가 필요할 수 있음",
+            "테니스 같은 방향 전환 운동은 마지막 단계",
+            "검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "999·응급실 머리말(조건 없음) 4항목과 주석(엑스레이·직접 운전 금지·다른 사람 운전 또는 구급차·복용약)",
+            "111 'You've had an injury and:' 6항목, 마지막 'you also have a very high temperature, or feel hot, cold or shivery'(어느 하나)",
+            "GP: 심해지거나 나아지지 않음",
+            "PRICE 첫 2~3일, 얼음 최대 20분·2~3시간마다",
+            "처음 이틀 정도(first couple of days) 열·술·마사지 피하기",
+            "2주·최대 8주",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "111 5항목, 감염 항목 '(very high temperature (or feel hot, cold or shivery)) and redness or heat around your knee'",
+            "999 상자 없음",
+            "GP: 몇 주 안에 나아지지 않음",
+            "자가 관리(체중 덜 싣기, 얼음 최대 20분·2~3시간마다, 진통제)",
+            "2023-12-21 검토, 다음 검토 예정일 2026-12-21 경과"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:05:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json",
+        "contentHash": "573ef402b28e69f1722fd72aaddfaed50e79cb25459675ee914f12649797b8f4"
       },
       "checks": [],
       "deployment": {
@@ -63018,7 +63289,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -63028,12 +63299,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 63 hardcourt author A (executor); Risky batch 63 fix author (executor)",
+      "readerQuestion": "하드코트 경기 도중 체인지오버와 세트 사이에 몸을 어떻게 점검하고, 언제 경기를 멈춰야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "7287739b98a95d063feea3d395eec27b38a1d4bf9b82f5aca1b8283968ee22f0",
@@ -63043,18 +63314,84 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "62eed9ff99e7cd88dce31ed49a312d26a0bf6edd610553fe215493b2bd7c67ce",
-        "scores": {},
-        "score": null,
+        "contentHash": "f48cc13543dfebc8afdafc55151d122ba44c0aec4e4e514576ce0a2e2515604a",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "999·응급실 머리말(조건 없음) 4항목과 주석(엑스레이·직접 운전 금지·다른 사람 운전 또는 구급차·복용약)",
+            "111 'You've had an injury and:' 6항목, 마지막 'you also have a very high temperature, or feel hot, cold or shivery'(어느 하나)",
+            "GP: 심해지거나 나아지지 않음",
+            "PRICE 첫 2~3일, 얼음 최대 20분·2~3시간마다",
+            "처음 이틀 정도(first couple of days) 열·술·마사지 피하기",
+            "2주·최대 8주",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "위험 요인 'Different court surfaces', 표면 이름(플렉시쿠션·플렉시페이브·클레이 등)",
+            "Avoid playing with a pre-existing illness or injury",
+            "Stop playing if you experience an injury or illness / 빠른 도움 / 완전 재활 뒤 복귀",
+            "신발 전문가 조언, 관절 부상 이력자 테이핑·보호대 전문가 조언",
+            "경기 전·중·후 물, 표면 점검",
+            "1999년 4월 작성, 2008년 갱신·재인쇄, 쥐 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "Rule 29a 25초·90초(세트 첫 게임 뒤·타이브레이크 예외)·120초, 시간은 포인트 끝~다음 첫 서브, 90·120초 연장 신청",
+            "29c 회복용 추가 시간 없음, 3분 메디컬 타임아웃 한 번, 사전 공지 시 화장실·옷 갈아입기",
+            "29d 사전 공지 시 최대 10분 휴식(3세트 경기 2세트 뒤, 5세트 경기 3세트 뒤)",
+            "29e 워밍업 최대 5분",
+            "'treatable medical condition' 정의 없음, 쥐 언급 없음",
+            "부록 I 안의 코트 페이스 분류: 클레이 대부분 1, 아크릴 대부분 3, 잔디 대부분 5"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "탄력 없는 하드코트(시멘트·아스팔트·합성) 되도록 피하기",
+            "하드코트에서 허리(lower back) 부상 예방용 뒤꿈치 인서트",
+            "지지력 좋은 테니스화, 양말 두 켤레나 패드 양말, 손잡이 닦기",
+            "몸풀기 3~5분, 스트레칭 30초",
+            "가벼운 부상 응급처치·의료진 연락 계획",
+            "검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:05:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json",
+        "contentHash": "f48cc13543dfebc8afdafc55151d122ba44c0aec4e4e514576ce0a2e2515604a"
       },
       "checks": [],
       "deployment": {
@@ -63068,7 +63405,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -63078,12 +63415,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 63 hardcourt author B (executor); Risky batch 63 fix author (executor)",
+      "readerQuestion": "한 달 동안의 하드코트 회복 기록을 돌아보고 다음 달 계획을 어떻게 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "59b311aff19a38f0c226123dfc05f1ee1d5e48b54eba2c5f1d05b8903911dd12",
@@ -63093,18 +63430,119 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "69ef0def6184b67f20fc532e70e2ad74dec9301d225ad6bd88a560040900a07e",
-        "scores": {},
-        "score": null,
+        "contentHash": "678c0d91ef3ad192d79272c43926b22d3672435d03d5f524113a3d3bdb437c31",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "정리운동은 준비운동의 두 배, 최소 10분",
+            "아플 만큼 늘이지 않기, 반동 금지",
+            "천천히 시작해 횟수·강도·시간을 서서히, 정기 휴식일",
+            "피로·심한 근육통·통증은 운동하지 않을 이유, 반복 부담과 과사용 부상",
+            "다친 뒤 진료 3항목(심한 통증/움직이거나 체중을 싣지 못함/증상 지속)",
+            "검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "쉬어도 낫지 않으면 진료 + 4항목(일주일 넘음/날카롭고 지속/근육 주변 심한 붓기/진하거나 피 섞인 소변)",
+            "1~3일 뒤 시작, 5일 넘는 경우 드묾, 일주일 이상이면 근육 긴장 가능",
+            "아픈 근육 강한 운동 피하기, 매일 운동하면 강도 낮추고 다른 근육",
+            "새 활동에 천천히 적응, 정리운동 역할",
+            "구획증후군·횡문근융해증은 응급(증상 목록 없음)",
+            "2025-12-19 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "근육통 보통 2~5일, 5일 넘거나 심해지면 GP",
+            "근육통 있어도 운동 가능하나 며칠 기다리는 편이 좋음",
+            "부상 통증은 대개 바로, 때로 몇 시간 뒤",
+            "111·999 기준 없음",
+            "2024-04-29 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "111 5항목, 감염 항목 '(very high temperature (or feel hot, cold or shivery)) and redness or heat around your knee'",
+            "999 상자 없음",
+            "GP: 몇 주 안에 나아지지 않음",
+            "자가 관리(체중 덜 싣기, 얼음 최대 20분·2~3시간마다, 진통제)",
+            "2023-12-21 검토, 다음 검토 예정일 2026-12-21 경과"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "999·응급실 머리말(조건 없음) 4항목과 주석(엑스레이·직접 운전 금지·다른 사람 운전 또는 구급차·복용약)",
+            "111 'You've had an injury and:' 6항목, 마지막 'you also have a very high temperature, or feel hot, cold or shivery'(어느 하나)",
+            "GP: 심해지거나 나아지지 않음",
+            "PRICE 첫 2~3일, 얼음 최대 20분·2~3시간마다",
+            "처음 이틀 정도(first couple of days) 열·술·마사지 피하기",
+            "2주·최대 8주",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "탄력 없는 하드코트(시멘트·아스팔트·합성) 되도록 피하기",
+            "하드코트에서 허리(lower back) 부상 예방용 뒤꿈치 인서트",
+            "지지력 좋은 테니스화, 양말 두 켤레나 패드 양말, 손잡이 닦기",
+            "몸풀기 3~5분, 스트레칭 30초",
+            "가벼운 부상 응급처치·의료진 연락 계획",
+            "검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources/sport-fact-sheets/tennis/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "같은 SMA 테니스 안내문이 이 주소에서도 열림(1999/2008 표기)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:05:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json",
+        "contentHash": "678c0d91ef3ad192d79272c43926b22d3672435d03d5f524113a3d3bdb437c31"
       },
       "checks": [],
       "deployment": {
@@ -63118,7 +63556,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -63128,12 +63566,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 63 hardcourt author B (executor); Risky batch 63 fix author (executor)",
+      "readerQuestion": "함께 치는 파트너와 하드코트 회복 신호를 어떻게 서로 확인하고, 신호가 보이면 무엇을 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c7553208bf53c5ed555ba4c922d6fe640770a55cf9badff7b50a69653969fd72",
@@ -63143,18 +63581,79 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "55496ce1638088292bb818e88dd3d976b8bc6fe2e96d682c5831b505a0ab3077",
-        "scores": {},
-        "score": null,
+        "contentHash": "f39b5c54709e15d93a94f4c4c96953f10314fec1c4325e8a9a17fbb474fb2c08",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "탄력 없는 하드코트(시멘트·아스팔트·합성) 되도록 피하기",
+            "하드코트에서 허리(lower back) 부상 예방용 뒤꿈치 인서트",
+            "지지력 좋은 테니스화, 양말 두 켤레나 패드 양말, 손잡이 닦기",
+            "몸풀기 3~5분, 스트레칭 30초",
+            "가벼운 부상 응급처치·의료진 연락 계획",
+            "검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources/sport-fact-sheets/tennis/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "같은 SMA 테니스 안내문이 이 주소에서도 열림(1999/2008 표기)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "999·응급실 머리말(조건 없음) 4항목과 주석(엑스레이·직접 운전 금지·다른 사람 운전 또는 구급차·복용약)",
+            "111 'You've had an injury and:' 6항목, 마지막 'you also have a very high temperature, or feel hot, cold or shivery'(어느 하나)",
+            "GP: 심해지거나 나아지지 않음",
+            "PRICE 첫 2~3일, 얼음 최대 20분·2~3시간마다",
+            "처음 이틀 정도(first couple of days) 열·술·마사지 피하기",
+            "2주·최대 8주",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "정리운동은 준비운동의 두 배, 최소 10분",
+            "아플 만큼 늘이지 않기, 반동 금지",
+            "천천히 시작해 횟수·강도·시간을 서서히, 정기 휴식일",
+            "피로·심한 근육통·통증은 운동하지 않을 이유, 반복 부담과 과사용 부상",
+            "다친 뒤 진료 3항목(심한 통증/움직이거나 체중을 싣지 못함/증상 지속)",
+            "검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:05:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json",
+        "contentHash": "f39b5c54709e15d93a94f4c4c96953f10314fec1c4325e8a9a17fbb474fb2c08"
       },
       "checks": [],
       "deployment": {
@@ -63168,7 +63667,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -63178,12 +63677,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 63 hardcourt author B (executor); Risky batch 63 fix author (executor)",
+      "readerQuestion": "하드코트에서 친 직후 20분 동안 무엇을 어떤 순서로 하고, 언제 루틴을 멈춰야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c038364298565a89f57797f7df763da8be702fd02454a52f8796108c40cda4c4",
@@ -63193,18 +63692,106 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "cca961299a371ef49195c31cfb16812d5622090d9c1655c282daabbf4322593d",
-        "scores": {},
-        "score": null,
+        "contentHash": "0759f16226068d8b7a0c1605e26e18d255b3e5aaa80778b9d62bcb4fe02fa6fa",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources/sport-fact-sheets/tennis/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "같은 SMA 테니스 안내문이 이 주소에서도 열림(1999/2008 표기)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "정리운동은 준비운동의 두 배, 최소 10분",
+            "아플 만큼 늘이지 않기, 반동 금지",
+            "천천히 시작해 횟수·강도·시간을 서서히, 정기 휴식일",
+            "피로·심한 근육통·통증은 운동하지 않을 이유, 반복 부담과 과사용 부상",
+            "다친 뒤 진료 3항목(심한 통증/움직이거나 체중을 싣지 못함/증상 지속)",
+            "검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "쉬어도 낫지 않으면 진료 + 4항목(일주일 넘음/날카롭고 지속/근육 주변 심한 붓기/진하거나 피 섞인 소변)",
+            "1~3일 뒤 시작, 5일 넘는 경우 드묾, 일주일 이상이면 근육 긴장 가능",
+            "아픈 근육 강한 운동 피하기, 매일 운동하면 강도 낮추고 다른 근육",
+            "새 활동에 천천히 적응, 정리운동 역할",
+            "구획증후군·횡문근융해증은 응급(증상 목록 없음)",
+            "2025-12-19 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "999·응급실 머리말(조건 없음) 4항목과 주석(엑스레이·직접 운전 금지·다른 사람 운전 또는 구급차·복용약)",
+            "111 'You've had an injury and:' 6항목, 마지막 'you also have a very high temperature, or feel hot, cold or shivery'(어느 하나)",
+            "GP: 심해지거나 나아지지 않음",
+            "PRICE 첫 2~3일, 얼음 최대 20분·2~3시간마다",
+            "처음 이틀 정도(first couple of days) 열·술·마사지 피하기",
+            "2주·최대 8주",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "탄력 없는 하드코트(시멘트·아스팔트·합성) 되도록 피하기",
+            "하드코트에서 허리(lower back) 부상 예방용 뒤꿈치 인서트",
+            "지지력 좋은 테니스화, 양말 두 켤레나 패드 양말, 손잡이 닦기",
+            "몸풀기 3~5분, 스트레칭 30초",
+            "가벼운 부상 응급처치·의료진 연락 계획",
+            "검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "근육통 보통 2~5일, 5일 넘거나 심해지면 GP",
+            "근육통 있어도 운동 가능하나 며칠 기다리는 편이 좋음",
+            "부상 통증은 대개 바로, 때로 몇 시간 뒤",
+            "111·999 기준 없음",
+            "2024-04-29 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:05:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json",
+        "contentHash": "0759f16226068d8b7a0c1605e26e18d255b3e5aaa80778b9d62bcb4fe02fa6fa"
       },
       "checks": [],
       "deployment": {
@@ -63218,7 +63805,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -63228,12 +63815,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 63 hardcourt author B (executor); Risky batch 63 fix author (executor)",
+      "readerQuestion": "근육통이나 통증이 남은 상태로 중요한 경기를 앞뒀을 때 출전 여부를 어떻게 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c71ed3351522c04672f83c019c48e477f8c0099447cdd90fae12fd653ca34fd1",
@@ -63243,18 +63830,106 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "47fe237ae57391c7f1929e17ba533f00e9d2bc365a1682e7fdd7ffe2f7df65ae",
-        "scores": {},
-        "score": null,
+        "contentHash": "8db609f642f26af34964be3c953d7fafc2206526496e9e59c8e0df1f11f5d73b",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "쉬어도 낫지 않으면 진료 + 4항목(일주일 넘음/날카롭고 지속/근육 주변 심한 붓기/진하거나 피 섞인 소변)",
+            "1~3일 뒤 시작, 5일 넘는 경우 드묾, 일주일 이상이면 근육 긴장 가능",
+            "아픈 근육 강한 운동 피하기, 매일 운동하면 강도 낮추고 다른 근육",
+            "새 활동에 천천히 적응, 정리운동 역할",
+            "구획증후군·횡문근융해증은 응급(증상 목록 없음)",
+            "2025-12-19 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "근육통 보통 2~5일, 5일 넘거나 심해지면 GP",
+            "근육통 있어도 운동 가능하나 며칠 기다리는 편이 좋음",
+            "부상 통증은 대개 바로, 때로 몇 시간 뒤",
+            "111·999 기준 없음",
+            "2024-04-29 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "정리운동은 준비운동의 두 배, 최소 10분",
+            "아플 만큼 늘이지 않기, 반동 금지",
+            "천천히 시작해 횟수·강도·시간을 서서히, 정기 휴식일",
+            "피로·심한 근육통·통증은 운동하지 않을 이유, 반복 부담과 과사용 부상",
+            "다친 뒤 진료 3항목(심한 통증/움직이거나 체중을 싣지 못함/증상 지속)",
+            "검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "999·응급실 머리말(조건 없음) 4항목과 주석(엑스레이·직접 운전 금지·다른 사람 운전 또는 구급차·복용약)",
+            "111 'You've had an injury and:' 6항목, 마지막 'you also have a very high temperature, or feel hot, cold or shivery'(어느 하나)",
+            "GP: 심해지거나 나아지지 않음",
+            "PRICE 첫 2~3일, 얼음 최대 20분·2~3시간마다",
+            "처음 이틀 정도(first couple of days) 열·술·마사지 피하기",
+            "2주·최대 8주",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources/sport-fact-sheets/tennis/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "같은 SMA 테니스 안내문이 이 주소에서도 열림(1999/2008 표기)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "Rule 29a 25초·90초(세트 첫 게임 뒤·타이브레이크 예외)·120초, 시간은 포인트 끝~다음 첫 서브, 90·120초 연장 신청",
+            "29c 회복용 추가 시간 없음, 3분 메디컬 타임아웃 한 번, 사전 공지 시 화장실·옷 갈아입기",
+            "29d 사전 공지 시 최대 10분 휴식(3세트 경기 2세트 뒤, 5세트 경기 3세트 뒤)",
+            "29e 워밍업 최대 5분",
+            "'treatable medical condition' 정의 없음, 쥐 언급 없음",
+            "부록 I 안의 코트 페이스 분류: 클레이 대부분 1, 아크릴 대부분 3, 잔디 대부분 5"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:05:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json",
+        "contentHash": "8db609f642f26af34964be3c953d7fafc2206526496e9e59c8e0df1f11f5d73b"
       },
       "checks": [],
       "deployment": {
@@ -63268,7 +63943,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -63278,12 +63953,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 63 hardcourt author B (executor); Risky batch 63 fix author (executor)",
+      "readerQuestion": "하드코트 회복 상태를 몇 주에 걸쳐 어떻게 기록하고, 기록이 어떻게 보이면 진료로 넘겨야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d2d8794006169337e854e8c315d0458fa6831b85757ec37fe9f8287e7491a97e",
@@ -63293,18 +63968,96 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "691587ee087ee06f41557b53b2df46cae0f6c3f6fbba2dd4e6237bbdf096d58e",
-        "scores": {},
-        "score": null,
+        "contentHash": "81f55cf916525c6028e5c269411854c818212ddb040a95c3a74ce1dc7c47ea48",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "정리운동은 준비운동의 두 배, 최소 10분",
+            "아플 만큼 늘이지 않기, 반동 금지",
+            "천천히 시작해 횟수·강도·시간을 서서히, 정기 휴식일",
+            "피로·심한 근육통·통증은 운동하지 않을 이유, 반복 부담과 과사용 부상",
+            "다친 뒤 진료 3항목(심한 통증/움직이거나 체중을 싣지 못함/증상 지속)",
+            "검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "근육통 보통 2~5일, 5일 넘거나 심해지면 GP",
+            "근육통 있어도 운동 가능하나 며칠 기다리는 편이 좋음",
+            "부상 통증은 대개 바로, 때로 몇 시간 뒤",
+            "111·999 기준 없음",
+            "2024-04-29 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "쉬어도 낫지 않으면 진료 + 4항목(일주일 넘음/날카롭고 지속/근육 주변 심한 붓기/진하거나 피 섞인 소변)",
+            "1~3일 뒤 시작, 5일 넘는 경우 드묾, 일주일 이상이면 근육 긴장 가능",
+            "아픈 근육 강한 운동 피하기, 매일 운동하면 강도 낮추고 다른 근육",
+            "새 활동에 천천히 적응, 정리운동 역할",
+            "구획증후군·횡문근융해증은 응급(증상 목록 없음)",
+            "2025-12-19 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "111 5항목, 감염 항목 '(very high temperature (or feel hot, cold or shivery)) and redness or heat around your knee'",
+            "999 상자 없음",
+            "GP: 몇 주 안에 나아지지 않음",
+            "자가 관리(체중 덜 싣기, 얼음 최대 20분·2~3시간마다, 진통제)",
+            "2023-12-21 검토, 다음 검토 예정일 2026-12-21 경과"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T07:00:00+09:00",
+          "claims": [
+            "999·응급실 머리말(조건 없음) 4항목과 주석(엑스레이·직접 운전 금지·다른 사람 운전 또는 구급차·복용약)",
+            "111 'You've had an injury and:' 6항목, 마지막 'you also have a very high temperature, or feel hot, cold or shivery'(어느 하나)",
+            "GP: 심해지거나 나아지지 않음",
+            "PRICE 첫 2~3일, 얼음 최대 20분·2~3시간마다",
+            "처음 이틀 정도(first couple of days) 열·술·마사지 피하기",
+            "2주·최대 8주",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:05:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch63-FIX-editorial-review.json",
+        "contentHash": "81f55cf916525c6028e5c269411854c818212ddb040a95c3a74ce1dc7c47ea48"
       },
       "checks": [],
       "deployment": {
@@ -63318,7 +64071,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
