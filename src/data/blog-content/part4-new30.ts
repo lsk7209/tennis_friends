@@ -229,47 +229,11 @@ export const BLOG_CONTENT_PART4_NEW30: Record<string, BlogContentEntry> = {
     ],
   },
   "tennis-racket-100k-beginner": {
-    summary: "10만원대 입문자용 테니스 라켓 선택 기준과 2026년 추천 모델 비교.",
-    highlight: "입문자는 '가볍고 머리 큰' 라켓이 정답 — 브랜드는 2순위.",
-    tags: ["테니스 라켓", "입문자", "10만원대", "2026 라켓", "라켓 추천"],
-    content: `
-      <h2>입문자 라켓 선택 기준 3가지</h2>
-      <ul>
-        <li><strong>무게</strong>: 270~290g (남성) / 260~275g (여성). 300g 이상은 어깨·팔꿈치 부상 위험</li>
-        <li><strong>헤드 사이즈</strong>: 100~110 sq.in. 스위트 스팟이 넓어 실수에 관대</strong></li>
-        <li><strong>그립 사이즈</strong>: G2(대부분 여성·작은 손), G3(표준), G4(큰 손). 모르면 G2부터 시작</li>
-      </ul>
-
-      <h3>10만원대 2026 모델 비교</h3>
-      <ul>
-        <li><strong>헤드(Head) Ti.S6</strong>: 225g, 115 sq.in. 초경량·큰 헤드. 50~60대 여성 동호인 베스트셀러. 약 7~9만원</li>
-        <li><strong>윌슨(Wilson) Clash 100 v2 (엔트리)</strong>: 295g, 100 sq.in. 유연한 프레임으로 팔 충격 적음. 약 10~13만원</li>
-        <li><strong>바볼랏(Babolat) Boost Drive</strong>: 260g, 105 sq.in. 가볍고 튕김 좋음. 초보 남성 인기. 약 9~12만원</li>
-        <li><strong>요넥스(Yonex) EZONE 105 알루미늄 버전</strong>: 275g. 스핀 생성 쉬운 프레임. 약 8~11만원</li>
-      </ul>
-
-      <h3>피해야 할 선택</h3>
-      <ul>
-        <li>320g 이상 파워형 라켓 — 프로 대회 모델, 입문자에게 부상 원인</li>
-        <li>95 sq.in. 이하 소형 헤드 — 스위트 스팟 협소, 초보자 스트레스</li>
-        <li>복제품·정체불명 중고 — 프레임 균열 잠재 위험</li>
-      </ul>
-
-      <h3>구매 전 체크</h3>
-      <p>가능하면 테니스 전문점(조이테니스, 강남테니스프라자 등)에서 시타 필수. 온라인 최저가는 시타 없이 구매할 때만 의미 있음. 3~6개월 사용 후 라켓 교체 시기는 스트링 텐션 저하가 먼저 옵니다.</p>
-    `,
-    faq: [
-      {
-        question: "라켓과 스트링 중 어느 게 먼저 중요한가요?",
-        answer:
-          "입문 단계에서는 라켓 > 스트링. NTRP 3.0 이상부터 스트링이 경기력에 더 영향을 줍니다.",
-      },
-      {
-        question: "중고 라켓 구매 시 주의점은?",
-        answer:
-          "프레임 균열, 그립 오염, 사용 연수(3년 이상은 피로 누적)를 확인하세요. 직거래 시 시타 요청이 안전합니다.",
-      },
-    ],
+    summary: "10만 원대 예산이라도 모델명이나 가격보다 길이·헤드·무게·그립 사양을 같은 기준으로 비교하고, 가격은 확인 날짜와 함께 기록한다",
+    highlight: "특정 모델·가격 추천 없이, ITF 규격과 USTA·Tennis Australia 자료로 입문 라켓 사양을 비교하는 순서와 기록표",
+    tags: ["테니스 라켓","입문자","라켓 사양","헤드 크기","그립 사이즈"],
+    content: "<div class=\"article-summary\"><p>10만 원대 예산으로 첫 라켓을 고를 때, 이 글은 특정 모델이나 가격을 추천하지 않습니다. 가격은 판매처와 시기에 따라 바뀌고, 편집부가 2026년 12월에 확인한 공식 자료 중에 '10만 원대 입문 라켓' 목록을 제시하는 곳은 없었습니다. 대신 예산 안의 후보들을 같은 사양 기준으로 비교하는 순서와 기록표를 정리했습니다.</p></div>\n<h2>예산을 정한 뒤 사양을 보는 순서</h2>\n<ol>\n<li><strong>규정 범위</strong>: 대회 출전 계획이 있다면 길이 표기부터 봅니다.</li>\n<li><strong>헤드 크기</strong>: 실수에 대한 여유와 조작성 사이의 선택입니다.</li>\n<li><strong>무게</strong>: 스트링을 매기 전(unstrung) 무게인지, 맨 뒤 무게인지 표기를 확인합니다.</li>\n<li><strong>길이</strong>: 표준 길이인지, 긴 라켓인지 봅니다.</li>\n<li><strong>그립 사이즈</strong>: 손에 맞는지 직접 쥐어 봅니다.</li>\n</ol>\n<p>순서는 편집부 제안입니다. 각 항목에 대해 확인할 수 있었던 자료는 아래 표에 모았습니다.</p>\n<h2>사양별로 자료가 말하는 것</h2>\n<table><caption>입문 라켓 사양별 자료 내용과 매장·판매 페이지에서 확인할 것</caption><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">자료가 말하는 것</th><th scope=\"col\">확인할 것</th></tr></thead><tbody>\n<tr><th scope=\"row\">전체 길이·폭</th><td><a href=\"https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ITF 2026 테니스 규칙</a> 부록 II: 전체 길이 73.7cm(29.0인치), 전체 폭 31.7cm(12.5인치) 이하. 타구면은 길이 39.4cm(15.5인치), 폭 29.2cm(11.5인치) 이하.</td><td>제품 표기 길이(인치·cm)</td></tr>\n<tr><th scope=\"row\">헤드 크기</th><td>USTA에 실린 <a href=\"https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html\" target=\"_blank\" rel=\"noopener noreferrer\">2017년 TENNIS Magazine 제공 글</a>: 헤드가 작을수록 조작성과 컨트롤 쪽, 클수록 실수 여유와 파워 쪽이며 입문자에게 100~115제곱인치를 제안. <a href=\"https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet\" target=\"_blank\" rel=\"noopener noreferrer\">Tennis Australia 장비 안내</a>: 입문자는 스위트 스폿이 넓은 비교적 큰 헤드를 권함.</td><td>제곱인치(sq in) 또는 cm² 표기</td></tr>\n<tr><th scope=\"row\">무게</th><td>같은 USTA 글: 가벼우면 다루기 쉽고 무거우면 안정적이며, 입문자에게 9.5~11온스(약 269~312g)를 제안하고 힘이 있으면 무거운 쪽을 고려하라고 함.</td><td>표기 무게가 스트링 전인지 후인지</td></tr>\n<tr><th scope=\"row\">길이</th><td>같은 USTA 글: 긴 라켓은 서브 지렛대와 발리 범위에, 짧은 라켓은 조작성에 유리하며 필요를 알기 전까지 표준 27인치(약 68.6cm)를 제안.</td><td>27인치보다 긴 모델인지</td></tr>\n<tr><th scope=\"row\">그립 사이즈</th><td>Tennis Australia: 그립 사이즈는 손잡이 두께이며, 빈 스윙을 몇 번 해 보고 손가락과 손바닥이 닿지 않는지 확인하라고 함.</td><td>판매처에 원하는 그립 사이즈 재고가 있는지</td></tr>\n<tr><th scope=\"row\">스트링·업그레이드</th><td>Tennis Australia: 입문자는 구매 때 매여 있는 스트링으로 시작할 수 있고, 처음에는 저렴한 라켓으로 시작해 실력이 늘면 바꾸는 방법을 제안.</td><td>스트링이 매여 있는지, 프레임만 파는지</td></tr>\n</tbody></table>\n<p>무게 기준은 자료마다 다릅니다. Tennis Australia 장비 페이지에 적힌 무게 범위는 USTA 글과 차이가 커서 이 글에는 옮기지 않았습니다. USTA 글도 2017년 잡지 기사이므로 규칙이 아니라 출발점으로 보고, 가능하면 시타로 확인하세요.</p>\n<h2>10만 원대 가격표를 비교할 때 확인할 것</h2>\n<ul>\n<li><strong>같은 이름, 다른 버전</strong>: 모델명이 같아도 세대·무게·헤드 버전이 다를 수 있습니다. 비교하는 상품의 정확한 표기를 적으세요.</li>\n<li><strong>스트링 포함 여부</strong>: 프레임만 파는 상품이면 스트링 작업 비용이 따로 생깁니다.</li>\n<li><strong>정품·A/S 문의처</strong>: 판매처에 구매 후 문의할 곳을 물어 두세요. 보증 조건은 제조사와 지역마다 다릅니다.</li>\n<li><strong>중고라면 실물 점검</strong>: <a href=\"https://www.yonex.com/product-safety\" target=\"_blank\" rel=\"noopener noreferrer\">Yonex의 제품 안전 안내</a>는 사용 전 프레임·샤프트·그립에 균열이나 이상이 없는지 확인하라고 하고, 손상된 라켓을 쓰면 다칠 수 있다고 경고합니다(제조사 자료).</li>\n</ul>\n<p>위 목록은 편집부가 정리한 확인 항목입니다. 특정 판매처나 최저가를 추천하지 않습니다.</p>\n<h2>후보 라켓 비교 기록표</h2>\n<table><caption>후보 라켓 비교 기록표 (편집부 예시, 빈칸에 직접 기입)</caption><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">후보 A</th><th scope=\"col\">후보 B</th></tr></thead><tbody>\n<tr><th scope=\"row\">모델명·세대·버전</th><td></td><td></td></tr>\n<tr><th scope=\"row\">헤드 크기</th><td></td><td></td></tr>\n<tr><th scope=\"row\">무게(스트링 전/후 표기)</th><td></td><td></td></tr>\n<tr><th scope=\"row\">길이</th><td></td><td></td></tr>\n<tr><th scope=\"row\">그립 사이즈</th><td></td><td></td></tr>\n<tr><th scope=\"row\">스트링 포함 여부</th><td></td><td></td></tr>\n<tr><th scope=\"row\">가격·판매처·확인 날짜</th><td></td><td></td></tr>\n<tr><th scope=\"row\">시타 메모</th><td></td><td></td></tr>\n</tbody></table>\n<p>가격 칸에는 확인한 날짜를 꼭 함께 적으세요. 같은 상품도 날짜에 따라 값이 바뀌기 때문에, 날짜가 없는 가격은 다시 비교할 때 쓸 수 없습니다. 무게·헤드·그립을 더 자세히 보려면 <a href=\"/blog/tennis-racket-selection-guide\">라켓 고르는 기준</a>을 참고하세요.</p>\n<h2>참고한 자료</h2>\n<ul>\n<li><a href=\"https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ITF, 2026 Rules of Tennis</a>: 부록 II 라켓 길이·폭·타구면 규격</li>\n<li><a href=\"https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html\" target=\"_blank\" rel=\"noopener noreferrer\">USTA, How does a racquet&#39;s size, weight and length affect my strokes? (2017)</a>: 입문자 헤드·무게·길이 제안. TENNIS Magazine 제공 글입니다.</li>\n<li><a href=\"https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet\" target=\"_blank\" rel=\"noopener noreferrer\">Tennis Australia, Choosing a tennis racquet</a>: 큰 헤드, 그립 확인법, 기본 스트링과 업그레이드</li>\n<li><a href=\"https://www.yonex.com/product-safety\" target=\"_blank\" rel=\"noopener noreferrer\">Yonex, Product safety</a>: 사용 전 균열 점검과 손상 라켓 경고. 제조사 자료입니다.</li>\n</ul>\n<p>모든 자료는 2026년 12월 24일에 확인했습니다. 순서, 확인 항목, 기록표는 편집부 예시입니다.</p>",
+    faq: [{"question":"10만 원대 라켓이면 입문용으로 충분한가요?","answer":"가격만으로는 판단할 수 없습니다. 같은 예산 안에서도 헤드, 무게, 길이, 그립이 다르기 때문입니다. Tennis Australia는 처음에는 저렴한 라켓으로 시작해 실력이 늘면 바꾸는 방법을 제안합니다. 후보를 기록표로 비교하고 가능하면 시타해 보세요."},{"question":"무거운 라켓은 팔에 무리가 되나요?","answer":"이 글에서 확인한 자료로는 라켓 무게와 부상의 관계를 단정할 수 없어 그런 주장을 하지 않습니다. USTA에 실린 2017년 글은 가벼운 라켓은 다루기 쉽고 무거운 라켓은 안정적이라고 설명합니다. 치는 동안 팔이나 어깨가 아프면 그날은 멈추고, 장비를 바꾸기 전에 코치나 의료진과 상의하세요."},{"question":"중고 라켓을 사도 되나요?","answer":"가능하지만 실물 점검이 필요합니다. Yonex 안내는 사용 전 프레임·샤프트·그립의 균열이나 이상을 확인하라고 하고, 손상된 라켓을 쓰면 다칠 수 있다고 경고합니다. 균열이 의심되면 공을 쳐서 시험하지 말고 거래를 멈추세요."}],
   },
   "tennis-ntrp-2-to-3": {
     summary:

@@ -2352,18 +2352,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-132-junior",
     "slug": "aw-132-junior",
-    "tags": [
-      "입문 가이드",
-      "주니어 선수",
-      "입문 가이드 주니어",
-      "테니스프렌즈"
-    ],
-    "title": "주니어 선수 부모 체크리스트 상황별 선택 가이드",
-    "excerpt": "'오늘의 질문 하나' 기준으로 코트에서 바로 점검하는 입문 가이드 실전 가이드.",
+    "tags": ["주니어 테니스","부모 체크리스트","상황별 대처","아동 보호"],
+    "title": "주니어 테니스 부모 상황별 대처: 아플 때, 넘어졌을 때, 코치 연락, 대회 제안",
+    "excerpt": "아이가 아프다고 할 때, 세게 넘어졌을 때, 코치가 아이에게만 연락할 때, 그만두고 싶어 할 때, 대회·팀 추가 제안을 받았을 때 먼저 할 일을 AAOS·AAP·USTA Safe Play·보건복지부 자료로 정리했습니다.",
     "badge": "신규 가이드",
     "category": "입문 가이드",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T08:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-sky-100 text-sky-800 dark:bg-sky-900 dark:text-sky-300"
   },
@@ -3899,18 +3895,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-218-junior-beginner",
     "slug": "aw-218-junior-beginner",
-    "tags": [
-      "입문 가이드",
-      "주니어 선수",
-      "입문 가이드 주니어",
-      "테니스프렌즈"
-    ],
-    "title": "주니어 선수 부모 체크리스트, 초보와 중급자의 차이",
-    "excerpt": "'다음 연습 숙제 하나' 기준으로 코트에서 바로 점검하는 입문 가이드 실전 가이드.",
+    "tags": ["주니어 테니스","부모 체크리스트","대회 준비","과사용 신호"],
+    "title": "주니어 부모 체크리스트: 처음 배우는 단계와 대회를 시작하는 단계, 무엇이 달라지나",
+    "excerpt": "공과 코트, 첫 목표, 팀 일정은 달라지고 시즌·수업 전 건강검진, 훈련량의 바깥선, 아프면 멈추기, 참여와 노력으로 평가하기는 그대로입니다. ITF·AAP·AAOS 자료로 두 단계를 비교했습니다.",
     "badge": "신규 가이드",
     "category": "입문 가이드",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T08:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-sky-100 text-sky-800 dark:bg-sky-900 dark:text-sky-300"
   },
