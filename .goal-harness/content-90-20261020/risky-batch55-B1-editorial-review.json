@@ -1,0 +1,487 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-24T22:40:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/tennis-shoulder-serve-care-monthly-review, /blog/tennis-shoulder-serve-care-partner-drill, /blog/tennis-shoulder-serve-care-practice-routine, /blog/tennis-shoulder-serve-care-pressure-situation, /blog/tennis-shoulder-serve-care-record-metrics (content: src/data/blog-content/part26-quality-rewrites.ts, index.ts에서 PART26이 PART10보다 뒤에 펼쳐져 우선; metadata: src/data/blog-posts.js scheduledPostSeedsPart3)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: NHS shoulder pain(검토 2023-05-22, 다음 검토 2026-05-22), Mayo Clinic shoulder pain when to see a doctor(2023-08-31 게시), Mayo Clinic rotator cuff injury symptoms & causes(저장본 2026-12-23), AAOS OrthoInfo shoulder impingement/rotator cuff tendinitis(검토일 표시 없음), ITF Impingement Syndrome PDF(2019년 11월, 저장본; 전문 인용은 거부되어 단계별 짧은 인용으로 확인), ITF 2026 Rules of Tennis PDF(Rules 20, 24(a), 29; 저작권 표기 2025), USTA Develop a serve ritual(날짜 없음), USTA Pressure serve drill(2017-04-29; 영상은 쿠키 동의 필요로 확인 못함). 내부 링크 대상과 예약 발행 시각은 src/data/blog-posts.js의 스케줄 계산(2026-05-03 09:00 KST부터 5시간 간격)과 part22 오버라이드로 확인. 저장소는 읽기만 함.",
+  "items": [
+    {
+      "route": "/blog/tennis-shoulder-serve-care-monthly-review",
+      "contentHash": "a90fe4ef55408839560d8222163d29baf38a83c420f1e343f44f97b6804951e6",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "진료 기준(NHS 9개 긴급 항목, 2주 기준, Mayo 119·응급 진료·예약 기준)을 원문과 단어 단위로 맞춰 옮겼고, 각 항목이 하나만으로 해당된다는 구조도 정확합니다.",
+        "ITF 안내문의 복귀 단계(벽치기·미니 테니스 → 플랫 랠리 → 톱스핀·높은 발리 → 머리 위 던지기 → 서브·가벼운 스매시 → 포인트·게임·연습 경기, 통증 없는 연습 경기 2~4주)를 원문 순서대로 옮겼습니다.",
+        "'통증이 생긴 날 수'에 공식 기준이 없다는 점, 2019년 자료라는 점, NHS 다음 검토 예정일이 지났다는 점을 독자에게 밝혔습니다.",
+        "인라인 FAQ와 faq 필드가 글자 단위로 같고, 내부 링크(record-metrics 2026-06-25, serve-volume 2026-05)는 모두 존재하며 이 글(2026-06-26 08:00 예약)보다 먼저 발행됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "점검 전에 먼저 확인할 것, 둘째 문단(AAOS)",
+          "reason": "AAOS 원문은 'Young athletes who use their arms overhead for swimming, baseball, tennis, and volleyball are particularly at risk'로 젊은 운동선수를 특정하는데, 본문은 '테니스처럼 팔을 머리 위로 쓰는 운동을 하는 사람'으로 대상을 넓혔습니다.",
+          "fix": "'수영·야구·테니스·배구처럼 팔을 머리 위로 쓰는 젊은 운동선수가 특히 위험하다'로 원문 대상을 지켜 옮기세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료, Mayo Clinic 항목",
+          "reason": "NHS와 ITF 안내문은 검토·발행 날짜를 밝혔지만 Mayo Clinic 페이지는 날짜를 적지 않았습니다. 페이지에는 2023년 8월 31일 게시로 확인되며 이후 검토일 표시는 없습니다.",
+          "fix": "Mayo Clinic 항목에 '2023년 8월 31일 게시, 이후 검토일 표시 없음'을 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "다음 달 계획 쓰기: 복귀 중이라면 단계 순서부터",
+          "reason": "ITF 복귀 단계는 충돌증후군 재활(1·2단계 운동을 통증 없이 마친 뒤의 3단계)인데, 본문은 '한동안 서브를 쉬었다가 다시 늘리는 달'이라는 넓은 상황에 적용해 앞의 재활 운동 조건이 빠졌습니다.",
+          "fix": "'ITF는 어깨 재활 운동(1·2단계)을 자신 있게, 통증 없이 할 수 있게 된 뒤에 이 단계로 넘어가라고 한다'는 조건을 앞에 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "4주 점검 질문표·다음 달 계획 쓰기",
+          "reason": "질문표는 있지만 실제로 채운 4주 요약 예시(한 줄 요약과 '바꿀 것 하나'의 예)가 없어 처음 쓰는 독자가 결과물 모양을 떠올리기 어렵습니다.",
+          "fix": "가상의 4주 기록 한 줄 요약과 다음 달 결정 한 줄을 편집부 예시로 덧붙이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "자주 묻는 질문 1번(인라인·faq 필드 공통)",
+          "reason": "질문 '한 달 기록을 보고 나서 병원에 가도 되나요?'에 '아닙니다'로 답해, 질문만 훑는 독자는 '병원에 가지 말라'로 읽을 수 있습니다. 본문 뜻(월말까지 미루지 말라)과 반대로 읽힐 여지가 있는 진료 관련 문장입니다.",
+          "fix": "질문을 '진료는 월간 점검 날까지 미뤄도 되나요?'로 바꾸고 답을 '아니요, 미루지 마세요.'로 시작하세요. 인라인 FAQ와 faq 필드를 같이 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-shoulder-pain",
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "긴급 GP/NHS 111 9개 항목(원문 'if:' 아래 개별 항목, 본문 9개 모두 원문과 일치)",
+            "'See a GP if' 2개 항목: 점점 심해지거나 2주 뒤에도 나아지지 않음 / 팔·어깨를 움직이기 매우 어려움",
+            "'do not do things that seem to make it worse', 2주 뒤 통증 완화 시작, 6개월 이상",
+            "Page last reviewed 22 May 2023, Next review due 22 May 2026",
+            "6~8주 어깨 운동, 힘든 운동을 스스로 만들거나 무거운 기구 쓰지 않기"
+          ]
+        },
+        {
+          "id": "mayo-shoulder-pain-when-to-see",
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "심장마비 신호: 숨쉬기 힘듦 / 가슴 조임 / 땀(원문 'Seek emergency medical help if you:' 아래 개별 항목)",
+            "넘어짐·사고로 다치면 'get a ride to urgent care or the emergency room'",
+            "긴급 진료 4항목(넘어진 뒤 관절 변형, 어깨를 쓰거나 팔을 몸에서 떼어 움직일 수 없음, 극심한 통증, 갑작스러운 부기) — 'or' 구조 일치",
+            "진료 예약 5항목, 'Don't use your shoulder in ways that cause or worsen pain'",
+            "페이지 게시일 2023-08-31, 검토일 표시 없음"
+          ]
+        },
+        {
+          "id": "aaos-orthoinfo-impingement",
+          "url": "https://www.orthoinfo.org/bodypart/shoulder/shoulder-impingementrotator-cuff-tendinitis",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "'Young athletes ... tennis ... particularly at risk'",
+            "'Beginning symptoms may be mild', 'Patients often do not seek treatment at an early stage'",
+            "'The pain is typically at its worst at night'",
+            "검토 날짜 표시 없음(©1995-2026)"
+          ]
+        },
+        {
+          "id": "itf-impingement-pdf-2019",
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "2019년 11월 자료",
+            "준비·마무리 운동 'a minimum of ten minutes each'",
+            "'Build up training gradually', 'sufficient recovery period between training sessions and matches'",
+            "3단계 복귀 순서와 통증 없는 연습 경기 2~4주, 모든 운동을 자신 있게 통증 없이 할 때 시작, (sports) physician/physiotherapist가 모니터"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        {
+          "dimension": "facts",
+          "points": 0,
+          "location": "src/data/blog-posts.js updatedAt",
+          "reason": "updatedAt이 2026-12-24T23:30:00+09:00으로, 검토 시점(2026-12-24 22:30 KST)보다 미래 시각입니다. 점수에는 반영하지 않았지만 구조화 데이터의 dateModified가 미래로 나갈 수 있습니다.",
+          "fix": "배포 직전 실제 수정 시각으로 updatedAt을 맞추세요."
+        }
+      ]
+    },
+    {
+      "route": "/blog/tennis-shoulder-serve-care-partner-drill",
+      "contentHash": "b5e7858f5ec0ed8f90cce6e97f728464c61f06744c25f534c04e66d76ad5a372",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "파트너가 진단·교정·처치를 하지 않는다는 선을 역할표 '하지 않을 일' 칸으로 분명히 그었습니다.",
+        "멈춤 약속을 Mayo 'Don't use your shoulder in ways that cause or worsen pain'과 NHS 'do not do things that seem to make it worse'에 정확히 연결했습니다.",
+        "USTA 루틴 글이 어깨·부상을 다루지 않는다는 한계를 밝혀 관찰 결과를 어깨 판단 근거로 쓰지 않게 했습니다.",
+        "119·응급 진료·당일 진료·예약 기준이 원문과 일치하고, 다친 사람이 직접 운전하지 않게 하라는 Mayo의 'get a ride' 안내를 파트너 행동으로 잘 옮겼습니다. 인라인 FAQ와 faq 필드가 같습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료, Mayo Clinic 항목",
+          "reason": "NHS와 ITF 안내문은 검토·발행 날짜를 밝혔지만 Mayo Clinic 페이지는 날짜를 적지 않았습니다. 페이지에는 2023년 8월 31일 게시로 확인되며 이후 검토일 표시는 없습니다.",
+          "fix": "Mayo Clinic 항목에 '2023년 8월 31일 게시, 이후 검토일 표시 없음'을 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "파트너 역할표 '묶음 세기'",
+          "reason": "파트너가 적을 기록 양식(묶음 번호, 질문에 대한 답, 멈춘 시점)의 예시가 없어 '기록표에 적어 줌'을 바로 따라 하기 어렵습니다.",
+          "fix": "묶음 번호 / 답(예·아니요) / 멈춘 시점 세 칸짜리 간단한 예시를 덧붙이거나 record-metrics 기록표로 링크하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "연습 전에 둘이 정해 둘 세 가지",
+          "reason": "서브 넣는 사람이 '예'라고 답한 뒤에도 계속하겠다고 할 때 파트너가 어떻게 할지(약속을 지키는 방법)는 다루지 않습니다.",
+          "fix": "답이 '예'인데 계속하겠다고 하면 약속대로 서브 없는 연습으로 바꾸자고 말하고, 그래도 계속하면 파트너가 공 넘겨주기를 멈춘다는 식의 편집부 예시를 넣으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "자주 묻는 질문 3번 질문",
+          "reason": "'파트너가 서브하다 넘어져'는 글에서 '파트너'가 보는 사람을 뜻하므로, 서브 넣는 사람이 다친 상황이라는 뜻이 헷갈립니다.",
+          "fix": "'서브 넣던 사람이 넘어져 어깨를 다쳤어요. 파트너는 어떻게 하나요?'로 바꾸고 faq 필드도 같이 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-shoulder-pain",
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "긴급 GP/NHS 111 9개 항목(원문 'if:' 아래 개별 항목, 본문 9개 모두 원문과 일치)",
+            "'See a GP if' 2개 항목: 점점 심해지거나 2주 뒤에도 나아지지 않음 / 팔·어깨를 움직이기 매우 어려움",
+            "'do not do things that seem to make it worse', 2주 뒤 통증 완화 시작, 6개월 이상",
+            "Page last reviewed 22 May 2023, Next review due 22 May 2026"
+          ]
+        },
+        {
+          "id": "mayo-shoulder-pain-when-to-see",
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "심장마비 신호: 숨쉬기 힘듦 / 가슴 조임 / 땀(원문 'Seek emergency medical help if you:' 아래 개별 항목)",
+            "넘어짐·사고로 다치면 'get a ride to urgent care or the emergency room'",
+            "긴급 진료 4항목(넘어진 뒤 관절 변형, 어깨를 쓰거나 팔을 몸에서 떼어 움직일 수 없음, 극심한 통증, 갑작스러운 부기) — 'or' 구조 일치",
+            "진료 예약 5항목, 'Don't use your shoulder in ways that cause or worsen pain'",
+            "페이지 게시일 2023-08-31, 검토일 표시 없음"
+          ]
+        },
+        {
+          "id": "aaos-orthoinfo-impingement",
+          "url": "https://www.orthoinfo.org/bodypart/shoulder/shoulder-impingementrotator-cuff-tendinitis",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "초기 증상이 가볍고 일찍 치료받지 않는 경우가 많음",
+            "검토 날짜 표시 없음"
+          ]
+        },
+        {
+          "id": "itf-impingement-pdf-2019",
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "서브 같은 머리 위 동작에서 통증 악화, 경기 뒤 통증과 수면 어려움, 힘 빠짐, 등 뒤·몸 앞 가로질러 손 뻗기 어려움",
+            "2019년 11월 자료"
+          ]
+        },
+        {
+          "id": "usta-serve-ritual",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--develop-a-serve-ritual.html",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "'A consistent routine will lead to a more consistent serve'",
+            "날짜 표시 없음, 어깨·부상 언급 없음"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        {
+          "dimension": "facts",
+          "points": 0,
+          "location": "src/data/blog-posts.js updatedAt",
+          "reason": "updatedAt이 2026-12-24T23:30:00+09:00으로, 검토 시점(2026-12-24 22:30 KST)보다 미래 시각입니다. 점수에는 반영하지 않았지만 구조화 데이터의 dateModified가 미래로 나갈 수 있습니다.",
+          "fix": "배포 직전 실제 수정 시각으로 updatedAt을 맞추세요."
+        }
+      ]
+    },
+    {
+      "route": "/blog/tennis-shoulder-serve-care-practice-routine",
+      "contentHash": "ee9c133e2c3ac77ff8a21abf756ac4b83c0c3f977c4af7c20acebfea857ef995",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "예전 글의 '준비 5분·마무리 3분'을 ITF 안내문의 'a minimum of ten minutes each'에 맞춰 바로잡았고, 시간 기준과 편집부 순서를 표 캡션에서 구분했습니다.",
+        "ITF의 원인 설명(팔이 머리 위에서 바깥으로 돌아간 서브 준비 자세의 안쪽 충돌, 많은 서브와 높은 포핸드)과 훈련량·회복 원칙을 원문대로 옮겼습니다.",
+        "며칠 쉬라는 숫자가 자료에 없다는 점을 밝히고 한 주 배치를 편집부 예시로 표시했습니다.",
+        "진료 기준 문장이 원문과 일치하고, 인라인 FAQ와 faq 필드가 같으며, 내부 링크(aw2-107, serve-volume)가 존재하고 먼저 발행됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "왜 서브 날은 순서를 따로 정할까(AAOS)",
+          "reason": "AAOS 원문은 '젊은 운동선수(Young athletes)'를 특정하는데 본문은 '테니스처럼 팔을 머리 위로 쓰는 운동을 하는 사람'으로 넓혔습니다.",
+          "fix": "'수영·야구·테니스·배구처럼 팔을 머리 위로 쓰는 젊은 운동선수가 특히 위험하다'로 옮기세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "서브 연습 날 세션 순서 표 1행(준비운동)",
+          "reason": "'어깨를 크게 돌리는 가벼운 동작부터'는 어떤 자료에도 없는 구체 동작 처방이고, 같은 칸의 '어떤 동작을 할지는 코치·물리치료사와 정하기'와 어긋납니다. 이미 어깨가 불편한 독자에게 근거 없이 큰 범위의 어깨 회전을 권하는 셈입니다.",
+          "fix": "'어깨를 크게 돌리는' 부분을 빼고 '몸 전체를 데우는 가벼운 움직임(구체 동작은 코치·물리치료사와 정함)'으로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료, Mayo Clinic 항목",
+          "reason": "NHS와 ITF 안내문은 검토·발행 날짜를 밝혔지만 Mayo Clinic 페이지는 날짜를 적지 않았습니다. 페이지에는 2023년 8월 31일 게시로 확인되며 이후 검토일 표시는 없습니다.",
+          "fix": "Mayo Clinic 항목에 '2023년 8월 31일 게시, 이후 검토일 표시 없음'을 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "한 주 안에서 서브 연습 날 배치하기",
+          "reason": "원칙 네 가지는 있지만 실제 한 주(예: 월·목 서브 날, 토 경기)처럼 놓아 본 예시가 없어 바로 계획표로 옮기기 어렵습니다.",
+          "fix": "주 3회 테니스 독자를 가정한 요일별 예시 한 줄을 편집부 예시로 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "서브 연습 날 한 세션 순서",
+          "reason": "준비·마무리 각 10분을 넣으면 짧은 세션에서 서브 시간이 얼마나 남는지, 시간이 부족할 때 무엇을 줄일지(서브를 줄이고 준비운동은 지키기 등)를 다루지 않습니다.",
+          "fix": "60분 세션 기준으로 구간별 대략 시간을 편집부 예시로 보이고, 시간이 모자랄 때 줄일 순서를 한 문장으로 적으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-impingement-pdf-2019",
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "서브 준비 자세의 안쪽 충돌, 많은 서브와 높은 포핸드가 원인",
+            "준비·마무리 운동 각각 최소 10분",
+            "어깨 뒤쪽 스트레칭",
+            "훈련량 서서히, 세션·경기 사이 충분한 회복",
+            "2019년 11월 자료, 세션 순서·서브 개수 처방 없음"
+          ]
+        },
+        {
+          "id": "aaos-orthoinfo-impingement",
+          "url": "https://www.orthoinfo.org/bodypart/shoulder/shoulder-impingementrotator-cuff-tendinitis",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "'Young athletes ... tennis ... particularly at risk'(본문은 '젊은' 누락)"
+          ]
+        },
+        {
+          "id": "nhs-shoulder-pain",
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "긴급 GP/NHS 111 9개 항목(원문 'if:' 아래 개별 항목, 본문 9개 모두 원문과 일치)",
+            "'See a GP if' 2개 항목: 점점 심해지거나 2주 뒤에도 나아지지 않음 / 팔·어깨를 움직이기 매우 어려움",
+            "'do not do things that seem to make it worse', 2주 뒤 통증 완화 시작, 6개월 이상",
+            "Page last reviewed 22 May 2023, Next review due 22 May 2026",
+            "'do not make up your own strenuous exercises or use heavy gym equipment'"
+          ]
+        },
+        {
+          "id": "mayo-shoulder-pain-when-to-see",
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "심장마비 신호: 숨쉬기 힘듦 / 가슴 조임 / 땀(원문 'Seek emergency medical help if you:' 아래 개별 항목)",
+            "넘어짐·사고로 다치면 'get a ride to urgent care or the emergency room'",
+            "긴급 진료 4항목(넘어진 뒤 관절 변형, 어깨를 쓰거나 팔을 몸에서 떼어 움직일 수 없음, 극심한 통증, 갑작스러운 부기) — 'or' 구조 일치",
+            "진료 예약 5항목, 'Don't use your shoulder in ways that cause or worsen pain'",
+            "페이지 게시일 2023-08-31, 검토일 표시 없음"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        {
+          "dimension": "facts",
+          "points": 0,
+          "location": "src/data/blog-posts.js updatedAt",
+          "reason": "updatedAt이 2026-12-24T23:30:00+09:00으로, 검토 시점(2026-12-24 22:30 KST)보다 미래 시각입니다. 점수에는 반영하지 않았지만 구조화 데이터의 dateModified가 미래로 나갈 수 있습니다.",
+          "fix": "배포 직전 실제 수정 시각으로 updatedAt을 맞추세요."
+        }
+      ]
+    },
+    {
+      "route": "/blog/tennis-shoulder-serve-care-record-metrics",
+      "contentHash": "5bbba778cb8a2427ea3e6e8733404a90982dffde75997fbc7894445ea7787665",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "기록 칸을 AAOS(젊은 운동선수의 위험, 밤에 가장 심한 통증, 머리 위로 손 뻗을 때 통증·뻣뻣함), Mayo 회전근개 페이지(둔한 통증, 수면 방해, 머리 빗기·등 뒤로 손 뻗기 어려움, 팔 힘 빠짐), ITF 안내문 증상에서 정확히 골라 칸마다 근거를 달았습니다.",
+        "서브 스피드와 0~10점 통증 점수에 공식 기준이 없다는 점을 밝히고 판단 칸에서 뺐습니다.",
+        "2주 비교 시점을 NHS 2주 기준에 맞추되 긴급 신호는 2주를 기다리지 않는다고 분명히 했습니다.",
+        "인라인 FAQ와 faq 필드가 같고, 내부 링크(serve-volume, aw2-109)가 존재하며 이 글(2026-06-25 12:00 예약)보다 먼저 발행됩니다. 표에 caption과 scope가 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "이럴 땐 기록을 멈추고 진료를 받으세요, '응급실 또는 응급 진료' 문단 마지막 문장",
+          "reason": "Mayo 회전근개 페이지의 'See your care team right away if you have immediate weakness in your arm after an injury'는 '바로 진료'이지 응급실 지시가 아닌데, '응급실 또는 응급 진료' 제목 아래에 붙어 응급실 기준처럼 읽힙니다. 진료를 늦추는 쪽은 아니어서 거부 사유는 아닙니다.",
+          "fix": "이 문장을 별도 줄로 빼서 '부상 직후 팔에 곧바로 힘이 빠졌다면 바로(당일) 진료(Mayo Clinic 회전근개 부상 안내)'로 표시하세요. 다만 넘어짐·사고로 다쳤다면 위 Mayo 응급 진료 안내가 먼저라는 점은 유지하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료, Mayo Clinic 두 항목",
+          "reason": "NHS·ITF와 달리 Mayo 두 페이지는 날짜를 밝히지 않았습니다(증상 페이지는 2023-08-31 게시, 검토일 표시 없음).",
+          "fix": "Mayo 항목에 확인한 게시일 또는 '검토일 표시 없음'을 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "몇 주 동안 적는 서브 어깨 기록표",
+          "reason": "칸 설명은 충실하지만 실제로 채운 하루·한 주 예시 행이 없어 독자가 기록 분량을 가늠하기 어렵습니다.",
+          "fix": "가상의 이틀치 기록 예시 두 줄을 편집부 예시로 덧붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-orthoinfo-impingement",
+          "url": "https://www.orthoinfo.org/bodypart/shoulder/shoulder-impingementrotator-cuff-tendinitis",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "'Young athletes who use their arms overhead for swimming, baseball, tennis, and volleyball are particularly at risk'",
+            "'Beginning symptoms may be mild', 'Patients often do not seek treatment at an early stage'",
+            "'The pain is typically at its worst at night'",
+            "'pain and stiffness when you try to lift your arm and reach for things above your head'",
+            "등 뒤로 손 뻗기는 이 페이지에 없음(본문은 이 항목을 Mayo 근거로 정확히 구분)"
+          ]
+        },
+        {
+          "id": "mayo-rotator-cuff-injury",
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "'dull ache deep in the shoulder', 'Disturb sleep', 'difficult to comb your hair or reach behind your back', 'accompanied by arm weakness'",
+            "'See your care team right away if you have immediate weakness in your arm after an injury'",
+            "위험 요인: 'baseball, tennis and weightlifting'"
+          ]
+        },
+        {
+          "id": "itf-impingement-pdf-2019",
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "서브 같은 머리 위 동작에서 통증 악화, 경기 뒤 쑤시는 통증, 아픈 쪽으로 누우면 잠들기 어려움",
+            "훈련량 서서히, 세션·경기 사이 회복",
+            "2019년 11월 자료"
+          ]
+        },
+        {
+          "id": "nhs-shoulder-pain",
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "긴급 GP/NHS 111 9개 항목(원문 'if:' 아래 개별 항목, 본문 9개 모두 원문과 일치)",
+            "'See a GP if' 2개 항목: 점점 심해지거나 2주 뒤에도 나아지지 않음 / 팔·어깨를 움직이기 매우 어려움",
+            "'do not do things that seem to make it worse', 2주 뒤 통증 완화 시작, 6개월 이상",
+            "Page last reviewed 22 May 2023, Next review due 22 May 2026"
+          ]
+        },
+        {
+          "id": "mayo-shoulder-pain-when-to-see",
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "심장마비 신호: 숨쉬기 힘듦 / 가슴 조임 / 땀(원문 'Seek emergency medical help if you:' 아래 개별 항목)",
+            "넘어짐·사고로 다치면 'get a ride to urgent care or the emergency room'",
+            "긴급 진료 4항목(넘어진 뒤 관절 변형, 어깨를 쓰거나 팔을 몸에서 떼어 움직일 수 없음, 극심한 통증, 갑작스러운 부기) — 'or' 구조 일치",
+            "진료 예약 5항목, 'Don't use your shoulder in ways that cause or worsen pain'",
+            "페이지 게시일 2023-08-31, 검토일 표시 없음"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        {
+          "dimension": "facts",
+          "points": 0,
+          "location": "src/data/blog-posts.js updatedAt",
+          "reason": "updatedAt이 2026-12-24T23:30:00+09:00으로, 검토 시점(2026-12-24 22:30 KST)보다 미래 시각입니다. 점수에는 반영하지 않았지만 구조화 데이터의 dateModified가 미래로 나갈 수 있습니다.",
+          "fix": "배포 직전 실제 수정 시각으로 updatedAt을 맞추세요."
+        }
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-24T22:40:00+09:00",
+  "postReviewEdits": []
+}
