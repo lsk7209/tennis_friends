@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:04:42.971Z",
+  "updatedAt": "2026-12-24T19:38:39.707Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -18615,13 +18615,13 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part18-quality-rewrites.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js",
         "src/data/blog-posts-part18-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 59 wrist author (executor)",
+      "readerQuestion": "손목이 아플 때 그립부터 바꿔야 할지, 진료가 먼저인지 어떻게 나누나요?",
       "differentiation": null,
       "before": {
         "contentHash": "52df96bcd0420470f5cf6e88939fe0d169e3e1dbdee745010f9d160869e8696e",
@@ -18631,18 +18631,94 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "8ab15fd51a9a0f1bdd1d87b276695f76adc1b94ccfaf226efdbc3a580d455c98",
-        "scores": {},
-        "score": null,
+        "contentHash": "c4ea7c6f844e541303abce2e48c65c93bca528f19a0288178f164592467373fa",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "checkedAt": "2026-12-25T04:24:46+09:00",
+          "claims": [
+            "스스로 진단하지 말 것",
+            "꽉 쥐지 말 것",
+            "GP 7개 항목(고열 항목은 and/or 오류)",
+            "111 7개 항목(혹·피부색 주석 포함)과 '골절이나 감염의 징후'",
+            "2025-11-05 검토, 다음 검토 2028-11-05"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-W1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/wrist-pain/symptoms-causes/syc-20366213",
+          "checkedAt": "2026-12-25T04:24:46+09:00",
+          "claims": [
+            "가벼운 염좌는 얼음·휴식·일반 진통제로 좋아지는 경우가 많음",
+            "통증과 부기가 며칠 넘게 가거나 심해지면 진료",
+            "진단·치료 지연 시 회복 불량 가능",
+            "2024-11-19"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-W1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/en/diseases--conditions/wrist-sprains",
+          "checkedAt": "2026-12-25T04:24:46+09:00",
+          "claims": [
+            "손을 짚고 넘어질 때 염좌",
+            "통증과 부기가 48시간 넘게 가면 진료",
+            "부기가 적어도 인대 파열 가능, 숨은(주상골) 골절"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-W1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/hand-wrist/de-quervains-tendinosis",
+          "checkedAt": "2026-12-25T04:24:46+09:00",
+          "claims": [
+            "엄지 쪽 손목 통증, 쥐기·비틀기에 악화(진료 시점은 말하지 않음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-W1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2294/injury-wrist-tendinopathy.pdf",
+          "checkedAt": "2026-12-25T04:24:46+09:00",
+          "claims": [
+            "그립이 너무 굵거나 얇으면 꽉 쥐게 됨",
+            "악수하듯 쥐고 엄지 뿌리와 손끝 사이에 새끼손가락",
+            "그립 사이즈는 코치와 상의",
+            "2019년 11월"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-W1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "checkedAt": "2026-12-25T04:24:46+09:00",
+          "claims": [
+            "맞지 않는 그립이 테니스 엘보 같은 문제에 영향",
+            "오버그립은 손잡이를 조금 굵게 함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-W1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:24:46+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-W1-editorial-review.json",
+        "contentHash": "c4ea7c6f844e541303abce2e48c65c93bca528f19a0288178f164592467373fa"
       },
       "checks": [],
       "deployment": {
@@ -18656,7 +18732,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -22959,13 +23035,13 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part19-quality-rewrites.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js",
         "src/data/blog-posts-part19-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 59 wrist author (executor); Risky batch 59 fix author (executor)",
+      "readerQuestion": "초보와 중급자는 손목이 불편할 때 그립에서 각각 무엇을 다시 봐야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "49be624419918fffa3b82cce3bd5b210837f9d06ed3dd305e1e3b1075e7ea14c",
@@ -22975,18 +23051,84 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5b9cdb6381223509f431a2df7e01075cf7637b14321e0da51e0ff07284b0dbec",
-        "scores": {},
-        "score": null,
+        "contentHash": "e371e502aa0712f3bfa8f1a1f75b8834e492f0bc11d3ee82816b0a7f4592b0f0",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "자 측정법, 검지 검사('too much space ... too big; no space ... too small')",
+            "'If your measurement falls between two sizes, choose the smaller grip.'",
+            "'a poorly fitting grip can contribute to conditions like tennis elbow'",
+            "'hold the racket securely without excessive squeezing'",
+            "오버그립: 'improve comfort, absorb moisture' + 'slightly increase the handle size'",
+            "'Overgrips become less effective after prolonged moisture absorption.', 흡수형·태키 오버그립",
+            "'A grip may be too small if your fingertips press into your palm or the racket moves in your hand.'",
+            "교체 신호 4가지(Loss of tackiness: slippery / Visible wear and tear / Excessive sweat absorption / Reduced comfort), 교체 주기 수치 없음, 날짜 표기 없음(푸터 © 2026)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2294/injury-wrist-tendinopathy.pdf",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "신전 힘줄(척측)·양손 백핸드 비주력 손목",
+            "'The flexor tendon is also located lower down on the ulnar side of the wrist.' 바로 뒤 'This injury leads to complaints during serving and when hitting forehands and forehand volleys.'(굴곡 힘줄 설명)",
+            "'Tendon injuries are slow to heal and may take six weeks or more.'",
+            "'Stabilise the wrist with a wristband or tape'",
+            "'if you do not stop playing completely while the injury heals, hit mainly shots that do not hurt'",
+            "'In severe cases, or when in doubt, the player should have the injury evaluated by a physician'",
+            "워밍업·쿨다운 약 15분 'followed by mini-tennis', 짧은 크로스 백핸드 제한, 몸 앞 타점, 어깨·몸통 힘, 균형 팔, 코치와 상의 후 한 손 백핸드",
+            "'grip the racket lightly, as if you were shaking hands' + 새끼손가락 검사, 그립이 너무 굵거나 얇으면 꽉 쥐게 됨",
+            "2019년 11월"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "머리말 'Non-urgent advice: See a GP if:' 7개 항목(고열 항목은 'wrist pain and also feel unwell with a high temperature' 하나의 조건, 'painful, warm, swollen and stiff' 함께)",
+            "머리말 'Urgent advice: Contact NHS 111 if:'(부상 전제 없음) 7개 글머리, 두 번째 글머리는 'faint, dizzy or sick from the pain, or ... unwell, hot, cold or shivery'로 본문이 둘로 나눈 것과 일치",
+            "'These might be signs of a broken wrist or an infection.'",
+            "'do not ... grip anything too tightly', 'Do not try to diagnose the cause of the pain yourself.'",
+            "Page last reviewed 5 November 2025, next review 5 November 2028"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/wrist-pain/symptoms-causes/syc-20366213",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "'if pain and swelling last longer than a few days or become worse, see your healthcare professional'",
+            "반복 동작 예: 'hitting a tennis ball', 쉬지 않고 오래 할 때 위험",
+            "페이지 날짜 2024-11-19"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:38:04+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json",
+        "contentHash": "e371e502aa0712f3bfa8f1a1f75b8834e492f0bc11d3ee82816b0a7f4592b0f0"
       },
       "checks": [],
       "deployment": {
@@ -23000,7 +23142,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -48201,12 +48343,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part8-bulk-02.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 59 wrist author (executor); Risky batch 59 fix author (executor)",
+      "readerQuestion": "백핸드를 칠 때 손목이 부담스러우면 어떤 자세를 점검하고, 언제 진료를 받아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "fecccf95316372118b1bbb6bf9d076181e1ec9ec0db096e52c308747410ca9d0",
@@ -48216,18 +48358,77 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ebcbfb807ca741e0404f4728c69557b945ddf5b07bab87718ad1810bc286b175",
-        "scores": {},
-        "score": null,
+        "contentHash": "aebdf141b7118c77fb00741dfa8119d857133dc0d2246cfcc52cafc5dfe28b43",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2294/injury-wrist-tendinopathy.pdf",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "신전 힘줄(척측)·양손 백핸드 비주력 손목",
+            "'The flexor tendon is also located lower down on the ulnar side of the wrist.' 바로 뒤 'This injury leads to complaints during serving and when hitting forehands and forehand volleys.'(굴곡 힘줄 설명)",
+            "'Tendon injuries are slow to heal and may take six weeks or more.'",
+            "'Stabilise the wrist with a wristband or tape'",
+            "'if you do not stop playing completely while the injury heals, hit mainly shots that do not hurt'",
+            "'In severe cases, or when in doubt, the player should have the injury evaluated by a physician'",
+            "워밍업·쿨다운 약 15분 'followed by mini-tennis', 짧은 크로스 백핸드 제한, 몸 앞 타점, 어깨·몸통 힘, 균형 팔, 코치와 상의 후 한 손 백핸드",
+            "'grip the racket lightly, as if you were shaking hands' + 새끼손가락 검사, 그립이 너무 굵거나 얇으면 꽉 쥐게 됨",
+            "2019년 11월"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "머리말 'Non-urgent advice: See a GP if:' 7개 항목(고열 항목은 'wrist pain and also feel unwell with a high temperature' 하나의 조건, 'painful, warm, swollen and stiff' 함께)",
+            "머리말 'Urgent advice: Contact NHS 111 if:'(부상 전제 없음) 7개 글머리, 두 번째 글머리는 'faint, dizzy or sick from the pain, or ... unwell, hot, cold or shivery'로 본문이 둘로 나눈 것과 일치",
+            "'These might be signs of a broken wrist or an infection.'",
+            "'do not ... grip anything too tightly', 'Do not try to diagnose the cause of the pain yourself.'",
+            "Page last reviewed 5 November 2025, next review 5 November 2028"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/wrist-pain/symptoms-causes/syc-20366213",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "'if pain and swelling last longer than a few days or become worse, see your healthcare professional'",
+            "반복 동작 예: 'hitting a tennis ball', 쉬지 않고 오래 할 때 위험",
+            "페이지 날짜 2024-11-19"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/hand-wrist/de-quervains-tendinosis",
+          "checkedAt": "2026-12-24T00:00:00+09:00",
+          "claims": [
+            "엄지 쪽 손목 힘줄 문제(이번 라운드 문구 변경 없음 — 이번에 다시 열지 않고 1차 리뷰 확인분을 그대로 씀)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:38:04+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json",
+        "contentHash": "aebdf141b7118c77fb00741dfa8119d857133dc0d2246cfcc52cafc5dfe28b43"
       },
       "checks": [],
       "deployment": {
@@ -48241,7 +48442,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -49607,12 +49808,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part5-scheduled.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 59 wrist author (executor)",
+      "readerQuestion": "내 라켓 그립 사이즈가 맞는지 어떻게 확인하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "206c253b0c5a1c31fb97c00d5cc60cbd70022b1833181a4e2eb96d5b9ed32409",
@@ -49622,18 +49823,62 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f6df0e6b1685ebc1320a32eb3f33bd8b7b844683b31c30dc74f00d66f5b88b1c",
-        "scores": {},
-        "score": null,
+        "contentHash": "729e594abcd34038709b75f3f13355aa8d4e2330d1182c93683815fb854f942e",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "checkedAt": "2026-12-25T04:24:46+09:00",
+          "claims": [
+            "자 측정·검지 검사",
+            "0~6번 사이즈 표(인치, 대표 사용자)",
+            "느낌으로 고를 것",
+            "L 숫자가 클수록 굵음",
+            "너무 작음/너무 큼 증상",
+            "두 사이즈 사이면 작은 쪽, 나중에 오버그립",
+            "맞지 않는 그립이 테니스 엘보 같은 문제에 영향, 손목·팔 부담"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-W1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2294/injury-wrist-tendinopathy.pdf",
+          "checkedAt": "2026-12-25T04:24:46+09:00",
+          "claims": [
+            "새끼손가락 검사, 코치와 상의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-W1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "checkedAt": "2026-12-25T04:24:46+09:00",
+          "claims": [
+            "스스로 진단하지 말 것, 꽉 쥐지 말 것",
+            "GP 7개 항목(고열 항목 and/or 오류)",
+            "111 7개 항목(전제 없이 올바르게 소개)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-W1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:24:46+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-W1-editorial-review.json",
+        "contentHash": "729e594abcd34038709b75f3f13355aa8d4e2330d1182c93683815fb854f942e"
       },
       "checks": [],
       "deployment": {
@@ -49647,7 +49892,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -59545,12 +59790,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 59 elbow-load author (executor)",
+      "readerQuestion": "파트너에게 팔꿈치 부담과 관련된 자세를 봐 달라고 할 때 무엇을 보게 하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "922275a2eee8bb599602fa32afe760b99ee3f0a20430dee27ab1365db7d36fb6",
@@ -59560,18 +59805,104 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3b5abd3fa93ddba7e5afdb2ffa63246197b5dfea293a1b425147f8d45d2f0173",
-        "scores": {},
-        "score": null,
+        "contentHash": "e1408159267d100f50fbde54e174a7da75d174eee9f5f8ed765b38b22075c85c",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "2022-04-27 기사",
+            "Stage 2: 미니 테니스→베이스라인(포핸드·양손 백핸드만)→베이스라인(플랫·양손, 슬라이스 점진, 톱스핀 금지)→발리→모든 백핸드 베이스라인→스매시·서브→연습 경기→경기, 타이밍·기술 주의",
+            "훈련 프로그램 점진 증가·준비운동·스트레칭",
+            "몸 앞에서 곧고 단단한 손목, 몸 앞에서 쳐야 어깨·몸통 사용 쉬움, 힘은 어깨·몸통, 전완은 조절",
+            "빗맞음으로 갑자기 더 큰 파열 가능",
+            "백핸드가 보통 통증 유발, 양손 백핸드 장단점은 코치와",
+            "새 압력구, 오래된·젖은·무압구 피하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "Bauer·Tillman 2017",
+            "If elbow pain is experienced, the activity should be suspended",
+            "새 활동은 천천히 시작, 강도 천천히 증가",
+            "중립 손목, 양손 백핸드가 팔꿈치 부담을 크게 줄임",
+            "망치·드라이버 같은 도구 과사용이 가장 흔한 원인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "라켓 스포츠에서 부적절한 스트로크 기술·장비가 위험 요인일 수 있음",
+            "증상은 서서히, 가벼운 통증이 몇 주·몇 달에 걸쳐 심해짐",
+            "라켓 쥐기·렌치 돌리기·악수 같은 전완 활동으로 악화",
+            "검토 날짜 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "컴퓨터 작업(타자·마우스)·손 작업(바느질·드라이버)·테니스와 관련",
+            "악화 활동 피하거나 줄이기, 파라세타몰·소염 젤, 간단한 운동",
+            "쉬고 자가 관리 최소 2주 뒤에도 아프면 GP(비긴급), 응급 신호 목록 없음",
+            "최종 검토 2024-05-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "2025년 4월 발행, 2028년 4월 검토",
+            "활동을 서서히 늘려 힘줄·근육 강화",
+            "운동 시 통증 증가는 감당 가능한 수준이어야 함",
+            "팔·손가락 따끔거림은 없어야 하며 목(경추증)·손목(수근관) 신경 압박 가능",
+            "통증을 악화시키는 활동 때만 지지대 착용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "응급(바로 도움/응급실): 비정상 각도·심한 변형(특히 출혈·다른 부상 동반), 보이는 뼈",
+            "가능한 한 빨리: 갑작스러운 부상(특히 snap/cracking 소리), 관절 주변 심한 통증·붓기·멍, 팔꿈치 움직임·평소 팔 사용·손바닥 뒤집기 어려움",
+            "예약: 집에서 관리해도 낫지 않음, 팔을 안 쓸 때도 통증, 점점 심해지는 붉어짐·붓기·통증",
+            "페이지 날짜 2023-04-29"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:21:14+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json",
+        "contentHash": "e1408159267d100f50fbde54e174a7da75d174eee9f5f8ed765b38b22075c85c"
       },
       "checks": [],
       "deployment": {
@@ -59585,7 +59916,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -59595,12 +59926,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 59 elbow-load author (executor); Risky batch 59 fix author (executor)",
+      "readerQuestion": "팔꿈치가 신경 쓰일 때 20분 연습에 어떤 샷 블록을 넣고 빼야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "b9cf90c7d0bb020de6a1c503f91c63ad9a533b6226ff4f27becbd83b64f63ee3",
@@ -59610,18 +59941,98 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "99290a503abba52c2e008fe4beed3598bc6135e36cd2a3c9b57ff78484da3c1f",
-        "scores": {},
-        "score": null,
+        "contentHash": "b84f15acf2a12a8edd4e3ebab70e0daa0d73983faa8cb0fc231d4d9717e02072",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "'Get medical help right away or go to the emergency room if you have:' 2개 항목(비정상 각도·심한 변형[특히 출혈·다른 부상 동반], 보이는 뼈)",
+            "'See your health care provider as soon as possible if you have:' 3개 항목(갑작스러운 부상[특히 snap/cracking], 'Severe pain, swelling and bruising around the joint', 움직임·팔 사용·손바닥 뒤집기 어려움) — 머리말에 조건 없음",
+            "'Make an appointment ...' 3개 항목",
+            "페이지 날짜 2023-04-29(저장 사본 2026-12-09)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "2022-04-27",
+            "Stage 2 여덟 단계 원문(② 'hitting only forehands and (double-handed) backhands', 느린 클레이 권장 / ③ flat·double-handed만, slice 점진, 'no topspin!' / ④ Volleys / ⑤ 'all types of backhands' / ⑥ Smash and service / ⑦ Practice match / ⑧ Match play)",
+            "'During Stage 2, it is important to pay close attention to timing and technique.'",
+            "'During tennis, hitting backhands usually provokes the pain.'",
+            "훈련 점진적 증가·준비운동·스트레칭, 새 압력구(오래된·젖은·무압구 피하기), 몸 앞·곧고 단단한 손목, 어깨·몸통 힘, 전완은 조절용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "Bauer·Tillman 2017",
+            "'If elbow pain is experienced, the activity should be suspended.'",
+            "'New activities should be started slowly and the intensity should be increased slowly.'",
+            "중립 손목, 양손 백핸드"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "'avoid or reduce activities that make your symptoms worse'",
+            "타자·마우스, 바느질·드라이버, 테니스·악기",
+            "'Non-urgent advice: See a GP if:' 'you still have elbow pain after resting your elbow and trying self-care treatments for at least 2 weeks'",
+            "검토 2024-05-31(다음 2027-05-31), 111 상자 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "'often worsened with forearm activity, such as holding a racquet, turning a wrench, or shaking hands'",
+            "'improper stroke technique and improper equipment may be risk factors'",
+            "'develop gradually', 검토 날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "'You should not have any tingling in the arm or fingers - this would suggest some other condition' — 목(경추증)·손목(수근관) 신경 압박",
+            "'gradually increase activity'",
+            "2025년 4월 발행(검토 2028년 4월)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:38:04+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json",
+        "contentHash": "b84f15acf2a12a8edd4e3ebab70e0daa0d73983faa8cb0fc231d4d9717e02072"
       },
       "checks": [],
       "deployment": {
@@ -59635,7 +60046,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -59645,12 +60056,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 59 elbow-load author (executor)",
+      "readerQuestion": "중요한 포인트에서 팔꿈치가 아플 때 계속 칠지 어떻게 판단하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "210b0f7e34a05d0ade248213c30a9da3a21429d2ee0b0e8e1b62023b7ca59695",
@@ -59660,18 +60071,103 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "38fdcb897c368c0f30e49ed14f7d977c40ce05809140a58e66eda116a92f290b",
-        "scores": {},
-        "score": null,
+        "contentHash": "fe780ce733c6a36ec74286ea8bbf5546d969fdef1b7d29b84181246c3e750914",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "규칙 29a: 포인트 사이 최대 25초(포인트 종료~다음 첫 서브), 게임 끝 체인지오버 최대 90초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없이 코트 교대, 세트 끝 최대 120초, 90초·120초 연장은 주최 측이 ITF에 신청",
+            "29c: 컨디션 회복용 추가 시간 없음, 치료 가능한 의학적 상태에 3분 메디컬 타임아웃 1회, 화장실·복장 교체는 사전 공지 시",
+            "29d: 사전 공지 시 최대 10분 휴식"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "Bauer·Tillman 2017",
+            "If elbow pain is experienced, the activity should be suspended",
+            "새 활동은 천천히 시작, 강도 천천히 증가",
+            "중립 손목, 양손 백핸드가 팔꿈치 부담을 크게 줄임",
+            "망치·드라이버 같은 도구 과사용이 가장 흔한 원인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "컴퓨터 작업(타자·마우스)·손 작업(바느질·드라이버)·테니스와 관련",
+            "악화 활동 피하거나 줄이기, 파라세타몰·소염 젤, 간단한 운동",
+            "쉬고 자가 관리 최소 2주 뒤에도 아프면 GP(비긴급), 응급 신호 목록 없음",
+            "최종 검토 2024-05-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "2022-04-27 기사",
+            "Stage 2: 미니 테니스→베이스라인(포핸드·양손 백핸드만)→베이스라인(플랫·양손, 슬라이스 점진, 톱스핀 금지)→발리→모든 백핸드 베이스라인→스매시·서브→연습 경기→경기, 타이밍·기술 주의",
+            "훈련 프로그램 점진 증가·준비운동·스트레칭",
+            "몸 앞에서 곧고 단단한 손목, 몸 앞에서 쳐야 어깨·몸통 사용 쉬움, 힘은 어깨·몸통, 전완은 조절",
+            "빗맞음으로 갑자기 더 큰 파열 가능",
+            "백핸드가 보통 통증 유발, 양손 백핸드 장단점은 코치와",
+            "새 압력구, 오래된·젖은·무압구 피하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "2025년 4월 발행, 2028년 4월 검토",
+            "활동을 서서히 늘려 힘줄·근육 강화",
+            "운동 시 통증 증가는 감당 가능한 수준이어야 함",
+            "팔·손가락 따끔거림은 없어야 하며 목(경추증)·손목(수근관) 신경 압박 가능",
+            "통증을 악화시키는 활동 때만 지지대 착용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "응급(바로 도움/응급실): 비정상 각도·심한 변형(특히 출혈·다른 부상 동반), 보이는 뼈",
+            "가능한 한 빨리: 갑작스러운 부상(특히 snap/cracking 소리), 관절 주변 심한 통증·붓기·멍, 팔꿈치 움직임·평소 팔 사용·손바닥 뒤집기 어려움",
+            "예약: 집에서 관리해도 낫지 않음, 팔을 안 쓸 때도 통증, 점점 심해지는 붉어짐·붓기·통증",
+            "페이지 날짜 2023-04-29"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:21:14+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json",
+        "contentHash": "fe780ce733c6a36ec74286ea8bbf5546d969fdef1b7d29b84181246c3e750914"
       },
       "checks": [],
       "deployment": {
@@ -59685,7 +60181,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -59695,12 +60191,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 59 elbow-load author (executor)",
+      "readerQuestion": "팔꿈치 상태를 몇 주 동안 어떤 칸으로 기록해야 변화를 알 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d95f8411862ad3fcc0a26231596d66eae2acd2ecc908e894055e3076473b1f41",
@@ -59710,18 +60206,89 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7de42550bb55c5b78e2d5159f3edac1902830202e6da7a3e319d7e16d7528ffb",
-        "scores": {},
-        "score": null,
+        "contentHash": "98264b5f91fa15ade64eda46ad77a3d3106c566f1b9f26d8dca879b15647acd0",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "라켓 스포츠에서 부적절한 스트로크 기술·장비가 위험 요인일 수 있음",
+            "증상은 서서히, 가벼운 통증이 몇 주·몇 달에 걸쳐 심해짐",
+            "라켓 쥐기·렌치 돌리기·악수 같은 전완 활동으로 악화",
+            "검토 날짜 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "컴퓨터 작업(타자·마우스)·손 작업(바느질·드라이버)·테니스와 관련",
+            "악화 활동 피하거나 줄이기, 파라세타몰·소염 젤, 간단한 운동",
+            "쉬고 자가 관리 최소 2주 뒤에도 아프면 GP(비긴급), 응급 신호 목록 없음",
+            "최종 검토 2024-05-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "Bauer·Tillman 2017",
+            "If elbow pain is experienced, the activity should be suspended",
+            "새 활동은 천천히 시작, 강도 천천히 증가",
+            "중립 손목, 양손 백핸드가 팔꿈치 부담을 크게 줄임",
+            "망치·드라이버 같은 도구 과사용이 가장 흔한 원인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "2025년 4월 발행, 2028년 4월 검토",
+            "활동을 서서히 늘려 힘줄·근육 강화",
+            "운동 시 통증 증가는 감당 가능한 수준이어야 함",
+            "팔·손가락 따끔거림은 없어야 하며 목(경추증)·손목(수근관) 신경 압박 가능",
+            "통증을 악화시키는 활동 때만 지지대 착용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "응급(바로 도움/응급실): 비정상 각도·심한 변형(특히 출혈·다른 부상 동반), 보이는 뼈",
+            "가능한 한 빨리: 갑작스러운 부상(특히 snap/cracking 소리), 관절 주변 심한 통증·붓기·멍, 팔꿈치 움직임·평소 팔 사용·손바닥 뒤집기 어려움",
+            "예약: 집에서 관리해도 낫지 않음, 팔을 안 쓸 때도 통증, 점점 심해지는 붉어짐·붓기·통증",
+            "페이지 날짜 2023-04-29"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:21:14+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-E1-editorial-review.json",
+        "contentHash": "98264b5f91fa15ade64eda46ad77a3d3106c566f1b9f26d8dca879b15647acd0"
       },
       "checks": [],
       "deployment": {
@@ -59735,7 +60302,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -83548,12 +84115,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part14-title100.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 59 wrist author (executor); Risky batch 59 fix author (executor)",
+      "readerQuestion": "오버그립이 젖어 손에 힘이 들어가는 날 무엇을 점검하고 바꿔야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d0fdaf175fde4c2a075b20f7156fd3b3ea159f8fbedc54e2438f52fc77438724",
@@ -83563,18 +84130,84 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "22ee2c48edd34b882dcc7962de0d4a87a5de3d083af584a891bf65e0fc47218f",
-        "scores": {},
-        "score": null,
+        "contentHash": "956df2de71902ff71865efe1da60f5d2629604e9009b1f818e513f8b8f572fe3",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "자 측정법, 검지 검사('too much space ... too big; no space ... too small')",
+            "'If your measurement falls between two sizes, choose the smaller grip.'",
+            "'a poorly fitting grip can contribute to conditions like tennis elbow'",
+            "'hold the racket securely without excessive squeezing'",
+            "오버그립: 'improve comfort, absorb moisture' + 'slightly increase the handle size'",
+            "'Overgrips become less effective after prolonged moisture absorption.', 흡수형·태키 오버그립",
+            "'A grip may be too small if your fingertips press into your palm or the racket moves in your hand.'",
+            "교체 신호 4가지(Loss of tackiness: slippery / Visible wear and tear / Excessive sweat absorption / Reduced comfort), 교체 주기 수치 없음, 날짜 표기 없음(푸터 © 2026)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2294/injury-wrist-tendinopathy.pdf",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "신전 힘줄(척측)·양손 백핸드 비주력 손목",
+            "'The flexor tendon is also located lower down on the ulnar side of the wrist.' 바로 뒤 'This injury leads to complaints during serving and when hitting forehands and forehand volleys.'(굴곡 힘줄 설명)",
+            "'Tendon injuries are slow to heal and may take six weeks or more.'",
+            "'Stabilise the wrist with a wristband or tape'",
+            "'if you do not stop playing completely while the injury heals, hit mainly shots that do not hurt'",
+            "'In severe cases, or when in doubt, the player should have the injury evaluated by a physician'",
+            "워밍업·쿨다운 약 15분 'followed by mini-tennis', 짧은 크로스 백핸드 제한, 몸 앞 타점, 어깨·몸통 힘, 균형 팔, 코치와 상의 후 한 손 백핸드",
+            "'grip the racket lightly, as if you were shaking hands' + 새끼손가락 검사, 그립이 너무 굵거나 얇으면 꽉 쥐게 됨",
+            "2019년 11월"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "머리말 'Non-urgent advice: See a GP if:' 7개 항목(고열 항목은 'wrist pain and also feel unwell with a high temperature' 하나의 조건, 'painful, warm, swollen and stiff' 함께)",
+            "머리말 'Urgent advice: Contact NHS 111 if:'(부상 전제 없음) 7개 글머리, 두 번째 글머리는 'faint, dizzy or sick from the pain, or ... unwell, hot, cold or shivery'로 본문이 둘로 나눈 것과 일치",
+            "'These might be signs of a broken wrist or an infection.'",
+            "'do not ... grip anything too tightly', 'Do not try to diagnose the cause of the pain yourself.'",
+            "Page last reviewed 5 November 2025, next review 5 November 2028"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/wrist-pain/symptoms-causes/syc-20366213",
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "'if pain and swelling last longer than a few days or become worse, see your healthcare professional'",
+            "반복 동작 예: 'hitting a tennis ball', 쉬지 않고 오래 할 때 위험",
+            "페이지 날짜 2024-11-19"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:38:04+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-FIX-editorial-review.json",
+        "contentHash": "956df2de71902ff71865efe1da60f5d2629604e9009b1f818e513f8b8f572fe3"
       },
       "checks": [],
       "deployment": {
@@ -83588,7 +84221,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -84099,12 +84732,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part14-title100.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 59 wrist author (executor)",
+      "readerQuestion": "손목 부담을 줄이려면 준비 자세에서 무엇을 점검하고, 접질렸을 땐 어떻게 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f57e372b74f97ee93c1e1ca844c89987aeb50ce6953e57252153ec4307d479c8",
@@ -84114,18 +84747,71 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "83085237e1b53088a611d7f35dd511ad5cfb85163d9fb347cca7cd73bd46ac14",
-        "scores": {},
-        "score": null,
+        "contentHash": "30e48965abe48aaadcfa825096052d53a4ceb921dd22c96634a732f36b2ae728",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2294/injury-wrist-tendinopathy.pdf",
+          "checkedAt": "2026-12-25T04:24:46+09:00",
+          "claims": [
+            "몸 앞 타점, 어깨·몸통으로 힘, 비타구 팔 균형",
+            "약 15분 워밍업·쿨다운, 이어서 미니 테니스",
+            "점진적 부하, 발리는 다른 샷과 번갈아"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-W1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T04:24:46+09:00",
+          "claims": [
+            "PRICE 처음 2~3일, 각 단계 문구",
+            "처음 며칠 열·술·마사지 피하기",
+            "GP: 나빠지거나 나아지지 않을 때",
+            "111 6개 항목, 긴급 진료센터",
+            "999/A&E 4개 항목, 운전 금지, 약 지참",
+            "2024-04-23 검토, 다음 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-W1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/en/diseases--conditions/wrist-sprains",
+          "checkedAt": "2026-12-25T04:24:46+09:00",
+          "claims": [
+            "통증과 부기가 48시간 넘게 가면 진료",
+            "부기가 적어도 인대 손상, 숨은 주상골 골절"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-W1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/wrist-pain/symptoms-causes/syc-20366213",
+          "checkedAt": "2026-12-25T04:24:46+09:00",
+          "claims": [
+            "통증과 부기가 며칠 넘게 가거나 심해지면 진료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-W1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T04:24:46+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch59-W1-editorial-review.json",
+        "contentHash": "30e48965abe48aaadcfa825096052d53a4ceb921dd22c96634a732f36b2ae728"
       },
       "checks": [],
       "deployment": {
@@ -84139,7 +84825,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

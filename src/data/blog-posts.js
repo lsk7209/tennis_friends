@@ -413,13 +413,13 @@ const scheduledPostSeeds = [
   },
   {
     id: "grip-size-check-guide",
-    title: "그립 사이즈 확인법 — 손목과 팔꿈치 부담 줄이기",
-    excerpt:
-      "그립이 작으면 과하게 쥐고, 크면 라켓 헤드가 늦습니다. 손 크기와 스윙 감각을 함께 확인하세요.",
+    title: "그립 사이즈 확인법: 자 측정·손가락 검사와 사이즈 표",
+    excerpt: "LTA의 자 측정·검지 검사, ITF의 새끼손가락 검사로 그립 사이즈를 확인하는 법과 0~5번 둘레 표를 정리했습니다. 애매하면 작은 쪽을 고르고 오버그립으로 굵기를 더하세요. 손목이 이미 아프다면 사이즈보다 진료가 먼저입니다.",
     category: "장비 가이드",
-    tags: ["그립 사이즈", "라켓 선택", "손목", "팔꿈치"],
+    tags: ["그립 사이즈", "라켓 선택", "오버그립", "장비 가이드", "손목"],
     date: "2026-05-10",
     scheduledAt: "2026-05-10T21:00:00+09:00",
+    updatedAt: "2026-12-25T05:00:00+09:00",
   },
   {
     id: "slice-backhand-control-guide",
@@ -513,13 +513,13 @@ const scheduledPostSeeds = [
   },
   {
     id: "backhand-wrist-pain-posture-beginner-intermediate",
-    title: "백핸드 손목 통증 줄이는 자세, 초보와 중급자의 차이",
-    excerpt:
-      "백핸드 손목 통증은 손목만의 문제가 아니라 준비, 그립 압력, 타점, 회전, 연습량이 함께 만든 부담일 수 있습니다.",
+    title: "백핸드 손목 부담 점검, 초보와 중급자가 다르게 볼 자세",
+    excerpt: "ITF는 양손 백핸드 선수의 비주력 손목에 힘줄 부상이 흔하다고 설명합니다. 타점, 힘을 만드는 곳, 짧은 크로스 백핸드를 단계별로 점검하고, 백핸드를 칠 때 아프면 멈춘 뒤 진료 기준을 확인하세요.",
     category: "건강 & 피트니스",
-    tags: ["백핸드", "손목 통증", "자세 교정", "부상 예방"],
+    tags: ["백핸드", "손목 통증", "양손 백핸드", "자세 점검", "진료 기준"],
     date: "2026-05-13",
     scheduledAt: "2026-05-13T15:10:00+09:00",
+    updatedAt: "2026-12-25T05:00:00+09:00",
   },
   {
     id: "serve-placement-over-speed-match-strategy",
@@ -2194,11 +2194,11 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-elbow-load-management-practice-routine",
-    title: "팔꿈치 부담을 줄이는 20분 연습 세션 구성법",
-    excerpt:
-      "한 번의 연습 시간을 준비, 저강도 랠리, 포인트 연습, 마무리 단계로 나눠 팔꿈치 부담을 분산하는 방법을 정리했습니다.",
+    title: "팔꿈치가 신경 쓰일 때 20분 연습 메뉴 고르기: 블록을 넣고 빼는 기준",
+    excerpt: "20분 연습에 미니 테니스, 랠리, 발리, 서브, 연습 게임 중 무엇을 넣고 뺄지 ITF 복귀 단계 순서를 빌려 고르는 메뉴표와, 아프면 그날 세션을 끝내는 규칙, 진료 기준을 ITF·ACSM·NHS·Mayo Clinic 자료로 정리했습니다.",
     category: "건강 & 피트니스",
-    tags: ["팔꿈치", "테니스 엘보", "부상 예방", "회복", "부상", "20분"],
+    tags: ["테니스 엘보", "연습 메뉴", "20분 연습", "부담 관리", "팔꿈치 통증"],
+    updatedAt: "2026-12-25T05:00:00+09:00",
   },
   {
     id: "tennis-elbow-load-management-match-application",
@@ -2219,19 +2219,19 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-elbow-load-management-record-metrics",
-    title: "팔꿈치 상태를 몇 주간 기록해 변화를 확인하는 법",
-    excerpt:
-      "통증 정도, 회복 시간, 연습량을 몇 주에 걸쳐 기록하면 감이 아니라 추세로 팔꿈치 상태를 확인할 수 있습니다.",
+    title: "팔꿈치 상태 몇 주간 기록하기: 적을 칸 여덟 가지와 진료로 넘어가는 줄",
+    excerpt: "코트 시간, 코트 밖 손 사용, 아팠던 동작, 쉴 때 통증, 추세, 쉬고 관리한 기간, 바꾼 것, 따끔거림을 몇 주 동안 같은 칸으로 적는 법과 각 칸이 이어지는 진료 기준을 AAOS·NHS·Mayo Clinic 자료로 정리했습니다.",
     category: "건강 & 피트니스",
-    tags: ["팔꿈치", "테니스 엘보", "부상 예방", "회복", "부상", "기록으로"],
+    tags: ["테니스 엘보", "팔꿈치 기록", "부담 관리", "진료 기준", "팔꿈치 통증"],
+    updatedAt: "2026-12-25T05:00:00+09:00",
   },
   {
     id: "tennis-elbow-load-management-partner-drill",
-    title: "파트너와 함께 팔꿈치 부담을 점검하는 연습법",
-    excerpt:
-      "혼자서는 보기 어려운 스윙 습관을 파트너에게 관찰받아 팔꿈치 부담을 점검하는 연습 방법을 정리했습니다.",
+    title: "파트너가 봐 주는 팔꿈치 자세 드릴: 관찰표 여섯 칸과 멈춤 신호",
+    excerpt: "맞는 위치, 맞는 순간 손목, 힘을 내는 곳, 빗맞음, 백핸드, 타이밍을 파트너가 봐 주는 관찰표를 ITF·ACSM 자료로 만들고, 아프다고 하면 드릴을 끝내는 규칙과 진료 기준을 정리했습니다.",
     category: "건강 & 피트니스",
-    tags: ["팔꿈치", "테니스 엘보", "부상 예방", "회복", "부상", "파트너와"],
+    tags: ["테니스 엘보", "파트너 드릴", "타구 자세", "손목", "팔꿈치 통증"],
+    updatedAt: "2026-12-25T05:00:00+09:00",
   },
   {
     id: "tennis-elbow-load-management-equipment-setup",
@@ -2243,11 +2243,11 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-elbow-load-management-pressure-situation",
-    title: "중요한 포인트에서 팔꿈치를 지키는 판단 기준",
-    excerpt:
-      "점수가 걸린 압박 상황에서 무리한 스윙 대신 안전한 선택을 할 수 있는 판단 기준을 정리했습니다.",
+    title: "중요한 포인트에서 팔꿈치가 아프면: 경기 전에 정해 둘 멈춤 기준과 규칙 29의 시간",
+    excerpt: "듀스나 타이브레이크처럼 점수가 걸린 순간에도 팔꿈치가 아프면 멈추는 기준을 ACSM·NHS 자료로 정하고, ITF 규칙 29의 포인트 사이·체인지오버 시간과 예외, 진료 기준을 정리했습니다.",
     category: "건강 & 피트니스",
-    tags: ["팔꿈치", "테니스 엘보", "부상 예방", "회복", "부상", "긴장되는"],
+    tags: ["테니스 엘보", "압박 상황", "경기 규칙", "기권 기준", "팔꿈치 통증"],
+    updatedAt: "2026-12-25T05:00:00+09:00",
   },
   {
     id: "tennis-elbow-load-management-monthly-review",

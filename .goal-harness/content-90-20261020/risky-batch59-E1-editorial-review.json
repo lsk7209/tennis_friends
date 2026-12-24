@@ -1,0 +1,350 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T04:21:14+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/tennis-elbow-load-management-partner-drill, /blog/tennis-elbow-load-management-practice-routine, /blog/tennis-elbow-load-management-pressure-situation, /blog/tennis-elbow-load-management-record-metrics (본문: src/data/blog-content/part26-quality-rewrites.ts 새 항목, index.ts에서 part10 뒤에 펼쳐져 우선; 메타: src/data/blog-posts.js id 항목)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: NHS tennis elbow(검토 2024-05-31), AAOS OrthoInfo tennis elbow(검토 날짜 없음), Mayo Clinic elbow pain 진료 기준(2023-04-29, 저장 사본 2026-12-09), ITF injury clinic tennis elbow(2022-04-27, Stage 2 전체 8단계 확인), ACSM tennis elbow PDF(Bauer·Tillman 2017), RJAH 환자 안내문 PDF(2025년 4월), ITF 2026 Rules of Tennis PDF 규칙 29. 열지 못한 자료 없음. 내부 링크 존재·발행 시각은 node로 allBlogPosts를 불러 scheduledAt 비교.",
+  "items": [
+    {
+      "route": "/blog/tennis-elbow-load-management-record-metrics",
+      "contentHash": "98264b5f91fa15ade64eda46ad77a3d3106c566f1b9f26d8dca879b15647acd0",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "기록 칸 여덟 개마다 어떤 진료 기준(Mayo 예약 기준, NHS 2주)과 이어지는지 표로 연결해 '기록이 진료를 미루는 이유가 아니다'를 구체화했습니다.",
+        "NHS 2주의 기산점을 '아픈 활동을 줄이고 자가 관리를 시작한 날'로 밝혀, 원문 'after resting your elbow and trying self-care for at least 2 weeks'와 맞게 썼습니다.",
+        "AAOS의 '서서히 시작, 몇 주·몇 달에 걸쳐 악화', ACSM의 '도구 과사용이 가장 흔한 원인'을 원문대로 인용했습니다.",
+        "응급·가능한 한 빨리·예약 항목이 Mayo Clinic 문구와 and/or까지 일치하며, FAQ와 faq 필드가 일치하고 내부 링크 2개 모두 이 글(2026-06-23 10:00)보다 먼저 발행되었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 > RJAH 항목",
+          "reason": "참고 자료 설명에 '운동 중 통증은 감당할 수 있는 수준'을 적었지만 본문 어디에도 쓰이지 않고, 시리즈의 '아프면 멈춤' 규칙과 충돌해 보일 수 있는 재활 운동 기준이 맥락 없이 남아 있습니다.",
+          "fix": "쓰지 않은 주장이면 참고 자료 설명에서 지우거나, 남긴다면 '처방된 재활 운동에 대한 기준이며 테니스 경기·연습에는 적용하지 않음'을 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "몇 주간 쓰는 기록 칸 표 / 칸을 정하는 원칙",
+          "reason": "시리즈의 다른 글과 달리, 코트에서 팔꿈치가 아프면 그날 연습·경기를 멈춘다는 기준(ACSM: 통증 시 활동 중단)이 없습니다. '늘린 주에 아픈 날이 늘었다면 다음 주에는 늘리지 않음'만 있어 아픈 상태로 계속 치며 기록만 쌓는 것으로 읽힐 수 있습니다.",
+          "fix": "표 앞이나 '아팠던 동작' 행에 '코트에서 팔꿈치가 아프면 그날은 거기서 멈추고, 그 사실을 기록한다(ACSM: 통증 시 활동 중단)'를 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos",
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "라켓 스포츠에서 부적절한 스트로크 기술·장비가 위험 요인일 수 있음",
+            "증상은 서서히, 가벼운 통증이 몇 주·몇 달에 걸쳐 심해짐",
+            "라켓 쥐기·렌치 돌리기·악수 같은 전완 활동으로 악화",
+            "검토 날짜 표기 없음"
+          ]
+        },
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "컴퓨터 작업(타자·마우스)·손 작업(바느질·드라이버)·테니스와 관련",
+            "악화 활동 피하거나 줄이기, 파라세타몰·소염 젤, 간단한 운동",
+            "쉬고 자가 관리 최소 2주 뒤에도 아프면 GP(비긴급), 응급 신호 목록 없음",
+            "최종 검토 2024-05-31"
+          ]
+        },
+        {
+          "id": "acsm",
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "Bauer·Tillman 2017",
+            "If elbow pain is experienced, the activity should be suspended",
+            "새 활동은 천천히 시작, 강도 천천히 증가",
+            "중립 손목, 양손 백핸드가 팔꿈치 부담을 크게 줄임",
+            "망치·드라이버 같은 도구 과사용이 가장 흔한 원인"
+          ]
+        },
+        {
+          "id": "rjah",
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "2025년 4월 발행, 2028년 4월 검토",
+            "활동을 서서히 늘려 힘줄·근육 강화",
+            "운동 시 통증 증가는 감당 가능한 수준이어야 함",
+            "팔·손가락 따끔거림은 없어야 하며 목(경추증)·손목(수근관) 신경 압박 가능",
+            "통증을 악화시키는 활동 때만 지지대 착용"
+          ]
+        },
+        {
+          "id": "mayo",
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "응급(바로 도움/응급실): 비정상 각도·심한 변형(특히 출혈·다른 부상 동반), 보이는 뼈",
+            "가능한 한 빨리: 갑작스러운 부상(특히 snap/cracking 소리), 관절 주변 심한 통증·붓기·멍, 팔꿈치 움직임·평소 팔 사용·손바닥 뒤집기 어려움",
+            "예약: 집에서 관리해도 낫지 않음, 팔을 안 쓸 때도 통증, 점점 심해지는 붉어짐·붓기·통증",
+            "페이지 날짜 2023-04-29"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "'가능한 한 빨리 진료' 뒤 '이런 일은 기록할 일이 아니라 그날 진료받을 일입니다'는 Mayo의 'as soon as possible'보다 시점을 앞당기는 표현이라 진료를 늦추지 않으므로 감점하지 않았습니다.",
+        "'한 달 단위로 묶어 ... 따로 다룹니다'에 월간 점검 글 링크가 없으나 감점 사유로 보지 않았습니다."
+      ]
+    },
+    {
+      "route": "/blog/tennis-elbow-load-management-partner-drill",
+      "contentHash": "e1408159267d100f50fbde54e174a7da75d174eee9f5f8ed765b38b22075c85c",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "관찰표의 '자료의 설명' 열이 ITF 원문(몸 앞에서 쳐야 어깨·몸통 사용과 손목 안정이 쉬움, straight firm wrist, 힘은 어깨·몸통, 전완은 조절, 빗맞음으로 갑작스러운 파열, 백핸드가 통증 유발)과 ACSM(중립 손목, 양손 백핸드)에 정확히 대응합니다.",
+        "'보일 수 있는 모습'과 '할 일'을 편집부 예시로 분리하고, 파트너가 원인을 판단하거나 백핸드 교체를 정하지 않도록 코치 메모로 넘기게 했습니다.",
+        "치는 사람이 아프다고 하면 공을 늦추지 않고 그날 드릴을 끝낸다는 규칙이 요약·본문·FAQ에서 일관됩니다.",
+        "진료 기준이 Mayo Clinic 원문 순서(응급→가능한 한 빨리→예약)와 문구를 지키고, 파트너가 본 상황을 진료 때 전달하라는 실용적 지시를 더했습니다. FAQ와 faq 필드가 일치하고 내부 링크 2개 모두 먼저 발행되었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "드릴 진행 순서(편집부 예시)",
+          "reason": "파트너가 '맞는 순간 손목'과 '맞는 위치'를 보려면 어디에 서야 하는지(예: 네트 건너편이 아니라 치는 사람 옆·뒤 대각선) 안내가 없어, 공을 보내는 파트너가 동시에 관찰하기 어렵다는 실제 문제를 다루지 않습니다.",
+          "fix": "공급자와 관찰자를 나누거나(3인), 2인이라면 휴대폰 촬영 등 관찰 위치·방법을 편집부 예시로 한 줄 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "2022-04-27 기사",
+            "Stage 2: 미니 테니스→베이스라인(포핸드·양손 백핸드만)→베이스라인(플랫·양손, 슬라이스 점진, 톱스핀 금지)→발리→모든 백핸드 베이스라인→스매시·서브→연습 경기→경기, 타이밍·기술 주의",
+            "훈련 프로그램 점진 증가·준비운동·스트레칭",
+            "몸 앞에서 곧고 단단한 손목, 몸 앞에서 쳐야 어깨·몸통 사용 쉬움, 힘은 어깨·몸통, 전완은 조절",
+            "빗맞음으로 갑자기 더 큰 파열 가능",
+            "백핸드가 보통 통증 유발, 양손 백핸드 장단점은 코치와",
+            "새 압력구, 오래된·젖은·무압구 피하기"
+          ]
+        },
+        {
+          "id": "acsm",
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "Bauer·Tillman 2017",
+            "If elbow pain is experienced, the activity should be suspended",
+            "새 활동은 천천히 시작, 강도 천천히 증가",
+            "중립 손목, 양손 백핸드가 팔꿈치 부담을 크게 줄임",
+            "망치·드라이버 같은 도구 과사용이 가장 흔한 원인"
+          ]
+        },
+        {
+          "id": "aaos",
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "라켓 스포츠에서 부적절한 스트로크 기술·장비가 위험 요인일 수 있음",
+            "증상은 서서히, 가벼운 통증이 몇 주·몇 달에 걸쳐 심해짐",
+            "라켓 쥐기·렌치 돌리기·악수 같은 전완 활동으로 악화",
+            "검토 날짜 표기 없음"
+          ]
+        },
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "컴퓨터 작업(타자·마우스)·손 작업(바느질·드라이버)·테니스와 관련",
+            "악화 활동 피하거나 줄이기, 파라세타몰·소염 젤, 간단한 운동",
+            "쉬고 자가 관리 최소 2주 뒤에도 아프면 GP(비긴급), 응급 신호 목록 없음",
+            "최종 검토 2024-05-31"
+          ]
+        },
+        {
+          "id": "rjah",
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "2025년 4월 발행, 2028년 4월 검토",
+            "활동을 서서히 늘려 힘줄·근육 강화",
+            "운동 시 통증 증가는 감당 가능한 수준이어야 함",
+            "팔·손가락 따끔거림은 없어야 하며 목(경추증)·손목(수근관) 신경 압박 가능",
+            "통증을 악화시키는 활동 때만 지지대 착용"
+          ]
+        },
+        {
+          "id": "mayo",
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "응급(바로 도움/응급실): 비정상 각도·심한 변형(특히 출혈·다른 부상 동반), 보이는 뼈",
+            "가능한 한 빨리: 갑작스러운 부상(특히 snap/cracking 소리), 관절 주변 심한 통증·붓기·멍, 팔꿈치 움직임·평소 팔 사용·손바닥 뒤집기 어려움",
+            "예약: 집에서 관리해도 낫지 않음, 팔을 안 쓸 때도 통증, 점점 심해지는 붉어짐·붓기·통증",
+            "페이지 날짜 2023-04-29"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "ITF 원문에 'firm'이 있어 '곧고 단단한 손목'은 정확합니다."
+      ]
+    },
+    {
+      "route": "/blog/tennis-elbow-load-management-pressure-situation",
+      "contentHash": "fe780ce733c6a36ec74286ea8bbf5546d969fdef1b7d29b84181246c3e750914",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "규칙 29의 시간(25초의 시작·끝 시점, 게임 끝 90초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없음, 세트 끝 120초, 회복용 추가 시간 없음, 3분 메디컬 타임아웃 1회)을 2026 ITF 규칙 원문과 일치하게 옮겼습니다.",
+        "메디컬 타임아웃이 계속 쳐도 된다는 의학적 판단이 아니라는 점, 진통제·보호대가 계속할 근거가 아니라는 점을 NHS·RJAH 원문 범위 안에서 정확히 짚었습니다.",
+        "'이 포인트만'을 허용하지 않고 경기 중 팔꿈치가 아프면 그 자리에서 멈추고 그날 경기를 접는 규칙이 요약·표·FAQ에서 일관됩니다.",
+        "진료 기준이 Mayo Clinic 순서·문구와 일치하며, FAQ와 faq 필드가 일치하고 내부 링크 2개 모두 이 글(2026-06-24 01:00)보다 먼저 발행되었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "규칙 29 표 아래 문단",
+          "reason": "'대회 주최 측이 미리 알리면 ... 시간 연장 등을 달리 정할 수 있다'고 했지만, 규칙 29a에서 90초·120초 연장은 주최 측이 ITF에 신청해 승인받는 사항이고, 사전 공지로 정할 수 있는 것은 화장실·복장 교체(29c)와 최대 10분 휴식(29d)입니다.",
+          "fix": "'화장실·옷 갈아입기 시간과 최대 10분 휴식은 미리 공지하면 허용될 수 있고, 90초·120초 연장은 주최 측이 ITF에 신청할 수 있다'로 나눠 쓰세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "경기 전에 정해 둘 세 가지 > 1. 기권 기준",
+          "reason": "'확인한 자료에는 통증 정도에 따라 계속해도 된다는 기준이 없습니다'라고 했지만, 같은 글이 인용한 RJAH 안내문은 운동 시 통증 증가가 '감당 가능한 수준'이어야 한다는 기준을 둡니다(재활 운동 맥락). 문장이 자료 전체를 과하게 일반화했습니다.",
+          "fix": "'확인한 자료에는 경기 중 통증 정도에 따라 계속해도 된다는 기준이 없습니다(RJAH의 감당 가능한 통증 기준은 처방된 재활 운동에 대한 것)'처럼 범위를 밝히세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "규칙 29a: 포인트 사이 최대 25초(포인트 종료~다음 첫 서브), 게임 끝 체인지오버 최대 90초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없이 코트 교대, 세트 끝 최대 120초, 90초·120초 연장은 주최 측이 ITF에 신청",
+            "29c: 컨디션 회복용 추가 시간 없음, 치료 가능한 의학적 상태에 3분 메디컬 타임아웃 1회, 화장실·복장 교체는 사전 공지 시",
+            "29d: 사전 공지 시 최대 10분 휴식"
+          ]
+        },
+        {
+          "id": "acsm",
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "Bauer·Tillman 2017",
+            "If elbow pain is experienced, the activity should be suspended",
+            "새 활동은 천천히 시작, 강도 천천히 증가",
+            "중립 손목, 양손 백핸드가 팔꿈치 부담을 크게 줄임",
+            "망치·드라이버 같은 도구 과사용이 가장 흔한 원인"
+          ]
+        },
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "컴퓨터 작업(타자·마우스)·손 작업(바느질·드라이버)·테니스와 관련",
+            "악화 활동 피하거나 줄이기, 파라세타몰·소염 젤, 간단한 운동",
+            "쉬고 자가 관리 최소 2주 뒤에도 아프면 GP(비긴급), 응급 신호 목록 없음",
+            "최종 검토 2024-05-31"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "2022-04-27 기사",
+            "Stage 2: 미니 테니스→베이스라인(포핸드·양손 백핸드만)→베이스라인(플랫·양손, 슬라이스 점진, 톱스핀 금지)→발리→모든 백핸드 베이스라인→스매시·서브→연습 경기→경기, 타이밍·기술 주의",
+            "훈련 프로그램 점진 증가·준비운동·스트레칭",
+            "몸 앞에서 곧고 단단한 손목, 몸 앞에서 쳐야 어깨·몸통 사용 쉬움, 힘은 어깨·몸통, 전완은 조절",
+            "빗맞음으로 갑자기 더 큰 파열 가능",
+            "백핸드가 보통 통증 유발, 양손 백핸드 장단점은 코치와",
+            "새 압력구, 오래된·젖은·무압구 피하기"
+          ]
+        },
+        {
+          "id": "rjah",
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "2025년 4월 발행, 2028년 4월 검토",
+            "활동을 서서히 늘려 힘줄·근육 강화",
+            "운동 시 통증 증가는 감당 가능한 수준이어야 함",
+            "팔·손가락 따끔거림은 없어야 하며 목(경추증)·손목(수근관) 신경 압박 가능",
+            "통증을 악화시키는 활동 때만 지지대 착용"
+          ]
+        },
+        {
+          "id": "mayo",
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "official": true,
+          "checkedAt": "2026-12-25T04:21:14+09:00",
+          "claims": [
+            "응급(바로 도움/응급실): 비정상 각도·심한 변형(특히 출혈·다른 부상 동반), 보이는 뼈",
+            "가능한 한 빨리: 갑작스러운 부상(특히 snap/cracking 소리), 관절 주변 심한 통증·붓기·멍, 팔꿈치 움직임·평소 팔 사용·손바닥 뒤집기 어려움",
+            "예약: 집에서 관리해도 낫지 않음, 팔을 안 쓸 때도 통증, 점점 심해지는 붉어짐·붓기·통증",
+            "페이지 날짜 2023-04-29"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "facts가 하한(23)에 정확히 걸려 있어 위 두 문장을 고치는 것을 권합니다.",
+        "'연습 경기를 아프지 않게 치지 못했다면 점수가 걸린 경기에 나갈 단계가 아닙니다'는 ITF 복귀 단계를 일반 경기에 옮긴 편집부 판단이라 '편집부 예시' 표기를 권하지만 감점하지 않았습니다."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T04:21:14+09:00",
+  "postReviewEdits": []
+}
