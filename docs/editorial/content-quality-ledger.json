@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:46:20.600Z",
+  "updatedAt": "2026-12-24T13:08:41.465Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -35370,9 +35370,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 54 DOMS author (executor)",
+      "readerQuestion": "근육통이 있는 날 코트에 나가기 전에 무엇을 확인하고, 언제는 나가지 말고 진료를 받아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f61b6e7e9414d58d9b07939cb1943e96167e3356c2549ede61baba0205af8fb7",
@@ -35382,18 +35382,71 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "01484d571b2c1f25f3e2589693d97f5df894e7095ba370da90e15dbe33c1990a",
-        "scores": {},
-        "score": null,
+        "contentHash": "a98da4926efea2d82813e99780e65bde9282df88da26518be96a4419fa4f974d",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/symptoms/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "DOMS 정의, 운동 중엔 통증 없음('You won't feel pain during exercise'), 1~3일 뒤 시작, 'rarely lasts more than five days'",
+            "증상: tender to touch, weakness, stiffness/reduced range of motion",
+            "'try to avoid using those muscles for intense exercise while they're sore', 'If you're used to training daily, ease up on the intensity. You can try targeting different muscles'",
+            "'Rest is usually the best treatment', cold reduces pain and inflammation, heat increases blood flow and relieves stiffness, 스트레칭·짧은 걷기",
+            "편심성 동작 예시(내리막 걷기·달리기, 런지, 점프 착지), 새 활동·평소보다 강한 운동 뒤",
+            "예방: 가벼운 스트레칭·유산소, 천천히 시작, 'Going all out and stopping abruptly can increase your risk'",
+            "진료: doesn't get better with rest / lasts more than a week / sharp and constant / severe swelling around a muscle / pee unusually dark or has blood in it",
+            "'If it lasts for a week or more, you might have an injury like a muscle strain'",
+            "구획증후군·횡문근융해증: 'These are medical emergencies. Go to the emergency room'",
+            "Last updated 12/19/2025"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'people of all fitness levels, particularly after trying a new activity or pushing yourself a bit harder than usual'",
+            "'stop aching in 2 to 5 days'",
+            "'You can still exercise with DOMS although it's usually best to wait a few days until the pain eases'",
+            "'If pain persists for more than 5 days or gets worse, contact your GP'",
+            "부상은 'straight away', 때로 'several hours after'",
+            "Last updated 29 April 2024"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://cdc.gov/niosh/rhabdo/signs-symptoms",
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'one or more' of: 예상보다 심한 근육 경련·쑤심·통증 / 진한 소변(홍차·콜라색) / 힘이 없거나 피곤함(전에 끝내던 운동을 끝내지 못함)",
+            "'If you have any of these symptoms at any time, do not ignore them. Seek medical treatment right away.'",
+            "약물·스타틴 언급 없음",
+            "Reviewed January 18, 2024"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T22:05:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json",
+        "contentHash": "a98da4926efea2d82813e99780e65bde9282df88da26518be96a4419fa4f974d"
       },
       "checks": [],
       "deployment": {
@@ -35407,7 +35460,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -35421,9 +35474,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 54 DOMS author (executor)",
+      "readerQuestion": "근육통이 남은 날 코트에 나간다면 20분을 어떻게 나누고, 루틴 도중 언제 멈춰야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "06e73569142745ea60cfaf482e50c42a94abd9fbdf48c29656c9617f7692b930",
@@ -35433,18 +35486,83 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d03c98383e0ee1c9aa9df557d9c961b05fea64259c994202132b47eba48ec836",
-        "scores": {},
-        "score": null,
+        "contentHash": "c828ba7969c1a28ecd0bb64c8fb828b88b6fd47a1b474c1822343d955d2db101",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/symptoms/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "DOMS 정의, 운동 중엔 통증 없음('You won't feel pain during exercise'), 1~3일 뒤 시작, 'rarely lasts more than five days'",
+            "증상: tender to touch, weakness, stiffness/reduced range of motion",
+            "'try to avoid using those muscles for intense exercise while they're sore', 'If you're used to training daily, ease up on the intensity. You can try targeting different muscles'",
+            "'Rest is usually the best treatment', cold reduces pain and inflammation, heat increases blood flow and relieves stiffness, 스트레칭·짧은 걷기",
+            "편심성 동작 예시(내리막 걷기·달리기, 런지, 점프 착지), 새 활동·평소보다 강한 운동 뒤",
+            "예방: 가벼운 스트레칭·유산소, 천천히 시작, 'Going all out and stopping abruptly can increase your risk'",
+            "진료: doesn't get better with rest / lasts more than a week / sharp and constant / severe swelling around a muscle / pee unusually dark or has blood in it",
+            "'If it lasts for a week or more, you might have an injury like a muscle strain'",
+            "구획증후군·횡문근융해증: 'These are medical emergencies. Go to the emergency room'",
+            "Last updated 12/19/2025"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'people of all fitness levels, particularly after trying a new activity or pushing yourself a bit harder than usual'",
+            "'stop aching in 2 to 5 days'",
+            "'You can still exercise with DOMS although it's usually best to wait a few days until the pain eases'",
+            "'If pain persists for more than 5 days or gets worse, contact your GP'",
+            "부상은 'straight away', 때로 'several hours after'",
+            "Last updated 29 April 2024"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/muscle-pain/basics/when-to-see-doctor/sym-20050866",
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "응급('Get medical care right away or go to the emergency room if you have muscle pain with'): trouble breathing or dizziness / extreme muscle weakness with problems doing routine daily activities / a high fever and stiff neck / a severe injury that keeps you from moving, especially if bleeding or other injuries",
+            "예약: 진드기 물림, 발진, 운동 중 생기고 쉬면 사라지는 종아리 통증, 감염 신호(redness and swelling), 'Muscle pain after you start taking or increase the dose of a medicine especially statins', 'Muscle pain that doesn't improve with care at home'",
+            "'Muscle pain that occurs during an activity usually signals a \"pulled\" or strained muscle'",
+            "페이지 날짜 2023-04-27"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://cdc.gov/niosh/rhabdo/signs-symptoms",
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'one or more' of: 예상보다 심한 근육 경련·쑤심·통증 / 진한 소변(홍차·콜라색) / 힘이 없거나 피곤함(전에 끝내던 운동을 끝내지 못함)",
+            "'If you have any of these symptoms at any time, do not ignore them. Seek medical treatment right away.'",
+            "약물·스타틴 언급 없음",
+            "Reviewed January 18, 2024"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T22:05:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json",
+        "contentHash": "c828ba7969c1a28ecd0bb64c8fb828b88b6fd47a1b474c1822343d955d2db101"
       },
       "checks": [],
       "deployment": {
@@ -35458,7 +35576,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -35472,9 +35590,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 54 DOMS author (executor); Risky batch 54 fix author (executor)",
+      "readerQuestion": "테니스 입문자·복귀자와 꾸준히 치는 동호인은 근육통에 어떻게 다르게 대처해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "7dd4d5dc6c2cca1306243bed2fc5abfeea94df91fea1ab0904e3d175aced87bc",
@@ -35484,18 +35602,77 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "fddb76c5ce5b8b4c4a9c9208d2d2226adfd39f022b5e76f588428f6d1be408a2",
-        "scores": {},
-        "score": null,
+        "contentHash": "41ff3e08344687b7b571e9d202af65b18be74745c33acf4fd72386a9731dce89",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://cdc.gov/niosh/rhabdo/signs-symptoms",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "세 신호: 'Muscle cramps, aches, or pains that are more severe than expected' / 'Dark urine (tea- or cola-colored)' / 'Feeling weak or tired, unable to complete tasks or finish a workout you were able to do previously'",
+            "'you might have one or more of these symptoms' — 고친 문장 '가운데 하나만 있어도'와 일치",
+            "'Seek medical treatment right away.'",
+            "Reviewed January 18, 2024"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-DELTA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/diseases/21184-rhabdomyolysis",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "증상: muscle swelling, weak muscles, tender and sore muscles, dark pee brown/red/tea-colored",
+            "'Symptoms usually develop one to three days after a muscle injury'",
+            "'Jumping into an exercise program too fast can lead to rhabdomyolysis', 'Your risk increases if you push yourself too hard without resting'",
+            "'visit a healthcare provider immediately', 'If you continue to have muscle pain, weakness, or swelling a few days after exercise, you should call your healthcare provider right away'",
+            "응급실 문장은 이 페이지에 없음(본문 응급실 문장은 cc-doms 근거)",
+            "Last updated 02/24/2023"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-DELTA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/symptoms/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "진료: doesn't get better with rest / lasts more than a week / sharp and constant / severe swelling / pee unusually dark or blood",
+            "횡문근융해증·구획증후군: 'These are medical emergencies. Go to the emergency room'",
+            "'you can reduce your risk by easing into new activities', 'You probably can't prevent DOMS all the time'",
+            "새 활동·평소보다 강한 운동, 편심성 동작 예시, 매일 훈련자는 강도 낮추고 다른 근육(첫 검토 확인)",
+            "Last updated 12/19/2025"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-DELTA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'people of all fitness levels, particularly after trying a new activity or pushing yourself a bit harder than usual'",
+            "2~5일, 며칠 기다리는 편이 나음, 5일 넘게 또는 심해지면 GP",
+            "Last updated 29 April 2024 (첫 검토에서 확인, 이번 변경 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-DELTA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T22:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-DELTA-editorial-review.json",
+        "contentHash": "41ff3e08344687b7b571e9d202af65b18be74745c33acf4fd72386a9731dce89"
       },
       "checks": [],
       "deployment": {
@@ -35509,7 +35686,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -35523,9 +35700,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 54 DOMS author (executor)",
+      "readerQuestion": "근육통이 남은 채 경기를 했다면 무엇을 며칠 동안 기록하고, 기록이 어떤 기준에 닿으면 진료를 받아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "9ea7ae14d2d8805706562a3328cb7b7c6641ab816e6928a4203f86ad9d4bb796",
@@ -35535,18 +35712,83 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c823eb44c90c40ed43bd5f57bf1a19cea2929f003dd36ec1fb0a04e64a4f2123",
-        "scores": {},
-        "score": null,
+        "contentHash": "d89ae7db41fe36a11ddffad74aba1b0d283fda798e0ab5115de08f6ab66120d0",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'people of all fitness levels, particularly after trying a new activity or pushing yourself a bit harder than usual'",
+            "'stop aching in 2 to 5 days'",
+            "'You can still exercise with DOMS although it's usually best to wait a few days until the pain eases'",
+            "'If pain persists for more than 5 days or gets worse, contact your GP'",
+            "부상은 'straight away', 때로 'several hours after'",
+            "Last updated 29 April 2024"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/symptoms/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "DOMS 정의, 운동 중엔 통증 없음('You won't feel pain during exercise'), 1~3일 뒤 시작, 'rarely lasts more than five days'",
+            "증상: tender to touch, weakness, stiffness/reduced range of motion",
+            "'try to avoid using those muscles for intense exercise while they're sore', 'If you're used to training daily, ease up on the intensity. You can try targeting different muscles'",
+            "'Rest is usually the best treatment', cold reduces pain and inflammation, heat increases blood flow and relieves stiffness, 스트레칭·짧은 걷기",
+            "편심성 동작 예시(내리막 걷기·달리기, 런지, 점프 착지), 새 활동·평소보다 강한 운동 뒤",
+            "예방: 가벼운 스트레칭·유산소, 천천히 시작, 'Going all out and stopping abruptly can increase your risk'",
+            "진료: doesn't get better with rest / lasts more than a week / sharp and constant / severe swelling around a muscle / pee unusually dark or has blood in it",
+            "'If it lasts for a week or more, you might have an injury like a muscle strain'",
+            "구획증후군·횡문근융해증: 'These are medical emergencies. Go to the emergency room'",
+            "Last updated 12/19/2025"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/muscle-pain/basics/when-to-see-doctor/sym-20050866",
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "응급('Get medical care right away or go to the emergency room if you have muscle pain with'): trouble breathing or dizziness / extreme muscle weakness with problems doing routine daily activities / a high fever and stiff neck / a severe injury that keeps you from moving, especially if bleeding or other injuries",
+            "예약: 진드기 물림, 발진, 운동 중 생기고 쉬면 사라지는 종아리 통증, 감염 신호(redness and swelling), 'Muscle pain after you start taking or increase the dose of a medicine especially statins', 'Muscle pain that doesn't improve with care at home'",
+            "'Muscle pain that occurs during an activity usually signals a \"pulled\" or strained muscle'",
+            "페이지 날짜 2023-04-27"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://cdc.gov/niosh/rhabdo/signs-symptoms",
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'one or more' of: 예상보다 심한 근육 경련·쑤심·통증 / 진한 소변(홍차·콜라색) / 힘이 없거나 피곤함(전에 끝내던 운동을 끝내지 못함)",
+            "'If you have any of these symptoms at any time, do not ignore them. Seek medical treatment right away.'",
+            "약물·스타틴 언급 없음",
+            "Reviewed January 18, 2024"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T22:05:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json",
+        "contentHash": "d89ae7db41fe36a11ddffad74aba1b0d283fda798e0ab5115de08f6ab66120d0"
       },
       "checks": [],
       "deployment": {
@@ -35560,7 +35802,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -35574,9 +35816,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 54 DOMS author (executor)",
+      "readerQuestion": "근육통을 관리할 때 동호인이 흔히 하는 실수는 무엇이고 대신 무엇을 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "46a6296ce8f4969ad79be1a9358bae9ef32184688c8a4d5949641d6ac0e2471b",
@@ -35586,18 +35828,83 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3bd8ccbeb9f349af8edec906ba36fd820813f517489f7a7b5d2fd2b1a9cce79c",
-        "scores": {},
-        "score": null,
+        "contentHash": "40138632b7da066ef0c277f112d62b75ec26559ec1ad565f8194f2c16a52e6b3",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/symptoms/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "DOMS 정의, 운동 중엔 통증 없음('You won't feel pain during exercise'), 1~3일 뒤 시작, 'rarely lasts more than five days'",
+            "증상: tender to touch, weakness, stiffness/reduced range of motion",
+            "'try to avoid using those muscles for intense exercise while they're sore', 'If you're used to training daily, ease up on the intensity. You can try targeting different muscles'",
+            "'Rest is usually the best treatment', cold reduces pain and inflammation, heat increases blood flow and relieves stiffness, 스트레칭·짧은 걷기",
+            "편심성 동작 예시(내리막 걷기·달리기, 런지, 점프 착지), 새 활동·평소보다 강한 운동 뒤",
+            "예방: 가벼운 스트레칭·유산소, 천천히 시작, 'Going all out and stopping abruptly can increase your risk'",
+            "진료: doesn't get better with rest / lasts more than a week / sharp and constant / severe swelling around a muscle / pee unusually dark or has blood in it",
+            "'If it lasts for a week or more, you might have an injury like a muscle strain'",
+            "구획증후군·횡문근융해증: 'These are medical emergencies. Go to the emergency room'",
+            "Last updated 12/19/2025"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'people of all fitness levels, particularly after trying a new activity or pushing yourself a bit harder than usual'",
+            "'stop aching in 2 to 5 days'",
+            "'You can still exercise with DOMS although it's usually best to wait a few days until the pain eases'",
+            "'If pain persists for more than 5 days or gets worse, contact your GP'",
+            "부상은 'straight away', 때로 'several hours after'",
+            "Last updated 29 April 2024"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/muscle-pain/basics/when-to-see-doctor/sym-20050866",
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "응급('Get medical care right away or go to the emergency room if you have muscle pain with'): trouble breathing or dizziness / extreme muscle weakness with problems doing routine daily activities / a high fever and stiff neck / a severe injury that keeps you from moving, especially if bleeding or other injuries",
+            "예약: 진드기 물림, 발진, 운동 중 생기고 쉬면 사라지는 종아리 통증, 감염 신호(redness and swelling), 'Muscle pain after you start taking or increase the dose of a medicine especially statins', 'Muscle pain that doesn't improve with care at home'",
+            "'Muscle pain that occurs during an activity usually signals a \"pulled\" or strained muscle'",
+            "페이지 날짜 2023-04-27"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://cdc.gov/niosh/rhabdo/signs-symptoms",
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'one or more' of: 예상보다 심한 근육 경련·쑤심·통증 / 진한 소변(홍차·콜라색) / 힘이 없거나 피곤함(전에 끝내던 운동을 끝내지 못함)",
+            "'If you have any of these symptoms at any time, do not ignore them. Seek medical treatment right away.'",
+            "약물·스타틴 언급 없음",
+            "Reviewed January 18, 2024"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T22:05:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-D1-editorial-review.json",
+        "contentHash": "40138632b7da066ef0c277f112d62b75ec26559ec1ad565f8194f2c16a52e6b3"
       },
       "checks": [],
       "deployment": {
@@ -35611,7 +35918,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -58497,12 +58804,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 54 elbow-load author (executor)",
+      "readerQuestion": "테니스를 막 시작하는데 팔꿈치 부담을 줄이려면 라켓을 잡기 전에 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "86d21577ff9d8e0125b71af606ea7344c98d2f6ceb1cf8f200bfd46d4494ef55",
@@ -58512,18 +58819,95 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d25a1b50e9eb0888a1ff351e85b590c0a7b8c8b8466de61c6ae0d21c2aa62e70",
-        "scores": {},
-        "score": null,
+        "contentHash": "c0d924447b94404ef26cd73c44b83685e24433efa305c3d59e817e2062018ca7",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "그립이 너무 작거나 크면 문제",
+            "새 압력구, 오래된·젖은 공·무압구 피하기",
+            "임팩트 때 곧은 손목, 몸 앞에서 치기, 전완은 조절, 힘은 어깨·몸통",
+            "유연한 라켓, 비교적 낮은 장력",
+            "기사 날짜 2022-04-27"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "Bauer·Tillman 2017",
+            "주로 과사용 부상",
+            "테니스가 원인인 경우는 5%, 망치·드라이버 같은 도구 과사용이 가장 흔함",
+            "알맞은 동작·장비가 가장 좋은 예방 전략일 수 있음",
+            "알맞은 그립 크기와 전문가 안내, 손목 중립",
+            "강도는 천천히, 팔꿈치 통증 시 활동 중단"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "더 단단한 라켓과 느슨하게 맨 줄이 전완 부담을 줄일 수 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "쥐고 비트는 활동(컴퓨터 작업, 바느질·드라이버, 테니스·악기)과 관련",
+            "쉬고 자가 관리를 최소 2주 해도 아프면 GP",
+            "검토일 2024-05-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "응급(각도 이상·심한 변형[특히 출혈·다른 부상 동반], 뼈가 보임) — 원문과 일치",
+            "가능한 한 빨리(갑작스러운 부상[특히 snap/cracking], 관절 주변 심한 통증·붓기·멍, 팔꿈치 움직이기·평소처럼 팔 쓰기·손바닥 뒤집기 어려움) — and/or 구조 일치",
+            "예약(집에서 관리해도 낫지 않음, 팔을 안 쓸 때도 통증, 붉어짐·붓기·통증 악화) — 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "팔·손가락 따끔거림은 없어야 하며 목(경추증)·손목(수근관) 신경 압박 등 다른 상태 가능",
+            "발행 2025년 4월"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T22:10:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json",
+        "contentHash": "c0d924447b94404ef26cd73c44b83685e24433efa305c3d59e817e2062018ca7"
       },
       "checks": [],
       "deployment": {
@@ -58537,7 +58921,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -58547,12 +58931,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 54 elbow-load author (executor)",
+      "readerQuestion": "팔꿈치 부담을 줄이려고 연습 계획을 세울 때 어떤 실수를 피해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "ad4a5e77fae52a87c789821fe201c56df730653b2b2972773d896a1e390bb748",
@@ -58562,18 +58946,91 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ab86b22d43467d6fcfd1b5cb79271261d97bc6f935cd4c5e03edfbfe628749f9",
-        "scores": {},
-        "score": null,
+        "contentHash": "436f7d32e7de9c54b92bcae16f966013b6ea19540a654a5bfb96f6dc3b80edad",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "쥐고 비트는 활동과 관련(컴퓨터 작업, 드라이버)",
+            "아픈 활동 피하거나 줄이기",
+            "팔 굽혔다 펴기 같은 간단한 운동",
+            "파라세타몰·소염 젤, 전완 스트랩·보호대",
+            "최소 2주 뒤 GP, 6주 뒤 물리치료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "회복의 첫 단계는 팔을 제대로 쉬게 하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "도구 과사용이 가장 흔한 원인(테니스는 5%)",
+            "강도 천천히",
+            "가장 좋은 치료는 휴식, 쉴 수 없으면 스트랩·카운터포스 보호대"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "복귀 단계(8단계)와 2단계의 타이밍·기술 주의 — 글은 6단계로 축약"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "힘줄·근육이 강해지도록 활동을 서서히 늘리기",
+            "따끔거림은 다른 원인 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "응급(각도 이상·심한 변형[특히 출혈·다른 부상 동반], 뼈가 보임) — 원문과 일치",
+            "가능한 한 빨리(갑작스러운 부상[특히 snap/cracking], 관절 주변 심한 통증·붓기·멍, 팔꿈치 움직이기·평소처럼 팔 쓰기·손바닥 뒤집기 어려움) — and/or 구조 일치",
+            "예약(집에서 관리해도 낫지 않음, 팔을 안 쓸 때도 통증, 붉어짐·붓기·통증 악화) — 일치",
+            "일반의약품 진통제와 바르는 젤·크림 언급(FAQ 2번 근거)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T22:10:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json",
+        "contentHash": "436f7d32e7de9c54b92bcae16f966013b6ea19540a654a5bfb96f6dc3b80edad"
       },
       "checks": [],
       "deployment": {
@@ -58587,7 +59044,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -58597,12 +59054,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 54 elbow-load author (executor)",
+      "readerQuestion": "팔꿈치 부담을 생각하면 라켓 무게·강성·헤드 크기·줄 장력을 어떻게 골라야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "6486959397af588d50dab4c9d711f90a7d5c96b5a65b104eeb3e5708e9ef9406",
@@ -58612,18 +59069,95 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "4a3c5ce757102a309fe6e48e193001abb36a84457eb179eb8f80ba21cf276146",
-        "scores": {},
-        "score": null,
+        "contentHash": "59bbdaf57c820f6b93573b09779f78b7c90e2df0881fa2bfc97b8b0d99494d8e",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "유연하고 스위트스폿 큰 미드·오버사이즈 라켓",
+            "비교적 낮은 장력",
+            "그립 크기",
+            "새 압력구 등 공 선택",
+            "몸 앞에서 곧은 손목, 힘은 어깨·몸통"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "라켓 스포츠에서 부적절한 스트로크 기술·장비가 위험 요인일 수 있음",
+            "첫 단계는 팔을 제대로 쉬기",
+            "더 단단한 라켓·느슨한 줄이 전완 부담을 줄일 수 있음",
+            "오버사이즈라면 작은 헤드가 재발 방지에 도움될 수 있음",
+            "페이지에 검토 날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "알맞은 동작·장비가 예방 전략",
+            "그립 크기·전문가 안내",
+            "가장 좋은 치료는 휴식",
+            "라켓 강성·무게 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "자가 관리는 아픈 활동을 피하거나 줄이기부터",
+            "최소 2주 뒤 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "응급(각도 이상·심한 변형[특히 출혈·다른 부상 동반], 뼈가 보임) — 원문과 일치",
+            "가능한 한 빨리(갑작스러운 부상[특히 snap/cracking], 관절 주변 심한 통증·붓기·멍, 팔꿈치 움직이기·평소처럼 팔 쓰기·손바닥 뒤집기 어려움) — and/or 구조 일치",
+            "예약(집에서 관리해도 낫지 않음, 팔을 안 쓸 때도 통증, 붉어짐·붓기·통증 악화) — 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "따끔거림은 목·손목 신경 압박 등 다른 상태 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T22:10:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json",
+        "contentHash": "59bbdaf57c820f6b93573b09779f78b7c90e2df0881fa2bfc97b8b0d99494d8e"
       },
       "checks": [],
       "deployment": {
@@ -58637,7 +59171,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -58647,12 +59181,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 54 elbow-load author (executor)",
+      "readerQuestion": "팔꿈치 부담을 줄이려고 장비를 손볼 때 무엇부터 어떤 순서로 점검해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "ef8288295111b30d1f9104e7b49c072acd39194487073b2d2337dbae85a70fe9",
@@ -58662,18 +59196,90 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2487e4bf02ceb74e0b044c5c757733d935c2b3be0ce3837267ad0b1a9aa3941c",
-        "scores": {},
-        "score": null,
+        "contentHash": "d722b71f760f3ac534b71bfcdd4627923fb2951aa9e1dce9c4bef9d811a22fca",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "회복의 첫 단계는 팔을 제대로 쉬기",
+            "장비 점검: 더 단단한 라켓·느슨한 줄, 오버사이즈라면 작은 헤드",
+            "전완 뒤쪽 중심 보호대가 증상 완화에 도움될 수 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "아픈 활동 피하거나 줄이기",
+            "최소 2주 뒤 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "그립 크기",
+            "새 압력구 등 공 선택",
+            "비교적 낮은 장력",
+            "몸 앞에서 곧은 손목, 힘은 어깨·몸통"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "알맞은 그립 크기와 전문가 안내"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "통증이 생기는 활동 때만 팔꿈치·손목 지지대 착용",
+            "따끔거림은 다른 원인 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "응급(각도 이상·심한 변형[특히 출혈·다른 부상 동반], 뼈가 보임) — 원문과 일치",
+            "가능한 한 빨리(갑작스러운 부상[특히 snap/cracking], 관절 주변 심한 통증·붓기·멍, 팔꿈치 움직이기·평소처럼 팔 쓰기·손바닥 뒤집기 어려움) — and/or 구조 일치",
+            "예약(집에서 관리해도 낫지 않음, 팔을 안 쓸 때도 통증, 붉어짐·붓기·통증 악화) — 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T22:10:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-L1-editorial-review.json",
+        "contentHash": "d722b71f760f3ac534b71bfcdd4627923fb2951aa9e1dce9c4bef9d811a22fca"
       },
       "checks": [],
       "deployment": {
@@ -58687,7 +59293,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -58819,12 +59425,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 54 elbow-load author (executor); Risky batch 54 fix author (executor)",
+      "readerQuestion": "한 달에 한 번 팔꿈치 상태를 돌아볼 때 무엇을 보고 다음 달 연습량을 어떻게 정해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "b68f64f6461e47c52ff6b4be713873deb47497958d05115308ba9842f888dd76",
@@ -58834,18 +59440,88 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3d85c810d49cb1d01b7e47db2746314675c2569727b00a88e76db0a76c11cd3f",
-        "scores": {},
-        "score": null,
+        "contentHash": "5385ab5fcde6c63a3ba888f828e75fe30fda1ef835eab59261b39ab47a804f55",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "응급: 'An unusual angle or severe change in your elbow, especially if you also have bleeding or other injuries', 'A bone that you can see' — 일치",
+            "가능한 한 빨리: 'A sudden injury to your elbow, especially if you hear a snap or cracking sound', 'Severe pain, swelling and bruising around the joint', 'Trouble moving your elbow or using your arm ... or turning your arm from palm up to palm down' — 고친 항목과 일치, 기간 제한 없음",
+            "예약: 집에서 관리해도 낫지 않음 / 팔을 안 쓸 때도 통증 / 'Worsening redness, swelling or pain' — 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-DELTA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "27 Apr 2022",
+            "Stage 2 Return to play 순서: 1 mini-tennis(forehands and backhands) 2 baseline forehands and (double-handed) backhands, 느린 코트 권장 3 flat/double-handed backhands, slice 서서히, no topspin 4 volleys 5 all types of backhands 6 smash and service 7 practice match 8 match play — 글의 '포핸드·백핸드 랠리'는 2~3단계(베이스라인)에 해당하고 발리보다 앞이라 순서가 맞음, '줄여 옮김' 명시",
+            "'Choose new, pressurised tennis balls', 'Avoid, old, wet, and pressureless tennis balls'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-DELTA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "아픈 활동 피하거나 줄이기",
+            "최소 2주 자가 관리 뒤에도 아프면 GP, 6주 뒤 물리치료",
+            "검토일 2024-05-31 (첫 검토 확인, 변경 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-DELTA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "증상은 서서히 나타나 몇 주~몇 달에 걸쳐 악화 (첫 검토 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-DELTA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "강도 천천히",
+            "팔꿈치 통증 시 활동 중단 (첫 검토 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-DELTA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "서서히 늘리기, 대부분 6~12주, 운동 첫 4~8주 약간 악화 정상일 수 있음, 감당할 수 있는 수준, 통증 활동 때만 지지대, 따끔거림은 다른 원인 가능 (첫 검토 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-DELTA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T22:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch54-DELTA-editorial-review.json",
+        "contentHash": "5385ab5fcde6c63a3ba888f828e75fe30fda1ef835eab59261b39ab47a804f55"
       },
       "checks": [],
       "deployment": {
@@ -58859,7 +59535,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

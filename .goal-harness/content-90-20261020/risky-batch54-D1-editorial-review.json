@@ -1,0 +1,415 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-24T22:05:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/aw2-141-doms-light-day-beginner-checklist, /blog/aw2-142-doms-light-day-twenty-min-routine, /blog/aw2-143-doms-light-day-level-gap, /blog/aw2-144-doms-light-day-match-record, /blog/aw2-145-doms-light-day-common-mistakes (렌더링 값: src/data/blog-content/part22-quality-rewrites.ts content/summary/highlight/faq/tags, src/data/blog-posts-part22-overrides.js title/excerpt/tags/updatedAt; part23~26에 같은 slug 없음 확인)",
+  "sourceAccess": "WebFetch로 직접 다시 열어 확인: Cleveland Clinic DOMS(Last updated 12/19/2025), Cleveland Clinic Rhabdomyolysis(Last updated 02/24/2023), NHS inform Pain and injuries after exercise(29 April 2024), CDC NIOSH Signs and Symptoms of Rhabdomyolysis(Reviewed January 18, 2024), Mayo Clinic Muscle pain: When to see a doctor(2023-04-27). 모두 열림. CDC 페이지는 전문 인용이 제한돼 요약과 짧은 인용으로 확인('one or more', 'Seek medical treatment right away', weak/tired 항목 정의). Cleveland Clinic DOMS의 냉찜질은 원문이 'cold'(ice 단어는 없음)로 표현. 내부 링크는 다섯 글 모두 없음.",
+  "items": [
+    {
+      "route": "/blog/aw2-141-doms-light-day-beginner-checklist",
+      "contentHash": "a98da4926efea2d82813e99780e65bde9282df88da26518be96a4419fa4f974d",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "진료 기준 다섯 가지(쉬어도 안 나음·일주일 초과·날카롭고 계속됨·심한 부기·진하거나 피 섞인 소변)가 Cleveland Clinic 원문과 단어 단위로 일치하고, 각각 독립 조건(목록)으로 옮겨져 and/or 오류가 없습니다.",
+        "NHS inform의 '5일 넘게 계속되거나 심해지면 GP', CDC의 '하나라도 있으면 무시하지 말고 바로 치료', Cleveland Clinic의 '횡문근융해증·구획증후군은 응급, 응급실'이 원문 그대로 옮겨졌습니다.",
+        "테니스 적용 부분을 '편집부 해석/예시'로 분명히 구분하고, 판정·예방을 보장하지 않는다고 밝혔습니다.",
+        "표에 caption과 th scope가 있어 접근성이 좋습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "출발 전 체크리스트 2번 / 체크 결과로 오늘 할 일 정하기",
+          "reason": "NHS inform의 5일 기준과 Cleveland Clinic의 일주일 기준을 나란히 두면서 '2번이 아래 진료 기준에 걸리면'이라고만 해, 독자가 어느 쪽을 따를지(더 이른 5일) 바로 알기 어렵습니다.",
+          "fix": "2번 행 또는 체크 결과 첫 항목에 '두 기준 가운데 더 이른 NHS inform 5일(또는 그 전에라도 심해질 때)을 먼저 적용'처럼 한 문장 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "처음 겪는 사람이 알아 두면 좋은 것",
+          "reason": "근육통이 있는 날 레슨과 경기 중 무엇을 택할지 등 출발 전 판단에서 한 단계 더 나아간 구체 예시가 적습니다(가벼운 랠리 한 줄).",
+          "fix": "'편집부 예시'로 레슨·랠리·경기별로 오늘 바꿀 수 있는 선택지 한두 줄을 더하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cc-doms",
+          "url": "https://my.clevelandclinic.org/health/symptoms/delayed-onset-muscle-soreness",
+          "official": true,
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "DOMS 정의, 운동 중엔 통증 없음('You won't feel pain during exercise'), 1~3일 뒤 시작, 'rarely lasts more than five days'",
+            "증상: tender to touch, weakness, stiffness/reduced range of motion",
+            "'try to avoid using those muscles for intense exercise while they're sore', 'If you're used to training daily, ease up on the intensity. You can try targeting different muscles'",
+            "'Rest is usually the best treatment', cold reduces pain and inflammation, heat increases blood flow and relieves stiffness, 스트레칭·짧은 걷기",
+            "편심성 동작 예시(내리막 걷기·달리기, 런지, 점프 착지), 새 활동·평소보다 강한 운동 뒤",
+            "예방: 가벼운 스트레칭·유산소, 천천히 시작, 'Going all out and stopping abruptly can increase your risk'",
+            "진료: doesn't get better with rest / lasts more than a week / sharp and constant / severe swelling around a muscle / pee unusually dark or has blood in it",
+            "'If it lasts for a week or more, you might have an injury like a muscle strain'",
+            "구획증후군·횡문근융해증: 'These are medical emergencies. Go to the emergency room'",
+            "Last updated 12/19/2025"
+          ]
+        },
+        {
+          "id": "nhs-inform",
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "official": true,
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'people of all fitness levels, particularly after trying a new activity or pushing yourself a bit harder than usual'",
+            "'stop aching in 2 to 5 days'",
+            "'You can still exercise with DOMS although it's usually best to wait a few days until the pain eases'",
+            "'If pain persists for more than 5 days or gets worse, contact your GP'",
+            "부상은 'straight away', 때로 'several hours after'",
+            "Last updated 29 April 2024"
+          ]
+        },
+        {
+          "id": "cdc-niosh-rhabdo",
+          "url": "https://cdc.gov/niosh/rhabdo/signs-symptoms",
+          "official": true,
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'one or more' of: 예상보다 심한 근육 경련·쑤심·통증 / 진한 소변(홍차·콜라색) / 힘이 없거나 피곤함(전에 끝내던 운동을 끝내지 못함)",
+            "'If you have any of these symptoms at any time, do not ignore them. Seek medical treatment right away.'",
+            "약물·스타틴 언급 없음",
+            "Reviewed January 18, 2024"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-142-doms-light-day-twenty-min-routine",
+      "contentHash": "c828ba7969c1a28ecd0bb64c8fb828b88b6fd47a1b474c1822343d955d2db101",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "본문 '이럴 땐 운동을 멈추고 진료를 받으세요'의 Mayo Clinic 두 항목(근육 통증과 함께 숨쉬기 곤란 또는 어지럼, 일상 활동이 어려운 극도의 근육 약화)과 '바로 의료 도움을 받거나 응급실'이 원문과 일치합니다.",
+        "CDC 세 신호를 '하나라도'로, Cleveland Clinic '날카롭고 계속될 때'를 and로 정확히 옮겼습니다.",
+        "'매일 훈련하던 사람은 강도를 낮추고 다른 근육을' 원칙(Cleveland Clinic 'targeting different muscles')을 확인된 문장으로 인용하고, 20분 구성은 편집부 예시이며 빨리 낫게 한다는 근거가 없다고 밝혔습니다.",
+        "Mayo Clinic '활동 중 근육 통증은 대개 근육 염좌(strain) 신호'를 이용해 루틴 도중 새 통증에 멈추라는 실용적 기준을 줍니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "summary 필드 마지막 문장",
+          "reason": "'운동 중 새로 생긴 통증, 숨참이나 어지럼, 예상보다 심한 통증, 진한 소변은 멈추고 진료를 받을 신호'로 묶어, Mayo Clinic이 '바로 의료 도움 또는 응급실'로, CDC가 '바로 치료'로 둔 신호의 긴급도가 일반 '진료'로 낮아졌습니다(본문은 정확). 또 숨참·어지럼에서 '근육 통증과 함께' 조건이 빠졌습니다.",
+          "fix": "'근육 통증과 함께 숨이 차거나 어지러우면 바로 응급 의료(119), 예상보다 심한 통증이나 진한 소변은 바로 진료, 운동 중 새 통증은 즉시 중단'처럼 신호별 긴급도를 살려 고치세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "highlight 필드",
+          "reason": "Cleveland Clinic의 '강도를 낮추고 다른 근육을 써 볼 수 있다'는 '매일 훈련하던 사람'에 대한 조건부 제안인데, highlight는 조건 없이 '강도를 낮추거나 다른 근육을 쓰라고 합니다'로 일반화했습니다.",
+          "fix": "'매일 훈련하던 사람이라면 강도를 낮추고 다른 근육을 쓰는 운동을 해 볼 수 있다고 합니다'로 조건을 살리세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요 마지막 문단",
+          "reason": "'루틴을 마친 뒤 며칠이 지나도 통증이 5일 넘게 계속되거나'는 5일을 루틴 뒤부터 세는 것처럼 읽혀, NHS 기준(통증 시작부터)과 어긋날 수 있습니다.",
+          "fix": "'근육통이 시작된 날부터 5일 넘게 계속되거나, 그 전이라도 심해지면'으로 고치세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "20분 루틴 시간표",
+          "reason": "5·7·5·3분 배분은 근거 없는 편집부 예시라 밝혔지만, 아픈 부위(다리/팔)별로 어떤 동작을 빼는지 예시가 한 줄뿐입니다.",
+          "fix": "다리·팔/어깨·허리별로 빼야 할 동작과 남길 동작을 짧은 표나 목록으로 보강하세요(편집부 예시 표시 유지)."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cc-doms",
+          "url": "https://my.clevelandclinic.org/health/symptoms/delayed-onset-muscle-soreness",
+          "official": true,
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "DOMS 정의, 운동 중엔 통증 없음('You won't feel pain during exercise'), 1~3일 뒤 시작, 'rarely lasts more than five days'",
+            "증상: tender to touch, weakness, stiffness/reduced range of motion",
+            "'try to avoid using those muscles for intense exercise while they're sore', 'If you're used to training daily, ease up on the intensity. You can try targeting different muscles'",
+            "'Rest is usually the best treatment', cold reduces pain and inflammation, heat increases blood flow and relieves stiffness, 스트레칭·짧은 걷기",
+            "편심성 동작 예시(내리막 걷기·달리기, 런지, 점프 착지), 새 활동·평소보다 강한 운동 뒤",
+            "예방: 가벼운 스트레칭·유산소, 천천히 시작, 'Going all out and stopping abruptly can increase your risk'",
+            "진료: doesn't get better with rest / lasts more than a week / sharp and constant / severe swelling around a muscle / pee unusually dark or has blood in it",
+            "'If it lasts for a week or more, you might have an injury like a muscle strain'",
+            "구획증후군·횡문근융해증: 'These are medical emergencies. Go to the emergency room'",
+            "Last updated 12/19/2025"
+          ]
+        },
+        {
+          "id": "nhs-inform",
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "official": true,
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'people of all fitness levels, particularly after trying a new activity or pushing yourself a bit harder than usual'",
+            "'stop aching in 2 to 5 days'",
+            "'You can still exercise with DOMS although it's usually best to wait a few days until the pain eases'",
+            "'If pain persists for more than 5 days or gets worse, contact your GP'",
+            "부상은 'straight away', 때로 'several hours after'",
+            "Last updated 29 April 2024"
+          ]
+        },
+        {
+          "id": "mayo-muscle-pain",
+          "url": "https://www.mayoclinic.org/symptoms/muscle-pain/basics/when-to-see-doctor/sym-20050866",
+          "official": true,
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "응급('Get medical care right away or go to the emergency room if you have muscle pain with'): trouble breathing or dizziness / extreme muscle weakness with problems doing routine daily activities / a high fever and stiff neck / a severe injury that keeps you from moving, especially if bleeding or other injuries",
+            "예약: 진드기 물림, 발진, 운동 중 생기고 쉬면 사라지는 종아리 통증, 감염 신호(redness and swelling), 'Muscle pain after you start taking or increase the dose of a medicine especially statins', 'Muscle pain that doesn't improve with care at home'",
+            "'Muscle pain that occurs during an activity usually signals a \"pulled\" or strained muscle'",
+            "페이지 날짜 2023-04-27"
+          ]
+        },
+        {
+          "id": "cdc-niosh-rhabdo",
+          "url": "https://cdc.gov/niosh/rhabdo/signs-symptoms",
+          "official": true,
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'one or more' of: 예상보다 심한 근육 경련·쑤심·통증 / 진한 소변(홍차·콜라색) / 힘이 없거나 피곤함(전에 끝내던 운동을 끝내지 못함)",
+            "'If you have any of these symptoms at any time, do not ignore them. Seek medical treatment right away.'",
+            "약물·스타틴 언급 없음",
+            "Reviewed January 18, 2024"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-144-doms-light-day-match-record",
+      "contentHash": "d89ae7db41fe36a11ddffad74aba1b0d283fda798e0ab5115de08f6ab66120d0",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "'근육통 시작일부터 5일 넘게 계속되거나, 그 전이라도 심해질 때'가 NHS inform 'persists for more than 5 days or gets worse'의 or 구조를 정확히 살렸습니다.",
+        "Cleveland Clinic 진료 기준 다섯 가지를 '각각이 진료 사유'로 명시해 and/or 오해를 막았고, CDC 세 신호도 '하나라도'로 정확합니다.",
+        "시작일을 1일째로 세는 기록 칸과 '나아짐/그대로/심해짐' 하루 한 칸 방식이 출처 기준을 실제로 적용하게 해 줘 실용적입니다.",
+        "기록이 판정 도구가 아니라 의료진에게 보여 줄 메모라는 한계를 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요",
+          "reason": "경기를 한 날을 다루는데, 경기 중이나 직후 근육 통증과 함께 숨쉬기 곤란·어지럼이 생기는 경우(Mayo Clinic 응급 기준)는 다루지 않습니다. 참고 자료 설명에는 Mayo 응급 목록을 적었지만 본문에서 쓰지 않았습니다.",
+          "fix": "Mayo Clinic의 '근육 통증과 함께 숨쉬기가 힘들거나 어지러우면 바로 의료 도움 또는 응급실(119)' 한 항목을 추가하거나, 참고 자료 설명을 실제 인용 범위로 줄이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요 마지막 문장",
+          "reason": "'기록을 마저 채우지 말고 바로 움직이세요'의 '움직이세요'가 운동을 계속하라는 뜻으로 오해될 여지가 있습니다.",
+          "fix": "'기록을 마저 채우지 말고 바로 응급실로 가세요(한국에서는 119)'처럼 행동을 분명히 쓰세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "날짜별로 이렇게 읽습니다",
+          "reason": "DOMS가 원래 1~3일째에 뻐근함이 커질 수 있다는 맥락 없이 '심해짐이 나오면 날짜와 상관없이 GP'라고만 해, 기록을 읽는 법의 설명이 얕습니다(기준 자체는 NHS 원문과 일치).",
+          "fix": "출처 기준은 그대로 두고, 판단이 어려우면 연락해 묻는 편이 안전하다는 편집부 안내를 한 줄 덧붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-inform",
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "official": true,
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'people of all fitness levels, particularly after trying a new activity or pushing yourself a bit harder than usual'",
+            "'stop aching in 2 to 5 days'",
+            "'You can still exercise with DOMS although it's usually best to wait a few days until the pain eases'",
+            "'If pain persists for more than 5 days or gets worse, contact your GP'",
+            "부상은 'straight away', 때로 'several hours after'",
+            "Last updated 29 April 2024"
+          ]
+        },
+        {
+          "id": "cc-doms",
+          "url": "https://my.clevelandclinic.org/health/symptoms/delayed-onset-muscle-soreness",
+          "official": true,
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "DOMS 정의, 운동 중엔 통증 없음('You won't feel pain during exercise'), 1~3일 뒤 시작, 'rarely lasts more than five days'",
+            "증상: tender to touch, weakness, stiffness/reduced range of motion",
+            "'try to avoid using those muscles for intense exercise while they're sore', 'If you're used to training daily, ease up on the intensity. You can try targeting different muscles'",
+            "'Rest is usually the best treatment', cold reduces pain and inflammation, heat increases blood flow and relieves stiffness, 스트레칭·짧은 걷기",
+            "편심성 동작 예시(내리막 걷기·달리기, 런지, 점프 착지), 새 활동·평소보다 강한 운동 뒤",
+            "예방: 가벼운 스트레칭·유산소, 천천히 시작, 'Going all out and stopping abruptly can increase your risk'",
+            "진료: doesn't get better with rest / lasts more than a week / sharp and constant / severe swelling around a muscle / pee unusually dark or has blood in it",
+            "'If it lasts for a week or more, you might have an injury like a muscle strain'",
+            "구획증후군·횡문근융해증: 'These are medical emergencies. Go to the emergency room'",
+            "Last updated 12/19/2025"
+          ]
+        },
+        {
+          "id": "mayo-muscle-pain",
+          "url": "https://www.mayoclinic.org/symptoms/muscle-pain/basics/when-to-see-doctor/sym-20050866",
+          "official": true,
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "응급('Get medical care right away or go to the emergency room if you have muscle pain with'): trouble breathing or dizziness / extreme muscle weakness with problems doing routine daily activities / a high fever and stiff neck / a severe injury that keeps you from moving, especially if bleeding or other injuries",
+            "예약: 진드기 물림, 발진, 운동 중 생기고 쉬면 사라지는 종아리 통증, 감염 신호(redness and swelling), 'Muscle pain after you start taking or increase the dose of a medicine especially statins', 'Muscle pain that doesn't improve with care at home'",
+            "'Muscle pain that occurs during an activity usually signals a \"pulled\" or strained muscle'",
+            "페이지 날짜 2023-04-27"
+          ]
+        },
+        {
+          "id": "cdc-niosh-rhabdo",
+          "url": "https://cdc.gov/niosh/rhabdo/signs-symptoms",
+          "official": true,
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'one or more' of: 예상보다 심한 근육 경련·쑤심·통증 / 진한 소변(홍차·콜라색) / 힘이 없거나 피곤함(전에 끝내던 운동을 끝내지 못함)",
+            "'If you have any of these symptoms at any time, do not ignore them. Seek medical treatment right away.'",
+            "약물·스타틴 언급 없음",
+            "Reviewed January 18, 2024"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-145-doms-light-day-common-mistakes",
+      "contentHash": "40138632b7da066ef0c277f112d62b75ec26559ec1ad565f8194f2c16a52e6b3",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Mayo Clinic 응급 네 항목(숨쉬기 곤란 또는 어지럼 / 일상 활동이 어려운 극도의 근육 약화 / 고열과 목 뻣뻣함 / 움직일 수 없는 심한 부상, 특히 출혈·다른 부상)과 '바로 의료 도움 또는 응급실'이 and/or까지 원문과 일치합니다.",
+        "약 관련 문장이 Mayo Clinic 'Muscle pain after you start taking or increase the dose of a medicine especially statins'(진료 예약 사유)와 정확히 맞고, 진통제 사용은 권하지 않고 약사·의사 상담으로 돌렸습니다.",
+        "CDC 세 신호 '하나라도 → 바로 치료', NHS 5일·Cleveland 일주일 기준이 정확합니다.",
+        "실수 7가지가 표와 제목 수에 맞고, 각 실수에 대신 할 일과 근거를 붙여 실용적입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "실수 표 2번째 행 근거 칸",
+          "reason": "'휴식은 대개 가장 좋은 처치이지만, 강한 운동을 쉬라는 뜻'은 Cleveland Clinic 원문에 없는 편집부 해석인데 근거 칸에 Cleveland Clinic 내용처럼 붙어 있습니다.",
+          "fix": "그 구절을 '(편집부 해석)'으로 표시하거나 근거 칸에서 빼고 '일상에서 아픈 근육을 움직이는 것은 괜찮음, 아픈 동안 그 근육을 강한 운동에 쓰지 말 것'만 남기세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ '콜레스테롤 약을 먹는데 근육이 아파요' / 본문 '운동이 아닌 원인을 보지 않기'",
+          "reason": "'약을 스스로 끊지 말고 처방한 의사와 상의하세요'는 안전한 조언이지만 인용한 Mayo Clinic 페이지에는 없는 문장으로, 출처 없이 약 복용 지시를 합니다.",
+          "fix": "'(편집부 안내)'로 표시하거나, 이를 직접 말하는 공식 자료(예: Mayo Clinic 스타틴 부작용 안내)를 열어 확인한 뒤 인용하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "실수와 대신 할 일 한눈에 보기",
+          "reason": "7가지 가운데 5가지는 표 한 줄로만 다뤄, 확장 설명은 두 가지에 그칩니다.",
+          "fix": "'5일·일주일 버티기'와 '진한 소변을 탈수로 여기기'에 짧은 설명 문단을 더하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cc-doms",
+          "url": "https://my.clevelandclinic.org/health/symptoms/delayed-onset-muscle-soreness",
+          "official": true,
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "DOMS 정의, 운동 중엔 통증 없음('You won't feel pain during exercise'), 1~3일 뒤 시작, 'rarely lasts more than five days'",
+            "증상: tender to touch, weakness, stiffness/reduced range of motion",
+            "'try to avoid using those muscles for intense exercise while they're sore', 'If you're used to training daily, ease up on the intensity. You can try targeting different muscles'",
+            "'Rest is usually the best treatment', cold reduces pain and inflammation, heat increases blood flow and relieves stiffness, 스트레칭·짧은 걷기",
+            "편심성 동작 예시(내리막 걷기·달리기, 런지, 점프 착지), 새 활동·평소보다 강한 운동 뒤",
+            "예방: 가벼운 스트레칭·유산소, 천천히 시작, 'Going all out and stopping abruptly can increase your risk'",
+            "진료: doesn't get better with rest / lasts more than a week / sharp and constant / severe swelling around a muscle / pee unusually dark or has blood in it",
+            "'If it lasts for a week or more, you might have an injury like a muscle strain'",
+            "구획증후군·횡문근융해증: 'These are medical emergencies. Go to the emergency room'",
+            "Last updated 12/19/2025"
+          ]
+        },
+        {
+          "id": "nhs-inform",
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "official": true,
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'people of all fitness levels, particularly after trying a new activity or pushing yourself a bit harder than usual'",
+            "'stop aching in 2 to 5 days'",
+            "'You can still exercise with DOMS although it's usually best to wait a few days until the pain eases'",
+            "'If pain persists for more than 5 days or gets worse, contact your GP'",
+            "부상은 'straight away', 때로 'several hours after'",
+            "Last updated 29 April 2024"
+          ]
+        },
+        {
+          "id": "mayo-muscle-pain",
+          "url": "https://www.mayoclinic.org/symptoms/muscle-pain/basics/when-to-see-doctor/sym-20050866",
+          "official": true,
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "응급('Get medical care right away or go to the emergency room if you have muscle pain with'): trouble breathing or dizziness / extreme muscle weakness with problems doing routine daily activities / a high fever and stiff neck / a severe injury that keeps you from moving, especially if bleeding or other injuries",
+            "예약: 진드기 물림, 발진, 운동 중 생기고 쉬면 사라지는 종아리 통증, 감염 신호(redness and swelling), 'Muscle pain after you start taking or increase the dose of a medicine especially statins', 'Muscle pain that doesn't improve with care at home'",
+            "'Muscle pain that occurs during an activity usually signals a \"pulled\" or strained muscle'",
+            "페이지 날짜 2023-04-27"
+          ]
+        },
+        {
+          "id": "cdc-niosh-rhabdo",
+          "url": "https://cdc.gov/niosh/rhabdo/signs-symptoms",
+          "official": true,
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'one or more' of: 예상보다 심한 근육 경련·쑤심·통증 / 진한 소변(홍차·콜라색) / 힘이 없거나 피곤함(전에 끝내던 운동을 끝내지 못함)",
+            "'If you have any of these symptoms at any time, do not ignore them. Seek medical treatment right away.'",
+            "약물·스타틴 언급 없음",
+            "Reviewed January 18, 2024"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-24T22:05:00+09:00",
+  "postReviewEdits": []
+}
