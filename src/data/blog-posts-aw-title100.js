@@ -237,18 +237,9 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-stroke-tactics-007",
     "slug": "tf-title100-stroke-tactics-007",
-    "tags": [
-      "포핸드가 네트에",
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "걸리는",
-      "체크할"
-    ],
-    "title": "포핸드가 네트에 걸리는 날 체크할 어깨 회전 타이밍",
-    "subtitle": "포핸드가 네트에 실수를 반복하는 동호인을 위한 백핸드·랠리 판단법",
+    "tags": ["포핸드","네트 실수","유닛 턴","어깨 회전","어깨 통증"],
+    "title": "포핸드가 네트에 걸리는 날: 어깨 회전 타이밍부터 점검하는 순서",
+    "subtitle": "USTA 코칭 자료로 본 유닛 턴·타점·스윙 경로 점검표와 어깨가 아플 때 멈출 기준",
     "mainKeyword": "포핸드가 네트에",
     "relatedKeywords": [
       "포핸드",
@@ -264,12 +255,13 @@ export const articleWriterTitle100Posts = [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "포핸드가 네트에 기준으로 백핸드, 랠리, 타점를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "USTA는 백스윙이 팔이 아니라 어깨 회전으로 시작하고, 그라운드 스트로크는 네트 위로 높게 겨냥하라고 설명합니다. 네트 실수 점검표와 경기용 결정 규칙, 포핸드를 치다 어깨가 아플 때 멈추고 진료를 받을 기준을 정리했습니다.",
     "badge": "예약 레슨",
     "category": "기술 교정",
     "date": "2026-07-27",
     "scheduledAt": "2026-07-27T15:10:00+09:00",
     "readTime": "9분",
+    updatedAt: "2026-12-25T06:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300"
   },
@@ -822,18 +814,9 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-stroke-tactics-022",
     "slug": "tf-title100-stroke-tactics-022",
-    "tags": [
-      "로브가 짧아지는",
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "원인을",
-      "손목이"
-    ],
-    "title": "로브가 짧아지는 원인을 손목이 아니라 몸 방향에서 찾기",
-    "subtitle": "로브가 짧아지는 상위 노출을 노린 검색 의도형 정리: 백핸드와 랠리",
+    "tags": ["로브","로브 깊이","몸 방향","타점","손목 통증"],
+    "title": "로브가 짧아질 때 손목보다 몸 방향과 타점부터 확인하기",
+    "subtitle": "USTA·ITF 원칙으로 만든 짧은 로브 기록표와 손목이 아플 때 멈출 기준",
     "mainKeyword": "로브가 짧아지는",
     "relatedKeywords": [
       "포핸드",
@@ -849,12 +832,13 @@ export const articleWriterTitle100Posts = [
       "#ea580c",
       "#fff7ed"
     ],
-    "excerpt": "로브가 짧아지는 기준으로 백핸드, 랠리, 타점를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "USTA는 깊이를 얻으려면 네트 위로 높게 겨냥하라고, ITF는 몸 앞에서 쳐야 어깨와 몸통을 쓰고 손목을 안정시키기 쉽다고 안내합니다. 짧은 로브 기록표와 연습 순서, 손목이 아플 때 멈추고 진료를 받을 기준을 정리했습니다.",
     "badge": "예약 레슨",
     "category": "기술 교정",
     "date": "2026-07-30",
     "scheduledAt": "2026-07-30T18:10:00+09:00",
     "readTime": "9분",
+    updatedAt: "2026-12-25T06:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300"
   },
@@ -1173,18 +1157,9 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-stroke-tactics-031",
     "slug": "tf-title100-stroke-tactics-031",
-    "tags": [
-      "높은 바운드",
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "공을",
-      "어깨"
-    ],
-    "title": "높은 바운드 공을 어깨 위에서 무리하지 않는 처리법",
-    "subtitle": "높은 바운드 실수를 반복하는 동호인을 위한 백핸드·랠리 판단법",
+    "tags": ["높은 바운드","톱스핀","타점","어깨 통증","진료 기준"],
+    "title": "어깨 위로 튀는 높은 바운드: 칠 높이를 고르는 선택지와 멈출 기준",
+    "subtitle": "ITF 어깨 안내와 USTA 코칭 자료로 정리한 높은 공 처리 선택지와 진료 기준",
     "mainKeyword": "높은 바운드",
     "relatedKeywords": [
       "포핸드",
@@ -1200,12 +1175,13 @@ export const articleWriterTitle100Posts = [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "높은 바운드 기준으로 백핸드, 랠리, 타점를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "ITF는 높은 톱스핀 포핸드 같은 어깨 위 동작에서 충돌 증후군 통증이 심해진다고 설명합니다. 높은 바운드를 물러나 치기, 들어가 치기, 높고 깊게 돌려보내기로 비교하고, 치다가 어깨가 아프면 멈추고 진료를 받을 기준을 정리했습니다.",
     "badge": "예약 레슨",
     "category": "기술 교정",
     "date": "2026-08-01",
     "scheduledAt": "2026-08-01T15:10:00+09:00",
     "readTime": "9분",
+    updatedAt: "2026-12-25T06:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300"
   },
@@ -1407,18 +1383,9 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-court-conditions-037",
     "slug": "tf-title100-court-conditions-037",
-    "tags": [
-      "코트에서 발목",
-      "코트 환경",
-      "바람",
-      "야간 경기",
-      "실내 코트",
-      "컨디션",
-      "부담을",
-      "줄이는"
-    ],
-    "title": "비 온 뒤 코트에서 발목 부담을 줄이는 첫 10분 루틴",
-    "subtitle": "코트에서 발목를 바람 상황에서 판단하고 야간 경기 실수까지 줄이는 법",
+    "tags": ["젖은 코트","발목 염좌","워밍업","테니스화","진료 기준"],
+    "title": "비 온 뒤 코트에서 첫 10분: 발목을 위해 확인할 것과 멈출 기준",
+    "subtitle": "젖은 코트 점검 순서, 발목을 접질렸을 때 PRICE 대처와 진료 기준",
     "mainKeyword": "코트에서 발목",
     "relatedKeywords": [
       "코트 환경",
@@ -1434,12 +1401,13 @@ export const articleWriterTitle100Posts = [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "코트에서 발목 기준으로 바람, 야간 경기, 실내 코트를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "첫 10분은 코트 확인과 워밍업에 쓰고, 코트가 경기할 수 없는 상태면 시작하지 않습니다. LTA·AAOS·NHS 자료로 경기 전 점검 순서와, 발목을 접질렸을 때 멈추고 진료를 받을 기준을 정리했습니다.",
     "badge": "예약 환경",
     "category": "코트·환경",
     "date": "2026-08-02",
     "scheduledAt": "2026-08-02T21:10:00+09:00",
     "readTime": "9분",
+    updatedAt: "2026-12-25T06:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-lime-100 text-lime-800 dark:bg-lime-900 dark:text-lime-300"
   },
@@ -2881,109 +2849,66 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-injury-recovery-075",
     "slug": "tf-title100-injury-recovery-075",
-    "tags": [
-      "엘보가 걱정될",
-      "부상 예방",
-      "테니스 엘보",
-      "무릎 부담",
-      "어깨 통증",
-      "회복 루틴",
-      "스윙보다",
-      "먼저"
-    ],
-    "title": "엘보가 걱정될 때 스윙보다 먼저 낮춰야 할 훈련 강도",
-    "subtitle": "엘보가 걱정될 검색자가 놓치기 쉬운 테니스 엘보 신호와 무릎 부담 적용 순서",
-    "mainKeyword": "엘보가 걱정될",
-    "relatedKeywords": [
-      "부상 예방",
-      "테니스 엘보",
-      "무릎 부담",
-      "어깨 통증",
-      "회복 루틴",
-      "스윙보다",
-      "먼저",
-      "낮춰야"
-    ],
+    "tags": ["테니스 엘보","팔꿈치 통증","연습량 조절","진료 기준"],
+    "title": "팔꿈치가 걱정될 때 스윙 교정보다 먼저 줄일 것: 연습량·동작·강도 순서표",
+    "subtitle": "NHS·AAOS·Mayo Clinic 자료로 정리한 조절 순서와 진료가 필요한 신호",
+    "mainKeyword": "팔꿈치 통증 연습량",
+    "relatedKeywords": ["테니스 엘보","팔꿈치 통증","연습량 조절","진료 기준"],
     "accentColors": [
       "#7c3aed",
       "#f5f3ff"
     ],
-    "excerpt": "엘보가 걱정될 기준으로 테니스 엘보, 무릎 부담, 어깨 통증를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "팔꿈치 바깥쪽이 신경 쓰이는 날, 스윙을 고치기 전에 연습 총량과 불편한 동작부터 줄이는 순서를 표로 정리했습니다. 연습 중 아프면 그날은 멈추고, 진료가 필요한 신호는 Mayo Clinic·NHS 기준으로 확인하세요.",
     "badge": "예약 건강",
     "category": "부상 예방",
     "date": "2026-08-10",
     "scheduledAt": "2026-08-10T19:10:00+09:00",
     "readTime": "9분",
+    updatedAt: "2026-12-25T06:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },
   {
     "id": "tf-title100-injury-recovery-076",
     "slug": "tf-title100-injury-recovery-076",
-    "tags": [
-      "무릎 통증",
-      "활동 조절",
-      "증상 기록",
-      "운동 복귀"
-    ],
+    "tags": ["무릎 통증","연습 전 체크리스트","활동 조절","진료 기준"],
     "title": "무릎이 뻐근한 날 연습 전 확인할 증상과 활동 조절",
-    "subtitle": "발리로 바꾸기 전에 확인할 무릎 증상과 진료 신호",
-    "mainKeyword": "무릎 통증",
-    "relatedKeywords": [
-      "무릎 통증",
-      "활동 조절",
-      "증상 기록",
-      "운동 복귀"
-    ],
+    "subtitle": "발리로 바꾸기 전에 보는 NHS·Mayo Clinic 기준 연습 전 체크리스트",
+    "mainKeyword": "무릎 통증 연습",
+    "relatedKeywords": ["무릎 통증","연습 전 체크리스트","활동 조절","진료 기준"],
     "accentColors": [
       "#ea580c",
       "#fff7ed"
     ],
-    "excerpt": "무릎이 뻐근한 날에는 발리가 더 안전하다고 단정하지 말고, 증상과 움직임을 먼저 확인하세요.",
+    "excerpt": "무릎이 뻐근한 날, 발리가 더 안전하다고 단정하기 전에 코트에 가기 전 확인할 질문을 NHS·Mayo Clinic 진료 기준으로 정리했습니다. 해당 항목이 있으면 연습보다 상담이 먼저입니다.",
     "badge": "예약 건강",
     "category": "부상 예방",
     "date": "2026-08-11",
     "scheduledAt": "2026-08-11T00:10:00+09:00",
     "readTime": "4분",
+    updatedAt: "2026-12-25T06:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },
   {
     "id": "tf-title100-injury-recovery-077",
     "slug": "tf-title100-injury-recovery-077",
-    "tags": [
-      "어깨가 무거운",
-      "부상 예방",
-      "테니스 엘보",
-      "무릎 부담",
-      "어깨 통증",
-      "회복 루틴",
-      "서브",
-      "연습을"
-    ],
-    "title": "어깨가 무거운 날 서브 연습을 완전히 쉬어야 할까",
-    "subtitle": "어깨가 무거운에서 흔들리는 장면을 테니스 엘보와 무릎 부담 기준으로 나누기",
-    "mainKeyword": "어깨가 무거운",
-    "relatedKeywords": [
-      "부상 예방",
-      "테니스 엘보",
-      "무릎 부담",
-      "어깨 통증",
-      "회복 루틴",
-      "서브",
-      "연습을",
-      "완전히"
-    ],
+    "tags": ["어깨 통증","서브","연습 조절","진료 기준"],
+    "title": "어깨가 무거운 날 서브 연습을 완전히 쉬어야 할까: 오늘의 결정표",
+    "subtitle": "NHS·Mayo Clinic 기준으로 정하는 서브 여부와 진료가 필요한 신호",
+    "mainKeyword": "어깨 통증 서브",
+    "relatedKeywords": ["어깨 통증","서브","연습 조절","진료 기준"],
     "accentColors": [
       "#be123c",
       "#fff1f2"
     ],
-    "excerpt": "어깨가 무거운 기준으로 테니스 엘보, 무릎 부담, 어깨 통증를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "어깨가 무거운 날 서브를 평소대로 칠지, 완전히 쉴지 고민될 때 NHS·Mayo Clinic 원칙으로 정하는 결정표입니다. 서브 중 아프면 그날 서브는 멈추고, 119·응급·진료 신호를 함께 확인하세요.",
     "badge": "예약 건강",
     "category": "부상 예방",
     "date": "2026-08-11",
     "scheduledAt": "2026-08-11T05:10:00+09:00",
     "readTime": "9분",
+    updatedAt: "2026-12-25T06:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },
@@ -3021,78 +2946,44 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-injury-recovery-079",
     "slug": "tf-title100-injury-recovery-079",
-    "tags": [
-      "허리 피로가",
-      "부상 예방",
-      "테니스 엘보",
-      "무릎 부담",
-      "어깨 통증",
-      "회복 루틴",
-      "쌓일",
-      "백핸드보다"
-    ],
-    "title": "허리 피로가 쌓일 때 백핸드보다 서브에서 먼저 신호가 온다",
-    "subtitle": "허리 피로가 실수를 반복하는 동호인을 위한 테니스 엘보·무릎 부담 판단법",
-    "mainKeyword": "허리 피로가",
-    "relatedKeywords": [
-      "부상 예방",
-      "테니스 엘보",
-      "무릎 부담",
-      "어깨 통증",
-      "회복 루틴",
-      "쌓일",
-      "백핸드보다",
-      "서브에서"
-    ],
+    "tags": ["허리 통증","경기 기록","서브","진료 기준"],
+    "title": "허리가 피로한 날 경기 기록법: 서브·백핸드에서 느낀 변화와 진료 기준",
+    "subtitle": "어느 샷 탓인지 추측하기 전에 남길 기록 칸과 NHS·Mayo Clinic 진료 기준",
+    "mainKeyword": "허리 통증 테니스 기록",
+    "relatedKeywords": ["허리 통증","경기 기록","서브","진료 기준"],
     "accentColors": [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "허리 피로가 기준으로 테니스 엘보, 무릎 부담, 어깨 통증를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "허리가 피로한 날 경기 뒤 5분 동안 적을 기록 칸을 정리했습니다. 몇 칸은 NHS 진료 기준과 연결했고, 999·119와 응급 진료가 필요한 신호도 NHS·Mayo Clinic 원문대로 옮겼습니다.",
     "badge": "예약 건강",
     "category": "부상 예방",
     "date": "2026-08-11",
     "scheduledAt": "2026-08-11T15:10:00+09:00",
     "readTime": "9분",
+    updatedAt: "2026-12-25T06:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },
   {
     "id": "tf-title100-injury-recovery-080",
     "slug": "tf-title100-injury-recovery-080",
-    "tags": [
-      "회복일에도 있는",
-      "부상 예방",
-      "테니스 엘보",
-      "무릎 부담",
-      "어깨 통증",
-      "회복 루틴",
-      "테니스",
-      "감각"
-    ],
-    "title": "회복일에도 할 수 있는 테니스 감각 유지 연습",
-    "subtitle": "회복일에도 있는을 경기 운영으로 연결하는 테니스 엘보 관찰과 무릎 부담 체크",
-    "mainKeyword": "회복일에도 있는",
-    "relatedKeywords": [
-      "부상 예방",
-      "테니스 엘보",
-      "무릎 부담",
-      "어깨 통증",
-      "회복 루틴",
-      "테니스",
-      "감각",
-      "유지"
-    ],
+    "tags": ["회복일","감각 유지","부상 관리","진료 기준"],
+    "title": "회복일 20분 테니스 감각 유지 루틴: 공은 가볍게, 멈춤 기준은 분명하게",
+    "subtitle": "상대와 공을 주고받지 않는 회복일 루틴과 NHS 기준 진료 신호",
+    "mainKeyword": "회복일 테니스",
+    "relatedKeywords": ["회복일","감각 유지","부상 관리","진료 기준"],
     "accentColors": [
       "#2563eb",
       "#eff6ff"
     ],
-    "excerpt": "회복일에도 있는 기준으로 테니스 엘보, 무릎 부담, 어깨 통증를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "쉬는 날에도 라켓 감각과 기록 습관을 이어가고 싶은 동호인을 위한 20분 예시 루틴입니다. 통증이 생기면 멈추고, 다친 곳이 있으면 루틴 대신 NHS PRICE와 진료 기준을 따르세요.",
     "badge": "예약 건강",
     "category": "부상 예방",
     "date": "2026-08-11",
     "scheduledAt": "2026-08-11T20:10:00+09:00",
     "readTime": "9분",
+    updatedAt: "2026-12-25T06:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },

@@ -1,0 +1,161 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T05:02:05+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/tf-title100-injury-recovery-075, -076, -077, -079, -080, /blog/elbow-discomfort-session-record (tennis_friends working tree, content/risky-batch-60; rendered output checked by loading allBlogPosts and blogContentMap with jiti)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음(2026-12-25 KST): NHS tennis elbow, knee pain, shoulder pain, back pain, sprains and strains; Mayo Clinic when-to-see-a-doctor(elbow, knee, shoulder, back)와 Mayo knee pain symptoms-causes; AAOS OrthoInfo tennis elbow(원인·위험 요인·진단·비수술 치료); MedlinePlus elbow pain(연락 기준·진료 질문·검토일). Mayo elbow 페이지는 저장본(2026-12-09)으로 열렸고 요약형으로 받아 항목 구조를 대조함. 열지 못한 자료 없음.",
+  "items": [
+    {
+      "route": "/blog/tf-title100-injury-recovery-075",
+      "contentHash": "d293ce5218875b9f6a73d54ef34fb8df94d8c44287f4aef60a0f3584cf8262ea",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "멈춤 규칙(연습 중 통증이 생기면 강도를 낮추지 말고 그날 멈춤)이 요약·표·FAQ에서 일관됩니다.",
+        "Mayo Clinic 팔꿈치 통증 세 단계 진료 기준을 원문의 and/or 구조대로 옮겼습니다(심한 통증·부기·멍은 묶어 두고, 움직임 문제는 -거나로 분리).",
+        "NHS 2주 기준의 시작점(쉬고 자가 관리를 최소 2주 한 뒤)을 정확히 옮기고, 수치 기준이 없다는 점을 솔직히 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "왜 스윙 교정보다 연습량이 먼저인가 첫 문단, 순서표 2행 근거 칸",
+          "reason": "AAOS는 테니스·라켓 운동이 테니스 엘보를 '일으킬 수 있다'며 그라운드스트로크를 예로 들 뿐, '흔한 원인'이라고 꼽지는 않습니다. 근거를 조금 부풀렸습니다.",
+          "fix": "'AAOS는 테니스 같은 라켓 운동이 원인이 될 수 있다며 그라운드스트로크를 예로 듭니다'로 고치고, 표 2행 근거도 'AAOS: 그라운드스트로크를 예로 듦'으로 맞추세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요 마지막 문단",
+          "reason": "2주 기준이 응급·빠른 진료 신호가 없을 때라고만 적어, Mayo의 예약 진료 신호(쉬고 있을 때도 아픔, 점점 심해지는 붉어짐·부기·통증)가 있을 때도 2주를 채워야 하는지 독자가 헷갈릴 수 있습니다.",
+          "fix": "'예약 진료 신호에 해당하면 2주를 채우지 말고 진료 예약을 잡으세요' 한 문장을 더하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs_elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-25T05:00:10+09:00",
+          "claims": [
+            "악화 활동 피하거나 줄이기",
+            "자가 관리 목록(파라세타몰·소염 젤, 이부프로펜 젤 사용 중 흡연·불꽃 금지, 냉·온찜질 2~3시간마다 최대 20분, 굽혔다 펴기, 약국 전완 스트랩·보호대)",
+            "쉬고 자가 관리를 최소 2주 해도 아프면 GP",
+            "2024-05-31 검토, 다음 검토 2027-05-31"
+          ]
+        },
+        {
+          "id": "aaos",
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis",
+          "official": true,
+          "checkedAt": "2026-12-25T05:00:10+09:00",
+          "claims": [
+            "ECRB가 외측상과에 붙는 부위",
+            "서서히 시작해 몇 주~몇 달 악화, 대개 특정 부상 없음",
+            "라켓 운동이 원인이 될 수 있음(그라운드스트로크 예시)",
+            "부적절한 스트로크 기술·장비가 위험 요인",
+            "비수술: 몇 주 휴식, 약, 물리·작업치료, 전완 뒤쪽 보호대(근육·힘줄을 쉬게 함), 장비 점검 권유",
+            "검토일 표기 없음"
+          ]
+        },
+        {
+          "id": "mayo_elbow",
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/when-to-see-doctor/sym-20050874",
+          "official": true,
+          "checkedAt": "2026-12-25T05:00:10+09:00",
+          "claims": [
+            "응급실 2항목, 가능한 한 빨리 3항목, 예약 3항목",
+            "2023-04-29"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 /blog/tennis-elbow-early-warning-signs 존재, 2026-05-17 발행(이 글 2026-08-10보다 앞섬), 저품질 목록에 없음.",
+        "jiti로 allBlogPosts·blogContentMap을 불러 확인: 메타는 blog-posts-aw-title100.js, 본문은 part26 새 항목이 렌더됩니다. 인라인 FAQ(<h2>자주 묻는 질문</h2>+details 3개)와 faq 필드가 문항·답이 완전히 같고, prepareInlineFaq가 감지해 FAQSection 중복 렌더가 없습니다.",
+        "메타데이터 updatedAt이 2026-12-25T06:00:00+09:00으로, 검수 시각(2026-12-25 05시대 KST)보다 미래입니다. 통합 시 실제 반영 시각으로 바꾸세요(본문 점수에는 반영하지 않음)."
+      ]
+    },
+    {
+      "route": "/blog/tf-title100-injury-recovery-077",
+      "contentHash": "33459761d76c58d3b57b3bd0e42d71c9cb00cc67aaf531c1f5d13cc5609967c2",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS의 '완전히 쓰지 말 것'과 '악화 활동 계속하지 말 것'을 함께 제시해, 서브를 쉬는 것과 어깨를 아예 안 쓰는 것을 구분했습니다.",
+        "NHS 111 9항목, Mayo 119(심장)·외상 후 응급 4항목·예약 5항목을 원문 and/or 구조대로 빠짐없이 옮겼습니다(압통과 열감은 묶음, 쓰지 못하거나 팔을 못 듦은 -거나).",
+        "NHS 2주 기준과 페이지 검토일 경과를 정확히 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "NHS가 말하는 '할 것'과 '하지 말 것' 할 것 목록",
+          "reason": "NHS는 냉동 완두콩을 '하루 3번, 최대 20분'이라고 적는데 '하루 최대 3번'으로 옮겨 횟수 표현을 바꿨습니다.",
+          "fix": "'하루 3번, 한 번에 최대 20분'으로 고치세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "오늘 서브를 어떻게 할지 정하는 표",
+          "reason": "서브 외 다른 샷·연습 전체를 어떻게 할지는 2행 괄호 한 줄뿐이라, 서브를 쉬는 날 나머지 연습을 정하는 기준이 얇습니다.",
+          "fix": "'서브를 쉬는 날 다른 샷도 아프면 연습 전체 중단'을 별도 행이나 문장으로 분명히 하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs_shoulder",
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-25T05:00:10+09:00",
+          "claims": [
+            "할 것(활동 유지·부드럽게 움직이기, 6~8주 어깨 운동, 진통제, 냉찜질 하루 3번 최대 20분)",
+            "하지 말 것(완전히 쓰지 않기, 악화 활동, 스스로 만든 격한 운동·무거운 기구)",
+            "보통 2주 해야 줄기 시작",
+            "GP 2항목, 급한 GP·111 9항목, 심각한 문제 신호 문장",
+            "2023-05-22 검토, 다음 검토 2026-05-22"
+          ]
+        },
+        {
+          "id": "mayo_shoulder",
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "official": true,
+          "checkedAt": "2026-12-25T05:00:10+09:00",
+          "claims": [
+            "911 3항목(숨쉬기 힘듦·가슴 조임·땀)",
+            "넘어짐·사고 시 다른 사람 차로 응급실, 긴급 4항목",
+            "예약 5항목",
+            "자가 관리: 통증을 일으키거나 악화시키는 방식으로 쓰지 않기",
+            "2023-08-31"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 /blog/tennis-shoulder-serve-volume 존재, 2026-05-20 발행(이 글 2026-08-11보다 앞섬; 작성자 노트의 05-21과 하루 차이), 저품질 목록에 없음.",
+        "렌더 확인: 메타 blog-posts-aw-title100.js, 본문 part26 새 항목. 인라인 FAQ와 faq 필드 일치.",
+        "메타데이터 updatedAt이 2026-12-25T06:00:00+09:00으로, 검수 시각(2026-12-25 05시대 KST)보다 미래입니다. 통합 시 실제 반영 시각으로 바꾸세요(본문 점수에는 반영하지 않음)."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T05:02:05+09:00",
+  "postReviewEdits": []
+}
