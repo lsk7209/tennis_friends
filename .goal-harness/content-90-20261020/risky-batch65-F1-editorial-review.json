@@ -1,0 +1,124 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T08:05:03+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/aw-271-injury-injury-20, /blog/aw-145-recovery-5 (part26-quality-rewrites.ts + blog-posts-aw-300.js), /blog/tennis-wrist-knee-pain-care, /blog/tennis-injury-prevention-stretching, /blog/tennis-hard-court-recovery-guide (src/app/blog/<slug>/page.tsx + blog-posts.js seeds), branch content/risky-batch-65 working tree",
+  "sourceAccess": "WebFetch로 직접 재확인: NHS Tennis elbow, Sprains and strains, Wrist pain, Knee pain; AAOS OrthoInfo Tennis Injury Prevention, Tennis Elbow; Mayo Clinic Stretching; Cleveland Clinic DOMS; Sports Medicine Australia Tennis. 일부 페이지는 도구 인용 길이 제한(125자)으로 항목별 짧은 인용과 요약으로 확인했고, 진료 기준 문장은 항목별 원문 인용으로 재확인함. 열지 못한 출처 없음.",
+  "items": [
+    {
+      "route": "/blog/aw-271-injury-injury-20",
+      "contentHash": "1a5bee934d03424f67ea75f9fe631afd37c2cbead3c6a3d482c28865158fabfc",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 테니스 엘보 증상·자가관리·2주 GP 기준·6주 물리치료 문장이 원문과 일치하고, GP 기준을 넓히거나 좁히지 않았습니다.",
+        "AAOS 워밍업(팔벌려뛰기·고정식 자전거·제자리 걷기나 뛰기 3~5분, 30초 유지)과 Mayo Clinic 스트레칭 문장(워밍업 대신 쓰지 않기, 반동 금지, 아프면 너무 늘린 것, 과사용 부상은 막지 못함)을 정확히 옮겼습니다.",
+        "보호대·밴드·스트레칭이 예방한다는 주장이 없고, 치는 도중 통증이 나면 그날 그만둔다는 원칙이 요약·표·본문·FAQ·하이라이트·목록 카드에서 일관됩니다.",
+        "본문 FAQ 3개와 faq 데이터가 글자 단위로 일치하고, 표에 caption과 scope가 있으며 편집부 예시 단계가 근거 칸에 명시돼 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "이럴 땐 진료를 받으세요 / 마지막 문단",
+          "reason": "갑자기 다친 경우를 \"'뚝' 하는 소리와 함께 갑자기 다쳤거나 팔 모양이 변했다면\"으로만 안내하고 NHS 염좌·근육 손상 111·999 목록은 원문 확인으로 넘겨, 심한 통증·붓기만 있는 독자는 바로 판단하기 어렵습니다(FAQ는 '갑자기 다친 경우'로 넓게 안내해 오류는 아님).",
+          "fix": "문장을 '치는 도중 갑자기 다쳤다면 그날은 그만두고 NHS 염좌·근육 손상 안내의 111·999 기준을 확인하세요'로 넓히거나, 다른 글처럼 111·999 목록과 각주를 그대로 옮기세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "20분 루틴 시간표",
+          "reason": "미니 테니스·랠리 단계와 '통증 2번 이상' 확인 기준은 편집부 예시뿐이라 테니스 특화 근거의 깊이가 제한적입니다(명시는 되어 있음).",
+          "fix": "편집부 예시임을 유지하되, 단계별로 무엇을 관찰하는지(쥘 때, 백핸드 임팩트 때 등) 한 줄씩 보강하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-te",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-25T08:05:03+09:00",
+          "claims": [
+            "바깥쪽 통증과 악화 동작·동반 증상",
+            "통증 범위(가벼운 불편~수면 방해)",
+            "자가관리 5가지와 약국 판매 보호대",
+            "몇 주·1년 이상",
+            "2주 후 GP",
+            "6주 후 물리치료"
+          ]
+        },
+        {
+          "id": "aaos-te",
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "official": true,
+          "checkedAt": "2026-12-25T08:05:03+09:00",
+          "claims": [
+            "서서히 시작·몇 주~몇 달·특정 부상 없음",
+            "라켓 쥐기에서 악화·약한 쥐는 힘",
+            "휴식이 첫 단계·몇 주간 활동 감소",
+            "라켓 스포츠 장비 점검 권유",
+            "전완 뒤쪽 보호대의 증상 완화"
+          ]
+        },
+        {
+          "id": "aaos-ip",
+          "url": "https://www.orthoinfo.org/staying-healthy/sports-injury-prevention/tennis-injury-prevention",
+          "official": true,
+          "checkedAt": "2026-12-25T08:05:03+09:00",
+          "claims": [
+            "팔벌려뛰기·고정식 자전거·제자리 걷기나 뛰기 3~5분",
+            "30초 유지"
+          ]
+        },
+        {
+          "id": "mayo",
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "official": true,
+          "checkedAt": "2026-12-25T08:05:03+09:00",
+          "claims": [
+            "워밍업 대신 스트레칭하지 않기",
+            "반동 금지",
+            "아프면 너무 늘린 것",
+            "과사용 부상은 막지 못함"
+          ]
+        },
+        {
+          "id": "sma",
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "official": true,
+          "checkedAt": "2026-12-25T08:05:03+09:00",
+          "claims": [
+            "팔·어깨 부상 선수의 라켓·스트링 텐션 전문가 조언",
+            "1999/2008"
+          ]
+        },
+        {
+          "id": "nhs-ss",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-25T08:05:03+09:00",
+          "claims": [
+            "111·999 기준이 있는 페이지로의 안내"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "part26-quality-rewrites.ts 새 항목이 index.ts에서 마지막으로 펼쳐져 렌더링됨을 확인. 목록 카드(blog-posts-aw-300.js) 제목·요약·태그가 본문과 일치.",
+        "NHS 테니스 엘보 페이지에는 111·999 목록이 없음을 확인(원문과 일치).",
+        "LOW_QUALITY_BLOG_SLUGS에 남아 noindex 상태임."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T08:05:03+09:00",
+  "postReviewEdits": []
+}

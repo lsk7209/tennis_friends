@@ -63,13 +63,13 @@ const scheduledPostSeeds = [
   },
   {
     id: "winter-tennis-training",
-    title: "겨울 테니스 훈련법 — 부상 없이 감각 유지하기",
-    excerpt:
-      "추운 날 테니스는 더 세게 치는 훈련보다 체온, 관절 가동성, 짧은 랠리 품질을 지키는 방식으로 설계해야 합니다.",
+    title: "겨울 테니스 훈련법 — 추운 날 워밍업 순서와 멈출 신호",
+    excerpt: "AAOS 워밍업 안내와 Mayo Clinic 겨울 운동 안내를 바탕으로, 추운 날 테니스의 준비, 코트 진행 순서, 바로 멈춰야 할 동상·저체온 신호를 정리했습니다.",
     category: "건강 & 피트니스",
-    tags: ["겨울 테니스", "부상 예방", "실내 코트", "워밍업"],
+    tags: ["겨울 테니스", "워밍업", "추운 날 운동", "실내 코트"],
     date: "2026-05-03",
     scheduledAt: "2026-05-03T14:00:00+09:00",
+    updatedAt: "2026-12-25T09:00:00+09:00",
   },
   {
     id: "tennis-mental-techniques",
@@ -173,13 +173,13 @@ const scheduledPostSeeds = [
   },
   {
     id: "tennis-elbow-prevention",
-    title: "테니스 엘보 예방 — 통증 전 체크해야 할 6가지",
-    excerpt:
-      "엘보 통증은 갑자기 생기는 것처럼 보여도 스트링, 그립, 임팩트 지연, 회복 부족이 누적된 결과인 경우가 많습니다.",
+    title: "테니스 엘보 위험 요인 점검 — 공식 자료가 꼽는 6가지",
+    excerpt: "테니스 엘보를 확실히 막는 방법은 없습니다. Mayo Clinic·AAOS·NHS가 꼽는 위험 요인을 6가지 점검 항목으로 정리하고, 치다가 아프면 그날 멈추는 기준과 진료 기준을 담았습니다.",
     category: "건강 & 피트니스",
-    tags: ["테니스 엘보", "팔꿈치 통증", "부상 예방", "스트레칭"],
+    tags: ["테니스 엘보", "팔꿈치 통증", "위험 요인", "부상 예방"],
     date: "2026-05-05",
     scheduledAt: "2026-05-05T21:00:00+09:00",
+    updatedAt: "2026-12-25T09:00:00+09:00",
   },
   {
     id: "clay-season-preparation-korea",
@@ -4643,9 +4643,9 @@ export const allBlogPosts = [
   {
     id: "tennis-tennis-elbow-early-signs",
     slug: "tennis-tennis-elbow-early-signs",
-    tags: ["테니스 엘보", "부상 예방", "재활"],
-    title: "테니스 엘보 조기 발견 체크리스트",
-    excerpt: "동호인 50%가 겪는 테니스 엘보 — 초기 신호와 예방 장비 세팅.",
+    tags: ["테니스 엘보", "초기 신호", "통증 기록", "진료 기준"],
+    title: "테니스 엘보 조기 발견 체크리스트 — 14일 기록표와 진료 기준",
+    excerpt: "테니스 엘보는 서서히 시작됩니다. NHS·Mayo Clinic이 드는 증상으로 만든 14일 기록표와, 기다리지 말고 진료를 받아야 할 신호를 정리했습니다.",
     badge: "신규",
     category: "부상 관리",
     date: "2026-04-24",
@@ -4654,6 +4654,7 @@ export const allBlogPosts = [
       "bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300",
     categoryColor:
       "bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300",
+    updatedAt: "2026-12-25T09:00:00+09:00",
   },
   {
     id: "tennis-second-serve-strategy",
@@ -4836,10 +4837,9 @@ export const allBlogPosts = [
   {
     id: "tennis-injury-prevention-stretching",
     slug: "tennis-injury-prevention-stretching",
-    tags: ["부상 예방", "스트레칭", "테니스 엘보", "어깨 부상", "무릎"],
-    title: "테니스 부상 예방 스트레칭 — 어깨·팔꿈치·무릎 보호",
-    excerpt:
-      "테니스 부상 예방 스트레칭 — 어깨·팔꿈치·무릎 보호에 대한 전문 가이드. 실전에서 바로 적용할 수 있는 테니스 기술을 상세히 설명합니다.",
+    tags: ["워밍업", "스트레칭", "경기 전 루틴", "부상 관리"],
+    title: "테니스 전 워밍업과 스트레칭: 순서, 유지 시간, 그리고 한계",
+    excerpt: "테니스 전에는 3~5분 몸을 데운 뒤 반동 없이 스트레칭하는 순서를 AAOS·Mayo Clinic 자료로 정리했습니다. 스트레칭이 어깨·팔꿈치·무릎 부상을 막아 준다고 약속하지 않으며, 아프면 멈추는 기준을 함께 담았습니다.",
     badge: "최신 글",
     category: "부상 예방",
     date: "2026-04-20",
@@ -4848,6 +4848,7 @@ export const allBlogPosts = [
       "bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300",
     categoryColor:
       "bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300",
+    updatedAt: "2026-12-25T09:00:00+09:00",
   },
   {
     id: "tennis-fitness-training-guide",
@@ -5057,9 +5058,8 @@ export const allBlogPosts = [
   {
     id: "tennis-hard-court-recovery-guide",
     slug: "tennis-hard-court-recovery-guide",
-    title: "하드코트 경기 후 회복 가이드",
-    excerpt:
-      "하드코트에서 누적되는 충격을 줄이기 위한 회복 루틴과 관리 포인트를 정리했습니다.",
+    title: "하드코트 경기 뒤 몸 점검표: 그날 밤부터 일주일까지",
+    excerpt: "하드코트에서 친 뒤 그날 밤, 다음 날, 5일 이후에 확인할 것을 NHS·Cleveland Clinic·AAOS 자료로 정리했습니다. 회복을 앞당긴다고 약속하지 않으며, 다쳤을 때의 NHS 진료 기준을 함께 담았습니다.",
     badge: "신규",
     category: "테니스 회복",
     date: "2026-03-07",
@@ -5068,6 +5068,8 @@ export const allBlogPosts = [
       "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     categoryColor:
       "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    tags: ["하드코트", "경기 후 점검", "근육통", "테니스 회복"],
+    updatedAt: "2026-12-25T09:00:00+09:00",
   },
   {
     id: "tennis-grass-court-movement-guide",
@@ -5722,10 +5724,9 @@ export const allBlogPosts = [
   {
     id: "tennis-wrist-knee-pain-care",
     slug: "tennis-wrist-knee-pain-care",
-    tags: ["테니스 지식"],
-    title: "테니스 엘보 외의 부상: 손목 및 무릎 통증 관리",
-    excerpt:
-      "TFCC 손상부터 슬개건염까지. 테니스 동호인을 괴롭히는 손목과 무릎 통증의 원인과 예방 스트레칭.",
+    tags: ["손목 통증", "무릎 통증", "진료 기준", "테니스 부상"],
+    title: "테니스 후 손목·무릎 통증: NHS 기준으로 보는 자가관리와 진료 신호",
+    excerpt: "테니스를 친 뒤 손목이나 무릎이 아플 때 NHS가 안내하는 자가관리와 진료 기준을 부위별 표로 정리했습니다. 원인을 진단하거나 보호대·스트레칭으로 막아 준다고 약속하지 않으며, 치는 도중 아프면 그날은 그만둡니다.",
     badge: "최신 글",
     category: "테니스 건강",
     date: "2026-01-24",
@@ -5733,6 +5734,7 @@ export const allBlogPosts = [
     badgeColor: "bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300",
     categoryColor:
       "bg-indigo-100 text-indigo-800 dark:bg-indigo-900 dark:text-indigo-300",
+    updatedAt: "2026-12-25T09:00:00+09:00",
   },
   {
     id: "tennis-post-exercise-nutrition",
