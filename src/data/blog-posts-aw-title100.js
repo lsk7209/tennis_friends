@@ -2577,18 +2577,9 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-equipment-067",
     "slug": "tf-title100-equipment-067",
-    "tags": [
-      "오버그립이 젖은",
-      "테니스 라켓",
-      "스트링",
-      "오버그립",
-      "테니스화",
-      "장비 관리",
-      "손목에",
-      "힘이"
-    ],
-    "title": "오버그립이 젖은 날 손목에 힘이 들어가는 과정",
-    "subtitle": "오버그립이 젖은 실수를 반복하는 동호인을 위한 스트링·오버그립 판단법",
+    "tags": ["오버그립","젖은 그립","장비 관리","손목","그립 사이즈"],
+    "title": "오버그립이 젖은 날, 손목에 힘이 들어갈 때 점검할 것",
+    "subtitle": "젖은 오버그립 점검표와 손목이 아플 때 멈출 기준",
     "mainKeyword": "오버그립이 젖은",
     "relatedKeywords": [
       "테니스 라켓",
@@ -2604,12 +2595,13 @@ export const articleWriterTitle100Posts = [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "오버그립이 젖은 기준으로 스트링, 오버그립, 테니스화를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "젖은 오버그립이 손목을 다치게 한다는 공식 자료는 없지만, 미끄러운 그립은 꽉 쥐게 만들 수 있습니다. 경기 전·중·후 점검표와 준비물을 정리했고, 치는 동안 손목이 아프면 멈추고 진료 기준을 확인하세요.",
     "badge": "예약 장비",
     "category": "장비 가이드",
     "date": "2026-08-09",
     "scheduledAt": "2026-08-09T03:10:00+09:00",
     "readTime": "9분",
+    updatedAt: "2026-12-25T05:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-300"
   },
@@ -2998,18 +2990,9 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-injury-recovery-078",
     "slug": "tf-title100-injury-recovery-078",
-    "tags": [
-      "손목 부담을",
-      "부상 예방",
-      "테니스 엘보",
-      "무릎 부담",
-      "어깨 통증",
-      "회복 루틴",
-      "줄이려면",
-      "임팩트"
-    ],
-    "title": "손목 부담을 줄이려면 임팩트 순간보다 준비 자세를 봐야 한다",
-    "subtitle": "손목 부담을를 고칠 때 테니스 엘보 선택과 무릎 부담 회복을 함께 보는 글",
+    "tags": ["손목 부담","준비 자세","타점","부상 예방","염좌 대처"],
+    "title": "손목 부담이 걱정될 때 준비 자세에서 점검할 것: 타점·몸통·비타구 팔",
+    "subtitle": "ITF 기술 원칙으로 본 준비 자세 점검과 염좌 대처·진료 기준",
     "mainKeyword": "손목 부담을",
     "relatedKeywords": [
       "부상 예방",
@@ -3025,12 +3008,13 @@ export const articleWriterTitle100Posts = [
       "#4d7c0f",
       "#f7fee7"
     ],
-    "excerpt": "손목 부담을 기준으로 테니스 엘보, 무릎 부담, 어깨 통증를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "ITF가 제시한 원칙(몸 앞 타점, 어깨·몸통으로 만드는 힘, 비타구 팔 균형, 워밍업)을 준비 자세 점검표로 옮겼습니다. 접질렸을 때 NHS PRICE 순서와 진료·119 기준도 함께 정리했습니다.",
     "badge": "예약 건강",
     "category": "부상 예방",
     "date": "2026-08-11",
     "scheduledAt": "2026-08-11T10:10:00+09:00",
     "readTime": "9분",
+    updatedAt: "2026-12-25T05:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },

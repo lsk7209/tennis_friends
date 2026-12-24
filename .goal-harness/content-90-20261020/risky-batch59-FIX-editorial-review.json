@@ -1,0 +1,392 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T04:38:04+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "수정 라운드 재리뷰 4개: /blog/tennis-elbow-load-management-practice-routine, /blog/aw-266-injury-grip-beginner, /blog/backhand-wrist-pain-posture-beginner-intermediate, /blog/tf-title100-equipment-067 (src/data/blog-content/part26-quality-rewrites.ts 끝부분 항목, proposal-FIX.json 대조)",
+  "sourceAccess": "2026-12-24~25 WebFetch로 직접 다시 읽음: NHS Wrist pain(머리말 'Non-urgent advice: See a GP if:'·'Urgent advice: Contact NHS 111 if:' 원문과 전 글머리, 저장 사본 2026-12-22 22:02 UTC — 캐시를 우회한 실시간 사본은 받을 수 없었음), Mayo Clinic Elbow pain(When to see a doctor 세 머리말·8개 항목, 2023-04-29, 저장 사본 2026-12-09), ITF Injury clinic tennis elbow(2022-04-27, Stage 2 여덟 단계와 앞뒤 문장), ITF Wrist Tendinopathy PDF(2019-11, 신전/굴곡 힘줄 문장 순서, 15분 워밍업, 그립 검사, 응급 처치, 의사 평가), ACSM Tennis Elbow PDF(Bauer·Tillman 2017), LTA grip sizes & overgrips(검지 검사, 작은 쪽, 습기 흡수, 교체 신호 4가지), NHS Tennis elbow(2024-05-31), AAOS OrthoInfo Tennis elbow, RJAH 환자 안내문 PDF(2025-04), Mayo Clinic Wrist pain(2024-11-19). AAOS De Quervain 페이지는 문구 변경이 없어 다시 열지 않음. 렌더·FAQ·내부 링크·게시 순서는 node(jiti)로 blogContentMap·allBlogPosts를 불러 확인(레포 수정 없음).",
+  "items": [
+    {
+      "route": "/blog/tennis-elbow-load-management-practice-routine",
+      "contentHash": "b84f15acf2a12a8edd4e3ebab70e0daa0d73983faa8cb0fc231d4d9717e02072",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 100,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "진료 기준이 Mayo Clinic 원문 순서(응급→가능한 한 빨리→예약)와 머리말 구조를 그대로 따르고, '가능한 한 빨리' 머리말의 조건을 없애 부상 없이 생긴 심한 붓기·손바닥 뒤집기 어려움도 해당한다고 밝혔습니다.",
+        "ITF Stage 2 여덟 단계를 원문대로 모두 적은 뒤 메뉴가 이를 어떻게 줄였는지(②·③ 통합, ⑧ 제외) 투명하게 밝혔고, 백핸드 제한을 메뉴표 두 행에 반영했습니다.",
+        "ACSM의 '활동 중단'과 이 글의 '그날 세션 종료' 규칙을 본문·표·FAQ·요약 모두에서 구분해 출처가 말하지 않은 처방을 출처에 돌리지 않습니다.",
+        "메뉴표가 넣는 조건·빼는 조건·근거를 한 줄씩 보여 주어 동호인이 그날 연습 구성을 바로 정할 수 있습니다."
+      ],
+      "deductions": [],
+      "sources": [
+        {
+          "id": "mayo-elbow-pain",
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "'Get medical help right away or go to the emergency room if you have:' 2개 항목(비정상 각도·심한 변형[특히 출혈·다른 부상 동반], 보이는 뼈)",
+            "'See your health care provider as soon as possible if you have:' 3개 항목(갑작스러운 부상[특히 snap/cracking], 'Severe pain, swelling and bruising around the joint', 움직임·팔 사용·손바닥 뒤집기 어려움) — 머리말에 조건 없음",
+            "'Make an appointment ...' 3개 항목",
+            "페이지 날짜 2023-04-29(저장 사본 2026-12-09)"
+          ]
+        },
+        {
+          "id": "itf-injury-clinic-tennis-elbow",
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "2022-04-27",
+            "Stage 2 여덟 단계 원문(② 'hitting only forehands and (double-handed) backhands', 느린 클레이 권장 / ③ flat·double-handed만, slice 점진, 'no topspin!' / ④ Volleys / ⑤ 'all types of backhands' / ⑥ Smash and service / ⑦ Practice match / ⑧ Match play)",
+            "'During Stage 2, it is important to pay close attention to timing and technique.'",
+            "'During tennis, hitting backhands usually provokes the pain.'",
+            "훈련 점진적 증가·준비운동·스트레칭, 새 압력구(오래된·젖은·무압구 피하기), 몸 앞·곧고 단단한 손목, 어깨·몸통 힘, 전완은 조절용"
+          ]
+        },
+        {
+          "id": "acsm-tennis-elbow",
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "Bauer·Tillman 2017",
+            "'If elbow pain is experienced, the activity should be suspended.'",
+            "'New activities should be started slowly and the intensity should be increased slowly.'",
+            "중립 손목, 양손 백핸드"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "'avoid or reduce activities that make your symptoms worse'",
+            "타자·마우스, 바느질·드라이버, 테니스·악기",
+            "'Non-urgent advice: See a GP if:' 'you still have elbow pain after resting your elbow and trying self-care treatments for at least 2 weeks'",
+            "검토 2024-05-31(다음 2027-05-31), 111 상자 없음"
+          ]
+        },
+        {
+          "id": "aaos-tennis-elbow",
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "'often worsened with forearm activity, such as holding a racquet, turning a wrench, or shaking hands'",
+            "'improper stroke technique and improper equipment may be risk factors'",
+            "'develop gradually', 검토 날짜 없음"
+          ]
+        },
+        {
+          "id": "rjah-tennis-elbow",
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "'You should not have any tingling in the arm or fingers - this would suggest some other condition' — 목(경추증)·손목(수근관) 신경 압박",
+            "'gradually increase activity'",
+            "2025년 4월 발행(검토 2028년 4월)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "1차 requiredFixes 3건 모두 반영 확인: (1) '가능한 한 빨리' 머리말 조건 삭제 + 응급 항목 맨 앞, (2) ITF Stage 2 백핸드 제한을 본문·메뉴표에 반영('한 손'이라는 원문에 없는 표현은 쓰지 않음), (3) 표의 ACSM 표기를 원문과 편집부 규칙으로 분리.",
+        "진료 문장 단어별 대조: 응급 두 항목은 원문 '또는' 구조와 '특히' 단서를 유지, '심한 통증과 붓기, 멍'은 원문 'Severe pain, swelling and bruising'의 and 묶음을 유지, '뒤의 두 가지는 다친 일 없이 생겼어도 마찬가지'는 원문 머리말에 조건이 없다는 점을 풀어 쓴 것으로 기준을 넓히거나 좁히지 않습니다. 예약 세 항목, NHS 2주, RJAH 따끔거림도 원문과 일치.",
+        "ITF ③의 'no topspin!'은 양손 백핸드 허용과 함께 쓰여 다소 모호하지만, 본문이 원문 표현을 그대로 옮겨 원문 이상으로 단정하지 않으므로 감점하지 않았습니다.",
+        "렌더 확인: node(jiti)로 blogContentMap·allBlogPosts 로드. part26 항목이 이기며 proposal-FIX의 content·summary·highlight·tags·faq와 글자 단위로 같고, 인라인 FAQ 3개와 faq 필드가 일치합니다. allBlogPosts에 이 slug는 1개, 게시 2026-06-22T19:00+09:00.",
+        "내부 링크 3개 모두 존재하고 먼저 게시됨: aw2-102(2026-05-01 21:00), common-mistakes(2026-06-22 14:00), beginner-checklist(2026-06-22 09:00).",
+        "내부 링크가 target=\"_blank\"로 열리는 것은 사이트 공통 패턴이라 감점하지 않았습니다."
+      ]
+    },
+    {
+      "route": "/blog/aw-266-injury-grip-beginner",
+      "contentHash": "e371e502aa0712f3bfa8f1a1f75b8834e492f0bc11d3ee82816b0a7f4592b0f0",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 100,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 111 목록 도입문에서 부상 전제를 없애고 '다친 일이 있었든, 서서히 아파졌든 마찬가지'라고 밝혀, 감염·감각 소실 같은 부상 무관 긴급 신호를 놓치지 않게 했습니다.",
+        "GP 목록의 고열 항목과 '아프고 따뜻하고 붓고 뻣뻣함' 항목을 원문처럼 함께 있어야 하는 조건으로 묶어 and/or 오류가 없습니다.",
+        "ITF가 아플 때 멈추라고 하지 않고 '아프지 않은 샷 위주'라고 한 사실을 FAQ에서 정확히 밝히고, 멈춤은 이 글의 원칙으로 분리했습니다.",
+        "중급자 절에 LTA 검지 검사 재확인과 '지나치게 꽉 쥐지 않고 단단히 잡기' 기준을 더해 표의 중급자 열을 실제로 확인하는 방법을 보여 줍니다."
+      ],
+      "deductions": [],
+      "sources": [
+        {
+          "id": "lta-grip-sizes",
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "자 측정법, 검지 검사('too much space ... too big; no space ... too small')",
+            "'If your measurement falls between two sizes, choose the smaller grip.'",
+            "'a poorly fitting grip can contribute to conditions like tennis elbow'",
+            "'hold the racket securely without excessive squeezing'",
+            "오버그립: 'improve comfort, absorb moisture' + 'slightly increase the handle size'",
+            "'Overgrips become less effective after prolonged moisture absorption.', 흡수형·태키 오버그립",
+            "'A grip may be too small if your fingertips press into your palm or the racket moves in your hand.'",
+            "교체 신호 4가지(Loss of tackiness: slippery / Visible wear and tear / Excessive sweat absorption / Reduced comfort), 교체 주기 수치 없음, 날짜 표기 없음(푸터 © 2026)"
+          ]
+        },
+        {
+          "id": "itf-wrist-tendinopathy",
+          "url": "https://m.itftennis.com/media/2294/injury-wrist-tendinopathy.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "신전 힘줄(척측)·양손 백핸드 비주력 손목",
+            "'The flexor tendon is also located lower down on the ulnar side of the wrist.' 바로 뒤 'This injury leads to complaints during serving and when hitting forehands and forehand volleys.'(굴곡 힘줄 설명)",
+            "'Tendon injuries are slow to heal and may take six weeks or more.'",
+            "'Stabilise the wrist with a wristband or tape'",
+            "'if you do not stop playing completely while the injury heals, hit mainly shots that do not hurt'",
+            "'In severe cases, or when in doubt, the player should have the injury evaluated by a physician'",
+            "워밍업·쿨다운 약 15분 'followed by mini-tennis', 짧은 크로스 백핸드 제한, 몸 앞 타점, 어깨·몸통 힘, 균형 팔, 코치와 상의 후 한 손 백핸드",
+            "'grip the racket lightly, as if you were shaking hands' + 새끼손가락 검사, 그립이 너무 굵거나 얇으면 꽉 쥐게 됨",
+            "2019년 11월"
+          ]
+        },
+        {
+          "id": "nhs-wrist-pain",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "머리말 'Non-urgent advice: See a GP if:' 7개 항목(고열 항목은 'wrist pain and also feel unwell with a high temperature' 하나의 조건, 'painful, warm, swollen and stiff' 함께)",
+            "머리말 'Urgent advice: Contact NHS 111 if:'(부상 전제 없음) 7개 글머리, 두 번째 글머리는 'faint, dizzy or sick from the pain, or ... unwell, hot, cold or shivery'로 본문이 둘로 나눈 것과 일치",
+            "'These might be signs of a broken wrist or an infection.'",
+            "'do not ... grip anything too tightly', 'Do not try to diagnose the cause of the pain yourself.'",
+            "Page last reviewed 5 November 2025, next review 5 November 2028"
+          ]
+        },
+        {
+          "id": "mayo-wrist-pain",
+          "url": "https://www.mayoclinic.org/diseases-conditions/wrist-pain/symptoms-causes/syc-20366213",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "'if pain and swelling last longer than a few days or become worse, see your healthcare professional'",
+            "반복 동작 예: 'hitting a tennis ball', 쉬지 않고 오래 할 때 위험",
+            "페이지 날짜 2024-11-19"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "1차 requiredFixes 5건 모두 반영 확인: 111 도입문 전제 삭제, 고열 항목 묶음, FAQ의 ITF 귀속 분리, 표 '그립 사이즈' 근거를 ITF(꽉 쥠)·LTA(테니스 엘보)로 분리, Wilson 언급 삭제(본문·FAQ·참고 자료 어디에도 없음). 감점 항목이던 진료 블록 복붙(도입문·순서를 글 주제에 맞춤), 중급자 절 깊이, 혹 항목 문장도 고쳐졌습니다.",
+        "NHS 머리말: 2026-12-24 WebFetch로 연 페이지는 'Urgent advice: Contact NHS 111 if:'이고 'urgent GP appointment' 문구는 없습니다. 다만 WebFetch가 준 것은 2026-12-22 22:02 UTC 저장 사본이며 캐시를 우회한 실시간 사본은 받을 수 없었습니다(페이지 검토일 2025-11-05, 다음 검토 2028-11-05라 바뀌었을 가능성은 낮음). 본문 '111에 연락하라고 안내합니다(긴급)'는 이 문구와 일치합니다.",
+        "NHS 111 두 번째 글머리('faint, dizzy or sick from the pain, or ... unwell, hot, cold or shivery')를 본문이 두 항목으로 나눈 것은 원문이 or로 이어져 있어 기준이 바뀌지 않습니다. 'you have diabetes'를 '손목 통증이 있으면서 당뇨병이 있다'로 쓴 것은 손목 통증 페이지 맥락이라 문제없습니다.",
+        "요약의 '저림이 있거나 2주 넘게 낫지 않으면 진료가 먼저'는 목록 전체가 아니라 예시이며 '만'으로 한정하지 않고 본문에 전체 목록이 있어 감점하지 않았습니다.",
+        "표 '초보가 놓치기 쉬운 점'의 '엔드캡 숫자'는 편집부 예시 열(표 아래에 편집부 예시라고 밝힘)이라 감점하지 않았습니다.",
+        "렌더 확인: part26 항목이 이기며 proposal-FIX 값과 글자 단위로 같습니다. 인라인 FAQ가 없고 faq 필드 4개가 페이지 FAQ 블록으로 렌더됩니다(hasInlineFaq=false). allBlogPosts에 이 slug 1개, 게시 2026-05-29T07:00+09:00.",
+        "내부 링크 aw2-116(2026-05-04 19:00)은 존재하고 먼저 게시됨."
+      ]
+    },
+    {
+      "route": "/blog/backhand-wrist-pain-posture-beginner-intermediate",
+      "contentHash": "aebdf141b7118c77fb00741dfa8119d857133dc0d2246cfcc52cafc5dfe28b43",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 100,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 원문 순서대로 신전 힘줄(양손 백핸드 비주력 손목)과 굴곡 힘줄(서브·포핸드·포핸드 발리 때 통증)을 나눠 설명해, 1차에서 지적된 설명 뒤섞임이 해소됐습니다.",
+        "회복 기간을 ITF 원문대로 '6주 이상 걸릴 수 있다'로 고쳐 본문·FAQ·참고 자료가 일치합니다.",
+        "111 목록 도입문이 '백핸드를 치다 다친 경우만이 아니라 다친 일 없이 생긴 경우에도 마찬가지'라고 밝혀 긴급 기준을 좁히지 않습니다.",
+        "백핸드 장면별 점검표가 ITF 원칙을 초보·중급 장면으로 옮기면서 편집부 예시임을 분명히 합니다."
+      ],
+      "deductions": [],
+      "sources": [
+        {
+          "id": "itf-wrist-tendinopathy",
+          "url": "https://m.itftennis.com/media/2294/injury-wrist-tendinopathy.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "신전 힘줄(척측)·양손 백핸드 비주력 손목",
+            "'The flexor tendon is also located lower down on the ulnar side of the wrist.' 바로 뒤 'This injury leads to complaints during serving and when hitting forehands and forehand volleys.'(굴곡 힘줄 설명)",
+            "'Tendon injuries are slow to heal and may take six weeks or more.'",
+            "'Stabilise the wrist with a wristband or tape'",
+            "'if you do not stop playing completely while the injury heals, hit mainly shots that do not hurt'",
+            "'In severe cases, or when in doubt, the player should have the injury evaluated by a physician'",
+            "워밍업·쿨다운 약 15분 'followed by mini-tennis', 짧은 크로스 백핸드 제한, 몸 앞 타점, 어깨·몸통 힘, 균형 팔, 코치와 상의 후 한 손 백핸드",
+            "'grip the racket lightly, as if you were shaking hands' + 새끼손가락 검사, 그립이 너무 굵거나 얇으면 꽉 쥐게 됨",
+            "2019년 11월"
+          ]
+        },
+        {
+          "id": "nhs-wrist-pain",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "머리말 'Non-urgent advice: See a GP if:' 7개 항목(고열 항목은 'wrist pain and also feel unwell with a high temperature' 하나의 조건, 'painful, warm, swollen and stiff' 함께)",
+            "머리말 'Urgent advice: Contact NHS 111 if:'(부상 전제 없음) 7개 글머리, 두 번째 글머리는 'faint, dizzy or sick from the pain, or ... unwell, hot, cold or shivery'로 본문이 둘로 나눈 것과 일치",
+            "'These might be signs of a broken wrist or an infection.'",
+            "'do not ... grip anything too tightly', 'Do not try to diagnose the cause of the pain yourself.'",
+            "Page last reviewed 5 November 2025, next review 5 November 2028"
+          ]
+        },
+        {
+          "id": "mayo-wrist-pain",
+          "url": "https://www.mayoclinic.org/diseases-conditions/wrist-pain/symptoms-causes/syc-20366213",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "'if pain and swelling last longer than a few days or become worse, see your healthcare professional'",
+            "반복 동작 예: 'hitting a tennis ball', 쉬지 않고 오래 할 때 위험",
+            "페이지 날짜 2024-11-19"
+          ]
+        },
+        {
+          "id": "aaos-de-quervain",
+          "url": "https://www.orthoinfo.org/bodypart/hand-wrist/de-quervains-tendinosis",
+          "official": true,
+          "checkedAt": "2026-12-24T00:00:00+09:00",
+          "claims": [
+            "엄지 쪽 손목 힘줄 문제(이번 라운드 문구 변경 없음 — 이번에 다시 열지 않고 1차 리뷰 확인분을 그대로 씀)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "1차 requiredFixes 4건 모두 반영 확인: 111 도입문 전제 삭제, 고열 항목 묶음, 서브·포핸드 통증을 굴곡 힘줄 설명으로 이동, '6주 이상 걸릴 수 있다'(본문·FAQ). 리뷰 메모였던 '임팩트 순간'도 삭제됐고, 진료 블록 도입문·순서가 글 주제(백핸드 때 반복되는 통증)에 맞춰졌습니다.",
+        "ITF 'Perform a complete warm-up ... for approximately 15 minutes each. This should be followed by mini-tennis.'를 '약 15분의 워밍업과 쿨다운, 이어서 미니 테니스'로 옮긴 것은 원문 구조와 같습니다. FAQ의 손목 밴드·테이프 고정, '심한 경우나 확실하지 않을 때 의사 평가'도 원문과 일치.",
+        "NHS 머리말·111 글머리 분할·당뇨 항목에 대한 판단은 aw-266 리뷰 메모와 같습니다(저장 사본 2026-12-22, 실시간 사본은 받지 못함).",
+        "AAOS 드퀘르벵 페이지는 이번 라운드 문구가 바뀌지 않아 다시 열지 않았고 1차 리뷰 확인분을 씁니다.",
+        "렌더 확인: part26 항목이 이기며 proposal-FIX 값과 글자 단위로 같습니다. 인라인 FAQ 없음, faq 필드 4개 렌더. allBlogPosts에 이 slug 1개, 게시 2026-05-12T23:00+09:00.",
+        "내부 링크 aw2-119(2026-05-05 10:00)는 존재하고 먼저 게시됨."
+      ]
+    },
+    {
+      "route": "/blog/tf-title100-equipment-067",
+      "contentHash": "956df2de71902ff71865efe1da60f5d2629604e9009b1f818e513f8b8f572fe3",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA의 오버그립 설명(편안함·습기 흡수·손잡이 조금 굵게)과 '오래 습기를 흡수하면 효과가 떨어진다'는 문장을 넣어 글 주제(젖은 오버그립)에 가장 직접 맞는 공식 근거를 갖췄습니다.",
+        "'얇은 그립' 오기를 고치고, '라켓이 손 안에서 움직이면 그립이 작은 것일 수 있다'를 LTA 원문처럼 신호로 정확히 옮겼습니다.",
+        "111 목록 도입문이 '라켓을 놓치며 다친 경우든, 다친 일 없이 생긴 경우든 마찬가지'라고 밝혀 긴급 기준을 좁히지 않고, GP 고열 항목도 원문처럼 묶었습니다.",
+        "공식 자료가 말하는 것과 말하지 않는 것을 나눠 젖은 그립과 부상의 인과를 단정하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "젖은 날 경기 전·중·후 점검표 캡션 / FAQ '오버그립은 얼마나 자주 갈아야 하나요?'",
+          "reason": "LTA 페이지에는 교체 주기 수치는 없지만 교체 신호 네 가지(Loss of tackiness: 그립이 미끄럽거나 잡기 어려움 / Visible wear and tear: 해짐·변색·얇아짐 / Excessive sweat absorption / Reduced comfort: 딱딱해지거나 납작해짐)가 명시돼 있습니다. 그런데 캡션은 '공식 교체 기준 아님', FAQ는 '닳아 반들반들하거나 젖어서 미끄러질 때 가는 것을 편집부 예시로 제안'이라고 해, 공식 자료가 실제로 말하는 내용을 편집부 예시로 낮춰 표기했습니다. 틀린 정보는 아니지만 근거 귀속이 정확하지 않습니다.",
+          "fix": "FAQ 답을 '공식 교체 주기(수치)는 없지만, LTA는 그립이 미끄럽거나 잡기 어려울 때, 해지거나 얇아졌을 때, 오래 땀을 흡수했을 때, 딱딱해지거나 납작해져 불편할 때를 교체 신호로 듭니다'로 고치고, 점검표 '경기 전'·'경기 중' 행의 근거에 LTA 교체 신호를 표기하세요(캡션은 '교체 주기는 공식 기준 없음'처럼 범위를 좁혀 쓰기)."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-grip-sizes",
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "자 측정법, 검지 검사('too much space ... too big; no space ... too small')",
+            "'If your measurement falls between two sizes, choose the smaller grip.'",
+            "'a poorly fitting grip can contribute to conditions like tennis elbow'",
+            "'hold the racket securely without excessive squeezing'",
+            "오버그립: 'improve comfort, absorb moisture' + 'slightly increase the handle size'",
+            "'Overgrips become less effective after prolonged moisture absorption.', 흡수형·태키 오버그립",
+            "'A grip may be too small if your fingertips press into your palm or the racket moves in your hand.'",
+            "교체 신호 4가지(Loss of tackiness: slippery / Visible wear and tear / Excessive sweat absorption / Reduced comfort), 교체 주기 수치 없음, 날짜 표기 없음(푸터 © 2026)"
+          ]
+        },
+        {
+          "id": "itf-wrist-tendinopathy",
+          "url": "https://m.itftennis.com/media/2294/injury-wrist-tendinopathy.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "신전 힘줄(척측)·양손 백핸드 비주력 손목",
+            "'The flexor tendon is also located lower down on the ulnar side of the wrist.' 바로 뒤 'This injury leads to complaints during serving and when hitting forehands and forehand volleys.'(굴곡 힘줄 설명)",
+            "'Tendon injuries are slow to heal and may take six weeks or more.'",
+            "'Stabilise the wrist with a wristband or tape'",
+            "'if you do not stop playing completely while the injury heals, hit mainly shots that do not hurt'",
+            "'In severe cases, or when in doubt, the player should have the injury evaluated by a physician'",
+            "워밍업·쿨다운 약 15분 'followed by mini-tennis', 짧은 크로스 백핸드 제한, 몸 앞 타점, 어깨·몸통 힘, 균형 팔, 코치와 상의 후 한 손 백핸드",
+            "'grip the racket lightly, as if you were shaking hands' + 새끼손가락 검사, 그립이 너무 굵거나 얇으면 꽉 쥐게 됨",
+            "2019년 11월"
+          ]
+        },
+        {
+          "id": "nhs-wrist-pain",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "머리말 'Non-urgent advice: See a GP if:' 7개 항목(고열 항목은 'wrist pain and also feel unwell with a high temperature' 하나의 조건, 'painful, warm, swollen and stiff' 함께)",
+            "머리말 'Urgent advice: Contact NHS 111 if:'(부상 전제 없음) 7개 글머리, 두 번째 글머리는 'faint, dizzy or sick from the pain, or ... unwell, hot, cold or shivery'로 본문이 둘로 나눈 것과 일치",
+            "'These might be signs of a broken wrist or an infection.'",
+            "'do not ... grip anything too tightly', 'Do not try to diagnose the cause of the pain yourself.'",
+            "Page last reviewed 5 November 2025, next review 5 November 2028"
+          ]
+        },
+        {
+          "id": "mayo-wrist-pain",
+          "url": "https://www.mayoclinic.org/diseases-conditions/wrist-pain/symptoms-causes/syc-20366213",
+          "official": true,
+          "checkedAt": "2026-12-25T04:30:00+09:00",
+          "claims": [
+            "'if pain and swelling last longer than a few days or become worse, see your healthcare professional'",
+            "반복 동작 예: 'hitting a tennis ball', 쉬지 않고 오래 할 때 위험",
+            "페이지 날짜 2024-11-19"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "1차 requiredFixes 3건 모두 반영 확인: 111 도입문 전제 삭제, 고열 항목 묶음, LTA '얇은 그립' 오기 수정과 습기 흡수 설명 추가. 감점 항목이던 진료 블록 복붙(도입문·순서 조정)과 혹 항목 문장도 고쳐졌습니다.",
+        "점검표 '겹칠수록 손잡이가 굵어진다(LTA)'는 LTA가 오버그립 한 겹이 손잡이를 조금 굵게 한다고만 하고 여러 겹은 다루지 않아 약간의 확장 해석이지만, 물리적으로 당연한 귀결이고 FAQ에서는 추론임을 밝혀 감점하지 않았습니다.",
+        "ITF 새끼손가락 검사의 '가볍게 쥐었을 때'는 원문 'grip the racket lightly, as if you were shaking hands'와 일치합니다.",
+        "메타 excerpt(blog-posts-aw-title100.js, 이번 수정 범위 밖)의 '미끄러운 그립은 꽉 쥐게 만들 수 있습니다'는 직접 근거가 있는 문장은 아니지만 '할 수 있습니다'로 완화돼 있고 본문이 동호인 경험담으로 구분해 감점하지 않았습니다. 다음 수정 때 '미끄러우면 손에 힘이 더 들어가기 쉽다는 이야기가 많습니다'처럼 경험담임을 밝히면 좋습니다.",
+        "NHS 머리말·111 글머리 분할·당뇨 항목에 대한 판단은 aw-266 리뷰 메모와 같습니다(저장 사본 2026-12-22, 실시간 사본은 받지 못함).",
+        "렌더 확인: part26 항목이 이기며 proposal-FIX 값과 글자 단위로 같습니다. 인라인 FAQ 없음, faq 필드 4개 렌더. allBlogPosts에 이 slug 1개, 게시 2026-08-09T03:10+09:00.",
+        "내부 링크 aw2-120(2026-05-05 15:00)은 존재하고 먼저 게시됨."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T04:38:04+09:00",
+  "postReviewEdits": []
+}
