@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:13:17.037Z",
+  "updatedAt": "2026-12-24T17:50:03.397Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -63939,12 +63939,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 56 knee author A (executor)",
+      "readerQuestion": "풋워크를 배운 지 몇 주 됐는데, 연습을 늘리기 전에 무릎과 관련해 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "6a5a7c78df2f85182bd6a9454ec6b872e4a2bfff9f06f77faa83cb1a487aa476",
@@ -63954,18 +63954,103 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "39784083721440262dbc82bb288fd028804a43fb62388edbba6f012a88a2f625",
-        "scores": {},
-        "score": null,
+        "contentHash": "fa3b50f7a937b2b1b462b25f1d4e5d01437d548898063b57534e369880835b73",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "증상: 계단·달리기·점프·쪼그려 앉기 중 통증, 오래 앉은 뒤 무릎 앞 통증",
+            "원인: 과사용, 갑작스러운 활동 변화, 신발·표면 변화, 대퇴사두근 약화·불균형",
+            "Stop doing the activities that make your knee hurt until your pain goes away; 저충격(고정 자전거·일립티컬·수영)",
+            "예방: 서서히 강도·시간 늘리기, 과거 아팠던 활동 줄이기",
+            "When To See a Doctor: 세 bullet(며칠 안에 나아지지 않음 / 움직이기 어려워짐 / 집에서의 조치가 도움이 안 됨), 앞에 조건 문장 없음",
+            "신발 깔창은 'your doctor may recommend' 비수술 치료 목록"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/knee-pain/symptoms-causes/syc-20350849",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "Get medical care right away if: 모양을 바꾸거나 서기·걷기 어렵게 하는 심한 부상 / 심한 붓기 / 열·무릎 주변 피부색 변화·몸이 매우 안 좋음",
+            "위험 요인: 과거 부상, 약한 근육, 점프·비틀기·강한 착지 종목(농구·스키·달리기)",
+            "예방: 허벅지 앞뒤 근력·스트레칭·균형, 활동 섞기, 올바른 동작, 맞는 신발, 주 며칠 저충격 운동",
+            "페이지 날짜 2026-11-30"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "자가관리(체중 덜 싣기, 얼음팩 2~3시간마다 최대 20분, 파라세타몰·이부프로펜)",
+            "Get advice from 111 now 다섯 항목(각각 별도 bullet, 다섯째 항목은 'very high temperature (or feel hot, cold or shivery) and have redness or heat')",
+            "See a GP if knee pain does not improve within a few weeks",
+            "검토 2023-12-21, 다음 검토 2026-12-21"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/knee-pain/basics/self-care/sym-20050688",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "major injury → urgent care/ER, 'You need urgent medical attention if' 다섯 항목",
+            "Make a medical appointment: forceful impact or injury, 또는 관절이 Badly swollen / Red / Warm and tender / Very painful",
+            "fever or other symptoms of sickness, minor ongoing pain, sleep/daily tasks",
+            "자가관리: rest, switch to low-impact movement, ice 15~20분, compression, elevation",
+            "게시 2023-08-18, 의학 검토 2023-05-05"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "3~5분 데우기, 30초 스트레칭, 차가운 근육이 더 다치기 쉬움",
+            "발목 부상 예방 위한 지지력 좋은 테니스화, 양말 두 켤레",
+            "딱딱한 코트 피하기, 허리 부상 예방용 heel inserts",
+            "Focus on Technique의 서브 자세 문장(목적 문장 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "하지(발목·무릎·허벅지) 부상이 가장 흔함, 만성 예: 무릎 힘줄 통증",
+            "위험 요인에 Inappropriate footwear",
+            "준비운동·스트레칭·정리운동, 신발 전문가 조언, 코트 점검, 자격 있는 코치",
+            "Stop playing if you experience an injury or illness; 완전 재활 뒤 복귀",
+            "1999년 작성, 2008년 갱신·재발간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T02:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json",
+        "contentHash": "fa3b50f7a937b2b1b462b25f1d4e5d01437d548898063b57534e369880835b73"
       },
       "checks": [],
       "deployment": {
@@ -63979,7 +64064,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -63989,12 +64074,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 56 knee author A (executor)",
+      "readerQuestion": "이미 테니스를 치고 있는데, 연습량을 늘리거나 쉬는 방식에서 무릎 부담을 키우는 실수는 무엇인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "dc10857880105944b1cfd28818b3177504aa84a89faff7c997bb93d154979560",
@@ -64004,18 +64089,78 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "dc5d222bec8ee263430f83d7ebf64bfd743b516218754b20a55d52a5cda2a89e",
-        "scores": {},
-        "score": null,
+        "contentHash": "a1523ad45273d7964f972cee4b682be3c7be2c85b2b165862621a867d3e87c87",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "증상: 계단·달리기·점프·쪼그려 앉기 중 통증, 오래 앉은 뒤 무릎 앞 통증",
+            "원인: 과사용, 갑작스러운 활동 변화, 신발·표면 변화, 대퇴사두근 약화·불균형",
+            "Stop doing the activities that make your knee hurt until your pain goes away; 저충격(고정 자전거·일립티컬·수영)",
+            "예방: 서서히 강도·시간 늘리기, 과거 아팠던 활동 줄이기",
+            "When To See a Doctor: 세 bullet(며칠 안에 나아지지 않음 / 움직이기 어려워짐 / 집에서의 조치가 도움이 안 됨), 앞에 조건 문장 없음",
+            "신발 깔창은 'your doctor may recommend' 비수술 치료 목록"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/knee-pain/symptoms-causes/syc-20350849",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "Get medical care right away if: 모양을 바꾸거나 서기·걷기 어렵게 하는 심한 부상 / 심한 붓기 / 열·무릎 주변 피부색 변화·몸이 매우 안 좋음",
+            "위험 요인: 과거 부상, 약한 근육, 점프·비틀기·강한 착지 종목(농구·스키·달리기)",
+            "예방: 허벅지 앞뒤 근력·스트레칭·균형, 활동 섞기, 올바른 동작, 맞는 신발, 주 며칠 저충격 운동",
+            "페이지 날짜 2026-11-30"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "자가관리(체중 덜 싣기, 얼음팩 2~3시간마다 최대 20분, 파라세타몰·이부프로펜)",
+            "Get advice from 111 now 다섯 항목(각각 별도 bullet, 다섯째 항목은 'very high temperature (or feel hot, cold or shivery) and have redness or heat')",
+            "See a GP if knee pain does not improve within a few weeks",
+            "검토 2023-12-21, 다음 검토 2026-12-21"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/knee-pain/basics/self-care/sym-20050688",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "major injury → urgent care/ER, 'You need urgent medical attention if' 다섯 항목",
+            "Make a medical appointment: forceful impact or injury, 또는 관절이 Badly swollen / Red / Warm and tender / Very painful",
+            "fever or other symptoms of sickness, minor ongoing pain, sleep/daily tasks",
+            "자가관리: rest, switch to low-impact movement, ice 15~20분, compression, elevation",
+            "게시 2023-08-18, 의학 검토 2023-05-05"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T02:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json",
+        "contentHash": "a1523ad45273d7964f972cee4b682be3c7be2c85b2b165862621a867d3e87c87"
       },
       "checks": [],
       "deployment": {
@@ -64029,7 +64174,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64039,12 +64184,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 56 knee author A (executor); Risky batch 56 fix author (executor)",
+      "readerQuestion": "초보든 중급자든 무릎이 불편한 날, 계속 칠지 쉴지 진료를 받을지 어떻게 비교해서 고르나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f245b234a28c7badc339106b24ed62514ff7eff20efd8c39363ed0d092b80432",
@@ -64054,18 +64199,89 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "9b84a0c477f4ea93a57035f406b5638b7e7c7fe66d29ee78a5e516acc9f8fc62",
-        "scores": {},
-        "score": null,
+        "contentHash": "01f1e0c2b6720af3cf5b84e227fb1454a99e26eae34d843e7a6e34d68547c50e",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "바로 111 상담 다섯 신호(매우 아픔 / 움직이지 못하거나 체중을 전혀 못 실음 / 심하게 붓거나 모양 변화 / 잠김·꺾임·아픈 딸깍거림, 아프지 않은 딸깍은 정상 / 고열 또는 뜨겁거나 춥거나 떨림과 함께 붉음·열감, 감염 신호일 수 있음)",
+            "몇 주 안에 나아지지 않으면 GP",
+            "체중 덜 싣기, 수건에 싼 얼음팩 2~3시간마다 최대 20분, 파라세타몰·이부프로펜",
+            "검토 2023-12-21, 다음 검토 2026-12-21"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/knee-pain/symptoms-causes/syc-20350849",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "바로 진료: 모양을 바꾸거나 서기·걷기 어렵게 하는 심한 부상 / 심한 붓기 / 열이나 무릎 주변 피부색 변화 또는 feel very ill",
+            "과거 부상이면 다시 아플 가능성",
+            "허벅지 앞뒤 근력·스트레칭·균형, 같은 동작 반복이 무릎에 무리(활동 섞기), 올바른 동작, 맞는 신발",
+            "계속되는 통증·관절염이면 주 며칠 수영·수중 에어로빅 등 저충격",
+            "페이지 날짜 2026-11-30"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/knee-pain/basics/self-care/sym-20050688",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "뚜렷한 외상 신호가 없고 일상생활을 할 수 있으면 자가관리부터",
+            "테니스 대신 자전거 같은 저충격 전환, 얼음 15~20분, 압박, 다리 올리기",
+            "1단계에서 빠진 신호(뚝 소리, 붉음, 따뜻하고 누르면 아픔, 잠·일상 방해)의 근거",
+            "2023-08-18 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "When To See a Doctor: 며칠 안에 나아지지 않음 / 움직이기 어려워짐 / 휴식·얼음·OTC 진통제가 도움 안 됨",
+            "아픈 활동은 통증이 사라질 때까지 멈추기, 고정 자전거·일립티컬·수영",
+            "예방: 철저한 준비운동, 강도·시간 서서히 늘리기, 예전에 아팠던 활동 줄이기(Reducing)",
+            "원인: 빈도·시간·강도의 갑작스러운 변화",
+            "검토 날짜 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "하지 부상이 가장 흔함",
+            "신발 전문가 조언, 코트 점검, Tennis Australia 자격 코치",
+            "부상이나 질병이 생기면 경기 중단",
+            "1999년 작성, 2008년 갱신·재발간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json",
+        "contentHash": "01f1e0c2b6720af3cf5b84e227fb1454a99e26eae34d843e7a6e34d68547c50e"
       },
       "checks": [],
       "deployment": {
@@ -64079,7 +64295,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64089,12 +64305,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 56 knee author A (executor)",
+      "readerQuestion": "무릎 부담을 생각하면 테니스화는 어떻게 고르고 언제 바꿔야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "8eeca7e7f20f55b71c09fd6a90c1b2d5a55653aa909b66aa0dc418ede4993c56",
@@ -64104,18 +64320,115 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "fec3dee7884b88c4c20f907b1c656b0b25bb2200d2927eb28cc7040f5b67fc7d",
-        "scores": {},
-        "score": null,
+        "contentHash": "e9151c5fe3e14ab1091d8a977267c5a92345527a337b4eb9a1eff871719fa4c4",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "하루 끝·운동 뒤 신어 보기, 같은 양말, 1/2인치 앞코 여유, toe box 발가락 움직일 공간, heel counter",
+            "코트화(농구·테니스·배구)는 모든 방향 안정성",
+            "러닝화: EVA 120마일 구조 손상, 500마일 충격흡수 45% 상실, 개월 기준 없음",
+            "작성·갱신 2024-07-08, 동료 검토 2025-04-09(저자 공개 링크)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "3~5분 데우기, 30초 스트레칭, 차가운 근육이 더 다치기 쉬움",
+            "발목 부상 예방 위한 지지력 좋은 테니스화, 양말 두 켤레",
+            "딱딱한 코트 피하기, 허리 부상 예방용 heel inserts",
+            "Focus on Technique의 서브 자세 문장(목적 문장 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/knee-pain/symptoms-causes/syc-20350849",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "Get medical care right away if: 모양을 바꾸거나 서기·걷기 어렵게 하는 심한 부상 / 심한 붓기 / 열·무릎 주변 피부색 변화·몸이 매우 안 좋음",
+            "위험 요인: 과거 부상, 약한 근육, 점프·비틀기·강한 착지 종목(농구·스키·달리기)",
+            "예방: 허벅지 앞뒤 근력·스트레칭·균형, 활동 섞기, 올바른 동작, 맞는 신발, 주 며칠 저충격 운동",
+            "페이지 날짜 2026-11-30"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "증상: 계단·달리기·점프·쪼그려 앉기 중 통증, 오래 앉은 뒤 무릎 앞 통증",
+            "원인: 과사용, 갑작스러운 활동 변화, 신발·표면 변화, 대퇴사두근 약화·불균형",
+            "Stop doing the activities that make your knee hurt until your pain goes away; 저충격(고정 자전거·일립티컬·수영)",
+            "예방: 서서히 강도·시간 늘리기, 과거 아팠던 활동 줄이기",
+            "When To See a Doctor: 세 bullet(며칠 안에 나아지지 않음 / 움직이기 어려워짐 / 집에서의 조치가 도움이 안 됨), 앞에 조건 문장 없음",
+            "신발 깔창은 'your doctor may recommend' 비수술 치료 목록"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "하지(발목·무릎·허벅지) 부상이 가장 흔함, 만성 예: 무릎 힘줄 통증",
+            "위험 요인에 Inappropriate footwear",
+            "준비운동·스트레칭·정리운동, 신발 전문가 조언, 코트 점검, 자격 있는 코치",
+            "Stop playing if you experience an injury or illness; 완전 재활 뒤 복귀",
+            "1999년 작성, 2008년 갱신·재발간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "자가관리(체중 덜 싣기, 얼음팩 2~3시간마다 최대 20분, 파라세타몰·이부프로펜)",
+            "Get advice from 111 now 다섯 항목(각각 별도 bullet, 다섯째 항목은 'very high temperature (or feel hot, cold or shivery) and have redness or heat')",
+            "See a GP if knee pain does not improve within a few weeks",
+            "검토 2023-12-21, 다음 검토 2026-12-21"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/knee-pain/basics/self-care/sym-20050688",
+          "checkedAt": "2026-12-25T02:40:00+09:00",
+          "claims": [
+            "major injury → urgent care/ER, 'You need urgent medical attention if' 다섯 항목",
+            "Make a medical appointment: forceful impact or injury, 또는 관절이 Badly swollen / Red / Warm and tender / Very painful",
+            "fever or other symptoms of sickness, minor ongoing pain, sleep/daily tasks",
+            "자가관리: rest, switch to low-impact movement, ice 15~20분, compression, elevation",
+            "게시 2023-08-18, 의학 검토 2023-05-05"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T02:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-A1-editorial-review.json",
+        "contentHash": "e9151c5fe3e14ab1091d8a977267c5a92345527a337b4eb9a1eff871719fa4c4"
       },
       "checks": [],
       "deployment": {
@@ -64129,7 +64442,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64139,12 +64452,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 56 knee author A (executor); Risky batch 56 fix author (executor)",
+      "readerQuestion": "경기 날 무릎이 신경 쓰일 때, 몸풀기부터 경기 중 통증, 다음 날까지 무엇을 기준으로 판단하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "a56203f3b721795815f7b9007154eff9d211f6075f6d3a0f667920c157e0ddc8",
@@ -64154,18 +64467,95 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "b2470de7031065d9972b851f57e9af2e7cff12b2acf4a31fbb970403fd192c17",
-        "scores": {},
-        "score": null,
+        "contentHash": "f8162d926c9ca91c2cfbcedc30b87e5897a57a10ef84efc444819a000b58066d",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "차가운 근육이 더 다치기 쉽다는 연구, 점핑잭·고정 자전거·제자리 달리기나 걷기 3~5분, 스트레칭 30초",
+            "서브·스매시 때 허리를 불필요하게 젖히지 말고 무릎 굽히고 뒤꿈치 들어 상체 무게 균형",
+            "지지력 좋은 테니스화(발목 부상 예방), 딱딱한 코트 피하기, 하드코트 힐 인서트(허리)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "항상 준비운동·스트레칭·정리운동",
+            "부상이나 질병이 생기면 경기 중단, 완전히 재활한 뒤 복귀",
+            "하지 부상이 가장 흔함",
+            "1999년 작성, 2008년 갱신·재발간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "아픈 활동은 통증이 사라질 때까지 멈추기",
+            "증상: 계단·달리기·점프·쪼그려 앉기, 무릎 굽혀 오래 앉은 뒤 앞쪽 통증",
+            "When To See a Doctor 세 항목"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/knee-pain/basics/self-care/sym-20050688",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "큰 부상 시 응급 진료·응급실, 긴급 신호 다섯 가지(굽음·변형, 뚝 소리, 체중 못 실음, 극심한 통증, 갑작스러운 붓기)",
+            "자가관리: 휴식, 저충격 전환, 얼음 15~20분, 탄력붕대·보호대, 다리 올리기",
+            "본문에 빠진 진료 예약 기준(심하게 부음/붉음/따뜻하고 누르면 아픔/매우 아픔)과 잠·일상 방해 시 연락",
+            "2023-08-18 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "바로 111 상담 다섯 신호",
+            "몇 주 안에 나아지지 않으면 GP",
+            "체중 덜 싣기(오래 서 있지 않기), 얼음팩 2~3시간마다 최대 20분, 파라세타몰·이부프로펜 젤·정제"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/knee-pain/symptoms-causes/syc-20350849",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "같은 동작 반복이 무릎에 무리",
+            "본문에 빠진 '바로 진료' 신호(열·피부색 변화·feel very ill)",
+            "페이지 날짜 2026-11-30"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json",
+        "contentHash": "f8162d926c9ca91c2cfbcedc30b87e5897a57a10ef84efc444819a000b58066d"
       },
       "checks": [],
       "deployment": {
@@ -64179,7 +64569,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64189,12 +64579,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 56 knee author B (executor); Risky batch 56 fix author (executor)",
+      "readerQuestion": "한 달에 한 번 무릎 기록을 돌아볼 때 무엇을 확인하고, 다음 달 풋워크 계획은 어떻게 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "fe3adf9eadd90fc5b3beaf00d1ebc626758ead950b15be3c3800d0424ae04f69",
@@ -64204,18 +64594,97 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "656b5aaa9ad554a76543b2c8d91376366c5c2de7c70b01a56fd0b557fb139cbd",
-        "scores": {},
-        "score": null,
+        "contentHash": "c97be58e04e2bc901e46ea2b31aa4955a50dc46a1c0fdb7b68348c93d9eb60d8",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "바로 111 상담 다섯 신호(원문 그대로)",
+            "몇 주 안에 나아지지 않으면 GP",
+            "체중 가능한 한 적게",
+            "검토 2023-12-21, 다음 검토 2026-12-21"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/knee-pain/basics/self-care/sym-20050688",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "큰 부상이면 다른 사람이 태워 주는 차로 응급 진료소·응급실, 긴급 신호 다섯 가지",
+            "진료 예약: 강한 충격·부상 뒤, 또는 관절이 심하게 부음/붉음/따뜻하고 누르면 아픔/매우 아픔",
+            "열·다른 아픈 증상 시 연락, 'Some minor, ongoing knee pain should be checked', 잠·일상 방해 시 연락",
+            "2023-08-18 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://hiowhealthcare.nhs.uk/msk/self-help/knee",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "2~3주 동안 가라앉지 않거나 심해지면서 평소 활동을 못 하게 하면 GP·물리치료사",
+            "평소 활동에 지장이 없어도 6주 넘게 이어지면 상담",
+            "자가관리로 6~8주 안에 나아지지 않거나 나빠지면 의료 전문가",
+            "날짜 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "When To See a Doctor 세 항목",
+            "원인: 빈도·시간·강도의 갑작스러운 변화, 신발·표면 변화",
+            "아픈 활동 멈추기, 저충격 운동",
+            "증상: 계단·달리기·점프·쪼그려 앉기, 오래 앉은 뒤"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "천천히 시작해 빈도·강도·시간을 점차 늘리기",
+            "피로·심한 근육통·통증은 운동하지 않을 이유, 정기적인 휴식일",
+            "운동화 300~500마일 또는 6~8개월 중 먼저 오는 쪽에 교체"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-24",
+          "claims": [
+            "하지 부상, 준비·정리운동, 신발 전문가 조언, 코트 점검, 자격 코치",
+            "부상이나 질병이 생기면 경기 중단, 완전히 재활한 뒤 복귀",
+            "1999년 작성, 2008년 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-FIX-editorial-review.json",
+        "contentHash": "c97be58e04e2bc901e46ea2b31aa4955a50dc46a1c0fdb7b68348c93d9eb60d8"
       },
       "checks": [],
       "deployment": {
@@ -64229,7 +64698,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64239,12 +64708,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 56 knee author B (executor)",
+      "readerQuestion": "파트너와 풋워크 연습을 할 때 각자 무엇을 맡고, 무릎이 아프다고 하면 어떻게 멈춰야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c0441ae8cb7d3b010ebeede9926b0e36118b60ed7da3a6601fb7ce36b22c57ff",
@@ -64254,18 +64723,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "941ae7d4f217fd6e37e37f17ddcadfe1bdcde47632a15f753acfed500f101194",
-        "scores": {},
-        "score": null,
+        "contentHash": "15f7a03d8ab03a5aa26986e9a96c34970a036fdadd8a874de576739ea951f7e1",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116188_Technique_Footwork_Drills_for_Tennis_Players_on_the_Road/",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "발 접촉 수로 양 관리, 총 발 접촉 수를 이전 어느 운동보다 10% 넘게 늘리지 않기, 주 2~3회(또는 3회) 이하·사이 하루 이상 휴식, 부드러운 바닥, 양발이 편해진 뒤 한 발, 잘 감독, 한 발로 멈추고 균형 잡고 반대로 체중 이동; 라인·크로스·5점 드릴은 '가능한 빨리' 넘는 점프 드릴; 통증 언급 없음, 작성자·날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "하지 부상은 sprinting·stopping·pivoting·pounding, 준비·스트레칭·정리, 신발 전문가 조언, 코트 점검, Tennis Australia 자격 코치, 부상·질병 시 경기 중단, 완전 재활 후 복귀, 1999년 작성·이후 갱신·2008년 재인쇄"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/globalassets/pdfs/2023-rehab_knee_10-16-23.pdf",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "부상·수술 뒤 프로그램, 의사 감독 아래, 운동 중 통증을 느끼면 안 되고 아프면 의사·물리치료사와 상의, 문서 안 날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "천천히 시작해 빈도·강도·시간 점차 증가, 피로·심한 근육통·통증은 운동하지 않을 좋은 이유, 정기 휴식일, 운동화 300~500마일 또는 6~8개월, 날짜 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/knee-pain/basics/self-care/sym-20050688",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "큰 부상이면 차를 얻어 타고 urgent care/응급실, 긴급 진료 5가지(굽거나 변형, 다칠 때 popping, 체중 못 실음, 극심한 통증, 갑자기 부음), 진료 예약(강한 충격·부상 뒤 또는 badly swollen / red / warm and tender / very painful 중 하나), 열·아픈 증상, 가볍지만 계속되는 통증, 잠·일상 방해 시 연락, 2023-08-18 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "NHS 111 즉시 상담 5가지 신호(매우 아픔 / 움직이지 못하거나 체중을 전혀 못 실음 / 심하게 붓거나 모양 변화 / 잠김·꺾임·아픈 딸깍거림, 아프지 않은 딸깍은 정상 / 고열(또는 뜨겁거나 춥거나 떨림)과 함께 무릎 주변 붉음·열감), 몇 주 안에 나아지지 않으면 GP, 체중 가능한 한 적게, 2023-12-21 검토·다음 검토 2026-12-21"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T02:33:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json",
+        "contentHash": "15f7a03d8ab03a5aa26986e9a96c34970a036fdadd8a874de576739ea951f7e1"
       },
       "checks": [],
       "deployment": {
@@ -64279,7 +64811,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64289,12 +64821,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 56 knee author B (executor)",
+      "readerQuestion": "무릎이 신경 쓰일 때 20분 풋워크 연습을 어떻게 나누고, 양은 무엇으로 세며, 언제 그만둬야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3fd8987a68058753962a55ab87cd789e1b570482bc6cb3b31de3e06a8d4e9c0c",
@@ -64304,18 +64836,99 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "4fea1f2daa747f878e07c5af19a570db26fae952a95393ced4d245a08bada2a7",
-        "scores": {},
-        "score": null,
+        "contentHash": "f5d12bf156490d8b83757e130c0a89443f8b36610564460f55a3d4d26db9d95a",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116188_Technique_Footwork_Drills_for_Tennis_Players_on_the_Road/",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "발 접촉 수로 양 관리, 총 발 접촉 수를 이전 어느 운동보다 10% 넘게 늘리지 않기, 주 2~3회(또는 3회) 이하·사이 하루 이상 휴식, 부드러운 바닥, 양발이 편해진 뒤 한 발, 잘 감독, 한 발로 멈추고 균형 잡고 반대로 체중 이동; 라인·크로스·5점 드릴은 '가능한 빨리' 넘는 점프 드릴; 통증 언급 없음, 작성자·날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "천천히 시작해 빈도·강도·시간 점차 증가, 피로·심한 근육통·통증은 운동하지 않을 좋은 이유, 정기 휴식일, 운동화 300~500마일 또는 6~8개월, 날짜 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "3~5분 점핑잭·제자리 자전거·제자리 달리기나 걷기로 준비 후 각 30초 스트레칭, 'give' 없는 딱딱한 코트 피하기, 무릎 전용 내용 없음, 날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/globalassets/pdfs/2023-rehab_knee_10-16-23.pdf",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "부상·수술 뒤 프로그램, 의사 감독 아래, 운동 중 통증을 느끼면 안 되고 아프면 의사·물리치료사와 상의, 문서 안 날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "증상(계단·달리기·점프·쪼그려 앉기, 무릎 굽혀 오래 앉은 뒤), 원인(과사용, 빈도·시간·강도의 갑작스러운 변화, 신발·표면 변화), 아픈 활동을 통증이 사라질 때까지 멈추고 고정식 자전거·일립티컬·수영으로 전환; 'When To See a Doctor'에 며칠 안에 나아지지 않을 때 등이 있음(본문 미인용)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "하지 부상은 sprinting·stopping·pivoting·pounding, 준비·스트레칭·정리, 신발 전문가 조언, 코트 점검, Tennis Australia 자격 코치, 부상·질병 시 경기 중단, 완전 재활 후 복귀, 1999년 작성·이후 갱신·2008년 재인쇄"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "NHS 111 즉시 상담 5가지 신호(매우 아픔 / 움직이지 못하거나 체중을 전혀 못 실음 / 심하게 붓거나 모양 변화 / 잠김·꺾임·아픈 딸깍거림, 아프지 않은 딸깍은 정상 / 고열(또는 뜨겁거나 춥거나 떨림)과 함께 무릎 주변 붉음·열감), 몇 주 안에 나아지지 않으면 GP, 체중 가능한 한 적게, 2023-12-21 검토·다음 검토 2026-12-21"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/knee-pain/basics/self-care/sym-20050688",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "큰 부상이면 차를 얻어 타고 urgent care/응급실, 긴급 진료 5가지(굽거나 변형, 다칠 때 popping, 체중 못 실음, 극심한 통증, 갑자기 부음), 진료 예약(강한 충격·부상 뒤 또는 badly swollen / red / warm and tender / very painful 중 하나), 열·아픈 증상, 가볍지만 계속되는 통증, 잠·일상 방해 시 연락, 2023-08-18 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T02:33:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json",
+        "contentHash": "f5d12bf156490d8b83757e130c0a89443f8b36610564460f55a3d4d26db9d95a"
       },
       "checks": [],
       "deployment": {
@@ -64329,7 +64942,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64339,12 +64952,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 56 knee author B (executor)",
+      "readerQuestion": "타이브레이크나 브레이크포인트에서 무릎이 신경 쓰일 때 규칙상 어떤 시간이 있고, 언제 멈춰야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f7fd97e99f9006c2f0cbba45654d8698fb807eebfbe291e5c7dd92f7c82a6dec",
@@ -64354,18 +64967,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "9db34b09dc862930315a125d08c126785cb9cdac82a28c8181ee0488bc42c52c",
-        "scores": {},
-        "score": null,
+        "contentHash": "f29b95aa6b6c12755accb8e1e8a8dfa420cce98fb4203c29e00156f112c36372",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "Rule 29(a) 포인트 사이 최대 25초(포인트 종료부터 다음 첫 서브까지), 체인지 90초, 세트 첫 게임 뒤와 타이브레이크 중 쉬지 않음, 세트 브레이크 120초, 주최 측 ITF 승인으로 90·120초 연장 가능; 29(c) 회복을 위한 추가 시간 없음, 치료 가능한 의학적 상태에 3분 메디컬 타임아웃 1회 허용될 수 있음(허용 주체 명시 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/green-light--yellow-light--routines-to-succeed-on-the-tennis-cou.html",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "Larry Lauer 2021-11-04, Respond·Recover·Refocus·Ready, 불안·굳음 시 노란불(숨 고르고 다시 집중), 무릎·부상 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "천천히 시작해 빈도·강도·시간 점차 증가, 피로·심한 근육통·통증은 운동하지 않을 좋은 이유, 정기 휴식일, 운동화 300~500마일 또는 6~8개월, 날짜 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "하지 부상은 sprinting·stopping·pivoting·pounding, 준비·스트레칭·정리, 신발 전문가 조언, 코트 점검, Tennis Australia 자격 코치, 부상·질병 시 경기 중단, 완전 재활 후 복귀, 1999년 작성·이후 갱신·2008년 재인쇄"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/knee-pain/basics/self-care/sym-20050688",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "큰 부상이면 차를 얻어 타고 urgent care/응급실, 긴급 진료 5가지(굽거나 변형, 다칠 때 popping, 체중 못 실음, 극심한 통증, 갑자기 부음), 진료 예약(강한 충격·부상 뒤 또는 badly swollen / red / warm and tender / very painful 중 하나), 열·아픈 증상, 가볍지만 계속되는 통증, 잠·일상 방해 시 연락, 2023-08-18 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "NHS 111 즉시 상담 5가지 신호(매우 아픔 / 움직이지 못하거나 체중을 전혀 못 실음 / 심하게 붓거나 모양 변화 / 잠김·꺾임·아픈 딸깍거림, 아프지 않은 딸깍은 정상 / 고열(또는 뜨겁거나 춥거나 떨림)과 함께 무릎 주변 붉음·열감), 몇 주 안에 나아지지 않으면 GP, 체중 가능한 한 적게, 2023-12-21 검토·다음 검토 2026-12-21"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T02:33:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json",
+        "contentHash": "f29b95aa6b6c12755accb8e1e8a8dfa420cce98fb4203c29e00156f112c36372"
       },
       "checks": [],
       "deployment": {
@@ -64379,7 +65055,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64389,12 +65065,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 56 knee author B (executor)",
+      "readerQuestion": "무릎 부담을 몇 주에 걸쳐 무엇으로 기록하고, 언제 기록을 그만 모으고 진료로 넘어가야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "7230fe18876fda361942bf2dd86971c4f47e28f3d0e76356d7555dfd75f48e85",
@@ -64404,18 +65080,90 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d864c5ec49f7fb103bcad93f09fd4a3056720e3f018b8bf4c6aa496d8c524f93",
-        "scores": {},
-        "score": null,
+        "contentHash": "2dfcd968329ecc5bda9f08f6d36aefa6dbc5798dab2738a731c9f3035f1c5ef8",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "NHS 111 즉시 상담 5가지 신호(매우 아픔 / 움직이지 못하거나 체중을 전혀 못 실음 / 심하게 붓거나 모양 변화 / 잠김·꺾임·아픈 딸깍거림, 아프지 않은 딸깍은 정상 / 고열(또는 뜨겁거나 춥거나 떨림)과 함께 무릎 주변 붉음·열감), 몇 주 안에 나아지지 않으면 GP, 체중 가능한 한 적게, 2023-12-21 검토·다음 검토 2026-12-21"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/knee-pain/basics/self-care/sym-20050688",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "큰 부상이면 차를 얻어 타고 urgent care/응급실, 긴급 진료 5가지(굽거나 변형, 다칠 때 popping, 체중 못 실음, 극심한 통증, 갑자기 부음), 진료 예약(강한 충격·부상 뒤 또는 badly swollen / red / warm and tender / very painful 중 하나), 열·아픈 증상, 가볍지만 계속되는 통증, 잠·일상 방해 시 연락, 2023-08-18 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://hiowhealthcare.nhs.uk/msk/self-help/knee",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "2~3주 동안 가라앉지 않거나 악화되면서 평소 활동을 못 하게 하면 GP/물리치료사, 활동에 지장 없어도 6주 넘게 지속되면 상담, 자가관리로 6~8주 안에 나아지지 않거나 악화되면 의료 전문가, 날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "증상(계단·달리기·점프·쪼그려 앉기, 무릎 굽혀 오래 앉은 뒤), 원인(과사용, 빈도·시간·강도의 갑작스러운 변화, 신발·표면 변화), 아픈 활동을 통증이 사라질 때까지 멈추고 고정식 자전거·일립티컬·수영으로 전환; 'When To See a Doctor'에 며칠 안에 나아지지 않을 때 등이 있음(본문 미인용)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "천천히 시작해 빈도·강도·시간 점차 증가, 피로·심한 근육통·통증은 운동하지 않을 좋은 이유, 정기 휴식일, 운동화 300~500마일 또는 6~8개월, 날짜 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116188_Technique_Footwork_Drills_for_Tennis_Players_on_the_Road/",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "발 접촉 수로 양 관리, 총 발 접촉 수를 이전 어느 운동보다 10% 넘게 늘리지 않기, 주 2~3회(또는 3회) 이하·사이 하루 이상 휴식, 부드러운 바닥, 양발이 편해진 뒤 한 발, 잘 감독, 한 발로 멈추고 균형 잡고 반대로 체중 이동; 라인·크로스·5점 드릴은 '가능한 빨리' 넘는 점프 드릴; 통증 언급 없음, 작성자·날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T02:33:00+09:00",
+          "claims": [
+            "하지 부상은 sprinting·stopping·pivoting·pounding, 준비·스트레칭·정리, 신발 전문가 조언, 코트 점검, Tennis Australia 자격 코치, 부상·질병 시 경기 중단, 완전 재활 후 복귀, 1999년 작성·이후 갱신·2008년 재인쇄"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T02:33:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch56-B1-editorial-review.json",
+        "contentHash": "2dfcd968329ecc5bda9f08f6d36aefa6dbc5798dab2738a731c9f3035f1c5ef8"
       },
       "checks": [],
       "deployment": {
@@ -64429,7 +65177,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
