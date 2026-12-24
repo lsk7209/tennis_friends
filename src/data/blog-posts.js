@@ -333,13 +333,13 @@ const scheduledPostSeeds = [
   },
   {
     id: "recovery-stretching-after-match-guide",
-    title: "경기 후 회복 스트레칭 — 다음 날 몸을 지키는 순서",
-    excerpt:
-      "경기 후 바로 앉아 쉬면 하체와 허리가 더 굳습니다. 8분 회복 루틴으로 다음 날 통증을 줄여보세요.",
+    title: "경기 후 회복 스트레칭: 해도 될 때와 하지 말아야 할 때 판단표",
+    excerpt: "경기 후 스트레칭은 근육통을 막아 준다는 근거가 엇갈립니다. 아픈 곳이 없을 때의 방법, 다친 곳은 스트레칭하지 말아야 하는 이유, 진료가 필요한 기준을 Mayo Clinic·AHA·Cleveland Clinic·NHS 자료로 정리했습니다.",
     category: "건강 & 피트니스",
-    tags: ["회복", "스트레칭", "쿨다운", "부상 예방"],
+    tags: ["경기 후 스트레칭", "회복", "근육통", "쿨다운"],
     date: "2026-05-09",
     scheduledAt: "2026-05-09T05:00:00+09:00",
+    updatedAt: "2026-12-25T08:00:00+09:00",
   },
   {
     id: "match-note-template-guide",
@@ -2619,43 +2619,43 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-cooldown-after-match-record-metrics",
-    title: "쿨다운 후 회복 상태를 몇 주간 기록하는 방법",
-    excerpt:
-      "쿨다운 루틴이 회복에 실제로 도움되는지 수면, 근육통 등을 몇 주간 기록으로 확인하는 방법을 소개합니다.",
+    title: "쿨다운·회복 기록표: 쿨다운 분, 근육통 며칠째, 전날 수면",
+    excerpt: "경기 날마다 준비운동·쿨다운 분, 멈추기 전 걷기, 경기 중 통증, 근육통 기간, 전날 수면을 한 줄로 남기는 기록표와 항목별 기준을 AAOS·Cleveland Clinic·NHS inform·CDC 자료로 정리했습니다.",
     category: "건강 & 피트니스",
-    tags: ["쿨다운", "회복", "스트레칭", "피로 관리", "기록으로"],
+    tags: ["쿨다운", "회복 기록", "근육통", "수면", "훈련 일지"],
+    updatedAt: "2026-12-25T08:00:00+09:00",
   },
   {
     id: "tennis-cooldown-after-match-partner-drill",
-    title: "파트너와 함께 하는 테니스 쿨다운 스트레칭",
-    excerpt:
-      "혼자 하기 어려운 스트레칭을 파트너와 서로 도와가며 안전하게 하는 쿨다운 방법을 정리했습니다.",
+    title: "파트너와 함께 하는 쿨다운: 밀어 주지 말고 시간을 재 주세요",
+    excerpt: "복식 파트너와 쿨다운을 함께 할 때 물 마시기, 천천히 걷기, 나란히 스트레칭, 한마디 확인, 다음 날 메시지로 역할을 나누는 법과, 아프다는 말이 나왔을 때의 진료 기준을 AAOS·NHS·Cleveland Clinic 자료로 정리했습니다.",
     category: "건강 & 피트니스",
-    tags: ["쿨다운", "회복", "스트레칭", "피로 관리", "파트너와"],
+    tags: ["쿨다운", "파트너", "스트레칭", "복식", "근육통"],
+    updatedAt: "2026-12-25T08:00:00+09:00",
   },
   {
     id: "tennis-cooldown-after-match-equipment-setup",
-    title: "쿨다운 효과를 높이는 회복 장비 세팅",
-    excerpt:
-      "폼롤러나 압박용품처럼 쿨다운 시 활용하면 좋은 회복 장비와 준비 기준을 정리했습니다.",
+    title: "쿨다운 가방 점검: 얼음팩·붕대·폼롤러, 언제 쓰고 언제 쓰지 않나",
+    excerpt: "경기 후 회복 물품을 다음 날 근육통과 막 다친 곳으로 나눠 쓰는 상황과 쓰지 않을 상황을 AAOS·NHS·Cleveland Clinic 자료로 정리하고, 물품보다 먼저 볼 진료 기준을 담았습니다.",
     category: "건강 & 피트니스",
-    tags: ["쿨다운", "회복", "스트레칭", "피로 관리", "장비"],
+    tags: ["쿨다운", "회복 장비", "얼음팩", "폼롤러", "근육통"],
+    updatedAt: "2026-12-25T08:00:00+09:00",
   },
   {
     id: "tennis-cooldown-after-match-pressure-situation",
-    title: "토너먼트 연전 상황에서 빠르게 회복하는 쿨다운 전략",
-    excerpt:
-      "다음 경기까지 시간이 얼마 없는 압박 상황에서 짧고 효율적으로 회복하는 쿨다운 방법을 다룹니다.",
+    title: "연전 사이 짧은 쿨다운: 줄일 것과 줄이면 안 되는 것",
+    excerpt: "대회 날 다음 경기까지 시간이 짧을 때 쿨다운에서 꼭 할 것과 미룰 것을 나누고, 아프면 다음 경기에 나가지 않는 판단 규칙과 진료 기준을 AAOS·SMA·NHS 자료로 정리했습니다.",
     category: "건강 & 피트니스",
-    tags: ["쿨다운", "회복", "스트레칭", "피로 관리", "긴장되는"],
+    tags: ["쿨다운", "연전", "대회", "기권 판단", "압박 상황"],
+    updatedAt: "2026-12-25T08:00:00+09:00",
   },
   {
     id: "tennis-cooldown-after-match-monthly-review",
-    title: "한 달마다 쿨다운과 회복 습관을 점검하는 기준",
-    excerpt:
-      "매 경기 반복하던 쿨다운 루틴을 한 달 단위로 돌아보고 피로 누적 여부를 점검하는 방법을 정리했습니다.",
+    title: "한 달 쿨다운 점검표: 시간·강도 줄이기·스트레칭·쉬는 날 4가지",
+    excerpt: "지난 4주 쿨다운을 AAOS 기준(준비운동의 두 배, 멈추기 전 최소 10분, 10~20초 스트레칭, 정기 휴식일)과 비교해 점검하고, 다음 달에는 한 가지만 바꾸는 방법과 진료 기준을 정리했습니다.",
     category: "건강 & 피트니스",
-    tags: ["쿨다운", "회복", "스트레칭", "피로 관리", "한"],
+    tags: ["쿨다운", "월간 점검", "근육통", "휴식일", "회복 습관"],
+    updatedAt: "2026-12-25T08:00:00+09:00",
   },
   {
     id: "tennis-tournament-day-routine-beginner-checklist",
@@ -5132,9 +5132,8 @@ export const allBlogPosts = [
   {
     id: "tennis-cooldown-stretching-routine",
     slug: "tennis-cooldown-stretching-routine",
-    title: "경기 후 쿨다운 스트레칭 루틴",
-    excerpt:
-      "근육 긴장을 줄이고 다음 훈련에 지장을 남기지 않도록 돕는 회복 루틴입니다.",
+    title: "경기 후 쿨다운 스트레칭 루틴: 부위별 카드와 멈추는 기준",
+    excerpt: "테니스 경기 뒤 걷기로 정리한 다음 종아리·허벅지·엉덩이·어깨를 반동 없이 늘리는 부위별 카드를 미국심장협회·Mayo Clinic 자료로 정리하고, NHS 기준으로 진료가 필요한 신호를 덧붙였습니다. 근육통이나 부상을 막는다고 약속하지 않습니다.",
     badge: "신규",
     category: "테니스 회복",
     date: "2026-03-07",
@@ -5143,13 +5142,14 @@ export const allBlogPosts = [
       "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     categoryColor:
       "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    tags: ["쿨다운", "경기 후 스트레칭", "정리운동", "테니스 회복"],
+    updatedAt: "2026-12-25T08:00:00+09:00",
   },
   {
     id: "tennis-sleep-recovery-guide",
     slug: "tennis-sleep-recovery-guide",
-    title: "수면과 경기력 회복 가이드",
-    excerpt:
-      "테니스 경기력 유지에 필요한 수면 습관과 회복 품질 관리법을 정리했습니다.",
+    title: "테니스 친 날 잠자리 준비: CDC·NHS 수면 습관으로 정리한 저녁 경기 후 루틴",
+    excerpt: "저녁이나 밤에 테니스를 친 날 잠자리까지 무엇을 하고 무엇을 피할지 CDC·NHS 수면 안내로 정리했습니다. 수면이 경기력이나 회복을 얼마나 높이는지는 약속하지 않으며, 진료가 필요한 기준을 함께 담았습니다.",
     badge: "신규",
     category: "테니스 회복",
     date: "2026-03-07",
@@ -5158,6 +5158,8 @@ export const allBlogPosts = [
       "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     categoryColor:
       "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    tags: ["수면", "야간 경기", "수면 습관", "테니스 회복"],
+    updatedAt: "2026-12-25T08:00:00+09:00",
   },
   {
     id: "tennis-hydration-electrolyte-guide",
@@ -6142,10 +6144,8 @@ export const allBlogPosts = [
   },
   {
     id: "tennis-postmatch-recovery-routine",
-    title:
-      "테니스 경기 후 회복 루틴 — 24시간 리커버리 사이클로 피로 없이 다음 경기 준비하기",
-    excerpt:
-      "경기는 끝났지만, 진짜 승부는 회복에서 시작된다. 경기 후 24시간, 루틴 하나가 다음 실력을 결정한다.",
+    title: "테니스 경기 후 24시간 회복 루틴: 코트에서 다음 날까지 시점별 확인",
+    excerpt: "경기 직후, 집에 와서, 잠들기 전, 다음 날과 2~3일 뒤에 할 일과 확인할 것을 미국심장협회·Mayo Clinic·Cleveland Clinic·NHS·CDC 자료로 정리했습니다. 냉찜질은 다친 곳에 쓰는 방법으로만 소개하고, 회복 효과나 부상 예방은 약속하지 않습니다.",
     badge: "최신 글",
     category: "테니스 회복",
     date: "2025-11-01",
@@ -6154,7 +6154,8 @@ export const allBlogPosts = [
     categoryColor:
       "bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300",
     slug: "tennis-postmatch-recovery-routine",
-    tags: ["테니스 지식"],
+    tags: ["테니스 회복", "경기 후 루틴", "쿨다운", "근육통", "수면"],
+    updatedAt: "2026-12-25T08:00:00+09:00",
   },
   {
     id: "tennis-power-of-routine",

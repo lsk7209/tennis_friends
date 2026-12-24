@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:06:11.332Z",
+  "updatedAt": "2026-12-24T22:44:45.896Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -34979,9 +34979,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part22-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 64 recovery author (executor)",
+      "readerQuestion": "경기가 끝난 직후 20분을 어떤 순서로 써야 바로 앉지 않고 몸을 정리할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "e3f6ea1a90e816cd5b75914737c1f9088a1dbc628a657bb9497a399f6967cdde",
@@ -34991,18 +34991,72 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "adde27b2cc37a9f9f16628a0dae7fc8dde5850476dafafaf1a5c465c8c4c355d",
-        "scores": {},
-        "score": null,
+        "contentHash": "ccd3d9acdc59e153aeec3d98f204d1cd7143122c81a2f96d1b7cf74f2ef7591f",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-25T07:26:52+09:00",
+          "claims": [
+            "운동 직후 심박·체온·혈관 확장, 갑자기 멈추면 어지러움, 걷는 속도 5~10분 줄이기, 스트레칭 10~30초·강하되 아프지 않게·반동 금지·호흡(날짜 표기 없음). 단, 일반 스트레칭이 '일부 사람에게 근육 통증·뻣뻣함을 줄인다'는 문장도 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045517",
+          "checkedAt": "2026-12-25T07:26:52+09:00",
+          "claims": [
+            "정리운동 5분 정도·느린 속도, 빠르게 걸은 뒤 5~10분 천천히 걷기, 심박·혈압 회복, 스트레칭은 정리운동 뒤, 'Cooling down doesn't seem to help reduce muscle stiffness and soreness', 부상 예방 여부는 논쟁(2023-08-31)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "checkedAt": "2026-12-25T07:26:52+09:00",
+          "claims": [
+            "스트레칭이 운동 뒤 근육통을 줄이지 않는다는 연구, 운동 뒤 따뜻할 때, 30초·문제 부위 60초, 반동 금지, 'If it hurts, you've pushed too far', 근육 '긴장(strain)' 상태 스트레칭은 더 해로울 수 있음, 의사·물리치료사 상담(2023-11-18)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T07:26:52+09:00",
+          "claims": [
+            "경기 전·중·후 물, 부상·몸 이상 시 경기 중단, 다친 선수는 빨리 도움, 준비·스트레칭·정리운동(1999년 작성, 2008년 개정·재인쇄)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T07:26:52+09:00",
+          "claims": [
+            "PRICE 5단계(2~3일), 열·술·마사지 피하기, 통증 없이 움직일 수 있으면 움직이기, 격한 운동 최대 8주 피하기, 111 6항목(머리말 'You've had an injury and')+긴급 치료 센터 각주, 999/A&E 4항목+각주 3개(2024-04-23 검토, 2027-04 다음 검토)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-D1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:26:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-D1-editorial-review.json",
+        "contentHash": "ccd3d9acdc59e153aeec3d98f204d1cd7143122c81a2f96d1b7cf74f2ef7591f"
       },
       "checks": [],
       "deployment": {
@@ -35016,7 +35070,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -53214,12 +53268,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part5-scheduled.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 64 recovery author (executor)",
+      "readerQuestion": "경기 후 스트레칭은 언제 하고, 어떤 경우에는 하지 말아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "e31f497150ab3fb04ee948e2369d80c454b9565060768a6dd6f5f6512e7b059d",
@@ -53229,18 +53283,72 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ec5880b54cce2cb6a2f933d1490cef1efb7266e1c7d58cffcffd6c21ae342b0b",
-        "scores": {},
-        "score": null,
+        "contentHash": "80978762f5b730d2572016b095cc0b52be8714d96df4a80d5f85b65e1548829b",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "checkedAt": "2026-12-25T07:26:52+09:00",
+          "claims": [
+            "스트레칭이 운동 뒤 근육통을 줄이지 않는다는 연구, 운동 뒤 따뜻할 때, 30초·문제 부위 60초, 반동 금지, 'If it hurts, you've pushed too far', 근육 '긴장(strain)' 상태 스트레칭은 더 해로울 수 있음, 의사·물리치료사 상담(2023-11-18)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-25T07:26:52+09:00",
+          "claims": [
+            "운동 직후 심박·체온·혈관 확장, 갑자기 멈추면 어지러움, 걷는 속도 5~10분 줄이기, 스트레칭 10~30초·강하되 아프지 않게·반동 금지·호흡(날짜 표기 없음). 단, 일반 스트레칭이 '일부 사람에게 근육 통증·뻣뻣함을 줄인다'는 문장도 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-25T07:26:52+09:00",
+          "claims": [
+            "DOMS 1~3일 시작·드물게 5일 초과, 'probably can't prevent DOMS all the time', 정리운동 역할, 휴식·냉(통증·염증)·온(뻣뻣함), 허벅지 앞 스트레칭·짧은 걷기, 진료 4항목, 구획증후군·횡문근융해증 응급(증상 목록 없음)(2025-12-19 갱신)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "checkedAt": "2026-12-25T07:26:52+09:00",
+          "claims": [
+            "근육통 2~5일, 며칠 기다렸다 운동, 'If pain persists for more than 5 days or gets worse, contact your GP'(DOMS 맥락), 부상은 바로 알아차림(2024-04-29)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-D1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T07:26:52+09:00",
+          "claims": [
+            "PRICE 5단계(2~3일), 열·술·마사지 피하기, 통증 없이 움직일 수 있으면 움직이기, 격한 운동 최대 8주 피하기, 111 6항목(머리말 'You've had an injury and')+긴급 치료 센터 각주, 999/A&E 4항목+각주 3개(2024-04-23 검토, 2027-04 다음 검토)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-D1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:26:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-D1-editorial-review.json",
+        "contentHash": "80978762f5b730d2572016b095cc0b52be8714d96df4a80d5f85b65e1548829b"
       },
       "checks": [],
       "deployment": {
@@ -53254,7 +53362,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -57798,12 +57906,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 64 cooldown-series author (executor)",
+      "readerQuestion": "경기 후 회복용으로 가방에 무엇을 챙기고, 각 물품을 언제 쓰고 언제 쓰지 말아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "1d604467dea443e1f15333d6931d3d2e923f9d7c66a4dfc06389a9b0eec24486",
@@ -57813,18 +57921,84 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "34517a7ba35e05077fb37baa3a9cb450377bce58b47751f580d89b623247e38c",
-        "scores": {},
-        "score": null,
+        "contentHash": "4d1be6984f007acd8946524b05562f1eaf8940dd77e46a6b4475aa1d30b017bb",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "PRICE 첫 2~3일, 얼음 최대 20분·2~3시간마다, 압박은 낮 동안 붕대",
+            "처음 이틀 정도 열·술·마사지 피하기",
+            "999 4항목과 엑스레이·운전 금지·약 주석(원문 대조)",
+            "111 6항목('You've had an injury and' 아래)",
+            "스스로 관리해도 심해지거나 나아지지 않으면 GP",
+            "검토일 2024-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "1~3일 뒤 시작, 5일 넘기는 일 드묾",
+            "휴식이 대개 가장 좋은 방법, 냉·온찜질·마사지·폼롤러·가벼운 스트레칭과 짧은 걷기",
+            "근육통만을 위한 특별한 치료는 없음",
+            "업데이트 2025-12-19"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise/",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "쿨다운은 준비운동의 두 배, 멈추기 전 최소 10분",
+            "스트레칭 10~20초, 반동 금지",
+            "(미언급) 응급처치 RICE 20분 대고 20분 떼기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "의료진에게 연락할 계획 세우기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources/sport-fact-sheets/tennis/",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "경기 전·중·후 물 마시기",
+            "Stop playing if you experience an injury or illness",
+            "1999 작성, 2008 갱신·재인쇄"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:27:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json",
+        "contentHash": "4d1be6984f007acd8946524b05562f1eaf8940dd77e46a6b4475aa1d30b017bb"
       },
       "checks": [],
       "deployment": {
@@ -57838,7 +58012,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -57898,12 +58072,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 64 cooldown-series author (executor)",
+      "readerQuestion": "한 달 동안 내 쿨다운 습관이 기준에 맞았는지 어떻게 점검하고 다음 달에 무엇을 바꾸나요?",
       "differentiation": null,
       "before": {
         "contentHash": "0baec8248d5cf8d59151f99a609b3a87c304b51f9e73bd50f4b4032a8bdd9288",
@@ -57913,18 +58087,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f3cabf8bfd41f67f211f4c27fcd1f4618708a3020124bfa0dc1af4b5fc5f50a0",
-        "scores": {},
-        "score": null,
+        "contentHash": "a68e21b5497beb4e33ea0e554f7500ab386228252f1557ace15f8e846ea2ef2f",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise/",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "쿨다운 두 배·최소 10분",
+            "스트레칭 10~20초·반동 금지",
+            "서서히 늘리기(퍼센트 없음)",
+            "정기 휴식일, 'Fatigue, significant muscle soreness, and pain are good reasons to not exercise'",
+            "See your doctor if: severe pain / cannot move or put weight / symptoms persist"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "스트레칭 각 30초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "1~3일 뒤 시작, 5일 넘기는 일 드묾",
+            "쿨다운 문장 원문(회복할 시간을 더 줌), 갑자기 멈추면 위험 증가, 늘 막을 수는 없음",
+            "휴식해도 나아지지 않으면 진료, 4항목"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "보통 2~5일 안에 사라짐",
+            "5일 넘게 계속되거나 심해지면 GP",
+            "근육통이 있어도 운동할 수 있지만 며칠 기다리는 편이 보통 나음",
+            "업데이트 2024-04-29"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "스스로 관리해도 심해지거나 나아지지 않으면 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:27:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json",
+        "contentHash": "a68e21b5497beb4e33ea0e554f7500ab386228252f1557ace15f8e846ea2ef2f"
       },
       "checks": [],
       "deployment": {
@@ -57938,7 +58175,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -57948,12 +58185,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 64 cooldown-series author (executor)",
+      "readerQuestion": "복식 파트너와 쿨다운을 함께 할 때 어떻게 역할을 나누고 무엇을 하지 말아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "20220ffd1945bc1ac28069266561f625763bec6c68a0df3aacb891ff2cde1911",
@@ -57963,18 +58200,80 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5b01036a3bf072948245eaf18f546e3a1fdf5de05daad7df70cec84ab8b0b05e",
-        "scores": {},
-        "score": null,
+        "contentHash": "e90858acc0e16ad43a9ab36850abe5edb9ccb1feacb2bc1ae8d24af8f8aebf51",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise/",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "쿨다운 두 배·최소 10분",
+            "10~20초·반동 금지",
+            "See your doctor if 3항목",
+            "(미사용) Never stretch to the point of pain, always maintain control"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "스트레칭 각 30초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources/sport-fact-sheets/tennis/",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "Always warm up, stretch and cool down",
+            "물 경기 전·중·후",
+            "Stop playing if you experience an injury or illness"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "PRICE 첫 2~3일, 처음 이틀 열·술·마사지 피하기",
+            "999 4항목과 주석"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "1~3일 뒤 시작",
+            "가벼운 스트레칭·짧은 걷기, 강한 운동은 피하기",
+            "진료 4항목"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:27:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json",
+        "contentHash": "e90858acc0e16ad43a9ab36850abe5edb9ccb1feacb2bc1ae8d24af8f8aebf51"
       },
       "checks": [],
       "deployment": {
@@ -57988,7 +58287,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -58048,12 +58347,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 64 cooldown-series author (executor); Risky batch 64 fix author (executor)",
+      "readerQuestion": "대회에서 다음 경기까지 시간이 짧을 때 쿨다운을 어디까지 줄이고, 아프면 다음 경기에 나가도 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "b7ed417a29bcbe6fa50aa43e190d8b6dbe639d268105d2bcc25f1118a563f8aa",
@@ -58063,18 +58362,75 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "1623debfb666b0589cb046b278b4eaf18fe9f2c219dd930d758a7aef719460e3",
-        "scores": {},
-        "score": null,
+        "contentHash": "3f4fb20ff87aad4a4d958c8bcbef6d2bbc7dbe6703d58a68fb8cb8a95c60d757",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T07:42:00+09:00",
+          "claims": [
+            "For the first 2 to 3 days ... PRICE; Rest – stop any exercise or activities and try not to put any weight on the injury",
+            "avoid heat (such as hot baths and heat packs), alcohol and massages for the first couple of days",
+            "Call 999 or go to A&E if: crack / changed shape or odd angle / numb, tingling or pins and needles / skin has changed colour, such as looking blue or grey, or is cold to touch",
+            "You may have broken a bone and will need an X-ray; Do not drive to A&E. Ask someone to drive you or call 999 for an ambulance; Bring any medicines you take",
+            "Page last reviewed: 23 April 2024"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise/",
+          "checkedAt": "2026-12-25T07:42:00+09:00",
+          "claims": [
+            "cool-down should take twice as long as your warm-up; at least 10 minutes before you stop completely",
+            "Hold each stretch for 10 to 20 seconds; never bounce",
+            "See your doctor if: severe pain / cannot move or put weight on the injured body part / symptoms persist",
+            "검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources/sport-fact-sheets/tennis/",
+          "checkedAt": "2026-12-25T07:43:00+09:00",
+          "claims": [
+            "Always warm up, stretch and cool down (resources-advice 주소에서 확인)",
+            "Drink water before, during and after play",
+            "Stop playing if you experience an injury or illness",
+            "Avoid playing with a pre-existing illness or injury. If in doubt, talk to a medical practitioner",
+            "Injured players should seek prompt attention from qualified first aid personnel or a sports medicine professional",
+            "Prepared April 1999, updated and reprinted 2008"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-25T07:42:00+09:00",
+          "claims": [
+            "요청에 따라 다시 열어 진료 4항목·응급실 문장 확인(2025-12-19 갱신). 이 글은 Cleveland Clinic을 인용하지 않으며, 근육통(DOMS) 진료 기준 문장도 없어 축소·추가 여부를 볼 대상 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:44:07+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX2-editorial-review.json",
+        "contentHash": "3f4fb20ff87aad4a4d958c8bcbef6d2bbc7dbe6703d58a68fb8cb8a95c60d757"
       },
       "checks": [],
       "deployment": {
@@ -58088,7 +58444,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -58098,12 +58454,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 64 cooldown-series author (executor)",
+      "readerQuestion": "쿨다운과 다음 날 몸 상태를 무엇을 기준으로 어떻게 기록하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "37db8ebe6d0c1ee8c4db876aca8d2cec97ac9790f9fc5b6bd44891e49b9a617d",
@@ -58113,18 +58469,79 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "be01336012e520286eb05a90bea37731a0ed7770ac44fa62fa3fc2c0096b1084",
-        "scores": {},
-        "score": null,
+        "contentHash": "4acd949e1c6e4fe9ee145d7bc0a3f04cb46d208a803c34456bcbedc8a29c5921",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise/",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "쿨다운 두 배·최소 10분",
+            "See your doctor if 3항목"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources/sport-fact-sheets/tennis/",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "Stop playing if you experience an injury or illness"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "1~3일 뒤 시작, 5일 넘기는 일 드묾",
+            "갑자기 멈추면 위험 증가, 늘 막을 수는 없음",
+            "진료 4항목"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "보통 2~5일 안에 사라짐",
+            "5일 넘게 계속되거나 심해지면 GP",
+            "업데이트 2024-04-29"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/sleep/about/index.html",
+          "checkedAt": "2026-12-25T07:26:02+09:00",
+          "claims": [
+            "연령별 성인 수면 시간",
+            "같은 시간에 자고 일어나기, 자기 전 큰 식사·술 피하기, 오후·저녁 카페인 피하기",
+            "검토일 2023-11-20"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:27:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-C1-editorial-review.json",
+        "contentHash": "4acd949e1c6e4fe9ee145d7bc0a3f04cb46d208a803c34456bcbedc8a29c5921"
       },
       "checks": [],
       "deployment": {
@@ -58138,7 +58555,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -58202,9 +58619,9 @@
         "src/data/blog-content/part2.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 64 recovery author (executor); Risky batch 64 fix author (executor)",
+      "readerQuestion": "경기 후 쿨다운 스트레칭은 어떤 순서로, 부위별로 얼마나, 언제 그만두며 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "661adf173b2038805502d3460367b6449c13d294ad17d3bfafa0f1ab5352d787",
@@ -58214,18 +58631,94 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "982084d9da982da4c31cfb07420393d0477fff6448c75956af88b3dbc140bef7",
-        "scores": {},
-        "score": null,
+        "contentHash": "bc3774680fab71f910ede7cbccdd46d0ec4da6ee43998ea7c90bd4a817d2dcd0",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "걷는 속도 5~10분 줄이기",
+            "Stopping suddenly can cause light-headedness because heart rate and blood pressure drop rapidly",
+            "10~30초 유지, 늘릴 때 내쉬고 유지할 때 들이쉬기, 반동 금지, strong but not painful",
+            "쿨다운이 근육통·부상을 막는다는 문장 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045517",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "정리운동 5분 정도, 빠르게 걸은 뒤 5~10분 천천히 걷기",
+            "스트레칭은 준비운동 또는 정리운동 뒤",
+            "Cooling down doesn't seem to help reduce muscle stiffness and soreness(2023-08-31)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "Some research shows that stretching doesn't reduce muscle soreness after exercise",
+            "stretch after your workout when your muscles are warm",
+            "about 30 seconds; problem areas around 60 seconds",
+            "without bouncing; tension, not pain",
+            "strained muscle: stretching it may cause further harm(2023-11-18)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "Stretching and cooling down ... transition from an active state to a resting state ... gives your muscles more time to recover",
+            "DOMS can't always be prevented(2025-12-19 갱신)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "Stop playing if you experience an injury or illness / Injured players should seek prompt attention",
+            "1999 작성, 2008 갱신·재인쇄"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "PRICE 첫 2~3일, Protection·Rest 문장",
+            "Urgent advice: Get help from NHS 111 if — You've had an injury and: 6항목",
+            "Call 999 or go to A&E if: 4항목, 각주 X-ray·Do not drive·Bring medicines(2024-04-23 검토, 다음 2027-04-23)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:40:59+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json",
+        "contentHash": "bc3774680fab71f910ede7cbccdd46d0ec4da6ee43998ea7c90bd4a817d2dcd0"
       },
       "checks": [],
       "deployment": {
@@ -58239,7 +58732,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -73935,9 +74428,9 @@
         "src/data/blog-content/part2.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 64 recovery author (executor); Risky batch 64 fix author (executor)",
+      "readerQuestion": "경기가 끝난 뒤 다음 날까지 언제 무엇을 하고, 어떤 신호가 있으면 진료를 받아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "aa3b00936ff97f827c95e393303b5bb76045a83107611124726d57216e78776a",
@@ -73947,18 +74440,111 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "0afe92125085a3283a02054b857c06be3862415e8f8ad100a4fb8ed3c6adf3e4",
-        "scores": {},
-        "score": null,
+        "contentHash": "8a73a149b3a41aada7c7b225369da3e31f6f83b22f61120eea3f64b823e6a106",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "걷기 5~10분, 갑자기 멈추면 심박·혈압이 빠르게 떨어져 어지러울 수 있음(light-headedness)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045517",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "빠르게 걸은 뒤 5~10분 천천히 걷기(2023-08-31)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "스트레칭이 근육통을 줄이지 못한다는 연구도 있음, 근육이 따뜻할 때, 반동 없이(2023-11-18)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "Drink water before, during and after play(양 없음)",
+            "Stop playing if you experience an injury or illness / Injured players should seek prompt attention"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "PRICE 5단계 원문",
+            "avoid heat, alcohol and massages for the first couple of days",
+            "When you can move without pain stopping you ... keep moving / avoid strenuous exercise such as running for up to 8 weeks",
+            "111 6항목, 999 4항목과 각주 3개"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "DOMS starts one to three days after workout, rarely more than five days",
+            "Rest is usually the best treatment; Cold reduces pain and inflammation; Heat relieves stiffness",
+            "avoid intense exercise on sore muscles; short walk / light stretching",
+            "Visit a provider if DOMS doesn't get better with rest; See a provider if: 4항목",
+            "compartment syndrome·rhabdomyolysis: medical emergencies, go to the emergency room; 증상 목록 없음(2025-12-19)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "muscles stop aching in 2 to 5 days",
+            "usually best to wait a few days until the pain eases",
+            "injury usually noticed straight away",
+            "If pain persists for more than 5 days or gets worse, contact your GP(2024-04-29)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://cdc.gov/sleep/about/",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "18~60세 7시간 이상, 최소 30분 전 기기 끄기, 큰 식사·술 피하기, 오후·저녁 카페인 피하기, 같은 시간 취침·기상",
+            "수면 문제가 자주 있거나 흔한 수면장애 징후·증상이면 의료진 상담"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:40:59+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json",
+        "contentHash": "8a73a149b3a41aada7c7b225369da3e31f6f83b22f61120eea3f64b823e6a106"
       },
       "checks": [],
       "deployment": {
@@ -73972,7 +74558,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -78685,9 +79271,9 @@
         "src/data/blog-content/part2.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 64 recovery author (executor); Risky batch 64 fix author (executor)",
+      "readerQuestion": "저녁이나 밤에 테니스를 친 날 잠을 잘 자려면 무엇을 하고 무엇을 피해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "61f9e8d630583ea59856743147baa53120f2d9117eb4b023b1b89c7405f9b190",
@@ -78697,18 +79283,80 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "45fe59a8f188b66cf004ea476411d7f5f943db9ba13da1530b1347481734fb91",
-        "scores": {},
-        "score": null,
+        "contentHash": "a60234d4ea750a95e08bb80e3ee34c03b8db7e199728bf4cbc30112cc5094485",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/insomnia/",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "성인 평균 7~9시간",
+            "Do: relax at least 1 hour before bed, 같은 시간 기상, 낮 동안 규칙적 운동",
+            "Don't: 잠들기 전 6시간 안 술·차·커피, 늦은 밤 큰 식사, 잠들기 전 4시간 안 운동, 잠들기 직전 기기 사용, 낮잠, 졸릴 때 운전, 잠 설친 뒤 늦잠",
+            "See a GP if: 별도 글머리 3개(습관 변화로 나아지지 않음 / 몇 달째 / 일상에 영향을 줘 견디기 힘듦), 2024-03-19 검토·다음 검토 2027-03-19"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://cdc.gov/sleep/about/",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "18~60세 7시간 이상",
+            "취침 최소 30분 전 전자기기 끄기, 잠들기 전 큰 식사·술 피하기, 오후·저녁 카페인 피하기, 같은 시간 취침·기상",
+            "의료진 상담: 수면 문제가 자주 있거나 흔한 수면장애의 징후·증상이 보이면(2024-05-15)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "Stop playing if you experience an injury or illness",
+            "Injured players should seek prompt attention ...",
+            "1999년 작성, 2008년 갱신·재인쇄"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "걷는 속도를 5~10분 줄이기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "checkedAt": "2026-12-25T07:38:00+09:00",
+          "claims": [
+            "근육통 2~5일",
+            "5일 넘게 지속되거나 심해지면 GP(2024-04-29 갱신)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T07:40:59+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch64-FIX-editorial-review.json",
+        "contentHash": "a60234d4ea750a95e08bb80e3ee34c03b8db7e199728bf4cbc30112cc5094485"
       },
       "checks": [],
       "deployment": {
@@ -78722,7 +79370,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
