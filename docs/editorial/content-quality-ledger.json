@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:08:41.465Z",
+  "updatedAt": "2026-12-24T17:13:17.037Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -72287,12 +72287,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 55 shoulder author A (executor); Risky batch 55 fix author (executor)",
+      "readerQuestion": "서브를 막 배우기 시작했는데, 세기나 거리를 올리거나 경기에서 서브를 넣기 전에 어깨 쪽으로 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "413bc36a584a0cf8e1d4091c1c05d6a9e2592bac4cc1d0cba8e82e34b727f809",
@@ -72302,18 +72302,106 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "0659b6061b52866175feef87b3a488ca1fb6ed49176fea310dc414246f98cabd",
-        "scores": {},
-        "score": null,
+        "contentHash": "18a36b193501f57339d140dd4fa6c03611be728158b06eeb5f36ee4f5298003b",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "서브·높은 포핸드 반복 부담, 서브 준비 자세(머리 위·바깥 회전)에서 내부 충돌, 60~120도 측면 거상·안쪽 회전 시 통증",
+            "First Aid: 'Play less tennis and certainly perform fewer serves and smashes', 어깨 높이 위 동작 최소화",
+            "코르티손 4문장(단기 도움, 힘줄 약화, 다시 치면 통증 자주 돌아옴, 경기 선수 제한)",
+            "운동 프로그램은 (sports) physician/physiotherapist가 모니터링, 통증 없이 모든 운동 가능 시 복귀 준비",
+            "Stage 3 순서: 벽·미니테니스와 'underhand serve ... below shoulder level as much as possible' → 플랫 베이스라인 → 톱스핀·높은 발리 → 머리 위 던지기 → 공 없이 서브 → 서비스라인 서브 → 거리·속도 증가 → 가벼운 스매시 → 포인트·게임·연습 세트·연습 경기 → 2~4주 통증 없으면 실전",
+            "준비·정리운동 각각 최소 10분, 훈련량 서서히, 회복 시간",
+            "2019년 11월 자료, 라켓·스트링 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "'Young athletes who use their arms overhead for swimming, baseball, tennis, and volleyball are particularly at risk'",
+            "초기 증상 가벼움·조기 치료 안 함, 쓸 때와 쉴 때 가벼운 통증, 진행 시 밤의 심한 통증·힘과 가동범위 감소",
+            "비수술 첫 항목 Rest: activity modification such as avoiding overhead activities, 회복 수 주~수개월",
+            "검토 날짜 표시 없음(canonical은 /bodypart/shoulder/ 경로로 같은 글)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "'See your care team right away if you have immediate weakness in your arm after an injury'",
+            "'Some types of rotator cuff injuries are more common in people who participate in sports such as baseball, tennis and weightlifting'",
+            "'Rotator cuff tears are most common in people older than 50'",
+            "증상: 깊은 둔한 통증, 수면 방해, 머리 빗기·등 뒤로 손 뻗기 어려움, 팔 힘 빠짐, 통증 없는 손상도 있음",
+            "페이지 날짜 May 22, 2025"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "911: 'Seek emergency medical help if you: Have a hard time breathing / Feel tightness in your chest / Are sweating'(심장마비 신호)",
+            "'If you hurt your shoulder by falling or through another accident, get a ride to urgent care or the emergency room' — 사고 부상만으로 응급 진료",
+            "'You need urgent medical attention if you have:' 변형(after a fall는 첫 항목에만)/사용 불가·팔을 몸에서 떼어 움직일 수 없음/극심한 통증/갑작스러운 부기 — 각각 별도 항목",
+            "예약: Swelling / Redness / Tenderness and warmth around the joint / Pain that is getting worse / A harder time moving your shoulder — 각각 별도 항목",
+            "Self-care: Don't use your shoulder in ways that cause or worsen pain",
+            "페이지 날짜 Aug. 31, 2023"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "See a GP: 'shoulder pain is getting worse or does not improve after 2 weeks' / 'it's very difficult to move your arm or shoulder'",
+            "Urgent GP/NHS 111 아홉 항목(갑작스럽거나 매우 심한 통증, 팔을 움직일 수 없음, 모양 변화·심한 부기, 사라지지 않는 저림, 감각 없음, 뜨겁거나 차가움, 부상·사고 뒤 시작, 양쪽 어깨 심한 통증, 열·몸이 좋지 않음)",
+            "'do not do things that seem to make it worse', 2주 뒤 완화 시작, 6개월 이상, 6~8주 운동, 'do not make up your own strenuous exercises or use heavy gym equipment'",
+            "Page last reviewed 22 May 2023, next review due 22 May 2026"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tennis-health---fitness/national/q-a--picking-the-right-equipment-and-preventing-injuries.html",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "2022년 5월 2일, Colvin 박사 USTA sport science committee 위원",
+            "헤드 크기·그립 크기·줄 장력, 줄 장력·굵기가 팔꿈치·어깨·손목 문제에 기여할 수 있음, 스트링 담당자 없으면 코치",
+            "오버그립 정기 교체(물집·미끄러짐)",
+            "어깨·팔꿈치·손목 문제 선수는 기술을 조금 바꿔 큰 차이를 낼 수 있음",
+            "라켓 무게·밸런스 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T02:10:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json",
+        "contentHash": "18a36b193501f57339d140dd4fa6c03611be728158b06eeb5f36ee4f5298003b"
       },
       "checks": [],
       "deployment": {
@@ -72327,7 +72415,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -72337,12 +72425,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 55 shoulder author A (executor); Risky batch 55 fix author (executor)",
+      "readerQuestion": "서브 뒤 어깨가 불편할 때 사람들이 흔히 잘못 판단하는 것은 무엇이고, 공식 자료는 실제로 뭐라고 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "bfbbcb2fa36ef92468cb9837c4c7aadab3ea67b92f77103318c99beccef7736a",
@@ -72352,18 +72440,93 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "cb71112395b3e17461ed5fb62360e555620adfb9f44f07036014aa2bb3d4a6e1",
-        "scores": {},
-        "score": null,
+        "contentHash": "6a07f4d4444e79ea90c765441d7912afd8c11048d515274f95f0fbac6f618435",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "See a GP: 'shoulder pain is getting worse or does not improve after 2 weeks' / 'it's very difficult to move your arm or shoulder'",
+            "Urgent GP/NHS 111 아홉 항목(갑작스럽거나 매우 심한 통증, 팔을 움직일 수 없음, 모양 변화·심한 부기, 사라지지 않는 저림, 감각 없음, 뜨겁거나 차가움, 부상·사고 뒤 시작, 양쪽 어깨 심한 통증, 열·몸이 좋지 않음)",
+            "'do not do things that seem to make it worse', 2주 뒤 완화 시작, 6개월 이상, 6~8주 운동, 'do not make up your own strenuous exercises or use heavy gym equipment'",
+            "Page last reviewed 22 May 2023, next review due 22 May 2026"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "서브·높은 포핸드 반복 부담, 서브 준비 자세(머리 위·바깥 회전)에서 내부 충돌, 60~120도 측면 거상·안쪽 회전 시 통증",
+            "First Aid: 'Play less tennis and certainly perform fewer serves and smashes', 어깨 높이 위 동작 최소화",
+            "코르티손 4문장(단기 도움, 힘줄 약화, 다시 치면 통증 자주 돌아옴, 경기 선수 제한)",
+            "운동 프로그램은 (sports) physician/physiotherapist가 모니터링, 통증 없이 모든 운동 가능 시 복귀 준비",
+            "Stage 3 순서: 벽·미니테니스와 'underhand serve ... below shoulder level as much as possible' → 플랫 베이스라인 → 톱스핀·높은 발리 → 머리 위 던지기 → 공 없이 서브 → 서비스라인 서브 → 거리·속도 증가 → 가벼운 스매시 → 포인트·게임·연습 세트·연습 경기 → 2~4주 통증 없으면 실전",
+            "준비·정리운동 각각 최소 10분, 훈련량 서서히, 회복 시간",
+            "2019년 11월 자료, 라켓·스트링 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "'See your care team right away if you have immediate weakness in your arm after an injury'",
+            "'Some types of rotator cuff injuries are more common in people who participate in sports such as baseball, tennis and weightlifting'",
+            "'Rotator cuff tears are most common in people older than 50'",
+            "증상: 깊은 둔한 통증, 수면 방해, 머리 빗기·등 뒤로 손 뻗기 어려움, 팔 힘 빠짐, 통증 없는 손상도 있음",
+            "페이지 날짜 May 22, 2025"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "'Young athletes who use their arms overhead for swimming, baseball, tennis, and volleyball are particularly at risk'",
+            "초기 증상 가벼움·조기 치료 안 함, 쓸 때와 쉴 때 가벼운 통증, 진행 시 밤의 심한 통증·힘과 가동범위 감소",
+            "비수술 첫 항목 Rest: activity modification such as avoiding overhead activities, 회복 수 주~수개월",
+            "검토 날짜 표시 없음(canonical은 /bodypart/shoulder/ 경로로 같은 글)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "911: 'Seek emergency medical help if you: Have a hard time breathing / Feel tightness in your chest / Are sweating'(심장마비 신호)",
+            "'If you hurt your shoulder by falling or through another accident, get a ride to urgent care or the emergency room' — 사고 부상만으로 응급 진료",
+            "'You need urgent medical attention if you have:' 변형(after a fall는 첫 항목에만)/사용 불가·팔을 몸에서 떼어 움직일 수 없음/극심한 통증/갑작스러운 부기 — 각각 별도 항목",
+            "예약: Swelling / Redness / Tenderness and warmth around the joint / Pain that is getting worse / A harder time moving your shoulder — 각각 별도 항목",
+            "Self-care: Don't use your shoulder in ways that cause or worsen pain",
+            "페이지 날짜 Aug. 31, 2023"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T02:10:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json",
+        "contentHash": "6a07f4d4444e79ea90c765441d7912afd8c11048d515274f95f0fbac6f618435"
       },
       "checks": [],
       "deployment": {
@@ -72377,7 +72540,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -72387,12 +72550,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 55 shoulder author A (executor); Risky batch 55 fix author (executor)",
+      "readerQuestion": "플랫·슬라이스·킥 서브 가운데 어깨에 덜 부담되는 서브가 있나요, 어깨가 불편하면 어떤 서브나 대안을 골라야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3dfcef38d2528be08a2e7037c7a8c6b7e2a355e94e1b7b4ddad06225b8bd48df",
@@ -72402,18 +72565,120 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "cf74194ef4836efe6e3b981ab2d0c6b83e012578a48c240b1995630501a0a58a",
-        "scores": {},
-        "score": null,
+        "contentHash": "28ff7cd0fa4b4fc2b68cc294ca6fa31f74087bb47f297141c02536c94ab45fdd",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3445225",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "Sports Health 2011;3(6):504-513, An 8-Stage Model for Evaluating the Tennis Serve",
+            "'The lower body does not show major differences in the 3 serves'",
+            "'The major differences seen in serves occur higher in the kinetic chain' — racket face angle by forearm pronation and internal shoulder rotation",
+            "킥 서브 하부 몸통 근육 활성 증가 가설 지지 안 됨, 하부 몸통 근육 8개 큰 차이 없음",
+            "속도와 회전량은 반비례",
+            "구질별 어깨·허리 부하 비교 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "서브·높은 포핸드 반복 부담, 서브 준비 자세(머리 위·바깥 회전)에서 내부 충돌, 60~120도 측면 거상·안쪽 회전 시 통증",
+            "First Aid: 'Play less tennis and certainly perform fewer serves and smashes', 어깨 높이 위 동작 최소화",
+            "코르티손 4문장(단기 도움, 힘줄 약화, 다시 치면 통증 자주 돌아옴, 경기 선수 제한)",
+            "운동 프로그램은 (sports) physician/physiotherapist가 모니터링, 통증 없이 모든 운동 가능 시 복귀 준비",
+            "Stage 3 순서: 벽·미니테니스와 'underhand serve ... below shoulder level as much as possible' → 플랫 베이스라인 → 톱스핀·높은 발리 → 머리 위 던지기 → 공 없이 서브 → 서비스라인 서브 → 거리·속도 증가 → 가벼운 스매시 → 포인트·게임·연습 세트·연습 경기 → 2~4주 통증 없으면 실전",
+            "준비·정리운동 각각 최소 10분, 훈련량 서서히, 회복 시간",
+            "2019년 11월 자료, 라켓·스트링 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "'Young athletes who use their arms overhead for swimming, baseball, tennis, and volleyball are particularly at risk'",
+            "초기 증상 가벼움·조기 치료 안 함, 쓸 때와 쉴 때 가벼운 통증, 진행 시 밤의 심한 통증·힘과 가동범위 감소",
+            "비수술 첫 항목 Rest: activity modification such as avoiding overhead activities, 회복 수 주~수개월",
+            "검토 날짜 표시 없음(canonical은 /bodypart/shoulder/ 경로로 같은 글)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "911: 'Seek emergency medical help if you: Have a hard time breathing / Feel tightness in your chest / Are sweating'(심장마비 신호)",
+            "'If you hurt your shoulder by falling or through another accident, get a ride to urgent care or the emergency room' — 사고 부상만으로 응급 진료",
+            "'You need urgent medical attention if you have:' 변형(after a fall는 첫 항목에만)/사용 불가·팔을 몸에서 떼어 움직일 수 없음/극심한 통증/갑작스러운 부기 — 각각 별도 항목",
+            "예약: Swelling / Redness / Tenderness and warmth around the joint / Pain that is getting worse / A harder time moving your shoulder — 각각 별도 항목",
+            "Self-care: Don't use your shoulder in ways that cause or worsen pain",
+            "페이지 날짜 Aug. 31, 2023"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "See a GP: 'shoulder pain is getting worse or does not improve after 2 weeks' / 'it's very difficult to move your arm or shoulder'",
+            "Urgent GP/NHS 111 아홉 항목(갑작스럽거나 매우 심한 통증, 팔을 움직일 수 없음, 모양 변화·심한 부기, 사라지지 않는 저림, 감각 없음, 뜨겁거나 차가움, 부상·사고 뒤 시작, 양쪽 어깨 심한 통증, 열·몸이 좋지 않음)",
+            "'do not do things that seem to make it worse', 2주 뒤 완화 시작, 6개월 이상, 6~8주 운동, 'do not make up your own strenuous exercises or use heavy gym equipment'",
+            "Page last reviewed 22 May 2023, next review due 22 May 2026"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "'See your care team right away if you have immediate weakness in your arm after an injury'",
+            "'Some types of rotator cuff injuries are more common in people who participate in sports such as baseball, tennis and weightlifting'",
+            "'Rotator cuff tears are most common in people older than 50'",
+            "증상: 깊은 둔한 통증, 수면 방해, 머리 빗기·등 뒤로 손 뻗기 어려움, 팔 힘 빠짐, 통증 없는 손상도 있음",
+            "페이지 날짜 May 22, 2025"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tennis-health---fitness/national/q-a--picking-the-right-equipment-and-preventing-injuries.html",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "2022년 5월 2일, Colvin 박사 USTA sport science committee 위원",
+            "헤드 크기·그립 크기·줄 장력, 줄 장력·굵기가 팔꿈치·어깨·손목 문제에 기여할 수 있음, 스트링 담당자 없으면 코치",
+            "오버그립 정기 교체(물집·미끄러짐)",
+            "어깨·팔꿈치·손목 문제 선수는 기술을 조금 바꿔 큰 차이를 낼 수 있음",
+            "라켓 무게·밸런스 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T02:10:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json",
+        "contentHash": "28ff7cd0fa4b4fc2b68cc294ca6fa31f74087bb47f297141c02536c94ab45fdd"
       },
       "checks": [],
       "deployment": {
@@ -72427,7 +72692,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -72437,12 +72702,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 55 shoulder author A (executor); Risky batch 55 fix author (executor)",
+      "readerQuestion": "서브할 때 어깨가 신경 쓰이는데, 라켓이나 줄 장력 같은 장비를 바꾸면 도움이 되나요, 무엇부터 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "2c021ff9da43c3ce3bc8a58e93f43767ab71a354e2bee63e9b27f024012ee52e",
@@ -72452,18 +72717,106 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "81b9c4518fbe960910ff89c3648a2615752fa4daa008879cce65437caca2ff55",
-        "scores": {},
-        "score": null,
+        "contentHash": "5a507b68ab377c656250da89b0c48056519b462d097ebfdeebf8dc51aa4d16b7",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "911: 'Seek emergency medical help if you: Have a hard time breathing / Feel tightness in your chest / Are sweating'(심장마비 신호)",
+            "'If you hurt your shoulder by falling or through another accident, get a ride to urgent care or the emergency room' — 사고 부상만으로 응급 진료",
+            "'You need urgent medical attention if you have:' 변형(after a fall는 첫 항목에만)/사용 불가·팔을 몸에서 떼어 움직일 수 없음/극심한 통증/갑작스러운 부기 — 각각 별도 항목",
+            "예약: Swelling / Redness / Tenderness and warmth around the joint / Pain that is getting worse / A harder time moving your shoulder — 각각 별도 항목",
+            "Self-care: Don't use your shoulder in ways that cause or worsen pain",
+            "페이지 날짜 Aug. 31, 2023"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "서브·높은 포핸드 반복 부담, 서브 준비 자세(머리 위·바깥 회전)에서 내부 충돌, 60~120도 측면 거상·안쪽 회전 시 통증",
+            "First Aid: 'Play less tennis and certainly perform fewer serves and smashes', 어깨 높이 위 동작 최소화",
+            "코르티손 4문장(단기 도움, 힘줄 약화, 다시 치면 통증 자주 돌아옴, 경기 선수 제한)",
+            "운동 프로그램은 (sports) physician/physiotherapist가 모니터링, 통증 없이 모든 운동 가능 시 복귀 준비",
+            "Stage 3 순서: 벽·미니테니스와 'underhand serve ... below shoulder level as much as possible' → 플랫 베이스라인 → 톱스핀·높은 발리 → 머리 위 던지기 → 공 없이 서브 → 서비스라인 서브 → 거리·속도 증가 → 가벼운 스매시 → 포인트·게임·연습 세트·연습 경기 → 2~4주 통증 없으면 실전",
+            "준비·정리운동 각각 최소 10분, 훈련량 서서히, 회복 시간",
+            "2019년 11월 자료, 라켓·스트링 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "'Young athletes who use their arms overhead for swimming, baseball, tennis, and volleyball are particularly at risk'",
+            "초기 증상 가벼움·조기 치료 안 함, 쓸 때와 쉴 때 가벼운 통증, 진행 시 밤의 심한 통증·힘과 가동범위 감소",
+            "비수술 첫 항목 Rest: activity modification such as avoiding overhead activities, 회복 수 주~수개월",
+            "검토 날짜 표시 없음(canonical은 /bodypart/shoulder/ 경로로 같은 글)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tennis-health---fitness/national/q-a--picking-the-right-equipment-and-preventing-injuries.html",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "2022년 5월 2일, Colvin 박사 USTA sport science committee 위원",
+            "헤드 크기·그립 크기·줄 장력, 줄 장력·굵기가 팔꿈치·어깨·손목 문제에 기여할 수 있음, 스트링 담당자 없으면 코치",
+            "오버그립 정기 교체(물집·미끄러짐)",
+            "어깨·팔꿈치·손목 문제 선수는 기술을 조금 바꿔 큰 차이를 낼 수 있음",
+            "라켓 무게·밸런스 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "See a GP: 'shoulder pain is getting worse or does not improve after 2 weeks' / 'it's very difficult to move your arm or shoulder'",
+            "Urgent GP/NHS 111 아홉 항목(갑작스럽거나 매우 심한 통증, 팔을 움직일 수 없음, 모양 변화·심한 부기, 사라지지 않는 저림, 감각 없음, 뜨겁거나 차가움, 부상·사고 뒤 시작, 양쪽 어깨 심한 통증, 열·몸이 좋지 않음)",
+            "'do not do things that seem to make it worse', 2주 뒤 완화 시작, 6개월 이상, 6~8주 운동, 'do not make up your own strenuous exercises or use heavy gym equipment'",
+            "Page last reviewed 22 May 2023, next review due 22 May 2026"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "'See your care team right away if you have immediate weakness in your arm after an injury'",
+            "'Some types of rotator cuff injuries are more common in people who participate in sports such as baseball, tennis and weightlifting'",
+            "'Rotator cuff tears are most common in people older than 50'",
+            "증상: 깊은 둔한 통증, 수면 방해, 머리 빗기·등 뒤로 손 뻗기 어려움, 팔 힘 빠짐, 통증 없는 손상도 있음",
+            "페이지 날짜 May 22, 2025"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T02:10:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json",
+        "contentHash": "5a507b68ab377c656250da89b0c48056519b462d097ebfdeebf8dc51aa4d16b7"
       },
       "checks": [],
       "deployment": {
@@ -72477,7 +72830,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -72487,12 +72840,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 55 shoulder author A (executor); Risky batch 55 fix author (executor)",
+      "readerQuestion": "경기 날 서브할 때 어깨가 신경 쓰이면 경기 전, 경기 중, 경기 뒤에 무엇을 기준으로 계속하거나 멈춰야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "0172b398e9cd27f990a275c06dd9cbb93f506ae0b2b3118ce0390792b56a919d",
@@ -72502,18 +72855,90 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7e3de534c8fa767f3edd6bc6efd98418fee8ee586803b1ba31c3404bf0ffe16f",
-        "scores": {},
-        "score": null,
+        "contentHash": "070f1d90bf83572498d49dac920cf7b111ac53234175f94ad7f09cd90836b600",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T03:00:00+09:00",
+          "claims": [
+            "Rule 16: 'release the ball by hand in any direction' 뒤 땅에 닿기 전에 침, 'A player who is able to use only one arm may use the racket for the release of the ball'",
+            "Rule 29(a): 포인트 사이 최대 25초, 엔드 교체 최대 90초, 각 세트 첫 게임 뒤와 타이브레이크 중에는 쉬지 않음, 세트 휴식 최대 120초",
+            "Rule 29(c): 'No extra time shall be given to allow a player to recover condition', 'a player suffering from a treatable medical condition may be allowed one medical time-out of three minutes'",
+            "표지에 연도 없음, 저작권 표기 2025"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "checkedAt": "2026-12-25T03:00:00+09:00",
+          "claims": [
+            "911: 'Seek emergency medical help if you: Have a hard time breathing / Feel tightness in your chest / Are sweating'",
+            "'If you hurt your shoulder by falling or through another accident, get a ride to urgent care or the emergency room'",
+            "'You need urgent medical attention if you have:' 변형(after a fall은 첫 항목만)/'No ability to use your shoulder or move your arm away from your body'/Intense pain/Sudden swelling",
+            "예약: Swelling / Redness / Tenderness and warmth around the joint / Pain that is getting worse / A harder time moving your shoulder",
+            "Rest: 'Don't use your shoulder in ways that cause or worsen pain'",
+            "페이지 날짜 Aug. 31, 2023"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "checkedAt": "2026-12-25T03:00:00+09:00",
+          "claims": [
+            "See a GP: 'shoulder pain is getting worse or does not improve after 2 weeks' / 'it's very difficult to move your arm or shoulder' (2주 시작점은 정의 없음)",
+            "긴급 GP/NHS 111 아홉 항목",
+            "'stay active and gently move your shoulder', 'do not do things that seem to make it worse', 'You usually need to do these things for 2 weeks before shoulder pain starts to ease', 6개월 이상, 'do not make up your own strenuous exercises or use heavy gym equipment'",
+            "Page last reviewed 22 May 2023, next review due 22 May 2026"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "checkedAt": "2026-12-25T03:00:00+09:00",
+          "claims": [
+            "증상: 'Disturb sleep', 'Make it difficult to comb your hair or reach behind your back', 팔 힘 빠짐",
+            "'See your care team right away if you have immediate weakness in your arm after an injury'",
+            "테니스 위험 요인, 'Rotator cuff tears are most common in people older than 50'",
+            "페이지 날짜 May 22, 2025"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "checkedAt": "2026-12-25T03:00:00+09:00",
+          "claims": [
+            "'Play less tennis and certainly perform fewer serves and smashes'",
+            "'Use an underhand serve, delivering the ball below shoulder level as much as possible'",
+            "'Once practice matches have been completed for two to four weeks pain free, you can sign up to play a match!'",
+            "서브·높은 포핸드 반복 부담, 서브 준비 자세(머리 위·바깥 회전)의 내부 충돌",
+            "2019년 11월 자료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:05:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX2-editorial-review.json",
+        "contentHash": "070f1d90bf83572498d49dac920cf7b111ac53234175f94ad7f09cd90836b600"
       },
       "checks": [],
       "deployment": {
@@ -72527,7 +72952,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -72537,12 +72962,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 55 shoulder author B (executor)",
+      "readerQuestion": "서브 때문에 어깨가 신경 쓰이는 사람이 한 달 기록을 어떻게 돌아보고 다음 달 서브 연습을 정해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "498c5db05ce601d4f38e65dddcccd198fb02412cccb72118c01a62347fbc9578",
@@ -72552,18 +72977,77 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "b853ce76c3dd9ad6494275d5343b30c01b3d6bae39e0a00798eab1c7be2178df",
-        "scores": {},
-        "score": null,
+        "contentHash": "a90fe4ef55408839560d8222163d29baf38a83c420f1e343f44f97b6804951e6",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "긴급 GP/NHS 111 9개 항목(원문 'if:' 아래 개별 항목, 본문 9개 모두 원문과 일치)",
+            "'See a GP if' 2개 항목: 점점 심해지거나 2주 뒤에도 나아지지 않음 / 팔·어깨를 움직이기 매우 어려움",
+            "'do not do things that seem to make it worse', 2주 뒤 통증 완화 시작, 6개월 이상",
+            "Page last reviewed 22 May 2023, Next review due 22 May 2026",
+            "6~8주 어깨 운동, 힘든 운동을 스스로 만들거나 무거운 기구 쓰지 않기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "심장마비 신호: 숨쉬기 힘듦 / 가슴 조임 / 땀(원문 'Seek emergency medical help if you:' 아래 개별 항목)",
+            "넘어짐·사고로 다치면 'get a ride to urgent care or the emergency room'",
+            "긴급 진료 4항목(넘어진 뒤 관절 변형, 어깨를 쓰거나 팔을 몸에서 떼어 움직일 수 없음, 극심한 통증, 갑작스러운 부기) — 'or' 구조 일치",
+            "진료 예약 5항목, 'Don't use your shoulder in ways that cause or worsen pain'",
+            "페이지 게시일 2023-08-31, 검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/shoulder/shoulder-impingementrotator-cuff-tendinitis",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "'Young athletes ... tennis ... particularly at risk'",
+            "'Beginning symptoms may be mild', 'Patients often do not seek treatment at an early stage'",
+            "'The pain is typically at its worst at night'",
+            "검토 날짜 표시 없음(©1995-2026)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "2019년 11월 자료",
+            "준비·마무리 운동 'a minimum of ten minutes each'",
+            "'Build up training gradually', 'sufficient recovery period between training sessions and matches'",
+            "3단계 복귀 순서와 통증 없는 연습 경기 2~4주, 모든 운동을 자신 있게 통증 없이 할 때 시작, (sports) physician/physiotherapist가 모니터"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T22:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json",
+        "contentHash": "a90fe4ef55408839560d8222163d29baf38a83c420f1e343f44f97b6804951e6"
       },
       "checks": [],
       "deployment": {
@@ -72577,7 +73061,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -72587,12 +73071,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 55 shoulder author B (executor)",
+      "readerQuestion": "서브 연습을 파트너와 할 때 보는 사람은 무엇을 봐 주고, 어깨가 아프다고 하면 어떻게 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d66e08431a239630be5495330845c317523120bdd936d5258e026425def9c529",
@@ -72602,18 +73086,82 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ec1592a53ef2d079f49f113f0376caa3e37188a81cdf0d736f1cedd0c22e7d19",
-        "scores": {},
-        "score": null,
+        "contentHash": "b5e7858f5ec0ed8f90cce6e97f728464c61f06744c25f534c04e66d76ad5a372",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "긴급 GP/NHS 111 9개 항목(원문 'if:' 아래 개별 항목, 본문 9개 모두 원문과 일치)",
+            "'See a GP if' 2개 항목: 점점 심해지거나 2주 뒤에도 나아지지 않음 / 팔·어깨를 움직이기 매우 어려움",
+            "'do not do things that seem to make it worse', 2주 뒤 통증 완화 시작, 6개월 이상",
+            "Page last reviewed 22 May 2023, Next review due 22 May 2026"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "심장마비 신호: 숨쉬기 힘듦 / 가슴 조임 / 땀(원문 'Seek emergency medical help if you:' 아래 개별 항목)",
+            "넘어짐·사고로 다치면 'get a ride to urgent care or the emergency room'",
+            "긴급 진료 4항목(넘어진 뒤 관절 변형, 어깨를 쓰거나 팔을 몸에서 떼어 움직일 수 없음, 극심한 통증, 갑작스러운 부기) — 'or' 구조 일치",
+            "진료 예약 5항목, 'Don't use your shoulder in ways that cause or worsen pain'",
+            "페이지 게시일 2023-08-31, 검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/shoulder/shoulder-impingementrotator-cuff-tendinitis",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "초기 증상이 가볍고 일찍 치료받지 않는 경우가 많음",
+            "검토 날짜 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "서브 같은 머리 위 동작에서 통증 악화, 경기 뒤 통증과 수면 어려움, 힘 빠짐, 등 뒤·몸 앞 가로질러 손 뻗기 어려움",
+            "2019년 11월 자료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--develop-a-serve-ritual.html",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "'A consistent routine will lead to a more consistent serve'",
+            "날짜 표시 없음, 어깨·부상 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T22:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json",
+        "contentHash": "b5e7858f5ec0ed8f90cce6e97f728464c61f06744c25f534c04e66d76ad5a372"
       },
       "checks": [],
       "deployment": {
@@ -72627,7 +73175,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -72637,12 +73185,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 55 shoulder author B (executor)",
+      "readerQuestion": "어깨를 생각해 서브 연습이 있는 날 세션 순서와 한 주 연습 일정을 어떻게 짜야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d9959f29a78738a072b57bb3ae040bdb4b92cce49cb83db3a4f6aaca9ce19115",
@@ -72652,18 +73200,75 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "cd12776d932dc92a21eb2a324f993a4a0e9e4ea2dc197a82116bc3025271d5be",
-        "scores": {},
-        "score": null,
+        "contentHash": "ee9c133e2c3ac77ff8a21abf756ac4b83c0c3f977c4af7c20acebfea857ef995",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "서브 준비 자세의 안쪽 충돌, 많은 서브와 높은 포핸드가 원인",
+            "준비·마무리 운동 각각 최소 10분",
+            "어깨 뒤쪽 스트레칭",
+            "훈련량 서서히, 세션·경기 사이 충분한 회복",
+            "2019년 11월 자료, 세션 순서·서브 개수 처방 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/shoulder/shoulder-impingementrotator-cuff-tendinitis",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "'Young athletes ... tennis ... particularly at risk'(본문은 '젊은' 누락)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "긴급 GP/NHS 111 9개 항목(원문 'if:' 아래 개별 항목, 본문 9개 모두 원문과 일치)",
+            "'See a GP if' 2개 항목: 점점 심해지거나 2주 뒤에도 나아지지 않음 / 팔·어깨를 움직이기 매우 어려움",
+            "'do not do things that seem to make it worse', 2주 뒤 통증 완화 시작, 6개월 이상",
+            "Page last reviewed 22 May 2023, Next review due 22 May 2026",
+            "'do not make up your own strenuous exercises or use heavy gym equipment'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "심장마비 신호: 숨쉬기 힘듦 / 가슴 조임 / 땀(원문 'Seek emergency medical help if you:' 아래 개별 항목)",
+            "넘어짐·사고로 다치면 'get a ride to urgent care or the emergency room'",
+            "긴급 진료 4항목(넘어진 뒤 관절 변형, 어깨를 쓰거나 팔을 몸에서 떼어 움직일 수 없음, 극심한 통증, 갑작스러운 부기) — 'or' 구조 일치",
+            "진료 예약 5항목, 'Don't use your shoulder in ways that cause or worsen pain'",
+            "페이지 게시일 2023-08-31, 검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T22:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json",
+        "contentHash": "ee9c133e2c3ac77ff8a21abf756ac4b83c0c3f977c4af7c20acebfea857ef995"
       },
       "checks": [],
       "deployment": {
@@ -72677,7 +73282,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -72687,12 +73292,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 55 shoulder author B (executor); Risky batch 55 fix author (executor)",
+      "readerQuestion": "브레이크포인트처럼 긴장되는 순간에 서브를 서두르지 않고 어깨 상태를 확인하려면 어떻게 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "dcc03fb038857ec5082d64b2e2d13fd112f90169fc8ffa9e0256b5dba234c286",
@@ -72702,18 +73307,100 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "32f1c5518d41e4a035f281ec9a0e76975bbd7a18c5cd62acdb48a66ec57b72bc",
-        "scores": {},
-        "score": null,
+        "contentHash": "405cf94e8f60632bffe40bd39f2d669cfd02524306f57e416dc26bebfeb19e28",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "Rule 16: release the ball by hand in any direction and hit before it hits the ground; 한 팔만 쓰는 선수는 라켓으로 놓을 수 있음",
+            "Rule 20: after a fault the server shall serve again without delay",
+            "Rule 24(a): two consecutive faults",
+            "Rule 29(a): 25초, 시간은 본문에서 'starts from the moment that one point finishes until the first service is struck', 90초, 120초, 각 세트 첫 게임 뒤·타이브레이크 중 연속 진행, ITF 승인으로 연장 가능",
+            "Rule 29(c): treatable medical condition 3분 메디컬 타임아웃 1회, 컨디션 회복용 추가 시간 없음",
+            "표지에 연도 없음, 저작권 표기 2025"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--develop-a-serve-ritual.html",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "공 세 번 튀기기, 'Rocking side to side, breathing out'",
+            "'Anything that forces you to take your time … control and focus', 'A consistent routine will lead to a more consistent serve', 'no matter what the score'",
+            "날짜 표시 없음, 어깨·부상 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-mental-game--pressure-serve-drill.html",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "2017년 4월 29일, 연속 목표 맞히기로 압박 서브 연습, 텍스트에 세부 방법 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "911: 'Seek emergency medical help if you: Have a hard time breathing / Feel tightness in your chest / Are sweating'(심장마비 신호)",
+            "'If you hurt your shoulder by falling or through another accident, get a ride to urgent care or the emergency room' — 사고 부상만으로 응급 진료",
+            "'You need urgent medical attention if you have:' 변형(after a fall는 첫 항목에만)/사용 불가·팔을 몸에서 떼어 움직일 수 없음/극심한 통증/갑작스러운 부기 — 각각 별도 항목",
+            "예약: Swelling / Redness / Tenderness and warmth around the joint / Pain that is getting worse / A harder time moving your shoulder — 각각 별도 항목",
+            "Self-care: Don't use your shoulder in ways that cause or worsen pain",
+            "페이지 날짜 Aug. 31, 2023"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "'See your care team right away if you have immediate weakness in your arm after an injury'",
+            "'Some types of rotator cuff injuries are more common in people who participate in sports such as baseball, tennis and weightlifting'",
+            "'Rotator cuff tears are most common in people older than 50'",
+            "증상: 깊은 둔한 통증, 수면 방해, 머리 빗기·등 뒤로 손 뻗기 어려움, 팔 힘 빠짐, 통증 없는 손상도 있음",
+            "페이지 날짜 May 22, 2025"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "checkedAt": "2026-12-25T02:10:00+09:00",
+          "claims": [
+            "See a GP: 'shoulder pain is getting worse or does not improve after 2 weeks' / 'it's very difficult to move your arm or shoulder'",
+            "Urgent GP/NHS 111 아홉 항목(갑작스럽거나 매우 심한 통증, 팔을 움직일 수 없음, 모양 변화·심한 부기, 사라지지 않는 저림, 감각 없음, 뜨겁거나 차가움, 부상·사고 뒤 시작, 양쪽 어깨 심한 통증, 열·몸이 좋지 않음)",
+            "'do not do things that seem to make it worse', 2주 뒤 완화 시작, 6개월 이상, 6~8주 운동, 'do not make up your own strenuous exercises or use heavy gym equipment'",
+            "Page last reviewed 22 May 2023, next review due 22 May 2026"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T02:10:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-FIX-editorial-review.json",
+        "contentHash": "405cf94e8f60632bffe40bd39f2d669cfd02524306f57e416dc26bebfeb19e28"
       },
       "checks": [],
       "deployment": {
@@ -72727,7 +73414,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -72737,12 +73424,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 55 shoulder author B (executor)",
+      "readerQuestion": "서브 때문에 어깨가 신경 쓰일 때 몇 주 동안 무엇을 기록해야 하고, 기록을 보고 언제 병원에 가야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f9c118ebe556e1355ff67cd7deb644e45b164d05b5d85e5d197af7467f0997c6",
@@ -72752,18 +73439,87 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "af648d2dc15bd2d34e99c5357721f87d2382b0c322315e2092928e23e3012c68",
-        "scores": {},
-        "score": null,
+        "contentHash": "5bbba778cb8a2427ea3e6e8733404a90982dffde75997fbc7894445ea7787665",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/shoulder/shoulder-impingementrotator-cuff-tendinitis",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "'Young athletes who use their arms overhead for swimming, baseball, tennis, and volleyball are particularly at risk'",
+            "'Beginning symptoms may be mild', 'Patients often do not seek treatment at an early stage'",
+            "'The pain is typically at its worst at night'",
+            "'pain and stiffness when you try to lift your arm and reach for things above your head'",
+            "등 뒤로 손 뻗기는 이 페이지에 없음(본문은 이 항목을 Mayo 근거로 정확히 구분)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "'dull ache deep in the shoulder', 'Disturb sleep', 'difficult to comb your hair or reach behind your back', 'accompanied by arm weakness'",
+            "'See your care team right away if you have immediate weakness in your arm after an injury'",
+            "위험 요인: 'baseball, tennis and weightlifting'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "서브 같은 머리 위 동작에서 통증 악화, 경기 뒤 쑤시는 통증, 아픈 쪽으로 누우면 잠들기 어려움",
+            "훈련량 서서히, 세션·경기 사이 회복",
+            "2019년 11월 자료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "긴급 GP/NHS 111 9개 항목(원문 'if:' 아래 개별 항목, 본문 9개 모두 원문과 일치)",
+            "'See a GP if' 2개 항목: 점점 심해지거나 2주 뒤에도 나아지지 않음 / 팔·어깨를 움직이기 매우 어려움",
+            "'do not do things that seem to make it worse', 2주 뒤 통증 완화 시작, 6개월 이상",
+            "Page last reviewed 22 May 2023, Next review due 22 May 2026"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "심장마비 신호: 숨쉬기 힘듦 / 가슴 조임 / 땀(원문 'Seek emergency medical help if you:' 아래 개별 항목)",
+            "넘어짐·사고로 다치면 'get a ride to urgent care or the emergency room'",
+            "긴급 진료 4항목(넘어진 뒤 관절 변형, 어깨를 쓰거나 팔을 몸에서 떼어 움직일 수 없음, 극심한 통증, 갑작스러운 부기) — 'or' 구조 일치",
+            "진료 예약 5항목, 'Don't use your shoulder in ways that cause or worsen pain'",
+            "페이지 게시일 2023-08-31, 검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-24T22:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch55-B1-editorial-review.json",
+        "contentHash": "5bbba778cb8a2427ea3e6e8733404a90982dffde75997fbc7894445ea7787665"
       },
       "checks": [],
       "deployment": {
@@ -72777,7 +73533,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
