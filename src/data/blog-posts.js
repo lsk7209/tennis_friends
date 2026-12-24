@@ -2178,19 +2178,19 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-elbow-load-management-beginner-checklist",
-    title: "테니스 엘보 예방 체크리스트: 라켓 잡기 전 확인할 것",
-    excerpt:
-      "테니스를 막 시작한 사람이 팔꿈치 통증을 겪기 전에 그립, 스트링, 준비운동을 미리 점검하는 방법을 정리했습니다.",
+    title: "팔꿈치가 걱정되는 입문자의 라켓 잡기 전 체크리스트: 그립·공·자세·연습량",
+    excerpt: "테니스를 막 시작할 때 팔꿈치 부담과 관련해 ITF·ACSM·AAOS·NHS 자료가 말하는 그립, 공, 자세, 연습량 늘리는 법과 코치에게 물어볼 질문, 진료가 필요한 신호를 정리했습니다.",
     category: "건강 & 피트니스",
-    tags: ["팔꿈치", "테니스 엘보", "부상 예방", "회복", "부상", "초보가"],
+    tags: ["테니스 엘보", "입문자", "그립 사이즈", "체크리스트", "팔꿈치 통증"],
+    updatedAt: "2026-12-24T22:00:00+09:00",
   },
   {
     id: "tennis-elbow-load-management-common-mistakes",
-    title: "테니스 엘보를 키우는 흔한 실수와 바로잡는 순서",
-    excerpt:
-      "이미 테니스를 치고 있는 사람들이 팔꿈치 통증을 키우는 대표적인 실수 네 가지와 이를 바로잡는 순서를 정리했습니다.",
+    title: "팔꿈치 부담 관리 계획에서 흔한 실수 다섯 가지: 주간 계획표 고쳐 쓰기",
+    excerpt: "팔꿈치 부담을 줄이려고 일주일 연습 계획을 세울 때 흔한 실수 다섯 가지를 NHS·ACSM·ITF 자료로 짚고, 흔한 계획과 고친 계획을 나란히 비교했습니다.",
     category: "건강 & 피트니스",
-    tags: ["팔꿈치", "테니스 엘보", "부상 예방", "회복", "부상", "자주"],
+    tags: ["테니스 엘보", "부담 관리", "흔한 실수", "연습 계획", "운동 복귀"],
+    updatedAt: "2026-12-24T22:00:00+09:00",
   },
   {
     id: "tennis-elbow-load-management-practice-routine",
@@ -2211,11 +2211,11 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-elbow-load-management-comparison-guide",
-    title: "라켓 스펙별 팔꿈치 부담 비교로 보는 선택 기준",
-    excerpt:
-      "라켓 무게, 헤드 사이즈, 스트링 종류에 따라 팔꿈치에 전달되는 부담이 어떻게 달라지는지 비교해 정리했습니다.",
+    title: "라켓 스펙과 팔꿈치 부담: ITF·AAOS·ACSM 자료가 일치하는 것과 엇갈리는 것",
+    excerpt: "라켓 강성, 헤드 크기, 줄 장력, 그립, 공, 무게에 대해 ITF·AAOS·ACSM이 각각 무엇이라고 하는지 표로 비교하고, 엇갈리는 항목을 읽는 법과 진료가 필요한 신호를 정리했습니다.",
     category: "건강 & 피트니스",
-    tags: ["팔꿈치", "테니스 엘보", "부상 예방", "회복", "부상", "초보와"],
+    tags: ["테니스 엘보", "라켓 선택", "스트링 장력", "장비 비교", "팔꿈치 통증"],
+    updatedAt: "2026-12-24T22:00:00+09:00",
   },
   {
     id: "tennis-elbow-load-management-record-metrics",
@@ -2235,11 +2235,11 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-elbow-load-management-equipment-setup",
-    title: "팔꿈치 부담을 낮추는 장비 세팅 순서",
-    excerpt:
-      "그립, 스트링 텐션, 라켓 밸런스를 어떤 순서로 점검하고 조정해야 하는지 단계별로 정리했습니다.",
+    title: "팔꿈치가 신경 쓰일 때 장비 점검 순서: 그립·공·줄 장력·라켓·보호대",
+    excerpt: "팔꿈치 부담을 생각해 장비를 손볼 때 활동 조절부터 그립, 공, 줄 장력, 라켓, 보호대 순으로 점검하는 방법과 단계별 기록표, 진료가 필요한 신호를 AAOS·ITF·NHS 자료로 정리했습니다.",
     category: "건강 & 피트니스",
-    tags: ["팔꿈치", "테니스 엘보", "부상 예방", "회복", "부상", "장비"],
+    tags: ["테니스 엘보", "장비 세팅", "그립 사이즈", "스트링 장력", "보호대"],
+    updatedAt: "2026-12-24T22:00:00+09:00",
   },
   {
     id: "tennis-elbow-load-management-pressure-situation",
@@ -2251,11 +2251,11 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-elbow-load-management-monthly-review",
-    title: "한 달마다 팔꿈치 상태를 점검하는 방법",
-    excerpt:
-      "한 달간의 통증 추세와 장비 교체 시기를 돌아보고 다음 달 연습량을 조정하는 점검 방법을 정리했습니다.",
+    title: "한 달에 한 번 팔꿈치 점검: 4주 기록으로 다음 달 연습량 정하기",
+    excerpt: "지난 4주의 팔꿈치 기록과 공·줄·보호대 사용을 돌아보고 다음 달 계획을 정하는 월간 점검표입니다. 한 달을 기다리지 말고 진료를 받아야 할 기준도 NHS·Mayo Clinic 자료로 정리했습니다.",
     category: "건강 & 피트니스",
-    tags: ["팔꿈치", "테니스 엘보", "부상 예방", "회복", "부상", "한"],
+    tags: ["테니스 엘보", "월간 점검", "부담 관리", "기록", "팔꿈치 통증"],
+    updatedAt: "2026-12-24T22:00:00+09:00",
   },
   {
     id: "tennis-shoulder-serve-care-beginner-checklist",

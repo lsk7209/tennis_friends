@@ -1,0 +1,227 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-24T22:40:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "델타 재검토: /blog/aw2-143-doms-light-day-level-gap (src/data/blog-content/part22-quality-rewrites.ts content/summary/highlight/faq/tags, src/data/blog-posts-part22-overrides.js title/excerpt/tags), /blog/tennis-elbow-load-management-monthly-review (src/data/blog-content/part26-quality-rewrites.ts 마지막 항목 content/summary/highlight/faq/tags). 두 글 전체를 다시 읽고 전부 재채점함.",
+  "sourceAccess": "WebFetch로 직접 다시 열어 확인: CDC NIOSH Signs and Symptoms of Rhabdomyolysis(Reviewed January 18, 2024 — 'one or more of these symptoms', 'Seek medical treatment right away', 세 신호 원문), ITF Injury clinic: tennis elbow(27 Apr 2022 — Stage 2 Return to play 8단계 원문 순서, 새 압력구·피할 공), Mayo Clinic elbow pain When to see a doctor(응급·as soon as possible·make an appointment 세 목록 원문; WebFetch 저장본 2026-12-09), Cleveland Clinic Rhabdomyolysis(Last updated 02/24/2023; 저장본 2026-12-24), Cleveland Clinic DOMS(Last updated 12/19/2025 — 진료 기준, 'These are medical emergencies. Go to the emergency room', 'easing into new activities', 'You probably can't prevent DOMS all the time'). NHS·AAOS·ACSM·RJAH·NHS inform 내용은 이번에 바뀌지 않아 첫 검토(review-D.json, review-L.json)의 확인 결과를 이어 씀. 열지 못한 자료 없음. monthly-review 인라인 FAQ 3개와 faq 필드 3개가 질문·답 글자 단위로 같음을 다시 확인(page.tsx는 hasInlineFaq일 때 FAQSection 숨김). 내부 링크 /blog/aw2-104-tennis-elbow-early-signal-match-record, /blog/tennis-elbow-early-warning-signs 존재 확인. aw2-143에는 내부 링크 없음.",
+  "items": [
+    {
+      "route": "/blog/aw2-143-doms-light-day-level-gap",
+      "contentHash": "41ff3e08344687b7b571e9d202af65b18be74745c33acf4fd72386a9731dce89",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "지난번 거부 사유였던 CDC 문장이 '이런 신호나 진한 소변(홍차·콜라색) 가운데 하나만 있어도 ... 무시하지 말고 바로 치료'로 고쳐져 CDC 원문 'one or more ... Seek medical treatment right away'와 일치합니다. 진한 소변이 필수 조건처럼 읽히던 기준 축소가 사라졌습니다.",
+        "본문 진료 목록 네 항목이 각각 독립 조건이고, Cleveland Clinic 횡문근융해증(증상 네 가지, 1~3일 뒤, 며칠 뒤 통증·약화·부기 지속 시 바로 연락, 'visit a healthcare provider immediately')과 DOMS 페이지('doesn't get better with rest', 'lasts more than a week', 응급실)가 원문과 맞습니다.",
+        "한 줄 요약('진한 소변이나 예상보다 심한 통증은 바로 진료할 신호'), summary('진한 소변 같은 신호가 보이면 즉시 진료'), FAQ가 본문 기준과 같은 방향(어느 하나라도)으로 정리됐습니다.",
+        "'실력 등급이 아니라 평소와의 차이'라는 관점이 NHS inform 원문에 근거하고, 편집부 해석·예시를 표 안에서도 구분했습니다.",
+        "표에 caption과 th scope가 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "faq 필드 두 번째 답(오래 쉬다 복귀할 때)",
+          "reason": "'진한 소변, 근육 부기, 예상보다 심한 통증이 있으면 즉시 진료'는 CDC의 세 번째 신호(전에 끝내던 운동을 끝내지 못할 만큼 힘이 없거나 피곤함)와 Cleveland Clinic의 근육 약화를 빠뜨렸고, 나열 뒤 '이 있으면'이라 셋이 함께 있어야 하는지 모호합니다. 본문 목록은 정확해 veto 수준은 아니지만, FAQ는 검색 결과에 단독으로 노출될 수 있습니다.",
+          "fix": "'진한 소변, 근육 부기나 약화, 예상보다 심한 통증, 전에 끝내던 운동을 끝내지 못할 만큼의 무력감 가운데 하나라도 있으면 즉시 진료를 받으세요'로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "상황별로 다른 점 표 — 복귀 행",
+          "reason": "'예전 운동량을 그대로 하지 않고 랠리로 시작'만 있고 복귀 첫 주를 얼마나 낮춰 시작할지 구체적 출발점이 없습니다(첫 검토와 동일).",
+          "fix": "'편집부 예시'로 복귀 첫 주 경기 수나 시간 상한 같은 출발점을 하나 제시하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "꾸준히 치는 동호인이 빠지기 쉬운 함정",
+          "reason": "한 문단으로 끝나 대회 직후 일정 조정의 구체 예시가 부족합니다(첫 검토와 동일).",
+          "fix": "대회 다음 1~2일 일정 예시와 확인할 신호를 두세 줄 더하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc-niosh-rhabdo",
+          "url": "https://cdc.gov/niosh/rhabdo/signs-symptoms",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "세 신호: 'Muscle cramps, aches, or pains that are more severe than expected' / 'Dark urine (tea- or cola-colored)' / 'Feeling weak or tired, unable to complete tasks or finish a workout you were able to do previously'",
+            "'you might have one or more of these symptoms' — 고친 문장 '가운데 하나만 있어도'와 일치",
+            "'Seek medical treatment right away.'",
+            "Reviewed January 18, 2024"
+          ]
+        },
+        {
+          "id": "cc-rhabdo",
+          "url": "https://my.clevelandclinic.org/health/diseases/21184-rhabdomyolysis",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "증상: muscle swelling, weak muscles, tender and sore muscles, dark pee brown/red/tea-colored",
+            "'Symptoms usually develop one to three days after a muscle injury'",
+            "'Jumping into an exercise program too fast can lead to rhabdomyolysis', 'Your risk increases if you push yourself too hard without resting'",
+            "'visit a healthcare provider immediately', 'If you continue to have muscle pain, weakness, or swelling a few days after exercise, you should call your healthcare provider right away'",
+            "응급실 문장은 이 페이지에 없음(본문 응급실 문장은 cc-doms 근거)",
+            "Last updated 02/24/2023"
+          ]
+        },
+        {
+          "id": "cc-doms",
+          "url": "https://my.clevelandclinic.org/health/symptoms/delayed-onset-muscle-soreness",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "진료: doesn't get better with rest / lasts more than a week / sharp and constant / severe swelling / pee unusually dark or blood",
+            "횡문근융해증·구획증후군: 'These are medical emergencies. Go to the emergency room'",
+            "'you can reduce your risk by easing into new activities', 'You probably can't prevent DOMS all the time'",
+            "새 활동·평소보다 강한 운동, 편심성 동작 예시, 매일 훈련자는 강도 낮추고 다른 근육(첫 검토 확인)",
+            "Last updated 12/19/2025"
+          ]
+        },
+        {
+          "id": "nhs-inform",
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "official": true,
+          "checkedAt": "2026-12-24T22:05:00+09:00",
+          "claims": [
+            "'people of all fitness levels, particularly after trying a new activity or pushing yourself a bit harder than usual'",
+            "2~5일, 며칠 기다리는 편이 나음, 5일 넘게 또는 심해지면 GP",
+            "Last updated 29 April 2024 (첫 검토에서 확인, 이번 변경 없음)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/tennis-elbow-load-management-monthly-review",
+      "contentHash": "5385ab5fcde6c63a3ba888f828e75fe30fda1ef835eab59261b39ab47a804f55",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "지난번 거부 사유였던 Mayo '가능한 한 빨리' 항목이 원문 'A sudden injury to your elbow, especially if you hear a snap or cracking sound'대로 '팔꿈치를 갑자기 다친 경우(특히 뚝·우두둑 소리)'로 돌아왔고, '이번 달에' 같은 기간 제한이 빠졌으며 '월간 점검을 기다리지 말고 바로'가 이 항목 전체(갑작스러운 부상, 심한 통증·붓기·멍, 움직이기 어려움)에 붙었습니다.",
+        "Mayo 세 목록(응급 2개, 가능한 한 빨리 3개, 예약 3개)이 원문과 항목 수·조건까지 일치하고, 응급 항목의 '특히 피가 나거나 다른 부상이 함께 있을 때'가 '특히'로 정확히 옮겨져 조건이 좁혀지지 않았습니다.",
+        "'월간 점검 전에 먼저 확인할 것' 절이 갑작스러운 부상과 응급 신호는 그날 바로 대응한다고 밝혀, 요약·하이라이트·FAQ의 '월간 점검은 진료를 미루는 날이 아니다'라는 의도가 끝까지 지켜집니다.",
+        "ITF 복귀 단계 문장이 원문 순서(미니 테니스 → 포핸드·백핸드 베이스라인 → 발리 → 스매시·서브 → 연습 경기 → 경기)와 어긋나지 않고, '줄여 옮겼으니 원문을 함께 보라'고 밝혔습니다.",
+        "인라인 FAQ와 faq 필드가 글자 단위로 같고, RJAH 6~12주·4~8주를 진료를 미루는 근거로 쓰지 말라고 못 박았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "월간 점검 전에 먼저 확인할 것 — 첫 두 문장",
+          "reason": "'팔꿈치를 갑자기 다쳤거나 아래 응급 신호가 있으면 그날 바로'만 들어, Mayo의 '가능한 한 빨리' 목록에 함께 있는 '관절 주변 심한 통증·붓기·멍'과 '팔꿈치를 움직이거나 팔을 돌리기 어려움'이 이 절에서는 빠졌습니다. 아래 목록 항목에는 '월간 점검을 기다리지 말고 바로'가 붙어 있어 독자가 진료를 미룰 위험은 작으므로 veto는 아니지만, 절의 요약 문장이 기준을 일부만 담았습니다.",
+          "fix": "'팔꿈치를 갑자기 다쳤거나, 관절 주변이 심하게 아프고 붓거나 멍이 들었거나, 팔꿈치를 움직이기 어렵거나, 아래 응급 신호가 있으면'처럼 '가능한 한 빨리' 세 항목을 모두 넣으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "한 달 점검 질문표",
+          "reason": "주별 '아픈 날 수'를 세라고 하지만 4주 기록을 한 장에 모으는 빈 양식(주1~주4 칸)이 없습니다(첫 검토와 동일).",
+          "fix": "주1~주4 칸이 있는 간단한 표 예시를 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "회복 기간을 어떻게 읽을까 — ITF 복귀 단계",
+          "reason": "ITF 원문은 엘보에 특화해 처음에는 양손·플랫 백핸드만, 이어 슬라이스를 서서히 넣고('no topspin!') 발리 뒤에야 모든 백핸드로 가며, 클레이 같은 느린 코트에서 시작하라고 합니다. 글은 줄였다고 밝혔지만 테니스 엘보 독자에게 가장 쓸모 있는 이 백핸드 제한을 빼서 깊이가 얕습니다.",
+          "fix": "'ITF는 처음엔 양손·플랫 백핸드만 치고 슬라이스를 서서히 넣으며 탑스핀은 피하고, 모든 백핸드는 발리 단계 뒤에 넣으라고 합니다' 한 문장을 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "한 달 점검 질문표 '공과 줄 상태' 행",
+          "reason": "줄을 맨 날짜를 보라고 하지만 줄 교체 주기에 대해 확인한 자료에 기준이 없다는 점을 밝히지 않아 무엇을 판단할지가 얕습니다(첫 검토와 동일).",
+          "fix": "'줄 교체 주기는 확인한 자료에 기준이 없음'을 한 줄 밝히세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "mayo",
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "응급: 'An unusual angle or severe change in your elbow, especially if you also have bleeding or other injuries', 'A bone that you can see' — 일치",
+            "가능한 한 빨리: 'A sudden injury to your elbow, especially if you hear a snap or cracking sound', 'Severe pain, swelling and bruising around the joint', 'Trouble moving your elbow or using your arm ... or turning your arm from palm up to palm down' — 고친 항목과 일치, 기간 제한 없음",
+            "예약: 집에서 관리해도 낫지 않음 / 팔을 안 쓸 때도 통증 / 'Worsening redness, swelling or pain' — 일치"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/en/news-and-media/articles/injury-clinic-tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-24T22:30:00+09:00",
+          "claims": [
+            "27 Apr 2022",
+            "Stage 2 Return to play 순서: 1 mini-tennis(forehands and backhands) 2 baseline forehands and (double-handed) backhands, 느린 코트 권장 3 flat/double-handed backhands, slice 서서히, no topspin 4 volleys 5 all types of backhands 6 smash and service 7 practice match 8 match play — 글의 '포핸드·백핸드 랠리'는 2~3단계(베이스라인)에 해당하고 발리보다 앞이라 순서가 맞음, '줄여 옮김' 명시",
+            "'Choose new, pressurised tennis balls', 'Avoid, old, wet, and pressureless tennis balls'"
+          ]
+        },
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "아픈 활동 피하거나 줄이기",
+            "최소 2주 자가 관리 뒤에도 아프면 GP, 6주 뒤 물리치료",
+            "검토일 2024-05-31 (첫 검토 확인, 변경 없음)"
+          ]
+        },
+        {
+          "id": "aaos",
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "official": true,
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "증상은 서서히 나타나 몇 주~몇 달에 걸쳐 악화 (첫 검토 확인)"
+          ]
+        },
+        {
+          "id": "acsm",
+          "url": "https://acsm.org/docs/default-source/files-for-resource-library/smb-tennis-elbow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "강도 천천히",
+            "팔꿈치 통증 시 활동 중단 (첫 검토 확인)"
+          ]
+        },
+        {
+          "id": "rjah",
+          "url": "https://www.rjah.nhs.uk/media/dcroc322/tennis-elbow-print-friendly.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T22:03:00+09:00",
+          "claims": [
+            "서서히 늘리기, 대부분 6~12주, 운동 첫 4~8주 약간 악화 정상일 수 있음, 감당할 수 있는 수준, 통증 활동 때만 지지대, 따끔거림은 다른 원인 가능 (첫 검토 확인)"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-24T22:40:00+09:00",
+  "postReviewEdits": []
+}
