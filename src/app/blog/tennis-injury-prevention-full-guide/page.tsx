@@ -1,18 +1,17 @@
 import Article from '@/components/blog/Article';
 import TOC from '@/components/blog/TOC';
 import { FAQ } from '@/components/blog/FAQ';
-import { Badge } from '@/components/ui/badge';
 
 export const metadata = {
-  title: '테니스 부상 예방 루틴 | 10분 워밍업·가동성·쿨다운 완전 정리',
-  description: '어깨·팔꿈치·무릎 보호를 위한 워밍업·가동성·쿨다운 3단계 루틴과 지역별 기후 대응, 부상 징후별 대처법까지.',
-  keywords: ['테니스 부상 예방', '워밍업', '가동성', '쿨다운', '스트레칭', '팔꿈치 통증', '어깨 통증', '무릎 통증'],
+  title: '테니스 부상 예방 체크리스트 | 치기 전·치는 중·친 뒤 점검할 것',
+  description: '미국정형외과학회(AAOS), 호주 스포츠의학회, NIAMS 자료로 정리한 동호인용 부상 예방 체크리스트입니다. 몸 데우기, 장비와 코트 점검, 멈춰야 할 신호를 다룹니다.',
+  keywords: ['테니스 부상 예방', '테니스 워밍업', '테니스 쿨다운', '테니스화', '테니스 부상 체크리스트'],
   alternates: {
     canonical: 'https://tennisfrens.com/blog/tennis-injury-prevention-full-guide',
   },
   openGraph: {
-    title: '테니스 부상 예방 루틴 | 10분 워밍업·가동성·쿨다운 완전 정리',
-    description: '어깨·팔꿈치·무릎 보호를 위한 워밍업·가동성·쿨다운 3단계 루틴과 지역별 기후 대응, 부상 징후별 대처법까지.',
+    title: '테니스 부상 예방 체크리스트 | 치기 전·치는 중·친 뒤 점검할 것',
+    description: '몸 데우기, 장비와 코트 점검, 멈춰야 할 신호를 공식 자료로 정리했습니다.',
     url: 'https://tennisfrens.com/blog/tennis-injury-prevention-full-guide',
     siteName: 'TennisFriends',
     locale: 'ko_KR',
@@ -20,8 +19,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: '테니스 부상 예방 루틴 | 10분 워밍업·가동성·쿨다운 완전 정리',
-    description: '어깨·팔꿈치·무릎 보호를 위한 워밍업·가동성·쿨다운 3단계 루틴과 지역별 기후 대응, 부상 징후별 대처법까지.',
+    title: '테니스 부상 예방 체크리스트 | 치기 전·치는 중·친 뒤 점검할 것',
+    description: '몸 데우기, 장비와 코트 점검, 멈춰야 할 신호를 공식 자료로 정리했습니다.',
   },
   robots: {
     index: true,
@@ -30,256 +29,190 @@ export const metadata = {
 };
 
 const tocItems: Array<{ id: string; text: string; depth: 2 | 3 }> = [
-  { id: 'warmup-4-minutes', text: '1단계 — 워밍업 4분 (혈류와 신경 활성화)', depth: 2 },
-  { id: 'mobility-4-minutes', text: '2단계 — 가동성 4분 (움직임 범위 확장)', depth: 2 },
-  { id: 'cooldown-5-minutes', text: '3단계 — 쿨다운 5분 (근막 이완과 회복)', depth: 2 },
-  { id: 'regional-climate-adaptation', text: '계절별 기후 대응 루틴', depth: 2 },
-  { id: 'injury-signs-and-treatment', text: '부상 신호와 대처법', depth: 2 },
-  { id: 'conclusion-routine-is-skill', text: '결론 — 루틴은 기술이다', depth: 2 },
+  { id: 'before-court', text: '1. 코트에 가기 전', depth: 2 },
+  { id: 'warmup', text: '2. 몸 데우기와 스트레칭', depth: 2 },
+  { id: 'during-play', text: '3. 치는 동안', depth: 2 },
+  { id: 'after-play', text: '4. 친 뒤', depth: 2 },
+  { id: 'checklist-table', text: '5. 한 장 체크리스트', depth: 2 },
+  { id: 'see-a-doctor', text: '6. 이럴 땐 운동을 멈추고 진료를 받으세요', depth: 2 },
+  { id: 'references', text: '참고한 자료', depth: 2 },
 ];
 
 const faqs = [
   {
-    q: '워밍업은 몇 분이 적당할까요?',
-    a: '최소 8~10분을 권장합니다. 기온이 낮을수록 2분 추가하세요.'
+    q: '워밍업은 몇 분 하면 되나요?',
+    a: 'AAOS 테니스 부상 예방 자료는 팔 벌려 뛰기, 고정식 자전거, 제자리 달리기나 걷기로 3~5분 몸을 데운 뒤 천천히 스트레칭하고 각 스트레칭을 30초 유지하라고 안내합니다. 이것이 부상을 막아 준다는 약속은 아닙니다.',
   },
   {
-    q: '팔꿈치 통증이 생겼어요.',
-    a: '폼 교정보다 휴식이 우선입니다. 전완 근막이완 + 얼음찜질을 병행하세요.'
+    q: '하드코트에서 칠 때 따로 주의할 점이 있나요?',
+    a: 'AAOS는 시멘트, 아스팔트, 합성 코트처럼 쿠션이 없는 하드코트에서의 경기를 되도록 피하라고 하고, 하드코트에서 허리 부상을 줄이려면 충격을 흡수하는 뒤꿈치 깔창을 쓰라고 합니다. 국내 동호인 코트 대부분이 하드코트라면, 신발과 깔창 상태를 더 자주 점검하세요.',
   },
   {
-    q: '정적 스트레칭은 경기 전에 하면 안 되나요?',
-    a: '경기 전엔 동적 스트레칭 위주로. 정적은 경기 후 쿨다운에서.'
+    q: '조금 아픈데 테이핑하고 치면 괜찮을까요?',
+    a: '호주 스포츠의학회는 이미 아프거나 다친 상태에서 경기하지 말라고 하고, 관절 부상 이력이 있으면 테이핑이나 보호대에 대해 경기 전에 전문가 조언을 받으라고 합니다. 테이핑이 통증을 참고 치는 이유가 되면 안 됩니다.',
   },
-  {
-    q: '기구가 꼭 필요할까요?',
-    a: '밴드 하나와 폼롤러면 충분합니다. 없다면 수건과 물병으로 대체 가능합니다.'
-  },
-  {
-    q: '매일 해도 괜찮나요?',
-    a: '네. 가벼운 루틴은 매일, 강도 높은 드릴은 격일로 수행하면 좋습니다.'
-  }
 ];
 
 export default function TennisInjuryPreventionFullGuidePage() {
-  const title = '부상 예방은 워밍업이 끝이 아니다 — 어깨·팔꿈치·무릎을 지키는 10분 가동성 루틴과 경기 후 회복까지 완전 설계';
-  const excerpt = '테니스 부상의 80%는 준비 부족 때문이다. 워밍업-가동성-쿨다운 루틴을 구조화하면 매 경기 부상 없이 성장할 수 있다.';
+  const title = '테니스 부상 예방 체크리스트 — 치기 전·치는 중·친 뒤 점검할 것';
+  const excerpt = '부상을 완전히 막는 루틴은 없습니다. 대신 공식 자료가 공통으로 권하는 몸 데우기, 장비·코트 점검, 멈춰야 할 신호를 한 장으로 정리했습니다.';
 
   return (
     <Article ymylTopic="medical"
       slug="tennis-injury-prevention-full-guide" date="2024-01-01" title={title} excerpt={excerpt}>
-      <div className="bg-gradient-to-r from-green-50 to-emerald-50 dark:from-green-950 dark:to-emerald-950 p-6 rounded-lg mb-8">
-        <div className="flex items-center gap-2 mb-3">
-          <Badge className="bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300">
-            건강 가이드
-          </Badge>
-          <Badge className="bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300">
-            부상 예방
-          </Badge>
-        </div>
-        <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-          "오늘은 몸이 좀 뻣뻣한데…" 하고 그냥 라켓을 잡는 순간, 부상의 확률은 두 배로 올라갑니다. 테니스는 '순간 가속과 회전의 스포츠'이기 때문에 관절과 근육을 예열하지 않으면 피로가 누적되고, 결국 통증으로 되돌아옵니다. 대부분의 팔꿈치·어깨·무릎 통증은 잘못된 기술보다 '준비 부족'에서 시작됩니다. 부상을 막는 가장 확실한 방법은 워밍업·가동성·쿨다운을 루틴화하는 것입니다.
-        </p>
+      <div className="article-summary">
+        <p><strong>핵심 요약</strong></p>
+        <ul>
+          <li>아프거나 아픈 데가 있는 날은 치지 않는 것이 첫 번째 점검입니다.</li>
+          <li>3~5분 몸을 데운 뒤 스트레칭하고, 끝날 때는 천천히 강도를 낮춥니다.</li>
+          <li>치다가 아프면 그 자리에서 멈춥니다. 통증을 참고 치지 않습니다.</li>
+        </ul>
+        <p>이 글은 일반 건강 정보입니다. 체크리스트를 지켜도 부상이 생길 수 있고, 진단이나 치료를 대신하지 않습니다.</p>
       </div>
 
       <TOC items={tocItems} />
 
-      <section id="warmup-4-minutes" className="mb-12">
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-          <span className="bg-red-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">1</span>
-          1단계 — 워밍업 4분 (혈류와 신경 활성화)
-        </h2>
-
-        <p className="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-          테니스 전 워밍업의 목적은 '온도 상승'이 아니라 '신경 연결'입니다. 팔과 다리에 명령을 보내는 회로를 켜야 합니다. 다음 순서를 따라 하세요.
+      <section id="before-court" className="mt-12">
+        <h2>1. 코트에 가기 전</h2>
+        <p>
+          호주 스포츠의학회(Sports Medicine Australia)는 테니스에서 발목·무릎·허벅지 같은 하체 부상이 가장 흔하고, 팔꿈치·어깨·손목 부상은 빠르고 반복적인 팔 동작 때문에 생기는 경우가 많으며, 허리 통증도 흔하다고 설명합니다. 그리고 경기 전에 다음을 권합니다(
+          <a href="https://sma.org.au/resources-advice/tennis" target="_blank" rel="noopener noreferrer">Sports Medicine Australia</a>).
         </p>
-
-        <div className="space-y-3 mb-6">
-          <div className="bg-red-50 dark:bg-red-950 p-4 rounded-lg">
-            <h3 className="font-bold text-red-800 dark:text-red-200 mb-2">1. 어깨 서클 10회 × 2세트</h3>
-            <p className="text-red-700 dark:text-red-300 text-sm">견갑 움직임 확보.</p>
-          </div>
-          <div className="bg-red-50 dark:bg-red-950 p-4 rounded-lg">
-            <h3 className="font-bold text-red-800 dark:text-red-200 mb-2">2. 팔꿈치 굴신 15회</h3>
-            <p className="text-red-700 dark:text-red-300 text-sm">전완 근육 활성화.</p>
-          </div>
-          <div className="bg-red-50 dark:bg-red-950 p-4 rounded-lg">
-            <h3 className="font-bold text-red-800 dark:text-red-200 mb-2">3. 손목 회전 20회</h3>
-            <p className="text-red-700 dark:text-red-300 text-sm">라켓 스윙 충격 흡수 대비.</p>
-          </div>
-          <div className="bg-red-50 dark:bg-red-950 p-4 rounded-lg">
-            <h3 className="font-bold text-red-800 dark:text-red-200 mb-2">4. 고관절 오픈/클로즈 10회씩</h3>
-            <p className="text-red-700 dark:text-red-300 text-sm">중심 안정화.</p>
-          </div>
-          <div className="bg-red-50 dark:bg-red-950 p-4 rounded-lg">
-            <h3 className="font-bold text-red-800 dark:text-red-200 mb-2">5. 라이트 스킵 60초</h3>
-            <p className="text-red-700 dark:text-red-300 text-sm">체온 + 신경 활성화.</p>
-          </div>
-        </div>
-
-        <div className="bg-red-50 dark:bg-red-950 p-4 rounded-lg border-l-4 border-red-500">
-          <p className="text-red-800 dark:text-red-200 text-sm">
-            <strong>💡 핵심:</strong> 이 루틴은 단순하지만, 수행하면 어깨의 피로감이 눈에 띄게 줄어듭니다. 정적 스트레칭(쭉 버티는 동작)은 이때 피하세요. 힘을 빼는 게 아니라, 리듬을 만드는 단계입니다.
-          </p>
-        </div>
-      </section>
-
-      <section id="mobility-4-minutes" className="mb-12">
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-          <span className="bg-blue-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">2</span>
-          2단계 — 가동성 4분 (움직임 범위 확장)
-        </h2>
-
-        <p className="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-          테니스는 어깨 회전각, 고관절 회전, 발목 가동성이 중요합니다. 이를 위해 '동적 가동성 드릴'을 추천합니다.
-        </p>
-
-        <div className="space-y-4 mb-6">
-          <div className="bg-blue-50 dark:bg-blue-950 p-4 rounded-lg">
-            <h3 className="font-bold text-blue-800 dark:text-blue-200 mb-2">밴드 풀어파트 15회</h3>
-            <p className="text-blue-700 dark:text-blue-300 text-sm">등 상부 근육을 깨워 백핸드 시 어깨 부하 감소.</p>
-          </div>
-          <div className="bg-blue-50 dark:bg-blue-950 p-4 rounded-lg">
-            <h3 className="font-bold text-blue-800 dark:text-blue-200 mb-2">월슬라이드 10회</h3>
-            <p className="text-blue-700 dark:text-blue-300 text-sm">어깨 관절과 견갑골 동시 조정.</p>
-          </div>
-          <div className="bg-blue-50 dark:bg-blue-950 p-4 rounded-lg">
-            <h3 className="font-bold text-blue-800 dark:text-blue-200 mb-2">힙 힌지 & 토르소 회전 10회</h3>
-            <p className="text-blue-700 dark:text-blue-300 text-sm">체간 연결 활성화.</p>
-          </div>
-          <div className="bg-blue-50 dark:bg-blue-950 p-4 rounded-lg">
-            <h3 className="font-bold text-blue-800 dark:text-blue-200 mb-2">발목 도어징크 10회</h3>
-            <p className="text-blue-700 dark:text-blue-300 text-sm">풋워크 중심이동 안정화.</p>
-          </div>
-        </div>
-
-        <div className="bg-blue-50 dark:bg-blue-950 p-4 rounded-lg border-l-4 border-blue-500">
-          <p className="text-blue-800 dark:text-blue-200 text-sm">
-            <strong>💡 효과:</strong> 이 네 가지는 하루 5분으로도 충분히 수행 가능하며, 지속하면 체간 회전 속도가 부드러워지고, '갑자기 찌릿한 통증'이 사라집니다.
-          </p>
-        </div>
-      </section>
-
-      <section id="cooldown-5-minutes" className="mb-12">
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-          <span className="bg-green-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">3</span>
-          3단계 — 쿨다운 5분 (근막 이완과 회복)
-        </h2>
-
-        <p className="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-          경기 후 바로 정지하면 근육이 짧아지고 젖산이 남습니다. 쿨다운은 회복의 시작이자 다음날 통증 예방의 핵심입니다.
-        </p>
-
-        <div className="space-y-3 mb-6">
-          <div className="bg-green-50 dark:bg-green-950 p-4 rounded-lg">
-            <h3 className="font-bold text-green-800 dark:text-green-200 mb-2">1. 심박 안정화 2분</h3>
-            <p className="text-green-700 dark:text-green-300 text-sm">복식호흡으로 맥박을 천천히 낮춥니다.</p>
-          </div>
-          <div className="bg-green-50 dark:bg-green-950 p-4 rounded-lg">
-            <h3 className="font-bold text-green-800 dark:text-green-200 mb-2">2. 정적 스트레칭</h3>
-            <p className="text-green-700 dark:text-green-300 text-sm">햄스트링·대퇴사두·장요근·종아리 각 30초.</p>
-          </div>
-          <div className="bg-green-50 dark:bg-green-950 p-4 rounded-lg">
-            <h3 className="font-bold text-green-800 dark:text-green-200 mb-2">3. 폼롤러 이완</h3>
-            <p className="text-green-700 dark:text-green-300 text-sm">전완·광배근·둔근·종아리 각 30초씩.</p>
-          </div>
-          <div className="bg-green-50 dark:bg-green-950 p-4 rounded-lg">
-            <h3 className="font-bold text-green-800 dark:text-green-200 mb-2">4. 마무리</h3>
-            <p className="text-green-700 dark:text-green-300 text-sm">손목·팔꿈치 부위를 원형으로 부드럽게 마사지.</p>
-          </div>
-        </div>
-
-        <div className="bg-green-50 dark:bg-green-950 p-4 rounded-lg border-l-4 border-green-500">
-          <p className="text-green-800 dark:text-green-200 text-sm">
-            <strong>💡 효과:</strong> 이 과정을 생략하면 다음날 근육이 뻣뻣해지고, 관절이 무거워집니다. 매 경기 후 단 5분만 투자해도 '누적 피로'가 절반 이하로 줄어듭니다.
-          </p>
-        </div>
-      </section>
-
-      <section id="regional-climate-adaptation" className="mb-12">
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-          <span className="bg-indigo-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">4</span>
-          계절별 기후 대응 루틴
-        </h2>
-
-        <p className="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-          한국의 지역별 기후와 코트 조건에 따라 부상 예방 루틴도 달라집니다.
-        </p>
-
-        <div className="space-y-4 mb-6">
-          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
-            <h3 className="font-bold text-gray-900 dark:text-white mb-2">서울·수도권 (건조하고 바람 적음)</h3>
-            <p className="text-gray-700 dark:text-gray-300 text-sm">워밍업 2분 추가, 어깨·손목 중심.</p>
-          </div>
-          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
-            <h3 className="font-bold text-gray-900 dark:text-white mb-2">부산·남해 지역 (습도 높고 미끄러움)</h3>
-            <p className="text-gray-700 dark:text-gray-300 text-sm">발목·무릎 중심, 가동성 루틴 필수.</p>
-          </div>
-          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
-            <h3 className="font-bold text-gray-900 dark:text-white mb-2">대구·내륙 지역 (고온)</h3>
-            <p className="text-gray-700 dark:text-gray-300 text-sm">워밍업 강도 낮추고, 쿨다운·수분 보충 강화.</p>
-          </div>
-          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
-            <h3 className="font-bold text-gray-900 dark:text-white mb-2">제주·해안 지역 (바람과 온도 변화 큼)</h3>
-            <p className="text-gray-700 dark:text-gray-300 text-sm">긴팔 레이어링 + 근막이완 루틴 필수.</p>
-          </div>
-        </div>
-
-        <div className="bg-indigo-50 dark:bg-indigo-950 p-4 rounded-lg border-l-4 border-indigo-500">
-          <p className="text-indigo-800 dark:text-indigo-200 text-sm">
-            <strong>💡 건강 팁:</strong> 이렇게 계절별 환경에 맞춰 루틴을 조정하면 '날씨 피로'까지 줄일 수 있습니다. 환경에 맞는 적응은 부상을 예방하는 가장 효과적인 방법입니다.
-          </p>
-        </div>
-      </section>
-
-      <section id="injury-signs-and-treatment" className="mb-12">
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-          <span className="bg-rose-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">5</span>
-          부상 신호와 대처법
-        </h2>
-
-        <div className="space-y-4 mb-6">
-          <div className="bg-red-50 dark:bg-red-950 p-4 rounded-lg border-l-4 border-red-500">
-            <h3 className="font-bold text-red-800 dark:text-red-200 mb-2">팔꿈치에 찌릿한 통증</h3>
-            <p className="text-red-700 dark:text-red-300 text-sm">
-              스윙 직후라면 '테니스엘보' 초기. 그립 압을 줄이고, 폼롤러로 전완을 1분 이완 후 얼음찜질.
-            </p>
-          </div>
-          <div className="bg-orange-50 dark:bg-orange-950 p-4 rounded-lg border-l-4 border-orange-500">
-            <h3 className="font-bold text-orange-800 dark:text-orange-200 mb-2">무릎 통증</h3>
-            <p className="text-orange-700 dark:text-orange-300 text-sm">
-              풋워크 과도 시 무릎 정렬이 틀어짐. 무릎 밑에 수건을 대고 다리 들기 운동으로 근막 정렬 회복.
-            </p>
-          </div>
-          <div className="bg-purple-50 dark:bg-purple-950 p-4 rounded-lg border-l-4 border-purple-500">
-            <h3 className="font-bold text-purple-800 dark:text-purple-200 mb-2">어깨 묵직함</h3>
-            <p className="text-purple-700 dark:text-purple-300 text-sm">
-              스트레칭보다 '밴드 리트랙션'으로 견갑을 제자리로 복귀.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section id="conclusion-routine-is-skill" className="mb-12">
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-          <span className="bg-cyan-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">6</span>
-          결론 — 루틴은 기술이다
-        </h2>
-
-        <p className="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-          부상 예방은 선택이 아니라 기술입니다. 워밍업과 가동성, 쿨다운은 몸을 '사용 전 세팅'하고 '사용 후 리셋'하는 과정입니다. 꾸준히 하면 스윙의 속도와 안정성이 동시에 올라가고, 40대 이후에도 통증 없는 테니스를 즐길 수 있습니다. 단 하루라도 루틴을 빼먹었다면, 그날은 '준비되지 않은 경기'입니다. 몸이 말해줄 겁니다.
+        <ul>
+          <li>이미 아프거나 다친 상태에서는 경기하지 않기</li>
+          <li>적절한 체력을 유지하고 테니스에 맞는 컨디셔닝 운동하기</li>
+          <li>신발은 전문가 조언을 받아 고르기</li>
+          <li>관절 부상 이력이 있으면 테이핑이나 보호대를 경기 전에 전문가와 상의하기</li>
+          <li>코트 표면에 맞는 공을 쓰고, 젖거나 바람 빠진 공은 쓰지 않기</li>
+        </ul>
+        <p>
+          미국정형외과학회(AAOS)는 발목 부상을 막기 위해 지지력이 좋은 테니스화를 신고, 지지를 더하려면 양말을 두 켤레 신거나 패드가 있는 테니스 양말을 신으라고 합니다(
+          <a href="https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/" target="_blank" rel="noopener noreferrer">AAOS OrthoInfo, Tennis Injury Prevention</a>).
         </p>
       </section>
 
-      
-      {/* FAQ Section */}
+      <section id="warmup" className="mt-12">
+        <h2>2. 몸 데우기와 스트레칭</h2>
+        <p>AAOS 테니스 부상 예방 자료의 순서는 단순합니다.</p>
+        <ol>
+          <li>팔 벌려 뛰기, 고정식 자전거, 제자리 달리기나 걷기로 3~5분 몸을 데웁니다.</li>
+          <li>그다음 천천히 부드럽게 스트레칭하고, 각 스트레칭을 30초 유지합니다.</li>
+        </ol>
+        <p>
+          AAOS의 안전한 운동 자료는 스트레칭보다 몸 데우기가 먼저라고 하고, 운동 프로그램은 천천히 시작해 빈도·강도·시간을 서서히 늘리라고 합니다(
+          <a href="https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise" target="_blank" rel="noopener noreferrer">AAOS OrthoInfo, Safe Exercise</a>). 오랜만에 복귀했다면 첫 주는 평소보다 짧고 가볍게 치는 것이 이 원칙에 맞습니다.
+        </p>
+      </section>
+
+      <section id="during-play" className="mt-12">
+        <h2>3. 치는 동안</h2>
+        <ul>
+          <li>서브나 스매시 때 허리를 필요 이상으로 젖히지 말고, 무릎을 굽히고 뒤꿈치를 들어 상체 무게가 고르게 실리게 합니다(AAOS).</li>
+          <li>앞발 볼로 착지하는 것을 피합니다. AAOS는 아킬레스건 부상으로 이어질 수 있다고 설명합니다.</li>
+          <li>손 물집을 막으려면 라켓 손잡이를 자주 닦아 말립니다(AAOS).</li>
+          <li>한 가지 샷만 지나치게 반복하지 않고, 경기 전·중·후에 물을 마십니다(Sports Medicine Australia).</li>
+          <li>더운 날에는 경기 전·중·후에 그늘을 찾고, 극심한 더위·습도나 젖고 추운 날씨에는 조심합니다(Sports Medicine Australia).</li>
+        </ul>
+      </section>
+
+      <section id="after-play" className="mt-12">
+        <h2>4. 친 뒤</h2>
+        <p>
+          AAOS 안전한 운동 자료는 정리 운동이 몸 데우기의 두 배 정도 걸려야 하고, 완전히 멈추기 전에 최소 10분 동안 동작을 늦추고 강도를 낮추라고 합니다. 또 정기적으로 쉬는 날을 두고 피곤할 때 쉬라고 하며, 피로, 심한 근육통, 통증은 운동하지 않을 좋은 이유라고 설명합니다.
+        </p>
+        <p>
+          게임이 끝나자마자 바로 짐을 싸기보다 코트 주변을 천천히 걷고 가볍게 스트레칭하는 시간을 따로 잡아 두면 이 원칙을 지키기 쉽습니다.
+        </p>
+      </section>
+
+      <section id="checklist-table" className="mt-12">
+        <h2>5. 한 장 체크리스트</h2>
+        <table>
+          <caption>동호인 테니스 부상 예방 점검표(출처별 정리)</caption>
+          <thead>
+            <tr>
+              <th scope="col">시점</th>
+              <th scope="col">점검할 것</th>
+              <th scope="col">근거 자료</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">출발 전</th>
+              <td>오늘 아프거나 다친 곳이 있는가? 있으면 치지 않는다</td>
+              <td>Sports Medicine Australia</td>
+            </tr>
+            <tr>
+              <th scope="row">출발 전</th>
+              <td>지지력 있는 테니스화, 코트에 맞는 공, 젖거나 바람 빠진 공은 빼기</td>
+              <td>AAOS, Sports Medicine Australia</td>
+            </tr>
+            <tr>
+              <th scope="row">시작</th>
+              <td>3~5분 몸 데우기 후 스트레칭, 각 30초</td>
+              <td>AAOS</td>
+            </tr>
+            <tr>
+              <th scope="row">치는 중</th>
+              <td>물 마시기, 한 가지 샷 과다 반복 피하기, 더운 날 그늘</td>
+              <td>Sports Medicine Australia</td>
+            </tr>
+            <tr>
+              <th scope="row">치는 중</th>
+              <td>아프면 그 자리에서 멈추기</td>
+              <td>NIAMS</td>
+            </tr>
+            <tr>
+              <th scope="row">끝</th>
+              <td>최소 10분 동안 동작을 늦추고 강도 낮추기</td>
+              <td>AAOS</td>
+            </tr>
+            <tr>
+              <th scope="row">다음 날까지</th>
+              <td>피로·심한 근육통·통증이 있으면 쉬는 날로 잡기</td>
+              <td>AAOS</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="see-a-doctor" className="mt-12">
+        <h2>6. 이럴 땐 운동을 멈추고 진료를 받으세요</h2>
+        <p>
+          미국 국립관절염·근골격계·피부질환연구소(NIAMS)는 급성 부상이든 과사용 부상이든 통증을 참고 계속하지 말고, 아프게 하는 활동은 바로 멈추라고 합니다(
+          <a href="https://www.niams.nih.gov/health-topics/sports-injuries/diagnosis-treatment-and-steps-to-take" target="_blank" rel="noopener noreferrer">NIAMS</a>). NIAMS가 의료진을 만나야 할 심각한 부상의 증상으로 드는 것은 다음과 같고, 하나만 있어도 해당합니다.
+        </p>
+        <ul>
+          <li>심한 통증이나 붓기나 멍</li>
+          <li>며칠이 지나도 가라앉지 않는 통증과 붓기</li>
+          <li>다친 부위에 어떤 무게도 견딜 수 없음</li>
+          <li>눈에 띄는 변형</li>
+        </ul>
+        <p>
+          Sports Medicine Australia는 다치거나 아프면 경기를 멈추고, 다친 선수는 자격을 갖춘 응급처치 담당자나 스포츠의학 전문가에게 빨리 도움을 받으며, 부상은 완전히 재활한 뒤에 복귀하라고 합니다. 다친 직후 무엇을 하는지는 같은 사이트의 <em>테니스 부상 예방과 회복</em> 글에서 따로 다룹니다.
+        </p>
+      </section>
+
+      <section id="references" className="mt-12">
+        <h2>참고한 자료</h2>
+        <ul>
+          <li>
+            <a href="https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/" target="_blank" rel="noopener noreferrer">AAOS OrthoInfo, Tennis Injury Prevention</a> — 3~5분 몸 데우기, 30초 스트레칭, 테니스화·양말, 하드코트·깔창, 서브 자세, 착지, 손잡이 말리기. 페이지에 검토 날짜 표시가 없습니다.
+          </li>
+          <li>
+            <a href="https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise" target="_blank" rel="noopener noreferrer">AAOS OrthoInfo, Safe Exercise</a> — 서서히 늘리기, 정리 운동 시간, 쉬는 날, 통증·피로를 쉬는 이유로 보기.
+          </li>
+          <li>
+            <a href="https://sma.org.au/resources-advice/tennis" target="_blank" rel="noopener noreferrer">Sports Medicine Australia, Tennis</a> — 흔한 부상 부위, 아플 때 경기하지 않기, 장비·공, 물, 더위, 완전 재활 후 복귀.
+          </li>
+          <li>
+            <a href="https://www.niams.nih.gov/health-topics/sports-injuries/diagnosis-treatment-and-steps-to-take" target="_blank" rel="noopener noreferrer">NIAMS, Sports Injuries</a> — 통증을 참고 계속하지 않기, 심각한 부상 증상.
+          </li>
+        </ul>
+        <p>모든 자료는 2026년 12월 24일에 확인했습니다.</p>
+      </section>
+
       <FAQ items={faqs} />
-
-      <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-8">
-        <h3 className="font-bold text-gray-900 dark:text-white mb-3">관련 글 더보기</h3>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        </div>
-      </div>
     </Article>
   );
 }
