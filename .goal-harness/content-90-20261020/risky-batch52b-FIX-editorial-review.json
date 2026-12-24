@@ -1,0 +1,727 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-24T21:09:00+09:00",
+  "reviewStage": "risky_batch52b_delta",
+  "scope": "/blog/aw2-122-ankle-clay-slide-twenty-min-routine, /blog/aw2-136-summer-hydration-beginner-checklist, /blog/aw2-137-summer-hydration-twenty-min-routine, /blog/aw2-138-summer-hydration-level-gap, /blog/aw2-139-summer-hydration-match-record, /blog/aw2-140-summer-hydration-common-mistakes. 최종 텍스트는 /home/claude/tennis_friends(content/risky-batch-52b, 미커밋 작업 트리)의 src/data/blog-content/part22-quality-rewrites.ts(content·summary·highlight·faq)와 src/data/blog-posts-part22-overrides.js(title·excerpt·tags)에서 처음부터 다시 읽음. 각 slug는 두 파일에 한 번씩만 있음. 제안서(proposal-FIX.json)는 검증 대상으로만 참고. 처음부터 다시 점수를 매겼고, 새 문장(질병관리청 물 먹이기, '응급 의료', NHS 보호 단계, 137 캡션, 139 체인지오버 11번)과 모든 119·진료 문장을 원문과 단어 단위로 대조함.",
+  "sourceAccess": "WebFetch로 직접 다시 읽음(서비스가 2026-12-21~24 저장본으로 응답한 경우 있음): NHS Sprains and strains(PRICE·111·999 목록), NHS Heat exhaustion and heatstroke(예방 목록과 999 목록 단어 단위), NHS Dehydration, 질병관리청 국가건강정보포털 cntnts_sn=3848(응급조치 '수분 및 염분의 제공', 자주하는 질문, 기존 질환자 관리 문장 — 2회), 질병관리청 2026-07-28 보도자료(2회), ITF 2026 Rules of Tennis PDF Rule 10·29, CDC Heat and Athletes, CDC/NIOSH Heat-related Illnesses, CDC Measuring Physical Activity Intensity, Mayo Clinic Ankle pain When to see a doctor, AAOS OrthoInfo Tennis Injury Prevention, LTA 클레이 두 페이지. 열지 못한 자료 없음. 내부 링크 /blog/aw2-227-senior-onboarding-safety-twenty-min-routine 존재 확인(part24 overrides·aw-part12).",
+  "items": [
+    {
+      "route": "/blog/aw2-122-ankle-clay-slide-twenty-min-routine",
+      "contentHash": "d8c1a9dcd83ae04b864ebd9ece656f89f3c5eb6c94f8a155b2331f9f45ff074d",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS PRICE의 보호(보조대·발과 발목을 받쳐 주는 신발)와 휴식(되도록 체중을 싣지 않기)이 원문대로 나뉘어 지난 감점이 해소됐습니다.",
+        "NHS 999 네 항목과 111 여섯 항목을 단어 단위로 옮겼고, '하나만 있어도' 해당한다는 점과 직접 운전 금지를 분명히 적었습니다.",
+        "메이오 클리닉에서는 진료 예약 기준만 옮겼다고 밝혀 기준을 넓히거나 좁혔다는 오해가 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "며칠 관리한 뒤에도 확인할 것 / 참고한 자료(Mayo)",
+          "reason": "메이오 페이지의 즉시 진료 기준 가운데 NHS 목록에 없는 '열린 상처'와 '피부색 변화·열감·압통 같은 감염 신호'는 여전히 옮기지 않았습니다. 글이 'NHS 기준을 따랐다'고 밝혀 출처를 잘못 전하지는 않으므로 거부 사유는 아닙니다. 슬라이드 찰과상이 함께 있는 독자에게 안내가 빠집니다.",
+          "fix": "NHS 목록 뒤에 '메이오 클리닉은 열린 상처가 있거나 피부색 변화·열감·압통 같은 감염 신호가 있을 때도 곧바로 진료를 받으라고 합니다'를 더하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "루틴 중 발목을 접질렸다면",
+          "reason": "접질린 뒤 언제 슬라이드 연습을 다시 시작할지에 대한 안내가 없습니다.",
+          "fix": "'통증 없이 걷고 체중을 실을 수 있게 된 뒤 공 없는 짧은 슬라이드부터, 불확실하면 의료진에게 복귀 시점을 물으세요(편집부 권고)'를 짧게 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "클레이 적응 20분 예시 / 8~18분 구간",
+          "reason": "슬라이드 동작 근거가 LTA 선수 팁 두 줄에 한정됩니다(편집부 예시로 표시됨).",
+          "fix": "동호인용 슬라이드 단계 자료를 하나 더 찾거나 한계 문장을 유지하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "FAQ '연습 중 발목을 살짝 접질렸는데…' 답",
+          "reason": "본문은 이번에 'try not to'를 '되도록 체중을 싣지 않도록'으로 옮겼는데 FAQ 답은 '체중을 싣지 않도록 하라'로 남아 본문과 표현이 어긋납니다. 기준을 바꾸지는 않습니다.",
+          "fix": "FAQ 답도 '되도록 체중을 싣지 않도록'으로 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "PRICE: 'Protection – protect the injury, for example by using a support, or shoes that support your foot or ankle.' → 보호 항목 일치",
+            "'Rest – stop any exercise or activities and try not to put any weight on the injury.' → '되도록' 일치",
+            "얼음 20분·2~3시간마다, 압박·올리기, 처음 며칠 열·음주·마사지 피하기",
+            "111 목록 6항목·999 목록 4항목 단어 단위 일치, 'Do not drive to A&E'",
+            "워밍업 부족·지친 근육이 흔한 원인, 검토 2024-04-23/다음 2027-04-23"
+          ]
+        },
+        {
+          "id": "mayo-ankle",
+          "url": "https://www.mayoclinic.org/symptoms/ankle-pain/basics/when-to-see-doctor/sym-20050796",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "진료 예약: 2~5일 집에서 관리해도 나아지지 않는 계속되는 붓기, 몇 주가 지나도 나아지지 않는 계속되는 통증",
+            "즉시 진료 목록(열린 상처·감염 신호 포함)은 글에 옮기지 않았음을 확인",
+            "2025-02-21"
+          ]
+        },
+        {
+          "id": "aaos",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "차가운 근육은 다치기 쉬움, 3~5분 워밍업 예시, 각 스트레칭 30초, 잘 받쳐 주는 테니스화",
+            "검토 날짜 표시 없음"
+          ]
+        },
+        {
+          "id": "lta-clay",
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "슬라이드는 부자연스러운 동작이라 코트 연습 가치, 더 체력적인 표면",
+            "게시 날짜 표시 없음"
+          ]
+        },
+        {
+          "id": "lta-tips",
+          "url": "https://www.lta.org.uk/news/playing-on-clay-top-tips-with-heather-watson-jay-clarke-and-arthur-fery/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "무릎이 발끝을 넘지 않기, 친 뒤가 아니라 미끄러지며 샷에 들어가기",
+            "2020-09-25"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-136-summer-hydration-beginner-checklist",
+      "contentHash": "04acf8c113f68df2496ad2ebf50cc0091a7d70f074c0314d1ca77e70fb333fd4",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "'응급 처치'가 NHS 원문(emergency medical help)대로 '119나 응급실 같은 응급 의료'로 바뀌어 네 단계 처치가 필요 없다는 오해가 사라졌습니다.",
+        "질병관리청 문장(응답이 명료하고 의식이 뚜렷할 때에만 물, 열사병 의심 시 물 없이 즉시 119, 의식 없으면 질식 위험)을 원문의 조건 그대로 옮겼습니다. 두 조건을 '그리고'로, 열사병 의심을 단독 금지 조건으로 적어 기준이 넓어지거나 좁아지지 않았습니다.",
+        "119·진료 문장(CDC 즉시 진료, NHS 111, NHS 999 여덟 항목, 질병관리청 119)이 모두 원문과 일치하고 직접 운전 금지도 들어 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요 / 질병관리청 119 문장",
+          "reason": "119 기준인 '심뇌혈관 질환 증상'이 무엇인지 여전히 예시가 없어 초보가 알아보기 어렵습니다. 원문 위치도 응급조치가 아니라 기존 질환자 관리 항목입니다(내용은 일치).",
+          "fix": "'심뇌혈관 질환 증상(가슴 통증, 갑작스러운 두통, 마비·감각 이상, 어눌한 말투 등)'처럼 포털의 예시를 붙이고 '질병관리청 국가건강정보포털은 ~라고 합니다'로 위치 표현을 고치세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "열사병 신호 목록·119 대기 문단·맺음 문단",
+          "reason": "열사병 신호 8개와 119 대기 문단(이번에 더한 질병관리청 물 문장 포함), 맺음 문단이 여름 수분 글들에서 글자 그대로 반복됩니다. 기준을 좁히지 않으려는 의도된 공유라 감점은 최소로 두었습니다.",
+          "fix": "공유 목록은 유지하되 목록 앞 도입 문장을 각 글 상황에 맞게 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요",
+          "reason": "'CDC 안내의 문장입니다'처럼 출처를 문장 뒤에 따로 붙이는 끝맺음과 '~라고 합니다' 반복이 남아 있습니다.",
+          "fix": "출처를 문장 안으로 넣어 한 번만 쓰세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kdca-press",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "2026-07-28 보도자료 제목 일치",
+            "'갈증을 느끼지 않아도 규칙적으로 물 자주 마시기', '신장질환자는 의사와 상담 후 섭취'",
+            "'가장 더운 시간대에는 야외작업, 운동 등을 자제하고', '갑자기 날씨가 더워질 경우 자신의 건강 상태를 살피며 활동 강도 조절하기'",
+            "'헐렁하고 밝은색의 가벼운 옷 입기', 외출 시 양산·모자로 햇볕 차단"
+          ]
+        },
+        {
+          "id": "kdca-portal",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "응급조치 '수분 및 염분의 제공': '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다.' 원문 확인",
+            "'의식이 없는 경우에는 물이 기도로 흘러 들어가 질식사를 할 수 있기 때문에 절대 물을 먹이지 않습니다.' 확인",
+            "자주하는 질문: '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다.' 확인",
+            "기존 질환자 관리: '열사병 증상(의식저하, 땀이 안날 경우), 심뇌혈관 질환 증상이 있는 경우 : 119로 바로 연락하는 것이 가장 중요합니다.'",
+            "'폭염 속에서는 활동 전, 활동 중 및 활동 후에 물을 마시는 것이 중요합니다', 활동 전 약 2컵(1/2리터)·활동 중 20분마다 한 컵, 갈증을 기다리지 않기",
+            "'가장 힘든 육체 활동은 당일의 가장 시원한 시간대에 배치', 통풍이 잘 되는 곳에서 휴식, 챙이 큰 모자, 열탈진 주요 증상",
+            "업데이트 2026-08-03"
+          ]
+        },
+        {
+          "id": "cdc-athletes",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "이른·늦은 시간 일정, 'Drink more water than usual, and don't wait until you're thirsty'",
+            "헐렁하고 가볍고 밝은 색 옷, 자외선 차단제 덧바르기, 천천히 시작",
+            "동료 상태 살피기, 'If you feel faint or weak, STOP all activity and get to a cool place'",
+            "'Muscle cramping may be an early sign of heat-related illness', 'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "검토 2024-06-25"
+          ]
+        },
+        {
+          "id": "nhs-heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "열탈진 증상 목록과 네 단계 처치(스포츠음료·경구 수분 보충 분말, 천으로 싼 냉찜질 팩) 원문 일치",
+            "'Stay with them until they're better', 30분 안에 식고 나아지기 시작",
+            "'Heat exhaustion does not usually need emergency medical help if you can cool down within 30 minutes.' → '대개 119나 응급실 같은 응급 의료가 필요하지 않지만' 일치",
+            "'Call 999 now if' 8개 항목 단어 단위 일치(갈색·검은 피부 주석 포함)",
+            "기다리는 동안 젖은 천·부채질·찬물, 의식 소실 시 회복 자세·구급대 알림·호흡·맥박 확인·CPR, 'Do not drive yourself to A&E'",
+            "NHS 111: 'symptoms of heat exhaustion that you're struggling to treat'",
+            "위험군(어린이·노인·당뇨병·심장 문제 같은 장기 질환), 예방(light-coloured, loose clothing / avoid drinking too much alcohol / avoid extreme exercise / drink more cold drinks)",
+            "검토 2026-05-28, 다음 검토 2029-05-28"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-137-summer-hydration-twenty-min-routine",
+      "contentHash": "6169530a45133fc25c102bb903251d7458ed83719c85113f1a454cb2386fbd87",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "'응급 의료' 수정과 질병관리청 물 먹이기 문장이 원문 조건 그대로 들어가 지난 두 감점이 해소됐습니다.",
+        "30분을 '기다려도 되는 시간'이 아니라 지켜보는 시간으로 설명하고, 그 사이 신호가 나오면 바로 연락하라고 해 119 시점을 늦추지 않습니다.",
+        "표 캡션이 '가운데 열은 편집부 예시, 오른쪽 열은 질병관리청·CDC 안내'로 고쳐져 실제 열 구성과 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "근육 경련(쥐)이 왔을 때",
+          "reason": "경련 의료 기준의 출처가 노동자 대상 NIOSH 자료입니다. 한계를 밝히고 '애매하면 진료'로 넓혀 두었습니다.",
+          "fix": "운동 맥락 공공 자료를 찾으면 보강하고, 없으면 한계 문장을 유지하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "열사병 신호 목록·119 대기 문단·맺음 문단",
+          "reason": "열사병 신호 8개와 119 대기 문단(이번에 더한 질병관리청 물 문장 포함), 맺음 문단이 여름 수분 글들에서 글자 그대로 반복됩니다. 기준을 좁히지 않으려는 의도된 공유라 감점은 최소로 두었습니다.",
+          "fix": "공유 목록은 유지하되 목록 앞 도입 문장을 각 글 상황에 맞게 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "20분 연습 시간 배분 예시 / 18~20분 행",
+          "reason": "캡션은 오른쪽 열을 '질병관리청·CDC 안내'라고 하는데 18~20분 행의 오른쪽 칸은 '편집부 예시'입니다. 캡션 자체는 맞게 고쳐졌으나 한 칸이 캡션과 어긋납니다.",
+          "fix": "18~20분 행 오른쪽 칸을 '근거 자료 없음(편집부 예시)'으로 바꾸거나 캡션에 '근거가 없는 칸은 편집부 예시로 표시'를 덧붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kdca-portal",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "응급조치 '수분 및 염분의 제공': '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다.' 원문 확인",
+            "'의식이 없는 경우에는 물이 기도로 흘러 들어가 질식사를 할 수 있기 때문에 절대 물을 먹이지 않습니다.' 확인",
+            "자주하는 질문: '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다.' 확인",
+            "기존 질환자 관리: '열사병 증상(의식저하, 땀이 안날 경우), 심뇌혈관 질환 증상이 있는 경우 : 119로 바로 연락하는 것이 가장 중요합니다.'",
+            "'폭염 속에서는 활동 전, 활동 중 및 활동 후에 물을 마시는 것이 중요합니다', 활동 전 약 2컵(1/2리터)·활동 중 20분마다 한 컵, 갈증을 기다리지 않기",
+            "'가장 힘든 육체 활동은 당일의 가장 시원한 시간대에 배치', 통풍이 잘 되는 곳에서 휴식, 챙이 큰 모자, 열탈진 주요 증상",
+            "업데이트 2026-08-03"
+          ]
+        },
+        {
+          "id": "kdca-press",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "2026-07-28 보도자료 제목 일치",
+            "'갈증을 느끼지 않아도 규칙적으로 물 자주 마시기', '신장질환자는 의사와 상담 후 섭취'",
+            "'가장 더운 시간대에는 야외작업, 운동 등을 자제하고', '갑자기 날씨가 더워질 경우 자신의 건강 상태를 살피며 활동 강도 조절하기'",
+            "'헐렁하고 밝은색의 가벼운 옷 입기', 외출 시 양산·모자로 햇볕 차단"
+          ]
+        },
+        {
+          "id": "cdc-athletes",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "이른·늦은 시간 일정, 'Drink more water than usual, and don't wait until you're thirsty'",
+            "헐렁하고 가볍고 밝은 색 옷, 자외선 차단제 덧바르기, 천천히 시작",
+            "동료 상태 살피기, 'If you feel faint or weak, STOP all activity and get to a cool place'",
+            "'Muscle cramping may be an early sign of heat-related illness', 'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "검토 2024-06-25"
+          ]
+        },
+        {
+          "id": "cdc-intensity",
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "복식 테니스 중간 강도, 단식 고강도",
+            "말하기 기준(talk but not sing / cannot say more than a few words)",
+            "검토 2025-12-04"
+          ]
+        },
+        {
+          "id": "niosh",
+          "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "열경련: 물과 간식 또는 탄수화물·전해질 음료 15~20분마다, 소금 알약 피하기",
+            "의료 도움: 심장 문제, 저나트륨 식이, 1시간 안에 가라앉지 않는 경련(노동자 대상)",
+            "검토 2026-03-03"
+          ]
+        },
+        {
+          "id": "nhs-heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "열탈진 증상 목록과 네 단계 처치(스포츠음료·경구 수분 보충 분말, 천으로 싼 냉찜질 팩) 원문 일치",
+            "'Stay with them until they're better', 30분 안에 식고 나아지기 시작",
+            "'Heat exhaustion does not usually need emergency medical help if you can cool down within 30 minutes.' → '대개 119나 응급실 같은 응급 의료가 필요하지 않지만' 일치",
+            "'Call 999 now if' 8개 항목 단어 단위 일치(갈색·검은 피부 주석 포함)",
+            "기다리는 동안 젖은 천·부채질·찬물, 의식 소실 시 회복 자세·구급대 알림·호흡·맥박 확인·CPR, 'Do not drive yourself to A&E'",
+            "NHS 111: 'symptoms of heat exhaustion that you're struggling to treat'",
+            "위험군(어린이·노인·당뇨병·심장 문제 같은 장기 질환), 예방(light-coloured, loose clothing / avoid drinking too much alcohol / avoid extreme exercise / drink more cold drinks)",
+            "검토 2026-05-28, 다음 검토 2029-05-28"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-138-summer-hydration-level-gap",
+      "contentHash": "8c0f717b277b337efc9c91e0c7c453e8d9e2395ecb81a04752203d82895d90e9",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "119 대기 문단에 질병관리청 물 먹이기 기준이 원문 조건 그대로 들어가 지난 감점이 해소됐습니다.",
+        "CDC 강도 분류와 말하기 기준, NHS 예방 수칙(무리한 운동 피하기, 시원한 음료 더 마시기)이 원문과 일치합니다.",
+        "열사병 신호 여덟 항목과 NHS 111 기준이 레벨과 상관없이 같은 기준으로 제시됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "하루 2경기 날의 일정 예시",
+          "reason": "다경기 일정 자체에는 출처가 없고 편집부 예시로만 표시됩니다(물 양 수치만 질병관리청).",
+          "fix": "표시는 유지하고 대회 더위 정책 같은 근거를 찾으면 한 줄 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "열사병 신호 목록·119 대기 문단·맺음 문단",
+          "reason": "열사병 신호 8개와 119 대기 문단(이번에 더한 질병관리청 물 문장 포함), 맺음 문단이 여름 수분 글들에서 글자 그대로 반복됩니다. 기준을 좁히지 않으려는 의도된 공유라 감점은 최소로 두었습니다.",
+          "fix": "공유 목록은 유지하되 목록 앞 도입 문장을 각 글 상황에 맞게 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "제목·요약",
+          "reason": "'원칙은 같고 노출이 다르다'의 '노출'이 더위 속 운동 강도와 시간이라는 뜻임을 본문 첫 문단까지 읽어야 알 수 있습니다.",
+          "fix": "제목이나 요약 첫 문장에 '더위 속 운동 강도와 시간'처럼 풀어 쓰세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc-intensity",
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "복식 테니스 중간 강도, 단식 고강도",
+            "말하기 기준(talk but not sing / cannot say more than a few words)",
+            "검토 2025-12-04"
+          ]
+        },
+        {
+          "id": "kdca-portal",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "응급조치 '수분 및 염분의 제공': '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다.' 원문 확인",
+            "'의식이 없는 경우에는 물이 기도로 흘러 들어가 질식사를 할 수 있기 때문에 절대 물을 먹이지 않습니다.' 확인",
+            "자주하는 질문: '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다.' 확인",
+            "기존 질환자 관리: '열사병 증상(의식저하, 땀이 안날 경우), 심뇌혈관 질환 증상이 있는 경우 : 119로 바로 연락하는 것이 가장 중요합니다.'",
+            "'폭염 속에서는 활동 전, 활동 중 및 활동 후에 물을 마시는 것이 중요합니다', 활동 전 약 2컵(1/2리터)·활동 중 20분마다 한 컵, 갈증을 기다리지 않기",
+            "'가장 힘든 육체 활동은 당일의 가장 시원한 시간대에 배치', 통풍이 잘 되는 곳에서 휴식, 챙이 큰 모자, 열탈진 주요 증상",
+            "업데이트 2026-08-03"
+          ]
+        },
+        {
+          "id": "kdca-press",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "2026-07-28 보도자료 제목 일치",
+            "'갈증을 느끼지 않아도 규칙적으로 물 자주 마시기', '신장질환자는 의사와 상담 후 섭취'",
+            "'가장 더운 시간대에는 야외작업, 운동 등을 자제하고', '갑자기 날씨가 더워질 경우 자신의 건강 상태를 살피며 활동 강도 조절하기'",
+            "'헐렁하고 밝은색의 가벼운 옷 입기', 외출 시 양산·모자로 햇볕 차단"
+          ]
+        },
+        {
+          "id": "cdc-athletes",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "이른·늦은 시간 일정, 'Drink more water than usual, and don't wait until you're thirsty'",
+            "헐렁하고 가볍고 밝은 색 옷, 자외선 차단제 덧바르기, 천천히 시작",
+            "동료 상태 살피기, 'If you feel faint or weak, STOP all activity and get to a cool place'",
+            "'Muscle cramping may be an early sign of heat-related illness', 'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "검토 2024-06-25"
+          ]
+        },
+        {
+          "id": "nhs-heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "열탈진 증상 목록과 네 단계 처치(스포츠음료·경구 수분 보충 분말, 천으로 싼 냉찜질 팩) 원문 일치",
+            "'Stay with them until they're better', 30분 안에 식고 나아지기 시작",
+            "'Heat exhaustion does not usually need emergency medical help if you can cool down within 30 minutes.' → '대개 119나 응급실 같은 응급 의료가 필요하지 않지만' 일치",
+            "'Call 999 now if' 8개 항목 단어 단위 일치(갈색·검은 피부 주석 포함)",
+            "기다리는 동안 젖은 천·부채질·찬물, 의식 소실 시 회복 자세·구급대 알림·호흡·맥박 확인·CPR, 'Do not drive yourself to A&E'",
+            "NHS 111: 'symptoms of heat exhaustion that you're struggling to treat'",
+            "위험군(어린이·노인·당뇨병·심장 문제 같은 장기 질환), 예방(light-coloured, loose clothing / avoid drinking too much alcohol / avoid extreme exercise / drink more cold drinks)",
+            "검토 2026-05-28, 다음 검토 2029-05-28"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-139-summer-hydration-match-record",
+      "contentHash": "35bed0a22e4e2a1e2e1900ab323dc998de3961197d8c727df7f8f3523eb80cfc",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "가상 기록이 세트 점수 6-4, 4-6, 6-3을 밝히고 '휴식이 있는 체인지오버 11번(세트 첫 게임 뒤 교대 제외)'으로 적었는데, ITF 규칙 10조·29조로 직접 세어 보니 1세트 4번, 2세트 4번, 3세트 3번으로 정확합니다.",
+        "NHS 탈수 999 기준에 피부색 주석(손바닥·발바닥)이 들어가고, '탈수 증상이 있으면서'라는 조건과 직접 운전 금지가 원문대로입니다.",
+        "ITF 29조 시간 규정과 예외가 모두 원문과 일치하고, 질병관리청 물 먹이기 기준도 원문 조건 그대로입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "가상 기록 예시 / 체인지오버 행",
+          "reason": "가상 기록에서 2세트 4게임에 종아리 경련이 있었는데 3세트까지 그대로 경기를 마친 것으로 보여, CDC가 경련을 온열질환의 초기 신호일 수 있다고 한 점과 어긋나는 본보기가 됩니다. 이 글의 진료 기준 목록은 줄이지 않았으므로 거부 사유는 아닙니다.",
+          "fix": "경련 뒤 '그 체인지오버에서 경기를 멈추고 그늘에서 식힘' 같은 기록으로 바꾸거나, 표 아래에 '경련이 오면 기록보다 중단이 먼저'라는 한 문장을 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "열사병 신호 목록·119 대기 문단·맺음 문단",
+          "reason": "열사병 신호 8개와 119 대기 문단(이번에 더한 질병관리청 물 문장 포함), 맺음 문단이 여름 수분 글들에서 글자 그대로 반복됩니다. 기준을 좁히지 않으려는 의도된 공유라 감점은 최소로 두었습니다.",
+          "fix": "공유 목록은 유지하되 목록 앞 도입 문장을 각 글 상황에 맞게 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "규칙상 쉬는 시간이 생기는 지점",
+          "reason": "29조 예외 네 가지가 기본 목록 뒤에 또 하나의 목록으로 이어져 섹션 목적에 비해 깁니다.",
+          "fix": "예외 목록은 '대회 요강에 따라 생길 수 있는 휴식' 한 문단으로 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "Rule 10: 각 세트의 첫 번째·세 번째와 이후 홀수 게임 끝에 코트 교대, 세트 게임 수가 짝수면 다음 세트 첫 게임 뒤 교대",
+            "Rule 29(a): 포인트 사이 25초, 체인지오버 90초, 세트 첫 게임 뒤와 타이브레이크 중에는 쉬지 않고 교대, 세트 휴식 120초, 주최 측 ITF 승인 신청으로 90초·120초 연장",
+            "29(b) 옷·신발·필요 장비(라켓 제외) 추가 시간, 29(c) 컨디션 회복 시간 없음·3분 메디컬 타임아웃 한 번·사전 공지 시 화장실·복장 교체 휴식, 29(d) 사전 공지 시 최대 10분 휴식(3세트 경기 2세트 뒤, 5세트 경기 3세트 뒤)",
+            "가상 기록 6-4, 4-6, 6-3: 휴식 있는 체인지오버 1세트 4(3·5·7·9게임 뒤)+2세트 4+3세트 3(3·5·7게임 뒤, 9게임은 경기 종료)=11번, 세트 첫 게임 뒤 무휴식 교대 3번 제외 → '11번' 정확"
+          ]
+        },
+        {
+          "id": "nhs-dehydration",
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "증상: 진한 노란색의 냄새가 강한 소변, 평소보다 적은 소변 횟수, 소변이 옅은 색이 되도록 마시기",
+            "긴급 GP·NHS 111 목록 성인 해당 4항목 일치",
+            "999·A&E는 'has signs of dehydration and:' 조건부, 피부색 주석(손바닥·발바닥), 직접 운전 금지",
+            "'Water or diluted sugar-free squash are good choices', 'Avoid caffeinated drinks and alcohol'(처치 문맥)",
+            "검토 2026-05-01, 다음 검토 2029-05-01"
+          ]
+        },
+        {
+          "id": "nhs-heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "열탈진 증상 목록과 네 단계 처치(스포츠음료·경구 수분 보충 분말, 천으로 싼 냉찜질 팩) 원문 일치",
+            "'Stay with them until they're better', 30분 안에 식고 나아지기 시작",
+            "'Heat exhaustion does not usually need emergency medical help if you can cool down within 30 minutes.' → '대개 119나 응급실 같은 응급 의료가 필요하지 않지만' 일치",
+            "'Call 999 now if' 8개 항목 단어 단위 일치(갈색·검은 피부 주석 포함)",
+            "기다리는 동안 젖은 천·부채질·찬물, 의식 소실 시 회복 자세·구급대 알림·호흡·맥박 확인·CPR, 'Do not drive yourself to A&E'",
+            "NHS 111: 'symptoms of heat exhaustion that you're struggling to treat'",
+            "위험군(어린이·노인·당뇨병·심장 문제 같은 장기 질환), 예방(light-coloured, loose clothing / avoid drinking too much alcohol / avoid extreme exercise / drink more cold drinks)",
+            "검토 2026-05-28, 다음 검토 2029-05-28"
+          ]
+        },
+        {
+          "id": "niosh",
+          "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "열경련: 물과 간식 또는 탄수화물·전해질 음료 15~20분마다, 소금 알약 피하기",
+            "의료 도움: 심장 문제, 저나트륨 식이, 1시간 안에 가라앉지 않는 경련(노동자 대상)",
+            "검토 2026-03-03"
+          ]
+        },
+        {
+          "id": "cdc-athletes",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "이른·늦은 시간 일정, 'Drink more water than usual, and don't wait until you're thirsty'",
+            "헐렁하고 가볍고 밝은 색 옷, 자외선 차단제 덧바르기, 천천히 시작",
+            "동료 상태 살피기, 'If you feel faint or weak, STOP all activity and get to a cool place'",
+            "'Muscle cramping may be an early sign of heat-related illness', 'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "검토 2024-06-25"
+          ]
+        },
+        {
+          "id": "kdca-press",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "2026-07-28 보도자료 제목 일치",
+            "'갈증을 느끼지 않아도 규칙적으로 물 자주 마시기', '신장질환자는 의사와 상담 후 섭취'",
+            "'가장 더운 시간대에는 야외작업, 운동 등을 자제하고', '갑자기 날씨가 더워질 경우 자신의 건강 상태를 살피며 활동 강도 조절하기'",
+            "'헐렁하고 밝은색의 가벼운 옷 입기', 외출 시 양산·모자로 햇볕 차단"
+          ]
+        },
+        {
+          "id": "kdca-portal",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "응급조치 '수분 및 염분의 제공': '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다.' 원문 확인",
+            "'의식이 없는 경우에는 물이 기도로 흘러 들어가 질식사를 할 수 있기 때문에 절대 물을 먹이지 않습니다.' 확인",
+            "자주하는 질문: '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다.' 확인",
+            "기존 질환자 관리: '열사병 증상(의식저하, 땀이 안날 경우), 심뇌혈관 질환 증상이 있는 경우 : 119로 바로 연락하는 것이 가장 중요합니다.'",
+            "'폭염 속에서는 활동 전, 활동 중 및 활동 후에 물을 마시는 것이 중요합니다', 활동 전 약 2컵(1/2리터)·활동 중 20분마다 한 컵, 갈증을 기다리지 않기",
+            "'가장 힘든 육체 활동은 당일의 가장 시원한 시간대에 배치', 통풍이 잘 되는 곳에서 휴식, 챙이 큰 모자, 열탈진 주요 증상",
+            "업데이트 2026-08-03"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-140-summer-hydration-common-mistakes",
+      "contentHash": "f1c56d91bacd36113ec587d8c194393ed47ad0ecb34dca25727dc812f95ee2c3",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "FAQ의 30분 문장이 NHS 원문대로 '119나 응급실 같은 응급 의료'로 바뀌었습니다.",
+        "질병관리청의 '의식이 없으면 절대 물을 먹이지 않기'와 '열사병 의심 시 물 없이 즉시 119'를 원문대로 옮겼고, 표의 'CDC와 NHS 모두 밝은 색의 헐렁한 옷' 같은 근거도 NHS 원문(light-coloured, loose clothing)과 맞습니다.",
+        "119·진료 문장(열사병 여덟 항목, NHS 111, NIOSH 경련 기준)이 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "실수 표 경련 행, FAQ '쥐가 났을 때'",
+          "reason": "경련 관련 근거가 노동자 대상 NIOSH 자료입니다(참고용임을 표시함).",
+          "fix": "운동 맥락 자료를 찾으면 보강하고, 없으면 표시를 유지하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "열사병 신호 목록·119 대기 문단·맺음 문단",
+          "reason": "열사병 신호 8개와 119 대기 문단(이번에 더한 질병관리청 물 문장 포함), 맺음 문단이 여름 수분 글들에서 글자 그대로 반복됩니다. 기준을 좁히지 않으려는 의도된 공유라 감점은 최소로 두었습니다.",
+          "fix": "공유 목록은 유지하되 목록 앞 도입 문장을 각 글 상황에 맞게 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요 / 대기 문단",
+          "reason": "'응급 전화를 받는 사람이 할 일을 알려 준다고 NHS가 안내하므로, 119 상담원의 안내를 따르세요'가 여전히 길고 어색합니다.",
+          "fix": "'119 상담원이 할 일을 안내해 주니 그대로 따르세요'로 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kdca-press",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "2026-07-28 보도자료 제목 일치",
+            "'갈증을 느끼지 않아도 규칙적으로 물 자주 마시기', '신장질환자는 의사와 상담 후 섭취'",
+            "'가장 더운 시간대에는 야외작업, 운동 등을 자제하고', '갑자기 날씨가 더워질 경우 자신의 건강 상태를 살피며 활동 강도 조절하기'",
+            "'헐렁하고 밝은색의 가벼운 옷 입기', 외출 시 양산·모자로 햇볕 차단"
+          ]
+        },
+        {
+          "id": "kdca-portal",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "응급조치 '수분 및 염분의 제공': '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다.' 원문 확인",
+            "'의식이 없는 경우에는 물이 기도로 흘러 들어가 질식사를 할 수 있기 때문에 절대 물을 먹이지 않습니다.' 확인",
+            "자주하는 질문: '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다.' 확인",
+            "기존 질환자 관리: '열사병 증상(의식저하, 땀이 안날 경우), 심뇌혈관 질환 증상이 있는 경우 : 119로 바로 연락하는 것이 가장 중요합니다.'",
+            "'폭염 속에서는 활동 전, 활동 중 및 활동 후에 물을 마시는 것이 중요합니다', 활동 전 약 2컵(1/2리터)·활동 중 20분마다 한 컵, 갈증을 기다리지 않기",
+            "'가장 힘든 육체 활동은 당일의 가장 시원한 시간대에 배치', 통풍이 잘 되는 곳에서 휴식, 챙이 큰 모자, 열탈진 주요 증상",
+            "업데이트 2026-08-03"
+          ]
+        },
+        {
+          "id": "cdc-athletes",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "이른·늦은 시간 일정, 'Drink more water than usual, and don't wait until you're thirsty'",
+            "헐렁하고 가볍고 밝은 색 옷, 자외선 차단제 덧바르기, 천천히 시작",
+            "동료 상태 살피기, 'If you feel faint or weak, STOP all activity and get to a cool place'",
+            "'Muscle cramping may be an early sign of heat-related illness', 'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "검토 2024-06-25"
+          ]
+        },
+        {
+          "id": "niosh",
+          "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "열경련: 물과 간식 또는 탄수화물·전해질 음료 15~20분마다, 소금 알약 피하기",
+            "의료 도움: 심장 문제, 저나트륨 식이, 1시간 안에 가라앉지 않는 경련(노동자 대상)",
+            "검토 2026-03-03"
+          ]
+        },
+        {
+          "id": "nhs-heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "열탈진 증상 목록과 네 단계 처치(스포츠음료·경구 수분 보충 분말, 천으로 싼 냉찜질 팩) 원문 일치",
+            "'Stay with them until they're better', 30분 안에 식고 나아지기 시작",
+            "'Heat exhaustion does not usually need emergency medical help if you can cool down within 30 minutes.' → '대개 119나 응급실 같은 응급 의료가 필요하지 않지만' 일치",
+            "'Call 999 now if' 8개 항목 단어 단위 일치(갈색·검은 피부 주석 포함)",
+            "기다리는 동안 젖은 천·부채질·찬물, 의식 소실 시 회복 자세·구급대 알림·호흡·맥박 확인·CPR, 'Do not drive yourself to A&E'",
+            "NHS 111: 'symptoms of heat exhaustion that you're struggling to treat'",
+            "위험군(어린이·노인·당뇨병·심장 문제 같은 장기 질환), 예방(light-coloured, loose clothing / avoid drinking too much alcohol / avoid extreme exercise / drink more cold drinks)",
+            "검토 2026-05-28, 다음 검토 2029-05-28"
+          ]
+        },
+        {
+          "id": "nhs-dehydration",
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "official": true,
+          "checkedAt": "2026-12-24T21:05:00+09:00",
+          "claims": [
+            "증상: 진한 노란색의 냄새가 강한 소변, 평소보다 적은 소변 횟수, 소변이 옅은 색이 되도록 마시기",
+            "긴급 GP·NHS 111 목록 성인 해당 4항목 일치",
+            "999·A&E는 'has signs of dehydration and:' 조건부, 피부색 주석(손바닥·발바닥), 직접 운전 금지",
+            "'Water or diluted sugar-free squash are good choices', 'Avoid caffeinated drinks and alcohol'(처치 문맥)",
+            "검토 2026-05-01, 다음 검토 2029-05-01"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-24T21:09:00+09:00",
+  "postReviewEdits": []
+}
