@@ -1,0 +1,689 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-24T16:05:31+09:00",
+  "reviewStage": "risky_batch51_round3",
+  "scope": "/blog/aw2-111-knee-sidestep-load-beginner-checklist, /blog/aw2-112-knee-sidestep-load-twenty-min-routine, /blog/aw2-113-knee-sidestep-load-level-gap, /blog/aw2-114-knee-sidestep-load-match-record, /blog/aw2-115-knee-sidestep-load-common-mistakes (src/data/blog-content/part22-quality-rewrites.ts 120~153행, src/data/blog-posts-part22-overrides.js 120~168행, 작업 트리 기준 최종본; 처음부터 다시 검토)",
+  "sourceAccess": "2026-12-24 WebFetch로 직접 다시 열어 읽음: NHS Knee pain(111 신호 5개 원문 인용, 검토 2023-12-21·다음 검토 2026-12-21), Mayo Clinic Knee pain 증상·원인(표시 2026-11-30, 'Get medical care right away' 3개 항목·위험 요인·예방), Mayo Clinic Knee pain 자가관리(게시 2023-08-18, 의학 검토 2023-05-05, 'You need urgent medical attention if:' 5개 항목·약속 진료 항목·자전거 예시), AAOS Tennis Injury Prevention(워밍업·스트레칭·신발·딱딱한 코트 문장과 소제목), AAOS Safe Exercise(서서히 늘리기·휴식·쿨다운·신발 교체), Hampshire and Isle of Wight Healthcare NHS knee self-help(2~3주·6주·6~8주 문장), Sports Medicine Australia Tennis(1999 작성·2008 재발간, pounding 문장), USTA Tennis 101 for Adults PDF, USTA 10-minute warm-up(10단계 목록). 일부 응답은 도구의 저장본(2026-12-23~24 UTC)이었고 Mayo 자가관리 페이지는 125자 이내 인용만 제공돼 짧은 원문 인용과 요약으로 확인함. 열지 못한 자료는 없음. 다섯 글 본문에 내부 링크(href=\"/...\")는 없음.",
+  "items": [
+    {
+      "route": "/blog/aw2-111-knee-sidestep-load-beginner-checklist",
+      "contentHash": "27594f4bb01b5c8416e23c29130eaa3951d6703c00f5598dc5bb83f5cd4af484",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "'이럴 땐' 섹션의 NHS 111 신호 다섯 가지를 빠짐없이 옮겼고, 감염 신호 문장의 '거나/면서' 구조가 원문(고열 또는 뜨거움·추움·떨림 + 붉음 또는 열감)과 정확히 맞습니다.",
+        "Mayo 자가관리 페이지의 긴급 진료 신호(굽음·변형, 다칠 때 '뚝' 소리, 체중 부하 불가, 극심한 통증, 갑작스러운 붓기)를 '크게 다쳐서'라는 원문 전제와 함께 옮겼습니다.",
+        "점검표에서 NHS 기준과 '그보다 가벼워도 레슨을 미루자'는 편집부 기준을 구분해 표시해, 출처보다 넓힌 부분이 어디인지 독자가 알 수 있습니다.",
+        "USTA 수업안의 준비 자세 복귀·스플릿 스텝·옆으로 셔플 활동, AAOS 3~5분 워밍업·30초 스트레칭이 원문과 일치합니다.",
+        "표에 caption·scope가 있고 외부 링크에 '영문, 새 창'을 붙였습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'왜 스텝을 배우기 전에 무릎부터 보나' 첫 문장, highlight, '참고한 자료' SMA 항목",
+          "reason": "SMA 원문은 하지 부상이 'sprinting, stopping, pivoting and pounding nature of tennis'에서 생긴다고 하며 착지(landing)는 언급하지 않습니다. pounding(코트를 반복해 세게 딛는 충격)을 '반복 착지/착지'로 옮겨 의미가 좁아지고 원문에 없는 동작이 들어갔습니다(r1부터 지적, 미반영).",
+          "fix": "'반복 착지'를 '코트를 반복해서 세게 딛는 충격' 또는 '반복되는 충격'으로 바꾸세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "점검표 '테니스용 신발인가' 행, FAQ 2번",
+          "reason": "AAOS 테니스 안내의 신발 문장은 'Wear tennis shoes with good support to prevent ankle injuries'로 발목 부상 예방 맥락인데, 무릎 글에서 이 맥락 없이 인용해 무릎 보호 근거처럼 읽힙니다.",
+          "fix": "'AAOS는 발목 부상 예방을 위해 지지력 좋은 테니스화를 권합니다'처럼 원문 맥락을 밝히세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 - SMA",
+          "reason": "가장 흔한 부상 부위·위험 요인 같은 핵심 근거를 1999년 작성·2008년 재발간 자료에 기대고 있습니다. 노후성은 밝혔지만 최근 자료로 교차 확인하지 않았습니다.",
+          "fix": "Tennis Australia나 최근 스포츠의학 자료로 하지 부상 빈도·요인을 교차 확인해 함께 인용하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "점검표 '하체 근력과 유연성' 행",
+          "reason": "'스쿼트처럼 무릎을 굽히는 동작이 불편한지' 외에 스스로 판단할 기준이 없어 행동으로 옮기기 어렵습니다.",
+          "fix": "편집부 예시임을 밝히고 '의자에서 일어서기 몇 번에 불편한지'처럼 간단한 자가 확인 예를 하나 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'첫 레슨 날 지킬 세 가지' 두 번째 항목",
+          "reason": "코치에게 '멈추는 자세를 봐 달라'고만 해, 무엇을 봐 달라고 할지(무게 중심, 무릎 방향 등)가 구체적이지 않습니다.",
+          "fix": "코치에게 물어볼 질문 두세 개를 편집부 예시로 덧붙이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'~는 ~라고 합니다' 형태의 인용 문장이 연달아 이어져 읽기 흐름이 무겁습니다.",
+          "fix": "표와 목록에서는 출처를 괄호로 돌리고 문장은 행동 중심으로 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-knee",
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "111 즉시 상담 5개 신호(매우 아픔 / 움직이거나 체중을 실을 수 없음 / 심한 붓기·모양 변화 / 잠김·힘 빠짐·아픈 딸깍거림, 아프지 않은 딸깍은 정상 / 'very high temperature (or feel hot, cold or shivery) and have redness or heat around your knee')를 '고열이 나거나 몸이 뜨겁거나 춥거나 떨리면서 무릎 주변이 붉거나 열감이 있을 때'로 옮긴 것이 원문의 (고열 또는 뜨거움·추움·떨림) 그리고 (붉음 또는 열감) 구조와 일치",
+            "몇 주 뒤에도 나아지지 않으면 GP",
+            "검토일 2023-12-21, 다음 검토 예정 2026-12-21 경과"
+          ]
+        },
+        {
+          "id": "mayo-knee-sc",
+          "url": "https://www.mayoclinic.org/diseases-conditions/knee-pain/symptoms-causes/syc-20350849",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "위험 요인: 반복 부담 활동·예전 부상·약하거나 뻣뻣한 근육",
+            "예방: 올바른 움직임과 자세",
+            "페이지 표시일 2026-11-30, 게시 2023-01-25"
+          ]
+        },
+        {
+          "id": "mayo-knee-selfcare",
+          "url": "https://www.mayoclinic.org/symptoms/knee-pain/basics/self-care/sym-20050688",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "'Get a ride to urgent care or the emergency room if your knee pain is caused by a major injury. You need urgent medical attention if:' 굽음·변형/뚝 소리/체중 부하 불가/극심한 통증/갑작스러운 붓기",
+            "게시 2023-08-18, 의학 검토 2023-05-05"
+          ]
+        },
+        {
+          "id": "aaos-tennis",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "3~5분 워밍업(팔 벌려 뛰기·고정식 자전거·제자리 걷기나 뛰기), 30초 스트레칭",
+            "지지력 좋은 테니스화(발목 부상 예방 맥락)",
+            "무릎 본문 언급 없음, 검토일 없음"
+          ]
+        },
+        {
+          "id": "aaos-safe-exercise",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "천천히 시작해 빈도·강도·시간 늘리기",
+            "피로·심한 근육통·통증은 운동하지 않을 이유",
+            "운동에 맞지 않는 신발은 위험 요인"
+          ]
+        },
+        {
+          "id": "sma-tennis",
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "하지(발목·무릎·허벅지) 부상이 가장 흔함, 'sprinting, stopping, pivoting and pounding'",
+            "신발 전문가 조언, 바닥 점검, Tennis Australia 자격 코치, 완전 재활 뒤 복귀",
+            "1999년 작성, 2008년 갱신·재발간"
+          ]
+        },
+        {
+          "id": "usta-101-adults",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "'Recover to ready position', 'Split step as partner hits the ball', 'Partners shuffle sideways ... tossing the ball'",
+            "날짜·부상 언급 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-112-knee-sidestep-load-twenty-min-routine",
+      "contentHash": "4577cee750de8c00b617076465998e15af0629f19da03b52d60559d5ad3043f0",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "AAOS 쿨다운 기준('twice as long as your warm-up', 'at least 10 minutes before you stop completely')을 정확히 옮기고, 이 10분이 20분 루틴과 별개임을 밝혔습니다.",
+        "Mayo 긴급 진료 신호 다섯 가지를 원문의 'You need urgent medical attention if:' 목록 그대로 옮겼고, NHS 감염 신호 문장도 원문의 '또는/그리고' 구조와 일치합니다.",
+        "USTA 10분 워밍업(미니테니스로 시작, 1분 단위, 9단계 서브·리턴 뒤 10단계는 'Switch!')과 성인 입문 수업안의 스플릿 스텝·셔플 활동을 정확히 인용하고, 두 자료가 무릎 부담을 다루지 않는다고 한계를 밝혔습니다.",
+        "단계마다 '이럴 땐 이 단계에서 멈춤' 열을 붙여 멈출 시점이 구체적입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "20분 배분표 17~20분 행 '근거가 된 원칙'",
+          "reason": "AAOS는 강도를 '서서히(gradually)' 올리라고 할 뿐 '마지막에' 올리라고 하지 않습니다. 'AAOS: 강도는 마지막에 조금씩'은 원문에 없는 표현을 AAOS에 귀속합니다(r1 지적, 미반영).",
+          "fix": "'AAOS: 강도는 서서히 / 마지막 배치는 편집부 예시'로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "13~17분 미니테니스 구간",
+          "reason": "파트너가 없거나 코트 시간이 짧은 날의 대안이 없습니다.",
+          "fix": "혼자일 때는 공 없는 스플릿 스텝과 짧은 셔플로 대신하는 편집부 예시를 한 줄 넣으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'이럴 땐' 두 번째 항목 '루틴 중 무릎이 잠기거나 꺾일 때'",
+          "reason": "NHS 즉시 상담 신호 가운데 '무릎이 매우 아플 때'와 '무릎을 움직이거나 체중을 실을 수 없을 때'가 이 항목에서 빠졌습니다. 체중 부하 불가는 Mayo 항목에 있지만 '다쳤을 때'로 한정돼, 다친 순간이 없는데 매우 아프거나 움직일 수 없는 경우를 다루는 줄이 없습니다. 원문을 잘못 옮긴 것은 아니지만 같은 묶음의 다른 글보다 목록이 좁습니다.",
+          "fix": "aw2-111·115처럼 NHS 다섯 가지를 모두 적고, 소제목을 '루틴 중 이런 신호가 있을 때'로 넓히세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "루틴 전반",
+          "reason": "여러 번 연습하며 단계를 어떻게 넘기는지(다음 연습에서 언제 속도를 올리는지)가 없습니다.",
+          "fix": "'두세 번 통증 없이 마쳤다면 17~20분 구간을 1~2분 늘린다' 같은 편집부 예시를 덧붙이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'~는 ~라고 합니다' 형태의 인용 문장이 연달아 이어져 읽기 흐름이 무겁습니다.",
+          "fix": "표와 목록에서는 출처를 괄호로 돌리고 문장은 행동 중심으로 줄이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "제목은 '연습 전 준비 루틴'이지만 20분 안에 셔플·미니테니스·실전 속도 방향 전환까지 들어 있어 사실상 연습 자체를 포함합니다.",
+          "fix": "제목을 '사이드스텝 연습 첫 20분, 하체 준비부터 실전 속도까지'처럼 범위에 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-tennis",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "3~5분 워밍업 예시(jumping jacks, stationary cycling, running or walking in place), 30초 스트레칭",
+            "쿨다운 언급 없음, 검토일 없음"
+          ]
+        },
+        {
+          "id": "aaos-safe-exercise",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "'start slowly and gradually build up in frequency, intensity, and duration'",
+            "피로·심한 근육통·통증은 운동하지 않을 이유",
+            "쿨다운은 워밍업의 두 배, 완전히 멈추기 전 최소 10분"
+          ]
+        },
+        {
+          "id": "usta-10min",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--the-10-minute-warm-up.html",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "1. Mini-tennis로 시작, 'Ten shots, one minute each', 9. Serve, return, next shot / 10. Switch!",
+            "2021-01-26 게시, 발 움직임·무릎 언급 없음"
+          ]
+        },
+        {
+          "id": "usta-101-adults",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "Split step as partner hits the ball, Partners shuffle sideways, Recover to ready position"
+          ]
+        },
+        {
+          "id": "sma-tennis",
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "'Always warm up, stretch and cool down'",
+            "'Stop playing if you experience an injury or illness'"
+          ]
+        },
+        {
+          "id": "mayo-knee-selfcare",
+          "url": "https://www.mayoclinic.org/symptoms/knee-pain/basics/self-care/sym-20050688",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "You need urgent medical attention if: 굽음·변형/뚝 소리/체중 부하 불가/극심한 통증/갑작스러운 붓기"
+          ]
+        },
+        {
+          "id": "nhs-knee",
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "111 즉시 상담 5개 신호(매우 아픔 / 움직이거나 체중을 실을 수 없음 / 심한 붓기·모양 변화 / 잠김·힘 빠짐·아픈 딸깍거림, 아프지 않은 딸깍은 정상 / 'very high temperature (or feel hot, cold or shivery) and have redness or heat around your knee')를 '고열이 나거나 몸이 뜨겁거나 춥거나 떨리면서 무릎 주변이 붉거나 열감이 있을 때'로 옮긴 것이 원문의 (고열 또는 뜨거움·추움·떨림) 그리고 (붉음 또는 열감) 구조와 일치 (이 글은 잠김·힘 빠짐·아픈 딸깍, 심한 붓기·모양 변화, 감염 신호만 옮김)",
+            "몇 주 기준 GP"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-113-knee-sidestep-load-level-gap",
+      "contentHash": "c06179b58807df76cda526781d58eb08a75142260f3301a610ac0fd7f0e0c5e5",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "r1 거부 사유였던 Mayo 즉시 진료 문장이 '열이 나거나, 무릎 주변 피부색이 변하거나, 몸이 매우 안 좋을 때(하나라도 해당하면)'로 고쳐져 원문 'A fever or skin color changes around the knee or feel very ill'의 단독 신호 구조와 일치합니다.",
+        "NHS 111 신호 다섯 가지와 감염 신호 문장('고열이 나거나 몸이 뜨겁거나 춥거나 떨리면서 ... 붉거나 열감')이 원문과 정확히 맞습니다.",
+        "Hampshire and Isle of Wight NHS 기준을 '(2~3주 가라앉지 않거나 심해짐) 그리고 (평소 활동을 못 함)', '지장이 없어도 6주 넘게'로 원문의 and/or 구조대로 옮겼습니다.",
+        "단계별 차이를 수치로 비교한 공식 자료가 없다고 밝히고, 표 전체가 위험 요인을 대입한 편집부 정리임을 caption·본문·highlight에서 반복해 알립니다.",
+        "Mayo 위험 요인(반복 부담 활동·예전 부상·체중·약하거나 뻣뻣한 근육), AAOS 휴식일·균형 운동 계획, NHS 힘줄염(반복적인 달리기·점프 뒤 무릎뼈와 정강이 사이 통증)이 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'단계가 바뀔 때 놓치기 쉬운 점' - 경기 수가 늘어난 동호인, '참고한 자료' SMA 항목",
+          "reason": "SMA 원문은 하지 부상이 'sprinting, stopping, pivoting and pounding nature of tennis'에서 생긴다고 하며 착지(landing)는 언급하지 않습니다. pounding(코트를 반복해 세게 딛는 충격)을 '반복 착지/착지'로 옮겨 의미가 좁아지고 원문에 없는 동작이 들어갔습니다(r1부터 지적, 미반영).",
+          "fix": "'반복 착지'를 '코트를 반복해서 세게 딛는 충격' 또는 '반복되는 충격'으로 바꾸세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 - SMA",
+          "reason": "가장 흔한 부상 부위·위험 요인 같은 핵심 근거를 1999년 작성·2008년 재발간 자료에 기대고 있습니다. 노후성은 밝혔지만 최근 자료로 교차 확인하지 않았습니다.",
+          "fix": "Tennis Australia나 최근 스포츠의학 자료로 하지 부상 빈도·요인을 교차 확인해 함께 인용하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'단계별로 먼저 바꿀 것' 표",
+          "reason": "신발·코치·재활 후 복귀 항목이 같은 묶음의 aw2-111·aw2-115 표와 겹쳐, 단계별로만 새로 얻는 행동이 적습니다.",
+          "fix": "단계마다 이 글에만 있는 행동(예: 복귀자의 첫 4주 경기 수 상한 예시)을 하나씩 더하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'이럴 땐' 두 번째 항목 소제목 '경기 중 다쳤다면'",
+          "reason": "Mayo 즉시 진료 항목 가운데 열·무릎 주변 피부색 변화·몸이 매우 안 좋음은 부상과 무관한 신호인데 '경기 중 다쳤다면' 아래에 있어, 다친 적 없이 이런 신호가 있는 독자가 자기 경우가 아니라고 건너뛸 수 있습니다. 원문 번역 자체는 정확합니다.",
+          "fix": "소제목을 '다쳤거나 열·피부색 변화가 있을 때'로 바꾸거나 열·피부색·몸 상태 신호를 별도 줄로 나누세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "표 '부담이 늘기 쉬운 지점' 열",
+          "reason": "모든 칸이 위험 요인의 대입 추정이라 단계 간 차이를 뒷받침하는 근거가 얕습니다.",
+          "fix": "복귀자·고빈도 동호인의 부상 위험을 다룬 연구나 협회 자료를 하나라도 찾아 보완하거나, 없으면 추정의 한계를 각 행에 짧게 적으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'~는 ~라고 합니다' 형태의 인용 문장이 연달아 이어져 읽기 흐름이 무겁습니다.",
+          "fix": "표와 목록에서는 출처를 괄호로 돌리고 문장은 행동 중심으로 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "mayo-knee-sc",
+          "url": "https://www.mayoclinic.org/diseases-conditions/knee-pain/symptoms-causes/syc-20350849",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "위험 요인 4가지",
+            "예방: Use proper movement and form",
+            "'Get medical care right away if you have: A serious injury that changes the shape of the knee or makes it hard to stand or walk / Serious swelling / A fever or skin color changes around the knee or feel very ill'",
+            "표시일 2026-11-30"
+          ]
+        },
+        {
+          "id": "sma-tennis",
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "Poor physical conditioning, Inappropriate footwear, Different court surfaces",
+            "conditioning specific to tennis, Tennis Australia qualified coach, 완전 재활 뒤 복귀",
+            "'acute (e.g. ankle sprain) or chronic (e.g. knee tendon pain)'"
+          ]
+        },
+        {
+          "id": "aaos-safe-exercise",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "빈도·강도·시간 서서히",
+            "Schedule regular days off from exercise and rest when tired",
+            "cardiovascular, strength training, flexibility 균형 계획"
+          ]
+        },
+        {
+          "id": "nhs-knee",
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "111 즉시 상담 5개 신호(매우 아픔 / 움직이거나 체중을 실을 수 없음 / 심한 붓기·모양 변화 / 잠김·힘 빠짐·아픈 딸깍거림, 아프지 않은 딸깍은 정상 / 'very high temperature (or feel hot, cold or shivery) and have redness or heat around your knee')를 '고열이 나거나 몸이 뜨겁거나 춥거나 떨리면서 무릎 주변이 붉거나 열감이 있을 때'로 옮긴 것이 원문의 (고열 또는 뜨거움·추움·떨림) 그리고 (붉음 또는 열감) 구조와 일치",
+            "'Pain between your kneecap and shin, often caused by repetitive running or jumping' → 힘줄염"
+          ]
+        },
+        {
+          "id": "hiow-knee",
+          "url": "https://hiowhealthcare.nhs.uk/msk/self-help/knee",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "'not settling or is worsening over a period of 2-3 weeks, and is stopping you from doing your normal activities' → GP/physiotherapist",
+            "'isn't interfering with your normal activity, but goes on for more than 6 weeks'",
+            "날짜 표시 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-114-knee-sidestep-load-match-record",
+      "contentHash": "577c41957f39bf10e422581c86af5abd544b921dbf3d1aea3f63e5a08ed833e2",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "기록표의 '왜 적나' 열이 칸마다 출처를 붙이고, Mayo 증상(붓기·뻣뻣함, 피부가 따뜻하거나 색 변화, 걷기·끝까지 펴기 어려움)과 자가관리 페이지의 '잠이나 일상을 방해하면 연락'을 정확히 옮겼습니다.",
+        "AAOS 운동화 교체 기준(300~500마일 또는 6~8개월 중 먼저 오는 쪽)을 km로 맞게 환산하고, 테니스화 전용 기준이 아니라고 한계를 밝혔습니다.",
+        "AAOS의 딱딱한 코트 회피 문장은 'Planning for Your Environment'의 일반 권고로, 허리 부상 맥락은 다음 문장(힐 인서트)에만 해당합니다. 본문 인용은 원문과 맞습니다.",
+        "'이럴 땐' 섹션의 Mayo 긴급 신호와 NHS 신호(감염 신호 문장 포함), Hampshire and Isle of Wight NHS 2~3주·6주 기준이 원문의 and/or 구조와 일치합니다.",
+        "가상 예시 한 줄을 편집부 예시로 표시해 기록 방법이 구체적입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'왜 동작과 함께 코트·신발을 적나' 첫 문장, 기록표 '처음 느낀 동작' 행, '참고한 자료' SMA 항목",
+          "reason": "SMA 원문은 하지 부상이 'sprinting, stopping, pivoting and pounding nature of tennis'에서 생긴다고 하며 착지(landing)는 언급하지 않습니다. pounding(코트를 반복해 세게 딛는 충격)을 '반복 착지/착지'로 옮겨 의미가 좁아지고 원문에 없는 동작이 들어갔습니다(r1부터 지적, 미반영).",
+          "fix": "'반복 착지'를 '코트를 반복해서 세게 딛는 충격' 또는 '반복되는 충격'으로 바꾸세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 - SMA",
+          "reason": "가장 흔한 부상 부위·위험 요인 같은 핵심 근거를 1999년 작성·2008년 재발간 자료에 기대고 있습니다. 노후성은 밝혔지만 최근 자료로 교차 확인하지 않았습니다.",
+          "fix": "Tennis Australia나 최근 스포츠의학 자료로 하지 부상 빈도·요인을 교차 확인해 함께 인용하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'이럴 땐' 두 번째 항목 '경기 뒤나 다음 날'",
+          "reason": "NHS 즉시 상담 신호 가운데 '무릎이 매우 아플 때'와 '움직이거나 체중을 실을 수 없을 때'가 이 항목에서 빠졌습니다. 체중 부하 불가는 Mayo '다친 순간' 항목에만 있어, 다친 순간 없이 다음 날 체중을 실을 수 없거나 매우 아픈 경우를 다루는 줄이 없습니다. 원문을 잘못 옮긴 것은 아닙니다.",
+          "fix": "NHS 다섯 가지를 모두 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'기록을 보고 다음 행동 정하기'",
+          "reason": "'두 번 이상'이라는 판단 기준이 편집부 기준인지 표시되지 않았고, 기록을 얼마나 오래 이어 갈지도 없습니다(r1 지적, 미반영).",
+          "fix": "'두 번 이상'은 편집부 기준이라고 밝히고, 예를 들어 '최소 3~4주 이어서 적기' 같은 기간 예시를 덧붙이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'~는 ~라고 합니다' 형태의 인용 문장이 연달아 이어져 읽기 흐름이 무겁습니다.",
+          "fix": "표와 목록에서는 출처를 괄호로 돌리고 문장은 행동 중심으로 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "sma-tennis",
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "sprinting, stopping, pivoting and pounding",
+            "Inappropriate footwear, Different court surfaces",
+            "신발 전문가 조언, 바닥 점검, 자격 코치, 부상 시 경기 중단"
+          ]
+        },
+        {
+          "id": "aaos-tennis",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "'Try to avoid playing on hard surface courts with no \"give,\" such as cement, asphalt, or synthetic courts.' (Planning for Your Environment)"
+          ]
+        },
+        {
+          "id": "aaos-safe-exercise",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "athletic shoes not designed for your activity = 위험 요인",
+            "'Replace Your Athletic Shoes as They Wear Out', 300~500마일 또는 6~8개월",
+            "통증은 운동하지 않을 이유"
+          ]
+        },
+        {
+          "id": "mayo-knee-sc",
+          "url": "https://www.mayoclinic.org/diseases-conditions/knee-pain/symptoms-causes/syc-20350849",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "증상 목록",
+            "반복 부담 활동 위험 요인"
+          ]
+        },
+        {
+          "id": "mayo-knee-selfcare",
+          "url": "https://www.mayoclinic.org/symptoms/knee-pain/basics/self-care/sym-20050688",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "urgent medical attention 5개 신호",
+            "'If your knee pain bothers your sleep or daily tasks, call a medical professional.'"
+          ]
+        },
+        {
+          "id": "nhs-knee",
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "111 즉시 상담 5개 신호(매우 아픔 / 움직이거나 체중을 실을 수 없음 / 심한 붓기·모양 변화 / 잠김·힘 빠짐·아픈 딸깍거림, 아프지 않은 딸깍은 정상 / 'very high temperature (or feel hot, cold or shivery) and have redness or heat around your knee')를 '고열이 나거나 몸이 뜨겁거나 춥거나 떨리면서 무릎 주변이 붉거나 열감이 있을 때'로 옮긴 것이 원문의 (고열 또는 뜨거움·추움·떨림) 그리고 (붉음 또는 열감) 구조와 일치 (이 글의 '경기 뒤나 다음 날' 항목은 잠김·힘 빠짐·아픈 딸깍, 심한 붓기·모양 변화, 감염 신호만 옮김)",
+            "put as little weight as possible on your knee",
+            "몇 주 기준 GP"
+          ]
+        },
+        {
+          "id": "hiow-knee",
+          "url": "https://hiowhealthcare.nhs.uk/msk/self-help/knee",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "2~3주 + 평소 활동 지장, 6주 기준"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-115-knee-sidestep-load-common-mistakes",
+      "contentHash": "25b56d5d3a25096019ac47b188c1d849fce374a7f5d4c7fa2a7bb4205f389dc2",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "FIX 거부 사유였던 NHS 감염 신호가 '고열이 나거나 몸이 뜨겁거나 춥거나 떨리면서 무릎 주변이 붉거나 열감이 있을 때'로 고쳐져, 원문 'very high temperature (or feel hot, cold or shivery) and have redness or heat around your knee'의 (고열 또는 뜨거움·추움·떨림) 그리고 (붉음 또는 열감) 구조와 정확히 맞습니다. NHS 다섯 가지 신호가 모두 들어 있습니다.",
+        "Mayo 즉시 진료 문장이 '열이 나거나, 무릎 주변 피부색이 변하거나, 몸이 매우 안 좋을 때(하나라도 해당하면)'로 원문의 단독 신호 구조와 맞습니다.",
+        "NHS 자가관리(체중 최소화, 수건에 싼 냉찜질 2~3시간마다 최대 20분, 파라세타몰·이부프로펜 젤이나 정제)와 Mayo 자가관리의 '테니스 대신 자전거' 예시를 정확히 옮기고, 진통제 관련 권고가 자료에 없는 편집부 권고임을 분명히 표시했습니다.",
+        "'딸깍 소리' 섹션이 '셋 가운데 하나만 있어도'라고 써서 NHS의 'locks, gives way or painfully clicks'(또는) 구조를 정확히 반영합니다.",
+        "'습관을 하나만 고친다면' 섹션이 편집부 규칙임을 밝히고 다음 습관을 더할 시점(두세 번의 경기)을 예시로 제시해 r1·FIX의 지적을 반영했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "습관 표 '러닝화나 일상 운동화로 코트에 섬' 행",
+          "reason": "AAOS 테니스 안내의 신발 문장은 'Wear tennis shoes with good support to prevent ankle injuries'로 발목 부상 예방 맥락인데, 무릎 글에서 이 맥락 없이 인용해 무릎 보호 근거처럼 읽힙니다.",
+          "fix": "'AAOS는 발목 부상 예방을 위해 지지력 좋은 테니스화를 권합니다'처럼 원문 맥락을 밝히세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 - SMA",
+          "reason": "가장 흔한 부상 부위·위험 요인 같은 핵심 근거를 1999년 작성·2008년 재발간 자료에 기대고 있습니다. 노후성은 밝혔지만 최근 자료로 교차 확인하지 않았습니다.",
+          "fix": "Tennis Australia나 최근 스포츠의학 자료로 하지 부상 빈도·요인을 교차 확인해 함께 인용하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "습관 표 3~6행",
+          "reason": "러닝화, 닳은 밑창, 미끄러운 코트, 재활 전 복귀 항목이 같은 묶음의 aw2-111 점검표와 내용이 많이 겹칩니다.",
+          "fix": "겹치는 행은 aw2-111로 내부 링크를 걸고, 방향 전환 동작 자체의 습관(예: 멈출 때 상체가 먼저 돌아감)을 편집부 관찰로 하나 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'~는 ~라고 합니다' 형태의 인용 문장이 연달아 이어져 읽기 흐름이 무겁습니다.",
+          "fix": "표와 목록에서는 출처를 괄호로 돌리고 문장은 행동 중심으로 줄이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "제목은 '방향 전환 습관 여섯 가지'이지만 신발 선택·교체, 코트 상태 같은 장비·환경 항목이 절반이라 제목과 내용이 조금 어긋납니다.",
+          "fix": "제목을 '무릎 불편할 때 반복하는 코트 습관 여섯 가지(신발·바닥 포함)'처럼 범위에 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-safe-exercise",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "Fatigue, significant muscle soreness, and pain are good reasons to not exercise",
+            "천천히 시작",
+            "운동에 맞지 않는 신발 위험 요인",
+            "300~500마일 또는 6~8개월"
+          ]
+        },
+        {
+          "id": "aaos-tennis",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "3~5분 워밍업·스트레칭",
+            "'Wear tennis shoes with good support to prevent ankle injuries'"
+          ]
+        },
+        {
+          "id": "sma-tennis",
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "Stop playing if you experience an injury or illness",
+            "신발 전문가 조언, 바닥 점검, Different court surfaces",
+            "완전 재활 뒤 복귀"
+          ]
+        },
+        {
+          "id": "mayo-knee-sc",
+          "url": "https://www.mayoclinic.org/diseases-conditions/knee-pain/symptoms-causes/syc-20350849",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "Past knee injury 위험 요인",
+            "Get medical care right away 3개 항목"
+          ]
+        },
+        {
+          "id": "mayo-knee-selfcare",
+          "url": "https://www.mayoclinic.org/symptoms/knee-pain/basics/self-care/sym-20050688",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "'You might swim instead of jogging, or cycle instead of playing tennis.'"
+          ]
+        },
+        {
+          "id": "nhs-knee",
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "111 즉시 상담 5개 신호(매우 아픔 / 움직이거나 체중을 실을 수 없음 / 심한 붓기·모양 변화 / 잠김·힘 빠짐·아픈 딸깍거림, 아프지 않은 딸깍은 정상 / 'very high temperature (or feel hot, cold or shivery) and have redness or heat around your knee')를 '고열이 나거나 몸이 뜨겁거나 춥거나 떨리면서 무릎 주변이 붉거나 열감이 있을 때'로 옮긴 것이 원문의 (고열 또는 뜨거움·추움·떨림) 그리고 (붉음 또는 열감) 구조와 일치",
+            "체중 최소화·냉찜질 최대 20분 2~3시간마다·paracetamol or ibuprofen gel or tablets",
+            "painless clicking is normal",
+            "몇 주 기준 GP"
+          ]
+        },
+        {
+          "id": "hiow-knee",
+          "url": "https://hiowhealthcare.nhs.uk/msk/self-help/knee",
+          "official": true,
+          "checkedAt": "2026-12-24T16:04:00+09:00",
+          "claims": [
+            "2~3주 + 평소 활동 지장 → GP/physiotherapist"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-24T16:05:31+09:00",
+  "postReviewEdits": []
+}

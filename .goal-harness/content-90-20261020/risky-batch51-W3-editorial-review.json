@@ -1,0 +1,562 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-24T16:04:43+09:00",
+  "reviewStage": "risky_batch51_round3",
+  "scope": "/blog/aw2-116-wrist-pronation-recovery-beginner-checklist, /blog/aw2-117-wrist-pronation-recovery-twenty-min-routine, /blog/aw2-118-wrist-pronation-recovery-level-gap, /blog/aw2-119-wrist-pronation-recovery-match-record, /blog/aw2-120-wrist-pronation-recovery-common-mistakes — full re-review from scratch of the text as it now sits on branch content/risky-batch-51 (working tree): content/summary/highlight/faq/tags in src/data/blog-content/part22-quality-rewrites.ts, title/excerpt/tags in src/data/blog-posts-part22-overrides.js. Confirmed part22 is spread after part12 in src/data/blog-content/index.ts, so part22 is what renders. Every red-flag / see-a-doctor sentence checked word by word against the NHS, Mayo, AAOS and Better Health wording; /utility/match-recorder sentence checked against src/app/utility/match-recorder/page.tsx, test/page.tsx and src/lib/match-records.ts.",
+  "sourceAccess": "Re-read myself with WebFetch on 2026-12-24 (the tool served stored copies dated 2026-12-22 to 2026-12-23 UTC): NHS Wrist pain (GP and 111 lists quoted verbatim, self-care, pharmacist, splint, review 2025-11-05); Mayo Clinic Wrist pain symptoms and causes (when to see a doctor, repetitive stress, risk-factor sports, wrist guards, page date 2024-11-19); AAOS OrthoInfo Wrist Sprains (48 hours, occult fracture, ice, wrist-guard activities, no return-to-activity advice, no review date); Better Health Channel Tennis - preventing injury (prevention list, risk factors, check-up conditions, if injured, taping/bracing, reviewed 2013-08-30). Nothing failed to open. Author proposals (proposal-FIX.json, proposal-FIX2.json) were treated as unverified and checked against these pages.",
+  "items": [
+    {
+      "route": "/blog/aw2-116-wrist-pronation-recovery-beginner-checklist",
+      "contentHash": "abd7889969bf362b1b8787a379d9fe1fe9af6bef624d09d590cdbc694968c56a",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 일반의 진료 기준 여섯 줄이 원문과 같은 '또는' 구조로 옮겨졌고, '아프면서 따뜻하고 붓고 뻣뻣하다'(네 조건 동시)와 '몸이 안 좋고 고열'(두 조건 동시)을 따로 나눠 앞 판의 넓힘 오류가 사라졌습니다.",
+        "당뇨병 항목을 '손목이 아픈데 당뇨병이 있다'로 좁혀, '하나라도 해당하면 진료' 머리말과 만나 통증 없는 당뇨병 환자까지 넓어지던 문제를 해결했습니다.",
+        "111 문장의 소리 표현이 원문 'snap, grinding or popping' 세 가지로 바로잡혔고 감각 상실 항목도 들어갔습니다. 각 항목이 '거나'로 이어져 단독 기준으로 읽힙니다.",
+        "Better Health 검진 권고가 '지병, 과체중, 40세 초과, 오랫동안 규칙적 운동 안 함' 네 조건 모두로 원문과 일치합니다.",
+        "AAOS '통증과 부기가 48시간(이틀) 넘게', 숨은 골절 경고가 원문과 같습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ '손목 보호대를 차고 연습하면 되나요?'",
+          "reason": "메이오 클리닉이 보호대를 권하는 활동은 풋볼·스노보드·인라인스케이트, AAOS는 스케이트·스케이트보드·스키인데, 이를 '넘어질 위험이 큰 종목'으로 묶은 것은 출처의 'high-risk activities'를 좁혀 옮긴 편집부 해석입니다. 또 같은 글이 인용하는 NHS 손목 통증 페이지는 아픈 손목을 지지하고 통증을 덜기 위해 부목(splint)을 쓰라고 안내하는데, 이 점이 빠져 '공식 자료는 찾지 못했다'가 출처를 덜 정확하게 전합니다.",
+          "fix": "'메이오 클리닉은 풋볼·스노보드·인라인스케이트 같은 고위험 활동에, AAOS는 스케이트·스케이트보드·스키에 보호대를 권합니다'로 원문 종목을 그대로 쓰고, 'NHS는 손목이 아플 때 통증을 덜고 지지하는 부목을 권하지만, 테니스 연습용 보호대를 권한 자료는 찾지 못했습니다'처럼 한 문장을 더하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 / 표의 근거 열",
+          "reason": "핵심 원칙 상당수가 2013-08-30 검토본인 Better Health 한 곳에 기댑니다. 노후성은 본문에 밝혔지만 더 최신 공식 자료로 보강되지 않았습니다.",
+          "fix": "쿨다운·점진적 증가·장비 조언 원칙을 최근 검토된 공식 자료(예: AAOS 테니스 부상 예방 안내)로 함께 받치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "첫 연습을 계획할 때 셋째 항목",
+          "reason": "'회내 동작을 몇 번만 해 보고'가 막연해, 체크리스트를 통과한 독자가 첫날 무엇을 얼마나 할지 감이 오지 않습니다(r1 지적 미반영).",
+          "fix": "'(편집부 예시) 코치와 함께 짧은 묶음으로 몇 차례 나눠 해 보고 묶음 사이에 쉰다'처럼 편집부 예시임을 밝힌 구체적 형태를 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'이럴 땐 운동을 멈추고 진료를 받으세요'·'참고한 자료' 섹션",
+          "reason": "다섯 편이 같은 제목의 진료 기준 섹션과 거의 같은 자료 확인 문단을 반복해, 이 글만의 판단 깊이가 그만큼 줄어듭니다(중복 수준은 아님).",
+          "fix": "진료 기준을 이 글의 상황(초보 시작 전/정리 루틴/단계 변화/기록/실수)에 맞춘 예로 한 줄씩 더 구체화하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "본문·참고한 자료의 외부 링크",
+          "reason": "외부 링크가 target=\"_blank\"로 새 창에서 열리지만, 같은 묶음의 무릎 글(aw2-111~115)과 달리 '(영문, 새 창)' 안내가 없어 화면 낭독기 사용자가 새 창과 영문 페이지를 예상하기 어렵습니다.",
+          "fix": "각 외부 링크 텍스트 뒤에 '(영문, 새 창)'을 붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-wrist",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "스스로 진단하지 말 것",
+            "GP 기준: 일상 방해/악화·반복/2주 무호전/저림·감각 저하/당뇨병/몸이 안 좋고 고열/아프면서 따뜻하고 붓고 뻣뻣함",
+            "111 기준: 심한 통증, snap·grinding·popping 소리, 움직이거나 쥘 수 없음, 모양·색 변화, 손 감각 상실",
+            "꽉 쥐기·무거운 물건 피하기",
+            "부목(splint) 권고 — 보호대 FAQ에서 빠짐",
+            "검토일 2025-11-05"
+          ]
+        },
+        {
+          "id": "mayo-wrist",
+          "url": "https://www.mayoclinic.org/diseases-conditions/wrist-pain/symptoms-causes/syc-20366213",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "테니스공 치기 같은 반복 손목 동작이 염증·피로골절, 쉬지 않고 몇 시간씩 하면 위험 증가",
+            "테니스가 위험 요인 종목 목록에 포함",
+            "보호대 권고 활동: 풋볼·스노보드·인라인스케이트",
+            "페이지 날짜 2024-11-19"
+          ]
+        },
+        {
+          "id": "aaos-wrist-sprains",
+          "url": "https://www.orthoinfo.org/bodypart/hand-wrist/wrist-sprains",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "손을 짚고 넘어짐이 흔한 원인",
+            "숨은(occult) 골절이 염좌로 오인될 수 있음",
+            "통증과 부기가 48시간(2일) 넘게 지속되면 진료",
+            "보호대 활동: 스케이트·스케이트보드·스키"
+          ]
+        },
+        {
+          "id": "betterhealth-tennis",
+          "url": "https://www.betterhealth.vic.gov.au/health/HealthyLiving/tennis-preventing-injury",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "워밍업·스트레칭·쿨다운",
+            "점진적 기술·훈련 프로그램",
+            "다리·엉덩이·몸통의 협응 회전으로 힘, 팔만 쓰는 것은 위험",
+            "자격 있는 코치 레슨",
+            "라켓·스트링 장력 전문가 조언",
+            "지병·과체중·40세 초과·장기간 비활동 시 검진",
+            "검토일 2013-08-30"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-117-wrist-pronation-recovery-twenty-min-routine",
+      "contentHash": "b515ce35766946a9137b1fbe26d33eded10a1c1a6dea49b4a088fa66de73e08c",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 자가관리(쉬기, 수건에 감싼 얼음팩 2~3시간마다 최대 20분, 가벼운 운동, 통증 부르는 활동 줄이기, 처음 2~3일 찜질팩·뜨거운 목욕 피하기, 무거운 물건·꽉 쥐기 피하기)가 원문과 모두 일치합니다.",
+        "111 문장이 '심한 통증, 움직이거나 쥘 수 없음, 뚝·갈리는·딱 소리 가운데 하나'로 원문의 각 단독 항목을 '또는' 구조로 옮겼고, 목록 전체라고 주장하지 않아 기준을 좁히지 않습니다.",
+        "메이오 '통증과 부기가 며칠 넘게 이어지거나 심해지면 진료', 늦은 치료의 위험이 원문과 같습니다.",
+        "근력 운동 수치를 준 공식 자료가 없다는 이유로 강화 운동을 빼고 물리치료사 상담으로 넘긴 점이 정직합니다.",
+        "얼음 8분이 NHS 최대 20분 안에 든 편집부 예시임을 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 / 표의 근거 열",
+          "reason": "핵심 원칙 상당수가 2013-08-30 검토본인 Better Health 한 곳에 기댑니다. 노후성은 본문에 밝혔지만 더 최신 공식 자료로 보강되지 않았습니다.",
+          "fix": "쿨다운·점진적 증가·장비 조언 원칙을 최근 검토된 공식 자료(예: AAOS 테니스 부상 예방 안내)로 함께 받치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "연습 뒤 20분 예시 표 '10~18분 얼음 (필요할 때만)'",
+          "reason": "통증이 없는 독자에게는 8분이 '그냥 쉰다'로 비어 있어, 20분 가운데 실제로 할 일이 적습니다(r1 지적 미반영).",
+          "fix": "아프지 않은 경우의 대안(예: 수분 보충, 그날 연습 내용 정리, 가벼운 걷기)을 편집부 예시로 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'이럴 땐 운동을 멈추고 진료를 받으세요'·'참고한 자료' 섹션",
+          "reason": "다섯 편이 같은 제목의 진료 기준 섹션과 거의 같은 자료 확인 문단을 반복해, 이 글만의 판단 깊이가 그만큼 줄어듭니다(중복 수준은 아님).",
+          "fix": "진료 기준을 이 글의 상황(초보 시작 전/정리 루틴/단계 변화/기록/실수)에 맞춘 예로 한 줄씩 더 구체화하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목·도입",
+          "reason": "'20분 루틴'을 찾는 독자는 동작 위주의 정리 운동을 기대하지만, 본문은 근력 운동을 의도적으로 빼서 대부분 확인·기록 중심입니다. 이유를 설명했으므로 큰 문제는 아닙니다.",
+          "fix": "제목이나 도입 첫 문장에 '운동 처방이 아니라 정리·확인 루틴'임을 더 앞에 드러내세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "본문·참고한 자료의 외부 링크",
+          "reason": "외부 링크가 target=\"_blank\"로 새 창에서 열리지만, 같은 묶음의 무릎 글(aw2-111~115)과 달리 '(영문, 새 창)' 안내가 없어 화면 낭독기 사용자가 새 창과 영문 페이지를 예상하기 어렵습니다.",
+          "fix": "각 외부 링크 텍스트 뒤에 '(영문, 새 창)'을 붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-wrist",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "자가관리: 쉬기, 얼음팩 수건에 감싸 2~3시간마다 최대 20분, 가벼운 운동으로 mild pain and stiffness 완화, 원인 활동 줄이기",
+            "처음 2~3일 찜질팩·뜨거운 목욕 금지, 무거운 물건·꽉 쥐기 금지",
+            "GP: 2주 무호전, 악화·반복, 저림·감각 저하",
+            "111: 심한 통증, 움직이거나 쥘 수 없음, snap·grinding·popping, 모양·색 변화, 손 감각 상실"
+          ]
+        },
+        {
+          "id": "mayo-wrist",
+          "url": "https://www.mayoclinic.org/diseases-conditions/wrist-pain/symptoms-causes/syc-20366213",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "통증과 부기가 며칠 넘게 지속되거나 악화되면 진료",
+            "늦은 진단·치료는 잘 낫지 않음·가동 범위 감소·장기 장애"
+          ]
+        },
+        {
+          "id": "aaos-wrist-sprains",
+          "url": "https://www.orthoinfo.org/bodypart/hand-wrist/wrist-sprains",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "얼음을 피부에 직접 대지 말고 수건 등에 감쌀 것"
+          ]
+        },
+        {
+          "id": "betterhealth-tennis",
+          "url": "https://www.betterhealth.vic.gov.au/health/HealthyLiving/tennis-preventing-injury",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "쿨다운이 회복에 도움",
+            "훈련과 경기 사이 휴식·회복 필요",
+            "검토일 2013-08-30"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-118-wrist-pronation-recovery-level-gap",
+      "contentHash": "bfa28bfbd1d83af4b247abfa01ba3122b4d1844e58380b2d73e2c07b96c183a7",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "수준별 비교 근거가 없다고 밝히고, 바뀌는 네 가지(연습량, 연속 반복, 새 기술, 장비)를 점검하는 방향으로 정직하게 처리했습니다. 도입·요약·발췌·표가 모두 네 가지로 맞춰져 r1의 개수 불일치가 해소됐습니다.",
+        "Better Health '잘못된 서브·스트로크 동작이 특히 팔꿈치와 손목 부상', '과도한 무리는 가장 흔한 부상 원인 가운데 하나', '점진적 프로그램', '훈련과 경기 사이 휴식', '팔·어깨 문제가 있었다면 라켓·스트링 전문가 조언'이 원문과 일치합니다.",
+        "NHS GP 기준(악화·반복 또는 일상 방해, 2주 무호전, 저림·감각 저하)이 원문과 같은 '또는' 구조이고, 111 항목은 각각 단독 기준으로 옮겨졌습니다.",
+        "'한 번에 하나만 바꾸는 규칙'이 공식 기준이 아닌 편집부 예시임을 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "단계 변화별 점검표 '새 기술' 행",
+          "reason": "'스핀 서브, 강한 포핸드처럼 회내 동작이 큰 기술'은 기술 역학에 관한 주장인데, 확인한 네 출처 어디에도 없습니다. '흔히 보이는 변화 (편집부 관찰)' 열에 있어 위험은 낮지만, 근거 없는 역학 주장입니다(r1·r2 지적 미반영).",
+          "fix": "'스핀 서브처럼 새로 배우는 기술을 시도함'으로 바꿔 회내 크기 주장을 빼거나, 이를 뒷받침하는 공식 자료를 찾아 인용하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 / 표의 근거 열",
+          "reason": "핵심 원칙 상당수가 2013-08-30 검토본인 Better Health 한 곳에 기댑니다. 노후성은 본문에 밝혔지만 더 최신 공식 자료로 보강되지 않았습니다.",
+          "fix": "쿨다운·점진적 증가·장비 조언 원칙을 최근 검토된 공식 자료(예: AAOS 테니스 부상 예방 안내)로 함께 받치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "단계 변화별 점검표 '연습량' 행",
+          "reason": "'최근 한 달 사이 코트 시간이 갑자기 늘었나?'에서 '갑자기'를 판단할 방법이 없어 독자가 스스로 답하기 어렵습니다.",
+          "fix": "'(편집부 예시) 지난달 주간 코트 시간과 이번 주를 적어 비교한다'처럼 비교 방법을 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'이럴 땐 운동을 멈추고 진료를 받으세요'·'참고한 자료' 섹션",
+          "reason": "다섯 편이 같은 제목의 진료 기준 섹션과 거의 같은 자료 확인 문단을 반복해, 이 글만의 판단 깊이가 그만큼 줄어듭니다(중복 수준은 아님).",
+          "fix": "진료 기준을 이 글의 상황(초보 시작 전/정리 루틴/단계 변화/기록/실수)에 맞춘 예로 한 줄씩 더 구체화하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목·도입",
+          "reason": "독자 질문은 실력 단계 차이에 관한 것인데, 본문은 비교 근거가 없다고 밝히고 변화 점검으로 방향을 돌립니다. 정직한 처리지만 질문에 대한 직접 답은 짧습니다.",
+          "fix": "도입에 '단계 차이를 물었다면 답은 이것: 수준 자체보다 바뀐 조건을 보라'를 한 문장으로 먼저 제시하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "본문·참고한 자료의 외부 링크",
+          "reason": "외부 링크가 target=\"_blank\"로 새 창에서 열리지만, 같은 묶음의 무릎 글(aw2-111~115)과 달리 '(영문, 새 창)' 안내가 없어 화면 낭독기 사용자가 새 창과 영문 페이지를 예상하기 어렵습니다.",
+          "fix": "각 외부 링크 텍스트 뒤에 '(영문, 새 창)'을 붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-wrist",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "GP: 일상 방해, 악화·반복, 2주 무호전, 저림·감각 저하",
+            "111: 심한 통증, 움직이거나 쥘 수 없음, 모양·색 변화"
+          ]
+        },
+        {
+          "id": "mayo-wrist",
+          "url": "https://www.mayoclinic.org/diseases-conditions/wrist-pain/symptoms-causes/syc-20366213",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "반복 손목 동작(테니스공 치기)이 염증·피로골절, 쉬지 않고 몇 시간씩 하면 위험 증가"
+          ]
+        },
+        {
+          "id": "betterhealth-tennis",
+          "url": "https://www.betterhealth.vic.gov.au/health/HealthyLiving/tennis-preventing-injury",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "올바른 서브·스트로크 동작이 특히 팔꿈치·손목 부상 예방에 중요",
+            "과도한 무리는 가장 흔한 부상 원인 가운데 하나",
+            "점진적 기술·훈련 프로그램, 훈련과 경기 사이 휴식",
+            "다리·엉덩이·몸통 협응 회전, 자격 있는 코치 레슨",
+            "라켓·스트링 장력 전문가 조언(팔·어깨 문제 시 특히)",
+            "즉시 중단, 통증 참으면 악화, 완전 회복 전 복귀 금지",
+            "검토일 2013-08-30"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-119-wrist-pronation-recovery-match-record",
+      "contentHash": "c1bba0f89ccdab658e07eb2d9b6ce24a28adf14008f512ee4fede85d74fb2d47",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "표 '부기·열감·뻣뻣함' 근거가 'NHS는 손목이 아프면서 따뜻하고 붓고 뻣뻣하면 진료'로 원문 'painful, warm, swollen and stiff'의 네 조건 동시 구조와 일치합니다.",
+        "진료 섹션 첫 항목이 저림·감각 저하(단독), '아프면서 따뜻하고 붓고 뻣뻣함'(동시), '통증과 함께 몸이 안 좋고 고열'(동시)로 원문 구조대로 나뉘었습니다.",
+        "111 항목이 소리 세 가지, '움직이거나 물건을 쥘 수 없음', 모양·색 변화, 감각 상실을 담고 '이 가운데 하나만 해당해도'로 단독 기준임을 분명히 했습니다.",
+        "AAOS '숨은 골절', '통증과 부기가 48시간 넘게'가 원문과 같습니다.",
+        "/utility/match-recorder 문장이 실제 도구와 맞습니다: 랜딩 페이지가 '상대, 스코어, 코트 종류, 메모'를 소개하고, 연결된 입력 폼(/utility/match-recorder/test)에 상대 이름, 세트 점수, 코트 타입, 경기 메모 칸이 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 / 표의 근거 열",
+          "reason": "핵심 원칙 상당수가 2013-08-30 검토본인 Better Health 한 곳에 기댑니다. 노후성은 본문에 밝혔지만 더 최신 공식 자료로 보강되지 않았습니다.",
+          "fix": "쿨다운·점진적 증가·장비 조언 원칙을 최근 검토된 공식 자료(예: AAOS 테니스 부상 예방 안내)로 함께 받치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "기록을 이어 가는 방법 첫 항목(/utility/match-recorder 링크)",
+          "reason": "링크 설명은 정확하지만, 이 도구는 기록을 이 기기의 이 브라우저(localStorage)에만 저장하고 다른 기기로 옮기지 않습니다(입력 폼 안내 문구와 src/lib/match-records.ts 확인). 셋째 항목 '진료를 받게 되면 이 기록을 그대로 보여 주세요'를 따르려는 독자에게 이 한계가 알려지지 않습니다(r1 지적 미반영).",
+          "fix": "링크 문장 뒤에 '기록은 지금 쓰는 기기의 브라우저에만 저장되므로, 진료 때 보여 주려면 그 기기를 가져가거나 메모로 옮겨 두세요'를 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "summary·excerpt '저림이나 부기가 있거나 2주 넘게 낫지 않으면 진료' 대 본문 진료 섹션",
+          "reason": "요약과 발췌는 부기만 있어도 진료를 받으라고 하지만, 본문 진료 섹션은 부기 단독을 기준으로 두지 않고(아프면서 따뜻하고 붓고 뻣뻣함이 함께, 또는 메이오의 통증과 부기가 며칠 넘게) 기록을 이어 가게 합니다. 보수적인 쪽이라 위험은 낮지만, 독자가 어느 기준을 따를지 엇갈립니다.",
+          "fix": "요약·발췌를 '저림이 있거나, 통증과 부기가 며칠 넘게 이어지거나, 2주 넘게 낫지 않으면 진료'처럼 본문 기준과 맞추세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'이럴 땐 운동을 멈추고 진료를 받으세요'·'참고한 자료' 섹션",
+          "reason": "다섯 편이 같은 제목의 진료 기준 섹션과 거의 같은 자료 확인 문단을 반복해, 이 글만의 판단 깊이가 그만큼 줄어듭니다(중복 수준은 아님).",
+          "fix": "진료 기준을 이 글의 상황(초보 시작 전/정리 루틴/단계 변화/기록/실수)에 맞춘 예로 한 줄씩 더 구체화하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "경기 중 손목이 아플 때 먼저 할 일",
+          "reason": "'그 경기를 마치는 것을 망설이지 마세요'는 '경기를 끝까지 마친다'로도 읽혀, 즉시 멈추라는 앞 문장과 반대로 이해될 수 있습니다(r1 지적 미반영).",
+          "fix": "'그 자리에서 경기를 중단하는 것을 망설이지 마세요'로 바꾸세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "본문·참고한 자료의 외부 링크",
+          "reason": "외부 링크가 target=\"_blank\"로 새 창에서 열리지만, 같은 묶음의 무릎 글(aw2-111~115)과 달리 '(영문, 새 창)' 안내가 없어 화면 낭독기 사용자가 새 창과 영문 페이지를 예상하기 어렵습니다.",
+          "fix": "각 외부 링크 텍스트 뒤에 '(영문, 새 창)'을 붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-wrist",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "스스로 진단하지 말 것",
+            "GP: 저림·감각 저하, 아프면서 따뜻하고 붓고 뻣뻣함, 몸이 안 좋고 고열, 2주 무호전, 악화·반복",
+            "111: 심한 통증, snap·grinding·popping, 움직이거나 쥘 수 없음, 모양·색 변화, 손 감각 상실(각각 단독)"
+          ]
+        },
+        {
+          "id": "mayo-wrist",
+          "url": "https://www.mayoclinic.org/diseases-conditions/wrist-pain/symptoms-causes/syc-20366213",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "쉬지 않고 몇 시간씩 반복하면 위험 증가",
+            "통증과 부기가 며칠 넘게 또는 악화 시 진료"
+          ]
+        },
+        {
+          "id": "aaos-wrist-sprains",
+          "url": "https://www.orthoinfo.org/bodypart/hand-wrist/wrist-sprains",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "숨은 골절이 염좌로 오인될 수 있음",
+            "통증과 부기가 48시간 넘게 지속되면 진료"
+          ]
+        },
+        {
+          "id": "betterhealth-tennis",
+          "url": "https://www.betterhealth.vic.gov.au/health/HealthyLiving/tennis-preventing-injury",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "다치면 즉시 경기 중단, 통증을 참고 치면 악화"
+          ]
+        },
+        {
+          "id": "repo-match-recorder",
+          "url": "repo:src/app/utility/match-recorder/page.tsx, src/app/utility/match-recorder/test/page.tsx, src/lib/match-records.ts",
+          "official": false,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "랜딩 페이지 설명 '상대, 스코어, 코트 종류, 메모'",
+            "입력 폼: 상대 이름, 코트 타입, 세트 점수, 경기 메모",
+            "기록은 이 브라우저 localStorage에만 저장, 서버 전송 없음"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/aw2-120-wrist-pronation-recovery-common-mistakes",
+      "contentHash": "f6beb555618a3da68c819965904c34823cc2d71863afb1f9fd55194677438443",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "r2 거부권 사유가 해소됐습니다. NHS 111 목록을 원문 일곱 항목 그대로(둘째 항목은 'from the pain' 부분과 'unwell, hot, cold or shivery' 부분을 두 줄로 나눔) 옮기고 '각 줄이 따로따로 기준'이라고 밝혀, '어지럽고 몸이 안 좋다' 같은 동시 요구가 사라졌습니다. 혹 항목의 어두운 피부 단서까지 원문대로입니다.",
+        "AAOS 문장이 '통증과 붓기가 48시간 넘게 이어지면 진료'로 무엇이 48시간인지 원문대로 바뀌었고, 참고한 자료 요약도 같게 맞춰졌습니다. r1의 AAOS 허위 귀속('복귀 시점을 의사·치료사에게 물을 것')은 표와 자료 목록 어디에도 남아 있지 않습니다.",
+        "GP 열감 항목이 '아프면서 따뜻하고 붓고 뻣뻣하다'와 '통증과 함께 몸이 안 좋고 고열'로 원문의 별개 두 항목대로 나뉘었습니다.",
+        "'약을 먹어야 칠 수 있는 상태라면 그날은 쉬세요'에 편집부 의견 표시가 붙었습니다.",
+        "오버그립 FAQ가 '손목이 아프지 않을 때의 일반 관리'로 조건을 달고, 이미 아프면 진료 기준부터 보라고 해 본문 '장비부터 바꾸기' 조언과 엇갈림이 없어졌습니다.",
+        "표 여덟 행이 제목 '8가지'와 맞고, 각 행의 출처 귀속(Better Health 즉시 중단·완전 회복 전 복귀 금지, NHS 꽉 쥐기·온찜질·얼음 시간, AAOS 피부 직접 금지, 메이오 반복 위험)이 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ '손목 보호대나 테이프를 하고 치면 되나요?'",
+          "reason": "'테니스 손목 통증에 보호대를 권하는 공식 자료는 찾지 못했습니다'라고만 했지만, 이 글이 인용하는 NHS 손목 통증 페이지는 손목을 지지하고 통증을 덜기 위해 부목(splint)을 쓰라고 하고, 약사에게 '손목을 계속 써야 하면 유연한 고무 부목'을 물어보라고 안내합니다. 테니스 전용 권고가 아니라는 점은 맞지만, 독자의 질문과 직접 관련된 출처 내용이 빠져 출처를 불완전하게 전합니다.",
+          "fix": "'NHS는 손목이 아플 때 지지와 통증 완화를 위해 부목을 쓰고, 어떤 부목이 맞는지 약사에게 물어보라고 안내합니다. 다만 아픈 손목으로 경기를 계속해도 된다는 뜻은 아니며, 테니스 경기용 보호대를 권한 공식 자료는 찾지 못했습니다'처럼 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 / 표의 근거 열",
+          "reason": "핵심 원칙 상당수가 2013-08-30 검토본인 Better Health 한 곳에 기댑니다. 노후성은 본문에 밝혔지만 더 최신 공식 자료로 보강되지 않았습니다.",
+          "fix": "쿨다운·점진적 증가·장비 조언 원칙을 최근 검토된 공식 자료(예: AAOS 테니스 부상 예방 안내)로 함께 받치세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'이럴 땐 운동을 멈추고 진료를 받으세요'·'참고한 자료' 섹션",
+          "reason": "다섯 편이 같은 제목의 진료 기준 섹션과 거의 같은 자료 확인 문단을 반복해, 이 글만의 판단 깊이가 그만큼 줄어듭니다(중복 수준은 아님).",
+          "fix": "진료 기준을 이 글의 상황(초보 시작 전/정리 루틴/단계 변화/기록/실수)에 맞춘 예로 한 줄씩 더 구체화하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "본문·참고한 자료의 외부 링크",
+          "reason": "외부 링크가 target=\"_blank\"로 새 창에서 열리지만, 같은 묶음의 무릎 글(aw2-111~115)과 달리 '(영문, 새 창)' 안내가 없어 화면 낭독기 사용자가 새 창과 영문 페이지를 예상하기 어렵습니다.",
+          "fix": "각 외부 링크 텍스트 뒤에 '(영문, 새 창)'을 붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-wrist",
+          "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "스스로 진단하지 말 것",
+            "꽉 쥐기·무거운 물건 피하기, 처음 2~3일 찜질팩·뜨거운 목욕 피하기, 얼음팩 2~3시간마다 최대 20분",
+            "진통제(paracetamol·ibuprofen), 약사 상담(진통제·부목·GP 필요 여부)",
+            "부목 권고(FAQ에서 빠짐)",
+            "GP: 2주 무호전, 악화·반복, 저림, 아프면서 따뜻하고 붓고 뻣뻣함, 몸이 안 좋고 고열",
+            "111 일곱 항목 전체(원문 순서·구조 일치)"
+          ]
+        },
+        {
+          "id": "mayo-wrist",
+          "url": "https://www.mayoclinic.org/diseases-conditions/wrist-pain/symptoms-causes/syc-20366213",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "반복 동작을 쉬지 않고 몇 시간씩 하면 위험 증가",
+            "통증과 부기가 며칠 넘게 또는 악화 시 진료",
+            "늦은 진단·치료는 잘 낫지 않음·가동 범위 감소·장기 장애"
+          ]
+        },
+        {
+          "id": "aaos-wrist-sprains",
+          "url": "https://www.orthoinfo.org/bodypart/hand-wrist/wrist-sprains",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "얼음을 피부에 직접 대지 말 것",
+            "통증과 부기가 48시간 넘게 지속되면 진료",
+            "활동 재개 시점을 의료진에게 물으라는 문장은 페이지에 없음(본문에서도 이제 귀속하지 않음)"
+          ]
+        },
+        {
+          "id": "betterhealth-tennis",
+          "url": "https://www.betterhealth.vic.gov.au/health/HealthyLiving/tennis-preventing-injury",
+          "official": true,
+          "checkedAt": "2026-12-24T16:05:00+09:00",
+          "claims": [
+            "즉시 중단, 통증 참으면 악화, 부상 정도와 상관없이 빠른 응급처치·치료",
+            "라켓·스트링 장력 전문가 조언(팔·어깨 문제 시 특히)",
+            "반복 부상 시 테이핑·보호대·재활 전문가 조언",
+            "완전 회복 전 복귀 금지",
+            "검토일 2013-08-30"
+          ]
+        }
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-24T16:04:43+09:00",
+  "postReviewEdits": []
+}
