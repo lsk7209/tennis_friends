@@ -52,8 +52,9 @@ for (const [, slug, rawContent] of contentEntries) {
     convertedCount,
   });
 }
-assert(allRawSeparatorCount === 29, "unexpected content-wide raw table count", {
-  expected: 29,
+// 27 since batch 53: t05-elbow-pain-stop-signals now uses an HTML table instead of two raw markdown tables.
+assert(allRawSeparatorCount === 27, "unexpected content-wide raw table count", {
+  expected: 27,
   actual: allRawSeparatorCount,
 });
 assert(allConvertedTableCount === allRawSeparatorCount, "content-wide table conversion mismatch", {

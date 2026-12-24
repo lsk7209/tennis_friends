@@ -1,0 +1,119 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-24T21:45:45+09:00",
+  "reviewStage": "risky_batch53_fix2",
+  "scope": "/blog/tennis-elbow-early-warning-signs (src/data/blog-content/part26-quality-rewrites.ts 항목 전체: content·tags·summary·highlight·faq, src/data/blog-posts.js 카드 metadata). index.ts 병합 순서상 part26이 part9-scheduled-100보다 뒤라 part26 항목이 렌더링됨. branch content/risky-batch-53 작업 트리, 읽기만 함.",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: Mayo Clinic Elbow pain When to see a doctor(sym-20050874, 저장본 2026-12-09), Mayo Clinic Elbow pain causes 페이지(본문 링크 대상, 같은 진료 기준 단락 포함 확인), NHS Tennis elbow(저장본 2026-12-24, 2024-05-31 검토·다음 검토 2027-05-31), AAOS OrthoInfo Tennis Elbow(검토 날짜 표시 없음). 열지 못한 자료 없음. 내부 링크 2개(aw2-101-tennis-elbow-early-signal-beginner-checklist, aw-013-injury-injury-5)는 저장소 metadata와 content에 존재 확인.",
+  "items": [
+    {
+      "route": "/blog/tennis-elbow-early-warning-signs",
+      "contentHash": "1380356e23b9fe42d0d9396fef0c9055bc2abee4f722a419fc178775c6a3b832",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 수정 리뷰의 거부 사유였던 '다친 뒤의 상황' 틀이 사라지고, '다친 일이 있든 없든, 하나라도 해당하면 가능한 한 빨리 진료'라는 도입과 세 항목 목록으로 바뀌어 Mayo 원문(첫 항목만 부상, 나머지 둘은 부상과 무관)과 일치합니다.",
+        "가능한 한 빨리 진료 세 항목을 원문과 한 단어씩 대조했습니다. 갑작스러운 부상(특히 '뚝'·금 가는 소리), 관절 주변의 심한 통증·부기·멍(원문도 and), 팔꿈치 움직이기·팔 평소처럼 쓰기·손바닥을 위에서 아래로 돌리고 다시 되돌리기 어려움(or, and back again)이 빠짐없이 '또는' 구조로 옮겨졌습니다.",
+        "예약 진료 기준(NHS 최소 2주, Mayo 집 관리로 안 나음·쓰지 않을 때도 아픔·붉은 기·부기·통증 중 하나라도 악화)과 응급 기준(각도 이상·심한 변화, 특히 출혈·다른 부상 동반, 뼈 노출 → 119·응급실), NHS 6주 물리치료가 원문과 맞습니다.",
+        "요약·highlight·FAQ·excerpt 어디에도 옛 '부상 뒤' 틀이 남아 있지 않고, 체크리스트가 점수 진단 도구가 아니라는 점과 '팔을 쓰지 않을 때도 아프면 예약 기준'으로의 연결이 유지됩니다.",
+        "AAOS '서서히 시작, 대부분 가벼운 통증이 몇 주~몇 달에 걸쳐 악화', '쥐는 힘 약화', '몇 주 동안 아픈 활동 멈추거나 줄이기가 첫 단계'와 NHS 증상·찜질(2~3시간마다 최대 20분)·스트랩·보통 몇 주 휴식으로 호전이 모두 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "이럴 땐 쉬는 것으로 버티지 말고 진료를 받으세요 첫 문단·참고한 공식 자료의 Mayo Clinic 링크",
+          "reason": "두 Mayo 링크가 여전히 causes 하위 페이지를 가리킵니다. 그 페이지에도 진료 기준 단락이 보이지만, 인용한 응급·신속·예약 기준의 정식 위치는 'When to see a doctor' 하위 페이지라 독자가 근거를 바로 찾기 어렵습니다.",
+          "fix": "두 링크를 https://www.mayoclinic.org/symptoms/elbow-pain/basics/when-to-see-doctor/sym-20050874 로 바꾸고 출처 목록 이름을 'Elbow pain, When to see a doctor'로 맞춥니다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "알아차렸을 때 바로 줄일 것",
+          "reason": "'통증이 생긴 날에는 경기를 이어 가지 않는다' 외에 다음 연습을 어떻게 줄일지 구체 예시가 적습니다(이전 리뷰와 같음, 본문 변경 없음).",
+          "fix": "통증 없는 동작 위주로 바꾸는 편집부 예시를 한두 개 더합니다."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "초기 신호 체크리스트 표 > 쥐는 힘이 약해짐",
+          "reason": "'라켓이 손에서 도는 느낌'이 그립 마모 같은 장비 문제와도 겹칠 수 있다는 설명이 없습니다(이전 리뷰와 같음).",
+          "fix": "장면 예시가 장비 문제와도 겹칠 수 있다는 한 줄을 덧붙입니다."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "이럴 땐 쉬는 것으로 버티지 말고 진료를 받으세요 > 응급 문단",
+          "reason": "가장 급한 응급 기준이 예약 진료·신속 진료 목록 뒤 마지막 일반 문단에 있어, 훑어 읽는 독자가 가장 늦게 봅니다. 문구 자체는 원문과 맞아 진료 시점을 바꾸지는 않으므로 감점만 합니다. 이 문단 앞에 공백 한 칸(<p> 팔꿈치)도 남아 있습니다.",
+          "fix": "응급 문단을 진료 기준 섹션 맨 앞으로 옮기고 '바로 119·응급실' 같은 굵은 머리말을 붙인 뒤, 가능한 한 빨리 → 예약 순으로 배치합니다. 앞 공백도 지웁니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "mayo-elbow-wtsd",
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/when-to-see-doctor/sym-20050874",
+          "official": true,
+          "checkedAt": "2026-12-24T23:20:00+09:00",
+          "claims": [
+            "응급: unusual angle or severe change(특히 bleeding or other injuries), bone that you can see",
+            "가능한 한 빨리: sudden injury(특히 snap or cracking), severe pain, swelling and bruising around the joint, trouble moving elbow or using arm or turning palm up to palm down and back again — 첫 항목만 부상 조건",
+            "예약: 집 관리로 안 나음, 쓰지 않을 때도 아픔, worsening redness, swelling or pain"
+          ]
+        },
+        {
+          "id": "mayo-elbow-causes",
+          "url": "https://www.mayoclinic.org/symptoms/elbow-pain/basics/causes/sym-20050874",
+          "official": true,
+          "checkedAt": "2026-12-24T23:20:00+09:00",
+          "claims": [
+            "본문 링크 대상, 테니스 엘보를 원인으로 들고 같은 3단계 진료 기준 단락을 보여 줌",
+            "팔꿈치 통증의 다른 원인 존재"
+          ]
+        },
+        {
+          "id": "nhs-te",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-24T23:20:00+09:00",
+          "claims": [
+            "주 증상 팔꿈치 바깥 통증, 들거나 굽힐 때·쥘 때·손목 움직일 때 악화",
+            "압통·부기, 전완 통증, 팔 끝까지 펴기 어려움",
+            "악화 활동 줄이기, 보통 몇 주 휴식으로 호전",
+            "온·냉찜질 2~3시간마다 최대 20분, 전완 스트랩·보호대",
+            "최소 2주 자가 관리 뒤에도 아프면 GP, 6주 뒤 물리치료",
+            "2024-05-31 검토, 다음 검토 2027-05-31",
+            "이 페이지에는 긴급·111 기준 없음"
+          ]
+        },
+        {
+          "id": "aaos",
+          "url": "https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+          "official": true,
+          "checkedAt": "2026-12-24T23:20:00+09:00",
+          "claims": [
+            "증상이 서서히, 대부분 가벼운 통증이 몇 주~몇 달 악화",
+            "쥐는 힘 약화",
+            "첫 단계는 휴식, 아픈 활동을 몇 주 멈추거나 줄이기",
+            "검토 날짜 표시 없음"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "recommendedFixes": [
+        "(권장) Mayo 링크 두 곳을 when-to-see-doctor 하위 페이지로 바꿉니다.",
+        "(권장) 응급 기준을 진료 섹션 맨 앞으로 옮기고 굵은 머리말을 붙입니다."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-24T21:45:45+09:00",
+  "postReviewEdits": []
+}

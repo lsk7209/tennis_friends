@@ -1,18 +1,17 @@
 import Article from '@/components/blog/Article';
 import TOC from '@/components/blog/TOC';
 import { FAQ } from '@/components/blog/FAQ';
-import { Badge } from '@/components/ui/badge';
 
 export const metadata = {
-  title: '테니스 부상 예방과 회복 루틴 — 어깨·무릎·손목을 지키는 과학적 관리법 | 아마추어를 위한 부상 제로 실전 매뉴얼',
-  description: '부상은 실력이 아니라 루틴의 문제다. 어깨·무릎·손목을 지키는 습관만 만들어도 경기력은 2배로 오래간다.',
-  keywords: ['테니스 부상', '부상 예방', '어깨 통증', '무릎 부상', '손목 부상', '스트레칭', '회복 루틴', '테니스 건강 관리'],
+  title: '테니스 중 삐끗했을 때 — 첫 2~3일 관리와 진료·복귀 기준',
+  description: '코트에서 발목·손목 등을 삐끗했을 때 NHS의 PRICE 관리, 첫 며칠 피할 것, 119와 당일 진료가 필요한 신호, 복귀 전 확인할 것을 정리했습니다.',
+  keywords: ['테니스 부상', '발목 염좌', 'PRICE', '테니스 부상 회복', '부상 후 복귀'],
   alternates: {
     canonical: 'https://tennisfrens.com/blog/tennis-injury-prevention-recovery',
   },
   openGraph: {
-    title: '테니스 부상 예방과 회복 루틴 — 어깨·무릎·손목을 지키는 과학적 관리법 | 아마추어를 위한 부상 제로 실전 매뉴얼',
-    description: '부상은 실력이 아니라 루틴의 문제다. 어깨·무릎·손목을 지키는 습관만 만들어도 경기력은 2배로 오래간다.',
+    title: '테니스 중 삐끗했을 때 — 첫 2~3일 관리와 진료·복귀 기준',
+    description: 'NHS PRICE 관리, 피할 것, 119·진료 신호, 복귀 전 확인을 정리했습니다.',
     url: 'https://tennisfrens.com/blog/tennis-injury-prevention-recovery',
     siteName: 'TennisFriends',
     locale: 'ko_KR',
@@ -20,8 +19,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: '테니스 부상 예방과 회복 루틴 — 어깨·무릎·손목을 지키는 과학적 관리법 | 아마추어를 위한 부상 제로 실전 매뉴얼',
-    description: '부상은 실력이 아니라 루틴의 문제다. 어깨·무릎·손목을 지키는 습관만 만들어도 경기력은 2배로 오래간다.',
+    title: '테니스 중 삐끗했을 때 — 첫 2~3일 관리와 진료·복귀 기준',
+    description: 'NHS PRICE 관리, 피할 것, 119·진료 신호, 복귀 전 확인을 정리했습니다.',
   },
   robots: {
     index: true,
@@ -30,304 +29,175 @@ export const metadata = {
 };
 
 const tocItems: Array<{ id: string; text: string; depth: 2 | 3 }> = [
-  { id: 'shoulder-prevention', text: '1. 어깨 — 스윙의 중심이자 가장 취약한 관절', depth: 2 },
-  { id: 'knee-prevention', text: '2. 무릎 — 풋워크와 체중 이동의 중심', depth: 2 },
-  { id: 'wrist-prevention', text: '3. 손목 — 작은 차이가 큰 손상을 만든다', depth: 2 },
-  { id: 'geo-injury-risk', text: '4. GEO별 부상 리스크 관리', depth: 2 },
-  { id: 'recovery-science', text: '5. 회복의 과학 — 24시간 리커버리 사이클', depth: 2 },
-  { id: 'injury-habits', text: '6. 부상 예방의 습관 — "Before & After"를 의식하라', depth: 2 },
-  { id: 'conclusion-injury-free', text: "결론 — 부상 없는 테니스는 \'습관\'으로 완성된다", depth: 2 },
+  { id: 'on-court', text: '1. 다친 직후 코트에서', depth: 2 },
+  { id: 'price', text: '2. 첫 2~3일: NHS의 PRICE', depth: 2 },
+  { id: 'avoid', text: '3. 첫 며칠 피할 것', depth: 2 },
+  { id: 'see-a-doctor', text: '4. 이럴 땐 운동을 멈추고 진료를 받으세요', depth: 2 },
+  { id: 'return', text: '5. 복귀 전 확인할 것', depth: 2 },
+  { id: 'references', text: '참고한 자료', depth: 2 },
 ];
 
 const faqs = [
   {
-    q: '테니스 후 어깨가 아플 때는 어떻게 해야 하나요?',
-    a: '즉시 냉찜질 10분 후 휴식을 취하세요. 다음날까지 통증이 지속되면 회전근개 염증일 가능성이 있으니 병원 진단을 받으세요.'
+    q: '발목을 삐었는데 다음 주 경기에 나가도 될까요?',
+    a: 'NHS는 대부분의 염좌와 근육 손상이 2주 뒤에는 나아진다고 하면서도, 추가 손상 위험이 있으니 달리기 같은 힘든 운동은 최대 8주까지 피하라고 안내합니다. 심한 경우는 몇 달이 걸릴 수 있습니다. 복귀 시점은 진찰한 의료진과 정하세요.',
   },
   {
-    q: '무릎이 자주 아픈데 테니스를 계속해도 될까요?',
-    a: '통증이 가벼운 경우는 쿠션 좋은 신발과 무릎 보호대 사용을 추천합니다. 통증이 심하면 2~3일간 휴식하세요.'
+    q: '다친 날 찜질방이나 술자리는 괜찮나요?',
+    a: 'NHS는 처음 며칠 동안 뜨거운 목욕이나 온찜질 같은 열, 술, 마사지를 피하라고 합니다.',
   },
   {
-    q: '손목 부상을 방지하려면?',
-    a: '손목을 과도하게 사용하지 말고, 라켓을 가볍게 잡으세요. 서브와 발리 시 손목은 고정 상태가 이상적입니다.'
+    q: '얼음은 얼마나 대나요?',
+    a: 'NHS는 얼음팩이나 행주(수건)로 싼 냉동 채소 봉지를 2~3시간마다 최대 20분 대라고 안내합니다. 처음 2~3일 동안의 안내입니다.',
   },
-  {
-    q: '운동 후 냉찜질과 온찜질 순서가 헷갈립니다.',
-    a: '경기 직후는 냉찜질, 24시간 이후는 온찜질로 바꾸세요. 초기 염증을 막고 회복을 촉진합니다.'
-  },
-  {
-    q: '하드코트에서 가장 조심해야 할 부상은?',
-    a: '무릎과 발목입니다. 충격이 크기 때문에 신발 쿠션과 준비운동이 필수입니다.'
-  }
 ];
 
 export default function TennisInjuryPreventionRecoveryPage() {
-  const title = '테니스 부상 예방과 회복 루틴 — 어깨·무릎·손목을 지키는 과학적 관리법 | 아마추어를 위한 부상 제로 실전 매뉴얼';
-  const excerpt = '부상은 실력이 아니라 루틴의 문제다. 어깨·무릎·손목을 지키는 습관만 만들어도 경기력은 2배로 오래간다.';
+  const title = '테니스 중 삐끗했을 때 — 첫 2~3일 관리와 진료·복귀 기준';
+  const excerpt = '발목이나 손목을 삐끗한 뒤 무엇을 하고, 무엇을 피하고, 언제 119나 진료가 필요한지 NHS 등 공식 건강 자료로 정리했습니다.';
 
   return (
     <Article ymylTopic="medical"
       slug="tennis-injury-prevention-recovery" date="2024-01-01" title={title} excerpt={excerpt}>
-      <div className="bg-gradient-to-r from-green-50 to-emerald-50 dark:from-green-950 dark:to-emerald-950 p-6 rounded-lg mb-8">
-        <div className="flex items-center gap-2 mb-3">
-          <Badge className="bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300">
-            건강 관리
-          </Badge>
-          <Badge className="bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300">
-            부상 예방
-          </Badge>
-        </div>
-        <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-          테니스는 '반복의 스포츠'입니다. 하지만 반복은 부상을 부릅니다. 아마추어들이 경기를 중단하는 이유 중 70%가 부상 때문이며, 그중 절반은 잘못된 루틴에서 비롯됩니다. 부상은 피할 수 없는 것이 아니라, 관리할 수 있는 것입니다.
-        </p>
+      <div className="article-summary">
+        <p><strong>핵심 요약</strong></p>
+        <ul>
+          <li>다치면 그 자리에서 경기를 멈춥니다. 참고 계속 치지 않습니다.</li>
+          <li>가벼운 염좌·근육 손상은 첫 2~3일 NHS의 PRICE(보호·휴식·얼음·압박·올리기)로 관리합니다.</li>
+          <li>다칠 때 뚝 하는 소리를 들었거나, 다친 부위의 모양이 바뀌었거나 이상한 각도로 꺾였거나, 감각이 없거나 저리거나 바늘로 찌르는 느낌이 있거나, 주변 피부가 파랗거나 회색으로 변했거나 만지면 차가우면 바로 119를 부르거나 응급실로 갑니다. 아래 4번의 네 신호 중 하나만 있어도 그렇습니다.</li>
+        </ul>
+        <p>이 글은 일반 건강 정보이며 진단이나 치료를 대신하지 않습니다. 무엇이 다쳤는지는 진찰로 확인해야 합니다.</p>
       </div>
 
       <TOC items={tocItems} />
 
-      <section id="shoulder-prevention" className="mb-12">
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-          <span className="bg-red-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">1</span>
-          어깨 — 스윙의 중심이자 가장 취약한 관절
-        </h2>
-
-        <div className="bg-red-50 dark:bg-red-950 p-4 rounded-lg mb-6 border-l-4 border-red-500">
-          <p className="text-red-800 dark:text-red-200 text-sm">
-            <strong>원인:</strong> 과도한 스윙 반복, 회전근개(로테이터 커프) 근육 약화.
-          </p>
-        </div>
-
-        <div className="bg-green-50 dark:bg-green-950 p-4 rounded-lg mb-6">
-          <h3 className="font-bold text-green-800 dark:text-green-200 mb-3">예방 루틴 (운동 전 5분)</h3>
-          <ul className="text-green-700 dark:text-green-300 space-y-1">
-            <li>• <strong>밴드 외회전 스트레칭</strong> — 팔꿈치 90도, 고무밴드 잡고 바깥으로 밀기 15회.</li>
-            <li>• <strong>숄더 서클</strong> — 어깨를 크게 돌리며 10회 × 2세트.</li>
-            <li>• <strong>라켓 들고 팔 벌리기</strong> — 회전근개 자극, 30초 유지.</li>
-          </ul>
-        </div>
-
-        <div className="bg-blue-50 dark:bg-blue-950 p-4 rounded-lg mb-6">
-          <h3 className="font-bold text-blue-800 dark:text-blue-200 mb-3">운동 후 회복 루틴</h3>
-          <ul className="text-blue-700 dark:text-blue-300 space-y-1">
-            <li>• 얼음찜질 10분 → 어깨 스트레칭 3세트.</li>
-            <li>• 하루 2회 'Y-T-W' 어깨 강화 동작 10회씩.</li>
-          </ul>
-        </div>
-
-        <div className="bg-yellow-50 dark:bg-yellow-950 p-4 rounded-lg border-l-4 border-yellow-500">
-          <p className="text-yellow-800 dark:text-yellow-200 text-sm">
-            <strong>💡 팁:</strong> 어깨 통증이 있을 땐 스윙을 줄이고, 하체 회전으로 타이밍을 보완하세요. 팔로만 치면 회전근개가 쉽게 손상됩니다.
-          </p>
-        </div>
-      </section>
-
-      <section id="knee-prevention" className="mb-12">
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-          <span className="bg-orange-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">2</span>
-          무릎 — 풋워크와 체중 이동의 중심
-        </h2>
-
-        <div className="bg-orange-50 dark:bg-orange-950 p-4 rounded-lg mb-6 border-l-4 border-orange-500">
-          <p className="text-orange-800 dark:text-orange-200 text-sm">
-            <strong>원인:</strong> 급정지, 방향 전환, 무릎 내측·외측 인대 부담.
-          </p>
-        </div>
-
-        <div className="bg-green-50 dark:bg-green-950 p-4 rounded-lg mb-6">
-          <h3 className="font-bold text-green-800 dark:text-green-200 mb-3">예방 루틴 (운동 전)</h3>
-          <ul className="text-green-700 dark:text-green-300 space-y-1">
-            <li>• <strong>스텝 점프</strong> — 제자리 점프 10회 × 3세트.</li>
-            <li>• <strong>런지 워킹</strong> — 좌우 10걸음, 허리 곧게 유지.</li>
-            <li>• <strong>햄스트링 스트레칭</strong> — 허리를 굽히지 않고 다리 뒤 근육 늘리기 30초.</li>
-          </ul>
-        </div>
-
-        <div className="bg-blue-50 dark:bg-blue-950 p-4 rounded-lg mb-6">
-          <h3 className="font-bold text-blue-800 dark:text-blue-200 mb-3">운동 중 관리:</h3>
-          <ul className="text-blue-700 dark:text-blue-300 space-y-1">
-            <li>• 급격한 방향 전환 전 '스플릿 스텝'으로 충격 분산.</li>
-            <li>• 코트 끝 라인에서 '감속 스텝' 2단계로 제동.</li>
-          </ul>
-        </div>
-
-        <div className="bg-blue-50 dark:bg-blue-950 p-4 rounded-lg mb-6">
-          <h3 className="font-bold text-blue-800 dark:text-blue-200 mb-3">회복 루틴:</h3>
-          <ul className="text-blue-700 dark:text-blue-300 space-y-1">
-            <li>• 경기 후 무릎 아이싱 15분.</li>
-            <li>• 하루 1회 '벽 의자 자세' 1분 × 3세트.</li>
-          </ul>
-        </div>
-
-        <div className="bg-yellow-50 dark:bg-yellow-950 p-4 rounded-lg border-l-4 border-yellow-500">
-          <p className="text-yellow-800 dark:text-yellow-200 text-sm">
-            <strong>⚠️ 주의:</strong> 통증이 '찌릿'하게 느껴지면 인대 염좌 가능성이 있습니다. 즉시 휴식하고, 냉찜질 후 24시간 이내 병원 진단을 권장합니다.
-          </p>
-        </div>
-      </section>
-
-      <section id="wrist-prevention" className="mb-12">
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-          <span className="bg-purple-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">3</span>
-          손목 — 작은 차이가 큰 손상을 만든다
-        </h2>
-
-        <div className="bg-purple-50 dark:bg-purple-950 p-4 rounded-lg mb-6 border-l-4 border-purple-500">
-          <p className="text-purple-800 dark:text-purple-200 text-sm">
-            <strong>원인:</strong> 잘못된 그립, 과한 회전, 무리한 서브·발리.
-          </p>
-        </div>
-
-        <div className="bg-green-50 dark:bg-green-950 p-4 rounded-lg mb-6">
-          <h3 className="font-bold text-green-800 dark:text-green-200 mb-3">예방 루틴</h3>
-          <ul className="text-green-700 dark:text-green-300 space-y-1">
-            <li>• <strong>라켓 웨이브 드릴</strong> — 손목으로 라켓 좌우 흔들기 15회 × 2세트.</li>
-            <li>• <strong>그립 압박 테스트</strong> — 라켓을 70% 힘으로 쥐기, 3초 유지 후 이완.</li>
-            <li>• <strong>손목 회전 스트레칭</strong> — 반대손으로 손목을 부드럽게 젖히기.</li>
-          </ul>
-        </div>
-
-        <div className="bg-blue-50 dark:bg-blue-950 p-4 rounded-lg mb-6">
-          <h3 className="font-bold text-blue-800 dark:text-blue-200 mb-3">회복 루틴:</h3>
-          <ul className="text-blue-700 dark:text-blue-300 space-y-1">
-            <li>• 경기 후 10분 냉찜질 → 손목 스트랩 착용.</li>
-            <li>• 통증 지속 시 2~3일간 서브 훈련 중단.</li>
-          </ul>
-        </div>
-
-        <div className="bg-yellow-50 dark:bg-yellow-950 p-4 rounded-lg border-l-4 border-yellow-500">
-          <p className="text-yellow-800 dark:text-yellow-200 text-sm">
-            <strong>💡 팁:</strong> 슬라이스나 발리 시 손목을 과도하게 꺾지 마세요. 임팩트는 팔 전체로, 손목은 고정 상태를 유지하는 게 원칙입니다.
-          </p>
-        </div>
-      </section>
-
-      <section id="geo-injury-risk" className="mb-12">
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-          <span className="bg-indigo-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">4</span>
-          GEO별 부상 리스크 관리
-        </h2>
-
-        <div className="space-y-4 mb-6">
-          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
-            <h3 className="font-bold text-gray-900 dark:text-white mb-2">서울·경기 (하드코트):</h3>
-            <p className="text-gray-700 dark:text-gray-300 text-sm">충격 강함 → 무릎·발목 부담 ↑ → 신발 쿠션 중요.</p>
-          </div>
-          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
-            <h3 className="font-bold text-gray-900 dark:text-white mb-2">부산 (습도 높음):</h3>
-            <p className="text-gray-700 dark:text-gray-300 text-sm">미끄러짐 주의 → 슬라이드 시 중심 낮추기.</p>
-          </div>
-          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
-            <h3 className="font-bold text-gray-900 dark:text-white mb-2">대구 (건조·고온):</h3>
-            <p className="text-gray-700 dark:text-gray-300 text-sm">근육 탈수 위험 → 경기 전후 수분 보충 필수.</p>
-          </div>
-          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
-            <h3 className="font-bold text-gray-900 dark:text-white mb-2">제주 (바람 많음):</h3>
-            <p className="text-gray-700 dark:text-gray-300 text-sm">스윙 보정 잦음 → 어깨 회전 과부하 주의.</p>
-          </div>
-        </div>
-
-        <div className="bg-indigo-50 dark:bg-indigo-950 p-4 rounded-lg border-l-4 border-indigo-500">
-          <p className="text-indigo-800 dark:text-indigo-200 text-sm">
-            <strong>📍 GEO 팁:</strong> 지역별 기후와 코트 조건에 따라 부상 부위가 달라집니다. GEO 기반 루틴을 적용하면 부상 확률을 40% 이상 줄일 수 있습니다.
-          </p>
-        </div>
-      </section>
-
-      <section id="recovery-science" className="mb-12">
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-          <span className="bg-cyan-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">5</span>
-          회복의 과학 — 24시간 리커버리 사이클
-        </h2>
-
-        <div className="overflow-x-auto mb-6">
-          <table className="w-full border-collapse border border-gray-300 dark:border-gray-600">
-            <thead>
-              <tr className="bg-gray-100 dark:bg-gray-800">
-                <th className="border border-gray-300 dark:border-gray-600 p-3 text-left">시간대</th>
-                <th className="border border-gray-300 dark:border-gray-600 p-3 text-left">루틴</th>
-                <th className="border border-gray-300 dark:border-gray-600 p-3 text-left">설명</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td className="border border-gray-300 dark:border-gray-600 p-3">경기 직후</td>
-                <td className="border border-gray-300 dark:border-gray-600 p-3 font-medium">냉찜질 10~15분</td>
-                <td className="border border-gray-300 dark:border-gray-600 p-3">염증 억제 및 근육 열 방출</td>
-              </tr>
-              <tr className="bg-gray-50 dark:bg-gray-800">
-                <td className="border border-gray-300 dark:border-gray-600 p-3">3시간 후</td>
-                <td className="border border-gray-300 dark:border-gray-600 p-3 font-medium">단백질·수분 보충</td>
-                <td className="border border-gray-300 dark:border-gray-600 p-3">근섬유 회복, 피로물질 제거</td>
-              </tr>
-              <tr>
-                <td className="border border-gray-300 dark:border-gray-600 p-3">12시간 후</td>
-                <td className="border border-gray-300 dark:border-gray-600 p-3 font-medium">가벼운 스트레칭</td>
-                <td className="border border-gray-300 dark:border-gray-600 p-3">혈류 순환 개선</td>
-              </tr>
-              <tr className="bg-gray-50 dark:bg-gray-800">
-                <td className="border border-gray-300 dark:border-gray-600 p-3">24시간 후</td>
-                <td className="border border-gray-300 dark:border-gray-600 p-3 font-medium">온찜질 전환</td>
-                <td className="border border-gray-300 dark:border-gray-600 p-3">근육 이완 및 회복 가속</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div className="bg-cyan-50 dark:bg-cyan-950 p-4 rounded-lg border-l-4 border-cyan-500">
-          <p className="text-cyan-800 dark:text-cyan-200 text-sm">
-            <strong>🔬 핵심:</strong> 냉찜질과 온찜질은 시간 순서를 지켜야 효과가 있습니다. 바로 온찜질을 하면 염증이 악화될 수 있습니다.
-          </p>
-        </div>
-      </section>
-
-      <section id="injury-habits" className="mb-12">
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-          <span className="bg-pink-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">6</span>
-          부상 예방의 습관 — "Before & After"를 의식하라
-        </h2>
-
-        <p className="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-          테니스의 부상은 경기 중보다 <strong>경기 전·후 관리 부족</strong>에서 발생합니다.
+      <section id="on-court" className="mt-12">
+        <h2>1. 다친 직후 코트에서</h2>
+        <p>
+          호주 스포츠의학회(Sports Medicine Australia)는 다치거나 아프면 경기를 멈추고, 다친 선수는 자격을 갖춘 응급처치 담당자나 스포츠의학 전문가에게 빨리 도움을 받으라고 합니다(
+          <a href="https://sma.org.au/resources-advice/tennis" target="_blank" rel="noopener noreferrer">Sports Medicine Australia</a>). 미국 국립관절염·근골격계·피부질환연구소(NIAMS)도 통증을 참고 계속하지 말라고 합니다(
+          <a href="https://www.niams.nih.gov/health-topics/sports-injuries/diagnosis-treatment-and-steps-to-take" target="_blank" rel="noopener noreferrer">NIAMS</a>).
         </p>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-          <div className="bg-green-50 dark:bg-green-950 p-4 rounded-lg">
-            <h3 className="font-bold text-green-800 dark:text-green-200 mb-2">경기 전: 10분 준비운동</h3>
-            <p className="text-green-700 dark:text-green-300 text-sm">(근육 각성)</p>
-          </div>
-          <div className="bg-blue-50 dark:bg-blue-950 p-4 rounded-lg">
-            <h3 className="font-bold text-blue-800 dark:text-blue-200 mb-2">경기 후: 10분 정리운동</h3>
-            <p className="text-blue-700 dark:text-blue-300 text-sm">(근육 이완)</p>
-          </div>
-        </div>
-
-        <div className="bg-pink-50 dark:bg-pink-950 p-4 rounded-lg border-l-4 border-pink-500">
-          <p className="text-pink-800 dark:text-pink-200 text-sm">
-            이 두 루틴을 지키면 부상 위험이 60% 이상 줄어듭니다.
-          </p>
-        </div>
-      </section>
-
-      <section id="conclusion-injury-free" className="mb-12">
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-          <span className="bg-teal-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">7</span>
-          결론 — 부상 없는 테니스는 '습관'으로 완성된다
-        </h2>
-
-        <p className="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-          테니스는 완벽한 기술보다 '지속 가능한 몸'을 가진 사람이 이깁니다. 어깨는 회전으로, 무릎은 중심으로, 손목은 힘 조절로 지키세요. 매일 15분의 루틴이 1년의 테니스를 바꿉니다. 꾸준히 관리하는 선수만이 오래 즐길 수 있습니다.
+        <p>
+          NHS는 통증·압통·힘 빠짐(주로 발목, 발, 손목, 엄지, 무릎, 다리, 허리 주변), 붓기나 멍, 체중을 싣거나 평소처럼 쓰기 어려움, 근육 경련이 있으면 염좌나 근육 손상일 가능성이 있다고 설명합니다(
+          <a href="https://www.nhs.uk/conditions/sprains-and-strains/" target="_blank" rel="noopener noreferrer">NHS, Sprains and strains</a>). 다만 같은 증상이 골절에서도 나타날 수 있어 아래 4번의 신호부터 먼저 확인하세요.
         </p>
       </section>
 
-      
-      {/* FAQ Section */}
+      <section id="price" className="mt-12">
+        <h2>2. 첫 2~3일: NHS의 PRICE</h2>
+        <p>NHS는 처음 2~3일 동안 다음 다섯 단계를 안내합니다.</p>
+        <table>
+          <caption>NHS PRICE 단계와 코트에서 바로 할 수 있는 것</caption>
+          <thead>
+            <tr>
+              <th scope="col">단계</th>
+              <th scope="col">NHS 안내</th>
+              <th scope="col">동호인이 챙길 것</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">보호(Protection)</th>
+              <td>보조대나 발·발목을 받쳐 주는 신발 등으로 다친 부위를 보호</td>
+              <td>가방에 있는 보조대를 쓰고 무리하게 걷지 않기</td>
+            </tr>
+            <tr>
+              <th scope="row">휴식(Rest)</th>
+              <td>운동과 활동을 멈추고 다친 부위에 되도록 체중을 싣지 않기</td>
+              <td>남은 게임은 빠지고 귀가 수단 정하기</td>
+            </tr>
+            <tr>
+              <th scope="row">얼음(Ice)</th>
+              <td>얼음팩이나 수건으로 싼 냉동 채소 봉지를 2~3시간마다 최대 20분</td>
+              <td>얼음은 천으로 감싸 대기</td>
+            </tr>
+            <tr>
+              <th scope="row">압박(Compression)</th>
+              <td>낮 동안 붕대를 감아 다친 부위를 받치기</td>
+              <td>너무 조이지 않게 감기</td>
+            </tr>
+            <tr>
+              <th scope="row">올리기(Elevate)</th>
+              <td>되도록 베개 위에 올려 두기</td>
+              <td>집에 가서 누울 때 다친 다리를 베개에 올리기</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>오른쪽 칸은 NHS 안내를 코트 상황에 옮긴 편집부 메모입니다. "너무 조이지 않게"는 NIAMS의 압박 설명을 따랐습니다.</p>
+      </section>
+
+      <section id="avoid" className="mt-12">
+        <h2>3. 첫 며칠 피할 것</h2>
+        <p>NHS는 처음 며칠 동안 다음을 피하라고 합니다.</p>
+        <ul>
+          <li>뜨거운 목욕이나 온찜질 같은 열</li>
+          <li>술</li>
+          <li>마사지</li>
+        </ul>
+        <p>경기 뒤 사우나나 뒤풀이 술자리가 이어지는 동호회라면, 다친 날만큼은 빠지는 편이 NHS 안내에 맞습니다.</p>
+      </section>
+
+      <section id="see-a-doctor" className="mt-12">
+        <h2>4. 이럴 땐 운동을 멈추고 진료를 받으세요</h2>
+        <h3>바로 119를 부르거나 응급실로 가야 할 때</h3>
+        <p>NHS는 다음 중 하나라도 있으면 999(국내에서는 119)에 전화하거나 응급실로 가라고 하고, 응급실에 직접 운전해 가지 말라고 합니다.</p>
+        <ul>
+          <li>다칠 때 뚝 하는 소리를 들었다</li>
+          <li>다친 부위의 모양이 바뀌었거나 이상한 각도로 꺾여 있다</li>
+          <li>다친 부위가 감각이 없거나, 저리거나, 바늘로 찌르는 느낌이 있다</li>
+          <li>다친 부위 주변 피부색이 파랗거나 회색으로 변했거나, 만지면 차갑다</li>
+        </ul>
+        <h3>당일 안에 진료를 받아야 할 때</h3>
+        <p>NHS는 다쳤을 때 다음 중 하나가 있으면 111(긴급 상담)로 도움을 받으라고 합니다. 국내라면 당일 정형외과 진료나 응급실 상담에 해당합니다.</p>
+        <ul>
+          <li>매우 아프거나 통증이 점점 심해진다</li>
+          <li>붓기나 멍이 크거나, 점점 심해진다</li>
+          <li>체중을 전혀 싣지 못하거나 몇 걸음 넘게 걷지 못한다</li>
+          <li>매우 뻣뻣하거나 움직이기 어렵다</li>
+          <li>스스로 관리해도 나아지지 않는다</li>
+          <li>열이 매우 높거나, 덥거나 춥거나 오한이 난다</li>
+        </ul>
+        <p>
+          NHS는 또 염좌나 근육 손상이라고 생각되는데 스스로 관리한 뒤 더 나빠지거나 나아지지 않으면 GP(일반의)를 보라고 합니다. 국내에서는 999→119, 111→당일 진료로 옮겨 적은 것은 편집부의 대응입니다.
+        </p>
+      </section>
+
+      <section id="return" className="mt-12">
+        <h2>5. 복귀 전 확인할 것</h2>
+        <p>
+          NHS는 대부분의 염좌와 근육 손상이 2주 뒤에는 나아진다고 하지만, 추가 손상 위험이 있으므로 달리기 같은 힘든 운동은 최대 8주까지 피하라고 하고, 심한 경우 정상으로 돌아오는 데 몇 달이 걸릴 수 있다고 합니다. Sports Medicine Australia는 부상을 완전히 재활한 뒤에 복귀하라고 합니다. AAOS는 시즌 스포츠 부상의 상당수가 컨디션 회복을 서두르고 너무 빨리 너무 많이 할 때 생긴다고 경고합니다(
+          <a href="https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise" target="_blank" rel="noopener noreferrer">AAOS OrthoInfo, Safe Exercise</a>).
+        </p>
+        <p>복귀 날짜를 정할 때 아래를 스스로 적어 보고, 하나라도 "아니요"라면 진찰한 의료진이나 물리치료사와 다시 상의하세요. 이 질문은 편집부의 점검 메모이며 복귀 허가 기준이 아닙니다.</p>
+        <ul>
+          <li>평소처럼 걷고 계단을 오르내릴 때 아프지 않은가?</li>
+          <li>의료진이나 물리치료사에게 복귀 시점을 물어봤는가?</li>
+          <li>첫 복귀는 짧고 가볍게(예: 랠리만) 하기로 정했는가?</li>
+          <li>치다가 다시 아프면 바로 멈추기로 정했는가?</li>
+        </ul>
+      </section>
+
+      <section id="references" className="mt-12">
+        <h2>참고한 자료</h2>
+        <ul>
+          <li>
+            <a href="https://www.nhs.uk/conditions/sprains-and-strains/" target="_blank" rel="noopener noreferrer">NHS, Sprains and strains</a> — 증상, PRICE, 처음 며칠 피할 것, 999/111/GP 기준, 회복 기간. 2024년 4월 23일 검토, 다음 검토 2027년 4월 23일.
+          </li>
+          <li>
+            <a href="https://www.niams.nih.gov/health-topics/sports-injuries/diagnosis-treatment-and-steps-to-take" target="_blank" rel="noopener noreferrer">NIAMS, Sports Injuries</a> — 통증을 참고 계속하지 않기, 너무 조이지 않는 압박.
+          </li>
+          <li>
+            <a href="https://sma.org.au/resources-advice/tennis" target="_blank" rel="noopener noreferrer">Sports Medicine Australia, Tennis</a> — 다치면 경기 중단, 빠른 전문 도움, 완전 재활 후 복귀.
+          </li>
+          <li>
+            <a href="https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise" target="_blank" rel="noopener noreferrer">AAOS OrthoInfo, Safe Exercise</a> — 서둘러 복귀하는 위험.
+          </li>
+        </ul>
+        <p>모든 자료는 2026년 12월 24일에 확인했습니다.</p>
+      </section>
+
       <FAQ items={faqs} />
-
-      <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-8">
-        <h3 className="font-bold text-gray-900 dark:text-white mb-3">관련 글 더보기</h3>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        </div>
-      </div>
     </Article>
   );
 }
