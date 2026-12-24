@@ -317,13 +317,10 @@ export const reviewedSeptember2026Posts = [
     "date": "2026-09-17",
     "scheduledAt": "2026-09-17T21:00:00+09:00",
     "readTime": "8분",
+    updatedAt: "2026-12-25T06:00:00+09:00",
     "badgeColor": "bg-sky-100 text-sky-800 dark:bg-sky-900 dark:text-sky-300",
     "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
-    "tags": [
-      "팔꿈치",
-      "연습 기록",
-      "불편한"
-    ]
+    "tags": ["팔꿈치 통증","연습 기록","진료 기준","테니스 엘보"]
   },
   {
     "id": "a019",
