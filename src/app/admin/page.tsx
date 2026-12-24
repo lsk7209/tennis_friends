@@ -16,7 +16,7 @@ import { getReferrerDisplay, extractKeyword, formatDate } from '@/lib/admin/help
 
 export default function AdminPage() {
   const [stats, setStats] = useState<StatsData | null>(null);
-  const [loading, setLoading] = useState(false);
+  const [loading, setLoading] = useState(true);
   const [dataStatus, setDataStatus] = useState<DataStatus>({
     hasData: false,
     dataCount: 0,
@@ -74,8 +74,9 @@ export default function AdminPage() {
     }
   };
 
-  const fetchStats = async () => {
-    setLoading(true);
+  // 효과 안에서 setState를 동기로 부르지 않도록, 처음 불러오기는 loading=true로 시작하고
+  // 이 함수는 끝날 때만 loading을 내린다.
+  const refreshStats = async () => {
     try {
       await loadStatsFromLocalStorage();
     } catch (error) {
@@ -88,17 +89,28 @@ export default function AdminPage() {
     }
   };
 
+  const fetchStats = async () => {
+    setLoading(true);
+    await refreshStats();
+  };
+
   // 이 화면은 현재 브라우저의 localStorage 통계만 보여준다.
   // 서버 권한이 없는 화면에 클라이언트 비밀번호를 두면 비밀값처럼 오인되므로
   // 별도 로그인 없이 로컬 통계를 불러온다.
   useEffect(() => {
-    fetchStats();
+    // localStorage 읽기는 외부 저장소 구독처럼 콜백에서 처리한다.
+    const initial = setTimeout(() => {
+      void refreshStats();
+    }, 0);
 
     const interval = setInterval(() => {
-      fetchStats();
+      void refreshStats();
     }, 30000); // 30초마다 업데이트
 
-    return () => clearInterval(interval);
+    return () => {
+      clearTimeout(initial);
+      clearInterval(interval);
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
