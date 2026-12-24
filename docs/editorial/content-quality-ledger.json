@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:58:29.519Z",
+  "updatedAt": "2026-12-24T12:09:33.998Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -33721,7 +33721,7 @@
         "src/data/blog-posts-part22-overrides.js"
       ],
       "status": "approved",
-      "author": "Risky batch 52 ankle author (executor); Risky batch 52 fix author (executor)",
+      "author": "Risky batch 52 ankle author (executor); Risky batch 52 fix author (executor); Risky batch 52b fix author (executor)",
       "readerQuestion": "클레이 코트 적응 첫날 20분을 어떤 순서로 쓰면 발목을 덜 무리하며 슬라이드를 연습할 수 있나요?",
       "differentiation": null,
       "before": {
@@ -33732,9 +33732,9 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7f0315e1f522943efa236a1c1ea2003ad1461cc8431c60eaca39f2021ef164fe",
+        "contentHash": "d8c1a9dcd83ae04b864ebd9ece656f89f3c5eb6c94f8a155b2331f9f45ff074d",
         "scores": {
-          "facts": 23,
+          "facts": 24,
           "sources": 15,
           "usefulness": 19,
           "depth": 14,
@@ -33742,62 +33742,71 @@
           "intent": 10,
           "accessibility": 5
         },
-        "score": 95,
+        "score": 96,
         "vetoes": []
       },
       "sources": [
         {
           "official": true,
           "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "PRICE(Protection: 보조대나 받쳐 주는 신발 / Rest / Ice 2~3시간마다 최대 20분 / Compression / Elevate), 처음 며칠 열·음주·마사지 피하기, 999/A&E 기준 4개, 111 기준 6개, 직접 운전 금지, 워밍업 부족·지친 근육이 흔한 원인, 2024-04-23 검토"
+            "PRICE: 'Protection – protect the injury, for example by using a support, or shoes that support your foot or ankle.' → 보호 항목 일치",
+            "'Rest – stop any exercise or activities and try not to put any weight on the injury.' → '되도록' 일치",
+            "얼음 20분·2~3시간마다, 압박·올리기, 처음 며칠 열·음주·마사지 피하기",
+            "111 목록 6항목·999 목록 4항목 단어 단위 일치, 'Do not drive to A&E'",
+            "워밍업 부족·지친 근육이 흔한 원인, 검토 2024-04-23/다음 2027-04-23"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.mayoclinic.org/symptoms/ankle-pain/basics/when-to-see-doctor/sym-20050796",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "즉시 진료 기준(심한 통증·붓기, 악화되는 통증, 열린 상처·변형, 감염 신호·37.8도 초과 발열, 체중 부하 불가), 진료 예약 기준(2~5일 뒤에도 계속되는 붓기, 몇 주 뒤에도 계속되는 통증), 2025-02-21"
+            "진료 예약: 2~5일 집에서 관리해도 나아지지 않는 계속되는 붓기, 몇 주가 지나도 나아지지 않는 계속되는 통증",
+            "즉시 진료 목록(열린 상처·감염 신호 포함)은 글에 옮기지 않았음을 확인",
+            "2025-02-21"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "차가운 근육이 다치기 쉬움, 3~5분 워밍업, 스트레칭 30초 유지, 잘 받쳐 주는 테니스화, 검토 날짜 표시 없음"
+            "차가운 근육은 다치기 쉬움, 3~5분 워밍업 예시, 각 스트레칭 30초, 잘 받쳐 주는 테니스화",
+            "검토 날짜 표시 없음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "슬라이드는 부자연스러운 동작이라 코트에서 더 연습할 만함, 더 체력적인 표면일 수 있음, 게시 날짜 없음"
+            "슬라이드는 부자연스러운 동작이라 코트 연습 가치, 더 체력적인 표면",
+            "게시 날짜 표시 없음"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.lta.org.uk/news/playing-on-clay-top-tips-with-heather-watson-jay-clarke-and-arthur-fery/",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "헤더 왓슨: 무릎이 발끝을 넘지 않게, 친 뒤가 아니라 미끄러지며 샷에 들어가기, 2020-09-25"
+            "무릎이 발끝을 넘지 않기, 친 뒤가 아니라 미끄러지며 샷에 들어가기",
+            "2020-09-25"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-24T20:57:39+09:00",
+        "reviewedAt": "2026-12-24T21:09:00+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json",
-        "contentHash": "7f0315e1f522943efa236a1c1ea2003ad1461cc8431c60eaca39f2021ef164fe"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json",
+        "contentHash": "d8c1a9dcd83ae04b864ebd9ece656f89f3c5eb6c94f8a155b2331f9f45ff074d"
       },
       "checks": [],
       "deployment": {
@@ -34689,7 +34698,7 @@
         "src/data/blog-posts-part22-overrides.js"
       ],
       "status": "approved",
-      "author": "Risky batch 52 hydration author (executor); Risky batch 52 fix author (executor)",
+      "author": "Risky batch 52 hydration author (executor); Risky batch 52 fix author (executor); Risky batch 52b fix author (executor)",
       "readerQuestion": "더운 날 처음 테니스를 치러 가기 전에 무엇을 확인하고 챙겨야 하나요?",
       "differentiation": null,
       "before": {
@@ -34700,63 +34709,83 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "76c23b77be7cb90c10cebc9c58cd5cb578bfff65f63de00772ced7a83cfff351",
+        "contentHash": "04acf8c113f68df2496ad2ebf50cc0091a7d70f074c0314d1ca77e70fb333fd4",
         "scores": {
-          "facts": 24,
+          "facts": 25,
           "sources": 15,
-          "usefulness": 18,
+          "usefulness": 19,
           "depth": 14,
           "language": 9,
           "intent": 10,
           "accessibility": 5
         },
-        "score": 95,
+        "score": 97,
         "vetoes": []
       },
       "sources": [
         {
           "official": true,
           "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "2026-07-28 보도자료: 갈증 없어도 규칙적으로 물, 신장질환자 의사 상담, 헐렁하고 밝은 옷, 양산·모자, 가장 더운 시간대 운동 자제, 갑자기 더워지면 강도 조절"
+            "2026-07-28 보도자료 제목 일치",
+            "'갈증을 느끼지 않아도 규칙적으로 물 자주 마시기', '신장질환자는 의사와 상담 후 섭취'",
+            "'가장 더운 시간대에는 야외작업, 운동 등을 자제하고', '갑자기 날씨가 더워질 경우 자신의 건강 상태를 살피며 활동 강도 조절하기'",
+            "'헐렁하고 밝은색의 가벼운 옷 입기', 외출 시 양산·모자로 햇볕 차단"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "활동 전 약 1/2리터(2컵)·20분마다 한 컵, 갈증 기다리지 않기, 가장 힘든 활동은 가장 시원한 시간대, 통풍되는 곳 휴식, 챙이 큰 모자, 열탈진 주요 증상, 열사병 증상(의식저하·땀이 안 남)·심뇌혈관 질환 증상 시 119, 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 먹이지 않기, 열사병 의심 시 물을 먹이지 말고 119(자주하는 질문), 2026-08-03 업데이트"
+            "응급조치 '수분 및 염분의 제공': '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다.' 원문 확인",
+            "'의식이 없는 경우에는 물이 기도로 흘러 들어가 질식사를 할 수 있기 때문에 절대 물을 먹이지 않습니다.' 확인",
+            "자주하는 질문: '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다.' 확인",
+            "기존 질환자 관리: '열사병 증상(의식저하, 땀이 안날 경우), 심뇌혈관 질환 증상이 있는 경우 : 119로 바로 연락하는 것이 가장 중요합니다.'",
+            "'폭염 속에서는 활동 전, 활동 중 및 활동 후에 물을 마시는 것이 중요합니다', 활동 전 약 2컵(1/2리터)·활동 중 20분마다 한 컵, 갈증을 기다리지 않기",
+            "'가장 힘든 육체 활동은 당일의 가장 시원한 시간대에 배치', 통풍이 잘 되는 곳에서 휴식, 챙이 큰 모자, 열탈진 주요 증상",
+            "업데이트 2026-08-03"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "이른·늦은 시간 일정, 헐렁하고 밝은 옷, 자외선 차단제, 천천히 시작, 목마를 때까지 기다리지 않기, 동료 살피기, 기절할 것 같거나 힘이 빠지면 중단, 경련은 초기 신호일 수 있음, 증상 시 즉시 진료, 2024-06-25 검토"
+            "이른·늦은 시간 일정, 'Drink more water than usual, and don't wait until you're thirsty'",
+            "헐렁하고 가볍고 밝은 색 옷, 자외선 차단제 덧바르기, 천천히 시작",
+            "동료 상태 살피기, 'If you feel faint or weak, STOP all activity and get to a cool place'",
+            "'Muscle cramping may be an early sign of heat-related illness', 'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "검토 2024-06-25"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "열탈진 증상·네 단계 처치(냉찜질 포함)·30분 기준·NHS 111 기준·999 열사병 신호 8개(원문 'confusion and lack of coordination' 포함)·대기 중 처치·직접 운전 금지·위험군·예방, 2026-05-28 검토"
+            "열탈진 증상 목록과 네 단계 처치(스포츠음료·경구 수분 보충 분말, 천으로 싼 냉찜질 팩) 원문 일치",
+            "'Stay with them until they're better', 30분 안에 식고 나아지기 시작",
+            "'Heat exhaustion does not usually need emergency medical help if you can cool down within 30 minutes.' → '대개 119나 응급실 같은 응급 의료가 필요하지 않지만' 일치",
+            "'Call 999 now if' 8개 항목 단어 단위 일치(갈색·검은 피부 주석 포함)",
+            "기다리는 동안 젖은 천·부채질·찬물, 의식 소실 시 회복 자세·구급대 알림·호흡·맥박 확인·CPR, 'Do not drive yourself to A&E'",
+            "NHS 111: 'symptoms of heat exhaustion that you're struggling to treat'",
+            "위험군(어린이·노인·당뇨병·심장 문제 같은 장기 질환), 예방(light-coloured, loose clothing / avoid drinking too much alcohol / avoid extreme exercise / drink more cold drinks)",
+            "검토 2026-05-28, 다음 검토 2029-05-28"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-24T20:57:39+09:00",
+        "reviewedAt": "2026-12-24T21:09:00+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json",
-        "contentHash": "76c23b77be7cb90c10cebc9c58cd5cb578bfff65f63de00772ced7a83cfff351"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json",
+        "contentHash": "04acf8c113f68df2496ad2ebf50cc0091a7d70f074c0314d1ca77e70fb333fd4"
       },
       "checks": [],
       "deployment": {
@@ -34785,7 +34814,7 @@
         "src/data/blog-posts-part22-overrides.js"
       ],
       "status": "approved",
-      "author": "Risky batch 52 hydration author (executor); Risky batch 52 fix author (executor)",
+      "author": "Risky batch 52 hydration author (executor); Risky batch 52 fix author (executor); Risky batch 52b fix author (executor)",
       "readerQuestion": "더운 날 20분 연습을 할 때 언제 물을 마시고 언제 쉬어야 하나요?",
       "differentiation": null,
       "before": {
@@ -34796,81 +34825,105 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "76a121bcb56c4eeb7668d4576cf54da7662459745b7d87c932af9d6980d584ca",
+        "contentHash": "6169530a45133fc25c102bb903251d7458ed83719c85113f1a454cb2386fbd87",
         "scores": {
-          "facts": 24,
+          "facts": 25,
           "sources": 14,
-          "usefulness": 19,
+          "usefulness": 20,
           "depth": 14,
           "language": 9,
           "intent": 10,
           "accessibility": 5
         },
-        "score": 95,
+        "score": 97,
         "vetoes": []
       },
       "sources": [
         {
           "official": true,
           "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "활동 전 약 1/2리터(2컵)·20분마다 한 컵, 갈증 기다리지 않기, 가장 힘든 활동은 가장 시원한 시간대, 통풍되는 곳 휴식, 챙이 큰 모자, 열탈진 주요 증상, 열사병 증상(의식저하·땀이 안 남)·심뇌혈관 질환 증상 시 119, 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 먹이지 않기, 열사병 의심 시 물을 먹이지 말고 119(자주하는 질문), 2026-08-03 업데이트"
+            "응급조치 '수분 및 염분의 제공': '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다.' 원문 확인",
+            "'의식이 없는 경우에는 물이 기도로 흘러 들어가 질식사를 할 수 있기 때문에 절대 물을 먹이지 않습니다.' 확인",
+            "자주하는 질문: '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다.' 확인",
+            "기존 질환자 관리: '열사병 증상(의식저하, 땀이 안날 경우), 심뇌혈관 질환 증상이 있는 경우 : 119로 바로 연락하는 것이 가장 중요합니다.'",
+            "'폭염 속에서는 활동 전, 활동 중 및 활동 후에 물을 마시는 것이 중요합니다', 활동 전 약 2컵(1/2리터)·활동 중 20분마다 한 컵, 갈증을 기다리지 않기",
+            "'가장 힘든 육체 활동은 당일의 가장 시원한 시간대에 배치', 통풍이 잘 되는 곳에서 휴식, 챙이 큰 모자, 열탈진 주요 증상",
+            "업데이트 2026-08-03"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "2026-07-28 보도자료: 갈증 없어도 규칙적으로 물, 신장질환자 의사 상담, 헐렁하고 밝은 옷, 양산·모자, 가장 더운 시간대 운동 자제, 갑자기 더워지면 강도 조절"
+            "2026-07-28 보도자료 제목 일치",
+            "'갈증을 느끼지 않아도 규칙적으로 물 자주 마시기', '신장질환자는 의사와 상담 후 섭취'",
+            "'가장 더운 시간대에는 야외작업, 운동 등을 자제하고', '갑자기 날씨가 더워질 경우 자신의 건강 상태를 살피며 활동 강도 조절하기'",
+            "'헐렁하고 밝은색의 가벼운 옷 입기', 외출 시 양산·모자로 햇볕 차단"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "이른·늦은 시간 일정, 헐렁하고 밝은 옷, 자외선 차단제, 천천히 시작, 목마를 때까지 기다리지 않기, 동료 살피기, 기절할 것 같거나 힘이 빠지면 중단, 경련은 초기 신호일 수 있음, 증상 시 즉시 진료, 2024-06-25 검토"
+            "이른·늦은 시간 일정, 'Drink more water than usual, and don't wait until you're thirsty'",
+            "헐렁하고 가볍고 밝은 색 옷, 자외선 차단제 덧바르기, 천천히 시작",
+            "동료 상태 살피기, 'If you feel faint or weak, STOP all activity and get to a cool place'",
+            "'Muscle cramping may be an early sign of heat-related illness', 'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "검토 2024-06-25"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "복식 테니스 중간 강도·단식 고강도, 말하기 테스트, 2025-12-04 검토"
+            "복식 테니스 중간 강도, 단식 고강도",
+            "말하기 기준(talk but not sing / cannot say more than a few words)",
+            "검토 2025-12-04"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "열경련 처치(물·간식·탄수화물-전해질 음료 15~20분마다, 소금 알약 피하기), 의료 도움 기준 3개(심장 문제, 저나트륨 식이, 1시간 내 미소실), 노동자 대상, 2026-03-03 검토"
+            "열경련: 물과 간식 또는 탄수화물·전해질 음료 15~20분마다, 소금 알약 피하기",
+            "의료 도움: 심장 문제, 저나트륨 식이, 1시간 안에 가라앉지 않는 경련(노동자 대상)",
+            "검토 2026-03-03"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "열탈진 증상·네 단계 처치(냉찜질 포함)·30분 기준·NHS 111 기준·999 열사병 신호 8개(원문 'confusion and lack of coordination' 포함)·대기 중 처치·직접 운전 금지·위험군·예방, 2026-05-28 검토"
+            "열탈진 증상 목록과 네 단계 처치(스포츠음료·경구 수분 보충 분말, 천으로 싼 냉찜질 팩) 원문 일치",
+            "'Stay with them until they're better', 30분 안에 식고 나아지기 시작",
+            "'Heat exhaustion does not usually need emergency medical help if you can cool down within 30 minutes.' → '대개 119나 응급실 같은 응급 의료가 필요하지 않지만' 일치",
+            "'Call 999 now if' 8개 항목 단어 단위 일치(갈색·검은 피부 주석 포함)",
+            "기다리는 동안 젖은 천·부채질·찬물, 의식 소실 시 회복 자세·구급대 알림·호흡·맥박 확인·CPR, 'Do not drive yourself to A&E'",
+            "NHS 111: 'symptoms of heat exhaustion that you're struggling to treat'",
+            "위험군(어린이·노인·당뇨병·심장 문제 같은 장기 질환), 예방(light-coloured, loose clothing / avoid drinking too much alcohol / avoid extreme exercise / drink more cold drinks)",
+            "검토 2026-05-28, 다음 검토 2029-05-28"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-24T20:57:39+09:00",
+        "reviewedAt": "2026-12-24T21:09:00+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json",
-        "contentHash": "76a121bcb56c4eeb7668d4576cf54da7662459745b7d87c932af9d6980d584ca"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json",
+        "contentHash": "6169530a45133fc25c102bb903251d7458ed83719c85113f1a454cb2386fbd87"
       },
       "checks": [],
       "deployment": {
@@ -34899,7 +34952,7 @@
         "src/data/blog-posts-part22-overrides.js"
       ],
       "status": "approved",
-      "author": "Risky batch 52 hydration author (executor); Risky batch 52 fix author (executor)",
+      "author": "Risky batch 52 hydration author (executor); Risky batch 52 fix author (executor); Risky batch 52b fix author (executor)",
       "readerQuestion": "여름 수분 보충은 초보와 중급이 어떻게 다르게 접근해야 하나요?",
       "differentiation": null,
       "before": {
@@ -34910,72 +34963,94 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "15d0d19c27d7398deba1a77af8f67a31d693e90801c3805c46c64bd97c30fbe3",
+        "contentHash": "8c0f717b277b337efc9c91e0c7c453e8d9e2395ecb81a04752203d82895d90e9",
         "scores": {
           "facts": 25,
           "sources": 14,
-          "usefulness": 19,
+          "usefulness": 20,
           "depth": 14,
           "language": 9,
           "intent": 10,
           "accessibility": 5
         },
-        "score": 96,
+        "score": 97,
         "vetoes": []
       },
       "sources": [
         {
           "official": true,
           "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "복식 테니스 중간 강도·단식 고강도, 말하기 테스트, 2025-12-04 검토"
+            "복식 테니스 중간 강도, 단식 고강도",
+            "말하기 기준(talk but not sing / cannot say more than a few words)",
+            "검토 2025-12-04"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "활동 전 약 1/2리터(2컵)·20분마다 한 컵, 갈증 기다리지 않기, 가장 힘든 활동은 가장 시원한 시간대, 통풍되는 곳 휴식, 챙이 큰 모자, 열탈진 주요 증상, 열사병 증상(의식저하·땀이 안 남)·심뇌혈관 질환 증상 시 119, 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 먹이지 않기, 열사병 의심 시 물을 먹이지 말고 119(자주하는 질문), 2026-08-03 업데이트"
+            "응급조치 '수분 및 염분의 제공': '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다.' 원문 확인",
+            "'의식이 없는 경우에는 물이 기도로 흘러 들어가 질식사를 할 수 있기 때문에 절대 물을 먹이지 않습니다.' 확인",
+            "자주하는 질문: '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다.' 확인",
+            "기존 질환자 관리: '열사병 증상(의식저하, 땀이 안날 경우), 심뇌혈관 질환 증상이 있는 경우 : 119로 바로 연락하는 것이 가장 중요합니다.'",
+            "'폭염 속에서는 활동 전, 활동 중 및 활동 후에 물을 마시는 것이 중요합니다', 활동 전 약 2컵(1/2리터)·활동 중 20분마다 한 컵, 갈증을 기다리지 않기",
+            "'가장 힘든 육체 활동은 당일의 가장 시원한 시간대에 배치', 통풍이 잘 되는 곳에서 휴식, 챙이 큰 모자, 열탈진 주요 증상",
+            "업데이트 2026-08-03"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "2026-07-28 보도자료: 갈증 없어도 규칙적으로 물, 신장질환자 의사 상담, 헐렁하고 밝은 옷, 양산·모자, 가장 더운 시간대 운동 자제, 갑자기 더워지면 강도 조절"
+            "2026-07-28 보도자료 제목 일치",
+            "'갈증을 느끼지 않아도 규칙적으로 물 자주 마시기', '신장질환자는 의사와 상담 후 섭취'",
+            "'가장 더운 시간대에는 야외작업, 운동 등을 자제하고', '갑자기 날씨가 더워질 경우 자신의 건강 상태를 살피며 활동 강도 조절하기'",
+            "'헐렁하고 밝은색의 가벼운 옷 입기', 외출 시 양산·모자로 햇볕 차단"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "이른·늦은 시간 일정, 헐렁하고 밝은 옷, 자외선 차단제, 천천히 시작, 목마를 때까지 기다리지 않기, 동료 살피기, 기절할 것 같거나 힘이 빠지면 중단, 경련은 초기 신호일 수 있음, 증상 시 즉시 진료, 2024-06-25 검토"
+            "이른·늦은 시간 일정, 'Drink more water than usual, and don't wait until you're thirsty'",
+            "헐렁하고 가볍고 밝은 색 옷, 자외선 차단제 덧바르기, 천천히 시작",
+            "동료 상태 살피기, 'If you feel faint or weak, STOP all activity and get to a cool place'",
+            "'Muscle cramping may be an early sign of heat-related illness', 'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "검토 2024-06-25"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "열탈진 증상·네 단계 처치(냉찜질 포함)·30분 기준·NHS 111 기준·999 열사병 신호 8개(원문 'confusion and lack of coordination' 포함)·대기 중 처치·직접 운전 금지·위험군·예방, 2026-05-28 검토"
+            "열탈진 증상 목록과 네 단계 처치(스포츠음료·경구 수분 보충 분말, 천으로 싼 냉찜질 팩) 원문 일치",
+            "'Stay with them until they're better', 30분 안에 식고 나아지기 시작",
+            "'Heat exhaustion does not usually need emergency medical help if you can cool down within 30 minutes.' → '대개 119나 응급실 같은 응급 의료가 필요하지 않지만' 일치",
+            "'Call 999 now if' 8개 항목 단어 단위 일치(갈색·검은 피부 주석 포함)",
+            "기다리는 동안 젖은 천·부채질·찬물, 의식 소실 시 회복 자세·구급대 알림·호흡·맥박 확인·CPR, 'Do not drive yourself to A&E'",
+            "NHS 111: 'symptoms of heat exhaustion that you're struggling to treat'",
+            "위험군(어린이·노인·당뇨병·심장 문제 같은 장기 질환), 예방(light-coloured, loose clothing / avoid drinking too much alcohol / avoid extreme exercise / drink more cold drinks)",
+            "검토 2026-05-28, 다음 검토 2029-05-28"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-24T20:57:39+09:00",
+        "reviewedAt": "2026-12-24T21:09:00+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json",
-        "contentHash": "15d0d19c27d7398deba1a77af8f67a31d693e90801c3805c46c64bd97c30fbe3"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json",
+        "contentHash": "8c0f717b277b337efc9c91e0c7c453e8d9e2395ecb81a04752203d82895d90e9"
       },
       "checks": [],
       "deployment": {
@@ -35004,7 +35079,7 @@
         "src/data/blog-posts-part22-overrides.js"
       ],
       "status": "approved",
-      "author": "Risky batch 52 hydration author (executor); Risky batch 52 fix author (executor)",
+      "author": "Risky batch 52 hydration author (executor); Risky batch 52 fix author (executor); Risky batch 52b fix author (executor)",
       "readerQuestion": "더운 날 경기 중과 경기 후에 수분과 몸 상태를 무엇을 어떻게 기록해야 하나요?",
       "differentiation": null,
       "before": {
@@ -35015,90 +35090,119 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "32a49f89e4986003a3fbafa5156f8851bd379e0bef46d427380c7b50b9dae547",
+        "contentHash": "35bed0a22e4e2a1e2e1900ab323dc998de3961197d8c727df7f8f3523eb80cfc",
         "scores": {
-          "facts": 24,
+          "facts": 25,
           "sources": 15,
-          "usefulness": 18,
+          "usefulness": 19,
           "depth": 14,
           "language": 9,
           "intent": 10,
           "accessibility": 5
         },
-        "score": 95,
+        "score": 97,
         "vetoes": []
       },
       "sources": [
         {
           "official": true,
           "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "Rule 29: 25초, 90초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없음, 120초, ITF 승인 연장, 장비(라켓 제외) 추가 시간, 컨디션 회복 시간 없음, 3분 메디컬 타임아웃, 사전 공지 시 화장실·복장 휴식, 사전 공지 시 최대 10분 휴식(5세트 3세트 뒤·3세트 2세트 뒤)"
+            "Rule 10: 각 세트의 첫 번째·세 번째와 이후 홀수 게임 끝에 코트 교대, 세트 게임 수가 짝수면 다음 세트 첫 게임 뒤 교대",
+            "Rule 29(a): 포인트 사이 25초, 체인지오버 90초, 세트 첫 게임 뒤와 타이브레이크 중에는 쉬지 않고 교대, 세트 휴식 120초, 주최 측 ITF 승인 신청으로 90초·120초 연장",
+            "29(b) 옷·신발·필요 장비(라켓 제외) 추가 시간, 29(c) 컨디션 회복 시간 없음·3분 메디컬 타임아웃 한 번·사전 공지 시 화장실·복장 교체 휴식, 29(d) 사전 공지 시 최대 10분 휴식(3세트 경기 2세트 뒤, 5세트 경기 3세트 뒤)",
+            "가상 기록 6-4, 4-6, 6-3: 휴식 있는 체인지오버 1세트 4(3·5·7·9게임 뒤)+2세트 4+3세트 3(3·5·7게임 뒤, 9게임은 경기 종료)=11번, 세트 첫 게임 뒤 무휴식 교대 3번 제외 → '11번' 정확"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.nhs.uk/conditions/dehydration",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "탈수 증상, 소변 옅은 색, 카페인·술 피하기, 물·희석 무가당 음료(예방 섹션), 긴급 GP/111 기준, 999 기준과 '탈수 신호가 있으면서' 조건, 직접 운전 금지, 2026-05-01 검토"
+            "증상: 진한 노란색의 냄새가 강한 소변, 평소보다 적은 소변 횟수, 소변이 옅은 색이 되도록 마시기",
+            "긴급 GP·NHS 111 목록 성인 해당 4항목 일치",
+            "999·A&E는 'has signs of dehydration and:' 조건부, 피부색 주석(손바닥·발바닥), 직접 운전 금지",
+            "'Water or diluted sugar-free squash are good choices', 'Avoid caffeinated drinks and alcohol'(처치 문맥)",
+            "검토 2026-05-01, 다음 검토 2029-05-01"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "열탈진 증상·네 단계 처치(냉찜질 포함)·30분 기준·NHS 111 기준·999 열사병 신호 8개(원문 'confusion and lack of coordination' 포함)·대기 중 처치·직접 운전 금지·위험군·예방, 2026-05-28 검토"
+            "열탈진 증상 목록과 네 단계 처치(스포츠음료·경구 수분 보충 분말, 천으로 싼 냉찜질 팩) 원문 일치",
+            "'Stay with them until they're better', 30분 안에 식고 나아지기 시작",
+            "'Heat exhaustion does not usually need emergency medical help if you can cool down within 30 minutes.' → '대개 119나 응급실 같은 응급 의료가 필요하지 않지만' 일치",
+            "'Call 999 now if' 8개 항목 단어 단위 일치(갈색·검은 피부 주석 포함)",
+            "기다리는 동안 젖은 천·부채질·찬물, 의식 소실 시 회복 자세·구급대 알림·호흡·맥박 확인·CPR, 'Do not drive yourself to A&E'",
+            "NHS 111: 'symptoms of heat exhaustion that you're struggling to treat'",
+            "위험군(어린이·노인·당뇨병·심장 문제 같은 장기 질환), 예방(light-coloured, loose clothing / avoid drinking too much alcohol / avoid extreme exercise / drink more cold drinks)",
+            "검토 2026-05-28, 다음 검토 2029-05-28"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "열경련 처치(물·간식·탄수화물-전해질 음료 15~20분마다, 소금 알약 피하기), 의료 도움 기준 3개(심장 문제, 저나트륨 식이, 1시간 내 미소실), 노동자 대상, 2026-03-03 검토"
+            "열경련: 물과 간식 또는 탄수화물·전해질 음료 15~20분마다, 소금 알약 피하기",
+            "의료 도움: 심장 문제, 저나트륨 식이, 1시간 안에 가라앉지 않는 경련(노동자 대상)",
+            "검토 2026-03-03"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "이른·늦은 시간 일정, 헐렁하고 밝은 옷, 자외선 차단제, 천천히 시작, 목마를 때까지 기다리지 않기, 동료 살피기, 기절할 것 같거나 힘이 빠지면 중단, 경련은 초기 신호일 수 있음, 증상 시 즉시 진료, 2024-06-25 검토"
+            "이른·늦은 시간 일정, 'Drink more water than usual, and don't wait until you're thirsty'",
+            "헐렁하고 가볍고 밝은 색 옷, 자외선 차단제 덧바르기, 천천히 시작",
+            "동료 상태 살피기, 'If you feel faint or weak, STOP all activity and get to a cool place'",
+            "'Muscle cramping may be an early sign of heat-related illness', 'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "검토 2024-06-25"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "2026-07-28 보도자료: 갈증 없어도 규칙적으로 물, 신장질환자 의사 상담, 헐렁하고 밝은 옷, 양산·모자, 가장 더운 시간대 운동 자제, 갑자기 더워지면 강도 조절"
+            "2026-07-28 보도자료 제목 일치",
+            "'갈증을 느끼지 않아도 규칙적으로 물 자주 마시기', '신장질환자는 의사와 상담 후 섭취'",
+            "'가장 더운 시간대에는 야외작업, 운동 등을 자제하고', '갑자기 날씨가 더워질 경우 자신의 건강 상태를 살피며 활동 강도 조절하기'",
+            "'헐렁하고 밝은색의 가벼운 옷 입기', 외출 시 양산·모자로 햇볕 차단"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "활동 전 약 1/2리터(2컵)·20분마다 한 컵, 갈증 기다리지 않기, 가장 힘든 활동은 가장 시원한 시간대, 통풍되는 곳 휴식, 챙이 큰 모자, 열탈진 주요 증상, 열사병 증상(의식저하·땀이 안 남)·심뇌혈관 질환 증상 시 119, 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 먹이지 않기, 열사병 의심 시 물을 먹이지 말고 119(자주하는 질문), 2026-08-03 업데이트"
+            "응급조치 '수분 및 염분의 제공': '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다.' 원문 확인",
+            "'의식이 없는 경우에는 물이 기도로 흘러 들어가 질식사를 할 수 있기 때문에 절대 물을 먹이지 않습니다.' 확인",
+            "자주하는 질문: '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다.' 확인",
+            "기존 질환자 관리: '열사병 증상(의식저하, 땀이 안날 경우), 심뇌혈관 질환 증상이 있는 경우 : 119로 바로 연락하는 것이 가장 중요합니다.'",
+            "'폭염 속에서는 활동 전, 활동 중 및 활동 후에 물을 마시는 것이 중요합니다', 활동 전 약 2컵(1/2리터)·활동 중 20분마다 한 컵, 갈증을 기다리지 않기",
+            "'가장 힘든 육체 활동은 당일의 가장 시원한 시간대에 배치', 통풍이 잘 되는 곳에서 휴식, 챙이 큰 모자, 열탈진 주요 증상",
+            "업데이트 2026-08-03"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-24T20:57:39+09:00",
+        "reviewedAt": "2026-12-24T21:09:00+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json",
-        "contentHash": "32a49f89e4986003a3fbafa5156f8851bd379e0bef46d427380c7b50b9dae547"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json",
+        "contentHash": "35bed0a22e4e2a1e2e1900ab323dc998de3961197d8c727df7f8f3523eb80cfc"
       },
       "checks": [],
       "deployment": {
@@ -35127,7 +35231,7 @@
         "src/data/blog-posts-part22-overrides.js"
       ],
       "status": "approved",
-      "author": "Risky batch 52 hydration author (executor); Risky batch 52 fix author (executor)",
+      "author": "Risky batch 52 hydration author (executor); Risky batch 52 fix author (executor); Risky batch 52b fix author (executor)",
       "readerQuestion": "여름 테니스에서 수분 보충과 더위 대응 때 흔히 하는 실수는 무엇이고 대신 무엇을 해야 하나요?",
       "differentiation": null,
       "before": {
@@ -35138,9 +35242,9 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e5b98ff84956e2c390b882894b720cc7b13eaa2aa10df0cb0a399fedf776287d",
+        "contentHash": "f1c56d91bacd36113ec587d8c194393ed47ad0ecb34dca25727dc812f95ee2c3",
         "scores": {
-          "facts": 24,
+          "facts": 25,
           "sources": 14,
           "usefulness": 20,
           "depth": 14,
@@ -35148,71 +35252,97 @@
           "intent": 10,
           "accessibility": 5
         },
-        "score": 96,
+        "score": 97,
         "vetoes": []
       },
       "sources": [
         {
           "official": true,
           "url": "https://www.kdca.go.kr/bbs/kdca/42/311992/artclView.do",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "2026-07-28 보도자료: 갈증 없어도 규칙적으로 물, 신장질환자 의사 상담, 헐렁하고 밝은 옷, 양산·모자, 가장 더운 시간대 운동 자제, 갑자기 더워지면 강도 조절"
+            "2026-07-28 보도자료 제목 일치",
+            "'갈증을 느끼지 않아도 규칙적으로 물 자주 마시기', '신장질환자는 의사와 상담 후 섭취'",
+            "'가장 더운 시간대에는 야외작업, 운동 등을 자제하고', '갑자기 날씨가 더워질 경우 자신의 건강 상태를 살피며 활동 강도 조절하기'",
+            "'헐렁하고 밝은색의 가벼운 옷 입기', 외출 시 양산·모자로 햇볕 차단"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "활동 전 약 1/2리터(2컵)·20분마다 한 컵, 갈증 기다리지 않기, 가장 힘든 활동은 가장 시원한 시간대, 통풍되는 곳 휴식, 챙이 큰 모자, 열탈진 주요 증상, 열사병 증상(의식저하·땀이 안 남)·심뇌혈관 질환 증상 시 119, 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 먹이지 않기, 열사병 의심 시 물을 먹이지 말고 119(자주하는 질문), 2026-08-03 업데이트"
+            "응급조치 '수분 및 염분의 제공': '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다.' 원문 확인",
+            "'의식이 없는 경우에는 물이 기도로 흘러 들어가 질식사를 할 수 있기 때문에 절대 물을 먹이지 않습니다.' 확인",
+            "자주하는 질문: '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다.' 확인",
+            "기존 질환자 관리: '열사병 증상(의식저하, 땀이 안날 경우), 심뇌혈관 질환 증상이 있는 경우 : 119로 바로 연락하는 것이 가장 중요합니다.'",
+            "'폭염 속에서는 활동 전, 활동 중 및 활동 후에 물을 마시는 것이 중요합니다', 활동 전 약 2컵(1/2리터)·활동 중 20분마다 한 컵, 갈증을 기다리지 않기",
+            "'가장 힘든 육체 활동은 당일의 가장 시원한 시간대에 배치', 통풍이 잘 되는 곳에서 휴식, 챙이 큰 모자, 열탈진 주요 증상",
+            "업데이트 2026-08-03"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "이른·늦은 시간 일정, 헐렁하고 밝은 옷, 자외선 차단제, 천천히 시작, 목마를 때까지 기다리지 않기, 동료 살피기, 기절할 것 같거나 힘이 빠지면 중단, 경련은 초기 신호일 수 있음, 증상 시 즉시 진료, 2024-06-25 검토"
+            "이른·늦은 시간 일정, 'Drink more water than usual, and don't wait until you're thirsty'",
+            "헐렁하고 가볍고 밝은 색 옷, 자외선 차단제 덧바르기, 천천히 시작",
+            "동료 상태 살피기, 'If you feel faint or weak, STOP all activity and get to a cool place'",
+            "'Muscle cramping may be an early sign of heat-related illness', 'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "검토 2024-06-25"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "열경련 처치(물·간식·탄수화물-전해질 음료 15~20분마다, 소금 알약 피하기), 의료 도움 기준 3개(심장 문제, 저나트륨 식이, 1시간 내 미소실), 노동자 대상, 2026-03-03 검토"
+            "열경련: 물과 간식 또는 탄수화물·전해질 음료 15~20분마다, 소금 알약 피하기",
+            "의료 도움: 심장 문제, 저나트륨 식이, 1시간 안에 가라앉지 않는 경련(노동자 대상)",
+            "검토 2026-03-03"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "열탈진 증상·네 단계 처치(냉찜질 포함)·30분 기준·NHS 111 기준·999 열사병 신호 8개(원문 'confusion and lack of coordination' 포함)·대기 중 처치·직접 운전 금지·위험군·예방, 2026-05-28 검토"
+            "열탈진 증상 목록과 네 단계 처치(스포츠음료·경구 수분 보충 분말, 천으로 싼 냉찜질 팩) 원문 일치",
+            "'Stay with them until they're better', 30분 안에 식고 나아지기 시작",
+            "'Heat exhaustion does not usually need emergency medical help if you can cool down within 30 minutes.' → '대개 119나 응급실 같은 응급 의료가 필요하지 않지만' 일치",
+            "'Call 999 now if' 8개 항목 단어 단위 일치(갈색·검은 피부 주석 포함)",
+            "기다리는 동안 젖은 천·부채질·찬물, 의식 소실 시 회복 자세·구급대 알림·호흡·맥박 확인·CPR, 'Do not drive yourself to A&E'",
+            "NHS 111: 'symptoms of heat exhaustion that you're struggling to treat'",
+            "위험군(어린이·노인·당뇨병·심장 문제 같은 장기 질환), 예방(light-coloured, loose clothing / avoid drinking too much alcohol / avoid extreme exercise / drink more cold drinks)",
+            "검토 2026-05-28, 다음 검토 2029-05-28"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.nhs.uk/conditions/dehydration",
-          "checkedAt": "2026-12-24T21:10:00+09:00",
+          "checkedAt": "2026-12-24T21:05:00+09:00",
           "claims": [
-            "탈수 증상, 소변 옅은 색, 카페인·술 피하기, 물·희석 무가당 음료(예방 섹션), 긴급 GP/111 기준, 999 기준과 '탈수 신호가 있으면서' 조건, 직접 운전 금지, 2026-05-01 검토"
+            "증상: 진한 노란색의 냄새가 강한 소변, 평소보다 적은 소변 횟수, 소변이 옅은 색이 되도록 마시기",
+            "긴급 GP·NHS 111 목록 성인 해당 4항목 일치",
+            "999·A&E는 'has signs of dehydration and:' 조건부, 피부색 주석(손바닥·발바닥), 직접 운전 금지",
+            "'Water or diluted sugar-free squash are good choices', 'Avoid caffeinated drinks and alcohol'(처치 문맥)",
+            "검토 2026-05-01, 다음 검토 2029-05-01"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-24T20:57:39+09:00",
+        "reviewedAt": "2026-12-24T21:09:00+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52-FIX-editorial-review.json",
-        "contentHash": "e5b98ff84956e2c390b882894b720cc7b13eaa2aa10df0cb0a399fedf776287d"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch52b-FIX-editorial-review.json",
+        "contentHash": "f1c56d91bacd36113ec587d8c194393ed47ad0ecb34dca25727dc812f95ee2c3"
       },
       "checks": [],
       "deployment": {
