@@ -1,0 +1,525 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T05:38:53+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/aw2-226-senior-onboarding-safety-beginner-checklist, /blog/aw2-231-women-shoulder-care-beginner-checklist, /blog/serve-speed-without-injury, /blog/shoulder-friendly-serve-prep-five-checks (author proposal-B, batch 61)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: NHS older adults activity guidelines, NHS heart attack, CDC older adults adding activity, NIA tips for getting and staying active, NHS shoulder pain, Mayo shoulder pain when-to-see-a-doctor, Mayo rotator cuff injury symptoms-causes, AAOS OrthoInfo frozen shoulder / shoulder impingement-rotator cuff tendinitis / tennis injury prevention, ITF impingement syndrome PDF, USTA Tennis 101 serve. 일부는 WebFetch 저장 사본(2026-12-16~24 수집)으로 제공됨. 열지 못한 자료 없음. 렌더링은 jiti로 allBlogPosts·blogContentMap·blog-publish를 불러 확인했고 본문 4건은 proposal-B 내용과 동일함.",
+  "items": [
+    {
+      "route": "/blog/aw2-226-senior-onboarding-safety-beginner-checklist",
+      "contentHash": "0f86494a0ed5586761b0bd49fd3b807a5c755c3be4852ce280db664bdbe616d6",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS의 GP 상담 조건 세 가지를 '또는'으로 정확히 옮기고 하나만 해당해도 상담 대상이라고 분명히 했습니다.",
+        "NHS 심장마비 'Call 999 if' 다섯 항목을 하나도 합치거나 빼지 않고 각각 목록으로 옮겼고, 손바닥 확인 주석과 '직접 운전해 가지 말 것'까지 넣었습니다.",
+        "CDC의 '쉬었다면 낮은 수준에서 다시 시작해 천천히 올리기', NIA의 신발·옷·워밍업 문장이 원문과 일치합니다.",
+        "편집부 권고와 공식 근거를 표의 근거 칸과 문단 끝 표시로 일관되게 구분했고, 레슨 횟수처럼 근거가 없는 숫자는 만들지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "체크리스트 표 '코트에서 / 공을 주고받는 중에도 말을 할 수 있나요?' 행",
+          "reason": "NHS는 '말은 되지만 노래는 못 하는 정도'를 중간 강도를 가늠하는 방법으로 설명할 뿐이고, 이미 활동적인 사람에게는 고강도 75분도 제시합니다. '이 정도를 넘지 않기'는 NHS 문장이 아니라 편집부의 제한인데, 근거 칸에 NHS만 적혀 있어 공식 기준처럼 읽힙니다.",
+          "fix": "해당 칸을 '말은 되지만 노래는 어려운 정도를 넘지 않기(편집부 권고: 입문 첫 몇 주 기준)'로 표시하거나, 근거 칸에 'NHS(중간 강도 정의) + 편집부 권고'로 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "highlight",
+          "reason": "highlight가 NHS 999 다섯 신호 중 세 가지만 적고 입술·피부 색 변화와 '함께 있던 사람이 쓰러져 반응하지 않을 때'를 빠뜨려, 요약만 보는 독자는 나머지 신호를 놓칠 수 있습니다.",
+          "fix": "'가슴 통증·호흡 곤란 등 NHS가 꼽은 다섯 신호 가운데 하나라도 생기면 즉시 멈추고 119'처럼 목록이 더 있음을 밝히거나 다섯 가지를 모두 짧게 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "2단계: 첫 몇 주의 목표를 작게 잡기",
+          "reason": "테니스 특유의 요소(복식으로 시작하기, 레슨 중 쉬는 시간 요청하기, 더운 날 대처 등)에 대한 설명이 거의 없어 일반 고령자 운동 안내를 테니스에 옮긴 수준에 머뭅니다. 근거 없는 주장을 지운 결과로 이해되지만 테니스 입문자에게 줄 수 있는 구체성이 다소 부족합니다.",
+          "fix": "공식 자료로 뒷받침되는 범위(NIA 저강도 시작, CDC 다시 시작 원칙)를 테니스 장면 예시 한두 개로 풀어 쓰되 '편집부 예시'로 표시하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-older-adults",
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "'Speak to a GP first if you have not exercised for some time, or if you have medical conditions or concerns.'",
+            "65+ 주 150분 중간 강도, 근력·균형·유연성 주 2일 이상",
+            "talk but not sing = 중간 강도",
+            "넘어졌거나 낙상 걱정 시 근력·균형·유연성 운동",
+            "앉거나 누운 시간 줄이기",
+            "검토 2024-08-15, 다음 2027-08-15"
+          ]
+        },
+        {
+          "id": "cdc-older-adults",
+          "url": "https://www.cdc.gov/physical-activity-basics/adding-older-adults",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "150분 중간 강도, 근력 2일, 한 발로 서기 같은 균형 활동",
+            "Ask your doctor if your health condition limits your ability to be active ... work with your doctor to come up with a physical activity plan",
+            "illness or travel 뒤 start again at a lower level and slowly work back up",
+            "검토 2025-12-04"
+          ]
+        },
+        {
+          "id": "nia-staying-active",
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/tips-getting-and-staying-active-you-age",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "gradually over a period of weeks to months; start with lower-intensity activities",
+            "warming up and cooling down recommended to help prevent injuries",
+            "shoes fit well, proper support, nonskid soles, enough room for toes",
+            "fabrics that pull sweat away and dry quickly",
+            "중단 증상 목록 없음",
+            "검토 2025-01-14"
+          ]
+        },
+        {
+          "id": "nhs-heart-attack",
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "Call 999 if: 다섯 개 항목(조이거나 짓누르는 가슴 통증 / 팔·목·턱으로 퍼지는 통증 / gasping, choking or not able to get words out / 입술·피부 창백·파랑·회색, 갈색·검은 피부는 손바닥 / 쓰러져 정상 반응 없음)",
+            "Do not drive yourself to A&E",
+            "검토 2026-03-31"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "메타데이터 tags(part24 override)와 본문 entry tags가 다르지만 페이지는 contentData.tags를 우선 렌더링하므로 표시 문제는 없습니다.",
+        "체크리스트 1행의 '한동안 규칙적으로 운동하지 않았나요?'는 NHS 'not exercised for some time'보다 대상을 약간 넓히는 쪽이라 상담을 늦추지 않으므로 감점하지 않았습니다.",
+        "게시일 2026-04-14 21:00 KST 이전에 승인된 시니어 관련 글이 없어 내부 링크가 없는 것은 규칙에 맞습니다.",
+        "'이 다섯 가지가 아니더라도…' 문단은 편집부 권고로 명시돼 있고 진료를 늦추는 방향이 아니므로 허용 범위입니다."
+      ]
+    },
+    {
+      "route": "/blog/aw2-231-women-shoulder-care-beginner-checklist",
+      "contentHash": "033e0011b34dd7b62ed7042316cbb3f23c71afca4b4e9fa252db1876931bb333",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "AAOS 오십견 문장 'between 40 and 60 ... women more often than men'과 당뇨병·갑상선 위험 요인을 본문에서 정확히 옮겼고, 근거 없는 성별 통념을 '근거를 찾지 못함'으로 명시했습니다.",
+        "NHS 긴급(GP/111) 아홉 항목과 비긴급 두 항목을 원문 구조대로 옮겼고, '변했거나 심하게 부었을 때'처럼 원문의 '또는' 결합도 지켰습니다.",
+        "Mayo의 심장 신호 세 가지를 별도 항목으로 두고 '하나라도'라고 밝혔으며, 진료 예약 다섯 항목에서 '압통과 열감' 결합도 원문대로 유지했습니다.",
+        "'아프면 그날은 멈추기'를 편집부 원칙으로 표시하고 Mayo·NHS 문장으로 뒷받침했으며 표·FAQ·요약·하이라이트에서 일관됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "성별 차이 문단(aw2-231) / '속도를 올리는 날의 준비와 마무리' 둘째 문단·FAQ 4(serve-speed)",
+          "reason": "Mayo Clinic은 '회전근개 파열은 50세보다 많은 사람(older than 50)에게 가장 흔하다'와 '일부 유형의 회전근개 손상(some types of injuries)은 야구·테니스·역도 같은 운동을 하는 사람에게 더 흔하다'를 따로 말합니다. 본문은 이를 '회전근개 파열이 50세 이상과 테니스 같은 운동을 하는 사람에게 더 흔하다'로 합쳐, 테니스와의 관계를 '파열' 전체로 넓히고 연령도 '50세 이상'으로 바꿨습니다.",
+          "fix": "'Mayo Clinic은 회전근개 파열이 50세가 넘은 사람에게 가장 흔하고, 테니스 같은 운동을 하는 사람에게는 일부 유형의 회전근개 손상이 더 흔하다고 설명합니다'처럼 두 주장을 나눠 쓰세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "excerpt(메타데이터, blog-posts-part24-overrides.js)",
+          "reason": "AAOS 원문은 '40~60세에 가장 흔하다'와 '여성에게 남성보다 더 자주 생긴다'를 따로 말합니다. excerpt의 '40~60세 여성에게 더 흔하다고 AAOS가 설명하는 오십견'은 두 문장을 '40~60세 여성'이라는 한 집단 비교로 합쳐 원문에 없는 형태로 바꿨습니다(본문 문장은 정확함).",
+          "fix": "excerpt를 '40~60세에 가장 흔하고 여성에게 더 자주 생긴다고 AAOS가 설명하는 오십견'으로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'이럴 땐 운동을 멈추고 진료를 받으세요' > '넘어지거나 부딪혀 어깨를 다쳤을 때' 소제목",
+          "reason": "Mayo Clinic 원문은 'Seek immediate medical attention' 아래 넘어짐·사고 시 이동 안내 문장과 'You need urgent medical attention if you have:' 목록을 두는데, 첫 항목에만 'after a fall'이 붙어 있어 나머지(극심한 통증, 갑작스러운 부기, 어깨를 쓸 수 없음)는 넘어짐과 무관하게도 읽힙니다. 본문은 목록 전체를 '넘어지거나 부딪혀 다쳤을 때' 제목 아래 두어, 넘어지지 않았는데 통증이 극심한 독자가 이 단계를 자기와 무관하다고 볼 수 있습니다. NHS 긴급 목록(갑작스럽거나 매우 심한 통증 등)이 같은 글에 있어 진료를 받을 시점 자체는 바뀌지 않으므로 거부 사유는 아닙니다.",
+          "fix": "소제목을 'Mayo Clinic: 긴급 진료가 필요한 경우'처럼 넘어짐 조건 없이 바꾸고, '넘어지거나 사고로 다쳤다면 다른 사람의 차를 타고 긴급 진료 기관이나 응급실로'를 첫 문장으로, 네 항목을 그 아래 목록으로 두세요(첫 항목에만 '넘어진 뒤' 유지)."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "성별에 따라 다른 점과 근거를 찾지 못한 점 / 체크리스트",
+          "reason": "여성 입문자를 위한 글이지만 공식 근거가 있는 성별 차이는 오십견 하나이고 나머지 항목은 성별과 무관해, 제목이 약속하는 '여성' 관점의 깊이는 제한적입니다(근거 없는 내용을 넣지 않은 정직한 선택이라는 점은 인정).",
+          "fix": "오십견 위험 요인이 있는 독자가 첫 레슨 때 코치에게 알릴 내용(예: 머리 위 동작에서 통증이 있으면 서브 연습 미루기)을 편집부 예시로 한 줄 더하는 정도로 보완하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-frozen-shoulder",
+          "url": "https://www.orthoinfo.org/diseases--conditions/frozen-shoulder/",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "'most commonly affects people between the ages of 40 and 60, and it occurs in women more often than men'",
+            "당뇨병·갑상선 질환 위험 증가",
+            "대표 신호: 심한 통증, 스스로도 도움을 받아도 움직이지 못함",
+            "테니스·진료 시점 언급 없음, 검토 날짜 없음"
+          ]
+        },
+        {
+          "id": "nhs-shoulder-pain",
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "Urgent GP/111 아홉 항목(문장 구조 그대로 대조)",
+            "See a GP: 악화되거나 2주 뒤에도 호전 없음 / 팔·어깨 움직이기 매우 어려움",
+            "do not completely stop using your shoulder / do not do things that seem to make it worse / do not make up your own strenuous exercises or use heavy gym equipment",
+            "A&E·999 항목 없음, 검토 2023-05-22·다음 예정 2026-05-22 경과"
+          ]
+        },
+        {
+          "id": "mayo-shoulder-when",
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "Call 911: hard time breathing / tightness in chest / sweating (별도 항목)",
+            "Seek immediate medical attention: 넘어짐·사고 시 get a ride to urgent care or ER; urgent attention if deformed joint after a fall / no ability to use shoulder or move arm away from body / intense pain / sudden swelling",
+            "Schedule an office visit: swelling / redness / tenderness and warmth around the joint / pain getting worse / harder time moving",
+            "Rest: Don't use your shoulder in ways that cause or worsen pain"
+          ]
+        },
+        {
+          "id": "mayo-rotator-cuff",
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "See your care team right away if immediate weakness in your arm after an injury",
+            "'Rotator cuff tears are most common in people older than 50.'",
+            "'Some types of rotator cuff injuries are more common' in baseball, tennis, weightlifting — 파열이 아니라 일부 손상 유형",
+            "성별 차이 언급 없음"
+          ]
+        },
+        {
+          "id": "aaos-tennis-injury-prevention",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "jumping jacks, stationary cycling, running or walking in place 3~5분",
+            "slowly and gently stretch, 30초 유지",
+            "serving/overhead: do not arch back unnecessarily; bend knees and raise heels"
+          ]
+        },
+        {
+          "id": "usta-tennis101-serve",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--serve.html",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "입문: racquet behind head, toss, contact → full throwing motion as soon as possible",
+            "중급: a little bit of knee bend, speed up the motion, continental grip is best for imparting spin",
+            "상급: more parts of the body engaged, explosive movement; slow in the windup, fast in the delivery",
+            "toss needs to be in the right place (구체 위치 없음)",
+            "2017-01-01 게시"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "Mayo 'get a ride'를 '다른 사람의 차를 타고'로 옮긴 것과 응급실·119 국내 적용 표시는 적절합니다.",
+        "AAOS 오십견 페이지는 진료 시점을 말하지 않으며, 본문의 '레슨 등록보다 진료가 먼저'는 바로 뒤 NHS 'very difficult to move your arm or shoulder → See a GP' 문장으로 뒷받침되므로 감점하지 않았습니다.",
+        "NHS 어깨 통증 페이지의 다음 검토 예정일(2026-05-22)이 지난 사실을 참고 자료에 밝힌 점은 투명합니다.",
+        "게시일 2026-04-15 이전 승인 어깨 글이 없어 내부 링크 없음은 규칙에 맞습니다."
+      ]
+    },
+    {
+      "route": "/blog/serve-speed-without-injury",
+      "contentHash": "4499656d6dc17a0bd281138551c257464a99efd6b7c6f5bf4b638f0a3878531e",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 문장(라켓을 머리 뒤에 둔 짧은 동작, a little bit of knee bend, continental grip is best for imparting spin, slow in the windup fast in the delivery)과 토스 위치를 정하지 않았다는 점까지 원문과 일치합니다.",
+        "ITF 복귀 순서를 '부상 뒤 복귀용이지만 원칙만 편집부가 적용'으로 정직하게 표시했고, AAOS 3~5분과 ITF 10분 차이를 편집부 해석으로 구분했습니다.",
+        "'특정 서브 동작이 부상을 막는다는 자료는 없다'고 밝혀 슬러그가 암시하는 예방 약속을 본문에서 바로잡았습니다.",
+        "내부 링크 두 개(aw2-106, aw2-110)가 실제로 존재하고 이 글(2026-05-06 12:00 KST)보다 먼저 게시됐습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "성별 차이 문단(aw2-231) / '속도를 올리는 날의 준비와 마무리' 둘째 문단·FAQ 4(serve-speed)",
+          "reason": "Mayo Clinic은 '회전근개 파열은 50세보다 많은 사람(older than 50)에게 가장 흔하다'와 '일부 유형의 회전근개 손상(some types of injuries)은 야구·테니스·역도 같은 운동을 하는 사람에게 더 흔하다'를 따로 말합니다. 본문은 이를 '회전근개 파열이 50세 이상과 테니스 같은 운동을 하는 사람에게 더 흔하다'로 합쳐, 테니스와의 관계를 '파열' 전체로 넓히고 연령도 '50세 이상'으로 바꿨습니다.",
+          "fix": "'Mayo Clinic은 회전근개 파열이 50세가 넘은 사람에게 가장 흔하고, 테니스 같은 운동을 하는 사람에게는 일부 유형의 회전근개 손상이 더 흔하다고 설명합니다'처럼 두 주장을 나눠 쓰세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'속도를 올리는 순서' 표 3행(몸 전체 연결)",
+          "reason": "USTA는 상급 단계에서 'more parts of the body engaged'라고만 하는데, 표의 '하체와 몸통이 함께 참여하는 동작'은 어떤 부위인지를 편집부가 특정한 것입니다. 근거 칸에 USTA만 적혀 있어 USTA가 하체와 몸통을 지목한 것처럼 읽힙니다.",
+          "fix": "표 칸을 '더 많은 신체 부위가 참여하는 동작으로 넓히기(예: 하체와 몸통, 편집부 예시)'로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'이럴 땐 서브를 멈추고 진료를 받으세요' > '서브하다 넘어지거나 부딪혀 다쳤다면' 문단",
+          "reason": "Mayo Clinic 원문은 'Seek immediate medical attention' 아래 넘어짐·사고 시 이동 안내 문장과 'You need urgent medical attention if you have:' 목록을 두는데, 첫 항목에만 'after a fall'이 붙어 있어 나머지(극심한 통증, 갑작스러운 부기, 어깨를 쓸 수 없음)는 넘어짐과 무관하게도 읽힙니다. 본문은 목록 전체를 '넘어지거나 부딪혀 다쳤을 때' 제목 아래 두어, 넘어지지 않았는데 통증이 극심한 독자가 이 단계를 자기와 무관하다고 볼 수 있습니다. NHS 긴급 목록(갑작스럽거나 매우 심한 통증 등)이 같은 글에 있어 진료를 받을 시점 자체는 바뀌지 않으므로 거부 사유는 아닙니다.",
+          "fix": "소제목을 'Mayo Clinic: 긴급 진료가 필요한 경우'처럼 넘어짐 조건 없이 바꾸고, '넘어지거나 사고로 다쳤다면 다른 사람의 차를 타고 긴급 진료 기관이나 응급실로'를 첫 문장으로, 네 항목을 그 아래 목록으로 두세요(첫 항목에만 '넘어진 뒤' 유지)."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "속도를 올리는 순서 표",
+          "reason": "각 단계에서 무엇을 어떻게 연습하는지(예: 템포 단계의 섀도 스윙, 서비스라인 서브)가 거의 없어 '서브 속도를 올리는 방법'을 기대한 독자에게는 실행 정보가 얇습니다.",
+          "fix": "USTA·ITF가 직접 언급한 연습 형태(공 없이 서브, 서비스라인에서 서브)를 단계별 '연습 예시'로 한 줄씩 덧붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-tennis101-serve",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--serve.html",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "입문: racquet behind head, toss, contact → full throwing motion as soon as possible",
+            "중급: a little bit of knee bend, speed up the motion, continental grip is best for imparting spin",
+            "상급: more parts of the body engaged, explosive movement; slow in the windup, fast in the delivery",
+            "toss needs to be in the right place (구체 위치 없음)",
+            "2017-01-01 게시"
+          ]
+        },
+        {
+          "id": "aaos-tennis-injury-prevention",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "jumping jacks, stationary cycling, running or walking in place 3~5분",
+            "slowly and gently stretch, 30초 유지",
+            "serving/overhead: do not arch back unnecessarily; bend knees and raise heels"
+          ]
+        },
+        {
+          "id": "itf-impingement-pdf",
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "most commonly caused by straining (many serves and high forehands)",
+            "pain worse with overhead activities such as serving",
+            "warm-up and cool down minimum of ten minutes each",
+            "훈련량 천천히, 훈련·경기 사이 충분한 회복",
+            "복귀: 공 없이 서브 → 서비스라인 → gradually increase distance and speed, technique and timing",
+            "강화 운동은 (sports) physician/physiotherapist 감독",
+            "2019년 11월"
+          ]
+        },
+        {
+          "id": "mayo-shoulder-when",
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "Call 911: hard time breathing / tightness in chest / sweating (별도 항목)",
+            "Seek immediate medical attention: 넘어짐·사고 시 get a ride to urgent care or ER; urgent attention if deformed joint after a fall / no ability to use shoulder or move arm away from body / intense pain / sudden swelling",
+            "Schedule an office visit: swelling / redness / tenderness and warmth around the joint / pain getting worse / harder time moving",
+            "Rest: Don't use your shoulder in ways that cause or worsen pain"
+          ]
+        },
+        {
+          "id": "mayo-rotator-cuff",
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "See your care team right away if immediate weakness in your arm after an injury",
+            "'Rotator cuff tears are most common in people older than 50.'",
+            "'Some types of rotator cuff injuries are more common' in baseball, tennis, weightlifting — 파열이 아니라 일부 손상 유형",
+            "성별 차이 언급 없음"
+          ]
+        },
+        {
+          "id": "nhs-shoulder-pain",
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "Urgent GP/111 아홉 항목(문장 구조 그대로 대조)",
+            "See a GP: 악화되거나 2주 뒤에도 호전 없음 / 팔·어깨 움직이기 매우 어려움",
+            "do not completely stop using your shoulder / do not do things that seem to make it worse / do not make up your own strenuous exercises or use heavy gym equipment",
+            "A&E·999 항목 없음, 검토 2023-05-22·다음 예정 2026-05-22 경과"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "메타데이터는 blog-posts.js scheduledPostSeeds의 id 항목에서 오며 jiti로 렌더링을 확인했습니다(scheduledAt 2026-05-06T12:00+09:00, updatedAt 2026-12-25T07:00+09:00).",
+        "이 글에는 Mayo 진료 예약 목록이 없고 NHS 비긴급 기준만 있는데, 빠뜨린 것이 아니라 선택한 범위이며 진료 시점을 늦추지 않습니다.",
+        "Mayo 심장 신호는 '숨쉬기가 힘들거나, 가슴이 조이거나, 땀이 나면' + '세 가지 가운데 하나만 있어도 해당'으로 원문의 별도 항목 구조를 지켰습니다."
+      ]
+    },
+    {
+      "route": "/blog/shoulder-friendly-serve-prep-five-checks",
+      "contentHash": "666075eb2a31b71471143008e6ac3c73a1df8c49c8588565c70ec78c2e88df67",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "AAOS 충돌증후군 문장(young athletes ... tennis particularly at risk, 밤에 가장 심한 통증)을 배경으로만 쓰고 자가진단 도구가 아니라고 명시했습니다.",
+        "Mayo 심장 신호, NHS 긴급 아홉 항목, NHS·Mayo 예약 기준을 원문 구조대로 옮기고 '하나만 해당해도'를 단계 머리에 밝혔습니다.",
+        "서브 양·워밍업 시간처럼 공식 숫자가 없는 부분에 숫자를 만들지 않고 그 이유를 본문에 적었습니다.",
+        "내부 링크 세 개(aw2-106, aw2-107, aw2-109)가 모두 존재하고 이 글(2026-05-15 01:00 KST)보다 먼저 게시됐습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "다섯 가지 확인 표 5행(끝난 뒤 정리)",
+          "reason": "'천천히 걷고 가볍게 늘이며 쿨다운'의 방법은 ITF 자료에 없고(ITF는 쿨다운 10분 이상만 말함) 편집부 표시도 없어, 근거 칸의 'ITF: 쿨다운 10분 이상'이 방법까지 뒷받침하는 것처럼 읽힙니다.",
+          "fix": "'천천히 걷고 가볍게 늘이며 쿨다운(방법은 편집부 예시, ITF는 10분 이상만 제시)'으로 표시하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'이럴 땐 운동을 멈추고 진료를 받으세요' > '넘어지거나 부딪혀 다쳤다면 응급실' 소제목",
+          "reason": "Mayo Clinic 원문은 'Seek immediate medical attention' 아래 넘어짐·사고 시 이동 안내 문장과 'You need urgent medical attention if you have:' 목록을 두는데, 첫 항목에만 'after a fall'이 붙어 있어 나머지(극심한 통증, 갑작스러운 부기, 어깨를 쓸 수 없음)는 넘어짐과 무관하게도 읽힙니다. 본문은 목록 전체를 '넘어지거나 부딪혀 다쳤을 때' 제목 아래 두어, 넘어지지 않았는데 통증이 극심한 독자가 이 단계를 자기와 무관하다고 볼 수 있습니다. NHS 긴급 목록(갑작스럽거나 매우 심한 통증 등)이 같은 글에 있어 진료를 받을 시점 자체는 바뀌지 않으므로 거부 사유는 아닙니다.",
+          "fix": "소제목을 'Mayo Clinic: 긴급 진료가 필요한 경우'처럼 넘어짐 조건 없이 바꾸고, '넘어지거나 사고로 다쳤다면 다른 사람의 차를 타고 긴급 진료 기관이나 응급실로'를 첫 문장으로, 네 항목을 그 아래 목록으로 두세요(첫 항목에만 '넘어진 뒤' 유지)."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "다섯 가지 확인 표 1행",
+          "reason": "'오늘 어깨가 아프지 않은가'가 통증 유무 하나로만 판단되어, 뻐근함·전날 피로처럼 애매한 상태를 어떻게 볼지는 FAQ 3에만 짧게 나옵니다.",
+          "fix": "표 1행 '확인 방법'에 '뻐근함도 통증으로 보고 판단(편집부 원칙)'처럼 FAQ 3의 기준을 옮겨 표만 봐도 판단할 수 있게 하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "다섯 가지 확인 표 머리줄과 1행",
+          "reason": "'오늘 어깨가 아프지 않은가'라는 부정 의문문에 '\"아니요\"라면' 열을 붙여, 독자가 '아니요(안 아프다)'로 거꾸로 읽고 서브를 빼야 할 날을 놓칠 여지가 있습니다.",
+          "fix": "1행 질문을 '오늘 어깨가 아픈가'로 바꾸고 열 머리를 '해당하면/아니면'처럼 행마다 혼동 없는 표현으로 정리하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-impingement-pdf",
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "most commonly caused by straining (many serves and high forehands)",
+            "pain worse with overhead activities such as serving",
+            "warm-up and cool down minimum of ten minutes each",
+            "훈련량 천천히, 훈련·경기 사이 충분한 회복",
+            "복귀: 공 없이 서브 → 서비스라인 → gradually increase distance and speed, technique and timing",
+            "강화 운동은 (sports) physician/physiotherapist 감독",
+            "2019년 11월"
+          ]
+        },
+        {
+          "id": "aaos-impingement",
+          "url": "https://www.orthoinfo.org/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "Young athletes who use arms overhead (swimming, baseball, tennis, volleyball) particularly at risk",
+            "팔을 들어 머리 위로 뻗을 때 통증·뻣뻣함, 밤에 가장 심함"
+          ]
+        },
+        {
+          "id": "aaos-tennis-injury-prevention",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "jumping jacks, stationary cycling, running or walking in place 3~5분",
+            "slowly and gently stretch, 30초 유지",
+            "serving/overhead: do not arch back unnecessarily; bend knees and raise heels"
+          ]
+        },
+        {
+          "id": "usta-tennis101-serve",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--serve.html",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "입문: racquet behind head, toss, contact → full throwing motion as soon as possible",
+            "중급: a little bit of knee bend, speed up the motion, continental grip is best for imparting spin",
+            "상급: more parts of the body engaged, explosive movement; slow in the windup, fast in the delivery",
+            "toss needs to be in the right place (구체 위치 없음)",
+            "2017-01-01 게시"
+          ]
+        },
+        {
+          "id": "nhs-shoulder-pain",
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "Urgent GP/111 아홉 항목(문장 구조 그대로 대조)",
+            "See a GP: 악화되거나 2주 뒤에도 호전 없음 / 팔·어깨 움직이기 매우 어려움",
+            "do not completely stop using your shoulder / do not do things that seem to make it worse / do not make up your own strenuous exercises or use heavy gym equipment",
+            "A&E·999 항목 없음, 검토 2023-05-22·다음 예정 2026-05-22 경과"
+          ]
+        },
+        {
+          "id": "mayo-shoulder-when",
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "Call 911: hard time breathing / tightness in chest / sweating (별도 항목)",
+            "Seek immediate medical attention: 넘어짐·사고 시 get a ride to urgent care or ER; urgent attention if deformed joint after a fall / no ability to use shoulder or move arm away from body / intense pain / sudden swelling",
+            "Schedule an office visit: swelling / redness / tenderness and warmth around the joint / pain getting worse / harder time moving",
+            "Rest: Don't use your shoulder in ways that cause or worsen pain"
+          ]
+        },
+        {
+          "id": "mayo-rotator-cuff",
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "official": true,
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "See your care team right away if immediate weakness in your arm after an injury",
+            "'Rotator cuff tears are most common in people older than 50.'",
+            "'Some types of rotator cuff injuries are more common' in baseball, tennis, weightlifting — 파열이 아니라 일부 손상 유형",
+            "성별 차이 언급 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "메타데이터는 blog-posts.js scheduledPostSeedsPart2의 id 항목이며, seed 자체의 date/scheduledAt(2026-05-15T17:10)은 무시되고 유효 게시 시각은 2026-05-15T01:00+09:00임을 jiti로 확인했습니다.",
+        "ITF '잦은 서브가 흔한 원인 가운데 하나'는 원문 'most commonly caused by straining (due to performing many serves and high forehands)'보다 약하게 쓴 것이라 사실 오류는 아닙니다.",
+        "Mayo 회전근개 페이지는 '다친 직후 팔에 힘이 빠지면 바로 진료' 한 문장만 인용해 정확합니다."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T05:38:53+09:00",
+  "postReviewEdits": []
+}

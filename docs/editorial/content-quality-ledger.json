@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:17:56.819Z",
+  "updatedAt": "2026-12-24T20:49:37.915Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -16585,13 +16585,13 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part18-quality-rewrites.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js",
         "src/data/blog-posts-part18-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 61 author A (executor); Risky batch 61 fix author (executor)",
+      "readerQuestion": "더운 날 테니스를 칠 때 어떤 신호면 물을 마시고, 어떤 신호면 멈추고 식히고, 어떤 신호면 119를 불러야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "1ef8409b8f85fcdf914ceaba095e5f12cfaa98008a16f7d942292426eb90ec68",
@@ -16601,18 +16601,65 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "768faf6e2bb6c3a96cf4143aeacfebb55b38961c1c4ed1cd038518472f29ba28",
-        "scores": {},
-        "score": null,
+        "contentHash": "386c0c27cd49d0ee56cca76b6d232c7ae1799284f97bf1a9b85e8dd2cf2a2605",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "checkedAt": "2026-12-25T05:49:01+09:00",
+          "claims": [
+            "탈수 신호 8개('adults and children')",
+            "서둘러 진료 6항목: 'peeing less than normal (or your baby has fewer wet nappies)', 'These can be signs of serious dehydration that need urgent treatment'",
+            "999: 'signs of dehydration and:' 5항목, 피부색 각주, 쇼크, 직접 운전 금지, 약 챙기기",
+            "검토 2026-05-01 / 다음 2029-05-01"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-25T05:49:01+09:00",
+          "claims": [
+            "열탈진 9개 신호와 피부색 주석",
+            "네 단계 처치, 냉찜질팩, 곁에 있기, 30분 안에 나아지기 시작",
+            "30분 안에 식으면 대개 응급 도움 불필요, 111: 처치하기 어렵거나 조언 필요",
+            "999 열사병 8항목(붉은 피부 주석)",
+            "기다리는 동안 젖은 천·부채질·찬물, 회복 자세, 호흡·맥박 확인, CPR",
+            "검토 2026-05-28 / 다음 2029-05-28"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-25T05:49:01+09:00",
+          "claims": [
+            "갈증을 기다리지 않기, 활동 전 약 2컵, 활동 중 20분마다 한 컵",
+            "FAQ: 의식 저하·땀 없음 등 열사병 의심 시 물을 먹이지 말고 즉시 119",
+            "의식이 뚜렷할 때에만 물, 의식 없으면 질식 위험으로 절대 물 금지, 119·이송 최우선",
+            "업데이트 2026-08-03"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T05:49:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-FIX-editorial-review.json",
+        "contentHash": "386c0c27cd49d0ee56cca76b6d232c7ae1799284f97bf1a9b85e8dd2cf2a2605"
       },
       "checks": [],
       "deployment": {
@@ -16626,7 +16673,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -17599,13 +17646,13 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part18-quality-rewrites.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js",
         "src/data/blog-posts-part18-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 61 author A (executor); Risky batch 61 fix author (executor)",
+      "readerQuestion": "예전에 접질린 발목이 코트에서 자꾸 꺾일 것 같을 때, 어떤 장면을 조심하고 언제 진료를 받아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f6cbe8c4bc50bc6d5148e439c71b55a7faf859d85df28ca37254dd42ece04222",
@@ -17615,18 +17662,62 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3847dea935908ebc2a36689b9b7f5106e86cb34042acd3616e67e791fc26093a",
-        "scores": {},
-        "score": null,
+        "contentHash": "c3db84a459b72471cf4716bc637a60dd38ef347a5787b399119d8321196da63b",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T05:49:01+09:00",
+          "claims": [
+            "999 4항목(색 변화는 'such as blue or grey' 예시)과 엑스레이 각주, 직접 운전 금지·약 챙기기",
+            "111 'You've had an injury and:' 6항목(체중은 'cannot put any weight on it or walk more than a few steps', 마지막 감염 각주)과 긴급 치료 센터",
+            "GP: 악화되거나 스스로 관리해도 나아지지 않음",
+            "검토 2024-04-23 / 다음 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/sprained-ankle/",
+          "checkedAt": "2026-12-25T05:49:01+09:00",
+          "claims": [
+            "인대가 완전히 아물지 않으면 계속 접질릴 수 있음, 불완전한 재활이 만성 불안정의 가장 흔한 원인",
+            "고유감각 이상은 흔한 합병증, 불안정 증상, 4~6주 넘는 통증, 반복 염좌의 장기 결과",
+            "악화 요인: 고르지 않은 바닥, 방향 전환·구르기·비틀기 운동; 예방: 몸 데우기, 신발, 균형('Poor balance often leads to repeat sprains')",
+            "이른 복귀 때 테이핑·보호대",
+            "진찰: 몇 주 붓기·통증, 체중 싣기 어려움('trouble putting weight'), 심한 증상은 골절과 비슷해 신속 평가",
+            "6~8주 넘으면 MRI"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-25T05:49:01+09:00",
+          "claims": [
+            "코트화는 모든 방향 안정성을 주도록 설계(1차 검토 때 열람, 이번 수정 범위 밖)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T05:49:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-FIX-editorial-review.json",
+        "contentHash": "c3db84a459b72471cf4716bc637a60dd38ef347a5787b399119d8321196da63b"
       },
       "checks": [],
       "deployment": {
@@ -17640,7 +17731,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -18107,13 +18198,13 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part18-quality-rewrites.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js",
         "src/data/blog-posts-part18-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 61 author A (executor)",
+      "readerQuestion": "어깨가 아팠던 뒤 서브를 다시 시작할 때 어떤 순서로 돌아오고, 언제 멈추고 진료를 받아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "268f120203372b646748a77d7ca30f53bda27bfc905a99f30f7e50db67500293",
@@ -18123,18 +18214,66 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "22f46a275f9718bdd0bacd9e4fa5c565571d139c6f431c8aef5b2a9df2793439",
-        "scores": {},
-        "score": null,
+        "contentHash": "bbd99101792108dadbf3c956d47d64c06744ef5cebce4189a32bbba2127fcbd8",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "checkedAt": "2026-12-25T05:40:36+09:00",
+          "claims": [
+            "60~120도 외전·안쪽 회전 시 통증, 서브·높은 톱스핀 포핸드·스매시가 악화",
+            "원인: 많은 서브·높은 포핸드 반복",
+            "관리: 테니스 줄이기, 서브·스매시 줄이기, 어깨 위 동작 최소화, 의료진이 관찰하는 운동 프로그램",
+            "Stage 1·2 운동 뒤 Stage 3 복귀 순서 전체, 연습 경기 2~4주 통증 없이 마친 뒤 경기",
+            "2019년 11월 문서"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "checkedAt": "2026-12-25T05:40:36+09:00",
+          "claims": [
+            "2주 자가 관리 뒤 통증 감소 시작, 6개월 이상 걸릴 수도",
+            "계속 움직이기, 완전히 쓰지 않으면 회복 방해, 악화 활동 피하기, 힘든 운동 스스로 만들지 않기",
+            "GP 기준: 악화되거나 2주 뒤 나아지지 않음, 움직이기 매우 어려움",
+            "당일 GP·111 9항목과 각주, 999 항목 없음",
+            "검토 2023-05-22 / 다음 2026-05-22(경과)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "checkedAt": "2026-12-25T05:40:36+09:00",
+          "claims": [
+            "심장마비 신호 911: 숨참·가슴 조임·땀(세 개 독립 항목)",
+            "넘어짐·사고로 다치면 차를 얻어 타고 긴급 진료·응급실, 긴급 4항목",
+            "진료 예약 5항목",
+            "얼음 15~20분 하루 몇 번, 통증 유발 동작 피하기, 진통제",
+            "2023-08-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-A1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T05:40:36+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-A1-editorial-review.json",
+        "contentHash": "bbd99101792108dadbf3c956d47d64c06744ef5cebce4189a32bbba2127fcbd8"
       },
       "checks": [],
       "deployment": {
@@ -18148,7 +18287,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -22021,13 +22160,13 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part19-quality-rewrites.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js",
         "src/data/blog-posts-part19-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 61 author A (executor); Risky batch 61 fix author (executor)",
+      "readerQuestion": "발목을 접질린 뒤 코트에서 다시 움직일 때 어떤 순서로, 무엇을 확인하며 올려야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c5e555cf728496b04c4b63474c86ae96cff21f04f1fd99c0284bc11ff732d119",
@@ -22037,18 +22176,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e5812137fa336484e66e82009bb6b783345a558b6b8b92fc6e32e6682011bf1d",
-        "scores": {},
-        "score": null,
+        "contentHash": "36fdd4377a1cd71030cc8dc006a620796e1ca9187eb194dc851ae0b470f95a58",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T05:49:01+09:00",
+          "claims": [
+            "PRICE 다섯 단계, 처음 며칠 열·술·마사지 피하기, 계속 움직이기",
+            "2주 뒤 대부분 나아짐, 달리기 같은 격한 운동 최대 8주 피하기",
+            "999 4항목(색 변화는 예시)과 엑스레이 각주, 111 6항목(체중은 'cannot put any weight…', 감염 각주), GP 기준",
+            "검토 2024-04-23 / 다음 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/sprained-ankle/",
+          "checkedAt": "2026-12-25T05:49:01+09:00",
+          "claims": [
+            "재활 3단계, 1단계 'Early weightbearing as tolerated', 2단계 고정 종료로 뻣뻣함 예방",
+            "3단계: 'activities that do not require turning or twisting' 먼저, 'cutting activities'는 나중",
+            "가벼운 염좌 약 2주, 심한 손상 최대 6~12주, 이른 복귀 때 테이핑·보호대",
+            "불완전한 재활이 만성 불안정의 가장 흔한 원인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/ankle-pain/basics/when-to-see-doctor/sym-20050796",
+          "checkedAt": "2026-12-25T05:49:01+09:00",
+          "claims": [
+            "바로 진료 5항목(감염 항목의 and/or 구조 포함)",
+            "진료 예약: 2~5일 집 관리 뒤 붓기, 몇 주 뒤 통증",
+            "잘 관리해도 몇 주 붓기·뻣뻣함·통증 가능",
+            "2025-02-21"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T05:49:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-FIX-editorial-review.json",
+        "contentHash": "36fdd4377a1cd71030cc8dc006a620796e1ca9187eb194dc851ae0b470f95a58"
       },
       "checks": [],
       "deployment": {
@@ -22062,7 +22246,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -40555,13 +40739,13 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part24-quality-rewrites.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 61 author B (executor)",
+      "readerQuestion": "시니어가 테니스 레슨에 처음 등록하기 전에 무엇을 확인하고, 언제 의사와 먼저 상의해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "e84844c26bcf22464467f5deba884056d98036eb0a574200c3480f845269a5ad",
@@ -40571,18 +40755,78 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c891a52ae565553b11f14c932efca2fa41f5df741b726a421bafd0fd09b8f64d",
-        "scores": {},
-        "score": null,
+        "contentHash": "0f86494a0ed5586761b0bd49fd3b807a5c755c3be4852ce280db664bdbe616d6",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "'Speak to a GP first if you have not exercised for some time, or if you have medical conditions or concerns.'",
+            "65+ 주 150분 중간 강도, 근력·균형·유연성 주 2일 이상",
+            "talk but not sing = 중간 강도",
+            "넘어졌거나 낙상 걱정 시 근력·균형·유연성 운동",
+            "앉거나 누운 시간 줄이기",
+            "검토 2024-08-15, 다음 2027-08-15"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/physical-activity-basics/adding-older-adults",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "150분 중간 강도, 근력 2일, 한 발로 서기 같은 균형 활동",
+            "Ask your doctor if your health condition limits your ability to be active ... work with your doctor to come up with a physical activity plan",
+            "illness or travel 뒤 start again at a lower level and slowly work back up",
+            "검토 2025-12-04"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/tips-getting-and-staying-active-you-age",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "gradually over a period of weeks to months; start with lower-intensity activities",
+            "warming up and cooling down recommended to help prevent injuries",
+            "shoes fit well, proper support, nonskid soles, enough room for toes",
+            "fabrics that pull sweat away and dry quickly",
+            "중단 증상 목록 없음",
+            "검토 2025-01-14"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "Call 999 if: 다섯 개 항목(조이거나 짓누르는 가슴 통증 / 팔·목·턱으로 퍼지는 통증 / gasping, choking or not able to get words out / 입술·피부 창백·파랑·회색, 갈색·검은 피부는 손바닥 / 쓰러져 정상 반응 없음)",
+            "Do not drive yourself to A&E",
+            "검토 2026-03-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T05:38:53+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json",
+        "contentHash": "0f86494a0ed5586761b0bd49fd3b807a5c755c3be4852ce280db664bdbe616d6"
       },
       "checks": [],
       "deployment": {
@@ -40596,7 +40840,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -41277,13 +41521,13 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part24-quality-rewrites.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part24-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 61 author B (executor)",
+      "readerQuestion": "테니스를 처음 시작하는 여성이 첫 레슨 전에 어깨에 대해 무엇을 확인하고, 언제 진료가 먼저인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "23dec5671155e9ca3af9673dacb50350f2e77c344ee2e2695f7d8c1495caca30",
@@ -41293,18 +41537,99 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6d6475acc4dedb19471336ce631e4fb59044ef2822198ad4065df8d66ec9e49c",
-        "scores": {},
-        "score": null,
+        "contentHash": "033e0011b34dd7b62ed7042316cbb3f23c71afca4b4e9fa252db1876931bb333",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/frozen-shoulder/",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "'most commonly affects people between the ages of 40 and 60, and it occurs in women more often than men'",
+            "당뇨병·갑상선 질환 위험 증가",
+            "대표 신호: 심한 통증, 스스로도 도움을 받아도 움직이지 못함",
+            "테니스·진료 시점 언급 없음, 검토 날짜 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "Urgent GP/111 아홉 항목(문장 구조 그대로 대조)",
+            "See a GP: 악화되거나 2주 뒤에도 호전 없음 / 팔·어깨 움직이기 매우 어려움",
+            "do not completely stop using your shoulder / do not do things that seem to make it worse / do not make up your own strenuous exercises or use heavy gym equipment",
+            "A&E·999 항목 없음, 검토 2023-05-22·다음 예정 2026-05-22 경과"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "Call 911: hard time breathing / tightness in chest / sweating (별도 항목)",
+            "Seek immediate medical attention: 넘어짐·사고 시 get a ride to urgent care or ER; urgent attention if deformed joint after a fall / no ability to use shoulder or move arm away from body / intense pain / sudden swelling",
+            "Schedule an office visit: swelling / redness / tenderness and warmth around the joint / pain getting worse / harder time moving",
+            "Rest: Don't use your shoulder in ways that cause or worsen pain"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "See your care team right away if immediate weakness in your arm after an injury",
+            "'Rotator cuff tears are most common in people older than 50.'",
+            "'Some types of rotator cuff injuries are more common' in baseball, tennis, weightlifting — 파열이 아니라 일부 손상 유형",
+            "성별 차이 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "jumping jacks, stationary cycling, running or walking in place 3~5분",
+            "slowly and gently stretch, 30초 유지",
+            "serving/overhead: do not arch back unnecessarily; bend knees and raise heels"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--serve.html",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "입문: racquet behind head, toss, contact → full throwing motion as soon as possible",
+            "중급: a little bit of knee bend, speed up the motion, continental grip is best for imparting spin",
+            "상급: more parts of the body engaged, explosive movement; slow in the windup, fast in the delivery",
+            "toss needs to be in the right place (구체 위치 없음)",
+            "2017-01-01 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T05:38:53+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json",
+        "contentHash": "033e0011b34dd7b62ed7042316cbb3f23c71afca4b4e9fa252db1876931bb333"
       },
       "checks": [],
       "deployment": {
@@ -41318,7 +41643,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -50399,12 +50724,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part8-bulk-04.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 61 author A (executor)",
+      "readerQuestion": "무릎이 신경 쓰일 때 테니스화는 무엇을 보고 고르고, 어떤 무릎 신호면 신발보다 진료가 먼저인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "8ba7f849c7f7ceb104618aeb0dfcd454a00907ad59dc64a1ff4fbcb2b9a97587",
@@ -50414,18 +50739,53 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "1048b2465a03e6d8f0d0d3ef9b046b41fce9687508cdaa1f28b473d75d7f96c4",
-        "scores": {},
-        "score": null,
+        "contentHash": "20d12a8777fa01816f822baa225e4a2ec625e34c1893633a2c383d99ac26c915",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-25T05:40:36+09:00",
+          "claims": [
+            "코트화: 단단한 바닥 무늬, 부드러운 가죽, 모든 방향 안정성",
+            "테니스 선수는 테니스 매장에서 구매",
+            "맞춤: 하루 끝·운동 뒤, 같은 양말, 최소 1/2인치 여유, 발가락 답답하지 않게, 힐 카운터, 카펫·타일 걸어 보기",
+            "EVA 120마일 뒤 손상(달리기 기준)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-A1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-25T05:40:36+09:00",
+          "claims": [
+            "자가 관리: 체중 덜 싣기(오래 서 있지 않기), 얼음 최대 20분·2~3시간마다, 파라세타몰·이부프로펜",
+            "며칠 안에 나아지기 시작",
+            "GP: 몇 주 안에 나아지지 않음, MSK 물리치료 직접 신청",
+            "111 5항목(딸깍 주석, 열+붉어짐 결합, 감염 각주)",
+            "스스로 진단하지 않기, 다친 뒤 불안정·힘 빠짐은 인대·힘줄·반월판·연골 손상 가능",
+            "검토 2023-12-21 / 다음 2026-12-21(경과)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-A1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T05:40:36+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-A1-editorial-review.json",
+        "contentHash": "20d12a8777fa01816f822baa225e4a2ec625e34c1893633a2c383d99ac26c915"
       },
       "checks": [],
       "deployment": {
@@ -50439,7 +50799,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -53174,12 +53534,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part5-scheduled.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 61 author B (executor)",
+      "readerQuestion": "어깨에 무리를 덜 주면서 서브 속도를 올리려면 무엇을 어떤 순서로 바꿔야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "2914412dda87c9cf8b5d3089124be7fbb6c9ca10a451ae17fdb713d19456477c",
@@ -53189,18 +53549,102 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ac48f27c08adba6be12aae9e133241761e338606a106e2bde68da68caede038b",
-        "scores": {},
-        "score": null,
+        "contentHash": "4499656d6dc17a0bd281138551c257464a99efd6b7c6f5bf4b638f0a3878531e",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--serve.html",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "입문: racquet behind head, toss, contact → full throwing motion as soon as possible",
+            "중급: a little bit of knee bend, speed up the motion, continental grip is best for imparting spin",
+            "상급: more parts of the body engaged, explosive movement; slow in the windup, fast in the delivery",
+            "toss needs to be in the right place (구체 위치 없음)",
+            "2017-01-01 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "jumping jacks, stationary cycling, running or walking in place 3~5분",
+            "slowly and gently stretch, 30초 유지",
+            "serving/overhead: do not arch back unnecessarily; bend knees and raise heels"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "most commonly caused by straining (many serves and high forehands)",
+            "pain worse with overhead activities such as serving",
+            "warm-up and cool down minimum of ten minutes each",
+            "훈련량 천천히, 훈련·경기 사이 충분한 회복",
+            "복귀: 공 없이 서브 → 서비스라인 → gradually increase distance and speed, technique and timing",
+            "강화 운동은 (sports) physician/physiotherapist 감독",
+            "2019년 11월"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "Call 911: hard time breathing / tightness in chest / sweating (별도 항목)",
+            "Seek immediate medical attention: 넘어짐·사고 시 get a ride to urgent care or ER; urgent attention if deformed joint after a fall / no ability to use shoulder or move arm away from body / intense pain / sudden swelling",
+            "Schedule an office visit: swelling / redness / tenderness and warmth around the joint / pain getting worse / harder time moving",
+            "Rest: Don't use your shoulder in ways that cause or worsen pain"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "See your care team right away if immediate weakness in your arm after an injury",
+            "'Rotator cuff tears are most common in people older than 50.'",
+            "'Some types of rotator cuff injuries are more common' in baseball, tennis, weightlifting — 파열이 아니라 일부 손상 유형",
+            "성별 차이 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "Urgent GP/111 아홉 항목(문장 구조 그대로 대조)",
+            "See a GP: 악화되거나 2주 뒤에도 호전 없음 / 팔·어깨 움직이기 매우 어려움",
+            "do not completely stop using your shoulder / do not do things that seem to make it worse / do not make up your own strenuous exercises or use heavy gym equipment",
+            "A&E·999 항목 없음, 검토 2023-05-22·다음 예정 2026-05-22 경과"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T05:38:53+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json",
+        "contentHash": "4499656d6dc17a0bd281138551c257464a99efd6b7c6f5bf4b638f0a3878531e"
       },
       "checks": [],
       "deployment": {
@@ -53214,7 +53658,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -53324,12 +53768,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part8-bulk-04.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 61 author B (executor)",
+      "readerQuestion": "서브를 치기 전에 어깨를 위해 무엇을 확인하고, 오늘 서브를 칠지 말지 어떻게 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "9899e8c0e1dd4c7b93b909b8158de13a69e129c9c9cc5dc5ec7957f5a1caf6f2",
@@ -53339,18 +53783,112 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "907944a336fe0cc17acca82953ee8048b1d8d40f7dd39f6edba77bcaa9511cb0",
-        "scores": {},
-        "score": null,
+        "contentHash": "666075eb2a31b71471143008e6ac3c73a1df8c49c8588565c70ec78c2e88df67",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://m.itftennis.com/media/2287/injury-impingement-syndrome.pdf",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "most commonly caused by straining (many serves and high forehands)",
+            "pain worse with overhead activities such as serving",
+            "warm-up and cool down minimum of ten minutes each",
+            "훈련량 천천히, 훈련·경기 사이 충분한 회복",
+            "복귀: 공 없이 서브 → 서비스라인 → gradually increase distance and speed, technique and timing",
+            "강화 운동은 (sports) physician/physiotherapist 감독",
+            "2019년 11월"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "Young athletes who use arms overhead (swimming, baseball, tennis, volleyball) particularly at risk",
+            "팔을 들어 머리 위로 뻗을 때 통증·뻣뻣함, 밤에 가장 심함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "jumping jacks, stationary cycling, running or walking in place 3~5분",
+            "slowly and gently stretch, 30초 유지",
+            "serving/overhead: do not arch back unnecessarily; bend knees and raise heels"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--serve.html",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "입문: racquet behind head, toss, contact → full throwing motion as soon as possible",
+            "중급: a little bit of knee bend, speed up the motion, continental grip is best for imparting spin",
+            "상급: more parts of the body engaged, explosive movement; slow in the windup, fast in the delivery",
+            "toss needs to be in the right place (구체 위치 없음)",
+            "2017-01-01 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "Urgent GP/111 아홉 항목(문장 구조 그대로 대조)",
+            "See a GP: 악화되거나 2주 뒤에도 호전 없음 / 팔·어깨 움직이기 매우 어려움",
+            "do not completely stop using your shoulder / do not do things that seem to make it worse / do not make up your own strenuous exercises or use heavy gym equipment",
+            "A&E·999 항목 없음, 검토 2023-05-22·다음 예정 2026-05-22 경과"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/symptoms/shoulder-pain/basics/when-to-see-doctor/sym-20050696",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "Call 911: hard time breathing / tightness in chest / sweating (별도 항목)",
+            "Seek immediate medical attention: 넘어짐·사고 시 get a ride to urgent care or ER; urgent attention if deformed joint after a fall / no ability to use shoulder or move arm away from body / intense pain / sudden swelling",
+            "Schedule an office visit: swelling / redness / tenderness and warmth around the joint / pain getting worse / harder time moving",
+            "Rest: Don't use your shoulder in ways that cause or worsen pain"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/diseases-conditions/rotator-cuff-injury/symptoms-causes/syc-20350225",
+          "checkedAt": "2026-12-25T05:35:00+09:00",
+          "claims": [
+            "See your care team right away if immediate weakness in your arm after an injury",
+            "'Rotator cuff tears are most common in people older than 50.'",
+            "'Some types of rotator cuff injuries are more common' in baseball, tennis, weightlifting — 파열이 아니라 일부 손상 유형",
+            "성별 차이 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T05:38:53+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch61-B1-editorial-review.json",
+        "contentHash": "666075eb2a31b71471143008e6ac3c73a1df8c49c8588565c70ec78c2e88df67"
       },
       "checks": [],
       "deployment": {
@@ -53364,7 +53902,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

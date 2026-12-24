@@ -249,12 +249,13 @@ export const articleWriterPart24PostOverrides = [
   },
   {
     "slug": "aw2-226-senior-onboarding-safety-beginner-checklist",
-    "title": "시니어 테니스 입문 전 안전 체크리스트",
-    "excerpt": "시니어가 테니스를 처음 시작하기 전, 몸 상태와 환경을 먼저 점검해야 할 항목을 정리했습니다.",
+    "title": "시니어 테니스 입문 전 안전 체크리스트: 등록 전 상담 여부부터 첫날 준비까지",
+    "excerpt": "테니스를 처음 배우거나 오래 쉬다 다시 시작하는 시니어가 등록 전에 의사와 상의할 경우, 첫날 신발과 옷, 코트에서 확인할 강도, 즉시 119에 연락할 신호를 NHS·CDC·NIA 자료로 정리한 체크리스트입니다.",
     "category": "시니어 테니스",
-    "tags": ["시니어 입문","안전 기준","운동 강도"],
+    "tags": ["시니어 입문","안전 기준","운동 강도","입문 체크리스트"],
     "date": "2026-04-14",
     "scheduledAt": "2026-04-14T21:00:00+09:00",
+    "updatedAt": "2026-12-25T07:00:00+09:00"
   },
   {
     "slug": "aw2-227-senior-onboarding-safety-twenty-min-routine",
@@ -297,12 +298,13 @@ export const articleWriterPart24PostOverrides = [
   },
   {
     "slug": "aw2-231-women-shoulder-care-beginner-checklist",
-    "title": "어깨 부담 줄이는 여성 입문 체크리스트",
-    "excerpt": "테니스를 처음 시작하는 여성이 어깨 부담을 줄이기 위해 라켓과 자세를 미리 점검할 항목입니다.",
+    "title": "여성 테니스 입문 전 어깨 체크리스트: 첫 레슨 전 확인할 것과 진료가 먼저인 신호",
+    "excerpt": "테니스를 처음 시작하는 여성이 첫 레슨 전에 확인할 어깨 상태, 40~60세 여성에게 더 흔하다고 AAOS가 설명하는 오십견 신호, 워밍업과 첫 서브 배우는 순서, 진료가 먼저인 신호를 NHS·AAOS·Mayo Clinic·USTA 자료로 정리했습니다.",
     "category": "입문 가이드",
-    "tags": ["여성 입문","어깨 케어","부담 줄이기"],
+    "tags": ["여성 입문","어깨 통증","오십견","입문 체크리스트"],
     "date": "2026-04-15",
     "scheduledAt": "2026-04-15T22:00:00+09:00",
+    "updatedAt": "2026-12-25T07:00:00+09:00"
   },
   {
     "slug": "aw2-232-women-shoulder-care-twenty-min-routine",
