@@ -1,0 +1,614 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T03:25:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/tennis-hydration-match-plan-monthly-review, /blog/tennis-hydration-match-plan-partner-drill, /blog/tennis-hydration-match-plan-practice-routine, /blog/tennis-hydration-match-plan-pressure-situation, /blog/tennis-hydration-match-plan-record-metrics (재검토: review-B.json FAIL 항목과 review-A.json 공통 veto 기준. 본문: src/data/blog-content/part26-quality-rewrites.ts의 해당 slug 항목, 메타: src/data/blog-posts.js id: 시드. repo 필드는 proposal-FIXB.json newValue와 문자 단위로 일치함을 확인)",
+  "sourceAccess": "WebFetch로 직접 다시 연 자료: NHS Heat exhaustion and heatstroke(2026-05-28 검토; 열탈진 9증상, 4단계 번호 목록+별도 문단 'Stay with them', 30분, NHS 111 'struggling to treat or you need advice about', 999 도입문 'including:'과 8항목, 기다리는 동안 회복 자세·호흡·맥박·CPR), NHS Dehydration(2026-05-01 검토; 긴급 GP/111 도입문 없음, 999/A&E 도입문 'You or somebody else has signs of dehydration and:'과 5항목), 질병관리청 국가건강정보포털 '기후변화에 의한 폭염'(2026-08-03 업데이트; 5~6일·2주·5~6년 상충, 7일, 2컵/20분, 시간대, 응급조치 '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만', FAQ 열사병 물 금지·즉시 119), CDC Heat and Athletes(2024-06-25 검토), Sports Dietitians Australia Fluids in sport(2009년 6월), ITF 2026 Rules of Tennis PDF(6조(b), 10조, 29조(a)·(d)). nhs.uk·cdc.gov·KDCA는 WebFetch 요약과 짧은 인용으로 확인(셸 curl은 사용하지 않음). 열지 못한 자료 없음. repo는 읽기만 했음.",
+  "items": [
+    {
+      "route": "/blog/tennis-hydration-match-plan-monthly-review",
+      "contentHash": "079f247a5b5f14f587bdb0ddbec5b5de04d8e017f3b7012166b36be2e7548c1c",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "질병관리청의 5~6일·2주·7일 적응 기준을 원문대로 옮기고, 같은 페이지의 '완전한 순응은 5~6년' 문장과의 상충을 본문·highlight·참고 자료 설명에 모두 밝혔습니다.",
+        "월간 점검표가 질문·확인 방법·다음 달 변경 예·근거 열로 나뉘어 있어 독자가 4주 기록을 실제로 점검할 수 있습니다.",
+        "'월간 점검일은 진료일이 아닙니다' 단락과 FAQ의 '위 NHS 기준' 수정으로 증상을 점검일까지 미루지 않도록 방향이 분명해졌습니다.",
+        "NHS 111·열사병 999·탈수 999/A&E 기준이 원문 구조('-거나', '탈수 증상이 있으면서')대로 정리됐습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요 이하",
+          "reason": "열탈진·NHS 111·열사병 999·질병관리청 물 규칙·기다리는 동안 할 일·탈수 기준 블록이 같은 시리즈 다섯 글에 거의 같은 문장으로 반복되어(수정으로 오히려 길어짐), 글 고유의 분석에 비해 공통 문단 비중이 큼.",
+          "fix": "공통 안전 블록은 정확성을 유지한 채 핵심만 남기고, 글 주제에 맞춘 적용 문단(예: 연습·파트너·세트 후반·기록·월간 점검 상황별 판단)을 더 늘리거나 공통 블록을 짧게 정리할 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kdca",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "'완전한 적응은 보통 연속 5~6일의 점진적 노출 후에 이루어질 수 있지만 때로는 2주 이상 걸릴 수 있습니다' / 같은 페이지 '완전한 순응은 5~6년이 걸립니다'",
+            "'폭염에서의 활동을 마치고 7일이 지난 후에는 적응되지 않은 것으로 간주'",
+            "폭염에서 규칙적으로 활동하는 사람은 온열질환 위험이 낮음",
+            "활동 전 약 2컵(1/2리터), 활동 중 매 20분마다 한 컵",
+            "갈증이 날 때까지 기다리지 않기, 카페인·알코올 음료는 탈수를 증가",
+            "가장 힘든 활동은 가장 시원한 시간대, 가장 더운 시간에는 활동 강도를 낮춤",
+            "응급조치 '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다', 술·카페인 음료(커피) 절대 금지",
+            "자주하는 질문 '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다'",
+            "최종 업데이트 2026-08-03"
+          ]
+        },
+        {
+          "id": "cdc",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "목마르기 전에 마시기",
+            "천천히 시작해 점차 속도 올리기",
+            "시원한 이른/늦은 시간에 운동",
+            "근육 경련은 초기 신호일 수 있음",
+            "'Monitor a teammate's condition, and have someone do the same for you'",
+            "'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "최종 검토 2024-06-25"
+          ]
+        },
+        {
+          "id": "nhs-heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "열탈진 증상 9가지(피부색 변화 주석 포함)",
+            "식히는 4단계와 별도 문단 'Stay with them until they're better'",
+            "'They should start to cool down and feel better within 30 minutes'",
+            "'Urgent advice: Get help from NHS 111 now if: you or someone else have symptoms of heat exhaustion that you're struggling to treat or you need advice about'",
+            "'Call 999 now if: You or someone else have signs of heatstroke, including:' 8항목('confusion and lack of coordination' 한 항목)",
+            "기다리는 동안: 젖은 천·부채질·찬물, 의식 잃으면 회복 자세와 구급대 알림, 'Check their breathing and pulse and carry out CPR if they show no sign of life'",
+            "검토일 2026-05-28, 다음 검토 2029-05-28"
+          ]
+        },
+        {
+          "id": "nhs-dehyd",
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "탈수 증상(진한 노란 소변, 평소보다 적은 소변 등)",
+            "'sweating due to hot weather or exercise' 때 더 마시기, 소변이 옅은 색이 되도록",
+            "Urgent GP/111: 도입문 없이 성인 4항목(평소와 다른 피로, 일어설 때 가시지 않는 어지럼, 진한 소변·적은 소변, 빠른 호흡·빠른 심박)",
+            "999/A&E: 도입문 'You or somebody else has signs of dehydration and:' + 5항목",
+            "검토일 2026-05-01, 다음 검토 2029-05-01"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "재검토 기준 수정 사항 확인: NHS 111 'struggling to treat or need advice' 단계가 '-거나'로 원문 구조대로 들어갔고, 30분 문장이 대기 기간이 아니라는 설명이 붙음(veto 해소).",
+        "NHS 기다리는 동안 문단에 회복 자세·구급대 알림·'호흡과 맥박 확인, 생명 징후가 없으면 CPR'이 모두 들어감.",
+        "열사병 999 8항목은 원문 그대로이며 'confusion and lack of coordination'은 한 항목('혼란스러워하고 몸을 제대로 가누지 못할 때')으로 유지됨.",
+        "질병관리청 '열사병 의심 시 물을 먹이지 말고 즉시 119' 문장이 열사병 목록 바로 뒤 첫 문장으로 배치되고, '의식이 뚜렷할 때에만 물'은 '열사병 신호가 없어 물을 줄 때도'/'(열사병이 의심되면 아래처럼 물을 먹이지 않습니다)' 범위로 옮겨져 review-A 공통 veto(열사병 물 규칙 누락)에 해당하지 않음.",
+        "inline <details> FAQ와 faq 필드는 질문·답이 문자 단위로 같음(스크립트로 확인).",
+        "CDC 'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'는 정확히 인용됨. NHS의 '식히고 30분' 흐름보다 넓은 기준이지만 출처를 밝혀 그대로 옮겨 진료 시점을 좁히지 않음.",
+        "NHS 탈수 999/A&E 목록은 '탈수 증상이 있으면서 다음 중 하나라도'로 도입문 조건을 살렸고(review-A 공통 veto 해소), 긴급 GP/111 4항목은 원문처럼 도입문 없이 '하나라도'로 나열됨. 영유아 항목은 성인 독자 대상이라 생략(감점 없음).",
+        "requiredFixes 4건(NHS 111, CPR, FAQ·faq '위 NHS 기준', 질병관리청 5~6일/5~6년 상충 명시) 모두 반영 확인. 점검표 1행의 '아래 NHS 기준'은 표가 기준 단락 앞에 있어 방향이 맞음.",
+        "점검표 2행 '7일 넘게 더위 속에서 쉬었나'는 '더위 속 활동을 7일 넘게 쉬었나'로 다듬으면 더 명확함(감점 없음).",
+        "내부 링크 aw2-137(2026-06-22 예약)·aw2-139는 repo에 존재."
+      ]
+    },
+    {
+      "route": "/blog/tennis-hydration-match-plan-partner-drill",
+      "contentHash": "e8d80172ff302571b8c546169fced47060dd69e3ed36c789ff843f85895c83c8",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "CDC의 '동료 상태를 살피고 누군가 내 상태도 살피게 하라'를 경기 전 5분 역할표로 옮겨, 복식 파트너가 실제로 맡을 일이 분명합니다.",
+        "열탈진 증상을 '곁에서 보이는 것/본인이 말해야 아는 것'으로 나눈 표에 편집부 정리임을 밝혀 출처와 편집 판단이 구분됩니다.",
+        "NHS 111 단계를 파트너 관점('괜찮다고 해도 처치가 잘 안 되면 30분을 채우지 말고 도움을 구하는 일이 곁에 있는 사람의 몫')으로 적용했습니다.",
+        "경기 전에 정한 코트 주소를 119 대기 단락과 연결해 준비와 응급 대응이 이어집니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "자주 묻는 질문: 쓰러진 파트너에게 물을 먹여도 되나요?",
+          "reason": "'쓰러진' 상황을 묻는 질문인데 답이 '의식이 뚜렷할 때에만 물'을 먼저 놓고 열사병 의심 시 물 금지·119를 뒤에 둡니다. 내용은 질병관리청 원문과 맞고 열사병 제외 조건도 같은 문장에 있지만, 본문이 열사병 규칙을 먼저 두도록 고친 순서와 어긋나고 쓰러진 사람에게 먼저 볼 것(열사병 999 신호·의식 여부)으로 안내하지 않습니다.",
+          "fix": "답의 첫 문장을 '쓰러졌다면 먼저 위 열사병 신호(의식 저하, 땀이 나지 않는 뜨거운 피부 등)를 확인하고, 열사병이 의심되면 물을 먹이지 말고 즉시 119'로 바꾸고, 그다음에 '열사병 신호가 없고 부르는 말에 응답이 명료하며 의식이 뚜렷할 때에만 물'을 두세요. inline FAQ와 faq 필드를 함께 고칠 것."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요 이하",
+          "reason": "열탈진·NHS 111·열사병 999·질병관리청 물 규칙·기다리는 동안 할 일·탈수 기준 블록이 같은 시리즈 다섯 글에 거의 같은 문장으로 반복되어(수정으로 오히려 길어짐), 글 고유의 분석에 비해 공통 문단 비중이 큼.",
+          "fix": "공통 안전 블록은 정확성을 유지한 채 핵심만 남기고, 글 주제에 맞춘 적용 문단(예: 연습·파트너·세트 후반·기록·월간 점검 상황별 판단)을 더 늘리거나 공통 블록을 짧게 정리할 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "목마르기 전에 마시기",
+            "천천히 시작해 점차 속도 올리기",
+            "시원한 이른/늦은 시간에 운동",
+            "근육 경련은 초기 신호일 수 있음",
+            "'Monitor a teammate's condition, and have someone do the same for you'",
+            "'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "최종 검토 2024-06-25"
+          ]
+        },
+        {
+          "id": "nhs-heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "열탈진 증상 9가지(피부색 변화 주석 포함)",
+            "식히는 4단계와 별도 문단 'Stay with them until they're better'",
+            "'They should start to cool down and feel better within 30 minutes'",
+            "'Urgent advice: Get help from NHS 111 now if: you or someone else have symptoms of heat exhaustion that you're struggling to treat or you need advice about'",
+            "'Call 999 now if: You or someone else have signs of heatstroke, including:' 8항목('confusion and lack of coordination' 한 항목)",
+            "기다리는 동안: 젖은 천·부채질·찬물, 의식 잃으면 회복 자세와 구급대 알림, 'Check their breathing and pulse and carry out CPR if they show no sign of life'",
+            "검토일 2026-05-28, 다음 검토 2029-05-28"
+          ]
+        },
+        {
+          "id": "kdca",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "'완전한 적응은 보통 연속 5~6일의 점진적 노출 후에 이루어질 수 있지만 때로는 2주 이상 걸릴 수 있습니다' / 같은 페이지 '완전한 순응은 5~6년이 걸립니다'",
+            "'폭염에서의 활동을 마치고 7일이 지난 후에는 적응되지 않은 것으로 간주'",
+            "폭염에서 규칙적으로 활동하는 사람은 온열질환 위험이 낮음",
+            "활동 전 약 2컵(1/2리터), 활동 중 매 20분마다 한 컵",
+            "갈증이 날 때까지 기다리지 않기, 카페인·알코올 음료는 탈수를 증가",
+            "가장 힘든 활동은 가장 시원한 시간대, 가장 더운 시간에는 활동 강도를 낮춤",
+            "응급조치 '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다', 술·카페인 음료(커피) 절대 금지",
+            "자주하는 질문 '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다'",
+            "최종 업데이트 2026-08-03"
+          ]
+        },
+        {
+          "id": "nhs-dehyd",
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "탈수 증상(진한 노란 소변, 평소보다 적은 소변 등)",
+            "'sweating due to hot weather or exercise' 때 더 마시기, 소변이 옅은 색이 되도록",
+            "Urgent GP/111: 도입문 없이 성인 4항목(평소와 다른 피로, 일어설 때 가시지 않는 어지럼, 진한 소변·적은 소변, 빠른 호흡·빠른 심박)",
+            "999/A&E: 도입문 'You or somebody else has signs of dehydration and:' + 5항목",
+            "검토일 2026-05-01, 다음 검토 2029-05-01"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "6조(b) Tie-break Set: 6-6에서 타이브레이크",
+            "10조: 1·3·이후 홀수 게임 뒤 교대, 세트 끝 교대(총 게임 수 짝수면 다음 세트 첫 게임 뒤), 타이브레이크는 6포인트마다",
+            "29조(a): 포인트 사이 25초, 교대 90초, 세트 첫 게임 뒤와 타이브레이크 중 무휴식 교대, 세트 휴식 120초, 주최 측 ITF 승인 신청으로 90초·120초 연장 가능"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "재검토 기준 수정 사항 확인: NHS 111 'struggling to treat or need advice' 단계가 '-거나'로 원문 구조대로 들어갔고, 30분 문장이 대기 기간이 아니라는 설명이 붙음(veto 해소).",
+        "NHS 기다리는 동안 문단에 회복 자세·구급대 알림·'호흡과 맥박 확인, 생명 징후가 없으면 CPR'이 모두 들어감.",
+        "열사병 999 8항목은 원문 그대로이며 'confusion and lack of coordination'은 한 항목('혼란스러워하고 몸을 제대로 가누지 못할 때')으로 유지됨.",
+        "질병관리청 '열사병 의심 시 물을 먹이지 말고 즉시 119' 문장이 열사병 목록 바로 뒤 첫 문장으로 배치되고, '의식이 뚜렷할 때에만 물'은 '열사병 신호가 없어 물을 줄 때도'/'(열사병이 의심되면 아래처럼 물을 먹이지 않습니다)' 범위로 옮겨져 review-A 공통 veto(열사병 물 규칙 누락)에 해당하지 않음.",
+        "inline <details> FAQ와 faq 필드는 질문·답이 문자 단위로 같음(스크립트로 확인).",
+        "CDC 'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'는 정확히 인용됨. NHS의 '식히고 30분' 흐름보다 넓은 기준이지만 출처를 밝혀 그대로 옮겨 진료 시점을 좁히지 않음.",
+        "NHS 탈수 999/A&E 목록은 '탈수 증상이 있으면서 다음 중 하나라도'로 도입문 조건을 살렸고(review-A 공통 veto 해소), 긴급 GP/111 4항목은 원문처럼 도입문 없이 '하나라도'로 나열됨. 영유아 항목은 성인 독자 대상이라 생략(감점 없음).",
+        "NHS 식히는 방법은 원문이 4단계 번호 목록 뒤 별도 문단으로 'Stay with them until they're better'를 두는데, 본문은 이를 5번째 번호로 넣음. 내용 차이와 진료 시점 변화가 없어 감점하지 않음.",
+        "requiredFixes 3건(NHS 111, CPR, 탈수 999/A&E 목록) 모두 반영 확인. 요약의 '의식이 흐린 사람에게는 물을 먹이지 않습니다'가 '열사병 신호가 하나라도 있으면 물을 먹이지 말고 바로 119'로 바뀜.",
+        "ITF 29조 표기(세트 첫 게임 뒤·타이브레이크 중 무휴식, 90초)는 원문과 일치.",
+        "내부 링크 tennis-hydration-before-cramp(2026-05-21)는 repo에 존재."
+      ]
+    },
+    {
+      "route": "/blog/tennis-hydration-match-plan-practice-routine",
+      "contentHash": "ab801f11d9a7801ecd5baef18564aef10c10c2aa3026e507a1d8cbd701e5fe27",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 10조·29조의 휴식 구조(첫 게임 뒤 무휴식, 홀수 게임 뒤 최대 90초, 세트 휴식 120초)를 연습 경기 순서로 옮겨 경기 날 리듬을 미리 익히게 합니다.",
+        "정해진 휴식이 없는 동호회 방식에서도 마시는 지점을 게임 수에 묶는 예시를 더해 적용 범위가 넓어졌습니다.",
+        "SDA의 체중 측정·과음 위험·음료 선택 내용을 2009년 자료임을 밝히고 정확히 옮겼습니다.",
+        "연습 후 탈수 기준이 당일 진료(긴급 GP/111)와 119(탈수 증상이 있으면서 쇼크 신호) 두 단계로 원문 구조대로 나뉘었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요 이하",
+          "reason": "열탈진·NHS 111·열사병 999·질병관리청 물 규칙·기다리는 동안 할 일·탈수 기준 블록이 같은 시리즈 다섯 글에 거의 같은 문장으로 반복되어(수정으로 오히려 길어짐), 글 고유의 분석에 비해 공통 문단 비중이 큼.",
+          "fix": "공통 안전 블록은 정확성을 유지한 채 핵심만 남기고, 글 주제에 맞춘 적용 문단(예: 연습·파트너·세트 후반·기록·월간 점검 상황별 판단)을 더 늘리거나 공통 블록을 짧게 정리할 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "sda",
+          "url": "https://sportsdietitians.com.au/factsheets/fluids-in-sport",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "훈련에서 경기 수분 계획 연습",
+            "최소한의 옷차림으로 운동 시작에 가능한 한 가깝게 체중 측정, 직후 측정으로 최종 부족분 추정",
+            "체중 변화는 전체 수분 손실 반영, 주로 수분 손실(지방 아님)",
+            "2% 손실로 경기력 저하, 2% 초과는 메스꺼움·구토·설사 위험 증가",
+            "갈증은 운동 중 수분 상태의 효과적 지표가 아님, 손실이 보충되기 훨씬 전에 갈증 해소",
+            "불편할 만큼 마시면 경기력 방해, 땀 손실보다 훨씬 많이 마시면 불필요·위험(저나트륨혈증: 두통·지남력 저하 등), 비교적 드물고 탈수가 더 흔함",
+            "물은 저강도·단시간, 스포츠음료는 고강도 stop-go·지구력",
+            "라켓 종목은 정해진 휴식",
+            "1kg 손실 시 1250~1500mL, 2~6시간에 125~150%",
+            "개인 계획은 스포츠 영양사와",
+            "2009년 6월 자료"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "6조(b) Tie-break Set: 6-6에서 타이브레이크",
+            "10조: 1·3·이후 홀수 게임 뒤 교대, 세트 끝 교대(총 게임 수 짝수면 다음 세트 첫 게임 뒤), 타이브레이크는 6포인트마다",
+            "29조(a): 포인트 사이 25초, 교대 90초, 세트 첫 게임 뒤와 타이브레이크 중 무휴식 교대, 세트 휴식 120초, 주최 측 ITF 승인 신청으로 90초·120초 연장 가능"
+          ]
+        },
+        {
+          "id": "kdca",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "'완전한 적응은 보통 연속 5~6일의 점진적 노출 후에 이루어질 수 있지만 때로는 2주 이상 걸릴 수 있습니다' / 같은 페이지 '완전한 순응은 5~6년이 걸립니다'",
+            "'폭염에서의 활동을 마치고 7일이 지난 후에는 적응되지 않은 것으로 간주'",
+            "폭염에서 규칙적으로 활동하는 사람은 온열질환 위험이 낮음",
+            "활동 전 약 2컵(1/2리터), 활동 중 매 20분마다 한 컵",
+            "갈증이 날 때까지 기다리지 않기, 카페인·알코올 음료는 탈수를 증가",
+            "가장 힘든 활동은 가장 시원한 시간대, 가장 더운 시간에는 활동 강도를 낮춤",
+            "응급조치 '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다', 술·카페인 음료(커피) 절대 금지",
+            "자주하는 질문 '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다'",
+            "최종 업데이트 2026-08-03"
+          ]
+        },
+        {
+          "id": "cdc",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "목마르기 전에 마시기",
+            "천천히 시작해 점차 속도 올리기",
+            "시원한 이른/늦은 시간에 운동",
+            "근육 경련은 초기 신호일 수 있음",
+            "'Monitor a teammate's condition, and have someone do the same for you'",
+            "'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "최종 검토 2024-06-25"
+          ]
+        },
+        {
+          "id": "nhs-dehyd",
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "탈수 증상(진한 노란 소변, 평소보다 적은 소변 등)",
+            "'sweating due to hot weather or exercise' 때 더 마시기, 소변이 옅은 색이 되도록",
+            "Urgent GP/111: 도입문 없이 성인 4항목(평소와 다른 피로, 일어설 때 가시지 않는 어지럼, 진한 소변·적은 소변, 빠른 호흡·빠른 심박)",
+            "999/A&E: 도입문 'You or somebody else has signs of dehydration and:' + 5항목",
+            "검토일 2026-05-01, 다음 검토 2029-05-01"
+          ]
+        },
+        {
+          "id": "nhs-heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "열탈진 증상 9가지(피부색 변화 주석 포함)",
+            "식히는 4단계와 별도 문단 'Stay with them until they're better'",
+            "'They should start to cool down and feel better within 30 minutes'",
+            "'Urgent advice: Get help from NHS 111 now if: you or someone else have symptoms of heat exhaustion that you're struggling to treat or you need advice about'",
+            "'Call 999 now if: You or someone else have signs of heatstroke, including:' 8항목('confusion and lack of coordination' 한 항목)",
+            "기다리는 동안: 젖은 천·부채질·찬물, 의식 잃으면 회복 자세와 구급대 알림, 'Check their breathing and pulse and carry out CPR if they show no sign of life'",
+            "검토일 2026-05-28, 다음 검토 2029-05-28"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "재검토 기준 수정 사항 확인: NHS 111 'struggling to treat or need advice' 단계가 '-거나'로 원문 구조대로 들어갔고, 30분 문장이 대기 기간이 아니라는 설명이 붙음(veto 해소).",
+        "NHS 기다리는 동안 문단에 회복 자세·구급대 알림·'호흡과 맥박 확인, 생명 징후가 없으면 CPR'이 모두 들어감.",
+        "열사병 999 8항목은 원문 그대로이며 'confusion and lack of coordination'은 한 항목('혼란스러워하고 몸을 제대로 가누지 못할 때')으로 유지됨.",
+        "질병관리청 '열사병 의심 시 물을 먹이지 말고 즉시 119' 문장이 열사병 목록 바로 뒤 첫 문장으로 배치되고, '의식이 뚜렷할 때에만 물'은 '열사병 신호가 없어 물을 줄 때도'/'(열사병이 의심되면 아래처럼 물을 먹이지 않습니다)' 범위로 옮겨져 review-A 공통 veto(열사병 물 규칙 누락)에 해당하지 않음.",
+        "inline <details> FAQ와 faq 필드는 질문·답이 문자 단위로 같음(스크립트로 확인).",
+        "CDC 'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'는 정확히 인용됨. NHS의 '식히고 30분' 흐름보다 넓은 기준이지만 출처를 밝혀 그대로 옮겨 진료 시점을 좁히지 않음.",
+        "NHS 탈수 999/A&E 목록은 '탈수 증상이 있으면서 다음 중 하나라도'로 도입문 조건을 살렸고(review-A 공통 veto 해소), 긴급 GP/111 4항목은 원문처럼 도입문 없이 '하나라도'로 나열됨. 영유아 항목은 성인 독자 대상이라 생략(감점 없음).",
+        "NHS 식히는 방법은 원문이 4단계 번호 목록 뒤 별도 문단으로 'Stay with them until they're better'를 두는데, 본문은 이를 5번째 번호로 넣음. 내용 차이와 진료 시점 변화가 없어 감점하지 않음.",
+        "requiredFixes 4건(NHS 111, CPR, 탈수 999/A&E 목록, '당일 진료 기준 중 하나라도 해당하면' 문장) 모두 반영 확인.",
+        "SDA 'as close to the start of exercise as possible'를 '가능한 한 운동 직전에'로 옮긴 것은 허용 범위.",
+        "동호회 예시 문단 다음 문단이 '그래서'로 시작해 연결이 조금 어색함(감점 없음).",
+        "내부 링크 aw2-139, tennis-hydration-before-cramp는 repo에 존재."
+      ]
+    },
+    {
+      "route": "/blog/tennis-hydration-match-plan-pressure-situation",
+      "contentHash": "2e2742efaf1e021280f2f5096a72cecdf549fa33193dc24d713c9d0cc58a3585",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "9·10·11·12번째 게임, 타이브레이크, 세트 휴식, 다음 세트 첫 게임 뒤까지 스코어별 휴식을 ITF 10조·29조와 정확히 맞춰 표로 정리했습니다(세트 끝 짝수/홀수 교대 규칙과도 모순 없음).",
+        "4-4 타이브레이크 동호회 방식에서는 7번째 게임 뒤가 마지막 체인지오버이고, 노애드는 체인지오버 위치를 바꾸지 않는다는 적용 예가 맞게 계산돼 있습니다.",
+        "긴장·호흡법 효과처럼 확인한 자료가 다루지 않는 주장을 하지 않겠다고 밝혀 범위가 정직합니다.",
+        "세트 후반 '이 세트만 끝내고' 상황에 NHS 111 단계를 맞춰 적용했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요 이하",
+          "reason": "열탈진·NHS 111·열사병 999·질병관리청 물 규칙·기다리는 동안 할 일·탈수 기준 블록이 같은 시리즈 다섯 글에 거의 같은 문장으로 반복되어(수정으로 오히려 길어짐), 글 고유의 분석에 비해 공통 문단 비중이 큼.",
+          "fix": "공통 안전 블록은 정확성을 유지한 채 핵심만 남기고, 글 주제에 맞춘 적용 문단(예: 연습·파트너·세트 후반·기록·월간 점검 상황별 판단)을 더 늘리거나 공통 블록을 짧게 정리할 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "6조(b) Tie-break Set: 6-6에서 타이브레이크",
+            "10조: 1·3·이후 홀수 게임 뒤 교대, 세트 끝 교대(총 게임 수 짝수면 다음 세트 첫 게임 뒤), 타이브레이크는 6포인트마다",
+            "29조(a): 포인트 사이 25초, 교대 90초, 세트 첫 게임 뒤와 타이브레이크 중 무휴식 교대, 세트 휴식 120초, 주최 측 ITF 승인 신청으로 90초·120초 연장 가능"
+          ]
+        },
+        {
+          "id": "sda",
+          "url": "https://sportsdietitians.com.au/factsheets/fluids-in-sport",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "훈련에서 경기 수분 계획 연습",
+            "최소한의 옷차림으로 운동 시작에 가능한 한 가깝게 체중 측정, 직후 측정으로 최종 부족분 추정",
+            "체중 변화는 전체 수분 손실 반영, 주로 수분 손실(지방 아님)",
+            "2% 손실로 경기력 저하, 2% 초과는 메스꺼움·구토·설사 위험 증가",
+            "갈증은 운동 중 수분 상태의 효과적 지표가 아님, 손실이 보충되기 훨씬 전에 갈증 해소",
+            "불편할 만큼 마시면 경기력 방해, 땀 손실보다 훨씬 많이 마시면 불필요·위험(저나트륨혈증: 두통·지남력 저하 등), 비교적 드물고 탈수가 더 흔함",
+            "물은 저강도·단시간, 스포츠음료는 고강도 stop-go·지구력",
+            "라켓 종목은 정해진 휴식",
+            "1kg 손실 시 1250~1500mL, 2~6시간에 125~150%",
+            "개인 계획은 스포츠 영양사와",
+            "2009년 6월 자료"
+          ]
+        },
+        {
+          "id": "kdca",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "'완전한 적응은 보통 연속 5~6일의 점진적 노출 후에 이루어질 수 있지만 때로는 2주 이상 걸릴 수 있습니다' / 같은 페이지 '완전한 순응은 5~6년이 걸립니다'",
+            "'폭염에서의 활동을 마치고 7일이 지난 후에는 적응되지 않은 것으로 간주'",
+            "폭염에서 규칙적으로 활동하는 사람은 온열질환 위험이 낮음",
+            "활동 전 약 2컵(1/2리터), 활동 중 매 20분마다 한 컵",
+            "갈증이 날 때까지 기다리지 않기, 카페인·알코올 음료는 탈수를 증가",
+            "가장 힘든 활동은 가장 시원한 시간대, 가장 더운 시간에는 활동 강도를 낮춤",
+            "응급조치 '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다', 술·카페인 음료(커피) 절대 금지",
+            "자주하는 질문 '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다'",
+            "최종 업데이트 2026-08-03"
+          ]
+        },
+        {
+          "id": "nhs-heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "열탈진 증상 9가지(피부색 변화 주석 포함)",
+            "식히는 4단계와 별도 문단 'Stay with them until they're better'",
+            "'They should start to cool down and feel better within 30 minutes'",
+            "'Urgent advice: Get help from NHS 111 now if: you or someone else have symptoms of heat exhaustion that you're struggling to treat or you need advice about'",
+            "'Call 999 now if: You or someone else have signs of heatstroke, including:' 8항목('confusion and lack of coordination' 한 항목)",
+            "기다리는 동안: 젖은 천·부채질·찬물, 의식 잃으면 회복 자세와 구급대 알림, 'Check their breathing and pulse and carry out CPR if they show no sign of life'",
+            "검토일 2026-05-28, 다음 검토 2029-05-28"
+          ]
+        },
+        {
+          "id": "cdc",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "목마르기 전에 마시기",
+            "천천히 시작해 점차 속도 올리기",
+            "시원한 이른/늦은 시간에 운동",
+            "근육 경련은 초기 신호일 수 있음",
+            "'Monitor a teammate's condition, and have someone do the same for you'",
+            "'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "최종 검토 2024-06-25"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "재검토 기준 수정 사항 확인: NHS 111 'struggling to treat or need advice' 단계가 '-거나'로 원문 구조대로 들어갔고, 30분 문장이 대기 기간이 아니라는 설명이 붙음(veto 해소).",
+        "NHS 기다리는 동안 문단에 회복 자세·구급대 알림·'호흡과 맥박 확인, 생명 징후가 없으면 CPR'이 모두 들어감.",
+        "열사병 999 8항목은 원문 그대로이며 'confusion and lack of coordination'은 한 항목('혼란스러워하고 몸을 제대로 가누지 못할 때')으로 유지됨.",
+        "질병관리청 '열사병 의심 시 물을 먹이지 말고 즉시 119' 문장이 열사병 목록 바로 뒤 첫 문장으로 배치되고, '의식이 뚜렷할 때에만 물'은 '열사병 신호가 없어 물을 줄 때도'/'(열사병이 의심되면 아래처럼 물을 먹이지 않습니다)' 범위로 옮겨져 review-A 공통 veto(열사병 물 규칙 누락)에 해당하지 않음.",
+        "inline <details> FAQ와 faq 필드는 질문·답이 문자 단위로 같음(스크립트로 확인).",
+        "CDC 'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'는 정확히 인용됨. NHS의 '식히고 30분' 흐름보다 넓은 기준이지만 출처를 밝혀 그대로 옮겨 진료 시점을 좁히지 않음.",
+        "requiredFixes 2건(NHS 111, CPR) 모두 반영 확인. 이전 감점이던 동호회 방식 적용 예도 추가됨.",
+        "ITF 6조(b)·10조·29조(a)(25초, 90초, 120초, 주최 측 연장 신청)를 PDF에서 다시 확인함. 7-6 세트(13게임, 홀수)는 세트 끝에 교대하고 다음 세트 첫 게임 뒤에도 교대하므로 표의 '다음 세트 첫 게임 뒤: 코트 교대, 쉬지 않음'은 맞음.",
+        "이 글은 탈수 진료 기준을 다루지 않지만 주제상 필수는 아님(감점 없음).",
+        "내부 링크 aw2-139는 repo에 존재."
+      ]
+    },
+    {
+      "route": "/blog/tennis-hydration-match-plan-record-metrics",
+      "contentHash": "414fce98e0cc6aa6f0fb9979fa43039916396cf87872dfa4edbcb089c0342453",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "체중 변화율 계산식과 70kg 가정의 가상 4주 표(1.7%, 0.9%, 2.0%, 0.7%)가 정확하고 가상 예시임을 밝혔습니다.",
+        "SDA의 2% 기준, 2% 초과 시 위장 증상 위험, 갈증 지표 한계, 1kg당 1,250~1,500mL 보충량을 원문대로 옮겼습니다.",
+        "'기록은 진료를 미루는 근거가 아니다'를 분명히 하고, 열탈진·열사병 때는 체중보다 식히기·연락이 먼저라고 기록 맥락에 맞춰 적용했습니다.",
+        "NHS 탈수 당일 진료 4항목과 999/A&E 5항목이 도입문 조건까지 원문 구조대로 들어 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "이럴 땐 운동을 멈추고 진료를 받으세요 이하",
+          "reason": "열탈진·NHS 111·열사병 999·질병관리청 물 규칙·기다리는 동안 할 일·탈수 기준 블록이 같은 시리즈 다섯 글에 거의 같은 문장으로 반복되어(수정으로 오히려 길어짐), 글 고유의 분석에 비해 공통 문단 비중이 큼.",
+          "fix": "공통 안전 블록은 정확성을 유지한 채 핵심만 남기고, 글 주제에 맞춘 적용 문단(예: 연습·파트너·세트 후반·기록·월간 점검 상황별 판단)을 더 늘리거나 공통 블록을 짧게 정리할 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "sda",
+          "url": "https://sportsdietitians.com.au/factsheets/fluids-in-sport",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "훈련에서 경기 수분 계획 연습",
+            "최소한의 옷차림으로 운동 시작에 가능한 한 가깝게 체중 측정, 직후 측정으로 최종 부족분 추정",
+            "체중 변화는 전체 수분 손실 반영, 주로 수분 손실(지방 아님)",
+            "2% 손실로 경기력 저하, 2% 초과는 메스꺼움·구토·설사 위험 증가",
+            "갈증은 운동 중 수분 상태의 효과적 지표가 아님, 손실이 보충되기 훨씬 전에 갈증 해소",
+            "불편할 만큼 마시면 경기력 방해, 땀 손실보다 훨씬 많이 마시면 불필요·위험(저나트륨혈증: 두통·지남력 저하 등), 비교적 드물고 탈수가 더 흔함",
+            "물은 저강도·단시간, 스포츠음료는 고강도 stop-go·지구력",
+            "라켓 종목은 정해진 휴식",
+            "1kg 손실 시 1250~1500mL, 2~6시간에 125~150%",
+            "개인 계획은 스포츠 영양사와",
+            "2009년 6월 자료"
+          ]
+        },
+        {
+          "id": "nhs-dehyd",
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "탈수 증상(진한 노란 소변, 평소보다 적은 소변 등)",
+            "'sweating due to hot weather or exercise' 때 더 마시기, 소변이 옅은 색이 되도록",
+            "Urgent GP/111: 도입문 없이 성인 4항목(평소와 다른 피로, 일어설 때 가시지 않는 어지럼, 진한 소변·적은 소변, 빠른 호흡·빠른 심박)",
+            "999/A&E: 도입문 'You or somebody else has signs of dehydration and:' + 5항목",
+            "검토일 2026-05-01, 다음 검토 2029-05-01"
+          ]
+        },
+        {
+          "id": "nhs-heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "열탈진 증상 9가지(피부색 변화 주석 포함)",
+            "식히는 4단계와 별도 문단 'Stay with them until they're better'",
+            "'They should start to cool down and feel better within 30 minutes'",
+            "'Urgent advice: Get help from NHS 111 now if: you or someone else have symptoms of heat exhaustion that you're struggling to treat or you need advice about'",
+            "'Call 999 now if: You or someone else have signs of heatstroke, including:' 8항목('confusion and lack of coordination' 한 항목)",
+            "기다리는 동안: 젖은 천·부채질·찬물, 의식 잃으면 회복 자세와 구급대 알림, 'Check their breathing and pulse and carry out CPR if they show no sign of life'",
+            "검토일 2026-05-28, 다음 검토 2029-05-28"
+          ]
+        },
+        {
+          "id": "kdca",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "'완전한 적응은 보통 연속 5~6일의 점진적 노출 후에 이루어질 수 있지만 때로는 2주 이상 걸릴 수 있습니다' / 같은 페이지 '완전한 순응은 5~6년이 걸립니다'",
+            "'폭염에서의 활동을 마치고 7일이 지난 후에는 적응되지 않은 것으로 간주'",
+            "폭염에서 규칙적으로 활동하는 사람은 온열질환 위험이 낮음",
+            "활동 전 약 2컵(1/2리터), 활동 중 매 20분마다 한 컵",
+            "갈증이 날 때까지 기다리지 않기, 카페인·알코올 음료는 탈수를 증가",
+            "가장 힘든 활동은 가장 시원한 시간대, 가장 더운 시간에는 활동 강도를 낮춤",
+            "응급조치 '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다', 술·카페인 음료(커피) 절대 금지",
+            "자주하는 질문 '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다'",
+            "최종 업데이트 2026-08-03"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "재검토 기준 수정 사항 확인: NHS 111 'struggling to treat or need advice' 단계가 '-거나'로 원문 구조대로 들어갔고, 30분 문장이 대기 기간이 아니라는 설명이 붙음(veto 해소).",
+        "NHS 기다리는 동안 문단에 회복 자세·구급대 알림·'호흡과 맥박 확인, 생명 징후가 없으면 CPR'이 모두 들어감.",
+        "열사병 999 8항목은 원문 그대로이며 'confusion and lack of coordination'은 한 항목('혼란스러워하고 몸을 제대로 가누지 못할 때')으로 유지됨.",
+        "질병관리청 '열사병 의심 시 물을 먹이지 말고 즉시 119' 문장이 열사병 목록 바로 뒤 첫 문장으로 배치되고, '의식이 뚜렷할 때에만 물'은 '열사병 신호가 없어 물을 줄 때도'/'(열사병이 의심되면 아래처럼 물을 먹이지 않습니다)' 범위로 옮겨져 review-A 공통 veto(열사병 물 규칙 누락)에 해당하지 않음.",
+        "inline <details> FAQ와 faq 필드는 질문·답이 문자 단위로 같음(스크립트로 확인).",
+        "CDC 'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'는 정확히 인용됨. NHS의 '식히고 30분' 흐름보다 넓은 기준이지만 출처를 밝혀 그대로 옮겨 진료 시점을 좁히지 않음.",
+        "NHS 탈수 999/A&E 목록은 '탈수 증상이 있으면서 다음 중 하나라도'로 도입문 조건을 살렸고(review-A 공통 veto 해소), 긴급 GP/111 4항목은 원문처럼 도입문 없이 '하나라도'로 나열됨. 영유아 항목은 성인 독자 대상이라 생략(감점 없음).",
+        "requiredFixes 2건(NHS 111, CPR) 모두 반영 확인.",
+        "질병관리청 '당일의 가장 더운 시간 동안에는 활동 강도를 낮춥니다'를 재확인함.",
+        "FAQ '두통이나 지남력 저하가 있으면 진료'는 편집부 권고로 표시돼 있음.",
+        "내부 링크 aw2-139는 repo에 존재."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T03:25:00+09:00",
+  "postReviewEdits": []
+}

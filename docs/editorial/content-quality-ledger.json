@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:50:03.397Z",
+  "updatedAt": "2026-12-24T18:26:40.545Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -62333,12 +62333,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 57 hydration author A (executor); Risky batch 57 fix author (executor)",
+      "readerQuestion": "처음 경기에 나가는 날, 물과 몸 상태를 언제 무엇으로 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "fa241a55ee706837c03ec390b8e0f207936632913753ff6ad90ca81897cec94d",
@@ -62348,18 +62348,102 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5e5ec947e3877bafd8dfdc1da5683616c2dce3d7689a5aeec8df01346cdb375c",
-        "scores": {},
-        "score": null,
+        "contentHash": "92d579e3c47fd708c8dd71238d666f0fdead500ff76077e5fb94346744425280",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "성인 탈수 증상 8가지",
+            "탈수가 생기기 쉬운 경우(과음, 더운 곳, 운동 후 땀)",
+            "증상이 있으면 마시고 메스꺼우면 조금씩",
+            "긴급 GP/111 성인 4항목과 '-거나' 구조",
+            "999/A&E 도입문 'You or somebody else has signs of dehydration and:'와 5항목, 쇼크, 직접 운전 금지",
+            "2026-05-01 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "6~8컵은 'just a guide', 더운 환경·오랜 활동 시 더 필요",
+            "2023-05-17 검토, 다음 검토 2026-05-17"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "예방: 오전 11시~오후 3시 햇볕 피하기, 과음 피하기",
+            "2026-05-28 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "폭염 속 활동 전 약 2컵(1/2리터), 20분마다 한 컵, 갈증을 기다리지 않기",
+            "2026-08-03 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "평소보다 더 마시고 목마를 때까지 기다리지 않기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sportsdietitians.com.au/factsheets/fluids-in-sport",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "자기 땀 손실량 기반 계획",
+            "운동 직전 가능하면 소변 후 최소한의 옷차림으로, 끝난 뒤 땀을 닦고 체중 재기",
+            "1kg(1000mL) 예시",
+            "땀 손실보다 훨씬 많이 마시는 것은 불필요하고 위험할 수 있음",
+            "June 2009"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "규칙 29조(a): 코트 교대 90초, 세트 브레이크 120초, 세트 첫 게임 뒤·타이브레이크 중 무휴식"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:26:06+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json",
+        "contentHash": "92d579e3c47fd708c8dd71238d666f0fdead500ff76077e5fb94346744425280"
       },
       "checks": [],
       "deployment": {
@@ -62373,7 +62457,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -62383,12 +62467,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 57 hydration author A (executor); Risky batch 57 fix author (executor)",
+      "readerQuestion": "경기 수분 계획을 세울 때 흔히 잘못 판단하는 것은 무엇이고 어떻게 바꾸나요?",
       "differentiation": null,
       "before": {
         "contentHash": "a7d8138f69d761af1c41ec50756a74ca33b23a8bf63d032663dfafec0a0f06f5",
@@ -62398,18 +62482,96 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6726e04f92310c36d9a1e7a8a2f4f111d09c63c74b08954b30c0eb028af8ae8c",
-        "scores": {},
-        "score": null,
+        "contentHash": "f7e1767685b3b5e32abcfe6b671bbc19fefb9c96961596d2976dc8ad9c4b9469",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://sportsdietitians.com.au/factsheets/fluids-in-sport",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "개인별 땀 손실 계획, 전후 체중 측정법, 1kg(1000mL) 예시",
+            "과다 수분 섭취·저나트륨혈증 증상(두통, 방향 감각 상실, 혼수, 사망)과 드묾",
+            "far greater than sweat losses는 불필요·잠재적 위험, 편안한 속도로 마시기",
+            "갈증은 운동 중 좋은 지표가 아님",
+            "June 2009"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.ais.gov.au/__data/assets/pdf_file/0009/998802/36194_Sport-supplement-fact-sheets-Sports-drinks-v4.pdf",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "모든 훈련에 필요하지 않음·불필요한 지출",
+            "45분 미만 탄수화물 불필요",
+            "탄산음료·과일주스처럼 치아 부식, 머금지 않기·물 이어 마시기·30분 양치 피하기",
+            "에너지 균형",
+            "2021년 3월 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "물·저지방 우유·저당 음료와 차·커피도 하루 수분 섭취에 포함",
+            "카페인은 적당히",
+            "2023-05-17 검토, 다음 검토 경과"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "탈수 증상",
+            "탈수 증상 시 카페인 음료·술 피하기",
+            "과음 시 탈수가 생기기 쉬움",
+            "긴급 GP/111 성인 4항목",
+            "999 도입문 'signs of dehydration and'와 5항목, 쇼크, 직접 운전 금지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "예방 항목의 과음 피하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "폭염 속 활동 전 약 2컵·20분마다 한 컵",
+            "카페인·알코올 음료는 탈수를 늘려 부적합"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:26:06+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json",
+        "contentHash": "f7e1767685b3b5e32abcfe6b671bbc19fefb9c96961596d2976dc8ad9c4b9469"
       },
       "checks": [],
       "deployment": {
@@ -62423,7 +62585,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -62433,12 +62595,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 57 hydration author A (executor); Risky batch 57 fix author (executor)",
+      "readerQuestion": "경기 날 물, 스포츠음료, 경구수분보충액 가운데 무엇을 언제 마셔야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d1c1347bf075032199894e79022ca2954c428fab4758741e3324ef0aa44a04d5",
@@ -62448,18 +62610,104 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c54979d945e6ca515494340e179c367859e65bc9b54ebbe001325aa5d49d674c",
-        "scores": {},
-        "score": null,
+        "contentHash": "54d781d0f8b83aaa1f63221fa7c20e4a16890d751b3ce5aecb4fd4955469371c",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.ais.gov.au/__data/assets/pdf_file/0009/998802/36194_Sport-supplement-fact-sheets-Sports-drinks-v4.pdf",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "Table 1: 45분 미만 불필요, 45~75분 'Sustained high intensity exercise' 소량·입 헹구기, 1~2.5시간 'Endurance exercise including \"stop and start\" sports' 30~60g/h",
+            "모든 훈련에 필요하지 않음·불필요한 지출",
+            "슬러시 형태로 운동 전·중, 더운 환경 냉각 전략",
+            "치아 부식과 대처",
+            "에너지 균형",
+            "2021년 3월 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sportsdietitians.com.au/factsheets/fluids-in-sport",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "물은 저강도·짧은 운동에 효과적",
+            "스포츠음료는 고강도·지구력(stop-go) 종목에 적합",
+            "June 2009"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "물이 잃은 수분을 채우는 가장 좋은 방법",
+            "주스·스무디 하루 150ml, 식사와 함께",
+            "당 음료는 열량이 높고 치아 손상",
+            "2023-05-17 검토, 다음 검토 경과"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "약사가 구토·설사 시 경구수분보충액을 권할 수 있음",
+            "탈수 증상 시 카페인·술 피하기",
+            "2026-05-01 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "30분 안에 식히면 대개 응급 의료 불필요, 열사병은 응급",
+            "열탈진 신호 9가지·처치 4단계(등장성 스포츠음료·수분 보충 가루가 땀으로 잃은 염분 보충, 천으로 감싼 냉찜질 팩), 곁에 있기, 30분",
+            "Urgent advice: Get help from NHS 111 now if ... struggling to treat or need advice",
+            "Call 999 now if: signs of heatstroke, including 8항목",
+            "대기 중 젖은 시트·부채질·찬물, 회복 자세·구급대 알림, 호흡·맥박 확인 후 CPR",
+            "2026-05-28 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "활동 전 약 2컵·20분마다 한 컵",
+            "10~15℃ 찬 음료",
+            "카페인·알코올 부적합",
+            "응급조치: 응답이 명료하고 의식이 뚜렷할 때에만 물, 의식 없으면 질식 위험으로 절대 금지",
+            "FAQ: 열사병 의심 시 물을 먹이지 말고 즉시 119",
+            "119를 불러도 도착 직전까지 몸 식히기",
+            "2026-08-03 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:26:06+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json",
+        "contentHash": "54d781d0f8b83aaa1f63221fa7c20e4a16890d751b3ce5aecb4fd4955469371c"
       },
       "checks": [],
       "deployment": {
@@ -62473,7 +62721,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -62483,12 +62731,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 57 hydration author A (executor); Risky batch 57 fix author (executor)",
+      "readerQuestion": "경기 날 수분 가방에 무엇을 얼마나 챙기고 어떻게 세팅하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "081263621eeffc50d54bd152610057e8e88c9d02932f81c0564873a553d99745",
@@ -62498,18 +62746,98 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d3b26d874d3e83390bbc6709b32bac0e881a5fe8fd1add43c01352237268d8e6",
-        "scores": {},
-        "score": null,
+        "contentHash": "84ddd92e718018e4159f412989cb6eba93e04e977f29ebd87522b6c06a914668",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "폭염 속 활동 전 약 2컵(1/2리터)·20분마다 한 컵",
+            "얼릴 필요 없이 10~15℃ 찬 음료",
+            "응급조치: 응답이 명료하고 의식이 뚜렷할 때에만 물, 의식 없으면 절대 금지",
+            "FAQ: 열사병 의심 시 물을 먹이지 말고 즉시 119",
+            "도착 직전까지 몸 식히기",
+            "2026-08-03 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "활동할 때 시원한 음료 더 마시기",
+            "열탈진 신호·처치 4단계·냉찜질 팩·곁에 있기·30분",
+            "NHS 111 단계",
+            "열사병 999 8항목",
+            "대기 중 처치·회복 자세·CPR",
+            "2026-05-28 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "헐렁하고 가벼운 밝은 색 옷",
+            "서로 지켜보기",
+            "근육 경련은 초기 신호일 수 있음",
+            "faint or weak이면 모든 활동 중단, 시원한 곳으로"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sportsdietitians.com.au/factsheets/fluids-in-sport",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "개인별 땀 손실 계획",
+            "squeeze bottles",
+            "맛이 좋으면 더 많이 마심"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.ais.gov.au/__data/assets/pdf_file/0009/998802/36194_Sport-supplement-fact-sheets-Sports-drinks-v4.pdf",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "모든 훈련에 필요하지 않음",
+            "슬러시 형태로 운동 전·중, 더운 환경 냉각",
+            "물 이어 마시기(치아 부식 대처)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "규칙 29조(a): 코트 교대 90초, 세트 첫 게임 뒤·타이브레이크 중 무휴식"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:26:06+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json",
+        "contentHash": "84ddd92e718018e4159f412989cb6eba93e04e977f29ebd87522b6c06a914668"
       },
       "checks": [],
       "deployment": {
@@ -62523,7 +62851,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -62533,12 +62861,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 57 hydration author A (executor); Risky batch 57 fix author (executor)",
+      "readerQuestion": "경기 중 세트 흐름에 따라 언제 물을 마셔야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "95c3968b9ea992059464647ba995ab8bc6fb5f7daf23682d7e0cea3e32b941b1",
@@ -62548,18 +62876,86 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ef9db5a70dfee2aee38529733fcf294dc61056c678faca52bd23677bb6b835ed",
-        "scores": {},
-        "score": null,
+        "contentHash": "6dcfa65e546cf1f97f4dd85bcaf8c19c1861509e70f979298f6d2c8b997e7526",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "규칙 29조(a) 25초·90초·120초, 첫 게임 뒤·타이브레이크 무휴식",
+            "29조(c) 회복용 추가 시간 없음, 치료 가능한 의학적 상태에 3분 메디컬 타임아웃 1회",
+            "규칙 10조 교대 시점, 타이브레이크 6포인트마다",
+            "규칙 6조 6-6 타이브레이크"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "활동 중 20분마다 한 컵, 갈증 기다리지 않기",
+            "응답이 명료하고 의식이 뚜렷할 때에만 물",
+            "FAQ: 열사병 의심 시 물을 먹이지 말고 즉시 119",
+            "도착 직전까지 몸 식히기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "평소보다 더 마시고 목마를 때까지 기다리지 않기",
+            "근육 경련은 초기 신호일 수 있음",
+            "faint or weak이면 모든 활동 중단",
+            "서로 지켜보기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "열탈진 신호·처치·30분",
+            "NHS 111 단계",
+            "열사병 999 8항목",
+            "대기 중 처치·회복 자세·CPR"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sportsdietitians.com.au/factsheets/fluids-in-sport",
+          "checkedAt": "2026-12-25T03:20:00+09:00",
+          "claims": [
+            "편안한 속도로 마시기",
+            "과다 수분 섭취·저나트륨혈증은 드묾",
+            "개인별 땀 손실 계획"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:26:06+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXA-editorial-review.json",
+        "contentHash": "6dcfa65e546cf1f97f4dd85bcaf8c19c1861509e70f979298f6d2c8b997e7526"
       },
       "checks": [],
       "deployment": {
@@ -62573,7 +62969,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -62583,12 +62979,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 57 hydration author B (executor); Risky batch 57 fix author (executor)",
+      "readerQuestion": "날씨와 일정이 바뀔 때 수분 계획을 한 달마다 어떻게 다시 점검하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "b2db33febd71c86fdfa0f72ba738fe0454b3598074229184565f58638ee26688",
@@ -62598,18 +62994,87 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a0aecd0fd08d3b6281891fae18236ae3f63c9c7345a94ea1fb3b41920598af03",
-        "scores": {},
-        "score": null,
+        "contentHash": "079f247a5b5f14f587bdb0ddbec5b5de04d8e017f3b7012166b36be2e7548c1c",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "'완전한 적응은 보통 연속 5~6일의 점진적 노출 후에 이루어질 수 있지만 때로는 2주 이상 걸릴 수 있습니다' / 같은 페이지 '완전한 순응은 5~6년이 걸립니다'",
+            "'폭염에서의 활동을 마치고 7일이 지난 후에는 적응되지 않은 것으로 간주'",
+            "폭염에서 규칙적으로 활동하는 사람은 온열질환 위험이 낮음",
+            "활동 전 약 2컵(1/2리터), 활동 중 매 20분마다 한 컵",
+            "갈증이 날 때까지 기다리지 않기, 카페인·알코올 음료는 탈수를 증가",
+            "가장 힘든 활동은 가장 시원한 시간대, 가장 더운 시간에는 활동 강도를 낮춤",
+            "응급조치 '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다', 술·카페인 음료(커피) 절대 금지",
+            "자주하는 질문 '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다'",
+            "최종 업데이트 2026-08-03"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "목마르기 전에 마시기",
+            "천천히 시작해 점차 속도 올리기",
+            "시원한 이른/늦은 시간에 운동",
+            "근육 경련은 초기 신호일 수 있음",
+            "'Monitor a teammate's condition, and have someone do the same for you'",
+            "'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "최종 검토 2024-06-25"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "열탈진 증상 9가지(피부색 변화 주석 포함)",
+            "식히는 4단계와 별도 문단 'Stay with them until they're better'",
+            "'They should start to cool down and feel better within 30 minutes'",
+            "'Urgent advice: Get help from NHS 111 now if: you or someone else have symptoms of heat exhaustion that you're struggling to treat or you need advice about'",
+            "'Call 999 now if: You or someone else have signs of heatstroke, including:' 8항목('confusion and lack of coordination' 한 항목)",
+            "기다리는 동안: 젖은 천·부채질·찬물, 의식 잃으면 회복 자세와 구급대 알림, 'Check their breathing and pulse and carry out CPR if they show no sign of life'",
+            "검토일 2026-05-28, 다음 검토 2029-05-28"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "탈수 증상(진한 노란 소변, 평소보다 적은 소변 등)",
+            "'sweating due to hot weather or exercise' 때 더 마시기, 소변이 옅은 색이 되도록",
+            "Urgent GP/111: 도입문 없이 성인 4항목(평소와 다른 피로, 일어설 때 가시지 않는 어지럼, 진한 소변·적은 소변, 빠른 호흡·빠른 심박)",
+            "999/A&E: 도입문 'You or somebody else has signs of dehydration and:' + 5항목",
+            "검토일 2026-05-01, 다음 검토 2029-05-01"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:25:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json",
+        "contentHash": "079f247a5b5f14f587bdb0ddbec5b5de04d8e017f3b7012166b36be2e7548c1c"
       },
       "checks": [],
       "deployment": {
@@ -62623,7 +63088,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -62633,12 +63098,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 57 hydration author B (executor); Risky batch 57 fix author (executor)",
+      "readerQuestion": "복식 파트너나 코치와 경기 중 수분 섭취와 컨디션을 어떻게 서로 챙기나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3fb909cab601a6e1fe7062b5518e9428a3669a7f2ef3c03683f8ea341d0069ab",
@@ -62648,18 +63113,98 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5b6fbb0bd92c80679c5cf63dc6c58c448fb1d6eaa986e0e4a850aa1968b602eb",
-        "scores": {},
-        "score": null,
+        "contentHash": "e8d80172ff302571b8c546169fced47060dd69e3ed36c789ff843f85895c83c8",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "목마르기 전에 마시기",
+            "천천히 시작해 점차 속도 올리기",
+            "시원한 이른/늦은 시간에 운동",
+            "근육 경련은 초기 신호일 수 있음",
+            "'Monitor a teammate's condition, and have someone do the same for you'",
+            "'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "최종 검토 2024-06-25"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "열탈진 증상 9가지(피부색 변화 주석 포함)",
+            "식히는 4단계와 별도 문단 'Stay with them until they're better'",
+            "'They should start to cool down and feel better within 30 minutes'",
+            "'Urgent advice: Get help from NHS 111 now if: you or someone else have symptoms of heat exhaustion that you're struggling to treat or you need advice about'",
+            "'Call 999 now if: You or someone else have signs of heatstroke, including:' 8항목('confusion and lack of coordination' 한 항목)",
+            "기다리는 동안: 젖은 천·부채질·찬물, 의식 잃으면 회복 자세와 구급대 알림, 'Check their breathing and pulse and carry out CPR if they show no sign of life'",
+            "검토일 2026-05-28, 다음 검토 2029-05-28"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "'완전한 적응은 보통 연속 5~6일의 점진적 노출 후에 이루어질 수 있지만 때로는 2주 이상 걸릴 수 있습니다' / 같은 페이지 '완전한 순응은 5~6년이 걸립니다'",
+            "'폭염에서의 활동을 마치고 7일이 지난 후에는 적응되지 않은 것으로 간주'",
+            "폭염에서 규칙적으로 활동하는 사람은 온열질환 위험이 낮음",
+            "활동 전 약 2컵(1/2리터), 활동 중 매 20분마다 한 컵",
+            "갈증이 날 때까지 기다리지 않기, 카페인·알코올 음료는 탈수를 증가",
+            "가장 힘든 활동은 가장 시원한 시간대, 가장 더운 시간에는 활동 강도를 낮춤",
+            "응급조치 '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다', 술·카페인 음료(커피) 절대 금지",
+            "자주하는 질문 '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다'",
+            "최종 업데이트 2026-08-03"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "탈수 증상(진한 노란 소변, 평소보다 적은 소변 등)",
+            "'sweating due to hot weather or exercise' 때 더 마시기, 소변이 옅은 색이 되도록",
+            "Urgent GP/111: 도입문 없이 성인 4항목(평소와 다른 피로, 일어설 때 가시지 않는 어지럼, 진한 소변·적은 소변, 빠른 호흡·빠른 심박)",
+            "999/A&E: 도입문 'You or somebody else has signs of dehydration and:' + 5항목",
+            "검토일 2026-05-01, 다음 검토 2029-05-01"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "6조(b) Tie-break Set: 6-6에서 타이브레이크",
+            "10조: 1·3·이후 홀수 게임 뒤 교대, 세트 끝 교대(총 게임 수 짝수면 다음 세트 첫 게임 뒤), 타이브레이크는 6포인트마다",
+            "29조(a): 포인트 사이 25초, 교대 90초, 세트 첫 게임 뒤와 타이브레이크 중 무휴식 교대, 세트 휴식 120초, 주최 측 ITF 승인 신청으로 90초·120초 연장 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:25:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json",
+        "contentHash": "e8d80172ff302571b8c546169fced47060dd69e3ed36c789ff843f85895c83c8"
       },
       "checks": [],
       "deployment": {
@@ -62673,7 +63218,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -62683,12 +63228,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 57 hydration author B (executor); Risky batch 57 fix author (executor)",
+      "readerQuestion": "경기 날 물 마시는 순서를 지키려면 평소 연습을 어떻게 짜야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "ab36ebb2aa2984792274bfc20ad0039987cfcfb7faa87e53125b30b2f83a3894",
@@ -62698,18 +63243,117 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a46fcf170a2fc43d703d24de5c1d1989df374dd9e0305201ecb95bfc1d41dea8",
-        "scores": {},
-        "score": null,
+        "contentHash": "ab801f11d9a7801ecd5baef18564aef10c10c2aa3026e507a1d8cbd701e5fe27",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://sportsdietitians.com.au/factsheets/fluids-in-sport",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "훈련에서 경기 수분 계획 연습",
+            "최소한의 옷차림으로 운동 시작에 가능한 한 가깝게 체중 측정, 직후 측정으로 최종 부족분 추정",
+            "체중 변화는 전체 수분 손실 반영, 주로 수분 손실(지방 아님)",
+            "2% 손실로 경기력 저하, 2% 초과는 메스꺼움·구토·설사 위험 증가",
+            "갈증은 운동 중 수분 상태의 효과적 지표가 아님, 손실이 보충되기 훨씬 전에 갈증 해소",
+            "불편할 만큼 마시면 경기력 방해, 땀 손실보다 훨씬 많이 마시면 불필요·위험(저나트륨혈증: 두통·지남력 저하 등), 비교적 드물고 탈수가 더 흔함",
+            "물은 저강도·단시간, 스포츠음료는 고강도 stop-go·지구력",
+            "라켓 종목은 정해진 휴식",
+            "1kg 손실 시 1250~1500mL, 2~6시간에 125~150%",
+            "개인 계획은 스포츠 영양사와",
+            "2009년 6월 자료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "6조(b) Tie-break Set: 6-6에서 타이브레이크",
+            "10조: 1·3·이후 홀수 게임 뒤 교대, 세트 끝 교대(총 게임 수 짝수면 다음 세트 첫 게임 뒤), 타이브레이크는 6포인트마다",
+            "29조(a): 포인트 사이 25초, 교대 90초, 세트 첫 게임 뒤와 타이브레이크 중 무휴식 교대, 세트 휴식 120초, 주최 측 ITF 승인 신청으로 90초·120초 연장 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "'완전한 적응은 보통 연속 5~6일의 점진적 노출 후에 이루어질 수 있지만 때로는 2주 이상 걸릴 수 있습니다' / 같은 페이지 '완전한 순응은 5~6년이 걸립니다'",
+            "'폭염에서의 활동을 마치고 7일이 지난 후에는 적응되지 않은 것으로 간주'",
+            "폭염에서 규칙적으로 활동하는 사람은 온열질환 위험이 낮음",
+            "활동 전 약 2컵(1/2리터), 활동 중 매 20분마다 한 컵",
+            "갈증이 날 때까지 기다리지 않기, 카페인·알코올 음료는 탈수를 증가",
+            "가장 힘든 활동은 가장 시원한 시간대, 가장 더운 시간에는 활동 강도를 낮춤",
+            "응급조치 '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다', 술·카페인 음료(커피) 절대 금지",
+            "자주하는 질문 '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다'",
+            "최종 업데이트 2026-08-03"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "목마르기 전에 마시기",
+            "천천히 시작해 점차 속도 올리기",
+            "시원한 이른/늦은 시간에 운동",
+            "근육 경련은 초기 신호일 수 있음",
+            "'Monitor a teammate's condition, and have someone do the same for you'",
+            "'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "최종 검토 2024-06-25"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "탈수 증상(진한 노란 소변, 평소보다 적은 소변 등)",
+            "'sweating due to hot weather or exercise' 때 더 마시기, 소변이 옅은 색이 되도록",
+            "Urgent GP/111: 도입문 없이 성인 4항목(평소와 다른 피로, 일어설 때 가시지 않는 어지럼, 진한 소변·적은 소변, 빠른 호흡·빠른 심박)",
+            "999/A&E: 도입문 'You or somebody else has signs of dehydration and:' + 5항목",
+            "검토일 2026-05-01, 다음 검토 2029-05-01"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "열탈진 증상 9가지(피부색 변화 주석 포함)",
+            "식히는 4단계와 별도 문단 'Stay with them until they're better'",
+            "'They should start to cool down and feel better within 30 minutes'",
+            "'Urgent advice: Get help from NHS 111 now if: you or someone else have symptoms of heat exhaustion that you're struggling to treat or you need advice about'",
+            "'Call 999 now if: You or someone else have signs of heatstroke, including:' 8항목('confusion and lack of coordination' 한 항목)",
+            "기다리는 동안: 젖은 천·부채질·찬물, 의식 잃으면 회복 자세와 구급대 알림, 'Check their breathing and pulse and carry out CPR if they show no sign of life'",
+            "검토일 2026-05-28, 다음 검토 2029-05-28"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:25:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json",
+        "contentHash": "ab801f11d9a7801ecd5baef18564aef10c10c2aa3026e507a1d8cbd701e5fe27"
       },
       "checks": [],
       "deployment": {
@@ -62723,7 +63367,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -62733,12 +63377,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 57 hydration author B (executor); Risky batch 57 fix author (executor)",
+      "readerQuestion": "타이브레이크처럼 긴장되는 구간에는 언제 물을 마실 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d59949f0a0003fa0cb1a0c83e1d40055b7f3b4671c36a9a623cf9f59a2fcd426",
@@ -62748,18 +63392,104 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "119abf9d483616aa273e85565ec43435dc8a7df4088d6cbfc9ee137fd35a789f",
-        "scores": {},
-        "score": null,
+        "contentHash": "2e2742efaf1e021280f2f5096a72cecdf549fa33193dc24d713c9d0cc58a3585",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "6조(b) Tie-break Set: 6-6에서 타이브레이크",
+            "10조: 1·3·이후 홀수 게임 뒤 교대, 세트 끝 교대(총 게임 수 짝수면 다음 세트 첫 게임 뒤), 타이브레이크는 6포인트마다",
+            "29조(a): 포인트 사이 25초, 교대 90초, 세트 첫 게임 뒤와 타이브레이크 중 무휴식 교대, 세트 휴식 120초, 주최 측 ITF 승인 신청으로 90초·120초 연장 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sportsdietitians.com.au/factsheets/fluids-in-sport",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "훈련에서 경기 수분 계획 연습",
+            "최소한의 옷차림으로 운동 시작에 가능한 한 가깝게 체중 측정, 직후 측정으로 최종 부족분 추정",
+            "체중 변화는 전체 수분 손실 반영, 주로 수분 손실(지방 아님)",
+            "2% 손실로 경기력 저하, 2% 초과는 메스꺼움·구토·설사 위험 증가",
+            "갈증은 운동 중 수분 상태의 효과적 지표가 아님, 손실이 보충되기 훨씬 전에 갈증 해소",
+            "불편할 만큼 마시면 경기력 방해, 땀 손실보다 훨씬 많이 마시면 불필요·위험(저나트륨혈증: 두통·지남력 저하 등), 비교적 드물고 탈수가 더 흔함",
+            "물은 저강도·단시간, 스포츠음료는 고강도 stop-go·지구력",
+            "라켓 종목은 정해진 휴식",
+            "1kg 손실 시 1250~1500mL, 2~6시간에 125~150%",
+            "개인 계획은 스포츠 영양사와",
+            "2009년 6월 자료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "'완전한 적응은 보통 연속 5~6일의 점진적 노출 후에 이루어질 수 있지만 때로는 2주 이상 걸릴 수 있습니다' / 같은 페이지 '완전한 순응은 5~6년이 걸립니다'",
+            "'폭염에서의 활동을 마치고 7일이 지난 후에는 적응되지 않은 것으로 간주'",
+            "폭염에서 규칙적으로 활동하는 사람은 온열질환 위험이 낮음",
+            "활동 전 약 2컵(1/2리터), 활동 중 매 20분마다 한 컵",
+            "갈증이 날 때까지 기다리지 않기, 카페인·알코올 음료는 탈수를 증가",
+            "가장 힘든 활동은 가장 시원한 시간대, 가장 더운 시간에는 활동 강도를 낮춤",
+            "응급조치 '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다', 술·카페인 음료(커피) 절대 금지",
+            "자주하는 질문 '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다'",
+            "최종 업데이트 2026-08-03"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "열탈진 증상 9가지(피부색 변화 주석 포함)",
+            "식히는 4단계와 별도 문단 'Stay with them until they're better'",
+            "'They should start to cool down and feel better within 30 minutes'",
+            "'Urgent advice: Get help from NHS 111 now if: you or someone else have symptoms of heat exhaustion that you're struggling to treat or you need advice about'",
+            "'Call 999 now if: You or someone else have signs of heatstroke, including:' 8항목('confusion and lack of coordination' 한 항목)",
+            "기다리는 동안: 젖은 천·부채질·찬물, 의식 잃으면 회복 자세와 구급대 알림, 'Check their breathing and pulse and carry out CPR if they show no sign of life'",
+            "검토일 2026-05-28, 다음 검토 2029-05-28"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "목마르기 전에 마시기",
+            "천천히 시작해 점차 속도 올리기",
+            "시원한 이른/늦은 시간에 운동",
+            "근육 경련은 초기 신호일 수 있음",
+            "'Monitor a teammate's condition, and have someone do the same for you'",
+            "'Seek medical care immediately if you or a teammate has symptoms of heat-related illness'",
+            "최종 검토 2024-06-25"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:25:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json",
+        "contentHash": "2e2742efaf1e021280f2f5096a72cecdf549fa33193dc24d713c9d0cc58a3585"
       },
       "checks": [],
       "deployment": {
@@ -62773,7 +63503,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -62783,12 +63513,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part10-scheduled-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 57 hydration author B (executor); Risky batch 57 fix author (executor)",
+      "readerQuestion": "나에게 맞는 수분 관리를 찾으려면 몇 주 동안 무엇을 기록해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "9f6ed29b2f51c0fdefa1c68045143539c58c22b477973853127fb2e19e73aaef",
@@ -62798,18 +63528,91 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "0b597dc5218763ed5279cb69976056a0d907d5080846a6a31da4c186dc0ee9dc",
-        "scores": {},
-        "score": null,
+        "contentHash": "414fce98e0cc6aa6f0fb9979fa43039916396cf87872dfa4edbcb089c0342453",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://sportsdietitians.com.au/factsheets/fluids-in-sport",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "훈련에서 경기 수분 계획 연습",
+            "최소한의 옷차림으로 운동 시작에 가능한 한 가깝게 체중 측정, 직후 측정으로 최종 부족분 추정",
+            "체중 변화는 전체 수분 손실 반영, 주로 수분 손실(지방 아님)",
+            "2% 손실로 경기력 저하, 2% 초과는 메스꺼움·구토·설사 위험 증가",
+            "갈증은 운동 중 수분 상태의 효과적 지표가 아님, 손실이 보충되기 훨씬 전에 갈증 해소",
+            "불편할 만큼 마시면 경기력 방해, 땀 손실보다 훨씬 많이 마시면 불필요·위험(저나트륨혈증: 두통·지남력 저하 등), 비교적 드물고 탈수가 더 흔함",
+            "물은 저강도·단시간, 스포츠음료는 고강도 stop-go·지구력",
+            "라켓 종목은 정해진 휴식",
+            "1kg 손실 시 1250~1500mL, 2~6시간에 125~150%",
+            "개인 계획은 스포츠 영양사와",
+            "2009년 6월 자료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "탈수 증상(진한 노란 소변, 평소보다 적은 소변 등)",
+            "'sweating due to hot weather or exercise' 때 더 마시기, 소변이 옅은 색이 되도록",
+            "Urgent GP/111: 도입문 없이 성인 4항목(평소와 다른 피로, 일어설 때 가시지 않는 어지럼, 진한 소변·적은 소변, 빠른 호흡·빠른 심박)",
+            "999/A&E: 도입문 'You or somebody else has signs of dehydration and:' + 5항목",
+            "검토일 2026-05-01, 다음 검토 2029-05-01"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "열탈진 증상 9가지(피부색 변화 주석 포함)",
+            "식히는 4단계와 별도 문단 'Stay with them until they're better'",
+            "'They should start to cool down and feel better within 30 minutes'",
+            "'Urgent advice: Get help from NHS 111 now if: you or someone else have symptoms of heat exhaustion that you're struggling to treat or you need advice about'",
+            "'Call 999 now if: You or someone else have signs of heatstroke, including:' 8항목('confusion and lack of coordination' 한 항목)",
+            "기다리는 동안: 젖은 천·부채질·찬물, 의식 잃으면 회복 자세와 구급대 알림, 'Check their breathing and pulse and carry out CPR if they show no sign of life'",
+            "검토일 2026-05-28, 다음 검토 2029-05-28"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-25T03:25:00+09:00",
+          "claims": [
+            "'완전한 적응은 보통 연속 5~6일의 점진적 노출 후에 이루어질 수 있지만 때로는 2주 이상 걸릴 수 있습니다' / 같은 페이지 '완전한 순응은 5~6년이 걸립니다'",
+            "'폭염에서의 활동을 마치고 7일이 지난 후에는 적응되지 않은 것으로 간주'",
+            "폭염에서 규칙적으로 활동하는 사람은 온열질환 위험이 낮음",
+            "활동 전 약 2컵(1/2리터), 활동 중 매 20분마다 한 컵",
+            "갈증이 날 때까지 기다리지 않기, 카페인·알코올 음료는 탈수를 증가",
+            "가장 힘든 활동은 가장 시원한 시간대, 가장 더운 시간에는 활동 강도를 낮춤",
+            "응급조치 '부르는 말에 응답이 명료하고, 의식이 뚜렷할 때에만 물을 먹입니다', 술·카페인 음료(커피) 절대 금지",
+            "자주하는 질문 '의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되는 경우에는 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요합니다'",
+            "최종 업데이트 2026-08-03"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T03:25:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch57-FIXB-editorial-review.json",
+        "contentHash": "414fce98e0cc6aa6f0fb9979fa43039916396cf87872dfa4edbcb089c0342453"
       },
       "checks": [],
       "deployment": {
@@ -62823,7 +63626,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
