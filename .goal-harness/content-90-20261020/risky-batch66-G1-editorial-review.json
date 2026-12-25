@@ -1,0 +1,371 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T09:00:24+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/aw2-022-post-serve-recovery-twenty-min-routine, /blog/aw2-023-post-serve-recovery-level-gap, /blog/aw2-024-post-serve-recovery-match-record, /blog/aw2-025-post-serve-recovery-common-mistakes (part20-quality-rewrites.ts + blog-posts-part20-overrides.js), /blog/aw-231-recovery-record (part26-quality-rewrites.ts new entry + blog-posts-aw-300.js card). Repo working tree content was confirmed identical to proposal-G.json changes.",
+  "sourceAccess": "Re-read myself with WebFetch on 2026-12-25 (KST): ITF 2026 Rules of Tennis PDF (Rules 16, 17, 18 incl. Cases 1-2, 29); Tennis Australia glossary (split step); USTA court positioning (Rita Gladstone, 2018-07-02); LTA how to play better tennis rallies (Matt Smith); NHS sprains and strains (111/999 lists and footnotes, reviewed 2024-04-23); AAOS OrthoInfo tennis injury prevention; Cleveland Clinic DOMS at /health/diseases/delayed-onset-muscle-soreness (updated 2025-12-19); NHS inform pain and injuries after exercise at nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise (updated 2024-04-29). Could not open the alternative URLs my.clevelandclinic.org/.../doms-delayed-onset-muscle-soreness and www.nhsinform.scot/.../sports-injuries/... (client errors); the URLs the post actually cites opened fine.",
+  "items": [
+    {
+      "route": "/blog/aw2-022-post-serve-recovery-twenty-min-routine",
+      "contentHash": "ee16180df614031276cb046692911b981bc6f90f4bc28357d82729b9561a425b",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "20분 시간표가 구간마다 '확인할 것'과 '근거'를 함께 보여 주고, 시간 배분은 편집부 예시라고 분명히 표시했습니다.",
+        "ITF 규칙 16·18을 원문대로 옮겨 회복 동작은 라켓이 공을 친 뒤부터라는 점을 정확히 연결했습니다.",
+        "USTA(리타 글래드스톤, 2018-07-02)·LTA(매트 스미스) 인용이 원문 문장과 일치하고, 걸음 수 같은 수치 기준이 없다는 한계를 밝혔습니다.",
+        "통증이 생기면 남은 시간과 상관없이 그날 끝낸다는 기준이 본문·요약·하이라이트·FAQ·목록 카드에서 일관됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "20분 시간표 9~14분 행 '근거' 칸",
+          "reason": "'리시버가 공을 칠 때 두 발이 막 착지하려는지'라는 시점 기준의 근거로 테니스 오스트레일리아 용어집을 들었지만, 용어집은 스플릿 스텝을 '다가오는 공의 길을 가늠하며 발을 맞추는 작은 두 발 점프'로 정의할 뿐 시점은 말하지 않습니다.",
+          "fix": "근거 칸을 '테니스 오스트레일리아 용어집(정의), 시점은 편집부 예시'처럼 나눠 표시하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "규칙 16: 서브 동작 직전 베이스라인 뒤·센터 마크와 사이드라인 가상 연장선 사이에 멈춰 섬, 라켓이 공을 치거나 헛칠 때 서브 동작 종료",
+            "규칙 18 a~d 풋폴트 조건과 '발을 조금 움직이는 것은 허용'"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "스플릿 스텝 정의"
+          ]
+        },
+        {
+          "id": "usta-positioning",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "Ready, Rally and Recover: 매번 친 뒤 베이스라인 가운데 기준 자리, 초급·중급에 적합, 리타 글래드스톤, 2018년 7월 2일"
+          ]
+        },
+        {
+          "id": "lta-rallies",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "발 앞쪽(balls of feet)과 라켓을 앞에 둔 준비 자세, 베이스라인 가운데로 복귀, LTA 전문 코치 매트 스미스"
+          ]
+        },
+        {
+          "id": "aaos-tennis",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "3~5분 준비운동(제자리 달리기·걷기 등), 각 스트레칭 30초 유지, 검토일 표시 없음"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "NHS 111 목록 6항목(매우 아프거나 악화, 붓기·멍이 많거나 악화, 체중 전혀 못 싣거나 몇 걸음 이상 못 걸음, 매우 뻣뻣·움직이기 어려움, 자가 처치 후 호전 없음, 매우 높은 체온 또는 덥거나 춥거나 떨림)을 '하나라도'로 정확히 옮김",
+            "999/A&E 목록 4항목(뚝 소리, 모양 변화·이상한 각도, 감각 없음·따끔·저림, 피부색 변화(파랑·회색은 예시) 또는 차가움)과 각주 3개(엑스레이, 직접 운전 금지·태워 달라거나 구급차, 약 지참) 일치",
+            "2024년 4월 23일 검토"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "NHS 111·999 목록과 999 각주는 2026-12-25 원문과 한 단어씩 대조해 and/or·항목 수·예시 표현이 모두 일치함. 111 머리말 'You've had an injury and'에 조건을 덧붙이지 않았음. 원문의 'urgent treatment centre' 문장과 GP 항목은 생략됐으나 좁히거나 넓히는 오류는 아님.",
+        "내부 링크 /blog/aw2-021-post-serve-recovery-beginner-checklist는 존재하며 2026-05-26T20:00 발행으로 이 글(2026-05-27T01:00)보다 앞섬.",
+        "목록 카드(title·excerpt·tags·updatedAt)가 본문과 일치하며 과장 표현 없음. faq 필드만 쓰고 본문에 FAQ 제목 없음."
+      ]
+    },
+    {
+      "route": "/blog/aw2-023-post-serve-recovery-level-gap",
+      "contentHash": "2480795dbf157ee7511d3cea15049891a519a1c511ea203939e3350ed4036264",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "실력 이름 대신 영상에 보이는 모습으로 세 단계를 나누고 단계별 과제 하나와 넘어가는 신호를 주어, 시리즈 형제 글과 겹치지 않는 각도를 잡았습니다.",
+        "ITF 규칙 18 사례 1(단식에서 앨리 뒤 서브 불가, 복식은 허용)을 원문대로 옮겼습니다.",
+        "USTA 드릴이 '초급과 중급 모두에게 맞다'는 원문 표현을 근거로 '중급이면 가운데로 안 가도 되나' 질문에 답한 점이 정확합니다.",
+        "3단계 자리 조정에 수치 기준이 없다는 점을 밝히고 코치 확인으로 남긴 점이 정직합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "highlight",
+          "reason": "하이라이트가 '입문은 착지 뒤 첫걸음…'이라고 실력 이름과 단계를 짝지어, 본문과 FAQ의 '단계는 NTRP 같은 실력 등급과 연결되지 않는다'는 설명과 어긋납니다.",
+          "fix": "'1단계는 착지 뒤 첫걸음, 2단계는 리턴 순간의 스플릿 스텝, 3단계는 코치와 함께하는 자리 조정입니다'처럼 단계 이름으로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "규칙 16: 서브 동작 직전 베이스라인 뒤·센터 마크와 사이드라인 가상 연장선 사이에 멈춰 섬, 라켓이 공을 치거나 헛칠 때 서브 동작 종료",
+            "규칙 18 a~d 풋폴트 조건과 '발을 조금 움직이는 것은 허용'",
+            "규칙 18 사례 1: 단식에서 단식·복식 사이드라인 사이 베이스라인 뒤 서브 불가, 복식은 허용"
+          ]
+        },
+        {
+          "id": "usta-positioning",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "매번 친 뒤 베이스라인 가운데 기준 자리, 초급·중급에 적합, 2018년 7월 2일"
+          ]
+        },
+        {
+          "id": "lta-rallies",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "라켓을 몸 앞에 둔 준비 자세로 베이스라인 가운데 복귀(매트 스미스)"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "스플릿 스텝 정의"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "NHS 111 목록 6항목(매우 아프거나 악화, 붓기·멍이 많거나 악화, 체중 전혀 못 싣거나 몇 걸음 이상 못 걸음, 매우 뻣뻣·움직이기 어려움, 자가 처치 후 호전 없음, 매우 높은 체온 또는 덥거나 춥거나 떨림)을 '하나라도'로 정확히 옮김",
+            "999/A&E 목록 4항목(뚝 소리, 모양 변화·이상한 각도, 감각 없음·따끔·저림, 피부색 변화(파랑·회색은 예시) 또는 차가움)과 각주 3개(엑스레이, 직접 운전 금지·태워 달라거나 구급차, 약 지참) 일치",
+            "2024년 4월 23일 검토"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "NHS 111·999 목록과 999 각주는 2026-12-25 원문과 한 단어씩 대조해 and/or·항목 수·예시 표현이 모두 일치함. 111 머리말 'You've had an injury and'에 조건을 덧붙이지 않았음. 원문의 'urgent treatment centre' 문장과 GP 항목은 생략됐으나 좁히거나 넓히는 오류는 아님.",
+        "FAQ 통증 답의 '체중을 싣지 못하는 등'은 '등'으로 요약임을 밝혀 오류로 보지 않음.",
+        "내부 링크는 aw2-021(2026-05-26T20:00 발행)뿐이며 이 글(2026-05-27T06:00)보다 앞섬. 통증 시 그날 멈춤 기준이 본문·하이라이트·FAQ·카드에서 일관됨."
+      ]
+    },
+    {
+      "route": "/blog/aw2-024-post-serve-recovery-match-record",
+      "contentHash": "ee655e59bfd0a355b1e195afc12a1936dd53091f21673937cc9846a8d1889762",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "포인트마다가 아니라 체인지오버에 세 칸만 적는 현실적인 경기 기록법과 세 경기 뒤 읽는 순서를 제시했습니다.",
+        "ITF 규칙 29의 포인트 사이 25초·엔드 교체 90초를 정확히 인용했고, 확인하지 않은 수치는 쓰지 않았습니다.",
+        "복식에서 '누가 받기로 했는지' 칸을 덧붙여 발이 늦은 것과 약속이 없었던 것을 나누게 한 점이 실용적입니다.",
+        "경기 중 통증이 생기면 그날 경기는 그만둔다는 기준이 본문·하이라이트·FAQ·카드에서 일관됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'언제 적을까' 절과 FAQ 1번",
+          "reason": "규칙 29는 엔드 교체 때 최대 90초를 주지만 '각 세트 첫 게임 뒤와 타이브레이크 중에는 쉬지 않고 엔드를 바꾼다'는 예외가 있습니다. 본문과 FAQ는 엔드를 바꿀 때마다 90초가 있는 것처럼 써서, 세트 첫 게임 뒤에도 적을 시간이 있다고 오해할 수 있습니다.",
+          "fix": "'다만 규칙 29는 각 세트 첫 게임 뒤와 타이브레이크 중에는 쉬지 않고 엔드를 바꾸게 하므로, 그때는 다음 체인지오버에 함께 적습니다'를 덧붙이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입 문단 마지막 문장",
+          "reason": "'서브 넣은 직후 회복 스텝 체크리스트]을 참고하세요'의 조사가 받침 없는 말 뒤에 '을'로 쓰여 어색합니다.",
+          "fix": "'체크리스트를 참고하세요'로 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "규칙 29a: 포인트 사이 최대 25초, 엔드 교체 최대 90초(세트 첫 게임 뒤·타이브레이크 중은 휴식 없이 교체, 세트 휴식 120초)"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "스플릿 스텝 정의"
+          ]
+        },
+        {
+          "id": "usta-positioning",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "친 뒤 베이스라인 가운데 기준 자리로 복귀, 2018년 7월 2일"
+          ]
+        },
+        {
+          "id": "lta-rallies",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "베이스라인 가운데 준비 자세로 복귀(매트 스미스)"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "NHS 111 목록 6항목(매우 아프거나 악화, 붓기·멍이 많거나 악화, 체중 전혀 못 싣거나 몇 걸음 이상 못 걸음, 매우 뻣뻣·움직이기 어려움, 자가 처치 후 호전 없음, 매우 높은 체온 또는 덥거나 춥거나 떨림)을 '하나라도'로 정확히 옮김",
+            "999/A&E 목록 4항목(뚝 소리, 모양 변화·이상한 각도, 감각 없음·따끔·저림, 피부색 변화(파랑·회색은 예시) 또는 차가움)과 각주 3개(엑스레이, 직접 운전 금지·태워 달라거나 구급차, 약 지참) 일치",
+            "2024년 4월 23일 검토"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "NHS 111·999 목록과 999 각주는 2026-12-25 원문과 한 단어씩 대조해 and/or·항목 수·예시 표현이 모두 일치함. 111 머리말 'You've had an injury and'에 조건을 덧붙이지 않았음. 원문의 'urgent treatment centre' 문장과 GP 항목은 생략됐으나 좁히거나 넓히는 오류는 아님.",
+        "내부 링크 aw2-021(2026-05-26T20:00)은 이 글(2026-05-27T11:00)보다 앞섬. 기록표의 두 줄은 '가상'으로 표시됨."
+      ]
+    },
+    {
+      "route": "/blog/aw2-025-post-serve-recovery-common-mistakes",
+      "contentHash": "444784d11127c1563e81f0f00043a3d2bc512e405493680ca86ba0aef49a21aa",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "실수 7가지를 규칙 문제·발 순서·기록과 몸 관리로 나누고 고치는 순서를 제시해, 제목(7가지와 고치는 순서)과 본문이 정확히 맞습니다.",
+        "1·2번 실수를 ITF 규칙 16·18과 규칙 18 사례 1 원문에 정확히 대응시켰습니다.",
+        "관찰에 기반한 '왜 문제인가'는 편집부 관찰로, 순서는 편집부 권고로 표시해 근거와 의견을 구분했습니다.",
+        "통증 참기를 실수 목록에 넣고 '순서와 상관없이 언제나 먼저'라고 한 점이 일관됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "실수 표 4번 행 '근거' 칸과 '발 순서 실수' 절",
+          "reason": "'리시버가 공을 칠 무렵에 맞춰 작게 한 번'이라는 시점의 근거를 테니스 오스트레일리아 용어집으로 들었지만, 용어집은 동작의 정의만 있고 시점은 없습니다(본문은 '정의처럼… 이므로 맞춥니다'로 추론).",
+          "fix": "근거 칸에 '용어집(정의), 시점은 편집부 해석'을 함께 표시하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "규칙 16: 서브 동작 직전 베이스라인 뒤·센터 마크와 사이드라인 가상 연장선 사이에 멈춰 섬, 라켓이 공을 치거나 헛칠 때 서브 동작 종료",
+            "규칙 18 a~d 풋폴트 조건과 '발을 조금 움직이는 것은 허용'",
+            "규칙 18 사례 1: 단식에서 앨리 뒤 서브 불가, 복식은 허용"
+          ]
+        },
+        {
+          "id": "usta-positioning",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "매번 친 뒤 베이스라인 가운데 기준 자리, 2018년 7월 2일"
+          ]
+        },
+        {
+          "id": "lta-rallies",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "발 앞쪽에 무게, 라켓을 몸 앞에 둔 준비 자세, 베이스라인 가운데 복귀(매트 스미스)"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "스플릿 스텝 정의"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "NHS 111 목록 6항목(매우 아프거나 악화, 붓기·멍이 많거나 악화, 체중 전혀 못 싣거나 몇 걸음 이상 못 걸음, 매우 뻣뻣·움직이기 어려움, 자가 처치 후 호전 없음, 매우 높은 체온 또는 덥거나 춥거나 떨림)을 '하나라도'로 정확히 옮김",
+            "999/A&E 목록 4항목(뚝 소리, 모양 변화·이상한 각도, 감각 없음·따끔·저림, 피부색 변화(파랑·회색은 예시) 또는 차가움)과 각주 3개(엑스레이, 직접 운전 금지·태워 달라거나 구급차, 약 지참) 일치",
+            "2024년 4월 23일 검토"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "NHS 111·999 목록과 999 각주는 2026-12-25 원문과 한 단어씩 대조해 and/or·항목 수·예시 표현이 모두 일치함. 111 머리말 'You've had an injury and'에 조건을 덧붙이지 않았음. 원문의 'urgent treatment centre' 문장과 GP 항목은 생략됐으나 좁히거나 넓히는 오류는 아님.",
+        "'공을 치기 전부터 몸이 앞으로 나가는 습관은… 규칙 문제'라는 문장은 걷기·밟기를 뜻하는 맥락이고 FAQ가 규칙 18을 정확히 설명하므로 감점하지 않음. 규칙 18 사례 2(한 발 또는 두 발이 지면에서 떨어져도 됨)를 FAQ 1번에 덧붙이면 더 명확해짐.",
+        "내부 링크 aw2-021(2026-05-26T20:00)은 이 글(2026-05-27T16:00)보다 앞섬. 목록 카드 제목·요약이 본문 7가지와 일치."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T09:00:24+09:00",
+  "postReviewEdits": []
+}

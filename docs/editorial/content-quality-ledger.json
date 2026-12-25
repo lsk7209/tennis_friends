@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:42:16.560Z",
+  "updatedAt": "2026-12-25T00:15:37.562Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -15674,12 +15674,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part11-article-writer-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 66 aw author H (executor); Risky batch 66 fix author (executor)",
+      "readerQuestion": "여성 동호인이 어깨 부담을 관리할 때 초보와 중급자는 무엇을 다르게 봐야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "1438b95f1531f0a5edee6ffcf9a65f509ab6035d097dc73b7dec89c8604fc126",
@@ -15689,18 +15689,79 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d8f370e5b9c87c9143bc21e52d52dad81c40d31e1089a55c32b90be85f105a7d",
-        "scores": {},
-        "score": null,
+        "contentHash": "53b5b3a37a3368d8c9674bc0447fef3160109769d1eb1c8a3a3d0a58b481620b",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "GP: 악화되거나 2주 지나도 나아지지 않음, 팔·어깨 움직이기 매우 어려움",
+            "긴급 GP/111 9항목",
+            "Do/Don't: 완전히 쓰지 않으면 회복 방해, 악화 동작 피하기, 스스로 만든 고강도 운동·무거운 기구 금지, 6~8주 어깨 운동"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/shoulder/shoulder-impingementrotator-cuff-tendinitis",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "수영·야구·테니스·배구 젊은 선수 위험, 반복 들기·머리 위 작업자",
+            "앞·옆 통증, 밤에 가장 심함",
+            "대개 비수술 초기 치료, 휴식·머리 위 동작 피하기 등 활동 조정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "팔꿈치·어깨·손목 부상은 빠르고 반복적인 스윙으로 인한 과사용",
+            "코치에게 배우기",
+            "플레이 스타일과 신체 능력에 맞는 라켓",
+            "부상 시 경기 중단"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/sports-injury-prevention/tennis-injury-prevention",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "3~5분 데우기, 30초 스트레칭"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "점차 늘리기, 피로·근육통·통증은 운동하지 않을 이유"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:15:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json",
+        "contentHash": "53b5b3a37a3368d8c9674bc0447fef3160109769d1eb1c8a3a3d0a58b481620b"
       },
       "checks": [],
       "deployment": {
@@ -15714,7 +15775,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -18086,12 +18147,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part11-article-writer-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 66 aw author H (executor); Risky batch 66 fix author (executor)",
+      "readerQuestion": "동호회 경기 중 백핸드를 칠 때 허리가 신경 쓰이면 언제 무엇을 확인하고 언제 멈춰야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "403fde2c2d44ad279c2cb3434403fad1e15c8534183176099a0b2e7c097006d0",
@@ -18101,18 +18162,91 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "076eaf4e4f48bd4bbc017ad834286406a501a323902129e977bc4bae5fb26ac8",
-        "scores": {},
-        "score": null,
+        "contentHash": "15b426f828b8a662d94513decf0eb43f785ea595b52253b2b81e99fe0e1c84a1",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "제29조 90초 엔드 교체, 120초 세트 휴식, 첫 게임 뒤·타이브레이크 연속",
+            "체력 회복용 추가 시간 없음",
+            "3분 메디컬 타임아웃",
+            "주최 측이 ITF 승인으로 시간 연장 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/back-pain/",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "GP 8항목",
+            "긴급 GP/111 2항목",
+            "999 7항목과 각주",
+            "얼음팩·온찜질, 활동 유지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "허리 부상 원인(회전, 서브의 회전·신전·측면 굴곡)",
+            "코치",
+            "부상 시 경기 중단, 완전 회복 뒤 복귀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/sports-injury-prevention/tennis-injury-prevention",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "3~5분 데우기·30초 스트레칭",
+            "하드 코트 뒤꿈치 깔창"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "피로·심한 근육통·통증은 운동하지 않을 이유"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "반동 없이, 통증 아닌 당김",
+            "허리 포함 큰 근육 양쪽"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:15:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json",
+        "contentHash": "15b426f828b8a662d94513decf0eb43f785ea595b52253b2b81e99fe0e1c84a1"
       },
       "checks": [],
       "deployment": {
@@ -18126,7 +18260,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -18643,12 +18777,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part11-article-writer-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 66 aw author H (executor); Risky batch 66 fix author (executor)",
+      "readerQuestion": "무릎이 신경 쓰이는 동호인이 스플릿스텝을 20분 연습에 넣으려면 어떤 순서와 강도로 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "2984060d32fa4f7e4639d1ca6b9dbaa81c417c95ded3e9ef6312a7ef9f320860",
@@ -18658,18 +18792,92 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "dce60d9f62d1961a02a8119bce850f524bdfc9dd872acdff2917ff39c7ace690",
-        "scores": {},
-        "score": null,
+        "contentHash": "41d85e8de63e74254bd6d337c244fdb8be2d56475bae4f61f95c55d4684dec22",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "111 목록 5항목(감염 항목 and 조건 포함)",
+            "GP: 몇 주 안에 나아지지 않음",
+            "자가 관리: 체중 덜 싣기, 2~3시간마다 최대 20분 얼음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "피로·심한 근육통·통증은 운동하지 않을 이유",
+            "천천히 시작해 횟수·강도·시간 점차 늘리기",
+            "정기적으로 쉬는 날"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/sports-injury-prevention/tennis-injury-prevention",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "3~5분 팔벌려뛰기·제자리 걷기/달리기 후 스트레칭",
+            "지지력 있는 신발(발목 부상 예방)",
+            "시멘트·아스팔트·합성 코트 피하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "스트레칭은 워밍업이 아님",
+            "반동 없이",
+            "통증이 아닌 당김까지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "자격 코치에게 배우기",
+            "부상·질병 시 경기 중단",
+            "완전히 회복한 뒤 복귀",
+            "1999 작성·2008 개정 재발행"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "'Split step as partner hits the ball' 코칭 포인트(발리 활동 3회)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:15:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json",
+        "contentHash": "41d85e8de63e74254bd6d337c244fdb8be2d56475bae4f61f95c55d4684dec22"
       },
       "checks": [],
       "deployment": {
@@ -18683,7 +18891,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -21692,12 +21900,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part11-article-writer-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 66 serve-recovery author G (executor); Risky batch 66 fix author (executor)",
+      "readerQuestion": "테니스 친 다음날 근육통 위험을 낮추려면 무엇을 확인하고, 어떻게 기록하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c09f06183b8b6db01f13f9388081d651007394097931f52d928380278db32029",
@@ -21707,18 +21915,74 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d1bed6fc1347f52659e222ae9f96d11971dd653fb6b1e80183bd64e951df8e83",
-        "scores": {},
-        "score": null,
+        "contentHash": "3b06284029f518101cf370f19e88d061372ce173ee5cd6302198d159dfe730b2",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "1~3일 시작, 5일 넘는 경우 드묾",
+            "늘 막을 수는 없지만 준비운동·서서히 적응·정리운동으로 위험 낮춤",
+            "휴식이 보통 최선, 일상 움직임 괜찮음, 아픈 근육으로 강한 운동 피하기",
+            "냉온·마사지·폼롤러·진통제(자주 쓰지 않기)·마그네슘(먼저 상담)·수분",
+            "진단 절 'But visit a provider...' 문장",
+            "쉬어도 나아지지 않으면 진료, 4개 목록",
+            "2025-12-19 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "며칠 쑤시는 것은 정상, 2~5일",
+            "며칠 기다리는 편이 보통 낫다",
+            "부상은 보통 바로, 때로 몇 시간 뒤",
+            "5일 넘거나 심해지면 GP",
+            "2024-04-29 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "3~5분 데우기, 30초 스트레칭(링크 경로 정상 열림)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "부상 의심 시 진료 신호 페이지",
+            "2024-04-23 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:15:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json",
+        "contentHash": "3b06284029f518101cf370f19e88d061372ce173ee5cd6302198d159dfe730b2"
       },
       "checks": [],
       "deployment": {
@@ -21732,7 +21996,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -22347,12 +22611,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part11-article-writer-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 66 aw author H (executor); Risky batch 66 fix author (executor)",
+      "readerQuestion": "킥서브를 연습하기 전에 허리 상태를 어떻게 확인하고 어떤 순서로 연습을 올려야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "87a7c5921bf5bb545777f3a19a4ac5ffa8800c2ca82eb5fbd7da34f37991c0cc",
@@ -22362,18 +22626,92 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ee25ae695cd19a33eac205efd1dc4d30e2272196fc2a2a0bb21222eb61f3785d",
-        "scores": {},
-        "score": null,
+        "contentHash": "82e05fdf21c1589af29801864b9e8eeecad9a8b849ac19e9a9716495cadc68d8",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/back-pain/",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "GP 8항목",
+            "긴급 GP/111 2항목과 'You have back pain and:' 머리말",
+            "999 7항목과 운전·약 각주",
+            "자가 관리: 몇 주 안에 저절로 나아짐, 활동 유지, 오래 눕지 않기, 운동 중 악화 시 멈추고 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "그라운드스트로크 회전과 서브의 회전·신전·측면 굴곡 조합으로 허리 부상·통증 흔함",
+            "코치에게 배우기",
+            "부상·질병 시 경기 중단"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/sports-injury-prevention/tennis-injury-prevention",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "3~5분 데우기, 30초 스트레칭",
+            "서브·오버헤드 때 허리를 불필요하게 젖히지 말고 무릎 굽히고 뒤꿈치 들기",
+            "하드 코트 허리 부상 예방 뒤꿈치 깔창"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "피로·심한 근육통·통증은 운동하지 않을 이유"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "워밍업이 아님",
+            "반동 없이, 통증 아닌 당김",
+            "큰 근육(종아리·허벅지·엉덩이·허리·목·어깨), 양쪽 모두"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--serve.html",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "토스 위치",
+            "중급자 무릎 굽힘 시작",
+            "회전에 컨티넨털 그립"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:15:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json",
+        "contentHash": "82e05fdf21c1589af29801864b9e8eeecad9a8b849ac19e9a9716495cadc68d8"
       },
       "checks": [],
       "deployment": {
@@ -22387,7 +22725,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -23302,12 +23640,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part11-article-writer-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 66 aw author H (executor); Risky batch 66 fix author (executor)",
+      "readerQuestion": "동호회 경기에서 스플릿스텝을 하다 무릎이 신경 쓰이면 경기 전·중·후에 무엇을 확인하고 언제 멈춰야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "ab9767af0d32a3caa746f71cf00e5f6408c5a2dc682a1ac9d56ed1b68ee53e7f",
@@ -23317,18 +23655,86 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "110c9538e316dbd0821d43e59bf25d80be54c0a4e2c7c555cab68a6492b16abd",
-        "scores": {},
-        "score": null,
+        "contentHash": "e95b2b39474ddda5808a0743bab06c5c2cccdf9f3845e1fb90ae627de8da9ac7",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/knee-pain/",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "111 목록 5항목",
+            "GP 몇 주",
+            "자가 관리",
+            "원인표: 염좌·좌상(overstretching, overusing or twisting, often during exercise), 건염(between kneecap and shin, often caused by repetitive running or jumping)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "제29조 90초·120초·연속 진행·추가 시간 없음·3분 메디컬 타임아웃"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/sports-injury-prevention/tennis-injury-prevention",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "지지력 있는 신발, 딱딱한 코트 피하기, 3~5분 데우기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sma.org.au/resources-advice/tennis",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "코트 바닥 점검",
+            "코치",
+            "부상 시 경기 중단, 완전 회복 뒤 복귀"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "피로·심한 근육통·통증은 운동하지 않을 이유"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-25T09:15:01+09:00",
+          "claims": [
+            "'Split step as partner hits the ball'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:15:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-FIX-editorial-review.json",
+        "contentHash": "e95b2b39474ddda5808a0743bab06c5c2cccdf9f3845e1fb90ae627de8da9ac7"
       },
       "checks": [],
       "deployment": {
@@ -23342,7 +23748,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -26640,9 +27046,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part20-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 66 serve-recovery author G (executor)",
+      "readerQuestion": "서브 뒤 회복 스텝을 한 번의 20분 연습 안에서 어떤 순서로 연습하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "818564f57adcd889eb3347de28120c25f7d4cb67f4f6153d45844e597a8a9ad3",
@@ -26652,18 +27058,84 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3c8722746d4b416482b50801cbec1c2ce168fa07ebb5ef400d0fba711881de70",
-        "scores": {},
-        "score": null,
+        "contentHash": "ee16180df614031276cb046692911b981bc6f90f4bc28357d82729b9561a425b",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "규칙 16: 서브 동작 직전 베이스라인 뒤·센터 마크와 사이드라인 가상 연장선 사이에 멈춰 섬, 라켓이 공을 치거나 헛칠 때 서브 동작 종료",
+            "규칙 18 a~d 풋폴트 조건과 '발을 조금 움직이는 것은 허용'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "스플릿 스텝 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "Ready, Rally and Recover: 매번 친 뒤 베이스라인 가운데 기준 자리, 초급·중급에 적합, 리타 글래드스톤, 2018년 7월 2일"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "발 앞쪽(balls of feet)과 라켓을 앞에 둔 준비 자세, 베이스라인 가운데로 복귀, LTA 전문 코치 매트 스미스"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "3~5분 준비운동(제자리 달리기·걷기 등), 각 스트레칭 30초 유지, 검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "NHS 111 목록 6항목(매우 아프거나 악화, 붓기·멍이 많거나 악화, 체중 전혀 못 싣거나 몇 걸음 이상 못 걸음, 매우 뻣뻣·움직이기 어려움, 자가 처치 후 호전 없음, 매우 높은 체온 또는 덥거나 춥거나 떨림)을 '하나라도'로 정확히 옮김",
+            "999/A&E 목록 4항목(뚝 소리, 모양 변화·이상한 각도, 감각 없음·따끔·저림, 피부색 변화(파랑·회색은 예시) 또는 차가움)과 각주 3개(엑스레이, 직접 운전 금지·태워 달라거나 구급차, 약 지참) 일치",
+            "2024년 4월 23일 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:00:24+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json",
+        "contentHash": "ee16180df614031276cb046692911b981bc6f90f4bc28357d82729b9561a425b"
       },
       "checks": [],
       "deployment": {
@@ -26677,7 +27149,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -26691,9 +27163,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part20-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 66 serve-recovery author G (executor)",
+      "readerQuestion": "서브 뒤 회복에서 입문자와 중급자는 무엇을 다르게 연습해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "618bb7f26e18daf43ca8d02bed8f43e61b1b82a4fb02ff4e2ed76df878579572",
@@ -26703,18 +27175,76 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f904721c6e82901f0800c2e3f2916ba1b1760c112b09fef831389a274508d8fe",
-        "scores": {},
-        "score": null,
+        "contentHash": "2480795dbf157ee7511d3cea15049891a519a1c511ea203939e3350ed4036264",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "규칙 16: 서브 동작 직전 베이스라인 뒤·센터 마크와 사이드라인 가상 연장선 사이에 멈춰 섬, 라켓이 공을 치거나 헛칠 때 서브 동작 종료",
+            "규칙 18 a~d 풋폴트 조건과 '발을 조금 움직이는 것은 허용'",
+            "규칙 18 사례 1: 단식에서 단식·복식 사이드라인 사이 베이스라인 뒤 서브 불가, 복식은 허용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "매번 친 뒤 베이스라인 가운데 기준 자리, 초급·중급에 적합, 2018년 7월 2일"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "라켓을 몸 앞에 둔 준비 자세로 베이스라인 가운데 복귀(매트 스미스)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "스플릿 스텝 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "NHS 111 목록 6항목(매우 아프거나 악화, 붓기·멍이 많거나 악화, 체중 전혀 못 싣거나 몇 걸음 이상 못 걸음, 매우 뻣뻣·움직이기 어려움, 자가 처치 후 호전 없음, 매우 높은 체온 또는 덥거나 춥거나 떨림)을 '하나라도'로 정확히 옮김",
+            "999/A&E 목록 4항목(뚝 소리, 모양 변화·이상한 각도, 감각 없음·따끔·저림, 피부색 변화(파랑·회색은 예시) 또는 차가움)과 각주 3개(엑스레이, 직접 운전 금지·태워 달라거나 구급차, 약 지참) 일치",
+            "2024년 4월 23일 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:00:24+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json",
+        "contentHash": "2480795dbf157ee7511d3cea15049891a519a1c511ea203939e3350ed4036264"
       },
       "checks": [],
       "deployment": {
@@ -26728,7 +27258,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -26742,9 +27272,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part20-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 66 serve-recovery author G (executor)",
+      "readerQuestion": "동호회 경기 중 서브 뒤 회복이 늦는 장면을 언제, 어떻게 기록해야 다음 연습에 쓸 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "89c3dafae139be8a931b938a6ec339c13a47370a6d54f1c12aa7ff40e01b697f",
@@ -26754,18 +27284,74 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "b6d7a3977d0f550bd6da31aacfaba88fca36187f486d391f6924943170006df7",
-        "scores": {},
-        "score": null,
+        "contentHash": "ee655e59bfd0a355b1e195afc12a1936dd53091f21673937cc9846a8d1889762",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "규칙 29a: 포인트 사이 최대 25초, 엔드 교체 최대 90초(세트 첫 게임 뒤·타이브레이크 중은 휴식 없이 교체, 세트 휴식 120초)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "스플릿 스텝 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "친 뒤 베이스라인 가운데 기준 자리로 복귀, 2018년 7월 2일"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "베이스라인 가운데 준비 자세로 복귀(매트 스미스)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "NHS 111 목록 6항목(매우 아프거나 악화, 붓기·멍이 많거나 악화, 체중 전혀 못 싣거나 몇 걸음 이상 못 걸음, 매우 뻣뻣·움직이기 어려움, 자가 처치 후 호전 없음, 매우 높은 체온 또는 덥거나 춥거나 떨림)을 '하나라도'로 정확히 옮김",
+            "999/A&E 목록 4항목(뚝 소리, 모양 변화·이상한 각도, 감각 없음·따끔·저림, 피부색 변화(파랑·회색은 예시) 또는 차가움)과 각주 3개(엑스레이, 직접 운전 금지·태워 달라거나 구급차, 약 지참) 일치",
+            "2024년 4월 23일 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:00:24+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json",
+        "contentHash": "ee655e59bfd0a355b1e195afc12a1936dd53091f21673937cc9846a8d1889762"
       },
       "checks": [],
       "deployment": {
@@ -26779,7 +27365,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -26793,9 +27379,9 @@
         "src/data/blog-posts-aw-part12.js",
         "src/data/blog-posts-part20-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 66 serve-recovery author G (executor)",
+      "readerQuestion": "서브 뒤 회복 스텝에서 동호인이 자주 하는 실수는 무엇이고, 어떤 순서로 고치면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d663cea7ad67ce0228d4cb3375c95df395068c6344260028e3983ba98216887d",
@@ -26805,18 +27391,76 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "65765ee7b743706f818034e36029fa4fd6e74e682741720370e884e3d7b94ce3",
-        "scores": {},
-        "score": null,
+        "contentHash": "444784d11127c1563e81f0f00043a3d2bc512e405493680ca86ba0aef49a21aa",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "규칙 16: 서브 동작 직전 베이스라인 뒤·센터 마크와 사이드라인 가상 연장선 사이에 멈춰 섬, 라켓이 공을 치거나 헛칠 때 서브 동작 종료",
+            "규칙 18 a~d 풋폴트 조건과 '발을 조금 움직이는 것은 허용'",
+            "규칙 18 사례 1: 단식에서 앨리 뒤 서브 불가, 복식은 허용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "매번 친 뒤 베이스라인 가운데 기준 자리, 2018년 7월 2일"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "발 앞쪽에 무게, 라켓을 몸 앞에 둔 준비 자세, 베이스라인 가운데 복귀(매트 스미스)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "스플릿 스텝 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T08:59:00+09:00",
+          "claims": [
+            "NHS 111 목록 6항목(매우 아프거나 악화, 붓기·멍이 많거나 악화, 체중 전혀 못 싣거나 몇 걸음 이상 못 걸음, 매우 뻣뻣·움직이기 어려움, 자가 처치 후 호전 없음, 매우 높은 체온 또는 덥거나 춥거나 떨림)을 '하나라도'로 정확히 옮김",
+            "999/A&E 목록 4항목(뚝 소리, 모양 변화·이상한 각도, 감각 없음·따끔·저림, 피부색 변화(파랑·회색은 예시) 또는 차가움)과 각주 3개(엑스레이, 직접 운전 금지·태워 달라거나 구급차, 약 지참) 일치",
+            "2024년 4월 23일 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:00:24+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch66-G1-editorial-review.json",
+        "contentHash": "444784d11127c1563e81f0f00043a3d2bc512e405493680ca86ba0aef49a21aa"
       },
       "checks": [],
       "deployment": {
@@ -26830,7 +27474,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
