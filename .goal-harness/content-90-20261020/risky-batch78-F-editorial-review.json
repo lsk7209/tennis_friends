@@ -1,0 +1,497 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T06:54:53+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "Delta round (fix round 1): /blog/jannik-sinner, /blog/novak-djokovic, /blog/taylor-fritz, /blog/daniil-medvedev — branch content/risky-batch-78 working tree, src/app/blog/<slug>/page.tsx(렌더 원본)와 src/data/blog-content/part1.ts 사본, src/data/players/male.ts 대조",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ATP Fritz·Sinner·Medvedev 바이오, ATP sinner-2026-season-recap, djokovic-beijing-2026-title-count, djokovic-olympics-2024-big-titles-kings, djokovic-medvedev-us-open-2021-final, alcaraz-djokovic-wimbledon-2023-sunday-final, medvedev-number-one-profile, sinner-fritz-nitto-atp-finals-sunday-2, fritz-tirante-stockholm-2026-final-saturday, year-end-pif-atp-rankings-2026-release; 롤랑가로스 Sinner·Fritz·Medvedev 선수 페이지; ausopen.com 2024 결승 기사; usopen.org 2026-08-28 Fritz 기사; USTA 2022 인디언웰스 기사. 일부 ATP 페이지는 WebFetch 저장본(retrieved_at 2026-11~12월)으로 열렸습니다. 열지 못한 출처 없음. 조코비치 10월 7일 이후 추가 타이틀 여부는 웹 검색으로만 확인(발견 없음).",
+  "items": [
+    {
+      "route": "/blog/jannik-sinner",
+      "contentHash": "271c974b1bd30d97901d367fcdf0ee5118dab4b2ba479c13bc94ffddc3afff6e",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 회차 거부권 사유였던 세계 1위 주수가 'ATP 2026년 10월 7일 시즌 결산 기사 기준 92주'로 고쳐졌고, 표와 FAQ 모두 날짜와 출처 링크가 붙었습니다.",
+        "그랜드슬램 5회(2024·2025 호주오픈, 2024 US오픈, 2025·2026 윔블던), ATP 파이널스 2024·2025, 투어 타이틀 30개, 2024 호주오픈 결승 스코어·3시간 44분이 공식 자료와 일치합니다.",
+        "스키 경력의 효과를 단정하지 않고 바이오 사실만 남기는 등 공식 기록과 편집부 관찰을 분명히 나눴습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "작성자 표시줄(AuthorByline)·BlogPosting 구조화 데이터",
+          "reason": "이전 회차 지적이 그대로 남아 있습니다. 본문은 2026년 10~12월 기록과 '2026년 12월 25일 확인'을 담는데 Article에는 date=\"2026-01-24\"만 넘겨 화면 게시일과 schema에 수정일(dateModified)이 없습니다. blog-posts.js 목록 날짜와도 다릅니다.",
+          "fix": "Article에 수정일(2026-12-25)을 넘겨 AuthorByline '수정일'과 BlogPosting dateModified가 나오게 하고, 목록 날짜와 맞추세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "경기 영상 볼 때 쓰는 관찰 기록표",
+          "reason": "기록표가 1세트·2세트 두 칸뿐이라 글이 예로 든 5세트 그랜드슬램 결승을 보며 채우기 어렵습니다(이전 회차 지적 미수정).",
+          "fix": "세트 칸을 5세트까지 늘리거나 '세트 __' 빈칸 형식으로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "경기 스타일: 편집부 관찰 / 공식 기록 표",
+          "reason": "관찰이 특정 경기 장면과 연결되지 않고, '2026년 12월 기준' 글인데 ATP 시즌 결산 기사가 적은 '7월 윔블던 이후 무릎 부상 치료로 시즌 조기 종료' 사실이 빠져 있습니다(이전 회차 지적 미수정).",
+          "fix": "관찰마다 확인 가능한 경기(대회·라운드·날짜)를 하나씩 붙이고, 2026년 시즌이 윔블던 우승 뒤 무릎 치료로 끝났다는 점을 시즌 결산 기사 출처와 함께 한 줄 넣으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "요약 상자·경기 스타일 서두·aside",
+          "reason": "선수 글마다 같은 서두 문장, 같은 면책 문장, 거의 같은 연습 문형이 되풀이되어 기계적으로 읽힙니다(이전 회차 지적 미수정).",
+          "fix": "선수마다 서두와 연습 포인트 도입 문장을 그 선수의 기록·관찰에 맞게 다시 쓰세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "상단 히어로(설명문·태그 배지)",
+          "reason": "히어로 설명문이 여전히 text-blue-100(#dbeafe)이고 배경은 from-blue-600 via-purple-600입니다. blue-600 위 대비 약 4.24:1, purple-600 위 약 4.41:1로 4.5:1에 못 미치고, bg-white/20 배지 위 흰 글씨도 약 3.6:1입니다(이전 회차 지적 미수정).",
+          "fix": "설명문을 text-white로 바꾸거나 히어로 배경을 from-blue-700 via-purple-700처럼 어둡게 하고, 배지 배경을 진하게 해 4.5:1 이상을 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-sinner-recap-2026",
+          "url": "https://www.atptour.com/en/news/sinner-2026-season-recap",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2026년 10월 7일 기준 세계 1위 통산 92주",
+            "2026년 다섯 번째 그랜드슬램(윔블던)",
+            "무릎 부상 치료로 시즌 조기 종료"
+          ]
+        },
+        {
+          "id": "atp-sinner-bio",
+          "url": "https://www.atptour.com/en/players/jannik-sinner/s0ag/bio",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2026년 9월 18일 갱신",
+            "2024년 6월 22세 이탈리아 최초 세계 1위",
+            "그랜드슬램 5회 목록",
+            "ATP 파이널스 2024·2025",
+            "마스터스 1000 9개 대회 모두 우승, 목록상 10회",
+            "오픈 시대 이탈리아 최다 30개 타이틀",
+            "8~12세 스키 챔피언, 13세 보르디게라"
+          ]
+        },
+        {
+          "id": "rg-sinner",
+          "url": "https://www.rolandgarros.com/en-us/players/39723-j.sinner",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2001년생, 산 칸디도 출생, 1.9m, 오른손, 양손 백핸드(본문 설명), 코치 바뇨치·케이힐"
+          ]
+        },
+        {
+          "id": "ao-2024-final",
+          "url": "https://ausopen.com/articles/news/sinner-winner-italian-takes-first-major-ao-2024",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2024년 1월 28일 3-6, 3-6, 6-4, 6-4, 6-3, 3시간 44분, 두 세트 뒤진 뒤 역전"
+          ]
+        },
+        {
+          "id": "atp-yearend-2026",
+          "url": "https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2026년 11월 23일 연말 랭킹: 즈베레프 1위, 시너 2위, 알카라스 3위, 메드베데프 5위, 프리츠 9위, 조코비치 12위"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "마스터스 1000 '10회'는 ATP 바이오가 'including'으로 나열한 10개 대회를 센 숫자입니다. 2025년까지 5회+2026년 5회로 맞고, 시즌 결산 기사가 7월 윔블던이 마지막 출전이라고 적어 그 뒤 추가 우승도 없습니다.",
+        "92주는 날짜(2026년 10월 7일)를 붙여 적었으므로 이후 변동 가능성은 표기로 해결됐습니다.",
+        "내부 링크 /players/jannik-sinner, /utility/match-video-review-template 모두 저장소에 있습니다. part1.ts 사본도 page.tsx와 같은 수정이 반영돼 있습니다."
+      ]
+    },
+    {
+      "route": "/blog/novak-djokovic",
+      "contentHash": "12a4d9e94fffc9adf97ed7c31611d6b348e22dd4a01219d648781350f259beed",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 거부권 사유였던 타이틀 순위가 '지미 코너스(109개), 로저 페더러(103개)에 이어 3위'로 고쳐져 ATP 2026년 10월 7일 기사의 타이틀 순위표와 일치합니다.",
+        "레이버 문장이 '1969년 로드 레이버 이후 남자 선수로는 처음'으로 고쳐져 ATP 2021년 US오픈 결승 기사 문구('first man since Rod Laver in 1969')와 맞습니다.",
+        "24회·40회·7회·102개, 2024 파리 올림픽 금메달(상대 알카라스)과 '커리어 골든 슬램' 표현이 모두 ATP 기사 원문에 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "작성자 표시줄(AuthorByline)·BlogPosting 구조화 데이터",
+          "reason": "이전 회차 지적이 그대로 남아 있습니다. 본문은 2026년 10~12월 기록과 '2026년 12월 25일 확인'을 담는데 Article에는 date=\"2026-01-24\"만 넘겨 화면 게시일과 schema에 수정일(dateModified)이 없습니다. blog-posts.js 목록 날짜와도 다릅니다.",
+          "fix": "Article에 수정일(2026-12-25)을 넘겨 AuthorByline '수정일'과 BlogPosting dateModified가 나오게 하고, 목록 날짜와 맞추세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "경기 영상 볼 때 쓰는 관찰 기록표",
+          "reason": "기록표가 1세트·2세트 두 칸뿐이라 글이 예로 든 5세트 그랜드슬램 결승을 보며 채우기 어렵습니다(이전 회차 지적 미수정).",
+          "fix": "세트 칸을 5세트까지 늘리거나 '세트 __' 빈칸 형식으로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "경기 스타일: 편집부 관찰 / 연습 포인트 1·기록표 첫 행",
+          "reason": "리턴 깊이·루틴·중앙 복귀 관찰에 근거 경기가 없고, 기록표의 '서비스 라인 뒤쪽 절반'이 연습 포인트의 '서비스 라인과 베이스라인 사이 뒤쪽 절반'과 표현이 달라 헷갈립니다(이전 회차 지적 미수정).",
+          "fix": "관찰마다 확인 가능한 경기(대회·라운드·날짜)를 붙이고, 기록표 문구를 '서비스 라인과 베이스라인 사이 뒤쪽 절반'으로 통일하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "요약 상자·경기 스타일 서두·aside",
+          "reason": "선수 글마다 같은 서두 문장, 같은 면책 문장, 거의 같은 연습 문형이 되풀이되어 기계적으로 읽힙니다(이전 회차 지적 미수정).",
+          "fix": "선수마다 서두와 연습 포인트 도입 문장을 그 선수의 기록·관찰에 맞게 다시 쓰세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "상단 히어로(설명문·태그 배지)",
+          "reason": "히어로 설명문이 여전히 text-blue-100(#dbeafe)이고 배경은 from-blue-600 via-purple-600입니다. blue-600 위 대비 약 4.24:1, purple-600 위 약 4.41:1로 4.5:1에 못 미치고, bg-white/20 배지 위 흰 글씨도 약 3.6:1입니다(이전 회차 지적 미수정).",
+          "fix": "설명문을 text-white로 바꾸거나 히어로 배경을 from-blue-700 via-purple-700처럼 어둡게 하고, 배지 배경을 진하게 해 4.5:1 이상을 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-djokovic-beijing-2026",
+          "url": "https://www.atptour.com/en/news/djokovic-beijing-2026-title-count",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2026년 10월 7일 기준 투어 타이틀 102개",
+            "코너스 109개·페더러 103개 다음 3위(기사 순위표 '3) Novak Djokovic')",
+            "그랜드슬램 24·마스터스 1000 40·ATP 파이널스 7"
+          ]
+        },
+        {
+          "id": "atp-djokovic-olympics-2024",
+          "url": "https://www.atptour.com/en/news/djokovic-olympics-2024-big-titles-kings",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2024년 8월 4일 파리 올림픽 금메달, 상대 알카라스, 첫 올림픽 금메달",
+            "'completed the Career Golden Slam' 문구"
+          ]
+        },
+        {
+          "id": "atp-usopen-2021-final",
+          "url": "https://www.atptour.com/en/news/djokovic-medvedev-us-open-2021-final",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2021년 9월 12일 메드베데프에게 4-6, 4-6, 4-6 패",
+            "1969년 레이버 이후 첫 남자 선수로 한 해 4대 메이저 석권 도전"
+          ]
+        },
+        {
+          "id": "atp-wimbledon-2023-final",
+          "url": "https://www.atptour.com/en/news/alcaraz-djokovic-wimbledon-2023-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2023년 윔블던 결승 알카라스에게 5세트 패"
+          ]
+        },
+        {
+          "id": "atp-yearend-2026",
+          "url": "https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2026년 11월 23일 연말 랭킹: 즈베레프 1위, 시너 2위, 알카라스 3위, 메드베데프 5위, 프리츠 9위, 조코비치 12위"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "10월 7일 이후 추가 타이틀이 있는지 웹 검색으로 확인했으나 103번째 우승 보도는 찾지 못했습니다. 본문은 102개에 '2026년 10월 7일 기준'을 붙였습니다.",
+        "내부 링크 /players/novak-djokovic, /utility/return-position-calculator, /utility/match-video-review-template 모두 있습니다. 승인된 선수 페이지(male.ts)의 102회·24회와도 일치합니다."
+      ]
+    },
+    {
+      "route": "/blog/taylor-fritz",
+      "contentHash": "3cc67022134352561322bd73c0bc4caf540639e3631719eda5f18d88bf994b6c",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 거부권 사유였던 나달의 순위 표기가 page.tsx와 part1.ts 모두에서 사라졌습니다. 2022년 항목은 이제 '인디언웰스 결승에서 나달을 꺾고 우승, ATP 프로필은 준결승에서 발목을 다친 뒤 거둔 우승이라고 적음'뿐이고, ATP 바이오 원문('Captured 2022 Indian Wells title after injuring ankle in SF')과 USTA 기사(준결승 루블료프전 막판 발목 부상)와 일치합니다.",
+        "2024 US오픈 결승 3-6, 4-6, 5-7과 루드·즈베레프·티아포(5세트 역전), 2024년 11월 17일 ATP 파이널스 결승 4-6, 4-6, 커리어 최고 4위(2024년 11월), 2026년 11월 14일 스톡홀름 우승(티란테 6-2, 4-6, 7-6(3), 12번째·첫 실내 타이틀, 라이브 9위)이 공식 자료와 맞습니다.",
+        "라켓·서브 속도·사생활처럼 확인하지 못한 정보를 뺀 이유를 FAQ로 밝혀 독자 기대를 정확히 다룹니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "Article date(page.tsx date=\"2026-01-24\")·AuthorByline",
+          "reason": "화면 게시일 2026-01-24가 2026년 11월 스톡홀름 결과와 '2026년 12월 25일 확인'을 담은 본문과 모순되고, blog-posts.js 목록 날짜(2026-04-19)와도 다릅니다(이전 회차 지적 미수정).",
+          "fix": "Article 날짜 또는 수정일 표시를 실제 개정일 2026-12-25로 맞추고 blog-posts.js 날짜와 일치시키세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "4. 동호인이 따라 해 볼 연습 — 기록표",
+          "reason": "1주차·4주차 성공 수를 적는 칸은 있지만 결과를 어떻게 해석할지(몇 회 이상이면 다음 단계) 기준이 없습니다(이전 회차 지적 미수정).",
+          "fix": "성공 수에 따른 다음 단계(예: 10회 중 7회 이상이면 공 속도 올리기, 4회 이하면 목표 범위 넓히기)를 한 줄 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3. 경기 스타일 — 편집부 관찰",
+          "reason": "관찰 절이 짧은 두 단락이고 어느 경기·코트에서 본 패턴인지 밝히지 않았습니다(이전 회차 지적 미수정).",
+          "fix": "관찰한 경기(대회·연도·라운드)를 한두 개 밝히고 상대 유형별 차이를 한 문장씩 보태세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "2. 연도별 주요 기록·핵심 요약",
+          "reason": "'ATP 프로필에 따르면/ATP 프로필은 ~라고 적고 있습니다'가 거의 모든 항목에 반복돼 템플릿처럼 읽힙니다(이전 회차 지적 미수정).",
+          "fix": "같은 출처 표기는 항목 끝 괄호나 참고 자료 절로 모으고 도입 문장을 다양하게 쓰세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-fritz-bio",
+          "url": "https://www.atptour.com/en/players/taylor-fritz/fb98/bio",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2026년 8월 26일 갱신",
+            "2022 인디언웰스 우승, 준결승 발목 부상 뒤 우승, 결승 상대 나달(순위는 2022 ATP 파이널스 문맥에서만 'No. 2')",
+            "커리어 최고 4위(2024년 11월)",
+            "부모 정보, 두 살에 테니스 시작",
+            "2021년 6월 8일 오른쪽 무릎 수술 뒤 3주 만에 윔블던 1회전 승리",
+            "2024 파리 올림픽 복식 동메달(폴)",
+            "좋아하는 샷 서브·포핸드",
+            "2009 윔블던 로딕 이후 첫 미국 남자 그랜드슬램 결승 진출"
+          ]
+        },
+        {
+          "id": "usta-iw-2022",
+          "url": "https://www.usta.com/en/home/pro/pro-media---news/taylor-fritz-stuns-rafael-nadal-to-win-biggest-title-at-indian-w.html",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2022년 3월 20일 결승 나달에게 6-3, 7-6(5) 승",
+            "준결승 루블료프전 막판 발목 부상, 결승 당일 재악화",
+            "기사에 나달 순위 표기 없음"
+          ]
+        },
+        {
+          "id": "rg-fritz",
+          "url": "https://www.rolandgarros.com/en-us/players/34350-t.fritz",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "랜초산타페 출생, 1.95m, 오른손",
+            "US오픈 준우승 2024, 윔블던 4강 2025, 호주오픈 8강 2024, 롤랑가로스 16강 2024"
+          ]
+        },
+        {
+          "id": "usopen-fritz-2026",
+          "url": "https://www.usopen.org/amp/en_US/news/articles/2026-08-28/taylor_fritz_reflects_on_the_2024_final_ahead_of_the_2026_us_open.html",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2024 결승 시너에게 3-6, 4-6, 5-7 패",
+            "루드·즈베레프 승, 티아포 5세트 역전"
+          ]
+        },
+        {
+          "id": "atp-finals-2024",
+          "url": "https://www.atptour.com/en/news/sinner-fritz-nitto-atp-finals-sunday-2",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2024년 11월 17일 결승 시너에게 4-6, 4-6 패"
+          ]
+        },
+        {
+          "id": "atp-stockholm-2026",
+          "url": "https://www.atptour.com/en/news/fritz-tirante-stockholm-2026-final-saturday",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2026년 11월 14일 티란테 6-2, 4-6, 7-6(3)",
+            "12번째 투어 타이틀, 첫 실내 타이틀, 라이브 9위"
+          ]
+        },
+        {
+          "id": "atp-yearend-2026",
+          "url": "https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2026년 11월 23일 연말 랭킹: 즈베레프 1위, 시너 2위, 알카라스 3위, 메드베데프 5위, 프리츠 9위, 조코비치 12위"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "요청 확인: 2022 인디언웰스 결승 당시 나달의 순위 표기는 page.tsx·part1.ts·blog-posts.js·male.ts 어디에도 남아 있지 않습니다('당시 2위'·'당시 4위' 검색 결과 없음). 2022년 문장의 나머지(결승에서 나달 격파 후 우승, 준결승 발목 부상)는 ATP 바이오와 USTA 기사로 사실입니다.",
+        "이전 회차 sources 감점(순위 출처 오인용)은 순위 문장이 삭제돼 해소됐습니다.",
+        "이 페이지는 Article 기본 머리말을 써서 다른 세 글의 히어로 대비 문제가 없습니다. 내부 링크 /players/taylor-fritz 존재 확인."
+      ]
+    },
+    {
+      "route": "/blog/daniil-medvedev",
+      "contentHash": "4a0ddd03aeccedad936f2ed4ad82ba712ff681186f3ff4501e96d71226608ec4",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "레이버 문장이 '1969년 로드 레이버 이후 남자 선수로는 처음'으로 고쳐져 ATP 결승 기사 문구와 일치합니다.",
+        "2021 US오픈 6-4, 6-4, 6-4, 그랜드슬램 결승 6회, 2022년 2월 28일 첫 1위·16주, 2020 ATP 파이널스, 마스터스 1000 6회 목록, 25개 중 23개 하드 코트, 호주오픈 2021·2022·2024 준우승이 공식 자료와 맞습니다.",
+        "하드 코트 비중을 근거로 '클레이에 약하다'고 단정하지 않고 2023 로마 우승을 함께 적어 균형을 잡았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "작성자 표시줄(AuthorByline)·BlogPosting 구조화 데이터",
+          "reason": "이전 회차 지적이 그대로 남아 있습니다. 본문은 2026년 10~12월 기록과 '2026년 12월 25일 확인'을 담는데 Article에는 date=\"2026-01-24\"만 넘겨 화면 게시일과 schema에 수정일(dateModified)이 없습니다. blog-posts.js 목록 날짜와도 다릅니다.",
+          "fix": "Article에 수정일(2026-12-25)을 넘겨 AuthorByline '수정일'과 BlogPosting dateModified가 나오게 하고, 목록 날짜와 맞추세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "경기 영상 볼 때 쓰는 관찰 기록표",
+          "reason": "기록표가 1세트·2세트 두 칸뿐이라 글이 예로 든 5세트 그랜드슬램 결승을 보며 채우기 어렵습니다(이전 회차 지적 미수정).",
+          "fix": "세트 칸을 5세트까지 늘리거나 '세트 __' 빈칸 형식으로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "경기 스타일: 편집부 관찰",
+          "reason": "깊은 리턴 위치·낮고 평평한 랠리 관찰이 특정 경기 장면과 연결되지 않습니다(이전 회차 지적 미수정).",
+          "fix": "관찰마다 확인 가능한 경기(대회·라운드·날짜)를 하나씩 붙이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "요약 상자·경기 스타일 서두·aside",
+          "reason": "선수 글마다 같은 서두 문장, 같은 면책 문장, 거의 같은 연습 문형이 되풀이되어 기계적으로 읽힙니다(이전 회차 지적 미수정).",
+          "fix": "선수마다 서두와 연습 포인트 도입 문장을 그 선수의 기록·관찰에 맞게 다시 쓰세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "상단 히어로(설명문·태그 배지)",
+          "reason": "히어로 설명문이 여전히 text-blue-100(#dbeafe)이고 배경은 from-blue-600 via-purple-600입니다. blue-600 위 대비 약 4.24:1, purple-600 위 약 4.41:1로 4.5:1에 못 미치고, bg-white/20 배지 위 흰 글씨도 약 3.6:1입니다(이전 회차 지적 미수정).",
+          "fix": "설명문을 text-white로 바꾸거나 히어로 배경을 from-blue-700 via-purple-700처럼 어둡게 하고, 배지 배경을 진하게 해 4.5:1 이상을 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-medvedev-bio",
+          "url": "https://www.atptour.com/en/players/daniil-medvedev/mm58/bio",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2026년 11월 16일 갱신",
+            "2021 US오픈 우승, 그랜드슬램 결승 6회",
+            "2022년 16주 세계 1위",
+            "2020 ATP 파이널스 우승",
+            "마스터스 1000 6회 목록",
+            "25개 중 23개 하드 코트",
+            "좋아하는 코트 하드, 좋아하는 샷 리턴"
+          ]
+        },
+        {
+          "id": "atp-medvedev-no1",
+          "url": "https://www.atptour.com/en/news/medvedev-number-one-profile",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2022년 2월 28일 첫 1위, 통산 16주",
+            "2004년 로딕 이후 빅4 아닌 첫 세계 1위"
+          ]
+        },
+        {
+          "id": "rg-medvedev",
+          "url": "https://www.rolandgarros.com/en-us/players/28836-d.medvedev",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "모스크바 출신, 1.98m, 오른손, 양손 백핸드(경력 개요 본문), 코치 안드레이 골루베프",
+            "호주오픈 2021·2022·2024 준우승"
+          ]
+        },
+        {
+          "id": "atp-usopen-2021-final",
+          "url": "https://www.atptour.com/en/news/djokovic-medvedev-us-open-2021-final",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2021년 9월 12일 조코비치에게 6-4, 6-4, 6-4 승, 첫 메이저 타이틀",
+            "1969년 레이버 이후 첫 남자 선수 도전"
+          ]
+        },
+        {
+          "id": "atp-yearend-2026",
+          "url": "https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release",
+          "official": true,
+          "checkedAt": "2026-12-26T06:54:53+09:00",
+          "claims": [
+            "2026년 11월 23일 연말 랭킹: 즈베레프 1위, 시너 2위, 알카라스 3위, 메드베데프 5위, 프리츠 9위, 조코비치 12위"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "롤랑가로스 페이지의 선수 데이터 칸에는 백핸드 표기가 없지만 경력 개요 본문에 'twohanded backhand'가 있어 출처 표기는 성립합니다.",
+        "내부 링크 /players/daniil-medvedev, /utility/return-position-calculator, /utility/match-video-review-template 모두 있습니다."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-26T06:54:53+09:00",
+  "postReviewEdits": []
+}
