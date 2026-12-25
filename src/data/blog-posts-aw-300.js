@@ -5293,18 +5293,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-299-women-beginner-racket",
     "slug": "aw-299-women-beginner-racket",
-    "tags": [
-      "장비 가이드",
-      "여성 입문자",
-      "장비 가이드 여성",
-      "테니스프렌즈"
-    ],
-    "title": "여성 입문자 라켓 무게 선택 할 때 피해야 할 함정",
-    "excerpt": "'교체 전후 10분 테스트' 기준으로 코트에서 바로 점검하는 장비 가이드 실전 가이드.",
+    "tags": ["여성 입문 라켓","라켓 무게","라켓 밸런스","그립 사이즈"],
+    "title": "여성 입문자 라켓 무게 선택 할 때 피해야 할 함정 6가지와 대신 할 것",
+    "excerpt": "성별 평균을 내 사양으로 착각하기, 무조건 최경량, 줄 포함 여부를 무시한 무게 비교, 밸런스·헤드 크기와 그립 확인 생략, 팔 통증을 라켓 교체로 해결하려 하기. 제조사·ITF·AAOS 자료로 각 함정과 대신 할 것을 정리했습니다.",
     "badge": "신규 가이드",
     "category": "장비 가이드",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T12:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-300"
   },

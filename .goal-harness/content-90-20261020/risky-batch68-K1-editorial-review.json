@@ -1,0 +1,199 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T09:53:47+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/aw2-146-low-sleep-adjustment-beginner-checklist, /blog/aw2-147-low-sleep-adjustment-twenty-min-routine, /blog/aw2-148-low-sleep-adjustment-level-gap, /blog/aw2-149-low-sleep-adjustment-match-record, /blog/aw2-150-low-sleep-adjustment-common-mistakes",
+  "sourceAccess": "WebFetch로 직접 다시 연 자료(2026-12-25 KST): CDC About Sleep(https://cdc.gov/sleep/about/), NHS Insomnia, NHS Tiredness and fatigue, NHS Every Mind Matters Sleep problems, NHS Self-help tips to fight tiredness. 다섯 페이지 모두 열렸고(일부는 도구의 저장본, 2026-12-23~24 UTC 수집) 각 GP·긴급 문장을 원문 문구와 대조함. 열지 못한 자료 없음. 리포의 렌더 결과는 jiti로 src/data/blog-content/index.ts(blogContentMap)와 src/data/blog-posts.js(allBlogPosts)를 불러 병합 후 실제 값으로 확인함. 내부 링크 상태는 docs/editorial/content-quality-ledger.json으로 확인.",
+  "items": [
+    {
+      "route": "/blog/aw2-147-low-sleep-adjustment-twenty-min-routine",
+      "contentHash": "bc79f1896f728a1ffe5a8cff5f9aff973decb6b668a5f4897bc6a67e1b402568",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "20분을 네 구간으로 나누고 구간마다 '멈추거나 바꾸는 기준'을 붙여, 무리하지 않는 루틴이라는 각도가 형제 글과 분명히 다름",
+        "NHS 15분 걷기 문장을 인용하면서 일반 피로 안내이며 테니스 근거가 아니라고 정직하게 한정함",
+        "NHS 불면증(4시간)과 피로 안내(두어 시간)의 표현 차이를 밝히고 더 보수적인 쪽을 편집부 판단으로 표시함",
+        "통증 시 그날 멈추는 기준이 표·요약·highlight·FAQ 모두 일치함"
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "20분 시간 배분 표 0~3분 행",
+          "reason": "'머리가 멍하거나 졸린지' 확인하라고 하면서 졸린데 운전하지 않는 경우 무엇을 바꿀지(예: 바로 정리로 넘어가기, 그날 쉬기)는 주지 않음",
+          "fix": "졸림이 뚜렷하면 랠리를 빼거나 그날 쉬는 선택지를 편집부 예시로 한 줄 추가"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'루틴 대신 쉬는 편이 나은 날'·'참고한 자료'",
+          "reason": "GP 기준·잠 지키기 블록이 형제 글(146·149·150)과 거의 같은 문장으로 반복되어 20분 루틴 고유의 내용 비중이 줄어듦",
+          "fix": "GP 기준은 147 문장처럼 요약 한 줄로 두고, 루틴 중 강도를 줄이는 구체 예시(공 속도·거리·휴식)를 조금 더 보강"
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-self-help-tiredness",
+          "url": "https://www.nhs.uk/live-well/sleep-and-tiredness/self-help-tips-to-fight-fatigue/",
+          "official": true,
+          "checkedAt": "2026-12-25T09:45:00+09:00",
+          "claims": [
+            "15분 짧은 걷기만으로도 기운을 북돋을 수 있음(Even a single 15-minute walk can give you an energy boost)"
+          ]
+        },
+        {
+          "id": "nhs-insomnia",
+          "url": "https://www.nhs.uk/conditions/insomnia/",
+          "official": true,
+          "checkedAt": "2026-12-25T09:45:00+09:00",
+          "claims": [
+            "잠자기 최소 4시간 전 운동 X",
+            "낮잠 X",
+            "잠 설친 다음 날 늦잠 X",
+            "잠자기 직전 TV·스마트폰 X",
+            "졸릴 때 운전 X",
+            "NHS 불면증 GP 기준 3개(습관을 바꿔도 안 나음/몇 달째/생활을 감당하기 어려움, 'See a GP if' 하나라도)"
+          ]
+        },
+        {
+          "id": "nhs-tiredness-fatigue",
+          "url": "https://www.nhs.uk/symptoms/tiredness-and-fatigue/",
+          "official": true,
+          "checkedAt": "2026-12-25T09:45:00+09:00",
+          "claims": [
+            "잠자기 전 두어 시간 안에 먹기·카페인·운동 X(do not eat, have caffeine or exercise in the couple of hours before sleep)",
+            "NHS 피로 GP 기준 4개(몇 주째 이유 모를 피로/일상생활 영향/체중 감소·기분 변화 등 다른 증상/헐떡임·그르렁·숨 막히는 소리, 하나라도)"
+          ]
+        },
+        {
+          "id": "cdc-about-sleep",
+          "url": "https://cdc.gov/sleep/about/",
+          "official": true,
+          "checkedAt": "2026-12-25T09:45:00+09:00",
+          "claims": [
+            "잠자기 최소 30분 전 전자기기 끄기"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 없음.",
+        "GP 언급은 '등 네 가지 가운데 하나라도'로 줄임을 밝혀 원문 구조를 지킴.",
+        "FAQ는 faq 필드에만 있음."
+      ]
+    },
+    {
+      "route": "/blog/aw2-150-low-sleep-adjustment-common-mistakes",
+      "contentHash": "9005cfe611991763c828049cadca60b0a0e488a6c103559c523778e0860e0ba1",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "실수 8가지마다 공식 안내와 대신 할 일을 나란히 둬 '실수' 각도에 맞게 정리함",
+        "카페인을 갑자기 끊으면 불면·두통이 생길 수 있다는 NHS 문장과 서서히 줄이라는 안내를 정확히 옮겨 과잉 교정까지 경고함",
+        "NHS 불면증 해야 할 일(1시간 전 긴장 풀기, 어둡고 조용한 침실, 졸릴 때만 눕기, 같은 시각 기상)을 원문대로 옮김",
+        "통증 시 그날 멈추는 원칙이 표·요약·FAQ에서 일관되고, GP 목록 두 개가 원문 구조대로 정확함"
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'대신 할 일: 하루를 되돌리는 순서' 도입 문장과 2번 항목",
+          "reason": "'NHS 불면증 안내의 해야 할 일 목록'을 늘어놓았다고 했지만 2번 '저녁 운동은 잠자리에 들기 4시간 전에 끝냅니다'는 원문의 하지 말 것(Don't) 목록 항목임. 내용은 원문에 있으나 출처 표시가 부정확함",
+          "fix": "도입 문장을 '해야 할 일·하지 말아야 할 일 목록을'로 고칠 것"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'흔한 실수 8가지와 대신 할 일' 표 1~4행",
+          "reason": "졸음 운전·늦은 커피·통증·밤늦은 게임 행이 146 체크리스트 표와 같은 출처 문장·같은 대신 할 일을 거의 그대로 반복해 형제 글과 겹침",
+          "fix": "실수 글다운 장면(예: '커피 두 잔으로 버티고 3세트까지 남기')과 왜 실수인지 설명을 넣어 146과 문장을 달리할 것"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "'흔한 실수 8가지' 표 '공식 안내' 열",
+          "reason": "'차·커피 X', '운동 X', '술 X', '기기 X', '낮잠 X' 같은 기호 표기가 반복되어 문장으로 읽히지 않고 독자에게 불친절함",
+          "fix": "'~하지 말 것'으로 풀어 쓸 것"
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-insomnia",
+          "url": "https://www.nhs.uk/conditions/insomnia/",
+          "official": true,
+          "checkedAt": "2026-12-25T09:45:00+09:00",
+          "claims": [
+            "졸릴 때 운전 X",
+            "잠자기 최소 6시간 전 흡연·술·차·커피 X",
+            "잠자기 최소 4시간 전 운동 X",
+            "잠자기 직전 TV·스마트폰 X",
+            "낮잠 X",
+            "잠 설친 다음 날 늦잠 X",
+            "Do 목록(졸릴 때만 눕기, 같은 시각 기상, 1시간 전 긴장 풀기, 어둡고 조용한 침실, 낮 동안 규칙적 운동)",
+            "NHS 불면증 GP 기준 3개(습관을 바꿔도 안 나음/몇 달째/생활을 감당하기 어려움, 'See a GP if' 하나라도)"
+          ]
+        },
+        {
+          "id": "cdc-about-sleep",
+          "url": "https://cdc.gov/sleep/about/",
+          "official": true,
+          "checkedAt": "2026-12-25T09:45:00+09:00",
+          "claims": [
+            "오후·저녁 카페인 피하기",
+            "잠자기 전 과식과 술 피하기",
+            "잠자기 최소 30분 전 전자기기 끄기",
+            "교통사고 위험 감소"
+          ]
+        },
+        {
+          "id": "nhs-self-help-tiredness",
+          "url": "https://www.nhs.uk/live-well/sleep-and-tiredness/self-help-tips-to-fight-fatigue/",
+          "official": true,
+          "checkedAt": "2026-12-25T09:45:00+09:00",
+          "claims": [
+            "카페인은 각성제이나 수면 리듬을 흐트러뜨려 잠 문제와 낮 피로로 이어질 수 있음",
+            "갑자기 끊으면 불면과 두통",
+            "완전히 끊으려면 서서히 줄이기",
+            "잠을 위한 습관으로 낮잠 피하기"
+          ]
+        },
+        {
+          "id": "nhs-tiredness-fatigue",
+          "url": "https://www.nhs.uk/symptoms/tiredness-and-fatigue/",
+          "official": true,
+          "checkedAt": "2026-12-25T09:45:00+09:00",
+          "claims": [
+            "NHS 피로 GP 기준 4개(몇 주째 이유 모를 피로/일상생활 영향/체중 감소·기분 변화 등 다른 증상/헐떡임·그르렁·숨 막히는 소리, 하나라도)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 없음. 발행일 2026-04-20.",
+        "FAQ3 '통증이 계속되면 의료진과 상의하세요'는 출처 없는 일반 문장이지만 진료를 늦추는 방향이 아니어서 감점하지 않음.",
+        "'하지 말라는 항목 가운데 상당수는 하룻밤 잠을 설친 날에도 그대로 쓸 수 있다'는 편집부 해석이므로 '편집부 판단'으로 표시하면 더 정확함."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T09:53:47+09:00",
+  "postReviewEdits": []
+}
