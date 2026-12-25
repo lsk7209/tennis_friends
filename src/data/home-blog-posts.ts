@@ -1,9 +1,9 @@
 // 홈페이지 블로그 포스트 데이터
 export const homeBlogPosts = [
   {
-    title: "서울 테니스장 추천 7곳 — 예약·코트·입문자 기준",
+    title: "서울 공공 테니스장 예약 조건 비교",
     category: "지역 정보",
-    description: "예약 성공률, 이동 시간, 야간 조명, 코트 표면, 레슨 동선까지 함께 보는 서울 테니스장 선택 기준입니다.",
+    description: "올림픽공원·목동·어린이대공원·한강공원 테니스장의 예약 경로, 요금, 취소·우천 규칙을 공식 안내 기준으로 비교했습니다.",
     href: "/blog/seoul-best-tennis-courts",
     color: "bg-purple-100 text-purple-800",
     readTime: "8분",

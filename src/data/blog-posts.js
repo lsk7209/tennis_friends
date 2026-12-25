@@ -53,13 +53,13 @@ const SCHEDULED_CATEGORY_COLORS = {
 const scheduledPostSeeds = [
   {
     id: "seoul-best-tennis-courts",
-    title: "서울 테니스장 추천 7곳 — 예약·코트·입문자 기준",
-    excerpt:
-      "서울에서 테니스장을 고를 때는 위치보다 예약 난도, 코트 표면, 레슨 동선, 야간 조명, 주차까지 함께 봐야 합니다.",
+    title: "서울 공공 테니스장 예약 조건 비교 — 올림픽공원·목동·어린이대공원·한강공원",
+    excerpt: "서울 공공 테니스장 네 곳(한강공원은 여섯 곳 묶음)의 예약 경로, 요금, 취소·우천 규칙을 2026년 12월 25일 공식 안내와 예약 화면 기준으로 비교했습니다.",
     category: "지역 정보",
-    tags: ["서울 테니스장", "테니스 코트", "테니스 예약", "입문자"],
+    tags: ["서울 테니스장", "공공 테니스장", "코트 예약", "한강공원 테니스장"],
     date: "2026-05-03",
     scheduledAt: "2026-05-03T09:00:00+09:00",
+    updatedAt: "2026-12-26T07:53:32+09:00",
   },
   {
     id: "winter-tennis-training",
@@ -143,33 +143,33 @@ const scheduledPostSeeds = [
   },
   {
     id: "common-tennis-racket-mistakes",
-    title: "테니스 라켓 고를 때 흔한 실수 5가지",
-    excerpt:
-      "초보자가 라켓을 고를 때 가장 많이 놓치는 것은 무게보다 스윙 속도, 그립 크기, 스트링 조합과 교체 비용입니다.",
+    title: "테니스 라켓 고를 때 흔한 실수 5가지 — 사양표 읽는 법",
+    excerpt: "스트링 포함·미포함 무게 혼동, 헤드 크기만 보기, 그립 감으로 고르기 등 라켓 선택 실수 다섯 가지를 USTA·윌슨·테니스 오스트레일리아 안내로 바로잡았습니다.",
     category: "장비 가이드",
-    tags: ["라켓 추천", "초보자 라켓", "그립 크기", "라켓 선택"],
+    tags: ["라켓 선택", "라켓 사양", "그립 크기", "테니스 스트링"],
     date: "2026-05-05",
     scheduledAt: "2026-05-05T06:00:00+09:00",
+    updatedAt: "2026-12-25T23:00:00+09:00",
   },
   {
     id: "alcaraz-vs-sinner-analysis",
-    title: "알카라스 vs 시너 분석 — 차세대 라이벌의 전술 차이",
-    excerpt:
-      "알카라스는 변주와 전환, 시너는 간결한 템포와 깊이로 경기를 지배합니다. 두 선수의 차이를 동호인 관점으로 풀었습니다.",
+    title: "알카라스 vs 시너 분석 — 상대 전적 10승 7패와 결승 장면으로 본 차이(2026년 12월 기준)",
+    excerpt: "ATP 공식 맞대결 기록(알카라스 10승 7패)과 2025~2026년 결승 기사를 바탕으로 두 선수의 큰 경기 기록을 비교하고, 결승 장면에서 동호인이 가져갈 연습을 편집부 관찰로 정리했습니다.",
     category: "경기 분석",
-    tags: ["알카라스", "시너", "ATP", "테니스 전술"],
+    tags: ["알카라스", "시너", "ATP", "테니스 전술", "상대 전적"],
     date: "2026-05-05",
     scheduledAt: "2026-05-05T11:00:00+09:00",
+    updatedAt: "2026-12-25T23:30:00+09:00",
   },
   {
     id: "best-tennis-rackets-2024",
-    title: "2024 라켓 추천을 다시 보는 법 — 2026 선택 기준",
-    excerpt:
-      "인기 라켓 목록보다 중요한 것은 내 스윙 속도와 팔 부담입니다. 2024 추천 모델을 2026년 기준으로 해석하는 방법입니다.",
+    title: "2024 라켓 추천을 다시 보는 법 — 제조사 사양표로 2026년에 판단하기",
+    excerpt: "예전 라켓 추천 글을 그대로 믿기보다 세대, 무게 표기, 헤드 크기를 제조사 사양표에서 확인하는 법을 세 모델 예시와 시타 기록표로 정리했습니다.",
     category: "장비 가이드",
-    tags: ["테니스 라켓 추천", "라켓 리뷰", "초보자 장비", "2026 라켓"],
+    tags: ["테니스 라켓 추천", "라켓 사양", "라켓 시타", "장비 선택"],
     date: "2026-05-05",
     scheduledAt: "2026-05-05T16:00:00+09:00",
+    updatedAt: "2026-12-25T23:00:00+09:00",
   },
   {
     id: "tennis-elbow-prevention",
@@ -253,13 +253,13 @@ const scheduledPostSeeds = [
   },
   {
     id: "adult-beginner-first-racket-guide",
-    title: "성인 입문 첫 라켓 가이드 — 무게·헤드·그립 기준",
-    excerpt:
-      "성인 입문자는 인기 모델보다 오래 다치지 않고 휘두를 수 있는 라켓을 골라야 합니다. 첫 구매 기준을 단계별로 정리했습니다.",
+    title: "성인 입문 첫 라켓 가이드 — 헤드·무게·길이·그립·스트링 순서",
+    excerpt: "USTA·윌슨·테니스 오스트레일리아의 입문자 기준으로 첫 라켓의 헤드 크기, 무게, 길이, 그립, 스트링을 단계별로 고르는 법과 확인표를 정리했습니다.",
     category: "입문 가이드",
     tags: ["입문 라켓", "성인 테니스", "라켓 무게", "그립"],
     date: "2026-05-07",
     scheduledAt: "2026-05-07T13:00:00+09:00",
+    updatedAt: "2026-12-25T23:00:00+09:00",
   },
   {
     id: "tennis-lesson-before-after-practice-guide",
@@ -3889,15 +3889,16 @@ export const allBlogPosts = [
   {
     "id": "tennis-hot-weather-performance",
     "slug": "tennis-hot-weather-performance",
-    "tags": ["더운 날 테니스","여름 테니스","수분 보충","페이스 조절"],
-    "title": "더운 날 테니스 컨디션 관리 | 수분·페이스 조절",
-    "excerpt": "더운 날 테니스에서 탈수와 열피로를 줄이고 경기력을 유지하는 수분·페이스 기준입니다.",
+    "tags": ["더운 날 테니스", "여름 테니스", "수분 보충", "온열질환"],
+    "title": "더운 날 테니스 컨디션 관리 — 시간대, 마시는 법, 멈출 신호",
+    "excerpt": "더운 날 테니스 시간대, 물 마시는 시점, 멈추고 119를 부를 신호를 질병관리청·NHS·CDC 안내로 확인해 정리했습니다(2026년 12월 25일 확인).",
     "badge": "최신 글",
     "category": "건강 가이드",
     "date": "2026-05-18",
     "readTime": "10분",
     "badgeColor": "bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300",
-    "categoryColor": "bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300"
+    "categoryColor": "bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300",
+    "updatedAt": "2026-12-25T23:30:00+09:00"
   },
   {
     "id": "tennis-rainy-weather-tips",
@@ -4998,10 +4999,9 @@ export const allBlogPosts = [
   {
     id: "top-5-tennis-districts-seoul",
     slug: "top-5-tennis-districts-seoul",
-    tags: ["서울 테니스", "코트 예약", "동호회"],
-    title: "서울 테니스 생활권 TOP 5 — 동호회·레슨·퇴근 후 코트",
-    excerpt:
-      "송파, 강남·서초, 마포·용산, 양천, 노원·도봉권의 테니스 생활권 장단점과 입문자 선택 기준.",
+    tags: ["서울 테니스", "공공 테니스장", "테니스 강습", "생활권"],
+    title: "서울 테니스 생활권 고르기 — 공공 코트 5곳의 위치·교통·강습 안내 기준",
+    excerpt: "올림픽공원, 목동, 서울어린이대공원, 한강 광나루·이촌 테니스장을 기준으로 생활권을 나누고 공식 페이지의 주소·교통·주차·강습·단체 이용 안내를 정리했습니다.",
     badge: "인기 글",
     category: "테니스 생활권",
     date: "2026-05-03",
@@ -5010,6 +5010,7 @@ export const allBlogPosts = [
       "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     categoryColor:
       "bg-teal-100 text-teal-800 dark:bg-teal-900 dark:text-teal-300",
+    updatedAt: "2026-12-26T07:53:32+09:00",
   },
   {
     id: "tennis-tiebreak-strategy-guide",
@@ -5167,9 +5168,8 @@ export const allBlogPosts = [
   {
     id: "tennis-hydration-electrolyte-guide",
     slug: "tennis-hydration-electrolyte-guide",
-    title: "수분과 전해질 관리 가이드",
-    excerpt:
-      "경기 중 탈수와 집중력 저하를 막기 위한 수분·전해질 전략을 설명합니다.",
+    title: "테니스 수분·전해질 관리 — 물이 기본, 전해질은 언제, 내 땀 양 기록표",
+    excerpt: "물과 전해질 음료를 언제 생각할지 NHS·질병관리청·CDC NIOSH·USTA 안내로 확인하고, 내 땀 양 기록표와 진료 기준을 정리했습니다(2026년 12월 25일 확인).",
     badge: "신규",
     category: "테니스 영양",
     date: "2026-03-07",
@@ -5178,6 +5178,7 @@ export const allBlogPosts = [
       "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     categoryColor:
       "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    updatedAt: "2026-12-25T23:30:00+09:00",
   },
   {
     id: "tennis-hot-weather-match-guide",

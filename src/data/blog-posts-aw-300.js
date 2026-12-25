@@ -4011,20 +4011,16 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-226-record",
     "slug": "aw-226-record",
-    "tags": [
-      "회복 루틴",
-      "여름 수분",
-      "회복 루틴 여름",
-      "테니스프렌즈"
-    ],
-    "title": "여름 수분 보충 체크 기록표로 점검하는 방법",
-    "excerpt": "'쿨다운과 수면 시간' 기준으로 코트에서 바로 점검하는 회복 루틴 실전 가이드.",
+    "tags": ["여름 수분", "수분 기록표", "온열질환", "테니스 건강"],
+    "title": "여름 수분 보충 체크 기록표 — 출발 전·코트·귀가 뒤 세 칸으로 점검하기",
+    "excerpt": "NHS·질병관리청·CDC가 꼽는 시점과 신호만 담은 여름 연습 수분 기록표와, 기록하지 말고 바로 멈출 신호를 정리했습니다(2026년 12월 25일 확인).",
     "badge": "신규 가이드",
     "category": "회복 루틴",
     "date": "2026-05-15",
     "readTime": "8분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300"
+    "categoryColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
+    "updatedAt": "2026-12-25T23:30:00+09:00"
   },
   {
     "id": "aw-227-tennis-guide",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:18:59.335Z",
+  "updatedAt": "2026-12-25T23:04:50.707Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -4456,9 +4456,9 @@
         "src/data/blog-content/part5-scheduled.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 80 author B (executor); Risky batch 80 fix authors (executor)",
+      "readerQuestion": "성인 입문자가 첫 라켓을 살 때 헤드 크기, 무게, 길이, 그립, 스트링을 어떤 기준으로 골라야 하는지 알고 싶다.",
       "differentiation": null,
       "before": {
         "contentHash": "15e57b9a756e8c6227171a4cfb165c7f416bc8491e1288f0116dff67d8d43ba8",
@@ -4468,18 +4468,72 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "16c1fd2a436c1ae55573ce3e6c26d8ef9f1f2d0c7cd27263ffb7598330e23dcc",
-        "scores": {},
-        "score": null,
+        "contentHash": "b4186b922a2bd7956b81b669dbbb4260da5ee54da18c6832a7bf8e115012ecaa",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "입문 헤드 100~115, 무게 9.5~11oz(포함 여부 미기재), 강하거나 운동 능력 있으면 무거운 쪽, 장단점 알기 전 표준 27인치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "입문 105~110, 성인 9~12oz strung, 9~10 휘두르기 쉬움·11~12 안정, 확장형 27.25~27.5, 그립 여성 4 1/4·남성 4 3/8, 애매하면 작은 쪽+오버그립"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "빈 스윙 그립 확인, 처음 매인 스트링→부드러운 합성, 폴리는 팔에 부담·팔꿈치·어깨 주의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "기술·장비 위험 요인, 바깥쪽 통증·화끈거림, 약한 쥐는 힘"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "최소 2주 휴식·자가 관리 후에도 통증이면 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:04:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json",
+        "contentHash": "b4186b922a2bd7956b81b669dbbb4260da5ee54da18c6832a7bf8e115012ecaa"
       },
       "checks": [],
       "deployment": {
@@ -4493,7 +4547,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -4506,9 +4560,9 @@
         "src/data/blog-content/part5-scheduled.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 80 author A (executor); Risky batch 80 fix authors (executor)",
+      "readerQuestion": "알카라스와 시너의 공식 상대 전적과 큰 대회 기록은 어떻게 다르고, 두 선수의 결승 장면에서 동호인이 무엇을 배울 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "5362244aadadb6c73b632e3b80c88b90293ae28a333fac8cd5badd92947b46fa",
@@ -4518,18 +4572,99 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "8e2c385882685f35bf2b94cb0b8766e02b324d3e45deeace65c7b5325829d800",
-        "scores": {},
-        "score": null,
+        "contentHash": "006f067e7106ce91ca4f13a2b7f5c0a0f76be2a76f427cd0882e800725b197e5",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nittoatpfinals.com/en/scores-centre/head-to-head/singles/a0e2/s0ag",
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "17경기 목록·점수·라운드, 알카라스 10승 7패, 윔블던·베이징 코트 표시 없음, 2025 RG 5세트 76(2)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/alcaraz-nitto-atp-finals-2026-big-titles",
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "2026-11-22, 알카라스 GS7·파이널스1·M1000 9, 시너 GS5·파이널스2·M1000 10, 둘 다 빅 타이틀 17, 투어 결승 30-9"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release",
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "2026-11-23 발표, 즈베레프 1위·시너 2위·알카라스 3위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/alcaraz-sinner-monte-carlo-2026-final",
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "2026-04-12, 시너 7-6(5) 6-3, 첫 서브 51% 시즌 최저, 알카라스 범실 45, 바람, 맞대결 시너 7-10, 클레이 시너 2-3"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/best-of-2025-rivalries-alcaraz-sinner",
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "2025년 결승 6회 알카라스 4승, 로마 듀스 코트 슬라이스 서브, 위너 19-7"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.rolandgarros.com/en-us/article/rg2025-mens-final-sinner-alcaraz",
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "2025-06-08, 7-6(10-2), 5시간 29분, 오픈 시대 RG 최장·메이저 결승 두 번째, 4세트 3-5 서브 게임 챔피언십 포인트 3개 세이브, 첫 2세트 열세 역전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/alcaraz-sinner-wimbledon-2025-final-sunday",
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "2025-07-13, 4-6 6-4 6-4 6-4, 3시간 4분, 알카라스 포핸드 쪽 공략, 2세트 범실 8-13, 4세트 첫 서브 포인트 88%, 알카라스 초반 시너 포핸드 공략·드롭샷"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/sinner-2026-season-recap",
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "2026-10-07, 44승 3패, 타이틀 6개, 무릎 부상 치료로 시즌 종료"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:04:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json",
+        "contentHash": "006f067e7106ce91ca4f13a2b7f5c0a0f76be2a76f427cd0882e800725b197e5"
       },
       "checks": [],
       "deployment": {
@@ -4543,7 +4678,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -22049,9 +22184,9 @@
         "src/data/blog-content/part11-article-writer-300.ts",
         "src/data/blog-posts-aw-300.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 80 fix author A (executor); Risky batch 80 fix authors (executor)",
+      "readerQuestion": "여름 연습 날 물을 잘 마셨는지 어떤 항목으로 기록하고, 어떤 신호는 기록하지 말고 바로 멈춰야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "7bf82a1bd40951d1b6a1cd57d24312b729a495addc2e7da14fcfc9932494faf7",
@@ -22061,18 +22196,88 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "587a05f536c86ed39f0275ec40bcba6f071df3bad9a14397423eb4ba8cc1f0c8",
-        "scores": {},
-        "score": null,
+        "contentHash": "3feaa77359acfa06bb6911badd42b884440e13bb00a7b051b432621a1559d443",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "활동 전 약 2컵(1/2리터), 활동 중 20분마다 한 컵, 갈증 기다리지 않기",
+            "가장 힘든 활동은 가장 시원한 시간대, 가장 더운 시간에는 강도 낮추고 더 자주 휴식",
+            "폭염경보: 야외행사·활동 금지, 장시간 활동 피하기, 오후 2~5시 옥외활동 중지",
+            "취약계층: 오후 2~5시 외출·활동 피하고 시원한 실내에 머무르기",
+            "열사병 의심 시 물을 먹이지 말고 즉시 119",
+            "부르는 말에 응답이 명료하고 의식이 뚜렷할 때에만 물",
+            "휴식을 위해 그늘 또는 통풍이 잘되는 장소 마련",
+            "응급조치: 그늘·냉방 실내로 이동, 옷 벗기고 물 뿌리고 부채",
+            "2026-08-03 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "탈수 신호 8가지",
+            "소변이 옅은 색이 될 만큼 마시기, 더운 날·운동 때 더 마시기",
+            "서둘러 진료(GP·111) 6항목(대천문 함몰, 짙은 노란색 소변·기저귀 포함)",
+            "999 5항목(빠른 호흡, 평소보다 졸림 포함), 쇼크, 직접 운전 금지, 약 챙기기",
+            "2026-05-01 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "평소보다 더 마시고 갈증 기다리지 않기",
+            "기온 낮은 이른·늦은 시간에 일정",
+            "천천히 시작",
+            "헐렁하고 밝은 옷",
+            "근육 경련은 초기 신호일 수 있음",
+            "faint or weak면 모든 활동 멈추고 시원한 곳으로",
+            "동료 상태 살피기",
+            "2024-06-25 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "열탈진 신호 9개와 처치",
+            "30분 기준",
+            "111 기준(Get help from NHS 111 now)",
+            "열사병 999 8항목('confusion and lack of coordination')",
+            "기다리는 동안: 젖은 천·부채질·회복 자세·CPR, Do not drive yourself to A&E",
+            "예방: 오전 11시~오후 3시 햇볕 피하기",
+            "2026-05-28 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:04:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json",
+        "contentHash": "3feaa77359acfa06bb6911badd42b884440e13bb00a7b051b432621a1559d443"
       },
       "checks": [],
       "deployment": {
@@ -22086,7 +22291,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -50924,9 +51129,9 @@
         "src/data/blog-content/part5-scheduled.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 80 author B (executor); Risky batch 80 fix authors (executor)",
+      "readerQuestion": "2024년 라켓 추천 글에 나온 모델을 2026년에 사도 되는지, 무엇을 기준으로 다시 판단해야 하는지 알고 싶다.",
       "differentiation": null,
       "before": {
         "contentHash": "5ef0e4b8024adab8d81a8bebe07af5decb477a914a0200be6cf0c6de76d2f8f0",
@@ -50936,18 +51141,90 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "262c9ff42dd94aa8e7c5ed53532b2f19708e6097bc8089e4a2d881d9a9e599a3",
-        "scores": {},
-        "score": null,
+        "contentHash": "cc7d3d0aae9d988d1c786800074810388c706a403b6d0a7a2d632c44e0e10fe7",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.head.com/product/speed-mp-2024-236014-eu",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "645㎠/100in², 300g(포함 여부 미표기), 320mm, 16/19, 빔 23mm, 'SPEED MP 2024' 표기, 길이 미표기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://us.yonex.com/products/ezone-100",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "100in², Unstrung 300g/10.6oz, 320mm, 27in, 16x19, 45~60lbs, 8th-generation"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://au.wilson.com/products/blade-98-16x19-v9-tennis-racket",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "98in², 27in, 16x19, 7pts HL/32cm, Unstrung 305g"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "입문 100~115in², 9.5~11oz(포함 여부 미기재), 작은 헤드는 협응 좋거나 긴 스윙 만들 사람, 2017-06-05"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "입문 105~110·중급 100~105·상급 95~100, 성인 9~12oz strung"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "잘못된 스트로크 기술·장비가 위험 요인, 의사가 장비 점검을 권할 수 있음, 바깥쪽 통증·화끈거림, 약한 쥐는 힘"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "최소 2주 휴식·자가 관리 후에도 통증이면 GP(유일한 진료 기준, 응급 목록 없음), 2024-05-31 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:04:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json",
+        "contentHash": "cc7d3d0aae9d988d1c786800074810388c706a403b6d0a7a2d632c44e0e10fe7"
       },
       "checks": [],
       "deployment": {
@@ -50961,7 +51238,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -51341,9 +51618,9 @@
         "src/data/blog-content/part5-scheduled.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 80 author B (executor); Risky batch 80 fix authors (executor)",
+      "readerQuestion": "라켓을 고를 때 사람들이 흔히 하는 실수가 무엇이고, 사양표를 어떻게 읽어야 피할 수 있는지 알고 싶다.",
       "differentiation": null,
       "before": {
         "contentHash": "84db5c8e1056f369caf3bc82005ab1843e1c052e32e25a083c8f440d7ad815d3",
@@ -51353,18 +51630,99 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c71af785dafabf6e4004773e05eda13f194be12c82f9009ee95680336020885d",
-        "scores": {},
-        "score": null,
+        "contentHash": "66496230ebf6e71f58b22a43bc332f6e8cbe32e16039245ff6f7bf46667610cd",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "헤드·무게·길이 효과, 입문 100~115·9.5~11oz·표준 27인치, 장단점 알기 전 27인치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "9~12oz strung, 수준별 헤드, 음수=헤드라이트, 27/27.25~27.5인치, 그립 4 1/4·4 3/8, 16x19·18x20"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "빈 스윙 그립, 처음 스트링→부드러운 합성, 폴리 팔 부담, 주당 횟수=연간 교체"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "규칙 4→부록 II, 전체 길이 73.7cm(29.0in)·폭 31.7cm(12.5in) 이하"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "기술·장비 위험 요인, 장비 점검 권고, 'Stiffer racquets and looser-strung racquets often can reduce the stress on the forearm'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "최소 2주 휴식·자가 관리 후에도 통증이면 GP, 2024-05-31 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://us.yonex.com/products/ezone-100",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "Unstrung 300g"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://au.wilson.com/products/blade-98-16x19-v9-tennis-racket",
+          "checkedAt": "2026-12-26T07:42:00+09:00",
+          "claims": [
+            "Unstrung weight 305g"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:04:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json",
+        "contentHash": "66496230ebf6e71f58b22a43bc332f6e8cbe32e16039245ff6f7bf46667610cd"
       },
       "checks": [],
       "deployment": {
@@ -51378,7 +51736,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -52805,9 +53163,9 @@
         "src/data/blog-content/part30-reviewed-september-2026.ts",
         "src/data/blog-posts-reviewed-september-2026.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 80 fix author A (executor); Risky batch 80 fix authors (executor)",
+      "readerQuestion": "더운 날 대회에 가기 전, 물병 말고 무엇을 확인해야 물 준비가 비지 않나요?",
       "differentiation": null,
       "before": {
         "contentHash": "1e67e94b716973b91cf0f1c1864a5b10de5d210bd8887c0d1d86e99a5acad218",
@@ -52817,18 +53175,113 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "349effe9fd10ddf578b68324365be48831bb6540ecb5e485398d3dc81994ec21",
-        "scores": {},
-        "score": null,
+        "contentHash": "a50ac10a07c5471ab9684342c962bb6c7bc6f1d2bbfc9156ceebacb934cffb5a",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "활동 전 약 2컵(1/2리터), 활동 중 20분마다 한 컵, 갈증 기다리지 않기",
+            "가장 힘든 활동은 가장 시원한 시간대, 가장 더운 시간에는 강도 낮추고 더 자주 휴식",
+            "폭염경보: 야외행사·활동 금지, 장시간 활동 피하기, 오후 2~5시 옥외활동 중지",
+            "취약계층: 오후 2~5시 외출·활동 피하고 시원한 실내에 머무르기",
+            "열사병 의심 시 물을 먹이지 말고 즉시 119",
+            "부르는 말에 응답이 명료하고 의식이 뚜렷할 때에만 물",
+            "휴식을 위해 그늘 또는 통풍이 잘되는 장소 마련",
+            "응급조치: 그늘·냉방 실내로 이동, 옷 벗기고 물 뿌리고 부채",
+            "2026-08-03 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "평소보다 더 마시고 갈증 기다리지 않기",
+            "기온 낮은 이른·늦은 시간에 일정",
+            "천천히 시작",
+            "헐렁하고 밝은 옷",
+            "근육 경련은 초기 신호일 수 있음",
+            "faint or weak면 모든 활동 멈추고 시원한 곳으로",
+            "동료 상태 살피기",
+            "2024-06-25 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tennis-health---fitness/national/hydration-matters.html",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "땀 양·땀 속 나트륨 농도 개인차, one-size-fits-all 아님",
+            "나트륨 200~2000mg/L",
+            "방광 비우기→체중→1시간 운동→체중, 1파운드=16액량온스",
+            "체중 2% 손실과 증상"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/niosh/heat-stress/recommendations/index.html",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "2시간 미만 중간 강도 15~20분마다 1컵(8온스)",
+            "몇 시간 땀 흘리면 전해질 균형 스포츠음료",
+            "시간당 6컵 이하",
+            "7~14일 적응",
+            "2026-07-16"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "열탈진 신호 9개와 처치",
+            "30분 기준",
+            "111 기준(Get help from NHS 111 now)",
+            "열사병 999 8항목('confusion and lack of coordination')",
+            "기다리는 동안: 젖은 천·부채질·회복 자세·CPR, Do not drive yourself to A&E",
+            "예방: 오전 11시~오후 3시 햇볕 피하기",
+            "2026-05-28 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "탈수 신호 8가지",
+            "소변이 옅은 색이 될 만큼 마시기, 더운 날·운동 때 더 마시기",
+            "서둘러 진료(GP·111) 6항목(대천문 함몰, 짙은 노란색 소변·기저귀 포함)",
+            "999 5항목(빠른 호흡, 평소보다 졸림 포함), 쇼크, 직접 운전 금지, 약 챙기기",
+            "2026-05-01 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:04:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json",
+        "contentHash": "a50ac10a07c5471ab9684342c962bb6c7bc6f1d2bbfc9156ceebacb934cffb5a"
       },
       "checks": [],
       "deployment": {
@@ -52842,7 +53295,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -56230,9 +56683,9 @@
         "src/data/blog-content/part5-scheduled.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 80 fix author B (executor); Risky batch 80 fix authors (executor)",
+      "readerQuestion": "서울에서 공공 테니스장을 예약하려면 시설마다 예약 경로, 요금, 취소·우천 규칙이 어떻게 다른지 결제 전에 비교하고 싶다.",
       "differentiation": null,
       "before": {
         "contentHash": "f9ee32920f6bae4d9d8b75d789bf1e2fff64301462b90e73668a64c64d7a7980",
@@ -56242,18 +56695,147 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a6c01540f629a37ff4eec4847e4e582cb4ffcf999fbe9bddf84fe77e3bd511dc",
-        "scores": {},
-        "score": null,
+        "contentHash": "9bf6757a7154bcbff98d838f501c6e457db643f6140c143f3b7c7ab33b96bf35",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.ksponco.or.kr/online/tennis/usage_guide.do",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "메인1·실내4·실외14면, 실외 06~22·실내 06~21",
+            "1시간 요금 실외 평일 10,000/13,000, 주말·공휴일 15,000/18,000, 실내 30,000/35,000",
+            "온라인 예약만, 전화 불가, 6일 전 09:00 선착순, 1인 2시간",
+            "당일 신분증 지참·회원안내실 확인",
+            "취소 결제 당일 23:50 전액, 다음 날~전날 22:00 10%(환불표 '공제' vs 규칙 문단 '추가 결제'), 당일 불가",
+            "우천 등 기상악화 당일 환불은 전화·방문 신청자 한정 전액(환불표상 실외코트, 현지 기준 판단)",
+            "2시간 이상 예약 시 주차권 5,000원 1인 1차 한정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.ksponco.or.kr/sports/menu.es?mid=a70301000000",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "'실외 19번 코트 운영 중단 안내' 2026-10-30",
+            "'2027년도 올림픽테니스장 연간 월코트 이용단체 공개모집' 2026-11-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.ycs.or.kr/fmcs/34",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "06~22, 신정·설·추석 연휴·노동절·정비 휴관",
+            "1~10번, 실내 4·5·6번",
+            "2시간 요금 실외 9,900/12,800, 실내 23,000/30,000, 야간 실외 100%·실내 5,000원 가산",
+            "구민 우선 09:00~09:30, 09:30~ 일반, 일주일 후 사용분까지, 1일 1면 최대 4시간, 회원가입 후 온라인",
+            "환불: 예약 당일 전액, 강우·강설 등 천재지변으로 코트 사용 불가 시 전액, 익일~전날 10% 공제, 당일 불가, 1~2주",
+            "강우는 코트가 젖을 정도(관리자 판단), 강설 시 운영중단, 폭염·한파·강풍·태풍·미세먼지 기준 별도",
+            "주차: 대관회원 이용시간+1시간, 강습회원 1시간",
+            "강습회원 방문·유선 신청, 월 강습료 표",
+            "전용사용 1면 09:00~17:00 평일 70,000·토일공휴일 91,000, 승인 후 납부"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sisul.or.kr/open_content/childrenpark/guidance/facility/rent_tennis.jsp",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "실내1·실외2면",
+            "2시간 평일 실내 25,000·실외 8,000, 주말·공휴일·야간 실내 32,500·실외 10,400",
+            "2시간 초과 50% 할인",
+            "공공서비스예약, 운영시간·취소·우천 규정 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251222165235004651",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "서울시설공단, 광진구 능동로 216(능동)",
+            "선착순, 1회 1팀, 취소 '이용기간시작일 1일 전까지'",
+            "이용료 납부는 관리기관 규정 준용(환불 문구 없음), 우천 규정 없음",
+            "아차산역 3번 출구 약 731m 도보 약 7분, 어린이대공원역 2번 출구 약 1.5km 약 23분, 주차장 후 도보 약 10분"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://hangang.seoul.go.kr/www/contents/777.do?mid=516",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "테니스장은 '위탁(사용수익허가) 체육시설 이용 안내' 표: 광나루·뚝섬·이촌·난지·잠원·망원, 1회 2시간 8,000원, 주말·공휴일·조명 30% 가산, 서울시공공서비스예약",
+            "변경 불가·하루 전 취소·우천 전화 취소·소모품 미대여·30일 전 예약·운영시간은 '예약제 직영체육시설'(축구장·야구장·배구장·농구장·족구장·배드민턴장·풋살장) 절에만 있음",
+            "수정일 2026-04-17"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://hangang.seoul.go.kr/www/facility/typeDashBoard.do?mid=515&opt3=SPORTS",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "광나루 테니스장 강동구 암사동 637-4, 이촌 테니스장 용산구 용산동6가 450-1, 위탁시설·유료·예약·연중",
+            "난지·뚝섬·망원·잠원은 현황 표에만 있음, 실내외·코트 수·교통·주차 정보 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260221191436528942",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "서비스종료, 2026.03 주말·공휴일, 마포구 한강난지로 162(상암동)",
+            "문의처 운영 업체, '미래한강본부의 협의된 사항'",
+            "취소 이용일 1일 전까지, 환불 금액 규정 없음",
+            "기상상황 시 관리자 통제, 우천(설천) 시 코트 상태 예약자 확인",
+            "'예약 후 양도·양수 및 교환, 강습 등 부정이용 불가'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230418105224268386",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "서비스종료, 2023.05",
+            "2일 전 전액, 1일 전 30% 공제, 당일 이후 불가",
+            "기상·미세먼지 특보 등으로 취소 시 전액 반환"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://news.seoul.go.kr/gov/archives/529543",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "공공서비스 예약에서 체육시설 등 예약정보 통합 조회·신청, 수정일 2026-10-12"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:04:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json",
+        "contentHash": "9bf6757a7154bcbff98d838f501c6e457db643f6140c143f3b7c7ab33b96bf35"
       },
       "checks": [],
       "deployment": {
@@ -56267,7 +56849,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -67585,9 +68167,9 @@
         "src/data/blog-content/part1.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 80 author A (executor); Risky batch 80 fix authors (executor)",
+      "readerQuestion": "더운 날 테니스를 언제 치고, 물을 어떻게 마시고, 어떤 신호에서 멈추고 119를 불러야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "a80f02cc026ff6b8b4c90f9831286ef3034d204f3770aeebb1b0aad255eeb5be",
@@ -67597,18 +68179,83 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "691e2387e16beb4bc4764a7d869335c38592853ff29f6747512fdc7d34dd60c2",
-        "scores": {},
-        "score": null,
+        "contentHash": "7ac3c28b480c9f3f3557ea4cfa21dafde313d905732ec8f824f62216b2452be9",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "활동 시작 전 약 2컵(1/2리터), 활동 중 매 20분마다 한 컵",
+            "의식 저하·땀이 나지 않는 등 열사병 의심 시 물을 먹이지 말고 즉시 119",
+            "응답이 명료하고 의식이 뚜렷할 때만 물, 의식 없으면 질식 위험",
+            "그늘·냉방 실내로 이동, 옷을 벗기고 물 뿌리고 부채질",
+            "가장 힘든 육체 활동은 가장 시원한 시간대(오후 2~5시 외출·활동 피하기 문장은 취약계층 대상, 폭염경보 시 오후 2~5시 옥외활동 중지)",
+            "업데이트 2026-08-03"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "열탈진 신호 9개와 피부색 주석",
+            "처치 4단계, 30분, 111",
+            "999 열사병 8항목",
+            "기다리는 동안 젖은 천·부채질·회복 자세·CPR",
+            "예방: 오전 11시~오후 3시 햇볕 피하기, 격한 운동 피하기, 밝고 헐렁한 옷",
+            "검토 2026-05-28, 다음 2029-05-28"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "평소보다 더 마시고 갈증을 기다리지 않기",
+            "이른·늦은 시간 연습",
+            "천천히 시작",
+            "헐렁하고 가볍고 밝은 옷",
+            "근육 경련은 초기 신호일 수 있음",
+            "faint or weak이면 모든 활동 멈추고 시원한 곳으로",
+            "동료 서로 살피기",
+            "검토 2024-06-25"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "탈수 증상 8개(목마름, 두통·어질함, 짙은 노란색·강한 냄새 소변, 소변 횟수 감소, 어지럼, 피곤함, 입·입술·혀 마름, 눈 꺼짐)",
+            "소변이 옅은 색, 더운 날·운동 때 더 마시기, 물·설탕 없는 묽은 음료, 약사 경구 수분 보충 용액",
+            "urgent GP/111 6항목(대천문 함몰 포함), 999/A&E 5항목, 쇼크, 운전 금지, 약 챙기기",
+            "검토 2026-05-01, 다음 2029-05-01"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:04:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json",
+        "contentHash": "7ac3c28b480c9f3f3557ea4cfa21dafde313d905732ec8f824f62216b2452be9"
       },
       "checks": [],
       "deployment": {
@@ -67622,7 +68269,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -67868,9 +68515,9 @@
         "src/data/blog-content/part2.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 80 fix author A (executor); Risky batch 80 fix authors (executor)",
+      "readerQuestion": "테니스 칠 때 물과 전해질 음료는 각각 언제 생각해야 하고, 내 땀 양은 어떻게 알 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "df033eb4b2163ec63d91d7d53eb318f343a59c28f99bd89f7f7575f5ed6ceac9",
@@ -67880,18 +68527,97 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2576f30e0f4fad86947327b3ddcfb41bd87a4ec8c701b7be799e478506c79441",
-        "scores": {},
-        "score": null,
+        "contentHash": "080c28ccc57a9432b6b93208a241847268ca2b51c9dbb9a967408881af81a283",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "탈수 신호 8가지",
+            "소변이 옅은 색이 될 만큼 마시기, 더운 날·운동 때 더 마시기",
+            "서둘러 진료(GP·111) 6항목(대천문 함몰, 짙은 노란색 소변·기저귀 포함)",
+            "999 5항목(빠른 호흡, 평소보다 졸림 포함), 쇼크, 직접 운전 금지, 약 챙기기",
+            "2026-05-01 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "열탈진 신호 9개와 처치",
+            "30분 기준",
+            "111 기준(Get help from NHS 111 now)",
+            "열사병 999 8항목('confusion and lack of coordination')",
+            "기다리는 동안: 젖은 천·부채질·회복 자세·CPR, Do not drive yourself to A&E",
+            "예방: 오전 11시~오후 3시 햇볕 피하기",
+            "2026-05-28 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "활동 전 약 2컵(1/2리터), 활동 중 20분마다 한 컵, 갈증 기다리지 않기",
+            "가장 힘든 활동은 가장 시원한 시간대, 가장 더운 시간에는 강도 낮추고 더 자주 휴식",
+            "폭염경보: 야외행사·활동 금지, 장시간 활동 피하기, 오후 2~5시 옥외활동 중지",
+            "취약계층: 오후 2~5시 외출·활동 피하고 시원한 실내에 머무르기",
+            "열사병 의심 시 물을 먹이지 말고 즉시 119",
+            "부르는 말에 응답이 명료하고 의식이 뚜렷할 때에만 물",
+            "휴식을 위해 그늘 또는 통풍이 잘되는 장소 마련",
+            "응급조치: 그늘·냉방 실내로 이동, 옷 벗기고 물 뿌리고 부채",
+            "2026-08-03 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tennis-health---fitness/national/hydration-matters.html",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "땀 양·땀 속 나트륨 농도 개인차, one-size-fits-all 아님",
+            "나트륨 200~2000mg/L",
+            "방광 비우기→체중→1시간 운동→체중, 1파운드=16액량온스",
+            "체중 2% 손실과 증상"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/niosh/heat-stress/recommendations/index.html",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "2시간 미만 중간 강도 15~20분마다 1컵(8온스)",
+            "몇 시간 땀 흘리면 전해질 균형 스포츠음료",
+            "시간당 6컵 이하",
+            "7~14일 적응",
+            "2026-07-16"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:04:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-A-editorial-review.json",
+        "contentHash": "080c28ccc57a9432b6b93208a241847268ca2b51c9dbb9a967408881af81a283"
       },
       "checks": [],
       "deployment": {
@@ -67905,7 +68631,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -94590,9 +95316,9 @@
         "src/data/blog-content/part1.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 80 fix author B (executor); Risky batch 80 fix authors (executor)",
+      "readerQuestion": "서울에서 테니스를 꾸준히 치려면 어느 생활권을 중심으로 코트를 정하고, 그곳에서 강습·동호회를 어떻게 이어갈지 알고 싶다.",
       "differentiation": null,
       "before": {
         "contentHash": "d4144896f3180c83d61f14d8feda0142b55c5dd32931b9610f01f49d59352051",
@@ -94602,18 +95328,146 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5078022e740bd3b2441d2009da75f61947bf5b2a5e73133df0745f8c4d140115",
-        "scores": {},
-        "score": null,
+        "contentHash": "a636876c1f644529f4de1322b025745265cd94697c71edad7db25446b24c0741",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.ksponco.or.kr/online/tennis/directns.do",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "송파구 올림픽로 424(방이동) 올림픽공원 실내테니스장 내",
+            "5·9호선 올림픽공원역 3·4번 출구",
+            "출입구별 버스 안내(정류장명 '올림픽공원 테니스장'), 도보 시간·주차 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.ksponco.or.kr/online/tennis/usage_guide.do",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "메인1·실내4·실외14면, 실외 06~22·실내 06~21",
+            "1시간 요금 실외 평일 10,000/13,000, 주말·공휴일 15,000/18,000, 실내 30,000/35,000",
+            "온라인 예약만, 전화 불가, 6일 전 09:00 선착순, 1인 2시간",
+            "당일 신분증 지참·회원안내실 확인",
+            "취소 결제 당일 23:50 전액, 다음 날~전날 22:00 10%(환불표 '공제' vs 규칙 문단 '추가 결제'), 당일 불가",
+            "우천 등 기상악화 당일 환불은 전화·방문 신청자 한정 전액(환불표상 실외코트, 현지 기준 판단)",
+            "2시간 이상 예약 시 주차권 5,000원 1인 1차 한정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.ksponco.or.kr/sports/olparktennis",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "강좌안내, 온라인수강신청 메뉴"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.ksponco.or.kr/sports/menu.es?mid=a70301000000",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "'실외 19번 코트 운영 중단 안내' 2026-10-30",
+            "'2027년도 올림픽테니스장 연간 월코트 이용단체 공개모집' 2026-11-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.ycs.or.kr/fmcs/166",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "양천구 목동동로 298(목동, 목동 환승주차장내)",
+            "정류소 '행복한세상' 6624·6637·571·603",
+            "지하철 안내 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.ycs.or.kr/fmcs/34",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "06~22, 신정·설·추석 연휴·노동절·정비 휴관",
+            "1~10번, 실내 4·5·6번",
+            "2시간 요금 실외 9,900/12,800, 실내 23,000/30,000, 야간 실외 100%·실내 5,000원 가산",
+            "구민 우선 09:00~09:30, 09:30~ 일반, 일주일 후 사용분까지, 1일 1면 최대 4시간, 회원가입 후 온라인",
+            "환불: 예약 당일 전액, 강우·강설 등 천재지변으로 코트 사용 불가 시 전액, 익일~전날 10% 공제, 당일 불가, 1~2주",
+            "강우는 코트가 젖을 정도(관리자 판단), 강설 시 운영중단, 폭염·한파·강풍·태풍·미세먼지 기준 별도",
+            "주차: 대관회원 이용시간+1시간, 강습회원 1시간",
+            "강습회원 방문·유선 신청, 월 강습료 표",
+            "전용사용 1면 09:00~17:00 평일 70,000·토일공휴일 91,000, 승인 후 납부"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251222165235004651",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "서울시설공단, 광진구 능동로 216(능동)",
+            "선착순, 1회 1팀, 취소 '이용기간시작일 1일 전까지'",
+            "이용료 납부는 관리기관 규정 준용(환불 문구 없음), 우천 규정 없음",
+            "아차산역 3번 출구 약 731m 도보 약 7분, 어린이대공원역 2번 출구 약 1.5km 약 23분, 주차장 후 도보 약 10분"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://hangang.seoul.go.kr/www/contents/777.do?mid=516",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "테니스장은 '위탁(사용수익허가) 체육시설 이용 안내' 표: 광나루·뚝섬·이촌·난지·잠원·망원, 1회 2시간 8,000원, 주말·공휴일·조명 30% 가산, 서울시공공서비스예약",
+            "변경 불가·하루 전 취소·우천 전화 취소·소모품 미대여·30일 전 예약·운영시간은 '예약제 직영체육시설'(축구장·야구장·배구장·농구장·족구장·배드민턴장·풋살장) 절에만 있음",
+            "수정일 2026-04-17"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://hangang.seoul.go.kr/www/facility/typeDashBoard.do?mid=515&opt3=SPORTS",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "광나루 테니스장 강동구 암사동 637-4, 이촌 테니스장 용산구 용산동6가 450-1, 위탁시설·유료·예약·연중",
+            "난지·뚝섬·망원·잠원은 현황 표에만 있음, 실내외·코트 수·교통·주차 정보 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260221191436528942",
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "서비스종료, 2026.03 주말·공휴일, 마포구 한강난지로 162(상암동)",
+            "문의처 운영 업체, '미래한강본부의 협의된 사항'",
+            "취소 이용일 1일 전까지, 환불 금액 규정 없음",
+            "기상상황 시 관리자 통제, 우천(설천) 시 코트 상태 예약자 확인",
+            "'예약 후 양도·양수 및 교환, 강습 등 부정이용 불가'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:04:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch80-B-editorial-review.json",
+        "contentHash": "a636876c1f644529f4de1322b025745265cd94697c71edad7db25446b24c0741"
       },
       "checks": [],
       "deployment": {
@@ -94627,7 +95481,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

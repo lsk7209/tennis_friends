@@ -892,66 +892,104 @@ const featuredArticleOverrides: Record<string, BlogContentEntry> = {
     ],
   },
   "seoul-best-tennis-courts": {
-    summary:
-      "서울 테니스장은 이름값보다 예약 성공률, 이동 시간, 조명, 우천 취소 기준, 주차까지 함께 봐야 실패가 적습니다. 올림픽공원, 목동, 광나루·뚝섬·이촌·난지·잠원 한강공원 테니스장을 공식 안내 기준으로 비교했습니다.",
-    highlight:
-      "서울 테니스장 선택은 1회 방문 만족도가 아니라 집이나 직장에서 30분 안에 반복 방문할 수 있는 코트를 찾는 문제입니다.",
-    tags: ["서울 테니스장", "코트 예약", "공공 코트", "입문자"],
+    summary: "올림픽공원, 목동, 서울어린이대공원, 한강공원 테니스장의 예약 경로, 코트 구성, 요금, 취소·우천 규칙을 2026년 12월 25일 각 운영 기관 공식 안내와 서울시 공공서비스예약 화면으로 확인해 비교했습니다. 한강공원 테니스장은 위탁 시설이라 규칙을 예약 화면에서 확인하는 방법을 담았습니다.",
+    highlight: "서울 공공 테니스장은 예약이 열리는 시점, 위약금 없는 취소 마감, 우천 환불 신청 방법이 시설마다 다르고, 한강공원처럼 예약 화면마다 규칙이 다른 곳도 있습니다. 결제 전에 그 화면의 취소·환불 항목을 확인하세요.",
+    tags: ["서울 테니스장", "공공 테니스장", "코트 예약", "한강공원 테니스장"],
     content: `
-      <p>서울에서 테니스장을 고를 때 가장 먼저 볼 것은 코트 이름이 아니라 반복성입니다. 한 번 가기 좋은 코트와 3개월 동안 꾸준히 갈 수 있는 코트는 다릅니다. 특히 공공 코트는 예약 오픈 시간, 취소 규정, 조명료, 주차 동선이 만족도를 크게 바꿉니다.</p>
-      <div class="tf-tldr">
-        <p class="tf-tldr-title">핵심 요약</p>
-        <ul>
-          <li>입문자는 집이나 직장에서 30분 안에 도착하고 평일 야간 예약이 가능한 코트부터 보는 것이 낫습니다.</li>
-          <li>올림픽공원은 시설 선택지가 넓고, 목동은 구립 실내·실외 코트와 강습 동선을 함께 볼 수 있습니다.</li>
-          <li>한강공원 코트는 광나루, 뚝섬, 이촌, 난지, 잠원처럼 접근성은 좋지만 날씨와 바람 변수를 꼭 확인해야 합니다.</li>
-        </ul>
-      </div>
-      <h2>서울 테니스장 7곳 비교</h2>
-      <p>아래 7곳은 공식 안내에서 예약·이용 정보를 확인할 수 있는 대표 후보입니다. 요금과 운영 시간은 수시로 바뀔 수 있으므로 실제 결제 전에는 반드시 공식 페이지의 최신 공지를 다시 확인하세요.</p>
-      <table>
-        <thead><tr><th>코트</th><th>추천 대상</th><th>예약 전 확인 포인트</th></tr></thead>
-        <tbody>
-          <tr><td>올림픽공원 테니스장</td><td>실내·실외 선택지와 주차를 함께 보는 동호인</td><td>이용일 7일 전 선착순 예약, 1인 예약 시간, 실내·실외 요금 차이</td></tr>
-          <tr><td>목동테니스장</td><td>서부권 입문자, 강습과 대관을 같이 보는 사람</td><td>양천구민 우선 예약 시간, 실내 4~6번 코트, 예약자 본인 참여 기준</td></tr>
-          <tr><td>광나루 한강공원</td><td>동부권에서 야외 코트를 반복 이용하려는 사람</td><td>한강공원 공통 요금, 조명·주말 가산, 바람</td></tr>
-          <tr><td>뚝섬 한강공원</td><td>대중교통 접근성과 야외 분위기를 중시하는 사람</td><td>주말 경쟁, 우천 취소, 라켓·공 개인 지참</td></tr>
-          <tr><td>이촌 한강공원</td><td>용산·서초·마포권에서 퇴근 후 치려는 사람</td><td>평일 야간 잔여 시간, 주차 혼잡, 조명 시간</td></tr>
-          <tr><td>난지 한강공원</td><td>마포·상암권 주말 플레이어</td><td>대중교통 후 도보 시간, 바람, 취소 가능 시점</td></tr>
-          <tr><td>잠원 한강공원</td><td>강남·서초권에서 공공 코트를 찾는 사람</td><td>예약 경쟁, 주차비, 주말·공휴일 가산</td></tr>
-        </tbody>
-      </table>
-      <h2>입문자라면 이렇게 고르세요</h2>
-      <p>초보자는 센터코트 같은 분위기보다 공을 많이 칠 수 있는 환경이 더 중요합니다. 첫 달에는 집에서 가까운 코트 2곳, 직장에서 가까운 코트 1곳을 저장하고 평일 야간과 주말 오전의 예약 가능성을 따로 봅니다. 레슨을 병행한다면 코치의 유명세보다 같은 시간대에 꾸준히 들어갈 수 있는지가 먼저입니다.</p>
-      <h2>예약 전에 반드시 볼 체크리스트</h2>
-      <ul>
-        <li>예약 오픈 시간이 오전 9시인지, 시설별 별도 시스템인지 확인합니다.</li>
-        <li>우천·강설·폭염·미세먼지 때 취소와 환불이 어떻게 처리되는지 확인합니다.</li>
-        <li>조명료, 주차권, 주말·공휴일 가산이 포함인지 별도인지 확인합니다.</li>
-        <li>한강공원 코트는 공, 라켓 등 소모품 대여가 없다는 전제로 준비합니다.</li>
-        <li>처음 한 달은 하드코트와 실내 코트를 각각 한 번씩 경험해 몸에 맞는 표면을 찾습니다.</li>
-      </ul>
-      <h2>공식 출처로 다시 확인할 곳</h2>
-      <p>올림픽공원은 <a href="https://www.ksponco.or.kr/sports/menu.es?mid=a70203000000" rel="noopener noreferrer">올림픽테니스장 일일입장 안내</a>에서 예약 기간, 코트별 요금, 주차권 기준을 확인할 수 있습니다. 목동테니스장은 <a href="https://www.ycs.or.kr/fmcs/34" rel="noopener noreferrer">양천구시설관리공단 목동테니스장 이용안내</a>에서 운영 시간, 우선 예약, 실내·실외 요금, 환불 기준을 확인하세요.</p>
-      <p>한강공원 테니스장은 <a href="https://hangang.seoul.go.kr/www/contents/777.do?mid=516" rel="noopener noreferrer">서울시 미래한강본부 체육시설 이용안내</a>와 <a href="https://yeyak.seoul.go.kr/web/search/selectPageListDetailSearchImg.do?code=T100&amp;dCode=T108" rel="noopener noreferrer">서울시 공공서비스예약 테니스장 목록</a>을 같이 확인하는 편이 안전합니다. 개인 일정은 <a href="/utility/tennis-time-availability-planner">테니스 시간표 플래너</a>에 넣고, 표면 적응은 <a href="/utility/court-surface-advisor">코트 표면 어드바이저</a>로 먼저 비교해보세요.</p>
-    `,
-    faq: [
-      {
-        question: "서울 테니스장은 어디가 가장 좋나요?",
-        answer:
-          "절대적인 1위보다 생활권 기준이 중요합니다. 집이나 직장에서 30분 안에 도착하고, 원하는 시간대 예약 가능성이 있는 코트가 가장 좋습니다. 시설만 보면 올림픽공원, 반복성과 강습 동선까지 보면 목동, 야외 접근성은 한강공원 코트를 우선 비교해볼 만합니다.",
-      },
-      {
-        question: "입문자는 실내 코트가 더 좋나요?",
-        answer:
-          "처음 한두 달은 실내 코트가 날씨 영향을 덜 받아 좋습니다. 다만 비용이 높을 수 있어 야외 공공 코트와 병행하는 방식이 현실적입니다.",
-      },
-      {
-        question: "서울 공공 테니스장 예약은 어디서 하나요?",
-        answer:
-          "한강공원 코트는 서울시 공공서비스예약에서 확인하고, 목동처럼 구립 시설은 해당 시설관리공단 페이지를 확인해야 합니다. 올림픽공원 테니스장은 별도 온라인 예약 안내를 따르는 식으로 시설마다 예약 경로가 다릅니다.",
-      },
-    ],
+<div class="article-summary">
+<p><strong>먼저 알아 둘 점</strong></p>
+<ul>
+<li>아래 시설 정보는 2026년 12월 25일에 각 운영 기관의 공식 안내 페이지와 서울시 공공서비스예약 화면을 열어 확인한 내용입니다. 올림픽공원·목동·어린이대공원 안내 페이지에는 게시일이나 수정일이 따로 없고, 한강공원 체육시설 이용 안내는 2026년 4월 17일 수정으로 표시돼 있습니다.</li>
+<li>한강공원 테니스장은 미래한강본부 안내에서 위탁(사용수익허가) 체육시설로 분류돼 있고, 그 항목에는 요금과 예약 경로만 적혀 있습니다. 취소·환불·우천 규칙은 공공서비스예약의 각 예약 화면을 따라야 합니다.</li>
+<li>어느 코트가 "가장 좋다"는 순위는 매기지 않았습니다. 예약 경로, 코트 구성, 요금 표기, 취소 규칙을 같은 기준으로 나란히 놓았습니다.</li>
+</ul>
+</div>
+<p>서울에서 칠 곳을 찾으면 코트 이름은 쉽게 나오지만, 예약이 언제 열리는지, 비 오는 날 환불을 어떻게 신청하는지는 시설마다 흩어져 있습니다. 이 글은 운영 기관이 이용 안내를 직접 공개한 공공 테니스장을 골라, 처음 예약하는 사람이 결제 전에 비교할 항목을 한곳에 모았습니다.</p>
+
+<h2>공식 안내로 확인한 서울 공공 테니스장 비교</h2>
+<table>
+<caption>서울 공공 테니스장 이용 조건 비교(2026년 12월 25일 각 운영 기관 페이지 확인)</caption>
+<thead>
+<tr><th scope="col">시설</th><th scope="col">운영 기관·관리 방식</th><th scope="col">코트 구성</th><th scope="col">예약 경로</th><th scope="col">공식 요금 표기</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">올림픽공원 테니스장</th><td>국민체육진흥공단</td><td>이용 안내 기준 총 19면(메인 1면, 실내 4면, 실외 14면)</td><td>공단 온라인 예약만 가능, 전화 예약 불가</td><td>1시간 기준 실외 평일 주간 10,000원·야간 13,000원, 주말·공휴일 주간 15,000원·야간 18,000원 / 실내 평일 30,000원, 주말·공휴일 35,000원</td></tr>
+<tr><th scope="row">목동테니스장</th><td>양천구시설관리공단</td><td>1~10번 코트, 이 중 4·5·6번이 실내</td><td>공단 누리집 회원 가입 후 온라인 예약</td><td>1면 2시간 기준 실외 평일 9,900원, 주말·공휴일 12,800원 / 실내 평일 23,000원, 주말·공휴일 30,000원. 야간 조명은 실외 시간당 요금의 100% 가산, 실내 시간당 5,000원 가산</td></tr>
+<tr><th scope="row">서울어린이대공원 테니스장</th><td>서울시설공단</td><td>실내 1면, 실외 2면</td><td>서울시 공공서비스예약</td><td>1면 2시간 기준 평일 실내 25,000원·실외 8,000원, 주말·공휴일·야간 실내 32,500원·실외 10,400원. 2시간을 넘기면 초과 시간은 시간당 금액의 50% 할인</td></tr>
+<tr><th scope="row">한강공원 테니스장(광나루·뚝섬·이촌·난지·잠원·망원)</th><td>미래한강본부 안내상 6곳 모두 위탁(사용수익허가) 체육시설. 위탁 운영자 이름은 안내 페이지에 없음</td><td>공원별 코트 수는 확인한 공식 페이지에 없음</td><td>서울시 공공서비스예약</td><td>1회 2시간 8,000원, 주말·공휴일·조명 이용 시 30% 가산</td></tr>
+</tbody>
+</table>
+<p>요금 단위가 시설마다 다릅니다. 올림픽공원은 1시간, 나머지는 2시간 기준으로 적혀 있으니 비교할 때 단위를 맞춰 보세요.</p>
+
+<h2>시설별로 예약 전에 확인할 규칙</h2>
+<h3>올림픽공원 테니스장</h3>
+<p><a href="https://www.ksponco.or.kr/online/tennis/usage_guide.do" target="_blank" rel="noopener noreferrer">국민체육진흥공단 올림픽공원 테니스장 이용 안내</a>에 따르면 실외 코트는 06:00~22:00, 실내 코트는 06:00~21:00에 운영합니다. 이용일 6일 전 오전 9시부터 선착순으로 예약이 열리고, 1인당 최대 2시간(1면 2시간 또는 2면 각 1시간)까지 잡을 수 있습니다. 이용 당일에는 예약자가 신분증을 들고 실내테니스장 회원안내실에서 확인을 받은 뒤 입장합니다.</p>
+<ul>
+<li>취소: 결제 당일 23:50까지는 위약금 없이 전액 환불, 결제 다음 날부터 이용 전날 22:00까지는 10% 위약금, 이용 당일에는 환불이 되지 않습니다. 같은 페이지 안에서 이 10%를 환불표에서는 "공제 후 잔액 환불", 이용 규칙 문단에서는 "추가 결제 후 예약금 환불"로 다르게 적고 있으니, 취소 전에 어느 방식인지 결제 화면이나 회원안내실에 확인하세요.</li>
+<li>날씨: 비 같은 기상 악화로 이용 당일 환불을 요청할 때는 전화나 방문으로 신청한 경우에 한해 위약금 없이 전액 환불한다고 안내합니다.</li>
+<li>주차: 2시간 이상 예약하면 1인 1매로 5,000원 주차권을 회원안내실에서 신청할 수 있다고 적혀 있습니다.</li>
+<li>코트 운영: <a href="https://www.ksponco.or.kr/sports/menu.es?mid=a70301000000" target="_blank" rel="noopener noreferrer">올림픽테니스장 공지사항</a>에 "실외 19번 코트 운영 중단 안내"(2026년 10월 30일)가 올라와 있습니다. 실제로 예약할 수 있는 코트는 예약 화면과 공지를 함께 보세요.</li>
+</ul>
+<h3>목동테니스장</h3>
+<p><a href="https://www.ycs.or.kr/fmcs/34" target="_blank" rel="noopener noreferrer">양천구시설관리공단 목동테니스장 이용 안내</a>에는 운영 시간이 06:00~22:00이고 1월 1일, 설·추석 연휴, 근로자의 날, 정비일에 쉰다고 나와 있습니다. 양천구민 우선 예약은 09:00~09:30(1~10번 코트)이고, 구민이 아니면 09:30부터 남은 코트를 예약할 수 있습니다. 예약일 기준 일주일 뒤 사용분까지 잡을 수 있고(예: 1일에 8일 사용분까지), 하루에 1면, 최대 4시간까지 예약할 수 있습니다.</p>
+<ul>
+<li>취소: 예약 당일 취소는 전액 환불, 예약 다음 날부터 이용 전날까지는 10% 공제, 이용 당일에는 환불되지 않습니다. 환불이 계좌에 들어오기까지 1~2주가 걸릴 수 있다고 적혀 있습니다.</li>
+<li>날씨: 강우·강설처럼 코트를 쓸 수 없는 경우의 취소는 전액 환불 대상으로 적혀 있고, 비로 코트가 젖었을 때는 관리자 판단에 따른다고 안내합니다. 폭염·한파·강풍·태풍·미세먼지 때의 기준도 따로 있으니 해당 페이지에서 확인하세요.</li>
+</ul>
+<h3>서울어린이대공원 테니스장</h3>
+<p><a href="https://sisul.or.kr/open_content/childrenpark/guidance/facility/rent_tennis.jsp" target="_blank" rel="noopener noreferrer">서울시설공단 서울어린이대공원 테니스장 안내</a>에는 코트 구성과 요금, 서울시 공공서비스예약을 쓴다는 점만 나와 있고 운영 시간과 취소·우천 규정은 없습니다. 2026년 12월 25일에 연 <a href="https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251222165235004651" target="_blank" rel="noopener noreferrer">공공서비스예약의 어린이대공원 테니스장 A코트(토·공휴일 야간) 예약 화면</a>에는 선착순, 1회 1팀 신청, 취소는 이용 기간 시작일 1일 전까지로 적혀 있고, 이용료 납부와 환불은 관리 기관 규정을 따른다고만 나옵니다. 우천 규정은 이 화면에도 없습니다. 코트와 시간대마다 예약 화면이 따로 열리므로, 신청하는 화면의 취소 항목을 그때그때 확인하세요.</p>
+<h3>한강공원 테니스장</h3>
+<p><a href="https://hangang.seoul.go.kr/www/contents/777.do?mid=516" target="_blank" rel="noopener noreferrer">서울시 미래한강본부 체육시설 이용 안내</a>(2026년 4월 17일 수정 표시)에서 테니스장은 "위탁(사용수익허가) 체육시설 이용 안내" 표에 들어 있습니다. 이 표가 테니스장에 대해 알려 주는 것은 위치(광나루·뚝섬·이촌·난지·잠원·망원 한강공원), 요금(1회 2시간 8,000원, 주말·공휴일·조명 이용 시 30% 가산), 이용 방법(서울시 공공서비스예약) 세 가지뿐입니다.</p>
+<p>같은 페이지의 "예약제 직영체육시설 이용 안내"에는 예약 변경 불가, 이용 전날까지 취소, 우천 시 전화 취소, 공·라켓 미대여 같은 규칙이 있지만, 이 규칙들은 직영 시설 항목에 붙어 있고 위탁 시설인 테니스장에 적용된다는 말은 없습니다. 그래서 이 글에서는 한강공원 테니스장 규칙으로 옮기지 않았습니다.</p>
+<p>실제 규칙은 공공서비스예약에서 공원·코트·기간별로 따로 열리는 예약 화면에 적힙니다. 2026년 12월 25일에 열어 본 화면 두 개만 봐도 내용이 달랐습니다.</p>
+<ul>
+<li><a href="https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260221191436528942" target="_blank" rel="noopener noreferrer">난지 한강공원 테니스장 3번 코트(2026년 3월 주말·공휴일분, 서비스 종료)</a>: 문의처에 운영 업체가 적혀 있고(미래한강본부와 협의한 이용 수칙이라고 표시), 취소는 이용일 1일 전까지, 환불 금액 규정은 없으며, 비·눈·강풍·미세먼지 때는 관리자 통제를 따르고 비나 눈이 그친 뒤 코트 상태는 이용자가 직접 확인해야 한다고 적혀 있습니다.</li>
+<li><a href="https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230418105224268386" target="_blank" rel="noopener noreferrer">광나루 한강공원 테니스장 5번 코트(2023년 5월분, 서비스 종료)</a>: 사용일 2일 전까지 취소하면 전액, 1일 전이면 30% 공제 후 반환, 당일은 환불 불가, 기상 상황·미세먼지 특보로 취소되면 전액 반환이라고 적혀 있었습니다. 3년 전 화면이라 지금 규칙으로 보면 안 되고, 화면마다 규칙이 다를 수 있다는 예로만 보세요.</li>
+</ul>
+<p>한강공원 테니스장을 예약할 때는 결제하기 전에 그 예약 화면의 취소 기간, 환불 항목, 문의처를 확인하고, 라켓·공 대여나 비 오는 날 처리는 화면에 적힌 문의처에 물어보세요.</p>
+<p><a href="https://hangang.seoul.go.kr/www/facility/typeDashBoard.do?mid=515&amp;opt3=SPORTS" target="_blank" rel="noopener noreferrer">한강공원 체육시설 목록</a>에는 광나루 테니스장(강동구 암사동 637-4)과 이촌 테니스장(용산구 용산동6가 450-1)이 예약제·유료·연중 운영, 위탁시설로 표시돼 있습니다. 난지 테니스장 주소는 위의 2026년 3월분 예약 화면에 마포구 한강난지로 162(상암동)로 나옵니다. 뚝섬·잠원·망원 테니스장의 주소와 여섯 곳 모두의 코트 수는 확인한 공식 페이지에서 찾지 못했습니다.</p>
+
+<h2>처음 예약하는 사람을 위한 고르는 순서</h2>
+<p>아래 순서는 공식 규칙이 아니라 TennisFriends 편집부가 정리한 판단 순서입니다.</p>
+<ol>
+<li>갈 수 있는 요일과 시간대를 먼저 정합니다. 평일 퇴근 후라면 야간 조명 가산이 붙는지, 운영이 몇 시에 끝나는지가 먼저 걸러집니다.</li>
+<li>예약이 열리는 시점을 확인합니다. 올림픽공원은 이용일 6일 전 오전 9시, 목동은 양천구민 우선 09:00~09:30, 공공서비스예약을 쓰는 곳은 예약 화면의 접수 기간을 봐야 합니다.</li>
+<li>취소 위약금 구간을 메모합니다. 올림픽공원과 목동은 결제·예약 다음 날부터 10%가 걸리므로, 일정이 확실하지 않으면 예약을 서두르지 않는 편이 낫습니다.</li>
+<li>야외 코트를 고른다면 우천 환불을 어떻게 신청하는지 확인합니다. 올림픽공원은 전화·방문 신청, 목동은 강우·강설 시 전액 환불 대상이지만 코트가 젖은 정도는 관리자 판단입니다. 어린이대공원과 한강공원은 시설 안내 페이지에 우천 규정이 없으니 예약 화면과 문의처에서 확인합니다.</li>
+<li>당일 준비물을 챙깁니다. 올림픽공원은 예약자 신분증 확인이 필요합니다. 한강공원에서 라켓·공을 빌릴 수 있는지는 공식 안내에 없으니, 확인하지 못했다면 직접 챙겨 가는 편이 안전합니다.</li>
+</ol>
+
+<h2>내 예약 조건 기록표</h2>
+<table>
+<caption>후보 코트 비교 기록표(빈칸은 직접 적기)</caption>
+<thead>
+<tr><th scope="col">확인 항목</th><th scope="col">후보 1</th><th scope="col">후보 2</th><th scope="col">후보 3</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">집·직장에서 이동 시간</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">예약 오픈 시점(또는 예약 화면 접수 기간)</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">내가 칠 시간대 요금(조명·주말 가산 포함)</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">위약금 없는 취소 마감</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">우천 환불 신청 방법과 문의처</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">주차·준비물</th><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+<p>시간대를 정리할 때는 <a href="/utility/tennis-time-availability-planner">테니스 시간표 플래너</a>, 실내·실외 표면 차이가 궁금하면 <a href="/utility/court-surface-advisor">코트 표면 어드바이저</a>를 같이 써 보세요. 어느 지역을 중심으로 꾸준히 칠지, 찾아가는 길과 강습·단체 이용 안내부터 보고 싶다면 <a href="/blog/top-5-tennis-districts-seoul">서울 테니스 생활권 고르기</a>를 참고하세요.</p>
+
+<h2>참고한 공식 자료</h2>
+<ul>
+<li><a href="https://www.ksponco.or.kr/online/tennis/usage_guide.do" target="_blank" rel="noopener noreferrer">국민체육진흥공단, 올림픽공원 테니스장 이용 안내</a> — 코트 수, 운영 시간, 요금, 예약·취소·우천·주차 규칙. 게시일 표시 없음.</li>
+<li><a href="https://www.ksponco.or.kr/sports/menu.es?mid=a70301000000" target="_blank" rel="noopener noreferrer">국민체육진흥공단, 올림픽테니스장 공지사항</a> — "실외 19번 코트 운영 중단 안내"(2026년 10월 30일) 제목.</li>
+<li><a href="https://www.ycs.or.kr/fmcs/34" target="_blank" rel="noopener noreferrer">양천구시설관리공단, 목동테니스장 이용 안내</a> — 운영 시간, 휴장일, 요금, 구민 우선 예약, 예약 가능 기간, 환불·우천 규칙. 게시일 표시 없음.</li>
+<li><a href="https://sisul.or.kr/open_content/childrenpark/guidance/facility/rent_tennis.jsp" target="_blank" rel="noopener noreferrer">서울시설공단, 서울어린이대공원 테니스장 안내</a> — 코트 구성, 요금, 예약 경로. 게시일 표시 없음.</li>
+<li><a href="https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251222165235004651" target="_blank" rel="noopener noreferrer">서울시 공공서비스예약, 어린이대공원 테니스장 A코트(토·공휴일 야간)</a> — 선착순, 1회 1팀, 취소 기간, 환불은 관리 기관 규정 준용.</li>
+<li><a href="https://hangang.seoul.go.kr/www/contents/777.do?mid=516" target="_blank" rel="noopener noreferrer">서울시 미래한강본부, 체육시설 이용 안내</a> — 한강공원 테니스장 위치, 요금·가산, 예약 경로(위탁 체육시설 항목). 2026년 4월 17일 수정 표시.</li>
+<li><a href="https://hangang.seoul.go.kr/www/facility/typeDashBoard.do?mid=515&amp;opt3=SPORTS" target="_blank" rel="noopener noreferrer">서울시 미래한강본부, 체육(운동)시설 목록</a> — 광나루·이촌 테니스장 주소와 위탁시설 표시.</li>
+<li><a href="https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260221191436528942" target="_blank" rel="noopener noreferrer">서울시 공공서비스예약, 난지 한강공원 테니스장 3번 코트(2026년 3월분, 서비스 종료)</a>와 <a href="https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230418105224268386" target="_blank" rel="noopener noreferrer">광나루 한강공원 테니스장 5번 코트(2023년 5월분, 서비스 종료)</a> — 예약 화면별 취소·날씨 규칙과 문의처 표기, 난지 주소.</li>
+<li><a href="https://news.seoul.go.kr/gov/archives/529543" target="_blank" rel="noopener noreferrer">서울특별시, 공공서비스 예약 시스템 운영</a> — 체육시설 등 공공서비스 예약을 yeyak.seoul.go.kr에서 통합 조회·신청(2026년 10월 12일 게시).</li>
+</ul>
+`,
+    faq: [{"question": "서울 공공 테니스장은 어디서 예약하나요?", "answer": "시설마다 다릅니다. 2026년 12월 25일 확인 기준으로 올림픽공원 테니스장은 국민체육진흥공단 온라인 예약, 목동테니스장은 양천구시설관리공단 누리집, 서울어린이대공원과 한강공원 테니스장은 서울시 공공서비스예약(yeyak.seoul.go.kr)을 씁니다. 공공서비스예약은 코트·기간별로 예약 화면이 따로 열립니다."}, {"question": "비가 와서 못 치면 환불되나요?", "answer": "시설마다 다릅니다. 올림픽공원은 기상 악화로 당일 환불을 요청할 때 전화나 방문으로 신청하면 위약금 없이 전액 환불, 목동은 강우·강설로 코트를 쓸 수 없는 경우 전액 환불 대상이고 코트가 젖은 정도는 관리자 판단입니다. 서울어린이대공원과 한강공원 테니스장은 시설 안내 페이지에 우천 규정이 없으므로, 예약하는 화면의 취소·환불 항목과 문의처를 확인하세요."}, {"question": "한강공원 테니스장에서 라켓이나 공을 빌릴 수 있나요?", "answer": "미래한강본부 안내의 테니스장 항목(위탁 체육시설)에는 대여에 관한 내용이 없습니다. 같은 페이지의 소모품 미대여 문구는 직영 체육시설 항목에 있어 테니스장에 그대로 적용된다고 볼 수 없습니다. 예약 화면에 적힌 문의처에 물어보고, 확인하지 못했다면 직접 챙겨 가는 편이 안전합니다."}, {"question": "이 글의 요금과 규칙은 지금도 같은가요?", "answer": "2026년 12월 25일에 각 운영 기관 페이지와 공공서비스예약 화면에서 확인한 내용입니다. 요금과 규칙은 바뀔 수 있으니 결제 전에 공식 페이지와 예약 화면을 다시 확인하세요."}],
   },
   "winter-tennis-training": {
     summary:
@@ -1365,152 +1403,300 @@ const featuredArticleOverrides: Record<string, BlogContentEntry> = {
       },
     ],
   },
-  "common-tennis-racket-mistakes": {
-    summary:
-      "라켓 선택 실패는 브랜드보다 기준 부재에서 생깁니다. 무게, 헤드 크기, 그립 크기, 스트링 비용, 시타 방식까지 함께 봐야 첫 라켓과 두 번째 라켓 모두 실패 확률을 줄일 수 있습니다.",
-    highlight:
-      "좋은 라켓은 유명한 라켓이 아니라 내 타점이 늦지 않는 라켓입니다.",
-    tags: ["라켓 추천", "초보자 라켓", "그립 크기", "장비 선택"],
+  "adult-beginner-first-racket-guide": {
+    summary: "성인 입문자의 첫 라켓은 헤드 크기, 무게(스트링 포함 여부), 길이, 그립, 스트링 순서로 고르면 헷갈리지 않습니다. USTA·윌슨·테니스 오스트레일리아의 입문자 기준을 단계별로 정리하고 확인표와 시타 순서를 담았습니다.",
+    highlight: "USTA 기준으로 입문자 첫 라켓은 헤드 100~115제곱인치, 9.5~11온스, 표준 27인치에서 시작합니다. 그립은 편한 크기가 기준입니다.",
+    tags: ["입문 라켓", "성인 테니스", "라켓 무게", "그립 크기"],
     content: `
-      <p>라켓을 잘못 고르는 사람은 대개 너무 적게 알아서가 아니라 너무 많은 추천을 한꺼번에 봐서 기준을 잃습니다.</p>
-      <div class="tf-tldr">
-        <p class="tf-tldr-title">핵심 요약</p>
-        <ul>
-          <li>초보자는 프로 사용 모델보다 조작성과 팔 부담을 먼저 봐야 합니다.</li>
-          <li>시타는 포핸드만 하지 말고 리턴, 발리, 수비 공까지 해봐야 합니다.</li>
-          <li>라켓 가격보다 스트링 교체 비용과 그립 관리 비용도 함께 계산해야 합니다.</li>
-        </ul>
-      </div>
-      <h2>라켓 고를 때 흔한 실수 5가지</h2>
-      <table>
-        <thead><tr><th>실수</th><th>왜 문제인가</th><th>대안</th></tr></thead>
-        <tbody>
-          <tr><td>프로 모델 추종</td><td>무겁고 어렵다</td><td>내 스윙 속도 기준</td></tr>
-          <tr><td>디자인 우선</td><td>실전 조작성 놓침</td><td>20분 이상 시타</td></tr>
-          <tr><td>무게만 비교</td><td>밸런스 차이 무시</td><td>스윙웨이트 확인</td></tr>
-          <tr><td>그립 크기 무시</td><td>손목 부담 증가</td><td>그립 사이즈 체크</td></tr>
-          <tr><td>스트링 비용 제외</td><td>유지비 착각</td><td>교체 주기 포함</td></tr>
-        </tbody>
-      </table>
-      <h2>첫 라켓 선택 기준</h2>
-      <p>입문자는 너무 어려운 라켓을 고르면 레슨에서 배운 동작이 몸에 남기 어렵습니다. 공을 세게 보내는 느낌보다, 늦지 않게 준비하고 중심에 맞힐 수 있는지를 봐야 합니다. 두 번째 라켓부터는 부족한 점을 보완하는 방향으로 가면 됩니다.</p>
-      <p><a href="/utility/equipment-recommendation">장비 추천 도구</a>와 <a href="/utility/grip-size-checker">그립 사이즈 체크</a>를 함께 쓰면 후보를 줄일 수 있습니다.</p>
-    `,
-    faq: [
-      {
-        question: "초보자는 헤드가 큰 라켓이 좋나요?",
-        answer:
-          "대체로 중심 타격이 쉬워 도움이 됩니다. 다만 너무 가볍거나 균형이 맞지 않으면 스윙이 불안할 수 있습니다.",
-      },
-      {
-        question: "중고 라켓을 사도 되나요?",
-        answer:
-          "상태를 확인할 수 있다면 가능합니다. 프레임 손상, 그립 상태, 스트링 교체 비용을 반드시 봐야 합니다.",
-      },
-      {
-        question: "라켓은 얼마나 오래 쓰나요?",
-        answer:
-          "사용 빈도와 관리에 따라 다릅니다. 프레임보다 스트링과 그립 관리를 꾸준히 하는 것이 체감 성능에 더 중요합니다.",
-      },
-    ],
+<div class="article-summary">
+<p><strong>첫 라켓 고르기 요약</strong></p>
+<ul>
+<li>헤드 크기: USTA는 입문자에게 100~115제곱인치, 윌슨은 105~110제곱인치를 권합니다.</li>
+<li>무게: USTA는 9.5~11온스(약 269~312g)를 권하고, 힘이 좋거나 운동 경험이 많으면 무거운 쪽을 고르라고 합니다.</li>
+<li>길이: 자기 장단점을 알기 전에는 표준 27인치가 무난하다고 USTA는 안내합니다.</li>
+<li>그립: 빈 스윙을 해 보고 편한 크기를 고르고, 애매하면 작은 쪽을 고른 뒤 오버그립으로 보탭니다.</li>
+</ul>
+<p>기준은 2026년 12월 25일에 USTA, 윌슨, 테니스 오스트레일리아 안내를 열어 확인한 내용입니다. 모델 추천과 가격은 다루지 않습니다.</p>
+</div>
+<p>레슨을 몇 번 받고 나면 대부분 "이제 내 라켓을 사야 하나" 고민이 시작됩니다. 매장에서 빌린 라켓이나 지인이 준 라켓을 쓰다 보면 무엇이 맞는지 기준이 없어 결정을 미루게 됩니다. 이 글은 성인 입문자가 첫 라켓을 고를 때 확인할 순서를 공식 자료 기준으로 단계별로 정리했습니다.</p>
+
+<h2>1단계: 헤드 크기부터 좁힙니다</h2>
+<p><a href="https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html" target="_blank" rel="noopener noreferrer">USTA 라켓 크기·무게·길이 안내</a>(TENNIS Magazine 제공, 2017년 6월 5일)는 헤드가 크면 중심을 조금 벗어난 공에도 관용성과 힘이 크고, 작으면 조작성과 컨트롤이 좋다고 설명합니다. 입문자에게는 100~115제곱인치를 권하고, 운동 감각이 좋거나 레슨으로 길고 부드러운 스윙을 만들고 싶다면 작은 쪽을 고르라고 합니다. <a href="https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket" target="_blank" rel="noopener noreferrer">윌슨 라켓 선택 안내</a>는 입문 105~110제곱인치를 기준으로 제시합니다. 두 자료가 겹치는 105~110제곱인치에서 시작하면 무난합니다.</p>
+
+<h2>2단계: 무게는 표기 조건을 맞춰 봅니다</h2>
+<p>USTA는 입문자에게 9.5~11온스를 권합니다. 1온스는 약 28.35g이므로 대략 269~312g입니다. 다만 USTA 안내는 이 숫자가 스트링 포함인지 밝히지 않았고, 윌슨 안내가 말하는 성인 라켓 9~12온스는 스트링을 맨 무게입니다. 요넥스·윌슨처럼 제조사 사양표에 스트링 없는 무게가 적혀 있는 경우가 있으니, 후보끼리는 같은 조건으로 비교하세요. 윌슨은 9~10온스가 휘두르기 쉽고 11~12온스가 안정감이 크다고 설명합니다.</p>
+
+<h2>3단계: 길이와 그립을 확인합니다</h2>
+<p>USTA는 자신의 장단점과 필요를 알기 전까지 표준 27인치 라켓을 쓰라고 권합니다. 윌슨은 27.25~27.5인치 확장형이 도달 범위와 지렛대를 늘린다고 설명하지만, 첫 라켓에서 고를 이유는 크지 않습니다.</p>
+<p>그립은 <a href="https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet" target="_blank" rel="noopener noreferrer">테니스 오스트레일리아 장비 안내</a>처럼 빈 스윙을 몇 번 해 보고 편한지 확인합니다. 윌슨은 성인 여성은 4 1/4인치(2번), 성인 남성은 4 3/8인치(3번)를 많이 쓰고, 애매하면 작은 쪽을 고른 뒤 오버그립을 감으라고 합니다. 2006년 미국스포츠의학저널(AJSM) 연구 보도는 그립 크기를 1/4인치 바꿔도 아래팔 근육 활동에 의미 있는 변화가 없었다고 전하며, 편하게 느껴지는 크기를 고르라고 했습니다. 손 크기를 재 보고 싶다면 <a href="/utility/grip-size-checker">그립 사이즈 체크</a>를 쓰세요.</p>
+
+<h2>4단계: 스트링은 처음 매인 것으로 시작합니다</h2>
+<p>테니스 오스트레일리아는 입문자는 라켓에 매여 나온 스트링을 그대로 쓰다가, 끊어지면 팔에 부드러운 합성 스트링을 권합니다. 단단한 폴리에스터 스트링은 팔에 더 부담이 되므로 팔꿈치나 어깨에 문제가 있다면 조심하라고 합니다. 장력 감을 잡고 싶다면 <a href="/utility/string-tension">스트링 텐션 계산기</a>를 참고하세요.</p>
+
+<h2>단계별 확인표</h2>
+<table>
+<caption>성인 입문 첫 라켓 확인표(공식 권장 범위는 2026년 12월 25일 확인, 오른쪽 칸은 직접 적기)</caption>
+<thead>
+<tr><th scope="col">항목</th><th scope="col">공식 자료의 입문자 기준</th><th scope="col">근거</th><th scope="col">내 후보의 값</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">헤드 크기</th><td>100~115제곱인치(USTA), 105~110제곱인치(윌슨)</td><td>USTA, 윌슨</td><td></td></tr>
+<tr><th scope="row">무게</th><td>9.5~11온스, 약 269~312g(USTA, 스트링 포함 여부 미기재)</td><td>USTA</td><td></td></tr>
+<tr><th scope="row">길이</th><td>표준 27인치</td><td>USTA, 윌슨</td><td></td></tr>
+<tr><th scope="row">그립</th><td>빈 스윙 때 편한 크기, 애매하면 작은 쪽+오버그립</td><td>테니스 오스트레일리아, 윌슨</td><td></td></tr>
+<tr><th scope="row">스트링</th><td>처음 매인 스트링, 교체 시 부드러운 합성 스트링</td><td>테니스 오스트레일리아</td><td></td></tr>
+</tbody>
+</table>
+
+<h2>시타할 때 볼 장면</h2>
+<p>아래는 공식 기준이 아니라 TennisFriends 편집부가 제안하는 확인 순서입니다. 포핸드만 치면 라켓이 무거운지 가벼운지 잘 드러나지 않으므로, 준비 시간이 짧은 장면을 섞습니다.</p>
+<ol>
+<li>서비스라인 미니 랠리로 중심에 맞는 느낌을 먼저 봅니다.</li>
+<li>베이스라인 랠리에서 테이크백이 늦지 않는지 봅니다.</li>
+<li>코치나 파트너에게 빠른 공을 부탁해 리턴과 발리에서 라켓이 제때 돌아오는지 봅니다.</li>
+<li>다음 날 팔꿈치와 손목 느낌을 적어 둡니다.</li>
+</ol>
+
+<aside>
+<p><strong>팔이 아프면</strong></p>
+<p>새 라켓이 통증을 고쳐 주지는 않습니다. <a href="https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis" target="_blank" rel="noopener noreferrer">미국정형외과학회(AAOS) 테니스 엘보 안내</a>는 잘못된 스트로크 기술과 맞지 않는 장비를 위험 요인으로 꼽습니다. 팔꿈치 바깥쪽이 아프거나 화끈거리고 쥐는 힘이 약해졌다면 아픈 동작을 줄이고, <a href="https://www.nhs.uk/conditions/tennis-elbow" target="_blank" rel="noopener noreferrer">영국 NHS 안내</a>처럼 쉬면서 스스로 관리한 지 2주가 지나도 통증이 남으면 진료를 받으세요.</p>
+</aside>
+
+<p>후보가 여러 개라면 <a href="/utility/equipment-recommendation">장비 추천 도구</a>로 좁히고, 사양표를 읽을 때 자주 하는 실수는 <a href="/blog/common-tennis-racket-mistakes">라켓 고를 때 흔한 실수 5가지</a>에서 확인하세요. 라켓 말고 신발·공 같은 첫 장비는 <a href="/blog/tennis-beginner-equipment-guide">테니스 입문 장비 가이드</a>에 정리돼 있습니다.</p>
+
+<h2>참고한 자료</h2>
+<ul>
+<li><a href="https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html" target="_blank" rel="noopener noreferrer">USTA, How does a racquet's size affect my strokes?</a> — TENNIS Magazine 제공, 2017년 6월 5일. 입문자 헤드 크기·무게·길이 권장.</li>
+<li><a href="https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson, How to Choose a Tennis Racket</a> — 수준별 헤드 크기, 스트링 포함 무게 범위, 길이, 그립 크기.</li>
+<li><a href="https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet" target="_blank" rel="noopener noreferrer">Tennis Australia, Choosing a tennis racquet</a> — 그립 확인, 입문자 헤드 크기, 스트링 선택.</li>
+<li><a href="https://sciencedaily.com/releases/2006/12/061201180651.htm" target="_blank" rel="noopener noreferrer">ScienceDaily, 2006년 12월 5일 AOSSM 보도자료</a> — 그립 크기와 아래팔 근육 활동 연구(AJSM 2006년 12월호).</li>
+<li><a href="https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis" target="_blank" rel="noopener noreferrer">AAOS OrthoInfo, Tennis Elbow</a>, <a href="https://www.nhs.uk/conditions/tennis-elbow" target="_blank" rel="noopener noreferrer">NHS, Tennis elbow</a> — 위험 요인과 진료 기준.</li>
+</ul>
+`,
+    faq: [{"question": "성인 입문자 첫 라켓은 몇 g이 적당한가요?", "answer": "USTA는 입문자에게 9.5~11온스(약 269~312g)를 권하고, 힘이 좋거나 운동 경험이 많으면 무거운 쪽을 고르라고 합니다. 사양표 무게가 스트링 미포함인지 확인하고 같은 조건으로 비교하세요."}, {"question": "헤드 크기는 얼마가 좋나요?", "answer": "USTA는 100~115제곱인치, 윌슨은 105~110제곱인치를 입문자 기준으로 제시합니다. 겹치는 105~110제곱인치에서 시작하면 무난합니다."}, {"question": "그립 크기를 잘못 고르면 팔꿈치가 아픈가요?", "answer": "2006년 AJSM 연구 보도에서는 그립을 1/4인치 바꿔도 아래팔 근육 활동에 의미 있는 변화가 없었습니다. 편한 크기를 고르되, 팔꿈치 통증이 쉬고 2주 넘게 이어지면 진료를 받으세요(NHS 안내)."}, {"question": "첫 라켓 스트링은 바꿔야 하나요?", "answer": "테니스 오스트레일리아는 입문자는 처음 매인 스트링을 쓰다가 끊어지면 팔에 부드러운 합성 스트링을 권합니다."}],
+  },
+  "common-tennis-racket-mistakes": {
+    summary: "라켓 선택 실수는 대부분 사양표 숫자를 다른 조건끼리 비교하거나 한 숫자만 보는 데서 생깁니다. USTA·윌슨·테니스 오스트레일리아 안내를 기준으로 무게, 헤드 크기, 그립, 스트링, 길이에서 흔한 실수 다섯 가지와 바로잡는 법, 비교 기록표를 정리했습니다.",
+    highlight: "무게는 스트링 포함·미포함을 맞춰 비교하고, 헤드 크기·무게·길이는 한 줄에 같이 적어 보세요. 그립은 편한 크기가 기준입니다.",
+    tags: ["라켓 선택", "라켓 사양", "그립 크기", "테니스 스트링"],
+    content: `
+<div class="article-summary">
+<p><strong>이 글의 기준</strong></p>
+<ul>
+<li>라켓 사양 기준은 미국테니스협회(USTA), 제조사 윌슨의 라켓 선택 안내, 테니스 오스트레일리아의 장비 안내를 2026년 12월 25일에 열어 확인한 내용입니다.</li>
+<li>세 기관의 권장 범위는 서로 조금씩 다릅니다. 한 숫자를 정답으로 삼기보다 범위로 읽으세요.</li>
+<li>특정 모델을 추천하거나 순위를 매기지 않으며, 가격도 다루지 않습니다.</li>
+</ul>
+</div>
+<p>라켓 매장이나 쇼핑몰에서 사양표를 보면 숫자가 열 개 가까이 적혀 있습니다. 문제는 숫자를 몰라서가 아니라, 같은 숫자를 다른 조건으로 비교하거나 한 가지 숫자만 보고 결정하는 데서 생깁니다. 아래 다섯 가지는 동호인이 첫 라켓이나 두 번째 라켓을 고를 때 자주 보이는 실수를 공식 자료 기준으로 다시 정리한 것입니다.</p>
+
+<h2>흔한 실수 5가지와 바로잡는 법</h2>
+<table>
+<caption>라켓 고를 때 흔한 실수와 근거 자료(2026년 12월 25일 확인)</caption>
+<thead>
+<tr><th scope="col">실수</th><th scope="col">무엇이 문제인가</th><th scope="col">바로잡는 법</th><th scope="col">근거</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">1. 스트링 포함·미포함 무게를 섞어 비교</th><td>이 글에서 확인한 요넥스·윌슨 사양표는 스트링 없는 무게를 적지만, 윌슨 안내의 성인 라켓 범위(9~12온스)는 스트링을 맨 무게입니다</td><td>후보마다 무게 옆에 "스트링 포함/미포함"을 적어 두고 같은 조건끼리만 비교</td><td><a href="https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket" target="_blank" rel="noopener noreferrer">윌슨 라켓 선택 안내</a></td></tr>
+<tr><th scope="row">2. 헤드 크기 하나만 보고 결정</th><td>헤드가 크면 관용성과 힘이, 작으면 조작성과 컨트롤이 좋아지는 대신 무게·길이와 함께 체감이 달라집니다</td><td>헤드 크기, 무게, 길이를 한 줄에 같이 적고 비교</td><td><a href="https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html" target="_blank" rel="noopener noreferrer">USTA 라켓 크기·무게·길이 안내</a></td></tr>
+<tr><th scope="row">3. 그립 크기를 감으로 고르거나 무조건 큰 쪽 선택</th><td>손에 맞지 않으면 스윙이 불편합니다. 다만 그립 크기가 테니스 엘보의 원인이라는 근거는 약합니다</td><td>몇 번 빈 스윙을 해 보고 편한 크기를 고르고, 애매하면 작은 쪽을 고른 뒤 오버그립으로 두께를 보탭니다</td><td><a href="https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet" target="_blank" rel="noopener noreferrer">테니스 오스트레일리아 장비 안내</a>, <a href="https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket" target="_blank" rel="noopener noreferrer">윌슨 안내</a>, <a href="https://sciencedaily.com/releases/2006/12/061201180651.htm" target="_blank" rel="noopener noreferrer">2006년 AJSM 연구 보도</a></td></tr>
+<tr><th scope="row">4. 스트링을 라켓과 따로 생각하지 않음</th><td>같은 라켓도 스트링 종류에 따라 팔에 오는 느낌이 달라집니다. 단단한 폴리에스터 스트링은 팔에 더 부담이 될 수 있습니다</td><td>입문자는 처음 매인 스트링으로 시작하고, 끊어지면 부드러운 합성 스트링을 검토</td><td><a href="https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet" target="_blank" rel="noopener noreferrer">테니스 오스트레일리아 장비 안내</a></td></tr>
+<tr><th scope="row">5. 길이가 긴 라켓을 아무 생각 없이 선택</th><td>긴 라켓은 서브 지렛대와 발리 도달 범위를 늘리는 대신 조작성이 줄어듭니다</td><td>자기 장단점을 알기 전에는 표준 27인치부터 시작</td><td><a href="https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html" target="_blank" rel="noopener noreferrer">USTA 안내</a>, <a href="https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket" target="_blank" rel="noopener noreferrer">윌슨 안내</a></td></tr>
+</tbody>
+</table>
+
+<h2>실수마다 조금 더 자세히</h2>
+<h3>1. 무게는 같은 조건끼리만 비교합니다</h3>
+<p>예를 들어 요넥스 EZONE 100 사양표에는 "Unstrung" 300g, 윌슨 Blade 98 (16x19) v9 사양표에는 "Unstrung Weight" 305g으로 적혀 있습니다. 반면 윌슨의 라켓 선택 안내는 성인 라켓을 스트링을 맨 상태 기준 9~12온스로 설명하고, 9~10온스는 휘두르기 쉽고 11~12온스는 안정감이 크다고 합니다. 스트링 미포함 숫자를 스트링 포함 범위에 그대로 대면 실제보다 가볍게 느껴질 것으로 착각하기 쉽습니다.</p>
+<h3>2. 헤드 크기 권장 범위는 기관마다 다릅니다</h3>
+<p>USTA 안내(TENNIS Magazine 제공, 2017년 6월 5일)는 입문자에게 100~115제곱인치를 권하고, 운동 감각이 좋거나 레슨으로 긴 스윙을 만들고 싶다면 작은 쪽을 고르라고 합니다. 윌슨 안내는 입문 105~110, 중급 100~105, 상급 95~100제곱인치로 나눕니다. 두 자료가 겹치는 구간은 대략 105~110제곱인치입니다.</p>
+<h3>3. 그립은 편안함이 기준입니다</h3>
+<p>테니스 오스트레일리아는 빈 스윙을 몇 번 해 보고 편하게 느껴지면 맞는 크기라고 안내합니다. 윌슨은 성인 여성은 4 1/4인치(2번), 성인 남성은 4 3/8인치(3번)를 많이 쓰고, 애매하면 작은 쪽을 고른 뒤 오버그립을 감으라고 합니다. 2006년 미국스포츠의학저널(AJSM)에 실린 대학 선수 16명 대상 연구 보도는 권장 크기에서 1/4인치 크거나 작은 그립으로 바꿔도 아래팔 근육 활동에 의미 있는 변화가 없었다고 전했습니다. 그러니 "그립만 바꾸면 팔꿈치가 낫는다"고 기대하지는 마세요.</p>
+<h3>4. 스트링은 라켓의 일부입니다</h3>
+<p>테니스 오스트레일리아 안내는 입문자는 라켓에 매여 나온 스트링을 쓰다가, 끊어지면 팔에 부드러운 합성 스트링을 권합니다. 스윙이 빠른 상급자는 단단한 폴리에스터를 선호할 수 있지만 팔에 더 부담이 되므로 팔꿈치나 어깨에 문제가 있는 사람은 조심하라고 합니다. 교체 주기는 "일주일에 치는 횟수만큼 1년에 교체"를 대략의 기준으로 제시합니다. AAOS는 더 단단한 라켓과 더 느슨하게 맨 스트링이 아래팔 부담을 줄이는 경우가 많다고 적고 있습니다.</p>
+<h3>5. 규정과 길이</h3>
+<p><a href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf" target="_blank" rel="noopener noreferrer">국제테니스연맹(ITF) 2026 테니스 규칙</a> 부록 II는 라켓 전체 길이를 73.7cm(29인치), 폭을 31.7cm(12.5인치) 이하로 정합니다. 시중 라켓은 대부분 이 안에 들어가므로 규정 위반을 걱정할 일은 드뭅니다. 고민할 부분은 조작성입니다. 윌슨은 27.25~27.5인치 확장형이 도달 범위와 지렛대를 늘린다고 설명하고, USTA는 장단점을 알기 전까지 표준 27인치를 권합니다.</p>
+
+<aside>
+<p><strong>팔이 아플 때</strong></p>
+<p>라켓을 바꾸는 것은 치료가 아닙니다. <a href="https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis" target="_blank" rel="noopener noreferrer">미국정형외과학회(AAOS) 테니스 엘보 안내</a>는 라켓 스포츠에서 잘못된 스트로크 기술과 맞지 않는 장비를 위험 요인으로 꼽고, 의사가 장비가 맞는지 점검해 보라고 권할 수 있다고 설명합니다. 팔꿈치 바깥쪽이 아프거나 화끈거리고 쥐는 힘이 약해졌다면 아픈 동작을 줄이세요. <a href="https://www.nhs.uk/conditions/tennis-elbow" target="_blank" rel="noopener noreferrer">영국 NHS 테니스 엘보 안내</a>는 팔을 쉬고 스스로 관리한 지 2주가 지나도 통증이 남아 있으면 진료를 받으라고 안내합니다. 팔꿈치를 다친 적이 있다면 그 사실도 의사에게 알리세요.</p>
+</aside>
+
+<h2>사기 전에 쓰는 비교표</h2>
+<table>
+<caption>후보 라켓 사양 비교 기록표(제조사 사양표에서 옮겨 적기)</caption>
+<thead>
+<tr><th scope="col">항목</th><th scope="col">후보 1</th><th scope="col">후보 2</th><th scope="col">후보 3</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">무게(스트링 포함/미포함 표시)</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">헤드 크기(제곱인치)</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">길이(인치)</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">밸런스(mm 또는 포인트)</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">스트링 패턴</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">빈 스윙 후 그립 느낌</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">시타 후 팔 느낌(없음/약간/불편)</th><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+<p>후보를 줄일 때는 <a href="/utility/equipment-recommendation">장비 추천 도구</a>와 <a href="/utility/grip-size-checker">그립 사이즈 체크</a>를, 스트링 장력은 <a href="/utility/string-tension">스트링 텐션 계산기</a>를 참고하세요. 처음 사는 라켓이라면 <a href="/blog/adult-beginner-first-racket-guide">성인 입문 첫 라켓 가이드</a>, 예전 추천 글의 모델을 다시 볼 때는 <a href="/blog/best-tennis-rackets-2024">2024 라켓 추천을 다시 보는 법</a>을 이어서 읽어 보세요.</p>
+
+<h2>참고한 자료</h2>
+<ul>
+<li><a href="https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html" target="_blank" rel="noopener noreferrer">USTA, How does a racquet's size affect my strokes?</a> — TENNIS Magazine 제공, 2017년 6월 5일. 헤드 크기·무게·길이의 효과, 입문자 권장 범위.</li>
+<li><a href="https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson, How to Choose a Tennis Racket</a> — 헤드 크기 구간, 성인 무게 범위(스트링 포함), 밸런스 표기, 그립 크기, 스트링 패턴, 길이.</li>
+<li><a href="https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet" target="_blank" rel="noopener noreferrer">Tennis Australia, Choosing a tennis racquet</a> — 그립 확인 방법, 입문자 헤드 크기, 스트링 종류와 교체 주기.</li>
+<li><a href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf" target="_blank" rel="noopener noreferrer">ITF, Rules of Tennis 2026</a> — 규칙 4와 부록 II 라켓 치수 제한.</li>
+<li><a href="https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis" target="_blank" rel="noopener noreferrer">AAOS OrthoInfo, Tennis Elbow</a> — 위험 요인, 장비 점검, 라켓·스트링 관련 설명.</li>
+<li><a href="https://www.nhs.uk/conditions/tennis-elbow" target="_blank" rel="noopener noreferrer">NHS, Tennis elbow</a> — 2주 자가 관리 후에도 아프면 진료(2024년 5월 31일 검토).</li>
+<li><a href="https://sciencedaily.com/releases/2006/12/061201180651.htm" target="_blank" rel="noopener noreferrer">ScienceDaily, 2006년 12월 5일 AOSSM 보도자료</a> — 그립 크기와 아래팔 근육 활동 연구(AJSM 2006년 12월호).</li>
+</ul>
+`,
+    faq: [{"question": "초보자는 헤드가 큰 라켓이 좋나요?", "answer": "USTA는 입문자에게 100~115제곱인치, 윌슨은 105~110제곱인치를 권합니다. 큰 헤드는 중심을 조금 벗어나도 관용성이 크지만 무게와 길이에 따라 체감이 달라지므로 세 가지를 함께 보세요."}, {"question": "그립을 바꾸면 테니스 엘보가 낫나요?", "answer": "그렇게 기대하기는 어렵습니다. 2006년 AJSM 연구 보도에 따르면 그립 크기를 1/4인치 바꿔도 아래팔 근육 활동에 의미 있는 변화가 없었습니다. 팔꿈치 통증이 쉬고 2주 넘게 자가 관리해도 남아 있으면 진료를 받으세요(NHS 안내)."}, {"question": "사양표의 무게가 300g이면 가벼운 편인가요?", "answer": "스트링 미포함 무게인지 먼저 보세요. 윌슨이 말하는 성인 라켓 9~12온스는 스트링을 맨 무게라서, 미포함 숫자와 바로 비교하면 실제보다 가볍게 착각할 수 있습니다."}, {"question": "스트링은 얼마나 자주 갈아야 하나요?", "answer": "테니스 오스트레일리아는 일주일에 치는 횟수만큼 1년에 교체하는 것을 대략의 기준으로 제시합니다. 끊어지거나 느낌이 크게 달라졌을 때도 교체를 고려하세요."}],
   },
   "alcaraz-vs-sinner-analysis": {
-    summary:
-      "알카라스와 시너는 모두 차세대 정상급 선수지만 승리 방식은 다릅니다. 알카라스는 변주와 전환, 시너는 간결한 템포와 깊이로 상대를 압박합니다. 동호인은 두 선수의 위너보다 포인트 설계 방식을 배워야 합니다.",
-    highlight:
-      "알카라스는 코트를 흔들고, 시너는 시간을 빼앗습니다.",
-    tags: ["알카라스", "시너", "ATP", "테니스 전술"],
-    content: `
-      <p>알카라스와 시너의 경기를 볼 때 위너 장면만 보면 절반만 본 것입니다. 진짜 차이는 공을 치기 전 위치와 다음 공을 강제하는 방식에 있습니다.</p>
-      <div class="tf-tldr">
-        <p class="tf-tldr-title">핵심 요약</p>
-        <ul>
-          <li>알카라스는 드롭샷, 로브, 네트 전환으로 상대 위치를 흔듭니다.</li>
-          <li>시너는 빠른 템포와 깊은 공으로 상대 시간을 빼앗습니다.</li>
-          <li>동호인은 두 선수의 기술보다 첫 공격을 만드는 순서를 배워야 합니다.</li>
-        </ul>
-      </div>
-      <h2>알카라스와 시너의 전술 차이</h2>
-      <table>
-        <thead><tr><th>항목</th><th>알카라스</th><th>시너</th></tr></thead>
-        <tbody>
-          <tr><td>핵심 무기</td><td>변주, 전환, 드롭샷</td><td>템포, 깊이, 양쪽 압박</td></tr>
-          <tr><td>포인트 설계</td><td>상대 위치를 흔든 뒤 마무리</td><td>빠른 랠리로 시간 제거</td></tr>
-          <tr><td>동호인 적용</td><td>깊은 공 뒤 짧은 공 처리</td><td>크로스 깊이와 빠른 준비</td></tr>
-        </tbody>
-      </table>
-      <h2>알카라스에게 배울 점</h2>
-      <p>무조건 드롭샷을 따라 하는 것이 아닙니다. 상대를 뒤로 밀어놓은 뒤 짧은 공을 쓰는 순서를 배워야 합니다. 준비 없이 쓰는 드롭샷은 전술이 아니라 도박입니다.</p>
-      <h2>시너에게 배울 점</h2>
-      <p>시너의 강점은 큰 동작이 아니라 반복 가능한 타이밍입니다. 동호인은 공을 더 세게 치기보다 같은 준비 속도로 깊게 보내는 훈련을 해야 합니다. ATP 공식 기록과 선수 정보는 <a href="https://www.atptour.com" rel="noopener noreferrer">ATP Tour</a>에서 확인할 수 있습니다.</p>
-      <p>상대 유형을 분석하려면 <a href="/utility/opponent-analyzer">상대 분석 도구</a>를 사용해 첫 공격과 실점 패턴을 기록하세요.</p>
-    `,
-    faq: [
-      {
-        question: "알카라스와 시너 중 누가 더 공격적인가요?",
-        answer:
-          "둘 다 공격적이지만 방식이 다릅니다. 알카라스는 변주와 전환이 강하고, 시너는 빠른 템포와 깊이로 압박합니다.",
-      },
-      {
-        question: "동호인이 알카라스 드롭샷을 따라 해도 되나요?",
-        answer:
-          "상황이 맞을 때만 좋습니다. 상대를 뒤로 밀어놓지 않은 상태에서 쓰면 오히려 쉬운 공을 줄 수 있습니다.",
-      },
-      {
-        question: "시너 스타일을 연습하려면 무엇부터 해야 하나요?",
-        answer:
-          "크로스 깊이와 빠른 준비가 먼저입니다. 강한 공보다 같은 타이밍으로 깊게 보내는 능력이 핵심입니다.",
-      },
-    ],
+    summary: "알카라스와 시너의 공식 맞대결 17경기(알카라스 10승 7패, 2026년 12월 25일 확인)와 큰 대회 기록을 비교하고, 2025 윔블던·롤랑가로스·2026 몬테카를로 결승에서 읽을 수 있는 전술 차이를 편집부 관찰로 정리했습니다.",
+    highlight: "누가 더 세냐보다, 상대의 어느 쪽을 반복해서 공략했는지를 보기",
+    tags: ["알카라스", "시너", "ATP", "테니스 전술", "상대 전적"],
+    content: `<div class="article-summary">
+<p><strong>핵심 요약</strong></p>
+<ul>
+<li>ATP 공식 맞대결 기록에서 카를로스 알카라스는 야닉 시너에게 10승 7패로 앞섭니다. 마지막 맞대결은 2026년 4월 12일 몬테카를로 결승으로, 시너가 이겼습니다.</li>
+<li>2026년 11월 22일 ATP 집계로 두 선수는 모두 이른바 빅 타이틀(그랜드슬램·ATP 파이널스·마스터스 1000) 17개, 투어 결승 30승 9패입니다. 구성은 다릅니다. 알카라스는 그랜드슬램 7·파이널스 1·마스터스 9, 시너는 그랜드슬램 5·파이널스 2·마스터스 10입니다.</li>
+<li>2026년 연말 랭킹(11월 23일 발표)은 시너 2위, 알카라스 3위였습니다. 1위는 알렉산더 즈베레프였습니다.</li>
+</ul>
+<p>이 글은 2026년 5월 5일 처음 게시했고, 2026년 12월 25일 ATP·그랜드슬램 공식 자료로 다시 확인해 새로 썼습니다. 기록과 전술 해석을 나눠 적었고, 3장 이후의 전술 설명은 공식 통계가 아니라 TennisFriends 편집부의 관찰입니다.</p>
+</div>
+
+<h2>1. 공식 기록으로 본 두 선수(2026년 12월 기준)</h2>
+<table><caption>알카라스와 시너 큰 대회 기록 비교(2026년 11월 22·23일 ATP 발표, 2026년 12월 25일 확인)</caption>
+<thead><tr><th scope="col">항목</th><th scope="col">카를로스 알카라스</th><th scope="col">야닉 시너</th><th scope="col">출처</th></tr></thead>
+<tbody>
+<tr><th scope="row">그랜드슬램 단식 우승</th><td>7회</td><td>5회</td><td><a href="https://www.atptour.com/en/news/alcaraz-nitto-atp-finals-2026-big-titles" target="_blank" rel="noopener noreferrer">ATP 빅 타이틀 기사</a></td></tr>
+<tr><th scope="row">ATP 파이널스 우승</th><td>1회</td><td>2회</td><td><a href="https://www.atptour.com/en/news/alcaraz-nitto-atp-finals-2026-big-titles" target="_blank" rel="noopener noreferrer">ATP 빅 타이틀 기사</a></td></tr>
+<tr><th scope="row">마스터스 1000 우승</th><td>9회</td><td>10회</td><td><a href="https://www.atptour.com/en/news/alcaraz-nitto-atp-finals-2026-big-titles" target="_blank" rel="noopener noreferrer">ATP 빅 타이틀 기사</a></td></tr>
+<tr><th scope="row">투어 결승 전적</th><td>30승 9패</td><td>30승 9패</td><td><a href="https://www.atptour.com/en/news/alcaraz-nitto-atp-finals-2026-big-titles" target="_blank" rel="noopener noreferrer">ATP 빅 타이틀 기사</a></td></tr>
+<tr><th scope="row">2026년 연말 랭킹</th><td>3위</td><td>2위</td><td><a href="https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release" target="_blank" rel="noopener noreferrer">ATP 연말 랭킹 발표</a></td></tr>
+</tbody></table>
+<p>시너는 2026년 10월 7일 ATP 발표 기준 그해 44승 3패에 타이틀 6개를 기록했고, 무릎 부상 치료로 시즌을 일찍 마쳤습니다(<a href="https://www.atptour.com/en/news/sinner-2026-season-recap" target="_blank" rel="noopener noreferrer">ATP 시즌 정리 기사</a>). 각 선수의 결승 기록은 <a href="/players/carlos-alcaraz">카를로스 알카라스 선수 프로필</a>과 <a href="/players/jannik-sinner">야닉 시너 선수 프로필</a>에서 볼 수 있습니다.</p>
+
+<h2>2. 상대 전적 17경기(알카라스 10승 7패)</h2>
+<p>아래 표는 <a href="https://www.nittoatpfinals.com/en/scores-centre/head-to-head/singles/a0e2/s0ag" target="_blank" rel="noopener noreferrer">니토 ATP 파이널스 공식 사이트의 맞대결 기록</a>을 2026년 12월 25일에 확인해 옮긴 것입니다. 2025년 롤랑가로스 결승 5세트 점수는 <a href="https://www.rolandgarros.com/en-us/article/rg2025-mens-final-sinner-alcaraz" target="_blank" rel="noopener noreferrer">롤랑가로스 공식 기사</a>의 10점 타이브레이크 표기를 따랐습니다.</p>
+<table><caption>알카라스-시너 투어 레벨 맞대결(최근 경기부터, 2026년 12월 25일 확인)</caption>
+<thead><tr><th scope="col">연도·대회</th><th scope="col">라운드</th><th scope="col">코트</th><th scope="col">승자</th><th scope="col">점수(승자 기준)</th></tr></thead>
+<tbody><tr><th scope="row">2026 몬테카를로 마스터스 1000</th><td>결승</td><td>클레이</td><td>시너</td><td>7-6(5), 6-3</td></tr><tr><th scope="row">2025 니토 ATP 파이널스</th><td>결승</td><td>실내 하드</td><td>시너</td><td>7-6(4), 7-5</td></tr><tr><th scope="row">2025 US오픈</th><td>결승</td><td>하드</td><td>알카라스</td><td>6-2, 3-6, 6-1, 6-4</td></tr><tr><th scope="row">2025 신시내티 마스터스 1000</th><td>결승</td><td>하드</td><td>알카라스</td><td>5-0 시너 기권</td></tr><tr><th scope="row">2025 윔블던</th><td>결승</td><td>잔디</td><td>시너</td><td>4-6, 6-4, 6-4, 6-4</td></tr><tr><th scope="row">2025 롤랑가로스</th><td>결승</td><td>클레이</td><td>알카라스</td><td>4-6, 6-7(4), 6-4, 7-6(3), 7-6(10-2)</td></tr><tr><th scope="row">2025 로마 마스터스 1000</th><td>결승</td><td>클레이</td><td>알카라스</td><td>7-6(5), 6-1</td></tr><tr><th scope="row">2024 베이징</th><td>결승</td><td>하드</td><td>알카라스</td><td>6-7(6), 6-4, 7-6(3)</td></tr><tr><th scope="row">2024 롤랑가로스</th><td>4강</td><td>클레이</td><td>알카라스</td><td>2-6, 6-3, 3-6, 6-4, 6-3</td></tr><tr><th scope="row">2024 인디언웰스 마스터스 1000</th><td>4강</td><td>하드</td><td>알카라스</td><td>1-6, 6-3, 6-2</td></tr><tr><th scope="row">2023 베이징</th><td>4강</td><td>하드</td><td>시너</td><td>7-6(4), 6-1</td></tr><tr><th scope="row">2023 마이애미 마스터스 1000</th><td>4강</td><td>하드</td><td>시너</td><td>6-7(4), 6-4, 6-2</td></tr><tr><th scope="row">2023 인디언웰스 마스터스 1000</th><td>4강</td><td>하드</td><td>알카라스</td><td>7-6(4), 6-3</td></tr><tr><th scope="row">2022 US오픈</th><td>8강</td><td>하드</td><td>알카라스</td><td>6-3, 6-7(7), 6-7(0), 7-5, 6-3</td></tr><tr><th scope="row">2022 우마그</th><td>결승</td><td>클레이</td><td>시너</td><td>6-7(5), 6-1, 6-1</td></tr><tr><th scope="row">2022 윔블던</th><td>16강</td><td>잔디</td><td>시너</td><td>6-1, 6-4, 6-7(8), 6-3</td></tr><tr><th scope="row">2021 파리 마스터스 1000</th><td>32강</td><td>실내 하드</td><td>알카라스</td><td>7-6(1), 7-5</td></tr></tbody></table>
+<p>표의 코트 칸 가운데 2022·2025 윔블던(잔디)과 2023·2024 베이징(하드)은 맞대결 페이지에 코트 표시가 없어 대회가 열리는 코트로 적었습니다. 나머지 칸은 페이지의 표시(클레이, 하드 코트 종류, 실내 아크릴 등)를 우리말로 옮긴 것입니다. 2025 롤랑가로스 5세트는 맞대결 페이지에 7-6(2)로 나와 있어, 10점 타이브레이크 점수를 적은 롤랑가로스 공식 기사의 7-6(10-2)를 따랐습니다.</p>
+<p>표를 코트와 대회별로 세어 보면(편집부 계산) 하드 코트(실내 포함) 10경기는 알카라스 7승 3패, 클레이 5경기는 알카라스 3승 2패, 잔디 2경기는 시너 2승입니다. 그랜드슬램에서 만난 6경기는 알카라스 4승 2패, 결승에서 만난 9경기는 알카라스 5승 4패입니다.</p>
+<p>정리하면 2025년에는 여섯 번 모두 결승에서 만나 알카라스가 4승을 했습니다(<a href="https://www.atptour.com/en/news/best-of-2025-rivalries-alcaraz-sinner" target="_blank" rel="noopener noreferrer">ATP 2025 라이벌 정리 기사</a>). 몬테카를로 기사는 2026년 결승 뒤 클레이 맞대결이 시너 기준 2승 3패, 전체 7승 10패가 됐다고 적었습니다(<a href="https://www.atptour.com/en/news/alcaraz-sinner-monte-carlo-2026-final" target="_blank" rel="noopener noreferrer">ATP 몬테카를로 결승 기사</a>).</p>
+
+<h2>3. 결승 장면에서 본 차이 — 편집부 관찰</h2>
+<p>기사에 적힌 숫자와 장면은 출처를 달았고, 그 장면을 어떻게 읽을지는 편집부 의견입니다. 한두 경기로 두 선수의 스타일 전체를 단정할 수는 없습니다.</p>
+<h3>2025 윔블던 결승: 시너가 한쪽을 반복 공략한 경기</h3>
+<p><a href="https://www.atptour.com/en/news/alcaraz-sinner-wimbledon-2025-final-sunday" target="_blank" rel="noopener noreferrer">ATP 결승 기사</a>(2025년 7월 13일)는 시너가 4-6, 6-4, 6-4, 6-4로 이긴 이 경기(3시간 4분)에서 알카라스의 포핸드 쪽으로 그라운드스트로크를 계속 보내며 차츰 주도권을 잡았다고 적었습니다. 범실 수치는 2세트를 설명하는 문단에만 나옵니다. 그 문단은 시너가 범실을 5개 덜 했다(8-13)고 적었고, 경기 전체 범실 합계는 기사에 없습니다. 4세트 문단에는 시너가 첫 서브 포인트의 88%를 땄다고 나옵니다. 알카라스는 경기 초반 시너의 포핸드 쪽으로 강하게 치며 서두르게 만들려 했고 드롭샷도 자주 썼습니다. 편집부 해석으로는, 시너가 상대의 한쪽을 꾸준히 공략한 경기입니다. 경기 전체 범실을 비교할 공식 수치를 확인하지 못했으므로, 범실 차이가 승부를 갈랐다고까지는 말하지 않습니다.</p>
+<h3>2025 롤랑가로스 결승: 알카라스의 역전</h3>
+<p><a href="https://www.rolandgarros.com/en-us/article/rg2025-mens-final-sinner-alcaraz" target="_blank" rel="noopener noreferrer">롤랑가로스 공식 기사</a>(2025년 6월 8일)에 따르면 알카라스는 첫 두 세트를 내준 뒤 4세트 3-5 자기 서비스 게임에서 챔피언십 포인트 세 개를 막고 5시간 29분 만에 이겼습니다. 오픈 시대 롤랑가로스 남자 단식 결승 가운데 가장 긴 경기였고, 기사는 오픈 시대 메이저 결승 중 두 번째로 긴 경기라고도 적었습니다. 알카라스가 커리어에서 처음으로 두 세트를 먼저 내주고 뒤집은 경기이기도 합니다. 동호인에게 남는 메시지는 기술보다 끝까지 같은 계획으로 버티는 집중력입니다(편집부 의견).</p>
+<h3>2025 로마 결승과 2026 몬테카를로 결승: 서브와 조건</h3>
+<p><a href="https://www.atptour.com/en/news/best-of-2025-rivalries-alcaraz-sinner" target="_blank" rel="noopener noreferrer">ATP 2025 라이벌 정리 기사</a>는 로마 결승에서 알카라스가 듀스 코트 슬라이스 서브를 잘 썼다고 적었습니다. 반대로 <a href="https://www.atptour.com/en/news/alcaraz-sinner-monte-carlo-2026-final" target="_blank" rel="noopener noreferrer">ATP 몬테카를로 결승 기사</a>는 바람이 분 2026년 결승에서 시너의 첫 서브 성공률이 시즌 최저인 51%였는데도 이겼고, 알카라스는 범실 45개를 기록했다고 적었습니다. 기사에는 시너의 범실 수가 없어 두 선수의 범실을 비교할 수는 없습니다. 편집부가 읽는 점은 좁습니다. 첫 서브가 51%에 그친 날에도 이길 수 있었고, 같은 바람 속에서 알카라스는 범실 45개를 기록했다는 것입니다. 로마 결승은 기사에 따르면 알카라스가 위너 19개로 시너(7개)보다 많았던 경기였습니다.</p>
+
+<h2>4. 동호인이 가져갈 연습</h2>
+<ol>
+<li>한쪽 반복 공략(시너의 2025 윔블던): 연습 경기 한 세트 동안 상대의 약한 쪽 하나를 정해 랠리 공의 대부분을 그쪽으로 보냅니다. 내 범실이 늘면 속도를 줄입니다.</li>
+<li>깊은 공 다음 드롭샷(알카라스): 상대를 베이스라인 뒤로 민 다음에만 드롭샷을 씁니다. 깊은 공 없이 친 드롭샷은 따로 세어 봅니다.</li>
+<li>슬라이스 서브 한 가지: 듀스 코트에서 바깥으로 휘는 서브를 10개 연습하고, 리턴이 짧아진 횟수를 적습니다.</li>
+<li>바람 부는 날 규칙: 첫 서브가 잘 안 들어가는 날은 랠리 첫 두 공을 네트 위로 넉넉히 넘겨 범실을 먼저 줄입니다.</li>
+</ol>
+<table><caption>두 선수식 전술 세트별 기록표(빈칸은 직접 적기, 3세트 경기는 3세트까지만 사용)</caption><thead><tr><th scope="col">세트</th><th scope="col">약한 쪽으로 보낸 랠리 공 수</th><th scope="col">깊은 공 다음 드롭샷 / 그냥 친 드롭샷</th><th scope="col">내 범실 수</th></tr></thead><tbody><tr><th scope="row">1세트</th><td></td><td></td><td></td></tr><tr><th scope="row">2세트</th><td></td><td></td><td></td></tr><tr><th scope="row">3세트</th><td></td><td></td><td></td></tr><tr><th scope="row">4세트</th><td></td><td></td><td></td></tr><tr><th scope="row">5세트</th><td></td><td></td><td></td></tr></tbody></table>
+<p>읽는 법(편집부 기준): 한쪽 공략을 늘렸는데 내 범실이 세트당 2개 이상 늘었다면 공략보다 안정성이 먼저입니다. 그냥 친 드롭샷이 깊은 공 다음 드롭샷보다 많으면 다음 연습에서는 드롭샷 전에 깊은 공을 반드시 하나 넣는 규칙을 정하세요. 상대 정보를 정리할 때는 <a href="/utility/opponent-analyzer">상대 분석 도구</a>, 영상 복기는 <a href="/utility/match-video-review-template">경기 영상 복기 템플릿</a>을 쓰면 됩니다. 두 선수 각각의 연습 포인트는 <a href="/blog/carlos-alcaraz">알카라스 경기 스타일 글</a>과 <a href="/blog/jannik-sinner">시너 경기 스타일 글</a>에 있습니다.</p>
+
+<h2>참고한 자료</h2>
+<ul>
+<li><a href="https://www.nittoatpfinals.com/en/scores-centre/head-to-head/singles/a0e2/s0ag" target="_blank" rel="noopener noreferrer">니토 ATP 파이널스, 알카라스-시너 맞대결 기록</a> — 17경기 목록과 10승 7패, 코트 표시(윔블던·베이징은 표시 없음).</li>
+<li><a href="https://www.atptour.com/en/news/alcaraz-nitto-atp-finals-2026-big-titles" target="_blank" rel="noopener noreferrer">ATP, 2026년 11월 22일 빅 타이틀 기사</a> — 그랜드슬램·파이널스·마스터스 1000 횟수, 투어 결승 30승 9패.</li>
+<li><a href="https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release" target="_blank" rel="noopener noreferrer">ATP, 2026년 연말 랭킹 발표(11월 23일)</a> — 즈베레프 1위, 시너 2위, 알카라스 3위.</li>
+<li><a href="https://www.atptour.com/en/news/best-of-2025-rivalries-alcaraz-sinner" target="_blank" rel="noopener noreferrer">ATP, 2025 알카라스-시너 라이벌 정리</a> — 2025년 결승 6회와 점수, 로마 결승 슬라이스 서브와 위너 수.</li>
+<li><a href="https://www.rolandgarros.com/en-us/article/rg2025-mens-final-sinner-alcaraz" target="_blank" rel="noopener noreferrer">롤랑가로스, 2025 남자 결승 기사</a> — 2025년 6월 8일, 점수, 5시간 29분(오픈 시대 롤랑가로스 남자 결승 최장, 오픈 시대 메이저 결승 중 두 번째로 긴 경기), 챔피언십 포인트 세 개 세이브.</li>
+<li><a href="https://www.atptour.com/en/news/alcaraz-sinner-wimbledon-2025-final-sunday" target="_blank" rel="noopener noreferrer">ATP, 2025 윔블던 결승 기사</a> — 점수, 경기 시간 3시간 4분, 2세트 문단의 범실 8-13, 4세트 첫 서브 포인트 88%, 공략 방향.</li>
+<li><a href="https://www.atptour.com/en/news/alcaraz-sinner-monte-carlo-2026-final" target="_blank" rel="noopener noreferrer">ATP, 2026 몬테카를로 결승 기사</a> — 2026년 4월 12일, 점수, 첫 서브 51%, 범실 45개, 맞대결 7승 10패(시너 기준).</li>
+<li><a href="https://www.atptour.com/en/news/sinner-2026-season-recap" target="_blank" rel="noopener noreferrer">ATP, 시너 2026 시즌 정리(10월 7일)</a> — 44승 3패, 타이틀 6개, 무릎 치료로 시즌 종료.</li>
+</ul>
+<p>모든 자료는 2026년 12월 25일에 확인했습니다.</p>
+<aside><p>예전 글의 비교표(변주·전환 대 템포·깊이)와 코트를 흔든다, 시간을 빼앗는다 같은 단정은 특정 경기나 공식 자료에 근거가 없어 빼고, 실제 결승 기사에 나온 장면으로 바꿨습니다.</p></aside>`,
+    faq: [{"question": "알카라스와 시너의 상대 전적은 어떻게 되나요?", "answer": "2026년 12월 25일 확인한 ATP 공식 맞대결 기록으로 알카라스가 10승 7패로 앞섭니다. 마지막 경기는 2026년 4월 12일 몬테카를로 결승으로 시너가 7-6(5), 6-3으로 이겼습니다."}, {"question": "그랜드슬램 우승은 누가 더 많나요?", "answer": "2026년 11월 22일 ATP 집계로 알카라스 7회, 시너 5회입니다. ATP 파이널스는 시너 2회, 알카라스 1회, 마스터스 1000은 시너 10회, 알카라스 9회입니다."}, {"question": "2025년 롤랑가로스 결승은 얼마나 길었나요?", "answer": "롤랑가로스 공식 기사에 따르면 5시간 29분으로, 오픈 시대 롤랑가로스 남자 단식 결승 가운데 가장 길었고 오픈 시대 메이저 결승 중에서는 두 번째로 길었습니다. 두 선수의 다른 맞대결과 경기 시간을 비교한 공식 자료는 이번에 확인하지 못했습니다."}, {"question": "동호인은 누구 스타일을 따라 하는 게 좋나요?", "answer": "편집부 의견으로는 한 선수를 고르기보다 상황별로 나눠 쓰는 편이 낫습니다. 상대 약점이 분명하면 한쪽을 반복 공략하고, 상대를 뒤로 밀었을 때만 드롭샷을 섞어 보세요."}],
   },
   "best-tennis-rackets-2024": {
-    summary:
-      "2024년 추천 라켓 목록은 2026년에도 참고할 수 있지만 그대로 믿으면 안 됩니다. 모델 순위보다 내 스윙 속도, 팔 부담, 스트링 조합, 중고 가격, 시타 가능성을 기준으로 다시 해석해야 합니다.",
-    highlight:
-      "라켓 추천 글은 정답표가 아니라 후보를 줄이는 출발점입니다.",
-    tags: ["테니스 라켓 추천", "라켓 리뷰", "2026 라켓", "장비 선택"],
+    summary: "2024년 라켓 추천 글을 2026년에 다시 볼 때는 순위보다 제조사 사양표를 내 기준과 맞춰 봐야 합니다. HEAD Speed MP, Yonex EZONE 100, Wilson Blade 98 v9의 제조사 공식 사양을 예시로 읽는 법과 USTA·윌슨 기준 해석, 시타 기록표를 정리했습니다.",
+    highlight: "추천 목록은 후보를 찾는 출발점입니다. 모델명 대신 세대, 스트링 미포함 무게, 헤드 크기를 제조사 페이지에서 확인하세요.",
+    tags: ["테니스 라켓 추천", "라켓 사양", "라켓 시타", "장비 선택"],
     content: `
-      <p>작년에 좋았던 라켓이 올해 나에게도 좋은 라켓이라는 보장은 없습니다. 라켓은 출시연도보다 내 몸과 스윙에 맞는지가 먼저입니다.</p>
-      <div class="tf-tldr">
-        <p class="tf-tldr-title">핵심 요약</p>
-        <ul>
-          <li>추천 순위보다 무게, 헤드 크기, 밸런스, 스트링 조합을 먼저 봅니다.</li>
-          <li>초보자는 상급자용 컨트롤 라켓보다 조작성 좋은 모델이 유리합니다.</li>
-          <li>2024 인기 모델은 중고가와 시타 가능성이 좋아 여전히 후보가 될 수 있습니다.</li>
-        </ul>
-      </div>
-      <h2>2024 추천 라켓을 다시 볼 때 기준</h2>
-      <table>
-        <thead><tr><th>기준</th><th>왜 중요한가</th><th>확인법</th></tr></thead>
-        <tbody>
-          <tr><td>무게</td><td>준비 속도와 팔 부담</td><td>20분 시타</td></tr>
-          <tr><td>헤드 크기</td><td>중심 타격 난도</td><td>리턴과 수비 공 확인</td></tr>
-          <tr><td>스트링</td><td>타구감과 유지비</td><td>교체 비용 포함</td></tr>
-          <tr><td>중고가</td><td>교체 리스크 감소</td><td>상태와 프레임 확인</td></tr>
-        </tbody>
-      </table>
-      <h2>입문자와 중급자의 선택은 다릅니다</h2>
-      <p>입문자는 공을 중심에 맞히는 횟수를 늘려야 합니다. 중급자는 자신의 약점이 파워인지 컨트롤인지, 수비 전환인지에 따라 라켓을 고릅니다. 같은 모델도 스트링 조합이 바뀌면 전혀 다르게 느껴질 수 있습니다.</p>
-      <h2>추천 목록을 쓰는 올바른 방법</h2>
-      <p>추천 글에서 후보 3개만 남기고 직접 시타하세요. 포핸드만 치지 말고 리턴, 발리, 높은 공, 수비 공을 모두 확인해야 합니다. <a href="/utility/equipment-recommendation">장비 추천 도구</a>로 후보를 좁히고 <a href="/utility/string-tension">스트링 텐션 계산기</a>로 세팅을 맞추면 실패 확률이 줄어듭니다.</p>
-    `,
-    faq: [
-      {
-        question: "2024년 라켓 추천 모델을 지금 사도 되나요?",
-        answer:
-          "상태와 가격이 좋다면 가능합니다. 다만 내 스윙 속도와 팔 부담에 맞는지 시타로 확인해야 합니다.",
-      },
-      {
-        question: "초보자는 비싼 라켓이 좋은가요?",
-        answer:
-          "가격보다 조작성과 편안함이 중요합니다. 비싼 상급자 라켓이 초보자에게 더 어려울 수 있습니다.",
-      },
-      {
-        question: "라켓 추천에서 가장 먼저 볼 항목은 무엇인가요?",
-        answer:
-          "무게와 헤드 크기, 그립 크기입니다. 그 다음 스트링 조합과 유지비를 봐야 합니다.",
-      },
-    ],
+<div class="article-summary">
+<p><strong>이 글을 읽는 법</strong></p>
+<ul>
+<li>2024년에 나온 라켓 추천 글을 2026년에 다시 볼 때 확인할 기준을 정리했습니다. 특정 모델의 순위나 "최고" 평가는 하지 않습니다.</li>
+<li>모델 사양은 제조사 공식 페이지(HEAD, 요넥스, 윌슨)에서 2026년 12월 25일에 확인한 값만 옮겼고, 가격은 다루지 않습니다.</li>
+<li>사양을 해석하는 기준은 USTA와 윌슨의 라켓 선택 안내를 따랐습니다.</li>
+</ul>
+</div>
+<p>예전 추천 글은 후보를 찾는 데는 쓸모가 있지만, 그 글이 누구를 기준으로 썼는지는 잘 드러나지 않습니다. 같은 모델명이라도 세대가 바뀌면 사양이 달라질 수 있고, 매장에 남아 있는 재고가 어느 세대인지도 확인해야 합니다. 그래서 목록을 그대로 믿기보다 제조사 사양표를 열어 내 기준과 맞춰 보는 과정이 필요합니다.</p>
+
+<h2>예전 추천 글을 다시 볼 때 확인할 네 가지</h2>
+<ol>
+<li>정확한 모델명과 세대: 같은 이름에 세대 표기(v9, 8세대, 2024 등)가 붙습니다. 제조사 페이지에서 지금 파는 세대가 글 속 모델과 같은지 확인합니다.</li>
+<li>무게 표기 조건: 이 글에서 확인한 요넥스·윌슨 사양표는 스트링 없는 무게를 적고, HEAD 사양표는 포함 여부를 적지 않았습니다. 다른 자료의 범위와 비교할 때는 조건을 맞춥니다.</li>
+<li>헤드 크기와 내 수준: 윌슨 안내는 입문 105~110, 중급 100~105, 상급 95~100제곱인치로 나누고, USTA는 입문자에게 100~115제곱인치를 권합니다.</li>
+<li>글쓴이의 기준: 추천 글이 상급자 시타 기준인지 입문자 기준인지 밝히지 않았다면, 사양표로 직접 판단합니다.</li>
+</ol>
+
+<h2>제조사 사양으로 본 예시 세 모델</h2>
+<p>아래 세 모델은 예시일 뿐 추천 순위가 아닙니다. 사양표를 어떻게 읽는지 보여 주려고, 제조사가 사양을 직접 공개한 모델을 골랐습니다.</p>
+<table>
+<caption>제조사 공식 사양 예시(2026년 12월 25일 확인, 빈칸은 해당 페이지에 표기 없음)</caption>
+<thead>
+<tr><th scope="col">모델(제조사 표기)</th><th scope="col">헤드 크기</th><th scope="col">무게</th><th scope="col">밸런스</th><th scope="col">길이</th><th scope="col">스트링 패턴</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row"><a href="https://www.head.com/product/speed-mp-2024-236014-eu" target="_blank" rel="noopener noreferrer">HEAD Speed MP</a>(제품 주소에 2024 표기)</th><td>100제곱인치(645㎠)</td><td>300g(스트링 포함 여부 표기 없음)</td><td>320mm</td><td></td><td>16/19</td></tr>
+<tr><th scope="row"><a href="https://us.yonex.com/products/ezone-100" target="_blank" rel="noopener noreferrer">Yonex EZONE 100</a>(8세대로 표기)</th><td>100제곱인치</td><td>300g, 스트링 미포함</td><td>320mm</td><td>27인치</td><td>16x19</td></tr>
+<tr><th scope="row"><a href="https://au.wilson.com/products/blade-98-16x19-v9-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson Blade 98 (16x19) v9</a></th><td>98제곱인치</td><td>305g, 스트링 미포함</td><td>32cm(7포인트 헤드라이트)</td><td>27인치</td><td>16x19</td></tr>
+</tbody>
+</table>
+
+<h2>표를 내 기준으로 해석하기</h2>
+<p>세 모델의 헤드 크기(98~100제곱인치)는 윌슨 안내 기준으로 중급(100~105)과 상급(95~100) 구간에 걸쳐 있고, USTA 입문자 권장 범위(100~115)의 가장 아래쪽이거나 그보다 작습니다. 무게는 300~305g(10.6온스 안팎)인데, USTA의 입문자 권장 9.5~11온스는 스트링 포함 여부를 밝히지 않았고 윌슨의 성인 범위 9~12온스는 스트링을 맨 무게입니다. 스트링을 매면 표기보다 무거워지므로, 입문자라면 같은 이름의 가벼운 버전이나 헤드가 더 큰 모델도 함께 비교해 보는 편이 안전합니다.</p>
+<p>반대로 레슨을 꾸준히 받으며 긴 스윙을 만들고 있다면 USTA 안내처럼 작은 헤드 쪽을 고려할 수 있습니다. 이 판단은 사양표만으로 끝나지 않으니 시타로 확인하세요.</p>
+
+<h2>시타 기록표</h2>
+<table>
+<caption>후보 라켓 시타 기록표(같은 날, 같은 공으로 비교하고 빈칸은 직접 적기)</caption>
+<thead>
+<tr><th scope="col">확인 장면</th><th scope="col">후보 1</th><th scope="col">후보 2</th><th scope="col">후보 3</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">베이스라인 랠리에서 준비가 늦지 않은가</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">빠른 공 리턴에서 라켓이 흔들리지 않는가</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">네트 앞 발리에서 라켓이 빨리 돌아오는가</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">서브 10개 뒤 어깨·팔 느낌</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">다음 날 팔꿈치·손목 느낌</th><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+<p>시타 순서와 항목은 공식 기준이 아니라 TennisFriends 편집부가 제안하는 방식입니다.</p>
+
+<aside>
+<p><strong>팔이 아플 때</strong></p>
+<p>라켓을 바꾸는 것은 치료가 아닙니다. <a href="https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis" target="_blank" rel="noopener noreferrer">미국정형외과학회(AAOS) 테니스 엘보 안내</a>는 라켓 스포츠에서 잘못된 스트로크 기술과 맞지 않는 장비를 위험 요인으로 꼽고, 의사가 장비가 맞는지 점검해 보라고 권할 수 있다고 설명합니다. 팔꿈치 바깥쪽이 아프거나 화끈거리고 쥐는 힘이 약해졌다면 아픈 동작을 줄이세요. <a href="https://www.nhs.uk/conditions/tennis-elbow" target="_blank" rel="noopener noreferrer">영국 NHS 테니스 엘보 안내</a>는 팔을 쉬고 스스로 관리한 지 2주가 지나도 통증이 남아 있으면 진료를 받으라고 안내합니다. 팔꿈치를 다친 적이 있다면 그 사실도 의사에게 알리세요.</p>
+</aside>
+
+<p>사양표를 읽는 실수는 <a href="/blog/common-tennis-racket-mistakes">라켓 고를 때 흔한 실수 5가지</a>에, 첫 라켓 고르는 순서는 <a href="/blog/adult-beginner-first-racket-guide">성인 입문 첫 라켓 가이드</a>에 정리했습니다. 후보는 <a href="/utility/equipment-recommendation">장비 추천 도구</a>로 좁히고, 스트링 장력은 <a href="/utility/string-tension">스트링 텐션 계산기</a>를 참고하세요.</p>
+
+<h2>참고한 자료</h2>
+<ul>
+<li><a href="https://www.head.com/product/speed-mp-2024-236014-eu" target="_blank" rel="noopener noreferrer">HEAD, Speed MP 제품 페이지</a> — 헤드 크기, 무게, 밸런스, 스트링 패턴, 빔 23mm. 길이·스트링 포함 여부 표기 없음.</li>
+<li><a href="https://us.yonex.com/products/ezone-100" target="_blank" rel="noopener noreferrer">Yonex, EZONE 100 제품 페이지</a> — 8세대 표기, 스트링 미포함 300g, 320mm, 27인치, 16x19, 권장 장력 45~60파운드.</li>
+<li><a href="https://au.wilson.com/products/blade-98-16x19-v9-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson, Blade 98 (16x19) v9 제품 페이지</a> — 98제곱인치, 스트링 미포함 305g, 7포인트 헤드라이트(32cm), 27인치, 16x19.</li>
+<li><a href="https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html" target="_blank" rel="noopener noreferrer">USTA, How does a racquet's size affect my strokes?</a> — 2017년 6월 5일, 입문자 권장 범위.</li>
+<li><a href="https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson, How to Choose a Tennis Racket</a> — 수준별 헤드 크기, 스트링 포함 무게 범위, 밸런스 표기.</li>
+<li><a href="https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis" target="_blank" rel="noopener noreferrer">AAOS OrthoInfo, Tennis Elbow</a>, <a href="https://www.nhs.uk/conditions/tennis-elbow" target="_blank" rel="noopener noreferrer">NHS, Tennis elbow</a> — 장비와 팔꿈치 통증, 진료 기준.</li>
+</ul>
+`,
+    faq: [{"question": "2024년 추천 글에 나온 라켓을 지금 사도 되나요?", "answer": "모델명만 보고 사지 말고, 제조사 페이지에서 지금 파는 세대와 사양(헤드 크기, 스트링 미포함 무게, 밸런스)을 확인한 뒤 내 수준 기준과 맞는지 보세요. 가능하면 시타로 확인하는 편이 안전합니다."}, {"question": "표에 나온 세 모델은 입문자에게 맞나요?", "answer": "헤드 98~100제곱인치, 스트링 미포함 300~305g이라 윌슨 기준으로는 중급·상급 구간에 가깝고, USTA 입문자 권장 헤드 범위(100~115)의 아래쪽이거나 그보다 작습니다. 입문자라면 헤드가 더 크거나 가벼운 모델과 함께 비교해 보세요."}, {"question": "사양표에서 가장 먼저 볼 항목은 무엇인가요?", "answer": "헤드 크기, 무게(스트링 포함 여부), 길이를 함께 보세요. 그다음 밸런스와 스트링 패턴을 확인합니다."}],
   },
   "tennis-elbow-prevention": {
     summary:
