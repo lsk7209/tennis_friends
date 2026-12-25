@@ -1,0 +1,119 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T15:11:59+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility 변경분 재검수(delta) — src/app/utility/page.tsx (play-style-test·grip-size-checker·travel-pack-planner 카드 수정 확인), layout.tsx 도구 수, utility-contracts.ts 배지는 이전 검수(review-U.json) 그대로",
+  "sourceAccess": "이번 재검수에서 WebFetch로 직접 다시 연 자료: kato.kr/katoRules(제10조·제13조·부칙 원문 확인). 이전 검수(2026-12-25 15:08)에서 연 ITF 2026 Rules PDF, kato.kr/openList, KTA 생활체육 신청 페이지, kata-tennis.com/tournaments, NHS Eatwell Guide는 그 뒤 해당 카드 문장이 바뀌지 않아 이전 확인을 그대로 씁니다. 저장소 확인은 cat/grep/git diff/ls(읽기 전용)로만 했습니다. page.tsx 수정 시각 06:09:52 UTC(이전 검수 파일 작성 이후)를 확인했고, layout.tsx(05:47)와 utility-contracts.ts(06:01)는 이전 검수 이후 바뀌지 않았습니다.",
+  "items": [
+    {
+      "route": "/utility",
+      "contentHash": "4df2d542ce2be70ac2e612ebbf0c0a173872ae113b624a74c51cddfe6f3759a8",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "play-style-test 카드 설명과 features가 '14개 질문'으로 고쳐져 src/lib/playStyleTest.ts의 playStyleQuestions(id 1~14, 14문항)와 도구 페이지의 '14개 질문'에 맞습니다. page.tsx에 남은 '15개 질문'은 ntrp-test 카드뿐이며 이는 이전 검수에서 15문항으로 확인된 사실과 일치합니다.",
+        "grip-size-checker 카드가 '…LTA와 제조사 안내로 정리했습니다.'로 바뀌어 협회(LTA)와 제조사(HEAD·Wilson) 자료라는 출처 성격을 정확히 밝힙니다.",
+        "grip-size-checker·travel-pack-planner 두 카드가 '…정리했습니다.'로 끝나, 75개 카드 설명이 모두 완결 문장으로 통일되었습니다(설명 끝맺음 grep 확인).",
+        "도구 수: status \"완료\" 66개, \"개발 예정\" 9개로 layout.tsx의 '66개'(description·openGraph·twitter)와 여전히 일치합니다.",
+        "AI·실시간·개인 맞춤·건강 위험 예측 같은 과장 표현이 없고, 카드 문장마다 '참고용', '예시', '편집 기준' 등으로 한계를 밝힌 점은 그대로 유지됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'지금 바로 사용하기' 섹션(카드 66개 그리드)",
+          "reason": "66개 카드가 한 그리드에 나열되고 카테고리 필터·검색·분류 묶음이 여전히 없어, 원하는 도구를 찾으려면 전체를 훑어야 합니다(이번 수정 범위 밖, 이전 감점 유지).",
+          "fix": "카테고리별 소제목 묶음이나 카테고리 필터 버튼(건강 관리·장비·경기 분석·훈련 등)을 추가"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "카드 하단 배지 3종(사용 가능 / 기기 내 규칙 계산·정적 참고자료·예시 시뮬레이션 / 계산 테스트 있음·검증 기록 없음)",
+          "reason": "배지 뜻을 설명하는 범례가 여전히 페이지에 없어, '검증 기록 없음'이 '내용이 틀렸다'는 뜻인지 '자동 테스트가 아직 없다'는 뜻인지 독자가 알 수 없습니다(이전 감점 유지).",
+          "fix": "사용 가능 섹션 위에 각 배지의 뜻을 한 줄씩 설명하는 범례 추가"
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "'출시 예정 (Coming Soon)' 카드 그리드(page.tsx 1163행·1186행), 배지 묶음 div(1126행)",
+          "reason": "그리드에 opacity-75가 남아 있고 카테고리 배지가 text-[10px] text-gray-400이라 명도 대비가 WCAG AA에 못 미칠 가능성이 높으며, aria-label='도구 상태' div에 role이 없어 보조기기에 전달되지 않습니다(이전 감점 유지).",
+          "fix": "출시 예정 그리드의 opacity를 없애거나 배지 글자를 text-gray-600 이상·11~12px 이상으로 올리고, 배지 묶음 div에 role='group' 추가"
+        }
+      ],
+      "sources": [
+        {
+          "id": "kato-rules",
+          "url": "https://www.kato.kr/katoRules",
+          "official": true,
+          "checkedAt": "2026-12-25T15:11:00+09:00",
+          "claims": [
+            "travel-pack-planner 카드 '원정 대회 … 출발 전 확인 사항': 연결된 페이지가 인용하는 KATO 대회규정 제10조(출전 요청 후 5분·10분)·제13조(복장 및 용구)가 공식 규정 페이지에 있음을 확인"
+          ]
+        },
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T15:08:34+09:00",
+          "claims": [
+            "tennis-scoring-quiz 카드: 듀스·타이브레이크·노애드 — Rule 5a, Rule 5b, Appendix VI No-Ad (이전 검수에서 확인, 카드 문장 변경 없음)"
+          ]
+        },
+        {
+          "id": "kato-openlist",
+          "url": "https://kato.kr/openList",
+          "official": true,
+          "checkedAt": "2026-12-25T15:08:34+09:00",
+          "claims": [
+            "tournament-schedule 카드: KATO 공식 대회 일정 페이지 (이전 검수에서 확인, 카드 문장 변경 없음)"
+          ]
+        },
+        {
+          "id": "kta-sportsforall",
+          "url": "https://join.kortennis.or.kr/sportsForAll/sportsForAllRellyInfo.do?_code=10079",
+          "official": true,
+          "checkedAt": "2026-12-25T15:08:34+09:00",
+          "claims": [
+            "tournament-schedule 카드: KTA 공식 생활체육 대회 신청 페이지 (이전 검수에서 확인)"
+          ]
+        },
+        {
+          "id": "kata-tournaments",
+          "url": "https://kata-tennis.com/tournaments",
+          "official": true,
+          "checkedAt": "2026-12-25T15:08:34+09:00",
+          "claims": [
+            "tournament-schedule 카드: KATA 대회 일정 페이지, 신청은 주최 측 (이전 검수에서 확인)"
+          ]
+        },
+        {
+          "id": "nhs-eatwell",
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/",
+          "official": true,
+          "checkedAt": "2026-12-25T15:08:34+09:00",
+          "claims": [
+            "nutrition-guide 카드: 'NHS 균형 식사 안내를 바탕으로' (이전 검수에서 확인)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "이전 감점 처리: facts 1점(play-style-test '15개 질문') 해소 → 제거. sources 1점(grip 카드 '공식 자료로 정리') 해소 → 제거. language 1점(grip·travel 카드 명사형 종결) 해소 → 제거. usefulness·depth·accessibility 각 1점은 해당 코드가 그대로라 유지.",
+        "git diff --stat는 HEAD 대비 배치 전체 변경(page.tsx 479줄, travel-pack-planner/page.tsx 228줄)을 보여 줄 뿐 이전 검수 이후 변경분만 따로 보여 주지는 않습니다. 이전 검수 이후 다른 부분이 바뀌지 않았는지는 지정된 문장 확인, status 개수(66/9), 75개 설명 종결 확인, 배지·필터·opacity 코드 위치 재확인으로 점검했고 다른 변경은 찾지 못했습니다.",
+        "features 배열의 'travel-pack-planner: 장비·옷·신발·대회 서류·출발 전 확인'과 'grip-size-checker: 사이즈 표기·자 측정법·검지 확인법·오버그립'은 각 페이지 구성과 맞습니다.",
+        "금액 주장·진료 기준 문장은 인덱스에 여전히 없습니다."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T15:11:59+09:00",
+  "postReviewEdits": []
+}

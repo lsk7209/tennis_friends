@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T05:37:44.699Z",
+  "updatedAt": "2026-12-25T06:13:58.618Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -125341,9 +125341,9 @@
       "sourceFiles": [
         "src/app/utility/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 71 utility-index author A, B, C (executor)",
+      "readerQuestion": "테니스프렌즈에 어떤 무료 도구가 있고, 각 도구가 실제로 무엇을 해 주나요?",
       "differentiation": null,
       "before": {
         "contentHash": "5704b2588e1dc88c78caeb80e7b7955447d8b2499db082c59c16bd76598acc61",
@@ -125353,18 +125353,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "78688d11f3fb0422c03c4db9ea0dc743b51be7241a6346e7261aee883dd0bcc3",
-        "scores": {},
-        "score": null,
+        "contentHash": "4df2d542ce2be70ac2e612ebbf0c0a173872ae113b624a74c51cddfe6f3759a8",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.kato.kr/katoRules",
+          "checkedAt": "2026-12-25T15:11:00+09:00",
+          "claims": [
+            "travel-pack-planner 카드 '원정 대회 … 출발 전 확인 사항': 연결된 페이지가 인용하는 KATO 대회규정 제10조(출전 요청 후 5분·10분)·제13조(복장 및 용구)가 공식 규정 페이지에 있음을 확인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-U-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T15:08:34+09:00",
+          "claims": [
+            "tennis-scoring-quiz 카드: 듀스·타이브레이크·노애드 — Rule 5a, Rule 5b, Appendix VI No-Ad (이전 검수에서 확인, 카드 문장 변경 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-U-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://kato.kr/openList",
+          "checkedAt": "2026-12-25T15:08:34+09:00",
+          "claims": [
+            "tournament-schedule 카드: KATO 공식 대회 일정 페이지 (이전 검수에서 확인, 카드 문장 변경 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-U-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://join.kortennis.or.kr/sportsForAll/sportsForAllRellyInfo.do?_code=10079",
+          "checkedAt": "2026-12-25T15:08:34+09:00",
+          "claims": [
+            "tournament-schedule 카드: KTA 공식 생활체육 대회 신청 페이지 (이전 검수에서 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-U-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://kata-tennis.com/tournaments",
+          "checkedAt": "2026-12-25T15:08:34+09:00",
+          "claims": [
+            "tournament-schedule 카드: KATA 대회 일정 페이지, 신청은 주최 측 (이전 검수에서 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-U-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/",
+          "checkedAt": "2026-12-25T15:08:34+09:00",
+          "claims": [
+            "nutrition-guide 카드: 'NHS 균형 식사 안내를 바탕으로' (이전 검수에서 확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-U-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T15:11:59+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-U-editorial-review.json",
+        "contentHash": "4df2d542ce2be70ac2e612ebbf0c0a173872ae113b624a74c51cddfe6f3759a8"
       },
       "checks": [],
       "deployment": {
@@ -125378,7 +125441,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -126747,9 +126810,9 @@
       "sourceFiles": [
         "src/app/utility/grip-size-checker/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 71 placeholder-page author (executor)",
+      "readerQuestion": "내 라켓 그립 사이즈는 어떻게 읽고 재나요?",
       "differentiation": null,
       "before": {
         "contentHash": "a4066f3337c17581f1d0d2401e0031cab7a9f4730133287595880f3b57f1ac08",
@@ -126759,18 +126822,66 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "799658b6c8516908a2ae6b6f80f4c0556d95a4109f9cae25d96f2c77b7582a2d",
-        "scores": {},
-        "score": null,
+        "contentHash": "a581af9108daf2b4119d9fe96214720699737e3d2e30f0c416149ae2e83a627a",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "checkedAt": "2026-12-25T15:00:00+09:00",
+          "claims": [
+            "L 숫자=손잡이 사이즈, L1 4⅛·L2 4¼·L3 4⅜·L4 4½인치, 둘레 측정, 숫자가 클수록 두꺼움",
+            "0~6번 표(6번 4 3/4 특수 사이즈)",
+            "자 측정 4단계(주로 쓰는 손, 아래 가로 주름~약지 끝)",
+            "이스턴 그립 검지 테스트",
+            "두 사이즈 사이면 작은 쪽, 오버그립으로 키움",
+            "오버그립 정의",
+            "표의 일반 사용자보다 테스트로 편안한 사이즈"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-PH1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.head.com/en/tennis/how-tos/how-to-measure-your-tennis-grip-size",
+          "checkedAt": "2026-12-25T15:00:00+09:00",
+          "claims": [
+            "HEAD 라켓 1~5번 다섯 사이즈, 손잡이 끝 표기",
+            "아래 가로 주름~약지 끝 측정",
+            "손가락과 엄지 사이 검지 테스트(안 들어가면 작음, 공간이 남으면 큼)",
+            "일반 원칙으로 작은 쪽, 오버그립으로 키움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-PH1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/four-steps-determine-your-tennis-racket-grip-size",
+          "checkedAt": "2026-12-25T15:00:00+09:00",
+          "claims": [
+            "미국은 인치, 다른 대부분 지역은 숫자 표기",
+            "0~5번 인치 표",
+            "지금 그립이 마음에 들면 유지",
+            "확신 없으면 작은 쪽, 오버그립 추가"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-PH1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T15:06:53+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-PH1-editorial-review.json",
+        "contentHash": "a581af9108daf2b4119d9fe96214720699737e3d2e30f0c416149ae2e83a627a"
       },
       "checks": [],
       "deployment": {
@@ -126784,7 +126895,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -130289,9 +130400,9 @@
       "sourceFiles": [
         "src/app/utility/travel-pack-planner/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 71 placeholder-page author (executor)",
+      "readerQuestion": "원정 대회에 무엇을 챙겨야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "8085fdc82c421a66b02d326fb59a38b255a887f341c08763e698c2519d73bc06",
@@ -130301,18 +130412,78 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "40b7f13625777ca6c938862762cc346ee3755d6e57a7b29e9d64567784b2fc99",
-        "scores": {},
-        "score": null,
+        "contentHash": "970abaeb809099456374a6fade9bcf236896643e0fe4ea8bbd85bd854461a50a",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.kato.kr/katoRules",
+          "checkedAt": "2026-12-25T15:11:00+09:00",
+          "claims": [
+            "제10조 ①: 주최측의 출전 요청 후 5분 이내 코트 입장, 10분 이내 경기 개시; 10분 이내 경기장에 입장해 경기를 개시하지 않으면 실격 처리 가능",
+            "제13조: 깨끗하고 관습적으로 인정되는 테니스복 및 용구, 위반 시 감독관·레프리 시정 요구, 선수 즉시 시정",
+            "부칙: 2016. 8. 1. 시행"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-PH2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.kato.kr",
+          "checkedAt": "2026-12-25T15:03:00+09:00",
+          "claims": [
+            "대회안내, 대회일정, 참가신청, 본선대진표, 대회결과 안내와 대회규정 메뉴 (이전 검수에서 확인, 문장 변경 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-PH2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/",
+          "checkedAt": "2026-12-25T15:11:00+09:00",
+          "claims": [
+            "SPF 30 이상(UVB), UVA 별 4개 이상",
+            "'reapply sunscreen every 2 hours' — 2시간마다 재도포",
+            "수건으로 닦은 뒤·땀 흘린 뒤 재도포",
+            "얼굴·목·귀를 가리는 챙 넓은 모자",
+            "감싸는 렌즈나 넓은 다리의 선글라스"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-PH2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/",
+          "checkedAt": "2026-12-25T15:04:00+09:00",
+          "claims": [
+            "하루 6~8컵(잔), 더운 환경·장시간 신체 활동 시 더 필요할 수 있음, 땀 흘린 뒤 추가 섭취 (이전 검수에서 확인, 문장 변경 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-PH2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://blackcountry.icb.nhs.uk/your-health/find-right-service-you/self-care/keep-well-stocked-medicine-cabinet-home",
+          "checkedAt": "2026-12-25T15:04:00+09:00",
+          "claims": [
+            "가정용 구급상자 7개 품목(붕대, 반창고, 세안액, 체온계, 멸균 드레싱, 핀셋, 소독제), 약 유통기한 정기 확인 (이전 검수에서 확인, 문장 변경 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-PH2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T15:12:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch71-PH2-editorial-review.json",
+        "contentHash": "970abaeb809099456374a6fade9bcf236896643e0fe4ea8bbd85bd854461a50a"
       },
       "checks": [],
       "deployment": {
@@ -130326,7 +130497,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
