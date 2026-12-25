@@ -1,0 +1,356 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T05:21:57+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "Group G (proposal-G.json, branch content/risky-batch-76 working tree): /utility/court-surface-advisor, /utility/overgrip-replacement-reminder, /utility/string-replacement-reminder, /utility/matchday-packing-checklist, /utility/tennis-time-availability-planner, /utility/adult-beginner-roadmap, /utility (index; six changed cards checked, whole page scored)",
+  "sourceAccess": "WebFetch로 직접 다시 연 출처: ITF 2026 Rules of Tennis PDF(부록 I), world.tennis classified-surfaces(itftennis.com 주소는 302 리다이렉트), ITF 2014 court surface assessment brochure PDF, LTA overgrips 페이지, HEAD stringing 페이지, Wilson restring 블로그, NHS tennis elbow, KDCA 2024-06-11 보도자료(artclView 214900), NHS 19~64세 신체활동 지침, LTA Tennis Xpress, USTA Florida 2021 기사. 열지 못한 부분: Wilson 페이지의 '최소 교체 횟수 기준표' 숫자는 본문 추출에 나오지 않음(페이지가 그 숫자를 쓰지 않아 감점 없음). 코드: 각 page.tsx/layout.tsx, MatchdayPackingChecklistClient.tsx, src/lib/matchday-packing.ts, scripts/audit-matchday-packing.mjs, git diff HEAD -- scripts/ package.json src/lib/utility-contracts.ts(추가만, 약화 없음), globals.css 다크 모드 계층. 스크래치 사본 /tmp/revG/repo에서 audit 실행. 참고: 첫 실행 때 경로 오류로 리포 안에서 보고서형 audit 3개(utility-experience, korean-ux-text, internal-links)가 docs/reports/*-latest.json 3개를 다시 썼고, 즉시 git checkout으로 원래(HEAD, 검토 전 변경 없음) 상태로 되돌림 — 현재 리포에는 검토자 변경 없음.",
+  "items": [
+    {
+      "route": "/utility/overgrip-replacement-reminder",
+      "contentHash": "de4ca72fac8170d16302545bd7d253198a6ac23bd19dbbcda53dd1cb512e3294",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 페이지의 교체 신호 4가지와 흡수형·접착형 설명을 뜻 그대로 옮겼고, LTA가 숫자 주기를 주지 않는다는 사실을 밝혀 출처 없는 주기를 지웠습니다.",
+        "숫자 대신 감은 날짜·친 횟수·처음 보인 신호를 적는 기록표로 내 주기를 찾게 해 실제 행동으로 이어집니다.",
+        "알림 기능이 없고 아무것도 저장하지 않는다고 정확히 적었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "내 교체 주기 찾는 법",
+          "reason": "기록이 쌓이기 전 독자가 매번 쓸 점검 습관이 정해져 있지 않아 첫 교체 판단은 여전히 막연합니다.",
+          "fix": "'칠 때마다 시작 전에 네 가지 신호를 손으로 확인'처럼 매 세션 점검 규칙을 한 줄 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "흡수형·접착형 / 전체 구성",
+          "reason": "오버그립 감는 방향·겹침, 기존 그립과 두께 변화, 땀 많은 계절에 어떤 형을 고를지 같은 실무 정보가 한두 줄뿐입니다.",
+          "fix": "감는 순서와 겹침 정도를 다룬 출처(제조사 감는 법 페이지)를 찾아 짧은 절차를 넣거나, 기존 그립 사이즈 페이지 연결 문장을 구체화하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "히어로 첫 문단 / 상단 라벨",
+          "reason": "오버그립을 '얇은 테이프'라고 불러 접착 테이프로 오해될 수 있고, 상단 라벨이 영어('Equipment Utility')입니다.",
+          "fix": "'원래 그립 위에 덧감는 얇은 그립'으로 바꾸고 라벨을 한국어로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-overgrips",
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "official": true,
+          "checkedAt": "2026-12-26T05:20:15+09:00",
+          "claims": [
+            "오버그립 정의(편안함·땀 흡수·손잡이 약간 굵게)",
+            "교체 신호 4가지(끈적임 상실, 해짐·변색·얇아짐, 오래 땀 흡수, 딱딱·납작→물집·불편)",
+            "땀 많으면 흡수형, 더 단단한 느낌은 tacky형",
+            "숫자 주기 없이 'Regularly changing'만 안내"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "slug에 reminder가 남아 있지만 화면이 '알림 기능 없음'을 분명히 밝혀 오도는 없습니다.",
+        "링크 /utility/grip-size-checker, /utility/equipment-maintenance-scheduler 존재.",
+        "히어로 그라데이션은 Tailwind v4에서 다크 재지정 대상이 아니고 글자도 어두운 유틸리티가 우선해 대비가 유지됩니다."
+      ]
+    },
+    {
+      "route": "/utility/string-replacement-reminder",
+      "contentHash": "885b16c647048577bab9989e836905e3d7300f1fd85c2f55f803ae1ebc6b82a8",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "HEAD의 경험칙(주당 횟수=연간 교체 횟수, 연 1회 최소)과 Wilson의 반론('충분히 자주가 아니다')을 함께 보여 줘 한쪽 주장만 처방처럼 내세우지 않았습니다.",
+        "간격 열이 12개월 나눗셈일 뿐 제조사 수치가 아니라고 화면에 밝혀 가짜 정밀도를 피했습니다.",
+        "팔꿈치 통증 박스가 NHS의 '쉬고 자가 관리 최소 2주 후에도 통증이면 진료' 기준을 넓히거나 좁히지 않고 옮겼고, 스트링 교체가 치료가 아니라고 명시했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "스트링 교체 기록표 안내",
+          "reason": "Wilson이 경험칙이 부족하다고 하는데도 '다음 점검일은 위 경험칙의 간격을 참고해 정하라'고만 해 폴리 사용자·팔 문제 있는 사람이 더 짧게 잡아야 한다는 행동으로 이어지지 않습니다.",
+          "fix": "'폴리 스트링이거나 팔·팔꿈치가 불편하면 표 간격보다 앞당겨 점검'이라는 문장을 기록표 안내에 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "제조사가 말하는 교체 경험칙",
+          "reason": "Wilson이 함께 드는 환경(더위·햇볕에서 폴리 마모, 습기와 천연 거트)과 플레이 스타일(강한 스핀·베이스라인 위주) 요인을 다루지 않았습니다.",
+          "fix": "Wilson 페이지의 환경·플레이 스타일 요인을 한 줄씩 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "히어로 상단 라벨 'Equipment Utility'",
+          "reason": "한국어 페이지 머리 라벨이 영어('Equipment Utility')라 입문 독자에게 뜻이 바로 전달되지 않습니다.",
+          "fix": "'Equipment Utility'를 한국어 라벨(예: '장비 안내', '계획 안내')로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "head-stringing",
+          "url": "https://www.head.com/en/tennis/tennis-strings/tennis-racquet-stringing",
+          "official": true,
+          "checkedAt": "2026-12-26T05:20:15+09:00",
+          "claims": [
+            "주당 횟수만큼 연간 교체(Dennis Fabian의 경험칙), 주 3회→연 3회",
+            "1년 1회가 절대 최소",
+            "끊어지기 한참 전에 탄성을 잃음"
+          ]
+        },
+        {
+          "id": "wilson-restring",
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T05:20:15+09:00",
+          "claims": [
+            "같은 경험칙을 소개하나 '충분히 자주가 아니다'",
+            "노칭·보풀(천연거트·멀티필라멘트; 폴리는 보풀 없음)",
+            "폴리는 멀티보다 텐션이 빨리 떨어져 더 자주 교체",
+            "텐션 저하 시 컨트롤·탑스핀 감소, 특히 폴리",
+            "오래된 스트링의 딱딱한 느낌이 팔에 부담, 팔·팔꿈치 문제 시 더 자주 교체 고려"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-26T05:20:15+09:00",
+          "claims": [
+            "팔꿈치를 쉬고 자가 관리를 최소 2주 해도 통증이 남으면 GP 진료",
+            "증상을 악화시키는 활동은 피하거나 줄임",
+            "이 페이지엔 111/응급 기준이 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "HEAD 기사의 '여름·겨울 시즌 시작 교체'와 클럽 코치의 '3개월마다' 조언은 페이지에 없음(누락일 뿐 오류 아님).",
+        "Wilson의 '최소 교체 횟수 기준표'는 WebFetch로 본문을 열었지만 표 숫자가 추출되지 않아 확인하지 못했고, 페이지도 그 숫자를 쓰지 않아 감점하지 않았습니다.",
+        "NHS 팔꿈치 페이지에는 111/응급 기준이 없어 좁혀진 응급 목록 문제는 없습니다."
+      ]
+    },
+    {
+      "route": "/utility/matchday-packing-checklist",
+      "contentHash": "cf60f8d7b77ee677b4a11ac7cf48d3374bb59b06a757f0cb19e3182b3ffecff2",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "더운 날 안내 6줄이 질병관리청 문장(물 자주·신장질환 상담, 챙 넓은 모자·밝고 헐렁한 옷, 12~17시 자제, 증상, 응급조치, 의식 없으면 119·음료 억지로 먹이지 않기)과 뜻이 같고 기준을 좁히거나 넓히지 않았습니다.",
+        "로직을 src/lib/matchday-packing.ts로 분리하고 indeterminate 체크 버그와 중복 집계를 고쳤으며, 새 audit가 스크래치 사본에서 통과했고 기존 audit는 약해지지 않았습니다(git diff는 package.json에 두 줄 추가뿐).",
+        "목록이 TennisFriends가 정한 기본 항목이며 저장되지 않는다는 점, 날씨를 바꾸면 그 날씨 항목이 완료 수에서 빠지는 동작을 화면에 정확히 설명했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "더운 날 질병관리청 폭염 수칙 박스 출처 줄",
+          "reason": "출처가 2024-06-11 보도자료인데 '질병관리청 폭염 대비 건강수칙'이라고만 적어 상시 지침 페이지처럼 보이고 날짜가 없습니다.",
+          "fix": "'질병관리청 보도자료(2024년 6월 11일)'로 표기하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "챙길 물건 목록",
+          "reason": "체크 상태가 저장·인쇄·복사되지 않아 전날 밤 준비해 두고 아침에 이어 보기 어렵습니다(화면에 밝혀 오도는 아님).",
+          "fix": "목록 복사 버튼을 두거나 safe-storage로 이 브라우저 저장을 추가하고 문구를 그에 맞게 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "추움·비 예보 항목",
+          "reason": "추운 날·비 오는 날 항목은 왜 필요한지 설명이 없고, 더운 날에만 안내가 붙습니다.",
+          "fix": "추운 날 워밍업 겉옷, 비 오는 날 여벌 양말·오버그립에 각각 한 줄 이유를 붙이세요(편집 기준으로 표시)."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "날씨 선택 버튼 / 상단 배지",
+          "reason": "날씨 첫 버튼 '기본'이 날씨 이름으로 어색하고, 상단 배지가 영어('Planning Utility')입니다.",
+          "fix": "'기본'을 '보통 날씨'로, 배지를 한국어로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kdca-heat-20240611",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/214900/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-26T05:20:15+09:00",
+          "claims": [
+            "2024-06-11 질병관리청 보도자료",
+            "갈증이 없어도 규칙적으로 물 자주(신장질환자는 의사와 상담 후)",
+            "챙 넓은 모자·밝고 헐렁한 옷이 온열질환 예방에 도움이 될 수 있음",
+            "낮 12시~5시 야외 운동 자제",
+            "증상: 두통·어지러움·근육경련·피로감·의식저하, 방치 시 생명 위태",
+            "응급조치: 시원한 곳, 물수건·물·얼음·부채·선풍기로 체온 내림, 호전 안 되면 의료기관",
+            "의식 없으면 신속히 119, 질식 위험으로 음료 억지로 먹이지 않음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "스크래치 사본(/tmp/revG/repo)에서 node --experimental-strip-types scripts/audit-matchday-packing.mjs 통과, audit:utility-contracts·utility-boundaries·korean-particles·metadata-coverage·accessibility-contracts 통과.",
+        "utility-contracts 배지가 '검증 안 됨' 그대로인데 새 audit가 생겼으므로 정확도 문제는 아니지만 VERIFIED_UTILITY_TESTS 연결을 고려할 수 있습니다.",
+        "KDCA 원문은 '의식이 없는 경우' 119로 되어 있고 페이지도 같습니다. 의식저하가 있으나 의식이 있는 경우의 기준은 원문 그대로 '호전 안 되면 의료기관'입니다.",
+        "Card(shadcn)는 다크 모드 카드 색을 따르고 흰 버튼·amber-50 박스는 유틸리티 색이 유지돼 대비 문제 없음."
+      ]
+    },
+    {
+      "route": "/utility",
+      "contentHash": "44a492d2cdfb4aa252a1dde93855a3554c148de972c11d2b994917998acd8b68",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "바뀐 다섯 카드 설명이 각 페이지 내용(ITF 5단계·LTA 신호·HEAD·Wilson 경험칙·NHS 권장량·협회 과정)과 맞고, '빈도별 3단계·참고용 주기' 같은 사라진 내용을 더 이상 약속하지 않습니다.",
+        "경기일 준비물 카드의 '날씨 4가지·기본 6개 항목'은 lib과 새 audit로 확인되는 그대로입니다.",
+        "카드마다 공개 상태·데이터 출처·검증 상태 배지를 보여 주고 히어로에서 결과가 참고용임을 밝힙니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "카드 설명(코트 표면·오버그립·스트링·시간 배분·성인 입문)",
+          "reason": "카드가 ITF·LTA·HEAD·Wilson·NHS 이름을 내세우지만 목록 페이지에는 그 근거가 각 도구 페이지에 있다는 안내가 없습니다.",
+          "fix": "목록 상단이나 하단에 '카드에 적힌 기관 안내의 출처는 각 도구 페이지 아래에 있습니다' 한 줄을 넣으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'지금 바로 사용하기' 카드 설명(line-clamp-2)",
+          "reason": "새 설명이 46~61자로 길어져, 3열(카드 글 폭 약 309px, text-sm) 기준 두 줄(약 44자) 제한에 걸려 끝부분(예: '코트 기록표를 정리했습니다')이 잘릴 가능성이 큽니다(폭 계산, 렌더 확인 안 함).",
+          "fix": "여섯 설명을 40자 안팎으로 줄이거나 line-clamp를 3줄로 늘리세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "카드 features 배열",
+          "reason": "작성자가 고친 features 배열은 이 페이지에서 렌더링되지 않아 카드 정보가 제목·잘린 설명·배지뿐입니다.",
+          "fix": "features를 카드에 작은 태그로 보여 주거나, 쓰지 않는 필드라면 제안 문서에서 '화면 변화 없음'을 밝히세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "히어로·출시 예정 제목",
+          "reason": "'Tennis Tools', '출시 예정 (Coming Soon)'처럼 영어가 섞여 있습니다.",
+          "fix": "한국어 표현만 남기세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "출시 예정 카드",
+          "reason": "opacity-75 컨테이너 안의 text-[10px] text-gray-400 카테고리 배지와 text-gray-500 설명은 대비가 4.5:1에 못 미칩니다(gray-400/gray-50 약 2.4:1, 투명도 전 기준).",
+          "fix": "출시 예정 영역의 opacity를 없애고 글자를 text-gray-600 이상으로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T05:20:15+09:00",
+          "claims": [
+            "부록 I 코트 속도 등급 0~29/30~34/35~39/40~44/45 이상 = 카테고리 1~5",
+            "사례 1: 타입 1 공은 느린 코트, 타입 2는 카테고리 2~4, 타입 3은 빠른 코트용"
+          ]
+        },
+        {
+          "id": "lta-overgrips",
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "official": true,
+          "checkedAt": "2026-12-26T05:20:15+09:00",
+          "claims": [
+            "오버그립 정의(편안함·땀 흡수·손잡이 약간 굵게)",
+            "교체 신호 4가지(끈적임 상실, 해짐·변색·얇아짐, 오래 땀 흡수, 딱딱·납작→물집·불편)",
+            "땀 많으면 흡수형, 더 단단한 느낌은 tacky형",
+            "숫자 주기 없이 'Regularly changing'만 안내"
+          ]
+        },
+        {
+          "id": "head-stringing",
+          "url": "https://www.head.com/en/tennis/tennis-strings/tennis-racquet-stringing",
+          "official": true,
+          "checkedAt": "2026-12-26T05:20:15+09:00",
+          "claims": [
+            "주당 횟수만큼 연간 교체(Dennis Fabian의 경험칙), 주 3회→연 3회",
+            "1년 1회가 절대 최소",
+            "끊어지기 한참 전에 탄성을 잃음"
+          ]
+        },
+        {
+          "id": "nhs-activity-19-64",
+          "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-for-adults-aged-19-to-64/",
+          "official": true,
+          "checkedAt": "2026-12-26T05:20:15+09:00",
+          "claims": [
+            "주 중강도 150분 이상 또는 고강도 75분 이상",
+            "근력 운동 주 최소 2일",
+            "주 4~5일 또는 매일 고르게",
+            "앉거나 누운 시간 줄이기",
+            "중강도 예시에 doubles tennis, 단식은 어느 목록에도 없음"
+          ]
+        },
+        {
+          "id": "lta-tennis-xpress",
+          "url": "https://www.lta.org.uk/play/ways-to-play/tennis-xpress/",
+          "official": true,
+          "checkedAt": "2026-12-26T05:20:15+09:00",
+          "claims": [
+            "성인 입문·장기 휴식 후 복귀자 대상 6주 과정, 주 1회, LTA 공인 코치, 다른 입문자와 함께",
+            "포핸드·백핸드, 서브·리턴, 랠리·움직임, 기초 점수·경기 진행",
+            "천천히 튀는 공 등 변형 장비",
+            "'casual sets with friends and booking courts locally' 목표"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "다른 60개 카드 설명은 이번 범위 밖이라 코드와 하나하나 대조하지 않았고, 스크래치에서 audit:utility-contracts(75개)·scoring-quiz(12문제)·terms-quiz(47개 용어)·tactics-tools·doubles-rotation 통과로 일부 숫자만 확인했습니다.",
+        "CTA 배경이 외부 사이트(transparenttextures.com) 이미지를 불러옵니다(기능 영향 없음)."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-26T05:21:57+09:00",
+  "postReviewEdits": []
+}

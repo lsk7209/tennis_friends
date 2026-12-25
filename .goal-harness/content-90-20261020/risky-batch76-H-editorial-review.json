@@ -1,0 +1,255 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T05:18:10+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/match-video-review-template, /utility/practice-wall-drill-planner, /utility/rally-consistency-tracker, /utility/shot-selection-trainer, /utility/unforced-error-audit (proposal-H, working tree on content/risky-batch-76)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ITF 2026 Rules of Tennis PDF(규칙 1·5·12·19·20·24·25, 범실·위너 정의 없음 확인), LTA 'Tennis stats explained'(unforced/forced error, winner, double fault, serve percentage; 목표치 없음, 날짜 표기 없음). 열지 못한 출처 없음. 코드는 저장소 밖 scratch 복사본(/tmp/revH)에서 audit-analysis-tools·utility-contracts·button-contrast·internal-links·tactics-tools·utility-experience·accessibility-contracts·storage-safety 등을 돌려 모두 통과 확인했고, shot-selection 요약은 3^8개 답 조합을 전부 돌려 점수 대비 일치 수를 확인함. git diff HEAD로 기존 scripts/는 바뀌지 않고(새 파일만 추가) package.json은 audit 두 줄 추가뿐임을 확인. 작업 트리 파일이 proposal-H newValue와 바이트 단위로 같음을 확인(package.json은 G 병합분 포함).",
+  "items": [
+    {
+      "route": "/utility/match-video-review-template",
+      "contentHash": "82a81c41ac52621f941508988d5d4e1d738ebe282bb1b8583cb24d1cfcde060b",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "첫 서브 성공률을 사용자가 직접 센 시도·들어감 수로만 계산하고, 0/0·들어감>시도·0~999 밖 정수를 막아 NaN이나 지어낸 값이 나오지 않습니다(scratch 복사본에서 audit-analysis-tools 통과 확인).",
+        "클립보드 실패 시 execCommand 결과를 확인해 실패 문구를 띄우고, 요약 텍스트를 읽기 전용 칸으로 항상 보여 줘 직접 복사할 수 있습니다.",
+        "더블 폴트 설명(연속 두 번의 서브 폴트로 포인트를 잃음)이 ITF 규칙 19·20·24(a), LTA 용어 설명과 일치하고, '저장되지 않습니다'는 코드에 저장 호출이 없는 것과 맞습니다.",
+        "체크 항목이 실제 checkbox+label로 바뀌고 입력칸 label 연결, 코트 버튼 aria-pressed, 흰 글자 버튼 fuchsia-700으로 대비가 충분합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "2. 서브 수 세기 → 요약 단계·복사 텍스트",
+          "reason": "서브 수 입력이 잘못되면(예: 들어감>시도, 소수) 요약 화면과 복사 텍스트에서 서브 줄이 아무 표시 없이 빠집니다. 오류 문구는 체크 단계에만 보여서 요약만 보는 사용자는 입력이 버려진 줄 모릅니다.",
+          "fix": "요약 단계에서도 serveSummary.status === 'invalid'이면 오류 문구와 '서브 수는 요약에 넣지 않았습니다' 안내를 보여 주세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "요약 단계 안내 문구",
+          "reason": "'체크하지 않은 항목과 메모가 다음 연습 주제'라고만 해서, 체크하지 않은 항목이 많으면 20개 가까운 주제가 한꺼번에 남습니다. 그중 하나를 고르는 기준이 없습니다.",
+          "fix": "예: '메모가 가장 많은 영역에서 체크하지 않은 항목 하나만 다음 연습 주제로 고르세요'처럼 고르는 기준을 한 문장 넣으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T05:15:00+09:00",
+          "claims": [
+            "규칙 19 서브 폴트, 규칙 20 첫 서브가 폴트면 다시 서브, 규칙 24(a) 연속 두 번 폴트면 포인트를 잃음 — 더블 폴트 설명"
+          ]
+        },
+        {
+          "id": "lta-stats-explained",
+          "url": "https://www.lta.org.uk/fan-zone/tennis-stats-explained/",
+          "official": true,
+          "checkedAt": "2026-12-26T05:16:00+09:00",
+          "claims": [
+            "serve percentage = 서브가 들어간 비율(첫·세컨드로 나눠 봄) — '들어감 ÷ 시도' 계산 정의",
+            "double fault = 첫·세컨드 서브 모두 폴트, 상대 포인트"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "첫 서브 시도만 넣고 들어감을 비우면 복사 텍스트가 '첫 서브: 10번 중 ?번 들어감'이 됩니다. 틀린 값은 아니지만 '미입력'이 더 읽기 쉽습니다.",
+        "히어로 위 영문 eyebrow 'Analysis Utility'는 사이트 공통 패턴이라 감점하지 않았습니다.",
+        "LTA 페이지에 성공률 목표치가 없음을 확인했고, 페이지도 목표치를 내세우지 않습니다."
+      ]
+    },
+    {
+      "route": "/utility/practice-wall-drill-planner",
+      "contentHash": "11f875e618fc9e8c947629556b1996285730104eb2d3b69dcc4d0182e9dde4db",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "5·10·5·5분 네 구간 합이 25분으로 카드의 '총 25분·4구간 순서·주의 3가지'와 맞고, 구간 길이가 사이트 편집 예시라고 밝힙니다.",
+        "벽 표시선 높이(약 91cm)를 ITF 규칙 1의 네트 높이(중앙 0.914m, 기둥 1.07m)에 맞췄고, 벽 반발이 코트와 다르니 높이 기준으로만 쓰라고 한정합니다.",
+        "'입력·계산·저장 기능은 없습니다'가 코드(정적 페이지)와 맞고, 기록표가 caption·th scope를 갖춘 표로 되어 있습니다.",
+        "효과를 단정하던 문장('충분히 다듬을 수 있습니다')을 없애고 건강·의학 문장을 넣지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "3구간 · 5분 발 움직임 — 적을 것",
+          "reason": "'발을 멈춘 채 친 공이 몇 번이었는지'는 혼자 벽치기를 하면서 스스로 세기 어렵고, 촬영 등 셀 방법도 안내하지 않아 기록표 칸이 비기 쉽습니다.",
+          "fix": "휴대폰으로 5분만 찍어 나중에 세라는 안내를 붙이거나, '끊긴 횟수'처럼 치면서 셀 수 있는 항목으로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "주의할 점 1번(벽과의 거리)",
+          "reason": "'한 걸음씩 물러나 거리를 정한다'만 있고 처음 설 거리의 출발점이 없어, 같은 거리에서만 비교하라는 기록표 안내를 따르기 어렵습니다.",
+          "fix": "편집 예시임을 밝히고 시작 거리 예(예: 벽에서 몇 걸음)와 그 거리를 기록표 메모에 적으라는 문장을 넣으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T05:15:00+09:00",
+          "claims": [
+            "규칙 1: 네트 높이 중앙 3피트(0.914m), 기둥 3½피트(1.07m) — 벽 표시선 높이 근거"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "page.tsx의 generatePageMetadata와 layout.tsx의 metadata가 같은 제목·설명이라 서로 어긋나지 않습니다.",
+        "링크 대상 /utility/practice-drill-generator, /utility/focus-training이 저장소에 있습니다.",
+        "흰 글자 버튼 bg-stone-700은 대비가 충분합니다."
+      ]
+    },
+    {
+      "route": "/utility/rally-consistency-tracker",
+      "contentHash": "efc127956bd42b7375d25378545ff85a645b41b849e913e0d59f866109256791",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "기록 전 규칙 세 줄이 ITF 규칙 12(라인에 닿으면 그 코트에 닿은 것), 25(a)(네트에 닿고 넘어가 맞는 코트에 떨어지면 좋은 공), 24(b)(c)(두 번 튀기 전 못 넘기거나 코트 밖)와 뜻이 그대로 맞습니다.",
+        "1~4구·5~8구·9구 이상 구간과 '랠리 길이' 세는 법이 규칙이 아닌 사이트 기록 기준이라고 분명히 밝힙니다.",
+        "정적 읽기 자료임을 명시해 카드(기록 항목 3개·추적 팁 3개·정적 안내)와 utility-contracts의 static-reference 분류에 맞습니다.",
+        "버튼 teal-700 흰 글자로 대비가 충분하고, 기록표에 caption·th scope가 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "랠리 기록표 / 추적 팁 1번",
+          "reason": "표는 경기 포인트(포인트 수·내 실수) 기준인데 팁은 '크로스로 연속 6구' 같은 협력 연습 랠리를 말합니다. 연습 랠리를 이 표에 어떻게 적는지 안내가 없습니다.",
+          "fix": "연습 랠리는 '포인트 수' 대신 '랠리 횟수'로 적으라는 한 줄을 넣거나, 연습용 줄을 따로 두세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "히어로 정의 / 추적 팁 3번 vs 기록표 열",
+          "reason": "랠리 일관성을 '같은 높이와 깊이를 반복하는 능력'이라 정의하고 깊이 유지도 표시하라고 하지만, 기록표에는 깊이(서비스라인 앞/뒤 등) 칸이 없습니다.",
+          "fix": "기록표에 '공 깊이: 서비스라인 앞 / 뒤' 같은 열을 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T05:15:00+09:00",
+          "claims": [
+            "규칙 12 Ball touches a line",
+            "규칙 25(a) 네트에 닿고 넘어가 맞는 코트에 떨어지면 좋은 공",
+            "규칙 24(b)(c) 두 번 튀기 전에 못 돌려보내거나 코트 밖에 떨어뜨리면 포인트를 잃음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "범위 밖이지만, 다른 블로그 본문 한 곳이 이 페이지를 '랠리 일관성 트래커에 … 기록'처럼 소개합니다. 이 페이지는 입력 기능이 없으니 해당 블로그 문구는 나중에 맞춰 주세요(이번 점수에는 반영하지 않음).",
+        "링크 대상 /utility/unforced-error-audit, /utility/match-recorder가 저장소에 있습니다."
+      ]
+    },
+    {
+      "route": "/utility/unforced-error-audit",
+      "contentHash": "13396523d0c78d8a42bc2a265d9142e75d0c262b9c025d22a04ea359d309ab6a",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "범실·강요된 실수 정의가 LTA 'Tennis stats explained'의 unforced/forced error 설명과 뜻이 맞고, ITF 규칙에는 범실·위너 정의가 없다는 설명도 PDF에서 확인됩니다.",
+        "기술·선택·압박 세 유형이 사이트 작업 기준이며 판정에 보는 사람의 판단이 들어가니 같은 사람이 같은 기준으로 세야 한다고 솔직하게 밝힙니다.",
+        "강요된 실수는 표에서 빼고, 가장 큰 칸 하나만 다음 연습 주제로 고르라는 안내가 실제 복기에 바로 쓸 수 있습니다.",
+        "버튼 amber-800 흰 글자로 대비가 충분하고, 정의는 <dl>, 기록표는 caption·th scope를 갖췄습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "먼저 정해 둘 정의 — 위너",
+          "reason": "LTA는 위너를 '상대가 돌려보내지 못하거나(unable to return) 라켓을 대지 못해 바로 포인트를 얻는 샷'이라고 정의하는데, 페이지는 '라켓을 대지 못해'만 옮겨 정의를 좁혔습니다. 그런데도 '세 정의는 LTA 설명을 우리말로 옮긴 것'이라고 적었습니다.",
+          "fix": "'상대가 돌려보내지 못하거나 라켓을 대지 못해 바로 포인트가 끝난 내 샷'으로 고치세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "압박 범실(세 유형 카드·기록표 행)",
+          "reason": "바로 위에서 범실을 '상대의 압박 때문이 아닌 실수', 강요된 실수를 '상대 공에 밀린 실수'로 정의한 뒤 범실 하위 유형 이름을 '압박 범실'로 붙여, 상대 압박(강요된 실수)과 헷갈리기 쉽습니다.",
+          "fix": "'점수 압박 범실'이나 '중요 포인트 범실'처럼 점수 상황이라는 점이 이름에 드러나게 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "기술·선택·압박 세 유형 설명",
+          "reason": "한 실수가 두 유형에 다 걸칠 때(예: 중요한 포인트에서 무리한 공격) 어느 칸에 적을지 기준이 없어, '같은 기준으로 세라'는 안내를 따르기 어렵습니다.",
+          "fix": "겹칠 때 고르는 순서(예: 점수 상황 → 선택 → 기술) 같은 판정 규칙을 한 줄 넣으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-stats-explained",
+          "url": "https://www.lta.org.uk/fan-zone/tennis-stats-explained/",
+          "official": true,
+          "checkedAt": "2026-12-26T05:16:00+09:00",
+          "claims": [
+            "unforced error: 자기 실수로 아웃·네트",
+            "forced error: 상대 압박 때문에 아웃·네트",
+            "winner: 상대가 돌려보내지 못하거나 라켓을 대지 못하는 샷(페이지는 일부만 옮김 — 감점)"
+          ]
+        },
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T05:15:00+09:00",
+          "claims": [
+            "규칙 24 Player loses point — ITF 규칙은 포인트를 잃는 경우만 정하고 범실·위너를 정의하지 않음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "작성자 제안서에는 위너 정의를 '돌려보내지 못하거나 라켓을 대지 못해'로 적었지만 실제 페이지 문구는 그보다 좁습니다.",
+        "링크 /utility/shot-selection-trainer, /utility/match-video-review-template 모두 존재합니다."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-26T05:18:10+09:00",
+  "postReviewEdits": []
+}
