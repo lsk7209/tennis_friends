@@ -44,8 +44,8 @@ function ResultView({ answers, onRetry }: { answers: (number | null)[]; onRetry:
             <li key={question.id} className="rounded-lg border border-slate-200 p-4 dark:border-slate-700">
               <p className="flex items-start gap-2 font-semibold text-slate-900 dark:text-slate-100">
                 {isCorrect
-                  ? <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-emerald-600" aria-label="정답" />
-                  : <XCircle className="mt-0.5 h-5 w-5 shrink-0 text-red-600" aria-label="오답" />}
+                  ? <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-emerald-600" role="img" aria-label="정답" />
+                  : <XCircle className="mt-0.5 h-5 w-5 shrink-0 text-red-600" role="img" aria-label="오답" />}
                 {index + 1}. {question.prompt}
               </p>
               <p className="mt-2 text-sm text-slate-700 dark:text-slate-300">정답: {question.options[question.answerIndex]}</p>
@@ -99,7 +99,7 @@ export default function ScoringQuizClient() {
           <h1 className="mt-3 text-3xl font-bold md:text-4xl">테니스 점수 계산 퀴즈</h1>
           <p className="mt-3 leading-7 text-slate-600 dark:text-slate-300">
             러브·듀스부터 타이브레이크, 노애드, 매치 타이브레이크까지 {SCORING_QUESTIONS.length}문제로 점수 규칙을 확인합니다.
-            문제를 고르면 바로 해설이 나오고, 결과는 저장되지 않습니다.
+            보기를 고르면 ITF 규칙 조항을 적은 해설이 바로 나오고, 점수는 저장되지 않습니다.
           </p>
         </header>
 
@@ -155,7 +155,7 @@ export default function ScoringQuizClient() {
         )}
 
         <p className="mt-8 text-xs text-slate-500 dark:text-slate-400">
-          기준: <a href={ITF_RULES_URL} target="_blank" rel="noopener noreferrer" className="underline">ITF 2026 Rules of Tennis</a>(국제테니스연맹, PDF). 대회·동호회마다 노애드, 매치 타이브레이크 사용 여부가 다를 수 있습니다. · {SCORING_QUIZ_VERSION}
+          기준: <a href={ITF_RULES_URL} target="_blank" rel="noopener noreferrer" className="underline">ITF 2026 Rules of Tennis</a>(국제테니스연맹, PDF). 노애드와 매치 타이브레이크는 규칙 부록 VI의 대체 방식이라 대회·동호회마다 쓰는지가 다르니, 경기 전에 정해 두세요. · {SCORING_QUIZ_VERSION}
         </p>
 
         <section className="mt-10 rounded-lg border border-emerald-200 bg-emerald-50 p-6 dark:border-emerald-900 dark:bg-emerald-950">

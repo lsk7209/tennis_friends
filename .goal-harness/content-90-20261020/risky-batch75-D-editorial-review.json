@@ -1,0 +1,181 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T04:44:11+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/doubles-chemistry-test, /utility/doubles-rotation-generator (batch 75 delta round, ITF 규칙 상자 추가 후 working tree, branch content/risky-batch-75)",
+  "sourceAccess": "WebFetch로 ITF 2026 Rules of Tennis PDF(https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf)를 두 번 직접 열어 규칙 14·15를 대조함. 도구가 인용을 125자로 제한해 전문 대신 요약과 짧은 원문 구절로 확인('first game of each set', 'before the second game starts, their opponents shall decide', 'This rotation shall continue until the end of the set', 'until the end of the game and the set'). 열지 못한 출처 없음. 코드는 저장소 밖 /tmp/revD 사본에서 node --experimental-strip-types로 실행(chemistry 등급 경계·낮은 문항·오류, rotation 10/2/5·10/3/5·9/2/6·5/2/4). git diff HEAD로 scripts/audit-doubles-rotation.mjs가 단언 추가뿐임을 확인. 저장소 파일은 수정하지 않았고 저장소 안에서 스크립트·빌드를 돌리지 않음. 두 경로에 가격·건강·선수 기록 주장 없음.",
+  "items": [
+    {
+      "route": "/utility/doubles-chemistry-test",
+      "contentHash": "f0281748e2fd626114c4ff8265028e9193b386b62aebe94ceff36e7d531ca277",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "새로 넣은 ITF 규칙 상자가 공식 PDF로 연결되고, '이 점검의 문항과 점수는 TennisFriends 편집 기준입니다'로 규칙과 편집 기준을 분명히 나눠 1차 리뷰에서 비어 있던 공식 출처 문제가 해결됐습니다.",
+        "규칙 14 줄은 원문(세트 첫 서브 게임 팀이 정하고, 상대는 두 번째 게임 전에 정하며, 번갈아 서브하는 순서가 세트 끝까지 이어짐)과 뜻이 맞고 원문에 없는 내용을 덧붙이지 않았습니다.",
+        "상자는 시작 화면에만 있고 h1 아래 h2·aria-labelledby·목록 구조라 제목 순서와 배치를 해치지 않으며, 페이지 전체가 같은 밝은 색 구성이라 다크 모드에서도 이질감이 없습니다.",
+        "스크래치 실행으로 등급 경계(10~13 C, 14~19 B, 20~25 A, 26~30 S)가 화면 표와 같고, 낮은 문항 최대 3개(점수 낮은 순·문항 순)와 잘못된 답 배열의 RangeError를 확인했습니다. '답은 저장하지 않음'이 코드(저장 호출 없음)와 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'경기 전에 함께 정할 복식 순서(ITF 규칙)' 상자 · 두 번째 줄(규칙 15)",
+          "reason": "규칙 15는 '세트의 첫 리시브 게임에서' 리시브할 팀이 첫 포인트를 받을 사람을 정하고, 상대 팀은 두 번째 게임 전에 정한다고 합니다. 이 줄은 '리시브할 팀이 첫 포인트를 받을 사람을 정하고'로만 적어 언제 정하는지가 빠져, 첫 줄(규칙 14)의 '세트에서 각 팀이 처음 서브하는 게임에'와 달리 매 리시브 게임마다 다시 정하는 것처럼 읽힐 여지가 있습니다. 덧붙인 내용은 없고, '그 게임과 세트 끝까지 이어진다'는 원문과 맞습니다.",
+          "fix": "'세트에서 각 팀이 처음 리시브하는 게임에 그 팀이 첫 포인트를 받을 사람을 정하고, 이후 두 사람이 번갈아 받는 순서가 그 게임과 세트 끝까지 이어집니다(규칙 15).'로 첫 줄과 같은 구조로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "질문 화면 선택지 순서",
+          "reason": "1차 지적 그대로입니다. 모든 문항에서 3점 답이 항상 A, 1점 답이 항상 C 자리라(page.tsx의 points = 3 - idx) 좋은 답을 쉽게 짐작하고 고르게 됩니다.",
+          "fix": "문항마다 선택지 순서를 섞고 점수는 옵션별로 보관하거나, 행동 빈도 척도처럼 우열이 덜 드러나는 문구로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "시작 화면 안내·결과 화면 S 등급 해설",
+          "reason": "1차 지적 그대로입니다. 파트너도 따로 답해 비교하라고 권하지만 두 사람의 답을 나란히 비교할 방법(문항별 내 답 요약, 텍스트 복사)이 없습니다.",
+          "fix": "결과 화면에 문항별 내 답 한 줄 요약과 '텍스트 복사' 버튼을 넣어 파트너 답과 비교할 수 있게 하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "H1·메타 제목·목록 카드·다른 페이지 링크 문구",
+          "reason": "1차 지적 그대로입니다. 같은 도구를 H1·메타는 '복식 궁합 테스트', 결과 H1은 '복식 궁합 자가 점검 결과', 목록 카드는 '복식 케미 테스트', 파트너 점검 페이지 링크는 '복식 케미 자가 점검', 블로그 링크는 '복식 호흡 테스트'로 부릅니다.",
+          "fix": "한 이름(예: '복식 케미 자가 점검')으로 H1·메타·카드·링크를 통일하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "H1·메타 제목",
+          "reason": "1차 지적 그대로입니다. '궁합 테스트'는 두 사람의 적합도를 재 주는 검사로 기대하게 하지만 실제로는 한 사람의 자기 응답 점검입니다(본문 고지는 있음).",
+          "fix": "H1과 메타 제목에 '자가 점검'을 넣어 기대와 실제 기능을 맞추세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "질문 화면",
+          "reason": "1차 지적 그대로입니다. 답을 고르면 다음 문항으로 바뀌지만 초점이 옮겨지지 않고 변경이 알림되지 않으며, 질문 화면에 h1이 없습니다.",
+          "fix": "문항 제목(h2)에 tabIndex -1을 주고 문항이 바뀔 때 초점을 옮기거나 aria-live로 '질문 n/10'을 알리고, 질문 화면에도 h1을 두세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T04:41:00+09:00",
+          "claims": [
+            "복식에서 세트 첫 서브 게임 팀이 그 게임 서버를 정하고, 상대 팀은 두 번째 게임 전에 정하며, 파트너가 번갈아 서브하는 순서가 세트 끝까지 이어짐(규칙 14)",
+            "리시브 팀이 첫 포인트를 받을 사람을 정하고, 상대 팀은 두 번째 게임 전에 정하며, 번갈아 받는 순서가 그 게임과 세트 끝까지 이어짐(규칙 15)"
+          ]
+        },
+        {
+          "id": "code-doubles-chemistry",
+          "url": "file:src/lib/doubles-chemistry.ts, src/app/utility/doubles-chemistry-test/page.tsx (/tmp/revD 사본 실행)",
+          "official": false,
+          "checkedAt": "2026-12-26T04:41:00+09:00",
+          "claims": [
+            "문항·3/2/1점·등급 구간(26/20/14)은 사이트 편집 기준",
+            "10~30점 범위, 낮은 문항 최대 3개",
+            "답 저장 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "1차(review-B) 감점 5개(usefulness·depth·language·intent·accessibility 각 1)는 이번 수정에서 손대지 않아 그대로 남음. 이번 라운드의 변경은 ITF 규칙 상자 추가뿐이며, 그로 인한 새 감점은 규칙 15 줄의 시점 누락(facts 1).",
+        "PDF는 WebFetch 도구가 인용을 125자로 제한해 규칙 14·15를 요약과 짧은 구절('first game of each set', 'before the second game starts', 'until the end of the game and the set', 'This rotation shall continue until the end of the set')로 대조함. 문서 표지는 © 2025 ITF Limited, 파일명은 2026 Rules of Tennis.",
+        "출처 링크는 새 창(target=_blank)으로 열리고 영문 PDF인데 링크 문구에 '영문 PDF·새 창' 표시가 없음. 사이트의 다른 페이지는 '(영문, 새 창)'을 붙인 예가 있어 맞추면 좋음(접근성 감점은 기존 1점으로 갈음).",
+        "새 상자를 확인하는 감사 단언은 scripts/audit-tactics-tools.mjs에 없음(약화는 없음, 기존 단언만 추가됨). 링크 /utility/partner-compatibility-check, /utility/doubles-positioning-simulator, /utility 존재."
+      ]
+    },
+    {
+      "route": "/utility/doubles-rotation-generator",
+      "contentHash": "f923582a13d50eefabe27d8236f48378bf88c6fb9f67885d3163d39227c47d6d",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "규칙 상자 끝의 '대진 배치 규칙은 TennisFriends가 정한 방식이며, 각 경기의 서브·리시브 순서는 위 규칙대로 그 경기에서 정하세요'가 도구(조 편성)와 ITF 규칙(경기 안의 순서)의 경계를 잘 나눠, 상자가 페이지 목적에 자연스럽게 이어집니다.",
+        "규칙 14 줄은 원문과 뜻이 맞고 원문에 없는 내용을 덧붙이지 않았으며, 공식 PDF로 연결해 1차 리뷰에서 비어 있던 공식 출처가 채워졌습니다.",
+        "스크래치 실행으로 기본 입력(10명/2면/5R) 파트너 반복 0쌍·모두 4경기 1휴식, 9명/2면/6R 경기 5~6회, 5명/2면/4R 기본 시드 반복 1쌍을 다시 확인했고 '다시 섞기로 줄어들 수 있음'·'보장하지는 않으며' 문구가 코드와 맞습니다.",
+        "scripts/audit-doubles-rotation.mjs는 단언만 추가됐고(반복 문구·경기 수 차이 검사) 기존 검사는 약해지지 않았습니다. 이름을 저장·전송하지 않는다는 문구가 코드와 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'경기 전에 함께 정할 복식 순서(ITF 규칙)' 상자 · 두 번째 줄(규칙 15)",
+          "reason": "규칙 15는 '세트의 첫 리시브 게임에서' 리시브할 팀이 첫 포인트를 받을 사람을 정하고, 상대 팀은 두 번째 게임 전에 정한다고 합니다. 이 줄은 '리시브할 팀이 첫 포인트를 받을 사람을 정하고'로만 적어 언제 정하는지가 빠져, 첫 줄(규칙 14)의 '세트에서 각 팀이 처음 서브하는 게임에'와 달리 매 리시브 게임마다 다시 정하는 것처럼 읽힐 여지가 있습니다. 덧붙인 내용은 없고, '그 게임과 세트 끝까지 이어진다'는 원문과 맞습니다.",
+          "fix": "'세트에서 각 팀이 처음 리시브하는 게임에 그 팀이 첫 포인트를 받을 사람을 정하고, 이후 두 사람이 번갈아 받는 순서가 그 게임과 세트 끝까지 이어집니다(규칙 15).'로 첫 줄과 같은 구조로 고치세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "규칙 안내 줄 — '인원이 코트 수 × 4보다 많으면'",
+          "reason": "이전 리뷰(review-F) 지적이 고쳐지지 않았습니다. 코드는 courtsUsed = min(코트 수, ⌊인원/4⌋)이라 인원이 4의 배수가 아니면 코트가 남아도 쉬는 사람이 생깁니다(스크래치 실행: 10명/3면/5R → 2면 사용, 라운드마다 2명 휴식). 규칙 설명은 이 경우를 빠뜨립니다.",
+          "fix": "'인원이 코트 수 × 4보다 많거나 4의 배수가 아니면 라운드마다 쉬는 사람이 생기고…'로 고치세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "'경기 전에 함께 정할 복식 순서(ITF 규칙)' 상자",
+          "reason": "페이지의 다른 카드·문단은 모두 dark: 변형이 있는데(사이트는 시스템 설정을 따라 다크 모드를 켬) 새 상자만 bg-white·text-gray-900/700 고정이라 다크 모드에서 어두운 화면 가운데 흰 블록이 튀어 보입니다(글자 대비는 유지). 또 출처 링크가 새 창으로 열리는 영문 PDF인데 '새 창·영문 PDF' 안내가 없습니다(같은 페이지 카페 링크는 aria-label로 '새 창에서 열기'를 밝힘).",
+          "fix": "상자에 dark:border-slate-700 dark:bg-slate-900, 제목·본문에 dark:text-white/dark:text-slate-300을 넣고, 링크 문구를 'ITF 2026 테니스 규칙(영문 PDF, 새 창)'으로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T04:41:00+09:00",
+          "claims": [
+            "복식에서 세트 첫 서브 게임 팀이 그 게임 서버를 정하고, 상대 팀은 두 번째 게임 전에 정하며, 파트너가 번갈아 서브하는 순서가 세트 끝까지 이어짐(규칙 14)",
+            "리시브 팀이 첫 포인트를 받을 사람을 정하고, 상대 팀은 두 번째 게임 전에 정하며, 번갈아 받는 순서가 그 게임과 세트 끝까지 이어짐(규칙 15)"
+          ]
+        },
+        {
+          "id": "code-doubles-rotation",
+          "url": "file:src/lib/doubles-rotation.ts, src/app/utility/doubles-rotation-generator/DoublesRotationClient.tsx (/tmp/revD 사본 실행)",
+          "official": false,
+          "checkedAt": "2026-12-26T04:41:00+09:00",
+          "claims": [
+            "배치 규칙(휴식 적은 사람부터 휴식, 파트너 반복 큰 감점·상대 반복 작은 감점, 라운드당 정해진 횟수 무작위 시도)은 사이트가 정한 방식",
+            "courtsUsed = min(코트, ⌊인원/4⌋)",
+            "경기 수 차이 최대 1",
+            "이름 저장·전송 없음(클립보드 복사만)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "이전 리뷰(review-F) 감점은 depth 1뿐이었고 그대로 남음. 이번 변경은 ITF 규칙 상자 추가와 NEXT_LINKS 등 문구이며 src/lib/doubles-rotation.ts는 변경 없음.",
+        "PDF는 WebFetch 도구가 인용을 125자로 제한해 규칙 14·15를 요약과 짧은 구절로 대조함. 두 줄 모두 원문에 없는 내용은 없고, 규칙 15 줄만 결정 시점이 빠짐.",
+        "상자 id 'doubles-rules-heading'은 이 페이지에서 하나뿐이고 h1 → h2 순서도 맞음. 링크 /utility/doubles-positioning-simulator, /utility/partner-compatibility-check, /utility/warmup-routine-builder 존재.",
+        "새 상자를 확인하는 감사 단언은 없음(약화는 없음)."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-26T04:44:11+09:00",
+  "postReviewEdits": []
+}

@@ -23,8 +23,8 @@ const INITIAL_SEED = 20260929;
 const COPY_FEEDBACK_MS = 2000;
 
 const NEXT_LINKS = [
-  { href: "/utility/doubles-positioning-simulator", title: "복식 포지션 시뮬레이터", description: "서브·리턴 상황별로 두 사람이 어디에 서는지 확인합니다." },
-  { href: "/utility/partner-compatibility-check", title: "파트너 궁합 체크", description: "함께 뛸 파트너와 플레이 성향이 맞는지 점검합니다." },
+  { href: "/utility/doubles-positioning-simulator", title: "복식 포지셔닝 가이드", description: "서브·리턴·로브 상황에서 두 사람이 어디를 맡을지 정리한 읽기 자료입니다." },
+  { href: "/utility/partner-compatibility-check", title: "복식 파트너 점검 가이드", description: "함께 뛸 파트너와 경기 전에 템포·소통·서브 순서를 맞춰 봅니다." },
   { href: "/utility/warmup-routine-builder", title: "워밍업 루틴 빌더", description: "모임 시작 전 10분 워밍업 순서를 만듭니다." },
 ];
 
@@ -111,7 +111,8 @@ export default function DoublesRotationClient() {
           <Badge className="bg-emerald-700 text-white">동호회 모임 도구</Badge>
           <h1 className="mt-3 text-3xl font-bold md:text-4xl">복식 로테이션·대진표 생성기</h1>
           <p className="mt-3 leading-7 text-slate-600 dark:text-slate-300">
-            참가자와 코트 수를 넣으면 라운드별 복식 조를 짭니다. 휴식은 고르게 돌리고, 같은 파트너가 반복되지 않게 배치합니다.
+            참가자와 코트 수를 넣으면 라운드별 복식 조를 짭니다. 휴식은 고르게 돌리고, 라운드마다 여러 배치를 무작위로 시도해 같은 파트너가 다시 만나는 일이 가장 적은 배치를 고릅니다.
+            반복을 모두 없앤다고 보장하지는 않으며, 남은 파트너 반복 쌍 수를 결과에 보여 줍니다. 반복이 있으면 &apos;다시 섞기&apos;로 다른 배치를 확인해 보세요.
             입력한 이름은 이 브라우저 안에서만 계산되며 저장·전송되지 않습니다.
           </p>
         </header>
@@ -170,9 +171,11 @@ export default function DoublesRotationClient() {
             {result && (
               <>
                 <p className="text-sm text-slate-600 dark:text-slate-300">
-                  코트 {result.courtsUsed}면 사용 · 라운드당 {result.courtsUsed * 4}명 경기
+                  코트 {result.courtsUsed}면 사용
+                  {result.courtsUsed < Number(courts) ? `(입력한 ${Number(courts)}면 중 인원상 ${result.courtsUsed}면만 사용)` : ""}
+                  {" "}· 라운드당 {result.courtsUsed * 4}명 경기
                   {result.repeatedPartnerPairs > 0
-                    ? ` · 인원·라운드 조건상 파트너 반복 ${result.repeatedPartnerPairs}쌍`
+                    ? ` · 이번 배치의 파트너 반복 ${result.repeatedPartnerPairs}쌍(다시 섞기로 줄어들 수 있음)`
                     : " · 파트너 반복 없음"}
                 </p>
                 <div className="grid gap-4 md:grid-cols-2">
@@ -189,9 +192,22 @@ export default function DoublesRotationClient() {
               </>
             )}
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              규칙: 휴식이 적고 경기가 많은 사람부터 쉬고, 파트너 반복을 가장 크게, 같은 상대 반복을 작게 감점해 배치합니다. 실력 균형은 고려하지 않습니다. · 모델 {ROTATION_MODEL_VERSION}
+              규칙: 휴식이 적고 경기가 많은 사람부터 쉬고, 파트너 반복을 가장 크게, 같은 상대 반복을 작게 감점해 배치합니다. 라운드마다 정해진 횟수만 무작위로 시도하는 방식이라 가장 좋은 배치를 늘 찾는 것은 아닙니다.
+              인원이 &lsquo;코트 수 × 4&rsquo;보다 많으면 라운드마다 쉬는 사람이 생기고, 라운드 수에 따라 경기 수가 사람마다 1회 차이 날 수 있습니다. 이때 다음 라운드에는 휴식이 적은 사람부터 쉽니다.
+              실력 균형과 고정 파트너는 고려하지 않습니다. 늦게 오는 사람이 있으면 도착한 뒤 이름을 더해 남은 라운드 수만큼 새로 만드세요(앞 라운드 기록은 반영되지 않습니다). · 모델 {ROTATION_MODEL_VERSION}
             </p>
           </div>
+        </section>
+
+        <section className="mt-10 rounded-2xl border border-gray-200 bg-white p-6" aria-labelledby="doubles-rules-heading">
+          <h2 id="doubles-rules-heading" className="text-lg font-bold text-gray-900">경기 전에 함께 정할 복식 순서(ITF 규칙)</h2>
+          <ul className="mt-3 list-disc space-y-2 pl-5 text-sm text-gray-700">
+            <li>세트에서 각 팀이 처음 서브하는 게임에 그 팀이 서버를 정하고, 이후 그 팀의 서브 차례마다 두 사람이 번갈아 서브하며 이 순서가 세트 끝까지 이어집니다(규칙 14).</li>
+            <li>리시브할 팀이 첫 포인트를 받을 사람을 정하고, 이후 번갈아 받는 순서가 그 게임과 세트 끝까지 이어집니다(규칙 15).</li>
+          </ul>
+          <p className="mt-3 text-sm text-gray-700">
+            출처:{" "}<a href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf" target="_blank" rel="noopener noreferrer" className="underline">ITF 2026 테니스 규칙</a>. 대진 배치 규칙은 TennisFriends가 정한 방식이며, 각 경기의 서브·리시브 순서는 위 규칙대로 그 경기에서 정하세요.
+          </p>
         </section>
 
         <section className="mt-10 rounded-lg border border-emerald-200 bg-emerald-50 p-6 dark:border-emerald-900 dark:bg-emerald-950">

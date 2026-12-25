@@ -39,6 +39,11 @@ assert.doesNotMatch(
 assert.doesNotMatch(injuryResult, /setTimeout\s*\(/u, "injury result uses fake loading delay");
 assert.match(injuryResult, /Number\.isFinite\(riskScore\)/u);
 assert.match(injuryResult, /결과를 불러올 수 없습니다/u);
+// Experience (lowest answer 3-5 years) and court type (lowest answer clay) never score 0,
+// so the result page must not say every listed answer can drop to 0 points.
+assert.doesNotMatch(injuryResult, /0점인 답으로 바꾸면/u, "not every question has a 0-point answer");
+assert.match(injuryResult, /가산점이 가장 낮은 답으로 바꾸면/u);
+assert.match(injuryResult, /구력\(가장 낮은 답 &lsquo;3-5년&rsquo;\)과 코트 종류\(가장 낮은 답 &lsquo;클레이코트&rsquo;\)는 가장 낮은 답도 5점/u);
 assert.match(tensionResult, /계산 기준과 한계/u);
 assert.match(tensionResult, /TENSION_MODEL_VERSION/u);
 for (const [id, source] of delayedResultPages) {
@@ -54,3 +59,12 @@ console.log(
     states: ["local-rules", "no-live-fetch", "no-persistence", "user-input-only", "invalid-result", "formula-disclosure", "no-artificial-delay"],
   }),
 );
+
+// Heatstroke signs on /utility/injury-risk/result follow the full NHS "Call 999" list (2026-12-26).
+{
+  const injuryResultSource = fs.readFileSync(new URL("../src/app/utility/injury-risk/result/page.tsx", import.meta.url), "utf8");
+  for (const sign of ["30분이 지나서도 나아지지 않음", "몹시 높은 체온", "땀이 나지 않고", "빠른 심장 박동", "빠른 호흡이나 숨참", "몸을 잘 가누지 못함", "발작(온몸 경련)", "의식 잃음", "직접 운전해 응급실에 가지 말라", "붉어 보일 수", "회복 자세", "심폐소생술"]) {
+    if (!injuryResultSource.includes(sign)) throw new Error(`injury-risk result heatstroke line is missing: ${sign}`);
+  }
+  if (injuryResultSource.includes("뜨겁고 붉은 피부")) throw new Error("heatstroke skin sign must not require red skin");
+}

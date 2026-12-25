@@ -41,6 +41,11 @@ assert.match(bookingResult, /시뮬레이션 완료/);
 assert.match(bookingResult, /실제 예약 번호가 아닙니다/);
 assert.match(bookingResult, /실제 결제는 이루어지지 않았습니다/);
 assert.doesNotMatch(bookingResult, /예약 완료!|결제 완료|영수증 다운로드|예약 공유하기|예약 관리/);
+// Demo pages show no prices, real locations, payment brands or personal-data fields (batch 75).
+assert.doesNotMatch(booking, /원\s*\/\s*시간|₩|서울 [가-힣]+권|가격을 비교/);
+assert.doesNotMatch(bookingTest, /₩|카카오페이|네이버페이|신용카드|id="phone"|id="email"|id="name"/);
+assert.doesNotMatch(bookingResult, /₩|서울 강남점|2025-01-15|신용카드/);
+assert.match(bookingResult, /parseCourtBookingDemoParams/);
 assert.doesNotMatch(distribution, /실제 테스트 응답 기반 데이터 예시/);
 assert.match(distribution, /가상 분포 예시/);
 assert.doesNotMatch(privacy, /본 사이트는 광고를 제공하지 않으며/);

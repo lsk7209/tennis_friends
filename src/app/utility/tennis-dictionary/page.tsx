@@ -37,16 +37,30 @@ function parseFavorites(raw: string | null): string[] {
   }
 }
 
+// 용어 퀴즈 결과의 "사전에서 다시 보기" 링크는 ?q=용어 로 들어옵니다. 서버 렌더링 때는 빈 값입니다.
+function subscribeNothing() {
+  return () => {};
+}
+
+function readUrlQuery(): string {
+  return (new URLSearchParams(window.location.search).get('q') ?? '').slice(0, 40);
+}
+
+const koreanNameOf = (termName: string) => termName.split(' (')[0].trim();
+const termByKoreanName = new Map(tennisTerms.map((term) => [koreanNameOf(term.term), term]));
+const FAVORITES_FILTER = '즐겨찾기';
 
 export default function TennisDictionaryPage() {
-  const [query, setQuery] = useState('');
+  const urlQuery = useSyncExternalStore(subscribeNothing, readUrlQuery, () => '');
+  const [typedQuery, setQuery] = useState<string | null>(null);
+  const query = typedQuery ?? urlQuery;
   const [category, setCategory] = useState('전체');
   // 서버 렌더링과 하이드레이션 중에는 null이라 저장 목록은 브라우저에서만 읽습니다.
   const favoritesRaw = useSyncExternalStore(subscribeFavorites, () => safeStorageGet(FAVORITES_KEY), () => null);
   const favorites = useMemo(() => parseFavorites(favoritesRaw), [favoritesRaw]);
   const [saveFailed, setSaveFailed] = useState(false);
 
-  const categories = useMemo(() => ['전체', ...Array.from(new Set(tennisTerms.map((term) => term.category)))], []);
+  const categories = useMemo(() => ['전체', ...Array.from(new Set(tennisTerms.map((term) => term.category))), FAVORITES_FILTER], []);
 
   const filteredTerms = useMemo(() => {
     return tennisTerms.filter((term) => {
@@ -54,10 +68,11 @@ export default function TennisDictionaryPage() {
         query.trim() === '' ||
         term.term.toLowerCase().includes(query.toLowerCase()) ||
         term.definition.toLowerCase().includes(query.toLowerCase());
-      const matchCategory = category === '전체' || term.category === category;
+      const matchCategory =
+        category === '전체' || (category === FAVORITES_FILTER ? favorites.includes(term.id) : term.category === category);
       return matchQuery && matchCategory;
     });
-  }, [category, query]);
+  }, [category, favorites, query]);
 
   const toggleFavorite = (id: string) => {
     const next = favorites.includes(id) ? favorites.filter((item) => item !== id) : [...favorites, id];
@@ -82,23 +97,23 @@ export default function TennisDictionaryPage() {
           <CardContent className="p-6">
             <div className="flex flex-col gap-4 md:flex-row md:items-center">
               <div className="relative flex-1">
-                <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-                <Input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="용어 또는 설명 검색" className="pl-10" />
+                <Search aria-hidden="true" className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+                <Input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="용어 또는 설명 검색" aria-label="용어 또는 설명 검색" className="pl-10" />
               </div>
-              <div className="flex flex-wrap gap-2">
+              <div className="flex flex-wrap gap-2" role="group" aria-label="분류 고르기">
                 {categories.map((item) => (
-                  <Button key={item} variant={category === item ? 'default' : 'outline'} size="sm" onClick={() => setCategory(item)}>
-                    {item}
+                  <Button key={item} type="button" variant={category === item ? 'default' : 'outline'} size="sm" aria-pressed={category === item} onClick={() => setCategory(item)}>
+                    {item === FAVORITES_FILTER ? `즐겨찾기만 (${favorites.length})` : item}
                   </Button>
                 ))}
               </div>
             </div>
             <p className="mt-4 text-sm text-slate-500">총 {tennisTerms.length}개 용어 중 {filteredTerms.length}개 표시</p>
             <p className="mt-2 text-sm text-slate-600">
-              점수·서브 규칙은 국제테니스연맹(ITF)의 <a href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf" target="_blank" rel="noopener noreferrer" className="font-semibold text-emerald-700 underline">2026 테니스 규칙(영문 PDF)</a>이 기준입니다. 예를 들어 6-6 타이브레이크는 7점을 먼저 따고 2점 차가 나야 끝나고(규칙 5), 서브 렛은 횟수 제한 없이 그 서브만 다시 넣습니다(규칙 22). 클럽 대회 규정이 따로 있으면 그쪽을 따르세요.
+              점수·서브 규칙은 국제테니스연맹(ITF)의 <a href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf" target="_blank" rel="noopener noreferrer" className="font-semibold text-emerald-700 underline">2026 테니스 규칙(영문 PDF)</a>이 기준입니다. 예를 들어 6-6 타이브레이크는 7점을 먼저 따고 2점 차가 나야 끝나고(규칙 5), 서브가 네트·스트랩·밴드에 닿고 들어가거나 리시버가 준비되지 않았을 때 넣은 서브는 렛이라 그 서브만 다시 넣으며, 앞의 폴트는 지워지지 않습니다(규칙 22). 클럽 대회 규정이 따로 있으면 그쪽을 따르세요.
             </p>
             <p className="mt-2 text-sm text-slate-600">
-              외운 용어를 확인하려면 <Link href="/utility/tennis-terms-quiz" className="font-semibold text-emerald-700 underline">테니스 용어 퀴즈</Link>를 풀어 보세요. 설명만 보고 용어를 맞히는 10문제가 매번 새로 나옵니다.
+              외운 용어를 확인하려면 <Link href="/utility/tennis-terms-quiz" className="font-semibold text-emerald-700 underline">테니스 용어 퀴즈</Link>를 풀어 보세요. 설명만 보고 용어를 맞히는 10문제이며, 새 문제 세트를 누르면 직전 세트에 없던 용어로 다시 뽑습니다.
             </p>
           </CardContent>
         </Card>
@@ -107,7 +122,9 @@ export default function TennisDictionaryPage() {
           {filteredTerms.length === 0 ? (
             <Card className="border-dashed border-slate-300 bg-white">
               <CardContent className="p-10 text-center text-slate-600">
-                검색 결과가 없습니다. 다른 키워드나 카테고리를 시도해 보세요.
+                {category === FAVORITES_FILTER && favorites.length === 0
+                  ? '아직 즐겨찾기한 용어가 없습니다. 용어 카드의 별표를 눌러 추가하세요.'
+                  : '검색 결과가 없습니다. 다른 키워드나 카테고리를 시도해 보세요.'}
               </CardContent>
             </Card>
           ) : (
@@ -151,11 +168,27 @@ export default function TennisDictionaryPage() {
 
                   {term.relatedTerms.length > 0 && (
                     <div className="mt-5 flex flex-wrap gap-2">
-                      {term.relatedTerms.map((related) => (
-                        <Badge key={related} className="bg-emerald-100 text-emerald-700 hover:bg-emerald-100">
-                          {related}
-                        </Badge>
-                      ))}
+                      {term.relatedTerms.map((related) =>
+                        termByKoreanName.has(related) ? (
+                          <button
+                            key={related}
+                            type="button"
+                            onClick={() => {
+                              setQuery(related);
+                              setCategory('전체');
+                              window.scrollTo({ top: 0, behavior: 'smooth' });
+                            }}
+                            aria-label={`관련 용어 ${related} 검색하기`}
+                            className="rounded-full bg-emerald-100 px-2.5 py-0.5 text-xs font-semibold text-emerald-800 underline-offset-2 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600"
+                          >
+                            {related}
+                          </button>
+                        ) : (
+                          <Badge key={related} className="bg-emerald-100 text-emerald-700 hover:bg-emerald-100">
+                            {related}
+                          </Badge>
+                        ),
+                      )}
                     </div>
                   )}
                 </CardContent>
@@ -172,7 +205,7 @@ export default function TennisDictionaryPage() {
           <Card className="mt-8 border-amber-200 bg-amber-50">
             <CardContent className="p-6">
               <div className="flex items-center gap-2">
-                <BookOpen className="h-5 w-5 text-amber-600" />
+                <BookOpen aria-hidden="true" className="h-5 w-5 text-amber-600" />
                 <p className="font-semibold text-amber-900">즐겨찾기 용어</p>
               </div>
               <p className="mt-2 text-sm text-amber-900">이 기기의 이 브라우저에만 저장됩니다. 브라우저 데이터를 지우거나 다른 기기에서 열면 보이지 않습니다.</p>

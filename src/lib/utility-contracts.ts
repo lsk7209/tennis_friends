@@ -58,6 +58,9 @@ export const VERIFIED_UTILITY_TESTS: Readonly<Record<string, string>> = {
   "tennis-scoring-quiz": "audit:scoring-quiz",
   "tennis-terms-quiz": "audit:terms-quiz",
   "doubles-rotation-generator": "audit:doubles-rotation",
+  "tiebreak-pressure-simulator": "audit:tactics-tools",
+  "return-position-calculator": "audit:tactics-tools",
+  "doubles-chemistry-test": "audit:tactics-tools",
 };
 
 export function getUtilityContract(input: {

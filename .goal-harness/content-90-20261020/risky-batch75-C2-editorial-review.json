@@ -1,0 +1,80 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T04:39:54+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/court-booking/result (delta round, 접근성 수정 재검토; branch content/risky-batch-75 working tree, src/app/utility/court-booking/result/page.tsx, src/lib/court-booking-demo.ts)",
+  "sourceAccess": "WebFetch로 https://news.seoul.go.kr/gov/archives/529543 를 다시 열어 읽음(서울특별시 디지털도시국 정보시스템과 '공공서비스 예약 시스템 운영', 게시·수정 2026-10-12; WebFetch가 2026-12-09 06:16 UTC 저장본으로 응답). 코드는 리포 밖 /tmp/revC2 사본에서 node로 court-booking-demo.ts를 실행. 대비는 리포가 쓰는 Tailwind v4(node_modules/tailwindcss/theme.css)의 OKLCH 값을 sRGB로 바꿔 WCAG 2.x 공식으로 계산하고, 참고로 v3 hex 값으로도 계산. 열지 못한 출처 없음. 리포 파일은 수정하지 않았고 리포 안에서 스크립트를 돌리지 않음.",
+  "items": [
+    {
+      "route": "/utility/court-booking/result",
+      "contentHash": "1f44b0c6101fac55e646357180836f9c431d8fdb8671ed596bb9ae7f5046be86",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "서울시 안내 문단과 '서울시 안내' 링크가 text-white로 바뀌어, 초록(green-700)·파랑(blue-700) 그라데이션 위에서 가장 어두운 지점도 약 4.94:1로 WCAG AA(4.5:1)를 넘습니다.",
+        "쿼리를 다시 검증해 고른 값과 끝나는 시간(21:30+2시간 → '23:30', 22:00+2시간 → '다음 날 00:00')을 보여 주고, 잘못된 쿼리(court=z, 2026-13-01, 빈 쿼리)는 빈 상태로 처리하며 추가 쿼리(name=x)는 버립니다(스크래치 실행 확인).",
+        "'실제 예약 번호가 아닙니다', '데모 결과 · 예약 아님', '실제 결제는 이루어지지 않았습니다' 표시로 예시 출력을 실제 예약처럼 보이게 하지 않습니다.",
+        "서울시 안내 문구는 서울시 공식 페이지 본문(체육시설·회의실·문화행사·교육 등, yeyak.seoul.go.kr)과 뜻이 같고, 페이지에 없는 테니스장 언급으로 넓히지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "상단 헤더(빈 상태)",
+          "reason": "이전 지적 그대로입니다. 쿼리가 없거나 잘못돼 카드에 '표시할 예시 일정이 없습니다'가 나와도 헤더에는 체크 아이콘과 '예약 흐름 시뮬레이션 완료' 제목이 그대로 보여, 무언가 완료된 것처럼 읽힙니다.",
+          "fix": "input이 null이면 제목을 '표시할 예시 결과가 없습니다'로 바꾸고 체크 아이콘을 숨기세요(audit가 찾는 '시뮬레이션 완료'는 정상 결과 쪽에 유지)."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "실제 예약과 다른 점",
+          "reason": "이전 지적 그대로입니다. 차이점이 3줄이고, 실제 예약 때 확인할 것은 '확정 안내와 취소·우천 규정을 확인하세요' 한 줄뿐이라 왜 확인해야 하는지, 인원·이용 규칙 같은 나머지 항목이 없고 랜딩 체크리스트로 가는 링크도 없습니다.",
+          "fix": "랜딩의 '실제로 코트를 예약할 때 확인할 것' 요약이나 해당 섹션 링크를 결과 카드에 넣으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "seoul-yeyak-guide",
+          "url": "https://news.seoul.go.kr/gov/archives/529543",
+          "official": true,
+          "checkedAt": "2026-12-26T04:39:54+09:00",
+          "claims": [
+            "서울특별시(디지털도시국 정보시스템과, 2026-10-12 게시·수정) '공공서비스 예약 시스템 운영': 체육시설, 회의실, 문화행사, 교육 등 공공서비스 예약을 통합 조회·예약신청하는 서비스",
+            "예약 홈페이지 주소 yeyak.seoul.go.kr",
+            "테니스장은 페이지에 따로 언급되지 않음 — 화면 문구도 '체육시설'로만 적어 일치"
+          ]
+        },
+        {
+          "id": "code-court-booking-demo",
+          "url": "file:src/lib/court-booking-demo.ts",
+          "official": false,
+          "checkedAt": "2026-12-26T04:39:54+09:00",
+          "claims": [
+            "parseCourtBookingDemoParams: 정상 쿼리는 5개 값만 반환(name=x 무시), court=z·2026-13-01·빈 쿼리는 null",
+            "getDemoEndTime: 21:30+2 → 23:30, 22:00+2 → 다음 날 00:00, 06:00+0.5 → 06:30; getDurationLabel('1.5') → 1시간 30분 (node 실행 확인)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "이전 접근성 감점(2점, text-gray-700 문단)은 해결됨. 리포는 Tailwind v4(package.json tailwindcss ^4, globals.css가 green-700·blue-700을 재정의하지 않음)라 실제 색은 green-700 oklch(52.7% 0.154 150.069) ≈ #008236, blue-700 oklch(48.8% 0.243 264.376) ≈ #1447e6. 흰 글자 대비: 초록 끝 4.95:1, 파랑 끝 6.83:1, oklab 보간 그라데이션 전체 최솟값 약 4.94:1 → text-sm(14px) 본문 기준 AA 4.5:1 통과(여유는 작음). v3 hex(#15803d, #1d4ed8)로 계산해도 5.02:1, 6.70:1로 통과. 링크도 text-white+underline이라 같은 대비이고 밑줄로 구분됨.",
+        "헤더 첫 문단(text-xl, opacity-95)은 초록 끝에서 약 4.62:1, 파랑 끝 6.31:1로 AA 통과.",
+        "앱에 html에 dark 클래스를 붙이는 장치가 없어(ThemeProvider 없음) 라이트 모드 기준으로 평가함.",
+        "외부 링크가 새 탭으로 열린다는 표시가 없지만 rel=noopener noreferrer가 있고 링크 이름이 '서울시 안내'로 분명해 감점하지 않음(이전 판단 유지).",
+        "결과 페이지가 지난 날짜도 형식만 맞으면 보여 주는 것은 공유 주소용으로 코드 주석에 밝혀져 있고 '예약 아님' 표시가 분명해 감점하지 않음.",
+        "하단 '다른 유틸리티 보기'(/utility)와 '데모 다시 하기'(/utility/court-booking/test) 링크 대상이 리포에 있음. layout.tsx는 NoIndexLayout을 다시 내보냄."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-26T04:39:54+09:00",
+  "postReviewEdits": []
+}

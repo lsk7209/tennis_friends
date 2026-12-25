@@ -1,0 +1,114 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T04:51:40+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility (src/app/utility/page.tsx, src/app/utility/layout.tsx, src/lib/utility-contracts.ts badges)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ITF 2026 Rules of Tennis PDF(Rule 5(b) 타이브레이크 서브 순서, Rule 10 6포인트마다 엔드 교체, Rule 8 Case 1 리시버 위치, Appendix VI 노애드·매치 타이브레이크), Wilson 스트링 텐션 안내(S2 출처). 코드는 저장소 밖 사본 /tmp/urev/repo 에서 실행(audit-tactics-tools 통과, 변이 테스트 5건). 열지 못한 출처 없음.",
+  "items": [
+    {
+      "route": "/utility",
+      "contentHash": "996d49c3b95a4ac1e462b5119d0f4e74067166fea2e6bc9b54df6670ce46900a",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 8,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "새로 추가된 세 항목(tiebreak-pressure-simulator, return-position-calculator, doubles-chemistry-test)의 '계산 테스트 있음' 배지는 실제로 존재하는 scripts/audit-tactics-tools.mjs가 뒷받침합니다. 이 스크립트는 세 lib(tiebreak-pressure.ts, return-position.ts, doubles-chemistry.ts)를 직접 불러 서브 순서(ITF Rule 5(b)), 6포인트 엔드 교체(Rule 10), 세트포인트 판정, 81개 조합 리턴 위치의 0.5m 반올림·-0 방지·내역 합계, 케미 점수 10~30·등급 경계·약점 정렬을 검사하며, 사본에서 실행해 통과했습니다.",
+        "변이 테스트로 검사가 실제로 잡는지 확인했습니다: 케미 A등급 경계 변경, 리턴 위치 -0 처리 제거, 타이브레이크 서브 순서 뒤집기는 모두 실패로 잡혔습니다.",
+        "package.json에 audit:tactics-tools가 추가되고 verify 체인에도 들어갔으며, 기존 감사 항목은 빠지지 않았습니다.",
+        "batch-75 도구 11개 카드 설명이 현재 도구와 맞습니다: 점수 퀴즈 12문제(SCORING_QUESTIONS 12), 용어 퀴즈 10문제·47개 용어·새 세트는 이전 세트와 겹치지 않게 뽑음(buildTermsRound excludeIds), 타이브레이크 7개 상황·S~C, 리턴 위치 4가지 조건·베이스라인 기준, 케미 10개 질문, 코트 예약 데모는 입력을 전송하지 않고 고른 예시 일정만 결과 주소에 담음, 서브·포지셔닝·파트너 가이드는 각 3개 상황/기준의 읽기 자료.",
+        "데이터 출처 배지가 보수적으로 정직합니다: 코트 예약·랭킹 흐름은 '예시 시뮬레이션', 읽기용 가이드는 '정적 참고자료', 감사가 없는 도구는 '검증 기록 없음'으로 표시됩니다.",
+        "layout의 '66개' 도구 수가 페이지의 '완료' 항목 66개와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "경기 분석 도구 카드 제목 (S2에서 지적, 미수정)",
+          "reason": "카드 제목은 '경기 분석 도구'인데 도구의 h1·layout 제목은 '경기 기록 요약 도구'입니다. 이름이 달라 같은 도구인지 헷갈리고 '분석'이 기능을 넓혀 보이게 합니다.",
+          "fix": "카드 제목을 '경기 기록 요약 도구'로 맞추세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "타이브레이크 판단 퀴즈 카드, 복식 케미 테스트 카드 제목",
+          "reason": "카드 제목 '타이브레이크 판단 퀴즈'와 '복식 케미 테스트'가 도구 h1·layout 제목 '타이브레이크 압박 시뮬레이터', '복식 궁합 테스트'와 다릅니다. 목록에서 누른 도구와 열린 화면 이름이 달라 혼란을 줍니다(카드 쪽 이름이 기능에는 더 정확함).",
+          "fix": "두 쌍의 이름을 하나로 맞추세요. 도구 쪽을 카드 이름('타이브레이크 판단 퀴즈')으로 바꾸는 편이 기능에 맞고, 그렇지 않다면 카드 제목을 도구 h1과 같게 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "카드 상태 배지(도구 상태) 전체",
+          "reason": "'계산 테스트 있음'·'검증 기록 없음'·'기기 내 규칙 계산' 배지에 뜻을 설명하는 범례가 없습니다. 이 페이지에서 '테스트'는 사용자가 하는 검사(NTRP 실력 테스트, 복식 케미 테스트)를 뜻하기도 해서 '계산 테스트 있음'이 사용자용 기능으로 읽힐 수 있고, 읽기용 가이드에 붙은 '검증 기록 없음'은 내용이 검토되지 않았다는 뜻으로 오해될 수 있습니다.",
+          "fix": "'지금 바로 사용하기' 제목 아래에 배지 범례 한 줄을 넣으세요. 예: '계산 테스트 있음 = 계산 로직을 저장소 자동 점검으로 확인함, 검증 기록 없음 = 그런 자동 점검이 아직 없음(내용 검토와는 별개)'."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T04:50:00+09:00",
+          "claims": [
+            "Rule 5(b): 첫 포인트는 차례인 선수가, 이후 두 포인트씩 번갈아 서브 — audit-tactics-tools 기대 서버 순서와 일치",
+            "Rule 10: 타이브레이크 중 6포인트마다 엔드 교체 — endsChangedBeforePoint 검사와 일치",
+            "Rule 8 Case 1: 리시버는 자기 코트 어디든 설 수 있음 — 리턴 위치 '참고용 시작점' 설명의 근거",
+            "Appendix VI: 노애드·매치 타이브레이크 대안 방식 — 점수 퀴즈 카드의 '노애드' 언급 근거"
+          ]
+        },
+        {
+          "id": "wilson-tension-guide",
+          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T04:50:30+09:00",
+          "claims": [
+            "폴리 44~54·하이브리드 46~56·나일론/거트 50~60lb — 스트링 텐션 카드 'Wilson 재질별 구간에서 출발'"
+          ]
+        },
+        {
+          "id": "code-audit-tactics-tools",
+          "url": "scripts/audit-tactics-tools.mjs (repo, 사본 /tmp/urev/repo 에서 실행)",
+          "official": false,
+          "checkedAt": "2026-12-26T04:47:00+09:00",
+          "claims": [
+            "세 도구의 lib 동작을 검사하고 통과함",
+            "변이 5건 중 3건 검출: 등급 경계, -0 처리, 서브 순서"
+          ]
+        },
+        {
+          "id": "code-utility-contracts",
+          "url": "src/lib/utility-contracts.ts (repo)",
+          "official": false,
+          "checkedAt": "2026-12-26T04:45:00+09:00",
+          "claims": [
+            "behavior-tested 배지 문구 = '계산 테스트 있음'",
+            "세 항목이 audit:tactics-tools를 가리키게 추가됨"
+          ]
+        },
+        {
+          "id": "code-tool-libs",
+          "url": "src/lib/scoring-quiz.ts, terms-quiz.ts, data/tennis-terms.ts, court-booking-demo.ts, rankingSim.ts (repo, 사본 실행)",
+          "official": false,
+          "checkedAt": "2026-12-26T04:49:00+09:00",
+          "claims": [
+            "점수 퀴즈 12문제",
+            "용어 47개·한 세트 10문제·새 세트는 이전 세트 제외",
+            "코트 예약 데모는 고른 예시 일정만 결과 주소로 넘기고 전송·저장 없음",
+            "랭킹 흐름은 무작위 없는 편집 규칙 계산"
+          ]
+        }
+      ],
+      "reviewNotes": "utilitiesMetadata의 features 배열은 페이지 어디에서도 렌더되지 않습니다(카드는 제목·설명·분류·배지 3개만 표시). 그래서 S2의 '경기 분석 도구 features(A~F 등급·개선 제안)' 의도 감점은 화면에 나오지 않는 문구라 이번에는 감점하지 않았고, features 텍스트는 검토 대상에서 뺐습니다. 감사 한계: 변이 테스트에서 리턴 위치 개별 오프셋 값(fast 1.2→1.3) 변경과 케미 페이지가 lib 등급 함수를 건너뛰게 바꾼 것은 잡히지 않았습니다. 앞의 것은 편집 기준 값이라 단조성 검사만으로 충분하고, 뒤의 것은 audit이 페이지 연결을 import 문 정규식으로만 확인하기 때문입니다. 현재 페이지는 실제로 scoreChemistryAnswers·getChemistryGradeLabel·chemistryFocusItems, computeReturnPosition, getTiebreakGradeLabel을 호출하는 것을 코드에서 확인했으므로 배지는 사실에 맞습니다. 저장소는 고치지 않았고 저장소 안에서 파일을 쓰는 스크립트는 실행하지 않았습니다."
+    }
+  ],
+  "checkedAt": "2026-12-26T04:51:40+09:00",
+  "postReviewEdits": []
+}

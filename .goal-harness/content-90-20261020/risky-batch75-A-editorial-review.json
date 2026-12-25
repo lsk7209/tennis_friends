@@ -1,0 +1,160 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T01:02:21+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/court-booking, /utility/court-booking/test, /utility/court-booking/result, /utility/ranking-calculator, /utility/tennis-scoring-quiz, /utility/tennis-terms-quiz, /utility/tennis-dictionary (proposal-A, branch content/risky-batch-75 working tree)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ITF 2026 Rules of Tennis PDF(world.tennis — 규칙 1·4 사례3·5·6·10·12·17·18·19·20·22·23·24·26조, 부록 II·VI), wtatennis.com/rankings-explained, atptour.com/en/rankings/rankings-faq(내용 열림), ATP 2027 규정집 9장 PDF(9.01 E, 9.03 G.2), Tennis Warehouse 천연 거트 글. 코드는 리포 밖 /tmp/revA 사본에서 node로 실행(rankingSim, court-booking-demo, terms-quiz 마스킹·라운드). 열지 못한 출처 없음. 리포 파일은 수정하지 않았고 리포 안에서 스크립트를 돌리지 않음.",
+  "items": [
+    {
+      "route": "/utility/ranking-calculator",
+      "contentHash": "af6b1d55962c462411b63969353747c73ba3af7b317c451aab439e7d0c628c33",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "순위 차 방향이 거꾸로이던 계산(더 높은 순위 상대를 이기면 덜 얻음)과 상한 없는 보정, 50위 고정 하한, 음수 포인트를 고쳤고, 화면의 예시(800위가 700위를 이기면 32점, 지면 8점, 전국 대회 2배)가 lib 실행 결과와 정확히 같습니다.",
+        "모든 숫자를 'TennisFriends 편집 규칙'으로 밝히고 예상 순위를 '편집 모델'로 표기해 실제 순위 예측처럼 보이지 않게 했습니다.",
+        "52주·18+1개 대회·그랜드슬램 2000/1300점·포인트는 대회 등급과 라운드로 정해짐이 모두 ATP 규정집 9장, ATP 랭킹 FAQ, WTA 랭킹 설명과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "경기 기록 목록과 총 포인트 카드",
+          "reason": "포인트가 0 하한에 걸리면 경기 행에는 '-10점'이 보이는데 총 포인트 변화는 '(+0)'이라 숫자가 맞지 않아 보입니다(예: 1위·0점에서 1패). 규칙 표에 0 하한이 적혀 있지만 해당 행에서는 설명이 없습니다.",
+          "fix": "0 하한이 적용됐을 때 총 포인트 카드나 해당 행에 '0점 아래로는 내려가지 않아 실제 반영 0점' 같은 안내를 보여 주세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "실제 ATP·WTA 랭킹과 다른 점",
+          "reason": "실제 투어 랭킹이 지는 경기 없이도 떨어지는 핵심 이유(52주가 지나면 1년 전 포인트가 빠지는 '방어 포인트')를 설명하지 않아, '패배 차감 없음'만 읽으면 순위가 내려가지 않는다고 오해할 수 있습니다.",
+          "fix": "ATP 규정집 9.01 E의 52주 기간을 근거로 '52주가 지난 대회 포인트는 빠지므로 같은 대회에서 덜 올라가면 순위가 내려갈 수 있다'는 한 줄을 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-rankings-explained",
+          "url": "https://www.wtatennis.com/rankings-explained",
+          "official": true,
+          "checkedAt": "2026-12-26T00:58:00+09:00",
+          "claims": [
+            "rolling 52-week cumulative system",
+            "단식 최대 18개 대회, WTA 파이널스는 19번째 추가 대회",
+            "그랜드슬램 단식 우승 2000·준우승 1300",
+            "대회 등급과 라운드 진행으로 포인트 부여, 패배 차감 언급 없음"
+          ]
+        },
+        {
+          "id": "atp-rankings-faq",
+          "url": "https://www.atptour.com/en/rankings/rankings-faq",
+          "official": true,
+          "checkedAt": "2026-12-26T00:58:00+09:00",
+          "claims": [
+            "모든 선수 18개 대회, 단식은 Nitto ATP Finals가 19번째 추가",
+            "그랜드슬램 W 2000 / F 1300",
+            "패배 차감 언급 없음(52주 기간은 FAQ에 없음 — 화면도 52주는 규정집으로 인용)"
+          ]
+        },
+        {
+          "id": "atp-rulebook-ch9-2027",
+          "url": "https://www.atptour.com/-/media/files/rulebook/2027/2027-rulebook-chapter-9_21dec26.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T00:58:00+09:00",
+          "claims": [
+            "9.01 E 랭킹 기간은 직전 52주(예외 있음)",
+            "9.03 G.2 포인트는 해당 라운드 패자에게 배정"
+          ]
+        },
+        {
+          "id": "code-rankingSim",
+          "url": "file:src/lib/rankingSim.ts",
+          "official": false,
+          "checkedAt": "2026-12-26T00:58:00+09:00",
+          "claims": [
+            "matchPointDelta(800, 700 승/패 지역) = 32/-8, 전국 = 64/-16; simulateRanking(800,250,[]) 목표 500위·900포인트를 node로 확인"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "규칙 표의 '실제 ATP·WTA 랭킹에는 패배 차감이 없습니다'는 두 공식 페이지 모두 차감 규칙이 없어 사실로 봄.",
+        "audit-utility-boundaries.mjs는 끝에 블록 2개만 덧붙였고 기존 단언 변경 없음."
+      ]
+    },
+    {
+      "route": "/utility/tennis-scoring-quiz",
+      "contentHash": "b6973860173c620c060f0370ca0f599e77d6c10fe3778679588f94abda3942db",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "12문항의 정답과 해설을 ITF 2026 규칙 PDF와 한 줄씩 대조해 모두 맞음을 확인했습니다(서버 점수 먼저 부르기 5조, 6-6 타이브레이크 6조, 홀수 게임·짝수 합 세트 뒤 코트 체인지 10조, 타이브레이크 첫 서브 오른쪽 17조, 렛은 앞 폴트를 지우지 않음 22조, 노애드·혼합복식·7/10포인트 매치 타이브레이크 부록 VI).",
+        "해설마다 근거 조항을 적어 독자가 원문을 찾아볼 수 있고, 대체 방식은 대회·동호회마다 다르다고 밝혔습니다.",
+        "정답 위치를 문항마다 돌려 같은 자리 찍기를 막았고(getDisplayOptions 확인), 결과 아이콘에 role=img와 이름이 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "결과 등급 메시지(능숙)",
+          "reason": "'틀린 문항의 타이브레이크·노애드 규칙만 다시 확인해 보세요'는 실제로 틀린 문항과 상관없이 같은 문구라, 세트·코트 체인지 문항을 틀린 사람에게는 맞지 않습니다.",
+          "fix": "'틀린 문항의 해설만 다시 확인해 보세요'처럼 특정 주제를 단정하지 않게 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "문항 구성",
+          "reason": "12문제가 단식 중심이라 복식 서브·리시브 순서(규칙 14·15조)나 어드밴티지 세트(규칙 6조 a) 같은 동호회에서 자주 헷갈리는 상황을 다루지 않습니다.",
+          "fix": "규칙 6조 a(어드밴티지 세트)나 규칙 14·15조 문항 1~2개를 추가하거나, 다루지 않는 범위를 안내하고 /tennis-rules-quiz로 연결하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "보기 버튼",
+          "reason": "보기를 누르면 모든 보기 버튼이 disabled가 되어 키보드 포커스가 문서 처음으로 사라지고, 다음 문제 버튼까지 다시 탭해야 합니다.",
+          "fix": "답을 고른 뒤 포커스를 해설 영역이나 '다음 문제' 버튼으로 옮기거나, disabled 대신 aria-disabled로 포커스를 유지하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T00:58:00+09:00",
+          "claims": [
+            "규칙 5조 a·b(점수 호칭, 서버 점수 먼저, 듀스 뒤 연속 2포인트, 타이브레이크 7포인트·2포인트 차, 서브 순서, 다음 세트 첫 리시버)",
+            "규칙 6조 b(6-6 타이브레이크)",
+            "규칙 10조(코트 체인지, 짝수 합 세트, 타이브레이크 6포인트)",
+            "규칙 17조(타이브레이크 첫 서브 오른쪽, 좌우 교대)",
+            "규칙 22조(서비스 렛은 그 서브만 다시, 앞 폴트 유지)",
+            "부록 VI(노애드 디사이딩 포인트·리시버 선택·혼합복식 같은 성별, 7·10포인트 매치 타이브레이크 2포인트 차·마지막 세트 대체)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "'점수는 저장되지 않습니다': trackTestCompletionOnce는 _details를 버리고 sessionStorage에 완료 표시만 남겨 점수는 저장·전송되지 않음을 코드로 확인.",
+        "audit-scoring-quiz.mjs의 도메인 정규식→정확한 URL equal 변경은 더 엄격해진 것으로 약화 아님."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-26T01:02:21+09:00",
+  "postReviewEdits": []
+}

@@ -3,7 +3,7 @@ import { getDisplayOptions, gradeScoringQuiz, ITF_RULES_URL, SCORING_QUESTIONS }
 
 assert.ok(SCORING_QUESTIONS.length >= 10, "quiz needs at least 10 questions");
 assert.equal(new Set(SCORING_QUESTIONS.map((question) => question.id)).size, SCORING_QUESTIONS.length, "duplicate question id");
-assert.match(ITF_RULES_URL, /^https:\/\/www\.itftennis\.com\//);
+assert.equal(ITF_RULES_URL, "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf");
 
 const answerPositions = new Set();
 SCORING_QUESTIONS.forEach((question, index) => {
@@ -27,6 +27,14 @@ assert.match(answerOf("tiebreak-serve"), /첫 서버가 1포인트/);
 assert.match(answerOf("after-tiebreak"), /먼저 서브한 쪽의 상대/);
 assert.match(answerOf("call-order"), /^15-30$/);
 assert.match(byId["no-ad"].explanation, /리시버/);
+assert.match(byId["no-ad"].explanation, /혼합복식에서는 서버와 같은 성별/);
+assert.match(byId["change-ends"].explanation, /짝수면 다음 세트 첫 게임이 끝난 뒤/);
+assert.match(byId["service-let"].explanation, /폴트를 지우지 않습니다/);
+assert.match(byId["tiebreak-serve"].explanation, /첫 서브는 오른쪽/);
+assert.match(byId["match-tiebreak"].explanation, /7포인트 매치 타이브레이크/);
+for (const question of SCORING_QUESTIONS) {
+  assert.match(question.explanation, /규칙 \d+조|부록 VI/, `${question.id} explanation must cite the ITF rule it follows`);
+}
 
 // Grading bands.
 const perfect = SCORING_QUESTIONS.map((question) => question.answerIndex);

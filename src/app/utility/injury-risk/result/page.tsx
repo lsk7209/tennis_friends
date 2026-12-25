@@ -20,6 +20,7 @@ import UtilityResultLinks from '@/components/UtilityResultLinks';
 import { AccessibleErrorState } from '@/components/AccessibleErrorState';
 
 const NHS_SPRAINS_URL = 'https://www.nhs.uk/conditions/sprains-and-strains/';
+const NHS_HEAT_EXHAUSTION_URL = 'https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/';
 const AHA_WARMUP_URL = 'https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down';
 
 const levelStyles: Record<string, string> = {
@@ -72,7 +73,7 @@ function ScoredAnswerList({ items, total, notScored }: { items: InjuryRiskScored
       {notScored.length > 0 && (
         <p className="mt-2 text-sm leading-6 text-slate-600">점수에 더하지 않은 답: {notScored.join(', ')}</p>
       )}
-      <p className="mt-2 text-xs leading-5 text-slate-500">이 목록의 답을 0점인 답으로 바꾸면 합계가 그 줄의 점수만큼 줄어듭니다. 다른 답으로 바꿀 때 몇 점이 되는지는 점검 안내 페이지의 가산점 표에서 볼 수 있고, 0~100점 환산 점수는 합계 ÷ 215 × 100을 반올림한 값이라 합계와 같은 폭으로 바뀌지 않습니다.</p>
+      <p className="mt-2 text-xs leading-5 text-slate-500">이 목록의 답을 그 질문에서 가산점이 가장 낮은 답으로 바꾸면, 합계는 두 답의 점수 차이만큼 줄어듭니다. 대부분 질문은 가장 낮은 답이 0점이지만, 구력(가장 낮은 답 &lsquo;3-5년&rsquo;)과 코트 종류(가장 낮은 답 &lsquo;클레이코트&rsquo;)는 가장 낮은 답도 5점이라 그 줄은 0점이 되지 않습니다. 다른 답으로 바꿀 때 몇 점이 되는지는 점검 안내 페이지의 가산점 표에서 볼 수 있고, 0~100점 환산 점수는 합계 ÷ 215 × 100을 반올림한 값이라 합계와 같은 폭으로 바뀌지 않습니다.</p>
     </section>
   );
 }
@@ -174,6 +175,8 @@ function InjuryRiskResultContent() {
           <p className="-mt-3 px-1 text-xs leading-5 text-slate-600">
             폭염 문장의 출처:{' '}
             <a href={NHS_HEATWAVE_URL} target="_blank" rel="noopener noreferrer" className="underline">NHS 폭염 대처 안내(Heatwave: how to cope in hot weather)</a>
+            . NHS는 열사병 신호가 보이면 바로 응급 전화를 하라고 안내합니다(영국 999, 한국에서는 119). NHS가 드는 신호에는 시원한 곳에서 쉬고 몸을 식히며 물을 마신 뒤 30분이 지나서도 나아지지 않음, 몹시 높은 체온, 땀이 나지 않고 붉어 보일 수 있는 뜨거운 피부(피부색이 짙으면 붉은 기가 잘 보이지 않을 수 있음), 빠른 심장 박동, 빠른 호흡이나 숨참, 혼란과 몸을 잘 가누지 못함, 발작(온몸 경련), 의식 잃음이 있습니다. NHS는 직접 운전해 응급실에 가지 말라고 합니다. 도움을 기다리는 동안에는 시원하고 젖은 천으로 감싸거나, 부채질을 하거나, 찬물로 몸을 닦아 주라고 안내합니다. 기다리는 사이 의식을 잃으면 회복 자세로 눕히고 구급대에 알리며, 숨을 쉬지 않고 맥이 없으면 심폐소생술을 하라고 합니다.{' '}
+            <a href={NHS_HEAT_EXHAUSTION_URL} target="_blank" rel="noopener noreferrer" className="underline">NHS 열탈진·열사병 안내</a>
           </p>
         )}
         <ItemList
@@ -257,7 +260,7 @@ function InjuryRiskResultContent() {
         </section>
 
         <p className="text-xs leading-5 text-slate-500">
-          참고한 자료: NHS 삐거나 접질림 안내, NHS 폭염 대처 안내(야외를 고른 경우), 미국심장협회(AHA) 워밍업·쿨다운 안내. 2026년 12월 확인. 점수 가산 규칙과 구간은 TennisFriends 편집 기준입니다.
+          참고한 자료: NHS 삐거나 접질림 안내, NHS 폭염 대처 안내와 열탈진·열사병 안내(야외를 고른 경우), 미국심장협회(AHA) 워밍업·쿨다운 안내. 2026년 12월 확인. 점수 가산 규칙과 구간은 TennisFriends 편집 기준입니다.
         </p>
       </div>
 
