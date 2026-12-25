@@ -53,7 +53,11 @@ export interface Exercise {
   reps?: number;
   description: string;
   tips: string[];
+  /** 'warmup' | 'main'(연습 항목) | 'free'(남는 시간을 채운 자유 랠리·마무리) | 'cooldown' */
+  kind?: ExerciseKind;
 }
+
+export type ExerciseKind = 'warmup' | 'main' | 'free' | 'cooldown';
 
 export interface FocusArea {
   area: string;
@@ -75,7 +79,7 @@ export function generateTrainingPlan(input: TrainingPlanInput): TrainingPlanResu
     input.availableTime.weekly <= 0 ||
     input.availableTime.weekly > 168 ||
     !Number.isFinite(input.availableTime.sessionLength) ||
-    input.availableTime.sessionLength <= 0 ||
+    input.availableTime.sessionLength < MIN_SESSION_HOURS ||
     input.availableTime.sessionLength > input.availableTime.weekly ||
     !Number.isFinite(input.experience) ||
     input.experience < 0 ||
@@ -109,7 +113,7 @@ function generatePlanName(input: TrainingPlanInput): string {
     beginner: '초보자',
     intermediate: '중급자',
     advanced: '고급자',
-    expert: '전문가'
+    expert: '상급(경기 경험 많음)'
   };
   
   const styleNames = {
@@ -120,7 +124,7 @@ function generatePlanName(input: TrainingPlanInput): string {
     baseline: '베이스라인'
   };
 
-  return `${levelNames[input.currentLevel]} ${styleNames[input.playStyle]} 맞춤 훈련 계획`;
+  return `${levelNames[input.currentLevel]} ${styleNames[input.playStyle]} 규칙 기반 훈련 예시`;
 }
 
 function calculateDuration(input: TrainingPlanInput): number {
@@ -158,20 +162,31 @@ function generateSessionsForWeek(input: TrainingPlanInput, week: number): Traini
   const sessions: TrainingSession[] = [];
   const weeklyHours = input.availableTime.weekly;
   const sessionLength = input.availableTime.sessionLength;
-  const sessionsPerWeek = Math.floor(weeklyHours / sessionLength);
+  const sessionsPerWeek = getSessionsPerWeek(weeklyHours, sessionLength);
+  const days = SESSION_DAY_PATTERNS[sessionsPerWeek];
   
-  const sessionTypes = getSessionTypes(input, week);
+  const sessionTypes = getSessionTypeRotation(week);
   
   for (let i = 0; i < sessionsPerWeek; i++) {
     const sessionType = sessionTypes[i % sessionTypes.length];
-    const session = generateSession(input, sessionType, week, i + 1);
+    const session = generateSession(input, sessionType, week, days[i]);
     sessions.push(session);
   }
   
   return sessions;
 }
 
-function getSessionTypes(_input: TrainingPlanInput, week: number): TrainingSessionType[] {
+/** 한 주는 7일이므로 하루 한 세션, 최대 7세션까지만 배치합니다(주당 시간 ÷ 세션 시간, 내림). */
+export function getSessionsPerWeek(weeklyHours: number, sessionLength: number): number {
+  return Math.min(MAX_SESSIONS_PER_WEEK, Math.max(1, Math.floor(weeklyHours / sessionLength)));
+}
+
+/**
+ * 그 주의 세션 순서 목록(편집 규칙): 기술 → 전술 → 체력, 짝수 주면 뒤에 연습 경기, 3의 배수 주면 뒤에 회복.
+ * 세션은 이 목록 앞에서부터 차례로 쓰고, 세션이 목록보다 많으면 목록 처음(기술)부터 다시 씁니다.
+ * 그래서 주 1세션이면 기술만, 주 2세션이면 기술·전술만, 주 3세션이면 기술·전술·체력만 들어갑니다.
+ */
+export function getSessionTypeRotation(week: number): TrainingSessionType[] {
   const baseTypes: TrainingSessionType[] = ['technical', 'tactical', 'physical'];
   
   if (week % 2 === 0) {
@@ -185,7 +200,7 @@ function getSessionTypes(_input: TrainingPlanInput, week: number): TrainingSessi
   return baseTypes;
 }
 
-function generateSession(input: TrainingPlanInput, type: TrainingSessionType, week: number, sessionNumber: number): TrainingSession {
+function generateSession(input: TrainingPlanInput, type: TrainingSessionType, week: number, day: string): TrainingSession {
   const sessionTemplates = {
     technical: {
       title: '기술 훈련',
@@ -201,34 +216,35 @@ function generateSession(input: TrainingPlanInput, type: TrainingSessionType, we
     },
     physical: {
       title: '체력 훈련',
-      description: '테니스에 필요한 체력과 근력을 향상시킵니다.',
+      description: '코트 이동과 지구력 위주의 체력 운동입니다.',
       intensity: 'high' as const,
       exercises: generatePhysicalExercises(input, week)
     },
     match: {
       title: '경기 연습',
-      description: '실전 경기를 통한 경험과 적응력을 기릅니다.',
+      description: '연습 경기로 그동안 연습한 것을 써 봅니다.',
       intensity: 'high' as const,
       exercises: generateMatchExercises(input, week)
     },
     recovery: {
       title: '회복 훈련',
-      description: '몸의 회복과 유연성을 위한 가벼운 훈련입니다.',
+      description: '강도를 낮춘 가벼운 세션입니다.',
       intensity: 'low' as const,
       exercises: generateRecoveryExercises(input, week)
     }
   };
   
   const template = sessionTemplates[type as keyof typeof sessionTemplates];
+  const sessionMinutes = Math.round(input.availableTime.sessionLength * 60);
   
   return {
-    day: getDayOfWeek(sessionNumber),
+    day,
     duration: input.availableTime.sessionLength,
     type,
     title: template.title,
     description: template.description,
-    exercises: template.exercises,
-    intensity: template.intensity
+    exercises: fitExercisesToSession(template.exercises, sessionMinutes, type),
+    intensity: capIntensity(template.intensity, input.physicalCondition)
   };
 }
 
@@ -251,10 +267,10 @@ function generateTechnicalExercises(input: TrainingPlanInput, _week: number): Ex
     });
   } else {
     exercises.push({
-      name: '고급 포핸드 스트로크',
+      name: '포핸드 방향·스핀 바꾸기 연습',
       duration: 25,
       description: '다양한 각도와 스핀의 포핸드 스트로크를 연습합니다.',
-      tips: ['상체 회전을 극대화하세요', '다양한 각도로 연습하세요', '스핀과 파워를 조절하세요']
+      tips: ['몸통 회전과 함께 스윙하세요', '크로스와 다운더라인을 번갈아 치세요', '한 번에 한 가지만 바꿔 연습하세요']
     });
   }
   
@@ -262,7 +278,7 @@ function generateTechnicalExercises(input: TrainingPlanInput, _week: number): Ex
     name: '서브 연습',
     duration: 15,
     description: '일관성 있는 서브를 연습합니다.',
-    tips: ['토스를 일정하게 하세요', '리듬을 유지하세요', '타겟을 정확히 노리세요']
+    tips: ['토스를 일정하게 하세요', '리듬을 유지하세요', '목표 구역을 정하고 들어간 개수를 적어 두세요']
   });
   
   return exercises;
@@ -274,7 +290,7 @@ function generateTacticalExercises(input: TrainingPlanInput, _week: number): Exe
   exercises.push({
     name: '포지셔닝 연습',
     duration: 20,
-    description: '코트에서의 최적 포지션을 연습합니다.',
+    description: '샷을 친 뒤 돌아갈 위치를 연습합니다.',
     tips: ['중앙에서 시작하세요', '상대의 움직임을 예측하세요', '빠르게 포지션을 조정하세요']
   });
   
@@ -283,7 +299,7 @@ function generateTacticalExercises(input: TrainingPlanInput, _week: number): Exe
       name: '공격적 샷 연습',
       duration: 25,
       description: '공격적인 샷 선택과 실행을 연습합니다.',
-      tips: ['기회를 놓치지 마세요', '위너를 노리세요', '리스크를 감수하세요']
+      tips: ['짧은 공이 오면 들어가서 치는 연습을 하세요', '공격할 공과 이어 갈 공을 미리 정하세요', '실수가 늘면 목표를 조금 안쪽으로 옮기세요']
     });
   }
   
@@ -297,14 +313,14 @@ function generatePhysicalExercises(_input: TrainingPlanInput, _week: number): Ex
     name: '코트 이동 연습',
     duration: 15,
     description: '코트에서의 빠른 이동과 방향 전환을 연습합니다.',
-    tips: ['발끝으로 움직이세요', '균형을 유지하세요', '빠르게 방향을 바꾸세요']
+    tips: ['작은 스텝으로 준비 자세를 유지하세요', '균형을 잃지 않는 속도로 하세요', '통증이 있으면 멈추세요']
   });
   
   exercises.push({
     name: '지구력 훈련',
     duration: 20,
-    description: '장시간 경기를 위한 지구력을 향상시킵니다.',
-    tips: ['일정한 페이스를 유지하세요', '호흡을 조절하세요', '점진적으로 강도를 높이세요']
+    description: '대화가 조금 힘든 정도의 강도로 꾸준히 움직입니다.',
+    tips: ['일정한 페이스를 유지하세요', '호흡을 조절하세요', '강도는 몸 상태에 맞게 정하세요']
   });
   
   return exercises;
@@ -315,8 +331,8 @@ function generateMatchExercises(input: TrainingPlanInput, _week: number): Exerci
   
   exercises.push({
     name: '실전 경기',
-    duration: input.availableTime.sessionLength,
-    description: '실제 경기 상황에서의 경험을 쌓습니다.',
+    duration: Math.round(input.availableTime.sessionLength * 60),
+    description: '연습 경기를 하며 이번 주에 연습한 것을 써 봅니다.',
     tips: ['집중력을 유지하세요', '전략을 실행하세요', '실수를 두려워하지 마세요']
   });
   
@@ -329,8 +345,8 @@ function generateRecoveryExercises(_input: TrainingPlanInput, _week: number): Ex
   exercises.push({
     name: '스트레칭',
     duration: 20,
-    description: '근육의 유연성을 향상시키고 부상을 예방합니다.',
-    tips: ['천천히 스트레칭하세요', '통증이 느껴지면 멈추세요', '규칙적으로 하세요']
+    description: '반동 없이 천천히 늘리는 스트레칭입니다.',
+    tips: ['한 동작을 10~30초 유지하세요(AHA 안내)', '반동을 주지 마세요', '강하게 당기되 아프지 않을 정도까지만 하세요']
   });
   
   exercises.push({
@@ -343,9 +359,77 @@ function generateRecoveryExercises(_input: TrainingPlanInput, _week: number): Ex
   return exercises;
 }
 
-function getDayOfWeek(sessionNumber: number): string {
-  const days = ['월요일', '화요일', '수요일', '목요일', '금요일', '토요일', '일요일'];
-  return days[(sessionNumber - 1) % 7];
+export const MAX_SESSIONS_PER_WEEK = 7;
+/** 세션 한 번의 최소 시간(시간 단위). 워밍업 5분·쿨다운 5분을 넣고도 연습 시간 20분이 남는 30분입니다(편집 규칙). */
+export const MIN_SESSION_HOURS = 0.5;
+
+// 세션 수별 요일 배치(편집 규칙): 가능하면 하루씩 띄워 둡니다.
+const SESSION_DAY_PATTERNS: Record<number, string[]> = {
+  1: ['토요일'],
+  2: ['화요일', '토요일'],
+  3: ['월요일', '수요일', '토요일'],
+  4: ['월요일', '화요일', '목요일', '토요일'],
+  5: ['월요일', '화요일', '목요일', '금요일', '일요일'],
+  6: ['월요일', '화요일', '수요일', '금요일', '토요일', '일요일'],
+  7: ['월요일', '화요일', '수요일', '목요일', '금요일', '토요일', '일요일'],
+};
+
+// 체력 상태를 '보통'이나 '개선 필요'로 고르면 높은 강도 세션을 중간 강도로 낮춥니다(편집 규칙).
+function capIntensity(intensity: TrainingSession['intensity'], condition: TrainingPlanInput['physicalCondition']): TrainingSession['intensity'] {
+  if ((condition === 'average' || condition === 'poor') && intensity === 'high') return 'medium';
+  return intensity;
+}
+
+// 세션 시간 안에 워밍업(AHA: 5~10분)과 쿨다운을 넣고, 남은 시간에 맞춰 연습 항목을 5분 단위로 줄입니다(늘리지는 않음).
+// 연습 항목을 넣고도 남는 시간은 '자유 랠리·마무리' 항목으로 채워, 모든 항목의 합이 세션 시간과 같게 합니다.
+// 남는 시간이 5분보다 짧으면 마지막 연습 항목에 더합니다.
+function fitExercisesToSession(exercises: Exercise[], sessionMinutes: number, type: TrainingSessionType): Exercise[] {
+  const warmup = sessionMinutes >= 45 ? 10 : 5;
+  const cooldown = 5;
+  const available = Math.max(5, sessionMinutes - warmup - cooldown);
+  const planned = exercises.reduce((sum, exercise) => sum + exercise.duration, 0);
+  const scale = planned > available ? available / planned : 1;
+  const main: Exercise[] = exercises.map((exercise) => ({
+    ...exercise,
+    duration: Math.max(5, Math.floor((exercise.duration * scale) / 5) * 5),
+    kind: 'main' as const,
+  }));
+  // 5분 단위로 내린 뒤에도 넘치면 마지막 항목부터 뺍니다.
+  while (main.length > 1 && main.reduce((sum, exercise) => sum + exercise.duration, 0) > available) main.pop();
+  const leftover = available - main.reduce((sum, exercise) => sum + exercise.duration, 0);
+  const free: Exercise[] = [];
+  if (leftover >= 5) {
+    free.push({
+      name: '자유 랠리·마무리',
+      duration: leftover,
+      description:
+        type === 'recovery'
+          ? '앞 연습 항목에 쓰고 남은 시간입니다. 회복 세션이므로 가볍게 공을 주고받거나, 그만큼 일찍 마쳐도 됩니다.'
+          : '앞 연습 항목에 쓰고 남은 시간입니다. 자유 랠리를 하거나 그날 연습한 항목을 이어서 해 보세요.',
+      tips: ['연습 항목 시간을 늘리는 규칙은 없어 남는 시간을 이 항목으로 채웁니다', '피곤하거나 아프면 이 시간은 쉬어도 됩니다'],
+      kind: 'free',
+    });
+  } else if (leftover > 0) {
+    main[main.length - 1] = { ...main[main.length - 1], duration: main[main.length - 1].duration + leftover };
+  }
+  return [
+    {
+      name: '워밍업',
+      duration: warmup,
+      description: '가볍게 몸을 데우고 짧은 랠리로 시작합니다.',
+      tips: ['AHA는 운동 전 5~10분 워밍업을 안내합니다', '처음에는 천천히 시작하세요'],
+      kind: 'warmup',
+    },
+    ...main,
+    ...free,
+    {
+      name: '쿨다운',
+      duration: cooldown,
+      description: '걷는 속도를 줄이며 천천히 마무리하고 가볍게 스트레칭합니다.',
+      tips: ['AHA는 운동 후 5~10분 동안 걷는 속도를 줄이는 쿨다운을 안내합니다', '스트레칭은 반동 없이 10~30초'],
+      kind: 'cooldown',
+    },
+  ];
 }
 
 function getWeeklyFocus(input: TrainingPlanInput, week: number): string {
@@ -372,37 +456,40 @@ function getWeeklyGoals(input: TrainingPlanInput, week: number): string[] {
     '경기 경험 축적',
     '멘탈 강화',
     '기술 통합',
-    '목표 달성'
+    '목표 돌아보기'
   ];
   
   return [goals[(week - 1) % goals.length]];
 }
 
-function generateFocusAreas(_input: TrainingPlanInput): FocusArea[] {
-  const areas: FocusArea[] = [];
-  
-  areas.push({
-    area: '기본 스트로크',
-    priority: 'high',
-    exercises: ['포핸드', '백핸드', '서브'],
-    timeline: '1-4주'
-  });
-  
-  areas.push({
-    area: '전술 이해',
-    priority: 'medium',
-    exercises: ['포지셔닝', '샷 선택', '경기 운영'],
-    timeline: '5-8주'
-  });
-  
-  areas.push({
-    area: '체력 향상',
-    priority: 'medium',
-    exercises: ['지구력', '스피드', '민첩성'],
-    timeline: '전 기간'
-  });
-  
-  return areas;
+function generateFocusAreas(input: TrainingPlanInput): FocusArea[] {
+  const duration = calculateDuration(input);
+  const half = Math.max(1, Math.ceil(duration / 2));
+  const firstHalf = half === 1 ? '1주' : `1-${half}주`;
+  const secondHalf = half + 1 > duration ? `${duration}주` : `${half + 1}-${duration}주`;
+  const picked = (names: string[]) => names.some((name) => input.focusAreas.includes(name));
+
+  // 고른 집중 영역은 우선순위를 '높음'으로 표시합니다(편집 규칙). 기간은 계획 길이에 맞춰 나눕니다.
+  return [
+    {
+      area: '기본 스트로크와 서브',
+      priority: picked(['기본 스트로크', '서브', '리턴']) || input.focusAreas.length === 0 ? 'high' : 'medium',
+      exercises: ['포핸드', '백핸드', '서브'],
+      timeline: firstHalf
+    },
+    {
+      area: '전술과 네트 플레이',
+      priority: picked(['전술', '네트 플레이', '멘탈 게임']) ? 'high' : 'medium',
+      exercises: ['돌아갈 위치', '샷 선택', '연습 경기'],
+      timeline: secondHalf
+    },
+    {
+      area: '체력',
+      priority: picked(['체력']) ? 'high' : 'medium',
+      exercises: ['코트 이동', '지구력'],
+      timeline: '전 기간'
+    }
+  ];
 }
 
 function generateMilestones(input: TrainingPlanInput, duration: number): Milestone[] {
@@ -410,30 +497,30 @@ function generateMilestones(input: TrainingPlanInput, duration: number): Milesto
   
   milestones.push({
     week: Math.ceil(duration * 0.25),
-    title: '1단계 완료',
-    description: '기본 기술이 안정화되었습니다.',
-    criteria: ['일관된 스트로크', '기본 서브 성공', '기본 포지셔닝']
+    title: '1단계 점검',
+    description: '이 주에 아래 항목을 스스로 확인해 보세요. 결과를 보장하는 단계가 아닙니다.',
+    criteria: ['연습한 스트로크를 몇 번 연속으로 넘겼는지 적기', '서브 10개 중 들어간 개수 적기', '친 뒤 돌아갈 위치를 지켰는지 돌아보기']
   });
   
   milestones.push({
     week: Math.ceil(duration * 0.5),
-    title: '2단계 완료',
-    description: '전술적 이해가 향상되었습니다.',
-    criteria: ['전술적 샷 선택', '포지셔닝 개선', '경기 운영 능력']
+    title: '2단계 점검',
+    description: '1단계 기록과 비교해 보세요.',
+    criteria: ['공격할 공과 이어 갈 공을 구분했는지', '1단계보다 연속 랠리 수가 달라졌는지', '연습 경기에서 미리 정한 목표를 써 봤는지']
   });
   
   milestones.push({
     week: Math.ceil(duration * 0.75),
-    title: '3단계 완료',
-    description: '체력과 기술이 통합되었습니다.',
-    criteria: ['체력 향상', '기술 통합', '멘탈 강화']
+    title: '3단계 점검',
+    description: '피로와 통증도 함께 기록하세요.',
+    criteria: ['세션 뒤 피로가 다음 날까지 남는지', '아픈 곳이 생겼는지(생기면 강도를 낮추거나 쉬기)', '계획한 세션을 몇 번 했는지']
   });
   
   milestones.push({
     week: duration,
-    title: '최종 목표 달성',
-    description: '설정한 목표를 달성했습니다.',
-    criteria: ['목표 달성', '전반적 향상', '다음 단계 준비']
+    title: '마지막 주 돌아보기',
+    description: '처음 고른 목표와 기록을 비교하고 다음 계획을 정하세요.',
+    criteria: ['처음 고른 목표 가운데 기록이 달라진 것', '빼거나 줄일 세션', '다음 계획에서 바꿀 입력값']
   });
   
   return milestones;
@@ -452,14 +539,14 @@ function generateRecommendations(_input: TrainingPlanInput): TrainingPlanResult[
       '상대의 약점을 파악하세요'
     ],
     physical: [
-      '규칙적인 체력 훈련을 하세요',
-      '충분한 휴식을 취하세요',
-      '부상 예방에 신경 쓰세요'
+      'NHS는 성인(19~64세)에게 한 주에 중간 강도 150분 이상 또는 높은 강도 75분 이상, 주 2일 이상 근력 운동을 권합니다',
+      'NHS는 운동을 한 주에 4~5일이나 매일로 고르게 나누라고 안내합니다',
+      '운동 중 아프면 그날은 멈추세요. NHS 달리기 부상 안내는 아플 때는 달리지 말고, 무릎 통증이 심하거나 부었으면 바로 GP(의사)에게, 일주일 쉬어도 아프면 GP나 물리치료사에게 보이라고 안내합니다'
     ],
     mental: [
-      '긍정적인 마인드를 유지하세요',
-      '실수를 두려워하지 마세요',
-      '집중력을 향상시키세요'
+      '포인트 사이에 같은 준비 동작을 반복해 보세요',
+      '실수한 뒤에는 다음 포인트 목표 하나만 정하세요',
+      '세션마다 잘된 것 하나와 바꿀 것 하나를 적어 두세요'
     ]
   };
 }
@@ -467,22 +554,78 @@ function generateRecommendations(_input: TrainingPlanInput): TrainingPlanResult[
 function generateEquipmentList(input: TrainingPlanInput): string[] {
   const equipment = ['테니스 라켓', '테니스 공', '테니스화'];
   
-  if (input.currentLevel !== 'beginner') {
-    equipment.push('스트링 텐션 측정기');
-  }
+  equipment.push('물병');
   
   if (input.focusAreas.includes('체력')) {
-    equipment.push('체력 훈련 도구');
+    equipment.push('콘이나 표시용 물건(코트 이동 연습용, 선택)');
   }
   
   return equipment;
 }
 
-function generateNextSteps(_input: TrainingPlanInput): string[] {
-  return [
-    '훈련 계획을 일정에 맞춰 실행하세요',
-    '정기적으로 진도를 점검하세요',
-    '필요시 계획을 조정하세요',
-    '다른 유틸리티도 활용해보세요'
+function generateNextSteps(input: TrainingPlanInput): string[] {
+  const steps = [
+    '이번 주 세션을 달력에 먼저 적어 두세요',
+    '세션마다 점검 항목 하나를 기록하세요',
+    '피곤하거나 아프면 세션을 줄이거나 쉬고, 계획을 다시 만드세요'
   ];
+  if (input.physicalCondition === 'poor') {
+    steps.unshift('NHS는 한동안 운동을 하지 않았거나 질환이나 걱정이 있으면 먼저 GP(동네 의원 의사)와 상의하라고 안내합니다');
+  }
+  return steps;
+}
+
+// 결과 페이지는 계획 전체를 주소로 받지 않고 입력값만 받아 같은 규칙으로 다시 만듭니다.
+export const TRAINING_ALLOWED = {
+  currentLevel: ['beginner', 'intermediate', 'advanced', 'expert'],
+  playStyle: ['aggressive', 'defensive', 'all-round', 'serve-volley', 'baseline'],
+  physicalCondition: ['excellent', 'good', 'average', 'poor'],
+  goals: ['기본기 향상', '서브 정확도 개선', '리턴 게임 강화', '네트 플레이 향상', '체력 향상', '멘탈 강화', '경기 승률 향상', '전술 이해도 향상', '일관성 있는 플레이'],
+  focusAreas: ['기본 스트로크', '서브', '리턴', '네트 플레이', '체력', '전술', '멘탈 게임'],
+} as const;
+
+type ParamReader = { get(name: string): string | null };
+
+export function trainingInputToParams(input: TrainingPlanInput): URLSearchParams {
+  const params = new URLSearchParams();
+  params.set('level', input.currentLevel);
+  params.set('style', input.playStyle);
+  params.set('condition', input.physicalCondition);
+  params.set('weekly', String(input.availableTime.weekly));
+  params.set('session', String(input.availableTime.sessionLength));
+  params.set('experience', String(input.experience));
+  if (input.goals.length) params.set('goals', input.goals.join('|'));
+  if (input.focusAreas.length) params.set('focus', input.focusAreas.join('|'));
+  return params;
+}
+
+/** 주소의 입력값이 선택지와 범위 안에 있을 때만 입력을 돌려주고, 아니면 null입니다. */
+export function parseTrainingParams(params: ParamReader): TrainingPlanInput | null {
+  const level = params.get('level') ?? '';
+  const style = params.get('style') ?? '';
+  const condition = params.get('condition') ?? '';
+  if (
+    !(TRAINING_ALLOWED.currentLevel as readonly string[]).includes(level) ||
+    !(TRAINING_ALLOWED.playStyle as readonly string[]).includes(style) ||
+    !(TRAINING_ALLOWED.physicalCondition as readonly string[]).includes(condition)
+  ) {
+    return null;
+  }
+  const list = (raw: string | null, allowed: readonly string[]) =>
+    (raw ? raw.split('|') : []).filter((item, index, all) => allowed.includes(item) && all.indexOf(item) === index);
+  const input: TrainingPlanInput = {
+    currentLevel: level as TrainingPlanInput['currentLevel'],
+    playStyle: style as TrainingPlanInput['playStyle'],
+    physicalCondition: condition as TrainingPlanInput['physicalCondition'],
+    availableTime: { weekly: Number(params.get('weekly')), sessionLength: Number(params.get('session')) },
+    experience: Number(params.get('experience')),
+    goals: list(params.get('goals'), TRAINING_ALLOWED.goals),
+    focusAreas: list(params.get('focus'), TRAINING_ALLOWED.focusAreas),
+  };
+  try {
+    generateTrainingPlan(input);
+  } catch {
+    return null;
+  }
+  return input;
 }

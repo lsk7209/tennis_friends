@@ -10,7 +10,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { ArrowRight, ArrowLeft } from 'lucide-react';
 import { toast } from 'sonner';
-import { TrainingPlanInput, generateTrainingPlan } from '@/lib/trainingPlanner';
+import { TrainingPlanInput, generateTrainingPlan, trainingInputToParams } from '@/lib/trainingPlanner';
 
 export default function TrainingPlannerTest() {
   const router = useRouter();
@@ -26,12 +26,12 @@ export default function TrainingPlannerTest() {
   });
   
   const steps = [
-    { title: '기본 정보', description: '현재 실력과 경험을 알려주세요' },
-    { title: '플레이 스타일', description: '당신의 플레이 스타일을 선택해주세요' },
-    { title: '목표 설정', description: '달성하고 싶은 목표를 선택해주세요' },
+    { title: '기본 정보', description: '현재 실력과 체력 상태를 알려 주세요. 테니스 경험(년)은 계획 내용을 바꾸지 않습니다.' },
+    { title: '플레이 스타일', description: '가장 가까운 플레이 스타일을 골라 주세요' },
+    { title: '목표 설정', description: '목표는 확인 화면에 기록으로만 보여 주며, 계획 내용은 바뀌지 않습니다.' },
     { title: '가용 시간', description: '훈련에 투자할 수 있는 시간을 알려주세요' },
     { title: '집중 영역', description: '중점적으로 연습하고 싶은 영역을 선택해주세요' },
-    { title: '완료', description: '모든 정보가 입력되었습니다' }
+    { title: '확인', description: '입력값을 확인하고 계획을 만드세요' }
   ];
 
   const progress = Math.round(((currentStep + 1) / steps.length) * 100);
@@ -71,27 +71,15 @@ export default function TrainingPlannerTest() {
     if (currentStep < steps.length - 1) {
       setCurrentStep(prev => prev + 1);
     } else {
-      // 모든 데이터 입력 완료 - 계획 생성
-      let result;
+      // 모든 데이터 입력 완료 - 규칙을 먼저 적용해 입력값을 검사하고, 결과 페이지에는 입력값만 넘깁니다.
+      const input = formData as TrainingPlanInput;
       try {
-        result = generateTrainingPlan(formData as TrainingPlanInput);
+        generateTrainingPlan(input);
       } catch {
-        toast.error('주당 시간, 세션 길이와 경력 값을 다시 확인해 주세요.');
+        toast.error('주당 시간, 세션 시간(주당 시간 이하)과 경력 값을 다시 확인해 주세요.');
         return;
       }
-      
-      // 결과 페이지로 이동
-      const params = new URLSearchParams();
-      params.append('planName', result.planName);
-      params.append('duration', result.duration.toString());
-      params.append('weeklySchedule', JSON.stringify(result.weeklySchedule));
-      params.append('focusAreas', JSON.stringify(result.focusAreas));
-      params.append('progressMilestones', JSON.stringify(result.progressMilestones));
-      params.append('recommendations', JSON.stringify(result.recommendations));
-      params.append('equipment', JSON.stringify(result.equipment));
-      params.append('nextSteps', JSON.stringify(result.nextSteps));
-      
-      router.push(`/utility/training-planner/result?${params.toString()}`);
+      router.push(`/utility/training-planner/result?${trainingInputToParams(input).toString()}`);
     }
   };
 
@@ -115,7 +103,7 @@ export default function TrainingPlannerTest() {
                   { value: 'beginner', label: '초보자', desc: '테니스를 처음 시작하는 단계' },
                   { value: 'intermediate', label: '중급자', desc: '기본기를 익힌 단계' },
                   { value: 'advanced', label: '고급자', desc: '고급 기술을 익히는 단계' },
-                  { value: 'expert', label: '전문가', desc: '경기 수준의 실력' }
+                  { value: 'expert', label: '상급(경기 경험 많음)', desc: '경기를 많이 해 본 단계' }
                 ].map((level) => (
                   <label key={level.value} className="cursor-pointer">
                     <input
@@ -143,8 +131,12 @@ export default function TrainingPlannerTest() {
               <Label htmlFor="experience" className="text-xs font-medium text-gray-700 mb-1 block">
                 테니스 경험 (년)
               </Label>
+              <p id="experience-note" className="mb-1 text-xs text-gray-600">
+                범위(0~100년) 안인지만 확인하고 계획 내용에는 반영하지 않습니다. 계획 기간은 위의 현재 실력으로 정해집니다.
+              </p>
               <Input
                 id="experience"
+                aria-describedby="experience-note"
                 type="number"
                 value={formData.experience || ''}
                 onChange={(e) => handleInputChange('experience', parseInt(e.target.value) || 0)}
@@ -234,6 +226,9 @@ export default function TrainingPlannerTest() {
               <Label className="text-xs font-medium text-gray-700 mb-2 block">
                 달성하고 싶은 목표 (복수 선택 가능)
               </Label>
+              <p className="mb-2 rounded-md bg-gray-50 p-2 text-xs leading-5 text-gray-700">
+                고른 목표는 확인 화면에 보여 주기만 하고, 계획의 기간·세션 종류·연습 내용은 바뀌지 않습니다. 연습 내용을 바꾸려면 &lsquo;집중 영역&rsquo;과 &lsquo;가용 시간&rsquo;을 고르세요.
+              </p>
               <div className="grid grid-cols-2 gap-2">
                 {[
                   '기본기 향상',
@@ -243,7 +238,6 @@ export default function TrainingPlannerTest() {
                   '체력 향상',
                   '멘탈 강화',
                   '경기 승률 향상',
-                  '부상 예방',
                   '전술 이해도 향상',
                   '일관성 있는 플레이'
                 ].map((goal) => (
@@ -279,7 +273,10 @@ export default function TrainingPlannerTest() {
                 id="weekly"
                 type="number"
                 value={formData.availableTime?.weekly || ''}
-                onChange={(e) => handleInputChange('availableTime.weekly', parseInt(e.target.value) || 0)}
+                min={0.5}
+                max={40}
+                step={0.5}
+                onChange={(e) => handleInputChange('availableTime.weekly', parseFloat(e.target.value) || 0)}
                 placeholder="6"
                 className="w-full text-sm"
               />
@@ -293,7 +290,10 @@ export default function TrainingPlannerTest() {
                 id="sessionLength"
                 type="number"
                 value={formData.availableTime?.sessionLength || ''}
-                onChange={(e) => handleInputChange('availableTime.sessionLength', parseInt(e.target.value) || 0)}
+                min={0.5}
+                max={4}
+                step={0.5}
+                onChange={(e) => handleInputChange('availableTime.sessionLength', parseFloat(e.target.value) || 0)}
                 placeholder="1.5"
                 className="w-full text-sm"
               />
@@ -316,8 +316,7 @@ export default function TrainingPlannerTest() {
                   '네트 플레이',
                   '체력',
                   '전술',
-                  '멘탈 게임',
-                  '부상 예방'
+                  '멘탈 게임'
                 ].map((area) => (
                   <label key={area} className="cursor-pointer">
                     <input
@@ -340,6 +339,24 @@ export default function TrainingPlannerTest() {
           </div>
         );
         
+      case 5:
+        return (
+          <div className="space-y-3 text-sm leading-6 text-gray-700">
+            <ul className="space-y-1 rounded-lg border border-gray-200 p-3">
+              <li>주당 훈련 시간: {formData.availableTime?.weekly || 0}시간</li>
+              <li>세션당 훈련 시간: {formData.availableTime?.sessionLength || 0}시간</li>
+              <li>고른 목표: {(formData.goals || []).join(', ') || '없음'} (계획 내용에는 반영하지 않음)</li>
+              <li>테니스 경험: {formData.experience || 0}년 (계획 내용에는 반영하지 않음)</li>
+              <li>고른 집중 영역: {(formData.focusAreas || []).join(', ') || '없음'}</li>
+            </ul>
+            <p>
+              계획은 입력값에 정해진 규칙(기간, 세션 수, 세션 종류 순환, 체력 상태에 따른 강도 낮추기)을 적용해 만든 예시입니다.
+              실력 향상이나 부상 예방을 보장하지 않습니다. 운동 중 아프면 그날은 멈추세요(이 사이트의 안내이며, NHS 달리기 부상 안내의 '아프면 뛰지 말라'는 원칙을 따랐습니다: {" "}
+              <a href="https://www.nhs.uk/live-well/exercise/knee-pain-and-other-running-injuries/" target="_blank" rel="noopener noreferrer" className="underline">NHS 안내</a>). 입력값은 결과 페이지 주소에만 담기고 따로 저장하지 않습니다.
+            </p>
+          </div>
+        );
+
       default:
         return null;
     }
@@ -352,10 +369,10 @@ export default function TrainingPlannerTest() {
         <div className="container mx-auto max-w-4xl px-4">
           <div className="text-center mb-4">
             <Badge className="bg-indigo-100 text-indigo-800 px-3 py-1 mb-2 text-sm font-semibold">
-              📅 훈련 계획 수립
+              훈련 계획 예시
             </Badge>
             <h1 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">
-              맞춤형 훈련 계획 생성
+              규칙 기반 훈련 계획 만들기
             </h1>
             <p className="text-gray-600 text-sm">
               {steps[currentStep].title}: {steps[currentStep].description}

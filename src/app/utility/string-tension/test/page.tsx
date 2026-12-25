@@ -1,68 +1,60 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { ArrowLeft, Check, Calculator, Sparkles, Settings, Target } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Check, Calculator, Sparkles, Settings, Target } from 'lucide-react';
 import { TensionInput } from '@/lib/tensionCalc';
 
 export default function StringTensionTest() {
   const router = useRouter();
   const [currentStep, setCurrentStep] = useState(0);
   const [formData, setFormData] = useState<Partial<TensionInput>>({});
+  const advanceTimer = useRef<number | null>(null);
+
+  useEffect(() => () => {
+    if (advanceTimer.current !== null) window.clearTimeout(advanceTimer.current);
+  }, []);
 
   const steps = [
     {
       id: 'headSize',
       title: '라켓 헤드 크기',
-      description: '당신의 라켓 헤드 크기를 선택하세요',
+      description: '라켓에 적힌 헤드 크기(sq in)를 고르세요. 세 구간은 TennisFriends 편집 구분입니다.',
       icon: Target,
       gradient: 'from-blue-500 to-cyan-500',
       options: [
-        { value: 'Small', label: 'Small (90-95 sq in)', description: '정밀한 컨트롤을 원하는 플레이어' },
-        { value: 'Mid', label: 'Mid (98-100 sq in)', description: '균형잡힌 플레이를 원하는 플레이어' },
-        { value: 'Oversize', label: 'Oversize (102-110+ sq in)', description: '넓은 스윗스팟을 원하는 플레이어' }
+        { value: 'Small', label: 'Small (95 sq in 이하)', description: '시작점 +2lb (편집 규칙)' },
+        { value: 'Mid', label: 'Mid (96-100 sq in)', description: '조정 없음' },
+        { value: 'Oversize', label: 'Oversize (101 sq in 이상)', description: '시작점 −2lb (편집 규칙)' }
       ]
     },
     {
       id: 'stringType',
       title: '스트링 종류',
-      description: '현재 사용 중인 스트링 종류를 선택하세요',
+      description: '맬 스트링(하이브리드면 메인 기준)을 고르세요',
       icon: Settings,
       gradient: 'from-green-500 to-emerald-500',
       options: [
-        { value: 'Polyester', label: 'Polyester (폴리)', description: '내구성 좋고 스핀 효과 높음' },
-        { value: 'Multifilament', label: 'Multifilament (멀티)', description: '부드러운 감각과 파워' },
-        { value: 'Natural Gut', label: 'Natural Gut (자연거트)', description: '최고의 감각과 파워' },
-        { value: 'Hybrid', label: 'Hybrid (하이브리드)', description: '메인과 크로스 다른 스트링' }
+        { value: 'Polyester', label: 'Polyester (폴리)', description: 'Wilson 범위 44~54lb' },
+        { value: 'Multifilament', label: 'Multifilament (멀티)', description: '나일론 계열로 보고 Wilson 나일론 범위 50~60lb' },
+        { value: 'Natural Gut', label: 'Natural Gut (천연 거트)', description: 'Wilson이 나일론과 같은 범위 50~60lb로 묶음' },
+        { value: 'Hybrid', label: 'Hybrid (하이브리드)', description: '메인과 크로스에 다른 스트링. Wilson 범위 46~56lb' }
       ]
     },
     {
       id: 'playStyle',
       title: '플레이 스타일',
-      description: '당신의 플레이 스타일을 선택하세요',
+      description: '가장 가까운 성향을 고르세요. 파워형·컨트롤형은 Wilson의 재질별 파워·컨트롤 구간 안에서 계산합니다.',
       icon: Target,
       gradient: 'from-purple-500 to-pink-500',
       options: [
-        { value: '컨트롤형', label: '컨트롤형', description: '정확한 샷과 안정적인 플레이' },
-        { value: '파워형', label: '파워형', description: '강력한 샷과 공격적 플레이' },
-        { value: '스핀형', label: '스핀형', description: '스핀을 활용한 기술적 플레이' },
-        { value: '올라운더', label: '올라운더', description: '모든 기술을 균형있게 구사' }
-      ]
-    },
-    {
-      id: 'environment',
-      title: '플레이 환경',
-      description: '주로 플레이하는 환경을 선택하세요',
-      icon: Sparkles,
-      gradient: 'from-orange-500 to-amber-500',
-      options: [
-        { value: '실내', label: '실내 코트', description: '온도와 습도가 일정한 환경' },
-        { value: '실외(여름)', label: '실외 코트 (여름)', description: '고온다습한 여름 환경' },
-        { value: '실외(겨울)', label: '실외 코트 (겨울)', description: '저온건조한 겨울 환경' },
-        { value: '실외(봄/가을)', label: '실외 코트 (봄/가을)', description: '온화한 봄/가을 환경' }
+        { value: '컨트롤형', label: '컨트롤형', description: '방향과 길이를 먼저 맞추고 싶다 (Wilson 컨트롤 구간)' },
+        { value: '파워형', label: '파워형', description: '공이 더 멀리, 덜 힘들게 나갔으면 한다 (Wilson 파워 구간)' },
+        { value: '스핀형', label: '스핀형', description: '회전을 많이 거는 편이다 (재질 범위 가운데 +1lb, 편집 규칙)' },
+        { value: '올라운더', label: '올라운더', description: '특별히 한쪽으로 치우치지 않는다 (재질 범위 가운데)' }
       ]
     },
     {
@@ -72,60 +64,83 @@ export default function StringTensionTest() {
       icon: Sparkles,
       gradient: 'from-pink-500 to-rose-500',
       options: [
-        { value: '부드럽게', label: '부드럽게', description: '편안하고 부드러운 타구감' },
-        { value: '적당히', label: '적당히', description: '균형잡힌 타구감' },
-        { value: '단단하게', label: '단단하게', description: '뚜렷하고 단단한 타구감' }
+        { value: '부드럽게', label: '부드럽게', description: '편안하고 부드러운 타구감 · 시작점 −2lb (편집 규칙)' },
+        { value: '적당히', label: '적당히', description: '균형 잡힌 타구감 · 조정 없음' },
+        { value: '단단하게', label: '단단하게', description: '뚜렷하고 단단한 타구감 · 시작점 +2lb (편집 규칙)' }
       ]
     },
     {
       id: 'ntrpLevel',
-      title: 'NTRP 레벨 (선택사항)',
-      description: '당신의 테니스 실력 레벨을 선택하세요',
+      title: '참고 NTRP (선택사항)',
+      description: '스스로 생각하는 수준을 고르거나, 모르면 건너뛰세요. 공식 NTRP 등급이 아닙니다.',
       icon: Target,
       gradient: 'from-indigo-500 to-purple-500',
       options: [
-        { value: '2.5', label: '2.5 - 초보자', description: '기본 스트로크를 배우는 단계' },
-        { value: '3.0', label: '3.0 - 초급자', description: '기본 스트로크를 구사할 수 있음' },
-        { value: '3.5', label: '3.5 - 중급자', description: '안정적인 스트로크와 서브' },
-        { value: '4.0', label: '4.0 - 중상급자', description: '다양한 샷과 전술 구사' },
-        { value: '4.5+', label: '4.5+ - 상급자', description: '고급 기술과 전술 마스터' }
+        { value: '2.5', label: '2.5 전후', description: '시작점 −1lb (편집 규칙)' },
+        { value: '3.0', label: '3.0 전후', description: '조정 없음' },
+        { value: '3.5', label: '3.5 전후', description: '조정 없음' },
+        { value: '4.0', label: '4.0 전후', description: '시작점 +1lb (편집 규칙)' },
+        { value: '4.5+', label: '4.5 이상', description: '시작점 +1lb (편집 규칙)' },
+        { value: 'skip', label: '모르겠음 / 건너뛰기', description: 'NTRP 조정 없이 계산' }
       ]
     }
   ];
 
-  const progress = ((currentStep + 1) / steps.length) * 100;
+  const answeredCount = steps.filter((step) => formData[step.id as keyof TensionInput] !== undefined).length;
+  const progress = (answeredCount / steps.length) * 100;
+
+  const goToResult = (data: Record<string, string | undefined>) => {
+    const params = new URLSearchParams();
+    Object.entries(data).forEach(([key, entry]) => {
+      // 'skip'은 참고 NTRP를 비워 두는 선택입니다.
+      if (entry && entry !== 'skip') params.append(key, String(entry));
+    });
+    router.push(`/utility/string-tension/result?${params.toString()}`);
+  };
 
   // 자동 스크롤 제거: 단계 변경 시 화면 위치를 유지하여 질문과 답변이 함께 보이도록 함
 
   const handleOptionSelect = (value: string) => {
-    const stepId = steps[currentStep].id as keyof TensionInput;
-    setFormData(prev => ({
-      ...prev,
-      [stepId]: value
-    }));
-    
-    if (currentStep < steps.length - 1) {
-      setTimeout(() => {
-        setCurrentStep(currentStep + 1);
-      }, 400);
-    } else {
-      setTimeout(() => {
-        const params = new URLSearchParams();
-        Object.entries({ ...formData, [stepId]: value }).forEach(([key, value]) => {
-          if (value) params.append(key, value);
-        });
-        router.push(`/utility/string-tension/result?${params.toString()}`);
-      }, 600);
-    }
+    const answeredStep = currentStep;
+    const stepId = steps[answeredStep].id as keyof TensionInput;
+    const nextFormData: Record<string, string | undefined> = { ...formData, [stepId]: value };
+    setFormData(nextFormData as Partial<TensionInput>);
+
+    if (advanceTimer.current !== null) window.clearTimeout(advanceTimer.current);
+    advanceTimer.current = window.setTimeout(() => {
+      advanceTimer.current = null;
+      if (answeredStep < steps.length - 1) {
+        setCurrentStep((step) => (step === answeredStep ? step + 1 : step));
+        return;
+      }
+      goToResult(nextFormData);
+    }, 400);
   };
 
   const handlePrevious = () => {
+    if (advanceTimer.current !== null) {
+      window.clearTimeout(advanceTimer.current);
+      advanceTimer.current = null;
+    }
     if (currentStep > 0) {
       setCurrentStep(currentStep - 1);
     }
   };
 
+  const handleNext = () => {
+    if (advanceTimer.current !== null) {
+      window.clearTimeout(advanceTimer.current);
+      advanceTimer.current = null;
+    }
+    if (currentStep < steps.length - 1) {
+      setCurrentStep(currentStep + 1);
+    } else {
+      goToResult(formData as Record<string, string | undefined>);
+    }
+  };
+
   const currentStepData = steps[currentStep];
+  const currentAnswered = formData[currentStepData.id as keyof TensionInput] !== undefined;
   const IconComponent = currentStepData.icon;
 
   return (
@@ -140,14 +155,14 @@ export default function StringTensionTest() {
         <div className="container mx-auto max-w-4xl px-4 relative z-10">
           <div className="text-center mb-8">
             <Badge className="bg-white/20 backdrop-blur-sm border border-white/30 text-white px-4 py-1.5 mb-4 text-sm font-semibold shadow-lg">
-              <Calculator className="h-4 w-4 mr-2 inline" />
+              <Calculator aria-hidden="true" className="h-4 w-4 mr-2 inline" />
               스트링 텐션 계산기
             </Badge>
             <h1 className="text-3xl md:text-4xl font-extrabold text-white mb-3">
-              나에게 맞는 텐션 찾기
+              스트링 텐션 시작점 계산
             </h1>
             <p className="text-blue-50 text-base md:text-lg font-medium">
-              간단한 질문에 답하면 최적의 텐션을 추천해드립니다
+              5개 질문에 답하면 Wilson 구간에서 출발해 편집 규칙으로 조정한 시작 텐션과 ±1lb 범위(구간 끝에서는 한쪽만)를 보여줍니다
             </p>
           </div>
 
@@ -158,7 +173,7 @@ export default function StringTensionTest() {
                 단계 {currentStep + 1} / {steps.length}
               </span>
               <span className="text-white font-bold text-sm md:text-base">
-                {Math.round(progress)}% 완료
+                {answeredCount}개 답함 · {Math.round(progress)}%
               </span>
             </div>
             <div className="relative h-3 bg-white/20 rounded-full overflow-hidden">
@@ -197,7 +212,7 @@ export default function StringTensionTest() {
               {/* Step Number Badge */}
               <div className="flex items-center justify-center mb-6">
                 <Badge className={`bg-gradient-to-r ${currentStepData.gradient} text-white px-6 py-2 text-sm font-bold shadow-lg`}>
-                  <IconComponent className="h-4 w-4 mr-2" />
+                  <IconComponent aria-hidden="true" className="h-4 w-4 mr-2" />
                   단계 {currentStep + 1}
                 </Badge>
               </div>
@@ -205,7 +220,7 @@ export default function StringTensionTest() {
               {/* Question */}
               <div className="text-center mb-8">
                 <div className={`w-20 h-20 bg-gradient-to-br ${currentStepData.gradient} rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg`}>
-                  <IconComponent className="h-10 w-10 text-white" />
+                  <IconComponent aria-hidden="true" className="h-10 w-10 text-white" />
                 </div>
                 <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
                   {currentStepData.title}
@@ -222,6 +237,8 @@ export default function StringTensionTest() {
                   return (
                     <button
                       key={index}
+                      type="button"
+                      aria-pressed={isSelected}
                       onClick={() => handleOptionSelect(option.value)}
                       className={`p-5 text-left border-2 rounded-2xl transition-all duration-300 transform group ${
                         isSelected
@@ -243,7 +260,7 @@ export default function StringTensionTest() {
                           </p>
                         </div>
                         {isSelected && (
-                          <div className="flex-shrink-0 ml-3">
+                          <div aria-hidden="true" className="flex-shrink-0 ml-3">
                             <div className="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center border-2 border-white/30">
                               <Check className="h-5 w-5 text-white" />
                             </div>
@@ -267,7 +284,7 @@ export default function StringTensionTest() {
                       : 'hover:bg-gray-100 hover:scale-105 border-2'
                   }`}
                 >
-                  <ArrowLeft className="h-4 w-4 mr-2" />
+                  <ArrowLeft aria-hidden="true" className="h-4 w-4 mr-2" />
                   이전
                 </Button>
 
@@ -280,7 +297,14 @@ export default function StringTensionTest() {
                   </div>
                 </div>
 
-                <div className="w-24"></div>
+                {currentAnswered ? (
+                  <Button type="button" onClick={handleNext} className="px-6 py-3 rounded-xl font-semibold">
+                    {currentStep < steps.length - 1 ? '다음' : '결과 보기'}
+                    <ArrowRight aria-hidden="true" className="h-4 w-4 ml-2" />
+                  </Button>
+                ) : (
+                  <div className="w-24" aria-hidden="true"></div>
+                )}
               </div>
             </CardContent>
           </Card>
@@ -294,13 +318,14 @@ export default function StringTensionTest() {
             <CardContent className="p-6">
               <div className="flex items-start gap-4">
                 <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-emerald-500 rounded-xl flex items-center justify-center flex-shrink-0 shadow-md">
-                  <Sparkles className="h-6 w-6 text-white" />
+                  <Sparkles aria-hidden="true" className="h-6 w-6 text-white" />
                 </div>
                 <div>
-                  <h4 className="font-bold text-blue-900 mb-2 text-base">💡 도움말</h4>
+                  <h2 className="font-bold text-blue-900 mb-2 text-base">계산 방식 안내</h2>
                   <p className="text-blue-800 text-sm leading-relaxed">
-                    각 질문에 대한 자세한 설명이 필요하시면 도움말을 확인해보세요.
-                    정확한 정보를 입력할수록 더 정확한 텐션 추천을 받을 수 있습니다.
+                    출발값은 Wilson 텐션 안내의 구간에서 정합니다. 파워형·컨트롤형은 고른 재질의 Wilson 파워·컨트롤 구간 가운데, 스핀형·올라운더는 재질 일반 범위(폴리 44~54lb, 하이브리드 46~56lb, 나일론·거트 50~60lb) 가운데에서 출발합니다.
+                    그 뒤 헤드 크기·타구감·참고 NTRP에 따라 ±1~2lb를 더하거나 빼는데, 이 조정 폭은 근거 자료로 정한 값이 아닌 TennisFriends 편집 규칙입니다. 결과는 출발한 구간 안으로 맞추고, 끝에 걸리면 결과 화면에 표시합니다. 계절·기온 보정은 하지 않습니다.
+                    라켓이나 스트링에 적힌 권장 범위가 있다면 그 범위를 먼저 따르고, 이 값은 처음 맬 때 고를 시작점으로만 쓰세요.
                   </p>
                 </div>
               </div>

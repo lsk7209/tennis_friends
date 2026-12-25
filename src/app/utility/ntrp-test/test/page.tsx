@@ -226,8 +226,13 @@ export default function NtrpTestPage() {
               <Info className="mt-0.5 h-6 w-6 flex-none text-blue-800" aria-hidden="true" />
               <div className="text-sm leading-relaxed text-blue-900">
                 <h2 className="mb-2 text-base font-bold">안내</h2>
-                <p>문항별 답변은 이 페이지에서 합산에만 쓰며 서버로 보내지 않습니다. 결과(점수·레벨·스타일)는 이 브라우저에만 최대 50건 저장되고, 새로고침하면 답변은 처음부터 다시 시작됩니다.</p>
-                <p className="mt-1">이 자가점검은 공식 NTRP 등급이 아닙니다. 각 질문에 가장 가깝다고 생각하는 답을 골라 주세요.</p>
+                <p>답변은 이 페이지에서 합산에 쓰고, 결과 페이지 주소에는 합산 점수와 13번(플레이 스타일) 답만 담깁니다. 나머지 문항별 답변은 주소에 넣거나 저장하지 않습니다. 결과(점수·레벨·스타일)는 이 브라우저에만 최대 50건 저장되고, 새로고침하면 답변은 처음부터 다시 시작됩니다.</p>
+                <p className="mt-1">이 자가점검은 공식 NTRP 등급이 아닙니다. USTA 안내 기준 공식 NTRP는 1.5부터 7.0까지 0.5 단위이며, USTA 리그·대회 경기 결과로 산출됩니다(출처:{' '}
+                  <a href="https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html" target="_blank" rel="noopener noreferrer" className="font-semibold underline">
+                    USTA 공식 NTRP 안내
+                    <span className="sr-only"> (새 창에서 열림)</span>
+                  </a>
+                  ). 각 질문에 가장 가깝다고 생각하는 답을 골라 주세요.</p>
               </div>
             </CardContent>
           </Card>

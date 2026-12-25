@@ -1,0 +1,256 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T00:19:46+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/match-analyzer, /utility/match-analyzer/test, /utility/match-analyzer/result (src/lib/matchAnalyzer.ts, scripts/audit-utility-boundaries.mjs 추가 단언), /utility/training-planner(랜딩, 첫 리뷰), /utility/training-planner/test, /utility/training-planner/result (src/lib/trainingPlanner.ts), /utility(string-tension·training-planner·match-analyzer 카드) — delta round(fix round 1) 후 작업 트리 기준 전체 재검토",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ITF 2026 Rules of Tennis PDF(규칙 19·20·24(a)), NHS 성인(19~64세) 신체활동 안내, AHA Warm Up/Cool Down, Wilson 'What String Tension Should I Use' 블로그. 코드: matchAnalyzer.ts·trainingPlanner.ts를 /tmp/s2rev 스크래치 복사본으로 node 22에서 실행해 예시·경계 사례 확인(레포에 쓰기 없음). 열지 못한 자료 없음. 페이지의 '운동 중 아프면 멈추고 통증이 계속되면 진료' 문장은 인용된 NHS·AHA 페이지에서 찾지 못함.",
+  "items": [
+    {
+      "route": "/utility/match-analyzer",
+      "contentHash": "6a3f0540ccb727bd4f6b4a1a609d52e418f80012e5b7380260f9dbaf9303e819",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 facts 지적대로 '에러를 하나도 적지 않으면 위너 ÷ 에러 비율은 계산할 수 없어 빠집니다'가 추가되어 코드(availability.winnerErrorRatio = 에러>0)와 맞습니다.",
+        "다섯 가지 계산식, 배점 총량, 90·80·70·60 등급 경계, 편집 기준이라는 표시, 저장하지 않음 안내가 모두 lib 코드와 일치합니다.",
+        "ITF 2026 규칙 20(SECOND SERVICE) 인용을 원문으로 확인했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'점수 계산 방식과 한계' 목록",
+          "reason": "1차 지적이 그대로입니다. 배점 총량(25·25·25·15·10)만 있고 어떤 비율이 몇 점을 받는지 구간표(예: 첫 서브 70%↑25점, 60%↑20점, 50%↑15점, 40%↑10점, 그 아래 5점)가 랜딩에 없어 독자가 시작 전에 기준을 알 수 없습니다.",
+          "fix": "MATCH_SCORE_BANDS 구간을 작은 표로 보여 주거나 숫자 예시 하나(예: 첫 서브 30/50 = 60% → 20/25점 → 80점·B)를 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'점수 계산 방식과 한계' 목록",
+          "reason": "결과 페이지에는 표본 안내가 생겼지만 랜딩은 여전히 한두 항목·몇 번의 시도만으로도 100점·A가 나올 수 있다는 한계를 말하지 않습니다(예: 브레이크 기회 1/1만 넣으면 100점·A, 스크래치 실행 확인).",
+          "fix": "'항목이 한두 개이거나 시도가 10번보다 적으면 등급이 크게 흔들리며 결과 화면에 표본 안내가 붙습니다' 한 줄을 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T00:18:17+09:00",
+          "claims": [
+            "규칙 20(SECOND SERVICE): 첫 서브가 폴트면 같은 쪽에서 다시 서브",
+            "규칙 24(a): 연속 두 번 폴트면 포인트를 잃음"
+          ]
+        },
+        {
+          "id": "code-matchAnalyzer",
+          "url": "src/lib/matchAnalyzer.ts (repo, scratch 실행 /tmp/s2rev)",
+          "official": false,
+          "checkedAt": "2026-12-26T00:18:17+09:00",
+          "claims": [
+            "배점·등급 경계, 제외 이유(no-attempts/no-errors), 표본 10번 기준, 주소 18개 값 검증"
+          ]
+        }
+      ],
+      "reviewNotes": "layout 메타 설명과 랜딩 문구가 결과 페이지 기능과 일치. /utility/match-recorder, /utility/match-analyzer/test 링크 존재 확인. 1차 facts 지적은 해소됨."
+    },
+    {
+      "route": "/utility/match-analyzer/test",
+      "contentHash": "c5b4ce1aedbb8e6917b7062dd5899df56ae538ea666e03f6d10b3a784392f1a1",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 facts 지적이 해소됐습니다. 위너만 적고 에러가 0이면 getMatchCountsIssue가 'winners-without-errors'를 돌려 '위너 ÷ 에러 비율은 에러를 1개 이상 적어야 계산됩니다' 문구가 나옵니다(스크래치 실행으로 확인).",
+        "ITF 규칙 20·24(a) 설명이 원문과 일치하고, 주소에는 18개 정수만 담기며 결과 페이지가 0~999 정수로 다시 검증해 같은 규칙으로 재계산합니다.",
+        "저장하지 않음 안내가 코드(저장 호출 없음)와 맞고, audit-utility-boundaries에 winners-only·제외 이유·같은 기준 검증이 추가되어 약화된 단언이 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "단계 이동 '다음' 버튼과 마지막 단계 검증",
+          "reason": "1차 지적이 그대로입니다. 숫자 형식·성공>시도 검사가 마지막 '결과 보기'에서만 이뤄지고, 오류가 앞 단계 필드에 있어도 그 단계로 이동시키지 않습니다. '이긴 횟수는 시도를 넘을 수 없습니다' 토스트는 어느 항목인지도 말하지 않습니다.",
+          "fix": "각 단계의 '다음'에서 그 단계 값을 검사하거나, 오류 필드의 단계로 이동해 포커스를 주고 항목 이름을 오류 문구에 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'리턴 포인트'·'에러' 단계 설명",
+          "reason": "첫 서브 단계에 '첫 서브 시도 = 내가 서브한 포인트 수'가 추가됐지만, 상대 더블폴트 포인트를 세컨 서브 리턴 포인트에 넣는지, 내 더블폴트·리턴 실수를 에러 칸에 넣는지는 여전히 안내가 없어 같은 경기도 사람마다 숫자가 달라집니다.",
+          "fix": "리턴 단계에 '상대 더블폴트 포인트는 세컨 서브 포인트에 넣습니다/넣지 않습니다', 에러 단계에 '서브 폴트는 에러에 세지 않습니다'처럼 기준을 한 줄씩 적으세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "입력 필드·단계 전환",
+          "reason": "1차 지적이 그대로입니다. 오류가 사라지는 토스트로만 알려지고 입력에 aria-invalid·연결된 오류 문구가 없으며, 단계가 바뀌어도 새 단계 제목으로 포커스가 이동하지 않습니다.",
+          "fix": "오류 필드에 aria-invalid와 aria-describedby 오류 문구를 달고, 단계 전환 시 단계 제목 h2(tabIndex=-1)로 포커스를 옮기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T00:18:17+09:00",
+          "claims": [
+            "규칙 20(SECOND SERVICE): 첫 서브가 폴트면 같은 쪽에서 다시 서브",
+            "규칙 24(a): 연속 두 번 폴트면 포인트를 잃음"
+          ]
+        },
+        {
+          "id": "code-matchAnalyzer",
+          "url": "src/lib/matchAnalyzer.ts (repo, scratch 실행 /tmp/s2rev)",
+          "official": false,
+          "checkedAt": "2026-12-26T00:18:17+09:00",
+          "claims": [
+            "배점·등급 경계, 제외 이유(no-attempts/no-errors), 표본 10번 기준, 주소 18개 값 검증"
+          ]
+        }
+      ],
+      "reviewNotes": "audit 스크립트 diff: 삭제 3줄은 모두 더 엄격한 단언으로 교체됨(약화 없음). 진행 표시줄 aria-label 있음."
+    },
+    {
+      "route": "/utility/match-analyzer/result",
+      "contentHash": "fbc435cfb2e45a70fcf36f76b27c619f68ab1d29a02ad1fca0b7732a1afe7f1a",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 facts 지적 해소: 빠진 항목마다 '시도 횟수 0' 또는 '에러 0이라 비율 계산 불가'로 실제 이유가 표시됩니다.",
+        "1차 usefulness 지적 해소: 약점·연습·목표가 모두 배점 80% 구간(첫 서브 60% 등) 하나의 기준을 쓰고 화면에 숫자로 밝힙니다. 모든 항목이 기준 이상이면 점수가 80 이상이 되어 C~F인데 약점이 없는 모순이 사라졌습니다(조합 441개 스크래치 확인, 0건).",
+        "1차 depth 지적 해소: 시도 10번 미만 항목·기록 항목 2개 이하일 때 조건부 표본 안내가 뜨고, 10번 기준이 편집 기준임을 밝힙니다.",
+        "항목별 계산표(계산식·내 값·점수/만점)와 ITF 규칙 20·24(a) 인용이 원문·코드와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "'연습 주제' 목록",
+          "reason": "1차 지적이 그대로입니다. improvements와 recommendations를 그대로 이어 붙여 같은 항목에 비슷한 문장이 두 번 나옵니다(첫 서브 57% 입력 시 '첫 서브: 속도를 조금 줄이고 같은 토스로 넣는 연습'과 '서브 토스 위치를 일정하게 맞추는 연습', 스크래치 실행 확인).",
+          "fix": "항목별로 연습 문장을 하나로 합치거나 항목 이름 아래에 묶어 보여 주세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T00:18:17+09:00",
+          "claims": [
+            "규칙 20(SECOND SERVICE): 첫 서브가 폴트면 같은 쪽에서 다시 서브",
+            "규칙 24(a): 연속 두 번 폴트면 포인트를 잃음"
+          ]
+        },
+        {
+          "id": "code-matchAnalyzer",
+          "url": "src/lib/matchAnalyzer.ts (repo, scratch 실행 /tmp/s2rev)",
+          "official": false,
+          "checkedAt": "2026-12-26T00:18:17+09:00",
+          "claims": [
+            "배점·등급 경계, 제외 이유(no-attempts/no-errors), 표본 10번 기준, 주소 18개 값 검증"
+          ]
+        }
+      ],
+      "reviewNotes": "오류 상태(AccessibleErrorState) 확인: 값 누락·형식 오류·성공>시도 주소는 결과 대신 다시 입력 안내. 표본 안내에서 위너 ÷ 에러 비율의 '시도'는 위너+에러 수를 뜻하는데, 문구가 이를 따로 밝히지는 않음(감점 없음)."
+    },
+    {
+      "route": "/utility",
+      "contentHash": "72ec7dbe497f9cd4d60d8c1c0aadb50be0e6b5b9d3776a015260fd826aadd32b",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "스트링 텐션 카드: '5단계 선택'(헤드·스트링·성향·타구감·참고 NTRP)과 'Wilson 재질별 구간에서 출발'이 tensionCalc v4 코드와 Wilson 원문(폴리 44~54·파워 44~49·컨트롤 50~54 등)에 맞고, 삭제된 계절 조정·55lb 기준 표현이 빠졌습니다.",
+        "훈련 계획 카드: '실력·체력 상태·주당 시간·집중 영역', '4~18주', '중간 점검 항목', '계획 예시'가 lib 코드와 랜딩 설명에 맞고 목표를 입력 효과에서 뺐습니다.",
+        "카드 링크가 /utility/{id}로 실제 존재하는 경로를 가리킵니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "경기 분석 도구 카드 제목",
+          "reason": "카드 제목이 '경기 분석 도구'인데 도구의 h1·layout 제목은 '경기 기록 요약 도구'이고 랜딩은 '영상이나 랠리 흐름을 분석하지 않는 규칙 기반 요약'이라고 합니다. 이름이 달라 같은 도구인지 헷갈리고 '분석'이 기능을 넓혀 보이게 합니다.",
+          "fix": "카드 제목을 '경기 기록 요약 도구'로 맞추세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "경기 분석 도구 카드 features",
+          "reason": "'A~F 등급', '개선 제안'은 도구가 '편집 기준 참고 등급', '개인 코칭이나 처방이 아닌 일반 연습 주제'라고 부르는 것을 공식 등급·맞춤 제안처럼 보이게 합니다.",
+          "fix": "features를 '참고 등급 A~F(편집 기준)', '연습 주제'로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wilson-tension-guide",
+          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T00:18:17+09:00",
+          "claims": [
+            "폴리 44~54(파워 44~49·컨트롤 50~54), 하이브리드 46~56(46~51·52~56), 나일론/거트 50~60(50~55·56~60)lb — 텐션 카드의 'Wilson 재질별 구간에서 출발' 확인"
+          ]
+        },
+        {
+          "id": "code-matchAnalyzer",
+          "url": "src/lib/matchAnalyzer.ts (repo, scratch 실행 /tmp/s2rev)",
+          "official": false,
+          "checkedAt": "2026-12-26T00:18:17+09:00",
+          "claims": [
+            "배점·등급 경계, 제외 이유(no-attempts/no-errors), 표본 10번 기준, 주소 18개 값 검증"
+          ]
+        },
+        {
+          "id": "code-trainingPlanner",
+          "url": "src/lib/trainingPlanner.ts (repo, scratch 실행 /tmp/s2rev)",
+          "official": false,
+          "checkedAt": "2026-12-26T00:18:17+09:00",
+          "claims": [
+            "기간 4~18주, 세션 수 내림·최대 7, 세션 종류 순환, 강도 낮추기, 워밍업·쿨다운 배치, 주소 검증"
+          ]
+        }
+      ],
+      "reviewNotes": "범위: 지시대로 바뀐 세 카드(string-tension, training-planner, match-analyzer)만 도구와 대조함. 다른 카드·페이지 나머지 문구는 이번 검토 대상 아님. match-analyzer 카드는 이번 diff에서는 바뀌지 않았으나 지시에 따라 대조함. 훈련 계획 카드 '5단계 입력'은 입력 5단계+확인 1단계 구조와 맞음."
+    }
+  ],
+  "checkedAt": "2026-12-26T00:19:46+09:00",
+  "postReviewEdits": []
+}
