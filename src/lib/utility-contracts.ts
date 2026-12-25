@@ -16,7 +16,6 @@ export type UtilityContract = {
 };
 
 const STATIC_REFERENCE_TOOLS = new Set([
-  "price-comparison",
   "tennis-dictionary",
   "tennis-rules-quiz",
   "tournament-schedule",

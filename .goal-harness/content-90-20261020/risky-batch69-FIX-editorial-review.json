@@ -1,0 +1,647 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T13:57:39+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "Batch 69 fix round re-review (proposal-FIXM.json, proposal-FIXN.json applied in /home/claude/tennis_friends, branch content/risky-batch-69): /utility/injury-risk, /utility/recovery-routine-generator, /utility/hydration-planner, /utility/calorie-calculator, /utility/sleep-readiness-check, /utility/price-comparison, /utility/junior-development-roadmap, /utility/tournament-budget-calculator, /utility/nutrition-guide, /utility/tennis-diet",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: NHS sprains and strains, NHS heat exhaustion and heatstroke(999 8항목·111·열탈진 증상·식히는 방법 원문), NHS water and drinks, NHS Eatwell Guide, NHS insomnia, NHS eating disorders overview(검토일 포함), NHS how to stretch after exercising, 질병관리청 국가건강정보포털 온열질환(thtimt_cntnts_sn=122), CDC About Sleep(권장 시간표·습관 3가지), Compendium sports page(테니스 6개 행, 2024 Adult 표기), AHA warm up/cool down, USTA Safe Play policy highlights(전자 연락·1:1·참관·차량·신고), AAP HealthyChildren overtraining(규칙·휴식·출처·날짜), Mayo Clinic eating and exercise(시간·경험·ACSM 수분), 찾기쉬운 생활법령정보 아동학대 신고(특례법 제10조), PubMed 6741850 초록, PubMed 26917108 초록. 열지 못한 출처 없음. WebFetch는 일부 페이지를 125자 인용 제한으로 요약해 주었으며, 진료 기준 목록은 항목별 원문 인용을 따로 요청해 대조함. 코드는 tsx/node로 직접 실행해 검증(injury-risk 829,440 조합, sleep 40,250 조합). 감사 스크립트 4종 읽기 전용 실행 통과. 참고: fix 제안서 createdAt(14:10, 15:10 +09:00)은 실제 파일 시각(약 13:45 KST)보다 늦은 미래 시각으로 적혀 있음.",
+  "items": [
+    {
+      "route": "/utility/injury-risk",
+      "contentHash": "9daa82a074413264d61fcfca4bdcc4e1ed745a2db45039a1b29efcd4133ef89b",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "점수를 가산점 합계(10~215)의 0~100 환산으로 바꿔 829,440개 모든 답 조합이 결과 페이지 검증(0~100, 유효 레벨)을 통과함을 직접 실행으로 확인했습니다.",
+        "답별 가산점 전체 표에 '편집 기준, 근거 자료 없음' 캡션을 달고 예시(합계 110 → 환산 51 높음)가 코드 결과와 정확히 일치합니다.",
+        "NHS 삐거나 접질림 999 4항목·111 6항목과 엑스레이·직접 운전 금지·약 챙기기 주석이 원문 구조 그대로이며, 헤더에 조건이 붙지 않았습니다.",
+        "결과 페이지의 출처 없는 경고 신호 3개를 없애고 '통증이 생기면 점수와 상관없이 그날은 멈추기' 한 항목으로 통일해 페이지·FAQ·테스트·결과가 일관됩니다.",
+        "허리 부상이 점수에 반영되지 않는다는 점을 선택지 라벨, 묶음 설명, FAQ, 결과 항목에 모두 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "점수 구간 분포(src/lib/injuryRiskCalc.ts 환산 점수)",
+          "reason": "직접 실행해 보면 829,440개 답 조합 중 '보통' 405,876개, '높음' 389,712개로 95% 이상이 두 구간에 몰리고 '낮음'은 16,706개(2%)뿐입니다. 근거 없는 편집 가산점이라 대부분의 사용자가 '보통·높음'을 받게 되어, 점수만으로는 무엇을 바꿀지 구분력이 약합니다(결과 화면의 항목 목록이 이를 일부 보완).",
+          "fix": "구간 경계를 환산 점수 분포에 맞춰 다시 정하거나, 결과 화면에서 점수보다 '점수를 올린 항목'을 먼저 보여 주세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "/result '관련 도구' 카드 설명",
+          "reason": "관련 도구 카드가 'NTRP 실력 테스트 — 정확한 실력 측정', '스트링 텐션 계산기 — 최적의 텐션 설정'처럼 확인되지 않은 과장 표현을 씁니다. 이 페이지가 공들여 지킨 '참고값' 어조와 어긋납니다.",
+          "fix": "'실력 자가 점검', '텐션 선택지 비교'처럼 기능 그대로의 설명으로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "999 4항목과 주석(X-ray, Do not drive, Bring any medicines)",
+            "111 6항목(very high temperature, or feel hot, cold or shivery 포함)",
+            "PRICE 2~3일, 얼음 최대 20분 2~3시간마다, 처음 며칠 열·술·마사지 피하기"
+          ]
+        },
+        {
+          "id": "aha-warmup",
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "워밍업 5~10분, 쿨다운 5~10분 걷는 속도 줄이기, 스트레칭 10~30초, 반동 없이, 강하지만 아프지 않게"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "priorFixCheck": [
+        "완료: 점수 상한 불일치(0~100 환산, 구간·표·FAQ·메타 갱신)",
+        "완료: 최고점(215→100)·대표 조합(110→51) 렌더 조건 확인 — 직접 재실행",
+        "완료: 출처 없는 경고 신호 3개 제거",
+        "완료: 허리 부상 미반영 명시",
+        "완료: 구력 라벨 통일, 테스트 도움말 h2/h3, 가산점 근거 없음 표시"
+      ],
+      "reviewNotes": [
+        "tsx로 src/lib/injuryRiskCalc.ts를 직접 실행: 원점수 10~215, 환산 5~100, URLSearchParams 왕복 후 result 검증 실패 0건, 구간-레벨 불일치 0건.",
+        "내부 링크(/utility/injury-risk/test, /utility/recovery-routine-generator, /utility/ntrp-test, /utility/string-tension, /tennis-rules-quiz, /utility/equipment-recommendation, /utility/play-style-test) 모두 존재.",
+        "FAQSection의 FAQPage JSON-LD와 SoftwareApplicationSchema 설명·featureList가 코드 동작(0~100 환산, 허리 미반영)과 일치.",
+        "scripts/audit-utility-data-integrity, audit-utility-contracts, audit-utility-boundaries, audit-accessibility-contracts 읽기 전용 실행 통과.",
+        "통증 원칙: 페이지 '아프면 그날은 멈추기', FAQ '그날은 경기를 멈추고 쉬세요', 테스트 '그날은 플레이를 멈추고', 결과 warningSigns '그날은 플레이를 멈추기'로 일관. 결과 상단 문장 '운동 중 통증이 있으면 중단'도 같은 방향.",
+        "점수 가중치 자체는 여전히 근거 없는 편집값이지만 표·캡션·면책 문구로 분명히 밝혀 출처 감점은 해소로 판단."
+      ]
+    },
+    {
+      "route": "/utility/recovery-routine-generator",
+      "contentHash": "2067578064a74d7e127ee490f7c6283f8bcde8ca91a063533722d6f2912af57b",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 8,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "'연속 일정 중' 카드를 '통증이 생기면 그날 남은 경기는 쉬고, 아래 진료 신호 확인'과 '통증이 없을 때만 다음 경기 전 워밍업'으로 고쳐 페이지 전체의 '통증 시 그날 멈추기' 원칙과 일치합니다.",
+        "AHA 쿨다운(5~10분, 10~30초, 반동 없이), NHS 운동 후 스트레칭(약 5분, 15~20초), NHS 수분, CDC 수면 값을 표에 출처와 함께 정확히 옮겼습니다.",
+        "NHS 999 4항목·111 6항목과 주석이 원문 구조 그대로입니다.",
+        "메타데이터가 '입력값으로 루틴을 만들어 주는 계산기가 아닙니다'라고 기능을 정직하게 설명합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "세 상황 카드",
+          "reason": "이번 수정은 '연속 일정 중' 카드만 고쳤고, 입력이나 분기 없이 세 개의 짧은 고정 목록이라는 점은 그대로입니다. '다음 날 경기 있음/없음' 같은 분기나 기록 예시가 없습니다.",
+          "fix": "상황별로 다음 날 일정 분기나 간단한 기록표 예시를 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "페이지 전체",
+          "reason": "FAQ, 기록 예시, 더운 날 회복(질병관리청·NHS 열탈진 안내) 연결이 여전히 없고 각 항목이 한 줄입니다.",
+          "fix": "더운 날 경기 후 확인 사항(수분 플래너의 KDCA·NHS 문장 연결)과 짧은 FAQ를 추가하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 2,
+          "location": "슬러그·제목",
+          "reason": "URL은 'routine-generator'인데 실제는 고정 체크리스트라 검색 의도와 기능 사이 간격이 남습니다(제목·메타 설명은 정직하게 '고정 체크리스트'로 밝힘).",
+          "fix": "간단한 선택형 분기를 넣거나 슬러그 변경·리디렉션을 검토하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aha-warmup",
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "쿨다운 5~10분, 스트레칭 10~30초, 반동 없이, 강하지만 아프지 않게"
+          ]
+        },
+        {
+          "id": "nhs-stretch",
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "운동 후 스트레칭 약 5분, 각 15~20초, 엉덩이·허벅지 뒤·안쪽·앞쪽·종아리"
+          ]
+        },
+        {
+          "id": "nhs-water",
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "하루 6~8잔 참고치, 더운 환경·오래 운동·땀 시 더 마시기, 소변 맑은 연노란색"
+          ]
+        },
+        {
+          "id": "cdc-sleep",
+          "url": "https://www.cdc.gov/sleep/about/index.html",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "18~60세 7시간 이상, 같은 시간에 자고 일어나기, 오후·저녁 카페인 피하기"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "999 4항목·주석, 111 6항목"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "priorFixCheck": [
+        "완료: 연속 일정 카드 통증 문장을 그날 멈추기로 통일(1차 facts 2점 감점 해소)"
+      ],
+      "reviewNotes": [
+        "page.tsx metadata가 layout.tsx보다 우선하며 두 설명 모두 기능과 일치. 내부 링크 /utility/sleep-readiness-check, /utility/hydration-planner 존재.",
+        "통증 원칙: 카드 '그날 남은 경기는 쉬고', 우선순위 '그날은 플레이를 멈춥니다'로 일관.",
+        "1차 리뷰의 usefulness·depth·intent 감점 사유는 이번 수정 범위 밖이라 그대로 유지."
+      ]
+    },
+    {
+      "route": "/utility/hydration-planner",
+      "contentHash": "e55c91d222d25cbde04d1d5beb56aa9bfcaf5ec1f8cd1fb35fb70927ab2fd16d",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 'Call 999 now if' 열사병 8항목 전부를 '아래 중 하나라도 해당하면'으로 원문 구조대로 복원했고 헤더에 조건을 붙이지 않았으며 'Do not drive yourself to A&E'도 옮겼습니다.",
+        "질병관리청 문장(증상이 심하거나 의식이 없는 경우·특히 열사병 의심 시 즉시 119, 의식 없는 사람에게 음료 금지, 시원한 장소나 에어컨이 있는 실내로 이동, 낮 12시~오후 5시 야외 활동 자제)이 원문과 일치합니다.",
+        "2,000ml 이상 출력 시 '목표처럼 다 마시지 말 것'과 질병관리청 신장질환자 과다 섭취 주의를 대상 범위를 밝혀 함께 보여 주고, 항상 '나눠 챙길 어림값 + 소변 색' 안내를 둡니다.",
+        "출처 없던 나트륨 값을 제거하고 최저 구간 라벨을 '낮음'으로 고쳐 lib·표·화면이 일치합니다.",
+        "NHS 열탈진 증상 9가지와 식히는 방법(이온음료·경구수액 가능, 30분 안에 나아지기 시작)을 원문대로 옮겼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "계산 방식 (편집 공식) 표",
+          "reason": "경기 전·시간당·회복 ml 값 전체가 여전히 출처 없는 편집 공식입니다(라벨은 분명). 같은 사이트가 연 Mayo Clinic 페이지에 ACSM 기반 경기 전·중·후 물 섭취 안내가 있는데도 공식 값과 비교하지 않아, 시간당 최대 1,100ml처럼 그 안내의 상단(15~20분마다 118~237ml)을 넘는 출력이 근거 대조 없이 나옵니다.",
+          "fix": "공식 기관 수치(예: Mayo Clinic이 소개한 ACSM 안내)를 열어 인용해 비교 행을 두거나, 시간당 상한을 그 범위에 맞추세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "시간당 추정값 카드의 '땀 손실 추정'",
+          "reason": "땀 손실 추정이 실제 땀이 아니라 마실 양 공식(시간당 물 × 시간 × 1.15)에서 다시 계산되는 순환 구조이고, 경기 전후 체중을 재서 자기 땀을 반영하는 방법이 없습니다(1차 지적, 이번에 반영 안 됨).",
+          "fix": "출처를 연 경우에만 경기 전후 체중 변화로 개인 땀 손실을 어림하는 방법(예: Mayo Clinic의 체중 감소분당 수분 안내)을 안내하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "999 열사병 8항목과 'Do not drive yourself to A&E'",
+            "111: 열탈진 증상을 처치하기 어렵거나 조언이 필요할 때",
+            "열탈진 증상 9가지, 식히는 4단계, 이온음료·경구수액, 30분 안 회복"
+          ]
+        },
+        {
+          "id": "nhs-water",
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "6~8잔 참고치, 소변 맑은 연노란색, 땀 흘렸다면 더 마시기, 물이 잃은 수분을 채우는 가장 좋은 방법"
+          ]
+        },
+        {
+          "id": "kdca-heat",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=122",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "증상이 심하거나 의식이 없는 경우(특히 열사병 의심 시) 즉시 119",
+            "의식 없는 환자에게 음료 금지(기도 막힘)",
+            "시원한 장소나 에어컨이 있는 실내로 이동",
+            "낮 12시~오후 5시 야외 활동 자제",
+            "신장질환자: 한꺼번에 많은 물 → 부종·저나트륨혈증",
+            "갈증 없어도 규칙적으로 물"
+          ]
+        },
+        {
+          "id": "mayo-eating-exercise",
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045506",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "(대조용) ACSM 기반 운동 중 15~20분마다 118~237ml — 페이지는 인용하지 않음"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "priorFixCheck": [
+        "완료: NHS 999 열사병 8항목 복원(1차 거부권 해소)",
+        "완료: 큰 출력 경고와 소변 색 안내",
+        "완료: 최저 라벨 '낮음'",
+        "완료: 나트륨 값 제거",
+        "완료: '경기 후 회복' 표기 풀어 쓰기, aria-pressed, NHS 이온음료·물 정보, 공식 안내 상단 배치",
+        "미완료(감점 유지): 순환 땀 추정 보완"
+      ],
+      "reviewNotes": [
+        "calculateHydration을 손계산으로 확인: 70kg·240분·32°C·높음·많음 → 시간당 1,100ml, 경기 중 4,400ml, 땀 5.1L, 회복 6,375ml, 경고 표시. 표의 '1.2L → 1,500ml' 예시 일치. 기본값(70kg·90분·24°C·보통·보통)은 경기 중 1,152ml·회복 1,625ml로 경고 없음.",
+        "999 목록 대조: NHS는 'You or someone else have signs of heatstroke, including:' 아래 8항목을 둡니다. 페이지의 '하나라도 해당하면' 번역은 이 구조에서 진료 기준을 좁히거나 넓히지 않습니다. '30분 쉬고·식히고·마셔도 여전히 좋지 않다', '숨이 빠르거나 숨이 차다', '발작이나 경련' 복원 확인.",
+        "NHS 111 문장은 '의료기관에 문의(NHS는 영국의 111 상담을 안내)'로 옮겨 원문 조건(처치하기 어렵거나 조언이 필요할 때)을 유지.",
+        "UTILITY_ESTIMATE_VERSION 변경으로 serve-velocity-calculator 화면 버전 문자열도 바뀌지만 계산은 바뀌지 않음.",
+        "강도·땀 버튼에 aria-pressed 추가. 버튼 묶음 라벨이 role=group으로 연결되지는 않지만 감점할 정도는 아니라고 판단."
+      ]
+    },
+    {
+      "route": "/utility/calorie-calculator",
+      "contentHash": "8635cf059fa0f66a4942702d5dd0654eb697f97099f0ab2ea30cacc2ab6af8f5",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 100,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "편집 METs를 없애고 Compendium 스포츠 페이지의 테니스 6개 행(15675 6.8, 15676 8.0, 15680 6.0, 15685 4.5, 15690 8.0, 15695 5.0 추정치)을 그대로 골라 쓰게 해, 화면 숫자와 출처가 정확히 일치합니다.",
+        "15695가 Compendium에서 추정치(빨간 표시)라는 점과 두 복식 행의 차이를 페이지가 설명하지 않는다는 점까지 정직하게 밝혔습니다.",
+        "예시(70kg·60분 단식 560, 복식 315·420kcal)가 계산기에서 실제로 고를 수 있는 값이며 계산 결과와 일치합니다.",
+        "'식사량을 줄이거나 먹은 만큼 운동으로 갚는 기준으로 쓰지 마세요'와 섭식 걱정 시 상담 안내가 있어 제한적 식사 조언이 없습니다.",
+        "코트 시간과 실제 랠리 시간 입력 안내, aria-pressed 선택 버튼이 추가됐습니다."
+      ],
+      "deductions": [],
+      "sources": [
+        {
+          "id": "compendium-sports",
+          "url": "https://pacompendium.com/sports/",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "테니스 6개 행 코드·METs·설명",
+            "15695는 추정치로 표시",
+            "2024 Adult Compendium of Physical Activities(페이지 하단 표기)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "priorFixCheck": [
+        "완료: METs를 Compendium 행으로 교체",
+        "완료: 예시를 고를 수 있는 값으로",
+        "완료: 코트 시간 vs 실제 랠리 시간 안내",
+        "완료: aria-pressed"
+      ],
+      "reviewNotes": [
+        "kcal = 체중 × 시간(h) × METs 산식은 도구 공식으로만 제시되고 특정 출처 문장으로 귀속하지 않아 문제없음. lib calculateCalories는 변경 없음(체중 20~300, 1~720분, METs 1~20 검증).",
+        "layout.tsx 메타 설명이 실제 입력(Compendium 항목 선택)과 일치. 체중 감량 목표·식단 처방 없음.",
+        "버전 문자열은 수분 플래너 lib 변경에 따라 v2-20261225로 표시됨(두 항목 동시 적용 필요, 적용 확인)."
+      ]
+    },
+    {
+      "route": "/utility/sleep-readiness-check",
+      "contentHash": "27fda218cff2d56bdcee7c9431c9e57acfb446b9173b7d0089c20eec72f82b4c",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "수면 7시간 미만이면 최대 79점, 5시간 미만이면 최대 59점 상한을 넣어, 0.1시간 단위 40,250개 조합 직접 실행에서 짧은 수면에 '평소 강도'가 나오는 경우가 0건입니다.",
+        "7시간은 CDC 성인 권장 최솟값, 5시간은 편집 기준이라고 표에 구분했고 CDC 연령별 권장(18~60세 7시간 이상, 61~64세 7~9, 65세 이상 7~8)을 정확히 옮겼습니다.",
+        "설명 없던 '오늘 경기 일정' +4점을 없애고 그 사실을 명시했으며, 3일 기록표 예시 첫 줄(6시간·73점)이 실제 계산값과 일치합니다.",
+        "NHS 'See a GP if' 3항목을 '아래 중 하나라도'로, CDC 수면 습관 3가지와 NHS 6시간·1시간 문장을 원문대로 옮겼습니다.",
+        "layout.tsx와 page.tsx 설명이 같은 문장으로 통일됐습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'오늘 추천' 카드의 오늘 연습 제안",
+          "reason": "입력이 유효하지 않으면 점수는 0, 상태는 '입력 오류'로 바뀌지만 '오늘 연습 제안' 문장(focus)은 잘못된 입력으로 계산한 원래 점수 기준으로 계속 표시됩니다. 예: 수면 시간 20시간(범위 밖)·다른 입력 양호 → 점수 0·'입력 오류'인데 제안은 '평소 연습이나 게임'으로 나와 서로 어긋납니다.",
+          "fix": "inputsValid가 false이면 focus도 '입력을 확인하세요' 같은 문구로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc-sleep",
+          "url": "https://www.cdc.gov/sleep/about/index.html",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "연령별 권장 수면 시간표",
+            "같은 시간에 자고 일어나기, 잠자기 최소 30분 전 전자기기 끄기, 오후·저녁 카페인 피하기",
+            "잠에 문제가 있으면 의료진과 상담"
+          ]
+        },
+        {
+          "id": "nhs-insomnia",
+          "url": "https://www.nhs.uk/conditions/insomnia/",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "See a GP if 3항목",
+            "잠자기 최소 6시간 전 술·차·커피 피하기, 최소 1시간 전 긴장 풀기"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "priorFixCheck": [
+        "완료: 짧은 수면 상한(1차 facts 감점 해소)",
+        "완료: 경기 일정 규칙 제거·설명",
+        "완료: 3일 기록표",
+        "완료: layout 설명 통일"
+      ],
+      "reviewNotes": [
+        "점수식 재계산: 예시 6시간·질 3·피로 3·스트레스 4·카페인 없음 = 20+24+15+8+6 = 73(상한 79 이하). 7시간 이상 최댓값 100.",
+        "통증 원칙: '점수와 상관없이 경기 중 통증이 생기면 그날은 플레이를 멈추세요', 상태 라벨 '(통증 없을 때)'로 일관.",
+        "CDC 13~17세 권장은 8~10시간이라 청소년에게 7시간 상한은 느슨하지만, 페이지가 '성인' 기준임을 분명히 밝혀 감점하지 않음. 청소년 사용 시 안내 한 줄 추가를 권장.",
+        "NHS GP 목록을 '먼저 습관을 바꾸고 그다음 진료'로 바꾸지 않았음을 확인(any one 유지)."
+      ]
+    },
+    {
+      "route": "/utility/junior-development-roadmap",
+      "contentHash": "ddbc3c56ed12dd8db644413211e1e9278257cd528656adcdf1155f42732d6e6d",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 전자 연락 기준을 원문 범위(부모·법적 보호자, 다른 성인 가족, 같은 프로그램·대회의 다른 성인 중 한 명)로 고쳤고, 업무 관련 내용·응급 외 연락 중단 요청까지 원문과 일치합니다.",
+        "번아웃 목록 안내, 체중·체형과 생리 항목, '몸이 걱정될 때' 섹션이 모두 '훈련 조정보다 의료진 상담이 먼저'로 같은 순서를 씁니다.",
+        "USTA의 '즉시 지역 당국 신고'와 찾기쉬운 생활법령정보의 특례법 제10조 신고처(시·도, 시·군·구, 수사기관)를 페이지 원문 범위대로 옮겼고, 페이지에 없는 번호를 지어내지 않았습니다.",
+        "AAP 주간 훈련 시간 원칙, 주 1~2일 휴식, 연 2~3개월 휴식(1개월 단위 분할 가능), 수면·영양, 재미 최우선, 즉시 목소리 내기 문장이 원문과 일치합니다.",
+        "h1·메타 제목이 '훈련량·휴식·지도 환경 점검표'를 앞세우고 첫 문단에서 단계별 프로그램이 아님을 밝혀 기대 차이를 줄였습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "출처와 한계 > 마지막 항목",
+          "reason": "출처 목록이 AAP, USTA, 찾기쉬운 생활법령정보 세 개로 늘었는데 마지막 문장이 '두 자료 모두 테니스 기술 순서나 연령별 대회 출전 횟수는 정하지 않습니다'라고 남아 어떤 두 자료인지 모호합니다.",
+          "fix": "'AAP와 USTA 자료 모두'처럼 대상을 밝히세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aap-overtraining",
+          "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/pages/too-much-too-soon-overtraining.aspx",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "A good general rule: 주간 훈련 시간 ≤ 나이",
+            "주 1~2일 휴식, 연 2~3개월 휴식, 1개월 단위 분할 가능",
+            "수면·영양으로 회복",
+            "재미가 1순위, 어린 아이 결과 강조 피하기",
+            "섭식장애·생리 거르기 주의",
+            "학대 의심 시 speak up immediately",
+            "진료 대체 불가 고지, Council on Sports Medicine and Fitness, 2024-07-26"
+          ]
+        },
+        {
+          "id": "usta-safeplay",
+          "url": "https://www.usta.com/en/home/safe-play/safe-play-policy-highlights-for-parents-and-players.html",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "1:1 상호작용은 관찰·중단 가능한 장소",
+            "전자 연락 참조 범위와 전문적 내용, 부모의 중단 요청",
+            "개인 레슨 부모 등 참관 허용",
+            "차량 단독 탑승 금지와 예외(응급, 이동마다 사전 서면 동의 등)",
+            "아동 학대 의심 시 즉시 지역 당국 신고"
+          ]
+        },
+        {
+          "id": "easylaw-report",
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1125/2-1-1-14/parsed/content.view.html",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "특례법 제10조: 누구든지 시·도, 시·군·구 또는 수사기관에 신고할 수 있음"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "priorFixCheck": [
+        "완료: USTA 전자 연락 범위",
+        "완료: 번아웃 목록 행동 안내를 의료진 상담 먼저로 통일",
+        "완료: 학대 신고처 안내",
+        "완료: h1·메타·첫 문단 점검표 강조"
+      ],
+      "reviewNotes": [
+        "see-a-doctor 문장 대조: AAP 진료 대체 불가 문장 원문 일치. 통증 시 그날 중단은 'TennisFriends 편집 원칙'으로 표시. 섭식·생리·번아웃 시 의료진 상담 먼저는 귀속 없는 권고로 표시(AAP는 '주의하라'까지). 진료를 늦추는 범위 오류 없음.",
+        "USTA 차량 예외: 원문상 서면 동의는 단독 탑승 금지를 푸는 예외이며 페이지 표현('응급 상황, 이동마다 미리 받은 부모의 서면 동의 등 예외')과 맞음.",
+        "출처 목록의 USTA 제목 'Proactive Policy Highlights for Participants'는 페이지 <title>('Safe Play Policy Highlights for Parents and Players')과 다름 — 본문 제목일 수 있어 감점하지 않았으나 페이지 제목에 맞추길 권장.",
+        "부모를 배제하는 지도 방식에 대한 경고가 있어 아이를 부모와 떼어 놓는 조언 없음. 내부 링크 /utility/goal-setting, /utility/focus-training 존재."
+      ]
+    },
+    {
+      "route": "/utility/nutrition-guide",
+      "contentHash": "ea5cb246bc2f72970b8456f3b65024ecf659be440d482c2161fb590e8bcf5def",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 100,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "기록표를 1~4회차로 늘려 본문의 '4번 정도'와 맞추고, 화면에서 입력되지 않으니 인쇄하거나 옮겨 적으라는 안내를 넣었습니다.",
+        "Mayo Clinic의 시간 출발점(큰 식사 3~4시간 전, 가벼운 식사·간식 1~3시간 전, 운동 후 가능하면 2시간 안 탄수화물·단백질)과 '사람마다 다르니 경험에 맞추라'는 문장을 원문대로 옮겼습니다.",
+        "섭식장애 섹션을 NHS 증상 7가지 전체와 'GP를 가능한 한 빨리' 원문 기준으로 바꿔 tennis-diet 페이지와 일치합니다.",
+        "Eatwell Guide(전분 바탕, 과일·채소 5회분, 6~8컵, 주스·스무디 150ml, 영양사 상담)와 공동 입장문의 '등록 영양사 의뢰' 문장이 원문과 일치하며 섭취량 숫자를 지어내지 않았습니다."
+      ],
+      "deductions": [],
+      "sources": [
+        {
+          "id": "nhs-eatwell",
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "전분 탄수화물 바탕, 과일·채소 5회분, 단백질·유제품",
+            "6 to 8 cups or glasses a day",
+            "주스·스무디 합계 150ml",
+            "특별한 식이 요구 시 등록 영양사",
+            "2세 미만 비적용"
+          ]
+        },
+        {
+          "id": "mayo-eating-exercise",
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045506",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "큰 식사 3~4시간 전, 작은 식사·간식 1~3시간 전, 운동 후 2시간 안 탄수화물·단백질",
+            "Let experience be your guide"
+          ]
+        },
+        {
+          "id": "nhs-eating-disorders",
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/eating-disorders/overview/",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "증상 7가지",
+            "If you think you may have an eating disorder, see a GP as soon as you can",
+            "친구나 가까운 사람과 함께 진료",
+            "Page last reviewed 23 January 2024"
+          ]
+        },
+        {
+          "id": "position-stand-2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26917108/",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "Athletes should be referred to a registered dietitian/nutritionist for a personalized nutrition plan"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "priorFixCheck": [
+        "완료: 기록표 4회차·옮겨 적기 안내",
+        "완료: 경기 전후 시간 출발점(Mayo)",
+        "추가: 섭식장애 목록 tennis-diet와 통일"
+      ],
+      "reviewNotes": [
+        "see-a-doctor 문장 대조: NHS GP 문장 원문 일치, 증상 목록은 7개 전체라 조건을 좁히지 않음. '국내에서는 가까운 의원' 문장은 귀속 없는 권고.",
+        "라우트 밖 후속(감점 없음, 1차와 동일): 옛 /utility/nutrition-guide/test·/result가 여전히 존재하며 test 페이지에 '체중 감량' 목표 선택지가 있고, src/data/blog-content/part5-scheduled.ts:530이 /utility/nutrition-guide/test로 링크합니다. 이 페이지는 두 경로를 링크하지 않지만, 병합 전 삭제·리디렉션 또는 수정과 블로그 링크 교체를 강하게 권합니다.",
+        "내부 링크 /utility/hydration-planner 존재. 출처 확인일 표기(2026-12-25)는 실제 확인 시점과 맞음."
+      ]
+    },
+    {
+      "route": "/utility/tennis-diet",
+      "contentHash": "1e1d13037d54950e9827679b6eaae29573997719c7611e809dfe0133b24c6f8a",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "h1·배지·메타를 '하루 에너지 소비 추정'으로 바꾸고 '목표 아님' 라벨을 결과 카드에 붙여, 처방 식단처럼 읽히던 문제가 해소됐습니다.",
+        "탄수화물·단백질·지방 그램을 작은 '참고용 환산값 (목표 아님)' 상자로 줄이고 맞춰 먹을 필요가 없다고 밝혔습니다.",
+        "PubMed 초록 문장을 '정상 대상자 239명', '영양 결핍 환자에게는 믿기 어렵다'로 원문 그대로 옮기고, 계수 원문을 확인하지 못했다는 한계를 정직하게 적었습니다.",
+        "NHS 섭식장애 증상 7가지 전체와 'GP를 가능한 한 빨리', '친구와 함께' 문장을 원문대로 옮겨 상담 기준을 좁히지 않습니다.",
+        "나이 입력 min=18과 레이블 '(18세 이상)'이 실제 검증과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "입력 정보 > 성별·일상 활동량·주간 테니스 빈도 Select",
+          "reason": "세 Select의 Label에 htmlFor가 없고 SelectTrigger에 id나 aria-label도 없어, 스크린리더가 '남성', '보통' 같은 현재 값만 읽고 무엇을 고르는 칸인지 알려 주지 않습니다(같은 배치의 가격 비교 페이지는 aria-label을 붙임).",
+          "fix": "각 SelectTrigger에 aria-label(예: '성별')을 붙이거나 Label htmlFor와 trigger id를 연결하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "pubmed-hb-reevaluated",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6741850/",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "obtained in 239 normal subjects",
+            "accurately predict REE in normally nourished individuals but are unreliable in the malnourished patient"
+          ]
+        },
+        {
+          "id": "nhs-eatwell",
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "전분 탄수화물 바탕, 과일·채소, 단백질 식품, 유제품 또는 대체품"
+          ]
+        },
+        {
+          "id": "nhs-eating-disorders",
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/eating-disorders/overview/",
+          "official": true,
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "증상 7가지, GP 상담, 친구와 동행"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "priorFixCheck": [
+        "완료: '성인' 삭제",
+        "완료: 섭식장애 문장 원문 기준(의심되면 상담)",
+        "완료: 1984 귀속 삭제·미확인 명시",
+        "완료: h1·배지 변경",
+        "완료: 그램 카드 축소·목표 아님 라벨",
+        "완료: 나이 min 18"
+      ],
+      "reviewNotes": [
+        "계산 로직 변경 없음 확인(BMR 계수·활동 배수·테니스 보정·50/25/25). 화면 공식 설명이 코드와 일치.",
+        "BMR 계수(88.362 등)는 1984년 재검토판 값으로 알려져 있으나 페이지가 이를 귀속하지 않고 '원문 미확인'이라고 밝혀, 1차 리뷰가 제시한 두 해법 중 하나를 따른 것으로 보고 출처 감점을 해소함.",
+        "체중 감량 목표·식사 제한 계획 없음. 에너지 추정치는 '목표 아님'으로 두 곳 이상 표시.",
+        "라우트 밖 후속(감점 없음): /utility 목록 카드의 '맞춤 영양 계산과 식단 추천', 기능 표기 '체중 목표'는 이번 범위 밖으로 남아 있음(1차 지적)."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T13:57:39+09:00",
+  "postReviewEdits": []
+}

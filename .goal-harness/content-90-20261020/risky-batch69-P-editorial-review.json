@@ -1,0 +1,139 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T14:07:12+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "Batch 69 further fix re-review (proposal-FIXP.json applied in /home/claude/tennis_friends, branch content/risky-batch-69): /utility/price-comparison (page.tsx, layout.tsx), /utility/serve-velocity-calculator (page.tsx, layout.tsx, src/lib/utility-estimates.ts calculateServeVelocity·UTILITY_ESTIMATE_VERSION)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: 법제처 찾기쉬운 생활법령정보 csm/835/4-2-1-14 본문(판매자와 협의 문장, '소비자상담을 원하는 경우 1372 소비자상담센터를 이용할 수 있습니다.', 국번없이 1372, www.ccn.go.kr 문장과 □/○ 제목 순서), 같은 내용의 CnpClsMain 본문 페이지(제목 '인터넷 쇼핑 > 반품 및 환불하기 > 분쟁해결 하기 > 소비자 분쟁해결', 2026-10-15 기준), www.ccn.go.kr 홈페이지(제목 '소비자상담네트워크'만 보이고 1372 문구 없음), ITF 2026 Rules of Tennis PDF Rule 1(23.77m·8.23m·6.40m·센터 마크·복식 10.97m)과 Rule 16(서버 위치). WebFetch는 일부 문장을 125자 인용 제한으로 나눠 주었음. 열지 못한 출처 없음. 계산은 python으로 산술 검증, 코드·diff는 읽기 전용으로 확인. 참고: proposal-FIXP.json createdAt(14:10 +09:00)은 이 검토 시각(14:07 KST)보다 늦은 미래 시각으로 적혀 있음.",
+  "items": [
+    {
+      "route": "/utility/price-comparison",
+      "contentHash": "996d88fdca335559af56ec38ae4f0e80fc64d1ad7f7ceca621b0b386c4cf23a4",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 100,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "새 카드 '결제 뒤 판매처와 해결되지 않을 때'의 문장(판매자와 먼저 협의, 상담이 필요하면 1372 소비자상담센터, 국번 없이 1372, 인터넷 상담 www.ccn.go.kr)이 법제처 찾기쉬운 생활법령정보 원문과 일치합니다.",
+        "가격·수수료·할인·처리 기간을 하나도 사실로 단정하지 않고, 쇼핑몰 가격을 불러오지 않으며 새로고침하면 사라진다는 도구의 실제 동작을 그대로 밝힙니다.",
+        "'목록이 새로고침하면 사라지니 결제 정보를 캡처·메모로 남기라'는 팁이 코드(상태만 쓰고 저장하지 않음)와 맞는 도구 사실 기반 조언입니다.",
+        "계산식 설명(최종 예상액 = 상품가 + 배송비 − 할인액, 0원 하한, 단위당 최종가 = 최종 예상액 ÷ 수량, 원 단위 반올림)이 finalPrice·unitPrice·formatPrice 코드와 정확히 같습니다.",
+        "메타 설명이 도구 기능(직접 입력값으로 최종 결제 예상액·단위당 최종가 계산, 가격 불러오기 없음)만 설명합니다."
+      ],
+      "deductions": [],
+      "sources": [
+        {
+          "id": "easylaw-835-14",
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/835/4-2-1-14/parsed/content.view.html",
+          "official": true,
+          "checkedAt": "2026-12-25T14:07:12+09:00",
+          "claims": [
+            "'소비자상담을 원하는 경우 1372 소비자상담센터를 이용할 수 있습니다.'",
+            "'전화상담 : 전국 어디서나 국번없이 1372번 (공정거래위원회 소비자상담센터)'",
+            "'인터넷 상담 : www.ccn.go.kr(공정거래위원회 소비자상담센터 홈페이지)'",
+            "□ 직접해결 > ○ 판매자와 협의: '소비자는 피해사실 등을 사업자에게 알리고 … 보상 여부를 협의할 수 있습니다.'"
+          ]
+        },
+        {
+          "id": "easylaw-835-main",
+          "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=835&ccfNo=4&cciNo=2&cnpClsNo=1",
+          "official": true,
+          "checkedAt": "2026-12-25T14:07:12+09:00",
+          "claims": [
+            "같은 내용의 본문 페이지 제목: '인터넷 쇼핑 > 반품 및 환불하기 > 분쟁해결 하기 > 소비자 분쟁해결', '이 정보는 2026년 10월 15일 기준으로 작성된 것입니다.' — 1372·www.ccn.go.kr 문장 교차 확인"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "priorFixCheck": [
+        "유지: 빈 목록 요약 카드 '-'",
+        "유지: 수량·단위당 최종가 열과 정렬",
+        "유지: 감사 필수 문자열(쇼핑몰 가격을 불러오지 않으며 / 모두 직접 입력한 값 / 새로고침하면 사라집니다)"
+      ],
+      "reviewNotes": [
+        "참고 자료 링크 문구 '인터넷 쇼핑몰 소비자분쟁 해결'은 생활법령정보의 실제 제목 '인터넷 쇼핑 > … > 소비자 분쟁해결'을 풀어 쓴 것입니다. 링크 주소와 내용은 맞으므로 감점하지 않았으나, 다음 수정 때 '인터넷 쇼핑 – 소비자 분쟁해결'처럼 원래 제목으로 맞추기를 권합니다.",
+        "www.ccn.go.kr 홈페이지 자체는 '소비자상담네트워크' 제목만 보였고 1372 문구는 보이지 않았습니다. 페이지는 이 주소를 링크하지 않고 생활법령정보가 안내한 주소를 텍스트로만 적었으므로 문제없습니다.",
+        "새 탭으로 열리는 외부 링크에 새 탭 안내가 없지만 이전 검토와 같은 기준으로 감점하지 않았습니다.",
+        "라우트 밖 후속(감점 없음): src/app/utility/page.tsx 목록 카드가 이 도구를 '다양한 온라인 스토어 가격 비교·최저가 구매', 기능 '스토어 연동·할인 정보'로 소개합니다. 도구에는 스토어 연동이 없으므로 병합 전 수정 권장."
+      ]
+    },
+    {
+      "route": "/utility/serve-velocity-calculator",
+      "contentHash": "091e648ad7b2c5f9095202d39ffa3f3b8f36ae9fdedbb8ac516c93c301c02fee",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "화면의 세 산식(구간 평균 속도 = 거리 ÷ 시간 × 3.6, 편집 보정값 = 평균 속도 + max(0, 높이 − 2.3) × 4 + 각도 × 0.8, 구분 경계 170/140/110)과 반올림 방식이 calculateServeVelocity 코드와 정확히 같습니다.",
+        "보정 비율과 구분 경계가 출처 없는 편집부 추정 규칙이고 NTRP 등 공식 레벨과 관계없으며 레이더 측정값이 아니라는 점을 본문·카드 라벨·메타 설명에 모두 밝힙니다.",
+        "ITF 규칙 제1조 치수(23.77m, 8.23m, 서비스 라인 6.40m)가 원문과 일치하고, 표의 11.89m·18.29m·18.74m는 편집부 계산이라고 표시돼 있으며 산술도 맞습니다(11.885, 18.285, √(18.285²+4.115²)=18.742).",
+        "프레임 계산 예(150 ÷ 240 = 0.625초)와 한 프레임 오차 예(18.5m/0.62초 ≈ 107km/h → 약 102~114km/h)가 산술적으로 정확해 측정 방법 선택에 실질적으로 도움이 됩니다.",
+        "범위 밖 입력이면 0 km/h 결과 카드를 숨기고 role='alert' 오류 문구만 보여 주어, 잘못된 값이 결과처럼 보이는 문제가 해소됐습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "거리 잡기: 코트 규격 활용 > 표 아래 문단 첫 문장",
+          "reason": "'실제로 서는 위치는 센터 마크 옆이고'를 사실처럼 적었지만, ITF 규칙 제16조는 서버가 베이스라인 뒤, 센터 마크와 사이드라인의 가상 연장선 사이에 서도록 정할 뿐 센터 마크 옆으로 한정하지 않습니다(복식 등에서는 더 바깥에 섭니다). 또 서버는 베이스라인 '뒤'에 서므로 실제 거리가 표보다 길어진다는 점이 빠져 있습니다.",
+          "fix": "'서버는 베이스라인 뒤, 센터 마크와 사이드라인 사이 어디서든 설 수 있고(단식에서는 대개 센터 마크 가까이), 공은 대개 서비스 라인보다 앞에서 바운드하며…'처럼 고치고, 근거를 쓰려면 ITF 규칙 제16조를 참고 자료에 함께 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "입력값 > '발사 각도 (도, 참고 구분에만 반영)'",
+          "reason": "발사 각도의 기준(수평 기준 위쪽이 양수인지, 아래쪽이 양수인지)을 설명하지 않아 사용자가 같은 서브를 양수로도 음수로도 넣을 수 있고, 각도 × 0.8 보정 때문에 참고 구분이 달라집니다.",
+          "fix": "입력 라벨이나 입력 범위 안내에 '수평보다 위로 향하면 +, 아래로 향하면 −' 같은 부호 기준을 한 줄 추가하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "결과 카드 묶음(aria-live='polite')",
+          "reason": "aria-live 영역이 첫 결과와 함께 처음 화면에 붙기 때문에, 대부분의 화면 읽기 프로그램은 '속도 계산'을 처음 눌렀을 때 결과를 읽어 주지 않습니다(이후 입력 변경만 알림).",
+          "fix": "aria-live 영역(빈 컨테이너)을 showResult와 상관없이 항상 렌더링하고, 그 안에 결과 카드를 넣도록 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026-r1",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T14:07:12+09:00",
+          "claims": [
+            "Rule 1: '78 feet (23.77 m) long and, for singles matches, 27 feet (8.23 m) wide'",
+            "Rule 1: 서비스 라인 '21 feet (6.40 m) from each side of the net, parallel with the net'",
+            "Rule 1: 'Each baseline shall be divided in half by a centre mark, 4 inches (10 cm) in length'",
+            "(감점 근거) Rule 16: 서버는 'behind … the baseline and within the imaginary extensions of the centre mark and the sideline'에 선다"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "산술 검증: 23.77 ÷ 2 = 11.885(약 11.89m), 11.885 + 6.40 = 18.285(약 18.29m), √(18.285² + 4.115²) = 18.742(약 18.74m). 18.5 ÷ 0.62 × 3.6 = 107.4, 18.5 ÷ (0.62 + 1/30) × 3.6 = 101.9, 18.5 ÷ (0.62 − 1/30) × 3.6 = 113.5 — 모두 화면 값과 일치.",
+        "'공의 속도는 날아가는 동안 일정하지 않다', '스피드건·중계 화면 속도는 측정 방식이 다르다'는 출처 없는 일반 설명이지만 수치를 단정하지 않고 비교를 삼가라는 주의 문장이라 감점하지 않았습니다.",
+        "utility-estimates.ts의 이번 변경(버전 문자열 v2, calculateHydration 나트륨 제거)은 서브 산식에 영향이 없음을 diff로 확인했습니다.",
+        "건강·의료 문장, FAQ, SoftwareApplicationSchema 없음 — 진료 권고 대조 대상 없음.",
+        "메타 설명 137자로 구글 160자 안에 들어가며 도구 기능과 일치합니다.",
+        "라우트 밖 후속(감점 없음): src/app/utility/page.tsx 목록 카드가 '서브 속도를 측정하고 개선 방법을 제시', 기능 '속도 측정·궤적 분석·회전 분석·개선 가이드'로 소개하지만 도구에는 궤적·회전 분석과 개선 가이드가 없습니다. 블로그 글 몇 곳(part24 '세컨서브 안정 구간을 확인', part23 '서브 스피드와 안정성을 점검')도 도구가 하지 않는 기능을 암시하므로 병합 전 수정 권장."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T14:07:12+09:00",
+  "postReviewEdits": []
+}

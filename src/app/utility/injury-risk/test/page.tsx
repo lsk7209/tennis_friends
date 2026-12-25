@@ -20,7 +20,7 @@ export default function InjuryRiskTest() {
   const [formData, setFormData] = useState<Partial<InjuryRiskInput>>({});
   
   const steps = [
-    { title: '기본 정보', description: '나이와 성별을 입력해주세요' },
+    { title: '기본 정보', description: '나이대를 선택해주세요' },
     { title: '플레이 환경', description: '플레이 빈도와 시간을 알려주세요' },
     { title: '경험과 이력', description: '테니스 경험과 부상 이력을 확인해주세요' },
     { title: '준비 운동', description: '워밍업과 쿨다운 루틴을 알려주세요' },
@@ -40,15 +40,6 @@ export default function InjuryRiskTest() {
         { value: 45, label: '40-49세' },
         { value: 55, label: '50-59세' },
         { value: 65, label: '60세 이상' }
-      ]
-    },
-    {
-      id: 'gender',
-      question: '성별을 선택해주세요',
-      type: 'radio',
-      options: [
-        { value: 'male', label: '남성' },
-        { value: 'female', label: '여성' }
       ]
     },
     {
@@ -76,25 +67,25 @@ export default function InjuryRiskTest() {
     },
     {
       id: 'experience',
-      question: '테니스 경험 수준은?',
+      question: '테니스 구력은 얼마나 되나요?',
       type: 'radio',
       options: [
-        { value: 'beginner', label: '초보자 (1년 미만)' },
-        { value: 'intermediate', label: '중급자 (1-3년)' },
-        { value: 'advanced', label: '고급자 (3-5년)' },
-        { value: 'expert', label: '전문가 (5년 이상)' }
+        { value: 'beginner', label: '구력 1년 미만' },
+        { value: 'intermediate', label: '구력 1-3년' },
+        { value: 'advanced', label: '구력 3-5년' },
+        { value: 'expert', label: '구력 5년 이상' }
       ]
     },
     {
       id: 'previousInjuries',
-      question: '이전에 겪은 부상이 있다면? (복수 선택 가능)',
-      type: 'checkbox',
+      question: '이전에 겪은 부상 중 가장 신경 쓰이는 하나를 골라주세요',
+      type: 'radio',
       options: [
         { value: 'tennis-elbow', label: '테니스 엘보우' },
         { value: 'shoulder', label: '어깨 부상' },
         { value: 'knee', label: '무릎 부상' },
         { value: 'ankle', label: '발목 부상' },
-        { value: 'back', label: '허리 부상' },
+        { value: 'back', label: '허리 부상 (점수에는 더하지 않고 안내만 표시)' },
         { value: 'none', label: '부상 이력 없음' }
       ]
     },
@@ -151,8 +142,11 @@ export default function InjuryRiskTest() {
     }
   ];
 
-  const progress = Math.round(((currentStep + 1) / steps.length) * 100);
+  // 질문(10개)을 화면 상단의 단계 묶음(steps)에 연결합니다.
+  const stepIndexByQuestion = [0, 1, 1, 2, 2, 3, 3, 4, 4, 4];
+  const progress = Math.round(((currentStep + 1) / questions.length) * 100);
   const currentQuestion = questions[currentStep];
+  const currentStepInfo = steps[stepIndexByQuestion[currentStep] ?? steps.length - 1];
 
   const handleAnswer = (value: string) => {
     const nextFormData = {
@@ -169,7 +163,13 @@ export default function InjuryRiskTest() {
       setCurrentStep(prev => prev + 1);
     } else {
       // 모든 질문 완료 - 결과 계산
-      const result = calculateInjuryRisk(nextFormData as InjuryRiskInput);
+      const injury = nextFormData.previousInjuries as unknown;
+      const input = {
+        ...nextFormData,
+        age: Number(nextFormData.age),
+        previousInjuries: Array.isArray(injury) ? injury.map(String) : [String(injury ?? 'none')],
+      } as InjuryRiskInput;
+      const result = calculateInjuryRisk(input);
       
       // 결과 페이지로 이동
       const params = new URLSearchParams();
@@ -220,7 +220,7 @@ export default function InjuryRiskTest() {
               안전한 테니스를 위한 체크
             </h1>
             <p className="text-gray-600 text-sm">
-              {steps[currentStep].title}: {steps[currentStep].description}
+              {currentStepInfo.title}: {currentStepInfo.description}
             </p>
           </div>
 
@@ -228,7 +228,7 @@ export default function InjuryRiskTest() {
           <div className="mb-4">
             <div className="flex justify-between items-center mb-1">
               <span className="text-xs font-medium text-gray-700">
-                단계 {currentStep + 1} / {steps.length}
+                질문 {currentStep + 1} / {questions.length}
               </span>
               <span className="text-xs font-medium text-gray-700">
                 {Math.round(progress)}% 완료
@@ -282,7 +282,7 @@ export default function InjuryRiskTest() {
                   </Button>
 
                   <div className="flex items-center gap-1">
-                    {steps.map((_, index) => (
+                    {questions.map((_, index) => (
                       <div
                         key={index}
                         className={`w-2 h-2 rounded-full transition-all duration-300 ${
@@ -311,17 +311,17 @@ export default function InjuryRiskTest() {
       <section className="section-padding bg-gray-50">
         <div className="container mx-auto max-w-4xl container-padding">
           <div className="text-center">
-            <h3 className="text-xl font-bold text-gray-900 mb-4">
+            <h2 className="text-xl font-bold text-gray-900 mb-4">
               부상 예방 안내
-            </h3>
+            </h2>
             <p className="text-gray-600 mb-6">
-              입력한 항목을 바탕으로 일반적인 예방 정보를 확인할 수 있습니다. 결과는 의학적 진단이나 개인별 위험 예측이 아닙니다.
+              입력한 항목에 편집 기준 가산점을 더하고 0~100점으로 환산해 참고 점수와 일반적인 안내를 보여줍니다. 결과는 의학적 진단이나 개인별 부상 위험 예측이 아닙니다.
             </p>
             <div className="bg-red-50 border border-red-200 rounded-xl p-6">
-              <h4 className="font-semibold text-red-900 mb-2">🛡️ 중요 안내</h4>
+              <h3 className="font-semibold text-red-900 mb-2">🛡️ 중요 안내</h3>
               <p className="text-red-800 text-sm leading-relaxed">
-                이 테스트는 일반적인 가이드라인입니다. 지속적인 통증이나 부상이 있다면 
-                반드시 의료 전문가와 상담하시기 바랍니다.
+                이 점검은 일반적인 참고 자료입니다. 경기 중 통증이 생기면 그날은 플레이를 멈추고,
+                통증이 계속되거나 부상이 의심되면 반드시 의료 전문가와 상담하시기 바랍니다.
               </p>
             </div>
           </div>

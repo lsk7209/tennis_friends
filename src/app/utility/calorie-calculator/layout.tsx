@@ -4,11 +4,11 @@ import { generatePageMetadata } from "@/lib/seo/metadata-helpers";
 export const metadata: Metadata = generatePageMetadata({
   title: "테니스 칼로리 계산기",
   description:
-    "단식/복식 여부, 플레이 시간, 운동 강도를 고려하여 테니스 경기 중 소모한 칼로리를 계산합니다. 다이어트와 체력 관리를 위한 필수 도구입니다.",
+    "체중, 플레이 시간, Compendium of Physical Activities 테니스 항목(단식 8.0, 복식 4.5·6.0 METs 등)을 골라 체중 × 시간 × METs 공식으로 테니스 소모 열량을 어림하는 추정 계산기입니다. 식사량을 줄이는 기준이 아닙니다.",
   alternates: { canonical: "https://tennisfrens.com/utility/calorie-calculator" },
   path: "/utility/calorie-calculator",
   type: "website",
-  tags: ["테니스 칼로리", "운동 칼로리 계산", "테니스 다이어트", "칼로리 소모량"],
+  tags: ["테니스 칼로리", "운동 칼로리 계산", "METs", "칼로리 소모량"],
 });
 
 export default function CalorieCalculatorLayout({

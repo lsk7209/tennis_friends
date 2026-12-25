@@ -27,14 +27,15 @@ for (const [name, source] of [
   assert.doesNotMatch(source, /fetch\s*\(/u, `${name} unexpectedly performs a fetch`);
 }
 
-assert.match(price, /정적 예시/iu, "price data origin is undisclosed");
-assert.match(price, /실시간 쇼핑몰 데이터나 실제 구매 링크가 아닙니다/iu);
-assert.match(price, /예시 데이터에는 구매 링크가 없습니다/iu);
-assert.doesNotMatch(price, /fetch\s*\(/u, "price example unexpectedly performs a fetch");
-assert.match(
+assert.match(price, /쇼핑몰 가격을 불러오지 않으며/iu, "price calculator must deny live store data");
+assert.match(price, /모두 직접 입력한 값/iu, "price calculator must disclose user-entered data");
+assert.match(price, /새로고침하면 사라집니다/iu, "price calculator must not imply persistence");
+assert.doesNotMatch(price, /fetch\s*\(/u, "price calculator unexpectedly performs a fetch");
+assert.doesNotMatch(price, /rating|reviews|in-?stock/iu, "price calculator must not show invented ratings or stock");
+assert.doesNotMatch(
   contracts,
   /"price-comparison"/u,
-  "price comparison must be registered as static reference data",
+  "price comparison now computes user inputs and must not be registered as static reference data",
 );
 assert.doesNotMatch(injuryResult, /setTimeout\s*\(/u, "injury result uses fake loading delay");
 assert.match(injuryResult, /Number\.isFinite\(riskScore\)/u);
@@ -51,6 +52,6 @@ console.log(
   JSON.stringify({
     status: "ok",
     checked: ["weather-check", "court-conditions", "price-comparison", "injury-risk-result", "string-tension-result", ...delayedResultPages.map(([id]) => `${id}-result`)],
-    states: ["local-rules", "no-live-fetch", "no-persistence", "static-example", "invalid-result", "formula-disclosure", "no-artificial-delay"],
+    states: ["local-rules", "no-live-fetch", "no-persistence", "user-input-only", "invalid-result", "formula-disclosure", "no-artificial-delay"],
   }),
 );

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:07:09.097Z",
+  "updatedAt": "2026-12-25T05:13:23.671Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -125432,9 +125432,9 @@
       "sourceFiles": [
         "src/app/utility/calorie-calculator/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 69 tool author M (executor); Risky batch 69 fix author (executor)",
+      "readerQuestion": "오늘 테니스를 친 시간과 방식으로 소모 열량을 대략 어림하면 얼마이고, 그 숫자는 얼마나 믿을 수 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "aa1b5345811a16e266862e0811469a895b8d5fc884a0d8ad13c6246688f0bca1",
@@ -125444,18 +125444,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "1ed244c49d5a8191a9c89c02afcab58a90c1d6768cdfca06b90fa5a815a2a32f",
-        "scores": {},
-        "score": null,
+        "contentHash": "8635cf059fa0f66a4942702d5dd0654eb697f97099f0ab2ea30cacc2ab6af8f5",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://pacompendium.com/sports/",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "테니스 6개 행 코드·METs·설명",
+            "15695는 추정치로 표시",
+            "2024 Adult Compendium of Physical Activities(페이지 하단 표기)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T13:57:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json",
+        "contentHash": "8635cf059fa0f66a4942702d5dd0654eb697f97099f0ab2ea30cacc2ab6af8f5"
       },
       "checks": [],
       "deployment": {
@@ -125469,7 +125489,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -126559,9 +126579,9 @@
       "sourceFiles": [
         "src/app/utility/hydration-planner/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 69 tool author M (executor); Risky batch 69 fix author (executor)",
+      "readerQuestion": "오늘 경기 시간과 날씨라면 물을 대략 얼마나 챙기면 되고, 더위로 위험한 신호는 무엇인가?",
       "differentiation": null,
       "before": {
         "contentHash": "c87bdb49417cfa43d7da0c9d7a92dcc1221f9f7039e583fbafc692378a7a7e41",
@@ -126571,18 +126591,70 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "cb7f74c58157617165888ffe789c485e57e30eb965079a218b9bd8cf4a7c2a20",
-        "scores": {},
-        "score": null,
+        "contentHash": "e55c91d222d25cbde04d1d5beb56aa9bfcaf5ec1f8cd1fb35fb70927ab2fd16d",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "999 열사병 8항목과 'Do not drive yourself to A&E'",
+            "111: 열탈진 증상을 처치하기 어렵거나 조언이 필요할 때",
+            "열탈진 증상 9가지, 식히는 4단계, 이온음료·경구수액, 30분 안 회복"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "6~8잔 참고치, 소변 맑은 연노란색, 땀 흘렸다면 더 마시기, 물이 잃은 수분을 채우는 가장 좋은 방법"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=122",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "증상이 심하거나 의식이 없는 경우(특히 열사병 의심 시) 즉시 119",
+            "의식 없는 환자에게 음료 금지(기도 막힘)",
+            "시원한 장소나 에어컨이 있는 실내로 이동",
+            "낮 12시~오후 5시 야외 활동 자제",
+            "신장질환자: 한꺼번에 많은 물 → 부종·저나트륨혈증",
+            "갈증 없어도 규칙적으로 물"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045506",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "(대조용) ACSM 기반 운동 중 15~20분마다 118~237ml — 페이지는 인용하지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T13:57:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json",
+        "contentHash": "e55c91d222d25cbde04d1d5beb56aa9bfcaf5ec1f8cd1fb35fb70927ab2fd16d"
       },
       "checks": [],
       "deployment": {
@@ -126596,7 +126668,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -126608,9 +126680,9 @@
       "sourceFiles": [
         "src/app/utility/injury-risk/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 69 tool author M (executor); Risky batch 69 fix author (executor)",
+      "readerQuestion": "내 테니스 습관 중 어떤 항목이 부상 예방 점검 점수를 올리고, 아플 때는 언제 진료를 받아야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "f24ad89c784221e671dfe63a4c9f629cfd6fc0d788aa3aab321c86bd724b5248",
@@ -126620,18 +126692,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "b40eae6edbf36c92a3b0e54d9ccee5534f80801d54fab620c0ee624e24757d6c",
-        "scores": {},
-        "score": null,
+        "contentHash": "9daa82a074413264d61fcfca4bdcc4e1ed745a2db45039a1b29efcd4133ef89b",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "999 4항목과 주석(X-ray, Do not drive, Bring any medicines)",
+            "111 6항목(very high temperature, or feel hot, cold or shivery 포함)",
+            "PRICE 2~3일, 얼음 최대 20분 2~3시간마다, 처음 며칠 열·술·마사지 피하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "워밍업 5~10분, 쿨다운 5~10분 걷는 속도 줄이기, 스트레칭 10~30초, 반동 없이, 강하지만 아프지 않게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T13:57:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json",
+        "contentHash": "9daa82a074413264d61fcfca4bdcc4e1ed745a2db45039a1b29efcd4133ef89b"
       },
       "checks": [],
       "deployment": {
@@ -126645,7 +126746,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -126755,9 +126856,9 @@
       "sourceFiles": [
         "src/app/utility/junior-development-roadmap/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 69 tool author N (executor); Risky batch 69 fix author (executor)",
+      "readerQuestion": "주니어 자녀의 테니스 훈련량, 휴식, 코치와의 관계가 괜찮은지 부모로서 무엇을 점검해야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "9865c5807dcd294f11fd6a4cf54ab5a0a56889c624f479ef4caccecbd49dd890",
@@ -126767,18 +126868,64 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "38977339b880acb33bfef06156774690956d1f7196a20e7605afa91a7e7181b0",
-        "scores": {},
-        "score": null,
+        "contentHash": "ddbc3c56ed12dd8db644413211e1e9278257cd528656adcdf1155f42732d6e6d",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/pages/too-much-too-soon-overtraining.aspx",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "A good general rule: 주간 훈련 시간 ≤ 나이",
+            "주 1~2일 휴식, 연 2~3개월 휴식, 1개월 단위 분할 가능",
+            "수면·영양으로 회복",
+            "재미가 1순위, 어린 아이 결과 강조 피하기",
+            "섭식장애·생리 거르기 주의",
+            "학대 의심 시 speak up immediately",
+            "진료 대체 불가 고지, Council on Sports Medicine and Fitness, 2024-07-26"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/safe-play/safe-play-policy-highlights-for-parents-and-players.html",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "1:1 상호작용은 관찰·중단 가능한 장소",
+            "전자 연락 참조 범위와 전문적 내용, 부모의 중단 요청",
+            "개인 레슨 부모 등 참관 허용",
+            "차량 단독 탑승 금지와 예외(응급, 이동마다 사전 서면 동의 등)",
+            "아동 학대 의심 시 즉시 지역 당국 신고"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1125/2-1-1-14/parsed/content.view.html",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "특례법 제10조: 누구든지 시·도, 시·군·구 또는 수사기관에 신고할 수 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T13:57:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json",
+        "contentHash": "ddbc3c56ed12dd8db644413211e1e9278257cd528656adcdf1155f42732d6e6d"
       },
       "checks": [],
       "deployment": {
@@ -126792,7 +126939,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -127473,9 +127620,9 @@
       "sourceFiles": [
         "src/app/utility/nutrition-guide/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 69 tool author N (executor); Risky batch 69 fix author (executor)",
+      "readerQuestion": "테니스 동호인은 평소와 경기 전후에 무엇을 먹고 마시는 게 좋은가?",
       "differentiation": null,
       "before": {
         "contentHash": "49929cb8b7601402b65e6c4e228270b07c5865caef946c2f41cfd40ed2e8cb6c",
@@ -127485,18 +127632,71 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "070fedfa3b73ff0308a986a4762d70105da70442d1a13e1f65bfc9c8f88f7636",
-        "scores": {},
-        "score": null,
+        "contentHash": "ea5cb246bc2f72970b8456f3b65024ecf659be440d482c2161fb590e8bcf5def",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "전분 탄수화물 바탕, 과일·채소 5회분, 단백질·유제품",
+            "6 to 8 cups or glasses a day",
+            "주스·스무디 합계 150ml",
+            "특별한 식이 요구 시 등록 영양사",
+            "2세 미만 비적용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045506",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "큰 식사 3~4시간 전, 작은 식사·간식 1~3시간 전, 운동 후 2시간 안 탄수화물·단백질",
+            "Let experience be your guide"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/eating-disorders/overview/",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "증상 7가지",
+            "If you think you may have an eating disorder, see a GP as soon as you can",
+            "친구나 가까운 사람과 함께 진료",
+            "Page last reviewed 23 January 2024"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26917108/",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "Athletes should be referred to a registered dietitian/nutritionist for a personalized nutrition plan"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T13:57:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json",
+        "contentHash": "ea5cb246bc2f72970b8456f3b65024ecf659be440d482c2161fb590e8bcf5def"
       },
       "checks": [],
       "deployment": {
@@ -127510,7 +127710,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -128012,9 +128212,9 @@
       "sourceFiles": [
         "src/app/utility/price-comparison/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 69 tool author N (executor)",
+      "readerQuestion": "같은 테니스 장비를 여러 곳에서 확인했을 때 배송비와 할인까지 넣으면 어디가 실제로 가장 싼가?",
       "differentiation": null,
       "before": {
         "contentHash": "e55fbda258437c59efec0d024d36f98fb859eb7a299bf8437468453a0dfabc79",
@@ -128024,18 +128224,48 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "197b01573acb14a8dbee6d2dc1f95c1f303442e945ad57b0170d9e8c3ded9d53",
-        "scores": {},
-        "score": null,
+        "contentHash": "996d88fdca335559af56ec38ae4f0e80fc64d1ad7f7ceca621b0b386c4cf23a4",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/835/4-2-1-14/parsed/content.view.html",
+          "checkedAt": "2026-12-25T14:07:12+09:00",
+          "claims": [
+            "'소비자상담을 원하는 경우 1372 소비자상담센터를 이용할 수 있습니다.'",
+            "'전화상담 : 전국 어디서나 국번없이 1372번 (공정거래위원회 소비자상담센터)'",
+            "'인터넷 상담 : www.ccn.go.kr(공정거래위원회 소비자상담센터 홈페이지)'",
+            "□ 직접해결 > ○ 판매자와 협의: '소비자는 피해사실 등을 사업자에게 알리고 … 보상 여부를 협의할 수 있습니다.'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-P-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=835&ccfNo=4&cciNo=2&cnpClsNo=1",
+          "checkedAt": "2026-12-25T14:07:12+09:00",
+          "claims": [
+            "같은 내용의 본문 페이지 제목: '인터넷 쇼핑 > 반품 및 환불하기 > 분쟁해결 하기 > 소비자 분쟁해결', '이 정보는 2026년 10월 15일 기준으로 작성된 것입니다.' — 1372·www.ccn.go.kr 문장 교차 확인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-P-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T14:07:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-P-editorial-review.json",
+        "contentHash": "996d88fdca335559af56ec38ae4f0e80fc64d1ad7f7ceca621b0b386c4cf23a4"
       },
       "checks": [],
       "deployment": {
@@ -128049,7 +128279,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -128257,9 +128487,9 @@
       "sourceFiles": [
         "src/app/utility/recovery-routine-generator/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 69 tool author M (executor); Risky batch 69 fix author (executor)",
+      "readerQuestion": "경기나 연습이 끝난 뒤 상황별로 무엇부터 하면 되고, 언제 회복 루틴보다 진료가 먼저인가?",
       "differentiation": null,
       "before": {
         "contentHash": "939cf0b76e44afcbfe906e2d97362510f4f9530b0f18c1e2459795eee81c4f18",
@@ -128269,18 +128499,72 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2dbfa28e7ec9ca6097e6544917e03320b560f1e77f9e05e2acb4ed276e2c0da1",
-        "scores": {},
-        "score": null,
+        "contentHash": "2067578064a74d7e127ee490f7c6283f8bcde8ca91a063533722d6f2912af57b",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 10,
+          "intent": 8,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "쿨다운 5~10분, 스트레칭 10~30초, 반동 없이, 강하지만 아프지 않게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "운동 후 스트레칭 약 5분, 각 15~20초, 엉덩이·허벅지 뒤·안쪽·앞쪽·종아리"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "하루 6~8잔 참고치, 더운 환경·오래 운동·땀 시 더 마시기, 소변 맑은 연노란색"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/sleep/about/index.html",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "18~60세 7시간 이상, 같은 시간에 자고 일어나기, 오후·저녁 카페인 피하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "999 4항목·주석, 111 6항목"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T13:57:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json",
+        "contentHash": "2067578064a74d7e127ee490f7c6283f8bcde8ca91a063533722d6f2912af57b"
       },
       "checks": [],
       "deployment": {
@@ -128294,7 +128578,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -128404,9 +128688,9 @@
       "sourceFiles": [
         "src/app/utility/serve-velocity-calculator/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 69 fix author P (executor)",
+      "readerQuestion": "영상이나 직접 잰 거리·시간으로 내 서브 속도를 대략 계산하고 기록을 비교하려면 어떻게 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "ad5d48eb81ebc87e784b505157426ca96e2a30840a371fcc95a280ae4cd30389",
@@ -128416,18 +128700,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "fcdbb0c5e5a73c66b6b61c6c07479f01c6230cbee7ceea33da1424021150fc74",
-        "scores": {},
-        "score": null,
+        "contentHash": "091e648ad7b2c5f9095202d39ffa3f3b8f36ae9fdedbb8ac516c93c301c02fee",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T14:07:12+09:00",
+          "claims": [
+            "Rule 1: '78 feet (23.77 m) long and, for singles matches, 27 feet (8.23 m) wide'",
+            "Rule 1: 서비스 라인 '21 feet (6.40 m) from each side of the net, parallel with the net'",
+            "Rule 1: 'Each baseline shall be divided in half by a centre mark, 4 inches (10 cm) in length'",
+            "(감점 근거) Rule 16: 서버는 'behind … the baseline and within the imaginary extensions of the centre mark and the sideline'에 선다"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-P-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T14:07:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-P-editorial-review.json",
+        "contentHash": "091e648ad7b2c5f9095202d39ffa3f3b8f36ae9fdedbb8ac516c93c301c02fee"
       },
       "checks": [],
       "deployment": {
@@ -128441,7 +128746,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -128600,9 +128905,9 @@
       "sourceFiles": [
         "src/app/utility/sleep-readiness-check/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 69 tool author M (executor); Risky batch 69 fix author (executor)",
+      "readerQuestion": "어젯밤 잠과 오늘 몸 상태를 보면 오늘 테니스를 얼마나 세게 쳐도 되는지 참고할 수 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "502472cebeb71139e2aa9f311e1a5eddf88e2ad078a52ded96ded31b4564291d",
@@ -128612,18 +128917,48 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2e38b79a1caa387765fc8bad3be0ab3f8648e6919ec11714eca482487de8d935",
-        "scores": {},
-        "score": null,
+        "contentHash": "27fda218cff2d56bdcee7c9431c9e57acfb446b9173b7d0089c20eec72f82b4c",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/sleep/about/index.html",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "연령별 권장 수면 시간표",
+            "같은 시간에 자고 일어나기, 잠자기 최소 30분 전 전자기기 끄기, 오후·저녁 카페인 피하기",
+            "잠에 문제가 있으면 의료진과 상담"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/insomnia/",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "See a GP if 3항목",
+            "잠자기 최소 6시간 전 술·차·커피 피하기, 최소 1시간 전 긴장 풀기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T13:57:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json",
+        "contentHash": "27fda218cff2d56bdcee7c9431c9e57acfb446b9173b7d0089c20eec72f82b4c"
       },
       "checks": [],
       "deployment": {
@@ -128637,7 +128972,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -128992,9 +129327,9 @@
       "sourceFiles": [
         "src/app/utility/tennis-diet/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 69 tool author N (executor); Risky batch 69 fix author (executor)",
+      "readerQuestion": "내 체격과 테니스 빈도로 보면 하루에 에너지를 대략 얼마나 쓰고, 식사는 어떻게 구성하면 되나?",
       "differentiation": null,
       "before": {
         "contentHash": "3baec30f13525e8838c63f2542b66e5835dee94ff9520568388d8327337da5d2",
@@ -129004,18 +129339,55 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6a22cb401d2e172fb2fab69814a3444245413ee87486ca8cd407a3b9d2112054",
-        "scores": {},
-        "score": null,
+        "contentHash": "1e1d13037d54950e9827679b6eaae29573997719c7611e809dfe0133b24c6f8a",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6741850/",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "obtained in 239 normal subjects",
+            "accurately predict REE in normally nourished individuals but are unreliable in the malnourished patient"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "전분 탄수화물 바탕, 과일·채소, 단백질 식품, 유제품 또는 대체품"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/eating-disorders/overview/",
+          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "claims": [
+            "증상 7가지, GP 상담, 친구와 동행"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T13:57:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json",
+        "contentHash": "1e1d13037d54950e9827679b6eaae29573997719c7611e809dfe0133b24c6f8a"
       },
       "checks": [],
       "deployment": {
@@ -129029,7 +129401,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -129286,9 +129658,9 @@
       "sourceFiles": [
         "src/app/utility/tournament-budget-calculator/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 69 tool author N (executor)",
+      "readerQuestion": "원정 대회에 나가려면 참가비, 교통, 숙박, 식비를 합쳐 얼마를 준비해야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "a0d7295a35ce48159995885711c97dd7b335c33a7fe6d09cd54d38d93f1115f4",
@@ -129298,18 +129670,56 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "40e6a248b52a0582b90f9881431e56680110c73c08d8cc9aa1cf08a153f0b02b",
-        "scores": {},
-        "score": null,
+        "contentHash": "92c97294a7be6a112963a6533d37db842c8aad84fc2bbfa2ca0004823f10dcc6",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://join.kortennis.or.kr/sportsForAll/sportsForAllRellyInfo.do?_code=10079",
+          "checkedAt": "2026-12-25T14:12:57+09:00",
+          "claims": [
+            "KTA 생활체육 대회 화면에 ‘대회요강’ 탭이 있다",
+            "같은 화면에 ‘대회기간’, ‘장소’, ‘참가비 입금계좌’, ‘신청마감’ 항목이 있다(값은 비어 있고 금액 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-Q-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://kato.kr/openList",
+          "checkedAt": "2026-12-25T14:12:57+09:00",
+          "claims": [
+            "KATO 대회 일정은 대회마다 상세 페이지(/openGame/…) 링크와 접수 상태(대회접수중, 종료)를 보여 준다"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-Q-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://kata-tennis.com/tournaments",
+          "checkedAt": "2026-12-25T14:12:57+09:00",
+          "claims": [
+            "KATA는 공식 일정에서 대회를 확인한 뒤 베이스라인 테니스대회 앱에서 참가신청·참가비 결제를 이어간다고 안내한다",
+            "페이지 제목 ‘KATA 테니스 대회 일정 및 참가신청’"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-Q-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T14:12:57+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-Q-editorial-review.json",
+        "contentHash": "92c97294a7be6a112963a6533d37db842c8aad84fc2bbfa2ca0004823f10dcc6"
       },
       "checks": [],
       "deployment": {
@@ -129323,7 +129733,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
