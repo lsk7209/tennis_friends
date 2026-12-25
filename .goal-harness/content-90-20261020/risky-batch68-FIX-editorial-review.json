@@ -1,0 +1,391 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T10:05:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/senior-tennis-injury-safe-guide (part26), /blog/aw2-146-low-sleep-adjustment-beginner-checklist, /blog/aw2-148-low-sleep-adjustment-level-gap (part22), /blog/aw2-149-low-sleep-adjustment-match-record (part23) — fix round re-review after /home/claude/batch68/fix/proposal-FIX.json",
+  "sourceAccess": "WebFetch로 직접 다시 연 자료(2026-12-25 KST): NHS Sprains and strains, NHS Insomnia(증상·Do/Don't·GP·성인 7~9시간), NHS Tiredness and fatigue, NHS Every Mind Matters Sleep, NHS Every Mind Matters Urgent support, NHS Self-help tips to fight tiredness, 찾기쉬운 생활법령정보 119 신고 페이지, 대한민국 정책브리핑 2026-11-02 마들랜 카드(109), CDC About Sleep, NHS 65세 이상 신체활동 지침, CDC Older Adults. 일부는 도구의 저장본(2026-12-16~24 UTC 수집). 열지 못한 자료 없음. 렌더 값은 jiti로 src/data/blog-content/index.ts(blogContentMap)와 src/data/blog-posts.js(allBlogPosts)를 불러 확인했고, proposal-FIX의 newValue와 16개 필드 모두 일치함. 내부 링크는 docs/editorial/content-quality-ledger.json(status approved)과 게시일로 확인. 참고: proposal-FIX createdAt(13:30+09:00)은 실제 현재 시각(10:05+09:00)보다 뒤로 적혀 있음.",
+  "items": [
+    {
+      "route": "/blog/senior-tennis-injury-safe-guide",
+      "contentHash": "f14dce214c3503100be1287b761598883448fa47fb9ae8506648558851318473",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 리뷰의 필수 수정 3건이 모두 반영됨: FAQ 2가 999(각주 포함) → 111 여섯 신호 → GP 순서로 NHS 구조를 그대로 따르고, 얼음 간격이 '한 번에 최대 20분, 2~3시간마다'로 원문과 일치함",
+        "FAQ 2의 999 요약에 엑스레이 가능성, 직접 운전하지 말고 다른 사람에게 부탁하거나 119, 복용 약 지참 각주가 모두 들어감",
+        "본문과 FAQ의 111 목록이 '자가관리 후 전혀 나아지지 않음'까지 여섯 항목을 빠짐없이 옮겼고, 체온 항목을 '체온이 매우 높거나, 덥거나 춥거나 떨린다'로 '그중 하나' 구조를 지킴. 999 감각 항목도 '감각이 없거나 따끔거리거나 저린'으로 numb을 별도 항목으로 둠",
+        "999 피부 항목이 '파랗거나 회색으로 변하는 등 달라졌거나, 만지면 차갑다'로 예시 구조를 지키고, 머리말에 원문에 없는 조건을 붙이지 않음",
+        "멈춤 기준 3번에 '쉬어도 가라앉지 않거나 반복되면 의료진과 상담'이 편집부 권고로 표시되어 추가됨",
+        "NHS·CDC 65세 이상 신체활동 기준과 말하기 강도 설명이 원문과 일치하고, 내부 링크 4개 모두 원장 approved이며 이 글(2026-05-11)보다 먼저 게시됨"
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ 3 '단식과 복식 중 어느 쪽이 더 안전한가요?'",
+          "reason": "'숨이 차 대화가 끊기거나 통증이 생기면 형식과 관계없이 멈추세요'로 숨참(잠시 쉼)과 통증(그날 종료)을 한 동사로 묶어, 통증 시 '그날은 멈춘다'는 글 전체 기준이 이 답에서는 잠깐 쉬고 다시 쳐도 되는 것처럼 읽힐 수 있음",
+          "fix": "'숨이 차 대화가 끊기면 쉬고, 통증이 생기면 형식과 관계없이 그날은 멈추세요'로 나눠 쓸 것"
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-sprains-strains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "증상 4항목(통증·압통·약해짐, 붓기·멍, 체중을 싣거나 평소처럼 쓰지 못함, 근육 경련)",
+            "PRICE 처음 2~3일, 얼음 최대 20분 2~3시간마다(up to 20 minutes every 2 to 3 hours), 처음 며칠 열·술·마사지 피하기, 통증이 막지 않으면 움직이기",
+            "GP(Non-urgent): 악화되거나 자가관리 후 나아지지 않음",
+            "111(Urgent): 6항목 — 매우 아프거나 심해짐 / 붓기·멍이 많거나 심해짐 / 체중을 전혀 못 싣거나 몇 걸음 이상 못 걸음 / 매우 뻣뻣하거나 움직이기 어려움 / 자가관리 후 전혀 나아지지 않음 / 매우 높은 체온, 또는 덥거나 춥거나 떨림(감염 가능)",
+            "999/A&E: 4항목(뚝 소리, 모양 변화·이상한 각도, numb·tingling·pins and needles, 피부색이 파랑·회색 등으로 달라졌거나 차가움) + 각주(엑스레이, Do not drive to A&E·다른 사람 운전 또는 999 구급차, 복용 약 지참)",
+            "검토 2024-04-23, 다음 검토 2027-04-23"
+          ]
+        },
+        {
+          "id": "nhs-older-adults-activity",
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "65세 이상: 매일 활동, 근력·균형·유연성 주 2일 이상, 중간 150분 또는 이미 활동적이면 고강도 75분, 앉거나 누운 시간 줄이기",
+            "중간=말은 되지만 노래는 안 됨, 고강도=숨 고르지 않고는 몇 마디 이상 못 함",
+            "오래 운동하지 않았거나 지병·걱정이 있으면 먼저 GP",
+            "테니스 언급 없음"
+          ]
+        },
+        {
+          "id": "cdc-older-adults-activity",
+          "url": "https://www.cdc.gov/physical-activity-basics/adding-older-adults",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "중간 강도 유산소 주 150분, 근력 주 2일, 균형 활동",
+            "건강 상태가 활동을 제한하는지 의사에게 묻고 능력에 맞는 계획",
+            "쉰 뒤 낮은 수준에서 다시 시작해 평소 수준까지 올리기"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "requiredFixes 3건(FAQ 2 111 단계, FAQ 2 999 각주, 얼음 간격)과 감점 수정(usefulness FAQ 2, depth 멈춤 기준 후속 문장) 모두 반영 확인. 렌더 값(blogContentMap)이 proposal-FIX newValue와 필드별로 일치함.",
+        "NHS 111 원문 'you also have a very high temperature'의 also는 번역에서 빠졌지만 의미 구조(체온 OR 덥거나 춥거나 떨림)는 유지되어 감점하지 않음.",
+        "111을 '빨리 진료를 받을 수 있는 의료기관'으로 옮긴 것은 편집부가 덧붙인 안내라고 본문에 밝힘.",
+        "카드 excerpt는 GP·111·999 단계 이름만 언급해 수정 불필요."
+      ]
+    },
+    {
+      "route": "/blog/aw2-146-low-sleep-adjustment-beginner-checklist",
+      "contentHash": "30bdbdf80c3dc88ab09a7bd3ea1dfe79821518ade556c9abe752a625b8330dc3",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 감점 2건이 모두 반영됨: FAQ 3이 NHS 불면증 세 기준과 피로 네 기준을 '하나라도' 구조로 모두 적고, 요약 상자·summary는 축약 대신 '본문에 정리한 NHS 진료 기준 가운데 하나라도'로 바꿈",
+        "FAQ 2 카페인 문장이 원문대로 '최대 7시간', '잠 문제가 있다면 저녁에는 피하는 편이 좋다'로 정확해짐",
+        "참고 자료 목록이 이 글이 실제 쓴 내용만 설명하도록 정리됨(EMM은 피로·짜증 설명만, 자가관리 페이지는 카페인만)",
+        "본문 GP 목록 두 개가 원문 항목·구조와 일치하고, 아픈 곳이 있으면 치지 않고 치다가 통증이 생기면 그날 멈추는 기준이 표·요약·FAQ에서 일관됨"
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ 2 마지막 문장",
+          "reason": "'커피는 피로를 없애 주는 것이 아니므로'는 바로 앞 NHS 두 문장에 이어져 출처 안내처럼 읽히지만, 확인한 NHS 자가관리·불면증 페이지에 없는 문장임(원문은 카페인이 깨어 있는 느낌을 준다는 설명뿐)",
+          "fix": "'편집부 판단으로는'을 붙이거나 '카페인 효과가 오래가므로'처럼 원문에 있는 내용으로 바꿀 것"
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc-about-sleep",
+          "url": "https://cdc.gov/sleep/about/",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "18~60세 7시간 이상, 61~64세 7~9시간, 65세 이상 7~8시간",
+            "Lessen the risk of motor vehicle crashes and related injury or death",
+            "오후·저녁 카페인 피하기, 잠자기 전 과식과 술 피하기",
+            "페이지 날짜 2024-05-15"
+          ]
+        },
+        {
+          "id": "nhs-insomnia",
+          "url": "https://www.nhs.uk/conditions/insomnia/",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "증상 목록(잠들기 어려움, 여러 번 깸, 일찍 깨서 다시 못 잠, 자고 나도 피곤, 낮에 피곤·짜증, 피곤해서 낮에 집중 어려움)",
+            "성인 평균 7~9시간",
+            "Do: 졸릴 때만 잠자리, 매일 같은 시각 기상, 최소 1시간 전 긴장 풀기(목욕·독서)",
+            "Don't: 최소 6시간 전 흡연·술·차·커피, 최소 4시간 전 운동, 졸릴 때 운전, 잠 설친 다음 날 늦잠",
+            "Non-urgent 'See a GP if:' 3항목(습관을 바꿔도 안 나음 / 몇 달째 / 생활을 감당하기 어려움)",
+            "검토 2024-03-19, 다음 검토 2027-03-19"
+          ]
+        },
+        {
+          "id": "nhs-tiredness-fatigue",
+          "url": "https://www.nhs.uk/symptoms/tiredness-and-fatigue/",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "Non-urgent 'See a GP if:' 4항목(몇 주째 이유 모를 피로 / 일상생활 영향 / 체중 감소·기분 변화 등 다른 증상 / 자는 동안 헐떡임·그르렁·숨 막히는 소리를 낸다는 말을 들음)",
+            "6~9시간 목표",
+            "111·999 단락 없음",
+            "검토 2023-06-02, 다음 검토 2026-06-02(경과)"
+          ]
+        },
+        {
+          "id": "nhs-emm-sleep",
+          "url": "https://www.nhs.uk/every-mind-matters/mental-health-issues/sleep/",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "if you regularly do not get enough sleep, you may feel tired, irritable or less able to cope",
+            "If you think your medicine may be causing sleep problems, speak to a GP or pharmacist",
+            "If you cannot wait to see a doctor and feel unable to cope or keep yourself safe, it's important to get support (+ 'Get urgent support now' 링크)"
+          ]
+        },
+        {
+          "id": "nhs-self-help-tiredness",
+          "url": "https://www.nhs.uk/live-well/sleep-and-tiredness/self-help-tips-to-fight-fatigue/",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "Caffeine is a stimulant / effects can last up to 7 hours / may want to avoid it in the evening if you are having trouble sleeping",
+            "검토 2023-11-08, 다음 검토 2026-11-08(경과)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "1차 감점(FAQ 3 피로 기준 누락, 요약·summary GP 축약) 수정 확인. 렌더 값이 proposal-FIX newValue와 일치.",
+        "표 3행 'NHS Every Mind Matters는 잠이 부족하면…'은 원문 'if you regularly do not get enough sleep'의 regularly(자주)가 빠짐. 참고 자료 목록에는 '자주'가 있어 감점하지 않았으나 표에도 '잠이 자주 부족하면'으로 맞추기를 권함.",
+        "내부 링크 /blog/aw2-141-doms-light-day-beginner-checklist: 원장 approved, 2026-05-10 게시로 이 글(2026-05-11)보다 앞섬.",
+        "NHS 피로·자가관리 페이지의 다음 검토 예정일 경과를 글에 밝힘."
+      ]
+    },
+    {
+      "route": "/blog/aw2-148-low-sleep-adjustment-level-gap",
+      "contentHash": "c0a206fb9ed812e4710c6cbc7431ccc3b8bb772a732a33bdc0554ab72c1f9a8b",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 감점 3건이 반영됨: summary·요약 상자의 GP 축약을 '본문 NHS 진료 기준 가운데 하나라도'로 바꾸고, FAQ 3이 불면증 세 기준을 모두 '하나라도' 구조로 적음",
+        "비교 표가 단계별로 다른 행동(입문자: 레슨 목표를 지난 동작 다시 맞추기로 변경·새 동작은 메모, 복귀자: 랠리 종료 시각을 미리 알림, 대회: 졸리면 대회장까지 직접 운전하지 않고 일찍 도착)으로 다시 써져 146과 겹치던 문장이 사라짐",
+        "'X' 기호 표기를 '운동하지 말 것'처럼 풀어 써 읽기 쉬워짐",
+        "CDC가 나이대로만 권장 시간을 나눈다는 점, 기술 습득 영향은 확인한 자료가 다루지 않는다는 한계를 정확히 밝힘. 통증 시 그날 멈춤 기준이 요약·본문·FAQ에서 일관됨"
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'꾸준히 치는 동호인이 빠지기 쉬운 함정'·'참고한 자료' 마지막 문단",
+          "reason": "피로 GP 목록과 마지막 면책 문단이 146·149와 글자 그대로 같아, '실력 차이'라는 이 글 고유 각도에 쓰인 분량이 상대적으로 적음(동호인 단락은 GP 목록 외 고유 내용이 한 문장뿐)",
+          "fix": "동호인 단락에 '늘 이 정도 피곤'을 판단할 때 기록할 것(몇 주째인지, 일상에 영향 주는지)을 이 글 상황에 맞게 한두 문장 보강하고, 마지막 문단은 이 글에 맞게 줄일 것"
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc-about-sleep",
+          "url": "https://cdc.gov/sleep/about/",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "18~60세 7시간 이상, 61~64세 7~9시간, 65세 이상 7~8시간",
+            "Lessen the risk of motor vehicle crashes and related injury or death",
+            "오후·저녁 카페인 피하기, 잠자기 전 과식과 술 피하기",
+            "페이지 날짜 2024-05-15"
+          ]
+        },
+        {
+          "id": "nhs-insomnia",
+          "url": "https://www.nhs.uk/conditions/insomnia/",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "증상 목록(잠들기 어려움, 여러 번 깸, 일찍 깨서 다시 못 잠, 자고 나도 피곤, 낮에 피곤·짜증, 피곤해서 낮에 집중 어려움)",
+            "성인 평균 7~9시간",
+            "Do: 졸릴 때만 잠자리, 매일 같은 시각 기상, 최소 1시간 전 긴장 풀기(목욕·독서)",
+            "Don't: 최소 6시간 전 흡연·술·차·커피, 최소 4시간 전 운동, 졸릴 때 운전, 잠 설친 다음 날 늦잠",
+            "Non-urgent 'See a GP if:' 3항목(습관을 바꿔도 안 나음 / 몇 달째 / 생활을 감당하기 어려움)",
+            "검토 2024-03-19, 다음 검토 2027-03-19"
+          ]
+        },
+        {
+          "id": "nhs-tiredness-fatigue",
+          "url": "https://www.nhs.uk/symptoms/tiredness-and-fatigue/",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "Non-urgent 'See a GP if:' 4항목(몇 주째 이유 모를 피로 / 일상생활 영향 / 체중 감소·기분 변화 등 다른 증상 / 자는 동안 헐떡임·그르렁·숨 막히는 소리를 낸다는 말을 들음)",
+            "6~9시간 목표",
+            "111·999 단락 없음",
+            "검토 2023-06-02, 다음 검토 2026-06-02(경과)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "1차 감점(facts summary·FAQ3 축약, usefulness 표 예시 수렴, depth 146 중복 문장) 수정 확인. 렌더 값이 proposal-FIX newValue와 일치.",
+        "내부 링크 /blog/aw2-143-doms-light-day-level-gap: 원장 approved, 2026-05-10 게시로 이 글(2026-05-11)보다 앞섬.",
+        "FAQ는 faq 필드에만 있고 본문에 중복 FAQ 없음."
+      ]
+    },
+    {
+      "route": "/blog/aw2-149-low-sleep-adjustment-match-record",
+      "contentHash": "2615f4c39abae897ea6dc25057629a37382d849375453dbe7be938c1f39bce8a",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "EMM 긴급 문장이 원문 구조대로 '의사를 기다릴 수 없고, 감당하기 어렵거나 스스로를 안전하게 지키기 어렵다고 느끼면'으로 고쳐짐(기다릴 수 없음 AND (감당 어려움 OR 안전 어려움))",
+        "요약·summary의 GP 축약이 '아래/본문 NHS 진료 기준 가운데 하나라도'로 바뀌고, FAQ 3이 피로 네 기준을 모두 적으며, FAQ 2는 기간 항목을 예시로 밝히고 기간과 상관없는 항목이 있으니 기다리지 말고 진료받으라고 안내함",
+        "국내 연락처가 공식 페이지와 일치함: 찾기쉬운 생활법령정보(119 전화·문자, 병원 응급실 신고 가능), 대한민국 정책브리핑 2026-11-02 카드(24시간 자살예방상담 ☎109, '109' 문자로 마들랜 익명 상담). 편집부가 덧붙인 국내 안내임을 밝힘",
+        "원문에 없던 '너무'를 삭제했고, 기록표 칸을 NHS 증상·생활 안내에 맞춘 근거와 '원인을 단정하지 말라'는 한계를 유지함. 통증 시 그날 멈추고 기록하는 기준이 일관됨"
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'기다릴 수 없을 때' 소제목 첫 문단",
+          "reason": "NHS 긴급 도움 안내 요약이 '위험하면 999 또는 응급실' 한 항목만 옮기고, 같은 페이지의 '응급은 아니지만 긴급한 정신건강 문제는 NHS 111(정신건강 옵션)' 항목을 빠뜨려 긴급 경로 요약에서 단계가 하나 빠짐",
+          "fix": "'위험하지는 않지만 긴급한 도움이 필요하면 NHS 111(정신건강 옵션)을 이용하라고 안내합니다'를 덧붙이고, 국내 대응 경로는 공식 페이지를 확인한 것만 연결할 것"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'기다릴 수 없을 때' 국내 연락처 목록",
+          "reason": "국내 경로가 '당장 위험하면 119'와 '자살 생각이 들 만큼 힘들면 109' 두 가지뿐이라, 당장 위험하지도 자살 생각도 없지만 감당하기 어려운 독자는 '바로 연락하세요' 다음에 어디로 연락할지 알기 어려움",
+          "fix": "공식 출처(보건복지부·정책브리핑 등)를 열어 확인한 정신건강 위기상담 경로를 추가하거나, 그런 경우 가까운 의료기관에 바로 연락하라는 편집부 안내를 덧붙일 것"
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-insomnia",
+          "url": "https://www.nhs.uk/conditions/insomnia/",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "증상 목록(잠들기 어려움, 여러 번 깸, 일찍 깨서 다시 못 잠, 자고 나도 피곤, 낮에 피곤·짜증, 피곤해서 낮에 집중 어려움)",
+            "성인 평균 7~9시간",
+            "Do: 졸릴 때만 잠자리, 매일 같은 시각 기상, 최소 1시간 전 긴장 풀기(목욕·독서)",
+            "Don't: 최소 6시간 전 흡연·술·차·커피, 최소 4시간 전 운동, 졸릴 때 운전, 잠 설친 다음 날 늦잠",
+            "Non-urgent 'See a GP if:' 3항목(습관을 바꿔도 안 나음 / 몇 달째 / 생활을 감당하기 어려움)",
+            "검토 2024-03-19, 다음 검토 2027-03-19"
+          ]
+        },
+        {
+          "id": "nhs-tiredness-fatigue",
+          "url": "https://www.nhs.uk/symptoms/tiredness-and-fatigue/",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "Non-urgent 'See a GP if:' 4항목(몇 주째 이유 모를 피로 / 일상생활 영향 / 체중 감소·기분 변화 등 다른 증상 / 자는 동안 헐떡임·그르렁·숨 막히는 소리를 낸다는 말을 들음)",
+            "6~9시간 목표",
+            "111·999 단락 없음",
+            "검토 2023-06-02, 다음 검토 2026-06-02(경과)"
+          ]
+        },
+        {
+          "id": "nhs-emm-sleep",
+          "url": "https://www.nhs.uk/every-mind-matters/mental-health-issues/sleep/",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "if you regularly do not get enough sleep, you may feel tired, irritable or less able to cope",
+            "If you think your medicine may be causing sleep problems, speak to a GP or pharmacist",
+            "If you cannot wait to see a doctor and feel unable to cope or keep yourself safe, it's important to get support (+ 'Get urgent support now' 링크)"
+          ]
+        },
+        {
+          "id": "nhs-emm-urgent-support",
+          "url": "https://www.nhs.uk/every-mind-matters/urgent-support/",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "if you or someone else is in danger, call 999 or go to A&E now",
+            "긴급하지만 응급이 아닌 정신건강 문제: NHS 111 온라인 또는 111에서 정신건강 옵션",
+            "Samaritans 116 123 등 영국 상담선"
+          ]
+        },
+        {
+          "id": "easylaw-119",
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/906/1-2-1-4/parsed/content.view.html",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "응급환자를 발견하면 즉시 응급의료기관 등에 신고(응급의료법 제5조 제1항)",
+            "119 전화 또는 문자(SMS·MMS)로 도움 요청",
+            "119안전신고센터 외에 응급의료기관(병원 응급실)에 신고 가능"
+          ]
+        },
+        {
+          "id": "korea-kr-109",
+          "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148974736",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "2026.11.02 '말하기 어려운 마음도 마들랜에게 문자로 톡!'",
+            "24시간 자살예방상담, 전화 ☎109 / 문자 마들랜",
+            "'109' 문자메시지로 상담 시작 가능, 누구나 익명으로 전문상담사와 이야기"
+          ]
+        },
+        {
+          "id": "cdc-about-sleep",
+          "url": "https://cdc.gov/sleep/about/",
+          "official": true,
+          "checkedAt": "2026-12-25T10:05:00+09:00",
+          "claims": [
+            "18~60세 7시간 이상, 61~64세 7~9시간, 65세 이상 7~8시간",
+            "Lessen the risk of motor vehicle crashes and related injury or death",
+            "오후·저녁 카페인 피하기, 잠자기 전 과식과 술 피하기",
+            "페이지 날짜 2024-05-15"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "1차 감점(facts EMM and/or 구조, facts 요약 축약, usefulness 긴급 연락처 부재) 수정 확인. 렌더 값이 proposal-FIX newValue와 일치.",
+        "정책브리핑 카드의 '만 19~39세 청년' 대상 문구는 별도 '청년 예약 상담'에 대한 것이고, 마들랜·109는 '누구나 익명으로'라고 되어 있어 글의 109 안내와 충돌하지 않음.",
+        "6열 표는 좁은 화면에서 가로 스크롤 가능성이 있으나 caption과 scope가 있어 감점하지 않음.",
+        "내부 링크 없음. 발행일 2026-04-20."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T10:05:00+09:00",
+  "postReviewEdits": []
+}

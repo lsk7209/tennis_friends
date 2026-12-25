@@ -292,20 +292,17 @@ export const reviewedSeptember2026Posts = [
   {
     "id": "a017",
     "slug": "night-tennis-sleep-preparation",
-    "title": "야간 테니스 뒤 수면 준비에서 덜어낼 행동",
-    "excerpt": "코트에서는 일찍 나왔는데 잠자리에 들 시간은 계속 늦어집니다. 귀가한 뒤 경기 영상을 열고, 놓친 리턴을 다시 보고, 내일 쓸 스트링을 검색하다 보면 운동 이후의 일이 길어집니다. 이때 잠이 늦어진 이유를 곧바로 야간 테니스 하나로 정하면 실제로 이어서 하고 있던 선택 과제를 놓칠 수 있습니다.",
+    "title": "야간 테니스 뒤 수면 준비에서 덜어낼 행동 — CDC·NHS 안내로 정리한 귀가 후 체크",
+    "excerpt": "야간 경기 뒤 잠자리가 늦어진다면 더할 것보다 덜어낼 것부터 보세요. 침대에서의 영상 복습, 늦은 카페인·술·큰 식사, 다음 날 늦잠을 CDC·NHS 수면 안내와 나란히 정리하고, 두 주 기록표와 NHS의 진료 기준을 담았습니다.",
     "badge": "예약 글",
     "category": "회복과 일정",
     "date": "2026-09-17",
     "scheduledAt": "2026-09-17T09:00:00+09:00",
     "readTime": "8분",
+    updatedAt: "2026-12-25T12:00:00+09:00",
     "badgeColor": "bg-sky-100 text-sky-800 dark:bg-sky-900 dark:text-sky-300",
     "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
-    "tags": [
-      "야간 테니스",
-      "수면 준비",
-      "영상 복습"
-    ]
+    "tags": ["야간 테니스","수면 준비","수면 습관","영상 복습"]
   },
   {
     "id": "a018",
