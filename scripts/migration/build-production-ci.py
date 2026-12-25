@@ -116,7 +116,8 @@ def smoke(image):
         http_check(port, '/.well-known/release.json', 200,
                    (json.loads(MANIFEST.read_text())['sourceDigest'],))
         http_check(port, '/migration-does-not-exist', 404, no_store=True)
-        http_check(port, '/blog/nov26-ntrp-observation-plan', 404, no_store=True)
+        # nov26-ntrp-observation-plan is published now; keep a blog-route 404 check on a slug that never exists.
+        http_check(port, '/blog/ovh-smoke-missing-post', 404, no_store=True)
         rss = run('docker', 'exec', container, 'node', '-e',
                   "let x=require('fs').readFileSync('/sys/fs/cgroup/memory.stat','utf8');console.log(x.match(/^anon (\\d+)/m)?.[1]||'')")
         return int(rss)
