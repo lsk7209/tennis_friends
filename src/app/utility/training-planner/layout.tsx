@@ -4,7 +4,7 @@ import { generatePageMetadata } from "@/lib/seo/metadata-helpers";
 export const metadata: Metadata = generatePageMetadata({
   title: "테니스 훈련 플래너",
   description:
-    "현재 수준과 주간 가능 시간을 기준으로 맞춤 훈련 계획을 세우세요. 기술, 체력, 전략을 균형 있게 배분합니다.",
+    "실력, 체력 상태, 주당 시간과 세션 시간, 집중 영역을 고르면 정해진 규칙으로 4~18주 주간 일정과 중간 점검 항목이 든 훈련 계획 예시를 만듭니다. 주간 운동량이 적당한지 판단하지 않습니다.",
   alternates: { canonical: "https://tennisfrens.com/utility/training-planner" },
   path: "/utility/training-planner",
   type: "website",

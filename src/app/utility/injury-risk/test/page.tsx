@@ -1,7 +1,8 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
+import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Progress } from '@/components/ui/progress';
@@ -9,7 +10,7 @@ import { Badge } from '@/components/ui/badge';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Label } from '@/components/ui/label';
 import {ArrowRight, ArrowLeft} from 'lucide-react';
-import { InjuryRiskInput, calculateInjuryRisk } from '@/lib/injuryRiskCalc';
+import { InjuryRiskInput, injuryRiskInputToParams, parseInjuryRiskParams } from '@/lib/injuryRiskCalc';
 import {FadeIn} from '@/components/ScrollAnimation';
 
 const AUTO_ADVANCE_DELAY_MS = 300;
@@ -18,6 +19,11 @@ export default function InjuryRiskTest() {
   const router = useRouter();
   const [currentStep, setCurrentStep] = useState(0);
   const [formData, setFormData] = useState<Partial<InjuryRiskInput>>({});
+  const advanceTimer = useRef<number | null>(null);
+
+  useEffect(() => () => {
+    if (advanceTimer.current !== null) window.clearTimeout(advanceTimer.current);
+  }, []);
   
   const steps = [
     { title: '기본 정보', description: '나이대를 선택해주세요' },
@@ -148,44 +154,62 @@ export default function InjuryRiskTest() {
   const currentQuestion = questions[currentStep];
   const currentStepInfo = steps[stepIndexByQuestion[currentStep] ?? steps.length - 1];
 
+  const clearAdvanceTimer = () => {
+    if (advanceTimer.current !== null) {
+      window.clearTimeout(advanceTimer.current);
+      advanceTimer.current = null;
+    }
+  };
+
+  // 모든 답을 결과 주소로 넘깁니다. 결과 페이지가 같은 규칙으로 다시 계산합니다.
+  const goToResult = (answers: Partial<InjuryRiskInput>) => {
+    const injury = answers.previousInjuries as unknown;
+    const raw = new URLSearchParams();
+    Object.entries(answers).forEach(([key, value]) => {
+      if (key !== 'previousInjuries' && value !== undefined && value !== null) raw.set(key, String(value));
+    });
+    raw.set('previousInjury', Array.isArray(injury) ? String(injury[0] ?? 'none') : String(injury ?? ''));
+    const parsed = parseInjuryRiskParams(raw);
+    if (!parsed) {
+      // 빠진 답이 있으면 결과로 가지 않고 처음 빠진 질문으로 돌아갑니다.
+      const missing = questions.findIndex((question) => answers[question.id as keyof InjuryRiskInput] === undefined);
+      setCurrentStep(missing >= 0 ? missing : 0);
+      return;
+    }
+    router.push(`/utility/injury-risk/result?${injuryRiskInputToParams(parsed).toString()}`);
+  };
+
   const handleAnswer = (value: string) => {
+    const answeredStep = currentStep;
     const nextFormData = {
       ...formData,
       [currentQuestion.id]: value
     };
 
     setFormData(nextFormData);
-    window.setTimeout(() => handleNext(nextFormData), AUTO_ADVANCE_DELAY_MS);
+    clearAdvanceTimer();
+    advanceTimer.current = window.setTimeout(() => {
+      advanceTimer.current = null;
+      if (answeredStep < questions.length - 1) {
+        // 답한 질문에 아직 머물러 있을 때만 한 칸 넘깁니다(다음 버튼과 겹쳐 질문을 건너뛰지 않도록).
+        setCurrentStep((step) => (step === answeredStep ? step + 1 : step));
+      } else {
+        goToResult(nextFormData);
+      }
+    }, AUTO_ADVANCE_DELAY_MS);
   };
 
-  const handleNext = (nextFormData = formData) => {
+  const handleNext = () => {
+    clearAdvanceTimer();
     if (currentStep < questions.length - 1) {
       setCurrentStep(prev => prev + 1);
     } else {
-      // 모든 질문 완료 - 결과 계산
-      const injury = nextFormData.previousInjuries as unknown;
-      const input = {
-        ...nextFormData,
-        age: Number(nextFormData.age),
-        previousInjuries: Array.isArray(injury) ? injury.map(String) : [String(injury ?? 'none')],
-      } as InjuryRiskInput;
-      const result = calculateInjuryRisk(input);
-      
-      // 결과 페이지로 이동
-      const params = new URLSearchParams();
-      params.append('riskScore', result.riskScore.toString());
-      params.append('riskLevel', result.riskLevel);
-      params.append('riskFactors', JSON.stringify(result.riskFactors));
-      params.append('preventionTips', JSON.stringify(result.preventionTips));
-      params.append('equipmentRecommendations', JSON.stringify(result.equipmentRecommendations));
-      params.append('trainingAdjustments', JSON.stringify(result.trainingAdjustments));
-      params.append('warningSigns', JSON.stringify(result.warningSigns));
-      
-      router.push(`/utility/injury-risk/result?${params.toString()}`);
+      goToResult(formData);
     }
   };
 
   const handlePrevious = () => {
+    clearAdvanceTimer();
     if (currentStep > 0) {
       setCurrentStep(prev => prev - 1);
     }
@@ -196,17 +220,6 @@ export default function InjuryRiskTest() {
     return currentValue !== undefined && currentValue !== null;
   };
 
-  if (currentStep >= questions.length) {
-    return (
-      <div className="min-h-screen bg-white flex items-center justify-center">
-        <div className="text-center">
-          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-red-600 mx-auto mb-4"></div>
-          <p className="text-gray-600">결과를 분석하고 있습니다...</p>
-        </div>
-      </div>
-    );
-  }
-
   return (
     <div className="min-h-screen bg-white">
       {/* Header - 컴팩트하게 */}
@@ -214,10 +227,10 @@ export default function InjuryRiskTest() {
         <div className="container mx-auto max-w-4xl px-4">
           <div className="text-center mb-4">
             <Badge className="bg-red-100 text-red-800 px-3 py-1 mb-2 text-xs font-semibold">
-              🛡️ 부상 예방 참고 점검
+              부상 예방 참고 점검
             </Badge>
             <h1 className="text-xl md:text-2xl font-bold text-gray-900 mb-2">
-              안전한 테니스를 위한 체크
+              부상 예방 참고 점검 (10개 질문)
             </h1>
             <p className="text-gray-600 text-sm">
               {currentStepInfo.title}: {currentStepInfo.description}
@@ -312,16 +325,17 @@ export default function InjuryRiskTest() {
         <div className="container mx-auto max-w-4xl container-padding">
           <div className="text-center">
             <h2 className="text-xl font-bold text-gray-900 mb-4">
-              부상 예방 안내
+              이 점검이 하는 일과 하지 않는 일
             </h2>
             <p className="text-gray-600 mb-6">
-              입력한 항목에 편집 기준 가산점을 더하고 0~100점으로 환산해 참고 점수와 일반적인 안내를 보여줍니다. 결과는 의학적 진단이나 개인별 부상 위험 예측이 아닙니다.
+              고른 답마다 TennisFriends 편집 기준 가산점을 더하고(합계 10~215점), 최고 합계 215점을 100으로 놓고 0~100점으로 환산해 참고 점수와 일반 안내를 보여줍니다. 가산점은 연구로 검증된 가중치가 아니며, 결과는 의학적 진단이나 개인별 부상 확률 예측이 아닙니다. 허리 부상 이력은 점수에 더하지 않습니다. 답은 결과 페이지 주소에만 담기고 따로 저장하지 않습니다.
             </p>
             <div className="bg-red-50 border border-red-200 rounded-xl p-6">
-              <h3 className="font-semibold text-red-900 mb-2">🛡️ 중요 안내</h3>
+              <h3 className="font-semibold text-red-900 mb-2">중요 안내</h3>
               <p className="text-red-800 text-sm leading-relaxed">
-                이 점검은 일반적인 참고 자료입니다. 경기 중 통증이 생기면 그날은 플레이를 멈추고,
-                통증이 계속되거나 부상이 의심되면 반드시 의료 전문가와 상담하시기 바랍니다.
+                지금 아픈 곳이 있다면 점검보다 몸 상태가 먼저입니다. 경기 중 통증이 생기면 그날은 플레이를 멈추고,
+                통증이 계속되거나 부상이 의심되면 점수와 상관없이 의사나 물리치료사와 상담하세요.
+                진료가 필요한 신호(NHS 안내)는 결과 화면과 <Link href="/utility/injury-risk" className="underline">점검 안내 페이지</Link>에 정리해 두었습니다.
               </p>
             </div>
           </div>

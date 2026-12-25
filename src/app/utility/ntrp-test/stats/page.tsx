@@ -121,6 +121,21 @@ export default function NtrpStatsPage() {
           최고·평균은 현재 15문항 합산 모델(legacy-sum-v2) 기록 {summary?.count ?? 0}건만 계산합니다.
           {unversionedCount > 0 && ` 채점 버전을 확인할 수 없는 이전 기록 ${unversionedCount}건은 합산하지 않습니다.`}
         </p>
+        <section className="mb-8 rounded-lg border border-emerald-100 bg-emerald-50 p-5 text-sm leading-6 text-emerald-950 dark:border-emerald-900 dark:bg-emerald-950 dark:text-emerald-100">
+          <h2 className="mb-1 text-base font-bold">이 숫자를 읽는 법</h2>
+          <ul className="list-disc space-y-1 pl-5">
+            <li>위 점수와 평균은 이 브라우저에서 완료한 기록만으로 계산합니다. 다른 방문자의 결과나 예시 데이터는 섞지 않습니다.</li>
+            <li>점수는 이 사이트 자가점검의 15~75점 합산값이고, 레벨은 그 합산값을 구간으로 나눈 참고값입니다. 공식 NTRP 등급(1.5~7.0, 0.5 단위)과는 다른 척도입니다.</li>
+            <li>
+              공식 등급은 USTA 리그·대회 경기 결과로 산출됩니다(출처:{" "}
+              <a href="https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html" target="_blank" rel="noopener noreferrer" className="font-semibold underline">
+                USTA 공식 NTRP 안내
+                <span className="sr-only"> (새 창에서 열림)</span>
+              </a>
+              ).
+            </li>
+          </ul>
+        </section>
 
         <Card>
           <CardContent className="p-6">

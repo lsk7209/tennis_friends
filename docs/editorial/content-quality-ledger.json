@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:55:40.218Z",
+  "updatedAt": "2026-12-25T15:36:24.403Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -125342,7 +125342,7 @@
         "src/app/utility/page.tsx"
       ],
       "status": "approved",
-      "author": "Risky batch 71 utility-index author A, B, C (executor); Risky batch 72 integrator update; Risky batch 73 integrator update",
+      "author": "Risky batch 71 utility-index author A, B, C (executor); Risky batch 72 integrator update; Risky batch 73 integrator update; Risky batch 74 integrator update",
       "readerQuestion": "테니스프렌즈에 어떤 무료 도구가 있고, 각 도구가 실제로 무엇을 해 주나요?",
       "differentiation": null,
       "before": {
@@ -125353,54 +125353,36 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "32f3c0f67151515e589cbf408c564c2c16757b09ed605229b312a16d041f30bd",
+        "contentHash": "72ec7dbe497f9cd4d60d8c1c0aadb50be0e6b5b9d3776a015260fd826aadd32b",
         "scores": {
           "facts": 25,
           "sources": 15,
-          "usefulness": 19,
-          "depth": 14,
-          "language": 10,
-          "intent": 10,
-          "accessibility": 4
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
         },
-        "score": 97,
+        "score": 98,
         "vetoes": []
       },
       "sources": [
         {
           "official": true,
-          "url": "https://www.who.int/news-room/q-a-detail/radiation-the-ultraviolet-(uv)-index",
-          "checkedAt": "2026-12-25T20:23:12+09:00",
+          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "checkedAt": "2026-12-26T00:18:17+09:00",
           "claims": [
-            "weather-check 카드 features의 'WHO·NHS 자외선 안내' 근거: UV 3~7은 한낮 그늘·셔츠·자외선 차단제·모자, 8 이상은 한낮 야외 활동을 피하라는 WHO 안내"
+            "폴리 44~54(파워 44~49·컨트롤 50~54), 하이브리드 46~56(46~51·52~56), 나일론/거트 50~60(50~55·56~60)lb — 텐션 카드의 'Wilson 재질별 구간에서 출발' 확인"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
-        },
-        {
-          "official": true,
-          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
-          "checkedAt": "2026-12-25T20:23:12+09:00",
-          "claims": [
-            "apparel-recommendation 'AAOS 신발 시착 팁'(하루 끝·운동 뒤, 평소 양말, 1/2인치 여유)과 shoe-wear-tracker 'AAOS 코트화 안내'(모든 방향 안정성, 신지 않아도 쿠셔닝이 약해짐) 근거"
-          ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
-        },
-        {
-          "official": true,
-          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
-          "checkedAt": "2026-12-25T20:23:12+09:00",
-          "claims": [
-            "tennis-goal-streak-tracker 'NHS 활동 지침 참고 링크' 근거: 주 150분 중강도 또는 75분 고강도, 주 2일 이상 근력, 4~5일 이상에 고르게 나누기"
-          ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S2-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-25T20:42:46+09:00",
+        "reviewedAt": "2026-12-26T00:19:46+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json",
-        "contentHash": "32f3c0f67151515e589cbf408c564c2c16757b09ed605229b312a16d041f30bd"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S2-editorial-review.json",
+        "contentHash": "72ec7dbe497f9cd4d60d8c1c0aadb50be0e6b5b9d3776a015260fd826aadd32b"
       },
       "checks": [],
       "deployment": {
@@ -127368,7 +127350,7 @@
         "src/app/utility/injury-risk/page.tsx"
       ],
       "status": "approved",
-      "author": "Risky batch 69 tool author M (executor); Risky batch 69 fix author (executor)",
+      "author": "Risky batch 69 tool author M (executor); Risky batch 69 fix author (executor); Risky batch 74 integrator update",
       "readerQuestion": "내 테니스 습관 중 어떤 항목이 부상 예방 점검 점수를 올리고, 아플 때는 언제 진료를 받아야 하나?",
       "differentiation": null,
       "before": {
@@ -127381,9 +127363,9 @@
       "after": {
         "contentHash": "9daa82a074413264d61fcfca4bdcc4e1ed745a2db45039a1b29efcd4133ef89b",
         "scores": {
-          "facts": 25,
+          "facts": 24,
           "sources": 15,
-          "usefulness": 19,
+          "usefulness": 20,
           "depth": 15,
           "language": 9,
           "intent": 10,
@@ -127396,29 +127378,32 @@
         {
           "official": true,
           "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
-          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "checkedAt": "2026-12-26T00:18:14+09:00",
           "claims": [
-            "999 4항목과 주석(X-ray, Do not drive, Bring any medicines)",
-            "111 6항목(very high temperature, or feel hot, cold or shivery 포함)",
-            "PRICE 2~3일, 얼음 최대 20분 2~3시간마다, 처음 며칠 열·술·마사지 피하기"
+            "999/A&E 4항목(하나라도)과 주석 3개(엑스레이, 직접 운전 금지·구급차, 복용 약)",
+            "111 6항목과 주석 2개(111 전화·111 online, urgent treatment centre)",
+            "PRICE 처음 2~3일, 얼음 최대 20분·2~3시간마다",
+            "열(뜨거운 목욕·찜질)·술·마사지 피하기 — 원문 기간은 'for the first couple of days'"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R2-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
-          "checkedAt": "2026-12-25T13:57:39+09:00",
+          "checkedAt": "2026-12-26T00:18:14+09:00",
           "claims": [
-            "워밍업 5~10분, 쿨다운 5~10분 걷는 속도 줄이기, 스트레칭 10~30초, 반동 없이, 강하지만 아프지 않게"
+            "Warm up for 5 to 10 minutes",
+            "Reduce your walking speed for 5–10 minutes",
+            "Hold each stretch 10 to 30 seconds · Do not bounce · strong, but not painful"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R2-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-25T13:57:39+09:00",
+        "reviewedAt": "2026-12-26T00:19:33+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch69-FIX-editorial-review.json",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R2-editorial-review.json",
         "contentHash": "9daa82a074413264d61fcfca4bdcc4e1ed745a2db45039a1b29efcd4133ef89b"
       },
       "checks": [],
@@ -127445,9 +127430,9 @@
       "sourceFiles": [
         "src/app/utility/injury-risk/result/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 74 tool-flow author R (executor); Risky batch 74 fix authors (executor)",
+      "readerQuestion": "내 참고 점수와 점수를 올린 항목은 무엇이고, 아플 때 언제 진료를 받아야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "5fd4d33a77a6f87cd3a6ed4d4539ca65c101ebfd3be9afd83120078f57269f93",
@@ -127457,18 +127442,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ed6a33d697da706aabbcb2c99e7d21ed622226cbf5d4d15dab606b54a533bc7c",
-        "scores": {},
-        "score": null,
+        "contentHash": "75e54bd735c898ef235bbdeaae32f4265fd12aff6b9caa882cbcb2793f04c287",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "999/A&E 목록 4개와 주석(운전하지 말 것, 약 챙기기, 골절·엑스레이)",
+            "111 목록 6개와 주석(urgent treatment centre)",
+            "GP 목록: 스스로 관리해도 심해지거나 나아지지 않음",
+            "PRICE 처음 2~3일, 얼음 최대 20분 2~3시간마다",
+            "열·술·마사지는 'for the first couple of days' 피하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/seasonal-health/heatwave-how-to-cope-in-hot-weather/",
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "Drink extra fluids but avoid alcohol, caffeine and hot drinks",
+            "avoid exercise or activity that makes you hotter",
+            "stay in the shade especially between 11am and 3pm",
+            "열탈진·열사병 페이지로 연결"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "워밍업 5~10분",
+            "걷는 속도를 줄이는 쿨다운 5~10분",
+            "스트레칭 10~30초, 반동 없이, 강하지만 아프지 않게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T00:35:16+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json",
+        "contentHash": "75e54bd735c898ef235bbdeaae32f4265fd12aff6b9caa882cbcb2793f04c287"
       },
       "checks": [],
       "deployment": {
@@ -127482,7 +127512,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -127494,9 +127524,9 @@
       "sourceFiles": [
         "src/app/utility/injury-risk/test/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 74 tool-flow author R (executor); Risky batch 74 fix authors (executor)",
+      "readerQuestion": "10개 질문에 답하면 어떤 습관이 부상 예방 참고 점수를 올리는지 알 수 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "94686cd14f83bae5c3ac5f727d5dccf2289b4851b4ffdbf6223d1e819966b897",
@@ -127506,18 +127536,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e09eca7c283612545af3380e103a107c63676f6d5f23bcb1992976544bf24800",
-        "scores": {},
-        "score": null,
+        "contentHash": "3dcc9edf67278a338963c27e137896d4d21f4de49bb0be1bbee2849a9d45b28f",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-26T00:18:14+09:00",
+          "claims": [
+            "999/A&E 4항목(하나라도)과 주석 3개(엑스레이, 직접 운전 금지·구급차, 복용 약)",
+            "111 6항목과 주석 2개(111 전화·111 online, urgent treatment centre)",
+            "PRICE 처음 2~3일, 얼음 최대 20분·2~3시간마다",
+            "열(뜨거운 목욕·찜질)·술·마사지 피하기 — 원문 기간은 'for the first couple of days'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T00:19:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R2-editorial-review.json",
+        "contentHash": "3dcc9edf67278a338963c27e137896d4d21f4de49bb0be1bbee2849a9d45b28f"
       },
       "checks": [],
       "deployment": {
@@ -127531,7 +127582,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -127638,9 +127689,9 @@
       "sourceFiles": [
         "src/app/utility/match-analyzer/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 74 tool-flow author S (executor); Risky batch 74 fix authors (executor)",
+      "readerQuestion": "이 경기 분석 도구는 실제로 무엇을 계산하나?",
       "differentiation": null,
       "before": {
         "contentHash": "3cb6f31fd76557965dddde79c59173184f61198e146979c999400da2d647a167",
@@ -127650,18 +127701,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7812a290a96ccc8902964f273f3d0af4798877dbe177f47d6ac45a1dcd6bcc37",
-        "scores": {},
-        "score": null,
+        "contentHash": "6a3f0540ccb727bd4f6b4a1a609d52e418f80012e5b7380260f9dbaf9303e819",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T00:18:17+09:00",
+          "claims": [
+            "규칙 20(SECOND SERVICE): 첫 서브가 폴트면 같은 쪽에서 다시 서브",
+            "규칙 24(a): 연속 두 번 폴트면 포인트를 잃음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T00:19:46+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S2-editorial-review.json",
+        "contentHash": "6a3f0540ccb727bd4f6b4a1a609d52e418f80012e5b7380260f9dbaf9303e819"
       },
       "checks": [],
       "deployment": {
@@ -127675,7 +127745,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -127687,9 +127757,9 @@
       "sourceFiles": [
         "src/app/utility/match-analyzer/result/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 74 tool-flow author S (executor); Risky batch 74 fix authors (executor)",
+      "readerQuestion": "내가 넣은 숫자로 어떤 비율과 등급이 나왔고, 그 등급은 무엇을 뜻하나?",
       "differentiation": null,
       "before": {
         "contentHash": "41fe7adb1d72c0d2ec6ac5b9663329fb837a75723c8dee2920acf31b1e6485cc",
@@ -127699,18 +127769,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "25fddec3c3f63275ab42ec38c605a86c99f95771e634aa517b4bcc5e7c8513a7",
-        "scores": {},
-        "score": null,
+        "contentHash": "fbc435cfb2e45a70fcf36f76b27c619f68ab1d29a02ad1fca0b7732a1afe7f1a",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T00:18:17+09:00",
+          "claims": [
+            "규칙 20(SECOND SERVICE): 첫 서브가 폴트면 같은 쪽에서 다시 서브",
+            "규칙 24(a): 연속 두 번 폴트면 포인트를 잃음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T00:19:46+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S2-editorial-review.json",
+        "contentHash": "fbc435cfb2e45a70fcf36f76b27c619f68ab1d29a02ad1fca0b7732a1afe7f1a"
       },
       "checks": [],
       "deployment": {
@@ -127724,7 +127813,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -127736,9 +127825,9 @@
       "sourceFiles": [
         "src/app/utility/match-analyzer/test/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 74 tool-flow author S (executor); Risky batch 74 fix authors (executor)",
+      "readerQuestion": "경기 중 무엇을 세어서 어떤 숫자를 넣으면 되나?",
       "differentiation": null,
       "before": {
         "contentHash": "d8e351a10f178591217f5b56c3f291439f18a6417489dde0ddc1ec4daf6cefb1",
@@ -127748,18 +127837,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "02f2f7eccc70c8ca77221924660e14894a282234e33363cd48fed51e370433f4",
-        "scores": {},
-        "score": null,
+        "contentHash": "c5b4ce1aedbb8e6917b7062dd5899df56ae538ea666e03f6d10b3a784392f1a1",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T00:18:17+09:00",
+          "claims": [
+            "규칙 20(SECOND SERVICE): 첫 서브가 폴트면 같은 쪽에서 다시 서브",
+            "규칙 24(a): 연속 두 번 폴트면 포인트를 잃음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T00:19:46+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S2-editorial-review.json",
+        "contentHash": "c5b4ce1aedbb8e6917b7062dd5899df56ae538ea666e03f6d10b3a784392f1a1"
       },
       "checks": [],
       "deployment": {
@@ -127773,7 +127881,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -128191,9 +128299,9 @@
       "sourceFiles": [
         "src/app/utility/ntrp-test/leaderboard/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 74 tool-flow author S (executor); Risky batch 74 fix authors (executor)",
+      "readerQuestion": "NTRP 리더보드에서 다른 사람과 순위를 볼 수 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "d14b197ac699d52736f43b909dc81f6e0140b54bc03b28116567b8c9aeaa37fc",
@@ -128203,18 +128311,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "88c6380d78196a8906165239a3061841c1a73de394660960304217a8d6aea5da",
-        "scores": {},
-        "score": null,
+        "contentHash": "93a41cc91b188c2521584828d42097ebd22d36aaa127479246a68b99acfba958",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html",
+          "checkedAt": "2026-12-25T23:54:23+09:00",
+          "claims": [
+            "공식 NTRP 1.5~7.0, 0.5 단위",
+            "등급은 USTA 리그 경기 결과로 산출"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T23:54:23+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S-editorial-review.json",
+        "contentHash": "93a41cc91b188c2521584828d42097ebd22d36aaa127479246a68b99acfba958"
       },
       "checks": [],
       "deployment": {
@@ -128228,7 +128355,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -128240,9 +128367,9 @@
       "sourceFiles": [
         "src/app/utility/ntrp-test/result/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 74 tool-flow author S (executor); Risky batch 74 fix authors (executor)",
+      "readerQuestion": "내 자가점검 레벨이 공식 NTRP 척도에서 어디쯤이고 무엇을 연습하면 되나?",
       "differentiation": null,
       "before": {
         "contentHash": "8a4827bb790232d3aba2deb8f6a7322aa249d140c402c815d64ef96f067a3ef3",
@@ -128252,18 +128379,36 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d762d7b707d196c3ff68f6640db36127c8fcdeb033b6260b886493d3e60c6e77",
-        "scores": {},
-        "score": null,
+        "contentHash": "73c9f1390a94414128c5bbf4394bcd46b37d898d904e69164665d60175a26ae6",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html",
+          "checkedAt": "2026-12-25T23:54:23+09:00",
+          "claims": [
+            "공식 NTRP 1.5~7.0, 0.5 단위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T23:54:23+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S-editorial-review.json",
+        "contentHash": "73c9f1390a94414128c5bbf4394bcd46b37d898d904e69164665d60175a26ae6"
       },
       "checks": [],
       "deployment": {
@@ -128277,7 +128422,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -128289,9 +128434,9 @@
       "sourceFiles": [
         "src/app/utility/ntrp-test/stats/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 74 tool-flow author S (executor); Risky batch 74 fix authors (executor)",
+      "readerQuestion": "이 페이지 최고·평균 점수는 누구의 데이터이고 공식 등급과 어떻게 다른가?",
       "differentiation": null,
       "before": {
         "contentHash": "d10f42a2d90e80bf9b6403d6d2ab52de096c8c78711d05f30aad5fb40ea3b0b1",
@@ -128301,18 +128446,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "eaf65f8524444cc9cb9aa33eadc165b21756a7f76b419ea37e38a5de1e528c91",
-        "scores": {},
-        "score": null,
+        "contentHash": "026a068511492001c627c47c34396a546a7451a38a48a08a994a944cb3f9e6b4",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html",
+          "checkedAt": "2026-12-25T23:54:23+09:00",
+          "claims": [
+            "공식 NTRP 1.5~7.0, 0.5 단위",
+            "등급은 USTA 성인 리그 경기로 산출(일부 섹션 대회 포함)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T23:54:23+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S-editorial-review.json",
+        "contentHash": "026a068511492001c627c47c34396a546a7451a38a48a08a994a944cb3f9e6b4"
       },
       "checks": [],
       "deployment": {
@@ -128326,7 +128490,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -128338,9 +128502,9 @@
       "sourceFiles": [
         "src/app/utility/ntrp-test/test/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 74 tool-flow author S (executor); Risky batch 74 fix authors (executor)",
+      "readerQuestion": "15문항에 답하면 무엇이 계산되고, 내 답은 어디로 가나?",
       "differentiation": null,
       "before": {
         "contentHash": "8605521bb5234bf9c1b93d8e322c51309d8b0f9894f51fe19ba6448a3fa1eb75",
@@ -128350,18 +128514,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "14a3ad58428b6e0d2ce70181ca7e7d9bab7bd84628953948d1f1cf82dd7d3bc6",
-        "scores": {},
-        "score": null,
+        "contentHash": "24228935ca85aa9d4b4fc9239ff9256a1083c829ae98dcfca99d03db6d1f1b0f",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html",
+          "checkedAt": "2026-12-25T23:54:23+09:00",
+          "claims": [
+            "공식 NTRP 1.5(beginner)~7.0(touring pro), 0.5 단위",
+            "등급은 USTA 성인 리그 경기로 산출, 일부 섹션은 공인 대회·추가 리그 포함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T23:54:23+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S-editorial-review.json",
+        "contentHash": "24228935ca85aa9d4b4fc9239ff9256a1083c829ae98dcfca99d03db6d1f1b0f"
       },
       "checks": [],
       "deployment": {
@@ -128375,7 +128558,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -130098,9 +130281,9 @@
       "sourceFiles": [
         "src/app/utility/string-tension/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 74 landing author T (executor); Risky batch 74 fix authors (executor)",
+      "readerQuestion": "처음 스트링을 맬 때 내 라켓·스트링·성향이면 몇 lb부터 시작하면 되고, 그 숫자는 어떻게 나온 것인가?",
       "differentiation": null,
       "before": {
         "contentHash": "19979eff5600426e69acb4fc63ffc2daf8982bea26dd92bad853c1cf9544c107",
@@ -130110,18 +130293,50 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d801748464fdaddf474b13d84e7541a0c08f47e2b86c9a29b6d2d5e729adabbe",
-        "scores": {},
-        "score": null,
+        "contentHash": "a3945bd6808db7bb088002886273997e4ffb016ebb812008b10196e12725450f",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "재질 범위: 폴리 44–54, 하이브리드 46–56, 나일론/거트 50–60lb",
+            "파워·컨트롤 구간: 폴리 44–49/50–54, 하이브리드 46–51/52–56, 나일론/거트 50–55/56–60",
+            "수준별 표: 나일론/거트·하이브리드는 상급일수록 낮고 폴리는 상급일수록 높음",
+            "폴리는 나일론보다 2lb 낮게",
+            "높을수록 컨트롤, 낮을수록 파워",
+            "헤드 크기·타구감은 다루지 않음, 멀티필라멘트 범위 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://au.wilson.com/products/clash-100-v3-tennis-racket",
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "Tension range: 50 to 60 pounds, optimum 55 pounds"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T00:35:16+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json",
+        "contentHash": "a3945bd6808db7bb088002886273997e4ffb016ebb812008b10196e12725450f"
       },
       "checks": [],
       "deployment": {
@@ -130135,7 +130350,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -130147,9 +130362,9 @@
       "sourceFiles": [
         "src/app/utility/string-tension/result/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 74 tool-flow author R (executor); Risky batch 74 fix authors (executor)",
+      "readerQuestion": "계산된 텐션 시작점은 어떤 규칙으로 나왔고, 어느 범위 안에서 조정하면 되나?",
       "differentiation": null,
       "before": {
         "contentHash": "f73e083edd9baffd0057638afdecee5f6384d47c5b609b0d098622096fae5de9",
@@ -130159,18 +130374,50 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7ce43dd39a568cf03d28bf3a2871a6a585f30ec007e6339e235ebd7e0c0b4dc0",
-        "scores": {},
-        "score": null,
+        "contentHash": "eb9e8c445a3e7c81e075de9c326ee45ab042e5af5bf76242811b65ea416cac9b",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "재질 범위: 폴리 44–54, 하이브리드 46–56, 나일론/거트 50–60lb",
+            "파워·컨트롤 구간: 폴리 44–49/50–54, 하이브리드 46–51/52–56, 나일론/거트 50–55/56–60",
+            "수준별 표: 나일론/거트·하이브리드는 상급일수록 낮고 폴리는 상급일수록 높음",
+            "폴리는 나일론보다 2lb 낮게",
+            "높을수록 컨트롤, 낮을수록 파워",
+            "헤드 크기·타구감은 다루지 않음, 멀티필라멘트 범위 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://au.wilson.com/products/clash-100-v3-tennis-racket",
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "Tension range: 50 to 60 pounds, optimum 55 pounds"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T00:35:16+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json",
+        "contentHash": "eb9e8c445a3e7c81e075de9c326ee45ab042e5af5bf76242811b65ea416cac9b"
       },
       "checks": [],
       "deployment": {
@@ -130184,7 +130431,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -130196,9 +130443,9 @@
       "sourceFiles": [
         "src/app/utility/string-tension/test/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 74 tool-flow author R (executor); Risky batch 74 fix authors (executor)",
+      "readerQuestion": "내 라켓·스트링·성향을 넣으면 처음 맬 텐션 시작점을 어떻게 고르나?",
       "differentiation": null,
       "before": {
         "contentHash": "d870e0a18d1ecdaaf4d248ff3534e55000803d477a3d87a817f3911c12bc865d",
@@ -130208,18 +130455,41 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e3ce992070ab4fa7befa5bdd20ff957d7252a40fd28efa886d24e088b4b22764",
-        "scores": {},
-        "score": null,
+        "contentHash": "f19621e8e6624a5ac964697c582d1e4e37148fe6bd074f2a5ac96995778f27d9",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "checkedAt": "2026-12-26T00:18:14+09:00",
+          "claims": [
+            "재질별 범위 Nylon/Gut 50–60, Hybrid 46–56, Polyester 44–54lb (멀티필라멘트 언급 없음)",
+            "파워/컨트롤 구간 Nylon/Gut 50–55/56–60, Hybrid 46–51/52–56, Poly 44–49/50–54lb",
+            "높을수록 컨트롤·낮을수록 파워",
+            "Because polyester is a stiffer material, string 2lbs (1kg) looser than nylon",
+            "수준별 표: 나일론·거트와 하이브리드는 초급→상급으로 갈수록 낮아지고, 폴리만 높아짐",
+            "헤드 크기·계절/기온·타구감 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T00:19:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R2-editorial-review.json",
+        "contentHash": "f19621e8e6624a5ac964697c582d1e4e37148fe6bd074f2a5ac96995778f27d9"
       },
       "checks": [],
       "deployment": {
@@ -130233,7 +130503,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -130936,9 +131206,9 @@
       "sourceFiles": [
         "src/app/utility/training-planner/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 74 landing author T (executor); Risky batch 74 fix authors (executor)",
+      "readerQuestion": "이 플래너에 무엇을 넣으면 어떤 훈련 계획이 나오고, 그 계획이 내 운동량을 판단해 주는가?",
       "differentiation": null,
       "before": {
         "contentHash": "f14748a051cb0c34f99097f1b38efc469cb75ff3b53d62bf11ef079fb6ecb2e4",
@@ -130948,18 +131218,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "fbf66ad0cb7dd863e112789970e5f1c80df5a9e40574989c459373457a14e55a",
-        "scores": {},
-        "score": null,
+        "contentHash": "6c7b5ffd5c1c1cb47cfa3f4dd3745eb6f27dc8bb0db07304e08fbc28bc928a37",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/knee-pain-and-other-running-injuries/",
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "'Do not run if you're in pain, and only start running again when you have recovered sufficiently.'",
+            "무릎: 'If the pain is severe or the knee is swollen, see a GP straight away.'",
+            "무릎: 'If you still feel pain after a week's rest, see a GP or physiotherapist.'",
+            "999·111·A&E 기준은 이 페이지에 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "중간 강도 주 150분 이상 또는 높은 강도 주 75분 이상",
+            "근력 운동 주 2일 이상",
+            "4~5일이나 매일로 고르게 나누기",
+            "오래 운동하지 않았거나 질환·걱정이 있으면 먼저 GP와 상의",
+            "통증 시 중단 문장은 이 페이지에 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "워밍업 5~10분",
+            "걷는 속도를 줄이는 쿨다운 5~10분",
+            "스트레칭 10~30초, 반동 없이, 강하지만 아프지 않게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T00:35:16+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json",
+        "contentHash": "6c7b5ffd5c1c1cb47cfa3f4dd3745eb6f27dc8bb0db07304e08fbc28bc928a37"
       },
       "checks": [],
       "deployment": {
@@ -130973,7 +131288,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -130985,9 +131300,9 @@
       "sourceFiles": [
         "src/app/utility/training-planner/result/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 74 tool-flow author R (executor); Risky batch 74 fix authors (executor)",
+      "readerQuestion": "만들어진 주간 계획은 어떤 규칙에서 나왔고, 무엇을 기록하며 따라 하면 되나?",
       "differentiation": null,
       "before": {
         "contentHash": "351bc0cdb7e2d210844f5b6e286cef836675d221d9414624617176afcfc53e93",
@@ -130997,18 +131312,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ff99f6bf11efeb6d0cfd879c03aa60126e9c3a8919af245dfd7872096c01bf7d",
-        "scores": {},
-        "score": null,
+        "contentHash": "a927a9eac9dae6c9f76746f8599704188d24cc7106c7fe1403874320e85bddad",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/knee-pain-and-other-running-injuries/",
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "'Do not run if you're in pain, and only start running again when you have recovered sufficiently.'",
+            "무릎: 'If the pain is severe or the knee is swollen, see a GP straight away.'",
+            "무릎: 'If you still feel pain after a week's rest, see a GP or physiotherapist.'",
+            "999·111·A&E 기준은 이 페이지에 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "중간 강도 주 150분 이상 또는 높은 강도 주 75분 이상",
+            "근력 운동 주 2일 이상",
+            "4~5일이나 매일로 고르게 나누기",
+            "오래 운동하지 않았거나 질환·걱정이 있으면 먼저 GP와 상의",
+            "통증 시 중단 문장은 이 페이지에 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "워밍업 5~10분",
+            "걷는 속도를 줄이는 쿨다운 5~10분",
+            "스트레칭 10~30초, 반동 없이, 강하지만 아프지 않게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T00:35:16+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json",
+        "contentHash": "a927a9eac9dae6c9f76746f8599704188d24cc7106c7fe1403874320e85bddad"
       },
       "checks": [],
       "deployment": {
@@ -131022,7 +131382,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -131034,9 +131394,9 @@
       "sourceFiles": [
         "src/app/utility/training-planner/test/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 74 tool-flow author R (executor); Risky batch 74 fix authors (executor)",
+      "readerQuestion": "주당 시간·세션 시간·수준을 넣으면 어떤 규칙으로 주간 계획이 만들어지나?",
       "differentiation": null,
       "before": {
         "contentHash": "6ad5db34294a22f3ed371a95de98c8c2d66c50244bb6ff1fed6ddd5dad20e3dd",
@@ -131046,18 +131406,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c818772f9b66884c958671ba6c0d7faec7f59c8cb0c1c0539b5c484a916b484e",
-        "scores": {},
-        "score": null,
+        "contentHash": "c867276fa625ee4667142dfa5c5713bcf31e97a88ee0df669c95deba2e84ba70",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/knee-pain-and-other-running-injuries/",
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "'Do not run if you're in pain, and only start running again when you have recovered sufficiently.'",
+            "무릎: 'If the pain is severe or the knee is swollen, see a GP straight away.'",
+            "무릎: 'If you still feel pain after a week's rest, see a GP or physiotherapist.'",
+            "999·111·A&E 기준은 이 페이지에 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T00:35:16+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json",
+        "contentHash": "c867276fa625ee4667142dfa5c5713bcf31e97a88ee0df669c95deba2e84ba70"
       },
       "checks": [],
       "deployment": {
@@ -131071,7 +131452,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import { generatePageMetadata } from "@/lib/seo/metadata-helpers";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "경기 분석기",
+  title: "경기 기록 요약 도구",
   description:
-    "경기 데이터를 분석하여 다음 승부 포인트를 찾으세요. 서브, 리턴, 랠리 패턴 등 주요 지표를 확인합니다.",
+    "직접 센 첫 서브·리턴·위너·에러·네트·브레이크 기회 숫자를 넣으면 5가지 비율과 편집 기준 참고 등급을 보여 주는 규칙 기반 요약 도구입니다.",
   alternates: { canonical: "https://tennisfrens.com/utility/match-analyzer" },
   path: "/utility/match-analyzer",
   type: "website",
-  tags: ["경기 분석", "테니스 통계", "경기 데이터", "전술 분석", "승률 분석"],
+  tags: ["경기 기록", "테니스 통계", "첫 서브 성공률", "위너 에러 비율", "경기 복기"],
 });
 
 export default function MatchAnalyzerLayout({

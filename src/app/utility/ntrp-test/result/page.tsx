@@ -199,8 +199,16 @@ function ResultContent() {
             </p>
             <h2 className={`mb-4 text-2xl font-bold ${levelDetails.textColor}`}>{levelDetails.title}</h2>
             <p className="mx-auto mb-4 max-w-3xl text-lg leading-relaxed text-gray-700">{desc}</p>
-            <p className="mb-6 text-sm text-gray-700">
+            <p className="mb-2 text-sm text-gray-700">
               계산 기준: 기존 15문항 합산 모델(선택지 번호 1~5점 합계). 공식 NTRP 등급이 아닙니다.
+            </p>
+            <p className="mx-auto mb-6 max-w-3xl text-sm text-gray-700">
+              USTA 안내 기준 공식 NTRP는 1.5부터 7.0까지 0.5 단위입니다(
+              <a href="https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html" target="_blank" rel="noopener noreferrer" className="font-semibold underline">
+                USTA 공식 NTRP 안내
+                <span className="sr-only"> (새 창에서 열림)</span>
+              </a>
+              ). 이 자가점검은 그 가운데 1.5·2.5·3.0·3.5·4.0·4.5 구간과 5.0 이상을 묶은 &lsquo;5.0+&rsquo;만 보여 주며, 2.0은 나오지 않습니다. 구간 이름(입문·중급 등)은 TennisFriends가 붙인 것입니다.
             </p>
 
             <div className="mb-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -422,8 +430,8 @@ function ResultContent() {
                 <Card className="group h-full border-2 border-gray-200 bg-white transition-colors hover:border-red-600">
                   <CardContent className="p-6 text-center">
                     <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-red-100"><Shield className="h-8 w-8 text-red-700" aria-hidden="true" /></div>
-                    <h4 className="mb-2 font-bold text-gray-900">부상 예방</h4>
-                    <p className="text-sm text-gray-700">운동 습관 참고 점검</p>
+                    <h4 className="mb-2 font-bold text-gray-900">운동 습관 점검</h4>
+                    <p className="text-sm text-gray-700">진단이 아닌 습관 참고 점검</p>
                   </CardContent>
                 </Card>
               </Link>

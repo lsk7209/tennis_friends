@@ -1,0 +1,510 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T00:35:16+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/training-planner/result, /utility/training-planner, /utility/training-planner/test, /utility/string-tension, /utility/string-tension/result, /utility/injury-risk/result (batch 74 delta round 3: proposal-F2 + 통합 편집)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: NHS knee pain and other running injuries(일반 문장·무릎 기준·A&E/111 없음 확인), NHS 성인 신체활동(150/75분·근력 2일·GP 상의, 통증 문장 없음 확인), AHA warm-up/cool-down, Wilson 'What String Tension Should I Use'(범위·구간·수준별 표·헤드 크기/타구감 미언급), au.wilson.com Clash 100 v3(50~60파운드, 최적 55), NHS sprains and strains(999/111/GP 목록·주석·PRICE·처음 이틀), NHS heatwave how to cope. NHS 페이지는 WebFetch 저장본(2026-12-23~25 UTC). 열지 못한 자료 없음. 코드: /tmp/r3 스크래치 복사본에서 trainingPlanner.ts 645,600개 세션 전수 실행, injuryRiskCalc.ts 답별 점수, tensionCalc.ts 예시 실행(레포에 쓰기 없음). git diff HEAD -- scripts/: 삭제 4줄은 import 3줄(더 많은 이름을 가져오는 import로 교체)과 '45~65' 범위 단언 1줄(정확값 단언 49/46/52로 교체)뿐이고 나머지 198줄은 추가된 단언(30분 미만 거부, 6분 세션 주소 거부, 항목 합=세션 분, 순환, '목표 달성'·'고급 포핸드' 금지 등) — 약화 없음.",
+  "items": [
+    {
+      "route": "/utility/training-planner/result",
+      "contentHash": "a927a9eac9dae6c9f76746f8599704188d24cc7106c7fe1403874320e85bddad",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2차 필수 수정 5건이 모두 반영됐습니다: 순환 문장이 실제 규칙(주 4세션 이상 연습 경기, 주 4세션 3·9·15주·주 5세션 이상 3의 배수 주 회복)과 645,600개 세션 실행에서 한 건도 어긋나지 않습니다.",
+        "세션마다 '워밍업 + 연습 항목 + 자유 랠리 + 쿨다운 = 세션 분' 합계 줄이 붙고, 실행한 모든 조합에서 합이 세션 분과 같습니다.",
+        "개요 카드에 입력한 주당 시간과 계획에 들어간 시간, 넣지 않은 시간의 이유(내림 또는 주 7세션 상한), 고른 목표(계획 미반영 표시)가 나옵니다.",
+        "NHS 150분·75분 기준과 이 계획의 강도 표시를 더할 수 없다는 한계를 밝혔고, 통증 문장은 편집 안내로 표시한 뒤 NHS 달리기 부상 안내 원문(확인함)에 연결했습니다.",
+        "'목표 돌아보기'·'포핸드 방향·스핀 바꾸기 연습'으로 표현을 바꿨고, 이모지 aria-hidden과 주차 버튼 aria-pressed가 들어갔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "세션 카드 — 전술·체력 세션의 '자유 랠리·마무리'",
+          "reason": "남는 시간은 이제 정직하게 표시되지만, 1.5시간 전술 세션은 90분 중 55분(61%), 2시간 전술 세션은 120분 중 85분이 '자유 랠리·마무리'입니다(스크래치 실행). 계획표를 그대로 따라 하려는 독자에게 세션 대부분이 내용 없는 시간입니다.",
+          "fix": "세션 시간이 길 때 그 세션 종류의 연습 항목을 하나 더 넣거나(예: 전술 세션에 상황별 랠리), 연습 항목을 비율대로 늘리는 규칙을 두세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'이 계획이 만들어지는 방식과 한계' 마지막 항목·'체력과 몸 상태' 카드",
+          "reason": "통증 시 바로 진료할 기준으로 NHS 달리기 부상 안내 중 무릎 문장만 옮겼습니다(원문 범위 그대로라 틀리지는 않음). 같은 NHS 페이지의 '갑자기 날카로운 통증(아킬레스건 파열 가능) → 바로 GP', '발뒤꿈치가 많이 부으면 바로 GP'나, 사이트 안의 부상 예방 점검 결과에 있는 NHS 삐거나 접질림 999/111 기준으로 이어지는 안내가 없습니다.",
+          "fix": "'무릎 외 부위가 갑자기 심하게 아프거나 많이 부으면' 기준을 같은 NHS 페이지에서 한 줄 더 옮기거나, 부상 예방 점검 결과의 NHS 진료 신호 구획을 함께 링크하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "'일반 참고 사항'·'챙길 것'·'다음 단계' 카드 제목",
+          "reason": "기술·전술·체력과 몸 상태·멘탈·챙길 것·다음 단계 카드 제목이 CardTitle(div)이라 제목 목록에 나오지 않아, 화면 낭독기 사용자가 이 구획들로 건너뛸 수 없습니다.",
+          "fix": "CardTitle 안에 h3(카드 묶음 아래이므로)를 쓰거나 asChild로 제목 요소를 렌더링하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-running-injuries",
+          "url": "https://www.nhs.uk/live-well/exercise/knee-pain-and-other-running-injuries/",
+          "official": true,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "'Do not run if you're in pain, and only start running again when you have recovered sufficiently.'",
+            "무릎: 'If the pain is severe or the knee is swollen, see a GP straight away.'",
+            "무릎: 'If you still feel pain after a week's rest, see a GP or physiotherapist.'",
+            "999·111·A&E 기준은 이 페이지에 없음"
+          ]
+        },
+        {
+          "id": "nhs-activity-19-64",
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+          "official": true,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "중간 강도 주 150분 이상 또는 높은 강도 주 75분 이상",
+            "근력 운동 주 2일 이상",
+            "4~5일이나 매일로 고르게 나누기",
+            "오래 운동하지 않았거나 질환·걱정이 있으면 먼저 GP와 상의",
+            "통증 시 중단 문장은 이 페이지에 없음"
+          ]
+        },
+        {
+          "id": "aha-warmup-cooldown",
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "official": true,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "워밍업 5~10분",
+            "걷는 속도를 줄이는 쿨다운 5~10분",
+            "스트레칭 10~30초, 반동 없이, 강하지만 아프지 않게"
+          ]
+        },
+        {
+          "id": "code-trainingPlanner",
+          "url": "src/lib/trainingPlanner.ts (/tmp/r3 스크래치 복사본, node 22)",
+          "official": false,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "645,600개 세션(수준4×스타일5×체력4×세션 길이18×배수13의 모든 주)에서 항목 합 = 세션 분, 0분 이하 항목 없음",
+            "순환 문장과 실제 세션 종류 불일치 0건: 주1 기술, 주2 기술·전술, 주3 +체력, 주4 연습 경기 짝수 주·회복 3/9/15주, 주5+ 회복 3의 배수 주",
+            "예시(중급·올라운드·보통·4.5h·1.5h) 8주 월·수·토 모두 중간, 기술 10/25/15/자유35/5, 전술 10/20/자유55/5, 체력 10/15/20/자유40/5",
+            "session=0.4 주소는 null(거부)"
+          ]
+        }
+      ],
+      "reviewNotes": "2차 FAIL 감점 8건 확인: facts(순환 문장)·sources(통증 출처)·usefulness 3건(목표 표시·주당 시간 차이·남는 시간)·depth(NHS 관계)·language('목표 달성'·'고급 포핸드')·accessibility(이모지·aria-pressed) 모두 해소. 의료 기준 문장 대조: '무릎 통증이 심하거나 부었으면 바로 GP', '일주일 쉬어도 아프면 GP나 물리치료사', '아플 때는 달리지 말고 충분히 회복한 뒤' 모두 원문과 뜻이 같고 and/or 오류 없음. '일반 참고 사항' 머리말의 '통증 문장은 NHS 달리기 부상 안내를 옮긴 것'은 '그날은 멈추세요' 부분이 편집 안내라는 한계 섹션 표시와 약간 결이 다르나 감점하지 않음. 남는 시간이 5분 미만이면 마지막 항목에 더해 13분·8분 같은 값이 나오는 점(0.55시간 세션)은 페이지에 밝혀져 있음. 저장 없음, 공유는 현재 주소(입력값만). 내부 링크 /utility/match-analyzer, /utility/injury-risk, /utility/equipment-recommendation, /utility/ntrp-test 존재."
+    },
+    {
+      "route": "/utility/training-planner",
+      "contentHash": "6c7b5ffd5c1c1cb47cfa3f4dd3745eb6f27dc8bb0db07304e08fbc28bc928a37",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2차 감점 3건(출처 없는 통증 문장, 남는 시간 설명, 순환 규칙의 빈틈)이 모두 고쳐졌습니다. 입력별 규칙 표의 세션 시간 행이 실제 fitExercisesToSession 동작(5분 단위 축소, 남는 시간은 자유 랠리, 5분 미만은 마지막 항목에 더함)과 같습니다.",
+        "계산 예시(8주, 월·수·토, 모두 중간, 기술 10/25/15/자유35/5분 등)가 스크래치 실행 결과와 정확히 같습니다.",
+        "FAQ 세션 종류 답이 주 1·2·3·4·5세션 이상별로 실제 순환과 일치합니다(실행 확인).",
+        "NHS 150/75분이 최소 권장량이지 상한이 아니라는 점, 통증 문장이 편집 안내라는 점을 원문 링크와 함께 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'운동량은 스스로 정하세요' 마지막 문단·FAQ '계획대로 하면…'",
+          "reason": "결과 페이지와 같이, 바로 진료할 기준으로 NHS 달리기 부상 안내의 무릎 문장만 옮겼습니다. 테니스에서 흔한 발목·아킬레스건·종아리 통증에 대해 같은 NHS 페이지가 주는 '갑자기 날카로운 통증이면 바로 GP' 같은 기준이 빠졌습니다.",
+          "fix": "같은 NHS 페이지에서 무릎 외 기준을 한 줄 더 옮기거나, 부상 예방 점검의 NHS 진료 신호 안내로 링크하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-running-injuries",
+          "url": "https://www.nhs.uk/live-well/exercise/knee-pain-and-other-running-injuries/",
+          "official": true,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "'Do not run if you're in pain, and only start running again when you have recovered sufficiently.'",
+            "무릎: 'If the pain is severe or the knee is swollen, see a GP straight away.'",
+            "무릎: 'If you still feel pain after a week's rest, see a GP or physiotherapist.'",
+            "999·111·A&E 기준은 이 페이지에 없음"
+          ]
+        },
+        {
+          "id": "nhs-activity-19-64",
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+          "official": true,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "중간 강도 주 150분 이상 또는 높은 강도 주 75분 이상",
+            "근력 운동 주 2일 이상",
+            "4~5일이나 매일로 고르게 나누기",
+            "오래 운동하지 않았거나 질환·걱정이 있으면 먼저 GP와 상의",
+            "통증 시 중단 문장은 이 페이지에 없음"
+          ]
+        },
+        {
+          "id": "aha-warmup-cooldown",
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "official": true,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "워밍업 5~10분",
+            "걷는 속도를 줄이는 쿨다운 5~10분",
+            "스트레칭 10~30초, 반동 없이, 강하지만 아프지 않게"
+          ]
+        },
+        {
+          "id": "code-trainingPlanner",
+          "url": "src/lib/trainingPlanner.ts (/tmp/r3 스크래치 복사본, node 22)",
+          "official": false,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "645,600개 세션(수준4×스타일5×체력4×세션 길이18×배수13의 모든 주)에서 항목 합 = 세션 분, 0분 이하 항목 없음",
+            "순환 문장과 실제 세션 종류 불일치 0건: 주1 기술, 주2 기술·전술, 주3 +체력, 주4 연습 경기 짝수 주·회복 3/9/15주, 주5+ 회복 3의 배수 주",
+            "예시(중급·올라운드·보통·4.5h·1.5h) 8주 월·수·토 모두 중간, 기술 10/25/15/자유35/5, 전술 10/20/자유55/5, 체력 10/15/20/자유40/5",
+            "session=0.4 주소는 null(거부)"
+          ]
+        }
+      ],
+      "reviewNotes": "layout·SoftwareApplicationSchema 설명의 '4~18주'는 상급 4주·초보 12주×1.5=18주와 일치. 강도 FAQ(전술·체력·연습 경기 높음, 기술 중간, 회복 낮음)는 sessionTemplates와 일치. 'Planning Utility' 영문 배지는 사소해 감점하지 않음. 링크 /utility/training-planner/test, /utility/ntrp-test 존재. 저장 없음 표기와 코드 일치."
+    },
+    {
+      "route": "/utility/training-planner/test",
+      "contentHash": "c867276fa625ee4667142dfa5c5713bcf31e97a88ee0df669c95deba2e84ba70",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "통합 편집으로 6단계 통증 문장이 '이 사이트의 안내'로 표시되고, NHS 달리기 부상 안내('Do not run if you're in pain', 원문 확인)에 연결됐습니다. 2차 sources 감점이 해소됐습니다.",
+        "30분 미만 세션 주소와 입력이 이제 generateTrainingPlan/parseTrainingParams에서 거부됩니다(session=0.4 → null, 실행 확인).",
+        "결과로 넘기는 값은 입력값뿐이고 결과 페이지가 같은 규칙으로 다시 검사·계산합니다. 저장 코드 없음과 '따로 저장하지 않습니다' 표기가 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "2단계 '플레이 스타일'",
+          "reason": "2차 지적 그대로입니다. 공격형만 전술 세션에 공격적 샷 연습이 더해지고 다른 스타일은 계획 이름만 바뀐다는 점이 이 단계에 없습니다(랜딩 표에만 있음).",
+          "fix": "단계 설명에 '공격형만 전술 세션에 공격적 샷 연습이 추가되고, 다른 스타일은 세션 내용이 같습니다'를 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "4단계 '가용 시간'·마지막 '계획 생성' 오류 문구",
+          "reason": "30분 미만 세션은 이제 라이브러리에서 막히지만, 4단계 '다음'에서는 검사하지 않고 마지막 단계에서야 '주당 시간, 세션 시간(주당 시간 이하)과 경력 값을 다시 확인해 주세요' 토스트가 나옵니다. 문구에 0.5시간(30분) 최소 조건이 없어 0.4시간을 넣은 사용자는 무엇이 틀렸는지 알 수 없습니다.",
+          "fix": "4단계 '다음'에서 세션 0.5시간 이상·주당 시간 이상 아님을 검사하고, 오류 문구에 '세션은 0.5시간(30분) 이상'을 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "6단계 '확인'",
+          "reason": "2차 지적 그대로입니다. 입력값만 보여 주고 그 값으로 몇 주·주 몇 세션·실제 배치 시간이 나오는지 미리 보여 주지 않습니다(결과 페이지에는 이제 표시됨). 실력·체력·스타일도 확인 목록에 없습니다.",
+          "fix": "확인 단계에 계획 기간, 주당 세션 수, 계획에 들어갈 시간(세션 수×세션 시간)과 실력·체력·스타일을 표시하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "3단계 '목표 설정' 설명과 안내 상자",
+          "reason": "'목표는 확인 화면에 기록으로만 보여 주며', '확인 화면에 보여 주기만 하고'라고 하지만 이번 라운드부터 결과 화면 개요 카드에도 고른 목표가 나옵니다. 랜딩 표('확인 화면과 결과 화면에')와도 다릅니다.",
+          "fix": "'목표는 확인 화면과 결과 화면에 보여 주기만 하고 계획 내용은 바뀌지 않습니다'로 고치세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "선택 카드(sr-only radio/checkbox)·진행 표시줄",
+          "reason": "2차 지적 그대로입니다. 입력이 sr-only이고 감싼 div에 focus-visible 표시가 없어 키보드 사용자가 현재 초점을 볼 수 없고, Progress에 aria-label이 없습니다.",
+          "fix": "input에 peer 클래스를 주고 div에 peer-focus-visible:ring-2를 추가하고, Progress에 aria-label을 다세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-running-injuries",
+          "url": "https://www.nhs.uk/live-well/exercise/knee-pain-and-other-running-injuries/",
+          "official": true,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "'Do not run if you're in pain, and only start running again when you have recovered sufficiently.'",
+            "무릎: 'If the pain is severe or the knee is swollen, see a GP straight away.'",
+            "무릎: 'If you still feel pain after a week's rest, see a GP or physiotherapist.'",
+            "999·111·A&E 기준은 이 페이지에 없음"
+          ]
+        },
+        {
+          "id": "code-trainingPlanner",
+          "url": "src/lib/trainingPlanner.ts (/tmp/r3 스크래치 복사본, node 22)",
+          "official": false,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "645,600개 세션(수준4×스타일5×체력4×세션 길이18×배수13의 모든 주)에서 항목 합 = 세션 분, 0분 이하 항목 없음",
+            "순환 문장과 실제 세션 종류 불일치 0건: 주1 기술, 주2 기술·전술, 주3 +체력, 주4 연습 경기 짝수 주·회복 3/9/15주, 주5+ 회복 3의 배수 주",
+            "예시(중급·올라운드·보통·4.5h·1.5h) 8주 월·수·토 모두 중간, 기술 10/25/15/자유35/5, 전술 10/20/자유55/5, 체력 10/15/20/자유40/5",
+            "session=0.4 주소는 null(거부)"
+          ]
+        }
+      ],
+      "reviewNotes": "2차 감점 5건 중 sources 1건 해소, usefulness 중 '0.5시간 미만 통과'는 막혔으나 단계·문구 문제로 1점 유지, 나머지 3건(플레이 스타일 설명, 확인 미리보기, 접근성) 그대로. 경력 입력이 parseInt라 2.5년이 2년이 되나 계획에 반영하지 않으므로 감점하지 않음. 주당 시간 input max=40은 라이브러리 상한(168)보다 좁지만 HTML 속성일 뿐."
+    },
+    {
+      "route": "/utility/string-tension",
+      "contentHash": "a3945bd6808db7bb088002886273997e4ffb016ebb812008b10196e12725450f",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2차 facts 감점이 해소됐습니다. '방향만 Wilson과 맞췄다'가 지워지고, 헤드 크기·타구감·참고 NTRP 조정 세 가지 모두 편집 규칙이며 Wilson은 헤드 크기·타구감을 다루지 않고 수준별 값은 재질마다 방향이 다르다고 원문(확인함)대로 밝혔습니다.",
+        "재질 범위·파워·컨트롤 구간 표와 '폴리는 나일론보다 2lb 낮게' 문장이 Wilson 원문 숫자와 모두 같습니다.",
+        "계산 예시 두 개(49lb·48–50lb·21.8–22.7kg, 58+2+2+1=63→60lb·59–60lb·26.8–27.2kg)가 코드와 kg 환산까지 맞습니다.",
+        "Clash 100 v3 50~60파운드는 제품 페이지에서 직접 확인했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "오른쪽 카드 '이 계산기가 하지 않는 것' 첫 항목·FAQ 2번",
+          "reason": "'통증이 계속되면 텐션을 바꾸기보다 의사나 물리치료사와 상담하세요', '그날은 무리하지 말고'는 이 페이지가 연 출처(Wilson 텐션 안내·Clash 제품 페이지)에 없는 건강 문장입니다. 진료를 넓히는 방향이라 거부 사유는 아니지만 출처나 편집 안내 표시가 없습니다(이번 전체 재검토에서 확인).",
+          "fix": "훈련 플래너처럼 '이 사이트의 편집 안내'로 표시하고, 통증 시 GP·물리치료사를 안내하는 NHS 페이지(예: 달리기 부상 안내)를 열어 링크하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "오른쪽 카드 '이 계산기가 하지 않는 것'",
+          "reason": "2차 지적 그대로입니다. 제목이 CardTitle(div)이라 제목 목록에 나오지 않습니다.",
+          "fix": "CardTitle 안에 h2를 쓰거나 asChild로 h2를 렌더링하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wilson-tension-blog",
+          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "재질 범위: 폴리 44–54, 하이브리드 46–56, 나일론/거트 50–60lb",
+            "파워·컨트롤 구간: 폴리 44–49/50–54, 하이브리드 46–51/52–56, 나일론/거트 50–55/56–60",
+            "수준별 표: 나일론/거트·하이브리드는 상급일수록 낮고 폴리는 상급일수록 높음",
+            "폴리는 나일론보다 2lb 낮게",
+            "높을수록 컨트롤, 낮을수록 파워",
+            "헤드 크기·타구감은 다루지 않음, 멀티필라멘트 범위 없음"
+          ]
+        },
+        {
+          "id": "wilson-clash100v3",
+          "url": "https://au.wilson.com/products/clash-100-v3-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "Tension range: 50 to 60 pounds, optimum 55 pounds"
+          ]
+        },
+        {
+          "id": "code-tensionCalc",
+          "url": "src/lib/tensionCalc.ts (/tmp/r3 스크래치 복사본)",
+          "official": false,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "Mid·폴리·올라운더·적당히 → 49lb, 48–50lb(21.8–22.7kg)",
+            "이번 라운드 로직 변경 없음"
+          ]
+        }
+      ],
+      "reviewNotes": "layout.tsx와 page.tsx의 설명이 같은 리터럴. 메타 설명이 '편집 규칙으로 조정'을 밝혀 기능과 일치. 링크 /utility/string-tension/test, /utility/equipment-recommendation 존재. 저장 없음 표기 일치."
+    },
+    {
+      "route": "/utility/string-tension/result",
+      "contentHash": "eb9e8c445a3e7c81e075de9c326ee45ab042e5af5bf76242811b65ea416cac9b",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2차 facts −2가 해소됐습니다. '방향만 Wilson의 설명에 맞췄다'가 지워지고, '계산 기준과 한계'와 Wilson 카드 아래 글씨가 같은 내용(세 조정 모두 편집 규칙, 수준별 방향은 재질마다 다름, NTRP 조정은 그와 다를 수 있음)으로 맞춰져 서로 모순되지 않습니다.",
+        "Wilson 재질 범위·파워·컨트롤 구간, 수준별 방향 설명이 원문 표와 일치합니다(직접 확인).",
+        "계산 과정이 출발값·편집 조정·구간 맞춤을 줄마다 보여 주고, 맞춤이 있으면 계산값을 함께 표시합니다.",
+        "예전 주소의 환경 값은 반영하지 않는다고 밝히고, 저장하지 않는다는 표기가 코드와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "히어로 결과·'같은 입력에서 성향만 바꾸면' 표",
+          "reason": "2차 지적 그대로입니다(로직 변경 없음). 컨트롤형 216개 조합 중 72개(33%), 파워형 52개(24%)가 구간 끝으로 잘려, 헤드·타구감·NTRP 답이 결과를 바꾸지 못하는 경우가 많습니다. 표시는 정직합니다.",
+          "fix": "성향 구간 안에서는 조정 폭을 ±1lb 단위로 줄이거나, 점검·랜딩에 '컨트롤형·파워형은 구간이 좁아 끝값에 맞춰지는 경우가 많다'고 미리 밝히세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'Wilson 구간과 이 결과' 카드 아래 작은 글씨",
+          "reason": "2차 지적 그대로입니다. 수준별 값의 방향 차이는 이제 정확히 설명하지만, 고른 재질의 Wilson 초급·중급·상급 파워·컨트롤 값 자체는 보여 주지 않습니다. 참고 NTRP를 넣은 독자에게 가장 직접적인 원문 정보입니다.",
+          "fix": "고른 재질의 Wilson 수준별 값(예: 폴리 파워 44–45·46–47·48–49lb, 컨트롤 50·51–52·53–54lb)을 작은 표로 덧붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wilson-tension-blog",
+          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "재질 범위: 폴리 44–54, 하이브리드 46–56, 나일론/거트 50–60lb",
+            "파워·컨트롤 구간: 폴리 44–49/50–54, 하이브리드 46–51/52–56, 나일론/거트 50–55/56–60",
+            "수준별 표: 나일론/거트·하이브리드는 상급일수록 낮고 폴리는 상급일수록 높음",
+            "폴리는 나일론보다 2lb 낮게",
+            "높을수록 컨트롤, 낮을수록 파워",
+            "헤드 크기·타구감은 다루지 않음, 멀티필라멘트 범위 없음"
+          ]
+        },
+        {
+          "id": "wilson-clash100v3",
+          "url": "https://au.wilson.com/products/clash-100-v3-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "Tension range: 50 to 60 pounds, optimum 55 pounds"
+          ]
+        },
+        {
+          "id": "code-tensionCalc",
+          "url": "src/lib/tensionCalc.ts (/tmp/r3 스크래치 복사본)",
+          "official": false,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "Mid·폴리·올라운더·적당히 → 49lb, 48–50lb(21.8–22.7kg)",
+            "이번 라운드 로직 변경 없음"
+          ]
+        }
+      ],
+      "reviewNotes": "입력 요약 값이 'Small'·'Polyester'·'Natural Gut' 같은 영문 코드로 나옴(감점 없음, 한글 라벨 권장). 내부 링크 /utility/string-tension/test, /utility/ntrp-test, /utility/injury-risk, /blog/string-tension-feel-guide 존재. tensionCalc.ts는 이번 라운드 변경 없음."
+    },
+    {
+      "route": "/utility/injury-risk/result",
+      "contentHash": "75e54bd735c898ef235bbdeaae32f4265fd12aff6b9caa882cbcb2793f04c287",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 삐거나 접질림 999/A&E 목록 4개와 주석(운전하지 말 것·약 챙기기·골절 가능성·엑스레이), 111 목록 6개와 긴급 치료 센터 주석, GP 기준이 원문과 같은 '하나라도 해당하면' 조건으로 옮겨져 있습니다(원문 재확인).",
+        "2차 facts 지적('답을 바꾸면 그 줄 점수만큼')이 고쳐져, 환산 점수가 합계 ÷ 215 × 100 반올림이라 같은 폭으로 바뀌지 않는다는 설명이 코드와 일치합니다.",
+        "폭염 문장(음료·운동·오전 11시~오후 3시 그늘)이 NHS 원문과 같고 출처 링크가 붙습니다.",
+        "점수·구간을 부상 확률이나 진단이 아니라고 반복해 밝혔고, 점수와 상관없이 통증 시 멈추고 진료 신호를 보라고 안내합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'점수를 올린 답과 가산점' 아래 작은 글씨",
+          "reason": "새 문장 '이 목록의 답을 0점인 답으로 바꾸면 합계가 그 줄의 점수만큼 줄어듭니다'는 0점 답이 있는 질문에서만 맞습니다. 구력(가장 낮은 답 3~5년도 +5점)과 코트 종류(클레이도 +5점)에는 0점 답이 없어, 예컨대 '주로 클레이코트 +5' 줄은 어떤 답으로 바꿔도 사라지지 않습니다(스크래치 실행).",
+          "fix": "'구력과 코트 종류는 0점 답이 없어 가장 낮은 답도 5점입니다'를 덧붙이거나, '그 질문의 가장 낮은 답으로 바꾸면'으로 고치세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'일반 참고 사항' — 야외를 고른 경우의 폭염 문장",
+          "reason": "2차 지적 그대로입니다. NHS 폭염 안내가 함께 연결하는 열탈진·열사병 신호와 그때 할 일(한국 119, 의식이 온전하지 않으면 물을 먹이지 말 것)이 없습니다.",
+          "fix": "NHS heat exhaustion and heatstroke 페이지(또는 질병관리청 온열질환 안내)를 열어 '열사병이 의심되면 119' 문장을 출처와 함께 한 줄 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-sprains-strains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "999/A&E 목록 4개와 주석(운전하지 말 것, 약 챙기기, 골절·엑스레이)",
+            "111 목록 6개와 주석(urgent treatment centre)",
+            "GP 목록: 스스로 관리해도 심해지거나 나아지지 않음",
+            "PRICE 처음 2~3일, 얼음 최대 20분 2~3시간마다",
+            "열·술·마사지는 'for the first couple of days' 피하기"
+          ]
+        },
+        {
+          "id": "nhs-heatwave",
+          "url": "https://www.nhs.uk/live-well/seasonal-health/heatwave-how-to-cope-in-hot-weather/",
+          "official": true,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "Drink extra fluids but avoid alcohol, caffeine and hot drinks",
+            "avoid exercise or activity that makes you hotter",
+            "stay in the shade especially between 11am and 3pm",
+            "열탈진·열사병 페이지로 연결"
+          ]
+        },
+        {
+          "id": "aha-warmup-cooldown",
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "official": true,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "워밍업 5~10분",
+            "걷는 속도를 줄이는 쿨다운 5~10분",
+            "스트레칭 10~30초, 반동 없이, 강하지만 아프지 않게"
+          ]
+        },
+        {
+          "id": "code-injuryRiskCalc",
+          "url": "src/lib/injuryRiskCalc.ts (/tmp/r3 스크래치 복사본)",
+          "official": false,
+          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "claims": [
+            "환산 = round(합계/215×100)",
+            "구력(최소 5점, 3~5년)과 코트 종류(최소 5점, 클레이)는 0점 답이 없음"
+          ]
+        }
+      ],
+      "reviewNotes": "NHS 원문은 열·술·마사지를 'for the first couple of days' 피하라고 하는데 사이트는 '처음 며칠'(진료 시점과 무관, '처음 이틀 정도'가 더 정확). NHS GP 목록 아래 '물리치료 자가 의뢰' 주석은 영국 제도라 옮기지 않아도 됨. 공유는 랜딩 주소만, 저장 없음. 내부 링크 존재(2차 확인 그대로)."
+    }
+  ],
+  "checkedAt": "2026-12-26T00:35:16+09:00",
+  "postReviewEdits": []
+}

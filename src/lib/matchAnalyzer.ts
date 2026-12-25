@@ -1,8 +1,24 @@
+// Rule-based summary of counts the player recorded themselves.
+// Every threshold below is a TennisFriends editorial reference value, not an
+// official ITF/ATP/WTA standard and not a measure of a player's real level.
+// Metrics whose attempt count is 0 are marked unavailable and are left out of
+// the score, the grade and every strength/weakness line.
+
+export const MATCH_SUMMARY_MODEL_VERSION = 'tf-match-summary-rules-v3-20261225';
+
+/**
+ * TennisFriends 자체 기준: 한 항목의 시도(분모)가 이 수보다 적으면 결과 화면에
+ * '표본이 적다'는 안내를 붙입니다. 통계적 기준이 아닌 편집 기준입니다.
+ */
+export const MATCH_SMALL_SAMPLE_ATTEMPTS = 10;
+
+export type MatchExclusionReason = 'no-attempts' | 'no-errors';
+
 export interface MatchAnalysisInput {
   matchType: 'singles' | 'doubles';
-  duration: number; // 분
-  sets: number;
-  games: number[];
+  duration: number; // 분 (요약 계산에는 쓰지 않음)
+  sets: number; // 요약 계산에는 쓰지 않음
+  games: number[]; // 요약 계산에는 쓰지 않음
   points: {
     won: number;
     lost: number;
@@ -40,51 +56,110 @@ export interface MatchAnalysisInput {
   };
   mental: {
     breakPointsWon: number;
-    breakPointsFaced: number;
+    breakPointsFaced: number; // 내가 얻은 브레이크 기회(상대 서브 게임) 수
     tiebreakWon: number;
     tiebreakLost: number;
   };
 }
 
+export type MatchMetricKey =
+  | 'servePercentage'
+  | 'returnPercentage'
+  | 'winnerErrorRatio'
+  | 'netPlaySuccess'
+  | 'breakPointConversion';
+
 export interface MatchAnalysisResult {
+  modelVersion: string;
   overallScore: number;
   grade: 'A' | 'B' | 'C' | 'D' | 'F';
+  /** Metrics that had at least one recorded attempt. */
+  availableMetrics: MatchMetricKey[];
+  /** Why each left-out metric was left out. */
+  excludedMetrics: { key: MatchMetricKey; reason: MatchExclusionReason }[];
+  /** Attempts (the denominator, or winners + errors for the ratio) behind each metric. */
+  attempts: Record<MatchMetricKey, number>;
+  /** Recorded metrics resting on fewer than MATCH_SMALL_SAMPLE_ATTEMPTS attempts. */
+  smallSampleMetrics: MatchMetricKey[];
   strengths: string[];
   weaknesses: string[];
   improvements: string[];
-  statistics: {
-    servePercentage: number;
-    returnPercentage: number;
-    winnerErrorRatio: number;
-    netPlaySuccess: number;
-    breakPointConversion: number;
-  };
+  statistics: Record<MatchMetricKey, number>;
   recommendations: {
     technical: string[];
     tactical: string[];
-    mental: string[];
-    physical: string[];
   };
   nextMatchGoals: string[];
 }
 
 type MatchStatistics = MatchAnalysisResult['statistics'];
+type Availability = Record<MatchMetricKey, boolean>;
+
+export const MATCH_METRIC_ORDER: readonly MatchMetricKey[] = [
+  'servePercentage',
+  'returnPercentage',
+  'winnerErrorRatio',
+  'netPlaySuccess',
+  'breakPointConversion',
+];
+
+// Points per metric and the editorial bands that award them.
+export const MATCH_SCORE_BANDS: Record<MatchMetricKey, { max: number; bands: ReadonlyArray<readonly [number, number]>; floor: number }> = {
+  servePercentage: { max: 25, bands: [[70, 25], [60, 20], [50, 15], [40, 10]], floor: 5 },
+  returnPercentage: { max: 25, bands: [[50, 25], [40, 20], [30, 15], [20, 10]], floor: 5 },
+  winnerErrorRatio: { max: 25, bands: [[1.5, 25], [1.0, 20], [0.7, 15], [0.5, 10]], floor: 5 },
+  netPlaySuccess: { max: 15, bands: [[80, 15], [70, 12], [60, 9], [50, 6]], floor: 3 },
+  breakPointConversion: { max: 10, bands: [[60, 10], [50, 8], [40, 6], [30, 4]], floor: 2 },
+};
+
+/**
+ * One threshold set for every list on the result page, taken from the score bands above:
+ * - strength: the full-points band (e.g. first serve 70%), the level an A needs;
+ * - target: the band worth 80% of the points (e.g. first serve 60%), the level a B needs.
+ * Below the target a metric is listed as '기준에 못 미친 항목' and gets a practice topic and a goal.
+ */
+export const MATCH_THRESHOLDS: Record<MatchMetricKey, { strength: number; target: number }> = Object.fromEntries(
+  (Object.keys(MATCH_SCORE_BANDS) as MatchMetricKey[]).map((key) => [
+    key,
+    { strength: MATCH_SCORE_BANDS[key].bands[0][0], target: MATCH_SCORE_BANDS[key].bands[1][0] },
+  ]),
+) as Record<MatchMetricKey, { strength: number; target: number }>;
+
+const T = MATCH_THRESHOLDS;
+const fmt = (key: MatchMetricKey, value: number) => (key === 'winnerErrorRatio' ? value.toFixed(1) : `${value}%`);
 
 export function analyzeMatch(input: MatchAnalysisInput): MatchAnalysisResult {
   validateMatchInput(input);
-  const stats = calculateStatistics(input);
-  const score = calculateOverallScore(stats);
-  const grade = getGrade(score);
-  
+  const { stats, availability, attempts, totalWinners } = calculateStatistics(input);
+  const availableMetrics = MATCH_METRIC_ORDER.filter((key) => availability[key]);
+  if (availableMetrics.length === 0) {
+    throw new RangeError(
+      totalWinners > 0
+        ? 'winners without errors: the winner/error ratio needs at least one error'
+        : 'at least one metric needs a recorded attempt',
+    );
+  }
+  const excludedMetrics = MATCH_METRIC_ORDER.filter((key) => !availability[key]).map((key) => ({
+    key,
+    reason: (key === 'winnerErrorRatio' && totalWinners > 0 ? 'no-errors' : 'no-attempts') as MatchExclusionReason,
+  }));
+  const smallSampleMetrics = availableMetrics.filter((key) => attempts[key] < MATCH_SMALL_SAMPLE_ATTEMPTS);
+  const score = calculateOverallScore(stats, availableMetrics);
+
   return {
+    modelVersion: MATCH_SUMMARY_MODEL_VERSION,
     overallScore: score,
-    grade,
-    strengths: getStrengths(stats),
-    weaknesses: getWeaknesses(stats),
-    improvements: getImprovements(stats),
+    grade: getGrade(score),
+    availableMetrics,
+    excludedMetrics,
+    attempts,
+    smallSampleMetrics,
+    strengths: getStrengths(stats, availability),
+    weaknesses: getWeaknesses(stats, availability),
+    improvements: getImprovements(stats, availability),
     statistics: stats,
-    recommendations: getRecommendations(stats),
-    nextMatchGoals: getNextMatchGoals(stats)
+    recommendations: getRecommendations(stats, availability),
+    nextMatchGoals: getNextMatchGoals(stats, availability),
   };
 }
 
@@ -102,7 +177,7 @@ function validateMatchInput(input: MatchAnalysisInput) {
     ...Object.values(input.netPlay),
     ...Object.values(input.mental),
   ];
-  if (numericValues.some((value) => !Number.isFinite(value) || value < 0)) {
+  if (numericValues.some((value) => typeof value !== 'number' || !Number.isFinite(value) || value < 0)) {
     throw new RangeError('match counts must be finite non-negative values');
   }
   const inconsistent =
@@ -115,76 +190,56 @@ function validateMatchInput(input: MatchAnalysisInput) {
   if (inconsistent) throw new RangeError('successful counts cannot exceed attempts');
 }
 
-function calculateStatistics(input: MatchAnalysisInput): MatchStatistics {
-  const servePercentage = input.serves.firstServeTotal > 0 
-    ? (input.serves.firstServeIn / input.serves.firstServeTotal) * 100 
-    : 0;
-    
-  const returnPercentage = (input.returns.firstServeReturnTotal + input.returns.secondServeReturnTotal) > 0
-    ? ((input.returns.firstServeReturnWon + input.returns.secondServeReturnWon) / 
-       (input.returns.firstServeReturnTotal + input.returns.secondServeReturnTotal)) * 100
-    : 0;
-    
+function calculateStatistics(input: MatchAnalysisInput): {
+  stats: MatchStatistics;
+  availability: Availability;
+  attempts: Record<MatchMetricKey, number>;
+  totalWinners: number;
+} {
+  const returnTotal = input.returns.firstServeReturnTotal + input.returns.secondServeReturnTotal;
+  const returnWon = input.returns.firstServeReturnWon + input.returns.secondServeReturnWon;
   const totalWinners = Object.values(input.winners).reduce((sum, val) => sum + val, 0);
   const totalErrors = Object.values(input.errors).reduce((sum, val) => sum + val, 0);
-  const winnerErrorRatio = totalErrors > 0 ? totalWinners / totalErrors : totalWinners;
-  
-  const netPlaySuccess = (input.netPlay.volleysWon + input.netPlay.volleysLost) > 0
-    ? (input.netPlay.volleysWon / (input.netPlay.volleysWon + input.netPlay.volleysLost)) * 100
-    : 0;
-    
-  const breakPointConversion = input.mental.breakPointsFaced > 0
-    ? (input.mental.breakPointsWon / input.mental.breakPointsFaced) * 100
-    : 0;
+  const netTotal = input.netPlay.volleysWon + input.netPlay.volleysLost;
 
-  return {
-    servePercentage,
-    returnPercentage,
-    winnerErrorRatio,
-    netPlaySuccess,
-    breakPointConversion
+  const availability: Availability = {
+    servePercentage: input.serves.firstServeTotal > 0,
+    returnPercentage: returnTotal > 0,
+    // A ratio needs at least one error; with zero errors it is not defined.
+    winnerErrorRatio: totalErrors > 0,
+    netPlaySuccess: netTotal > 0,
+    breakPointConversion: input.mental.breakPointsFaced > 0,
   };
+
+  const stats: MatchStatistics = {
+    servePercentage: availability.servePercentage ? (input.serves.firstServeIn / input.serves.firstServeTotal) * 100 : 0,
+    returnPercentage: availability.returnPercentage ? (returnWon / returnTotal) * 100 : 0,
+    winnerErrorRatio: availability.winnerErrorRatio ? totalWinners / totalErrors : 0,
+    netPlaySuccess: availability.netPlaySuccess ? (input.netPlay.volleysWon / netTotal) * 100 : 0,
+    breakPointConversion: availability.breakPointConversion
+      ? (input.mental.breakPointsWon / input.mental.breakPointsFaced) * 100
+      : 0,
+  };
+  const attempts: Record<MatchMetricKey, number> = {
+    servePercentage: input.serves.firstServeTotal,
+    returnPercentage: returnTotal,
+    winnerErrorRatio: totalWinners + totalErrors,
+    netPlaySuccess: netTotal,
+    breakPointConversion: input.mental.breakPointsFaced,
+  };
+  return { stats, availability, attempts, totalWinners };
 }
 
-function calculateOverallScore(stats: MatchStatistics): number {
-  let score = 0;
-  
-  // 서브 성공률 (25점 만점)
-  if (stats.servePercentage >= 70) score += 25;
-  else if (stats.servePercentage >= 60) score += 20;
-  else if (stats.servePercentage >= 50) score += 15;
-  else if (stats.servePercentage >= 40) score += 10;
-  else score += 5;
-  
-  // 리턴 성공률 (25점 만점)
-  if (stats.returnPercentage >= 50) score += 25;
-  else if (stats.returnPercentage >= 40) score += 20;
-  else if (stats.returnPercentage >= 30) score += 15;
-  else if (stats.returnPercentage >= 20) score += 10;
-  else score += 5;
-  
-  // 위너/에러 비율 (25점 만점)
-  if (stats.winnerErrorRatio >= 1.5) score += 25;
-  else if (stats.winnerErrorRatio >= 1.0) score += 20;
-  else if (stats.winnerErrorRatio >= 0.7) score += 15;
-  else if (stats.winnerErrorRatio >= 0.5) score += 10;
-  else score += 5;
-  
-  // 네트 플레이 성공률 (15점 만점)
-  if (stats.netPlaySuccess >= 80) score += 15;
-  else if (stats.netPlaySuccess >= 70) score += 12;
-  else if (stats.netPlaySuccess >= 60) score += 9;
-  else if (stats.netPlaySuccess >= 50) score += 6;
-  else score += 3;
-  
-  // 브레이크 포인트 컨버전 (10점 만점)
-  if (stats.breakPointConversion >= 60) score += 10;
-  else if (stats.breakPointConversion >= 50) score += 8;
-  else if (stats.breakPointConversion >= 40) score += 6;
-  else if (stats.breakPointConversion >= 30) score += 4;
-  else score += 2;
-  
-  return Math.min(score, 100);
+export function matchMetricPoints(key: MatchMetricKey, value: number): number {
+  const config = MATCH_SCORE_BANDS[key];
+  return config.bands.find(([threshold]) => value >= threshold)?.[1] ?? config.floor;
+}
+
+/** Points earned on the recorded metrics, scaled to 0–100 over their maximum. */
+function calculateOverallScore(stats: MatchStatistics, available: MatchMetricKey[]): number {
+  const earned = available.reduce((sum, key) => sum + matchMetricPoints(key, stats[key]), 0);
+  const possible = available.reduce((sum, key) => sum + MATCH_SCORE_BANDS[key].max, 0);
+  return Math.round((earned / possible) * 100);
 }
 
 function getGrade(score: number): 'A' | 'B' | 'C' | 'D' | 'F' {
@@ -195,156 +250,126 @@ function getGrade(score: number): 'A' | 'B' | 'C' | 'D' | 'F' {
   return 'F';
 }
 
-function getStrengths(stats: MatchStatistics): string[] {
+function getStrengths(stats: MatchStatistics, has: Availability): string[] {
   const strengths: string[] = [];
-  
-  if (stats.servePercentage >= 65) {
-    strengths.push('안정적인 서브 성공률');
-  }
-  if (stats.returnPercentage >= 45) {
-    strengths.push('효율적인 리턴 게임');
-  }
-  if (stats.winnerErrorRatio >= 1.2) {
-    strengths.push('공격적인 샷 선택');
-  }
-  if (stats.netPlaySuccess >= 75) {
-    strengths.push('우수한 네트 플레이');
-  }
-  if (stats.breakPointConversion >= 55) {
-    strengths.push('강력한 브레이크 포인트 활용');
-  }
-  
-  return strengths.length > 0 ? strengths : ['기본기가 탄탄함'];
+  if (has.servePercentage && stats.servePercentage >= T.servePercentage.strength) strengths.push(`첫 서브 성공률이 편집 기준 만점 구간(${fmt('servePercentage', T.servePercentage.strength)}) 이상`);
+  if (has.returnPercentage && stats.returnPercentage >= T.returnPercentage.strength) strengths.push(`리턴 포인트 승률이 편집 기준 만점 구간(${fmt('returnPercentage', T.returnPercentage.strength)}) 이상`);
+  if (has.winnerErrorRatio && stats.winnerErrorRatio >= T.winnerErrorRatio.strength) strengths.push(`위너 ÷ 에러 비율이 편집 기준 만점 구간(${fmt('winnerErrorRatio', T.winnerErrorRatio.strength)}) 이상`);
+  if (has.netPlaySuccess && stats.netPlaySuccess >= T.netPlaySuccess.strength) strengths.push(`네트 포인트 승률이 편집 기준 만점 구간(${fmt('netPlaySuccess', T.netPlaySuccess.strength)}) 이상`);
+  if (has.breakPointConversion && stats.breakPointConversion >= T.breakPointConversion.strength) strengths.push(`브레이크 기회 성공률이 편집 기준 만점 구간(${fmt('breakPointConversion', T.breakPointConversion.strength)}) 이상`);
+  return strengths;
 }
 
-function getWeaknesses(stats: MatchStatistics): string[] {
+const below = (stats: MatchStatistics, has: Availability, key: MatchMetricKey) => has[key] && stats[key] < T[key].target;
+
+function getWeaknesses(stats: MatchStatistics, has: Availability): string[] {
   const weaknesses: string[] = [];
-  
-  if (stats.servePercentage < 55) {
-    weaknesses.push('서브 성공률 개선 필요');
-  }
-  if (stats.returnPercentage < 35) {
-    weaknesses.push('리턴 게임 강화 필요');
-  }
-  if (stats.winnerErrorRatio < 0.8) {
-    weaknesses.push('에러 감소 및 샷 선택 개선');
-  }
-  if (stats.netPlaySuccess < 60) {
-    weaknesses.push('네트 플레이 정확도 향상');
-  }
-  if (stats.breakPointConversion < 40) {
-    weaknesses.push('중요한 포인트 집중력 강화');
-  }
-  
-  return weaknesses.length > 0 ? weaknesses : ['전반적인 안정성 향상'];
+  if (below(stats, has, 'servePercentage')) weaknesses.push(`첫 서브 성공률이 편집 기준(${fmt('servePercentage', T.servePercentage.target)}) 미만`);
+  if (below(stats, has, 'returnPercentage')) weaknesses.push(`리턴 포인트 승률이 편집 기준(${fmt('returnPercentage', T.returnPercentage.target)}) 미만`);
+  if (below(stats, has, 'winnerErrorRatio')) weaknesses.push(`위너 ÷ 에러 비율이 편집 기준(${fmt('winnerErrorRatio', T.winnerErrorRatio.target)}) 미만`);
+  if (below(stats, has, 'netPlaySuccess')) weaknesses.push(`네트 포인트 승률이 편집 기준(${fmt('netPlaySuccess', T.netPlaySuccess.target)}) 미만`);
+  if (below(stats, has, 'breakPointConversion')) weaknesses.push(`브레이크 기회 성공률이 편집 기준(${fmt('breakPointConversion', T.breakPointConversion.target)}) 미만`);
+  return weaknesses;
 }
 
-function getImprovements(stats: MatchStatistics): string[] {
+function getImprovements(stats: MatchStatistics, has: Availability): string[] {
   const improvements: string[] = [];
-  
-  if (stats.servePercentage < 60) {
-    improvements.push('서브 연습: 일관성과 정확도 향상');
-  }
-  if (stats.returnPercentage < 40) {
-    improvements.push('리턴 연습: 다양한 각도와 깊이 연습');
-  }
-  if (stats.winnerErrorRatio < 1.0) {
-    improvements.push('기본기 연습: 안정적인 스트로크 구축');
-  }
-  if (stats.netPlaySuccess < 70) {
-    improvements.push('네트 연습: 발리와 스매시 정확도 향상');
-  }
-  if (stats.breakPointConversion < 50) {
-    improvements.push('멘탈 연습: 압박 상황에서의 집중력 강화');
-  }
-  
-  return improvements.length > 0 ? improvements : ['전반적인 기술 향상'];
+  if (below(stats, has, 'servePercentage')) improvements.push('첫 서브: 속도를 조금 줄이고 같은 토스로 넣는 연습');
+  if (below(stats, has, 'returnPercentage')) improvements.push('리턴: 상대 코트 깊숙이 돌려놓는 리턴부터 연습');
+  if (below(stats, has, 'winnerErrorRatio')) improvements.push('스트로크: 에러가 많았던 쪽(포핸드·백핸드) 랠리 연습');
+  if (below(stats, has, 'netPlaySuccess')) improvements.push('네트: 어프로치 뒤 첫 발리 위치 연습');
+  if (below(stats, has, 'breakPointConversion')) improvements.push('브레이크 기회: 그 포인트에서 쓸 플레이 하나를 미리 정하기');
+  return improvements;
 }
 
-function getRecommendations(stats: MatchStatistics): MatchAnalysisResult['recommendations'] {
+function getRecommendations(stats: MatchStatistics, has: Availability): MatchAnalysisResult['recommendations'] {
+  const technical: string[] = [];
+  const tactical: string[] = [];
+  if (below(stats, has, 'servePercentage')) technical.push('서브 토스 위치를 일정하게 맞추는 연습');
+  if (below(stats, has, 'returnPercentage')) technical.push('리턴 준비 위치와 스플릿 스텝 타이밍 점검');
+  if (below(stats, has, 'winnerErrorRatio')) technical.push('네트 위로 여유 있게 넘기는 랠리 연습');
+  if (below(stats, has, 'netPlaySuccess')) tactical.push('짧은 공이 왔을 때만 네트로 나가는 기준 세우기');
+  if (below(stats, has, 'breakPointConversion')) tactical.push('브레이크 기회에서 리턴 방향을 미리 정하기');
+  return { technical, tactical };
+}
+
+function getNextMatchGoals(stats: MatchStatistics, has: Availability): string[] {
+  const goals: string[] = [];
+  if (below(stats, has, 'servePercentage')) goals.push(`첫 서브 성공률 ${fmt('servePercentage', T.servePercentage.target)}(편집 기준) 넘기기`);
+  if (below(stats, has, 'returnPercentage')) goals.push(`리턴 포인트 승률 ${fmt('returnPercentage', T.returnPercentage.target)}(편집 기준) 넘기기`);
+  if (below(stats, has, 'winnerErrorRatio')) goals.push(`위너 ÷ 에러 비율 ${fmt('winnerErrorRatio', T.winnerErrorRatio.target)}(편집 기준) 넘기기`);
+  if (below(stats, has, 'netPlaySuccess')) goals.push(`네트 포인트 승률 ${fmt('netPlaySuccess', T.netPlaySuccess.target)}(편집 기준) 넘기기`);
+  if (below(stats, has, 'breakPointConversion')) goals.push(`브레이크 기회 성공률 ${fmt('breakPointConversion', T.breakPointConversion.target)}(편집 기준) 넘기기`);
+  return goals;
+}
+
+/**
+ * Explains, before analyzeMatch is called, why a record cannot be summarised.
+ * null means the record has at least one metric to compute.
+ */
+export function getMatchCountsIssue(counts: MatchCounts): 'nothing-recorded' | 'winners-without-errors' | 'success-exceeds-attempts' | null {
+  try {
+    analyzeMatch(matchCountsToInput(counts));
+    return null;
+  } catch (error) {
+    const message = error instanceof Error ? error.message : '';
+    if (message.startsWith('winners without errors')) return 'winners-without-errors';
+    if (message.startsWith('at least one')) return 'nothing-recorded';
+    return 'success-exceeds-attempts';
+  }
+}
+
+/** Compact, count-only URL contract between the test and result pages. */
+export const MATCH_COUNT_PARAMS = [
+  'fsIn', 'fsTotal',
+  'r1Won', 'r1Total', 'r2Won', 'r2Total',
+  'wFh', 'wBh', 'wVo', 'wOh',
+  'eFh', 'eBh', 'eVo', 'eOh',
+  'netWon', 'netLost',
+  'bpWon', 'bpChances',
+] as const;
+export type MatchCountParam = (typeof MATCH_COUNT_PARAMS)[number];
+export type MatchCounts = Record<MatchCountParam, number>;
+export const MAX_MATCH_COUNT = 999;
+
+export function emptyMatchCounts(): MatchCounts {
+  return Object.fromEntries(MATCH_COUNT_PARAMS.map((key) => [key, 0])) as MatchCounts;
+}
+
+export function matchCountsToInput(counts: MatchCounts): MatchAnalysisInput {
   return {
-    technical: getTechnicalRecommendations(stats),
-    tactical: getTacticalRecommendations(stats),
-    mental: getMentalRecommendations(stats),
-    physical: getPhysicalRecommendations(stats)
+    matchType: 'singles',
+    duration: 0,
+    sets: 0,
+    games: [],
+    points: { won: 0, lost: 0 },
+    serves: { firstServeIn: counts.fsIn, firstServeTotal: counts.fsTotal, secondServeIn: 0, secondServeTotal: 0, aces: 0, doubleFaults: 0 },
+    returns: {
+      firstServeReturnWon: counts.r1Won,
+      firstServeReturnTotal: counts.r1Total,
+      secondServeReturnWon: counts.r2Won,
+      secondServeReturnTotal: counts.r2Total,
+    },
+    winners: { forehand: counts.wFh, backhand: counts.wBh, volley: counts.wVo, overhead: counts.wOh },
+    errors: { forehand: counts.eFh, backhand: counts.eBh, volley: counts.eVo, overhead: counts.eOh },
+    netPlay: { approaches: counts.netWon + counts.netLost, volleysWon: counts.netWon, volleysLost: counts.netLost },
+    mental: { breakPointsWon: counts.bpWon, breakPointsFaced: counts.bpChances, tiebreakWon: 0, tiebreakLost: 0 },
   };
 }
 
-function getTechnicalRecommendations(stats: MatchStatistics): string[] {
-  const recommendations: string[] = [];
-  
-  if (stats.servePercentage < 60) {
-    recommendations.push('서브 토스 일관성 연습');
-    recommendations.push('서브 그립과 스윙 패스 개선');
-  }
-  if (stats.returnPercentage < 40) {
-    recommendations.push('리턴 포지션과 타이밍 연습');
-    recommendations.push('다양한 리턴 각도 연습');
-  }
-  if (stats.winnerErrorRatio < 1.0) {
-    recommendations.push('기본 스트로크 정확도 향상');
-    recommendations.push('샷 선택과 타이밍 개선');
-  }
-  
-  return recommendations.length > 0 ? recommendations : ['기본기 정교화'];
+export function buildMatchCountQuery(counts: MatchCounts): string {
+  const params = new URLSearchParams();
+  for (const key of MATCH_COUNT_PARAMS) params.set(key, String(counts[key]));
+  return params.toString();
 }
 
-function getTacticalRecommendations(stats: MatchStatistics): string[] {
-  const recommendations: string[] = [];
-  
-  if (stats.netPlaySuccess < 70) {
-    recommendations.push('네트 어프로치 타이밍 개선');
-    recommendations.push('상대 약점 공략 전략 수립');
+/** Returns null unless every count is a plain integer from 0 to MAX_MATCH_COUNT. */
+export function parseMatchCountQuery(params: URLSearchParams): MatchCounts | null {
+  const counts = emptyMatchCounts();
+  for (const key of MATCH_COUNT_PARAMS) {
+    const raw = params.get(key);
+    if (raw === null || !/^\d{1,3}$/.test(raw)) return null;
+    counts[key] = Number(raw);
   }
-  if (stats.breakPointConversion < 50) {
-    recommendations.push('중요한 포인트에서의 전략적 사고');
-    recommendations.push('상대 패턴 분석 및 대응');
-  }
-  
-  return recommendations.length > 0 ? recommendations : ['전술적 사고 개발'];
-}
-
-function getMentalRecommendations(stats: MatchStatistics): string[] {
-  const recommendations: string[] = [];
-  
-  if (stats.breakPointConversion < 50) {
-    recommendations.push('압박 상황에서의 집중력 훈련');
-    recommendations.push('긍정적 셀프토크 연습');
-  }
-  
-  recommendations.push('경기 중 감정 관리');
-  recommendations.push('일관된 플레이 유지');
-  
-  return recommendations;
-}
-
-function getPhysicalRecommendations(_stats: MatchStatistics): string[] {
-  return [
-    '지구력 향상을 위한 유산소 운동',
-    '코트 커버리지 향상을 위한 민첩성 훈련',
-    '서브 파워 향상을 위한 근력 운동',
-    '부상 예방을 위한 유연성 운동'
-  ];
-}
-
-function getNextMatchGoals(stats: MatchStatistics): string[] {
-  const goals: string[] = [];
-  
-  if (stats.servePercentage < 60) {
-    goals.push('서브 성공률 60% 이상 달성');
-  }
-  if (stats.returnPercentage < 40) {
-    goals.push('리턴 성공률 40% 이상 달성');
-  }
-  if (stats.winnerErrorRatio < 1.0) {
-    goals.push('위너/에러 비율 1.0 이상 달성');
-  }
-  if (stats.netPlaySuccess < 70) {
-    goals.push('네트 플레이 성공률 70% 이상 달성');
-  }
-  if (stats.breakPointConversion < 50) {
-    goals.push('브레이크 포인트 컨버전 50% 이상 달성');
-  }
-  
-  return goals.length > 0 ? goals : ['전반적인 성능 향상'];
+  return counts;
 }

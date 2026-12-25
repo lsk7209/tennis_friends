@@ -1,0 +1,220 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T23:54:23+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/ntrp-test/test, /utility/ntrp-test/result, /utility/ntrp-test/stats, /utility/ntrp-test/leaderboard, /utility/match-analyzer, /utility/match-analyzer/test, /utility/match-analyzer/result",
+  "sourceAccess": "WebFetch로 직접 재확인: USTA 'Understanding NTRP Ratings' 페이지(1.5~7.0, 0.5 단위; 성인 리그 경기로 산출, 일부 섹션만 공인 대회 포함), ITF 2026 Rules of Tennis PDF(규칙 20, 24(a)). 코드 검증: src/lib/ntrp-results.ts, ntrp-result-contract.ts, questions.ts, Tracking.tsx, matchAnalyzer.ts를 읽고, 저장소 밖 스크래치 사본(/tmp/revS)에서 audit-utility-boundaries, audit-ntrp-result, audit-ntrp-result-contract, audit-ntrp-storage, audit-trust-contracts, audit-utility-experience, audit-utility-contracts, audit-korean-ux-text를 실행(모두 통과)하고 analyzeMatch 경계 사례를 직접 실행. 열지 못한 출처 없음. 건강·가격 주장은 이 범위에 없음.",
+  "items": [
+    {
+      "route": "/utility/ntrp-test/test",
+      "contentHash": "24228935ca85aa9d4b4fc9239ff9256a1083c829ae98dcfca99d03db6d1f1b0f",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "예전 '서버로 보내지 않습니다' 문구를 주소에 실제로 담기는 값(합산 점수·13번 답) 기준으로 바로잡아 코드와 맞췄습니다.",
+        "fieldset/legend/라디오, 진행률 aria-valuetext, 답하지 않은 문항으로 이동 버튼, 중복 제출 ref 가드가 갖춰져 있습니다.",
+        "USTA 1.5~7.0·0.5 단위 설명이 USTA 공식 페이지와 일치하고 공식 등급이 아님을 분명히 합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "안내 카드 첫 문단 '결과 페이지 주소에는 합산 점수와 13번(플레이 스타일) 답만 담깁니다'",
+          "reason": "router.push 주소에는 score·q13 외에 completion(무작위 UUID)도 들어갑니다. 답변은 아니지만 '만'이라고 단정해 주소 내용 설명이 코드와 정확히 일치하지 않습니다.",
+          "fix": "'주소에는 합산 점수, 13번 답, 이 브라우저 기록 확인용 임의 완료 번호가 담기며 나머지 문항별 답변은 담기지 않습니다'처럼 completion 값을 함께 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "안내 문단 'USTA 리그·대회 경기 결과로 산출'",
+          "reason": "USTA 페이지는 등급이 USTA 성인 부문 리그 경기로 산출되며 '일부 섹션에서만' USTA 공인 대회·추가 리그 결과가 포함될 수 있다고 적습니다. '리그·대회'로 묶으면 대회 결과가 항상 반영되는 것처럼 읽혀 출처보다 넓습니다.",
+          "fix": "'USTA 성인 리그 경기 결과로 산출되며, 일부 섹션은 USTA 공인 대회 결과도 반영합니다'로 출처 범위에 맞게 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-ntrp",
+          "url": "https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html",
+          "official": true,
+          "checkedAt": "2026-12-25T23:54:23+09:00",
+          "claims": [
+            "공식 NTRP 1.5(beginner)~7.0(touring pro), 0.5 단위",
+            "등급은 USTA 성인 리그 경기로 산출, 일부 섹션은 공인 대회·추가 리그 포함"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "저장은 src/lib/ntrp-results.ts(모든 접근 try/catch, audit-storage-safety 예외 목록에 명시)로 이뤄지며 최대 50건·결과 페이지에서만 저장 — '이 브라우저에만 최대 50건 저장' 문구와 일치.",
+        "스크래치 사본에서 audit:ntrp-result, audit:ntrp-result-contract, audit:ntrp-storage, audit:trust-contracts 통과 확인.",
+        "분석 이벤트(trackEvent)는 답변·점수를 보내지 않고 page_path에 쿼리를 넣지 않음을 Tracking.tsx에서 확인."
+      ]
+    },
+    {
+      "route": "/utility/ntrp-test/result",
+      "contentHash": "73c9f1390a94414128c5bbf4394bcd46b37d898d904e69164665d60175a26ae6",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "공식 NTRP 척도(1.5~7.0, 0.5 단위)와 이 자가점검이 보여 주는 구간(2.0 없음, 5.0+ 묶음)의 차이를 코드 밴드와 일치하게 설명합니다.",
+        "결과 출처(방금 완료·저장됨·확인 불가·공유·이전 링크)를 구분하고, 증명된 완료만 저장·집계하는 로직과 문구가 맞습니다.",
+        "'부상 예방' 카드명을 '진단이 아닌 습관 참고 점검'으로 바꿔 예방 효과 암시를 없앴습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'다음 연습 방향'·'연습 참고 자료' 카드",
+          "reason": "구간별 연습 제안이 세 단어 수준의 주제와 유튜브 검색어 안내에 그쳐, 실제로 어떻게 연습할지 이어지는 사이트 내 드릴·가이드 링크가 없습니다.",
+          "fix": "구간별 팁마다 관련 블로그 글이나 /utility/training-planner 같은 내부 도구로 바로 가는 링크를 붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "결과 카드 계산 기준 문단",
+          "reason": "1.5 구간이 15~24점으로 넓고 2.0이 없다는 점은 밝혔지만, 각 구간의 점수 경계(24·34·44·54·64·70)가 결과 페이지에 없어 내 점수가 경계 근처인지 알 수 없습니다.",
+          "fix": "legacySumV2Level 밴드와 같은 점수 경계표(15~24=1.5 … 71~75=5.0+)를 결과 카드 아래에 짧게 보여 주세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-ntrp",
+          "url": "https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html",
+          "official": true,
+          "checkedAt": "2026-12-25T23:54:23+09:00",
+          "claims": [
+            "공식 NTRP 1.5~7.0, 0.5 단위"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 /utility/string-tension, /utility/injury-risk, /utility/play-style-test, /blog, /utility, /utility/ntrp-test/stats 모두 존재 확인.",
+        "공유 링크에는 mode·v·questionnaire·scoring 버전 값과 점수·스타일만 담기고 completion·답변은 빠짐(buildNtrpShareUrl) — 모달 설명과 일치."
+      ]
+    },
+    {
+      "route": "/utility/ntrp-test/stats",
+      "contentHash": "026a068511492001c627c47c34396a546a7451a38a48a08a994a944cb3f9e6b4",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "통계가 readNtrpStorage·summarizeNtrpResults로 이 브라우저 기록만 계산하고 예시 데이터가 없다는 점을 코드와 일치하게 밝힙니다.",
+        "손상·일부 손상·접근 불가 상태별 안내와 원본 백업·확인 후 초기화 흐름이 있어 기록을 잃지 않게 합니다.",
+        "자가점검 점수와 공식 NTRP 척도의 차이를 별도 섹션으로 설명합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'이 숫자를 읽는 법' 두 번째 항목 '점수는 이 사이트 자가점검의 15~75점 합산값'",
+          "reason": "표에는 버전 없는 이전 기록(unknown-legacy, 점수 1~100 허용)도 함께 표시되므로 표의 모든 점수가 15~75 합산값이라는 설명은 그 기록에 맞지 않습니다(최고·평균은 legacy-sum-v2만 계산해 문제없음).",
+          "fix": "'최고·평균에 쓰는 점수는 15~75점 합산값이며, 이전 기록(버전 미확인)은 다른 척도일 수 있습니다'로 범위를 나눠 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "안내 문단 'USTA 리그·대회 경기 결과로 산출'",
+          "reason": "USTA 페이지는 등급이 USTA 성인 부문 리그 경기로 산출되며 '일부 섹션에서만' USTA 공인 대회·추가 리그 결과가 포함될 수 있다고 적습니다. '리그·대회'로 묶으면 대회 결과가 항상 반영되는 것처럼 읽혀 출처보다 넓습니다.",
+          "fix": "'USTA 성인 리그 경기 결과로 산출되며, 일부 섹션은 USTA 공인 대회 결과도 반영합니다'로 출처 범위에 맞게 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-ntrp",
+          "url": "https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html",
+          "official": true,
+          "checkedAt": "2026-12-25T23:54:23+09:00",
+          "claims": [
+            "공식 NTRP 1.5~7.0, 0.5 단위",
+            "등급은 USTA 성인 리그 경기로 산출(일부 섹션 대회 포함)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "삭제는 window.confirm 후 NTRP 소유 키만 지움(clearNtrpResults) — '다른 사이트 설정은 지우지 않습니다'와 일치."
+      ]
+    },
+    {
+      "route": "/utility/ntrp-test/leaderboard",
+      "contentHash": "93a41cc91b188c2521584828d42097ebd22d36aaa127479246a68b99acfba958",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "샘플 순위를 만들지 않고, 점수를 모아 순위를 만드는 기능이 없다는 사실을 과장 없이 정확한 범위로 고쳤습니다.",
+        "아이콘 aria-hidden 처리와 새 창 링크 안내 등 접근성이 갖춰져 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "안내 문단 'USTA 리그·대회 경기 결과로 산출'",
+          "reason": "USTA 페이지는 등급이 USTA 성인 부문 리그 경기로 산출되며 '일부 섹션에서만' USTA 공인 대회·추가 리그 결과가 포함될 수 있다고 적습니다. '리그·대회'로 묶으면 대회 결과가 항상 반영되는 것처럼 읽혀 출처보다 넓습니다.",
+          "fix": "'USTA 성인 리그 경기 결과로 산출되며, 일부 섹션은 USTA 공인 대회 결과도 반영합니다'로 출처 범위에 맞게 고치세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "리더보드가 없다는 안내 외에, 다른 사람과 실력을 비교하고 싶은 독자가 쓸 수 있는 공식 경로(USTA 셀프 레이트·리그 등급 확인 등)를 구체적으로 안내하지 않습니다.",
+          "fix": "공식 등급을 확인·비교하는 방법(USTA 등급 조회·셀프 레이트 안내 페이지)을 한 줄로 덧붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-ntrp",
+          "url": "https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html",
+          "official": true,
+          "checkedAt": "2026-12-25T23:54:23+09:00",
+          "claims": [
+            "공식 NTRP 1.5~7.0, 0.5 단위",
+            "등급은 USTA 리그 경기 결과로 산출"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "정적 안내 페이지로 저장소·네트워크를 읽지 않음 확인. 링크 /utility/ntrp-test, /utility/ntrp-test/stats 존재."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T23:54:23+09:00",
+  "postReviewEdits": []
+}
