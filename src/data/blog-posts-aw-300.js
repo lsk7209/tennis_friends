@@ -2172,18 +2172,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-122-women-beginner",
     "slug": "aw-122-women-beginner",
-    "tags": [
-      "부상 예방",
-      "여성 동호인",
-      "부상 예방 여성",
-      "테니스프렌즈"
-    ],
-    "title": "여성 동호인 어깨 부담 관리, 초보와 중급자의 차이",
-    "excerpt": "'강도 조절과 중단 기준' 기준으로 코트에서 바로 점검하는 부상 예방 실전 가이드.",
+    "tags": ["여성 동호인","어깨 부담","초보와 중급","부상 예방"],
+    "title": "여성 동호인 어깨 부담 관리: 초보와 중급자가 다르게 볼 것",
+    "excerpt": "성별보다 경력과 연습량으로 나눠 보는 초보·중급 비교표, 2주 어깨 기록 항목, 운동 중 어깨가 아프면 그날 멈추는 기준과 NHS 진료 신호를 정리했습니다.",
     "badge": "신규 가이드",
     "category": "부상 예방",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T10:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },
@@ -2938,18 +2934,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-165-club-match",
     "slug": "aw-165-club-match",
-    "tags": [
-      "부상 예방",
-      "허리 부담",
-      "부상 예방 허리",
-      "테니스프렌즈"
-    ],
-    "title": "허리 부담 줄이는 백핸드 준비 동호회 경기에서 확인할 것",
-    "excerpt": "'통증 위치와 반복 시점' 기준으로 코트에서 바로 점검하는 부상 예방 실전 가이드.",
+    "tags": ["백핸드","허리 부담","동호회 경기","부상 예방"],
+    "title": "허리 부담 줄이는 백핸드 준비: 동호회 경기 중 확인할 것",
+    "excerpt": "경기 전 데우기, 엔드 교체 때마다 확인할 허리 느낌과 백핸드 준비 장면, 통증이 생기면 그날 경기를 멈추는 기준. ITF 휴식 규정과 NHS 진료 신호를 함께 정리했습니다.",
     "badge": "신규 가이드",
     "category": "부상 예방",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T10:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },
@@ -3118,18 +3110,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-175-20",
     "slug": "aw-175-20",
-    "tags": [
-      "부상 예방",
-      "무릎 부담",
-      "부상 예방 무릎",
-      "테니스프렌즈"
-    ],
-    "title": "무릎 부담 줄이는 스플릿스텝 20분 루틴으로 만드는 법",
-    "excerpt": "'운동량과 회복 시간' 기준으로 코트에서 바로 점검하는 부상 예방 실전 가이드.",
+    "tags": ["스플릿스텝","무릎 부담","20분 루틴","부상 예방"],
+    "title": "무릎 부담 줄이는 스플릿스텝 20분 루틴: 낮게 시작해 한 가지씩 올리기",
+    "excerpt": "데우기, 공 없는 제자리 리듬, 짧은 랠리, 정리로 나눈 20분 예시와 강도를 올리는 순서. 연습 중 무릎이 아프면 그날은 끝내고, 진료가 필요한 신호는 NHS 기준으로 정리했습니다.",
     "badge": "신규 가이드",
     "category": "부상 예방",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T10:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },
@@ -4117,18 +4105,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-231-recovery-record",
     "slug": "aw-231-recovery-record",
-    "tags": [
-      "부상 예방",
-      "다음날 근육통",
-      "부상 예방 다음날",
-      "테니스프렌즈"
-    ],
-    "title": "다음날 근육통 줄이는 회복 체크리스트와 기록법",
-    "excerpt": "'통증 위치와 반복 시점' 기준으로 코트에서 바로 점검하는 부상 예방 실전 가이드.",
+    "tags": ["다음날 근육통","지연성 근육통","회복 체크리스트","운동량 기록","부상 예방"],
+    "title": "다음날 근육통 위험 낮추는 회복 체크리스트와 운동량 기록법",
+    "excerpt": "치기 전 준비운동, 강도를 서서히 올리기, 친 뒤 정리운동, 다음날 아침 확인까지 시점별 체크리스트와, 평소와 달랐던 운동량과 다음날 근육통을 나란히 적는 기록표를 Cleveland Clinic·NHS inform·AAOS 안내와 함께 정리했습니다. 진료가 필요한 신호도 담았습니다.",
     "badge": "신규 가이드",
     "category": "부상 예방",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T10:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },
@@ -4351,18 +4335,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-244-serve",
     "slug": "aw-244-serve",
-    "tags": [
-      "서브 기술",
-      "킥서브 연습",
-      "서브 기술 킥서브",
-      "테니스프렌즈"
-    ],
-    "title": "킥서브 연습 전 허리 부담 점검 실전 적용 순서",
-    "excerpt": "'첫 발 위치와 몸통 회전 순서' 기준으로 코트에서 바로 점검하는 서브 기술 실전 가이드.",
+    "tags": ["킥서브","서브 연습","허리 부담","부상 예방"],
+    "title": "킥서브 연습 전 허리 부담 점검: 시작 전 확인과 단계별 연습 순서",
+    "excerpt": "오늘 허리 상태로 연습 여부를 정하고, 데우기에서 회전 없는 서브, 킥서브까지 한 단계씩 올리는 순서. 허리를 불필요하게 젖히지 않는 동작 확인과 NHS 기준 진료 신호를 함께 정리했습니다.",
     "badge": "신규 가이드",
     "category": "서브 기술",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T10:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300"
   },
@@ -4653,18 +4633,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-261-club-match",
     "slug": "aw-261-club-match",
-    "tags": [
-      "부상 예방",
-      "무릎 부담",
-      "부상 예방 무릎",
-      "테니스프렌즈"
-    ],
-    "title": "무릎 부담 줄이는 스플릿스텝 동호회 경기에서 확인할 것",
-    "excerpt": "'통증 위치와 반복 시점' 기준으로 코트에서 바로 점검하는 부상 예방 실전 가이드.",
+    "tags": ["스플릿스텝","무릎 부담","동호회 경기","부상 예방"],
+    "title": "무릎 부담 줄이는 스플릿스텝: 동호회 경기 전·중·후에 확인할 것",
+    "excerpt": "경기 전 코트와 신발, 엔드 교체 때 장면별 무릎 확인과 경기 운영 조정, 통증이 생기면 그날 경기를 멈추는 기준, 경기 뒤 한 줄 기록. ITF 휴식 규정과 NHS 진료 신호를 함께 정리했습니다.",
     "badge": "신규 가이드",
     "category": "부상 예방",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T10:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },
