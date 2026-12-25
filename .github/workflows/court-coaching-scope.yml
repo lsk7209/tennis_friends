@@ -1,0 +1,39 @@
+name: Court and coaching scope
+on:
+  push:
+    branches: [main, review/tennis-utility-clarity]
+    paths:
+      - 'src/app/utility/**'
+      - 'src/lib/court-weather-input.ts'
+      - 'src/lib/utility-contracts.ts'
+      - 'scripts/audit-court-coaching-scope.mjs'
+      - '.github/workflows/court-coaching-scope.yml'
+      - 'package.json'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/app/utility/**'
+      - 'src/lib/court-weather-input.ts'
+      - 'src/lib/utility-contracts.ts'
+      - 'scripts/audit-court-coaching-scope.mjs'
+      - '.github/workflows/court-coaching-scope.yml'
+      - 'package.json'
+
+permissions:
+  contents: read
+
+jobs:
+  scope:
+    name: Manual court inputs and coaching checklist
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run audit:court-coaching-scope
+      - run: npm run audit:utility-data-integrity
+      - run: npm run audit:utility-contracts
