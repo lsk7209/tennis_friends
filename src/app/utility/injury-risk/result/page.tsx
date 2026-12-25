@@ -108,7 +108,7 @@ function InjuryRiskResultContent() {
                   <Shield className="h-16 w-16 text-white" />
                 </div>
                 <div className="text-7xl font-extrabold bg-gradient-to-r from-red-600 to-orange-600 bg-clip-text text-transparent mb-4">{riskScore}</div>
-                <div className="text-xl text-gray-600 mb-6 font-medium">참고 점수 · 부상 확률 아님</div>
+                <div className="text-xl text-gray-600 mb-6 font-medium">100점 환산 참고 점수 · 부상 확률 아님</div>
                 <Badge className={`px-6 py-3 text-xl font-bold text-white shadow-lg bg-gradient-to-r ${getRiskGradient(riskLevel)}`}>
                   {riskInfo.label}
                 </Badge>
@@ -273,10 +273,12 @@ function InjuryRiskResultContent() {
             <SlideUp>
               <div className="text-center mb-8">
                 <h2 className="text-3xl md:text-4xl font-extrabold text-red-900 mb-4">
-                  주의해야 할 신호들
+                  통증이 생기면
                 </h2>
                 <p className="text-red-700 text-lg font-medium">
-                  다음 증상이 나타나면 즉시 플레이를 중단하고 전문가와 상담하세요.
+                  점수와 상관없이 아래 원칙을 지키세요. 다친 뒤 바로 응급 진료나 빠른 진료가 필요한 신호는{' '}
+                  <a href="https://www.nhs.uk/conditions/sprains-and-strains/" target="_blank" rel="noopener noreferrer" className="underline">NHS 삐거나 접질림 안내</a>와{' '}
+                  <Link href="/utility/injury-risk" className="underline">부상 예방 참고 점검 안내 페이지</Link>의 &lsquo;진료가 필요한 신호&rsquo;에서 확인하세요.
                 </p>
               </div>
             </SlideUp>

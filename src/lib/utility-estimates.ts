@@ -1,4 +1,4 @@
-export const UTILITY_ESTIMATE_VERSION = "tf-inline-estimates-v1-20260915";
+export const UTILITY_ESTIMATE_VERSION = "tf-inline-estimates-v2-20261225";
 
 function requireFiniteRange(name: string, value: number, min: number, max: number) {
   if (!Number.isFinite(value) || value < min || value > max) {
@@ -37,9 +37,9 @@ export function calculateHydration(input: {
   const during = Math.round(hourly * hours);
   const estimatedSweatLossL = Math.max(0.4, Number(((hourly / 1000) * hours * 1.15).toFixed(1)));
   const after = Math.round(estimatedSweatLossL * 1250);
-  const sodiumPerHour = Math.round(300 + Math.max(0, temp - 20) * 12 + sweat * 0.8);
-  const risk = hourly >= 850 || temp >= 30 ? "높음" : hourly >= 650 || temp >= 25 ? "중간" : "보통";
-  return { before, during, after, hourly, sodiumPerHour, estimatedSweatLossL, risk };
+  // 나트륨 참고값은 근거 자료를 확인하지 못해 2026-12-25에 제거했습니다.
+  const risk = hourly >= 850 || temp >= 30 ? "높음" : hourly >= 650 || temp >= 25 ? "중간" : "낮음";
+  return { before, during, after, hourly, estimatedSweatLossL, risk };
 }
 
 export function calculateServeVelocity(input: {
