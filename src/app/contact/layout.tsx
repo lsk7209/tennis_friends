@@ -2,14 +2,14 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: '문의하기',
-  description: 'TennisFriends에 대한 문의사항이나 제안사항이 있으시면 언제든지 연락주세요. 빠른 시일 내에 답변드리겠습니다.',
-  keywords: ['TennisFriends 문의', '테니스 문의', '고객 지원', '제안하기', '피드백'],
+  description: 'TennisFriends에 대한 문의, 오류 신고, 기능 제안은 이메일 contact@tennisfrens.com으로 보내 주세요. 문의 양식은 내용을 서버에 저장하지 않고 사용자의 메일 앱에 초안으로 넘깁니다.',
+  keywords: ['TennisFriends 문의', '테니스프렌즈 문의', '오류 신고', '제안하기', '피드백'],
   alternates: {
     canonical: 'https://tennisfrens.com/contact',
   },
   openGraph: {
     title: '문의하기 | TennisFriends',
-    description: 'TennisFriends에 대한 문의사항이나 제안사항이 있으시면 언제든지 연락주세요.',
+    description: 'TennisFriends에 대한 문의, 오류 신고, 기능 제안은 이메일로 보내 주세요.',
     url: 'https://tennisfrens.com/contact',
     type: 'website',
   },
@@ -22,4 +22,3 @@ export default function ContactLayout({
 }) {
   return children;
 }
-

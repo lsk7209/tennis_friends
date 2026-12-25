@@ -1,0 +1,207 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T06:07:35+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/tennis-rules-quiz, /tennis-rules-quiz/quiz, /tennis-rules-quiz/result (src/app/tennis-rules-quiz/**, src/lib/tennisQuiz.ts; consistency with src/lib/scoring-quiz.ts)",
+  "sourceAccess": "ITF 2026 Rules of Tennis PDF (world.tennis/media/7221) re-read with WebFetch four times: Rules 1, 5b, 8 Case 1, 10, 12, 13, 15, 16, 18, 19 and Case 1, 21, 22, 23 Case 1, 24 a-l and Cases 1, 2, 6, 7, 25a, 26 and Cases 1, 4, 5, 27 intro and a-c, Appendix VI (No-Ad incl. mixed doubles, short sets, match tie-breaks 3 and 4, tie-break change of ends, No-Let). Nothing failed to open. src/lib/tennisQuiz.ts run in /tmp/rq-review with node --experimental-strip-types (20,000 picks, grading bands, URL round trip, 13 tampered URLs) and tsc --noEmit --strict; nothing written in the repo.",
+  "items": [
+    {
+      "route": "/tennis-rules-quiz",
+      "contentHash": "a3ea54db19c28a12108ca1d5a08c7befc24823f3132cab4c795d9ad31fe723bf",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "판정 표 6개 행(토스한 공 잡기, 네트 상단 서브, 랠리 네트 맞음, 센터마크 풋폴트, 옆 코트 공, 복식 리시브 순서)의 판정과 조항 번호가 ITF 2026 규칙 19조 사례 1·19조 b, 22조·19조 c, 25조 a, 18조, 26조·23조 사례 1·26조 사례 4, 15조 원문과 모두 일치합니다.",
+        "FAQ의 등급 구간(10개 이상/7~9/4~6/0~3)이 getGradeKey의 비율 기준(10/12, 7/12, 4/12)과 정확히 맞고, '24개 중 12문항, 영역마다 하나 이상'이라는 설명도 pickQuestions를 2만 번 돌려 본 결과(항상 12문항, 9개 영역 모두 포함, 중복 없음)와 같습니다.",
+        "노애드·매치 타이브레이크를 부록 VI의 대체 방식으로 명시하고 모임 규정이 우선이라고 알려 줘, 대체 방식을 유일한 규칙처럼 제시하지 않습니다.",
+        "표에 caption과 th scope를 갖췄고, 그라데이션 배경 위 본문(gray-700)과 버튼(emerald-700 위 흰 글자) 대비가 4.5:1을 넘습니다. 내부 링크(/utility/tennis-scoring-quiz, ntrp-test, play-style-test, string-tension, injury-risk)는 모두 저장소에 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ '퀴즈를 푸는 데 얼마나 걸리나요?' 답변",
+          "reason": "'정답과 해설은 마지막 문항 뒤 결과 화면에서 한꺼번에 보여 줍니다'라고 하지만 result/page.tsx는 틀린 문항(wrongAnswers)의 정답·해설만 렌더링합니다. 맞힌 문항의 해설은 보이지 않아 도구 동작 설명이 코드와 다릅니다.",
+          "fix": "'틀린 문항의 정답과 해설은 마지막 문항 뒤 결과 화면에서 한꺼번에 보여 줍니다'로 고치거나, 결과 화면에 맞힌 문항 해설도 펼쳐 볼 수 있게 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'정답 기준과 한계' 목록 / 판정 표 2행(서브가 네트 상단에 맞음)",
+          "reason": "부록 VI에는 노애드·매치 타이브레이크 외에 서비스 렛을 없애는 'No-Let' 대체 규칙도 있습니다(네트에 맞은 서브가 인플레이). 동호회·리그에서 노렛을 쓰면 표의 '렛입니다' 판정이 달라지는데 이를 알려 주지 않습니다.",
+          "fix": "한계 목록의 대체 방식 문장에 '노렛(No-Let, 네트에 맞은 서브도 인플레이)'을 추가하고, 표 2행 판정 끝에 '노렛 방식을 쓰는 경기에서는 그대로 인플레이'를 덧붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T06:03:00+09:00",
+          "claims": [
+            "판정 표 6개 행의 판정과 조항 번호(16·18·19·22·23·25·26·15조)",
+            "노애드·매치 타이브레이크가 부록 VI 대체 방식이라는 설명",
+            "No-Let 대체 규칙이 부록 VI에 있다는 사실(감점 근거)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "PDF 표지는 'ITF RULES OF TENNIS', 저작권 줄은 2025로 표기되지만 ITF가 2026년판 URL로 배포하는 문서라 'ITF 2026 Rules of Tennis' 표기는 허용 범위로 봤습니다.",
+        "QuizSchema/FAQSection은 정답 내용을 노출하지 않으며 문항 수 12, 약 5분만 표기합니다.",
+        "scripts/, package.json은 HEAD 대비 변경이 없어 감사 스크립트가 약화되지 않았습니다."
+      ]
+    },
+    {
+      "route": "/tennis-rules-quiz/quiz",
+      "contentHash": "b3aab08ec9404900b91ffd6aca0eba64533b44cb64c54c619939eec62cfb58d1",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "24개 문항의 정답을 ITF 2026 규칙 원문(1·5b·8사례1·10·12·13·15·16·18·19·21·22·23사례1·24·24사례7·25a·26·26사례1·4·27c·부록 VI)과 하나씩 대조했고, 정답이 틀린 문항은 없습니다.",
+        "선택을 문항 위치별 배열(selections)로 보관해 이전 문항으로 돌아가 답을 바꾸면 마지막 선택으로 채점됩니다. 결과 URL에는 문항 id와 고른 보기 번호만 넣고 점수는 넣지 않습니다.",
+        "보기 순서를 위치에 따라 돌려(getDisplayOptions) 정답 위치가 고르게 퍼집니다. 원래 정답의 15/24가 2번째 보기에 몰려 있지만, 2만 회 시뮬레이션에서 화면상 정답 위치는 네 칸에 약 25%씩 나뉘었습니다.",
+        "문항 이동 시 제목으로 포커스를 옮기고(tabIndex -1), 보기는 aria-pressed 버튼, 상태 문장은 aria-live로 알려 키보드·화면낭독기로 끝까지 풀 수 있습니다. 문항은 마운트 후 골라 하이드레이션 불일치를 피합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "보기 선택 전 안내 문장(aria-live 영역)",
+          "reason": "'정답과 해설은 결과 화면에서 확인합니다'라고 하지만 결과 화면은 틀린 문항의 정답·해설만 보여 줍니다.",
+          "fix": "'틀린 문항의 정답과 해설은 결과 화면에서 확인합니다'로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "문항 Q5·Q11 보기",
+          "reason": "Q5와 Q11에 '렛'과 '서브를 다시 넣는다'가 따로 보기로 있는데, 서비스 렛이면 그 서브를 다시 넣으므로(22조 마지막 문단) 사실상 같은 판정입니다. 뜻이 겹치는 오답 보기는 변별력을 떨어뜨리고, '서브를 다시 넣는다'를 고른 사람이 렛을 안다는 사실을 가립니다.",
+          "fix": "Q5의 '서브를 다시 넣는다'를 '리시브 팀의 포인트'로, Q11의 '서브를 다시 넣는다'를 '폴트 — 세컨드 서브를 넣는다'처럼 겹치지 않는 판정으로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T06:03:00+09:00",
+          "claims": [
+            "24개 문항 전체의 정답과 문항 상황 설정",
+            "Q5·Q11 보기 중복 판단 근거(22조 마지막 문단: 서비스 렛이면 그 서브를 다시 넣음)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "단일 선택에 aria-pressed 토글 버튼을 쓴 것은 radiogroup보다 의미가 약하지만 상태가 읽히므로 감점하지 않았습니다.",
+        "퀴즈 화면에는 규칙 원문 링크가 없지만 답을 가리는 단계라 감점하지 않았습니다. 소개·결과 화면에 ITF PDF 링크가 있습니다.",
+        "정답 원래 인덱스 분포 [2,15,5,2]는 화면 회전으로 상쇄됩니다."
+      ]
+    },
+    {
+      "route": "/tennis-rules-quiz/result",
+      "contentHash": "b79c8deb47707906ab9270775fd565acd85df342d10f4d510a1ccb7e6103acb5",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "점수를 URL에서 읽지 않고 문항 은행으로 다시 계산합니다. 스크래치 실행에서 정상 왕복(12문항 중 8개 정답, t=187)이 8/12 '경기 준비 완료', 187초로 그대로 복원됐고, 중복 id·없는 id·범위 밖/소수/NaN 보기는 버려져 점수가 올라가지 않았습니다.",
+        "오답 해설 24개 전부가 ITF 2026 원문과 일치합니다. 특히 서브가 네트 없이 리시버 파트너에 맞음(24조 사례 7), 서브가 포스트에 맞음(19조 c), 세컨드 서브 렛(22조), 랠리 중 렛은 첫 서브부터(23조 사례 1), 고의 아닌 더블히트(24조 f·26조 사례 1)처럼 헷갈리는 구분을 정확히 설명합니다.",
+        "타이브레이크 6포인트마다 코트 교대(10조), 10포인트 매치 타이브레이크 두 포인트 차(부록 VI 4항) 해설이 승인된 점수 계산 퀴즈의 해당 문항과 모순 없이 일치합니다.",
+        "정답·내 선택을 색만이 아니라 아이콘과 '정답'·'내 선택' 배지로 구분하고, 해설 상자(blue-900/blue-50)와 각주(gray-600/흰색) 대비도 충분합니다. PDF가 한글 글꼴이 없어 영문이라는 점을 버튼에 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "결과가 없을 때 안내 문장",
+          "reason": "'퀴즈를 다시 풀면 12문항의 정답과 ITF 규칙 조항이 담긴 해설을 볼 수 있습니다'라고 하지만 실제로는 틀린 문항만 정답·해설이 나옵니다.",
+          "fix": "'틀린 문항의 정답과 ITF 규칙 조항이 담긴 해설을 볼 수 있습니다'로 고치세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "오답 해설 Q13(노애드 디사이딩 포인트)",
+          "reason": "부록 VI 노애드 원문은 '혼합복식에서는 서버와 같은 성별의 선수가 디사이딩 포인트를 받는다'고 정합니다. Q13 해설은 '리시버(복식은 리시브하는 팀)가 받을 쪽을 고른다'만 말해 혼합복식 예외를 빠뜨렸고, 이미 승인된 /utility/tennis-scoring-quiz의 노애드 해설(혼합복식 예외 포함)과도 설명 범위가 어긋납니다.",
+          "fix": "Q13 해설 끝에 '복식에서는 리시브 팀이 디사이딩 포인트를 위해 자리를 바꿀 수 없고, 혼합복식에서는 서버와 같은 성별의 선수가 받습니다.'를 추가하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "오답 해설 Q23(리시버 위치)",
+          "reason": "'복식에서 위치를 이용해 상대를 방해하면 방해 규칙(26조 사례 5)'이라고 리시버 상황에 붙였지만, 26조 사례 5는 서버 파트너와 리시버 파트너의 위치를 다루는 사례입니다. 조항 번호가 내용과 정확히 대응하지 않습니다.",
+          "fix": "'복식에서 서버 파트너·리시버 파트너도 자기 쪽 어디든 설 수 있지만, 위치로 상대를 방해하면 방해 규칙이 적용됩니다(26조 사례 5)'처럼 사례 범위에 맞게 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "rebuildResult / 결과 카드",
+          "reason": "스크래치 복사본에서 실행해 보니 주소를 손으로 고쳐 ids=Q1&sel=1만 남기면 '1/1 규칙 이해 우수', 24개 전부 넣으면 '24/24', t=1e12면 시간이 1조 초로 표시됩니다. 점수를 올릴 수는 없지만 12문항이 아닌 결과에도 등급을 붙이고, v(문항 버전)도 확인하지 않습니다.",
+          "fix": "ids 개수가 QUIZ_LENGTH와 다르거나 v가 RULES_QUIZ_VERSION과 다르면 '결과를 불러올 수 없습니다' 화면을 보이고, t는 0~7200초 등 합리적 범위로 자르세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "오답 해설의 보기 목록",
+          "reason": "결과 화면은 보기를 원래 순서(optionIndex+1)로 번호 붙이지만 퀴즈 화면은 회전된 순서(slot+1)로 번호를 보여 줘, 같은 보기의 번호가 두 화면에서 다를 수 있습니다.",
+          "fix": "결과 화면의 보기 번호를 없애거나, URL의 위치로 getDisplayOptions를 다시 계산해 퀴즈 화면과 같은 순서·번호로 보여 주세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "오답 해설 Q21(서브 순서 정정)",
+          "reason": "27조 c는 '정정 전에 상대가 넣은 폴트는 인정되지 않는다'와 '게임이 끝난 뒤 발견하면 볼 교체도 한 게임 늦춘다'를 함께 정하는데, 해설은 포인트 인정과 순서 유지만 말해 동호회에서 실제로 다투는 '앞선 폴트' 처리를 빠뜨렸습니다.",
+          "fix": "Q21 해설에 '잘못된 서버가 정정 전에 넣은 폴트는 인정되지 않습니다(27조 c).'를 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T06:03:00+09:00",
+          "claims": [
+            "오답 해설 24개의 판정과 조항 번호",
+            "부록 VI 노애드 혼합복식 예외(Q13 감점 근거)",
+            "26조 사례 5의 적용 범위(Q23 감점 근거)",
+            "27조 c의 폴트 불인정·볼 교체 규정(Q21 감점 근거)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "html2canvas 1.4.1 옵션 키는 backgroundColor인데 코드는 background를 넘깁니다. HEAD에도 있던 코드이고 기본 배경이 흰색이라 결과에는 영향이 없어 감점하지 않았습니다.",
+        "sel 목록에 빈 칸이 있으면 filter(Boolean)로 위치가 밀려 다른 문항에 보기가 짝지어지지만, 손으로 고친 주소에서만 생기는 일이라 위 URL 검증 감점에 포함했습니다.",
+        "대체 방식 'No-Let'을 서브 렛 해설(Q5·Q18·Q19)에서 언급하지 않는 점은 소개 페이지 감점에서 다뤘습니다."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-26T06:07:35+09:00",
+  "postReviewEdits": []
+}
