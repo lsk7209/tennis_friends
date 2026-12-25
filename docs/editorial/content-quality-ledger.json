@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:04:50.707Z",
+  "updatedAt": "2026-12-25T23:43:57.611Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -54860,9 +54860,9 @@
         "src/data/blog-content/part32-october-2026.ts",
         "src/data/blog-posts-october-2026.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 81 author B (executor); Risky batch 81 fix authors (executor)",
+      "readerQuestion": "테니스 모임에서 코트비와 공값을 어떻게 나누고, 늦은 취소와 노쇼는 어떤 기준으로 처리해야 서로 서운하지 않을까?",
       "differentiation": null,
       "before": {
         "contentHash": "6ff09409ad9b50fdca974f48337b4b02acfa6495d2a13844912816489b943447",
@@ -54872,18 +54872,71 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2b24f21e0e47d9803e4b132fed0f3ad4b925767eaf09353e7a38e8402f949dfd",
-        "scores": {},
-        "score": null,
+        "contentHash": "60fb348044e7d87379af693a63fc7c152efae7b3ec59edd10e454670c6d67061",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://sisul.or.kr/open_content/childrenpark/guidance/facility/rent_tennis.jsp",
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "1면 2시간 실내 25,000원/32,500원, 실외 8,000원/10,400원(토·일·공휴일 및 야간)",
+            "市공공서비스예약 이용",
+            "취소·환불 규정 없음, 운영팀 02-450-9335",
+            "게시일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.suwon.go.kr/web/reserv/faci/sportsview.do?seqNo=715",
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "2시간 기준 주간(평일) 11,000원, 주간(주말·공휴일) 13,500원, 야간(평일) 13,500원, 야간(주말·공휴일) 16,000원",
+            "정원 4명, 정원 외 추가 인원 인당 면당 요금의 1/4",
+            "우천 시 시설담당자에게 취소 여부 확인, 환불 규정 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.sisul.or.kr/open_content/worldcup/bbs/bbsMsgDetail.do?bcd=faq&msg_seq=550",
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "서울월드컵경기장 풋살구장: 30~10일 전 100%, 9~5일 전 90%, 4~1일 전 70%",
+            "사용 당일 천재지변 시 전액 환불, 사용 예정일 후 7일까지 접수",
+            "비(우천) 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1007/4-2-2-4/parsed/content.view.html",
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "국번없이 1372, ccn.go.kr 인터넷상담",
+            "한국소비자원 피해구제는 소비자가 사업자의 물품·용역 이용 중 생긴 피해 대상"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:43:24+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json",
+        "contentHash": "60fb348044e7d87379af693a63fc7c152efae7b3ec59edd10e454670c6d67061"
       },
       "checks": [],
       "deployment": {
@@ -54897,7 +54950,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -54960,9 +55013,9 @@
         "src/data/blog-content/part32-october-2026.ts",
         "src/data/blog-posts-october-2026.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 81 author A (executor); Risky batch 81 fix authors (executor)",
+      "readerQuestion": "서브할 때 발이 정확히 어디에 닿으면 풋 폴트이고, 심판 없는 경기에서는 어떻게 다루는지 알고 싶다.",
       "differentiation": null,
       "before": {
         "contentHash": "f80af8e73f42fc8f2febbbd923ee14e06b4107e5c4f67924ddcb3dff3bf428a5",
@@ -54972,18 +55025,51 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3088040dc4ecd492c88584016738bcb1f7325f39c440b6a820992d05a81df852",
-        "scores": {},
-        "score": null,
+        "contentHash": "1f8c5a8fab09ba4ac15d7717d7f1ee8091fbf6d0101d77b4a4f6f0d9d7161a5e",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T08:26:59+09:00",
+          "claims": [
+            "16조 서브 자세·서브 동작 종료 시점",
+            "17조 서브 위치",
+            "18조 a~d, 사례 1·2",
+            "19조 a·b, 사례 1",
+            "20조, 24조 a",
+            "부록 VII 선심·주심의 풋 폴트 콜"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "checkedAt": "2026-12-26T08:26:59+09:00",
+          "claims": [
+            "23항 라인에 살짝 닿아도 풋 폴트",
+            "24항 리시버·파트너만, 합리적 노력 뒤, 명백할 때만"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:43:24+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-A-editorial-review.json",
+        "contentHash": "1f8c5a8fab09ba4ac15d7717d7f1ee8091fbf6d0101d77b4a4f6f0d9d7161a5e"
       },
       "checks": [],
       "deployment": {
@@ -54997,7 +55083,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -55332,9 +55418,9 @@
         "src/data/blog-content/part32-october-2026.ts",
         "src/data/blog-posts-october-2026.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 81 fix author (executor); Risky batch 81 fix authors (executor)",
+      "readerQuestion": "발리하다 네트를 건드리거나 라켓이 네트를 넘어가면 실점인지, 어떤 경우가 괜찮은지 알고 싶다.",
       "differentiation": null,
       "before": {
         "contentHash": "9f6798059599e5a1bec9d3472ab2cd4a10d16e27a6898ac5585b34ba788ae5d7",
@@ -55344,18 +55430,62 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "330de2bfded5ae3f7f254574f2c6bd347b34f7c58aae850174f7328f151eed37",
-        "scores": {},
-        "score": null,
+        "contentHash": "b193a6657fd7aabf8b1cb92a8960ba9b7109b907f34a2098b5bba4331c8820a0",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "11조 인 플레이",
+            "24조 g(입거나 들고 있는 것 포함)·h·j와 사례 1~6 판정",
+            "25조 b·e 좋은 리턴",
+            "26조 방해(고의 → 포인트 획득, 의도하지 않음·통제 밖 → 다시 함)",
+            "24조·26조 사례에 떨어진 모자·공 사례 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "19항: 공에 맞음, 인 플레이 중 네트·상대 코트 접촉, 넘어오기 전 타구 등은 스스로 포인트 인정, 상대는 콜할 자격 없음",
+            "6항: 의심은 상대에게 유리하게(본문은 19항으로 잘못 표기)",
+            "발행일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-an-official-hat-rule-tennis-hindrance-penalty.html",
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "2024년 4월 29일 게시",
+            "모자가 날려 떨어지면 처음은 의도하지 않은 방해로 렛, 반복되면 고의적 방해로 실점",
+            "네트 접촉은 다루지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:43:24+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-A-editorial-review.json",
+        "contentHash": "b193a6657fd7aabf8b1cb92a8960ba9b7109b907f34a2098b5bba4331c8820a0"
       },
       "checks": [],
       "deployment": {
@@ -55369,7 +55499,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -55632,9 +55762,9 @@
         "src/data/blog-content/part32-october-2026.ts",
         "src/data/blog-posts-october-2026.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 81 author A (executor); Risky batch 81 fix authors (executor)",
+      "readerQuestion": "서브가 네트에 맞고 들어가면 다시 넣는지, 그때 첫 서브부터인지 세컨드 서브인지 알고 싶다.",
       "differentiation": null,
       "before": {
         "contentHash": "581a0cc9f3b74317f1a5b1b9b8045324c21a9af1a1cbed0ad90fa86229eeac64",
@@ -55644,18 +55774,52 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e5e4cb82e1a09299761e5ff1bd69f9284422968de75f846c6e928d53b29c5e68",
-        "scores": {},
-        "score": null,
+        "contentHash": "584331b81ac83d00c9925002cc9525d2b91624c3ee87d2a8b86ec55612f0157c",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T08:26:59+09:00",
+          "claims": [
+            "22조 a·b(서비스 렛 세 경우, 앞선 폴트를 취소하지 않음)",
+            "21조(리시브 시도 시 준비된 것으로 봄)",
+            "23조와 사례 1(포인트 렛은 첫 서브부터)",
+            "19조 c, 25조 사례 1(싱글스 스틱·포스트에 맞은 서브는 폴트)",
+            "24조 a, 사례 7",
+            "부록 VI 노렛 규칙과 복식 재량 조항"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "checkedAt": "2026-12-26T08:26:59+09:00",
+          "claims": [
+            "27항 서비스 렛 콜 시점·에이스 시 즉시",
+            "29항 리턴 시도 시 준비로 간주",
+            "발행일 표시 없음 확인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:43:24+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-A-editorial-review.json",
+        "contentHash": "584331b81ac83d00c9925002cc9525d2b91624c3ee87d2a8b86ec55612f0157c"
       },
       "checks": [],
       "deployment": {
@@ -55669,7 +55833,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -55982,9 +56146,9 @@
         "src/data/blog-content/part30-reviewed-september-2026.ts",
         "src/data/blog-posts-reviewed-september-2026.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 81 author B (executor); Risky batch 81 fix authors (executor)",
+      "readerQuestion": "라켓 시타 대여료를 내면 어떤 돈이 빠져나가고, 기간과 반납은 어떻게 처리해야 보증금이나 추가 청구 문제가 생기지 않을까?",
       "differentiation": null,
       "before": {
         "contentHash": "15a003253089a7234a2e948aee7a8fede41909039965b4b3f7cf700abc91bfcc",
@@ -55994,18 +56158,83 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6b904c6ebdb9ada5e171fdabb8e1fa10aba807cce8324f403f449afc17a86e09",
-        "scores": {},
-        "score": null,
+        "contentHash": "463d9c5d233ef485b5c3361076ee3211833bf8db1ad68b7ba2045e31131fa858",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennis-warehouse.com/demoprogram.html",
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "contiguous United States 배송",
+            "UPS 25달러 정액+세금",
+            "수령 후 최대 1주, 월요일 수령 시 다음 월요일 반송",
+            "하루 10달러 연체료, 추적상 발송 전까지 이틀마다 청구",
+            "7일 초과·연락 불가 시 정가에서 연체료 뺀 금액 청구",
+            "포함된 UPS 라벨, 다른 방법이면 추적 번호 제공",
+            "구매 시 25달러 절약(이메일), 최대 3자루",
+            "보증금·홀드 언급 없음, 게시일 없음(© 2026)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tenniswarehouse-europe.com/catpage-DEMOPP-EN.html",
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "배송비 15,00 €",
+            "보증금 74,99 €(본문) / € 75(FAQ), 같은 상태로 반납 시 환불",
+            "7일",
+            "하루 라켓당 2,50 연체료(통화 기호 없음)",
+            "7일 초과 시 보증금 보유·정가 청구",
+            "선불 반송 라벨",
+            "배송 19개국, Demo and Save 15€"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.babolat.com/gb/legal/terms-conditions.html",
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "Last update 17-06-2026",
+            "PLAYTEST 10개국",
+            "라켓 배송·스트링 15유로+스트링 값",
+            "신제품 소비자가 bank imprint 최대 30일, 미반납·통상 사용 외 손상 시에만 출금",
+            "15 working days / 15th day 문구, 10일째 알림",
+            "My orders에서 반품, 선불 라벨 이메일, UPS Access Point",
+            "30일 내 미수령+1차 알림 무응답 시 출금",
+            "구매하려면 새 주문"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1007/4-2-2-4/parsed/content.view.html",
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "1372 소비자상담센터 전화·인터넷 상담"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:43:24+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json",
+        "contentHash": "463d9c5d233ef485b5c3361076ee3211833bf8db1ad68b7ba2045e31131fa858"
       },
       "checks": [],
       "deployment": {
@@ -56019,7 +56248,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -60853,9 +61082,9 @@
         "src/data/blog-content/part6-generated.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 81 author B (executor); Risky batch 81 fix authors (executor)",
+      "readerQuestion": "테니스 동호회 회비를 대관비, 공값, 게스트비로 나눠 공정하게 정하려면 어떤 순서로 계산하고 공지해야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "6693cb8ef5a0ff3b0911864d0cc1fd5f24769000b917b75590653d31737add94",
@@ -60865,18 +61094,58 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d41f8ad986d79649620e6f09c740586d59ac7035aafe65ac097066995b870946",
-        "scores": {},
-        "score": null,
+        "contentHash": "15647bcf2a8e4c77173bdc7c9a9c49bf655540c3ed081aea672e7d9cf87338f9",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://sisul.or.kr/open_content/childrenpark/guidance/facility/rent_tennis.jsp",
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "1면 2시간 실외 8,000원/10,400원, 실내 25,000원/32,500원",
+            "2시간 초과 시 시간당 이용 금액의 50% 할인",
+            "취소·환불 규정 없음, 운영팀 연락처만 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.suwon.go.kr/web/reserv/faci/sportsview.do?seqNo=715",
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "2시간 기준 평일 주간 11,000원~주말·공휴일 야간 16,000원",
+            "정원 4명, 추가 인원 인당 면당 요금의 1/4",
+            "우천 시 시설담당자에게 취소 여부 확인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1007/4-2-2-4/parsed/content.view.html",
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "1372 소비자상담센터 상담 방법, 사업자와의 소비자 피해 구제"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:43:24+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json",
+        "contentHash": "15647bcf2a8e4c77173bdc7c9a9c49bf655540c3ed081aea672e7d9cf87338f9"
       },
       "checks": [],
       "deployment": {
@@ -60890,7 +61159,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -79285,12 +79554,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part9-scheduled-100.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 81 author A (executor); Risky batch 81 fix authors (executor)",
+      "readerQuestion": "랠리 공이 자꾸 짧아질 때 깊이를 안정시키는 연습 기준이 있는지, '2미터 규칙'이 실제 규칙인지 알고 싶다.",
       "differentiation": null,
       "before": {
         "contentHash": "c17b24541e94619a0fda870153c99ba9290cabad555fe520abb63ab9244d9d4c",
@@ -79300,18 +79569,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ff218aea1c5db541b6820441d25aa28dfb8fe5228696ce97dd838b77aefedd68",
-        "scores": {},
-        "score": null,
+        "contentHash": "90cd888665f77092791f11a357b33c4eef3a42889aed98e0630518e73127de3b",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T08:26:59+09:00",
+          "claims": [
+            "1조 코트 길이 23.77m, 서비스라인 6.40m, 네트 높이 0.914m·1.07m",
+            "12조 선에 닿은 공",
+            "랠리 깊이·2미터 조항 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:43:24+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-A-editorial-review.json",
+        "contentHash": "90cd888665f77092791f11a357b33c4eef3a42889aed98e0630518e73127de3b"
       },
       "checks": [],
       "deployment": {
@@ -79325,7 +79614,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86626,12 +86915,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part9-scheduled-100.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 81 fix author (executor); Risky batch 81 fix authors (executor)",
+      "readerQuestion": "동호회 대회 전날에는 무엇을 확인하고 어떻게 보내야 다음 날 컨디션과 준비물에서 흔들리지 않을까?",
       "differentiation": null,
       "before": {
         "contentHash": "5be471f2a228b2804c3d4c8d9b1dc24fce3e0c336a6ae2ad9ccaf3857ce63642",
@@ -86641,18 +86930,65 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "b0caf444fc9253316a5f51ce1766eabf0700006dc74d22ecac415ec6a0b4e7ec",
-        "scores": {},
-        "score": null,
+        "contentHash": "326799a93ea26d68172c70a58188844f641d7e5604c15ea4680c6d1b07e66a1e",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/",
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "비슷한 시각에 자고 일어나기(쉬는 날 포함)",
+            "잠자기 1시간 전 화면 피하기",
+            "자기 직전 과식, 술·니코틴 1~2시간 전 피하기, 카페인은 잠을 깨게 할 수 있음",
+            "조용하고 어둡고 서늘한 방",
+            "걱정·다음 날 할 일 적기",
+            "20분쯤 지나도 깨어 있으면 일어나 편한 곳에서 편안한 활동 후 졸릴 때 다시 눕기",
+            "최종 수정 2026-12-04"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "29조 b 라켓을 제외한 장비 고장 시 시간",
+            "제4조 Case 4 질문과 결정('Yes, except where specifically prohibited by event organisers')"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "탈수 증상 8가지",
+            "긴급 GP/NHS 111 6항목",
+            "999/A&E 5항목",
+            "증상이 있으면 수분 섭취",
+            "Page last reviewed 01 May 2026"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:43:24+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json",
+        "contentHash": "326799a93ea26d68172c70a58188844f641d7e5604c15ea4680c6d1b07e66a1e"
       },
       "checks": [],
       "deployment": {
@@ -86666,7 +87002,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86679,9 +87015,9 @@
         "src/app/blog/tennis-tournament-preparation/page.tsx",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 81 fix author (executor); Risky batch 81 fix authors (executor)",
+      "readerQuestion": "동호인 테니스 대회를 앞두고 무엇을 어떤 순서로 확인하고 준비해야 하는지 알고 싶다.",
       "differentiation": null,
       "before": {
         "contentHash": "e080eb938bc84c9b198887e409a00d2617046f4604797f7ec8c65e0e662ce174",
@@ -86691,18 +87027,54 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6be93750e265bb484c6e41e771b741283d66372b8ead032a09ca808b0a2f5c5a",
-        "scores": {},
-        "score": null,
+        "contentHash": "0985708b7845ff3615974f21cc0050d1ddb8a5641e235380149a72352afebb1b",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "3조 공 개수(2·3·4·6)·교체 방식 사전 공지",
+            "6조 세트 방식 사전 공지",
+            "29조 a 25·90·120초(첫 게임 뒤·타이브레이크 중 예외), 29조 e 몸 풀기 최대 5분",
+            "부록 VI 노애드, 숏 세트 4-4(재량 3-3), 7·10포인트 매치 타이브레이크, 노렛"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "활동 전 약 2컵(1/2리터), 활동 중 20분마다 한 컵, 갈증 기다리지 않기",
+            "가장 시원한 시간대, 폭염경보 시 오후 2~5시 옥외활동 중지",
+            "열사병 시 지체 없이 119나 의료기관, 그늘·냉방 장소, 옷 벗기고 물 뿌리고 부채·선풍기",
+            "응답이 명료하고 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 금지",
+            "FAQ: 의식 저하·땀이 나지 않는 등 열사병 의심 시 물 금지·즉시 119; 의식이 뚜렷할 때만 시원한 물·이온음료",
+            "열탈진 증상과 대처, 심하면 생리식염수 정맥주사",
+            "업데이트 2026-08-03"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:43:24+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-A-editorial-review.json",
+        "contentHash": "0985708b7845ff3615974f21cc0050d1ddb8a5641e235380149a72352afebb1b"
       },
       "checks": [],
       "deployment": {
@@ -86716,7 +87088,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -95886,12 +96258,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part5-scheduled.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 81 fix author (executor); Risky batch 81 fix authors (executor)",
+      "readerQuestion": "주말 동호인 테니스 대회 당일에 무엇을 챙기고, 대기 시간과 경기 사이를 어떻게 보내야 실수 없이 치를 수 있을까?",
       "differentiation": null,
       "before": {
         "contentHash": "4a7484387a3a34a975ee71303a2bfd930450566056bf982c779cbf6819213b33",
@@ -95901,18 +96273,77 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f958ac06946baf5a35e9f557d2631e7299dce0c36ffb663ed4abd09c0b5b746d",
-        "scores": {},
-        "score": null,
+        "contentHash": "18ec92540b721b844539bd3ea3d3c66a326ae8ce01c186f492b6d86cce45fa58",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "제29조 a 25·90·120초, e 워밍업 최대 5분(주최 측이 달리 정하지 않는 한)",
+            "29b 라켓을 제외한 옷·신발·필요한 장비 고장 시 합리적 추가 시간",
+            "제4조 Case 4 질문과 결정",
+            "부록 VI 노애드, 짧은 세트 4대4(관할 단체 재량 3대3), 7·10점 매치 타이브레이크"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=122",
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "2025-07 게시",
+            "갈증이 없어도 규칙적으로 물, 수분 제한 질환은 의사 상담",
+            "낮 12시~오후 5시 야외 운동 자제",
+            "헐렁하고 밝은색 옷, 양산·모자",
+            "응급조치 순서(의식 확인, 시원한 곳, 옷 느슨히, 물수건·부채, 목·겨드랑이·서혜부 얼음주머니, 의식 없으면 음료 금지)",
+            "증상이 심하거나 의식이 없으면 즉시 119, 증상이 개선되지 않으면 119 요청 후 병원 이송"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "응답이 명료하고 의식이 뚜렷할 때만 물",
+            "FAQ: 의식 저하·땀이 나지 않는 등 열사병 의심 시 물 금지·즉시 119",
+            "업데이트 2026-08-03"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "탈수 증상 8가지",
+            "긴급 GP/NHS 111 6항목",
+            "999/A&E: 탈수 신호와 함께 5항목(갈색·검은 피부 주석 포함)",
+            "증상이 있으면 수분 섭취",
+            "Page last reviewed 01 May 2026"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T08:43:24+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch81-B-editorial-review.json",
+        "contentHash": "18ec92540b721b844539bd3ea3d3c66a326ae8ce01c186f492b6d86cce45fa58"
       },
       "checks": [],
       "deployment": {
@@ -95926,7 +96357,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

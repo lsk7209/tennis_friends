@@ -213,13 +213,13 @@ const scheduledPostSeeds = [
   },
   {
     id: "weekend-tournament-checklist",
-    title: "주말 테니스 대회 체크리스트 — 준비물과 경기 운영",
-    excerpt:
-      "대회 당일 실력만큼 중요한 것은 에너지 관리, 장비 예비, 대기 시간 루틴입니다. 실전 체크리스트로 정리했습니다.",
+    title: "주말 테니스 대회 체크리스트: 요강 확인부터 대기 시간 관리까지",
+    excerpt: "대회 당일을 출발 전, 도착 후, 대기 중, 경기 중, 경기 사이로 나눠 확인할 것을 ITF 2026 규칙(제29조·제4조·부록 VI)과 질병관리청·NHS 안내로 정리했습니다. 멈춰야 할 신호도 함께 담았습니다.",
     category: "경기 분석",
     tags: ["테니스 대회", "체크리스트", "동호인 대회", "경기 준비"],
     date: "2026-05-06",
     scheduledAt: "2026-05-06T17:00:00+09:00",
+    updatedAt: "2026-12-26T08:34:00+09:00",
   },
   {
     id: "tennis-ball-selection-guide-korea",
@@ -453,13 +453,13 @@ const scheduledPostSeeds = [
   },
   {
     id: "tennis-club-fee-split-guide",
-    title: "테니스 동호회 회비 기준 — 대관·공·게스트비 나누기",
-    excerpt:
-      "동호회 회비는 감으로 걷기보다 대관비, 공값, 게스트비, 환불 기준을 분리해야 불필요한 갈등을 줄일 수 있습니다.",
+    title: "테니스 동호회 회비 기준: 대관비·공값·게스트비를 나눠 계산하기",
+    excerpt: "회비를 대관비, 공값, 게스트비, 예비비, 환불로 나눠 적는 장부 구분과, 공공 코트 요금표(2026년 12월 26일 확인)로 1회 운영비를 계산하는 순서, 시설 인원 기준에 맞춘 게스트비 정하기를 정리했습니다.",
     category: "동호회 운영",
     tags: ["테니스 동호회", "회비", "대관비", "게스트비"],
     date: "2026-05-11",
     scheduledAt: "2026-05-11T17:20:00+09:00",
+    updatedAt: "2026-12-26T09:00:00+09:00",
   },
   {
     id: "tennis-travel-court-finder-guide",
@@ -836,13 +836,13 @@ const scheduledPostSeedsPart2 = [
   },
   {
     id: "tennis-rally-depth-two-meter-rule",
-    title: "랠리 깊이를 안정시키는 2미터 규칙, 세게 치기 전 맞춰야 할 목표",
-    excerpt:
-      "랠리에서 깊이가 들쭉날쭉하면 힘보다 목표 구역이 흐린 경우가 많습니다. 베이스라인 안쪽 2미터를 기준으로 연습합니다.",
+    title: "랠리 깊이 연습: 베이스라인 안쪽 2미터 목표 띠로 기록하는 법",
+    excerpt: "'2미터 규칙'은 경기 규칙이 아니라 연습 기준입니다. ITF 규칙의 코트 치수로 목표 띠 위치를 잡고, 떨어진 구역을 세어 기록하는 방법과 양식을 정리했습니다.",
     category: "훈련 가이드",
     tags: ["랠리", "깊이", "훈련", "컨트롤"],
     date: "2026-05-20",
     scheduledAt: "2026-05-20T07:10:00+09:00",
+    updatedAt: "2026-12-26",
   },
   {
     id: "tennis-volley-ready-position",
@@ -876,13 +876,13 @@ const scheduledPostSeedsPart2 = [
   },
   {
     id: "tennis-tournament-night-before",
-    title: "동호회 대회 전날 체크리스트, 새 장비보다 컨디션을 지키는 법",
-    excerpt:
-      "대회 전날에는 새로운 시도보다 장비 확인, 수면, 식사, 이동 시간, 첫 경기 루틴을 고정하는 것이 더 중요합니다.",
+    title: "동호회 대회 전날 체크리스트: 짐, 이동 계획, 수면 습관",
+    excerpt: "대회 전날 오후에는 요강과 이동 계획을, 저녁에는 짐 확인표를 끝내고, 잠들기 전에는 NHS가 권하는 수면 습관을 지키는 순서로 정리했습니다. 라켓을 두 자루 챙기는 이유는 ITF 2026 규칙 조항으로 확인했습니다.",
     category: "동호회 운영",
     tags: ["동호회 대회", "준비물", "컨디션", "체크리스트"],
     date: "2026-05-21",
     scheduledAt: "2026-05-21T03:10:00+09:00",
+    updatedAt: "2026-12-26T08:34:00+09:00",
   },
   {
     id: "tennis-hydration-before-cramp",
@@ -3651,15 +3651,16 @@ export const allBlogPosts = [
   {
     "id": "tennis-tournament-preparation",
     "slug": "tennis-tournament-preparation",
-    "tags": ["대회 준비","토너먼트","경기 준비","컨디션"],
-    "title": "테니스 대회 준비 완전 가이드 — D-30·D-7·당일",
-    "excerpt": "테니스 대회 준비 완전 가이드 — D-30·D-7·당일에 대한 전문 가이드. 실전에서 바로 적용할 수 있는 테니스 기술을 상세히 설명합니다.",
+    "tags": ["대회 준비", "토너먼트", "경기 준비", "대회 요강"],
+    "title": "테니스 대회 준비 가이드 — 요강 확인부터 D-7·전날·당일 체크리스트",
+    "excerpt": "대회 요강에서 확인할 세트 방식·공·몸 풀기 시간을 ITF 규칙으로 짚고, D-7부터 당일까지 할 일과 더운 날 질병관리청 안내를 정리했습니다(2026년 12월 26일 확인).",
     "badge": "최신 글",
     "category": "전략 가이드",
     "date": "2026-06-01",
     "readTime": "10분",
     "badgeColor": "bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300",
-    "categoryColor": "bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300"
+    "categoryColor": "bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300",
+    "updatedAt": "2026-12-26"
   },
   ...articleWriterTitle100Posts,
   ...articleWriterPart12Posts,

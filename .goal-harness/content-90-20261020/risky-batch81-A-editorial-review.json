@@ -1,0 +1,426 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T08:43:24+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/oct26-service-let-rules, /blog/oct26-foot-fault-rules, /blog/oct26-net-touch-rules, /blog/tennis-rally-depth-two-meter-rule, /blog/tennis-tournament-preparation (proposal-A)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ITF 2026 Rules of Tennis PDF(world.tennis, 1·3·6·11·12·16~25·29조, 부록 VI·VII; 도구가 긴 원문 인용을 제한해 조항별 질의로 짧은 인용·요약을 받아 대조함), USTA The Code PDF(텍사스 지부 게시본, 19·23·24·27·29항, 발행일 미표시 확인), 질병관리청 국가건강정보포털 '기후변화에 의한 폭염'(2026-08-03 업데이트, 물 섭취·119·응급조치 문장 원문 인용), USTA Ask an Official 떨어진 모자 해설. curl로 world.tennis 직접 다운로드는 프록시 403으로 불가. 저장소 내용은 TypeScript 트랜스파일로 실제 렌더 값을 추출해 proposal-A와 일치함을 확인했고, 내부 링크 대상 경로 존재를 확인함.",
+  "items": [
+    {
+      "route": "/blog/oct26-service-let-rules",
+      "contentHash": "584331b81ac83d00c9925002cc9525d2b91624c3ee87d2a8b86ec55612f0157c",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "규칙 22조 a·b, 21조, 23조와 사례 1, 24조 사례 7, 25조 사례 1, 부록 VI 노렛(복식 숏 세트·노애드 조합 재량 조항 포함)을 원문과 대조한 결과 모든 판정표 행이 ITF 2026 규칙과 일치합니다.",
+        "서비스 렛(그 서브만 다시)과 포인트 렛(첫 서브부터 다시)의 차이를 표와 본문으로 분명히 구분해 독자 질문에 바로 답합니다.",
+        "USTA The Code 27·29항 인용이 원문과 일치하고, 미국 지침·발행일 미표시·국내 규정 아님을 밝혔으며 편집부 제안을 따로 표시했습니다.",
+        "표에 caption과 scope가 있고 내부 링크(/tennis-rules-quiz, /utility/tennis-scoring-quiz, /blog/oct26-foot-fault-rules, /blog/oct26-line-call-basics)가 모두 저장소에 존재합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "심판 없는 경기에서 렛을 부르는 법",
+          "reason": "셀프 저지 근거가 USTA 텍사스 지부 게시본(발행일 미표시) 하나뿐이고 국내 대회·동호회에 적용되는 공식 자료는 없습니다.",
+          "fix": "가능하면 USTA 본부 게시본이나 국내 협회 자료를 함께 확인해 출처를 보강하고, 없으면 현재처럼 한계를 유지하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "노렛 방식 대회라면 먼저 확인하세요",
+          "reason": "국내 대회가 노렛을 쓰는지 확인하지 않아 독자가 요강에서 무엇을 찾아야 하는지(문구 예시 등)가 부족합니다.",
+          "fix": "요강에서 'No-Let', '노렛', '렛 없음' 같은 표기를 찾으라는 구체적 확인 방법을 한 줄 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "상황별 판정표",
+          "reason": "복식에서 서브가 네트에 닿은 뒤 리시버 파트너에게 맞은 경우와 노렛 복식 재량 조항이 표에는 반영되지 않아 복식 장면의 깊이가 다소 얕습니다.",
+          "fix": "부록 VI의 복식 재량 조항(노렛+숏 세트+노애드 시 리시브 팀 누구나 받을 수 있음)을 표 한 행으로 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "심판 없는 경기에서 렛을 부르는 법(편집부 제안 첫 항목)",
+          "reason": "본문은 '네트에 닿은 소리의 크기는 판정 기준이 아니다'라고 하면서 제안에서는 '네트 소리를 들은 사람은 바로 렛'이라고 해 기준이 소리인 것처럼 읽힙니다.",
+          "fix": "'서브가 네트에 닿은 것을 본 사람은 바로 렛이라고 말한다'처럼 접촉 기준으로 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T08:26:59+09:00",
+          "claims": [
+            "22조 a·b(서비스 렛 세 경우, 앞선 폴트를 취소하지 않음)",
+            "21조(리시브 시도 시 준비된 것으로 봄)",
+            "23조와 사례 1(포인트 렛은 첫 서브부터)",
+            "19조 c, 25조 사례 1(싱글스 스틱·포스트에 맞은 서브는 폴트)",
+            "24조 a, 사례 7",
+            "부록 VI 노렛 규칙과 복식 재량 조항"
+          ]
+        },
+        {
+          "id": "usta-the-code",
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T08:26:59+09:00",
+          "claims": [
+            "27항 서비스 렛 콜 시점·에이스 시 즉시",
+            "29항 리턴 시도 시 준비로 간주",
+            "발행일 표시 없음 확인"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "blog-posts-october-2026.js의 updatedAt(2026-12-26T08:40:00+09:00)이 검토 시점보다 늦은 시각입니다. 배포 시점 이전에 올라가지 않도록 실제 수정 시각으로 맞추는 것을 권합니다.",
+        "렌더 경로: 정적 page.tsx 없음, part32-october-2026.ts 키가 다른 파트에 중복되지 않음을 확인했습니다. 저장소 값은 proposal-A와 일치합니다."
+      ],
+      "reviewedAt": "2026-12-26T08:26:59+09:00"
+    },
+    {
+      "route": "/blog/oct26-foot-fault-rules",
+      "contentHash": "1f8c5a8fab09ba4ac15d7717d7f1ee8091fbf6d0101d77b4a4f6f0d9d7161a5e",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "16조(정지 자세, 서브 동작은 치거나 헛스윙하는 순간 끝남), 18조 a~d와 사례 1·2, 19조와 사례 1, 20조, 24조 a, 부록 VII(선심·주심의 풋 폴트 콜)을 원문과 대조해 모두 일치합니다.",
+        "'친 뒤 코트 안 착지는 풋 폴트 아님', '단식은 앨리 뒤 서브 불가' 등 자주 헷갈리는 장면을 조항 번호와 함께 판정표로 정리했습니다.",
+        "The Code 23·24항(리시버 쪽만, 합리적 노력 뒤, 명백할 때만)을 정확히 옮기고 국내 규정이 아님을 밝혔습니다.",
+        "촬영 점검과 기록표를 효과 보장 없는 편집부 제안으로 분명히 표시했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입 문단",
+          "reason": "'정확히 아는 사람은 많지 않습니다'는 근거 없는 일반화입니다.",
+          "fix": "문장을 삭제하거나 '헷갈리기 쉬운 부분입니다'처럼 사실 주장이 없는 표현으로 바꾸세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "심판 없는 경기에서 다루는 법",
+          "reason": "셀프 저지 근거가 USTA 텍사스 지부 게시본(발행일 미표시) 하나뿐입니다.",
+          "fix": "가능하면 USTA 본부 게시본이나 국내 협회 자료로 보강하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "심판 없는 경기에서 다루는 법(편집부 정리)",
+          "reason": "편집부 정리 문장이 The Code 24항의 '리시버 쪽에서 분명히 보일 만큼 명백할 때만' 조건을 빼고 요약해 실제 콜 판단 기준이 흐려집니다.",
+          "fix": "편집부 정리 문장에도 '명백한 경우에만' 조건을 함께 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "내 서브 발 위치를 점검하는 방법",
+          "reason": "서브 동작 중 '약간의 발 움직임'과 '걸어 들어오기'를 구분하는 예시가 부족합니다.",
+          "fix": "규칙에 수치 기준이 없다는 점을 유지하면서, 심판이 있는 대회에서 흔히 문제가 되는 장면 예시를 규칙 문구 범위에서 한두 개 보강하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T08:26:59+09:00",
+          "claims": [
+            "16조 서브 자세·서브 동작 종료 시점",
+            "17조 서브 위치",
+            "18조 a~d, 사례 1·2",
+            "19조 a·b, 사례 1",
+            "20조, 24조 a",
+            "부록 VII 선심·주심의 풋 폴트 콜"
+          ]
+        },
+        {
+          "id": "usta-the-code",
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T08:26:59+09:00",
+          "claims": [
+            "23항 라인에 살짝 닿아도 풋 폴트",
+            "24항 리시버·파트너만, 합리적 노력 뒤, 명백할 때만"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "updatedAt이 검토 시점보다 늦은 시각(08:40+09:00)입니다.",
+        "내부 링크 /blog/oct26-service-let-rules, /blog/oct26-pre-serve-routine, /tennis-rules-quiz 모두 존재합니다."
+      ],
+      "reviewedAt": "2026-12-26T08:26:59+09:00"
+    },
+    {
+      "route": "/blog/tennis-rally-depth-two-meter-rule",
+      "contentHash": "90cd888665f77092791f11a357b33c4eef3a42889aed98e0630518e73127de3b",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "'2미터 규칙'이 ITF 규칙이 아니라 편집부 연습 기준임을 제목·요약·FAQ에서 일관되게 밝혀 독자의 핵심 질문에 정직하게 답합니다.",
+        "규칙 1조 치수(23.77m, 6.40m, 0.914m·1.07m)와 12조(선에 닿으면 인)를 원문과 대조해 일치하며, 11.89m·5.49m·9.89m 계산도 맞습니다.",
+        "효과를 약속하지 않고 기록표로 자기 기록과 비교하도록 해 근거 없는 훈련 효과 주장을 피했습니다.",
+        "part26-quality-rewrites.ts가 index.ts에서 마지막에 펼쳐져 part9 튜플을 덮어쓰는 것을 확인했고, 내부 링크 /utility/rally-consistency-tracker·/utility/training-planner가 존재합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입 문단",
+          "reason": "'많은 동호인이 더 세게 쳐서 해결하려 하지만, 세게 칠수록 아웃과 네트도 함께 늘기 쉽습니다'는 출처 없는 일반화·인과 서술입니다.",
+          "fix": "'더 세게 치는 것만으로는 깊이가 안정되지 않을 수 있습니다'처럼 완화하거나 편집부 관찰로 표시하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료",
+          "reason": "연습 방법(목표 구역 설정·기록) 부분을 받쳐 줄 코칭 단체 자료(USTA·LTA·ITF 코칭 등)가 없어 규칙 원문 하나뿐입니다.",
+          "fix": "목표 구역 연습을 다루는 공식 코칭 자료를 확인해 추가하거나, 없으면 지금처럼 편집부 제안 표시를 유지하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "기록표",
+          "reason": "목표 띠 비율(목표 띠/친 공 수)을 계산해 비교하라는 안내가 없어 세트 간 비교 방법이 막연합니다.",
+          "fix": "'목표 띠 개수 ÷ 친 공 수'로 비율을 적어 비교하라는 한 줄을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "연습 방법·경기에서 쓸 때",
+          "reason": "드릴이 크로스 랠리 하나뿐이고 다운더라인·중앙 랠리, 상대 공 깊이에 따른 변형, 혼자 연습(볼머신·벽) 대안이 없어 주제를 얕게 다룹니다.",
+          "fix": "방향별 변형과 혼자 할 때의 대안을 편집부 제안으로 한두 문단 보강하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T08:26:59+09:00",
+          "claims": [
+            "1조 코트 길이 23.77m, 서비스라인 6.40m, 네트 높이 0.914m·1.07m",
+            "12조 선에 닿은 공",
+            "랠리 깊이·2미터 조항 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "blog-posts.js updatedAt '2026-12-26'은 날짜만 있어 문제 없습니다. part9-scheduled-100.ts 튜플은 남아 있으나 렌더되지 않습니다."
+      ],
+      "reviewedAt": "2026-12-26T08:26:59+09:00"
+    },
+    {
+      "route": "/blog/oct26-net-touch-rules",
+      "contentHash": "b193a6657fd7aabf8b1cb92a8960ba9b7109b907f34a2098b5bba4331c8820a0",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 거부권이었던 '떨어진 모자·수건이 네트에 닿으면 실점' 행이 '쓰고 있는 모자나 손에 든 수건'(24조 g)으로 고쳐졌고, 이미 떨어진 물건은 ITF 규칙에 명시 사례가 없다고 정확히 밝혔습니다.",
+        "24조 g·h·j, 사례 1~6, 25조 b·e, 11조, 26조 서술이 ITF 2026 규칙 PDF 원문과 모두 일치합니다.",
+        "포인트가 결정된 뒤의 네트 접촉(11조) 행과 26조 방해 설명이 추가되어 동호회에서 다투는 경계 장면을 판정표로 바로 확인할 수 있습니다.",
+        "USTA 텍사스 해설(2024년 4월 29일)의 범위(미국 지침, 네트 접촉은 다루지 않음)를 정확히 한정해 소개했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'심판 없는 경기에서 네트 터치는 누가 부르나' 문단, FAQ 둘째 답",
+          "reason": "'의심스러우면 상대에게 유리하게 본다'는 원칙을 The Code 19항의 내용으로 적었지만, 원문 19항은 스스로 포인트를 인정할 경우와 '상대는 이 콜을 할 자격이 없다'만 담고 있고, 의심 시 상대에게 유리하게 보라는 원칙은 6항에 있습니다.",
+          "fix": "'19항은 … 상대는 이런 콜을 할 자격이 없다고 하며, 6항은 의심스러우면 상대에게 유리하게 보라고 한다'처럼 항목 번호를 나눠 적고, 참고한 자료 목록의 The Code 설명도 '19항·6항'으로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'참고한 자료' USTA The Code",
+          "reason": "셀프 저지 근거가 발행일 없는 USTA 텍사스 지부 게시본 하나뿐이고 국내 단체 자료가 없습니다(이전 검토와 같은 한계, 본문에 한계는 표시됨).",
+          "fix": "USTA 본부 게시본이나 국내 협회 공개 자료를 직접 열어 확인할 수 있으면 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "FAQ 셋째 질문",
+          "reason": "질문은 '공이 네트를 맞고 내 쪽으로 넘어왔을 때'인데 답은 '공이 아직 네트를 넘어오지 않았다면'으로 시작해 질문의 전제와 답이 어긋나 읽힙니다.",
+          "fix": "질문을 '공이 네트 위에 있을 때나 내 코트에서 되넘어갈 때 네트 너머로 쳐도 되나요?'처럼 답의 두 경우에 맞춰 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "11조 인 플레이",
+            "24조 g(입거나 들고 있는 것 포함)·h·j와 사례 1~6 판정",
+            "25조 b·e 좋은 리턴",
+            "26조 방해(고의 → 포인트 획득, 의도하지 않음·통제 밖 → 다시 함)",
+            "24조·26조 사례에 떨어진 모자·공 사례 없음"
+          ]
+        },
+        {
+          "id": "usta-code",
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "19항: 공에 맞음, 인 플레이 중 네트·상대 코트 접촉, 넘어오기 전 타구 등은 스스로 포인트 인정, 상대는 콜할 자격 없음",
+            "6항: 의심은 상대에게 유리하게(본문은 19항으로 잘못 표기)",
+            "발행일 표시 없음"
+          ]
+        },
+        {
+          "id": "usta-texas-hat",
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-an-official-hat-rule-tennis-hindrance-penalty.html",
+          "official": true,
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "2024년 4월 29일 게시",
+            "모자가 날려 떨어지면 처음은 의도하지 않은 방해로 렛, 반복되면 고의적 방해로 실점",
+            "네트 접촉은 다루지 않음"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "이전 requiredFixes 3건(판정표 떨어진 모자 행, 체크리스트 둘째 항목, 하이라이트 '쓰고 있는 모자') 모두 저장소 파일에서 반영 확인. summary도 같은 범위로 수정됨.",
+        "렌더 경로: /blog/[slug] → part32-october-2026.ts 키. index.ts에서 이후 스프레드되는 part에 같은 키 없음(part8-bulk-04 등은 링크만). 저장소 값이 proposal-F와 필드 단위로 일치.",
+        "faq 필드와 본문 FAQ 중복 없음(hasInlineFaq 처리). 내부 링크 /blog/oct26-ball-hits-player, /blog/oct26-line-call-basics, /tennis-rules-quiz 존재.",
+        "metadata updatedAt 2026-12-26T08:34:00+09:00은 실제 수정 시각과 맞음."
+      ],
+      "reviewedAt": "2026-12-26T08:43:24+09:00"
+    },
+    {
+      "route": "/blog/tennis-tournament-preparation",
+      "contentHash": "0985708b7845ff3615974f21cc0050d1ddb8a5641e235380149a72352afebb1b",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 거부권이었던 물 먹이기 기준이 질병관리청 원문대로 '부르는 말에 응답이 명료하고 의식이 뚜렷할 때에만', '의식이 저하되거나 땀이 나지 않는 등 열사병 의심 시 물을 먹이지 말고 즉시 119'로 본문 6절·요약 박스·FAQ 세 곳 모두 고쳐졌습니다.",
+        "열탈진 증상(심한 갈증, 피로감, 현기증, 식욕감퇴, 두통, 구역, 구토)과 대처(서늘한 곳, 휴식, 염분·수분, 의식이 뚜렷할 때만 물·이온음료)가 3848 페이지 원문과 일치합니다.",
+        "ITF 3·6·29조와 부록 VI(숏 세트 4-4, 관할 단체 재량 3-3 포함)가 원문과 일치하고, 요강 확인표로 연습 방식까지 연결해 실용적입니다.",
+        "도입부의 근거 없는 빈도 주장이 편집부 의견 표현으로 바뀌었고, 편집 제안과 규칙 근거가 끝까지 구분되어 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "1절 요강 확인표 '몸 풀기와 휴식 시간' 행, 5절 넷째 항목",
+          "reason": "'게임 끝 코트 체인지 최대 90초'만 적고, 29조 a의 '각 세트 첫 게임이 끝난 뒤와 타이브레이크 중에는 쉬지 않고 엔드를 바꾼다'는 예외를 빼서 '체인지오버 90초 안에 물 마시기' 연습 제안이 첫 게임 뒤에도 쉴 수 있는 것처럼 읽힙니다.",
+          "fix": "'게임 끝 코트 체인지 최대 90초(각 세트 첫 게임 뒤와 타이브레이크 중에는 휴식 없이 바로 바꿈)'로 보완하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'다음에 해 볼 것' 안내문",
+          "reason": "'위 확인표의 여섯 칸을 먼저 채워 보세요'라고 하지만 요강 확인표에는 독자가 채울 빈 칸이 없습니다(여섯 행 모두 규칙 설명과 편집부 제안으로 채워져 있음).",
+          "fix": "'확인표 여섯 항목을 요강에서 찾아 표시해 보세요'로 고치거나 '내 대회' 메모 열을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "1절 요강에서 먼저 확인할 것",
+          "reason": "국내 동호인 대회(KATO·KTA 등) 방식은 확인하지 않았습니다(본문에 한계 명시, 이전 검토와 같은 한계).",
+          "fix": "공개 요강을 직접 열어 확인한 범위만 날짜와 함께 추가하거나 현재 한계 표시를 유지하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "1절 요강 확인표 캡션",
+          "reason": "캡션이 '내 메모 칸은 직접 적기'라고 하지만 표에 메모 열이 없어 스크린리더 사용자에게 없는 칸을 안내합니다.",
+          "fix": "캡션에서 '내 메모 칸은 직접 적기'를 빼거나 실제 메모 열을 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "3조 공 개수(2·3·4·6)·교체 방식 사전 공지",
+            "6조 세트 방식 사전 공지",
+            "29조 a 25·90·120초(첫 게임 뒤·타이브레이크 중 예외), 29조 e 몸 풀기 최대 5분",
+            "부록 VI 노애드, 숏 세트 4-4(재량 3-3), 7·10포인트 매치 타이브레이크, 노렛"
+          ]
+        },
+        {
+          "id": "kdca-3848",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "활동 전 약 2컵(1/2리터), 활동 중 20분마다 한 컵, 갈증 기다리지 않기",
+            "가장 시원한 시간대, 폭염경보 시 오후 2~5시 옥외활동 중지",
+            "열사병 시 지체 없이 119나 의료기관, 그늘·냉방 장소, 옷 벗기고 물 뿌리고 부채·선풍기",
+            "응답이 명료하고 의식이 뚜렷할 때만 물, 의식 없으면 절대 물 금지",
+            "FAQ: 의식 저하·땀이 나지 않는 등 열사병 의심 시 물 금지·즉시 119; 의식이 뚜렷할 때만 시원한 물·이온음료",
+            "열탈진 증상과 대처, 심하면 생리식염수 정맥주사",
+            "업데이트 2026-08-03"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "이전 requiredFixes 4건(물 먹이기 기준 두 곳, FAQ 119 신호·열탈진 대처, 숏 세트 3-3 재량, 도입부 빈도 주장) 모두 반영 확인.",
+        "정적 page.tsx가 렌더되며 저장소 파일이 proposal-F의 전체 파일과 바이트 단위로 같음. blog-posts.js title·excerpt·tags·updatedAt도 일치.",
+        "응급 문장 점검: 3848 원문은 열탈진이 호전되지 않을 때의 119·의료기관 기준을 따로 두지 않으므로(119는 열사병 증상에 한정) 본문이 기준을 좁히거나 넓히지 않음.",
+        "히어로·본문은 밝은 배경 slate-950 글자, CTA는 slate-900 배경 흰 글자로 대비 충분. 내부 링크 11개 경로 존재 확인."
+      ],
+      "reviewedAt": "2026-12-26T08:43:24+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-26T08:43:24+09:00",
+  "postReviewEdits": []
+}

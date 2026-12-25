@@ -18,8 +18,8 @@ export const october2026ScheduledPosts = [
   {
     "id": "oct26-02",
     "slug": "oct26-service-let-rules",
-    "title": "서브 렛 규칙: 다시 하는 경우와 그대로 진행하는 경우",
-    "excerpt": "네트에 맞은 서브가 언제 렛이고 언제 폴트인지, 렛이 나오면 첫 서브부터 다시 하는지 ITF 규칙 기준으로 정리했습니다.",
+    "title": "서브 렛 규칙: 다시 넣는 경우, 폴트인 경우, 노렛 대회까지",
+    "excerpt": "네트에 닿은 서브가 언제 렛이고 언제 폴트인지, 렛 뒤에 첫 서브인지 세컨드 서브인지, 노렛 방식에서는 어떻게 되는지 ITF 2026 규칙 조항으로 정리했습니다.",
     "badge": "규칙 가이드",
     "category": "경기 규칙",
     "date": "2026-10-02",
@@ -27,18 +27,14 @@ export const october2026ScheduledPosts = [
     "readTime": "6분",
     "badgeColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
     "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
-    "tags": [
-      "서브 렛",
-      "테니스 규칙",
-      "서브",
-      "ITF 규칙"
-    ]
+    "tags": ["서브 렛", "테니스 규칙", "노렛", "ITF 규칙"],
+    "updatedAt": "2026-12-26T08:40:00+09:00"
   },
   {
     "id": "oct26-03",
     "slug": "oct26-foot-fault-rules",
-    "title": "풋 폴트는 어떤 경우일까: 서브할 때 발 위치 규칙",
-    "excerpt": "베이스라인을 밟는 것 외에도 풋 폴트가 되는 경우가 있습니다. 서브 동작 중 발이 지켜야 할 규칙과 셀프 저지 경기에서의 태도를 정리했습니다.",
+    "title": "풋 폴트 규칙: 서브할 때 발이 닿으면 안 되는 네 곳과 판정 기준",
+    "excerpt": "베이스라인 말고도 센터마크와 사이드라인의 가상 연장선, 걸어 들어오는 동작까지 풋 폴트가 됩니다. ITF 2026 규칙 16·18·19조와 심판 없는 경기에서 다루는 법을 정리했습니다.",
     "badge": "규칙 가이드",
     "category": "경기 규칙",
     "date": "2026-10-03",
@@ -51,13 +47,14 @@ export const october2026ScheduledPosts = [
       "서브 규칙",
       "테니스 규칙",
       "ITF 규칙"
-    ]
+    ],
+    "updatedAt": "2026-12-26T08:40:00+09:00"
   },
   {
     "id": "oct26-04",
     "slug": "oct26-net-touch-rules",
-    "title": "네트를 건드리거나 넘어가서 치면 실점일까",
-    "excerpt": "공이 살아 있는 동안 네트나 상대 코트를 건드리면 어떻게 되는지, 공을 치고 난 뒤 라켓이 넘어가는 경우는 어떤지 ITF 규칙으로 확인합니다.",
+    "title": "네트 터치 규칙: 네트를 건드리거나 라켓이 넘어가면 실점일까",
+    "excerpt": "인 플레이 중 네트·상대 코트 접촉, 넘어오기 전에 치기, 친 뒤 팔로스루, 되넘어간 공 처리까지 ITF 2026 규칙 24·25조 사례로 장면별 판정표를 만들었습니다.",
     "badge": "규칙 가이드",
     "category": "경기 규칙",
     "date": "2026-10-04",
@@ -70,7 +67,8 @@ export const october2026ScheduledPosts = [
       "테니스 규칙",
       "발리",
       "ITF 규칙"
-    ]
+    ],
+    "updatedAt": "2026-12-26T08:34:00+09:00"
   },
   {
     "id": "oct26-05",
@@ -227,8 +225,8 @@ export const october2026ScheduledPosts = [
   {
     "id": "oct26-13",
     "slug": "oct26-court-fee-settlement",
-    "title": "코트비·공값 정산 매너: 모임 돈 문제로 서운하지 않게",
-    "excerpt": "코트 예약비, 새 공 비용, 노쇼 비용을 어떻게 나누고 언제 공지할지 모임 운영진과 참가자 모두가 편한 방식을 정리했습니다.",
+    "title": "코트비·공값 정산 매너: 나누는 방식과 취소 마감을 먼저 정하기",
+    "excerpt": "공공 코트 요금표와 취소·환불 안내(2026년 12월 26일 확인)를 예로 들어 코트비 균등·시간 비례 분배, 공값 분리, 시설 기준보다 앞선 취소 마감, 정산 기록 방법을 정리했습니다.",
     "badge": "동호회 운영",
     "category": "동호회 운영",
     "date": "2026-10-13",
@@ -236,12 +234,8 @@ export const october2026ScheduledPosts = [
     "readTime": "6분",
     "badgeColor": "bg-indigo-100 text-indigo-800 dark:bg-indigo-900 dark:text-indigo-300",
     "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
-    "tags": [
-      "코트비 정산",
-      "동호회 운영",
-      "테니스 모임",
-      "모임 매너"
-    ]
+    "tags": ["코트비 정산", "동호회 운영", "테니스 모임", "취소 마감"],
+    "updatedAt": "2026-12-26T09:00:00+09:00"
   },
   {
     "id": "oct26-14",
