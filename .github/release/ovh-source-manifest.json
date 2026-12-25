@@ -1,6 +1,6 @@
 {
   "baseSha": "caecd5f9a76c021d72b00910f2ae789458ac90ca",
-  "sourceDigest": "6a6b13c490159e9c2392753904edbb133ec590fe4158b4a4f6a49a3e41b9cf81",
+  "sourceDigest": "898552f86a97593e0b2c9e70f205b05b3f9e5cc39c8b683c9a06b05f54907f57",
   "files": {
     ".dockerignore": "4db45c5e0e46c60e34de948a611710011054e82e50e649e698a04479b38ccd64",
     "Dockerfile": "0643af308de943d803b9e594a21dd053640c314652eb15aa748eb5cea7d3135a",
@@ -412,7 +412,7 @@
     "scripts/maintenance/update_missing_faqs.js": "27521ca1faf67c7f789eeb04ddcf8c5d7d27782e7cb2e3a8a68efc27144e0a8e",
     "scripts/maintenance/update_player_images.js": "6d81e2f8000d8d05c404bd0907629997952fbc31dd1019aae24d69a14e368d5a",
     "scripts/match-records.test.mjs": "dc1c4bd627b1dac64485fc387b6979f2ba9f8f88681871b45ca6d08003277c20",
-    "scripts/migration/build-production-ci.py": "5f1655809580286ce0b77b83914e2a07c23375078568f3638a7f15776ac45ef7",
+    "scripts/migration/build-production-ci.py": "72d76761629316569aa0825db12d1662c5e8f481f5ca412cecb27b2903f9d5af",
     "scripts/migration/build-production-local.py": "763e0bb2dc4504ce168d01b2b881019b10e3d40d21c87d765c5bac76dd5fef56",
     "scripts/migration/build-production-update.py": "75a17ebbaf5d8c3afee5249558af111bf9a381587cfa11b4dd1e8a1b0191f0bb",
     "scripts/migration/build-production.py": "4404c320a3f763cff0e52deec6fcff385d46afba88068ab0f5e9c5820decd92d",
