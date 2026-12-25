@@ -1,0 +1,322 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T01:00:38+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/tiebreak-pressure-simulator, /utility/return-position-calculator, /utility/serve-placement-mapper, /utility/doubles-positioning-simulator, /utility/doubles-rotation-generator, /utility/doubles-chemistry-test, /utility/partner-compatibility-check",
+  "sourceAccess": "WebFetch로 ITF 2026 Rules of Tennis PDF(https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf)를 세 번 열어 규칙 5(b)(7포인트·2점 차, 서브 순서, 복식 팀 내 순서 유지), 8 사례 1, 10, 14, 15, 16, 17, 26 사례 5, 부록 VI(노애드·10포인트 매치 타이브레이크)를 대조함. WebFetch 도구가 인용을 125자로 제한해 규칙 14·15 전문은 요약으로 받았음. 코드 주장은 저장소 밖 스크래치(/tmp/rev75b)에 lib를 복사해 node --experimental-strip-types로 실행해 확인(타이브레이크 서버 순서, 리턴 위치 81조합, 로테이션 휴식·반복). audit-tactics-tools는 /home/claude/batch75/scratch-B 복사본(저장소 파일과 동일함을 diff로 확인)에서 실행해 통과. 저장소 안에서는 아무 스크립트도 실행하지 않음. 이 7개 경로에는 가격·건강·선수 기록 주장이 없음.",
+  "items": [
+    {
+      "route": "/utility/tiebreak-pressure-simulator",
+      "contentHash": "806f8fe23e71ef20f7bcb2277f76ef5a1ba3c8160e0ddac51b2abed2f74447ef",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "7개 시나리오의 서버가 모두 ITF 규칙 5(b) 순서(1·2·2…)와 맞으며, 스크래치 실행으로 1~14번째 포인트 서버(나-상대-상대-나-나…)와 6-6 직전 코트 교대(규칙 10)를 확인했습니다.",
+        "6-6은 2점 차 규칙상 끝나지 않는다는 설명, 6-5/6-7 세트포인트 표기, '첫 서브 폴트 → 세컨드 서브' 표현이 규칙에 맞게 고쳐졌습니다.",
+        "3/2/1점과 S~C 구간이 사이트 편집 기준이며 실력·멘탈 측정이 아니라고 시작 화면과 결과 화면에 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "결과 화면 · A/B 등급 해설",
+          "reason": "A 등급 해설은 '2점이나 1점이 나온 상황의 해설을 다시 읽고'라고 안내하지만 결과 화면의 상황별 점수 목록에는 해설과 권하는 선택이 나오지 않아 다시 읽을 수 없습니다.",
+          "fix": "상황별 점수 행을 펼치면 내가 고른 선택, 권하는 선택, 해설이 보이도록 하거나 해설 문구를 결과 화면 구성에 맞게 고치세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "시나리오 구성",
+          "reason": "항상 '내가 첫 포인트를 서브'하는 한 가지 흐름만 다뤄, 상대가 먼저 서브하는 타이브레이크나 복식(팀 내 서브 순서 유지)은 살펴볼 수 없습니다.",
+          "fix": "상대가 먼저 서브하는 경우의 서버 순서를 한 줄 표나 예시로 덧붙이세요(tiebreakServerForPoint에 firstServer 인자가 이미 있음)."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "시작 화면 · 규칙 상자 출처 줄",
+          "reason": "'대회나 동호회가 노애드·다른 타이브레이크 방식을 쓰면'에서 노애드는 듀스 게임 방식(ITF 부록 VI)이라 타이브레이크 규정과 섞여 읽힙니다.",
+          "fix": "'대회나 동호회가 10포인트 매치 타이브레이크 등 다른 방식(ITF 부록 VI)을 쓰면 그 규정이 우선합니다'처럼 타이브레이크 관련 대안만 적으세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "H1·메타 제목·결과 제목",
+          "reason": "목록 카드는 '타이브레이크 판단 퀴즈'인데 H1·메타 제목은 '압박 시뮬레이터', 결과 제목은 '시뮬레이션 결과'라 압박을 재현·측정하는 도구처럼 읽힙니다.",
+          "fix": "H1과 결과 제목을 '타이브레이크 판단 퀴즈'/'퀴즈 결과'로 맞추고 슬러그만 유지하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "선택 후 해설 패널·진행 막대",
+          "reason": "선택 뒤 나타나는 해설 패널에 aria-live가 없고 초점도 옮겨지지 않으며, 진행 막대에 role=\"progressbar\"·값이 없습니다.",
+          "fix": "해설 패널에 aria-live=\"polite\"(또는 초점 이동)를, 진행 막대에 role·aria-valuenow/valuemax를 넣으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T00:40:00+09:00",
+          "claims": [
+            "7포인트 선취·2포인트 차(규칙 5(b))",
+            "첫 1포인트 후 2포인트씩 교대 서브(규칙 5(b))",
+            "타이브레이크 6포인트마다 코트 교대(규칙 10)",
+            "10포인트 매치 타이브레이크·노애드는 부록 VI 대안 방식"
+          ]
+        }
+      ],
+      "reviewNotes": "scripts/audit-tactics-tools.mjs를 scratch-B 복사본에서 실행해 통과 확인(저장소 안에서는 실행하지 않음). /utility/mental-training, /utility 링크 존재."
+    },
+    {
+      "route": "/utility/return-position-calculator",
+      "contentHash": "ba0dfdd6ea835abfd6774abdac93e0dfdc264edb4e7e804a84eb5898efb6448a",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "81개 조합을 스크래치에서 모두 계산해 0.5m 단위·-0 없음·내역 합=반올림 전 합계를 확인했고, 이전의 '0.0m 안쪽' 버그(합이 0 근처인 조합)가 '베이스라인 근처'로 고쳐졌습니다.",
+        "오프셋이 측정값이 아닌 사이트 코칭 규칙이라는 점과 계산 내역 표를 화면에 그대로 보여 줘 결과를 측정치로 오인할 여지가 적습니다.",
+        "리시버가 자기 쪽 어디에 서도 된다는 ITF 규칙 8 사례 1을 원문과 대조해 확인했습니다.",
+        "fieldset/legend, aria-pressed, aria-live 결과, caption·scope가 있는 내역 표로 접근성이 좋습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "코트·구질·성향별 보정값",
+          "reason": "클레이는 뒤, 잔디는 앞, 킥은 뒤 같은 보정 방향을 뒷받침하는 코칭 자료가 하나도 연결되어 있지 않아 독자가 기준의 근거를 확인할 수 없습니다(편집 규칙이라는 고지는 있음).",
+          "fix": "USTA/LTA 코칭 자료 등 보정 방향을 설명하는 공개 자료를 하나 연결하거나, '이 사이트 코치진의 경험 규칙'이라고 근거의 성격을 더 분명히 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "입력 선택지 · 인조잔디 안내",
+          "reason": "국내 동호인이 가장 많이 쓰는 인조잔디(모래) 코트는 선택지가 없어 '하드로 시작해 보정'하라는 안내만 있습니다.",
+          "fix": "인조잔디 선택지를 넣거나, 하드 대비 어느 방향으로 얼마나 옮겨 볼지 구체적 시작값을 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "입력 항목",
+          "reason": "첫 서브와 세컨드 서브를 구분하지 않아, 실제로 가장 많이 위치를 바꾸는 세컨드 서브 리턴 위치는 '보정 기준' 문장으로만 다룹니다.",
+          "fix": "첫/세컨드 서브 선택을 추가하거나 세컨드 서브일 때의 권장 이동 폭을 내역 표에 한 줄로 보여 주세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "제목 아래 소개 문단",
+          "reason": "'오른쪽 표에 어떻게 더했는지 그대로 보여 줍니다'는 모바일 한 단 배치에서는 표가 아래에 있어 맞지 않습니다.",
+          "fix": "'오른쪽 표' 대신 '시작 위치 제안 카드의 표'처럼 배치와 무관한 표현을 쓰세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T00:40:00+09:00",
+          "claims": [
+            "리시버는 자기 쪽 코트 안팎 어디에 서도 된다(규칙 8, 사례 1)"
+          ]
+        }
+      ],
+      "reviewNotes": "computeReturnPosition 결과 분포: 뒤 65, 근처 10, 안쪽 6 조합. 기본값(보통/플랫/하드/중립) = 반올림 전 1.1m → '베이스라인 뒤 약 1.0m'. 저장 없음(저장 코드 없음). /utility/serve-placement-mapper 링크 존재."
+    },
+    {
+      "route": "/utility/serve-placement-mapper",
+      "contentHash": "4f371276f91ca321da4e1200711156c4742a6bd55af755e65f96a9311586a0d4",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "오른손 리시버 기준 듀스 코트 와이드=포핸드·T=백핸드, 애드 코트 와이드=백핸드, 오른손 서버 슬라이스가 듀스 코트 와이드로 휘는 방향 등 코칭 설명이 방향상 맞습니다.",
+        "규칙 16(두 발 베이스라인 뒤, 센터 마크와 사이드라인 연장선 사이)과 규칙 17(대각선 서비스 코트, 매 게임 오른쪽부터 교대)을 원문과 대조해 확인했습니다.",
+        "입력·계산·저장 기능이 없는 읽기 자료라고 정직하게 밝히고, 코스 이름이 규칙 용어가 아님을 구분했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "서브 코스 기록표",
+          "reason": "표의 칸이 비어 있고 화면에서 입력할 수 없어 '캡처하거나 종이에 옮겨 적으라'는 안내뿐이라, 인쇄용 레이아웃이나 인쇄 버튼이 없으면 현장에서 바로 쓰기 어렵습니다.",
+          "fix": "인쇄용 스타일(@media print)과 '인쇄하기' 버튼을 넣거나, 칸 수만큼 빈 줄이 있는 인쇄 전용 버전을 제공하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "코트별 코스 카드·중요 포인트",
+          "reason": "오른손 서버·오른손 리시버만 다뤄 왼손 서버/리시버일 때 포·백핸드 방향이 바뀌는 점이 없고, 세컨드 서브 코스 선택은 다루지 않습니다.",
+          "fix": "왼손잡이일 때 바뀌는 방향을 한 줄씩 추가하고, 세컨드 서브에서 고를 코스(바디·킥 백핸드 쪽 등) 요령을 한 문단 덧붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T00:40:00+09:00",
+          "claims": [
+            "서버 두 발 베이스라인 뒤·센터 마크와 사이드라인 가상 연장선 사이(규칙 16)",
+            "서브는 대각선 맞은편 서비스 코트에(규칙 17)",
+            "매 게임 오른쪽 절반부터 교대로 서브(규칙 17)"
+          ]
+        }
+      ],
+      "reviewNotes": "/utility/serve-velocity-calculator, /utility/shot-selection-trainer 링크 존재. 정적 페이지로 '아무것도 저장하지 않습니다' 문구가 코드와 일치."
+    },
+    {
+      "route": "/utility/doubles-positioning-simulator",
+      "contentHash": "bdd25f5c3d2a6058058d5cd50fda32b58b3f5e08963ed406e32cff15e67b9489",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "서버·리시버 파트너는 자기 쪽 코트 안팎 어디에 서도 된다는 규칙 26 사례 5와 규칙 8 사례 1을 원문과 대조해 확인했고, I 포메이션이 규칙 안이라는 설명이 맞습니다.",
+        "'시뮬레이션·계산 기능 없음, 읽기 자료'라고 밝혀 슬러그의 'simulator'가 주는 오해를 본문에서 바로잡았습니다.",
+        "상황별 두 사람의 시작 위치와 미리 맞출 약속을 표(caption·scope)로 정리해 파트너와 함께 보기 좋습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "위치에 관한 규칙 · 세 번째 항목",
+          "reason": "'서브 순서는 세트 첫 게임에 팀이 정하고'와 '리시브 순서도 게임 첫 포인트에 정한 뒤'는 규칙 14·15의 절차(첫 게임에는 그 팀이, 두 번째 게임 전에는 상대 팀이 정함)를 뭉뚱그려, 매 게임 다시 정하는 것처럼 읽힐 수 있습니다.",
+          "fix": "'각 팀은 그 세트에서 처음 서브하는(리시브하는) 게임 전에 누가 먼저 서브할지(받을지) 정하고, 그 순서가 세트 끝까지 이어집니다(규칙 14·15)'로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "상황별 시작 위치 표",
+          "reason": "위치를 다루는 페이지인데 코트 그림이나 도식이 없어 '서버 반대쪽 서비스 박스 안', '대각선으로 이동' 같은 설명을 머릿속으로만 그려야 합니다.",
+          "fix": "서브·리턴·로브 세 상황의 간단한 코트 도식(SVG, 대체 텍스트 포함)을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "상황별 시작 위치 표 안내",
+          "reason": "'한 명 앞, 한 명 뒤'만 기준으로 해, 둘 다 뒤·둘 다 앞 배치를 언제 쓰는지는 리턴 행의 한 구절로만 다룹니다.",
+          "fix": "둘 다 뒤(강한 서브·리턴 불안 시), 둘 다 앞(네트 우위 시)을 언제 고를지 짧은 행 두 개를 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "상황별 시작 위치 표 · 로브 행",
+          "reason": "'로브를 맞은 사람'은 공에 맞았다는 뜻으로 읽혀 어색합니다.",
+          "fix": "'머리 위로 로브가 넘어간 쪽 사람'으로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T00:40:00+09:00",
+          "claims": [
+            "서버·리시버 파트너 위치 자유(규칙 26 방해, 사례 5)",
+            "리시버 위치 자유(규칙 8, 사례 1)",
+            "복식 서브 순서(규칙 14), 리시브 순서(규칙 15)"
+          ]
+        }
+      ],
+      "reviewNotes": "링크 /utility/doubles-chemistry-test, /utility/partner-compatibility-check, /utility/doubles-rotation-generator 존재. 링크 문구 '복식 케미 자가 점검'은 대상 H1 '복식 궁합 테스트'와 다름(대상 페이지 항목에서 감점)."
+    },
+    {
+      "route": "/utility/partner-compatibility-check",
+      "contentHash": "9baf902b9ee6f742e0ea8d63aa6b4ad1797752e557651be39359d8c2f12bc099",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "적합도를 점수나 퍼센트로 매기지 않는 읽기 자료라고 밝히고, 점수형 점검은 별도 도구로 연결했습니다.",
+        "타이브레이크에서도 팀 안의 서브 순서가 세트 순서대로 이어진다는 규칙 5(b) 문장, 규칙 14·15의 서브·리시브 순서를 원문과 대조해 확인했습니다.",
+        "5분 대화 질문표가 경기 전 실제로 나눌 질문 다섯 개를 구체적으로 제시합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "섹션 제목 '규칙상 세트 전에 정해야 하는 것'·메타 설명",
+          "reason": "규칙 14·15는 각 팀이 그 세트에서 처음 서브·리시브하는 게임 전에 정하도록 하므로(상대 팀은 두 번째 게임 전), '세트 시작 전에 정해야 한다'는 제목·설명은 절차를 넓혀 말합니다. 본문 문장은 정확합니다.",
+          "fix": "제목과 메타 설명을 '규칙상 세트 초반에 정하고 세트 끝까지 지키는 것'처럼 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "5분 대화 질문표",
+          "reason": "'나/파트너' 칸이 비어 있지만 화면에서 적을 수 없고 인쇄 안내도 없습니다.",
+          "fix": "인쇄용 스타일이나 텍스트 복사 기능을 넣거나, 표를 말로 묻고 답하는 체크리스트로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "경기 전 체크포인트",
+          "reason": "체크포인트 세 줄이 '확인한다/정한다'만 말하고 어떻게 판단할지 예시가 없습니다.",
+          "fix": "각 체크포인트에 예시 한 줄(예: 둘 다 백핸드가 약하면 가운데 공은 포핸드 쪽 사람이 맡기)을 덧붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T00:40:00+09:00",
+          "claims": [
+            "복식 서브 순서(규칙 14)",
+            "복식 리시브 순서는 게임·세트 끝까지 이어짐(규칙 15)",
+            "타이브레이크에서도 팀 내 서브 순서 유지(규칙 5(b))"
+          ]
+        }
+      ],
+      "reviewNotes": "링크 /utility/doubles-chemistry-test, /utility/goal-setting 존재. 정적 페이지로 저장 없음."
+    }
+  ],
+  "checkedAt": "2026-12-26T01:00:38+09:00",
+  "postReviewEdits": []
+}

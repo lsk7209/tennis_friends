@@ -4,7 +4,7 @@ import type { TennisTerm } from "@/data/tennis-terms";
  * Terms quiz generated from the tennis dictionary: show a definition, pick the
  * term. Deterministic per seed so a round can be replayed and tested.
  */
-export const TERMS_QUIZ_VERSION = "tf-terms-quiz-v1-20260929";
+export const TERMS_QUIZ_VERSION = "tf-terms-quiz-v3-20261226";
 export const TERMS_PER_ROUND = 10;
 const OPTION_COUNT = 4;
 const MASK = "○○";
@@ -64,9 +64,23 @@ function pickDistractors(terms: readonly TennisTerm[], term: TennisTerm, random:
   return [...sameCategory, ...rest].slice(0, OPTION_COUNT - 1).map((candidate) => candidate.term);
 }
 
-export function buildTermsRound(terms: readonly TennisTerm[], seed: number, count: number = TERMS_PER_ROUND): TermQuestion[] {
+/**
+ * Builds one round. Terms listed in excludeIds (for example the previous
+ * round's terms) are only used when there are not enough other terms left, so
+ * with 47 terms and 10 per round a new set never repeats the previous set.
+ */
+export function buildTermsRound(
+  terms: readonly TennisTerm[],
+  seed: number,
+  count: number = TERMS_PER_ROUND,
+  excludeIds: readonly string[] = [],
+): TermQuestion[] {
   const random = createRandom(seed);
-  return shuffle(terms, random)
+  const excluded = new Set(excludeIds);
+  const shuffled = shuffle(terms, random);
+  const fresh = shuffled.filter((term) => !excluded.has(term.id));
+  const reused = shuffled.filter((term) => excluded.has(term.id));
+  return [...fresh, ...reused]
     .slice(0, Math.min(count, terms.length))
     .map((term) => {
       const example = term.examples[0] ? maskTermName(term.examples[0], term) : null;

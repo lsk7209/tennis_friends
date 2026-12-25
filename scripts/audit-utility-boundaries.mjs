@@ -316,4 +316,69 @@ assert.throws(() => calculateServeVelocity({ distanceM: -1, timeSeconds: 0.62, c
 assert.throws(() => calculateServeVelocity({ distanceM: 18.5, timeSeconds: 0, contactHeightM: 2.6, launchAngleDegrees: 6 }), RangeError);
 assert.match(UTILITY_ESTIMATE_VERSION, /^tf-inline-estimates-v\d+-\d{8}$/);
 
+// Ranking flow simulator (batch 75): editorial model, direction of gap fixed.
+{
+  const { simulateRanking, matchPointDelta, RANKING_SIM_VERSION } = await import("../src/lib/rankingSim.ts");
+  assert.match(RANKING_SIM_VERSION, /^tf-ranking-sim-v\d+-\d{8}$/);
+  // Beating a higher-ranked opponent (smaller number) earns more than beating a lower-ranked one.
+  assert.equal(matchPointDelta(800, { opponentRank: 700, result: "win", level: "local" }), 32);
+  assert.equal(matchPointDelta(800, { opponentRank: 900, result: "win", level: "local" }), 28);
+  // Losing to a lower-ranked opponent costs more than losing to a higher-ranked one.
+  assert.equal(matchPointDelta(800, { opponentRank: 700, result: "loss", level: "local" }), -8);
+  assert.equal(matchPointDelta(800, { opponentRank: 900, result: "loss", level: "local" }), -12);
+  assert.equal(matchPointDelta(800, { opponentRank: 700, result: "win", level: "national" }), 64);
+  // Gap adjustment is capped, so huge rank inputs stay bounded.
+  assert.equal(matchPointDelta(100000, { opponentRank: 1, result: "win", level: "national" }), 80);
+  assert.equal(matchPointDelta(1, { opponentRank: 100000, result: "loss", level: "national" }), -40);
+  assert.ok(matchPointDelta(1, { opponentRank: 100000, result: "win", level: "local" }) >= 1);
+  assert.ok(matchPointDelta(100000, { opponentRank: 1, result: "loss", level: "local" }) <= -1);
+  // No matches: predicted rank equals current rank, even for a top-50 rank (old floor of 50 removed).
+  const none = simulateRanking(10, 500, []);
+  assert.equal(none.predictedRank, 10);
+  assert.equal(none.winRate, null);
+  assert.equal(none.targetRank, 1);
+  assert.equal(none.pointsToTarget, 27);
+  assert.equal(simulateRanking(1, 0, []).targetRank, null);
+  // Points never go below zero and predicted rank stays inside 1..100000.
+  const losses = simulateRanking(1, 5, [{ opponentRank: 100000, result: "loss", level: "national" }, { opponentRank: 100000, result: "loss", level: "national" }]);
+  assert.equal(losses.points, 0);
+  assert.equal(losses.pointChange, -5);
+  assert.equal(losses.predictedRank, 3);
+  const run = simulateRanking(800, 250, [{ opponentRank: 700, result: "win", level: "local" }, { opponentRank: 900, result: "loss", level: "regional" }]);
+  assert.deepEqual(run.deltas, [32, -18]);
+  assert.equal(run.points, 264);
+  assert.equal(run.predictedRank, 795);
+  assert.equal(run.targetRank, 500);
+  assert.equal(run.winRate, 50);
+  assert.throws(() => simulateRanking(0, 10, []), RangeError);
+  assert.throws(() => simulateRanking(10, -1, []), RangeError);
+  assert.throws(() => simulateRanking(10, 10, [{ opponentRank: 1.5, result: "win", level: "local" }]), RangeError);
+}
+
+// Court booking flow demo (batch 75): no personal data in the URL, required choices checked.
+{
+  const demo = await import("../src/lib/court-booking-demo.ts");
+  const today = "2026-12-25";
+  const good = { court: "a", date: "2026-12-26", time: "18:30", duration: "1.5", players: "4" };
+  assert.equal(demo.getCourtBookingDemoIssue(good, today), null);
+  assert.match(demo.getCourtBookingDemoIssue({ ...good, time: "" }, today), /\uC2DC\uC791 \uC2DC\uAC04/u);
+  assert.match(demo.getCourtBookingDemoIssue({ ...good, court: "" }, today), /\uC608\uC2DC \uCF54\uD2B8/u);
+  assert.notEqual(demo.getCourtBookingDemoIssue({ ...good, date: "2026-12-24" }, today), null);
+  assert.notEqual(demo.getCourtBookingDemoIssue({ ...good, date: "2026-02-30" }, today), null);
+  assert.notEqual(demo.getCourtBookingDemoIssue({ ...good, duration: "3" }, today), null);
+  assert.notEqual(demo.getCourtBookingDemoIssue({ ...good, players: "5" }, today), null);
+  const query = demo.courtBookingDemoToParams(good);
+  assert.deepEqual([...new URLSearchParams(query).keys()].sort(), ["court", "date", "duration", "players", "time"]);
+  assert.deepEqual(demo.parseCourtBookingDemoParams(new URLSearchParams(query)), good);
+  assert.equal(demo.parseCourtBookingDemoParams(new URLSearchParams("court=z&date=2026-12-26&time=18:30&duration=1&players=2")), null);
+  assert.equal(demo.parseCourtBookingDemoParams(new URLSearchParams("")), null);
+  assert.equal(demo.getDemoEndTime("18:30", "1.5"), "20:00");
+  assert.equal(demo.getDemoEndTime("22:00", "2"), "\uB2E4\uC74C \uB0A0 00:00");
+  // Local date, not the UTC date from toISOString (KST 08:00 on Dec 25 is still Dec 24 in UTC).
+  assert.equal(demo.localDateString(new Date(2026, 11, 25, 8, 0)), "2026-12-25");
+  assert.equal(demo.DEMO_TIMES[0], "06:00");
+  assert.equal(demo.DEMO_TIMES.at(-1), "22:00");
+  assert.ok(demo.DEMO_COURTS.every((court) => !/\d+,?\d*\uC6D0|\uC11C\uC6B8/u.test(JSON.stringify(court))), "demo courts carry no price or real location");
+}
+
 console.log("Utility boundary audit passed.");

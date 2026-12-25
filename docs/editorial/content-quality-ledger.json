@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:36:24.403Z",
+  "updatedAt": "2026-12-25T19:52:14.874Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -4232,8 +4232,7 @@
     "inventoryPath": ".goal-harness/content-90-20261020/inventory.json",
     "baselineNow": "2026-10-20T06:27:47.000Z",
     "scopeEvidencePath": ".goal-harness/content-90-20261020/candidate-scope-evidence.json",
-    "renderDependencyInventoryPath": ".goal-harness/content-90-20261020/render-dependency-baseline-v2.json",
-    "technicalDependencyReviewPath": "docs/editorial/technical-reviews/analytics-restoration-20261021.json"
+    "renderDependencyInventoryPath": ".goal-harness/content-90-20261020/render-dependency-baseline-v2.json"
   },
   "entries": [
     {
@@ -125342,7 +125341,7 @@
         "src/app/utility/page.tsx"
       ],
       "status": "approved",
-      "author": "Risky batch 71 utility-index author A, B, C (executor); Risky batch 72 integrator update; Risky batch 73 integrator update; Risky batch 74 integrator update",
+      "author": "Risky batch 71 utility-index author A, B, C (executor); Risky batch 72 integrator update; Risky batch 73 integrator update; Risky batch 74 integrator update; Risky batch 75 integrator update",
       "readerQuestion": "테니스프렌즈에 어떤 무료 도구가 있고, 각 도구가 실제로 무엇을 해 주나요?",
       "differentiation": null,
       "before": {
@@ -125353,36 +125352,48 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "72ec7dbe497f9cd4d60d8c1c0aadb50be0e6b5b9d3776a015260fd826aadd32b",
+        "contentHash": "996d49c3b95a4ac1e462b5119d0f4e74067166fea2e6bc9b54df6670ce46900a",
         "scores": {
           "facts": 25,
           "sources": 15,
-          "usefulness": 20,
+          "usefulness": 19,
           "depth": 15,
-          "language": 9,
-          "intent": 9,
+          "language": 8,
+          "intent": 10,
           "accessibility": 5
         },
-        "score": 98,
+        "score": 97,
         "vetoes": []
       },
       "sources": [
         {
           "official": true,
-          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
-          "checkedAt": "2026-12-26T00:18:17+09:00",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T04:50:00+09:00",
           "claims": [
-            "폴리 44~54(파워 44~49·컨트롤 50~54), 하이브리드 46~56(46~51·52~56), 나일론/거트 50~60(50~55·56~60)lb — 텐션 카드의 'Wilson 재질별 구간에서 출발' 확인"
+            "Rule 5(b): 첫 포인트는 차례인 선수가, 이후 두 포인트씩 번갈아 서브 — audit-tactics-tools 기대 서버 순서와 일치",
+            "Rule 10: 타이브레이크 중 6포인트마다 엔드 교체 — endsChangedBeforePoint 검사와 일치",
+            "Rule 8 Case 1: 리시버는 자기 코트 어디든 설 수 있음 — 리턴 위치 '참고용 시작점' 설명의 근거",
+            "Appendix VI: 노애드·매치 타이브레이크 대안 방식 — 점수 퀴즈 카드의 '노애드' 언급 근거"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S2-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-U-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "checkedAt": "2026-12-26T04:50:30+09:00",
+          "claims": [
+            "폴리 44~54·하이브리드 46~56·나일론/거트 50~60lb — 스트링 텐션 카드 'Wilson 재질별 구간에서 출발'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-U-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-26T00:19:46+09:00",
+        "reviewedAt": "2026-12-26T04:51:40+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-S2-editorial-review.json",
-        "contentHash": "72ec7dbe497f9cd4d60d8c1c0aadb50be0e6b5b9d3776a015260fd826aadd32b"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-U-editorial-review.json",
+        "contentHash": "996d49c3b95a4ac1e462b5119d0f4e74067166fea2e6bc9b54df6670ce46900a"
       },
       "checks": [],
       "deployment": {
@@ -125800,9 +125811,9 @@
       "sourceFiles": [
         "src/app/utility/court-booking/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 75 tool author A (executor); Risky batch 75 fix authors (executor)",
+      "readerQuestion": "코트 예약 흐름 데모에서 무엇을 체험할 수 있고, 실제 코트를 예약할 때는 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "08446b987213c7ff25dae5b9f6fbb36ceefe68725d1f14f3a2fdbd5cc82b71c7",
@@ -125812,18 +125823,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "4bc1f6315f681fa43e31b47742e72d36c1cb9cd9ca16b2c54221216424573670",
-        "scores": {},
-        "score": null,
+        "contentHash": "31e316c44a3f650e9a930c566469136ba6476edd6712146ef69b259988fdd074",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://news.seoul.go.kr/gov/archives/529543",
+          "checkedAt": "2026-12-26T04:37:39+09:00",
+          "claims": [
+            "서울시(서울특별시 디지털도시국 정보시스템과 게시, 2026-10-12 수정) '공공서비스 예약 시스템 운영': 서울시·자치구·산하기관이 운영하는 체육시설, 회의실, 문화행사, 교육 등 공공서비스 예약정보를 통합 조회·예약신청하는 서비스",
+            "예약 홈페이지 주소 yeyak.seoul.go.kr",
+            "테니스장은 페이지에 따로 언급되지 않음 — 화면 문구도 '체육시설'로만 적어 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T04:37:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-C-editorial-review.json",
+        "contentHash": "31e316c44a3f650e9a930c566469136ba6476edd6712146ef69b259988fdd074"
       },
       "checks": [],
       "deployment": {
@@ -125837,7 +125868,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -125849,9 +125880,9 @@
       "sourceFiles": [
         "src/app/utility/court-booking/result/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 75 tool author A (executor); Risky batch 75 fix authors (executor)",
+      "readerQuestion": "데모 결과 화면에는 무엇이 나오고, 실제 예약과 무엇이 다른가요?",
       "differentiation": null,
       "before": {
         "contentHash": "5d1b680d0d7fbaeb51cf3df4a73d1f87ac499ea87b4961305fc410f8dd85ee46",
@@ -125861,18 +125892,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "4bdee73886c0147c49ae48c473f035dd6c1fc1d8b97e9aa32e91b0ff9d091889",
-        "scores": {},
-        "score": null,
+        "contentHash": "1f44b0c6101fac55e646357180836f9c431d8fdb8671ed596bb9ae7f5046be86",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://news.seoul.go.kr/gov/archives/529543",
+          "checkedAt": "2026-12-26T04:39:54+09:00",
+          "claims": [
+            "서울특별시(디지털도시국 정보시스템과, 2026-10-12 게시·수정) '공공서비스 예약 시스템 운영': 체육시설, 회의실, 문화행사, 교육 등 공공서비스 예약을 통합 조회·예약신청하는 서비스",
+            "예약 홈페이지 주소 yeyak.seoul.go.kr",
+            "테니스장은 페이지에 따로 언급되지 않음 — 화면 문구도 '체육시설'로만 적어 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-C2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T04:39:54+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-C2-editorial-review.json",
+        "contentHash": "1f44b0c6101fac55e646357180836f9c431d8fdb8671ed596bb9ae7f5046be86"
       },
       "checks": [],
       "deployment": {
@@ -125886,7 +125937,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -125898,9 +125949,9 @@
       "sourceFiles": [
         "src/app/utility/court-booking/test/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 75 tool author A (executor); Risky batch 75 fix authors (executor)",
+      "readerQuestion": "데모에서 예시 코트와 날짜·시간을 고르면 어떻게 진행되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "0b9480b9ea94c49b8292a73b5af4b44c90abc9ec00379c1bc051fcc4507695a1",
@@ -125910,18 +125961,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a3d37355d4e013f0d319281db203272999cc8cb0d3730f28b9e18c02a9a98adb",
-        "scores": {},
-        "score": null,
+        "contentHash": "66e6aa3226aa55cec601a2f37620f3b542cfd6640653aec3ef07817854c92ba7",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://news.seoul.go.kr/gov/archives/529543",
+          "checkedAt": "2026-12-26T04:37:39+09:00",
+          "claims": [
+            "서울시(서울특별시 디지털도시국 정보시스템과 게시, 2026-10-12 수정) '공공서비스 예약 시스템 운영': 서울시·자치구·산하기관이 운영하는 체육시설, 회의실, 문화행사, 교육 등 공공서비스 예약정보를 통합 조회·예약신청하는 서비스",
+            "예약 홈페이지 주소 yeyak.seoul.go.kr",
+            "테니스장은 페이지에 따로 언급되지 않음 — 화면 문구도 '체육시설'로만 적어 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T04:37:39+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-C-editorial-review.json",
+        "contentHash": "66e6aa3226aa55cec601a2f37620f3b542cfd6640653aec3ef07817854c92ba7"
       },
       "checks": [],
       "deployment": {
@@ -125935,7 +126006,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -126101,9 +126172,9 @@
       "sourceFiles": [
         "src/app/utility/doubles-chemistry-test/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 75 tool author B (executor); Risky batch 75 fix authors (executor)",
+      "readerQuestion": "지금 복식 파트너와 역할·소통이 얼마나 맞춰져 있고, 다음 경기 전에 무엇부터 정해야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "2cb4dc8dcfe076d3001e191dc1e47a04540f5d1d59ffe54dde7f32079f0d42fc",
@@ -126113,18 +126184,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3c32b720074fd3033bb1785a8637a7bd2b488c86b6fad82b16ed512a7b5a61a9",
-        "scores": {},
-        "score": null,
+        "contentHash": "f0281748e2fd626114c4ff8265028e9193b386b62aebe94ceff36e7d531ca277",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T04:41:00+09:00",
+          "claims": [
+            "복식에서 세트 첫 서브 게임 팀이 그 게임 서버를 정하고, 상대 팀은 두 번째 게임 전에 정하며, 파트너가 번갈아 서브하는 순서가 세트 끝까지 이어짐(규칙 14)",
+            "리시브 팀이 첫 포인트를 받을 사람을 정하고, 상대 팀은 두 번째 게임 전에 정하며, 번갈아 받는 순서가 그 게임과 세트 끝까지 이어짐(규칙 15)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-D-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T04:44:11+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-D-editorial-review.json",
+        "contentHash": "f0281748e2fd626114c4ff8265028e9193b386b62aebe94ceff36e7d531ca277"
       },
       "checks": [],
       "deployment": {
@@ -126138,7 +126228,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -126150,9 +126240,9 @@
       "sourceFiles": [
         "src/app/utility/doubles-positioning-simulator/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 75 tool author B (executor); Risky batch 75 fix authors (executor)",
+      "readerQuestion": "복식에서 서브·리턴·로브 때 두 사람이 각각 어디를 맡아야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "b8a9561a4420f4ee62696408db4ff0040f4363b904d429083916ffe2010bbb11",
@@ -126162,18 +126252,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "35c907bd95bb087e092e31fa3b4e35a9eba29e473a127bd63949010a62437de5",
-        "scores": {},
-        "score": null,
+        "contentHash": "bdd25f5c3d2a6058058d5cd50fda32b58b3f5e08963ed406e32cff15e67b9489",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T00:40:00+09:00",
+          "claims": [
+            "서버·리시버 파트너 위치 자유(규칙 26 방해, 사례 5)",
+            "리시버 위치 자유(규칙 8, 사례 1)",
+            "복식 서브 순서(규칙 14), 리시브 순서(규칙 15)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T01:00:38+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-B-editorial-review.json",
+        "contentHash": "bdd25f5c3d2a6058058d5cd50fda32b58b3f5e08963ed406e32cff15e67b9489"
       },
       "checks": [],
       "deployment": {
@@ -126187,7 +126297,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -126199,9 +126309,9 @@
       "sourceFiles": [
         "src/app/utility/doubles-rotation-generator/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 75 tool author B (executor); Risky batch 75 fix authors (executor)",
+      "readerQuestion": "동호회 인원과 코트 수로 휴식이 고르고 파트너가 덜 겹치는 복식 대진을 어떻게 짤까?",
       "differentiation": null,
       "before": {
         "contentHash": "d0b82501f147ebe671fc6a4e11663af963b7331d433eeb0588d4170c99080787",
@@ -126211,18 +126321,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ac0a68294fe7df4c047ce979b02e55a1f604088825d4f7bf936fa2ed0df08478",
-        "scores": {},
-        "score": null,
+        "contentHash": "f923582a13d50eefabe27d8236f48378bf88c6fb9f67885d3163d39227c47d6d",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T04:41:00+09:00",
+          "claims": [
+            "복식에서 세트 첫 서브 게임 팀이 그 게임 서버를 정하고, 상대 팀은 두 번째 게임 전에 정하며, 파트너가 번갈아 서브하는 순서가 세트 끝까지 이어짐(규칙 14)",
+            "리시브 팀이 첫 포인트를 받을 사람을 정하고, 상대 팀은 두 번째 게임 전에 정하며, 번갈아 받는 순서가 그 게임과 세트 끝까지 이어짐(규칙 15)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-D-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T04:44:11+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-D-editorial-review.json",
+        "contentHash": "f923582a13d50eefabe27d8236f48378bf88c6fb9f67885d3163d39227c47d6d"
       },
       "checks": [],
       "deployment": {
@@ -126236,7 +126365,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -127431,8 +127560,8 @@
         "src/app/utility/injury-risk/result/page.tsx"
       ],
       "status": "approved",
-      "author": "Risky batch 74 tool-flow author R (executor); Risky batch 74 fix authors (executor)",
-      "readerQuestion": "내 참고 점수와 점수를 올린 항목은 무엇이고, 아플 때 언제 진료를 받아야 하나?",
+      "author": "Risky batch 75 fix author F (executor); Risky batch 75 fix authors (executor)",
+      "readerQuestion": "내 답 중 어느 것이 점수를 올렸고, 답을 바꾸면 점수가 얼마나 달라지는지 알고 싶어요.",
       "differentiation": null,
       "before": {
         "contentHash": "5fd4d33a77a6f87cd3a6ed4d4539ca65c101ebfd3be9afd83120078f57269f93",
@@ -127442,63 +127571,79 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "75e54bd735c898ef235bbdeaae32f4265fd12aff6b9caa882cbcb2793f04c287",
+        "contentHash": "8e32da637f04790d8f3d0c70dfbce479ff4e344e4f03ae5616c9ca162c5802ea",
         "scores": {
-          "facts": 24,
-          "sources": 15,
+          "facts": 25,
+          "sources": 14,
           "usefulness": 20,
           "depth": 14,
           "language": 10,
           "intent": 10,
-          "accessibility": 5
+          "accessibility": 4
         },
-        "score": 98,
+        "score": 97,
         "vetoes": []
       },
       "sources": [
         {
           "official": true,
-          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
-          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+          "checkedAt": "2026-12-26T01:25:30+09:00",
           "claims": [
-            "999/A&E 목록 4개와 주석(운전하지 말 것, 약 챙기기, 골절·엑스레이)",
-            "111 목록 6개와 주석(urgent treatment centre)",
-            "GP 목록: 스스로 관리해도 심해지거나 나아지지 않음",
-            "PRICE 처음 2~3일, 얼음 최대 20분 2~3시간마다",
-            "열·술·마사지는 'for the first couple of days' 피하기"
+            "Call 999 now: 'signs of heatstroke, including' 8개 — still unwell after 30 minutes of resting in a cool place, being cooled and drinking fluids; very high temperature; hot skin that's not sweating and might look red (this can be harder to see on brown or black skin); fast heartbeat; fast breathing or shortness of breath; confusion and lack of coordination; a seizure or fit; loss of consciousness",
+            "Do not drive yourself to A&E",
+            "기다리는 동안 cool wet sheet, or fan, or sponge with cold water; 의식 잃으면 recovery position·tell the ambulance service; breathing and pulse 확인 후 no sign of life면 CPR",
+            "열탈진 처치가 어렵거나 조언이 필요하면 NHS 111 (페이지에 없음 → depth 감점 근거)",
+            "열탈진 신호의 'cramps in the arms, legs and stomach'(발작과 구분 근거)",
+            "의식 없는 사람에게 물을 먹이지 말라는 문장은 이 페이지에 없음",
+            "마지막 검토 2026-05-28"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-F3-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-26T01:25:30+09:00",
+          "claims": [
+            "999/A&E 4개와 아래 3문장(골절·엑스레이, 운전 금지·구급차, 약 챙기기)",
+            "111 6개('this could be an infection')·111 online·urgent treatment centre",
+            "PRICE 처음 2~3일, 얼음 최대 20분 2~3시간마다",
+            "열·술·마사지 first couple of days",
+            "GP: 심해지거나 스스로 관리 뒤에도 나아지지 않으면",
+            "마지막 검토 2024-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-F3-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.nhs.uk/live-well/seasonal-health/heatwave-how-to-cope-in-hot-weather/",
-          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "checkedAt": "2026-12-26T01:25:30+09:00",
           "claims": [
             "Drink extra fluids but avoid alcohol, caffeine and hot drinks",
             "avoid exercise or activity that makes you hotter",
             "stay in the shade especially between 11am and 3pm",
-            "열탈진·열사병 페이지로 연결"
+            "마지막 검토 2026-06-12"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-F3-editorial-review.json"
         },
         {
           "official": true,
           "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
-          "checkedAt": "2026-12-26T00:35:16+09:00",
+          "checkedAt": "2026-12-26T01:25:30+09:00",
           "claims": [
             "워밍업 5~10분",
             "걷는 속도를 줄이는 쿨다운 5~10분",
             "스트레칭 10~30초, 반동 없이, 강하지만 아프지 않게"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-F3-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-26T00:35:16+09:00",
+        "reviewedAt": "2026-12-26T01:25:45+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch74-R3-editorial-review.json",
-        "contentHash": "75e54bd735c898ef235bbdeaae32f4265fd12aff6b9caa882cbcb2793f04c287"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-F3-editorial-review.json",
+        "contentHash": "8e32da637f04790d8f3d0c70dfbce479ff4e344e4f03ae5616c9ca162c5802ea"
       },
       "checks": [],
       "deployment": {
@@ -128927,9 +129072,9 @@
       "sourceFiles": [
         "src/app/utility/partner-compatibility-check/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 75 tool author B (executor); Risky batch 75 fix authors (executor)",
+      "readerQuestion": "새 복식 파트너와 경기 전에 무엇을 이야기하고, 규칙상 세트 전에 무엇을 정해야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "c31bf91c999051ccb7a1375995d0d2e8d0a62209cf904dc94ad9a95e514d083e",
@@ -128939,18 +129084,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "71c84827a951d277bc44b45094dacb7d1fe1e483191053ca87cb59742b615044",
-        "scores": {},
-        "score": null,
+        "contentHash": "9baf902b9ee6f742e0ea8d63aa6b4ad1797752e557651be39359d8c2f12bc099",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T00:40:00+09:00",
+          "claims": [
+            "복식 서브 순서(규칙 14)",
+            "복식 리시브 순서는 게임·세트 끝까지 이어짐(규칙 15)",
+            "타이브레이크에서도 팀 내 서브 순서 유지(규칙 5(b))"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T01:00:38+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-B-editorial-review.json",
+        "contentHash": "9baf902b9ee6f742e0ea8d63aa6b4ad1797752e557651be39359d8c2f12bc099"
       },
       "checks": [],
       "deployment": {
@@ -128964,7 +129129,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -129427,9 +129592,9 @@
       "sourceFiles": [
         "src/app/utility/ranking-calculator/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 75 tool author A (executor); Risky batch 75 fix authors (executor)",
+      "readerQuestion": "경기 승패를 넣으면 포인트와 순위가 어느 쪽으로 움직이는지, 실제 ATP·WTA 랭킹과는 무엇이 다른지 알 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "63ee91d8b3cc56fdeb5c0f3af845d95d9c0c8d9c8277307e0d46eddfbb63f5c5",
@@ -129439,18 +129604,60 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "b2fe3f35ac5bef570dfcbf079bf5ca02386bcfee940e117cb5d02ef42394794c",
-        "scores": {},
-        "score": null,
+        "contentHash": "af6b1d55962c462411b63969353747c73ba3af7b317c451aab439e7d0c628c33",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/rankings-explained",
+          "checkedAt": "2026-12-26T00:58:00+09:00",
+          "claims": [
+            "rolling 52-week cumulative system",
+            "단식 최대 18개 대회, WTA 파이널스는 19번째 추가 대회",
+            "그랜드슬램 단식 우승 2000·준우승 1300",
+            "대회 등급과 라운드 진행으로 포인트 부여, 패배 차감 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/rankings/rankings-faq",
+          "checkedAt": "2026-12-26T00:58:00+09:00",
+          "claims": [
+            "모든 선수 18개 대회, 단식은 Nitto ATP Finals가 19번째 추가",
+            "그랜드슬램 W 2000 / F 1300",
+            "패배 차감 언급 없음(52주 기간은 FAQ에 없음 — 화면도 52주는 규정집으로 인용)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.atptour.com/-/media/files/rulebook/2027/2027-rulebook-chapter-9_21dec26.pdf",
+          "checkedAt": "2026-12-26T00:58:00+09:00",
+          "claims": [
+            "9.01 E 랭킹 기간은 직전 52주(예외 있음)",
+            "9.03 G.2 포인트는 해당 라운드 패자에게 배정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T01:02:21+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-A-editorial-review.json",
+        "contentHash": "af6b1d55962c462411b63969353747c73ba3af7b317c451aab439e7d0c628c33"
       },
       "checks": [],
       "deployment": {
@@ -129464,7 +129671,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -129714,9 +129921,9 @@
       "sourceFiles": [
         "src/app/utility/return-position-calculator/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 75 tool author B (executor); Risky batch 75 fix authors (executor)",
+      "readerQuestion": "상대 서브와 코트에 따라 리턴을 베이스라인 기준 어디서 시작하면 좋을까?",
       "differentiation": null,
       "before": {
         "contentHash": "876843ee660ea22713459050381b505ecb2db8871de909f9c421316cce7cb333",
@@ -129726,18 +129933,36 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "721185c3f9189b5c0a5a1737cfab2062128267b70cbee33e7afe4296bffd2d6b",
-        "scores": {},
-        "score": null,
+        "contentHash": "ba0dfdd6ea835abfd6774abdac93e0dfdc264edb4e7e804a84eb5898efb6448a",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T00:40:00+09:00",
+          "claims": [
+            "리시버는 자기 쪽 코트 안팎 어디에 서도 된다(규칙 8, 사례 1)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T01:00:38+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-B-editorial-review.json",
+        "contentHash": "ba0dfdd6ea835abfd6774abdac93e0dfdc264edb4e7e804a84eb5898efb6448a"
       },
       "checks": [],
       "deployment": {
@@ -129751,7 +129976,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -129763,9 +129988,9 @@
       "sourceFiles": [
         "src/app/utility/serve-placement-mapper/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 75 tool author B (executor); Risky batch 75 fix authors (executor)",
+      "readerQuestion": "듀스·애드 코트와 중요한 포인트에서 서브 코스를 어떻게 고르고, 내 서브 코스를 어떻게 기록할까?",
       "differentiation": null,
       "before": {
         "contentHash": "58a61579eac5c71883ccd507d13d6fa858a24fa96a2179dfa3d8449478babf1e",
@@ -129775,18 +130000,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "4e7f97f4a98d6bd23fff3c25d60eda5a9a6dea9c3195d8685e60e14d314b19d1",
-        "scores": {},
-        "score": null,
+        "contentHash": "4f371276f91ca321da4e1200711156c4742a6bd55af755e65f96a9311586a0d4",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T00:40:00+09:00",
+          "claims": [
+            "서버 두 발 베이스라인 뒤·센터 마크와 사이드라인 가상 연장선 사이(규칙 16)",
+            "서브는 대각선 맞은편 서비스 코트에(규칙 17)",
+            "매 게임 오른쪽 절반부터 교대로 서브(규칙 17)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T01:00:38+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-B-editorial-review.json",
+        "contentHash": "4f371276f91ca321da4e1200711156c4742a6bd55af755e65f96a9311586a0d4"
       },
       "checks": [],
       "deployment": {
@@ -129800,7 +130045,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -130596,8 +130841,8 @@
         "src/app/utility/tennis-dictionary/page.tsx"
       ],
       "status": "approved",
-      "author": "Risky batch 73 tool-page author P (executor); Risky batch 73 fix author (executor)",
-      "readerQuestion": "경기 중 들은 테니스 용어의 뜻을 빨리 찾으려면?",
+      "author": "Risky batch 75 fix author F (executor); Risky batch 75 fix authors (executor)",
+      "readerQuestion": "코트에서 들은 테니스 용어의 뜻과 근거 규칙을 빨리 찾고, 헷갈리는 용어만 모아 보고 싶어요.",
       "differentiation": null,
       "before": {
         "contentHash": "c832aa68a077af2f9251b31e1df5dd8bcbe4adb8a06228a2ec99c30149c8de83",
@@ -130607,39 +130852,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "dc3991bc80ab389bafba966db12e744192dea7a0aed055080c16725c380dc332",
+        "contentHash": "a84c2e001583bbfbc968403a92a861582ed8c2e529f1af3983ae3db3be0395b6",
         "scores": {
-          "facts": 23,
-          "sources": 14,
-          "usefulness": 19,
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
           "depth": 14,
           "language": 10,
           "intent": 10,
           "accessibility": 4
         },
-        "score": 94,
+        "score": 98,
         "vetoes": []
       },
       "sources": [
         {
           "official": true,
           "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
-          "checkedAt": "2026-12-25T20:25:50+09:00",
+          "checkedAt": "2026-12-26T01:17:20+09:00",
           "claims": [
-            "규칙 5b 타이브레이크 7점·2점 차",
-            "규칙 22 서브 렛은 그 서브만 무효·다시 서브, 횟수 제한 없음",
-            "규칙 18 풋 폴트·규칙 19 서브 폴트(감점 근거)",
-            "규칙 5 듀스·어드밴티지"
+            "규칙 5: 6-6 타이브레이크 7점 2점 차",
+            "규칙 22 a·b: 서비스 렛, 'a service let does not cancel a previous fault'",
+            "규칙 18·19·24 (a): 카드의 풋 폴트·폴트·더블 폴트"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-F-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.babolat.com/gb/news-articles-blog-tennis-natural-gut/tennis-natural-gut.html",
+          "checkedAt": "2026-12-26T01:17:20+09:00",
+          "claims": [
+            "천연 거트 카드의 양 창자→1960년대 소 창자"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-F-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-25T20:25:50+09:00",
+        "reviewedAt": "2026-12-26T01:18:45+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P-editorial-review.json",
-        "contentHash": "dc3991bc80ab389bafba966db12e744192dea7a0aed055080c16725c380dc332"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-F-editorial-review.json",
+        "contentHash": "a84c2e001583bbfbc968403a92a861582ed8c2e529f1af3983ae3db3be0395b6"
       },
       "checks": [],
       "deployment": {
@@ -130821,9 +131074,9 @@
       "sourceFiles": [
         "src/app/utility/tennis-scoring-quiz/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 75 tool author A (executor); Risky batch 75 fix authors (executor)",
+      "readerQuestion": "듀스·타이브레이크·노애드·코트 체인지 같은 점수 규칙을 정확히 알고 있는지 문제로 확인할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "6a18bdb4761e3e33c0ab13563fd30d26b9343447c3378b440da302fd0dbbfbc0",
@@ -130833,18 +131086,41 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "b73244f8cb9229283094f9ca57ab206de3597ab76e574588ebfee6fac7321811",
-        "scores": {},
-        "score": null,
+        "contentHash": "b6973860173c620c060f0370ca0f599e77d6c10fe3778679588f94abda3942db",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T00:58:00+09:00",
+          "claims": [
+            "규칙 5조 a·b(점수 호칭, 서버 점수 먼저, 듀스 뒤 연속 2포인트, 타이브레이크 7포인트·2포인트 차, 서브 순서, 다음 세트 첫 리시버)",
+            "규칙 6조 b(6-6 타이브레이크)",
+            "규칙 10조(코트 체인지, 짝수 합 세트, 타이브레이크 6포인트)",
+            "규칙 17조(타이브레이크 첫 서브 오른쪽, 좌우 교대)",
+            "규칙 22조(서비스 렛은 그 서브만 다시, 앞 폴트 유지)",
+            "부록 VI(노애드 디사이딩 포인트·리시버 선택·혼합복식 같은 성별, 7·10포인트 매치 타이브레이크 2포인트 차·마지막 세트 대체)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T01:02:21+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-A-editorial-review.json",
+        "contentHash": "b6973860173c620c060f0370ca0f599e77d6c10fe3778679588f94abda3942db"
       },
       "checks": [],
       "deployment": {
@@ -130858,7 +131134,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -130870,9 +131146,9 @@
       "sourceFiles": [
         "src/app/utility/tennis-terms-quiz/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 75 tool author A (executor); Risky batch 75 fix authors (executor)",
+      "readerQuestion": "설명만 보고 테니스 용어를 맞혀 보면서 규칙 용어의 정확한 뜻도 익힐 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "84ff8f6bdde550a3d6f9c4b67a626418b86bb0ae10582c9a4e436c4cecc2c629",
@@ -130882,18 +131158,56 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6891af7b96754ae0528e01d5fd503cf872118475c902f4b3423b68b8861e4665",
-        "scores": {},
-        "score": null,
+        "contentHash": "40d36a82e08dffe4223d16bc9652d96371761b405abdd69fd737c5cc3fcaa077",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T01:17:20+09:00",
+          "claims": [
+            "규칙 1: 서비스 라인은 네트에서 6.40m, 단식 사이드라인 사이",
+            "규칙 4 사례 3: 댐프너는 교차 줄 바깥",
+            "규칙 5: 러브·15·30·40·게임, 듀스·어드밴티지, 6-6 타이브레이크 7점 2점 차",
+            "규칙 12: 선에 닿으면 인",
+            "규칙 18 a~d: 풋 폴트",
+            "규칙 19: 폴트 사유(헛스윙, 고정물·싱글스 스틱·네트 포스트, 서버·파트너 접촉)",
+            "규칙 22: 서비스 렛, 앞 폴트 유지",
+            "규칙 23: 렛이면 포인트 재경기",
+            "규칙 24 (a): 두 번 연속 폴트면 실점",
+            "부록 VI: 매치 타이브레이크(7·10포인트)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-F-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.babolat.com/gb/news-articles-blog-tennis-natural-gut/tennis-natural-gut.html",
+          "checkedAt": "2026-12-26T01:17:20+09:00",
+          "claims": [
+            "첫 바볼랏 스트링은 양 창자",
+            "1960년대부터 소 창자",
+            "창자 원료부터 자체 생산"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-F-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T01:18:45+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-F-editorial-review.json",
+        "contentHash": "40d36a82e08dffe4223d16bc9652d96371761b405abdd69fd737c5cc3fcaa077"
       },
       "checks": [],
       "deployment": {
@@ -130907,7 +131221,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -130968,9 +131282,9 @@
       "sourceFiles": [
         "src/app/utility/tiebreak-pressure-simulator/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 75 tool author B (executor); Risky batch 75 fix authors (executor)",
+      "readerQuestion": "타이브레이크 점수 상황마다 어떤 서브·리턴을 고르는 게 무난하고, 그 상황에서 누가 서브하나?",
       "differentiation": null,
       "before": {
         "contentHash": "99d28c4119580563d756ed73d7dc4c642500494a2a7e498f6e1d640a3a2a6ebc",
@@ -130980,18 +131294,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "de937361bc69ccd573814d45602dc5a5420c574a8799cae9ecfa53b774d5c49e",
-        "scores": {},
-        "score": null,
+        "contentHash": "806f8fe23e71ef20f7bcb2277f76ef5a1ba3c8160e0ddac51b2abed2f74447ef",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T00:40:00+09:00",
+          "claims": [
+            "7포인트 선취·2포인트 차(규칙 5(b))",
+            "첫 1포인트 후 2포인트씩 교대 서브(규칙 5(b))",
+            "타이브레이크 6포인트마다 코트 교대(규칙 10)",
+            "10포인트 매치 타이브레이크·노애드는 부록 VI 대안 방식"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T01:00:38+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch75-B-editorial-review.json",
+        "contentHash": "806f8fe23e71ef20f7bcb2277f76ef5a1ba3c8160e0ddac51b2abed2f74447ef"
       },
       "checks": [],
       "deployment": {
@@ -131005,7 +131340,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

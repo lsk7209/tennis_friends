@@ -1,0 +1,140 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T04:37:39+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/court-booking, /utility/court-booking/test, /utility/court-booking/result (delta round 1, branch content/risky-batch-75 working tree, src/lib/court-booking-demo.ts 포함)",
+  "sourceAccess": "WebFetch로 https://news.seoul.go.kr/gov/archives/529543 를 직접 열어 읽음(서울특별시 '공공서비스 예약 시스템 운영', 2026-10-12 수정; WebFetch가 2026-12-09 저장본으로 응답). 코드는 리포 밖 /tmp/revC 사본에서 node로 court-booking-demo.ts를 실행. 대비는 표준 Tailwind 색값으로 계산. 열지 못한 출처 없음. 리포 파일은 수정하지 않았고 리포 안에서 스크립트를 돌리지 않음.",
+  "items": [
+    {
+      "route": "/utility/court-booking",
+      "contentHash": "31e316c44a3f650e9a930c566469136ba6476edd6712146ef69b259988fdd074",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "가격·실제 위치·빈자리 같은 근거 없는 가상 정보 없이, 데모가 하는 일과 하지 않는 일을 표와 목록으로 정확히 밝혔습니다.",
+        "화면 설명(06:00~22:00 30분 단위, 30분~2시간, 1~4명, 결과 주소에 일정만 담김)이 src/lib/court-booking-demo.ts를 스크래치 사본에서 실행한 결과와 일치합니다.",
+        "새로 넣은 서울시 공공서비스예약 안내가 서울시 공식 페이지의 내용 범위를 넘지 않고, 1차 라운드에서 지적한 '실제 예약 창구 찾는 경로 없음'을 해결했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "히어로 CTA / 페이지 하단",
+          "reason": "1차 지적 그대로입니다. 행동 버튼이 '데모 시작하기' 하나뿐이고 관련 유틸리티나 /utility 목록으로 가는 링크가 없어, 데모를 보지 않을 독자의 다음 동선이 없습니다.",
+          "fix": "랜딩 하단에 /utility 목록이나 관련 도구(복식 로테이션 등) 링크를 두세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "실제로 코트를 예약할 때 확인할 것",
+          "reason": "1차 지적 그대로입니다. 체크리스트 5개가 질문 나열에 그치고 왜 확인해야 하는지(예: 우천 처리 방식에 따라 환불·일정 변경이 달라짐) 설명이 없습니다.",
+          "fix": "항목마다 확인 이유를 한 줄씩 덧붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "seoul-yeyak-guide",
+          "url": "https://news.seoul.go.kr/gov/archives/529543",
+          "official": true,
+          "checkedAt": "2026-12-26T04:37:39+09:00",
+          "claims": [
+            "서울시(서울특별시 디지털도시국 정보시스템과 게시, 2026-10-12 수정) '공공서비스 예약 시스템 운영': 서울시·자치구·산하기관이 운영하는 체육시설, 회의실, 문화행사, 교육 등 공공서비스 예약정보를 통합 조회·예약신청하는 서비스",
+            "예약 홈페이지 주소 yeyak.seoul.go.kr",
+            "테니스장은 페이지에 따로 언급되지 않음 — 화면 문구도 '체육시설'로만 적어 일치"
+          ]
+        },
+        {
+          "id": "code-court-booking-demo",
+          "url": "file:src/lib/court-booking-demo.ts",
+          "official": false,
+          "checkedAt": "2026-12-26T04:37:39+09:00",
+          "claims": [
+            "DEMO_TIMES 33개(06:00~22:00), DEMO_DURATIONS 30분~2시간, DEMO_PLAYERS 1~4, DEMO_COURTS에 가격·실제 위치 없음을 node로 확인"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "1차 감점 3건 중 '실제 예약 창구 안내 없음'(usefulness 1)은 서울시 안내 문구로 해결, 나머지 2건은 그대로 남음.",
+        "서울시 안내 문구('서울시는 체육시설·회의실·문화행사 등 공공서비스 예약을 서울시 공공서비스예약(yeyak.seoul.go.kr)에서 받는다고 안내합니다')는 서울시 페이지 본문과 뜻이 같습니다. 페이지는 테니스장을 따로 말하지 않는데 문구도 '체육시설'로만 적어 넓히지 않았습니다. '다른 지역은 시·군·구 시설관리공단이나 구청 누리집을 확인하세요'는 사실 주장이 아닌 찾는 방법 안내라 출처가 필요 없다고 봄.",
+        "외부 링크가 새 탭으로 열린다는 표시가 없지만 rel=noopener noreferrer가 있고 링크 이름이 '서울시 안내'로 분명해 감점하지 않음.",
+        "audit-trust-contracts.mjs·audit-utility-boundaries.mjs 변경은 단언 추가뿐이며 기존 단언은 그대로(git diff HEAD로 확인)."
+      ]
+    },
+    {
+      "route": "/utility/court-booking/test",
+      "contentHash": "66e6aa3226aa55cec601a2f37620f3b542cfd6640653aec3ef07817854c92ba7",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이름·연락처·결제 입력칸이 없고, 결과 주소로 예시 일정 5개 값(court/date/time/duration/players)만 넘기며 fetch·sendBeacon·저장 호출이 없습니다.",
+        "빠진 시작 시간, 지난 날짜, 2026-13-01 같은 없는 날짜, 범위 밖 이용 시간·인원을 getCourtBookingDemoIssue가 막고 role=alert로 알립니다(스크래치 실행 확인).",
+        "예시 코트를 fieldset+radio로 키보드 선택이 되게 했고 Select마다 aria-labelledby가 있으며, 서울시 안내 문구는 흰 배경의 회색 글자라 대비도 충분합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "날짜 입력(min 속성)",
+          "reason": "1차 지적 그대로입니다. today를 렌더 중 useMemo(() => localDateString())로 정해, next.config의 output: \"export\" 정적 HTML에는 빌드 날짜가 min으로 박히고 하이드레이션 때 바뀌지 않습니다. 날짜 선택기에서 지난 날짜가 고를 수 있게 보이고 제출해야 오류가 뜹니다(검증 자체는 맞음).",
+          "fix": "today를 마운트 뒤(useEffect 등)에 정하거나 min을 마운트 뒤에만 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "폼 전체",
+          "reason": "1차 지적 그대로입니다. 실제 예약에서 만나는 취소·우천 규정 확인 단계를 안내하지 않고 랜딩 체크리스트와도 이어지지 않습니다(서울시 안내는 창구만 알려 줌).",
+          "fix": "제출 버튼 위에 '실제 예약이었다면 여기서 취소·우천 규정을 확인합니다' 한 줄과 랜딩 체크리스트 링크를 두세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "seoul-yeyak-guide",
+          "url": "https://news.seoul.go.kr/gov/archives/529543",
+          "official": true,
+          "checkedAt": "2026-12-26T04:37:39+09:00",
+          "claims": [
+            "서울시(서울특별시 디지털도시국 정보시스템과 게시, 2026-10-12 수정) '공공서비스 예약 시스템 운영': 서울시·자치구·산하기관이 운영하는 체육시설, 회의실, 문화행사, 교육 등 공공서비스 예약정보를 통합 조회·예약신청하는 서비스",
+            "예약 홈페이지 주소 yeyak.seoul.go.kr",
+            "테니스장은 페이지에 따로 언급되지 않음 — 화면 문구도 '체육시설'로만 적어 일치"
+          ]
+        },
+        {
+          "id": "code-court-booking-demo",
+          "url": "file:src/lib/court-booking-demo.ts",
+          "official": false,
+          "checkedAt": "2026-12-26T04:37:39+09:00",
+          "claims": [
+            "검증 순서·쿼리 변환·localDateString(KST 2026-12-25 08:30 → 2026-12-25)을 node로 확인"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "1차 감점 2건 모두 수정되지 않음. 새 감점 없음.",
+        "서울시 안내 문구('서울시는 체육시설·회의실·문화행사 등 공공서비스 예약을 서울시 공공서비스예약(yeyak.seoul.go.kr)에서 받는다고 안내합니다')는 서울시 페이지 본문과 뜻이 같습니다. 페이지는 테니스장을 따로 말하지 않는데 문구도 '체육시설'로만 적어 넓히지 않았습니다. '다른 지역은 시·군·구 시설관리공단이나 구청 누리집을 확인하세요'는 사실 주장이 아닌 찾는 방법 안내라 출처가 필요 없다고 봄.",
+        "audit-external-effects-isolation.mjs의 bookingTest 단언(fetch/axios/sendBeacon/window.open 금지)은 새 a 태그 링크와 충돌하지 않음."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-26T04:37:39+09:00",
+  "postReviewEdits": []
+}

@@ -4,10 +4,10 @@ import ReturnPositionCalculatorClient from "./ReturnPositionCalculatorClient";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "테니스 리턴 위치 계산기",
-  description: "서브 속도, 구질, 코트, 리턴 스타일에 따라 추천 리턴 위치를 계산합니다.",
+  description: "서브 속도·구질, 코트, 리턴 성향을 고르면 베이스라인 기준 리턴 시작 위치를 0.5m 단위 참고값으로 제안하고 계산 내역을 보여 줍니다.",
   path: "/utility/return-position-calculator",
   type: "website",
-  tags: ["tennis utility", "return", "position", "리턴 위치"],
+  tags: ["테니스 리턴", "리턴 위치", "서브 리턴", "리턴 위치 계산기"],
 });
 
 export default function Page() {

@@ -1,53 +1,35 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import { Crosshair, MoveRight } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import {
+  computeReturnPosition,
+  type ReturnServeSpeed,
+  type ReturnServeSpin,
+  type ReturnStyle,
+  type ReturnSurface,
+} from "@/lib/return-position";
 
-const speedOffsets = {
-  slow: -0.2,
-  medium: 0.5,
-  fast: 1.2,
-} as const;
+const ITF_RULES_URL = "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf";
 
-const spinOffsets = {
-  flat: 0.2,
-  kick: 0.6,
-  slice: -0.3,
-} as const;
-
-const surfaceOffsets = {
-  clay: 0.5,
-  hard: 0,
-  grass: -0.5,
-} as const;
-
-const styleOffsets = {
-  aggressive: -0.6,
-  neutral: 0,
-  block: 0.4,
-} as const;
+function formatOffset(meters: number): string {
+  if (meters === 0) return "0m";
+  return meters > 0 ? `뒤로 ${meters.toFixed(1)}m` : `앞으로 ${Math.abs(meters).toFixed(1)}m`;
+}
 
 export default function ReturnPositionCalculatorClient() {
-  const [serveSpeed, setServeSpeed] = useState<keyof typeof speedOffsets>("medium");
-  const [serveType, setServeType] = useState<keyof typeof spinOffsets>("flat");
-  const [surface, setSurface] = useState<keyof typeof surfaceOffsets>("hard");
-  const [returnStyle, setReturnStyle] = useState<keyof typeof styleOffsets>("neutral");
+  const [serveSpeed, setServeSpeed] = useState<ReturnServeSpeed>("medium");
+  const [serveSpin, setServeSpin] = useState<ReturnServeSpin>("flat");
+  const [surface, setSurface] = useState<ReturnSurface>("hard");
+  const [returnStyle, setReturnStyle] = useState<ReturnStyle>("neutral");
 
-  const recommendation = useMemo(() => {
-    const meters = Number(
-      (0.4 + speedOffsets[serveSpeed] + spinOffsets[serveType] + surfaceOffsets[surface] + styleOffsets[returnStyle]).toFixed(1),
-    );
-    const label =
-      meters <= 0 ? "베이스라인 안쪽" : meters < 0.8 ? "베이스라인 근처" : "베이스라인 뒤";
-    const splitStep =
-      serveSpeed === "fast" ? "상대 토스 직후 예열하고 임팩트 직전에 스플릿스텝" : "서버 임팩트 직전에 스플릿스텝";
-    const target =
-      returnStyle === "aggressive" ? "깊은 중앙 또는 서버 백핸드" : returnStyle === "block" ? "크로스 안전 구역" : "가장 익숙한 중앙 높이";
-
-    return { meters, label, splitStep, target };
-  }, [returnStyle, serveSpeed, serveType, surface]);
+  const recommendation = useMemo(
+    () => computeReturnPosition({ serveSpeed, serveSpin, surface, returnStyle }),
+    [returnStyle, serveSpeed, serveSpin, surface],
+  );
 
   const renderButtons = <T extends string>(
     title: string,
@@ -55,13 +37,14 @@ export default function ReturnPositionCalculatorClient() {
     setValue: (value: T) => void,
     options: { value: T; label: string }[],
   ) => (
-    <div className="space-y-2">
-      <p className="text-sm font-medium">{title}</p>
+    <fieldset className="space-y-2">
+      <legend className="text-sm font-medium">{title}</legend>
       <div className="grid grid-cols-3 gap-2">
         {options.map((option) => (
           <button
             key={option.value}
             type="button"
+            aria-pressed={value === option.value}
             className={`rounded-md border px-3 py-2 text-sm ${value === option.value ? "border-sky-600 bg-sky-600 text-white" : "bg-white"}`}
             onClick={() => setValue(option.value)}
           >
@@ -69,7 +52,7 @@ export default function ReturnPositionCalculatorClient() {
           </button>
         ))}
       </div>
-    </div>
+    </fieldset>
   );
 
   return (
@@ -82,16 +65,18 @@ export default function ReturnPositionCalculatorClient() {
               테니스 리턴 위치 계산기
             </h1>
             <p className="text-sm leading-6 text-muted-foreground">
-              상대 서브 유형에 맞춰 베이스라인 기준 리턴 시작 위치를 잡습니다.
+              상대 서브의 느낌(속도·구질), 코트, 내 리턴 성향을 고르면 베이스라인 기준으로 리턴을 시작해 볼 위치를
+              0.5m 단위로 제안합니다. 측정값이 아니라 이 사이트가 정한 코칭 규칙을 더한 값이며, 오른쪽 표에 어떻게
+              더했는지 그대로 보여 줍니다.
             </p>
           </CardHeader>
           <CardContent className="space-y-5">
-            {renderButtons("서브 속도", serveSpeed, setServeSpeed, [
+            {renderButtons("서브 속도(내가 느끼기에)", serveSpeed, setServeSpeed, [
               { value: "slow", label: "느림" },
               { value: "medium", label: "보통" },
               { value: "fast", label: "빠름" },
             ])}
-            {renderButtons("서브 구질", serveType, setServeType, [
+            {renderButtons("서브 구질", serveSpin, setServeSpin, [
               { value: "flat", label: "플랫" },
               { value: "kick", label: "킥" },
               { value: "slice", label: "슬라이스" },
@@ -106,6 +91,10 @@ export default function ReturnPositionCalculatorClient() {
               { value: "neutral", label: "중립형" },
               { value: "block", label: "블록형" },
             ])}
+            <p className="text-xs leading-5 text-muted-foreground">
+              인조잔디(모래) 코트는 표면 상태에 따라 공이 튀는 정도가 많이 달라서 따로 두지 않았습니다. 하드로 시작한 뒤
+              아래 보정 기준으로 맞춰 보세요.
+            </p>
           </CardContent>
         </Card>
 
@@ -113,23 +102,41 @@ export default function ReturnPositionCalculatorClient() {
           <Card className="bg-gradient-to-br from-sky-50 to-blue-50">
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-xl">
-                <Crosshair className="h-5 w-5 text-sky-600" />
-                추천 위치
+                <Crosshair className="h-5 w-5 text-sky-600" aria-hidden="true" />
+                시작 위치 제안
               </CardTitle>
             </CardHeader>
             <CardContent className="space-y-3">
-              <p className="text-sm text-muted-foreground">베이스라인 기준</p>
-              <p className="text-4xl font-bold">
-                {recommendation.meters <= 0
-                  ? `${Math.abs(recommendation.meters).toFixed(1)}m 안쪽`
-                  : `${recommendation.meters.toFixed(1)}m 뒤`}
-              </p>
-              <p className="text-base font-medium">{recommendation.label}에서 시작</p>
-              <div className="h-3 rounded-full bg-white">
+              <p className="text-sm text-muted-foreground">베이스라인 기준, 0.5m 단위 반올림</p>
+              <p className="text-4xl font-bold" aria-live="polite">{recommendation.headline}</p>
+              <div className="h-3 rounded-full bg-white" aria-hidden="true">
                 <div
                   className="h-3 rounded-full bg-sky-600"
-                  style={{ width: `${Math.max(10, Math.min(100, ((recommendation.meters + 1) / 3) * 100))}%` }}
+                  style={{ width: `${Math.max(10, Math.min(100, ((recommendation.roundedMeters + 1) / 3) * 100))}%` }}
                 />
+              </div>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm">
+                  <caption className="sr-only">시작 위치 계산에 더한 항목과 거리</caption>
+                  <thead>
+                    <tr className="border-b border-sky-100 text-left text-slate-600">
+                      <th scope="col" className="py-1.5 pr-2 font-medium">항목</th>
+                      <th scope="col" className="py-1.5 text-right font-medium">더한 거리</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {recommendation.contributions.map((item) => (
+                      <tr key={item.label} className="border-b border-sky-50 last:border-0">
+                        <td className="py-1.5 pr-2">{item.label}</td>
+                        <td className="py-1.5 text-right tabular-nums">{formatOffset(item.meters)}</td>
+                      </tr>
+                    ))}
+                    <tr>
+                      <th scope="row" className="py-1.5 pr-2 text-left font-semibold">합계(반올림 전)</th>
+                      <td className="py-1.5 text-right font-semibold tabular-nums">{formatOffset(recommendation.rawMeters)}</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
             </CardContent>
           </Card>
@@ -137,14 +144,28 @@ export default function ReturnPositionCalculatorClient() {
           <Card>
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-xl">
-                <MoveRight className="h-5 w-5 text-slate-700" />
+                <MoveRight className="h-5 w-5 text-slate-700" aria-hidden="true" />
                 실행 포인트
               </CardTitle>
             </CardHeader>
             <CardContent className="space-y-3 text-sm leading-6">
               <p><strong>스플릿스텝:</strong> {recommendation.splitStep}</p>
               <p><strong>첫 목표:</strong> {recommendation.target}</p>
-              <p><strong>보정 기준:</strong> 상대가 에이스를 연속으로 만들면 반 걸음 뒤로, 세컨드서브가 짧으면 한 걸음 앞으로 이동하세요.</p>
+              <p><strong>보정 기준:</strong> 서브에 라켓이 늦게 나가거나 에이스를 연달아 내주면 반 걸음 뒤로, 세컨드 서브가 계속 짧게 오면 한 걸음 앞으로 옮기세요. 두세 게임 안에서 서너 번 받아 보고 정하는 편이 좋습니다.</p>
+              <p className="text-xs leading-5 text-muted-foreground">
+                규칙상 리시버는 자기 쪽 코트 안팎 어디에 서도 됩니다(
+                <a href={ITF_RULES_URL} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+                  ITF 2026 테니스 규칙 8, 사례 1
+                </a>
+                ). 그래서 정답 위치는 없고, 이 값은 연습에서 출발점으로 쓰는 참고용입니다.
+              </p>
+              <p className="text-xs leading-5 text-muted-foreground">
+                서브 코스 쪽 정리는{" "}
+                <Link href="/utility/serve-placement-mapper" className="underline underline-offset-2">
+                  서브 코스 매핑 가이드
+                </Link>
+                에서 볼 수 있습니다.
+              </p>
             </CardContent>
           </Card>
         </div>
