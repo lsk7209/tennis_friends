@@ -4,7 +4,7 @@ import { generatePageMetadata } from "@/lib/seo/metadata-helpers";
 export const metadata: Metadata = generatePageMetadata({
   title: "멘탈 트레이닝",
   description:
-    "경기 집중력과 침착함을 키우는 멘탈 훈련 도구입니다. 호흡법, 자신감 회복, 리셋 루틴 등을 연습하세요.",
+    "포인트 사이 리셋, NHS 안내 호흡, 서브·리턴 준비, 자기 대화, 타이브레이크 루틴 6가지를 단계대로 따라 해 보는 테니스 멘탈 연습 카드입니다. 심리 상담이나 치료를 대신하지 않습니다.",
   alternates: { canonical: "https://tennisfrens.com/utility/mental-training" },
   path: "/utility/mental-training",
   type: "website",

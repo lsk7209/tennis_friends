@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from 'react';
-import {AlertTriangle, Brain, CheckCircle2, Clock3, Sparkles} from 'lucide-react';
+import {AlertTriangle, Brain, CheckCircle2, Clock3, LifeBuoy, Sparkles} from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -19,31 +19,41 @@ interface Drill {
   cue: string;
 }
 
+const NHS_BREATHING_URL = 'https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/';
+const NHS_STRESS_URL = 'https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/';
+const KOREA_109_URL = 'https://www.korea.kr/news/policyNewsView.do?newsId=148954797';
+
 const drills: Drill[] = [
   {
     id: 'between-point-reset',
     category: 'reset',
     title: '포인트 사이 리셋',
     duration: 2,
-    summary: '실수 직후 감정을 끊고 다음 포인트 준비로 전환하는 루틴입니다.',
+    summary: '실수한 뒤 다음 포인트 준비로 넘어가는 순서를 미리 정해 두는 짧은 루틴입니다.',
     steps: ['라켓 줄을 한 번 정리합니다.', '길게 내쉬며 어깨 힘을 풉니다.', '다음 한 포인트 목표를 한 문장으로 정합니다.'],
     cue: '다음 공 하나에만 집중',
   },
   {
-    id: 'box-breathing',
+    id: 'calm-breathing',
     category: 'breathing',
-    title: '4초 박스 호흡',
-    duration: 4,
-    summary: '긴장과 심박수를 낮춰 경기 흐름을 되찾는 가장 기본적인 호흡 훈련입니다.',
-    steps: ['4초 들이마십니다.', '4초 멈춥니다.', '4초 내쉽니다.', '4초 멈춘 뒤 다시 반복합니다.'],
-    cue: '호흡 길이가 리듬을 만든다',
+    title: '천천히 세는 호흡 (NHS 안내)',
+    duration: 5,
+    summary: 'NHS가 스트레스·불안·공황에 쓰는 진정 호흡으로 소개하는 방법을 옮겼습니다. 경기 전이나 휴식 시간처럼 5분을 낼 수 있을 때 연습합니다.',
+    steps: [
+      '편하게 앉거나 서서, 억지로 하지 말고 편한 만큼 배 깊숙이 숨을 들이쉽니다.',
+      '코로 들이쉬고 입으로 내쉬어 봅니다.',
+      '천천히 고르게 들이쉬며, 도움이 되면 1부터 5까지 셉니다. 처음에는 5까지 못 가도 괜찮습니다.',
+      '숨을 부드럽게 내쉬며, 도움이 되면 다시 1부터 5까지 셉니다.',
+      'NHS 안내대로 5분 이상 반복합니다.',
+    ],
+    cue: '세는 숫자에만 주의를 둔다',
   },
   {
     id: 'serve-visual',
     category: 'focus',
     title: '서브 전 이미지 트레이닝',
     duration: 3,
-    summary: '공의 궤적과 첫 번째 타깃을 먼저 그려 두면 서브 정확도가 안정됩니다.',
+    summary: '서브 전에 토스, 첫 바운드 지점, 다음 샷까지 순서를 머릿속으로 미리 그려 보는 연습입니다.',
     steps: ['토스 높이를 머릿속으로 그립니다.', '첫 바운드 지점을 정합니다.', '서브 후 첫 샷 방향까지 연결합니다.'],
     cue: '토스-임팩트-첫 샷을 한 흐름으로',
   },
@@ -52,7 +62,7 @@ const drills: Drill[] = [
     category: 'confidence',
     title: '자신감 문장 고정',
     duration: 3,
-    summary: '흔들릴 때마다 되풀이할 문장을 미리 정해 경기 중 자기 대화를 통제합니다.',
+    summary: '흔들릴 때 되풀이할 짧은 문장을 미리 정해 두는 연습입니다.',
     steps: ['짧고 단정한 문장 하나를 고릅니다.', '서브 전과 체인지오버마다 반복합니다.', '결과가 아니라 행동 문장만 사용합니다.'],
     cue: '크게, 길게, 자신 있게',
   },
@@ -61,7 +71,7 @@ const drills: Drill[] = [
     category: 'focus',
     title: '리턴 준비 신호',
     duration: 2,
-    summary: '리턴에서 시선과 발을 동시에 준비시키는 짧은 집중 훈련입니다.',
+    summary: '리턴 직전에 볼 곳, 발 준비, 목표 코스를 한 번에 정리하는 순서입니다.',
     steps: ['상대 토스 순간에 시선을 고정합니다.', '가볍게 스플릿 스텝을 준비합니다.', '리턴 목표를 코스 하나로 단순화합니다.'],
     cue: '먼저 보고, 짧게 반응',
   },
@@ -70,7 +80,7 @@ const drills: Drill[] = [
     category: 'confidence',
     title: '타이브레이크 침착 루틴',
     duration: 5,
-    summary: '점수 압박이 높을수록 행동 루틴을 줄이고 확실한 패턴만 남기는 훈련입니다.',
+    summary: '타이브레이크에서 생각할 거리를 줄이고, 미리 정한 패턴과 포인트 사이 루틴만 남기는 연습입니다.',
     steps: ['첫 두 포인트 전략만 정합니다.', '과한 위닝샷 욕심을 버립니다.', '포인트 후 호흡과 시선 루틴을 반드시 반복합니다.'],
     cue: '공격보다 선택의 질',
   },
@@ -118,12 +128,13 @@ export default function MentalTrainingPage() {
               <Brain className="mr-2 h-4 w-4" />
               멘탈 트레이닝
             </Badge>
-            <Badge className="bg-emerald-500/20 text-emerald-200 hover:bg-emerald-500/20">경기 전 2~5분 루틴</Badge>
+            <Badge className="bg-emerald-500/20 text-emerald-200 hover:bg-emerald-500/20">2~5분 루틴 6가지</Badge>
           </div>
-          <h1 className="mt-5 text-4xl font-bold tracking-tight sm:text-5xl">경기 집중력과 침착함을 만드는 훈련</h1>
+          <h1 className="mt-5 text-4xl font-bold tracking-tight sm:text-5xl">경기 중 꺼내 쓰는 멘탈 루틴 연습</h1>
           <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-300">
-            테니스 멘탈은 추상적인 마음가짐보다 반복 가능한 행동 루틴으로 관리하는 편이 훨씬 효과적입니다.
-            아래 훈련을 골라 짧게 실행하고, 자신에게 맞는 경기용 루틴으로 고정하세요.
+            포인트 사이 리셋, 호흡, 서브·리턴 준비, 자기 대화, 타이브레이크 루틴 6가지를 카테고리별로 골라 단계대로 따라 해 보는 연습 카드입니다.
+            호흡 방법은 NHS 안내를 옮겼고, 나머지 루틴은 TennisFriends 편집 자료입니다. 효과를 약속하지 않으며 심리 상담이나 치료를 대신하지 않습니다.
+            완료 표시는 이 화면에만 남고 새로고침하면 사라집니다.
           </p>
         </section>
 
@@ -238,18 +249,19 @@ export default function MentalTrainingPage() {
                 <Progress value={completionRate} className="h-3" />
                 <div className="grid gap-3 md:grid-cols-3">
                   <div className="rounded-2xl bg-slate-50 p-4">
-                    <p className="text-sm text-slate-500">권장 빈도</p>
-                    <p className="mt-2 font-semibold text-slate-900">주 3회 이상</p>
+                    <p className="text-sm text-slate-500">연습 빈도</p>
+                    <p className="mt-2 font-semibold text-slate-900">정해진 기준 없음, 연습 날 1~2개</p>
                   </div>
                   <div className="rounded-2xl bg-slate-50 p-4">
-                    <p className="text-sm text-slate-500">실전 적용</p>
-                    <p className="mt-2 font-semibold text-slate-900">서브 전 1문장 루틴</p>
+                    <p className="text-sm text-slate-500">경기 후 기록</p>
+                    <p className="mt-2 font-semibold text-slate-900">쓴 루틴과 느낌 한 줄 메모</p>
                   </div>
                   <div className="rounded-2xl bg-slate-50 p-4">
-                    <p className="text-sm text-slate-500">추천 조합</p>
+                    <p className="text-sm text-slate-500">편집 제안 조합</p>
                     <p className="mt-2 font-semibold text-slate-900">호흡 + 포인트 리셋</p>
                   </div>
                 </div>
+                <p className="text-xs leading-5 text-slate-500">연습 빈도와 조합은 공식 권고가 아닌 TennisFriends 편집 제안입니다.</p>
               </CardContent>
             </Card>
 
@@ -259,7 +271,43 @@ export default function MentalTrainingPage() {
                 <div className="space-y-2 text-sm leading-6 text-amber-900">
                   <p className="font-semibold">사용 팁</p>
                   <p>멘탈 훈련은 길게 하는 것보다 경기 중 바로 꺼내 쓸 수 있는 문장과 행동으로 고정하는 편이 좋습니다.</p>
-                  <p>특히 흔들리는 상황에서는 새로운 기술보다 이미 익숙한 루틴 하나를 반복하는 것이 더 안정적입니다.</p>
+                  <p>경기 중에 처음 해 보는 루틴보다, 연습 때 몇 번 해 본 루틴 하나를 쓰는 편이 꺼내기 쉽습니다.</p>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="border-sky-200 bg-sky-50">
+              <CardContent className="flex gap-3 p-5">
+                <LifeBuoy className="mt-0.5 h-5 w-5 flex-shrink-0 text-sky-700" />
+                <div className="space-y-2 text-sm leading-6 text-sky-950">
+                  <p className="font-semibold">경기 긴장을 넘어 일상이 힘들 때</p>
+                  <p>
+                    이 루틴은 경기 중 긴장을 다루는 연습입니다. 스트레스가 경기 밖 생활까지 이어진다면 아래 안내를 먼저 보세요. NHS 스트레스 안내는 다음 중 하나라도 해당하면 GP(일반의)를 만나라고 합니다.
+                  </p>
+                  <ul className="list-disc space-y-1 pl-5">
+                    <li>스트레스에 대처하기가 힘들다</li>
+                    <li>스스로 해 보는 방법이 도움이 되지 않는다</li>
+                    <li>GP를 통해 전문가에게 연결되기를 원한다</li>
+                  </ul>
+                  <p>
+                    NHS는 응급은 아니지만 급하게 도움이 필요하면 NHS 111에 연락하거나 급한 GP 진료를 요청하고, 본인이나 아는 사람에게 즉시 도움이 필요하거나 스스로를 심하게 해쳤다면(예: 약물 과다 복용) 999에 전화하거나 응급실로 가라고 안내합니다. 이때 직접 운전해서 가지 말고 다른 사람에게 데려다 달라고 하거나 구급차를 부르라고 합니다. 한국에서는 진료가 필요하면 가까운 병원이나 정신건강의학과를, 위급하면 119나 가까운 응급실을 이용하세요.{" "}
+                    <a href={NHS_STRESS_URL} target="_blank" rel="noopener noreferrer" className="underline">
+                      NHS 원문
+                    </a>
+                  </p>
+                  <p>
+                    정책브리핑(2025년 11월 18일)에 따르면 자살예방 상담전화 109는 24시간 운영되고 모든 전화는 비밀이 보장되며, 가족이나 친구에게 말하지 못하는 고민이나 우울감을 털어놓을 수 있습니다.{" "}
+                    <a href={KOREA_109_URL} target="_blank" rel="noopener noreferrer" className="underline">
+                      정책브리핑 원문
+                    </a>
+                  </p>
+                  <p className="text-xs text-sky-800">
+                    호흡 방법 출처:{" "}
+                    <a href={NHS_BREATHING_URL} target="_blank" rel="noopener noreferrer" className="underline">
+                      NHS 스트레스 호흡 안내
+                    </a>
+                    . 모든 출처는 2026년 12월 확인.
+                  </p>
                 </div>
               </CardContent>
             </Card>

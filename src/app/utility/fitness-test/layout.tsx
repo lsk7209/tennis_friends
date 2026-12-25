@@ -4,7 +4,7 @@ import { generatePageMetadata } from "@/lib/seo/metadata-helpers";
 export const metadata: Metadata = generatePageMetadata({
   title: "테니스 피트니스 테스트",
   description:
-    "테니스에 필요한 체력 요소를 측정하고 종합 점수를 확인하세요. 심폐지구력, 근력, 민첩성 등을 점검합니다.",
+    "사이드 셔플, 20m 스프린트, 랠리 지속 시간, 푸시업, 제자리 점프, 한 발 균형 기록을 직접 재어 입력하면 편집 기준점 대비 0~100점으로 바꿔 보여 주는 기록 비교 도구입니다. 공식 체력 등급이나 의학적 평가가 아닙니다.",
   alternates: { canonical: "https://tennisfrens.com/utility/fitness-test" },
   path: "/utility/fitness-test",
   type: "website",

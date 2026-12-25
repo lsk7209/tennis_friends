@@ -19,7 +19,7 @@ walk(utilityRoot);
 assert.equal(resultPages.length, 9, "result-page inventory drifted");
 for (const file of resultPages) {
   const source = fs.readFileSync(file, "utf8");
-  const hrefs = [...source.matchAll(/href=["'](\/[^"']*)["']/gu)].map((match) => match[1]);
+  const hrefs = [...source.matchAll(/(?:href|actionHref)=["'](\/[^"']*)["']/gu)].map((match) => match[1]);
   assert.ok(source.includes("UtilityResultLinks") || hrefs.length > 0, `${file} has no contextual next action`);
   assert.doesNotMatch(source, /(?:page|step)\s*break|강제\s*분할/iu, `${file} adds forced content splitting`);
   for (const href of hrefs) {

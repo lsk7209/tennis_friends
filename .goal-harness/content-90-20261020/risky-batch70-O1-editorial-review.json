@@ -1,0 +1,171 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T14:33:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/nutrition-guide/test, /utility/nutrition-guide/result, /blog/tournament-day-food-guide (author proposal /home/claude/batch70/proposal-O.json, applied in working tree)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음(2026-12-25 KST, 도구가 보여 준 저장본 시각 2026-12-24 UTC): Mayo Clinic 'Eating and exercise: 5 tips to maximize your workouts'(본문 전체 요점·인용 문장 확인; 도구가 전문 그대로 재현은 거절했으나 개별 문장 인용으로 확인), NHS 'The Eatwell Guide', NHS 'Water, drinks and your health'(카페인 팁 포함). 저장소에서 page.tsx/layout.tsx 4개, NoIndexLayout, AccessibleErrorState, audit-next-action-links.mjs·audit-utility-data-integrity.mjs diff, part26 항목, blog-posts.js seed diff, /utility/nutrition-guide·/utility/hydration-planner 페이지, 원장 상태를 읽었다. 열지 못한 출처 없음.",
+  "items": [
+    {
+      "route": "/utility/nutrition-guide/test",
+      "contentHash": "bc10251bbbeef399f741fff0f47d1cfd573d109453cbed86a70d6ade31843046",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 100,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제공 종료 사실과 이유(개인에게 믿을 수 있는 계획을 만들 수 없음)를 한 문장으로 솔직하게 밝히고, 체중 입력·체중 감량 목표·칼로리·보충제 내용이 페이지와 메타데이터 어디에도 남아 있지 않다.",
+        "layout.tsx가 NoIndexLayout의 robots(index:false, follow:true, googleBot 동일)를 그대로 펼치고 제목·설명도 종료 사실만 담아 진실하다.",
+        "유일한 이동 링크가 승인된 /utility/nutrition-guide이며, 그 페이지가 실제로 NHS Eatwell 기반 평소 식사 기본과 1~4회차 경기 전후 식사 기록표를 담고 있음을 저장소에서 확인했다.",
+        "h1과 section aria-labelledby, Button asChild로 감싼 Link 구조가 단순하고 접근 가능하다."
+      ],
+      "deductions": [],
+      "sources": [
+        {
+          "id": "nhs-eatwell",
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/",
+          "official": true,
+          "checkedAt": "2026-12-25T14:33:00+09:00",
+          "claims": [
+            "'NHS 균형 식사 안내를 바탕으로 한 평소 식사 기본'이라는 안내 대상 페이지 설명의 근거 문서",
+            "질환·특별한 식이 요구가 있으면 등록 영양사와 상의하라는 안내 방향(원문: Anyone with special dietary requirements or medical needs might want to check with a registered dietitian)"
+          ]
+        },
+        {
+          "id": "repo-nutrition-guide",
+          "url": "/utility/nutrition-guide (src/app/utility/nutrition-guide/page.tsx, 저장소 내부 확인)",
+          "official": false,
+          "checkedAt": "2026-12-25T14:33:00+09:00",
+          "claims": [
+            "안내 대상 페이지가 NHS 기반 평소 식사 기본과 경기 전후 식사 기록표(1~4회차)를 담고 있음",
+            "대상 페이지 원장 상태 approved"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "건강 수치·의학적 주장은 없다. '음식 알레르기가 있다면 담당 의료진이나 등록 영양사와 상의'는 NHS 문장을 조금 넓힌 편집 권고지만 출처에 돌리지 않았고 더 조심하는 방향이라 감점하지 않았다.",
+        "HTTP 200 + noindex 종료 페이지 방식은 브리프 지시와 일치한다. 리디렉션 여부는 편집 판단 밖이다.",
+        "src/lib/nutritionGuide.ts는 이제 아무 데서도 import하지 않는다(통합 단계에서 정리 가능). part5-scheduled.ts의 /utility/nutrition-guide/test 링크는 part26 항목이 덮어써 렌더되지 않는다.",
+        "audit-indexability-boundaries는 통과한다(NoIndexLayout 문자열 유지)."
+      ]
+    },
+    {
+      "route": "/blog/tournament-day-food-guide",
+      "contentHash": "33643d78a1a0375dca42e96f4b430bec0c9bd4586e1bce36b0cc73dcac9d5cd4",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Mayo Clinic에 돌린 문장(큰 식사 최소 3~4시간 전, 작은 식사·간식 약 1~3시간 전, 아침 운동은 최소 1시간 전 아침 마치기, 1시간 안이면 가볍게, 대부분 직전·운동 중 작은 간식 가능·핵심은 몸의 느낌, 60분 미만은 에너지는 더하지 않지만 배고픔은 막음, 60분 초과 시 탄수화물이 '도움이 될 수 있음'과 스포츠음료, 운동 뒤 가능하면 2시간 안·2시간 넘으면 간식, 처음 먹는 음식·음료와 속 불편, 사람마다 다름, slow-moving or lightheaded, 간식·운동 후 음식 예시, 2023년 12월 21일 게시)이 모두 원문에 있음을 직접 확인했다.",
+        "ACSM 수분 수치(전 2~3시간 동안 2~3컵 473~710ml, 중 15~20분마다 1/2~1컵 118~237ml·체격과 날씨에 맞춰 조정, 뒤 줄어든 체중 1파운드(0.5kg)마다 2~3컵)가 원문 조건 그대로이며 '참고치이며 꼭 채워야 하는 목표가 아님'으로 명시되어 목표 수치로 오해될 여지가 없다.",
+        "NHS 물·음료 문장(정부 권장 6~8컵, This is just a guide, 물·저지방 우유·차·커피 포함 당이 적은 음료, 더운 환경·오랜 신체활동 시 더, 맑은 연노란색 소변, 주스·스무디 하루 150ml 한 잔·식사와 함께, 카페인 적당히·사람마다 민감도 다름)과 Eatwell 문장(전분 탄수화물 바탕·통곡물, 과일·채소 하루 적어도 5회분, 단백질·유제품 또는 대체품, 하루나 일주일 단위 균형, 등록 영양사 확인)이 원문과 일치한다. 스포츠음료 문장을 NHS에 돌리지 않은 점도 정확하다.",
+        "보충제 조언이 없고(FAQ는 '다루지 않음, 의사·약사·영양사와 상의'만), 칼로리 목표·체중 감량 프레임도 없다.",
+        "Mayo 칸과 편집부 예시 칸을 표 캡션과 열 제목으로 분리하고, 대기 시간 판단 순서·기록표·멈춤 기준 중 편집부 권고를 명시해 출처 귀속이 투명하다. 편집 예시(10시 경기→6~7시 아침, 8시 경기→7시 전 아침 마침)는 Mayo 기준과 산술적으로 맞는다.",
+        "내부 링크는 원장 approved인 /utility/nutrition-guide와 /utility/hydration-planner 둘뿐이며, 수분 플래너 설명(물 양 어림 + 열사병 119 신고 신호)과 영양 가이드 설명(4회분 기록표)이 실제 페이지와 일치한다. 확인되지 않은 대한스포츠의학회 링크와 /test 링크가 제거되었다.",
+        "summary·highlight·FAQ·카드(seed 제목·요약·태그)가 본문과 일치하고, faq 필드만 쓰고 본문에 인라인 FAQ가 없어 중복 렌더가 없다(audit-article-faq-presentation 통과). 표는 caption과 scope를 갖췄다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'멈추고 상담해야 할 때' 첫 번째 항목",
+          "reason": "NHS Eatwell에 돌린 문장('특별한 식이 요구나 의학적 필요가 있는 사람은 등록 영양사와 확인해 볼 수 있다') 바로 뒤에 같은 항목 안에서 '당뇨처럼 식사 시간이 중요한 질환이 있거나 약을 먹고 있다면 담당 의료진과 미리 상의'가 이어지는데, NHS 원문에는 당뇨·약 언급이 없다. 다른 항목은 '(편집부 권고)'를 달았는데 이 문장만 표시가 없어 NHS 안내로 읽힐 수 있다.",
+          "fix": "두 번째 문장 끝에 '(편집부 권고)'를 붙이거나 별도 항목으로 분리한다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'멈추고 상담해야 할 때' 두 번째 항목(어지러움)",
+          "reason": "'경기 중 어지럽거나 평소와 다른 느낌이 들면 멈추고 쉬고, 가라앉지 않거나 반복되면 의료진과 상담'만 있고, 쓰러지거나 의식이 흐려지는 등 즉시 119가 필요한 경우를 이 목록에서 구분하지 않는다. 더운 날 열사병 신호는 수분 플래너 링크로 안내하지만, 멈춤 목록만 읽는 독자에게는 응급 여부 판단 기준이 빠져 있다.",
+          "fix": "이 항목에 '의식이 흐려지거나 쓰러지는 등 열사병이 의심되면 바로 119에 신고하세요(수분 플래너의 119 신고 신호 참고)'처럼 열린 공식 출처(질병관리청 등)를 확인한 문장이나 수분 플래너 링크를 덧붙인다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "mayo-eating-exercise",
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045506",
+          "official": true,
+          "checkedAt": "2026-12-25T14:33:00+09:00",
+          "claims": [
+            "큰 식사 최소 3~4시간 전, 작은 식사·간식 약 1~3시간 전",
+            "아침 운동은 최소 1시간 전 아침 마치기, 1시간 안이면 가벼운 식사",
+            "대부분 직전·운동 중 작은 간식 가능, 핵심은 몸의 느낌; 60분 미만은 에너지는 더하지 않지만 배고픔 예방",
+            "60분 초과 시 탄수화물 음식·음료가 도움이 될 수 있음, 스포츠음료 시도",
+            "운동 뒤 가능하면 2시간 안 탄수화물+단백질, 식사가 2시간 넘게 남으면 간식",
+            "너무 많이 먹으면 slow-moving, 너무 적으면 에너지 부족; 먹지 않으면 slow-moving or lightheaded",
+            "처음 먹는 음식·음료는 속 불편 위험",
+            "everyone is different, 경험에 맞춰 습관 정하기",
+            "간식·운동 후 음식 예시",
+            "ACSM 수분 참고치와 체격·날씨 조정",
+            "게시일 2023-12-21"
+          ]
+        },
+        {
+          "id": "nhs-eatwell",
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/",
+          "official": true,
+          "checkedAt": "2026-12-25T14:33:00+09:00",
+          "claims": [
+            "전분 탄수화물 바탕·통곡물",
+            "과일·채소 하루 적어도 5회분",
+            "콩류·생선·달걀·고기 등 단백질, 유제품 또는 대체품",
+            "하루나 일주일에 걸친 균형",
+            "특별한 식이 요구·의학적 필요 시 등록 영양사 확인(마지막 검토 2022-11-29)"
+          ]
+        },
+        {
+          "id": "nhs-water-drinks",
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/",
+          "official": true,
+          "checkedAt": "2026-12-25T14:33:00+09:00",
+          "claims": [
+            "정부 권장 하루 6~8컵, This is just a guide",
+            "물·저지방 우유·차·커피 포함 당이 적은 음료 모두 포함",
+            "더운 환경·오랜 신체활동 시 더 필요할 수 있음",
+            "맑은 연노란색 소변",
+            "주스·스무디 하루 최대 작은 잔 하나(150ml), 식사와 함께",
+            "카페인 적당히, 사람마다 민감도 다름",
+            "스포츠·에너지 음료 언급 없음(본문도 NHS에 돌리지 않음); 마지막 검토 2023-05-17, 다음 검토 예정 2026-05-17로 표시"
+          ]
+        },
+        {
+          "id": "repo-internal-links",
+          "url": "/utility/nutrition-guide, /utility/hydration-planner (저장소 및 docs/editorial/content-quality-ledger.json 확인)",
+          "official": false,
+          "checkedAt": "2026-12-25T14:33:00+09:00",
+          "claims": [
+            "두 내부 링크 모두 원장 approved",
+            "수분 플래너가 물 양 어림과 열사병 119 신고 신호를 안내함",
+            "영양 가이드에 1~4회차 경기 전후 식사 기록표가 있음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "Mayo 'slow-moving'을 본문은 '몸이 무겁게 느껴질 수 있고', FAQ는 '처지거나'로 옮겼다. 의미 차이가 작아 감점하지 않았다.",
+        "'체중을 재지 않는다면 NHS의 소변 색 기준을 함께 보세요'는 NHS의 하루 전체 기준을 운동 뒤 보충 점검에 겹쳐 쓴 것이다. '함께 보세요'로 표현해 NHS가 운동 뒤 기준을 말했다고 주장하지 않으므로 감점하지 않았다.",
+        "Mayo 원문은 'Think about keeping a journal to see how your body reacts to meals and snacks'라고 기록을 권한다. 기록표를 '편집부 양식'으로 둔 것은 정확하지만, 이 문장을 근거로 덧붙이면 출처가 더 탄탄해진다(선택).",
+        "NHS 물·음료 페이지는 다음 검토 예정일(2026-05-17)이 지났다고 표시되어 있으나 현재 게시 중인 공식 페이지이며 인용 내용은 그대로다.",
+        "본문에 '경기 중 어지러우면 그날 경기를 멈추라'는 편집 권고는 출처에 돌리지 않았고 기준을 좁히거나 넓힌 출처 문장이 없어 거부권 사유는 아니다.",
+        "part5-scheduled.ts 템플릿 항목은 그대로 두었고, blog-content/index.ts가 PART26을 마지막에 펼치므로 새 항목이 렌더된다. seed의 date/scheduledAt/category는 유지되고 updatedAt만 추가되었다."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T14:33:00+09:00",
+  "postReviewEdits": []
+}
