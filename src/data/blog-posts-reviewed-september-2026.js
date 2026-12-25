@@ -323,7 +323,7 @@ export const reviewedSeptember2026Posts = [
     "id": "a019",
     "slug": "hot-weather-match-water-prep",
     "title": "더운 날 경기 시간표에 맞춰 물 준비를 확인하는 법",
-    "excerpt": "오후 경기라 물을 챙겼는데, 현장에서는 오전부터 접수하고 야외에서 순서를 기다려야 할 수 있습니다. 물병을 가방에 넣은 것은 확인했지만 언제까지 머무는지, 비었을 때 어디서 보충하는지, 기다리는 동안 더위를 피할 곳이 있는지는 아직 모르는 상태입니다. 물 준비는 물병의 개수만으로 끝나지 않습니다.",
+    "excerpt": "물병을 챙긴 것과 현장에서 물을 채우고 더위를 피할 수 있는 것은 다른 문제입니다. 머무는 시간, 급수 장소, 그늘, 호출 방법을 출발 전에 확인하는 표와 멈춤·119 기준을 정리했습니다(2026년 12월 25일 확인).",
     "badge": "예약 글",
     "category": "경기 준비",
     "date": "2026-09-18",
@@ -331,11 +331,8 @@ export const reviewedSeptember2026Posts = [
     "readTime": "7분",
     "badgeColor": "bg-sky-100 text-sky-800 dark:bg-sky-900 dark:text-sky-300",
     "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
-    "tags": [
-      "더운 날",
-      "경기 시간표",
-      "물 준비"
-    ]
+    "tags": ["더운 날", "대회 준비", "물 준비", "온열질환"],
+    "updatedAt": "2026-12-25T23:30:00+09:00"
   },
   {
     "id": "a020",

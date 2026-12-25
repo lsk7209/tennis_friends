@@ -1,0 +1,632 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T08:04:08+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/tennis-hot-weather-performance, /blog/tennis-hydration-electrolyte-guide, /blog/aw-226-record, /blog/hot-weather-match-water-prep, /blog/alcaraz-vs-sinner-analysis",
+  "sourceAccess": "WebFetch로 직접 다시 연 자료: 질병관리청 국가건강정보포털 폭염(cntnts_sn=3848, 두 차례), NHS Heat exhaustion and heatstroke, NHS Dehydration(긴급·응급 박스 원문 두 차례), CDC Heat and Athletes, CDC NIOSH Heat Stress Recommendations, USTA Hydration Matters, 니토 ATP 파이널스 맞대결 페이지, ATP 빅 타이틀(2026-11-22)·연말 랭킹(2026-11-23)·몬테카를로 2026 결승·2025 라이벌 정리·2025 윔블던 결승·시너 2026 시즌 정리 기사, 롤랑가로스 2025 결승 기사. 열지 못한 것: USTA 페이지의 링크된 PDF(본문 근거로 쓰이지 않음). 일부 페이지는 WebFetch 저장본(2026-11-26~12-25 수집)으로 읽었습니다.",
+  "items": [
+    {
+      "route": "/blog/tennis-hot-weather-performance",
+      "contentHash": "7ac3c28b480c9f3f3557ea4cfa21dafde313d905732ec8f824f62216b2452be9",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "vetoes": [],
+      "strengths": [
+        "NHS 열사병 999 8항목과 열탈진 신호·처치 4단계를 원문과 대조했을 때 빠짐 없이 옮겼고, 30분 기준을 '기다리는 시간이 아니라 처치하며 지켜보는 시간'으로 풀어 오해를 줄였습니다.",
+        "질병관리청의 '의식 저하·땀 없음이면 물을 먹이지 말고 즉시 119', '의식이 뚜렷할 때만 물' 문장이 정확하게 반영됐습니다.",
+        "출처 원칙과 편집부 적용 예를 표에서 칸으로 분리해, 무엇이 공식 안내이고 무엇이 제안인지 분명합니다.",
+        "효과 약속과 근거 없는 경기력 단정을 제거했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "시간대 안내(요약·본문·FAQ·참고 자료)",
+          "reason": "질병관리청 페이지에서 '가장 더운 시간대(오후 2~5시)의 외출과 활동을 피하라'는 문장은 취약계층 대상이고, 일반 권고는 '가장 더운 시간에 활동 강도를 낮추고, 폭염경보 발령 시 오후 2~5시 옥외활동 중지'입니다. 본문은 이를 모든 사람 대상 일반 권고처럼 옮겼습니다.",
+          "fix": "'질병관리청은 가장 더운 시간에는 활동 강도를 낮추고, 폭염경보가 내려지면 오후 2~5시 옥외활동을 멈추라고 안내합니다(취약계층은 이 시간대 외출·활동 자체를 피하라고 함)'처럼 조건을 살려 고치세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "열사병 119 목록 6번째 항목",
+          "reason": "NHS 원문은 'confusion and lack of coordination'(혼란과 협응 저하)인데 '혼란스러워하거나 몸을 제대로 가누지 못한다'로 and를 or로 바꿨습니다. 안전 쪽으로 넓힌 것이지만 원문 기준을 그대로 옮기지 않았습니다.",
+          "fix": "'혼란스러워하고 몸을 제대로 가누지 못한다'로 원문 접속을 지키고, 혼란·의식 저하만으로도 119가 필요하다는 질병관리청 기준(의식저하 시 119)을 별도 문장으로 두세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 – NHS Dehydration 항목",
+          "reason": "참고 자료 설명에 '서둘러 진료 기준과 999 기준'을 근거로 적었지만 본문에는 해당 목록이 없어, 독자가 출처 설명과 본문을 맞춰 볼 수 없습니다.",
+          "fix": "본문에 쓰지 않은 항목은 참고 자료 설명에서 빼거나, 탈수 진료 기준은 수분 가이드 글로 연결한다고 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "1. 경기 시간부터 고르기 마지막 문단",
+          "reason": "'기상청 예보나 특보를 확인하세요'라고만 하고 어디서 무엇(폭염주의보·경보)을 보는지 안내가 없어 바로 실행하기 어렵습니다.",
+          "fix": "기상청 공식 폭염특보 페이지 링크와 '폭염경보면 질병관리청 안내대로 오후 2~5시 옥외활동 중지'를 연결해 주세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3. 코트에서 할 일 표",
+          "reason": "하드코트·실외 대기 등 테니스 고유 상황을 다룬 공식 자료가 없어 적용 예가 일반 운동 안내 수준에 머뭅니다.",
+          "fix": "USTA 등 테니스 기관의 더위 안내를 한 건 확인해 테니스 고유 장면(체인지오버, 복식 대기)을 근거와 함께 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "4장 열탈진 신호 목록",
+          "reason": "NHS의 'cramps in the arms, legs and stomach'를 '경련'으로만 옮겨, 바로 아래 열사병 목록의 '발작(경련 발작)'과 혼동될 수 있습니다.",
+          "fix": "'팔·다리·배의 근육 경련(쥐)'으로 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kdca-heat",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "활동 시작 전 약 2컵(1/2리터), 활동 중 매 20분마다 한 컵",
+            "의식 저하·땀이 나지 않는 등 열사병 의심 시 물을 먹이지 말고 즉시 119",
+            "응답이 명료하고 의식이 뚜렷할 때만 물, 의식 없으면 질식 위험",
+            "그늘·냉방 실내로 이동, 옷을 벗기고 물 뿌리고 부채질",
+            "가장 힘든 육체 활동은 가장 시원한 시간대(오후 2~5시 외출·활동 피하기 문장은 취약계층 대상, 폭염경보 시 오후 2~5시 옥외활동 중지)",
+            "업데이트 2026-08-03"
+          ]
+        },
+        {
+          "id": "nhs-heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "열탈진 신호 9개와 피부색 주석",
+            "처치 4단계, 30분, 111",
+            "999 열사병 8항목",
+            "기다리는 동안 젖은 천·부채질·회복 자세·CPR",
+            "예방: 오전 11시~오후 3시 햇볕 피하기, 격한 운동 피하기, 밝고 헐렁한 옷",
+            "검토 2026-05-28, 다음 2029-05-28"
+          ]
+        },
+        {
+          "id": "cdc-athletes",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "평소보다 더 마시고 갈증을 기다리지 않기",
+            "이른·늦은 시간 연습",
+            "천천히 시작",
+            "헐렁하고 가볍고 밝은 옷",
+            "근육 경련은 초기 신호일 수 있음",
+            "faint or weak이면 모든 활동 멈추고 시원한 곳으로",
+            "동료 서로 살피기",
+            "검토 2024-06-25"
+          ]
+        },
+        {
+          "id": "nhs-dehydration",
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "official": true,
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "탈수 증상 8개(목마름, 두통·어질함, 짙은 노란색·강한 냄새 소변, 소변 횟수 감소, 어지럼, 피곤함, 입·입술·혀 마름, 눈 꺼짐)",
+            "소변이 옅은 색, 더운 날·운동 때 더 마시기, 물·설탕 없는 묽은 음료, 약사 경구 수분 보충 용액",
+            "urgent GP/111 6항목(대천문 함몰 포함), 999/A&E 5항목, 쇼크, 운전 금지, 약 챙기기",
+            "검토 2026-05-01, 다음 2029-05-01"
+          ]
+        }
+      ],
+      "reviewNotes": "NHS 열사병 999 8항목, 열탈진 9신호·4단계 처치, 질병관리청 물 금지·119 문장은 원문과 대조해 빠짐 없이 맞았습니다. CDC 'faint or weak'를 '어지럽거나 힘이 빠지면'으로 옮긴 것은 허용 범위로 보되 '기절할 것 같거나'가 더 정확합니다. 1kg≈1리터, 1컵≈240ml, 6컵≈1.4리터는 편집부 환산으로 표시돼 있습니다. 이 페이지에는 탈수 111/999 목록이 없어 수분 계열 다른 글의 목록 축소 문제는 해당되지 않습니다. 내부 링크(/blog/tennis-hydration-electrolyte-guide, /blog/aw-140-tennis-guide, /utility/hydration-planner) 존재 확인. 히어로는 밝은 배경 slate-950 글자, CTA는 slate-900에 흰 글자로 대비 충분.",
+      "total": 94,
+      "verdict": "PASS",
+      "reviewedAt": "2026-12-26T07:45:50+09:00"
+    },
+    {
+      "route": "/blog/alcaraz-vs-sinner-analysis",
+      "contentHash": "006f067e7106ce91ca4f13a2b7f5c0a0f76be2a76f427cd0882e800725b197e5",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "vetoes": [],
+      "strengths": [
+        "맞대결 17경기 표의 연도·대회·라운드·승자·점수를 니토 ATP 파이널스 공식 맞대결 페이지와 한 줄씩 대조해 모두 일치했고, 2025 롤랑가로스 5세트 7-6(10-2) 표기 차이와 코트 칸 추정을 본문에서 투명하게 밝혔습니다.",
+        "코트별(하드 7-3, 클레이 3-2, 잔디 0-2)·그랜드슬램(4-2)·결승(5-4) 집계를 직접 다시 세어 맞았고 편집부 계산으로 표시했습니다.",
+        "빅 타이틀 7·1·9 대 5·2·10, 투어 결승 30-9, 2026 연말 랭킹(즈베레프 1·시너 2·알카라스 3), 시너 44승 3패·타이틀 6개·무릎 부상 시즌 종료를 날짜 있는 ATP 기사로 확인했습니다.",
+        "윔블던 범실 8-13이 2세트 문단 수치라는 점, 몬테카를로 기사에 시너 범실 수가 없다는 점까지 한정해 과장 없이 전술 해석을 편집부 관찰로 분리했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "4. 동호인이 가져갈 연습 3번",
+          "reason": "'듀스 코트에서 바깥으로 휘는 슬라이스 서브'는 오른손잡이 기준이며 왼손잡이에게는 방향이 반대인데 이를 밝히지 않았습니다.",
+          "fix": "'(오른손잡이 기준, 왼손잡이는 애드 코트에서 같은 효과)'를 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3. 결승 장면에서 본 차이",
+          "reason": "전술 해석이 기사 문장 몇 개에 한정돼 2025 US오픈·ATP 파이널스 결승 등 다른 큰 경기의 장면은 다루지 않습니다.",
+          "fix": "US오픈 결승 공식 기사 한 건을 확인해 같은 방식(기사 수치 + 편집부 해석)으로 한 문단 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "3장 2025 윔블던 결승 문단",
+          "reason": "한 문단에 수치·한정·해석이 길게 이어져 읽기 어렵습니다.",
+          "fix": "기사 사실과 편집부 해석을 두 문단으로 나누세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-h2h",
+          "url": "https://www.nittoatpfinals.com/en/scores-centre/head-to-head/singles/a0e2/s0ag",
+          "official": true,
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "17경기 목록·점수·라운드, 알카라스 10승 7패, 윔블던·베이징 코트 표시 없음, 2025 RG 5세트 76(2)"
+          ]
+        },
+        {
+          "id": "atp-big-titles",
+          "url": "https://www.atptour.com/en/news/alcaraz-nitto-atp-finals-2026-big-titles",
+          "official": true,
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "2026-11-22, 알카라스 GS7·파이널스1·M1000 9, 시너 GS5·파이널스2·M1000 10, 둘 다 빅 타이틀 17, 투어 결승 30-9"
+          ]
+        },
+        {
+          "id": "atp-ye-rankings",
+          "url": "https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release",
+          "official": true,
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "2026-11-23 발표, 즈베레프 1위·시너 2위·알카라스 3위"
+          ]
+        },
+        {
+          "id": "atp-mc-2026",
+          "url": "https://www.atptour.com/en/news/alcaraz-sinner-monte-carlo-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "2026-04-12, 시너 7-6(5) 6-3, 첫 서브 51% 시즌 최저, 알카라스 범실 45, 바람, 맞대결 시너 7-10, 클레이 시너 2-3"
+          ]
+        },
+        {
+          "id": "atp-rivalry-2025",
+          "url": "https://www.atptour.com/en/news/best-of-2025-rivalries-alcaraz-sinner",
+          "official": true,
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "2025년 결승 6회 알카라스 4승, 로마 듀스 코트 슬라이스 서브, 위너 19-7"
+          ]
+        },
+        {
+          "id": "rg-2025-final",
+          "url": "https://www.rolandgarros.com/en-us/article/rg2025-mens-final-sinner-alcaraz",
+          "official": true,
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "2025-06-08, 7-6(10-2), 5시간 29분, 오픈 시대 RG 최장·메이저 결승 두 번째, 4세트 3-5 서브 게임 챔피언십 포인트 3개 세이브, 첫 2세트 열세 역전"
+          ]
+        },
+        {
+          "id": "atp-wimbledon-2025",
+          "url": "https://www.atptour.com/en/news/alcaraz-sinner-wimbledon-2025-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "2025-07-13, 4-6 6-4 6-4 6-4, 3시간 4분, 알카라스 포핸드 쪽 공략, 2세트 범실 8-13, 4세트 첫 서브 포인트 88%, 알카라스 초반 시너 포핸드 공략·드롭샷"
+          ]
+        },
+        {
+          "id": "atp-sinner-2026",
+          "url": "https://www.atptour.com/en/news/sinner-2026-season-recap",
+          "official": true,
+          "checkedAt": "2026-12-26T07:45:50+09:00",
+          "claims": [
+            "2026-10-07, 44승 3패, 타이틀 6개, 무릎 부상 치료로 시즌 종료"
+          ]
+        }
+      ],
+      "reviewNotes": "정적 page.tsx 없이 part5-scheduled.ts featuredArticleOverrides 항목이 /blog/[slug]로 렌더링됩니다. 승인된 선수 데이터(male.ts: 알카라스 GS7·M1000 9·타이틀 30, 시너 GS5·M1000 10·파이널스 2·타이틀 30)와 모순 없음. 내부 링크(/players/carlos-alcaraz, /players/jannik-sinner, /blog/carlos-alcaraz, /blog/jannik-sinner, /utility/opponent-analyzer, /utility/match-video-review-template) 존재 확인. LOW_QUALITY_BLOG_SLUGS에 있어 noindex(채점과 무관). 별명·사적 정보·장비 주장 없음.",
+      "total": 97,
+      "verdict": "PASS",
+      "reviewedAt": "2026-12-26T07:45:50+09:00"
+    },
+    {
+      "route": "/blog/tennis-hydration-electrolyte-guide",
+      "contentHash": "080c28ccc57a9432b6b93208a241847268ca2b51c9dbb9a967408881af81a283",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 탈수 서둘러 진료 6항목과 999 5항목, NHS 열사병 999 8항목이 원문 항목 수와 접속 그대로 옮겨져 진료·119 판단 기준이 줄거나 좁혀진 곳이 없습니다.",
+        "USTA 땀 양 측정법을 1시간이 아닌 연습에도 쓰도록 시간당 환산과 가상의 예시를 넣고, 마신 양을 더하는 부분이 편집부 근사임을 밝혔습니다.",
+        "전해질 음료가 나오는 상황을 출처별 표로 나누고 NIOSH가 작업자 대상임을 명시해 과장된 섭취 권고가 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "열탈진 신호가 보이면 > 30분 기준 문단",
+          "reason": "NHS는 열탈진을 처치하기 어렵거나 조언이 필요하면 'Get help from NHS 111 now'(지금 바로)라고 하는데, 본문은 '진료나 상담을 받으세요'로만 옮겨 서두름의 정도가 빠졌습니다. 바로 뒤에 열사병 신호 시 즉시 119 문장이 있어 거부권까지는 아니지만 원문 기준을 그대로 옮기지 않았습니다.",
+          "fix": "'처치하기 어렵거나 조언이 필요하면 바로 진료나 상담을 받으세요(영국 기준 지금 바로 NHS 111)'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "열사병이 의심되면 > 구급대를 기다리는 동안 문단; 열탈진 처치 2번",
+          "reason": "'의식을 잃으면 회복 자세로 눕히고 … 심폐소생술을 시작합니다'가 질병관리청 문장 바로 뒤에 이어져 질병관리청 안내처럼 읽히지만, 질병관리청 페이지에는 회복 자세·심폐소생술 문장이 없고 NHS 열사병 페이지에 있습니다. 또 열탈진 처치 2번의 '땀으로 잃은 염분을 보충하는'은 NHS 원문(isotonic sports drink or oral rehydration powder)에 없는 설명입니다.",
+          "fix": "회복 자세·호흡·맥박·CPR 문장 앞에 'NHS는'을 붙이고, 처치 2번은 'NHS는 물을 충분히 주거나 등장성 스포츠음료, 물에 타는 수분 보충 분말을 주라고 합니다'로 원문대로 줄이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "2. 전해질은 언제 생각하나 > 출처별 표",
+          "reason": "표가 '출처가 말하는 것'을 모았다고 하지만, 같은 글이 인용하는 질병관리청 페이지의 '다량의 땀을 흘렸을 경우 스포츠 음료, 1% 식염수' 및 '의식이 뚜렷할 때에만 시원한 물이나 이온음료로 수분과 염분 보충' 문장이 빠져 있습니다.",
+          "fix": "질병관리청 행을 추가해 '온열질환 처치 맥락에서 많은 땀을 흘렸을 때 스포츠음료·1% 식염수, 의식이 뚜렷할 때만 이온음료'라고 적으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-dehydration",
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "official": true,
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "탈수 신호 8가지",
+            "소변이 옅은 색이 될 만큼 마시기, 더운 날·운동 때 더 마시기",
+            "서둘러 진료(GP·111) 6항목(대천문 함몰, 짙은 노란색 소변·기저귀 포함)",
+            "999 5항목(빠른 호흡, 평소보다 졸림 포함), 쇼크, 직접 운전 금지, 약 챙기기",
+            "2026-05-01 검토"
+          ]
+        },
+        {
+          "id": "nhs-heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "열탈진 신호 9개와 처치",
+            "30분 기준",
+            "111 기준(Get help from NHS 111 now)",
+            "열사병 999 8항목('confusion and lack of coordination')",
+            "기다리는 동안: 젖은 천·부채질·회복 자세·CPR, Do not drive yourself to A&E",
+            "예방: 오전 11시~오후 3시 햇볕 피하기",
+            "2026-05-28 검토"
+          ]
+        },
+        {
+          "id": "kdca-heat",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "활동 전 약 2컵(1/2리터), 활동 중 20분마다 한 컵, 갈증 기다리지 않기",
+            "가장 힘든 활동은 가장 시원한 시간대, 가장 더운 시간에는 강도 낮추고 더 자주 휴식",
+            "폭염경보: 야외행사·활동 금지, 장시간 활동 피하기, 오후 2~5시 옥외활동 중지",
+            "취약계층: 오후 2~5시 외출·활동 피하고 시원한 실내에 머무르기",
+            "열사병 의심 시 물을 먹이지 말고 즉시 119",
+            "부르는 말에 응답이 명료하고 의식이 뚜렷할 때에만 물",
+            "휴식을 위해 그늘 또는 통풍이 잘되는 장소 마련",
+            "응급조치: 그늘·냉방 실내로 이동, 옷 벗기고 물 뿌리고 부채",
+            "2026-08-03 업데이트"
+          ]
+        },
+        {
+          "id": "usta-hydration",
+          "url": "https://www.usta.com/en/home/improve/tennis-health---fitness/national/hydration-matters.html",
+          "official": true,
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "땀 양·땀 속 나트륨 농도 개인차, one-size-fits-all 아님",
+            "나트륨 200~2000mg/L",
+            "방광 비우기→체중→1시간 운동→체중, 1파운드=16액량온스",
+            "체중 2% 손실과 증상"
+          ]
+        },
+        {
+          "id": "cdc-niosh",
+          "url": "https://www.cdc.gov/niosh/heat-stress/recommendations/index.html",
+          "official": true,
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "2시간 미만 중간 강도 15~20분마다 1컵(8온스)",
+            "몇 시간 땀 흘리면 전해질 균형 스포츠음료",
+            "시간당 6컵 이하",
+            "7~14일 적응",
+            "2026-07-16"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "이전 requiredFixes 확인: NHS 탈수 111 목록 6항목(짙은 노란색 소변·아기 기저귀·대천문 포함) 복원 확인, 999 목록 5항목(빠른 호흡·평소보다 졸림 포함)과 리드 문장('탈수 신호가 있으면서') 복원 확인, 질병관리청 오후 2~5시 문장을 일반 권고·폭염경보·취약계층으로 나눠 표기 확인, NHS 열사병 'confusion and lack of coordination'을 '혼란스러워하고'로 복원 확인, NHS 탈수 신호 8개 전부 확인, 열탈진 '팔·다리·배의 근육 경련(쥐)' 확인. NHS 열사병 999 8항목, 질병관리청 물 금지·119·'부르는 말에 응답이 명료하고 의식이 뚜렷할 때에만' 문장도 원문과 맞습니다.",
+        "정적 page.tsx가 렌더링하며 layout.tsx가 NoIndexLayout을 재수출하고 blog-quality.ts LOW_QUALITY_BLOG_SLUGS(35행)에도 있어 현재 noindex입니다(점수와 무관).",
+        "NHS 'Do not drive yourself to A&E'를 '응급실에 직접 차로 데려가지 말고'로 옮긴 것은 안전 쪽 의역이라 감점하지 않았습니다.",
+        "내부 링크 /utility/hydration-planner, /blog/tennis-hot-weather-performance 존재 확인."
+      ],
+      "reviewedAt": "2026-12-26T08:04:08+09:00"
+    },
+    {
+      "route": "/blog/aw-226-record",
+      "contentHash": "3feaa77359acfa06bb6911badd42b884440e13bb00a7b051b432621a1559d443",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "기록표가 시점별 안내표와 회차별 기록 칸, 가상의 예시, 세 번 모았을 때 읽는 법으로 넓어져 다른 수분 글과 구별되는 쓸모가 생겼습니다.",
+        "CDC 문장(기절할 것 같거나 힘이 빠지면 멈춤, 경련은 초기 신호일 수 있음)과 편집부 기준(경련도 멈춤 신호)을 나눠 표기했습니다.",
+        "탈수·열탈진·열사병 응급 목록이 NHS·질병관리청 원문 항목 그대로입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "열탈진 신호가 보이면 > 30분 기준 문단",
+          "reason": "NHS는 열탈진을 처치하기 어렵거나 조언이 필요하면 'Get help from NHS 111 now'(지금 바로)라고 하는데, 본문은 '진료나 상담을 받으세요'로만 옮겨 서두름의 정도가 빠졌습니다. 바로 뒤에 열사병 신호 시 즉시 119 문장이 있어 거부권까지는 아니지만 원문 기준을 그대로 옮기지 않았습니다.",
+          "fix": "'처치하기 어렵거나 조언이 필요하면 바로 진료나 상담을 받으세요(영국 기준 지금 바로 NHS 111)'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "열사병이 의심되면 > 구급대를 기다리는 동안 문단; 열탈진 처치 2번",
+          "reason": "'의식을 잃으면 회복 자세로 눕히고 … 심폐소생술을 시작합니다'가 질병관리청 문장 바로 뒤에 이어져 질병관리청 안내처럼 읽히지만, 질병관리청 페이지에는 회복 자세·심폐소생술 문장이 없고 NHS 열사병 페이지에 있습니다. 또 열탈진 처치 2번의 '땀으로 잃은 염분을 보충하는'은 NHS 원문(isotonic sports drink or oral rehydration powder)에 없는 설명입니다.",
+          "fix": "회복 자세·호흡·맥박·CPR 문장 앞에 'NHS는'을 붙이고, 처치 2번은 'NHS는 물을 충분히 주거나 등장성 스포츠음료, 물에 타는 수분 보충 분말을 주라고 합니다'로 원문대로 줄이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "2장 > 세 번 모았을 때 읽는 법",
+          "reason": "기록표에 '출발 전 소변 색'과 '귀가 뒤 소변 색·횟수' 줄이 있지만 읽는 법 네 항목은 이 줄이 반복해서 짙게 적혔을 때 무엇을 바꿀지 다루지 않습니다.",
+          "fix": "'귀가 뒤 소변 색이 두 번 이상 짙었다면 출발 전·쉬는 시간 마시기를 먼저 점검하고, 짙은 노란색이거나 평소보다 적으면 NHS 기준대로 서둘러 진료' 같은 판단 예를 넣으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "먼저 정리하면 상자",
+          "reason": "'각 칸에는 NHS·질병관리청이 실제로 꼽는 신호와 시점만 넣었습니다'라고 했지만 시점별 표와 1장은 CDC 항목도 근거로 씁니다.",
+          "fix": "'NHS·질병관리청·CDC가 꼽는'으로 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kdca-heat",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "활동 전 약 2컵(1/2리터), 활동 중 20분마다 한 컵, 갈증 기다리지 않기",
+            "가장 힘든 활동은 가장 시원한 시간대, 가장 더운 시간에는 강도 낮추고 더 자주 휴식",
+            "폭염경보: 야외행사·활동 금지, 장시간 활동 피하기, 오후 2~5시 옥외활동 중지",
+            "취약계층: 오후 2~5시 외출·활동 피하고 시원한 실내에 머무르기",
+            "열사병 의심 시 물을 먹이지 말고 즉시 119",
+            "부르는 말에 응답이 명료하고 의식이 뚜렷할 때에만 물",
+            "휴식을 위해 그늘 또는 통풍이 잘되는 장소 마련",
+            "응급조치: 그늘·냉방 실내로 이동, 옷 벗기고 물 뿌리고 부채",
+            "2026-08-03 업데이트"
+          ]
+        },
+        {
+          "id": "nhs-dehydration",
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "official": true,
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "탈수 신호 8가지",
+            "소변이 옅은 색이 될 만큼 마시기, 더운 날·운동 때 더 마시기",
+            "서둘러 진료(GP·111) 6항목(대천문 함몰, 짙은 노란색 소변·기저귀 포함)",
+            "999 5항목(빠른 호흡, 평소보다 졸림 포함), 쇼크, 직접 운전 금지, 약 챙기기",
+            "2026-05-01 검토"
+          ]
+        },
+        {
+          "id": "cdc-athletes",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "평소보다 더 마시고 갈증 기다리지 않기",
+            "기온 낮은 이른·늦은 시간에 일정",
+            "천천히 시작",
+            "헐렁하고 밝은 옷",
+            "근육 경련은 초기 신호일 수 있음",
+            "faint or weak면 모든 활동 멈추고 시원한 곳으로",
+            "동료 상태 살피기",
+            "2024-06-25 검토"
+          ]
+        },
+        {
+          "id": "nhs-heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "열탈진 신호 9개와 처치",
+            "30분 기준",
+            "111 기준(Get help from NHS 111 now)",
+            "열사병 999 8항목('confusion and lack of coordination')",
+            "기다리는 동안: 젖은 천·부채질·회복 자세·CPR, Do not drive yourself to A&E",
+            "예방: 오전 11시~오후 3시 햇볕 피하기",
+            "2026-05-28 검토"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "이전 requiredFixes 확인: NHS 탈수 111 목록 6항목(짙은 노란색 소변·아기 기저귀·대천문 포함) 복원 확인, 999 목록 5항목(빠른 호흡·평소보다 졸림 포함)과 리드 문장('탈수 신호가 있으면서') 복원 확인, 질병관리청 오후 2~5시 문장을 일반 권고·폭염경보·취약계층으로 나눠 표기 확인, NHS 열사병 'confusion and lack of coordination'을 '혼란스러워하고'로 복원 확인, NHS 탈수 신호 8개 전부 확인, 열탈진 '팔·다리·배의 근육 경련(쥐)' 확인. NHS 열사병 999 8항목, 질병관리청 물 금지·119·'부르는 말에 응답이 명료하고 의식이 뚜렷할 때에만' 문장도 원문과 맞습니다.",
+        "기록표 가상 예시(120÷20=6번)의 계산이 맞고, 예시 값이 NHS 111 기준에 걸리지 않게 잡혀 있습니다.",
+        "/blog/[slug]가 part11-article-writer-300.ts의 aw-226-record를 렌더링, LOW_QUALITY_BLOG_SLUGS(287행)로 noindex 유지.",
+        "내부 링크 /blog/hot-weather-match-water-prep, /blog/aw2-139-summer-hydration-match-record 존재 확인."
+      ],
+      "reviewedAt": "2026-12-26T08:04:08+09:00"
+    },
+    {
+      "route": "/blog/hot-weather-match-water-prep",
+      "contentHash": "a50ac10a07c5471ab9684342c962bb6c7bc6f1d2bbfc9156ceebacb934cffb5a",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "빈칸 찾기 표의 그늘 행이 NHS(오전 11시~오후 3시 햇볕 피하기)와 질병관리청(휴식을 위한 그늘·통풍 장소 마련) 원문 표현으로 바로잡혔습니다.",
+        "오전 10시 접수·오후 2시 경기 예시로 240÷20=12번, 2시간 지연 시 +6번을 계산하고, 대기 시간 적용이 편집부 가정임을 밝혀 계산이 처방처럼 읽히지 않습니다.",
+        "응급 목록이 NHS·질병관리청 원문 항목 그대로이고 대회 현장 상황(호출 걱정)에 맞춰 먼저 멈추라는 안내가 분명합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "열탈진 신호가 보이면 > 30분 기준 문단",
+          "reason": "NHS는 열탈진을 처치하기 어렵거나 조언이 필요하면 'Get help from NHS 111 now'(지금 바로)라고 하는데, 본문은 '진료나 상담을 받으세요'로만 옮겨 서두름의 정도가 빠졌습니다. 바로 뒤에 열사병 신호 시 즉시 119 문장이 있어 거부권까지는 아니지만 원문 기준을 그대로 옮기지 않았습니다.",
+          "fix": "'처치하기 어렵거나 조언이 필요하면 바로 진료나 상담을 받으세요(영국 기준 지금 바로 NHS 111)'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "열사병이 의심되면 > 구급대를 기다리는 동안 문단; 열탈진 처치 2번",
+          "reason": "'의식을 잃으면 회복 자세로 눕히고 … 심폐소생술을 시작합니다'가 질병관리청 문장 바로 뒤에 이어져 질병관리청 안내처럼 읽히지만, 질병관리청 페이지에는 회복 자세·심폐소생술 문장이 없고 NHS 열사병 페이지에 있습니다. 또 열탈진 처치 2번의 '땀으로 잃은 염분을 보충하는'은 NHS 원문(isotonic sports drink or oral rehydration powder)에 없는 설명입니다.",
+          "fix": "회복 자세·호흡·맥박·CPR 문장 앞에 'NHS는'을 붙이고, 처치 2번은 'NHS는 물을 충분히 주거나 등장성 스포츠음료, 물에 타는 수분 보충 분말을 주라고 합니다'로 원문대로 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kdca-heat",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "활동 전 약 2컵(1/2리터), 활동 중 20분마다 한 컵, 갈증 기다리지 않기",
+            "가장 힘든 활동은 가장 시원한 시간대, 가장 더운 시간에는 강도 낮추고 더 자주 휴식",
+            "폭염경보: 야외행사·활동 금지, 장시간 활동 피하기, 오후 2~5시 옥외활동 중지",
+            "취약계층: 오후 2~5시 외출·활동 피하고 시원한 실내에 머무르기",
+            "열사병 의심 시 물을 먹이지 말고 즉시 119",
+            "부르는 말에 응답이 명료하고 의식이 뚜렷할 때에만 물",
+            "휴식을 위해 그늘 또는 통풍이 잘되는 장소 마련",
+            "응급조치: 그늘·냉방 실내로 이동, 옷 벗기고 물 뿌리고 부채",
+            "2026-08-03 업데이트"
+          ]
+        },
+        {
+          "id": "cdc-athletes",
+          "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "official": true,
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "평소보다 더 마시고 갈증 기다리지 않기",
+            "기온 낮은 이른·늦은 시간에 일정",
+            "천천히 시작",
+            "헐렁하고 밝은 옷",
+            "근육 경련은 초기 신호일 수 있음",
+            "faint or weak면 모든 활동 멈추고 시원한 곳으로",
+            "동료 상태 살피기",
+            "2024-06-25 검토"
+          ]
+        },
+        {
+          "id": "usta-hydration",
+          "url": "https://www.usta.com/en/home/improve/tennis-health---fitness/national/hydration-matters.html",
+          "official": true,
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "땀 양·땀 속 나트륨 농도 개인차, one-size-fits-all 아님",
+            "나트륨 200~2000mg/L",
+            "방광 비우기→체중→1시간 운동→체중, 1파운드=16액량온스",
+            "체중 2% 손실과 증상"
+          ]
+        },
+        {
+          "id": "cdc-niosh",
+          "url": "https://www.cdc.gov/niosh/heat-stress/recommendations/index.html",
+          "official": true,
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "2시간 미만 중간 강도 15~20분마다 1컵(8온스)",
+            "몇 시간 땀 흘리면 전해질 균형 스포츠음료",
+            "시간당 6컵 이하",
+            "7~14일 적응",
+            "2026-07-16"
+          ]
+        },
+        {
+          "id": "nhs-heat",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "열탈진 신호 9개와 처치",
+            "30분 기준",
+            "111 기준(Get help from NHS 111 now)",
+            "열사병 999 8항목('confusion and lack of coordination')",
+            "기다리는 동안: 젖은 천·부채질·회복 자세·CPR, Do not drive yourself to A&E",
+            "예방: 오전 11시~오후 3시 햇볕 피하기",
+            "2026-05-28 검토"
+          ]
+        },
+        {
+          "id": "nhs-dehydration",
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "official": true,
+          "checkedAt": "2026-12-26T08:02:15+09:00",
+          "claims": [
+            "탈수 신호 8가지",
+            "소변이 옅은 색이 될 만큼 마시기, 더운 날·운동 때 더 마시기",
+            "서둘러 진료(GP·111) 6항목(대천문 함몰, 짙은 노란색 소변·기저귀 포함)",
+            "999 5항목(빠른 호흡, 평소보다 졸림 포함), 쇼크, 직접 운전 금지, 약 챙기기",
+            "2026-05-01 검토"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "이전 requiredFixes 확인: NHS 탈수 111 목록 6항목(짙은 노란색 소변·아기 기저귀·대천문 포함) 복원 확인, 999 목록 5항목(빠른 호흡·평소보다 졸림 포함)과 리드 문장('탈수 신호가 있으면서') 복원 확인, 질병관리청 오후 2~5시 문장을 일반 권고·폭염경보·취약계층으로 나눠 표기 확인, NHS 열사병 'confusion and lack of coordination'을 '혼란스러워하고'로 복원 확인, NHS 탈수 신호 8개 전부 확인, 열탈진 '팔·다리·배의 근육 경련(쥐)' 확인. NHS 열사병 999 8항목, 질병관리청 물 금지·119·'부르는 말에 응답이 명료하고 의식이 뚜렷할 때에만' 문장도 원문과 맞습니다. 이전 요구사항이던 표의 '질병관리청·NHS 모두 시원한 곳에 머물라' 문장도 원문 표현으로 교체 확인.",
+        "메타데이터는 blog-posts-reviewed-september-2026.js id a019, 본문은 part30-reviewed-september-2026.ts. 내부 링크 /blog/t06-first-tournament-operations 존재 확인."
+      ],
+      "reviewedAt": "2026-12-26T08:04:08+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-26T08:04:08+09:00",
+  "postReviewEdits": []
+}

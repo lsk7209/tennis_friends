@@ -1,46 +1,46 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import BreadcrumbSchema from "@/components/seo/BreadcrumbSchema";
+import AuthorByline from "@/components/AuthorByline";
 import { getSiteUrl } from "@/lib/site";
 
 const siteUrl = getSiteUrl();
-const title = "더운 날 테니스 컨디션 관리 | 수분·페이스 조절";
+const title = "더운 날 테니스 컨디션 관리 — 시간대, 마시는 법, 멈출 신호";
 const description =
-  "더운 날 테니스에서 탈수, 열피로를 줄이고 경기력을 유지하는 수분 보충, 휴식, 페이스 조절 기준을 정리했습니다.";
+  "더운 날 테니스를 언제 치고, 물을 어떻게 마시고, 어떤 신호에서 멈추고 119를 불러야 하는지 질병관리청·NHS·CDC 안내로 확인해 정리했습니다(2026년 12월 25일 확인).";
+const publishedAt = "2026-05-18";
+const updatedAt = "2026-12-25";
 
 const faqItems = [
   {
-    question: "더운 날 테니스에서 가장 먼저 조심할 것은 무엇인가요?",
+    question:
+      "더운 날 테니스는 몇 시에 치는 게 좋나요?",
     answer:
-      "탈수와 열피로입니다. 갈증을 느낀 뒤 마시는 방식은 늦을 수 있으므로 경기 전부터 물과 전해질을 나눠 마시고, 어지러움이나 오한이 있으면 즉시 멈춰야 합니다.",
+      "질병관리청은 가장 더운 시간대(오후 2~5시)의 활동을 피하고 가장 힘든 활동은 그날 가장 시원한 시간에 하라고 안내합니다. NHS는 오전 11시~오후 3시에 햇볕을 피하라고 하고, CDC는 연습을 기온이 낮은 이른 시간이나 늦은 시간으로 잡으라고 합니다.",
   },
   {
-    question: "여름 테니스 중 물은 얼마나 자주 마셔야 하나요?",
+    question:
+      "물은 얼마나 마셔야 하나요?",
     answer:
-      "정확한 양은 개인차가 있지만, 체인지오버마다 조금씩 마시는 방식이 안전합니다. 땀을 많이 흘리는 날에는 물만이 아니라 전해질도 함께 보충해야 합니다.",
+      "질병관리청 예시는 활동 전 약 2컵(1/2리터), 활동 중 20분마다 한 컵이며 갈증을 기다리지 말라고 합니다. 일반 안내이므로 질환 때문에 의료진에게 물 섭취 지침을 받았다면 그 지침을 따르세요.",
   },
   {
-    question: "더운 날에는 공격적으로 치는 게 불리한가요?",
+    question:
+      "경기 중 다리에 쥐가 났어요. 스트레칭하고 계속해도 되나요?",
     answer:
-      "무조건 불리한 것은 아니지만 긴 랠리와 무리한 전력질주는 체력 소모가 큽니다. 초반에는 큰 목표, 깊은 중앙, 짧은 포인트 운영으로 에너지 사용을 조절하는 편이 좋습니다.",
+      "CDC는 근육 경련이 열 관련 질환의 초기 신호일 수 있다고 합니다. 더운 날에는 그 게임에서 멈추고 시원한 곳에서 쉬며 물을 마시고, 열탈진 신호가 함께 있으면 NHS 처치 순서를 따르세요. 땀이 나지 않는 뜨거운 피부, 혼란, 의식 저하가 보이면 물을 주지 말고 바로 119에 연락합니다.",
   },
   {
-    question: "폭염에는 야외 테니스를 쉬어야 하나요?",
+    question:
+      "땀을 흘리다가 멈췄고 말이 어눌해요. 물을 먹이면 되나요?",
     answer:
-      "폭염 특보, 높은 습도, 컨디션 저하가 겹치면 쉬는 것이 맞습니다. 가능하면 이른 오전이나 실내 코트를 선택하고, 몸 이상 신호가 있으면 경기를 중단해야 합니다.",
+      "아닙니다. 질병관리청은 의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되면 물을 먹이지 말고 즉시 119에 연락하라고 합니다. 기다리는 동안 그늘이나 냉방이 되는 곳으로 옮기고 몸을 식혀 주세요.",
   },
 ];
 
 export const metadata: Metadata = {
   title,
   description,
-  keywords: [
-    "더운 날 테니스",
-    "여름 테니스",
-    "테니스 컨디션 관리",
-    "테니스 수분 보충",
-    "테니스 페이스 조절",
-  ],
   alternates: { canonical: `${siteUrl}/blog/tennis-hot-weather-performance` },
   openGraph: {
     title,
@@ -49,6 +49,8 @@ export const metadata: Metadata = {
     locale: "ko_KR",
     siteName: "TennisFriends",
     url: `${siteUrl}/blog/tennis-hot-weather-performance`,
+    publishedTime: publishedAt,
+    modifiedTime: updatedAt,
   },
   twitter: {
     card: "summary_large_image",
@@ -57,20 +59,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function Page() {
-  const faqJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqItems.map((item) => ({
-      "@type": "Question",
-      name: item.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: item.answer,
-      },
-    })),
-  };
-
+export default function TennisHotWeatherPerformancePage() {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-950 dark:bg-slate-950 dark:text-slate-50">
       <BreadcrumbSchema
@@ -81,184 +70,85 @@ export default function Page() {
         ]}
       />
       <article className="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:py-14">
-        <header className="mb-10">
-          <p className="mb-3 text-sm font-semibold text-rose-700 dark:text-rose-300">
-            여름 경기·체력 관리 가이드
+        <header className="mb-6">
+          <p className="mb-3 text-sm font-semibold text-slate-700 dark:text-slate-300">
+            여름 경기·건강 가이드
           </p>
           <h1 className="mb-4 text-3xl font-bold leading-tight sm:text-4xl">
             {title}
           </h1>
-          <p className="article-summary text-lg leading-8 text-slate-700 dark:text-slate-300">
-            더운 날 테니스는 잘 치는 것보다 먼저 무너지지 않는 것이 중요합니다.
-            수분, 전해질, 체온, 포인트 길이를 관리하면 경기 후반 집중력과
-            발 움직임을 훨씬 안정적으로 유지할 수 있습니다.
-          </p>
+          <AuthorByline publishedAt={publishedAt} updatedAt={updatedAt} />
         </header>
 
-        <section className="mb-10 rounded-lg border border-rose-200 bg-rose-50 p-5 dark:border-rose-800 dark:bg-rose-950/40">
-          <h2 className="mb-3 text-xl font-bold">먼저 결론</h2>
-          <ul className="space-y-2 text-slate-700 dark:text-slate-300">
-            <li>더운 날에는 갈증이 오기 전부터 조금씩 마시는 방식이 안전합니다.</li>
-            <li>물만 많이 마시기보다 땀 배출량에 맞춰 전해질도 보충합니다.</li>
-            <li>초반부터 전력질주를 반복하지 말고 포인트 길이를 조절합니다.</li>
-            <li>어지러움, 오한, 두통, 구역감이 있으면 즉시 경기를 멈춥니다.</li>
-          </ul>
-        </section>
-
         <section className="prose prose-lg max-w-none dark:prose-invert">
-          <h2>1. 더운 날 테니스는 체온 관리가 경기력이다</h2>
-          <p>
-            여름 테니스에서 실력이 갑자기 떨어지는 이유는 기술이 나빠져서가
-            아닙니다. 체온이 올라가고 땀이 늘면 심박이 빨라지고, 판단 속도와
-            발 움직임이 함께 무너집니다. 특히 하드코트는 바닥 열이 올라오기
-            때문에 실제 체감은 기온보다 더 높게 느껴질 수 있습니다.
-          </p>
-          <p>
-            경기 전부터 몸 상태를 체크해야 합니다. 전날 수면이 부족했거나,
-            이미 피로가 쌓였거나, 오후 가장 더운 시간대라면 평소와 같은 강도의
-            랠리 훈련은 위험할 수 있습니다. 더운 날의 목표는 최대 출력이 아니라
-            실수 없이 오래 유지되는 출력입니다.
-          </p>
-          <p>
-            열 관련 질환의 기본 경고 신호는
-            <a
-              href="https://www.cdc.gov/heat-health/about/index.html"
-              target="_blank"
-              rel="noreferrer"
-            >
-              CDC Heat and Health
-            </a>
-            와
-            <a
-              href="https://www.weather.go.kr/w/weather/warning/heatwave.do"
-              target="_blank"
-              rel="noreferrer"
-            >
-              기상청 폭염 정보
-            </a>
-            를 함께 참고하면 좋습니다. 경기력보다 안전 신호가 먼저입니다.
-          </p>
-
-          <h2>2. 수분 보충은 경기 전에 이미 시작돼야 한다</h2>
-          <p>
-            코트에 들어간 뒤 한꺼번에 물을 마시는 방식은 늦습니다. 더운 날에는
-            경기 시작 전부터 조금씩 마시고, 체인지오버마다 보충하는 방식이
-            더 안정적입니다. 물을 너무 많이 한 번에 마시면 속이 불편해지고
-            움직임이 둔해질 수 있습니다.
-          </p>
-          <table>
-            <thead>
-              <tr>
-                <th>시점</th>
-                <th>관리 기준</th>
-                <th>주의할 점</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>경기 2-3시간 전</td>
-                <td>식사와 함께 수분을 나눠 보충</td>
-                <td>기름진 음식과 과식 피하기</td>
-              </tr>
-              <tr>
-                <td>워밍업 전</td>
-                <td>물과 전해질 상태 확인</td>
-                <td>갈증을 기다리지 않기</td>
-              </tr>
-              <tr>
-                <td>체인지오버</td>
-                <td>조금씩 반복해서 마시기</td>
-                <td>한 번에 과하게 마시지 않기</td>
-              </tr>
-              <tr>
-                <td>경기 후</td>
-                <td>체중 감소와 소변 색 확인</td>
-                <td>회복 수분과 염분 보충</td>
-              </tr>
-            </tbody>
-          </table>
-
-          <h2>3. 전해질은 땀을 많이 흘리는 날의 안전장치다</h2>
-          <p>
-            땀을 많이 흘리면 물만 빠지는 것이 아니라 나트륨 같은 전해질도 함께
-            빠집니다. 물만 계속 마시면 갈증은 줄어도 몸이 무겁거나 집중력이
-            떨어질 수 있습니다. 특히 1시간 이상 경기하거나 땀이 옷을 적실
-            정도라면 전해질 보충을 계획해야 합니다.
-          </p>
-          <aside className="not-prose my-6 rounded-lg border border-amber-200 bg-amber-50 p-5 dark:border-amber-800 dark:bg-amber-950/40">
-            <h3 className="mb-2 text-lg font-bold text-amber-900 dark:text-amber-200">
-              더운 날 코트 가방 체크리스트
-            </h3>
-            <ul className="space-y-2 text-sm text-slate-700 dark:text-slate-300">
-              <li>물 1병과 전해질 음료 또는 전해질 정제를 따로 준비합니다.</li>
-              <li>여분 그립, 수건 2장, 밝은 색 모자나 헤어밴드를 챙깁니다.</li>
-              <li>바나나, 젤, 작은 에너지바처럼 소화가 쉬운 간식을 준비합니다.</li>
-              <li>휴식 때 사용할 차가운 수건이나 쿨링 타월을 준비합니다.</li>
-            </ul>
-          </aside>
-          <p>
-            전해질 음료가 항상 정답은 아닙니다. 당분이 너무 많은 음료는 속을
-            불편하게 만들 수 있고, 개인에 따라 맞지 않을 수 있습니다. 평소
-            연습 때 어떤 음료와 간식이 잘 맞는지 미리 확인한 뒤 경기에서
-            사용하는 것이 안전합니다.
-          </p>
-
-          <h2>4. 더운 날 페이스 조절은 전술의 일부다</h2>
-          <p>
-            무더위에서는 첫 세 게임을 너무 강하게 시작하면 후반 집중력이 급격히
-            떨어집니다. 초반부터 모든 공을 전력으로 따라가기보다, 큰 목표로
-            깊게 보내고 상대 실수를 기다리는 구간이 필요합니다. 에너지를 쓰는
-            포인트와 아끼는 포인트를 구분해야 합니다.
-          </p>
+          <div className="article-summary">
+          <p><strong>먼저 정리하면</strong></p>
           <ul>
-            <li>초반에는 라인샷보다 중앙 깊은 공으로 리듬을 잡습니다.</li>
-            <li>긴 랠리 뒤에는 다음 포인트 서브 루틴을 평소보다 천천히 합니다.</li>
-            <li>복식에서는 전위 압박보다 안정적인 첫 발리와 중앙 커버를 우선합니다.</li>
-            <li>체력이 떨어질 때는 드롭샷 남발보다 깊은 크로스로 시간을 법니다.</li>
+          <li>더운 날 운동 일정은 시간대부터 고릅니다. 질병관리청은 가장 더운 시간대(오후 2~5시)의 외출과 활동을 피하고 가장 힘든 활동은 그날 가장 시원한 시간에 하라고 안내합니다.</li>
+          <li>물은 갈증을 기다리지 않고 마십니다. 질병관리청 예시는 활동 전 약 2컵(1/2리터), 활동 중 20분마다 한 컵입니다.</li>
+          <li>어지럽거나 힘이 빠지면 점수와 관계없이 멈추고 시원한 곳으로 갑니다. 땀이 나지 않는 뜨거운 피부, 혼란, 발작, 의식 저하 같은 열사병 신호가 보이면 물을 먹이지 말고 바로 119에 연락합니다.</li>
           </ul>
-          <p>
-            더운 날에는 공격 자체를 포기할 필요는 없습니다. 다만 공격할 공과
-            버틸 공을 더 명확히 나눠야 합니다. 얕은 공은 과감하게 들어가되,
-            깊은 공에서는 무리한 위너보다 높은 확률의 크로스를 선택하는 편이
-            실전적입니다.
-          </p>
-
-          <h2>5. 휴식 시간에는 몸을 식히는 루틴이 필요하다</h2>
-          <p>
-            체인지오버는 단순히 물을 마시는 시간이 아닙니다. 그늘을 찾고, 목과
-            얼굴의 땀을 닦고, 호흡을 낮추는 시간입니다. 가능하면 젖은 수건으로
-            목 뒤나 팔을 식히고, 신발 끈이나 그립처럼 불편한 요소를 바로
-            정리합니다.
-          </p>
+          <p>이 글은 2026년 12월 25일 질병관리청, 영국 NHS, 미국 CDC 자료를 직접 열어 확인해 다시 썼습니다. 일반 건강 정보이며 진단이나 치료를 대신하지 않습니다. 코트 운영 제안은 편집부 의견으로 따로 표시했습니다.</p>
+          </div>
+          <h2>1. 경기 시간부터 고르기</h2>
+          <p>더운 날 컨디션 관리는 코트에 서기 전, 시간을 정할 때 시작됩니다. 출처마다 표현하는 시간대가 조금 다릅니다.</p>
+          <ul>
+          <li>질병관리청 <a href="https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848" target="_blank" rel="noopener noreferrer">폭염 건강 안내</a>: 가장 더운 시간대(오후 2~5시)의 외출과 활동을 피하고, 가장 힘든 육체 활동은 그날 가장 시원한 시간대에 합니다.</li>
+          <li>NHS <a href="https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/" target="_blank" rel="noopener noreferrer">열탈진·열사병 안내</a>: 오전 11시부터 오후 3시 사이에는 햇볕을 피하고, 격한 운동을 피하라고 합니다.</li>
+          <li>CDC <a href="https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html" target="_blank" rel="noopener noreferrer">운동선수 더위 안내</a>: 해가 가장 뜨거운 한낮의 야외 활동을 줄이고, 연습은 기온이 낮은 이른 시간이나 늦은 시간으로 잡으라고 합니다.</li>
+          </ul>
+          <p>동호회 정기 모임이 한낮에 잡혀 있다면 아침이나 저녁으로 옮기거나 실내 코트를 고르는 것이 이 안내들과 맞는 선택입니다(편집부 정리). 오늘 날씨가 경보 수준인지는 출발 전에 기상청 예보나 특보를 확인하세요.</p>
+          <h2>2. 마시는 방법: 갈증보다 먼저</h2>
+          <p>질병관리청은 폭염 속 활동 전에 약 2컵(1/2리터), 활동 중에는 20분마다 한 컵을 마시고, 갈증이 날 때까지 기다리지 말라고 안내합니다. CDC도 운동선수에게 평소보다 더 마시고 목이 마를 때까지 기다리지 말라고 합니다. NHS는 더운 날이나 운동할 때 더 마시고, 하루 동안 소변이 옅은 색으로 유지될 만큼 마시라고 합니다.</p>
+          <p>이 수치는 더운 날 활동 전반에 대한 일반 안내이며 개인의 땀 양이나 테니스 강도에 맞춘 처방은 아닙니다. 심장·신장 질환 등으로 의료진에게 물 섭취 지침을 받았다면 그 지침을 따르세요(편집부 권고). 땀을 많이 흘리는 날의 전해질 이야기는 <Link href="/blog/tennis-hydration-electrolyte-guide">수분·전해질 관리 가이드</Link>에 따로 정리했습니다.</p>
+          <h2>3. 코트에서 할 일: 출처 원칙과 편집부 적용</h2>
+          <table>
+          <caption>더운 날 테니스 운영표 (CDC·NHS·질병관리청 원칙과 편집부 적용 예시, 2026년 12월 25일 확인)</caption>
+          <thead><tr><th scope="col">장면</th><th scope="col">출처가 말하는 것</th><th scope="col">코트에 옮긴 예 (편집부)</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">몸 풀기와 첫 게임</th><td>천천히 시작해 속도를 서서히 올린다(CDC)</td><td>첫 10분은 미니 랠리와 서브 연습만 하고, 전력 질주가 들어가는 드릴은 뒤로 미룬다</td></tr>
+          <tr><th scope="row">옷차림</th><td>헐렁하고 가볍고 밝은 색의 옷(CDC), 가볍고 헐렁한 옷(NHS)</td><td>밝은 색 기능성 상의와 챙 있는 모자를 고른다</td></tr>
+          <tr><th scope="row">쉬는 시간</th><td>갈증을 기다리지 않고 마신다(질병관리청·CDC)</td><td>체인지오버마다 그늘로 가서 몇 모금씩 마신다. 질병관리청의 20분마다 한 컵을 기준으로 삼아도 된다</td></tr>
+          <tr><th scope="row">서로 살피기</th><td>동료의 상태를 지켜보고, 누군가 나를 지켜보게 한다(CDC)</td><td>복식 파트너와 세트마다 어지럼·두통·메스꺼움이 있는지 한마디씩 묻는다</td></tr>
+          <tr><th scope="row">근육 경련</th><td>근육 경련은 열 관련 질환의 초기 신호일 수 있다(CDC). 경련은 NHS 열탈진 신호에도 있다</td><td>경련이 오면 그 게임에서 멈추고 아래 4장의 열탈진 처치로 넘어간다</td></tr>
+          <tr><th scope="row">어지럼이나 힘 빠짐</th><td>어지럽거나 힘이 빠지면 모든 활동을 멈추고 시원한 곳으로 간다(CDC)</td><td>점수와 관계없이 그 자리에서 경기를 끝낸다</td></tr>
+          </tbody>
+          </table>
+          <p>표의 오른쪽 칸은 편집부가 출처의 원칙을 코트 장면에 옮긴 예시입니다. 이렇게 하면 더위 속에서도 안전하다거나 경기력이 유지된다는 근거는 없습니다. 몸이 이상하다고 느끼면 쉬는 쪽을 고르세요.</p>
+          <h2>4. 이럴 땐 운동을 멈추고 도움을 받으세요</h2>
+          <h3>열탈진 신호가 보이면: 그날 경기는 멈추고 식히기</h3>
+          <p>NHS가 꼽는 열탈진 신호는 피로, 어지럼, 두통, 메스꺼움이나 구토, 땀을 많이 흘리며 창백하고 축축한 피부(갈색이나 검은 피부에서는 색 변화가 잘 보이지 않을 수 있음), 경련, 높은 체온, 심한 갈증, 짜증입니다. NHS가 안내하는 처치는 네 가지입니다.</p>
           <ol>
-            <li>라켓을 내려놓고 먼저 호흡을 낮춥니다.</li>
-            <li>물과 전해질을 조금씩 나눠 마십니다.</li>
-            <li>목 뒤, 손목, 얼굴의 열을 낮춥니다.</li>
-            <li>다음 두 포인트의 첫 코스만 단순하게 정합니다.</li>
+          <li>시원한 곳으로 옮기고 불필요한 옷을 벗깁니다.</li>
+          <li>물을 충분히 마시게 합니다. 땀으로 잃은 염분을 보충하는 스포츠음료(등장성 음료)나 수분 보충 분말도 됩니다.</li>
+          <li>시원한 물을 뿌리거나 적시고 부채질하거나, 천으로 감싼 냉찜질팩을 겨드랑이나 목에 댑니다.</li>
+          <li>회복될 때까지 곁에 있습니다. 30분 안에 나아지기 시작해야 합니다.</li>
           </ol>
-
-          <h2>6. 중단해야 하는 신호는 미리 정해둔다</h2>
-          <p>
-            더운 날 가장 위험한 선택은 괜찮다고 버티는 것입니다. 어지러움,
-            오한, 두통, 구역감, 비정상적으로 빠른 심박, 손발 저림이 있으면
-            경기력 문제가 아니라 안전 문제입니다. 이때는 점수와 상관없이
-            경기를 멈추고 그늘에서 휴식해야 합니다.
-          </p>
-          <p>
-            동호회 경기라면 파트너와도 미리 기준을 정해두는 것이 좋습니다.
-            한 명이 흔들리면 바로 휴식 시간을 늘리고, 필요하면 경기를 줄이는
-            방식으로 합의해야 합니다. 무더위에서는 이기는 것보다 안전하게
-            끝내는 것이 다음 경기력을 지키는 선택입니다.
-          </p>
-
-          <h2>마무리</h2>
-          <p>
-            더운 날 테니스 컨디션 관리는 물을 많이 마시는 것만으로 해결되지
-            않습니다. 경기 전 수분 준비, 전해질 보충, 체인지오버 냉각 루틴,
-            초반 페이스 조절, 중단 신호 확인이 함께 필요합니다. 이 기준을
-            지키면 여름 코트에서도 경기 후반까지 발과 집중력을 유지할 수
-            있습니다.
-          </p>
+          <p>NHS는 30분 안에 몸이 식으면 열탈진은 대개 응급 도움이 필요하지 않다고 합니다. 처치하기 어렵거나 조언이 필요하면 진료나 상담을 받으세요(영국 기준 NHS 111). 30분은 기다리는 시간이 아니라 처치하며 지켜보는 시간입니다. 그 사이 아래 열사병 신호가 하나라도 나오면 30분을 채우지 말고 바로 119에 연락하세요.</p>
+          <h3>열사병이 의심되면: 물을 먹이지 말고 바로 119</h3>
+          <p>질병관리청 <a href="https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848" target="_blank" rel="noopener noreferrer">폭염 건강 안내</a>는 의식이 저하되거나 땀이 나지 않는 등 열사병이 의심되면 물을 먹이지 말고 즉시 119에 연락하는 것이 가장 중요하다고 안내합니다. 물은 부르는 말에 분명하게 대답하고 의식이 있을 때에만 줍니다. 의식이 없는 사람에게 물을 먹이면 기도로 흘러 들어가 질식할 수 있기 때문입니다.</p>
+          <p><a href="https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/" target="_blank" rel="noopener noreferrer">NHS 열탈진·열사병 안내</a>가 응급 번호(영국 999, 국내 119)로 바로 연락하라고 꼽는 경우입니다. 하나라도 있으면 119에 연락하세요.</p>
+          <ul>
+          <li>시원한 곳에서 30분 동안 쉬고, 몸을 식히고, 수분을 마셨는데도 여전히 몸이 좋지 않다</li>
+          <li>체온이 매우 높다</li>
+          <li>피부가 뜨겁고 땀이 나지 않는다(붉게 보일 수 있음)</li>
+          <li>심장이 빨리 뛴다</li>
+          <li>숨이 빠르거나 숨이 차다</li>
+          <li>혼란스러워하거나 몸을 제대로 가누지 못한다</li>
+          <li>발작(경련 발작)을 일으킨다</li>
+          <li>의식을 잃었다</li>
+          </ul>
+          <p>구급대를 기다리는 동안에는 NHS 안내대로 시원하고 젖은 천으로 감싸거나, 부채질하거나, 찬물로 적셔 줍니다. 질병관리청은 통풍이 잘 되는 그늘이나 냉방이 되는 실내로 옮기고, 옷을 벗겨 드러난 피부에 물을 뿌리며 부채나 선풍기로 식히라고 합니다. 의식을 잃으면 회복 자세로 눕히고 구급대에 알리며, 호흡과 맥박을 확인해 생명 징후가 없으면 심폐소생술을 시작합니다. NHS는 응급실에 직접 차로 데려가지 말고 상담원의 안내를 따르라고 합니다.</p>
+          <p>한국에서는 응급 신호가 있으면 119에 연락하고, 서둘러 진료가 필요하면 당일 진료가 되는 의료기관이나 응급실을 이용하세요. NHS의 111·999는 영국 기준 연락처입니다.</p>
+          <p>신호를 탈수·열탈진·열사병으로 나눠 보는 판단표는 <Link href="/blog/aw-140-tennis-guide">더운 날 코트 신호 판단표</Link>에도 있습니다.</p>
+          <h2>참고한 자료</h2>
+          <ul>
+          <li><a href="https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848" target="_blank" rel="noopener noreferrer">질병관리청 국가건강정보포털, 기후변화에 의한 폭염</a>: 2026년 8월 3일 업데이트. 활동 전 약 2컵(1/2리터), 활동 중 20분마다 한 컵, 갈증을 기다리지 않기, 가장 더운 시간대(오후 2~5시) 활동 피하기, 열사병 의심 시 물을 먹이지 않고 즉시 119, 응급조치</li>
+          <li><a href="https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/" target="_blank" rel="noopener noreferrer">NHS, Heat exhaustion and heatstroke</a>: 2026년 5월 28일 검토, 다음 검토 2029년 5월 28일. 열탈진 신호와 네 단계 처치, 30분 기준, 111 기준, 열사병 999 기준, 기다리는 동안 할 일, 예방 수칙(오전 11시~오후 3시 햇볕 피하기 등)</li>
+          <li><a href="https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html" target="_blank" rel="noopener noreferrer">CDC, Heat and Athletes</a>: 2024년 6월 25일 검토. 평소보다 더 마시기, 한낮 활동 줄이기, 서서히 속도 올리기, 헐렁하고 밝은 옷, 경련은 초기 신호일 수 있음, 어지럽거나 힘이 빠지면 멈추기, 동료 서로 살피기</li>
+          <li><a href="https://www.nhs.uk/conditions/dehydration" target="_blank" rel="noopener noreferrer">NHS, Dehydration</a>: 2026년 5월 1일 검토, 다음 검토 2029년 5월 1일. 탈수 신호, 소변이 옅은 색이 될 만큼 마시기, 더운 날과 운동 때 더 마시기, 서둘러 진료 기준과 999 기준</li>
+          </ul>
+          <p>모든 자료는 2026년 12월 25일에 직접 열어 확인했습니다. 네 자료 모두 더운 날의 일반 건강 안내이며 테니스만을 대상으로 한 자료는 아닙니다.</p>
         </section>
 
         <section className="mt-12 rounded-lg bg-white p-6 shadow-sm dark:bg-slate-900">
@@ -280,24 +170,19 @@ export default function Page() {
           </div>
         </section>
 
-        <section className="mt-10 rounded-lg bg-rose-700 p-6 text-white">
-          <h2 className="mb-3 text-2xl font-bold">경기 전 준비 루틴도 점검하세요</h2>
-          <p className="mb-4 text-rose-50">
-            더운 날에는 워밍업, 수분, 장비 준비가 함께 맞아야 경기력이
-            흔들리지 않습니다.
+        <section className="mt-10 rounded-lg bg-slate-900 p-6 text-white">
+          <h2 className="mb-3 text-2xl font-bold">다음에 해 볼 것</h2>
+          <p className="mb-4 text-white">
+            다음 여름 모임 전에 경기 시간대와 쉬는 시간마다 마실 계획을 적어 두세요. 몸에 이상 신호가 있으면 계획보다 멈추는 것이 먼저입니다.
           </p>
           <Link
-            href="/utility/warmup-routine-builder"
-            className="inline-flex rounded-md bg-white px-4 py-2 font-semibold text-rose-800"
+            href="/utility/hydration-planner"
+            className="inline-flex rounded-md bg-white px-4 py-2 font-semibold text-slate-900"
           >
-            워밍업 루틴 만들기
+            수분 섭취 플래너 열기
           </Link>
         </section>
       </article>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-      />
     </div>
   );
 }
