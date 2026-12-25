@@ -19,11 +19,14 @@ interface ScheduleItem {
   item: string;
   cycle: string;
   detail: string;
+  formula: string;
   monthInterval: number;
   icon: string;
 }
 
 /* ──────────────────────────── schedule logic ──────────────────── */
+// 아래 주기는 제조사·협회가 정한 기준이 아니라 TennisFriends 편집팀의 경험칙 공식입니다.
+// 화면에 공식을 그대로 보여 주고, 실제 교체는 장비 상태를 보고 판단하도록 안내합니다.
 
 
 function generateSchedule(equipment: Equipment, frequency: number): ScheduleItem[] {
@@ -44,8 +47,13 @@ function generateSchedule(equipment: Equipment, frequency: number): ScheduleItem
 
   items.push({
     item: "스트링 교체",
-    cycle: `약 ${stringWeeks}주마다`,
-    detail: `${stringLabel} 기준, 주 ${frequency}회 사용 시. 라켓 ${equipment.rackets}개를 순환 사용하면 각 라켓당 약 ${Math.round(stringWeeks * equipment.rackets / 1)}주 간격.`,
+    cycle: `약 ${stringWeeks}주마다 점검·교체 검토`,
+    detail: `${stringLabel}, 주 ${frequency}회 플레이 기준. 라켓 ${equipment.rackets}개를 똑같이 번갈아 쓴다고 가정하면 라켓 한 자루당 약 ${stringWeeks * equipment.rackets}주 간격입니다. 장력이 빠진 느낌, 줄 밀림, 보풀·끊어짐이 먼저 보이면 그때가 교체 시점입니다.`,
+    formula: equipment.stringType === "폴리"
+      ? `16 ÷ 주 ${frequency}회, 최소 2주`
+      : equipment.stringType === "나일론"
+        ? `24 ÷ 주 ${frequency}회, 최소 3주`
+        : `20 ÷ 주 ${frequency}회, 최소 2주`,
     monthInterval: Math.round((stringWeeks / 4.3) * 10) / 10,
     icon: "🎸",
   });
@@ -56,7 +64,8 @@ function generateSchedule(equipment: Equipment, frequency: number): ScheduleItem
     items.push({
       item: "오버그립 교체",
       cycle: `${gripSessions}회 플레이마다`,
-      detail: `주 ${frequency}회 기준 약 ${Math.max(1, Math.round(gripSessions / frequency))}주에 한 번. 땀이 많거나 여름철에는 더 자주 교체하세요.`,
+      detail: `주 ${frequency}회 기준 약 ${Math.max(1, Math.round(gripSessions / frequency))}주에 한 번. 땀을 많이 흘리는 날이 잦다면 표면이 미끄러워지는지 더 자주 확인하세요.`,
+      formula: `8 ÷ √(주 ${frequency}회), 최소 2회`,
       monthInterval: Math.round((gripSessions / frequency / 4.3) * 10) / 10,
       icon: "🤚",
     });
@@ -67,8 +76,9 @@ function generateSchedule(equipment: Equipment, frequency: number): ScheduleItem
     const shoeMonths = Math.max(3, Math.round(18 / frequency));
     items.push({
       item: "테니스화 교체",
-      cycle: `약 ${shoeMonths}개월마다`,
-      detail: `주 ${frequency}회 사용 시 밑창 마모 기준. 하드코트에서는 약 ${Math.max(2, shoeMonths - 2)}개월, 클레이에서는 ${shoeMonths + 1}개월 정도 가능합니다.`,
+      cycle: `약 ${shoeMonths}개월마다 상태 점검`,
+      detail: `주 ${frequency}회 기준 점검 간격입니다. 교체 시점은 개월 수보다 밑창 패턴, 쿠셔닝, 옆면 지지 상태로 판단하세요. 미국정형외과학회(AAOS)는 신발 쿠셔닝이 신지 않아도 시간이 지나며 약해질 수 있다고 안내합니다.`,
+      formula: `18 ÷ 주 ${frequency}회, 최소 3개월`,
       monthInterval: shoeMonths,
       icon: "👟",
     });
@@ -78,8 +88,9 @@ function generateSchedule(equipment: Equipment, frequency: number): ScheduleItem
   const racketMonths = Math.max(3, Math.round(12 / Math.sqrt(frequency)));
   items.push({
     item: "라켓 점검",
-    cycle: `매 ${racketMonths}개월`,
-    detail: `프레임 크랙, 그로밋 마모, 밸런스 변화 확인. 라켓 ${equipment.rackets}개 모두 동일하게 점검하세요.`,
+    cycle: `약 ${racketMonths}개월마다 점검`,
+    detail: `프레임 균열, 그로밋(줄 구멍 보호 플라스틱) 마모, 그립 상태를 눈으로 확인합니다. 라켓 ${equipment.rackets}개 모두 같은 날 함께 보면 놓치지 않습니다.`,
+    formula: `12 ÷ √(주 ${frequency}회), 최소 3개월`,
     monthInterval: racketMonths,
     icon: "🎾",
   });
@@ -160,7 +171,8 @@ function ToggleButton({
 
 /* ──────────────────────────── month names ──────────────────────── */
 
-const MONTH_NAMES = ["1월", "2월", "3월", "4월", "5월", "6월", "7월", "8월", "9월", "10월", "11월", "12월"];
+// 실제 달력 월이 아니라 오늘부터 센 개월 차입니다.
+const MONTH_NAMES = Array.from({ length: 12 }, (_, i) => `${i + 1}개월 차`);
 
 /* ──────────────────────────── main page ──────────────────────── */
 
@@ -200,8 +212,12 @@ export default function EquipmentMaintenanceSchedulerPage() {
         </p>
         <h1 className="mt-3 text-3xl font-bold text-gray-900">장비 관리 스케줄러</h1>
         <p className="mt-4 max-w-3xl text-base leading-7 text-gray-700">
-          보유 장비와 사용 빈도를 입력하면 스트링, 오버그립, 테니스화, 라켓 점검의 맞춤 교체 주기를
-          자동으로 계산해드립니다. 장비 컨디션을 놓치지 마세요.
+          라켓 수, 스트링 종류, 주간 플레이 횟수를 고르면 스트링·오버그립·테니스화·라켓의 점검 간격을 간단한 공식으로
+          계산해 12개월 달력에 표시합니다.
+        </p>
+        <p className="mt-3 max-w-3xl rounded-2xl border border-slate-200 bg-white/70 p-4 text-sm leading-6 text-gray-600">
+          이 주기는 제조사나 테니스 협회가 정한 기준이 아니라 TennisFriends 편집팀의 경험칙 공식이며, 각 카드에 공식을 함께 적어 두었습니다.
+          실제 교체는 장비 상태가 기준입니다. 입력값과 결과는 저장되지 않으며, 페이지를 벗어나면 사라집니다.
         </p>
         <div className="mt-6 flex flex-wrap gap-3">
           <Link
@@ -319,6 +335,7 @@ export default function EquipmentMaintenanceSchedulerPage() {
                   </div>
                   <p className="mt-2 text-xl font-bold text-slate-700">{item.cycle}</p>
                   <p className="mt-2 text-sm leading-6 text-gray-600">{item.detail}</p>
+                  <p className="mt-2 text-xs leading-5 text-gray-500">계산 공식(편집 기준): {item.formula}</p>
                 </div>
               </article>
             ))}
@@ -327,7 +344,9 @@ export default function EquipmentMaintenanceSchedulerPage() {
           {/* 12-month timeline */}
           <section className="rounded-3xl border border-gray-200 bg-white p-6 shadow-sm">
             <h2 className="text-xl font-bold text-gray-900">12개월 관리 타임라인</h2>
-            <p className="mt-1 text-sm text-gray-500">각 월에 예정된 관리 항목을 확인하세요.</p>
+            <p className="mt-1 text-sm text-gray-500">
+              오늘부터 1~12개월 차로 나눠, 각 주기를 개월 단위로 반올림해 표시한 대략적인 점검 달력입니다. 1개월보다 짧은 주기는 매달 표시됩니다.
+            </p>
             <div className="mt-6 grid grid-cols-3 gap-3 sm:grid-cols-4 md:grid-cols-6">
               {timeline.map((t) => (
                 <div
@@ -360,14 +379,19 @@ export default function EquipmentMaintenanceSchedulerPage() {
           {/* Maintenance tips */}
           <section className="rounded-3xl border border-gray-200 bg-gray-50 p-6 shadow-sm">
             <h2 className="text-xl font-bold text-gray-900">빠른 점검 체크리스트</h2>
+            <p className="mt-1 text-sm leading-6 text-gray-600">
+              테니스화 같은 코트화는 모든 방향의 안정성을 위해 만들어지고, 쿠셔닝은 시간이 지나면 약해질 수 있습니다(
+              <a href="https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes" target="_blank" rel="noopener noreferrer" className="font-semibold text-slate-700 underline">AAOS OrthoInfo, 운동화 안내</a>
+              ). 그래서 신발은 개월 수보다 상태 확인이 우선입니다.
+            </p>
             <div className="mt-4 grid gap-3 sm:grid-cols-2">
               {[
-                "스트링이 밀리거나 탄도가 높게 뜨면 즉시 교체",
+                "스트링이 자주 밀리거나 끊어질 듯 보풀이 일면 교체 검토",
                 "오버그립이 미끄럽거나 표면이 갈라지면 교체",
-                "신발 바깥쪽 밑창이 닳아 급정지가 불안하면 교체",
-                "라켓 프레임에서 이상한 소리나 미세 균열 발견 시 점검",
-                "비 온 뒤 장비는 반드시 건조 후 보관",
-                "여름철에는 오버그립 교체 주기를 50% 단축",
+                "신발 밑창 패턴이 닳아 급정지가 불안하면 교체 검토",
+                "라켓 프레임에 금이 보이거나 이상한 소리가 나면 사용을 멈추고 매장에 점검 문의",
+                "젖은 장비는 말린 뒤 보관",
+                "날짜를 적어 두면 다음 점검 시점을 잡기 쉬움",
               ].map((tip) => (
                 <div key={tip} className="flex items-start gap-2 rounded-2xl bg-white p-3 text-sm text-gray-700 shadow-sm">
                   <span className="mt-0.5 text-slate-500">&#10003;</span>

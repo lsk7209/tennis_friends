@@ -50,7 +50,7 @@ export default function PlayStyleTest() {
         setIsCompleting(true);
         setTimeout(() => {
           const result = calculatePlayStyle(newAnswers);
-          const completionId = crypto.randomUUID();
+          const completionId = typeof crypto !== "undefined" && typeof crypto.randomUUID === "function" ? crypto.randomUUID() : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
           safeStorageSet(`tennisfrens:playstyle-pending:${completionId}`, "1", "session");
           router.push(`/utility/play-style-test/result?style=${result.id}&completion=${completionId}`);
         }, 1500); // 완료 애니메이션 시간 증가
@@ -96,7 +96,7 @@ export default function PlayStyleTest() {
               테스트 완료!
             </h2>
             <p className="text-xl text-white/90 animate-pulse">
-              플레이 스타일을 분석하고 있습니다...
+              답변 점수를 합산하고 있습니다...
             </p>
             <div className="mt-8 flex justify-center">
               <div className="w-8 h-8 border-4 border-white/30 border-t-white rounded-full animate-spin"></div>
@@ -115,13 +115,18 @@ export default function PlayStyleTest() {
           <div className="text-center mb-8">
             <Badge className="bg-white/20 backdrop-blur-sm border border-white/30 text-white px-4 py-1.5 mb-4 text-sm font-semibold shadow-lg">
               <Sparkles className="h-4 w-4 mr-2 inline" />
-              테니스 성격 테스트
+              자기 점검 테스트
             </Badge>
             <h1 className="text-3xl md:text-4xl font-extrabold text-white mb-3">
               플레이 스타일 진단
             </h1>
-            <p className="text-purple-50 text-base md:text-lg font-medium">
-              14개 질문에 답하고 당신의 테니스 DNA를 발견하세요
+            <p className="text-white text-base md:text-lg font-medium drop-shadow">
+              14개 질문에 답하면 7가지 유형 중 가장 점수가 높은 유형을 보여 줍니다
+            </p>
+            <p className="mt-3 inline-block rounded-lg bg-black/45 px-4 py-2 text-sm text-white">
+              ATP 투어는 2022년 기사에서 TennisViz가 경기 데이터를 분석해 선수의 플레이 스타일을 분류한다고 소개했습니다(
+              <a href="https://www.atptour.com/en/news/insights-playing-styles" target="_blank" rel="noopener noreferrer" className="font-semibold underline">ATP Tour 기사, 2022년 8월 5일</a>
+              ). 이 테스트는 그런 경기 데이터가 아니라 내 답만으로 점수를 냅니다.
             </p>
           </div>
 
@@ -271,8 +276,8 @@ export default function PlayStyleTest() {
                 <div>
                   <h3 className="font-bold text-purple-900 mb-2 text-base">💡 테스트 팁</h3>
                   <p className="text-purple-800 text-sm leading-relaxed">
-                    솔직하게 답변하세요! 첫 번째 반응이 가장 정확한 결과를 만들어냅니다.
-                    각 질문은 당신의 플레이 스타일을 분석하는 데 중요한 역할을 합니다.
+                    &lsquo;되고 싶은 모습&rsquo;보다 최근 경기에서 실제로 자주 한 선택을 고르세요.
+                    한 번 고른 답은 되돌릴 수 없고, 마지막 질문까지 답하면 결과 화면으로 이동합니다. 결과는 실력 평가가 아니라 선택 습관을 돌아보는 참고용입니다.
                   </p>
                 </div>
               </div>

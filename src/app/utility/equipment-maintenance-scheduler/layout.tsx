@@ -4,7 +4,7 @@ import { generatePageMetadata } from "@/lib/seo/metadata-helpers";
 export const metadata: Metadata = generatePageMetadata({
   title: "장비 관리 스케줄러",
   description:
-    "라켓, 스트링, 오버그립, 테니스화의 사용 빈도에 따른 맞춤 관리 스케줄을 자동으로 생성합니다. 장비 컨디션을 최적으로 유지하세요.",
+    "주간 플레이 횟수와 스트링 종류로 스트링·오버그립·테니스화·라켓 점검 간격을 편집 기준 공식으로 계산해 12개월 달력에 보여 줍니다.",
   alternates: { canonical: "https://tennisfrens.com/utility/equipment-maintenance-scheduler" },
   path: "/utility/equipment-maintenance-scheduler",
   type: "website",

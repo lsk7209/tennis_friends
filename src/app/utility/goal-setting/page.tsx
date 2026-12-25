@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Calendar, CheckCircle2, Plus, Target, Trash2 } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -10,6 +10,7 @@ import { Label } from '@/components/ui/label';
 import { Progress } from '@/components/ui/progress';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Textarea } from '@/components/ui/textarea';
+import { safeStorageGet, safeStorageSet } from '@/lib/safe-storage';
 
 type GoalCategory = '기술' | '체력' | '멘탈' | '경기' | '기타';
 
@@ -24,6 +25,46 @@ interface GoalItem {
   deadline: string;
 }
 
+const STORAGE_KEY = 'tennisfrens:goal-setting:v1';
+const CATEGORIES: GoalCategory[] = ['기술', '체력', '멘탈', '경기', '기타'];
+
+function isGoalItem(value: unknown): value is GoalItem {
+  if (!value || typeof value !== 'object') return false;
+  const goal = value as Record<string, unknown>;
+  return (
+    typeof goal.id === 'string' &&
+    typeof goal.title === 'string' &&
+    typeof goal.description === 'string' &&
+    typeof goal.category === 'string' &&
+    CATEGORIES.includes(goal.category as GoalCategory) &&
+    typeof goal.current === 'number' &&
+    Number.isFinite(goal.current) &&
+    typeof goal.target === 'number' &&
+    Number.isFinite(goal.target) &&
+    goal.target > 0 &&
+    typeof goal.unit === 'string' &&
+    typeof goal.deadline === 'string'
+  );
+}
+
+function loadSavedGoals(): GoalItem[] {
+  const raw = safeStorageGet(STORAGE_KEY);
+  if (!raw) return [];
+  try {
+    const parsed: unknown = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed.filter(isGoalItem).slice(0, 100) : [];
+  } catch {
+    return [];
+  }
+}
+
+function createGoalId(): string {
+  if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
+    return crypto.randomUUID();
+  }
+  return `goal-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
+}
+
 
 export default function GoalSettingPage() {
   const [goals, setGoals] = useState<GoalItem[]>([]);
@@ -34,7 +75,24 @@ export default function GoalSettingPage() {
   const [target, setTarget] = useState(10);
   const [unit, setUnit] = useState('회');
   const [deadline, setDeadline] = useState('');
+  const [storageLoaded, setStorageLoaded] = useState(false);
+  const [saveFailed, setSaveFailed] = useState(false);
   const goalValuesValid = Number.isFinite(current) && current >= 0 && current <= 1000000 && Number.isFinite(target) && target > 0 && target <= 1000000;
+
+  // 처음 열 때 이 브라우저에 저장해 둔 목표를 불러옵니다(서버에는 보내지 않음).
+  useEffect(() => {
+    const frameId = requestAnimationFrame(() => {
+      setGoals(loadSavedGoals());
+      setStorageLoaded(true);
+    });
+    return () => cancelAnimationFrame(frameId);
+  }, []);
+
+  // 목록을 바꿀 때마다 바로 저장하고, 저장이 실패하면 화면에 알립니다.
+  const commitGoals = (next: GoalItem[]) => {
+    setGoals(next);
+    setSaveFailed(!safeStorageSet(STORAGE_KEY, JSON.stringify(next)));
+  };
 
   const stats = useMemo(() => {
     const completed = goals.filter((goal) => goal.current >= goal.target).length;
@@ -43,10 +101,10 @@ export default function GoalSettingPage() {
   }, [goals]);
 
   const addGoal = () => {
-    if (!title.trim() || !deadline || !goalValuesValid) return;
-    setGoals((prev) => [
-      ...prev,
-      { id: crypto.randomUUID(), title, description, category, current, target, unit, deadline },
+    if (!storageLoaded || !title.trim() || !deadline || !goalValuesValid) return;
+    commitGoals([
+      ...goals,
+      { id: createGoalId(), title: title.trim(), description, category, current, target, unit, deadline },
     ]);
     setTitle('');
     setDescription('');
@@ -58,11 +116,11 @@ export default function GoalSettingPage() {
   };
 
   const updateProgress = (id: string, nextValue: number) => {
-    setGoals((prev) => prev.map((goal) => (goal.id === id ? { ...goal, current: Math.min(nextValue, goal.target) } : goal)));
+    commitGoals(goals.map((goal) => (goal.id === id ? { ...goal, current: Math.min(nextValue, goal.target) } : goal)));
   };
 
   const removeGoal = (id: string) => {
-    setGoals((prev) => prev.filter((goal) => goal.id !== id));
+    commitGoals(goals.filter((goal) => goal.id !== id));
   };
 
   return (
@@ -72,10 +130,20 @@ export default function GoalSettingPage() {
           <Badge className="bg-white/15 text-white hover:bg-white/15">목표 설정</Badge>
           <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">실행 가능한 테니스 목표를 만들기</h1>
           <p className="mt-4 max-w-3xl text-lg leading-8 text-indigo-50">
-            좋은 목표는 막연한 다짐보다 훨씬 구체적이어야 합니다. 현재 값, 목표 값, 기한을 함께 적어 두면
-            연습 루틴과 경기 준비가 훨씬 선명해집니다.
+            목표 제목, 현재 값, 목표 값, 단위, 기한을 적어 두고 연습할 때마다 +1·+5 버튼으로 진행 값을 올리는
+            간단한 기록표입니다. 진행률은 현재 값을 목표 값으로 나눈 비율이며, 실력을 평가하거나 달성을 보장하지는 않습니다.
+          </p>
+          <p className="mt-3 max-w-3xl text-sm leading-6 text-indigo-100">
+            목표는 이 브라우저의 저장소에만 저장되어 새로고침해도 남습니다. 서버로 보내지 않으므로 다른 기기나 다른 브라우저에서는
+            보이지 않고, 브라우저 데이터를 지우거나 시크릿 창을 닫으면 사라질 수 있습니다.
           </p>
         </section>
+
+        {saveFailed && (
+          <p role="status" className="mt-6 rounded-2xl border border-amber-300 bg-amber-50 p-4 text-sm font-semibold text-amber-800">
+            이 브라우저에서는 저장소를 쓸 수 없어 목표가 저장되지 않습니다. 새로고침하거나 페이지를 닫으면 목록이 사라지니 따로 적어 두세요.
+          </p>
+        )}
 
         <div className="mt-8 grid gap-4 md:grid-cols-3">
           <Card className="border-slate-200 bg-white shadow-sm"><CardContent className="p-5"><p className="text-sm text-slate-500">전체 목표</p><p className="mt-2 text-2xl font-bold text-slate-900">{goals.length}</p></CardContent></Card>
@@ -129,10 +197,11 @@ export default function GoalSettingPage() {
                 <Label htmlFor="goal-deadline">기한</Label>
                 <Input id="goal-deadline" type="date" value={deadline} onChange={(event) => setDeadline(event.target.value)} />
               </div>
-              <Button disabled={!goalValuesValid} onClick={addGoal} className="w-full bg-indigo-600 text-white hover:bg-indigo-700">
+              <Button disabled={!storageLoaded || !goalValuesValid} onClick={addGoal} className="w-full bg-indigo-600 text-white hover:bg-indigo-700">
                 <Plus className="mr-2 h-4 w-4" />
                 목표 추가
               </Button>
+              <p className="text-xs leading-5 text-slate-500">목표 제목과 기한을 모두 입력해야 목록에 추가됩니다.</p>
             </CardContent>
           </Card>
 
@@ -165,7 +234,7 @@ export default function GoalSettingPage() {
                           </div>
                           <p className="mt-3 text-sm leading-6 text-slate-600">{goal.description || '설명이 없는 목표입니다.'}</p>
                         </div>
-                        <Button variant="ghost" size="icon" onClick={() => removeGoal(goal.id)}>
+                        <Button variant="ghost" size="icon" aria-label={`${goal.title} 목표 삭제`} onClick={() => removeGoal(goal.id)}>
                           <Trash2 className="h-4 w-4 text-rose-600" />
                         </Button>
                       </div>
@@ -200,19 +269,27 @@ export default function GoalSettingPage() {
                   목표 작성 팁
                 </CardTitle>
               </CardHeader>
-              <CardContent className="grid gap-4 md:grid-cols-3">
-                <div>
-                  <p className="font-semibold text-slate-900">숫자로 적기</p>
-                  <p className="mt-2 text-sm leading-6 text-slate-600">좋은 목표는 서브 향상보다 세컨드 서브 성공률 60%처럼 숫자가 들어갑니다.</p>
+              <CardContent className="space-y-4">
+                <div className="grid gap-4 md:grid-cols-3">
+                  <div>
+                    <p className="font-semibold text-slate-900">셀 수 있게 적기</p>
+                    <p className="mt-2 text-sm leading-6 text-slate-600">&lsquo;서브 좋아지기&rsquo;보다 &lsquo;세컨드 서브 20개 중 몇 개 넣기&rsquo;처럼 직접 세어 볼 수 있는 값으로 적으면 +1 기록이 의미를 가집니다.</p>
+                  </div>
+                  <div>
+                    <p className="font-semibold text-slate-900">기한 정하기</p>
+                    <p className="mt-2 text-sm leading-6 text-slate-600">기한을 적어 두면 언제 다시 확인할지 정할 수 있습니다. 기한이 지나도 이 도구가 알림을 보내지는 않습니다.</p>
+                  </div>
+                  <div>
+                    <p className="font-semibold text-slate-900">한두 개만 남기기</p>
+                    <p className="mt-2 text-sm leading-6 text-slate-600">목표가 많으면 매번 무엇을 연습할지 흐려집니다. 지금 가장 자주 무너지는 장면 한두 가지부터 적어 보세요.</p>
+                  </div>
                 </div>
-                <div>
-                  <p className="font-semibold text-slate-900">기한 정하기</p>
-                  <p className="mt-2 text-sm leading-6 text-slate-600">기한이 있어야 연습 빈도와 체크 시점을 잡을 수 있습니다.</p>
-                </div>
-                <div>
-                  <p className="font-semibold text-slate-900">하나씩 좁히기</p>
-                  <p className="mt-2 text-sm leading-6 text-slate-600">동시에 여러 기술을 고치려 하기보다 한 달에 한 가지씩 밀어 붙이는 편이 효과적입니다.</p>
-                </div>
+                <p className="text-sm leading-6 text-slate-600">
+                  체력 목표를 적을 때는 무리한 숫자보다 생활 속 활동량 기준을 참고하세요. 영국 NHS는 성인(19~64세)에게 주당 중강도 활동 150분 이상(또는 고강도 75분 이상)과
+                  주 2일 이상의 근력 운동을 권하고, 활동을 4~5일 이상에 나눠 하라고 안내합니다(
+                  <a href="https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/" target="_blank" rel="noopener noreferrer" className="font-semibold text-indigo-700 underline">NHS 성인 신체활동 지침</a>
+                  ). 연습 중 통증이 생기거나 몸이 좋지 않으면 기록보다 중단이 먼저이며, 증상이 계속되면 의료진과 상담하세요.
+                </p>
               </CardContent>
             </Card>
           </div>

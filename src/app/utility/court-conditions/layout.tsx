@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { generatePageMetadata } from "@/lib/seo/metadata-helpers";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "코트 컨디션 분석",
+  title: "코트 환경 적합도 체크",
   description:
-    "코트 표면, 기온, 습도, 바람 등 환경 요소를 입력하면 플레이 적합도를 분석하고 전략 팁을 제공합니다.",
+    "직접 확인한 코트 종류·표면 상태·조명·기온·습도·바람을 넣으면 편집부 감점 규칙으로 참고 점수와 LTA 설명을 바탕으로 한 표면별 팁을 보여 줍니다.",
   alternates: { canonical: "https://tennisfrens.com/utility/court-conditions" },
   path: "/utility/court-conditions",
   type: "website",

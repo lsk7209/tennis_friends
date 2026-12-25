@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { generatePageMetadata } from "@/lib/seo/metadata-helpers";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "테니스 날씨 체크",
+  title: "날씨 적합성 체크",
   description:
-    "오늘 날씨가 테니스 치기에 적합한지 빠르게 판단하세요. 기온, 습도, 바람, 자외선 등을 종합 분석합니다.",
+    "예보에서 확인한 기온·습도·바람·강수 확률·자외선 지수·가시거리를 직접 넣으면 편집부 감점 규칙으로 야외 테니스 참고 점수를 보여 줍니다. 예보를 조회하지 않습니다.",
   alternates: { canonical: "https://tennisfrens.com/utility/weather-check" },
   path: "/utility/weather-check",
   type: "website",

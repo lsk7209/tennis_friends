@@ -1,0 +1,86 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T20:55:15+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/play-style-test/result (결과 히어로 키워드 배지 bg-white/20→bg-black/20 수정 후 델타 재검토)",
+  "sourceAccess": "ATP Tour 'INSIGHTS: Playing Styles Explained'(https://www.atptour.com/en/news/insights-playing-styles)는 이번 수정이 해당 문장을 건드리지 않아 Q5·Q6에서 WebFetch로 읽은 확인(checkedAt 2026-12-25T20:50:37+09:00)을 그대로 이어 씀. 코드: git diff -- src/app/utility/play-style-test/result/page.tsx 전체를 다시 읽어 Q6 이후 새 변경은 배지 클래스 bg-white/20→bg-black/20 한 곳뿐이고, 히어로 오버레이 bg-black/55(라인 172)와 안내 상자 bg-black/55(라인 185)는 그대로임을 확인. 대비: node_modules/tailwindcss/theme.css의 v4 oklch 값을 sRGB로 변환해 WCAG 상대휘도·대비비를 python 표준입력 스크립트로 계산(파일 쓰지 않음). 합성 순서는 유형 그라데이션 각 정지색 → bg-black/55 → 배지 bg-black/20. 같은 스크립트로 이전 white/20 배지를 다시 계산해 Q6 수치(4형 yellow 4.18, amber 4.38)가 그대로 나와 방법이 일치함을 확인. 열지 못한 출처 없음.",
+  "items": [
+    {
+      "route": "/utility/play-style-test/result",
+      "contentHash": "5751d5f7659b7e6eebcf7167359fc8890f1abc7e88d9e00e1ed2de092d2897f3",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "키워드 배지 배경을 bg-black/20으로 바꿔 7개 유형 모두 배지 흰 글씨 대비가 최소 8.87:1(올라운더형 yellow-400 지점)로 일반 글씨 AA 4.5:1을 넉넉히 넘는다(이전 4.18:1).",
+        "h1(최소 6.63:1)·유형 설명 문단(최소 6.17:1)·안내 상자(최소 14.47:1) 대비는 Q6 결과 그대로 유지된다.",
+        "ATP 기사 안내 문장, '같은 유형의 선수를 찾아 주지 않습니다', 그래프 '예시 값, 측정 결과 아님' 문구 등 사실·출처 관련 내용은 바뀌지 않았다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "추천 훈련 카드",
+          "reason": "(이전 리뷰 유지) 훈련 이름만 있고 방법·횟수가 없다.",
+          "fix": "각 훈련을 연습 드릴 생성기나 횟수·시간이 있는 드릴과 연결할 것."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "강점·개선점·추천 샷",
+          "reason": "(이전 리뷰 유지) 유형 설명이 키워드 나열 수준이다.",
+          "fix": "유형마다 실제 경기 장면 1~2개와 이유를 덧붙일 것."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "유형 프로필 육각형 그래프",
+          "reason": "(이전 리뷰 유지) 레이더 차트 값이 텍스트로 제공되지 않는다.",
+          "fix": "차트 아래 텍스트 목록이나 sr-only 표를 추가할 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-playing-styles",
+          "url": "https://www.atptour.com/en/news/insights-playing-styles",
+          "official": true,
+          "checkedAt": "2026-12-25T20:50:37+09:00",
+          "claims": [
+            "게시일 2022-08-05(ATP Staff)",
+            "TennisViz가 ATP 선수의 플레이 스타일을 분류(부제)",
+            "AI가 경기 데이터 지점을 분석해 스타일을 정함"
+          ]
+        },
+        {
+          "id": "repo-result-page",
+          "url": "file:///home/claude/tennis_friends/src/app/utility/play-style-test/result/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-25T20:55:30+09:00",
+          "claims": [
+            "styleGradients: 1 red/pink/rose-500, 2 indigo/purple/blue-500, 3 green/emerald/teal-500, 4 yellow-400/amber-400/orange-400, 5 purple/pink/fuchsia-500, 6 orange/red/pink-500, 7 cyan/blue/indigo-500",
+            "히어로 absolute inset-0 bg-black/55 오버레이(라인 172), 안내 상자 bg-black/55(라인 185)",
+            "배지: bg-black/20 backdrop-blur-sm text-white border-2 border-white/30 text-sm font-semibold(라인 197)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "배지 흰 글씨 대비(black/55 오버레이 위 black/20 합성, 정지색별): 1형 13.82/13.42/13.79, 2형 14.42/13.98/13.45, 3형 10.76/11.29/11.19, 4형 8.87/9.33/11.06, 5형 13.98/13.42/13.38, 6형 12.16/13.82/13.42, 7형 11.07/13.45/14.42. 그라데이션 중간 지점은 양 정지색 사이 값이라 최저는 4형 yellow-400 지점 8.87:1.",
+        "Q6 수치 재확인: h1 최소 6.63(4형 yellow-400), 설명 opacity-95 최소 6.17, 안내 상자 최소 14.47 — 이번 변경과 무관해 그대로.",
+        "가운데 아이콘 상자(white/20 위 흰 아이콘)는 바뀌지 않았고 장식 그래픽으로 4형에서도 4.18:1이라 비텍스트 3:1 기준을 넘는다.",
+        "completion 값을 세션 pending 키와 대조하지 않아 임의 문자열로 결과·완료 기록이 가능(이전 메모 유지, 통계 정확도 문제).",
+        "Q6의 접근성 배지 감점 1점은 해소되어 삭제, 나머지 감점(유용성 −1, 깊이 −2, 접근성 레이더 차트 −1)은 유지."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T20:55:15+09:00",
+  "postReviewEdits": []
+}

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:05:31.695Z",
+  "updatedAt": "2026-12-25T11:55:40.218Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -125342,7 +125342,7 @@
         "src/app/utility/page.tsx"
       ],
       "status": "approved",
-      "author": "Risky batch 71 utility-index author A, B, C (executor); Risky batch 72 integrator update",
+      "author": "Risky batch 71 utility-index author A, B, C (executor); Risky batch 72 integrator update; Risky batch 73 integrator update",
       "readerQuestion": "테니스프렌즈에 어떤 무료 도구가 있고, 각 도구가 실제로 무엇을 해 주나요?",
       "differentiation": null,
       "before": {
@@ -125353,7 +125353,7 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "77bcd75c1aab741d5c26350398daa23ee3d60085eb2ba0d68f6f5d099765b420",
+        "contentHash": "32f3c0f67151515e589cbf408c564c2c16757b09ed605229b312a16d041f30bd",
         "scores": {
           "facts": 25,
           "sources": 15,
@@ -125369,29 +125369,38 @@
       "sources": [
         {
           "official": true,
-          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
-          "checkedAt": "2026-12-25T19:44:25+09:00",
+          "url": "https://www.who.int/news-room/q-a-detail/radiation-the-ultraviolet-(uv)-index",
+          "checkedAt": "2026-12-25T20:23:12+09:00",
           "claims": [
-            "swing-analyzer 카드가 가리키는 타점 기준(몸 옆쪽 조금 앞)의 근거"
+            "weather-check 카드 features의 'WHO·NHS 자외선 안내' 근거: UV 3~7은 한낮 그늘·셔츠·자외선 차단제·모자, 8 이상은 한낮 야외 활동을 피하라는 WHO 안내"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch72-U-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
         },
         {
           "official": true,
-          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-a-tennis-forehand/",
-          "checkedAt": "2026-12-25T19:44:25+09:00",
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-25T20:23:12+09:00",
           "claims": [
-            "swing-analyzer 카드의 네 항목(준비 자세·옆으로 서기·타점·마무리) 순서의 근거"
+            "apparel-recommendation 'AAOS 신발 시착 팁'(하루 끝·운동 뒤, 평소 양말, 1/2인치 여유)과 shoe-wear-tracker 'AAOS 코트화 안내'(모든 방향 안정성, 신지 않아도 쿠셔닝이 약해짐) 근거"
           ],
-          "evidencePath": ".goal-harness/content-90-20261020/risky-batch72-U-editorial-review.json"
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+          "checkedAt": "2026-12-25T20:23:12+09:00",
+          "claims": [
+            "tennis-goal-streak-tracker 'NHS 활동 지침 참고 링크' 근거: 주 150분 중강도 또는 75분 고강도, 주 2일 이상 근력, 4~5일 이상에 고르게 나누기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
         }
       ],
       "review": {
         "reviewer": "Independent AI editorial reviewer (critic/verifier)",
-        "reviewedAt": "2026-12-25T19:44:25+09:00",
+        "reviewedAt": "2026-12-25T20:42:46+09:00",
         "verdict": "approved",
-        "evidencePath": ".goal-harness/content-90-20261020/risky-batch72-U-editorial-review.json",
-        "contentHash": "77bcd75c1aab741d5c26350398daa23ee3d60085eb2ba0d68f6f5d099765b420"
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json",
+        "contentHash": "32f3c0f67151515e589cbf408c564c2c16757b09ed605229b312a16d041f30bd"
       },
       "checks": [],
       "deployment": {
@@ -125466,9 +125475,9 @@
       "sourceFiles": [
         "src/app/utility/apparel-recommendation/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 73 tool-page author P (executor); Risky batch 73 fix author (executor)",
+      "readerQuestion": "날씨에 맞춰 테니스 칠 때 무엇을 입고 신으면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "79b0e662ee553753bc2a644702296b5b0afc33dc04c0a7230f04da7fe0de441d",
@@ -125478,18 +125487,68 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "508386728b028c1c5ffdf35f0c1a67085f7f81797f0b27dc2022dd4e4d6e01b5",
-        "scores": {},
-        "score": null,
+        "contentHash": "e42e9d5ca6ab3c672814faabe3e45a0e728a3982031dbf490a65f4d9a3e3014e",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/",
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "a wide-brimmed hat that shades the face, neck and ears",
+            "wraparound lenses or wide arms, CE Mark, BS EN ISO 12312-1:2013",
+            "UV 3 이상이면 피부 보호를 고려(consider)",
+            "SPF 30 이상, UVA 별 4개 이상",
+            "2시간마다, 땀·수건 닦은 뒤·물에 들어간 직후 다시 바르기",
+            "페이지 최종 검토 2026-03-24"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "코트화는 모든 방향의 안정성을 위해 설계",
+            "발이 붓으므로 하루 끝이나 운동 뒤, 운동 때 신는 양말로 시착",
+            "가장 긴 발가락과 신발 끝 사이 최소 1/2인치",
+            "쿠셔닝은 신지 않아도 시간이 지나면 약해질 수 있음",
+            "클레이 전용 밑창 언급 없음(잔디·필드 터프는 스파이크를 일반 스포츠 기준으로만 언급)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/214900/artclView.do",
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "시원한 장소로 옮기고 물수건·물·얼음·부채·선풍기로 체온을 내리며, 호전되지 않으면 의료기관 방문",
+            "의식이 없으면 신속히 119 신고, 질식 위험으로 음료를 억지로 먹이지 않음",
+            "갈증이 없어도 규칙적으로 물 마시기(*신장질환자는 의사와 상담 후 섭취)",
+            "심혈관질환·당뇨병·뇌졸중 등 만성질환자: 더위에 오래 노출되지 않도록 주의, 기존 치료 유지, 무더위에는 활동 강도를 평소보다 낮춤",
+            "가장 더운 시간대(낮 12시~5시) 야외작업·운동 자제",
+            "헐렁하고 밝은색의 가벼운 옷"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T20:42:46+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json",
+        "contentHash": "e42e9d5ca6ab3c672814faabe3e45a0e728a3982031dbf490a65f4d9a3e3014e"
       },
       "checks": [],
       "deployment": {
@@ -125503,7 +125562,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -125906,9 +125965,9 @@
       "sourceFiles": [
         "src/app/utility/court-conditions/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 73 tool-page author P (executor); Risky batch 73 fix author (executor)",
+      "readerQuestion": "오늘 코트 표면·조명·날씨에서 어떻게 칠지 미리 정하려면?",
       "differentiation": null,
       "before": {
         "contentHash": "b2d962a7a85165e0fc040c368475e12cd81af1031517366bee36c7a11f1abf4a",
@@ -125918,18 +125977,74 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "daab7b9ae46a4a11c687670ff8786e6cc4e9d191f49752cd33baf5b2279718cf",
-        "scores": {},
-        "score": null,
+        "contentHash": "8d29ec9149067f5cb494205373fb33a479db62fb1706ba00e519a9de43569f25",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "Call 999 now 목록 7개 항목(매우 높은 체온, 땀 없이 뜨겁고 붉을 수 있는 피부, 빠른 심박, 빠른 호흡·숨 가쁨, 혼란·협응 저하, 발작, 의식 소실)",
+            "시원한 곳에서 쉬고 식히고 수분을 마신 뒤 30분이 지나도 계속 아프면 999",
+            "페이지 최종 검토 2026-05-28"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/214900/artclView.do",
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "시원한 장소로 옮기고 물수건·물·얼음·부채·선풍기로 체온을 내리며, 호전되지 않으면 의료기관 방문",
+            "의식이 없으면 신속히 119 신고, 질식 위험으로 음료를 억지로 먹이지 않음",
+            "갈증이 없어도 규칙적으로 물 마시기(*신장질환자는 의사와 상담 후 섭취)",
+            "심혈관질환·당뇨병·뇌졸중 등 만성질환자: 더위에 오래 노출되지 않도록 주의, 기존 치료 유지, 무더위에는 활동 강도를 평소보다 낮춤",
+            "가장 더운 시간대(낮 12시~5시) 야외작업·운동 자제",
+            "헐렁하고 밝은색의 가벼운 옷"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.weather.gov/fwd/heat1",
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "high relative humidity retards evaporation(땀 증발로 식히는 방식의 단점)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.weather.gov/safety/lightning-sports",
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "천둥이 들리면 폭풍이 10마일 안에 있을 가능성이 높고, 낙뢰 위험 범위는 구름 아래 6~10마일",
+            "활동을 즉시 멈추고 안전한 곳으로",
+            "배선·배관이 있는 튼튼한 건물, 없으면 창문을 닫은 지붕 있는 금속 차량",
+            "더그아웃·비가림 쉼터·창고 등 작은 야외 구조물은 안전하지 않음",
+            "마지막 천둥 뒤 최소 30분 기다린 뒤 재개"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T20:42:46+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json",
+        "contentHash": "8d29ec9149067f5cb494205373fb33a479db62fb1706ba00e519a9de43569f25"
       },
       "checks": [],
       "deployment": {
@@ -125943,7 +126058,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -126151,9 +126266,9 @@
       "sourceFiles": [
         "src/app/utility/equipment-maintenance-scheduler/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 73 tool-page author Q (executor); Risky batch 73 fix author (executor)",
+      "readerQuestion": "내 플레이 빈도에서 스트링·그립·신발·라켓을 대략 언제 점검하면 되나?",
       "differentiation": null,
       "before": {
         "contentHash": "cfe72da17d6e4e14a141a8fe847b355144660ba0dc9b08afc0bd28d90af5dcc0",
@@ -126163,18 +126278,40 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "642e6ed3c51244620a1244cad7b9cf0af6e436eaf8309f234745d18c91020f8d",
-        "scores": {},
-        "score": null,
+        "contentHash": "3f0d810ef520b7b559ed3e4b16af99b598bef0a99c3b04a539dfea8fd1109883",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-25T20:25:09+09:00",
+          "claims": [
+            "코트화(농구·테니스·배구)는 모든 방향의 안정성을 위해 설계",
+            "쿠셔닝은 사용하지 않아도 시간이 지나며 효과가 떨어질 수 있음",
+            "종목에 맞는 신발이 편안함·경기력 향상과 부상 예방에 도움",
+            "테니스 선수는 테니스 매장에서 구입 권장",
+            "테니스화 교체 시간·개월 기준은 없음(러닝화 기준만)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T20:25:09+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q-editorial-review.json",
+        "contentHash": "3f0d810ef520b7b559ed3e4b16af99b598bef0a99c3b04a539dfea8fd1109883"
       },
       "checks": [],
       "deployment": {
@@ -126188,7 +126325,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -126952,9 +127089,9 @@
       "sourceFiles": [
         "src/app/utility/goal-setting/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 73 tool-page author Q (executor); Risky batch 73 fix author (executor)",
+      "readerQuestion": "테니스 연습 목표를 숫자로 적어 두고 진행률을 다시 열어 봐도 남게 기록할 수 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "5b194b4e82bede61e0c8e820960f48dc53d89399bc0149de21e359373ba0ac6a",
@@ -126964,18 +127101,49 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "05f4b8efce6ede7364c1384a035805cdb87b32556bc4428001c30b86e1df9475",
-        "scores": {},
-        "score": null,
+        "contentHash": "7140a56d356d30d99072ad9f369aae6ebd00161f8c85013459b6749818dec80d",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+          "checkedAt": "2026-12-25T20:25:09+09:00",
+          "claims": [
+            "성인 주당 중강도 150분 또는 고강도 75분",
+            "주 2일 이상 근력 운동",
+            "4~5일 이상 또는 매일 고르게 나누기",
+            "페이지에 통증 시 중단 안내는 없음(최종 검토 2024-05-22)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "checkedAt": "2026-12-25T20:25:09+09:00",
+          "claims": [
+            "워밍업 최소 6분",
+            "통증이 느껴지거나 몸이 좋지 않으면 즉시 중단(최종 검토 2026-06-24)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T20:25:09+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q-editorial-review.json",
+        "contentHash": "7140a56d356d30d99072ad9f369aae6ebd00161f8c85013459b6749818dec80d"
       },
       "checks": [],
       "deployment": {
@@ -126989,7 +127157,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -127617,9 +127785,9 @@
       "sourceFiles": [
         "src/app/utility/match-recorder/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 73 tool-page author P (executor); Risky batch 73 fix author (executor)",
+      "readerQuestion": "테니스 경기 점수와 메모를 어디에 어떻게 남겨 두면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d205b30ac5f2e18e3928b3398454d0233aaa6f828dca3355d317773224fea65d",
@@ -127629,18 +127797,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2e56d0cf0016bd7d24133661deabf0baaa20aba653601d1fe5a43061d46f063e",
-        "scores": {},
-        "score": null,
+        "contentHash": "b6ce99366953989df38b14e3c857d2bbea4f758a131711b44bd34e8c1e4041f9",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T20:25:50+09:00",
+          "claims": [
+            "규칙 6 세트 6게임·2게임 차",
+            "규칙 5b 타이브레이크 7점·2점 차",
+            "부록 VI 4항 10점 매치 타이브레이크(2점 차)가 결정 세트를 대신함",
+            "부록 VI 노애드·짧은 세트 존재(클럽 방식 언급)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T20:25:50+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P-editorial-review.json",
+        "contentHash": "b6ce99366953989df38b14e3c857d2bbea4f758a131711b44bd34e8c1e4041f9"
       },
       "checks": [],
       "deployment": {
@@ -127654,7 +127843,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -127666,9 +127855,9 @@
       "sourceFiles": [
         "src/app/utility/match-recorder/test/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 73 tool-page author P (executor); Risky batch 73 fix author (executor)",
+      "readerQuestion": "경기 점수를 입력하면 승패가 어떻게 정해지나요?",
       "differentiation": null,
       "before": {
         "contentHash": "2eadf1de4274ced218eb9a5470a68f77c60e9074d93f9dddfc7c2afd2c89d6f6",
@@ -127678,18 +127867,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "198343ec02943ad88a21aedc962e05e9a259f54c9cba487780d55dde0f7b7dad",
-        "scores": {},
-        "score": null,
+        "contentHash": "ab1fcce634f5371f3d201ab54504f57b107a440e24e7c013e2a4d83275c8ec44",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T20:41:31+09:00",
+          "claims": [
+            "규칙 5 노애드(듀스에서 결정 포인트)",
+            "규칙 6·7 짧은 세트(먼저 4게임, 2게임 차)",
+            "규칙 7·부록 VI 10점 매치 타이브레이크가 결정 세트를 대신함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T20:41:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q2-editorial-review.json",
+        "contentHash": "ab1fcce634f5371f3d201ab54504f57b107a440e24e7c013e2a4d83275c8ec44"
       },
       "checks": [],
       "deployment": {
@@ -127703,7 +127912,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -128417,9 +128626,9 @@
       "sourceFiles": [
         "src/app/utility/opponent-analyzer/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 73 tool-page author P (executor); Risky batch 73 fix author (executor)",
+      "readerQuestion": "상대 스타일에 따라 경기 초반에 무엇을 시험해 보면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d71b338bd53efb060e3e3ae8941dc576293460da9847252ab04619eb972e506e",
@@ -128429,18 +128638,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6447fe216a55c9da77787e2e71f49f06aa9a4d4fa84fc034a35e62178e34881a",
-        "scores": {},
-        "score": null,
+        "contentHash": "0065389422f451fc26de95f76855b63e9bf26f5ce57c08ca5ba2502dd2cdadc2",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T20:25:50+09:00",
+          "claims": [
+            "규칙 29a 포인트 사이 25초·체인지오버 90초·세트 브레이크 120초",
+            "규칙 29a 세트 첫 게임 뒤·타이브레이크 중 휴식 없는 코트 체인지(누락 지적 근거)",
+            "규칙 10 홀수 게임 뒤 코트 체인지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T20:25:50+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P-editorial-review.json",
+        "contentHash": "0065389422f451fc26de95f76855b63e9bf26f5ce57c08ca5ba2502dd2cdadc2"
       },
       "checks": [],
       "deployment": {
@@ -128454,7 +128683,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -128564,9 +128793,9 @@
       "sourceFiles": [
         "src/app/utility/play-style-test/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 73 tool-page author Q (executor); Risky batch 73 fix author (executor)",
+      "readerQuestion": "이 플레이 스타일 테스트는 어떤 유형을 어떤 방식으로 알려 주나?",
       "differentiation": null,
       "before": {
         "contentHash": "f88550641e6aff74ff7928400a3de8fe9ac5f42f6a1ff36539d220b353d9ed86",
@@ -128576,18 +128805,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "536dc7168ca83d20bb045933ddcaf3a9d67e1f85d797074bf68713893caf4be5",
-        "scores": {},
-        "score": null,
+        "contentHash": "243fba7d3784fbdb7b072212fcefa0690686be66af4a27e5852127ea6156a8ad",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/insights-playing-styles",
+          "checkedAt": "2026-12-25T20:45:50+09:00",
+          "claims": [
+            "게시일 2022-08-05",
+            "TennisViz 6개 스타일: Big Server, Serve and Volleyer, All-Court Player, Attacking Baseliner, Solid Baseliner, Counter Puncher"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q3-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T20:45:15+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q3-editorial-review.json",
+        "contentHash": "243fba7d3784fbdb7b072212fcefa0690686be66af4a27e5852127ea6156a8ad"
       },
       "checks": [],
       "deployment": {
@@ -128601,7 +128849,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -128613,9 +128861,9 @@
       "sourceFiles": [
         "src/app/utility/play-style-test/result/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 73 tool-page author Q (executor); Risky batch 73 fix author (executor)",
+      "readerQuestion": "내 결과 유형은 무엇이고 그래프와 설명은 무엇을 뜻하나?",
       "differentiation": null,
       "before": {
         "contentHash": "2242748c0a48ffb3cc2e707c407e138c42b82111194b829a125fbff8aa73ee6d",
@@ -128625,18 +128873,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "bf60f0248d13e6398286b989c1383d7d790f27e4033c62ef2a5c485cd72d1fa9",
-        "scores": {},
-        "score": null,
+        "contentHash": "5751d5f7659b7e6eebcf7167359fc8890f1abc7e88d9e00e1ed2de092d2897f3",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/insights-playing-styles",
+          "checkedAt": "2026-12-25T20:50:37+09:00",
+          "claims": [
+            "게시일 2022-08-05(ATP Staff)",
+            "TennisViz가 ATP 선수의 플레이 스타일을 분류(부제)",
+            "AI가 경기 데이터 지점을 분석해 스타일을 정함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q7-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T20:55:15+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q7-editorial-review.json",
+        "contentHash": "5751d5f7659b7e6eebcf7167359fc8890f1abc7e88d9e00e1ed2de092d2897f3"
       },
       "checks": [],
       "deployment": {
@@ -128650,7 +128918,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -128662,9 +128930,9 @@
       "sourceFiles": [
         "src/app/utility/play-style-test/test/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 73 tool-page author Q (executor); Risky batch 73 fix author (executor)",
+      "readerQuestion": "질문에 어떻게 답해야 하고 결과는 어떻게 계산되나?",
       "differentiation": null,
       "before": {
         "contentHash": "dcc32fd08e202b1def68539a0f2d998ca185059aa1e932b961c62621684e2939",
@@ -128674,18 +128942,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "93b2eeff358b493afeef958d924aa05a16c2dd5b3021d0715a3a4e17a84196ad",
-        "scores": {},
-        "score": null,
+        "contentHash": "990b8522f1159969191b613bf72431bc47dab3e9b634b7657585697b3be4cd68",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/insights-playing-styles",
+          "checkedAt": "2026-12-25T20:50:37+09:00",
+          "claims": [
+            "게시일 2022-08-05(ATP Staff) — 페이지의 '2022년 기사', '2022년 8월 5일'",
+            "부제: TennisViz가 ATP 선수의 플레이 스타일을 분류 — 페이지의 'TennisViz가 … 분류한다고 소개'",
+            "AI가 포인트 유형·마무리 방식·공격/수비 샷 비율·서브 속도 등 데이터를 분석 — '경기 데이터를 분석해'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q6-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T20:53:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q6-editorial-review.json",
+        "contentHash": "990b8522f1159969191b613bf72431bc47dab3e9b634b7657585697b3be4cd68"
       },
       "checks": [],
       "deployment": {
@@ -128699,7 +128987,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -128711,9 +128999,9 @@
       "sourceFiles": [
         "src/app/utility/practice-drill-generator/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 73 tool-page author Q (executor); Risky batch 73 fix author (executor)",
+      "readerQuestion": "정한 시간 안에 할 테니스 연습 드릴 순서를 빠르게 짜 볼 수 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "1fd419f17893fe0501e85082ceddcad18be6aa5f283dfd52eeacec6556f300d2",
@@ -128723,18 +129011,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6970559ba595296e3906441fe2b9b1ce137455066ebb51d2ef10ada33441d681",
-        "scores": {},
-        "score": null,
+        "contentHash": "a256f0797083c4fb747701e105612267ad021e6107a58cd94568f133357d406e",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "checkedAt": "2026-12-25T20:25:09+09:00",
+          "claims": [
+            "워밍업 최소 6분",
+            "통증이 느껴지거나 몸이 좋지 않으면 즉시 중단(최종 검토 2026-06-24)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T20:25:09+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q-editorial-review.json",
+        "contentHash": "a256f0797083c4fb747701e105612267ad021e6107a58cd94568f133357d406e"
       },
       "checks": [],
       "deployment": {
@@ -128748,7 +129055,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -129465,9 +129772,9 @@
       "sourceFiles": [
         "src/app/utility/shoe-wear-tracker/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 73 tool-page author Q (executor); Risky batch 73 fix author (executor)",
+      "readerQuestion": "테니스화를 바꿔야 할 때인지 직접 어떻게 확인하나?",
       "differentiation": null,
       "before": {
         "contentHash": "36029b775e17e886c251cae27b12d0256a1cd9f4ec426434659768f9f90a0056",
@@ -129477,18 +129784,40 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "21ba3e608cb329ed8f9db13e5edd8f095281e4788939d0d5b892e7ae58b0b23d",
-        "scores": {},
-        "score": null,
+        "contentHash": "37c2bab5f23bdc887d6bb20f86b14fa7f6d95e9c18f161baa0f31d8cf96a0b27",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "코트화는 모든 방향의 안정성을 위해 설계",
+            "발이 붓으므로 하루 끝이나 운동 뒤, 운동 때 신는 양말로 시착",
+            "가장 긴 발가락과 신발 끝 사이 최소 1/2인치",
+            "쿠셔닝은 신지 않아도 시간이 지나면 약해질 수 있음",
+            "클레이 전용 밑창 언급 없음(잔디·필드 터프는 스파이크를 일반 스포츠 기준으로만 언급)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T20:42:46+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json",
+        "contentHash": "37c2bab5f23bdc887d6bb20f86b14fa7f6d95e9c18f161baa0f31d8cf96a0b27"
       },
       "checks": [],
       "deployment": {
@@ -129502,7 +129831,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -129996,9 +130325,9 @@
       "sourceFiles": [
         "src/app/utility/tennis-dictionary/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 73 tool-page author P (executor); Risky batch 73 fix author (executor)",
+      "readerQuestion": "경기 중 들은 테니스 용어의 뜻을 빨리 찾으려면?",
       "differentiation": null,
       "before": {
         "contentHash": "c832aa68a077af2f9251b31e1df5dd8bcbe4adb8a06228a2ec99c30149c8de83",
@@ -130008,18 +130337,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d4a276fb1f5d5c130919e1b15b0a7ecade0a5ca8eb1d8795b3426b308f9be30b",
-        "scores": {},
-        "score": null,
+        "contentHash": "dc3991bc80ab389bafba966db12e744192dea7a0aed055080c16725c380dc332",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T20:25:50+09:00",
+          "claims": [
+            "규칙 5b 타이브레이크 7점·2점 차",
+            "규칙 22 서브 렛은 그 서브만 무효·다시 서브, 횟수 제한 없음",
+            "규칙 18 풋 폴트·규칙 19 서브 폴트(감점 근거)",
+            "규칙 5 듀스·어드밴티지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T20:25:50+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P-editorial-review.json",
+        "contentHash": "dc3991bc80ab389bafba966db12e744192dea7a0aed055080c16725c380dc332"
       },
       "checks": [],
       "deployment": {
@@ -130033,7 +130383,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -130131,9 +130481,9 @@
       "sourceFiles": [
         "src/app/utility/tennis-goal-streak-tracker/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 73 tool-page author Q (executor); Risky batch 73 fix author (executor)",
+      "readerQuestion": "작은 연습 목표를 몇 주 연속 지켰는지 어떻게 세면 되나?",
       "differentiation": null,
       "before": {
         "contentHash": "2046246ab91a8992cbf0206c97c3fd87f325366cc12d5d490f607506fd91f055",
@@ -130143,18 +130493,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6b39dfbd917e4ebe9d3297c847d3ef63396464d5fc432027f173e7b1f65b2147",
-        "scores": {},
-        "score": null,
+        "contentHash": "c3d67443531541ec1819f191fea373e2feba480db35fb71d13e6528cdaaf8d4c",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+          "checkedAt": "2026-12-25T20:25:09+09:00",
+          "claims": [
+            "성인 주당 중강도 150분 또는 고강도 75분",
+            "주 2일 이상 근력 운동",
+            "4~5일 이상 또는 매일 고르게 나누기",
+            "페이지에 통증 시 중단 안내는 없음(최종 검토 2024-05-22)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T20:25:09+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-Q-editorial-review.json",
+        "contentHash": "c3d67443531541ec1819f191fea373e2feba480db35fb71d13e6528cdaaf8d4c"
       },
       "checks": [],
       "deployment": {
@@ -130168,7 +130539,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -131036,9 +131407,9 @@
       "sourceFiles": [
         "src/app/utility/weather-check/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 73 tool-page author P (executor); Risky batch 73 fix author (executor)",
+      "readerQuestion": "예보 수치를 보고 오늘 야외 테니스를 쳐도 될지 어떻게 판단하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "5cfcfaed4e3ef05d65d3ebd8df12ce4554067c5ab350ce56a398e095860a1896",
@@ -131048,18 +131419,98 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7410eb6c01e2a8efe337debac54caac1cc12d2163119e5ccaa15858db0070857",
-        "scores": {},
-        "score": null,
+        "contentHash": "41be6ad274d8b63ee02571dd8abfe2cb0d5b644efb6ff4811a6d5b8e91e493b3",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "Call 999 now 목록 7개 항목(매우 높은 체온, 땀 없이 뜨겁고 붉을 수 있는 피부, 빠른 심박, 빠른 호흡·숨 가쁨, 혼란·협응 저하, 발작, 의식 소실)",
+            "시원한 곳에서 쉬고 식히고 수분을 마신 뒤 30분이 지나도 계속 아프면 999",
+            "페이지 최종 검토 2026-05-28"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/214900/artclView.do",
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "시원한 장소로 옮기고 물수건·물·얼음·부채·선풍기로 체온을 내리며, 호전되지 않으면 의료기관 방문",
+            "의식이 없으면 신속히 119 신고, 질식 위험으로 음료를 억지로 먹이지 않음",
+            "갈증이 없어도 규칙적으로 물 마시기(*신장질환자는 의사와 상담 후 섭취)",
+            "심혈관질환·당뇨병·뇌졸중 등 만성질환자: 더위에 오래 노출되지 않도록 주의, 기존 치료 유지, 무더위에는 활동 강도를 평소보다 낮춤",
+            "가장 더운 시간대(낮 12시~5시) 야외작업·운동 자제",
+            "헐렁하고 밝은색의 가벼운 옷"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.weather.gov/fwd/heat1",
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "high relative humidity retards evaporation(땀 증발로 식히는 방식의 단점)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.weather.gov/safety/lightning-sports",
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "천둥이 들리면 폭풍이 10마일 안에 있을 가능성이 높고, 낙뢰 위험 범위는 구름 아래 6~10마일",
+            "활동을 즉시 멈추고 안전한 곳으로",
+            "배선·배관이 있는 튼튼한 건물, 없으면 창문을 닫은 지붕 있는 금속 차량",
+            "더그아웃·비가림 쉼터·창고 등 작은 야외 구조물은 안전하지 않음",
+            "마지막 천둥 뒤 최소 30분 기다린 뒤 재개"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.who.int/news-room/q-a-detail/radiation-the-ultraviolet-(uv)-index",
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "UV 3~7: 한낮 그늘, 셔츠·선크림·모자",
+            "UV 8 이상: 한낮 바깥 활동 피하고 그늘, 셔츠·선크림·모자 필수"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/",
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "a wide-brimmed hat that shades the face, neck and ears",
+            "wraparound lenses or wide arms, CE Mark, BS EN ISO 12312-1:2013",
+            "UV 3 이상이면 피부 보호를 고려(consider)",
+            "SPF 30 이상, UVA 별 4개 이상",
+            "2시간마다, 땀·수건 닦은 뒤·물에 들어간 직후 다시 바르기",
+            "페이지 최종 검토 2026-03-24"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T20:42:46+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch73-P2-editorial-review.json",
+        "contentHash": "41be6ad274d8b63ee02571dd8abfe2cb0d5b644efb6ff4811a6d5b8e91e493b3"
       },
       "checks": [],
       "deployment": {
@@ -131073,7 +131524,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     }
   ],

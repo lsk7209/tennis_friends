@@ -8,6 +8,8 @@ import { safeStorageGet, safeStorageSet } from "@/lib/safe-storage";
 export const MATCH_RECORDS_KEY = "tennisfriends:match-records:v1";
 export const MATCH_RECORDS_LIMIT = 200;
 
+export type MatchResult = "win" | "loss" | "draw";
+
 export interface MatchSet {
   setNumber: number;
   myScore: number;
@@ -22,7 +24,7 @@ export interface MatchRecord {
   courtType: string;
   matchType: string;
   sets: MatchSet[];
-  result: "win" | "loss";
+  result: MatchResult;
   duration: string;
   weather: string;
   notes: string;
@@ -42,10 +44,23 @@ function isMatchRecord(value: unknown): value is MatchRecord {
   const r = value as Record<string, unknown>;
   return (
     [r.id, r.savedAt, r.date, r.opponent, r.courtType, r.matchType, r.duration, r.weather, r.notes].every(isString) &&
-    (r.result === "win" || r.result === "loss") &&
+    (r.result === "win" || r.result === "loss" || r.result === "draw") &&
     Array.isArray(r.sets) && r.sets.every(isMatchSet) &&
     Array.isArray(r.improvementPoints) && r.improvementPoints.every(isString)
   );
+}
+
+/**
+ * Result from set counts only: more sets won is "win", fewer is "loss", and an
+ * equal count (for example 1-1 when play stopped, or no completed set yet) is
+ * "draw", shown as "승패 미정". A set with equal games counts for nobody.
+ */
+export function matchResultFromSets(sets: MatchSet[]): MatchResult {
+  const won = sets.filter((set) => set.myScore > set.opponentScore).length;
+  const lost = sets.filter((set) => set.myScore < set.opponentScore).length;
+  if (won > lost) return "win";
+  if (won < lost) return "loss";
+  return "draw";
 }
 
 /** Parses stored JSON, dropping anything that is not a valid record. Never throws. */

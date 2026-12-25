@@ -1,0 +1,571 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T20:42:46+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "Delta re-review after fixes (batch 73): /utility/weather-check, /utility/court-conditions, /utility/apparel-recommendation, /utility/shoe-wear-tracker, /utility index (changed cards apparel-recommendation, equipment-maintenance-scheduler, opponent-analyzer, match-recorder, shoe-wear-tracker)",
+  "sourceAccess": "WebFetch로 직접 다시 연 출처: NHS heat-exhaustion-heatstroke(최종 검토 2026-05-28, Call 999 목록·30분 규칙 원문 확인), KDCA 보도자료 214900(2024-06-11; 응급조치·의식 없음 119·신장질환 주석·만성질환 문장 전문), NWS weather.gov/fwd/heat1(습도·증발 문장), NWS weather.gov/safety/lightning-sports(중단 기준·대피 장소·작은 구조물·30분), NHS sunscreen-and-sun-safety(최종 검토 2026-03-24; 모자·선글라스·SPF·재도포), WHO UV index Q&A(3~7, 8 이상), AAOS OrthoInfo athletic-shoes(시착·1/2인치·코트화·쿠셔닝, 클레이 밑창 언급 없음). 일부 응답은 WebFetch 캐시 사본(2026-12-11~12-25 수집)이었음. LTA 표면 페이지는 해당 문장이 바뀌지 않아 다시 열지 않음. 저장소는 읽기만 했고 스크립트는 실행하지 않음.",
+  "items": [
+    {
+      "route": "/utility/weather-check",
+      "contentHash": "41be6ad274d8b63ee02571dd8abfe2cb0d5b644efb6ff4811a6d5b8e91e493b3",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "119 신고 기준이 NHS 'Call 999 now' 목록 7개 항목과 30분 규칙을 빠짐없이 옮겼고, 질병관리청 응급조치·의식 없음 대응과 나란히 적혀 독자가 언제 신고할지 분명합니다.",
+        "습도 경고가 '땀이 잘 증발하지 않아 몸이 덜 식을 수 있다'로 고쳐져 NWS 설명과 맞고, 출처가 점수 기준 문단에 달렸습니다.",
+        "낙뢰 위험이 점수에 없다는 사실을 밝히고 NWS 야외 스포츠 낙뢰 안전 수칙을 별도 문단으로 붙였습니다.",
+        "만성질환 문장이 질병관리청 원문(신장질환 물 섭취 상담, 심혈관·당뇨·뇌졸중은 노출 주의·치료 유지·활동 강도 낮추기)과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "히어로 문단 - 날씨누리 안내",
+          "reason": "이전 감점 유지: '날씨누리에서 확인한 … 6가지'라고만 안내하고, 자외선 지수·가시거리를 날씨누리 어디서 찾는지 적지 않아 사용자가 값을 찾다 막힐 수 있습니다(이번 수정에서 바뀌지 않음).",
+          "fix": "자외선 지수는 생활기상지수, 가시거리는 관측 자료에서 확인한다는 식으로 값별 위치를 적거나, 찾지 못한 값은 기본값을 두라고 안내하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "주의 사항 - 습도 80% 초과 경고",
+          "reason": "새 문제: 습도 경고(땀이 증발하지 않아 몸이 덜 식음)가 기온과 상관없이 나옵니다. 5°C·습도 90%에서도 같은 열 관련 경고가 뜨는데, 인용한 NWS 열 안내는 더운 날 열지수 맥락의 설명이라 추운 날에는 맞지 않는 안내가 됩니다.",
+          "fix": "기온이 높을 때(예: 27°C 이상)만 증발·냉각 문장을 보여 주고, 낮은 기온에서는 '땀에 젖은 옷이 체온을 빼앗을 수 있으니 갈아입을 옷을 챙기세요'(편집부 팁)처럼 다른 문장을 쓰세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-heatstroke",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "Call 999 now 목록 7개 항목(매우 높은 체온, 땀 없이 뜨겁고 붉을 수 있는 피부, 빠른 심박, 빠른 호흡·숨 가쁨, 혼란·협응 저하, 발작, 의식 소실)",
+            "시원한 곳에서 쉬고 식히고 수분을 마신 뒤 30분이 지나도 계속 아프면 999",
+            "페이지 최종 검토 2026-05-28"
+          ]
+        },
+        {
+          "id": "kdca-heat-2024-06-11",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/214900/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "시원한 장소로 옮기고 물수건·물·얼음·부채·선풍기로 체온을 내리며, 호전되지 않으면 의료기관 방문",
+            "의식이 없으면 신속히 119 신고, 질식 위험으로 음료를 억지로 먹이지 않음",
+            "갈증이 없어도 규칙적으로 물 마시기(*신장질환자는 의사와 상담 후 섭취)",
+            "심혈관질환·당뇨병·뇌졸중 등 만성질환자: 더위에 오래 노출되지 않도록 주의, 기존 치료 유지, 무더위에는 활동 강도를 평소보다 낮춤",
+            "가장 더운 시간대(낮 12시~5시) 야외작업·운동 자제",
+            "헐렁하고 밝은색의 가벼운 옷"
+          ]
+        },
+        {
+          "id": "nws-fwd-heat1",
+          "url": "https://www.weather.gov/fwd/heat1",
+          "official": true,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "high relative humidity retards evaporation(땀 증발로 식히는 방식의 단점)"
+          ]
+        },
+        {
+          "id": "nws-lightning-sports",
+          "url": "https://www.weather.gov/safety/lightning-sports",
+          "official": true,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "천둥이 들리면 폭풍이 10마일 안에 있을 가능성이 높고, 낙뢰 위험 범위는 구름 아래 6~10마일",
+            "활동을 즉시 멈추고 안전한 곳으로",
+            "배선·배관이 있는 튼튼한 건물, 없으면 창문을 닫은 지붕 있는 금속 차량",
+            "더그아웃·비가림 쉼터·창고 등 작은 야외 구조물은 안전하지 않음",
+            "마지막 천둥 뒤 최소 30분 기다린 뒤 재개"
+          ]
+        },
+        {
+          "id": "who-uv-index",
+          "url": "https://www.who.int/news-room/q-a-detail/radiation-the-ultraviolet-(uv)-index",
+          "official": true,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "UV 3~7: 한낮 그늘, 셔츠·선크림·모자",
+            "UV 8 이상: 한낮 바깥 활동 피하고 그늘, 셔츠·선크림·모자 필수"
+          ]
+        },
+        {
+          "id": "nhs-sun-safety",
+          "url": "https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/",
+          "official": true,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "a wide-brimmed hat that shades the face, neck and ears",
+            "wraparound lenses or wide arms, CE Mark, BS EN ISO 12312-1:2013",
+            "UV 3 이상이면 피부 보호를 고려(consider)",
+            "SPF 30 이상, UVA 별 4개 이상",
+            "2시간마다, 땀·수건 닦은 뒤·물에 들어간 직후 다시 바르기",
+            "페이지 최종 검토 2026-03-24"
+          ]
+        },
+        {
+          "id": "repo-code",
+          "url": "file:///home/claude/tennis_friends/src/app/utility/weather-check/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "감점표(−35/−30, −15, −20, −35, −10, −10)와 판정 구간이 코드와 일치",
+            "저장하지 않음 문구가 코드와 일치(저장 로직 없음)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "119 항목을 NHS 'Call 999 now' 목록과 한 줄씩 대조했습니다: 매우 높은 체온·땀 없이 뜨거운(붉을 수 있는) 피부·빠른 심박·빠른 호흡 또는 숨 가쁨·혼란과 협응 저하·발작·의식 소실 7개가 빠짐없이 들어 있고 '그리고/또는'이 바뀐 곳이 없습니다(혼란 'and' 협응 저하는 NHS 원문도 and). 30분 규칙은 '시원한 곳에서 쉬고 식히며 물을 마셔도 30분 뒤 나아지지 않으면'으로 NHS 세 조건과 일치합니다. KDCA 의식 없음→119·음료 억지로 먹이지 않기, 신장질환자 물 섭취 의사 상담, 심혈관질환·당뇨·뇌졸중 문장도 원문 의미 그대로입니다. 진료 기준이 좁아지거나 넓어진 곳이 없어 거부권 사유가 없습니다.",
+        "낙뢰 문단은 NWS 원문과 의미가 맞습니다(천둥=폭풍 10마일 이내, 즉시 중단, 배선·배관 건물 또는 창문 닫은 금속 지붕 차량, 작은 쉼터·창고 위험, 마지막 천둥 뒤 30분). '낙뢰가 닿을 만큼 가깝다'는 NWS의 6~10마일 위험 범위 설명을 요약한 것으로 봤습니다. 미국 기관 출처이므로 행정안전부·기상청 낙뢰 행동요령을 함께 달면 국내 독자에게 더 좋지만 감점하지 않았습니다.",
+        "이전 facts 감점 2건(119 기준 좁음, '땀 배출이 어렵다')과 sources 감점(만성질환 문장), depth 감점(낙뢰 없음)은 모두 고쳐져 삭제했습니다.",
+        "참고(감점 없음): UV 3 이상 팁의 'NHS는 이 단계부터 피부 보호를 권합니다'는 NHS 원문 'consider protecting your skin'보다 조금 강하게 옮겼습니다. 보호를 더 하는 쪽이라 감점하지 않았으나 '고려하라고 안내합니다'가 더 정확합니다.",
+        "참고: 입력이 범위를 벗어나면 점수 0점과 함께 판정 칸에 '입력 오류'가 표시되어 오해 소지가 작습니다."
+      ]
+    },
+    {
+      "route": "/utility/court-conditions",
+      "contentHash": "8d29ec9149067f5cb494205373fb33a479db62fb1706ba00e519a9de43569f25",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "온열질환 상자가 날씨 도구와 같은 문장으로 고쳐져 NHS 즉시 신고 7개 항목과 30분 규칙, 질병관리청 응급조치를 정확히 담았습니다.",
+        "습도 문장 중 출처가 있는 부분(NWS 증발)과 편집부 관찰(그립)을 구분해 표시했습니다.",
+        "낙뢰 위험이 점수에 없다는 점과 NWS 대피 수칙을 추가해 야외 코트 판단에 빠졌던 위험을 채웠습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "적합 점수 카드",
+          "reason": "이전 감점 유지: 허용 범위를 벗어난 값을 넣으면 경고와 함께 '0점'을 그대로 보여 주고, 팁·주의 사항은 잘못된 값으로 계속 계산됩니다. 이 도구에는 날씨 도구처럼 '입력 오류' 판정 칸도 없어 0점이 실제 판정처럼 보입니다.",
+          "fix": "inputsValid가 false이면 점수 칸에 '입력 확인 필요'를 표시하고 팁·주의 사항 목록을 숨기세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "추천 전략 - 실내 코트 팁",
+          "reason": "이전 감점 유지: 실내 팁은 바람 없음·바닥 재질·첫 몇 게임 바운드 확인뿐이고, 실내 조명·바닥 먼지·물기처럼 실내에서 실제로 볼 항목이 없으며 LTA 출처 밖 문장이라는 표시도 없습니다.",
+          "fix": "'바닥 먼지·물기와 조명 눈부심을 먼저 확인하세요(편집부 팁)'처럼 보강하고 편집부 문장임을 표시하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "주의 사항 - 습도 80% 초과 문장",
+          "reason": "새 문제: '땀이 잘 증발하지 않아 몸이 덜 식을 수 있다'는 경고가 기온과 무관하게 나와, 8°C 미만 추운 조건에서도 열 관련 경고가 함께 표시됩니다. 인용한 NWS 설명은 더운 날 맥락입니다.",
+          "fix": "증발·냉각 문장은 기온이 높을 때만 보여 주고, 추운 날에는 그립 문장만 남기거나 젖은 옷 교체 팁(편집부)으로 바꾸세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "환경 입력 - 코트 종류·표면 상태·조명 Select",
+          "reason": "이전 감점 유지: Label에 htmlFor가 없고 SelectTrigger에 id·aria-label이 없어 세 선택 상자에 접근 가능한 이름이 없습니다(이번 수정에서 바뀌지 않음).",
+          "fix": "각 SelectTrigger에 id를 주고 Label htmlFor로 연결하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-heatstroke",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+          "official": true,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "Call 999 now 목록 7개 항목(매우 높은 체온, 땀 없이 뜨겁고 붉을 수 있는 피부, 빠른 심박, 빠른 호흡·숨 가쁨, 혼란·협응 저하, 발작, 의식 소실)",
+            "시원한 곳에서 쉬고 식히고 수분을 마신 뒤 30분이 지나도 계속 아프면 999",
+            "페이지 최종 검토 2026-05-28"
+          ]
+        },
+        {
+          "id": "kdca-heat-2024-06-11",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/214900/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "시원한 장소로 옮기고 물수건·물·얼음·부채·선풍기로 체온을 내리며, 호전되지 않으면 의료기관 방문",
+            "의식이 없으면 신속히 119 신고, 질식 위험으로 음료를 억지로 먹이지 않음",
+            "갈증이 없어도 규칙적으로 물 마시기(*신장질환자는 의사와 상담 후 섭취)",
+            "심혈관질환·당뇨병·뇌졸중 등 만성질환자: 더위에 오래 노출되지 않도록 주의, 기존 치료 유지, 무더위에는 활동 강도를 평소보다 낮춤",
+            "가장 더운 시간대(낮 12시~5시) 야외작업·운동 자제",
+            "헐렁하고 밝은색의 가벼운 옷"
+          ]
+        },
+        {
+          "id": "nws-fwd-heat1",
+          "url": "https://www.weather.gov/fwd/heat1",
+          "official": true,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "high relative humidity retards evaporation(땀 증발로 식히는 방식의 단점)"
+          ]
+        },
+        {
+          "id": "nws-lightning-sports",
+          "url": "https://www.weather.gov/safety/lightning-sports",
+          "official": true,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "천둥이 들리면 폭풍이 10마일 안에 있을 가능성이 높고, 낙뢰 위험 범위는 구름 아래 6~10마일",
+            "활동을 즉시 멈추고 안전한 곳으로",
+            "배선·배관이 있는 튼튼한 건물, 없으면 창문을 닫은 지붕 있는 금속 차량",
+            "더그아웃·비가림 쉼터·창고 등 작은 야외 구조물은 안전하지 않음",
+            "마지막 천둥 뒤 최소 30분 기다린 뒤 재개"
+          ]
+        },
+        {
+          "id": "repo-code",
+          "url": "file:///home/claude/tennis_friends/src/app/utility/court-conditions/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "감점표(표면 −15/−30, 기온 −20, 습도 −10, 실외 바람 −20, 조명 −10/−20)가 코드와 일치",
+            "저장하지 않음 문구가 코드와 일치"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "119 항목을 NHS 'Call 999 now' 목록과 한 줄씩 대조했습니다: 매우 높은 체온·땀 없이 뜨거운(붉을 수 있는) 피부·빠른 심박·빠른 호흡 또는 숨 가쁨·혼란과 협응 저하·발작·의식 소실 7개가 빠짐없이 들어 있고 '그리고/또는'이 바뀐 곳이 없습니다(혼란 'and' 협응 저하는 NHS 원문도 and). 30분 규칙은 '시원한 곳에서 쉬고 식히며 물을 마셔도 30분 뒤 나아지지 않으면'으로 NHS 세 조건과 일치합니다. KDCA 의식 없음→119·음료 억지로 먹이지 않기, 신장질환자 물 섭취 의사 상담, 심혈관질환·당뇨·뇌졸중 문장도 원문 의미 그대로입니다. 진료 기준이 좁아지거나 넓어진 곳이 없어 거부권 사유가 없습니다.",
+        "낙뢰 문단은 NWS 원문과 의미가 맞습니다(천둥=폭풍 10마일 이내, 즉시 중단, 배선·배관 건물 또는 창문 닫은 금속 지붕 차량, 작은 쉼터·창고 위험, 마지막 천둥 뒤 30분). '낙뢰가 닿을 만큼 가깝다'는 NWS의 6~10마일 위험 범위 설명을 요약한 것으로 봤습니다. 미국 기관 출처이므로 행정안전부·기상청 낙뢰 행동요령을 함께 달면 국내 독자에게 더 좋지만 감점하지 않았습니다.",
+        "이전 facts 감점(119 기준 좁음)과 sources 감점(만성질환 문장)은 고쳐져 삭제했습니다.",
+        "LTA 표면 문장(클레이·잔디·하드)은 이번 수정에서 바뀌지 않아 다시 열지 않았고 이전 리뷰(review-P.json)의 확인을 따랐습니다."
+      ]
+    },
+    {
+      "route": "/utility/apparel-recommendation",
+      "contentHash": "e42e9d5ca6ab3c672814faabe3e45a0e728a3982031dbf490a65f4d9a3e3014e",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "모자 품목이 NHS 원문('얼굴·목·귀까지 그늘을 만드는 챙 넓은 모자')과 일치하게 바뀌었고, 캡·바이저의 한계와 목·귀 자외선 차단제 보완을 편집부 정리로 표시했습니다.",
+        "H1·배지·메타 제목이 '테니스 의류 고르기'로 통일되고 H1이 실제 입력(카테고리·날씨)과 맞습니다.",
+        "NHS 자외선 차단제(SPF 30, UVA 별 4개, 2시간·땀 뒤 재도포)와 AAOS 시착 요령(하루 끝·운동 뒤, 1/2인치) 문장이 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "신발 카드 - '클레이·잔디는 전용 밑창 제품도 있습니다'",
+          "reason": "이전 감점 유지: 다시 연 AAOS 페이지에는 클레이 전용 밑창 언급이 없고 잔디 스파이크는 일반 필드 스포츠 이야기라 이 문장의 근거가 되지 않습니다. 출처나 편집부 표시도 없습니다.",
+          "fix": "LTA 등 공식 출처를 열어 확인한 뒤 링크를 달거나 '(편집부 참고)'로 표시하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "날씨 선택 - 맑음/무더움",
+          "reason": "이전 감점 유지: '맑음'과 '무더움'의 결과가 똑같은 5개 품목이라 '무더움' 선택이 아무것도 바꾸지 않습니다.",
+          "fix": "무더움에 질병관리청의 헐렁하고 밝은 옷·여분 셔츠 같은 품목을 넣어 차이를 두거나 두 선택지를 합치세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "추천 결과 전반",
+          "reason": "이전 감점 유지: 추운 날 선택지와 레이어링, 땀 젖은 옷 교체 같은 실제 준비 항목이 없습니다.",
+          "fix": "추운 날 선택지와 '여분 셔츠·양말' 품목을 추가하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "추천 조건 - 카테고리·날씨 그룹",
+          "reason": "이전 감점 유지: 그룹 제목이 <p>라서 체크박스 묶음과 RadioGroup에 그룹 이름(fieldset/legend 또는 aria-labelledby)이 없습니다.",
+          "fix": "카테고리는 fieldset+legend로, RadioGroup에는 aria-labelledby로 '날씨' 제목을 연결하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-sun-safety",
+          "url": "https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/",
+          "official": true,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "a wide-brimmed hat that shades the face, neck and ears",
+            "wraparound lenses or wide arms, CE Mark, BS EN ISO 12312-1:2013",
+            "UV 3 이상이면 피부 보호를 고려(consider)",
+            "SPF 30 이상, UVA 별 4개 이상",
+            "2시간마다, 땀·수건 닦은 뒤·물에 들어간 직후 다시 바르기",
+            "페이지 최종 검토 2026-03-24"
+          ]
+        },
+        {
+          "id": "aaos-athletic-shoes",
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "official": true,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "코트화는 모든 방향의 안정성을 위해 설계",
+            "발이 붓으므로 하루 끝이나 운동 뒤, 운동 때 신는 양말로 시착",
+            "가장 긴 발가락과 신발 끝 사이 최소 1/2인치",
+            "쿠셔닝은 신지 않아도 시간이 지나면 약해질 수 있음",
+            "클레이 전용 밑창 언급 없음(잔디·필드 터프는 스파이크를 일반 스포츠 기준으로만 언급)"
+          ]
+        },
+        {
+          "id": "kdca-heat-2024-06-11",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/214900/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "시원한 장소로 옮기고 물수건·물·얼음·부채·선풍기로 체온을 내리며, 호전되지 않으면 의료기관 방문",
+            "의식이 없으면 신속히 119 신고, 질식 위험으로 음료를 억지로 먹이지 않음",
+            "갈증이 없어도 규칙적으로 물 마시기(*신장질환자는 의사와 상담 후 섭취)",
+            "심혈관질환·당뇨병·뇌졸중 등 만성질환자: 더위에 오래 노출되지 않도록 주의, 기존 치료 유지, 무더위에는 활동 강도를 평소보다 낮춤",
+            "가장 더운 시간대(낮 12시~5시) 야외작업·운동 자제",
+            "헐렁하고 밝은색의 가벼운 옷"
+          ]
+        },
+        {
+          "id": "repo-code",
+          "url": "file:///home/claude/tennis_friends/src/app/utility/apparel-recommendation/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "필터 로직: 카테고리(미선택=전체) AND 날씨, 품목 6개",
+            "맑음·무더움 5개, 흐림·바람 4개"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "이전 facts(모자), language(이름 혼용), intent(H1 경기 스타일) 감점은 고쳐져 삭제했습니다.",
+        "참고(감점 없음): 입력 카드 제목 '추천 조건'·결과 제목 '추천 결과'에 '추천'이 남아 있어 '고르기'로 맞추면 더 일관됩니다.",
+        "가격 숫자는 없어 돈 관련 거부권 대상이 없습니다."
+      ]
+    },
+    {
+      "route": "/utility/shoe-wear-tracker",
+      "contentHash": "37c2bab5f23bdc887d6bb20f86b14fa7f6d95e9c18f161baa0f31d8cf96a0b27",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "메타·OG·히어로 문구가 실제 구성(밑창·쿠셔닝·갑피 세 카드 + 미끄러진 장면 기록)과 맞게 고쳐져 '네 가지 기준'을 찾지 못하는 문제가 사라졌습니다.",
+        "AAOS 문장(코트화 모든 방향 안정성, 쿠셔닝은 신지 않아도 약해짐)을 다시 열어 원문과 일치함을 확인했습니다.",
+        "입력·저장이 없다는 점과 부상 예방을 보장하지 않는다는 점을 분명히 밝힙니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'신발이 아니라 몸이 보내는 신호일 때' 박스",
+          "reason": "이전 감점 유지: '통증이 생기거나 붓기가 가라앉지 않으면 플레이를 멈추고 의료진이나 물리치료사와 상담' 문장에 출처가 없습니다. 진료 기준을 좁히지는 않아 거부 사유는 아닙니다.",
+          "fix": "NHS 등 통증·부상 안내 페이지를 열어 문장을 맞추고 링크를 다세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "기록표 양식",
+          "reason": "이전 감점 유지: 빈 행이 하나뿐이라 날짜별로 적어 두는 양식으로 쓰기 어렵고 인쇄·복사 안내가 없습니다.",
+          "fix": "빈 행을 여러 개 두거나 인쇄용 안내를 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "점검 카드",
+          "reason": "이전 감점 유지: 코트 표면별 마모 부위 차이와, 밑창 패턴이 어느 정도 닳으면 위험한지 설명이 없습니다.",
+          "fix": "코트 표면별 마모 특징 한두 문장과 /utility/court-surface-advisor 연결 설명을 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-athletic-shoes",
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "official": true,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "코트화는 모든 방향의 안정성을 위해 설계",
+            "발이 붓으므로 하루 끝이나 운동 뒤, 운동 때 신는 양말로 시착",
+            "가장 긴 발가락과 신발 끝 사이 최소 1/2인치",
+            "쿠셔닝은 신지 않아도 시간이 지나면 약해질 수 있음",
+            "클레이 전용 밑창 언급 없음(잔디·필드 터프는 스파이크를 일반 스포츠 기준으로만 언급)"
+          ]
+        },
+        {
+          "id": "repo-code",
+          "url": "file:///home/claude/tennis_friends/src/app/utility/shoe-wear-tracker/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "점검 카드 3개(밑창·쿠셔닝·갑피), 판단 질문 4개, 기록표 5열",
+            "입력·저장 로직 없음",
+            "내부 링크 /utility/shoe-recommender, /utility/court-surface-advisor 존재"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "이전 usefulness 감점('네 가지 기준')은 고쳐져 삭제했습니다.",
+        "참고(감점 없음): 카드 제목 '갑피', 메타 '옆면 지지', 기록표 '옆면·뒤꿈치', 목록 카드 '옆면'으로 같은 부위 이름이 섞여 있습니다. 한 이름(예: '갑피(옆면)')으로 맞추면 더 좋습니다.",
+        "page.tsx와 layout.tsx 두 곳에서 metadata를 내보내지만 제목·설명이 같아 충돌이 없습니다."
+      ]
+    },
+    {
+      "route": "/utility",
+      "contentHash": "32f3c0f67151515e589cbf408c564c2c16757b09ed605229b312a16d041f30bd",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "apparel-recommendation 설명이 '6가지 중 맞는 품목을 추립니다'로 고쳐져 실제 필터 결과(4~5개)와 맞습니다.",
+        "이번에 바뀐 5개 카드(apparel, equipment-maintenance-scheduler, opponent-analyzer, match-recorder, shoe-wear-tracker)를 각 도구 코드와 대조했고 모두 실제 기능과 일치합니다(스트링 종류 입력, 강도 숫자·약점 직접 입력, safe-storage 저장, 세 부위 점검 카드)."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'지금 바로 사용하기' 섹션(카드 그리드)",
+          "reason": "이전 감점 유지: 카드가 한 그리드에 나열되고 카테고리 필터·검색·묶음이 없어 원하는 도구를 찾으려면 전체를 훑어야 합니다(렌더링 코드 변경 없음).",
+          "fix": "카테고리별 소제목 묶음이나 카테고리 필터 버튼을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "카드 하단 배지 3종",
+          "reason": "이전 감점 유지: 배지 뜻을 설명하는 범례가 없어 '검증 기록 없음'·'정적 참고자료' 등의 의미를 독자가 알 수 없습니다.",
+          "fix": "사용 가능 섹션 위에 각 배지 뜻을 한 줄씩 설명하는 범례를 추가하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "'출시 예정' 그리드(opacity-75), 카테고리 배지(10px 회색), 배지 묶음 div(aria-label)",
+          "reason": "이전 감점 유지: 명도 대비가 WCAG AA에 못 미칠 가능성이 높고 role 없는 div의 aria-label은 보조기기에 전달되지 않습니다(해당 줄 변경 없음).",
+          "fix": "opacity를 없애거나 배지 글자를 text-gray-600·11~12px 이상으로 올리고, 배지 묶음 div에 role='group'을 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "repo-code",
+          "url": "file:///home/claude/tennis_friends/src/app/utility/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "git diff HEAD: 메타데이터 배열 줄만 바뀌고 렌더링 코드(1034행 이후)는 그대로"
+          ]
+        },
+        {
+          "id": "repo-code",
+          "url": "file:///home/claude/tennis_friends/src/app/utility/equipment-maintenance-scheduler/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "주 플레이 횟수·스트링 종류(폴리 16/나일론 24/하이브리드 20 ÷ 횟수)로 간격 계산, 카드마다 공식 표시, 12개월 타임라인, 빠른 점검 체크리스트"
+          ]
+        },
+        {
+          "id": "repo-code",
+          "url": "file:///home/claude/tennis_friends/src/app/utility/opponent-analyzer/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "스타일·멘탈 Select, 강도 숫자 입력, 약점 텍스트 입력, 클립보드 복사"
+          ]
+        },
+        {
+          "id": "repo-code",
+          "url": "file:///home/claude/tennis_friends/src/lib/match-records.ts",
+          "official": false,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "safeStorageGet/safeStorageSet으로 이 브라우저 localStorage에 저장"
+          ]
+        },
+        {
+          "id": "repo-code",
+          "url": "file:///home/claude/tennis_friends/src/app/utility/shoe-wear-tracker/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-25T20:42:46+09:00",
+          "claims": [
+            "점검 카드 3개와 AAOS 링크"
+          ]
+        },
+        {
+          "id": "who-uv-index",
+          "url": "https://www.who.int/news-room/q-a-detail/radiation-the-ultraviolet-(uv)-index",
+          "official": true,
+          "checkedAt": "2026-12-25T20:23:12+09:00",
+          "claims": [
+            "weather-check 카드 features의 'WHO·NHS 자외선 안내' 근거: UV 3~7은 한낮 그늘·셔츠·자외선 차단제·모자, 8 이상은 한낮 야외 활동을 피하라는 WHO 안내"
+          ],
+          "carriedFrom": "batch73 review-U (same claims, unchanged since)"
+        },
+        {
+          "id": "aaos-athletic-shoes",
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "official": true,
+          "checkedAt": "2026-12-25T20:23:12+09:00",
+          "claims": [
+            "apparel-recommendation 'AAOS 신발 시착 팁'(하루 끝·운동 뒤, 평소 양말, 1/2인치 여유)과 shoe-wear-tracker 'AAOS 코트화 안내'(모든 방향 안정성, 신지 않아도 쿠셔닝이 약해짐) 근거"
+          ],
+          "carriedFrom": "batch73 review-U (same claims, unchanged since)"
+        },
+        {
+          "id": "nhs-activity-19-64",
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+          "official": true,
+          "checkedAt": "2026-12-25T20:23:12+09:00",
+          "claims": [
+            "tennis-goal-streak-tracker 'NHS 활동 지침 참고 링크' 근거: 주 150분 중강도 또는 75분 고강도, 주 2일 이상 근력, 4~5일 이상에 고르게 나누기"
+          ],
+          "carriedFrom": "batch73 review-U (same claims, unchanged since)"
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "이전 facts 감점(apparel 설명 '6가지를 추립니다')은 고쳐져 삭제했습니다.",
+        "equipment-maintenance-scheduler 설명은 라켓 수 입력(라켓당 간격 표시에 사용)을 빠뜨리지만 틀린 말은 아니어서 감점하지 않았습니다.",
+        "features 배열은 페이지에 렌더링되지 않습니다(utilitiesMetadata의 .features 사용처 없음). 그래서 ntrp-test features에 남은 '이 기기에 저장'(도구 페이지는 '이 브라우저에만 저장, 다른 기기·브라우저와 동기화되지 않음')은 독자에게 보이지 않아 감점하지 않았으나, 일관성을 위해 '이 브라우저에 저장'으로 맞추길 권합니다.",
+        "인덱스에는 금액 주장이나 진료 기준 문장이 없습니다.",
+        "Integrator: official sources carried over from review-U.json (opened 2026-12-25 ~20:20 KST); the claims they back did not change in this delta."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T20:42:46+09:00",
+  "postReviewEdits": []
+}

@@ -8,6 +8,12 @@ import { deleteMatchRecord, parseMatchRecords, readMatchRecordsRaw, subscribeMat
 
 const COURT_LABELS: Record<string, string> = { hard: '하드', clay: '클레이', grass: '잔디', carpet: '카펫' };
 const WEATHER_LABELS: Record<string, string> = { sunny: '맑음', cloudy: '흐림', rainy: '비', windy: '바람' };
+const RESULT_LABELS: Record<string, string> = { win: '승', loss: '패', draw: '승패 미정' };
+const RESULT_STYLES: Record<string, string> = {
+  win: 'bg-emerald-100 text-emerald-700',
+  loss: 'bg-rose-100 text-rose-700',
+  draw: 'bg-slate-100 text-slate-700',
+};
 
 export default function SavedMatchRecords({ emptyText = '아직 이 브라우저에 저장된 경기 기록이 없습니다.' }: { emptyText?: string }) {
   // undefined on the server and during hydration, so the list only renders in the browser.
@@ -49,8 +55,8 @@ export default function SavedMatchRecords({ emptyText = '아직 이 브라우저
                         {record.weather && <span>{WEATHER_LABELS[record.weather] ?? record.weather}</span>}
                       </div>
                       <div className="flex items-center gap-2">
-                        <span className={`rounded-full px-3 py-1 text-sm font-medium ${record.result === 'win' ? 'bg-emerald-100 text-emerald-700' : 'bg-rose-100 text-rose-700'}`}>
-                          {score} {record.result === 'win' ? '승' : '패'}
+                        <span className={`rounded-full px-3 py-1 text-sm font-medium ${RESULT_STYLES[record.result]}`}>
+                          {score} {RESULT_LABELS[record.result]}
                         </span>
                         <Button variant="outline" size="sm" onClick={() => handleDelete(record.id)} aria-label={`${record.date} ${record.opponent} 기록 삭제`}>
                           <Trash2 className="h-4 w-4" />

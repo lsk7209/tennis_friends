@@ -56,23 +56,23 @@ export const playStyleQuestions: PlayStyleQuestion[] = [
     options: [
       {
         text: "강한 서브로 압박",
-        weights: { attacker: 3, strategist: 1, defender: 0, allRounder: 1, instinctive: 1, powerBaseline: 2, netCharger: 1 }
+        weights: { attacker: 3, strategist: 0, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 1, netCharger: 2 }
       },
       {
         text: "랠리 안정화부터",
-        weights: { attacker: 0, strategist: 1, defender: 3, allRounder: 2, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 0, defender: 3, allRounder: 1, instinctive: 0, powerBaseline: 1, netCharger: 0 }
       },
       {
         text: "상대 패턴 파악",
-        weights: { attacker: 0, strategist: 3, defender: 1, allRounder: 1, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 3, defender: 1, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "상황 보며 조절",
-        weights: { attacker: 1, strategist: 2, defender: 1, allRounder: 3, instinctive: 1, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 0, strategist: 0, defender: 0, allRounder: 3, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "감으로 승부",
-        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 1, instinctive: 3, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 3, powerBaseline: 0, netCharger: 0 }
       }
     ]
   },
@@ -82,23 +82,23 @@ export const playStyleQuestions: PlayStyleQuestion[] = [
     options: [
       {
         text: "더 강하게 밀어붙인다",
-        weights: { attacker: 3, strategist: 1, defender: 0, allRounder: 1, instinctive: 1, powerBaseline: 3, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 3, netCharger: 0 }
       },
       {
         text: "안정적으로 버틴다",
-        weights: { attacker: 0, strategist: 1, defender: 3, allRounder: 2, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 0, defender: 3, allRounder: 1, instinctive: 0, powerBaseline: 1, netCharger: 0 }
       },
       {
         text: "각도와 타이밍을 바꾼다",
-        weights: { attacker: 1, strategist: 3, defender: 1, allRounder: 2, instinctive: 1, powerBaseline: 1, netCharger: 2 }
+        weights: { attacker: 0, strategist: 3, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 1 }
       },
       {
         text: "네트로 전진한다",
-        weights: { attacker: 2, strategist: 1, defender: 0, allRounder: 1, instinctive: 1, powerBaseline: 0, netCharger: 3 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 3 }
       },
       {
         text: "예상 밖의 샷을 시도한다",
-        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 1, instinctive: 3, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 3, powerBaseline: 0, netCharger: 0 }
       }
     ]
   },
@@ -108,23 +108,23 @@ export const playStyleQuestions: PlayStyleQuestion[] = [
     options: [
       {
         text: "분석 중",
-        weights: { attacker: 0, strategist: 3, defender: 1, allRounder: 1, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 3, defender: 1, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "흥분!",
-        weights: { attacker: 3, strategist: 0, defender: 0, allRounder: 1, instinctive: 2, powerBaseline: 2, netCharger: 2 }
+        weights: { attacker: 2, strategist: 0, defender: 0, allRounder: 0, instinctive: 1, powerBaseline: 1, netCharger: 1 }
       },
       {
         text: "쿨하게 다음 포인트로",
-        weights: { attacker: 1, strategist: 2, defender: 2, allRounder: 2, instinctive: 1, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 0, strategist: 0, defender: 1, allRounder: 2, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "상대 표정 관찰",
-        weights: { attacker: 0, strategist: 2, defender: 2, allRounder: 1, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 2, defender: 1, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "즉흥적으로 다음 샷 준비",
-        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 1, instinctive: 3, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 3, powerBaseline: 0, netCharger: 0 }
       }
     ]
   },
@@ -134,23 +134,23 @@ export const playStyleQuestions: PlayStyleQuestion[] = [
     options: [
       {
         text: "더 공격적으로 밀어붙인다",
-        weights: { attacker: 3, strategist: 0, defender: 0, allRounder: 1, instinctive: 1, powerBaseline: 2, netCharger: 1 }
+        weights: { attacker: 3, strategist: 0, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 1, netCharger: 2 }
       },
       {
         text: "안전한 샷으로 돌아간다",
-        weights: { attacker: 0, strategist: 1, defender: 3, allRounder: 2, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 0, defender: 3, allRounder: 1, instinctive: 0, powerBaseline: 1, netCharger: 0 }
       },
       {
         text: "원인을 분석한다",
-        weights: { attacker: 0, strategist: 3, defender: 1, allRounder: 1, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 3, defender: 1, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "상황에 맞게 조절한다",
-        weights: { attacker: 1, strategist: 2, defender: 1, allRounder: 3, instinctive: 1, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 0, strategist: 0, defender: 0, allRounder: 3, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "감으로 다른 샷을 시도한다",
-        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 1, instinctive: 3, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 3, powerBaseline: 0, netCharger: 0 }
       }
     ]
   },
@@ -160,23 +160,23 @@ export const playStyleQuestions: PlayStyleQuestion[] = [
     options: [
       {
         text: "더 강하게 받아친다",
-        weights: { attacker: 3, strategist: 0, defender: 0, allRounder: 1, instinctive: 1, powerBaseline: 3, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 3, netCharger: 0 }
       },
       {
         text: "안정적으로 받아낸다",
-        weights: { attacker: 0, strategist: 1, defender: 3, allRounder: 2, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 0, defender: 3, allRounder: 1, instinctive: 0, powerBaseline: 1, netCharger: 0 }
       },
       {
         text: "각도로 회피한다",
-        weights: { attacker: 1, strategist: 3, defender: 1, allRounder: 2, instinctive: 1, powerBaseline: 1, netCharger: 2 }
+        weights: { attacker: 0, strategist: 3, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 1 }
       },
       {
         text: "상황에 맞게 대응한다",
-        weights: { attacker: 1, strategist: 2, defender: 1, allRounder: 3, instinctive: 1, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 0, strategist: 0, defender: 0, allRounder: 3, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "예상 밖의 샷으로 대응한다",
-        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 1, instinctive: 3, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 3, powerBaseline: 0, netCharger: 0 }
       }
     ]
   },
@@ -186,23 +186,23 @@ export const playStyleQuestions: PlayStyleQuestion[] = [
     options: [
       {
         text: "더 공격적으로 밀어붙인다",
-        weights: { attacker: 3, strategist: 0, defender: 0, allRounder: 1, instinctive: 1, powerBaseline: 2, netCharger: 1 }
+        weights: { attacker: 3, strategist: 0, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 1, netCharger: 2 }
       },
       {
         text: "안전한 샷으로 집중한다",
-        weights: { attacker: 0, strategist: 1, defender: 3, allRounder: 2, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 0, defender: 3, allRounder: 1, instinctive: 0, powerBaseline: 1, netCharger: 0 }
       },
       {
         text: "전략을 재검토한다",
-        weights: { attacker: 0, strategist: 3, defender: 1, allRounder: 1, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 3, defender: 1, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "상황에 맞게 조절한다",
-        weights: { attacker: 1, strategist: 2, defender: 1, allRounder: 3, instinctive: 1, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 0, strategist: 0, defender: 0, allRounder: 3, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "감으로 새로운 샷을 시도한다",
-        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 1, instinctive: 3, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 3, powerBaseline: 0, netCharger: 0 }
       }
     ]
   },
@@ -211,24 +211,24 @@ export const playStyleQuestions: PlayStyleQuestion[] = [
     question: "상대가 약한 샷을 날렸을 때?",
     options: [
       {
-        text: "강하게 마무리한다",
-        weights: { attacker: 3, strategist: 1, defender: 0, allRounder: 1, instinctive: 1, powerBaseline: 2, netCharger: 2 }
+        text: "앞으로 들어가 발리나 스매시로 끝낸다",
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 3 }
       },
       {
         text: "안정적으로 처리한다",
-        weights: { attacker: 0, strategist: 1, defender: 3, allRounder: 2, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 0, defender: 3, allRounder: 1, instinctive: 0, powerBaseline: 1, netCharger: 0 }
       },
       {
         text: "각도로 마무리한다",
-        weights: { attacker: 1, strategist: 3, defender: 1, allRounder: 2, instinctive: 1, powerBaseline: 1, netCharger: 2 }
+        weights: { attacker: 0, strategist: 3, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 1 }
       },
       {
         text: "상황에 맞게 처리한다",
-        weights: { attacker: 1, strategist: 2, defender: 1, allRounder: 3, instinctive: 1, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 0, strategist: 0, defender: 0, allRounder: 3, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "예상 밖의 샷으로 마무리한다",
-        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 1, instinctive: 3, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 3, powerBaseline: 0, netCharger: 0 }
       }
     ]
   },
@@ -238,23 +238,23 @@ export const playStyleQuestions: PlayStyleQuestion[] = [
     options: [
       {
         text: "더 공격적으로 밀어붙인다",
-        weights: { attacker: 3, strategist: 0, defender: 0, allRounder: 1, instinctive: 1, powerBaseline: 2, netCharger: 1 }
+        weights: { attacker: 3, strategist: 0, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 1, netCharger: 2 }
       },
       {
         text: "안전한 샷으로 안정화한다",
-        weights: { attacker: 0, strategist: 1, defender: 3, allRounder: 2, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 0, defender: 3, allRounder: 1, instinctive: 0, powerBaseline: 1, netCharger: 0 }
       },
       {
         text: "전략을 재검토한다",
-        weights: { attacker: 0, strategist: 3, defender: 1, allRounder: 1, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 3, defender: 1, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "상황에 맞게 조절한다",
-        weights: { attacker: 1, strategist: 2, defender: 1, allRounder: 3, instinctive: 1, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 0, strategist: 0, defender: 0, allRounder: 3, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "감으로 새로운 샷을 시도한다",
-        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 1, instinctive: 3, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 3, powerBaseline: 0, netCharger: 0 }
       }
     ]
   },
@@ -264,23 +264,23 @@ export const playStyleQuestions: PlayStyleQuestion[] = [
     options: [
       {
         text: "강한 패싱샷으로 대응한다",
-        weights: { attacker: 3, strategist: 1, defender: 0, allRounder: 1, instinctive: 1, powerBaseline: 2, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 3, netCharger: 0 }
       },
       {
         text: "안정적으로 로브한다",
-        weights: { attacker: 0, strategist: 1, defender: 3, allRounder: 2, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 0, defender: 3, allRounder: 1, instinctive: 0, powerBaseline: 1, netCharger: 0 }
       },
       {
         text: "각도로 패싱샷을 시도한다",
-        weights: { attacker: 1, strategist: 3, defender: 1, allRounder: 2, instinctive: 1, powerBaseline: 1, netCharger: 2 }
+        weights: { attacker: 0, strategist: 3, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 1 }
       },
       {
         text: "상황에 맞게 대응한다",
-        weights: { attacker: 1, strategist: 2, defender: 1, allRounder: 3, instinctive: 1, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 0, strategist: 0, defender: 0, allRounder: 3, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "예상 밖의 샷으로 대응한다",
-        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 1, instinctive: 3, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 3, powerBaseline: 0, netCharger: 0 }
       }
     ]
   },
@@ -289,24 +289,24 @@ export const playStyleQuestions: PlayStyleQuestion[] = [
     question: "경기 중 상대의 패턴을 파악했을 때?",
     options: [
       {
-        text: "강하게 압박한다",
-        weights: { attacker: 3, strategist: 1, defender: 0, allRounder: 1, instinctive: 1, powerBaseline: 2, netCharger: 1 }
+        text: "네트로 붙어 압박한다",
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 3 }
       },
       {
         text: "안정적으로 대응한다",
-        weights: { attacker: 0, strategist: 1, defender: 3, allRounder: 2, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 0, defender: 3, allRounder: 1, instinctive: 0, powerBaseline: 1, netCharger: 0 }
       },
       {
         text: "전략적으로 활용한다",
-        weights: { attacker: 1, strategist: 3, defender: 1, allRounder: 2, instinctive: 0, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 0, strategist: 3, defender: 1, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "상황에 맞게 활용한다",
-        weights: { attacker: 1, strategist: 2, defender: 1, allRounder: 3, instinctive: 1, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 0, strategist: 0, defender: 0, allRounder: 3, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "감으로 새로운 샷을 시도한다",
-        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 1, instinctive: 3, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 3, powerBaseline: 0, netCharger: 0 }
       }
     ]
   },
@@ -315,24 +315,24 @@ export const playStyleQuestions: PlayStyleQuestion[] = [
     question: "경기 중 상대가 약한 서브를 날렸을 때?",
     options: [
       {
-        text: "강하게 리턴한다",
-        weights: { attacker: 3, strategist: 1, defender: 0, allRounder: 1, instinctive: 1, powerBaseline: 2, netCharger: 1 }
+        text: "리턴하고 바로 네트로 들어간다",
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 3 }
       },
       {
         text: "안정적으로 리턴한다",
-        weights: { attacker: 0, strategist: 1, defender: 3, allRounder: 2, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 0, defender: 3, allRounder: 1, instinctive: 0, powerBaseline: 1, netCharger: 0 }
       },
       {
         text: "각도로 리턴한다",
-        weights: { attacker: 1, strategist: 3, defender: 1, allRounder: 2, instinctive: 1, powerBaseline: 1, netCharger: 2 }
+        weights: { attacker: 0, strategist: 3, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 1 }
       },
       {
         text: "상황에 맞게 리턴한다",
-        weights: { attacker: 1, strategist: 2, defender: 1, allRounder: 3, instinctive: 1, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 0, strategist: 0, defender: 0, allRounder: 3, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "예상 밖의 샷으로 리턴한다",
-        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 1, instinctive: 3, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 3, powerBaseline: 0, netCharger: 0 }
       }
     ]
   },
@@ -342,23 +342,23 @@ export const playStyleQuestions: PlayStyleQuestion[] = [
     options: [
       {
         text: "강하게 리턴한다",
-        weights: { attacker: 3, strategist: 0, defender: 0, allRounder: 1, instinctive: 1, powerBaseline: 2, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 3, netCharger: 0 }
       },
       {
         text: "안정적으로 리턴한다",
-        weights: { attacker: 0, strategist: 1, defender: 3, allRounder: 2, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 0, defender: 3, allRounder: 1, instinctive: 0, powerBaseline: 1, netCharger: 0 }
       },
       {
         text: "각도로 리턴한다",
-        weights: { attacker: 1, strategist: 3, defender: 1, allRounder: 2, instinctive: 1, powerBaseline: 1, netCharger: 2 }
+        weights: { attacker: 0, strategist: 3, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 1 }
       },
       {
         text: "상황에 맞게 리턴한다",
-        weights: { attacker: 1, strategist: 2, defender: 1, allRounder: 3, instinctive: 1, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 0, strategist: 0, defender: 0, allRounder: 3, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "예상 밖의 샷으로 리턴한다",
-        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 1, instinctive: 3, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 3, powerBaseline: 0, netCharger: 0 }
       }
     ]
   },
@@ -368,23 +368,23 @@ export const playStyleQuestions: PlayStyleQuestion[] = [
     options: [
       {
         text: "더 강하게 압박한다",
-        weights: { attacker: 3, strategist: 0, defender: 0, allRounder: 1, instinctive: 1, powerBaseline: 2, netCharger: 1 }
+        weights: { attacker: 3, strategist: 0, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 1, netCharger: 2 }
       },
       {
         text: "안정적으로 대응한다",
-        weights: { attacker: 0, strategist: 1, defender: 3, allRounder: 2, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 0, defender: 3, allRounder: 1, instinctive: 0, powerBaseline: 1, netCharger: 0 }
       },
       {
         text: "전략적으로 활용한다",
-        weights: { attacker: 1, strategist: 3, defender: 1, allRounder: 2, instinctive: 0, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 0, strategist: 3, defender: 1, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "상황에 맞게 활용한다",
-        weights: { attacker: 1, strategist: 2, defender: 1, allRounder: 3, instinctive: 1, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 0, strategist: 0, defender: 0, allRounder: 3, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "감으로 새로운 샷을 시도한다",
-        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 1, instinctive: 3, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 3, powerBaseline: 0, netCharger: 0 }
       }
     ]
   },
@@ -394,23 +394,23 @@ export const playStyleQuestions: PlayStyleQuestion[] = [
     options: [
       {
         text: "더 강하게 받아친다",
-        weights: { attacker: 3, strategist: 0, defender: 0, allRounder: 1, instinctive: 1, powerBaseline: 3, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 3, netCharger: 0 }
       },
       {
         text: "안정적으로 받아낸다",
-        weights: { attacker: 0, strategist: 1, defender: 3, allRounder: 2, instinctive: 0, powerBaseline: 0, netCharger: 0 }
+        weights: { attacker: 0, strategist: 0, defender: 3, allRounder: 1, instinctive: 0, powerBaseline: 1, netCharger: 0 }
       },
       {
         text: "각도로 회피한다",
-        weights: { attacker: 1, strategist: 3, defender: 1, allRounder: 2, instinctive: 1, powerBaseline: 1, netCharger: 2 }
+        weights: { attacker: 0, strategist: 3, defender: 0, allRounder: 0, instinctive: 0, powerBaseline: 0, netCharger: 1 }
       },
       {
         text: "상황에 맞게 대응한다",
-        weights: { attacker: 1, strategist: 2, defender: 1, allRounder: 3, instinctive: 1, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 0, strategist: 0, defender: 0, allRounder: 3, instinctive: 0, powerBaseline: 0, netCharger: 0 }
       },
       {
         text: "예상 밖의 샷으로 대응한다",
-        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 1, instinctive: 3, powerBaseline: 1, netCharger: 1 }
+        weights: { attacker: 1, strategist: 0, defender: 0, allRounder: 0, instinctive: 3, powerBaseline: 0, netCharger: 0 }
       }
     ]
   }

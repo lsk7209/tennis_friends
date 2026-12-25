@@ -1,0 +1,369 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T20:25:09+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/goal-setting, /utility/play-style-test, /utility/play-style-test/test, /utility/play-style-test/result, /utility/practice-drill-generator, /utility/equipment-maintenance-scheduler, /utility/shoe-wear-tracker, /utility/tennis-goal-streak-tracker",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: NHS 성인 신체활동 지침, NHS 워밍업 안내, AAOS OrthoInfo 운동화 안내, ATP Tour 'insights-playing-styles'(내용 정상 표시). 코드 검증: playStyleTest.ts 가중치·동점 규칙을 /tmp 스크래치 복사본에서 node로 계산(유형별 도달 가능성·무작위 분포), practice-drill-generator pickDrills를 스크래치로 추출해 43,200회 실행. 저장소에는 아무것도 쓰지 않음. 열지 못한 출처 없음.",
+  "items": [
+    {
+      "route": "/utility/goal-setting",
+      "contentHash": "7140a56d356d30d99072ad9f369aae6ebd00161f8c85013459b6749818dec80d",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "새로고침하면 사라지던 목표를 src/lib/safe-storage.ts(local)로 저장하도록 고쳤고, 저장 실패 시 화면에 안내가 뜨는 것을 코드로 확인했다.",
+        "'이 브라우저에만 저장, 서버 전송 없음, 다른 기기에서는 안 보임' 안내가 실제 동작과 일치한다.",
+        "NHS 성인 신체활동 수치(150분/75분, 주 2일 근력, 4~5일 분산)를 원문과 정확히 일치하게 옮겼다.",
+        "진행률을 실력 평가가 아닌 단순 비율로 설명해 과장이 없다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "목표 작성 팁 > 체력 목표 문단 마지막 문장",
+          "reason": "'연습 중 통증이 생기거나 몸이 좋지 않으면 기록보다 중단' 문장이 NHS 신체활동 지침 링크 바로 뒤에 붙어 있으나, 그 NHS 페이지에는 통증 시 중단 안내가 없고 '증상이 계속되면 의료진 상담'도 출처가 없음.",
+          "fix": "통증 시 중단 문장에 NHS 워밍업 안내(how-to-warm-up-before-exercising, 'Stop the exercise immediately if you feel any pain or become unwell') 링크를 따로 달고, 의료진 상담 문장은 출처가 있는 표현으로 바꾸거나 일반 안내임을 밝힐 것."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "새 목표 추가 > 목표 추가 버튼",
+          "reason": "버튼은 값 범위만 보고 활성화되므로 제목이나 기한이 비어 있으면 눌러도 아무 반응이 없음(안내 문구는 있으나 클릭 시 피드백 없음).",
+          "fix": "제목·기한이 비면 버튼을 비활성화하거나, 클릭 시 빠진 항목을 role=alert로 알려 줄 것."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "목표 카드 > +1·+5 버튼",
+          "reason": "진행 값을 올리는 버튼만 있고 줄이거나 직접 고치는 방법이 없어 잘못 누르면 목표를 지우고 다시 만들어야 함.",
+          "fix": "-1 버튼이나 현재 값 직접 수정 입력을 추가할 것."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "목표 카드 > 기한 표시",
+          "reason": "기한을 문자열로만 보여 주고 남은 일수·기한 경과 여부를 표시하지 않아 '기한 정하기' 팁이 화면에서 활용되지 않음.",
+          "fix": "오늘 기준 남은 일수 또는 '기한 지남' 배지를 표시할 것."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "새 목표 추가 > 카테고리",
+          "reason": "'카테고리' Label이 htmlFor 없이 SelectTrigger와 연결되지 않아 스크린리더가 선택 상자의 이름을 읽지 못할 수 있음.",
+          "fix": "SelectTrigger에 id를 주고 Label htmlFor로 연결하거나 aria-label을 추가할 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-pa-adults",
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+          "official": true,
+          "checkedAt": "2026-12-25T20:25:09+09:00",
+          "claims": [
+            "성인 주당 중강도 150분 또는 고강도 75분",
+            "주 2일 이상 근력 운동",
+            "4~5일 이상 또는 매일 고르게 나누기",
+            "페이지에 통증 시 중단 안내는 없음(최종 검토 2024-05-22)"
+          ]
+        },
+        {
+          "id": "nhs-warmup",
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "official": true,
+          "checkedAt": "2026-12-25T20:25:09+09:00",
+          "claims": [
+            "워밍업 최소 6분",
+            "통증이 느껴지거나 몸이 좋지 않으면 즉시 중단(최종 검토 2026-06-24)"
+          ]
+        },
+        {
+          "id": "repo-code",
+          "url": "file:///home/claude/tennis_friends/src/app/utility/goal-setting/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-25T20:25:09+09:00",
+          "claims": [
+            "safeStorageGet/safeStorageSet(local) 키 tennisfrens:goal-setting:v1로 저장·복원",
+            "불러온 JSON 타입 검사 후 최대 100개",
+            "진행 값은 목표 값에서 상한"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "layout.tsx 메타 설명의 '이 브라우저에만 저장됩니다'는 코드와 일치함."
+      ]
+    },
+    {
+      "route": "/utility/practice-drill-generator",
+      "contentHash": "a256f0797083c4fb747701e105612267ad021e6107a58cd94568f133357d406e",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "워밍업 6분 + 드릴 + 쿨다운 4분 = 선택 시간이 되도록 고친 pickDrills를 스크래치 복사본으로 43,200회 돌려 합계 불일치·3분 미만 블록 0건을 확인했다.",
+        "조건별 드릴 수가 3~4개라는 문구, Fisher-Yates 셔플, '(반복)' 라벨이 코드와 일치한다.",
+        "NHS 워밍업 '최소 6분', '통증·몸이 좋지 않으면 즉시 중단'을 원문과 일치하게 인용했다.",
+        "'맞춤 처방이 아님'을 밝혀 무작위 배치를 개인 처방처럼 보이게 하지 않는다.",
+        "내부 링크(/utility/training-planner, /utility/practice-wall-drill-planner)가 존재한다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "드릴 데이터 > '그립 체크 & 섀도 스윙' 팁 등",
+          "reason": "'팔로스루가 왼쪽 어깨 위로 올라가는지' 등 오른손잡이 기준 문장을 조건 없이 써 왼손잡이에게는 틀린 안내가 됨.",
+          "fix": "'오른손잡이 기준(왼손잡이는 반대쪽)'을 덧붙이거나 '반대쪽 어깨'로 바꿀 것."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "쿨다운 & 정적 스트레칭 카드",
+          "reason": "'통증이 계속되거나 붓기가 생기면 다음 세션을 쉬고 의료진이나 물리치료사와 상담' 문장에 출처가 없음(NHS 워밍업 페이지는 즉시 중단만 안내).",
+          "fix": "출처가 있는 표현(NHS 등)으로 바꾸거나 링크를 달 것."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "드릴 카드 > 반복 수(reps)",
+          "reason": "시간을 줄이거나 '(반복)'으로 3~5분만 배정해도 reps는 원래 값(예: '100개 연속 × 3세트')을 그대로 보여 줘 배정 시간과 맞지 않음.",
+          "fix": "배정 시간이 원래보다 짧으면 reps를 '시간 안에서 가능한 만큼' 등으로 바꾸거나 비율로 줄여 표시할 것."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "드릴 데이터",
+          "reason": "'벽에서 2m 거리' 같은 구체 수치와 드릴별 강도의 근거·대체안이 없어 초급자가 조정할 기준이 부족함.",
+          "fix": "거리·횟수는 예시임을 밝히고 쉬운/어려운 변형을 한 줄씩 덧붙일 것."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "선택 폼(훈련 목표·난이도·시간·파트너)",
+          "reason": "선택 버튼에 aria-pressed가 없고 label 요소가 버튼 묶음과 연결되지 않아 스크린리더에서 현재 선택을 알 수 없음.",
+          "fix": "버튼 묶음을 role=group+aria-labelledby로 묶고 각 버튼에 aria-pressed를 추가할 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-warmup",
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "official": true,
+          "checkedAt": "2026-12-25T20:25:09+09:00",
+          "claims": [
+            "워밍업 최소 6분",
+            "통증이 느껴지거나 몸이 좋지 않으면 즉시 중단(최종 검토 2026-06-24)"
+          ]
+        },
+        {
+          "id": "repo-code",
+          "url": "file:///home/claude/tennis_friends/src/app/utility/practice-drill-generator/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-25T20:25:09+09:00",
+          "claims": [
+            "WARMUP 6·COOLDOWN 4·MIN_BLOCK 3",
+            "합계 = 선택 시간(43,200회 시뮬레이션)",
+            "풀 크기 3 또는 4"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/utility/equipment-maintenance-scheduler",
+      "contentHash": "3f0d810ef520b7b559ed3e4b16af99b598bef0a99c3b04a539dfea8fd1109883",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제조사·협회 기준이 아닌 편집 경험칙임을 히어로에 밝히고 카드마다 계산 공식을 보여 줘 근거 없는 처방처럼 보이지 않게 했다(공식이 코드와 일치함을 확인).",
+        "AAOS 코트화 안정성·쿠셔닝 시간 경과 약화 문장을 원문과 일치하게 인용했다.",
+        "타임라인을 'N개월 차'로 바꾸고 1개월 미만 주기는 매달 표시된다는 실제 동작을 설명했다.",
+        "저장하지 않는다는 안내가 코드(저장 없음)와 일치한다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "오버그립 교체 카드 detail",
+          "reason": "'약 N주에 한 번'을 Math.max(1, round(회수/주당 횟수))로 계산해 주 7회(3회마다 교체)에서 실제 약 0.4주인데 '약 1주에 한 번'으로 표시됨.",
+          "fix": "1주 미만이면 '주 1회보다 자주(약 N회 플레이마다)'처럼 표시할 것."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "스트링 교체 카드·히어로",
+          "reason": "스트링 교체 주기는 편집 경험칙임을 밝혔으나 비교할 1차 출처(제조사·협회 안내)가 하나도 없어 독자가 공식의 타당성을 확인할 수 없음.",
+          "fix": "USTA 등 공개된 스트링 교체 안내를 찾아 함께 제시하거나, 없다면 '공식 기준을 찾지 못했다'고 화면에 밝힐 것."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "하단 '같은 설정으로 재생성' 버튼",
+          "reason": "계산이 결정적이라 설정을 바꾸지 않았다면 눌러도 결과가 같아 사실상 동작하지 않는 버튼임.",
+          "fix": "버튼을 없애거나 '바꾼 설정으로 다시 계산'으로 이름을 바꿀 것."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "장비 설정 폼",
+          "reason": "결과가 뜬 뒤 설정을 바꿔도 결과가 갱신되지 않고 이전 값이 그대로 남아 있어 혼동됨.",
+          "fix": "설정 변경 시 결과를 자동 갱신하거나 '설정이 바뀌었습니다, 다시 계산하세요' 안내를 표시할 것."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "스트링·라켓 카드",
+          "reason": "공식만 있고 폴리·나일론 차이가 왜 주기 차이로 이어지는지(장력 손실 등) 설명이 없음.",
+          "fix": "스트링 종류별로 상태가 어떻게 변하는지 한두 문장 설명을 추가할 것."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "OptionButton·ToggleButton",
+          "reason": "선택 상태를 색과 ✓로만 보여 주고 aria-pressed가 없어 스크린리더에서 선택 여부를 알 수 없음.",
+          "fix": "각 버튼에 aria-pressed={isActive}를 추가할 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-athletic-shoes",
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "official": true,
+          "checkedAt": "2026-12-25T20:25:09+09:00",
+          "claims": [
+            "코트화(농구·테니스·배구)는 모든 방향의 안정성을 위해 설계",
+            "쿠셔닝은 사용하지 않아도 시간이 지나며 효과가 떨어질 수 있음",
+            "종목에 맞는 신발이 편안함·경기력 향상과 부상 예방에 도움",
+            "테니스 선수는 테니스 매장에서 구입 권장",
+            "테니스화 교체 시간·개월 기준은 없음(러닝화 기준만)"
+          ]
+        },
+        {
+          "id": "repo-code",
+          "url": "file:///home/claude/tennis_friends/src/app/utility/equipment-maintenance-scheduler/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-25T20:25:09+09:00",
+          "claims": [
+            "generateSchedule 공식(16/24/20÷빈도, 8÷√빈도, 18÷빈도, 12÷√빈도)",
+            "generateTimeline 반올림·최소 1개월",
+            "저장 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "링크 /utility/string-replacement-reminder, /utility/shoe-wear-tracker 존재 확인.",
+        "'다시 설정하기'는 결과만 지우고 선택값은 유지함 — 이름과 동작이 약간 어긋나 정리 권장."
+      ]
+    },
+    {
+      "route": "/utility/tennis-goal-streak-tracker",
+      "contentHash": "c3d67443531541ec1819f191fea373e2feba480db35fb71d13e6528cdaaf8d4c",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "아무것도 추적하지 않던 '트래커'를 '연속 달성 가이드'로 바꾸고 저장 기능이 없음을 명시했다.",
+        "NHS 성인 활동 지침 수치를 원문과 일치하게 옮기고, 연속 기록 때문에 통증을 참지 말라는 안전 문구를 넣었다.",
+        "'목표 설정 도구는 이 브라우저에 저장된다'는 안내가 goal-setting 코드(safe-storage local)와 일치한다.",
+        "예시 표에 caption·scope가 있고 링크 대상(/utility/goal-setting, /utility/training-planner)이 존재한다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'체력 목표를 정할 때' 문단 마지막",
+          "reason": "'아프거나 몸이 좋지 않은 날은 쉬는 것이 맞고, 통증이 계속되면 의료진과 상담' 문장이 NHS 신체활동 지침 인용과 같은 문단에 붙어 있으나 그 페이지에는 없는 내용이며 출처가 없음.",
+          "fix": "NHS 워밍업 안내 등 실제로 그 내용을 담은 출처를 따로 링크하거나 일반 안내임을 구분할 것."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "주간 연속 기록표 예시",
+          "reason": "예시 행만 있고 옮겨 적을 빈 양식이 없어 '아래 표 양식을 옮겨 직접 세라'는 안내를 바로 따르기 어려움.",
+          "fix": "빈 행 몇 줄을 둔 양식을 예시 아래에 추가할 것."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "전체",
+          "reason": "페이지 안에서 아무것도 기록·계산하지 않아 도구 목록에서 기대하는 기능이 없음(정직하게 밝혔으나 쓸모가 제한됨).",
+          "fix": "goal-setting처럼 주별 예/아니오 체크를 safe-storage로 저장하는 간단한 기능을 넣거나, 도구 목록에서 가이드로 분류할 것."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 4개 카드",
+          "reason": "카드 네 개가 각 두 문장 정도로 짧고, 목표 크기 정하는 기준·주간 돌아보기 질문 예시가 부족함.",
+          "fix": "돌아보기 질문 3~4개와 목표를 줄이는 기준(예: 2주 연속 실패 시)을 예시로 추가할 것."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "URL·도구 목록",
+          "reason": "슬러그가 'tracker'로 남아 있어 추적 도구를 기대하고 들어온 독자의 의도와 읽기용 가이드가 어긋남.",
+          "fix": "도구 목록 카드에 '읽기용 가이드'임을 표시하거나 기록 기능을 추가할 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-pa-adults",
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+          "official": true,
+          "checkedAt": "2026-12-25T20:25:09+09:00",
+          "claims": [
+            "성인 주당 중강도 150분 또는 고강도 75분",
+            "주 2일 이상 근력 운동",
+            "4~5일 이상 또는 매일 고르게 나누기",
+            "페이지에 통증 시 중단 안내는 없음(최종 검토 2024-05-22)"
+          ]
+        },
+        {
+          "id": "repo-code",
+          "url": "file:///home/claude/tennis_friends/src/app/utility/goal-setting/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-25T20:25:09+09:00",
+          "claims": [
+            "safeStorageSet(local)로 목표 저장 — 연결 문구 검증"
+          ]
+        }
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T20:25:09+09:00",
+  "postReviewEdits": []
+}

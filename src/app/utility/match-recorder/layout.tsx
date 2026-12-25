@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { generatePageMetadata } from "@/lib/seo/metadata-helpers";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "경기 기록기",
+  title: "테니스 경기 기록장",
   description:
-    "테니스 경기를 기록하고 다음 경기력 향상으로 연결하세요. 스코어, 위치, 날짜 등을 체계적으로 관리합니다.",
+    "날짜·상대·코트·세트별 게임 수·메모를 입력해 이 브라우저에 저장하는 테니스 경기 기록장입니다. 세트 수가 같으면 승패 미정으로 저장합니다.",
   alternates: { canonical: "https://tennisfrens.com/utility/match-recorder" },
   path: "/utility/match-recorder",
   type: "website",
