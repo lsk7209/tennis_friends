@@ -1,0 +1,116 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T19:57:34+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/equipment-recommendation (src/lib/equipmentRecommendation.ts, EquipmentRecommendationClient.tsx, page.tsx, layout.tsx 포함), /utility/equipment-recommendation/test, /utility/equipment-recommendation/result — 2차 수정 후 재검토(이전 review-Y2.json: 92 FAIL, 97 PASS, 92 FAIL; 수정 내역 fix-report.json 'round 2')",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: USTA 'How does a racquet's size, weight and length affect my strokes'(2017-06-05), Wilson 'How to Choose a Tennis Racket', NHS Tennis elbow, ITF 2026 Rules of Tennis PDF 부록 II(a)~(c), NHS Shoulder pain(결과 화면 어깨 문장 대조용), Wilson 텐션 안내(en-gb; en-us 주소는 사이트 오류로 못 엶), Tennis Warehouse 텐션 안내(라켓에 권장 텐션 표시 문장 확인용, 비공식). 코드 검증: lib를 /tmp/eqrev3에 복사해 node --experimental-strip-types로 576개 조합 실행(스크립트는 /tmp/eqrev3scripts). 브라우저 렌더는 실행하지 않고 테스트·결과 화면은 코드 판독. 저장소에는 아무것도 쓰지 않음.",
+  "items": [
+    {
+      "route": "/utility/equipment-recommendation",
+      "contentHash": "83d31540ca989fcfd3597d5b72df5553a9520cfc4ac1a945a4f78bbd80ee344e",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "'가점 규칙 요약' 6줄이 새 코드와 정확히 같습니다. 576개 조합을 독립 구현으로 대조해 상위 3개와 점수가 모두 일치했습니다.",
+        "지난 핵심 감점이던 '답이 결과를 거의 바꾸지 못함'이 해소됐습니다. 컨트롤·스핀 결과가 같은 조합이 132/144에서 0/144로, 1년 미만과 3~5년 동일이 144/144에서 0/144로 줄었고 라켓 상위 3 조합이 10가지에서 21가지로 늘었습니다.",
+        "파워 성향에 파워 3점 라켓이 오르거나 1년 미만에게 고급자 전용 라켓이 1위로 나오는 모순이 전 조합에서 0회입니다.",
+        "'도구가 하는 일'의 주소·탭 보관 문장이 코드와 맞습니다. 결과 주소에는 id만 담기고 점수·규칙은 sessionStorage에만 저장됩니다.",
+        "시타 때 비교할 헤드 크기·무게·밸런스 설명이 추가됐고, USTA·Wilson 원문과 대조해 넓히거나 바꾼 표현이 없습니다. ITF 부록 II 수치와 NHS '2주' 기준도 원문과 같습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "가점 규칙(엘보·어깨 +25, 40세 이상 +15, 기간 ±15)",
+          "reason": "편안함·기간 가점(최대 +55)이 성향 점수 차(최대 36)보다 커서 1위가 성향보다 다른 답에 좌우됩니다. 스핀 성향 144개 중 60개에서 스핀 7점 후보(Clash 100·Pro Staff 97)가 1위이고, 1년 미만은 성향과 관계없이 144/144 Clash 100이 1위입니다. 규칙은 공개돼 있어 거부 사유는 아니지만 '내 성향에 맞는 1위'를 기대한 독자에게는 덜 쓸모 있습니다.",
+          "fix": "규칙 요약 아래에 '편안함·기간 가점이 성향 점수보다 클 수 있어 1위가 성향 점수 최고 후보가 아닐 수 있습니다'라고 한 줄 밝히거나, 가점 크기를 성향 점수 차에 맞게 줄이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'가점 규칙 요약' 아래 편집 점수 설명",
+          "reason": "파워·컨트롤·스핀·편안함 점수와 초급자·중급자·고급자 분류가 편집값이라는 점만 밝히고, 어떤 기준(예: 헤드 크기·무게 구간, 시타 기록)으로 매겼는지는 설명하지 않아 독자가 점수의 근거를 판단할 수 없습니다.",
+          "fix": "편집 점수를 매긴 기준을 한두 줄로 적거나, 기준이 없다면 '근거 자료 없이 편집팀이 붙인 상대값'이라고 밝히세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T19:57:00+09:00",
+          "claims": [
+            "부록 II(b) 교차한 줄을 번갈아 엮거나 접합, 패턴 대체로 균일",
+            "부록 II(c) 전체 길이 73.7cm(29.0in)·폭 31.7cm(12.5in), 타구면 39.4cm(15.5in)·29.2cm(11.5in) 이하"
+          ]
+        },
+        {
+          "id": "usta-racquet-size-weight",
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "official": true,
+          "checkedAt": "2026-12-25T19:57:00+09:00",
+          "claims": [
+            "헤드가 작을수록 다루기 쉽고 컨트롤 쪽, 클수록 실수 여유와 파워(2017-06-05, TENNIS Magazine 제공)",
+            "가벼우면 다루기 쉽고 무거우면 안정적",
+            "밸런스 언급 없음 — 소개 화면도 밸런스는 윌슨 출처로만 설명"
+          ]
+        },
+        {
+          "id": "wilson-how-to-choose",
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-choose-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-25T19:57:00+09:00",
+          "claims": [
+            "너무 무거우면 팔·어깨 불편 가능",
+            "헤드 라이트: 다루기 쉬움, 헤드 헤비: 파워와 빗맞은 공에서의 안정감"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-25T19:57:00+09:00",
+          "claims": [
+            "쉬고 자가 관리를 최소 2주 해도 팔꿈치 통증이 남으면 GP(비응급)",
+            "긴급·111·A&E 항목 없음",
+            "라켓·장비 언급 없음"
+          ]
+        },
+        {
+          "id": "scratch-run-lib",
+          "url": "file:///tmp/eqrev3 (src/lib/equipmentRecommendation.ts 복사본, node --experimental-strip-types; 스크립트는 /tmp/eqrev3scripts)",
+          "official": false,
+          "checkedAt": "2026-12-25T19:57:00+09:00",
+          "claims": [
+            "소개 화면 '가점 규칙 요약'과 질문별 안내 문구를 독립 구현해 576개 조합(나이 6×기간 4×성향 4×부위 6) 전부에서 라켓·스트링 상위 3개와 점수를 코드와 대조: 불일치 0",
+            "reasons[]의 부호 붙은 점수 합 = matchScore (전 조합, 불일치 0)",
+            "라켓 상위 3 조합 21가지, 스트링 16가지(지난 10·10)",
+            "성향 쌍별 결과 동일: 컨트롤=스핀 0/144, 파워=스핀 0/144, 컨트롤=파워 24/144, 스핀=올라운더 66/144",
+            "친 기간 쌍별 라켓 결과 동일: 1년 미만=3~5년 0/144, 1~3년=3~5년 48/144, 3~5년=5년 이상 36/144",
+            "파워 성향 상위 3에 Pro Staff 97(파워 3) 0회, 엘보·어깨 답에서 편안함 7 미만 1위 0회, 1년 미만에서 고급자 전용 후보 1위 0회",
+            "스핀 성향 144개 중 60개는 1위의 스핀 점수가 7(Clash 100·Pro Staff 97, 편안함·기간 가점 때문), 1년 미만은 성향과 관계없이 144/144 Clash 100이 1위",
+            "나이 16·25·35세끼리, 40세 이상끼리 결과 동일, 엘보=어깨·무릎=발목=허리=해당 없음 결과 동일(안내 문구와 일치)",
+            "NaN·4·101·Infinity 나이는 RangeError, getRacketsByIds는 없는 id를 버리고 목록을 바꾸지 않음",
+            "결과 id 조합 35가지 중 9가지는 엘보·어깨 답에서만 나옴(엘보·어깨 답 192개 중 96개)"
+          ]
+        }
+      ],
+      "reviewNotes": "지난 필수 수정 2건(성향·기간 규칙, 결과 주소의 답변 노출)은 모두 해소. 허브 카드(src/app/utility/page.tsx)는 '4개 질문'으로 맞음. sessionStorage 문장('그 탭에서만 보이고')은 MDN 기준으로 사실이나, 탭 복제 시 sessionStorage가 복사되는 예외가 있음(감점 없음). 결과 id 조합 35가지 중 9가지는 엘보·어깨 답에서만 나오므로 규칙을 아는 사람은 공유 링크에서 부위 선택을 추정할 수 있음 — 문장은 문자 그대로 사실이라 감점하지 않았으나 '후보 조합으로 답을 짐작할 수는 있습니다' 정도의 안내를 권장."
+    }
+  ],
+  "checkedAt": "2026-12-25T19:57:34+09:00",
+  "postReviewEdits": [
+    "Integrator replaced raw sessionStorage calls with src/lib/safe-storage.ts helpers and useSyncExternalStore after this review; behaviour re-checked in review Y4 for the test and result pages; no visible copy changed on this route.",
+    "Integrator removed the unused imageUrl field (pointing at image files that do not exist) from src/lib/equipmentRecommendation.ts; nothing rendered it."
+  ]
+}

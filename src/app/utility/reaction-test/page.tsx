@@ -1,29 +1,14 @@
 'use client';
 
 import Link from 'next/link';
-import { Award, CheckCircle2, Gamepad2, Play, Target, Timer, Zap } from 'lucide-react';
+import { BookOpen, CheckCircle2, ClipboardList, Play, Target, Timer, Zap } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 
-const modes = [
-  {
-    title: '기본 반응 테스트',
-    description: '화면 신호가 바뀌는 순간 클릭해 기본 반응 속도를 확인합니다.',
-    time: '30초',
-    level: '입문',
-  },
-  {
-    title: '랜덤 타이밍 테스트',
-    description: '예측이 어려운 간격으로 신호가 바뀌어 실전과 가까운 긴장감을 만듭니다.',
-    time: '45초',
-    level: '중급',
-  },
-  {
-    title: '멀티 신호 테스트',
-    description: '여러 방향과 패턴을 동시에 처리해 코트에서의 판단 속도를 점검합니다.',
-    time: '60초',
-    level: '상급',
-  },
+const difficulties = [
+  { title: '쉬움', wait: '1~3초' },
+  { title: '중간', wait: '0.8~2초' },
+  { title: '어려움', wait: '0.6~1.5초' },
 ];
 
 export default function ReactionTestPage() {
@@ -35,10 +20,10 @@ export default function ReactionTestPage() {
             <Zap className="h-4 w-4" />
             반응 속도 테스트
           </div>
-          <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">테니스에서 중요한 첫 반응을 점검하기</h1>
+          <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">화면 신호에 클릭하는 반응 시간 재 보기</h1>
           <p className="mt-4 max-w-3xl text-lg leading-8 text-orange-50">
-            좋은 준비 자세도 반응이 늦으면 늦습니다. 이 도구는 클릭 기반 테스트로 기본 반응 속도를 확인하고,
-            반복 측정으로 변화 추이를 기록하는 데 초점을 둡니다.
+            빨간 화면이 초록색으로 바뀌는 순간 클릭(또는 탭)하면, 그 사이 시간을 ms 단위로 10회 보여 주는 간단한 클릭 테스트입니다.
+            기록은 저장되지 않으니 비교하고 싶다면 직접 적어 두세요.
           </p>
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
             <Button asChild size="lg" className="bg-white text-orange-600 hover:bg-orange-50"><Link href="/utility/reaction-test/test">
@@ -46,39 +31,69 @@ export default function ReactionTestPage() {
                 테스트 시작
               </Link></Button>
             <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white/10"><Link href="/utility/focus-training">
-                집중 훈련 보러 가기
+                집중 루틴 타이머 보러 가기
               </Link></Button>
           </div>
         </section>
 
         <section className="mt-10 grid gap-6 md:grid-cols-3">
-          <Card className="border-slate-200 bg-white shadow-sm"><CardContent className="p-6"><div className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-slate-100"><Timer className="h-5 w-5 text-orange-600" /></div><h2 className="text-lg font-semibold text-slate-900">반응 시간 확인</h2><p className="mt-2 text-sm leading-6 text-slate-600">단순 평균이 아니라 여러 번의 반응 패턴을 보고 안정성을 확인합니다.</p></CardContent></Card>
-          <Card className="border-slate-200 bg-white shadow-sm"><CardContent className="p-6"><div className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-slate-100"><Target className="h-5 w-5 text-orange-600" /></div><h2 className="text-lg font-semibold text-slate-900">실전 감각 연결</h2><p className="mt-2 text-sm leading-6 text-slate-600">리턴 준비, 첫 스텝, 짧은 볼 대처처럼 실제 코트 상황과 연결해 해석할 수 있습니다.</p></CardContent></Card>
-          <Card className="border-slate-200 bg-white shadow-sm"><CardContent className="p-6"><div className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-slate-100"><Award className="h-5 w-5 text-orange-600" /></div><h2 className="text-lg font-semibold text-slate-900">반복 측정</h2><p className="mt-2 text-sm leading-6 text-slate-600">하루 컨디션 차이를 보기 좋고, 훈련 전후 비교에도 바로 쓸 수 있습니다.</p></CardContent></Card>
+          <Card className="border-slate-200 bg-white shadow-sm"><CardContent className="p-6"><div className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-slate-100"><Timer className="h-5 w-5 text-orange-600" /></div><h2 className="text-lg font-semibold text-slate-900">10회 기록 보기</h2><p className="mt-2 text-sm leading-6 text-slate-600">10번의 반응 시간을 하나씩 모두 보여 주고, 1초 미만 기록만으로 평균과 가장 빠른 기록을 계산합니다.</p></CardContent></Card>
+          <Card className="border-slate-200 bg-white shadow-sm"><CardContent className="p-6"><div className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-slate-100"><Target className="h-5 w-5 text-orange-600" /></div><h2 className="text-lg font-semibold text-slate-900">무엇을 재는지</h2><p className="mt-2 text-sm leading-6 text-slate-600">화면 신호에 손가락으로 반응하는 시간입니다. 공을 보고 발을 움직이는 코트 위 반응과는 다르며, 실력이나 건강을 판정하지 않습니다.</p></CardContent></Card>
+          <Card className="border-slate-200 bg-white shadow-sm"><CardContent className="p-6"><div className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-slate-100"><ClipboardList className="h-5 w-5 text-orange-600" /></div><h2 className="text-lg font-semibold text-slate-900">비교는 같은 조건에서</h2><p className="mt-2 text-sm leading-6 text-slate-600">기기·브라우저·화면 지연이 숫자에 함께 들어갑니다. 같은 기기, 같은 난이도에서 잰 내 기록끼리만 비교하세요.</p></CardContent></Card>
         </section>
 
         <section className="mt-10">
           <div className="flex items-center gap-2">
-            <Gamepad2 className="h-5 w-5 text-orange-600" />
-            <h2 className="text-2xl font-semibold text-slate-900">테스트 모드</h2>
+            <Timer className="h-5 w-5 text-orange-600" />
+            <h2 className="text-2xl font-semibold text-slate-900">난이도 3단계</h2>
           </div>
-          <div className="mt-6 grid gap-6 md:grid-cols-3">
-            {modes.map((mode) => (
-              <Card key={mode.title} className="border-slate-200 bg-white shadow-sm">
-                <CardContent className="p-6">
-                  <div className="flex items-center justify-between">
-                    <h3 className="text-lg font-semibold text-slate-900">{mode.title}</h3>
-                    <span className="rounded-full bg-orange-100 px-3 py-1 text-xs font-medium text-orange-700">{mode.level}</span>
-                  </div>
-                  <p className="mt-3 text-sm leading-6 text-slate-600">{mode.description}</p>
-                  <div className="mt-4 flex items-center gap-2 text-sm text-slate-500">
-                    <Timer className="h-4 w-4" />
-                    {mode.time}
-                  </div>
-                </CardContent>
-              </Card>
-            ))}
+          <p className="mt-3 text-sm leading-6 text-slate-600">
+            세 난이도 모두 같은 방식(10회 클릭)이며, 빨간 화면에서 초록 화면으로 바뀌기까지 기다리는 시간의 범위만 다릅니다.
+            대기 시간은 범위 안에서 무작위로 정해집니다.
+          </p>
+          <div className="mt-6 overflow-x-auto">
+            <table className="w-full max-w-xl text-left text-sm border border-slate-200 bg-white">
+              <caption className="mb-2 text-left text-sm text-slate-500">난이도별 신호 대기 시간 (테스트 화면 설정값)</caption>
+              <thead className="bg-slate-50">
+                <tr>
+                  <th scope="col" className="p-3 border-b">난이도</th>
+                  <th scope="col" className="p-3 border-b">초록으로 바뀌기까지 대기</th>
+                  <th scope="col" className="p-3 border-b">횟수</th>
+                </tr>
+              </thead>
+              <tbody>
+                {difficulties.map((item) => (
+                  <tr key={item.title} className="border-b last:border-b-0">
+                    <th scope="row" className="p-3 font-medium text-slate-900">{item.title}</th>
+                    <td className="p-3">{item.wait}</td>
+                    <td className="p-3">10회</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
+        </section>
+
+        <section className="mt-10 rounded-[28px] bg-white px-8 py-8 shadow-sm border border-slate-200">
+          <div className="flex items-center gap-2">
+            <BookOpen className="h-5 w-5 text-orange-600" />
+            <h2 className="text-2xl font-semibold text-slate-900">코트에서는: 리턴 준비와 포인트 사이 시간</h2>
+          </div>
+          <ul className="mt-4 space-y-2 text-sm leading-6 text-slate-700 list-disc pl-5">
+            <li>ITF 테니스 규칙 21조는 서버가 리시버가 준비될 때까지 서브해서는 안 된다고 정합니다. 준비 자세는 서브가 나오기 전에 갖추는 것이 기본입니다.</li>
+            <li>같은 규칙 29조는 포인트 사이에 최대 25초를 허용합니다. 이 시간 안에 숨을 고르고 다음 포인트의 준비 자세로 돌아가는 습관을 연습해 볼 수 있습니다.</li>
+            <li>
+              출처:{' '}
+              <a
+                href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-orange-700 underline"
+              >
+                ITF 2026 Rules of Tennis (규칙 21조, 29조)
+              </a>
+            </li>
+          </ul>
         </section>
 
         <section className="mt-10">
@@ -87,9 +102,9 @@ export default function ReactionTestPage() {
               <div>
                 <div className="flex items-center gap-2 text-orange-700">
                   <CheckCircle2 className="h-5 w-5" />
-                  <p className="font-semibold">추천 루틴</p>
+                  <p className="font-semibold">기록 남기는 법 (제안)</p>
                 </div>
-                <p className="mt-2 text-sm leading-6 text-orange-900">훈련 전 1회, 훈련 후 1회를 기록하면 집중력 변화와 피로 누적을 같이 보기 좋습니다.</p>
+                <p className="mt-2 text-sm leading-6 text-orange-900">날짜, 기기, 난이도, 평균, 가장 빠른 기록을 한 줄로 적어 두세요. 같은 조건에서 잰 줄끼리만 비교하면 됩니다.</p>
               </div>
               <Button asChild className="bg-orange-500 text-white hover:bg-orange-600"><Link href="/utility/reaction-test/test">지금 테스트하기</Link></Button>
             </CardContent>

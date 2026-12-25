@@ -1,0 +1,92 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T19:44:25+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "Delta re-review after fixes: /utility/utr-calculator, /utility/swing-analyzer, /utility/focus-training/test, /utility (swing-analyzer·equipment-recommendation 카드만 변경)",
+  "sourceAccess": "WebFetch로 직접 다시 연 자료: UTR Sports 'How UTR Works', USTA 'Tennis 101: The Forehand', LTA 포핸드 페이지, NHS inform 'Tips for doing breathing and relaxation exercises', NHS 'Breathing exercises for stress'. ITF 2026 규칙 PDF는 이번에 다시 열지 않았고(해당 문장 변경 없음) 이전 검수 확인을 그대로 인용. 열지 못한 자료 없음. 저장소는 읽기만 했고 저장소 안에 파일을 쓰는 스크립트는 실행하지 않음.",
+  "items": [
+    {
+      "route": "/utility",
+      "contentHash": "77bcd75c1aab741d5c26350398daa23ee3d60085eb2ba0d68f6f5d099765b420",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "swing-analyzer 카드 설명이 '포핸드 영상, 준비 자세·옆으로 서기·타점·마무리 네 가지와 촬영·메모 방법'으로 바뀌어 도구 페이지의 실제 네 항목·포핸드 기준 표시·메모 표와 일치합니다(이전 리뷰의 intent 감점 원인 해소).",
+        "equipment-recommendation 카드가 '4개 질문'으로 고쳐져 test/page.tsx의 questions 배열 4개(age, skillLevel, playStyle, previousInjuries)와 맞습니다. fix-report의 미해결 항목('10개 질문' 잔존)은 통합 단계에서 해결되었습니다.",
+        "같은 카드의 '라켓·스트링 후보를 3개씩'은 calculateEquipmentRecommendations의 slice(0, 3) 두 곳과, '라켓 8종'·'스트링 6종'은 카탈로그 id 8개·6개와, '가격·구매처 없음'은 lib에 가격 필드가 사라진 것과 layout 설명 '가격과 구매처는 제공하지 않습니다'와 일치합니다.",
+        "도구 수는 status '완료' 66개로 layout.tsx의 '66개'와 여전히 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'지금 바로 사용하기' 섹션(카드 66개 그리드)",
+          "reason": "66개 카드가 한 그리드에 나열되고 카테고리 필터·검색·묶음이 없어 원하는 도구를 찾으려면 전체를 훑어야 합니다(이전 감점 유지, 코드 변경 없음).",
+          "fix": "카테고리별 소제목 묶음이나 카테고리 필터 버튼을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "카드 하단 배지 3종",
+          "reason": "배지 뜻을 설명하는 범례가 여전히 없어 '검증 기록 없음' 등이 무엇을 뜻하는지 독자가 알 수 없습니다(이전 감점 유지).",
+          "fix": "사용 가능 섹션 위에 각 배지의 뜻을 한 줄씩 설명하는 범례를 추가하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "'출시 예정' 그리드(opacity-75), 카테고리 배지(text-[10px] text-gray-400), 배지 묶음 div(aria-label='도구 상태')",
+          "reason": "opacity-75와 10px 회색 글자로 명도 대비가 WCAG AA에 못 미칠 가능성이 높고, aria-label만 있고 role이 없는 div는 보조기기에 전달되지 않습니다(이전 감점 유지, 해당 줄 변경 없음).",
+          "fix": "출시 예정 그리드의 opacity를 없애거나 배지 글자를 text-gray-600·11~12px 이상으로 올리고, 배지 묶음 div에 role='group'을 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "repo-tool-code",
+          "url": "file:///home/claude/tennis_friends/src/app/utility (page.tsx, swing-analyzer/page.tsx, equipment-recommendation/test/page.tsx, equipment-recommendation/layout.tsx) + src/lib/equipmentRecommendation.ts",
+          "official": false,
+          "checkedAt": "2026-12-25T19:44:25+09:00",
+          "claims": [
+            "변경된 두 카드(swing-analyzer, equipment-recommendation)의 제목·설명·features가 각 도구의 현재 코드와 일치함(저장소 코드 대조)"
+          ]
+        },
+        {
+          "id": "usta-forehand",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "official": true,
+          "checkedAt": "2026-12-25T19:44:25+09:00",
+          "claims": [
+            "swing-analyzer 카드가 가리키는 타점 기준(몸 옆쪽 조금 앞)의 근거"
+          ]
+        },
+        {
+          "id": "lta-forehand",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-a-tennis-forehand/",
+          "official": true,
+          "checkedAt": "2026-12-25T19:44:25+09:00",
+          "claims": [
+            "swing-analyzer 카드의 네 항목(준비 자세·옆으로 서기·타점·마무리) 순서의 근거"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "git diff 기준 이전 리뷰 이후 바뀐 카드는 swing-analyzer와 equipment-recommendation 두 개뿐이며, 이전 감점 3건은 해당 코드가 그대로라 유지했고 새 감점은 없습니다.",
+        "참고(감점 없음): utilitiesMetadata의 features 배열은 page.tsx 어디에서도 렌더링되지 않아(카드는 title·description·category만 표시) 독자에게 보이지 않습니다. 따라서 features 문구 차이는 화면 내용에 영향이 없습니다.",
+        "참고(감점 없음): equipment-recommendation 카드의 category '장비 추천'은 제목 '후보 찾기'·layout '테니스 장비 후보 찾기'와 결이 조금 다릅니다. '장비 후보'로 맞추면 더 일관됩니다.",
+        "금액 주장·진료 기준 문장은 인덱스에 없습니다."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T19:44:25+09:00",
+  "postReviewEdits": []
+}

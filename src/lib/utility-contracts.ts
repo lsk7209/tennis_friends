@@ -41,7 +41,7 @@ const STATIC_REFERENCE_TOOLS = new Set([
   "recovery-routine-generator",
 ]);
 // Example data or random output, not a calculation from the user's input.
-const SIMULATION_TOOLS = new Set(["court-booking", "ranking-calculator", "forehand-stability-test", "coaching-match"]);
+const SIMULATION_TOOLS = new Set(["court-booking", "ranking-calculator"]);
 
 // Tool id → npm audit that runs behavioral tests against its logic module.
 // Add an entry only when such a test exists in scripts/.

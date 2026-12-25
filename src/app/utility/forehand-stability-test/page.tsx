@@ -1,73 +1,110 @@
 "use client";
 
 import React, { useState } from 'react';
-import { Target, TrendingUp, BarChart3, CheckCircle, XCircle, AlertTriangle } from 'lucide-react';
+import { Target, ClipboardList, CheckCircle, BookOpen } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
+import { Label } from '@/components/ui/label';
 
+type TaskKey = 'consistency' | 'accuracy' | 'depth' | 'control';
+
+interface TaskRecord {
+  hit: string;
+  landed: string;
+}
+
+const emptyRecords: Record<TaskKey, TaskRecord> = {
+  consistency: { hit: '', landed: '' },
+  accuracy: { hit: '', landed: '' },
+  depth: { hit: '', landed: '' },
+  control: { hit: '', landed: '' },
+};
+
+const testSteps: {
+  title: string;
+  description: string;
+  instruction: string;
+  landedLabel?: string;
+  metric?: TaskKey;
+}[] = [
+  {
+    title: '준비 단계',
+    description: '파트너나 볼 머신, 공 바구니를 준비하고 과제마다 칠 공 개수를 정하세요. 예를 들어 과제마다 10개씩 치면 기록을 비교하기 쉽습니다.',
+    instruction: '이 페이지는 공을 자동으로 세거나 판정하지 않습니다. 직접 센 개수를 입력하면 그대로 다시 보여 줍니다.',
+  },
+  {
+    title: '과제 1. 같은 방향으로 반복하기',
+    description: '크로스코트 한 방향으로만 포핸드를 칩니다.',
+    instruction: '친 공 수와, 상대 쪽 단식 코트 안에 들어간 공 수를 세어 입력하세요.',
+    landedLabel: '단식 코트 안에 들어간 공',
+    metric: 'consistency',
+  },
+  {
+    title: '과제 2. 목표 구역 노리기',
+    description: '상대 코트 코너 쪽에 콘이나 수건으로 목표 구역을 직접 정합니다. 구역 크기는 매번 같게 두세요.',
+    instruction: '친 공 수와, 정한 목표 구역에 떨어진 공 수를 입력하세요.',
+    landedLabel: '목표 구역에 떨어진 공',
+    metric: 'accuracy',
+  },
+  {
+    title: '과제 3. 깊게 보내기',
+    description: '상대 코트의 서비스라인과 베이스라인 사이 구역을 노립니다.',
+    instruction: '친 공 수와, 서비스라인 뒤쪽(베이스라인 안)에 떨어진 공 수를 입력하세요.',
+    landedLabel: '서비스라인 뒤쪽에 떨어진 공',
+    metric: 'depth',
+  },
+  {
+    title: '과제 4. 느린 공으로 방향 맞추기',
+    description: '힘을 빼고 천천히 쳐서 상대 서비스 박스 한 곳을 노립니다.',
+    instruction: '친 공 수와, 정한 서비스 박스 안에 들어간 공 수를 입력하세요.',
+    landedLabel: '서비스 박스 안에 들어간 공',
+    metric: 'control',
+  },
+];
+
+const taskLabels: Record<TaskKey, string> = {
+  consistency: '같은 방향 반복',
+  accuracy: '목표 구역',
+  depth: '깊게 보내기',
+  control: '느린 공 방향',
+};
+
+function toCount(value: string): number | null {
+  if (value.trim() === '') return null;
+  const n = Number(value);
+  if (!Number.isInteger(n) || n < 0) return null;
+  return n;
+}
+
+function getRecordProblem(record: TaskRecord): string | null {
+  const hit = toCount(record.hit);
+  const landed = toCount(record.landed);
+  if (record.hit.trim() !== '' && hit === null) return '친 공 수는 0 이상의 정수로 입력하세요.';
+  if (record.landed.trim() !== '' && landed === null) return '들어간 공 수는 0 이상의 정수로 입력하세요.';
+  if (hit !== null && landed !== null && landed > hit) return '들어간 공이 친 공보다 많을 수 없습니다.';
+  return null;
+}
 
 export default function ForehandStabilityTestPage() {
   const [currentStep, setCurrentStep] = useState(0);
-  const [results, setResults] = useState({
-    consistency: 0,
-    accuracy: 0,
-    power: 0,
-    control: 0
-  });
+  const [records, setRecords] = useState<Record<TaskKey, TaskRecord>>(emptyRecords);
   const [isTestCompleted, setIsTestCompleted] = useState(false);
 
-  const testSteps = [
-    {
-      title: '준비 단계',
-      description: '테스트를 시작하기 전에 라켓을 준비하세요.',
-      instruction: '라켓을 잡고 기본 자세를 취하세요.',
-      action: '준비 완료'
-    },
-    {
-      title: '일관성 테스트',
-      description: '5번의 포핸드 타격으로 일관성을 측정합니다.',
-      instruction: '코트 중앙에서 같은 지점으로 5번 타격하세요.',
-      action: '테스트 시작',
-      metric: 'consistency'
-    },
-    {
-      title: '정확도 테스트',
-      description: '타겟 지점을 향한 정확도를 측정합니다.',
-      instruction: '코트 반대편 코너를 향해 타격하세요.',
-      action: '테스트 시작',
-      metric: 'accuracy'
-    },
-    {
-      title: '파워 테스트',
-      description: '타격의 강도와 속도를 측정합니다.',
-      instruction: '최대한 강하게 타격하면서도 방향을 유지하세요.',
-      action: '테스트 시작',
-      metric: 'power'
-    },
-    {
-      title: '컨트롤 테스트',
-      description: '정교한 컨트롤 능력을 측정합니다.',
-      instruction: '약한 타격으로 정확한 방향 제어를 보여주세요.',
-      action: '테스트 시작',
-      metric: 'control'
-    }
-  ];
+  const step = testSteps[currentStep];
+  const currentRecord = step.metric ? records[step.metric] : null;
+  const currentProblem = currentRecord ? getRecordProblem(currentRecord) : null;
 
-  const handleTestAction = () => {
-    if (currentStep === 0) {
-      setCurrentStep(1);
-      return;
-    }
+  const updateRecord = (field: keyof TaskRecord, value: string) => {
+    if (!step.metric) return;
+    const metric = step.metric;
+    setRecords(prev => ({
+      ...prev,
+      [metric]: { ...prev[metric], [field]: value },
+    }));
+  };
 
-    // 시뮬레이션: 실제 테스트 대신 랜덤 결과 생성
-    const step = testSteps[currentStep];
-    if (step.metric) {
-      const score = Math.floor(Math.random() * 40) + 60; // 60-100점
-      setResults(prev => ({
-        ...prev,
-        [step.metric]: score
-      }));
-    }
-
+  const handleNext = () => {
+    if (currentProblem) return;
     if (currentStep < testSteps.length - 1) {
       setCurrentStep(currentStep + 1);
     } else {
@@ -75,21 +112,10 @@ export default function ForehandStabilityTestPage() {
     }
   };
 
-  const getOverallScore = () => {
-    const total = Object.values(results).reduce((sum, score) => sum + score, 0);
-    return Math.round(total / Object.keys(results).length);
-  };
-
-  const getScoreColor = (score: number) => {
-    if (score >= 90) return 'text-green-600';
-    if (score >= 70) return 'text-yellow-600';
-    return 'text-red-600';
-  };
-
-  const getScoreIcon = (score: number) => {
-    if (score >= 90) return <CheckCircle className="w-5 h-5 text-green-600" />;
-    if (score >= 70) return <AlertTriangle className="w-5 h-5 text-yellow-600" />;
-    return <XCircle className="w-5 h-5 text-red-600" />;
+  const resetAll = () => {
+    setCurrentStep(0);
+    setRecords(emptyRecords);
+    setIsTestCompleted(false);
   };
 
   return (
@@ -102,10 +128,11 @@ export default function ForehandStabilityTestPage() {
               <Target className="w-8 h-8 text-white" />
             </div>
             <h1 className="text-4xl font-bold text-gray-900 mb-4">
-              포핸드 안정성 테스트
+              포핸드 안정성 자가 기록
             </h1>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              포핸드 타격의 일관성과 정확도를 측정합니다. 다양한 상황에서의 타격 성공률을 분석하여 약점을 찾아드립니다.
+              포핸드 연습 과제 4가지를 순서대로 하면서, 친 공과 들어간 공 개수를 직접 세어 입력하는 기록 페이지입니다.
+              자동 측정이나 점수 평가는 하지 않으며, 입력한 개수와 비율만 다시 보여 줍니다.
             </p>
           </div>
         </div>
@@ -119,7 +146,7 @@ export default function ForehandStabilityTestPage() {
               {/* 진행 상태 표시 */}
               <div className="mb-8">
                 <div className="flex items-center justify-between mb-4">
-                  <h2 className="text-2xl font-bold text-gray-900">테스트 진행</h2>
+                  <h2 className="text-2xl font-bold text-gray-900">연습 진행</h2>
                   <span className="text-sm text-gray-500">
                     {currentStep + 1} / {testSteps.length}
                   </span>
@@ -133,186 +160,136 @@ export default function ForehandStabilityTestPage() {
               </div>
 
               {/* 현재 단계 */}
-              <div className="text-center mb-8">
-                <h3 className="text-xl font-semibold text-gray-900 mb-2">
-                  {testSteps[currentStep].title}
+              <div className="mb-8">
+                <h3 className="text-xl font-semibold text-gray-900 mb-2 text-center">
+                  {step.title}
                 </h3>
-                <p className="text-gray-600 mb-4">
-                  {testSteps[currentStep].description}
+                <p className="text-gray-600 mb-4 text-center">
+                  {step.description}
                 </p>
                 <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 mb-6">
                   <p className="text-blue-800 font-medium">
-                    {testSteps[currentStep].instruction}
+                    {step.instruction}
                   </p>
                 </div>
-                <Button
-                  onClick={handleTestAction}
-                  className="bg-green-600 hover:bg-green-700"
-                >
-                  {testSteps[currentStep].action}
-                </Button>
-              </div>
 
-              {/* 현재까지 결과 미리보기 */}
-              {Object.values(results).some(score => score > 0) && (
-                <div className="bg-gray-50 rounded-lg p-6">
-                  <h4 className="text-lg font-semibold text-gray-900 mb-4">현재까지 결과</h4>
-                  <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                    {Object.entries(results).map(([key, score]) => (
-                      score > 0 && (
-                        <div key={key} className="text-center">
-                          <div className={`text-2xl font-bold ${getScoreColor(score)}`}>
-                            {score}점
-                          </div>
-                          <div className="text-sm text-gray-600 capitalize">
-                            {key === 'consistency' ? '일관성' :
-                             key === 'accuracy' ? '정확도' :
-                             key === 'power' ? '파워' : '컨트롤'}
-                          </div>
-                        </div>
-                      )
-                    ))}
+                {currentRecord && (
+                  <div className="grid gap-4 sm:grid-cols-2 mb-4">
+                    <div>
+                      <Label htmlFor="forehand-hit" className="mb-2 block">친 공 수</Label>
+                      <Input
+                        id="forehand-hit"
+                        type="number"
+                        inputMode="numeric"
+                        min={0}
+                        step={1}
+                        value={currentRecord.hit}
+                        onChange={(e) => updateRecord('hit', e.target.value)}
+                        placeholder="예: 10"
+                      />
+                    </div>
+                    <div>
+                      <Label htmlFor="forehand-landed" className="mb-2 block">{step.landedLabel}</Label>
+                      <Input
+                        id="forehand-landed"
+                        type="number"
+                        inputMode="numeric"
+                        min={0}
+                        step={1}
+                        value={currentRecord.landed}
+                        onChange={(e) => updateRecord('landed', e.target.value)}
+                        placeholder="예: 6"
+                      />
+                    </div>
                   </div>
+                )}
+
+                {currentProblem && (
+                  <p className="text-sm text-red-700 mb-4" role="alert">{currentProblem}</p>
+                )}
+                {currentRecord && (
+                  <p className="text-sm text-gray-500 mb-4">이 과제를 하지 않았다면 비워 두고 넘어가도 됩니다.</p>
+                )}
+
+                <div className="flex flex-wrap justify-center gap-3">
+                  {currentStep > 0 && (
+                    <Button variant="outline" onClick={() => setCurrentStep(currentStep - 1)}>
+                      이전 단계
+                    </Button>
+                  )}
+                  <Button
+                    onClick={handleNext}
+                    disabled={Boolean(currentProblem)}
+                    className="bg-green-600 hover:bg-green-700"
+                  >
+                    {currentStep === 0 ? '과제 시작' : currentStep < testSteps.length - 1 ? '다음 과제' : '기록 모아 보기'}
+                  </Button>
                 </div>
-              )}
+              </div>
             </>
           ) : (
             <>
-              {/* 테스트 완료 결과 */}
+              {/* 기록 모아 보기 */}
               <div className="text-center mb-8">
                 <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-500 rounded-full mb-6">
                   <CheckCircle className="w-8 h-8 text-white" />
                 </div>
-                <h2 className="text-2xl font-bold text-gray-900 mb-4">테스트 완료!</h2>
-                <p className="text-gray-600 mb-6">포핸드 안정성 분석 결과입니다.</p>
+                <h2 className="text-2xl font-bold text-gray-900 mb-4">오늘 입력한 기록</h2>
+                <p className="text-gray-600 mb-6">
+                  아래 숫자는 직접 입력한 개수와, 그 개수로 계산한 비율입니다. 잘함·못함을 가르는 기준은 두지 않았습니다.
+                </p>
               </div>
 
-              {/* 종합 점수 */}
-              <div className="bg-gradient-to-r from-green-50 to-emerald-50 rounded-lg p-6 mb-8">
-                <div className="text-center">
-                  <div className="text-4xl font-bold text-green-600 mb-2">
-                    {getOverallScore()}점
-                  </div>
-                  <div className="text-lg text-gray-700">포핸드 안정성 총점</div>
-                </div>
+              <div className="overflow-x-auto mb-8">
+                <table className="w-full text-left text-sm border border-gray-200">
+                  <caption className="text-left text-sm text-gray-500 mb-2">과제별 직접 입력 기록 (이 기기에 저장되지 않음)</caption>
+                  <thead className="bg-gray-50">
+                    <tr>
+                      <th scope="col" className="p-3 border-b">과제</th>
+                      <th scope="col" className="p-3 border-b">친 공</th>
+                      <th scope="col" className="p-3 border-b">들어간 공</th>
+                      <th scope="col" className="p-3 border-b">비율</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {(Object.keys(taskLabels) as TaskKey[]).map((key) => {
+                      const hit = toCount(records[key].hit);
+                      const landed = toCount(records[key].landed);
+                      const ratio = hit !== null && landed !== null && hit > 0
+                        ? `${Math.round((landed / hit) * 100)}%`
+                        : '-';
+                      return (
+                        <tr key={key} className="border-b last:border-b-0">
+                          <th scope="row" className="p-3 font-medium text-gray-900">{taskLabels[key]}</th>
+                          <td className="p-3">{hit ?? '-'}</td>
+                          <td className="p-3">{landed ?? '-'}</td>
+                          <td className="p-3">{ratio}</td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
               </div>
 
-              {/* 세부 점수 */}
-              <div className="grid md:grid-cols-2 gap-6 mb-8">
-                <div className="bg-white border border-gray-200 rounded-lg p-6">
-                  <div className="flex items-center gap-3 mb-4">
-                    {getScoreIcon(results.consistency)}
-                    <h3 className="text-lg font-semibold text-gray-900">일관성</h3>
-                  </div>
-                  <div className={`text-2xl font-bold mb-2 ${getScoreColor(results.consistency)}`}>
-                    {results.consistency}점
-                  </div>
-                  <p className="text-sm text-gray-600">
-                    동일한 타격의 반복성입니다. 높은 점수는 꾸준한 퍼포먼스를 의미합니다.
-                  </p>
-                </div>
-
-                <div className="bg-white border border-gray-200 rounded-lg p-6">
-                  <div className="flex items-center gap-3 mb-4">
-                    {getScoreIcon(results.accuracy)}
-                    <h3 className="text-lg font-semibold text-gray-900">정확도</h3>
-                  </div>
-                  <div className={`text-2xl font-bold mb-2 ${getScoreColor(results.accuracy)}`}>
-                    {results.accuracy}점
-                  </div>
-                  <p className="text-sm text-gray-600">
-                    목표 지점에 대한 타격 정확성입니다. 방향 제어 능력을 보여줍니다.
-                  </p>
-                </div>
-
-                <div className="bg-white border border-gray-200 rounded-lg p-6">
-                  <div className="flex items-center gap-3 mb-4">
-                    {getScoreIcon(results.power)}
-                    <h3 className="text-lg font-semibold text-gray-900">파워</h3>
-                  </div>
-                  <div className={`text-2xl font-bold mb-2 ${getScoreColor(results.power)}`}>
-                    {results.power}점
-                  </div>
-                  <p className="text-sm text-gray-600">
-                    타격의 강도와 속도입니다. 공격적인 플레이의 핵심 요소입니다.
-                  </p>
-                </div>
-
-                <div className="bg-white border border-gray-200 rounded-lg p-6">
-                  <div className="flex items-center gap-3 mb-4">
-                    {getScoreIcon(results.control)}
-                    <h3 className="text-lg font-semibold text-gray-900">컨트롤</h3>
-                  </div>
-                  <div className={`text-2xl font-bold mb-2 ${getScoreColor(results.control)}`}>
-                    {results.control}점
-                  </div>
-                  <p className="text-sm text-gray-600">
-                    섬세한 타격 컨트롤 능력입니다. 다양한 상황에서의 적응력을 보여줍니다.
-                  </p>
-                </div>
-              </div>
-
-              {/* 개선 권장사항 */}
               <div className="bg-gray-50 rounded-lg p-6">
                 <h3 className="text-lg font-semibold text-gray-900 mb-4 flex items-center gap-2">
-                  <TrendingUp className="w-5 h-5 text-green-500" />
-                  개선 권장사항
+                  <ClipboardList className="w-5 h-5 text-green-500" />
+                  기록을 쓰는 방법
                 </h3>
-                <ul className="space-y-3">
-                  {results.consistency < 80 && (
-                    <li className="flex items-start gap-3">
-                      <div className="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
-                        <span className="text-xs font-semibold text-green-600">1</span>
-                      </div>
-                      <span className="text-gray-700">일관성 향상을 위해 같은 자세로 반복 타격 연습을 해보세요.</span>
-                    </li>
-                  )}
-                  {results.accuracy < 80 && (
-                    <li className="flex items-start gap-3">
-                      <div className="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
-                        <span className="text-xs font-semibold text-green-600">2</span>
-                      </div>
-                      <span className="text-gray-700">정확도 향상을 위해 타겟 연습을 집중적으로 해보세요.</span>
-                    </li>
-                  )}
-                  {results.power < 80 && (
-                    <li className="flex items-start gap-3">
-                      <div className="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
-                        <span className="text-xs font-semibold text-green-600">3</span>
-                      </div>
-                      <span className="text-gray-700">파워 향상을 위해 코어 근력 운동을 병행해보세요.</span>
-                    </li>
-                  )}
-                  {results.control < 80 && (
-                    <li className="flex items-start gap-3">
-                      <div className="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
-                        <span className="text-xs font-semibold text-green-600">4</span>
-                      </div>
-                      <span className="text-gray-700">컨트롤 향상을 위해 다양한 스핀 연습을 해보세요.</span>
-                    </li>
-                  )}
-                  <li className="flex items-start gap-3">
-                    <div className="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
-                      <span className="text-xs font-semibold text-green-600">💡</span>
-                    </div>
-                    <span className="text-gray-700">정기적인 테스트로 개선 정도를 추적해보세요.</span>
-                  </li>
+                <ul className="space-y-2 text-gray-700 list-disc pl-5">
+                  <li>이 페이지는 기록을 저장하지 않습니다. 화면을 캡처하거나 연습 노트에 옮겨 적어 두세요.</li>
+                  <li>다음에 비교할 때는 공 개수, 목표 구역 크기, 공을 보내 주는 사람이나 기계를 되도록 같게 맞추세요. 조건이 바뀌면 숫자를 바로 비교하기 어렵습니다.</li>
+                  <li>비율이 유난히 낮은 과제가 있으면 다음 연습에서 그 과제를 먼저 하거나 공 속도를 낮춰 다시 해 보세요.</li>
                 </ul>
               </div>
 
-              {/* 재테스트 버튼 */}
               <div className="text-center mt-8">
                 <Button
-                  onClick={() => {
-                    setCurrentStep(0);
-                    setResults({ consistency: 0, accuracy: 0, power: 0, control: 0 });
-                    setIsTestCompleted(false);
-                  }}
+                  onClick={resetAll}
                   variant="outline"
                   className="border-green-500 text-green-600 hover:bg-green-50"
                 >
-                  <BarChart3 className="w-4 h-4 mr-2" />
-                  다시 테스트하기
+                  처음부터 다시 기록하기
                 </Button>
               </div>
             </>
@@ -321,24 +298,47 @@ export default function ForehandStabilityTestPage() {
 
         {/* 추가 정보 */}
         <div className="mt-12 bg-white rounded-xl shadow-lg p-8">
-          <h3 className="text-xl font-bold text-gray-900 mb-6">포핸드 안정성 테스트 이해하기</h3>
+          <h2 className="text-xl font-bold text-gray-900 mb-6">과제를 할 때 알아 둘 것</h2>
           <div className="grid md:grid-cols-2 gap-6">
             <div>
-              <h4 className="font-semibold text-gray-900 mb-3">평가 요소</h4>
-              <ul className="space-y-2 text-gray-600">
-                <li>• <strong>일관성:</strong> 동일한 타격의 반복성</li>
-                <li>• <strong>정확도:</strong> 목표 지점에 대한 타격 정확성</li>
-                <li>• <strong>파워:</strong> 타격의 강도와 속도</li>
-                <li>• <strong>컨트롤:</strong> 섬세한 타격 컨트롤 능력</li>
+              <h3 className="font-semibold text-gray-900 mb-3">목표 구역의 기준이 되는 코트 치수</h3>
+              <ul className="space-y-2 text-gray-600 list-disc pl-5">
+                <li>
+                  ITF 테니스 규칙 1조 기준으로 코트 길이는 23.77m, 단식 폭은 8.23m이고, 서비스라인은 네트에서 6.40m 떨어져 있습니다.
+                </li>
+                <li>그래서 과제 3의 서비스라인 뒤쪽 구역은 네트 반대편 반 코트(11.885m) 중 서비스라인부터 베이스라인까지 약 5.5m 깊이입니다.</li>
+                <li>
+                  출처:{' '}
+                  <a
+                    href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-green-700 underline"
+                  >
+                    ITF 2026 Rules of Tennis (규칙 1조)
+                  </a>
+                </li>
               </ul>
             </div>
             <div>
-              <h4 className="font-semibold text-gray-900 mb-3">점수 해석</h4>
-              <ul className="space-y-2 text-gray-600">
-                <li>• <strong>90-100점:</strong> 우수한 수준</li>
-                <li>• <strong>70-89점:</strong> 보통 수준 (개선 필요)</li>
-                <li>• <strong>60-69점:</strong> 개선이 필요한 수준</li>
-                <li>• <strong>0-59점:</strong> 전문적인 코칭 권장</li>
+              <h3 className="font-semibold text-gray-900 mb-3 flex items-center gap-2">
+                <BookOpen className="w-4 h-4 text-green-600" />
+                칠 때 확인할 기본 동작
+              </h3>
+              <ul className="space-y-2 text-gray-600 list-disc pl-5">
+                <li>영국테니스협회(LTA)의 포핸드 안내는 라켓을 몸 앞에 둔 준비 자세, 옆으로 선 준비, 공을 몸 앞에서 맞히기, 끝까지 스윙해 편한 자세로 마무리하기를 순서대로 설명합니다.</li>
+                <li>
+                  출처:{' '}
+                  <a
+                    href="https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-a-tennis-forehand/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-green-700 underline"
+                  >
+                    LTA, How to play a tennis forehand
+                  </a>
+                </li>
+                <li>개수만으로는 원인을 알 수 없습니다. 같은 과제에서 실수가 반복되면 코치에게 직접 봐 달라고 하거나 영상으로 확인해 보세요.</li>
               </ul>
             </div>
           </div>

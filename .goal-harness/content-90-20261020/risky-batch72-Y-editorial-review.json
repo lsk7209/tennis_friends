@@ -1,0 +1,153 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T19:31:21+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/coaching-match, /utility/shoe-recommender, /utility/utr-calculator, /utility/equipment-recommendation, /utility/equipment-recommendation/test, /utility/equipment-recommendation/result (incl. src/lib/equipmentRecommendation.ts; author proposal-Y applied in working tree on content/risky-batch-72)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: LTA Devon ClubSpark Find a Coach, AAOS OrthoInfo Athletic Shoes, UTR Sports How UTR Works, ITF 2026 Rules of Tennis PDF(부록 II), NHS Tennis elbow, Babolat Pure Aero Gen9 제품 페이지, Wilson Clash 100 V3 제품 페이지, Wilson NXT 16 제품 페이지. Yonex VCORE 100 공식 페이지는 열렸으나 무게·밸런스 표기가 없어 확인 불가(판매처 검색 결과만 300g). Babolat Pure Drive는 'Pure Drive +'로 보이는 페이지만 열려 판단에 쓰지 않음. 코드 검증: equipmentRecommendation.ts를 /tmp 스크래치에 복사해 node --experimental-strip-types로 실행(문자열 나이 THROWS, 숫자 나이 정상 반환, 전체 조합 23가지), UTR 공식을 node로 재현(16.5 상한 확인). 저장소에는 아무것도 쓰지 않음.",
+  "items": [
+    {
+      "route": "/utility/coaching-match",
+      "contentHash": "0445b8d55c4ee01aa868c93d67a59ddf2c6ccca4110461c7a7a52ea8ec8c1dd0",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "가상의 코치 명단·평점·시간당 가격을 모두 지우고 '코치를 찾아 주거나 추천하지 않는다'고 첫 문단과 메타데이터에서 분명히 밝혔습니다.",
+        "질문 목록은 선택값·직접 입력한 예산·목표 메모로만 만들어지며, 복사 버튼은 clipboard 복사와 성공·실패 토스트만 수행해 코드 설명과 화면 설명이 일치합니다(루트 layout에 Toaster 확인).",
+        "LTA 자격·인증 구분 문장은 LTA 데번 지부 페이지 원문(1~5단계, 자격·보험·응급처치·아동보호 교육)과 정확히 일치합니다.",
+        "/utility 카드 라벨도 SIMULATION_TOOLS에서 빠져 페이지 성격과 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'자격과 보험은 직접 물어보기' 카드",
+          "reason": "근거가 LTA 본부가 아닌 지역(데번) ClubSpark 페이지 하나뿐이고, 한국 독자에게 필요한 국내 제도 근거가 없습니다.",
+          "fix": "LTA 본부의 코치 인증 안내 페이지를 함께 연결하거나, 국내 생활스포츠지도사 등 국가자격 안내(문화체육관광부·국민체육진흥공단) 공식 페이지를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "상담 질문 목록",
+          "reason": "질문은 좋지만 어떤 답이 좋은 신호이고 어떤 답이 주의 신호인지 판단 기준이 없어 상담 후 비교가 어렵습니다.",
+          "fix": "주요 질문 2~3개에 '이런 답이면 확인 더 필요' 같은 짧은 판단 메모를 붙이세요(편집 의견으로 표시)."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'코치를 고를 때 확인할 것' 카드",
+          "reason": "영국 제도만 설명하고 국내 코치 자격 체계(국가자격 여부 등)는 다루지 않아 국내 독자에게 깊이가 부족합니다.",
+          "fix": "국내 지도자 자격의 종류와 확인 방법을 공식 출처와 함께 한두 문장 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "질문 목록 전체",
+          "reason": "체험 레슨·환불 규정 등 계약 전 확인 사항을 비교표로 정리하는 방법 등 다음 단계 안내가 없습니다.",
+          "fix": "코치 2~3명 상담 결과를 같은 질문으로 비교하는 간단한 방법(표 예시)을 덧붙이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "경로·검색 의도",
+          "reason": "경로명이 coaching-match라 '코치 매칭'을 기대한 방문자는 체크리스트를 만나게 됩니다. 화면이 정직하게 안내하지만 의도 일치가 완전하지 않습니다.",
+          "fix": "첫 화면에 '코치를 찾는 곳이 아니라 고르는 법' 안내와 함께 지역 코치를 찾을 수 있는 공식 경로(예: 구·시 체육회 안내)를 한 줄 덧붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-devon",
+          "url": "https://clubspark.lta.org.uk/DevonLTA/Venues/FindaCoach",
+          "official": true,
+          "checkedAt": "2026-12-25T19:31:21+09:00",
+          "claims": [
+            "Qualification 1~5단계=정식 평가를 거친 교육 수준",
+            "Accreditation=LTA 전문 회원 제도, 자격·보험·응급처치·아동보호 교육 등 safe to practise 기준 충족 확인"
+          ]
+        }
+      ],
+      "reviewNotes": "예산 입력은 음수·빈값이면 질문에 넣지 않음(hasBudget). 링크는 외부 1개뿐이며 rel noopener 적용. 저장·전송 없음을 코드로 확인."
+    },
+    {
+      "route": "/utility/shoe-recommender",
+      "contentHash": "aa1cfb8358039fa4b79f438757d6d6f38fa19f7fede1504b717cd7475bd13195",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "특정 모델·브랜드 가점을 없애고 유형 3가지로 바꿔, 근거 없는 브랜드 핏 주장이 사라졌습니다.",
+        "화면의 순서 규칙(+10, +4)이 코드의 점수 계산과 정확히 일치하고, 발볼은 체크리스트에만 쓰인다는 설명도 코드와 같습니다.",
+        "AAOS OrthoInfo 문장(모든 방향 안정성, 종목 전용, 늦은 시간·운동 후 착화, 평소 양말, 양쪽 착화, 1/2인치 여유, 발가락 답답함 금지)을 원문과 대조해 모두 확인했습니다.",
+        "내부 링크 /utility/shoe-wear-tracker가 존재합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'근거와 한계' 두 번째 문단",
+          "reason": "'발이나 발목에 통증이 계속되면 의사나 물리치료사와 상의' 문장은 출처가 없는 편집 문장입니다(진료 기준을 좁히지는 않음).",
+          "fix": "AAOS나 NHS의 발·발목 통증 안내 페이지를 연결하거나 '편집팀 권고'라고 표시하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "순위 카드",
+          "reason": "우선순위 +10이 항상 1위를 결정해 결과가 사실상 사용자가 고른 우선순위를 되돌려 주는 수준이라 도구의 추가 가치가 작습니다.",
+          "fix": "코트 표면(하드·클레이)별 밑창 확인 항목처럼 선택에 따라 실제로 달라지는 체크 항목을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "유형 설명·체크리스트",
+          "reason": "코트 표면별 밑창 패턴, 밑창 내구성 확인 등 테니스화 선택의 핵심 축이 빠져 있습니다.",
+          "fix": "코트 표면과 밑창, 교체 시점 점검(마모 가이드 링크와 연결)을 출처와 함께 짧게 보강하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "조건 선택 RadioGroup 3개",
+          "reason": "그룹 제목 Label이 RadioGroup과 연결되지 않아(aria-labelledby 없음) 스크린리더에서 라디오 그룹 이름이 읽히지 않습니다.",
+          "fix": "각 그룹 제목에 id를 주고 RadioGroup에 aria-labelledby를 연결하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-athletic-shoes",
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "official": true,
+          "checkedAt": "2026-12-25T19:31:21+09:00",
+          "claims": [
+            "코트화는 모든 방향의 안정성을 주도록 설계",
+            "종목 전용 신발 구매",
+            "하루 끝이나 운동 후 착화",
+            "운동 때 신는 양말",
+            "가장 긴 발가락과 신발 끝 사이 최소 1/2인치",
+            "발가락이 답답하면 안 됨",
+            "끈을 조이고 양쪽 다 신어 보기"
+          ]
+        }
+      ],
+      "reviewNotes": "1/2인치≈1.3cm 환산 정확. 동점일 때는 배열 순서로 정렬되어 결과가 결정적임. 복사 버튼은 clipboard+토스트만."
+    }
+  ],
+  "checkedAt": "2026-12-25T19:31:21+09:00",
+  "postReviewEdits": []
+}

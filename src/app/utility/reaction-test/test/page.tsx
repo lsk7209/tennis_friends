@@ -1,14 +1,21 @@
 'use client';
 
-import React, { useState, useCallback } from 'react';
+import React, { useState, useCallback, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Progress } from '@/components/ui/progress';
-import {ArrowLeft, RotateCcw, Trophy, Target, Clock, CheckCircle, AlertTriangle, TrendingUp} from 'lucide-react';
+import {ArrowLeft, RotateCcw, Trophy, Target, Clock, AlertTriangle, Info} from 'lucide-react';
 
 type GameState = 'waiting' | 'ready' | 'active' | 'clicked' | 'result' | 'finished';
+type Difficulty = 'easy' | 'medium' | 'hard';
+
+// 난이도는 빨간 화면이 초록으로 바뀌기까지의 대기 시간 범위(ms)만 바꿉니다.
+const getDelayRange = (diff: Difficulty) => ({
+  maxDelay: diff === 'easy' ? 3000 : diff === 'medium' ? 2000 : 1500,
+  minDelay: diff === 'easy' ? 1000 : diff === 'medium' ? 800 : 600,
+});
 
 interface TestResult {
   reactionTime: number;
@@ -23,30 +30,50 @@ export default function ReactionTestGame() {
   const [results, setResults] = useState<TestResult[]>([]);
   const [currentRound, setCurrentRound] = useState(0);
   const [totalRounds] = useState(10);
-  const [difficulty, setDifficulty] = useState<'easy' | 'medium' | 'hard'>('easy');
+  const [difficulty, setDifficulty] = useState<Difficulty>('easy');
   const [isEarlyClick, setIsEarlyClick] = useState(false);
 
-  const maxDelay = difficulty === 'easy' ? 3000 : difficulty === 'medium' ? 2000 : 1500;
-  const minDelay = difficulty === 'easy' ? 1000 : difficulty === 'medium' ? 800 : 600;
+  // 타이머 콜백은 예약 당시의 state 값을 기억하므로, 현재 상태는 ref로 확인합니다.
+  // (이전 코드는 콜백 안에서 오래된 gameState를 비교해 화면이 초록색으로 바뀌지 않았습니다.)
+  const gameStateRef = useRef<GameState>('waiting');
+  const signalTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  const startTest = useCallback(() => {
-    setGameState('ready');
+  const changeState = useCallback((next: GameState) => {
+    gameStateRef.current = next;
+    setGameState(next);
+  }, []);
+
+  const clearSignalTimer = useCallback(() => {
+    if (signalTimerRef.current) {
+      clearTimeout(signalTimerRef.current);
+      signalTimerRef.current = null;
+    }
+  }, []);
+
+  useEffect(() => clearSignalTimer, [clearSignalTimer]);
+
+  const startTest = useCallback((diff: Difficulty = difficulty) => {
+    const { maxDelay, minDelay } = getDelayRange(diff);
+    changeState('ready');
     setIsEarlyClick(false);
     const delay = Math.random() * (maxDelay - minDelay) + minDelay;
 
-    setTimeout(() => {
-      if (gameState === 'ready') {
+    clearSignalTimer();
+    signalTimerRef.current = setTimeout(() => {
+      signalTimerRef.current = null;
+      if (gameStateRef.current === 'ready') {
         setStartTime(Date.now());
-        setGameState('active');
+        changeState('active');
       }
     }, delay);
-  }, [gameState, maxDelay, minDelay]);
+  }, [difficulty, changeState, clearSignalTimer]);
 
   const handleClick = useCallback(() => {
     if (gameState === 'ready') {
-      // 너무 일찍 클릭한 경우
+      // 너무 일찍 클릭한 경우: 이번 회차 기록을 지우고 난이도 선택으로 돌아갑니다.
+      clearSignalTimer();
       setIsEarlyClick(true);
-      setGameState('waiting');
+      changeState('waiting');
       return;
     }
 
@@ -54,12 +81,12 @@ export default function ReactionTestGame() {
       const endTime = Date.now();
       const time = endTime - startTime;
       setReactionTime(time);
-      setGameState('clicked');
+      changeState('clicked');
 
       const newResult: TestResult = {
         reactionTime: time,
         timestamp: endTime,
-        accuracy: time < 1000 // 1초 이내 클릭은 정확하다고 간주
+        accuracy: time < 1000 // 1초 미만 기록만 평균·최고 기록에 포함
       };
 
       setResults(prev => [...prev, newResult]);
@@ -70,14 +97,15 @@ export default function ReactionTestGame() {
         if (currentRound + 1 < totalRounds) {
           startTest();
         } else {
-          setGameState('finished');
+          changeState('finished');
         }
       }, 1000);
     }
-  }, [gameState, startTime, currentRound, totalRounds, startTest]);
+  }, [gameState, startTime, currentRound, totalRounds, startTest, changeState, clearSignalTimer]);
 
   const resetGame = () => {
-    setGameState('waiting');
+    clearSignalTimer();
+    changeState('waiting');
     setStartTime(0);
     setReactionTime(0);
     setResults([]);
@@ -85,11 +113,11 @@ export default function ReactionTestGame() {
     setIsEarlyClick(false);
   };
 
-  const startNewGame = (selectedDifficulty: 'easy' | 'medium' | 'hard') => {
+  const startNewGame = (selectedDifficulty: Difficulty) => {
     setDifficulty(selectedDifficulty);
     resetGame();
     setCurrentRound(0);
-    setTimeout(() => startTest(), 500);
+    setTimeout(() => startTest(selectedDifficulty), 500);
   };
 
   const getAverageReactionTime = () => {
@@ -105,6 +133,7 @@ export default function ReactionTestGame() {
     return Math.min(...validResults.map(r => r.reactionTime));
   };
 
+  // 표시 구간: 100ms 단위로 나눈 이 도구만의 구간입니다. 실력·건강 기준이 아닙니다.
   const getReactionGrade = (time: number) => {
     if (time < 200) return { grade: 'S', color: 'text-purple-600', bg: 'bg-purple-100' };
     if (time < 300) return { grade: 'A', color: 'text-green-600', bg: 'bg-green-100' };
@@ -135,7 +164,7 @@ export default function ReactionTestGame() {
             테니스 반응 속도 테스트
           </h1>
           <p className="text-gray-600 dark:text-gray-300">
-            화면이 초록색으로 변할 때 최대한 빠르게 클릭하세요
+            화면이 초록색으로 바뀌면 바로 클릭(또는 탭)하세요. 10회 기록과 평균을 보여 주며, 기록은 저장되지 않습니다.
           </p>
         </div>
 
@@ -149,8 +178,16 @@ export default function ReactionTestGame() {
               </CardTitle>
             </CardHeader>
             <CardContent>
+              {isEarlyClick && (
+                <div className="mb-4 p-3 bg-red-100 dark:bg-red-900 rounded-lg">
+                  <p className="text-red-800 dark:text-red-200 flex items-center gap-2">
+                    <AlertTriangle className="w-4 h-4" />
+                    초록색으로 바뀌기 전에 클릭해서 이번 기록이 지워졌습니다. 난이도를 골라 처음부터 다시 시작하세요.
+                  </p>
+                </div>
+              )}
               <p className="text-gray-600 dark:text-gray-300 mb-6">
-                테스트 난이도를 선택하세요. 초보자는 쉬움부터 시작하는 것을 추천합니다.
+                난이도는 빨간 화면에서 초록 화면으로 바뀌기까지 기다리는 시간의 범위만 다릅니다. 처음이라면 쉬움부터 해 보세요.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <Button
@@ -160,7 +197,7 @@ export default function ReactionTestGame() {
                   <div className="text-center">
                     <div className="text-2xl font-bold mb-2">쉬움</div>
                     <div className="text-sm">1-3초 대기</div>
-                    <div className="text-xs mt-1">초보자 추천</div>
+                    <div className="text-xs mt-1">처음 해 볼 때</div>
                   </div>
                 </Button>
                 <Button
@@ -170,7 +207,7 @@ export default function ReactionTestGame() {
                   <div className="text-center">
                     <div className="text-2xl font-bold mb-2">중간</div>
                     <div className="text-sm">0.8-2초 대기</div>
-                    <div className="text-xs mt-1">중급자 추천</div>
+                    <div className="text-xs mt-1">대기 시간이 더 짧음</div>
                   </div>
                 </Button>
                 <Button
@@ -180,7 +217,7 @@ export default function ReactionTestGame() {
                   <div className="text-center">
                     <div className="text-2xl font-bold mb-2">어려움</div>
                     <div className="text-sm">0.6-1.5초 대기</div>
-                    <div className="text-xs mt-1">상급자용</div>
+                    <div className="text-xs mt-1">대기 시간이 가장 짧음</div>
                   </div>
                 </Button>
               </div>
@@ -236,8 +273,11 @@ export default function ReactionTestGame() {
                 {gameState === 'clicked' && !isEarlyClick && (
                   <div className="mt-4">
                     <Badge className={`${getReactionGrade(reactionTime).bg} ${getReactionGrade(reactionTime).color}`}>
-                      {getReactionGrade(reactionTime).grade} 등급
+                      표시 구간 {getReactionGrade(reactionTime).grade}
                     </Badge>
+                    <p className="mt-2 text-xs text-gray-500 dark:text-gray-400">
+                      S~D는 200ms 미만부터 100ms 단위로 나눈 이 도구만의 표시 구간이며, 실력이나 건강을 판정하는 기준이 아닙니다.
+                    </p>
                   </div>
                 )}
               </div>
@@ -248,7 +288,7 @@ export default function ReactionTestGame() {
                 <ul className="text-sm text-orange-700 dark:text-orange-300 space-y-1">
                   <li>• 화면이 <strong>빨간색</strong>으로 바뀌면 준비하세요</li>
                   <li>• 화면이 <strong>초록색</strong>으로 변할 때 최대한 빠르게 클릭하세요</li>
-                  <li>• 너무 일찍 클릭하면 다시 시작합니다</li>
+                  <li>• 초록색이 되기 전에 클릭하면 이번 기록이 지워지고 난이도 선택 화면으로 돌아갑니다</li>
                   <li>• 총 {totalRounds}라운드를 진행합니다</li>
                 </ul>
               </div>
@@ -273,44 +313,44 @@ export default function ReactionTestGame() {
                     <div className="text-3xl font-bold text-orange-600 mb-2">
                       {getAverageReactionTime().toFixed(0)}ms
                     </div>
-                    <div className="text-sm text-gray-600 dark:text-gray-300">평균 반응 시간</div>
+                    <div className="text-sm text-gray-600 dark:text-gray-300">평균 반응 시간 (1초 미만 기록만)</div>
                   </div>
                   <div className="text-center">
                     <div className="text-3xl font-bold text-green-600 mb-2">
                       {getBestReactionTime()}ms
                     </div>
-                    <div className="text-sm text-gray-600 dark:text-gray-300">최고 기록</div>
+                    <div className="text-sm text-gray-600 dark:text-gray-300">가장 빠른 기록</div>
                   </div>
                   <div className="text-center">
                     <div className="text-3xl font-bold text-blue-600 mb-2">
                       {results.filter(r => r.accuracy).length}/{totalRounds}
                     </div>
-                    <div className="text-sm text-gray-600 dark:text-gray-300">정확도</div>
+                    <div className="text-sm text-gray-600 dark:text-gray-300">1초 미만 반응 횟수</div>
                   </div>
                 </div>
 
                 <div className="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg">
-                  <h4 className="font-bold text-gray-900 dark:text-white mb-3">평가</h4>
-                  <div className="space-y-2">
-                    {getAverageReactionTime() < 300 && (
-                      <p className="text-green-600 dark:text-green-400 flex items-center gap-2">
-                        <CheckCircle className="w-4 h-4" />
-                        탁월한 반응 속도! 테니스 프로 선수급입니다.
-                      </p>
-                    )}
-                    {getAverageReactionTime() >= 300 && getAverageReactionTime() < 500 && (
-                      <p className="text-blue-600 dark:text-blue-400 flex items-center gap-2">
-                        <Target className="w-4 h-4" />
-                        좋은 반응 속도! 꾸준한 훈련으로 더 향상시킬 수 있습니다.
-                      </p>
-                    )}
-                    {getAverageReactionTime() >= 500 && (
-                      <p className="text-orange-600 dark:text-orange-400 flex items-center gap-2">
-                        <TrendingUp className="w-4 h-4" />
-                        반응 속도 향상이 필요합니다. 정기적인 훈련을 추천합니다.
-                      </p>
-                    )}
-                  </div>
+                  <h4 className="font-bold text-gray-900 dark:text-white mb-3 flex items-center gap-2">
+                    <Info className="w-4 h-4" />
+                    기록 읽는 법
+                  </h4>
+                  <ul className="space-y-2 text-sm text-gray-700 dark:text-gray-300">
+                    <li>• 이 숫자는 화면 색이 바뀐 뒤 클릭이 들어오기까지의 시간이며, 기기·브라우저·화면의 지연이 함께 들어갑니다.</li>
+                    <li>• 다른 기기나 다른 사람의 기록과 비교하기보다, 같은 기기와 같은 난이도에서 내 기록끼리 비교하세요.</li>
+                    <li>• 공을 보고 몸을 움직이는 코트 위 반응을 재는 테스트가 아니며, 실력이나 건강 상태를 판정하지 않습니다.</li>
+                    <li>• 기록은 저장되지 않으니 필요하면 날짜, 기기, 난이도와 함께 적어 두세요.</li>
+                    <li>
+                      • 코트에서는 ITF 테니스 규칙 21조에 따라 서버가 리시버가 준비될 때까지 기다려야 하므로, 서브가 나오기 전에 준비 자세를 갖춰 두는 것이 먼저입니다.{' '}
+                      <a
+                        href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline"
+                      >
+                        ITF 2026 Rules of Tennis
+                      </a>
+                    </li>
+                  </ul>
                 </div>
               </CardContent>
             </Card>
@@ -350,8 +390,8 @@ export default function ReactionTestGame() {
                 다시 테스트하기
               </Button>
               <Button asChild className="bg-orange-500 hover:bg-orange-600"><Link href="/utility/reaction-test">
-                  <TrendingUp className="w-4 h-4 mr-2" />
-                  다른 모드 시도하기
+                  <ArrowLeft className="w-4 h-4 mr-2" />
+                  안내 페이지로 돌아가기
                 </Link></Button>
             </div>
           </div>
