@@ -2,8 +2,10 @@ import { NextResponse, type NextRequest } from "next/server";
 import { allBlogPosts } from "@/data/blog-posts";
 import { isPublishedBlogPost } from "@/lib/blog-publish";
 import { isIndexableBlogSlug } from "@/lib/blog-quality";
+import customBlogRoutes from "@/data/blog-custom-routes.json";
 
 const BLOG_PATH_PREFIX = "/blog/";
+const CUSTOM_BLOG_ROUTES = new Set<string>(customBlogRoutes);
 const NO_INDEX_HEADERS = {
   "x-robots-tag": "noindex",
 };
@@ -38,7 +40,10 @@ export function proxy(request: NextRequest) {
 
   const post = allBlogPosts.find((item) => item.slug === slug);
 
-  if (post && !isPublishedBlogPost(post)) {
+  // Unpublished posts, and slugs that are neither a known post nor a custom
+  // article page, get an uncached 404 here. Otherwise the ISR [slug] route
+  // would serve a not-found page with a shared cache lifetime.
+  if ((post && !isPublishedBlogPost(post)) || (!post && !CUSTOM_BLOG_ROUTES.has(slug))) {
     return new NextResponse("Not Found", {
       status: 404,
       headers: { ...NO_INDEX_HEADERS, "cache-control": "no-store" },

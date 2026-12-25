@@ -38,6 +38,15 @@ if (process.argv.includes("--inventory")) {
     assert.equal(response.headers.get("x-robots-tag"),"noindex");
   }
   assert.equal(proxy(new NextRequest(`https://tennisfrens.com/blog/${custom}`)).headers.get("x-middleware-next"),"1");
+  const { listCustomBlogRoutes } = await import("./generate-blog-custom-routes.mjs");
+  assert.deepEqual(JSON.parse(fs.readFileSync("src/data/blog-custom-routes.json", "utf8")), listCustomBlogRoutes(),
+    "blog-custom-routes.json is stale: run node scripts/generate-blog-custom-routes.mjs");
+  const unknown = proxy(new NextRequest("https://tennisfrens.com/blog/this-slug-does-not-exist"));
+  assert.equal(unknown.status, 404, "unknown blog slug must return 404 from the proxy");
+  assert.equal(unknown.headers.get("cache-control"), "no-store", "unknown blog slug 404 must not be cached");
+  for (const post of published) {
+    assert.notEqual(proxy(new NextRequest(`https://tennisfrens.com/blog/${post.slug}`)).status, 404, `published post blocked by proxy: ${post.slug}`);
+  }
   const { getSitemapEntries } = loadProjectSource("src/lib/sitemap-entries.ts");
   const urls = getSitemapEntries().map(entry => entry.url);
   assert.equal(urls.filter(url => missing.some(slug => url.endsWith(`/blog/${slug}`))).length, 0);
