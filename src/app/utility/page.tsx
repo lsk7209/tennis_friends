@@ -56,15 +56,10 @@ const utilitiesMetadata: UtilityMetadata[] = [
     id: "play-style-test",
     title: "테니스 플레이 스타일 진단",
     description:
-      "7가지 플레이 스타일 중 당신의 고유한 테니스 성향을 발견하고 맞춤형 조언을 받으세요.",
+      "14개 질문에 답하고 7가지 플레이 스타일 중 내 성향을 참고용으로 확인하세요.",
     icon: Sparkles,
     status: "완료",
-    features: [
-      "7가지 스타일",
-      "맞춤형 조언",
-      "프로 선수 비교",
-      "훈련 루틴 추천",
-    ],
+    features: ["14개 질문", "7가지 유형", "닮은 프로 예시", "추천 훈련 제시"],
     gradient: "from-purple-500 via-pink-500 to-red-500",
     bgColor: "bg-gradient-to-br from-purple-50 via-pink-50 to-red-50",
     iconBg: "bg-gradient-to-br from-purple-500 to-pink-500",
@@ -74,36 +69,36 @@ const utilitiesMetadata: UtilityMetadata[] = [
     id: "ntrp-test",
     title: "NTRP 실력 테스트",
     description:
-      "15개 질문으로 현재 경기 수준을 참고용으로 점검하고 개선 방향을 확인하세요.",
+      "15개 질문에 스스로 답해 NTRP 참고 구간과 다음 연습 방향을 확인하세요.",
     icon: BarChart3,
     status: "완료",
-    features: ["15개 질문", "비공식 자가 진단", "개선 방향 제시", "기기 내 기록"],
+    features: ["15개 질문", "비공식 자가 진단", "다음 연습 방향", "이 기기에 저장"],
     gradient: "from-blue-500 via-cyan-500 to-teal-500",
     bgColor: "bg-gradient-to-br from-blue-50 via-cyan-50 to-teal-50",
     iconBg: "bg-gradient-to-br from-blue-500 to-cyan-500",
-    category: "실력 측정",
+    category: "실력 자가 점검",
   },
   {
     id: "utr-calculator",
-    title: "UTR 레이팅 계산기",
+    title: "예상 UTR 계산기",
     description:
-      "경기 결과를 입력하면 예상 UTR(Universal Tennis Rating)을 계산해드립니다.",
+      "상대 UTR과 게임 수를 넣어 비공식 참고용 UTR 추정치를 계산합니다.",
     icon: Calculator,
     status: "완료",
-    features: ["경기 결과 분석", "전 세계 표준", "레벨 추정", "성장 추적"],
+    features: ["최대 10경기", "게임 수 가중", "비공식 추정치", "계산식 공개"],
     gradient: "from-indigo-500 via-purple-500 to-pink-500",
     bgColor: "bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50",
     iconBg: "bg-gradient-to-br from-indigo-500 to-purple-500",
-    category: "실력 측정",
+    category: "실력 추정",
   },
   {
     id: "shoe-recommender",
-    title: "AI 테니스화 추천기",
+    title: "테니스화 고르기 도우미",
     description:
-      "발 모양과 플레이 스타일을 분석하여 최적의 테니스화를 추천해드립니다.",
+      "발볼·플레이 스타일·우선순위를 골라 예시 모델 4종 중 상위 3개를 보여줍니다.",
     icon: Footprints,
     status: "완료",
-    features: ["발볼 분석", "스타일 매칭", "브랜드 비교", "최저가 확인"],
+    features: ["조건 3가지", "예시 모델 4종", "상위 3개 표시", "편집부 점수"],
     gradient: "from-orange-500 via-red-500 to-yellow-500",
     bgColor: "bg-gradient-to-br from-orange-50 via-red-50 to-yellow-50",
     iconBg: "bg-gradient-to-br from-orange-500 to-red-500",
@@ -113,10 +108,10 @@ const utilitiesMetadata: UtilityMetadata[] = [
     id: "calorie-calculator",
     title: "테니스 칼로리 계산기",
     description:
-      "운동 강도와 시간을 고려하여 정확한 칼로리 소모량을 계산해드립니다.",
+      "체중·시간·테니스 항목을 넣어 METs 공식으로 소모 열량을 참고용으로 어림합니다.",
     icon: Flame,
     status: "완료",
-    features: ["단/복식 구분", "METs 기반", "운동 효과 분석", "다이어트"],
+    features: ["METs 6개 항목", "출처 링크", "추정치 표시", "산식 공개"],
     gradient: "from-green-500 via-yellow-500 to-orange-500",
     bgColor: "bg-gradient-to-br from-green-50 via-yellow-50 to-orange-50",
     iconBg: "bg-gradient-to-br from-green-500 to-yellow-500",
@@ -126,10 +121,10 @@ const utilitiesMetadata: UtilityMetadata[] = [
     id: "string-tension",
     title: "스트링 텐션 계산기",
     description:
-      "라켓, 스트링, 플레이 스타일에 따라 최적의 텐션을 계산해드립니다.",
+      "라켓·스트링·스타일·환경·타구감을 골라 시작 텐션 범위를 참고용으로 확인하세요.",
     icon: Settings,
     status: "완료",
-    features: ["맞춤형 계산", "장비별 조정", "전문가 추천"],
+    features: ["6단계 선택", "55lb 기준 조정", "lb·kg 표시", "계산 규칙 공개"],
     gradient: "from-green-500 via-emerald-500 to-teal-500",
     bgColor: "bg-gradient-to-br from-green-50 via-emerald-50 to-teal-50",
     iconBg: "bg-gradient-to-br from-green-500 to-emerald-500",
@@ -137,12 +132,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "injury-risk",
-    title: "부상 위험 예측",
+    title: "부상 예방 참고 점검",
     description:
-      "데이터 기반 분석으로 부상 위험도를 체크하고 안전한 플레이를 위한 조언을 받으세요.",
+      "10개 질문에 답해 습관별 편집 기준 참고 점수와 일반 안내를 확인하세요.",
     icon: Shield,
     status: "완료",
-    features: ["위험도 평가", "예방 가이드", "안전한 플레이", "개인별 맞춤"],
+    features: ["10개 질문", "편집부 기준", "4단계 구간", "진료 신호 안내"],
     gradient: "from-red-500 via-orange-500 to-amber-500",
     bgColor: "bg-gradient-to-br from-red-50 via-orange-50 to-amber-50",
     iconBg: "bg-gradient-to-br from-red-500 to-orange-500",
@@ -150,12 +145,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "equipment-recommendation",
-    title: "장비 추천 시스템",
+    title: "라켓·스트링 추천",
     description:
-      "플레이 스타일과 실력에 맞는 최적의 라켓과 스트링을 추천해드립니다.",
+      "10개 질문에 답하면 규칙에 따라 라켓·스트링 후보를 3개씩 참고용으로 보여줍니다.",
     icon: Target,
     status: "완료",
-    features: ["맞춤 추천", "브랜드별 비교", "가격대별 옵션", "리뷰 연동"],
+    features: ["10개 질문", "라켓 8종 목록", "스트링 6종 목록", "규칙 기반"],
     gradient: "from-indigo-500 via-purple-500 to-pink-500",
     bgColor: "bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50",
     iconBg: "bg-gradient-to-br from-indigo-500 to-purple-500",
@@ -165,10 +160,10 @@ const utilitiesMetadata: UtilityMetadata[] = [
     id: "match-analyzer",
     title: "경기 분석 도구",
     description:
-      "경기 데이터를 분석하여 전술적 개선점을 찾아보세요. 서브, 리턴, 네트 플레이 등 세부 통계를 분석하여 경기력을 객관적으로 평가합니다.",
+      "직접 센 서브·리턴·위너·에러 기록을 넣고 5가지 비율과 참고 등급을 확인하세요.",
     icon: TrendingUp,
     status: "완료",
-    features: ["경기 분석", "전술 개선", "통계 시각화", "성과 추적"],
+    features: ["6단계 입력", "5가지 비율", "A~F 등급", "개선 제안"],
     gradient: "from-blue-500 via-indigo-500 to-purple-500",
     bgColor: "bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50",
     iconBg: "bg-gradient-to-br from-blue-500 to-indigo-500",
@@ -178,10 +173,10 @@ const utilitiesMetadata: UtilityMetadata[] = [
     id: "tennis-dictionary",
     title: "테니스 용어 사전",
     description:
-      "자주 헷갈리는 테니스 용어를 검색하고 자세한 설명을 확인하세요. 초보자도 쉽게 이해할 수 있는 쉬운 설명과 예시를 제공합니다.",
+      "47개 테니스 용어를 검색하거나 분류별로 골라 뜻과 예시를 확인하세요.",
     icon: Book,
     status: "완료",
-    features: ["용어 검색", "상세 설명", "예시 제공", "즐겨찾기"],
+    features: ["47개 용어", "14개 분류", "용어·설명 검색", "난이도 표시"],
     gradient: "from-emerald-500 via-green-500 to-teal-500",
     bgColor: "bg-gradient-to-br from-emerald-50 via-green-50 to-teal-50",
     iconBg: "bg-gradient-to-br from-emerald-500 to-green-500",
@@ -190,10 +185,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "training-planner",
     title: "훈련 계획 수립",
-    description: "개인 실력과 목표에 맞는 체계적인 훈련 계획을 세워보세요.",
+    description:
+      "실력·목표·가용 시간을 고르면 주간 일정과 중간 점검 목표가 든 훈련 계획을 보여줍니다.",
     icon: Calculator,
     status: "완료",
-    features: ["개인별 계획", "목표 설정", "진도 추적", "조정 가이드"],
+    features: ["5단계 입력", "4~18주 계획", "주간 일정표", "중간 점검 목표"],
     gradient: "from-violet-500 via-purple-500 to-fuchsia-500",
     bgColor: "bg-gradient-to-br from-violet-50 via-purple-50 to-fuchsia-50",
     iconBg: "bg-gradient-to-br from-violet-500 to-purple-500",
@@ -202,10 +198,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "court-booking",
     title: "코트 예약 흐름 데모",
-    description: "예시 코트 데이터로 예약 흐름을 체험하는 데모입니다.",
+    description:
+      "예시 코트로 예약 흐름을 체험하는 데모이며, 입력은 전송되지 않습니다.",
     icon: Calendar,
     status: "완료",
-    features: ["가상 코트", "예약 단계 체험", "결과 예시", "실제 결제 없음"],
+    features: ["예시 데이터", "예약 단계 체험", "입력 전송 없음", "실제 결제 없음"],
     gradient: "from-cyan-500 via-blue-500 to-indigo-500",
     bgColor: "bg-gradient-to-br from-cyan-50 via-blue-50 to-indigo-50",
     iconBg: "bg-gradient-to-br from-cyan-500 to-blue-500",
@@ -213,11 +210,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "opponent-analyzer",
-    title: "상대 분석 도구",
-    description: "상대의 플레이 스타일을 분석하고 약점을 파악하세요.",
+    title: "상대별 경기 플랜",
+    description:
+      "상대 스타일·체감 강도·의심 약점을 넣고 경기 초반에 시험할 플랜을 정리하세요.",
     icon: Users,
     status: "완료",
-    features: ["스타일 분석", "약점 파악", "전략 추천", "경기 기록"],
+    features: ["스타일 4가지", "약점 직접 입력", "추천 플랜", "주의 포인트"],
     gradient: "from-orange-500 via-red-500 to-pink-500",
     bgColor: "bg-gradient-to-br from-orange-50 via-red-50 to-pink-50",
     iconBg: "bg-gradient-to-br from-orange-500 to-red-500",
@@ -225,11 +223,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "tennis-diet",
-    title: "테니스 다이어트 계산기",
-    description: "테니스 선수 맞춤 영양 계산과 식단 추천을 받아보세요.",
+    title: "하루 에너지 소비 추정",
+    description:
+      "키·체중·나이·활동량·테니스 빈도로 하루 에너지 소비를 참고용으로 어림합니다.",
     icon: Heart,
     status: "완료",
-    features: ["영양 계산", "식단 추천", "칼로리 관리", "체중 목표"],
+    features: ["성인 전용", "추정치 표시", "산식 공개", "균형 식사 예시"],
     gradient: "from-rose-500 via-pink-500 to-fuchsia-500",
     bgColor: "bg-gradient-to-br from-rose-50 via-pink-50 to-fuchsia-50",
     iconBg: "bg-gradient-to-br from-rose-500 to-pink-500",
@@ -238,15 +237,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "fitness-test",
     title: "체력 테스트",
-    description: "테니스에 필요한 체력 요소들을 종합적으로 측정하세요.",
+    description:
+      "직접 잰 6가지 체력 기록을 넣고 편집 기준점 대비 0~100점으로 비교하세요.",
     icon: Activity,
     status: "완료",
-    features: [
-      "종합 체력 측정",
-      "세부 데이터 분석",
-      "개선 방향 제시",
-      "진척도 추적",
-    ],
+    features: ["6가지 측정", "편집부 기준점", "측정 방법 안내", "항목별 점수"],
     gradient: "from-amber-500 via-yellow-500 to-orange-500",
     bgColor: "bg-gradient-to-br from-amber-50 via-yellow-50 to-orange-50",
     iconBg: "bg-gradient-to-br from-amber-500 to-yellow-500",
@@ -255,10 +250,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "goal-setting",
     title: "목표 설정 도구",
-    description: "단기 및 장기 목표를 설정하고 달성 계획을 세워보세요.",
+    description:
+      "현재 값·목표 값·기한을 적어 테니스 목표를 만들고 진행률을 확인하세요.",
     icon: Award,
     status: "완료",
-    features: ["SMART 목표", "진척도 관리", "동기 부여", "성과 분석"],
+    features: ["5개 분류", "진행률 막대", "+1·+5 버튼", "완료율 표시"],
     gradient: "from-lime-500 via-green-500 to-emerald-500",
     bgColor: "bg-gradient-to-br from-lime-50 via-green-50 to-emerald-50",
     iconBg: "bg-gradient-to-br from-lime-500 to-green-500",
@@ -267,10 +263,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "nutrition-guide",
     title: "테니스 영양 가이드",
-    description: "경기 전후와 훈련에 최적화된 영양 섭취 가이드를 제공합니다.",
+    description:
+      "NHS 균형 식사 안내를 바탕으로 평소 식사 기본과 경기 전후 식사 기록표를 확인하세요.",
     icon: Zap,
     status: "완료",
-    features: ["영양 계획", "수분 보충", "에너지 관리", "회복 가이드"],
+    features: ["NHS 안내 요약", "식사 기록표", "인쇄용 양식", "출처 링크"],
     gradient: "from-yellow-400 via-orange-400 to-amber-400",
     bgColor: "bg-gradient-to-br from-yellow-50 via-orange-50 to-amber-50",
     iconBg: "bg-gradient-to-br from-yellow-400 to-orange-400",
@@ -278,12 +275,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "mental-training",
-    title: "멘탈 트레이닝",
+    title: "멘탈 루틴 연습",
     description:
-      "경기 중 집중력과 멘탈 강화를 위한 심리적 훈련 프로그램입니다.",
+      "경기 중 긴장할 때 쓸 2~5분 멘탈 루틴 6가지를 골라 단계대로 연습하세요.",
     icon: Brain,
     status: "완료",
-    features: ["집중력 향상", "스트레스 관리", "자신감 증진", "멘탈 강화"],
+    features: ["루틴 6가지", "4개 분류", "NHS 호흡법", "편집부 루틴"],
     gradient: "from-pink-400 via-rose-400 to-red-400",
     bgColor: "bg-gradient-to-br from-pink-50 via-rose-50 to-red-50",
     iconBg: "bg-gradient-to-br from-pink-400 to-rose-400",
@@ -291,11 +288,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "court-conditions",
-    title: "코트 상태 확인",
-    description: "전국 테니스 코트의 실시간 상태를 확인하세요.",
+    title: "코트 환경 적합도 체크",
+    description:
+      "직접 확인한 코트 표면·기온·바람·조명 등을 넣고 참고용 적합 점수를 확인하세요.",
     icon: MapPin,
     status: "완료",
-    features: ["실시간 상태", "날씨 정보", "예약 현황", "시설 정보"],
+    features: ["6가지 입력", "100점 감점식", "편집부 기준", "코트별 팁"],
     gradient: "from-sky-500 via-blue-500 to-indigo-500",
     bgColor: "bg-gradient-to-br from-sky-50 via-blue-50 to-indigo-50",
     iconBg: "bg-gradient-to-br from-sky-500 to-blue-500",
@@ -304,10 +302,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "weather-check",
     title: "날씨 적합성 체크",
-    description: "테니스 플레이에 최적화된 날씨 조건을 분석합니다.",
+    description:
+      "직접 확인한 기온·습도·바람·강수 확률 등 6가지 수치로 야외 테니스 적합 점수를 봅니다.",
     icon: Globe,
     status: "완료",
-    features: ["날씨 분석", "플레이 적합도", "예상 영향", "대안 추천"],
+    features: ["수치 6가지", "3단계 판정", "편집부 기준", "예보 조회 없음"],
     gradient: "from-cyan-500 via-teal-500 to-green-500",
     bgColor: "bg-gradient-to-br from-cyan-50 via-teal-50 to-green-50",
     iconBg: "bg-gradient-to-br from-cyan-500 to-teal-500",
@@ -317,10 +316,10 @@ const utilitiesMetadata: UtilityMetadata[] = [
     id: "apparel-recommendation",
     title: "테니스 의류 추천",
     description:
-      "플레이 스타일, 날씨, 예산에 맞는 최적의 테니스 의류를 추천해드립니다.",
+      "날씨·실력·예산·종류를 골라 예시 의류·신발·액세서리 6가지 중 맞는 항목을 추려 보세요.",
     icon: Award,
     status: "완료",
-    features: ["맞춤 추천", "날씨 기반", "브랜드 비교", "가격 정보"],
+    features: ["예시 품목 6개", "조건 4가지", "예산 조건 필터", "일반 품목"],
     gradient: "from-fuchsia-500 via-pink-500 to-rose-500",
     bgColor: "bg-gradient-to-br from-fuchsia-50 via-pink-50 to-rose-50",
     iconBg: "bg-gradient-to-br from-fuchsia-500 to-pink-500",
@@ -328,12 +327,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "price-comparison",
-    title: "테니스 용품 가격 비교",
+    title: "장비 최종가 비교 계산기",
     description:
-      "다양한 온라인 스토어의 테니스 용품 가격을 비교하고 최저가로 구매하세요.",
+      "직접 확인한 상품가·배송비·할인액을 넣어 판매처별 최종 예상액을 비교하세요.",
     icon: TrendingIcon,
     status: "완료",
-    features: ["가격 비교", "스토어 연동", "할인 정보", "배송비 계산"],
+    features: ["직접 입력", "배송비·할인 반영", "단위당 최종가", "1372 상담 안내"],
     gradient: "from-emerald-500 via-green-500 to-lime-500",
     bgColor: "bg-gradient-to-br from-emerald-50 via-green-50 to-lime-50",
     iconBg: "bg-gradient-to-br from-emerald-500 to-green-500",
@@ -341,23 +340,25 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "coaching-match",
-    title: "테니스 코칭 매칭",
-    description: "당신의 목표와 스타일에 맞는 최고의 테니스 코치를 찾아보세요.",
+    title: "코치 선택 조건 정리",
+    description:
+      "지역·분야·예산·시간으로 예시 코치 4명을 걸러 보며 코치 고르는 기준을 정리합니다.",
     icon: Users,
     status: "완료",
-    features: ["코치 매칭", "프로필 정보", "리뷰 시스템", "예약 연동"],
+    features: ["예시 코치 4명", "조건 4가지", "목표 메모 칸", "선택 팁 3개"],
     gradient: "from-violet-500 via-purple-500 to-indigo-500",
     bgColor: "bg-gradient-to-br from-violet-50 via-purple-50 to-indigo-50",
     iconBg: "bg-gradient-to-br from-violet-500 to-purple-500",
-    category: "코칭 서비스",
+    category: "코칭 준비",
   },
   {
     id: "match-recorder",
-    title: "경기 기록 시스템",
-    description: "개인 경기 결과를 기록하고 분석하세요.",
+    title: "경기 기록장",
+    description:
+      "날짜·상대·세트 점수·메모를 입력하면 경기 기록을 이 기기에 저장합니다.",
     icon: Trophy,
     status: "완료",
-    features: ["경기 기록", "통계 분석", "성과 추적", "개선 포인트"],
+    features: ["세트별 점수", "승패 자동 표시", "개선 항목 체크", "이 기기에 저장"],
     gradient: "from-amber-500 via-yellow-500 to-orange-500",
     bgColor: "bg-gradient-to-br from-amber-50 via-yellow-50 to-orange-50",
     iconBg: "bg-gradient-to-br from-amber-500 to-yellow-500",
@@ -365,12 +366,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "string-pattern-analyzer",
-    title: "스트링 패턴 분석기",
+    title: "스트링 패턴 비교",
     description:
-      "라켓의 스트링 패턴(16x19, 18x20 등)을 분석하고 플레이 스타일에 맞는 최적의 선택을 도와드립니다.",
+      "4가지 스트링 패턴과 실력·성향을 고르면 편집부 기준 점수와 장단점을 보여 줍니다.",
     icon: Target,
     status: "완료",
-    features: ["패턴 분석", "플레이 스타일 추천", "장단점 비교", "장력 가이드"],
+    features: ["4가지 패턴", "편집부 기준 점수", "장점·주의점", "권장 텐션 범위"],
     gradient: "from-indigo-500 via-blue-500 to-cyan-500",
     bgColor: "bg-gradient-to-br from-indigo-50 via-blue-50 to-cyan-50",
     iconBg: "bg-gradient-to-br from-indigo-500 to-blue-500",
@@ -379,10 +380,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "tournament-schedule",
     title: "테니스 대회 공식 일정·참가 안내",
-    description: "KTA·KATO·KATA 주최 단체의 공식 일정과 참가 방법을 확인하세요.",
+    description:
+      "KTA·KATO·KATA 공식 일정 페이지로 이동해 대회와 참가 요강을 확인하세요.",
     icon: Calendar,
     status: "완료",
-    features: ["공식 일정", "참가 요강", "대회 준비"],
+    features: ["주최 단체 3곳", "공식 일정 링크", "신청은 주최 측", "준비 도구 연결"],
     gradient: "from-emerald-500 via-teal-500 to-cyan-500",
     bgColor: "bg-gradient-to-br from-emerald-50 via-teal-50 to-cyan-50",
     iconBg: "bg-gradient-to-br from-emerald-500 to-teal-500",
@@ -390,12 +392,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "ranking-calculator",
-    title: "랭킹 계산기",
+    title: "랭킹 흐름 시뮬레이터",
     description:
-      "경기 결과를 입력하여 랭킹 변화를 예측하고 목표 달성을 위한 전략을 세워보세요.",
+      "현재 랭킹과 경기 결과를 넣어 예상 포인트와 순위 흐름을 참고용으로 봅니다.",
     icon: TrendingUp,
     status: "완료",
-    features: ["랭킹 예측", "포인트 계산", "전략 제안", "목표 설정"],
+    features: ["대회 등급 3단계", "승률 표시", "다음 목표 간격", "협회 산식 아님"],
     gradient: "from-purple-500 via-violet-500 to-indigo-500",
     bgColor: "bg-gradient-to-br from-purple-50 via-violet-50 to-indigo-50",
     iconBg: "bg-gradient-to-br from-purple-500 to-violet-500",
@@ -403,24 +405,25 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "swing-analyzer",
-    title: "스윙 분석 도구",
+    title: "스윙 영상 복기 가이드",
     description:
-      "라켓 스윙 궤적을 분석하여 최적의 타격 포인트와 스윙 경로를 찾아드립니다.",
+      "직접 찍은 스윙 영상을 볼 때 확인할 준비·경로·타점·하체 포인트를 안내합니다.",
     icon: TrendingUp,
     status: "완료",
-    features: ["스윙 궤적 분석", "타격 포인트 측정", "자세 교정", "비교 분석"],
+    features: ["체크 포인트 4개", "정면·측면 촬영 팁", "복기 템플릿 연결", "읽기용 안내"],
     gradient: "from-purple-500 via-violet-500 to-indigo-500",
     bgColor: "bg-gradient-to-br from-purple-50 via-violet-50 to-indigo-50",
     iconBg: "bg-gradient-to-br from-purple-500 to-violet-500",
-    category: "기술 분석",
+    category: "기술 향상",
   },
   {
     id: "serve-velocity-calculator",
-    title: "서브 속도 계산기",
-    description: "서브 속도를 측정하고 개선 방법을 제시합니다.",
+    title: "서브 속도 추정 계산기",
+    description:
+      "직접 잰 거리와 시간을 넣으면 서브 구간 평균 속도를 km/h로 계산합니다.",
     icon: Zap,
     status: "완료",
-    features: ["속도 측정", "궤적 분석", "회전 분석", "개선 가이드"],
+    features: ["거리÷시간 계산", "km/h·m/s", "편집부 참고 구분", "ITF 코트 치수"],
     gradient: "from-orange-500 via-red-500 to-rose-500",
     bgColor: "bg-gradient-to-br from-orange-50 via-red-50 to-rose-50",
     iconBg: "bg-gradient-to-br from-orange-500 to-red-500",
@@ -428,29 +431,25 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "forehand-stability-test",
-    title: "포핸드 안정성 테스트",
-    description: "포핸드 타격의 일관성과 정확도를 측정합니다.",
+    title: "포핸드 연습 순서 안내",
+    description:
+      "포핸드 연습 과제 4가지를 순서대로 안내하며 점수는 실측이 아닌 무작위 값입니다.",
     icon: Target,
     status: "완료",
-    features: ["안정성 측정", "정확도 분석", "약점 파악", "개선 전략"],
+    features: ["연습 과제 4개", "단계별 안내", "점수 무작위 생성", "실측 기능 없음"],
     gradient: "from-green-500 via-emerald-500 to-teal-500",
     bgColor: "bg-gradient-to-br from-green-50 via-emerald-50 to-teal-50",
     iconBg: "bg-gradient-to-br from-green-500 to-emerald-500",
-    category: "기술 분석",
+    category: "기술 향상",
   },
   {
     id: "flexibility-test",
     title: "유연성 테스트",
     description:
-      "테니스에 필요한 관절 가동범위를 측정하고 개선 방법을 제시합니다.",
+      "다섯 가지 동작을 직접 해 보고 편함·당김·통증 중 느낌을 기록하는 자가 점검입니다.",
     icon: Activity,
     status: "완료",
-    features: [
-      "관절 가동범위 측정",
-      "개선 운동 추천",
-      "진척도 추적",
-      "부상 리스크 평가",
-    ],
+    features: ["5가지 동작", "느낌 3단계", "Mayo·AAOS", "각도·등급 없음"],
     gradient: "from-teal-500 via-cyan-500 to-blue-500",
     bgColor: "bg-gradient-to-br from-teal-50 via-cyan-50 to-blue-50",
     iconBg: "bg-gradient-to-br from-teal-500 to-cyan-500",
@@ -459,10 +458,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "reaction-test",
     title: "반응 속도 테스트",
-    description: "테니스 공에 대한 반응 속도를 측정합니다.",
+    description:
+      "화면이 초록색으로 바뀔 때 눌러 10회 반응 시간과 평균을 확인하는 테스트입니다.",
     icon: Zap,
     status: "완료",
-    features: ["반응 속도 측정", "순발력 훈련", "게임형 테스트", "개선 추적"],
+    features: ["10회 측정", "난이도 3단계", "평균·최고 기록", "S~D 등급 표시"],
     gradient: "from-orange-500 via-red-500 to-rose-500",
     bgColor: "bg-gradient-to-br from-orange-50 via-red-50 to-rose-50",
     iconBg: "bg-gradient-to-br from-orange-500 to-red-500",
@@ -472,10 +472,10 @@ const utilitiesMetadata: UtilityMetadata[] = [
     id: "focus-training",
     title: "집중력 훈련",
     description:
-      "테니스 경기 중 필요한 집중력을 향상시키는 다양한 훈련 프로그램입니다.",
+      "호흡·명상·시각화 중 하나를 골라 타이머에 맞춰 안내를 따라 하는 연습입니다.",
     icon: Target,
     status: "완료",
-    features: ["명상 훈련", "호흡법", "시각화", "집중력 측정"],
+    features: ["3가지 프로그램", "5~10분 타이머", "4-4-4 호흡", "일시정지 가능"],
     gradient: "from-purple-500 via-violet-500 to-indigo-500",
     bgColor: "bg-gradient-to-br from-purple-50 via-violet-50 to-indigo-50",
     iconBg: "bg-gradient-to-br from-purple-500 to-violet-500",
@@ -485,10 +485,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "video-analyzer",
     title: "테니스 동영상 분석",
-    description: "플레이 동영상을 업로드하여 AI가 자동으로 분석합니다.",
+    description:
+      "올린 플레이 영상을 돌려 보며 자세를 메모하는 기능을 만들 예정입니다.",
     icon: Gamepad2,
     status: "개발 예정",
-    features: ["동영상 분석", "자세 교정", "기술 개선", "비교 분석"],
+    features: ["영상 업로드", "구간 메모", "자세 체크", "개발 예정"],
     gradient: "from-red-500 via-rose-500 to-pink-500",
     bgColor: "bg-gradient-to-br from-red-50 via-rose-50 to-pink-50",
     iconBg: "bg-gradient-to-br from-red-500 to-rose-500",
@@ -497,10 +498,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "stress-manager",
     title: "스트레스 관리",
-    description: "경기 전후 스트레스 수준을 측정하고 관리 방법을 제시합니다.",
+    description:
+      "경기 전후 긴장 정도를 스스로 점검하고 호흡법을 안내할 예정입니다.",
     icon: Heart,
     status: "개발 예정",
-    features: ["스트레스 측정", "심박수 분석", "호흡 가이드", "릴렉스 기법"],
+    features: ["긴장 자가 점검", "호흡 안내", "루틴 메모", "개발 예정"],
     gradient: "from-rose-500 via-pink-500 to-fuchsia-500",
     bgColor: "bg-gradient-to-br from-rose-50 via-pink-50 to-fuchsia-50",
     iconBg: "bg-gradient-to-br from-rose-500 to-pink-500",
@@ -508,11 +510,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "backhand-mastery-guide",
-    title: "백핸드 마스터 가이드",
-    description: "백핸드 기술의 모든 것을 배워보세요.",
+    title: "백핸드 연습 가이드",
+    description:
+      "한손·양손 백핸드의 그립과 연습 드릴을 정리할 예정입니다.",
     icon: RotateCcw,
     status: "개발 예정",
-    features: ["기술 선택", "그립 가이드", "스윙 최적화", "드릴 추천"],
+    features: ["한손·양손", "그립 안내", "연습 드릴", "개발 예정"],
     gradient: "from-cyan-500 via-blue-500 to-indigo-500",
     bgColor: "bg-gradient-to-br from-cyan-50 via-blue-50 to-indigo-50",
     iconBg: "bg-gradient-to-br from-cyan-500 to-blue-500",
@@ -520,11 +523,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "volley-specialist-trainer",
-    title: "발리 전문 트레이너",
-    description: "네트 플레이의 핵심인 발리 기술을 집중적으로 훈련합니다.",
+    title: "발리 연습 가이드",
+    description:
+      "네트 앞 발리 기본기와 상황별 연습 방법을 정리할 예정입니다.",
     icon: Gamepad2,
     status: "개발 예정",
-    features: ["발리 기술 훈련", "상황별 전략", "실전 연습", "기술 향상"],
+    features: ["발리 기본기", "상황별 연습", "드릴 목록", "개발 예정"],
     gradient: "from-pink-500 via-rose-500 to-red-500",
     bgColor: "bg-gradient-to-br from-pink-50 via-rose-50 to-red-50",
     iconBg: "bg-gradient-to-br from-pink-500 to-rose-500",
@@ -532,11 +536,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "mental-resilience-builder",
-    title: "멘탈 회복력 빌더",
-    description: "경기 중 흔들리는 멘탈을 강화합니다.",
+    title: "멘탈 리셋 가이드",
+    description:
+      "실점 뒤 마음을 가다듬는 포인트 사이 루틴을 정리할 예정입니다.",
     icon: Brain,
     status: "개발 예정",
-    features: ["스트레스 관리", "집중력 강화", "마인드셋 구축", "회복력 향상"],
+    features: ["리셋 루틴", "포인트 사이", "자가 점검", "개발 예정"],
     gradient: "from-violet-500 via-purple-500 to-indigo-500",
     bgColor: "bg-gradient-to-br from-violet-50 via-purple-50 to-indigo-50",
     iconBg: "bg-gradient-to-br from-violet-500 to-purple-500",
@@ -544,11 +549,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "tactical-decision-maker",
-    title: "전술적 의사결정 도우미",
-    description: "경기 상황에 따른 최적의 전술을 추천합니다.",
+    title: "전술 선택 가이드",
+    description:
+      "경기 상황별로 고려할 전술 선택지를 예시와 함께 정리할 예정입니다.",
     icon: Lightbulb,
     status: "개발 예정",
-    features: ["상황 분석", "전술 추천", "전략적 판단", "실시간 조언"],
+    features: ["상황 선택", "전술 선택지", "예시 설명", "개발 예정"],
     gradient: "from-indigo-500 via-purple-500 to-pink-500",
     bgColor: "bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50",
     iconBg: "bg-gradient-to-br from-indigo-500 to-purple-500",
@@ -556,16 +562,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "game-situation-advisor",
-    title: "경기 상황 어드바이저",
-    description: "현재 경기 상황을 분석하여 최적의 플레이를 제안합니다.",
+    title: "스코어 상황 가이드",
+    description:
+      "스코어 상황별로 참고할 플레이 선택을 안내할 예정입니다.",
     icon: BarChart3,
     status: "개발 예정",
-    features: [
-      "상황 분석",
-      "최적 플레이 제안",
-      "중요 순간 전략",
-      "실시간 조언",
-    ],
+    features: ["스코어별 안내", "중요 포인트", "예시 설명", "개발 예정"],
     gradient: "from-lime-500 via-green-500 to-emerald-500",
     bgColor: "bg-gradient-to-br from-lime-50 via-green-50 to-emerald-50",
     iconBg: "bg-gradient-to-br from-lime-500 to-green-500",
@@ -574,10 +576,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "tennis-academy-finder",
     title: "테니스 아카데미 파인더",
-    description: "주변 지역의 테니스 아카데미를 찾아드립니다.",
+    description:
+      "지역별 테니스 레슨·아카데미 정보를 찾아보는 기능을 만들 예정입니다.",
     icon: School,
     status: "개발 예정",
-    features: ["아카데미 검색", "코치 프로필", "수업료 비교", "커리큘럼 분석"],
+    features: ["지역 검색", "레슨 정보", "목록 보기", "개발 예정"],
     gradient: "from-green-500 via-emerald-500 to-teal-500",
     bgColor: "bg-gradient-to-br from-green-50 via-emerald-50 to-teal-50",
     iconBg: "bg-gradient-to-br from-green-500 to-emerald-500",
@@ -586,10 +589,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "tennis-quiz-challenge",
     title: "테니스 퀴즈 챌린지",
-    description: "테니스 지식을 테스트하는 재미있는 퀴즈 게임입니다.",
+    description:
+      "규칙·용어 등 테니스 상식을 묻는 퀴즈를 해설과 함께 만들 예정입니다.",
     icon: Brain,
     status: "개발 예정",
-    features: ["지식 테스트", "재미있는 게임", "다양한 주제", "IQ 향상"],
+    features: ["규칙 문제", "용어 문제", "정답 해설", "개발 예정"],
     gradient: "from-pink-500 via-rose-500 to-red-500",
     bgColor: "bg-gradient-to-br from-pink-50 via-rose-50 to-red-50",
     iconBg: "bg-gradient-to-br from-pink-500 to-rose-500",
@@ -597,11 +601,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "doubles-positioning-simulator",
-    title: "복식 포지셔닝 시뮬레이터",
-    description: "복식 경기의 주요 포메이션과 간격 배치를 시뮬레이션합니다.",
+    title: "복식 포지셔닝 가이드",
+    description:
+      "서브·리턴·로브 상황에서 복식 두 사람이 지킬 위치 원칙을 정리한 읽기 자료입니다.",
     icon: Users,
     status: "완료",
-    features: ["포메이션 분석", "간격 조절", "역할 분배", "상황별 시나리오"],
+    features: ["상황 3가지", "원칙 3개", "읽기용 가이드", "복식 도구 연결"],
     gradient: "from-sky-500 via-blue-500 to-indigo-500",
     bgColor: "bg-gradient-to-br from-sky-50 via-blue-50 to-indigo-50",
     iconBg: "bg-gradient-to-br from-sky-500 to-blue-500",
@@ -611,10 +616,10 @@ const utilitiesMetadata: UtilityMetadata[] = [
     id: "shot-selection-trainer",
     title: "샷 선택 트레이너",
     description:
-      "공의 높이, 깊이, 코트 위치에 따라 최적의 샷을 선택하는 연습을 합니다.",
+      "8가지 코트 상황에서 샷을 골라 보고 해설과 점수를 확인하는 퀴즈입니다.",
     icon: Target,
     status: "완료",
-    features: ["의사결정 훈련", "리스크 관리", "패턴 분석", "복습 모드"],
+    features: ["8가지 상황", "3지선다", "상황별 해설", "24점 만점"],
     gradient: "from-red-500 via-orange-500 to-amber-500",
     bgColor: "bg-gradient-to-br from-red-50 via-orange-50 to-amber-50",
     iconBg: "bg-gradient-to-br from-red-500 to-orange-500",
@@ -622,37 +627,38 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "tiebreak-pressure-simulator",
-    title: "타이브레이크 압박 시뮬레이터",
+    title: "타이브레이크 판단 퀴즈",
     description:
-      "고압 상황의 타이브레이크 포인트에서 루틴과 의사결정을 훈련합니다.",
+      "타이브레이크 7개 점수 상황에서 선택지를 골라 해설과 S~C 등급을 확인합니다.",
     icon: Brain,
     status: "완료",
-    features: ["압박 모드", "스코어 상태", "루틴 설정", "메모 기록"],
+    features: ["7개 상황", "3지선다", "선택별 해설", "21점 만점"],
     gradient: "from-violet-500 via-purple-500 to-fuchsia-500",
     bgColor: "bg-gradient-to-br from-violet-50 via-purple-50 to-fuchsia-50",
     iconBg: "bg-gradient-to-br from-violet-500 to-purple-500",
-    category: "멘탈 훈련",
+    category: "전략 훈련",
   },
   {
     id: "serve-placement-mapper",
-    title: "서브 배치 맵퍼",
-    description: "스코어와 사이드에 따라 1st/2nd 서브 타겟 위치를 매핑합니다.",
+    title: "서브 코스 가이드",
+    description:
+      "듀스·애드 코트와 중요 포인트별 서브 코스 조합을 정리한 읽기 자료입니다.",
     icon: Crosshair,
     status: "완료",
-    features: ["타겟 존 설정", "듀스/애드 구분", "서브 계획", "내보내기"],
+    features: ["상황 3가지", "코스 팁 3개", "읽기용 가이드", "서브 속도 연결"],
     gradient: "from-blue-500 via-cyan-500 to-teal-500",
     bgColor: "bg-gradient-to-br from-blue-50 via-cyan-50 to-teal-50",
     iconBg: "bg-gradient-to-br from-blue-500 to-cyan-500",
-    category: "서브 분석",
+    category: "전략 가이드",
   },
   {
     id: "return-position-calculator",
-    title: "리턴 포지션 계산기",
+    title: "리턴 위치 계산기",
     description:
-      "서브 속도와 코트 서피스에 따라 최적의 리턴 깊이를 계산합니다.",
+      "서브 속도·구질·코트·리턴 성향을 고르면 베이스라인 기준 시작 위치를 참고용으로 보여 줍니다.",
     icon: Gauge,
     status: "완료",
-    features: ["서브 속도 입력", "서피스 모드", "깊이 범위", "맞춤 팁"],
+    features: ["조건 4가지", "베이스라인 기준 m", "스플릿스텝 팁", "참고용 추정"],
     gradient: "from-emerald-500 via-green-500 to-lime-500",
     bgColor: "bg-gradient-to-br from-emerald-50 via-green-50 to-lime-50",
     iconBg: "bg-gradient-to-br from-emerald-500 to-green-500",
@@ -662,10 +668,10 @@ const utilitiesMetadata: UtilityMetadata[] = [
     id: "matchday-packing-checklist",
     title: "경기일 준비물 체크리스트",
     description:
-      "라켓, 의류, 수분 보충, 회복 장비 등 경기일 준비물을 체계적으로 관리합니다.",
+      "날씨와 단식·복식을 고르면 경기일 준비물 목록을 만들어 체크할 수 있습니다.",
     icon: CheckCircle,
     status: "완료",
-    features: ["맞춤 리스트", "날씨별 프리셋", "알림 기능", "원정 모드"],
+    features: ["날씨 4가지", "단식·복식 구분", "체크 완료율", "기본 6개 항목"],
     gradient: "from-slate-500 via-gray-500 to-zinc-500",
     bgColor: "bg-gradient-to-br from-slate-50 via-gray-50 to-zinc-50",
     iconBg: "bg-gradient-to-br from-slate-500 to-gray-500",
@@ -673,12 +679,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "hydration-planner",
-    title: "수분 보충 플래너",
+    title: "수분 섭취 플래너",
     description:
-      "날씨와 경기 시간에 따라 필요한 수분 및 전해질 섭취량을 계산합니다.",
+      "체중·시간·기온 등을 넣으면 경기 전·중·후 물 양을 참고용으로 어림합니다.",
     icon: Waves,
     status: "완료",
-    features: ["수분 목표량", "고온 모드", "전해질 계산", "섭취 추적"],
+    features: ["전·중·후 물 양", "편집 추정 공식", "NHS·질병관리청", "119 신고 신호"],
     gradient: "from-cyan-500 via-sky-500 to-blue-500",
     bgColor: "bg-gradient-to-br from-cyan-50 via-sky-50 to-blue-50",
     iconBg: "bg-gradient-to-br from-cyan-500 to-sky-500",
@@ -686,11 +692,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "sleep-readiness-check",
-    title: "수면 컨디션 체크",
-    description: "경기 또는 강도 높은 훈련 전 수면 품질을 점검합니다.",
+    title: "수면 준비도 체크",
+    description:
+      "수면과 몸 상태 5가지를 넣어 오늘 연습 강도를 정할 참고 점수를 확인합니다.",
     icon: Moon,
     status: "완료",
-    features: ["컨디션 점수", "수면 진단", "주의 사항", "개선 제안"],
+    features: ["입력 5가지", "편집 기준 점수", "강도 3구간", "CDC·NHS 안내"],
     gradient: "from-indigo-500 via-blue-500 to-slate-500",
     bgColor: "bg-gradient-to-br from-indigo-50 via-blue-50 to-slate-50",
     iconBg: "bg-gradient-to-br from-indigo-500 to-blue-500",
@@ -698,12 +705,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "recovery-routine-generator",
-    title: "회복 루틴 생성기",
+    title: "회복 루틴 체크리스트",
     description:
-      "경기 후 운동 부하와 신체 상태에 맞는 회복 루틴을 자동 생성합니다.",
+      "가벼운 연습 후·강한 경기 후·연속 일정 중에 할 일을 정리한 고정 체크리스트입니다.",
     icon: Heart,
     status: "완료",
-    features: ["부하 기반 계획", "모빌리티", "주의 사항", "시간 관리"],
+    features: ["상황 3가지", "공식 자료 근거", "진료 신호 안내", "고정 목록"],
     gradient: "from-rose-500 via-pink-500 to-red-500",
     bgColor: "bg-gradient-to-br from-rose-50 via-pink-50 to-red-50",
     iconBg: "bg-gradient-to-br from-rose-500 to-pink-500",
@@ -712,10 +719,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "warmup-routine-builder",
     title: "워밍업 루틴 빌더",
-    description: "경기 시간과 목표에 맞는 워밍업 시퀀스를 구성합니다.",
+    description:
+      "가용 시간과 경기 유형 등을 고르면 10가지 동작 중 워밍업 예시 순서를 보여 줍니다.",
     icon: Flame,
     status: "완료",
-    features: ["시간별 프리셋", "모빌리티", "활성화 운동", "코트 루틴"],
+    features: ["5~20분 선택", "동작 10가지", "편집 규칙 예시", "AHA·Mayo"],
     gradient: "from-orange-500 via-red-500 to-pink-500",
     bgColor: "bg-gradient-to-br from-orange-50 via-red-50 to-pink-50",
     iconBg: "bg-gradient-to-br from-orange-500 to-red-500",
@@ -724,10 +732,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "cooldown-routine-builder",
     title: "쿨다운 루틴 빌더",
-    description: "경기 후 피로를 줄이기 위한 쿨다운 시퀀스를 구성합니다.",
+    description:
+      "운동 강도·부위·시간을 고르면 12가지 동작 중 쿨다운 예시 순서를 보여 줍니다.",
     icon: Activity,
     status: "완료",
-    features: ["스트레칭 메뉴", "회복 블록", "시간 계획", "다음 준비"],
+    features: ["5~15분 선택", "동작 12가지", "편집 규칙 예시", "AHA·NHS 근거"],
     gradient: "from-teal-500 via-emerald-500 to-green-500",
     bgColor: "bg-gradient-to-br from-teal-50 via-emerald-50 to-green-50",
     iconBg: "bg-gradient-to-br from-teal-500 to-emerald-500",
@@ -737,10 +746,10 @@ const utilitiesMetadata: UtilityMetadata[] = [
     id: "practice-drill-generator",
     title: "연습 드릴 생성기",
     description:
-      "일관성과 패턴 플레이를 위한 집중 훈련 세션을 자동 생성합니다.",
+      "목표·난이도·시간·파트너 유무를 고르면 드릴 세션을 무작위로 구성합니다.",
     icon: Sparkles,
     status: "완료",
-    features: ["목표별 드릴", "단계별 진행", "파트너 모드", "템플릿"],
+    features: ["6개 목표", "3단계 난이도", "20~60분", "혼자·파트너"],
     gradient: "from-purple-500 via-indigo-500 to-blue-500",
     bgColor: "bg-gradient-to-br from-purple-50 via-indigo-50 to-blue-50",
     iconBg: "bg-gradient-to-br from-purple-500 to-indigo-500",
@@ -748,12 +757,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "practice-wall-drill-planner",
-    title: "벽치기 훈련 플래너",
+    title: "벽치기 25분 연습 루틴",
     description:
-      "반복 횟수, 시간, 스트로크 포커스로 솔로 벽치기 훈련을 계획합니다.",
+      "혼자 벽치기할 때 쓸 25분 연습 순서와 주의할 점을 정리했습니다.",
     icon: FileText,
     status: "완료",
-    features: ["솔로 모드", "반복 목표", "스트로크 집중", "인터벌 설정"],
+    features: ["4구간 순서", "총 25분", "주의 3가지", "고정 루틴"],
     gradient: "from-amber-500 via-yellow-500 to-orange-500",
     bgColor: "bg-gradient-to-br from-amber-50 via-yellow-50 to-orange-50",
     iconBg: "bg-gradient-to-br from-amber-500 to-yellow-500",
@@ -762,10 +771,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "tournament-budget-calculator",
     title: "대회 예산 계산기",
-    description: "교통, 숙박, 장비, 식비 등 대회 참가 비용을 예측합니다.",
+    description:
+      "직접 확인한 참가비·교통·숙박·식비 등을 넣어 대회 준비 금액을 계산합니다.",
     icon: Calculator,
     status: "완료",
-    features: ["비용 항목별", "교통비 합산", "예산 한도", "비교 분석"],
+    features: ["6개 비용 항목", "여유분 0~30%", "항목별 비중", "주최 단체 링크"],
     gradient: "from-green-500 via-emerald-500 to-teal-500",
     bgColor: "bg-gradient-to-br from-green-50 via-emerald-50 to-teal-50",
     iconBg: "bg-gradient-to-br from-green-500 to-emerald-500",
@@ -774,10 +784,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "doubles-rotation-generator",
     title: "복식 로테이션·대진표 생성기",
-    description: "참가자와 코트 수를 넣으면 휴식을 고르게 돌리는 라운드별 복식 조를 짭니다.",
+    description:
+      "참가자와 코트 수를 넣으면 휴식을 고르게 돌리는 라운드별 복식 조를 짭니다.",
     icon: Users,
     status: "완료",
-    features: ["휴식 균등 분배", "파트너 반복 최소화", "텍스트 복사", "최대 24명"],
+    features: ["휴식 균등 분배", "파트너 반복 줄임", "텍스트 복사", "4~24명"],
     gradient: "from-emerald-500 via-green-500 to-lime-500",
     bgColor: "bg-gradient-to-br from-emerald-50 via-green-50 to-lime-50",
     iconBg: "bg-gradient-to-br from-emerald-500 to-green-500",
@@ -786,46 +797,50 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "tennis-scoring-quiz",
     title: "테니스 점수 계산 퀴즈",
-    description: "듀스, 타이브레이크, 노애드, 매치 타이브레이크까지 12문제로 점수 규칙을 확인합니다.",
+    description:
+      "듀스·타이브레이크·노애드 등 점수 규칙을 12문제로 풀고 해설을 확인합니다.",
     icon: BookOpen,
     status: "완료",
-    features: ["12문제", "즉시 해설", "ITF 규칙 기준", "오답 복습"],
+    features: ["12문제", "즉시 해설", "ITF 규칙 기준", "문항별 결과"],
     gradient: "from-sky-500 via-blue-500 to-indigo-500",
     bgColor: "bg-gradient-to-br from-sky-50 via-blue-50 to-indigo-50",
     iconBg: "bg-gradient-to-br from-sky-500 to-blue-500",
-    category: "경기 준비",
+    category: "교육 도구",
   },
   {
     id: "tennis-terms-quiz",
     title: "테니스 용어 퀴즈",
-    description: "설명을 보고 용어를 맞히는 10문제 퀴즈입니다. 풀 때마다 다른 용어가 나옵니다.",
+    description:
+      "설명을 보고 용어를 맞히는 10문제 퀴즈로, 다시 풀면 47개 용어에서 문제를 새로 뽑습니다.",
     icon: Book,
     status: "완료",
-    features: ["10문제", "매번 새 세트", "정답 단어 가림", "오답 복습"],
+    features: ["10문제", "47개 용어 중", "정답 단어 가림", "문항별 결과"],
     gradient: "from-teal-500 via-cyan-500 to-sky-500",
     bgColor: "bg-gradient-to-br from-teal-50 via-cyan-50 to-sky-50",
     iconBg: "bg-gradient-to-br from-teal-500 to-cyan-500",
-    category: "경기 준비",
+    category: "교육 도구",
   },
   {
     id: "court-surface-advisor",
-    title: "코트 서피스 어드바이저",
-    description: "코트 표면별 훈련 포커스와 장비 선택을 가이드합니다.",
+    title: "코트 표면 가이드",
+    description:
+      "하드·클레이·잔디·실내 코트별 특징과 어울리는 연습 목적을 정리했습니다.",
     icon: MapPin,
     status: "완료",
-    features: ["서피스별 프리셋", "훈련 가이드", "장비 추천", "움직임 팁"],
+    features: ["4개 표면", "활용 예시 3개", "정적 안내", "관련 도구 링크"],
     gradient: "from-lime-500 via-green-500 to-emerald-500",
     bgColor: "bg-gradient-to-br from-lime-50 via-green-50 to-emerald-50",
     iconBg: "bg-gradient-to-br from-lime-500 to-green-500",
-    category: "전략 가이드",
+    category: "코트 정보",
   },
   {
     id: "rally-consistency-tracker",
-    title: "랠리 일관성 트래커",
-    description: "랠리 길이, 에러, 성공 추세를 기록하고 추적합니다.",
+    title: "랠리 일관성 점검 가이드",
+    description:
+      "랠리를 기록할 때 랠리 길이·실수 위치·볼 높이 기준을 정리한 표입니다.",
     icon: BarChart,
     status: "완료",
-    features: ["랠리 카운트", "에러 기록", "추세 분석", "히스토리"],
+    features: ["기록 항목 3개", "추적 팁 3개", "정적 안내", "범실 분석 연결"],
     gradient: "from-blue-500 via-indigo-500 to-violet-500",
     bgColor: "bg-gradient-to-br from-blue-50 via-indigo-50 to-violet-50",
     iconBg: "bg-gradient-to-br from-blue-500 to-indigo-500",
@@ -833,11 +848,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "unforced-error-audit",
-    title: "비강제 에러 분석기",
-    description: "스트로크, 코트 존, 스코어 상태별 에러 패턴을 분석합니다.",
+    title: "범실 분석 가이드",
+    description:
+      "범실을 기술·선택·압박 세 유형으로 나눠 복기하는 기준을 정리했습니다.",
     icon: AlertTriangle,
     status: "완료",
-    features: ["에러 분류", "상황 태그", "패턴 발견", "개선 전략"],
+    features: ["3가지 유형", "복기 질문 4개", "정적 안내", "영상 복기 연결"],
     gradient: "from-yellow-500 via-orange-500 to-red-500",
     bgColor: "bg-gradient-to-br from-yellow-50 via-orange-50 to-red-50",
     iconBg: "bg-gradient-to-br from-yellow-500 to-orange-500",
@@ -845,12 +861,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "match-video-review-template",
-    title: "경기 영상 리뷰 템플릿",
+    title: "경기 영상 복기 템플릿",
     description:
-      "경기 영상 리뷰 시 전술과 의사결정 패턴을 체계적으로 기록합니다.",
+      "경기 정보를 넣고 20개 항목을 체크·메모하면 영역별 요약을 보여 줍니다.",
     icon: Video,
     status: "완료",
-    features: ["리뷰 가이드", "태그 분류", "메모 기록", "요약 정리"],
+    features: ["4개 영역", "20개 항목", "항목별 메모", "텍스트 복사"],
     gradient: "from-fuchsia-500 via-pink-500 to-rose-500",
     bgColor: "bg-gradient-to-br from-fuchsia-50 via-pink-50 to-rose-50",
     iconBg: "bg-gradient-to-br from-fuchsia-500 to-pink-500",
@@ -858,11 +874,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "tennis-goal-streak-tracker",
-    title: "목표 달성 스트릭 트래커",
-    description: "훈련 주간별 습관과 단기 목표 달성을 추적합니다.",
+    title: "목표 연속 달성 가이드",
+    description:
+      "작은 테니스 목표를 끊기지 않게 이어 가는 요령과 목표 예시를 정리했습니다.",
     icon: Calendar,
     status: "완료",
-    features: ["습관 스트릭", "주간 목표", "진행 현황", "알림 기능"],
+    features: ["4개 섹션", "목표 예시", "정적 안내", "목표 설정 연결"],
     gradient: "from-violet-500 via-purple-500 to-indigo-500",
     bgColor: "bg-gradient-to-br from-violet-50 via-purple-50 to-indigo-50",
     iconBg: "bg-gradient-to-br from-violet-500 to-purple-500",
@@ -871,10 +888,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "equipment-maintenance-scheduler",
     title: "장비 관리 스케줄러",
-    description: "스트링 교체, 그립 교환, 신발 점검을 한곳에서 관리합니다.",
+    description:
+      "라켓 수·스트링 종류·주간 사용 횟수를 고르면 참고용 교체 주기를 보여 줍니다.",
     icon: Settings2,
     status: "완료",
-    features: ["교체 주기", "알림 설정", "사용 기록", "메모"],
+    features: ["4개 장비 항목", "12개월 타임라인", "참고용 주기", "점검 팁 6개"],
     gradient: "from-slate-500 via-gray-500 to-zinc-500",
     bgColor: "bg-gradient-to-br from-slate-50 via-gray-50 to-zinc-50",
     iconBg: "bg-gradient-to-br from-slate-500 to-gray-500",
@@ -882,12 +900,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "grip-size-checker",
-    title: "그립 사이즈 체커",
+    title: "그립 사이즈 확인 가이드",
     description:
-      "손 치수와 그립감 선호도를 기반으로 최적의 그립 사이즈를 추정합니다.",
+      "그립 표기 읽는 법과 자·검지로 재는 법을 LTA와 제조사 안내로 정리했습니다.",
     icon: Hand,
     status: "완료",
-    features: ["손 측정", "핏 가이드", "편안함 평가", "맞춤 팁"],
+    features: ["사이즈 표기", "자 측정법", "검지 확인법", "오버그립"],
     gradient: "from-cyan-500 via-blue-500 to-indigo-500",
     bgColor: "bg-gradient-to-br from-cyan-50 via-blue-50 to-indigo-50",
     iconBg: "bg-gradient-to-br from-cyan-500 to-blue-500",
@@ -895,11 +913,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "overgrip-replacement-reminder",
-    title: "오버그립 교체 알림",
-    description: "사용량과 환경 조건에 따라 오버그립 교체 시기를 알려줍니다.",
+    title: "오버그립 교체 시기 가이드",
+    description:
+      "플레이 빈도별 오버그립 교체 시기와 바꿔야 할 신호를 정리했습니다.",
     icon: RotateCcw,
     status: "완료",
-    features: ["사용량 알림", "습도 참고", "마모 추적", "교체 시기"],
+    features: ["빈도별 3단계", "교체 신호 4개", "참고용 주기", "정적 안내"],
     gradient: "from-green-500 via-teal-500 to-cyan-500",
     bgColor: "bg-gradient-to-br from-green-50 via-teal-50 to-cyan-50",
     iconBg: "bg-gradient-to-br from-green-500 to-teal-500",
@@ -907,11 +926,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "string-replacement-reminder",
-    title: "스트링 교체 알림",
-    description: "타구 횟수와 스트링 상태를 추적하여 교체 시기를 알려줍니다.",
+    title: "스트링 교체 시기 가이드",
+    description:
+      "플레이 빈도별 스트링 점검 주기와 교체를 알리는 신호를 정리했습니다.",
     icon: Clock,
     status: "완료",
-    features: ["타구 카운트", "텐션 메모", "알림 설정", "교체 이력"],
+    features: ["빈도별 3단계", "교체 신호 4개", "확인 질문 4개", "참고용 주기"],
     gradient: "from-orange-500 via-amber-500 to-yellow-500",
     bgColor: "bg-gradient-to-br from-orange-50 via-amber-50 to-yellow-50",
     iconBg: "bg-gradient-to-br from-orange-500 to-amber-500",
@@ -919,12 +939,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "shoe-wear-tracker",
-    title: "테니스화 마모 트래커",
+    title: "테니스화 마모 체크 가이드",
     description:
-      "아웃솔 마모와 지지력 저하를 모니터링하여 교체 시기를 판단합니다.",
+      "밑창·쿠셔닝·갑피를 살펴 테니스화 교체를 판단할 질문을 정리했습니다.",
     icon: Footprints,
     status: "완료",
-    features: ["마모 표시", "거리 기록", "서피스 메모", "교체 안내"],
+    features: ["점검 부위 3곳", "판단 질문 4개", "정적 안내", "신발 추천 연결"],
     gradient: "from-indigo-500 via-purple-500 to-pink-500",
     bgColor: "bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50",
     iconBg: "bg-gradient-to-br from-indigo-500 to-purple-500",
@@ -933,10 +953,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "doubles-chemistry-test",
     title: "복식 케미 테스트",
-    description: "복식 파트너와의 소통 스타일과 역할 균형을 점검합니다.",
+    description:
+      "10개 질문에 답하면 파트너와의 소통·역할 분담을 점수로 자가 점검합니다.",
     icon: Users,
     status: "완료",
-    features: ["파트너 테스트", "역할 적합도", "스타일 매칭", "점수 산출"],
+    features: ["10개 질문", "30점 만점", "4단계 등급", "등급별 조언"],
     gradient: "from-pink-500 via-rose-500 to-red-500",
     bgColor: "bg-gradient-to-br from-pink-50 via-rose-50 to-red-50",
     iconBg: "bg-gradient-to-br from-pink-500 to-rose-500",
@@ -944,11 +965,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "partner-compatibility-check",
-    title: "파트너 궁합 체크",
-    description: "파트너 간의 템포, 포지셔닝, 전술 성향을 비교 분석합니다.",
+    title: "복식 파트너 점검 가이드",
+    description:
+      "복식 파트너와 템포·소통·전술 선호가 맞는지 살필 기준을 정리했습니다.",
     icon: Heart,
     status: "완료",
-    features: ["궁합 분석", "스타일 비교", "주의 사항", "맞춤 팁"],
+    features: ["점검 기준 3개", "경기 전 체크 3개", "정적 안내", "복식 케미 연결"],
     gradient: "from-rose-500 via-pink-500 to-fuchsia-500",
     bgColor: "bg-gradient-to-br from-rose-50 via-pink-50 to-fuchsia-50",
     iconBg: "bg-gradient-to-br from-rose-500 to-pink-500",
@@ -957,10 +979,11 @@ const utilitiesMetadata: UtilityMetadata[] = [
   {
     id: "junior-development-roadmap",
     title: "주니어 성장 로드맵",
-    description: "연령별 적합한 우선순위로 주니어 테니스 성장을 설계합니다.",
+    description:
+      "부모·코치가 주니어의 훈련량·휴식·지도 환경을 점검하는 표입니다.",
     icon: School,
     status: "완료",
-    features: ["연령별 단계", "기술 포커스", "대회 준비", "성장 가이드"],
+    features: ["훈련량 점검표", "번아웃 신호", "지도 환경 점검", "AAP·USTA"],
     gradient: "from-blue-500 via-sky-500 to-cyan-500",
     bgColor: "bg-gradient-to-br from-blue-50 via-sky-50 to-cyan-50",
     iconBg: "bg-gradient-to-br from-blue-500 to-sky-500",
@@ -970,10 +993,10 @@ const utilitiesMetadata: UtilityMetadata[] = [
     id: "adult-beginner-roadmap",
     title: "성인 입문자 로드맵",
     description:
-      "테니스를 처음 시작하는 성인을 위한 첫 3개월 현실적 목표를 설정합니다.",
+      "성인 입문자가 익힐 순서를 적응·연결·실전 3단계와 원칙으로 정리했습니다.",
     icon: BookOpen,
     status: "완료",
-    features: ["90일 플랜", "단계별 목표", "추천 드릴", "성취 목표"],
+    features: ["3단계", "초반 원칙 3개", "정적 안내", "NTRP 점검 연결"],
     gradient: "from-emerald-500 via-green-500 to-lime-500",
     bgColor: "bg-gradient-to-br from-emerald-50 via-green-50 to-lime-50",
     iconBg: "bg-gradient-to-br from-emerald-500 to-green-500",
@@ -981,12 +1004,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "tennis-time-availability-planner",
-    title: "테니스 시간 플래너",
+    title: "주간 테니스 시간 배분 가이드",
     description:
-      "직장, 출장, 회복 부하를 고려하여 주간 테니스 시간을 계획합니다.",
+      "주간 가용 시간 구간별로 기술·실전·체력·회복 배분 예시를 정리했습니다.",
     icon: Clock,
     status: "완료",
-    features: ["주간 계획", "부하 균형", "회복 슬롯", "한눈에 보기"],
+    features: ["시간대별 3안", "계획 순서 4단계", "체크리스트 4개", "정적 안내"],
     gradient: "from-slate-500 via-blue-500 to-indigo-500",
     bgColor: "bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50",
     iconBg: "bg-gradient-to-br from-slate-500 to-blue-500",
@@ -994,11 +1017,12 @@ const utilitiesMetadata: UtilityMetadata[] = [
   },
   {
     id: "travel-pack-planner",
-    title: "원정 짐 싸기 플래너",
-    description: "대회 원정이나 주말 경기를 위한 짐 싸기 리스트를 구성합니다.",
+    title: "원정 대회 짐 싸기 체크리스트",
+    description:
+      "원정 대회 장비·서류·회복 용품과 출발 전 확인 사항을 정리했습니다.",
     icon: MapPin,
     status: "완료",
-    features: ["여행 프리셋", "준비물 리스트", "날씨 반영", "알림 기능"],
+    features: ["장비", "옷·신발", "대회 서류", "출발 전 확인"],
     gradient: "from-cyan-500 via-teal-500 to-emerald-500",
     bgColor: "bg-gradient-to-br from-cyan-50 via-teal-50 to-emerald-50",
     iconBg: "bg-gradient-to-br from-cyan-500 to-teal-500",
@@ -1041,9 +1065,9 @@ export default function UtilityPage() {
             테니스 유틸리티
           </h1>
           <p className="text-xl text-white/60 max-w-2xl mx-auto font-light leading-relaxed">
-            당신의 테니스 라이프를 더 스마트하게 만들어줄
+            테니스 자가 점검, 계산기, 훈련·장비 안내 도구를 한곳에 모았습니다.
             <br className="hidden md:block" />
-            전문적인 분석 도구와 계산기들을 만나보세요.
+            결과는 참고용이니 중요한 판단은 코치나 전문가와 상의하세요.
           </p>
         </div>
       </div>
@@ -1131,7 +1155,7 @@ export default function UtilityPage() {
                 출시 예정 (Coming Soon)
               </h2>
               <p className="text-sm text-gray-500">
-                투표가 많은 기능을 우선적으로 개발합니다
+                아직 사용할 수 없는 준비 중인 도구입니다
               </p>
             </div>
           </div>
@@ -1182,13 +1206,16 @@ export default function UtilityPage() {
             <p className="text-blue-200 mb-8 max-w-xl mx-auto relative z-10">
               테니스 프렌즈는 여러분의 의견으로 성장합니다.
               <br />
-              필요한 계산기나 분석 도구가 있다면 언제든 알려주세요.
+              필요한 계산기나 점검 도구가 있다면 알려 주세요.
             </p>
             <Button
+              asChild
               size="lg"
               className="bg-white text-blue-900 hover:bg-blue-50 font-bold px-8 rounded-full relative z-10"
             >
-              기능 제안하기
+              <a href="mailto:contact@tennisfrens.com?subject=%EB%8F%84%EA%B5%AC%20%EC%A0%9C%EC%95%88">
+                메일로 기능 제안하기
+              </a>
             </Button>
           </div>
         </section>

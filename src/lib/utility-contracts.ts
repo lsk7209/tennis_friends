@@ -15,12 +15,33 @@ export type UtilityContract = {
   verificationEvidence: string | null;
 };
 
+// Text-only guides and checklists with no input or calculation.
 const STATIC_REFERENCE_TOOLS = new Set([
   "tennis-dictionary",
-  "tennis-rules-quiz",
   "tournament-schedule",
+  "practice-wall-drill-planner",
+  "court-surface-advisor",
+  "rally-consistency-tracker",
+  "unforced-error-audit",
+  "tennis-goal-streak-tracker",
+  "overgrip-replacement-reminder",
+  "string-replacement-reminder",
+  "shoe-wear-tracker",
+  "partner-compatibility-check",
+  "adult-beginner-roadmap",
+  "tennis-time-availability-planner",
+  "junior-development-roadmap",
+  "grip-size-checker",
+  "travel-pack-planner",
+  "nutrition-guide",
+  "mental-training",
+  "swing-analyzer",
+  "doubles-positioning-simulator",
+  "serve-placement-mapper",
+  "recovery-routine-generator",
 ]);
-const SIMULATION_TOOLS = new Set(["court-booking", "ranking-calculator", "utr-calculator"]);
+// Example data or random output, not a calculation from the user's input.
+const SIMULATION_TOOLS = new Set(["court-booking", "ranking-calculator", "forehand-stability-test", "coaching-match"]);
 
 // Tool id → npm audit that runs behavioral tests against its logic module.
 // Add an entry only when such a test exists in scripts/.

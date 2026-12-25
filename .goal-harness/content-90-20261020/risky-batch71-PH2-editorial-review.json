@@ -1,0 +1,130 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T15:12:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/travel-pack-planner 변경분 재검수(delta) — src/app/utility/travel-pack-planner/page.tsx (자외선 차단제 문장, KATO 제10조 문장), layout.tsx 확인",
+  "sourceAccess": "이번 재검수에서 WebFetch로 직접 다시 연 자료: kato.kr/katoRules(제10조 ①항·제13조·부칙 원문), NHS Sunscreen and sun safety(https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/, last reviewed 24 March 2026, next review 24 March 2029). 과제에 적힌 https://www.nhs.uk/conditions/sunscreen-and-sun-safety/ 주소는 WebFetch가 사이트 오류(client_error)로 열지 못했으며, 페이지가 실제로 인용하는 /live-well/seasonal-health/ 주소로 같은 NHS 문서를 열어 확인했습니다. NHS Water, drinks and hydration과 NHS Black Country ICB 페이지는 해당 문장이 바뀌지 않아 이전 검수(2026-12-25 15:04) 확인을 그대로 씁니다.",
+  "items": [
+    {
+      "route": "/utility/travel-pack-planner",
+      "contentHash": "970abaeb809099456374a6fade9bcf236896643e0fe4ea8bbd85bd854461a50a",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "자외선 차단제 문장이 '2시간마다'로 고쳐져 NHS 원문 'reapply sunscreen every 2 hours'와 정확히 맞고, SPF 30 이상·UVA 별 4개 이상, 수건으로 닦은 뒤·땀 흘린 뒤 재도포도 원문('towel drying, sweating')과 일치합니다.",
+        "KATO 제10조 문장의 주체가 '주최측의 출전 요청 후'로 고쳐져 원문 표현과 맞고, '진행 본부'·'호출' 같은 원문에 없는 말이 사라졌습니다. 5분·10분 숫자와 '실격 처리할 수 있다'는 효과도 원문과 같습니다.",
+        "KATO 제13조(깨끗하고 관습적으로 인정되는 테니스복·용구, 위반 시 즉시 시정), NHS 모자·선글라스(얼굴·목·귀를 가리는 챙 넓은 모자, 감싸는 렌즈나 넓은 다리) 문장이 원문과 계속 일치합니다.",
+        "체크 상태를 저장하지 않는 읽기용 목록임을 밝히고, 출처 없는 항목은 편집부 일반 준비물로 구분하며, 가격·참가비 숫자를 넣지 않은 점이 유지됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "5. 출발 전 확인 — KATO 제10조 문장",
+          "reason": "원문 ①항 첫 문장은 '출전 요청 후 5분 이내에 코트에 입장하여야 하며'인데 페이지는 '5분 이내에 경기장에 들어가고'로 옮겼습니다. 대회 문맥에서 '경기장'은 대회장(시설) 도착으로 읽힐 수 있어, 5분 안에 '코트'에 들어가야 한다는 요건이 느슨하게 전달됩니다. 숫자와 실격 요건, 주체('주최측의 출전 요청')는 정확합니다.",
+          "fix": "'…주최측의 출전 요청 후 5분 이내에 코트에 입장하고, 10분 이내에 입장해 경기를 시작하지 않으면 실격 처리할 수 있다고 정하고 있습니다'로 '경기장'을 '코트'로 바꾸세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 — NHS Water, drinks and hydration",
+          "reason": "해당 NHS 페이지는 최종 검토 2023-05-17, 다음 검토 예정 2026-05-17로 검토 기한이 지났는데 페이지는 이 점을 밝히지 않고 확인일만 적었습니다(이전 감점 유지, 코드 변경 없음).",
+          "fix": "출처 옆에 'NHS 최종 검토 2023-05-17'을 표기하거나, 검토가 최신인 공식 수분 섭취 자료로 보강하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "메타 설명 / 히어로",
+          "reason": "메타 설명이 '인쇄용 체크리스트'라고 하지만 인쇄 버튼이나 print: 스타일이 여전히 없어 인쇄 시 사이트 머리글·바닥글이 함께 찍힙니다(이전 감점 유지).",
+          "fix": "print: 유틸리티로 내비게이션을 숨기는 인쇄 스타일을 넣거나, 설명을 '인쇄하거나 옮겨 적기 좋은 체크리스트'로 낮추세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "혹서기·동절기, 실내·실외 대회, 1박 이상 원정 등 상황별로 짐이 어떻게 달라지는지 다루지 않습니다(이전 감점 유지).",
+          "fix": "계절·코트·숙박 여부에 따라 더하거나 뺄 항목을 짧은 하위 목록으로 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "히어로 상단 라벨",
+          "reason": "한국어 페이지에 영문 대문자 라벨 'Tournament Checklist'가 그대로 남아 있습니다(이전 감점 유지).",
+          "fix": "'대회 체크리스트' 등 한국어 라벨로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kato-rules",
+          "url": "https://www.kato.kr/katoRules",
+          "official": true,
+          "checkedAt": "2026-12-25T15:11:00+09:00",
+          "claims": [
+            "제10조 ①: 주최측의 출전 요청 후 5분 이내 코트 입장, 10분 이내 경기 개시; 10분 이내 경기장에 입장해 경기를 개시하지 않으면 실격 처리 가능",
+            "제13조: 깨끗하고 관습적으로 인정되는 테니스복 및 용구, 위반 시 감독관·레프리 시정 요구, 선수 즉시 시정",
+            "부칙: 2016. 8. 1. 시행"
+          ]
+        },
+        {
+          "id": "kato-home",
+          "url": "https://www.kato.kr",
+          "official": true,
+          "checkedAt": "2026-12-25T15:03:00+09:00",
+          "claims": [
+            "대회안내, 대회일정, 참가신청, 본선대진표, 대회결과 안내와 대회규정 메뉴 (이전 검수에서 확인, 문장 변경 없음)"
+          ]
+        },
+        {
+          "id": "nhs-sun",
+          "url": "https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/",
+          "official": true,
+          "checkedAt": "2026-12-25T15:11:00+09:00",
+          "claims": [
+            "SPF 30 이상(UVB), UVA 별 4개 이상",
+            "'reapply sunscreen every 2 hours' — 2시간마다 재도포",
+            "수건으로 닦은 뒤·땀 흘린 뒤 재도포",
+            "얼굴·목·귀를 가리는 챙 넓은 모자",
+            "감싸는 렌즈나 넓은 다리의 선글라스"
+          ]
+        },
+        {
+          "id": "nhs-water",
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/",
+          "official": true,
+          "checkedAt": "2026-12-25T15:04:00+09:00",
+          "claims": [
+            "하루 6~8컵(잔), 더운 환경·장시간 신체 활동 시 더 필요할 수 있음, 땀 흘린 뒤 추가 섭취 (이전 검수에서 확인, 문장 변경 없음)"
+          ]
+        },
+        {
+          "id": "nhs-bc-icb",
+          "url": "https://blackcountry.icb.nhs.uk/your-health/find-right-service-you/self-care/keep-well-stocked-medicine-cabinet-home",
+          "official": true,
+          "checkedAt": "2026-12-25T15:04:00+09:00",
+          "claims": [
+            "가정용 구급상자 7개 품목(붕대, 반창고, 세안액, 체온계, 멸균 드레싱, 핀셋, 소독제), 약 유통기한 정기 확인 (이전 검수에서 확인, 문장 변경 없음)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "이전 감점 처리: facts 1점('약 2시간마다') 해소 → 제거. facts 1점(제10조 주체 '진행 본부 호출') 해소 → 제거했으나, 같은 문장에서 원문 '코트에 입장'이 '경기장에 들어가고'로 옮겨진 점을 새 1점 감점으로 기록. sources·usefulness·depth·language 각 1점은 코드가 그대로라 유지.",
+        "'출전 요청에 늦지 않도록 여유 있게 도착하세요'는 원문 용어('출전 요청')와 맞는 편집 조언입니다.",
+        "이전 검수 이후 page.tsx 수정 시각은 06:09:52 UTC, layout.tsx는 06:03(이전 검수 전)으로 바뀌지 않았습니다. 본문 전체를 다시 읽어 지정된 두 문장 외 다른 변화는 찾지 못했습니다(HEAD 대비 git diff --stat 228줄은 배치 전체 변경).",
+        "진료·응급 기준 문장은 여전히 없고, 금액 숫자도 없습니다. layout.tsx와 page.tsx metadata(제목·설명·canonical 경로)가 일치합니다."
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-25T15:12:00+09:00",
+  "postReviewEdits": []
+}

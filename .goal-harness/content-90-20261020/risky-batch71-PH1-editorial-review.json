@@ -1,0 +1,110 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T15:06:53+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/grip-size-checker, /utility/travel-pack-planner (page.tsx + layout.tsx each; index card text in src/app/utility/page.tsx and static-reference badge in src/lib/utility-contracts.ts cross-checked)",
+  "sourceAccess": "WebFetch로 직접 다시 연 자료: LTA grip sizes & overgrips, HEAD How To Measure Your Tennis Grip Size, Wilson Four Steps grip size, kato.kr 홈, kato.kr/katoRules(제3조·제10조·제13조·부칙), NHS Sunscreen and sun safety(last reviewed 24 March 2026), NHS Water, drinks and hydration(last reviewed 17 May 2023, next review due 17 May 2026 — WebFetch가 2026-12-24 저장본으로 응답), NHS Black Country ICB medicine cabinet 페이지(WebFetch가 2026-10-27 저장본으로 응답). 열지 못한 자료 없음. KTA/KATA 사이트는 페이지가 인용하지 않아 열지 않음.",
+  "items": [
+    {
+      "route": "/utility/grip-size-checker",
+      "contentHash": "a581af9108daf2b4119d9fe96214720699737e3d2e30f0c416149ae2e83a627a",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "출처를 붙인 모든 문장(L1~L4 인치값, 0~5번 표, LTA 6번 각주, 자 측정 4단계, LTA·HEAD 검지 테스트, 두 사이즈 사이면 작은 쪽, 오버그립 정의, Wilson의 인치/숫자 표기 설명)이 원문과 정확히 일치합니다.",
+        "계산 도구가 아니라 안내 페이지임을 첫 화면에서 밝혀 과장 없이 성격을 설명하고, 인덱스 카드 설명과 '정적 참고자료' 배지도 실제 내용과 맞습니다.",
+        "출처가 없는 조언을 '편집부 의견'으로 분리 표시했고, 통증 시 장비 교체 전 의료 전문가 상담을 권하는 보수적 문장만 두었습니다.",
+        "출처가 주지 않은 mm 환산값과 부상 주장을 의도적으로 넣지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "2. 자로 재는 방법 / 1. 표",
+          "reason": "자 측정값을 표와 비교하라고 하지만 표는 인치만 있고 한국 독자가 쓰는 cm 기준 안내가 없어, 대부분 독자는 직접 환산해야 비교할 수 있습니다. HEAD 원문은 cm로 재도 된다고 안내합니다.",
+          "fix": "1인치=2.54cm 환산(표준 단위 환산이므로 출처 불필요)을 표에 열로 추가하거나, 'HEAD는 cm로 재도 된다고 안내합니다'와 함께 환산 방법 한 줄을 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "주니어(0번)·작은 손 사용자, 교체 그립/오버그립 겹감기에 따른 체감 차이 등 상황별 고려가 없어 측정 이후 판단 단계가 얕습니다.",
+          "fix": "LTA 표의 '일반 사용자' 열(주니어·여성·남성 평균 등)을 참고용으로 싣고 '참고일 뿐'이라는 LTA 문구와 연결하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "히어로 상단 라벨",
+          "reason": "한국어 페이지에 영문 대문자 라벨 'Equipment Guide'가 남아 있습니다.",
+          "fix": "'장비 가이드' 등 한국어 라벨로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "유입 링크(part31-beginner-series-2026.ts, part5-scheduled.ts, overgrip-replacement-reminder)",
+          "reason": "블로그 앵커가 '그립 사이즈 체커로 손 크기를 기준으로 한 참고 범위를 확인'이라고 소개해 계산기를 기대하게 하지만, 페이지는 계산하지 않는 안내서입니다.",
+          "fix": "유입 앵커 문구를 '그립 사이즈 확인 가이드' 등 안내서 표현으로 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-grip",
+          "url": "https://www.lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "official": true,
+          "checkedAt": "2026-12-25T15:00:00+09:00",
+          "claims": [
+            "L 숫자=손잡이 사이즈, L1 4⅛·L2 4¼·L3 4⅜·L4 4½인치, 둘레 측정, 숫자가 클수록 두꺼움",
+            "0~6번 표(6번 4 3/4 특수 사이즈)",
+            "자 측정 4단계(주로 쓰는 손, 아래 가로 주름~약지 끝)",
+            "이스턴 그립 검지 테스트",
+            "두 사이즈 사이면 작은 쪽, 오버그립으로 키움",
+            "오버그립 정의",
+            "표의 일반 사용자보다 테스트로 편안한 사이즈"
+          ]
+        },
+        {
+          "id": "head-grip",
+          "url": "https://www.head.com/en/tennis/how-tos/how-to-measure-your-tennis-grip-size",
+          "official": true,
+          "checkedAt": "2026-12-25T15:00:00+09:00",
+          "claims": [
+            "HEAD 라켓 1~5번 다섯 사이즈, 손잡이 끝 표기",
+            "아래 가로 주름~약지 끝 측정",
+            "손가락과 엄지 사이 검지 테스트(안 들어가면 작음, 공간이 남으면 큼)",
+            "일반 원칙으로 작은 쪽, 오버그립으로 키움"
+          ]
+        },
+        {
+          "id": "wilson-grip",
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/four-steps-determine-your-tennis-racket-grip-size",
+          "official": true,
+          "checkedAt": "2026-12-25T15:00:00+09:00",
+          "claims": [
+            "미국은 인치, 다른 대부분 지역은 숫자 표기",
+            "0~5번 인치 표",
+            "지금 그립이 마음에 들면 유지",
+            "확신 없으면 작은 쪽, 오버그립 추가"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "layout.tsx와 page.tsx가 모두 metadata를 내보내며 page의 generatePageMetadata가 우선합니다. 제목·설명·canonical 경로가 서로 일치해 충돌은 없습니다.",
+        "레드플래그 문장은 편집부 의견 1건('통증이 계속된다면 장비를 바꾸기 전에 의료 전문가와 먼저 상담')뿐이며, 진료를 늦추는 방향의 오류가 없습니다.",
+        "인덱스 카드(title/description/category '장비 관리'/features)와 STATIC_REFERENCE_TOOLS 배지가 페이지 내용과 일치합니다. 원장 상태는 pending입니다."
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-25T15:06:53+09:00",
+  "postReviewEdits": []
+}
