@@ -1,0 +1,269 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T07:18:16+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/stefanos-tsitsipas, /blog/tommy-paul, /blog/alcaraz-vs-sinner-analysis (proposal-B, branch content/risky-batch-79 working tree)",
+  "sourceAccess": "WebFetch로 직접 다시 연 자료: ATP 선수 바이오(치치파스 te51, 토미 폴 pl56), 롤랑가로스 선수 페이지(치치파스 35398, 폴 33541), ATP 기사(2019 파이널스 결승, 조코비치-치치파스 라이벌, 2026 그슈타트 결승, 2024 퀸스 결승, 2026 휴스턴·함부르크·퀸스 결승, 2026 빅 타이틀, 2026 연말 랭킹, 2025 라이벌 정리, 2025 윔블던 결승, 2026 몬테카를로 결승, 시너 2026 시즌 정리), 롤랑가로스 2025 남자 결승 기사, 니토 ATP 파이널스 공식 맞대결 페이지(알카라스-시너 17경기 전체). 일부 ATP 기사는 WebFetch 저장본(retrieved_at 2026-10~12월)으로 열렸습니다. atptour.com 자체의 알카라스-시너 맞대결 페이지 주소는 검색으로 찾지 못해 ATP가 운영하는 nittoatpfinals.com 맞대결 페이지로 대조했습니다. 2023 호주오픈 결승 기사와 2026 델레이비치 결승 기사는 열지 않았습니다(본문에 해당 세부가 없음).",
+  "items": [
+    {
+      "route": "/blog/stefanos-tsitsipas",
+      "contentHash": "7d2123701d0bfc3244dd00fd8caa98dfd35b33423647d0845c9c1a9074ed2198",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "출생·키·커리어 최고 3위(2021년 8월)·타이틀 13개·몬테카를로 3회·메이저 결승 2회 등 핵심 기록이 ATP 바이오(2026년 8월 28일 갱신)와 롤랑가로스 선수 페이지와 모두 일치합니다.",
+        "2019 ATP 파이널스 결승(6-7(6), 6-2, 7-6(4), 에이스 9개, 첫 서브 포인트 60개 중 50개, 1세트 7번째 게임 브레이크 포인트 2개 네트 플레이로 세이브)과 2026 그슈타트 결승(13번째 타이틀, 85위→55위, 브레이크 포인트 13개 중 5개) 수치가 ATP 기사와 정확히 맞습니다.",
+        "그랜드슬램 최고 성적 표(2026년 열 포함)가 롤랑가로스 연도별 표와 칸마다 일치하고, 스타일 해석은 각 결승에 묶어 편집부 관찰로 분명히 표시했습니다.",
+        "별명·'투어 최정상급 포핸드'·브이로그 문답 등 근거 없는 주장을 지웠고, 승인된 /players/stefanos-tsitsipas 데이터와 모순이 없습니다. 히어로 문구는 흰색으로 바꿔 대비가 충분합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "2. 연도별 주요 기록 — 2025년 두바이",
+          "reason": "ATP 바이오의 '1st ATP 500 title in 12th final'은 ATP 500 결승 12번째라는 뜻인데, '12번째 결승 만에 얻은 첫 ATP 500 타이틀'로 옮겨 통산 결승이 12번째였던 것처럼 읽힙니다.",
+          "fix": "'ATP 500 대회 결승 12번째 만에 얻은 첫 ATP 500 타이틀'처럼 범위를 밝혀 쓰세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "1. 기본 정보 표 — 확인일에 표시된 단식 랭킹 36위",
+          "reason": "롤랑가로스 선수 페이지의 랭킹 칸에는 기준일이 없는데(승인 선수 데이터도 이 페이지를 10월 저장본으로 기록), 표 캡션이 '2026년 12월 25일 확인'이라 12월 25일 기준 랭킹처럼 보입니다.",
+          "fix": "기준일이 적힌 ATP 랭킹 자료로 바꾸거나 '롤랑가로스 페이지 표시값, 기준일 표시 없음'이라고 칸 안에 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "2. 연도별 주요 기록 — 2025년 두바이 항목",
+          "reason": "연도별 목록에서 이 항목만 출처 링크가 없습니다.",
+          "fix": "ATP 선수 프로필 링크를 이 항목에도 다세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "3장 2019 ATP 파이널스 결승 해석 / 4장 연습 2번",
+          "reason": "에이스·첫 서브 포인트 수치만으로 '첫 서브 뒤 앞으로 나와 끝냈다'는 흐름을 읽어 냈고, 기사에 나온 네트 플레이는 1세트 브레이크 포인트 두 개 장면뿐이라 서브 뒤 전진 연습의 근거가 약합니다.",
+          "fix": "해석을 '브레이크 포인트에서 네트로 나와 막았다'는 기사 장면에 맞춰 좁히거나, 연습 2번이 편집부 제안일 뿐 경기 근거가 제한적이라고 밝히세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "2. 연도별 주요 기록 — 2023년 호주오픈",
+          "reason": "메이저 결승 두 번 가운데 2023 호주오픈 결승은 점수·장면 없이 한 줄뿐이라 2021 결승과 균형이 맞지 않습니다.",
+          "fix": "호주오픈 공식 기사를 열어 2023 결승 날짜와 점수(승인된 /players/stefanos-tsitsipas 데이터에는 치치파스 기준 3-6, 6-7(4), 6-7(5))를 확인해 한 줄 더 적으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-tsitsipas",
+          "url": "https://www.atptour.com/en/players/stefanos-tsitsipas/te51/bio",
+          "official": true,
+          "checkedAt": "2026-12-26T07:18:10+09:00",
+          "claims": [
+            "2026년 8월 28일 갱신",
+            "커리어 최고 3위(2021년 8월)",
+            "ATP 투어 타이틀 13개",
+            "2018 넥스트 젠 우승(20세)",
+            "2019 ATP 파이널스 우승(21세)",
+            "몬테카를로 2021·2022·2024",
+            "2021 롤랑가로스·2023 호주오픈 결승 조코비치에게 패",
+            "2025 두바이 '1st ATP 500 title in 12th final'",
+            "부모·동생 정보, 좋아하는 샷 포핸드"
+          ]
+        },
+        {
+          "id": "rg-tsitsipas",
+          "url": "https://www.rolandgarros.com/en-us/players/35398-s.tsitsipas",
+          "official": true,
+          "checkedAt": "2026-12-26T07:18:10+09:00",
+          "claims": [
+            "1998년 8월 12일 아테네 출생",
+            "1.93m, 오른손",
+            "소개 문구 'elegant one-handed backhand'",
+            "표시 랭킹 36위(기준일 없음), 최고 3위, 타이틀 13개",
+            "코치 Thomas Perrin",
+            "그랜드슬램 연도별 성적(호주 준우승 2023·4강 2019/2021/2022, 롤랑가로스 준우승 2021·4강 2020, 윔블던 4회전 2018/2023, US오픈 2026 4회전, 2026년 2R/2R/2R/4R)"
+          ]
+        },
+        {
+          "id": "atp-2019-finals-final",
+          "url": "https://www.atptour.com/en/news/thiem-tsitsipas-nitto-atp-finals-2019-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-26T07:18:10+09:00",
+          "claims": [
+            "2019년 11월 17일, 6-7(6), 6-2, 7-6(4)",
+            "'over two hours and 35 minutes'",
+            "21세 3개월, 2001년 휴잇 이후 최연소",
+            "에이스 9개, 첫 서브 포인트 60개 중 50개",
+            "1세트 7번째 게임 브레이크 포인트 2개 네트 플레이로 세이브(4-3)"
+          ]
+        },
+        {
+          "id": "atp-rivalry-djokovic-tsitsipas",
+          "url": "https://www.atptour.com/en/news/rivalries-djokovic-tsitsipas",
+          "official": true,
+          "checkedAt": "2026-12-26T07:18:10+09:00",
+          "claims": [
+            "2021 롤랑가로스 결승 조코비치 6-7(6), 2-6, 6-3, 6-2, 6-4 승",
+            "조코비치가 마지막 세 세트에서 브레이크 포인트를 한 번도 맞지 않음",
+            "기사 날짜 2023년 1월 28일"
+          ]
+        },
+        {
+          "id": "atp-gstaad-2026",
+          "url": "https://www.atptour.com/en/news/tsitsipas-collignon-gstaad-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-26T07:18:10+09:00",
+          "claims": [
+            "2026년 7월 19일 그슈타트(클레이, ATP 250) 콜리뇽 6-4, 6-7(3), 6-3",
+            "13번째 투어 타이틀, 직전 타이틀 2025년 3월 두바이",
+            "85위→55위",
+            "브레이크 포인트 13개 중 5개, 3세트 브레이크 2번"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "경기 시간 '2시간 35분'은 ATP 기사의 'over two hours and 35 minutes'를 옮긴 것으로 사실상 같은 값이라 감점하지 않았습니다('2시간 35분 넘게'로 쓰면 더 정확).",
+        "'첫 두 세트를 공격적으로 따냈지만'은 기사의 'battling performance in set one and a dominant display in set two'를 다소 넓혀 옮긴 표현입니다. 사실관계는 맞아 감점하지 않았습니다.",
+        "page.tsx와 part1.ts 본문 텍스트가 일치하고(CRLF), 내부 링크 /players/stefanos-tsitsipas, /utility/match-video-review-template 모두 존재합니다. Article에 date를 넘기지 않아 옛 날짜가 보이지 않고, AuthorByline이 게시일 2025-10-20·수정일 2026-12-25를 표시합니다.",
+        "승인된 /players/stefanos-tsitsipas(male.ts, player-search-seo.ts)와 생년월일·랭킹·타이틀 수·결승 기록에서 모순 없음."
+      ]
+    },
+    {
+      "route": "/blog/tommy-paul",
+      "contentHash": "be840c58422abc9b08a05e7c0a44766595860882fff670a687b7d6cce5f214b8",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "커리어 최고 8위(2025년 6월), 타이틀 5개(2021 스톡홀름, 2024 댈러스·퀸스·스톡홀름, 2026 휴스턴), 2023 호주오픈 4강과 '2009년 로딕 이후 첫 미국 남자 선수', 2015 롤랑가로스 주니어 우승·US오픈 주니어 준우승이 ATP 바이오와 정확히 일치합니다.",
+        "2024 퀸스 결승(6-1, 7-6(8), 범실 6개, 브레이크 포인트 4개 중 3개, 5-4 서브 실패, 타이브레이크 1-4·6-7 세트 포인트 세이브)과 2026 휴스턴 결승(3-5 자기 서브에서 매치 포인트 3개 세이브, 브레이크 포인트 12개 중 9개 세이브, 마지막 3게임 연속)이 ATP 기사와 일치합니다.",
+        "옛 글의 '빠른 하드에서 자랐다'를 ATP 바이오(그린빌 클레이 코트에서 성장)에 맞게 바로잡았고, 2026 함부르크·퀸스 결승 패배와 '통산 11번째 결승'까지 날짜와 함께 정확히 적었습니다.",
+        "그랜드슬램 표가 롤랑가로스 연도별 성적과 칸마다 맞고, 3·5세트 모두 쓸 수 있는 기록표와 판단 규칙이 편집부 기준으로 표시돼 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "1. 기본 정보 표 — 확인일에 표시된 단식 랭킹 13위",
+          "reason": "롤랑가로스 선수 페이지의 랭킹 칸에는 기준일이 없는데 표 캡션의 '2026년 12월 25일 확인' 때문에 12월 25일 기준 랭킹처럼 읽힙니다.",
+          "fix": "기준일이 적힌 ATP 랭킹 자료로 바꾸거나 칸 안에 '기준일 표시 없음'을 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "4. 동호인이 따라 해 볼 연습 — 3번",
+          "reason": "'기회가 오면 발리로 끝내기'는 반복 수·성공 기준이 없어 1·2번 연습보다 실행 지침이 약합니다.",
+          "fix": "예: '짧은 공 10개를 받아 어프로치 후 발리 마무리, 성공 수 기록'처럼 횟수와 기록 기준을 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "2. 연도별 주요 기록 — 2026년",
+          "reason": "통산 결승 11번이라고 적으면서 2026년 결승은 휴스턴·함부르크·퀸스만 적어 나머지 결승(승인 선수 페이지에 있는 2026 델레이비치 결승 포함)과 어떻게 맞는지 독자가 확인할 수 없습니다.",
+          "fix": "공식 기사로 확인한 델레이비치 결승을 추가하거나, 결승 전체 목록은 /players/tommy-paul에 있다고 분명히 안내하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-paul",
+          "url": "https://www.atptour.com/en/players/tommy-paul/pl56/bio",
+          "official": true,
+          "checkedAt": "2026-12-26T07:18:10+09:00",
+          "claims": [
+            "2026년 8월 27일 갱신",
+            "커리어 최고 8위(2025년 6월)",
+            "타이틀: 2021 스톡홀름(첫 결승·첫 타이틀), 2024 댈러스·런던(퀸스)·스톡홀름, 2026 휴스턴",
+            "2023 호주오픈 4강, 2009 로딕 이후 첫 미국 남자",
+            "2015 롤랑가로스 주니어 우승(프리츠 꺾음), 2015 US오픈 주니어 결승 패(프리츠), 주니어 3위",
+            "생후 3개월에 뉴저지에서 이사, 그린빌 클레이 코트에서 성장",
+            "좋아하는 샷 overhead, 대회 US오픈"
+          ]
+        },
+        {
+          "id": "rg-paul",
+          "url": "https://www.rolandgarros.com/en-us/players/33541-t.paul",
+          "official": true,
+          "checkedAt": "2026-12-26T07:18:10+09:00",
+          "claims": [
+            "부어히스(뉴저지) 출생",
+            "1.85m, 오른손",
+            "표시 랭킹 13위(기준일 없음), 최고 8위, 타이틀 5개",
+            "코치 Brad Stine, Hugo Armando",
+            "그랜드슬램 연도별 성적(2023 호주 SF, 2024 윔블던 QF, 2025 호주·롤랑가로스 QF, US오픈 4회전 2023·2024·2026, 2026년 4R/3R/3R/4R)"
+          ]
+        },
+        {
+          "id": "atp-queens-2024",
+          "url": "https://www.atptour.com/en/news/paul-musetti-london-2024-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-26T07:18:10+09:00",
+          "claims": [
+            "2024년 6월 23일 무세티 6-1, 7-6(8)",
+            "세 번째 타이틀, 첫 잔디·첫 ATP 500",
+            "범실 6개, 브레이크 포인트 4개 중 3개",
+            "5-4 서브 실패, 타이브레이크 1-4 열세, 6-7 세트 포인트 세이브"
+          ]
+        },
+        {
+          "id": "atp-houston-2026",
+          "url": "https://www.atptour.com/en/news/paul-burruchaga-houston-2026-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-26T07:18:10+09:00",
+          "claims": [
+            "부루차가 6-1, 3-6, 7-5",
+            "3세트 3-5 폴 서브에서 챔피언십 포인트 3개 세이브(상대 실수 2, 발리 위너 1)",
+            "브레이크 포인트 12개 중 9개 세이브, 마지막 3게임 연속",
+            "다섯 번째 타이틀, 첫 클레이 타이틀"
+          ]
+        },
+        {
+          "id": "atp-hamburg-2026",
+          "url": "https://www.atptour.com/en/news/paul-buse-hamburg-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-26T07:18:10+09:00",
+          "claims": [
+            "2026년 5월 23일 함부르크 결승 예선 통과자 이그나시오 부세에게 패(7-6(6), 4-6, 6-3)"
+          ]
+        },
+        {
+          "id": "atp-queens-2026",
+          "url": "https://www.atptour.com/en/news/cerundolo-paul-queens-club-2026-final-sunday",
+          "official": true,
+          "checkedAt": "2026-12-26T07:18:10+09:00",
+          "claims": [
+            "2026년 6월 21일 프란시스코 세룬돌로 6-7(4), 6-4, 6-3 승",
+            "'his 11th tour-level final'"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "휴스턴 결승 날짜는 ATP 기사 표시가 4월 6일이지만 본문은 '2026년 4월'만 써서 문제없습니다.",
+        "롤랑가로스 성적표는 페이지에 연도별 열 이름이 없어 표준 순서로 읽은 값입니다. 롤랑가로스 열이 페이지의 'QF(2025)' 표기와 맞고 알려진 결과와도 맞아 감점하지 않았습니다.",
+        "page.tsx와 part1.ts 본문 텍스트 일치(CRLF). 내부 링크 /players/tommy-paul, /utility/opponent-analyzer 존재. 승인된 male.ts 데이터(결승 11번·타이틀 5개·최고 8위·부어히스 출신)와 모순 없음.",
+        "히어로 문구 흰색, 배경 blue-800~slate-900으로 대비 충분."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-26T07:18:16+09:00",
+  "postReviewEdits": []
+}

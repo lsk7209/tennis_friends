@@ -1,0 +1,544 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T07:17:33+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/frances-tiafoe, /blog/grigor-dimitrov, /blog/holger-rune, /blog/hubert-hurkacz (src/app/blog/<slug>/page.tsx 렌더 기준, part1.ts·blog-posts.js 사본과 대조, 선수 데이터 male.ts·player-search-seo.ts·PlayerArticlePage.tsx 대조)",
+  "sourceAccess": "WebFetch로 직접 다시 연 자료: ATP 선수 bio 4개(tiafoe td51, dimitrov d875, rune r0dg, hurkacz hb71), 롤랑가로스 선수 페이지 4개, 호주오픈 선수 프로필 2개(디미트로프·후르카츠), ATP 기사 16개(할레 2026 결승, US오픈 2026 4강, 파이널스 2026 코볼리·메드베데프전, 2017 신시내티·파이널스 결승, 2026 윔블던 베레티니·페리전, 2022 파리 결승·분석, 2025 인디언웰스 결승, 2026 스톡홀름 화·목 기사, 2024 에스토릴 결승), 마이애미 오픈 2021 기사, 상하이 마스터스 2026년 10월 7일 기사. 일부 ATP 페이지는 WebFetch가 저장본(2026년 9~12월 수집)을 반환했습니다. 열지 못한 자료는 없습니다.",
+  "items": [
+    {
+      "route": "/blog/frances-tiafoe",
+      "contentHash": "478ddf351abfcd0ee4d53b4ad5c3e90c10b5b7acfa3082d65ebab8289bf598b0",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "커리어 최고 8위(2026년 9월), 타이틀 4개, US오픈 4강 2022·2024·2026 등 모든 기록이 ATP 프로필·롤랑가로스 페이지와 일치합니다.",
+        "할레 결승(6-4, 6-4, 서브 포인트 7개 실점), 코볼리전(7-6(6), 6-0, 4-6 세트 포인트 2개 방어), 메드베데프전(시즌 45승 23패)의 숫자를 기사에서 그대로 옮겼습니다.",
+        "별명·성장 일화·출처 없는 인용을 지우고, 경기 스타일을 편집부 관찰로 분명히 표시했습니다.",
+        "이긴 경기뿐 아니라 US오픈 4강 패배 장면도 함께 다뤄 균형이 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "핵심 요약 마지막 문단(게시일 설명)",
+          "reason": "'페이지에 보이는 게시일(2026-01-24)은 처음 게시한 날짜'라고 적었지만, 같은 글의 목록 데이터(src/data/blog-posts.js)는 다른 날짜를 게시일로 쓰고 있어 '처음 게시한 날짜'라는 설명을 확인할 수 없고 목록과 본문 날짜가 서로 어긋납니다.",
+          "fix": "page.tsx의 date 값과 blog-posts.js의 date를 하나로 맞추거나, '처음 게시한 날짜' 대신 '페이지 날짜 표기'처럼 확인 가능한 표현으로 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "4. 동호인이 따라 해 볼 연습",
+          "reason": "연습 3가지에 한 번에 몇 세트·몇 분을 할지, 초급·중급 동호인용 변형(속도·목표 영역 조정)이 없어 바로 따라 하기에는 분량 판단을 독자에게 맡깁니다.",
+          "fix": "각 연습에 권장 분량(예: 10회×3세트)과 초급자 변형 한 줄을 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3. 경기 스타일 — 할레 결승",
+          "reason": "'서브 포인트 7개 실점'을 비교할 기준(상대 프리츠의 수치나 다른 경기)이 없어 이 숫자가 얼마나 특별한지 독자가 판단하기 어렵습니다.",
+          "fix": "같은 기사에서 확인되는 상대 수치나 비교 기준을 한 줄 덧붙이거나, 비교 기준이 없다는 점을 밝히세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-tiafoe-bio",
+          "url": "https://www.atptour.com/en/players/frances-tiafoe/td51/bio",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2026년 11월 18일 갱신",
+            "최고 8위(2026년 9월)",
+            "타이틀 2018 델레이비치·2023 휴스턴·슈투트가르트·2026 할레",
+            "2022 US오픈 나달 승·로딕 2006 이후 첫 미국 남자 4강",
+            "2023년 6월 톱10",
+            "2024·2026 신시내티 결승, 2024 US오픈 4강 프리츠 패",
+            "클레이·포핸드·델 포트로"
+          ]
+        },
+        {
+          "id": "rg-tiafoe",
+          "url": "https://www.rolandgarros.com/en-us/players/35361-f.tiafoe",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "하이엇츠빌, 1.87m, 오른손",
+            "현재·최고 8위, 단식 4·복식 0",
+            "AO 8강 2019, RG 8강 2025, W 4R 2022, USO 4강 2022·2024·2026, 그랜드슬램 결승 없음"
+          ]
+        },
+        {
+          "id": "atp-halle-2026",
+          "url": "https://www.atptour.com/en/news/fritz-tiafoe-halle-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2026년 6월 21일 6-4, 6-4",
+            "서브 포인트 7개 실점(인포시스 ATP 통계)",
+            "1세트 4-3 브레이크, 2세트 첫 게임 브레이크",
+            "ATP 500, 커리어 최대 타이틀, 250 초과 결승 0-4"
+          ]
+        },
+        {
+          "id": "atp-uso-2026-sf",
+          "url": "https://www.atptour.com/en/news/shelton-tiafoe-us-open-2026-sf-friday",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "셸턴 4-6, 6-3, 6-3, 7-5 승",
+            "3세트 2-2 28구 랠리 셸턴 승",
+            "4세트 마지막 티아포 서브 게임 브레이크"
+          ]
+        },
+        {
+          "id": "atp-finals-cobolli",
+          "url": "https://www.atptour.com/en/news/cobolli-tiafoe-nitto-atp-finals-2026-wednesday",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2026년 11월 18일 7-6(6), 6-0, 첫 승·첫 출전",
+            "타이브레이크 4/6 세트 포인트 2개, 베이스라인 뒤 20구 교환 승"
+          ]
+        },
+        {
+          "id": "atp-finals-medvedev",
+          "url": "https://www.atptour.com/en/news/medvedev-tiafoe-nitto-atp-finals-2026-friday",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2026년 11월 20일 메드베데프 6-3, 6-4, 탈락",
+            "2026 시즌 45승 23패"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "코볼리전 기사 표현은 '20-point exchange'로, 본문 '20구 랠리'는 의미상 맞습니다.",
+        "/players/frances-tiafoe 링크 대상이 존재하고, 선수 데이터(US오픈 4강 3회, 2026년 9월 최고 8위, 타이틀 4개)와 모순이 없습니다.",
+        "part1.ts 사본과 page.tsx 본문의 숫자가 일치합니다."
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/grigor-dimitrov",
+      "contentHash": "d0229f58bb61f6693d8aa6bacdf7654371ab882bc783fbd40f0436dbdb095501",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "최고 3위(2017년 말), 타이틀 9개, 마스터스 1000 4강 12회, 2019 US오픈 78위 4강(코너스 1991 174위 다음) 등이 ATP 프로필과 일치합니다.",
+        "2017 신시내티(6-3, 7-5, 서브 게임 53개 중 52개, 무실세트)와 2017 파이널스(7-5, 4-6, 6-3, 5전 전승, 통산 8번째) 기록을 기사 그대로 옮겼습니다.",
+        "롤랑가로스·호주오픈 키 차이(1.90m/191cm)를 숨기지 않고 함께 적었습니다.",
+        "'베이비 페더러' 별명과 최상급 표현을 지우고 원핸드 백핸드를 편집부 관찰로 구분했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "3. 경기 스타일 — 2026 윔블던 4회전 페리전, FAQ '원핸드 백핸드인가요?'",
+          "reason": "ATP 페리전 기사는 'knifing slice to try to draw Fery out of position'이라고만 적어 '백핸드'라는 말이 없고 '끌어내려 했다'는 시도 표현인데, 본문은 '백핸드 슬라이스로 상대를 코트 밖으로 끌어낸 뒤'로, FAQ는 이 기사에 '백핸드 슬라이스를 활용했다고 적혀 있다'고 기사 내용을 바꿔 옮겼습니다.",
+          "fix": "본문을 '슬라이스로 상대를 자리에서 끌어내려 하며 네트에 62번 나가 74%를 이겼다'로 고치고, FAQ에서는 백핸드 슬라이스 언급을 2017 신시내티 기사로만 한정하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "핵심 요약 마지막 문단(게시일 설명)",
+          "reason": "'페이지에 보이는 게시일(2026-01-24)은 처음 게시한 날짜'라고 적었지만, 같은 글의 목록 데이터(src/data/blog-posts.js)는 다른 날짜를 게시일로 쓰고 있어 '처음 게시한 날짜'라는 설명을 확인할 수 없고 목록과 본문 날짜가 서로 어긋납니다.",
+          "fix": "page.tsx의 date 값과 blog-posts.js의 date를 하나로 맞추거나, '처음 게시한 날짜' 대신 '페이지 날짜 표기'처럼 확인 가능한 표현으로 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "4. 동호인이 따라 해 볼 연습",
+          "reason": "연습 3가지에 한 번에 몇 세트·몇 분을 할지, 초급·중급 동호인용 변형(속도·목표 영역 조정)이 없어 바로 따라 하기에는 분량 판단을 독자에게 맡깁니다.",
+          "fix": "각 연습에 권장 분량(예: 10회×3세트)과 초급자 변형 한 줄을 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3. 경기 스타일 — 서브로 주도권 잡기(베레티니전)",
+          "reason": "기사 문구('공격적인 서브와 깔끔한 타구')만 옮기고 수치나 장면이 없어 이 소절에서 독자가 얻는 정보가 얇습니다.",
+          "fix": "확인 가능한 장면(예: 5세트 브레이크 게임)을 한 줄 더하거나 이 소절을 다른 소절에 합치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-dimitrov-bio",
+          "url": "https://www.atptour.com/en/players/grigor-dimitrov/d875/bio",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2026년 8월 29일 갱신",
+            "2017년 말 최고 3위",
+            "타이틀 9개",
+            "마스터스 1000 4강 12회, 결승 2017 신시내티·2023 파리·2024 마이애미",
+            "2019 US오픈 78위로 페더러 8강 승, 코너스 1991 174위 다음",
+            "불가리아 최고 순위",
+            "백핸드 다운더라인·윔블던·하드와 잔디",
+            "아버지 디미타르 코치"
+          ]
+        },
+        {
+          "id": "rg-dimitrov",
+          "url": "https://www.rolandgarros.com/en-us/players/19689-g.dimitrov",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "하스코보, 1.9m, 오른손",
+            "현재 137위, 최고 3위, 단식 9·복식 0",
+            "W 2014·AO 2017·USO 2019 4강, RG 2024 8강",
+            "2026 AO 1R, RG 없음, W 4R, USO 1R"
+          ]
+        },
+        {
+          "id": "ao-dimitrov",
+          "url": "https://ausopen.com/players/bulgaria/grigor-dimitrov",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2026년 12월 9일 멜버른 갱신, 137위, 최고 3위, 타이틀 9, 191cm"
+          ]
+        },
+        {
+          "id": "atp-cincy-2017",
+          "url": "https://www.atptour.com/en/news/dimitrov-kyrgios-cincinnati-2017-final",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2017년 8월 20일 6-3, 7-5, 첫 마스터스 1000",
+            "백핸드 슬라이스와 스피드",
+            "키리오스 범실 31·위너 21",
+            "1세트 브레이크 포인트 2개 방어, 서브 게임 52/53, 무실세트"
+          ]
+        },
+        {
+          "id": "atp-finals-2017",
+          "url": "https://www.atptour.com/en/news/dimitrov-goffin-nitto-atp-finals-2017-sunday-final-atp/",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2017년 11월 19일 7-5, 4-6, 6-3",
+            "5전 전승, 시즌 4번째·통산 8번째",
+            "연말 3위"
+          ]
+        },
+        {
+          "id": "atp-w2026-berrettini",
+          "url": "https://www.atptour.com/en/news/dimitrov-berrettini-wimbledon-2026-saturday",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2026년 7월 4일 6-3, 6-4, 3-6, 5-7, 6-3",
+            "146위 와일드카드",
+            "공격적인 서브·깔끔한 타구, 5세트 1회 브레이크"
+          ]
+        },
+        {
+          "id": "atp-w2026-fery",
+          "url": "https://www.atptour.com/en/news/dimitrov-fery-wimbledon-2026-r4-monday",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2026년 7월 6일 4회전 와일드카드 페리 승, 5세트 7-6(10-7)",
+            "올코트 플레이, 슬라이스로 끌어내려 함(백핸드 언급 없음)",
+            "네트 62회 74%"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "베레티니전 기사는 라운드를 명시하지 않지만 '4회전 진출'로 3회전임이 확인됩니다.",
+        "선수 데이터(male.ts)는 백핸드를 One-handed로 적고 블로그는 편집부 관찰로 적어 모순은 아닙니다.",
+        "/players/grigor-dimitrov 링크 대상이 존재합니다."
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/holger-rune",
+      "contentHash": "3a3ced3936ab22c07b971e25e996809b75c3a39b392a9deb202e17ec02e2d8fa",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "최고 4위(2023년 8월), 타이틀 5개, 2022 파리 19세 우승(3-6, 6-3, 7-5, 톱10 5승), 2023 몬테카를로·로마 준우승이 ATP 자료와 일치합니다.",
+        "ATP 프로필 갱신일(2025년 8월 19일)을 밝히고 그 뒤 기록을 2026 스톡홀름 기사로 따로 확인한 점이 정확합니다.",
+        "아킬레스건 부상·수술·11개월 결장과 2026 스톡홀름 오른쪽 다리 부상 기권을 기사 그대로 옮기고 몸 상태 추측을 하지 않았습니다.",
+        "출처 없는 코치 이름(베커·무라토글루)을 지우고 '확인한 자료에 없다'고 적었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "3. 경기 스타일 — 베이스라인 안쪽에서 공 맞히기",
+          "reason": "ATP 분석 기사는 'Overall, Rune crushed 17 backhand winners to Djokovic's six'로 경기 전체 수치라고 적었는데, 본문은 '긴 랠리에서는 백핸드 위너가 17개'라고 범위를 좁혀 옮겼습니다.",
+          "fix": "'경기 전체 백핸드 위너는 17개로 조코비치(6개)보다 많았습니다'로 고치세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "핵심 요약 마지막 문단(게시일 설명)",
+          "reason": "'페이지에 보이는 게시일(2026-01-24)은 처음 게시한 날짜'라고 적었지만, 같은 글의 목록 데이터(src/data/blog-posts.js)는 다른 날짜를 게시일로 쓰고 있어 '처음 게시한 날짜'라는 설명을 확인할 수 없고 목록과 본문 날짜가 서로 어긋납니다.",
+          "fix": "page.tsx의 date 값과 blog-posts.js의 date를 하나로 맞추거나, '처음 게시한 날짜' 대신 '페이지 날짜 표기'처럼 확인 가능한 표현으로 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "4. 동호인이 따라 해 볼 연습",
+          "reason": "연습 3가지에 한 번에 몇 세트·몇 분을 할지, 초급·중급 동호인용 변형(속도·목표 영역 조정)이 없어 바로 따라 하기에는 분량 판단을 독자에게 맡깁니다.",
+          "fix": "각 연습에 권장 분량(예: 10회×3세트)과 초급자 변형 한 줄을 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3. 경기 스타일 전체",
+          "reason": "스타일 분석의 숫자가 모두 2022 파리 결승 한 경기에서 나와(본문이 밝히긴 했지만) 2023년 클레이 결승이나 부상 이후 경기와의 비교가 없습니다.",
+          "fix": "2023 로마·몬테카를로 결승 등 다른 공식 기사에서 확인되는 장면을 하나 더해 비교하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-rune-bio",
+          "url": "https://www.atptour.com/en/players/holger-rune/r0dg/bio",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2025년 8월 19일 갱신",
+            "6세에 누나 따라 시작",
+            "최고 4위(2023년 8월)",
+            "2022 파리 19세 우승",
+            "2022 RG 치치파스 승 8강, 덴마크 남자 최초 RG 8강·오픈 시대 첫 GS 8강",
+            "2023 몬테카를로·로마 준우승, 로마 1위 조코비치 승, RG 루드·W 알카라스(우승자)에게 8강 패",
+            "1973년 이후 덴마크 최고 순위",
+            "포핸드, 클레이·하드"
+          ]
+        },
+        {
+          "id": "rg-rune",
+          "url": "https://www.rolandgarros.com/en-us/players/43970-h.rune",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "겐토프테, 1.87m, 오른손",
+            "현재 321위, 최고 4위, 단식 5·복식 0",
+            "RG 8강 2022·2023, W 8강 2023",
+            "2026 그랜드슬램 기록 없음"
+          ]
+        },
+        {
+          "id": "atp-paris-2022-final",
+          "url": "https://www.atptour.com/en/news/djokovic-rune-paris-2022-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2022년 11월 6일 3-6, 6-3, 7-5",
+            "톱10 5승(후르카츠·루블레프·알카라스·오제알리아심·조코비치)",
+            "다음 날 10위",
+            "연속 더블폴트로 2-1 브레이크 허용",
+            "마지막 게임 브레이크 포인트 6개 방어"
+          ]
+        },
+        {
+          "id": "atp-rune-brain-game",
+          "url": "https://www.atptour.com/en/news/rune-brain-game-paris-2022",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "서브+포핸드 16/18(89%), 서브+백핸드 3/8(38%), 서브 앤 발리 5/8",
+            "베이스라인 안쪽 38% vs 33%, 백핸드 37% vs 26%",
+            "백핸드 위너 17 vs 6(경기 전체)"
+          ]
+        },
+        {
+          "id": "atp-iw-2025-final",
+          "url": "https://www.atptour.com/en/news/draper-rune-indian-wells-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2025년 3월 16일 드레이퍼 6-2, 6-2 승"
+          ]
+        },
+        {
+          "id": "atp-stockholm-2026-tue",
+          "url": "https://www.atptour.com/en/news/stockholm-2026-tuesday-report",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2026년 11월 10일 8번 시드 베르흐스 6-3, 6-4",
+            "406위, 타이틀 5개",
+            "2025 스톡홀름 4강에서 포핸드를 쫓다 심한 아킬레스건 부상, 수술, 11개월 결장"
+          ]
+        },
+        {
+          "id": "atp-stockholm-2026-qf",
+          "url": "https://www.atptour.com/en/news/stockholm-2026-thursday-report-qfs",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "프리츠와 8강 전 오른쪽 다리 부상으로 기권"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "'3세트 6-5로 앞선 마지막 서브 게임'은 기사에 점수가 없지만 최종 7-5와 마지막 게임 서브로 논리상 맞습니다.",
+        "/players/holger-rune 링크 대상이 존재하고 선수 데이터(최고 4위, 타이틀 5개)와 일치합니다.",
+        "부상 서술은 기사 사실 전달에 그치며 진단·치료 언급이 없습니다."
+      ],
+      "requiredFixes": []
+    },
+    {
+      "route": "/blog/hubert-hurkacz",
+      "contentHash": "e207ae6749cb0c1a381f9f941f632a3ea0ce2662ed194469f42b167843377fea",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "최고 6위(2024년 8월), 단식 8·복식 4 타이틀, 현재 30위·2026년 28승 22패를 갱신일과 함께 호주오픈·ATP 자료 그대로 적었습니다.",
+        "마이애미(7-6(4), 6-4, 시너 1세트 범실 28, 2세트 4-0→4-3), 상하이(6-3, 3-6, 7-6(8), 매치 포인트 1개 방어), 에스토릴(에이스 15, 첫 서브 29/35) 수치가 모두 원문과 일치합니다.",
+        "키가 자료마다 1cm 다르다는 점과 ATP 프로필 에이스 칸이 비어 있다는 점을 밝히고 숫자를 지어내지 않았습니다.",
+        "비건 식단·성격·'서브 머신' 같은 출처 없는 서술을 지웠고 무릎 부상은 기사 사실로만 다룹니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "핵심 요약 마지막 문단(게시일 설명)",
+          "reason": "'페이지에 보이는 게시일(2026-01-24)은 처음 게시한 날짜'라고 적었지만, 같은 글의 목록 데이터(src/data/blog-posts.js)는 다른 날짜를 게시일로 쓰고 있어 '처음 게시한 날짜'라는 설명을 확인할 수 없고 목록과 본문 날짜가 서로 어긋납니다.",
+          "fix": "page.tsx의 date 값과 blog-posts.js의 date를 하나로 맞추거나, '처음 게시한 날짜' 대신 '페이지 날짜 표기'처럼 확인 가능한 표현으로 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "4. 동호인이 따라 해 볼 연습",
+          "reason": "연습 3가지에 한 번에 몇 세트·몇 분을 할지, 초급·중급 동호인용 변형(속도·목표 영역 조정)이 없어 바로 따라 하기에는 분량 판단을 독자에게 맡깁니다.",
+          "fix": "각 연습에 권장 분량(예: 10회×3세트)과 초급자 변형 한 줄을 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3. 경기 스타일 — 상하이 결승",
+          "reason": "매치 포인트 방어와 타이브레이크 점수만 있고 어떤 상황에서 막았는지 장면 설명이 없어 연습으로 옮길 근거가 얇습니다.",
+          "fix": "공식 자료에서 확인되는 매치 포인트 상황(누구 서브, 몇 대 몇)을 덧붙이거나, 없다면 없다고 밝히세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-hurkacz-bio",
+          "url": "https://www.atptour.com/en/players/hubert-hurkacz/hb71/bio",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2026년 8월 28일 갱신",
+            "최고 6위(2024년 8월)",
+            "2021·2023 연말 9위, 파이널스 출전",
+            "2021 윔블던 페더러 6-3, 7-6(4), 6-0, 첫 GS 4강",
+            "2022 할레 결승 1위 메드베데프 승",
+            "서브·하드",
+            "에이스 칸은 템플릿 자리표시"
+          ]
+        },
+        {
+          "id": "ao-hurkacz",
+          "url": "https://ausopen.com/players/poland/hubert-hurkacz",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2026년 12월 9일 멜버른 갱신, 30위, 최고 6위",
+            "단식 8·복식 4",
+            "2026 28승 22패",
+            "196cm, 브로츠와프, 오른손"
+          ]
+        },
+        {
+          "id": "rg-hurkacz",
+          "url": "https://www.rolandgarros.com/en-us/players/31976-h.hurkacz",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "1.95m, 브로츠와프, 오른손",
+            "단식 8, 윔블던 최고 4강(2021)"
+          ]
+        },
+        {
+          "id": "miami-2021",
+          "url": "https://www.miamiopen.com/latest-news/hurkacz-keeps-shining-in-florida-with-miami-open-title/",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "4월 4일 시너 7-6(4), 6-4",
+            "8강 치치파스·4강 루블레프",
+            "폴란드 첫 마스터스 1000",
+            "1월 델레이비치 우승",
+            "시너 1세트 범실 28, 꾸준함",
+            "2세트 두 번 브레이크 4-0 → 4-3"
+          ]
+        },
+        {
+          "id": "shanghai-2026-10-07",
+          "url": "https://en.rolexshanghaimasters.com/en/media/news/hurkacz-delayed-title-defence",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2026년 10월 7일 게시",
+            "2023 결승 루블레프 6-3, 3-6, 7-6(8), 매치 포인트 방어, 두 번째 마스터스 1000",
+            "이후 타이틀 2024 에스토릴 하나",
+            "2024 윔블던 오른쪽 무릎, 2025년 6월 마지막 경기, 7월 수술",
+            "2026 유나이티드컵 즈베레프·프리츠 승·폴란드 우승, 청두 결승, 베이징 4강 드 미노전 부상 기권"
+          ]
+        },
+        {
+          "id": "atp-estoril-2024",
+          "url": "https://www.atptour.com/en/news/hurkacz-martinez-estoril-2024-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-26T07:14:00+09:00",
+          "claims": [
+            "2024년 4월 7일 6-3, 6-4",
+            "에이스 15, 첫 서브 포인트 29/35(83%)",
+            "8번째 투어 타이틀, 첫 클레이 타이틀"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "PlayerArticlePage.tsx와 male.ts의 후르카츠 데이터(196cm/1.95m, 최고 6위, 2023 이후 에스토릴 하나, 2025년 7월 무릎 수술)와 블로그 본문 사이에 모순이 없습니다.",
+        "player-search-seo.ts 설명(마이애미·상하이 우승, 윔블던 4강)과도 일치합니다.",
+        "/players/hubert-hurkacz 링크 대상이 존재합니다."
+      ],
+      "requiredFixes": []
+    }
+  ],
+  "checkedAt": "2026-12-26T07:17:33+09:00",
+  "postReviewEdits": []
+}
