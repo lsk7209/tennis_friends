@@ -1,0 +1,66 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T20:45:15+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/play-style-test (Q2 이후 수정분 델타 재검토: 무작위 답 분포 문단, 유형 목록 괄호, '그래서' 문장)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ATP Tour 'insights-playing-styles'(게시일 2022-08-05, TennisViz 6개 스타일 Big Server·Serve and Volleyer·All-Court Player·Attacking Baseliner·Solid Baseliner·Counter Puncher 확인). ITF 2026 Rules of Tennis PDF는 이 페이지가 규칙 문장을 쓰지 않아 이번에는 다시 열지 않음(Q2에서 확인). 코드 검증: src/lib/playStyleTest.ts를 /tmp/q3rev에 복사해 node --experimental-strip-types로 가중치를 뽑고, C 프로그램으로 5^14 = 6,103,515,625개 답 조합을 모두 세어(시뮬레이션 아님, 동점은 앞 유형 우선 = Object.keys().find 순서) 분포를 계산. 예시 답 7세트와 3점 보기 문항 수도 다시 확인. 저장소에는 아무것도 쓰지 않음.",
+  "items": [
+    {
+      "route": "/utility/play-style-test",
+      "contentHash": "243fba7d3784fbdb7b072212fcefa0690686be66af4a27e5852127ea6156a8ad",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 100,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "무작위 답 분포 문단이 이제 코드와 맞는다. 5^14개 답 조합을 모두 세면 올라운더형 25.43%, 전략가형 22.10%, 수비형 21.50%, 본능형 17.00%, 공격가형 9.92%, 파워 베이스라인형 2.36%, 네트러시형 1.68%이고, 페이지의 '약 25·22·22·17·10·2·2%'는 이를 공정하게 반올림한 값이다.",
+        "계산 방식을 '가능한 답 조합(5의 14제곱 가지)을 모두 계산'이라고 정확히 밝혔고, 이 비율이 실제로 흔한 유형을 뜻하지 않는다는 단서도 붙였다.",
+        "유형 목록 괄호가 '(3점 보기가 있는 질문 N개)'로 바뀌어 뜻이 바로 읽히고, 숫자 5·14·13·12·14·5·4가 코드와 정확히 같다.",
+        "'공격적인 보기 안에서는…' 문장이 앞 문장(유형별 3점 보기 수 차이)에 자연스럽게 이어지고, 공격가형(Q1·4·6·8·13), 파워 베이스라인형(Q2·5·9·12·14), 네트러시형(Q2·7·10·11) 3점 보기와 맞는다.",
+        "ATP/TennisViz 인용(2022년 8월 5일, 6개 스타일)을 원문에서 다시 확인했다. 동점 순서 설명과 유형 요약의 보기 문구도 코드 그대로다."
+      ],
+      "deductions": [],
+      "sources": [
+        {
+          "id": "atp-playing-styles",
+          "url": "https://www.atptour.com/en/news/insights-playing-styles",
+          "official": true,
+          "checkedAt": "2026-12-25T20:45:50+09:00",
+          "claims": [
+            "게시일 2022-08-05",
+            "TennisViz 6개 스타일: Big Server, Serve and Volleyer, All-Court Player, Attacking Baseliner, Solid Baseliner, Counter Puncher"
+          ]
+        },
+        {
+          "id": "repo-playstyle",
+          "url": "file:///home/claude/tennis_friends/src/lib/playStyleTest.ts",
+          "official": false,
+          "checkedAt": "2026-12-25T20:44:00+09:00",
+          "claims": [
+            "14문항×5보기, 가중치 0~3",
+            "유형별 3점 보기가 있는 문항 수: 공격가형 5·전략가형 14·수비형 13·올라운더형 12·본능형 14·파워 베이스라인형 5·네트러시형 4",
+            "동점 순서 attacker→strategist→defender→allRounder→instinctive→powerBaseline→netCharger",
+            "5^14 전수 계산 건수: 공격가형 605,678,284 / 전략가형 1,349,095,499 / 수비형 1,312,033,783 / 올라운더형 1,552,303,194 / 본능형 1,037,352,662 / 파워 베이스라인형 144,313,584 / 네트러시형 102,738,619 (합 6,103,515,625)",
+            "예시 답 7세트로 7개 유형 모두 도달 가능"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "분포는 시뮬레이션이 아니라 정확한 전수 계산(C, 4코어 약 12초)으로 확인했고, Q2에서 낸 값과 소수 둘째 자리까지 같다.",
+        "수비형 21.496%를 '약 22%'로 적은 것은 일반 반올림(21%)보다 0.5%p 후하지만, '약'과 전략가형(22.10%)과의 묶음 표기 안에서 순위나 해석을 바꾸지 않아 공정한 범위로 봤다. 더 정확히 하려면 '전략가형 약 22%, 수비형 약 21.5%'로 나눌 수 있다.",
+        "layout.tsx의 canonical·openGraph(locale·siteName)는 그대로이며, page.tsx 메타데이터가 title/openGraph를 덮고 canonical은 layout에서 유지된다. PlayStyleTestClient.tsx는 여전히 import되지 않는다(이전 메모 유지).",
+        "Q2의 두 감점(facts −2 무작위 분포, language −1 괄호·'그래서')은 모두 해소되어 이번에 적용할 감점이 없다."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T20:45:15+09:00",
+  "postReviewEdits": []
+}

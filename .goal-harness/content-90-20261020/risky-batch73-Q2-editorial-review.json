@@ -1,0 +1,79 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T20:41:31+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/play-style-test, /utility/play-style-test/test, /utility/play-style-test/result, /utility/match-recorder/test (수정 후 재검토)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ATP Tour 'insights-playing-styles'(2022-08-05, TennisViz 6개 스타일 확인), ITF 2026 Rules of Tennis PDF(규칙 5 노애드, 규칙 6·7 짧은 세트, 부록 VI 10점 매치 타이브레이크). 코드 검증: playStyleTest.ts를 /tmp/q2rev에 복사해 node로 5^14개 답 조합 전수 분포, Math.random·LCG 20만 회, 예시 답 7세트, 조건부 분포(유형별 대표 보기 고정)를 계산; match-recorder updateSet·removeSet 로직을 스크래치로 재현. 저장소에는 아무것도 쓰지 않음. 열지 못한 출처 없음.",
+  "items": [
+    {
+      "route": "/utility/match-recorder/test",
+      "contentHash": "ab1fcce634f5371f3d201ab54504f57b107a440e24e7c013e2a4d83275c8ec44",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Label htmlFor='courtType'·'matchType'·'weather'가 각각 같은 id를 가진 SelectTrigger(버튼)에 연결된다.",
+        "세트 입력마다 고유 id(set-{i}-my/opp)와 Label htmlFor, aria-label('N세트 내/상대 게임 수')이 붙었고, 아이콘만 있던 삭제 버튼에 'N세트 삭제' 이름이 생겼다(아이콘은 aria-hidden).",
+        "removeSet이 남은 세트를 1부터 다시 매기고(1·2·3세트에서 2세트 삭제 → 1·2세트 확인), addSet은 길이+1을 쓰므로 번호가 어긋나지 않는다. updateSet은 -3→0, NaN→0, 소수→내림으로 음수를 막는다(스크래치 계산으로 확인).",
+        "설명 문단의 짧은 세트(4게임)·노애드·10점 매치 타이브레이크 안내가 ITF 2026 규칙 5·6·7과 부록 VI에 맞고, 승패 미정·동점 세트 처리 설명이 matchResultFromSets와 같다. 저장은 safe-storage로만 하고 문구도 '이 브라우저'로 맞다."
+      ],
+      "deductions": [
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "세트 점수 입력란 이름과 상단 단계 표시",
+          "reason": "aria-label('1세트 내 게임 수')이 보이는 라벨 '내 점수'를 덮어써, 접근 가능한 이름에 화면 글자 '내 점수'가 들어 있지 않다(WCAG 2.5.3 Label in Name, 음성 제어로 '내 점수'를 불러도 맞지 않음). 또 상단 4단계 표시는 현재 단계를 글자 색으로만 알리고, 완료 단계는 숫자 대신 이름 없는 체크 아이콘으로 바뀐다(aria-current 없음).",
+          "fix": "보이는 라벨을 '1세트 내 게임 수'로 바꾸거나 aria-label을 지우고 htmlFor 연결만 쓸 것. 단계 표시는 현재 단계에 aria-current='step'을 주고 완료 단계에는 sr-only '완료'를 붙일 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T20:41:31+09:00",
+          "claims": [
+            "규칙 5 노애드(듀스에서 결정 포인트)",
+            "규칙 6·7 짧은 세트(먼저 4게임, 2게임 차)",
+            "규칙 7·부록 VI 10점 매치 타이브레이크가 결정 세트를 대신함"
+          ]
+        },
+        {
+          "id": "repo-match-recorder",
+          "url": "file:///home/claude/tennis_friends/src/app/utility/match-recorder/test/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-25T20:41:31+09:00",
+          "claims": [
+            "SelectTrigger id, set 입력 id·Label htmlFor·aria-label, 삭제 버튼 aria-label",
+            "removeSet 재번호, updateSet 음수 차단"
+          ]
+        },
+        {
+          "id": "repo-match-records",
+          "url": "file:///home/claude/tennis_friends/src/lib/match-records.ts",
+          "official": false,
+          "checkedAt": "2026-12-25T20:41:31+09:00",
+          "claims": [
+            "matchResultFromSets: 이긴 세트>진 세트 승리, 반대 패배, 같으면 draw; 게임 수 같은 세트는 어느 쪽에도 안 셈",
+            "safeStorageSet으로만 저장"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "node --test scripts/match-records.test.mjs를 읽기 전용으로 실행: 6/6 통과, 실행 전후 git status 같음.",
+        "'개선할 포인트' 그룹 라벨이 fieldset/legend가 아님 — 각 체크박스는 개별 라벨이 있어 감점하지 않음."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T20:41:31+09:00",
+  "postReviewEdits": []
+}

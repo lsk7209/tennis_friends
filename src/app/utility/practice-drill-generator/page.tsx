@@ -266,36 +266,55 @@ const DRILLS: Record<Goal, Record<Level, Record<Partner, Drill[]>>> = {
    Helper – pick drills for the given time budget
    ──────────────────────────────────────────── */
 
+// 워밍업과 쿨다운은 고정 시간으로 먼저 빼고, 남은 시간 안에서만 드릴을 배치합니다.
+// NHS 워밍업 안내(최소 6분)에 맞춰 워밍업을 6분으로 둡니다.
+const WARMUP_MINUTES = 6;
+const COOLDOWN_MINUTES = 4;
+const MIN_BLOCK_MINUTES = 3;
+
+function shuffle<T>(items: T[]): T[] {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
 function pickDrills(goal: Goal, level: Level, partner: Partner, totalMinutes: Duration): Drill[] {
   const pool = DRILLS[goal]?.[level]?.[partner] ?? [];
   if (pool.length === 0) return [];
 
-  // Warmup & cooldown reserves
-  const warmupCooldown = 5;
-  let remaining = totalMinutes - warmupCooldown;
+  const budget = totalMinutes - WARMUP_MINUTES - COOLDOWN_MINUTES;
+  if (budget <= 0) return [];
+
+  const shuffled = shuffle(pool);
   const selected: Drill[] = [];
+  let remaining = budget;
 
-  // Shuffle pool for variety on regenerate
-  const shuffled = [...pool].sort(() => Math.random() - 0.5);
-
+  // 1) 섞인 순서대로 드릴을 넣되, 남은 시간보다 길면 남은 시간만큼만 배치합니다.
   for (const drill of shuffled) {
-    if (remaining <= 0) break;
-    selected.push({ ...drill, duration: Math.min(drill.duration, remaining) });
-    remaining -= drill.duration;
+    if (remaining < MIN_BLOCK_MINUTES) break;
+    const minutes = Math.min(drill.duration, remaining);
+    selected.push({ ...drill, duration: minutes });
+    remaining -= minutes;
   }
 
-  // If we still have time, repeat from the beginning with adjusted durations
-  if (remaining > 2 && selected.length > 0) {
-    let idx = 0;
-    while (remaining > 2) {
-      const bonus = Math.min(remaining, 5);
-      const extra = { ...shuffled[idx % shuffled.length] };
-      extra.duration = bonus;
-      extra.name = extra.name + ' (추가)';
-      selected.push(extra);
-      remaining -= bonus;
-      idx++;
-    }
+  // 2) 시간이 남으면 같은 드릴을 최대 5분씩 한 번 더 반복합니다.
+  let idx = 0;
+  while (remaining >= MIN_BLOCK_MINUTES) {
+    const base = shuffled[idx % shuffled.length];
+    const minutes = Math.min(remaining, 5);
+    selected.push({ ...base, name: `${base.name} (반복)`, duration: minutes });
+    remaining -= minutes;
+    idx++;
+  }
+
+  // 3) 3분 미만으로 남은 자투리는 마지막 드릴에 더해 합계를 정확히 맞춥니다.
+  if (remaining > 0 && selected.length > 0) {
+    const last = selected[selected.length - 1];
+    selected[selected.length - 1] = { ...last, duration: last.duration + remaining };
+    remaining = 0;
   }
 
   return selected;
@@ -353,13 +372,17 @@ export default function PracticeDrillGeneratorPage() {
             🎾 연습 드릴 생성기
           </span>
           <h1 className="mt-6 text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl">
-            나만의{' '}
+            조건별{' '}
             <span className="bg-gradient-to-r from-purple-600 to-indigo-500 bg-clip-text text-transparent">
-              맞춤 드릴 세션
+              연습 드릴 세션 만들기
             </span>
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg leading-8 text-slate-600">
-            목표·난이도·시간·파트너 유무를 선택하면 집중 훈련 세션을 자동으로 구성해 드립니다.
+            목표·난이도·파트너 유무로 고른 드릴 목록(조건마다 3~4개)에서 순서를 무작위로 섞어, 고른 시간 안에 들어가도록 배치합니다.
+            내 실력을 분석한 맞춤 처방이 아니므로, 몸 상태와 코트 사정에 맞게 고쳐 쓰세요.
+          </p>
+          <p className="mx-auto mt-2 max-w-2xl text-sm leading-6 text-slate-500">
+            시간 구성: 워밍업 {WARMUP_MINUTES}분 + 드릴 + 쿨다운 {COOLDOWN_MINUTES}분 = 선택한 시간. &lsquo;새로 생성&rsquo;을 누르면 같은 조건에서 순서가 다시 섞입니다.
           </p>
         </section>
 
@@ -480,7 +503,7 @@ export default function PracticeDrillGeneratorPage() {
                 {goal}
               </span>
               <span className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-600">
-                총 {totalDrillMinutes + 5}분 (워밍업 포함)
+                총 {WARMUP_MINUTES + totalDrillMinutes + COOLDOWN_MINUTES}분 (워밍업 {WARMUP_MINUTES}분 · 드릴 {totalDrillMinutes}분 · 쿨다운 {COOLDOWN_MINUTES}분)
               </span>
               <span className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-600">
                 {partner}
@@ -497,14 +520,16 @@ export default function PracticeDrillGeneratorPage() {
                   <div className="flex items-center gap-3">
                     <h3 className="text-lg font-bold text-slate-900">워밍업 & 동적 스트레칭</h3>
                     <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-semibold text-amber-700">
-                      ⏱ 5분
+                      ⏱ {WARMUP_MINUTES}분
                     </span>
                   </div>
                   <p className="mt-1 text-sm leading-6 text-slate-600">
-                    가벼운 조깅, 옆걸음, 팔 돌리기, 고관절 열기. 점차 강도를 높이며 몸을 준비합니다.
+                    가벼운 조깅, 옆걸음, 팔 돌리기, 고관절 열기. 낮은 강도에서 시작해 점차 강도를 높입니다.
                   </p>
                   <p className="mt-2 text-xs font-medium text-amber-700">
-                    💡 TIP: 급하게 시작하면 부상 위험이 높아집니다. 반드시 워밍업부터 시작하세요.
+                    💡 영국 NHS는 운동 전 워밍업을 최소 6분 하고, 필요하면 더 길게 하라고 안내합니다(
+                    <a href="https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/" target="_blank" rel="noopener noreferrer" className="underline">NHS 워밍업 안내</a>
+                    ). 통증이 느껴지거나 몸이 좋지 않으면 그 자리에서 중단하세요.
                   </p>
                 </div>
               </div>
@@ -513,7 +538,7 @@ export default function PracticeDrillGeneratorPage() {
             {/* Drill cards */}
             <div className="space-y-4">
               {drills.map((drill, i) => {
-                const cumulativeBefore = drills.slice(0, i).reduce((s, d) => s + d.duration, 0) + 5;
+                const cumulativeBefore = drills.slice(0, i).reduce((s, d) => s + d.duration, 0) + WARMUP_MINUTES;
                 return (
                   <div
                     key={`${genKey}-${i}`}
@@ -569,11 +594,14 @@ export default function PracticeDrillGeneratorPage() {
                   <div className="flex items-center gap-3">
                     <h3 className="text-lg font-bold text-slate-900">쿨다운 & 정적 스트레칭</h3>
                     <span className="rounded-full bg-sky-100 px-2.5 py-0.5 text-xs font-semibold text-sky-700">
-                      ⏱ 3~5분
+                      ⏱ {COOLDOWN_MINUTES}분
                     </span>
                   </div>
                   <p className="mt-1 text-sm leading-6 text-slate-600">
                     가벼운 걷기 후 어깨, 손목, 고관절, 햄스트링 스트레칭. 오늘 세션 느낀 점을 메모하세요.
+                  </p>
+                  <p className="mt-2 text-xs leading-5 text-slate-500">
+                    연습 뒤에도 통증이 계속되거나 붓기가 생기면 다음 세션을 쉬고 의료진이나 물리치료사와 상담하세요.
                   </p>
                 </div>
               </div>
@@ -615,7 +643,7 @@ export default function PracticeDrillGeneratorPage() {
                 &ldquo;드릴 생성&rdquo; 버튼을 눌러 보세요!
               </p>
               <p className="mt-3 text-sm text-slate-500">
-                목표·난이도·시간·파트너에 맞춘 훈련 세션이 자동으로 만들어집니다.
+                선택한 조건의 드릴 목록에서 무작위 순서로 골라, 선택한 시간에 맞춰 배치합니다.
               </p>
             </div>
           </section>

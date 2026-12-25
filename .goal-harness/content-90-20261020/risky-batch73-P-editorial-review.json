@@ -1,0 +1,227 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T20:25:50+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/match-recorder (src/lib/match-records.ts, SavedMatchRecords.tsx 포함), /utility/match-recorder/test, /utility/opponent-analyzer, /utility/court-conditions, /utility/weather-check, /utility/apparel-recommendation, /utility/tennis-dictionary (src/data/tennis-terms.ts 렌더 본문 포함)",
+  "sourceAccess": "WebFetch로 직접 재확인: ITF 2026 Rules of Tennis PDF(규칙 5·6·7·10·18·19·20·22·29a, 부록 VI), KDCA 온열질환 보도자료(2024-06-11, 만성질환 문구 포함), NHS heat exhaustion/heatstroke, NHS sunscreen and sun safety, WHO UV index Q&A, AAOS OrthoInfo athletic shoes, LTA court surface guide, 기상청 날씨누리 첫 화면, Tennis Warehouse 천연 거트 장단점(판매처, 비공식). 날씨누리 첫 화면에서 습도·자외선·가시거리 수치 표시는 확인하지 못함. 천연 거트의 원료(소 창자)를 공식 출처로 확인하지 못함. 코드는 레포를 읽기만 했고 node --test scripts/match-records.test.mjs를 읽기 전용으로 실행(6/6 통과, git status 변화 없음).",
+  "items": [
+    {
+      "route": "/utility/match-recorder",
+      "contentHash": "b6ce99366953989df38b14e3c857d2bbea4f758a131711b44bd34e8c1e4041f9",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "세트 규칙 표의 세 줄(6게임 선취·2게임 차=규칙 6, 6-6 7점 타이브레이크 2점 차=규칙 5b, 마지막 세트 대신 10점 매치 타이브레이크 2점 차=부록 VI 4항)이 ITF 2026 규칙 원문과 일치합니다.",
+        "가상 예시 3건의 결과(6-4·6-3 승, 4-6·7-6·8-10 패, 6-3·4-6 승패 미정)가 matchResultFromSets 로직과 정확히 같고, 실명처럼 보이던 상대 이름을 '클럽 회원 A' 등으로 바꿨습니다.",
+        "'이 브라우저에만 저장, 서버로 보내지 않음, 데이터 삭제·기기 변경 시 사라짐' 문구가 safe-storage 경유 localStorage 저장 코드와 맞고, 저장 목록 최신순·개별 삭제·통계 없음 설명도 코드와 일치합니다.",
+        "표에 caption과 th scope가 있고 삭제 버튼에 aria-label이 붙어 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'저장 목록' 기능 카드",
+          "reason": "기록을 수정하거나 내보내기(복사·파일)할 방법이 없어, 브라우저 데이터를 지우면 되살릴 길이 없습니다. 위험은 페이지가 정직하게 알리지만 대비책이 없습니다.",
+          "fix": "저장 목록에 '텍스트로 복사' 같은 내보내기 버튼을 두거나, 최소한 '중요한 기록은 따로 옮겨 두세요' 안내를 저장 목록 위에 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'세트 점수를 적기 전에 알아 둘 규칙' 표",
+          "reason": "기권·부전승처럼 세트를 끝내지 못한 경기를 어떻게 적을지(세트 수 동률이면 '승패 미정'으로 남는 점)가 표에 없습니다.",
+          "fix": "표 아래에 '상대 기권으로 끝난 경기는 메모에 기권을 적어 두세요. 기록기는 기권승을 따로 구분하지 않습니다' 한 줄을 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T20:25:50+09:00",
+          "claims": [
+            "규칙 6 세트 6게임·2게임 차",
+            "규칙 5b 타이브레이크 7점·2점 차",
+            "부록 VI 4항 10점 매치 타이브레이크(2점 차)가 결정 세트를 대신함",
+            "부록 VI 노애드·짧은 세트 존재(클럽 방식 언급)"
+          ]
+        }
+      ],
+      "reviewNotes": "node --test scripts/match-records.test.mjs를 레포에서 읽기 전용으로 실행: 6/6 통과(동률=draw, 저장된 draw 재로드 유지 포함), 실행 전후 git status 동일. /utility/match-analyzer 링크 대상 존재 확인. 유틸리티 목록 카드 문구도 코드와 일치."
+    },
+    {
+      "route": "/utility/opponent-analyzer",
+      "contentHash": "0065389422f451fc26de95f76855b63e9bf26f5ce57c08ca5ba2502dd2cdadc2",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "'미리 써 둔 편집부 문장이며 상대를 실제로 분석하거나 승률을 예측하지 않는다, 입력값을 저장하지 않는다'는 설명이 코드(조건별 고정 문장 선택, 저장 없음)와 정확히 맞습니다.",
+        "죽은 '기억해두기' 버튼을 실제 동작하는 '플랜 텍스트 복사'(navigator.clipboard, 실패 안내, role=status)로 바꿨고, '사이트에 저장하지 않는다'고 밝힙니다.",
+        "요약 카드의 영어 키 표시를 한글 라벨로 고쳤고, ITF 규칙 29a의 25초·90초·120초 수치가 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'플랜을 점검할 시간' 카드",
+          "reason": "ITF 규칙 29a는 각 세트 첫 게임 뒤와 타이브레이크 중에는 휴식 없이 코트를 바꾼다고 정합니다. 본문은 '게임 뒤 코트를 바꿀 때 최대 90초'만 적고 이 예외를 빼, 1-0 체인지오버에서도 쉬며 플랜을 바꿀 수 있는 것처럼 읽힙니다.",
+          "fix": "'단, 각 세트 첫 게임 뒤와 타이브레이크 중에는 쉬지 않고 바로 코트를 바꿉니다(규칙 29a)'를 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "상대 정보 - 체감 강도 입력",
+          "reason": "강도는 4 이상일 때 주의 문장 하나만 바꿀 뿐 플랜에는 영향이 없어, 입력 대비 결과 변화가 작습니다. 이 사실이 화면에 설명되지 않습니다.",
+          "fix": "강도 입력 아래에 '4 이상이면 주의 포인트에 고위험 샷 줄이기 문장이 추가됩니다'처럼 반영 방식을 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "추천 플랜",
+          "reason": "스타일별 고정 2문장 + 약점·멘탈 각 1문장이 전부이고, 단식·복식 구분이나 서브/리턴 게임별 시험 항목이 없어 같은 스타일이면 늘 같은 플랜이 나옵니다.",
+          "fix": "단식·복식 선택을 추가하거나, 스타일마다 서브 게임·리턴 게임에서 시험할 항목을 1개씩 더 써 주세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "추천 플랜 - 수비형·올코트 문장",
+          "reason": "결과 단정을 '시도해 보세요'로 완화했다고 했지만 '앞으로 끌어내는 전개가 좋습니다', '흔드는 편이 안정적입니다', '준비를 미리 해두는 편이 좋습니다'가 남아 있어 근거 없는 평가 어조가 섞입니다.",
+          "fix": "해당 문장을 '…해 보세요' 형태의 시험 제안으로 통일하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "상대 정보 - 플레이 스타일·멘탈 상태 Select",
+          "reason": "Label에 htmlFor가 없고 SelectTrigger에 id·aria-label이 없어 두 선택 상자에 접근 가능한 이름이 없습니다.",
+          "fix": "SelectTrigger에 id를 주고 Label htmlFor로 연결하거나 aria-label을 붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T20:25:50+09:00",
+          "claims": [
+            "규칙 29a 포인트 사이 25초·체인지오버 90초·세트 브레이크 120초",
+            "규칙 29a 세트 첫 게임 뒤·타이브레이크 중 휴식 없는 코트 체인지(누락 지적 근거)",
+            "규칙 10 홀수 게임 뒤 코트 체인지"
+          ]
+        }
+      ],
+      "reviewNotes": "이름 입력란 placeholder '예: 김민수'는 데이터가 아닌 예시 문구라 감점하지 않았지만, 매치 기록기처럼 '예: 상대 이름'으로 바꾸면 일관됩니다."
+    },
+    {
+      "route": "/utility/tennis-dictionary",
+      "contentHash": "dc3991bc80ab389bafba966db12e744192dea7a0aed055080c16725c380dc332",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "즐겨찾기가 safe-storage 경유 localStorage(tennisfriends:dictionary-favorites:v1)에 실제로 저장되고, useSyncExternalStore로 하이드레이션 안전하게 읽으며, '이 브라우저에만 저장' 안내와 실패 시 role=alert가 코드와 일치합니다.",
+        "47개라는 숫자가 tennis-terms.ts 실제 개수(47)와 맞고, pronunciation 값이 0개라 한 번도 보이지 않던 발음 버튼을 제거했습니다.",
+        "본문에 적은 규칙 2개(6-6 타이브레이크 7점·2점 차=규칙 5b, 서브 렛은 횟수 제한 없이 그 서브만 다시=규칙 22)가 ITF 2026 원문과 일치합니다.",
+        "용어 퀴즈 링크 설명('10문제가 매번 새로')이 TERMS_PER_ROUND=10과 시드 기반 출제 코드와 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "용어 '듀스' 예문",
+          "reason": "정의는 40-40 동점인데 예문 '듀스 코트에서 회심의 서브를 넣었다'는 코트 오른쪽 서비스 구역(듀스 코트)이라는 다른 뜻이라, 정의와 예문이 서로 다른 개념을 섞습니다.",
+          "fix": "예문을 정의에 맞게 바꾸거나 정의에 '듀스 코트(오른쪽 서비스 구역)라는 뜻도 있다'를 추가하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "용어 '천연 거트' 예문",
+          "reason": "'선수들은 주로 천연 거트와 폴리 스트링을 하이브리드로 사용한다'는 근거 없는 일반화입니다.",
+          "fix": "'일부 선수는 천연 거트와 폴리 스트링을 섞어(하이브리드) 맵니다'로 완화하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "용어 정의 전반(특히 천연 거트)",
+          "reason": "작성자가 47개 정의를 검증하지 않았다고 밝혔고, 천연 거트의 '텐션 유지력·고가'는 판매처(Tennis Warehouse) 설명으로만 확인되며 '소의 창자'·'습기에 약함'은 확인한 출처가 없습니다(판매처는 코팅으로 습기 저항이 높아진다고 설명). 골든 세트 등 기록성 서술도 출처가 없습니다.",
+          "fix": "천연 거트 정의를 확인 가능한 표현('동물 창자 섬유로 만든 스트링, 텐션 유지가 좋고 가장 비싼 편, 코팅이 없으면 습기에 약할 수 있음')으로 바꾸고, 기록·장비 서술에 확인한 출처를 달거나 편집부 설명임을 표시하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "용어 카드 - 관련 용어 배지",
+          "reason": "관련 용어 배지는 링크가 아니고, '피프틴·노-에드·서비스 박스·호크아이' 등 30개가 사전에 없는 용어라 눌러도·찾아도 뜻을 볼 수 없습니다.",
+          "fix": "배지를 사전 내 용어로 이동하는 버튼/앵커로 바꾸고, 사전에 없는 관련 용어는 빼거나 항목을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "용어 '폴트'·'풋 폴트'",
+          "reason": "폴트를 '서비스 박스에 안 들어가거나 네트에 걸림'으로만, 풋 폴트를 '베이스라인을 밟거나 넘음'으로만 설명해 ITF 규칙 18·19의 다른 경우(헛스윙, 고정물·네트 기둥에 맞음, 걷거나 뛰며 위치 바꾸기, 센터마크·사이드라인 가상 연장선 침범)가 빠졌습니다.",
+          "fix": "두 정의에 규칙 18·19의 나머지 경우를 한 줄씩 보태고 규칙 번호를 적으세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "검색창·분류 버튼",
+          "reason": "검색 Input에 Label이나 aria-label이 없고(placeholder만), 분류 필터 버튼은 선택 상태를 aria-pressed로 알리지 않으며, 저장 실패 alert가 목록 맨 아래에 있어 시각 사용자에게 멀리 떨어져 보입니다.",
+          "fix": "검색창에 aria-label='용어 또는 설명 검색'을, 분류 버튼에 aria-pressed를 주고, 저장 실패 문구를 검색 영역 근처로 옮기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T20:25:50+09:00",
+          "claims": [
+            "규칙 5b 타이브레이크 7점·2점 차",
+            "규칙 22 서브 렛은 그 서브만 무효·다시 서브, 횟수 제한 없음",
+            "규칙 18 풋 폴트·규칙 19 서브 폴트(감점 근거)",
+            "규칙 5 듀스·어드밴티지"
+          ]
+        },
+        {
+          "id": "tw-natural-gut",
+          "url": "https://www.tennis-warehouse.com/learning_center/gear_guides/tennis_string/some_pros_and_cons_of_natural_gut_tennis_string.html",
+          "official": false,
+          "checkedAt": "2026-12-25T20:25:50+09:00",
+          "claims": [
+            "천연 거트 텐션·플레이감 유지가 좋음, 가장 비싼 스트링(판매처 자료, 공식 아님)",
+            "코팅이 습기 저항을 높인다는 설명(감점 근거)"
+          ]
+        }
+      ],
+      "reviewNotes": "데이터 파일 src/data/tennis-terms.ts는 이번 변경 범위 밖이지만 화면에 그대로 나오는 본문이라 검토 대상에 포함함. 레트 정의·앨리·베이스라인·서비스 라인·더블 폴트·그랜드 슬램 정의는 ITF 규칙과 모순 없음."
+    }
+  ],
+  "checkedAt": "2026-12-25T20:25:50+09:00",
+  "postReviewEdits": []
+}

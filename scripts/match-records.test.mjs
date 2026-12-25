@@ -70,3 +70,14 @@ test("the list is capped", () => {
   for (let i = 0; i < lib.MATCH_RECORDS_LIMIT + 5; i += 1) lib.saveMatchRecord(sample);
   assert.equal(lib.loadMatchRecords().length, lib.MATCH_RECORDS_LIMIT);
 });
+
+test("an even set count is a draw, not a loss, and a stored draw survives a reload", () => {
+  const set = (my, opp) => ({ setNumber: 1, myScore: my, opponentScore: opp });
+  assert.equal(lib.matchResultFromSets([set(6, 4), set(3, 6)]), "draw");
+  assert.equal(lib.matchResultFromSets([set(6, 4), set(3, 6), set(10, 8)]), "win");
+  assert.equal(lib.matchResultFromSets([set(4, 6)]), "loss");
+  assert.equal(lib.matchResultFromSets([]), "draw");
+  useMemoryStorage();
+  lib.saveMatchRecord({ ...sample, result: "draw" });
+  assert.equal(lib.loadMatchRecords()[0].result, "draw");
+});

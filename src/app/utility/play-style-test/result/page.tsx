@@ -19,7 +19,6 @@ import {
   Sparkles,
   Flame,
   Target as TargetIcon,
-  Star,
   CheckCircle,
   AlertCircle,
   ArrowRight
@@ -126,7 +125,7 @@ function PlayStyleResultContent() {
       try {
         await navigator.share({
           title: `나의 테니스 플레이 스타일: ${result.emoji} ${result.name}`,
-          text: `테니스프렌즈에서 테니스 플레이 스타일 테스트를 완료했습니다!`,
+          text: `테니스프렌즈 플레이 스타일 자기 점검 테스트 결과: ${result.name}`,
           url: window.location.href
         });
       } catch {
@@ -170,7 +169,7 @@ function PlayStyleResultContent() {
         <div className="container mx-auto max-w-7xl px-4 relative z-10">
           <Card className={`bg-gradient-to-br ${gradient} border-0 shadow-2xl overflow-hidden mb-12`}>
             <CardContent className="p-12 md:p-16 text-center text-white relative">
-              <div className="absolute inset-0 bg-black/10"></div>
+              <div className="absolute inset-0 bg-black/55"></div>
               <div className="relative z-10">
                 <div className="text-9xl mb-6 animate-bounce">{result.emoji}</div>
                 <div className={`w-24 h-24 bg-white/20 backdrop-blur-sm rounded-3xl flex items-center justify-center mx-auto mb-6 shadow-xl`}>
@@ -180,12 +179,22 @@ function PlayStyleResultContent() {
                   당신의 플레이 스타일은<br />
                   <span className="text-white drop-shadow-lg">{result.name}</span>입니다!
                 </h1>
-                <p className="text-xl md:text-2xl mb-8 opacity-95 leading-relaxed max-w-3xl mx-auto">
+                <p className="text-xl md:text-2xl mb-4 opacity-95 leading-relaxed max-w-3xl mx-auto">
                   {result.description}
                 </p>
+                <div className="mb-8 max-w-2xl mx-auto space-y-2 rounded-xl bg-black/55 px-5 py-4 text-left text-sm md:text-base leading-relaxed text-white">
+                  <p>
+                    14개 답변의 점수를 7개 유형별로 더해 가장 높은 유형을 골랐습니다. 실력이나 레벨 판정이 아니라 선택 습관을 돌아보는 참고 결과입니다.
+                  </p>
+                  <p>
+                    ATP 투어는 2022년 기사에서 TennisViz가 경기 데이터를 분석해 선수의 플레이 스타일을 분류한다고 소개했습니다(
+                    <a href="https://www.atptour.com/en/news/insights-playing-styles" target="_blank" rel="noopener noreferrer" className="font-semibold underline">ATP Tour 기사, 2022년 8월 5일</a>
+                    ). 이 결과는 그런 경기 데이터가 아니라 내 답만으로 계산한 것이라 같은 유형의 선수를 찾아 주지 않습니다.
+                  </p>
+                </div>
                 <div className="flex flex-wrap justify-center gap-3">
                   {result.keywords.map((keyword: string, index: number) => (
-                    <Badge key={index} className="bg-white/20 backdrop-blur-sm text-white border-2 border-white/30 px-4 py-2 text-sm font-semibold shadow-lg">
+                    <Badge key={index} className="bg-black/20 backdrop-blur-sm text-white border-2 border-white/30 px-4 py-2 text-sm font-semibold shadow-lg">
                       {keyword}
                     </Badge>
                   ))}
@@ -208,9 +217,12 @@ function PlayStyleResultContent() {
                     <Target className="h-6 w-6 text-white" />
                   </div>
                   <h3 className="text-2xl font-bold text-gray-900">
-                    플레이 스타일 분석
+                    {result.name} 유형 프로필
                   </h3>
                 </div>
+                <p className="-mt-4 mb-6 text-sm leading-6 text-gray-600">
+                  이 그래프는 {result.name} 유형에 대해 편집팀이 미리 정해 둔 1~5 단계 예시 값입니다. 내 답변으로 파워나 멘탈을 측정한 결과가 아닙니다.
+                </p>
                 <div className="h-80">
                   {isMounted ? (
                     <ResponsiveContainer width="100%" height="100%">
@@ -251,7 +263,7 @@ function PlayStyleResultContent() {
                     <Trophy className="h-6 w-6 text-white" />
                   </div>
                   <h3 className="text-2xl font-bold text-gray-900">
-                    강점 & 약점
+                    이 유형에서 자주 보이는 강점과 개선점
                   </h3>
                 </div>
                 <div className="space-y-8">
@@ -287,41 +299,6 @@ function PlayStyleResultContent() {
               </CardContent>
             </Card>
           </div>
-        </div>
-      </section>
-
-      {/* Similar Pro */}
-      <section className="py-12 md:py-20 bg-gradient-to-br from-gray-50 to-white">
-        <div className="container mx-auto max-w-7xl px-4">
-          <Card className="bg-white border-0 shadow-2xl hover:shadow-3xl transition-all duration-500 overflow-hidden relative group">
-            <div className={`absolute inset-0 bg-gradient-to-br ${gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500`}></div>
-            <CardContent className="p-12 relative z-10">
-              <div className="flex items-center gap-3 mb-8">
-                <div className={`w-12 h-12 bg-gradient-to-br ${gradient} rounded-xl flex items-center justify-center shadow-lg`}>
-                  <Star className="h-6 w-6 text-white" />
-                </div>
-                <h3 className="text-2xl font-bold text-gray-900">
-                  당신과 닮은 프로 선수
-                </h3>
-              </div>
-              <div className="flex flex-col md:flex-row items-center justify-center gap-8">
-                <div className={`w-32 h-32 bg-gradient-to-br ${gradient} rounded-3xl flex items-center justify-center shadow-xl text-6xl`}>
-                  🏆
-                </div>
-                <div className="text-center md:text-left">
-                  <h4 className="text-3xl font-extrabold text-gray-900 mb-3">
-                    {result.similarPro.name}
-                  </h4>
-                  <p className="text-xl text-gray-600 mb-2">
-                    {result.similarPro.country} • {result.similarPro.style}
-                  </p>
-                  <p className="text-gray-500 text-base">
-                    당신과 같은 플레이 스타일을 가진 프로 선수입니다
-                  </p>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
         </div>
       </section>
 
@@ -378,46 +355,6 @@ function PlayStyleResultContent() {
         </div>
       </section>
 
-      {/* Equipment Recommendations */}
-      <section className="py-12 md:py-20 bg-gradient-to-br from-gray-50 to-white">
-        <div className="container mx-auto max-w-7xl px-4">
-          <Card className="bg-white border-0 shadow-2xl hover:shadow-3xl transition-all duration-500 overflow-hidden relative group">
-            <div className={`absolute inset-0 bg-gradient-to-br ${gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500`}></div>
-            <CardContent className="p-12 relative z-10">
-              <div className="flex items-center gap-3 mb-8">
-                <div className={`w-12 h-12 bg-gradient-to-br ${gradient} rounded-xl flex items-center justify-center shadow-lg`}>
-                  <Target className="h-6 w-6 text-white" />
-                </div>
-                <h3 className="text-2xl font-bold text-gray-900">
-                  추천 장비
-                </h3>
-              </div>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-2xl p-6 hover:shadow-lg transition-all duration-300">
-                  <h4 className="font-bold text-gray-900 mb-4 text-lg">라켓</h4>
-                  <ul className="space-y-2">
-                    {result.equipment.racket.map((racket: string, index: number) => (
-                      <li key={index} className="flex items-center gap-2 text-gray-700 text-sm">
-                        <div className={`w-1.5 h-1.5 bg-gradient-to-r ${gradient} rounded-full`}></div>
-                        {racket}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-2xl p-6 hover:shadow-lg transition-all duration-300">
-                  <h4 className="font-bold text-gray-900 mb-4 text-lg">스트링</h4>
-                  <p className="text-gray-700 text-sm leading-relaxed">{result.equipment.string}</p>
-                </div>
-                <div className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-2xl p-6 hover:shadow-lg transition-all duration-300">
-                  <h4 className="font-bold text-gray-900 mb-4 text-lg">신발</h4>
-                  <p className="text-gray-700 text-sm leading-relaxed">{result.equipment.shoes}</p>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-        </div>
-      </section>
-
       {/* Quote */}
       <section className="py-12 md:py-20 bg-white">
         <div className="container mx-auto max-w-7xl px-4">
@@ -429,7 +366,7 @@ function PlayStyleResultContent() {
               <blockquote className="text-2xl md:text-3xl italic text-gray-900 mb-6 font-medium leading-relaxed max-w-3xl mx-auto">
                 "{result.quote}"
               </blockquote>
-              <p className="text-gray-600 text-lg">— {result.name}의 모토</p>
+              <p className="text-gray-600 text-lg">— {result.name} 유형에게 건네는 한 줄 메모</p>
             </CardContent>
           </Card>
         </div>
@@ -454,24 +391,24 @@ function PlayStyleResultContent() {
       </section>
 
       <UtilityResultLinks
-        title="스타일 결과를 다음 결정에 연결하기"
-        description="플레이 스타일 결과를 세팅, 컨디션, 레벨 선택으로 이어가세요."
+        title="결과를 다음 확인으로 이어 가기"
+        description="성향 결과와 별개로 레벨, 스트링, 장비는 각 도구에서 따로 확인해 보세요."
         source="play-style-test-result"
         links={[
           {
             href: '/utility/ntrp-test',
             title: 'NTRP 레벨 확인',
-            description: '목표를 정하기 전에 스타일 결과를 레벨 기준에 맞춰 봅니다.'
+            description: '성향 결과와 따로, 질문형 테스트로 NTRP 레벨을 가늠해 봅니다.'
           },
           {
             href: '/utility/string-tension',
             title: '스트링 텐션 조정',
-            description: '이 스타일에 필요한 파워, 스핀, 컨트롤에 맞춰 텐션을 조정합니다.'
+            description: '스트링 텐션을 고를 때 참고할 기준을 확인합니다.'
           },
           {
             href: '/utility/equipment-recommendation',
             title: '장비 추천 받기',
-            description: '스타일 프로필에 맞는 라켓과 스트링 조합을 확인합니다.'
+            description: '라켓과 스트링 후보를 고르는 질문형 도구로 이동합니다.'
           }
         ]}
       />

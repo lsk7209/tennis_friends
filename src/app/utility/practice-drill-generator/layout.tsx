@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { generatePageMetadata } from "@/lib/seo/metadata-helpers";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "맞춤 드릴 생성기",
+  title: "연습 드릴 생성기",
   description:
-    "목표와 레벨에 맞는 나만의 테니스 연습 드릴 세션을 자동으로 생성합니다. 포핸드, 서브, 풋워크 등 다양한 드릴을 제공합니다.",
+    "목표·난이도·파트너 유무로 고른 드릴 목록에서 무작위 순서로 골라 20~60분 연습 세션을 짭니다. 워밍업과 쿨다운 시간까지 선택한 시간에 맞춥니다.",
   alternates: { canonical: "https://tennisfrens.com/utility/practice-drill-generator" },
   path: "/utility/practice-drill-generator",
   type: "website",

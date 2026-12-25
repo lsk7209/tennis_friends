@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Shoe Wear Tracker",
-  description: "Shoe Wear Tracker — TennisFriends에서 제공하는 테니스 동호인 전용 도구입니다.",
+  title: "테니스화 마모 점검표",
+  description: "밑창 패턴, 쿠셔닝, 옆면 지지 세 부위를 직접 확인하고 코트에서 미끄러진 장면과 함께 날짜별로 적어 두는 테니스화 교체 점검표입니다.",
   alternates: {
     canonical: "https://tennisfrens.com/utility/shoe-wear-tracker",
   },
   openGraph: {
-    title: "Shoe Wear Tracker | TennisFriends",
-    description: "Shoe Wear Tracker — TennisFriends에서 제공하는 테니스 동호인 전용 도구입니다.",
+    title: "테니스화 마모 점검표 | TennisFriends",
+    description: "밑창 패턴, 쿠셔닝, 옆면 지지 세 부위를 직접 확인하고 코트에서 미끄러진 장면과 함께 날짜별로 적어 두는 테니스화 교체 점검표입니다.",
     url: "https://tennisfrens.com/utility/shoe-wear-tracker",
     type: "website",
     locale: "ko_KR",

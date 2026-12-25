@@ -1,20 +1,50 @@
 "use client";
 
-import { useMemo, useState } from 'react';
+import { useMemo, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
-import { BookOpen, Search, Star, StarOff, Volume2 } from 'lucide-react';
+import { BookOpen, Search, Star, StarOff } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import RelatedUtilitiesSection from '@/components/RelatedUtilitiesSection';
 import { tennisTerms } from '@/data/tennis-terms';
+import { safeStorageGet, safeStorageSet } from '@/lib/safe-storage';
+
+// 즐겨찾기는 이 브라우저의 localStorage에만 저장합니다(safe-storage 경유).
+const FAVORITES_KEY = 'tennisfriends:dictionary-favorites:v1';
+const favoriteListeners = new Set<() => void>();
+
+function subscribeFavorites(listener: () => void) {
+  favoriteListeners.add(listener);
+  const onStorage = (event: StorageEvent) => {
+    if (event.key === FAVORITES_KEY) listener();
+  };
+  window.addEventListener('storage', onStorage);
+  return () => {
+    favoriteListeners.delete(listener);
+    window.removeEventListener('storage', onStorage);
+  };
+}
+
+function parseFavorites(raw: string | null): string[] {
+  if (!raw) return [];
+  try {
+    const parsed: unknown = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed.filter((id): id is string => typeof id === 'string') : [];
+  } catch {
+    return [];
+  }
+}
 
 
 export default function TennisDictionaryPage() {
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState('전체');
-  const [favorites, setFavorites] = useState<string[]>([]);
+  // 서버 렌더링과 하이드레이션 중에는 null이라 저장 목록은 브라우저에서만 읽습니다.
+  const favoritesRaw = useSyncExternalStore(subscribeFavorites, () => safeStorageGet(FAVORITES_KEY), () => null);
+  const favorites = useMemo(() => parseFavorites(favoritesRaw), [favoritesRaw]);
+  const [saveFailed, setSaveFailed] = useState(false);
 
   const categories = useMemo(() => ['전체', ...Array.from(new Set(tennisTerms.map((term) => term.category)))], []);
 
@@ -30,15 +60,10 @@ export default function TennisDictionaryPage() {
   }, [category, query]);
 
   const toggleFavorite = (id: string) => {
-    setFavorites((prev) => (prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]));
-  };
-
-  const speak = (text: string) => {
-    if ('speechSynthesis' in window) {
-      const utterance = new SpeechSynthesisUtterance(text);
-      utterance.lang = 'en-US';
-      window.speechSynthesis.speak(utterance);
-    }
+    const next = favorites.includes(id) ? favorites.filter((item) => item !== id) : [...favorites, id];
+    const ok = safeStorageSet(FAVORITES_KEY, JSON.stringify(next));
+    setSaveFailed(!ok);
+    if (ok) favoriteListeners.forEach((listener) => listener());
   };
 
   return (
@@ -48,8 +73,8 @@ export default function TennisDictionaryPage() {
           <Badge className="bg-white/15 text-white hover:bg-white/15">테니스 용어 사전</Badge>
           <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">자주 헷갈리는 테니스 용어를 빠르게 찾기</h1>
           <p className="mt-4 max-w-3xl text-lg leading-8 text-emerald-50">
-            경기 중 자주 듣는 표현과 기술 용어를 검색하고, 카테고리별로 정리해 볼 수 있습니다.
-            입문자도 의미를 바로 이해할 수 있도록 정의와 예시를 함께 보여줍니다.
+            경기 중 자주 듣는 표현과 기술 용어 {tennisTerms.length}개를 검색하거나 분류별로 골라 볼 수 있습니다.
+            용어마다 뜻과 예문, 관련 용어를 보여 주며, 별표를 누른 용어는 이 브라우저에 즐겨찾기로 저장됩니다.
           </p>
         </section>
 
@@ -69,6 +94,9 @@ export default function TennisDictionaryPage() {
               </div>
             </div>
             <p className="mt-4 text-sm text-slate-500">총 {tennisTerms.length}개 용어 중 {filteredTerms.length}개 표시</p>
+            <p className="mt-2 text-sm text-slate-600">
+              점수·서브 규칙은 국제테니스연맹(ITF)의 <a href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf" target="_blank" rel="noopener noreferrer" className="font-semibold text-emerald-700 underline">2026 테니스 규칙(영문 PDF)</a>이 기준입니다. 예를 들어 6-6 타이브레이크는 7점을 먼저 따고 2점 차가 나야 끝나고(규칙 5), 서브 렛은 횟수 제한 없이 그 서브만 다시 넣습니다(규칙 22). 클럽 대회 규정이 따로 있으면 그쪽을 따르세요.
+            </p>
             <p className="mt-2 text-sm text-slate-600">
               외운 용어를 확인하려면 <Link href="/utility/tennis-terms-quiz" className="font-semibold text-emerald-700 underline">테니스 용어 퀴즈</Link>를 풀어 보세요. 설명만 보고 용어를 맞히는 10문제가 매번 새로 나옵니다.
             </p>
@@ -96,12 +124,13 @@ export default function TennisDictionaryPage() {
                       <p className="mt-3 leading-7 text-slate-600">{term.definition}</p>
                     </div>
                     <div className="flex items-center gap-2">
-                      {term.pronunciation && (
-                        <Button variant="ghost" size="icon" onClick={() => speak(term.term)}>
-                          <Volume2 className="h-4 w-4" />
-                        </Button>
-                      )}
-                      <Button variant="ghost" size="icon" onClick={() => toggleFavorite(term.id)}>
+                      <Button
+                        variant="ghost"
+                        size="icon"
+                        onClick={() => toggleFavorite(term.id)}
+                        aria-pressed={favorites.includes(term.id)}
+                        aria-label={favorites.includes(term.id) ? `${term.term} 즐겨찾기 해제` : `${term.term} 즐겨찾기 추가`}
+                      >
                         {favorites.includes(term.id) ? <Star className="h-4 w-4 fill-amber-400 text-amber-400" /> : <StarOff className="h-4 w-4" />}
                       </Button>
                     </div>
@@ -135,6 +164,10 @@ export default function TennisDictionaryPage() {
           )}
         </div>
 
+        {saveFailed && (
+          <p role="alert" className="mt-6 text-sm text-rose-600">이 브라우저가 저장소 사용을 막고 있어 즐겨찾기를 저장하지 못했습니다.</p>
+        )}
+
         {favorites.length > 0 && (
           <Card className="mt-8 border-amber-200 bg-amber-50">
             <CardContent className="p-6">
@@ -142,6 +175,7 @@ export default function TennisDictionaryPage() {
                 <BookOpen className="h-5 w-5 text-amber-600" />
                 <p className="font-semibold text-amber-900">즐겨찾기 용어</p>
               </div>
+              <p className="mt-2 text-sm text-amber-900">이 기기의 이 브라우저에만 저장됩니다. 브라우저 데이터를 지우거나 다른 기기에서 열면 보이지 않습니다.</p>
               <div className="mt-4 flex flex-wrap gap-2">
                 {favorites.map((id) => {
                   const term = tennisTerms.find((item) => item.id === id);

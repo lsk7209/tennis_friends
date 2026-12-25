@@ -1,0 +1,92 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T20:53:17+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/play-style-test/test, /utility/play-style-test/result (결과 히어로 오버레이 bg-black/10→bg-black/55, 테스트 부제 text-purple-50→text-white drop-shadow 수정 후 델타 재검토)",
+  "sourceAccess": "ATP Tour 'INSIGHTS: Playing Styles Explained'(https://www.atptour.com/en/news/insights-playing-styles)는 이번 수정이 그 문장을 건드리지 않아 Q5에서 WebFetch로 읽은 확인(checkedAt 2026-12-25T20:50:37+09:00)을 그대로 이어 씀. 코드: git diff로 test/page.tsx·result/page.tsx 전체 변경을 다시 읽어 Q5 설명 + 이번 두 줄 변경 외 차이가 없음을 확인(playStyleTest.ts는 Q4·Q5 이전 시각 이후 수정 없음). 대비: node_modules/tailwindcss/theme.css의 v4 oklch 값을 sRGB로 변환해 WCAG 상대휘도·대비비를 python 표준입력 스크립트로 계산(파일 쓰지 않음). 결과 히어로는 유형 그라데이션 각 정지색 → bg-black/55 → (안내 상자 bg-black/55 / 배지 bg-white/20) 순으로 합성, 그라데이션 위치는 to-br 공식 t = x/2W + y/2H로 요소 자리를 어림함. 테스트 히어로는 purple-600→pink-600→indigo-600(oklab 보간) → 흰색 10% blur 원 겹침 여부로 계산. public/grid.svg(흰 선 45%×opacity-10, 1px)는 영향 미미해 제외. 열지 못한 출처 없음.",
+  "items": [
+    {
+      "route": "/utility/play-style-test/test",
+      "contentHash": "990b8522f1159969191b613bf72431bc47dab3e9b634b7657585697b3be4cd68",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "부제가 text-white가 되어 데스크톱(장식 원 밖)에서는 그라데이션 어디서나 4.54~4.95:1로 AA 4.5:1을 넘는다(이전 purple-50은 pink-600 위 4.28:1).",
+        "ATP 안내 문장은 TennisViz 분류·2022년 8월 5일 기사로 원문과 맞고, bg-black/45 상자 안 흰 글씨라 장식 원이 겹쳐도 9.8:1 이상이다.",
+        "diff상 이번 변경은 부제 클래스 한 곳뿐이고 세션 저장(safe-storage session)·대체 ID·문구 수정 등 이전 내용은 그대로다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "테스트 팁 / 문항 진행",
+          "reason": "(이전 리뷰 유지) 이전 질문으로 돌아가 답을 고칠 수 없다.",
+          "fix": "'이전 질문' 버튼으로 마지막 답을 지울 수 있게 할 것."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "테스트 팁",
+          "reason": "(이전 리뷰 유지) 보기와 유형의 연결 설명이나 랜딩 채점 설명 링크가 테스트 화면에 없다.",
+          "fix": "팁에 /utility/play-style-test#how-it-works 링크를 넣을 것."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "질문 5와 14, 질문 6과 8, 질문 2 보기",
+          "reason": "(이전 리뷰 유지) 질문 5·14는 보기까지 같고 6·8도 거의 같으며, '더 강하게 밀어붙인다'와 '더 공격적으로 밀어붙인다'가 다른 유형으로 간다.",
+          "fix": "질문 14를 다른 장면으로 바꾸고 질문 2 보기를 위치가 드러나는 말로 바꿀 것."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "h1 아래 부제 '14개 질문에 답하면 7가지 유형 중…'(text-white text-base md:text-lg font-medium drop-shadow)",
+          "reason": "개선됐지만 아직 모바일에서 기준 미달이다. 모바일(폭 360~390px)에서는 오른쪽 위 w-96 h-96 bg-white/10 blur 원이 히어로 위쪽 전체를 덮고 부제가 그 안(위에서 약 120~190px)에 있어, 흰 글씨 대비가 그라데이션 위치에 따라 4.27~4.39:1(pink-600 지점 4.27:1)로 일반 글씨 기준 4.5:1에 못 미친다. Tailwind v4 drop-shadow는 검정 6~10% 그림자라 대비를 의미 있게 올리지 못한다.",
+          "fix": "부제를 ATP 안내와 같은 bg-black/45 상자에 함께 넣거나, 히어로에 bg-black/15 이상 오버레이를 깔거나, 장식 원을 부제 뒤에서 치우거나(예: 모바일에서 hidden) 그라데이션 가운데 색을 pink-700으로 어둡게 할 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-playing-styles",
+          "url": "https://www.atptour.com/en/news/insights-playing-styles",
+          "official": true,
+          "checkedAt": "2026-12-25T20:50:37+09:00",
+          "claims": [
+            "게시일 2022-08-05(ATP Staff) — 페이지의 '2022년 기사', '2022년 8월 5일'",
+            "부제: TennisViz가 ATP 선수의 플레이 스타일을 분류 — 페이지의 'TennisViz가 … 분류한다고 소개'",
+            "AI가 포인트 유형·마무리 방식·공격/수비 샷 비율·서브 속도 등 데이터를 분석 — '경기 데이터를 분석해'"
+          ]
+        },
+        {
+          "id": "repo-test-page",
+          "url": "file:///home/claude/tennis_friends/src/app/utility/play-style-test/test/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-25T20:53:17+09:00",
+          "claims": [
+            "히어로 bg-gradient-to-br from-purple-600 via-pink-600 to-indigo-600, absolute top-0 right-0 / bottom-0 left-0 w-96 h-96 bg-white/10 blur-3xl 원 2개",
+            "부제 p: text-white text-base md:text-lg font-medium drop-shadow(상자 없음)",
+            "ATP 안내 p: inline-block rounded-lg bg-black/45 px-4 py-2 text-sm text-white",
+            "calculatePlayStyle 결과로 이동, 답 외 데이터 사용 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "대비 수치(Tailwind v4 oklch→sRGB): 흰 글씨 vs purple-600 5.53, pink-600 4.54, indigo-600 6.44, 그라데이션 중간 4.72~4.95; 흰색 10% 원 겹침 시 4.27~4.39(purple-600 쪽 4.96, indigo-600 쪽 5.36). h1(30~36px 굵게, 큰 글씨 3:1 기준)은 원이 겹쳐도 4.27:1 이상으로 통과.",
+        "접근성 −1은 Q5와 같은 위치·같은 기준이며 정도가 줄었다(최저 3.82→4.27). 하한 4 충족.",
+        "noindex 레이아웃 유지 확인."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T20:53:17+09:00",
+  "postReviewEdits": []
+}

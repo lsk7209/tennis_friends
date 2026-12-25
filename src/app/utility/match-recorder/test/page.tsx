@@ -12,7 +12,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Checkbox } from '@/components/ui/checkbox';
 import {ArrowLeft, Plus, Minus, Trophy, Users, Target, Save, CheckCircle} from 'lucide-react';
 import SavedMatchRecords from '@/components/match-recorder/SavedMatchRecords';
-import { saveMatchRecord } from '@/lib/match-records';
+import { matchResultFromSets, saveMatchRecord, type MatchResult } from '@/lib/match-records';
 
 interface MatchData {
   date: string;
@@ -24,7 +24,7 @@ interface MatchData {
     myScore: number;
     opponentScore: number;
   }>;
-  result: 'win' | 'loss';
+  result: MatchResult;
   duration: string;
   weather: string;
   notes: string;
@@ -45,7 +45,7 @@ const createEmptyMatch = (): MatchData => ({
   sets: [
     { setNumber: 1, myScore: 0, opponentScore: 0 }
   ],
-  result: 'win',
+  result: 'draw',
   duration: '',
   weather: '',
   notes: '',
@@ -83,7 +83,9 @@ export default function MatchRecorderTest() {
   const removeSet = (setIndex: number) => {
     setMatchData(prev => ({
       ...prev,
-      sets: prev.sets.filter((_, index) => index !== setIndex)
+      sets: prev.sets
+        .filter((_, index) => index !== setIndex)
+        .map((set, index) => ({ ...set, setNumber: index + 1 }))
     }));
   };
 
@@ -91,7 +93,7 @@ export default function MatchRecorderTest() {
     setMatchData(prev => ({
       ...prev,
       sets: prev.sets.map((set, index) =>
-        index === setIndex ? { ...set, [field]: value } : set
+        index === setIndex ? { ...set, [field]: Number.isFinite(value) ? Math.max(0, Math.floor(value)) : 0 } : set
       )
     }));
   };
@@ -105,10 +107,14 @@ export default function MatchRecorderTest() {
     }));
   };
 
-  const calculateResult = () => {
-    const wonSets = matchData.sets.filter(set => set.myScore > set.opponentScore).length;
-    const lostSets = matchData.sets.filter(set => set.myScore < set.opponentScore).length;
-    return wonSets > lostSets ? 'win' : 'loss';
+  // 세트 수가 같으면 패배가 아니라 '승패 미정'(draw)으로 저장합니다.
+  const calculateResult = (): MatchResult => matchResultFromSets(matchData.sets);
+
+  const resultLabel: Record<MatchResult, string> = { win: '승리', loss: '패배', draw: '승패 미정' };
+  const resultStyle: Record<MatchResult, string> = {
+    win: 'bg-green-100 text-green-800',
+    loss: 'bg-red-100 text-red-800',
+    draw: 'bg-slate-100 text-slate-800',
   };
 
   const handleSubmit = () => {
@@ -219,7 +225,7 @@ export default function MatchRecorderTest() {
                 <div>
                   <Label htmlFor="courtType">코트 타입</Label>
                   <Select value={matchData.courtType} onValueChange={(value) => setMatchData(prev => ({ ...prev, courtType: value }))}>
-                    <SelectTrigger className="mt-1">
+                    <SelectTrigger id="courtType" className="mt-1">
                       <SelectValue placeholder="코트 타입을 선택하세요" />
                     </SelectTrigger>
                     <SelectContent>
@@ -233,7 +239,7 @@ export default function MatchRecorderTest() {
                 <div>
                   <Label htmlFor="matchType">경기 타입</Label>
                   <Select value={matchData.matchType} onValueChange={(value) => setMatchData(prev => ({ ...prev, matchType: value }))}>
-                    <SelectTrigger className="mt-1">
+                    <SelectTrigger id="matchType" className="mt-1">
                       <SelectValue placeholder="경기 타입을 선택하세요" />
                     </SelectTrigger>
                     <SelectContent>
@@ -278,11 +284,14 @@ export default function MatchRecorderTest() {
                       {set.setNumber}세트
                     </div>
                     <div className="flex items-center gap-2">
-                      <Label className="text-sm">내 점수</Label>
+                      <Label htmlFor={`set-${index}-my`} className="text-sm">내 점수</Label>
                       <Input
+                        id={`set-${index}-my`}
+                        aria-label={`${set.setNumber}세트 내 게임 수`}
                         type="number"
                         min="0"
-                        max="7"
+                        step="1"
+                        inputMode="numeric"
                         value={set.myScore}
                         onChange={(e) => updateSet(index, 'myScore', parseInt(e.target.value) || 0)}
                         className="w-16 text-center"
@@ -290,11 +299,14 @@ export default function MatchRecorderTest() {
                     </div>
                     <div className="text-2xl font-bold text-gray-400">-</div>
                     <div className="flex items-center gap-2">
-                      <Label className="text-sm">상대 점수</Label>
+                      <Label htmlFor={`set-${index}-opp`} className="text-sm">상대 점수</Label>
                       <Input
+                        id={`set-${index}-opp`}
+                        aria-label={`${set.setNumber}세트 상대 게임 수`}
                         type="number"
                         min="0"
-                        max="7"
+                        step="1"
+                        inputMode="numeric"
                         value={set.opponentScore}
                         onChange={(e) => updateSet(index, 'opponentScore', parseInt(e.target.value) || 0)}
                         className="w-16 text-center"
@@ -306,8 +318,9 @@ export default function MatchRecorderTest() {
                         size="sm"
                         onClick={() => removeSet(index)}
                         className="ml-auto"
+                        aria-label={`${set.setNumber}세트 삭제`}
                       >
-                        <Minus className="w-4 h-4" />
+                        <Minus className="w-4 h-4" aria-hidden="true" />
                       </Button>
                     )}
                   </div>
@@ -327,11 +340,14 @@ export default function MatchRecorderTest() {
                   <span className="text-lg font-bold text-amber-600">{getScoreDisplay()}</span>
                 </div>
                 <div className="flex items-center justify-between mt-2">
-                  <span className="font-medium">예상 결과:</span>
-                  <Badge className={calculateResult() === 'win' ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'}>
-                    {calculateResult() === 'win' ? '승리' : '패배'}
+                  <span className="font-medium">세트 수 기준 결과:</span>
+                  <Badge className={resultStyle[calculateResult()]}>
+                    {resultLabel[calculateResult()]}
                   </Badge>
                 </div>
+                <p className="mt-3 text-sm leading-6 text-gray-600 dark:text-gray-300">
+                  결과는 이긴 세트 수와 진 세트 수만 비교해 정합니다. 세트 수가 같으면(예: 1-1에서 중단) &lsquo;승패 미정&rsquo;으로 저장되고, 게임 수가 같은 세트는 어느 쪽 세트로도 세지 않습니다. 3세트 대신 10점 매치 타이브레이크를 했다면 한 세트 줄에 점수(예: 10-8)를 넣으세요. 짧은 세트(4게임)나 노애드로 친 경기도 게임 수를 그대로 적으면 됩니다. 게임 수는 0 이상의 정수만 받으며, 음수를 넣으면 0으로 바뀝니다. 세트를 지우면 남은 세트 번호를 1세트부터 다시 매깁니다. 스코어가 실제 규칙에 맞는지는 검사하지 않습니다.
+                </p>
               </div>
 
               <div className="flex gap-4">
@@ -370,7 +386,7 @@ export default function MatchRecorderTest() {
                 <div>
                   <Label htmlFor="weather">날씨</Label>
                   <Select value={matchData.weather} onValueChange={(value) => setMatchData(prev => ({ ...prev, weather: value }))}>
-                    <SelectTrigger className="mt-1">
+                    <SelectTrigger id="weather" className="mt-1">
                       <SelectValue placeholder="날씨를 선택하세요" />
                     </SelectTrigger>
                     <SelectContent>
