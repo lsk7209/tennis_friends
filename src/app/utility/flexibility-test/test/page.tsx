@@ -5,175 +5,109 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { Input } from '@/components/ui/input';
-import { Label } from '@/components/ui/label';
-import { Progress } from '@/components/ui/progress';
-import {ArrowLeft, Activity, CheckCircle, TrendingUp, Award, ArrowRight, RefreshCw} from 'lucide-react';
+import {ArrowLeft, Activity, AlertTriangle, CheckCircle, ArrowRight, RefreshCw} from 'lucide-react';
 
-interface FlexibilityData {
-  shoulderRotation: number;
-  elbowFlexion: number;
-  wristFlexion: number;
-  wristExtension: number;
-  waistRotation: number;
-  hipFlexion: number;
+type Feel = 'easy' | 'tight' | 'pain';
+
+interface MovementItem {
+  key: string;
+  title: string;
+  instruction: string;
+  sideNote: string;
 }
 
-interface TestResult {
-  joint: string;
-  score: number;
-  status: 'excellent' | 'good' | 'fair' | 'poor';
-  recommendation: string;
-  exercises: string[];
+interface MovementRecord {
+  feel: Feel | null;
+  sideDifference: boolean;
 }
+
+const MAYO_STRETCH_URL = 'https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931';
+const AHA_URL = 'https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down';
+const AAOS_SAFE_URL = 'https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise';
+const NHS_SPRAINS_URL = 'https://www.nhs.uk/conditions/sprains-and-strains/';
+
+const movements: MovementItem[] = [
+  {
+    key: 'shoulder',
+    title: '어깨: 등 뒤에서 두 손 모으기',
+    instruction: '선 자세에서 한 손은 어깨 위로 넘겨 등 뒤로, 다른 손은 허리 뒤로 올려 두 손을 천천히 가깝게 모읍니다. 닿지 않아도 괜찮습니다.',
+    sideNote: '위아래 손을 바꿔서 한 번 더 해 봅니다.',
+  },
+  {
+    key: 'trunk',
+    title: '몸통 회전: 앉아서 상체 돌리기',
+    instruction: '의자에 앉아 두 발을 바닥에 붙이고 골반을 정면에 고정한 채, 팔짱을 끼고 상체를 한쪽으로 천천히 돌립니다.',
+    sideNote: '왼쪽과 오른쪽을 따로 해 봅니다.',
+  },
+  {
+    key: 'hip',
+    title: '고관절: 누워서 무릎 당기기',
+    instruction: '바닥에 누워 한쪽 무릎을 두 손으로 잡고 가슴 쪽으로 천천히 당깁니다. 반대 다리는 바닥에 편하게 둡니다.',
+    sideNote: '양쪽 다리를 번갈아 해 봅니다.',
+  },
+  {
+    key: 'hamstring',
+    title: '햄스트링: 누워서 다리 곧게 들기',
+    instruction: '바닥에 누워 한 다리의 무릎을 편 채 천천히 들어 올립니다. 허벅지 뒤가 당기기 시작하는 곳에서 멈춥니다.',
+    sideNote: '양쪽 다리를 번갈아 해 봅니다.',
+  },
+  {
+    key: 'calf',
+    title: '종아리: 벽 짚고 늘리기',
+    instruction: '벽을 짚고 한 발을 뒤로 뻗어 뒤꿈치를 바닥에 붙인 채 앞 무릎을 천천히 굽혀 종아리를 늘립니다.',
+    sideNote: '양쪽 다리를 번갈아 해 봅니다.',
+  },
+];
+
+const feelOptions: { value: Feel; label: string }[] = [
+  { value: 'easy', label: '편하게 됨' },
+  { value: 'tight', label: '끝에서 당기거나 뻐근함' },
+  { value: 'pain', label: '통증이 있어 멈춤' },
+];
+
+const feelGuide: Record<Feel, { badge: string; className: string; next: string }> = {
+  easy: {
+    badge: '편하게 됨',
+    className: 'bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300',
+    next: '오늘 느낌을 메모해 두고, 다음에 같은 방법으로 해 봤을 때와 비교하세요.',
+  },
+  tight: {
+    badge: '끝에서 당김',
+    className: 'bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-300',
+    next: '운동 뒤 몸이 따뜻할 때 이 부위 스트레칭을 반동 없이, 강하지만 아프지 않게 10~30초씩 해 보세요(AHA 안내). 달라졌는지는 같은 방법으로 다시 해 보며 직접 확인합니다.',
+  },
+  pain: {
+    badge: '통증',
+    className: 'bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-300',
+    next: '이 동작은 오늘 더 하지 마세요. 위의 진료 안내를 확인하세요.',
+  },
+};
+
+const emptyRecords = (): Record<string, MovementRecord> =>
+  Object.fromEntries(movements.map((m) => [m.key, { feel: null, sideDifference: false }]));
 
 export default function FlexibilityTestPage() {
   const [currentStep, setCurrentStep] = useState(1);
-  const [flexibilityData, setFlexibilityData] = useState<FlexibilityData>({
-    shoulderRotation: 0,
-    elbowFlexion: 0,
-    wristFlexion: 0,
-    wristExtension: 0,
-    waistRotation: 0,
-    hipFlexion: 0
-  });
+  const [records, setRecords] = useState<Record<string, MovementRecord>>(emptyRecords);
 
-  const [results, setResults] = useState<TestResult[]>([]);
-  const [overallScore, setOverallScore] = useState(0);
-
-  const testItems = [
-    {
-      key: 'shoulderRotation' as keyof FlexibilityData,
-      title: '어깨 회전 범위',
-      description: '팔을 앞으로 뻗은 상태에서 등 뒤로 얼마나 회전할 수 있나요?',
-      unit: 'cm',
-      instruction: '벽에 기대서 팔을 앞으로 뻗고, 반대쪽 손으로 등 뒤까지 닿는 거리를 측정하세요.',
-      excellent: { min: 15, max: 25 },
-      good: { min: 10, max: 15 },
-      fair: { min: 5, max: 10 }
-    },
-    {
-      key: 'elbowFlexion' as keyof FlexibilityData,
-      title: '팔꿈치 굴곡 범위',
-      description: '팔꿈치를 구부렸을 때의 각도를 측정하세요.',
-      unit: '도',
-      instruction: '팔을 앞으로 뻗고 팔꿈치를 90도로 구부렸을 때 추가로 더 구부릴 수 있는 각도를 측정하세요.',
-      excellent: { min: 150, max: 180 },
-      good: { min: 130, max: 150 },
-      fair: { min: 110, max: 130 }
-    },
-    {
-      key: 'wristFlexion' as keyof FlexibilityData,
-      title: '손목 굴곡 범위',
-      description: '손목을 아래로 굽힐 수 있는 범위를 측정하세요.',
-      unit: '도',
-      instruction: '팔을 곧게 펴고 손목을 아래로 최대한 굽힌 각도를 측정하세요.',
-      excellent: { min: 70, max: 90 },
-      good: { min: 50, max: 70 },
-      fair: { min: 30, max: 50 }
-    },
-    {
-      key: 'wristExtension' as keyof FlexibilityData,
-      title: '손목 신전 범위',
-      description: '손목을 위로 젖힐 수 있는 범위를 측정하세요.',
-      unit: '도',
-      instruction: '팔을 곧게 펴고 손목을 위로 최대한 젖힌 각도를 측정하세요.',
-      excellent: { min: 60, max: 80 },
-      good: { min: 40, max: 60 },
-      fair: { min: 20, max: 40 }
-    },
-    {
-      key: 'waistRotation' as keyof FlexibilityData,
-      title: '허리 회전 범위',
-      description: '허리의 회전 범위를 측정하세요.',
-      unit: '도',
-      instruction: '앉은 자세에서 상체를 고정한 상태로 허리를 회전할 수 있는 각도를 측정하세요.',
-      excellent: { min: 60, max: 90 },
-      good: { min: 40, max: 60 },
-      fair: { min: 20, max: 40 }
-    },
-    {
-      key: 'hipFlexion' as keyof FlexibilityData,
-      title: '고관절 굴곡 범위',
-      description: '다리를 앞으로 들어올릴 수 있는 범위를 측정하세요.',
-      unit: '도',
-      instruction: '누운 자세에서 한 다리를 들어올렸을 때 지면과 다리의 각도를 측정하세요.',
-      excellent: { min: 80, max: 110 },
-      good: { min: 60, max: 80 },
-      fair: { min: 40, max: 60 }
-    }
-  ];
-
-  const updateValue = (key: keyof FlexibilityData, value: number) => {
-    setFlexibilityData(prev => ({
-      ...prev,
-      [key]: value
-    }));
+  const setFeel = (key: string, feel: Feel) => {
+    setRecords((prev) => ({ ...prev, [key]: { ...prev[key], feel } }));
   };
 
-  const calculateResult = (item: typeof testItems[0], value: number): TestResult => {
-    const ranges = item.excellent;
-    let status: 'excellent' | 'good' | 'fair' | 'poor' = 'poor';
-    let recommendation = '';
-    let exercises: string[] = [];
-
-    if (value >= ranges.min && value <= ranges.max) {
-      status = 'excellent';
-      recommendation = '탁월한 유연성을 가지고 있습니다!';
-      exercises = ['현재 수준 유지하기', '고급 스트레칭 연습'];
-    } else if (value >= (ranges.min * 0.8) && value < ranges.min) {
-      status = 'good';
-      recommendation = '좋은 유연성을 가지고 있습니다.';
-      exercises = ['기본 스트레칭 유지', '가벼운 유연성 운동'];
-    } else if (value >= (ranges.min * 0.6) && value < (ranges.min * 0.8)) {
-      status = 'fair';
-      recommendation = '보통 수준의 유연성입니다. 개선이 필요합니다.';
-      exercises = ['매일 스트레칭 하기', '요가나 필라테스 시작'];
-    } else {
-      status = 'poor';
-      recommendation = '유연성 개선이 시급합니다.';
-      exercises = ['전문가 상담 받기', '체계적인 스트레칭 프로그램', '정기적인 유연성 테스트'];
-    }
-
-    return {
-      joint: item.title,
-      score: value,
-      status,
-      recommendation,
-      exercises
-    };
+  const toggleSide = (key: string) => {
+    setRecords((prev) => ({ ...prev, [key]: { ...prev[key], sideDifference: !prev[key].sideDifference } }));
   };
 
-  const calculateOverallScore = () => {
-    const allResults = testItems.map(item => calculateResult(item, flexibilityData[item.key]));
-    setResults(allResults);
-
-    const averageScore = allResults.reduce((sum, result) => {
-      const scoreValue = result.status === 'excellent' ? 4 : result.status === 'good' ? 3 : result.status === 'fair' ? 2 : 1;
-      return sum + scoreValue;
-    }, 0) / allResults.length;
-
-    setOverallScore(Math.round(averageScore * 25)); // 0-100 점수로 변환
+  const allAnswered = movements.every((m) => records[m.key].feel !== null);
+  const counts = {
+    easy: movements.filter((m) => records[m.key].feel === 'easy').length,
+    tight: movements.filter((m) => records[m.key].feel === 'tight').length,
+    pain: movements.filter((m) => records[m.key].feel === 'pain').length,
   };
-
-  const getOverallAssessment = () => {
-    if (overallScore >= 80) return { level: '탁월', color: 'text-green-600', bg: 'bg-green-100' };
-    if (overallScore >= 60) return { level: '좋음', color: 'text-blue-600', bg: 'bg-blue-100' };
-    if (overallScore >= 40) return { level: '보통', color: 'text-yellow-600', bg: 'bg-yellow-100' };
-    return { level: '개선 필요', color: 'text-red-600', bg: 'bg-red-100' };
-  };
+  const sideCount = movements.filter((m) => records[m.key].sideDifference).length;
 
   const resetTest = () => {
-    setFlexibilityData({
-      shoulderRotation: 0,
-      elbowFlexion: 0,
-      wristFlexion: 0,
-      wristExtension: 0,
-      waistRotation: 0,
-      hipFlexion: 0
-    });
-    setResults([]);
-    setOverallScore(0);
+    setRecords(emptyRecords());
     setCurrentStep(1);
   };
 
@@ -187,17 +121,17 @@ export default function FlexibilityTestPage() {
             유연성 테스트로 돌아가기
           </Link>
           <h1 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">
-            테니스 유연성 테스트
+            테니스 유연성 셀프 체크
           </h1>
           <p className="text-gray-600 dark:text-gray-300">
-            각 관절의 가동범위를 측정하여 테니스에 최적화된 유연성을 평가합니다
+            다섯 가지 움직임을 직접 해 보고 느낌을 고르면, 그 결과를 한눈에 정리해 줍니다. 점수나 등급, 각도 기준은 없으며 의학적 진단이 아닙니다. 입력한 내용은 저장되지 않습니다.
           </p>
         </div>
 
         {/* Progress Indicator */}
         <div className="mb-8">
           <div className="flex items-center justify-between mb-4">
-            {['측정하기', '결과보기'].map((step, index) => (
+            {['동작 해 보기', '기록 보기'].map((step, index) => (
               <div key={index} className="flex items-center">
                 <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-medium ${
                   currentStep > index + 1
@@ -219,161 +153,187 @@ export default function FlexibilityTestPage() {
           </div>
         </div>
 
-        {/* Step 1: Input Form */}
+        {/* Step 1: Movements */}
         {currentStep === 1 && (
           <div className="space-y-6">
             <Card className="bg-white dark:bg-gray-800 border-gray-200 dark:border-gray-700">
               <CardHeader>
                 <CardTitle className="flex items-center gap-2">
                   <Activity className="w-5 h-5" />
-                  유연성 측정하기
+                  시작 전에
                 </CardTitle>
               </CardHeader>
-              <CardContent>
-                <p className="text-gray-600 dark:text-gray-300 mb-6">
-                  각 항목에 대해 측정값을 입력해주세요. 정확한 측정을 위해 도움닫기(앱이나 측정 도구)를 사용하세요.
+              <CardContent className="space-y-2 text-gray-600 dark:text-gray-300">
+                <p>
+                  Mayo Clinic은 스트레칭을 워밍업으로 여기지 말고, 먼저 5~10분 가볍게 걷거나 뛰어 몸을 데운 뒤 늘리라고 안내합니다. 각 동작은 반동 없이 천천히 하고, 아프면 바로 멈춥니다.{' '}
+                  <a href={MAYO_STRETCH_URL} target="_blank" rel="noopener noreferrer" className="text-teal-700 underline">
+                    Mayo Clinic 원문
+                  </a>
                 </p>
+                <p>동작 구성과 세 가지 느낌 선택지는 TennisFriends 편집 기준입니다.</p>
               </CardContent>
             </Card>
 
-            {testItems.map((item, index) => (
-              <Card key={index} className="bg-white dark:bg-gray-800 border-gray-200 dark:border-gray-700">
+            {movements.map((item) => (
+              <Card key={item.key} className="bg-white dark:bg-gray-800 border-gray-200 dark:border-gray-700">
                 <CardContent className="p-6">
-                  <div className="mb-4">
-                    <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-2">
-                      {item.title}
-                    </h3>
-                    <p className="text-gray-600 dark:text-gray-300 mb-3">
-                      {item.description}
+                  <h2 className="text-lg font-bold text-gray-900 dark:text-white mb-2">
+                    {item.title}
+                  </h2>
+                  <div className="bg-teal-50 dark:bg-teal-950 p-3 rounded-lg mb-4">
+                    <p className="text-sm text-teal-800 dark:text-teal-200">
+                      <strong>하는 방법:</strong> {item.instruction} {item.sideNote}
                     </p>
-                    <div className="bg-teal-50 dark:bg-teal-950 p-3 rounded-lg">
-                      <p className="text-sm text-teal-800 dark:text-teal-200">
-                        <strong>측정 방법:</strong> {item.instruction}
-                      </p>
-                    </div>
                   </div>
 
-                  <div className="flex items-center gap-4">
-                    <div className="flex-1">
-                      <Label htmlFor={item.key} className="text-sm font-medium">
-                        측정값 ({item.unit})
-                      </Label>
-                      <Input
-                        id={item.key}
-                        type="number"
-                        min="0"
-                        max="200"
-                        value={flexibilityData[item.key] || ''}
-                        onChange={(e) => updateValue(item.key, parseFloat(e.target.value) || 0)}
-                        className="mt-1"
-                        placeholder={`예: ${item.excellent.min}`}
-                      />
-                    </div>
-                    <div className="text-sm text-gray-500 dark:text-gray-400">
-                      기준 범위: {item.excellent.min}-{item.excellent.max}{item.unit}
-                    </div>
+                  <p className="text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">어떻게 느껴졌나요?</p>
+                  <div className="flex flex-wrap gap-2" role="group" aria-label={`${item.title} 느낌 선택`}>
+                    {feelOptions.map((option) => (
+                      <Button
+                        key={option.value}
+                        type="button"
+                        size="sm"
+                        variant={records[item.key].feel === option.value ? 'default' : 'outline'}
+                        aria-pressed={records[item.key].feel === option.value}
+                        onClick={() => setFeel(item.key, option.value)}
+                      >
+                        {option.label}
+                      </Button>
+                    ))}
                   </div>
+                  <div className="mt-3">
+                    <Button
+                      type="button"
+                      size="sm"
+                      variant={records[item.key].sideDifference ? 'default' : 'outline'}
+                      aria-pressed={records[item.key].sideDifference}
+                      onClick={() => toggleSide(item.key)}
+                    >
+                      좌우 차이가 느껴짐
+                    </Button>
+                  </div>
+                  {records[item.key].feel === 'pain' && (
+                    <p role="alert" className="mt-3 text-sm font-semibold text-red-700">
+                      이 동작은 여기서 멈추세요. 같은 부위가 아프면 다른 동작도 하지 않습니다.
+                    </p>
+                  )}
                 </CardContent>
               </Card>
             ))}
 
+            {!allAnswered && (
+              <p role="status" className="text-sm text-gray-600 dark:text-gray-300">
+                다섯 동작 모두 느낌을 고르면 기록을 볼 수 있습니다. 통증 때문에 못 한 동작은 &apos;통증이 있어 멈춤&apos;을 고르세요.
+              </p>
+            )}
+
             <div className="flex justify-end">
               <Button
-                onClick={() => {
-                  calculateOverallScore();
-                  setCurrentStep(2);
-                }}
+                onClick={() => setCurrentStep(2)}
+                disabled={!allAnswered}
                 className="bg-teal-500 hover:bg-teal-600"
               >
-                결과 보기
+                기록 보기
                 <ArrowRight className="w-4 h-4 ml-2" />
               </Button>
             </div>
           </div>
         )}
 
-        {/* Step 2: Results */}
+        {/* Step 2: Record */}
         {currentStep === 2 && (
           <div className="space-y-6">
-            {/* Overall Score */}
             <Card className="bg-white dark:bg-gray-800 border-gray-200 dark:border-gray-700">
-              <CardContent className="text-center py-8">
-                <div className="mb-6">
-                  <div className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-lg font-bold ${getOverallAssessment().bg} ${getOverallAssessment().color} mb-4`}>
-                    <Award className="w-5 h-5" />
-                    {getOverallAssessment().level}
-                  </div>
-                  <div className="text-4xl font-bold text-gray-900 dark:text-white mb-2">
-                    {overallScore}점
-                  </div>
-                  <Progress value={overallScore} className="w-full max-w-xs mx-auto mb-4" />
-                  <p className="text-gray-600 dark:text-gray-300">
-                    테니스 유연성 종합 점수
-                  </p>
-                </div>
+              <CardContent className="py-6">
+                <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-3">오늘의 기록</h2>
+                <ul className="grid gap-2 sm:grid-cols-4 text-sm text-gray-700 dark:text-gray-300">
+                  <li>편하게 됨: {counts.easy}개</li>
+                  <li>끝에서 당김: {counts.tight}개</li>
+                  <li>통증: {counts.pain}개</li>
+                  <li>좌우 차이: {sideCount}개</li>
+                </ul>
+                <p className="mt-3 text-sm text-gray-600 dark:text-gray-300">
+                  이 기록은 다른 사람이나 기준치와 비교한 등급이 아닙니다. 날짜와 함께 메모해 두고, 다음에 같은 방법으로 해 봤을 때와 비교하세요.
+                </p>
               </CardContent>
             </Card>
 
-            {/* Detailed Results */}
+            {counts.pain > 0 && (
+              <Card className="border-red-200 bg-red-50">
+                <CardContent className="p-6 space-y-3 text-sm leading-6 text-red-900">
+                  <p className="flex items-center gap-2 text-base font-semibold">
+                    <AlertTriangle className="w-5 h-5" />
+                    통증이 있었던 동작이 있습니다
+                  </p>
+                  <p>오늘은 그 부위를 쓰는 스트레칭과 플레이를 쉬세요. 이 도구는 통증의 원인을 판단하지 않습니다.</p>
+                  <p>AAOS는 다쳤을 때 다음 중 하나라도 해당하면 의사에게 진료를 받으라고 안내합니다.</p>
+                  <ul className="list-disc pl-5 space-y-1">
+                    <li>통증이 심하다</li>
+                    <li>다친 부위를 움직이거나 체중을 실을 수 없다</li>
+                    <li>증상이 계속된다(사라지지 않는다)</li>
+                  </ul>
+                  <p>NHS는 삐거나 접질렸을 때 다음 중 하나라도 해당하면 바로 응급 진료를 받으라고 안내합니다. 한국에서는 119나 가까운 응급실을 이용하세요.</p>
+                  <ul className="list-disc pl-5 space-y-1">
+                    <li>다칠 때 뚝 하는 소리를 들었다</li>
+                    <li>다친 부위의 모양이 변했거나 이상한 각도로 꺾여 있다</li>
+                    <li>다친 부위에 감각이 없거나, 따끔거리거나, 저리다</li>
+                    <li>다친 부위 주변 피부색이 파랗거나 회색으로 변하는 등 달라졌거나, 만지면 차갑다</li>
+                  </ul>
+                  <p>NHS는 뼈가 부러졌을 수 있어 엑스레이가 필요하다고 설명합니다. 직접 운전하지 말고 다른 사람에게 데려다 달라고 하거나 구급차를 부르고, 복용 중인 약을 챙기세요.</p>
+                  <p>
+                    <a href={AAOS_SAFE_URL} target="_blank" rel="noopener noreferrer" className="underline">AAOS 원문</a>
+                    {' '}·{' '}
+                    <a href={NHS_SPRAINS_URL} target="_blank" rel="noopener noreferrer" className="underline">NHS 원문</a>
+                    {' '}(2026년 12월 확인)
+                  </p>
+                </CardContent>
+              </Card>
+            )}
+
             <div className="space-y-4">
               <h2 className="text-2xl font-bold text-gray-900 dark:text-white">
-                세부 결과 및 추천
+                동작별 기록과 다음에 할 일
               </h2>
 
-              {results.map((result, index) => (
-                <Card key={index} className="bg-white dark:bg-gray-800 border-gray-200 dark:border-gray-700">
-                  <CardContent className="p-6">
-                    <div className="flex items-start justify-between mb-4">
-                      <div>
-                        <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-1">
-                          {result.joint}
+              {movements.map((item) => {
+                const record = records[item.key];
+                if (!record.feel) return null;
+                const guide = feelGuide[record.feel];
+                return (
+                  <Card key={item.key} className="bg-white dark:bg-gray-800 border-gray-200 dark:border-gray-700">
+                    <CardContent className="p-6">
+                      <div className="flex items-start justify-between gap-3 mb-3">
+                        <h3 className="text-lg font-bold text-gray-900 dark:text-white">
+                          {item.title}
                         </h3>
-                        <p className="text-gray-600 dark:text-gray-300">
-                          측정값: {result.score}
-                        </p>
+                        <Badge className={guide.className}>{guide.badge}</Badge>
                       </div>
-                      <Badge className={
-                        result.status === 'excellent' ? 'bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300' :
-                        result.status === 'good' ? 'bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300' :
-                        result.status === 'fair' ? 'bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-300' :
-                        'bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-300'
-                      }>
-                        {result.status === 'excellent' ? '탁월' :
-                         result.status === 'good' ? '좋음' :
-                         result.status === 'fair' ? '보통' : '개선 필요'}
-                      </Badge>
-                    </div>
-
-                    <div className="mb-4">
-                      <p className="text-gray-700 dark:text-gray-300 mb-3">
-                        {result.recommendation}
-                      </p>
-                    </div>
-
-                    <div>
-                      <h4 className="font-medium text-gray-900 dark:text-white mb-2">
-                        추천 운동:
-                      </h4>
-                      <ul className="list-disc list-inside text-sm text-gray-600 dark:text-gray-300 space-y-1">
-                        {result.exercises.map((exercise, idx) => (
-                          <li key={idx}>{exercise}</li>
-                        ))}
-                      </ul>
-                    </div>
-                  </CardContent>
-                </Card>
-              ))}
+                      <p className="text-gray-700 dark:text-gray-300">{guide.next}</p>
+                      {record.sideDifference && (
+                        <p className="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                          좌우 차이를 느꼈다고 기록했습니다. 어느 쪽이 더 당기는지 메모해 두세요.
+                        </p>
+                      )}
+                    </CardContent>
+                  </Card>
+                );
+              })}
             </div>
+
+            <p className="text-sm text-gray-600 dark:text-gray-300">
+              스트레칭 시간 근거:{' '}
+              <a href={AHA_URL} target="_blank" rel="noopener noreferrer" className="text-teal-700 underline">AHA 워밍업·쿨다운 안내</a>
+              {' '}(2026년 12월 확인).
+            </p>
 
             {/* Actions */}
             <div className="flex gap-4 justify-center">
               <Button variant="outline" onClick={resetTest}>
                 <RefreshCw className="w-4 h-4 mr-2" />
-                다시 테스트하기
+                다시 해 보기
               </Button>
-              <Button asChild className="bg-teal-500 hover:bg-teal-600"><Link href="/utility/flexibility-test">
-                  <TrendingUp className="w-4 h-4 mr-2" />
-                  유연성 향상 팁 보기
+              <Button asChild className="bg-teal-500 hover:bg-teal-600"><Link href="/utility/cooldown-routine-builder">
+                  쿨다운 루틴 빌더
                 </Link></Button>
             </div>
           </div>

@@ -13,7 +13,6 @@ const tensionResult = read("src/app/utility/string-tension/result/page.tsx");
 const delayedResultPages = [
   "equipment-recommendation",
   "training-planner",
-  "nutrition-guide",
   "match-analyzer",
 ].map((id) => [id, read(`src/app/utility/${id}/result/page.tsx`)]);
 

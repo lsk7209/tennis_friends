@@ -4,7 +4,7 @@ import { generatePageMetadata } from "@/lib/seo/metadata-helpers";
 export const metadata: Metadata = generatePageMetadata({
   title: "워밍업 루틴 빌더",
   description:
-    "가용 시간, 경기 유형, 컨디션, 집중 부위를 선택하면 맞춤 워밍업 루틴을 자동으로 생성해주는 인터랙티브 테니스 워밍업 도구입니다.",
+    "가용 시간(5~20분), 경기 유형, 컨디션, 집중 부위를 고르면 정해 둔 10가지 동작 중 몇 개를 골라 시간을 배분해 보여 주는 테니스 워밍업 예시 도구입니다. AHA·Mayo Clinic 워밍업 안내를 근거로 하며 의학적 조언이 아닙니다.",
   alternates: { canonical: "https://tennisfrens.com/utility/warmup-routine-builder" },
   path: "/utility/warmup-routine-builder",
   type: "website",

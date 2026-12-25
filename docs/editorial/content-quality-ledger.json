@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T05:13:23.671Z",
+  "updatedAt": "2026-12-25T05:37:44.699Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -93457,12 +93457,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part5-scheduled.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 70 author O (executor)",
+      "readerQuestion": "동호인 대회 날, 경기 시각이 밀리는 상황에서 언제 무엇을 먹고 마셔야 속이 편하고 힘이 덜 빠지는가?",
       "differentiation": null,
       "before": {
         "contentHash": "9b1dbb3562a47d42d2ee0185a98a409f775956f3815a5f95ce27842601cbc70e",
@@ -93472,18 +93472,74 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "53f19d8fac2c23a56baa5ae27392f10a81e1689758cdfa9e3829b3fb279d58de",
-        "scores": {},
-        "score": null,
+        "contentHash": "33643d78a1a0375dca42e96f4b430bec0c9bd4586e1bce36b0cc73dcac9d5cd4",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045506",
+          "checkedAt": "2026-12-25T14:33:00+09:00",
+          "claims": [
+            "큰 식사 최소 3~4시간 전, 작은 식사·간식 약 1~3시간 전",
+            "아침 운동은 최소 1시간 전 아침 마치기, 1시간 안이면 가벼운 식사",
+            "대부분 직전·운동 중 작은 간식 가능, 핵심은 몸의 느낌; 60분 미만은 에너지는 더하지 않지만 배고픔 예방",
+            "60분 초과 시 탄수화물 음식·음료가 도움이 될 수 있음, 스포츠음료 시도",
+            "운동 뒤 가능하면 2시간 안 탄수화물+단백질, 식사가 2시간 넘게 남으면 간식",
+            "너무 많이 먹으면 slow-moving, 너무 적으면 에너지 부족; 먹지 않으면 slow-moving or lightheaded",
+            "처음 먹는 음식·음료는 속 불편 위험",
+            "everyone is different, 경험에 맞춰 습관 정하기",
+            "간식·운동 후 음식 예시",
+            "ACSM 수분 참고치와 체격·날씨 조정",
+            "게시일 2023-12-21"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-O1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/",
+          "checkedAt": "2026-12-25T14:33:00+09:00",
+          "claims": [
+            "전분 탄수화물 바탕·통곡물",
+            "과일·채소 하루 적어도 5회분",
+            "콩류·생선·달걀·고기 등 단백질, 유제품 또는 대체품",
+            "하루나 일주일에 걸친 균형",
+            "특별한 식이 요구·의학적 필요 시 등록 영양사 확인(마지막 검토 2022-11-29)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-O1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/",
+          "checkedAt": "2026-12-25T14:33:00+09:00",
+          "claims": [
+            "정부 권장 하루 6~8컵, This is just a guide",
+            "물·저지방 우유·차·커피 포함 당이 적은 음료 모두 포함",
+            "더운 환경·오랜 신체활동 시 더 필요할 수 있음",
+            "맑은 연노란색 소변",
+            "주스·스무디 하루 최대 작은 잔 하나(150ml), 식사와 함께",
+            "카페인 적당히, 사람마다 민감도 다름",
+            "스포츠·에너지 음료 언급 없음(본문도 NHS에 돌리지 않음); 마지막 검토 2023-05-17, 다음 검토 예정 2026-05-17로 표시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-O1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T14:33:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-O1-editorial-review.json",
+        "contentHash": "33643d78a1a0375dca42e96f4b430bec0c9bd4586e1bce36b0cc73dcac9d5cd4"
       },
       "checks": [],
       "deployment": {
@@ -93497,7 +93553,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -125550,9 +125606,9 @@
       "sourceFiles": [
         "src/app/utility/cooldown-routine-builder/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 70 tool author R (executor)",
+      "readerQuestion": "경기나 연습이 끝난 뒤 5~15분 안에 어떤 순서로 쿨다운을 하면 되는지 바로 따라 할 목록을 얻고 싶다.",
       "differentiation": null,
       "before": {
         "contentHash": "681dcca264501536ac3f9329ab33f642c41203616e5e584fb9ec81158bc9a724",
@@ -125562,18 +125618,76 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3f77947c09bd78f9fdbf0c5b6a9f7e67cfac68086f8a12a0cf0af94d6afa2990",
-        "scores": {},
-        "score": null,
+        "contentHash": "f07e1731efe13a0e9bfec222057028236397f4e0e0637412d7b38f8418446ebf",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "걷는 속도 5~10분 줄이기",
+            "10~30초, 강하지만 아프지 않게, 반동 금지, 근육이 따뜻할 때 스트레칭"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "운동 후 스트레칭 5종, 약 5분, 15~20초",
+            "부상·지병·임신 시 조정, 물리치료사·의료인 상의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "If it hurts, you've pushed too far",
+            "반동 없이"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "코로 들이쉬고 입으로 내쉬기, 1~5 세기, 5분 이상 반복"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "NHS 삐거나 접질림 999/A&E 4개 항목(뚝 소리 / 모양 변함·이상한 각도 / 감각 없음·따끔·저림 / 피부색 변화(파랑·회색은 예시)·차가움)과 각주 3개(엑스레이, 직접 운전 금지·구급차, 약 지참)",
+            "NHS 111 6개 항목(매우 아프거나 악화 / 붓기·멍 많거나 악화 / 체중 못 싣거나 몇 걸음 이상 못 걸음 / 매우 뻣뻣하거나 움직이기 어려움 / 자가 관리 후에도 안 나아짐 / 체온 매우 높거나 덥거나 춥거나 떨림-감염 가능)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T14:34:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json",
+        "contentHash": "f07e1731efe13a0e9bfec222057028236397f4e0e0637412d7b38f8418446ebf"
       },
       "checks": [],
       "deployment": {
@@ -125587,7 +125701,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -126187,9 +126301,9 @@
       "sourceFiles": [
         "src/app/utility/fitness-test/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 70 tool author R (executor)",
+      "readerQuestion": "코트에서 잴 수 있는 체력 기록 6가지를 넣고, 다음에 다시 쟀을 때 내 기록이 나아졌는지 비교하고 싶다.",
       "differentiation": null,
       "before": {
         "contentHash": "9c2a0edb59dd3322a611554245cdfb955e79a08026f112f83843321ff3a40916",
@@ -126199,18 +126313,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ab75a62ad3d21aca1e2c9a5c0fa9dafdb388e16dbefebc29a07bbed8044f4877",
-        "scores": {},
-        "score": null,
+        "contentHash": "c2a72e8faf5f93b1dfc859fd3a09c4429934952c4feadd869e6191c16d9495f1",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "Warm up for 5 to 10 minutes. The more intense the activity, the longer the warm-up."
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "격렬한 운동 전 의사 상의 3개 항목",
+            "Fatigue, significant muscle soreness, and pain are good reasons to not exercise",
+            "See your doctor if: severe pain / cannot move or put weight / symptoms persist"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T14:34:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json",
+        "contentHash": "c2a72e8faf5f93b1dfc859fd3a09c4429934952c4feadd869e6191c16d9495f1"
       },
       "checks": [],
       "deployment": {
@@ -126224,7 +126367,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -126236,9 +126379,9 @@
       "sourceFiles": [
         "src/app/utility/flexibility-test/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 70 tool author R (executor)",
+      "readerQuestion": "테니스에 쓰는 몸 부위가 얼마나 잘 움직이는지 집에서 간단히 확인하는 방법이 있는지 알고 싶다.",
       "differentiation": null,
       "before": {
         "contentHash": "b9b03c04cae1e755f5411eb85fde0712c072c273b4bed904e71310a7dc627d5c",
@@ -126248,18 +126391,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "8e43617bc6819caf237186c0425bad92a5326a87502db66f9c8d9444589a4f77",
-        "scores": {},
-        "score": null,
+        "contentHash": "a432230d5e27992f87f2ab713402eba9c7bed75790580704f798aafff8181e7e",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "스트레칭은 워밍업이 아님, 5~10분 데운 뒤",
+            "반동 없이",
+            "If it hurts, you've pushed too far"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "Never stretch to the point of pain"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T14:34:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json",
+        "contentHash": "a432230d5e27992f87f2ab713402eba9c7bed75790580704f798aafff8181e7e"
       },
       "checks": [],
       "deployment": {
@@ -126273,7 +126445,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -126285,9 +126457,9 @@
       "sourceFiles": [
         "src/app/utility/flexibility-test/test/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 70 tool author R (executor)",
+      "readerQuestion": "다섯 가지 동작을 직접 해 보고 어디가 당기거나 아픈지 기록해, 다음에 비교하거나 멈춰야 할 때를 알고 싶다.",
       "differentiation": null,
       "before": {
         "contentHash": "aeb5966d86585125ed49c7a537beb05e83fdc5a1685675dd2e4e612d7e6cd0c1",
@@ -126297,18 +126469,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "49585b2ebc9edf03ea1c2a648e9426da99992c78e66f6daa2f1fd7cac6029b1a",
-        "scores": {},
-        "score": null,
+        "contentHash": "eac4ba5ba94187b6549f173fffdda5a92a4fd1d873cdb6e67aadb7d61b84232f",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "5~10분 데운 뒤 스트레칭, 반동 없이, 아프면 멈춤"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "Hold each stretch 10 to 30 seconds / strong, but not painful / Do not bounce / limbs still warm"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "See your doctor if 3개 항목"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "NHS 삐거나 접질림 999/A&E 4개 항목(뚝 소리 / 모양 변함·이상한 각도 / 감각 없음·따끔·저림 / 피부색 변화(파랑·회색은 예시)·차가움)과 각주 3개(엑스레이, 직접 운전 금지·구급차, 약 지참)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T14:34:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json",
+        "contentHash": "eac4ba5ba94187b6549f173fffdda5a92a4fd1d873cdb6e67aadb7d61b84232f"
       },
       "checks": [],
       "deployment": {
@@ -126322,7 +126539,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -127294,9 +127511,9 @@
       "sourceFiles": [
         "src/app/utility/mental-training/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 70 tool author R (executor)",
+      "readerQuestion": "경기 중 긴장하거나 실수한 뒤 바로 꺼내 쓸 수 있는 짧은 멘탈 루틴을 연습하고 싶다.",
       "differentiation": null,
       "before": {
         "contentHash": "72b33d541ae64b1366e180b0eaa686439b5840b23ff8a73de200cc95d0bd0d6f",
@@ -127306,18 +127523,57 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6815a74d19effbdc8d83dfefa1dec7b535028e564d8fe5a3a3d9a7e2c3e10b9e",
-        "scores": {},
-        "score": null,
+        "contentHash": "e79630db39e17c8bcbad9ff4ce3d5cfefc1de671c8cb2c292eeeff698ad7cfd7",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "호흡 5단계, 5분 이상 반복",
+            "calming breathing technique for stress, anxiety and panic"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "See a GP 3개 항목",
+            "111: need help urgently, but it's not an emergency",
+            "999/A&E: needs immediate help / seriously harmed yourself (drug overdose); Do not drive to A&E"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148954797",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "자살예방 상담전화 109 24시간 운영, 모든 전화 비밀 보장, 말하지 못하는 고민·우울감 상담(2025.11.18)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T14:34:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json",
+        "contentHash": "e79630db39e17c8bcbad9ff4ce3d5cfefc1de671c8cb2c292eeeff698ad7cfd7"
       },
       "checks": [],
       "deployment": {
@@ -127331,7 +127587,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -127722,9 +127978,9 @@
       "sourceFiles": [
         "src/app/utility/nutrition-guide/result/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 70 author O (executor)",
+      "readerQuestion": "예전 영양 계획 결과 주소로 들어왔는데 결과는 어디서 볼 수 있는가?",
       "differentiation": null,
       "before": {
         "contentHash": "66dbabdecbd1f5cba1531c6bc559a523d646801cac5f77a3f5e2fc4c92015f87",
@@ -127734,18 +127990,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "20e06413c1e6b3bc70f6f3b3383c41af62b780e6a751a3c35187ca0ef063e6bd",
-        "scores": {},
-        "score": null,
+        "contentHash": "59a7fba4db93a45034303ca7d4a228a38a3088c8a165b22a610233b280ec42b4",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/",
+          "checkedAt": "2026-12-25T14:37:00+09:00",
+          "claims": [
+            "Eatwell Guide는 NHS의 균형 식사 안내다('shows how much of what we eat overall should come from each food group', 5개 식품군)",
+            "특별한 식이 요구나 의학적 필요가 있는 사람은 등록 영양사와 확인해 볼 수 있다는 NHS 문장 — 페이지의 의료진·등록 영양사 상담 권고를 뒷받침(알레르기 언급은 NHS 페이지에 없고 사이트 자체 권고로 적혀 있음)",
+            "승인된 /utility/nutrition-guide가 옮긴 평소 식사 기본(전분 탄수화물, 5회분, 음료 6~8컵, 주스·스무디 150ml)과 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-O2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T14:37:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-O2-editorial-review.json",
+        "contentHash": "59a7fba4db93a45034303ca7d4a228a38a3088c8a165b22a610233b280ec42b4"
       },
       "checks": [],
       "deployment": {
@@ -127759,7 +128035,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -127771,9 +128047,9 @@
       "sourceFiles": [
         "src/app/utility/nutrition-guide/test/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 70 author O (executor)",
+      "readerQuestion": "예전 개인 맞춤 영양 계획 도구는 지금 쓸 수 있는가, 대신 어디를 보면 되는가?",
       "differentiation": null,
       "before": {
         "contentHash": "731a0047751fd743aec2a39e374aedda9c79b8515454d83ae13e800272ddeafb",
@@ -127783,18 +128059,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "0426f23a12b008ef26075702e6b4e79c392db239ddb2c943984649b84e527ec4",
-        "scores": {},
-        "score": null,
+        "contentHash": "bc10251bbbeef399f741fff0f47d1cfd573d109453cbed86a70d6ade31843046",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/",
+          "checkedAt": "2026-12-25T14:33:00+09:00",
+          "claims": [
+            "'NHS 균형 식사 안내를 바탕으로 한 평소 식사 기본'이라는 안내 대상 페이지 설명의 근거 문서",
+            "질환·특별한 식이 요구가 있으면 등록 영양사와 상의하라는 안내 방향(원문: Anyone with special dietary requirements or medical needs might want to check with a registered dietitian)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-O1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T14:33:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-O1-editorial-review.json",
+        "contentHash": "bc10251bbbeef399f741fff0f47d1cfd573d109453cbed86a70d6ade31843046"
       },
       "checks": [],
       "deployment": {
@@ -127808,7 +128103,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -130141,9 +130436,9 @@
       "sourceFiles": [
         "src/app/utility/warmup-routine-builder/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 70 tool author R (executor)",
+      "readerQuestion": "경기 전 남은 시간(5~20분)에 맞춰 어떤 워밍업 동작을 어떤 순서로 할지 정하고 싶다.",
       "differentiation": null,
       "before": {
         "contentHash": "a8c24960addb0aa5bb0fa69c931ae9665e2e5bf5b341a4ea73781389b5cfe022",
@@ -130153,18 +130448,68 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "afd63e5df30f17c5a10da354a8c2fc7198478f68540eb12975fbcc95e2b700c2",
-        "scores": {},
-        "score": null,
+        "contentHash": "2fee056ae633681ced53a11b445ce2ddf08d88ac2835adab1d359a70b299ad3b",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "Warm up for 5 to 10 minutes. The more intense the activity, the longer the warm-up.",
+            "slower pace, use your entire body"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "Don't consider stretching a warmup / 5 to 10 minutes",
+            "dynamic warmup similar movements at a low level"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "지병(고혈압·당뇨)·심장병 이력·흡연 시 격렬한 운동 전 의사 상의(3개 항목 전부)",
+            "Never stretch to the point of pain... never bounce",
+            "Fatigue, significant muscle soreness, and pain are good reasons to not exercise"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-25T14:34:40+09:00",
+          "claims": [
+            "NHS 삐거나 접질림 999/A&E 4개 항목(뚝 소리 / 모양 변함·이상한 각도 / 감각 없음·따끔·저림 / 피부색 변화(파랑·회색은 예시)·차가움)과 각주 3개(엑스레이, 직접 운전 금지·구급차, 약 지참)",
+            "NHS 111 6개 항목(매우 아프거나 악화 / 붓기·멍 많거나 악화 / 체중 못 싣거나 몇 걸음 이상 못 걸음 / 매우 뻣뻣하거나 움직이기 어려움 / 자가 관리 후에도 안 나아짐 / 체온 매우 높거나 덥거나 춥거나 떨림-감염 가능)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T14:34:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch70-R1-editorial-review.json",
+        "contentHash": "2fee056ae633681ced53a11b445ce2ddf08d88ac2835adab1d359a70b299ad3b"
       },
       "checks": [],
       "deployment": {
@@ -130178,7 +130523,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

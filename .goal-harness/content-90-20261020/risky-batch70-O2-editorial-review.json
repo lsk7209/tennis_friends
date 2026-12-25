@@ -1,0 +1,78 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T14:37:17+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/nutrition-guide/result 재검토(통합 담당자가 설명문에 NHS Eatwell Guide 근거 문장과 의료진·등록 영양사 상담 문장을 추가한 뒤; 이전 검토 review-O.json 99점 PASS)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음(2026-12-25 KST, 도구가 보여 준 저장본 시각 2026-12-24 12:56 UTC): NHS 'The Eatwell Guide' — 식품군별 비율을 보여 주는 안내라는 문장, 'Anyone with special dietary requirements or medical needs might want to check with a registered dietitian', 2세 미만 비적용, 전분 탄수화물·5회분·음료 6~8컵·주스 150ml 문장, 'Page last reviewed: 29 November 2022 / Next review due: 29 November 2025' 확인. 음식 알레르기는 이 NHS 페이지에 언급이 없음. 저장소에서 result/page.tsx·result/layout.tsx와 git diff, AccessibleErrorState.tsx, 승인된 /utility/nutrition-guide의 page.tsx·layout.tsx, docs/editorial/content-quality-ledger.json의 /utility/nutrition-guide 상태(approved)를 읽었다. 열지 못한 출처 없음.",
+  "items": [
+    {
+      "route": "/utility/nutrition-guide/result",
+      "contentHash": "59a7fba4db93a45034303ca7d4a228a38a3088c8a165b22a610233b280ec42b4",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "새로 넣은 'NHS 균형 식사 안내(Eatwell Guide)를 바탕으로 한 평소 식사 기본' 문장은 실제 NHS 페이지(식품군별로 무엇을 얼마나 먹을지 보여 주는 안내)와 맞고, 승인된 /utility/nutrition-guide가 실제로 전분 탄수화물·과일과 채소 5회분·단백질·유제품·음료 6~8컵·주스 150ml를 Eatwell Guide에서 옮겨 오고 원문 링크와 출처 목록을 두고 있어 근거 표시가 사실이다.",
+        "'개인 맞춤 계획이 필요하거나 질환·음식 알레르기가 있다면 담당 의료진이나 등록 영양사와 상의하라'는 문장은 NHS 문장(특별한 식이 요구나 의학적 필요가 있으면 등록 영양사와 확인)을 좁히지 않고 오히려 상담 쪽으로 넓히며, NHS의 말로 둘러대지 않고 사이트 자체 권고로 적어 출처 범위를 넘지 않는다.",
+        "예전 결과 주소가 더 이상 결과를 보여 주지 않는다는 사실을 밝히고, 칼로리·영양소 그램·수분 ml·보충제 용량 표시와 /test 재시도 버튼이 모두 사라져 건강 숫자가 하나도 남아 있지 않다. 남은 행동은 승인된 /utility/nutrition-guide 한 곳이다.",
+        "layout.tsx는 noindex 메타데이터를 그대로 이어받고 제목·설명이 종료 사실과 일치하며, AccessibleErrorState가 h1에 초점을 옮기고 링크 버튼을 제공한다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "page.tsx — description 두 번째 문장",
+          "reason": "'NHS 균형 식사 안내(Eatwell Guide)를 바탕으로 한 평소 식사 기본과 경기 전후 식사 기록표'는 꾸밈말이 기록표까지 걸리는 것으로도 읽힌다. 실제로 가이드의 경기 전후 식사 시간은 Mayo Clinic 안내에서 왔고 Eatwell Guide에는 운동 전후 식사 내용이 없으므로, 근거 범위가 한 단어만큼 넓게 읽힐 여지가 있다.",
+          "fix": "'NHS 균형 식사 안내(Eatwell Guide)를 바탕으로 한 평소 식사 기본, 그리고 경기 전후 식사 기록표는 테니스 영양 가이드에서 볼 수 있습니다'처럼 쉼표와 '그리고'로 나누거나, '평소 식사 기본(NHS Eatwell Guide 기준)과 경기 전후 식사 기록표'로 근거를 앞 항목에만 붙인다."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "page.tsx — AccessibleErrorState 사용",
+          "reason": "이 컴포넌트는 role=\"alert\"와 빨간 초점 링(오류 스타일)을 쓰므로, 오류가 아닌 정적 종료 안내가 화면 낭독기에서 '경고'로 즉시 낭독되고 시각적으로도 오류처럼 보인다. 이번 문장 추가로 설명이 길어져 alert로 한꺼번에 낭독되는 분량도 늘었다.",
+          "fix": "일반 section+h1 구조로 바꾸거나 AccessibleErrorState에 role=alert를 끄는 변형을 두고, audit-accessibility-contracts의 해당 계약도 함께 맞춘다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-eatwell",
+          "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/",
+          "official": true,
+          "checkedAt": "2026-12-25T14:37:00+09:00",
+          "claims": [
+            "Eatwell Guide는 NHS의 균형 식사 안내다('shows how much of what we eat overall should come from each food group', 5개 식품군)",
+            "특별한 식이 요구나 의학적 필요가 있는 사람은 등록 영양사와 확인해 볼 수 있다는 NHS 문장 — 페이지의 의료진·등록 영양사 상담 권고를 뒷받침(알레르기 언급은 NHS 페이지에 없고 사이트 자체 권고로 적혀 있음)",
+            "승인된 /utility/nutrition-guide가 옮긴 평소 식사 기본(전분 탄수화물, 5회분, 음료 6~8컵, 주스·스무디 150ml)과 일치"
+          ]
+        },
+        {
+          "id": "repo-nutrition-guide",
+          "url": "/utility/nutrition-guide (src/app/utility/nutrition-guide/page.tsx, layout.tsx, docs/editorial/content-quality-ledger.json — 저장소 내부 확인)",
+          "official": false,
+          "checkedAt": "2026-12-25T14:36:00+09:00",
+          "claims": [
+            "안내 대상 페이지가 평소 식사 기본을 NHS Eatwell Guide에서 가져오고(EATWELL_URL 원문 링크, '출처 (2026-12-25 확인)' 목록) 경기 전후 식사 기록표를 제공한다",
+            "안내 대상 페이지 원장 상태 approved, 링크 /utility/nutrition-guide 존재"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "변경 범위: 이전 검토 이후 바뀐 것은 page.tsx description에 NHS Eatwell Guide 근거 구절과 '개인 맞춤 식사 계획이 필요하거나 질환·음식 알레르기가 있다면 담당 의료진이나 등록 영양사와 상의하세요' 문장이 들어간 것이다. layout.tsx 메타 설명에는 NHS 언급이 없고 종료 사실만 있어 메타와 본문이 서로 어긋나지 않는다.",
+        "상담 안내 문장 점검(브리프 추가 점검): NHS는 'special dietary requirements or medical needs'일 때 등록 영양사 확인을 권한다. 페이지는 '개인 맞춤 계획이 필요하거나 질환·음식 알레르기가 있으면 의료진이나 등록 영양사'로 적어 대상과 상담처를 모두 넓혔고 좁히지 않았다. 응급 여부나 진료 시점을 늦추는 표현은 없다. 거부권 사유 없음.",
+        "NHS 페이지의 'Next review due: 29 November 2025'가 지났지만, 페이지는 여전히 NHS가 현재 게시 중인 공식 안내이고 이 결과 페이지는 수치를 옮기지 않으므로 감점하지 않았다. 승인된 /utility/nutrition-guide 쪽에서 다음 정기 점검 때 재확인하면 된다.",
+        "이 결과 페이지는 /test와 함께 코드상 결과를 만들지 않으며(useSearchParams·setTimeout 없음), 표시되는 건강 숫자도 없다. 도구 기능에 대한 주장('더 이상 결과를 보여 주지 않음')은 코드와 일치한다."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T14:37:17+09:00",
+  "postReviewEdits": []
+}
