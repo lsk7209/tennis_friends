@@ -4,7 +4,7 @@ import { generatePageMetadata } from "@/lib/seo/metadata-helpers";
 export const metadata: Metadata = generatePageMetadata({
   title: "테니스 규칙 퀴즈",
   description:
-    "12문항 테니스 규칙 퀴즈로 서브, 풋폴트, 복식, 타이브레이크, 인플레이 상황 판단을 점검하세요. 정답과 해설, 약점 분석을 함께 제공합니다.",
+    "ITF 2026 테니스 규칙을 기준으로 한 12문항 퀴즈로 서브, 풋폴트, 렛, 복식, 타이브레이크, 방해 상황 판정을 점검하세요. 정답과 근거 조항 번호, 영역별 오답 정리를 함께 보여 줍니다.",
   path: "/tennis-rules-quiz",
   type: "website",
   tags: [

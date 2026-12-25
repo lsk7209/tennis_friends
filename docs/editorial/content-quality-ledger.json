@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:37:28.481Z",
+  "updatedAt": "2026-12-25T21:25:58.039Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -4293,9 +4293,9 @@
       "sourceFiles": [
         "src/app/about/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 77 trust-page author T (executor); Risky batch 77 fix authors (executor)",
+      "readerQuestion": "테니스프렌즈는 누가 어떻게 만드는 사이트이고, 글과 도구를 얼마나 믿어도 되나?",
       "differentiation": null,
       "before": {
         "contentHash": "5cd2ad58945f9ec952f2db167e5aaa808c33ba26de41a4f76b4c74e893c06231",
@@ -4305,18 +4305,82 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "80af265b037fd1025b03a7e4cb09444052b702c325521237901f3801a5542bb2",
-        "scores": {},
-        "score": null,
+        "contentHash": "6e38d82bc848aa55763126dd453a0eace45ce9b2af5417802ab292bc70a644e5",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T06:24:00+09:00",
+          "claims": [
+            "링크 대상이 ITF Ltd가 펴낸 'ITF RULES OF TENNIS' 문서이고 첫 규칙이 'THE COURT'임 — '국제테니스연맹(ITF)이 펴내는 테니스 규칙(Rules of Tennis) 영문 PDF' 표기와 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-T2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/play/adult-tennis/programs/national/usta-ntrp-ratings-faqs.html",
+          "checkedAt": "2026-12-26T06:24:00+09:00",
+          "claims": [
+            "공식 NTRP 등급은 USTA 리그·NTRP 대회 결과(최소 3경기)로 산출되는 연말 컴퓨터 등급이거나, 컴퓨터 등급이 없는 신규 선수가 TennisLink의 USTA Self-Rate 설문을 거쳐 받는 자가평가 등급(\"an NTRP entry-level rating assigned to a new player\")이다 — 'USTA가 리그·대회 결과로 산출하거나 USTA의 자가평가 절차를 거쳐 부여' 문장 뒷받침(이의제기·M/T 등급은 생략된 요약)",
+            "NTRP 자가점검 결과는 공식 NTRP 등급이 아니라는 문장"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-T2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://support.google.com/analytics/answer/11397207?hl=en",
+          "checkedAt": "2026-12-26T06:24:00+09:00",
+          "claims": [
+            "GA4(gtag.js)는 기본으로 _ga(2년, 사용자 구별)와 _ga_<container-id>(2년, 세션 상태 유지) 쿠키를 브라우저에 저장함 — 운영 사이트(layout.tsx externalEffectsEnabled일 때 GAProvider 로드)에서도 브라우저에 저장되는 항목이므로 '브라우저에 저장됩니다' 나열에서 빠진 점의 근거"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-T2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+          "checkedAt": "2026-12-26T06:24:00+09:00",
+          "claims": [
+            "본문 글자 4.5:1, 큰 글자 3:1, 비활성(disabled) 컴포넌트 글자는 예외, 대비 공식 (L1+0.05)/(L2+0.05) — 링크·버튼 대비 계산 기준"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-T2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+          "checkedAt": "2026-12-26T06:24:00+09:00",
+          "claims": [
+            "작성자가 스타일을 바꾼 포커스 표시는 인접 배경 대비 3:1이 필요(브라우저 기본 포커스만 예외) — 포커스 테두리 대비 감점 근거"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-T2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.w3.org/WAI/tutorials/page-structure/headings/",
+          "checkedAt": "2026-12-26T06:24:00+09:00",
+          "claims": [
+            "제목 단계를 건너뛰지 말고 단계별로 중첩 — h1→h2→h3 구조 확인 기준"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-T2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T06:25:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-T2-editorial-review.json",
+        "contentHash": "6e38d82bc848aa55763126dd453a0eace45ce9b2af5417802ab292bc70a644e5"
       },
       "checks": [],
       "deployment": {
@@ -4330,7 +4394,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -94140,9 +94204,9 @@
       "sourceFiles": [
         "src/app/contact/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 77 trust-page author T (executor); Risky batch 77 fix authors (executor)",
+      "readerQuestion": "테니스프렌즈에 문의나 오류 신고를 어떻게 보내고, 내가 입력한 내용은 어디로 가나?",
       "differentiation": null,
       "before": {
         "contentHash": "f4b29bd48530405275bc2e73301d308412246026deb44bfd1565a90f81df1dcc",
@@ -94152,18 +94216,84 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a99b397bf5d4757273f0bd56acacbacc52f0b4d481821404f7a03aeb02ac8950",
-        "scores": {},
-        "score": null,
+        "contentHash": "f865eb1bfae488477bc5d6ad2f5c559516bdd325f27f8da22addaee65cb00b01",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.rfc-editor.org/rfc/rfc6068",
+          "checkedAt": "2026-12-26T06:24:00+09:00",
+          "claims": [
+            "body 필드는 'primarily intended for the generation of short text messages'(2절) — '이 방식은 짧은 메시지에 맞춰져 있어' 문장 뒷받침",
+            "mailto는 메일 클라이언트가 초안을 만들고 사용자가 편집·전송·취소를 고름(3절), 전체 내용을 보이기 전에 보내지 말아야 함(7절) — '메일 앱에서 직접 전송해야 문의가 보내집니다' 뒷받침",
+            "RFC는 길이 한도를 정하지 않음 — 그래서 '앱·브라우저에 따라 잘릴 수 있다'는 가능성 표현이 적절함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-T2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/play/adult-tennis/programs/national/usta-ntrp-ratings-faqs.html",
+          "checkedAt": "2026-12-26T06:24:00+09:00",
+          "claims": [
+            "공식 NTRP 등급은 USTA 리그·NTRP 대회 결과(최소 3경기)로 산출되는 연말 컴퓨터 등급이거나, 컴퓨터 등급이 없는 신규 선수가 TennisLink의 USTA Self-Rate 설문을 거쳐 받는 자가평가 등급(\"an NTRP entry-level rating assigned to a new player\")이다 — 'USTA가 리그·대회 결과로 산출하거나 USTA의 자가평가 절차를 거쳐 부여' 문장 뒷받침(이의제기·M/T 등급은 생략된 요약)",
+            "NTRP 자가점검 결과는 공식 NTRP 등급이 아니라는 문장"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-T2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.w3.org/TR/clipboard-apis/",
+          "checkedAt": "2026-12-26T06:24:00+09:00",
+          "claims": [
+            "navigator.clipboard는 [SecureContext]이고 writeText는 권한이 없으면 NotAllowedError로 거부될 수 있음 — '내용 복사' 코드가 clipboard 부재(throw)와 거부(catch)를 모두 실패 문구로 처리하는 것이 맞음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-T2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+          "checkedAt": "2026-12-26T06:24:00+09:00",
+          "claims": [
+            "본문 글자 4.5:1, 큰 글자 3:1, 비활성(disabled) 컴포넌트 글자는 예외, 대비 공식 (L1+0.05)/(L2+0.05) — 링크·버튼 대비 계산 기준"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-T2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+          "checkedAt": "2026-12-26T06:24:00+09:00",
+          "claims": [
+            "작성자가 스타일을 바꾼 포커스 표시는 인접 배경 대비 3:1이 필요(브라우저 기본 포커스만 예외) — 포커스 테두리 대비 감점 근거"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-T2-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.w3.org/WAI/tutorials/page-structure/headings/",
+          "checkedAt": "2026-12-26T06:24:00+09:00",
+          "claims": [
+            "제목 단계를 건너뛰지 말고 단계별로 중첩 — h1→h2→h3 구조 확인 기준"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-T2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T06:25:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-T2-editorial-review.json",
+        "contentHash": "f865eb1bfae488477bc5d6ad2f5c559516bdd325f27f8da22addaee65cb00b01"
       },
       "checks": [],
       "deployment": {
@@ -94177,7 +94307,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -125144,9 +125274,9 @@
       "sourceFiles": [
         "src/app/tennis-rules-quiz/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 77 rules-quiz author Q (executor); Risky batch 77 fix authors (executor)",
+      "readerQuestion": "동호회 경기에서 자주 헷갈리는 판정(토스한 공 잡기, 네트 포스트 서브, 풋폴트, 복식 리시브 순서 등)을 ITF 규칙대로 알고 있는지 어떻게 빨리 확인하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "943c6a50af7f851cf26417c5cf266bf301fe652de34ba78fa2365eb539f0a346",
@@ -125156,18 +125286,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "375379ad839374068562a0154f3c845091ed611deba5185e8979199ef504de35",
-        "scores": {},
-        "score": null,
+        "contentHash": "a3ea54db19c28a12108ca1d5a08c7befc24823f3132cab4c795d9ad31fe723bf",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T06:03:00+09:00",
+          "claims": [
+            "판정 표 6개 행의 판정과 조항 번호(16·18·19·22·23·25·26·15조)",
+            "노애드·매치 타이브레이크가 부록 VI 대체 방식이라는 설명",
+            "No-Let 대체 규칙이 부록 VI에 있다는 사실(감점 근거)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-Q-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T06:07:35+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-Q-editorial-review.json",
+        "contentHash": "a3ea54db19c28a12108ca1d5a08c7befc24823f3132cab4c795d9ad31fe723bf"
       },
       "checks": [],
       "deployment": {
@@ -125181,7 +125331,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -125193,9 +125343,9 @@
       "sourceFiles": [
         "src/app/tennis-rules-quiz/quiz/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 77 rules-quiz author Q (executor); Risky batch 77 fix authors (executor)",
+      "readerQuestion": "퀴즈를 키보드나 화면낭독기로도 끝까지 풀 수 있고, 이전 문항으로 돌아가 답을 바꾸면 점수가 제대로 계산되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "ac7def17482bf014b435d388ca07a8b477f91c903f843a722bb9c78616b18c15",
@@ -125205,18 +125355,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "0843da87e53db55411f52fa9ceeaa3f63b3128dc01936b2a64f9d507417eca99",
-        "scores": {},
-        "score": null,
+        "contentHash": "b3aab08ec9404900b91ffd6aca0eba64533b44cb64c54c619939eec62cfb58d1",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T06:03:00+09:00",
+          "claims": [
+            "24개 문항 전체의 정답과 문항 상황 설정",
+            "Q5·Q11 보기 중복 판단 근거(22조 마지막 문단: 서비스 렛이면 그 서브를 다시 넣음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-Q-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T06:07:35+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-Q-editorial-review.json",
+        "contentHash": "b3aab08ec9404900b91ffd6aca0eba64533b44cb64c54c619939eec62cfb58d1"
       },
       "checks": [],
       "deployment": {
@@ -125230,7 +125399,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -125242,9 +125411,9 @@
       "sourceFiles": [
         "src/app/tennis-rules-quiz/result/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 77 rules-quiz author Q (executor); Risky batch 77 fix authors (executor)",
+      "readerQuestion": "내 점수와 등급, 틀린 문항의 정답과 근거 조항, 다시 볼 영역을 정확히 보여 주나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3f9f8d89fa83fbaf1782acf94ae6a3a8bc40567a4a14621756a1e667e39d26d7",
@@ -125254,18 +125423,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "66d12ca0ced974aec4938896bb781b95f67d95effad478fcdd645239bda18b42",
-        "scores": {},
-        "score": null,
+        "contentHash": "b79c8deb47707906ab9270775fd565acd85df342d10f4d510a1ccb7e6103acb5",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-26T06:03:00+09:00",
+          "claims": [
+            "오답 해설 24개의 판정과 조항 번호",
+            "부록 VI 노애드 혼합복식 예외(Q13 감점 근거)",
+            "26조 사례 5의 적용 범위(Q23 감점 근거)",
+            "27조 c의 폴트 불인정·볼 교체 규정(Q21 감점 근거)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-Q-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-26T06:07:35+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch77-Q-editorial-review.json",
+        "contentHash": "b79c8deb47707906ab9270775fd565acd85df342d10f4d510a1ccb7e6103acb5"
       },
       "checks": [],
       "deployment": {
@@ -125279,7 +125469,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
