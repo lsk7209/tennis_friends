@@ -1,77 +1,93 @@
 'use client';
 
-import React, { useMemo, Suspense } from 'react';
+import React, { useMemo, useSyncExternalStore, Suspense } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { toast } from 'sonner';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import {ArrowRight, RotateCcw, Share2, ShoppingCart, Star, CheckCircle, Target, ArrowLeft} from 'lucide-react';
-import { EquipmentResult, RacketRecommendation, StringRecommendation } from '@/lib/equipmentRecommendation';
+import {ArrowRight, RotateCcw, Share2, Info, Star, Target, ArrowLeft} from 'lucide-react';
+import {
+  ACCESSORY_EXAMPLES,
+  EQUIPMENT_REASONS_STORAGE_KEY,
+  EquipmentResult,
+  getRacketsByIds,
+  getStringsByIds,
+} from '@/lib/equipmentRecommendation';
 import { safeJsonParse } from '@/lib/safe-json';
+import { safeStorageGet } from '@/lib/safe-storage';
 import { FadeIn, SlideUp, StaggeredAnimation, StaggeredItem } from '@/components/ScrollAnimation';
 import UtilityResultLinks from '@/components/UtilityResultLinks';
 import { AccessibleErrorState } from '@/components/AccessibleErrorState';
 
-const EMPTY_ACCESSORIES: EquipmentResult['accessories'] = {
-  grip: [],
-  overgrip: [],
-  dampener: [],
-  bag: []
+type StoredReasons = {
+  key: string;
+  items: Record<string, { matchScore: number; reasons: string[] }>;
 };
 
-const EMPTY_BUDGET: EquipmentResult['totalBudget'] = {
-  min: 0,
-  max: 0,
-  recommended: 0
-};
+const parseIds = (value: string | null) =>
+  (value ?? '').split(',').map((id) => id.trim()).filter(Boolean).slice(0, 3);
+
+const noopSubscribe = () => () => {};
 
 function EquipmentRecommendationResultContent() {
   const searchParams = useSearchParams();
   const router = useRouter();
+  // 결과 주소에는 후보 id만 있습니다. 이름과 편집 점수는 도구 목록에서 다시 찾습니다.
   const result = useMemo<EquipmentResult | null>(() => {
-      const rackets = safeJsonParse<RacketRecommendation[]>(searchParams.get('rackets'), []);
-      const strings = safeJsonParse<StringRecommendation[]>(searchParams.get('strings'), []);
-      const accessories = safeJsonParse<EquipmentResult['accessories']>(searchParams.get('accessories'), EMPTY_ACCESSORIES);
-      const totalBudget = safeJsonParse<EquipmentResult['totalBudget']>(searchParams.get('totalBudget'), EMPTY_BUDGET);
-      if (
-        rackets.length === 0 ||
-        strings.length === 0 ||
-        ![totalBudget.min, totalBudget.max, totalBudget.recommended].every(Number.isFinite)
-      ) return null;
+      const rackets = getRacketsByIds(parseIds(searchParams.get('rackets')));
+      const strings = getStringsByIds(parseIds(searchParams.get('strings')));
+      if (rackets.length === 0 || strings.length === 0) return null;
       return {
         rackets,
         strings,
-        accessories,
-        totalBudget
+        accessories: ACCESSORY_EXAMPLES,
+        // 가격 데이터가 없어 화면에 쓰지 않습니다.
+        totalBudget: { min: 0, max: 0, recommended: 0 }
       };
   }, [searchParams]);
+
+  // 점수와 적용된 규칙은 답한 탭의 sessionStorage에만 있습니다. 공유 링크로 연 경우에는 없습니다.
+  // 서버 렌더링과 첫 화면에서는 null, 브라우저에서는 이 탭의 sessionStorage 값을 읽습니다.
+  const raw = useSyncExternalStore(
+    noopSubscribe,
+    () => safeStorageGet(EQUIPMENT_REASONS_STORAGE_KEY, 'session'),
+    () => null
+  );
+  const stored = useMemo<StoredReasons | null>(() => {
+    if (!result) return null;
+    const key = `${result.rackets.map((r) => r.id).join(',')}|${result.strings.map((s) => s.id).join(',')}`;
+    const parsed = safeJsonParse<StoredReasons | null>(raw, null);
+    return parsed && parsed.key === key && parsed.items ? parsed : null;
+  }, [raw, result]);
+  const storedFor = (id: string) => stored?.items[id];
 
   const handleRetake = () => {
     router.push('/utility/equipment-recommendation/test');
   };
 
-  const handleShare = () => {
+  const handleShare = async () => {
+    const url = window.location.href;
     if (navigator.share) {
-      navigator.share({
-        title: 'TennisFriends 장비 추천 결과',
-        text: '나에게 맞는 테니스 장비를 추천받았습니다!',
-        url: window.location.href
-      });
-    } else {
-      navigator.clipboard.writeText(window.location.href);
-      toast.success('링크가 복사되었습니다!');
+      try {
+        await navigator.share({
+          title: 'TennisFriends 장비 후보 결과',
+          text: 'TennisFriends 규칙 기반 장비 후보 결과입니다(후보 이름만 담긴 링크).',
+          url
+        });
+      } catch (error) {
+        // 사용자가 공유 창을 닫은 경우는 안내하지 않습니다.
+        if (error instanceof DOMException && error.name === 'AbortError') return;
+        toast.error('공유하지 못했습니다. 주소창의 링크를 직접 복사해 주세요.');
+      }
+      return;
     }
-  };
-
-  const getPriceRangeGradient = (range: string) => {
-    switch (range) {
-      case 'low': return 'from-green-500 to-emerald-500';
-      case 'medium': return 'from-blue-500 to-cyan-500';
-      case 'high': return 'from-purple-500 to-pink-500';
-      case 'premium': return 'from-yellow-500 to-orange-500';
-      default: return 'from-gray-500 to-gray-600';
+    try {
+      await navigator.clipboard.writeText(url);
+      toast.success('결과 링크를 클립보드에 복사했습니다.');
+    } catch {
+      toast.error('링크를 복사하지 못했습니다. 주소창의 링크를 직접 복사해 주세요.');
     }
   };
 
@@ -126,34 +142,37 @@ function EquipmentRecommendationResultContent() {
           <div className="text-center mb-8">
             <Badge className="bg-white/20 backdrop-blur-sm border border-white/30 text-white px-6 py-2 mb-6 text-sm font-semibold shadow-lg">
               <Target className="h-4 w-4 mr-2 inline" />
-              장비 추천 완료
+              규칙 기반 후보
             </Badge>
             <h1 className="text-4xl md:text-6xl font-extrabold text-white mb-4">
-              당신에게 최적화된 장비 추천
+              답변으로 고른 라켓·스트링 후보
             </h1>
             <p className="text-white/90 text-lg md:text-xl font-medium">
-              플레이 스타일과 실력에 맞는 완벽한 조합을 찾았습니다
+              도구 목록(라켓 8종·스트링 6종)에 정해진 가점 규칙을 적용해 점수가 높은 순으로 고른 참고용 후보입니다
             </p>
+            <p className="mt-3 text-white/80 text-sm">공유하기로 보내는 링크에는 후보 이름만 담기고 답변·점수·적용된 규칙은 담기지 않습니다.</p>
           </div>
         </div>
       </section>
 
-      {/* Budget Summary */}
-      <section className="py-12 md:py-20 bg-white">
-        <div className="container mx-auto max-w-7xl px-4">
+      {/* How to read */}
+      <section className="py-12 md:py-16 bg-white">
+        <div className="container mx-auto max-w-5xl px-4">
           <FadeIn>
-            <Card className="bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50 border-0 shadow-2xl hover:shadow-3xl transition-all duration-500 mb-8">
-              <CardContent className="p-12 text-center">
-                <div className="w-20 h-20 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-xl">
-                  <ShoppingCart className="h-10 w-10 text-white" />
-                </div>
-                <h2 className="text-3xl font-bold text-gray-900 mb-6">예상 총 비용</h2>
-                <div className="text-6xl md:text-7xl font-extrabold bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent mb-4">
-                  {result.totalBudget.recommended.toLocaleString()}원
-                </div>
-                <p className="text-gray-600 text-xl">
-                  {result.totalBudget.min.toLocaleString()}원 ~ {result.totalBudget.max.toLocaleString()}원
-                </p>
+            <Card className="bg-amber-50 border-amber-200 shadow-sm">
+              <CardContent className="p-6 md:p-8">
+                <h2 className="flex items-center gap-2 text-2xl font-bold text-gray-900 mb-4">
+                  <Info className="h-6 w-6 text-amber-700" />
+                  결과를 읽는 법
+                </h2>
+                <ul className="list-disc space-y-2 pl-5 text-sm md:text-base leading-7 text-gray-800">
+                  <li>후보는 도구에 들어 있는 짧은 목록에서만 고릅니다. 시장의 모든 제품을 비교한 결과가 아닙니다.</li>
+                  <li>파워·컨트롤·스핀·편안함 점수는 TennisFriends 편집팀이 붙인 값이며 측정치가 아닙니다.</li>
+                  <li>헤드 크기·무게·밸런스·소재 같은 제조사 사양은 이 도구에 들어 있지 않습니다. 같은 모델명이라도 세대·버전마다 사양이 다르니 구매 전 제조사 공식 사양표에서 확인하세요.</li>
+                  <li>가격 정보는 도구에 없어 표시하지 않으며, 후보 순서는 가격과 관계없습니다.</li>
+                  <li>결과 주소(URL)에는 후보 제품 id만 담기고 나이대·친 기간·성향·부위 선택은 담기지 않습니다. 각 후보의 점수와 '적용된 규칙'은 답한 브라우저 탭에만 잠시 보관되어 그 탭에서만 보이고, 탭을 닫으면 사라집니다. 점수가 같으면 도구 목록 순서대로 보여 줍니다.</li>
+                  <li>어떤 라켓이나 스트링도 부상을 예방하거나 치료한다고 보장하지 않습니다. 영국 국민보건서비스(NHS)는 팔꿈치 통증이 쉬고 스스로 관리해도 2주 이상 이어지면 의사(GP)와 상의하라고 안내합니다(<a href="https://www.nhs.uk/conditions/tennis-elbow/" target="_blank" rel="noopener noreferrer" className="underline">NHS: Tennis elbow</a>). 어깨 통증도 계속되면 장비를 바꾸기 전에 의사나 물리치료사와 상의하세요.</li>
+                </ul>
               </CardContent>
             </Card>
           </FadeIn>
@@ -166,10 +185,10 @@ function EquipmentRecommendationResultContent() {
           <SlideUp>
             <div className="text-center mb-12">
               <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">
-                추천 라켓 TOP 3
+                라켓 후보 3개
               </h2>
               <p className="text-gray-600 text-xl">
-                당신의 플레이 스타일에 최적화된 라켓들입니다
+                규칙 점수가 높은 순서입니다
               </p>
             </div>
           </SlideUp>
@@ -178,21 +197,18 @@ function EquipmentRecommendationResultContent() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {result.rackets.map((racket, index) => (
                 <StaggeredItem key={racket.id}>
-                  <Card className={`bg-white border-0 shadow-2xl hover:shadow-3xl transition-all duration-500 group cursor-pointer overflow-hidden relative ${
+                  <Card className={`bg-white border-0 shadow-2xl overflow-hidden relative ${
                     index === 0 ? 'ring-4 ring-yellow-400 ring-opacity-50' : ''
                   }`}>
-                    <div className={`absolute inset-0 bg-gradient-to-br ${getPriceRangeGradient(racket.priceRange)} opacity-0 group-hover:opacity-5 transition-opacity duration-500`}></div>
                     <CardHeader className="pb-4 relative z-10">
                       <div className="flex items-center justify-between mb-4">
-                        <Badge className={`px-4 py-2 text-sm font-bold text-white shadow-lg bg-gradient-to-r ${getPriceRangeGradient(racket.priceRange)}`}>
-                          {racket.priceRange === 'low' ? '저예산' : 
-                           racket.priceRange === 'medium' ? '중간가격' :
-                           racket.priceRange === 'high' ? '고가' : '프리미엄'}
+                        <Badge className="px-4 py-2 text-sm font-bold text-white shadow-lg bg-gradient-to-r from-indigo-500 to-purple-500">
+                          {storedFor(racket.id) ? `규칙 점수 ${storedFor(racket.id)!.matchScore}점` : `${index + 1}순위 후보`}
                         </Badge>
                         {index === 0 && (
                           <Badge className="bg-gradient-to-r from-yellow-400 to-orange-400 text-white px-4 py-2 text-sm font-bold shadow-lg">
                             <Star className="h-3 w-3 mr-1 fill-white" />
-                            BEST
+                            규칙 점수 1위
                           </Badge>
                         )}
                       </div>
@@ -202,33 +218,29 @@ function EquipmentRecommendationResultContent() {
                     
                     <CardContent className="pt-0 relative z-10">
                       <div className="mb-6">
-                        <div className="text-3xl font-extrabold text-gray-900 mb-3">
-                          {racket.price.toLocaleString()}원
-                        </div>
                         <p className="text-gray-600 text-base leading-relaxed mb-6">
                           {racket.description}
                         </p>
                       </div>
                       
-                      {/* Specifications */}
-                      <div className="space-y-3 mb-6 bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-4">
-                        <div className="flex justify-between text-sm font-medium">
-                          <span className="text-gray-600">헤드 사이즈:</span>
-                          <span className="text-gray-900 font-bold">{racket.headSize}</span>
-                        </div>
-                        <div className="flex justify-between text-sm font-medium">
-                          <span className="text-gray-600">무게:</span>
-                          <span className="text-gray-900 font-bold">{racket.weight}</span>
-                        </div>
-                        <div className="flex justify-between text-sm font-medium">
-                          <span className="text-gray-600">밸런스:</span>
-                          <span className="text-gray-900 font-bold">{racket.balance}</span>
-                        </div>
+                      {/* Applied rules */}
+                      <div className="mb-6 bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-4">
+                        <h4 className="text-sm font-bold text-gray-900 mb-2">적용된 규칙</h4>
+                        {storedFor(racket.id) && storedFor(racket.id)!.reasons.length > 0 ? (
+                          <ul className="list-disc space-y-1 pl-5 text-xs leading-5 text-gray-700">
+                            {storedFor(racket.id)!.reasons.map((reason) => (
+                              <li key={reason}>{reason}</li>
+                            ))}
+                          </ul>
+                        ) : (
+                          <p className="text-xs leading-5 text-gray-700">이 화면에는 점수와 적용된 규칙이 없습니다. 결과 주소에는 후보 id만 담기므로, 공유받은 링크이거나 답한 탭을 닫았다면 규칙은 보이지 않습니다.</p>
+                        )}
+                        <p className="mt-3 text-xs leading-5 text-gray-500">무게·밸런스·헤드 크기는 세대·버전마다 다르니 제조사 공식 사양표에서 확인하세요.</p>
                       </div>
                       
                       {/* Performance Scores */}
                       <div className="mb-6">
-                        <h4 className="text-base font-bold text-gray-900 mb-4">성능 점수</h4>
+                        <h4 className="text-base font-bold text-gray-900 mb-4">편집 점수 (측정치 아님)</h4>
                         <div className="grid grid-cols-2 gap-3">
                           {[
                             { label: '파워', value: racket.power },
@@ -245,7 +257,7 @@ function EquipmentRecommendationResultContent() {
                               </div>
                               <div className="w-full h-2 bg-gray-200 rounded-full overflow-hidden">
                                 <div 
-                                  className={`h-full bg-gradient-to-r ${getPriceRangeGradient(racket.priceRange)} transition-all duration-1000`}
+                                  className="h-full bg-gradient-to-r from-indigo-500 to-purple-500"
                                   style={{ width: `${(item.value / 10) * 100}%` }}
                                 ></div>
                               </div>
@@ -254,23 +266,7 @@ function EquipmentRecommendationResultContent() {
                         </div>
                       </div>
                       
-                      {/* Pros */}
-                      <div className="mb-6">
-                        <h4 className="text-base font-bold text-gray-900 mb-3">장점</h4>
-                        <ul className="space-y-2">
-                          {racket.pros.slice(0, 2).map((pro, proIndex) => (
-                            <li key={proIndex} className="flex items-start gap-2 text-sm text-gray-700">
-                              <CheckCircle className="h-4 w-4 text-green-600 flex-shrink-0 mt-0.5" />
-                              <span className="leading-relaxed">{pro}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
                       
-                      <Button className={`w-full bg-gradient-to-r ${getPriceRangeGradient(racket.priceRange)} hover:opacity-90 text-white px-6 py-4 text-base font-bold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105`}>
-                        <ShoppingCart className="h-5 w-5 mr-2" />
-                        구매하기
-                      </Button>
                     </CardContent>
                   </Card>
                 </StaggeredItem>
@@ -286,10 +282,10 @@ function EquipmentRecommendationResultContent() {
           <SlideUp>
             <div className="text-center mb-12">
               <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">
-                추천 스트링 TOP 3
+                스트링 후보 3개
               </h2>
               <p className="text-gray-600 text-xl">
-                라켓과 완벽하게 어울리는 스트링들입니다
+                라켓 후보와 따로 계산한 규칙 점수 순서입니다
               </p>
             </div>
           </SlideUp>
@@ -298,19 +294,18 @@ function EquipmentRecommendationResultContent() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {result.strings.map((string, index) => (
                 <StaggeredItem key={string.id}>
-                  <Card className={`bg-white border-0 shadow-2xl hover:shadow-3xl transition-all duration-500 group cursor-pointer overflow-hidden relative ${
+                  <Card className={`bg-white border-0 shadow-2xl overflow-hidden relative ${
                     index === 0 ? 'ring-4 ring-green-400 ring-opacity-50' : ''
                   }`}>
-                    <div className="absolute inset-0 bg-gradient-to-br from-green-500 to-emerald-500 opacity-0 group-hover:opacity-5 transition-opacity duration-500"></div>
                     <CardHeader className="pb-4 relative z-10">
                       <div className="flex items-center justify-between mb-4">
                         <Badge className="bg-gradient-to-r from-green-500 to-emerald-500 text-white px-4 py-2 text-sm font-bold shadow-lg">
-                          {string.material}
+                          {storedFor(string.id) ? `규칙 점수 ${storedFor(string.id)!.matchScore}점` : `${index + 1}순위 후보`}
                         </Badge>
                         {index === 0 && (
                           <Badge className="bg-gradient-to-r from-yellow-400 to-orange-400 text-white px-4 py-2 text-sm font-bold shadow-lg">
                             <Star className="h-3 w-3 mr-1 fill-white" />
-                            BEST
+                            규칙 점수 1위
                           </Badge>
                         )}
                       </div>
@@ -320,29 +315,29 @@ function EquipmentRecommendationResultContent() {
                     
                     <CardContent className="pt-0 relative z-10">
                       <div className="mb-6">
-                        <div className="text-3xl font-extrabold text-gray-900 mb-3">
-                          {string.price.toLocaleString()}원
-                        </div>
                         <p className="text-gray-600 text-base leading-relaxed mb-6">
                           {string.description}
                         </p>
                       </div>
                       
-                      {/* Specifications */}
-                      <div className="space-y-3 mb-6 bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl p-4">
-                        <div className="flex justify-between text-sm font-medium">
-                          <span className="text-gray-600">게이지:</span>
-                          <span className="text-gray-900 font-bold">{string.gauge}</span>
-                        </div>
-                        <div className="flex justify-between text-sm font-medium">
-                          <span className="text-gray-600">텐션:</span>
-                          <span className="text-gray-900 font-bold">{string.tension}</span>
-                        </div>
+                      {/* Applied rules */}
+                      <div className="mb-6 bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl p-4">
+                        <h4 className="text-sm font-bold text-gray-900 mb-2">적용된 규칙</h4>
+                        {storedFor(string.id) && storedFor(string.id)!.reasons.length > 0 ? (
+                          <ul className="list-disc space-y-1 pl-5 text-xs leading-5 text-gray-700">
+                            {storedFor(string.id)!.reasons.map((reason) => (
+                              <li key={reason}>{reason}</li>
+                            ))}
+                          </ul>
+                        ) : (
+                          <p className="text-xs leading-5 text-gray-700">이 화면에는 점수와 적용된 규칙이 없습니다. 결과 주소에는 후보 id만 담기므로, 공유받은 링크이거나 답한 탭을 닫았다면 규칙은 보이지 않습니다.</p>
+                        )}
+                        <p className="mt-3 text-xs leading-5 text-gray-600">소재·게이지는 제조사 공식 페이지에서, 텐션은 라켓에 표시된 제조사 권장 범위 안에서 정하세요.</p>
                       </div>
                       
                       {/* Performance Scores */}
                       <div className="mb-6">
-                        <h4 className="text-base font-bold text-gray-900 mb-4">성능 점수</h4>
+                        <h4 className="text-base font-bold text-gray-900 mb-4">편집 점수 (측정치 아님)</h4>
                         <div className="grid grid-cols-2 gap-3">
                           {[
                             { label: '파워', value: string.power },
@@ -368,23 +363,7 @@ function EquipmentRecommendationResultContent() {
                         </div>
                       </div>
                       
-                      {/* Pros */}
-                      <div className="mb-6">
-                        <h4 className="text-base font-bold text-gray-900 mb-3">장점</h4>
-                        <ul className="space-y-2">
-                          {string.pros.slice(0, 2).map((pro, proIndex) => (
-                            <li key={proIndex} className="flex items-start gap-2 text-sm text-gray-700">
-                              <CheckCircle className="h-4 w-4 text-green-600 flex-shrink-0 mt-0.5" />
-                              <span className="leading-relaxed">{pro}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
                       
-                      <Button className="w-full bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700 text-white px-6 py-4 text-base font-bold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105">
-                        <ShoppingCart className="h-5 w-5 mr-2" />
-                        구매하기
-                      </Button>
                     </CardContent>
                   </Card>
                 </StaggeredItem>
@@ -394,48 +373,17 @@ function EquipmentRecommendationResultContent() {
         </div>
       </section>
 
-      {/* Accessories Section */}
-      <section className="py-12 md:py-20 bg-gradient-to-br from-gray-50 to-purple-50">
-        <div className="container mx-auto max-w-7xl px-4">
-          <SlideUp>
-            <div className="text-center mb-12">
-              <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">
-                추천 액세서리
-              </h2>
-              <p className="text-gray-600 text-xl">
-                완벽한 테니스 경험을 위한 필수 액세서리들입니다
+      {/* Accessories note */}
+      <section className="py-8 bg-gradient-to-br from-gray-50 to-purple-50">
+        <div className="container mx-auto max-w-5xl px-4">
+          <Card className="bg-white border-gray-200 shadow-sm">
+            <CardContent className="p-5">
+              <h2 className="text-lg font-bold text-gray-900 mb-2">액세서리</h2>
+              <p className="text-sm leading-6 text-gray-700">
+                {result.accessories.overgrip[0]}·{result.accessories.dampener[0]}·{result.accessories.bag[0]}은 답변과 관계없이 점수를 매기지 않으며 특정 제품을 고르지 않습니다. 필요하면 쓰는 라켓과 손에 맞는지 매장에서 직접 확인하세요.
               </p>
-            </div>
-          </SlideUp>
-          
-          <StaggeredAnimation staggerDelay={0.1}>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {[
-                { icon: '🎾', title: '그립', items: result.accessories.grip },
-                { icon: '🛡️', title: '오버그립', items: result.accessories.overgrip },
-                { icon: '🔇', title: '댐프너', items: result.accessories.dampener },
-                { icon: '🎒', title: '라켓백', items: result.accessories.bag }
-              ].map((category, index) => (
-                <StaggeredItem key={index}>
-                  <Card className="bg-white border-0 shadow-xl hover:shadow-2xl transition-all duration-500 group cursor-pointer overflow-hidden relative">
-                    <div className="absolute inset-0 bg-gradient-to-br from-indigo-500 to-purple-500 opacity-0 group-hover:opacity-5 transition-opacity duration-500"></div>
-                    <CardContent className="p-8 text-center relative z-10">
-                      <div className="text-5xl mb-4 group-hover:scale-110 transition-transform duration-300">{category.icon}</div>
-                      <h3 className="text-xl font-bold text-gray-900 mb-4">{category.title}</h3>
-                      <ul className="space-y-2">
-                        {category.items.map((item, itemIndex) => (
-                          <li key={itemIndex} className="flex items-center justify-center gap-2 text-sm text-gray-600">
-                            <div className="w-1.5 h-1.5 bg-indigo-500 rounded-full"></div>
-                            {item}
-                          </li>
-                        ))}
-                      </ul>
-                    </CardContent>
-                  </Card>
-                </StaggeredItem>
-              ))}
-            </div>
-          </StaggeredAnimation>
+            </CardContent>
+          </Card>
         </div>
       </section>
 
@@ -447,6 +395,9 @@ function EquipmentRecommendationResultContent() {
               <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-8">
                 다음 단계
               </h2>
+              <p className="mx-auto mb-6 max-w-2xl text-sm leading-6 text-gray-600">
+                공유 링크에는 후보 제품 id만 담깁니다. 나이대·부상 선택 같은 답변과 점수·적용된 규칙은 담기지 않아, 받는 사람에게는 후보 이름과 편집 점수만 보입니다.
+              </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
                 <Button
                   onClick={handleRetake}
@@ -454,7 +405,7 @@ function EquipmentRecommendationResultContent() {
                   className="text-gray-900 bg-white border-2 border-gray-300 hover:border-indigo-500 px-8 py-4 text-lg font-bold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
                 >
                   <RotateCcw className="h-5 w-5 mr-2" />
-                  다시 추천받기
+                  다시 답하기
                 </Button>
                 <Button
                   onClick={handleShare}
@@ -496,10 +447,10 @@ function EquipmentRecommendationResultContent() {
                     <div className="absolute inset-0 bg-gradient-to-br from-green-500 to-emerald-500 opacity-0 group-hover:opacity-5 transition-opacity duration-500"></div>
                     <CardContent className="p-8 text-center relative z-10">
                       <div className="w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-500 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">
-                        <span className="text-3xl">🎾</span>
+                        <span className="text-3xl" aria-hidden="true">🎾</span>
                       </div>
                       <h3 className="text-xl font-bold text-gray-900 mb-2">NTRP 실력 테스트</h3>
-                      <p className="text-gray-600 text-sm">정확한 실력 측정</p>
+                      <p className="text-gray-600 text-sm">질문으로 해 보는 자기 평가</p>
                     </CardContent>
                   </Card>
                 </Link>
@@ -511,10 +462,10 @@ function EquipmentRecommendationResultContent() {
                     <div className="absolute inset-0 bg-gradient-to-br from-blue-500 to-cyan-500 opacity-0 group-hover:opacity-5 transition-opacity duration-500"></div>
                     <CardContent className="p-8 text-center relative z-10">
                       <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">
-                        <span className="text-3xl">⚙️</span>
+                        <span className="text-3xl" aria-hidden="true">⚙️</span>
                       </div>
                       <h3 className="text-xl font-bold text-gray-900 mb-2">스트링 텐션 계산기</h3>
-                      <p className="text-gray-600 text-sm">최적의 텐션 설정</p>
+                      <p className="text-gray-600 text-sm">시작 텐션 참고 계산</p>
                     </CardContent>
                   </Card>
                 </Link>
@@ -526,10 +477,10 @@ function EquipmentRecommendationResultContent() {
                     <div className="absolute inset-0 bg-gradient-to-br from-red-500 to-orange-500 opacity-0 group-hover:opacity-5 transition-opacity duration-500"></div>
                     <CardContent className="p-8 text-center relative z-10">
                       <div className="w-16 h-16 bg-gradient-to-br from-red-500 to-orange-500 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">
-                        <span className="text-3xl">🛡️</span>
+                        <span className="text-3xl" aria-hidden="true">🛡️</span>
                       </div>
                       <h3 className="text-xl font-bold text-gray-900 mb-2">부상 위험 체크</h3>
-                      <p className="text-gray-600 text-sm">안전한 플레이 가이드</p>
+                      <p className="text-gray-600 text-sm">훈련 부담 점검 질문</p>
                     </CardContent>
                   </Card>
                 </Link>
@@ -540,24 +491,24 @@ function EquipmentRecommendationResultContent() {
       </section>
 
       <UtilityResultLinks
-        title="추천 결과 검증하기"
-        description="장비 추천을 레벨, 스타일, 부상 위험 기준으로 한 번 더 확인하세요."
+        title="후보를 다른 기준으로 다시 보기"
+        description="장비 후보를 플레이 스타일, 텐션, 훈련 부담 관점에서 한 번 더 점검해 보세요."
         source="equipment-recommendation-result"
         links={[
           {
             href: '/utility/play-style-test',
             title: '플레이 스타일 테스트',
-            description: '추천 장비가 실제 포인트 운영 방식과 맞는지 확인합니다.'
+            description: '내 포인트 운영 성향을 질문으로 정리해 후보와 비교해 봅니다.'
           },
           {
             href: '/utility/string-tension',
             title: '스트링 텐션 계산기',
-            description: '스트링 추천을 바로 적용 가능한 시작 텐션으로 바꿉니다.'
+            description: '스트링을 맬 때 참고할 시작 텐션을 계산해 봅니다.'
           },
           {
             href: '/utility/injury-risk',
             title: '부상 위험 체크',
-            description: '장비 변경 전 편안함과 훈련 부담 문제를 점검합니다.'
+            description: '장비를 바꾸기 전에 훈련 부담을 질문으로 점검해 봅니다.'
           }
         ]}
       />

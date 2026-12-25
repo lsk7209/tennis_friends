@@ -1,0 +1,184 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T20:03:26+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/utility/equipment-recommendation/test, /utility/equipment-recommendation/result — Y3 이후 통합 담당 변경분 재검토(safe-storage 도입, result의 useSyncExternalStore, test 선택지 '중·고급자 (3-5년)', 부위 질문 아래 NHS 문장). src/lib/equipmentRecommendation.ts는 Y3 스크래치 복사본과 diff로 동일 확인.",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: NHS Tennis elbow(https://www.nhs.uk/conditions/tennis-elbow/, 최종 검토 2024-05-31). NHS Shoulder pain·Tennis Warehouse 텐션 안내는 Y3(같은 날 19:57) 확인 내용을 그대로 사용. 코드 검증: src/lib/safe-storage.ts·safe-json.ts를 /tmp/eqrev4에 복사해 node --experimental-strip-types로 서버·차단·용량 초과·부재·정상 경우와 결과 화면 키 판정식을 실행(스크립트 /tmp/eqrev4scripts). 브라우저 렌더는 실행하지 않음. 저장소에는 아무것도 쓰지 않음.",
+  "items": [
+    {
+      "route": "/utility/equipment-recommendation/test",
+      "contentHash": "35d0c214b7009156ce9c111e1c117e84d343be8d4e9038cc1c7cd5459f82912c",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 100,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "지난 감점이던 선택지 '고급자 (3-5년)'가 '중·고급자 (3-5년)'로 바뀌어 바로 아래 안내('3~5년은 중급자·고급자 분류')와 용어가 맞습니다.",
+        "부위 질문 아래 새 문장이 NHS Tennis elbow 원문과 같습니다. '쉬고 스스로 관리해도 2주 이상'은 원문 'after resting your elbow and trying self-care treatments for at least 2 weeks'와 일치하고, 비응급 GP 안내를 '의사와 상의'로 옮겨 진료 기준을 좁히거나 넓히지 않았습니다.",
+        "'어떤 장비도 예방·치료를 보장하지 않는다'는 문장은 NHS가 아니라 편집 문장으로 분리돼 있고, NHS에 장비 효과 주장이 없다는 점과도 모순되지 않습니다.",
+        "저장이 safeStorageSet(…, 'session')으로 바뀌었고, 스크래치 실행에서 서버·접근 차단·용량 초과·저장소 없음 모두 예외 없이 false를 돌려줍니다. 저장에 실패해도 결과 주소로 정상 이동하므로 이전 동작(답한 탭에서만 규칙 표시)이 유지되고 차단 환경에서도 화면이 깨지지 않습니다.",
+        "결과 주소는 여전히 ?rackets=id,id,id&strings=id,id,id 로만 만들어지며, 질문별 안내 4개는 바뀌지 않은 lib 규칙과 일치합니다."
+      ],
+      "deductions": [],
+      "sources": [
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-25T20:00:00+09:00",
+          "claims": [
+            "Non-urgent advice: 쉬고 자가 관리를 최소 2주 해도 팔꿈치 통증이 남으면 GP(원문 'still have elbow pain after resting your elbow and trying self-care treatments for at least 2 weeks')",
+            "긴급·111·A&E 기준 없음 — '의사와 상의' 문장이 진료 기준을 좁히거나 넓히지 않음",
+            "라켓·장비 교체 언급 없음(자가 관리로 팔뚝 스트랩·보호대만 언급) — '어떤 장비도 예방·치료를 보장하지 않는다'는 편집 문장과 모순 없음",
+            "페이지 최종 검토 2024-05-31, 다음 검토 2027-05-31"
+          ]
+        },
+        {
+          "id": "scratch-safe-storage",
+          "url": "file:///tmp/eqrev4 (src/lib/safe-storage.ts·safe-json.ts 복사본, node --experimental-strip-types; 스크립트 /tmp/eqrev4scripts/run.mts)",
+          "official": false,
+          "checkedAt": "2026-12-25T20:00:00+09:00",
+          "claims": [
+            "window 없음(서버): get null, set false",
+            "sessionStorage 접근이 예외(SecurityError): get null, set false",
+            "getItem/setItem 예외(용량 초과 등): get null, set false",
+            "sessionStorage 없음: get null, set false",
+            "정상: 'session' 영역에만 쓰고 읽음(localStorage 값 섞이지 않음)",
+            "결과 화면과 같은 판정식: 키가 id 조합과 같을 때만 값 사용, 키 불일치·null·깨진 JSON·items 없음은 모두 null"
+          ]
+        },
+        {
+          "id": "scratch-run-lib",
+          "url": "file:///tmp/eqrev3 (src/lib/equipmentRecommendation.ts 복사본 — 이번에 diff로 현재 파일과 동일함 확인)",
+          "official": false,
+          "checkedAt": "2026-12-25T20:00:00+09:00",
+          "claims": [
+            "지난 검토(Y3)의 576개 조합 결과가 그대로 유효: 규칙·점수·상위 3 불일치 0, 스핀 성향 60/144에서 1위 스핀 7점, 1년 미만 144/144 Clash 100 1위"
+          ]
+        }
+      ],
+      "reviewNotes": "지난 검토의 유일한 감점(언어 1점)이 해소됨. 공식 출처는 이번에 추가된 NHS 문장에 대한 NHS Tennis elbow(직접 다시 읽음). currentStep >= questions.length 로딩 화면은 여전히 도달하지 않는 코드(정리 권장). 머리말 '탭에만 잠시 보관'은 저장이 차단된 브라우저에서는 아예 보관되지 않으므로 '보관될 수 있으며' 정도가 더 정확함(결과 화면이 그 경우를 안내하므로 감점 없음). NHS 링크가 새 탭으로 열린다는 표시가 없음(권장 사항). 브라우저 렌더는 실행하지 않고 코드 판독."
+    },
+    {
+      "route": "/utility/equipment-recommendation/result",
+      "contentHash": "9fc00cdb919cfa2dcd2d64708016c08c1cce6885cbb0382486159ddaa103a1ad",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "useSyncExternalStore로 바꾼 읽기는 서버 스냅샷 null, 브라우저 스냅샷 safeStorageGet(키, 'session')이라 서버와 저장 차단·부재 환경에서는 null, 답한 탭에서는 저장값을 씁니다. 스냅샷이 문자열이라 렌더마다 같은 값으로 비교돼 반복 렌더 문제가 없습니다.",
+        "저장값은 'key'가 주소의 라켓·스트링 id 조합과 같고 items가 있을 때만 쓰입니다. 스크래치 실행에서 키 불일치·null·깨진 JSON·items 없음이 모두 null로 떨어져, 공유 링크나 다른 결과의 저장값이 섞이지 않는 이전 동작이 그대로입니다.",
+        "공유 링크로 열면 '1순위 후보' 배지와 이름·편집 점수만 보이고 규칙이 없는 이유를 알려 줍니다. 팔꿈치 문장은 NHS 원문(쉬고 자가 관리 최소 2주 뒤에도 통증 → GP)과 같습니다.",
+        "lib가 지난 검토 때와 같아(diff 확인) 576개 조합에서 확인한 점수·순서·규칙 합 일치가 그대로 유효합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'결과를 읽는 법' 마지막 항목 어깨 문장",
+          "reason": "이전과 같이 '어깨 통증도 계속되면 장비를 바꾸기 전에 의사나 물리치료사와 상의하세요'에 출처가 없습니다. NHS Shoulder pain은 악화되거나 2주 후에도 나아지지 않으면 GP, 갑작스럽거나 매우 심한 통증·팔을 못 움직임·부상 뒤 시작이면 긴급 GP나 NHS 111로 안내합니다. 진료를 늦추라는 문장은 아니어서 거부 사유는 아닙니다.",
+          "fix": "NHS Shoulder pain 링크를 달고 '나빠지거나 2주가 지나도 나아지지 않으면 의사와 상의, 갑자기 심해졌거나 팔을 움직이기 어렵거나 다친 뒤 시작됐다면 바로 진료'처럼 원문 기준을 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "라켓 후보 1위 카드 / '결과를 읽는 법'",
+          "reason": "이전과 같이 스핀을 고른 144개 조합 중 60개에서 1위가 스핀 7점 후보이고 1년 미만은 항상 Clash 100이 1위인데, 편안함·기간 가점이 성향 점수보다 클 수 있다는 안내가 화면에 없습니다.",
+          "fix": "'결과를 읽는 법'에 '엘보·어깨, 40세 이상, 친 기간 가점이 성향 점수보다 커서 1위가 성향 점수 최고 후보가 아닐 수 있습니다'를 한 줄 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "각 후보 '편집 점수 (측정치 아님)'",
+          "reason": "이전과 같이 점수가 측정치가 아니라는 점만 밝히고 어떤 기준으로 매긴 값인지 설명이 없습니다.",
+          "fix": "편집 점수 기준을 소개 화면에 적고 결과 화면에서 그 설명으로 연결하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "머리글 안내와 navigator.share 문구",
+          "reason": "이전과 같이 머리글·공유 문구는 '후보 이름만 담긴 링크', '결과를 읽는 법'·'다음 단계'는 '후보 제품 id만 담긴다'고 해 같은 내용을 두 가지로 말합니다. 실제 주소에는 id(예: wilson-pro-staff)가 담깁니다.",
+          "fix": "머리글과 navigator.share 문구도 '후보 제품 id만 담긴 링크'로 통일하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-25T20:00:00+09:00",
+          "claims": [
+            "Non-urgent advice: 쉬고 자가 관리를 최소 2주 해도 팔꿈치 통증이 남으면 GP(원문 'still have elbow pain after resting your elbow and trying self-care treatments for at least 2 weeks')",
+            "긴급·111·A&E 기준 없음 — '의사와 상의' 문장이 진료 기준을 좁히거나 넓히지 않음",
+            "라켓·장비 교체 언급 없음(자가 관리로 팔뚝 스트랩·보호대만 언급) — '어떤 장비도 예방·치료를 보장하지 않는다'는 편집 문장과 모순 없음",
+            "페이지 최종 검토 2024-05-31, 다음 검토 2027-05-31"
+          ]
+        },
+        {
+          "id": "nhs-shoulder-pain",
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-25T19:57:00+09:00",
+          "claims": [
+            "(Y3 때 확인) 악화되거나 2주 후에도 나아지지 않으면 GP, 갑작스럽거나 매우 심한 통증·팔을 못 움직임·부상 뒤 시작은 긴급 GP·NHS 111 — 결과 화면 어깨 문장에는 여전히 출처·기준 없음"
+          ]
+        },
+        {
+          "id": "tw-tension-guide",
+          "url": "https://www.tennis-warehouse.com/learning_center/gear_guides/tennis_string/what_tension_do_I_string_my_tennis_racquet_at.html",
+          "official": false,
+          "checkedAt": "2026-12-25T19:57:00+09:00",
+          "claims": [
+            "(Y3 때 확인) 라켓에 권장 텐션 범위가 인쇄돼 있음 — 스트링 카드 문장 확인용, 판매처 안내"
+          ]
+        },
+        {
+          "id": "scratch-safe-storage",
+          "url": "file:///tmp/eqrev4 (src/lib/safe-storage.ts·safe-json.ts 복사본, node --experimental-strip-types; 스크립트 /tmp/eqrev4scripts/run.mts)",
+          "official": false,
+          "checkedAt": "2026-12-25T20:00:00+09:00",
+          "claims": [
+            "window 없음(서버): get null, set false",
+            "sessionStorage 접근이 예외(SecurityError): get null, set false",
+            "getItem/setItem 예외(용량 초과 등): get null, set false",
+            "sessionStorage 없음: get null, set false",
+            "정상: 'session' 영역에만 쓰고 읽음(localStorage 값 섞이지 않음)",
+            "결과 화면과 같은 판정식: 키가 id 조합과 같을 때만 값 사용, 키 불일치·null·깨진 JSON·items 없음은 모두 null"
+          ]
+        },
+        {
+          "id": "scratch-run-lib",
+          "url": "file:///tmp/eqrev3 (src/lib/equipmentRecommendation.ts 복사본 — 이번에 diff로 현재 파일과 동일함 확인)",
+          "official": false,
+          "checkedAt": "2026-12-25T20:00:00+09:00",
+          "claims": [
+            "지난 검토(Y3)의 576개 조합 결과가 그대로 유효: 규칙·점수·상위 3 불일치 0, 스핀 성향 60/144에서 1위 스핀 7점, 1년 미만 144/144 Clash 100 1위"
+          ]
+        }
+      ],
+      "reviewNotes": "이번 변경(1)은 동작 동일 확인: 서버·차단·부재 시 null, 키 일치 시에만 저장 규칙 표시. noopSubscribe라 같은 탭에서 저장값이 바뀌어도 다시 읽지 않지만 결과 화면에서는 저장값이 바뀌지 않으므로 영향 없음. 첫 하이드레이션에서는 서버 스냅샷 null로 렌더한 뒤 브라우저 값으로 다시 렌더하므로 직접 새로 고침 시 '점수와 적용된 규칙이 없습니다' 문구가 잠깐 보일 수 있음(router.push로 들어온 정상 흐름은 새로 마운트라 브라우저 스냅샷을 바로 씀). 직접 조작한 sessionStorage에서 items[id].reasons가 배열이 아니면 .length에서 예외가 날 수 있음(정상 흐름 영향 없음, 배열 검사 권장). parseIds 중복 id 미제거, 공유 id 조합으로 부위 선택 추정 가능(9/35 조합)은 이전 메모 그대로. 어깨 출처·편집 점수 기준·성향 대비 가점 안내·'이름/id' 용어 통일은 이번 변경에 포함되지 않아 감점 유지."
+    }
+  ],
+  "checkedAt": "2026-12-25T20:03:26+09:00",
+  "postReviewEdits": [
+    "Integrator replaced raw sessionStorage calls with src/lib/safe-storage.ts helpers and useSyncExternalStore after this review; behaviour re-checked in review Y4 for the test and result pages; no visible copy changed on this route.",
+    "Integrator removed the unused imageUrl field (pointing at image files that do not exist) from src/lib/equipmentRecommendation.ts; nothing rendered it."
+  ]
+}

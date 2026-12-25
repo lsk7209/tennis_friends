@@ -4,11 +4,11 @@ import { generatePageMetadata } from "@/lib/seo/metadata-helpers";
 export const metadata: Metadata = generatePageMetadata({
   title: "테니스 집중 루틴",
   description:
-    "경기 중 흔들리지 않는 집중력을 만드는 훈련 루틴입니다. 호흡, 시선, 루틴 등 멘탈 집중 기법을 연습하세요.",
+    "호흡·명상·시각화 중 하나를 골라 화면 안내와 타이머에 맞춰 따라 하는 연습 도구입니다. 집중력을 측정하거나 점수를 매기지 않습니다.",
   alternates: { canonical: "https://tennisfrens.com/utility/focus-training" },
   path: "/utility/focus-training",
   type: "website",
-  tags: ["테니스 집중력", "집중 루틴", "멘탈 훈련", "경기 집중", "테니스 루틴"],
+  tags: ["테니스 집중력", "집중 루틴", "멘탈 훈련", "호흡 타이머", "테니스 루틴"],
 });
 
 export default function FocusTrainingLayout({

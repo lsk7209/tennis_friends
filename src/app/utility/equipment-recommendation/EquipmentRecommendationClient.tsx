@@ -5,386 +5,138 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import {Target, Zap, Star, Users, CheckCircle, ArrowRight, Award, Shield} from 'lucide-react';
-import { FadeIn, SlideUp, StaggeredAnimation, StaggeredItem } from '@/components/ScrollAnimation';
+import { Target, ArrowRight, Info, ListChecks, Ruler } from 'lucide-react';
+
+const STEPS = [
+  { title: '질문 4개에 답하기', description: '나이대, 테니스를 친 기간, 플레이 성향, 가장 신경 쓰이는 부위를 고릅니다(16세 이상 기준). 답변은 서버로 보내지 않습니다.' },
+  { title: '규칙에 대입', description: '도구에 들어 있는 라켓 8종·스트링 6종 목록에 아래 점수 규칙을 적용해 점수가 높은 순으로 3개씩 고릅니다. 결과 주소(URL)에는 고른 후보의 id만 담기고 답변은 담기지 않습니다.' },
+  { title: '후보 확인', description: '후보 이름과 편집 점수를 보여 줍니다. 각 후보가 받은 점수와 적용된 규칙은 답한 브라우저 탭에만 잠시 보관돼 그 탭에서만 보이고, 공유 링크에는 담기지 않습니다. 가격, 제조사 사양, 재고, 판매처는 보여 주지 않습니다.' },
+];
+
+const RULES = [
+  '플레이 성향: 고른 성향(컨트롤·파워·스핀)의 편집 점수 × 6점. 올라운더는 파워·컨트롤·스핀 점수 합 × 2점(세 점수 평균 × 6과 같음)',
+  '친 기간: 편집팀이 그 기간에 맞게 분류한 후보에 +15점 — 1년 미만은 초급자, 1~3년은 중급자, 3~5년은 중급자·고급자, 5년 이상은 고급자 분류',
+  '친 기간 1년 미만: 편집팀이 고급자로만 분류한 후보는 -15점',
+  '테니스 엘보나 어깨를 고르면 편안함 점수 7 이상인 후보에 +25점',
+  '나이에서 40-49세·50-59세·60세 이상을 고르면 편안함 점수 7 이상인 후보에 +15점',
+  '라켓과 스트링에 같은 규칙을 따로 적용하고, 점수가 같으면 도구 목록에 들어 있는 순서대로 보여 줍니다',
+];
 
 export default function EquipmentRecommendationIntro() {
-  const features = [
-    {
-      icon: Target,
-      title: '맞춤 추천',
-      description: '플레이 스타일과 실력에 맞는 최적의 라켓과 스트링을 추천합니다.',
-      gradient: 'from-indigo-500 to-purple-500'
-    },
-    {
-      icon: Star,
-      title: '브랜드별 비교',
-      description: 'Wilson, Babolat, Head, Yonex 등 주요 브랜드의 장비를 비교 분석합니다.',
-      gradient: 'from-yellow-500 to-orange-500'
-    },
-    {
-      icon: Zap,
-      title: '가격대별 옵션',
-      description: '예산에 맞는 다양한 가격대의 장비 옵션을 제공합니다.',
-      gradient: 'from-green-500 to-emerald-500'
-    }
-  ];
-
-  const benefits = [
-    {
-      icon: CheckCircle,
-      title: '개인별 맞춤',
-      description: '나이, 실력, 플레이 스타일을 고려한 맞춤형 추천',
-      gradient: 'from-blue-400 to-cyan-400'
-    },
-    {
-      icon: Users,
-      title: '규칙 공개',
-      description: '입력값을 일반적인 장비 선택 기준에 대입하는 규칙 기반 추천',
-      gradient: 'from-green-400 to-emerald-400'
-    },
-    {
-      icon: Award,
-      title: '구매 전 비교용',
-      description: '특정 판매처와 연결되지 않은 참고용 후보 목록',
-      gradient: 'from-purple-400 to-pink-400'
-    }
-  ];
-
-  const brands = [
-    { name: 'Wilson', logo: '🎾', description: '프로 선수들이 가장 많이 사용하는 브랜드', gradient: 'from-red-100 to-orange-100' },
-    { name: 'Babolat', logo: '🔥', description: '파워와 스핀에 특화된 프랑스 브랜드', gradient: 'from-blue-100 to-cyan-100' },
-    { name: 'Head', logo: '🎯', description: '컨트롤과 안정성을 중시하는 오스트리아 브랜드', gradient: 'from-purple-100 to-pink-100' },
-    { name: 'Yonex', logo: '⚡', description: '혁신적인 기술로 주목받는 일본 브랜드', gradient: 'from-green-100 to-emerald-100' },
-    { name: 'Prince', logo: '👑', description: '전통과 혁신을 결합한 미국 브랜드', gradient: 'from-yellow-100 to-amber-100' },
-    { name: 'Dunlop', logo: '🏆', description: '클래식한 디자인과 품질의 영국 브랜드', gradient: 'from-indigo-100 to-purple-100' }
-  ];
-
-  const priceRanges = [
-    { range: '저예산', min: 0, max: 100000, description: '초보자용 기본 장비', gradient: 'from-green-500 to-emerald-500' },
-    { range: '중간가격', min: 100000, max: 200000, description: '중급자용 성능 장비', gradient: 'from-blue-500 to-cyan-500' },
-    { range: '고가', min: 200000, max: 300000, description: '고급자용 프리미엄 장비', gradient: 'from-purple-500 to-pink-500' },
-    { range: '프리미엄', min: 300000, max: 500000, description: '프로급 최고급 장비', gradient: 'from-yellow-500 to-orange-500' }
-  ];
-
   return (
     <div className="min-h-screen bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50">
-      {/* Hero Section */}
-      <section className="relative overflow-hidden py-20 md:py-32">
-        {/* Background Decoration */}
-        <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/5 via-purple-500/5 to-pink-500/5"></div>
-        <div className="absolute top-0 right-0 w-96 h-96 bg-indigo-400/10 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-purple-400/10 rounded-full blur-3xl"></div>
-        
-        <div className="container mx-auto max-w-6xl px-4 relative z-10">
-          <div className="text-center max-w-4xl mx-auto">
-            <FadeIn delay={0.2}>
-              <Badge className="bg-white/80 backdrop-blur-sm border border-indigo-200 text-indigo-700 px-6 py-2 mb-8 text-sm font-semibold shadow-lg">
-                <Target className="h-4 w-4 mr-2 inline" />
-                장비 추천 시스템
-              </Badge>
-            </FadeIn>
-            
-            <SlideUp delay={0.4}>
-              <h1 className="text-5xl md:text-7xl font-extrabold text-gray-900 mb-8 leading-tight">
-                나에게 맞는{' '}
-                <span className="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
-                  완벽한 장비
-                </span>
-                를 찾아보세요
-              </h1>
-            </SlideUp>
-            
-            <SlideUp delay={0.6}>
-              <p className="text-xl md:text-2xl text-gray-700 mb-12 leading-relaxed max-w-3xl mx-auto font-medium">
-                플레이 스타일과 실력에 맞는 최적의 라켓과 스트링을 추천해드립니다.<br />
-                <span className="text-gray-600">결과는 참고용이며, 가능하면 시타 후 결정하세요.</span>
-              </p>
-            </SlideUp>
-            
-            <SlideUp delay={0.8}>
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
-                <Button asChild size="lg" className="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white w-full sm:w-auto px-10 py-6 text-lg font-bold rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2"><Link href="/utility/equipment-recommendation/test">
-                    <Target className="h-5 w-5 mr-2" />
-                    장비 추천 받기
-                    <ArrowRight className="h-5 w-5 ml-2" />
-                  </Link></Button>
-                <Button asChild variant="outline" size="lg" className="text-gray-900 w-full sm:w-auto bg-white/80 backdrop-blur-sm border-2 border-gray-300 hover:border-indigo-500 px-10 py-6 text-lg font-bold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2"><Link href="/utility/ntrp-test">
-                    <Zap className="h-5 w-5 mr-2" />
-                    먼저 실력 테스트
-                  </Link></Button>
-              </div>
-            </SlideUp>
-            
-            {/* Trust indicators */}
-            <FadeIn delay={1.0}>
-              <div className="flex flex-wrap items-center justify-center gap-6 text-gray-700 text-base font-medium">
-                <div className="flex items-center gap-3 bg-white/60 backdrop-blur-sm px-6 py-3 rounded-full shadow-md">
-                  <div className="w-3 h-3 bg-indigo-600 rounded-full animate-pulse"></div>
-                  <span>로그인 없이 바로 이용</span>
-                </div>
-                <div className="flex items-center gap-3 bg-white/60 backdrop-blur-sm px-6 py-3 rounded-full shadow-md">
-                  <Shield className="h-4 w-4 text-indigo-600" />
-                  <span>규칙 기반 참고 추천</span>
-                </div>
-                <div className="flex items-center gap-3 bg-white/60 backdrop-blur-sm px-6 py-3 rounded-full shadow-md">
-                  <Zap className="h-4 w-4 text-yellow-500" />
-                  <span>100% 무료 서비스</span>
-                </div>
-              </div>
-            </FadeIn>
+      <section className="py-16 md:py-24">
+        <div className="container mx-auto max-w-5xl px-4">
+          <div className="text-center">
+            <Badge className="mb-6 border border-indigo-200 bg-white/80 px-5 py-2 text-sm font-semibold text-indigo-700">
+              <Target className="mr-2 inline h-4 w-4" />
+              규칙 기반 장비 후보 찾기
+            </Badge>
+            <h1 className="mb-6 text-4xl font-extrabold leading-tight text-gray-900 md:text-6xl">
+              라켓·스트링 후보를 좁혀 보는 참고 도구
+            </h1>
+            <p className="mx-auto mb-10 max-w-3xl text-lg font-medium leading-relaxed text-gray-700 md:text-xl">
+              질문에 답하면 도구에 들어 있는 짧은 목록에서 정해진 규칙으로 라켓과 스트링 후보를 3개씩 보여 줍니다.
+              과학적 분석이나 전문가 상담이 아니며, 구매 결정은 시타와 제조사 사양 확인 뒤에 하세요.
+            </p>
+            <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
+              <Button asChild size="lg" className="w-full bg-gradient-to-r from-indigo-600 to-purple-600 px-10 py-6 text-lg font-bold text-white hover:from-indigo-700 hover:to-purple-700 sm:w-auto">
+                <Link href="/utility/equipment-recommendation/test">
+                  <Target className="mr-2 h-5 w-5" />
+                  질문에 답하기
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </Link>
+              </Button>
+              <Button asChild variant="outline" size="lg" className="w-full border-2 border-gray-300 bg-white/80 px-10 py-6 text-lg font-bold text-gray-900 hover:border-indigo-500 sm:w-auto">
+                <Link href="/utility/ntrp-test">먼저 NTRP 자기 평가하기</Link>
+              </Button>
+            </div>
+            <p className="mt-6 text-sm text-gray-600">로그인 없이 무료로 이용할 수 있습니다.</p>
           </div>
         </div>
       </section>
 
-      {/* Features Section */}
-      <section className="py-20 bg-white">
-        <div className="container mx-auto max-w-6xl px-4">
-          <SlideUp>
-            <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">
-                왜 TennisFriends 장비 추천인가?
-              </h2>
-              <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-                과학적 분석과 전문가의 경험을 바탕으로 한 정확한 장비 추천
-              </p>
-            </div>
-          </SlideUp>
-          
-          <StaggeredAnimation staggerDelay={0.2}>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-              {features.map((feature, index) => {
-                const IconComponent = feature.icon;
-                return (
-                  <StaggeredItem key={index}>
-                    <Card className="h-full bg-white border-0 shadow-xl hover:shadow-2xl transition-all duration-500 group cursor-pointer overflow-hidden relative">
-                      <div className={`absolute inset-0 bg-gradient-to-br ${feature.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500`}></div>
-                      <CardContent className="p-8 text-center relative z-10">
-                        <div className={`w-20 h-20 bg-gradient-to-br ${feature.gradient} rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:scale-110 group-hover:rotate-3 transition-all duration-300`}>
-                          <IconComponent className="h-10 w-10 text-white" />
-                        </div>
-                        <h3 className="text-2xl font-bold text-gray-900 mb-4">{feature.title}</h3>
-                        <p className="text-gray-600 leading-relaxed text-base">{feature.description}</p>
-                      </CardContent>
-                    </Card>
-                  </StaggeredItem>
-                );
-              })}
-            </div>
-          </StaggeredAnimation>
+      <section className="bg-white py-16">
+        <div className="container mx-auto max-w-5xl px-4">
+          <h2 className="mb-8 text-center text-3xl font-extrabold text-gray-900 md:text-4xl">도구가 하는 일</h2>
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+            {STEPS.map((step, index) => (
+              <Card key={step.title} className="h-full border-0 bg-white shadow-lg">
+                <CardContent className="p-6">
+                  <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-500 to-purple-500 text-xl font-extrabold text-white">
+                    {index + 1}
+                  </div>
+                  <h3 className="mb-3 text-xl font-bold text-gray-900">{step.title}</h3>
+                  <p className="text-base leading-relaxed text-gray-600">{step.description}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
         </div>
       </section>
 
-      {/* Benefits Section */}
-      <section className="py-20 bg-gradient-to-br from-gray-50 to-slate-100">
-        <div className="container mx-auto max-w-6xl px-4">
-          <SlideUp>
-            <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">
-                장비 추천의 장점
+      <section className="bg-gradient-to-br from-gray-50 to-slate-100 py-16">
+        <div className="container mx-auto grid max-w-5xl gap-6 px-4 md:grid-cols-2">
+          <Card className="border-0 bg-white shadow-lg">
+            <CardContent className="p-6">
+              <h2 className="mb-4 flex items-center gap-2 text-2xl font-bold text-gray-900">
+                <ListChecks className="h-6 w-6 text-indigo-600" />
+                가점 규칙 요약
               </h2>
-              <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-                맞춤형 추천으로 더 나은 테니스 경험을 만들어보세요
+              <ul className="list-disc space-y-2 pl-5 text-sm leading-6 text-gray-700">
+                {RULES.map((rule) => (
+                  <li key={rule}>{rule}</li>
+                ))}
+              </ul>
+              <p className="mt-4 text-sm leading-6 text-gray-600">
+                파워·컨트롤·스핀·편안함 점수(10점 만점)와 초급자·중급자·고급자 분류는 TennisFriends 편집팀이 붙인 값이며 실험실 측정치나 제조사 자료가 아닙니다. 그래서 결과도 이 편집 분류를 따른 것일 뿐입니다. 가격, 헤드 크기, 무게, 그립, 스트링 종류, 코트는 점수에 쓰지 않아 묻지 않습니다.
               </p>
-            </div>
-          </SlideUp>
-          
-          <StaggeredAnimation staggerDelay={0.1}>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {benefits.map((benefit, index) => {
-                const IconComponent = benefit.icon;
-                return (
-                  <StaggeredItem key={index}>
-                    <Card className="bg-white border-0 shadow-lg hover:shadow-xl transition-all duration-300">
-                      <CardContent className="p-8 text-center">
-                        <div className={`w-20 h-20 bg-gradient-to-br ${benefit.gradient} rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg`}>
-                          <IconComponent className="h-10 w-10 text-white" />
-                        </div>
-                        <h3 className="text-xl font-bold text-gray-900 mb-4">{benefit.title}</h3>
-                        <p className="text-gray-600 leading-relaxed text-base">{benefit.description}</p>
-                      </CardContent>
-                    </Card>
-                  </StaggeredItem>
-                );
-              })}
-            </div>
-          </StaggeredAnimation>
+            </CardContent>
+          </Card>
+          <Card className="border-0 bg-white shadow-lg">
+            <CardContent className="p-6">
+              <h2 className="mb-4 flex items-center gap-2 text-2xl font-bold text-gray-900">
+                <Ruler className="h-6 w-6 text-indigo-600" />
+                라켓 규격의 기본
+              </h2>
+              <p className="text-sm leading-6 text-gray-700">
+                국제테니스연맹(ITF) 2026 테니스 규칙 부록 II는 라켓 전체 길이 73.7cm(29.0인치)·전체 폭 31.7cm(12.5인치) 이하, 타구면 길이 39.4cm(15.5인치)·폭 29.2cm(11.5인치) 이하로 정하고,
+                줄은 교차해 번갈아 엮거나 접합해야 하며 패턴은 대체로 균일해야 한다고 규정합니다(
+                <a href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf" target="_blank" rel="noopener noreferrer" className="text-indigo-700 underline">ITF Rules of Tennis 2026</a>
+                ). 시중 라켓은 대부분 이 범위 안에서 헤드 크기·무게·밸런스가 달라지므로, 같은 모델명이라도 세대·버전별 사양은 제조사 사양표에서 확인하세요.
+              </p>
+              <h3 className="mt-5 mb-2 text-base font-bold text-gray-900">시타할 때 비교할 세 가지 용어</h3>
+              <ul className="list-disc space-y-2 pl-5 text-sm leading-6 text-gray-700">
+                <li>헤드 크기: 줄이 매인 타구면의 넓이(보통 제곱인치)입니다. 미국테니스협회(USTA) 안내는 헤드가 작을수록 다루기 쉽고 컨트롤 쪽, 클수록 실수 여유와 파워 쪽이라고 설명합니다(<a href="https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html" target="_blank" rel="noopener noreferrer" className="text-indigo-700 underline">USTA</a>).</li>
+                <li>무게: 같은 안내는 가벼운 라켓은 다루기 쉽고 무거운 라켓은 더 안정적이라고 설명합니다. 윌슨(Wilson) 안내는 너무 무거우면 팔이나 어깨가 불편할 수 있다고 덧붙입니다(<a href="https://www.wilson.com/en-us/blog/tennis/how-tos/how-choose-tennis-racket" target="_blank" rel="noopener noreferrer" className="text-indigo-700 underline">Wilson: How to Choose a Tennis Racket</a>).</li>
+                <li>밸런스: 무게가 헤드 쪽(헤드 헤비)에 있는지 손잡이 쪽(헤드 라이트)에 있는지를 말합니다. 윌슨 안내는 헤드 라이트는 다루기 쉽고, 헤드 헤비는 파워와 빗맞은 공에서의 안정감이 더 있다고 설명합니다.</li>
+              </ul>
+              <p className="mt-3 text-xs leading-5 text-gray-600">이 도구의 후보 계산에는 위 세 가지 사양이 쓰이지 않습니다. 후보를 시타할 때 같은 조건에서 비교해 보는 기준으로만 쓰세요.</p>
+            </CardContent>
+          </Card>
         </div>
       </section>
 
-      {/* Brands Section */}
-      <section className="py-20 bg-white">
-        <div className="container mx-auto max-w-6xl px-4">
-          <SlideUp>
-            <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">
-                주요 브랜드
-              </h2>
-              <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-                세계적인 테니스 브랜드들의 장비를 비교 분석합니다
-              </p>
-            </div>
-          </SlideUp>
-          
-          <StaggeredAnimation staggerDelay={0.1}>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {brands.map((brand, index) => (
-                <StaggeredItem key={index}>
-                  <Card className="bg-white border-0 shadow-xl hover:shadow-2xl transition-all duration-300 group cursor-pointer overflow-hidden relative">
-                    <div className={`absolute inset-0 bg-gradient-to-br ${brand.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}></div>
-                    <CardContent className="p-6 text-center relative z-10">
-                      <div className="text-5xl mb-4">{brand.logo}</div>
-                      <h3 className="text-lg font-bold text-gray-900 mb-2 group-hover:text-gray-800">{brand.name}</h3>
-                      <p className="text-gray-600 text-sm leading-relaxed">{brand.description}</p>
-                    </CardContent>
-                  </Card>
-                </StaggeredItem>
-              ))}
-            </div>
-          </StaggeredAnimation>
-        </div>
-      </section>
-
-      {/* Price Ranges Section */}
-      <section className="py-20 bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50">
-        <div className="container mx-auto max-w-6xl px-4">
-          <SlideUp>
-            <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">
-                가격대별 옵션
-              </h2>
-              <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-                예산에 맞는 다양한 가격대의 장비를 추천해드립니다
-              </p>
-            </div>
-          </SlideUp>
-          
-          <StaggeredAnimation staggerDelay={0.1}>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {priceRanges.map((range, index) => (
-                <StaggeredItem key={index}>
-                  <Card className="bg-white border-0 shadow-xl hover:shadow-2xl transition-all duration-300 group cursor-pointer">
-                    <CardContent className="p-6 text-center">
-                      <Badge className={`px-4 py-2 text-sm font-bold text-white shadow-md mb-4 bg-gradient-to-r ${range.gradient}`}>
-                        {range.range}
-                      </Badge>
-                      <div className="text-xl font-bold text-gray-900 mb-2">
-                        {range.min.toLocaleString()}원 ~ {range.max.toLocaleString()}원
-                      </div>
-                      <p className="text-gray-600 text-sm leading-relaxed">{range.description}</p>
-                    </CardContent>
-                  </Card>
-                </StaggeredItem>
-              ))}
-            </div>
-          </StaggeredAnimation>
-        </div>
-      </section>
-
-      {/* How it Works Section */}
-      <section className="py-20 bg-white">
-        <div className="container mx-auto max-w-6xl px-4">
-          <SlideUp>
-            <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">
-                간단한 3단계로 완성
-              </h2>
-              <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-                복잡한 분석은 우리가, 당신은 질문에만 답하면 됩니다
-              </p>
-            </div>
-          </SlideUp>
-          
-          <StaggeredAnimation staggerDelay={0.1}>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <StaggeredItem>
-                <Card className="bg-white border-0 shadow-xl hover:shadow-2xl transition-all duration-300 group cursor-pointer">
-                  <CardContent className="p-8 text-center">
-                    <div className="w-24 h-24 bg-gradient-to-br from-indigo-500 to-purple-500 text-white rounded-3xl flex items-center justify-center mx-auto mb-8 text-3xl font-extrabold shadow-xl group-hover:scale-110 transition-transform duration-300">
-                      1
-                    </div>
-                    <h3 className="text-2xl font-bold text-gray-900 mb-4">정보 입력</h3>
-                    <p className="text-gray-600 leading-relaxed text-base">
-                      플레이 스타일, 실력, 예산, 부상 이력 등 개인 정보를 입력하세요. 
-                      모든 정보는 안전하게 보호됩니다.
-                    </p>
-                  </CardContent>
-                </Card>
-              </StaggeredItem>
-              
-              <StaggeredItem>
-                <Card className="bg-white border-0 shadow-xl hover:shadow-2xl transition-all duration-300 group cursor-pointer">
-                  <CardContent className="p-8 text-center">
-                    <div className="w-24 h-24 bg-gradient-to-br from-purple-500 to-pink-500 text-white rounded-3xl flex items-center justify-center mx-auto mb-8 text-3xl font-extrabold shadow-xl group-hover:scale-110 transition-transform duration-300">
-                      2
-                    </div>
-                    <h3 className="text-2xl font-bold text-gray-900 mb-4">장비 분석</h3>
-                    <p className="text-gray-600 leading-relaxed text-base">
-                      입력한 정보를 규칙에 대입해 참고할 만한 라켓과 스트링 후보를 보여 줍니다.
-                    </p>
-                  </CardContent>
-                </Card>
-              </StaggeredItem>
-              
-              <StaggeredItem>
-                <Card className="bg-white border-0 shadow-xl hover:shadow-2xl transition-all duration-300 group cursor-pointer">
-                  <CardContent className="p-8 text-center">
-                    <div className="w-24 h-24 bg-gradient-to-br from-pink-500 to-rose-500 text-white rounded-3xl flex items-center justify-center mx-auto mb-8 text-3xl font-extrabold shadow-xl group-hover:scale-110 transition-transform duration-300">
-                      3
-                    </div>
-                    <h3 className="text-2xl font-bold text-gray-900 mb-4">맞춤형 추천</h3>
-                    <p className="text-gray-600 leading-relaxed text-base">
-                      당신에게 최적화된 라켓, 스트링, 액세서리 추천과 구매 가이드를 확인하세요.
-                    </p>
-                  </CardContent>
-                </Card>
-              </StaggeredItem>
-            </div>
-          </StaggeredAnimation>
-        </div>
-      </section>
-
-      {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-br from-indigo-600 via-purple-600 to-pink-600 relative overflow-hidden">
-        {/* Decorative Elements */}
-        <div className="absolute inset-0 bg-grid-pattern opacity-10"></div>
-        <div className="absolute top-0 right-0 w-96 h-96 bg-white/10 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-white/10 rounded-full blur-3xl"></div>
-        
-        <div className="container mx-auto max-w-4xl px-4 text-center relative z-10">
-          <FadeIn>
-            <Card className="bg-white/95 backdrop-blur-md border-0 shadow-2xl">
-              <CardContent className="p-12">
-                <div className="max-w-3xl mx-auto">
-                  <SlideUp delay={0.2}>
-                    <div className="w-24 h-24 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-3xl flex items-center justify-center mx-auto mb-8 shadow-xl">
-                      <Target className="h-12 w-12 text-white" />
-                    </div>
-                  </SlideUp>
-                  <SlideUp delay={0.4}>
-                    <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6">
-                      지금 바로 시작해보세요!
-                    </h2>
-                  </SlideUp>
-                  <SlideUp delay={0.6}>
-                    <p className="text-xl text-gray-700 mb-10 leading-relaxed font-medium">
-                      단 5분이면 당신에게 최적화된 장비를 추천받을 수 있습니다.<br />
-                      <span className="text-gray-600">과학적 분석과 전문가의 조언이 기다립니다.</span>
-                    </p>
-                  </SlideUp>
-                  <SlideUp delay={0.8}>
-                    <div className="flex justify-center">
-                      <Button asChild className="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white px-10 py-6 text-lg font-bold rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105"><Link href="/utility/equipment-recommendation/test">
-                          <Target className="h-5 w-5 mr-2" />
-                          장비 추천 받기
-                          <ArrowRight className="h-5 w-5 ml-2" />
-                        </Link></Button>
-                    </div>
-                  </SlideUp>
-                </div>
-              </CardContent>
-            </Card>
-          </FadeIn>
+      <section className="bg-white py-16">
+        <div className="container mx-auto max-w-5xl px-4">
+          <Card className="border-amber-200 bg-amber-50">
+            <CardContent className="flex gap-3 p-6 text-sm leading-6 text-amber-900">
+              <Info className="mt-0.5 h-5 w-5 flex-shrink-0" />
+              <div className="space-y-2">
+                <p>
+                  라켓·스트링 외에 오버그립·댐퍼·라켓백 같은 액세서리는 점수를 매기지 않으며 특정 제품을 고르지 않습니다.
+                </p>
+                <p>
+                  도구에는 가격 정보가 없으며 후보 순서도 가격과 관계없습니다. 가격은 시기와 판매처마다 다르니 구매처에서 직접 확인하세요.
+                </p>
+                <p>
+                  부상 질문은 편안함 점수가 높은 후보에 가점을 주는 데만 쓰이며, 어떤 장비도 부상을 예방하거나 치료한다고 보장하지 않습니다. 팔꿈치 통증이 쉬고 스스로 관리해도 2주 이상 이어지면 의사와 상의하라는 것이 영국 국민보건서비스(NHS)의 안내입니다(
+                  <a href="https://www.nhs.uk/conditions/tennis-elbow/" target="_blank" rel="noopener noreferrer" className="underline">NHS: Tennis elbow</a>
+                  ).
+                </p>
+              </div>
+            </CardContent>
+          </Card>
         </div>
       </section>
     </div>

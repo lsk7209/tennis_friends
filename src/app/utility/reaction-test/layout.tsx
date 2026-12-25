@@ -4,11 +4,11 @@ import { generatePageMetadata } from "@/lib/seo/metadata-helpers";
 export const metadata: Metadata = generatePageMetadata({
   title: "반응 속도 테스트",
   description:
-    "테니스에서 중요한 첫 반응 속도를 측정하세요. 다양한 모드로 시각 반응과 판단 속도를 점검합니다.",
+    "화면이 초록색으로 바뀔 때 클릭해 10회 반응 시간(ms)과 평균을 보여 주는 간단한 클릭 테스트입니다. 난이도는 신호 대기 시간만 다르며 기록은 저장되지 않습니다.",
   alternates: { canonical: "https://tennisfrens.com/utility/reaction-test" },
   path: "/utility/reaction-test",
   type: "website",
-  tags: ["반응 속도", "테니스 반응 테스트", "민첩성 측정", "반사 신경"],
+  tags: ["반응 속도", "테니스 반응 테스트", "클릭 반응 시간", "리턴 준비"],
 });
 
 export default function ReactionTestLayout({
