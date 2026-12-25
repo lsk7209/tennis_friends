@@ -105,11 +105,12 @@ def smoke(image):
                 time.sleep(2)
         else:
             raise RuntimeError(f'smoke container did not become ready: {last_error}') from last_error
-        for slug, marker in (
-                ('tennis-elbow-load-management-match-application', 'merseycare.nhs.uk/elbow-pain'),
-                ('tennis-knee-footwork-load-monthly-review', 'www.nhs.uk/symptoms/knee-pain'),
-                ('tf-title100-injury-recovery-076', 'www.nhs.uk/symptoms/knee-pain')):
-            http_check(port, '/blog/' + slug, 200, ('2026년 10월 20일', marker))
+        # Reviewed-content markers: each post's last-reviewed month plus a source link it must cite.
+        for slug, date_marker, marker in (
+                ('tennis-elbow-load-management-match-application', '2026년 10월 20일', 'merseycare.nhs.uk/elbow-pain'),
+                ('tennis-knee-footwork-load-monthly-review', '2026년 12월', 'www.nhs.uk/symptoms/knee-pain'),
+                ('tf-title100-injury-recovery-076', '2026년 12월', 'www.nhs.uk/symptoms/knee-pain')):
+            http_check(port, '/blog/' + slug, 200, (date_marker, marker))
         http_check(port, '/players/hubert-hurkacz', 200, ('2021년', '2023년'))
         http_check(port, '/players/andrey-rublev', 200, ('2023년', '몬테카를로'))
         http_check(port, '/.well-known/release.json', 200,
