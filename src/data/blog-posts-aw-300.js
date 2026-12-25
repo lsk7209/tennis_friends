@@ -3696,18 +3696,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-208-women",
     "slug": "aw-208-women",
-    "tags": [
-      "부상 예방",
-      "여성 동호인",
-      "부상 예방 여성",
-      "테니스프렌즈"
-    ],
-    "title": "여성 동호인 어깨 부담 관리 실전 적용 순서",
-    "excerpt": "'운동량과 회복 시간' 기준으로 코트에서 바로 점검하는 부상 예방 실전 가이드.",
+    "tags": ["여성 동호인","어깨 부담","부상 예방","적용 순서"],
+    "title": "여성 동호인 어깨 부담 관리 실전 적용 순서: 진료 신호 확인부터 다음날 점검까지",
+    "excerpt": "어깨가 신경 쓰일 때 진료가 먼저인 신호 확인, 준비운동, 서브·스매시 자세 한 가지, 한 번에 하나만 바꾸기, 다음날 확인까지 다섯 단계 순서를 NHS·AAOS 안내로 정리했습니다. 운동 중 통증이 생기면 그날은 그만둡니다.",
     "badge": "신규 가이드",
     "category": "부상 예방",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T11:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },
@@ -4457,18 +4453,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-251-tennis-guide",
     "slug": "aw-251-tennis-guide",
-    "tags": [
-      "부상 예방",
-      "허리 부담",
-      "부상 예방 허리",
-      "테니스프렌즈"
-    ],
-    "title": "허리 부담 줄이는 백핸드 준비 할 때 피해야 할 함정",
-    "excerpt": "'강도 조절과 중단 기준' 기준으로 코트에서 바로 점검하는 부상 예방 실전 가이드.",
+    "tags": ["부상 예방","허리 통증","백핸드 준비","운동 중단 기준"],
+    "title": "백핸드 칠 때 허리가 신경 쓰일 때: 준비 동작 점검과 NHS 진료 기준",
+    "excerpt": "백핸드 준비 동작을 영상으로 점검하고 강도를 한 가지만 낮추는 방법, 치는 중 허리가 아프면 멈추는 기준, NHS 허리 통증 안내의 GP·111·999 기준을 정리했습니다.",
     "badge": "신규 가이드",
     "category": "부상 예방",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T11:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },
@@ -4859,18 +4851,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-274-record",
     "slug": "aw-274-record",
-    "tags": [
-      "입문 가이드",
-      "테니스 레슨비",
-      "입문 가이드 테니스",
-      "테니스프렌즈"
-    ],
-    "title": "테니스 레슨비 아깝지 않게 쓰는 법 기록표로 점검하는 방법",
-    "excerpt": "'기록할 동작 하나' 기준으로 코트에서 바로 점검하는 입문 가이드 실전 가이드.",
+    "tags": ["테니스 레슨비","레슨 기록표","입문 가이드","연속 성공 횟수"],
+    "title": "테니스 레슨비 아깝지 않게 쓰는 법: 레슨 기록표로 남은 것 점검하기",
+    "excerpt": "레슨마다 다룬 동작 하나, 코치가 준 한 문장, 연속 성공 횟수를 한 줄씩 쌓는 입문자용 기록표와, 네 번쯤 쌓였을 때 읽는 법을 정리했습니다. USTA 성인 입문 교안의 코칭 큐와 연속 성공 세기 방식을 참고했습니다.",
     "badge": "신규 가이드",
     "category": "입문 가이드",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T11:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-sky-100 text-sky-800 dark:bg-sky-900 dark:text-sky-300"
   },
@@ -5219,18 +5207,14 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-294-women",
     "slug": "aw-294-women",
-    "tags": [
-      "부상 예방",
-      "여성 동호인",
-      "부상 예방 여성",
-      "테니스프렌즈"
-    ],
-    "title": "여성 동호인 어깨 부담 관리 전후 비교로 보는 판단 기준",
-    "excerpt": "'통증 위치와 반복 시점' 기준으로 코트에서 바로 점검하는 부상 예방 실전 가이드.",
+    "tags": ["여성 동호인","어깨 부담","전후 비교","부상 예방"],
+    "title": "여성 동호인 어깨 부담 관리: 하나를 바꾼 전후 비교 기록과 진료 판단",
+    "excerpt": "준비운동, 서브·스매시 자세, 서브 양 가운데 하나를 바꿨을 때 전후를 같은 칸으로 적는 비교 기록표와, 결과에 따라 다음 행동을 정하는 판단표를 NHS·AAOS 안내로 정리했습니다. 운동 중 통증이 생기면 그날은 그만둡니다.",
     "badge": "신규 가이드",
     "category": "부상 예방",
     "date": "2026-05-15",
     "readTime": "8분",
+    updatedAt: "2026-12-25T11:00:00+09:00",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
     "categoryColor": "bg-rose-100 text-rose-800 dark:bg-rose-900 dark:text-rose-300"
   },
