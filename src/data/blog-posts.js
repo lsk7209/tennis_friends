@@ -103,13 +103,13 @@ const scheduledPostSeeds = [
   },
   {
     id: "tennis-grip-replacement",
-    title: "테니스 그립 교체 주기 — 미끄럼과 손목 부담 줄이기",
-    excerpt:
-      "그립이 낡으면 라켓을 더 세게 쥐게 되고, 그 순간 손목과 팔꿈치 부담이 커집니다. 교체 기준을 감각별로 정리했습니다.",
+    title: "오버그립 교체 시점과 감는 법 — 제조사 안내로 정리한 신호와 기록표",
+    excerpt: "오버그립은 날짜보다 겉모양과 촉감으로 교체 시점을 정합니다. Wilson·HEAD 안내로 교체 신호, 횟수 경험칙, 감는 순서를 정리하고 내 주기를 찾는 기록표를 붙였습니다.",
     category: "장비 가이드",
-    tags: ["오버그립", "그립 교체", "장비 관리", "손목 통증"],
+    tags: ["오버그립", "그립 교체", "장비 관리", "오버그립 감는 법"],
     date: "2026-05-04",
     scheduledAt: "2026-05-04T10:00:00+09:00",
+    updatedAt: "2026-12-25T11:00:00+09:00",
   },
   {
     id: "forehand-body-balance",
@@ -233,13 +233,13 @@ const scheduledPostSeeds = [
   },
   {
     id: "indoor-court-booking-tips",
-    title: "실내 테니스장 예약 팁 — 시간대와 비용 줄이는 법",
-    excerpt:
-      "실내 코트는 날씨 영향을 줄여주지만 예약 경쟁이 치열합니다. 시간대, 레슨 병행, 대관 조건을 함께 확인하세요.",
+    title: "실내 테니스장 예약 팁 — 공식 예약 경로, 확인 항목, 비용 계산표",
+    excerpt: "실내 코트는 예약 전에 이용 시간, 오픈 시점, 요금 구성, 취소·노쇼 규정을 시설 공지로 확인하세요. 서울 공공 체육시설 예약 경로와 고정·대체 시간대 정하기, 직접 채우는 비용 계산표를 정리했습니다.",
     category: "지역 정보",
-    tags: ["실내 테니스장", "코트 예약", "레슨", "대관"],
+    tags: ["실내 테니스장", "코트 예약", "공공서비스예약", "예약 체크리스트"],
     date: "2026-05-07",
     scheduledAt: "2026-05-07T03:00:00+09:00",
+    updatedAt: "2026-12-25T11:00:00+09:00",
   },
   {
     id: "beginner-match-first-win-plan",
@@ -3758,13 +3758,14 @@ export const allBlogPosts = [
   {
     "id": "tennis-slump-recovery-guide",
     "slug": "tennis-slump-recovery-guide",
-    "tags": ["테니스 슬럼프","슬럼프 극복","테니스 멘탈","회복 루틴"],
-    "title": "테니스 슬럼프 극복 | 원인 진단·회복 루틴",
-    "excerpt": "테니스 슬럼프 극복을 위한 원인 진단, 훈련량 조절, 멘탈 리셋, 2주 회복 루틴 기준을 정리했습니다.",
+    "tags": ["테니스 슬럼프","슬럼프 극복","테니스 멘탈","경기 기록"],
+    "title": "테니스 슬럼프 2주 점검 | 기록으로 원인 나누고 작은 목표로 다시 시작",
+    "excerpt": "경기력이 떨어진 느낌이 들 때 2주 동안 몸 상태, 기술, 경기 상황, 일상 기분을 나눠 기록하고 작은 목표로 다시 시작하는 방법과 NHS의 도움 요청 기준을 정리했습니다.",
     "badge": "최신 글",
     "category": "멘탈 트레이닝",
     "date": "2026-05-23",
     "readTime": "10분",
+    updatedAt: "2026-12-25T11:00:00+09:00",
     "badgeColor": "bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300",
     "categoryColor": "bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300"
   },
@@ -6101,9 +6102,8 @@ export const allBlogPosts = [
   },
   {
     id: "tennis-mental-focus-recovery",
-    title: "테니스 경기 중 멘탈 붕괴 방지법 — 실수 후 3초 회복 루틴의 힘",
-    excerpt:
-      "테니스의 승패는 멘탈이 결정한다. 실수 후 3초, 그 짧은 루틴이 경기 전체의 흐름을 바꾼다.",
+    title: "실수 직후 다음 포인트까지: 25초 안에 쓰는 테니스 회복 루틴",
+    excerpt: "ITF 규칙이 정한 포인트 사이 최대 25초 안에서 실수 뒤 호흡, 시선, 다음 포인트 계획 하나를 정리하는 루틴 예시와 경기 기록표입니다.",
     badge: "최신 글",
     category: "테니스 멘탈",
     date: "2025-11-01",
@@ -6112,7 +6112,8 @@ export const allBlogPosts = [
     categoryColor:
       "bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300",
     slug: "tennis-mental-focus-recovery",
-    tags: ["멘탈 트레이닝"],
+    tags: ["멘탈 트레이닝", "포인트 사이 루틴", "실수 후 회복"],
+    updatedAt: "2026-12-25T11:00:00+09:00",
   },
   {
     id: "tennis-mental-routine-5steps",

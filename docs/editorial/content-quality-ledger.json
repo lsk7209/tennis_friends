@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:15:37.562Z",
+  "updatedAt": "2026-12-25T00:37:08.121Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -14661,9 +14661,9 @@
         "src/data/blog-posts-aw-300.js",
         "src/data/blog-posts-part16-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 67 author I (executor)",
+      "readerQuestion": "이미 등록한 테니스 레슨을 덜 낭비하려면 레슨 전후에 무엇을 준비하고 복습해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f3706b07249add44be44974fb85fe53f9de2273fdff77c8f8b892983fda7c78c",
@@ -14673,18 +14673,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "498e08492930c6160e3968f538abcfb31f28c0735b7a1505d59d9a79ebe083e5",
-        "scores": {},
-        "score": null,
+        "contentHash": "408c94feda9643931e5dcc084013de853733cff2229b6c0f9a03089dee1002a0",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-25T09:35:47+09:00",
+          "claims": [
+            "수업 시작 때 연습이 어땠는지와 질문 확인(Class 2 'ask how their practice went and if they have any questions')",
+            "수업 끝 복습·집에서 연습 권유·다음 시간 안내(Review & Preview)",
+            "코칭 큐 = 'Simple phrases to guide your players'",
+            "레슨비·레슨 횟수는 다루지 않음, 발행 연도 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-I1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:35:47+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-I1-editorial-review.json",
+        "contentHash": "408c94feda9643931e5dcc084013de853733cff2229b6c0f9a03089dee1002a0"
       },
       "checks": [],
       "deployment": {
@@ -14698,7 +14719,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -19657,9 +19678,9 @@
         "src/data/blog-posts-aw-300.js",
         "src/data/blog-posts-part18-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 67 author I (executor)",
+      "readerQuestion": "테니스 레슨비가 아깝게 느껴질 때 횟수나 레슨 방식을 지금 바꿔야 하는지, 바꾼다면 등록 전에 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "e10b6e6f3d9dea82eabee3dd557eaccd793ec6418d42edcc841548167edd3f22",
@@ -19669,18 +19690,41 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "881e5cc8c004efb434a62443e75a15ec660419f98e6dcabcd7e7ccf9a005c5b8",
-        "scores": {},
-        "score": null,
+        "contentHash": "740bd7c1992b6e82719eaf71bfa9d6faacbacb533c2b8ba9da7a4ba97fb32b79",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://mediahub.seoul.go.kr/archives/2016248",
+          "checkedAt": "2026-12-25T09:35:47+09:00",
+          "claims": [
+            "기사 제목 '\"환불이 안된다고요?\" 헬스장 피해 급증…계약 전 체크리스트', 2025-11-21 게시",
+            "계약 전 체크리스트(비교, 기간·PT 횟수, 중도해지 환급기준, 구독서비스 자동결제, 신용카드 할부, 계약서)",
+            "특가·할인·이벤트 환불 불가, 10% 초과 위약금 공제가 분쟁 사례",
+            "20만 원 이상 3개월 이상 할부 시 할부 철회권·항변권",
+            "자율적 분쟁해결이 어려운 경우 1600-0700(소비자 5번) 또는 1372",
+            "테니스·레슨은 언급 없음, '운동시설' 표현 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-I1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:35:47+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-I1-editorial-review.json",
+        "contentHash": "740bd7c1992b6e82719eaf71bfa9d6faacbacb533c2b8ba9da7a4ba97fb32b79"
       },
       "checks": [],
       "deployment": {
@@ -19694,7 +19738,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -20662,12 +20706,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part11-article-writer-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 67 author I (executor)",
+      "readerQuestion": "어깨가 신경 쓰이는 여성 동호인은 몇 주에 걸쳐 무엇부터 어떤 순서로 적용해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3068d8348738951b2565cb82987f26345c52b235816d2680e7b7fe22510baf3a",
@@ -20677,18 +20721,52 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "dc18f98f9a55ccce281df82892796e7ce8c75a03f108f03c3e9d100262302a2c",
-        "scores": {},
-        "score": null,
+        "contentHash": "b34e185708d8cc4180b09c3fefe53077ac68eba7d1bf830451afd005dabf0890",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "checkedAt": "2026-12-25T09:35:47+09:00",
+          "claims": [
+            "Urgent advice: Ask for an urgent GP appointment or get help from NHS 111 if 9개 항목",
+            "Non-urgent advice: See a GP if 2개 항목",
+            "Don't: 완전히 쓰지 않기, 악화시키는 일, 스스로 강도 높은 운동·무거운 헬스 기구",
+            "보통 2주 뒤 통증 완화 시작, 회복 6개월 이상 가능",
+            "999/A&E 목록 없음, Page last reviewed 22 May 2023"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-I1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T09:35:47+09:00",
+          "claims": [
+            "준비운동 3~5분(점핑잭, 고정 자전거, 제자리 달리기나 걷기) 뒤 각 30초 스트레칭",
+            "차가운 근육이 부상에 더 취약하다는 연구",
+            "서브·오버헤드 때 허리를 불필요하게 젖히지 말고 무릎을 굽히고 발뒤꿈치 들기",
+            "어깨·여성 특정 내용 없음, 검토일 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-I1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:35:47+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-I1-editorial-review.json",
+        "contentHash": "b34e185708d8cc4180b09c3fefe53077ac68eba7d1bf830451afd005dabf0890"
       },
       "checks": [],
       "deployment": {
@@ -20702,7 +20780,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -23084,12 +23162,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part11-article-writer-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 67 author J (executor)",
+      "readerQuestion": "백핸드를 칠 때 허리가 신경 쓰이면 무엇을 점검하고, 언제 멈추고 진료를 받아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "13182c8d4688dce560387f5cf662e3b41e40376b989df9fb74a75f1d2ee186dc",
@@ -23099,18 +23177,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f4f6395fb97d4f8f300d1e69ba51e0708d4f7fc2441adbc8ac0643c1841aece3",
-        "scores": {},
-        "score": null,
+        "contentHash": "f36f21b5774fc92507ccfc299af89a492d9dc0cf35c106c78c91e0792c41944a",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/back-pain/",
+          "checkedAt": "2026-12-25T09:36:32+09:00",
+          "claims": [
+            "Page last reviewed 05 March 2026",
+            "자기 관리: 몇 주 안에 호전, 활동 유지, 오래 누워 있지 않기, 통증 심해지면 운동 멈추고 GP, 걷기·수영·요가·필라테스",
+            "See a GP 8개, urgent GP/111 2개, 999/A&E 7개 목록과 각주 2개"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-J1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:36:32+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-J1-editorial-review.json",
+        "contentHash": "f36f21b5774fc92507ccfc299af89a492d9dc0cf35c106c78c91e0792c41944a"
       },
       "checks": [],
       "deployment": {
@@ -23124,7 +23222,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -24509,12 +24607,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part11-article-writer-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 67 author I (executor)",
+      "readerQuestion": "테니스 입문 레슨에서 배운 것이 실제로 남고 있는지 기록표로 어떻게 점검하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "cdd241000174b20f7298502ddf9f3e4c6be28dd381dd168d9d5a67b843eb2a61",
@@ -24524,18 +24622,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f9ecaae254f46016dc645d5c574b15b26dd94a0d7085a673d94f615dac0a04a4",
-        "scores": {},
-        "score": null,
+        "contentHash": "5e40c5ccae6bef1e9499951ee8d3e671421d65b395bb2d82bbb124ae7e169f8b",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-25T09:35:47+09:00",
+          "claims": [
+            "코칭 큐 = 'Simple phrases to guide your players'",
+            "Class 2 'counting consecutive tap-ups and then beating their record', Class 4 'Players try to beat their record from the previous rally'",
+            "기록표 양식·레슨비는 다루지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-I1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:35:47+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-I1-editorial-review.json",
+        "contentHash": "5e40c5ccae6bef1e9499951ee8d3e671421d65b395bb2d82bbb124ae7e169f8b"
       },
       "checks": [],
       "deployment": {
@@ -24549,7 +24667,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -25517,12 +25635,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part11-article-writer-300.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts-aw-300.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 67 author I (executor)",
+      "readerQuestion": "어깨 부담을 줄이려고 무언가를 바꿨을 때 효과가 있는지 전후를 어떻게 비교하고 언제 진료를 받아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "36056869570f253109728552b9d21ab78351039069cf6ff081ba142b509fdfe0",
@@ -25532,18 +25650,51 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d004114eb8926c4b9e1ae61d24145e638b5ba3728e83ec7ac5d1db3ecc7572b1",
-        "scores": {},
-        "score": null,
+        "contentHash": "e328facb7b15ae079b06c04cb139eeedc04634c425559db82bcb9693d2ad44d8",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "checkedAt": "2026-12-25T09:35:47+09:00",
+          "claims": [
+            "Urgent advice: Ask for an urgent GP appointment or get help from NHS 111 if 9개 항목",
+            "See a GP if 2개 항목",
+            "do not make up your own strenuous exercises or use heavy gym equipment",
+            "보통 2주, 회복 6개월 이상",
+            "999/A&E 목록 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-I1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "checkedAt": "2026-12-25T09:35:47+09:00",
+          "claims": [
+            "준비운동 3~5분 뒤 각 30초 스트레칭",
+            "서브·오버헤드 때 허리 젖히지 않고 무릎 굽히고 발뒤꿈치 들기",
+            "어깨·여성 특정 내용, 서브 개수 기준 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-I1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:35:47+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-I1-editorial-review.json",
+        "contentHash": "e328facb7b15ae079b06c04cb139eeedc04634c425559db82bcb9693d2ad44d8"
       },
       "checks": [],
       "deployment": {
@@ -25557,7 +25708,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -51583,12 +51734,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part5-scheduled.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 67 author J (executor)",
+      "readerQuestion": "실내 테니스장을 예약하기 전에 무엇을 어디서 확인하고, 한 달 비용은 어떻게 계산하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3ffb0a57802e111550a71963959956c30ddf7d12526f0e915552dcef55b9e9c2",
@@ -51598,18 +51749,58 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "99c94ceaf07abbec6c8194ae4ab2921c177f59035a144338a4862adf79db8a1e",
-        "scores": {},
-        "score": null,
+        "contentHash": "5e81865a91b2417b5fe56e001ad788a0d746888d0d3c6c25a8faef280fd655fa",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://data.seoul.go.kr/dataList/OA-2266/S/1/datasetView.do",
+          "checkedAt": "2026-12-25T09:36:32+09:00",
+          "claims": [
+            "서울시 및 산하기관, 자치구 체육시설 예약정보 제공",
+            "예약은 서울특별시 공공서비스 예약시스템(yeyak.seoul.go.kr)에서",
+            "데이터 갱신일 2026.12.20"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-J1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://news.seoul.go.kr/gov/archives/529543",
+          "checkedAt": "2026-12-25T09:36:32+09:00",
+          "claims": [
+            "공공서비스 예약 시스템: 체육시설 등 예약정보 통합 조회·예약신청",
+            "수정일 2026-10-12"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-J1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://mediahub.seoul.go.kr/archives/2000926",
+          "checkedAt": "2026-12-25T09:36:32+09:00",
+          "claims": [
+            "2021.03.19 개편 기사, 체육시설(축구장, 테니스장 등)",
+            "지역예약, 지도 기반 지역 선택"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-J1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:36:32+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-J1-editorial-review.json",
+        "contentHash": "5e81865a91b2417b5fe56e001ad788a0d746888d0d3c6c25a8faef280fd655fa"
       },
       "checks": [],
       "deployment": {
@@ -51623,7 +51814,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64095,12 +64286,12 @@
       "baselineCohort": "2026-10-20T06:27:47.000Z",
       "scopeStatus": "confirmed_public_editorial",
       "sourceFiles": [
-        "src/data/blog-content/part5-scheduled.ts",
+        "src/data/blog-content/part26-quality-rewrites.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 67 author J (executor)",
+      "readerQuestion": "오버그립은 언제, 얼마나 자주 바꾸고 어떻게 감아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "660ba3beb89eab7843dbf88d7e1ddf42d5e9887f5d7141cfd8d64add888e1454",
@@ -64110,18 +64301,51 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3669785530d16bbb9afd875fceb3f4968632d0903c683305134829d8440b952c",
-        "scores": {},
-        "score": null,
+        "contentHash": "4df5d1aea6190c6dd9bce59f7e85ee47e6613371bc9ee01a2eebc53d15fdd978",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-change-your-tennis-overgrip",
+          "checkedAt": "2026-12-25T09:36:32+09:00",
+          "claims": [
+            "2023년 9월 19일 갱신",
+            "There's no rule of thumb / probably a good rule: 주당 횟수만큼 한 달 교체, 주 2회면 한 달 적어도 2회",
+            "겉모양과 느낌으로 판단",
+            "긴 띠, 아래에서 접착 시작, 단단히 당겨 주름 방지, 겹침 1/8~1/4인치, 마감 테이프"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-J1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.head.com/rs/stories/how-to-change-your-tennis-overgrip",
+          "checkedAt": "2026-12-25T09:36:32+09:00",
+          "claims": [
+            "원래 그립 유지, 오버그립 교체가 더 저렴",
+            "낡고 흡수력 잃으면 교체, 겉모양·느낌",
+            "자주 칠수록 자주, 아주 높은 수준 아니면 경기마다 불필요",
+            "오른손 시계·왼손 반시계, 작고 같은 크기 겹침, 살짝 당기기, 비스듬히 자르기, 마감 테이프"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-J1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:36:32+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-J1-editorial-review.json",
+        "contentHash": "4df5d1aea6190c6dd9bce59f7e85ee47e6613371bc9ee01a2eebc53d15fdd978"
       },
       "checks": [],
       "deployment": {
@@ -64135,7 +64359,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -72225,9 +72449,9 @@
         "src/data/blog-content/part2.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 67 author J (executor)",
+      "readerQuestion": "경기 중 실수한 직후 다음 포인트까지 남은 시간을 어떻게 써야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "62784d148576c298f551bef287609b1e86140cc4a17b3ed69628c8c5b57ffeab",
@@ -72237,18 +72461,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a0dd803d9de7af7906643fb96236872d2cc8852cccf154cbfe4e0660641695ee",
-        "scores": {},
-        "score": null,
+        "contentHash": "9fdc341d0f8968c10078fe425dc8b38461ea8ef5df5a1bf301548893ec2788a3",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 13,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-25T09:36:32+09:00",
+          "claims": [
+            "29a 25초·90초·120초, 첫 게임 뒤·타이브레이크 중 쉬지 않고 교대",
+            "30 포인트 중 코칭 불가, 팀 경기 주장 코트 위 코칭, 코트 밖 코칭은 sanctioning body가 허용 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-J1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:36:32+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-J1-editorial-review.json",
+        "contentHash": "9fdc341d0f8968c10078fe425dc8b38461ea8ef5df5a1bf301548893ec2788a3"
       },
       "checks": [],
       "deployment": {
@@ -72262,7 +72505,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -80609,9 +80852,9 @@
         "src/data/blog-content/part1.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 67 author J (executor)",
+      "readerQuestion": "테니스가 갑자기 안 될 때 원인을 어떻게 나누고, 언제 테니스보다 도움을 먼저 받아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f9c90101e5b20652080ff45438a159120ce5e0a806b007c6f1569864860ba649",
@@ -80621,18 +80864,57 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "aa114a76739d5c72e10e13a0e498461a7129b3a9c297eca1c18b8f4ce25d82d4",
-        "scores": {},
-        "score": null,
+        "contentHash": "6da436d26d0897ad7b06cf21541db02d4c3296855b7517d7102e0a3fb082110e",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/low-mood-sadness-depression/",
+          "checkedAt": "2026-12-25T09:36:32+09:00",
+          "claims": [
+            "Page last reviewed 29 July 2026",
+            "며칠이나 몇 주 지나면 나아지는 경우가 많음, 사라지지 않고 도움이 안 되면 의학적 도움 필요",
+            "See a GP 4개 항목",
+            "작은 목표, 규칙적 운동이 기분·수면에 도움 가능, 감정 이야기하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-J1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/every-mind-matters/mental-health-issues/low-mood/",
+          "checkedAt": "2026-12-25T09:36:32+09:00",
+          "claims": [
+            "일상생활에 영향을 주거나 괴로움을 주면 NHS 111에 전화하거나 GP와 이야기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-J1-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148975374",
+          "checkedAt": "2026-12-25T09:36:32+09:00",
+          "claims": [
+            "2026-11-10 보건복지부, 자살예방상담전화(109) 운영과 위기 지원"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-J1-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-25T09:36:32+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch67-J1-editorial-review.json",
+        "contentHash": "6da436d26d0897ad7b06cf21541db02d4c3296855b7517d7102e0a3fb082110e"
       },
       "checks": [],
       "deployment": {
@@ -80646,7 +80928,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

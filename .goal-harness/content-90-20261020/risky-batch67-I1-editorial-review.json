@@ -1,0 +1,350 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-25T09:35:47+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/aw-102-tennis-guide, /blog/aw-188-tennis-guide, /blog/aw-274-record, /blog/aw-208-women, /blog/aw-294-women (batch 67 group I, 저장소 작업 트리 기준; 본문은 part16·part18·part26-quality-rewrites.ts, 카드는 blog-posts-part16/part18-overrides.js와 blog-posts-aw-300.js를 blog-posts.js applyPostOverride 적용 후 최종값으로 확인)",
+  "sourceAccess": "WebFetch로 직접 다시 연 자료: USTA Tennis 101 for Adults PDF, NHS shoulder pain(Page last reviewed 22 May 2023, next review due 22 May 2026), AAOS OrthoInfo Tennis Injury Prevention, 서울시 내 손안에 서울 2025-11-21 헬스장 계약 기사(mediahub.seoul.go.kr/archives/2016248, 두 번 조회). 다섯 글이 인용한 외부 자료는 이 네 개뿐이며 모두 열렸습니다. 내부 링크 5개 경로는 docs/editorial/content-quality-ledger.json에서 status approved, blog-posts.js 최종 카드에서 발행일이 링크하는 글보다 앞섬을 확인했습니다. 저장소 내용이 proposal-I.json의 newValue와 필드별로 일치함을 확인했습니다.",
+  "items": [
+    {
+      "route": "/blog/aw-102-tennis-guide",
+      "contentHash": "408c94feda9643931e5dcc084013de853733cff2229b6c0f9a03089dee1002a0",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA Tennis 101 for Adults의 수업 시작('연습이 어땠는지, 질문이 있는지')과 끝('복습, 집에서 연습 권유, 다음 내용 안내') 문장, '코칭 큐=간단한 문구' 정의를 직접 확인했고 본문 인용과 일치합니다.",
+        "레슨비 액수·레슨 종류 선택을 다루지 않는다고 범위를 밝히고, 비용 질문은 승인된 tennis-lesson-cost-guide로 넘겨 숫자 주장이 전혀 없습니다.",
+        "통증 시 '그날은 그만둔다'가 한눈에 보기·통증 절·FAQ에서 일관되고, 내부 링크 두 개 모두 승인 상태이며 발행일(2026-02-10, 2026-05-02)이 이 글(2026-05-15)보다 앞섭니다.",
+        "목록 카드(part16 override)의 제목·요약이 본문 내용(질문 하나, 코치 문장, 전후 비교표)과 정확히 맞고 낚시성 표현이 없습니다. FAQ는 faq 데이터에만 있고 본문에 <details>가 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'레슨 전후 비교표' 절",
+          "reason": "네 칸 비교표(질문·코치 문장·혼자 연습·다음 레슨에 말할 것)가 같은 레슨비 시리즈 aw-274의 레슨 기록표와 역할이 상당히 겹쳐, 두 글을 다 본 독자에게는 새 도구가 적습니다.",
+          "fix": "이 표를 '한 번의 레슨 전후' 용도로 더 좁히고(예: 레슨 직전 30초 질문 메모 칸), 여러 레슨 누적 기록은 aw-274 몫이라고 한 문장 구분합니다(aw-274가 승인되면 링크)."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "본문 전체 근거 구성",
+          "reason": "근거가 코치용 USTA 교안 하나뿐이고, 배우는 사람 쪽 준비로 옮긴 부분은 모두 편집부 방법입니다. 표시는 정확하지만 깊이는 제한적입니다.",
+          "fix": "그룹 레슨과 개인 레슨에서 질문 하나를 꺼내는 시점 차이 같은 실전 변형을 한 단락 보태거나, 공식 코칭 자료를 하나 더 열어 근거를 넓힙니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-tennis101-adults",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T09:35:47+09:00",
+          "claims": [
+            "수업 시작 때 연습이 어땠는지와 질문 확인(Class 2 'ask how their practice went and if they have any questions')",
+            "수업 끝 복습·집에서 연습 권유·다음 시간 안내(Review & Preview)",
+            "코칭 큐 = 'Simple phrases to guide your players'",
+            "레슨비·레슨 횟수는 다루지 않음, 발행 연도 표시 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "USTA 교안의 '연습이 어땠는지' 질문은 Class 2 도입 문장이고 다른 회차는 질문 여부만 묻습니다. 본문의 '수업을 시작할 때' 일반화는 큰 왜곡이 아니어서 감점하지 않았습니다.",
+        "updatedAt 2026-12-25T11:00:00+09:00은 이 검토 시각보다 늦은 값입니다(작성 지침에 따른 값). 통합 시 실제 반영 시각과 맞는지 확인하세요.",
+        "카드 category가 aw-300의 '코트·환경'에서 part16 override의 '레슨 가이드'로 덮어써져 최종 렌더 값은 '레슨 가이드'입니다(정상)."
+      ]
+    },
+    {
+      "route": "/blog/aw-188-tennis-guide",
+      "contentHash": "740bd7c1992b6e82719eaf71bfa9d6faacbacb533c2b8ba9da7a4ba97fb32b79",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "서울시 기사(2025년 11월 21일)를 직접 열어 확인한 결과, 계약 전 체크리스트 6개 항목, '특가·할인·이벤트 상품 환불 불가'와 '10% 초과 위약금 공제' 분쟁 사례, 20만 원 이상·3개월 이상 할부 시 철회권·항변권, 1372와 1600-0700(소비자 5번) 번호가 본문과 일치합니다.",
+        "1372·1600-0700 상담 안내를 '자율적 분쟁해결이 어려운 경우'라는 원문 조건과 같은 뜻('운영처와 합의가 되지 않으면')으로 옮겼습니다.",
+        "테니스 레슨 전용 공식 환불 기준은 확인하지 못했다고 밝히고, 레슨비 액수·환불 비율을 전혀 싣지 않았습니다. 본문과 FAQ에서 헬스장 안내임을 명시했습니다.",
+        "통증 행(그날은 그만두기 → 반복되면 진료 먼저 고려)이 표와 FAQ에서 일관되고, 내부 링크는 승인·선발행(2026-02-10) 글 하나뿐입니다. 카드 제목이 본문 두 축(신호표, 계약 점검)과 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "summary, 목록 카드 excerpt, '새로 등록하거나 옮기기 전 계약 점검' 첫 단락",
+          "reason": "서울시 기사 제목과 체크리스트는 '헬스장'(실내 체육시설) 계약을 다루며 '운동시설'이라는 표현은 쓰지 않습니다. 본문 다음 문장과 FAQ는 헬스장 안내라고 밝히지만, summary('서울시가 운동시설 계약 전 확인 항목으로 제시한')와 카드 excerpt('서울시 운동시설 계약 안내를 바탕으로')는 헬스장이라는 점이 빠져 적용 범위가 넓어 보입니다.",
+          "fix": "summary와 카드 excerpt를 '서울시 헬스장 계약 피해 안내(2025년 11월 21일)의 계약 전 확인 항목'으로 고치고, 본문 첫 단락의 '운동시설 계약 전에'도 '헬스장 계약 전에'로 맞춥니다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'새로 등록하거나 옮기기 전 계약 점검' 목록",
+          "reason": "같은 서울시 안내가 체크리스트와 함께 권한 '할인 이벤트로 유도하는 장기 계약은 신중히'와 '사업자의 휴·폐업 정보를 국세청 홈택스에서 미리 확인'이 빠졌습니다. 몇 달치를 미리 내는 레슨 등록에 바로 쓸 수 있는 항목입니다.",
+          "fix": "두 항목을 같은 출처 문장으로 목록 아래에 덧붙입니다(헬스장 안내라는 표시는 유지)."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "highlight",
+          "reason": "'계약서를 받아 두는 것이 가장 확실한 절약입니다'는 근거 없는 최상급 단정입니다. 서울시 안내는 확인 항목을 제시할 뿐 '가장 확실한 절약'이라고 하지 않습니다.",
+          "fix": "'등록 전에 중도해지 환급 기준을 확인하고 계약서를 받아 두면 나중에 분쟁을 줄이는 데 도움이 됩니다'처럼 단정을 낮춥니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "seoul-mediahub-gym-contract-20251121",
+          "url": "https://mediahub.seoul.go.kr/archives/2016248",
+          "official": true,
+          "checkedAt": "2026-12-25T09:35:47+09:00",
+          "claims": [
+            "기사 제목 '\"환불이 안된다고요?\" 헬스장 피해 급증…계약 전 체크리스트', 2025-11-21 게시",
+            "계약 전 체크리스트(비교, 기간·PT 횟수, 중도해지 환급기준, 구독서비스 자동결제, 신용카드 할부, 계약서)",
+            "특가·할인·이벤트 환불 불가, 10% 초과 위약금 공제가 분쟁 사례",
+            "20만 원 이상 3개월 이상 할부 시 할부 철회권·항변권",
+            "자율적 분쟁해결이 어려운 경우 1600-0700(소비자 5번) 또는 1372",
+            "테니스·레슨은 언급 없음, '운동시설' 표현 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "원문 체크리스트의 자동결제 항목은 '(헬스장 구독서비스)'에 한정된 문장입니다. 본문의 '자동결제가 있다면'은 같은 취지로 옮긴 것이라 감점하지 않았습니다.",
+        "금액 숫자(20만 원, 10%)는 모두 2025-11-21자 서울시 공식 기사에서 확인되어 money veto 대상이 아닙니다.",
+        "updatedAt 2026-12-25T11:00:00+09:00은 검토 시각보다 늦은 값입니다(작성 지침에 따른 값)."
+      ]
+    },
+    {
+      "route": "/blog/aw-274-record",
+      "contentHash": "5e40c5ccae6bef1e9499951ee8d3e671421d65b395bb2d82bbb124ae7e169f8b",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 교안의 '코칭 큐=간단한 문구'와 '연속 횟수를 세고 기록을 넘어서기'(Class 2 tap-ups, Class 4 rally record)를 직접 확인했고, 기록표 구조를 이 두 가지에 연결한 설명이 정확합니다.",
+        "'네 번', '세 번 넘게', '5분 안에' 같은 숫자를 모두 편집부 예시라고 본문과 참고 자료 단락에서 밝혀 근거 없는 숫자 기준이 없습니다.",
+        "통증 시 '그날은 그만두고 통증으로 중단이라고만 적기'가 본문·FAQ·summary에서 일치하고, 내부 링크 두 개 모두 승인·선발행입니다.",
+        "카드 제목·excerpt가 본문(동작 하나, 코치 문장, 연속 성공 횟수, 네 번쯤 읽는 법)과 정확히 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'레슨 기록표 칸' 표",
+          "reason": "코치 문장·혼자 연습·다음 레슨에 물을 것 칸이 aw-102의 전후 비교표와 겹칩니다. 연속 성공 횟수 두 칸이 차별점이지만, 시리즈 안에서 역할 구분이 본문에 드러나지 않습니다.",
+          "fix": "'한 번의 레슨 준비는 다른 글, 이 글은 여러 레슨 누적'이라는 구분을 한 문장 넣고(aw-102가 승인되면 링크), 누적 흐름을 보는 칸(예: 같은 동작 연속 회차)을 하나 보탭니다."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "본문 전체(본문 약 1,900자)",
+          "reason": "다섯 글 가운데 가장 짧고, '네 번쯤 쌓였을 때 읽는 법' 표 외에는 기록을 코치와 어떻게 공유할지, 숫자 조건이 달라질 때 어떻게 표시할지가 한 줄 수준입니다.",
+          "fix": "조건이 달라진 날을 표시하는 예시 한 줄과, 기록을 다음 레슨 시작 때 코치에게 보여 주는 방법(USTA 교안의 수업 시작 질문과 연결)을 한 단락 보탭니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-tennis101-adults",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "official": true,
+          "checkedAt": "2026-12-25T09:35:47+09:00",
+          "claims": [
+            "코칭 큐 = 'Simple phrases to guide your players'",
+            "Class 2 'counting consecutive tap-ups and then beating their record', Class 4 'Players try to beat their record from the previous rally'",
+            "기록표 양식·레슨비는 다루지 않음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "aw-274는 blog-quality.ts LOW_QUALITY 목록(noindex)에만 있습니다. 색인 전환은 통합 담당 결정 사항입니다.",
+        "USTA의 '연속 횟수'는 탭업과 랠리 기록 예시입니다. 본문의 '연속으로 성공한 횟수' 일반화는 허용 범위로 보았습니다.",
+        "updatedAt 2026-12-25T11:00:00+09:00은 검토 시각보다 늦은 값입니다."
+      ]
+    },
+    {
+      "route": "/blog/aw-208-women",
+      "contentHash": "b34e185708d8cc4180b09c3fefe53077ac68eba7d1bf830451afd005dabf0890",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 어깨 통증 페이지를 직접 열어 대조한 결과, 긴급 GP·NHS 111 머리말('하나라도 해당하면')과 항목 9개가 원문과 같은 수·같은 조건이며, '사라지지 않는 저림'과 '감각이 없음'이 별도 항목으로 유지되고 999 목록을 지어내지 않았습니다.",
+        "GP 목록 2개('점점 심해지거나 2주가 지나도 나아지지 않음', '팔이나 어깨를 움직이기 매우 어려움')와 '하지 말 것' 3개, '보통 2주', '6개월 이상' 설명이 원문 문장과 일치합니다.",
+        "AAOS 준비운동 3~5분·30초 스트레칭, 서브·스매시 때 허리 젖히지 않기 문장을 정확히 옮기고 '어깨를 따로 다루지 않는다'는 한계를 밝혔습니다.",
+        "두 자료에 여성 특정 기준이 없다고 본문·FAQ·참고 단락에서 거듭 밝혀 근거 없는 성별 주장이 없습니다. 통증 시 '그날은 그만둔다'가 summary·카드·본문·FAQ에서 일치하고, 내부 링크 3개 모두 승인·선발행(2026-04-15~16)입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "진료가 먼저인 신호 단락 머리말 'NHS 111(영국의 비응급 의료 상담)'",
+          "reason": "NHS 원문은 이 목록을 'Urgent advice'로 묶고 있어 NHS 111을 '비응급'이라고만 풀면 긴급 목록의 무게가 약하게 읽힙니다. 항목 9개와 머리말 자체는 원문과 일치합니다.",
+          "fix": "'NHS 111(영국의 긴급 의료 상담 창구, 응급 999와는 별도)'처럼 긴급성이 드러나게 고칩니다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "1단계 긴급 GP·NHS 111 목록 바로 뒤 '국내에서는 정형외과·재활의학과 같은 의료기관에 문의하세요'",
+          "reason": "긴급 GP·NHS 111 목록 바로 뒤의 국내 적용 문장이 '정형외과·재활의학과 같은 의료기관에 문의하세요'로만 끝나, 국내 독자가 그날 진료를 받아야 하는지가 흐려집니다. 같은 사이트의 승인 글은 '당일 진료가 되는 가까운 의원이나 정형외과에 그날 문의'로 적고 있습니다.",
+          "fix": "긴급 목록 뒤 국내 적용 문장을 '국내에서는 당일 진료가 되는 가까운 의원이나 정형외과에 그날 문의하세요(편집부 적용)'로 바꾸고, GP 목록 뒤 문장은 지금처럼 둡니다."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'적용 순서 다섯 단계' 표와 4·5단계",
+          "reason": "카드와 독자 질문은 '몇 주에 걸쳐' 적용하는 순서인데, 본문은 '이번 주에 하나, 두세 번 쳐 본 뒤 다음 것'까지만 있고 주 단위 흐름이 예시로 그려지지 않습니다. 5단계 다음날 확인도 기준이 한 줄입니다.",
+          "fix": "1~3주 예시(1주 준비운동, 2주 서브·스매시 자세, 3주 서브 양)를 편집부 예시로 표시해 한 줄씩 보태고, 다음날 확인 항목을 aw-294 기록표 칸과 같은 말로 맞춥니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-shoulder-pain",
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-25T09:35:47+09:00",
+          "claims": [
+            "Urgent advice: Ask for an urgent GP appointment or get help from NHS 111 if 9개 항목",
+            "Non-urgent advice: See a GP if 2개 항목",
+            "Don't: 완전히 쓰지 않기, 악화시키는 일, 스스로 강도 높은 운동·무거운 헬스 기구",
+            "보통 2주 뒤 통증 완화 시작, 회복 6개월 이상 가능",
+            "999/A&E 목록 없음, Page last reviewed 22 May 2023"
+          ]
+        },
+        {
+          "id": "aaos-orthoinfo-tennis-injury-prevention",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-25T09:35:47+09:00",
+          "claims": [
+            "준비운동 3~5분(점핑잭, 고정 자전거, 제자리 달리기나 걷기) 뒤 각 30초 스트레칭",
+            "차가운 근육이 부상에 더 취약하다는 연구",
+            "서브·오버헤드 때 허리를 불필요하게 젖히지 말고 무릎을 굽히고 발뒤꿈치 들기",
+            "어깨·여성 특정 내용 없음, 검토일 표시 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "NHS 페이지의 다음 검토 예정일(2026년 5월 22일)이 이미 지났습니다. 본문이 '2023년 5월 22일 검토'라고 정확히 밝혀 감점하지 않았지만, 통합 전에 페이지 갱신 여부를 다시 확인하세요.",
+        "표 2단계의 '제자리 걷기나 가볍게 뛰기'는 AAOS의 'running or walking in place'를 예시로 줄인 것이라 감점하지 않았습니다('제자리 달리기나 걷기'가 더 정확).",
+        "aw-208은 LOW_QUALITY 목록에만 있어 색인 여부는 통합 담당 결정 사항입니다."
+      ]
+    },
+    {
+      "route": "/blog/aw-294-women",
+      "contentHash": "e328facb7b15ae079b06c04cb139eeedc04634c425559db82bcb9693d2ad44d8",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 긴급 GP·NHS 111 항목 9개와 GP 항목 2개가 원문과 같은 수·같은 조건으로 옮겨졌고, 판단표의 진료 행도 GP 목록 두 조건을 'or' 관계 그대로 담았습니다. 999 목록을 지어내지 않았습니다.",
+        "판단표의 통증 행('그날 운동은 그만둡니다')이 summary·highlight 주변 문장·FAQ·카드 excerpt와 일치합니다.",
+        "불편함 0~10 점수를 '의학적 척도가 아닌 편집부 예시'로 표시하고, 서브 개수 같은 근거 없는 숫자 기준을 넣지 않았습니다. 여성 특정 기준이 자료에 없다는 점을 밝혔습니다.",
+        "전후 비교 기록표와 판단표가 표 캡션·scope를 갖췄고, 내부 링크는 승인·선발행(2026-04-16) 글 하나뿐입니다. 카드 제목이 본문 두 표와 정확히 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "진료가 먼저인 신호 단락 머리말 'NHS 111(영국의 비응급 의료 상담)'",
+          "reason": "NHS 원문은 이 목록을 'Urgent advice'로 묶고 있어 NHS 111을 '비응급'이라고만 풀면 긴급 목록의 무게가 약하게 읽힙니다. 항목 9개와 머리말 자체는 원문과 일치합니다.",
+          "fix": "'NHS 111(영국의 긴급 의료 상담 창구, 응급 999와는 별도)'처럼 긴급성이 드러나게 고칩니다."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입 단락 '기억은 가장 최근의 하루에 끌려가기 쉬워서'",
+          "reason": "기억 편향에 관한 일반 사실처럼 쓴 문장이지만 인용한 NHS·AAOS 자료에 없는 내용이며 편집부 표시도 없습니다.",
+          "fix": "'바꾸기 전 상태를 적어 두지 않으면 나중에 정확히 비교하기 어렵습니다'처럼 근거가 필요 없는 문장으로 바꾸거나 편집부 판단으로 표시합니다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'먼저: 비교보다 진료가 먼저인 경우' 긴급 목록 바로 뒤 '국내에서는 정형외과·재활의학과 같은 의료기관에 문의하세요'",
+          "reason": "긴급 GP·NHS 111 목록 바로 뒤의 국내 적용 문장이 '정형외과·재활의학과 같은 의료기관에 문의하세요'로만 끝나, 국내 독자가 그날 진료를 받아야 하는지가 흐려집니다. 같은 사이트의 승인 글은 '당일 진료가 되는 가까운 의원이나 정형외과에 그날 문의'로 적고 있습니다.",
+          "fix": "긴급 목록 뒤 국내 적용 문장을 '국내에서는 당일 진료가 되는 가까운 의원이나 정형외과에 그날 문의하세요(편집부 적용)'로 바꾸고, GP 목록 뒤 문장은 지금처럼 둡니다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "'무엇을 바꿀지 하나만 고르기' 목록",
+          "reason": "'아래는 공식 안내에 근거가 있는 후보입니다'라고 한 뒤 세 번째 '서브 양'에서는 '공식 기준은 없습니다'라고 해 머리 문장과 항목이 어긋납니다.",
+          "fix": "머리 문장을 '준비운동과 자세는 AAOS 안내에 근거가 있고, 서브 양은 공식 기준이 없어 내 기록끼리 비교합니다'처럼 나눠 씁니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-shoulder-pain",
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "official": true,
+          "checkedAt": "2026-12-25T09:35:47+09:00",
+          "claims": [
+            "Urgent advice: Ask for an urgent GP appointment or get help from NHS 111 if 9개 항목",
+            "See a GP if 2개 항목",
+            "do not make up your own strenuous exercises or use heavy gym equipment",
+            "보통 2주, 회복 6개월 이상",
+            "999/A&E 목록 없음"
+          ]
+        },
+        {
+          "id": "aaos-orthoinfo-tennis-injury-prevention",
+          "url": "https://www.orthoinfo.org/staying-healthy/tennis-injury-prevention/",
+          "official": true,
+          "checkedAt": "2026-12-25T09:35:47+09:00",
+          "claims": [
+            "준비운동 3~5분 뒤 각 30초 스트레칭",
+            "서브·오버헤드 때 허리 젖히지 않고 무릎 굽히고 발뒤꿈치 들기",
+            "어깨·여성 특정 내용, 서브 개수 기준 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "summary의 'NHS 기준처럼 통증이 심해지거나 2주가 지나도 나아지지 않으면'은 GP 목록의 둘째 조건(움직이기 매우 어려움)을 생략한 요약이지만 '처럼'으로 예시임을 보이고 본문·FAQ에 전체가 있어 감점하지 않았습니다.",
+        "NHS 페이지의 다음 검토 예정일(2026년 5월 22일)이 지났습니다. 통합 전에 갱신 여부를 다시 확인하세요.",
+        "aw-294는 LOW_QUALITY 목록에만 있어 색인 여부는 통합 담당 결정 사항입니다."
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-25T09:35:47+09:00",
+  "postReviewEdits": []
+}

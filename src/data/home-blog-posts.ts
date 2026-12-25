@@ -55,9 +55,9 @@ export const homeBlogPosts = [
     date: "2026-05-04"
   },
   {
-    title: "테니스 그립 교체 주기 — 미끄럼과 손목 부담 줄이기",
+    title: "오버그립 교체 시점과 감는 법 — 제조사 안내로 정리한 신호와 기록표",
     category: "장비 관리",
-    description: "그립이 낡으면 라켓을 더 세게 쥐게 됩니다. 미끄럼, 땀, 손목 피로 기준으로 교체 시점을 잡습니다.",
+    description: "반들거림, 미끄러짐, 흡수력 저하가 교체 신호입니다. Wilson의 횟수 경험칙과 HEAD의 감는 순서를 정리했습니다.",
     href: "/blog/tennis-grip-replacement",
     color: "bg-orange-100 text-orange-800",
     readTime: "8분",
