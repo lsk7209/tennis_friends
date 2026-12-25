@@ -1,0 +1,241 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T06:49:29+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/carlos-alcaraz, /blog/jannik-sinner, /blog/novak-djokovic, /blog/alexander-zverev, /blog/daniil-medvedev (rendered from src/app/blog/<slug>/page.tsx; part1.ts copies and blog-posts.js title/excerpt/tags checked)",
+  "sourceAccess": "Re-read with WebFetch on 2026-12-26 KST: ATP 2026 year-end rankings release; ATP bios of Alcaraz, Sinner, Medvedev; ATP articles nitto-atp-finals-2026-champion-story, alcaraz-djokovic-wimbledon-2023-sunday-final, sinner-2026-season-recap, djokovic-beijing-2026-title-count, djokovic-olympics-2024-big-titles-kings, djokovic-medvedev-us-open-2021-final, medvedev-number-one-profile, zverev-cobolli-roland-garros-2026-final-report, us-open-2026-results, medvedev-zverev-nitto-atp-finals-2021-sunday; rolandgarros.com player pages of Alcaraz, Sinner, Medvedev, Zverev; ausopen.com 2024 final article. Several atptour/rolandgarros responses were stored copies (dates 2026-11-28 to 2026-12-25 UTC). Nothing failed to open. Repo read only; no scripts run in it.",
+  "items": [
+    {
+      "route": "/blog/carlos-alcaraz",
+      "contentHash": "d69bda8eafad3f4cb3ec9af2c67f7681f4bba31fa1dc9a2616fbf60e9ee04ce5",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 7회(결승 7승 1패), 첫 1위 2022년 9월·통산 66주, 마스터스 1000 9회, 2024 파리 은메달이 ATP 공식 바이오(2026년 11월 16일 갱신)와 그대로 일치합니다.",
+        "2026 ATP 파이널스 첫 우승(즈베레프 6-2, 7-6(7), 통산 30번째)과 2023 윔블던 결승 점수·4시간 42분이 ATP 기사와 맞습니다.",
+        "ATP 바이오(페레로)와 롤랑가로스 페이지(사무엘 로페스)의 코치 표기가 어긋나 코치를 뺀 판단이 정확하고, 장비·속도·인용문을 모두 걷어냈습니다.",
+        "경기 스타일을 '편집부 관찰'로 분명히 표시하고, 드롭샷 횟수처럼 확인 못 한 숫자는 독자가 세도록 바꿨습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "작성자 표시줄(AuthorByline)·BlogPosting 구조화 데이터",
+          "reason": "본문은 2026년 11~12월 기록을 '2026년 12월 25일 확인'으로 적지만, 화면에는 '게시일: 2026-01-24'만 보이고 수정일과 schema dateModified가 없어 독자가 자료 시점을 오해할 수 있습니다.",
+          "fix": "Article에 수정일(2026-12-25)을 넘겨 AuthorByline의 '수정일'과 BlogPosting dateModified가 나오게 하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "경기 영상 볼 때 쓰는 관찰 기록표",
+          "reason": "관찰 기록표가 1세트·2세트 두 칸뿐이라, 글이 예로 든 5세트 그랜드슬램 결승을 보며 채우기 어렵습니다.",
+          "fix": "세트 칸을 5세트까지 늘리거나 '세트 __' 빈칸 형식으로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "경기 스타일: 편집부 관찰",
+          "reason": "포핸드 전개·드롭샷·수비 전환 관찰이 어느 경기에서 본 것인지 밝히지 않아 일반론에 머뭅니다.",
+          "fix": "관찰마다 확인 가능한 경기(대회·라운드·날짜)를 하나씩 붙여 독자가 같은 장면을 찾아볼 수 있게 하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "요약 상자·경기 스타일 서두·aside",
+          "reason": "다섯 선수 글이 같은 서두 문장, 같은 면책 문장, 거의 같은 연습 문형을 되풀이해 개별 글로서 문장이 기계적으로 읽힙니다.",
+          "fix": "선수마다 서두와 연습 포인트 도입 문장을 그 선수의 기록·관찰에 맞게 다시 쓰세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "상단 히어로(설명문·태그 배지)",
+          "reason": "히어로 설명문 text-blue-100(#dbeafe)이 그라데이션 시작색 blue-600 위에서 대비 4.24:1, purple-600 위에서 4.41:1로 20px 가는 글씨 기준 4.5:1에 못 미칩니다. 태그 배지(bg-white/20 위 흰 글씨)도 blue-600 쪽에서 약 3.6:1입니다.",
+          "fix": "설명문을 text-white로 바꾸거나 히어로 배경을 더 어둡게(예: from-blue-700 via-purple-700) 하고, 배지 배경 불투명도를 낮추거나 진한 배경색을 써서 4.5:1 이상을 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-bio-alcaraz",
+          "url": "https://www.atptour.com/en/players/carlos-alcaraz/a0e2/bio",
+          "official": true,
+          "checkedAt": "2026-12-26T06:45:00+09:00",
+          "claims": [
+            "2022년 9월 19세 첫 1위, 최연소·첫 10대 1위, 통산 66주",
+            "그랜드슬램 7회(결승 7-1), 2026 호주오픈으로 커리어 그랜드슬램",
+            "마스터스 1000 결승 9승 2패",
+            "2024 파리 올림픽 은메달",
+            "좋아하는 샷 포핸드·좋아하는 코트 클레이"
+          ]
+        },
+        {
+          "id": "rg-alcaraz",
+          "url": "https://www.rolandgarros.com/en-us/players/44408-c.alcaraz",
+          "official": true,
+          "checkedAt": "2026-12-26T06:45:00+09:00",
+          "claims": [
+            "2003년 5월 5일 엘 팔마르 출생, 1.82m, 오른손잡이",
+            "우승 대회 목록(2022·2025 US오픈, 2023·2024 윔블던, 2024·2025 롤랑가로스, 2026 호주오픈)"
+          ]
+        },
+        {
+          "id": "atp-finals-2026",
+          "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-champion-story",
+          "official": true,
+          "checkedAt": "2026-12-26T06:44:00+09:00",
+          "claims": [
+            "2026년 11월 22일 ATP 파이널스 첫 우승, 결승 즈베레프 6-2, 7-6(7), 시즌 6번째·통산 30번째 타이틀"
+          ]
+        },
+        {
+          "id": "atp-wimbledon-2023-final",
+          "url": "https://www.atptour.com/en/news/alcaraz-djokovic-wimbledon-2023-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-26T06:45:00+09:00",
+          "claims": [
+            "2023년 7월 16일 윔블던 결승 1-6, 7-6(6), 6-1, 3-6, 6-4, 4시간 42분, 첫 윔블던·두 번째 메이저"
+          ]
+        },
+        {
+          "id": "atp-yearend-2026",
+          "url": "https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release",
+          "official": true,
+          "checkedAt": "2026-12-26T06:44:00+09:00",
+          "claims": [
+            "2026년 연말 랭킹 3위, 1위 즈베레프·2위 시너(2026년 11월 23일)"
+          ]
+        }
+      ],
+      "reviewNotes": "page.tsx 정적 세그먼트가 렌더되며 articleHtml이 part1.ts content와 끝 줄바꿈만 빼고 같습니다. 내부 링크 /players/carlos-alcaraz, /utility/match-video-review-template는 존재하고 원장 승인 상태입니다. 승인된 /players 페이지(타이틀 30개, 66주, 그랜드슬램 7회)와 충돌 없음. 롤랑가로스 페이지 사본은 2026-11-28 저장본이었습니다."
+    },
+    {
+      "route": "/blog/alexander-zverev",
+      "contentHash": "ccc7497ef6c0d4c54bfaebd0ee70ecc1e409f9baf0e6c60489c81f174c0f3c8c",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2026 롤랑가로스 결승(코볼리 6-1, 4-6, 6-4, 6-7(5), 6-1, 4시간 16분)과 이전 메이저 결승 3패(2020 US오픈 팀, 2024 RG 알카라스, 2025 호주오픈 시너)가 ATP 결승 기사와 일치합니다.",
+        "2026 US오픈 우승(9월 13일, 쉘튼 6-3, 7-6(2), 5-7, 6-2), 독일 첫 연말 1위·29세 217일 최고령 첫 연말 1위가 ATP 기사·연말 발표와 맞습니다.",
+        "예전 글의 '베커 이후 첫 올림픽 단식 금메달' 오류와 부상 세부 묘사를 걷어내고, ATP 파이널스 2018(런던)·2021과 도쿄 금메달을 ATP 기사로 뒷받침했습니다.",
+        "서브 속도 숫자 대신 코스 선택 연습과 서브 코스 맵 링크로 동호인 행동을 제시합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "작성자 표시줄(AuthorByline)·BlogPosting 구조화 데이터",
+          "reason": "본문은 2026년 11~12월 기록을 '2026년 12월 25일 확인'으로 적지만, 화면에는 '게시일: 2026-01-24'만 보이고 수정일과 schema dateModified가 없어 독자가 자료 시점을 오해할 수 있습니다.",
+          "fix": "Article에 수정일(2026-12-25)을 넘겨 AuthorByline의 '수정일'과 BlogPosting dateModified가 나오게 하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "경기 영상 볼 때 쓰는 관찰 기록표",
+          "reason": "관찰 기록표가 1세트·2세트 두 칸뿐이라, 글이 예로 든 5세트 그랜드슬램 결승을 보며 채우기 어렵습니다.",
+          "fix": "세트 칸을 5세트까지 늘리거나 '세트 __' 빈칸 형식으로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "경기 스타일: 편집부 관찰",
+          "reason": "서브·백핸드 관찰은 특정 경기와 연결되지 않고, 롤랑가로스 5세트 흐름 외에는 관찰 근거가 얇습니다.",
+          "fix": "관찰마다 확인 가능한 경기(대회·라운드·날짜)를 하나씩 붙여 독자가 같은 장면을 찾아볼 수 있게 하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "요약 상자·경기 스타일 서두·aside",
+          "reason": "다섯 선수 글이 같은 서두 문장, 같은 면책 문장, 거의 같은 연습 문형을 되풀이해 개별 글로서 문장이 기계적으로 읽힙니다.",
+          "fix": "선수마다 서두와 연습 포인트 도입 문장을 그 선수의 기록·관찰에 맞게 다시 쓰세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "상단 히어로(설명문·태그 배지)",
+          "reason": "히어로 설명문 text-blue-100(#dbeafe)이 그라데이션 시작색 blue-600 위에서 대비 4.24:1, purple-600 위에서 4.41:1로 20px 가는 글씨 기준 4.5:1에 못 미칩니다. 태그 배지(bg-white/20 위 흰 글씨)도 blue-600 쪽에서 약 3.6:1입니다.",
+          "fix": "설명문을 text-white로 바꾸거나 히어로 배경을 더 어둡게(예: from-blue-700 via-purple-700) 하고, 배지 배경 불투명도를 낮추거나 진한 배경색을 써서 4.5:1 이상을 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-rg-2026-final",
+          "url": "https://www.atptour.com/en/news/zverev-cobolli-roland-garros-2026-final-report",
+          "official": true,
+          "checkedAt": "2026-12-26T06:46:00+09:00",
+          "claims": [
+            "2026년 6월 7일 결승 6-1, 4-6, 6-4, 6-7(5), 6-1, 4시간 16분, 첫 메이저",
+            "이전 메이저 결승 패배 3회"
+          ]
+        },
+        {
+          "id": "atp-uso-2026",
+          "url": "https://www.atptour.com/en/news/us-open-2026-results",
+          "official": true,
+          "checkedAt": "2026-12-26T06:46:00+09:00",
+          "claims": [
+            "2026년 9월 13일 US오픈 우승, 쉘튼 6-3, 7-6(2), 5-7, 6-2, 두 번째 메이저"
+          ]
+        },
+        {
+          "id": "atp-yearend-2026",
+          "url": "https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release",
+          "official": true,
+          "checkedAt": "2026-12-26T06:44:00+09:00",
+          "claims": [
+            "2026년 연말 1위, 독일 첫 연말 1위, 첫 메이저 두 개·커리어 최고 시즌, 29세 217일 최고령 첫 연말 1위"
+          ]
+        },
+        {
+          "id": "atp-finals-2021-final",
+          "url": "https://www.atptour.com/en/news/medvedev-zverev-nitto-atp-finals-2021-sunday",
+          "official": true,
+          "checkedAt": "2026-12-26T06:47:00+09:00",
+          "claims": [
+            "2021 ATP 파이널스 우승(토리노), 2018년 런던 첫 우승, 도쿄 올림픽 단식 금메달"
+          ]
+        },
+        {
+          "id": "atp-finals-2026",
+          "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-champion-story",
+          "official": true,
+          "checkedAt": "2026-12-26T06:44:00+09:00",
+          "claims": [
+            "2026 ATP 파이널스 결승 알카라스에게 2-6, 6-7(7) 패배"
+          ]
+        },
+        {
+          "id": "rg-zverev",
+          "url": "https://www.rolandgarros.com/en-us/players/30350-a.zverev",
+          "official": true,
+          "checkedAt": "2026-12-26T06:47:00+09:00",
+          "claims": [
+            "함부르크, 1.98m, 오른손, 양손 백핸드(경력 개요), 단식 타이틀 26개",
+            "2026 윔블던 준우승"
+          ]
+        }
+      ],
+      "reviewNotes": "승인된 /players/alexander-zverev(타이틀 26개, 2026년 11월 2일 첫 1위, ATP 파이널스 2회, 도쿄 금메달)와 충돌 없음. 글은 첫 1위 날짜를 쓰지 않았습니다."
+    }
+  ],
+  "checkedAt": "2026-12-26T06:49:29+09:00",
+  "postReviewEdits": []
+}

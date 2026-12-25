@@ -1,0 +1,439 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T06:49:07+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/alex-de-minaur, /blog/andrey-rublev, /blog/ben-shelton, /blog/casper-ruud, /blog/taylor-fritz (rendered static src/app/blog/<slug>/page.tsx; part1.ts copies and blog-posts.js title/excerpt cross-checked; /players/<slug> data in src/data/players/male.ts compared)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ATP 바이오 5개(fritz fb98, ruud rh16, shelton s0s1, rublev re44, de-minaur dh58 — 랭킹 템플릿 칸은 비어 있으나 본문 텍스트는 읽힘), 롤랑가로스 선수 페이지 5개, ATP 기사 9개(스톡홀름 2026, 파이널스 2024, 마드리드 2025, 루드-페레르 2026, US오픈 2026 결과, 파이널스 2026 4강, 몬테카를로 2023, 마드리드 2024, 바스타드 2026, 토론토 2023, 빈 2026), US오픈 2026-08-28 기사, USTA 2022 인디언웰스 기사, ATP 'best-of-2022 rivalries Nadal-Fritz'(나달 순위 없음), AP 기사(washingtontimes.com 게재, 나달 대회 후 3위 상승). 일부 ATP 페이지는 저장본(stored copy)으로 제공됨. 2022년 3월 ATP 랭킹 페이지와 ATP 파리 2026 결승 기사 본문은 열지 않음(검색 결과 제목만 확인).",
+  "items": [
+    {
+      "route": "/blog/casper-ruud",
+      "contentHash": "bf346f3f66cf219a219722e88fea6e0f4f294e339ea999d4d94a159a3135c8a5",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "모든 기록에 날짜와 공식 출처가 붙어 있고 ATP·롤랑가로스 수치가 서로 일치합니다.",
+        "클레이 성적(2020년 이후 147승 등)을 갱신일과 함께 제시해 '클레이 강자'라는 인상을 근거로 바꿨습니다.",
+        "별명·라켓·성격 묘사를 걷어 내고 코치 정보는 2026년 11월 ATP 기사로 최신화했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "Article 머리말 날짜·AuthorByline(page.tsx의 date=\"2026-01-24\")",
+          "reason": "화면에 게시일 2026-01-24가 표시되는데 본문은 2026년 11월 대회 결과와 '2026년 12월 25일 확인'을 담고 있어 날짜가 내용과 모순됩니다. 목록(blog-posts.js)의 날짜와도 다릅니다.",
+          "fix": "Article date(또는 수정일 표시)를 실제 개정일 2026-12-25 전후로 맞추고 blog-posts.js 날짜와 일치시키세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "1. 기본 정보 표 — ATP 투어 단식 타이틀 14개",
+          "reason": "'2026년 12월 25일 확인' 기준이라 하면서 타이틀 수의 출처로 2026년 8월 26일 갱신 ATP 바이오만 걸었습니다(RG 페이지가 14개를 함께 보여 주지만 표에 인용되지 않음).",
+          "fix": "표의 출처 칸에 롤랑가로스 선수 페이지를 함께 걸거나 '2026년 8월 26일 ATP 바이오 기준'으로 시점을 명시하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "4. 동호인이 따라 해 볼 연습 — 기록표",
+          "reason": "기록표는 실용적이지만 1주차·4주차 결과를 어떻게 해석할지(몇 회 이상이면 다음 단계로) 기준이 없습니다.",
+          "fix": "성공 수에 따른 다음 단계(예: 7회 이상이면 공 속도 올리기, 4회 이하면 목표 범위 넓히기)를 한 줄 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3. 경기 스타일 — 편집부 관찰",
+          "reason": "관찰 절이 짧은 두 단락에 그쳐 언제(어느 경기·코트) 본 패턴인지 구체성이 부족합니다.",
+          "fix": "관찰한 경기(대회·연도)를 한두 개 밝히고 상대 유형별 차이를 한 문장씩 보태세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "핵심 요약 마지막 문단·각 절 도입 문장",
+          "reason": "다섯 글에 똑같은 안내 문단과 'ATP 프로필에 따르면' 반복이 많아 템플릿처럼 읽힙니다.",
+          "fix": "선수별로 도입 문장을 달리하고 같은 출처 표기는 표·참고 자료로 모아 반복을 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-ruud-bio",
+          "url": "https://www.atptour.com/en/players/casper-ruud/rh16/bio",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "2026-08-26 갱신, 투어 타이틀 14개",
+            "USO 2022 결승 뒤 7위→2위",
+            "4살 시작, 아버지 크리스티안 코치·최고 39위",
+            "우상 나달, 라파 나달 아카데미",
+            "좋아하는 코트 클레이·샷 포핸드",
+            "2020 시즌 이후 클레이 147승·결승 18·타이틀 12 투어 1위",
+            "ATP 파이널스 2021 4강·2022 결승·2024 4강",
+            "GS 결승 RG 2022·2023, USO 2022"
+          ]
+        },
+        {
+          "id": "rg-ruud",
+          "url": "https://www.rolandgarros.com/en-us/players/36389-c.ruud",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "오슬로, 1.82m, 오른손",
+            "단식 14 타이틀, 최고 2위",
+            "GS 최고: RG 결승 2022·2023, USO 결승 2022, AO 4회전 2021·2026, 윔블던 2회전 2022~2024"
+          ]
+        },
+        {
+          "id": "atp-madrid-2025",
+          "url": "https://www.atptour.com/en/news/draper-ruud-madrid-2025-final",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "2025-05-04 마드리드 결승 드레이퍼 7-5, 3-6, 6-4",
+            "노르웨이 첫 마스터스 1000, 통산 13번째 타이틀"
+          ]
+        },
+        {
+          "id": "atp-ruud-ferrer",
+          "url": "https://www.atptour.com/en/news/ruud-ferrer-november-2026",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "2026-11-08 기사: 페레르 2027 시즌 시작부터 합류, 크리스티안 팀 잔류",
+            "2026년 36승 20패, 라이브 18위"
+          ]
+        }
+      ],
+      "reviewNotes": "외부 링크는 새 창(target=_blank)으로 열리지만 시각 표시는 없음 — 감점하지 않음. 표는 caption·scope를 갖춤. 내부 링크는 /players/<slug> 하나뿐이며 src/app/players/<slug>/page.tsx가 존재하고 원장에서 approved 상태임. page.tsx와 part1.ts 사본의 숫자·점수가 일치함을 확인."
+    },
+    {
+      "route": "/blog/ben-shelton",
+      "contentHash": "72fdf854f00cae9f7beab88c6f8d09fc38ef2e712a3f095dbe1581a63bb3ab49",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "240km 서브·세리머니 같은 확인 안 된 주장을 지우고 생년월일·NCAA·프로 전향을 공식 자료로 고정했습니다.",
+        "2026 US오픈 결승 점수와 ATP 파이널스 4강 결과가 공식 기사와 정확히 맞습니다.",
+        "왼손 서브 각도 설명을 오른손 동호인의 리턴 연습으로 바로 옮겨 실용성이 좋습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "Article 머리말 날짜·AuthorByline(page.tsx의 date=\"2026-01-24\")",
+          "reason": "화면에 게시일 2026-01-24가 표시되는데 본문은 2026년 11월 대회 결과와 '2026년 12월 25일 확인'을 담고 있어 날짜가 내용과 모순됩니다. 목록(blog-posts.js)의 날짜와도 다릅니다.",
+          "fix": "Article date(또는 수정일 표시)를 실제 개정일 2026-12-25 전후로 맞추고 blog-posts.js 날짜와 일치시키세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "1. 기본 정보 표 — ATP 투어 타이틀 단식 7개·복식 1개",
+          "reason": "타이틀 수를 '롤랑가로스 선수 페이지(2026년 10월 12일 저장본)'에만 기댔습니다. 독자가 링크로 볼 수 없는 저장본 날짜이고, 그 뒤 파리 마스터스 결승 등 시즌 결과를 반영했는지 다른 공식 자료로 교차 확인하지 않았습니다.",
+          "fix": "ATP 바이오/2026 파리 결승 기사 등 저장본 이후의 공식 자료로 7개를 재확인하고 출처 표기를 '2026년 12월 확인'으로 바꾸세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "2. 연도별 주요 기록 — 2026년",
+          "reason": "2026년 파리 마스터스 1000 결승(알카라스에게 패)이 승인된 /players/ben-shelton 페이지에는 있으나 블로그 연표에는 빠져 2026 시즌 요약이 불완전합니다.",
+          "fix": "ATP 파리 2026 결승 기사로 확인해 한 줄 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "4. 동호인이 따라 해 볼 연습 — 기록표",
+          "reason": "기록표는 실용적이지만 1주차·4주차 결과를 어떻게 해석할지(몇 회 이상이면 다음 단계로) 기준이 없습니다.",
+          "fix": "성공 수에 따른 다음 단계(예: 7회 이상이면 공 속도 올리기, 4회 이하면 목표 범위 넓히기)를 한 줄 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3. 경기 스타일 — 편집부 관찰",
+          "reason": "관찰 절이 짧은 두 단락에 그쳐 언제(어느 경기·코트) 본 패턴인지 구체성이 부족합니다.",
+          "fix": "관찰한 경기(대회·연도)를 한두 개 밝히고 상대 유형별 차이를 한 문장씩 보태세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "핵심 요약 마지막 문단·각 절 도입 문장",
+          "reason": "다섯 글에 똑같은 안내 문단과 'ATP 프로필에 따르면' 반복이 많아 템플릿처럼 읽힙니다.",
+          "fix": "선수별로 도입 문장을 달리하고 같은 출처 표기는 표·참고 자료로 모아 반복을 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-shelton-bio",
+          "url": "https://www.atptour.com/en/players/ben-shelton/s0s1/bio",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "2026-11-15 갱신, 커리어 최고 4위(2026년 9월, USO 결승 뒤)",
+            "2021 NCAA 단체·2022 NCAA 단식(플로리다 대학), 2022년 6월 프로 전향",
+            "아버지 브라이언 코치·최고 55위, 2023년 6월 대학 떠나 동행",
+            "2026 댈러스·뮌헨·슈투트가르트·몬트리올 우승",
+            "2023 AO 8강(20세)"
+          ]
+        },
+        {
+          "id": "rg-shelton",
+          "url": "https://www.rolandgarros.com/en-us/players/47345-b.shelton",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "2002-10-09 애틀랜타, 1.93m, 왼손",
+            "단식 7·복식 1 타이틀(2026-10-12 저장본)",
+            "GS 최고: USO 준우승 2026, AO 4강 2025, 윔블던 8강 2025, RG 4회전 2025"
+          ]
+        },
+        {
+          "id": "atp-uso-2026",
+          "url": "https://www.atptour.com/en/news/us-open-2026-results",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "2026-09-13 USO 결승 즈베레프 6-3, 7-6(2), 5-7, 6-2 승(쉘튼 준우승)"
+          ]
+        },
+        {
+          "id": "atp-finals-2026-sf",
+          "url": "https://www.atptour.com/en/news/alcaraz-shelton-nitto-atp-finals-2026-saturday",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "2026-11-21 ATP 파이널스 4강 알카라스 3-6, 6-3, 7-6(1) 승",
+            "쉘튼 첫 투린 4강, 2026 타이틀 4개, 47-21, '커리어 최고 시즌을 마감'"
+          ]
+        }
+      ],
+      "reviewNotes": "외부 링크는 새 창(target=_blank)으로 열리지만 시각 표시는 없음 — 감점하지 않음. 표는 caption·scope를 갖춤. 내부 링크는 /players/<slug> 하나뿐이며 src/app/players/<slug>/page.tsx가 존재하고 원장에서 approved 상태임. page.tsx와 part1.ts 사본의 숫자·점수가 일치함을 확인. ATP 검색 결과에 'Carlos Alcaraz defeats Ben Shelton to win first Paris title'(atptour.com/en/news/alcaraz-shelton-paris-2026-final-sunday)가 나와 파리 결승 패배로 타이틀 7개가 유지됨을 교차 확인(기사 본문은 열지 않음)."
+    },
+    {
+      "route": "/blog/andrey-rublev",
+      "contentHash": "df30f8744b93bd5b15cf828c62e5966143f63d95487e30ac8c355efadd47d09e",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "그랜드슬램 연도별 8강 기록을 롤랑가로스 표 그대로 정확히 옮겼습니다.",
+        "올림픽 연도를 '2020 도쿄(2021년 개최)'로 바로잡는 등 날짜 표기가 꼼꼼합니다.",
+        "별명·의류 브랜드·징크스·외모 묘사를 걷어 내고 성격 이야기는 다루지 않는다고 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "Article 머리말 날짜·AuthorByline(page.tsx의 date=\"2026-01-24\")",
+          "reason": "화면에 게시일 2026-01-24가 표시되는데 본문은 2026년 11월 대회 결과와 '2026년 12월 25일 확인'을 담고 있어 날짜가 내용과 모순됩니다. 목록(blog-posts.js)의 날짜와도 다릅니다.",
+          "fix": "Article date(또는 수정일 표시)를 실제 개정일 2026-12-25 전후로 맞추고 blog-posts.js 날짜와 일치시키세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "4. 동호인이 따라 해 볼 연습 — 기록표",
+          "reason": "기록표는 실용적이지만 1주차·4주차 결과를 어떻게 해석할지(몇 회 이상이면 다음 단계로) 기준이 없습니다.",
+          "fix": "성공 수에 따른 다음 단계(예: 7회 이상이면 공 속도 올리기, 4회 이하면 목표 범위 넓히기)를 한 줄 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3. 경기 스타일 — 편집부 관찰",
+          "reason": "관찰 절이 짧은 두 단락에 그쳐 언제(어느 경기·코트) 본 패턴인지 구체성이 부족합니다.",
+          "fix": "관찰한 경기(대회·연도)를 한두 개 밝히고 상대 유형별 차이를 한 문장씩 보태세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "핵심 요약 마지막 문단·각 절 도입 문장",
+          "reason": "다섯 글에 똑같은 안내 문단과 'ATP 프로필에 따르면' 반복이 많아 템플릿처럼 읽힙니다.",
+          "fix": "선수별로 도입 문장을 달리하고 같은 출처 표기는 표·참고 자료로 모아 반복을 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-rublev-bio",
+          "url": "https://www.atptour.com/en/players/andrey-rublev/re44/bio",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "2026-08-26 갱신, 2021년 9월 톱5",
+            "2020~2024 5년 연속 연말 톱10",
+            "아버지 안드레이 전 복서, 어머니 마리나·누나 아리나 테니스 코치",
+            "좋아하는 샷 포핸드",
+            "2024년 3월 재단(질병 겪는 어린이 지원)",
+            "도쿄 2020 혼합복식 금메달(파블류첸코바)",
+            "2022 ATP 파이널스 4강"
+          ]
+        },
+        {
+          "id": "rg-rublev",
+          "url": "https://www.rolandgarros.com/en-us/players/31132-a.rublev",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "모스크바, 1997년생, 1.87m, 오른손",
+            "최고 5위, 단식 18·복식 4",
+            "GS 최고 모두 8강(AO 2021·2023·2024, RG 2020·2022, W 2023, USO 2017·2020·2022·2023)"
+          ]
+        },
+        {
+          "id": "atp-montecarlo-2023",
+          "url": "https://www.atptour.com/en/news/rublev-rune-monte-carlo-2023-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "2023-04-16 루네 5-7, 6-2, 7-5, 첫 마스터스 1000, 13번째 타이틀"
+          ]
+        },
+        {
+          "id": "atp-madrid-2024",
+          "url": "https://www.atptour.com/en/news/rublev-felix-madrid-2024-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "2024-05-05 오제알리아심 4-6, 7-5, 7-5, 두 번째 마스터스 1000"
+          ]
+        },
+        {
+          "id": "atp-bastad-2026",
+          "url": "https://www.atptour.com/en/news/rublev-darderi-bastad-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "2026-07-19 다르데리 6-4, 6-3, 18번째 타이틀, 2025년 2월 도하 이후 약 17개월"
+          ]
+        }
+      ],
+      "reviewNotes": "외부 링크는 새 창(target=_blank)으로 열리지만 시각 표시는 없음 — 감점하지 않음. 표는 caption·scope를 갖춤. 내부 링크는 /players/<slug> 하나뿐이며 src/app/players/<slug>/page.tsx가 존재하고 원장에서 approved 상태임. page.tsx와 part1.ts 사본의 숫자·점수가 일치함을 확인. ATP 바이오의 커리어 최고 칸은 템플릿이 비어 있어 최고 5위는 RG 페이지로 확인함."
+    },
+    {
+      "route": "/blog/alex-de-minaur",
+      "contentHash": "6c4768363b716424686ed5e652a5f666b15a9db14552c027e65babfe741a6f41",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "롤랑가로스 페이지 안의 최고 순위 불일치(5위/6위)와 ATP 기사 점수 불일치를 숨기지 않고 처리 방식을 밝혔습니다.",
+        "별명은 ATP 표기로만 소개하고 유래·사생활은 근거가 없어 뺐다고 명시했습니다.",
+        "'받아 내고 가운데로 돌아오는 수비'를 코너-복귀 기록표로 바꿔 동호인이 바로 쓸 수 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "Article 머리말 날짜·AuthorByline(page.tsx의 date=\"2026-01-24\")",
+          "reason": "화면에 게시일 2026-01-24가 표시되는데 본문은 2026년 11월 대회 결과와 '2026년 12월 25일 확인'을 담고 있어 날짜가 내용과 모순됩니다. 목록(blog-posts.js)의 날짜와도 다릅니다.",
+          "fix": "Article date(또는 수정일 표시)를 실제 개정일 2026-12-25 전후로 맞추고 blog-posts.js 날짜와 일치시키세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "4. 동호인이 따라 해 볼 연습 — 기록표",
+          "reason": "기록표는 실용적이지만 1주차·4주차 결과를 어떻게 해석할지(몇 회 이상이면 다음 단계로) 기준이 없습니다.",
+          "fix": "성공 수에 따른 다음 단계(예: 7회 이상이면 공 속도 올리기, 4회 이하면 목표 범위 넓히기)를 한 줄 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3. 경기 스타일 — 편집부 관찰",
+          "reason": "관찰 절이 짧은 두 단락에 그쳐 언제(어느 경기·코트) 본 패턴인지 구체성이 부족합니다.",
+          "fix": "관찰한 경기(대회·연도)를 한두 개 밝히고 상대 유형별 차이를 한 문장씩 보태세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "핵심 요약 마지막 문단·각 절 도입 문장",
+          "reason": "다섯 글에 똑같은 안내 문단과 'ATP 프로필에 따르면' 반복이 많아 템플릿처럼 읽힙니다.",
+          "fix": "선수별로 도입 문장을 달리하고 같은 출처 표기는 표·참고 자료로 모아 반복을 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-deminaur-bio",
+          "url": "https://www.atptour.com/en/players/alex-de-minaur/dh58/bio",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "2026-08-26 갱신, 커리어 최고 5위(2026년 7월)",
+            "투어 타이틀 11개, 2023·2024 아카풀코 ATP 500",
+            "5살 알리칸테 이주, 스페인·호주 성장",
+            "휴잇 멘토링, 우상 휴잇·페더러",
+            "별명 Demon(ATP 표기)",
+            "2023 토론토 첫 마스터스 8강·4강·결승",
+            "2024 RG·W·USO·2025 AO 4연속 8강",
+            "2022 데이비스컵 6-1, 2003년 이후 첫 결승",
+            "연말 9위(2024)·7위(2025)"
+          ]
+        },
+        {
+          "id": "rg-deminaur",
+          "url": "https://www.rolandgarros.com/en-us/players/36276-a.de-minaur",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "시드니, 1.82m, 오른손",
+            "단식 11·복식 1",
+            "기록 칸 최고 5위 / 소개 글 6위(2024년 7월) 불일치",
+            "GS 최고 모두 8강(AO 2025·2026, RG 2024, W 2024, USO 2020·2024·2025)"
+          ]
+        },
+        {
+          "id": "atp-toronto-2023",
+          "url": "https://www.atptour.com/en/news/de-minaur-sinner-toronto-2023-sunday-final",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "2023-08-13 토론토 결승 시너에게 패, 첫 마스터스 1000 결승(본문·메타 점수 불일치)"
+          ]
+        },
+        {
+          "id": "atp-vienna-2026",
+          "url": "https://www.atptour.com/en/news/alcaraz-de-minaur-vienna-2026-final",
+          "official": true,
+          "checkedAt": "2026-12-26T06:48:59+09:00",
+          "claims": [
+            "2026-11-01 빈 결승 알카라스 6-1, 6-4 승",
+            "결승 전 2026 실내 10전 전승"
+          ]
+        }
+      ],
+      "reviewNotes": "외부 링크는 새 창(target=_blank)으로 열리지만 시각 표시는 없음 — 감점하지 않음. 표는 caption·scope를 갖춤. 내부 링크는 /players/<slug> 하나뿐이며 src/app/players/<slug>/page.tsx가 존재하고 원장에서 approved 상태임. page.tsx와 part1.ts 사본의 숫자·점수가 일치함을 확인. 승인된 /players/alex-de-minaur 페이지에 있는 2026 로테르담 우승은 블로그 연표에 없으나 타이틀 수(11)에 포함돼 모순은 없음."
+    }
+  ],
+  "checkedAt": "2026-12-26T06:49:07+09:00",
+  "postReviewEdits": []
+}
