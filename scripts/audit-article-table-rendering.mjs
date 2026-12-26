@@ -53,8 +53,9 @@ for (const [, slug, rawContent] of contentEntries) {
   });
 }
 // 27 since batch 53: t05-elbow-pain-stop-signals now uses an HTML table instead of two raw markdown tables.
-assert(allRawSeparatorCount === 27, "unexpected content-wide raw table count", {
-  expected: 27,
+// 24 since batch 82: t08-racket-demo-purchase-pause replaces its three raw markdown tables with HTML tables.
+assert(allRawSeparatorCount === 24, "unexpected content-wide raw table count", {
+  expected: 24,
   actual: allRawSeparatorCount,
 });
 assert(allConvertedTableCount === allRawSeparatorCount, "content-wide table conversion mismatch", {

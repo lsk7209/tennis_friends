@@ -323,13 +323,13 @@ const scheduledPostSeeds = [
   },
   {
     id: "tennis-shoe-court-surface-guide",
-    title: "테니스화 선택 가이드 — 하드·클레이·올코트 차이",
-    excerpt:
-      "테니스화는 디자인보다 밑창 패턴과 좌우 지지력이 중요합니다. 코트 표면별 선택 기준을 정리했습니다.",
+    title: "테니스화 코트별 차이: 하드·클레이·잔디·인조잔디에서 밑창 보는 법",
+    excerpt: "코트 표면 이름부터 확인하고, 표면별 움직임과 제조사가 설명하는 밑창 차이를 비교하세요. ITF·LTA·HEAD·ASICS·AAOS 자료로 정리했습니다.",
     category: "장비 가이드",
-    tags: ["테니스화", "하드코트", "클레이코트", "신발 추천"],
+    tags: ["테니스화", "코트 표면", "하드코트", "클레이코트", "인조잔디"],
     date: "2026-05-09",
     scheduledAt: "2026-05-09T00:00:00+09:00",
+    updatedAt: "2026-12-26T12:34:00+09:00",
   },
   {
     id: "recovery-stretching-after-match-guide",
@@ -403,13 +403,13 @@ const scheduledPostSeeds = [
   },
   {
     id: "string-replacement-cycle-guide",
-    title: "스트링 교체 주기 가이드 — 끊어지기 전 바꿔야 할 때",
-    excerpt:
-      "스트링은 끊어질 때까지 쓰는 소모품이 아닙니다. 텐션 손실과 팔 부담을 기준으로 교체 시점을 정하세요.",
+    title: "스트링 교체 주기 가이드 — 제조사 경험칙 두 가지와 내 기록으로 정하기",
+    excerpt: "Wilson·Tennis Australia의 '주당 횟수만큼 1년에' 경험칙과 Babolat의 3개월 권장을 나란히 놓고, 내 플레이 횟수와 교체 기록으로 주기를 정하는 방법을 정리했습니다.",
     category: "장비 가이드",
-    tags: ["스트링 교체", "텐션", "라켓 관리", "팔 부담"],
+    tags: ["스트링 교체", "교체 주기", "텐션", "라켓 관리"],
     date: "2026-05-10",
     scheduledAt: "2026-05-10T16:00:00+09:00",
+    updatedAt: "2026-12-26T12:34:00+09:00",
   },
   {
     id: "grip-size-check-guide",
@@ -706,13 +706,13 @@ const scheduledPostSeedsPart2 = [
   },
   {
     id: "tennis-racket-balance-head-light-guide",
-    title: "라켓 밸런스 헤드라이트와 헤드헤비 차이, 체감 기준으로 고르기",
-    excerpt:
-      "라켓 밸런스는 숫자보다 준비 속도, 발리 반응, 서브 무게감, 긴 랠리 피로도에서 차이가 드러납니다.",
+    title: "라켓 밸런스 헤드라이트·헤드헤비 표기 읽는 법과 시타 기록표",
+    excerpt: "Wilson은 포인트, HEAD는 mm로 밸런스를 표시합니다. 두 제조사 자료로 표기 읽는 법을 정리하고, 시타 때 발리·리턴·랠리에서 확인할 장면을 기록표로 담았습니다.",
     category: "장비 가이드",
-    tags: ["라켓", "밸런스", "헤드라이트", "장비 선택"],
+    tags: ["라켓", "밸런스", "헤드라이트", "라켓 스펙", "시타"],
     date: "2026-05-17",
     scheduledAt: "2026-05-17T14:10:00+09:00",
+    updatedAt: "2026-12-26T12:34:00+09:00",
   },
   {
     id: "tennis-elbow-early-warning-signs",
@@ -766,13 +766,13 @@ const scheduledPostSeedsPart2 = [
   },
   {
     id: "hard-court-shoe-wear-pattern",
-    title: "하드코트 테니스화 마모 패턴으로 보는 발 움직임 문제",
-    excerpt:
-      "테니스화 밑창은 발이 어떻게 멈추고 밀어내는지 보여줍니다. 바깥쪽 마모, 앞꿈치 마모, 뒤꿈치 마모를 구분해 봅니다.",
+    title: "하드코트 테니스화 밑창 마모 기록법: 닳는 위치를 적고 교체를 판단하기",
+    excerpt: "하드코트화는 마찰이 많은 부위를 두껍게 만든다고 제조사는 설명합니다. 밑창 사진을 같은 방법으로 기록하고, New Balance 기준으로 교체를 판단하는 방법과 다쳤을 때 NHS 진료 기준을 정리했습니다.",
     category: "장비 가이드",
-    tags: ["테니스화", "하드코트", "마모", "풋워크"],
+    tags: ["테니스화", "하드코트", "밑창 마모", "신발 교체"],
     date: "2026-05-18",
     scheduledAt: "2026-05-18T20:10:00+09:00",
+    updatedAt: "2026-12-26T12:47:00+09:00",
   },
   {
     id: "tennis-practice-journal-template",
@@ -806,13 +806,13 @@ const scheduledPostSeedsPart2 = [
   },
   {
     id: "tennis-string-dead-feel-check",
-    title: "스트링이 죽었다는 느낌, 끊어지기 전 알아차리는 체크포인트",
-    excerpt:
-      "스트링 교체 시점은 끊어짐만으로 판단하지 않습니다. 공이 날림, 컨트롤 저하, 타구음 변화, 팔 부담을 함께 봅니다.",
+    title: "스트링이 죽었다는 느낌 — 끊어지기 전에 확인하는 체크포인트 5가지",
+    excerpt: "Wilson이 꼽은 마모 신호(노칭, 보풀, 단단하고 죽은 느낌)와 텐션 저하의 영향을 바탕으로, 라켓을 들고 1분 안에 보는 점검표와 경기 뒤 기록 칸을 정리했습니다.",
     category: "장비 가이드",
-    tags: ["스트링", "텐션", "라켓 관리", "장비 점검"],
+    tags: ["스트링", "스트링 점검", "교체 신호", "라켓 관리"],
     date: "2026-05-19",
     scheduledAt: "2026-05-19T16:10:00+09:00",
+    updatedAt: "2026-12-26T12:34:00+09:00",
   },
   {
     id: "tennis-grip-pressure-relax",
@@ -1045,13 +1045,13 @@ const scheduledPostSeedsPart2 = [
   },
   {
     id: "tennis-next-racket-upgrade-timing",
-    title: "다음 라켓으로 바꿀 타이밍, 실력 부족과 장비 한계를 구분하는 법",
-    excerpt:
-      "라켓 교체는 기분 전환보다 반복되는 불편함과 플레이 변화가 기준입니다. 무게, 밸런스, 스트링 조합을 함께 봅니다.",
+    title: "다음 라켓으로 바꿀 타이밍: 손상, 줄 상태, 같은 조건 비교 순서로 판단하기",
+    excerpt: "라켓을 바꾸기 전에 균열 같은 손상, 오래된 줄, 그날의 컨디션을 먼저 분리하세요. USTA·Wilson·Yonex 자료로 확인 순서와 판단표를 정리했습니다.",
     category: "장비 가이드",
-    tags: ["라켓 교체", "장비 선택", "밸런스", "스트링"],
+    tags: ["라켓 교체", "장비 선택", "스트링", "라켓 점검"],
     date: "2026-05-24",
     scheduledAt: "2026-05-24T16:10:00+09:00",
+    updatedAt: "2026-12-26T12:34:00+09:00",
   },
 ];
 
@@ -5471,16 +5471,16 @@ export const allBlogPosts = [
   {
     id: "tennis-racket-recommendation-guide-2026",
     slug: "tennis-racket-recommendation-guide-2026",
-    tags: ["라켓 추천", "장비", "2026"],
-    title: "2026년 테니스 라켓 추천 가이드 — 초보자부터 상급자까지 BEST 5",
-    excerpt:
-      "2026년 최신 테니스 라켓 트렌드와 추천 모델 TOP 5를 소개합니다. 윌슨 블레이드 v9, 요넥스 이존, 바볼랏 퓨어드라이브 등 인기 라켓 비교 분석.",
+    tags: ["라켓 추천", "라켓 고르기", "장비"],
+    title: "2026년 테니스 라켓 고르는 순서 — 모델 순위 대신 실력별 시작 범위와 시타 기록표",
+    excerpt: "인기 모델 순위 대신, USTA·Wilson이 제시한 실력별 헤드 크기와 무게 범위에서 후보를 좁히고 LTA 방식으로 그립을 확인한 뒤, 시타 기록표로 결정하는 순서를 정리했습니다.",
     badge: "인기 글",
     category: "테니스 장비",
     date: "2026-03-01",
     readTime: "10분",
     badgeColor: "bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300",
     categoryColor: "bg-sky-100 text-sky-800 dark:bg-sky-900 dark:text-sky-300",
+    updatedAt: "2026-12-26T12:34:00+09:00",
   },
   {
     id: "tennis-starting-complete-guide",
@@ -5516,10 +5516,8 @@ export const allBlogPosts = [
     id: "tennis-string-guide",
     slug: "tennis-string-guide",
     tags: ["스트링", "텐션", "장비"],
-    title:
-      "테니스 스트링 완전 가이드 — 폴리 vs 인조쉽 vs 천연쉽 및 텐션 선택법 2026",
-    excerpt:
-      "라켓 성능의 50%는 스트링이 결정합니다. 폴리에스터, 인조쉽, 멀티필라멘트, 천연쉽의 장단점을 비교하고 나에게 맞는 텐션 찾는 법을 알려드립니다.",
+    title: "테니스 스트링 가이드 — 재질 4가지와 텐션 범위, 제조사 안내로 정리",
+    excerpt: "천연 거트, 멀티필라멘트, 폴리에스터, 나일론(인조 거트)의 차이와 재질별 텐션 출발 범위를 Wilson·Babolat 안내와 ITF 규칙으로 확인하고, 내 세팅을 기록하는 표를 붙였습니다.",
     badge: "최신 글",
     category: "테니스 장비",
     date: "2026-02-05",
@@ -5527,6 +5525,7 @@ export const allBlogPosts = [
     badgeColor:
       "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
     categoryColor: "bg-sky-100 text-sky-800 dark:bg-sky-900 dark:text-sky-300",
+    updatedAt: "2026-12-26T12:34:00+09:00",
   },
   {
     id: "tennis-strategy-beat-pusher",
@@ -6179,10 +6178,8 @@ export const allBlogPosts = [
   },
   {
     id: "tennis-racket-selection-guide",
-    title:
-      "테니스 라켓 선택 가이드 | 무게·밸런스·스트링 텐션으로 결정되는 퍼포먼스 차이",
-    excerpt:
-      "라켓은 단순한 장비가 아니라 당신의 스윙을 기억하는 파트너입니다. 무게, 밸런스, 텐션으로 퍼포먼스를 결정하는 선택 가이드....",
+    title: "테니스 라켓 선택 가이드 — 무게·헤드 크기·길이·밸런스·그립·줄 패턴이 각각 바꾸는 것",
+    excerpt: "라켓 사양 여섯 가지가 스윙에 어떤 방향으로 영향을 주는지 USTA·Wilson·LTA·ITF 자료로 정리하고, 한 번에 한 가지만 바꿔 비교하는 기록법을 붙였습니다.",
     badge: "최신 글",
     category: "테니스 라켓",
     date: "2025-11-01",
@@ -6191,7 +6188,8 @@ export const allBlogPosts = [
     categoryColor:
       "bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300",
     slug: "tennis-racket-selection-guide",
-    tags: ["경기 운영"],
+    tags: ["라켓 선택", "라켓 사양", "장비"],
+    updatedAt: "2026-12-26T12:34:00+09:00",
   },
   {
     id: "tennis-scoring-system-guide",

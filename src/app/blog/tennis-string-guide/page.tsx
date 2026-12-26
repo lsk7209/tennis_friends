@@ -1,444 +1,199 @@
-import Article from '@/components/blog/Article';
-import TOC from '@/components/blog/TOC';
-import { FAQ } from '@/components/blog/FAQ';
-import { Card, CardContent } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
-import Link from 'next/link';
+import Link from "next/link";
+import Article from "@/components/blog/Article";
+import TOC from "@/components/blog/TOC";
+import { FAQ } from "@/components/blog/FAQ";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://tennisfrens.com';
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://tennisfrens.com";
 
 export const metadata = {
-    title: '테니스 스트링 완전 가이드 — 폴리 vs 인조쉽 vs 천연쉽 및 텐션 선택법 2026',
-    description: '라켓 성능의 50%는 스트링이 결정합니다. 폴리에스터, 인조쉽, 멀티필라멘트, 천연쉽의 장단점을 비교하고 나에게 맞는 텐션(Tension) 찾는 법을 알려드립니다.',
-    keywords: ['테니스 스트링 추천', '테니스 줄 종류', '테니스 텐션 추천', '폴리 스트링', '인조쉽', '천연쉽', '하이브리드 스트링', '테니스 줄 교체 주기'],
-    alternates: {
-        canonical: `${siteUrl}/blog/tennis-string-guide`,
-    },
-    openGraph: {
-        title: '테니스 스트링 완전 가이드 — 폴리 vs 인조쉽 vs 천연쉽 및 텐션 선택법 2026',
-        description: '라켓 성능의 50%는 스트링이 결정합니다. 재질별 특징과 2026년 트렌드 텐션 가이드.',
-        url: `${siteUrl}/blog/tennis-string-guide`,
-        siteName: 'TennisFriends',
-        locale: 'ko_KR',
-        type: 'article',
-    },
-    twitter: {
-        card: 'summary_large_image',
-        title: '테니스 스트링 완전 가이드 — 폴리 vs 인조쉽 vs 천연쉽 및 텐션 선택법 2026',
-        description: '라켓 성능의 50%는 스트링이 결정합니다. 재질별 특징과 2026년 트렌드 텐션 가이드.',
-    },
-    robots: {
-        index: true,
-        follow: true,
-    },
+  title: "테니스 스트링 가이드 — 재질 4가지와 텐션 범위, 제조사 안내로 정리",
+  description:
+    "천연 거트, 멀티필라멘트, 폴리에스터, 나일론(인조 거트)의 차이와 재질별 텐션 출발 범위를 Wilson·Babolat 안내와 ITF 규칙으로 확인하고, 내 세팅을 기록하는 표를 붙였습니다.",
+  keywords: ["테니스 스트링", "테니스 줄 종류", "스트링 텐션", "폴리 스트링", "멀티필라멘트", "천연 거트", "하이브리드 스트링"],
+  alternates: {
+    canonical: `${siteUrl}/blog/tennis-string-guide`,
+  },
+  openGraph: {
+    title: "테니스 스트링 가이드 — 재질 4가지와 텐션 범위",
+    description: "Wilson·Babolat 안내와 ITF 규칙으로 확인한 재질별 특성과 텐션 출발 범위, 내 세팅 기록표.",
+    url: `${siteUrl}/blog/tennis-string-guide`,
+    siteName: "TennisFriends",
+    locale: "ko_KR",
+    type: "article",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "테니스 스트링 가이드 — 재질 4가지와 텐션 범위",
+    description: "Wilson·Babolat 안내와 ITF 규칙으로 확인한 재질별 특성과 텐션 출발 범위, 내 세팅 기록표.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 const tocItems: Array<{ id: string; text: string; depth: 2 | 3 }> = [
-    { id: 'string-importance', text: '1. 스트링의 세계: 라켓이 엔진이라면 스트링은 타이어', depth: 2 },
-    { id: 'material-types', text: '2. 재질별 특징 비교 (폴리, 인조, 멀티, 천연)', depth: 2 },
-    { id: 'tension-science', text: '3. 텐션(Tension)의 과학: 48 vs 52 vs 55', depth: 2 },
-    { id: 'tension-testing', text: '4. 텐션 테스트 방법 (How to Feel the Difference)', depth: 2 },
-    { id: 'brand-comparison', text: '5. 브랜드별 인기 모델 완전 비교', depth: 2 },
-    { id: 'hybrid-setup', text: '6. 하이브리드 세팅 (페더러 스타일)', depth: 2 },
-    { id: 'replacement-cycle', text: '7. 교체 주기 & 보관 관리법', depth: 2 },
-    { id: 'string-selector', text: '8. 나에게 맞는 스트링 찾기 (플로우차트)', depth: 2 },
-    { id: 'conclusion', text: '결론 — 나만의 조합 찾기', depth: 2 },
+  { id: "materials", text: "1. 재질 네 가지, 제조사가 실제로 말하는 차이", depth: 2 },
+  { id: "tension", text: "2. 텐션 출발 범위 — 숫자보다 방향을 먼저", depth: 2 },
+  { id: "hybrid", text: "3. 하이브리드 세팅", depth: 2 },
+  { id: "rules", text: "4. 규칙으로 정해진 것", depth: 2 },
+  { id: "replace", text: "5. 언제 다시 매나", depth: 2 },
+  { id: "arm", text: "6. 팔꿈치가 아플 때", depth: 2 },
+  { id: "record", text: "7. 내 세팅 기록표", depth: 2 },
+  { id: "references", text: "참고한 자료", depth: 2 },
 ];
 
 const faqs = [
-    {
-        q: '텐션을 낮추면 컨트롤이 안 좋아지나요?',
-        a: '일반적으로 텐션이 낮으면 반발력(파워)이 좋아져 공이 멀리 나가고, 텐션이 높으면 공이 덜 나가서 컨트롤이 좋아진다고 합니다. 최근에는 스핀으로 컨트롤을 잡는 추세라 낮은 텐션(40후반~50초반)을 선호합니다.'
-    },
-    {
-        q: '초보자는 어떤 줄을 써야 하나요?',
-        a: '처음에는 저렴하고 내구성이 무난한 "인조쉽(Synthetic Gut)"이나 부드러운 "멀티필라멘트"를 추천합니다. 스윙 스피드가 빠르지 않은데 딱딱한 폴리 줄을 쓰면 팔에 무리가 갈 수 있습니다.'
-    },
-    {
-        q: '줄이 안 끊어졌는데 얼마나 자주 갈아야 하나요?',
-        a: '줄은 매는 순간부터 장력(Tension)이 떨어지기 시작합니다. 주 2~3회 운동 기준, 2~3개월에 한 번은 교체해주는 것이 좋습니다. 탄성을 잃은 줄은 엘보의 원인이 됩니다.'
-    },
-    {
-        q: '하이브리드 스트링이 뭔가요?',
-        a: '세로줄(메인)과 가로줄(크로스)에 서로 다른 종류의 줄을 매는 것입니다. 보통 내구성이 좋은 폴리를 메인에, 부드러운 십(Gut)을 크로스에 섞어 성능과 타구감을 동시에 잡습니다.'
-    }
+  {
+    q: "텐션을 낮추면 컨트롤이 나빠지나요?",
+    a: "Wilson 안내는 텐션이 높을수록 컨트롤, 느슨할수록 파워 쪽이라고 설명합니다. 다만 얼마나 달라지는지는 재질과 스윙에 따라 다르니, 한 번에 1~2lbs씩만 바꿔 공 길이를 기록해 보는 방법을 권합니다(편집부 의견).",
+  },
+  {
+    q: "입문자는 어떤 줄로 시작하나요?",
+    a: "Tennis Australia는 입문자가 라켓을 살 때 달려 온 줄로 시작해도 된다고 안내합니다. Babolat은 성장 단계 선수에게 멀티필라멘트나 천연 거트를 권하고, 폴리 계열 RPM은 13세 이상 경기 선수용으로 안내합니다.",
+  },
+  {
+    q: "줄이 안 끊어졌는데 언제 다시 매나요?",
+    a: "Wilson은 한 주에 치는 횟수만큼 1년에 다시 매라는 경험칙을 소개하면서, 이 경험칙이 주 1회 미만으로 치는 사람을 고려하지 않고 충분히 자주가 아니라고 덧붙입니다. Babolat은 3개월에 한 번을 권합니다. 두 기준과 내 기록을 함께 보는 법은 스트링 교체 주기 가이드에 정리했습니다.",
+  },
+  {
+    q: "팔꿈치가 아픈데 부드러운 줄로 바꾸면 낫나요?",
+    a: "줄을 바꾸는 것은 치료가 아닙니다. NHS는 통증을 악화시키는 활동을 줄이고, 쉬고 자가 관리를 해도 2주 넘게 아프면 진료를 받으라고 안내합니다. 아픈 동안 장비 선택은 의료진과 상담하세요.",
+  },
 ];
 
 export default function TennisStringGuidePage() {
-    const title = '테니스 스트링 완전 가이드 — 폴리 vs 인조쉽 vs 천연쉽 및 텐션 선택법 2026';
-    const excerpt = '좋은 라켓을 샀는데 공이 잘 안 맞나요? 문제는 줄(String)일 수 있습니다. 재질별 특징부터 나에게 딱 맞는 텐션 설정까지, 스트링의 모든 것을 파헤칩니다.';
+  const title = "테니스 스트링 가이드 — 재질 4가지와 텐션 범위, 제조사 안내로 정리";
+  const excerpt =
+    "천연 거트, 멀티필라멘트, 폴리에스터, 나일론(인조 거트)의 차이와 재질별 텐션 출발 범위를 Wilson·Babolat 안내와 ITF 규칙으로 확인하고, 내 세팅을 기록하는 표를 붙였습니다.";
 
-    return (
-        <Article
-            title={title}
-            excerpt={excerpt}
-            date="2026-01-27"
-            slug="tennis-string-guide"
-            author="TennisFriends"
-        >
-            <div className="bg-gradient-to-r from-yellow-50 to-amber-50 dark:from-yellow-950 dark:to-amber-950 p-6 rounded-lg mb-8">
-                <div className="flex items-center gap-2 mb-3">
-                    <Badge className="bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-300">
-                        필수 지식
-                    </Badge>
-                    <Badge className="bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300">
-                        실력 향상
-                    </Badge>
-                </div>
-                <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-                    많은 동호인들이 라켓에는 30만 원을 투자하지만, 정작 공이 닿는 '스트링'에는 무관심합니다. 자동차로 치면 엔진(라켓)만 좋고 타이어(스트링)는 펑크 난 상태로 달리는 것과 같습니다. 라켓 성능의 50% 이상을 좌우하는 스트링, 이제 알고 씁시다.
-                </p>
-            </div>
+  return (
+    <Article title={title} excerpt={excerpt} date="2026-01-27" slug="tennis-string-guide" author="TennisFriends">
+      <div className="article-summary"><p><strong>핵심 요약</strong></p>
+      <ul>
+      <li>Wilson 안내 기준 첫 스트링 텐션 출발 범위는 나일론·거트 50~60lbs, 하이브리드 46~56lbs, 폴리에스터 44~54lbs이며, 폴리는 나일론보다 약 2lbs 느슨하게 매라고 권합니다.</li>
+      <li>텐션이 높을수록 컨트롤, 낮을수록 파워 쪽이라는 것이 Wilson의 설명이고, Babolat은 얇은 게이지·낮은 텐션은 편안함과 파워, 굵은 게이지·높은 텐션은 컨트롤·스핀·내구성 쪽이라고 안내합니다.</li>
+      <li>팔꿈치 바깥쪽 통증은 줄을 바꿔서 해결할 문제가 아닙니다. 쉬어도 2주 넘게 남으면 NHS 안내처럼 진료를 받으세요.</li>
+      </ul>
+      <p>이 글의 수치와 규칙은 2026년 12월 26일에 다시 연 제조사 안내와 ITF 2026 테니스 규칙 기준입니다. 특정 스트링 모델의 순위나 추천은 싣지 않았고, 표의 "편집부 메모"와 기록표는 TennisFriends 편집부 의견입니다.</p>
+      </div>
 
-            <TOC items={tocItems} />
+      <TOC items={tocItems} />
 
-            <section id="string-importance" className="mb-12">
-                <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-                    <span className="bg-yellow-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">1</span>
-                    스트링의 세계: 라켓이 엔진이라면 스트링은 타이어
-                </h2>
-                <p className="text-gray-700 dark:text-gray-300 mb-4 leading-relaxed">
-                    아무리 좋은 스포츠카도 타이어가 나쁘면 코너를 돌 수 없듯, 최고급 라켓도 스트링 세팅이 엉망이면 제 기능을 못 합니다.
-                </p>
-                <div className="bg-yellow-50 dark:bg-yellow-950/30 p-4 rounded-lg border-l-4 border-yellow-500">
-                    <ul className="space-y-2 text-sm text-gray-800 dark:text-gray-200">
-                        <li>✅ <strong>파워:</strong> 공을 튕겨내는 반발력</li>
-                        <li>✅ <strong>컨트롤:</strong> 내가 원하는 곳으로 공을 보내는 정확성</li>
-                        <li>✅ <strong>스핀:</strong> 공에 회전을 거는 능력 (바이트감)</li>
-                        <li>✅ <strong>타구감(Comfort):</strong> 충격 흡수와 손에 전달되는 느낌</li>
-                    </ul>
-                </div>
-            </section>
+      <section id="materials" className="mt-12">
+        <h2>1. 재질 네 가지, 제조사가 실제로 말하는 차이</h2>
+        <p>같은 라켓이라도 줄 재질이 바뀌면 타구감이 꽤 달라집니다. 다만 "이 줄이 최고"라는 말은 대부분 출처가 없습니다. 아래 표는 제조사가 자기 안내에 적어 둔 내용만 옮기고, 그 밖의 생각은 편집부 메모로 따로 표시했습니다.</p>
+        <table>
+        <caption>스트링 재질별 제조사 안내 요약(2026년 12월 26일 확인)</caption>
+        <thead>
+        <tr>
+        <th scope="col">재질</th><th scope="col">제조사 안내에서 확인되는 점</th><th scope="col">편집부 메모</th></tr>
+        </thead>
+        <tbody>
+        <tr>
+        <th scope="row">천연 거트</th><td>Babolat: 탄성이 뛰어나고 힘이 좋으며 텐션을 잘 유지한다. Wilson: 습한 환경에서 수분을 빨리 흡수하고, 가는 섬유가 닳으며 보풀이 일어난다.</td><td>비 오는 날이나 습한 실내에 오래 두지 않는 편이 낫습니다.</td></tr>
+        <tr>
+        <th scope="row">멀티필라멘트</th><td>Babolat: 성장 단계 선수에게 맞고 내구성도 갖췄다. Wilson: 폴리보다 텐션이 천천히 빠지고, 섬유가 닳으면 보풀이 생긴다.</td><td>보풀이 눈에 띄게 일어나면 교체 시점을 기록해 둘 신호로 봅니다.</td></tr>
+        <tr>
+        <th scope="row">폴리에스터(모노필라멘트)</th><td>Wilson: 단일 섬유라 내구성이 좋지만 느낌이 단단하고, 멀티보다 텐션이 빨리 빠지며 열·햇볕에서 더 빨리 닳는다. 팔꿈치·팔이 불편한 사람에게는 최선이 아닐 수 있다. Babolat: RPM 계열은 세게 치고 줄을 자주 끊는 13세 이상 경기 선수용으로 안내.</td><td>스윙이 빠르지 않은 입문자가 굳이 먼저 고를 이유는 적다고 봅니다.</td></tr>
+        <tr>
+        <th scope="row">나일론(인조 거트)</th><td>Wilson 텐션 안내는 나일론·거트를 탄성 있는 재질로 묶어 50~60lbs 범위를 제시한다. Tennis Australia: 입문자는 라켓을 살 때 달려 온 줄로 시작해도 된다.</td><td>처음에는 기본 줄로 치면서 느낌을 기록하고, 바꿀 이유가 생길 때 바꾸면 충분합니다.</td></tr>
+        </tbody>
+        </table>
+        <p>표의 "편집부 메모" 칸은 제조사 문서에 없는 내용입니다. 같은 재질이라도 제품마다 성격이 달라서, 실제로 살 제품이 있다면 그 제품의 제조사 페이지에서 재질과 게이지를 직접 확인하세요.</p>
+      </section>
 
-            <section id="material-types" className="mb-12">
-                <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-                    <span className="bg-blue-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">2</span>
-                    재질별 특징 비교 (폴리, 인조, 멀티, 천연)
-                </h2>
+      <section id="tension" className="mt-12">
+        <h2>2. 텐션 출발 범위 — 숫자보다 방향을 먼저</h2>
+        <p>텐션은 줄을 당기는 힘으로, 보통 파운드(lbs)나 킬로그램으로 표시합니다. <a href="https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson의 텐션 안내</a>(2024년 5월 9일 갱신 표시)는 "텐션이 높을수록 컨트롤이 좋아지고, 느슨할수록 한 타마다 파워가 더 난다"고 설명합니다. 재질별 첫 스트링 출발 범위는 아래와 같습니다.</p>
+        <table>
+        <caption>Wilson이 제시한 재질별 첫 스트링 텐션 범위</caption>
+        <thead>
+        <tr>
+        <th scope="col">재질</th><th scope="col">파운드(lbs)</th><th scope="col">킬로그램(kg)</th></tr>
+        </thead>
+        <tbody>
+        <tr>
+        <th scope="row">나일론·거트</th><td>50~60</td><td>22.5~27</td></tr>
+        <tr>
+        <th scope="row">하이브리드</th><td>46~56</td><td>21~25.5</td></tr>
+        <tr>
+        <th scope="row">폴리에스터</th><td>44~54</td><td>20~24.5</td></tr>
+        </tbody>
+        </table>
+        <p>같은 안내는 폴리처럼 단단한 줄은 팔 부담 때문에 더 느슨하게 매라고 권하고, 폴리는 나일론보다 2lbs(1kg) 낮게 매라고 예를 듭니다. <a href="https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson의 라켓 고르기 안내</a>도 폴리 풀베드는 54lbs 위로 매지 말라고 적습니다.</p>
+        <p><a href="https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String" target="_blank" rel="noopener noreferrer">Babolat 도움말</a>(2024년 11월 27일 표시)은 게이지(줄 굵기)까지 함께 봅니다. 얇은 게이지나 낮은 텐션은 편안함과 파워를, 굵은 게이지나 높은 텐션은 컨트롤과 스핀, 내구성을 얻는 쪽이라고 설명합니다.</p>
+        <p>편집부가 권하는 사용법은 단순합니다. 처음에는 범위 가운데쯤에서 시작하고, 공이 자꾸 길면 다음에 1~2lbs 올리고 짧거나 팔이 무거우면 1~2lbs 내립니다. 한 번에 텐션과 재질을 같이 바꾸면 무엇 때문에 달라졌는지 알 수 없으니 한 가지씩만 바꾸세요. 텐션을 바꿔 가며 기록하는 데는 <Link href="/utility/string-tension">스트링 텐션 계산기</Link>를 함께 쓸 수 있습니다.</p>
+      </section>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <Card className="bg-white dark:bg-gray-800">
-                        <CardContent className="p-5">
-                            <h3 className="text-lg font-bold mb-2 text-blue-600 dark:text-blue-400">1. 폴리에스터 (Polyester)</h3>
-                            <Badge variant="outline" className="mb-2">선수/상급자용</Badge>
-                            <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
-                                단단하고 내구성이 좋으며 스핀이 잘 걸립니다. 하지만 타구감이 딱딱해 팔에 충격이 많이 갑니다. 스윙 스피드가 빠른 분들에게 적합합니다. (예: RPM 블라스트, 알루파워)
-                            </p>
-                        </CardContent>
-                    </Card>
+      <section id="hybrid" className="mt-12">
+        <h2>3. 하이브리드 세팅</h2>
+        <p>하이브리드는 세로줄(메인)과 가로줄(크로스)에 서로 다른 줄을 매는 방식입니다. Wilson 텐션 안내는 하이브리드를 따로 묶어 46~56lbs 범위를 제시하고, Babolat 도움말은 파워를 더 원하는 선수나 폴리 계열로 넘어가는 12~14세 주니어에게 하이브리드 구성을 권합니다.</p>
+        <p>어느 줄을 세로에, 어느 줄을 가로에 둘지는 제조사마다 권하는 조합이 달라서 이 글에서는 정답을 정하지 않습니다. 시도해 본다면 아래 기록표에 메인과 크로스 줄을 따로 적어 두세요.</p>
+      </section>
 
-                    <Card className="bg-white dark:bg-gray-800">
-                        <CardContent className="p-5">
-                            <h3 className="text-lg font-bold mb-2 text-green-600 dark:text-green-400">2. 인조쉽 (Synthetic Gut)</h3>
-                            <Badge variant="outline" className="mb-2">입문자/가성비</Badge>
-                            <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
-                                나일론 소재로 만든 가장 기본적인 줄입니다. 가격이 저렴하고 성능이 무난합니다. 라켓 구매 시 기본으로 매주는 하얀색 줄이 대부분 이것입니다.
-                            </p>
-                        </CardContent>
-                    </Card>
+      <section id="rules" className="mt-12">
+        <h2>4. 규칙으로 정해진 것</h2>
+        <p><a href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf" target="_blank" rel="noopener noreferrer">ITF 2026 테니스 규칙</a> 부록 II는 타구면이 교차한 줄로 된 하나의 패턴이어야 하고, 줄은 교차점에서 번갈아 엮이거나 붙어 있어야 하며, 패턴은 대체로 고르고 가운데가 다른 곳보다 성기면 안 된다고 정합니다. 규칙 4의 사례 3은 진동 방지 장치(댐프너)를 교차한 줄 패턴 바깥에만 달 수 있다고 설명합니다.</p>
+        <p>동호인이 일상에서 부딪힐 일은 거의 없지만, 댐프너를 줄 한가운데에 끼우는 것은 규칙에 맞지 않는다는 점은 알아 두면 좋습니다.</p>
+      </section>
 
-                    <Card className="bg-white dark:bg-gray-800">
-                        <CardContent className="p-5">
-                            <h3 className="text-lg font-bold mb-2 text-pink-600 dark:text-pink-400">3. 멀티필라멘트 (Multifilament)</h3>
-                            <Badge variant="outline" className="mb-2">엘보 방지/여성</Badge>
-                            <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
-                                수천 가닥의 미세 섬유를 꼬아 만들어 천연쉽과 유사한 부드러움을 냅니다. 충격 흡수가 좋아 테니스 엘보가 걱정되는 분들에게 강추합니다. 단, 내구성은 약합니다.
-                            </p>
-                        </CardContent>
-                    </Card>
+      <section id="replace" className="mt-12">
+        <h2>5. 언제 다시 매나</h2>
+        <p>Wilson의 <a href="https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket" target="_blank" rel="noopener noreferrer">재스트링 안내</a>(2023년 2월 15일 갱신 표시)는 "줄은 스트링 머신에서 내려오는 순간부터 텐션이 빠지기 시작한다"고 설명하고, 한 주에 치는 횟수만큼 1년에 다시 매라는 오래된 경험칙을 소개합니다. Babolat 도움말은 성능 유지를 위해 3개월에 한 번 다시 매기를 권합니다. 두 기준이 다르기 때문에, 내 경우에 어떻게 적용할지는 <Link href="/blog/string-replacement-cycle-guide">스트링 교체 주기 가이드</Link>에서, 끊어지기 전에 알아차리는 신호는 <Link href="/blog/tennis-string-dead-feel-check">스트링 죽은 느낌 체크포인트</Link>에서 따로 정리했습니다.</p>
+        <p>보관은 Wilson 안내를 따르면 됩니다. 폴리는 지나친 열과 햇볕에서 더 빨리 닳고 천연 거트는 습기를 빨리 먹으니, 여름 차 안이나 젖은 가방에 라켓을 오래 두지 않습니다.</p>
+      </section>
 
-                    <Card className="bg-white dark:bg-gray-800">
-                        <CardContent className="p-5">
-                            <h3 className="text-lg font-bold mb-2 text-yellow-600 dark:text-yellow-400">4. 천연쉽 (Natural Gut)</h3>
-                            <Badge variant="outline" className="mb-2">최고급/비쌈</Badge>
-                            <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
-                                실제 소의 창자로 만듭니다. 타구감과 텐션 유지력이 넘사벽이지만, 가격이 매우 비싸고 습기에 취약해 관리가 어렵습니다.
-                            </p>
-                        </CardContent>
-                    </Card>
-                </div>
-            </section>
+      <section id="arm" className="mt-12">
+        <h2>6. 팔꿈치가 아플 때</h2>
+        <p>Wilson은 새로 맨 줄이 충격을 더 잘 흡수해 편안하다고 설명하지만, 이것은 장비의 느낌에 대한 이야기이지 통증 치료가 아닙니다. <a href="https://www.nhs.uk/conditions/tennis-elbow" target="_blank" rel="noopener noreferrer">NHS의 테니스 엘보 안내</a>는 주 증상을 팔꿈치 바깥쪽 통증으로 설명하고, 통증을 악화시키는 활동은 피하거나 줄이며, 쉬고 자가 관리를 해도 2주 넘게 통증이 남으면 GP(일차 진료 의사)를 만나라고 안내합니다. 보통 쉬면 나아지지만 1년 넘게 갈 수도 있다고 적습니다.</p>
+        <ul>
+        <li>치는 중에 팔꿈치나 손목이 아프면 그날은 멈춥니다. 줄을 바꾸고 바로 다시 치는 식으로 버티지 않습니다.</li>
+        <li>쉬어도 2주 넘게 통증이 남거나 점점 심해지면 의료진에게 진료를 받고, 장비 이야기는 그때 함께 상담합니다.</li>
+        </ul>
+      </section>
 
-            <section id="tension-science" className="mb-12">
-                <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-                    <span className="bg-red-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">3</span>
-                    텐션(Tension)의 과학: 48 vs 52 vs 55
-                </h2>
-                <p className="text-gray-700 dark:text-gray-300 mb-4">
-                    텐션은 줄을 당기는 장력(단위: lbs)을 말합니다.
-                </p>
+      <section id="record" className="mt-12">
+        <h2>7. 내 세팅 기록표</h2>
+        <p>스트링 선택은 남의 추천보다 내 기록이 더 정확합니다. 새로 맬 때마다 한 줄씩 채워 두면 다음 선택이 쉬워집니다. 칸 구성은 편집부 예시입니다.</p>
+        <table>
+        <caption>스트링 세팅 기록표(빈칸은 직접 적기)</caption>
+        <thead>
+        <tr>
+        <th scope="col">기록 칸</th><th scope="col">적는 예</th><th scope="col">1회차</th><th scope="col">2회차</th></tr>
+        </thead>
+        <tbody>
+        <tr>
+        <th scope="row">맨 날짜</th><td>2026-12-20</td><td></td><td></td></tr>
+        <tr>
+        <th scope="row">줄 이름·재질·게이지</th><td>제품명, 폴리, 1.25mm</td><td></td><td></td></tr>
+        <tr>
+        <th scope="row">텐션(메인/크로스)</th><td>50/48lbs</td><td></td><td></td></tr>
+        <tr>
+        <th scope="row">공 길이</th><td>베이스라인을 자주 넘는지, 짧은지</td><td></td><td></td></tr>
+        <tr>
+        <th scope="row">팔 상태</th><td>치고 난 다음 날 불편함 여부</td><td></td><td></td></tr>
+        <tr>
+        <th scope="row">교체 날짜와 이유</th><td>끊어짐, 보풀, 공이 날림 등</td><td></td><td></td></tr>
+        </tbody>
+        </table>
+      </section>
 
-                <div className="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-sm mb-6">
-                    <div className="flex flex-col md:flex-row justify-between items-center gap-8 text-center">
-                        <div className="flex-1">
-                            <div className="text-2xl font-bold text-blue-500 mb-2">Low Tension</div>
-                            <div className="text-xl font-bold text-gray-900 dark:text-white mb-1">40 ~ 48 lbs</div>
-                            <p className="text-sm text-gray-500">줄이 헐렁함 → 트램폴린 효과 ↑</p>
-                            <p className="text-sm font-bold text-blue-600 mt-2">파워 증가, 팔 편안함</p>
-                        </div>
-                        <div className="text-2xl text-gray-300">VS</div>
-                        <div className="flex-1">
-                            <div className="text-2xl font-bold text-red-500 mb-2">High Tension</div>
-                            <div className="text-xl font-bold text-gray-900 dark:text-white mb-1">52 ~ 60 lbs</div>
-                            <p className="text-sm text-gray-500">줄이 팽팽함 → 공이 덜 튕김</p>
-                            <p className="text-sm font-bold text-red-600 mt-2">컨트롤 증가, 정확성</p>
-                        </div>
-                    </div>
-                </div>
+      <section id="references" className="mt-12">
+        <h2>참고한 자료</h2>
+        <ul>
+        <li><a href="https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson, What String Tension Should I Use in My Tennis Racket?</a> — 재질별 텐션 범위, 텐션과 파워·컨트롤의 관계, 폴리는 느슨하게(2024년 5월 9일 갱신 표시).</li>
+        <li><a href="https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson, How Often Should I Re-String My Tennis Racket?</a> — 텐션 손실, 재질별 특성, 재스트링 경험칙, 열·습기, 새 줄의 충격 흡수(2023년 2월 15일 갱신 표시).</li>
+        <li><a href="https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson, How to Choose a Tennis Racket</a> — 폴리 풀베드 54lbs 이하 안내.</li>
+        <li><a href="https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String" target="_blank" rel="noopener noreferrer">Babolat Help Center, How to choose your Tennis String?</a> — 재질 계열 설명, 게이지·텐션 효과, 하이브리드, 3개월 재스트링 권장(2024년 11월 27일 표시).</li>
+        <li><a href="https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet" target="_blank" rel="noopener noreferrer">Tennis Australia, Choosing a tennis racquet</a> — 입문자는 기본 장착 줄로 시작.</li>
+        <li><a href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf" target="_blank" rel="noopener noreferrer">ITF, 2026 Rules of Tennis</a> — 규칙 4 사례 3(댐프너 위치), 부록 II(줄 패턴).</li>
+        <li><a href="https://www.nhs.uk/conditions/tennis-elbow" target="_blank" rel="noopener noreferrer">NHS, Tennis elbow</a> — 증상, 자가 관리, 진료 시점.</li>
+        </ul>
+        <p>모든 자료는 2026년 12월 26일에 확인했습니다. kg 값은 Wilson 안내에 함께 적힌 수치입니다.</p>
+      </section>
 
-                <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
-                    <h4 className="font-bold mb-2">💡 2026 추천 국민 텐션</h4>
-                    <ul className="list-disc list-inside text-sm text-gray-700 dark:text-gray-300 space-y-1">
-                        <li><strong>남성 (오픈 패턴 라켓):</strong> 48 ~ 52 lbs (과거보다 낮아지는 추세)</li>
-                        <li><strong>여성:</strong> 44 ~ 48 lbs</li>
-                        <li><strong>테니스 엘보 환자:</strong> 40 ~ 44 lbs (과감하게 낮추세요!)</li>
-                    </ul>
-                </div>
-            </section>
-
-            <section id="tension-testing" className="mb-12">
-                <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-                    <span className="bg-orange-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">4</span>
-                    텐션 테스트 방법 (How to Feel the Difference)
-                </h2>
-                <p className="text-gray-700 dark:text-gray-300 mb-4">
-                    숫자로만 보면 실감이 안 나죠? 텐션 차이를 직접 느껴보는 간단한 자가 테스트 방법입니다.
-                </p>
-                <Card className="bg-gradient-to-br from-orange-50 to-red-50 dark:from-orange-900/20 dark:to-red-900/20 mb-6">
-                    <CardContent className="p-6">
-                        <h3 className="font-bold text-orange-700 dark:text-orange-400 mb-4">🧪 Quick Test: 공을 손으로 눌러보기</h3>
-                        <ol className="space-y-3 text-sm text-gray-700 dark:text-gray-300">
-                            <li><strong>1. 라켓 바닥에 평평하게 눕히기:</strong> 라켓을 바닥이나 탁자에 평평하게 놓으세요.</li>
-                            <li><strong>2. 스트링 베드 중앙 누르기:</strong> 엄지손가락으로 스위트 스팟 중앙을 세게 눌러보세요.</li>
-                            <li><strong>3. 느낌 확인:</strong>
-                                <ul className="list-disc pl-6 mt-2 space-y-1">
-                                    <li><strong>낮은 텐션(~48):</strong> 손가락이 쏙 들어가며 트램폴린처럼 탄력이 느껴짐</li>
-                                    <li><strong>높은 텐션(55+):</strong> 딱딱하고 거의 움직이지 않음, 손가락이 아플 정도</li>
-                                </ul>
-                            </li>
-                            <li><strong>4. 타구 테스트:</strong> 같은 라켓에 텐션만 다르게 매서 미니 랠리를 해보면 바로 느낌의 차이를 알 수 있습니다.</li>
-                        </ol>
-                    </CardContent>
-                </Card>
-            </section>
-
-            <section id="brand-comparison" className="mb-12">
-                <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-                    <span className="bg-indigo-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">5</span>
-                    브랜드별 인기 모델 완전 비교
-                </h2>
-                <p className="text-gray-700 dark:text-gray-300 mb-4">
-                    2026년 현재 전 세계 프로 및 동호인들이 가장 많이 사용하는 인기 스트링 Top 5입니다.
-                </p>
-                <div className="grid grid-cols-1 gap-4">
-                    <Card className="bg-white dark:bg-gray-800">
-                        <CardContent className="p-5">
-                            <div className="flex justify-between items-start mb-2">
-                                <h3 className="text-lg font-bold text-gray-900 dark:text-white">1. Babolat RPM Blast (폴리)</h3>
-                                <Badge className="bg-yellow-500 text-white">베스트셀러</Badge>
-                            </div>
-                            <p className="text-sm text-gray-600 dark:text-gray-400 mb-2">
-                                라파엘 나달 사용. 거친 표면(Octagonal)으로 스핀이 극대화됩니다. 상급자/하드히터 전용.
-                            </p>
-                            <div className="flex gap-2 text-xs">
-                                <Badge variant="outline">스핀 ★★★★★</Badge>
-                                <Badge variant="outline">내구성 ★★★★</Badge>
-                                <Badge variant="outline">타구감 ★★★</Badge>
-                            </div>
-                        </CardContent>
-                    </Card>
-
-                    <Card className="bg-white dark:bg-gray-800">
-                        <CardContent className="p-5">
-                            <div className="flex justify-between items-start mb-2">
-                                <h3 className="text-lg font-bold text-gray-900 dark:text-white">2. Luxilon Alu Power (폴리)</h3>
-                                <Badge className="bg-blue-500 text-white">프로 애용</Badge>
-                            </div>
-                            <p className="text-sm text-gray-600 dark:text-gray-400 mb-2">
-                                노박 조코비치 사용. 컨트롤과 스핀의 완벽한 밸런스. RPM보다 부드러워 중급자도 가능.
-                            </p>
-                            <div className="flex gap-2 text-xs">
-                                <Badge variant="outline">스핀 ★★★★</Badge>
-                                <Badge variant="outline">내구성 ★★★★★</Badge>
-                                <Badge variant="outline">타구감 ★★★★</Badge>
-                            </div>
-                        </CardContent>
-                    </Card>
-
-                    <Card className="bg-white dark:bg-gray-800">
-                        <CardContent className="p-5">
-                            <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-2">3. Wilson NXT (멀티필라멘트)</h3>
-                            <p className="text-sm text-gray-600 dark:text-gray-400 mb-2">
-                                부드러운 타구감으로 엘보 예방에 최고. 초급~중급자와 여성 플레이어에게 강력 추천.
-                            </p>
-                            <div className="flex gap-2 text-xs">
-                                <Badge variant="outline">스핀 ★★★</Badge>
-                                <Badge variant="outline">내구성 ★★★</Badge>
-                                <Badge variant="outline">타구감 ★★★★★</Badge>
-                            </div>
-                        </CardContent>
-                    </Card>
-
-                    <Card className="bg-white dark:bg-gray-800">
-                        <CardContent className="p-5">
-                            <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-2">4. Tecnifibre X-One Biphase (멀티)</h3>
-                            <p className="text-sm text-gray-600 dark:text-gray-400 mb-2">
-                                두 가지 굵기의 섬유를 조합한 혁신적 구조. 파워와 편안함이 뛰어남. 하이브리드 크로스용으로 인기.
-                            </p>
-                            <div className="flex gap-2 text-xs">
-                                <Badge variant="outline">스핀 ★★★</Badge>
-                                <Badge variant="outline">내구성 ★★★</Badge>
-                                <Badge variant="outline">타구감 ★★★★★</Badge>
-                            </div>
-                        </CardContent>
-                    </Card>
-
-                    <Card className="bg-white dark:bg-gray-800">
-                        <CardContent className="p-5">
-                            <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-2">5. Prince Synthetic Gut (인조쉽)</h3>
-                            <p className="text-sm text-gray-600 dark:text-gray-400 mb-2">
-                                초보자 입문용 국민 스트링. 가격 대비 성능이 훌륭하며 라켓 구매 시 기본으로 많이 장착됩니다.
-                            </p>
-                            <div className="flex gap-2 text-xs">
-                                <Badge variant="outline">가성비 ★★★★★</Badge>
-                                <Badge variant="outline">내구성 ★★★★</Badge>
-                                <Badge variant="outline">범용성 ★★★★</Badge>
-                            </div>
-                        </CardContent>
-                    </Card>
-                </div>
-            </section>
-
-            <section id="hybrid-setup" className="mb-12">
-                <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-                    <span className="bg-purple-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">6</span>
-                    하이브리드 세팅 (페더러 스타일)
-                </h2>
-                <p className="text-gray-700 dark:text-gray-300 mb-4">
-                    서로 다른 두 종류의 줄을 섞어 쓰는 방식입니다. 로저 페더러가 사용하여 대중화되었습니다.
-                </p>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <div className="border border-gray-200 dark:border-gray-700 p-4 rounded-lg">
-                        <h4 className="font-bold mb-2">메인(세로) 폴리 + 크로스(가로) 인조/천연</h4>
-                        <p className="text-sm text-gray-600 dark:text-gray-400">가장 흔한 조합. 폴리의 스핀/내구성과 인조쉽의 부드러움을 챙깁니다. 동호인에게 가장 추천합니다.</p>
-                    </div>
-                    <div className="border border-gray-200 dark:border-gray-700 p-4 rounded-lg">
-                        <h4 className="font-bold mb-2">메인(세로) 천연 + 크로스(가로) 폴리</h4>
-                        <p className="text-sm text-gray-600 dark:text-gray-400">페더러 세팅. 타구감이 극대화되지만 내구성이 떨어져 돈이 많이 듭니다.</p>
-                    </div>
-                </div>
-            </section>
-
-            <section id="replacement-cycle" className="mb-12">
-                <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-                    <span className="bg-teal-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">7</span>
-                    교체 주기 & 보관 관리법
-                </h2>
-                <p className="text-gray-700 dark:text-gray-300 mb-4">
-                    네, 무조건 갈아야 합니다. 줄은 매는 순간부터 늘어나기 시작해 탄성(Elasticity)을 잃습니다. 탄성을 잃은 줄(Dead String)로 치면 팔에 진동이 그대로 전달되어 부상을 유발합니다.
-                </p>
-                <div className="bg-teal-50 dark:bg-teal-950/30 p-4 rounded-lg mb-6">
-                    <h4 className="font-bold text-teal-700 dark:text-teal-300 mb-2">📅 권장 교체 주기</h4>
-                    <ul className="list-disc list-inside text-sm text-gray-700 dark:text-gray-300">
-                        <li><strong>주 3회 이상 플레이:</strong> 1~2개월마다</li>
-                        <li><strong>주 1~2회 플레이:</strong> 3개월마다</li>
-                        <li><strong>잘 안 쳐도:</strong> 최소 6개월에 한 번은 교체 (고무줄 삭는 것과 비슷함)</li>
-                    </ul>
-                </div>
-                <div className="bg-white dark:bg-gray-800 p-5 rounded-xl border">
-                    <h4 className="font-bold mb-3">💾 스트링 수명을 연장하는 보관 관리법</h4>
-                    <ul className="space-y-2 text-sm text-gray-700 dark:text-gray-300">
-                        <li><strong>🌡️ 직사광선 피하기:</strong> 자동차 트렁크나 창가에 두지 마세요. 고온은 스트링의 탄성을 빠르게 파괴합니다.</li>
-                        <li><strong>💧 습도 관리:</strong> 천연쉽(Natural Gut)은 특히 습기에 약합니다. 제습제를 넣은 라켓 가방에 보관하세요.</li>
-                        <li><strong>🧼 사용 후 닦기:</strong> 땀과 먼지가 줄 사이에 끼면 마찰력이 떨어집니다. 부드러운 천으로 가볍게 닦아주세요.</li>
-                        <li><strong>🎾 포일 팩 보관:</strong> 아직 안 쓴 스트링은 진공 팩을 뜯지 말고 보관하세요. 공기 노출이 산화를 촉진합니다.</li>
-                    </ul>
-                </div>
-            </section>
-
-            <section id="string-selector" className="mb-12">
-                <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-                    <span className="bg-pink-500 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">8</span>
-                    나에게 맞는 스트링 찾기 (플로우차트)
-                </h2>
-                <Card className="bg-gradient-to-br from-pink-50 to-purple-50 dark:from-pink-900/20 dark:to-purple-900/20">
-                    <CardContent className="p-6">
-                        <div className="space-y-4 text-sm">
-                            <div className="flex items-center gap-3">
-                                <div className="bg-white dark:bg-gray-800 px-4 py-2 rounded-lg font-bold text-gray-900 dark:text-white">시작</div>
-                                <span className="text-2xl">→</span>
-                                <div className="flex-1 bg-white dark:bg-gray-800 p-3 rounded-lg">
-                                    <strong>Q1. 테니스 경력은?</strong>
-                                    <div className="mt-2 space-y-1 text-xs">
-                                        <div>• 초보(1년 미만) → <strong className="text-green-600">인조쉽 또는 멀티필라멘트</strong></div>
-                                        <div>• 중급(1~3년) → <strong className="text-blue-600">폴리(48lbs 이하) or 하이브리드</strong></div>
-                                        <div>• 상급(3년+) → <strong className="text-purple-600">폴리 풀베드 or 하이브리드</strong></div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div className="flex items-center gap-3">
-                                <span className="text-2xl ml-20">⬇</span>
-                            </div>
-
-                            <div className="flex items-center gap-3">
-                                <div className="w-20"></div>
-                                <div className="flex-1 bg-white dark:bg-gray-800 p-3 rounded-lg">
-                                    <strong>Q2. 팔꿈치 통증(엘보)이 있나요?</strong>
-                                    <div className="mt-2 space-y-1 text-xs">
-                                        <div>• <strong className="text-red-600">예</strong> → 무조건 <strong>멀티필라멘트</strong> + 낮은 텐션(42~46)</div>
-                                        <div>• 아니오 → 다음 단계로</div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div className="flex items-center gap-3">
-                                <span className="text-2xl ml-20">⬇</span>
-                            </div>
-
-                            <div className="flex items-center gap-3">
-                                <div className="w-20"></div>
-                                <div className="flex-1 bg-white dark:bg-gray-800 p-3 rounded-lg">
-                                    <strong>Q3. 플레이 스타일은?</strong>
-                                    <div className="mt-2 space-y-1 text-xs">
-                                        <div>• <strong>스핀 중시 베이스라이너</strong> → 폴리(RPM Blast, Alu Power)</div>
-                                        <div>• <strong>발리/서브 앤 발리</strong> → 멀티 or 천연쉽 (NXT, X-One)</div>
-                                        <div>• <strong>올라운드 플레이</strong> → 하이브리드 (메인 폴리 + 크로스 멀티)</div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div className="flex items-center gap-3 mt-6">
-                                <div className="w-20"></div>
-                                <div className="flex-1 bg-gradient-to-r from-yellow-400 to-orange-500 text-white p-4 rounded-lg text-center font-bold">
-                                    완성! 이제 매장에서 스트링을 골라보세요 🎾
-                                </div>
-                            </div>
-                        </div>
-                    </CardContent>
-                </Card>
-            </section>
-
-            <section id="conclusion" className="mb-12">
-                <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-2">
-                    <span className="bg-gray-800 text-white rounded-lg w-8 h-8 flex items-center justify-center text-sm font-bold">9</span>
-                    결론 — 나만의 조합 찾기
-                </h2>
-                <p className="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-                    스트링은 정답이 없습니다. 라켓, 스윙 스타일, 근력에 따라 최적의 조합이 다릅니다. '폴리 50/48' 같은 국민 세팅에서 시작해, 내 느낌에 따라 조금씩 조절해보세요. 그 과정 자체가 테니스의 또 다른 재미입니다.
-                </p>
-
-                <div className="mt-8 flex flex-col md:flex-row gap-4 justify-center">
-                    <Link href="/blog/tennis-racket-recommendation-guide-2026" className="inline-block bg-white border border-gray-300 hover:bg-gray-50 text-gray-800 font-bold py-3 px-8 rounded-full transition">
-                        라켓 추천 가이드 보기
-                    </Link>
-                    <Link href="/blog/tennis-lesson-cost-guide" className="inline-block bg-gradient-to-r from-yellow-500 to-orange-600 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:shadow-xl transition transform hover:-translate-y-1">
-                        레슨 비용 확인하기
-                    </Link>
-                </div>
-            </section>
-
-            <FAQ items={faqs} />
-        </Article>
-    );
+      <FAQ items={faqs} />
+    </Article>
+  );
 }
