@@ -1,0 +1,542 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T08:43:24+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/oct26-court-fee-settlement, /blog/racket-demo-rental-fees-return-conditions, /blog/tennis-club-fee-split-guide, /blog/weekend-tournament-checklist, /blog/tennis-tournament-night-before (author proposal-B.json; rendered blogContentMap values and metadata in src/data/blog-posts*.js read from working tree)",
+  "sourceAccess": "WebFetch로 직접 재확인: sisul.or.kr 어린이대공원 테니스장 대관 안내, suwon.go.kr 올림픽공원 테니스장, sisul.or.kr 월드컵경기장 풋살구장 FAQ(msg_seq=550), easylaw.go.kr 한국소비자원 피해구제, tennis-warehouse.com demo program, tenniswarehouse-europe.com DEMOPP, babolat.com/gb 이용약관 2.4(100,000자까지 읽음; 2.4 전체 포함, 끝 13,855자는 미확인), ITF 2026 Rules of Tennis PDF(Rule 29, Rule 4 Case 4, Appendix VI), health.kdca.go.kr 온열질환 콘텐츠(sn=122), nhs.uk dehydration, nhs.uk Every Mind Matters 수면 안내. 셸 curl은 프록시가 한국 관공서·테니스 도메인을 차단해 사용하지 못함(WebFetch로 대체). WebFetch 일부 응답은 저장 사본(retrieved_at 2026-12-24~25 UTC)으로 표시됨.",
+  "items": [
+    {
+      "route": "/blog/oct26-court-fee-settlement",
+      "contentHash": "60fb348044e7d87379af693a63fc7c152efae7b3ec59edd10e454670c6d67061",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "서울어린이대공원(실외 8,000원·10,400원, 실내 25,000원·32,500원, 1면 2시간)과 수원 올림픽공원(평일 주간 11,000원~주말·공휴일 야간 16,000원, 정원 4명, 초과 1인당 면당 요금의 1/4) 요금이 운영 기관 페이지와 일치하고, 계산 예(20,800원/8명=2,600원, 13,750원/5명=2,750원)도 맞습니다.",
+        "어린이대공원 페이지에 취소·환불 기준이 없다는 점, 수원은 우천 시 담당자에게 취소 여부를 확인하라고만 적었다는 점을 정확히 전하고, 다른 시설 규정을 옮겨 쓰지 말라고 분명히 경고합니다.",
+        "늦은 취소 시 코트비 부담을 '시설 규정이 아닌 모임 안의 약속'으로 구분해 공지·동의를 전제로 둔 점이 독자의 실제 갈등 상황에 맞습니다.",
+        "풋살구장 FAQ를 테니스장이 아닌 예로 명시하고 환불 비율(100%/90%/70%, 천재지변 전액, 사용 예정일 후 7일 접수)을 원문대로 옮겼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "자주 묻는 질문 '늦게 취소한 사람에게 코트비를 받는 건 정해진 규칙인가요?' 및 '나누는 방식은 공지에 먼저 적습니다' 첫 문단",
+          "reason": "'본인 몫의 코트비를 부담하는 정도를 흔한 방식의 예로', '동호회 모임에서 흔히 쓰는 방식은 두 가지'처럼 얼마나 흔한지에 대한 근거 없는 일반화가 남아 있습니다.",
+          "fix": "'흔한 방식', '흔히 쓰는'을 '한 가지 예로', '이 글에서는 두 가지 방식을 소개합니다'로 바꾸세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'기록은 짧게, 영수증은 그대로 공유합니다' 마지막 문단",
+          "reason": "'모임 회원끼리의 정산 문제는 이 상담의 대상이 아니니'는 인용한 찾기쉬운 생활법령정보 페이지가 직접 말하지 않는 내용입니다(페이지는 '소비자가 사업자가 제공하는 물품 또는 용역'에서 생긴 피해 구제만 설명).",
+          "fix": "'이 상담은 소비자와 사업자 사이의 피해를 다루므로, 회원끼리의 정산은 공지한 규칙으로 먼저 정리하세요'처럼 페이지가 말하는 범위로만 서술하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'취소 마감은 시설 환불 기준보다 앞에 둡니다', FAQ '비 때문에 못 치면'",
+          "reason": "날짜별 환불 비율의 유일한 실례가 테니스장이 아닌 풋살구장 FAQ이고, 그 페이지는 비(우천)를 언급하지 않는데 우천 FAQ의 답으로 '천재지변 시 전액 환불'을 함께 놓아 비가 천재지변에 해당하는 것처럼 읽힐 여지가 있습니다.",
+          "fix": "우천 FAQ에서는 풋살구장 문장을 빼거나 '이 FAQ는 비가 아니라 천재지변만 언급합니다'라고 밝히고, 가능하면 테니스장 자체의 예약 화면(서울시 공공서비스예약 상세)의 취소 규정을 확인해 실례로 쓰세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'취소 마감은 시설 환불 기준보다 앞에 둡니다'",
+          "reason": "시설 안내 페이지에 환불 기준이 없을 때 실제로 기준이 적혀 있는 곳(예약 시스템의 시설 상세·예약 확인 화면)을 어떻게 찾는지 안내가 없어, '운영 기관에 물어보라'에서 끝납니다.",
+          "fix": "예약 시스템의 상세 화면이나 예약 확인 메일에서 취소·환불 항목을 찾아 캡처해 두라는 실행 단계를 한 줄 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'나누는 방식은 공지에 먼저 적습니다'",
+          "reason": "시간 비례 분배를 소개하지만 계산 예가 없어 균등 분배와 비교해 판단하기 어렵습니다.",
+          "fix": "표에 '2시간 중 1시간만 친 1명'이 있는 경우 시간 비례로 나눈 계산 예 한 줄을 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "sisul-childrenpark",
+          "url": "https://sisul.or.kr/open_content/childrenpark/guidance/facility/rent_tennis.jsp",
+          "official": true,
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "1면 2시간 실내 25,000원/32,500원, 실외 8,000원/10,400원(토·일·공휴일 및 야간)",
+            "市공공서비스예약 이용",
+            "취소·환불 규정 없음, 운영팀 02-450-9335",
+            "게시일 없음"
+          ]
+        },
+        {
+          "id": "suwon-olympic",
+          "url": "https://www.suwon.go.kr/web/reserv/faci/sportsview.do?seqNo=715",
+          "official": true,
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "2시간 기준 주간(평일) 11,000원, 주간(주말·공휴일) 13,500원, 야간(평일) 13,500원, 야간(주말·공휴일) 16,000원",
+            "정원 4명, 정원 외 추가 인원 인당 면당 요금의 1/4",
+            "우천 시 시설담당자에게 취소 여부 확인, 환불 규정 없음"
+          ]
+        },
+        {
+          "id": "sisul-worldcup-futsal",
+          "url": "https://www.sisul.or.kr/open_content/worldcup/bbs/bbsMsgDetail.do?bcd=faq&msg_seq=550",
+          "official": true,
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "서울월드컵경기장 풋살구장: 30~10일 전 100%, 9~5일 전 90%, 4~1일 전 70%",
+            "사용 당일 천재지변 시 전액 환불, 사용 예정일 후 7일까지 접수",
+            "비(우천) 언급 없음"
+          ]
+        },
+        {
+          "id": "easylaw-1372",
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1007/4-2-2-4/parsed/content.view.html",
+          "official": true,
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "국번없이 1372, ccn.go.kr 인터넷상담",
+            "한국소비자원 피해구제는 소비자가 사업자의 물품·용역 이용 중 생긴 피해 대상"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "렌더 경로: /blog/[slug] → blogContentMap(part32-october-2026.ts, 뒤 파트의 덮어쓰기 없음, static page 없음). 렌더 값이 제안서 newValue와 5개 필드 모두 일치함을 스크래치 복사본으로 확인.",
+        "내부 링크 /blog/oct26-club-ball-management, /blog/oct26-organizer-notice-template 모두 메타데이터·본문이 있고 게시일이 지났음.",
+        "금액 출처 페이지 자체에는 게시일이 없으나 본문이 '확인 기준일 2026년 12월 26일'과 재확인 권고를 명시해 현재 사실로 단정하지 않으므로 금액 거부권은 적용하지 않음.",
+        "updatedAt 2026-12-26T09:00:00+09:00은 검토 시각(08:25 KST)보다 약간 미래이나 내용상 문제는 아님."
+      ],
+      "reviewedAt": "2026-12-26T08:27:10+09:00"
+    },
+    {
+      "route": "/blog/racket-demo-rental-fees-return-conditions",
+      "contentHash": "463d9c5d233ef485b5c3361076ee3211833bf8db1ad68b7ba2045e31131fa858",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Tennis Warehouse(미국 본토 배송, UPS 왕복 25달러+세금, 수령 후 1주, 하루 10달러 연체료를 발송 추적 전까지 이틀마다, 7일 초과·연락 불가 시 정가에서 연체료 뺀 금액 청구, 최대 3자루, 구매 시 25달러 혜택) 조건이 원문과 일치합니다.",
+        "Tennis Warehouse Europe의 보증금 표기 차이(74,99 € vs 75)와 통화 기호 없는 '2,50' 연체료를 있는 그대로 밝혀 과장 없이 전합니다.",
+        "바볼랏 약관 2.4(2026-06-17 업데이트)의 지원 10개국, 15유로+스트링, 신제품 소비자가 카드 승인 최대 30일, 15영업일/15일째 문구 불일치, 10일째 알림, 반품 절차, 구매 시 새 주문 조건을 정확히 옮겼습니다.",
+        "보증금과 카드 승인을 이용료와 구분하고, 반납을 4단계로 나눠 기록하라는 조언이 독자 질문(추가 청구 방지)에 직접 답합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'세 곳의 시타 조건 비교' 표 '사고 싶을 때' 행(Tennis Warehouse Europe 칸)",
+          "reason": "'페이지에서 확인하지 못함'이라고 적었지만 같은 페이지에 'Demo and Save 15€'(시타 후 라켓 구매 시 15유로, 일부 제외·중복 불가) 안내가 있습니다.",
+          "fix": "해당 칸을 '시타 후 구매 시 15유로 할인(일부 제외, 다른 혜택과 중복 불가)'으로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'세 곳의 시타 조건 비교' 표 바볼랏 열, 참고한 자료",
+          "reason": "바볼랏 영국(gb) 사이트 약관을 인용했는데 PLAYTEST 지원국에 영국이 없고, 지역별 약관 차이는 확인하지 않았습니다(제안서 limitations에도 기재).",
+          "fix": "표 머리나 각주에 '영국 사이트 약관 기준, 지원국 사이트의 약관은 다를 수 있음'을 명시하거나 지원국(예: 프랑스) 사이트 약관으로 교차 확인하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'세 곳의 시타 조건 비교' 표 '이용 지역' 행",
+          "reason": "Tennis Warehouse Europe 페이지에 배송 국가 19개가 나와 있는데 '확인하지 않음'으로 남겨 독자가 이용 가능 여부를 판단할 수 없습니다.",
+          "fix": "페이지의 배송 국가 목록(예: 프랑스·독일·오스트리아·이탈리아·네덜란드 등 19개국, 카나리아 제도 제외 스페인)을 채우세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "글 전체(특히 '신청 전에 물어볼 다섯 가지' 이후)",
+          "reason": "세 곳 모두 한국에서 이용할 수 없어 한국 독자에게는 질문 목록만 실제로 쓸 수 있습니다.",
+          "fix": "국내 매장·브랜드 시타 안내 중 운영사 페이지에서 직접 확인할 수 있는 사례를 하나 추가하거나, 국내 매장에 그대로 물어볼 문장 예시를 더 구체적으로 주세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'국내 매장에서 시타할 때도…' 문단",
+          "reason": "국내 시타의 일반적 형태(매장 대여, 신분증·보증금 처리 등)를 다루지 않아 해외 비교에 머뭅니다.",
+          "fix": "확인 가능한 국내 운영사 페이지가 있으면 같은 항목으로 한 열을 추가하고, 없으면 그 한계를 한 문장으로 밝히세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "도입부·제목",
+          "reason": "'라켓 시타 대여료' 검색 독자는 대부분 국내 이용자인데 본문이 해외 3사 비교 중심이라 기대와 조금 어긋납니다.",
+          "fix": "도입부에 '국내 매장은 아래 질문 목록으로 확인'이라는 안내를 앞쪽으로 올려 국내 독자의 경로를 먼저 보여 주세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "'세 곳의 시타 조건 비교' 표",
+          "reason": "4열·7행에 긴 문장이 들어간 표라 모바일 화면에서 가로 스크롤과 읽기 부담이 큽니다.",
+          "fix": "운영사별로 표를 나누거나 각 운영사를 소제목+목록으로 바꾸고, 표에는 핵심 숫자만 남기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "tw-us-demo",
+          "url": "https://www.tennis-warehouse.com/demoprogram.html",
+          "official": true,
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "contiguous United States 배송",
+            "UPS 25달러 정액+세금",
+            "수령 후 최대 1주, 월요일 수령 시 다음 월요일 반송",
+            "하루 10달러 연체료, 추적상 발송 전까지 이틀마다 청구",
+            "7일 초과·연락 불가 시 정가에서 연체료 뺀 금액 청구",
+            "포함된 UPS 라벨, 다른 방법이면 추적 번호 제공",
+            "구매 시 25달러 절약(이메일), 최대 3자루",
+            "보증금·홀드 언급 없음, 게시일 없음(© 2026)"
+          ]
+        },
+        {
+          "id": "twe-demo",
+          "url": "https://www.tenniswarehouse-europe.com/catpage-DEMOPP-EN.html",
+          "official": true,
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "배송비 15,00 €",
+            "보증금 74,99 €(본문) / € 75(FAQ), 같은 상태로 반납 시 환불",
+            "7일",
+            "하루 라켓당 2,50 연체료(통화 기호 없음)",
+            "7일 초과 시 보증금 보유·정가 청구",
+            "선불 반송 라벨",
+            "배송 19개국, Demo and Save 15€"
+          ]
+        },
+        {
+          "id": "babolat-terms",
+          "url": "https://www.babolat.com/gb/legal/terms-conditions.html",
+          "official": true,
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "Last update 17-06-2026",
+            "PLAYTEST 10개국",
+            "라켓 배송·스트링 15유로+스트링 값",
+            "신제품 소비자가 bank imprint 최대 30일, 미반납·통상 사용 외 손상 시에만 출금",
+            "15 working days / 15th day 문구, 10일째 알림",
+            "My orders에서 반품, 선불 라벨 이메일, UPS Access Point",
+            "30일 내 미수령+1차 알림 무응답 시 출금",
+            "구매하려면 새 주문"
+          ]
+        },
+        {
+          "id": "easylaw-1372",
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1007/4-2-2-4/parsed/content.view.html",
+          "official": true,
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "1372 소비자상담센터 전화·인터넷 상담"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "렌더 경로: /blog/[slug] → part30-reviewed-september-2026.ts(뒤 파트 덮어쓰기 없음). 렌더 값과 제안서 일치 확인.",
+        "내부 링크 /blog/stringing-work-order-units-reference-dt, /blog/t08-racket-demo-purchase-pause 게시 확인.",
+        "운영사 페이지에 게시일이 없으나 본문이 확인 기준일과 재확인 권고를 명시하므로 금액 거부권은 적용하지 않음."
+      ],
+      "reviewedAt": "2026-12-26T08:27:10+09:00"
+    },
+    {
+      "route": "/blog/tennis-club-fee-split-guide",
+      "contentHash": "15647bcf2a8e4c77173bdc7c9a9c49bf655540c3ed081aea672e7d9cf87338f9",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "가상 금액(40,000원 대관, 8,000원 공 등)과 근거 없는 비율을 모두 걷어내고, 실제 공공 코트 요금표로만 계산 예(10,400원×2면×4회=83,200원)를 만들었습니다.",
+        "서울어린이대공원의 '2시간 초과 시 시간당 이용 금액의 50% 할인', 수원의 정원 4명·초과 1인당 1/4 요금을 원문대로 전합니다.",
+        "게스트비의 최소선을 '게스트 때문에 실제로 늘어나는 시설 요금'에서 끌어낸 논리가 명확하고, 그 이상은 모임 합의라고 선을 긋습니다.",
+        "시설 환불과 개인 불참을 장부에서 나누라는 조언, 공지 다섯 줄과 월 1회 점검표가 총무에게 바로 쓸모가 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'결석·우천 기준은 돈을 걷기 전에 공지합니다' 둘째 문장 이후",
+          "reason": "'서울어린이대공원 테니스장 페이지에는 취소·환불 기준이 없어 운영팀에 물어봐야 했고'는 실제로 문의한 것처럼 읽히지만 문의 기록이 제시되지 않았습니다(제안서 출처도 '페이지에 없음'만 확인).",
+          "fix": "'운영팀에 직접 물어봐야 알 수 있고'처럼 확인한 사실(페이지에 없음, 운영팀 연락처만 있음)로만 쓰세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'결석·우천 기준은 돈을 걷기 전에 공지합니다' 첫 문장",
+          "reason": "'회비 갈등은 결석과 취소에서 가장 많이 생깁니다'는 근거 없는 일반화입니다.",
+          "fix": "'결석과 취소는 회비 갈등이 생기기 쉬운 지점입니다'처럼 단정을 낮추거나 편집 의견임을 밝히세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'1회 운영비는 실제 요금표로 계산합니다' 계산 예",
+          "reason": "83,200원 다음 단계(공 영수증 합산, 연인원으로 나누기)에 숫자가 없어 1회 1인 비용이 실제로 어떻게 나오는지 끝까지 보여 주지 않습니다.",
+          "fix": "공값을 '영수증 금액 X원'처럼 변수로 두고 연인원(예: 회차별 8·7·8·6명=29명)으로 나누는 예를 한 줄 넣으세요(시설 요금 외 숫자는 가정임을 표시)."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'게스트비는 시설의 인원 기준부터 봅니다'",
+          "reason": "수원 예에서 게스트가 추가 요금을 만드는 것은 그 면의 인원이 4명을 넘을 때뿐이라는 조건이 본문에 분명히 드러나지 않아 모든 게스트에 2,750원이 붙는 것처럼 읽힐 수 있습니다.",
+          "fix": "'게스트를 넣어 한 면 인원이 4명을 넘을 때만'이라는 조건을 문장에 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "자주 묻는 질문 '월정액과 1회 참석비'",
+          "reason": "월정액·참석비·혼합 방식의 장단점이 한 문장 의견에 그쳐 선택 기준이 얕습니다.",
+          "fix": "출석률 기준(예: 정원 대비 평균 참석률) 등 판단 질문 2~3개를 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "sisul-childrenpark",
+          "url": "https://sisul.or.kr/open_content/childrenpark/guidance/facility/rent_tennis.jsp",
+          "official": true,
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "1면 2시간 실외 8,000원/10,400원, 실내 25,000원/32,500원",
+            "2시간 초과 시 시간당 이용 금액의 50% 할인",
+            "취소·환불 규정 없음, 운영팀 연락처만 있음"
+          ]
+        },
+        {
+          "id": "suwon-olympic",
+          "url": "https://www.suwon.go.kr/web/reserv/faci/sportsview.do?seqNo=715",
+          "official": true,
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "2시간 기준 평일 주간 11,000원~주말·공휴일 야간 16,000원",
+            "정원 4명, 추가 인원 인당 면당 요금의 1/4",
+            "우천 시 시설담당자에게 취소 여부 확인"
+          ]
+        },
+        {
+          "id": "easylaw-1372",
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1007/4-2-2-4/parsed/content.view.html",
+          "official": true,
+          "checkedAt": "2026-12-26T08:25:00+09:00",
+          "claims": [
+            "1372 소비자상담센터 상담 방법, 사업자와의 소비자 피해 구제"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "렌더 경로: /blog/[slug] → part6-generated.ts(뒤 파트 덮어쓰기 없음). 렌더 값과 제안서 일치 확인.",
+        "내부 링크 /utility/court-booking(앱 경로 존재), /blog/oct26-court-fee-settlement(게시) 확인.",
+        "시설 요금 페이지에 게시일이 없으나 본문이 확인 기준일을 명시해 금액 거부권은 적용하지 않음."
+      ],
+      "reviewedAt": "2026-12-26T08:27:10+09:00"
+    },
+    {
+      "route": "/blog/weekend-tournament-checklist",
+      "contentHash": "18ec92540b721b844539bd3ea3d3c66a326ae8ce01c186f492b6d86cce45fa58",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 15,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 거부권이었던 NHS 기준이 999 목록 5항목과 111·긴급 GP 목록 6항목을 원문대로 모두 옮기고 '하나라도 있으면'으로 연결해 응급 기준 축소가 해소됐습니다.",
+        "질병관리청 122 흐름도의 '의식이 있어도 증상이 개선되지 않으면 119'와 3848의 물 먹이는 조건(응답 명료·의식 뚜렷, 의식 저하·땀이 나지 않으면 물 금지·즉시 119)이 원문과 일치합니다.",
+        "ITF 29조 a·b·e, 제4조 Case 4('주최 측이 특별히 금지하지 않는 한 다음 포인트도 계속'), 부록 VI 3대3 재량이 원문과 일치하고, 예비 라켓을 코트 옆에 두라는 제안의 근거(29b 라켓 제외)가 분명합니다.",
+        "근거 없는 성패 단정과 빈도 주장이 빠졌고, 표 캡션이 실제 표 구조와 맞게 고쳐졌습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'시간 규칙은 공식 기준과 대회 안내를 나눠 봅니다' 첫 문단, FAQ 첫째 답",
+          "reason": "'게임이 끝나 엔드를 바꿀 때 최대 90초'만 적고 29조 a의 '각 세트 첫 게임 뒤와 타이브레이크 중에는 휴식 없이 엔드를 바꾼다'는 예외를 빼서, 표의 '엔드 교대 때 물 마시기'가 모든 엔드 교대에 해당하는 것처럼 읽힙니다.",
+          "fix": "'엔드 교대 최대 90초(각 세트 첫 게임 뒤와 타이브레이크 중에는 휴식 없음)'로 보완하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "FAQ '대회 날 어지럽거나 몸이 이상하면 어떻게 하나요?'",
+          "reason": "NHS 두 목록 11항목과 질병관리청 기준을 세미콜론으로 이은 한 문단이라 읽기가 매우 어렵습니다(내용은 정확).",
+          "fix": "FAQ 답은 핵심(경기 중단, 119 기준, 진료 기준)만 짧게 적고 본문 '멈춰야 할 때'의 목록으로 안내하거나, 목록 형식으로 나누세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "제29조 a 25·90·120초, e 워밍업 최대 5분(주최 측이 달리 정하지 않는 한)",
+            "29b 라켓을 제외한 옷·신발·필요한 장비 고장 시 합리적 추가 시간",
+            "제4조 Case 4 질문과 결정",
+            "부록 VI 노애드, 짧은 세트 4대4(관할 단체 재량 3대3), 7·10점 매치 타이브레이크"
+          ]
+        },
+        {
+          "id": "kdca-122",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=122",
+          "official": true,
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "2025-07 게시",
+            "갈증이 없어도 규칙적으로 물, 수분 제한 질환은 의사 상담",
+            "낮 12시~오후 5시 야외 운동 자제",
+            "헐렁하고 밝은색 옷, 양산·모자",
+            "응급조치 순서(의식 확인, 시원한 곳, 옷 느슨히, 물수건·부채, 목·겨드랑이·서혜부 얼음주머니, 의식 없으면 음료 금지)",
+            "증상이 심하거나 의식이 없으면 즉시 119, 증상이 개선되지 않으면 119 요청 후 병원 이송"
+          ]
+        },
+        {
+          "id": "kdca-3848",
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3848",
+          "official": true,
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "응답이 명료하고 의식이 뚜렷할 때만 물",
+            "FAQ: 의식 저하·땀이 나지 않는 등 열사병 의심 시 물 금지·즉시 119",
+            "업데이트 2026-08-03"
+          ]
+        },
+        {
+          "id": "nhs-dehydration",
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "official": true,
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "탈수 증상 8가지",
+            "긴급 GP/NHS 111 6항목",
+            "999/A&E: 탈수 신호와 함께 5항목(갈색·검은 피부 주석 포함)",
+            "증상이 있으면 수분 섭취",
+            "Page last reviewed 01 May 2026"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "이전 requiredFixes 4건(NHS 111·999 전체 목록과 '하나라도', 122 흐름도 '개선 없으면 119', 도입부·summary 단정, 캡션) 모두 반영 확인.",
+        "응급 문장을 원문과 단어 단위로 대조: 999 5항목·111 6항목 누락·축소 없음, 연결어는 '하나라도'로 원문의 or 구조와 같음, 질병관리청 물 기준은 원문과 같은 범위.",
+        "렌더 경로: part26-quality-rewrites.ts 새 키가 index.ts 마지막 스프레드로 part5 템플릿을 덮음. 저장소 값이 proposal-F와 일치. 본문 <details> FAQ가 있어 faq 필드는 중복 렌더되지 않음(hasInlineFaq).",
+        "내부 링크 /blog/tennis-tournament-night-before, /blog/oct26-match-tiebreak-guide, /blog/tournament-day-food-guide, /utility/match-recorder 존재."
+      ],
+      "reviewedAt": "2026-12-26T08:43:24+09:00"
+    },
+    {
+      "route": "/blog/tennis-tournament-night-before",
+      "contentHash": "326799a93ea26d68172c70a58188844f641d7e5604c15ea4680c6d1b07e66a1e",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 거부권이었던 제4조 Case 4 서술이 원문대로 '주최 측이 특별히 금지한 경우가 아니면 줄이 끊어진 라켓으로 다음 포인트도 계속 칠 수 있다'로 고쳐졌고, 예비 라켓 권고는 편집 의견으로 분리됐습니다.",
+        "NHS 탈수 페이지의 증상 8가지, 111·긴급 GP 6항목, 999 5항목을 빠짐없이 옮기고 '하나라도'로 연결해 언제 도움을 받아야 하는지 행동 기준이 생겼습니다.",
+        "NHS 수면 안내(같은 시각, 1시간 전 화면, 과식·술·니코틴 1~2시간, 조용하고 어둡고 서늘한 방, 할 일 적기, 20분 규칙)가 원문 의미와 일치합니다.",
+        "짐 확인표의 '□' 열이 빠지고 캡션이 인쇄·메모 앱 안내로 바뀌어 스크린리더에서도 의미 있게 읽힙니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'참고한 자료' NHS Every Mind Matters 항목",
+          "reason": "다른 두 출처와 달리 수면 안내 항목에는 확인일과 페이지 수정일(2026년 12월 4일)이 적혀 있지 않습니다.",
+          "fix": "'2026년 12월 4일 수정, 2026년 12월 26일 확인'을 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'전날 오후: 요강과 이동 계획', '몸이 보내는 신호'",
+          "reason": "전날 식사·수분은 식사 가이드 링크 한 줄로만 넘겨 전날 컨디션 준비의 본문 깊이가 얕습니다(이전 검토와 같은 한계).",
+          "fix": "대회 당일 식사 가이드에서 출처가 확인된 핵심 한두 줄을 요약해 넣으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-sleep",
+          "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/",
+          "official": true,
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "비슷한 시각에 자고 일어나기(쉬는 날 포함)",
+            "잠자기 1시간 전 화면 피하기",
+            "자기 직전 과식, 술·니코틴 1~2시간 전 피하기, 카페인은 잠을 깨게 할 수 있음",
+            "조용하고 어둡고 서늘한 방",
+            "걱정·다음 날 할 일 적기",
+            "20분쯤 지나도 깨어 있으면 일어나 편한 곳에서 편안한 활동 후 졸릴 때 다시 눕기",
+            "최종 수정 2026-12-04"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "29조 b 라켓을 제외한 장비 고장 시 시간",
+            "제4조 Case 4 질문과 결정('Yes, except where specifically prohibited by event organisers')"
+          ]
+        },
+        {
+          "id": "nhs-dehydration",
+          "url": "https://www.nhs.uk/conditions/dehydration",
+          "official": true,
+          "checkedAt": "2026-12-26T08:42:13+09:00",
+          "claims": [
+            "탈수 증상 8가지",
+            "긴급 GP/NHS 111 6항목",
+            "999/A&E 5항목",
+            "증상이 있으면 수분 섭취",
+            "Page last reviewed 01 May 2026"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "이전 requiredFixes 3건(Case 4 서술, NHS 111·999 기준, □ 체크 열) 모두 반영 확인.",
+        "'카페인을 줄이며'는 NHS 원문이 카페인 대신 따뜻한 우유나 허브차를 권하는 내용이라 의미상 허용 범위로 봄. '조용한 일'도 원문의 relaxing activity와 같은 뜻.",
+        "응급 문장 점검: FAQ 셋째 답의 '탈수 신호와 함께 본문에 옮긴 NHS 응급 항목 중 하나라도 있으면 119'는 원문 999 조건과 같은 범위.",
+        "렌더 경로: part26-quality-rewrites.ts 새 키가 part9 템플릿을 덮음. 저장소 값이 proposal-F와 일치. 내부 링크 /blog/weekend-tournament-checklist, /blog/tournament-day-food-guide 존재."
+      ],
+      "reviewedAt": "2026-12-26T08:43:24+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-26T08:43:24+09:00",
+  "postReviewEdits": []
+}
