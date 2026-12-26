@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:51:35.477Z",
+  "updatedAt": "2026-12-26T18:28:22.335Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -79436,9 +79436,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 83 author A (executor); Risky batch 83 fix authors (executor)",
+      "readerQuestion": "처음 라켓을 살 때 무게 숫자를 어떻게 읽고 무엇을 함께 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "346c911ee75708012def19b4cf746bfbebcf4203559ed8b611a94315bcbc5708",
@@ -79448,18 +79448,71 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "22bcc445b4a33c8a2244b153d48f98fc7a71fa3b765b3b07b71ae21e4b342e8d",
-        "scores": {},
-        "score": null,
+        "contentHash": "731e7c5d7be0c569bf898b09483b14e287e01bf1f6a75695aa1ed5c13fc69ecb",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "성인 라켓 9~12온스(스트링 포함)",
+            "가벼운 9~10온스 장단점(heavy shots에 덜 안정)",
+            "입문 105~110제곱인치+가벼운 프레임",
+            "그립 4인치(0)~4⅝인치(5), 애매하면 작은 쪽",
+            "밸런스 포인트 음수=헤드 라이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.head.com/en_US/rs/stories/how-to-choose-a-tennis-racquet-in-10-steps",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "무게는 스트링 없이 측정",
+            "밸런스 330mm 미만/330~350/350mm 초과",
+            "이스턴 포핸드 그립 검지 확인법"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "입문 9.5~11온스, 힘·운동 능력 있으면 무거운 쪽",
+            "가벼우면 다루기 쉽고 무거우면 안정적",
+            "입문 헤드 100~115제곱인치, 큰 헤드는 실수 여유"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "자가 관리 2주 이상 후에도 통증이면 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-27T03:27:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json",
+        "contentHash": "731e7c5d7be0c569bf898b09483b14e287e01bf1f6a75695aa1ed5c13fc69ecb"
       },
       "checks": [],
       "deployment": {
@@ -79473,7 +79526,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -79486,9 +79539,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 83 author A (executor); Risky batch 83 fix authors (executor)",
+      "readerQuestion": "라켓 무게를 바꿀 때 동호인이 자주 하는 판단 실수는 무엇이고 대신 무엇을 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "dfef115c937ef8a91780e048977c407151d9e6ead7f106cefdbb7ee27f41a20e",
@@ -79498,18 +79551,69 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "af782fc804c3db5f0241e4e4a732a3243bb04215779fe3dcc3424df48f23d12a",
-        "scores": {},
-        "score": null,
+        "contentHash": "eb3bfbb127cd7cc81b48d7338e7e680433e139f96efe11764186d87302689e8b",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "9~12온스 스트링 포함",
+            "무거운 11~12온스: 안정감·컨트롤, 너무 무거우면 팔·어깨 불편",
+            "무거운 쪽은 빠르고 긴 스윙의 공격적 플레이어"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.head.com/en_US/rs/stories/how-to-choose-a-tennis-racquet-in-10-steps",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "스트링 없이 측정",
+            "스윙웨이트는 총무게와 배분이 함께 좌우",
+            "무게 더하기 가능, 줄이기 거의 불가능",
+            "무거운 라켓은 충격 덜 전달"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116192_Technique_Racket_Selection/",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "가벼워도 헤드 헤비면 휘두르기 힘들 수 있음",
+            "질량이 임팩트 가속에 저항해 팔 보호"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "자가 관리 2주 이상 후에도 통증이면 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-27T03:27:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json",
+        "contentHash": "eb3bfbb127cd7cc81b48d7338e7e680433e139f96efe11764186d87302689e8b"
       },
       "checks": [],
       "deployment": {
@@ -79523,7 +79627,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -79536,9 +79640,8 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 83 integrator fix (executor); Risky batch 83 fix authors (executor)",
       "differentiation": null,
       "before": {
         "contentHash": "624569240007dbc358a40439106559802c12324501cb52faa71059e1bb6c82b5",
@@ -79548,18 +79651,86 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "4004b0a2f6b2a4a4cb985b4945160444e1e344d033e9ed8d1f521552a5080a13",
-        "scores": {},
-        "score": null,
+        "contentHash": "51c4aa6af91e4bc070e3bffb21a964b89b3380a35d3aca8f158ed3d21cb4a01d",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.head.com/en_US/rs/stories/how-to-choose-a-tennis-racquet-in-10-steps",
+          "checkedAt": "2026-12-27T03:29:00+09:00",
+          "claims": [
+            "무게는 스트링 없이 측정(without strings)",
+            "입문자에게 가벼운 라켓이 흔히 권장됨(often recommended)",
+            "중급자는 중간 무게로 기울 수 있음(may gravitate) — 본문·FAQ 두 곳과 일치",
+            "무거운 라켓은 파워·안정감, 충격을 덜 전달 / 가벼운 라켓은 다루기 쉽고 덜 지침",
+            "무거운 라켓은 강하고 깊게 치는 베이스라인 플레이어에게 맞음(4번 요약) — 표 HEAD 칸과 일치",
+            "헤드 크기 85~97/98~105/106~135",
+            "밸런스 330mm 미만 헤드 라이트·330~350 이븐·350mm 초과 헤드 헤비",
+            "모두에게 완벽한 라켓은 없음",
+            "작성일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "checkedAt": "2026-12-27T03:29:00+09:00",
+          "claims": [
+            "성인 라켓 9~12온스(strung)",
+            "가벼운 9~10온스: 휘두르기 쉽고 덜 지치지만 무거운 공에 덜 안정",
+            "무거운 11~12온스: 안정감·컨트롤(Greater control), 너무 무거우면 팔·어깨 불편",
+            "무거운 쪽 대상: stronger, aggressive players with fast swings — 표와 일치",
+            "가벼운 쪽 대상에 입문자 포함",
+            "헤드 크기 Shortcut 요약: 입문 105~110 / 중급 105~110 또는 100~105 / 상급 100~105에서 95~100(표와 일치), 크기 표는 중급 100~105·상급 95~100",
+            "밸런스 포인트 음수=헤드 라이트",
+            "작성일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "checkedAt": "2026-12-27T03:29:00+09:00",
+          "claims": [
+            "입문 9.5~11온스",
+            "힘이 있거나 비교적 운동 능력이 좋으면 무거운 쪽(strong or relatively athletic) — 표와 일치",
+            "가벼우면 다루기 쉽고 무거우면 안정적",
+            "입문 헤드 100~115제곱인치",
+            "스트링 포함 여부·밸런스 다루지 않음",
+            "2017-06-05 게시(TENNIS Magazine 제공)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-27T03:29:00+09:00",
+          "claims": [
+            "증상을 악화시키는 활동 줄이기",
+            "팔꿈치를 쉬고 자가 관리 2주 이상 후에도 통증이면 GP",
+            "응급·111 기준 없음",
+            "2024-05-31 검토, 다음 검토 2027-05-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-27T03:27:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json",
+        "contentHash": "51c4aa6af91e4bc070e3bffb21a964b89b3380a35d3aca8f158ed3d21cb4a01d"
       },
       "checks": [],
       "deployment": {
@@ -79573,7 +79744,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -79586,9 +79757,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 83 author A (executor); Risky batch 83 fix authors (executor)",
+      "readerQuestion": "라켓 무게를 정할 때 스트링·그립·리드 테이프 같은 세팅은 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c98686fc6ceee40d2413b9487348cc371a335a3881314f91776865d704144662",
@@ -79598,18 +79769,79 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3a38696d89dd07b060737affbda9127a8b4fb53d2a2690c7ea2b8145d5cba5a0",
-        "scores": {},
-        "score": null,
+        "contentHash": "c3c695c8f6b6eee47733caa64fe360b655ed29fdeb2f2705ee0472f8b7592ccc",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "규칙 4 사례 3 진동 방지 장치 위치",
+            "부록 II 부착물 허용 범위(마모·진동, 프레임 무게 배분)",
+            "길이 73.7cm(29.0인치), 폭 31.7cm(12.5인치)",
+            "라켓 무게 규정 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-gb/blogs/blog/how-to-choose-a-tennis-string",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "2026-09-10 업데이트",
+            "굵은 게이지=내구성·컨트롤, 얇은 게이지=파워·편안함",
+            "천연 거트·나일론=편안함 스트링",
+            "교체 주기 고정 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.head.com/en_US/rs/stories/how-to-choose-a-tennis-racquet-in-10-steps",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "그립 사이즈=팔각 단면 둘레, 4~4⅝인치",
+            "무게 더하기 가능·줄이기 거의 불가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116192_Technique_Racket_Selection/",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "큰 그립은 쥐는 근육 부담 적고 손목 움직임 줄어듦"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "자가 관리 2주 이상 후에도 통증이면 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-27T03:27:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json",
+        "contentHash": "c3c695c8f6b6eee47733caa64fe360b655ed29fdeb2f2705ee0472f8b7592ccc"
       },
       "checks": [],
       "deployment": {
@@ -79623,7 +79855,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -79636,9 +79868,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 83 author A (executor); Risky batch 83 fix authors (executor)",
+      "readerQuestion": "실제 경기에서 라켓 무게와 밸런스의 차이는 어디서 드러나고 무엇을 기록해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "332707022d1ae0e79a2cb06b29e377b1714ac570526fc3a39c6ea50347a9c2be",
@@ -79648,18 +79880,76 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "cda130936424c580357e99aab6e6a42c7bef85b5ad09ea253e92847c893c3af8",
-        "scores": {},
-        "score": null,
+        "contentHash": "ed924d53c8f90b1e2693f50d1109048977878e2bd6a1e908e32c99de263926f6",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "규칙 4·부록 II 무게 규정 없음, 길이 최대 73.7cm",
+            "규칙 4 사례 4·5",
+            "규칙 4 사례 3 진동 방지 장치",
+            "규칙 29(b) 라켓은 추가 시간 대상 아님"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.head.com/en_US/rs/stories/how-to-choose-a-tennis-racquet-in-10-steps",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "높은 스윙웨이트는 파워·안정감, 긴 경기에서 더 지침; 낮으면 강타자 상대 덜 안정",
+            "헤드 라이트=올코트·서브앤발리, 헤드 헤비=베이스라이너"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "가벼운 라켓 덜 피로, 무거운 라켓 안정감"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "긴 라켓의 서브 지렛대·발리 리치 이론, 표준 27인치 권장"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "자가 관리 2주 이상 후에도 통증이면 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-27T03:27:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-A-editorial-review.json",
+        "contentHash": "ed924d53c8f90b1e2693f50d1109048977878e2bd6a1e908e32c99de263926f6"
       },
       "checks": [],
       "deployment": {
@@ -79673,7 +79963,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -79686,9 +79976,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 83 author B (executor); Risky batch 83 fix authors (executor)",
+      "readerQuestion": "라켓 무게가 아직 나에게 맞는지 한 달에 한 번 무엇을 보고 어떻게 결정하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f6d2417aa0e18dcafe31be19a042db5f92ed4159766dea36c5675f12b7fda1df",
@@ -79698,18 +79988,79 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2634749fa7e64dd471af0a9ec5ea446ca185c4e5ec0da370a24f107dfd2de7b1",
-        "scores": {},
-        "score": null,
+        "contentHash": "39b568b65a39ba6ae7e60766cd2e66c1150ef7a359501f8762da8e002c80e32a",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.head.com/en_US/rs/stories/how-to-choose-a-tennis-racquet-in-10-steps",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "스트링 없이 측정",
+            "스윙웨이트 270~340",
+            "밸런스 330/350mm",
+            "무게 더하기 가능·줄이기 거의 불가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "9~12온스 스트링 포함",
+            "밸런스 포인트",
+            "가벼운/무거운 라켓 장단점"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116192_Technique_Racket_Selection/",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "스윙웨이트는 질량보다 분포에 좌우, 가벼워도 헤드 헤비면 힘듦"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "가벼우면 다루기 쉽고 무거우면 안정적"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "주된 증상 팔꿈치 바깥쪽 통증",
+            "악화 활동 줄이기",
+            "자가 관리 2주 이상 후에도 통증이면 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-27T03:19:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json",
+        "contentHash": "39b568b65a39ba6ae7e60766cd2e66c1150ef7a359501f8762da8e002c80e32a"
       },
       "checks": [],
       "deployment": {
@@ -79723,7 +80074,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -79736,9 +80087,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 83 author B (executor); Risky batch 83 fix authors (executor)",
+      "readerQuestion": "파트너와 라켓을 바꿔 쳐 볼 때 무엇을 어떻게 비교해야 무게 차이를 제대로 알 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "ec68fd4765bf932ee41b58983a8baca163d08dcf2bf63ad52a294adcc5c9f6b8",
@@ -79748,18 +80099,84 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a3ee02d53dd77574f750d52fc518e07c86b51cc4e804bf90eae7bc9e572f83d3",
-        "scores": {},
-        "score": null,
+        "contentHash": "8b7c495555c26a759b72e95139a6cdca2269fbd09282610f9861cda38ebf215b",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "그립 확인: 빈 스윙, 손가락과 손바닥이 맞닿지 않으면 맞음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--the-10-minute-warm-up.html",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "10개 구간 1분씩, 미니 테니스~서브·리턴·다음 공"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.head.com/en_US/rs/stories/how-to-choose-a-tennis-racquet-in-10-steps",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "스트링 없이 측정",
+            "무거운 라켓 충격 덜 전달·가벼운 라켓 다루기 쉬움",
+            "높은 스윙웨이트는 무겁게 느껴짐"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "가벼운 라켓 덜 피로·강한 공에 덜 안정",
+            "헤드 라이트 다루기 쉬움, 헤드 헤비 빗맞은 공 안정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116192_Technique_Racket_Selection/",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "가벼워도 헤드 헤비면 휘두르기 힘듦"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "자가 관리 2주 이상 후에도 통증이면 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-27T03:19:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json",
+        "contentHash": "8b7c495555c26a759b72e95139a6cdca2269fbd09282610f9861cda38ebf215b"
       },
       "checks": [],
       "deployment": {
@@ -79773,7 +80190,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -79786,9 +80203,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 83 author B (executor); Risky batch 83 fix authors (executor)",
+      "readerQuestion": "라켓 무게를 바꾼 뒤 첫 연습들은 어떤 순서로 하고 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "08b99ddfd1c8d5276f78f1d08ee4cdc7b94cf478c38b887f8e84cce6abb0973a",
@@ -79798,18 +80215,76 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7de165b562b1930c008f870c387c8fa6557b8c1931def2a58037004533a400df",
-        "scores": {},
-        "score": null,
+        "contentHash": "e071c010bef26e23fb513dea1e9686ec7c5f4b493db937feb65342e6bec42268",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--the-10-minute-warm-up.html",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "2021-01-26",
+            "10개 구간 1분씩, 순서",
+            "경기 전 하면 준비된다"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "가벼우면 다루기 쉽고 무거우면 안정적"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "가벼운/무거운 라켓 장단점"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116192_Technique_Racket_Selection/",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "질량 분포에 따라 휘두르는 느낌 달라짐"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "주된 증상",
+            "악화 활동 줄이기",
+            "자가 관리 2주 이상 후에도 통증이면 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-27T03:19:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json",
+        "contentHash": "e071c010bef26e23fb513dea1e9686ec7c5f4b493db937feb65342e6bec42268"
       },
       "checks": [],
       "deployment": {
@@ -79823,7 +80298,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -79836,9 +80311,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 83 author B (executor); Risky batch 83 fix authors (executor)",
+      "readerQuestion": "타이브레이크처럼 긴장되는 순간에 라켓 무게가 신경 쓰이면 그 자리와 경기 전에 각각 무엇을 할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "51f5d7b6e13ef8792913a0f906eb57e8a99673422235bb502f94a5a3fab153e4",
@@ -79848,18 +80323,89 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f96e509ae279d862dd4b008316533660f937057f120509d8fffeb36688a25a61",
-        "scores": {},
-        "score": null,
+        "contentHash": "509af8653c3366132c288ff0c29f63ae59a19b69f712de81fadf4a2b9d1dbb7f",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 10,
+          "intent": 8,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "규칙 5 타이브레이크",
+            "규칙 10 6포인트마다 교대",
+            "규칙 29 25초·90초·연속 진행",
+            "규칙 4 사례 4·5",
+            "부록 II 규격, 무게 규정 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/green-light--yellow-light--routines-to-succeed-on-the-tennis-cou.html",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "저자 Dr. Larry Lauer, 2021-11-04",
+            "Respond·Recover·Refocus·Ready",
+            "노란불, Breathe and believe"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--develop-a-serve-ritual.html",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "서브 루틴은 시간과 집중을 찾게 함, 점수와 관계없이 습관화"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.head.com/en_US/rs/stories/how-to-choose-a-tennis-racquet-in-10-steps",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "무게 더하기 가능·줄이기 거의 불가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "밸런스·무게 표기 기준"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "주된 증상",
+            "악화 활동 줄이기",
+            "자가 관리 2주 이상 후에도 통증이면 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-27T03:19:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json",
+        "contentHash": "509af8653c3366132c288ff0c29f63ae59a19b69f712de81fadf4a2b9d1dbb7f"
       },
       "checks": [],
       "deployment": {
@@ -79873,7 +80419,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -79886,9 +80432,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 83 author B (executor); Risky batch 83 fix authors (executor)",
+      "readerQuestion": "라켓 무게가 나에게 맞는지 기록으로 확인하려면 무엇을 어떤 단위와 칸으로 적어야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f878330354e855849d1f41f0253d13a288b67a5665afe06e534f9907042124e5",
@@ -79898,18 +80444,69 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "69bfa3c6a02f1c9d65de4621afcdfacf44ad836f9eb6b56080563007ec4c8697",
-        "scores": {},
-        "score": null,
+        "contentHash": "68e95c5a47afbb234221807dc5151c6f997f347f5e060ba74f5efb1c9822d527",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.head.com/en_US/rs/stories/how-to-choose-a-tennis-racquet-in-10-steps",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "스트링 없이 표기",
+            "밸런스 330/350mm",
+            "스윙웨이트 270~340"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "9~12온스 스트링 포함",
+            "밸런스 포인트, 0에 가까우면 고른 배분",
+            "너무 무거우면 팔·어깨 불편 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116192_Technique_Racket_Selection/",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "회전 저항은 질량보다 분포에 좌우"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "주된 증상",
+            "악화 활동 줄이기",
+            "자가 관리 2주 이상 후에도 통증이면 GP"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-27T03:19:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch83-B-editorial-review.json",
+        "contentHash": "68e95c5a47afbb234221807dc5151c6f997f347f5e060ba74f5efb1c9822d527"
       },
       "checks": [],
       "deployment": {
@@ -79923,7 +80520,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
