@@ -1,0 +1,585 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-27T03:19:31+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/tennis-racket-weight-choice-{beginner-checklist,common-mistakes,comparison-guide,equipment-setup,match-application}(proposal-A) 및 {monthly-review,partner-drill,practice-routine,pressure-situation,record-metrics}(proposal-B), 10개 경로. 본문은 src/data/blog-content/part10-scheduled-300.ts, 제목·요약·태그는 src/data/blog-posts.js 작업 트리 기준.",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: Wilson 라켓 선택 가이드(en-us), Wilson 스트링 가이드(en-gb, 2026-09-10 업데이트), HEAD 10단계 가이드, USTA 크기·무게·길이 글(2017-06-05), USTA Player Development Racket Selection, USTA 10분 워밍업(2021-01-26), USTA 포인트 사이 루틴(Larry Lauer, 2021-11-04), USTA 서브 루틴(날짜 없음), Tennis Australia 라켓 선택, ITF 2026 Rules of Tennis PDF(규칙 4 사례 1~6, 5, 10, 29, 30, 부록 II), NHS Tennis elbow(2024-05-31 검토). 열지 못한 자료 없음. 일부 응답은 캐시 사본(stored copy)이었고 원문 인용 길이 제한으로 일부 문장은 요지로 확인함. Babolat 페이지는 본문에서 인용되지 않아 확인 대상 아님.",
+  "items": [
+    {
+      "route": "/blog/tennis-racket-weight-choice-monthly-review",
+      "contentHash": "39b568b65a39ba6ae7e60766cd2e66c1150ef7a359501f8762da8e002c80e32a",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "다음 달 행동을 '유지/한 가지만 바꾸기/상담 먼저' 셋 중 하나로 좁히는 규칙이 분명하고, 편집부 제안임을 밝혔습니다.",
+        "HEAD 스윙웨이트 270~340, 밸런스 330/350mm, USTA PD의 분포 설명이 모두 원문과 일치합니다.",
+        "기록이 없는 주를 추정으로 채우지 말라는 지침과 통증은 기록 양과 별개로 판단하라는 FAQ가 안전합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "NHS 테니스 엘보 단락(통증·진료 기준)",
+          "reason": "NHS는 증상이 심해지는 때를 'lifting or bending your arm, gripping objects, moving your wrist'로 적는데, 본문은 '물건을 들거나'로 옮겨 팔을 들거나 굽힐 때라는 뜻을 바꾸고 '굽힐 때'를 뺐습니다. 진료 시점(자가 관리 2주 이상 후에도 통증이면 GP)은 정확해 진료 판단을 바꾸지는 않으므로 거부 사유는 아닙니다.",
+          "fix": "'팔을 들어 올리거나 굽힐 때, 물건을 쥘 때, 손목을 움직일 때 심해질 수 있다'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "USTA PD와 제조사 가이드의 작성일 없음이 표시되지 않았습니다.",
+          "fix": "'작성일 표기 없음, 2026-12-26 확인'을 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "점검 3 표",
+          "reason": "예시 표가 한 달 요약 결과만 보여 주고 주별 4행 요약 예시가 없어 '4주 기록을 한 표로'를 바로 따라 하기 어렵습니다.",
+          "fix": "1~4주 행을 가진 짧은 가상 예시를 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "다음 달 할 일",
+          "reason": "'같은 상황에서 반복'의 판단 기준(몇 주 이상 등)이 편집부 제안으로도 제시되지 않습니다.",
+          "fix": "예: '4주 중 3주 이상 같은 상황' 같은 편집부 기준을 명시하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "점검 1",
+          "reason": "스펙 카드 단락이 record-metrics 1단계와 거의 같은 내용입니다.",
+          "fix": "record-metrics로 링크하고 이 글에서는 월간 비교 관점만 남기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "head",
+          "url": "https://www.head.com/en_US/rs/stories/how-to-choose-a-tennis-racquet-in-10-steps",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "스트링 없이 측정",
+            "스윙웨이트 270~340",
+            "밸런스 330/350mm",
+            "무게 더하기 가능·줄이기 거의 불가능"
+          ]
+        },
+        {
+          "id": "wilson",
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "9~12온스 스트링 포함",
+            "밸런스 포인트",
+            "가벼운/무거운 라켓 장단점"
+          ]
+        },
+        {
+          "id": "ustapd",
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116192_Technique_Racket_Selection/",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "스윙웨이트는 질량보다 분포에 좌우, 가벼워도 헤드 헤비면 힘듦"
+          ]
+        },
+        {
+          "id": "usta",
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "가벼우면 다루기 쉽고 무거우면 안정적"
+          ]
+        },
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "주된 증상 팔꿈치 바깥쪽 통증",
+            "악화 활동 줄이기",
+            "자가 관리 2주 이상 후에도 통증이면 GP"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "NHS 진료 기준 문장(자가 관리 2주 이상 후에도 통증이면 GP)은 NHS 원문과 의미가 같고 좁히지 않았습니다. NHS 페이지에는 응급·111 기준이 없어 빠진 응급 목록도 없습니다.",
+        "내부 링크 equipment-setup, record-metrics, /utility/goal-setting 존재 확인."
+      ],
+      "reviewedAt": "2026-12-27T03:19:31+09:00"
+    },
+    {
+      "route": "/blog/tennis-racket-weight-choice-partner-drill",
+      "contentHash": "8b7c495555c26a759b72e95139a6cdca2269fbd09282610f9861cda38ebf215b",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "치는 사람의 느낌과 파트너의 관찰을 분리해 적는 구성이 시리즈 안에서 가장 독자적이며 클럽에서 바로 쓸 수 있습니다.",
+        "Tennis Australia의 그립 확인법(빈 스윙, 손가락과 손바닥이 맞닿지 않는지)을 정확히 옮겼고, 같은 페이지의 비현실적인 그램 범위는 쓰지 않았습니다.",
+        "관찰표 참고 칸의 HEAD·Wilson 설명이 모두 원문과 일치하고 결과를 보장하지 않는다고 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "NHS 테니스 엘보 단락(통증·진료 기준)",
+          "reason": "NHS는 증상이 심해지는 때를 'lifting or bending your arm, gripping objects, moving your wrist'로 적는데, 본문은 '물건을 들거나'로 옮겨 팔을 들거나 굽힐 때라는 뜻을 바꾸고 '굽힐 때'를 뺐습니다. 진료 시점(자가 관리 2주 이상 후에도 통증이면 GP)은 정확해 진료 판단을 바꾸지는 않으므로 거부 사유는 아닙니다.",
+          "fix": "'팔을 들어 올리거나 굽힐 때, 물건을 쥘 때, 손목을 움직일 때 심해질 수 있다'로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "드릴 순서",
+          "reason": "네 구간마다 시간이나 공 개수를 두 라켓에 똑같이 주라는 원칙만 FAQ에 있고 본문 순서에는 없어 현장에서 조건 맞추기가 흐릴 수 있습니다.",
+          "fix": "본문 드릴 순서에 '두 라켓에 같은 시간(예: 구간당 1분, 편집부 제안)'을 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "관찰표 '빗맞은 공' 행",
+          "reason": "'빗맞은 공'은 드릴 구간이 아닌데 구간 칸에 섞여 있어 어느 구간에서 관찰하는지 불분명합니다.",
+          "fix": "'빗맞은 공'을 모든 구간에 걸친 공통 관찰 항목으로 분리하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta",
+          "url": "https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "그립 확인: 빈 스윙, 손가락과 손바닥이 맞닿지 않으면 맞음"
+          ]
+        },
+        {
+          "id": "warm",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--the-10-minute-warm-up.html",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "10개 구간 1분씩, 미니 테니스~서브·리턴·다음 공"
+          ]
+        },
+        {
+          "id": "head",
+          "url": "https://www.head.com/en_US/rs/stories/how-to-choose-a-tennis-racquet-in-10-steps",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "스트링 없이 측정",
+            "무거운 라켓 충격 덜 전달·가벼운 라켓 다루기 쉬움",
+            "높은 스윙웨이트는 무겁게 느껴짐"
+          ]
+        },
+        {
+          "id": "wilson",
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "가벼운 라켓 덜 피로·강한 공에 덜 안정",
+            "헤드 라이트 다루기 쉬움, 헤드 헤비 빗맞은 공 안정"
+          ]
+        },
+        {
+          "id": "ustapd",
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116192_Technique_Racket_Selection/",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "가벼워도 헤드 헤비면 휘두르기 힘듦"
+          ]
+        },
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "자가 관리 2주 이상 후에도 통증이면 GP"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "NHS 진료 기준 문장(자가 관리 2주 이상 후에도 통증이면 GP)은 NHS 원문과 의미가 같고 좁히지 않았습니다. NHS 페이지에는 응급·111 기준이 없어 빠진 응급 목록도 없습니다.",
+        "내부 링크 record-metrics, /utility/partner-compatibility-check 존재 확인."
+      ],
+      "reviewedAt": "2026-12-27T03:19:31+09:00"
+    },
+    {
+      "route": "/blog/tennis-racket-weight-choice-practice-routine",
+      "contentHash": "e071c010bef26e23fb513dea1e9686ec7c5f4b493db937feb65342e6bec42268",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 10분 워밍업(2021년 1월 26일)을 그대로 쓰고 적응 구간은 편집부 제안으로 분리해 출처 경계가 분명합니다.",
+        "적응 기간을 공식 자료가 제시하지 않는다고 밝혀 근거 없는 '몇 주' 주장을 피했습니다.",
+        "통증 시 그날 적응 구간을 멈추라는 안내와 NHS 진료 시점이 맞게 연결되어 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "NHS 테니스 엘보 단락(통증·진료 기준)",
+          "reason": "NHS는 증상이 심해지는 때를 'lifting or bending your arm, gripping objects, moving your wrist'로 적는데, 본문은 '물건을 들거나'로 옮겨 팔을 들거나 굽힐 때라는 뜻을 바꾸고 '굽힐 때'를 뺐습니다. 진료 시점(자가 관리 2주 이상 후에도 통증이면 GP)은 정확해 진료 판단을 바꾸지는 않으므로 거부 사유는 아닙니다.",
+          "fix": "'팔을 들어 올리거나 굽힐 때, 물건을 쥘 때, 손목을 움직일 때 심해질 수 있다'로 고치세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "1부: USTA 10분 워밍업",
+          "reason": "USTA 원문은 'Switch!'만 표시하고 무엇을 바꾸는지 설명하지 않는데, 본문은 '두 사람이 역할을 바꿉니다'와 FAQ의 '두 사람이 주고받는 구성'을 원문 내용처럼 적었습니다.",
+          "fix": "'구간 사이에 Switch(바꾸기) 표시가 있다'로 원문대로 쓰고, 역할 교대 해석은 편집부 해석으로 표시하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "USTA PD와 제조사 가이드의 작성일 없음이 표시되지 않았습니다.",
+          "fix": "'작성일 표기 없음, 2026-12-26 확인'을 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "FAQ '예전 라켓과 같은 날 번갈아 써도 되나요?'·2부 표",
+          "reason": "FAQ가 '파트너 바꿔 치기 글'을 언급하면서 링크가 없고, 적응 구간 표에 구간별 시간이나 공 개수가 없어 연습 계획을 바로 세우기 어렵습니다.",
+          "fix": "partner-drill 글 링크를 넣고 구간별 예시 시간(편집부 제안)을 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "2부: 적응 구간",
+          "reason": "'타점이 몸 뒤로 밀리는지' 등을 관찰하라고 하지만 관찰 뒤 무엇을 조정할지는 '코치와 상의'로만 남깁니다.",
+          "fix": "관찰 결과를 다음 연습에서 어떻게 비교하는지(같은 구간 기록 비교) 예시를 추가하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "1부",
+          "reason": "USTA 워밍업 설명이 partner-drill과 겹칩니다.",
+          "fix": "겹치는 설명은 한 글에 두고 다른 글은 링크로 대신하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "warm",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--the-10-minute-warm-up.html",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "2021-01-26",
+            "10개 구간 1분씩, 순서",
+            "경기 전 하면 준비된다"
+          ]
+        },
+        {
+          "id": "usta",
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "가벼우면 다루기 쉽고 무거우면 안정적"
+          ]
+        },
+        {
+          "id": "wilson",
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "가벼운/무거운 라켓 장단점"
+          ]
+        },
+        {
+          "id": "ustapd",
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116192_Technique_Racket_Selection/",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "질량 분포에 따라 휘두르는 느낌 달라짐"
+          ]
+        },
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "주된 증상",
+            "악화 활동 줄이기",
+            "자가 관리 2주 이상 후에도 통증이면 GP"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "NHS 진료 기준 문장(자가 관리 2주 이상 후에도 통증이면 GP)은 NHS 원문과 의미가 같고 좁히지 않았습니다. NHS 페이지에는 응급·111 기준이 없어 빠진 응급 목록도 없습니다.",
+        "내부 링크 record-metrics, monthly-review, /utility/practice-wall-drill-planner 존재 확인."
+      ],
+      "reviewedAt": "2026-12-27T03:19:31+09:00"
+    },
+    {
+      "route": "/blog/tennis-racket-weight-choice-pressure-situation",
+      "contentHash": "509af8653c3366132c288ff0c29f63ae59a19b69f712de81fadf4a2b9d1dbb7f",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 10,
+        "intent": 8,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 규칙 5(타이브레이크 7포인트·2포인트 차·서브 순서), 규칙 10(6포인트마다 코트 교대), 규칙 29(25초·90초, 세트 첫 게임 뒤와 타이브레이크 중 연속 진행), 부록 II 규격이 모두 원문과 일치합니다.",
+        "USTA 래리 라우어 박사(2021년 11월 4일)의 네 단계 루틴과 '노란불', 'Breathe and believe'를 원문대로 정리했습니다.",
+        "긴장과 무게 체감의 관계를 공식 자료가 설명하지 않는다고 밝혀 근거 없는 인과 주장을 피했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "NHS 테니스 엘보 단락(통증·진료 기준)",
+          "reason": "NHS는 증상이 심해지는 때를 'lifting or bending your arm, gripping objects, moving your wrist'로 적는데, 본문은 '물건을 들거나'로 옮겨 팔을 들거나 굽힐 때라는 뜻을 바꾸고 '굽힐 때'를 뺐습니다. 진료 시점(자가 관리 2주 이상 후에도 통증이면 GP)은 정확해 진료 판단을 바꾸지는 않으므로 거부 사유는 아닙니다.",
+          "fix": "'팔을 들어 올리거나 굽힐 때, 물건을 쥘 때, 손목을 움직일 때 심해질 수 있다'로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "경기 전에 끝낼 장비 준비",
+          "reason": "예비 라켓을 '비슷하게 맞추라'는 항목에 무엇을 어떤 순서로 맞추는지 링크나 방법이 없습니다.",
+          "fix": "equipment-setup의 완성 무게 측정 순서로 링크하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "포인트 사이에 할 일",
+          "reason": "USTA 루틴의 구체 동작(스트링 보기, 공 튀기기 횟수 등)을 줄여 옮겨 실제 적용 예가 얇습니다.",
+          "fix": "Respond·Ready 단계의 원문 동작 예를 한 줄씩 추가하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 2,
+          "location": "전체",
+          "reason": "'라켓 무게' 시리즈 글이지만 본문 대부분이 타이브레이크 규칙과 멘탈 루틴이고 무게 관련 내용은 장비 준비 표에 한정되어, 무게 선택을 찾는 독자 의도와 거리가 있습니다.",
+          "fix": "타이브레이크에서 무게 체감이 문제였을 때 경기 뒤 무엇을 기록·비교할지(무게 관련 칸)를 본문에서 더 구체화하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "규칙 5 타이브레이크",
+            "규칙 10 6포인트마다 교대",
+            "규칙 29 25초·90초·연속 진행",
+            "규칙 4 사례 4·5",
+            "부록 II 규격, 무게 규정 없음"
+          ]
+        },
+        {
+          "id": "routine",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/green-light--yellow-light--routines-to-succeed-on-the-tennis-cou.html",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "저자 Dr. Larry Lauer, 2021-11-04",
+            "Respond·Recover·Refocus·Ready",
+            "노란불, Breathe and believe"
+          ]
+        },
+        {
+          "id": "serve",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--develop-a-serve-ritual.html",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "서브 루틴은 시간과 집중을 찾게 함, 점수와 관계없이 습관화"
+          ]
+        },
+        {
+          "id": "head",
+          "url": "https://www.head.com/en_US/rs/stories/how-to-choose-a-tennis-racquet-in-10-steps",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "무게 더하기 가능·줄이기 거의 불가능"
+          ]
+        },
+        {
+          "id": "wilson",
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "밸런스·무게 표기 기준"
+          ]
+        },
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "주된 증상",
+            "악화 활동 줄이기",
+            "자가 관리 2주 이상 후에도 통증이면 GP"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "NHS 진료 기준 문장(자가 관리 2주 이상 후에도 통증이면 GP)은 NHS 원문과 의미가 같고 좁히지 않았습니다. NHS 페이지에는 응급·111 기준이 없어 빠진 응급 목록도 없습니다.",
+        "USTA 서브 루틴 글(저자 Ben Zaiser)은 게시일이 페이지에 없습니다. 참고 자료에 날짜를 붙이지 않은 것은 맞습니다.",
+        "내부 링크 record-metrics, /utility/tiebreak-pressure-simulator 존재 확인."
+      ],
+      "reviewedAt": "2026-12-27T03:19:31+09:00"
+    },
+    {
+      "route": "/blog/tennis-racket-weight-choice-record-metrics",
+      "contentHash": "68e95c5a47afbb234221807dc5151c6f997f347f5e060ba74f5efb1c9822d527",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "스펙 한 줄과 세션 기록 다섯 칸을 나눈 서식이 명확하고, 밸런스 단위를 서로 환산하지 말라는 주의가 원문 단위 차이와 맞습니다.",
+        "Wilson 포인트(0에 가까울수록 고른 배분), HEAD mm 구분과 스윙웨이트 270~340을 정확히 옮겼습니다.",
+        "기록이 원인을 밝혀 주지 않는다고 분명히 하고 검증된 측정 도구가 아님을 먼저 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "NHS 테니스 엘보 단락(통증·진료 기준)",
+          "reason": "NHS는 증상이 심해지는 때를 'lifting or bending your arm, gripping objects, moving your wrist'로 적는데, 본문은 '물건을 들거나'로 옮겨 팔을 들거나 굽힐 때라는 뜻을 바꾸고 '굽힐 때'를 뺐습니다. 진료 시점(자가 관리 2주 이상 후에도 통증이면 GP)은 정확해 진료 판단을 바꾸지는 않으므로 거부 사유는 아닙니다.",
+          "fix": "'팔을 들어 올리거나 굽힐 때, 물건을 쥘 때, 손목을 움직일 때 심해질 수 있다'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "USTA PD와 제조사 가이드의 작성일 없음이 표시되지 않았습니다.",
+          "fix": "'작성일 표기 없음, 2026-12-26 확인'을 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "2단계 표",
+          "reason": "'같은 조건 테스트' 칸이 예시 하나뿐이라 혼자 치는 사람이나 복식 위주 동호인이 무엇을 고를지 막연합니다.",
+          "fix": "혼자(벽치기)·복식용 예시를 하나씩 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3단계: 기록 읽는 법",
+          "reason": "'추세만 본다'고 하지만 추세를 어떻게 보는지(몇 회 평균 등) 편집부 기준이 없습니다.",
+          "fix": "예: '최근 3회 평균과 이전 3회 평균 비교' 같은 편집부 제안을 적으세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "1단계",
+          "reason": "스펙 설명이 monthly-review 점검 1과 거의 같습니다.",
+          "fix": "한쪽 글에만 상세히 두고 다른 쪽은 링크하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "head",
+          "url": "https://www.head.com/en_US/rs/stories/how-to-choose-a-tennis-racquet-in-10-steps",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "스트링 없이 표기",
+            "밸런스 330/350mm",
+            "스윙웨이트 270~340"
+          ]
+        },
+        {
+          "id": "wilson",
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "9~12온스 스트링 포함",
+            "밸런스 포인트, 0에 가까우면 고른 배분",
+            "너무 무거우면 팔·어깨 불편 가능"
+          ]
+        },
+        {
+          "id": "ustapd",
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/116192_Technique_Racket_Selection/",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "회전 저항은 질량보다 분포에 좌우"
+          ]
+        },
+        {
+          "id": "nhs",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-27T03:19:31+09:00",
+          "claims": [
+            "주된 증상",
+            "악화 활동 줄이기",
+            "자가 관리 2주 이상 후에도 통증이면 GP"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "NHS 진료 기준 문장(자가 관리 2주 이상 후에도 통증이면 GP)은 NHS 원문과 의미가 같고 좁히지 않았습니다. NHS 페이지에는 응급·111 기준이 없어 빠진 응급 목록도 없습니다.",
+        "내부 링크 monthly-review, /utility/rally-consistency-tracker, /utility/match-recorder 존재 확인."
+      ],
+      "reviewedAt": "2026-12-27T03:19:31+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-27T03:19:31+09:00",
+  "postReviewEdits": []
+}
