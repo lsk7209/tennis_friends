@@ -2132,84 +2132,11 @@ export const BLOG_CONTENT_PART1: Record<string, BlogContentEntry> = {
     ]
   },
   "tennis-racket-selection-guide": {
-    summary: "라켓 선택은 당신의 테니스 인생을 좌우하는 가장 중요한 결정입니다. 단순한 브랜드 선호도를 넘어 무게, 밸런스, 헤드 사이즈, 스트링 패턴, 그리고 프레임 강성(RA)까지, 나에게 딱 맞는 '인생 라켓'을 찾기 위한 5가지 핵심 지표를 완벽 분석합니다.",
-    highlight: "비싼 라켓이 무조건 좋은 것은 아닙니다. 자신의 스윙 속도와 근력에 맞는 '물리적 스펙'이 가장 중요합니다. 초보자가 흔히 하는 실수인 '프로 선수 모델 무작위 추종'을 방지하고, 체형별/스타일별 최적의 라켓 가이드라인을 제시합니다.",
-    tags: ["테니스 라켓 추천", "테니스 장비 가이드", "라켓 스펙 분석", "초보자 테니스 라켓", "윌슨 바볼랏 요넥스 비교", "테니스 스트링 패턴"],
-    content: `
-      <h2>나에게 맞는 라켓을 찾는 과학적인 접근법</h2>
-      <p>많은 동호인들이 페더러의 '프로 스태프'나 나달의 '퓨어 에어로'를 동경하며 구매합니다. 하지만 프로 선수들의 라켓은 일반인이 다루기에 너무 무겁고 딱딱하며, 스위트 스폿이 좁아 오히려 실력 향상을 저해하고 부상을 유발할 수 있습니다. 진정한 실력 향상을 원한다면 자신의 신체 조건과 플레이 스타일에 맞는 '맞춤형 스펙'을 이해해야 합니다.</p>
-
-      <h3>1. 무게(Static Weight): 스윙 스피드와 안정성의 균형</h3>
-      <p>라켓의 무게는 파워와 안정성에 가장 큰 영향을 미칩니다. 너무 가벼우면 상대의 강한 공에 밀리고, 너무 무거우면 스윙 스피드가 떨어져 정타를 맞히기 힘듭니다.</p>
-      <ul>
-        <li><strong>남성 입문/초급:</strong> 290g ~ 300g (언스트렁 기준)</li>
-        <li><strong>여성 입문/초급:</strong> 260g ~ 275g</li>
-        <li><strong>상급자/동호회 선수급:</strong> 310g 이상</li>
-      </ul>
-
-      <h3>2. 밸런스(Balance Point): 조작성인가, 파워인가</h3>
-      <p>무게 중심이 어디에 있느냐에 따라 체감 무게가 완전히 달라집니다.</p>
-      <ul>
-        <li><strong>헤드 라이트(Head Light):</strong> 무게 중심이 손잡이 쪽에 있어 발리나 빠른 스윙 조작에 유리합니다. 주로 무거운 라켓(305g 이상)에서 많이 채택됩니다.</li>
-        <li><strong>헤드 헤비(Head Heavy):</strong> 무게 중심이 헤드 쪽에 있어 가벼운 라켓으로도 강력한 파워를 낼 수 있게 도와줍니다. 주로 경량 라켓에서 보입니다.</li>
-      </ul>
-
-      <div class="highlight-box">
-        <div class="highlight-box-title">⚖️ 스윙 웨이트(Swing Weight)의 중요성</div>
-        <p>실제로 우리가 휘두를 때 느끼는 무게는 고정 무게가 아닌 '스윙 웨이트'입니다. 같은 300g이라도 밸런스가 헤드 쪽으로 쏠려 있다면 훨씬 무겁게 느껴집니다. 구매 전 반드시 시타를 해봐야 하는 이유입니다.</p>
-      </div>
-
-      <h3>3. 스트링 패턴(String Pattern): 스핀 vs 컨트롤</h3>
-      <p>가로줄과 세로줄의 개수에 따라 샷의 성질이 변합니다.</p>
-      <ul>
-        <li><strong>오픈 패턴 (16x19):</strong> 줄 간격이 넓어 공을 더 많이 파고들 수 있어 <strong>탑스핀</strong>을 걸기에 유리합니다.</li>
-        <li><strong>덴스 패턴 (18x20):</strong> 줄 간격이 촘촘하여 면의 안정성이 높고 <strong>정교한 컨트롤</strong>이 가능합니다. 초보자에게는 오픈 패턴을 강력히 권장합니다.</li>
-      </ul>
-
-      <h3>4. 프레임 강성(RA Rating)과 빔 두께</h3>
-      <p>프레임이 얼마나 딱딱한지를 나타내는 RA 수치는 타구감에 직접적인 영향을 줍니다. RA 수치가 높을(70이상)수록 반발력이 좋고 파워가 강하지만 팔에 오는 충격이 큽니다. 반면 낮을(60이하)수록 부드러운 타구감과 뛰어난 컨트롤을 제공합니다.</p>
-
-      <h3>5. 그립 사이즈 선택: '검지 손가락' 법칙</h3>
-      <p>그립을 잡았을 때 약손가락 끝과 손바닥 사이에 <strong>검지 손가락 하나</strong>가 들어갈 정도의 공간이 있는 것이 가장 적당합니다. 너무 작으면 손목에 무리가 가고, 너무 크면 라켓이 손 안에서 돌게 됩니다.</p>
-
-      <div class="highlight-box">
-        <div class="highlight-box-title">브랜드별 특징 한눈에 보기</div>
-        <ul>
-          <li><strong>Wilson (윌슨):</strong> 클래식한 손맛과 뛰어난 컨트롤 (Blade, Pro Staff)</li>
-          <li><strong>Babolat (바볼랏):</strong> 압도적인 파워와 스핀 (Pure Drive, Pure Aero)</li>
-          <li><strong>Yonex (요넥스):</strong> 독자적인 '아이소메트릭' 헤드로 넓은 스위트 스폿 제공 (Ezone, Vcore)</li>
-        </ul>
-      </div>
-
-      <h2>결론: 당신의 실력을 끌어올려 줄 파트너</h2>
-      <p>완벽한 라켓이란 가격표가 붙은 것이 아니라, 당신의 스윙 루틴을 가장 잘 이해해주는 도구입니다. 위의 5가지 지표를 바탕으로 2~3종류의 데모 라켓을 시타해보세요. 공이 라켓 면에 닿는 그 찰나의 순간, "아, 이거다!" 싶은 느낌이 온다면 그것이 바로 당신의 인생 라켓입니다.</p>
-    `,
-    faq: [
-      {
-        question: "중고 라켓을 사도 괜찮을까요?",
-        answer: "네, 경제적인 선택입니다. 다만 프레임에 금(Crack)이 갔는지, 그로멧 상태는 양호한지 반드시 확인해야 합니다. 눈에 보이지 않는 피로 골절이 있는 라켓은 탄성이 죽어있을 수 있으니 주의하세요."
-      },
-      {
-        question: "스트링은 얼마나 자주 갈아야 하나요?",
-        answer: "줄이 끊어지지 않더라도 텐션은 계속 떨어집니다. 보통 주 2~3회 테니스를 친다면 3개월에 한 번은 교체하는 것이 타구감 유지와 부상 예방에 좋습니다."
-      },
-      {
-        question: "그립 사이즈 4 1/4와 4 3/8 중 무엇을 고를까요?",
-        answer: "한국 성인 남성 기준으로는 4 1/4(2그립)이 가장 대중적입니다. 손이 정말 크다면 3그립(4 3/8)을 고려하세요. 그립이 약간 작으면 오버그립으로 조절이 가능하지만, 큰 것을 줄이기는 매우 어렵습니다."
-      },
-      {
-        question: "팔꿈치가 아픈데 추천하는 라켓 스펙은?",
-        answer: "프레임이 얇고 부드러운(RA 수치가 낮은) 모델을 고르세요. 윌슨의 '클래시(Clash)' 시리즈가 엘보우 예방으로 매우 유명합니다."
-      },
-      {
-        question: "무거운 라켓을 쓰면 공이 더 세지나요?",
-        answer: "물리적으로는 그렇습니다. 하지만 본인이 감당할 수 없는 무게는 '스윙 스피드'를 떨어뜨려 오히려 구속이 줄어듭니다. 스윙 스피드를 유지할 수 있는 선에서 가장 무거운 무게를 선택하는 것이 이상적입니다."
-      },
-      {
-        question: "헤드 사이즈 98sq와 100sq 차이가 큰가요?",
-        answer: "수치상으론 작아 보이지만 임팩트 시 느껴지는 스위트 스폿의 크기는 꽤 차이 납니다. 100sq는 비교적 편안한 테니스를, 98sq는 좀 더 정교한 타구에 집중하는 분들에게 적합합니다."
-      }
-    ]
+    summary: "무게, 헤드 크기, 길이, 밸런스, 그립 사이즈, 줄 패턴이 각각 어떤 방향으로 영향을 주는지 USTA·Wilson·LTA·ITF 자료로 정리하고, 한 번에 한 가지만 바꿔 비교하는 기록표를 붙였습니다.",
+    highlight: "사양은 한 번에 한 가지만 바꿔 비교하세요. 퍼센트로 경기력이 달라진다는 식의 수치에는 근거가 없습니다.",
+    tags: ["라켓 선택", "라켓 사양", "밸런스", "헤드 크기", "그립 사이즈"],
+    content: `<div class="article-summary"><p><strong>핵심 요약</strong></p><ul><li>USTA: 헤드가 클수록 실수 여유와 파워, 작을수록 다루기 쉽고 컨트롤 쪽. 가벼우면 다루기 쉽고 무거우면 안정적. 길면 서브 지렛대와 발리 거리, 짧으면 다루기 쉬움.</li><li>Wilson: 헤드 라이트는 다루기 쉽고 헤드 헤비는 기본 파워가 더 실림. 표준 길이 27인치. 상급자용 설명에 촘촘한 줄 패턴과 컨트롤을 연결.</li><li>사양을 고를 때는 한 번에 한 가지만 바꾸고 기록하는 것이 이 글의 제안입니다. 퍼센트로 경기력이 얼마 달라진다는 식의 수치는 근거가 없어 싣지 않았습니다.</li></ul><p>자료는 2026년 12월 26일에 다시 열어 확인했습니다. 비교 기록표와 "한 가지씩 바꾸기" 규칙은 TennisFriends 편집부 의견입니다. 가격과 모델 추천은 다루지 않습니다.</p></div><h2>1. 사양 여섯 가지, 한 표로 보기</h2><p>라켓 사양표에는 숫자가 많지만, 동호인이 고를 때 실제로 영향을 크게 느끼는 것은 몇 가지입니다. 아래 표는 각 사양이 커지거나 작아질 때 어떤 방향으로 달라지는지를 공식 안내에서 옮긴 것입니다. 얼마나 달라지는지는 사람마다 달라서 숫자로 적지 않았습니다.</p><table><caption>라켓 사양별 영향 방향(2026년 12월 26일 확인)</caption><thead><tr><th scope="col">사양</th><th scope="col">한쪽으로 가면</th><th scope="col">반대쪽으로 가면</th><th scope="col">출처</th></tr></thead><tbody><tr><th scope="row">헤드 크기</th><td>크면: 실수 여유와 파워가 큼</td><td>작으면: 다루기 쉽고 컨트롤 쪽</td><td>USTA</td></tr><tr><th scope="row">무게</th><td>무거우면: 더 안정적</td><td>가벼우면: 다루기 쉬움</td><td>USTA</td></tr><tr><th scope="row">길이</th><td>길면: 서브 지렛대, 발리에서 닿는 거리</td><td>짧으면: 다루기 쉬움</td><td>USTA, Wilson(표준 27인치, 연장형 27.25~27.5인치)</td></tr><tr><th scope="row">밸런스</th><td>헤드 헤비: 기본 파워가 더 실림</td><td>헤드 라이트: 다루기 쉬움</td><td>Wilson</td></tr><tr><th scope="row">그립 사이즈</th><td>크면: 검지 검사에서 공간이 너무 넓음</td><td>작으면: 공간이 없음</td><td>LTA</td></tr><tr><th scope="row">줄 패턴</th><td>촘촘하면: Wilson은 상급자용 컨트롤 라켓 설명에 촘촘한 패턴을 연결</td><td>성기면: 이 글에서 확인한 공식 자료에 직접 설명 없음</td><td>Wilson, ITF</td></tr></tbody></table><h2>2. 무게와 헤드 크기</h2><p><a href="https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html" target="_blank" rel="noopener noreferrer">USTA 안내</a>(TENNIS Magazine 제공, 2017년 6월 5일 게시)는 무게를 보통 온스로 표시하고, 가벼운 라켓은 다루기 쉽고 무거운 라켓은 안정적이라고 설명합니다. 입문자에게는 9.5~11온스(편집부 환산 약 269~312g)를, 힘이 좋거나 운동 경험이 많으면 무거운 쪽을 권합니다. 헤드 크기는 줄이 있는 면적으로, 입문자에게 100~115제곱인치를 권하면서 협응력이 좋거나 길고 부드러운 스윙을 만들고 싶은 사람은 작은 쪽을 고려하라고 합니다.</p><p><a href="https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson 안내</a>는 성인 라켓 대부분이 줄을 맨 상태로 9~12온스(약 255~340g)이고, 106제곱인치 미만을 미드·미드플러스, 106제곱인치 이상을 오버사이즈로 나눕니다. 실력별 시작 범위를 어떻게 쓰는지는 <a href="/blog/tennis-racket-recommendation-guide-2026">2026년 테니스 라켓 고르는 순서</a>에 따로 정리했습니다.</p><h2>3. 밸런스와 길이</h2><p>밸런스는 라켓 무게가 헤드 쪽에 쏠렸는지 손잡이 쪽에 쏠렸는지를 말합니다. Wilson 안내는 밸런스 숫자가 음수면 헤드 라이트, 양수면 헤드 헤비라고 설명하고, 헤드 라이트는 다루기 쉽고 헤드 헤비는 기본 파워가 더 실린다고 적습니다. 제조사마다 밸런스를 밀리미터나 포인트로 다르게 표시할 수 있으니, 비교할 때는 같은 방식의 숫자끼리 보세요.</p><p>길이는 손잡이 끝에서 헤드 끝까지입니다. Wilson은 표준을 27인치(약 68.6cm), 연장형을 27.25~27.5인치로 설명하고, USTA는 자신의 강점과 약점을 알기 전까지는 표준 27인치를 쓰라고 권합니다. <a href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf" target="_blank" rel="noopener noreferrer">ITF 2026 테니스 규칙</a> 부록 II는 라켓 전체 길이가 73.7cm(29.0인치)를 넘지 못하게 정합니다.</p><h2>4. 그립 사이즈와 줄 패턴</h2><p><a href="https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips" target="_blank" rel="noopener noreferrer">LTA 안내</a>는 손가락을 붙여 편 상태에서 손바닥 아래 주름부터 약지 끝까지 재는 방법과, 라켓을 쥐고 손가락 끝과 손바닥 사이에 검지가 들어갈 공간을 보는 방법을 소개합니다. 두 사이즈 사이면 작은 쪽을 고르고, 나중에 오버그립으로 조금 키울 수 있다고 설명합니다. 자세한 표는 <a href="/blog/grip-size-check-guide">그립 사이즈 확인법</a>에 있습니다.</p><p>줄 패턴은 세로줄과 가로줄의 개수입니다. ITF 규칙 부록 II는 줄이 교차하며 번갈아 엮인 하나의 패턴이어야 하고, 대체로 고르며 가운데가 다른 곳보다 성기면 안 된다고 정합니다. 성긴 패턴과 촘촘한 패턴이 스핀이나 컨트롤에 얼마나 차이를 주는지는 이 글에서 확인한 공식 자료로는 수치로 말할 수 없어서, 시타 기록으로 직접 비교하기를 권합니다.</p><h2>5. 라켓과 줄은 따로 바꿔 본다</h2><p>라켓을 바꾸면서 줄과 텐션까지 한꺼번에 바꾸면 무엇 때문에 느낌이 달라졌는지 알기 어렵습니다. <a href="https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson의 텐션 안내</a>는 텐션이 높을수록 컨트롤, 느슨할수록 파워 쪽이라고 설명하고, 재질별 출발 범위를 제시합니다. 줄 이야기는 <a href="/blog/tennis-string-guide">테니스 스트링 가이드</a>에서 이어 보세요.</p><h2>6. 한 번에 한 가지만 바꾸는 비교 기록</h2><p>편집부가 권하는 비교 방법은 지금 쓰는 라켓을 기준으로 두고, 후보 라켓이 기준과 어떤 사양에서 다른지 먼저 적는 것입니다. 다른 사양이 하나일수록 느낌의 차이를 그 사양 탓으로 읽기 쉽습니다.</p><table><caption>사양 비교 기록표(빈칸은 직접 적기)</caption><thead><tr><th scope="col">항목</th><th scope="col">지금 라켓</th><th scope="col">후보 라켓</th><th scope="col">친 뒤 느낌</th></tr></thead><tbody><tr><th scope="row">헤드 크기</th><td></td><td></td><td></td></tr><tr><th scope="row">무게(줄 포함 여부)</th><td></td><td></td><td></td></tr><tr><th scope="row">밸런스 표시</th><td></td><td></td><td></td></tr><tr><th scope="row">길이</th><td></td><td></td><td></td></tr><tr><th scope="row">그립 사이즈</th><td></td><td></td><td></td></tr><tr><th scope="row">줄 패턴·줄·텐션</th><td></td><td></td><td></td></tr><tr><th scope="row">팔 상태</th><td></td><td></td><td>치는 중·다음 날</td></tr></tbody></table><p>읽는 법(편집부 의견): 준비 자세로 돌아오기가 늦었다면 무게와 밸런스 칸을, 빗맞은 공이 많았다면 헤드 크기 칸을, 손에서 라켓이 돌았다면 그립 칸을 먼저 봅니다. 팔 상태 칸에 불편함이 있으면 그 후보는 보류합니다.</p><h2>7. 통증이 있을 때</h2><p>치는 중 팔꿈치, 손목, 어깨에 통증이 생기면 그날은 멈춥니다. <a href="https://www.nhs.uk/conditions/tennis-elbow" target="_blank" rel="noopener noreferrer">NHS의 테니스 엘보 안내</a>는 통증을 악화시키는 활동을 피하거나 줄이고, 쉬고 자가 관리를 해도 2주 넘게 통증이 남으면 GP(일차 진료 의사)를 만나라고 안내합니다. 라켓 사양을 바꾸는 것은 치료가 아니니, 아픈 동안의 장비 선택은 진료와 함께 상담하세요.</p><h2>참고한 자료</h2><ul><li><a href="https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html" target="_blank" rel="noopener noreferrer">USTA, How does a racquet's size affect my strokes?</a> — 헤드 크기·무게·길이의 효과와 입문자 범위(TENNIS Magazine 제공, 2017년 6월 5일).</li><li><a href="https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson, How to Choose a Tennis Racket</a> — 헤드 크기 구분, 성인 무게 범위, 밸런스 표시, 길이, 상급자용 촘촘한 패턴.</li><li><a href="https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips" target="_blank" rel="noopener noreferrer">LTA, Understanding tennis racket grip sizes and overgrips</a> — 그립 재는 법, 사이즈 사이일 때, 오버그립.</li><li><a href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf" target="_blank" rel="noopener noreferrer">ITF, 2026 Rules of Tennis</a> — 부록 II 라켓 크기 상한과 줄 패턴 요건.</li><li><a href="https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson, What String Tension Should I Use in My Tennis Racket?</a> — 텐션과 파워·컨트롤(2024년 5월 9일 갱신 표시).</li><li><a href="https://www.nhs.uk/conditions/tennis-elbow" target="_blank" rel="noopener noreferrer">NHS, Tennis elbow</a> — 자가 관리와 진료 시점.</li></ul><p>모든 자료는 2026년 12월 26일에 확인했습니다. 온스→그램, 인치→센티미터 환산과 비교 기록표, 읽는 법은 편집부가 만든 것입니다.</p><h2>자주 묻는 질문</h2><details><summary>라켓 무게는 어떻게 고르나요?</summary><p>USTA는 가벼운 라켓이 다루기 쉽고 무거운 라켓이 안정적이라고 설명하며, 입문자에게 9.5~11온스(약 269~312g)를 제시합니다. 지금 라켓과 비교해 한 가지씩 바꿔 쳐 보는 것을 권합니다.</p></details><details><summary>헤드 라이트와 헤드 헤비는 무엇이 다른가요?</summary><p>Wilson은 헤드 라이트가 다루기 쉽고 헤드 헤비는 기본 파워가 더 실린다고 설명합니다. 밸런스 표시 방식은 제조사마다 다를 수 있으니 같은 방식끼리 비교하세요.</p></details><details><summary>16x19와 18x20 패턴 중 무엇을 골라야 하나요?</summary><p>이 글에서 확인한 공식 자료로는 두 패턴의 차이를 수치로 말할 수 없습니다. Wilson은 상급자용 컨트롤 라켓 설명에 촘촘한 패턴을 연결합니다. 두 패턴을 같은 조건에서 쳐 보고 기록해 비교하세요.</p></details><details><summary>계절이나 지역에 따라 텐션을 바꿔야 하나요?</summary><p>그렇게 정해진 공식 기준은 확인하지 못해, 이 글에서는 지역별·계절별 텐션 수치를 싣지 않습니다. 공 길이가 달라졌다고 느끼면 기록을 보고 한 번에 1~2lbs씩 조정해 보는 정도를 권합니다(편집부 의견).</p></details>`,
+    faq: [{"question": "라켓 무게는 어떻게 고르나요?", "answer": "USTA는 가벼운 라켓이 다루기 쉽고 무거운 라켓이 안정적이라고 설명하며, 입문자에게 9.5~11온스(약 269~312g)를 제시합니다. 지금 라켓과 비교해 한 가지씩 바꿔 쳐 보는 것을 권합니다."}, {"question": "헤드 라이트와 헤드 헤비는 무엇이 다른가요?", "answer": "Wilson은 헤드 라이트가 다루기 쉽고 헤드 헤비는 기본 파워가 더 실린다고 설명합니다. 밸런스 표시 방식은 제조사마다 다를 수 있으니 같은 방식끼리 비교하세요."}, {"question": "16x19와 18x20 패턴 중 무엇을 골라야 하나요?", "answer": "이 글에서 확인한 공식 자료로는 두 패턴의 차이를 수치로 말할 수 없습니다. Wilson은 상급자용 컨트롤 라켓 설명에 촘촘한 패턴을 연결합니다. 두 패턴을 같은 조건에서 쳐 보고 기록해 비교하세요."}, {"question": "계절이나 지역에 따라 텐션을 바꿔야 하나요?", "answer": "그렇게 정해진 공식 기준은 확인하지 못해, 이 글에서는 지역별·계절별 텐션 수치를 싣지 않습니다. 공 길이가 달라졌다고 느끼면 기록을 보고 한 번에 1~2lbs씩 조정해 보는 정도를 권합니다(편집부 의견)."}],
   },
   "tennis-serve-speed-science": {
     summary: "테니스 서브 속도를 올리고 싶다면 팔에 들어간 힘부터 빼는 법을 배워야 합니다. 운동사슬(Kinetic Chain) 이론을 바탕으로 다리에서 시작해 코어를 거쳐 라켓 끝으로 전달되는 파워 매커니즘을 과학적으로 분석합니다. 지면 반발력을 어떻게 손목의 내전(Pronation)까지 연결하여 시속 200km의 벽을 넘을 수 있는지 상세히 가이드합니다.",
@@ -2635,46 +2562,11 @@ export const BLOG_CONTENT_PART1: Record<string, BlogContentEntry> = {
     ]
   },
   "tennis-racket-recommendation-guide-2026": {
-    summary: "2026년 테니스 라켓 추천 가이드 — 초보자부터 상급자까지 BEST 5 - 테니스 실력 향상을 위한 전문 가이드입니다.",
-    highlight: "2026년 테니스 라켓 추천 가이드 — 초보자부터 상급자까지 BEST 5 | 핵심 포인트를 정리했습니다.",
-    tags: ["테니스 장비","테니스","라켓 추천","장비","2026","가이드","실력 향상"],
-    content: `
-      <h2>2026년 테니스 라켓 추천 가이드 — 초보자부터 상급자까지 BEST 5</h2>
-      <p>2026년 최신 테니스 라켓 트렌드와 추천 모델 TOP 5를 소개합니다. 윌슨 블레이드 v9, 요넥스 이존, 바볼랏 퓨어드라이브 등 인기 라켓 비교 분석.</p>
-
-      <div class="highlight-box">
-        <div class="highlight-box-title">🎾 핵심 포인트</div>
-        <p>이 글에서는 테니스 장비 분야의 핵심 내용을 다룹니다. 초보자부터 중급자까지 실전에서 바로 활용할 수 있는 팁과 전략을 제공합니다.</p>
-      </div>
-
-      <h3>1. 기본 개념과 원리</h3>
-      <p>테니스 장비에서 가장 중요한 것은 올바른 기본기입니다. 많은 동호인들이 간과하는 부분이지만, 기초가 탄탄해야 실전에서 안정적인 퍼포먼스를 낼 수 있습니다. 특히 일관성과 정확도를 높이려면 반복 훈련이 필수적입니다.</p>
-      <ul>
-        <li><strong>올바른 자세와 폼:</strong> 기본 자세를 점검하고, 몸의 회전과 밸런스를 최적화합니다.</li>
-        <li><strong>리듬과 타이밍:</strong> 일정한 리듬을 유지하면서 정확한 타이밍에 임팩트를 맞추는 연습이 중요합니다.</li>
-        <li><strong>반복 훈련의 힘:</strong> 매일 15-20분의 집중 훈련이 주 1회 2시간 훈련보다 효과적입니다.</li>
-      </ul>
-
-      <h3>2. 실전 적용 전략</h3>
-      <p>이론을 알고 있더라도 실전에서 적용하는 것은 다른 문제입니다. 경기 상황에 맞는 판단력을 기르기 위해서는 다양한 상황별 시뮬레이션 훈련이 필요합니다. 파트너와 함께 연습하면서 실전 감각을 키우는 것을 추천합니다.</p>
-
-      <h3>3. 흔한 실수와 교정법</h3>
-      <p>많은 동호인들이 공통적으로 하는 실수가 있습니다. 이를 인식하고 교정하는 것만으로도 큰 실력 향상을 기대할 수 있습니다. 특히 그립 압력, 시선 처리, 체중 이동에서 개선 여지가 많습니다.</p>
-
-      <div class="highlight-box">
-        <div class="highlight-box-title">💡 TennisFriends 추천</div>
-        <p>TennisFriends의 다양한 분석 도구를 활용하면 나의 현재 수준을 객관적으로 파악하고, 맞춤형 개선 방향을 찾을 수 있습니다. NTRP 테스트와 플레이 스타일 진단을 함께 활용해보세요.</p>
-      </div>
-
-      <h2>마무리</h2>
-      <p>테니스는 꾸준한 노력과 올바른 방향이 만나야 성장합니다. 이 가이드의 핵심 내용을 실전에 적용하면서 단계적으로 실력을 높여가세요. TennisFriends가 여러분의 테니스 여정을 응원합니다.</p>
-    `,
-    faq: [
-      { question: "테니스 장비에서 가장 중요한 포인트는?", answer: "올바른 기본기와 일관된 반복 훈련이 핵심입니다. 기초가 탄탄해야 실전에서 안정적인 경기력을 발휘할 수 있습니다." },
-      { question: "초보자도 이 가이드를 따라할 수 있나요?", answer: "네, 이 가이드는 초보자부터 중급자까지 모든 레벨의 동호인을 위해 작성되었습니다. 단계별로 따라하시면 됩니다." },
-      { question: "실력 향상까지 얼마나 걸리나요?", answer: "개인차가 있지만, 꾸준히 주 2-3회 연습하면 약 4-8주 내에 눈에 띄는 변화를 느낄 수 있습니다." },
-      { question: "혼자서도 연습할 수 있나요?", answer: "벽치기 연습, 서브 연습, 풋워크 드릴 등 혼자서도 할 수 있는 훈련이 많습니다. TennisFriends의 연습 드릴 생성기를 활용해보세요." }
-    ]
+    summary: "2026년 모델 순위 대신 USTA·Wilson이 제시한 실력별 헤드 크기·무게·길이 범위로 후보를 좁히고, LTA 방식으로 그립을 맞춘 뒤 시타 기록표로 결정하는 순서를 정리했습니다.",
+    highlight: "베스트 모델 목록보다 내 실력 범위와 시타 기록이 정확합니다. 팔 상태 칸에 불편함이 적힌 후보는 보류하세요.",
+    tags: ["라켓 추천", "라켓 고르기", "입문자 라켓", "시타", "그립 사이즈"],
+    content: `<div class="article-summary"><p><strong>핵심 요약</strong></p><ul><li>이 글은 "2026년 BEST 모델"을 고르지 않습니다. 같은 이름의 라켓도 연식마다 사양이 바뀌고, 사람마다 맞는 라켓이 달라서입니다.</li><li>후보를 좁히는 출발점: USTA는 입문자에게 헤드 100~115제곱인치, 무게 9.5~11온스, 표준 27인치 길이를, Wilson은 입문 105~110, 중급 100~105, 상급 95~100제곱인치를 제시합니다.</li><li>그립은 LTA의 자 측정·검지 검사로 확인하고, LTA 안내대로 두 사이즈 사이면 작은 쪽을 고릅니다. 마지막 결정은 시타 기록으로 합니다.</li></ul><p>수치는 2026년 12월 26일에 다시 연 USTA·Wilson·LTA·ITF 자료 기준입니다. 그램·센티미터 환산값과 시타 기록표, 결정 규칙은 TennisFriends 편집부가 만든 것입니다. 가격은 다루지 않습니다.</p></div><h2>1. 왜 모델 순위를 싣지 않나</h2><p>라켓 추천 글은 대개 "올해의 베스트 5"로 시작합니다. 하지만 같은 모델 이름이라도 새 버전이 나오면 사양이 바뀔 수 있어서, 작년 글의 숫자를 올해 제품에 그대로 적용하기 어렵습니다. 또 누군가에게 편한 라켓이 다른 사람에게는 무겁거나 가볍습니다.</p><p>그래서 이 글은 순서를 드립니다. 실력에 맞는 범위로 후보를 좁히고, 그립을 맞추고, 실제로 쳐 보고 기록한 뒤 결정합니다. 마음에 둔 모델이 있다면 그 모델의 2026년 판 사양을 제조사 공식 페이지에서 직접 확인하세요.</p><h2>2. 실력별 시작 범위로 후보 좁히기</h2><table><caption>실력별 라켓 시작 범위(출처별, 2026년 12월 26일 확인)</caption><thead><tr><th scope="col">항목</th><th scope="col">USTA(입문자)</th><th scope="col">Wilson(실력별)</th><th scope="col">편집부 환산</th></tr></thead><tbody><tr><th scope="row">헤드 크기</th><td>100~115제곱인치</td><td>입문 105~110, 중급 100~105, 상급 95~100제곱인치</td><td>100제곱인치는 약 645제곱센티미터</td></tr><tr><th scope="row">무게</th><td>9.5~11온스(힘이 좋거나 운동 경험이 많으면 무거운 쪽)</td><td>성인 라켓 대부분 줄을 맨 상태로 9~12온스</td><td>9.5~11온스는 약 269~312g, 9~12온스는 약 255~340g</td></tr><tr><th scope="row">길이</th><td>강점과 약점을 알기 전까지는 표준 27인치</td><td>표준 27인치, 연장형 27.25~27.5인치</td><td>27인치는 약 68.6cm</td></tr></tbody></table><p><a href="https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html" target="_blank" rel="noopener noreferrer">USTA 안내</a>(TENNIS Magazine 제공, 2017년 6월 5일 게시)는 헤드가 작을수록 다루기 쉽고 컨트롤 쪽이며, 클수록 실수 여유와 파워가 크다고 설명합니다. 가벼운 라켓은 다루기 쉽고 무거운 라켓은 안정적이며, 긴 라켓은 서브에서 지렛대 효과와 발리에서 닿는 거리가 늘지만 짧은 라켓이 더 다루기 쉽다고 적습니다. <a href="https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson 안내</a>는 입문자에게 가볍고 헤드가 큰 라켓으로 시작하라고 권합니다.</p><p>표의 범위는 출발점입니다. 범위 안에서 후보를 두세 자루로 줄인 뒤 다음 단계로 넘어가세요. 실력 단계가 애매하다면 낮은 단계의 범위부터 시작하는 편이 무리가 적다는 것이 편집부 의견입니다.</p><h2>3. 그립 사이즈 먼저 맞추기</h2><p><a href="https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips" target="_blank" rel="noopener noreferrer">LTA의 그립 사이즈 안내</a>는 두 가지 확인법을 소개합니다. 자 측정은 손가락을 붙여 편 상태에서 손바닥 아래쪽 주름부터 약지 끝까지 잽니다. 검지 검사는 라켓을 쥐었을 때 손가락 끝과 손바닥 사이에 검지가 들어갈 공간이 있는지 봅니다. 공간이 너무 넓으면 그립이 크고, 없으면 작은 것입니다.</p><p>LTA는 측정값이 두 사이즈 사이라면 작은 쪽을 고르고 나중에 오버그립을 감아 조금 키울 수 있다고 설명합니다. Wilson도 재는 법이 확실하지 않으면 약간 작은 쪽을 고르라고 안내합니다. 사이즈 표와 자세한 재는 법은 <a href="/blog/grip-size-check-guide">그립 사이즈 확인법</a>과 <a href="/utility/grip-size-checker">그립 사이즈 확인 도구</a>에 정리되어 있습니다.</p><h2>4. 제조사 사양표 읽을 때 확인할 것</h2><ul><li><strong>무게가 줄 포함인지:</strong> Wilson은 성인 라켓 무게를 줄을 맨 상태로 설명합니다. 사양표의 무게가 줄 없는 무게인지 줄 포함 무게인지 확인하고, 비교할 때는 같은 기준끼리 비교합니다.</li><li><strong>밸런스 표시:</strong> Wilson 안내는 밸런스 숫자가 음수면 헤드 라이트, 양수면 헤드 헤비라고 설명하고, 헤드 라이트는 다루기 쉽고 헤드 헤비는 기본 파워가 더 실린다고 적습니다. 제조사마다 표시 방식이 다를 수 있으니 같은 단위인지 봅니다.</li><li><strong>규격:</strong> <a href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf" target="_blank" rel="noopener noreferrer">ITF 2026 테니스 규칙</a> 부록 II는 라켓 전체 길이 73.7cm(29.0인치), 전체 폭 31.7cm(12.5인치), 타구면 길이 39.4cm(15.5인치)·폭 29.2cm(11.5인치)를 넘지 못하게 정합니다. 연장형 라켓을 볼 때 참고할 상한입니다.</li></ul><p>사양 숫자를 메모해 두면 시타 뒤 "왜 이 라켓이 편했는지"를 설명하기 쉬워집니다. 각 사양이 무엇을 바꾸는지는 <a href="/blog/tennis-racket-selection-guide">테니스 라켓 선택 가이드</a>에서 따로 풀었습니다.</p><h2>5. 시타 기록표로 결정하기</h2><p>후보 두세 자루를 같은 날, 같은 공, 같은 코트에서 번갈아 쳐 보는 것이 가장 공정합니다. 아래 표는 편집부가 만든 기록 양식입니다. 점수 대신 짧은 메모를 적으세요.</p><table><caption>후보 라켓 시타 기록표(빈칸은 직접 적기)</caption><thead><tr><th scope="col">확인 장면</th><th scope="col">무엇을 적나</th><th scope="col">후보 A</th><th scope="col">후보 B</th><th scope="col">후보 C</th></tr></thead><tbody><tr><th scope="row">사양 메모</th><td>헤드 크기, 무게(줄 포함 여부), 밸런스, 그립</td><td></td><td></td><td></td></tr><tr><th scope="row">짧은 랠리</th><td>준비 자세로 돌아오기가 편한지</td><td></td><td></td><td></td></tr><tr><th scope="row">베이스라인 랠리</th><td>공이 짧은지 긴지, 빗맞은 공의 느낌</td><td></td><td></td><td></td></tr><tr><th scope="row">서브 10개</th><td>끝까지 휘두르기 무겁지 않은지</td><td></td><td></td><td></td></tr><tr><th scope="row">발리</th><td>빠른 공에 라켓이 제때 올라오는지</td><td></td><td></td><td></td></tr><tr><th scope="row">팔 상태</th><td>치는 중·다음 날 손목·팔꿈치·어깨 불편함</td><td></td><td></td><td></td></tr></tbody></table><p>결정 규칙(편집부 의견): 팔 상태 칸에 불편함이 적힌 후보는 다른 칸이 좋아도 보류합니다. 나머지 후보 중에서는 짧은 랠리와 발리에서 늦지 않은 라켓을 우선하고, 그다음 베이스라인 공 길이를 봅니다. 한 번 쳐 보고 확신이 없으면 다른 날 한 번 더 같은 순서로 비교합니다.</p><p>새 라켓의 줄은 <a href="https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet" target="_blank" rel="noopener noreferrer">Tennis Australia</a> 안내처럼 입문자라면 달려 온 줄로 시작해도 됩니다. 줄 재질과 텐션은 <a href="/blog/tennis-string-guide">테니스 스트링 가이드</a>를 참고하세요.</p><h2>6. 시타 중 통증이 생기면</h2><p>시타 중 팔꿈치, 손목, 어깨에 통증이 생기면 그날 시타는 멈춥니다. <a href="https://www.nhs.uk/conditions/tennis-elbow" target="_blank" rel="noopener noreferrer">NHS의 테니스 엘보 안내</a>는 통증을 악화시키는 활동을 피하거나 줄이고, 쉬고 자가 관리를 해도 2주 넘게 통증이 남으면 GP(일차 진료 의사)를 만나라고 안내합니다. 라켓을 바꾸는 것으로 통증이 해결된다고 기대하지 말고, 아픈 동안의 장비 선택은 진료와 함께 상담하세요.</p><h2>참고한 자료</h2><ul><li><a href="https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html" target="_blank" rel="noopener noreferrer">USTA, How does a racquet's size affect my strokes?</a> — 입문자 헤드 크기·무게·길이, 각 사양의 효과(TENNIS Magazine 제공, 2017년 6월 5일).</li><li><a href="https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson, How to Choose a Tennis Racket</a> — 실력별 헤드 크기, 성인 무게 범위, 밸런스 표시, 길이, 그립 선택.</li><li><a href="https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips" target="_blank" rel="noopener noreferrer">LTA, Understanding tennis racket grip sizes and overgrips</a> — 자 측정·검지 검사, 사이즈 사이일 때, 오버그립.</li><li><a href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf" target="_blank" rel="noopener noreferrer">ITF, 2026 Rules of Tennis</a> — 부록 II 라켓 크기 상한.</li><li><a href="https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet" target="_blank" rel="noopener noreferrer">Tennis Australia, Choosing a tennis racquet</a> — 입문자 기본 줄.</li><li><a href="https://www.nhs.uk/conditions/tennis-elbow" target="_blank" rel="noopener noreferrer">NHS, Tennis elbow</a> — 자가 관리와 진료 시점.</li></ul><p>모든 자료는 2026년 12월 26일에 확인했습니다. 온스→그램(1온스 약 28.35g), 인치→센티미터(1인치 2.54cm) 환산은 편집부가 했습니다.</p><h2>자주 묻는 질문</h2><details><summary>2026년에 가장 좋은 라켓은 무엇인가요?</summary><p>이 글은 순위를 매기지 않습니다. 같은 모델도 연식마다 사양이 바뀔 수 있고 사람마다 맞는 라켓이 다릅니다. 실력별 범위로 후보를 좁힌 뒤 시타 기록으로 고르는 편이 정확합니다.</p></details><details><summary>입문자는 몇 그램 라켓으로 시작하나요?</summary><p>USTA는 입문자에게 9.5~11온스(약 269~312g)를 제시하고, 힘이 좋거나 운동 경험이 많으면 무거운 쪽을 고려하라고 합니다. Wilson은 입문자에게 가벼운 라켓을 권합니다.</p></details><details><summary>헤드 크기는 클수록 좋은가요?</summary><p>USTA는 헤드가 클수록 실수 여유와 파워가 커지고, 작을수록 다루기 쉽고 컨트롤 쪽이라고 설명합니다. Wilson은 입문 105~110, 중급 100~105, 상급 95~100제곱인치를 출발점으로 제시합니다.</p></details><details><summary>그립 사이즈가 두 사이즈 사이면 어떻게 하나요?</summary><p>LTA는 작은 쪽을 고르고 나중에 오버그립을 감아 조금 키우라고 안내합니다. Wilson도 확실하지 않으면 약간 작은 쪽을 권합니다.</p></details>`,
+    faq: [{"question": "2026년에 가장 좋은 라켓은 무엇인가요?", "answer": "이 글은 순위를 매기지 않습니다. 같은 모델도 연식마다 사양이 바뀔 수 있고 사람마다 맞는 라켓이 다릅니다. 실력별 범위로 후보를 좁힌 뒤 시타 기록으로 고르는 편이 정확합니다."}, {"question": "입문자는 몇 그램 라켓으로 시작하나요?", "answer": "USTA는 입문자에게 9.5~11온스(약 269~312g)를 제시하고, 힘이 좋거나 운동 경험이 많으면 무거운 쪽을 고려하라고 합니다. Wilson은 입문자에게 가벼운 라켓을 권합니다."}, {"question": "헤드 크기는 클수록 좋은가요?", "answer": "USTA는 헤드가 클수록 실수 여유와 파워가 커지고, 작을수록 다루기 쉽고 컨트롤 쪽이라고 설명합니다. Wilson은 입문 105~110, 중급 100~105, 상급 95~100제곱인치를 출발점으로 제시합니다."}, {"question": "그립 사이즈가 두 사이즈 사이면 어떻게 하나요?", "answer": "LTA는 작은 쪽을 고르고 나중에 오버그립을 감아 조금 키우라고 안내합니다. Wilson도 확실하지 않으면 약간 작은 쪽을 권합니다."}],
   },
   "tennis-starting-complete-guide": {
     summary: "테니스 시작하기 완벽 가이드 2026 — 비용, 준비물, 레슨, 용어 총정리 - 테니스 실력 향상을 위한 전문 가이드입니다.",
@@ -2719,46 +2611,11 @@ export const BLOG_CONTENT_PART1: Record<string, BlogContentEntry> = {
     ]
   },
   "tennis-string-guide": {
-    summary: "테니스 스트링 완전 가이드 — 폴리 vs 인조쉽 vs 천연쉽 및 텐션 선택법 2026 - 테니스 실력 향상을 위한 전문 가이드입니다.",
-    highlight: "테니스 스트링 완전 가이드 — 폴리 vs 인조쉽 vs 천연쉽 및 텐션 선택법 2026 | 핵심 포인트를 정리했습니다.",
-    tags: ["테니스 장비","테니스","스트링","텐션","장비","가이드","실력 향상"],
-    content: `
-      <h2>테니스 스트링 완전 가이드 — 폴리 vs 인조쉽 vs 천연쉽 및 텐션 선택법 2026</h2>
-      <p>라켓 성능의 50%는 스트링이 결정합니다. 폴리에스터, 인조쉽, 멀티필라멘트, 천연쉽의 장단점을 비교하고 나에게 맞는 텐션 찾는 법을 알려드립니다.</p>
-
-      <div class="highlight-box">
-        <div class="highlight-box-title">🎾 핵심 포인트</div>
-        <p>이 글에서는 테니스 장비 분야의 핵심 내용을 다룹니다. 초보자부터 중급자까지 실전에서 바로 활용할 수 있는 팁과 전략을 제공합니다.</p>
-      </div>
-
-      <h3>1. 기본 개념과 원리</h3>
-      <p>테니스 장비에서 가장 중요한 것은 올바른 기본기입니다. 많은 동호인들이 간과하는 부분이지만, 기초가 탄탄해야 실전에서 안정적인 퍼포먼스를 낼 수 있습니다. 특히 일관성과 정확도를 높이려면 반복 훈련이 필수적입니다.</p>
-      <ul>
-        <li><strong>올바른 자세와 폼:</strong> 기본 자세를 점검하고, 몸의 회전과 밸런스를 최적화합니다.</li>
-        <li><strong>리듬과 타이밍:</strong> 일정한 리듬을 유지하면서 정확한 타이밍에 임팩트를 맞추는 연습이 중요합니다.</li>
-        <li><strong>반복 훈련의 힘:</strong> 매일 15-20분의 집중 훈련이 주 1회 2시간 훈련보다 효과적입니다.</li>
-      </ul>
-
-      <h3>2. 실전 적용 전략</h3>
-      <p>이론을 알고 있더라도 실전에서 적용하는 것은 다른 문제입니다. 경기 상황에 맞는 판단력을 기르기 위해서는 다양한 상황별 시뮬레이션 훈련이 필요합니다. 파트너와 함께 연습하면서 실전 감각을 키우는 것을 추천합니다.</p>
-
-      <h3>3. 흔한 실수와 교정법</h3>
-      <p>많은 동호인들이 공통적으로 하는 실수가 있습니다. 이를 인식하고 교정하는 것만으로도 큰 실력 향상을 기대할 수 있습니다. 특히 그립 압력, 시선 처리, 체중 이동에서 개선 여지가 많습니다.</p>
-
-      <div class="highlight-box">
-        <div class="highlight-box-title">💡 TennisFriends 추천</div>
-        <p>TennisFriends의 다양한 분석 도구를 활용하면 나의 현재 수준을 객관적으로 파악하고, 맞춤형 개선 방향을 찾을 수 있습니다. NTRP 테스트와 플레이 스타일 진단을 함께 활용해보세요.</p>
-      </div>
-
-      <h2>마무리</h2>
-      <p>테니스는 꾸준한 노력과 올바른 방향이 만나야 성장합니다. 이 가이드의 핵심 내용을 실전에 적용하면서 단계적으로 실력을 높여가세요. TennisFriends가 여러분의 테니스 여정을 응원합니다.</p>
-    `,
-    faq: [
-      { question: "테니스 장비에서 가장 중요한 포인트는?", answer: "올바른 기본기와 일관된 반복 훈련이 핵심입니다. 기초가 탄탄해야 실전에서 안정적인 경기력을 발휘할 수 있습니다." },
-      { question: "초보자도 이 가이드를 따라할 수 있나요?", answer: "네, 이 가이드는 초보자부터 중급자까지 모든 레벨의 동호인을 위해 작성되었습니다. 단계별로 따라하시면 됩니다." },
-      { question: "실력 향상까지 얼마나 걸리나요?", answer: "개인차가 있지만, 꾸준히 주 2-3회 연습하면 약 4-8주 내에 눈에 띄는 변화를 느낄 수 있습니다." },
-      { question: "혼자서도 연습할 수 있나요?", answer: "벽치기 연습, 서브 연습, 풋워크 드릴 등 혼자서도 할 수 있는 훈련이 많습니다. TennisFriends의 연습 드릴 생성기를 활용해보세요." }
-    ]
+    summary: "천연 거트·멀티필라멘트·폴리에스터·나일론의 차이와 Wilson이 제시한 재질별 텐션 출발 범위(나일론·거트 50~60lbs, 하이브리드 46~56lbs, 폴리 44~54lbs)를 제조사 안내와 ITF 규칙으로 정리하고, 내 세팅 기록표를 붙였습니다.",
+    highlight: "텐션은 범위 가운데에서 시작해 한 번에 1~2lbs씩, 한 가지씩만 바꾸고 기록하세요. 팔꿈치 통증은 줄로 해결하지 말고 진료를 받으세요.",
+    tags: ["스트링", "텐션", "스트링 재질", "하이브리드", "라켓 관리"],
+    content: `<div class="article-summary"><p><strong>핵심 요약</strong></p><ul><li>Wilson 안내 기준 첫 스트링 텐션 출발 범위는 나일론·거트 50~60lbs, 하이브리드 46~56lbs, 폴리에스터 44~54lbs이며, 폴리는 나일론보다 약 2lbs 느슨하게 매라고 권합니다.</li><li>텐션이 높을수록 컨트롤, 낮을수록 파워 쪽이라는 것이 Wilson의 설명이고, Babolat은 얇은 게이지·낮은 텐션은 편안함과 파워, 굵은 게이지·높은 텐션은 컨트롤·스핀·내구성 쪽이라고 안내합니다.</li><li>팔꿈치 바깥쪽 통증은 줄을 바꿔서 해결할 문제가 아닙니다. 쉬어도 2주 넘게 남으면 NHS 안내처럼 진료를 받으세요.</li></ul><p>이 글의 수치와 규칙은 2026년 12월 26일에 다시 연 제조사 안내와 ITF 2026 테니스 규칙 기준입니다. 특정 스트링 모델의 순위나 추천은 싣지 않았고, 표의 "편집부 메모"와 기록표는 TennisFriends 편집부 의견입니다.</p></div><h2>1. 재질 네 가지, 제조사가 실제로 말하는 차이</h2><p>같은 라켓이라도 줄 재질이 바뀌면 타구감이 꽤 달라집니다. 다만 "이 줄이 최고"라는 말은 대부분 출처가 없습니다. 아래 표는 제조사가 자기 안내에 적어 둔 내용만 옮기고, 그 밖의 생각은 편집부 메모로 따로 표시했습니다.</p><table><caption>스트링 재질별 제조사 안내 요약(2026년 12월 26일 확인)</caption><thead><tr><th scope="col">재질</th><th scope="col">제조사 안내에서 확인되는 점</th><th scope="col">편집부 메모</th></tr></thead><tbody><tr><th scope="row">천연 거트</th><td>Babolat: 탄성이 뛰어나고 힘이 좋으며 텐션을 잘 유지한다. Wilson: 습한 환경에서 수분을 빨리 흡수하고, 가는 섬유가 닳으며 보풀이 일어난다.</td><td>비 오는 날이나 습한 실내에 오래 두지 않는 편이 낫습니다.</td></tr><tr><th scope="row">멀티필라멘트</th><td>Babolat: 성장 단계 선수에게 맞고 내구성도 갖췄다. Wilson: 폴리보다 텐션이 천천히 빠지고, 섬유가 닳으면 보풀이 생긴다.</td><td>보풀이 눈에 띄게 일어나면 교체 시점을 기록해 둘 신호로 봅니다.</td></tr><tr><th scope="row">폴리에스터(모노필라멘트)</th><td>Wilson: 단일 섬유라 내구성이 좋지만 느낌이 단단하고, 멀티보다 텐션이 빨리 빠지며 열·햇볕에서 더 빨리 닳는다. 팔꿈치·팔이 불편한 사람에게는 최선이 아닐 수 있다. Babolat: RPM 계열은 세게 치고 줄을 자주 끊는 13세 이상 경기 선수용으로 안내.</td><td>스윙이 빠르지 않은 입문자가 굳이 먼저 고를 이유는 적다고 봅니다.</td></tr><tr><th scope="row">나일론(인조 거트)</th><td>Wilson 텐션 안내는 나일론·거트를 탄성 있는 재질로 묶어 50~60lbs 범위를 제시한다. Tennis Australia: 입문자는 라켓을 살 때 달려 온 줄로 시작해도 된다.</td><td>처음에는 기본 줄로 치면서 느낌을 기록하고, 바꿀 이유가 생길 때 바꾸면 충분합니다.</td></tr></tbody></table><p>표의 "편집부 메모" 칸은 제조사 문서에 없는 내용입니다. 같은 재질이라도 제품마다 성격이 달라서, 실제로 살 제품이 있다면 그 제품의 제조사 페이지에서 재질과 게이지를 직접 확인하세요.</p><h2>2. 텐션 출발 범위 — 숫자보다 방향을 먼저</h2><p>텐션은 줄을 당기는 힘으로, 보통 파운드(lbs)나 킬로그램으로 표시합니다. <a href="https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson의 텐션 안내</a>(2024년 5월 9일 갱신 표시)는 "텐션이 높을수록 컨트롤이 좋아지고, 느슨할수록 한 타마다 파워가 더 난다"고 설명합니다. 재질별 첫 스트링 출발 범위는 아래와 같습니다.</p><table><caption>Wilson이 제시한 재질별 첫 스트링 텐션 범위</caption><thead><tr><th scope="col">재질</th><th scope="col">파운드(lbs)</th><th scope="col">킬로그램(kg)</th></tr></thead><tbody><tr><th scope="row">나일론·거트</th><td>50~60</td><td>22.5~27</td></tr><tr><th scope="row">하이브리드</th><td>46~56</td><td>21~25.5</td></tr><tr><th scope="row">폴리에스터</th><td>44~54</td><td>20~24.5</td></tr></tbody></table><p>같은 안내는 폴리처럼 단단한 줄은 팔 부담 때문에 더 느슨하게 매라고 권하고, 폴리는 나일론보다 2lbs(1kg) 낮게 매라고 예를 듭니다. <a href="https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson의 라켓 고르기 안내</a>도 폴리 풀베드는 54lbs 위로 매지 말라고 적습니다.</p><p><a href="https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String" target="_blank" rel="noopener noreferrer">Babolat 도움말</a>(2024년 11월 27일 표시)은 게이지(줄 굵기)까지 함께 봅니다. 얇은 게이지나 낮은 텐션은 편안함과 파워를, 굵은 게이지나 높은 텐션은 컨트롤과 스핀, 내구성을 얻는 쪽이라고 설명합니다.</p><p>편집부가 권하는 사용법은 단순합니다. 처음에는 범위 가운데쯤에서 시작하고, 공이 자꾸 길면 다음에 1~2lbs 올리고 짧거나 팔이 무거우면 1~2lbs 내립니다. 한 번에 텐션과 재질을 같이 바꾸면 무엇 때문에 달라졌는지 알 수 없으니 한 가지씩만 바꾸세요. 텐션을 바꿔 가며 기록하는 데는 <a href="/utility/string-tension">스트링 텐션 계산기</a>를 함께 쓸 수 있습니다.</p><h2>3. 하이브리드 세팅</h2><p>하이브리드는 세로줄(메인)과 가로줄(크로스)에 서로 다른 줄을 매는 방식입니다. Wilson 텐션 안내는 하이브리드를 따로 묶어 46~56lbs 범위를 제시하고, Babolat 도움말은 파워를 더 원하는 선수나 폴리 계열로 넘어가는 12~14세 주니어에게 하이브리드 구성을 권합니다.</p><p>어느 줄을 세로에, 어느 줄을 가로에 둘지는 제조사마다 권하는 조합이 달라서 이 글에서는 정답을 정하지 않습니다. 시도해 본다면 아래 기록표에 메인과 크로스 줄을 따로 적어 두세요.</p><h2>4. 규칙으로 정해진 것</h2><p><a href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf" target="_blank" rel="noopener noreferrer">ITF 2026 테니스 규칙</a> 부록 II는 타구면이 교차한 줄로 된 하나의 패턴이어야 하고, 줄은 교차점에서 번갈아 엮이거나 붙어 있어야 하며, 패턴은 대체로 고르고 가운데가 다른 곳보다 성기면 안 된다고 정합니다. 규칙 4의 사례 3은 진동 방지 장치(댐프너)를 교차한 줄 패턴 바깥에만 달 수 있다고 설명합니다.</p><p>동호인이 일상에서 부딪힐 일은 거의 없지만, 댐프너를 줄 한가운데에 끼우는 것은 규칙에 맞지 않는다는 점은 알아 두면 좋습니다.</p><h2>5. 언제 다시 매나</h2><p>Wilson의 <a href="https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket" target="_blank" rel="noopener noreferrer">재스트링 안내</a>(2023년 2월 15일 갱신 표시)는 "줄은 스트링 머신에서 내려오는 순간부터 텐션이 빠지기 시작한다"고 설명하고, 한 주에 치는 횟수만큼 1년에 다시 매라는 오래된 경험칙을 소개합니다. Babolat 도움말은 성능 유지를 위해 3개월에 한 번 다시 매기를 권합니다. 두 기준이 다르기 때문에, 내 경우에 어떻게 적용할지는 <a href="/blog/string-replacement-cycle-guide">스트링 교체 주기 가이드</a>에서, 끊어지기 전에 알아차리는 신호는 <a href="/blog/tennis-string-dead-feel-check">스트링 죽은 느낌 체크포인트</a>에서 따로 정리했습니다.</p><p>보관은 Wilson 안내를 따르면 됩니다. 폴리는 지나친 열과 햇볕에서 더 빨리 닳고 천연 거트는 습기를 빨리 먹으니, 여름 차 안이나 젖은 가방에 라켓을 오래 두지 않습니다.</p><h2>6. 팔꿈치가 아플 때</h2><p>Wilson은 새로 맨 줄이 충격을 더 잘 흡수해 편안하다고 설명하지만, 이것은 장비의 느낌에 대한 이야기이지 통증 치료가 아닙니다. <a href="https://www.nhs.uk/conditions/tennis-elbow" target="_blank" rel="noopener noreferrer">NHS의 테니스 엘보 안내</a>는 주 증상을 팔꿈치 바깥쪽 통증으로 설명하고, 통증을 악화시키는 활동은 피하거나 줄이며, 쉬고 자가 관리를 해도 2주 넘게 통증이 남으면 GP(일차 진료 의사)를 만나라고 안내합니다. 보통 쉬면 나아지지만 1년 넘게 갈 수도 있다고 적습니다.</p><ul><li>치는 중에 팔꿈치나 손목이 아프면 그날은 멈춥니다. 줄을 바꾸고 바로 다시 치는 식으로 버티지 않습니다.</li><li>쉬어도 2주 넘게 통증이 남거나 점점 심해지면 의료진에게 진료를 받고, 장비 이야기는 그때 함께 상담합니다.</li></ul><h2>7. 내 세팅 기록표</h2><p>스트링 선택은 남의 추천보다 내 기록이 더 정확합니다. 새로 맬 때마다 한 줄씩 채워 두면 다음 선택이 쉬워집니다. 칸 구성은 편집부 예시입니다.</p><table><caption>스트링 세팅 기록표(빈칸은 직접 적기)</caption><thead><tr><th scope="col">기록 칸</th><th scope="col">적는 예</th><th scope="col">1회차</th><th scope="col">2회차</th></tr></thead><tbody><tr><th scope="row">맨 날짜</th><td>2026-12-20</td><td></td><td></td></tr><tr><th scope="row">줄 이름·재질·게이지</th><td>제품명, 폴리, 1.25mm</td><td></td><td></td></tr><tr><th scope="row">텐션(메인/크로스)</th><td>50/48lbs</td><td></td><td></td></tr><tr><th scope="row">공 길이</th><td>베이스라인을 자주 넘는지, 짧은지</td><td></td><td></td></tr><tr><th scope="row">팔 상태</th><td>치고 난 다음 날 불편함 여부</td><td></td><td></td></tr><tr><th scope="row">교체 날짜와 이유</th><td>끊어짐, 보풀, 공이 날림 등</td><td></td><td></td></tr></tbody></table><h2>참고한 자료</h2><ul><li><a href="https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson, What String Tension Should I Use in My Tennis Racket?</a> — 재질별 텐션 범위, 텐션과 파워·컨트롤의 관계, 폴리는 느슨하게(2024년 5월 9일 갱신 표시).</li><li><a href="https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson, How Often Should I Re-String My Tennis Racket?</a> — 텐션 손실, 재질별 특성, 재스트링 경험칙, 열·습기, 새 줄의 충격 흡수(2023년 2월 15일 갱신 표시).</li><li><a href="https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket" target="_blank" rel="noopener noreferrer">Wilson, How to Choose a Tennis Racket</a> — 폴리 풀베드 54lbs 이하 안내.</li><li><a href="https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String" target="_blank" rel="noopener noreferrer">Babolat Help Center, How to choose your Tennis String?</a> — 재질 계열 설명, 게이지·텐션 효과, 하이브리드, 3개월 재스트링 권장(2024년 11월 27일 표시).</li><li><a href="https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet" target="_blank" rel="noopener noreferrer">Tennis Australia, Choosing a tennis racquet</a> — 입문자는 기본 장착 줄로 시작.</li><li><a href="https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf" target="_blank" rel="noopener noreferrer">ITF, 2026 Rules of Tennis</a> — 규칙 4 사례 3(댐프너 위치), 부록 II(줄 패턴).</li><li><a href="https://www.nhs.uk/conditions/tennis-elbow" target="_blank" rel="noopener noreferrer">NHS, Tennis elbow</a> — 증상, 자가 관리, 진료 시점.</li></ul><p>모든 자료는 2026년 12월 26일에 확인했습니다. kg 값은 Wilson 안내에 함께 적힌 수치입니다.</p><h2>자주 묻는 질문</h2><details><summary>텐션을 낮추면 컨트롤이 나빠지나요?</summary><p>Wilson 안내는 텐션이 높을수록 컨트롤, 느슨할수록 파워 쪽이라고 설명합니다. 다만 얼마나 달라지는지는 재질과 스윙에 따라 다르니, 한 번에 1~2lbs씩만 바꿔 공 길이를 기록해 보는 방법을 권합니다(편집부 의견).</p></details><details><summary>입문자는 어떤 줄로 시작하나요?</summary><p>Tennis Australia는 입문자가 라켓을 살 때 달려 온 줄로 시작해도 된다고 안내합니다. Babolat은 성장 단계 선수에게 멀티필라멘트나 천연 거트를 권하고, 폴리 계열 RPM은 13세 이상 경기 선수용으로 안내합니다.</p></details><details><summary>줄이 안 끊어졌는데 언제 다시 매나요?</summary><p>Wilson은 한 주에 치는 횟수만큼 1년에 다시 매라는 경험칙을 소개하면서, 이 경험칙이 주 1회 미만으로 치는 사람을 고려하지 않고 충분히 자주가 아니라고 덧붙입니다. Babolat은 3개월에 한 번을 권합니다. 두 기준과 내 기록을 함께 보는 법은 스트링 교체 주기 가이드에 정리했습니다.</p></details><details><summary>팔꿈치가 아픈데 부드러운 줄로 바꾸면 낫나요?</summary><p>줄을 바꾸는 것은 치료가 아닙니다. NHS는 통증을 악화시키는 활동을 줄이고, 쉬고 자가 관리를 해도 2주 넘게 아프면 진료를 받으라고 안내합니다. 아픈 동안 장비 선택은 의료진과 상담하세요.</p></details>`,
+    faq: [{"question": "텐션을 낮추면 컨트롤이 나빠지나요?", "answer": "Wilson 안내는 텐션이 높을수록 컨트롤, 느슨할수록 파워 쪽이라고 설명합니다. 다만 얼마나 달라지는지는 재질과 스윙에 따라 다르니, 한 번에 1~2lbs씩만 바꿔 공 길이를 기록해 보는 방법을 권합니다(편집부 의견)."}, {"question": "입문자는 어떤 줄로 시작하나요?", "answer": "Tennis Australia는 입문자가 라켓을 살 때 달려 온 줄로 시작해도 된다고 안내합니다. Babolat은 성장 단계 선수에게 멀티필라멘트나 천연 거트를 권하고, 폴리 계열 RPM은 13세 이상 경기 선수용으로 안내합니다."}, {"question": "줄이 안 끊어졌는데 언제 다시 매나요?", "answer": "Wilson은 한 주에 치는 횟수만큼 1년에 다시 매라는 경험칙을 소개하면서, 이 경험칙이 주 1회 미만으로 치는 사람을 고려하지 않고 충분히 자주가 아니라고 덧붙입니다. Babolat은 3개월에 한 번을 권합니다. 두 기준과 내 기록을 함께 보는 법은 스트링 교체 주기 가이드에 정리했습니다."}, {"question": "팔꿈치가 아픈데 부드러운 줄로 바꾸면 낫나요?", "answer": "줄을 바꾸는 것은 치료가 아닙니다. NHS는 통증을 악화시키는 활동을 줄이고, 쉬고 자가 관리를 해도 2주 넘게 아프면 진료를 받으라고 안내합니다. 아픈 동안 장비 선택은 의료진과 상담하세요."}],
   },
   "top-5-tennis-districts-seoul": {
     summary: "서울에서 테니스를 오래 치려면 유명 코트보다 생활권이 중요합니다. 송파, 강남·서초, 마포·용산, 양천, 노원·도봉권의 장단점과 입문자 선택 기준을 정리했습니다.",

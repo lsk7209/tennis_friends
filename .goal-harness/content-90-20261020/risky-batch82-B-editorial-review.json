@@ -1,0 +1,638 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T12:51:04+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/tennis-racket-balance-head-light-guide, /blog/tennis-next-racket-upgrade-timing, /blog/tennis-shoe-court-surface-guide, /blog/hard-court-shoe-wear-pattern, /blog/t08-racket-demo-purchase-pause (proposal-B)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: HEAD 10 steps, Wilson how-to-choose, Wilson AU Blade 98 16x19 v9(저장본, 검색 시점 미상), USTA size/weight(2017-06-05), USTA new racquet(2017-01-01, 두 번 확인), Wilson re-string(저장본), Yonex product-safety, ITF surface types PDF(2019-11, 저장본), ITF classified surfaces(저장본), LTA court surface guide, HEAD clay court shoes, ASICS guide to tennis shoes, AAOS OrthoInfo athletic shoes(검토일 표기 없음 확인), New Balance care FAQ, NHS tennis elbow(2024-05-31), NHS sprains and strains(2024-04-23). 열지 못한 자료 없음. 렌더링 본문은 저장소 밖 임시 사본에서 part26/part29를 node로 추출해 확인.",
+  "items": [
+    {
+      "route": "/blog/tennis-racket-balance-head-light-guide",
+      "contentHash": "8afa526e410187c31d3edb661fb7e75db150759f156b94353fd0dacecc26d9fb",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "HEAD의 mm 구간(330/350mm), 스윙웨이트 270~340, Wilson의 포인트 표기와 9~12온스(스트링 포함)가 원문과 정확히 일치합니다.",
+        "Blade 98 16x19 v9의 '7 pts HL / 32 cm', 305g(언스트렁) 표기를 제조사 페이지 그대로 옮기고, 측정 기준점이 불명확하다는 한계를 밝혔습니다.",
+        "제조사 설명과 편집부 기록표를 표 캡션에서 구분하고, NHS 테니스 엘보 기준(2주 자가 관리 뒤 GP)을 좁히지 않고 전달했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "밸런스 표기 읽는 법: Blade 98 예시",
+          "reason": "Wilson 호주 제품 페이지는 저장본으로만 열려 현재 판매 페이지의 사양을 실시간으로 재확인하지 못했습니다(값 자체는 저장본과 일치).",
+          "fix": "구매 전 재확인 문구는 이미 있으므로, 제품 예시 옆에 '사양은 지역·시기별로 다를 수 있음'을 짧게 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "사양 표 스윙웨이트 행",
+          "reason": "예시 제품 페이지에 스윙웨이트가 없는데, 스윙웨이트를 어디서 확인하는지(매장 측정 요청 등) 안내가 없습니다.",
+          "fix": "제조사 페이지에 스윙웨이트가 없을 때 매장에 같은 조건 측정을 요청하라는 한 줄을 표 아래에 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "밸런스 표기 읽는 법",
+          "reason": "포인트와 cm가 함께 적힌 사례가 하나뿐이라, 같은 회사 안에서 비교하는 실제 예가 부족합니다.",
+          "fix": "같은 회사 다른 모델의 표기 한 개를 같은 형식으로 추가하거나, 비교 절차를 단계로 보여 주세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "제조사가 말하는 차이 단락",
+          "reason": "'제조사 설명', '이 글이 확인한' 같은 유보 문구가 반복되어 문장이 무겁습니다.",
+          "fix": "유보 문구는 단락당 한 번으로 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "head-10steps",
+          "url": "https://www.head.com/en_US/tennis/how-tos/how-to-choose-a-tennis-racquet-in-10-steps",
+          "official": true,
+          "checkedAt": "2026-12-26T12:30:00+09:00",
+          "claims": [
+            "밸런스 포인트=길이 방향 무게중심",
+            "350mm 초과 헤드헤비·330mm 미만 헤드라이트·330~350mm 이븐",
+            "스윙웨이트 보통 270~340, 높을수록 무겁게 느껴짐",
+            "무게는 스트링 없이 g/온스로 측정"
+          ]
+        },
+        {
+          "id": "wilson-choose",
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T12:30:00+09:00",
+          "claims": [
+            "밸런스 포인트: 음수 HL, 양수 HH, 0 근처 이븐",
+            "HL: 다루기 쉬움·진동 적음·무거운 컨트롤 프레임에 많음",
+            "HH: 기본 파워·빗맞은 공 안정성",
+            "성인 라켓 대부분 9~12온스(strung)"
+          ]
+        },
+        {
+          "id": "wilson-au-blade98v9",
+          "url": "https://au.wilson.com/products/blade-98-16x19-v9-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T12:30:00+09:00",
+          "claims": [
+            "Unstrung Balance 7 pts HL / 32 cm",
+            "Unstrung Weight 305 grams",
+            "스윙웨이트 미기재"
+          ]
+        },
+        {
+          "id": "usta-size-weight",
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "official": true,
+          "checkedAt": "2026-12-26T12:30:00+09:00",
+          "claims": [
+            "TENNIS Magazine 제공, 2017년 6월 5일",
+            "가벼운 라켓 기동성, 무거운 라켓 안정성",
+            "입문자 9.5~11온스, 헤드 100~115제곱인치",
+            "밸런스는 다루지 않음"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-26T12:30:00+09:00",
+          "claims": [
+            "주된 증상: 팔꿈치 바깥쪽 통증",
+            "악화 활동 피하거나 줄이기",
+            "자가 관리 최소 2주 뒤에도 통증이면 GP(비긴급)",
+            "긴급 기준 없음",
+            "Page last reviewed: 31 May 2024"
+          ]
+        }
+      ],
+      "reviewNotes": "내부 링크(/blog/tennis-next-racket-upgrade-timing, /blog/t08-racket-demo-purchase-pause, /utility/equipment-recommendation, /blog/tennis-grip-size-selection) 모두 저장소에 존재. part26 키가 index.ts 마지막 스프레드로 렌더링됨.",
+      "reviewedAt": "2026-12-26T12:44:52+09:00"
+    },
+    {
+      "route": "/blog/tennis-next-racket-upgrade-timing",
+      "contentHash": "69d017168c69139188d4974369a2e43b79f9ff84a1a2061612e44aa95d8f0f88",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA(TENNIS Magazine 2017) 기사의 균열·강성 저하·'at least two years'·'a new model of your current racquet' 비교 순서를 정확히 옮기고 눈대중 기준임을 밝혔습니다.",
+        "Yonex 제품 안전 경고와 Wilson 재스트링 눈대중 기준의 한계를 원문 의미대로 전달했습니다.",
+        "판단표에서 근거 열과 편집부 제안 열을 분리하고 '자료 없음(편집부 관찰)'을 명시해 근거 없는 주장을 피했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "3단계·FAQ 교체 주기",
+          "reason": "교체 시점의 핵심 근거가 2017년 잡지 기사 한 건이라 근거의 최신성이 약합니다(본문이 이를 밝힌 점은 인정).",
+          "fix": "제조사(예: Wilson·HEAD·Yonex)의 라켓 수명·보증 관련 공식 안내가 있으면 함께 인용하고, 없으면 '최신 공식 기준 없음'을 그대로 유지하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "2단계 마지막 문장",
+          "reason": "'스트링 교체 시기 가이드에서 따로 다룹니다'라고 했지만 링크가 없습니다.",
+          "fix": "해당 글(/blog/string-replacement-cycle-guide 등 실제 존재하는 슬러그)로 내부 링크를 거세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3단계",
+          "reason": "프레임이 '물러졌는지' 독자가 확인할 방법(새 줄 기존 라켓과 비교 외)을 다루지 않습니다.",
+          "fix": "확인 가능한 범위(비교 시타)만 있다는 점을 한 줄로 명시하거나 판단표에 연결하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입부",
+          "reason": "'비용을 쓰고도 같은 고민이 남는 일' 등 설득조 표현이 일부 있습니다.",
+          "fix": "정보 전달형 문장으로 다듬으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-new-racquet",
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/when-is-it-time-for-a-new-tennis-racquet.html",
+          "official": true,
+          "checkedAt": "2026-12-26T12:30:00+09:00",
+          "claims": [
+            "TENNIS Magazine 제공, 2017년 1월 1일",
+            "눈에 보이는 균열이면 교체",
+            "강성 저하로 파워·컨트롤 상실, 재스트링이 헤드에 부담",
+            "주 2회 이상 클럽 선수: at least two years",
+            "월 1회·격년 재스트링이면 크게 걱정할 필요 없음",
+            "먼저 재스트링, 그다음 'a new model of your current racquet'을 새 줄 기존 라켓과 나란히 시타"
+          ]
+        },
+        {
+          "id": "wilson-restring",
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T12:30:00+09:00",
+          "claims": [
+            "주당 횟수만큼 연간 재스트링 눈대중과 그 한계",
+            "노칭",
+            "거트·멀티 올 풀림, 폴리는 단일 섬유라 풀리지 않음"
+          ]
+        },
+        {
+          "id": "yonex-safety",
+          "url": "https://www.yonex.com/product-safety",
+          "official": true,
+          "checkedAt": "2026-12-26T12:30:00+09:00",
+          "claims": [
+            "사용 전 프레임·샤프트·그립 균열·이상 확인",
+            "손상 라켓 사용 부상 가능",
+            "닳은 그립은 라켓이 손에서 빠져 부상"
+          ]
+        },
+        {
+          "id": "wilson-choose",
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T12:30:00+09:00",
+          "claims": [
+            "밸런스 포인트: 음수 HL, 양수 HH, 0 근처 이븐",
+            "HL: 다루기 쉬움·진동 적음·무거운 컨트롤 프레임에 많음",
+            "HH: 기본 파워·빗맞은 공 안정성",
+            "성인 라켓 대부분 9~12온스(strung)"
+          ]
+        },
+        {
+          "id": "usta-size-weight",
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "official": true,
+          "checkedAt": "2026-12-26T12:30:00+09:00",
+          "claims": [
+            "TENNIS Magazine 제공, 2017년 6월 5일",
+            "가벼운 라켓 기동성, 무거운 라켓 안정성",
+            "입문자 9.5~11온스, 헤드 100~115제곱인치",
+            "밸런스는 다루지 않음"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-26T12:30:00+09:00",
+          "claims": [
+            "주된 증상: 팔꿈치 바깥쪽 통증",
+            "악화 활동 피하거나 줄이기",
+            "자가 관리 최소 2주 뒤에도 통증이면 GP(비긴급)",
+            "긴급 기준 없음",
+            "Page last reviewed: 31 May 2024"
+          ]
+        }
+      ],
+      "reviewNotes": "내부 링크(/blog/used-tennis-racket-grommet-frame-handover는 blog-posts-reviewed-september-2026.js slug로 존재, /blog/tennis-racket-balance-head-light-guide, /blog/t08-racket-demo-purchase-pause) 확인.",
+      "reviewedAt": "2026-12-26T12:44:52+09:00"
+    },
+    {
+      "route": "/blog/t08-racket-demo-purchase-pause",
+      "contentHash": "116e97cc54ad17f65ee394da366d35c4e7eb3d0f3b337b8db83f20f80b58deea",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "메모 표·드릴 순서·보류 기준을 모두 편집부 제안으로 표시하고, 구매를 미룰 '규칙'은 없다고 정직하게 답했습니다.",
+        "Wilson 포인트·HEAD mm/스윙웨이트 설명과 NHS 테니스 엘보 기준을 원문 의미대로 옮겼습니다.",
+        "기존 h1 중복, 마크다운 표, 확인되지 않은 USTA 인용을 제거하고 실제 표와 캡션으로 바꿨습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "같은 조건으로 한 번 더 비교합니다 / FAQ 첫 질문",
+          "reason": "USTA 원문은 'a new model of your current racquet'(현재 라켓의 새 모델)을 새 줄 기존 라켓과 비교하라고 했는데, 본문은 '새 라켓'으로 넓혀 어떤 시타 라켓에도 적용되는 권고처럼 읽힙니다.",
+          "fix": "'현재 라켓의 새 모델(같은 계열)'로 정확히 옮기고, 다른 모델 비교에 적용하는 것은 편집부 응용이라고 밝히세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "느낌을 사양 표기와 맞춰 봅니다",
+          "reason": "'머리가 무겁다… 같은 느낌은 사양표의 밸런스와 스윙웨이트로 설명되는 경우가 많습니다'는 확인한 자료가 빈도를 말하지 않아 근거 없는 일반화입니다.",
+          "fix": "'밸런스와 스윙웨이트와 관련될 수 있습니다(HEAD: 스윙웨이트는 휘두를 때 느끼는 무게감)' 정도로 낮추세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "드릴 순서·보류 기준",
+          "reason": "시타 방법 자체를 다루는 공식 자료가 없어 USTA 2017 기사 한 건에 의존합니다(편집부 제안 표시는 적절).",
+          "fix": "시타 방법에 관한 협회·제조사 공식 안내가 있으면 추가하고, 없으면 현 표시를 유지하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "구매 전 마지막 질문 5번",
+          "reason": "시타 대여 조건은 링크로만 넘겨 이 글 안에서 확인할 항목(기간·비용·파손 책임)이 구체적이지 않습니다.",
+          "fix": "확인할 항목 이름만이라도 본문에 나열하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "구매를 미루는 세 가지 상황",
+          "reason": "보류 뒤 언제·어떻게 결정을 마무리할지(두 번째 비교 후 판단 기준)가 짧습니다.",
+          "fix": "두 번째 비교 뒤 결정 규칙을 2~3줄로 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입부",
+          "reason": "'우유부단함이 아니라' 같은 설득조 표현이 있습니다.",
+          "fix": "중립적 설명으로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-new-racquet",
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/when-is-it-time-for-a-new-tennis-racquet.html",
+          "official": true,
+          "checkedAt": "2026-12-26T12:30:00+09:00",
+          "claims": [
+            "TENNIS Magazine 제공, 2017년 1월 1일",
+            "눈에 보이는 균열이면 교체",
+            "강성 저하로 파워·컨트롤 상실, 재스트링이 헤드에 부담",
+            "주 2회 이상 클럽 선수: at least two years",
+            "월 1회·격년 재스트링이면 크게 걱정할 필요 없음",
+            "먼저 재스트링, 그다음 'a new model of your current racquet'을 새 줄 기존 라켓과 나란히 시타"
+          ]
+        },
+        {
+          "id": "wilson-choose",
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T12:30:00+09:00",
+          "claims": [
+            "밸런스 포인트: 음수 HL, 양수 HH, 0 근처 이븐",
+            "HL: 다루기 쉬움·진동 적음·무거운 컨트롤 프레임에 많음",
+            "HH: 기본 파워·빗맞은 공 안정성",
+            "성인 라켓 대부분 9~12온스(strung)"
+          ]
+        },
+        {
+          "id": "head-10steps",
+          "url": "https://www.head.com/en_US/tennis/how-tos/how-to-choose-a-tennis-racquet-in-10-steps",
+          "official": true,
+          "checkedAt": "2026-12-26T12:30:00+09:00",
+          "claims": [
+            "밸런스 포인트=길이 방향 무게중심",
+            "350mm 초과 헤드헤비·330mm 미만 헤드라이트·330~350mm 이븐",
+            "스윙웨이트 보통 270~340, 높을수록 무겁게 느껴짐",
+            "무게는 스트링 없이 g/온스로 측정"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "official": true,
+          "checkedAt": "2026-12-26T12:30:00+09:00",
+          "claims": [
+            "주된 증상: 팔꿈치 바깥쪽 통증",
+            "악화 활동 피하거나 줄이기",
+            "자가 관리 최소 2주 뒤에도 통증이면 GP(비긴급)",
+            "긴급 기준 없음",
+            "Page last reviewed: 31 May 2024"
+          ]
+        }
+      ],
+      "reviewNotes": "렌더링 본문은 part29-approved-august-2026.ts 키(part26·part30에는 링크만 있음). 내부 링크 /blog/tennis-racket-balance-head-light-guide, /blog/tennis-next-racket-upgrade-timing, /blog/racket-demo-rental-fees-return-conditions(september slug) 존재. 팔 통증 FAQ는 NHS 테니스 엘보 페이지에 긴급 기준이 없어 축소 아님.",
+      "reviewedAt": "2026-12-26T12:44:52+09:00"
+    },
+    {
+      "route": "/blog/hard-court-shoe-wear-pattern",
+      "contentHash": "dc495a59e95b7c00636f259ce90aa96046b3eb096adb3a2f11ccd9ff4512b9af",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "review-B의 거부 사유였던 FAQ 발목 답변이 이제 NHS 999/A&E 네 기준(뚝 소리, 모양 변화·이상한 각도, 감각 없음·저림·따끔거림, 피부색 푸름·회색 또는 차가움)을 '하나라도'로 모두 적고, 111 긴급 상담 6기준도 빠짐없이 옮겼습니다. 본문 details와 faq 필드가 같은 문자열입니다.",
+        "본문 NHS 단락에 '응급실에 직접 운전하지 말고 다른 사람에게 부탁하거나 구급차를 부르라'는 원문 안내와 한국 119 안내가 추가되었습니다.",
+        "summary가 '한쪽 마모를 이상 신호로 볼 근거는 확인한 자료에 없다'로 본문과 같은 수준으로 낮아졌고, AAOS 날짜는 '페이지에 검토일 표기 없음'으로 원문과 일치합니다.",
+        "마모 위치로 진단하지 않고, 러닝화 거리 기준을 테니스화로 옮기지 않으며, 부상 예방 약속을 하지 않는다는 원칙이 유지됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "교체를 판단하는 기준 / summary",
+          "reason": "New Balance의 교체 신호는 테니스화 전용이 아닌 일반 신발 관리 FAQ인데, 본문과 summary는 이를 밝히지 않아 테니스화 기준처럼 읽힐 수 있습니다.",
+          "fix": "'New Balance의 일반 신발 관리 안내(테니스화 전용 아님)'처럼 한 구절을 넣으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "하드코트화는 원래 마찰이 많은 곳을 두껍게 만듭니다",
+          "reason": "'제조사들은 하드코트에서 일부 부위가 더 많이 닳을 것을 전제로 신발을 만든다'는 복수 표현은 HEAD만 뒷받침합니다(ASICS는 질긴 밑창만 언급). HEAD가 특정한 부위(안쪽 앞발·발끝)도 옮기지 않았습니다.",
+          "fix": "'HEAD는 안쪽 앞발과 발끝의 마모가 가장 크다며 그 부위를 두껍게 만든다고 설명합니다'로 출처와 부위를 특정하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "마모 위치로 몸 상태를 진단하지 않습니다 / FAQ 발목 답변",
+          "reason": "999 기준은 한국 119로 옮겼지만, NHS 111 수준(긴급 상담)에 해당하는 한국 독자의 행동(당일 진료 가능한 의료기관 방문 등)이 없어 '긴급 상담(영국에서는 NHS 111)'에서 독자가 할 일이 비어 있습니다.",
+          "fix": "'한국에서는 당일 진료가 가능한 병원·의원을 찾으세요' 같은 한 줄을 덧붙이세요(출처 없는 의료 판단은 넣지 말 것)."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "교체를 판단하는 기준",
+          "reason": "테니스화 제조사의 교체·마모 안내는 HEAD·ASICS 두 곳만 확인했고, '확인한 자료에 없음'으로 마무리합니다. 다른 테니스화 제조사 공식 안내를 더 찾은 흔적이 없습니다.",
+          "fix": "다른 테니스화 제조사(예: Wilson, Babolat, Adidas 등) 공식 안내를 한두 곳 더 확인해 인용하거나 확인 범위를 명시하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "기록표 / NHS 단락",
+          "reason": "기록표 셀 예시가 길고, 본문 NHS 단락이 111·999·운전·119를 한 단락의 긴 문장들로 이어 읽기 어렵습니다(FAQ처럼 번호 목록이 더 읽기 쉽습니다).",
+          "fix": "NHS 단락을 111 목록과 999 목록으로 나눈 목록 형식으로 바꾸고, 표 예시 문장을 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "head-clay-shoes",
+          "url": "https://www.head.com/en/tennis/all-about-tennis/everything-you-need-to-know-about-clay-court-tennis-shoes",
+          "official": true,
+          "checkedAt": "2026-12-26T12:50:00+09:00",
+          "claims": [
+            "클레이화 헤링본 트레드 최고 접지, 흙이 빠져나가게 함",
+            "클레이 밑창 더 얇고 가벼움, 하드용만큼 내구성 없음",
+            "하드용: medial forefoot·toe 마모가 가장 큼, wider bars·thicker rubber, 바깥쪽 more open tread(가속)",
+            "클레이화·하드화 두 켤레 권장",
+            "라켓으로 두드려 흙 털기, 열·습기·흙이 메시 약화, 자주 세척"
+          ]
+        },
+        {
+          "id": "asics-guide",
+          "url": "https://www.asics.com/gb/en-gb/tennis-advice/guide-to-tennis-shoes/",
+          "official": true,
+          "checkedAt": "2026-12-26T12:50:00+09:00",
+          "claims": [
+            "하드: tough outsole",
+            "클레이: 홈에서 흙 배출·자국 없음, durable sides, lateral support",
+            "잔디: flatter outsole(코트 손상 방지)",
+            "올코트·인조잔디 언급 없음"
+          ]
+        },
+        {
+          "id": "nb-care",
+          "url": "https://www.newbalance.com/faqs/care-maintenance/",
+          "official": true,
+          "checkedAt": "2026-12-26T12:50:00+09:00",
+          "claims": [
+            "soles show excessive wear in areas or worn flat → replace",
+            "joints sore or achy or feet tired after activities previously comfortable",
+            "mild dye-free detergent·brush·damp cloth, air dry 24시간, 세탁기·건조기 비권장",
+            "일반 신발 관리 FAQ(테니스화 전용 아님)"
+          ]
+        },
+        {
+          "id": "aaos-athletic-shoes",
+          "url": "https://www.orthoinfo.org/en/staying-healthy/athletic-shoes/",
+          "official": true,
+          "checkedAt": "2026-12-26T12:50:00+09:00",
+          "claims": [
+            "본문에 Last Reviewed 등 검토일 표기 없음(저자 공개 링크 URL에만 07-08-2024, 04-09-2025, 푸터 ©1995-2026)",
+            "Court shoes(농구·테니스·배구): solid tread, stability in all directions",
+            "테니스는 tennis shop에서 구매 권장",
+            "맞추기 요령: 하루 끝/운동 뒤, 같은 양말, 1/2인치, 발가락 움직일 여유, 뒤꿈치 잡아 줌, 끈 조이기, 여러 바닥 걷기, 오래 진열 여부",
+            "러닝화 EVA 120마일·500마일 45% 기준",
+            "cushioning may become less effective over time, even without use"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-26T12:50:00+09:00",
+          "claims": [
+            "NHS 111 긴급 6항목: very painful/getting worse, 부기·멍 큼/심해짐, 체중 못 실음/몇 걸음 이상 못 걸음, 매우 뻣뻣/움직이기 어려움, 자가 관리 후 나아지지 않음, very high temperature·hot, cold or shivery(감염 가능)",
+            "111 online·urgent treatment centre 보충 문장",
+            "999/A&E 4항목: crack 소리, 모양 변화·odd angle, numb·tingling·pins and needles, 피부색 blue/grey 또는 cold to touch",
+            "'Do not drive to A&E. Ask someone to drive you or call 999 and ask for an ambulance.'",
+            "Page last reviewed: 23 April 2024"
+          ]
+        }
+      ],
+      "reviewNotes": "이전 requiredFixes 4건 모두 반영 확인: (1) FAQ 999 4항목 완비(details·faq 필드 동일), (2) summary 완화, (3) AAOS 날짜 2곳 '검토일 표기 없음', (4) Do not drive + 119. 응급·긴급 문장을 원문과 낱말 단위로 대조: '거나'로 이어진 OR 구조 유지, 기준 축소·확대 없음. 본문 999 셋째 항목 '저리거나 감각이 없거나'는 numb·tingling·pins and needles의 의미 범위 안으로 봄. 본문에서 111 online·urgent treatment centre 보충 문장은 빠졌으나 기준 자체는 줄지 않음. 렌더링: 정적 페이지 없음, index.ts 마지막 스프레드 part26이 part9 템플릿을 덮음. 메타데이터는 blog-posts.js 한 곳(다른 override 파일에 슬러그 없음). 내부 링크 /blog/tennis-shoe-court-surface-guide, /utility/shoe-wear-tracker 존재. 가격·순위·교체 주기 수치 없음.",
+      "reviewedAt": "2026-12-26T12:51:04+09:00"
+    },
+    {
+      "route": "/blog/tennis-shoe-court-surface-guide",
+      "contentHash": "4fa556813ae0ece153811d626d9ddd6ad7cb44935a8653dab15bacaddcd8b5d5",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "review-B가 지적한 AAOS '2019년 4월 검토' 표기 2곳(본문·참고한 자료)이 '페이지에 검토일 표기 없음, 2026년 12월 26일 확인'으로 바로잡혀 원문과 일치합니다.",
+        "ITF 표면 분류에 '하드코트' 항목이 없고 설명이 시공 기준이라는 점, 코트 페이스 1~5가 승인·보증이 아니라는 점을 원문대로 전합니다.",
+        "LTA 움직임 설명, HEAD·ASICS 밑창 설명, AAOS 신발 맞추기 요령을 원문 의미대로 옮기고 편집부 항목(표 마지막 열, 6~7번)을 구분했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "표면별 표 인조잔디 행",
+          "reason": "'바운드가 낮고 미끄러지는 편'은 LTA의 'Lower, skidding bounce'(공이 미끄러지듯 낮게 옴)를 옮긴 것이지만, 선수가 미끄러진다는 뜻으로도 읽힙니다(review-B 지적, 이번에 손대지 않음).",
+          "fix": "'공이 낮고 빠르게 미끄러지듯 들어옴'으로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "마지막 안내 단락",
+          "reason": "'테니스화 선택 가이드'를 언급하지만 링크가 없습니다(정적 페이지 /blog/tennis-shoe-selection-guide 존재).",
+          "fix": "해당 슬러그로 내부 링크를 거세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "도입부·확인 목록",
+          "reason": "도입부에서 '올코트용' 표기를 꺼냈지만 확인한 자료에 올코트 기준이 없다는 점을 답하지 않습니다.",
+          "fix": "'확인한 자료(ASICS 포함)에 올코트 기준은 없으니 제품 페이지의 사용 코트 표기를 보라'는 한 줄을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "표면별 표",
+          "reason": "실제 제품 페이지의 사용 코트 표기 예가 없어 '제품 페이지에서 확인'의 구체성이 떨어집니다.",
+          "fix": "제조사 제품 페이지 한 곳의 사용 코트 표기를 추천이 아님을 밝히고 예시로 인용하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "표면별 표 셀",
+          "reason": "제조사 설명 셀이 길어 모바일에서 읽기 어렵습니다.",
+          "fix": "셀을 핵심 구절로 줄이고 설명은 본문으로 옮기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-surface-types",
+          "url": "https://m.itftennis.com/media/2169/surfaces-surface-types.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T12:50:00+09:00",
+          "claims": [
+            "2019년 11월",
+            "Acrylic/Polyurethane, Artificial clay, Artificial grass, Asphalt, Carpet, Clay(unbound mineral aggregate), Concrete, Grass, Hybrid clay, Other",
+            "'hard court' 항목 없음",
+            "'The descriptions relate only to court construction, and not to performance characteristics.'"
+          ]
+        },
+        {
+          "id": "itf-classified",
+          "url": "https://www.world.tennis/en/about-us/tennis-tech/classified-surfaces/",
+          "official": true,
+          "checkedAt": "2026-12-26T12:50:00+09:00",
+          "claims": [
+            "1 Slow ~ 5 Fast 다섯 범주",
+            "purely on the basis of its Court Pace Rating",
+            "does not imply any form of ITF approval or endorsement"
+          ]
+        },
+        {
+          "id": "lta-surfaces",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/hard-clay-grass-and-astroturf-tennis-court-surface-guide/",
+          "official": true,
+          "checkedAt": "2026-12-26T12:50:00+09:00",
+          "claims": [
+            "하드는 클레이·잔디·인조잔디보다 grip이 많아 밀어내고 방향 전환 쉬움",
+            "클레이: 느슨해 멈추고 방향 전환 어려움, 슬라이딩 후 다시 밀어냄, 공이 높게 튐",
+            "잔디·인조잔디: 하드와 클레이 사이, 하드만큼 grip 없음, 표 'Lower, skidding bounce / Fast'",
+            "astroturf usually contains sand infill",
+            "클레이용 larger herringbone, 잔디용 pimples 신발"
+          ]
+        },
+        {
+          "id": "head-clay-shoes",
+          "url": "https://www.head.com/en/tennis/all-about-tennis/everything-you-need-to-know-about-clay-court-tennis-shoes",
+          "official": true,
+          "checkedAt": "2026-12-26T12:50:00+09:00",
+          "claims": [
+            "클레이화 헤링본 트레드 최고 접지, 흙이 빠져나가게 함",
+            "클레이 밑창 더 얇고 가벼움, 하드용만큼 내구성 없음",
+            "하드용: medial forefoot·toe 마모가 가장 큼, wider bars·thicker rubber, 바깥쪽 more open tread(가속)",
+            "클레이화·하드화 두 켤레 권장",
+            "라켓으로 두드려 흙 털기, 열·습기·흙이 메시 약화, 자주 세척"
+          ]
+        },
+        {
+          "id": "asics-guide",
+          "url": "https://www.asics.com/gb/en-gb/tennis-advice/guide-to-tennis-shoes/",
+          "official": true,
+          "checkedAt": "2026-12-26T12:50:00+09:00",
+          "claims": [
+            "하드: tough outsole",
+            "클레이: 홈에서 흙 배출·자국 없음, durable sides, lateral support",
+            "잔디: flatter outsole(코트 손상 방지)",
+            "올코트·인조잔디 언급 없음"
+          ]
+        },
+        {
+          "id": "aaos-athletic-shoes",
+          "url": "https://www.orthoinfo.org/en/staying-healthy/athletic-shoes/",
+          "official": true,
+          "checkedAt": "2026-12-26T12:50:00+09:00",
+          "claims": [
+            "본문에 Last Reviewed 등 검토일 표기 없음(저자 공개 링크 URL에만 07-08-2024, 04-09-2025, 푸터 ©1995-2026)",
+            "Court shoes(농구·테니스·배구): solid tread, stability in all directions",
+            "테니스는 tennis shop에서 구매 권장",
+            "맞추기 요령: 하루 끝/운동 뒤, 같은 양말, 1/2인치, 발가락 움직일 여유, 뒤꿈치 잡아 줌, 끈 조이기, 여러 바닥 걷기, 오래 진열 여부",
+            "러닝화 EVA 120마일·500마일 45% 기준",
+            "cushioning may become less effective over time, even without use"
+          ]
+        }
+      ],
+      "reviewNotes": "이전 판정 PASS(93). 이번 수정은 AAOS 날짜 2곳만 바뀌었고 이를 원문으로 확인해 해당 facts·sources 감점(총 2점)을 거둠. 나머지 review-B 감점 5건은 미반영 그대로 유지. 잔디·인조잔디 '클레이처럼 느슨하지 않지만 하드만큼 접지력 없음'은 LTA의 'somewhere in between hard and clay'·'don't have the same amount of grip as hard courts'의 범위 안으로 봄. 렌더링: 정적 페이지 없음, part26이 part5·part9를 덮음. 메타데이터 blog-posts.js 한 곳. 내부 링크 /blog/hard-court-shoe-wear-pattern, /utility/court-surface-advisor 존재. 건강 응급 문장 없음, 가격·순위·특정 모델 추천 없음.",
+      "reviewedAt": "2026-12-26T12:51:04+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-26T12:51:04+09:00",
+  "postReviewEdits": []
+}

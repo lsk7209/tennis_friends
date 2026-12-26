@@ -1,0 +1,604 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-26T12:44:34+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/tennis-string-guide, /blog/string-replacement-cycle-guide, /blog/tennis-string-dead-feel-check, /blog/tennis-racket-recommendation-guide-2026, /blog/tennis-racket-selection-guide (proposal-A, working tree of content/risky-batch-82)",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: Wilson 텐션 안내(2024-05-09), Wilson 재스트링 안내(2023-02-15, 저장본), Wilson How to Choose a Tennis Racket(날짜 없음), Babolat Help Center 스트링 글(2024-11-27), Tennis Australia Choosing a tennis racquet(저장본), ITF 2026 Rules of Tennis PDF(부록 II, 규칙 4 사례 3), NHS Tennis elbow(검토 2024-05-31), USTA 라켓 크기·무게·길이 글(2017-06-05), LTA 그립 사이즈 안내. 열지 못한 것: Wilson 재스트링 페이지의 연간 최소 재스트링 표(텍스트에 나오지 않음).",
+  "items": [
+    {
+      "route": "/blog/tennis-string-guide",
+      "contentHash": "9c6070bcd5384952f8b186abf656195d4eb6db74e10299c4f781c53e7e2683a2",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Wilson 텐션 범위(나일론·거트 50~60, 하이브리드 46~56, 폴리 44~54lbs와 kg 병기), 폴리 2lbs 낮게, 폴리 풀베드 54lbs 이하가 모두 제조사 페이지와 일치합니다.",
+        "ITF 2026 규칙 부록 II(줄 패턴)와 규칙 4 사례 3(댐프너는 교차 패턴 바깥) 설명이 원문과 정확히 맞습니다.",
+        "모델 순위·선수 사용 주장·엘보 예방 주장을 걷어내고, 편집부 메모를 제조사 내용과 칸으로 분리했습니다.",
+        "Babolat의 게이지·텐션 효과(얇은 게이지·낮은 텐션=편안함·파워, 굵은 게이지·높은 텐션=컨트롤·스핀·내구성)와 3개월 권장이 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "6. 팔꿈치가 아플 때 / 핵심 요약 / FAQ 4",
+          "reason": "NHS의 GP 기준은 '휴식과 자가 관리를 최소 2주(at least 2 weeks) 한 뒤에도 통증이 남으면'인데 본문은 '2주 넘게'로 옮겨 기준을 아주 조금 좁혔습니다. 진료 시점이 사실상 달라지지는 않아 거부 사유로 보지는 않았습니다.",
+          "fix": "'쉬고 자가 관리를 2주 이상 해도 통증이 남으면 GP(일차 진료 의사)를 만나라'로 바꾸세요(FAQ 포함 모든 위치)."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료",
+          "reason": "재질 특성 근거가 모두 제조사 블로그·도움말(Wilson, Babolat)이고, Wilson 재스트링 글은 2023년 갱신본입니다. 제조사 밖의 장비 근거(USTA·LTA 등)가 없습니다.",
+          "fix": "가능하면 USTA나 LTA의 스트링 안내를 한 곳 추가해 제조사 설명을 교차 확인하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "2. 텐션 출발 범위",
+          "reason": "같은 Wilson 페이지에 있는 실력·스타일별(입문/중급/상급, 파워/컨트롤) 텐션 표를 쓰지 않아, '범위 가운데에서 시작'이라는 편집부 제안보다 구체적인 제조사 출발점을 놓쳤습니다.",
+          "fix": "Wilson 표의 실력·스타일별 값을 출처와 함께 짧게 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "1. 재질 네 가지",
+          "reason": "게이지(굵기) 숫자 범위나 멀티필라멘트 텐션 범위는 다루지 않습니다(Wilson 텐션 페이지가 멀티를 따로 다루지 않음).",
+          "fix": "제조사 페이지가 제시하는 게이지 표기(예: 제품 사양의 mm/게이지)를 읽는 법을 한 문단 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "1. 재질 표 '나일론(인조 거트)' 행",
+          "reason": "Wilson 원문은 'nylon or natural gut'을 탄성 재질로 묶는데, 표는 그 문장을 '나일론(인조 거트)' 행에만 붙여 '거트'가 천연 거트인지 인조 거트인지 독자가 헷갈릴 수 있습니다.",
+          "fix": "'Wilson은 나일론과 천연 거트를 탄성 재질로 묶어 50~60lbs를 제시한다'로 명확히 쓰세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wilson-tension",
+          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "재질별 첫 스트링 텐션 범위와 kg 값",
+            "높은 텐션=컨트롤, 느슨한 텐션=파워",
+            "폴리는 나일론보다 2lbs(1kg) 느슨하게",
+            "nylon or natural gut = elastic materials"
+          ]
+        },
+        {
+          "id": "wilson-restring",
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "머신에서 내려온 순간부터 텐션 손실",
+            "폴리가 멀티보다 텐션이 빨리 빠지고 열·햇볕에서 더 빨리 닳음",
+            "천연 거트 습기 흡수, 거트·멀티 보풀",
+            "주당 횟수=연간 재스트링 경험칙과 그 한계",
+            "새 줄이 충격을 더 잘 흡수"
+          ]
+        },
+        {
+          "id": "wilson-choose-racket",
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "폴리 풀베드 54lbs 위로 매지 말 것"
+          ]
+        },
+        {
+          "id": "babolat-string",
+          "url": "https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "천연 거트 탄성·파워·텐션 유지",
+            "멀티 성장 단계 선수·내구성",
+            "RPM 13세 이상 경기 선수",
+            "12~14세 하이브리드",
+            "게이지·텐션 효과",
+            "3개월마다 재스트링 권장(2024-11-27)"
+          ]
+        },
+        {
+          "id": "tennis-australia-racquet",
+          "url": "https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "입문자는 라켓에 달려 온 줄로 시작"
+          ]
+        },
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "부록 II 줄 패턴 요건",
+            "규칙 4 사례 3 댐프너 위치"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "주 증상 팔꿈치 바깥쪽 통증",
+            "악화 활동 피하거나 줄이기",
+            "자가 관리 최소 2주 후 통증이면 GP",
+            "쉬면 보통 낫지만 1년 넘게 갈 수 있음"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "정적 페이지 src/app/blog/tennis-string-guide/page.tsx가 렌더됨. part1.ts 사본과 blog-posts.js 메타데이터가 본문과 일치. 내부 링크 /utility/string-tension, /blog/string-replacement-cycle-guide, /blog/tennis-string-dead-feel-check 모두 존재.",
+        "NHS 페이지에는 긴급(111/A&E) 기준이 없어 생략은 축소가 아님. '점점 심해지면' 진료는 기준을 넓힌 것이라 허용.",
+        "가격·순위·선수 주장 없음 확인."
+      ],
+      "reviewedAt": "2026-12-26T12:44:34+09:00"
+    },
+    {
+      "route": "/blog/string-replacement-cycle-guide",
+      "contentHash": "7df451e9e58799c0c5760839fe4f53daa33a41a316d7b40b50df117f33527160",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Wilson·Tennis Australia의 '주당 횟수=연간 재스트링' 경험칙과 Babolat의 3개월 권장을 출처별로 정확히 대비했고, Wilson이 스스로 적은 한계(주 1회 미만 미고려, 충분히 자주가 아님)까지 옮겼습니다.",
+        "주당 횟수별 계산표가 두 경험칙을 그대로 산술 적용했고 편집부 계산임을 밝혔습니다.",
+        "교체 전후 20구 비교를 '텐션 측정이 아니라 느낌 기록'이라고 명시해 측정처럼 보이지 않게 했습니다.",
+        "part26-quality-rewrites.ts가 마지막에 펼쳐져 템플릿 본문을 대체하고, 인라인 FAQ 제목으로 FAQ가 두 번 렌더되지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "팔이 불편하다면 / FAQ '줄을 새로 매면 팔꿈치 통증이 낫나요?'",
+          "reason": "NHS의 GP 기준은 '휴식과 자가 관리를 최소 2주(at least 2 weeks) 한 뒤에도 통증이 남으면'인데 본문은 '2주 넘게'로 옮겨 기준을 아주 조금 좁혔습니다. 진료 시점이 사실상 달라지지는 않아 거부 사유로 보지는 않았습니다.",
+          "fix": "'쉬고 자가 관리를 2주 이상 해도 통증이 남으면 GP(일차 진료 의사)를 만나라'로 바꾸세요(FAQ 포함 모든 위치)."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "제조사가 말하는 두 가지 경험칙",
+          "reason": "Wilson 재스트링 페이지에 있다는 연간 최소 재스트링 기준표를 작성자도 나도 텍스트로 읽지 못했습니다. 같은 출처의 핵심 표를 확인하지 못한 채 비교표를 만들었습니다.",
+          "fix": "Wilson 페이지의 기준표를 브라우저로 열어 확인하고, 수치가 본문 비교와 다르면 표에 반영하거나 '확인하지 못한 표가 있다'고 밝히세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "내 횟수에 대입해 보기",
+          "reason": "위 Wilson 기준표가 빠져 독자가 Wilson의 '최소 주기'를 비교할 수 없습니다.",
+          "fix": "확인한 Wilson 기준표 값을 계산표에 한 열로 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "끊어질 때까지 쓰면 안 되는 이유",
+          "reason": "재질별(폴리/멀티)로 주기를 어떻게 달리 잡을지는 '기록을 더 꼼꼼히'에 그칩니다.",
+          "fix": "Wilson이 폴리는 더 자주 다시 매야 한다고 쓴 부분을 계산표 아래에 한 줄로 연결하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wilson-restring",
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "텐션 손실은 머신에서 내려온 순간부터",
+            "텐션 저하 시 컨트롤·탑스핀 감소, 폴리에서 특히",
+            "폴리는 멀티보다 빨리 빠지고 열·햇볕에서 더 빨리 닳음",
+            "주당 횟수 경험칙과 그 한계",
+            "노칭·보풀·죽은 느낌",
+            "새 줄 충격 흡수, 팔·팔꿈치 문제 시 특히 중요"
+          ]
+        },
+        {
+          "id": "tennis-australia-racquet",
+          "url": "https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "주당 플레이 횟수=연간 재스트링 횟수",
+            "입문자 기본 줄"
+          ]
+        },
+        {
+          "id": "babolat-string",
+          "url": "https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "3개월에 한 번 재스트링 권장, 큰 텐션 저하 방지"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "악화 활동 피하거나 줄이기",
+            "자가 관리 최소 2주 후 통증이면 GP"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "/blog/[slug]로 렌더(정적 페이지 없음). blog-posts.js 제목·요약·태그·updatedAt이 본문과 일치. 내부 링크 /utility/string-replacement-reminder, /blog/tennis-string-dead-feel-check, /blog/tennis-string-guide 존재.",
+        "교체 주기 수치는 모두 Wilson·Tennis Australia·Babolat에 귀속되어 있음(배치 82 거부 사유 해당 없음)."
+      ],
+      "reviewedAt": "2026-12-26T12:44:34+09:00"
+    },
+    {
+      "route": "/blog/tennis-string-dead-feel-check",
+      "contentHash": "1ee42de662ee457cb8a36cfe91f13abe2d6ff7e6352334968ad4d6c6ec276426",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Wilson이 꼽은 세 신호(교차점 노칭, 거트·멀티 보풀, 단단하고 죽은 느낌이 팔에 거칠 수 있음)를 원문 그대로 옮겼습니다.",
+        "점검표에서 제조사 신호와 편집부 감각 항목(공 길이, 줄 제자리)을 '근거' 칸으로 분리해 감각 항목이 측정처럼 보이지 않게 했습니다.",
+        "팔 통증은 줄 문제로 단정하지 않고 멈추라고 하며, 줄 교체를 치료로 제시하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "팔이 아플 때는 줄보다 몸이 먼저 / FAQ 4",
+          "reason": "NHS의 GP 기준은 '휴식과 자가 관리를 최소 2주(at least 2 weeks) 한 뒤에도 통증이 남으면'인데 본문은 '2주 넘게'로 옮겨 기준을 아주 조금 좁혔습니다. 진료 시점이 사실상 달라지지는 않아 거부 사유로 보지는 않았습니다.",
+          "fix": "'쉬고 자가 관리를 2주 이상 해도 통증이 남으면 GP(일차 진료 의사)를 만나라'로 바꾸세요(FAQ 포함 모든 위치)."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료",
+          "reason": "교체 신호 근거가 Wilson 블로그 한 곳(2023년 갱신)뿐입니다.",
+          "fix": "Babolat 도움말이나 USTA 장비 안내 중 교체 신호를 다룬 공식 페이지를 하나 더 확인해 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "라켓을 들고 1분 점검표",
+          "reason": "보풀이 생기지 않는 폴리 사용자에게는 확인할 수 있는 제조사 신호가 노칭·죽은 느낌뿐인데, 이 점을 점검표에서 따로 안내하지 않습니다(FAQ에만 간접 언급).",
+          "fix": "점검표 아래에 '폴리는 단일 섬유라 보풀이 거의 없으니 노칭과 느낌, 친 횟수를 본다'는 한 줄을 추가하세요(Wilson 근거)."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "분량이 짧고, 텐션 저하를 집에서 확인할 방법이 없다는 한계나 재질별 신호 차이를 깊게 다루지 않습니다.",
+          "fix": "재질별(거트·멀티·폴리)로 먼저 나타나는 신호를 표 한 줄씩으로 정리하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wilson-restring",
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "노칭·보풀·죽은 느낌",
+            "텐션 손실은 머신에서 내려온 순간부터",
+            "텐션 저하 시 컨트롤·탑스핀 감소, 폴리에서 특히",
+            "새 줄 충격 흡수"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "주 증상 팔꿈치 바깥쪽 통증",
+            "악화 활동 피하거나 줄이기",
+            "자가 관리 최소 2주 후 통증이면 GP"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "/blog/[slug]로 렌더, part26 항목이 part9 템플릿을 대체. 제목 '체크포인트 5가지'와 점검표 5행 일치. 내부 링크 존재 확인.",
+        "'중요한 경기 앞에서' 팁은 편집부 운영 팁으로 표시됨."
+      ],
+      "reviewedAt": "2026-12-26T12:44:34+09:00"
+    },
+    {
+      "route": "/blog/tennis-racket-recommendation-guide-2026",
+      "contentHash": "b779e47a97f3547427bd1f2289584fdf865cd8f38fd9b66c7a15ca19d012f3fe",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "BEST 5 순위, 모델별 사양 수치, 선수 사용 주장, 엘보 차단 주장을 모두 제거해 배치 82의 순위·사양·가격 거부 사유가 남아 있지 않습니다.",
+        "USTA 입문자 범위(헤드 100~115제곱인치, 9.5~11온스, 표준 27인치)와 Wilson 실력별 헤드(105~110/100~105/95~100), 9~12온스(줄 포함), 연장형 27.25~27.5인치가 원문과 일치합니다.",
+        "온스·인치 환산(269~312g, 255~340g, 645제곱센티미터, 68.6cm)을 다시 계산해 보니 모두 맞습니다.",
+        "LTA 자 측정(손가락을 붙여 편 상태, 아래 주름~약지 끝)·검지 검사·사이즈 사이면 작은 쪽, ITF 부록 II 크기 상한이 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "6. 시타 중 통증이 생기면",
+          "reason": "NHS의 GP 기준은 '휴식과 자가 관리를 최소 2주(at least 2 weeks) 한 뒤에도 통증이 남으면'인데 본문은 '2주 넘게'로 옮겨 기준을 아주 조금 좁혔습니다. 진료 시점이 사실상 달라지지는 않아 거부 사유로 보지는 않았습니다.",
+          "fix": "'쉬고 자가 관리를 2주 이상 해도 통증이 남으면 GP(일차 진료 의사)를 만나라'로 바꾸세요(FAQ 포함 모든 위치)."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "2. 실력별 시작 범위 표",
+          "reason": "Wilson 페이지는 실력별 표에서 오버사이즈를 105~110으로, 다른 절에서는 106제곱인치 이상으로 적어 스스로 일관되지 않은데, 이 점을 밝히지 않았습니다. USTA 근거도 2017년 잡지 기사 재게재본입니다.",
+          "fix": "표 아래에 'Wilson 페이지 안에서도 헤드 구분 기준이 절마다 조금 다르다'와 USTA 글의 게시 연도를 출발점 한계로 한 줄 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "4. 제조사 사양표 읽을 때 확인할 것",
+          "reason": "Wilson이 같은 페이지에서 설명하는 줄 패턴(16x19 스핀 여지, 18x20 정밀·컨트롤)과 헤드 라이트의 진동 감소 설명을 사양표 읽기에서 빠뜨렸습니다.",
+          "fix": "줄 패턴 항목을 Wilson 원문 표현으로 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "5. 시타 기록표로 결정하기",
+          "reason": "시타 기회를 얻는 방법(매장·동호회 시타 라켓)이나 중고 구매 시 확인할 점처럼 구매 단계의 실제 문제는 다루지 않습니다.",
+          "fix": "가격 없이, 시타 라켓을 빌릴 때 확인할 사양(무게 줄 포함 여부, 그립 사이즈, 줄 상태)을 한 문단 추가하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "슬러그·제목",
+          "reason": "슬러그가 'recommendation-guide-2026'이라 모델 추천을 기대한 독자에게는 모델 정보가 없습니다. 근거 있는 선택이지만 검색 의도와 일부 어긋납니다.",
+          "fix": "1절에 '모델을 비교하려면 제조사 공식 사양 페이지의 어느 항목을 표에 옮기면 되는지'를 예시 없이 단계로 안내해 의도 차이를 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-racquet-size",
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "입문자 헤드 100~115, 무게 9.5~11온스, 표준 27인치(강점·약점 파악 전)",
+            "헤드 크기·무게·길이 효과(2017-06-05)"
+          ]
+        },
+        {
+          "id": "wilson-choose-racket",
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "실력별 헤드 105~110/100~105/95~100",
+            "성인 9~12온스(strung)",
+            "입문자는 가볍고 헤드 큰 라켓",
+            "밸런스 음수=헤드 라이트(다루기 쉬움), 양수=헤드 헤비(기본 파워)",
+            "표준 27, 연장 27.25~27.5인치",
+            "확실하지 않으면 약간 작은 그립"
+          ]
+        },
+        {
+          "id": "lta-grip",
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "자 측정·검지 검사",
+            "사이즈 사이면 작은 쪽, 오버그립"
+          ]
+        },
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "라켓 73.7cm×31.7cm, 타구면 39.4cm×29.2cm 상한"
+          ]
+        },
+        {
+          "id": "tennis-australia-racquet",
+          "url": "https://www.tennis.com.au/play/equipment/choosing-a-tennis-racquet",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "입문자 기본 줄"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "악화 활동 피하거나 줄이기",
+            "자가 관리 최소 2주 후 통증이면 GP"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "정적 페이지가 렌더. blog-posts.js의 badge '인기 글'은 사이트 배지로 제품 순위 주장은 아니지만, 제목이 순위를 부정하는 글에 붙어 있어 '최신 글' 등으로 바꾸는 것을 고려할 만함.",
+        "내부 링크 /blog/grip-size-check-guide, /utility/grip-size-checker, /blog/tennis-racket-selection-guide, /blog/tennis-string-guide 존재 확인."
+      ],
+      "reviewedAt": "2026-12-26T12:44:34+09:00"
+    },
+    {
+      "route": "/blog/tennis-racket-selection-guide",
+      "contentHash": "c417dfb5bcd77925bb7ebcd1266a6fc84cd9a0efff3783017f8484e7f4c43d74",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA(헤드·무게·길이 효과, 입문자 범위, 협응력 좋거나 길고 부드러운 스윙을 원하면 작은 헤드)와 Wilson(106제곱인치 구분, 9~12온스 줄 포함, 밸런스 부호, 27/27.25~27.5인치) 내용이 원문과 일치합니다.",
+        "무게·밸런스 mm 구간표, NTRP별 표, 지역·계절 텐션 수치, 가격, 30% 손실 같은 근거 없는 수치를 모두 제거했습니다.",
+        "'한 번에 한 가지만 바꾸는' 비교 기록표와 읽는 법이 편집부 의견으로 표시되어 있고 실제로 쓸 만합니다.",
+        "ITF 부록 II 길이 상한과 줄 패턴 요건이 원문과 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "7. 통증이 있을 때",
+          "reason": "NHS의 GP 기준은 '휴식과 자가 관리를 최소 2주(at least 2 weeks) 한 뒤에도 통증이 남으면'인데 본문은 '2주 넘게'로 옮겨 기준을 아주 조금 좁혔습니다. 진료 시점이 사실상 달라지지는 않아 거부 사유로 보지는 않았습니다.",
+          "fix": "'쉬고 자가 관리를 2주 이상 해도 통증이 남으면 GP(일차 진료 의사)를 만나라'로 바꾸세요(FAQ 포함 모든 위치)."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "1. 사양 여섯 가지 표 '줄 패턴' 행 / 4절 둘째 문단",
+          "reason": "표는 성긴 패턴에 대해 '이 글에서 확인한 공식 자료에 직접 설명 없음'이라고 적었지만, 이 글이 인용한 Wilson 'How to Choose a Tennis Racket' 페이지의 'String Pattern Matters' 절은 16x19(오픈)는 스핀 여지와 관용성, 18x20(덴스)은 낮은 탄도와 정밀성을 준다고 직접 설명합니다. 인용한 출처에 대한 서술이 사실과 다릅니다.",
+          "fix": "표의 줄 패턴 행을 'Wilson: 16x19(오픈)는 스핀 여지·관용성, 18x20(덴스)은 낮은 탄도·정밀성'으로 바꾸고 4절 문단과 FAQ 3도 맞추세요(수치는 없다는 점은 유지)."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "2. 무게와 헤드 크기",
+          "reason": "Wilson 페이지가 절마다 헤드 구분 기준(106+ vs 105~110)을 다르게 적은 점을 밝히지 않았고, 같은 페이지의 줄 패턴 절을 읽고도 쓰지 않았습니다.",
+          "fix": "106제곱인치 구분 옆에 Wilson 실력별 표의 105~110 표기가 다르다는 점을 한 줄로 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "4. 그립 사이즈와 줄 패턴 / FAQ 3",
+          "reason": "독자 질문(사양이 각각 무엇을 바꾸나)에서 줄 패턴 답이 '공식 자료로 말할 수 없다'에 그쳐, 출처에 있는 방향 정보를 독자가 받지 못합니다.",
+          "fix": "Wilson의 16x19/18x20 설명을 방향으로 옮기고, 차이를 기록표로 확인하는 방법을 이어 쓰세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3. 밸런스와 길이",
+          "reason": "스윙웨이트처럼 사양표에 자주 나오는 항목이나 밸런스 mm·포인트 환산은 다루지 않습니다.",
+          "fix": "제조사가 공개한 밸런스 표기 방식(예: 사이트 내 /blog/tennis-racket-balance-head-light-guide 근거)을 링크로 연결하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-racquet-size",
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/how-does-a-racquet-s-size--weight-and-length-affect-my-strokes-.html",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "헤드 크기·무게·길이 효과",
+            "입문자 100~115제곱인치, 협응력 좋거나 길고 부드러운 스윙이면 작은 쪽",
+            "9.5~11온스, 힘이 좋으면 무거운 쪽",
+            "강점·약점 파악 전 표준 27인치"
+          ]
+        },
+        {
+          "id": "wilson-choose-racket",
+          "url": "https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "성인 9~12온스(strung)",
+            "Midsize/Midplus 106 미만, Oversize 106 이상",
+            "밸런스 부호와 효과",
+            "표준 27, 연장 27.25~27.5인치",
+            "상급자 dense string patterns",
+            "String Pattern Matters: 16x19 스핀 여지, 18x20 정밀성(본문이 반영하지 못함)"
+          ]
+        },
+        {
+          "id": "lta-grip",
+          "url": "https://lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "자 측정(손가락 붙여 편 상태)·검지 검사, 사이즈 사이면 작은 쪽, 오버그립"
+          ]
+        },
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "라켓 전체 길이 73.7cm 상한",
+            "줄 패턴 교차·번갈아 엮임, 대체로 고르고 가운데가 더 성기면 안 됨"
+          ]
+        },
+        {
+          "id": "wilson-tension",
+          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "높은 텐션=컨트롤, 느슨한 텐션=파워"
+          ]
+        },
+        {
+          "id": "nhs-tennis-elbow",
+          "url": "https://www.nhs.uk/conditions/tennis-elbow",
+          "official": true,
+          "checkedAt": "2026-12-26T12:40:00+09:00",
+          "claims": [
+            "악화 활동 피하거나 줄이기",
+            "자가 관리 최소 2주 후 통증이면 GP"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "정적 페이지 렌더, 이미지 /images/blog/tennis-racket-selection-guide.png 존재. 날짜 prop 2024-01-15와 blog-posts.js date 2025-11-01 불일치는 기존 상태.",
+        "facts·usefulness가 바닥 점수에 걸려 있어 줄 패턴 서술 수정을 강하게 권함.",
+        "scripts/audit-article-table-rendering.mjs 기대값 27→24 변경은 다른 경로(t08-racket-demo-purchase-pause)의 표 변환 때문이며 이 5개 경로와 무관."
+      ],
+      "reviewedAt": "2026-12-26T12:44:34+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-26T12:44:34+09:00",
+  "postReviewEdits": []
+}
