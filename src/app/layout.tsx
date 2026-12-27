@@ -60,12 +60,14 @@ const archivoBlack = Archivo_Black({
 });
 
 const interTight = Inter_Tight({
+  preload: false,
   subsets: ["latin"],
   variable: "--font-inter-tight",
   display: "swap",
 });
 
 const jetbrainsMono = JetBrains_Mono({
+  preload: false,
   subsets: ["latin"],
   variable: "--font-jetbrains",
   display: "swap",
@@ -226,8 +228,9 @@ export default function RootLayout({
         <WebSiteSchema />
         <div className="group/design-root relative flex min-h-screen w-full flex-col overflow-x-hidden">
           <div className="layout-container flex h-full grow flex-col">
+            <a className="skip-link" href="#main-content">본문 바로가기</a>
             <Header />
-            <main className="flex-1 pb-16 md:pb-0">{children}</main>
+            <main id="main-content" tabIndex={-1} className="flex-1 pb-16 md:pb-0">{children}</main>
             <CafeBanner />
             <Footer />
             <MobileNav />

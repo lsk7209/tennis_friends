@@ -1,5 +1,21 @@
 @import "tailwindcss";
 
+.skip-link {
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 10000;
+  padding: 0.75rem 1rem;
+  background: #fff;
+  color: #111;
+  transform: translateY(-150%);
+}
+
+.skip-link:focus {
+  transform: none;
+  outline: 3px solid #1659b7;
+}
+
 @theme {
   /* Court Palette */
   --color-court-ink:    #0A0E1A;
