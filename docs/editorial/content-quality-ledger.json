@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:32:00.807Z",
+  "updatedAt": "2026-12-28T08:01:07.276Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -86498,9 +86498,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 84 author A (executor); Risky batch 84 fix authors (executor)",
+      "readerQuestion": "처음 테니스화를 살 때 매장에서 무엇을 어떤 순서로 확인하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "2e4aacd1b5eeb75ceaeeb41fc31ea1897c520b8d85633d507a306d848a604709",
@@ -86510,18 +86510,94 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "aa6cba75f633e2e58eed18395c663797e1537e66cc1d31b79b01f305ec4dab61",
-        "scores": {},
-        "score": null,
+        "contentHash": "baa679fdf37fe6c9d04164b5cf38cde89ef48d92e4554e9cbeb9ece251f9ba9c",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "하루 끝·운동 뒤 착용, 같은 종류 양말",
+            "주 2회 넘으면 종목용 신발",
+            "뒤꿈치 잡힘, 발가락 답답하지 않게, 끈 조이기, 여러 끈 묶기 방식",
+            "쿠션은 신지 않아도 시간이 지나면 덜 효과적",
+            "75,000÷체중 마일 기준은 러닝화 항목",
+            "Cleats(넓은 컷)·Golf(깔창 분리) 항목의 보조기 설명",
+            "평평한 면에서 straight, even, without defects / 카펫·타일 걷기",
+            "화면에 검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/shoes-finding-the-right-fit/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "서서 측정, 해마다 측정, 큰 발에 맞춤",
+            "사이즈만 보고 사지 말 것",
+            "가장 긴 발가락과 앞끝 사이 1/2인치",
+            "같은 두께 양말, 하루 끝 구매",
+            "폭 A~E 문자 표기",
+            "늘리거나 패드가 필요한 신발은 사지 말 것",
+            "화면에 검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.asics.com/gb/en-gb/tennis-advice/choosing-the-right-tennis-shoes/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "fit very snugly, 충분히 넓되 신발 안 움직임 적게",
+            "통기성 테니스 양말이 쿠션·편안함 추가",
+            "하드코트화 modified herringbone, 클레이·잔디 포함 여러 코트에서 사용 가능",
+            "2022-04-21 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.asics.com/au/en-au/blog/how-to-choose-tennis-shoes",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "snug but not tight, 방향 전환·밀어내기·급정지·끌기를 위한 발가락 여유",
+            "하드코트: 'The highly abrasive surface demands a durable outsole'(friction이라는 말 없음)",
+            "클레이: 접지력이 크지 않아 grip 필요, 홈에서 흙이 쉽게 빠져야",
+            "잔디: may be slippery",
+            "2024-02-14 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nike.com/a/best-shoes-tennis",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "러닝화는 앞으로 달리기용, 테니스화는 좌우 지지; 규칙적으로 칠 거면 좋은 대안 아님",
+            "코트 표면에 맞춘 테니스화 선택",
+            "2024-08-08 수정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:00:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json",
+        "contentHash": "baa679fdf37fe6c9d04164b5cf38cde89ef48d92e4554e9cbeb9ece251f9ba9c"
       },
       "checks": [],
       "deployment": {
@@ -86535,7 +86611,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86548,9 +86624,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 84 author A (executor); Risky batch 84 fix authors (executor)",
+      "readerQuestion": "테니스화를 고르고 신을 때 내가 반복하는 실수는 무엇이고 어떻게 바로잡나요?",
       "differentiation": null,
       "before": {
         "contentHash": "ee751bd33404c83cb99eac15a51e6c4f210f59b312ec0b3070e546439d67d0be",
@@ -86560,18 +86636,118 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e299f68df464d14f43333f395eb2cca403ff278e27fbd62670051b44dada0dce",
-        "scores": {},
-        "score": null,
+        "contentHash": "185a420feb3cab4dd757f6caa214ab0dd9f539d78200d976f7e6335dd7d23368",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "999/A&E 4개 신호(색 변화는 '예: 파랑·회색'의 예시 구조)",
+            "NHS 111 6개 신호('very high temperature, or feel hot, cold or shivery')",
+            "PRICE: 첫 2~3일 운동·활동 중단, 체중 싣지 않기",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/shoes-finding-the-right-fit/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "서서 측정, 해마다 측정, 큰 발에 맞춤",
+            "사이즈만 보고 사지 말 것",
+            "가장 긴 발가락과 앞끝 사이 1/2인치",
+            "같은 두께 양말, 하루 끝 구매",
+            "폭 A~E 문자 표기",
+            "늘리거나 패드가 필요한 신발은 사지 말 것",
+            "화면에 검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "하루 끝·운동 뒤 착용, 같은 종류 양말",
+            "주 2회 넘으면 종목용 신발",
+            "뒤꿈치 잡힘, 발가락 답답하지 않게, 끈 조이기, 여러 끈 묶기 방식",
+            "쿠션은 신지 않아도 시간이 지나면 덜 효과적",
+            "75,000÷체중 마일 기준은 러닝화 항목",
+            "Cleats(넓은 컷)·Golf(깔창 분리) 항목의 보조기 설명",
+            "평평한 면에서 straight, even, without defects / 카펫·타일 걷기",
+            "화면에 검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.asics.com/gb/en-gb/tennis-advice/choosing-the-right-tennis-shoes/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "fit very snugly, 충분히 넓되 신발 안 움직임 적게",
+            "통기성 테니스 양말이 쿠션·편안함 추가",
+            "하드코트화 modified herringbone, 클레이·잔디 포함 여러 코트에서 사용 가능",
+            "2022-04-21 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.asics.com/au/en-au/blog/how-to-choose-tennis-shoes",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "snug but not tight, 방향 전환·밀어내기·급정지·끌기를 위한 발가락 여유",
+            "하드코트: 'The highly abrasive surface demands a durable outsole'(friction이라는 말 없음)",
+            "클레이: 접지력이 크지 않아 grip 필요, 홈에서 흙이 쉽게 빠져야",
+            "잔디: may be slippery",
+            "2024-02-14 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nike.com/a/best-shoes-tennis",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "러닝화는 앞으로 달리기용, 테니스화는 좌우 지지; 규칙적으로 칠 거면 좋은 대안 아님",
+            "코트 표면에 맞춘 테니스화 선택",
+            "2024-08-08 수정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/hard-clay-grass-and-astroturf-tennis-court-surface-guide/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "클레이는 느슨한 표면이라 멈추고 방향 바꾸기 어려움",
+            "잔디·인조잔디는 조건이 조금 더 미끄러울 때가 있음",
+            "클레이 전용 신발(큰 헤링본)",
+            "작성일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:00:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json",
+        "contentHash": "185a420feb3cab4dd757f6caa214ab0dd9f539d78200d976f7e6335dd7d23368"
       },
       "checks": [],
       "deployment": {
@@ -86585,7 +86761,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86598,9 +86774,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 84 author A (executor); Risky batch 84 fix authors (executor)",
+      "readerQuestion": "하드코트용과 클레이용 테니스화는 무엇이 다르고, 나는 어느 쪽을 골라야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "bece5dc936dd1c2a77fce20c62233e400988fe668096840512545b08455cb292",
@@ -86610,18 +86786,72 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6dafd1260986095749be6822f0eecc14a930ac8cbc3180256eb4b3233bf2f65f",
-        "scores": {},
-        "score": null,
+        "contentHash": "5e8fad00422550fc035f0ab512fa622c7f45578dc9c2e4837d19442da8678827",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.asics.com/gb/en-gb/tennis-advice/choosing-the-right-tennis-shoes/",
+          "checkedAt": "2026-12-28T16:48:00+09:00",
+          "claims": [
+            "매우 꼭 맞게, 신발 안 움직임 최소, 충분히 넓되 헐겁지 않게, 하드코트 변형 헤링본(그립+슬라이드, 여러 코트 사용 가능), 클레이 헤링본·지그재그, 잔디 pimple, 실내 완전히 매끈한 밑창, 안정성 대 스피드, 베이스라이너는 조금 더 무겁고 안정적인 신발, 통기성 테니스 양말(2022-04-21)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.asics.com/au/en-au/blog/how-to-choose-tennis-shoes",
+          "checkedAt": "2026-12-28T16:48:00+09:00",
+          "claims": [
+            "snug but not tight, 발가락 쪽 wiggle room(방향 전환·밀어내기·급정지·끌기), 하드코트 highly abrasive → durable outsole·충격 흡수, 클레이 접지 부족→최대 그립·홈에서 흙 빠짐·자국 없음, 잔디 덜 abrasive·평평한 밑창·미끄러울 수 있음(2024-02-14)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nike.com/a/best-shoes-tennis",
+          "checkedAt": "2026-12-28T16:48:00+09:00",
+          "claims": [
+            "코트 표면에 맞춘 테니스화, 러닝화는 전방 동작용·규칙적으로 칠 거면 대안 아님(급할 땐 가능), 러닝화보다 쿠션 적음, 헤링본 다방향 패턴, 하드코트 내구성, 클레이 미끄러운 표면용 트랙션(2024-08-08 수정)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/hard-clay-grass-and-astroturf-tennis-court-surface-guide/",
+          "checkedAt": "2026-12-28T16:48:00+09:00",
+          "claims": [
+            "하드코트 기반(타맥·아스팔트·콘크리트), 다른 표면보다 그립, 클레이 느슨한 표면·슬라이드·더 큰 헤링본 클레이 전용화, 잔디 pimple, 인조잔디 모래 충전·낮고 빠른 바운드·젖으면 더 빨리 미끄러짐, 잔디·인조잔디에서 조금 더 미끄러운 조건, 인조잔디 신발 기준 없음(작성일 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/about-us/tennis-tech/classified-surfaces/",
+          "checkedAt": "2026-12-28T16:48:00+09:00",
+          "claims": [
+            "Court Pace Rating 1(느림)~5(빠름) 분류, 페이스만 기준·ITF 승인/보증 아님, 신발 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:00:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json",
+        "contentHash": "5e8fad00422550fc035f0ab512fa622c7f45578dc9c2e4837d19442da8678827"
       },
       "checks": [],
       "deployment": {
@@ -86635,7 +86865,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86648,9 +86878,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 84 author A (executor); Risky batch 84 fix authors (executor)",
+      "readerQuestion": "테니스화가 안 맞는 느낌일 때 양말·깔창·끈은 어떻게 점검하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "b2a3b0ecf809c68d8744d9444cc0be1464c176bfaddac27f855fd0cfc28a3921",
@@ -86660,18 +86890,70 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "af858a82260aa38a9de58adce3ff22c6b0628bbe468bbea6a2d5e845e66164a4",
-        "scores": {},
-        "score": null,
+        "contentHash": "a2761377e90b794923efcc717402d5178a35d51da3dd0f0871b96e32fe9e1b74",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "하루 끝·운동 뒤 착용, 같은 종류 양말",
+            "주 2회 넘으면 종목용 신발",
+            "뒤꿈치 잡힘, 발가락 답답하지 않게, 끈 조이기, 여러 끈 묶기 방식",
+            "쿠션은 신지 않아도 시간이 지나면 덜 효과적",
+            "75,000÷체중 마일 기준은 러닝화 항목",
+            "Cleats(넓은 컷)·Golf(깔창 분리) 항목의 보조기 설명",
+            "평평한 면에서 straight, even, without defects / 카펫·타일 걷기",
+            "화면에 검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/shoes-finding-the-right-fit/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "서서 측정, 해마다 측정, 큰 발에 맞춤",
+            "사이즈만 보고 사지 말 것",
+            "가장 긴 발가락과 앞끝 사이 1/2인치",
+            "같은 두께 양말, 하루 끝 구매",
+            "폭 A~E 문자 표기",
+            "늘리거나 패드가 필요한 신발은 사지 말 것",
+            "화면에 검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.asics.com/gb/en-gb/tennis-advice/choosing-the-right-tennis-shoes/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "fit very snugly, 충분히 넓되 신발 안 움직임 적게",
+            "통기성 테니스 양말이 쿠션·편안함 추가",
+            "하드코트화 modified herringbone, 클레이·잔디 포함 여러 코트에서 사용 가능",
+            "2022-04-21 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:00:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json",
+        "contentHash": "a2761377e90b794923efcc717402d5178a35d51da3dd0f0871b96e32fe9e1b74"
       },
       "checks": [],
       "deployment": {
@@ -86685,7 +86967,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86698,9 +86980,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 84 author A (executor); Risky batch 84 fix authors (executor)",
+      "readerQuestion": "경기 중 체인지오버에 신발 상태를 무엇부터 확인하고, 문제가 생기면 어떻게 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "9fdcc54f9ee59fc174954090e187ac58e82cdeded230b3c68b4c50e225984247",
@@ -86710,18 +86992,103 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c656ddddaec0bd1325ea36a7883842bfc30feb4ef92d5adfef62efa3b3fe7fbc",
-        "scores": {},
-        "score": null,
+        "contentHash": "47bc17866bd7bb63aa5319b751ca20bade6e5534ad03e80385388c85e94097d6",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "규칙 29a: 포인트 사이 25초, 체인지오버 90초, 첫 게임 뒤·타이브레이크 중 휴식 없음, 세트 브레이크 120초",
+            "규칙 29b: 선수 통제 밖 이유로 의류·신발·장비(라켓 제외) 파손 시 합리적 추가 시간 가능",
+            "규칙 29c: 체력 회복 추가 시간 없음, 치료 가능한 의학적 상태에 3분 메디컬 타임아웃 1회"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "999/A&E 4개 신호(색 변화는 '예: 파랑·회색'의 예시 구조)",
+            "NHS 111 6개 신호('very high temperature, or feel hot, cold or shivery')",
+            "PRICE: 첫 2~3일 운동·활동 중단, 체중 싣지 않기",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "하루 끝·운동 뒤 착용, 같은 종류 양말",
+            "주 2회 넘으면 종목용 신발",
+            "뒤꿈치 잡힘, 발가락 답답하지 않게, 끈 조이기, 여러 끈 묶기 방식",
+            "쿠션은 신지 않아도 시간이 지나면 덜 효과적",
+            "75,000÷체중 마일 기준은 러닝화 항목",
+            "Cleats(넓은 컷)·Golf(깔창 분리) 항목의 보조기 설명",
+            "평평한 면에서 straight, even, without defects / 카펫·타일 걷기",
+            "화면에 검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.asics.com/au/en-au/blog/how-to-choose-tennis-shoes",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "snug but not tight, 방향 전환·밀어내기·급정지·끌기를 위한 발가락 여유",
+            "하드코트: 'The highly abrasive surface demands a durable outsole'(friction이라는 말 없음)",
+            "클레이: 접지력이 크지 않아 grip 필요, 홈에서 흙이 쉽게 빠져야",
+            "잔디: may be slippery",
+            "2024-02-14 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.asics.com/gb/en-gb/tennis-advice/choosing-the-right-tennis-shoes/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "fit very snugly, 충분히 넓되 신발 안 움직임 적게",
+            "통기성 테니스 양말이 쿠션·편안함 추가",
+            "하드코트화 modified herringbone, 클레이·잔디 포함 여러 코트에서 사용 가능",
+            "2022-04-21 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/hard-clay-grass-and-astroturf-tennis-court-surface-guide/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "클레이는 느슨한 표면이라 멈추고 방향 바꾸기 어려움",
+            "잔디·인조잔디는 조건이 조금 더 미끄러울 때가 있음",
+            "클레이 전용 신발(큰 헤링본)",
+            "작성일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:00:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-A-editorial-review.json",
+        "contentHash": "47bc17866bd7bb63aa5319b751ca20bade6e5534ad03e80385388c85e94097d6"
       },
       "checks": [],
       "deployment": {
@@ -86735,7 +87102,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86748,9 +87115,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 84 author B (executor); Risky batch 84 fix authors (executor)",
+      "readerQuestion": "한 달에 한 번 테니스화 상태를 점검할 때 무엇을 보고 어떻게 판단하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "4aee7c7fbac4e67be7083248dbc5f07212d929c2460f0132cb6f55b7b9cd8ad5",
@@ -86760,18 +87127,68 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "8ca88a2dd836c6fffd17d758054ab42d90a593775bda78aa228d849eb9422804",
-        "scores": {},
-        "score": null,
+        "contentHash": "69035f478ba1360708a44b27fb1f40523e05f94d3ff67c18fd24d7c70c7aeda7",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/when-is-it-time-to-buy-new-pair-of-tennis-shoes.html",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "미드솔 45~60시간 경험칙, 주 1회 1시간이면 적어도 1년에 한 번",
+            "몇 달마다~1년에 한 번, 정확한 과학 없음",
+            "가벼운 신발은 빨리 닳고 무겁고 쿠션 많은 신발은 오래감, 체격 큰 선수는 빨리 닳게 함",
+            "접지력 저하, 발목·무릎·허리 뻐근함 증가가 교체 신호",
+            "TENNIS Magazine 제공, 2017-01-01"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "하루 끝·운동 뒤 착용, 같은 종류 양말",
+            "주 2회 넘으면 종목용 신발",
+            "뒤꿈치 잡힘, 발가락 답답하지 않게, 끈 조이기, 여러 끈 묶기 방식",
+            "쿠션은 신지 않아도 시간이 지나면 덜 효과적",
+            "75,000÷체중 마일 기준은 러닝화 항목",
+            "Cleats(넓은 컷)·Golf(깔창 분리) 항목의 보조기 설명",
+            "평평한 면에서 straight, even, without defects / 카펫·타일 걷기",
+            "화면에 검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "999/A&E 4개 신호(색 변화는 '예: 파랑·회색'의 예시 구조)",
+            "NHS 111 6개 신호('very high temperature, or feel hot, cold or shivery')",
+            "PRICE: 첫 2~3일 운동·활동 중단, 체중 싣지 않기",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:00:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json",
+        "contentHash": "69035f478ba1360708a44b27fb1f40523e05f94d3ff67c18fd24d7c70c7aeda7"
       },
       "checks": [],
       "deployment": {
@@ -86785,7 +87202,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86798,9 +87215,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 84 author B (executor); Risky batch 84 fix authors (executor)",
+      "readerQuestion": "내 신발 밀림을 파트너에게 어떻게 관찰해 달라고 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c5f218cc470aa0493e2778b5b43f24ed43ccd27667372ff19b7d4edf92285843",
@@ -86810,18 +87227,78 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "0ef6c9ea214f944b4922fbdb65549382cee2f64bd17f0c4a3cc06ffa16e1cd79",
-        "scores": {},
-        "score": null,
+        "contentHash": "643dd3099e75374fb3c5da543645e7d43ac66bc99e58491b890cbc27705de063",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "하루 끝·운동 뒤 착용, 같은 종류 양말",
+            "주 2회 넘으면 종목용 신발",
+            "뒤꿈치 잡힘, 발가락 답답하지 않게, 끈 조이기, 여러 끈 묶기 방식",
+            "쿠션은 신지 않아도 시간이 지나면 덜 효과적",
+            "75,000÷체중 마일 기준은 러닝화 항목",
+            "Cleats(넓은 컷)·Golf(깔창 분리) 항목의 보조기 설명",
+            "평평한 면에서 straight, even, without defects / 카펫·타일 걷기",
+            "화면에 검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.asics.com/dk/en-dk/tennis-advice/choosing-the-right-tennis-shoes/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "fit very snugly, wide enough but not too much give",
+            "2022-04-21 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.asics.com/au/en-au/blog/how-to-choose-tennis-shoes",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "snug but not tight, 방향 전환·밀어내기·급정지·끌기를 위한 발가락 여유",
+            "하드코트: 'The highly abrasive surface demands a durable outsole'(friction이라는 말 없음)",
+            "클레이: 접지력이 크지 않아 grip 필요, 홈에서 흙이 쉽게 빠져야",
+            "잔디: may be slippery",
+            "2024-02-14 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "999/A&E 4개 신호(색 변화는 '예: 파랑·회색'의 예시 구조)",
+            "NHS 111 6개 신호('very high temperature, or feel hot, cold or shivery')",
+            "PRICE: 첫 2~3일 운동·활동 중단, 체중 싣지 않기",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:00:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json",
+        "contentHash": "643dd3099e75374fb3c5da543645e7d43ac66bc99e58491b890cbc27705de063"
       },
       "checks": [],
       "deployment": {
@@ -86835,7 +87312,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86848,9 +87325,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 84 author B (executor); Risky batch 84 fix authors (executor)",
+      "readerQuestion": "연습 전 워밍업 시간에 테니스화가 발에 맞는지 어떻게 확인하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "72791d1493d4e7c479e3a73fdc4051aa360a2b4f0b4e2c5e12d298e9942091cf",
@@ -86860,18 +87337,78 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "149300a2304d7e36ac3c287b8c8381e7419f68b2b9a386187fffa54f907dbdbe",
-        "scores": {},
-        "score": null,
+        "contentHash": "d7ba3ed7614df3ed0d7560d0e9c7bab8a788f1eb9c99542928142bab091c0b86",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.asics.com/au/en-au/blog/how-to-choose-tennis-shoes",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "snug but not tight, 방향 전환·밀어내기·급정지·끌기를 위한 발가락 여유",
+            "하드코트: 'The highly abrasive surface demands a durable outsole'(friction이라는 말 없음)",
+            "클레이: 접지력이 크지 않아 grip 필요, 홈에서 흙이 쉽게 빠져야",
+            "잔디: may be slippery",
+            "2024-02-14 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.asics.com/dk/en-dk/tennis-advice/choosing-the-right-tennis-shoes/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "fit very snugly, wide enough but not too much give",
+            "2022-04-21 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "하루 끝·운동 뒤 착용, 같은 종류 양말",
+            "주 2회 넘으면 종목용 신발",
+            "뒤꿈치 잡힘, 발가락 답답하지 않게, 끈 조이기, 여러 끈 묶기 방식",
+            "쿠션은 신지 않아도 시간이 지나면 덜 효과적",
+            "75,000÷체중 마일 기준은 러닝화 항목",
+            "Cleats(넓은 컷)·Golf(깔창 분리) 항목의 보조기 설명",
+            "평평한 면에서 straight, even, without defects / 카펫·타일 걷기",
+            "화면에 검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "999/A&E 4개 신호(색 변화는 '예: 파랑·회색'의 예시 구조)",
+            "NHS 111 6개 신호('very high temperature, or feel hot, cold or shivery')",
+            "PRICE: 첫 2~3일 운동·활동 중단, 체중 싣지 않기",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:00:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json",
+        "contentHash": "d7ba3ed7614df3ed0d7560d0e9c7bab8a788f1eb9c99542928142bab091c0b86"
       },
       "checks": [],
       "deployment": {
@@ -86885,7 +87422,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86898,9 +87435,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 84 author B (executor); Risky batch 84 fix authors (executor)",
+      "readerQuestion": "중요한 포인트에서 신발 때문에 불안하지 않으려면 경기 전과 경기 중에 무엇을 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "114ecf4c1d11d10d74728f99a02913a67309c7dc96c074e291b1240a135dbd3b",
@@ -86910,18 +87447,76 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "b40c52408d97dcc057af0fe7ae04ef728d0cd9c1d00fa919b1abc613ea063204",
-        "scores": {},
-        "score": null,
+        "contentHash": "7f6563b54a2e716f8bd0b911b7804f32ccf9bf877e30b5e190c50ae076d9109c",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "규칙 29a: 포인트 사이 25초, 체인지오버 90초, 첫 게임 뒤·타이브레이크 중 휴식 없음, 세트 브레이크 120초",
+            "규칙 29b: 선수 통제 밖 이유로 의류·신발·장비(라켓 제외) 파손 시 합리적 추가 시간 가능",
+            "규칙 29c: 체력 회복 추가 시간 없음, 치료 가능한 의학적 상태에 3분 메디컬 타임아웃 1회"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/when-is-it-time-to-buy-new-pair-of-tennis-shoes.html",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "미드솔 45~60시간 경험칙, 주 1회 1시간이면 적어도 1년에 한 번",
+            "몇 달마다~1년에 한 번, 정확한 과학 없음",
+            "가벼운 신발은 빨리 닳고 무겁고 쿠션 많은 신발은 오래감, 체격 큰 선수는 빨리 닳게 함",
+            "접지력 저하, 발목·무릎·허리 뻐근함 증가가 교체 신호",
+            "TENNIS Magazine 제공, 2017-01-01"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.asics.com/au/en-au/blog/how-to-choose-tennis-shoes",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "snug but not tight, 방향 전환·밀어내기·급정지·끌기를 위한 발가락 여유",
+            "하드코트: 'The highly abrasive surface demands a durable outsole'(friction이라는 말 없음)",
+            "클레이: 접지력이 크지 않아 grip 필요, 홈에서 흙이 쉽게 빠져야",
+            "잔디: may be slippery",
+            "2024-02-14 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "999/A&E 4개 신호(색 변화는 '예: 파랑·회색'의 예시 구조)",
+            "NHS 111 6개 신호('very high temperature, or feel hot, cold or shivery')",
+            "PRICE: 첫 2~3일 운동·활동 중단, 체중 싣지 않기",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:00:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json",
+        "contentHash": "7f6563b54a2e716f8bd0b911b7804f32ccf9bf877e30b5e190c50ae076d9109c"
       },
       "checks": [],
       "deployment": {
@@ -86935,7 +87530,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86948,9 +87543,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 84 author B (executor); Risky batch 84 fix authors (executor)",
+      "readerQuestion": "테니스화를 언제 바꿀지 판단하려면 무엇을 어떻게 기록해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "0b3f1224cf784836cd3a9518c67f7773d4510fc95d4bc6ccabab72f6a19c6496",
@@ -86960,18 +87555,65 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "54c7332509f2439e2430590fe2be4dc18c4f082c0e5abf0b93cc8f616198c319",
-        "scores": {},
-        "score": null,
+        "contentHash": "e0e82e593615290c80821520d0cc72d96fdf6c8d881dc83716b46c69c02235c6",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/when-is-it-time-to-buy-new-pair-of-tennis-shoes.html",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "미드솔 45~60시간 경험칙, 주 1회 1시간이면 적어도 1년에 한 번",
+            "몇 달마다~1년에 한 번, 정확한 과학 없음",
+            "가벼운 신발은 빨리 닳고 무겁고 쿠션 많은 신발은 오래감, 체격 큰 선수는 빨리 닳게 함",
+            "접지력 저하, 발목·무릎·허리 뻐근함 증가가 교체 신호",
+            "TENNIS Magazine 제공, 2017-01-01"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.asics.com/au/en-au/blog/how-to-choose-tennis-shoes",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "snug but not tight, 방향 전환·밀어내기·급정지·끌기를 위한 발가락 여유",
+            "하드코트: 'The highly abrasive surface demands a durable outsole'(friction이라는 말 없음)",
+            "클레이: 접지력이 크지 않아 grip 필요, 홈에서 흙이 쉽게 빠져야",
+            "잔디: may be slippery",
+            "2024-02-14 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "999/A&E 4개 신호(색 변화는 '예: 파랑·회색'의 예시 구조)",
+            "NHS 111 6개 신호('very high temperature, or feel hot, cold or shivery')",
+            "PRICE: 첫 2~3일 운동·활동 중단, 체중 싣지 않기",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:00:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch84-B-editorial-review.json",
+        "contentHash": "e0e82e593615290c80821520d0cc72d96fdf6c8d881dc83716b46c69c02235c6"
       },
       "checks": [],
       "deployment": {
@@ -86985,7 +87627,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
