@@ -1,0 +1,569 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-28T20:21:08+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "재검토(수정 후) 9개 경로: /blog/tennis-tournament-day-routine-{match-application, partner-drill, beginner-checklist, common-mistakes, comparison-guide, equipment-setup, practice-routine, record-metrics, monthly-review} — repo /home/claude/tennis_friends, branch content/risky-batch-89 작업 트리(src/data/blog-content/part10-scheduled-300.ts 키 항목, src/data/blog-posts.js 메타데이터). proposal-FIX.json의 newValue가 작업 트리와 모두 일치함을 확인했고, blog-content/index.ts에서 뒤 파트가 이 키를 덮어쓰지 않음을 확인했습니다. 연결된 유틸리티(doubles-positioning-simulator, warmup-routine-builder, hydration-planner, matchday-packing-checklist, match-recorder, string-replacement-reminder, shoe-wear-tracker, tennis-goal-streak-tracker, tournament-schedule) 코드·메타를 읽었습니다.",
+  "sourceAccess": "WebFetch로 직접 다시 열었으나 모두 저장본으로 응답: ITF 2026 Rules of Tennis PDF(저장본, 2026-12-27 14:14 UTC 수집; 규칙 3·4 사례 4·5·10·14·15·29(a)~(e)·30·부록 VI 쇼트 세트·매치 타이브레이크 주석·노애드·노렛), USTA The Code 2015 PDF(저장본, 항목 3·4·5·6·7·17·31), USTA Friend at Court 2026(저장본, 전체 120,000자 중 두 구간 모두 읽음 — The Code는 항목 제목만 있고 본문 없음), USTA 10-minute warm-up(저장본 2026-12-27 19:52 UTC), NHS How to warm up(저장본 2026-12-27 23:44 UTC, 사전 상담 목록 원문 확인), NHS Sprains and strains(저장본 2026-12-27 21:23 UTC, 목록·각주 단어 단위 대조), 질병관리청 온열질환 보도(작성 2024-06-11·최종수정 06-12, 저장본으로 판단), AHA Warm Up Cool Down(저장본, 일시 불명), HEAD stringing(저장본), Wilson restring(저장본, 일시 불명), AAOS OrthoInfo athletic shoes(저장본 2026-12-28 08:59 UTC), KATO openList(일시 불명). 열지 못한 출처 없음. 라이브 응답은 하나도 없었으므로 모든 대조는 위 저장본 기준입니다.",
+  "items": [
+    {
+      "route": "/blog/tennis-tournament-day-routine-beginner-checklist",
+      "contentHash": "cf1d09281112f7c8b577083102b6635c804b33d5e06195e86851f0cca565bc0d",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "쇼트 세트 설명이 부록 VI 원문대로 '4게임 선취, 2게임 차, 4-4 타이브레이크(주관 단체 재량으로 3-3)'로 고쳐졌습니다.",
+        "규칙 3(공 개수·교체 방식 사전 공지), 29(e)(워밍업 최대 5분, 주최 측 달리 정할 수 있음), 29(c)(사전 공지 시 화장실 휴식), 규칙 4 사례 4·5, 29(b)(라켓 제외)가 PDF와 맞습니다.",
+        "KATO 일정 페이지 설명(대회명·참가 부·기간 목록, 대회규정·대회공지사항 별도 메뉴)이 실제 페이지와 맞고, 출발 시각 역산표가 근거와 편집부 제안을 칸으로 나눠 실전성이 높습니다.",
+        "질병관리청 응급조치 문장(시원한 곳, 체온 내리기, 호전 없으면 의료기관, 의식 없으면 119, 음료 억지로 먹이지 않기)이 원문 의미 그대로입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "자주 묻는 질문 – 라켓을 꼭 두 자루 챙겨야 하나요?",
+          "reason": "'여벌이 없으면 끊어진 라켓으로 계속 치거나 체인지오버 시간 안에 해결해야 한다'는 규칙 29(b)의 '라켓 추가 시간 없음'을 체인지오버 한정으로 좁힙니다. 규칙상 포인트 사이 25초 안의 교체도 가능하며, 장비 편은 이미 '25초나 90초'로 고쳤습니다.",
+          "fix": "'포인트 사이(최대 25초)나 체인지오버(최대 90초) 등 규칙이 정한 시간 안에서 해결해야'로 장비 편과 맞추세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "코트에 들어간 뒤 / 참고 자료",
+          "reason": "USTA The Code 본문은 2015년판 PDF에서만 대조했고, 2026년판 Friend at Court는 항목 제목(3·4·5·6·7·17·31)만 확인됩니다(제가 연 저장본에도 The Code 본문은 없었음). 페이지가 이 한계를 스스로 밝힌 점은 좋지만 현행판 본문 대조가 빠져 있습니다.",
+          "fix": "2026년판 Friend at Court의 The Code 본문을 열어 항목 문구를 대조하거나, USTA가 게시한 현행 The Code 본문 페이지로 인용을 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "더운 날 쓰러지는 사람이 있을 때(aside)",
+          "reason": "같은 질병관리청 응급조치 상자가 시리즈 여러 편에 글자 그대로 반복돼 이 글만의 활용 정보가 늘지 않습니다.",
+          "fix": "한 편(첫 출전 체크리스트)에만 전문을 두고 나머지는 핵심 한 줄과 링크로 줄이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "가방 싸기",
+          "reason": "라켓 규칙 외 가방 항목(신발·여벌 양말·간식 등)은 체크리스트 도구로 넘겨 본문 설명이 얕습니다.",
+          "fix": "첫 출전자가 자주 빠뜨리는 항목 서너 가지를 본문에 직접 적으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "전반",
+          "reason": "'(편집부 제안)' 꼬리표와 '규칙 n은 …라고 합니다' 문형이 연달아 반복돼 읽는 리듬이 끊깁니다.",
+          "fix": "편집부 제안 표시는 단락 끝 한 번으로 모으고 문형을 다양하게 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "부록 VI 쇼트 세트·노애드·매치 타이브레이크",
+            "규칙 3, 4 사례 4·5, 29(b)·(c)·(e)"
+          ]
+        },
+        {
+          "id": "usta-code-2015",
+          "url": "https://www.usta.com/content/dam/usta/pdfs/2015_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "항목 3·4·5·6·7·17·31"
+          ]
+        },
+        {
+          "id": "usta-fac-2026",
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "2026년판 The Code 항목 제목"
+          ]
+        },
+        {
+          "id": "kdca-heat",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/214900/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "폭염 건강수칙 네 가지, 온열질환 응급조치"
+          ]
+        },
+        {
+          "id": "aha-warmup",
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "official": false,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "5~10분 워밍업, 느린 속도로, 강도 높을수록 길게"
+          ]
+        },
+        {
+          "id": "kato-openlist",
+          "url": "https://kato.kr/openList",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "대회명·참가 부·기간 목록, 대회규정·대회공지사항 별도 메뉴"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "/utility/matchday-packing-checklist는 safe-storage를 쓰지 않아 '체크한 내용은 저장되지 않음' 문구가 코드와 맞습니다.",
+        "AHA 페이지는 작성일 표기가 없고 저장본으로 응답했습니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T20:21:08+09:00"
+    },
+    {
+      "route": "/blog/tennis-tournament-day-routine-common-mistakes",
+      "contentHash": "99a58944328058182b8d7dc347231e1455132cdbea2622e1c0dcea4375ba7a55",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "실수 4에 규칙 10(1·3·이후 홀수 게임 뒤에만 교대, 짝수 게임 뒤에는 교대·90초 없음)이 들어가 1차 검토의 '반쪽 정정' 문제가 해소됐고, 표와 참고 자료에도 반영됐습니다.",
+        "노렛 방식에서 네트에 맞은 서브가 인이면 경기가 계속된다는 점(부록 VI)을 '렛인 줄 알고 받지 않으면 포인트를 잃는다'는 실전 착각으로 연결해 경험자에게 쓸모가 큽니다.",
+        "규칙 29(b)(라켓 제외)·규칙 4 사례 4, The Code 항목 3·4·17 설명이 원문과 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "실수 1 / 표 첫 행",
+          "reason": "쇼트 세트를 '(4게임 선취)'로만 적어 부록 VI의 2게임 차 조건과 4-4(주관 단체 재량 3-3) 타이브레이크가 빠졌습니다. 같은 시리즈 첫 출전 편은 이미 고쳤는데 이 편은 그대로입니다.",
+          "fix": "'쇼트 세트(4게임 선취, 2게임 차, 4-4에서 타이브레이크)'로 첫 출전 편과 맞추세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "실수 3·6 / 참고 자료",
+          "reason": "USTA The Code 본문은 2015년판 PDF에서만 대조했고, 2026년판 Friend at Court는 항목 제목(3·4·5·6·7·17·31)만 확인됩니다(제가 연 저장본에도 The Code 본문은 없었음). 페이지가 이 한계를 스스로 밝힌 점은 좋지만 현행판 본문 대조가 빠져 있습니다.",
+          "fix": "2026년판 Friend at Court의 The Code 본문을 열어 항목 문구를 대조하거나, USTA가 게시한 현행 The Code 본문 페이지로 인용을 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "더운 날 쓰러지는 사람이 있을 때(aside)",
+          "reason": "같은 질병관리청 응급조치 상자가 시리즈 여러 편에 글자 그대로 반복돼 이 글만의 활용 정보가 늘지 않습니다.",
+          "fix": "한 편(첫 출전 체크리스트)에만 전문을 두고 나머지는 핵심 한 줄과 링크로 줄이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "실수 2",
+          "reason": "코트 밖 몸 데우기를 '제자리 뛰기와 빈 스윙'으로만 적고, 워밍업 루틴 빌더도 '시간과 경기 유형을 골라'라고만 해 도구가 컨디션·집중 부위까지 네 가지를 모두 골라야 예시를 보여 준다는 점이 빠졌습니다.",
+          "fix": "NHS 기본 워밍업(최소 6분) 편으로 연결하고, 도구 설명을 '시간·경기 유형·컨디션·집중 부위를 고르면'으로 고치세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "실수 6",
+          "reason": "물 마시기와 콜 타이밍이라는 무관한 두 착각을 한 소제목에 묶어 읽기 흐름이 어색합니다.",
+          "fix": "두 항목을 소제목으로 나누거나 표 한 행씩으로 정리하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "규칙 10 홀수 게임 뒤 교대",
+            "규칙 29(a)·(b)·(c)·(e)",
+            "규칙 4 사례 4",
+            "규칙 3",
+            "부록 VI 노애드·쇼트 세트·매치 타이브레이크·노렛"
+          ]
+        },
+        {
+          "id": "usta-code-2015",
+          "url": "https://www.usta.com/content/dam/usta/pdfs/2015_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "항목 3·4·6·7·17"
+          ]
+        },
+        {
+          "id": "usta-fac-2026",
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "2026년판 The Code 항목 제목"
+          ]
+        },
+        {
+          "id": "kdca-heat",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/214900/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "갈증 없어도 규칙적으로 물, 온열질환 응급조치"
+          ]
+        },
+        {
+          "id": "aha-warmup",
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "official": false,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "5~10분 워밍업, 강도 높을수록 길게"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "워밍업 루틴 빌더 코드(generateRoutine)는 네 가지 선택이 모두 있어야 결과를 만듭니다(allSelected)."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T20:21:08+09:00"
+    },
+    {
+      "route": "/blog/tennis-tournament-day-routine-comparison-guide",
+      "contentHash": "f95316aca954ee04b09b5e3a4df898596da706a5235da14ec4e44cd4b90c9170",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "비교표 체인지오버 행의 '처음 나가는 사람' 칸에 '세트 첫 게임 뒤에는 쉬지 않고 교대'가 들어가 1차 검토의 오해 소지가 고쳐졌습니다.",
+        "'요강 없이 경기 방식·워밍업 시간·공 교체 방식을 말할 수 있는가'라는 자기 진단 기준을 규칙 3·29(e)·부록 VI와 연결해, 경험 단계를 실력이 아니라 대회 경험으로 나눈 점이 분명합니다.",
+        "Wilson의 '한동안 다시 매지 않은 여벌 라켓은 매우 다르게 느껴진다'는 설명을 여벌 라켓 관리로 정확히 옮겼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "자주 묻는 질문 – 중급이면 초보 칸은 건너뛰어도 되나요?",
+          "reason": "'더위 대비와 콜 방식처럼 두 칸이 같은 항목'이라고 했지만 비교표의 콜과 스코어 행은 두 칸 내용이 다르고, 두 칸이 같은 항목은 더위 하나뿐입니다.",
+          "fix": "'더위 대비처럼 두 칸이 같은 항목과 콜 기본(The Code 5·6·7)'처럼 표와 맞게 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "USTA The Code 본문은 2015년판 PDF에서만 대조했고, 2026년판 Friend at Court는 항목 제목(3·4·5·6·7·17·31)만 확인됩니다(제가 연 저장본에도 The Code 본문은 없었음). 페이지가 이 한계를 스스로 밝힌 점은 좋지만 현행판 본문 대조가 빠져 있습니다.",
+          "fix": "2026년판 Friend at Court의 The Code 본문을 열어 항목 문구를 대조하거나, USTA가 게시한 현행 The Code 본문 페이지로 인용을 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "처음 나가는 사람 / 여러 번 나가 본 사람 섹션",
+          "reason": "두 섹션 내용이 첫 출전 편·흔한 실수 편·체인지오버 편 문장을 거의 그대로 다시 묶어, 이 글만의 새 정보가 적습니다.",
+          "fix": "각 단계에서 '왜 이것이 먼저인가'를 보여 주는 이 글만의 판단 예(예: 처음엔 콜 즉시성보다 인·아웃 기준이 먼저인 이유)를 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "비교 표 전반",
+          "reason": "항목마다 왜 그 단계에서 우선인지 설명이 없어 표가 목록 나열에 그칩니다.",
+          "fix": "표 아래에 항목별 우선순위 이유를 한 줄씩 덧붙이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "자주 묻는 질문",
+          "reason": "본문은 '처음 나가는 사람/여러 번 나가 본 사람'인데 FAQ는 '초보/중급'을 써 용어가 섞입니다.",
+          "fix": "FAQ 용어를 본문과 통일하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "태그",
+          "reason": "태그 '초보와 중급'은 실력 비교 글로 읽혀, 대회 경험 기준이라는 제목·본문 의도와 어긋날 수 있습니다.",
+          "fix": "태그를 '첫 대회와 경험자' 등 경험 기준으로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "규칙 3, 29(a)·(b)·(c)·(e), 규칙 4 사례 4, 부록 VI"
+          ]
+        },
+        {
+          "id": "usta-code-2015",
+          "url": "https://www.usta.com/content/dam/usta/pdfs/2015_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "항목 3·4·5·6·7·17·31"
+          ]
+        },
+        {
+          "id": "usta-fac-2026",
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "2026년판 The Code 항목 제목"
+          ]
+        },
+        {
+          "id": "kdca-heat",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/214900/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "폭염 건강수칙, 응급조치"
+          ]
+        },
+        {
+          "id": "aha-warmup",
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "official": false,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "5~10분 워밍업"
+          ]
+        },
+        {
+          "id": "wilson-restring",
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "official": false,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "다시 매지 않은 여벌 라켓은 매우 다르게 느껴짐(2023-02-15 업데이트)"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T20:21:08+09:00"
+    },
+    {
+      "route": "/blog/tennis-tournament-day-routine-equipment-setup",
+      "contentHash": "5bf83affc14677e5b93661d5780f558b15e4a8afd94b62be7e1d3b68ea31bf77",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "HEAD 경험칙의 출처가 페이지 표현 그대로 'HEAD 액세서리 부문 글로벌 비즈니스 매니저로 소개된 데니스 파비안(Dennis Fabian)의 경험칙'으로 바뀌었고, '1년에 한 번은 절대적인 최소', '끊어지기 훨씬 전에 dead 상태'가 원문과 맞습니다. 원문에 없던 '탄성을 잃어'도 빠졌습니다.",
+        "라켓 교체 시점에 대한 문장을 규칙 문장이 아니라 '편집부 해석'으로 표시하고 25초·90초 두 경우를 모두 적어 1차 검토의 좁힌 해석 문제를 고쳤습니다.",
+        "Wilson(구식 경험칙, 기계에서 내리는 순간부터 장력 감소, 폴리 장력 손실이 더 빠름, 노칭·해어짐), AAOS(코트화는 모든 방향 안정성, 하루 끝·운동 뒤 신어 보기, 같은 양말) 설명이 원문과 맞고, AAOS에 교체 주기 기준이 없다는 점도 정확히 밝혔습니다.",
+        "string-replacement-reminder('알림 기능 없는 읽기 자료')·shoe-wear-tracker·matchday-packing-checklist 설명이 각 도구 메타·코드와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "highlight",
+          "reason": "본문은 25초·90초 안 대처를 '편집부 해석'으로 표시했는데 highlight는 같은 내용을 '규칙이 정한 시간 안에서 대처해야 합니다'라고 꼬리표 없이 단정해, 요약만 읽는 독자에게 규칙 문장처럼 보입니다.",
+          "fix": "highlight 끝에 '(편집부 해석)'을 붙이거나 '대처하는 것이 자연스럽습니다'로 본문과 같은 어조로 맞추세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "공과 그립",
+          "reason": "공 종류 확인 외에 새 공 몇 개로 시작하는지, 연습 공과 대회 공이 다를 때의 실무 팁이 짧습니다.",
+          "fix": "요강에서 공 개수(규칙 3의 2·3·4·6개)와 교체 시점을 기록표에 옮겨 적는 예를 한 줄 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "신발",
+          "reason": "코트 표면(하드·클레이·인조잔디)에 따른 밑창 차이 언급이 없습니다.",
+          "fix": "표면별 밑창 차이를 출처(AAOS 등)가 있는 범위에서 덧붙이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "스트링 섹션 첫 단락",
+          "reason": "한 단락에 HEAD와 Wilson 설명 일곱 가지를 몰아넣어 문장이 깁니다.",
+          "fix": "HEAD·Wilson을 단락이나 목록으로 나누세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "규칙 4 사례 4·5, 29(a)·(b), 규칙 3 공 개수 2·3·4·6"
+          ]
+        },
+        {
+          "id": "head-stringing",
+          "url": "https://www.head.com/en/tennis/tennis-strings/tennis-racquet-stringing",
+          "official": false,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "Dennis Fabian(HEAD 액세서리 부문 글로벌 비즈니스 매니저)의 경험칙, 1년 1회 최소, dead string(글 Chris Bowers, 작성일 없음)"
+          ]
+        },
+        {
+          "id": "wilson-restring",
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "official": false,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "구식 경험칙 평가, 장력 감소, 노칭·해어짐(2023-02-15 업데이트)"
+          ]
+        },
+        {
+          "id": "aaos-shoes",
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "코트화 모든 방향 안정성·단단한 접지, 하루 끝 착용, 같은 양말, 코트화 교체 주기 언급 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "HEAD 페이지는 저장본으로 응답했습니다(작성일 없음, 바이라인 Chris Bowers)."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T20:21:08+09:00"
+    },
+    {
+      "route": "/blog/tennis-tournament-day-routine-match-application",
+      "contentHash": "bbb08091b3f080a1816274d57191ecc1ca2d6dc558647a94eee1576593ade85d",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 검토의 거부 사유였던 FAQ가 ITF 2026 부록 VI 주석('매치 타이브레이크 시작 전 120초 세트 브레이크', '공 교체 시기여도 바꾸지 않음', '원래 서브 순서 유지, 복식은 팀 안 순서 변경 가능')과 그대로 맞게 고쳐졌고, summary·highlight·faq 배열·본문 <details>가 모두 같은 내용입니다.",
+        "규칙 10(1·3·이후 홀수 게임 뒤 교대, 타이브레이크 중 6포인트마다)과 규칙 29(a)(25초·90초·120초, 세트 첫 게임 뒤·타이브레이크 중 무휴식)를 표 한 장에 경기 흐름대로 배치하고, 규칙 시간과 편집부 예시를 칸으로 분리했습니다.",
+        "규칙 30 코칭(포인트 중 금지, 코트 밖 코칭은 주관 단체 허용 시, 단체전 아닌 경기의 코트 위 코칭 불가)과 29(c) 화장실 휴식 문장이 PDF와 맞습니다.",
+        "수분 섭취 계획 도구를 '편집 추정 도구이며 의학적 권고량이 아님'으로 소개한 문장이 해당 도구 layout 메타 설명과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "포인트 사이 25초를 쓰는 기준점 / 참고 자료",
+          "reason": "USTA The Code 본문은 2015년판 PDF에서만 대조했고, 2026년판 Friend at Court는 항목 제목(3·4·5·6·7·17·31)만 확인됩니다(제가 연 저장본에도 The Code 본문은 없었음). 페이지가 이 한계를 스스로 밝힌 점은 좋지만 현행판 본문 대조가 빠져 있습니다.",
+          "fix": "2026년판 Friend at Court의 The Code 본문을 열어 항목 문구를 대조하거나, USTA가 게시한 현행 The Code 본문 페이지로 인용을 바꾸세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "더운 날 쓰러지는 사람이 있을 때(aside)",
+          "reason": "같은 질병관리청 응급조치 상자가 시리즈 여러 편에 글자 그대로 반복돼 이 글만의 활용 정보가 늘지 않습니다.",
+          "fix": "한 편(첫 출전 체크리스트)에만 전문을 두고 나머지는 핵심 한 줄과 링크로 줄이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "한 세트 안에서 틈을 쓰는 순서 표",
+          "reason": "세트가 짝수 게임으로 끝나면 다음 세트 첫 게임 뒤에 교대한다는 규칙 10의 경우가 표와 본문에 없어, 세트가 6-4로 끝난 직후의 교대를 독자가 표에서 찾을 수 없습니다.",
+          "fix": "표 아래에 '세트가 짝수 게임으로 끝나면 다음 세트 첫 게임 뒤 무휴식 교대(규칙 10·29(a))' 한 줄을 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "90초와 120초에서 물과 몸 상태 챙기기 – 둘째 단락",
+          "reason": "'아래 증상이 보이면 경기를 멈추고'라는 지시 뒤에 증상 목록이 아니라 응급조치 상자 제목이 와서 무엇을 가리키는지 한 번에 읽히지 않습니다.",
+          "fix": "'아래 질병관리청 안내의 증상(두통, 어지러움 등)이 보이면'처럼 지시 대상을 문장 안에 밝혀 주세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "규칙 29(a): 포인트 사이 25초, 교대 90초, 세트 첫 게임 뒤·타이브레이크 중 무휴식, 세트 끝 120초",
+            "규칙 29(c): 회복용 추가 시간 없음, 3분 메디컬 타임아웃 1회, 사전 공지 시 화장실·옷 갈아입기 휴식",
+            "규칙 10: 1·3·이후 홀수 게임 뒤 교대, 타이브레이크 중 6포인트마다",
+            "규칙 30: 코칭 허용 범위",
+            "부록 VI 매치 타이브레이크 주석: 120초 세트 브레이크, 공 교체 안 함, 원래 서브 순서, 복식 팀 안 순서 변경 가능, 1-1(5세트는 2-2)"
+          ]
+        },
+        {
+          "id": "usta-code-2015",
+          "url": "https://www.usta.com/content/dam/usta/pdfs/2015_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "항목 31 서버가 게임 스코어·포인트 스코어를 부름",
+            "항목 17 즉시 콜",
+            "항목 6·7 의심 시 상대에게 유리, 선에 닿으면 인"
+          ]
+        },
+        {
+          "id": "usta-fac-2026",
+          "url": "https://www.usta.com/content/dam/usta/coach-organize/content-fragments/resource-library/assets/pdfs/friend-at-court.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "2026년판 표지와 The Code 항목 제목 3·4·5·6·7·17·31(본문은 저장본에 없음)"
+          ]
+        },
+        {
+          "id": "kdca-heat",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/214900/artclView.do",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "갈증 없어도 규칙적으로 물, 신장질환자는 의사 상담",
+            "온열질환 증상과 응급조치, 의식 없으면 119, 음료 억지로 먹이지 말 것(작성 2024-06-11, 최종수정 06-12)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "/utility/hydration-planner 메타 설명('편집 추정 도구, 의학적 권고량 아님')을 확인했습니다.",
+        "장비 단락의 '다음 90초 교대나 세트 브레이크에 바꾸는 것을 기본 계획'은 편집부 제안으로 표시돼 있고 규칙 4 사례 4(계속 칠 수 있음)와 충돌하지 않아 감점하지 않았습니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T20:21:08+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-28T20:21:08+09:00",
+  "postReviewEdits": []
+}
