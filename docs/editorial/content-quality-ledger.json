@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:28:56.924Z",
+  "updatedAt": "2026-12-28T09:11:13.424Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -91109,9 +91109,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 86 fix author (executor); Risky batch 86 fix authors (executor)",
+      "readerQuestion": "처음 동호회 경기에 나갈 때 워밍업을 어떤 순서로 확인하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3fb3aed21f76f901eb22c54ea120a1a1f482e8b7ca8b9d4b560e27ea439dee39",
@@ -91121,18 +91121,97 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c149b50d9c485340797f36fbf2a397b95998ccc75c10f4022fa1372101e0a312",
-        "scores": {},
-        "score": null,
+        "contentHash": "fb110f738568720c8243d321bb7da68167ea3435cedcc8da56fc6a830b6ac614",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "의사와 상의할 세 경우",
+            "피로·심한 근육통·통증은 운동하지 않을 이유",
+            "제자리 뛰기·천천히 깊게 숨쉬기·동작 미리 해 보기",
+            "통증까지 늘리지 말고 반동 금지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "29조 (e) 워밍업 최대 5분, 주최 측이 달리 정할 수 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "5~10분, 강도가 높을수록 길게, 느린 속도로",
+            "정리 운동 때 스트레칭; 페이지에 검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "스트레칭을 워밍업으로 여기지 말 것, 5~10분 낮은 강도",
+            "동적 워밍업 정의",
+            "당김은 있어도 통증은 없어야",
+            "2023년 11월 18일"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--the-10-minute-warm-up.html",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "10단계 순서, 'Switch!' 의미 설명 없음, 2021년 1월 26일"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/sections/middle-states/PDFs/2019-pdfs/usta-middle-states-unofficiated-matches.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "3항·4항 본문, 'Updated 6/12/2014'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/2026-pdfs/2026-friend-at-court.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "The Code 목차 3항·4항 제목"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T18:10:20+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json",
+        "contentHash": "fb110f738568720c8243d321bb7da68167ea3435cedcc8da56fc6a830b6ac614"
       },
       "checks": [],
       "deployment": {
@@ -91146,7 +91225,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91159,9 +91238,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 86 fix author (executor); Risky batch 86 fix authors (executor)",
+      "readerQuestion": "이미 워밍업을 하는데 첫 게임이 어수선한 이유와 고칠 점은?",
       "differentiation": null,
       "before": {
         "contentHash": "afa0bc1314b4ce64c6abe7aac6a8549037f2284eddba0e8705effb5c04031f10",
@@ -91171,18 +91250,95 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "644a66cf43ba5317878184aca7df7c6b813b31b5b340e2b4a51c63fe248a5477",
-        "scores": {},
-        "score": null,
+        "contentHash": "f44c3629f7bc1b86508ece6f4ef1da4d9d4d54a6b064fcd2684e9fabb6190cc0",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "스트레칭≠워밍업, 5~10분 낮은 강도",
+            "강도 높은 활동 전 생략 고려·경기 전 스트레칭 수행 저하 연구",
+            "반동은 근육을 다치게 하고 뻣뻣함에 영향",
+            "약 30초, 문제 부위 60초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "10~20초 유지, 통증까지 늘리지 말고 반동 금지",
+            "피로·심한 근육통·통증"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "느린 속도로 하기; 검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--the-10-minute-warm-up.html",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "미니 테니스부터 서브까지 순서"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/sections/middle-states/PDFs/2019-pdfs/usta-middle-states-unofficiated-matches.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "3항 워밍업은 연습이 아님·직접 쳐 주기·거부 시 권리 상실",
+            "4항 연습 서브·적당한 속도"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/2026-pdfs/2026-friend-at-court.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "목차 3항 제목"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "29조 (e)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T18:10:20+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json",
+        "contentHash": "f44c3629f7bc1b86508ece6f4ef1da4d9d4d54a6b064fcd2684e9fabb6190cc0"
       },
       "checks": [],
       "deployment": {
@@ -91196,7 +91352,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91209,9 +91365,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 86 fix author (executor); Risky batch 86 fix authors (executor)",
+      "readerQuestion": "겨울·여름·실내 코트에서 워밍업을 무엇을 다르게 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "91e0864414220a2d8b4b429725762b956299d447a4dbab5b16f6c1f5bf78bd5b",
@@ -91221,18 +91377,97 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c69bdb78b5b021a80f5cb7f8866eb938551bf940df58836dc9d7e3b8a8a159ef",
-        "scores": {},
-        "score": null,
+        "contentHash": "c20f928d1e9e9e1d56505a1bfebd2ceea68a614b360775e5ebbe4c8144f51314",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=122",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "응급처치 네 항목 전부(원문 확인), 즉시 119 조건, 의식이 없는 환자 음료 금지(기도 막힘 위험)",
+            "게시 2025-07"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/215368/artclView.do",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "물·그늘·휴식 수칙, 두통·어지럼증 시 물·시원한 곳 휴식, 개선 안 되면 119 등 도움으로 병원",
+            "작성일 2025.08.22"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/214900/artclView.do",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "의식이 없는 경우 신속히 119·병원 이송, 질식 위험으로 음료수를 억지로 먹이지 않기",
+            "작성일 2024.06.11"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sportsmedicine.mayoclinic.org/news/exercising-outdoors-in-winter",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "겹옷(땀나면 벗고 다시 입기), 합성 안감·면 피하기·플리스/울·방수 통기 겉옷",
+            "목마르지 않아도 전·중·후 수분, 접지력 신발",
+            "동상 초기 징후·조치·무감각 지속 시 응급 진료",
+            "저체온증 징후·즉시 응급 도움",
+            "워밍업 시간 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "5~10분, 강도 높을수록 길게; 검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "5~10분 낮은 강도"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "29조 (e)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T18:10:20+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json",
+        "contentHash": "c20f928d1e9e9e1d56505a1bfebd2ceea68a614b360775e5ebbe4c8144f51314"
       },
       "checks": [],
       "deployment": {
@@ -91246,7 +91481,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91259,9 +91494,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 86 fix author (executor); Risky batch 86 fix authors (executor)",
+      "readerQuestion": "경기 전 워밍업에 앞서 장비는 무엇을 확인하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "1e0d8898e9f467eba8724a18f6a608ce77058588bafd05bb21d7a0fa8dc2527e",
@@ -91271,18 +91506,64 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e336ca677dd5cb1fa4e51a8995c27010d84817c1ed83c1e8fd1d7eb6eb85b9b8",
-        "scores": {},
-        "score": null,
+        "contentHash": "d7fb0086a86cc7b6cf94865ec830aea8d9747c2cbaf296ab794918cd0cd91237",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 100,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "29조 (b) 라켓 제외",
+            "4조 사례 4(another point, 주최 측 금지 제외)·사례 5"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "코트화(농구·테니스·배구), solid tread·모든 방향 안정성, 쿠션은 쓰지 않아도 덜 효과적, 같은 양말"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "1파인트 15분 전·20분마다·정리 운동 뒤 1파인트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://sportsmedicine.mayoclinic.org/news/exercising-outdoors-in-winter",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "벗고 다시 입는 겹옷"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T18:10:20+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json",
+        "contentHash": "d7fb0086a86cc7b6cf94865ec830aea8d9747c2cbaf296ab794918cd0cd91237"
       },
       "checks": [],
       "deployment": {
@@ -91296,7 +91577,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91309,9 +91590,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 86 fix author (executor); Risky batch 86 fix authors (executor)",
+      "readerQuestion": "실전 경기에서 공식 워밍업 시간을 어떻게 쓰면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "a1eb4470830d4cef7a27c176354418d891cea04b4bb8981a6945968c8efcefe9",
@@ -91321,18 +91602,66 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "0d631270c7277f0525c8f2265b8fece8b666139e66d953dac3e41fadba73d809",
-        "scores": {},
-        "score": null,
+        "contentHash": "0af2b00ced8baa874a85e7c4e3a313d9147d810b88ef52416a10284d9a4e6b45",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "29조 (e)",
+            "9조 토스, 사례 1",
+            "3조 첫 공 교체 두 게임 앞당김"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/2026-pdfs/2026-friend-at-court.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "USTA 해설 29.4 재워밍업",
+            "The Code 목차 3·4항 제목"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/sections/middle-states/PDFs/2019-pdfs/usta-middle-states-unofficiated-matches.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "직접 쳐 주기, 연습 서브는 첫 서브 전, 적당한 속도, 2014년 6월 12일 개정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "5~10분, 느린 속도"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T18:10:20+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-A-editorial-review.json",
+        "contentHash": "0af2b00ced8baa874a85e7c4e3a313d9147d810b88ef52416a10284d9a4e6b45"
       },
       "checks": [],
       "deployment": {
@@ -91346,7 +91675,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91359,9 +91688,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 86 fix author (executor); Risky batch 86 fix authors (executor)",
+      "readerQuestion": "한 달치 워밍업 기록을 어떤 기준으로 점검하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "5b518e13c26528e27aad3ef529d912a948d6e160e54ee363d6d0314bdd3d74c4",
@@ -91371,18 +91700,108 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d37fc27ffba1923e2d3e370818fcc7889ae918bfb1da41cbff96042f072aa6f2",
-        "scores": {},
-        "score": null,
+        "contentHash": "af7d16236a4b6b8a91f14291ccddef93aae6440b56b33e193a0a92a4582a956c",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "최소 6분, 즉시 멈추기, GP 상담 네 경우, 111"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "5~10분, 강도 높을수록 길게; 검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "29조 (e)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/pdfs/2015_Code.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "3항 5~10분 제공, 연도 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/2026-pdfs/2026-friend-at-court.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "목차 3항 제목만"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/dynamic-warm-up-and-flexibility-training.html",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "정적 스트레칭은 경기 후, 2017년 10월 6일"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "5~10분 데운 뒤, 차가운 근육 스트레칭 위험, 과사용 부상 예방 못 함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/sports-injury-prevention/tennis-injury-prevention",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "3~5분 워밍업 뒤 30초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "5~6 중간, 7~8부터 격렬"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T18:10:20+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json",
+        "contentHash": "af7d16236a4b6b8a91f14291ccddef93aae6440b56b33e193a0a92a4582a956c"
       },
       "checks": [],
       "deployment": {
@@ -91396,7 +91815,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91409,9 +91828,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 86 fix author (executor); Risky batch 86 fix authors (executor)",
+      "readerQuestion": "파트너·상대와 워밍업 랠리를 어떻게 맞춰서 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "b1caaaefccdc21c924049a943508d199c901801b113baf699814185a8c3ff40b",
@@ -91421,18 +91840,72 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "9fb34f8e2f75dac66de32f687a0dcdada3808b0dd268270dc4ddc30ecfae9ba7",
-        "scores": {},
-        "score": null,
+        "contentHash": "4fc5f63c73d4d3235ab49bb283deb5a65873823b70284793df0d6f205f23cd0e",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/pdfs/2015_Code.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "3항·4항 본문(5~10분, 권리 상실, 직접 쳐 주기, 복식 파트너 워밍업, 연습 서브·적당한 속도), 문서에 발행 연도 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/2026-pdfs/2026-friend-at-court.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "The Code 목차 3·4항 제목만 확인; 앞 10만 자와 나머지 2만 자 모두에서 본문은 찾지 못함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "29조 (e)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--the-10-minute-warm-up.html",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "10단계, Switch 설명 없음, 역할 분담 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "즉시 멈추기, 111"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T18:10:20+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json",
+        "contentHash": "4fc5f63c73d4d3235ab49bb283deb5a65873823b70284793df0d6f205f23cd0e"
       },
       "checks": [],
       "deployment": {
@@ -91446,7 +91919,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91459,9 +91932,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 86 fix author (executor); Risky batch 86 fix authors (executor)",
+      "readerQuestion": "연습일 20분 워밍업은 시간을 어떻게 나누나요?",
       "differentiation": null,
       "before": {
         "contentHash": "702b7484d6a441de874159f64e7efd940e81fd71a844ed9f26e2dbaf2af67abe",
@@ -91471,18 +91944,93 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c706af30b69f6eb83508ca578ec6aaaac94e54bc1bb6109f0944059cf9ede813",
-        "scores": {},
-        "score": null,
+        "contentHash": "85e0f54cd65bbcbd286560d3492aa714249acafa0183d0289cee86d86572e5ef",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "최소 6분, 예시 동작과 횟수, 10cm",
+            "즉시 멈추기, GP 상담 네 경우, 111",
+            "2026년 6월 24일 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/dynamic-warm-up-and-flexibility-training.html",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "17개 동작, 횟수 표기 두 개, 정적 스트레칭은 경기 후·힘과 파워 감소 1시간 넘게",
+            "2017년 10월 6일"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/staying-healthy/sports-injury-prevention/tennis-injury-prevention",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "3~5분 워밍업 뒤 30초씩 스트레칭"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--the-10-minute-warm-up.html",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "1분씩 10단계, 다운더라인·크로스코트 팁, Switch 설명 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "5~10분, 강도 높을수록 길게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "5~10분 데운 뒤 스트레칭, 강도 높은 활동 전 생략 고려"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "29조 (e)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T18:10:20+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json",
+        "contentHash": "85e0f54cd65bbcbd286560d3492aa714249acafa0183d0289cee86d86572e5ef"
       },
       "checks": [],
       "deployment": {
@@ -91496,7 +92044,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91509,9 +92057,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 86 fix author (executor); Risky batch 86 fix authors (executor)",
+      "readerQuestion": "중요한 경기 앞두고 긴장될 때 워밍업은 어떻게 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "000bec8ba9b48eb97db6694ba2f0bb7dba92a1bcfa2a5f10c45e8c9de4a8aeed",
@@ -91521,18 +92069,103 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ae8c7dbe0d8d39a26329fe8e34d822ad6757caa07a1ff8d21e4c94c9e280aa26",
-        "scores": {},
-        "score": null,
+        "contentHash": "69a7e3536395b4545213bce7d7afe70f552ad72bcc359c02d23349c9ee863547",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/heart-palpitations/",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "999/A&E 조건(사라지지 않음 또는 가슴 통증·숨참·feeling faint or fainting), 운전 금지·약 챙기기",
+            "멈췄으면 급한 GP·111",
+            "GP(비응급) 네 경우",
+            "2026년 3월 17일 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "호흡 다섯 단계, 최소 5분, 몇 분·어디서나, 규칙적으로 할 때 가장 도움, 2026년 6월 12일 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "최소 6분, 통증·몸이 좋지 않으면 즉시 멈추기, 2026년 6월 24일 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "말하기 테스트, 2025년 12월 4일 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "29조 (e)",
+            "9조 사례 1"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/pdfs/2015_Code.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "4항 연습 서브는 첫 서브 전, 연도 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/2026-pdfs/2026-friend-at-court.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "The Code 목차 3·4항 제목만"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--the-10-minute-warm-up.html",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "10단계 순서"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T18:10:20+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json",
+        "contentHash": "69a7e3536395b4545213bce7d7afe70f552ad72bcc359c02d23349c9ee863547"
       },
       "checks": [],
       "deployment": {
@@ -91546,7 +92179,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91559,9 +92192,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 86 fix author (executor); Risky batch 86 fix authors (executor)",
+      "readerQuestion": "워밍업 루틴이 나에게 맞는지 몇 주 기록으로 어떻게 보나요?",
       "differentiation": null,
       "before": {
         "contentHash": "a2ed1bcc76e5be6f9d8ac3fdd7b15210e127809493f590c3bd1ad737c70af14b",
@@ -91571,18 +92204,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c6ce9107c96521dd3f162e90f6c51786a8e34c8973ee1bf0602b2b8e6c2e3b5e",
-        "scores": {},
-        "score": null,
+        "contentHash": "deb81c01b28d4f8465a6d1f28cbd79458963893bc0069e5ee7371b6de52a6d70",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "말하기 테스트, 0~10점 척도, 2025년 12월 4일 갱신"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "최소 6분, 즉시 멈추기, 111"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "5~10분; 검토일 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T18:10:00+09:00",
+          "claims": [
+            "29조 (e)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T18:10:20+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch86-B-editorial-review.json",
+        "contentHash": "deb81c01b28d4f8465a6d1f28cbd79458963893bc0069e5ee7371b6de52a6d70"
       },
       "checks": [],
       "deployment": {
@@ -91596,7 +92274,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
