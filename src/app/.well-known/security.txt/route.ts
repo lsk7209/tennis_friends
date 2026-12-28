@@ -9,8 +9,8 @@ export const revalidate = false;
  * 크롤러가 사이트의 신뢰성을 평가하는 데 도움
  */
 export async function GET(_request: NextRequest) {
-  const securityTxt = `Contact: mailto:tennisfriends@tennisfrens.com
-Expires: 2026-12-31T23:59:59.000Z
+  const securityTxt = `Contact: mailto:contact@tennisfrens.com
+Expires: 2027-06-30T23:59:59.000Z
 Preferred-Languages: ko, en
 Canonical: https://tennisfrens.com/.well-known/security.txt
 `;

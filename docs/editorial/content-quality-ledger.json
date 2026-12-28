@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T18:28:22.335Z",
+  "updatedAt": "2026-12-28T07:32:00.807Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -128859,9 +128859,9 @@
       "sourceFiles": [
         "src/app/privacy/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Trust pages fix author (executor); Risky trust pages fix authors (executor)",
+      "readerQuestion": "테니스프렌즈는 내 어떤 정보를 어디에 남기고, 나는 그것을 어떻게 지우거나 막을 수 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "82400bab7dce676300ca5461398e7e750c59b73d0c32bcddb99c05ce72c727b2",
@@ -128871,18 +128871,90 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "70f5ad1de2f7539a84c1aa1d4f25da765d4d64e0e2bbb5fe3f999e22c7706e0d",
-        "scores": {},
-        "score": null,
+        "contentHash": "fd00e2178a8b245f0fee261cd45377b74b3811baa1052beab2bb5badc19c3d61",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?ancYnChk=&chrClsCd=010202&lsJoLnkSeq=1020398435",
+          "checkedAt": "2026-12-28T16:32:00+09:00",
+          "claims": [
+            "법률 제21445호, 2026. 9. 11. 시행 확인",
+            "제1항 각 호: 처리 목적, 처리·보유 기간, 파기절차·방법(제3호의2), 위탁(제4호, 해당 시), 권리·행사방법(제5호), 보호책임자 성명 또는 부서와 전화번호 등 연락처(제6호), 자동 수집장치 설치·운영·거부(제7호)",
+            "제2항: 수립·변경 시 정보주체가 쉽게 확인하도록 공개 — 제10조 공고·시행일·이력 근거",
+            "도입부 '제30조에 따라 처리방침을 정해 공개'는 조문과 맞음. 페이지는 법 전부를 충족한다고 주장하지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/trust-pages-20261228-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://support.google.com/analytics/answer/7667196?hl=en",
+          "checkedAt": "2026-12-28T16:32:00+09:00",
+          "claims": [
+            "표준 속성은 2개월 또는 14개월(26·38·50개월은 360 전용)",
+            "보존 설정은 표준 집계 보고서에 영향 없음, 탐색 분석·유입경로 보고서에만 영향",
+            "기본값은 페이지에 명시되지 않음 — 페이지가 숫자를 주장하지 않은 것과 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/trust-pages-20261228-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://support.google.com/analytics/answer/9216061?hl=en",
+          "checkedAt": "2026-12-28T16:32:00+09:00",
+          "claims": [
+            "향상된 측정 이벤트: page_view, scroll, 외부 링크 click, view_search_results, 동영상, file_download, form_start/form_submit — 페이지의 조건부 목록과 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/trust-pages-20261228-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://policies.google.com/privacy/partners?hl=en",
+          "checkedAt": "2026-12-28T16:32:00+09:00",
+          "claims": [
+            "Google 서비스 사용 사이트 방문 시 페이지 URL·IP 주소 전송",
+            "쿠키 설정·읽기 가능",
+            "시크릿 모드에서도 수집됨",
+            "Google Analytics 차단 부가기능 안내"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/trust-pages-20261228-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://tools.google.com/dlpage/gaoptout",
+          "checkedAt": "2026-12-28T16:32:00+09:00",
+          "claims": [
+            "Chrome, Firefox, Safari, Edge용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/trust-pages-20261228-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.pipc.go.kr/",
+          "checkedAt": "2026-12-26T06:09:43+09:00",
+          "claims": [
+            "개인정보침해신고센터 118·privacy.kisa.or.kr, 개인정보분쟁조정위원회 1833-6972·kopico.go.kr"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/trust-pages-20261228-editorial-review.json",
+          "checkedIn": "earlier independent review (batch 77 trust review); not reopened on 2026-12-28"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T16:31:23+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/trust-pages-20261228-editorial-review.json",
+        "contentHash": "fd00e2178a8b245f0fee261cd45377b74b3811baa1052beab2bb5badc19c3d61"
       },
       "checks": [],
       "deployment": {
@@ -128896,7 +128968,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -129164,9 +129236,9 @@
       "sourceFiles": [
         "src/app/terms/page.tsx"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Trust pages fix author (executor); Risky trust pages fix authors (executor)",
+      "readerQuestion": "가입 없이 쓰는 테니스프렌즈의 글과 도구를 어떤 조건으로 쓸 수 있고, 결과와 기록에는 어떤 한계가 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "85ef5693864aec988ba7cf8be87f9e2a677e299d7e7c9fa29c21058ab4ff06c9",
@@ -129176,18 +129248,48 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "8a767d438c9078055b6d08d4ef882f7135c47cc531a85b93281912331f8b35bd",
-        "scores": {},
-        "score": null,
+        "contentHash": "e4403e0efba64798b4f9a28568cc46b09d298d6b965f178eb398884ed6cb23cc",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.law.go.kr/lsLawLinkInfo.do?lsJoLnkSeq=1000526556&chrClsCd=010202",
+          "checkedAt": "2026-12-28T16:32:00+09:00",
+          "claims": [
+            "약관규제법 제7조 제1호: 사업자·이행 보조자·피고용자의 고의 또는 중대한 과실로 인한 법률상 책임을 배제하는 조항은 무효 — 제7조 3·4항 단서와 일치",
+            "제2호: 상당한 이유 없이 손해배상 범위를 제한하는 조항 무효 — 페이지에서 검토되지 않음(감점 근거)",
+            "법률 제20239호, 2024. 8. 7. 시행"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/trust-pages-20261228-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/play/adult-tennis/programs/national/usta-ntrp-ratings-faqs.html",
+          "checkedAt": "2026-12-26T06:09:43+09:00",
+          "claims": [
+            "공식 NTRP 등급은 USTA가 부여 — 제7조 1항 '공식 등급을 대체하지 않음'과 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/trust-pages-20261228-editorial-review.json",
+          "checkedIn": "earlier independent review (batch 77 trust review); not reopened on 2026-12-28"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T16:31:23+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/trust-pages-20261228-editorial-review.json",
+        "contentHash": "e4403e0efba64798b4f9a28568cc46b09d298d6b965f178eb398884ed6cb23cc"
       },
       "checks": [],
       "deployment": {
@@ -129201,7 +129303,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
