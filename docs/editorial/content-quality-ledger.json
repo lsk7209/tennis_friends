@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:01:55.388Z",
+  "updatedAt": "2026-12-28T13:39:09.848Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -92267,9 +92267,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 92 author A (executor); Risky batch 92 fix authors (executor)",
+      "readerQuestion": "영상 복습을 처음 해 보려는데, 촬영 전후로 무엇을 확인하고 무엇부터 보면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "4844b9f69e3bdb8765609fed5cf321b054d5420d59ff39f15ffb4adc9380fdb7",
@@ -92279,18 +92279,59 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3b92de695beacb25fba2d87d8a379a13dd9a2e865799d055d6498160c5b17ba2",
-        "scores": {},
-        "score": null,
+        "contentHash": "bda407f423d174a83a7c3f5b4da6693218d6d0ca1db4270b1304ccf0354096b6",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/national/six-tips-to-utilize-technology-to-improve-performance.html",
+          "checkedAt": "2026-12-28T22:19:31+09:00",
+          "claims": [
+            "스마트폰·아이패드 촬영",
+            "비싼 장비나 앱 불필요(어린 선수일수록)",
+            "무엇을 볼지 코치에게 묻기(실력·나이·훈련 시간)",
+            "Haley Fuller, 2024-11-21, 주니어 부모 대상, Dave Ramos 웨비나"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://lta.org.uk/advantage-home/content/three-mistakes-you-might-be-making-during-practice",
+          "checkedAt": "2026-12-28T22:19:31+09:00",
+          "claims": [
+            "서브 생략 실수, 서브로 포인트 시작 시 리턴·서브 다음 샷 연습",
+            "부모·코치·친구가 지켜보거나 포인트 녹화",
+            "Matt Smith, 게시일 없음(저장본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114395_Technique_Video_Analysis_for_Tennis/",
+          "checkedAt": "2026-12-28T22:19:31+09:00",
+          "claims": [
+            "클립을 저장해 기술 변화 비교(저장본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:38:44+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json",
+        "contentHash": "bda407f423d174a83a7c3f5b4da6693218d6d0ca1db4270b1304ccf0354096b6"
       },
       "checks": [],
       "deployment": {
@@ -92304,7 +92345,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92317,9 +92358,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 92 fix author (executor); Risky batch 92 fix authors (executor)",
+      "readerQuestion": "영상을 계속 찍는데도 복습에서 얻는 게 없을 때, 무엇이 잘못됐고 어떻게 바로잡나요?",
       "differentiation": null,
       "before": {
         "contentHash": "802f5fab035c1d76d5e5fea3ae2988b04c4435d9d50a30ce85cdccda9f11ff8a",
@@ -92329,18 +92370,67 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "0a2abff4f51f1b796a1b3b47b0f323bf6635195e05fd592ad19df0488fe374ab",
-        "scores": {},
-        "score": null,
+        "contentHash": "0ac7257bd61fd5893322dd7555de5b24812318b466c62061f4d4cf9884d407e0",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://lta.org.uk/advantage-home/content/three-mistakes-you-might-be-making-during-practice",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "서브 생략·긴장 없는 드릴·강점만 연습, 누군가 지켜보기·포인트 녹화"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/national/six-tips-to-utilize-technology-to-improve-performance.html",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "지표는 실력·나이·훈련 시간에 따라 다름, 코치에게 묻기",
+            "Paul Robbins(sports performance specialist): 한 달간 모은 뒤 데이터 보기, 이해에 시간 걸림",
+            "기본 데이터는 누구나 읽지만 전문가가 더 끌어냄"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114395_Technique_Video_Analysis_for_Tennis/",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "클립 저장해 기술 변화 비교(두 달 전과 비교)",
+            "라이브러리가 쌓이면 분할 화면으로 세계 상위 선수와 비교할 수 있게 될 것(미래형)",
+            "코치 대상 글"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/15017/itf-performance-analysis-video-u18-august-2025.pdf",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "허가된 녹화도 규정 허용 외 온라인 포함 공유·게시 금지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:38:44+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json",
+        "contentHash": "0ac7257bd61fd5893322dd7555de5b24812318b466c62061f4d4cf9884d407e0"
       },
       "checks": [],
       "deployment": {
@@ -92354,7 +92444,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92367,9 +92457,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 92 fix author (executor); Risky batch 92 fix authors (executor)",
+      "readerQuestion": "영상 복습을 휴대폰으로만 할지, 분석 앱을 쓸지, 코치와 볼지 어떻게 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "34ea8da2c1b28e506622bbc36e5456b7ee69b59d7a4275dac050c93351f4cea3",
@@ -92379,18 +92469,87 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f4f8931e06fadb0500174b8f7927839fea5a8df17db9560ab772a8e4c355d67a",
-        "scores": {},
-        "score": null,
+        "contentHash": "bcd40316208b12ecd6b6da2aa0b487e95c60cb9413ce6b546343ace420ea3ba2",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/national/six-tips-to-utilize-technology-to-improve-performance.html",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "스마트폰·아이패드 촬영, 비싼 장비·앱 불필요(Tip 2 제목)",
+            "240fps 고속 촬영",
+            "앱 예시 Dartfish·OnForm·sevensix, SwingVision·GottaTennis·7 Shot Tennis",
+            "전문가가 더 끌어냄"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://tennis.com.au/news/2021/03/23/swingvision-brings-game-changing-tech-to-tennis",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "SwingVision: 스마트폰·태블릿 한 대, 선수·공 추적, 코트 뒤 거치",
+            "Pro 구독 기능 목록, TA 코치 회원 무료 Pro",
+            "App Store 출시, 안드로이드는 그해 예정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/news/2021/october/lta-continue-drive-for-innovation-in-tennis-with-new-swingvision-partnership/",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "아이폰·아이패드 한 대로 샷 추적·영상 분석·라인 판정(2021-10-26)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114395_Technique_Video_Analysis_for_Tennis/",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "코치에게 클립 저장해 기술·전략 변화 살피기 권장",
+            "분할 화면 비교는 미래형"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://support.apple.com/en-bw/guide/iphone/iphc1827d32f/18/ios",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "슬로 모션 후면 1080p HD 240fps"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "30조 코칭 정의·PAT 접근·포인트 중 코칭 불가"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:38:44+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json",
+        "contentHash": "bcd40316208b12ecd6b6da2aa0b487e95c60cb9413ce6b546343ace420ea3ba2"
       },
       "checks": [],
       "deployment": {
@@ -92404,7 +92563,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92417,9 +92576,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 92 fix author (executor); Risky batch 92 fix authors (executor)",
+      "readerQuestion": "휴대폰으로 테니스 영상을 찍을 때 어디에 두고, 어떤 설정으로 찍어야 복습하기 좋은가요?",
       "differentiation": null,
       "before": {
         "contentHash": "ad98b97995cfa3ab4588961935a232f49feaf3fa87059910b7978bd3a5114982",
@@ -92429,18 +92588,69 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "4eacc3abcf62c0ed86153d4ac1c4d9500951aad4034b82221326c7d94cad089d",
-        "scores": {},
-        "score": null,
+        "contentHash": "c52c4c14dcbf5e9942a0f920d8323f72e0e49acb5a67408325394704c855cac2",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "2조 사례 1: 네트 기둥 부착은 합리적 크기·위치이고 PAT로 승인된 경우"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://support.apple.com/en-bw/guide/iphone/iphc1827d32f/18/ios",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "기본 30fps, 빠른 전환 HD/4K·24/25/30/60fps",
+            "슬로 모션 후면 1080p 240fps, 전면 120fps, Record Slo-mo",
+            "프레임·해상도 높을수록 파일 큼",
+            "Lock Camera(지원 기종, 기본 꺼짐), Lock White Balance",
+            "Auto FPS·Auto Low Light FPS"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.samsung.com/us/support/answer/ANS10001595",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "More > SLOW MOTION",
+            "Instant Slow-mo 조건",
+            "깜빡이는·형광등 조명 피하기, LED·햇빛, 어두우면 노이즈, 사각형 안 움직이는 물체"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/national/six-tips-to-utilize-technology-to-improve-performance.html",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "240fps 고속 촬영으로 공이 줄에 맞는 순간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:38:44+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json",
+        "contentHash": "c52c4c14dcbf5e9942a0f920d8323f72e0e49acb5a67408325394704c855cac2"
       },
       "checks": [],
       "deployment": {
@@ -92454,7 +92664,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92467,9 +92677,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 92 fix author (executor); Risky batch 92 fix authors (executor)",
+      "readerQuestion": "리그나 동호회 경기를 찍을 때 경기 중에 영상을 봐도 되는지, 상대에게는 어떻게 하고 경기 뒤에는 무엇부터 보나요?",
       "differentiation": null,
       "before": {
         "contentHash": "620fd6507c67fa38db542f02c07bf65441cee7069ebd9f193717435b6c6e9d9b",
@@ -92479,18 +92689,54 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5954f53d6353820f6cad4a0989ccdf8d0a1d1252a951734421f6236c2f8825dd",
-        "scores": {},
-        "score": null,
+        "contentHash": "e37753e2ce6335a6e9ea458c83780084afa85cff978ea8be02c8982136f5bed1",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T22:38:00+09:00",
+          "claims": [
+            "부록 IV (a) 코칭 시점(포인트 사이·코트 체인지·세트 휴식·주관 단체가 허용한 때, 포인트 중 불가)",
+            "부록 IV (b) 말(같은 쪽일 때)·손짓(코칭 허용 때 언제든)",
+            "부록 IV (c) brief(중단 시간 예외)·discreet, 중단 시간 예시",
+            "30조 코칭 정의·코트 밖/코트 위 코칭·포인트 중 금지·승인된 PAT 접근",
+            "부록 III PAT 정의",
+            "29조 25초·90초·120초·무휴식 체인지·워밍업 5분"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/15017/itf-performance-analysis-video-u18-august-2025.pdf",
+          "checkedAt": "2026-12-28T22:38:00+09:00",
+          "claims": [
+            "시작 측 부모·보호자(또는 지정인) 서면 동의(부록 A 양식)",
+            "촬영자가 상대와 상대 보호자에게 알리고 상대 보호자(또는 지정인) 서면 동의",
+            "촬영자가 경기 전 감독관에게 제출, 감독관 허가 뒤 녹화",
+            "언제든 동의 철회 가능, 경기 중 철회 시 감독관이 중단·삭제 지시",
+            "판정 결정·다툼 사용 금지, 규정 외 온라인 포함 공유·게시 금지, 전체 녹화를 가능한 한 빨리 상대 측에 제공"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:38:44+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-A-editorial-review.json",
+        "contentHash": "e37753e2ce6335a6e9ea458c83780084afa85cff978ea8be02c8982136f5bed1"
       },
       "checks": [],
       "deployment": {
@@ -92504,7 +92750,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92517,9 +92763,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 92 fix author (executor); Risky batch 92 fix authors (executor)",
+      "readerQuestion": "한 달 동안 찍어 둔 테니스 영상을 어떻게 골라 비교하고 다음 달에 무엇을 볼지 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "44586ee60052bdd51ab776e5e97e9b4a1d51af8bea7b240a58d9e7495222c202",
@@ -92529,18 +92775,50 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3c1ab041f3a25c3ad7c2f54bffd45813f2769ef1086c244bca66a1633d7f2c10",
-        "scores": {},
-        "score": null,
+        "contentHash": "5a2607c015a1d36420a9be9fe9abb022c265cfa710c345a822b910ca3644d1aa",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/2304/psychology-goal-setting.pdf",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "단기 목표가 장기 목표 진행 피드백",
+            "목표 적기·기록·정기 점검",
+            "결과 목표·수행 목표, 결과는 일부만 통제"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://itfcoachingreview.com/index.php/journal/article/download/252/693/806",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "구체적 목표 없이 기기 사용 금지",
+            "옆·뒤에서, 충분히 떨어뜨려",
+            "분할 화면·겹쳐 보기 앱",
+            "잦은 피드백은 단기, 덜 잦은 피드백이 장기 학습에 유리"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:36:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json",
+        "contentHash": "5a2607c015a1d36420a9be9fe9abb022c265cfa710c345a822b910ca3644d1aa"
       },
       "checks": [],
       "deployment": {
@@ -92554,7 +92832,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92567,9 +92845,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 92 author B (executor); Risky batch 92 fix authors (executor)",
+      "readerQuestion": "파트너와 서로 영상을 찍어 주며 복습할 때 무엇을 먼저 정하고 어떻게 피드백을 주고받아야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "ad273201f22ddb327073dccd1d4d8be9a0a2f33523ed2ec8b5d44e9f5279bdf9",
@@ -92579,18 +92857,52 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e3bd2b8540c8b0845ce998197956fa840fc4ce4a0d10112256522746b8c7220d",
-        "scores": {},
-        "score": null,
+        "contentHash": "b25ade708380125a1e3a0df42e2ff198ceea8111015ab146ca34512283ea2ce9",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/4abf7d/siteassets/about-lta/file/lta-photography-policy-final.pdf",
+          "checkedAt": "2026-12-28T22:19:31+09:00",
+          "claims": [
+            "2024년 11월, LTA Staged·Approved 대회 적용",
+            "식별 가능한 사람 촬영·공유·게시 전 동의",
+            "거부 시 촬영 피하기, 요청 시 삭제",
+            "코칭 영상 안전 보관, 요청 시·불필요 시 삭제"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://itfcoachingreview.com/index.php/journal/article/download/252/693/806",
+          "checkedAt": "2026-12-28T22:19:31+09:00",
+          "claims": [
+            "옆/뒤 촬영, 뒤에서 회전, 오류 원인이 보이게",
+            "부정 피드백 단기 교정·긍정 피드백 장기 학습",
+            "적은 피드백이 장기적으로 효과(스스로 해결)",
+            "소화 시간 최소 5초, 다음 동작 실행 기회",
+            "연습 시간 잠식 금지, 긴 분석은 코트 밖(저장본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:36:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json",
+        "contentHash": "b25ade708380125a1e3a0df42e2ff198ceea8111015ab146ca34512283ea2ce9"
       },
       "checks": [],
       "deployment": {
@@ -92604,7 +92916,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92617,9 +92929,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 92 author B (executor); Risky batch 92 fix authors (executor)",
+      "readerQuestion": "연습이 끝난 직후 짧은 시간 안에 찍은 영상을 어떤 순서로 봐야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "1b6f25b5ae1bae9d175492de5121002ef153eb0fe5a90d9786fdebd735b01c15",
@@ -92629,18 +92941,56 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "1fdd61d419b7632ec572e279c2870513b3366ce986980e602321d8a555e0d50b",
-        "scores": {},
-        "score": null,
+        "contentHash": "42f0f2a0a9647c368096c562ff105602a9eee55e10e7249157ae8fb6b9f4c1bf",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://itfcoachingreview.com/index.php/journal/article/download/252/693/806",
+          "checkedAt": "2026-12-28T22:19:31+09:00",
+          "claims": [
+            "MLD가 연습 시간 잠식 금지, 긴 분석은 코트 밖 직전·직후",
+            "목적 없는 사용 금지, 구체 목표",
+            "피드백 빈도 단기/장기(저장본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/habits_for_tennis_success_enhance_self-awareness_and_learning_",
+          "checkedAt": "2026-12-28T22:19:31+09:00",
+          "claims": [
+            "Lauer 2017-01-13: 마지막 세션 뒤 10~15분 조용히 돌아보기, 저널, 정직하되 생산적, 코치처럼 객관적(저장본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/national/six-tips-to-utilize-technology-to-improve-performance.html",
+          "checkedAt": "2026-12-28T22:19:31+09:00",
+          "claims": [
+            "스마트폰·태블릿 촬영, 영상 리뷰 앱이 스트로크 분해에 매우 도움(immensely)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:36:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json",
+        "contentHash": "42f0f2a0a9647c368096c562ff105602a9eee55e10e7249157ae8fb6b9f4c1bf"
       },
       "checks": [],
       "deployment": {
@@ -92654,7 +93004,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92667,9 +93017,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 92 fix author (executor); Risky batch 92 fix authors (executor)",
+      "readerQuestion": "중요한 경기를 앞두고 영상을 볼 때 불안을 키우지 않고 준비에 도움이 되게 하려면 어떤 순서로 봐야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "06dab71f4f41f681b4e6ac07ad6e493cc26828f4374b47e19d2896886807772f",
@@ -92679,18 +93029,61 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7f5bb6bd21789e60e3459c1ae04d387ad728d3fe9e6ed9533a322860467c145a",
-        "scores": {},
-        "score": null,
+        "contentHash": "5f897620e7700b83001b28a95ba82fa3a578a2d5a53ce7cf997c09c8c4e48dcf",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_set_the_pre-match_preparation_plan/",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "멘탈 리허설은 가장 강력한 방법 중 하나",
+            "잘 칠 때 적기→열쇠 세 개(서브 섞기·루틴·네트)",
+            "5~10분, 헤드폰, 모든 감각, confident·composed / attack the backhand·big margins",
+            "화이트보드 지우듯",
+            "경기 후 저널·코치와 이야기·조정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/About-USTA/Player-Development/pre-match_tips_preparing_like_a_champion/",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "'어떻게 경기할지' 목표 세 개(포핸드로 주도)",
+            "좋은 결과와 어려운 상황 모두 그리기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/4abf7d/siteassets/about-lta/file/lta-photography-policy-final.pdf",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "LTA Staged Competitions 범위(2024년 11월)",
+            "공식 촬영은 LTA 승인 촬영자만",
+            "그 밖의 전문 촬영·영상 분석 촬영: 선수(18세 미만은 부모·보호자) 명시적 허락 + 경기 전 TD/심판 통보"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:36:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json",
+        "contentHash": "5f897620e7700b83001b28a95ba82fa3a578a2d5a53ce7cf997c09c8c4e48dcf"
       },
       "checks": [],
       "deployment": {
@@ -92704,7 +93097,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -92717,9 +93110,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 92 fix author (executor); Risky batch 92 fix authors (executor)",
+      "readerQuestion": "영상을 몇 주에 걸쳐 찍을 때 무엇을 어떻게 세고 기록해야 변화를 비교할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3dd71073d4a753efda5f76d748a23f551085b6cc8c0582cb9d160764803a99ae",
@@ -92729,18 +93122,65 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "51c2e9ea256f2bbeeae548a236b1a9a6dd995f6e4b1db5390e15a356ad39c928",
-        "scores": {},
-        "score": null,
+        "contentHash": "e468ac6d94d697d84a2e80b3eece5dbaa0d2e4749f16a21dd0ce86cae1de3bdd",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/fan-zone/tennis-stats-explained/",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "서브 비율, 더블폴트, 언포스드·포스드 에러, 세컨드 서브 득점, 네트 득점 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.uspta.com/USPTA/Membership/Member_Resources/ADDvantage_Articles/The_Power_of_Charting.aspx",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "+/-/W 표기",
+            "뒤질 때·앞설 때 점수 순서",
+            "코치와 복기·다음 레슨, 두세 시간 규율"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/2304/psychology-goal-setting.pdf",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "목표를 적고 참고·진행 확인을 위해 기록"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://itfcoachingreview.com/index.php/journal/article/download/252/693/806",
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "서브·포핸드·백핸드는 옆이나 뒤에서, 동작 전체가 담기게 충분히 떨어뜨리기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:36:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch92-B-editorial-review.json",
+        "contentHash": "e468ac6d94d697d84a2e80b3eece5dbaa0d2e4749f16a21dd0ce86cae1de3bdd"
       },
       "checks": [],
       "deployment": {
@@ -92754,7 +93194,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

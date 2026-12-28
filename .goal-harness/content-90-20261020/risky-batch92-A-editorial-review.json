@@ -1,0 +1,617 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-28T22:38:44+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "재검토(수정 후): /blog/tennis-video-review-focus-{common-mistakes, comparison-guide, equipment-setup, match-application, pressure-situation, record-metrics, monthly-review} — repo /home/claude/tennis_friends branch content/risky-batch-92 작업 트리(src/data/blog-content/part10-scheduled-300.ts, src/data/blog-posts.js), 템플릿·기록장 코드 src/lib/match-video-review.ts, src/app/utility/match-video-review-template/page.tsx, src/lib/match-records.ts, src/app/utility/match-recorder. 첫 검토 review-AB.json, 수정안 fix/proposal-FIX.json 대조.",
+  "sourceAccess": "WebFetch로 2026-12-28에 직접 다시 읽음. 실시간(저장본 표시 없음): USTA six tips(2024-11-21, Tip 1·2·3·4·6 문장 확인), Tennis Australia SwingVision(2021-03-23, Pro 구독 기능 목록 확인), LTA SwingVision 뉴스(2021-10-26), LTA Photography and Filming Policy PDF(2024년 11월, 범위·전문 촬영·영상 분석 촬영 조건 확인), LTA three mistakes(게시일 없음), LTA tennis stats explained, ITF Goal Setting PDF(2019년 11월), ITF U18 Performance Analysis Video Recording PDF(2025년 8월, 서명 주체 확인), Samsung US ANS10001595(저장본 2026-12-20 표시). 저장본(stored copy)으로만 열림: ITF 2026 Rules of Tennis PDF(2026-12-27 14:14 UTC 수집; 2조 사례 1, 29·30·31조, 부록 III, 부록 IV (b)(c) 문장 확인), Apple iPhone 사용 설명서 iOS 18(2026-12-25 수집, offset 100000에서 본문 확인), USTA PD Technique Video Analysis, ITF CSSR 75호 Born·Vogt, USTA PD Lauer 2017-06-07·2015-05-21, USPTA The Power of Charting. 열지 못한 자료 없음. WebFetch 125자 인용 제한으로 일부 문장은 요약으로 확인. 저장소는 읽기만 했고 스크립트는 /tmp/rev92r에서만 실행.",
+  "items": [
+    {
+      "route": "/blog/tennis-video-review-focus-beginner-checklist",
+      "contentHash": "bda407f423d174a83a7c3f5b4da6693218d6d0ca1db4270b1304ccf0354096b6",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 기사·LTA 코치 글·USTA 선수개발 안내의 내용을 원문과 맞게 옮기고, 각 점검 항목마다 근거와 편집부 의견을 칸으로 나눠 표시했습니다.",
+        "USTA 기사가 주니어 부모 대상이라는 점과 '비싼 장비 불필요'의 범위를 함께 밝혀 과장 없이 적용했습니다.",
+        "촬영 동의 문장이 법적 안전을 약속하지 않고, 시설 규칙을 일반화하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료: LTA 연습 실수 글",
+          "reason": "핵심 근거인 LTA 글에 게시일이 없고(편집부도 '게시일 표시 없음'으로 밝힘) 검토자 재확인도 저장본으로만 가능했습니다.",
+          "fix": "게시일이 있는 LTA·USTA 코칭 자료를 하나 더 붙이거나 확인일을 유지하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "점검표 3번 '찍히는 사람과 코트에 묻기'",
+          "reason": "무엇을 어떻게 물을지(공유 범위·삭제 시점)가 없어 파트너 글로 넘어가야 합니다.",
+          "fix": "파트너 영상 글의 합의 체크로 내부 링크를 걸거나 질문 두 개를 예로 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "'첫 영상에서 볼 것을 고르는 기준' 절",
+          "reason": "같은 USTA·LTA 내용이 common-mistakes·comparison-guide와 많이 겹치고, 입문자 고유의 내용(첫 촬영 실패 사례, 화면 구도 판단)이 얇습니다.",
+          "fix": "입문 단계만의 예(첫 영상에서 흔한 구도 실수, 너무 긴 촬영)를 편집부 의견으로 하나 더 넣으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 하단 '경기 영상 복기 템플릿' 소개 문단",
+          "reason": "시리즈 10편 중 7편에 같은 템플릿 설명 문장이 거의 그대로 반복돼 형제 글과 구분되는 느낌을 약하게 합니다.",
+          "fix": "이 글의 주제(예: 첫 촬영 메모)와 연결되는 한 문장으로 줄이고 공통 설명은 템플릿 페이지에 맡기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta6",
+          "url": "https://www.usta.com/en/home/stay-current/national/six-tips-to-utilize-technology-to-improve-performance.html",
+          "official": true,
+          "checkedAt": "2026-12-28T22:19:31+09:00",
+          "claims": [
+            "스마트폰·아이패드 촬영",
+            "비싼 장비나 앱 불필요(어린 선수일수록)",
+            "무엇을 볼지 코치에게 묻기(실력·나이·훈련 시간)",
+            "Haley Fuller, 2024-11-21, 주니어 부모 대상, Dave Ramos 웨비나"
+          ]
+        },
+        {
+          "id": "lta3",
+          "url": "https://lta.org.uk/advantage-home/content/three-mistakes-you-might-be-making-during-practice",
+          "official": true,
+          "checkedAt": "2026-12-28T22:19:31+09:00",
+          "claims": [
+            "서브 생략 실수, 서브로 포인트 시작 시 리턴·서브 다음 샷 연습",
+            "부모·코치·친구가 지켜보거나 포인트 녹화",
+            "Matt Smith, 게시일 없음(저장본)"
+          ]
+        },
+        {
+          "id": "ustapd",
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114395_Technique_Video_Analysis_for_Tennis/",
+          "official": true,
+          "checkedAt": "2026-12-28T22:19:31+09:00",
+          "claims": [
+            "클립을 저장해 기술 변화 비교(저장본)"
+          ]
+        },
+        {
+          "id": "code-mvrt",
+          "url": "src/app/utility/match-video-review-template/page.tsx + src/lib/match-video-review.ts",
+          "official": false,
+          "checkedAt": "2026-12-28T22:19:31+09:00",
+          "claims": [
+            "4개 영역 20개 항목(6+5+4+5), 상대·날짜·코트 필수 입력, 첫 서브 성공률=들어감÷시도 반올림, 클립보드 복사, 저장 코드 없음 — 본문 설명과 일치"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내",
+        "부",
+        " ",
+        "링",
+        "크",
+        "(",
+        "e",
+        "q",
+        "u",
+        "i",
+        "p",
+        "m",
+        "e",
+        "n",
+        "t",
+        "-",
+        "s",
+        "e",
+        "t",
+        "u",
+        "p",
+        ",",
+        " ",
+        "c",
+        "o",
+        "m",
+        "p",
+        "a",
+        "r",
+        "i",
+        "s",
+        "o",
+        "n",
+        "-",
+        "g",
+        "u",
+        "i",
+        "d",
+        "e",
+        ",",
+        " ",
+        "c",
+        "o",
+        "m",
+        "m",
+        "o",
+        "n",
+        "-",
+        "m",
+        "i",
+        "s",
+        "t",
+        "a",
+        "k",
+        "e",
+        "s",
+        ",",
+        " ",
+        "m",
+        "a",
+        "t",
+        "c",
+        "h",
+        "-",
+        "v",
+        "i",
+        "d",
+        "e",
+        "o",
+        "-",
+        "r",
+        "e",
+        "v",
+        "i",
+        "e",
+        "w",
+        "-",
+        "t",
+        "e",
+        "m",
+        "p",
+        "l",
+        "a",
+        "t",
+        "e",
+        ")",
+        " ",
+        "모",
+        "두",
+        " ",
+        "저",
+        "장",
+        "소",
+        "에",
+        " ",
+        "존",
+        "재",
+        ".",
+        " ",
+        "사",
+        "실",
+        " ",
+        "오",
+        "류",
+        " ",
+        "없",
+        "음",
+        "."
+      ],
+      "reviewedAt": "2026-12-28T22:21:46+09:00"
+    },
+    {
+      "route": "/blog/tennis-video-review-focus-common-mistakes",
+      "contentHash": "0ac7257bd61fd5893322dd7555de5b24812318b466c62061f4d4cf9884d407e0",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 선수개발 안내의 분할 화면 비교를 '앞으로 할 수 있게 될 일'로 바르게 고쳐 출처와 일치합니다.",
+        "실수 여섯 가지를 찍는 장면·보는 방식·판단 방식으로 나누고 '아니오'일 때 돌아갈 곳을 짝지어 바로 쓸 수 있습니다.",
+        "LTA Matt Smith의 세 가지 실수, USTA 기사(Robbins의 '한 달 이상 모으기', 코치·전문가 활용)가 출처 문장과 맞습니다.",
+        "ITF 18세 미만 안내의 공유·게시 금지를 동호회에 적용되지 않는다고 범위를 밝히고 법적 안전을 약속하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료: LTA 연습 실수 글",
+          "reason": "근거의 절반을 차지하는 LTA 글에 게시일이 표시돼 있지 않습니다(편집부가 '게시일 표시 없음'으로 밝힌 점은 인정).",
+          "fix": "게시일이 있는 LTA·USTA 자료를 하나 더 보태거나 확인일만 있는 자료임을 본문 해당 절에도 밝히세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "실수 5 '한 번 찍은 영상으로 결론을 낸다'",
+          "reason": "바로잡기가 '날짜별로 모아 비교'에 그쳐 몇 번·어떤 간격으로 비교할지 이 글만으로는 정하기 어렵습니다(기록 글로 넘김).",
+          "fix": "편집부 기준임을 밝히고 '같은 조건으로 최소 몇 차례' 같은 출발 기준을 한 줄 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "실수 3·4 바로잡기",
+          "reason": "편집부 바로잡기가 한 줄씩이라 왜 그 방법이 도움이 되는지 설명이 얇습니다.",
+          "fix": "잘된 장면·안 된 장면을 나란히 볼 때 무엇을 비교할지 예를 하나 붙이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 하단 '경기 영상 복기 템플릿' 소개 문단",
+          "reason": "템플릿 기능 설명 문장이 시리즈 여러 편에 거의 그대로 반복돼 형제 글과 구분되는 느낌을 약하게 합니다(첫 검토 지적이 그대로 남음).",
+          "fix": "이 글의 주제에 맞는 쓰임 한 문장(예: 어떤 항목을 체크할지)으로 줄이고 공통 기능 설명은 링크로 넘기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta3",
+          "url": "https://lta.org.uk/advantage-home/content/three-mistakes-you-might-be-making-during-practice",
+          "official": true,
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "서브 생략·긴장 없는 드릴·강점만 연습, 누군가 지켜보기·포인트 녹화"
+          ]
+        },
+        {
+          "id": "usta",
+          "url": "https://www.usta.com/en/home/stay-current/national/six-tips-to-utilize-technology-to-improve-performance.html",
+          "official": true,
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "지표는 실력·나이·훈련 시간에 따라 다름, 코치에게 묻기",
+            "Paul Robbins(sports performance specialist): 한 달간 모은 뒤 데이터 보기, 이해에 시간 걸림",
+            "기본 데이터는 누구나 읽지만 전문가가 더 끌어냄"
+          ]
+        },
+        {
+          "id": "ustapd",
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114395_Technique_Video_Analysis_for_Tennis/",
+          "official": true,
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "클립 저장해 기술 변화 비교(두 달 전과 비교)",
+            "라이브러리가 쌓이면 분할 화면으로 세계 상위 선수와 비교할 수 있게 될 것(미래형)",
+            "코치 대상 글"
+          ]
+        },
+        {
+          "id": "itfu18",
+          "url": "https://www.world.tennis/media/15017/itf-performance-analysis-video-u18-august-2025.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "허가된 녹화도 규정 허용 외 온라인 포함 공유·게시 금지"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "첫 검토의 facts 지적(USTA 분할 화면 문장)과 '템플릿를' 조사 오류는 고쳐짐을 확인했습니다.",
+        "Robbins의 '여러 주'는 원문 'for a month'의 의역으로 허용 범위입니다.",
+        "템플릿·기록장 설명은 src/lib/match-video-review.ts(4개 영역 20항목, 첫 서브 성공률 계산, 클립보드 복사, 저장 없음)와 일치합니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T22:36:12+09:00"
+    },
+    {
+      "route": "/blog/tennis-video-review-focus-comparison-guide",
+      "contentHash": "bcd40316208b12ecd6b6da2aa0b487e95c60cb9413ce6b546343ace420ea3ba2",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Tennis Australia 발표문이 샷 추적·영상 분석 기능을 'Pro 구독' 기능으로 적은 점과 코치 회원 무료 제공을 정확히 반영했습니다.",
+        "USTA 선수개발 안내의 분할 화면 비교를 미래형으로 바로잡아 출처와 일치합니다.",
+        "ITF 규칙 30조(PAT 접근은 주관 단체 허용·코칭 허용 시점, 포인트 중 코칭 불가)를 정확히 옮겼습니다.",
+        "앱이 실력을 더 빨리 늘린다는 근거가 없다고 밝혀 향상 속도를 약속하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "영상 분석·추적 앱 절",
+          "reason": "앱 기능 근거가 2021년 협회·업체 파트너십 발표뿐이라 현재 기능을 뒷받침하지 못합니다(본문이 한계를 밝힌 점은 인정).",
+          "fix": "앱 제작사의 현재 기능 안내나 최근 협회 자료를 보태거나, 표에 '2021년 기준'을 더 눈에 띄게 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "무엇을 고를지 정하는 순서",
+          "reason": "세 방식을 섞어 쓰는 경우(기본 카메라로 찍고 코치와 보기 등)의 조합 설명이 여전히 없습니다.",
+          "fix": "두 방식을 함께 쓰는 예 하나를 편집부 제안으로 덧붙이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 하단 '경기 영상 복기 템플릿' 소개 문단",
+          "reason": "템플릿 기능 설명 문장이 시리즈 여러 편에 거의 그대로 반복돼 형제 글과 구분되는 느낌을 약하게 합니다(첫 검토 지적이 그대로 남음).",
+          "fix": "이 글의 주제에 맞는 쓰임 한 문장(예: 어떤 항목을 체크할지)으로 줄이고 공통 기능 설명은 링크로 넘기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta",
+          "url": "https://www.usta.com/en/home/stay-current/national/six-tips-to-utilize-technology-to-improve-performance.html",
+          "official": true,
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "스마트폰·아이패드 촬영, 비싼 장비·앱 불필요(Tip 2 제목)",
+            "240fps 고속 촬영",
+            "앱 예시 Dartfish·OnForm·sevensix, SwingVision·GottaTennis·7 Shot Tennis",
+            "전문가가 더 끌어냄"
+          ]
+        },
+        {
+          "id": "ta",
+          "url": "https://tennis.com.au/news/2021/03/23/swingvision-brings-game-changing-tech-to-tennis",
+          "official": true,
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "SwingVision: 스마트폰·태블릿 한 대, 선수·공 추적, 코트 뒤 거치",
+            "Pro 구독 기능 목록, TA 코치 회원 무료 Pro",
+            "App Store 출시, 안드로이드는 그해 예정"
+          ]
+        },
+        {
+          "id": "ltasv",
+          "url": "https://www.lta.org.uk/news/2021/october/lta-continue-drive-for-innovation-in-tennis-with-new-swingvision-partnership/",
+          "official": true,
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "아이폰·아이패드 한 대로 샷 추적·영상 분석·라인 판정(2021-10-26)"
+          ]
+        },
+        {
+          "id": "ustapd",
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114395_Technique_Video_Analysis_for_Tennis/",
+          "official": true,
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "코치에게 클립 저장해 기술·전략 변화 살피기 권장",
+            "분할 화면 비교는 미래형"
+          ]
+        },
+        {
+          "id": "apple",
+          "url": "https://support.apple.com/en-bw/guide/iphone/iphc1827d32f/18/ios",
+          "official": true,
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "슬로 모션 후면 1080p HD 240fps"
+          ]
+        },
+        {
+          "id": "rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "30조 코칭 정의·PAT 접근·포인트 중 코칭 불가"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "아이폰 설명서는 본문에서 인라인 링크 없이 참고 자료에만 링크돼 있습니다(감점 없음).",
+        "첫 검토의 Pro 구독 누락·USTA 분할 화면·조사 오류 지적은 고쳐짐을 확인했습니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T22:36:12+09:00"
+    },
+    {
+      "route": "/blog/tennis-video-review-focus-equipment-setup",
+      "contentHash": "c52c4c14dcbf5e9942a0f920d8323f72e0e49acb5a67408325394704c855cac2",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 2026 규칙 2조 사례 1(크기·위치가 합리적이고 PAT로 승인된 물체만 네트 기둥 부착 가능)을 하이라이트·FAQ·본문 모두 조건부로 바르게 옮겼습니다.",
+        "아이폰 설명서의 기본 30fps, 24·25·30·60fps 전환, 슬로 모션 240/120fps, Auto FPS(30fps만 또는 30·60fps, 저조도 24fps) 내용이 원문과 맞습니다.",
+        "삼성 안내의 Instant Slow-mo 조건(Android 14·One UI 6.1 이상 일부 기기, 4K·60fps 이하)과 조명 주의가 정확합니다.",
+        "거치 위치를 편집부 의견으로 분명히 표시했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "3단계 첫 문단 Lock Camera",
+          "reason": "아이폰 설명서는 Lock Camera를 '녹화 중 카메라 간 전환을 막는 설정'으로만 적는데, 본문은 '자동으로 바뀌지 않게'로 원문에 없는 한정어를 붙였습니다.",
+          "fix": "'촬영 중 카메라(렌즈) 전환을 막는 Lock Camera'처럼 설명서 문장 범위로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "갤럭시 열·2단계 삼성 문단",
+          "reason": "삼성 미국 지원 페이지를 국내 기기 안내로 쓰는데 국내 메뉴·지원 범위를 확인한 자료가 없습니다(메뉴 이름 차이를 밝힌 점은 인정).",
+          "fix": "삼성전자 한국 지원 페이지를 함께 인용하거나 '미국 안내 기준'을 표 제목에 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "거치 위치 고르는 법(편집부 의견)",
+          "reason": "'확인한 코칭 기관 자료에는 거치 높이나 각도 기준이 없었다'고 하지만, 시리즈의 다른 글이 인용하는 Born·Vogt(ITF 코칭 학술지)는 '옆이나 뒤에서, 동작 전체가 담기게 충분히 떨어뜨려'라는 방향 기준을 제시합니다.",
+          "fix": "Born·Vogt의 촬영 방향 기준을 인용하고, 높이 기준만 없다고 범위를 좁히세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 하단 '경기 영상 복기 템플릿' 소개 문단",
+          "reason": "템플릿 기능 설명 문장이 시리즈 여러 편에 거의 그대로 반복돼 형제 글과 구분되는 느낌을 약하게 합니다(첫 검토 지적이 그대로 남음).",
+          "fix": "이 글의 주제에 맞는 쓰임 한 문장(예: 어떤 항목을 체크할지)으로 줄이고 공통 기능 설명은 링크로 넘기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "2조 사례 1: 네트 기둥 부착은 합리적 크기·위치이고 PAT로 승인된 경우"
+          ]
+        },
+        {
+          "id": "apple",
+          "url": "https://support.apple.com/en-bw/guide/iphone/iphc1827d32f/18/ios",
+          "official": true,
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "기본 30fps, 빠른 전환 HD/4K·24/25/30/60fps",
+            "슬로 모션 후면 1080p 240fps, 전면 120fps, Record Slo-mo",
+            "프레임·해상도 높을수록 파일 큼",
+            "Lock Camera(지원 기종, 기본 꺼짐), Lock White Balance",
+            "Auto FPS·Auto Low Light FPS"
+          ]
+        },
+        {
+          "id": "samsung",
+          "url": "https://www.samsung.com/us/support/answer/ANS10001595",
+          "official": true,
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "More > SLOW MOTION",
+            "Instant Slow-mo 조건",
+            "깜빡이는·형광등 조명 피하기, LED·햇빛, 어두우면 노이즈, 사각형 안 움직이는 물체"
+          ]
+        },
+        {
+          "id": "usta",
+          "url": "https://www.usta.com/en/home/stay-current/national/six-tips-to-utilize-technology-to-improve-performance.html",
+          "official": true,
+          "checkedAt": "2026-12-28T22:20:00+09:00",
+          "claims": [
+            "240fps 고속 촬영으로 공이 줄에 맞는 순간"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "첫 검토의 하이라이트 단정 문제와 Auto FPS 누락은 고쳐짐을 확인했습니다.",
+        "2조 사례 1의 부착물 권장 치수(폭 50cm 등)는 생략됐지만 틀린 진술은 아닙니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T22:36:12+09:00"
+    },
+    {
+      "route": "/blog/tennis-video-review-focus-match-application",
+      "contentHash": "e37753e2ce6335a6e9ea458c83780084afa85cff978ea8be02c8982136f5bed1",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "부록 IV 문장이 이제 원문 'must be brief (except during breaks in play) and discreet'와 맞습니다. 중단 시간 예외를 '짧게' 요건에만 붙이고 '드러나지 않게'는 언제나 적용된다고 옮겼으며, 중단 시간 예시(메디컬 타임아웃, 화장실·옷 갈아입기 휴식, 날씨·조명 중단)도 원문 목록과 같습니다.",
+        "30조(코칭 정의, 코트 밖 코칭은 주관 단체 허용, 코트 위 코칭은 코트에 앉은 팀 주장이 있는 단체전만, 포인트 중 금지, 코칭 허용 때 승인된 PAT 접근), 부록 III PAT 정의, 부록 IV 코칭 시점·말/손짓 조건이 원문과 일치합니다.",
+        "29조 시간(포인트 사이 25초, 코트 체인지 90초, 세트 휴식 120초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없음, 워밍업 최대 5분·주최 측이 달리 정할 수 있음)이 정확합니다.",
+        "ITF 18세 미만 촬영 안내의 동의 절차(시작 측·상대 측 보호자 서면 동의, 감독관 허가 뒤 녹화, 철회 시 중단·삭제, 판정 다툼·공유 금지, 전체 녹화 제공)를 바르게 옮기고, 동호회에는 그대로 적용되지 않으며 법적 안전을 뜻하지 않는다고 범위를 밝혔습니다.",
+        "경기 전·중·직후 표가 규칙 칸과 편집부 칸을 나눠 근거와 의견이 분명하고, 형제 글(경기 전 멘탈 리허설을 다루는 pressure-situation 등)과 주제가 겹치지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "FAQ '체인지오버 때 휴대폰으로 방금 영상을 봐도 되나요?'",
+          "reason": "31조(PAT 승인 여부는 ITF가 결정, 부록 III 규격 준수)를 언급하지 않아, 독자가 어떤 기기가 '승인된' PAT인지 확인할 단서가 여전히 없습니다(이전 검토 지적이 남음).",
+          "fix": "'승인 여부는 31조에 따라 ITF가 정하고 부록 III 규격을 따라야 한다'는 한 줄을 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "경기 직후: 세 장면부터",
+          "reason": "상대가 영상을 원할 때 어떻게 넘기고 언제 지울지 등 동호회의 실제 공유 흐름 예가 얇습니다(이전 검토 지적이 남음).",
+          "fix": "공유 방법·삭제 시점 예를 편집부 제안으로 하나 넣으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 하단 '경기 영상 복기 템플릿' 소개 문단",
+          "reason": "템플릿 기능 설명 문장이 시리즈 여러 편에 거의 그대로 반복돼 형제 글과 구분되는 느낌을 약하게 합니다.",
+          "fix": "이 글에 맞는 쓰임 한 문장(예: 경기 직후 세 장면을 어느 영역에 적을지)으로 줄이고 공통 기능 설명은 링크로 넘기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T22:38:00+09:00",
+          "claims": [
+            "부록 IV (a) 코칭 시점(포인트 사이·코트 체인지·세트 휴식·주관 단체가 허용한 때, 포인트 중 불가)",
+            "부록 IV (b) 말(같은 쪽일 때)·손짓(코칭 허용 때 언제든)",
+            "부록 IV (c) brief(중단 시간 예외)·discreet, 중단 시간 예시",
+            "30조 코칭 정의·코트 밖/코트 위 코칭·포인트 중 금지·승인된 PAT 접근",
+            "부록 III PAT 정의",
+            "29조 25초·90초·120초·무휴식 체인지·워밍업 5분"
+          ]
+        },
+        {
+          "id": "itfu18",
+          "url": "https://www.world.tennis/media/15017/itf-performance-analysis-video-u18-august-2025.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T22:38:00+09:00",
+          "claims": [
+            "시작 측 부모·보호자(또는 지정인) 서면 동의(부록 A 양식)",
+            "촬영자가 상대와 상대 보호자에게 알리고 상대 보호자(또는 지정인) 서면 동의",
+            "촬영자가 경기 전 감독관에게 제출, 감독관 허가 뒤 녹화",
+            "언제든 동의 철회 가능, 경기 중 철회 시 감독관이 중단·삭제 지시",
+            "판정 결정·다툼 사용 금지, 규정 외 온라인 포함 공유·게시 금지, 전체 녹화를 가능한 한 빨리 상대 측에 제공"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "이전 거부 사유(부록 IV 'discreet' 범위)는 고쳐졌음을 원문과 한 문장씩 대조해 확인했습니다. 부록 IV 괄호가 'brief' 바로 뒤에 붙어 있어 예외는 '짧게'에만 해당한다는 읽기가 원문 문장 구조에 가장 자연스럽습니다.",
+        "'부모나 법적 보호자가 촬영자에게 서면 동의를 하고'의 '촬영자에게'는 원문(부록 A 양식으로 서면 동의)에 없는 표현이지만 의미를 바꾸지 않아 감점하지 않았습니다.",
+        "'상대는 언제든 동의를 거둘 수 있고'는 원문의 'at any time'(감독관에게 알림)과 맞고, 철회 주체에 상대 보호자도 포함된다는 점은 생략됐지만 틀린 진술은 아닙니다.",
+        "템플릿 설명(상대·날짜·코트 입력, 4개 영역 20항목, 첫 서브 성공률 계산, 클립보드 복사, 저장 없음)은 src/lib/match-video-review.ts·page.tsx 코드와 일치합니다. 내부 링크 /utility/match-video-review-template, /blog/tennis-video-review-focus-record-metrics, /blog/tennis-video-review-focus-pressure-situation은 저장소에 있습니다.",
+        "표에 caption과 th scope가 있어 접근성 문제는 없습니다. 두 ITF PDF 모두 저장본으로만 열렸으나 문서 자체는 공식·날짜 있는 자료라 출처 감점은 하지 않았습니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T22:38:44+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-28T22:38:44+09:00",
+  "postReviewEdits": []
+}
