@@ -1,0 +1,923 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-28T22:01:18+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "재검토(수정 후): /blog/tennis-lesson-homework-design-{equipment-setup, pressure-situation, record-metrics, beginner-checklist, partner-drill, practice-routine, monthly-review} — content/risky-batch-91 작업 트리의 src/data/blog-content/part10-scheduled-300.ts(본문·요약·하이라이트·태그·FAQ), src/data/blog-posts.js(제목·발췌·태그·updatedAt), 본문이 소개하는 src/app/utility/* 페이지와 src/lib(goal-setting, grip-size-checker, match-recorder/match-records.ts, tennis-goal-streak-tracker, tiebreak-pressure-simulator/tiebreak-pressure.ts, practice-wall-drill-planner, partner-compatibility-check). 1차 리뷰 review-AB.json과 수정안 proposal-FIX.json 대조.",
+  "sourceAccess": "모두 WebFetch로 직접 다시 읽음. 실시간: USTA Tennis 101 for Adults PDF, LTA 혼자 연습(advantage-home/ 및 play/ 두 주소), LTA 코치 게임, LTA Tennis stats explained, HEAD 그립 사이즈, Tennis Australia Coaching for adults, USTA Pressure Serve Drill(2017-04-29), USTA Green/Yellow light(2021-11-04), ITF Goal Setting PDF, WTA Set Goals for Success(Tennis Australia 문서). 저장 사본: ITF 2026 Rules of Tennis PDF(부록 VIII, 29·30조; retrieved_at 2026-12-27 14:14 UTC), NHS Tennis elbow(2026-12-28 06:21 UTC), LTA 일관성 드릴(2026-12-27 02:36 UTC), USTA Wall Ball Drills, USPTA The Power of Charting, USTA Player Development 2016-12-08·2017-01-13, Tennis Australia 2014-05-01 기사(저장 시각 미표시). 열지 못한 자료 없음. USTA 압박 서브 드릴 영상은 재생하지 않고 본문만 확인. 저장소는 읽기만 했고 추출 스크립트는 /tmp/rev91r에서만 실행.",
+  "items": [
+    {
+      "route": "/blog/tennis-lesson-homework-design-monthly-review",
+      "contentHash": "8a5d86c7e4af09a7558b3748b69feb1959a1314f4c9b65be978f88a3a1817e46",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "라우어의 2016-12-08 글(결과·수행·과정 목표 정의, 세 가지 모두 가짐)과 ITF Goal Setting(2019년 11월)의 통제 가능성·좋은 목표 조건이 원문과 맞습니다.",
+        "WTA 'Set Goals for Success'(2011년 9월, Tennis Australia 게시)의 정기 평가·계획 조정·긍정형 목표·작은 단계 원칙을 정확히 옮겼습니다.",
+        "한 달 주기와 계속·끝냄·바꿈 기준이 편집부 제안임을 표 제목과 본문에서 밝히고, '끝냄'은 코치 확인을 거치게 했습니다.",
+        "목표 설정 도구의 진행률이 현재 값÷목표 값일 뿐 실력 평가가 아니라는 설명이 코드와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "3단계 숙제 세 갈래 판단 표",
+          "reason": "'나아지지 않았다', '높은 채로 이어진다'의 판단이 질적 기준이라 독자가 경계 사례에서 갈피를 잡기 어렵습니다.",
+          "fix": "경계 사례(+ 비율이 비슷할 때)는 '계속'으로 두고 코치에게 묻는다는 기본값을 한 줄 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "2단계 다섯 질문 표",
+          "reason": "+/− 비율 비교가 기록법 글과 겹칩니다.",
+          "fix": "기록법 글에 없는 월간 고유 질문(숙제 개수가 늘었는지, 결과 목표 따로 적었는지)을 하나 더 넣으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "1단계 첫 문단",
+          "reason": "출처 세 곳을 한 문단에 몰아 문장이 깁니다.",
+          "fix": "USTA와 ITF 설명을 문단으로 나누세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-goal",
+          "url": "https://www.world.tennis/media/2304/psychology-goal-setting.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "2019년 11월, 결과 목표는 부분적 통제, 수행 목표는 과정 강조·통제 여지 큼, SMARTER 조건, 기록해 참고·진행 확인, '정기적으로'만 있고 주기 없음",
+            "WebFetch 실시간"
+          ]
+        },
+        {
+          "id": "usta-lauer-2016",
+          "url": "https://www.playerdevelopment.usta.com/About-USTA/Player-Development/habits_for_tennis_success_set_goals_based_on_vision",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Larry Lauer, 2016-12-08, 결과·수행·과정 목표 정의, 세 가지 모두 가짐, 'Process goals should be 95 percent of the player's focus daily'",
+            "WebFetch 저장 사본(retrieved_at 미표시)"
+          ]
+        },
+        {
+          "id": "wta-goals",
+          "url": "https://www.tennis.com.au/doc/tacm-physically-speaking-set-goals-for-success-2",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "WTA Physically Speaking 2011년 9월: 정기 평가, 뒤처지면 목표·계획 조정, 차질은 배울 기회, 이루고 싶은 것으로 쓰기, 도전적이되 닿게, 작은 단계로 나누기, 결과 목표는 완전히 통제 못함",
+            "WebFetch 실시간"
+          ]
+        },
+        {
+          "id": "code-goal-setting",
+          "url": "src/app/utility/goal-setting/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "safeStorageGet/Set로 이 브라우저 저장, +1·+5 버튼, 진행률=current/target(100% 상한)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "라",
+        "우",
+        "어",
+        " ",
+        "원",
+        "문",
+        "은",
+        " ",
+        "'",
+        "과",
+        "정",
+        " ",
+        "목",
+        "표",
+        "가",
+        " ",
+        "매",
+        "일",
+        " ",
+        "초",
+        "점",
+        "의",
+        " ",
+        "9",
+        "5",
+        "%",
+        "'",
+        "라",
+        "고",
+        " ",
+        "하",
+        "며",
+        " ",
+        "본",
+        "문",
+        "은",
+        " ",
+        "'",
+        "대",
+        "부",
+        "분",
+        "'",
+        "으",
+        "로",
+        " ",
+        "옮",
+        "김",
+        ".",
+        " ",
+        "수",
+        "치",
+        "를",
+        " ",
+        "부",
+        "풀",
+        "리",
+        "지",
+        " ",
+        "않",
+        "은",
+        " ",
+        "완",
+        "화",
+        " ",
+        "표",
+        "현",
+        "이",
+        "라",
+        " ",
+        "감",
+        "점",
+        "하",
+        "지",
+        " ",
+        "않",
+        "음",
+        "."
+      ],
+      "reviewedAt": "2026-12-28T22:01:18+09:00"
+    },
+    {
+      "route": "/blog/tennis-lesson-homework-design-partner-drill",
+      "contentHash": "c227d9466353d1ab9c1cd32f39d2b6fce304f55e1207b29a3d0c687138918416",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 코치 게임의 난도 묶음(탭 업·레벨 업 초급, 파이브 앤 라이브·딩글스 중급, 팔로 더 리더·8자 상급 묶음이되 intermediate to advanced)이 원문과 정확히 맞습니다.",
+        "라켓 앤 볼 규칙(2명 또는 4명, 이긴 쪽 샷 수만큼, 진 쪽 0점, 20점 예)과 Angela Crossley 표기가 맞습니다.",
+        "벨라스코가 아카데미 선수들에게 서로의 경기를 기록하게 했다는 설명이 USPTA 페이지와 일치합니다.",
+        "파트너에게 교정이 아니라 관찰만 맡기는 원칙과 예·아니오로 답할 관찰 문장 예가 실용적입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "숙제 종류별로 고르는 LTA 코치 게임 표(파이브 앤 라이브·딩글스 행)",
+          "reason": "LTA는 7점 타이브레이크 점수를 선택 사항으로 두는데 표는 고정 규칙처럼 '7점 선승', '7점'으로 적었습니다.",
+          "fix": "두 행에 '7점 타이브레이크 점수는 선택'이라고 표시하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "2단계 표의 라켓 앤 볼 행",
+          "reason": "라켓 앤 볼과 +/− 표기 설명이 30분 루틴·기록법 글과 겹칩니다.",
+          "fix": "파트너 글만의 내용(관찰자 역할 교대 방식, 관찰 문장 고르는 기준)을 조금 더 늘리세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "2단계 표 아래 난도 설명 문단",
+          "reason": "'상급 게임 묶음에 넣되 중급~상급 선수에게 맞는'이라는 문장이 꼬여 있습니다.",
+          "fix": "'LTA는 팔로 더 리더와 8자 랠리를 중급~상급 선수용으로 소개합니다'처럼 단순하게 쓰세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-fun-games",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/fun-tennis-games-that-arent-just-matches/",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Matt Smith, 탭 업·레벨 업(초급), 파이브 앤 라이브·딩글스(중급, 7점 타이브레이크 점수는 선택), 팔로 더 리더·8자(상급 묶음, intermediate to advanced)",
+            "WebFetch 실시간"
+          ]
+        },
+        {
+          "id": "lta-consistency",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/tennis-drills-to-help-build-consistency-in-your-game/",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Angela Crossley, 라켓 앤 볼: 2명 또는 4명, 이긴 쪽 샷 수만큼, 진 쪽 0점, 20점 예",
+            "WebFetch 저장 사본(retrieved_at 2026-12-27 02:36 UTC)"
+          ]
+        },
+        {
+          "id": "uspta-charting",
+          "url": "https://www.uspta.com/USPTA/Membership/Member_Resources/ADDvantage_Articles/The_Power_of_Charting.aspx",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Fernando Velasco, USPTA Master Professional, +/−/W 표기",
+            "가장 중요한 분석은 포인트 득실 순서: 0-30, 0-40, 15-40, 40-40 / 30-0, 40-0, 40-15, Ad ins",
+            "단점: 두세 시간 앉아 기록하는 규율, 코치와 복기에 도움, 아카데미 선수들이 서로 기록",
+            "WebFetch 저장 사본(retrieved_at 미표시)"
+          ]
+        },
+        {
+          "id": "code-partner",
+          "url": "src/app/utility/partner-compatibility-check/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "템포·소통·전술 선호 대화 기준과 ITF 규칙 5(b)·14·15 서브·리시브 순서 안내"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "파",
+        "트",
+        "너",
+        " ",
+        "궁",
+        "합",
+        " ",
+        "체",
+        "크",
+        " ",
+        "소",
+        "개",
+        "의",
+        " ",
+        "'",
+        "세",
+        "트",
+        " ",
+        "시",
+        "작",
+        " ",
+        "전",
+        "에",
+        " ",
+        "정",
+        "할",
+        " ",
+        "서",
+        "브",
+        "·",
+        "리",
+        "시",
+        "브",
+        " ",
+        "순",
+        "서",
+        "'",
+        "는",
+        " ",
+        "유",
+        "틸",
+        "리",
+        "티",
+        " ",
+        "페",
+        "이",
+        "지",
+        " ",
+        "설",
+        "명",
+        "과",
+        " ",
+        "같",
+        "고",
+        ",",
+        " ",
+        "I",
+        "T",
+        "F",
+        " ",
+        "1",
+        "4",
+        "·",
+        "1",
+        "5",
+        "조",
+        "(",
+        "각",
+        " ",
+        "세",
+        "트",
+        " ",
+        "첫",
+        " ",
+        "서",
+        "브",
+        "·",
+        "리",
+        "시",
+        "브",
+        " ",
+        "게",
+        "임",
+        "에",
+        " ",
+        "정",
+        "함",
+        ")",
+        "와",
+        " ",
+        "실",
+        "질",
+        "적",
+        "으",
+        "로",
+        " ",
+        "충",
+        "돌",
+        "하",
+        "지",
+        " ",
+        "않",
+        "아",
+        " ",
+        "감",
+        "점",
+        "하",
+        "지",
+        " ",
+        "않",
+        "음",
+        "."
+      ],
+      "reviewedAt": "2026-12-28T22:01:18+09:00"
+    },
+    {
+      "route": "/blog/tennis-lesson-homework-design-practice-routine",
+      "contentHash": "f7fada75b1ffe41df7f01c37699bb06a66bf3626717059044014823a210b43ec",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "탭 업 테니스, 벽치기 연습 선택, 서브 3단계, 라켓 앤 볼 규칙을 LTA 원문 순서와 코치 이름(Matt Smith, Angela Crossley)대로 옮겼습니다.",
+        "라우어의 10~15분 돌아보기를 3분으로 줄인 것을 편집부 변형이라고 밝혀 시간 주장이 출처에 잘못 귀속되지 않습니다.",
+        "30분과 분 배분에 근거가 없다는 점을 본문·FAQ에서 분명히 말합니다.",
+        "벽치기 연습 플래너를 5·10·5·5분 25분 고정 루틴과 직접 적는 기록표로 소개해 코드(입력·계산·저장 없음)와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "시간이 다를 때 줄이고 늘리는 법",
+          "reason": "45분 안내가 '번갈아 넣기'로만 되어 있어 분 배분이 없습니다.",
+          "fix": "45분 예시도 20분 예시처럼 구간별 분을 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "17~27분: 점수를 걸고 확인",
+          "reason": "라켓 앤 볼과 서브 구역 연습 설명이 파트너 연습·장비 글과 겹칩니다.",
+          "fix": "겹치는 설명은 줄이고 링크로 넘기세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "5~17분: 숙제 한 문장만 반복",
+          "reason": "LTA 인용과 편집부 설계 표시가 한 문단에 섞여 있습니다.",
+          "fix": "편집부 교대 규칙을 별도 문장으로 분리하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-self-play",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Matt Smith, 벽치기 'dictate exactly what you want to work on', 서브 3단계(최대한 많이→반·포/백 소리→T·가운데·와이드, 퍼스트·세컨드 섞기), 탭 업",
+            "WebFetch 실시간"
+          ]
+        },
+        {
+          "id": "lta-fun-games",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/fun-tennis-games-that-arent-just-matches/",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Matt Smith, 탭 업·레벨 업(초급), 파이브 앤 라이브·딩글스(중급, 7점 타이브레이크 점수는 선택), 팔로 더 리더·8자(상급 묶음, intermediate to advanced)",
+            "WebFetch 실시간"
+          ]
+        },
+        {
+          "id": "lta-consistency",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/tennis-drills-to-help-build-consistency-in-your-game/",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Angela Crossley, 라켓 앤 볼: 2명 또는 4명, 이긴 쪽 샷 수만큼, 진 쪽 0점, 20점 예",
+            "WebFetch 저장 사본(retrieved_at 2026-12-27 02:36 UTC)"
+          ]
+        },
+        {
+          "id": "usta-lauer-2017",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/habits_for_tennis_success_enhance_self-awareness_and_learning_",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Larry Lauer, 'special to USTA.com', 2017-01-13",
+            "목표→피드백→돌아보기, 반성 때 가장 큰 배움, 마지막 세션 뒤 10~15분, 저널 권장, 정직하고 객관적인 자기 피드백",
+            "WebFetch 저장 사본(retrieved_at 미표시)"
+          ]
+        },
+        {
+          "id": "code-wall",
+          "url": "src/app/utility/practice-wall-drill-planner/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "25분 고정 루틴, 5·10·5·5분 4구간, '입력·계산·저장 기능은 없습니다', 기록표"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "L",
+        "T",
+        "A",
+        " ",
+        "p",
+        "l",
+        "a",
+        "y",
+        "/",
+        " ",
+        "주",
+        "소",
+        "의",
+        " ",
+        "글",
+        "은",
+        " ",
+        "벽",
+        "치",
+        "기",
+        " ",
+        "샷",
+        " ",
+        "목",
+        "록",
+        "에",
+        " ",
+        "서",
+        "브",
+        "를",
+        " ",
+        "따",
+        "로",
+        " ",
+        "언",
+        "급",
+        "함",
+        ".",
+        " ",
+        "본",
+        "문",
+        "의",
+        " ",
+        "'",
+        "포",
+        "핸",
+        "드",
+        "·",
+        "백",
+        "핸",
+        "드",
+        "·",
+        "발",
+        "리",
+        "·",
+        "서",
+        "브",
+        "'",
+        " ",
+        "나",
+        "열",
+        "은",
+        " ",
+        "글",
+        " ",
+        "전",
+        "체",
+        " ",
+        "내",
+        "용",
+        "과",
+        " ",
+        "맞",
+        "아",
+        " ",
+        "감",
+        "점",
+        "하",
+        "지",
+        " ",
+        "않",
+        "음",
+        "."
+      ],
+      "reviewedAt": "2026-12-28T22:01:18+09:00"
+    },
+    {
+      "route": "/blog/tennis-lesson-homework-design-pressure-situation",
+      "contentHash": "bac7eb1397639490d6bb9fb6eadd2f174ce5bfb8f818c3d14e77829c3ced6536",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 거부권(Kathy Woods 오귀속)이 해소됐습니다. 도입 문장은 기사 자체의 말로, 우즈는 레이크 노나 국립 캠퍼스 테니스 디렉터이자 드릴 제공자로만 소개되며 USTA 페이지와 일치합니다.",
+        "라우어 박사의 직함(USTA 선수·코치 개발 멘탈 기술 전문가)과 2021-11-04 날짜, 초록불 4단계와 노란불 다섯 행동이 원문과 맞습니다.",
+        "ITF 29조(a) 25초 측정 시점·90초·세트 첫 게임 뒤와 타이브레이크 휴식 없음·120초, 30조 코칭 규정을 정확히 옮겼습니다.",
+        "타이브레이크 압박 시뮬레이터를 7가지 점수 상황·편집 기준 점수의 퀴즈로 소개해 코드(TIEBREAK_SCENARIOS 7개, 3·2·1점)와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "연습 때: 일부러 압박을 만들기 표의 파이브 앤 라이브 행",
+          "reason": "LTA는 '첫 7점 타이브레이크 점수'를 선택 사항(optional)으로 소개하는데 표는 규칙의 일부처럼 적었습니다.",
+          "fix": "'타이브레이크 방식 7점 선승(선택)'처럼 선택 사항임을 표시하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "규칙이 허용하는 시간 / FAQ 코칭 문항",
+          "reason": "ITF 29·30조 설명이 형제 글 '실전 적용'과 겹칩니다.",
+          "fix": "코칭 규정 상세는 실전 적용 글 링크로 넘기고 이 글은 25초 안에서 루틴을 줄이는 방법에 집중하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입 문단",
+          "reason": "작성자 표시 여부에 관한 문장이 독자에게는 편집 메모처럼 읽힙니다.",
+          "fix": "작성자 설명은 참고 자료 표기에만 두고 본문은 '기사는 … 우즈가 제공한 드릴을 소개합니다'로 줄이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-pressure-serve",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-mental-game--pressure-serve-drill.html",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "2017-04-29, 작성자 표시 없음, 도입 문장은 기사 자체의 말, Kathy Woods는 레이크 노나 USTA 국립 캠퍼스 테니스 디렉터로 드릴 제공자",
+            "드릴: 코트의 목표를 연속으로 맞히기",
+            "WebFetch 실시간"
+          ]
+        },
+        {
+          "id": "usta-green-yellow",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/green-light--yellow-light--routines-to-succeed-on-the-tennis-cou.html",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Larry Lauer, CMPC, USTA Player and Coach Development 멘탈 기술 전문가, 2021-11-04",
+            "초록불 Respond·Recover·Refocus·Ready 설명, 튀기는 횟수·시간 미지정",
+            "노란불: 0-30 예시, 'Breathe and believe', 행동 다섯 가지",
+            "WebFetch 실시간"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "부록 VIII: 빨강 8세까지, 주황 8~10세, 초록 9~10세 상급",
+            "29조(a): 포인트 사이 25초(포인트 종료~다음 첫 서브), 체인지오버 90초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없음, 세트 사이 120초",
+            "30조: 포인트 중 코칭 금지, 코트 밖 코칭은 주관 단체 허용 시, 코트 위 코칭은 팀 경기 주장만",
+            "WebFetch 저장 사본(retrieved_at 2026-12-27 14:14 UTC)"
+          ]
+        },
+        {
+          "id": "lta-fun-games",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/fun-tennis-games-that-arent-just-matches/",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Matt Smith, 탭 업·레벨 업(초급), 파이브 앤 라이브·딩글스(중급, 7점 타이브레이크 점수는 선택), 팔로 더 리더·8자(상급 묶음, intermediate to advanced)",
+            "WebFetch 실시간"
+          ]
+        },
+        {
+          "id": "lta-consistency",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/tennis-drills-to-help-build-consistency-in-your-game/",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Angela Crossley, 라켓 앤 볼: 2명 또는 4명, 이긴 쪽 샷 수만큼, 진 쪽 0점, 20점 예",
+            "WebFetch 저장 사본(retrieved_at 2026-12-27 02:36 UTC)"
+          ]
+        },
+        {
+          "id": "code-tiebreak",
+          "url": "src/lib/tiebreak-pressure.ts",
+          "official": false,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "TIEBREAK_SCENARIOS 7개, 만점=개수×3, 페이지가 편집 기준 점수임을 명시"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "U",
+        "S",
+        "T",
+        "A",
+        " ",
+        "압",
+        "박",
+        " ",
+        "서",
+        "브",
+        " ",
+        "드",
+        "릴",
+        " ",
+        "영",
+        "상",
+        "은",
+        " ",
+        "재",
+        "생",
+        "하",
+        "지",
+        " ",
+        "않",
+        "았",
+        "고",
+        " ",
+        "본",
+        "문",
+        " ",
+        "텍",
+        "스",
+        "트",
+        "만",
+        " ",
+        "확",
+        "인",
+        "함",
+        ".",
+        " ",
+        "연",
+        "속",
+        " ",
+        "성",
+        "공",
+        " ",
+        "개",
+        "수",
+        " ",
+        "규",
+        "칙",
+        "은",
+        " ",
+        "편",
+        "집",
+        "부",
+        " ",
+        "규",
+        "칙",
+        "으",
+        "로",
+        " ",
+        "표",
+        "시",
+        "돼",
+        " ",
+        "있",
+        "어",
+        " ",
+        "문",
+        "제",
+        " ",
+        "없",
+        "음",
+        "."
+      ],
+      "reviewedAt": "2026-12-28T22:01:18+09:00"
+    },
+    {
+      "route": "/blog/tennis-lesson-homework-design-record-metrics",
+      "contentHash": "57918cc70369083632cdb55d89ba07b7c6785b745501e494f4dd87fa7afca493",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "벨라스코(USPTA Master Professional)의 +/−/W 표기와 점수 상황 예(0-30·0-40·15-40·40-40, 30-0·40-0·40-15·어드밴티지 인)가 USPTA 페이지와 정확히 일치합니다.",
+        "라우어 박사 글의 'USTA.com 기고' 표기, 2017-01-13 날짜, 10~15분 돌아보기와 저널 권장이 원문과 맞습니다.",
+        "경기 기록장(저장하지만 통계·그래프 없음)과 목표 스트릭 트래커(저장 기능 없음) 설명이 코드와 일치합니다.",
+        "공이 들어갔는지와 숙제 동작을 따로 센다는 구분이 분명해 기록의 목적이 흐려지지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "숙제 종류별로 경기에서 셀 항목 표의 리턴 행",
+          "reason": "셀 항목은 '브레이크 포인트에서 이긴 수'인데 LTA 정의 열에는 브레이크 포인트 상황 정의만 있고, LTA가 쓰는 용어는 'break points converted'입니다.",
+          "fix": "셀 항목을 '브레이크 포인트 성공(converted)'으로 쓰고 LTA 정의 '리시버로서 브레이크 포인트를 이겨 서브 게임을 따냄'을 함께 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "주간 숙제 기록표",
+          "reason": "양식이 빈칸 자리표시만 있어 실제로 채운 예가 없습니다.",
+          "fix": "한 주를 채운 예시 행 하나(편집부 예)를 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "연습 중: 숙제 동작만 +와 -로",
+          "reason": "USPTA +/− 변형 설명이 파트너 연습 글과 거의 같습니다.",
+          "fix": "혼자 셀 때의 방법(10구마다 멈춤 등)을 더 구체화하고 파트너 방식은 링크로만 두세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "끝난 뒤: 한 줄, 그리고 주 1회 묶어 보기",
+          "reason": "출처 표기와 편집부 표기가 한 문단에 섞여 문장이 길어졌습니다.",
+          "fix": "출처 문장과 편집부 제안을 문단으로 나누세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "uspta-charting",
+          "url": "https://www.uspta.com/USPTA/Membership/Member_Resources/ADDvantage_Articles/The_Power_of_Charting.aspx",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Fernando Velasco, USPTA Master Professional, +/−/W 표기",
+            "가장 중요한 분석은 포인트 득실 순서: 0-30, 0-40, 15-40, 40-40 / 30-0, 40-0, 40-15, Ad ins",
+            "단점: 두세 시간 앉아 기록하는 규율, 코치와 복기에 도움, 아카데미 선수들이 서로 기록",
+            "WebFetch 저장 사본(retrieved_at 미표시)"
+          ]
+        },
+        {
+          "id": "lta-stats",
+          "url": "https://www.lta.org.uk/fan-zone/tennis-stats-explained/",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "서브 성공률·더블폴트·세컨드 서브 득점·언포스드 에러·위너·브레이크 포인트 정의",
+            "WebFetch 실시간"
+          ]
+        },
+        {
+          "id": "usta-lauer-2017",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/habits_for_tennis_success_enhance_self-awareness_and_learning_",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Larry Lauer, 'special to USTA.com', 2017-01-13",
+            "목표→피드백→돌아보기, 반성 때 가장 큰 배움, 마지막 세션 뒤 10~15분, 저널 권장, 정직하고 객관적인 자기 피드백",
+            "WebFetch 저장 사본(retrieved_at 미표시)"
+          ]
+        },
+        {
+          "id": "itf-goal",
+          "url": "https://www.world.tennis/media/2304/psychology-goal-setting.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "2019년 11월, 결과 목표는 부분적 통제, 수행 목표는 과정 강조·통제 여지 큼, SMARTER 조건, 기록해 참고·진행 확인, '정기적으로'만 있고 주기 없음",
+            "WebFetch 실시간"
+          ]
+        },
+        {
+          "id": "code-match-recorder",
+          "url": "src/lib/match-records.ts",
+          "official": false,
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "date·opponent·courtType·sets·notes·improvementPoints를 safe-storage로 저장, 페이지 설명 '통계나 그래프는 만들지 않습니다'"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "언",
+        "포",
+        "스",
+        "드",
+        " ",
+        "에",
+        "러",
+        " ",
+        "정",
+        "의",
+        "에",
+        "서",
+        " ",
+        "'",
+        "상",
+        "대",
+        " ",
+        "압",
+        "박",
+        "이",
+        " ",
+        "아",
+        "니",
+        "라",
+        "'",
+        "가",
+        " ",
+        "빠",
+        "졌",
+        "으",
+        "나",
+        " ",
+        "'",
+        "자",
+        "기",
+        " ",
+        "실",
+        "수",
+        "로",
+        "'",
+        "로",
+        " ",
+        "뜻",
+        "이",
+        " ",
+        "유",
+        "지",
+        "돼",
+        " ",
+        "감",
+        "점",
+        "하",
+        "지",
+        " ",
+        "않",
+        "음",
+        "."
+      ],
+      "reviewedAt": "2026-12-28T22:01:18+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-28T22:01:18+09:00",
+  "postReviewEdits": []
+}
