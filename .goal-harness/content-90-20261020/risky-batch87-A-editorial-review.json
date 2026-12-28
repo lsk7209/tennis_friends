@@ -1,0 +1,868 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-28T18:53:18+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "Re-review after fixes (batch 87): /blog/tennis-cooldown-after-match-beginner-checklist, /blog/tennis-cooldown-after-match-common-mistakes, /blog/tennis-cooldown-after-match-comparison-guide, /blog/tennis-cooldown-after-match-practice-routine, /blog/tennis-cooldown-after-match-match-application, /blog/public-tennis-court-reservation-time-comparison, /blog/rain-court-reservation-cancellation-process",
+  "sourceAccess": "2026-12-28 재검토에서 WebFetch로 직접 연 페이지: yeyak.seoul.go.kr 보라매(S251210151352980059)·어린이대공원(S251222165235004651) 상품 화면, reservation.nowonsc.kr 수락산 테니스장(두 번, 원문 문구 확인), seocho.go.kr/sports/fmcs/146(두 번), news.seoul.go.kr/gov/archives/529543, NHS sprains-and-strains(저장본 2026-12-27 21:23 UTC), NHS fainting(저장본 2026-12-27 01:53 UTC), NHS how-to-stretch-after-exercising(두 번), AHA warm-up-cool-down(두 번, 저장본 retrieved_at unknown), AAOS safe-exercise, AAOS tennis-injury-prevention, Cleveland Clinic DOMS(두 번), NHS inform pain-and-injuries-after-exercise(두 번), CDC measuring, Mayo Clinic stretching(세 번), SMA tennis, USTA dynamic warm-up(두 번), NIA older adults. AHA 'Last Reviewed: Jan 16, 2024'는 보지 못했습니다: WebFetch가 돌려준 것은 날짜가 전혀 없는 저장본(retrieved_at unknown)이고, 셸 curl로 heart.org를 열려 했으나 프록시가 막았습니다. 선우공원 상품 페이지는 이번 글들이 더 이상 인용하지 않아 열지 않았고, 대신 두 yeyak 상품 화면에 선우공원 문구가 없음을 확인했습니다. 저장소는 읽기만 했고 스크래치(/tmp/rev87r)에 복사한 파일로 본문을 추출했습니다.",
+  "items": [
+    {
+      "route": "/blog/tennis-cooldown-after-match-beginner-checklist",
+      "contentHash": "c7aa2ae5c89ebac49036eeb23995816c8e11a093d8058acfa464da50d63fdcc6",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "8가지 항목마다 '이렇게 확인'과 근거 열을 나눠 편집부 기준과 공식 자료를 분명히 구분했습니다.",
+        "NHS 염좌 999·111·GP 목록과 NHS 기절 999 8가지를 원문 그대로 옮겨, 이전 리뷰의 응급 기준 누락이 해결됐습니다.",
+        "CDC 말하기 테스트를 '편집부 적용'으로 밝혀 공식 기준처럼 보이지 않게 했습니다.",
+        "내부 링크(/blog, record-metrics)가 이제 같은 창에서 열립니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 - AHA 항목 / 끝 문단 '모든 자료는…'",
+          "reason": "참고 자료(또는 비교표)에는 AHA를 '2024년 1월 16일 검토'로 적고, 같은 글 끝 문단에는 'AAOS와 AHA 페이지에는 검토일 표시가 없고'라고 남아 있어 한 글 안에서 출처 날짜가 서로 어긋납니다. 이번 재검토에서 WebFetch로 연 AHA 페이지는 날짜가 보이지 않는 저장본(retrieved_at unknown)이라 2024년 1월 16일 표기도 직접 확인하지 못했습니다.",
+          "fix": "끝 문단의 'AHA 페이지에는 검토일 표시가 없고'를 지우거나 참고 자료 표기와 맞추고, 실제 페이지에서 'Last Reviewed' 날짜를 다시 열어 확인한 날짜만 적습니다(확인이 안 되면 '검토일 확인 못 함'으로 통일)."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "근육통인가, 다친 것인가 / 어지러울 때와 쓰러졌을 때",
+          "reason": "'경기 직후 확인할 8가지'라는 빠른 체크리스트 글인데, 응급·진료 목록이 체크리스트 표보다 길어져 6·7번에서 넘어온 독자가 자기에게 해당하는 기준을 찾는 데 시간이 걸립니다.",
+          "fix": "6·7번 행에 '119 기준은 아래 ○○ 목록' 같은 앵커 링크를 달거나, 응급 기준 앞에 '하나라도 해당하면 119' 한 줄 요약을 둡니다."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "응급·진료 기준 절(NHS 999·111·GP, AAOS, Cleveland Clinic, NHS 기절)",
+          "reason": "수정으로 응급·진료 목록은 원문과 맞게 완전해졌지만, 다섯 편 모두에 문장 단위로 같은 긴 블록이 들어가 이 글만의 내용보다 시리즈 공통 문단의 비중이 커졌습니다.",
+          "fix": "목록은 그대로 두되, 앞뒤 연결 문장을 이 글의 상황(예: 이 글의 핵심 질문)에 맞춰 한두 문장 다르게 쓰거나, 접기(details)로 묶어 본문 고유 내용이 먼저 보이게 합니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-safe-exercise",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "쿨다운은 준비운동의 두 배, 멈추기 전 최소 10분 동작·강도 줄이기",
+            "스트레칭 10~20초, 통증 지점까지 늘리지 않기, 끝까지 늘어난 근육에서 반동 금지",
+            "다친 뒤 진료 기준 3가지(심한 통증, 움직이거나 체중을 실을 수 없음, 증상 지속)",
+            "피로·심한 근육통·통증은 운동하지 않을 이유",
+            "검토일 표기 없음(공개 기록 날짜만 있음)"
+          ]
+        },
+        {
+          "id": "aha-warm-up-cool-down",
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "5~10분 걷는 속도 줄이기",
+            "갑자기 멈추면 심박·혈압이 빠르게 떨어져 어지러움, 너무 빨리 멈추면 속이 안 좋거나 쓰러질 수 있음",
+            "쿨다운 때 근육이 따뜻해 스트레칭하기 좋음, 10~30초 유지, 반동 금지, 늘리며 내쉬고 유지하며 들이쉬기, 강하지만 아프지 않게",
+            "※ WebFetch가 돌려준 것은 저장본(retrieved_at unknown)이며 'Last Reviewed' 날짜가 보이지 않았음: 2024년 1월 16일 검토 표기는 확인하지 못함"
+          ]
+        },
+        {
+          "id": "cdc-measuring",
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "말하기 테스트: 중간 강도는 말은 되나 노래는 어려움, 격렬한 강도는 숨 쉬지 않고 몇 마디 이상 말하기 어려움",
+            "Last reviewed December 4, 2025"
+          ]
+        },
+        {
+          "id": "cleveland-doms",
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "DOMS는 운동 중에는 아프지 않고 몇 시간에 걸쳐 생겨 1~3일 뒤 느껴짐",
+            "5일을 넘기는 일이 드묾, 일주일 이상이면 근육 긴장 같은 부상 가능",
+            "쿨다운은 쉬는 상태로 넘어가도록 도움, 전력 후 갑자기 멈추면 위험 증가, 늘 막을 수는 없음",
+            "진료 기준 4가지",
+            "아픈 근육을 강한 운동에 쓰지 않기, 냉찜질은 통증·염증 감소",
+            "Last updated on 12/19/2025"
+          ]
+        },
+        {
+          "id": "nhs-inform-pain-after-exercise",
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "근육통은 보통 2~5일 안에 사라짐",
+            "부상은 보통 바로 알아차리나 몇 시간 뒤 느낄 때도 있음",
+            "통증이 5일 넘게 계속되거나 심해지면 GP",
+            "근육통이 가라앉을 때까지 며칠 기다리는 것이 보통 낫다",
+            "29 April 2024"
+          ]
+        },
+        {
+          "id": "sma-tennis",
+          "url": "https://sma.org.au/resources/sport-fact-sheets/tennis/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "경기 전·중·후 물 마시기(양은 없음)",
+            "다치거나 아프면 경기 중단",
+            "늘 워밍업·스트레칭·쿨다운",
+            "1999년 작성, 2008년 갱신·재인쇄"
+          ]
+        },
+        {
+          "id": "nhs-sprains-strains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "999·응급실 기준 4가지와 그 뒤 문장(엑스레이 필요 가능성, 직접 운전 금지·구급차, 약 챙기기)",
+            "NHS 111 기준 6가지",
+            "GP 기준(자가 관리해도 심해지거나 나아지지 않음)",
+            "첫 2~3일 PRICE(얼음 최대 20분, 2~3시간마다; 압박은 낮 동안), 처음 이틀 정도 열·술·마사지 피하기",
+            "Page last reviewed: 23 April 2024 (저장본, 2026-12-27 21:23 UTC)"
+          ]
+        },
+        {
+          "id": "nhs-fainting",
+          "url": "https://www.nhs.uk/symptoms/fainting/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "기절할 것 같을 때 4가지",
+            "옆 사람이 기절했을 때 순서(반응이 없으면 도움 요청·머리 젖히기, 10초 이상 호흡 확인, 다리 올리기, 임신 28주 이상 옆으로)",
+            "보통 30초 안에 깨어남",
+            "999 기준 8가지(운동 중 기절 포함)",
+            "기절했다면 GP",
+            "Page last reviewed: 17 August 2026 (저장본, 2026-12-27 01:53 UTC)"
+          ]
+        },
+        {
+          "id": "mayo-stretching",
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "약 30초, 문제 부위 약 60초",
+            "반동 없이, 긴장감이지 통증이 아님, 아프면 너무 늘린 것, 평소처럼 숨쉬기",
+            "스트레칭이 근육통을 줄이지 않는다는 연구",
+            "스트레칭을 워밍업으로 여기지 말 것, 운동 뒤 근육이 따뜻할 때, 그 전에 5~10분 낮은 강도 걷기 등",
+            "큰 근육군(종아리·허벅지·엉덩이·허리·목·어깨), 만성 질환·부상이면 방법 조정, 건강 걱정은 의사·물리치료사와 상의",
+            "Nov. 18, 2023"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 target·rel 없이 같은 창에서 열리며, src/lib/article-html.mjs와 /blog/[slug]/page.tsx가 링크에 target을 덧붙이지 않음을 확인했습니다. 외부 링크만 target=\"_blank\" rel=\"noopener noreferrer\"입니다.",
+        "NHS 염좌 999 4가지·뒤 문장 3개, 111 6가지, GP 기준을 원문과 한 줄씩 대조했고 빠지거나 좁혀진 항목이 없습니다. 111 목록 뒤의 '111 online, urgent treatment centre' 안내는 옮기지 않았지만 진료 시점 기준을 바꾸지 않아 감점하지 않았습니다.",
+        "PRICE의 휴식은 원문 'stop any exercise or activities and try not to put any weight on the injury' 가운데 체중을 싣지 말라는 부분이 빠져 있습니다(감점 없음, 넣으면 더 정확).",
+        "본문 내용이 proposal-FIX.json의 newValue와 바이트 단위로 같고, 이 키는 part10-scheduled-300.ts에만 있어 그대로 렌더링됩니다.",
+        "8번 항목이 record-metrics 글의 표로 연결되어 형제 글과 역할이 겹치지 않습니다. 형제 9편과 주제(처음 하는 사람의 예/아니요 확인)가 구별됩니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T18:53:18+09:00"
+    },
+    {
+      "route": "/blog/tennis-cooldown-after-match-common-mistakes",
+      "contentHash": "dc3eaf2af394230a313e77762a295713415ddabfed24a4c4d9ea2f5b925b8b4c",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "실수 7가지를 '자료가 말하는 것'과 '대신 할 것'으로 나란히 놓아 바로 고칠 행동이 보입니다.",
+        "근거 없는 통념(아이싱 시점, 커피·탄산)을 실수로 꼽지 않고 '근거 없음'으로 따로 표시했습니다.",
+        "실수 5 절에 NHS 999·111·GP 전체가 들어가 이전의 111 누락이 해결됐습니다.",
+        "AAOS 반동 문장을 '끝까지 늘어난 근육에서'로 정확히 옮겼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 - AHA 항목 / 끝 문단 '모든 자료는…'",
+          "reason": "참고 자료(또는 비교표)에는 AHA를 '2024년 1월 16일 검토'로 적고, 같은 글 끝 문단에는 'AAOS와 AHA 페이지에는 검토일 표시가 없고'라고 남아 있어 한 글 안에서 출처 날짜가 서로 어긋납니다. 이번 재검토에서 WebFetch로 연 AHA 페이지는 날짜가 보이지 않는 저장본(retrieved_at unknown)이라 2024년 1월 16일 표기도 직접 확인하지 못했습니다.",
+          "fix": "끝 문단의 'AHA 페이지에는 검토일 표시가 없고'를 지우거나 참고 자료 표기와 맞추고, 실제 페이지에서 'Last Reviewed' 날짜를 다시 열어 확인한 날짜만 적습니다(확인이 안 되면 '검토일 확인 못 함'으로 통일)."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "응급·진료 기준 절(NHS 999·111·GP, AAOS, Cleveland Clinic, NHS 기절)",
+          "reason": "수정으로 응급·진료 목록은 원문과 맞게 완전해졌지만, 다섯 편 모두에 문장 단위로 같은 긴 블록이 들어가 이 글만의 내용보다 시리즈 공통 문단의 비중이 커졌습니다.",
+          "fix": "목록은 그대로 두되, 앞뒤 연결 문장을 이 글의 상황(예: 이 글의 핵심 질문)에 맞춰 한두 문장 다르게 쓰거나, 접기(details)로 묶어 본문 고유 내용이 먼저 보이게 합니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aha-warm-up-cool-down",
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "5~10분 걷는 속도 줄이기",
+            "갑자기 멈추면 심박·혈압이 빠르게 떨어져 어지러움, 너무 빨리 멈추면 속이 안 좋거나 쓰러질 수 있음",
+            "쿨다운 때 근육이 따뜻해 스트레칭하기 좋음, 10~30초 유지, 반동 금지, 늘리며 내쉬고 유지하며 들이쉬기, 강하지만 아프지 않게",
+            "※ WebFetch가 돌려준 것은 저장본(retrieved_at unknown)이며 'Last Reviewed' 날짜가 보이지 않았음: 2024년 1월 16일 검토 표기는 확인하지 못함"
+          ]
+        },
+        {
+          "id": "aaos-safe-exercise",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "쿨다운은 준비운동의 두 배, 멈추기 전 최소 10분 동작·강도 줄이기",
+            "스트레칭 10~20초, 통증 지점까지 늘리지 않기, 끝까지 늘어난 근육에서 반동 금지",
+            "다친 뒤 진료 기준 3가지(심한 통증, 움직이거나 체중을 실을 수 없음, 증상 지속)",
+            "피로·심한 근육통·통증은 운동하지 않을 이유",
+            "검토일 표기 없음(공개 기록 날짜만 있음)"
+          ]
+        },
+        {
+          "id": "mayo-stretching",
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "약 30초, 문제 부위 약 60초",
+            "반동 없이, 긴장감이지 통증이 아님, 아프면 너무 늘린 것, 평소처럼 숨쉬기",
+            "스트레칭이 근육통을 줄이지 않는다는 연구",
+            "스트레칭을 워밍업으로 여기지 말 것, 운동 뒤 근육이 따뜻할 때, 그 전에 5~10분 낮은 강도 걷기 등",
+            "큰 근육군(종아리·허벅지·엉덩이·허리·목·어깨), 만성 질환·부상이면 방법 조정, 건강 걱정은 의사·물리치료사와 상의",
+            "Nov. 18, 2023"
+          ]
+        },
+        {
+          "id": "usta-dynamic-warmup",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/dynamic-warm-up-and-flexibility-training.html",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "정적 스트레칭은 경기 전이 아니라 경기 뒤에",
+            "경기 전 정적 스트레칭은 힘·파워를 줄이고 1시간 넘게 갈 수 있음",
+            "정적 스트레칭은 유연성·관절 가동 범위 유지에 여전히 중요",
+            "2017년 10월 6일 게시"
+          ]
+        },
+        {
+          "id": "nhs-sprains-strains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "999·응급실 기준 4가지와 그 뒤 문장(엑스레이 필요 가능성, 직접 운전 금지·구급차, 약 챙기기)",
+            "NHS 111 기준 6가지",
+            "GP 기준(자가 관리해도 심해지거나 나아지지 않음)",
+            "첫 2~3일 PRICE(얼음 최대 20분, 2~3시간마다; 압박은 낮 동안), 처음 이틀 정도 열·술·마사지 피하기",
+            "Page last reviewed: 23 April 2024 (저장본, 2026-12-27 21:23 UTC)"
+          ]
+        },
+        {
+          "id": "cleveland-doms",
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "DOMS는 운동 중에는 아프지 않고 몇 시간에 걸쳐 생겨 1~3일 뒤 느껴짐",
+            "5일을 넘기는 일이 드묾, 일주일 이상이면 근육 긴장 같은 부상 가능",
+            "쿨다운은 쉬는 상태로 넘어가도록 도움, 전력 후 갑자기 멈추면 위험 증가, 늘 막을 수는 없음",
+            "진료 기준 4가지",
+            "아픈 근육을 강한 운동에 쓰지 않기, 냉찜질은 통증·염증 감소",
+            "Last updated on 12/19/2025"
+          ]
+        },
+        {
+          "id": "nhs-inform-pain-after-exercise",
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "근육통은 보통 2~5일 안에 사라짐",
+            "부상은 보통 바로 알아차리나 몇 시간 뒤 느낄 때도 있음",
+            "통증이 5일 넘게 계속되거나 심해지면 GP",
+            "근육통이 가라앉을 때까지 며칠 기다리는 것이 보통 낫다",
+            "29 April 2024"
+          ]
+        },
+        {
+          "id": "nhs-fainting",
+          "url": "https://www.nhs.uk/symptoms/fainting/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "기절할 것 같을 때 4가지",
+            "옆 사람이 기절했을 때 순서(반응이 없으면 도움 요청·머리 젖히기, 10초 이상 호흡 확인, 다리 올리기, 임신 28주 이상 옆으로)",
+            "보통 30초 안에 깨어남",
+            "999 기준 8가지(운동 중 기절 포함)",
+            "기절했다면 GP",
+            "Page last reviewed: 17 August 2026 (저장본, 2026-12-27 01:53 UTC)"
+          ]
+        },
+        {
+          "id": "sma-tennis",
+          "url": "https://sma.org.au/resources/sport-fact-sheets/tennis/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "경기 전·중·후 물 마시기(양은 없음)",
+            "다치거나 아프면 경기 중단",
+            "늘 워밍업·스트레칭·쿨다운",
+            "1999년 작성, 2008년 갱신·재인쇄"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 target·rel 없이 같은 창에서 열리며, src/lib/article-html.mjs와 /blog/[slug]/page.tsx가 링크에 target을 덧붙이지 않음을 확인했습니다. 외부 링크만 target=\"_blank\" rel=\"noopener noreferrer\"입니다.",
+        "NHS 염좌 999 4가지·뒤 문장 3개, 111 6가지, GP 기준을 원문과 한 줄씩 대조했고 빠지거나 좁혀진 항목이 없습니다. 111 목록 뒤의 '111 online, urgent treatment centre' 안내는 옮기지 않았지만 진료 시점 기준을 바꾸지 않아 감점하지 않았습니다.",
+        "PRICE의 휴식은 원문 'stop any exercise or activities and try not to put any weight on the injury' 가운데 체중을 싣지 말라는 부분이 빠져 있습니다(감점 없음, 넣으면 더 정확).",
+        "본문 내용이 proposal-FIX.json의 newValue와 바이트 단위로 같고, 이 키는 part10-scheduled-300.ts에만 있어 그대로 렌더링됩니다.",
+        "Cleveland Clinic 'Cold reduces pain and inflammation'을 '통증을 줄인다고만'으로 옮겨 염증 부분이 빠졌습니다(감점 없음)."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T18:53:18+09:00"
+    },
+    {
+      "route": "/blog/tennis-cooldown-after-match-comparison-guide",
+      "contentHash": "6053906bc26f57837dd74f7612fcfb4641d7bf77f49ac7818f03dc3c1d4a26e9",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "7개 자료의 쿨다운 시간·스트레칭 초·페이지 날짜를 한 표에 놓아 숫자가 다른 이유를 한눈에 보게 했습니다.",
+        "단식·복식·나이별 공식 기준이 없다는 확인 결과를 숨기지 않고, 지운 근거 없는 숫자까지 밝혔습니다.",
+        "NIA 문장을 원문('A cool-down after activity allows a gradual decrease at the end')에 맞게 고치고 60대 행에 '(편집부 구분)'을 붙였습니다.",
+        "AAOS 두 페이지의 10~20초와 30초가 문맥(경기 전/후)이 다르다는 점을 설명했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "숫자가 다를 때 고르는 법 - '공통 원칙' / FAQ 3 '모든 자료가 같습니다'",
+          "reason": "'반동 없이, 아프지 않게 하는 것은 모든 자료가 같습니다'라고 했지만 표의 NHS 운동 후 스트레칭·USTA·SMA·NIA 페이지에는 반동이나 통증 문장이 없고, AAOS는 '끝까지 늘어난 근육에서' 반동하지 말라고 조건을 둡니다.",
+          "fix": "'AAOS·AHA·Mayo Clinic이 모두' 처럼 실제로 그 말을 하는 자료만 적고, 표의 AAOS 칸은 '끝까지 늘어난 근육에서 반동 금지'로 고칩니다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "기관별 비교표 AHA 행 '페이지 날짜' / 참고한 자료 / 끝 문단 'AAOS 두 페이지와 AHA 페이지에는 검토일 표시가 없고'",
+          "reason": "참고 자료(또는 비교표)에는 AHA를 '2024년 1월 16일 검토'로 적고, 같은 글 끝 문단에는 'AAOS와 AHA 페이지에는 검토일 표시가 없고'라고 남아 있어 한 글 안에서 출처 날짜가 서로 어긋납니다. 이번 재검토에서 WebFetch로 연 AHA 페이지는 날짜가 보이지 않는 저장본(retrieved_at unknown)이라 2024년 1월 16일 표기도 직접 확인하지 못했습니다.",
+          "fix": "끝 문단의 'AHA 페이지에는 검토일 표시가 없고'를 지우거나 참고 자료 표기와 맞추고, 실제 페이지에서 'Last Reviewed' 날짜를 다시 열어 확인한 날짜만 적습니다(확인이 안 되면 '검토일 확인 못 함'으로 통일)."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "응급·진료 기준 절(NHS 999·111·GP, AAOS, Cleveland Clinic, NHS 기절)",
+          "reason": "수정으로 응급·진료 목록은 원문과 맞게 완전해졌지만, 다섯 편 모두에 문장 단위로 같은 긴 블록이 들어가 이 글만의 내용보다 시리즈 공통 문단의 비중이 커졌습니다.",
+          "fix": "목록은 그대로 두되, 앞뒤 연결 문장을 이 글의 상황(예: 이 글의 핵심 질문)에 맞춰 한두 문장 다르게 쓰거나, 접기(details)로 묶어 본문 고유 내용이 먼저 보이게 합니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-safe-exercise",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "쿨다운은 준비운동의 두 배, 멈추기 전 최소 10분 동작·강도 줄이기",
+            "스트레칭 10~20초, 통증 지점까지 늘리지 않기, 끝까지 늘어난 근육에서 반동 금지",
+            "다친 뒤 진료 기준 3가지(심한 통증, 움직이거나 체중을 실을 수 없음, 증상 지속)",
+            "피로·심한 근육통·통증은 운동하지 않을 이유",
+            "검토일 표기 없음(공개 기록 날짜만 있음)"
+          ]
+        },
+        {
+          "id": "aha-warm-up-cool-down",
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "5~10분 걷는 속도 줄이기",
+            "갑자기 멈추면 심박·혈압이 빠르게 떨어져 어지러움, 너무 빨리 멈추면 속이 안 좋거나 쓰러질 수 있음",
+            "쿨다운 때 근육이 따뜻해 스트레칭하기 좋음, 10~30초 유지, 반동 금지, 늘리며 내쉬고 유지하며 들이쉬기, 강하지만 아프지 않게",
+            "※ WebFetch가 돌려준 것은 저장본(retrieved_at unknown)이며 'Last Reviewed' 날짜가 보이지 않았음: 2024년 1월 16일 검토 표기는 확인하지 못함"
+          ]
+        },
+        {
+          "id": "nhs-stretch-after-exercise",
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "5가지 동작(엉덩이·허벅지 뒤·허벅지 안쪽·종아리·허벅지 앞)과 자세, 각 15~20초",
+            "약 5분, 필요하면 더 길게",
+            "종아리는 의자나 벽을 짚어도 됨",
+            "부상·질환·임신이면 동작 조정, 물리치료사·의료인과 상의",
+            "Last reviewed 16 March 2026"
+          ]
+        },
+        {
+          "id": "mayo-stretching",
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "약 30초, 문제 부위 약 60초",
+            "반동 없이, 긴장감이지 통증이 아님, 아프면 너무 늘린 것, 평소처럼 숨쉬기",
+            "스트레칭이 근육통을 줄이지 않는다는 연구",
+            "스트레칭을 워밍업으로 여기지 말 것, 운동 뒤 근육이 따뜻할 때, 그 전에 5~10분 낮은 강도 걷기 등",
+            "큰 근육군(종아리·허벅지·엉덩이·허리·목·어깨), 만성 질환·부상이면 방법 조정, 건강 걱정은 의사·물리치료사와 상의",
+            "Nov. 18, 2023"
+          ]
+        },
+        {
+          "id": "aaos-tennis-injury",
+          "url": "https://www.orthoinfo.org/staying-healthy/sports-injury-prevention/tennis-injury-prevention",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "3~5분 준비운동 뒤 각 스트레칭 30초(경기 전 문맥)",
+            "쿨다운 언급 없음",
+            "검토일 표기 없음"
+          ]
+        },
+        {
+          "id": "usta-dynamic-warmup",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/dynamic-warm-up-and-flexibility-training.html",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "정적 스트레칭은 경기 전이 아니라 경기 뒤에",
+            "경기 전 정적 스트레칭은 힘·파워를 줄이고 1시간 넘게 갈 수 있음",
+            "정적 스트레칭은 유연성·관절 가동 범위 유지에 여전히 중요",
+            "2017년 10월 6일 게시"
+          ]
+        },
+        {
+          "id": "sma-tennis",
+          "url": "https://sma.org.au/resources/sport-fact-sheets/tennis/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "경기 전·중·후 물 마시기(양은 없음)",
+            "다치거나 아프면 경기 중단",
+            "늘 워밍업·스트레칭·쿨다운",
+            "1999년 작성, 2008년 갱신·재인쇄"
+          ]
+        },
+        {
+          "id": "nia-older-adults",
+          "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity/how-older-adults-can-get-started-exercise",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "'A cool-down after activity allows a gradual decrease at the end.'",
+            "준비운동·쿨다운 권장, 시간·스트레칭 초는 정하지 않음",
+            "Content reviewed: January 14, 2025"
+          ]
+        },
+        {
+          "id": "nhs-inform-pain-after-exercise",
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "근육통은 보통 2~5일 안에 사라짐",
+            "부상은 보통 바로 알아차리나 몇 시간 뒤 느낄 때도 있음",
+            "통증이 5일 넘게 계속되거나 심해지면 GP",
+            "근육통이 가라앉을 때까지 며칠 기다리는 것이 보통 낫다",
+            "29 April 2024"
+          ]
+        },
+        {
+          "id": "cleveland-doms",
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "DOMS는 운동 중에는 아프지 않고 몇 시간에 걸쳐 생겨 1~3일 뒤 느껴짐",
+            "5일을 넘기는 일이 드묾, 일주일 이상이면 근육 긴장 같은 부상 가능",
+            "쿨다운은 쉬는 상태로 넘어가도록 도움, 전력 후 갑자기 멈추면 위험 증가, 늘 막을 수는 없음",
+            "진료 기준 4가지",
+            "아픈 근육을 강한 운동에 쓰지 않기, 냉찜질은 통증·염증 감소",
+            "Last updated on 12/19/2025"
+          ]
+        },
+        {
+          "id": "nhs-sprains-strains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "999·응급실 기준 4가지와 그 뒤 문장(엑스레이 필요 가능성, 직접 운전 금지·구급차, 약 챙기기)",
+            "NHS 111 기준 6가지",
+            "GP 기준(자가 관리해도 심해지거나 나아지지 않음)",
+            "첫 2~3일 PRICE(얼음 최대 20분, 2~3시간마다; 압박은 낮 동안), 처음 이틀 정도 열·술·마사지 피하기",
+            "Page last reviewed: 23 April 2024 (저장본, 2026-12-27 21:23 UTC)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 target·rel 없이 같은 창에서 열리며, src/lib/article-html.mjs와 /blog/[slug]/page.tsx가 링크에 target을 덧붙이지 않음을 확인했습니다. 외부 링크만 target=\"_blank\" rel=\"noopener noreferrer\"입니다.",
+        "NHS 염좌 999 4가지·뒤 문장 3개, 111 6가지, GP 기준을 원문과 한 줄씩 대조했고 빠지거나 좁혀진 항목이 없습니다. 111 목록 뒤의 '111 online, urgent treatment centre' 안내는 옮기지 않았지만 진료 시점 기준을 바꾸지 않아 감점하지 않았습니다.",
+        "PRICE의 휴식은 원문 'stop any exercise or activities and try not to put any weight on the injury' 가운데 체중을 싣지 말라는 부분이 빠져 있습니다(감점 없음, 넣으면 더 정확).",
+        "본문 내용이 proposal-FIX.json의 newValue와 바이트 단위로 같고, 이 키는 part10-scheduled-300.ts에만 있어 그대로 렌더링됩니다.",
+        "NIA 페이지는 'recommended to help prevent injuries'라고도 쓰지만, 본문은 NIA를 쿨다운 효과의 근거로 쓰지 않아 부상 예방 약속 문제는 없습니다.",
+        "Mayo Clinic 큰 근육군(종아리·허벅지·엉덩이·허리·목·어깨) 문장은 원문과 같습니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T18:53:18+09:00"
+    },
+    {
+      "route": "/blog/tennis-cooldown-after-match-match-application",
+      "contentHash": "620fda4d1ee0e91d6751f1233d65fafd61aed940dde9c8ffd240c36b03a8778b",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "예약 종료·운전·뒤풀이·늦은 밤·통증·어지러움 상황별로 지킬 것과 바꿀 것을 나눠 실제 경기 날에 바로 씁니다.",
+        "'코트 위에서 할 필요 없다'와 예약 시간에서 거꾸로 계산하는 법이 이 글만의 내용입니다.",
+        "쓰러진 사람 돕기 2단계에 NHS의 '반응이 없으면' 조건을 되살렸고, 999 8가지가 원문과 같습니다.",
+        "특정 시설의 이용 규칙을 다루지 않는다고 밝혀 시설 규정을 지어내지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 - AHA 항목 / 끝 문단 '모든 자료는…'",
+          "reason": "참고 자료(또는 비교표)에는 AHA를 '2024년 1월 16일 검토'로 적고, 같은 글 끝 문단에는 'AAOS와 AHA 페이지에는 검토일 표시가 없고'라고 남아 있어 한 글 안에서 출처 날짜가 서로 어긋납니다. 이번 재검토에서 WebFetch로 연 AHA 페이지는 날짜가 보이지 않는 저장본(retrieved_at unknown)이라 2024년 1월 16일 표기도 직접 확인하지 못했습니다.",
+          "fix": "끝 문단의 'AHA 페이지에는 검토일 표시가 없고'를 지우거나 참고 자료 표기와 맞추고, 실제 페이지에서 'Last Reviewed' 날짜를 다시 열어 확인한 날짜만 적습니다(확인이 안 되면 '검토일 확인 못 함'으로 통일)."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "응급·진료 기준 절(NHS 999·111·GP, AAOS, Cleveland Clinic, NHS 기절)",
+          "reason": "수정으로 응급·진료 목록은 원문과 맞게 완전해졌지만, 다섯 편 모두에 문장 단위로 같은 긴 블록이 들어가 이 글만의 내용보다 시리즈 공통 문단의 비중이 커졌습니다.",
+          "fix": "목록은 그대로 두되, 앞뒤 연결 문장을 이 글의 상황(예: 이 글의 핵심 질문)에 맞춰 한두 문장 다르게 쓰거나, 접기(details)로 묶어 본문 고유 내용이 먼저 보이게 합니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-safe-exercise",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "쿨다운은 준비운동의 두 배, 멈추기 전 최소 10분 동작·강도 줄이기",
+            "스트레칭 10~20초, 통증 지점까지 늘리지 않기, 끝까지 늘어난 근육에서 반동 금지",
+            "다친 뒤 진료 기준 3가지(심한 통증, 움직이거나 체중을 실을 수 없음, 증상 지속)",
+            "피로·심한 근육통·통증은 운동하지 않을 이유",
+            "검토일 표기 없음(공개 기록 날짜만 있음)"
+          ]
+        },
+        {
+          "id": "aha-warm-up-cool-down",
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "5~10분 걷는 속도 줄이기",
+            "갑자기 멈추면 심박·혈압이 빠르게 떨어져 어지러움, 너무 빨리 멈추면 속이 안 좋거나 쓰러질 수 있음",
+            "쿨다운 때 근육이 따뜻해 스트레칭하기 좋음, 10~30초 유지, 반동 금지, 늘리며 내쉬고 유지하며 들이쉬기, 강하지만 아프지 않게",
+            "※ WebFetch가 돌려준 것은 저장본(retrieved_at unknown)이며 'Last Reviewed' 날짜가 보이지 않았음: 2024년 1월 16일 검토 표기는 확인하지 못함"
+          ]
+        },
+        {
+          "id": "sma-tennis",
+          "url": "https://sma.org.au/resources/sport-fact-sheets/tennis/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "경기 전·중·후 물 마시기(양은 없음)",
+            "다치거나 아프면 경기 중단",
+            "늘 워밍업·스트레칭·쿨다운",
+            "1999년 작성, 2008년 갱신·재인쇄"
+          ]
+        },
+        {
+          "id": "mayo-stretching",
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "약 30초, 문제 부위 약 60초",
+            "반동 없이, 긴장감이지 통증이 아님, 아프면 너무 늘린 것, 평소처럼 숨쉬기",
+            "스트레칭이 근육통을 줄이지 않는다는 연구",
+            "스트레칭을 워밍업으로 여기지 말 것, 운동 뒤 근육이 따뜻할 때, 그 전에 5~10분 낮은 강도 걷기 등",
+            "큰 근육군(종아리·허벅지·엉덩이·허리·목·어깨), 만성 질환·부상이면 방법 조정, 건강 걱정은 의사·물리치료사와 상의",
+            "Nov. 18, 2023"
+          ]
+        },
+        {
+          "id": "nhs-sprains-strains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "999·응급실 기준 4가지와 그 뒤 문장(엑스레이 필요 가능성, 직접 운전 금지·구급차, 약 챙기기)",
+            "NHS 111 기준 6가지",
+            "GP 기준(자가 관리해도 심해지거나 나아지지 않음)",
+            "첫 2~3일 PRICE(얼음 최대 20분, 2~3시간마다; 압박은 낮 동안), 처음 이틀 정도 열·술·마사지 피하기",
+            "Page last reviewed: 23 April 2024 (저장본, 2026-12-27 21:23 UTC)"
+          ]
+        },
+        {
+          "id": "nhs-fainting",
+          "url": "https://www.nhs.uk/symptoms/fainting/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "기절할 것 같을 때 4가지",
+            "옆 사람이 기절했을 때 순서(반응이 없으면 도움 요청·머리 젖히기, 10초 이상 호흡 확인, 다리 올리기, 임신 28주 이상 옆으로)",
+            "보통 30초 안에 깨어남",
+            "999 기준 8가지(운동 중 기절 포함)",
+            "기절했다면 GP",
+            "Page last reviewed: 17 August 2026 (저장본, 2026-12-27 01:53 UTC)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 target·rel 없이 같은 창에서 열리며, src/lib/article-html.mjs와 /blog/[slug]/page.tsx가 링크에 target을 덧붙이지 않음을 확인했습니다. 외부 링크만 target=\"_blank\" rel=\"noopener noreferrer\"입니다.",
+        "NHS 염좌 999 4가지·뒤 문장 3개, 111 6가지, GP 기준을 원문과 한 줄씩 대조했고 빠지거나 좁혀진 항목이 없습니다. 111 목록 뒤의 '111 online, urgent treatment centre' 안내는 옮기지 않았지만 진료 시점 기준을 바꾸지 않아 감점하지 않았습니다.",
+        "PRICE의 휴식은 원문 'stop any exercise or activities and try not to put any weight on the injury' 가운데 체중을 싣지 말라는 부분이 빠져 있습니다(감점 없음, 넣으면 더 정확).",
+        "본문 내용이 proposal-FIX.json의 newValue와 바이트 단위로 같고, 이 키는 part10-scheduled-300.ts에만 있어 그대로 렌더링됩니다.",
+        "'최소 10초 동안 귀를 대고' 중 '귀를 대고'와 1단계의 '침착하게'는 NHS 원문에 없는 표현입니다(원문은 'listening for at least 10 seconds'). 의미를 바꾸지 않아 감점하지 않았습니다.",
+        "연전·더위·수면은 승인된 형제 글로 넘겨 중복을 피했습니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T18:53:18+09:00"
+    },
+    {
+      "route": "/blog/tennis-cooldown-after-match-practice-routine",
+      "contentHash": "0cfc6fad8afea746aed7611363db1aa3c2309bcdedd4bbc242c3e9848f54b04b",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 운동 후 스트레칭 5가지의 자세와 15~20초, 약 5분을 원문대로 옮겨 분 단위 시간표가 출처와 맞습니다.",
+        "준비운동 길이별 조정표로 AAOS '두 배' 기준을 실제 분으로 바꿔 보여 줍니다.",
+        "코트 바닥에서 하기 어려운 누운 동작의 대안을 편집부 제안으로 분명히 표시했습니다.",
+        "NHS 기절 안내의 '기절할 것 같을 때 4가지'가 추가돼 이전 리뷰의 빈칸이 채워졌습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "15분 시간표 - 0~2분 / 2~10분 근거 열",
+          "reason": "0~2분 '벤치까지 걸어가 선 채로 물 마시기'를 포함해 '0~10분 전체가 멈추기 전 최소 10분 동안 강도 줄이기(AAOS)'라고 적었는데, AAOS는 완전히 멈추기 전에 동작을 느리게 이어 가라는 뜻이라 선 채로 머무는 시간까지 10분에 넣는 것은 원문보다 넓은 적용입니다(첫걸음 체크리스트 글은 서성인 시간을 넣지 않는다고 해 시리즈 안에서도 어긋남).",
+          "fix": "물은 걸으면서 마시도록 바꾸거나, AAOS 10분은 2분 이후 걷기부터 세도록 시간표를 고칩니다(예: 걷기 2~12분)."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고한 자료 - AHA 항목 / 끝 문단 '모든 자료는…'",
+          "reason": "참고 자료(또는 비교표)에는 AHA를 '2024년 1월 16일 검토'로 적고, 같은 글 끝 문단에는 'AAOS와 AHA 페이지에는 검토일 표시가 없고'라고 남아 있어 한 글 안에서 출처 날짜가 서로 어긋납니다. 이번 재검토에서 WebFetch로 연 AHA 페이지는 날짜가 보이지 않는 저장본(retrieved_at unknown)이라 2024년 1월 16일 표기도 직접 확인하지 못했습니다.",
+          "fix": "끝 문단의 'AHA 페이지에는 검토일 표시가 없고'를 지우거나 참고 자료 표기와 맞추고, 실제 페이지에서 'Last Reviewed' 날짜를 다시 열어 확인한 날짜만 적습니다(확인이 안 되면 '검토일 확인 못 함'으로 통일)."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "응급·진료 기준 절(NHS 999·111·GP, AAOS, Cleveland Clinic, NHS 기절)",
+          "reason": "수정으로 응급·진료 목록은 원문과 맞게 완전해졌지만, 다섯 편 모두에 문장 단위로 같은 긴 블록이 들어가 이 글만의 내용보다 시리즈 공통 문단의 비중이 커졌습니다.",
+          "fix": "목록은 그대로 두되, 앞뒤 연결 문장을 이 글의 상황(예: 이 글의 핵심 질문)에 맞춰 한두 문장 다르게 쓰거나, 접기(details)로 묶어 본문 고유 내용이 먼저 보이게 합니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-safe-exercise",
+          "url": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/safe-exercise",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "쿨다운은 준비운동의 두 배, 멈추기 전 최소 10분 동작·강도 줄이기",
+            "스트레칭 10~20초, 통증 지점까지 늘리지 않기, 끝까지 늘어난 근육에서 반동 금지",
+            "다친 뒤 진료 기준 3가지(심한 통증, 움직이거나 체중을 실을 수 없음, 증상 지속)",
+            "피로·심한 근육통·통증은 운동하지 않을 이유",
+            "검토일 표기 없음(공개 기록 날짜만 있음)"
+          ]
+        },
+        {
+          "id": "aha-warm-up-cool-down",
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "5~10분 걷는 속도 줄이기",
+            "갑자기 멈추면 심박·혈압이 빠르게 떨어져 어지러움, 너무 빨리 멈추면 속이 안 좋거나 쓰러질 수 있음",
+            "쿨다운 때 근육이 따뜻해 스트레칭하기 좋음, 10~30초 유지, 반동 금지, 늘리며 내쉬고 유지하며 들이쉬기, 강하지만 아프지 않게",
+            "※ WebFetch가 돌려준 것은 저장본(retrieved_at unknown)이며 'Last Reviewed' 날짜가 보이지 않았음: 2024년 1월 16일 검토 표기는 확인하지 못함"
+          ]
+        },
+        {
+          "id": "nhs-stretch-after-exercise",
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "5가지 동작(엉덩이·허벅지 뒤·허벅지 안쪽·종아리·허벅지 앞)과 자세, 각 15~20초",
+            "약 5분, 필요하면 더 길게",
+            "종아리는 의자나 벽을 짚어도 됨",
+            "부상·질환·임신이면 동작 조정, 물리치료사·의료인과 상의",
+            "Last reviewed 16 March 2026"
+          ]
+        },
+        {
+          "id": "mayo-stretching",
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "약 30초, 문제 부위 약 60초",
+            "반동 없이, 긴장감이지 통증이 아님, 아프면 너무 늘린 것, 평소처럼 숨쉬기",
+            "스트레칭이 근육통을 줄이지 않는다는 연구",
+            "스트레칭을 워밍업으로 여기지 말 것, 운동 뒤 근육이 따뜻할 때, 그 전에 5~10분 낮은 강도 걷기 등",
+            "큰 근육군(종아리·허벅지·엉덩이·허리·목·어깨), 만성 질환·부상이면 방법 조정, 건강 걱정은 의사·물리치료사와 상의",
+            "Nov. 18, 2023"
+          ]
+        },
+        {
+          "id": "cdc-measuring",
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "말하기 테스트: 중간 강도는 말은 되나 노래는 어려움, 격렬한 강도는 숨 쉬지 않고 몇 마디 이상 말하기 어려움",
+            "Last reviewed December 4, 2025"
+          ]
+        },
+        {
+          "id": "sma-tennis",
+          "url": "https://sma.org.au/resources/sport-fact-sheets/tennis/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "경기 전·중·후 물 마시기(양은 없음)",
+            "다치거나 아프면 경기 중단",
+            "늘 워밍업·스트레칭·쿨다운",
+            "1999년 작성, 2008년 갱신·재인쇄"
+          ]
+        },
+        {
+          "id": "nhs-sprains-strains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "999·응급실 기준 4가지와 그 뒤 문장(엑스레이 필요 가능성, 직접 운전 금지·구급차, 약 챙기기)",
+            "NHS 111 기준 6가지",
+            "GP 기준(자가 관리해도 심해지거나 나아지지 않음)",
+            "첫 2~3일 PRICE(얼음 최대 20분, 2~3시간마다; 압박은 낮 동안), 처음 이틀 정도 열·술·마사지 피하기",
+            "Page last reviewed: 23 April 2024 (저장본, 2026-12-27 21:23 UTC)"
+          ]
+        },
+        {
+          "id": "nhs-inform-pain-after-exercise",
+          "url": "https://nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/pain-and-injuries-after-exercise",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "근육통은 보통 2~5일 안에 사라짐",
+            "부상은 보통 바로 알아차리나 몇 시간 뒤 느낄 때도 있음",
+            "통증이 5일 넘게 계속되거나 심해지면 GP",
+            "근육통이 가라앉을 때까지 며칠 기다리는 것이 보통 낫다",
+            "29 April 2024"
+          ]
+        },
+        {
+          "id": "cleveland-doms",
+          "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "DOMS는 운동 중에는 아프지 않고 몇 시간에 걸쳐 생겨 1~3일 뒤 느껴짐",
+            "5일을 넘기는 일이 드묾, 일주일 이상이면 근육 긴장 같은 부상 가능",
+            "쿨다운은 쉬는 상태로 넘어가도록 도움, 전력 후 갑자기 멈추면 위험 증가, 늘 막을 수는 없음",
+            "진료 기준 4가지",
+            "아픈 근육을 강한 운동에 쓰지 않기, 냉찜질은 통증·염증 감소",
+            "Last updated on 12/19/2025"
+          ]
+        },
+        {
+          "id": "nhs-fainting",
+          "url": "https://www.nhs.uk/symptoms/fainting/",
+          "official": true,
+          "checkedAt": "2026-12-28T18:45:00+09:00",
+          "claims": [
+            "기절할 것 같을 때 4가지",
+            "옆 사람이 기절했을 때 순서(반응이 없으면 도움 요청·머리 젖히기, 10초 이상 호흡 확인, 다리 올리기, 임신 28주 이상 옆으로)",
+            "보통 30초 안에 깨어남",
+            "999 기준 8가지(운동 중 기절 포함)",
+            "기절했다면 GP",
+            "Page last reviewed: 17 August 2026 (저장본, 2026-12-27 01:53 UTC)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 target·rel 없이 같은 창에서 열리며, src/lib/article-html.mjs와 /blog/[slug]/page.tsx가 링크에 target을 덧붙이지 않음을 확인했습니다. 외부 링크만 target=\"_blank\" rel=\"noopener noreferrer\"입니다.",
+        "NHS 염좌 999 4가지·뒤 문장 3개, 111 6가지, GP 기준을 원문과 한 줄씩 대조했고 빠지거나 좁혀진 항목이 없습니다. 111 목록 뒤의 '111 online, urgent treatment centre' 안내는 옮기지 않았지만 진료 시점 기준을 바꾸지 않아 감점하지 않았습니다.",
+        "PRICE의 휴식은 원문 'stop any exercise or activities and try not to put any weight on the injury' 가운데 체중을 싣지 말라는 부분이 빠져 있습니다(감점 없음, 넣으면 더 정확).",
+        "본문 내용이 proposal-FIX.json의 newValue와 바이트 단위로 같고, 이 키는 part10-scheduled-300.ts에만 있어 그대로 렌더링됩니다.",
+        "/utility/cooldown-routine-builder는 저장소에 있고, 본문은 도구가 무엇을 하는지 주장하지 않습니다.",
+        "Mayo Clinic '5~10분 낮은 강도 걷기 등으로 데운 뒤 스트레칭' 문장은 원문과 같습니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T18:53:18+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-28T18:53:18+09:00",
+  "postReviewEdits": [
+    {
+      "routes": [
+        "/blog/tennis-cooldown-after-match-beginner-checklist",
+        "/blog/tennis-cooldown-after-match-common-mistakes",
+        "/blog/tennis-cooldown-after-match-comparison-guide",
+        "/blog/tennis-cooldown-after-match-match-application",
+        "/blog/tennis-cooldown-after-match-practice-routine"
+      ],
+      "at": "2026-12-28T19:05:00+09:00",
+      "change": "Applied the re-review's follow-up: closing source note no longer says the AHA page shows no review date, so it agrees with the reference list's 2024-01-16 date (AAOS still noted as undated)."
+    }
+  ]
+}

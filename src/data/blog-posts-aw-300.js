@@ -4635,20 +4635,16 @@ export const articleWriterBlogPosts = [
   {
     "id": "aw-262-record",
     "slug": "aw-262-record",
-    "tags": [
-      "코트·환경",
-      "테니스장 예약",
-      "코트·환경 테니스장",
-      "테니스프렌즈"
-    ],
-    "title": "테니스장 예약 전 확인할 것 기록표로 점검하는 방법",
-    "excerpt": "'바운드 높이와 회복 위치' 기준으로 코트에서 바로 점검하는 코트·환경 실전 가이드.",
+    "tags": ["테니스장 예약", "예약 기록표", "시설 규정", "코트 이용"],
+    "title": "테니스장 예약 기록표: 시설 규정과 내 예약을 한 장에 남기는 법",
+    "excerpt": "시설 규정을 확인일과 함께 옮기는 칸과 예약 한 건마다 결과·도착 여유·코트 메모를 적는 칸으로 나눈 기록표 양식과, 예약 전·당일·월말에 쓰는 순서를 정리했습니다.",
     "badge": "신규 가이드",
     "category": "코트·환경",
     "date": "2026-05-15",
     "readTime": "8분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-lime-100 text-lime-800 dark:bg-lime-900 dark:text-lime-300"
+    "categoryColor": "bg-lime-100 text-lime-800 dark:bg-lime-900 dark:text-lime-300",
+    "updatedAt": "2026-12-28T18:22:00+09:00"
   },
   {
     "id": "aw-263-string",

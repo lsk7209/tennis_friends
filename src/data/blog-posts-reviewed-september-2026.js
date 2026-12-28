@@ -92,7 +92,7 @@ export const reviewedSeptember2026Posts = [
     "id": "a006",
     "slug": "rain-court-reservation-cancellation-process",
     "title": "비가 그친 뒤 테니스장 예약, 취소 버튼부터 누르면 될까",
-    "excerpt": "오후에 내리던 비가 그쳤습니다. 저녁 코트는 이미 결제했고, 동행자들은 출발해도 되는지 묻습니다. 예약 화면에는 여전히 예약 완료라고 나오는데 단체 대화방에는 근처 코트가 젖었다는 사진이 올라옵니다. 이때 개인 취소 버튼을 먼저 눌러도 될까요?",
+    "excerpt": "비가 그친 뒤 결제한 코트를 쓰지 않으려면 개인 취소 전에 우천 환불 처리 주체와 접수 기한을 확인하세요. 수락산·반포 테니스장의 운영기관 안내를 비교하고, 문의 질문과 모임 공지 예시를 정리했습니다.",
     "badge": "예약 글",
     "category": "코트 이용",
     "date": "2026-09-11",
@@ -100,12 +100,8 @@ export const reviewedSeptember2026Posts = [
     "readTime": "8분",
     "badgeColor": "bg-sky-100 text-sky-800 dark:bg-sky-900 dark:text-sky-300",
     "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
-    "tags": [
-      "테니스장 예약",
-      "취소 버튼",
-      "우천 취소",
-      "예약 환불"
-    ]
+    "tags": ["테니스장 예약", "우천 취소", "예약 환불", "취소 절차"],
+    "updatedAt": "2026-12-28T18:43:00+09:00"
   },
   {
     "id": "a007",
@@ -393,7 +389,7 @@ export const reviewedSeptember2026Posts = [
     "id": "a023",
     "slug": "indoor-court-first-visit-questions",
     "title": "실내 테니스장 예약 전 천장 높이를 물어봐야 할 때",
-    "excerpt": "시설 사진에서는 천장이 높아 보이는데, 서브 토스를 올리는 위치의 조명은 사진 바깥에 있습니다. 예약 문의에 “높아서 괜찮습니다”라는 답을 들었더라도 무엇을 기준으로 한 답인지는 남아 있을 수 있습니다. 건물 가운데 가장 높은 곳과 내가 공을 올릴 코트 위 공간은 같지 않을 수 있기 때문입니다.",
+    "excerpt": "서브·로브 연습을 계획했다면 예약 전에 천장 높이의 측정 위치, 낮게 내려온 조명과 보, 연습 허용 범위를 물어보세요. 문의 질문 정리표와 ITF 자료를 읽는 법을 정리했습니다.",
     "badge": "예약 글",
     "category": "코트 이용",
     "date": "2026-09-20",
@@ -401,11 +397,8 @@ export const reviewedSeptember2026Posts = [
     "readTime": "7분",
     "badgeColor": "bg-sky-100 text-sky-800 dark:bg-sky-900 dark:text-sky-300",
     "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
-    "tags": [
-      "실내 테니스장",
-      "천장 높이",
-      "예약 전"
-    ]
+    "tags": ["실내 테니스장", "천장 높이", "조명", "예약 전 문의"],
+    "updatedAt": "2026-12-28T18:22:00+09:00"
   },
   {
     "id": "a024",
