@@ -1,0 +1,451 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-28T17:00:33+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "재검토(수정 후): /blog/tennis-tennis-shoe-fit-check-{beginner-checklist, common-mistakes, equipment-setup, match-application, monthly-review, partner-drill, practice-routine, pressure-situation, record-metrics} 9개. 본문·summary·highlight·tags·faq는 src/data/blog-content/part10-scheduled-300.ts, title·excerpt·tags·updatedAt은 src/data/blog-posts.js에서 현재 작업 트리 그대로 읽음. 이전 검토 review-AB.json의 모든 requiredFix와 감점을 하나씩 대조함.",
+  "sourceAccess": "WebFetch로 직접 다시 읽음(2026-12-28): NHS sprains-and-strains(999 4개·111 6개·GP·PRICE·검토일 2024-04-23/다음 2027-04-23), AAOS OrthoInfo Athletic Shoes와 Shoes: Finding the Right Fit(둘 다 화면에 검토일 없음; 04-09-2025는 공개 링크 주소 날짜), ASICS AU(2024-02-14, 하드코트 'highly abrasive surface'), ASICS GB·DK(2022-04-21), ITF 2026 Rules of Tennis PDF 규칙 29 a~c, USTA/TENNIS Magazine(2017-01-01), Nike best-shoes-tennis(2024-08-08), LTA court surface guide(작성일 없음). 일부 응답은 WebFetch 저장 사본(2026-11-06~12-27 수집)으로 제공됨. 인용 길이 제한으로 일부 문장은 핵심 구절로 확인. 내부 링크는 src/app/utility/*와 blog-posts.js id로 확인. 열지 못한 출처 없음.",
+  "items": [
+    {
+      "route": "/blog/tennis-tennis-shoe-fit-check-monthly-review",
+      "contentHash": "69035f478ba1360708a44b27fb1f40523e05f94d3ff67c18fd24d7c70c7aeda7",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "누적 시간·신호 세기·실물 비교를 거쳐 판정을 넷 중 하나로 정하게 해 기록을 결정으로 바꾸는 방법이 분명합니다.",
+        "USTA 45~60시간을 경험칙으로만 쓰고 '정확한 과학은 없다'는 단서를 함께 옮겼습니다.",
+        "예시 표의 미끄러움 신호가 한 주(2주차)에만 있어 '4주 중 2주 이상' 반복 기준에 비춰 '지켜보기' 판정과 이제 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "월간 점검표 '9회 중 조금 미끄러움 2회'",
+          "reason": "주차별 요약 표에 세션 수가 없어 '9회'가 어디서 나왔는지 독자가 따라갈 수 없습니다(9는 시간 합계와 같은 숫자라 혼동 여지도 있음).",
+          "fix": "주차별 표에 세션 수 열(예: 3·3·기록 없음·3)을 넣어 9회를 맞추세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "NHS 진료 신호 섹션",
+          "reason": "같은 NHS 10개 항목 목록이 시리즈 여러 편에 거의 같은 문장으로 반복돼, 상황 도입 한 문장을 빼면 이 글만의 깊이를 더하지 않는 공통 블록이 본문의 큰 비중을 차지합니다.",
+          "fix": "목록은 유지하되 공통 블록임을 밝히고 한 글에 모아 링크하거나, 이 글의 상황에 맞는 첫 행동 설명을 보강하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-tennis-mag-2017",
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/when-is-it-time-to-buy-new-pair-of-tennis-shoes.html",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "미드솔 45~60시간 경험칙, 주 1회 1시간이면 적어도 1년에 한 번",
+            "몇 달마다~1년에 한 번, 정확한 과학 없음",
+            "가벼운 신발은 빨리 닳고 무겁고 쿠션 많은 신발은 오래감, 체격 큰 선수는 빨리 닳게 함",
+            "접지력 저하, 발목·무릎·허리 뻐근함 증가가 교체 신호",
+            "TENNIS Magazine 제공, 2017-01-01"
+          ]
+        },
+        {
+          "id": "aaos-athletic-shoes",
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "하루 끝·운동 뒤 착용, 같은 종류 양말",
+            "주 2회 넘으면 종목용 신발",
+            "뒤꿈치 잡힘, 발가락 답답하지 않게, 끈 조이기, 여러 끈 묶기 방식",
+            "쿠션은 신지 않아도 시간이 지나면 덜 효과적",
+            "75,000÷체중 마일 기준은 러닝화 항목",
+            "Cleats(넓은 컷)·Golf(깔창 분리) 항목의 보조기 설명",
+            "평평한 면에서 straight, even, without defects / 카펫·타일 걷기",
+            "화면에 검토일 표기 없음"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "999/A&E 4개 신호(색 변화는 '예: 파랑·회색'의 예시 구조)",
+            "NHS 111 6개 신호('very high temperature, or feel hot, cold or shivery')",
+            "PRICE: 첫 2~3일 운동·활동 중단, 체중 싣지 않기",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "NHS 999 넷째 항목이 '다친 부위 주변 피부색이 변했거나(예: 파랗거나 회색으로 보임), 만지면/만졌을 때 차갑다'로, NHS 111 여섯째 항목이 '체온이 매우 높거나(매우 높은 열이 있거나), 몸이 뜨겁거나, 춥거나, 떨린다(감염일 수 있음)'로 고쳐져 원문 4개·6개 항목과 뜻이 일치함을 원문과 한 줄씩 대조해 확인했습니다(이전 거부 사유 해소).",
+        "이전 requiredFix(예시 판정과 규칙 일치)는 반영됨: 2주차만 2회, 판정 '지켜보기'. 누적 38시간은 45~60시간 범위 밖이라 '교체 준비' 조건에도 해당하지 않음."
+      ],
+      "reviewedAt": "2026-12-28T17:00:33+09:00"
+    },
+    {
+      "route": "/blog/tennis-tennis-shoe-fit-check-partner-drill",
+      "contentHash": "643dd3099e75374fb3c5da543645e7d43ac66bc99e58491b890cbc27705de063",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "스스로 보기 어려운 뒤꿈치 들림·옆 밀림·미끄러짐을 관찰자 위치별로 나눠 다른 편과 뚜렷이 구별됩니다.",
+        "관찰 기준을 AAOS·ASICS 원문에 맞추고, 자세는 코치·통증은 의료진 몫으로 분명히 나눴습니다.",
+        "NHS 응급·긴급 신호가 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "NHS 진료 신호 섹션",
+          "reason": "같은 NHS 10개 항목 목록이 시리즈 여러 편에 거의 같은 문장으로 반복돼, 상황 도입 한 문장을 빼면 이 글만의 깊이를 더하지 않는 공통 블록이 본문의 큰 비중을 차지합니다.",
+          "fix": "목록은 유지하되 공통 블록임을 밝히고 한 글에 모아 링크하거나, 이 글의 상황에 맞는 첫 행동 설명을 보강하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-athletic-shoes",
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "하루 끝·운동 뒤 착용, 같은 종류 양말",
+            "주 2회 넘으면 종목용 신발",
+            "뒤꿈치 잡힘, 발가락 답답하지 않게, 끈 조이기, 여러 끈 묶기 방식",
+            "쿠션은 신지 않아도 시간이 지나면 덜 효과적",
+            "75,000÷체중 마일 기준은 러닝화 항목",
+            "Cleats(넓은 컷)·Golf(깔창 분리) 항목의 보조기 설명",
+            "평평한 면에서 straight, even, without defects / 카펫·타일 걷기",
+            "화면에 검토일 표기 없음"
+          ]
+        },
+        {
+          "id": "asics-dk-2022",
+          "url": "https://www.asics.com/dk/en-dk/tennis-advice/choosing-the-right-tennis-shoes/",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "fit very snugly, wide enough but not too much give",
+            "2022-04-21 게시"
+          ]
+        },
+        {
+          "id": "asics-au-2024",
+          "url": "https://www.asics.com/au/en-au/blog/how-to-choose-tennis-shoes",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "snug but not tight, 방향 전환·밀어내기·급정지·끌기를 위한 발가락 여유",
+            "하드코트: 'The highly abrasive surface demands a durable outsole'(friction이라는 말 없음)",
+            "클레이: 접지력이 크지 않아 grip 필요, 홈에서 흙이 쉽게 빠져야",
+            "잔디: may be slippery",
+            "2024-02-14 게시"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "999/A&E 4개 신호(색 변화는 '예: 파랑·회색'의 예시 구조)",
+            "NHS 111 6개 신호('very high temperature, or feel hot, cold or shivery')",
+            "PRICE: 첫 2~3일 운동·활동 중단, 체중 싣지 않기",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "NHS 999 넷째 항목이 '다친 부위 주변 피부색이 변했거나(예: 파랗거나 회색으로 보임), 만지면/만졌을 때 차갑다'로, NHS 111 여섯째 항목이 '체온이 매우 높거나(매우 높은 열이 있거나), 몸이 뜨겁거나, 춥거나, 떨린다(감염일 수 있음)'로 고쳐져 원문 4개·6개 항목과 뜻이 일치함을 원문과 한 줄씩 대조해 확인했습니다(이전 거부 사유 해소).",
+        "내부 링크 3개 모두 존재."
+      ],
+      "reviewedAt": "2026-12-28T17:00:33+09:00"
+    },
+    {
+      "route": "/blog/tennis-tennis-shoe-fit-check-practice-routine",
+      "contentHash": "d7ba3ed7614df3ed0d7560d0e9c7bab8a788f1eb9c99542928142bab091c0b86",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "워밍업 네 단계마다 볼 느낌과 이상 시 할 일을 표로 줘 코트에서 바로 따라 할 수 있습니다.",
+        "ASICS·AAOS 핏 기준 세 가지를 움직이며 다시 확인하는 방식으로 연결해 다른 편과 역할이 다릅니다.",
+        "NHS 응급·긴급 신호가 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "NHS 진료 신호 섹션",
+          "reason": "같은 NHS 10개 항목 목록이 시리즈 여러 편에 거의 같은 문장으로 반복돼, 상황 도입 한 문장을 빼면 이 글만의 깊이를 더하지 않는 공통 블록이 본문의 큰 비중을 차지합니다.",
+          "fix": "목록은 유지하되 공통 블록임을 밝히고 한 글에 모아 링크하거나, 이 글의 상황에 맞는 첫 행동 설명을 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입 둘째 문단 '가장 싼 기회'",
+          "reason": "돈과 관련된 '싼'이라는 표현이 문맥상 어색하고 가볍게 읽힙니다(이전 지적 미반영).",
+          "fix": "'가장 손쉬운 기회'로 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "asics-au-2024",
+          "url": "https://www.asics.com/au/en-au/blog/how-to-choose-tennis-shoes",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "snug but not tight, 방향 전환·밀어내기·급정지·끌기를 위한 발가락 여유",
+            "하드코트: 'The highly abrasive surface demands a durable outsole'(friction이라는 말 없음)",
+            "클레이: 접지력이 크지 않아 grip 필요, 홈에서 흙이 쉽게 빠져야",
+            "잔디: may be slippery",
+            "2024-02-14 게시"
+          ]
+        },
+        {
+          "id": "asics-dk-2022",
+          "url": "https://www.asics.com/dk/en-dk/tennis-advice/choosing-the-right-tennis-shoes/",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "fit very snugly, wide enough but not too much give",
+            "2022-04-21 게시"
+          ]
+        },
+        {
+          "id": "aaos-athletic-shoes",
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "하루 끝·운동 뒤 착용, 같은 종류 양말",
+            "주 2회 넘으면 종목용 신발",
+            "뒤꿈치 잡힘, 발가락 답답하지 않게, 끈 조이기, 여러 끈 묶기 방식",
+            "쿠션은 신지 않아도 시간이 지나면 덜 효과적",
+            "75,000÷체중 마일 기준은 러닝화 항목",
+            "Cleats(넓은 컷)·Golf(깔창 분리) 항목의 보조기 설명",
+            "평평한 면에서 straight, even, without defects / 카펫·타일 걷기",
+            "화면에 검토일 표기 없음"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "999/A&E 4개 신호(색 변화는 '예: 파랑·회색'의 예시 구조)",
+            "NHS 111 6개 신호('very high temperature, or feel hot, cold or shivery')",
+            "PRICE: 첫 2~3일 운동·활동 중단, 체중 싣지 않기",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "NHS 999 넷째 항목이 '다친 부위 주변 피부색이 변했거나(예: 파랗거나 회색으로 보임), 만지면/만졌을 때 차갑다'로, NHS 111 여섯째 항목이 '체온이 매우 높거나(매우 높은 열이 있거나), 몸이 뜨겁거나, 춥거나, 떨린다(감염일 수 있음)'로 고쳐져 원문 4개·6개 항목과 뜻이 일치함을 원문과 한 줄씩 대조해 확인했습니다(이전 거부 사유 해소)."
+      ],
+      "reviewedAt": "2026-12-28T17:00:33+09:00"
+    },
+    {
+      "route": "/blog/tennis-tennis-shoe-fit-check-pressure-situation",
+      "contentHash": "7f6563b54a2e716f8bd0b911b7804f32ccf9bf877e30b5e190c50ae076d9109c",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "경기 전에 끝낼 점검과 포인트 사이 25초 안에서 할 일을 나눠, 중요한 포인트라는 상황에 맞게 구성했습니다.",
+        "규칙 근거 표가 이제 '규칙은 시간 상한만 정하고 행동은 편집부 제안'임을 칸마다 구분합니다.",
+        "도구 링크에 '신발 상태를 점검해 주지 않는다'고 밝혀 과장을 피했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "NHS 진료 신호 섹션",
+          "reason": "같은 NHS 10개 항목 목록이 시리즈 여러 편에 거의 같은 문장으로 반복돼, 상황 도입 한 문장을 빼면 이 글만의 깊이를 더하지 않는 공통 블록이 본문의 큰 비중을 차지합니다.",
+          "fix": "목록은 유지하되 공통 블록임을 밝히고 한 글에 모아 링크하거나, 이 글의 상황에 맞는 첫 행동 설명을 보강하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-rules-2026-r29",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "규칙 29a: 포인트 사이 25초, 체인지오버 90초, 첫 게임 뒤·타이브레이크 중 휴식 없음, 세트 브레이크 120초",
+            "규칙 29b: 선수 통제 밖 이유로 의류·신발·장비(라켓 제외) 파손 시 합리적 추가 시간 가능",
+            "규칙 29c: 체력 회복 추가 시간 없음, 치료 가능한 의학적 상태에 3분 메디컬 타임아웃 1회"
+          ]
+        },
+        {
+          "id": "usta-tennis-mag-2017",
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/when-is-it-time-to-buy-new-pair-of-tennis-shoes.html",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "미드솔 45~60시간 경험칙, 주 1회 1시간이면 적어도 1년에 한 번",
+            "몇 달마다~1년에 한 번, 정확한 과학 없음",
+            "가벼운 신발은 빨리 닳고 무겁고 쿠션 많은 신발은 오래감, 체격 큰 선수는 빨리 닳게 함",
+            "접지력 저하, 발목·무릎·허리 뻐근함 증가가 교체 신호",
+            "TENNIS Magazine 제공, 2017-01-01"
+          ]
+        },
+        {
+          "id": "asics-au-2024",
+          "url": "https://www.asics.com/au/en-au/blog/how-to-choose-tennis-shoes",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "snug but not tight, 방향 전환·밀어내기·급정지·끌기를 위한 발가락 여유",
+            "하드코트: 'The highly abrasive surface demands a durable outsole'(friction이라는 말 없음)",
+            "클레이: 접지력이 크지 않아 grip 필요, 홈에서 흙이 쉽게 빠져야",
+            "잔디: may be slippery",
+            "2024-02-14 게시"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "999/A&E 4개 신호(색 변화는 '예: 파랑·회색'의 예시 구조)",
+            "NHS 111 6개 신호('very high temperature, or feel hot, cold or shivery')",
+            "PRICE: 첫 2~3일 운동·활동 중단, 체중 싣지 않기",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "NHS 999 넷째 항목이 '다친 부위 주변 피부색이 변했거나(예: 파랗거나 회색으로 보임), 만지면/만졌을 때 차갑다'로, NHS 111 여섯째 항목이 '체온이 매우 높거나(매우 높은 열이 있거나), 몸이 뜨겁거나, 춥거나, 떨린다(감염일 수 있음)'로 고쳐져 원문 4개·6개 항목과 뜻이 일치함을 원문과 한 줄씩 대조해 확인했습니다(이전 거부 사유 해소).",
+        "이전 requiredFix(규칙 근거 표 1행) 반영 확인. 규칙 29b '합리적인 추가 시간이 허용될 수 있음'과 29a 시간 수치는 원문과 일치."
+      ],
+      "reviewedAt": "2026-12-28T17:00:33+09:00"
+    },
+    {
+      "route": "/blog/tennis-tennis-shoe-fit-check-record-metrics",
+      "contentHash": "e0e82e593615290c80821520d0cc72d96fdf6c8d881dc83716b46c69c02235c6",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "세션마다 다섯 칸을 적는 서식과 가상 예시를 줘 바로 따라 쓸 수 있고, 예시가 가상임을 밝혔습니다.",
+        "USTA 기사의 45~60시간·주 1회면 적어도 1년 1회·정확한 과학 없음·신발 무게와 체격 차이를 원문대로 옮겼습니다.",
+        "통증은 기록 대상이 아니라 진료 판단 대상이라고 구분하고 NHS 신호를 원문대로 실었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "다섯 칸 중 '코트 표면' 항목 'ASICS는 하드코트는 마찰이 커서'",
+          "reason": "(이전 requiredFix 미반영) ASICS 호주 원문은 'The highly abrasive surface demands a durable outsole'로 하드코트를 마모성이 큰 표면이라 할 뿐 '마찰'이라는 말을 쓰지 않습니다. 마모성과 마찰(접지)은 다른 개념이라 출처 진술이 바뀌어 있습니다.",
+          "fix": "'ASICS 호주 안내는 하드코트가 밑창을 많이 닳게 하는 거친(마모성) 표면이라 내구성 있는 밑창이 필요하다고 적습니다'로 고치세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "NHS 진료 신호 섹션",
+          "reason": "같은 NHS 10개 항목 목록이 시리즈 여러 편에 거의 같은 문장으로 반복돼, 상황 도입 한 문장을 빼면 이 글만의 깊이를 더하지 않는 공통 블록이 본문의 큰 비중을 차지합니다.",
+          "fix": "목록은 유지하되 공통 블록임을 밝히고 한 글에 모아 링크하거나, 이 글의 상황에 맞는 첫 행동 설명을 보강하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-tennis-mag-2017",
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/when-is-it-time-to-buy-new-pair-of-tennis-shoes.html",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "미드솔 45~60시간 경험칙, 주 1회 1시간이면 적어도 1년에 한 번",
+            "몇 달마다~1년에 한 번, 정확한 과학 없음",
+            "가벼운 신발은 빨리 닳고 무겁고 쿠션 많은 신발은 오래감, 체격 큰 선수는 빨리 닳게 함",
+            "접지력 저하, 발목·무릎·허리 뻐근함 증가가 교체 신호",
+            "TENNIS Magazine 제공, 2017-01-01"
+          ]
+        },
+        {
+          "id": "asics-au-2024",
+          "url": "https://www.asics.com/au/en-au/blog/how-to-choose-tennis-shoes",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "snug but not tight, 방향 전환·밀어내기·급정지·끌기를 위한 발가락 여유",
+            "하드코트: 'The highly abrasive surface demands a durable outsole'(friction이라는 말 없음)",
+            "클레이: 접지력이 크지 않아 grip 필요, 홈에서 흙이 쉽게 빠져야",
+            "잔디: may be slippery",
+            "2024-02-14 게시"
+          ]
+        },
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-28T17:00:00+09:00",
+          "claims": [
+            "999/A&E 4개 신호(색 변화는 '예: 파랑·회색'의 예시 구조)",
+            "NHS 111 6개 신호('very high temperature, or feel hot, cold or shivery')",
+            "PRICE: 첫 2~3일 운동·활동 중단, 체중 싣지 않기",
+            "2024-04-23 검토, 다음 검토 2027-04-23"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "NHS 999 넷째 항목이 '다친 부위 주변 피부색이 변했거나(예: 파랗거나 회색으로 보임), 만지면/만졌을 때 차갑다'로, NHS 111 여섯째 항목이 '체온이 매우 높거나(매우 높은 열이 있거나), 몸이 뜨겁거나, 춥거나, 떨린다(감염일 수 있음)'로 고쳐져 원문 4개·6개 항목과 뜻이 일치함을 원문과 한 줄씩 대조해 확인했습니다(이전 거부 사유 해소).",
+        "이전 requiredFix 2개 중 ASICS 하드코트 '마찰' 문장이 반영되지 않았습니다. 거부 사유가 아닌 감점으로 판단했으나 게시 전 고치기를 권합니다."
+      ],
+      "reviewedAt": "2026-12-28T17:00:33+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-28T17:00:33+09:00",
+  "postReviewEdits": []
+}
