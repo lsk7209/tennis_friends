@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:01:07.276Z",
+  "updatedAt": "2026-12-28T08:28:56.924Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -85831,9 +85831,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 85 author A (executor); Risky batch 85 fix authors (executor)",
+      "readerQuestion": "스트링을 처음 맬 때 계절까지 생각해서 텐션을 어떤 순서로 정하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "e7b5d41d0e886709eebbe3584e863004ddc3b369a4ff35c6fe1d82ac98572bb1",
@@ -85843,18 +85843,72 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "376769fb29cabcd369554b7712420d7e7ec7ee5712a5e4ec241a846933f1224c",
-        "scores": {},
-        "score": null,
+        "contentHash": "b5e041ff845b4f49525c5ad9a4162c7588db753c6318a63446eccc8d34b7a51b",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "Wilson 재질별 범위(나일론·거트 50~60lbs/22.5~27kg, 하이브리드 46~56/21~25.5, 폴리 44~54/20~24.5), 폴리는 나일론보다 2lbs(1kg) 느슨하게, 높은 텐션=컨트롤·느슨한 텐션=파워, 온도 언급 없음, 2024-05-09 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tecnifibre.com/en/blogs/tecnimag/quelle-tension-pour-votre-cordage-nos-conseils",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "덜 높은 경쟁 수준에서 23~27kg '무난하게', 23kg 미만·27kg 초과는 컨트롤 어렵고 팔 피로, 실외(바람·햇볕) 1kg 낮추고 실내에서 되돌리기, 클레이 1kg 이상 낮추기(무거운 공), 추위에 딱딱한 줄+딱딱한 공, 폴리가 추위에 더 영향·거트·멀티는 영향 적음, 프로는 경기 당일 아침 스트링(밤사이 손실), 비 올 때마다 바꾸지 않음, 시즌 시작에 여러 텐션 시험, 겨울 후 4월 줄 느슨, 높은 텐션은 줄 수명 감소, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "얇은 게이지/낮은 텐션=편안함·파워, 굵은 게이지/높은 텐션=컨트롤·스핀, 굵은 게이지=내구성, 프로는 대회·기온·계절에 따라 텐션 변경, 큰 텐션 저하·계절/기온 영향을 피하려 3개월마다 재스트링, 2024-11-27 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://luxilon.be/news/how-to-play-your-best-in-windy-humid-or-hot-conditions",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "덥고 습하면 약 +1~1.5kg, 추우면 약간 낮추기, 습할 때 천연 거트 피하기, 단열 안감 가방, 느린 공·긴 랠리, 땀나는 손, 추위·바람에 근육 굳음·겹쳐 입기, 바람: 짧은 스윙·톱스핀·큰 목표, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "머신에서 내리는 순간부터 텐션 손실, 폴리가 멀티보다 빨리 손실·열/햇볕에 더 빨리 닳음, Thermoguard 가방, 천연 거트 습기 흡수, 주당 횟수=연간 횟수 경험칙과 한계, 노칭·보풀(폴리는 보풀 없음)·죽은 느낌이 팔에 거침, 컨트롤·탑스핀 감소, 여러 자루 모두 재장착, 2023-02-15 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:24:22+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json",
+        "contentHash": "b5e041ff845b4f49525c5ad9a4162c7588db753c6318a63446eccc8d34b7a51b"
       },
       "checks": [],
       "deployment": {
@@ -85868,7 +85922,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85881,9 +85935,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 85 author A (executor); Risky batch 85 fix authors (executor)",
+      "readerQuestion": "계절이 바뀔 때 스트링 텐션을 다루면서 자주 하는 실수는 무엇이고, 대신 무엇을 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "96ccd26a675e3c1441863acb684985c68d4483bd467be4dca171c2789b201b8e",
@@ -85893,18 +85947,90 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "937b88d5505a76be38e9e60d0f9e1b996e00c54ad63ce9302cd438633719b5f6",
-        "scores": {},
-        "score": null,
+        "contentHash": "1502f11937b5d138e79f0f5a18e80c955dd65df00a0942cc9d195b42a51f174d",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://luxilon.be/news/how-to-play-your-best-in-windy-humid-or-hot-conditions",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "덥고 습하면 약 +1~1.5kg, 추우면 약간 낮추기, 습할 때 천연 거트 피하기, 단열 안감 가방, 느린 공·긴 랠리, 땀나는 손, 추위·바람에 근육 굳음·겹쳐 입기, 바람: 짧은 스윙·톱스핀·큰 목표, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tecnifibre.com/en/blogs/tecnimag/quelle-tension-pour-votre-cordage-nos-conseils",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "덜 높은 경쟁 수준에서 23~27kg '무난하게', 23kg 미만·27kg 초과는 컨트롤 어렵고 팔 피로, 실외(바람·햇볕) 1kg 낮추고 실내에서 되돌리기, 클레이 1kg 이상 낮추기(무거운 공), 추위에 딱딱한 줄+딱딱한 공, 폴리가 추위에 더 영향·거트·멀티는 영향 적음, 프로는 경기 당일 아침 스트링(밤사이 손실), 비 올 때마다 바꾸지 않음, 시즌 시작에 여러 텐션 시험, 겨울 후 4월 줄 느슨, 높은 텐션은 줄 수명 감소, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://dunlopsports.com/love-the-game/everything-you-need-to-know-about-string-tension",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "더우면 줄이 빨리 느슨해짐, 더운 차 안 라켓 줄 느슨, 파워↑·컨트롤↓, 추우면 그대로이거나 아주 추우면 더 팽팽, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "머신에서 내리는 순간부터 텐션 손실, 폴리가 멀티보다 빨리 손실·열/햇볕에 더 빨리 닳음, Thermoguard 가방, 천연 거트 습기 흡수, 주당 횟수=연간 횟수 경험칙과 한계, 노칭·보풀(폴리는 보풀 없음)·죽은 느낌이 팔에 거침, 컨트롤·탑스핀 감소, 여러 자루 모두 재장착, 2023-02-15 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "얇은 게이지/낮은 텐션=편안함·파워, 굵은 게이지/높은 텐션=컨트롤·스핀, 굵은 게이지=내구성, 프로는 대회·기온·계절에 따라 텐션 변경, 큰 텐션 저하·계절/기온 영향을 피하려 3개월마다 재스트링, 2024-11-27 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "Wilson 재질별 범위(나일론·거트 50~60lbs/22.5~27kg, 하이브리드 46~56/21~25.5, 폴리 44~54/20~24.5), 폴리는 나일론보다 2lbs(1kg) 느슨하게, 높은 텐션=컨트롤·느슨한 텐션=파워, 온도 언급 없음, 2024-05-09 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "주된 증상 팔꿈치 바깥쪽 통증, 악화 활동 피하거나 줄이기, 휴식·자가관리 최소 2주 뒤에도 통증이면 GP(유일한 진료 권고 항목, 긴급·111 목록 없음), 집에서 6주 뒤 개선 없으면 물리치료, 2024-05-31 검토·다음 2027-05-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:24:22+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json",
+        "contentHash": "1502f11937b5d138e79f0f5a18e80c955dd65df00a0942cc9d195b42a51f174d"
       },
       "checks": [],
       "deployment": {
@@ -85918,7 +86044,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85931,9 +86057,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 85 author A (executor); Risky batch 85 fix authors (executor)",
+      "readerQuestion": "여름과 겨울에 스트링 텐션을 다르게 매야 한다면, 어느 쪽으로 얼마나 바꿔야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "6cb8a9d482471d1ddec217b514a3567f0554806a3bae350543b56a797d06c47d",
@@ -85943,18 +86069,99 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7897609a1c2240ca6d2db7e8c07c9bbfa70eb9f070df2988b4fb3bcc44ec3141",
-        "scores": {},
-        "score": null,
+        "contentHash": "79513ece8b5bc8d452e178396dc7c25d30a7e37b89df471374506bf8c6e97c41",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://luxilon.be/news/how-to-play-your-best-in-windy-humid-or-hot-conditions",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "덥고 습하면 약 +1~1.5kg, 추우면 약간 낮추기, 습할 때 천연 거트 피하기, 단열 안감 가방, 느린 공·긴 랠리, 땀나는 손, 추위·바람에 근육 굳음·겹쳐 입기, 바람: 짧은 스윙·톱스핀·큰 목표, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://luxilon.be/news/the-paris-heat-wave-inside-the-high-pressure-world-of-the-roland-garros-stringing-room",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "코폴리 열 이완, 파워형 선수는 선선한 날보다 기준 텐션을 약간 올림(숫자 없음), 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tecnifibre.com/en/blogs/tecnimag/quelle-tension-pour-votre-cordage-nos-conseils",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "덜 높은 경쟁 수준에서 23~27kg '무난하게', 23kg 미만·27kg 초과는 컨트롤 어렵고 팔 피로, 실외(바람·햇볕) 1kg 낮추고 실내에서 되돌리기, 클레이 1kg 이상 낮추기(무거운 공), 추위에 딱딱한 줄+딱딱한 공, 폴리가 추위에 더 영향·거트·멀티는 영향 적음, 프로는 경기 당일 아침 스트링(밤사이 손실), 비 올 때마다 바꾸지 않음, 시즌 시작에 여러 텐션 시험, 겨울 후 4월 줄 느슨, 높은 텐션은 줄 수명 감소, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://dunlopsports.com/love-the-game/everything-you-need-to-know-about-string-tension",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "더우면 줄이 빨리 느슨해짐, 더운 차 안 라켓 줄 느슨, 파워↑·컨트롤↓, 추우면 그대로이거나 아주 추우면 더 팽팽, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "얇은 게이지/낮은 텐션=편안함·파워, 굵은 게이지/높은 텐션=컨트롤·스핀, 굵은 게이지=내구성, 프로는 대회·기온·계절에 따라 텐션 변경, 큰 텐션 저하·계절/기온 영향을 피하려 3개월마다 재스트링, 2024-11-27 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.ashawayusa.com/TennisTip6.php",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "John Gugel(Racquet Quest) 시험: 60lbs, 온습도 일정, 21일 매일 측정, 첫 이틀 약 13%(합성 거트·폴리)·9.5%(MonoGut ZX), 폴리 8일째까지 상승 후 하락, 21일 17.3%/15.2%/11.9%, 나일론 흡습·폴리 덜 흡수·폴리케톤만 습기 무관, 프로는 덥고 습할 때·춥고 건조할 때 다른 텐션, 작성자 Steve Crandall, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "머신에서 내리는 순간부터 텐션 손실, 폴리가 멀티보다 빨리 손실·열/햇볕에 더 빨리 닳음, Thermoguard 가방, 천연 거트 습기 흡수, 주당 횟수=연간 횟수 경험칙과 한계, 노칭·보풀(폴리는 보풀 없음)·죽은 느낌이 팔에 거침, 컨트롤·탑스핀 감소, 여러 자루 모두 재장착, 2023-02-15 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "Wilson 재질별 범위(나일론·거트 50~60lbs/22.5~27kg, 하이브리드 46~56/21~25.5, 폴리 44~54/20~24.5), 폴리는 나일론보다 2lbs(1kg) 느슨하게, 높은 텐션=컨트롤·느슨한 텐션=파워, 온도 언급 없음, 2024-05-09 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:24:22+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json",
+        "contentHash": "79513ece8b5bc8d452e178396dc7c25d30a7e37b89df471374506bf8c6e97c41"
       },
       "checks": [],
       "deployment": {
@@ -85968,7 +86175,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85981,9 +86188,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 85 author A (executor); Risky batch 85 fix authors (executor)",
+      "readerQuestion": "계절에 맞춰 텐션을 다시 정할 때, 텐션 말고 무엇을 함께 점검하고 기록해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "7e0f074ac88e854d7bd5ace20b97968d8992c094c10f73dfeec1dba89a8605d3",
@@ -85993,18 +86200,117 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "8f9754359bfcc3c053f7589d59ca6003bd37a3207d5c2a9dab6a33b2b9a033d3",
-        "scores": {},
-        "score": null,
+        "contentHash": "4b11f30719789cfed684d6eeb6cc8860edf526c9f7bdc4b379f0d9cce931f04f",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.ashawayusa.com/TennisTip6.php",
+          "checkedAt": "2026-12-28T17:24:00+09:00",
+          "claims": [
+            "제목 'When It Comes To String Tension, Consistency Is The Name Of The Game', 작성자 Steve Crandall(Ashaway 영업·마케팅 부사장), 시험 주체 John Gugel(Racquet Quest, USRSA Certified Master Racquet Technician), 60lbs·온습도 일정·21일 매일 측정, 첫 이틀 폴리·합성 거트 약 13%·MonoGut ZX(폴리케톤) 9.5%, 폴리 8일째까지 텐션 회복 후 하락, 21일 합성 거트 17.3%·폴리 15.2%·MonoGut ZX 11.9%, 나일론 흡습·폴리 덜 흡습·폴리케톤만 습기 무관, 프로는 덥고 습할 때와 춥고 건조할 때 다른 텐션, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/2155/equipment-strings.pdf",
+          "checkedAt": "2026-12-28T17:24:00+09:00",
+          "claims": [
+            "'For any string tension, string bed stiffness varies inversely with racket frame size', 실제 텐션보다 베드 강성이 중요, 강성이 줄면 시간이 지나 파워 증가 체감, 2019년 11월"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T17:24:00+09:00",
+          "claims": [
+            "부록 II(b): 교차한 줄 패턴, 교차점에서 번갈아 엮이거나 접합, 패턴은 대체로 균일하고 중앙이 덜 촘촘하지 않을 것; 텐션을 정하거나 제한하는 규정 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:24:00+09:00",
+          "claims": [
+            "머신에서 내리는 순간부터 텐션 손실, 폴리가 멀티보다 빨리 손실, 과한 열·햇볕에 폴리 더 빨리 닳음, 천연 거트 습한 환경에서 습기 더 빨리 흡수, Thermoguard 안감 가방, 주당 횟수=연간 횟수 경험칙과 한계(주 1회 미만 고려 안 함·충분히 자주 아님), 노칭·보풀(폴리는 보풀 없음)·딱딱하거나 죽은 느낌, 컨트롤·탑스핀 감소, 2023-02-15 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:24:00+09:00",
+          "claims": [
+            "나일론·거트 50~60lbs(22.5~27kg), 하이브리드 46~56lbs(21~25.5kg), 폴리 44~54lbs(20~24.5kg), 폴리는 나일론보다 2lbs(1kg) 느슨하게, 높은 텐션=컨트롤·느슨한 텐션=파워, 온도·계절 언급 없음, 2024-05-09 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-gb/blogs/blog/how-to-choose-a-tennis-string",
+          "checkedAt": "2026-12-28T17:24:00+09:00",
+          "claims": [
+            "굵은 게이지=내구성·컨트롤, 얇은 게이지=파워·편안함, 2026-09-10 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String",
+          "checkedAt": "2026-12-28T17:24:00+09:00",
+          "claims": [
+            "얇은 게이지/낮은 텐션=편안함·파워, 굵은 게이지/높은 텐션=컨트롤·스핀, 굵은 게이지=내구성, 프로는 대회·기온·계절에 따라 텐션 변경, 큰 텐션 저하와 계절·기온 변화 영향을 피하려 3개월마다 재스트링, 2024-11-27 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://luxilon.be/news/how-to-play-your-best-in-windy-humid-or-hot-conditions",
+          "checkedAt": "2026-12-28T17:24:00+09:00",
+          "claims": [
+            "습할 때 천연 거트 피하기(습기에 민감), 열·추위·습한 공기를 막는 thermal lining 가방, 덥고 습할 때 약 +1~1.5kg, 추울 때 약간 낮추기, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tecnifibre.com/en/blogs/tecnimag/quelle-tension-pour-votre-cordage-nos-conseils",
+          "checkedAt": "2026-12-28T17:24:00+09:00",
+          "claims": [
+            "제목 'WHAT TENSION FOR YOUR STRING? OUR ADVICE', 거트와 멀티필라멘트는 날씨 영향 적음, 폴리는 추위에 더 영향, 추운 날 딱딱한 줄+딱딱한 공=공을 앞으로 보내기 어려움, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-28T17:24:00+09:00",
+          "claims": [
+            "주된 증상 팔꿈치 바깥쪽 통증, 악화 활동 피하거나 줄이기, 'See a GP if' 1개 항목: 휴식·자가관리 최소 2주 뒤에도 통증, 긴급·111·A&E 목록 없음, 2024-05-31 검토·다음 2027-05-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:24:22+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json",
+        "contentHash": "4b11f30719789cfed684d6eeb6cc8860edf526c9f7bdc4b379f0d9cce931f04f"
       },
       "checks": [],
       "deployment": {
@@ -86018,7 +86324,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86031,9 +86337,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 85 author A (executor); Risky batch 85 fix authors (executor)",
+      "readerQuestion": "더운 날과 추운 날 경기에서 텐션 느낌이 다를 때, 경기 전과 경기 중에 무엇을 할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "fe169622258a067a78a5e387369282d5dfb95bbb855bd709a7ec7a51bd99ba0f",
@@ -86043,18 +86349,72 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "cd63e7b2ca8d24b55ea1a3c149f4072c190667ceda62d21c96fe20506fff9000",
-        "scores": {},
-        "score": null,
+        "contentHash": "a88b1ac5915f53808f60f40b95e902c41a12ba314876661241e463266c767698",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tecnifibre.com/en/blogs/tecnimag/quelle-tension-pour-votre-cordage-nos-conseils",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "덜 높은 경쟁 수준에서 23~27kg '무난하게', 23kg 미만·27kg 초과는 컨트롤 어렵고 팔 피로, 실외(바람·햇볕) 1kg 낮추고 실내에서 되돌리기, 클레이 1kg 이상 낮추기(무거운 공), 추위에 딱딱한 줄+딱딱한 공, 폴리가 추위에 더 영향·거트·멀티는 영향 적음, 프로는 경기 당일 아침 스트링(밤사이 손실), 비 올 때마다 바꾸지 않음, 시즌 시작에 여러 텐션 시험, 겨울 후 4월 줄 느슨, 높은 텐션은 줄 수명 감소, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "규칙 4 사례 4(끊어진 줄로 다음 포인트 가능, 주최 측 금지 시 제외), 사례 5(한 번에 둘 이상 라켓 불가), 규칙 29(포인트 사이 25초·체인지오버 90초·세트 브레이크 120초, 각 세트 첫 게임 뒤와 타이브레이크 중 휴식 없음, 라켓 제외 장비 파손 시 추가 시간), 규칙 10(타이브레이크 6포인트마다 코트 교대), 부록 II 교차·균일 패턴, 텐션 규정 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://dunlopsports.com/love-the-game/everything-you-need-to-know-about-string-tension",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "더우면 줄이 빨리 느슨해짐, 더운 차 안 라켓 줄 느슨, 파워↑·컨트롤↓, 추우면 그대로이거나 아주 추우면 더 팽팽, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://luxilon.be/news/how-to-play-your-best-in-windy-humid-or-hot-conditions",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "덥고 습하면 약 +1~1.5kg, 추우면 약간 낮추기, 습할 때 천연 거트 피하기, 단열 안감 가방, 느린 공·긴 랠리, 땀나는 손, 추위·바람에 근육 굳음·겹쳐 입기, 바람: 짧은 스윙·톱스핀·큰 목표, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "머신에서 내리는 순간부터 텐션 손실, 폴리가 멀티보다 빨리 손실·열/햇볕에 더 빨리 닳음, Thermoguard 가방, 천연 거트 습기 흡수, 주당 횟수=연간 횟수 경험칙과 한계, 노칭·보풀(폴리는 보풀 없음)·죽은 느낌이 팔에 거침, 컨트롤·탑스핀 감소, 여러 자루 모두 재장착, 2023-02-15 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:24:22+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-A-editorial-review.json",
+        "contentHash": "a88b1ac5915f53808f60f40b95e902c41a12ba314876661241e463266c767698"
       },
       "checks": [],
       "deployment": {
@@ -86068,7 +86428,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86081,9 +86441,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 85 author B (executor); Risky batch 85 fix authors (executor)",
+      "readerQuestion": "계절이 바뀔 때 스트링 텐션을 다시 점검하려면 무엇을 어떤 순서로 보고 어떻게 결정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d5d21936fb11c2f649d7c6e3071f55f25cd4ff73b277425da26e7108ba79f46c",
@@ -86093,18 +86453,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "06be7029e640418b5855c3aa6978ca477875dc9bb316dd5d3f309df85f115225",
-        "scores": {},
-        "score": null,
+        "contentHash": "2d6f7f38ea2046a8712e492caca3e9007584ee6e9482c376972c386be5d64206",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "얇은 게이지/낮은 텐션=편안함·파워, 굵은 게이지/높은 텐션=컨트롤·스핀, 굵은 게이지=내구성, 프로는 대회·기온·계절에 따라 텐션 변경, 큰 텐션 저하·계절/기온 영향을 피하려 3개월마다 재스트링, 2024-11-27 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.head.com/en_CA/rs/stories/tennis-racquet-stringing",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "진지한 선수는 여름·겨울 시즌 시작 때 새 줄, 온도 언급 없음, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tecnifibre.com/en/blogs/tecnimag/quelle-tension-pour-votre-cordage-nos-conseils",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "덜 높은 경쟁 수준에서 23~27kg '무난하게', 23kg 미만·27kg 초과는 컨트롤 어렵고 팔 피로, 실외(바람·햇볕) 1kg 낮추고 실내에서 되돌리기, 클레이 1kg 이상 낮추기(무거운 공), 추위에 딱딱한 줄+딱딱한 공, 폴리가 추위에 더 영향·거트·멀티는 영향 적음, 프로는 경기 당일 아침 스트링(밤사이 손실), 비 올 때마다 바꾸지 않음, 시즌 시작에 여러 텐션 시험, 겨울 후 4월 줄 느슨, 높은 텐션은 줄 수명 감소, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "머신에서 내리는 순간부터 텐션 손실, 폴리가 멀티보다 빨리 손실·열/햇볕에 더 빨리 닳음, Thermoguard 가방, 천연 거트 습기 흡수, 주당 횟수=연간 횟수 경험칙과 한계, 노칭·보풀(폴리는 보풀 없음)·죽은 느낌이 팔에 거침, 컨트롤·탑스핀 감소, 여러 자루 모두 재장착, 2023-02-15 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-gb/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "en-gb판도 같은 범위·2lbs(1kg)·컨트롤/파워 문장, 2024-05-09 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "주된 증상 팔꿈치 바깥쪽 통증, 악화 활동 피하거나 줄이기, 휴식·자가관리 최소 2주 뒤에도 통증이면 GP(유일한 진료 권고 항목, 긴급·111 목록 없음), 집에서 6주 뒤 개선 없으면 물리치료, 2024-05-31 검토·다음 2027-05-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:28:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json",
+        "contentHash": "2d6f7f38ea2046a8712e492caca3e9007584ee6e9482c376972c386be5d64206"
       },
       "checks": [],
       "deployment": {
@@ -86118,7 +86541,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86131,9 +86554,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 85 author B (executor); Risky batch 85 fix authors (executor)",
+      "readerQuestion": "파트너와 라켓을 바꿔 쳐서 텐션 차이를 확인하려면 어떻게 하고, 결과를 어떻게 해석하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "65fd67ad495f4e3c72d1266052921f30e294ac39bcb17de00fdda88722b52639",
@@ -86143,18 +86566,83 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "343e398eb8aae8c5b64677177a6dc00234c9446f38ff41c81055876e6156cb79",
-        "scores": {},
-        "score": null,
+        "contentHash": "38442ed69ba3d951e516e099ee00be5c9c20f845d0476f31e7fe587b125d22c4",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-gb/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:28:17+09:00",
+          "claims": [
+            "제목 'What String Tension Should I Use in My Tennis Racquet?', 2024-05-09 업데이트",
+            "높은 텐션=컨트롤, 낮은 텐션=파워",
+            "재질별 범위 나일론·거트 22.5~27kg, 하이브리드 21~25.5kg, 폴리 20~24.5kg, 폴리는 나일론보다 2lbs(1kg) 느슨하게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String",
+          "checkedAt": "2026-12-28T17:28:17+09:00",
+          "claims": [
+            "제목 'How to choose your Tennis String?', 2024-11-27 업데이트",
+            "가는 게이지·낮은 텐션=편안함·파워, 굵은 게이지·높은 텐션=컨트롤·스핀·내구성"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:28:17+09:00",
+          "claims": [
+            "2023-02-15 업데이트",
+            "머신에서 내리는 순간부터 텐션 손실",
+            "텐션이 떨어지면 컨트롤과 탑스핀 생성 능력 감소",
+            "노칭·보풀(폴리는 보풀 없음)·딱딱하거나 죽은 느낌"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tecnifibre.com/en/blogs/tecnimag/quelle-tension-pour-votre-cordage-nos-conseils",
+          "checkedAt": "2026-12-28T17:28:17+09:00",
+          "claims": [
+            "화면 제목(H1) 'WHAT TENSION FOR YOUR STRING? OUR ADVICE' — 참고 자료 표기와 일치, 작성일 표기 없음",
+            "추운 날 딱딱한(stiff) 줄+딱딱한 공은 공을 앞으로 보내기 어려움, 폴리에스터가 추위에 더 영향",
+            "23kg 미만·27kg 초과 '극단적' 텐션은 컨트롤이 어려운 경우가 많음, 실외 1kg 낮추고 실내에서 되돌리기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-28T17:28:17+09:00",
+          "claims": [
+            "주된 증상 팔꿈치 바깥쪽 통증",
+            "증상을 악화시키는 활동 피하거나 줄이기",
+            "팔꿈치를 쉬고 자가 관리를 최소 2주 해도 통증이 있으면 GP(진료 권고 유일 항목)",
+            "2024-05-31 검토, 다음 검토 2027-05-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:28:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json",
+        "contentHash": "38442ed69ba3d951e516e099ee00be5c9c20f845d0476f31e7fe587b125d22c4"
       },
       "checks": [],
       "deployment": {
@@ -86168,7 +86656,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86181,9 +86669,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 85 author B (executor); Risky batch 85 fix authors (executor)",
+      "readerQuestion": "계절에 맞춰 텐션을 바꾼 뒤 첫 연습은 어떤 순서로 하고 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "4da2ec7eb961ddacc553221c3dd5cb074d0e6d54455a78c3933bc4fa56157963",
@@ -86193,18 +86681,83 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "8dcf408fa7238318dcb3a0290cdce11521f20e30242aec16fd41f2aec9c19817",
-        "scores": {},
-        "score": null,
+        "contentHash": "f049e68ec0ce901ded9f8cd81e652b2a79fb39b1a646f524e11d6735605cc662",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-gb/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:28:17+09:00",
+          "claims": [
+            "제목 'What String Tension Should I Use in My Tennis Racquet?', 2024-05-09 업데이트",
+            "높은 텐션=컨트롤, 낮은 텐션=파워",
+            "재질별 범위 나일론·거트 22.5~27kg, 하이브리드 21~25.5kg, 폴리 20~24.5kg, 폴리는 나일론보다 2lbs(1kg) 느슨하게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:28:17+09:00",
+          "claims": [
+            "2023-02-15 업데이트",
+            "머신에서 내리는 순간부터 텐션 손실",
+            "텐션이 떨어지면 컨트롤과 탑스핀 생성 능력 감소",
+            "노칭·보풀(폴리는 보풀 없음)·딱딱하거나 죽은 느낌"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tecnifibre.com/en/blogs/tecnimag/quelle-tension-pour-votre-cordage-nos-conseils",
+          "checkedAt": "2026-12-28T17:28:17+09:00",
+          "claims": [
+            "화면 제목(H1) 'WHAT TENSION FOR YOUR STRING? OUR ADVICE' — 참고 자료 표기와 일치, 작성일 표기 없음",
+            "추운 날 딱딱한(stiff) 줄+딱딱한 공은 공을 앞으로 보내기 어려움, 폴리에스터가 추위에 더 영향",
+            "23kg 미만·27kg 초과 '극단적' 텐션은 컨트롤이 어려운 경우가 많음, 실외 1kg 낮추고 실내에서 되돌리기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String",
+          "checkedAt": "2026-12-28T17:28:17+09:00",
+          "claims": [
+            "제목 'How to choose your Tennis String?', 2024-11-27 업데이트",
+            "가는 게이지·낮은 텐션=편안함·파워, 굵은 게이지·높은 텐션=컨트롤·스핀·내구성"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-28T17:28:17+09:00",
+          "claims": [
+            "주된 증상 팔꿈치 바깥쪽 통증",
+            "증상을 악화시키는 활동 피하거나 줄이기",
+            "팔꿈치를 쉬고 자가 관리를 최소 2주 해도 통증이 있으면 GP(진료 권고 유일 항목)",
+            "2024-05-31 검토, 다음 검토 2027-05-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:28:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json",
+        "contentHash": "f049e68ec0ce901ded9f8cd81e652b2a79fb39b1a646f524e11d6735605cc662"
       },
       "checks": [],
       "deployment": {
@@ -86218,7 +86771,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86231,9 +86784,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 85 author B (executor); Risky batch 85 fix authors (executor)",
+      "readerQuestion": "중요한 경기에서 압박 상황이 올 때를 대비해 스트링 텐션과 여벌 라켓은 무엇을 어떻게 준비해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3504d85fcbd9d947134913eadb72fc98c5d1f159eb2e8d23aef07a536e6ae74a",
@@ -86243,18 +86796,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "122d3abb0fd7ee526d1c838d050147708e6544b8e2d27ffb0b5e57f358ac805a",
-        "scores": {},
-        "score": null,
+        "contentHash": "f1ad8744cd2a4a4c1ab7c697cfb48f5003f340761f9552fb1f00905f933e020c",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "규칙 4 사례 4(끊어진 줄로 다음 포인트 가능, 주최 측 금지 시 제외), 사례 5(한 번에 둘 이상 라켓 불가), 규칙 29(포인트 사이 25초·체인지오버 90초·세트 브레이크 120초, 각 세트 첫 게임 뒤와 타이브레이크 중 휴식 없음, 라켓 제외 장비 파손 시 추가 시간), 규칙 10(타이브레이크 6포인트마다 코트 교대), 부록 II 교차·균일 패턴, 텐션 규정 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "머신에서 내리는 순간부터 텐션 손실, 폴리가 멀티보다 빨리 손실·열/햇볕에 더 빨리 닳음, Thermoguard 가방, 천연 거트 습기 흡수, 주당 횟수=연간 횟수 경험칙과 한계, 노칭·보풀(폴리는 보풀 없음)·죽은 느낌이 팔에 거침, 컨트롤·탑스핀 감소, 여러 자루 모두 재장착, 2023-02-15 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tecnifibre.com/en/blogs/tecnimag/quelle-tension-pour-votre-cordage-nos-conseils",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "덜 높은 경쟁 수준에서 23~27kg '무난하게', 23kg 미만·27kg 초과는 컨트롤 어렵고 팔 피로, 실외(바람·햇볕) 1kg 낮추고 실내에서 되돌리기, 클레이 1kg 이상 낮추기(무거운 공), 추위에 딱딱한 줄+딱딱한 공, 폴리가 추위에 더 영향·거트·멀티는 영향 적음, 프로는 경기 당일 아침 스트링(밤사이 손실), 비 올 때마다 바꾸지 않음, 시즌 시작에 여러 텐션 시험, 겨울 후 4월 줄 느슨, 높은 텐션은 줄 수명 감소, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-28T17:20:00+09:00",
+          "claims": [
+            "주된 증상 팔꿈치 바깥쪽 통증, 악화 활동 피하거나 줄이기, 휴식·자가관리 최소 2주 뒤에도 통증이면 GP(유일한 진료 권고 항목, 긴급·111 목록 없음), 집에서 6주 뒤 개선 없으면 물리치료, 2024-05-31 검토·다음 2027-05-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:28:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json",
+        "contentHash": "f1ad8744cd2a4a4c1ab7c697cfb48f5003f340761f9552fb1f00905f933e020c"
       },
       "checks": [],
       "deployment": {
@@ -86268,7 +86866,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86281,9 +86879,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 85 author B (executor); Risky batch 85 fix authors (executor)",
+      "readerQuestion": "계절에 따라 스트링 텐션과 타구감이 어떻게 변하는지 몇 주간 기록하려면 무엇을 어떻게 적고 읽어야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c59af7f811036c3ccdc0d285d1f7c0c08e93c952cc4e8045b1c734066aa390ff",
@@ -86293,18 +86891,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7cbc86b67af9cee10dadba19a48f60e835d325af64dfba3143a96247a2a10f14",
-        "scores": {},
-        "score": null,
+        "contentHash": "c5c2337a30a454292bb821ddce2cb6f6291fe16e48c045711d247e3929da79bc",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.ashawayusa.com/TennisTip6.php",
+          "checkedAt": "2026-12-28T17:24:00+09:00",
+          "claims": [
+            "제목 'When It Comes To String Tension, Consistency Is The Name Of The Game', 작성자 Steve Crandall(Ashaway 영업·마케팅 부사장), 시험 주체 John Gugel(Racquet Quest, USRSA Certified Master Racquet Technician), 60lbs·온습도 일정·21일 매일 측정(플레이·취급 없음), 첫 이틀 폴리·합성 거트 약 13%·MonoGut ZX 9.5%, 폴리 8일째까지 텐션 회복 후 하락, 21일 합성 거트 17.3%·폴리 15.2%·MonoGut ZX 11.9%, 프로는 덥고 습할 때와 춥고 건조할 때 다른 텐션(수치 없음), 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blog/tennis/how-tos/how-often-should-i-re-string-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:24:00+09:00",
+          "claims": [
+            "머신에서 내리는 순간부터 텐션 손실, 일반적으로 폴리가 멀티보다 빨리 손실, 과한 열·햇볕에 폴리 더 빨리 닳음, 노칭·보풀(천연 거트·멀티)·딱딱하거나 죽은 느낌, 2023-02-15 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-gb/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "checkedAt": "2026-12-28T17:24:00+09:00",
+          "claims": [
+            "제목 'What String Tension Should I Use in My Tennis Racquet?', '2lbs (1kg)' 환산, 2024-05-09 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tecnifibre.com/en/blogs/tecnimag/quelle-tension-pour-votre-cordage-nos-conseils",
+          "checkedAt": "2026-12-28T17:25:00+09:00",
+          "claims": [
+            "실제 제목 'WHAT TENSION FOR YOUR STRING? OUR ADVICE', 'Stiff string + stiff ball in cold weather = difficulty moving the ball forward', 폴리는 추위에 더 영향, 작성일 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String",
+          "checkedAt": "2026-12-28T17:24:00+09:00",
+          "claims": [
+            "제목 'How to choose your Tennis String?', 큰 텐션 저하와 계절·기온 변화 영향을 피하려 3개월마다 재스트링 권장, 2024-11-27 업데이트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow/",
+          "checkedAt": "2026-12-28T17:24:00+09:00",
+          "claims": [
+            "주된 증상 팔꿈치 바깥쪽 통증, 악화 활동 피하거나 줄이기, 'See a GP if' 1개 항목: 휴식·자가관리 최소 2주 뒤에도 통증, 긴급·111·A&E 목록 없음, 2024-05-31 검토·다음 2027-05-31"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T17:28:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch85-B-editorial-review.json",
+        "contentHash": "c5c2337a30a454292bb821ddce2cb6f6291fe16e48c045711d247e3929da79bc"
       },
       "checks": [],
       "deployment": {
@@ -86318,7 +86979,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
