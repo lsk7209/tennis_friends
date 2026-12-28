@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:25:31.949Z",
+  "updatedAt": "2026-12-28T13:01:55.388Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -75314,9 +75314,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 91 fix author (executor); Risky batch 91 fix authors (executor)",
+      "readerQuestion": "레슨을 막 시작한 성인이 첫 숙제를 받기 전과 후에 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "1c80822056ca18f6fca1b187f1bfc6e0afdace39045d77f15d30e727026c84ea",
@@ -75326,18 +75326,60 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "48d237a1caa2bbadfd7bd8496be83b89e252d8dad69177b10bc4934de88c6012",
-        "scores": {},
-        "score": null,
+        "contentHash": "06ff01118f61424e94e670d62c79a512a40bb5a9c984a45c0b6c6a70fc976278",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://tennis.com.au/news/2014/05/01/because-practice-makes-perfect",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "2014-05-01 Australian Tennis Magazine, Andrew Roberts(National Academy Manager, WA): 코치 핵심 메시지와 우선순위 일지 기록, 적기가 메시지 강화, 코치와 공유 시 책임감",
+            "WebFetch 저장 사본(retrieved_at 미표시)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "1·2회차 폼/빨강 공 42피트, 3회차 개요 'Introduce the orange balls and the 60' court', 4회차 'Introduce the Green Ball', 6회차 초록 공 78피트",
+            "1~5회차 정리에 'encourage them to practice at home', 6회차 'talk to them about practicing'와 후속 프로그램 안내",
+            "단서 'Tap up ball eye-high and bend your knees', 'Turn sideways, controlled toss', 'Small swing, short distance; bigger swing, greater distance'",
+            "WebFetch 실시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://tennis.com.au/play/adults-tennis/coaching-for-adults",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "통기성 운동복·운동화·물병",
+            "세션 구성: 워밍업·기술 드릴·쿨다운과 스트레칭, 때로 경기 연습",
+            "WebFetch 실시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:01:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json",
+        "contentHash": "06ff01118f61424e94e670d62c79a512a40bb5a9c984a45c0b6c6a70fc976278"
       },
       "checks": [],
       "deployment": {
@@ -75351,7 +75393,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -75364,9 +75406,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 91 author A (executor); Risky batch 91 fix authors (executor)",
+      "readerQuestion": "레슨 숙제를 하는데도 같은 지적이 반복된다면, 숙제 설계의 어디가 잘못된 걸까요?",
       "differentiation": null,
       "before": {
         "contentHash": "a0d89c7a90db3c0b20c4d1a9c6f9e6c2506746275cecf827ecdc438fa41d7208",
@@ -75376,18 +75418,50 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "8de4eb846e49b6f2341eea5bb97d35fc250453a8202b68e78ff397daa2e78a9c",
-        "scores": {},
-        "score": null,
+        "contentHash": "fb684b519af1717d91397f925f23c92e324c2c17cc0d94b7f9d122e54dc308d7",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://tennis.com.au/news/2014/05/01/because-practice-makes-perfect",
+          "checkedAt": "2026-12-28T21:45:00+09:00",
+          "claims": [
+            "Jarrad Bunt 세션 목표·즉흥 금지",
+            "Milo Bradley 세션 구간·코끼리 비유(기술·전술·체력·멘탈)",
+            "Brent Larkham 기술 변화는 나빠졌다 좋아질 수 있음, 비경쟁 연습",
+            "Ben Pyne 세션 전 계획·되돌아보기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game-with-this-advice-from-these-longtime-pr.html",
+          "checkedAt": "2026-12-28T21:45:00+09:00",
+          "claims": [
+            "Marianne Werdel 'under it, and over it'",
+            "Jenny Taylor 실수는 배움, progress not perfection",
+            "세 지도자 USPTA 인증, 2021-03-22"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:01:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json",
+        "contentHash": "fb684b519af1717d91397f925f23c92e324c2c17cc0d94b7f9d122e54dc308d7"
       },
       "checks": [],
       "deployment": {
@@ -75401,7 +75475,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -75414,9 +75488,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 91 author A (executor); Risky batch 91 fix authors (executor)",
+      "readerQuestion": "개인레슨, 그룹레슨, 영상 복습을 함께 쓰는 경우에 레슨 숙제를 받고 확인하는 방법은 어떻게 달라야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "33bd0ae794a1ad6a459a0b4e63ed297e12f177169ecadf3354f90b7548bdef65",
@@ -75426,18 +75500,57 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a0e9776b34b3f7bae420cdc102a4a7cb67e79ebe46d0683ac3d7b5aca8472a8e",
-        "scores": {},
-        "score": null,
+        "contentHash": "bdf2a98bef0973491eb6903ea139c9d8d09a445b8f6bf974a5fe601b8f50335e",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://tennis.com.au/play/adults-tennis/coaching-for-adults",
+          "checkedAt": "2026-12-28T21:45:00+09:00",
+          "claims": [
+            "그룹 코칭: 다른 사람과 함께 기술 향상, 지지적·동기 부여 환경, 사교적 환경",
+            "개인 코칭: 입문자·숙련자 1대1, 더 개인화된 프로그램",
+            "경험·목표·학습 방식에 따라 선택",
+            "지역 클럽에 코칭 선택지·일정 문의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/book-a-tennis-lesson",
+          "checkedAt": "2026-12-28T21:45:00+09:00",
+          "claims": [
+            "성인 코스는 몇 주에 걸친 주간 그룹 수업으로 단계적 향상"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://tennis.com.au/play/coaching/choosing-a-coach",
+          "checkedAt": "2026-12-28T21:45:00+09:00",
+          "claims": [
+            "코치 확인 항목: recognised qualification, 보험, working with children check/경찰 확인, 경험"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:01:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json",
+        "contentHash": "bdf2a98bef0973491eb6903ea139c9d8d09a445b8f6bf974a5fe601b8f50335e"
       },
       "checks": [],
       "deployment": {
@@ -75451,7 +75564,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -75464,9 +75577,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 91 fix author (executor); Risky batch 91 fix authors (executor)",
+      "readerQuestion": "레슨 숙제를 혼자 연습하기 전에 공·그립·장소·복장·몸 상태를 무엇을 기준으로 점검하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3c455e9c1f1e6a8127d5dec3d77095743f162df820b9016deb04eb698a011ea1",
@@ -75476,18 +75589,105 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "1f0ab6d50d8ef0abcd55bb72be313e25e3c132ee2943d2aca38e08a73530f8a1",
-        "scores": {},
-        "score": null,
+        "contentHash": "74a08247044588538a241efedf6bee9228bd765db4003733d201c9b21dae6a37",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "1·2회차 폼/빨강 공 42피트, 3회차 개요 'Introduce the orange balls and the 60' court', 4회차 'Introduce the Green Ball', 6회차 초록 공 78피트",
+            "1~5회차 정리에 'encourage them to practice at home', 6회차 'talk to them about practicing'와 후속 프로그램 안내",
+            "단서 'Tap up ball eye-high and bend your knees', 'Turn sideways, controlled toss', 'Small swing, short distance; bigger swing, greater distance'",
+            "WebFetch 실시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "부록 VIII: 빨강 8세까지, 주황 8~10세, 초록 9~10세 상급",
+            "29조(a): 포인트 사이 25초(포인트 종료~다음 첫 서브), 체인지오버 90초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없음, 세트 사이 120초",
+            "30조: 포인트 중 코칭 금지, 코트 밖 코칭은 주관 단체 허용 시, 코트 위 코칭은 팀 경기 주장만",
+            "WebFetch 저장 사본(retrieved_at 2026-12-27 14:14 UTC)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.head.com/en/tennis/how-tos/how-to-measure-your-tennis-grip-size",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "검지 넣기 확인, 사이 사이즈는 작은 쪽+오버그립, 그립 줄이기 비권장, 오버그립 정기 교체(숫자 없음)",
+            "WebFetch 실시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "벽 연습 준비물·연습 선택, 서브는 완전히 통제하는 유일한 샷, 박스 반·셋 나누기와 목표 소리 내기",
+            "'Tap the ball' 절: 'Back on court again' 라인 양쪽에 발, 라켓 면 양쪽, 매번 바운드, 터치와 회전('공간이 적을 때' 표현 없음 확인)",
+            "WebFetch 실시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/news/wall_ball_drills_at_home",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "2020-04-07, 벽·차고에 테이프 네모를 붙여 서브 넣기",
+            "WebFetch 저장 사본(retrieved_at 미표시)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://tennis.com.au/play/adults-tennis/coaching-for-adults",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "통기성 운동복·운동화·물병",
+            "세션 구성: 워밍업·기술 드릴·쿨다운과 스트레칭, 때로 경기 연습",
+            "WebFetch 실시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/tennis-elbow",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "원인: 쥐고 손목·전완 반복 비틀기, 테니스 예시",
+            "자가 관리: 악화 활동 피하거나 줄이기",
+            "'See a GP if' 항목은 '쉬고 자가 관리 최소 2주 뒤에도 통증' 한 개뿐, 응급·111 기준 없음, 2024-05-31 검토",
+            "WebFetch 저장 사본(retrieved_at 2026-12-28 06:21 UTC)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:01:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json",
+        "contentHash": "74a08247044588538a241efedf6bee9228bd765db4003733d201c9b21dae6a37"
       },
       "checks": [],
       "deployment": {
@@ -75501,7 +75701,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -75514,9 +75714,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 91 author A (executor); Risky batch 91 fix authors (executor)",
+      "readerQuestion": "연습에서 되던 레슨 숙제를 동호회 경기나 리그 경기에서 언제, 어떻게 써 봐야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "0cc3df8abac29edaa685dd37ff959433dd3d131c3dae2dcc4aa2238525295a9f",
@@ -75526,18 +75726,58 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "8aa46fd8627123dd7346d38b5f120e256cbc18cb898efe6561529456c43c5a82",
-        "scores": {},
-        "score": null,
+        "contentHash": "05491a4f45d97b0abdff05292bea7be7fd63385ed76ab2f4eab26ba8b431a2aa",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T21:45:00+09:00",
+          "claims": [
+            "30조 코칭",
+            "29조 25초·워밍업 5분",
+            "5조 듀스·연속 2점",
+            "부록 VI 노애드 결정 포인트·리시버 선택"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://tennis.com.au/news/2014/05/01/because-practice-makes-perfect",
+          "checkedAt": "2026-12-28T21:45:00+09:00",
+          "claims": [
+            "Larkham 비경쟁 연습, 경기 날 win mode",
+            "Roberts 세션·경기 전 과정 목표 기록"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game-with-this-advice-from-these-longtime-pr.html",
+          "checkedAt": "2026-12-28T21:45:00+09:00",
+          "claims": [
+            "Lori Riffice 통제 가능한 것(풋워크·목표 지점)에 집중, 진전 알아차리기, 긍정적 생각"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:01:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-A-editorial-review.json",
+        "contentHash": "05491a4f45d97b0abdff05292bea7be7fd63385ed76ab2f4eab26ba8b431a2aa"
       },
       "checks": [],
       "deployment": {
@@ -75551,7 +75791,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -75564,9 +75804,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 91 fix author (executor); Risky batch 91 fix authors (executor)",
+      "readerQuestion": "한 달치 레슨 숙제 기록을 어떻게 다시 읽고 다음 달 숙제를 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "862ec6ae82501c087a29c73b98133fbed89f5695348b7f42a20402663b9d1b89",
@@ -75576,18 +75816,57 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a77ead37414912c7abbaaf4ce43ff18498d33d477cb30b7388dcb4668b139554",
-        "scores": {},
-        "score": null,
+        "contentHash": "8a5d86c7e4af09a7558b3748b69feb1959a1314f4c9b65be978f88a3a1817e46",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/2304/psychology-goal-setting.pdf",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "2019년 11월, 결과 목표는 부분적 통제, 수행 목표는 과정 강조·통제 여지 큼, SMARTER 조건, 기록해 참고·진행 확인, '정기적으로'만 있고 주기 없음",
+            "WebFetch 실시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/About-USTA/Player-Development/habits_for_tennis_success_set_goals_based_on_vision",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Larry Lauer, 2016-12-08, 결과·수행·과정 목표 정의, 세 가지 모두 가짐, 'Process goals should be 95 percent of the player's focus daily'",
+            "WebFetch 저장 사본(retrieved_at 미표시)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/doc/tacm-physically-speaking-set-goals-for-success-2",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "WTA Physically Speaking 2011년 9월: 정기 평가, 뒤처지면 목표·계획 조정, 차질은 배울 기회, 이루고 싶은 것으로 쓰기, 도전적이되 닿게, 작은 단계로 나누기, 결과 목표는 완전히 통제 못함",
+            "WebFetch 실시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:01:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json",
+        "contentHash": "8a5d86c7e4af09a7558b3748b69feb1959a1314f4c9b65be978f88a3a1817e46"
       },
       "checks": [],
       "deployment": {
@@ -75601,7 +75880,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -75614,9 +75893,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 91 fix author (executor); Risky batch 91 fix authors (executor)",
+      "readerQuestion": "레슨 숙제를 파트너와 연습할 때 무엇을 부탁하고 어떤 게임으로 어떻게 세어 주나요?",
       "differentiation": null,
       "before": {
         "contentHash": "aee793e74f3c182bb3420822e794734555b2acc47f59e04b3694ba313337fa8e",
@@ -75626,18 +75905,59 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "653c5317fc035eba8b15aa9aed394d85680272ad757d6bb4aa43147f8667f11a",
-        "scores": {},
-        "score": null,
+        "contentHash": "c227d9466353d1ab9c1cd32f39d2b6fce304f55e1207b29a3d0c687138918416",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/fun-tennis-games-that-arent-just-matches/",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Matt Smith, 탭 업·레벨 업(초급), 파이브 앤 라이브·딩글스(중급, 7점 타이브레이크 점수는 선택), 팔로 더 리더·8자(상급 묶음, intermediate to advanced)",
+            "WebFetch 실시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/tennis-drills-to-help-build-consistency-in-your-game/",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Angela Crossley, 라켓 앤 볼: 2명 또는 4명, 이긴 쪽 샷 수만큼, 진 쪽 0점, 20점 예",
+            "WebFetch 저장 사본(retrieved_at 2026-12-27 02:36 UTC)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.uspta.com/USPTA/Membership/Member_Resources/ADDvantage_Articles/The_Power_of_Charting.aspx",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Fernando Velasco, USPTA Master Professional, +/−/W 표기",
+            "가장 중요한 분석은 포인트 득실 순서: 0-30, 0-40, 15-40, 40-40 / 30-0, 40-0, 40-15, Ad ins",
+            "단점: 두세 시간 앉아 기록하는 규율, 코치와 복기에 도움, 아카데미 선수들이 서로 기록",
+            "WebFetch 저장 사본(retrieved_at 미표시)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:01:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json",
+        "contentHash": "c227d9466353d1ab9c1cd32f39d2b6fce304f55e1207b29a3d0c687138918416"
       },
       "checks": [],
       "deployment": {
@@ -75651,7 +75971,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -75664,9 +75984,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 91 fix author (executor); Risky batch 91 fix authors (executor)",
+      "readerQuestion": "다음 레슨 전에 30분이 있을 때 숙제 한 가지를 어떤 순서로 연습하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "80526950b5f692011ba9b4b19c4c7e452f30c81929d9fa2a39d17ed228f2c0f1",
@@ -75676,18 +75996,68 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a2fb5ac27907ff4da3cc5d1fe6ad0fd1379e885fe6021fa0ae629f77ed0b17f1",
-        "scores": {},
-        "score": null,
+        "contentHash": "f7fada75b1ffe41df7f01c37699bb06a66bf3626717059044014823a210b43ec",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Matt Smith, 벽치기 'dictate exactly what you want to work on', 서브 3단계(최대한 많이→반·포/백 소리→T·가운데·와이드, 퍼스트·세컨드 섞기), 탭 업",
+            "WebFetch 실시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/fun-tennis-games-that-arent-just-matches/",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Matt Smith, 탭 업·레벨 업(초급), 파이브 앤 라이브·딩글스(중급, 7점 타이브레이크 점수는 선택), 팔로 더 리더·8자(상급 묶음, intermediate to advanced)",
+            "WebFetch 실시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/tennis-drills-to-help-build-consistency-in-your-game/",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Angela Crossley, 라켓 앤 볼: 2명 또는 4명, 이긴 쪽 샷 수만큼, 진 쪽 0점, 20점 예",
+            "WebFetch 저장 사본(retrieved_at 2026-12-27 02:36 UTC)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/habits_for_tennis_success_enhance_self-awareness_and_learning_",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Larry Lauer, 'special to USTA.com', 2017-01-13",
+            "목표→피드백→돌아보기, 반성 때 가장 큰 배움, 마지막 세션 뒤 10~15분, 저널 권장, 정직하고 객관적인 자기 피드백",
+            "WebFetch 저장 사본(retrieved_at 미표시)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:01:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json",
+        "contentHash": "f7fada75b1ffe41df7f01c37699bb06a66bf3626717059044014823a210b43ec"
       },
       "checks": [],
       "deployment": {
@@ -75701,7 +76071,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -75714,9 +76084,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 91 fix author (executor); Risky batch 91 fix authors (executor)",
+      "readerQuestion": "듀스나 브레이크 포인트처럼 긴장되는 순간에 레슨 숙제 동작이 사라질 때 경기 중과 연습 때 무엇을 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "eba6ba03e17df388ee91e6ee237c024bb9bd03e88873a53e6a65928efb4c91d2",
@@ -75726,18 +76096,82 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ce5c9495228136b685d10fb5d2bf14869000a6fe7682fda1bb20da61716a8d74",
-        "scores": {},
-        "score": null,
+        "contentHash": "bac7eb1397639490d6bb9fb6eadd2f174ce5bfb8f818c3d14e77829c3ced6536",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-mental-game--pressure-serve-drill.html",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "2017-04-29, 작성자 표시 없음, 도입 문장은 기사 자체의 말, Kathy Woods는 레이크 노나 USTA 국립 캠퍼스 테니스 디렉터로 드릴 제공자",
+            "드릴: 코트의 목표를 연속으로 맞히기",
+            "WebFetch 실시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/green-light--yellow-light--routines-to-succeed-on-the-tennis-cou.html",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Larry Lauer, CMPC, USTA Player and Coach Development 멘탈 기술 전문가, 2021-11-04",
+            "초록불 Respond·Recover·Refocus·Ready 설명, 튀기는 횟수·시간 미지정",
+            "노란불: 0-30 예시, 'Breathe and believe', 행동 다섯 가지",
+            "WebFetch 실시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "부록 VIII: 빨강 8세까지, 주황 8~10세, 초록 9~10세 상급",
+            "29조(a): 포인트 사이 25초(포인트 종료~다음 첫 서브), 체인지오버 90초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없음, 세트 사이 120초",
+            "30조: 포인트 중 코칭 금지, 코트 밖 코칭은 주관 단체 허용 시, 코트 위 코칭은 팀 경기 주장만",
+            "WebFetch 저장 사본(retrieved_at 2026-12-27 14:14 UTC)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/fun-tennis-games-that-arent-just-matches/",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Matt Smith, 탭 업·레벨 업(초급), 파이브 앤 라이브·딩글스(중급, 7점 타이브레이크 점수는 선택), 팔로 더 리더·8자(상급 묶음, intermediate to advanced)",
+            "WebFetch 실시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/tennis-drills-to-help-build-consistency-in-your-game/",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Angela Crossley, 라켓 앤 볼: 2명 또는 4명, 이긴 쪽 샷 수만큼, 진 쪽 0점, 20점 예",
+            "WebFetch 저장 사본(retrieved_at 2026-12-27 02:36 UTC)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:01:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json",
+        "contentHash": "bac7eb1397639490d6bb9fb6eadd2f174ce5bfb8f818c3d14e77829c3ced6536"
       },
       "checks": [],
       "deployment": {
@@ -75751,7 +76185,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -75764,9 +76198,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 91 fix author (executor); Risky batch 91 fix authors (executor)",
+      "readerQuestion": "레슨 숙제가 나아지고 있는지 무엇을 어떻게 기록해야 주마다 비교할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "45d045b5cd464fd17eea2309ae306df8e7b003b1664a809e3fe8583cb83239da",
@@ -75776,18 +76210,70 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d76afb852f7b1db3ae336c1ebb1da5d8e496c3595b4fce3b8f53a8280588c987",
-        "scores": {},
-        "score": null,
+        "contentHash": "57918cc70369083632cdb55d89ba07b7c6785b745501e494f4dd87fa7afca493",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.uspta.com/USPTA/Membership/Member_Resources/ADDvantage_Articles/The_Power_of_Charting.aspx",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Fernando Velasco, USPTA Master Professional, +/−/W 표기",
+            "가장 중요한 분석은 포인트 득실 순서: 0-30, 0-40, 15-40, 40-40 / 30-0, 40-0, 40-15, Ad ins",
+            "단점: 두세 시간 앉아 기록하는 규율, 코치와 복기에 도움, 아카데미 선수들이 서로 기록",
+            "WebFetch 저장 사본(retrieved_at 미표시)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/fan-zone/tennis-stats-explained/",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "서브 성공률·더블폴트·세컨드 서브 득점·언포스드 에러·위너·브레이크 포인트 정의",
+            "WebFetch 실시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/habits_for_tennis_success_enhance_self-awareness_and_learning_",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "Larry Lauer, 'special to USTA.com', 2017-01-13",
+            "목표→피드백→돌아보기, 반성 때 가장 큰 배움, 마지막 세션 뒤 10~15분, 저널 권장, 정직하고 객관적인 자기 피드백",
+            "WebFetch 저장 사본(retrieved_at 미표시)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/2304/psychology-goal-setting.pdf",
+          "checkedAt": "2026-12-28T21:59:00+09:00",
+          "claims": [
+            "2019년 11월, 결과 목표는 부분적 통제, 수행 목표는 과정 강조·통제 여지 큼, SMARTER 조건, 기록해 참고·진행 확인, '정기적으로'만 있고 주기 없음",
+            "WebFetch 실시간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T22:01:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch91-B-editorial-review.json",
+        "contentHash": "57918cc70369083632cdb55d89ba07b7c6785b745501e494f4dd87fa7afca493"
       },
       "checks": [],
       "deployment": {
@@ -75801,7 +76287,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
