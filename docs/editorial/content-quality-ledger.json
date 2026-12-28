@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:29:06.566Z",
+  "updatedAt": "2026-12-28T12:25:31.949Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -94282,9 +94282,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 90 author A (executor)",
+      "readerQuestion": "바람이 센 날 야외 코트에 나가기 전에 무엇을 확인하고 챙기며, 어떤 때 그만둬야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f62534137d9051828ce0f26e605108c1589b423b5b86170376d807ed432ceca6",
@@ -94294,18 +94294,90 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f89538d8a8dfe50e8f6891272a43e86258fade79391001c80d776711990fa358",
-        "scores": {},
-        "score": null,
+        "contentHash": "7105a52a3576e0d4b96b19aa2c9311139fef6423fab7274dea0a3549e132e06c",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.weather.go.kr/w/forecast/guide/standard.do",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍주의보 육상 14m/s·순간 20m/s, 경보 21m/s·순간 26m/s, 산지 17/25·24/30(km/h 병기 포함)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.weather.go.kr/w/hazard/safety-guide/strong-wind.do",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍 발생 시 행동요령 첫 문장 '야외활동을 자제'와 13개 항목(날아오는 물건·낙하물 위험 장소 접근 금지 포함), 원문 오탈자 두 곳(떨3어진, 시·군?구청)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/news/top-five-tips-for-playing-tennis-in-winter/",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2025-11-11: 비·바람, 젖은 공이 무거워짐, 미끄러운 그립과 라켓 낙하, 새 그립·공을 마른 곳에(공원 코트는 가방 덮개·차), 여러 겹 옷, 위험할 수 있으면 연기, 시작 전·중 코트 확인, 비·미끄러짐·칠 수 없는 코트면 즉시 중단"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114387_Technique_The_Ball_Toss/",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "돌풍일 때 컴팩트 토스가 큰 도움, 센 바람은 높은 토스를 1피트 이상 밀어냄, 꾸준한 바람은 보정 가능하지만 소용돌이는 어려움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2021년 6월호, J. Benjamin Zaiser(USTA National Campus 헤드 프로): 실수 여유 감소, 다운더라인 포핸드, 안전한 선택, 조금 높게·스핀 조금 더·인내심, 공 보기·발·균형"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-an-official-hat-rule-tennis-hindrance-penalty.html",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2024-04-29: 모자 첫 낙하는 비의도적 방해로 상대가 즉시 렛, 같은 선수 두 번째부터 의도적 방해로 실점, 주머니에서 떨어진 공도 같은 원칙"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "규칙 9조 토스 선택 (a)(b)(c), 10조 홀수 게임·타이브레이크 6포인트마다 코트 교대, 19조 사례 1 토스 잡기 폴트 아님, 23조 사례 1 첫 서브부터 다시, 24조(g), 25조(b), 26조 본문·사례 2·4, 29조(a) 25초·90초·120초와 첫 게임·타이브레이크 연속 진행, 29조(c) 회복 시간 없음, 29조(e) 워밍업 최대 5분, 부록 VII 경기 중지·중단과 사례 8"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T21:24:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json",
+        "contentHash": "7105a52a3576e0d4b96b19aa2c9311139fef6423fab7274dea0a3549e132e06c"
       },
       "checks": [],
       "deployment": {
@@ -94319,7 +94391,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -94332,9 +94404,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 90 author A (executor)",
+      "readerQuestion": "바람 부는 날 반복하는 실수는 무엇이고, 무엇부터 어떤 순서로 바꿔야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f468a116644fc5334ecebba1d2aa266de58ea7f69cfe5725c7d651248f9ccc3b",
@@ -94344,18 +94416,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "336fb54462becbd23a3a3cd71ddbb825c34ed774968a919fb4dfb10ddf4d2038",
-        "scores": {},
-        "score": null,
+        "contentHash": "51f6d718da45edf00cfd7c5ab04d50aef33ab5da3961e0f6e74ce6020be7b071",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2021년 6월호, J. Benjamin Zaiser(USTA National Campus 헤드 프로): 실수 여유 감소, 다운더라인 포핸드, 안전한 선택, 조금 높게·스핀 조금 더·인내심, 공 보기·발·균형"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-playing-in-the-wind",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2025-10-17, Peter Farrell 시리즈: 뒷바람(길게)·맞바람(짧게/네트)·옆바람(사이드) 위험과 조정, 맞바람에서 슬라이스 서브·드롭샷, 옆바람에서 트램라인 쪽 여유·슬라이스 서브, '가장 잘 적응하는 쪽이 이길 가능성'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114387_Technique_The_Ball_Toss/",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "돌풍일 때 컴팩트 토스가 큰 도움, 센 바람은 높은 토스를 1피트 이상 밀어냄, 꾸준한 바람은 보정 가능하지만 소용돌이는 어려움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tennis-rules/national/what-s-the-call--blowin--in-the-wind.html",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2019-08-13: 바운드 후 바람에 넘어간 공도 라켓으로 쳐야 함, 바람은 보이지 않는 복식 파트너가 아님, 네트에 닿지 않아야 함, ITF 24·25조 인용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-an-official-hat-rule-tennis-hindrance-penalty.html",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2024-04-29: 모자 첫 낙하는 비의도적 방해로 상대가 즉시 렛, 같은 선수 두 번째부터 의도적 방해로 실점, 주머니에서 떨어진 공도 같은 원칙"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "규칙 9조 토스 선택 (a)(b)(c), 10조 홀수 게임·타이브레이크 6포인트마다 코트 교대, 19조 사례 1 토스 잡기 폴트 아님, 23조 사례 1 첫 서브부터 다시, 24조(g), 25조(b), 26조 본문·사례 2·4, 29조(a) 25초·90초·120초와 첫 게임·타이브레이크 연속 진행, 29조(c) 회복 시간 없음, 29조(e) 워밍업 최대 5분, 부록 VII 경기 중지·중단과 사례 8"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T21:24:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json",
+        "contentHash": "51f6d718da45edf00cfd7c5ab04d50aef33ab5da3961e0f6e74ce6020be7b071"
       },
       "checks": [],
       "deployment": {
@@ -94369,7 +94504,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -94382,9 +94517,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 90 author A (executor)",
+      "readerQuestion": "맞바람·뒷바람·옆바람·돌풍은 각각 어떤 실수를 부르고, 상황마다 무엇을 다르게 해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "7356c8367dec0d0ac314ee2788826f7e9976ae8b2ba0e890d49201bd17da97e3",
@@ -94394,18 +94529,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "31e060821969a718daae37b7eddf7219a018dba3544f9b7003bb29c5fcc2e21b",
-        "scores": {},
-        "score": null,
+        "contentHash": "fae1774e86765a8a35761388170910b44d152804e6577440e2842558b6df7ed5",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-playing-in-the-wind",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2025-10-17, Peter Farrell 시리즈: 뒷바람(길게)·맞바람(짧게/네트)·옆바람(사이드) 위험과 조정, 맞바람에서 슬라이스 서브·드롭샷, 옆바람에서 트램라인 쪽 여유·슬라이스 서브, '가장 잘 적응하는 쪽이 이길 가능성'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-ad-inbox-mailbag--get-answers-to-your-tennis-questions.html",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2021년 6월호, J. Benjamin Zaiser(USTA National Campus 헤드 프로): 실수 여유 감소, 다운더라인 포핸드, 안전한 선택, 조금 높게·스핀 조금 더·인내심, 공 보기·발·균형"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/Improve-Your-Game/Sport-Science/114387_Technique_The_Ball_Toss/",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "돌풍일 때 컴팩트 토스가 큰 도움, 센 바람은 높은 토스를 1피트 이상 밀어냄, 꾸준한 바람은 보정 가능하지만 소용돌이는 어려움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "규칙 9조 토스 선택 (a)(b)(c), 10조 홀수 게임·타이브레이크 6포인트마다 코트 교대, 19조 사례 1 토스 잡기 폴트 아님, 23조 사례 1 첫 서브부터 다시, 24조(g), 25조(b), 26조 본문·사례 2·4, 29조(a) 25초·90초·120초와 첫 게임·타이브레이크 연속 진행, 29조(c) 회복 시간 없음, 29조(e) 워밍업 최대 5분, 부록 VII 경기 중지·중단과 사례 8"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T21:24:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json",
+        "contentHash": "fae1774e86765a8a35761388170910b44d152804e6577440e2842558b6df7ed5"
       },
       "checks": [],
       "deployment": {
@@ -94419,7 +94599,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -94432,9 +94612,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 90 author A (executor)",
+      "readerQuestion": "바람 부는 날 라켓·스트링·모자·공 같은 장비는 무엇을 바꾸고 무엇을 그대로 둬야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d331f35256e83abf83156267e97ddbdb303ce0a321110d07d5850d69da4ae8ef",
@@ -94444,18 +94624,72 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "021681450088dff4599489774de74efe4fcc42cfaf04e0a640ca6a1e10d46531",
-        "scores": {},
-        "score": null,
+        "contentHash": "657d95f26ffea0a414415f7277ffd494fbed676e1f541015106343ac9cf706f4",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-us/blogs/blog/what-string-tension-should-i-use-in-my-tennis-racket",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2024-05-09 갱신: 높은 텐션=컨트롤, 느슨한 텐션=파워, 폴리 등 딱딱한 재질은 팔 부상을 피하려면 더 느슨하게, 바람·날씨 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/stringing-for-better-control.html",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2017-06-19 TENNIS Magazine: 몇 파운드 차이의 과학적 근거 적음, 범실은 잘못된 메커닉·샷 선택·과한 공격에서 더 많이, 날씨 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-an-official-hat-rule-tennis-hindrance-penalty.html",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2024-04-29: 모자 첫 낙하는 비의도적 방해로 상대가 즉시 렛, 같은 선수 두 번째부터 의도적 방해로 실점, 주머니에서 떨어진 공도 같은 원칙"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/news/top-five-tips-for-playing-tennis-in-winter/",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2025-11-11: 비·바람, 젖은 공이 무거워짐, 미끄러운 그립과 라켓 낙하, 새 그립·공을 마른 곳에(공원 코트는 가방 덮개·차), 여러 겹 옷, 위험할 수 있으면 연기, 시작 전·중 코트 확인, 비·미끄러짐·칠 수 없는 코트면 즉시 중단"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "규칙 9조 토스 선택 (a)(b)(c), 10조 홀수 게임·타이브레이크 6포인트마다 코트 교대, 19조 사례 1 토스 잡기 폴트 아님, 23조 사례 1 첫 서브부터 다시, 24조(g), 25조(b), 26조 본문·사례 2·4, 29조(a) 25초·90초·120초와 첫 게임·타이브레이크 연속 진행, 29조(c) 회복 시간 없음, 29조(e) 워밍업 최대 5분, 부록 VII 경기 중지·중단과 사례 8"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T21:24:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json",
+        "contentHash": "657d95f26ffea0a414415f7277ffd494fbed676e1f541015106343ac9cf706f4"
       },
       "checks": [],
       "deployment": {
@@ -94469,7 +94703,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -94482,9 +94716,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 90 author A (executor)",
+      "readerQuestion": "바람 부는 날 실제 경기에서 토스, 코트 교대, 애매한 포인트, 경기 중단을 규칙상 어떻게 판단하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "0cb6eb4cbe0e09e9fdaff1b73418fb9a31f0342b47e76400d758aa6b9137a292",
@@ -94494,18 +94728,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "301aad769f0b3dea34bdca5b9de3a005d1a763d9b6a64d1ed9ebddd3a4905961",
-        "scores": {},
-        "score": null,
+        "contentHash": "bf03432be069327eecc2cac462e641db5d8e3953c9e7de151c7e8c5639278beb",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "규칙 9조 토스 선택 (a)(b)(c), 10조 홀수 게임·타이브레이크 6포인트마다 코트 교대, 19조 사례 1 토스 잡기 폴트 아님, 23조 사례 1 첫 서브부터 다시, 24조(g), 25조(b), 26조 본문·사례 2·4, 29조(a) 25초·90초·120초와 첫 게임·타이브레이크 연속 진행, 29조(c) 회복 시간 없음, 29조(e) 워밍업 최대 5분, 부록 VII 경기 중지·중단과 사례 8"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tennis-rules/national/what-s-the-call--blowin--in-the-wind.html",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2019-08-13: 바운드 후 바람에 넘어간 공도 라켓으로 쳐야 함, 바람은 보이지 않는 복식 파트너가 아님, 네트에 닿지 않아야 함, ITF 24·25조 인용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-an-official-hat-rule-tennis-hindrance-penalty.html",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2024-04-29: 모자 첫 낙하는 비의도적 방해로 상대가 즉시 렛, 같은 선수 두 번째부터 의도적 방해로 실점, 주머니에서 떨어진 공도 같은 원칙"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.weather.go.kr/w/forecast/guide/standard.do",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍주의보 육상 14m/s·순간 20m/s, 경보 21m/s·순간 26m/s, 산지 17/25·24/30(km/h 병기 포함)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.weather.go.kr/w/hazard/safety-guide/strong-wind.do",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍 발생 시 행동요령 첫 문장 '야외활동을 자제'와 13개 항목(날아오는 물건·낙하물 위험 장소 접근 금지 포함), 원문 오탈자 두 곳(떨3어진, 시·군?구청)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/news/top-five-tips-for-playing-tennis-in-winter/",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2025-11-11: 비·바람, 젖은 공이 무거워짐, 미끄러운 그립과 라켓 낙하, 새 그립·공을 마른 곳에(공원 코트는 가방 덮개·차), 여러 겹 옷, 위험할 수 있으면 연기, 시작 전·중 코트 확인, 비·미끄러짐·칠 수 없는 코트면 즉시 중단"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T21:24:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-A-editorial-review.json",
+        "contentHash": "bf03432be069327eecc2cac462e641db5d8e3953c9e7de151c7e8c5639278beb"
       },
       "checks": [],
       "deployment": {
@@ -94519,7 +94816,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -94532,9 +94829,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 90 author B (executor)",
+      "readerQuestion": "한 달 동안 모은 바람 부는 날 기록을 어떻게 정리해 다음 달 연습 과제 하나로 바꾸나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d342c9e7fb1ef261fa91356580c965c5f5b6094d44190101db27f12b0222c99d",
@@ -94544,18 +94841,54 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "76951ff2595831921c17f061e5a5816ba78721a4613dfa4db7591d021920611e",
-        "scores": {},
-        "score": null,
+        "contentHash": "1404f81ca7228ecee9a11e7508fa8ad2dc9c96e4d25607e75f0e1136a6f74f91",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.weather.go.kr/kma/biz/forecast03.jsp",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍주의보·경보 육상·산지 기준 수치(같은 표)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.weather.go.kr/w/hazard/safety-guide/strong-wind.do",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍 발생 시 행동요령 첫 문장 '야외활동을 자제'와 13개 항목(날아오는 물건·낙하물 위험 장소 접근 금지 포함), 원문 오탈자 두 곳(떨3어진, 시·군?구청)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-playing-in-the-wind",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2025-10-17, Peter Farrell 시리즈: 뒷바람(길게)·맞바람(짧게/네트)·옆바람(사이드) 위험과 조정, 맞바람에서 슬라이스 서브·드롭샷, 옆바람에서 트램라인 쪽 여유·슬라이스 서브, '가장 잘 적응하는 쪽이 이길 가능성'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T21:24:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json",
+        "contentHash": "1404f81ca7228ecee9a11e7508fa8ad2dc9c96e4d25607e75f0e1136a6f74f91"
       },
       "checks": [],
       "deployment": {
@@ -94569,7 +94902,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -94582,9 +94915,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 90 author B (executor)",
+      "readerQuestion": "바람 부는 날 파트너와 함께 무엇을, 어떤 순서로 확인하며 연습하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "5210e944f281987dbf8047bf27da76db36dc5d6a8d5ad862de08b988c421919b",
@@ -94594,18 +94927,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "b176a57daa6a1ea0b127ee14d726860d9d3353d0a77cb5c2c05a1ffe9bc2f68f",
-        "scores": {},
-        "score": null,
+        "contentHash": "ee2f42b470e66ad36798d4ae2395cb40cb82908ab52f6259f8b467c1128cc936",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-playing-in-the-wind",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2025-10-17, Peter Farrell 시리즈: 뒷바람(길게)·맞바람(짧게/네트)·옆바람(사이드) 위험과 조정, 맞바람에서 슬라이스 서브·드롭샷, 옆바람에서 트램라인 쪽 여유·슬라이스 서브, '가장 잘 적응하는 쪽이 이길 가능성'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "규칙 9조 토스 선택 (a)(b)(c), 10조 홀수 게임·타이브레이크 6포인트마다 코트 교대, 19조 사례 1 토스 잡기 폴트 아님, 23조 사례 1 첫 서브부터 다시, 24조(g), 25조(b), 26조 본문·사례 2·4, 29조(a) 25초·90초·120초와 첫 게임·타이브레이크 연속 진행, 29조(c) 회복 시간 없음, 29조(e) 워밍업 최대 5분, 부록 VII 경기 중지·중단과 사례 8"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.weather.go.kr/kma/biz/forecast03.jsp",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍주의보·경보 육상·산지 기준 수치(같은 표)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.weather.go.kr/w/hazard/safety-guide/strong-wind.do",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍 발생 시 행동요령 첫 문장 '야외활동을 자제'와 13개 항목(날아오는 물건·낙하물 위험 장소 접근 금지 포함), 원문 오탈자 두 곳(떨3어진, 시·군?구청)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T21:24:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json",
+        "contentHash": "ee2f42b470e66ad36798d4ae2395cb40cb82908ab52f6259f8b467c1128cc936"
       },
       "checks": [],
       "deployment": {
@@ -94619,7 +94997,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -94632,9 +95010,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 90 author B (executor)",
+      "readerQuestion": "바람 부는 날 정규 연습 전에 20분 정도로 바람 적응을 연습하려면 어떻게 나누면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "e30c222c63207b47c2b88ca8042d16aeba0824312f77e036479100a1abc2a7c0",
@@ -94644,18 +95022,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "66eb7cfa37b9ec8291e86c075988bb08c43663de39e6eefe3445c8c2c06c8fec",
-        "scores": {},
-        "score": null,
+        "contentHash": "34e4a91ff3c4328a100c3623337cce822ff6fef6113fd32695680a7a64650fcc",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-playing-in-the-wind",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2025-10-17, Peter Farrell 시리즈: 뒷바람(길게)·맞바람(짧게/네트)·옆바람(사이드) 위험과 조정, 맞바람에서 슬라이스 서브·드롭샷, 옆바람에서 트램라인 쪽 여유·슬라이스 서브, '가장 잘 적응하는 쪽이 이길 가능성'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "규칙 9조 토스 선택 (a)(b)(c), 10조 홀수 게임·타이브레이크 6포인트마다 코트 교대, 19조 사례 1 토스 잡기 폴트 아님, 23조 사례 1 첫 서브부터 다시, 24조(g), 25조(b), 26조 본문·사례 2·4, 29조(a) 25초·90초·120초와 첫 게임·타이브레이크 연속 진행, 29조(c) 회복 시간 없음, 29조(e) 워밍업 최대 5분, 부록 VII 경기 중지·중단과 사례 8"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.weather.go.kr/kma/biz/forecast03.jsp",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍주의보·경보 육상·산지 기준 수치(같은 표)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.weather.go.kr/w/hazard/safety-guide/strong-wind.do",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍 발생 시 행동요령 첫 문장 '야외활동을 자제'와 13개 항목(날아오는 물건·낙하물 위험 장소 접근 금지 포함), 원문 오탈자 두 곳(떨3어진, 시·군?구청)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T21:24:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json",
+        "contentHash": "34e4a91ff3c4328a100c3623337cce822ff6fef6113fd32695680a7a64650fcc"
       },
       "checks": [],
       "deployment": {
@@ -94669,7 +95092,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -94682,9 +95105,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 90 author B (executor)",
+      "readerQuestion": "브레이크포인트 같은 중요한 순간에 바람까지 불면 무엇을 미리 정해 두고, 규칙상 무엇을 해도 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "fb931bcae0b1d1ae454b7c0c9834e203a44fa6cca2e3bd554d214d61cdb4b762",
@@ -94694,18 +95117,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "62befb514efe8ccd427be0d5aa47f3f8ba182f0b9b5ea675a81203a983aecfb9",
-        "scores": {},
-        "score": null,
+        "contentHash": "1c0986998e1c72c65a9cbca137ce5932785aa977a159b06cb6852435d18efb91",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "규칙 9조 토스 선택 (a)(b)(c), 10조 홀수 게임·타이브레이크 6포인트마다 코트 교대, 19조 사례 1 토스 잡기 폴트 아님, 23조 사례 1 첫 서브부터 다시, 24조(g), 25조(b), 26조 본문·사례 2·4, 29조(a) 25초·90초·120초와 첫 게임·타이브레이크 연속 진행, 29조(c) 회복 시간 없음, 29조(e) 워밍업 최대 5분, 부록 VII 경기 중지·중단과 사례 8"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-playing-in-the-wind",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2025-10-17, Peter Farrell 시리즈: 뒷바람(길게)·맞바람(짧게/네트)·옆바람(사이드) 위험과 조정, 맞바람에서 슬라이스 서브·드롭샷, 옆바람에서 트램라인 쪽 여유·슬라이스 서브, '가장 잘 적응하는 쪽이 이길 가능성'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.weather.go.kr/kma/biz/forecast03.jsp",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍주의보·경보 육상·산지 기준 수치(같은 표)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.weather.go.kr/w/hazard/safety-guide/strong-wind.do",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍 발생 시 행동요령 첫 문장 '야외활동을 자제'와 13개 항목(날아오는 물건·낙하물 위험 장소 접근 금지 포함), 원문 오탈자 두 곳(떨3어진, 시·군?구청)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T21:24:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json",
+        "contentHash": "1c0986998e1c72c65a9cbca137ce5932785aa977a159b06cb6852435d18efb91"
       },
       "checks": [],
       "deployment": {
@@ -94719,7 +95187,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -94732,9 +95200,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 90 author B (executor)",
+      "readerQuestion": "바람 부는 날 내 경기에서 어떤 실수가 어느 방향에서 나오는지 어떻게 세고 비교하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "6995e86a94f6373c21fc2cbc59f6b1050dbc2f023f482f666949d44a2354feaf",
@@ -94744,18 +95212,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "777692be333200370f5a010c3f2820bf3ef0c159b884e24a8636e2bbb95682ea",
-        "scores": {},
-        "score": null,
+        "contentHash": "2ac8c96683cd1d40851eba8fc6e66057277001b166b3a7d47423b13c53765f81",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-playing-in-the-wind",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2025-10-17, Peter Farrell 시리즈: 뒷바람(길게)·맞바람(짧게/네트)·옆바람(사이드) 위험과 조정, 맞바람에서 슬라이스 서브·드롭샷, 옆바람에서 트램라인 쪽 여유·슬라이스 서브, '가장 잘 적응하는 쪽이 이길 가능성'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "규칙 9조 토스 선택 (a)(b)(c), 10조 홀수 게임·타이브레이크 6포인트마다 코트 교대, 19조 사례 1 토스 잡기 폴트 아님, 23조 사례 1 첫 서브부터 다시, 24조(g), 25조(b), 26조 본문·사례 2·4, 29조(a) 25초·90초·120초와 첫 게임·타이브레이크 연속 진행, 29조(c) 회복 시간 없음, 29조(e) 워밍업 최대 5분, 부록 VII 경기 중지·중단과 사례 8"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.weather.go.kr/kma/biz/forecast03.jsp",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍주의보·경보 육상·산지 기준 수치(같은 표)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.weather.go.kr/w/hazard/safety-guide/strong-wind.do",
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍 발생 시 행동요령 첫 문장 '야외활동을 자제'와 13개 항목(날아오는 물건·낙하물 위험 장소 접근 금지 포함), 원문 오탈자 두 곳(떨3어진, 시·군?구청)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-28T21:24:52+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch90-B-editorial-review.json",
+        "contentHash": "2ac8c96683cd1d40851eba8fc6e66057277001b166b3a7d47423b13c53765f81"
       },
       "checks": [],
       "deployment": {
@@ -94769,7 +95282,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

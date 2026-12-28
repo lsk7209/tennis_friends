@@ -1,0 +1,499 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-28T21:24:52+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/tennis-windy-court-adjustment-{beginner-checklist, common-mistakes, comparison-guide, equipment-setup, match-application, monthly-review, partner-drill, practice-routine, pressure-situation, record-metrics} — content as applied in /home/claude/tennis_friends (branch content/risky-batch-90, working tree; part10-scheduled-300.ts keyed entries + blog-posts.js metadata), verified identical to proposal-A/B newValue",
+  "sourceAccess": "WebFetch로 직접 다시 열어 읽음: ITF 2026 Rules of Tennis PDF(규칙 9·10·19·23·24·25·26·29조, 부록 VII; WebFetch 저장 사본 retrieved 2026-12-27 14:14 UTC), 기상청 기상특보 발표기준(standard.do, 저장 사본 2026-12-28 03:57 UTC)과 forecast03.jsp(저장 사본 2026-12-28 01:43 UTC), 기상청 강풍 안전수칙(strong-wind.do, 저장 사본 2026-12-28 04:29 UTC; 도구 인용 길이 제한으로 13개 항목은 항목별 앞 60자·끝 30자로 대조 — 앞뒤 구간이 겹쳐 12개 항목은 전문이 확인됐고 13번 항목만 '주위 …험을 알리고' 사이 몇 글자가 보이지 않았음), Tennis Ireland Playing in the Wind(live), USTA AD-Inbox(live), USTA Player Development Ball Toss(저장 사본, 날짜 미상), USTA Texas hat rule(live), USTA What's the Call(live), LTA winter tips(live), Wilson string tension(live), USTA TENNIS Magazine stringing(live). 유틸리티 코드 확인: src/app/utility/{weather-check, court-conditions, matchday-packing-checklist, unforced-error-audit, string-tension, match-recorder, practice-drill-generator}, src/lib/match-records.ts, src/lib/matchday-packing.ts. 열지 못한 출처 없음.",
+  "items": [
+    {
+      "route": "/blog/tennis-windy-court-adjustment-monthly-review",
+      "contentHash": "1404f81ca7228ecee9a11e7508fa8ad2dc9c96e4d25607e75f0e1136a6f74f91",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "합계 대신 '그날 가장 많았던 칸'을 세는 방식으로 기록 일수가 다른 달을 비교하는 문제를 직접 다뤄, 형제 글과 뚜렷이 다른 각도를 갖습니다.",
+        "5분 예시 시간·동률 처리 규칙이 근거 없는 편집부 기준임을 명시해 가짜 정밀성을 피했습니다.",
+        "경기 기록장이 지금 브라우저에 저장된다는 설명이 src/lib/match-records.ts(safe-storage 사용)와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'기록보다 먼저 확인할 것'/'멈출 때' 날씨 단락",
+          "reason": "기상청 특보 수치와 '특보 시 야외 코트에 나가지 않음' 단락, Tennis Ireland 조언 요약 문장이 같은 시리즈 B 그룹 다섯 글(월간 점검·파트너 드릴·연습 루틴·압박 상황·기록법)에 거의 같은 문장으로 반복되어 글마다 새로 얻는 정보가 줄어듭니다.",
+          "fix": "이 글의 각도(예: 기록 중 바람이 세질 때 기록지에 적을 것)에 맞춰 단락을 한두 문장으로 줄이고 상세 기준은 출발 전 체크리스트 글로 내부 링크하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "1단계와 '다음 달에도 바꾸지 않을 것'",
+          "reason": "같은 글 안에서 기상청 강풍주의보·경보 수치 문장이 두 번 거의 그대로 반복됩니다.",
+          "fix": "1단계에서는 '특보로 쉰 날을 센다'만 남기고 수치는 한 곳에만 두세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kma-forecast03",
+          "url": "https://www.weather.go.kr/kma/biz/forecast03.jsp",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍주의보·경보 육상·산지 기준 수치(같은 표)"
+          ]
+        },
+        {
+          "id": "kma-strong-wind",
+          "url": "https://www.weather.go.kr/w/hazard/safety-guide/strong-wind.do",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍 발생 시 행동요령 첫 문장 '야외활동을 자제'와 13개 항목(날아오는 물건·낙하물 위험 장소 접근 금지 포함), 원문 오탈자 두 곳(떨3어진, 시·군?구청)"
+          ]
+        },
+        {
+          "id": "tennis-ireland-wind",
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-playing-in-the-wind",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2025-10-17, Peter Farrell 시리즈: 뒷바람(길게)·맞바람(짧게/네트)·옆바람(사이드) 위험과 조정, 맞바람에서 슬라이스 서브·드롭샷, 옆바람에서 트램라인 쪽 여유·슬라이스 서브, '가장 잘 적응하는 쪽이 이길 가능성'"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "강",
+        "풍",
+        " ",
+        "행",
+        "동",
+        "요",
+        "령",
+        "은",
+        " ",
+        "목",
+        "록",
+        "을",
+        " ",
+        "일",
+        "부",
+        "만",
+        " ",
+        "옮",
+        "기",
+        "지",
+        " ",
+        "않",
+        "고",
+        " ",
+        "전",
+        "문",
+        " ",
+        "확",
+        "인",
+        "을",
+        " ",
+        "안",
+        "내",
+        "하",
+        "는",
+        " ",
+        "링",
+        "크",
+        "로",
+        " ",
+        "처",
+        "리",
+        " ",
+        "—",
+        " ",
+        "좁",
+        "힌",
+        " ",
+        "목",
+        "록",
+        " ",
+        "아",
+        "님",
+        "."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T21:24:52+09:00"
+    },
+    {
+      "route": "/blog/tennis-windy-court-adjustment-partner-drill",
+      "contentHash": "ee2f42b470e66ad36798d4ae2395cb40cb82908ab52f6259f8b467c1128cc936",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "치는 사람과 세는 사람의 역할 분담, 공 10개 라운드, 기준 라운드를 먼저 두는 구성이 편집부 설계로 표시되어 있고 실제로 따라 하기 쉽습니다.",
+        "라운드별 조정이 Tennis Ireland 방향별 조언과 일치하며, ITF 19조 사례 1과 25조(b) 설명이 정확합니다.",
+        "연습 드릴 생성기가 목표·난이도·파트너 유무로 20~60분 세션을 만들고 바람을 반영하지 않는다는 설명이 practice-drill-generator/page.tsx와 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'기록보다 먼저 확인할 것'/'멈출 때' 날씨 단락",
+          "reason": "기상청 특보 수치와 '특보 시 야외 코트에 나가지 않음' 단락, Tennis Ireland 조언 요약 문장이 같은 시리즈 B 그룹 다섯 글(월간 점검·파트너 드릴·연습 루틴·압박 상황·기록법)에 거의 같은 문장으로 반복되어 글마다 새로 얻는 정보가 줄어듭니다.",
+          "fix": "이 글의 각도(예: 기록 중 바람이 세질 때 기록지에 적을 것)에 맞춰 단락을 한두 문장으로 줄이고 상세 기준은 출발 전 체크리스트 글로 내부 링크하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "tennis-ireland-wind",
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-playing-in-the-wind",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2025-10-17, Peter Farrell 시리즈: 뒷바람(길게)·맞바람(짧게/네트)·옆바람(사이드) 위험과 조정, 맞바람에서 슬라이스 서브·드롭샷, 옆바람에서 트램라인 쪽 여유·슬라이스 서브, '가장 잘 적응하는 쪽이 이길 가능성'"
+          ]
+        },
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "규칙 9조 토스 선택 (a)(b)(c), 10조 홀수 게임·타이브레이크 6포인트마다 코트 교대, 19조 사례 1 토스 잡기 폴트 아님, 23조 사례 1 첫 서브부터 다시, 24조(g), 25조(b), 26조 본문·사례 2·4, 29조(a) 25초·90초·120초와 첫 게임·타이브레이크 연속 진행, 29조(c) 회복 시간 없음, 29조(e) 워밍업 최대 5분, 부록 VII 경기 중지·중단과 사례 8"
+          ]
+        },
+        {
+          "id": "kma-forecast03",
+          "url": "https://www.weather.go.kr/kma/biz/forecast03.jsp",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍주의보·경보 육상·산지 기준 수치(같은 표)"
+          ]
+        },
+        {
+          "id": "kma-strong-wind",
+          "url": "https://www.weather.go.kr/w/hazard/safety-guide/strong-wind.do",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍 발생 시 행동요령 첫 문장 '야외활동을 자제'와 13개 항목(날아오는 물건·낙하물 위험 장소 접근 금지 포함), 원문 오탈자 두 곳(떨3어진, 시·군?구청)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "4",
+        "라",
+        "운",
+        "드",
+        " ",
+        "'",
+        "라",
+        "인",
+        "보",
+        "다",
+        " ",
+        "안",
+        "쪽",
+        " ",
+        "겨",
+        "냥",
+        "'",
+        "은",
+        " ",
+        "T",
+        "e",
+        "n",
+        "n",
+        "i",
+        "s",
+        " ",
+        "I",
+        "r",
+        "e",
+        "l",
+        "a",
+        "n",
+        "d",
+        "의",
+        " ",
+        "'",
+        "여",
+        "유",
+        "를",
+        " ",
+        "더",
+        " ",
+        "두",
+        "라",
+        "'",
+        "를",
+        " ",
+        "풀",
+        "어",
+        " ",
+        "쓴",
+        " ",
+        "것",
+        "으",
+        "로",
+        " ",
+        "수",
+        "용",
+        "."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T21:24:52+09:00"
+    },
+    {
+      "route": "/blog/tennis-windy-court-adjustment-practice-routine",
+      "contentHash": "34e4a91ff3c4328a100c3623337cce822ff6fef6113fd32695680a7a64650fcc",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "20분을 다섯 구간으로 나눈 표가 시간·할 일·근거 열을 갖춰 바로 쓸 수 있고, 20분에 근거가 없음을 FAQ에서 밝혔습니다.",
+        "맞바람 구간의 드롭샷, 옆바람 구간의 슬라이스 서브 배치가 Tennis Ireland 원문의 위치와 일치합니다.",
+        "코트 환경 적합도 체크와 연습 드릴 생성기 설명이 각 page.tsx 코드와 일치하며 도구가 결정을 대신하지 않는다고 적었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'기록보다 먼저 확인할 것'/'멈출 때' 날씨 단락",
+          "reason": "기상청 특보 수치와 '특보 시 야외 코트에 나가지 않음' 단락, Tennis Ireland 조언 요약 문장이 같은 시리즈 B 그룹 다섯 글(월간 점검·파트너 드릴·연습 루틴·압박 상황·기록법)에 거의 같은 문장으로 반복되어 글마다 새로 얻는 정보가 줄어듭니다.",
+          "fix": "이 글의 각도(예: 기록 중 바람이 세질 때 기록지에 적을 것)에 맞춰 단락을 한두 문장으로 줄이고 상세 기준은 출발 전 체크리스트 글로 내부 링크하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "tennis-ireland-wind",
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-playing-in-the-wind",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2025-10-17, Peter Farrell 시리즈: 뒷바람(길게)·맞바람(짧게/네트)·옆바람(사이드) 위험과 조정, 맞바람에서 슬라이스 서브·드롭샷, 옆바람에서 트램라인 쪽 여유·슬라이스 서브, '가장 잘 적응하는 쪽이 이길 가능성'"
+          ]
+        },
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "규칙 9조 토스 선택 (a)(b)(c), 10조 홀수 게임·타이브레이크 6포인트마다 코트 교대, 19조 사례 1 토스 잡기 폴트 아님, 23조 사례 1 첫 서브부터 다시, 24조(g), 25조(b), 26조 본문·사례 2·4, 29조(a) 25초·90초·120초와 첫 게임·타이브레이크 연속 진행, 29조(c) 회복 시간 없음, 29조(e) 워밍업 최대 5분, 부록 VII 경기 중지·중단과 사례 8"
+          ]
+        },
+        {
+          "id": "kma-forecast03",
+          "url": "https://www.weather.go.kr/kma/biz/forecast03.jsp",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍주의보·경보 육상·산지 기준 수치(같은 표)"
+          ]
+        },
+        {
+          "id": "kma-strong-wind",
+          "url": "https://www.weather.go.kr/w/hazard/safety-guide/strong-wind.do",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍 발생 시 행동요령 첫 문장 '야외활동을 자제'와 13개 항목(날아오는 물건·낙하물 위험 장소 접근 금지 포함), 원문 오탈자 두 곳(떨3어진, 시·군?구청)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내",
+        "부",
+        " ",
+        "링",
+        "크",
+        " ",
+        "4",
+        "개",
+        " ",
+        "존",
+        "재",
+        "."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T21:24:52+09:00"
+    },
+    {
+      "route": "/blog/tennis-windy-court-adjustment-pressure-situation",
+      "contentHash": "1c0986998e1c72c65a9cbca137ce5932785aa977a159b06cb6852435d18efb91",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "25초·90초·120초와 29조(c) 회복 시간 없음을 근거로 계획은 코트 체인지 90초에 세우라는 각도가 압박 상황 글로서 분명합니다.",
+        "부록 VII 사례 8(바람에 되돌아간 공을 치려다 방해받으면 체어 엄파이어가 고의 여부 판단)을 정확히 인용했습니다.",
+        "엔드별 한 줄 계획 표가 Tennis Ireland 조언에서 하나만 고르게 해 실전에서 쓰기 쉽고, 점수 보장이 없다고 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'규칙이 허락하는 선택 세 가지' 표 아래 문장",
+          "reason": "'세 번째 경우(23조 사례 1)는 심판이 있는 경기에서 렛이 선언될 때의 규칙'이라고 적었지만 ITF 2026 규칙 23조 사례 1은 심판 유무로 범위를 한정하지 않습니다.",
+          "fix": "'렛이 선언되면 첫 서브부터 다시 한다는 것이 규칙이며, 심판 없는 경기에서 누가 렛을 부를지는 대회·클럽 방식을 따르세요'로 고치세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'기록보다 먼저 확인할 것'/'멈출 때' 날씨 단락",
+          "reason": "기상청 특보 수치와 '특보 시 야외 코트에 나가지 않음' 단락, Tennis Ireland 조언 요약 문장이 같은 시리즈 B 그룹 다섯 글(월간 점검·파트너 드릴·연습 루틴·압박 상황·기록법)에 거의 같은 문장으로 반복되어 글마다 새로 얻는 정보가 줄어듭니다.",
+          "fix": "이 글의 각도(예: 기록 중 바람이 세질 때 기록지에 적을 것)에 맞춰 단락을 한두 문장으로 줄이고 상세 기준은 출발 전 체크리스트 글로 내부 링크하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "규칙 9조 토스 선택 (a)(b)(c), 10조 홀수 게임·타이브레이크 6포인트마다 코트 교대, 19조 사례 1 토스 잡기 폴트 아님, 23조 사례 1 첫 서브부터 다시, 24조(g), 25조(b), 26조 본문·사례 2·4, 29조(a) 25초·90초·120초와 첫 게임·타이브레이크 연속 진행, 29조(c) 회복 시간 없음, 29조(e) 워밍업 최대 5분, 부록 VII 경기 중지·중단과 사례 8"
+          ]
+        },
+        {
+          "id": "tennis-ireland-wind",
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-playing-in-the-wind",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2025-10-17, Peter Farrell 시리즈: 뒷바람(길게)·맞바람(짧게/네트)·옆바람(사이드) 위험과 조정, 맞바람에서 슬라이스 서브·드롭샷, 옆바람에서 트램라인 쪽 여유·슬라이스 서브, '가장 잘 적응하는 쪽이 이길 가능성'"
+          ]
+        },
+        {
+          "id": "kma-forecast03",
+          "url": "https://www.weather.go.kr/kma/biz/forecast03.jsp",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍주의보·경보 육상·산지 기준 수치(같은 표)"
+          ]
+        },
+        {
+          "id": "kma-strong-wind",
+          "url": "https://www.weather.go.kr/w/hazard/safety-guide/strong-wind.do",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍 발생 시 행동요령 첫 문장 '야외활동을 자제'와 13개 항목(날아오는 물건·낙하물 위험 장소 접근 금지 포함), 원문 오탈자 두 곳(떨3어진, 시·군?구청)"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T21:24:52+09:00"
+    },
+    {
+      "route": "/blog/tennis-windy-court-adjustment-record-metrics",
+      "contentHash": "2ac8c96683cd1d40851eba8fc6e66057277001b166b3a7d47423b13c53765f81",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "세트가 아니라 엔드(코트 방향) 기준 기록표로 단세트·3세트·프로 세트 경기를 같은 양식으로 비교할 수 있게 했습니다.",
+        "목표 숫자·평균을 제시하지 않고, 출처 없는 풍속 앱 값 대신 기상청 예보·특보처럼 출처가 있는 정보만 적으라고 해 가짜 정밀성을 피했습니다.",
+        "경기 기록장이 날짜·상대·코트·세트별 게임 수·메모를 이 브라우저에 저장한다는 설명이 match-recorder 코드와 src/lib/match-records.ts(safe-storage)와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'기록보다 먼저 확인할 것'/'멈출 때' 날씨 단락",
+          "reason": "기상청 특보 수치와 '특보 시 야외 코트에 나가지 않음' 단락, Tennis Ireland 조언 요약 문장이 같은 시리즈 B 그룹 다섯 글(월간 점검·파트너 드릴·연습 루틴·압박 상황·기록법)에 거의 같은 문장으로 반복되어 글마다 새로 얻는 정보가 줄어듭니다.",
+          "fix": "이 글의 각도(예: 기록 중 바람이 세질 때 기록지에 적을 것)에 맞춰 단락을 한두 문장으로 줄이고 상세 기준은 출발 전 체크리스트 글로 내부 링크하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "tennis-ireland-wind",
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-playing-in-the-wind",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "2025-10-17, Peter Farrell 시리즈: 뒷바람(길게)·맞바람(짧게/네트)·옆바람(사이드) 위험과 조정, 맞바람에서 슬라이스 서브·드롭샷, 옆바람에서 트램라인 쪽 여유·슬라이스 서브, '가장 잘 적응하는 쪽이 이길 가능성'"
+          ]
+        },
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "규칙 9조 토스 선택 (a)(b)(c), 10조 홀수 게임·타이브레이크 6포인트마다 코트 교대, 19조 사례 1 토스 잡기 폴트 아님, 23조 사례 1 첫 서브부터 다시, 24조(g), 25조(b), 26조 본문·사례 2·4, 29조(a) 25초·90초·120초와 첫 게임·타이브레이크 연속 진행, 29조(c) 회복 시간 없음, 29조(e) 워밍업 최대 5분, 부록 VII 경기 중지·중단과 사례 8"
+          ]
+        },
+        {
+          "id": "kma-forecast03",
+          "url": "https://www.weather.go.kr/kma/biz/forecast03.jsp",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍주의보·경보 육상·산지 기준 수치(같은 표)"
+          ]
+        },
+        {
+          "id": "kma-strong-wind",
+          "url": "https://www.weather.go.kr/w/hazard/safety-guide/strong-wind.do",
+          "official": true,
+          "checkedAt": "2026-12-28T21:24:52+09:00",
+          "claims": [
+            "강풍 발생 시 행동요령 첫 문장 '야외활동을 자제'와 13개 항목(날아오는 물건·낙하물 위험 장소 접근 금지 포함), 원문 오탈자 두 곳(떨3어진, 시·군?구청)"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T21:24:52+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-28T21:24:52+09:00",
+  "postReviewEdits": []
+}
