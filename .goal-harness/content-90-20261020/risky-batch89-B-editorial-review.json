@@ -1,0 +1,421 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-28T20:28:35+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "재검토(수정 후) 9개 경로: /blog/tennis-tournament-day-routine-{match-application, partner-drill, beginner-checklist, common-mistakes, comparison-guide, equipment-setup, practice-routine, record-metrics, monthly-review} — repo /home/claude/tennis_friends, branch content/risky-batch-89 작업 트리(src/data/blog-content/part10-scheduled-300.ts 키 항목, src/data/blog-posts.js 메타데이터). proposal-FIX.json의 newValue가 작업 트리와 모두 일치함을 확인했고, blog-content/index.ts에서 뒤 파트가 이 키를 덮어쓰지 않음을 확인했습니다. 연결된 유틸리티(doubles-positioning-simulator, warmup-routine-builder, hydration-planner, matchday-packing-checklist, match-recorder, string-replacement-reminder, shoe-wear-tracker, tennis-goal-streak-tracker, tournament-schedule) 코드·메타를 읽었습니다.",
+  "sourceAccess": "WebFetch로 직접 다시 열었으나 모두 저장본으로 응답: ITF 2026 Rules of Tennis PDF(저장본, 2026-12-27 14:14 UTC 수집; 규칙 3·4 사례 4·5·10·14·15·29(a)~(e)·30·부록 VI 쇼트 세트·매치 타이브레이크 주석·노애드·노렛), USTA The Code 2015 PDF(저장본, 항목 3·4·5·6·7·17·31), USTA Friend at Court 2026(저장본, 전체 120,000자 중 두 구간 모두 읽음 — The Code는 항목 제목만 있고 본문 없음), USTA 10-minute warm-up(저장본 2026-12-27 19:52 UTC), NHS How to warm up(저장본 2026-12-27 23:44 UTC, 사전 상담 목록 원문 확인), NHS Sprains and strains(저장본 2026-12-27 21:23 UTC, 목록·각주 단어 단위 대조), 질병관리청 온열질환 보도(작성 2024-06-11·최종수정 06-12, 저장본으로 판단), AHA Warm Up Cool Down(저장본, 일시 불명), HEAD stringing(저장본), Wilson restring(저장본, 일시 불명), AAOS OrthoInfo athletic shoes(저장본 2026-12-28 08:59 UTC), KATO openList(일시 불명). 열지 못한 출처 없음. 라이브 응답은 하나도 없었으므로 모든 대조는 위 저장본 기준입니다.",
+  "items": [
+    {
+      "route": "/blog/tennis-tournament-day-routine-monthly-review",
+      "contentHash": "618e9dda35aa71c9ca8d6757433a294a05b1114304a74e96caaa31350d86b220",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 111·999 목록이 원문 항목을 빠짐없이 옮겼고, 1차 검토에서 빠졌던 각주(111 온라인·긴급치료센터, 뼈가 부러졌을 수 있어 X선 필요, A&E에 직접 운전하지 말고 다른 사람이 운전하거나 999로 구급차, 복용 약 지참)가 원문대로 들어갔습니다. 111을 119로 대응시키던 주석도 '999 상황이라면 한국에서는 119'로 좁혀 정확해졌습니다.",
+        "같은 경기 방식끼리 묶기 → 규칙 시간 안에서 루틴 확인 → 반복 표 → 하나만 고르고 확인 칸 정하기라는 4단계가 기록표 편과 겹치지 않고 월 단위 회고로 분명히 구별됩니다.",
+        "목표 달성 스트릭 가이드를 '기록 저장 기능 없음'으로 소개한 문장이 도구 메타 설명과 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "자주 묻는 질문 – 통증 메모가 두 달 연속 나왔어요",
+          "reason": "FAQ 요약이 GP 기준과 일부 111 기준('매우 아프거나 체중을 실을 수 없는 경우 등')만 적고 999 기준(뚝 소리, 모양 변형, 감각 이상, 피부색 변화)은 언급하지 않습니다. '본문의 목록 전체를 확인하세요'로 안내해 거부 사유는 아니지만, FAQ만 읽는 독자에게 응급 기준이 빠집니다.",
+          "fix": "FAQ 끝에 '뚝 소리, 모양 변형, 감각 이상, 피부색 변화가 있으면 999(한국은 119) 대상'이라는 한 문장을 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "통증 메모가 있다면",
+          "reason": "기록표 편과 같은 NHS 블록을 그대로 반복합니다.",
+          "fix": "한 편에만 전문을 두고 링크로 연결하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "통증 메모… 편집부 주",
+          "reason": "111 단계 상황에서 한국 독자가 어디로 가야 하는지 안내가 없습니다.",
+          "fix": "출처가 있는 한국 공식 안내를 열어 확인한 범위에서 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "4단계",
+          "reason": "'가장 자주 나온 것 하나'를 고르는 기준 외에 횟수가 같을 때의 선택 기준이 없습니다.",
+          "fix": "동률이면 기록표에서 확인하기 쉬운 칸의 항목을 먼저 고르는 식의 편집부 기준을 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "3단계 표",
+          "reason": "'반복 여부' 칸에 '몸 문제로 따로'가 섞여 열 의미가 흐려집니다.",
+          "fix": "몸 문제는 별도 열이나 표 아래 주석으로 분리하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "GP·111·999 목록 전 항목과 각주(2024-04-23 검토)"
+          ]
+        },
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "규칙 29(a)·(c)·(e), 부록 VI 대체 방식"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T20:21:08+09:00"
+    },
+    {
+      "route": "/blog/tennis-tournament-day-routine-partner-drill",
+      "contentHash": "cc5fb75c967fea540b0e01c70f7a1c0aeaed4875609eea10bcb86f8739f728e7",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 거부 사유 두 가지가 모두 고쳐졌습니다. '첫 대화는 세 번째 게임이 끝난 체인지오버(최대 90초)'는 규칙 10(1·3·이후 홀수 게임 뒤 교대)과 29(a)(세트 첫 게임 뒤 무휴식)에 맞습니다.",
+        "도구 링크가 /utility/doubles-positioning-simulator로 바뀌었고, '서브·리턴·로브 상황에서 두 사람이 어디를 맡을지 표로 정리한 읽기 자료, 움직이는 시뮬레이션이나 계산 기능 없음'이라는 설명이 그 페이지의 layout 메타와 본문 문구(상황별 시작 위치 표, '움직이는 시뮬레이션이나 계산 기능은 없고')와 일치합니다.",
+        "규칙 14·15 설명에 부록 VI 주석(매치 타이브레이크 전 팀 안 서브·리시브 순서 변경 가능)이 본문·표·FAQ·highlight에 일관되게 들어갔습니다.",
+        "USTA 10분 워밍업(샷 열 가지 1분씩, Switch 4회 포함)의 순서와 분 배분이 원문과 맞고, 얹은 확인 사항은 편집부 제안으로 구분했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "둘이 하는 10분 드릴",
+          "reason": "USTA 10분 워밍업 순서 설명이 같은 시리즈 연습 루틴 편과 거의 같은 문장으로 반복돼, 복식 전용으로 더해진 부분(콜 연습·리턴 위치)만큼만 새 정보입니다.",
+          "fix": "순서 설명은 연습 루틴 편 링크로 줄이고, 복식에서만 필요한 확인(가운데 공 콜, 로브 처리 약속)을 한두 줄 더 구체화하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "경기 전에 정할 다섯 가지 표 4·5번",
+          "reason": "4·5번의 '언제 다시 정할 수 있나' 칸이 규칙 시간과 편집부 제안을 '+'로 섞어 적어, 무엇이 규칙이고 무엇이 약속인지 칸만 보고는 구분하기 어렵습니다.",
+          "fix": "근거 칸을 '규칙: 29(a) 25초 / 약속: 편집부 제안'처럼 두 부분으로 나눠 적으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "1·2번을 세트별로 미리 맞추는 말",
+          "reason": "따옴표 예문 두 개가 한 문장에 길게 이어져 읽는 흐름이 끊깁니다.",
+          "fix": "예문을 짧은 목록 두 줄로 분리하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "규칙 14·15: 세트 첫 게임·두 번째 게임 전 서버·첫 리시버 결정, 세트 끝까지 순환",
+            "규칙 10: 홀수 게임 뒤 교대(2게임 뒤 교대 없음)",
+            "규칙 29(a): 25초, 90초, 세트 첫 게임 뒤·타이브레이크 중 무휴식, 29(e) 워밍업 최대 5분",
+            "부록 VI 주석: 매치 타이브레이크 전 복식 팀 안 순서 변경 가능"
+          ]
+        },
+        {
+          "id": "usta-10min",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--the-10-minute-warm-up.html",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "Ten shots, one minute each: mini-tennis → baseline middle → down the line → switch → crosscourt → switch → groundstrokes to volley → switch → serve, return, next shot → switch (2021-01-26 게시)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "/utility/doubles-positioning-simulator/page.tsx·layout.tsx를 직접 읽어 링크 설명을 확인했습니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T20:21:08+09:00"
+    },
+    {
+      "route": "/blog/tennis-tournament-day-routine-practice-routine",
+      "contentHash": "54202d1bde493904d3ce0d89501ff2f9a89c685c11f52471cf0eb525e44b6726",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 거부 사유였던 NHS 사전 상담 목록이 본문 목록과 FAQ 3번 모두에 원문 네 항목, 원문 순서(체력 수준에 맞는지 모름 / 건강 문제·부상·증상·몸이 좋지 않음·최근 심장마비나 수술 같은 건강상의 일 / 그 밖의 건강 걱정 / 임신 중이거나 최근 출산) 그대로 옮겨졌고, '해 보기 전에'라는 시점, '통증이 느껴지거나 몸이 좋지 않아지면 즉시 멈춤', '증상이 걱정되거나 사라지지 않으면 111' 문장(영문 원문 병기)까지 들어가 상담 기준이 좁아지지 않았습니다. 항목 안의 '또는' 연결(부상, 증상, 몸이 좋지 않음, 최근 건강상의 일)도 하나도 빠지지 않았습니다.",
+        "111이 영국 번호라는 점과 한국에서는 의료기관·응급 시 119라는 안내를 '편집부 참고'로 원문과 분리해 표시했습니다.",
+        "FAQ '10분밖에 없을 때는'이 본문 10분 판(몸 풀기 6분 + 미니 테니스·가운데 랠리 2분 + 서브·짧은 포인트 2분)과 일치하고, faq 배열과 본문 <details> 세 개가 글자 단위로 같습니다(스크래치 스크립트로 확인).",
+        "NHS 기본 워밍업의 동작별 시간·횟수(제자리 걷기 3분, 발뒤꿈치 60초 60회, 무릎 들기 30초 30회, 어깨 돌리기 10회 2세트, 무릎 굽히기 10회·10cm 이내, 최소 6분·필요하면 더 길게), USTA 10분 워밍업 순서, ITF 29(e) 워밍업 최대 5분(주최 측이 달리 정할 수 있음)이 원문과 맞습니다.",
+        "마지막 4분이 '첫 서브 듀스·애드 각 3개, 세컨드 서브 각 2개, 2점짜리 포인트 3번'처럼 구체화되고 편집부 제안으로 표시돼, 1차 검토의 깊이 감점 사유가 해소됐습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "이 20분이 하지 않는 것 – 워밍업 루틴 빌더 설명",
+          "reason": "'동작과 순서는 도구가 정하고(같은 설정이라도 일부 순서는 무작위로 바뀜)'는 무작위가 순서에만 영향을 주는 것처럼 읽힙니다. generateRoutine은 같은 점수 동작을 무작위로 섞은 뒤 남은 시간에 맞춰 앞에서부터 고르므로, 같은 설정에서도 고르는 동작 자체가 바뀝니다(스크래치 실행: 144개 설정 조합 중 89개에서 300회 실행 시 선택 동작 구성이 달라짐). 20분·일부 설정에서는 10가지를 모두 고르기도 해 '몇 개'도 넓게 맞습니다.",
+          "fix": "괄호를 '(같은 설정이라도 점수가 같은 동작은 무작위로 섞여, 고르는 동작과 순서가 달라질 수 있음)'으로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "6~16분: 익숙한 샷이 나오는지만 확인 / 20분 배분표",
+          "reason": "6~16분 구간(USTA 10분 워밍업)과 16~20분 짧은 포인트는 상대가 있어야 할 수 있는데, 혼자 코트를 쓰는 경우 무엇으로 대신할지가 없습니다. 대회 전날 혼자 연습하는 동호인에게는 표의 절반을 쓸 수 없습니다.",
+          "fix": "'혼자라면 서브 연습과 섀도 스윙으로 대신한다' 같은 한두 줄 대안을 편집부 제안으로 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "시간이 더 짧을 때의 10분 판 / 이 20분이 하지 않는 것",
+          "reason": "이 20분을 경기 몇 시간 전에 할지, 전날에 했다면 당일에는 무엇을 다시 해야 하는지(예: 당일에도 NHS 6분 루틴은 경기 직전에 다시)가 없어, 시간 배분은 있지만 대회 일정과의 연결이 얕습니다.",
+          "fix": "'전날 했더라도 당일 경기 직전에 0~6분 루틴은 다시 한다(편집부 제안)'처럼 시점 한 줄을 넣으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "6~16분 단락 / 20분 배분표 6~16분 행",
+          "reason": "USTA 원문 표현대로 '샷 열 가지 1분씩'이라고 적지만 바로 뒤에 나열한 것은 여섯 가지이고 나머지 네 번은 '역할 바꾸기'(Switch)라, 독자가 열 가지를 세다가 맞지 않아 혼란스럽습니다. 또 10분 판의 '6~8분' 줄은 편집부 배분인데 표시가 없습니다.",
+          "fix": "'샷 여섯 가지와 역할 바꾸기 네 번, 모두 1분씩(USTA는 열 단계를 Ten shots로 부름)'처럼 풀어 쓰고, 6~8분 줄에도 '(편집부 제안)'을 붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-warmup",
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "official": true,
+          "checkedAt": "2026-12-28T20:27:54+09:00",
+          "claims": [
+            "사전 상담 목록 4항목 원문 순서와 리드 문장 'Get advice from a healthcare professional (such as a GP) before trying them if:'",
+            "'Stop the exercise immediately if you feel any pain or become unwell.'",
+            "'If you are concerned about any symptoms, or they do not go away, get help from 111 online or call 111 for advice.'",
+            "최소 6분·필요하면 더 길게, 동작별 시간·횟수, 무릎 굽히기 10cm 이내",
+            "Page last reviewed: 24 June 2026"
+          ]
+        },
+        {
+          "id": "usta-10min",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--the-10-minute-warm-up.html",
+          "official": true,
+          "checkedAt": "2026-12-28T20:27:54+09:00",
+          "claims": [
+            "'Ten shots, one minute each': Mini-tennis → Baseline, up the middle → Down the line → Switch → Crosscourt → Switch → Groundstrokes to volley → Switch → Serve, return, next shot → Switch (2021-01-26 게시)"
+          ]
+        },
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:27:54+09:00",
+          "claims": [
+            "규칙 29(e): 워밍업 최대 5분, 주최 측이 달리 정할 수 있음",
+            "부록 VI: 노애드(듀스에서 결정 포인트), 7점·10점 매치 타이브레이크가 마지막 세트를 대신"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "작업 트리의 content·faq가 proposal-FIX2.json의 newValue와 정확히 같음을 스크래치 스크립트로 확인했고, 이 키는 다른 blog-content 파트에 없습니다. blog-posts.js updatedAt은 2026-12-28T20:23:44+09:00으로 갱신됐습니다.",
+        "내부 링크 /blog/tennis-tournament-day-routine-partner-drill(part10·blog-posts.js에 존재)과 /utility/warmup-routine-builder(page.tsx·layout.tsx 존재)를 확인했습니다.",
+        "워밍업 루틴 빌더: 시간 선택지 5·10·15·20분, 경기 유형·컨디션·집중 부위 네 가지를 모두 골라야 결과가 나옴, 미리 정한 10가지 동작, 점수순 정렬·동점 무작위, 조깅 맨 앞, 합계가 선택 시간과 같음(144개 조합 전부 확인), '입력값과 결과는 저장하지 않습니다' 문구와 safe-storage 미사용이 본문 설명('개인 맞춤 처방이 아니라 편집 규칙으로 만든 예시')과 맞습니다. 무작위가 선택에도 영향을 주는 점만 위 감점으로 남겼습니다.",
+        "article-summary 상자 글자색 #134e4a / 배경 #ecfeff(다크 #ccfbf1)로 대비 충분합니다. 표에는 caption과 scope가 있습니다.",
+        "시리즈 안 구별: 대회 전 따로 쓰는 20분(코트 위 5분 이전)의 시간 배분만 다뤄 파트너 드릴 편·경기 적용 편과 겹치지 않습니다. USTA 10분 워밍업 설명은 파트너 드릴 편과 겹치나 이 글이 원래 자리입니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T20:28:35+09:00"
+    },
+    {
+      "route": "/blog/tennis-tournament-day-routine-pressure-situation",
+      "contentHash": "5e9b9833ba2164fc6091b936a08445cfb83041f8e5d533a04c247c400adf8046",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "'결승이라고 시간이 늘지 않는다'를 규칙 29(a)(c)로 정확히 받치고, 평소 루틴/줄인 루틴을 시간 칸별 표로 나눠 실전 적용이 쉽습니다.",
+        "NHS 스트레스 호흡법(배 깊숙이 억지로 밀지 않기, 코로 들이쉬고 입으로 내쉬기, 1~5 세기, 최소 5분, 매일 일과로)을 원문대로 옮기고, 25초 안에는 그대로 할 수 없다는 한계를 분명히 했습니다.",
+        "호흡법이 경기력을 높인다고 약속하지 않고, 일상까지 이어지는 불안은 전문가 상담을 권해 과장이 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "결승 전에 정해 둘 세 가지",
+          "reason": "세 가지가 다른 편(체인지오버·기록표)과 비슷해 '압박 상황'에서만 필요한 준비(예: 상대가 시간을 끌 때, 관중이 있을 때)가 없습니다.",
+          "fix": "압박 상황 특유의 예시를 하나 더하세요(출처가 없으면 편집부 의견으로 표시)."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "시간 칸별 루틴 표 전반",
+          "reason": "줄인 루틴을 왜 그 순서로 줄이는지의 근거가 편집부 원칙 한 줄뿐이고, 타이브레이크(무휴식) 상황 대처가 '숨 한 번'으로 짧습니다.",
+          "fix": "타이브레이크 6포인트 교대 상황의 구체적 루틴 예시를 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "긴 호흡 연습은 경기 밖에서",
+          "reason": "NHS 절차를 한 문단에 나열해 단계가 구분되지 않습니다.",
+          "fix": "번호 목록으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목·도입",
+          "reason": "'결승처럼 긴장되는 경기'를 내세우지만 본문 대부분이 규칙 시간표라 긴장 대처를 기대한 독자 의도와 일부 어긋납니다.",
+          "fix": "도입에 '시간 안에 끝내는 루틴'이 이 글의 범위임을 더 앞에 밝히거나 제목을 조정하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:02:00+09:00",
+          "claims": [
+            "규칙 29(a) 25·90·120초, 세트 첫 게임 뒤·타이브레이크 무휴식",
+            "29(c) 회복 추가 시간 없음"
+          ]
+        },
+        {
+          "id": "nhs-breathing",
+          "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress",
+          "official": true,
+          "checkedAt": "2026-12-28T20:05:00+09:00",
+          "claims": [
+            "자세 3가지, 배 깊숙이 억지로 밀지 않기, 코로 들이쉬고 입으로, 1~5 세기·처음엔 5까지 못 갈 수 있음, 최소 5분, 매일 일과로 할 때 가장 도움, 스트레스·불안·공황용, 2026-06-12 검토"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "/utility/tiebreak-pressure-simulator: '7점 타이브레이크 7가지 점수 상황, 선택지, 사이트 편집 기준 해설'이 layout 설명·코드와 일치합니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T20:05:55+09:00"
+    },
+    {
+      "route": "/blog/tennis-tournament-day-routine-record-metrics",
+      "contentHash": "4f6b3e5319bf0bc22e09470a1c9709d291c2e31bb2c3321e15ed179c9e27f760",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "NHS 111·999 목록이 원문 항목을 빠짐없이 옮겼고, 1차 검토에서 빠졌던 각주(111 온라인·긴급치료센터, 뼈가 부러졌을 수 있어 X선 필요, A&E에 직접 운전하지 말고 다른 사람이 운전하거나 999로 구급차, 복용 약 지참)가 원문대로 들어갔습니다. 111을 119로 대응시키던 주석도 '999 상황이라면 한국에서는 119'로 좁혀 정확해졌습니다.",
+        "8칸 기록표가 칸마다 '적는 법'과 '두는 이유'를 나누고, 가상 예시임을 밝힌 한 경기 예시로 실제 채우는 모양을 보여 줍니다.",
+        "경기 기록장(match-recorder)이 날짜·상대·코트·세트별 게임 수·메모를 이 브라우저에 저장한다는 설명이 src/lib/match-records.ts의 safe-storage 사용과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "경기 방식 칸이 맨 앞에 있는 이유",
+          "reason": "숏세트를 '4게임을 먼저 따면(2게임 차) 세트를 가져가는' 방식으로만 적어, 부록 VI의 4-4(주관 단체 재량 3-3) 타이브레이크가 빠졌습니다. 이 경우 5-4로 끝나 '2게임 차'만으로는 틀린 설명이 됩니다.",
+          "fix": "'4게임 선취, 2게임 차, 4-4에서 타이브레이크(주관 단체 재량으로 3-3)'로 첫 출전 편과 같은 문장으로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "통증 메모가 있다면",
+          "reason": "같은 NHS 블록이 월간 회고 편과 글자 그대로 중복됩니다.",
+          "fix": "한 편에만 전문을 두고 다른 편은 핵심과 링크로 줄이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "통증 메모… 편집부 주",
+          "reason": "주석이 '999 상황이라면 119'만 적어, 독자가 가장 자주 해당할 111 단계(매우 아픔, 부기 증가, 체중을 실을 수 없음 등)에서 한국에서는 어디로 가야 하는지 안내가 없습니다. 출처에 없는 경로를 지어내지 않은 것은 맞지만, 독자 행동으로 이어지지 않습니다.",
+          "fix": "출처가 있는 한국 공식 안내(예: 응급의료포털·보건복지부의 응급/비응급 이용 안내)를 열어 확인한 범위에서 111 단계 대응을 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "어디에 적을까",
+          "reason": "경기 기록장에 없는 칸(도착→첫 경기, 흔들린 순간 등)을 메모란에 넣으라고만 해 실제 메모 한 줄 예가 없습니다.",
+          "fix": "위 예시 경기를 메모란 한 줄로 옮긴 예를 보여 주세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "8칸 기록표",
+          "reason": "'3분 안에 적을 수 있는'이라는 약속에 비해 칸 설명이 길어, 실제로 3분 안에 가능한지 독자가 판단하기 어렵습니다.",
+          "fix": "표 아래에 칸별 한 단어 약어 예를 두어 3분 작성이 가능함을 보여 주세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nhs-sprains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "GP·111·999 목록 전 항목과 각주(2024-04-23 검토, 다음 검토 2027-04-23)"
+          ]
+        },
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T20:19:00+09:00",
+          "claims": [
+            "규칙 29(a)·(e) 시간, 부록 VI 숏세트·노애드·매치 타이브레이크"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "NHS 페이지는 저장본(2026-12-27 21:23 UTC 수집)으로 응답했고, 목록·각주를 단어 단위로 대조했습니다. 'NHS 111에 바로 도움을 구하라'의 '바로'는 원문 'Urgent advice' 표제의 의미 범위 안이라 감점하지 않았습니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-28T20:21:08+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-28T20:28:35+09:00",
+  "postReviewEdits": []
+}
