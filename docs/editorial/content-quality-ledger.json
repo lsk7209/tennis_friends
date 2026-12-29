@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:25:06.425Z",
+  "updatedAt": "2026-12-29T00:45:15.644Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -63509,9 +63509,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 95 author A (executor); Risky batch 95 fix authors (executor)",
+      "readerQuestion": "새 복식 파트너와 첫 경기 전에 무엇을 말로 맞춰 두어야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "eb6fa6cd50c91028845023e64cdc660c0bb869552359f94950e0ea164cf2dc85",
@@ -63521,18 +63521,64 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "9618e01eb53c5fc5675fcfd2392f2d4537ebce4c4884fac1afd25282d30e626f",
-        "scores": {},
-        "score": null,
+        "contentHash": "0ef3a39da3494e4ee5aa8dc5d0cc15e13216ed78573ba2936c51d63cb841a2dc",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "Rule 14 복식 서브 순서",
+            "Rule 15 리시브 순서"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "The Code 6·9·14·31·34항"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/2026-pdfs/2026-friend-at-court.pdf",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "The Code 항목 번호·제목(6, 9, 14, 15, 31, 32, 34)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "강점·약점·서브 방향·포칭 계획 공유, 포인트마다 연결(격려·주먹 맞대기·미소·계획), 긴장되면 말하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:44:23+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-A-editorial-review.json",
+        "contentHash": "0ef3a39da3494e4ee5aa8dc5d0cc15e13216ed78573ba2936c51d63cb841a2dc"
       },
       "checks": [],
       "deployment": {
@@ -63546,7 +63592,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -63759,9 +63805,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 95 author B (executor); Risky batch 95 fix authors (executor)",
+      "readerQuestion": "한 달 동안의 복식 경기 기록으로 파트너와 무엇을 점검하고 다음 달에 무엇을 바꾸나요?",
       "differentiation": null,
       "before": {
         "contentHash": "2a7c78b6cfe2208fc397060cbdb8c4ea40aac896527c2b6e431e019d8b30076e",
@@ -63771,18 +63817,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6806548b9b4e1a7f2e63967b96a5d02a978ea73251f05439c4d520bf2eebf424",
-        "scores": {},
-        "score": null,
+        "contentHash": "dc2e24321b10d237f680ed51c6511ac3084bdd24ea5229d472c291310125b61d",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-doubles-communication-is-key",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "Doubles is a team game... 인용(2026-01-26)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "Rule 14·15, Rule 27 원칙·(c)·(e)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "파트너 콜 불일치 시 포인트 상대에게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "목표가 있는 대화"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:44:23+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json",
+        "contentHash": "dc2e24321b10d237f680ed51c6511ac3084bdd24ea5229d472c291310125b61d"
       },
       "checks": [],
       "deployment": {
@@ -63796,7 +63887,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -63809,9 +63900,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 95 author B (executor); Risky batch 95 fix authors (executor)",
+      "readerQuestion": "복식 파트너와 둘이서 소통 습관을 맞추려면 어떤 드릴을 어떻게 하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "cfb0734bc07441d1d7ed682500a80beb2ee6386d74aa4fe39957e7daa7f21cec",
@@ -63821,18 +63912,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "1cab41de9a2aeb27ef96df8dc820c7346d29c553a8fab7f8137360a6fe080217",
-        "scores": {},
-        "score": null,
+        "contentHash": "d18344a281101f5d867cbad09a224f4cd68976cafd6f97ee146272dd1e75ce13",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-doubles-communication-is-key",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "서브 예고 연습 포인트 인용(2026-01-26)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "신호 두 가지 이상, 첫 신호 서브 방향, 편 손/주먹 뜻, 손가락 세 개"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "공이 우리 쪽으로 올 때만 말하기, 고의 방해 C'mon 포인트 상실"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "Rule 26 사례 5"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:44:23+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json",
+        "contentHash": "d18344a281101f5d867cbad09a224f4cd68976cafd6f97ee146272dd1e75ce13"
       },
       "checks": [],
       "deployment": {
@@ -63846,7 +63982,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -63859,9 +63995,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 95 author B (executor); Risky batch 95 fix authors (executor)",
+      "readerQuestion": "복식 파트너와 말 맞추는 습관을 동호회 연습 20분 안에서 어떤 순서로 연습하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "14ea909bf9423bdd61c542c5839c0e10a68b7ffb858ee76d645518994bb0b315",
@@ -63871,18 +64007,64 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "75b1193674b8682e67637eeaa5cae206aa3cf83ff092bbe6feea6e1dd75021d6",
-        "scores": {},
-        "score": null,
+        "contentHash": "ea88dde07cfbc60f1811ca47cca3a3741bd8edb3d677be50353ecdc95dcd92ab",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "Rule 14·15 순서",
+            "Rule 29 25초·90초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "포인트 사이 대화에 목표(서브 방향·종류·네트 파트너 반응)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-doubles-communication-is-key",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "서버가 서브 방향을 알리는 연습 포인트로 습관 만들기(2026-01-26)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "파트너 콜이 갈리면 포인트는 상대에게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:44:23+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json",
+        "contentHash": "ea88dde07cfbc60f1811ca47cca3a3741bd8edb3d677be50353ecdc95dcd92ab"
       },
       "checks": [],
       "deployment": {
@@ -63896,7 +64078,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -63909,9 +64091,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 95 author B (executor); Risky batch 95 fix authors (executor)",
+      "readerQuestion": "복식 타이브레이크나 매치포인트에서 파트너와 25초 안에 무슨 말을 나누면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "a25167537fcab2b9f974fe867925996a2bcd2f7fc367eaac64507e784ce1bd0b",
@@ -63921,18 +64103,54 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "68fd9354726bd96263ac25e96d417d2a28751a16708faa9d74d36cefcb3de8c9",
-        "scores": {},
-        "score": null,
+        "contentHash": "33da013120ecdbb94463527b3d076e690a8d25b3c35b50ba87b5afa8d6ad5d09",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "Rule 5b, Rule 10, Rule 27(d), Rule 29"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "goal 문장, 편 손/주먹 신호"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "말할 수 있는 때, 고의 방해, 파트너 콜 불일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:44:23+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json",
+        "contentHash": "33da013120ecdbb94463527b3d076e690a8d25b3c35b50ba87b5afa8d6ad5d09"
       },
       "checks": [],
       "deployment": {
@@ -63946,7 +64164,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -63959,9 +64177,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 95 author B (executor); Risky batch 95 fix authors (executor)",
+      "readerQuestion": "복식 파트너와의 소통이 나아지는지 몇 주 동안 무엇을 적어서 확인하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "417ce862ba29767f1350c50d72d11f00408415267eb9aa2eed1dd1d94e582d64",
@@ -63971,18 +64189,54 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "377911d1b3abbf4664be86946b739300e2cdf4c8a5d645e0a85fd4aee548b396",
-        "scores": {},
-        "score": null,
+        "contentHash": "bf7fd8361a97a1a6067d7a43690ab8d04d032efb2806cd46dce57d8306fe1cbb",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "Rule 14·15·27 원칙"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "goal 문장, 두 가지 이상 신호, 편 손/주먹 뜻"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf",
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "If doubles partners disagree on a call, the point goes to the opponent. Do not replay the point."
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:44:23+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch95-B-editorial-review.json",
+        "contentHash": "bf7fd8361a97a1a6067d7a43690ab8d04d032efb2806cd46dce57d8306fe1cbb"
       },
       "checks": [],
       "deployment": {
@@ -63996,7 +64250,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

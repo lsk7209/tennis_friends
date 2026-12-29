@@ -1,0 +1,98 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-29T09:44:23+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ITF 2026 Rules PDF(저장본, 2026-12-28 14:14 UTC; Rule 5b·10·14·15·24(l)·26 및 사례·27 원칙/c/d/e·29), USTA Texas The Code PDF(실시간; 6·9·14·15·31·32·34항, 연도 표기 없음), USTA Friend at Court 2026 PDF(저장본 2026-10-05, 목차 항목 번호만; 120,000자 중 앞 100,000자만 읽음), USTA Texas Bratek 인터뷰(실시간; 'signal/cue' 미포함을 두 번 확인), USTA PNW 리그 규칙 PDF(저장본 2026-10-05), LTA 복식 신호 기사(실시간), Tennis Ireland 기사(실시간), USTA What's the score(실시간). goal-setting 코드는 저장소에서 읽음. 미검증: The Code 31항 전문(게임 스코어 부분만 확인), Friend at Court 본문 34항 문구.",
+  "scope": "/blog/tennis-doubles-communication-reset-beginner-checklist",
+  "items": [
+    {
+      "route": "/blog/tennis-doubles-communication-reset-beginner-checklist",
+      "contentHash": "0ef3a39da3494e4ee5aa8dc5d0cc15e13216ed78573ba2936c51d63cb841a2dc",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "서브·리시브 순서(ITF 14·15조)와 The Code 6·9·14·31·34항 설명이 원문과 일치함을 확인했다.",
+        "점검표가 항목-근거-확인 문장 구조로 되어 경기 직전에 바로 쓸 수 있다.",
+        "승리·관계 개선을 보장하지 않는다는 문장과 편집부 의견 구분이 분명하다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "경기 전 소통 점검표 표 '라인 콜' 행",
+          "reason": "The Code 9항은 '라인을 따라 보는(looking down a line)' 선수의 콜이 더 정확할 가능성이 높다고 하는데, 표의 예시 문장은 '라인 앞에 있는 사람이 콜'로 바꿔 써 기준이 달라짐",
+          "fix": "'그 라인을 따라 보고 있는 사람이 먼저 콜해요'로 고칠 것"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "2·5절(코치 인터뷰 조언)",
+          "reason": "강점·약점 공유와 포인트 사이 연결 설명이 비교 가이드·실전 적용 편과 거의 같은 문장으로 반복돼 이 글만의 쓸모가 줄어듦",
+          "fix": "이 글은 경기 전 점검에만 집중하고 겹치는 인터뷰 요약은 한 줄+링크로 줄일 것"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "4절 점수는 서버가 부르기",
+          "reason": "The Code 31항의 게임 스코어 알림만 다루고, 점수를 어떻게 부르는지(포인트 스코어) 실제 사용 예가 없음",
+          "fix": "서버가 게임 전·포인트 전 어떻게 부르는지 예시 한 줄 추가(The Code 31항 원문 확인 후)"
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "Rule 14 복식 서브 순서",
+            "Rule 15 리시브 순서"
+          ]
+        },
+        {
+          "id": "code-tx",
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "The Code 6·9·14·31·34항"
+          ]
+        },
+        {
+          "id": "fac2026",
+          "url": "https://www.usta.com/content/dam/usta/2026-pdfs/2026-friend-at-court.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "The Code 항목 번호·제목(6, 9, 14, 15, 31, 32, 34)"
+          ]
+        },
+        {
+          "id": "bratek",
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "강점·약점·서브 방향·포칭 계획 공유, 포인트마다 연결(격려·주먹 맞대기·미소·계획), 긴장되면 말하기"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "The Code 31항은 WebFetch 요약에서 '게임 첫 포인트 전 게임 스코어 알림' 부분만 확인했다. 내부 링크 2개 모두 저장소에 존재."
+      ],
+      "reviewedAt": "2026-12-29T09:44:23+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-29T09:44:23+09:00",
+  "postReviewEdits": []
+}
