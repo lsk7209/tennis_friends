@@ -1,0 +1,369 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-29T14:36:57+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 다시 읽음(모두 저장본 stored copy로 응답): ITF 2026 Rules PDF(제26조 본문·사례 1~5, 제29조 a 전문, 제24조 g/h), USTA Tennis 101 for Adults PDF, USTA Net Generation Yellow Ball PDF(앞 100,000자; 마지막 997자 미확인, © 2019 확인), USTA Lizanne Jinkerts drop volley 글, LTA Matt Smith footwork 글, Tennis Australia 용어집, AAOS OrthoInfo Athletic Shoes(표시 날짜 없음), NHS Ankle pain(GP·111 목록 전체, 2025-11-20 검토), USTA Player Development post-match tips(2015-06-04). 열지 못한 출처 없음. 10분 제한으로 렌더링 화면 대비 검사는 하지 않았고 HTML 구조(caption·scope)만 확인.",
+  "scope": "/blog/tennis-split-step-reaction-monthly-review; /blog/tennis-split-step-reaction-partner-drill; /blog/tennis-split-step-reaction-practice-routine; /blog/tennis-split-step-reaction-pressure-situation; /blog/tennis-split-step-reaction-record-metrics",
+  "items": [
+    {
+      "route": "/blog/tennis-split-step-reaction-monthly-review",
+      "contentHash": "66f8fb1fa8ccd4d07bd9a824db4efcfa1d2ceed2a77591431ba3f6fa4cc6a0e3",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 경기 후 안내(2015-06-04)의 '무슨 일이 왜 일어났는지 돌아보기, 본 사람과 이야기해 관점 배우기, 걱정을 계획으로'를 정확히 옮겨 월간 점검에 연결했습니다.",
+        "세는 방식이 달랐던 줄은 비교하지 않는다는 규칙이 실용적이고 정직합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "월간 점검표 네트 전진 행",
+          "reason": "'서비스 라인 근처에서 멈춰'는 Net Generation 목표 'split-step inside service line'(안쪽)과 표현이 달라 기록 기준이 흐려질 수 있습니다.",
+          "fix": "'서비스 라인 안쪽에서'로 맞추거나 편집부 기준임을 밝히세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 첫 문단",
+          "reason": "Tennis Australia 정의 문장이 B 계열 다섯 편 첫 문단에 똑같이 들어가고 Net Generation 목표 나열도 여러 편에서 반복됩니다. 본문 고유 내용은 충분하지만 도입이 판박이입니다.",
+          "fix": "정의 인용은 한 편(기록 지표 또는 루틴)에만 두고 나머지는 이 글 고유의 질문으로 시작하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-postmatch",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "Reflect on what happened and why",
+            "Talk with a coach, parent or teammate who watched. Learn from their perspective",
+            "걱정을 다음 날 실행할 계획으로"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "스플릿 스텝 정의(small two-foot hop)"
+          ]
+        },
+        {
+          "id": "netgen-yellow",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "First Four 리턴 후 스플릿 스텝과 회복",
+            "Charge! Doubles 서비스 라인 안쪽 스플릿 스텝",
+            "© 2019 USTA"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 저장소에 있는 글·유틸리티로 연결되며 src/data/blog-unavailable.js 목록 슬러그는 없습니다. 반응 속도·부상 예방 약속 없음, 편집부 제안 표시 일관됨. 건강 문구 없음."
+      ],
+      "reviewedAt": "2026-12-29T14:36:57+09:00"
+    },
+    {
+      "route": "/blog/tennis-split-step-reaction-partner-drill",
+      "contentHash": "33796312476b67f96278db44cba82355ed95ae357e7ac5548fd7800d6f8d2767",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA Net Generation 옐로볼 계획의 Up and Back Volley·First Four·Charge! Doubles 목표를 실제 문서 내용에 맞춰 두 명 연습으로 옮겼습니다.",
+        "주니어 코치용 커리큘럼이라 성인 횟수·효과를 주지 않는다는 한계를 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "드릴 1",
+          "reason": "원문 Up and Back Volley는 1번이 쉬운 그라운드스트로크를 보내고 2번이 발리 후 서비스 라인 뒤로 물러난 다음, 1번이 그 발리를 바운드시켜 어프로치로 쓰는 순서입니다. 본문은 중간 단계(2번의 발리·후퇴)를 빼서 역할 교대가 불명확합니다.",
+          "fix": "'1번이 쉬운 공을 돌려주면 2번이 발리하고 서비스 라인 뒤로 물러납니다. 1번은 그 발리를 바운드시킨 뒤 어프로치로 쓰고 네트로 나와 스플릿 스텝을 합니다'로 보완하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "관찰 기록표",
+          "reason": "반복 드릴인데 발목 통증 시 멈춤 안내가 없어 다른 시리즈 글과 일관성이 떨어집니다.",
+          "fix": "한 줄로 '발목이 아프면 멈추고 입문 체크리스트의 NHS 안내를 보세요'를 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 첫 문단",
+          "reason": "Tennis Australia 정의 문장이 B 계열 다섯 편 첫 문단에 똑같이 들어가고 Net Generation 목표 나열도 여러 편에서 반복됩니다. 본문 고유 내용은 충분하지만 도입이 판박이입니다.",
+          "fix": "정의 인용은 한 편(기록 지표 또는 루틴)에만 두고 나머지는 이 글 고유의 질문으로 시작하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "netgen-yellow",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "Up and Back Volley 설명",
+            "First Four 목표",
+            "Charge! Doubles 목표",
+            "© 2019"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "스플릿 스텝 정의"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "제26조 고의/비고의 방해"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 저장소에 있는 글·유틸리티로 연결되며 src/data/blog-unavailable.js 목록 슬러그는 없습니다. 반응 속도·부상 예방 약속 없음, 편집부 제안 표시 일관됨."
+      ],
+      "reviewedAt": "2026-12-29T14:36:57+09:00"
+    },
+    {
+      "route": "/blog/tennis-split-step-reaction-practice-routine",
+      "contentHash": "a7f923588bbe8a4a80807a31a36941f7156c785d920126cbaabc3c9a46c3de02",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "서브·리턴·네트 전진 장면을 Net Generation 목표에서 가져오고 한 주 한 장면 원칙으로 기록 비교를 쉽게 했습니다.",
+        "연습 빈도에 공식 기준이 없다고 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입 둘째 문단",
+          "reason": "'Net Generation 계획도 스플릿 스텝을 따로 떼지 않고 장면마다 목표로 둔다'는 해석은 과장입니다. 같은 계획 Mini-Tennis(Ch.3) 목표는 랠리 워밍업의 'Split-step and appropriate footwork'라 장면과 무관한 일반 목표도 있습니다.",
+          "fix": "'장면별 목표로 자주 둔다'로 낮추고 해석이 편집부 것임을 밝히세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "주간 루틴 예시",
+          "reason": "60분 가정 블록 중 서브·리턴 20분 외 나머지 시간 배분이 없어 그대로 따라 하기 어렵습니다.",
+          "fix": "몸풀기·랠리·마무리 시간 예시를 표에 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 첫 문단",
+          "reason": "Tennis Australia 정의 문장이 B 계열 다섯 편 첫 문단에 똑같이 들어가고 Net Generation 목표 나열도 여러 편에서 반복됩니다. 본문 고유 내용은 충분하지만 도입이 판박이입니다.",
+          "fix": "정의 인용은 한 편(기록 지표 또는 루틴)에만 두고 나머지는 이 글 고유의 질문으로 시작하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "netgen-yellow",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "First Four·Up and Back Volley·Charge! Doubles 목표",
+            "Mini-Tennis split-step 목표"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "스플릿 스텝 정의"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 저장소에 있는 글·유틸리티로 연결되며 src/data/blog-unavailable.js 목록 슬러그는 없습니다. 반응 속도·부상 예방 약속 없음, 편집부 제안 표시 일관됨."
+      ],
+      "reviewedAt": "2026-12-29T14:36:57+09:00"
+    },
+    {
+      "route": "/blog/tennis-split-step-reaction-pressure-situation",
+      "contentHash": "bf9567bec482b9975f1d3a4a81dd5d7159f2efddd359ca92cde617b7b24d43c1",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제29조 a 25초·90초와 제26조 본문·사례 2를 정확히 인용했고, 마음 상태를 진단하지 않는다고 범위를 밝혔습니다.",
+        "중요 포인트 표시로 평소 포인트와 비교하는 기록 방법이 시리즈와 잘 이어집니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "규칙이 정한 시간부터 확인·FAQ 1",
+          "reason": "타이브레이크를 다루는 글인데 제29조 a의 '각 세트 첫 게임 뒤와 타이브레이크 중에는 휴식 없이 엔드를 바꾼다'를 빼고 90초만 적어, 타이브레이크 중 엔드 교대 때 90초를 쓸 수 있다고 오해할 여지가 있습니다.",
+          "fix": "'타이브레이크 중과 각 세트 첫 게임 뒤에는 쉬지 않고 엔드를 바꿉니다' 한 문장을 본문과 FAQ에 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "포인트 사이 순서 표",
+          "reason": "4단계 순서가 실제 25초 안에 몇 초씩인지 감이 없어 연습에 옮기기 어렵습니다.",
+          "fix": "편집부 예시로 단계별 대략 시간을 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 첫 문단",
+          "reason": "Tennis Australia 정의 문장이 B 계열 다섯 편 첫 문단에 똑같이 들어가고 Net Generation 목표 나열도 여러 편에서 반복됩니다. 본문 고유 내용은 충분하지만 도입이 판박이입니다.",
+          "fix": "정의 인용은 한 편(기록 지표 또는 루틴)에만 두고 나머지는 이 글 고유의 질문으로 시작하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "제29조 a 25초·90초",
+            "제26조 본문·사례 2"
+          ]
+        },
+        {
+          "id": "netgen-yellow",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "Charge! Doubles 서비스 라인 안쪽 스플릿 스텝"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "스플릿 스텝 정의"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 저장소에 있는 글·유틸리티로 연결되며 src/data/blog-unavailable.js 목록 슬러그는 없습니다. 반응 속도·부상 예방 약속 없음, 편집부 제안 표시 일관됨."
+      ],
+      "reviewedAt": "2026-12-29T14:36:57+09:00"
+    },
+    {
+      "route": "/blog/tennis-split-step-reaction-record-metrics",
+      "contentHash": "7f3446dd8283b3e1b43c2fbad7beea1de18c0ccac7c3cd63d408e8406f02affd",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "반응 시간·성공률 공식 기준이 없음을 밝히고 예/아니오·분수 기록으로 대신해 과장 없이 측정 가능한 지표를 줍니다.",
+        "장면 구분 근거를 Net Generation 목표 원문과 맞췄습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "네 가지 지표 표 회복 행",
+          "reason": "회복 지표만 분모(본 수)가 없어 '분수로 적기' 규칙과 어긋납니다.",
+          "fix": "'돌아온 횟수/서브·리턴 횟수'로 분모를 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 첫 문단",
+          "reason": "Tennis Australia 정의 문장이 B 계열 다섯 편 첫 문단에 똑같이 들어가고 Net Generation 목표 나열도 여러 편에서 반복됩니다. 본문 고유 내용은 충분하지만 도입이 판박이입니다.",
+          "fix": "정의 인용은 한 편(기록 지표 또는 루틴)에만 두고 나머지는 이 글 고유의 질문으로 시작하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "netgen-yellow",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "First Four·Up and Back Volley·Charge! Doubles 목표",
+            "주니어 코치용 계획"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "스플릿 스텝 정의"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 저장소에 있는 글·유틸리티로 연결되며 src/data/blog-unavailable.js 목록 슬러그는 없습니다. 반응 속도·부상 예방 약속 없음, 편집부 제안 표시 일관됨."
+      ],
+      "reviewedAt": "2026-12-29T14:36:57+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-29T14:36:57+09:00",
+  "postReviewEdits": []
+}

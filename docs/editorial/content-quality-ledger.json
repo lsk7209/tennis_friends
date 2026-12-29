@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:24:16.864Z",
+  "updatedAt": "2026-12-29T05:37:57.977Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -88387,9 +88387,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 97 author A (executor); Risky batch 97 fix authors (executor)",
+      "readerQuestion": "스플릿 스텝을 처음 배울 때 무엇부터 확인하면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "f62cbab288b8af93beaa16cfe96f576eebe4600c5b18b29eadca25ba921dd003",
@@ -88399,18 +88399,56 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c21dc1a762d8c0ffdab9817c28ee6832b63c033c4c1e540cfc01115be7192994",
-        "scores": {},
-        "score": null,
+        "contentHash": "5011113bbe20b757cf6aa26937d1d820cc5e0f42fda438d3eb32ff6a3456a022",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "파트너가 칠 때 스플릿 스텝",
+            "빠른 발·스플릿 스텝·라켓 준비",
+            "준비 자세로 돌아오기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/improve-your-tennis-footwork-on-court-with-these-simple-tips/",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "LTA expert coach Matt Smith: 바깥쪽 다리로 밀어 가운데 리커버리 위치로"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/foot-pain/ankle-pain/",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "GP 5항목, NHS 111 항목, 2025-11-20 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:36:57+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json",
+        "contentHash": "5011113bbe20b757cf6aa26937d1d820cc5e0f42fda438d3eb32ff6a3456a022"
       },
       "checks": [],
       "deployment": {
@@ -88424,7 +88462,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88437,9 +88475,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 97 author A (executor); Risky batch 97 fix authors (executor)",
+      "readerQuestion": "스플릿 스텝을 하는데도 늦는다면 무엇이 잘못됐고 어떤 순서로 고칠까?",
       "differentiation": null,
       "before": {
         "contentHash": "a847db7ffc4fedf082680b9aea96fd1c09be8110db6898c1412d820ef029db70",
@@ -88449,18 +88487,73 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "cd60bf75ad6317b8936d9d73021a8da3e33a8a1256c003e3be05aff09a02c73e",
-        "scores": {},
-        "score": null,
+        "contentHash": "b1af2a41d7c43527a627e806ef42e4c19aaa87717bef0d00b3ada25a32b5e8c7",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "Split step as partner hits the ball",
+            "Recover to ready position"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-a-successful-drop-volley.html",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "네트로 다가가며 스플릿 스텝(Lizanne Jinkerts, USTA National Campus)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/improve-your-tennis-footwork-on-court-with-these-simple-tips/",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "바깥쪽 다리로 밀어 리커버리"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "제26조 본문, 사례 2"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/foot-pain/ankle-pain/",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "GP·111 목록"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:36:57+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json",
+        "contentHash": "b1af2a41d7c43527a627e806ef42e4c19aaa87717bef0d00b3ada25a32b5e8c7"
       },
       "checks": [],
       "deployment": {
@@ -88474,7 +88567,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88487,9 +88580,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 97 author A (executor); Risky batch 97 fix authors (executor)",
+      "readerQuestion": "스플릿 스텝을 처음 배우는 사람과 이미 쓰는 사람은 무엇을 다르게 점검해야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "b98b6acc95ed642cbd2f45bd13d1abb5b892b1ed34785dd5b0b55326462b2a8e",
@@ -88499,18 +88592,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "aef334091e31f4e0ae81c56dee0ebed4ec8fa8ec57a76dd55c51812ff1dd115f",
-        "scores": {},
-        "score": null,
+        "contentHash": "446fa3f3a650dde3e213b36a17f04da2f9f298d348c0a787d0a978bdbf78e172",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "공통 기준 3줄, 드롭 히트·미니 테니스 수업 구성"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-a-successful-drop-volley.html",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "네트로 가며 스플릿 스텝"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/improve-your-tennis-footwork-on-court-with-these-simple-tips/",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "바깥 다리로 밀어 가운데로"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/foot-pain/ankle-pain/",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "GP·111 목록"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:36:57+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json",
+        "contentHash": "446fa3f3a650dde3e213b36a17f04da2f9f298d348c0a787d0a978bdbf78e172"
       },
       "checks": [],
       "deployment": {
@@ -88524,7 +88662,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88537,9 +88675,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 97 author A (executor); Risky batch 97 fix authors (executor)",
+      "readerQuestion": "스플릿 스텝이 코트마다 다르게 느껴질 때 신발과 바닥에서 무엇을 확인해야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "672e82c629c3b55cbd83e4bce328ea96d1b785a1fdc0e1e9fd5718b4cdde00f5",
@@ -88549,18 +88687,48 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "297e736e8aa19c71879bd2f4b87179314ac1a799dee2e5127221bd732437320b",
-        "scores": {},
-        "score": null,
+        "contentHash": "ef7ac6080902107f808dbc440bb683afdf3ed68b8e591527a8cf1fee2ed23d85",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "코트화 정의·안정성",
+            "신발 맞추는 법",
+            "쿠션 노화",
+            "교체 거리는 러닝화 기준"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/foot-pain/ankle-pain/",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "GP·111 목록"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:36:57+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json",
+        "contentHash": "ef7ac6080902107f808dbc440bb683afdf3ed68b8e591527a8cf1fee2ed23d85"
       },
       "checks": [],
       "deployment": {
@@ -88574,7 +88742,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88587,9 +88755,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 97 author A (executor); Risky batch 97 fix authors (executor)",
+      "readerQuestion": "실제 경기의 리턴, 랠리, 네트 플레이에서 스플릿 스텝은 언제 해야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "d78df77fa165654a8bb445b3139c08ddbe45e279829709bf58348e695711debd",
@@ -88599,18 +88767,74 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3369f4266a35a08551a07253e2e92a53cb7aa2770469d0f8ce3e7c15c39e3eb1",
-        "scores": {},
-        "score": null,
+        "contentHash": "87bf91ffb36038307f1b1ee3f65da19013a893fd522e14e4557dba5712d54d19",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "제29조 a 시간 규정",
+            "제26조 본문·사례 5"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "athletic ready position(서브 리턴)",
+            "Quick feet, split step and prepare the racquet"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-a-successful-drop-volley.html",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "네트로 가며 스플릿 스텝"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/improve-your-tennis-footwork-on-court-with-these-simple-tips/",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "바깥 다리로 밀어 가운데로"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/foot-pain/ankle-pain/",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "GP·111 목록"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:36:57+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-A-editorial-review.json",
+        "contentHash": "87bf91ffb36038307f1b1ee3f65da19013a893fd522e14e4557dba5712d54d19"
       },
       "checks": [],
       "deployment": {
@@ -88624,7 +88848,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88637,9 +88861,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 97 author B (executor); Risky batch 97 fix authors (executor)",
+      "readerQuestion": "한 달 동안 스플릿 스텝을 연습한 뒤 무엇을 어떻게 돌아보고 다음 달 목표를 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "70297a000f1e362e7727082e3a5ab4899b0db036ad4bf721970b1b640a86a6ab",
@@ -88649,18 +88873,58 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f5e8d34be6059b658a8abf5b2b19d20be3c6fe9ef5f587130c4050955a88f291",
-        "scores": {},
-        "score": null,
+        "contentHash": "66f8fb1fa8ccd4d07bd9a824db4efcfa1d2ceed2a77591431ba3f6fa4cc6a0e3",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "Reflect on what happened and why",
+            "Talk with a coach, parent or teammate who watched. Learn from their perspective",
+            "걱정을 다음 날 실행할 계획으로"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "스플릿 스텝 정의(small two-foot hop)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "First Four 리턴 후 스플릿 스텝과 회복",
+            "Charge! Doubles 서비스 라인 안쪽 스플릿 스텝",
+            "© 2019 USTA"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:36:57+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json",
+        "contentHash": "66f8fb1fa8ccd4d07bd9a824db4efcfa1d2ceed2a77591431ba3f6fa4cc6a0e3"
       },
       "checks": [],
       "deployment": {
@@ -88674,7 +88938,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88687,9 +88951,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 97 author B (executor); Risky batch 97 fix authors (executor)",
+      "readerQuestion": "파트너와 둘이서 스플릿 스텝을 연습하고 서로 확인하려면 어떤 드릴을 하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d48e34358b51f0fe2bab959aa2dab8d6fddf613e713e607b8c1f414811dad233",
@@ -88699,18 +88963,57 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "9f5f3fd22d9c14520b7e94851f5b2582564730c9c5fe16e66497a992656131b5",
-        "scores": {},
-        "score": null,
+        "contentHash": "33796312476b67f96278db44cba82355ed95ae357e7ac5548fd7800d6f8d2767",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "Up and Back Volley 설명",
+            "First Four 목표",
+            "Charge! Doubles 목표",
+            "© 2019"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "스플릿 스텝 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "제26조 고의/비고의 방해"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:36:57+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json",
+        "contentHash": "33796312476b67f96278db44cba82355ed95ae357e7ac5548fd7800d6f8d2767"
       },
       "checks": [],
       "deployment": {
@@ -88724,7 +89027,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88737,9 +89040,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 97 author B (executor); Risky batch 97 fix authors (executor)",
+      "readerQuestion": "평소 연습 시간에 스플릿 스텝을 어떻게 넣어야 꾸준히 할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "9d2a234aaefd51b648b815a8a3967fff1008142296439c8893b97be00715206f",
@@ -88749,18 +89052,46 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c6f769d90a5d400d997f4a29f68ed23984f42300369c5178ed1591cfc8319b6c",
-        "scores": {},
-        "score": null,
+        "contentHash": "a7f923588bbe8a4a80807a31a36941f7156c785d920126cbaabc3c9a46c3de02",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "First Four·Up and Back Volley·Charge! Doubles 목표",
+            "Mini-Tennis split-step 목표"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "스플릿 스텝 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:36:57+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json",
+        "contentHash": "a7f923588bbe8a4a80807a31a36941f7156c785d920126cbaabc3c9a46c3de02"
       },
       "checks": [],
       "deployment": {
@@ -88774,7 +89105,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88787,9 +89118,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 97 author B (executor); Risky batch 97 fix authors (executor)",
+      "readerQuestion": "듀스나 타이브레이크 같은 중요한 포인트에서도 스플릿 스텝을 평소처럼 하려면 포인트 사이에 무엇을 하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "e6a7ba311f5c05fae81a1ce7c551306e3faf0f2236997dc0f100e7c6aba74794",
@@ -88799,18 +89130,55 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f3eda49d6bf6de8bd0aa382d649555362bb7b2b46ccdd49c43e75bf168b23a00",
-        "scores": {},
-        "score": null,
+        "contentHash": "bf9567bec482b9975f1d3a4a81dd5d7159f2efddd359ca92cde617b7b24d43c1",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "제29조 a 25초·90초",
+            "제26조 본문·사례 2"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "Charge! Doubles 서비스 라인 안쪽 스플릿 스텝"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "스플릿 스텝 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:36:57+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json",
+        "contentHash": "bf9567bec482b9975f1d3a4a81dd5d7159f2efddd359ca92cde617b7b24d43c1"
       },
       "checks": [],
       "deployment": {
@@ -88824,7 +89192,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -88837,9 +89205,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 97 author B (executor); Risky batch 97 fix authors (executor)",
+      "readerQuestion": "스플릿 스텝이 나아지고 있는지 무엇을 어떻게 기록하면 알 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "18e923fea4526777868ce9c5d366baa54267bbc39a437dd8a49685bb3e789737",
@@ -88849,18 +89217,46 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "79e7f66145a9b479e7f3404c53b4192537cd70e3d0a0c8c643c537fd8f7c8d9d",
-        "scores": {},
-        "score": null,
+        "contentHash": "7f3446dd8283b3e1b43c2fbad7beea1de18c0ccac7c3cd63d408e8406f02affd",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "First Four·Up and Back Volley·Charge! Doubles 목표",
+            "주니어 코치용 계획"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "스플릿 스텝 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:36:57+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch97-B-editorial-review.json",
+        "contentHash": "7f3446dd8283b3e1b43c2fbad7beea1de18c0ccac7c3cd63d408e8406f02affd"
       },
       "checks": [],
       "deployment": {
@@ -88874,7 +89270,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
