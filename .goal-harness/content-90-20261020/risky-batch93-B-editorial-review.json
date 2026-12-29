@@ -1,0 +1,792 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-29T09:00:12+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "재검토(수정 후): /blog/tennis-mental-reset-between-points-{beginner-checklist, common-mistakes, comparison-guide, equipment-setup, match-application, monthly-review, partner-drill, practice-routine, pressure-situation, record-metrics} — branch content/risky-batch-93 작업 트리의 part10-scheduled-300.ts 본문·summary·highlight·faq와 blog-posts.js 메타데이터, 인용된 /utility 코드",
+  "sourceAccess": "직접 WebFetch로 다시 읽음: USTA 2017 Habits(저장 사본), USTA 2021 Green light yellow light(실시간), USTA 2015 경기 중·경기 후(저장 사본), USTA 2017-01 Maintain Focus(저장 사본), USTA Breathe and Believe 팟캐스트(저장 사본), ITF 기사 2020(저장 사본), ITF 2026 Rules of Tennis PDF(저장 사본, 2026-12-27 수집), NHS breathing-exercises-for-stress(저장 사본, 2026-12-28), NHS anxiety-disorder-signs(실시간), NHS anxiety-fear-panic(저장 사본, 2026-12-27), NHS water-drinks-nutrition(실시간), 보건복지부 korea.kr 2026-11-16 설명자료(저장 사본 2026-12-28)·2026-07-28 발표(저장 사본 2026-12-27)·2026-11-02 한컷(저장 사본 2026-12-04), 찾기쉬운 생활법령정보 응급환자 신고(저장 사본 2026-12-28). 열지 못한 출처 없음. WebFetch는 인용을 125자 단위로 끊어 주므로 긴 문장은 조각 인용으로 대조함. 저장소는 읽기만 했고 스크립트는 /tmp/rev93r에서만 실행.",
+  "items": [
+    {
+      "route": "/blog/tennis-mental-reset-between-points-monthly-review",
+      "contentHash": "8aed80af3861e567d7c3048a4e763b4ec495eb2fe7358885fa2250abad672ec5",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "월간 점검을 '효과 판정'이 아니라 실행 여부를 세는 일로 정의하고, 추정 숫자로 채우지 말라는 주의까지 넣어 성과 약속이 없습니다.",
+        "USTA 경기 후 안내와 2017 글의 원칙(의미·꾸준함·개인화)을 정확히 옮겼고, 목표 설정 도구 설명(브라우저 저장, 현재 값/목표 값 비율)이 코드와 일치합니다.",
+        "NHS GP 세 항목을 영어 원문과 번역으로 나란히 옮겼고, 이전에 원문 근거가 없던 편집부 109 문장을 공식 문구 기반 109·119 목록으로 바꿔 위기 경로가 명확해졌습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'루틴보다 도움 요청이 먼저인 경우' 109 줄",
+          "reason": "109 줄이 세 개의 정책 자료 인용(24시간 운영, 상담인력 확충, 200명 확충 계획)을 한 문장으로 이어 붙여, 위기의 독자가 바로 알아야 할 '109로 전화하면 24시간 상담을 받을 수 있다'는 행동이 인용 사이에 묻혀 있습니다. 인력 확충 계획은 위기 독자에게 필요한 정보가 아닙니다. 문구 자체는 출처와 일치합니다.",
+          "fix": "109 줄 첫머리를 '자살예방상담전화 109: 보건복지부 안내(2026-11-02)는 '자살예방상담 109는 24시간 국민 곁을 지킵니다'라고 적습니다.'처럼 한 문장으로 두고, 인력 확충 인용은 참고 자료로 옮기거나 뒤 문장으로 분리하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'루틴보다 도움 요청이 먼저인 경우'",
+          "reason": "NHS 문단과 109·119 목록이 시리즈 다섯 편 이상에 거의 글자 그대로 반복되어, 이 글만의 내용 비중이 그만큼 줄었습니다(안전 문단 자체는 정확함).",
+          "fix": "안전 문단은 유지하되 앞뒤 연결 문장을 이 글의 주제(예: 해당 상황)에 맞게 다르게 쓰고, 공통 문단은 짧게 줄여 이 글 고유 내용 비중을 늘리세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "루틴 네 단계 이름(시리즈 전체)",
+          "reason": "2021 기사를 따른 글은 '숨 고르기(Recover)·다시 집중', 2017 글을 따른 글은 '이완(Relax)·재집중'으로 단계 이름이 글마다 다르고 인물 표기도 'Larry Lauer'와 '래리 라우어(Larry Lauer)'가 섞여 있습니다. 각각은 출처와 맞지만 시리즈를 이어 읽는 독자가 같은 루틴인지 헷갈릴 수 있습니다.",
+          "fix": "시리즈 전체에서 한 가지 표기(예: '숨 고르기(Recover/Relax)')로 통일하고, 2017·2021 두 글이 같은 저자의 같은 루틴이며 2단계 영문 이름만 다르다는 한 줄을 넣으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "post",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "official": true,
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "2015-06-04: 무슨 일이 왜 있었는지 돌아보기, 걱정은 다음 날 실행할 계획 또는 내려놓기, 경기를 본 코치·부모·팀 동료의 관점에서 배우기. 영상은 다음 날 정신적 리허설용으로만 언급(저장 사본)"
+          ]
+        },
+        {
+          "id": "usta2017",
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "official": true,
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "Larry Lauer, 2017-04-17. 그린 라이트 네 단계 Respond·Relax·Refocus·Ready",
+            "Ready: 'Bounce the ball however many times you feel comfortable according to your routine; sway back and forth, take a deep breath and lock in on the ball.'",
+            "'Play the point when you are fully ready, not before.'",
+            "각 단계의 의미, 'Routines are only as good as they are used consistently'(뇌를 훈련), 선수가 스스로 정함, 코치는 선수가 루틴을 만들게 함, 계획을 알고 마음을 정한 뒤 라인으로, 'A bad plan is better than no plan at all'(저장 사본, 수집일 표시 없음)"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "29조: 포인트 사이 최대 25초, 포인트가 끝난 순간부터 다음 첫 서브까지, 엔드 교체 최대 90초, 세트 첫 게임 뒤·타이브레이크 중 연속 경기, 세트 휴식 최대 120초, 29조에 벌칙 문구 없음",
+            "10조: 첫 번째·세 번째·이후 홀수 게임 뒤 엔드 교체, 세트 게임 합이 짝수면 다음 세트 첫 게임 뒤 교체",
+            "부록 VI 노애드: 듀스에서 결정적 포인트, 리시버가 오른쪽·왼쪽 선택(저장 사본 2026-12-28 수집)"
+          ]
+        },
+        {
+          "id": "nhs_afp",
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic",
+          "official": true,
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "'See a GP if' 세 항목 영어 원문 글자 그대로 일치",
+            "'Support is available if you or someone you know is having a mental health crisis or emergency, no matter what you're going through.' 일치(저장 사본, 2026-12-27 수집, 검토일 2026-07-13)"
+          ]
+        },
+        {
+          "id": "kr1102",
+          "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148974747",
+          "official": true,
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "109 줄: '자살예방상담 109는 24시간 국민 곁을 지킵니다.' 문장이 2026-11-02 보건복지부 한컷에 글자 그대로 있음(저장 사본, 2026-12-04 수집)"
+          ]
+        },
+        {
+          "id": "kr1116",
+          "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148975768",
+          "official": true,
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "109 줄: '자살예방상담전화 109 상담인력을 확충하고 상담체계를 개선하고 있습니다' 문장이 2026-11-16 보건복지부 설명자료에 글자 그대로 있음(저장 사본, 2026-12-28 수집)"
+          ]
+        },
+        {
+          "id": "kr0728",
+          "url": "https://m.korea.kr/briefing/policyBriefingView.do?newsId=156772454",
+          "official": true,
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "109 줄: '위기의 순간 시도자나 마음의 어려움을 호소하는 국민이 누구나 전화하여 도움을 받을 수 있도록 109 전화상담원을 200명까지 확충' 문장이 2026-07-28 발표에 그대로 있음(확충 계획으로 옮김, 저장 사본 2026-12-27 수집)"
+          ]
+        },
+        {
+          "id": "easylaw",
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/906/1-2-1-4/parsed/content.view.html",
+          "official": true,
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "119 줄: 표 제목 '반드시 119의 도움을 받아야 하는 응급상황' 목록에 '자살기도'가 있고, '응급환자를 발견하면 119안전신고센터로 전화(☎ 119) 또는 문자(SMS 및 MMS)로 도움을 요청' 문장이 있음(저장 사본, 2026-12-28 수집). 본문은 인터넷 신고 경로만 생략했고 기준을 좁히지 않음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "'점검표에 넣지 않을 것' 소제목 아래 문단이 짧아 바로 다음 소제목과 이어 읽히는데, 두 소제목을 합치면 구조가 더 간결해집니다(0점 메모).",
+        "내부 링크(record-metrics, partner-drill, /utility/goal-setting) 모두 존재."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-29T09:00:12+09:00"
+    },
+    {
+      "route": "/blog/tennis-mental-reset-between-points-partner-drill",
+      "contentHash": "b061b2d21fadabe9c46119f8639524e0271680ac64b86f32e70838a1b0020b9d",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "준비(Ready) 단계가 2017 원문대로 '공을 튀기고, 몸을 앞뒤로 흔들며 깊게 숨을 쉰 뒤'로 고쳐져 이전 검토의 '또는' 오류가 해결되었습니다.",
+        "관찰 카드가 마음이 아니라 보이는 동작·점수만 적게 해 관찰자와 선수 모두 쓰기 쉽고, 경기 후 안내의 '지켜본 사람의 관점에서 배우기'를 정확히 근거로 씁니다.",
+        "영상 촬영이 원문에 없는 편집부 제안임을 밝히고, 촬영 동의 문장을 넣었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'관찰자가 볼 네 칸' 네 단계 목록",
+          "reason": "도입 문장과 네 단계 설명 목록이 연습 루틴 편과 글자 그대로 같아 이 글만의 분량이 그만큼 줄었습니다.",
+          "fix": "네 단계 목록은 연습 루틴 편 링크로 대신하거나, 각 단계를 '관찰자가 볼 수 있는 동작' 관점으로 다시 써서 표와 합치세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "루틴 네 단계 이름(시리즈 전체)",
+          "reason": "2021 기사를 따른 글은 '숨 고르기(Recover)·다시 집중', 2017 글을 따른 글은 '이완(Relax)·재집중'으로 단계 이름이 글마다 다르고 인물 표기도 'Larry Lauer'와 '래리 라우어(Larry Lauer)'가 섞여 있습니다. 각각은 출처와 맞지만 시리즈를 이어 읽는 독자가 같은 루틴인지 헷갈릴 수 있습니다.",
+          "fix": "시리즈 전체에서 한 가지 표기(예: '숨 고르기(Recover/Relax)')로 통일하고, 2017·2021 두 글이 같은 저자의 같은 루틴이며 2단계 영문 이름만 다르다는 한 줄을 넣으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta2017",
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "official": true,
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "Larry Lauer, 2017-04-17. 그린 라이트 네 단계 Respond·Relax·Refocus·Ready",
+            "Ready: 'Bounce the ball however many times you feel comfortable according to your routine; sway back and forth, take a deep breath and lock in on the ball.'",
+            "'Play the point when you are fully ready, not before.'",
+            "각 단계의 의미, 'Routines are only as good as they are used consistently'(뇌를 훈련), 선수가 스스로 정함, 코치는 선수가 루틴을 만들게 함, 계획을 알고 마음을 정한 뒤 라인으로, 'A bad plan is better than no plan at all'(저장 사본, 수집일 표시 없음)"
+          ]
+        },
+        {
+          "id": "during",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/during_the_match_stay_engaged_focused_and_disciplined",
+          "official": true,
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "2015-06-04, Lauer와 USTA 코치진: 긍정적 몸짓, 가능하면 부정적 반응 피하기, 반응은 대체로 중립, 체인지오버에서 잘 풀리면 단순하게·잘 되는 것에 전념, 안 풀리면 해결책 생각(저장 사본)"
+          ]
+        },
+        {
+          "id": "post",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "official": true,
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "2015-06-04: 무슨 일이 왜 있었는지 돌아보기, 걱정은 다음 날 실행할 계획 또는 내려놓기, 경기를 본 코치·부모·팀 동료의 관점에서 배우기. 영상은 다음 날 정신적 리허설용으로만 언급(저장 사본)"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "29조: 포인트 사이 최대 25초, 포인트가 끝난 순간부터 다음 첫 서브까지, 엔드 교체 최대 90초, 세트 첫 게임 뒤·타이브레이크 중 연속 경기, 세트 휴식 최대 120초, 29조에 벌칙 문구 없음",
+            "10조: 첫 번째·세 번째·이후 홀수 게임 뒤 엔드 교체, 세트 게임 합이 짝수면 다음 세트 첫 게임 뒤 교체",
+            "부록 VI 노애드: 듀스에서 결정적 포인트, 리시버가 오른쪽·왼쪽 선택(저장 사본 2026-12-28 수집)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "'포인트 사이 장면을 영상으로 찍어 보는 방법은 이 안내에 없는' — 경기 후 안내는 다음 날 정신적 리허설로 영상을 보라고만 하고 포인트 사이 촬영은 말하지 않으므로 정확. 0점 메모.",
+        "/utility/coaching-match 존재."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-29T09:00:12+09:00"
+    },
+    {
+      "route": "/blog/tennis-mental-reset-between-points-practice-routine",
+      "contentHash": "d892954458f6a30908700eafe14063b731ecfe71f4b9cbe9a22ace478eeb6f98",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "준비(Ready) 단계가 2017 원문(공 튀기기·몸 앞뒤로 흔들기·깊은 숨, 'Play the point when you are fully ready')과 일치하도록 고쳐졌습니다.",
+        "연습 경기를 세 구간으로 나눠 루틴을 먼저 보는 시간을 만드는 구성이 실용적이며, 애매한 콜을 부탁하지 말라는 편집부 판단이 명확합니다.",
+        "29조 25초·90초·120초·연속 경기 설명이 원문과 맞고, NHS 호흡이 경기력을 높인다는 주장으로 읽히지 않게 선을 그었습니다.",
+        "집중 루틴 도구 설명(호흡 5분·명상 10분·시각화 8분, 측정·저장 없음)이 코드와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'연습할 루틴의 뼈대: 네 단계' 목록",
+          "reason": "도입 문장과 네 단계 목록이 파트너 연습 편과 글자 그대로 같습니다.",
+          "fix": "이 글에서는 각 단계를 '연습 경기에서 과장해서 해 볼 동작' 관점으로 다시 쓰거나 한 편만 전체 목록을 두고 다른 편은 링크하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "루틴 네 단계 이름(시리즈 전체)",
+          "reason": "2021 기사를 따른 글은 '숨 고르기(Recover)·다시 집중', 2017 글을 따른 글은 '이완(Relax)·재집중'으로 단계 이름이 글마다 다르고 인물 표기도 'Larry Lauer'와 '래리 라우어(Larry Lauer)'가 섞여 있습니다. 각각은 출처와 맞지만 시리즈를 이어 읽는 독자가 같은 루틴인지 헷갈릴 수 있습니다.",
+          "fix": "시리즈 전체에서 한 가지 표기(예: '숨 고르기(Recover/Relax)')로 통일하고, 2017·2021 두 글이 같은 저자의 같은 루틴이며 2단계 영문 이름만 다르다는 한 줄을 넣으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta2017",
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "official": true,
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "Larry Lauer, 2017-04-17. 그린 라이트 네 단계 Respond·Relax·Refocus·Ready",
+            "Ready: 'Bounce the ball however many times you feel comfortable according to your routine; sway back and forth, take a deep breath and lock in on the ball.'",
+            "'Play the point when you are fully ready, not before.'",
+            "각 단계의 의미, 'Routines are only as good as they are used consistently'(뇌를 훈련), 선수가 스스로 정함, 코치는 선수가 루틴을 만들게 함, 계획을 알고 마음을 정한 뒤 라인으로, 'A bad plan is better than no plan at all'(저장 사본, 수집일 표시 없음)"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "29조: 포인트 사이 최대 25초, 포인트가 끝난 순간부터 다음 첫 서브까지, 엔드 교체 최대 90초, 세트 첫 게임 뒤·타이브레이크 중 연속 경기, 세트 휴식 최대 120초, 29조에 벌칙 문구 없음",
+            "10조: 첫 번째·세 번째·이후 홀수 게임 뒤 엔드 교체, 세트 게임 합이 짝수면 다음 세트 첫 게임 뒤 교체",
+            "부록 VI 노애드: 듀스에서 결정적 포인트, 리시버가 오른쪽·왼쪽 선택(저장 사본 2026-12-28 수집)"
+          ]
+        },
+        {
+          "id": "nhs_br",
+          "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress",
+          "official": true,
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "진정 호흡: 억지로 하지 않고 편한 만큼 배 깊숙이, 코로 들이쉬고 입으로 내쉬기, 1부터 5까지 세기(처음엔 5까지 못 갈 수 있음), 최소 5분 반복, 스트레스·불안·공황용. 검토일 2026-06-12(저장 사본 2026-12-28 수집)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "이 글은 NHS 호흡 페이지만 인용하고 도움 요청 문단이 없지만, 불안 대처를 다루지 않는 연습 구성 글이라 좁혀진 목록 문제는 없음(0점 메모)."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-29T09:00:12+09:00"
+    },
+    {
+      "route": "/blog/tennis-mental-reset-between-points-pressure-situation",
+      "contentHash": "f399ddf8b125ca8fff87d7c04f14855310eb18103d90aa901084df2c18c7bb40",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "옐로 라이트 신호를 2017 원문(emotional, anxious, tight, down 0-30, any time you feel you need to overcome something)대로 고쳤고, 원문에 'pressure'라는 말이 없음을 반영해 타이브레이크·매치포인트 적용을 편집부 해석으로 표시했습니다.",
+        "타이브레이크 중 쉬지 않는 코트 체인지(29조)를 근거로 옐로 라이트도 걸으며 할 수 있어야 한다는 판단이 규칙과 맞습니다.",
+        "위기 안내가 공식 문구와 정확히 일치합니다: 109는 정책브리핑 한컷(2026-11-02)의 '24시간 국민 곁을 지킵니다'와 11-16 설명자료, 119는 easylaw의 '반드시 119의 도움을 받아야 하는 응급상황' 표의 '자살기도'와 '전화 또는 문자' 신고 문장.",
+        "NHS 'See a GP' 세 항목과 긴급 도움 문장을 원문·번역으로 빠짐없이 실었고, 승부를 바꿔 준다고 약속하지 않는다고 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'루틴보다 도움 요청이 먼저인 경우'",
+          "reason": "도움 요청 문단이 시리즈의 다른 두 편과 거의 같은 문장으로 반복되어, 이 글만의 내용 비중이 그만큼 줄었습니다.",
+          "fix": "공통 도움 안내는 짧게 줄이고 한 곳(예: 입문 편)으로 연결하거나, 이 글의 주제(해당 상황)에 맞춘 한 문장을 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "루틴 네 단계 이름(시리즈 전체)",
+          "reason": "시리즈 안에서 2단계·3단계 이름이 글마다 다릅니다. 2021 기사를 따른 글은 '숨 고르기(Recover)·다시 집중', 2017 글을 따른 글은 '이완(Relax)·재집중'이고 인물 표기도 'Larry Lauer'와 '래리 라우어'가 섞여 있어, 시리즈를 이어 읽는 독자가 같은 루틴인지 헷갈릴 수 있습니다. 각각은 출처와 맞습니다.",
+          "fix": "시리즈 공통 표기를 하나로 정하고, 다른 출처 이름은 괄호로 함께 적으세요(예: '숨 고르기(2017 글은 Relax, 2021 기사는 Recover)')."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta17",
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "official": true,
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "USTA 2017(Lauer, 2017-04-17): 그린 라이트 네 단계(Respond·Relax·Refocus·Ready)와 예시 동작, 옐로 라이트 신호(emotional, anxious, tight, down 0-30, up break point…, any time you feel you need to overcome something), breathe and believe, 나쁜 계획이라도 없는 것보다 낫다, 꾸준히·의미·선수 스스로 만들기, 단순·통제 가능 — WebFetch 저장 사본"
+          ]
+        },
+        {
+          "id": "usta15m",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/during_the_match_stay_engaged_focused_and_disciplined",
+          "official": true,
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "USTA 2015-06-04 경기 중: neutral reactions, fist pumping, avoid negativity, positive body language, take more time/towel, 체인지오버 'be simple-minded and commit to what is working'/'think of potential solutions' — WebFetch 저장 사본"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "ITF 2026 규칙 29조(25/90/120초, 첫 게임 뒤·타이브레이크 중 연속, 시간 기준점, 29b 라켓 제외, 29c 체력 회복 시간 없음), 10조(홀수 게임·세트 짝수 시 다음 세트 첫 게임 뒤·타이브레이크 6포인트), 4조 사례 4, 부록 VI 노애드, 벌칙 조항 없음 — WebFetch 저장 사본"
+          ]
+        },
+        {
+          "id": "nhsb",
+          "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress",
+          "official": true,
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "NHS 호흡법(2026-06-12 검토): 5단계, 최소 5분, stress·anxiety·panic용; '불편하면 멈추라' 문구는 원문에 없음 — WebFetch 저장 사본"
+          ]
+        },
+        {
+          "id": "nhsafp",
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic",
+          "official": true,
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "NHS Anxiety, fear and panic(2026-07-13 검토): See a GP 세 항목 원문, 'Support is available … no matter what you're going through.' — WebFetch 저장 사본(2026-12-27)"
+          ]
+        },
+        {
+          "id": "kr1102",
+          "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148974747",
+          "official": true,
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "보건복지부 정책브리핑 한컷 2026-11-02: '자살예방상담 109는 24시간 국민 곁을 지킵니다' 원문 일치 — WebFetch 저장 사본"
+          ]
+        },
+        {
+          "id": "kr1116",
+          "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148975768",
+          "official": true,
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "보건복지부 2026-11-16 설명자료: '자살예방상담전화 109 상담인력을 확충하고 상담체계를 개선하고 있습니다' 원문 일치; '24시간' 표현 없음 — WebFetch 저장 사본(2026-12-28)"
+          ]
+        },
+        {
+          "id": "easylaw",
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/906/1-2-1-4/parsed/content.view.html",
+          "official": true,
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "찾기쉬운 생활법령정보 응급환자 신고: '반드시 119의 도움을 받아야 하는 응급상황' 표에 '자살기도' 있음; '119안전신고센터로 전화(☎ 119) 또는 문자(SMS 및 MMS)로 도움을 요청' 있음; 병원 응급실 신고도 가능하다고 적음 — WebFetch 저장 사본(2026-12-28)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "e",
+        "a",
+        "s",
+        "y",
+        "l",
+        "a",
+        "w",
+        " ",
+        "페",
+        "이",
+        "지",
+        "는",
+        " ",
+        "병",
+        "원",
+        " ",
+        "응",
+        "급",
+        "실",
+        " ",
+        "신",
+        "고",
+        "도",
+        " ",
+        "가",
+        "능",
+        "하",
+        "다",
+        "고",
+        " ",
+        "적",
+        "지",
+        "만",
+        " ",
+        "본",
+        "문",
+        "에",
+        " ",
+        "넣",
+        "지",
+        " ",
+        "않",
+        "음",
+        "(",
+        "축",
+        "소",
+        " ",
+        "아",
+        "님",
+        ",",
+        " ",
+        "0",
+        "점",
+        ")",
+        ".",
+        " ",
+        "제",
+        "작",
+        "자",
+        " ",
+        "메",
+        "모",
+        "의",
+        " ",
+        "'",
+        "응",
+        "급",
+        "실",
+        " ",
+        "안",
+        "내",
+        " ",
+        "공",
+        "식",
+        " ",
+        "페",
+        "이",
+        "지",
+        "를",
+        " ",
+        "찾",
+        "지",
+        " ",
+        "못",
+        "함",
+        "'",
+        "은",
+        " ",
+        "사",
+        "실",
+        "과",
+        " ",
+        "다",
+        "르",
+        "나",
+        " ",
+        "본",
+        "문",
+        " ",
+        "문",
+        "제",
+        "는",
+        " ",
+        "아",
+        "님",
+        ".",
+        " ",
+        "/",
+        "b",
+        "l",
+        "o",
+        "g",
+        "/",
+        "t",
+        "e",
+        "n",
+        "n",
+        "i",
+        "s",
+        "-",
+        "t",
+        "o",
+        "u",
+        "r",
+        "n",
+        "a",
+        "m",
+        "e",
+        "n",
+        "t",
+        "-",
+        "d",
+        "a",
+        "y",
+        "-",
+        "r",
+        "o",
+        "u",
+        "t",
+        "i",
+        "n",
+        "e",
+        "-",
+        "p",
+        "r",
+        "e",
+        "s",
+        "s",
+        "u",
+        "r",
+        "e",
+        "-",
+        "s",
+        "i",
+        "t",
+        "u",
+        "a",
+        "t",
+        "i",
+        "o",
+        "n",
+        "·",
+        "시",
+        "뮬",
+        "레",
+        "이",
+        "터",
+        " ",
+        "링",
+        "크",
+        " ",
+        "존",
+        "재",
+        ".",
+        " ",
+        "태",
+        "그",
+        " ",
+        "'",
+        "압",
+        "박",
+        " ",
+        "상",
+        "황",
+        "'",
+        "은",
+        " ",
+        "편",
+        "집",
+        "부",
+        " ",
+        "분",
+        "류",
+        "."
+      ],
+      "reviewedAt": "2026-12-28T23:20:25+09:00"
+    },
+    {
+      "route": "/blog/tennis-mental-reset-between-points-record-metrics",
+      "contentHash": "76592f3c5e38af45e7a7183ded22232888a362828ecef51054177c2cdb548f13",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "승패가 아니라 '포인트 사이에 무엇을 했는지'를 세는 기록표 구성과, 적은 표본에서 비율을 계산하지 말라는 경고가 실용적이고 시리즈의 다른 글과 구별됩니다.",
+        "USTA 경기 후 안내의 '무슨 일이 왜'와 메모장(밤에 생각이 계속될 때) 조언을 원문 맥락대로 옮겼습니다.",
+        "옐로 라이트 설명이 2017 원문 신호대로 고쳐졌고, 위기 안내(109 24시간·119 자살기도)가 공식 페이지 문구와 일치합니다.",
+        "경기 기록 도구 설명(날짜·상대·코트·세트별 게임 수·메모·개선 항목, 이 브라우저에만 저장)이 match-recorder/test와 match-records.ts(safe-storage)와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'루틴보다 도움 요청이 먼저인 경우'",
+          "reason": "도움 요청 문단이 시리즈의 다른 두 편과 거의 같은 문장으로 반복되어, 이 글만의 내용 비중이 그만큼 줄었습니다.",
+          "fix": "공통 도움 안내는 짧게 줄이고 한 곳(예: 입문 편)으로 연결하거나, 이 글의 주제(해당 상황)에 맞춘 한 문장을 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "루틴 네 단계 이름(시리즈 전체)",
+          "reason": "시리즈 안에서 2단계·3단계 이름이 글마다 다릅니다. 2021 기사를 따른 글은 '숨 고르기(Recover)·다시 집중', 2017 글을 따른 글은 '이완(Relax)·재집중'이고 인물 표기도 'Larry Lauer'와 '래리 라우어'가 섞여 있어, 시리즈를 이어 읽는 독자가 같은 루틴인지 헷갈릴 수 있습니다. 각각은 출처와 맞습니다.",
+          "fix": "시리즈 공통 표기를 하나로 정하고, 다른 출처 이름은 괄호로 함께 적으세요(예: '숨 고르기(2017 글은 Relax, 2021 기사는 Recover)')."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta15p",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "official": true,
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "USTA 2015-06-04 경기 후: 무슨 일이 왜 있었는지, 지켜본 코치·부모·팀 동료와 이야기, 메모장(수면 맥락), 걱정은 계획 또는 내려놓기; 자기 경기 영상 권고 없음 — WebFetch 저장 사본"
+          ]
+        },
+        {
+          "id": "usta17",
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "official": true,
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "USTA 2017(Lauer, 2017-04-17): 그린 라이트 네 단계(Respond·Relax·Refocus·Ready)와 예시 동작, 옐로 라이트 신호(emotional, anxious, tight, down 0-30, up break point…, any time you feel you need to overcome something), breathe and believe, 나쁜 계획이라도 없는 것보다 낫다, 꾸준히·의미·선수 스스로 만들기, 단순·통제 가능 — WebFetch 저장 사본"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "ITF 2026 규칙 29조(25/90/120초, 첫 게임 뒤·타이브레이크 중 연속, 시간 기준점, 29b 라켓 제외, 29c 체력 회복 시간 없음), 10조(홀수 게임·세트 짝수 시 다음 세트 첫 게임 뒤·타이브레이크 6포인트), 4조 사례 4, 부록 VI 노애드, 벌칙 조항 없음 — WebFetch 저장 사본"
+          ]
+        },
+        {
+          "id": "nhsafp",
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic",
+          "official": true,
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "NHS Anxiety, fear and panic(2026-07-13 검토): See a GP 세 항목 원문, 'Support is available … no matter what you're going through.' — WebFetch 저장 사본(2026-12-27)"
+          ]
+        },
+        {
+          "id": "kr1102",
+          "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148974747",
+          "official": true,
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "보건복지부 정책브리핑 한컷 2026-11-02: '자살예방상담 109는 24시간 국민 곁을 지킵니다' 원문 일치 — WebFetch 저장 사본"
+          ]
+        },
+        {
+          "id": "kr1116",
+          "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148975768",
+          "official": true,
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "보건복지부 2026-11-16 설명자료: '자살예방상담전화 109 상담인력을 확충하고 상담체계를 개선하고 있습니다' 원문 일치; '24시간' 표현 없음 — WebFetch 저장 사본(2026-12-28)"
+          ]
+        },
+        {
+          "id": "easylaw",
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/906/1-2-1-4/parsed/content.view.html",
+          "official": true,
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "찾기쉬운 생활법령정보 응급환자 신고: '반드시 119의 도움을 받아야 하는 응급상황' 표에 '자살기도' 있음; '119안전신고센터로 전화(☎ 119) 또는 문자(SMS 및 MMS)로 도움을 요청' 있음; 병원 응급실 신고도 가능하다고 적음 — WebFetch 저장 사본(2026-12-28)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "기",
+        "록",
+        "표",
+        "의",
+        " ",
+        "'",
+        "압",
+        "박",
+        " ",
+        "상",
+        "황",
+        " ",
+        "기",
+        "록",
+        "'",
+        "은",
+        " ",
+        "편",
+        "집",
+        "부",
+        " ",
+        "분",
+        "류",
+        "(",
+        "원",
+        "문",
+        "에",
+        " ",
+        "p",
+        "r",
+        "e",
+        "s",
+        "s",
+        "u",
+        "r",
+        "e",
+        " ",
+        "없",
+        "음",
+        ")",
+        "이",
+        "며",
+        " ",
+        "그",
+        "렇",
+        "게",
+        " ",
+        "읽",
+        "힘",
+        ".",
+        " ",
+        "내",
+        "부",
+        " ",
+        "링",
+        "크",
+        "(",
+        "월",
+        "간",
+        " ",
+        "점",
+        "검",
+        " ",
+        "편",
+        " ",
+        "등",
+        ")",
+        " ",
+        "존",
+        "재",
+        "."
+      ],
+      "reviewedAt": "2026-12-28T23:20:25+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-29T09:00:12+09:00",
+  "postReviewEdits": []
+}
