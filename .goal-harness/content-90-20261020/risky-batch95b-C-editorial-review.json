@@ -1,0 +1,369 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-29T14:22:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 재확인: USTA Texas Bratek 인터뷰(실시간, 3회), LTA 'Essential doubles tactics & hand signals'(실시간, 2회), USTA Texas The Code PDF(실시간, 2회: 6·9·12·14·15·17·31·32·34항), ITF 2026 Rules PDF(저장본 2026-12-28 14:14 UTC: Rule 15, 24(l), 26 및 사례 1~5, 29), USTA What's the score?(저장본 2026-12-16 20:45 UTC). 열지 않은 것: USTA Friend at Court 2026 PDF(항목 번호는 Texas The Code PDF와 대조).",
+  "scope": "/blog/tennis-doubles-communication-reset-common-mistakes; /blog/tennis-doubles-communication-reset-comparison-guide; /blog/tennis-doubles-communication-reset-match-application; /blog/tennis-doubles-communication-reset-equipment-setup",
+  "items": [
+    {
+      "route": "/blog/tennis-doubles-communication-reset-common-mistakes",
+      "contentHash": "67b0ea573314c3e2e860f1e05b0d5b3fb31e72cd131fb36938030d910221b448",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Bratek 인터뷰 귀속이 원문 문장('something you could be saying or a different strategy you both could be trying')과 범위가 맞게 고쳐졌고 '신호' 귀속이 사라졌다.",
+        "ITF 26조 설명에 고의 방해(포인트 획득)와 비의도 방해(포인트 다시)가 모두 들어가 원문과 일치한다.",
+        "가운데 공 담당 기준 후보 세 가지를 편집부 예시로 분명히 표시했고, 오른손잡이 둘일 때 애드 코트 선수 포핸드가 가운데로 온다는 설명도 맞다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "실수 3 라인 콜 엇갈림 마지막 문장",
+          "reason": "'그 포인트는 인으로 처리하고 다음 포인트로 넘어갑니다'는 공이 인이라는 14항만 말하고, 아웃 콜을 뒤집으면 포인트가 상대에게 간다는 The Code 12항(14항이 가리키는 결과)을 빠뜨려 독자가 포인트를 다시 하는 것으로 오해할 수 있다.",
+          "fix": "'공은 인이 되고, 아웃 콜을 뒤집은 것이므로 그 포인트는 상대가 얻습니다(The Code 12·14항)'로 고칠 것."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "실수 4 파트너 탓하기",
+          "reason": "Bratek의 '누가 놓쳤는지 집중은 도움 안 됨' 인용이 실전 적용 편 1단계와 거의 같은 문장으로 반복된다.",
+          "fix": "이 글은 질문형 탓하기 예시를 늘리고 인용은 한 줄로 줄일 것."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "실수 1 포인트 중 큰 소리",
+          "reason": "내 쪽 공에 대한 짧은 콜이 언제 괜찮은지 기준이 '다르게 봐야 한다'에 그친다.",
+          "fix": "공이 우리 쪽으로 올 때만 짧게 콜한다는 예시 장면 하나를 덧붙일 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "Rule 15 리턴 뒤 누구나 칠 수 있음",
+            "Rule 24(l) 복식 두 선수 모두 공 접촉 시 실점",
+            "Rule 26 고의 방해=포인트 획득, 비의도 방해=포인트 다시"
+          ]
+        },
+        {
+          "id": "code-tx",
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "The Code 12·14항(파트너 콜 엇갈림)",
+            "15항 즉시 들리거나 보이는 아웃 콜",
+            "34항 말이 방해가 되는 경우"
+          ]
+        },
+        {
+          "id": "bratek",
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "Everyone misses / 누가 놓쳤는지 집중은 도움 안 됨",
+            "It's okay, Right idea",
+            "something you could be saying or a different strategy",
+            "포핸드/백핸드로 오면 무엇을 할지 말하기"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "ITF PDF는 저장본(2026-12-28 14:14 UTC 수집)으로, The Code PDF와 Bratek 인터뷰는 실시간 페이지로 확인. 'signal/cue'는 인터뷰에 없음을 재확인했고 이 페이지에는 더 이상 그런 귀속이 없다. 내부 링크 2개 존재 확인. Friend at Court 2026 PDF(항목 번호 근거)는 이번에 열지 않았고, 항목 번호는 Texas The Code PDF의 번호와 대조했다."
+      ],
+      "reviewedAt": "2026-12-29T14:22:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-doubles-communication-reset-comparison-guide",
+      "contentHash": "370a7824a8ff7c6390f308cf76751c8d9eecfbdc425515188ce41f1bee1f509d",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 15조 설명이 '각 팀이 처음 리시브하는 게임 전에 정하고 세트 끝까지 이어진다'로 원문과 정확히 맞게 고쳐졌다.",
+        "표 아래 귀속 문장이 인터뷰 원문 구절을 그대로 인용하고 나머지를 편집부 제안으로 분리했다.",
+        "성향을 겉모습으로 짐작하지 말고 묻는 질문 목록을 넣어 앞선 리뷰의 '판별 방법 없음' 문제를 해결했고, 제목도 편집부 제안임을 밝혀 약속처럼 읽히지 않는다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "성향별 비교 표",
+          "reason": "네 유형 칸의 대부분이 편집부 예시여서 근거 있는 차별 정보는 제한적이다.",
+          "fix": "유형별로 인터뷰의 연결 방법(말·주먹 맞대기·미소·계획) 중 어느 것을 쓰는지 근거 열을 추가할 것."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "어떤 파트너든 같은 것: 규칙",
+          "reason": "규칙 세 줄이 다른 편과 같은 요약에 그치고 성향 차이와의 연결이 없다.",
+          "fix": "말이 많은 파트너에게 34항이 왜 특히 중요한지처럼 규칙과 유형을 잇는 한 문장을 추가할 것."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "FAQ 첫 답 '답에 따라 아래 표의 해당 줄을 참고하세요'",
+          "reason": "FAQ는 표 뒤에 있어 '아래 표'가 위치를 잘못 가리킨다.",
+          "fix": "'위 성향별 비교 표'로 고칠 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "Rule 15 리시브 순서(첫 게임 전/둘째 게임 전, 세트 끝까지)"
+          ]
+        },
+        {
+          "id": "code-tx",
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "The Code 14항 한 명이라도 인이면 인",
+            "34항 말이 방해가 되는 경우"
+          ]
+        },
+        {
+          "id": "bratek",
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "긴장되면 말하기, 리턴 때 뒤로 물러서 달라고 요청, 서브 때 베이스라인으로",
+            "연결 방법: words of encouragement, fist bumps, smiles, plan",
+            "강점과 못 치는 샷 공유 후 상황 때 상기",
+            "a different strategy you both could be trying"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "ITF 저장본, The Code·인터뷰 실시간 확인. 내부 링크 2개 존재. 성향 구분이 공인 유형이 아님을 본문·FAQ 두 곳에서 밝힘."
+      ],
+      "reviewedAt": "2026-12-29T14:22:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-doubles-communication-reset-match-application",
+      "contentHash": "143933413fce2d836a8bb5b6c55d6e29f89d20bfee3dc49de69332aca4de36e2",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "3단계 귀속이 인터뷰 원문('a different strategy you both could be trying', 'The simplest is to communicate what you are trying to do at the start of the point')과 맞게 고쳐졌다.",
+        "ITF 29조 25초·90초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없음, 경기 계속 원칙이 원문과 일치한다.",
+        "The Code 31항(게임 스코어·포인트 스코어)과 32항 우선순위가 원문 순서대로 정리됐고, 제목에서 결과 약속 표현이 빠졌다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "점수가 꼬였을 때 'USTA 점수 분쟁 안내도 같은 순서를 단식 예시로 설명합니다'",
+          "reason": "USTA 웹 안내(What's the score?)는 세 단계(동의한 점수 세기 → 합의 점수 → 동전·라켓)만 들고, 코트·서버를 동전으로 정하는 단계는 없다. '같은 순서'는 과장이다.",
+          "fix": "'USTA 웹 안내는 이 가운데 1·3·4단계를 단식 예시로 설명합니다'로 고칠 것."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "1단계 누가 놓쳤는지 따지지 않기",
+          "reason": "실수 편 실수 4와 같은 인용이 반복된다.",
+          "fix": "연속 실점 상황에 맞춘 예시(점수 상황별 첫 마디)로 차별화할 것."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3단계 대화 표",
+          "reason": "'두세 포인트 이상 연속' 외에 언제 다음 단계로 넘어갈지 기준이 없다.",
+          "fix": "한 게임을 내준 뒤 코트 교대 때 3단계로 간다처럼 전환 기준을 편집부 제안으로 한 줄 추가할 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "Rule 29 25초·90초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없음, 경기 계속"
+          ]
+        },
+        {
+          "id": "code-tx",
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "The Code 31항 점수 부르기",
+            "32항 점수 분쟁 우선순위"
+          ]
+        },
+        {
+          "id": "bratek",
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "Everyone misses...",
+            "something you could be saying",
+            "tell your partner when nervous; telling yourself to stop thinking doesn't work",
+            "ask them to move back for the return; move back to the baseline on your serve",
+            "The simplest is to communicate what you are trying to do at the start of the point",
+            "first and second serve direction, poaching, forehand vs backhand",
+            "remind each other of strengths/weaknesses",
+            "use them between every point and changeover"
+          ]
+        },
+        {
+          "id": "usta-score",
+          "url": "https://www.usta.com/en/home/improve/tennis-rules/national/what-s-the-score.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "점수 분쟁 3단계 단식 예시(저장본 2026-12-16 수집, 날짜 표기 없음)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "1단계 '내가 해 줄 수 있는 말이 분명히 있다'의 '분명히'는 원문 'there is something you could be saying'보다 약간 강하지만 뜻이 바뀌지 않아 감점하지 않음. ITF·점수 안내는 저장본, The Code·인터뷰 실시간. 내부 링크 2개 존재."
+      ],
+      "reviewedAt": "2026-12-29T14:22:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-doubles-communication-reset-equipment-setup",
+      "contentHash": "c98bf383ae6740d17af0754d7d66cff34f2bd2bb5a36d5fdc99c384a6986a660",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "신호 뜻(편 손=건너가 가로채기, 쥔 주먹=제자리)과 '서버의 파트너가 네트 앞에서 신호', '서브 전 보통 두 가지 이상'이 LTA 원문과 일치하고 시리즈 다른 편과도 같은 뜻으로 통일됐다.",
+        "인터뷰가 신호를 다루지 않는다고 밝히고, 서브 방향·포칭 예고만 인터뷰에 귀속해 범위가 정확하다.",
+        "ITF 26조(비의도 방해=포인트 다시)와 사례 5(파트너 위치), The Code 15·34항 인용이 원문과 맞고, 장비가 아닌 약속이라는 점을 도입에서 밝혀 제목·슬러그 혼동을 줄였다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'신호의 뜻' 첫 신호 및 신호표 '서브 방향(T, 몸쪽, 와이드)' 행",
+          "reason": "LTA 원문은 'down the T, in the middle of the service box, or out wide'로 '몸쪽(body)'이라는 말이 없다. '몸쪽'을 LTA 근거 칸에 넣어 원문에 없는 해석을 귀속했다.",
+          "fix": "'서비스 박스 가운데'로만 쓰거나 '(편집부: 흔히 몸쪽 서브)'처럼 편집부 해석으로 분리할 것."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "신호표 서브 방향 행",
+          "reason": "손가락 짝을 둘이 정하라고만 하고 예시 짝이 없어 처음 쓰는 독자가 바로 쓰기 어렵다.",
+          "fix": "'예: 새끼손가락=T, 검지=가운데, 엄지=와이드(편집부 예시)'를 추가할 것."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "신호 세팅과 확인 순서",
+          "reason": "상대가 신호를 읽는 것 같을 때 바꾸는 방법 등 운영 중 조정이 없다.",
+          "fix": "코트 교대 때 짝을 바꾸는 편집부 제안 한 줄을 추가할 것."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "'T, 서비스 박스 가운데(몸쪽), 와이드 가운데 어디로 넣을지'",
+          "reason": "'와이드 가운데'가 '와이드의 가운데'로도 읽혀 중의적이다.",
+          "fix": "'T, 서비스 박스 가운데, 와이드 세 곳 중 어디로'로 고칠 것."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+          "official": true,
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "When doubles players aren't talking about tactics, they will use hand signals",
+            "usually by the service partner at the net",
+            "at least two signals before each serve",
+            "little finger, index finger or thumb: T / middle of the service box / out wide",
+            "open hand = move across to intercept, clenched fist = stay put"
+          ]
+        },
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "Rule 26 고의/비의도 방해",
+            "Rule 26 Case 5 파트너 위치"
+          ]
+        },
+        {
+          "id": "code-tx",
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "The Code 15항 prompt audible or visible out call",
+            "34항 말이 방해가 되는 경우"
+          ]
+        },
+        {
+          "id": "bratek",
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "first and second serve direction을 네트 파트너에게 말하기, 파트너 서브 때 포칭 여부 말하기; signal/cue는 원문에 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "LTA·The Code·인터뷰 실시간, ITF 저장본. 시리즈 안 '편 손/주먹' 뜻이 모든 편에서 같음을 저장소 검색으로 확인('손바닥'은 다른 맥락). FAQ의 '손 신호 금지 조항이 없었다'는 이번에 확인한 ITF 26조·The Code 항목 범위에서 반대 근거를 찾지 못함."
+      ],
+      "reviewedAt": "2026-12-29T14:22:00+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-29T14:22:00+09:00",
+  "postReviewEdits": []
+}
