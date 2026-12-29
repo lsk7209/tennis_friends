@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:39:09.848Z",
+  "updatedAt": "2026-12-29T00:00:54.756Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -76825,9 +76825,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 93 second fix author (executor); Risky batch 93 fix authors (executor)",
+      "readerQuestion": "포인트 사이 리셋 루틴을 처음 만들 때 무엇부터 어떤 순서로 확인하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "49ea1feefe886b4c51bfda1230ab74931b420626b8e6cf6f3c7d1e13f8db7fe0",
@@ -76837,18 +76837,117 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ceca225da0be722bf490787e6b096cfcb9c2eceda841b7a19a143a3832cfc338",
-        "scores": {},
-        "score": null,
+        "contentHash": "3f4d43d19968fcb12291492b8c54d05e94264598fd9c8a72ceed8c02a35e94cc",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/green-light--yellow-light--routines-to-succeed-on-the-tennis-cou.html",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "Larry Lauer, 2021-11-04. 그린 루틴 Respond·Recover·Refocus·Ready, 지난 포인트를 놓고 현재 포인트에 집중",
+            "Ready: 'Bounce the ball a certain number of times.' 'Sway back and forth, take a deep breath and lock in.' 'You are now no longer thinking.' 'Quiet your mind and trust what you are doing.'",
+            "옐로 라이트: emotional, anxious, tight, down 0-30 on serve 등, 수건·펜스에서 한 걸음 물러나 시간을 더 씀, 'Breathe and believe', 실수 그림 지우고 바꾸기·걸어 나오며 깊은 숨·수건으로 닦고 게임 계획·발 움직이기(저장 사본 2026-12-27 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "Larry Lauer, 2017-04-17. 그린 라이트 네 단계 Respond·Relax·Refocus·Ready",
+            "Ready: 'Bounce the ball however many times you feel comfortable according to your routine; sway back and forth, take a deep breath and lock in on the ball.'",
+            "'Play the point when you are fully ready, not before.'",
+            "각 단계의 의미, 'Routines are only as good as they are used consistently'(뇌를 훈련), 선수가 스스로 정함, 코치는 선수가 루틴을 만들게 함, 계획을 알고 마음을 정한 뒤 라인으로, 'A bad plan is better than no plan at all'(저장 사본, 수집일 표시 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "29조: 포인트 사이 최대 25초, 포인트가 끝난 순간부터 다음 첫 서브까지, 엔드 교체 최대 90초, 세트 첫 게임 뒤·타이브레이크 중 연속 경기, 세트 휴식 최대 120초, 29조에 벌칙 문구 없음",
+            "10조: 첫 번째·세 번째·이후 홀수 게임 뒤 엔드 교체, 세트 게임 합이 짝수면 다음 세트 첫 게임 뒤 교체",
+            "부록 VI 노애드: 듀스에서 결정적 포인트, 리시버가 오른쪽·왼쪽 선택(저장 사본 2026-12-28 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "진정 호흡: 억지로 하지 않고 편한 만큼 배 깊숙이, 코로 들이쉬고 입으로 내쉬기, 1부터 5까지 세기(처음엔 5까지 못 갈 수 있음), 최소 5분 반복, 스트레스·불안·공황용. 검토일 2026-06-12(저장 사본 2026-12-28 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-disorder-signs/",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "의학적 도움 문장: 'If you're struggling to cope with feelings of anxiety, fear and panic and the things you're doing are not helping, then you may need medical help.' — 원문 접속사가 'and'이며 본문 '힘들고 … 도움이 되지 않는다면'과 일치",
+            "'See a GP if' 세 항목 글자 그대로 일치",
+            "'Get urgent help' 상자: 'Support is available if you or someone you know is having a mental health crisis or emergency, no matter what you're going through.' 글자 그대로 일치(상자에 전화번호 없음). 검토일 2026-07-13"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148974747",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "109 줄: '자살예방상담 109는 24시간 국민 곁을 지킵니다.' 문장이 2026-11-02 보건복지부 한컷에 글자 그대로 있음(저장 사본, 2026-12-04 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148975768",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "109 줄: '자살예방상담전화 109 상담인력을 확충하고 상담체계를 개선하고 있습니다' 문장이 2026-11-16 보건복지부 설명자료에 글자 그대로 있음(저장 사본, 2026-12-28 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/briefing/policyBriefingView.do?newsId=156772454",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "109 줄: '위기의 순간 시도자나 마음의 어려움을 호소하는 국민이 누구나 전화하여 도움을 받을 수 있도록 109 전화상담원을 200명까지 확충' 문장이 2026-07-28 발표에 그대로 있음(확충 계획으로 옮김, 저장 사본 2026-12-27 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/906/1-2-1-4/parsed/content.view.html",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "119 줄: 표 제목 '반드시 119의 도움을 받아야 하는 응급상황' 목록에 '자살기도'가 있고, '응급환자를 발견하면 119안전신고센터로 전화(☎ 119) 또는 문자(SMS 및 MMS)로 도움을 요청' 문장이 있음(저장 사본, 2026-12-28 수집). 본문은 인터넷 신고 경로만 생략했고 기준을 좁히지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:00:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json",
+        "contentHash": "3f4d43d19968fcb12291492b8c54d05e94264598fd9c8a72ceed8c02a35e94cc"
       },
       "checks": [],
       "deployment": {
@@ -76862,7 +76961,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -76875,9 +76974,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 93 second fix author (executor); Risky batch 93 fix authors (executor)",
+      "readerQuestion": "리셋 루틴을 쓰는데도 포인트 사이에 무너질 때 흔히 하는 실수와 대안은 무엇인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "20251ac6d659c6d2e060396d1c8e57aeedfd6cd37a065907fcdc51949a308d0b",
@@ -76887,18 +76986,135 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a3ab13c3763ed13ccc499b5054725c6b3fa3ad759a38862436a5b4d5486fd988",
-        "scores": {},
-        "score": null,
+        "contentHash": "98711cdbad3bde41c64c8e8826e628f632d1a073301b49e2e6f8968ecf99c211",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "29조: 포인트 사이 최대 25초, 포인트가 끝난 순간부터 다음 첫 서브까지, 엔드 교체 최대 90초, 세트 첫 게임 뒤·타이브레이크 중 연속 경기, 세트 휴식 최대 120초, 29조에 벌칙 문구 없음",
+            "10조: 첫 번째·세 번째·이후 홀수 게임 뒤 엔드 교체, 세트 게임 합이 짝수면 다음 세트 첫 게임 뒤 교체",
+            "부록 VI 노애드: 듀스에서 결정적 포인트, 리시버가 오른쪽·왼쪽 선택(저장 사본 2026-12-28 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/how-to-deal-with-anxiety-on-a-tennis-court/",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "ITF 2020-10-08: 포인트 사이 속도 늦추기(코트 뒤로 걸어가 줄 만지기, 수건), 샷 때 숨 내쉬기·포인트 사이 횡격막 깊은 호흡, 가끔 압박 속 연습(깊은 샷 연속 개수 과제)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/green-light--yellow-light--routines-to-succeed-on-the-tennis-cou.html",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "Larry Lauer, 2021-11-04. 그린 루틴 Respond·Recover·Refocus·Ready, 지난 포인트를 놓고 현재 포인트에 집중",
+            "Ready: 'Bounce the ball a certain number of times.' 'Sway back and forth, take a deep breath and lock in.' 'You are now no longer thinking.' 'Quiet your mind and trust what you are doing.'",
+            "옐로 라이트: emotional, anxious, tight, down 0-30 on serve 등, 수건·펜스에서 한 걸음 물러나 시간을 더 씀, 'Breathe and believe', 실수 그림 지우고 바꾸기·걸어 나오며 깊은 숨·수건으로 닦고 게임 계획·발 움직이기(저장 사본 2026-12-27 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/how-to-stay-focused-during-a-match.html",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "'Maintain Focus & Concentration During a Match', Larry Lauer, 2017-01-01: 반응은 대체로 중립, 'No need to expend tons of energy fist pumping after every point', 흔들릴 때 포인트 사이 시간을 더 쓰고 수건 등 속도를 늦추는 곳으로(저장 사본 2026-12-13 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/during_the_match_stay_engaged_focused_and_disciplined",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "2015-06-04, Lauer와 USTA 코치진: 긍정적 몸짓, 가능하면 부정적 반응 피하기, 반응은 대체로 중립, 체인지오버에서 잘 풀리면 단순하게·잘 되는 것에 전념, 안 풀리면 해결책 생각(저장 사본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "Larry Lauer, 2017-04-17. 그린 라이트 네 단계 Respond·Relax·Refocus·Ready",
+            "Ready: 'Bounce the ball however many times you feel comfortable according to your routine; sway back and forth, take a deep breath and lock in on the ball.'",
+            "'Play the point when you are fully ready, not before.'",
+            "각 단계의 의미, 'Routines are only as good as they are used consistently'(뇌를 훈련), 선수가 스스로 정함, 코치는 선수가 루틴을 만들게 함, 계획을 알고 마음을 정한 뒤 라인으로, 'A bad plan is better than no plan at all'(저장 사본, 수집일 표시 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-disorder-signs/",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "의학적 도움 문장: 'If you're struggling to cope with feelings of anxiety, fear and panic and the things you're doing are not helping, then you may need medical help.' — 원문 접속사가 'and'이며 본문 '힘들고 … 도움이 되지 않는다면'과 일치",
+            "'See a GP if' 세 항목 글자 그대로 일치",
+            "'Get urgent help' 상자: 'Support is available if you or someone you know is having a mental health crisis or emergency, no matter what you're going through.' 글자 그대로 일치(상자에 전화번호 없음). 검토일 2026-07-13"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148974747",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "109 줄: '자살예방상담 109는 24시간 국민 곁을 지킵니다.' 문장이 2026-11-02 보건복지부 한컷에 글자 그대로 있음(저장 사본, 2026-12-04 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148975768",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "109 줄: '자살예방상담전화 109 상담인력을 확충하고 상담체계를 개선하고 있습니다' 문장이 2026-11-16 보건복지부 설명자료에 글자 그대로 있음(저장 사본, 2026-12-28 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/briefing/policyBriefingView.do?newsId=156772454",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "109 줄: '위기의 순간 시도자나 마음의 어려움을 호소하는 국민이 누구나 전화하여 도움을 받을 수 있도록 109 전화상담원을 200명까지 확충' 문장이 2026-07-28 발표에 그대로 있음(확충 계획으로 옮김, 저장 사본 2026-12-27 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/906/1-2-1-4/parsed/content.view.html",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "119 줄: 표 제목 '반드시 119의 도움을 받아야 하는 응급상황' 목록에 '자살기도'가 있고, '응급환자를 발견하면 119안전신고센터로 전화(☎ 119) 또는 문자(SMS 및 MMS)로 도움을 요청' 문장이 있음(저장 사본, 2026-12-28 수집). 본문은 인터넷 신고 경로만 생략했고 기준을 좁히지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:00:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json",
+        "contentHash": "98711cdbad3bde41c64c8e8826e628f632d1a073301b49e2e6f8968ecf99c211"
       },
       "checks": [],
       "deployment": {
@@ -76912,7 +77128,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -76925,9 +77141,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 93 fix author (executor); Risky batch 93 fix authors (executor)",
+      "readerQuestion": "점수를 앞서고 있을 때와 뒤지고 있을 때 포인트 사이 리셋을 어떻게 다르게 가져가야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "1b9ae6e196fda649b2f5ca579d486dd8f067e7df95b366aa523cd7615f18aeb3",
@@ -76937,18 +77153,72 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "638b969cf047654c7ffb22326fc0e80ac902b8529111b1332ad1df87e05a5536",
-        "scores": {},
-        "score": null,
+        "contentHash": "0544f786b1f88dd5962a0e0cbf22eee86a46821870afbbdb264475fc3bd9ce43",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/green-light--yellow-light--routines-to-succeed-on-the-tennis-cou.html",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "USTA 2021(Lauer, 2021-11-04): Respond·Recover·Refocus·Ready, 옐로 라이트 신호와 예시(see erase replace, 단순한 동작 하나, 수건·펜스) — WebFetch"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "USTA 2017(Lauer, 2017-04-17): 그린 라이트 네 단계(Respond·Relax·Refocus·Ready)와 예시 동작, 옐로 라이트 신호(emotional, anxious, tight, down 0-30, up break point…, any time you feel you need to overcome something), breathe and believe, 나쁜 계획이라도 없는 것보다 낫다, 꾸준히·의미·선수 스스로 만들기, 단순·통제 가능 — WebFetch 저장 사본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/during_the_match_stay_engaged_focused_and_disciplined",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "USTA 2015-06-04 경기 중: neutral reactions, fist pumping, avoid negativity, positive body language, take more time/towel, 체인지오버 'be simple-minded and commit to what is working'/'think of potential solutions' — WebFetch 저장 사본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "ITF 2026 규칙 29조(25/90/120초, 첫 게임 뒤·타이브레이크 중 연속, 시간 기준점, 29b 라켓 제외, 29c 체력 회복 시간 없음), 10조(홀수 게임·세트 짝수 시 다음 세트 첫 게임 뒤·타이브레이크 6포인트), 4조 사례 4, 부록 VI 노애드, 벌칙 조항 없음 — WebFetch 저장 사본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/breathe-and-believe",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "USTA 팟캐스트 Breathe and Believe(날짜 표기 없음): 'the purpose is not to be overly calm', 'optimal level of arousal or energy', 'dial down too soon' — WebFetch 저장 사본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:00:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json",
+        "contentHash": "0544f786b1f88dd5962a0e0cbf22eee86a46821870afbbdb264475fc3bd9ce43"
       },
       "checks": [],
       "deployment": {
@@ -76962,7 +77232,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -76975,9 +77245,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 93 fix author (executor); Risky batch 93 fix authors (executor)",
+      "readerQuestion": "포인트 사이 리셋에 쓰는 수건, 물, 라켓과 그립을 경기 전에 어떻게 준비해 두면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "e82f495ac3fe41430036778064c9bc7b9e26c22dea8b815e56a8468578792825",
@@ -76987,18 +77257,72 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "95d1c7e96fd49facf9a00ab2bf4e2684e38c90b18d6584c62dd4f8fbb07b46e4",
-        "scores": {},
-        "score": null,
+        "contentHash": "df2c3c95538f36a57f9aea935dd018bd92ab5bc5ee7e9cf0ead850df446609c5",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/green-light--yellow-light--routines-to-succeed-on-the-tennis-cou.html",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "USTA 2021(Lauer, 2021-11-04): Respond·Recover·Refocus·Ready, 옐로 라이트 신호와 예시(see erase replace, 단순한 동작 하나, 수건·펜스) — WebFetch"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/how-to-stay-focused-during-a-match.html",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "USTA 'Maintain Focus & Concentration During a Match'(Lauer, 2017-01-01): neutral, fist pumping, take more time, towel — WebFetch 저장 사본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/news-and-media/articles/how-to-deal-with-anxiety-on-a-tennis-court/",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "ITF 기사 2020-10-08: 포인트 사이 속도 늦추기(줄·수건), 숨 참지 말기·횡격막 호흡, 압박 속 연습(서비스라인 넘기는 연속 샷) — WebFetch 저장 사본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "ITF 2026 규칙 29조(25/90/120초, 첫 게임 뒤·타이브레이크 중 연속, 시간 기준점, 29b 라켓 제외, 29c 체력 회복 시간 없음), 10조(홀수 게임·세트 짝수 시 다음 세트 첫 게임 뒤·타이브레이크 6포인트), 4조 사례 4, 부록 VI 노애드, 벌칙 조항 없음 — WebFetch 저장 사본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/live-well/eat-well/water-drinks-nutrition/",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "NHS 수분(2023-05-17 검토, 다음 검토 2026-05-17): 6~8잔, 'This is just a guide', 더운 환경·오래 활동 시 더, 땀 흘리면 더 — WebFetch"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:00:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json",
+        "contentHash": "df2c3c95538f36a57f9aea935dd018bd92ab5bc5ee7e9cf0ead850df446609c5"
       },
       "checks": [],
       "deployment": {
@@ -77012,7 +77336,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -77025,9 +77349,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 93 second fix author (executor); Risky batch 93 fix authors (executor)",
+      "readerQuestion": "브레이크포인트 직후 주어진 시간 안에서 리셋 루틴을 어떻게 적용하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "65f0dc228bbe2274e806eb019e663504a46225c70e16b93a985ccbb737312cca",
@@ -77037,18 +77361,114 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e4d5acd1678f14398599960a48c42cc9ccb77b228107c7ab8cd006393cca6c8f",
-        "scores": {},
-        "score": null,
+        "contentHash": "255a7ebc55c70eca8e5cfff644185a04930d7e129fd3162d10211a4c8b3ac868",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "29조: 포인트 사이 최대 25초, 포인트가 끝난 순간부터 다음 첫 서브까지, 엔드 교체 최대 90초, 세트 첫 게임 뒤·타이브레이크 중 연속 경기, 세트 휴식 최대 120초, 29조에 벌칙 문구 없음",
+            "10조: 첫 번째·세 번째·이후 홀수 게임 뒤 엔드 교체, 세트 게임 합이 짝수면 다음 세트 첫 게임 뒤 교체",
+            "부록 VI 노애드: 듀스에서 결정적 포인트, 리시버가 오른쪽·왼쪽 선택(저장 사본 2026-12-28 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/green-light--yellow-light--routines-to-succeed-on-the-tennis-cou.html",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "Larry Lauer, 2021-11-04. 그린 루틴 Respond·Recover·Refocus·Ready, 지난 포인트를 놓고 현재 포인트에 집중",
+            "Ready: 'Bounce the ball a certain number of times.' 'Sway back and forth, take a deep breath and lock in.' 'You are now no longer thinking.' 'Quiet your mind and trust what you are doing.'",
+            "옐로 라이트: emotional, anxious, tight, down 0-30 on serve 등, 수건·펜스에서 한 걸음 물러나 시간을 더 씀, 'Breathe and believe', 실수 그림 지우고 바꾸기·걸어 나오며 깊은 숨·수건으로 닦고 게임 계획·발 움직이기(저장 사본 2026-12-27 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/during_the_match_stay_engaged_focused_and_disciplined",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "2015-06-04, Lauer와 USTA 코치진: 긍정적 몸짓, 가능하면 부정적 반응 피하기, 반응은 대체로 중립, 체인지오버에서 잘 풀리면 단순하게·잘 되는 것에 전념, 안 풀리면 해결책 생각(저장 사본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/breathe-and-believe",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "팟캐스트에서 Lauer: 선수들이 'get uncomfortable and they dial down too soon' — 본문 '불편해지면 너무 일찍 힘을 빼는 것이 흔한 문제'와 일치(저장 사본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-disorder-signs/",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "의학적 도움 문장: 'If you're struggling to cope with feelings of anxiety, fear and panic and the things you're doing are not helping, then you may need medical help.' — 원문 접속사가 'and'이며 본문 '힘들고 … 도움이 되지 않는다면'과 일치",
+            "'See a GP if' 세 항목 글자 그대로 일치",
+            "'Get urgent help' 상자: 'Support is available if you or someone you know is having a mental health crisis or emergency, no matter what you're going through.' 글자 그대로 일치(상자에 전화번호 없음). 검토일 2026-07-13"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148974747",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "109 줄: '자살예방상담 109는 24시간 국민 곁을 지킵니다.' 문장이 2026-11-02 보건복지부 한컷에 글자 그대로 있음(저장 사본, 2026-12-04 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148975768",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "109 줄: '자살예방상담전화 109 상담인력을 확충하고 상담체계를 개선하고 있습니다' 문장이 2026-11-16 보건복지부 설명자료에 글자 그대로 있음(저장 사본, 2026-12-28 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/briefing/policyBriefingView.do?newsId=156772454",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "109 줄: '위기의 순간 시도자나 마음의 어려움을 호소하는 국민이 누구나 전화하여 도움을 받을 수 있도록 109 전화상담원을 200명까지 확충' 문장이 2026-07-28 발표에 그대로 있음(확충 계획으로 옮김, 저장 사본 2026-12-27 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/906/1-2-1-4/parsed/content.view.html",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "119 줄: 표 제목 '반드시 119의 도움을 받아야 하는 응급상황' 목록에 '자살기도'가 있고, '응급환자를 발견하면 119안전신고센터로 전화(☎ 119) 또는 문자(SMS 및 MMS)로 도움을 요청' 문장이 있음(저장 사본, 2026-12-28 수집). 본문은 인터넷 신고 경로만 생략했고 기준을 좁히지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:00:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-A-editorial-review.json",
+        "contentHash": "255a7ebc55c70eca8e5cfff644185a04930d7e129fd3162d10211a4c8b3ac868"
       },
       "checks": [],
       "deployment": {
@@ -77062,7 +77482,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -77075,9 +77495,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 93 second fix author (executor); Risky batch 93 fix authors (executor)",
+      "readerQuestion": "한 달 동안 모은 리셋 기록을 어떻게 돌아보고 다음 달에 바꿀 것을 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "8697e38103c0321bcf10c8a9d6461c12a1f98efd36ed22547e0b19358939550b",
@@ -77087,18 +77507,105 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "869df1f2f32e9572a60cfc59c3773991fb91a84d4a30b13e8925cd76630547ed",
-        "scores": {},
-        "score": null,
+        "contentHash": "8aed80af3861e567d7c3048a4e763b4ec495eb2fe7358885fa2250abad672ec5",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "2015-06-04: 무슨 일이 왜 있었는지 돌아보기, 걱정은 다음 날 실행할 계획 또는 내려놓기, 경기를 본 코치·부모·팀 동료의 관점에서 배우기. 영상은 다음 날 정신적 리허설용으로만 언급(저장 사본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "Larry Lauer, 2017-04-17. 그린 라이트 네 단계 Respond·Relax·Refocus·Ready",
+            "Ready: 'Bounce the ball however many times you feel comfortable according to your routine; sway back and forth, take a deep breath and lock in on the ball.'",
+            "'Play the point when you are fully ready, not before.'",
+            "각 단계의 의미, 'Routines are only as good as they are used consistently'(뇌를 훈련), 선수가 스스로 정함, 코치는 선수가 루틴을 만들게 함, 계획을 알고 마음을 정한 뒤 라인으로, 'A bad plan is better than no plan at all'(저장 사본, 수집일 표시 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "29조: 포인트 사이 최대 25초, 포인트가 끝난 순간부터 다음 첫 서브까지, 엔드 교체 최대 90초, 세트 첫 게임 뒤·타이브레이크 중 연속 경기, 세트 휴식 최대 120초, 29조에 벌칙 문구 없음",
+            "10조: 첫 번째·세 번째·이후 홀수 게임 뒤 엔드 교체, 세트 게임 합이 짝수면 다음 세트 첫 게임 뒤 교체",
+            "부록 VI 노애드: 듀스에서 결정적 포인트, 리시버가 오른쪽·왼쪽 선택(저장 사본 2026-12-28 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "'See a GP if' 세 항목 영어 원문 글자 그대로 일치",
+            "'Support is available if you or someone you know is having a mental health crisis or emergency, no matter what you're going through.' 일치(저장 사본, 2026-12-27 수집, 검토일 2026-07-13)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148974747",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "109 줄: '자살예방상담 109는 24시간 국민 곁을 지킵니다.' 문장이 2026-11-02 보건복지부 한컷에 글자 그대로 있음(저장 사본, 2026-12-04 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148975768",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "109 줄: '자살예방상담전화 109 상담인력을 확충하고 상담체계를 개선하고 있습니다' 문장이 2026-11-16 보건복지부 설명자료에 글자 그대로 있음(저장 사본, 2026-12-28 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/briefing/policyBriefingView.do?newsId=156772454",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "109 줄: '위기의 순간 시도자나 마음의 어려움을 호소하는 국민이 누구나 전화하여 도움을 받을 수 있도록 109 전화상담원을 200명까지 확충' 문장이 2026-07-28 발표에 그대로 있음(확충 계획으로 옮김, 저장 사본 2026-12-27 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/906/1-2-1-4/parsed/content.view.html",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "119 줄: 표 제목 '반드시 119의 도움을 받아야 하는 응급상황' 목록에 '자살기도'가 있고, '응급환자를 발견하면 119안전신고센터로 전화(☎ 119) 또는 문자(SMS 및 MMS)로 도움을 요청' 문장이 있음(저장 사본, 2026-12-28 수집). 본문은 인터넷 신고 경로만 생략했고 기준을 좁히지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:00:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json",
+        "contentHash": "8aed80af3861e567d7c3048a4e763b4ec495eb2fe7358885fa2250abad672ec5"
       },
       "checks": [],
       "deployment": {
@@ -77112,7 +77619,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -77125,9 +77632,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 93 second fix author (executor); Risky batch 93 fix authors (executor)",
+      "readerQuestion": "파트너가 내 포인트 사이 루틴을 관찰하며 함께 연습하려면 어떻게 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "25c1f292b56dd04126836ddf2ce31ee41d16a19011a227a9826deaff17e6cafc",
@@ -77137,18 +77644,68 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f29caf6f9d49b1d03f010139865e97797f6f3f7148d5ca1e895b7b7fff4c169c",
-        "scores": {},
-        "score": null,
+        "contentHash": "b061b2d21fadabe9c46119f8639524e0271680ac64b86f32e70838a1b0020b9d",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "Larry Lauer, 2017-04-17. 그린 라이트 네 단계 Respond·Relax·Refocus·Ready",
+            "Ready: 'Bounce the ball however many times you feel comfortable according to your routine; sway back and forth, take a deep breath and lock in on the ball.'",
+            "'Play the point when you are fully ready, not before.'",
+            "각 단계의 의미, 'Routines are only as good as they are used consistently'(뇌를 훈련), 선수가 스스로 정함, 코치는 선수가 루틴을 만들게 함, 계획을 알고 마음을 정한 뒤 라인으로, 'A bad plan is better than no plan at all'(저장 사본, 수집일 표시 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/during_the_match_stay_engaged_focused_and_disciplined",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "2015-06-04, Lauer와 USTA 코치진: 긍정적 몸짓, 가능하면 부정적 반응 피하기, 반응은 대체로 중립, 체인지오버에서 잘 풀리면 단순하게·잘 되는 것에 전념, 안 풀리면 해결책 생각(저장 사본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "2015-06-04: 무슨 일이 왜 있었는지 돌아보기, 걱정은 다음 날 실행할 계획 또는 내려놓기, 경기를 본 코치·부모·팀 동료의 관점에서 배우기. 영상은 다음 날 정신적 리허설용으로만 언급(저장 사본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "29조: 포인트 사이 최대 25초, 포인트가 끝난 순간부터 다음 첫 서브까지, 엔드 교체 최대 90초, 세트 첫 게임 뒤·타이브레이크 중 연속 경기, 세트 휴식 최대 120초, 29조에 벌칙 문구 없음",
+            "10조: 첫 번째·세 번째·이후 홀수 게임 뒤 엔드 교체, 세트 게임 합이 짝수면 다음 세트 첫 게임 뒤 교체",
+            "부록 VI 노애드: 듀스에서 결정적 포인트, 리시버가 오른쪽·왼쪽 선택(저장 사본 2026-12-28 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:00:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json",
+        "contentHash": "b061b2d21fadabe9c46119f8639524e0271680ac64b86f32e70838a1b0020b9d"
       },
       "checks": [],
       "deployment": {
@@ -77162,7 +77719,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -77175,9 +77732,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 93 second fix author (executor); Risky batch 93 fix authors (executor)",
+      "readerQuestion": "연습 경기에서 리셋 루틴을 몸에 붙이려면 어떤 순서로 반복하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "e50a702b141e4cfa990e41af112ea8633ba002163f72d8b6b8fb83a3e2408d74",
@@ -77187,18 +77744,59 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "423342a42ebdbaf8c3b47d3eea3104764b6b2025acd6e2e03cf616c7162ba9c2",
-        "scores": {},
-        "score": null,
+        "contentHash": "d892954458f6a30908700eafe14063b731ecfe71f4b9cbe9a22ace478eeb6f98",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "Larry Lauer, 2017-04-17. 그린 라이트 네 단계 Respond·Relax·Refocus·Ready",
+            "Ready: 'Bounce the ball however many times you feel comfortable according to your routine; sway back and forth, take a deep breath and lock in on the ball.'",
+            "'Play the point when you are fully ready, not before.'",
+            "각 단계의 의미, 'Routines are only as good as they are used consistently'(뇌를 훈련), 선수가 스스로 정함, 코치는 선수가 루틴을 만들게 함, 계획을 알고 마음을 정한 뒤 라인으로, 'A bad plan is better than no plan at all'(저장 사본, 수집일 표시 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "29조: 포인트 사이 최대 25초, 포인트가 끝난 순간부터 다음 첫 서브까지, 엔드 교체 최대 90초, 세트 첫 게임 뒤·타이브레이크 중 연속 경기, 세트 휴식 최대 120초, 29조에 벌칙 문구 없음",
+            "10조: 첫 번째·세 번째·이후 홀수 게임 뒤 엔드 교체, 세트 게임 합이 짝수면 다음 세트 첫 게임 뒤 교체",
+            "부록 VI 노애드: 듀스에서 결정적 포인트, 리시버가 오른쪽·왼쪽 선택(저장 사본 2026-12-28 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress",
+          "checkedAt": "2026-12-29T09:00:12+09:00",
+          "claims": [
+            "진정 호흡: 억지로 하지 않고 편한 만큼 배 깊숙이, 코로 들이쉬고 입으로 내쉬기, 1부터 5까지 세기(처음엔 5까지 못 갈 수 있음), 최소 5분 반복, 스트레스·불안·공황용. 검토일 2026-06-12(저장 사본 2026-12-28 수집)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:00:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json",
+        "contentHash": "d892954458f6a30908700eafe14063b731ecfe71f4b9cbe9a22ace478eeb6f98"
       },
       "checks": [],
       "deployment": {
@@ -77212,7 +77810,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -77225,9 +77823,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 93 fix author (executor); Risky batch 93 fix authors (executor)",
+      "readerQuestion": "타이브레이크나 매치포인트처럼 긴장된 포인트 사이에는 리셋 루틴을 어떻게 바꿔야 하나?",
       "differentiation": null,
       "before": {
         "contentHash": "18d3ab85e9b8aff735f1f0e2f48b90afe08f0ce85287a27cb1e3df2e9f63dafe",
@@ -77237,18 +77835,99 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f350170efc8384888f50288e4dd6bb2da0189d5f73e36a213de6930145b2703e",
-        "scores": {},
-        "score": null,
+        "contentHash": "f399ddf8b125ca8fff87d7c04f14855310eb18103d90aa901084df2c18c7bb40",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "USTA 2017(Lauer, 2017-04-17): 그린 라이트 네 단계(Respond·Relax·Refocus·Ready)와 예시 동작, 옐로 라이트 신호(emotional, anxious, tight, down 0-30, up break point…, any time you feel you need to overcome something), breathe and believe, 나쁜 계획이라도 없는 것보다 낫다, 꾸준히·의미·선수 스스로 만들기, 단순·통제 가능 — WebFetch 저장 사본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/during_the_match_stay_engaged_focused_and_disciplined",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "USTA 2015-06-04 경기 중: neutral reactions, fist pumping, avoid negativity, positive body language, take more time/towel, 체인지오버 'be simple-minded and commit to what is working'/'think of potential solutions' — WebFetch 저장 사본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "ITF 2026 규칙 29조(25/90/120초, 첫 게임 뒤·타이브레이크 중 연속, 시간 기준점, 29b 라켓 제외, 29c 체력 회복 시간 없음), 10조(홀수 게임·세트 짝수 시 다음 세트 첫 게임 뒤·타이브레이크 6포인트), 4조 사례 4, 부록 VI 노애드, 벌칙 조항 없음 — WebFetch 저장 사본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "NHS 호흡법(2026-06-12 검토): 5단계, 최소 5분, stress·anxiety·panic용; '불편하면 멈추라' 문구는 원문에 없음 — WebFetch 저장 사본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "NHS Anxiety, fear and panic(2026-07-13 검토): See a GP 세 항목 원문, 'Support is available … no matter what you're going through.' — WebFetch 저장 사본(2026-12-27)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148974747",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "보건복지부 정책브리핑 한컷 2026-11-02: '자살예방상담 109는 24시간 국민 곁을 지킵니다' 원문 일치 — WebFetch 저장 사본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148975768",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "보건복지부 2026-11-16 설명자료: '자살예방상담전화 109 상담인력을 확충하고 상담체계를 개선하고 있습니다' 원문 일치; '24시간' 표현 없음 — WebFetch 저장 사본(2026-12-28)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/906/1-2-1-4/parsed/content.view.html",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "찾기쉬운 생활법령정보 응급환자 신고: '반드시 119의 도움을 받아야 하는 응급상황' 표에 '자살기도' 있음; '119안전신고센터로 전화(☎ 119) 또는 문자(SMS 및 MMS)로 도움을 요청' 있음; 병원 응급실 신고도 가능하다고 적음 — WebFetch 저장 사본(2026-12-28)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:00:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json",
+        "contentHash": "f399ddf8b125ca8fff87d7c04f14855310eb18103d90aa901084df2c18c7bb40"
       },
       "checks": [],
       "deployment": {
@@ -77262,7 +77941,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -77275,9 +77954,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 93 fix author (executor); Risky batch 93 fix authors (executor)",
+      "readerQuestion": "경기 뒤 감정이 흔들린 순간을 어떻게 기록해야 반복되는 패턴을 찾을 수 있나?",
       "differentiation": null,
       "before": {
         "contentHash": "d125a4dbc0bcc0be37b345371c5b0d792d922dd9b27943f70f99912d0450d62f",
@@ -77287,18 +77966,90 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6388c29f63f8ab39aa056b3e7f8be5feb2c3bc03b1b159eb94bf080583868678",
-        "scores": {},
-        "score": null,
+        "contentHash": "76592f3c5e38af45e7a7183ded22232888a362828ecef51054177c2cdb548f13",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "USTA 2015-06-04 경기 후: 무슨 일이 왜 있었는지, 지켜본 코치·부모·팀 동료와 이야기, 메모장(수면 맥락), 걱정은 계획 또는 내려놓기; 자기 경기 영상 권고 없음 — WebFetch 저장 사본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "USTA 2017(Lauer, 2017-04-17): 그린 라이트 네 단계(Respond·Relax·Refocus·Ready)와 예시 동작, 옐로 라이트 신호(emotional, anxious, tight, down 0-30, up break point…, any time you feel you need to overcome something), breathe and believe, 나쁜 계획이라도 없는 것보다 낫다, 꾸준히·의미·선수 스스로 만들기, 단순·통제 가능 — WebFetch 저장 사본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "ITF 2026 규칙 29조(25/90/120초, 첫 게임 뒤·타이브레이크 중 연속, 시간 기준점, 29b 라켓 제외, 29c 체력 회복 시간 없음), 10조(홀수 게임·세트 짝수 시 다음 세트 첫 게임 뒤·타이브레이크 6포인트), 4조 사례 4, 부록 VI 노애드, 벌칙 조항 없음 — WebFetch 저장 사본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "NHS Anxiety, fear and panic(2026-07-13 검토): See a GP 세 항목 원문, 'Support is available … no matter what you're going through.' — WebFetch 저장 사본(2026-12-27)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148974747",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "보건복지부 정책브리핑 한컷 2026-11-02: '자살예방상담 109는 24시간 국민 곁을 지킵니다' 원문 일치 — WebFetch 저장 사본"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148975768",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "보건복지부 2026-11-16 설명자료: '자살예방상담전화 109 상담인력을 확충하고 상담체계를 개선하고 있습니다' 원문 일치; '24시간' 표현 없음 — WebFetch 저장 사본(2026-12-28)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/906/1-2-1-4/parsed/content.view.html",
+          "checkedAt": "2026-12-28T23:20:25+09:00",
+          "claims": [
+            "찾기쉬운 생활법령정보 응급환자 신고: '반드시 119의 도움을 받아야 하는 응급상황' 표에 '자살기도' 있음; '119안전신고센터로 전화(☎ 119) 또는 문자(SMS 및 MMS)로 도움을 요청' 있음; 병원 응급실 신고도 가능하다고 적음 — WebFetch 저장 사본(2026-12-28)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:00:12+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch93-B-editorial-review.json",
+        "contentHash": "76592f3c5e38af45e7a7183ded22232888a362828ecef51054177c2cdb548f13"
       },
       "checks": [],
       "deployment": {
@@ -77312,7 +78063,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
