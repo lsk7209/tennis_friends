@@ -1,0 +1,497 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-29T14:36:57+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 다시 읽음(모두 저장본 stored copy로 응답): ITF 2026 Rules PDF(제26조 본문·사례 1~5, 제29조 a 전문, 제24조 g/h), USTA Tennis 101 for Adults PDF, USTA Net Generation Yellow Ball PDF(앞 100,000자; 마지막 997자 미확인, © 2019 확인), USTA Lizanne Jinkerts drop volley 글, LTA Matt Smith footwork 글, Tennis Australia 용어집, AAOS OrthoInfo Athletic Shoes(표시 날짜 없음), NHS Ankle pain(GP·111 목록 전체, 2025-11-20 검토), USTA Player Development post-match tips(2015-06-04). 열지 못한 출처 없음. 10분 제한으로 렌더링 화면 대비 검사는 하지 않았고 HTML 구조(caption·scope)만 확인.",
+  "scope": "/blog/tennis-split-step-reaction-beginner-checklist; /blog/tennis-split-step-reaction-common-mistakes; /blog/tennis-split-step-reaction-comparison-guide; /blog/tennis-split-step-reaction-equipment-setup; /blog/tennis-split-step-reaction-match-application",
+  "items": [
+    {
+      "route": "/blog/tennis-split-step-reaction-beginner-checklist",
+      "contentHash": "5011113bbe20b757cf6aa26937d1d820cc5e0f42fda438d3eb32ff6a3456a022",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA Tennis 101 코칭 포인트 세 줄(Split step as partner hits the ball, Quick feet·split step·prepare the racquet, Recover to ready position)을 원문 그대로 정확히 옮겼습니다.",
+        "높이·발 너비 기준이 자료에 없다고 밝히고 효과를 약속하지 않아 정직합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "멈춰야 할 때(NHS 111 목록)",
+          "reason": "NHS 원문 'you heard a snap, grinding or popping noise at the time of injury' 중 popping이 '뚝 하는 소리나 갈리는 소리'로만 옮겨져 세 가지 소리 중 하나가 명시적으로 빠졌습니다. 나머지 GP 5항목·111 5항목은 원문과 일치합니다.",
+          "fix": "'다칠 때 뚝 하거나 딱 하고 터지는 소리, 또는 갈리는 소리가 났을 때'처럼 snap·popping·grinding 세 가지를 모두 옮기세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "연습 한 번 끝나고 적는 점검표",
+          "reason": "점검표 네 줄이 다섯 가지 확인 항목과 1:1로 맞지 않아(‘한 번에 하나만 보기’ 칸 없음) 그대로 쓰기 조금 헷갈립니다.",
+          "fix": "표에 '오늘 본 항목 하나' 칸을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "도입부·멈춰야 할 때",
+          "reason": "USTA 'Split step as partner hits the ball' 인용 도입과 NHS 발목 블록이 A 계열 다섯 편에 거의 같은 문장으로 반복되어 시리즈 안 차별성이 줄어듭니다.",
+          "fix": "도입 인용을 이 글의 질문에 맞게 한 문장으로 줄이고, NHS 블록은 문구는 유지하되 앞뒤 맥락을 글마다 다르게 쓰세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "점검표 첫 줄",
+          "reason": "'딛다'는 모음 어미와 결합하지 않으므로 '딛었다'는 비표준 활용입니다(표준: 디뎌, 디뎠다, 디딘, 디딜).",
+          "fix": "'디뎌/디뎠다/디딘/디딜'로 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-101",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "파트너가 칠 때 스플릿 스텝",
+            "빠른 발·스플릿 스텝·라켓 준비",
+            "준비 자세로 돌아오기"
+          ]
+        },
+        {
+          "id": "lta-footwork",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/improve-your-tennis-footwork-on-court-with-these-simple-tips/",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "LTA expert coach Matt Smith: 바깥쪽 다리로 밀어 가운데 리커버리 위치로"
+          ]
+        },
+        {
+          "id": "nhs-ankle",
+          "url": "https://www.nhs.uk/symptoms/foot-pain/ankle-pain/",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "GP 5항목, NHS 111 항목, 2025-11-20 검토"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 저장소에 있는 글·유틸리티로 연결되며 src/data/blog-unavailable.js 목록 슬러그는 없습니다. 반응 속도·부상 예방 약속 없음, 편집부 제안 표시 일관됨."
+      ],
+      "reviewedAt": "2026-12-29T14:36:57+09:00"
+    },
+    {
+      "route": "/blog/tennis-split-step-reaction-common-mistakes",
+      "contentHash": "b1af2a41d7c43527a627e806ef42e4c19aaa87717bef0d00b3ada25a32b5e8c7",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 2026 제26조 본문과 사례 2(방해받는다고 생각해 멈춘 선수는 포인트를 잃음)를 정확히 인용해 실전 판단에 쓸모가 있습니다.",
+        "실수 유형을 통계가 아닌 편집부 관찰로 명시했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "멈춰야 할 때(NHS 111 목록)",
+          "reason": "NHS 원문 'you heard a snap, grinding or popping noise at the time of injury' 중 popping이 '뚝 하는 소리나 갈리는 소리'로만 옮겨져 세 가지 소리 중 하나가 명시적으로 빠졌습니다. 나머지 GP 5항목·111 5항목은 원문과 일치합니다.",
+          "fix": "'다칠 때 뚝 하거나 딱 하고 터지는 소리, 또는 갈리는 소리가 났을 때'처럼 snap·popping·grinding 세 가지를 모두 옮기세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "자주 보이는 다섯 가지 실수 표",
+          "reason": "'너무 일찍 딛고 멈춰 버린다' 행의 '작은 걸음 유지' 제안은 근거 자료가 없는 편집부 제안인데 표 안에서는 USTA 기준 열과 붙어 있어 출처로 오해될 수 있습니다.",
+          "fix": "해당 칸 끝에 '(편집부 제안)'을 다시 표시하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "도입부·멈춰야 할 때",
+          "reason": "USTA 'Split step as partner hits the ball' 인용 도입과 NHS 발목 블록이 A 계열 다섯 편에 거의 같은 문장으로 반복되어 시리즈 안 차별성이 줄어듭니다.",
+          "fix": "도입 인용을 이 글의 질문에 맞게 한 문장으로 줄이고, NHS 블록은 문구는 유지하되 앞뒤 맥락을 글마다 다르게 쓰세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "실수 표·고치는 순서",
+          "reason": "'딛다'는 모음 어미와 결합하지 않으므로 '딛어', '딛은'는 비표준 활용입니다(표준: 디뎌, 디뎠다, 디딘, 디딜).",
+          "fix": "'디뎌/디뎠다/디딘/디딜'로 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-101",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "Split step as partner hits the ball",
+            "Recover to ready position"
+          ]
+        },
+        {
+          "id": "usta-jinkerts",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-a-successful-drop-volley.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "네트로 다가가며 스플릿 스텝(Lizanne Jinkerts, USTA National Campus)"
+          ]
+        },
+        {
+          "id": "lta-footwork",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/improve-your-tennis-footwork-on-court-with-these-simple-tips/",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "바깥쪽 다리로 밀어 리커버리"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "제26조 본문, 사례 2"
+          ]
+        },
+        {
+          "id": "nhs-ankle",
+          "url": "https://www.nhs.uk/symptoms/foot-pain/ankle-pain/",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "GP·111 목록"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 저장소에 있는 글·유틸리티로 연결되며 src/data/blog-unavailable.js 목록 슬러그는 없습니다. 반응 속도·부상 예방 약속 없음, 편집부 제안 표시 일관됨."
+      ],
+      "reviewedAt": "2026-12-29T14:36:57+09:00"
+    },
+    {
+      "route": "/blog/tennis-split-step-reaction-comparison-guide",
+      "contentHash": "446fa3f3a650dde3e213b36a17f04da2f9f298d348c0a787d0a978bdbf78e172",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "실력 단계별 공식 기준이 없다는 점을 분명히 하고 NTRP 점수 대신 행동 기준으로 나눴습니다.",
+        "공통 기준(USTA)과 편집부 배치를 표의 근거 칸에서 구분했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "멈춰야 할 때(NHS 111 목록)",
+          "reason": "NHS 원문 'you heard a snap, grinding or popping noise at the time of injury' 중 popping이 '뚝 하는 소리나 갈리는 소리'로만 옮겨져 세 가지 소리 중 하나가 명시적으로 빠졌습니다. 나머지 GP 5항목·111 5항목은 원문과 일치합니다.",
+          "fix": "'다칠 때 뚝 하거나 딱 하고 터지는 소리, 또는 갈리는 소리가 났을 때'처럼 snap·popping·grinding 세 가지를 모두 옮기세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "단계별 비교표",
+          "reason": "단계 구분·우선순위가 모두 편집부 기준이고 공통 기준은 입문 체크리스트와 같아 독자가 새로 얻는 판단 정보가 적습니다.",
+          "fix": "'이미 쓰는 단계'에 리턴·네트 장면별 확인법(Net Generation First Four, Charge! Doubles 목표 등 근거)을 한두 줄 보강하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "도입부·멈춰야 할 때",
+          "reason": "USTA 'Split step as partner hits the ball' 인용 도입과 NHS 발목 블록이 A 계열 다섯 편에 거의 같은 문장으로 반복되어 시리즈 안 차별성이 줄어듭니다.",
+          "fix": "도입 인용을 이 글의 질문에 맞게 한 문장으로 줄이고, NHS 블록은 문구는 유지하되 앞뒤 맥락을 글마다 다르게 쓰세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "다음 단계로 넘어갈 때의 판단",
+          "reason": "넘어가는 판단이 '대부분'이라는 감각 기준 한 문단뿐이라 비교 글로서 깊이가 얕습니다.",
+          "fix": "기록 지표 편의 분수 기록(한 수/본 수)과 연결해 판단 예시를 하나 넣으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "단계별 비교표",
+          "reason": "'딛다'는 모음 어미와 결합하지 않으므로 '딛었는지', '딛은 뒤'는 비표준 활용입니다(표준: 디뎌, 디뎠다, 디딘, 디딜).",
+          "fix": "'디뎌/디뎠다/디딘/디딜'로 고치세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "전체",
+          "reason": "'초보 vs 중급 비교'라는 검색 의도에 비해 입문 체크리스트와 겹치는 내용이 많아 별도 글의 필요성이 약합니다.",
+          "fix": "도입에서 이 글이 입문 체크리스트와 무엇이 다른지 한 문장으로 밝히세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-101",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "공통 기준 3줄, 드롭 히트·미니 테니스 수업 구성"
+          ]
+        },
+        {
+          "id": "usta-jinkerts",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-a-successful-drop-volley.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "네트로 가며 스플릿 스텝"
+          ]
+        },
+        {
+          "id": "lta-footwork",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/improve-your-tennis-footwork-on-court-with-these-simple-tips/",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "바깥 다리로 밀어 가운데로"
+          ]
+        },
+        {
+          "id": "nhs-ankle",
+          "url": "https://www.nhs.uk/symptoms/foot-pain/ankle-pain/",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "GP·111 목록"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 저장소에 있는 글·유틸리티로 연결되며 src/data/blog-unavailable.js 목록 슬러그는 없습니다. 반응 속도·부상 예방 약속 없음, 편집부 제안 표시 일관됨."
+      ],
+      "reviewedAt": "2026-12-29T14:36:57+09:00"
+    },
+    {
+      "route": "/blog/tennis-split-step-reaction-equipment-setup",
+      "contentHash": "ef7ac6080902107f808dbc440bb683afdf3ed68b8e591527a8cf1fee2ed23d85",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "AAOS 안내(코트화는 모든 방향 안정성, 하루 끝에 신어 보기, 1/2인치 여유, 운동 양말, 뒤꿈치 고정, 끈 조이고 양발 착용, 쿠션은 쓰지 않아도 약해질 수 있음)를 원문과 맞게 옮겼습니다.",
+        "러닝화 마일 기준을 테니스화로 옮기지 않은 판단이 정확합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "멈춰야 할 때(NHS 111 목록)",
+          "reason": "NHS 원문 'you heard a snap, grinding or popping noise at the time of injury' 중 popping이 '뚝 하는 소리나 갈리는 소리'로만 옮겨져 세 가지 소리 중 하나가 명시적으로 빠졌습니다. 나머지 GP 5항목·111 5항목은 원문과 일치합니다.",
+          "fix": "'다칠 때 뚝 하거나 딱 하고 터지는 소리, 또는 갈리는 소리가 났을 때'처럼 snap·popping·grinding 세 가지를 모두 옮기세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "코트화가 어떤 신발인가·참고 자료",
+          "reason": "'AAOS OrthoInfo(2025년 4월 동료 검토)'라는 날짜는 페이지에 표시되지 않고 검토자 공개 링크 주소에만 04-09-2025가 들어 있습니다. 화면상 확인 가능한 날짜가 아닙니다.",
+          "fix": "'날짜 표기 없음(동료 검토 표시)'으로 바꾸거나 날짜를 빼세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "그날의 바닥 행",
+          "reason": "바닥 점검은 근거 없는 한 줄뿐이라 제목의 '바닥 상태' 절반이 얇습니다.",
+          "fix": "젖은 코트·모래 등 미끄러운 상황에서 연습을 줄이는 구체 행동을 편집부 제안으로 한두 개 더 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "도입부·멈춰야 할 때",
+          "reason": "USTA 'Split step as partner hits the ball' 인용 도입과 NHS 발목 블록이 A 계열 다섯 편에 거의 같은 문장으로 반복되어 시리즈 안 차별성이 줄어듭니다.",
+          "fix": "도입 인용을 이 글의 질문에 맞게 한 문장으로 줄이고, NHS 블록은 문구는 유지하되 앞뒤 맥락을 글마다 다르게 쓰세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "점검표·FAQ",
+          "reason": "'딛다'는 모음 어미와 결합하지 않으므로 '딛어 보기', '딛을 때'는 비표준 활용입니다(표준: 디뎌, 디뎠다, 디딘, 디딜).",
+          "fix": "'디뎌/디뎠다/디딘/디딜'로 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aaos-shoes",
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "코트화 정의·안정성",
+            "신발 맞추는 법",
+            "쿠션 노화",
+            "교체 거리는 러닝화 기준"
+          ]
+        },
+        {
+          "id": "nhs-ankle",
+          "url": "https://www.nhs.uk/symptoms/foot-pain/ankle-pain/",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "GP·111 목록"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 저장소에 있는 글·유틸리티로 연결되며 src/data/blog-unavailable.js 목록 슬러그는 없습니다. 반응 속도·부상 예방 약속 없음, 편집부 제안 표시 일관됨."
+      ],
+      "reviewedAt": "2026-12-29T14:36:57+09:00"
+    },
+    {
+      "route": "/blog/tennis-split-step-reaction-match-application",
+      "contentHash": "87bf91ffb36038307f1b1ee3f65da19013a893fd522e14e4557dba5712d54d19",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 2026 제29조 a(25초·90초·120초, 첫 게임 뒤와 타이브레이크 중 휴식 없이 엔드 교대)와 제26조 사례 5(복식 파트너 위치)를 원문과 정확히 일치하게 옮겼습니다.",
+        "리턴·랠리·네트 세 장면으로 나눠 시리즈 안에서 고유한 실전 관점을 줍니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "멈춰야 할 때(NHS 111 목록)",
+          "reason": "NHS 원문 'you heard a snap, grinding or popping noise at the time of injury' 중 popping이 '뚝 하는 소리나 갈리는 소리'로만 옮겨져 세 가지 소리 중 하나가 명시적으로 빠졌습니다. 나머지 GP 5항목·111 5항목은 원문과 일치합니다.",
+          "fix": "'다칠 때 뚝 하거나 딱 하고 터지는 소리, 또는 갈리는 소리가 났을 때'처럼 snap·popping·grinding 세 가지를 모두 옮기세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "장면별 적용 표 서브 리턴 행",
+          "reason": "'토스가 올라갈 때 작은 걸음 시작'은 확인한 자료에 없는 편집부 적용인데 같은 줄에 USTA 근거가 있어 출처 범위가 흐립니다.",
+          "fix": "적용 칸이 편집부 제안임을 행 안에서 다시 밝히세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "도입부·멈춰야 할 때",
+          "reason": "USTA 'Split step as partner hits the ball' 인용 도입과 NHS 발목 블록이 A 계열 다섯 편에 거의 같은 문장으로 반복되어 시리즈 안 차별성이 줄어듭니다.",
+          "fix": "도입 인용을 이 글의 질문에 맞게 한 문장으로 줄이고, NHS 블록은 문구는 유지하되 앞뒤 맥락을 글마다 다르게 쓰세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "제29조 a 시간 규정",
+            "제26조 본문·사례 5"
+          ]
+        },
+        {
+          "id": "usta-101",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "athletic ready position(서브 리턴)",
+            "Quick feet, split step and prepare the racquet"
+          ]
+        },
+        {
+          "id": "usta-jinkerts",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-a-successful-drop-volley.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "네트로 가며 스플릿 스텝"
+          ]
+        },
+        {
+          "id": "lta-footwork",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/improve-your-tennis-footwork-on-court-with-these-simple-tips/",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "바깥 다리로 밀어 가운데로"
+          ]
+        },
+        {
+          "id": "nhs-ankle",
+          "url": "https://www.nhs.uk/symptoms/foot-pain/ankle-pain/",
+          "official": true,
+          "checkedAt": "2026-12-29T14:36:57+09:00",
+          "claims": [
+            "GP·111 목록"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 저장소에 있는 글·유틸리티로 연결되며 src/data/blog-unavailable.js 목록 슬러그는 없습니다. 반응 속도·부상 예방 약속 없음, 편집부 제안 표시 일관됨."
+      ],
+      "reviewedAt": "2026-12-29T14:36:57+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-29T14:36:57+09:00",
+  "postReviewEdits": [
+    {
+      "by": "Risky batch 97 integrator",
+      "at": "2026-12-29T14:39:00+09:00",
+      "routes": [
+        "/blog/tennis-split-step-reaction-beginner-checklist",
+        "/blog/tennis-split-step-reaction-common-mistakes",
+        "/blog/tennis-split-step-reaction-comparison-guide",
+        "/blog/tennis-split-step-reaction-equipment-setup",
+        "/blog/tennis-split-step-reaction-match-application"
+      ],
+      "change": "NHS ankle pain NHS 111 list: '뚝 하는 소리나 갈리는 소리' -> '뚝 하는 소리, 갈리는 소리나 펑 하는 소리' so the list matches the NHS 'snap, grinding or popping noise' item in full, as the reviewer's fix asked. No other text changed."
+    }
+  ]
+}
