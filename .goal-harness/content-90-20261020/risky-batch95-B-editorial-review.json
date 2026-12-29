@@ -1,0 +1,400 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-29T09:44:23+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ITF 2026 Rules PDF(저장본, 2026-12-28 14:14 UTC; Rule 5b·10·14·15·24(l)·26 및 사례·27 원칙/c/d/e·29), USTA Texas The Code PDF(실시간; 6·9·14·15·31·32·34항, 연도 표기 없음), USTA Friend at Court 2026 PDF(저장본 2026-10-05, 목차 항목 번호만; 120,000자 중 앞 100,000자만 읽음), USTA Texas Bratek 인터뷰(실시간; 'signal/cue' 미포함을 두 번 확인), USTA PNW 리그 규칙 PDF(저장본 2026-10-05), LTA 복식 신호 기사(실시간), Tennis Ireland 기사(실시간), USTA What's the score(실시간). goal-setting 코드는 저장소에서 읽음. 미검증: The Code 31항 전문(게임 스코어 부분만 확인), Friend at Court 본문 34항 문구.",
+  "scope": "/blog/tennis-doubles-communication-reset-record-metrics; /blog/tennis-doubles-communication-reset-monthly-review; /blog/tennis-doubles-communication-reset-partner-drill; /blog/tennis-doubles-communication-reset-practice-routine; /blog/tennis-doubles-communication-reset-pressure-situation",
+  "items": [
+    {
+      "route": "/blog/tennis-doubles-communication-reset-record-metrics",
+      "contentHash": "bf7fd8361a97a1a6067d7a43690ab8d04d032efb2806cd46dce57d8306fe1cbb",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 'goal' 원문 인용과 신호 뜻(편 손=가로채기, 주먹=제자리), PNW 문서 인용 문장이 원문과 글자 그대로 맞다.",
+        "비율·순위로 바꾸지 말라는 읽는 법이 과잉 해석을 막는다.",
+        "ITF 27조 원칙(이미 끝난 포인트 유지)을 정확히 썼다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "기록표·4주 틀",
+          "reason": "월간 점검 편 점검표와 다섯 칸이 같아 두 글의 경계가 얇음",
+          "fix": "이 글은 경기 직후 적는 방법(예시 기록 한 줄)을 보강"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3번 칸 가운데 공 엇갈림",
+          "reason": "출처 없는 편집부 칸인데 ITF 24조(l)처럼 관련 규칙도 언급하지 않음",
+          "fix": "ITF 24조(l)·15조를 관련 규칙으로 덧붙이기"
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "Rule 14·15·27 원칙"
+          ]
+        },
+        {
+          "id": "lta",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "goal 문장, 두 가지 이상 신호, 편 손/주먹 뜻"
+          ]
+        },
+        {
+          "id": "pnw",
+          "url": "https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "If doubles partners disagree on a call, the point goes to the opponent. Do not replay the point."
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-29T09:44:23+09:00"
+    },
+    {
+      "route": "/blog/tennis-doubles-communication-reset-monthly-review",
+      "contentHash": "dc2e24321b10d237f680ed51c6511ac3084bdd24ea5229d472c291310125b61d",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 27조 원칙·c항·e항 설명이 원문과 정확히 맞다.",
+        "목표 설정 페이지 설명(제목·현재·목표·단위·기한, safe-storage로 이 브라우저 저장, 진행률=현재/목표 비율)이 src/app/utility/goal-setting/page.tsx 코드와 일치한다.",
+        "Tennis Ireland 인용이 원문 그대로다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "월간 점검표",
+          "reason": "기록표 편과 같은 다섯 줄을 다시 써 중복이 큼",
+          "fix": "표를 '다음 달로 넘길 질문' 중심으로 줄이고 칸 정의는 기록표 편 링크로"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "다음 달 약속 예시",
+          "reason": "가운데 공·신호 엇갈림 줄에는 약속 예시가 없음",
+          "fix": "다섯 줄 모두에 약속 예시 하나씩"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ti",
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-doubles-communication-is-key",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "Doubles is a team game... 인용(2026-01-26)"
+          ]
+        },
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "Rule 14·15, Rule 27 원칙·(c)·(e)"
+          ]
+        },
+        {
+          "id": "pnw",
+          "url": "https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "파트너 콜 불일치 시 포인트 상대에게"
+          ]
+        },
+        {
+          "id": "lta",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "목표가 있는 대화"
+          ]
+        },
+        {
+          "id": "goal-code",
+          "url": "src/app/utility/goal-setting/page.tsx",
+          "official": false,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "목표 필드·safeStorageSet 저장·진행률 계산"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-29T09:44:23+09:00"
+    },
+    {
+      "route": "/blog/tennis-doubles-communication-reset-partner-drill",
+      "contentHash": "d18344a281101f5d867cbad09a224f4cd68976cafd6f97ee146272dd1e75ce13",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Tennis Ireland·LTA·PNW 인용 문장이 원문과 글자 그대로 맞다.",
+        "ITF 26조 사례 5를 정확히 한정해 인용했다.",
+        "드릴 3이 '말해도 되는 때' 규칙을 몸에 익히는 구체적 절차라 실용적이다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ '손가락 신호는...'",
+          "reason": "LTA 기사는 새끼손가락·검지·엄지와 T·가운데·와이드를 나열하지만 짝을 짓지 않는데, 같은 순서로 나열해 짝을 지은 것처럼 읽힘",
+          "fix": "'LTA 기사는 새끼손가락·검지·엄지로 서브 방향을 나타낸다고 하지만 어느 손가락이 어느 방향인지는 짝짓지 않는다'로 고칠 것"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "드릴 1·2",
+          "reason": "20분 연습 편과 내용 중복",
+          "fix": "드릴별 실패 신호·변형을 추가해 차별화"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "드릴 3",
+          "reason": "'내 공' 콜 드릴에 ITF 24조(l)(둘 다 건드리면 실점) 연결이 없음",
+          "fix": "관련 규칙 한 줄 추가"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ti",
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-doubles-communication-is-key",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "서브 예고 연습 포인트 인용(2026-01-26)"
+          ]
+        },
+        {
+          "id": "lta",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "신호 두 가지 이상, 첫 신호 서브 방향, 편 손/주먹 뜻, 손가락 세 개"
+          ]
+        },
+        {
+          "id": "pnw",
+          "url": "https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "공이 우리 쪽으로 올 때만 말하기, 고의 방해 C'mon 포인트 상실"
+          ]
+        },
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "Rule 26 사례 5"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-29T09:44:23+09:00"
+    },
+    {
+      "route": "/blog/tennis-doubles-communication-reset-practice-routine",
+      "contentHash": "ea88dde07cfbc60f1811ca47cca3a3741bd8edb3d677be50353ecdc95dcd92ab",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 14·15·29조, LTA 'goal' 문장(서브 방향·종류·네트 파트너 반응), Tennis Ireland 서브 예고 연습이 모두 원문과 맞다.",
+        "시간 합계 3+5+7+4+1=20분이 맞고 각 칸의 근거와 편집부 제안이 구분돼 있다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ '포인트 사이 대화는 얼마나'",
+          "reason": "29조 90초 설명에서 각 세트 첫 게임 뒤에는 쉬지 않고 교대한다는 예외가 빠짐(실전 적용 편에는 있음)",
+          "fix": "'세트 첫 게임 뒤와 타이브레이크 중에는 쉬지 않고 교대' 추가"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "20분 순서표 3~15분",
+          "reason": "파트너 드릴 편과 드릴 내용이 겹침(시간 배분만 다름)",
+          "fix": "이 글은 시간 배분·전환 기준에 집중하고 드릴 설명은 링크로 줄이기"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'끝났다는 기준' 열",
+          "reason": "기준이 편집부 제안뿐이고 시간이 모자랄 때 조정법이 FAQ 하나",
+          "fix": "코트 인원·시간별 변형 한두 개 추가"
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "Rule 14·15 순서",
+            "Rule 29 25초·90초"
+          ]
+        },
+        {
+          "id": "lta",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "포인트 사이 대화에 목표(서브 방향·종류·네트 파트너 반응)"
+          ]
+        },
+        {
+          "id": "ti",
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-doubles-communication-is-key",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "서버가 서브 방향을 알리는 연습 포인트로 습관 만들기(2026-01-26)"
+          ]
+        },
+        {
+          "id": "pnw",
+          "url": "https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "파트너 콜이 갈리면 포인트는 상대에게"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-29T09:44:23+09:00"
+    },
+    {
+      "route": "/blog/tennis-doubles-communication-reset-pressure-situation",
+      "contentHash": "33da013120ecdbb94463527b3d076e690a8d25b3c35b50ba87b5afa8d6ad5d09",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 5조 b항(복식 타이브레이크 팀 내 순서 유지), 10조(6포인트마다 교대), 27조 d항(홀수/짝수), 29조(휴식 없는 교대)가 모두 원문과 맞다.",
+        "타이브레이크 시점별로 말할 내용을 세 가지로 줄여 시리즈 안에서 뚜렷이 구별된다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "시점별 표 '순서가 이상하다고 느낄 때'",
+          "reason": "27조 d항 설명만 있고 복식에서 잘못 서브한 쪽의 폴트는 유지된다는 같은 항 단서가 빠져 실제 정정 때 헷갈릴 수 있음",
+          "fix": "27조 d항 마지막 문장(복식 팀이 순서를 틀린 경우 이미 나온 폴트 유지) 추가"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "25초 대화 틀",
+          "reason": "리시브 쪽 틀의 근거가 편집부 제안뿐",
+          "fix": "리시브 게임 대화 근거(Tennis Ireland 등)를 보강하거나 편집부 제안 명시 강화"
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "Rule 5b, Rule 10, Rule 27(d), Rule 29"
+          ]
+        },
+        {
+          "id": "lta",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "goal 문장, 편 손/주먹 신호"
+          ]
+        },
+        {
+          "id": "pnw",
+          "url": "https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:44:00+09:00",
+          "claims": [
+            "말할 수 있는 때, 고의 방해, 파트너 콜 불일치"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-29T09:44:23+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-29T09:44:23+09:00",
+  "postReviewEdits": []
+}

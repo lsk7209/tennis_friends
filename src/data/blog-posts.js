@@ -1779,10 +1779,10 @@ const scheduledPostSeedsPart3 = [
   {
     id: "tennis-doubles-communication-reset-beginner-checklist",
     title: "새 복식 파트너와 뛰기 전 정해둘 소통 체크리스트",
-    excerpt:
-      "복식 파트너와 처음 팀을 이룰 때 미리 정해두면 경기 중 다툼을 줄여주는 소통 규칙을 체크리스트로 정리했습니다.",
+    excerpt: "서브·리턴 순서, 강점과 약점, 라인 콜 원칙, 점수 부르기, 포인트 사이 연결까지 새 파트너와 경기 전에 맞출 다섯 가지를 ITF 2026 규칙, USTA The Code, USTA 코치 인터뷰에 맞춰 점검표로 정리했습니다.",
     category: "복식 운영",
-    tags: ["복식", "소통", "멘탈", "파트너", "초보가"],
+    tags: ["복식", "복식 소통", "새 파트너", "라인 콜", "경기 전 체크리스트"],
+    updatedAt: "2026-12-29T09:36:01+09:00",
   },
   {
     id: "tennis-doubles-communication-reset-common-mistakes",
@@ -1794,11 +1794,11 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-doubles-communication-reset-practice-routine",
-    title: "파트너와 말 맞추는 습관을 만드는 20분 연습법",
-    excerpt:
-      "경기 중 자연스러운 소통은 연습에서부터 만들어집니다. 짧은 시간에 말 맞추는 습관을 들이는 연습 구성을 소개합니다.",
+    title: "파트너와 말 맞추는 20분 복식 연습 순서: 약속 정하기부터 25초 대화까지",
+    excerpt: "동호회 코트 20분을 약속 정하기, 손 신호 맞추기, 서브 예고 포인트, 포인트 사이 25초 대화, 한 줄 메모로 나눈 복식 소통 연습 순서표입니다. 규칙은 ITF 2026 규칙, 대화 원칙은 LTA와 Tennis Ireland 자료를 따르며 시간 배분은 편집부 제안입니다.",
     category: "복식 운영",
-    tags: ["복식", "소통", "멘탈", "파트너", "20분"],
+    tags: ["복식", "20분 연습", "파트너 소통", "손 신호", "ITF 규칙"],
+    updatedAt: "2026-12-29T09:37:37+09:00",
   },
   {
     id: "tennis-doubles-communication-reset-match-application",
@@ -1818,19 +1818,19 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-doubles-communication-reset-record-metrics",
-    title: "복식 소통이 느는지 몇 주간 기록으로 확인하는 법",
-    excerpt:
-      "파트너와의 소통이 나아지고 있는지는 느낌만으로는 알기 어렵습니다. 경기 후 무엇을 기록해야 변화를 확인할 수 있는지 정리했습니다.",
+    title: "복식 소통 기록표: 경기 뒤 5분, 몇 주 동안 적을 다섯 칸",
+    excerpt: "서브 전 계획 공유, 신호와 다른 움직임, 가운데 공 엇갈림, 라인 콜 불일치, 순서 혼동 다섯 칸을 경기 뒤 5분 동안 적고 몇 주 뒤 반복 여부를 보는 기록 방법입니다. 근거는 ITF 2026 규칙, USTA 지부 리그 문서, LTA 기사이며 칸 구성은 편집부 제안입니다.",
     category: "복식 운영",
-    tags: ["복식", "소통", "멘탈", "파트너", "기록으로"],
+    tags: ["복식", "소통 기록", "라인 콜", "손 신호", "ITF 규칙"],
+    updatedAt: "2026-12-29T09:37:37+09:00",
   },
   {
     id: "tennis-doubles-communication-reset-partner-drill",
-    title: "파트너와 함께하는 복식 소통 훈련 드릴 세 가지",
-    excerpt:
-      "파트너와 함께 훈련하면서 자연스럽게 소통 습관을 익힐 수 있는 드릴 세 가지를 순서대로 정리했습니다.",
+    title: "복식 소통 파트너 드릴 3가지: 서브 예고, 두 가지 손 신호, ‘내 공’ 콜 타이밍",
+    excerpt: "서버가 서브 방향을 미리 말하는 포인트, LTA 코치가 설명한 서브 전 두 가지 손 신호, 공이 우리 쪽으로 올 때만 하는 ‘내 공’ 콜을 파트너와 연습하는 방법입니다. 근거는 Tennis Ireland, LTA, USTA 지부 리그 문서이며 진행 순서는 편집부 제안입니다.",
     category: "복식 운영",
-    tags: ["복식", "소통", "멘탈", "파트너", "파트너와"],
+    tags: ["복식", "파트너 드릴", "손 신호", "서브 예고", "내 공 콜"],
+    updatedAt: "2026-12-29T09:37:37+09:00",
   },
   {
     id: "tennis-doubles-communication-reset-equipment-setup",
@@ -1842,19 +1842,19 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-doubles-communication-reset-pressure-situation",
-    title: "타이브레이크에서 침묵 대신 필요한 짧은 대화 요령",
-    excerpt:
-      "타이브레이크나 매치포인트처럼 긴장되는 순간에는 평소보다 더 짧고 확실한 말이 파트너와의 소통에서 필요합니다.",
+    title: "복식 타이브레이크 25초: 파트너와 나눌 세 가지 짧은 말",
+    excerpt: "복식 타이브레이크에서는 포인트 사이 25초, 엔드 교대에도 쉬는 시간이 없습니다. 누가 서브하나, 어디로, 네트는 이동인가 제자리인가 세 가지로 대화를 줄이는 틀을 ITF 2026 규칙과 LTA 신호 조언을 바탕으로 정리했습니다. 결과를 약속하지 않습니다.",
     category: "복식 운영",
-    tags: ["복식", "소통", "멘탈", "파트너", "긴장되는"],
+    tags: ["복식", "타이브레이크", "포인트 사이 25초", "손 신호", "ITF 규칙"],
+    updatedAt: "2026-12-29T09:37:37+09:00",
   },
   {
     id: "tennis-doubles-communication-reset-monthly-review",
-    title: "한 달마다 돌아보는 복식 파트너십 소통 점검표 정리",
-    excerpt:
-      "한 달 동안 쌓인 파트너와의 소통 패턴을 돌아보고 다음 달 관계 목표를 정하는 점검 방식을 정리했습니다.",
+    title: "복식 파트너 소통 월간 점검: 한 달 기록에서 다음 달 약속 하나 정하기",
+    excerpt: "한 달 동안 적은 복식 기록으로 순서 혼동, 라인 콜 불일치, 서브 전 계획 공유, 신호 엇갈림, 가운데 공 엇갈림을 세고 다음 달 약속 한 문장을 정하는 30분 점검 순서입니다. 규칙은 ITF 2026 규칙과 USTA 지부 문서를 따르며 점검 순서는 편집부 제안입니다.",
     category: "복식 운영",
-    tags: ["복식", "소통", "멘탈", "파트너", "한"],
+    tags: ["복식", "월간 점검", "파트너 소통", "라인 콜", "ITF 규칙"],
+    updatedAt: "2026-12-29T09:37:37+09:00",
   },
   {
     id: "tennis-racket-weight-choice-beginner-checklist",
