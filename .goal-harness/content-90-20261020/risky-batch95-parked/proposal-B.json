@@ -1,0 +1,647 @@
+{
+ "author": "Risky batch 95 author B (executor)",
+ "createdAt": "2026-12-29T09:37:37+09:00",
+ "items": [
+  {
+   "route": "/blog/tennis-doubles-communication-reset-record-metrics",
+   "readerQuestion": "복식 파트너와의 소통이 나아지는지 몇 주 동안 무엇을 적어서 확인하나요?",
+   "changes": [
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-record-metrics",
+     "field": "content",
+     "newValue": "<div class=\"article-summary\"><strong>복식 소통이 나아지는지 느낌 대신 확인하려면, 경기 뒤 5분 동안 같은 다섯 칸을 몇 주 동안 적어 보면 됩니다.</strong> 칸은 ITF 2026 규칙, USTA 지부 리그 규칙 문서, LTA 코치의 신호 조언에서 나온 장면으로 골랐고, 칸을 고른 방식과 읽는 법은 편집부 제안입니다.</div><p>“말을 더 많이 했다”는 느낌은 경기 결과에 따라 달라지기 쉽습니다. 그래서 이 글은 대화의 양이 아니라 <strong>둘 사이에서 엇갈린 장면</strong>을 셉니다. 기록이 몇 주 쌓이면 <a href=\"/blog/tennis-doubles-communication-reset-monthly-review\">월간 점검 편</a>에서 다음 달 약속을 고르는 재료가 됩니다. 기록할 장면을 연습에서 미리 만들어 보는 방법은 <a href=\"/blog/tennis-doubles-communication-reset-partner-drill\">파트너 드릴 편</a>에 있습니다.</p><h2>경기 뒤 5분 기록표: 다섯 칸</h2><table><caption>복식 소통 기록표(칸 구성은 편집부 제안, 근거 열은 각 출처)</caption><thead><tr><th scope=\"col\">칸</th><th scope=\"col\">적는 방법</th><th scope=\"col\">이 장면을 고른 근거</th></tr></thead><tbody><tr><th scope=\"row\">1. 서브 전 계획 공유</th><td>우리 팀 서브 게임마다 서브 방향과 네트 플레이어 움직임을 미리 말했는지 ○/× </td><td>LTA 코치 Matt Smith는 포인트 사이 대화에는 서브 방향·종류 같은 목표가 있어야 한다고 씀</td></tr><tr><th scope=\"row\">2. 신호와 다른 움직임</th><td>신호(예: 이동/제자리)와 실제 움직임이 달랐던 횟수</td><td>LTA 기사: 네트 쪽 파트너가 서브 전에 보통 두 가지 이상 신호를 줌</td></tr><tr><th scope=\"row\">3. 가운데 공 엇갈림</th><td>둘 다 치러 가거나 둘 다 보내 버린 공의 횟수</td><td>편집부 관찰 항목(출처 없음)</td></tr><tr><th scope=\"row\">4. 라인 콜 불일치</th><td>파트너끼리 인·아웃 콜이 갈린 횟수와 그 장면</td><td>USTA 퍼시픽 노스웨스트 리그 문서: 갈리면 포인트는 상대에게</td></tr><tr><th scope=\"row\">5. 순서 혼동</th><td>서브·리시브 순서를 헷갈린 게임 수</td><td>ITF 2026 규칙 제14조·제15조·제27조</td></tr></tbody></table><h3>각 칸에 대해 자료가 말하는 것</h3><ul><li><strong>1·2번 칸</strong>: <a href=\"https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals\" target=\"_blank\" rel=\"noopener noreferrer\">LTA 복식 전술·손 신호 기사</a>는 “When you talk between points and even inbetween serves, there should be a goal”(포인트 사이, 서브 사이에 말할 때는 목표가 있어야 한다)고 쓰고, 첫 신호는 서브 방향, 두 번째 신호는 서브 뒤 네트 파트너의 움직임이며, 편 손은 가로채러 건너가겠다는 뜻, 쥔 주먹은 제자리에 있겠다는 뜻이라고 설명합니다.</li><li><strong>4번 칸</strong>: <a href=\"https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">USTA 퍼시픽 노스웨스트 지부의 리그 경기 규칙·에티켓 문서</a>는 “If doubles partners disagree on a call, the point goes to the opponent. Do not replay the point.”라고 적습니다. 콜이 갈리는 장면이 반복되면 그대로 포인트를 내주는 셈입니다.</li><li><strong>5번 칸</strong>: <a href=\"https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ITF 2026 규칙</a> 제14조는 세트 첫 게임에 서브할 팀이 누가 먼저 서브할지 정하고 그 순서가 세트 끝까지 이어진다고, 제15조는 리시브 순서도 게임 첫 포인트 전에 정해 세트 끝까지 돈다고 정합니다. 제27조는 잘못이 발견돼도 이미 끝난 포인트는 그대로 인정된다고 정합니다.</li></ul><h2>몇 주 기록을 읽는 법(편집부 의견)</h2><table><caption>4주 기록 정리 예시 틀(빈칸에 횟수를 적음)</caption><thead><tr><th scope=\"col\">칸</th><th scope=\"col\">1주</th><th scope=\"col\">2주</th><th scope=\"col\">3주</th><th scope=\"col\">4주</th></tr></thead><tbody><tr><th scope=\"row\">서브 전 계획 공유(×의 수)</th><td></td><td></td><td></td><td></td></tr><tr><th scope=\"row\">신호와 다른 움직임</th><td></td><td></td><td></td><td></td></tr><tr><th scope=\"row\">가운데 공 엇갈림</th><td></td><td></td><td></td><td></td></tr><tr><th scope=\"row\">라인 콜 불일치</th><td></td><td></td><td></td><td></td></tr><tr><th scope=\"row\">순서 혼동</th><td></td><td></td><td></td><td></td></tr></tbody></table><ul><li>같은 파트너와 한 경기끼리만 비교합니다. 파트너나 경기 방식이 바뀌면 새 줄로 시작합니다.</li><li>경기 수가 다르니 숫자를 비율로 바꾸지 말고, “3주 연속 라인 콜 불일치가 있었다”처럼 반복 여부만 봅니다.</li><li>숫자가 0이어도 그날 상대가 쉬웠을 수 있습니다. 한두 주 기록으로 결론 내리지 않습니다.</li><li>기록은 파트너를 평가하는 표가 아닙니다. ‘누가’가 아니라 ‘어떤 장면’을 적습니다.</li></ul><h2>자주 묻는 질문</h2><details><summary>소통 같은 것을 숫자로 세는 게 의미가 있나요?</summary><p>이 글의 칸은 소통을 점수로 매기려는 것이 아니라, 같은 혼동이 반복되는지 보려는 것입니다. 횟수는 경기 수와 상대에 따라 크게 달라지므로 비율이나 순위로 바꾸지 말고, 몇 주 동안 같은 칸에 같은 장면이 다시 나오는지만 보세요(편집부 의견).</p></details><details><summary>파트너가 기록을 부담스러워하면요?</summary><p>혼자 적어도 됩니다. 다만 라인 콜이 갈린 장면이나 서브 순서 혼동처럼 둘이 함께 정해야 바뀌는 칸은, 몇 주 뒤 숫자 대신 장면 하나를 꺼내 이야기해 보길 편집부는 권합니다.</p></details><details><summary>파트너와 라인 콜이 갈리면 공식적으로는 어떻게 되나요?</summary><p>USTA 퍼시픽 노스웨스트 지부의 리그 경기 규칙·에티켓 문서는 복식 파트너의 콜이 갈리면 포인트가 상대에게 가고 다시 하지 않는다고 적습니다. 한국 동호회 대회는 자체 규정을 따르니 요강을 확인하세요.</p></details><h2>참고 자료</h2><ul><li><a href=\"https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ITF: 2026 Rules of Tennis (PDF)</a></li><li><a href=\"https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">USTA Pacific Northwest: Rules &amp; Etiquette – League Match (PDF, 날짜 표기 없음)</a></li><li><a href=\"https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals\" target=\"_blank\" rel=\"noopener noreferrer\">LTA: Essential doubles tactics &amp; hand signals (코치 Matt Smith, 날짜 표기 없음)</a></li></ul><p>자료 확인: 2026년 12월 29일. 순서 규칙은 ITF 2026 규칙 제14조·제15조·제27조, 라인 콜 불일치는 USTA 퍼시픽 노스웨스트 지부 리그 문서, 신호 설명은 LTA 기사를 따랐습니다. ITF 규칙에는 파트너 사이 대화 방법에 관한 조항이 없습니다. 출처를 밝히지 않은 제안과 표의 ‘편집부’ 칸은 TennisFriends 편집부의 의견입니다. 동호회 대회와 리그는 ITF 규칙과 다른 운영 규정을 쓸 수 있으니 대회 요강이나 클럽 규칙을 먼저 확인하세요. 이 글의 어떤 방법도 승리나 파트너 관계 개선을 보장하지 않습니다.</p>"
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-record-metrics",
+     "field": "tags",
+     "newValue": [
+      "복식 소통 기록",
+      "경기 후 기록",
+      "라인 콜 불일치",
+      "복식 손 신호",
+      "서브 순서"
+     ]
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-record-metrics",
+     "field": "summary",
+     "newValue": "복식 경기 뒤 5분 동안 같은 다섯 칸을 몇 주 동안 적어, 둘 사이에서 엇갈린 장면이 반복되는지 확인하는 기록표입니다."
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-record-metrics",
+     "field": "highlight",
+     "newValue": "소통은 대화의 양보다 둘 사이에서 엇갈린 장면의 반복으로 보는 편이 확인하기 쉽습니다."
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-record-metrics",
+     "field": "faq",
+     "newValue": [
+      {
+       "question": "소통 같은 것을 숫자로 세는 게 의미가 있나요?",
+       "answer": "이 글의 칸은 소통을 점수로 매기려는 것이 아니라, 같은 혼동이 반복되는지 보려는 것입니다. 횟수는 경기 수와 상대에 따라 크게 달라지므로 비율이나 순위로 바꾸지 말고, 몇 주 동안 같은 칸에 같은 장면이 다시 나오는지만 보세요(편집부 의견)."
+      },
+      {
+       "question": "파트너가 기록을 부담스러워하면요?",
+       "answer": "혼자 적어도 됩니다. 다만 라인 콜이 갈린 장면이나 서브 순서 혼동처럼 둘이 함께 정해야 바뀌는 칸은, 몇 주 뒤 숫자 대신 장면 하나를 꺼내 이야기해 보길 편집부는 권합니다."
+      },
+      {
+       "question": "파트너와 라인 콜이 갈리면 공식적으로는 어떻게 되나요?",
+       "answer": "USTA 퍼시픽 노스웨스트 지부의 리그 경기 규칙·에티켓 문서는 복식 파트너의 콜이 갈리면 포인트가 상대에게 가고 다시 하지 않는다고 적습니다. 한국 동호회 대회는 자체 규정을 따르니 요강을 확인하세요."
+      }
+     ]
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-record-metrics",
+     "field": "title",
+     "newValue": "복식 소통 기록표: 경기 뒤 5분, 몇 주 동안 적을 다섯 칸"
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-record-metrics",
+     "field": "excerpt",
+     "newValue": "서브 전 계획 공유, 신호와 다른 움직임, 가운데 공 엇갈림, 라인 콜 불일치, 순서 혼동 다섯 칸을 경기 뒤 5분 동안 적고 몇 주 뒤 반복 여부를 보는 기록 방법입니다. 근거는 ITF 2026 규칙, USTA 지부 리그 문서, LTA 기사이며 칸 구성은 편집부 제안입니다."
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-record-metrics",
+     "field": "tags",
+     "newValue": [
+      "복식",
+      "소통 기록",
+      "라인 콜",
+      "손 신호",
+      "ITF 규칙"
+     ]
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-record-metrics",
+     "field": "updatedAt",
+     "newValue": "2026-12-29T09:37:37+09:00"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+     "checkedAt": "2026-12-29",
+     "limitations": "파트너 사이 대화·신호·소통 방법에 관한 조항은 없음(제26조 사례 5는 위치만 다룸). 전술·연습 방법은 다루지 않음",
+     "claims": [
+      "서브 순서는 세트 첫 게임에 정하고 세트 끝까지 이어짐(제14조)",
+      "리시브 순서도 게임 첫 포인트 전에 정해 세트 끝까지 돎(제15조)",
+      "잘못이 발견돼도 이미 끝난 포인트는 인정(제27조)"
+     ]
+    },
+    {
+     "official": true,
+     "url": "https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf",
+     "checkedAt": "2026-12-29",
+     "limitations": "USTA 퍼시픽 노스웨스트 지부의 리그 경기용 규칙·에티켓 문서로 날짜 표기가 없고, 그 자체로 USTA 'The Code' 원문이라고 문서에 적혀 있지 않음. 한국 동호회 대회 규정이 아님",
+     "claims": [
+      "파트너 콜이 갈리면 포인트는 상대에게, 다시 하지 않음"
+     ]
+    },
+    {
+     "official": true,
+     "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+     "checkedAt": "2026-12-29",
+     "limitations": "LTA 코치(Matt Smith) 한 명의 전술 조언이며 날짜 표기 없음. 효과·승률 근거는 제시하지 않음. 손가락과 서브 방향의 정확한 대응은 팀이 정할 일로만 씀",
+     "claims": [
+      "포인트·서브 사이 대화에는 목표가 있어야 함",
+      "네트 파트너가 서브 전 보통 두 가지 이상 신호: 서브 방향, 서브 뒤 움직임",
+      "편 손=가로채러 이동, 주먹=제자리"
+     ]
+    }
+   ],
+   "removedClaims": [
+    "침묵 포인트 수·다툼 횟수가 소통 개선을 보여 준다는 단정",
+    "다툼 후 빨리 회복하는 능력이 더 중요한 지표라는 출처 없는 주장",
+    "몇 가지 항목만 적어도 변화를 확인하기에 충분하다는 단정"
+   ],
+   "notes": "렌더링: src/app/blog/에 이 slug의 정적 page.tsx 없음(tennis-doubles-communication 폴더는 다른 slug), part10-scheduled-300.ts의 키가 유일한 본문. 기존 article-summary의 인라인 style 속성은 제거하고 승인된 batch-94 글처럼 class만 둠. blog-posts.js 항목에는 updatedAt 필드가 없어 새로 추가(batch 94 방식). FAQ는 본문 끝 h2 '자주 묻는 질문'+details와 faq 배열을 같은 문장으로 둠. USTA 'The Code'(Friend at Court) 원문은 usta.com에서 열지 못해, 대신 usta.com에 올라 있는 USTA 퍼시픽 노스웨스트 지부 리그 규칙·에티켓 PDF를 그 문서 이름으로만 인용함. ITF 2026 규칙에는 파트너 사이 대화에 관한 조항이 없다는 점을 본문에 밝힘. 내부 링크는 같은 시리즈 10개 slug(blog-posts.js에 존재)"
+  },
+  {
+   "route": "/blog/tennis-doubles-communication-reset-monthly-review",
+   "readerQuestion": "한 달 동안의 복식 경기 기록으로 파트너와 무엇을 점검하고 다음 달에 무엇을 바꾸나요?",
+   "changes": [
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-monthly-review",
+     "field": "content",
+     "newValue": "<div class=\"article-summary\"><strong>한 달 동안 적은 복식 기록을 30분 안에 다시 보고, 엇갈린 장면 중 두 번 이상 반복된 것 하나만 골라 다음 달 약속 한 문장으로 바꾸는 점검 순서입니다.</strong> 규칙 줄은 ITF 2026 규칙과 USTA 지부 리그 문서를, 약속의 방향은 Tennis Ireland와 LTA 자료를 참고했고 점검 순서는 편집부 제안입니다.</div><p><a href=\"https://www.tennisireland.ie/news/tennis-unlocked-doubles-communication-is-key\" target=\"_blank\" rel=\"noopener noreferrer\">Tennis Ireland의 ‘Tennis Unlocked’ 복식 편(2026년 1월 26일)</a>은 “Doubles is a team game. As in any team game, it helps to know what your teammate is about to do.”(복식은 팀 경기이고, 팀 경기에서는 팀원이 무엇을 하려는지 아는 것이 도움이 된다)고 씁니다. 월간 점검은 이 ‘미리 알기’가 어디서 끊겼는지 찾는 시간입니다. 점검 재료는 <a href=\"/blog/tennis-doubles-communication-reset-record-metrics\">기록표 편</a>의 다섯 칸이고, 한 경기 안에서 흐름을 되돌리는 방법은 <a href=\"/blog/tennis-doubles-communication-reset-match-application\">실전 적용 편</a>에서 따로 다룹니다.</p><h2>30분 점검 순서(편집부 제안)</h2><ol><li><strong>각자 세기(10분)</strong>: 파트너와 따로 이번 달 기록을 칸별로 셉니다. 기록이 없으면 기억나는 장면만 적고 ‘기억’이라고 표시합니다.</li><li><strong>맞춰 보기(10분)</strong>: 두 사람의 숫자가 크게 다른 칸이 있으면 그 칸부터 이야기합니다. 서로 기억하는 장면이 다르다는 것 자체가 점검 결과입니다.</li><li><strong>고르기(5분)</strong>: 두 번 이상의 경기에서 반복된 칸 하나만 고릅니다.</li><li><strong>약속 쓰기(5분)</strong>: 다음 달에 할 행동 한 문장과, 그 행동을 확인할 기록 칸 하나를 짝으로 적습니다.</li></ol><h2>월간 점검표</h2><table><caption>복식 소통 월간 점검표(점검 줄과 질문은 편집부 제안, 기준 자료 열은 각 출처)</caption><thead><tr><th scope=\"col\">점검 줄</th><th scope=\"col\">이번 달에 셀 것</th><th scope=\"col\">기준 자료</th><th scope=\"col\">다음 달로 넘길 질문</th></tr></thead><tbody><tr><th scope=\"row\">순서 혼동</th><td>서브·리시브 순서를 헷갈린 게임 수</td><td>ITF 규칙 제14·15·27조</td><td>세트 시작 전에 누가 먼저 서브·리시브할지 말로 정했는가</td></tr><tr><th scope=\"row\">라인 콜 불일치</th><td>파트너끼리 콜이 갈린 횟수</td><td>USTA 퍼시픽 노스웨스트 리그 문서</td><td>어느 쪽 라인을 누가 먼저 볼지 정했는가</td></tr><tr><th scope=\"row\">서브 전 계획 공유</th><td>계획을 말하지 않고 시작한 우리 서브 게임 수</td><td>LTA 기사</td><td>포인트 사이에 한 가지 목표를 말했는가</td></tr><tr><th scope=\"row\">신호 엇갈림</th><td>신호와 다른 움직임이 나온 횟수</td><td>LTA 기사</td><td>신호 뜻을 둘이 같은 말로 설명할 수 있는가</td></tr><tr><th scope=\"row\">가운데 공 엇갈림</th><td>둘 다 가거나 둘 다 보낸 공의 횟수</td><td>편집부 관찰 항목</td><td>가운데 공을 누가 칠지 기준을 정했는가</td></tr></tbody></table><h3>규칙 줄을 맨 위에 둔 이유</h3><p>규칙 혼동은 실력보다 경기 전 약속으로 줄일 수 있는 항목이라 맨 위에 두었습니다(편집부 판단). <a href=\"https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ITF 2026 규칙</a> 제14조는 세트 첫 게임에 서브하는 팀이 누가 먼저 서브할지 정하고, 그 파트너가 세 번째 게임을 서브하는 순서가 세트 끝까지 이어진다고 정합니다. 제15조는 리시브할 팀이 게임 첫 포인트를 누가 받을지 정하고 그 순서가 세트 끝까지 이어진다고 정합니다. 라인 콜에 대해서는 <a href=\"https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">USTA 퍼시픽 노스웨스트 지부 리그 문서</a>가 파트너 콜이 갈리면 포인트가 상대에게 가고 다시 하지 않는다고 적습니다. 한국 동호회 대회는 자체 규정이 있을 수 있으니 요강을 확인하세요.</p><h2>다음 달 약속 예시(편집부 제안)</h2><ul><li>약속: “세트 시작 전에 서브·리시브 순서를 소리 내어 한 번 말한다” / 확인 칸: 순서 혼동</li><li>약속: “사이드라인 쪽 공은 그 라인에 가까운 사람이 먼저 콜한다” / 확인 칸: 라인 콜 불일치</li><li>약속: “우리 서브 게임 첫 포인트 전에는 서브 방향 하나를 말한다”(LTA 기사의 ‘목표가 있는 대화’를 옮긴 것) / 확인 칸: 서브 전 계획 공유. 연습 방법은 <a href=\"/blog/tennis-doubles-communication-reset-practice-routine\">20분 연습 편</a>에 있습니다.</li></ul><p>정한 약속은 TennisFriends의 <a href=\"/utility/goal-setting\">목표 설정</a> 페이지에 제목, 현재 값, 목표 값, 단위, 기한으로 적어 둘 수 있습니다. 목표는 이 브라우저에만 저장되고 진행률은 현재 값을 목표 값으로 나눈 비율일 뿐, 실력이나 팀워크를 평가하지는 않습니다.</p><h2>자주 묻는 질문</h2><details><summary>한 달에 같이 뛴 경기가 두세 번뿐이면요?</summary><p>그래도 점검할 수 있지만, 숫자가 적으니 바꿀 약속을 고르기보다 지난달 약속을 한 달 더 유지하는 것도 선택지입니다(편집부 의견).</p></details><details><summary>서브 순서를 중간에 틀렸는데 그 포인트들은 다시 해야 하나요?</summary><p>ITF 2026 규칙 제27조는 규칙상 잘못이 발견돼도 이미 끝난 포인트는 그대로 인정한다고 정합니다. 게임 중에 서브 순서 잘못을 알면 원래 서브할 선수가 바로 서브하고(제27조 c항), 리시브 순서 잘못은 그 게임이 끝날 때까지 바뀐 순서를 유지합니다(제27조 e항).</p></details><details><summary>월간 점검 결과를 파트너에게 꼭 보여 줘야 하나요?</summary><p>정해진 방법은 없습니다. 편집부는 숫자 전체보다 ‘다음 달에 함께 지킬 약속 한 문장’만 나누기를 권합니다.</p></details><h2>참고 자료</h2><ul><li><a href=\"https://www.tennisireland.ie/news/tennis-unlocked-doubles-communication-is-key\" target=\"_blank\" rel=\"noopener noreferrer\">Tennis Ireland: Tennis Unlocked: Doubles – Communication is key (2026년 1월 26일)</a></li><li><a href=\"https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ITF: 2026 Rules of Tennis (PDF)</a></li><li><a href=\"https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">USTA Pacific Northwest: Rules &amp; Etiquette – League Match (PDF, 날짜 표기 없음)</a></li><li><a href=\"https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals\" target=\"_blank\" rel=\"noopener noreferrer\">LTA: Essential doubles tactics &amp; hand signals (코치 Matt Smith, 날짜 표기 없음)</a></li></ul><p>자료 확인: 2026년 12월 29일. 순서 규칙은 ITF 2026 규칙 제14조·제15조·제27조, 라인 콜 불일치는 USTA 퍼시픽 노스웨스트 지부 리그 문서를 따랐습니다. ITF 규칙에는 파트너 사이 대화 방법에 관한 조항이 없습니다. 출처를 밝히지 않은 제안과 표의 ‘편집부’ 칸은 TennisFriends 편집부의 의견입니다. 동호회 대회와 리그는 ITF 규칙과 다른 운영 규정을 쓸 수 있으니 대회 요강이나 클럽 규칙을 먼저 확인하세요. 이 글의 어떤 방법도 승리나 파트너 관계 개선을 보장하지 않습니다.</p>"
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-monthly-review",
+     "field": "tags",
+     "newValue": [
+      "복식 월간 점검",
+      "파트너 소통 점검",
+      "서브 순서",
+      "라인 콜 불일치",
+      "다음 달 약속"
+     ]
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-monthly-review",
+     "field": "summary",
+     "newValue": "한 달 동안의 복식 기록에서 두 번 이상 반복된 엇갈림 하나를 골라 다음 달 약속 한 문장으로 바꾸는 30분 점검 순서입니다."
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-monthly-review",
+     "field": "highlight",
+     "newValue": "월간 점검의 결과물은 숫자가 아니라 다음 달에 둘이 함께 지킬 약속 한 문장입니다."
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-monthly-review",
+     "field": "faq",
+     "newValue": [
+      {
+       "question": "한 달에 같이 뛴 경기가 두세 번뿐이면요?",
+       "answer": "그래도 점검할 수 있지만, 숫자가 적으니 바꿀 약속을 고르기보다 지난달 약속을 한 달 더 유지하는 것도 선택지입니다(편집부 의견)."
+      },
+      {
+       "question": "서브 순서를 중간에 틀렸는데 그 포인트들은 다시 해야 하나요?",
+       "answer": "ITF 2026 규칙 제27조는 규칙상 잘못이 발견돼도 이미 끝난 포인트는 그대로 인정한다고 정합니다. 게임 중에 서브 순서 잘못을 알면 원래 서브할 선수가 바로 서브하고(제27조 c항), 리시브 순서 잘못은 그 게임이 끝날 때까지 바뀐 순서를 유지합니다(제27조 e항)."
+      },
+      {
+       "question": "월간 점검 결과를 파트너에게 꼭 보여 줘야 하나요?",
+       "answer": "정해진 방법은 없습니다. 편집부는 숫자 전체보다 ‘다음 달에 함께 지킬 약속 한 문장’만 나누기를 권합니다."
+      }
+     ]
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-monthly-review",
+     "field": "title",
+     "newValue": "복식 파트너 소통 월간 점검: 한 달 기록에서 다음 달 약속 하나 정하기"
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-monthly-review",
+     "field": "excerpt",
+     "newValue": "한 달 동안 적은 복식 기록으로 순서 혼동, 라인 콜 불일치, 서브 전 계획 공유, 신호 엇갈림, 가운데 공 엇갈림을 세고 다음 달 약속 한 문장을 정하는 30분 점검 순서입니다. 규칙은 ITF 2026 규칙과 USTA 지부 문서를 따르며 점검 순서는 편집부 제안입니다."
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-monthly-review",
+     "field": "tags",
+     "newValue": [
+      "복식",
+      "월간 점검",
+      "파트너 소통",
+      "라인 콜",
+      "ITF 규칙"
+     ]
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-monthly-review",
+     "field": "updatedAt",
+     "newValue": "2026-12-29T09:37:37+09:00"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.tennisireland.ie/news/tennis-unlocked-doubles-communication-is-key",
+     "checkedAt": "2026-12-29",
+     "limitations": "코치 Peter Farrell 시리즈의 일반 조언이며 측정 방법·효과 수치는 없음",
+     "claims": [
+      "복식은 팀 경기이며 팀원이 무엇을 하려는지 아는 것이 도움이 됨"
+     ]
+    },
+    {
+     "official": true,
+     "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+     "checkedAt": "2026-12-29",
+     "limitations": "파트너 사이 대화·신호·소통 방법에 관한 조항은 없음(제26조 사례 5는 위치만 다룸). 전술·연습 방법은 다루지 않음",
+     "claims": [
+      "서브 순서(제14조), 리시브 순서(제15조)",
+      "잘못 발견 시 끝난 포인트 인정, 서브 순서 잘못은 발견 즉시 원래 서버가 서브(제27조 c), 리시브 순서 잘못은 그 게임 끝까지 유지(제27조 e)"
+     ]
+    },
+    {
+     "official": true,
+     "url": "https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf",
+     "checkedAt": "2026-12-29",
+     "limitations": "USTA 퍼시픽 노스웨스트 지부의 리그 경기용 규칙·에티켓 문서로 날짜 표기가 없고, 그 자체로 USTA 'The Code' 원문이라고 문서에 적혀 있지 않음. 한국 동호회 대회 규정이 아님",
+     "claims": [
+      "파트너 콜이 갈리면 포인트는 상대에게, 다시 하지 않음"
+     ]
+    },
+    {
+     "official": true,
+     "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+     "checkedAt": "2026-12-29",
+     "limitations": "LTA 코치(Matt Smith) 한 명의 전술 조언이며 날짜 표기 없음. 효과·승률 근거는 제시하지 않음. 손가락과 서브 방향의 정확한 대응은 팀이 정할 일로만 씀",
+     "claims": [
+      "포인트 사이 대화에는 목표가 있어야 함",
+      "네트 파트너의 서브 전 신호"
+     ]
+    }
+   ],
+   "removedClaims": [
+    "‘관계 목표’를 정하면 파트너십이 좋아진다는 식의 암시",
+    "한 달 소통 패턴 점검의 효과에 대한 출처 없는 단정"
+   ],
+   "notes": "렌더링: src/app/blog/에 이 slug의 정적 page.tsx 없음(tennis-doubles-communication 폴더는 다른 slug), part10-scheduled-300.ts의 키가 유일한 본문. 기존 article-summary의 인라인 style 속성은 제거하고 승인된 batch-94 글처럼 class만 둠. blog-posts.js 항목에는 updatedAt 필드가 없어 새로 추가(batch 94 방식). FAQ는 본문 끝 h2 '자주 묻는 질문'+details와 faq 배열을 같은 문장으로 둠. USTA 'The Code'(Friend at Court) 원문은 usta.com에서 열지 못해, 대신 usta.com에 올라 있는 USTA 퍼시픽 노스웨스트 지부 리그 규칙·에티켓 PDF를 그 문서 이름으로만 인용함. ITF 2026 규칙에는 파트너 사이 대화에 관한 조항이 없다는 점을 본문에 밝힘. 내부 링크는 같은 시리즈 10개 slug(blog-posts.js에 존재). /utility/goal-setting 설명은 batch 94 승인 문구를 그대로 씀"
+  },
+  {
+   "route": "/blog/tennis-doubles-communication-reset-partner-drill",
+   "readerQuestion": "복식 파트너와 둘이서 소통 습관을 맞추려면 어떤 드릴을 어떻게 하면 되나요?",
+   "changes": [
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-partner-drill",
+     "field": "content",
+     "newValue": "<div class=\"article-summary\"><strong>복식 파트너와 둘이서 할 수 있는 소통 드릴 세 가지입니다: 서브 방향을 미리 말하는 포인트, 서브 전 두 가지 손 신호, 공이 우리 쪽으로 올 때만 하는 ‘내 공’ 콜.</strong> 드릴의 뿌리는 Tennis Ireland, LTA 자료와 USTA 지부 리그 문서이고, 진행 순서와 횟수는 편집부 제안입니다.</div><p>경기 중 소통은 말을 많이 하는 것보다, 둘이 같은 뜻으로 알아듣는 짧은 약속이 있는지가 중요하다고 편집부는 봅니다. 아래 세 드릴은 그 약속을 연습 코트에서 먼저 맞춰 보는 방법입니다. 이 드릴들을 20분 연습 안에 배치하는 순서는 <a href=\"/blog/tennis-doubles-communication-reset-practice-routine\">20분 연습 편</a>, 경기 뒤 무엇을 적을지는 <a href=\"/blog/tennis-doubles-communication-reset-record-metrics\">기록표 편</a>에 있습니다.</p><h2>드릴 한눈에 보기</h2><table><caption>복식 소통 파트너 드릴 3가지(진행 방법은 편집부 제안, 근거 열은 각 출처)</caption><thead><tr><th scope=\"col\">드릴</th><th scope=\"col\">맞추려는 것</th><th scope=\"col\">진행</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">1. 서브 예고 포인트</th><td>서브 방향을 파트너가 미리 아는 습관</td><td>서버가 매 서브 전에 방향을 말하고 포인트를 끝까지 친다</td><td>Tennis Ireland</td></tr><tr><th scope=\"row\">2. 두 가지 손 신호</th><td>서브 방향 + 네트 파트너의 이동·제자리</td><td>공 없이 신호 맞추기 → 서브 넣고 움직이기 → 포인트</td><td>LTA 코치 Matt Smith</td></tr><tr><th scope=\"row\">3. ‘내 공’ 콜 타이밍</th><td>가운데 공을 누가 칠지, 언제 말해도 되는지</td><td>가운데로 오는 공에 대해 공이 우리 쪽으로 올 때만 콜한다</td><td>USTA 퍼시픽 노스웨스트 리그 문서(말해도 되는 때)</td></tr></tbody></table><h2>드릴 1: 서브 예고 포인트</h2><p><a href=\"https://www.tennisireland.ie/news/tennis-unlocked-doubles-communication-is-key\" target=\"_blank\" rel=\"noopener noreferrer\">Tennis Ireland의 복식 소통 기사(2026년 1월 26일)</a>는 “Develop good habits by playing practice points where the server must inform her partner of where she plans to serve to.”(서버가 어디로 서브할지 파트너에게 반드시 알려 주는 연습 포인트로 좋은 습관을 만들라)고 권합니다.</p><ol><li>서버가 “와이드”, “T”처럼 방향 하나를 말합니다. 네트 파트너는 같은 말로 한 번 따라 합니다(편집부 제안).</li><li>포인트를 끝까지 칩니다. 서브가 말한 곳으로 가지 않아도 포인트는 그대로 칩니다.</li><li>포인트가 끝나면 네트 파트너가 “들었다/못 들었다”만 말합니다. 잘 쳤는지는 평가하지 않습니다.</li><li>서버를 바꿔 같은 수만큼 합니다(예: 한 사람당 서브 게임 두 개).</li></ol><h2>드릴 2: 두 가지 손 신호</h2><p><a href=\"https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals\" target=\"_blank\" rel=\"noopener noreferrer\">LTA의 복식 전술·손 신호 기사</a>에서 코치 Matt Smith는 전술을 말로 하지 않을 때 보통 네트 쪽 파트너가 손 신호를 쓰고, 서브 전 신호는 보통 두 가지 이상이라고 설명합니다. 첫 신호는 서브 방향, 두 번째는 서브 뒤 네트 파트너의 움직임이며, “An open hand would mean they are going to come across to try and intercept the return”(편 손은 건너가서 리턴을 가로채겠다는 뜻), 쥔 주먹은 제자리에 있겠다는 뜻이라고 적습니다.</p><ol><li><strong>공 없이</strong>: 네트 파트너가 등 뒤로 신호를 보내고, 서버는 그 뜻을 소리 내어 읽습니다. 다섯 번 연속 맞을 때까지(편집부 제안).</li><li><strong>서브만</strong>: 신호대로 서브하고, 네트 파트너는 신호대로 움직이거나 남습니다. 리턴은 치되 포인트는 하지 않습니다.</li><li><strong>포인트</strong>: 실제 포인트로 칩니다. 신호와 다른 움직임이 나오면 포인트 뒤에 신호를 한 번 다시 맞춥니다.</li></ol><p>어느 손가락이 어느 방향인지는 팀이 정합니다. 경기 전에 둘이 같은 말로 설명할 수 있는지 확인하세요(편집부 제안). 시끄러운 코트에서 쓸 신호 준비는 <a href=\"/blog/tennis-doubles-communication-reset-equipment-setup\">신호 체계 세팅 편</a>에서 따로 다룹니다.</p><h2>드릴 3: ‘내 공’ 콜 타이밍</h2><p><a href=\"https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">USTA 퍼시픽 노스웨스트 지부의 리그 경기 규칙·에티켓 문서</a>는 “Partners can talk while the ball is moving toward them, but not when a ball is moving toward their opponent.”(공이 우리 쪽으로 올 때는 파트너끼리 말할 수 있지만, 상대 쪽으로 갈 때는 안 된다)고 적고, 일부러 방해하면(예: 플레이 중 ‘C'mon!’을 외침) 포인트를 잃는다고 적습니다. 이 드릴은 그 ‘말해도 되는 때’를 몸에 익히는 연습입니다.</p><ol><li>한 사람이 반대편에서 두 사람 사이 가운데로 공을 넣어 줍니다(공 넣어 줄 사람이 없으면 서로 번갈아 가운데로 칩니다).</li><li>공이 우리 쪽으로 오는 동안 칠 사람이 “내 공”이라고 말합니다. 우리가 친 공이 상대 쪽으로 가는 동안에는 말하지 않습니다.</li><li>누가 칠지 기준을 하나 정해 둡니다. 예: “포핸드로 칠 수 있는 사람” 또는 “네트에 가까운 사람”(편집부 예시이며 정해진 원칙이 아님).</li></ol><h2>자주 묻는 질문</h2><details><summary>손가락 신호는 어떤 손가락이 어떤 방향인지 정해져 있나요?</summary><p>LTA 기사는 새끼손가락, 검지, 엄지로 T·가운데·와이드 방향을 나타내는 예를 들지만, 이 글은 그것을 정해진 표준으로 보지 않습니다. 둘이 같은 뜻으로 읽을 수 있게 미리 정하는 것이 먼저입니다(편집부 의견).</p></details><details><summary>포인트 중에 ‘내 공’이라고 외치면 방해가 되나요?</summary><p>USTA 퍼시픽 노스웨스트 지부 리그 문서는 공이 우리 쪽으로 올 때는 파트너끼리 말할 수 있지만 상대 쪽으로 갈 때는 안 된다고 적습니다. 또 일부러 방해한 경우(예: 플레이 중 ‘컴온’을 외침)는 포인트를 잃는다고 적습니다. 대회 규정이 따로 있으면 그것을 따르세요.</p></details><details><summary>코치 없이 둘이서만 할 수 있나요?</summary><p>서브 예고 드릴과 손 신호 드릴은 둘이서도 할 수 있습니다. 가운데 공 콜 드릴은 공을 넣어 줄 한 사람이 있으면 편합니다(편집부 의견).</p></details><h2>참고 자료</h2><ul><li><a href=\"https://www.tennisireland.ie/news/tennis-unlocked-doubles-communication-is-key\" target=\"_blank\" rel=\"noopener noreferrer\">Tennis Ireland: Tennis Unlocked: Doubles – Communication is key (2026년 1월 26일)</a></li><li><a href=\"https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals\" target=\"_blank\" rel=\"noopener noreferrer\">LTA: Essential doubles tactics &amp; hand signals (코치 Matt Smith, 날짜 표기 없음)</a></li><li><a href=\"https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">USTA Pacific Northwest: Rules &amp; Etiquette – League Match (PDF, 날짜 표기 없음)</a></li><li><a href=\"https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ITF: 2026 Rules of Tennis (PDF)</a></li></ul><p>자료 확인: 2026년 12월 29일. 포인트 중 말할 수 있는 때와 고의 방해는 USTA 퍼시픽 노스웨스트 지부 리그 문서, 서브 예고는 Tennis Ireland, 손 신호는 LTA 기사를 따랐습니다. ITF 2026 규칙에는 파트너 사이 대화나 신호에 관한 조항이 없고, 제26조 사례 5는 서버·리시버의 파트너가 자기 쪽 코트 안팎 어디에든 설 수 있다고만 정합니다. 출처를 밝히지 않은 제안과 표의 ‘편집부’ 칸은 TennisFriends 편집부의 의견입니다. 동호회 대회와 리그는 ITF 규칙과 다른 운영 규정을 쓸 수 있으니 대회 요강이나 클럽 규칙을 먼저 확인하세요. 이 글의 어떤 방법도 승리나 파트너 관계 개선을 보장하지 않습니다.</p>"
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-partner-drill",
+     "field": "tags",
+     "newValue": [
+      "복식 파트너 드릴",
+      "복식 손 신호",
+      "서브 예고 연습",
+      "내 공 콜",
+      "소통 연습"
+     ]
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-partner-drill",
+     "field": "summary",
+     "newValue": "서브 예고 포인트, 두 가지 손 신호, ‘내 공’ 콜 타이밍 세 드릴로 파트너와 같은 뜻으로 알아듣는 짧은 약속을 연습 코트에서 맞춰 봅니다."
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-partner-drill",
+     "field": "highlight",
+     "newValue": "포인트 중에는 공이 우리 쪽으로 올 때만 말하고, 상대 쪽으로 갈 때는 말하지 않는다는 것이 USTA 지부 리그 문서의 기준입니다."
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-partner-drill",
+     "field": "faq",
+     "newValue": [
+      {
+       "question": "손가락 신호는 어떤 손가락이 어떤 방향인지 정해져 있나요?",
+       "answer": "LTA 기사는 새끼손가락, 검지, 엄지로 T·가운데·와이드 방향을 나타내는 예를 들지만, 이 글은 그것을 정해진 표준으로 보지 않습니다. 둘이 같은 뜻으로 읽을 수 있게 미리 정하는 것이 먼저입니다(편집부 의견)."
+      },
+      {
+       "question": "포인트 중에 ‘내 공’이라고 외치면 방해가 되나요?",
+       "answer": "USTA 퍼시픽 노스웨스트 지부 리그 문서는 공이 우리 쪽으로 올 때는 파트너끼리 말할 수 있지만 상대 쪽으로 갈 때는 안 된다고 적습니다. 또 일부러 방해한 경우(예: 플레이 중 ‘컴온’을 외침)는 포인트를 잃는다고 적습니다. 대회 규정이 따로 있으면 그것을 따르세요."
+      },
+      {
+       "question": "코치 없이 둘이서만 할 수 있나요?",
+       "answer": "서브 예고 드릴과 손 신호 드릴은 둘이서도 할 수 있습니다. 가운데 공 콜 드릴은 공을 넣어 줄 한 사람이 있으면 편합니다(편집부 의견)."
+      }
+     ]
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-partner-drill",
+     "field": "title",
+     "newValue": "복식 소통 파트너 드릴 3가지: 서브 예고, 두 가지 손 신호, ‘내 공’ 콜 타이밍"
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-partner-drill",
+     "field": "excerpt",
+     "newValue": "서버가 서브 방향을 미리 말하는 포인트, LTA 코치가 설명한 서브 전 두 가지 손 신호, 공이 우리 쪽으로 올 때만 하는 ‘내 공’ 콜을 파트너와 연습하는 방법입니다. 근거는 Tennis Ireland, LTA, USTA 지부 리그 문서이며 진행 순서는 편집부 제안입니다."
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-partner-drill",
+     "field": "tags",
+     "newValue": [
+      "복식",
+      "파트너 드릴",
+      "손 신호",
+      "서브 예고",
+      "내 공 콜"
+     ]
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-partner-drill",
+     "field": "updatedAt",
+     "newValue": "2026-12-29T09:37:37+09:00"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.tennisireland.ie/news/tennis-unlocked-doubles-communication-is-key",
+     "checkedAt": "2026-12-29",
+     "limitations": "코치 Peter Farrell 시리즈의 일반 조언이며 측정 방법·효과 수치는 없음",
+     "claims": [
+      "서버가 어디로 서브할지 파트너에게 알려 주는 연습 포인트로 습관을 만들라"
+     ]
+    },
+    {
+     "official": true,
+     "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+     "checkedAt": "2026-12-29",
+     "limitations": "LTA 코치(Matt Smith) 한 명의 전술 조언이며 날짜 표기 없음. 효과·승률 근거는 제시하지 않음. 손가락과 서브 방향의 정확한 대응은 팀이 정할 일로만 씀",
+     "claims": [
+      "손 신호는 보통 네트 쪽 파트너가 씀, 서브 전 보통 두 가지 이상",
+      "첫 신호=서브 방향(손가락 예시), 두 번째=서브 뒤 움직임",
+      "편 손=건너가 리턴 가로채기, 주먹=제자리"
+     ]
+    },
+    {
+     "official": true,
+     "url": "https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf",
+     "checkedAt": "2026-12-29",
+     "limitations": "USTA 퍼시픽 노스웨스트 지부의 리그 경기용 규칙·에티켓 문서로 날짜 표기가 없고, 그 자체로 USTA 'The Code' 원문이라고 문서에 적혀 있지 않음. 한국 동호회 대회 규정이 아님",
+     "claims": [
+      "공이 우리 쪽으로 올 때 파트너끼리 말할 수 있고 상대 쪽으로 갈 때는 안 됨",
+      "고의 방해(플레이 중 C'mon! 외침)는 포인트 상실"
+     ]
+    },
+    {
+     "official": true,
+     "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+     "checkedAt": "2026-12-29",
+     "limitations": "파트너 사이 대화·신호·소통 방법에 관한 조항은 없음(제26조 사례 5는 위치만 다룸). 전술·연습 방법은 다루지 않음",
+     "claims": [
+      "ITF 규칙에 파트너 대화 조항 없음, 제26조 사례 5: 파트너는 자기 쪽 코트 안팎 어디에든 설 수 있음"
+     ]
+    }
+   ],
+   "removedClaims": [
+    "드릴로 자연스럽게 소통 습관을 익힌다는 효과 단정",
+    "‘멘탈’ 태그와 연관된 출처 없는 심리 효과 암시"
+   ],
+   "notes": "렌더링: src/app/blog/에 이 slug의 정적 page.tsx 없음(tennis-doubles-communication 폴더는 다른 slug), part10-scheduled-300.ts의 키가 유일한 본문. 기존 article-summary의 인라인 style 속성은 제거하고 승인된 batch-94 글처럼 class만 둠. blog-posts.js 항목에는 updatedAt 필드가 없어 새로 추가(batch 94 방식). FAQ는 본문 끝 h2 '자주 묻는 질문'+details와 faq 배열을 같은 문장으로 둠. USTA 'The Code'(Friend at Court) 원문은 usta.com에서 열지 못해, 대신 usta.com에 올라 있는 USTA 퍼시픽 노스웨스트 지부 리그 규칙·에티켓 PDF를 그 문서 이름으로만 인용함. ITF 2026 규칙에는 파트너 사이 대화에 관한 조항이 없다는 점을 본문에 밝힘. 내부 링크는 같은 시리즈 10개 slug(blog-posts.js에 존재)"
+  },
+  {
+   "route": "/blog/tennis-doubles-communication-reset-practice-routine",
+   "readerQuestion": "복식 파트너와 말 맞추는 습관을 동호회 연습 20분 안에서 어떤 순서로 연습하나요?",
+   "changes": [
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-practice-routine",
+     "field": "content",
+     "newValue": "<div class=\"article-summary\"><strong>동호회 코트 20분을 약속 정하기 3분, 신호 맞추기 5분, 서브 예고 포인트 7분, 25초 대화 포인트 4분, 메모 1분으로 나누는 연습 순서입니다.</strong> 시간 배분은 편집부 제안이고, 순서·시간 규칙은 ITF 2026 규칙, 대화와 신호의 원칙은 LTA와 Tennis Ireland 자료를 따릅니다.</div><p>복식 연습 시간은 대개 랠리와 게임으로 채워지고, 파트너와 말을 맞추는 시간은 따로 잡지 않게 됩니다. 이 글은 그 시간을 20분 안에 넣는 순서표입니다. 각 드릴의 자세한 진행법은 <a href=\"/blog/tennis-doubles-communication-reset-partner-drill\">파트너 드릴 편</a>에 있고, 이 글은 <strong>무엇을 어떤 순서로, 몇 분 동안</strong> 할지를 다룹니다.</p><h2>20분 연습 순서표</h2><table><caption>복식 소통 20분 연습 순서(시간 배분은 편집부 제안, 근거 열은 각 출처)</caption><thead><tr><th scope=\"col\">시간</th><th scope=\"col\">할 일</th><th scope=\"col\">끝났다는 기준(편집부 제안)</th><th scope=\"col\">근거</th></tr></thead><tbody><tr><th scope=\"row\">0~3분</th><td>오늘의 약속 정하기: 첫 서버·첫 리시버, 라인 콜 담당, 쓸 신호 두 가지</td><td>둘이 같은 말로 다시 말할 수 있다</td><td>ITF 규칙 제14·15조, LTA 기사</td></tr><tr><th scope=\"row\">3~8분</th><td>공 없이 손 신호 맞추기 → 신호대로 서브만 넣기</td><td>신호를 다섯 번 연속 같은 뜻으로 읽는다</td><td>LTA 기사</td></tr><tr><th scope=\"row\">8~15분</th><td>서브 예고 포인트: 서버가 방향을 말하고 끝까지 친다</td><td>각자 서브 게임 하나씩 마친다</td><td>Tennis Ireland</td></tr><tr><th scope=\"row\">15~19분</th><td>실전 포인트, 포인트 사이에 목표 하나를 25초 안에 말한다</td><td>매 포인트 전에 한 문장을 말했다</td><td>ITF 규칙 제29조, LTA 기사</td></tr><tr><th scope=\"row\">19~20분</th><td>한 줄 메모: 오늘 엇갈린 장면 하나</td><td>장면 하나를 적었다</td><td>편집부 제안</td></tr></tbody></table><h2>0~3분: 약속을 먼저 정하는 이유</h2><p><a href=\"https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ITF 2026 규칙</a> 제14조에 따르면 세트 첫 게임에 서브하는 팀이 누가 먼저 서브할지 정하고, 그 파트너가 세 번째 게임을 서브하는 순서가 세트 끝까지 이어집니다. 제15조에 따라 리시브할 팀도 게임 첫 포인트를 누가 받을지 정하고, 그 순서가 세트 끝까지 돕니다. 연습 게임에서도 이 순서를 처음에 말로 정해 두면 실전에서 같은 확인을 하는 습관이 됩니다(편집부 의견). 라인 콜은 <a href=\"https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">USTA 퍼시픽 노스웨스트 지부 리그 문서</a>가 파트너 콜이 갈리면 포인트가 상대에게 간다고 적으므로, 어느 라인을 누가 먼저 볼지 함께 정해 두길 편집부는 권합니다.</p><h2>15~19분: 25초 안에 말할 한 문장</h2><p><a href=\"https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals\" target=\"_blank\" rel=\"noopener noreferrer\">LTA 기사</a>에서 코치 Matt Smith는 포인트 사이, 서브 사이에 말할 때는 서브 방향이나 서브 종류 같은 목표가 있어야 하고, 서브 방향·종류와 서브 뒤 네트 파트너의 반응을 포인트 전에 맞추라고 설명합니다. ITF 2026 규칙 제29조는 포인트 사이 최대 25초를 줍니다. 그래서 이 구간에서는 한 문장 틀만 씁니다(편집부 제안).</p><ul><li>서브 게임: “(방향) 넣을게, 너는 (이동/제자리)”</li><li>리시브 게임: “(크로스/스트레이트)로 낮게, 나는 (앞/뒤)”</li><li>실수 직후: 원인 분석 대신 다음 포인트 목표 한 문장만</li></ul><p>성향이 다른 파트너와 말하는 방식을 맞추는 방법은 <a href=\"/blog/tennis-doubles-communication-reset-comparison-guide\">성향별 비교 편</a>, 처음 팀을 이룰 때 정할 것은 <a href=\"/blog/tennis-doubles-communication-reset-beginner-checklist\">체크리스트 편</a>을 참고하세요.</p><h2>자주 묻는 질문</h2><details><summary>20분이 안 되면 무엇만 남기나요?</summary><p>편집부는 서브 예고 포인트와 마지막 1분 메모를 남기길 권합니다. Tennis Ireland가 습관 만들기로 권한 연습이 서브 예고 포인트이기 때문입니다.</p></details><details><summary>포인트 사이 대화는 얼마나 길어도 되나요?</summary><p>ITF 2026 규칙 제29조는 포인트 사이 최대 25초, 게임이 끝나 엔드를 바꿀 때 최대 90초를 줍니다. 동호회 연습에는 심판이 없지만, 실전처럼 25초 안에 끝내는 연습을 편집부는 권합니다.</p></details><details><summary>말을 많이 하는 파트너와 적게 하는 파트너가 짝이면요?</summary><p>LTA 기사가 말하는 기준은 말의 양이 아니라 대화에 목표가 있는지입니다. 둘이 ‘서브 방향 하나’처럼 같은 분량의 정보를 주고받는 것을 연습 목표로 삼아 보세요(편집부 의견). 성향별 차이는 비교 가이드 편에서 다룹니다.</p></details><h2>참고 자료</h2><ul><li><a href=\"https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ITF: 2026 Rules of Tennis (PDF)</a></li><li><a href=\"https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals\" target=\"_blank\" rel=\"noopener noreferrer\">LTA: Essential doubles tactics &amp; hand signals (코치 Matt Smith, 날짜 표기 없음)</a></li><li><a href=\"https://www.tennisireland.ie/news/tennis-unlocked-doubles-communication-is-key\" target=\"_blank\" rel=\"noopener noreferrer\">Tennis Ireland: Tennis Unlocked: Doubles – Communication is key (2026년 1월 26일)</a></li><li><a href=\"https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">USTA Pacific Northwest: Rules &amp; Etiquette – League Match (PDF, 날짜 표기 없음)</a></li></ul><p>자료 확인: 2026년 12월 29일. 서브·리시브 순서는 ITF 2026 규칙 제14조·제15조, 포인트 사이 시간은 제29조를 따랐고, 대화와 신호의 원칙은 LTA 기사와 Tennis Ireland 기사를 따랐습니다. ITF 규칙에는 파트너 사이 대화 방법에 관한 조항이 없습니다. 출처를 밝히지 않은 제안과 표의 ‘편집부’ 칸은 TennisFriends 편집부의 의견입니다. 동호회 대회와 리그는 ITF 규칙과 다른 운영 규정을 쓸 수 있으니 대회 요강이나 클럽 규칙을 먼저 확인하세요. 이 글의 어떤 방법도 승리나 파트너 관계 개선을 보장하지 않습니다.</p>"
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-practice-routine",
+     "field": "tags",
+     "newValue": [
+      "복식 소통 연습",
+      "20분 연습 루틴",
+      "서브 예고",
+      "포인트 사이 대화",
+      "복식 서브 순서"
+     ]
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-practice-routine",
+     "field": "summary",
+     "newValue": "20분 동안 약속 정하기, 손 신호 맞추기, 서브 예고 포인트, 25초 대화 포인트, 한 줄 메모를 순서대로 하는 복식 소통 연습표입니다."
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-practice-routine",
+     "field": "highlight",
+     "newValue": "포인트 사이 대화는 말의 양보다 서브 방향 같은 목표 하나가 있는지가 기준입니다."
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-practice-routine",
+     "field": "faq",
+     "newValue": [
+      {
+       "question": "20분이 안 되면 무엇만 남기나요?",
+       "answer": "편집부는 서브 예고 포인트와 마지막 1분 메모를 남기길 권합니다. Tennis Ireland가 습관 만들기로 권한 연습이 서브 예고 포인트이기 때문입니다."
+      },
+      {
+       "question": "포인트 사이 대화는 얼마나 길어도 되나요?",
+       "answer": "ITF 2026 규칙 제29조는 포인트 사이 최대 25초, 게임이 끝나 엔드를 바꿀 때 최대 90초를 줍니다. 동호회 연습에는 심판이 없지만, 실전처럼 25초 안에 끝내는 연습을 편집부는 권합니다."
+      },
+      {
+       "question": "말을 많이 하는 파트너와 적게 하는 파트너가 짝이면요?",
+       "answer": "LTA 기사가 말하는 기준은 말의 양이 아니라 대화에 목표가 있는지입니다. 둘이 ‘서브 방향 하나’처럼 같은 분량의 정보를 주고받는 것을 연습 목표로 삼아 보세요(편집부 의견). 성향별 차이는 비교 가이드 편에서 다룹니다."
+      }
+     ]
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-practice-routine",
+     "field": "title",
+     "newValue": "파트너와 말 맞추는 20분 복식 연습 순서: 약속 정하기부터 25초 대화까지"
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-practice-routine",
+     "field": "excerpt",
+     "newValue": "동호회 코트 20분을 약속 정하기, 손 신호 맞추기, 서브 예고 포인트, 포인트 사이 25초 대화, 한 줄 메모로 나눈 복식 소통 연습 순서표입니다. 규칙은 ITF 2026 규칙, 대화 원칙은 LTA와 Tennis Ireland 자료를 따르며 시간 배분은 편집부 제안입니다."
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-practice-routine",
+     "field": "tags",
+     "newValue": [
+      "복식",
+      "20분 연습",
+      "파트너 소통",
+      "손 신호",
+      "ITF 규칙"
+     ]
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-practice-routine",
+     "field": "updatedAt",
+     "newValue": "2026-12-29T09:37:37+09:00"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+     "checkedAt": "2026-12-29",
+     "limitations": "파트너 사이 대화·신호·소통 방법에 관한 조항은 없음(제26조 사례 5는 위치만 다룸). 전술·연습 방법은 다루지 않음",
+     "claims": [
+      "서브 순서(제14조), 리시브 순서(제15조)",
+      "포인트 사이 최대 25초, 엔드 교대 시 최대 90초(제29조)"
+     ]
+    },
+    {
+     "official": true,
+     "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+     "checkedAt": "2026-12-29",
+     "limitations": "LTA 코치(Matt Smith) 한 명의 전술 조언이며 날짜 표기 없음. 효과·승률 근거는 제시하지 않음. 손가락과 서브 방향의 정확한 대응은 팀이 정할 일로만 씀",
+     "claims": [
+      "포인트·서브 사이 대화에는 서브 방향·종류 같은 목표가 있어야 함",
+      "서브 방향·종류와 서브 뒤 네트 파트너 반응을 포인트 전에 맞춤",
+      "서브 전 손 신호"
+     ]
+    },
+    {
+     "official": true,
+     "url": "https://www.tennisireland.ie/news/tennis-unlocked-doubles-communication-is-key",
+     "checkedAt": "2026-12-29",
+     "limitations": "코치 Peter Farrell 시리즈의 일반 조언이며 측정 방법·효과 수치는 없음",
+     "claims": [
+      "서버가 서브 방향을 파트너에게 알려 주는 연습 포인트로 습관을 만들라"
+     ]
+    },
+    {
+     "official": true,
+     "url": "https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf",
+     "checkedAt": "2026-12-29",
+     "limitations": "USTA 퍼시픽 노스웨스트 지부의 리그 경기용 규칙·에티켓 문서로 날짜 표기가 없고, 그 자체로 USTA 'The Code' 원문이라고 문서에 적혀 있지 않음. 한국 동호회 대회 규정이 아님",
+     "claims": [
+      "파트너 콜이 갈리면 포인트는 상대에게"
+     ]
+    }
+   ],
+   "removedClaims": [
+    "경기 중 자연스러운 소통은 연습에서 만들어진다는 효과 단정",
+    "‘멘탈’ 관련 출처 없는 효과 암시"
+   ],
+   "notes": "렌더링: src/app/blog/에 이 slug의 정적 page.tsx 없음(tennis-doubles-communication 폴더는 다른 slug), part10-scheduled-300.ts의 키가 유일한 본문. 기존 article-summary의 인라인 style 속성은 제거하고 승인된 batch-94 글처럼 class만 둠. blog-posts.js 항목에는 updatedAt 필드가 없어 새로 추가(batch 94 방식). FAQ는 본문 끝 h2 '자주 묻는 질문'+details와 faq 배열을 같은 문장으로 둠. USTA 'The Code'(Friend at Court) 원문은 usta.com에서 열지 못해, 대신 usta.com에 올라 있는 USTA 퍼시픽 노스웨스트 지부 리그 규칙·에티켓 PDF를 그 문서 이름으로만 인용함. ITF 2026 규칙에는 파트너 사이 대화에 관한 조항이 없다는 점을 본문에 밝힘. 내부 링크는 같은 시리즈 10개 slug(blog-posts.js에 존재)"
+  },
+  {
+   "route": "/blog/tennis-doubles-communication-reset-pressure-situation",
+   "readerQuestion": "복식 타이브레이크나 매치포인트에서 파트너와 25초 안에 무슨 말을 나누면 되나요?",
+   "changes": [
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-pressure-situation",
+     "field": "content",
+     "newValue": "<div class=\"article-summary\"><strong>복식 타이브레이크에서는 포인트 사이 25초 안에, 엔드를 바꿀 때도 쉬지 않고 다음 포인트를 맞춰야 합니다.</strong> 그 시간 안에 나눌 말을 ‘누가 서브하나, 어디로, 네트는 이동인가 제자리인가’ 세 가지로 줄이는 방법을 ITF 2026 규칙과 LTA 코치의 신호 조언을 바탕으로 정리했습니다. 대화 틀은 편집부 제안입니다.</div><p>세트포인트나 매치포인트처럼 한 포인트에 많은 것이 걸린 순간에는 할 말이 많아지거나, 반대로 아무 말도 하지 않게 되기 쉽습니다(편집부 관찰). 이 글은 그 순간에 쓸 <strong>정해진 짧은 대화 틀</strong>을 다룹니다. 단식 타이브레이크의 포인트 번호표는 <a href=\"/blog/tennis-tiebreak-risk-control-match-application\">타이브레이크 실전 적용 편</a>, 경기 흐름이 나빠질 때 대화 순서는 <a href=\"/blog/tennis-doubles-communication-reset-match-application\">이 시리즈의 실전 적용 편</a>에 있습니다.</p><h2>복식 타이브레이크에서 규칙이 정한 시간과 순서</h2><ul><li><strong>서브 순서</strong>: <a href=\"https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ITF 2026 규칙</a> 제5조 b항은 복식 타이브레이크에서 각 팀 안의 서브 순서가 그 세트에서 쓰던 순서를 그대로 이어 간다고 정합니다.</li><li><strong>엔드 교대</strong>: 제10조: 타이브레이크 중에는 6포인트마다 엔드를 바꿉니다. 제29조 a항: 타이브레이크 동안에는 경기가 이어지고 쉬지 않고 엔드를 바꿉니다.</li><li><strong>포인트 사이</strong>: 제29조: 포인트 사이에는 최대 25초가 주어집니다.</li><li><strong>순서를 틀렸다면</strong>: 제27조 d항: 홀수 포인트 뒤 발견하면 바뀐 순서를 유지하고, 짝수 포인트 뒤 발견하면 바로 바로잡습니다. 이미 끝난 포인트는 그대로 인정됩니다.</li></ul><h2>25초 대화 틀: 세 가지만(편집부 제안)</h2><p><a href=\"https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals\" target=\"_blank\" rel=\"noopener noreferrer\">LTA 기사</a>에서 코치 Matt Smith는 포인트 사이에 말할 때는 서브 방향이나 서브 종류 같은 목표가 있어야 한다고 하고, 말로 하지 않을 때는 네트 쪽 파트너가 서브 방향과 서브 뒤 움직임(편 손은 건너가 가로채기, 주먹은 제자리)을 손 신호로 알린다고 설명합니다. 이것을 타이브레이크용 틀로 줄이면 아래와 같습니다.</p><table><caption>복식 타이브레이크 시점별로 나눌 말(규칙 열은 ITF 2026 규칙, 말 예시는 편집부 제안)</caption><thead><tr><th scope=\"col\">시점</th><th scope=\"col\">규칙상 사실</th><th scope=\"col\">나눌 말 예시(편집부)</th></tr></thead><tbody><tr><th scope=\"row\">타이브레이크 시작 직전</th><td>팀 안의 서브 순서는 세트에서 쓰던 순서를 이어 감(제5조 b)</td><td>“우리 팀 첫 서버는 ○○”를 소리 내어 확인</td></tr><tr><th scope=\"row\">우리 팀 서브 포인트 전</th><td>포인트 사이 최대 25초(제29조)</td><td>“(방향), (이동/제자리)” 또는 손 신호 두 개</td></tr><tr><th scope=\"row\">상대 팀 서브 포인트 전</th><td>포인트 사이 최대 25초(제29조)</td><td>“리턴은 (크로스/스트레이트)로, 나는 (앞/뒤)”</td></tr><tr><th scope=\"row\">6포인트마다 엔드 교대</th><td>쉬지 않고 바꿈(제10조, 제29조 a)</td><td>걸으면서 점수와 다음 서버만 말한다</td></tr><tr><th scope=\"row\">순서가 이상하다고 느낄 때</th><td>홀수 포인트 뒤 발견: 유지, 짝수 포인트 뒤: 바로잡음(제27조 d)</td><td>포인트를 시작하기 전에 상대와 함께 확인한다</td></tr></tbody></table><h3>포인트 중에 하는 말</h3><p><a href=\"https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">USTA 퍼시픽 노스웨스트 지부의 리그 경기 규칙·에티켓 문서</a>는 공이 우리 쪽으로 올 때는 파트너끼리 말할 수 있지만 상대 쪽으로 갈 때는 안 되고, 플레이 중 ‘C'mon!’을 외치는 것 같은 고의 방해는 포인트를 잃는다고 적습니다. 중요한 포인트일수록 우리가 친 공이 넘어가는 동안 소리를 내지 않도록, “내 공” 콜은 공이 우리 쪽으로 오는 동안에만 하세요. 같은 문서는 파트너 콜이 갈리면 포인트가 상대에게 간다고도 적으므로, 라인 콜 담당은 타이브레이크 전에 이미 정해져 있어야 합니다(편집부 의견).</p><p>이 틀은 연습에서 먼저 써 봐야 실전에서 나옵니다. <a href=\"/blog/tennis-doubles-communication-reset-practice-routine\">20분 연습 편</a>의 15~19분 구간에서 25초 대화를 연습할 수 있습니다.</p><h2>자주 묻는 질문</h2><details><summary>타이브레이크에서 우리 팀은 누가 먼저 서브하나요?</summary><p>ITF 2026 규칙 제5조 b항은 복식 타이브레이크에서 각 팀 안의 서브 순서가 그 세트에서 쓰던 순서를 그대로 이어 간다고 정합니다. 그래서 세트 내내 서브 순서를 맞게 지켰는지가 타이브레이크에서도 그대로 이어집니다.</p></details><details><summary>타이브레이크 중에 서브 순서가 틀린 것을 알았어요.</summary><p>ITF 2026 규칙 제27조 d항: 홀수 포인트가 끝난 뒤 발견하면 바뀐 순서를 그대로 유지하고, 짝수 포인트가 끝난 뒤 발견하면 바로 바로잡습니다. 이미 끝난 포인트는 그대로 인정됩니다. 대회 규정이 따로 있으면 그것을 따르세요.</p></details><details><summary>중요한 포인트에서 파트너에게 아무 말도 안 하는 게 낫지 않나요?</summary><p>정해진 답은 없습니다. LTA 기사의 기준대로라면 말을 할 때는 목표가 있어야 하므로, 편집부는 ‘서브 방향 하나와 이동/제자리 하나’처럼 정해진 틀만 말하거나 손 신호로 대신하는 방법을 제안합니다.</p></details><h2>참고 자료</h2><ul><li><a href=\"https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ITF: 2026 Rules of Tennis (PDF)</a></li><li><a href=\"https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals\" target=\"_blank\" rel=\"noopener noreferrer\">LTA: Essential doubles tactics &amp; hand signals (코치 Matt Smith, 날짜 표기 없음)</a></li><li><a href=\"https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">USTA Pacific Northwest: Rules &amp; Etiquette – League Match (PDF, 날짜 표기 없음)</a></li></ul><p>자료 확인: 2026년 12월 29일. 시간과 순서 규칙은 ITF 2026 규칙 제5조 b항·제10조·제27조 d항·제29조, 포인트 중 말할 수 있는 때와 라인 콜 불일치는 USTA 퍼시픽 노스웨스트 지부 리그 문서, 신호 설명은 LTA 기사를 따랐습니다. ITF 규칙에는 파트너 사이 대화 방법에 관한 조항이 없습니다. 출처를 밝히지 않은 제안과 표의 ‘편집부’ 칸은 TennisFriends 편집부의 의견입니다. 동호회 대회와 리그는 ITF 규칙과 다른 운영 규정을 쓸 수 있으니 대회 요강이나 클럽 규칙을 먼저 확인하세요. 이 글의 어떤 방법도 승리나 파트너 관계 개선을 보장하지 않습니다.</p>"
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-pressure-situation",
+     "field": "tags",
+     "newValue": [
+      "복식 타이브레이크",
+      "25초 대화",
+      "파트너 소통",
+      "복식 손 신호",
+      "ITF 규칙 29조"
+     ]
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-pressure-situation",
+     "field": "summary",
+     "newValue": "복식 타이브레이크의 서브 순서·엔드 교대·25초 규칙 안에서 파트너와 나눌 말을 서버, 방향, 이동/제자리 세 가지로 줄이는 틀입니다."
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-pressure-situation",
+     "field": "highlight",
+     "newValue": "복식 타이브레이크에서도 팀 안의 서브 순서는 그 세트에서 쓰던 순서를 그대로 이어 갑니다(ITF 규칙 제5조 b항)."
+    },
+    {
+     "file": "src/data/blog-content/part10-scheduled-300.ts",
+     "key": "tennis-doubles-communication-reset-pressure-situation",
+     "field": "faq",
+     "newValue": [
+      {
+       "question": "타이브레이크에서 우리 팀은 누가 먼저 서브하나요?",
+       "answer": "ITF 2026 규칙 제5조 b항은 복식 타이브레이크에서 각 팀 안의 서브 순서가 그 세트에서 쓰던 순서를 그대로 이어 간다고 정합니다. 그래서 세트 내내 서브 순서를 맞게 지켰는지가 타이브레이크에서도 그대로 이어집니다."
+      },
+      {
+       "question": "타이브레이크 중에 서브 순서가 틀린 것을 알았어요.",
+       "answer": "ITF 2026 규칙 제27조 d항: 홀수 포인트가 끝난 뒤 발견하면 바뀐 순서를 그대로 유지하고, 짝수 포인트가 끝난 뒤 발견하면 바로 바로잡습니다. 이미 끝난 포인트는 그대로 인정됩니다. 대회 규정이 따로 있으면 그것을 따르세요."
+      },
+      {
+       "question": "중요한 포인트에서 파트너에게 아무 말도 안 하는 게 낫지 않나요?",
+       "answer": "정해진 답은 없습니다. LTA 기사의 기준대로라면 말을 할 때는 목표가 있어야 하므로, 편집부는 ‘서브 방향 하나와 이동/제자리 하나’처럼 정해진 틀만 말하거나 손 신호로 대신하는 방법을 제안합니다."
+      }
+     ]
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-pressure-situation",
+     "field": "title",
+     "newValue": "복식 타이브레이크 25초: 파트너와 나눌 세 가지 짧은 말"
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-pressure-situation",
+     "field": "excerpt",
+     "newValue": "복식 타이브레이크에서는 포인트 사이 25초, 엔드 교대에도 쉬는 시간이 없습니다. 누가 서브하나, 어디로, 네트는 이동인가 제자리인가 세 가지로 대화를 줄이는 틀을 ITF 2026 규칙과 LTA 신호 조언을 바탕으로 정리했습니다. 결과를 약속하지 않습니다."
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-pressure-situation",
+     "field": "tags",
+     "newValue": [
+      "복식",
+      "타이브레이크",
+      "포인트 사이 25초",
+      "손 신호",
+      "ITF 규칙"
+     ]
+    },
+    {
+     "file": "src/data/blog-posts.js",
+     "key": "tennis-doubles-communication-reset-pressure-situation",
+     "field": "updatedAt",
+     "newValue": "2026-12-29T09:37:37+09:00"
+    }
+   ],
+   "sources": [
+    {
+     "official": true,
+     "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+     "checkedAt": "2026-12-29",
+     "limitations": "파트너 사이 대화·신호·소통 방법에 관한 조항은 없음(제26조 사례 5는 위치만 다룸). 전술·연습 방법은 다루지 않음",
+     "claims": [
+      "복식 타이브레이크에서 팀 안 서브 순서는 세트 순서를 이어 감(제5조 b)",
+      "타이브레이크 6포인트마다 엔드 교대(제10조)",
+      "타이브레이크 중 쉬지 않고 엔드 교대(제29조 a), 포인트 사이 최대 25초(제29조)",
+      "타이브레이크 서브 순서 잘못: 홀수 포인트 뒤 발견 시 유지, 짝수 뒤 즉시 정정, 끝난 포인트 인정(제27조 d)"
+     ]
+    },
+    {
+     "official": true,
+     "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+     "checkedAt": "2026-12-29",
+     "limitations": "LTA 코치(Matt Smith) 한 명의 전술 조언이며 날짜 표기 없음. 효과·승률 근거는 제시하지 않음. 손가락과 서브 방향의 정확한 대응은 팀이 정할 일로만 씀",
+     "claims": [
+      "포인트 사이 대화에는 목표가 있어야 함",
+      "네트 파트너 손 신호: 서브 방향, 편 손=가로채기, 주먹=제자리"
+     ]
+    },
+    {
+     "official": true,
+     "url": "https://www.usta.com/content/dam/usta/sections/pacific-northwest/pdfs/play/match-rules-and-etiquette.pdf",
+     "checkedAt": "2026-12-29",
+     "limitations": "USTA 퍼시픽 노스웨스트 지부의 리그 경기용 규칙·에티켓 문서로 날짜 표기가 없고, 그 자체로 USTA 'The Code' 원문이라고 문서에 적혀 있지 않음. 한국 동호회 대회 규정이 아님",
+     "claims": [
+      "공이 우리 쪽으로 올 때만 파트너끼리 말할 수 있음",
+      "고의 방해(플레이 중 C'mon!)는 포인트 상실",
+      "파트너 콜이 갈리면 포인트는 상대에게"
+     ]
+    }
+   ],
+   "removedClaims": [
+    "긴장되는 순간에 짧고 확실한 말이 필요하다는 출처 없는 심리 단정",
+    "침묵이 해롭다는 단정"
+   ],
+   "notes": "렌더링: src/app/blog/에 이 slug의 정적 page.tsx 없음(tennis-doubles-communication 폴더는 다른 slug), part10-scheduled-300.ts의 키가 유일한 본문. 기존 article-summary의 인라인 style 속성은 제거하고 승인된 batch-94 글처럼 class만 둠. blog-posts.js 항목에는 updatedAt 필드가 없어 새로 추가(batch 94 방식). FAQ는 본문 끝 h2 '자주 묻는 질문'+details와 faq 배열을 같은 문장으로 둠. USTA 'The Code'(Friend at Court) 원문은 usta.com에서 열지 못해, 대신 usta.com에 올라 있는 USTA 퍼시픽 노스웨스트 지부 리그 규칙·에티켓 PDF를 그 문서 이름으로만 인용함. ITF 2026 규칙에는 파트너 사이 대화에 관한 조항이 없다는 점을 본문에 밝힘. 내부 링크는 같은 시리즈 10개 slug(blog-posts.js에 존재). 이 글은 불안·스트레스 같은 정신건강 진술을 하지 않도록 썼으므로 NHS 목록·109·119 안내를 넣지 않음(브리프 조건: 언급할 때만). 제목·요약에서 ‘긴장’ 표현을 뺌. 단식 타이브레이크 번호표 링크는 승인된 /blog/tennis-tiebreak-risk-control-match-application"
+  }
+ ]
+}
