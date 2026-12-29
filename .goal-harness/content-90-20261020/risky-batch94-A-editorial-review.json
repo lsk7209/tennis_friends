@@ -1,0 +1,364 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-29T09:23:40+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "scope": "/blog/tennis-tiebreak-risk-control-beginner-checklist; /blog/tennis-tiebreak-risk-control-common-mistakes; /blog/tennis-tiebreak-risk-control-comparison-guide; /blog/tennis-tiebreak-risk-control-equipment-setup; /blog/tennis-tiebreak-risk-control-match-application",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ITF 2026 Rules of Tennis PDF(저장본, retrieved 2026-12-28 14:14 UTC; 5b·6b·10·17·27·29조, 4조 사례 4, 부록 VI), tennis.com.au 2014-03-31 Dominating the tiebreak(저장본, 날짜 미표시; 3회 확인), USTA scoring rules(저장본 2026-12-28), USTA pressure serve drill(라이브), USTA PD habits/routines 2017(저장본), USTA PD podcast Performing like you practice(저장본), USTA PD post-match tips 2015(저장본), USTA green light/yellow light 2021(라이브), USTA racquet 2017(라이브), USTA New England singles tactics 2026-11-20(저장본), NHS anxiety-fear-panic(저장본 2026-12-27). 열지 못한 출처 없음. 단, WebFetch는 요약 모델을 거치므로 125자 넘는 긴 원문 인용은 부분 확인. 유틸리티: src/app/utility/tiebreak-pressure-simulator(page.tsx, layout.tsx, src/lib/tiebreak-pressure.ts), src/app/utility/goal-setting/page.tsx 코드를 읽어 설명과 대조(스크립트 실행 없음). | 재검토(수정 후 2곳): WebFetch로 직접 다시 읽음(모두 저장본으로 표시됨): tennis.com.au 2014-03-31 Dominating the tiebreak(검색 시각 미표시), m.korea.kr 보건복지부 2026-11-02 한컷(2026-12-04 13:47 UTC), m.korea.kr 보건복지부 2026-11-16 보도설명자료(2026-12-28 09:49 UTC), easylaw 응급환자 신고 페이지(2026-12-28 05:22 UTC), NHS Anxiety, fear and panic(2026-12-27 03:40 UTC), ITF 2026 Rules of Tennis PDF(2026-12-28 14:14 UTC; 5b·10·29a·부록 VI), USTA green light/yellow light 2021(저장본 추정), USTA PD habits 2017(저장본). 열지 못한 출처 없음. WebFetch는 요약 모델을 거치므로 긴 원문 인용은 125자 단위로 확인. 이전 검토(review-AB.json)는 맥락으로만 참고하고 점수는 새로 매김.",
+  "items": [
+    {
+      "route": "/blog/tennis-tiebreak-risk-control-beginner-checklist",
+      "contentHash": "25f8f5e46cbda4562d0f8ca2da2489333d16ceb91256d5ab5baa1a1931783e18",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "경기 방식·점수 부르기·서버 순서·엔드 교대·다음 세트 서버·오류 정정 여섯 항목이 모두 ITF 2026 규칙 조항과 정확히 맞습니다.",
+        "27조의 짝수/홀수 포인트 정정 규칙과 '이미 끝난 포인트 인정'까지 정확히 옮겨 동호회 다툼을 줄이는 실용성이 큽니다.",
+        "6-5·5-6 엔드 교대가 타이브레이크 전 마지막 90초 휴식이라는 계산이 10조·29조와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "1. 이번 경기의 방식부터 확인하기",
+          "reason": "부록 VI에는 타이브레이크 엔드 교대의 대체 방식(첫 포인트 뒤, 이후 4포인트마다)이 있는데, 4절은 6포인트 교대만 적어 대회가 대체 방식을 쓰면 독자가 틀리게 움직일 수 있습니다.",
+          "fix": "1절 확인 항목에 '엔드 교대 방식(6포인트마다 또는 부록 VI의 1포인트 뒤·4포인트마다)'을 한 줄 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3~6절 규칙 설명",
+          "reason": "서버 순서·휴식 없는 교대·27조 정정이 common-mistakes 글의 규칙 실수 부분과 거의 같은 문장으로 반복됩니다.",
+          "fix": "규칙 원문 설명은 이 글에 남기고 common-mistakes에서는 링크로 넘기거나, 이 글에 복식 첫 서버 예시처럼 이 글만의 내용을 더하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "5조 b항 타이브레이크 점수(0,1,2…)·7점 2점 차·1-2-2 서브 순서·복식 팀 내 순서 유지·다음 세트 첫 리시버",
+            "6조 b항 6-6 타이브레이크",
+            "10조 홀수 게임 엔드 교대·타이브레이크 6포인트마다 교대",
+            "17조 타이브레이크 서브 좌우 교대·첫 서브 오른쪽",
+            "27조 순서 오류(짝수 뒤 즉시 정정·홀수 뒤 유지, 이미 끝난 포인트 인정, 엔드 오류 즉시 정정)",
+            "29조 25초·90초·세트 첫 게임 뒤와 타이브레이크 중 휴식 없는 교대·라켓 제외 장비 추가 시간",
+            "부록 VI 4-4 짧은 세트·10점 매치 타이브레이크(마지막 세트 대체)·마지막 세트 6-6 10점 타이브레이크·대체 엔드 교대 방식"
+          ]
+        },
+        {
+          "id": "usta-scoring",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html",
+          "official": true,
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "7점 2점 차, 15-13 예시",
+            "타이브레이크 첫 서버가 다음 세트 첫 게임 리시브",
+            "6포인트마다 교대"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "모든 규칙 줄을 ITF PDF(저장본, 2026-12-28 검색)에서 확인. 시뮬레이터 설명은 src/lib/tiebreak-pressure.ts 7개 상황·3지선다·편집 점수와 일치."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-29T09:17:43+09:00"
+    },
+    {
+      "route": "/blog/tennis-tiebreak-risk-control-common-mistakes",
+      "contentHash": "63ea2cb45eab4fa110e2d206f747147008c1aeca6df8da524e8a55cf8ed636de",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 13,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "규칙 실수(ITF)와 선택 실수(Tennis Australia 기사 속 개인 조언)를 나눠 근거의 성격을 분명히 밝혔습니다.",
+        "노먼·돌고폴로프·길버트의 조언이 기사 원문과 맞고, '연구 결과가 아니다'라는 한정도 정확합니다.",
+        "실수마다 '바꿀 동작 하나'를 붙여 다음 경기에 바로 쓸 수 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "규칙을 잘못 알아서 생기는 실수(실수 1~3)",
+          "reason": "실수 1~3의 규칙 설명이 beginner-checklist의 4·3·1절과 거의 같고, 실수 4~6의 조언 정리도 match-application·comparison-guide와 겹쳐 이 글만의 내용이 적습니다.",
+          "fix": "규칙 부분은 줄이고 링크로 넘긴 뒤, 실수를 알아차리는 신호(예: 점수 부르기가 엇갈리는 순간)와 다음 포인트 전 되돌리는 절차처럼 이 글만의 내용을 더하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "'자꾸 무너지는 사람들의 공통 실수'는 관찰·조사로 확인한 공통점처럼 읽히지만, 본문은 편집부가 고른 사례입니다.",
+          "fix": "제목을 '타이브레이크에서 반복되기 쉬운 실수 6가지(규칙·선택)'처럼 편집부 정리임이 드러나게 바꾸세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "5조 b항 타이브레이크 점수(0,1,2…)·7점 2점 차·1-2-2 서브 순서·복식 팀 내 순서 유지·다음 세트 첫 리시버",
+            "6조 b항 6-6 타이브레이크",
+            "10조 홀수 게임 엔드 교대·타이브레이크 6포인트마다 교대",
+            "17조 타이브레이크 서브 좌우 교대·첫 서브 오른쪽",
+            "27조 순서 오류(짝수 뒤 즉시 정정·홀수 뒤 유지, 이미 끝난 포인트 인정, 엔드 오류 즉시 정정)",
+            "29조 25초·90초·세트 첫 게임 뒤와 타이브레이크 중 휴식 없는 교대·라켓 제외 장비 추가 시간",
+            "부록 VI 4-4 짧은 세트·10점 매치 타이브레이크(마지막 세트 대체)·마지막 세트 6-6 10점 타이브레이크·대체 엔드 교대 방식"
+          ]
+        },
+        {
+          "id": "ta2014",
+          "url": "https://tennis.com.au/news/2014/03/31/dominating-the-tiebreak",
+          "official": true,
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "David Cox, Australian Tennis Magazine 2014-03-31",
+            "Norman: 첫 포인트들이 매우 중요, 서브 포인트에 가장 집중",
+            "Gilbert: 강점으로, 두 번째 서브 약하면 'Take something off your serve and make first serves.', 'Tiebreaks are decided on unforced errors more than anything else', 리턴을 넣어 상대가 스스로 무너지게",
+            "Dolgopolov: 동호회 선수가 더 강한 상대면 더 공격적으로(상대가 부담), 초반 미니 브레이크 잃으면 어려움"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "표기: 이 글은 '노먼', B 묶음(practice-routine, record-metrics)은 '노르만'으로 적어 시리즈 표기를 하나로 맞추길 권함(점수 차감 없음)."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-29T09:17:43+09:00"
+    },
+    {
+      "route": "/blog/tennis-tiebreak-risk-control-comparison-guide",
+      "contentHash": "3b9c1fb63f42e1b2e51f6c2b88ba4be2cdc8ecdd6deddf802d2d1caaecf1e3b8",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "'공격적인 테니스와 경기 상황 분석의 균형' 문장을 기사 필자 데이비드 콕스가 '그렇게 보는 사람들도 있다'고 소개한 것으로 정확히 옮겼습니다(원문 'some feel that ...'). 이전 검토의 잘못된 귀속이 바로잡혔습니다.",
+        "요약 상자·도입·비교표·메타 설명이 모두 '상대와의 실력 차, 내 강점, 서브·리턴' 세 기준으로 일치합니다.",
+        "돌고폴로프('상황과 상대에 따라 다름', 동호회 선수가 더 잘하는 상대에게 더 공격적으로·상대의 부담), 길버트(언포스드 에러, 강점, 여유 있는 리턴), 노먼(서브 포인트 집중) 인용이 모두 원문과 맞고, 실력 단계 칸을 '자료 없음'으로 정직하게 표시했습니다.",
+        "ITF 5조 b 7점·부록 VI 10점, 2점 차 설명이 규칙과 일치하며 그 해석은 편집부 해석으로 표시했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "나만의 기준표를 만드는 순서 2단계",
+          "reason": "'다음 상대가 나보다 강한지, 비슷한지, 약한지 미리 정해 둡니다'만 있고 무엇으로 판단할지 예시가 없어 비교표의 첫 기준을 실제로 쓰기 어렵습니다(이전 지적 그대로).",
+          "fix": "최근 맞대결 결과, 같은 리그·클럽 순위 등 판단 근거 예시를 편집부 제안으로 한 줄 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "비교표·'규칙이 바꾸는 위험의 크기'·FAQ",
+          "reason": "인용 조언과 판단 칸이 match-application·common-mistakes·pressure-situation과 많이 겹치고, '규칙이 바꾸는 위험의 크기' 절은 한 문단짜리 편집부 해석이라 비교 편만의 분석이 얇습니다(하한선).",
+          "fix": "같은 상황에서 두 선택지가 실패했을 때 잃는 것을 나란히 비교하거나, 7점·10점 방식에서 포인트 하나가 차지하는 몫을 간단한 숫자 예로 보여 주는 등 이 글만의 비교 내용을 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "규칙이 바꾸는 위험의 크기 둘째 문단",
+          "reason": "'표에 적은 선택을 점수 상황 퀴즈로 미리 시험해 보려면 타이브레이크 압박 시뮬레이터는 … 판단 퀴즈입니다'로 앞뒤 문장 구조가 맞지 않는 비문입니다.",
+          "fix": "'… 시험해 보려면 타이브레이크 압박 시뮬레이터를 써 보세요. 이 도구는 7점 타이브레이크의 7가지 점수 상황에서 …를 확인하는 판단 퀴즈입니다.'처럼 두 문장으로 나누세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta2014",
+          "url": "https://tennis.com.au/news/2014/03/31/dominating-the-tiebreak",
+          "official": true,
+          "checkedAt": "2026-12-29T09:23:40+09:00",
+          "claims": [
+            "David Cox, Australian Tennis Magazine, 2014-03-31",
+            "필자 도입: 'some feel that it's important to balance the need for attacking tennis with an analysis of the match situation'",
+            "Dolgopolov: 'how I approach it depends a lot on the match situation and how my opponent's playing', 'For club players, if you're up against someone who's better than you, I'd actually suggest being more aggressive' (상대가 이겨야 한다는 부담)",
+            "Gilbert: 'Tiebreaks are decided on unforced errors more than anything else', 강점으로 치기, 리턴은 여유 있게 넣어 상대가 무너지게",
+            "Norman: 'focus on every single point especially on your serves'"
+          ]
+        },
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:23:40+09:00",
+          "claims": [
+            "5조 b: 7점 선취·2점 차 타이브레이크",
+            "부록 VI: 10점 선취·2점 차 매치 타이브레이크"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "FAQ 셋째 답의 '기록 지표 글에서 다룹니다'에 링크가 없음(감점 없음, /blog/tennis-tiebreak-risk-control-record-metrics 링크 추가 권장). 시뮬레이터 설명(7점 타이브레이크, 7가지 상황, 서브·리턴 선택, 편집 기준 점수·해설)은 src/app/utility/tiebreak-pressure-simulator/page.tsx 문구와 맞음. 내부 링크 match-application·tiebreak-pressure-simulator 존재 확인. 승리·실력 향상 보장 없음 문구 있음."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-29T09:23:40+09:00"
+    },
+    {
+      "route": "/blog/tennis-tiebreak-risk-control-equipment-setup",
+      "contentHash": "01e6b330af817cbbc813e934023734806d49cad98ff274a4a9c62243bc063061",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "29조의 '라켓 제외' 추가 시간 조항과 4조 사례 4(줄이 끊어져도 주최 측이 금지하지 않으면 계속 사용 가능)를 원문대로 옮겨, 여분 라켓 위치라는 실용 결론으로 잘 연결했습니다.",
+        "USTA 라켓 자료에 교체 주기·텐션 수치가 없다는 점을 밝히고 숫자를 만들지 않았습니다.",
+        "12번째 게임 뒤 6-6에서는 엔드를 바꾸지 않는다는 계산이 10조와 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "타이브레이크 전 장비 점검 시간표",
+          "reason": "타이브레이크가 끝난 뒤의 세트 휴식(29조 최대 120초)이 표에 없어, 다음 세트 전 그립·줄을 손볼 시점이 빠져 있습니다.",
+          "fix": "표 끝에 '세트 종료 후 | 최대 120초 | ITF 29조 | 그립 교체·줄 상태 확인' 줄을 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "라켓과 줄 상태 문단",
+          "reason": "오버그립·수건 관련 내용은 근거 자료 없이 편집부 제안뿐이고 USTA 자료도 라켓 교체 시기에 한정돼 장비 점검의 근거가 얇습니다.",
+          "fix": "현재처럼 편집부 제안 표시는 유지하되, 오버그립 교체 신호 등 근거가 있는 공식 자료를 찾으면 보강하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "5조 b항 타이브레이크 점수(0,1,2…)·7점 2점 차·1-2-2 서브 순서·복식 팀 내 순서 유지·다음 세트 첫 리시버",
+            "6조 b항 6-6 타이브레이크",
+            "10조 홀수 게임 엔드 교대·타이브레이크 6포인트마다 교대",
+            "17조 타이브레이크 서브 좌우 교대·첫 서브 오른쪽",
+            "27조 순서 오류(짝수 뒤 즉시 정정·홀수 뒤 유지, 이미 끝난 포인트 인정, 엔드 오류 즉시 정정)",
+            "29조 25초·90초·세트 첫 게임 뒤와 타이브레이크 중 휴식 없는 교대·라켓 제외 장비 추가 시간",
+            "부록 VI 4-4 짧은 세트·10점 매치 타이브레이크(마지막 세트 대체)·마지막 세트 6-6 10점 타이브레이크·대체 엔드 교대 방식"
+          ]
+        },
+        {
+          "id": "usta-racquet",
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/when-is-it-time-for-a-new-tennis-racquet.html",
+          "official": true,
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "TENNIS Magazine 제공 2017-01-01, 금이 보이면 교체, 먼저 줄 다시 매 보기, 스트링 작업이 프레임에 부담, 교체 주기·텐션 수치 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-29T09:17:43+09:00"
+    },
+    {
+      "route": "/blog/tennis-tiebreak-risk-control-match-application",
+      "contentHash": "d45431f37be381fb0f5f35a708dcd026684558f84cd3535a139374f0c1e09988",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "포인트 번호표 14줄(서버·서브 위치·6·12포인트 뒤 휴식 없는 교대)을 직접 계산해 보니 ITF 5조 b항·10조·17조·29조와 모두 일치합니다.",
+        "'첫 서버는 1, 4, 5, 8, 9, 12, 13번째 포인트' 요약이 정확하고, 연결된 시뮬레이터의 상황별 서버(0-0 나, 0-1 상대, 4-4 나, 4-5 상대, 6-6 나, 6-5 나, 6-7 상대)와도 맞습니다.",
+        "점수 차 기준 판단은 자료가 없다고 밝히고 편집부 의견으로 분리했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "포인트 번호표 아래 복식 문단",
+          "reason": "표가 단식 기준뿐이라 복식에서 네 사람 중 누가 몇 번 포인트를 넣는지 바로 알 수 없습니다.",
+          "fix": "복식 예시(A1·B1·A2·B2 순서일 때 포인트 번호별 서버) 한 줄이나 작은 표를 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "점수 상황별 판단 규칙 표",
+          "reason": "'상대가 확실히 강할 때 연습에서 성공해 본 공격 패턴 하나' 등 판단 칸이 comparison-guide 비교표와 거의 같은 문장입니다.",
+          "fix": "두 글의 판단 칸을 서로 다른 내용으로 나누고(이 글은 포인트 번호별, 비교 편은 기준별) 중복 문장을 지우세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "5조 b항 타이브레이크 점수(0,1,2…)·7점 2점 차·1-2-2 서브 순서·복식 팀 내 순서 유지·다음 세트 첫 리시버",
+            "6조 b항 6-6 타이브레이크",
+            "10조 홀수 게임 엔드 교대·타이브레이크 6포인트마다 교대",
+            "17조 타이브레이크 서브 좌우 교대·첫 서브 오른쪽",
+            "27조 순서 오류(짝수 뒤 즉시 정정·홀수 뒤 유지, 이미 끝난 포인트 인정, 엔드 오류 즉시 정정)",
+            "29조 25초·90초·세트 첫 게임 뒤와 타이브레이크 중 휴식 없는 교대·라켓 제외 장비 추가 시간",
+            "부록 VI 4-4 짧은 세트·10점 매치 타이브레이크(마지막 세트 대체)·마지막 세트 6-6 10점 타이브레이크·대체 엔드 교대 방식"
+          ]
+        },
+        {
+          "id": "ta2014",
+          "url": "https://tennis.com.au/news/2014/03/31/dominating-the-tiebreak",
+          "official": true,
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "David Cox, Australian Tennis Magazine 2014-03-31",
+            "Norman: 첫 포인트들이 매우 중요, 서브 포인트에 가장 집중",
+            "Gilbert: 강점으로, 두 번째 서브 약하면 'Take something off your serve and make first serves.', 'Tiebreaks are decided on unforced errors more than anything else', 리턴을 넣어 상대가 스스로 무너지게",
+            "Dolgopolov: 동호회 선수가 더 강한 상대면 더 공격적으로(상대가 부담), 초반 미니 브레이크 잃으면 어려움"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "서브 순서표는 /tmp/rev94에서 손으로 재계산해 확인(코드 실행 없음). 10점 매치 타이브레이크 FAQ의 '부록 VI 다른 엔드 교대 방식 확인' 문구는 부록 VI의 대체 절차(첫 포인트 뒤·4포인트마다)와 맞음."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-29T09:17:43+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-29T09:23:40+09:00",
+  "postReviewEdits": []
+}

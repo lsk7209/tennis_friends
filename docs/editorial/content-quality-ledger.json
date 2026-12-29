@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:00:54.756Z",
+  "updatedAt": "2026-12-29T00:25:06.425Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -91101,9 +91101,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 94 author A (executor); Risky batch 94 fix authors (executor)",
+      "readerQuestion": "타이브레이크를 처음 하게 될 때 경기 전에 무엇을 확인해 두면 헷갈리지 않을까?",
       "differentiation": null,
       "before": {
         "contentHash": "aaf3c6d36675d97235fb6fef2cea7343f7e7055b4369a543d0ca94ba48d29deb",
@@ -91113,18 +91113,53 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2ffa34f6097e64e64986b8d7f8fbe92870904813bd7c1881ae221f5ef7a279a8",
-        "scores": {},
-        "score": null,
+        "contentHash": "25f8f5e46cbda4562d0f8ca2da2489333d16ceb91256d5ab5baa1a1931783e18",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "5조 b항 타이브레이크 점수(0,1,2…)·7점 2점 차·1-2-2 서브 순서·복식 팀 내 순서 유지·다음 세트 첫 리시버",
+            "6조 b항 6-6 타이브레이크",
+            "10조 홀수 게임 엔드 교대·타이브레이크 6포인트마다 교대",
+            "17조 타이브레이크 서브 좌우 교대·첫 서브 오른쪽",
+            "27조 순서 오류(짝수 뒤 즉시 정정·홀수 뒤 유지, 이미 끝난 포인트 인정, 엔드 오류 즉시 정정)",
+            "29조 25초·90초·세트 첫 게임 뒤와 타이브레이크 중 휴식 없는 교대·라켓 제외 장비 추가 시간",
+            "부록 VI 4-4 짧은 세트·10점 매치 타이브레이크(마지막 세트 대체)·마지막 세트 6-6 10점 타이브레이크·대체 엔드 교대 방식"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "7점 2점 차, 15-13 예시",
+            "타이브레이크 첫 서버가 다음 세트 첫 게임 리시브",
+            "6포인트마다 교대"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:23:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-A-editorial-review.json",
+        "contentHash": "25f8f5e46cbda4562d0f8ca2da2489333d16ceb91256d5ab5baa1a1931783e18"
       },
       "checks": [],
       "deployment": {
@@ -91138,7 +91173,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91151,9 +91186,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 94 author A (executor); Risky batch 94 fix authors (executor)",
+      "readerQuestion": "타이브레이크를 몇 번 해 봤는데 왜 같은 장면에서 무너지고, 무엇부터 바꾸면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "664f61d2e8791e0688cfb299f6250ae6ee797ce9c49043c5ff9db545deafa56f",
@@ -91163,18 +91198,54 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2a964e6285a1e1f063ec7f7db8053bf6e87ac15e69ce0fcc9d3aa7822694528e",
-        "scores": {},
-        "score": null,
+        "contentHash": "63ea2cb45eab4fa110e2d206f747147008c1aeca6df8da524e8a55cf8ed636de",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 13,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "5조 b항 타이브레이크 점수(0,1,2…)·7점 2점 차·1-2-2 서브 순서·복식 팀 내 순서 유지·다음 세트 첫 리시버",
+            "6조 b항 6-6 타이브레이크",
+            "10조 홀수 게임 엔드 교대·타이브레이크 6포인트마다 교대",
+            "17조 타이브레이크 서브 좌우 교대·첫 서브 오른쪽",
+            "27조 순서 오류(짝수 뒤 즉시 정정·홀수 뒤 유지, 이미 끝난 포인트 인정, 엔드 오류 즉시 정정)",
+            "29조 25초·90초·세트 첫 게임 뒤와 타이브레이크 중 휴식 없는 교대·라켓 제외 장비 추가 시간",
+            "부록 VI 4-4 짧은 세트·10점 매치 타이브레이크(마지막 세트 대체)·마지막 세트 6-6 10점 타이브레이크·대체 엔드 교대 방식"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://tennis.com.au/news/2014/03/31/dominating-the-tiebreak",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "David Cox, Australian Tennis Magazine 2014-03-31",
+            "Norman: 첫 포인트들이 매우 중요, 서브 포인트에 가장 집중",
+            "Gilbert: 강점으로, 두 번째 서브 약하면 'Take something off your serve and make first serves.', 'Tiebreaks are decided on unforced errors more than anything else', 리턴을 넣어 상대가 스스로 무너지게",
+            "Dolgopolov: 동호회 선수가 더 강한 상대면 더 공격적으로(상대가 부담), 초반 미니 브레이크 잃으면 어려움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:23:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-A-editorial-review.json",
+        "contentHash": "63ea2cb45eab4fa110e2d206f747147008c1aeca6df8da524e8a55cf8ed636de"
       },
       "checks": [],
       "deployment": {
@@ -91188,7 +91259,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91201,9 +91272,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 94 fix author (executor); Risky batch 94 fix authors (executor)",
+      "readerQuestion": "타이브레이크에서 위험을 얼마나 감수할지 실력 단계 말고 무엇을 기준으로 비교하면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "558203fd89970814cd035ef565e83192a2c4ccd1b8547b6fff3c6c38d32b468f",
@@ -91213,18 +91284,50 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "69b0c655cce43b223ec0b5625aeba033de068ac432f5438b44b4cecbe829f932",
-        "scores": {},
-        "score": null,
+        "contentHash": "3b9c1fb63f42e1b2e51f6c2b88ba4be2cdc8ecdd6deddf802d2d1caaecf1e3b8",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://tennis.com.au/news/2014/03/31/dominating-the-tiebreak",
+          "checkedAt": "2026-12-29T09:23:40+09:00",
+          "claims": [
+            "David Cox, Australian Tennis Magazine, 2014-03-31",
+            "필자 도입: 'some feel that it's important to balance the need for attacking tennis with an analysis of the match situation'",
+            "Dolgopolov: 'how I approach it depends a lot on the match situation and how my opponent's playing', 'For club players, if you're up against someone who's better than you, I'd actually suggest being more aggressive' (상대가 이겨야 한다는 부담)",
+            "Gilbert: 'Tiebreaks are decided on unforced errors more than anything else', 강점으로 치기, 리턴은 여유 있게 넣어 상대가 무너지게",
+            "Norman: 'focus on every single point especially on your serves'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:23:40+09:00",
+          "claims": [
+            "5조 b: 7점 선취·2점 차 타이브레이크",
+            "부록 VI: 10점 선취·2점 차 매치 타이브레이크"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:23:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-A-editorial-review.json",
+        "contentHash": "3b9c1fb63f42e1b2e51f6c2b88ba4be2cdc8ecdd6deddf802d2d1caaecf1e3b8"
       },
       "checks": [],
       "deployment": {
@@ -91238,7 +91341,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91251,9 +91354,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 94 author A (executor); Risky batch 94 fix authors (executor)",
+      "readerQuestion": "타이브레이크 도중 장비 문제로 허둥대지 않으려면 언제 무엇을 점검해 둬야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "5ec7ef6d96772373b832b343ef80313f87662849fd05dfb27d913e7aecbd0794",
@@ -91263,18 +91366,51 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5d9f878a760f52537b6cf531ec7dc231b2c03e250ba4c2cc402e9d4df1cf4673",
-        "scores": {},
-        "score": null,
+        "contentHash": "01e6b330af817cbbc813e934023734806d49cad98ff274a4a9c62243bc063061",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "5조 b항 타이브레이크 점수(0,1,2…)·7점 2점 차·1-2-2 서브 순서·복식 팀 내 순서 유지·다음 세트 첫 리시버",
+            "6조 b항 6-6 타이브레이크",
+            "10조 홀수 게임 엔드 교대·타이브레이크 6포인트마다 교대",
+            "17조 타이브레이크 서브 좌우 교대·첫 서브 오른쪽",
+            "27조 순서 오류(짝수 뒤 즉시 정정·홀수 뒤 유지, 이미 끝난 포인트 인정, 엔드 오류 즉시 정정)",
+            "29조 25초·90초·세트 첫 게임 뒤와 타이브레이크 중 휴식 없는 교대·라켓 제외 장비 추가 시간",
+            "부록 VI 4-4 짧은 세트·10점 매치 타이브레이크(마지막 세트 대체)·마지막 세트 6-6 10점 타이브레이크·대체 엔드 교대 방식"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/when-is-it-time-for-a-new-tennis-racquet.html",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "TENNIS Magazine 제공 2017-01-01, 금이 보이면 교체, 먼저 줄 다시 매 보기, 스트링 작업이 프레임에 부담, 교체 주기·텐션 수치 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:23:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-A-editorial-review.json",
+        "contentHash": "01e6b330af817cbbc813e934023734806d49cad98ff274a4a9c62243bc063061"
       },
       "checks": [],
       "deployment": {
@@ -91288,7 +91424,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91301,9 +91437,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 94 author A (executor); Risky batch 94 fix authors (executor)",
+      "readerQuestion": "실제 타이브레이크 중에 포인트마다 누가 서브하는지와 무엇을 할지 어떻게 미리 정해 둘까?",
       "differentiation": null,
       "before": {
         "contentHash": "3cdbacd68957492fef34cf71ac6e4ce31a68fa10a5f6f10707f1e7f633fde684",
@@ -91313,18 +91449,54 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2176ea349e9c30412ebcdc0e74d35d222d5c76c526f688b1d422274b8d8d88d6",
-        "scores": {},
-        "score": null,
+        "contentHash": "d45431f37be381fb0f5f35a708dcd026684558f84cd3535a139374f0c1e09988",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "5조 b항 타이브레이크 점수(0,1,2…)·7점 2점 차·1-2-2 서브 순서·복식 팀 내 순서 유지·다음 세트 첫 리시버",
+            "6조 b항 6-6 타이브레이크",
+            "10조 홀수 게임 엔드 교대·타이브레이크 6포인트마다 교대",
+            "17조 타이브레이크 서브 좌우 교대·첫 서브 오른쪽",
+            "27조 순서 오류(짝수 뒤 즉시 정정·홀수 뒤 유지, 이미 끝난 포인트 인정, 엔드 오류 즉시 정정)",
+            "29조 25초·90초·세트 첫 게임 뒤와 타이브레이크 중 휴식 없는 교대·라켓 제외 장비 추가 시간",
+            "부록 VI 4-4 짧은 세트·10점 매치 타이브레이크(마지막 세트 대체)·마지막 세트 6-6 10점 타이브레이크·대체 엔드 교대 방식"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://tennis.com.au/news/2014/03/31/dominating-the-tiebreak",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "David Cox, Australian Tennis Magazine 2014-03-31",
+            "Norman: 첫 포인트들이 매우 중요, 서브 포인트에 가장 집중",
+            "Gilbert: 강점으로, 두 번째 서브 약하면 'Take something off your serve and make first serves.', 'Tiebreaks are decided on unforced errors more than anything else', 리턴을 넣어 상대가 스스로 무너지게",
+            "Dolgopolov: 동호회 선수가 더 강한 상대면 더 공격적으로(상대가 부담), 초반 미니 브레이크 잃으면 어려움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:23:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-A-editorial-review.json",
+        "contentHash": "d45431f37be381fb0f5f35a708dcd026684558f84cd3535a139374f0c1e09988"
       },
       "checks": [],
       "deployment": {
@@ -91338,7 +91510,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91351,9 +91523,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 94 author B (executor); Risky batch 94 fix authors (executor)",
+      "readerQuestion": "한 달 동안 타이브레이크를 연습하고 기록했다면 무엇을 어떻게 점검해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f85f3eaca5614974b4e2cb0912886f90a1e71d32a8a3cefd4829e9c0753dbafe",
@@ -91363,18 +91535,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "035e8661590afcafc0bdad87f2cf5befcf5827011dc636264311c4ec62856a70",
-        "scores": {},
-        "score": null,
+        "contentHash": "36ef34b4522c268b95a303e88a31fd815aa7f06fc05bb8f519f09c384f69eb87",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "5조 b항 타이브레이크 점수(0,1,2…)·7점 2점 차·1-2-2 서브 순서·복식 팀 내 순서 유지·다음 세트 첫 리시버",
+            "6조 b항 6-6 타이브레이크",
+            "10조 홀수 게임 엔드 교대·타이브레이크 6포인트마다 교대",
+            "17조 타이브레이크 서브 좌우 교대·첫 서브 오른쪽",
+            "27조 순서 오류(짝수 뒤 즉시 정정·홀수 뒤 유지, 이미 끝난 포인트 인정, 엔드 오류 즉시 정정)",
+            "29조 25초·90초·세트 첫 게임 뒤와 타이브레이크 중 휴식 없는 교대·라켓 제외 장비 추가 시간",
+            "부록 VI 4-4 짧은 세트·10점 매치 타이브레이크(마지막 세트 대체)·마지막 세트 6-6 10점 타이브레이크·대체 엔드 교대 방식"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://tennis.com.au/news/2014/03/31/dominating-the-tiebreak",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "David Cox, Australian Tennis Magazine 2014-03-31",
+            "Norman: 첫 포인트들이 매우 중요, 서브 포인트에 가장 집중",
+            "Gilbert: 강점으로, 두 번째 서브 약하면 'Take something off your serve and make first serves.', 'Tiebreaks are decided on unforced errors more than anything else', 리턴을 넣어 상대가 스스로 무너지게",
+            "Dolgopolov: 동호회 선수가 더 강한 상대면 더 공격적으로(상대가 부담), 초반 미니 브레이크 잃으면 어려움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "2015-06-04, 무엇이 왜 일어났는지 돌아보기, 걱정은 계획을 세우거나 미뤄 두기, 경기를 본 사람과 이야기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:23:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json",
+        "contentHash": "36ef34b4522c268b95a303e88a31fd815aa7f06fc05bb8f519f09c384f69eb87"
       },
       "checks": [],
       "deployment": {
@@ -91388,7 +91605,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91401,9 +91618,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 94 author B (executor); Risky batch 94 fix authors (executor)",
+      "readerQuestion": "파트너와 함께 타이브레이크의 긴장감을 재현하며 연습하려면 어떻게 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "65024568110aa11110aa71b0ba6cb29bf2bd3e74ec42a0e50523db7f54a15057",
@@ -91413,18 +91630,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "8640a4e99c5dc9ad35666495a35b78fe6a12b49e68a467de78ea940605a85ab5",
-        "scores": {},
-        "score": null,
+        "contentHash": "4f98c6b8e9f4178c128deaf664649598cd87075321a18230618141f349d88afa",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "5조 b항 타이브레이크 점수(0,1,2…)·7점 2점 차·1-2-2 서브 순서·복식 팀 내 순서 유지·다음 세트 첫 리시버",
+            "6조 b항 6-6 타이브레이크",
+            "10조 홀수 게임 엔드 교대·타이브레이크 6포인트마다 교대",
+            "17조 타이브레이크 서브 좌우 교대·첫 서브 오른쪽",
+            "27조 순서 오류(짝수 뒤 즉시 정정·홀수 뒤 유지, 이미 끝난 포인트 인정, 엔드 오류 즉시 정정)",
+            "29조 25초·90초·세트 첫 게임 뒤와 타이브레이크 중 휴식 없는 교대·라켓 제외 장비 추가 시간",
+            "부록 VI 4-4 짧은 세트·10점 매치 타이브레이크(마지막 세트 대체)·마지막 세트 6-6 10점 타이브레이크·대체 엔드 교대 방식"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://tennis.com.au/news/2014/03/31/dominating-the-tiebreak",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "David Cox, Australian Tennis Magazine 2014-03-31",
+            "Norman: 첫 포인트들이 매우 중요, 서브 포인트에 가장 집중",
+            "Gilbert: 강점으로, 두 번째 서브 약하면 'Take something off your serve and make first serves.', 'Tiebreaks are decided on unforced errors more than anything else', 리턴을 넣어 상대가 스스로 무너지게",
+            "Dolgopolov: 동호회 선수가 더 강한 상대면 더 공격적으로(상대가 부담), 초반 미니 브레이크 잃으면 어려움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/performing-like-you-practice",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "라우어: 경기의 스트레스를 다루려면 연습에서 경기 강도로"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "네 단계, 선수마다 맞게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "경기를 본 코치·동료와 이야기하며 배우기(2015-06-04)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:23:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json",
+        "contentHash": "4f98c6b8e9f4178c128deaf664649598cd87075321a18230618141f349d88afa"
       },
       "checks": [],
       "deployment": {
@@ -91438,7 +91718,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91451,9 +91731,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 94 author B (executor); Risky batch 94 fix authors (executor)",
+      "readerQuestion": "동호회 코트 20분 안에 타이브레이크에 대비한 연습을 어떻게 짜면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "21a6b4b10b0376be2d6e47a87bd016cc35b5deda04ed78f2f915c98522639413",
@@ -91463,18 +91743,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "785d7a0be355f8e3ebe8dc588d50f73abd3ef33e3e2b064e0bfb22f5a49166f1",
-        "scores": {},
-        "score": null,
+        "contentHash": "fea3e15c29f1683f65fe021ba17aaa818d91a383a235385c9d9230bc49734b52",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "5조 b항 타이브레이크 점수(0,1,2…)·7점 2점 차·1-2-2 서브 순서·복식 팀 내 순서 유지·다음 세트 첫 리시버",
+            "6조 b항 6-6 타이브레이크",
+            "10조 홀수 게임 엔드 교대·타이브레이크 6포인트마다 교대",
+            "17조 타이브레이크 서브 좌우 교대·첫 서브 오른쪽",
+            "27조 순서 오류(짝수 뒤 즉시 정정·홀수 뒤 유지, 이미 끝난 포인트 인정, 엔드 오류 즉시 정정)",
+            "29조 25초·90초·세트 첫 게임 뒤와 타이브레이크 중 휴식 없는 교대·라켓 제외 장비 추가 시간",
+            "부록 VI 4-4 짧은 세트·10점 매치 타이브레이크(마지막 세트 대체)·마지막 세트 6-6 10점 타이브레이크·대체 엔드 교대 방식"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://tennis.com.au/news/2014/03/31/dominating-the-tiebreak",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "David Cox, Australian Tennis Magazine 2014-03-31",
+            "Norman: 첫 포인트들이 매우 중요, 서브 포인트에 가장 집중",
+            "Gilbert: 강점으로, 두 번째 서브 약하면 'Take something off your serve and make first serves.', 'Tiebreaks are decided on unforced errors more than anything else', 리턴을 넣어 상대가 스스로 무너지게",
+            "Dolgopolov: 동호회 선수가 더 강한 상대면 더 공격적으로(상대가 부담), 초반 미니 브레이크 잃으면 어려움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-mental-game--pressure-serve-drill.html",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "2017-04-29, 캐시 우즈 인용, 연속 타깃 방식, 점수·벌칙 미기재"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/performing-like-you-practice",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "라우어: 연습을 가능한 한 경기처럼"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "2017-04-17 라우어, 네 단계 Respond·Relax·Refocus·Ready, 꾸준함·개인화"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:23:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json",
+        "contentHash": "fea3e15c29f1683f65fe021ba17aaa818d91a383a235385c9d9230bc49734b52"
       },
       "checks": [],
       "deployment": {
@@ -91488,7 +91831,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91501,9 +91844,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 94 fix author (executor); Risky batch 94 fix authors (executor)",
+      "readerQuestion": "세트포인트처럼 한 포인트에 많은 것이 걸린 순간, 25초 안에 어떤 루틴을 고르고 무엇 하나를 정하면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "c331d63d1249255e10cd58a8832a25be1d2b7882fa7b849c906cfdb926e063f9",
@@ -91513,18 +91856,114 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "0fb8786469680daa6f0c8019042529df49142997c3a0f06ad88ede1513cf692b",
-        "scores": {},
-        "score": null,
+        "contentHash": "740506924e274cea7fbf94efead5ca7e4b29f064e50133dacf16c82fdeb9168f",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 20,
+          "depth": 15,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:23:40+09:00",
+          "claims": [
+            "29조 a: 포인트 사이 최대 25초, 엔드 교대 90초, 타이브레이크 중 경기 계속·휴식 없는 교대",
+            "10조: 타이브레이크 6포인트마다 엔드 교대",
+            "5조 b 7점·부록 VI 10점(본문에서는 쓰이지 않음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/green-light--yellow-light--routines-to-succeed-on-the-tennis-cou.html",
+          "checkedAt": "2026-12-29T09:23:40+09:00",
+          "claims": [
+            "Larry Lauer 2021-11-04",
+            "그린 라이트=매 포인트 일정한 루틴, 옐로 라이트=감정·불안·긴장 시",
+            "예: 서브 0-30, 연속 실수 뒤 브레이크포인트",
+            "수건·펜스 쪽으로 물러나 시간 더 쓰기, 깊은 호흡, 실수 지우기, 발 움직이기 같은 단순한 한 가지",
+            "'Breathe and believe.'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "checkedAt": "2026-12-29T09:23:40+09:00",
+          "claims": [
+            "Larry Lauer 2017-04-17",
+            "네 단계 Respond·Relax·Refocus·Ready",
+            "'Routines are only as good as they are used consistently.'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://tennis.com.au/news/2014/03/31/dominating-the-tiebreak",
+          "checkedAt": "2026-12-29T09:23:40+09:00",
+          "claims": [
+            "David Cox, Australian Tennis Magazine 2014-03-31",
+            "Gilbert: 'Tiebreaks are decided on unforced errors more than anything else', 강점(큰 포핸드) 활용, 리턴은 여유 있게 넣어 상대가 무너지게",
+            "Dolgopolov: 동호회 선수가 더 잘하는 상대를 만나면 더 공격적으로"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic",
+          "checkedAt": "2026-12-29T09:23:40+09:00",
+          "claims": [
+            "See a GP if 세 항목 원문 전체",
+            "'Support is available if you or someone you know is having a mental health crisis or emergency, no matter what you're going through.'",
+            "Page last reviewed 13 July 2026"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148974747",
+          "checkedAt": "2026-12-29T09:23:40+09:00",
+          "claims": [
+            "보건복지부 2026.11.02 '노력하면 자살도 예방할 수 있습니다'",
+            "'자살예방상담 109는 24시간 국민 곁을 지킵니다.'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148975768",
+          "checkedAt": "2026-12-29T09:23:40+09:00",
+          "claims": [
+            "보건복지부 2026.11.16 보도설명자료",
+            "'보건복지부는 자살예방상담에 차질이 없도록 자살예방상담전화 109 상담인력을 확충하고 상담체계를 개선하고 있습니다.'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/906/1-2-1-4/parsed/content.view.html",
+          "checkedAt": "2026-12-29T09:23:40+09:00",
+          "claims": [
+            "반드시 119 도움이 필요한 응급상황 목록에 '자살기도' 포함",
+            "'응급환자를 발견하면 119안전신고센터로 전화(☎ 119) 또는 문자(SMS 및 MMS)로 도움을 요청하거나, 인터넷으로 접속하여 신고하면 됩니다.'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:23:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json",
+        "contentHash": "740506924e274cea7fbf94efead5ca7e4b29f064e50133dacf16c82fdeb9168f"
       },
       "checks": [],
       "deployment": {
@@ -91538,7 +91977,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -91551,9 +91990,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 94 author B (executor); Risky batch 94 fix authors (executor)",
+      "readerQuestion": "타이브레이크 실력이 늘고 있는지 무엇을 기록해서 확인하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "27609fe445ac200a7b6191dfab97dd837ff7d15e8963fb6990f5a9e055f0848a",
@@ -91563,18 +92002,72 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3063962e23a70d3e141a2724b72268847a8d74473aefe0f4eb8282729a824a48",
-        "scores": {},
-        "score": null,
+        "contentHash": "8457fd8c4855f2122c400167e82c4932b62b1261948645fdd84db78ae008cbe6",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "5조 b항 타이브레이크 점수(0,1,2…)·7점 2점 차·1-2-2 서브 순서·복식 팀 내 순서 유지·다음 세트 첫 리시버",
+            "6조 b항 6-6 타이브레이크",
+            "10조 홀수 게임 엔드 교대·타이브레이크 6포인트마다 교대",
+            "17조 타이브레이크 서브 좌우 교대·첫 서브 오른쪽",
+            "27조 순서 오류(짝수 뒤 즉시 정정·홀수 뒤 유지, 이미 끝난 포인트 인정, 엔드 오류 즉시 정정)",
+            "29조 25초·90초·세트 첫 게임 뒤와 타이브레이크 중 휴식 없는 교대·라켓 제외 장비 추가 시간",
+            "부록 VI 4-4 짧은 세트·10점 매치 타이브레이크(마지막 세트 대체)·마지막 세트 6-6 10점 타이브레이크·대체 엔드 교대 방식"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://tennis.com.au/news/2014/03/31/dominating-the-tiebreak",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "David Cox, Australian Tennis Magazine 2014-03-31",
+            "Norman: 첫 포인트들이 매우 중요, 서브 포인트에 가장 집중",
+            "Gilbert: 강점으로, 두 번째 서브 약하면 'Take something off your serve and make first serves.', 'Tiebreaks are decided on unforced errors more than anything else', 리턴을 넣어 상대가 스스로 무너지게",
+            "Dolgopolov: 동호회 선수가 더 강한 상대면 더 공격적으로(상대가 부담), 초반 미니 브레이크 잃으면 어려움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/newengland/an-introduction-to-singles-tactics.html",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "Paul Wardlaw 2026-11-20, 'forcing errors more than hitting winners'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/news/habits_for_tennis_success_package_mental_skills_into_routines",
+          "checkedAt": "2026-12-29T09:17:43+09:00",
+          "claims": [
+            "루틴은 꾸준히 쓸 때만 의미"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T09:23:40+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch94-B-editorial-review.json",
+        "contentHash": "8457fd8c4855f2122c400167e82c4932b62b1261948645fdd84db78ae008cbe6"
       },
       "checks": [],
       "deployment": {
@@ -91588,7 +92081,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
