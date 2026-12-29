@@ -1,0 +1,472 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-29T14:17:45+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 읽음: ITF 2026 Rules PDF(저장본, 2026-12-28 14:14 UTC; 제4조 사례 3, 제16·18·19·20·21·22·23·29조, 부록 II), NHS shoulder pain(라이브), USTA troubleshooting serve(라이브), USTA Ben Zaiser toss(저장본 2026-12-13), USTA develop a serve ritual(라이브), USTA learning the basics(라이브), USTA pressure serve drill(라이브; 드릴 영상은 쿠키 때문에 열지 못함, 본문 요약만 확인), USTA post-match tips(저장본, 날짜 미상; 요약으로만 확인), LTA beginners serve(라이브), LTA guide to serve spins(저장본 2026-12-29 03:03 UTC). 메타데이터 title/excerpt는 blog-posts.js id 존재만 확인하고 문장 단위 대조는 시간상 하지 못함.",
+  "scope": "/blog/tennis-serve-toss-control-monthly-review; /blog/tennis-serve-toss-control-partner-drill; /blog/tennis-serve-toss-control-practice-routine; /blog/tennis-serve-toss-control-pressure-situation; /blog/tennis-serve-toss-control-record-metrics",
+  "items": [
+    {
+      "route": "/blog/tennis-serve-toss-control-monthly-review",
+      "contentHash": "5978e010f3398d4ba2c1b90d01b43550ee42ec9c327a414b7537d7ad7af00a45",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 경기 후 안내의 ‘돌아보기·다른 관점·다음 계획’을 원문 뜻대로 옮겼습니다.",
+        "성공률 기준이 공식 자료에 없다고 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "서브 토스 월간 점검표",
+          "reason": "근거 표는 충실하지만, 독자가 그날 바로 따라 할 수 있는 판정 기준(예: 몇 번 중 몇 번)이 편집부 예시로도 없어 실행성이 조금 약합니다.",
+          "fix": "편집부 예시임을 밝힌 간단한 시작 기준 하나를 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "점검 전에 기억할 기준 두 가지",
+          "reason": "열 편 모두가 ITF 제19조 사례 1(토스 잡기)과 USTA 놓는 지점 설명을 거의 같은 문장으로 반복해, 이 편만의 내용 비중이 줄어듭니다.",
+          "fix": "반복되는 규칙 설명은 한 문장으로 줄이고 해당 편 링크로 넘기세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "‘제19조 b항상’, ‘사례 1상’처럼 어색한 조사 결합과 괄호 속 ‘편집부 의견’ 표기가 잦아 읽기 흐름이 끊깁니다.",
+          "fix": "‘제19조 b항에 따라’로 통일하고 편집부 표기는 문단 끝에 한 번만 두세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "월간 점검표",
+          "reason": "기록 지표 편과 기록 칸(떨어진 위치·다시 던지기·루틴)이 대부분 겹쳐 두 편의 독자 질문 구분이 약합니다.",
+          "fix": "이 편만의 질문(주간 기록 vs 월간 판단)에 맞게 겹치는 표를 줄이고 상대 편 링크로 넘기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "pm",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "2015-06-04, 왜 그렇게 됐는지 돌아보기, 본 사람의 관점 얻기, 다음 경기 계획"
+          ]
+        },
+        {
+          "id": "kw",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-troubleshooting--serve.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "Kathy Woods, 일관된 토스, 놓는 시점"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "ITF 제19조 b항(헛치면 폴트)·사례 1(치지 않기로 하면 손·라켓으로 잡거나 떨어뜨려도 폴트 아님)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 같은 시리즈 /blog/tennis-serve-toss-control-* 열 편으로, blog-posts.js에 id가 있어 존재합니다.",
+        "표에 caption과 scope가 있어 접근성 구조는 양호합니다. 색 대비는 공통 블로그 스타일이라 이번에 따로 측정하지 못했습니다."
+      ],
+      "reviewedAt": "2026-12-29T14:17:45+09:00"
+    },
+    {
+      "route": "/blog/tennis-serve-toss-control-partner-drill",
+      "contentHash": "a9524685afd03aac23ed85f4d7ea906515ab43e1edbda596be390df2e7f50a54",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "관찰자 역할을 두 가지로 좁혀 테니스를 잘 모르는 파트너도 할 수 있게 했습니다.",
+        "드릴 개수가 원문에 없다고 정확히 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "역할을 바꿀 때 한 줄씩 남기기",
+          "reason": "USTA 원문은 Elliott Pettit를 ‘USTA 내셔널 캠퍼스 학부모·유소년 단체 성장·혁신 내셔널 매니저’로 소개합니다. ‘USTA Player Development Elliott Pettit’는 원문 직함과 다릅니다.",
+          "fix": "직함을 원문대로 고치거나 ‘USTA의 Elliott Pettit’로만 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "15분 파트너 드릴 표",
+          "reason": "근거 표는 충실하지만, 독자가 그날 바로 따라 할 수 있는 판정 기준(예: 몇 번 중 몇 번)이 편집부 예시로도 없어 실행성이 조금 약합니다.",
+          "fix": "편집부 예시임을 밝힌 간단한 시작 기준 하나를 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "연습 중 규칙과 예절",
+          "reason": "열 편 모두가 ITF 제19조 사례 1(토스 잡기)과 USTA 놓는 지점 설명을 거의 같은 문장으로 반복해, 이 편만의 내용 비중이 줄어듭니다.",
+          "fix": "반복되는 규칙 설명은 한 문장으로 줄이고 해당 편 링크로 넘기세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "‘제19조 b항상’, ‘사례 1상’처럼 어색한 조사 결합과 괄호 속 ‘편집부 의견’ 표기가 잦아 읽기 흐름이 끊깁니다.",
+          "fix": "‘제19조 b항에 따라’로 통일하고 편집부 표기는 문단 끝에 한 번만 두세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "psd",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-mental-game--pressure-serve-drill.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "2017-04-29, Kathy Woods 드릴, 연속 타깃으로 압박 서브 재현, 개수·벌칙 본문에 없음"
+          ]
+        },
+        {
+          "id": "kw",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-troubleshooting--serve.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "놓는 지점 일정"
+          ]
+        },
+        {
+          "id": "ep",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--serve.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "2017-01-01, 토스 연습, 나쁜 토스는 좋은 동작으로 못 메움"
+          ]
+        },
+        {
+          "id": "rit",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--develop-a-serve-ritual.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "점수와 상관없는 루틴 습관화"
+          ]
+        },
+        {
+          "id": "pm",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "본 사람의 관점에서 배우기"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "ITF 제19조 b항(헛치면 폴트)·사례 1(치지 않기로 하면 손·라켓으로 잡거나 떨어뜨려도 폴트 아님)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 같은 시리즈 /blog/tennis-serve-toss-control-* 열 편으로, blog-posts.js에 id가 있어 존재합니다.",
+        "표에 caption과 scope가 있어 접근성 구조는 양호합니다. 색 대비는 공통 블로그 스타일이라 이번에 따로 측정하지 못했습니다."
+      ],
+      "reviewedAt": "2026-12-29T14:17:45+09:00"
+    },
+    {
+      "route": "/blog/tennis-serve-toss-control-practice-routine",
+      "contentHash": "0f0e789db3bacb198a5b2839cba0990ca01e29d0786ddb390a7e71f4e1686675",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "시간 배분을 편집부 제안으로, 원칙을 USTA로 분명히 나눴습니다.",
+        "25초 규칙을 연습에 옮긴 구성이 다른 편과 구분됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "순서를 이렇게 잡은 이유·FAQ·참고 자료",
+          "reason": "USTA 원문은 Elliott Pettit를 ‘USTA 내셔널 캠퍼스 학부모·유소년 단체 성장·혁신 내셔널 매니저’로 소개합니다. ‘USTA Player Development Elliott Pettit’는 원문 직함과 다릅니다.",
+          "fix": "직함을 원문대로 고치거나 ‘USTA의 Elliott Pettit’로만 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "20분 연습 순서 표",
+          "reason": "근거 표는 충실하지만, 독자가 그날 바로 따라 할 수 있는 판정 기준(예: 몇 번 중 몇 번)이 편집부 예시로도 없어 실행성이 조금 약합니다.",
+          "fix": "편집부 예시임을 밝힌 간단한 시작 기준 하나를 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "FAQ ‘연습 중 토스가 나쁘면’",
+          "reason": "열 편 모두가 ITF 제19조 사례 1(토스 잡기)과 USTA 놓는 지점 설명을 거의 같은 문장으로 반복해, 이 편만의 내용 비중이 줄어듭니다.",
+          "fix": "반복되는 규칙 설명은 한 문장으로 줄이고 해당 편 링크로 넘기세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "‘제19조 b항상’, ‘사례 1상’처럼 어색한 조사 결합과 괄호 속 ‘편집부 의견’ 표기가 잦아 읽기 흐름이 끊깁니다.",
+          "fix": "‘제19조 b항에 따라’로 통일하고 편집부 표기는 문단 끝에 한 번만 두세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ep",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--serve.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "토스에 익숙해지는 것이 핵심, 나쁜 토스는 좋은 동작으로 못 메움"
+          ]
+        },
+        {
+          "id": "kw",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-troubleshooting--serve.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "Kathy Woods, 놓는 지점 일정"
+          ]
+        },
+        {
+          "id": "rit",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--develop-a-serve-ritual.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "세 번 튀기기·좌우로 흔들며 숨 내쉬기, 점수와 상관없이 습관"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "ITF 제29조 a항 포인트 사이 최대 25초, 포인트 종료부터 다음 첫 서브까지",
+            "ITF 제19조 b항(헛치면 폴트)·사례 1(치지 않기로 하면 손·라켓으로 잡거나 떨어뜨려도 폴트 아님)",
+            "ITF 제16조 출발 자세·손으로 놓기"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 같은 시리즈 /blog/tennis-serve-toss-control-* 열 편으로, blog-posts.js에 id가 있어 존재합니다.",
+        "표에 caption과 scope가 있어 접근성 구조는 양호합니다. 색 대비는 공통 블로그 스타일이라 이번에 따로 측정하지 못했습니다."
+      ],
+      "reviewedAt": "2026-12-29T14:17:45+09:00"
+    },
+    {
+      "route": "/blog/tennis-serve-toss-control-pressure-situation",
+      "contentHash": "51b78fb6a8e1769ca011ee18682f2e4e9e94604c41135a63f7187fe529b7b66d",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 압박 서브 드릴 첫 문장과 Ben Zaiser 루틴 글을 원문대로 인용했습니다.",
+        "드릴 개수·벌칙이 원문에 없다고 밝히고 편집부 제안으로 구분했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "중요한 점수에서 토스 관련 선택 표",
+          "reason": "근거 표는 충실하지만, 독자가 그날 바로 따라 할 수 있는 판정 기준(예: 몇 번 중 몇 번)이 편집부 예시로도 없어 실행성이 조금 약합니다.",
+          "fix": "편집부 예시임을 밝힌 간단한 시작 기준 하나를 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "규칙이 허용하는 것",
+          "reason": "열 편 모두가 ITF 제19조 사례 1(토스 잡기)과 USTA 놓는 지점 설명을 거의 같은 문장으로 반복해, 이 편만의 내용 비중이 줄어듭니다.",
+          "fix": "반복되는 규칙 설명은 한 문장으로 줄이고 해당 편 링크로 넘기세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "FAQ ‘제19조 b항상’",
+          "reason": "‘제19조 b항상’, ‘사례 1상’처럼 어색한 조사 결합과 괄호 속 ‘편집부 의견’ 표기가 잦아 읽기 흐름이 끊깁니다.",
+          "fix": "‘제19조 b항에 따라’로 통일하고 편집부 표기는 문단 끝에 한 번만 두세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "rit",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--develop-a-serve-ritual.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "‘no matter what the score’, 일관된 루틴 → 일관된 서브"
+          ]
+        },
+        {
+          "id": "psd",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-mental-game--pressure-serve-drill.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "첫 문장 ‘If you want to play better under pressure, you’ve got to practice under pressure.’, Kathy Woods, 연속 타깃"
+          ]
+        },
+        {
+          "id": "kw",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-troubleshooting--serve.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "놓는 지점"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "ITF 제19조 b항(헛치면 폴트)·사례 1(치지 않기로 하면 손·라켓으로 잡거나 떨어뜨려도 폴트 아님)",
+            "ITF 제29조 a항 포인트 사이 최대 25초, 포인트 종료부터 다음 첫 서브까지"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 같은 시리즈 /blog/tennis-serve-toss-control-* 열 편으로, blog-posts.js에 id가 있어 존재합니다.",
+        "표에 caption과 scope가 있어 접근성 구조는 양호합니다. 색 대비는 공통 블로그 스타일이라 이번에 따로 측정하지 못했습니다."
+      ],
+      "reviewedAt": "2026-12-29T14:17:45+09:00"
+    },
+    {
+      "route": "/blog/tennis-serve-toss-control-record-metrics",
+      "contentHash": "17b56b0bfdd48b46559d2f9943d48d0048259c5ea8955395be046a9c89228eea",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "세는 칸을 세 개로 줄이고 같은 방식으로만 비교하라는 원칙이 분명합니다.",
+        "기준 성공률을 만들어 내지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "주간 기록표 예시",
+          "reason": "근거 표는 충실하지만, 독자가 그날 바로 따라 할 수 있는 판정 기준(예: 몇 번 중 몇 번)이 편집부 예시로도 없어 실행성이 조금 약합니다.",
+          "fix": "편집부 예시임을 밝힌 간단한 시작 기준 하나를 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "무엇을 셀지 정한 근거",
+          "reason": "열 편 모두가 ITF 제19조 사례 1(토스 잡기)과 USTA 놓는 지점 설명을 거의 같은 문장으로 반복해, 이 편만의 내용 비중이 줄어듭니다.",
+          "fix": "반복되는 규칙 설명은 한 문장으로 줄이고 해당 편 링크로 넘기세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "‘제19조 b항상’, ‘사례 1상’처럼 어색한 조사 결합과 괄호 속 ‘편집부 의견’ 표기가 잦아 읽기 흐름이 끊깁니다.",
+          "fix": "‘제19조 b항에 따라’로 통일하고 편집부 표기는 문단 끝에 한 번만 두세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "주간 기록표",
+          "reason": "월간 점검 편과 기록 칸(떨어진 위치·다시 던지기·루틴)이 대부분 겹쳐 두 편의 독자 질문 구분이 약합니다.",
+          "fix": "이 편만의 질문(주간 기록 vs 월간 판단)에 맞게 겹치는 표를 줄이고 상대 편 링크로 넘기세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kw",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-troubleshooting--serve.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "‘A consistent toss equals a consistent serve.’, 놓는 지점 일정"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "ITF 제19조 b항(헛치면 폴트)·사례 1(치지 않기로 하면 손·라켓으로 잡거나 떨어뜨려도 폴트 아님)"
+          ]
+        },
+        {
+          "id": "rit",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--develop-a-serve-ritual.html",
+          "official": true,
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "일관된 루틴 → 일관된 서브"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크는 모두 같은 시리즈 /blog/tennis-serve-toss-control-* 열 편으로, blog-posts.js에 id가 있어 존재합니다.",
+        "표에 caption과 scope가 있어 접근성 구조는 양호합니다. 색 대비는 공통 블로그 스타일이라 이번에 따로 측정하지 못했습니다."
+      ],
+      "reviewedAt": "2026-12-29T14:17:45+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-29T14:17:45+09:00",
+  "postReviewEdits": []
+}

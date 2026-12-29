@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:45:15.644Z",
+  "updatedAt": "2026-12-29T05:24:16.864Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -63605,9 +63605,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 95 fix author (executor); Risky batch 95 fix authors (executor)",
+      "readerQuestion": "복식에서 파트너와 소통이 꼬이는 흔한 장면은 무엇이고 어떻게 바로잡을까?",
       "differentiation": null,
       "before": {
         "contentHash": "0668b94cd026928d1a9084ea63b079c4e5eee85a075975fd62258e9e11ae5012",
@@ -63617,18 +63617,61 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e47fa431acd318290d7387caa8b928c63bdb63d6f7fc3fc2f53a0ed2cb6084ea",
-        "scores": {},
-        "score": null,
+        "contentHash": "67b0ea573314c3e2e860f1e05b0d5b3fb31e72cd131fb36938030d910221b448",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "Rule 15 리턴 뒤 누구나 칠 수 있음",
+            "Rule 24(l) 복식 두 선수 모두 공 접촉 시 실점",
+            "Rule 26 고의 방해=포인트 획득, 비의도 방해=포인트 다시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "The Code 12·14항(파트너 콜 엇갈림)",
+            "15항 즉시 들리거나 보이는 아웃 콜",
+            "34항 말이 방해가 되는 경우"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "Everyone misses / 누가 놓쳤는지 집중은 도움 안 됨",
+            "It's okay, Right idea",
+            "something you could be saying or a different strategy",
+            "포핸드/백핸드로 오면 무엇을 할지 말하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:22:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json",
+        "contentHash": "67b0ea573314c3e2e860f1e05b0d5b3fb31e72cd131fb36938030d910221b448"
       },
       "checks": [],
       "deployment": {
@@ -63642,7 +63685,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -63655,9 +63698,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 95 fix author (executor); Risky batch 95 fix authors (executor)",
+      "readerQuestion": "파트너가 말이 적은지 많은지, 처음인지 오래됐는지에 따라 같은 내용을 어떻게 다르게 전하고 무엇을 피할까?",
       "differentiation": null,
       "before": {
         "contentHash": "4166e9b21d8aed39bca1cd4f997d1f5d0287215e21bdde06db7186e43fe0153c",
@@ -63667,18 +63710,58 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "37e9a5edb4ec64744b40c77968277413bc0d4c4d53d2ec3eaa59b13f07d93e02",
-        "scores": {},
-        "score": null,
+        "contentHash": "370a7824a8ff7c6390f308cf76751c8d9eecfbdc425515188ce41f1bee1f509d",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "Rule 15 리시브 순서(첫 게임 전/둘째 게임 전, 세트 끝까지)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "The Code 14항 한 명이라도 인이면 인",
+            "34항 말이 방해가 되는 경우"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "긴장되면 말하기, 리턴 때 뒤로 물러서 달라고 요청, 서브 때 베이스라인으로",
+            "연결 방법: words of encouragement, fist bumps, smiles, plan",
+            "강점과 못 치는 샷 공유 후 상황 때 상기",
+            "a different strategy you both could be trying"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:22:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json",
+        "contentHash": "370a7824a8ff7c6390f308cf76751c8d9eecfbdc425515188ce41f1bee1f509d"
       },
       "checks": [],
       "deployment": {
@@ -63692,7 +63775,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -63705,9 +63788,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 95 fix author (executor); Risky batch 95 fix authors (executor)",
+      "readerQuestion": "바람이나 소음 때문에 말이 안 들리는 코트에서 파트너와 어떻게 신호를 맞출까?",
       "differentiation": null,
       "before": {
         "contentHash": "bf767d9f41488daa6a4f35a0895071a1f2856bc0df4b27350304d9f511e23a52",
@@ -63717,18 +63800,69 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "04c8a35bbcc4b4a3fec781c4d2954ef2930662c13e4c27d79b19e15e171c59ef",
-        "scores": {},
-        "score": null,
+        "contentHash": "c98bf383ae6740d17af0754d7d66cff34f2bd2bb5a36d5fdc99c384a6986a660",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals",
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "When doubles players aren't talking about tactics, they will use hand signals",
+            "usually by the service partner at the net",
+            "at least two signals before each serve",
+            "little finger, index finger or thumb: T / middle of the service box / out wide",
+            "open hand = move across to intercept, clenched fist = stay put"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "Rule 26 고의/비의도 방해",
+            "Rule 26 Case 5 파트너 위치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "The Code 15항 prompt audible or visible out call",
+            "34항 말이 방해가 되는 경우"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "first and second serve direction을 네트 파트너에게 말하기, 파트너 서브 때 포칭 여부 말하기; signal/cue는 원문에 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:22:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json",
+        "contentHash": "c98bf383ae6740d17af0754d7d66cff34f2bd2bb5a36d5fdc99c384a6986a660"
       },
       "checks": [],
       "deployment": {
@@ -63742,7 +63876,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -63755,9 +63889,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 95 fix author (executor); Risky batch 95 fix authors (executor)",
+      "readerQuestion": "연속으로 포인트를 잃을 때 파트너와 무엇을 어떤 순서로 말해야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "bee28f52332d3afbd7727e000355b9b1e3fc764609f620b6a511c416f43179a2",
@@ -63767,18 +63901,71 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2c40abc7d2cd277deb460fe1cd89e507328f489d55b9c4a0f7651e0844c6c87a",
-        "scores": {},
-        "score": null,
+        "contentHash": "143933413fce2d836a8bb5b6c55d6e29f89d20bfee3dc49de69332aca4de36e2",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "Rule 29 25초·90초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없음, 경기 계속"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/sections/texas/pdf/The_Code.pdf",
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "The Code 31항 점수 부르기",
+            "32항 점수 분쟁 우선순위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "Everyone misses...",
+            "something you could be saying",
+            "tell your partner when nervous; telling yourself to stop thinking doesn't work",
+            "ask them to move back for the return; move back to the baseline on your serve",
+            "The simplest is to communicate what you are trying to do at the start of the point",
+            "first and second serve direction, poaching, forehand vs backhand",
+            "remind each other of strengths/weaknesses",
+            "use them between every point and changeover"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tennis-rules/national/what-s-the-score.html",
+          "checkedAt": "2026-12-29T14:22:00+09:00",
+          "claims": [
+            "점수 분쟁 3단계 단식 예시(저장본 2026-12-16 수집, 날짜 표기 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:22:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch95b-C-editorial-review.json",
+        "contentHash": "143933413fce2d836a8bb5b6c55d6e29f89d20bfee3dc49de69332aca4de36e2"
       },
       "checks": [],
       "deployment": {
@@ -63792,7 +63979,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85317,9 +85504,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 96 author A (executor); Risky batch 96 fix authors (executor)",
+      "readerQuestion": "서브 토스를 처음 배울 때 무엇부터 확인해야 매번 비슷하게 올릴 수 있을까?",
       "differentiation": null,
       "before": {
         "contentHash": "279ead068d2500a6a2c48d8734d15b530a5a9e7a2df676139368ed4a48c18ac9",
@@ -85329,18 +85516,64 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d77d8f7b3b24627000273cac346f6e06787fd74cb613a18f41104f08f623f3c3",
-        "scores": {},
-        "score": null,
+        "contentHash": "2a4e1a12570988951490938e91a5fd7e0617abc34762e847f3e74db5ce97eda7",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "ITF 제16조 출발 자세·손으로 놓기",
+            "ITF 제19조 b항(헛치면 폴트)·사례 1(치지 않기로 하면 손·라켓으로 잡거나 떨어뜨려도 폴트 아님)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-serve-for-beginners",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "Matt Smith: 라켓 쥐지 않은 손, 머리보다 높이·몸 앞 조금·대략 1시 방향, 어디서든 연습 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "Ben Zaiser: 손가락 끝에서 놓으면 몸 앞으로, 나비 놓듯 가볍게"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-troubleshooting--serve.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "2017-04-27, ‘A consistent toss equals a consistent serve.’, 너무 이르거나 늦게 놓으면 뒤·앞으로 뻗음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:23:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json",
+        "contentHash": "2a4e1a12570988951490938e91a5fd7e0617abc34762e847f3e74db5ce97eda7"
       },
       "checks": [],
       "deployment": {
@@ -85354,7 +85587,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85367,9 +85600,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 96 author A (executor); Risky batch 96 fix authors (executor)",
+      "readerQuestion": "서브를 치는데도 토스가 자꾸 흔들릴 때 무엇이 잘못됐는지 어떻게 나눠 볼까?",
       "differentiation": null,
       "before": {
         "contentHash": "52655646aa4db05a5d93aee54d06168b8d4704d9d5dbcb7dd14c2d70da26004a",
@@ -85379,18 +85612,66 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "9027a4f5ae61da6c2bb09d34a2f0510019ebb86fa08404d64c8cda361393ada6",
-        "scores": {},
-        "score": null,
+        "contentHash": "f3b41881fdfdbdb9d20d597124630ba4ba8bb67539f26f850b09692d2b136e16",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "ITF 제18조 a·b항, 사례 2(발이 공중에 떠도 됨)",
+            "ITF 제19조 b항(헛치면 폴트)·사례 1(치지 않기로 하면 손·라켓으로 잡거나 떨어뜨려도 폴트 아님)",
+            "제22조 a항 서비스 렛, 렛은 앞의 폴트를 없애지 않음",
+            "ITF 제29조 a항 포인트 사이 최대 25초, 포인트 종료부터 다음 첫 서브까지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "손가락 끝·나비 쥐기·공 두 개 연습·느슨한 팔"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-troubleshooting--serve.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "놓는 시점이 이르거나 늦으면 몸을 무리하게 뻗음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "See a GP 2개 항목, 급한 GP·NHS 111 9개 항목 전부 일치, 2023-05-22 검토"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:23:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json",
+        "contentHash": "f3b41881fdfdbdb9d20d597124630ba4ba8bb67539f26f850b09692d2b136e16"
       },
       "checks": [],
       "deployment": {
@@ -85404,7 +85685,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85417,9 +85698,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 96 author A (executor); Risky batch 96 fix authors (executor)",
+      "readerQuestion": "내 수준에서는 토스 위치를 하나로 고정해야 할까, 구질마다 바꿔야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "3c279ac479d4365dbb7eaa05366fe3102a248cc60d50805d79907794e0ff838a",
@@ -85429,18 +85710,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e1839206911fcaeeddc97e4f73cec753cb50b709cfe6760cbdeea6d98921150d",
-        "scores": {},
-        "score": null,
+        "contentHash": "c67c9f88e97866031e85e8fda6fef29f382e70c6cc40dc8a9e30719e41e05176",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/guide-to-serve-spins/",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "Matt Smith: 플랫 몸 바로 앞, 슬라이스 옆으로 조금, 킥 머리 위 뒤쪽"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-serve-for-beginners",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "초보 위치 하나(머리보다 높이·몸 앞 조금·1시), 반복하면 쉽고 일정해짐"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-troubleshooting--serve.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "일정한 토스 = 일정한 서브"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "ITF 제19조 b항(헛치면 폴트)·사례 1(치지 않기로 하면 손·라켓으로 잡거나 떨어뜨려도 폴트 아님)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:23:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json",
+        "contentHash": "c67c9f88e97866031e85e8fda6fef29f382e70c6cc40dc8a9e30719e41e05176"
       },
       "checks": [],
       "deployment": {
@@ -85454,7 +85780,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85467,9 +85793,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 96 fix author (executor); Risky batch 96 fix authors (executor)",
+      "readerQuestion": "서브 토스를 올리기 전에 손에 든 공, 라켓 그립, 라켓 부착물이 규칙과 코치 설명에 맞게 준비됐는지 무엇을 확인할까?",
       "differentiation": null,
       "before": {
         "contentHash": "3d188dd249ecba887bae40b52f13d800caf8d1975b7ac35a896d06a9fbf6f106",
@@ -85479,18 +85805,62 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3c74f8203ad518a8ece1c2c01b2bc97b7f4751f96389905dc6ce414f870382d0",
-        "scores": {},
-        "score": null,
+        "contentHash": "c8baa6d0b5861fdb83e7214617c2c25a6f3220110194b7b6495ca86ce590d896",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:21:00+09:00",
+          "claims": [
+            "제4조: 라켓은 부록 II 준수",
+            "제4조 사례 3: 진동 방지 장치는 교차하는 줄 패턴 바깥에만",
+            "부록 II (a): 손잡이는 일반 사용에서 쥐는 부분, 오버그립 언급 없음",
+            "부록 II (d): 부착물 금지와 세 가지 예외, 목적에 맞는 크기·위치",
+            "제16조: 베이스라인 뒤·센터 마크와 사이드라인 가상 연장선 사이에 멈춰 섬, 한 팔 선수는 라켓으로 공 띄우기 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-serve-for-beginners",
+          "checkedAt": "2026-12-29T14:21:00+09:00",
+          "claims": [
+            "Matt Smith: 공은 라켓을 쥐지 않은 손",
+            "chopper 또는 continental 그립, 악수하듯 손잡이 아래쪽",
+            "날짜 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--.html",
+          "checkedAt": "2026-12-29T14:21:00+09:00",
+          "claims": [
+            "Ben Zaiser(USTA 내셔널 캠퍼스 헤드 프로): 손바닥이 아닌 손가락 끝에서 놓기, 나비 놓듯 가볍게",
+            "공 두 개를 들고 손가락 끝 공만 토스, 다른 공은 손바닥에",
+            "날짜 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:23:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json",
+        "contentHash": "c8baa6d0b5861fdb83e7214617c2c25a6f3220110194b7b6495ca86ce590d896"
       },
       "checks": [],
       "deployment": {
@@ -85504,7 +85874,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85517,9 +85887,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 96 author A (executor); Risky batch 96 fix authors (executor)",
+      "readerQuestion": "경기 중에 토스가 흔들리면 그 자리에서 무엇을 해도 되고 무엇을 바꿔야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "5e6c53c30dd25b8f8bfe20e73597f297ee4135ea102fff64a17f4d1bc3990c2d",
@@ -85529,18 +85899,58 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3c7f705fafa45d91da0fdd5184116fa1bfd3a9c3c9719e4de6017aec269de425",
-        "scores": {},
-        "score": null,
+        "contentHash": "6e319a1ca8f31a5e515fc63ca53cf2988c61a4d07feb7a9463ec9b3e448f4475",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "ITF 제19조 b항(헛치면 폴트)·사례 1(치지 않기로 하면 손·라켓으로 잡거나 떨어뜨려도 폴트 아님)",
+            "ITF 제29조 a항 포인트 사이 최대 25초, 포인트 종료부터 다음 첫 서브까지",
+            "제22조 b항 리시버 미준비 시 렛, 앞의 폴트는 남음",
+            "제18조 a·b항, 사례 2",
+            "제16조 서는 범위"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-troubleshooting--serve.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "놓는 시점 일정 → 서브 일정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-serve-for-beginners",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "기본 토스 위치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:23:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-A-editorial-review.json",
+        "contentHash": "6e319a1ca8f31a5e515fc63ca53cf2988c61a4d07feb7a9463ec9b3e448f4475"
       },
       "checks": [],
       "deployment": {
@@ -85554,7 +85964,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85567,9 +85977,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 96 author B (executor); Risky batch 96 fix authors (executor)",
+      "readerQuestion": "한 달 동안 모은 서브 토스 기록을 어떻게 다시 보고 다음 달 목표를 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "288d736d926c37cadd6e2657fcd9c7ab8ffba2f9ad7a4669c10e647802889a24",
@@ -85579,18 +85989,54 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "24b84ab264ff60b813ad6bca9e3cb61716252c029ab4e332747c7144f2b12e06",
-        "scores": {},
-        "score": null,
+        "contentHash": "5978e010f3398d4ba2c1b90d01b43550ee42ec9c327a414b7537d7ad7af00a45",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "2015-06-04, 왜 그렇게 됐는지 돌아보기, 본 사람의 관점 얻기, 다음 경기 계획"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-troubleshooting--serve.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "Kathy Woods, 일관된 토스, 놓는 시점"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "ITF 제19조 b항(헛치면 폴트)·사례 1(치지 않기로 하면 손·라켓으로 잡거나 떨어뜨려도 폴트 아님)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:17:45+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json",
+        "contentHash": "5978e010f3398d4ba2c1b90d01b43550ee42ec9c327a414b7537d7ad7af00a45"
       },
       "checks": [],
       "deployment": {
@@ -85604,7 +86050,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85617,9 +86063,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 96 author B (executor); Risky batch 96 fix authors (executor)",
+      "readerQuestion": "둘이서 서브 토스를 점검할 때 파트너는 무엇을 보고 어떻게 알려 주면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "fe964cc966f597bd0926b5aa8eb61673e66cf6a2a772f780455fa2b51ed059da",
@@ -85629,18 +86075,81 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ab53dc117130c1faa478dc962a40bdcc8fd0c6e85ddeb92ea9cbee5b1169cfbd",
-        "scores": {},
-        "score": null,
+        "contentHash": "a9524685afd03aac23ed85f4d7ea906515ab43e1edbda596be390df2e7f50a54",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-mental-game--pressure-serve-drill.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "2017-04-29, Kathy Woods 드릴, 연속 타깃으로 압박 서브 재현, 개수·벌칙 본문에 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-troubleshooting--serve.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "놓는 지점 일정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--serve.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "2017-01-01, 토스 연습, 나쁜 토스는 좋은 동작으로 못 메움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--develop-a-serve-ritual.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "점수와 상관없는 루틴 습관화"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "본 사람의 관점에서 배우기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "ITF 제19조 b항(헛치면 폴트)·사례 1(치지 않기로 하면 손·라켓으로 잡거나 떨어뜨려도 폴트 아님)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:17:45+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json",
+        "contentHash": "a9524685afd03aac23ed85f4d7ea906515ab43e1edbda596be390df2e7f50a54"
       },
       "checks": [],
       "deployment": {
@@ -85654,7 +86163,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85667,9 +86176,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 96 author B (executor); Risky batch 96 fix authors (executor)",
+      "readerQuestion": "동호회 코트에서 짧은 시간에 서브 토스를 어떤 순서로 연습하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "b30293b6bf684085e7095e3552548917faccdcbfd371d3b941328e307cec287c",
@@ -85679,18 +86188,65 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "8019685df9c3579146240f3d6245821fc7ffe449c96764b6dc8f959038143ca7",
-        "scores": {},
-        "score": null,
+        "contentHash": "0f0e789db3bacb198a5b2839cba0990ca01e29d0786ddb390a7e71f4e1686675",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--serve.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "토스에 익숙해지는 것이 핵심, 나쁜 토스는 좋은 동작으로 못 메움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-troubleshooting--serve.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "Kathy Woods, 놓는 지점 일정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--develop-a-serve-ritual.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "세 번 튀기기·좌우로 흔들며 숨 내쉬기, 점수와 상관없이 습관"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "ITF 제29조 a항 포인트 사이 최대 25초, 포인트 종료부터 다음 첫 서브까지",
+            "ITF 제19조 b항(헛치면 폴트)·사례 1(치지 않기로 하면 손·라켓으로 잡거나 떨어뜨려도 폴트 아님)",
+            "ITF 제16조 출발 자세·손으로 놓기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:17:45+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json",
+        "contentHash": "0f0e789db3bacb198a5b2839cba0990ca01e29d0786ddb390a7e71f4e1686675"
       },
       "checks": [],
       "deployment": {
@@ -85704,7 +86260,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85717,9 +86273,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 96 author B (executor); Risky batch 96 fix authors (executor)",
+      "readerQuestion": "브레이크포인트 같은 중요한 점수에서 서브 토스가 어긋날 때 무엇을 할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "7a1bf8012b8a6c65aeb2118d0e8abda78e1760551b10bfc7d496229bc209ad6c",
@@ -85729,18 +86285,64 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "43e4e119e0fd70c1f15aee8436e397cb4ed7f8d1b2ca5ba14983dc6d8597b683",
-        "scores": {},
-        "score": null,
+        "contentHash": "51b78fb6a8e1769ca011ee18682f2e4e9e94604c41135a63f7187fe529b7b66d",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--develop-a-serve-ritual.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "‘no matter what the score’, 일관된 루틴 → 일관된 서브"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/the-mental-game--pressure-serve-drill.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "첫 문장 ‘If you want to play better under pressure, you’ve got to practice under pressure.’, Kathy Woods, 연속 타깃"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-troubleshooting--serve.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "놓는 지점"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "ITF 제19조 b항(헛치면 폴트)·사례 1(치지 않기로 하면 손·라켓으로 잡거나 떨어뜨려도 폴트 아님)",
+            "ITF 제29조 a항 포인트 사이 최대 25초, 포인트 종료부터 다음 첫 서브까지"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:17:45+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json",
+        "contentHash": "51b78fb6a8e1769ca011ee18682f2e4e9e94604c41135a63f7187fe529b7b66d"
       },
       "checks": [],
       "deployment": {
@@ -85754,7 +86356,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -85767,9 +86369,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 96 author B (executor); Risky batch 96 fix authors (executor)",
+      "readerQuestion": "서브 토스가 나아지는지 몇 주 동안 무엇을 어떻게 기록하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "605c18741fdf827953c4561543828d37e949b8d8e8e22928e840747354df364c",
@@ -85779,18 +86381,54 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "864fb9f421204648cadf33152fd0828b57e67097d1cb00d1cd5652264217a466",
-        "scores": {},
-        "score": null,
+        "contentHash": "17b56b0bfdd48b46559d2f9943d48d0048259c5ea8955395be046a9c89228eea",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-troubleshooting--serve.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "‘A consistent toss equals a consistent serve.’, 놓는 지점 일정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "ITF 제19조 b항(헛치면 폴트)·사례 1(치지 않기로 하면 손·라켓으로 잡거나 떨어뜨려도 폴트 아님)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--develop-a-serve-ritual.html",
+          "checkedAt": "2026-12-29T14:17:45+09:00",
+          "claims": [
+            "일관된 루틴 → 일관된 서브"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-29T14:17:45+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch96-B-editorial-review.json",
+        "contentHash": "17b56b0bfdd48b46559d2f9943d48d0048259c5ea8955395be046a9c89228eea"
       },
       "checks": [],
       "deployment": {
@@ -85804,7 +86442,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
