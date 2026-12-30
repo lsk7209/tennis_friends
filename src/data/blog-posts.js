@@ -1458,19 +1458,19 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-overhead-smash-setup-beginner-checklist",
-    title: "오버헤드 스매시, 처음 배울 때 확인할 준비 자세 체크리스트",
-    excerpt:
-      "스매시를 처음 배우는 사람이 스윙보다 먼저 맞춰야 할 준비 자세 항목을 정리했습니다.",
+    title: "오버헤드 스매시 처음 배울 때 확인할 다섯 가지",
+    excerpt: "스매시를 처음 배우는 분이 스윙보다 먼저 볼 공 아래 이동, 옆으로 선 자세, 라켓 미리 들기, 네트와의 거리, 넘어온 공만 치기 다섯 가지를 Tennis Australia 용어 정의와 ITF 2026 규칙에 맞춰 정리했습니다.",
     category: "테니스 레슨",
-    tags: ["스매시", "오버헤드", "준비 자세", "네트 플레이", "초보가"],
+    tags: ["스매시", "오버헤드", "입문", "체크리스트", "네트 규칙"],
+    updatedAt: "2026-12-30T18:39:56+09:00",
   },
   {
     id: "tennis-overhead-smash-setup-common-mistakes",
-    title: "오버헤드 스매시 준비 자세, 자주 나오는 실수 4가지",
-    excerpt:
-      "스매시를 이미 치고 있는 사람들이 준비 자세에서 반복하는 실수와 바로잡는 신호를 정리했습니다.",
+    title: "오버헤드 스매시 준비 실수 네 가지와 공이 들어가도 실점하는 장면",
+    excerpt: "발이 늦는 실수, 정면으로 서는 실수 등 스매시 준비 단계의 흔한 실수 네 가지(편집부 관찰)와, 네트 접촉·넘어오기 전 타구처럼 ITF 2026 규칙상 공이 들어가도 실점하는 장면을 나눠 정리했습니다.",
     category: "테니스 레슨",
-    tags: ["스매시", "오버헤드", "준비 자세", "네트 플레이", "자주"],
+    tags: ["스매시", "오버헤드", "흔한 실수", "교정", "네트 규칙"],
+    updatedAt: "2026-12-30T18:39:56+09:00",
   },
   {
     id: "tennis-overhead-smash-setup-practice-routine",
@@ -1514,11 +1514,11 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-overhead-smash-setup-equipment-setup",
-    title: "오버헤드 스매시와 함께 점검할 장비·환경 세팅",
-    excerpt:
-      "스매시가 흔들리는 원인이 자세가 아니라 라켓, 스트링, 야외 조건일 수 있다는 점을 점검 기준으로 정리했습니다.",
+    title: "오버헤드 스매시 연습 전 장비·환경 점검표",
+    excerpt: "그립, 모자·선글라스, 주머니 속 공, 바닥 공, 햇빛 방향을 스매시 연습 전에 점검하는 편집부 체크리스트와 ITF 2026 규칙상 장비 때문에 실점하는 장면을 정리했습니다. 라켓 사양 권장은 넣지 않았습니다.",
     category: "테니스 레슨",
-    tags: ["스매시", "오버헤드", "준비 자세", "네트 플레이", "장비"],
+    tags: ["스매시", "오버헤드", "장비 점검", "그립", "규칙"],
+    updatedAt: "2026-12-30T18:39:56+09:00",
   },
   {
     id: "tennis-overhead-smash-setup-pressure-situation",

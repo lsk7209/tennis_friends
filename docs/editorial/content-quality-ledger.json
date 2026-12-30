@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:37:23.532Z",
+  "updatedAt": "2026-12-30T09:42:46.640Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -82328,9 +82328,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 103 fix author (executor); Risky batch 103 fix authors (executor)",
+      "readerQuestion": "스매시를 처음 배울 때 스윙 전에 무엇부터 확인하면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "801547ea1c7b5e5c13c2d25c2fdc5a1a9a284ec895b6a615ba161c995c321229",
@@ -82340,18 +82340,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "661689bb93d611bc1091aff3f53d66c3b395475e691cd8ec03facf26f9ab7d6b",
-        "scores": {},
-        "score": null,
+        "contentHash": "126117d0eb116403cb00a3acc739dc669593913df32f0e3a096eec3d9f1ca545",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:39:00+09:00",
+          "claims": [
+            "제24조 g항 네트 접촉 실점",
+            "제24조 h항 넘어오기 전 타구 실점",
+            "제25조 b항 조건부 좋은 리턴"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-30T18:39:00+09:00",
+          "claims": [
+            "스매시·로브 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:42:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-C-editorial-review.json",
+        "contentHash": "126117d0eb116403cb00a3acc739dc669593913df32f0e3a096eec3d9f1ca545"
       },
       "checks": [],
       "deployment": {
@@ -82365,7 +82394,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -82378,9 +82407,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 103 fix author (executor); Risky batch 103 fix authors (executor)",
+      "readerQuestion": "스매시 준비 자세에서 자주 하는 실수와 규칙상 실점이 되는 장면은 무엇일까?",
       "differentiation": null,
       "before": {
         "contentHash": "7ea8e683a0449477884a25ba8136d4fed6679048556998dba7cbf56f5e2bfd05",
@@ -82390,18 +82419,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3ee7e7a64513d4d736a3814ff18b592fa0fb1d4b29167ab51e26be9d1958b1a7",
-        "scores": {},
-        "score": null,
+        "contentHash": "d6b548d45874db0b93f255572964773c9d9acc6282534bc89ff077d5cecc1269",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:39:00+09:00",
+          "claims": [
+            "제24조 g·h·i항",
+            "제24조 사례 6 라켓 던지기 실점",
+            "제25조 b항 조건부 좋은 리턴"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-30T18:39:00+09:00",
+          "claims": [
+            "스매시·로브 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:42:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-C-editorial-review.json",
+        "contentHash": "d6b548d45874db0b93f255572964773c9d9acc6282534bc89ff077d5cecc1269"
       },
       "checks": [],
       "deployment": {
@@ -82415,7 +82473,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -82505,9 +82563,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 103 fix author (executor); Risky batch 103 fix authors (executor)",
+      "readerQuestion": "스매시 연습 전에 장비와 주변에서 무엇을 점검하면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "90ff54a6f1287d0ce9f988392b2eee9e071948db98dc0ab69baa468a967a8c58",
@@ -82517,18 +82575,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a764db5fc89526b60c3c6d509fe26ebe2109e0d54a8adc04ee7336eb6a5dbf09",
-        "scores": {},
-        "score": null,
+        "contentHash": "e41ff98b4dd76474bce46f751d673603daa7f10987bddc10f2a5eaa835d5c702",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:39:00+09:00",
+          "claims": [
+            "제24조 g항 몸·라켓 네트 접촉 실점",
+            "제24조 i항 착용물·들고 있는 것 접촉 실점",
+            "제24조 사례 6 라켓 던지기 실점"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-30T18:39:00+09:00",
+          "claims": [
+            "스매시·로브 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:42:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-C-editorial-review.json",
+        "contentHash": "e41ff98b4dd76474bce46f751d673603daa7f10987bddc10f2a5eaa835d5c702"
       },
       "checks": [],
       "deployment": {
@@ -82542,7 +82629,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
