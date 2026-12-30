@@ -1,0 +1,305 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-31T07:33:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch 2026-12-31 KST: ITF 2026 Rules PDF (stored copy retrieved 2026-12-30 21:13 UTC; Rule 12, Rule 29(a) incl. no-rest changeover and ITF-approval extension, Appendix VII points 1-9 read), LTA 'Playing on clay' (live, fetched twice; no author/date shown; Heather Watson three tips, Jay Clarke tips (spelled 'Jay Carke' on page), herringbone shoes, 'from the back of the court', 'stay in the points', 'more unnatural movement... practicing on court' read). Internal links: all point to sibling series slugs with bodies in part10-scheduled-300.ts; none listed in src/data/blog-unavailable.js. Not verified (7-minute limit): rendered HTML/contrast, metadata titles/excerpts beyond pressure-situation, LTA wording for 'players slide after hitting' (partner-drill). No health or price claims on these pages.",
+  "scope": "/blog/tennis-clay-court-adjustment-record-metrics; /blog/tennis-clay-court-adjustment-partner-drill; /blog/tennis-clay-court-adjustment-practice-routine; /blog/tennis-clay-court-adjustment-monthly-review",
+  "items": [
+    {
+      "route": "/blog/tennis-clay-court-adjustment-record-metrics",
+      "contentHash": "2daba6359984d3b1a293eb6faf99c41b5a0759743d205a0d9aa4fe1e8aa35f0d",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "기록 칸마다 LTA 근거와 편집부 제안을 구분했고, 랠리 길이 기준이 자료에 없음을 밝혔습니다.",
+        "왓슨 요령을 원문 뜻대로 체크 칸으로 옮겼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "ITF 2026 규칙 PDF를 참고 자료와 맺음말에 올렸지만 본문에 ITF 규칙 진술이 없어 쓰이지 않는 출처입니다.",
+          "fix": "본문에서 쓰지 않는 ITF 링크는 빼거나, 쓰는 조항을 밝히세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "기록 칸",
+          "reason": "월간 점검 편과 칸이 많이 겹쳐 시리즈 안에서 구별이 약합니다.",
+          "fix": "월간 편과 역할(매회 기록 vs 월 집계)을 표 위에 한 줄로 밝히세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'기록을 읽을 때'",
+          "reason": "비슷한 조건끼리 비교하는 예시가 없습니다.",
+          "fix": "예시 한 줄을 더하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "전체 페이지",
+          "reason": "렌더링된 HTML과 대비를 열어 보지 못하고 소스만 읽었습니다(7분 제한).",
+          "fix": "렌더링 화면에서 표 캡션·대비 4.5:1을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-clay",
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "official": true,
+          "checkedAt": "2026-12-31T07:33:00+09:00",
+          "claims": [
+            "높은 바운스·느림·긴 랠리·위너 적음",
+            "베이스라인 뒤로 서기",
+            "왓슨 세 요령"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T07:33:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-clay-court-adjustment-partner-drill",
+      "contentHash": "11485fa2885affae071d2383771a419f081c460e777c2eb3f78b20e8ae2472e9",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "헤더 왓슨의 세 요령을 원문 뜻 그대로(치면서 미끄러지기 포함) 옮겼습니다.",
+        "'more unnatural movement, worth practicing on court'를 맞게 옮겼고 횟수 기준이 없음을 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입 문단",
+          "reason": "'선수들이 친 뒤 미끄러지며 멈춰'의 '친 뒤'는 LTA에서 확인하지 못했고(원문은 감속·재위치를 위해 미끄러진다), 같은 글의 왓슨 요령(치면서 미끄러지기)과 긴장 관계입니다.",
+          "fix": "'친 뒤'를 빼고 '미끄러지며 속도를 줄이고 위치를 되찾는다'로 옮기세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "ITF 2026 규칙 PDF를 참고 자료와 맺음말에 올렸지만 본문에 ITF 규칙 진술이 없어 쓰이지 않는 출처입니다.",
+          "fix": "본문에서 쓰지 않는 ITF 링크는 빼거나, 쓰는 조항을 밝히세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "드릴 1단계",
+          "reason": "공 없는 단계의 '방향만 손으로 지시'가 구체성이 낮습니다.",
+          "fix": "거리·방향 표시 예를 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'진행 규칙'",
+          "reason": "관찰자 피드백 예시가 없습니다.",
+          "fix": "예/아니오 기록 예시 한 줄을 더하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "전체 페이지",
+          "reason": "렌더링된 HTML과 대비를 열어 보지 못하고 소스만 읽었습니다(7분 제한).",
+          "fix": "렌더링 화면에서 표 캡션·대비 4.5:1을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-clay",
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "official": true,
+          "checkedAt": "2026-12-31T07:33:00+09:00",
+          "claims": [
+            "느슨한 표면·감속 슬라이드",
+            "코트에서 슬라이드 연습",
+            "왓슨 세 요령"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T07:33:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-clay-court-adjustment-practice-routine",
+      "contentHash": "fe486948a1c76d00e52036891ff19c3d3b55957c929378ea1464aa8dabc0f3e2",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 네 조정과 왓슨 요령을 원문 뜻대로 단계마다 근거 칸에 연결했습니다.",
+        "드롭샷은 자료에 없어 뺐다고 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입 문단",
+          "reason": "회전 추가·서브 속도 줄이기는 LTA 글에서 Jay Clarke의 팁으로 실려 있는데 'LTA 글은…권하고'로만 적어 출처 인물이 빠졌습니다.",
+          "fix": "'LTA 글에 실린 Jay Clarke의 팁'으로 밝히세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "ITF 2026 규칙 PDF를 참고 자료와 맺음말에 올렸지만 본문에 ITF 규칙 진술이 없어 쓰이지 않는 출처입니다.",
+          "fix": "본문에서 쓰지 않는 ITF 링크는 빼거나, 쓰는 조항을 밝히세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "FAQ 1",
+          "reason": "'아래 표의 순서'라 했지만 표는 FAQ 위에 있습니다.",
+          "fix": "'위 표의 순서'로 고치세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "'왜 이 순서인가'",
+          "reason": "순서 근거가 한 문장뿐입니다.",
+          "fix": "단계별로 앞 단계가 뒤 단계에 주는 효과를 편집부 판단으로 더 적으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "FAQ 1",
+          "reason": "방향어 오류(아래/위)로 독자가 혼동합니다.",
+          "fix": "위와 같이 고치세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "전체 페이지",
+          "reason": "렌더링된 HTML과 대비를 열어 보지 못하고 소스만 읽었습니다(7분 제한).",
+          "fix": "렌더링 화면에서 표 캡션·대비 4.5:1을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-clay",
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "official": true,
+          "checkedAt": "2026-12-31T07:33:00+09:00",
+          "claims": [
+            "높은 바운스·느림·긴 랠리",
+            "회전 추가·서브 속도 줄이기(Jay Clarke)",
+            "뒤로 서기",
+            "코트에서 슬라이드 연습",
+            "왓슨 요령"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T07:33:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-clay-court-adjustment-monthly-review",
+      "contentHash": "5db86a9b9a88ac9d28db6d6ca2e0ae13d3c498b58c7d5cbf023551a2c470207b",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "체력 측정은 LTA에 없다고 밝히고 칸을 넣지 않아 근거 범위를 지켰습니다.",
+        "측정 도구가 아니라 주제 선택 도구라고 분명히 했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'점검 항목의 근거' 끝 문장",
+          "reason": "'점검표의 행은 이 권고를 그대로 옮긴 것'이라 했지만 조건 메모 행은 편집부 칸입니다.",
+          "fix": "'조건 메모 행은 편집부 제안'으로 밝히세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "ITF 2026 규칙 PDF를 참고 자료와 맺음말에 올렸지만 본문에 ITF 규칙 진술이 없어 쓰이지 않는 출처입니다.",
+          "fix": "본문에서 쓰지 않는 ITF 링크는 빼거나, 쓰는 조항을 밝히세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "한 달 점검표",
+          "reason": "기록법 편과 칸이 거의 같아 시리즈 안에서 구별이 약합니다.",
+          "fix": "주간 요약 방법(예: 아니오 횟수 합계)을 표에 넣어 차이를 분명히 하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "판단 규칙 3개 외 내용이 얇습니다.",
+          "fix": "조건이 달랐던 주를 어떻게 표시할지 예시를 더하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "전체 페이지",
+          "reason": "렌더링된 HTML과 대비를 열어 보지 못하고 소스만 읽었습니다(7분 제한).",
+          "fix": "렌더링 화면에서 표 캡션·대비 4.5:1을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-clay",
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "official": true,
+          "checkedAt": "2026-12-31T07:33:00+09:00",
+          "claims": [
+            "회전 추가·서브 속도 줄이기·뒤로 서기·코트에서 슬라이드 연습",
+            "체력 소모가 큰 표면",
+            "확률 높은 테니스"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T07:33:00+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-31T07:33:00+09:00",
+  "postReviewEdits": []
+}
