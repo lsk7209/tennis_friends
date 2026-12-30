@@ -1,0 +1,360 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-30T18:21:08+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 읽음: ITF 2026 Rules PDF(저장본, 제1·12·24(c)·29조), LTA 포핸드 Matt Smith(저장본), LTA 랠리 Matt Smith(라이브), LTA 꾸준함 Angela Crossley(라이브), USTA Tennis 101 Forehand Pettit(라이브), USTA topspin Karl Davies(저장본), USTA Net Generation Yellow PDF(라이브, 100,997자 중 앞 100,000자), USTA PD post-match(playerdevelopment.usta.com 저장본; usta.com 경로는 client_error). 9분 제한으로 PDF 마지막 997자와 Depth Drill 세부 진행 묘사는 직접 확인 못함(해당 항목 감점 반영).",
+  "scope": "/blog/tennis-forehand-depth-control-record-metrics; /blog/tennis-forehand-depth-control-practice-routine; /blog/tennis-forehand-depth-control-partner-drill; /blog/tennis-forehand-depth-control-pressure-situation; /blog/tennis-forehand-depth-control-monthly-review",
+  "items": [
+    {
+      "route": "/blog/tennis-forehand-depth-control-record-metrics",
+      "contentHash": "89ec62568c837864c97296518a809f609877c75d72664a7d29a643c549999afc",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "서비스 라인 기준을 ITF 제1조와 USTA Control It!(1분 세기)에 맞추고 서비스 라인 처리를 편집부 기준으로 표시했다.",
+        "깊은 공과 함께 밖·네트를 세게 해 깊이의 대가까지 보이게 했다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "무엇을 깊다고 셀지",
+          "reason": "'서비스 라인 너머를 노리는 Depth Drill(Chapter 08)'은 Yellow Ball 1 Ch.08이고 Control It!(Chapter 02)은 Yellow Ball 2라 같은 계열 장 번호처럼 읽힘. Depth Drill이 서비스 라인 너머를 노린다는 묘사는 이번에 원문에서 확인하지 못함",
+          "fix": "단계 표기를 넣고 Depth Drill 묘사는 원문 목표 문구로 바꾸기"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "세션 기록표",
+          "reason": "짧은 공은 빼기로 구한다고 하면서 FAQ에서는 세 칸만 적으라 해 칸 수가 엇갈림",
+          "fix": "'짧은 공' 칸을 표에 명시하거나 FAQ를 표와 맞추기"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "주 단위로 비교하는 법",
+          "reason": "비율(깊은 공/시도 수)로 볼지 수로 볼지 기준이 없음",
+          "fix": "같은 묶음 수일 때만 수를 비교하라는 한 줄 추가"
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제1조 6.40m(21피트)",
+            "제12조"
+          ]
+        },
+        {
+          "id": "usta-netgen-yellow-pdf",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "Control It! 1분 서비스 라인 너머 세기(YB2 Ch02)",
+            "Hit with height, spin and speed…(Depth Drill)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 3개 모두 본문 있음."
+      ],
+      "reviewedAt": "2026-12-30T18:21:08+09:00"
+    },
+    {
+      "route": "/blog/tennis-forehand-depth-control-practice-routine",
+      "contentHash": "960be60b9db8ca2a7145d935aafc17e092138b603dafd9a5c55086be898e5be0",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 목표 문구 세 개(Build Up, Depth Drill, Budge)를 원문 그대로 옮기고 시간·공 수를 편집부 제안으로 표시했다.",
+        "청소년 계획임을 FAQ에서 밝혔다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "30분 연습 순서 표",
+          "reason": "깊이 드릴 블록은 Yellow Ball 1 Ch.08 Depth Drill, 몸풀기·점수 게임은 Yellow Ball 2 Ch.01 Keep It Deep인데 단계·장을 밝히지 않아 한 장에서 온 것처럼 읽힘",
+          "fix": "블록마다 출처 단계·장 표기"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "점수 게임",
+          "reason": "파트너 편의 2점 게임과 같음",
+          "fix": "루틴 편은 시간 배분·혼자 변형에 집중하고 2점 게임은 링크로"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "블록마다 바꿔 볼 것 하나",
+          "reason": "높이·스핀·속도 변경을 어떻게 셀지 연결이 약함",
+          "fix": "변경 요소를 기록표 메모 칸에 적는 방법 한 줄 추가"
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-netgen-yellow-pdf",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "Increase size and length of swing…",
+            "Hit with height, spin and speed for consistent depth(YB1 Ch08)",
+            "Use a combination of spin, height and speed…(Budge)",
+            "Progression 2 Crosscourt with outside stroke"
+          ]
+        },
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제1조 6.40m",
+            "제12조"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:21:08+09:00"
+    },
+    {
+      "route": "/blog/tennis-forehand-depth-control-partner-drill",
+      "contentHash": "0c0bcbbb10e0227ee455117612983bd5e8b64e99cddc1dd2093d5508af55d59a",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Keep It Deep 몸풀기, Control It! 1분 세기, Budge 2점 규칙이 PDF 원문과 일치한다.",
+        "1점 규칙을 편집부 보충으로 표시했다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "연습 순서",
+          "reason": "Net Generation PDF(약 10만 자)에서 Keep It Deep·Control It!·Budge의 단계·장(Yellow Ball 2 Ch.01·02)을 밝히지 않아 확인이 어려움",
+          "fix": "'Yellow Ball 2, Chapter 01 Keep It Deep' 식으로 위치 표기"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "역할표",
+          "reason": "제목은 두 사람인데 표에 세 번째 역할이 섞여 있음",
+          "fix": "세 사람일 때 행을 별도 주석으로 분리"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "전체",
+          "reason": "2점 게임이 연습 루틴 편과 겹침",
+          "fix": "파트너 편 고유의 판정 연습(애매한 공 처리 등) 보강"
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-netgen-yellow-pdf",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "Keep It Deep Build Up 목표",
+            "Control It! 1분 세기(YB2 Ch02)",
+            "Budge: Hitting past service line counts two"
+          ]
+        },
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제1조 6.40m",
+            "제12조"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:21:08+09:00"
+    },
+    {
+      "route": "/blog/tennis-forehand-depth-control-pressure-situation",
+      "contentHash": "55a3988d63ac77a3de20ca050d356138823386f00262d1fe8a45508ef3c1b2cc",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 2026 제29조 '포인트 사이 최대 25초'를 정확히 인용했다.",
+        "Leave It 목표를 청소년 연습 게임 목표일 뿐이라고 한계까지 밝혔다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입부",
+          "reason": "'짧아지거나 길게 나갔다고 느끼는 동호인이 많습니다'가 근거·편집부 표시 없이 일반화됨",
+          "fix": "'(편집부 관찰)' 표시 추가"
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "깊이를 만드는 요소 단락",
+          "reason": "Leave It 게임(Yellow Ball 1 Ch.03 Spin It) 위치를 밝히지 않음",
+          "fix": "단계·장 표기"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "포인트 전 세 가지",
+          "reason": "'실수 쪽 선택' 행이 무엇을 고르라는지 모호함",
+          "fix": "예: '짧은 공보다 긴 실수를 감수' 같은 구체 선택지 제시(편집부 표시)"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "전체",
+          "reason": "25초 안 루틴의 순서·시간 배분이 없음",
+          "fix": "25초 안에서 할 일 순서 예시 추가(편집부 표시)"
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제29조 25초",
+            "제12조"
+          ]
+        },
+        {
+          "id": "usta-netgen-yellow-pdf",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "높이·스핀·속도",
+            "Leave It: Back opponent up with \"heavy\" deep ball"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "제29조 25초는 첫 서브를 칠 때까지의 시간이라는 단서가 있으나 본문 서술과 충돌하지 않음."
+      ],
+      "reviewedAt": "2026-12-30T18:21:08+09:00"
+    },
+    {
+      "route": "/blog/tennis-forehand-depth-control-monthly-review",
+      "contentHash": "50e800e0dec389153bf4d3e8d4e6c069cf11dfcbb8d7c91fa08bbd0853258f3f",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "'Reflect on what happened and understand why it happened' 인용과 저자·날짜(Lauer 외, 2015-06-04)가 원문과 일치한다.",
+        "이유를 '추정'으로 적으라는 안내가 정직하다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입부 USTA 인용",
+          "reason": "원문은 '경기를 본 코치·부모·팀 동료와 이야기하라'(Post-match training)와 '다음 날 실행할 계획 세우기'(Evening)가 다른 단락인데 한 문장으로 묶음",
+          "fix": "'이야기하라'와 '계획을 세우라'를 각각의 단락으로 나눠 인용"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "점검 전에 모을 것",
+          "reason": "기록법 편 기록이 없으면 쓸 수 없음",
+          "fix": "기록이 2주치뿐일 때 쓰는 축약 점검 한 줄 추가"
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-pd-post-match",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "Reflect on what happened…",
+            "코치·부모·팀 동료와 이야기",
+            "Lauer 외 2015-06-04"
+          ]
+        },
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제12조"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "USTA 안내는 playerdevelopment.usta.com 저장본으로 읽음."
+      ],
+      "reviewedAt": "2026-12-30T18:21:08+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-30T18:21:08+09:00",
+  "postReviewEdits": []
+}

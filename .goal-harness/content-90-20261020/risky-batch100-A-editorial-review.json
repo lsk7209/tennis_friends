@@ -1,0 +1,390 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-30T18:20:06+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 모두 저장 사본(stored copy)으로 열람: LTA 백핸드(Matt Smith), USTA 슬라이스 팁(Karl Davies 2018-07-09), USTA 'Hitting the slice backhand', USTA 코트 포지셔닝(2018-07-02), USTA 경기 후 안내(2015-06-04), ITF 2026 Rules PDF(제4·12·29조, 부록 II). 미확인: 제29조의 세트 첫 게임·타이브레이크 휴식 없음 문장, 제29조(a) 시간 범위 문장, 부록 II 줄 패턴 원문, 경기 후 안내 작성자. 내부 링크 9개는 모두 part10에 본문이 있고 blog-unavailable.js에 없음.",
+  "scope": "/blog/tennis-backhand-defense-switch-beginner-checklist; /blog/tennis-backhand-defense-switch-common-mistakes; /blog/tennis-backhand-defense-switch-comparison-guide; /blog/tennis-backhand-defense-switch-equipment-setup; /blog/tennis-backhand-defense-switch-match-application",
+  "items": [
+    {
+      "route": "/blog/tennis-backhand-defense-switch-beginner-checklist",
+      "contentHash": "375a5e99183ff26901447d2d8f10b26542cd19fa611b9bc60323ccb15d34c47c",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA·USTA 문장을 정확히 옮기고 편집부 제안과 출처를 표에서 분리했습니다.",
+        "수비 전환 정의가 편집부 표현임을 밝혀 과장을 피했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "출처 대조는 맞으나 '다섯 단계' 묶음은 편집부 구성이어서 LTA 단계와 1:1이 아님을 요약에서 분명히 하지 않음",
+          "fix": "요약 첫 문장에 '편집부가 묶은 다섯 가지'로 표기"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "본문 표 전체",
+          "reason": "입문·실수·경기 적용 편이 LTA 옆돌기·타점, USTA high to level, 가운데 복귀의 같은 네 기준을 반복해 형제 글과 차별성이 약함",
+          "fix": "이 편에만 있는 상황 예시나 판단 장면을 한 가지 이상 더할 것"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "기록표",
+          "reason": "예/아니오 한 칸뿐이라 다음 연습으로 이어지는 행동 안내가 짧음",
+          "fix": "'아니오'일 때 다음 연습에서 볼 한 가지를 한 줄 추가"
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-tennis-backhand/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "준비 자세·비주로 쪽 옆돌기·무릎~허리 타점·몸 앞·두 손 권장·한 손은 익히는 데 오래 걸림·팔로스루"
+          ]
+        },
+        {
+          "id": "davies",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "high to low는 오해, high to level, 찍으면 네트, 네트 따라 미는 연습(2018-07-09)"
+          ]
+        },
+        {
+          "id": "pos",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "Ready, Rally and Recover: 매 샷 뒤 베이스라인 가운데 home base(2018-07-02, Rita Gladstone)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:20:06+09:00"
+    },
+    {
+      "route": "/blog/tennis-backhand-defense-switch-common-mistakes",
+      "contentHash": "b67c6a0761f9a56225c02ad8ef0d595312250fa0698b811560fcb7d55d5b5ee4",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 제12조와 USTA·LTA 기준을 정확히 인용했습니다.",
+        "실수 빈도 통계가 없다고 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "판단 실수 단락",
+          "reason": "제12조는 정확하나 '선에 걸릴 공을 받아 두는 게 규칙과 맞는 습관'은 규칙이 아니라 편집부 의견임을 표시했지만 규칙과 연결이 다소 강함",
+          "fix": "'규칙과 맞는' 대신 '선에 닿은 공은 인이라는 규칙을 생각하면'으로 완화"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "본문 표 전체",
+          "reason": "입문·실수·경기 적용 편이 LTA 옆돌기·타점, USTA high to level, 가운데 복귀의 같은 네 기준을 반복해 형제 글과 차별성이 약함",
+          "fix": "이 편에만 있는 상황 예시나 판단 장면을 한 가지 이상 더할 것"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "한 번에 하나만 고치기",
+          "reason": "고치는 방법이 표시·재확인뿐이라 실행 안내가 얇음",
+          "fix": "실수별 연습 예시 한 줄씩 추가"
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-tennis-backhand/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "준비 자세·비주로 쪽 옆돌기·무릎~허리 타점·몸 앞·두 손 권장·한 손은 익히는 데 오래 걸림·팔로스루"
+          ]
+        },
+        {
+          "id": "davies",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "high to low는 오해, high to level, 찍으면 네트, 네트 따라 미는 연습(2018-07-09)"
+          ]
+        },
+        {
+          "id": "pos",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "Ready, Rally and Recover: 매 샷 뒤 베이스라인 가운데 home base(2018-07-02, Rita Gladstone)"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "제4조→부록 II, 73.7cm/31.7cm, 줄 패턴, 제12조 선에 닿은 공, 제29조 25초·90초·120초"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:20:06+09:00"
+    },
+    {
+      "route": "/blog/tennis-backhand-defense-switch-comparison-guide",
+      "contentHash": "f02fdfcb219356f5909815b56934f6baa3a9706215675a5d126260ee2fdfa9c2",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 팔로스루·두 손 권장, USTA 네트 따라 미는 연습을 정확히 옮겼습니다.",
+        "출처가 말하지 않는 것을 '없음'으로 분명히 했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "비교표",
+          "reason": "수비 상황 비교가 '없음'으로 끝나 비교 글로서 깊이가 제한됨",
+          "fix": "두 방식을 기록으로 비교할 때 볼 기준을 한두 개 더 제시"
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목·FAQ",
+          "reason": "FAQ가 '슬라이스와 톱스핀'을 묻지만 표는 '평소 백핸드'로 비교해 용어가 어긋남",
+          "fix": "FAQ와 표의 용어를 하나로 통일"
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-tennis-backhand/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "준비 자세·비주로 쪽 옆돌기·무릎~허리 타점·몸 앞·두 손 권장·한 손은 익히는 데 오래 걸림·팔로스루"
+          ]
+        },
+        {
+          "id": "davies",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "high to low는 오해, high to level, 찍으면 네트, 네트 따라 미는 연습(2018-07-09)"
+          ]
+        },
+        {
+          "id": "pos",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "Ready, Rally and Recover: 매 샷 뒤 베이스라인 가운데 home base(2018-07-02, Rita Gladstone)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:20:06+09:00"
+    },
+    {
+      "route": "/blog/tennis-backhand-defense-switch-equipment-setup",
+      "contentHash": "53f7528b95aff31586bf59f10295355965f5fcf90ce0e9798ae4aef5ef856277",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 2026 부록 II 길이·너비를 정확히 인용했습니다.",
+        "근거 없는 그립·무게 주장을 삭제했다고 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "규칙상 라켓 조건",
+          "reason": "부록 II의 타구면 크기(39.4×29.2cm)를 빼고 줄 패턴만 적어 규격 요약이 불완전",
+          "fix": "타구면 길이 39.4cm·너비 29.2cm 한도도 함께 적기"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "장비 섹션",
+          "reason": "장비 글이지만 실제 점검 항목이 거의 동작 확인으로 대체됨",
+          "fix": "줄 상태·그립 마모 등 출처 없이도 확인 가능한 점검을 편집부 제안으로 표시해 추가"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "본문",
+          "reason": "형제 글의 LTA·USTA 기준 반복",
+          "fix": "장비 관점 고유 내용 보강"
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "제4조→부록 II, 73.7cm/31.7cm, 줄 패턴, 제12조 선에 닿은 공, 제29조 25초·90초·120초"
+          ]
+        },
+        {
+          "id": "lta",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-tennis-backhand/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "준비 자세·비주로 쪽 옆돌기·무릎~허리 타점·몸 앞·두 손 권장·한 손은 익히는 데 오래 걸림·팔로스루"
+          ]
+        },
+        {
+          "id": "davies",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "high to low는 오해, high to level, 찍으면 네트, 네트 따라 미는 연습(2018-07-09)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:20:06+09:00"
+    },
+    {
+      "route": "/blog/tennis-backhand-defense-switch-match-application",
+      "contentHash": "0fc5ac56454959249da730c0facd1c3ca2abd2e712ac7f259828ef3784bf5321",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 제29조 25초·90초를 정확히 적었습니다.",
+        "판단 신호가 편집부 제안이며 LTA 타점 기준을 뒤집어 쓴 것임을 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "규칙에서 확인할 것",
+          "reason": "'각 세트 첫 게임 뒤와 타이브레이크 중 쉬지 않고 코트를 바꿈'은 이번 검토에서 PDF 원문으로 직접 확인하지 못함",
+          "fix": "제29조 해당 문장을 원문 대조 후 유지"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "본문 표 전체",
+          "reason": "입문·실수·경기 적용 편이 LTA 옆돌기·타점, USTA high to level, 가운데 복귀의 같은 네 기준을 반복해 형제 글과 차별성이 약함",
+          "fix": "이 편에만 있는 상황 예시나 판단 장면을 한 가지 이상 더할 것"
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-tennis-backhand/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "준비 자세·비주로 쪽 옆돌기·무릎~허리 타점·몸 앞·두 손 권장·한 손은 익히는 데 오래 걸림·팔로스루"
+          ]
+        },
+        {
+          "id": "davies",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "high to low는 오해, high to level, 찍으면 네트, 네트 따라 미는 연습(2018-07-09)"
+          ]
+        },
+        {
+          "id": "pos",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "Ready, Rally and Recover: 매 샷 뒤 베이스라인 가운데 home base(2018-07-02, Rita Gladstone)"
+          ]
+        },
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "제4조→부록 II, 73.7cm/31.7cm, 줄 패턴, 제12조 선에 닿은 공, 제29조 25초·90초·120초"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:20:06+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-30T18:20:06+09:00",
+  "postReviewEdits": []
+}
