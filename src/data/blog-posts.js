@@ -1314,11 +1314,11 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-backhand-defense-switch-practice-routine",
-    title: "백핸드 수비 전환 감각을 만드는 20분 루틴",
-    excerpt:
-      "한 세션 안에서 백핸드 수비 전환 감각을 잡기 위한 20분 시간 배분과 단계별 훈련 구성입니다.",
+    title: "백핸드 수비 전환 20분 연습 구성: 스윙 길 → 높이 → 랠리 속 선택",
+    excerpt: "20분을 스윙 길 확인, 낮게 넘기기, 랠리 속 선택 세 구간으로 나눈 연습 구성입니다. 스윙 길 설명은 USTA의 Karl Davies 글, 시간 배분은 편집부 제안입니다.",
     category: "전술 가이드",
-    tags: ["백핸드", "수비", "전환", "슬라이스", "20분"],
+    tags: ["백핸드", "수비 전환", "연습 루틴", "슬라이스", "20분"],
+    updatedAt: "2026-12-30T18:22:25+09:00",
   },
   {
     id: "tennis-backhand-defense-switch-match-application",
@@ -1338,19 +1338,19 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-backhand-defense-switch-record-metrics",
-    title: "백핸드 수비 전환 성공률을 기록으로 확인하기",
-    excerpt:
-      "감각이 아니라 숫자로 백핸드 수비 전환 실력을 확인하기 위해 몇 주간 무엇을 기록하면 좋을지 정리했습니다.",
+    title: "백핸드 수비 전환 기록하기: 한 장면에 네 칸만 적는 주간 양식",
+    excerpt: "백핸드 수비 장면마다 공의 상황·고른 샷·결과·다음 공 네 칸만 적는 주간 기록 양식입니다. 기록 칸은 편집부 제안이고, 성공률 기준 숫자는 제시하지 않습니다.",
     category: "전술 가이드",
-    tags: ["백핸드", "수비", "전환", "슬라이스", "기록으로"],
+    tags: ["백핸드", "수비 전환", "기록", "주간 양식", "슬라이스"],
+    updatedAt: "2026-12-30T18:22:25+09:00",
   },
   {
     id: "tennis-backhand-defense-switch-partner-drill",
-    title: "파트너와 만드는 백핸드 수비 전환 압박 연습",
-    excerpt:
-      "파트너가 의도적으로 압박을 줘서 백핸드 수비 전환 판단력을 기르는 연습 방법을 소개합니다.",
+    title: "파트너와 하는 백핸드 수비 전환 연습: 보내는 사람·받는 사람 역할표",
+    excerpt: "파트너가 백핸드 쪽으로 깊거나 멀리 빠지는 공을 보내고, 받는 사람은 미리 정한 수비 샷으로 넘기는 3단계 연습입니다. 연습 이름은 USTA 슬라이스 글, 단계 구성은 편집부 제안입니다.",
     category: "전술 가이드",
-    tags: ["백핸드", "수비", "전환", "슬라이스", "파트너와"],
+    tags: ["백핸드", "수비 전환", "파트너 연습", "슬라이스", "드릴"],
+    updatedAt: "2026-12-30T18:22:25+09:00",
   },
   {
     id: "tennis-backhand-defense-switch-equipment-setup",
@@ -1362,19 +1362,19 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-backhand-defense-switch-pressure-situation",
-    title: "압박 포인트에서 백핸드 수비 전환을 선택하는 기준",
-    excerpt:
-      "브레이크포인트 등 점수가 걸린 순간에 무리한 공격 대신 백핸드 수비 전환을 선택하는 판단 기준을 정리했습니다.",
+    title: "점수가 걸린 포인트의 백핸드 수비 전환: 경기 전에 정하는 기본 선택표",
+    excerpt: "브레이크포인트·듀스처럼 점수가 걸린 순간에 백핸드로 밀렸을 때의 기본 선택을 경기 전에 정해 두는 표와, ITF 규칙 제29조의 포인트 사이 시간 안에서 확인하는 순서입니다.",
     category: "전술 가이드",
-    tags: ["백핸드", "수비", "전환", "슬라이스", "긴장되는"],
+    tags: ["백핸드", "수비 전환", "브레이크포인트", "ITF 규칙", "경기 전 계획"],
+    updatedAt: "2026-12-30T18:15:46+09:00",
   },
   {
     id: "tennis-backhand-defense-switch-monthly-review",
-    title: "한 달 뒤 백핸드 수비 전환 훈련 점검하기",
-    excerpt:
-      "한 달간의 백핸드 수비 전환 연습을 돌아보고 다음 달 목표를 어떻게 새로 잡을지 정리했습니다.",
+    title: "백핸드 수비 전환 월간 점검: 공의 상황·선택·결과로 나눠 보는 네 줄",
+    excerpt: "한 달 치 백핸드 수비 장면을 ‘어떤 공이었나·무엇을 골랐나·다음 공은 어땠나’로 나눠 30분 안에 돌아봅니다. 돌아보기 순서는 USTA 경기 후 안내 기준입니다.",
     category: "전술 가이드",
-    tags: ["백핸드", "수비", "전환", "슬라이스", "한"],
+    tags: ["백핸드", "수비 전환", "월간 점검", "기록 돌아보기", "USTA"],
+    updatedAt: "2026-12-30T18:22:25+09:00",
   },
   {
     id: "tennis-volley-first-step-beginner-checklist",

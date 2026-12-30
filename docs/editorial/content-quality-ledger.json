@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:22:47.390Z",
+  "updatedAt": "2026-12-30T09:26:20.206Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -60049,9 +60049,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 100 fix author (executor); Risky batch 100 fix authors (executor)",
+      "readerQuestion": "한 달 동안 백핸드 수비 전환을 연습한 뒤 무엇을 돌아보고 다음 달 목표를 어떻게 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "93f5dfac4e3effb957a4a2126dc2fc23cc2e688d38ce48a91a5d2f265d7d7945",
@@ -60061,18 +60061,54 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "262f165d9adce04758ab962f4db863926a69af911fa5b33561a3ce4bd9bf6ffe",
-        "scores": {},
-        "score": null,
+        "contentHash": "545e85e26fd1109454eff7a734f960d9cdf6be0e402376c257ffc584734a6047",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "바이라인 'By Dr. Larry Lauer & USTA Player Development Coaches'(2015-06-04), 'Reflect on what happened and understand why it happened', 코치·부모·동료와 이야기, 저녁에 다음 날 계획을 코치와 이야기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "Karl Davies(USTA 내셔널 캠퍼스, 2018-07-09): high to low는 'common misconception', 찍는 동작이면 네트, 권장 경로 high to level, 네트 따라 미는 연습"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "작성자·날짜 없음, 'it helps you change the rhythm and hit low shots to your opponent', 드릴 이름 3개, 본문에 방법 설명 없음(영상은 쿠키 문제로 미열람)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:29:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-B-editorial-review.json",
+        "contentHash": "545e85e26fd1109454eff7a734f960d9cdf6be0e402376c257ffc584734a6047"
       },
       "checks": [],
       "deployment": {
@@ -60086,7 +60122,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -60099,9 +60135,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 100 fix author (executor); Risky batch 100 fix authors (executor)",
+      "readerQuestion": "파트너와 둘이서 백핸드 수비 전환을 어떻게 연습하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "6361a5b6b8236972641d9cdf2755f123e59e43f6dc3210287dad8d41bd543f4e",
@@ -60111,18 +60147,45 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "77d2814bd2efc418877c7066894107db95c97ac4ec2a9a45b38e88e8ba9eedec",
-        "scores": {},
-        "score": null,
+        "contentHash": "c4e3dfa755b766be15619249173a49629df73e325b6537e6f22db481ac4da0c7",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "작성자·날짜 없음, 'it helps you change the rhythm and hit low shots to your opponent', 드릴 이름 3개, 본문에 방법 설명 없음(영상은 쿠키 문제로 미열람)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "Karl Davies(USTA 내셔널 캠퍼스, 2018-07-09): high to low는 'common misconception', 찍는 동작이면 네트, 권장 경로 high to level, 네트 따라 미는 연습"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:29:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-B-editorial-review.json",
+        "contentHash": "c4e3dfa755b766be15619249173a49629df73e325b6537e6f22db481ac4da0c7"
       },
       "checks": [],
       "deployment": {
@@ -60136,7 +60199,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -60149,9 +60212,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 100 fix author (executor); Risky batch 100 fix authors (executor)",
+      "readerQuestion": "혼자 또는 짧은 시간에 백핸드 수비 전환 연습을 어떻게 나눠 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "5a9ef65ab0bec6e2bc36a7ed7e27e0e614af9f9ef835ef59e410d7555ba96f88",
@@ -60161,18 +60224,45 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3e00fc87cc6f72e67c687638bffb464a9467598e692edce9b21024e973da70c3",
-        "scores": {},
-        "score": null,
+        "contentHash": "225ed714b35f623d352d1e771efdc7a66b2b64fa22d6cf73ae085cdf766bb033",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "Karl Davies(USTA 내셔널 캠퍼스, 2018-07-09): high to low는 'common misconception', 찍는 동작이면 네트, 권장 경로 high to level, 네트 따라 미는 연습"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "작성자·날짜 없음, 'it helps you change the rhythm and hit low shots to your opponent', 드릴 이름 3개, 본문에 방법 설명 없음(영상은 쿠키 문제로 미열람)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:29:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-B-editorial-review.json",
+        "contentHash": "225ed714b35f623d352d1e771efdc7a66b2b64fa22d6cf73ae085cdf766bb033"
       },
       "checks": [],
       "deployment": {
@@ -60186,7 +60276,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -60199,9 +60289,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 100 author B (executor); Risky batch 100 fix authors (executor)",
+      "readerQuestion": "브레이크포인트처럼 점수가 걸린 순간에 백핸드 수비로 바꿀지 어떻게 미리 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "63b090376394d16d5759ffa9e50df7bb4565d1c5a72b3b981d52e42e84d26a45",
@@ -60211,18 +60301,45 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7aa757d39fe4449b2f44e4427e4743909b08af14d89a9d9b4b6c3e57678da319",
-        "scores": {},
-        "score": null,
+        "contentHash": "243f3bb7a7828de0279476a016877604606db83aa1235c611406ca3fd85a5655",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "제4조→부록 II, 73.7cm/31.7cm, 줄 패턴, 제12조 선에 닿은 공, 제29조 25초·90초·120초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "리듬 바꾸기·낮은 공 인용, 드릴 이름 3개, 방법 설명 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:29:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-B-editorial-review.json",
+        "contentHash": "243f3bb7a7828de0279476a016877604606db83aa1235c611406ca3fd85a5655"
       },
       "checks": [],
       "deployment": {
@@ -60236,7 +60353,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -60249,9 +60366,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 100 fix author (executor); Risky batch 100 fix authors (executor)",
+      "readerQuestion": "백핸드 수비 전환을 감각이 아니라 기록으로 확인하려면 무엇을 적나요?",
       "differentiation": null,
       "before": {
         "contentHash": "944e44365faaf8d1b1db60702e950376ccc960173857104a6e29ef3eb628ccbb",
@@ -60261,18 +60378,45 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "599b2419872e2332a1655475cf75ef97602bfef8152a974f90edfb06f8639578",
-        "scores": {},
-        "score": null,
+        "contentHash": "2ab66f17f3086b79ed6ed741b10fdaa87cc73a58dbe42debf2c45dafb561ca90",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 99,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "바이라인 'By Dr. Larry Lauer & USTA Player Development Coaches'(2015-06-04), 'Reflect on what happened and understand why it happened', 코치·부모·동료와 이야기, 저녁에 다음 날 계획을 코치와 이야기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "Karl Davies(USTA 내셔널 캠퍼스, 2018-07-09): high to low는 'common misconception', 찍는 동작이면 네트, 권장 경로 high to level, 네트 따라 미는 연습"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:29:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-B-editorial-review.json",
+        "contentHash": "2ab66f17f3086b79ed6ed741b10fdaa87cc73a58dbe42debf2c45dafb561ca90"
       },
       "checks": [],
       "deployment": {
@@ -60286,7 +60430,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
