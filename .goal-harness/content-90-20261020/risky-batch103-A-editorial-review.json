@@ -1,0 +1,179 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-30T18:37:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 확인: ITF 2026 Rules PDF(저장본, 2026-12-29 18:36 UTC; 제12조, 제24조 b·e·f·g·h·i·사례 6, 제25조 b, 제26조, 제29조 a), Tennis Australia 용어집(저장본, 2026-12-30 05:12 UTC; smash·lob·split step·volley), USTA 'Tips for mastering the overhead'(라이브로 보임, 저장본 표기 없음; 원문 문구 두 개 일치 확인, 날짜 없음, 끝 소개에 벤 자이저 표기), USTA 'Two tips for a successful overhead'(저장본, 2026-12-29 14:00 UTC; 2020-02-20, 팁은 영상에만). 내부 링크는 blog-unavailable.js와 대조(해당 없음), /blog/tennis-overhead-smash-guide 본문 존재 확인(part2.ts). 시간 제한으로 blog-posts.js의 제목·요약은 직접 대조하지 못해 각 항목 intent에서 1점 감점.",
+  "scope": "/blog/tennis-overhead-smash-setup-comparison-guide; /blog/tennis-overhead-smash-setup-match-application",
+  "items": [
+    {
+      "route": "/blog/tennis-overhead-smash-setup-comparison-guide",
+      "contentHash": "78f538bf46ff5148c7beef28c141c0b84f7c4da7c67bf710fdccf1ea15fbd7f6",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "세 가지 대응을 규칙 칸과 편집부 칸으로 나눠 비교해 형제 글과 뚜렷이 구분됩니다.",
+        "제24조 b항(두 번 바운드 전)·h항·g항 설명이 ITF 원문과 일치합니다.",
+        "발리 정의가 Tennis Australia 용어집과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "FAQ에서 발리 정의를 인용했지만 참고 자료 괄호에는 '스매시·로브·스플릿 스텝 정의'로만 적혀 있습니다.",
+          "fix": "괄호에 '발리' 정의를 넣고 쓰지 않은 스플릿 스텝은 빼세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "내 위치별 선택 예시",
+          "reason": "서비스 라인 근처 '상황 따라 둘 중 선택'은 판단 신호가 모호합니다.",
+          "fix": "공 높이·옆으로 선 자세 가능 여부 같은 구체 신호 하나를 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 정의 문단·끝 '자료 확인 기준일' 문단",
+          "reason": "시리즈 형제 글과 같은 정의/코치 설명 문단과 면책 문단이 글자 그대로 반복되어 글마다 고유한 분량이 줄어듭니다.",
+          "fix": "공통 문단은 한두 문장으로 줄이고 이 편 주제에 맞는 고유 설명으로 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'편집부 제안' 괄호와 '확인하지 못했습니다' 문구가 과도하게 반복되어 읽기 흐름이 끊깁니다.",
+          "fix": "표 캡션에 한 번 밝히고 문장마다의 반복 표기는 줄이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "메타데이터(blog-posts.js 제목·요약)",
+          "reason": "검토자가 시간 안에 blog-posts.js의 이 글 제목·요약을 직접 대조하지 못해 검색 의도 일치를 완전히 확인하지 못했습니다.",
+          "fix": "제목·요약이 본문 주제와 일치하는지 다음 검토에서 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "제24조 b·g·h항 일치"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "스매시·로브·발리 정의 일치"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:37:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-overhead-smash-setup-match-application",
+      "contentHash": "303e3038498333f49804844f32fad0938c37ca55cf09d8978afe61fda9fea8c6",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제29조 a항 25초, 제26조 의도적 방해, 제24조 g·h항 설명이 ITF 원문과 일치합니다.",
+        "경기 전 한 줄 메모처럼 바로 쓸 수 있는 형식을 제공합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "판단표 '단식, 내가 네트 앞' 행",
+          "reason": "'공 밑에 제때 가면 스매시, 아니면 바운드 대기'에 제24조 b·h항을 근거로 붙였지만 두 조항은 판단 자체가 아니라 실점 조건이라 근거 연결이 느슨합니다.",
+          "fix": "'바운드 후 쳐도 됨(제24조 b항: 두 번 바운드 전)'처럼 조항이 뒷받침하는 부분만 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "복식 행",
+          "reason": "복식 역할 약속은 공식 규칙 없음으로 표시되었고 코칭 출처도 없습니다.",
+          "fix": "가능하면 USTA/LTA 복식 코칭 자료를 인용하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "FAQ '스매시 전에 시간을 더 써도 되나요?'",
+          "reason": "'포인트 중에는 아닙니다'가 무엇을 뜻하는지 모호합니다.",
+          "fix": "'25초는 포인트 사이 시간이며, 포인트 중에는 시간 규칙과 별개로 공이 오는 대로 쳐야 합니다'처럼 풀어 쓰세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 정의 문단·끝 '자료 확인 기준일' 문단",
+          "reason": "시리즈 형제 글과 같은 정의/코치 설명 문단과 면책 문단이 글자 그대로 반복되어 글마다 고유한 분량이 줄어듭니다.",
+          "fix": "공통 문단은 한두 문장으로 줄이고 이 편 주제에 맞는 고유 설명으로 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'편집부 제안' 괄호와 '확인하지 못했습니다' 문구가 과도하게 반복되어 읽기 흐름이 끊깁니다.",
+          "fix": "표 캡션에 한 번 밝히고 문장마다의 반복 표기는 줄이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "메타데이터(blog-posts.js 제목·요약)",
+          "reason": "검토자가 시간 안에 blog-posts.js의 이 글 제목·요약을 직접 대조하지 못해 검색 의도 일치를 완전히 확인하지 못했습니다.",
+          "fix": "제목·요약이 본문 주제와 일치하는지 다음 검토에서 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "제29조 a항 25초",
+            "제26조 의도적 방해 시 방해받은 선수 득점",
+            "제24조 b·g·h항"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "스매시·로브 정의 일치"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:37:00+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-30T18:37:00+09:00",
+  "postReviewEdits": []
+}

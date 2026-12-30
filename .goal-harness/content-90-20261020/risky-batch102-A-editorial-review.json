@@ -1,0 +1,531 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-30T18:36:18+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 열람: ITF 2026 Rules PDF(도구가 2026-12-29 저장본 반환; 제14·15·24·26·29조 확인), USTA Zaiser 2019(2026-12-14 저장본; 본문 팁 1개, 영상은 열지 못함), LTA Matt Smith 신호 글(2026-12-27 저장본), LTA Louis Cayer 문답(저장본 표시 없음=라이브로 봄). 이 시리즈 본문에는 제29조 인용이 없었음. A 편 표 마크업(caption/scope)은 텍스트 추출로만 확인해 세부 대비는 미확인. 건강 문장에 대응하는 NHS 등 공식 출처는 페이지에 없어 대조 불가.",
+  "scope": "/blog/tennis-doubles-poach-timing-beginner-checklist; /blog/tennis-doubles-poach-timing-common-mistakes; /blog/tennis-doubles-poach-timing-comparison-guide; /blog/tennis-doubles-poach-timing-equipment-setup; /blog/tennis-doubles-poach-timing-match-application",
+  "items": [
+    {
+      "route": "/blog/tennis-doubles-poach-timing-beginner-checklist",
+      "contentHash": "ccfd0fc1d36f5c23d77b80595d2f698758e55dfcb08be30898235142bcf476cf",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA Matt Smith의 두 신호(펼친 손=가로지르기, 주먹=제자리)와 세 위치를 원문대로 옮겼습니다.",
+        "USTA 영상 내용을 확인하지 못했다고 밝혀 출처 범위를 넘지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘규칙’ 문단: 제14조·제15조",
+          "reason": "‘게임마다 정해진 순서’라고 썼지만 ITF 제14·15조는 세트 첫 게임에 정한 순서를 세트 끝까지 교대로 유지하라고 정합니다(리시브는 포인트마다 교대). 결론(랠리 중 이동이 순서를 바꾸지 않음)은 맞습니다.",
+          "fix": "‘세트 첫 게임에 정한 서브·리시브 순서를 세트 끝까지 지킨다’로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "‘몸이 불편할 때’",
+          "reason": "‘통증이 계속되거나 심하면 의사나 물리치료사와 상의’ 문장은 위험 신호 목록을 좁히거나 넓히지 않고 응급 안내도 아니지만, 인용한 공식 건강 출처가 없는 일반 문장입니다.",
+          "fix": "NHS 등 공식 페이지를 붙여 그 의미대로 쓰거나, 의료 판단 없이 ‘통증이 있으면 연습을 멈추세요’ 수준으로 줄이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "같은 시리즈 형제 글로 가는 내부 링크가 하나도 없어 다음 단계로 이어지기 어렵습니다(B 편들은 링크가 있음).",
+          "fix": "관련 편(예: 파트너 드릴, 기록법)으로 1~2개 내부 링크를 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체(신호·위치·USTA·제24조·제14/15조·제26조 문단)",
+          "reason": "시리즈 A 다섯 편이 같은 문단 6개 안팎을 글자 그대로 공유합니다. 표와 FAQ만 달라 형제 글 사이 차별성이 약하고 대량 생성 콘텐츠로 보일 위험이 있습니다.",
+          "fix": "각 편의 주제(입문·실수·실전·비교·준비)에 맞게 공통 문단을 한 줄 요약+형제 글 링크로 줄이고 그 편만의 예시를 늘리세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘자료 확인’ 마무리 문단·반복 문단",
+          "reason": "같은 상투 문단이 반복돼 읽는 흐름이 단조롭습니다.",
+          "fix": "반복 문단을 줄이고 주제별 문장으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "도입부",
+          "reason": "검색 의도(이 편 고유 질문)에 대한 답이 표 한 개에 몰려 있고 나머지는 시리즈 공통 내용입니다.",
+          "fix": "도입 직후 이 편만의 핵심 답을 2~3문장으로 먼저 주세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-smith-signals",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "네트 쪽 서버 파트너가 신호, 첫 신호 서브 방향, 둘째 신호 펼친 손=가로지르기·주먹=제자리",
+            "말로 전술을 정하지 않을 때 신호 사용",
+            "공격 시 네트 쪽, 중립 시 서비스 박스 가운데, 수비 시 서비스 라인 가까이",
+            "파트너가 밀려나면 가운데로, 가로지르는 척으로 상대가 무리하게 치게 함"
+          ]
+        },
+        {
+          "id": "usta-zaiser-2019",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-game--poaching-in-doubles.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus, 2019-12-06",
+            "상대가 어디서 치는지 보고 네트에서 공격할 때를 정함(본문 유일한 글 팁, 나머지는 영상)"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "제14조 서브 순서(세트 단위 교대)",
+            "제15조 리시브 순서·리턴 뒤 어느 선수든 칠 수 있음",
+            "제24조(g) 네트·상대 코트 접촉 실점, (l) 복식 두 선수 모두 접촉 실점",
+            "제26조 고의 방해=포인트, 비고의·통제 밖(영구 시설물 제외)=렛"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 없음(blog-unavailable.js 대상 링크 없음). 표 caption·scope 확인: OK. highlight의 ‘신호로 약속하는 움직임(LTA)’은 LTA가 ‘말로 정하지 않을 때 신호’라고 한 것을 다소 일반화했으나 본문에서 정확히 풀어 써 감점하지 않음."
+      ],
+      "reviewedAt": "2026-12-30T18:36:18+09:00"
+    },
+    {
+      "route": "/blog/tennis-doubles-poach-timing-common-mistakes",
+      "contentHash": "2be3decbd8006d873750e7f388cdf4045291cac2331c7b2ae173ea6972461b78",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "실수 목록이 통계가 아닌 편집부 관찰임을 밝혔습니다.",
+        "페이크 동작과 제26조의 관계를 단정하지 않고 심판 판단으로 넘겨 규칙을 과장하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘규칙’ 문단: 제14조·제15조",
+          "reason": "‘게임마다 정해진 순서’라고 썼지만 ITF 제14·15조는 세트 첫 게임에 정한 순서를 세트 끝까지 교대로 유지하라고 정합니다(리시브는 포인트마다 교대). 결론(랠리 중 이동이 순서를 바꾸지 않음)은 맞습니다.",
+          "fix": "‘세트 첫 게임에 정한 서브·리시브 순서를 세트 끝까지 지킨다’로 고치세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "실수 표 ‘파트너 쪽이 빔’ 행",
+          "reason": "근거 칸에 ‘LTA: 신호가 있어야 서버가 움직임을 압니다’라고 썼지만 LTA 글에 그런 문장은 없습니다(편집부 추론).",
+          "fix": "근거 칸을 ‘LTA: 둘째 신호로 가로지를지 알림’으로 바꾸고 추론은 편집부 표시로 옮기세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "‘통증이 생겼다면’",
+          "reason": "‘통증이 계속되거나 심하면 의사나 물리치료사와 상의’ 문장은 위험 신호 목록을 좁히거나 넓히지 않고 응급 안내도 아니지만, 인용한 공식 건강 출처가 없는 일반 문장입니다.",
+          "fix": "NHS 등 공식 페이지를 붙여 그 의미대로 쓰거나, 의료 판단 없이 ‘통증이 있으면 연습을 멈추세요’ 수준으로 줄이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "같은 시리즈 형제 글로 가는 내부 링크가 하나도 없어 다음 단계로 이어지기 어렵습니다(B 편들은 링크가 있음).",
+          "fix": "관련 편(예: 파트너 드릴, 기록법)으로 1~2개 내부 링크를 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체(신호·위치·USTA·제24조·제14/15조·제26조 문단)",
+          "reason": "시리즈 A 다섯 편이 같은 문단 6개 안팎을 글자 그대로 공유합니다. 표와 FAQ만 달라 형제 글 사이 차별성이 약하고 대량 생성 콘텐츠로 보일 위험이 있습니다.",
+          "fix": "각 편의 주제(입문·실수·실전·비교·준비)에 맞게 공통 문단을 한 줄 요약+형제 글 링크로 줄이고 그 편만의 예시를 늘리세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘자료 확인’ 마무리 문단·반복 문단",
+          "reason": "같은 상투 문단이 반복돼 읽는 흐름이 단조롭습니다.",
+          "fix": "반복 문단을 줄이고 주제별 문장으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "도입부",
+          "reason": "검색 의도(이 편 고유 질문)에 대한 답이 표 한 개에 몰려 있고 나머지는 시리즈 공통 내용입니다.",
+          "fix": "도입 직후 이 편만의 핵심 답을 2~3문장으로 먼저 주세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-smith-signals",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "네트 쪽 서버 파트너가 신호, 첫 신호 서브 방향, 둘째 신호 펼친 손=가로지르기·주먹=제자리",
+            "말로 전술을 정하지 않을 때 신호 사용",
+            "공격 시 네트 쪽, 중립 시 서비스 박스 가운데, 수비 시 서비스 라인 가까이",
+            "파트너가 밀려나면 가운데로, 가로지르는 척으로 상대가 무리하게 치게 함"
+          ]
+        },
+        {
+          "id": "usta-zaiser-2019",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-game--poaching-in-doubles.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus, 2019-12-06",
+            "상대가 어디서 치는지 보고 네트에서 공격할 때를 정함(본문 유일한 글 팁, 나머지는 영상)"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "제14조 서브 순서(세트 단위 교대)",
+            "제15조 리시브 순서·리턴 뒤 어느 선수든 칠 수 있음",
+            "제24조(g) 네트·상대 코트 접촉 실점, (l) 복식 두 선수 모두 접촉 실점",
+            "제26조 고의 방해=포인트, 비고의·통제 밖(영구 시설물 제외)=렛"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 없음(blog-unavailable.js 대상 링크 없음). 표 caption·scope 확인: OK."
+      ],
+      "reviewedAt": "2026-12-30T18:36:18+09:00"
+    },
+    {
+      "route": "/blog/tennis-doubles-poach-timing-comparison-guide",
+      "contentHash": "07d23e7a9e75448b00854ce465c0730cce243d65bd0ecc4df8badbe9bfa9f675",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "가로지르기·제자리·페이크를 LTA 신호 체계 안에서 비교해 표가 명확합니다.",
+        "빈도에 대한 정답이 자료에 없다고 정직하게 밝힙니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘규칙’ 문단: 제14조·제15조",
+          "reason": "‘게임마다 정해진 순서’라고 썼지만 ITF 제14·15조는 세트 첫 게임에 정한 순서를 세트 끝까지 교대로 유지하라고 정합니다(리시브는 포인트마다 교대). 결론(랠리 중 이동이 순서를 바꾸지 않음)은 맞습니다.",
+          "fix": "‘세트 첫 게임에 정한 서브·리시브 순서를 세트 끝까지 지킨다’로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "‘통증이 생겼다면’",
+          "reason": "‘통증이 계속되거나 심하면 의사나 물리치료사와 상의’ 문장은 위험 신호 목록을 좁히거나 넓히지 않고 응급 안내도 아니지만, 인용한 공식 건강 출처가 없는 일반 문장입니다.",
+          "fix": "NHS 등 공식 페이지를 붙여 그 의미대로 쓰거나, 의료 판단 없이 ‘통증이 있으면 연습을 멈추세요’ 수준으로 줄이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "같은 시리즈 형제 글로 가는 내부 링크가 하나도 없어 다음 단계로 이어지기 어렵습니다(B 편들은 링크가 있음).",
+          "fix": "관련 편(예: 파트너 드릴, 기록법)으로 1~2개 내부 링크를 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체(신호·위치·USTA·제24조·제14/15조·제26조 문단)",
+          "reason": "시리즈 A 다섯 편이 같은 문단 6개 안팎을 글자 그대로 공유합니다. 표와 FAQ만 달라 형제 글 사이 차별성이 약하고 대량 생성 콘텐츠로 보일 위험이 있습니다.",
+          "fix": "각 편의 주제(입문·실수·실전·비교·준비)에 맞게 공통 문단을 한 줄 요약+형제 글 링크로 줄이고 그 편만의 예시를 늘리세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘자료 확인’ 마무리 문단·반복 문단",
+          "reason": "같은 상투 문단이 반복돼 읽는 흐름이 단조롭습니다.",
+          "fix": "반복 문단을 줄이고 주제별 문장으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "도입부",
+          "reason": "검색 의도(이 편 고유 질문)에 대한 답이 표 한 개에 몰려 있고 나머지는 시리즈 공통 내용입니다.",
+          "fix": "도입 직후 이 편만의 핵심 답을 2~3문장으로 먼저 주세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-smith-signals",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "네트 쪽 서버 파트너가 신호, 첫 신호 서브 방향, 둘째 신호 펼친 손=가로지르기·주먹=제자리",
+            "말로 전술을 정하지 않을 때 신호 사용",
+            "공격 시 네트 쪽, 중립 시 서비스 박스 가운데, 수비 시 서비스 라인 가까이",
+            "파트너가 밀려나면 가운데로, 가로지르는 척으로 상대가 무리하게 치게 함"
+          ]
+        },
+        {
+          "id": "usta-zaiser-2019",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-game--poaching-in-doubles.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus, 2019-12-06",
+            "상대가 어디서 치는지 보고 네트에서 공격할 때를 정함(본문 유일한 글 팁, 나머지는 영상)"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "제14조 서브 순서(세트 단위 교대)",
+            "제15조 리시브 순서·리턴 뒤 어느 선수든 칠 수 있음",
+            "제24조(g) 네트·상대 코트 접촉 실점, (l) 복식 두 선수 모두 접촉 실점",
+            "제26조 고의 방해=포인트, 비고의·통제 밖(영구 시설물 제외)=렛"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 없음(blog-unavailable.js 대상 링크 없음). 표 caption·scope 확인: OK."
+      ],
+      "reviewedAt": "2026-12-30T18:36:18+09:00"
+    },
+    {
+      "route": "/blog/tennis-doubles-poach-timing-equipment-setup",
+      "contentHash": "fcaf7b7e1a5835e4a1bea03c5d471a83acaf1d87cb937c3b2e6adafe07ba41a6",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "장비 효과를 뒷받침하는 자료가 없다고 밝히고 근거 없는 장비 추천을 하지 않습니다.",
+        "제24조(입거나 든 물건의 네트 접촉)를 준비물 점검으로 연결했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "‘안전하게 연습하기’",
+          "reason": "‘통증이 계속되거나 심하면 의사나 물리치료사와 상의’ 문장은 위험 신호 목록을 좁히거나 넓히지 않고 응급 안내도 아니지만, 인용한 공식 건강 출처가 없는 일반 문장입니다.",
+          "fix": "NHS 등 공식 페이지를 붙여 그 의미대로 쓰거나, 의료 판단 없이 ‘통증이 있으면 연습을 멈추세요’ 수준으로 줄이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "같은 시리즈 형제 글로 가는 내부 링크가 하나도 없어 다음 단계로 이어지기 어렵습니다(B 편들은 링크가 있음).",
+          "fix": "관련 편(예: 파트너 드릴, 기록법)으로 1~2개 내부 링크를 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체(신호·위치·USTA·제24조·제14/15조·제26조 문단)",
+          "reason": "시리즈 A 다섯 편이 같은 문단 6개 안팎을 글자 그대로 공유합니다. 표와 FAQ만 달라 형제 글 사이 차별성이 약하고 대량 생성 콘텐츠로 보일 위험이 있습니다.",
+          "fix": "각 편의 주제(입문·실수·실전·비교·준비)에 맞게 공통 문단을 한 줄 요약+형제 글 링크로 줄이고 그 편만의 예시를 늘리세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘자료 확인’ 마무리 문단·반복 문단",
+          "reason": "같은 상투 문단이 반복돼 읽는 흐름이 단조롭습니다.",
+          "fix": "반복 문단을 줄이고 주제별 문장으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "도입부",
+          "reason": "검색 의도(이 편 고유 질문)에 대한 답이 표 한 개에 몰려 있고 나머지는 시리즈 공통 내용입니다.",
+          "fix": "도입 직후 이 편만의 핵심 답을 2~3문장으로 먼저 주세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-smith-signals",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "네트 쪽 서버 파트너가 신호, 첫 신호 서브 방향, 둘째 신호 펼친 손=가로지르기·주먹=제자리",
+            "말로 전술을 정하지 않을 때 신호 사용",
+            "공격 시 네트 쪽, 중립 시 서비스 박스 가운데, 수비 시 서비스 라인 가까이",
+            "파트너가 밀려나면 가운데로, 가로지르는 척으로 상대가 무리하게 치게 함"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "제14조 서브 순서(세트 단위 교대)",
+            "제15조 리시브 순서·리턴 뒤 어느 선수든 칠 수 있음",
+            "제24조(g) 네트·상대 코트 접촉 실점, (l) 복식 두 선수 모두 접촉 실점",
+            "제26조 고의 방해=포인트, 비고의·통제 밖(영구 시설물 제외)=렛"
+          ]
+        },
+        {
+          "id": "usta-zaiser-2019",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-game--poaching-in-doubles.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus, 2019-12-06",
+            "상대가 어디서 치는지 보고 네트에서 공격할 때를 정함(본문 유일한 글 팁, 나머지는 영상)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 없음(blog-unavailable.js 대상 링크 없음). 표 caption·scope 확인: OK. 제14·15조 문단 없음."
+      ],
+      "reviewedAt": "2026-12-30T18:36:18+09:00"
+    },
+    {
+      "route": "/blog/tennis-doubles-poach-timing-match-application",
+      "contentHash": "b3d74479b5c68852c40fe1b4d3b2fabae59b3c8021dae9ce9d8f5894f4cf47c7",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "한 포인트를 시간 순서 다섯 단계로 나눠 실전에서 쓰기 좋습니다.",
+        "노애드·매치 타이브레이크 등 대회 요강 확인을 안내합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘규칙’ 문단: 제14조·제15조",
+          "reason": "‘게임마다 정해진 순서’라고 썼지만 ITF 제14·15조는 세트 첫 게임에 정한 순서를 세트 끝까지 교대로 유지하라고 정합니다(리시브는 포인트마다 교대). 결론(랠리 중 이동이 순서를 바꾸지 않음)은 맞습니다.",
+          "fix": "‘세트 첫 게임에 정한 서브·리시브 순서를 세트 끝까지 지킨다’로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "‘몸이 불편할 때’",
+          "reason": "‘통증이 계속되거나 심하면 의사나 물리치료사와 상의’ 문장은 위험 신호 목록을 좁히거나 넓히지 않고 응급 안내도 아니지만, 인용한 공식 건강 출처가 없는 일반 문장입니다.",
+          "fix": "NHS 등 공식 페이지를 붙여 그 의미대로 쓰거나, 의료 판단 없이 ‘통증이 있으면 연습을 멈추세요’ 수준으로 줄이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "같은 시리즈 형제 글로 가는 내부 링크가 하나도 없어 다음 단계로 이어지기 어렵습니다(B 편들은 링크가 있음).",
+          "fix": "관련 편(예: 파트너 드릴, 기록법)으로 1~2개 내부 링크를 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체(신호·위치·USTA·제24조·제14/15조·제26조 문단)",
+          "reason": "시리즈 A 다섯 편이 같은 문단 6개 안팎을 글자 그대로 공유합니다. 표와 FAQ만 달라 형제 글 사이 차별성이 약하고 대량 생성 콘텐츠로 보일 위험이 있습니다.",
+          "fix": "각 편의 주제(입문·실수·실전·비교·준비)에 맞게 공통 문단을 한 줄 요약+형제 글 링크로 줄이고 그 편만의 예시를 늘리세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘자료 확인’ 마무리 문단·반복 문단",
+          "reason": "같은 상투 문단이 반복돼 읽는 흐름이 단조롭습니다.",
+          "fix": "반복 문단을 줄이고 주제별 문장으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "도입부",
+          "reason": "검색 의도(이 편 고유 질문)에 대한 답이 표 한 개에 몰려 있고 나머지는 시리즈 공통 내용입니다.",
+          "fix": "도입 직후 이 편만의 핵심 답을 2~3문장으로 먼저 주세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-smith-signals",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "네트 쪽 서버 파트너가 신호, 첫 신호 서브 방향, 둘째 신호 펼친 손=가로지르기·주먹=제자리",
+            "말로 전술을 정하지 않을 때 신호 사용",
+            "공격 시 네트 쪽, 중립 시 서비스 박스 가운데, 수비 시 서비스 라인 가까이",
+            "파트너가 밀려나면 가운데로, 가로지르는 척으로 상대가 무리하게 치게 함"
+          ]
+        },
+        {
+          "id": "usta-zaiser-2019",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-game--poaching-in-doubles.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus, 2019-12-06",
+            "상대가 어디서 치는지 보고 네트에서 공격할 때를 정함(본문 유일한 글 팁, 나머지는 영상)"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "제14조 서브 순서(세트 단위 교대)",
+            "제15조 리시브 순서·리턴 뒤 어느 선수든 칠 수 있음",
+            "제24조(g) 네트·상대 코트 접촉 실점, (l) 복식 두 선수 모두 접촉 실점",
+            "제26조 고의 방해=포인트, 비고의·통제 밖(영구 시설물 제외)=렛"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 없음(blog-unavailable.js 대상 링크 없음). 표 caption·scope 확인: OK."
+      ],
+      "reviewedAt": "2026-12-30T18:36:18+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-30T18:36:18+09:00",
+  "postReviewEdits": []
+}

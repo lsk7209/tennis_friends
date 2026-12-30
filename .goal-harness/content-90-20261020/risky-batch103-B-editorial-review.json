@@ -1,0 +1,493 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-30T18:37:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 확인: ITF 2026 Rules PDF(저장본, 2026-12-29 18:36 UTC; 제12조, 제24조 b·e·f·g·h·i·사례 6, 제25조 b, 제26조, 제29조 a), Tennis Australia 용어집(저장본, 2026-12-30 05:12 UTC; smash·lob·split step·volley), USTA 'Tips for mastering the overhead'(라이브로 보임, 저장본 표기 없음; 원문 문구 두 개 일치 확인, 날짜 없음, 끝 소개에 벤 자이저 표기), USTA 'Two tips for a successful overhead'(저장본, 2026-12-29 14:00 UTC; 2020-02-20, 팁은 영상에만). 내부 링크는 blog-unavailable.js와 대조(해당 없음), /blog/tennis-overhead-smash-guide 본문 존재 확인(part2.ts). 시간 제한으로 blog-posts.js의 제목·요약은 직접 대조하지 못해 각 항목 intent에서 1점 감점.",
+  "scope": "/blog/tennis-overhead-smash-setup-record-metrics; /blog/tennis-overhead-smash-setup-partner-drill; /blog/tennis-overhead-smash-setup-practice-routine; /blog/tennis-overhead-smash-setup-pressure-situation; /blog/tennis-overhead-smash-setup-monthly-review",
+  "items": [
+    {
+      "route": "/blog/tennis-overhead-smash-setup-record-metrics",
+      "contentHash": "41a9d184c8367d624a9d96669686a60b29c28cf39974d176d5189cec075fd96c",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제12조 라인 판정을 기록 기준으로 정확히 연결했습니다.",
+        "USTA 'behind the ball'·'in front of your head' 문구가 원문 그대로 확인됩니다.",
+        "목표 성공률을 만들어 내지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "USTA 코치 설명 문단",
+          "reason": "'(작성자 표기 없음)'이라 적었지만 USTA 페이지 끝 소개에 벤 자이저가 이름과 직함으로 표기되어 있어 작성자 표기 여부 서술이 부정확할 수 있습니다.",
+          "fix": "'작성자 표기 없음'을 빼고 '벤 자이저 코치 소개가 실린 USTA 글(날짜 표기 없음)'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료 목록",
+          "reason": "참고 자료에 ITF 제25조 b·제29조 a를 적었지만 본문에서는 쓰지 않아 출처 범위 표기가 실제 인용과 맞지 않습니다.",
+          "fix": "본문에서 실제 인용한 조항만 괄호에 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "한 세션 기록 칸",
+          "reason": "기입 예시 행이 없어 처음 쓰는 사람이 칸을 어떻게 채울지 바로 알기 어렵습니다.",
+          "fix": "예시 한 행(편집부 예시)을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 정의 문단·끝 '자료 확인 기준일' 문단",
+          "reason": "시리즈 형제 글과 같은 정의/코치 설명 문단과 면책 문단이 글자 그대로 반복되어 글마다 고유한 분량이 줄어듭니다.",
+          "fix": "공통 문단은 한두 문장으로 줄이고 이 편 주제에 맞는 고유 설명으로 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'편집부 제안' 괄호와 '확인하지 못했습니다' 문구가 과도하게 반복되어 읽기 흐름이 끊깁니다.",
+          "fix": "표 캡션에 한 번 밝히고 문장마다의 반복 표기는 줄이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "메타데이터(blog-posts.js 제목·요약)",
+          "reason": "검토자가 시간 안에 blog-posts.js의 이 글 제목·요약을 직접 대조하지 못해 검색 의도 일치를 완전히 확인하지 못했습니다.",
+          "fix": "제목·요약이 본문 주제와 일치하는지 다음 검토에서 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "제12조 라인 판정 일치"
+          ]
+        },
+        {
+          "id": "usta-mastering",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "공 뒤로 몸 위치(behind the ball)",
+            "비라켓 손으로 막기→손가락 위로 잡기",
+            "머리 앞에서 치기(in front of your head)",
+            "벤 자이저=USTA 내셔널 캠퍼스 헤드 프로, 날짜 표기 없음"
+          ]
+        },
+        {
+          "id": "usta-two-tips",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--two-tips-for-a-successful-overhead.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "2020-02-20, 'Balance and positioning are key to a successful overhead', 팁은 영상에만 있음"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:37:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-overhead-smash-setup-partner-drill",
+      "contentHash": "bc1ec5ed62e619e67ddfdde417937d154a8b82b37fc26b301503d3fcf8d34653",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "막기→잡기→라켓 들고 잡기→치기 4단계가 USTA 설명의 진행 순서와 맞고 편집부 단계는 구분 표기했습니다.",
+        "제24조 g 설명이 ITF 원문과 일치하고 올리는 사람 안전 위치를 제안했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "USTA 코치 설명 문단",
+          "reason": "'(작성자 표기 없음)'이라 적었지만 USTA 페이지 끝 소개에 벤 자이저가 이름과 직함으로 표기되어 있어 작성자 표기 여부 서술이 부정확할 수 있습니다.",
+          "fix": "'작성자 표기 없음'을 빼고 '벤 자이저 코치 소개가 실린 USTA 글(날짜 표기 없음)'로 고치세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ '라켓 없이 손으로 막는 게 왜 필요한가요?'",
+          "reason": "USTA 글이 '발놀림을 다듬으라'고 설명한다고 적었지만 확인한 글은 위치 잡기와 반복(일관될 때까지)만 말합니다.",
+          "fix": "'발놀림' 부분을 빼고 '공 뒤로 위치를 잡아 머리 앞에서 치는 데 도움이 된다고 설명'으로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료 목록",
+          "reason": "참고 자료에 ITF 제25조 b·제29조 a를 적었지만 본문에서는 쓰지 않아 출처 범위 표기가 실제 인용과 맞지 않습니다.",
+          "fix": "본문에서 실제 인용한 조항만 괄호에 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "단계와 역할 표",
+          "reason": "1~2단계 '올리는 사람'의 위치·거리가 구체적이지 않습니다.",
+          "fix": "던져 주는 사람의 위치를 한 줄로 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 정의 문단·끝 '자료 확인 기준일' 문단",
+          "reason": "시리즈 형제 글과 같은 정의/코치 설명 문단과 면책 문단이 글자 그대로 반복되어 글마다 고유한 분량이 줄어듭니다.",
+          "fix": "공통 문단은 한두 문장으로 줄이고 이 편 주제에 맞는 고유 설명으로 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'편집부 제안' 괄호와 '확인하지 못했습니다' 문구가 과도하게 반복되어 읽기 흐름이 끊깁니다.",
+          "fix": "표 캡션에 한 번 밝히고 문장마다의 반복 표기는 줄이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "메타데이터(blog-posts.js 제목·요약)",
+          "reason": "검토자가 시간 안에 blog-posts.js의 이 글 제목·요약을 직접 대조하지 못해 검색 의도 일치를 완전히 확인하지 못했습니다.",
+          "fix": "제목·요약이 본문 주제와 일치하는지 다음 검토에서 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "제24조 g항 일치"
+          ]
+        },
+        {
+          "id": "usta-mastering",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "공 뒤로 몸 위치(behind the ball)",
+            "비라켓 손으로 막기→손가락 위로 잡기",
+            "머리 앞에서 치기(in front of your head)",
+            "벤 자이저=USTA 내셔널 캠퍼스 헤드 프로, 날짜 표기 없음"
+          ]
+        },
+        {
+          "id": "usta-two-tips",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--two-tips-for-a-successful-overhead.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "2020-02-20, 'Balance and positioning are key to a successful overhead', 팁은 영상에만 있음"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:37:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-overhead-smash-setup-practice-routine",
+      "contentHash": "7a0ffbc0dbed33a8b044ba7ce68c59f5ce253eb5b47926db4f73b023b63df767",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "치지 않는 준비→잡기→치기 순서를 USTA 설명과 연결해 연습 루틴 편만의 관점이 있습니다.",
+        "효과 보장을 하지 않는다고 FAQ에서 분명히 했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "USTA 코치 설명 문단",
+          "reason": "'(작성자 표기 없음)'이라 적었지만 USTA 페이지 끝 소개에 벤 자이저가 이름과 직함으로 표기되어 있어 작성자 표기 여부 서술이 부정확할 수 있습니다.",
+          "fix": "'작성자 표기 없음'을 빼고 '벤 자이저 코치 소개가 실린 USTA 글(날짜 표기 없음)'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료 목록",
+          "reason": "참고 자료에 ITF 제25조 b·제29조 a를 적었지만 본문에서는 쓰지 않아 출처 범위 표기가 실제 인용과 맞지 않습니다.",
+          "fix": "본문에서 실제 인용한 조항만 괄호에 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "요약·한 세션 예시 표",
+          "reason": "요약은 '시간 배분은 편집부 예시'라고 하지만 표에는 시간 배분이 전혀 없어 루틴으로 바로 쓰기 어렵습니다.",
+          "fix": "구간별 예시 시간이나 공 개수(편집부 예시)를 넣거나 요약 문구를 고치세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 정의 문단·끝 '자료 확인 기준일' 문단",
+          "reason": "시리즈 형제 글과 같은 정의/코치 설명 문단과 면책 문단이 글자 그대로 반복되어 글마다 고유한 분량이 줄어듭니다.",
+          "fix": "공통 문단은 한두 문장으로 줄이고 이 편 주제에 맞는 고유 설명으로 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'편집부 제안' 괄호와 '확인하지 못했습니다' 문구가 과도하게 반복되어 읽기 흐름이 끊깁니다.",
+          "fix": "표 캡션에 한 번 밝히고 문장마다의 반복 표기는 줄이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "메타데이터(blog-posts.js 제목·요약)",
+          "reason": "검토자가 시간 안에 blog-posts.js의 이 글 제목·요약을 직접 대조하지 못해 검색 의도 일치를 완전히 확인하지 못했습니다.",
+          "fix": "제목·요약이 본문 주제와 일치하는지 다음 검토에서 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-mastering",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "공 뒤로 몸 위치(behind the ball)",
+            "비라켓 손으로 막기→손가락 위로 잡기",
+            "머리 앞에서 치기(in front of your head)",
+            "벤 자이저=USTA 내셔널 캠퍼스 헤드 프로, 날짜 표기 없음"
+          ]
+        },
+        {
+          "id": "usta-two-tips",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--two-tips-for-a-successful-overhead.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "2020-02-20, 'Balance and positioning are key to a successful overhead', 팁은 영상에만 있음"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:37:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-overhead-smash-setup-pressure-situation",
+      "contentHash": "05a871d6d467d9b8ba204b2cf95928f1830f638bce97e9dd16c0bf8fac624f83",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제25조 b항을 바운드 후 되넘어간 공 조건까지 정확히 설명하고 오해를 막는 문장을 붙였습니다.",
+        "제29조 a항 25초를 압박 상황의 실천 한 문장과 연결했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "USTA 코치 설명 문단",
+          "reason": "'(작성자 표기 없음)'이라 적었지만 USTA 페이지 끝 소개에 벤 자이저가 이름과 직함으로 표기되어 있어 작성자 표기 여부 서술이 부정확할 수 있습니다.",
+          "fix": "'작성자 표기 없음'을 빼고 '벤 자이저 코치 소개가 실린 USTA 글(날짜 표기 없음)'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'실전 적용 편' 언급",
+          "reason": "같은 시리즈 실전 적용 편을 이름만 언급하고 링크하지 않았습니다.",
+          "fix": "/blog/tennis-overhead-smash-setup-match-application 링크를 거세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "자주 묻는 질문 위치",
+          "reason": "FAQ가 참고 자료·면책 문단 뒤에 놓여 다른 편과 순서가 다르고 찾기 어렵습니다.",
+          "fix": "FAQ를 참고 자료 앞으로 옮기세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 정의 문단·끝 '자료 확인 기준일' 문단",
+          "reason": "시리즈 형제 글과 같은 정의/코치 설명 문단과 면책 문단이 글자 그대로 반복되어 글마다 고유한 분량이 줄어듭니다.",
+          "fix": "공통 문단은 한두 문장으로 줄이고 이 편 주제에 맞는 고유 설명으로 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'편집부 제안' 괄호와 '확인하지 못했습니다' 문구가 과도하게 반복되어 읽기 흐름이 끊깁니다.",
+          "fix": "표 캡션에 한 번 밝히고 문장마다의 반복 표기는 줄이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "메타데이터(blog-posts.js 제목·요약)",
+          "reason": "검토자가 시간 안에 blog-posts.js의 이 글 제목·요약을 직접 대조하지 못해 검색 의도 일치를 완전히 확인하지 못했습니다.",
+          "fix": "제목·요약이 본문 주제와 일치하는지 다음 검토에서 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "제29조 a항 25초",
+            "제24조 g·h항",
+            "제25조 b항 조건 일치"
+          ]
+        },
+        {
+          "id": "usta-mastering",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "공 뒤로 몸 위치(behind the ball)",
+            "비라켓 손으로 막기→손가락 위로 잡기",
+            "머리 앞에서 치기(in front of your head)",
+            "벤 자이저=USTA 내셔널 캠퍼스 헤드 프로, 날짜 표기 없음"
+          ]
+        },
+        {
+          "id": "usta-two-tips",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--two-tips-for-a-successful-overhead.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "2020-02-20, 'Balance and positioning are key to a successful overhead', 팁은 영상에만 있음"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:37:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-overhead-smash-setup-monthly-review",
+      "contentHash": "fb8d023bdefd3e84459749298a37b6204d275c648750834f45995181112bc2f3",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 자이저 설명(공 뒤 위치, 비라켓 손 막기·잡기, 머리 앞 타점)을 정확히 옮겼습니다.",
+        "성공률 기준 숫자를 만들어 내지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "USTA 코치 설명 문단",
+          "reason": "'(작성자 표기 없음)'이라 적었지만 USTA 페이지 끝 소개에 벤 자이저가 이름과 직함으로 표기되어 있어 작성자 표기 여부 서술이 부정확할 수 있습니다.",
+          "fix": "'작성자 표기 없음'을 빼고 '벤 자이저 코치 소개가 실린 USTA 글(날짜 표기 없음)'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료 목록",
+          "reason": "참고 자료에 ITF 제25조 b·제29조 a를 적었지만 본문에서는 쓰지 않아 출처 범위 표기가 실제 인용과 맞지 않습니다.",
+          "fix": "본문에서 실제 인용한 조항만 괄호에 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "네 가지 질문·계획표",
+          "reason": "기록법 편 기록이 있어야만 쓸 수 있고, 질문별로 무엇을 보면 되는지 예시 수치·기입 예가 없어 단독 활용도가 낮습니다.",
+          "fix": "한 달 기록 예시(가상 표, 편집부 예시 표기)를 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 정의 문단·끝 '자료 확인 기준일' 문단",
+          "reason": "시리즈 형제 글과 같은 정의/코치 설명 문단과 면책 문단이 글자 그대로 반복되어 글마다 고유한 분량이 줄어듭니다.",
+          "fix": "공통 문단은 한두 문장으로 줄이고 이 편 주제에 맞는 고유 설명으로 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전반",
+          "reason": "'편집부 제안' 괄호와 '확인하지 못했습니다' 문구가 과도하게 반복되어 읽기 흐름이 끊깁니다.",
+          "fix": "표 캡션에 한 번 밝히고 문장마다의 반복 표기는 줄이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "메타데이터(blog-posts.js 제목·요약)",
+          "reason": "검토자가 시간 안에 blog-posts.js의 이 글 제목·요약을 직접 대조하지 못해 검색 의도 일치를 완전히 확인하지 못했습니다.",
+          "fix": "제목·요약이 본문 주제와 일치하는지 다음 검토에서 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-mastering",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "공 뒤로 몸 위치(behind the ball)",
+            "비라켓 손으로 막기→손가락 위로 잡기",
+            "머리 앞에서 치기(in front of your head)",
+            "벤 자이저=USTA 내셔널 캠퍼스 헤드 프로, 날짜 표기 없음"
+          ]
+        },
+        {
+          "id": "usta-two-tips",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--two-tips-for-a-successful-overhead.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "2020-02-20, 'Balance and positioning are key to a successful overhead', 팁은 영상에만 있음"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:37:00+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-30T18:37:00+09:00",
+  "postReviewEdits": []
+}

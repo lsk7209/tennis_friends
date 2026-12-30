@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:26:20.206Z",
+  "updatedAt": "2026-12-30T09:37:23.532Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -64893,9 +64893,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 102 author A (executor); Risky batch 102 fix authors (executor)",
+      "readerQuestion": "복식에서 포칭을 처음 해 보기 전에 무엇을 확인하면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "2233fbf2184dfaefa7e03325c8dbf7643ff1f852788ff4ef406a1bc753425d78",
@@ -64905,18 +64905,61 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "74bcd17ac23f8b6b384830d1b385d8b53d66bc96c1f99744ba8a5044f2fac05f",
-        "scores": {},
-        "score": null,
+        "contentHash": "ccfd0fc1d36f5c23d77b80595d2f698758e55dfcb08be30898235142bcf476cf",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "네트 쪽 서버 파트너가 신호, 첫 신호 서브 방향, 둘째 신호 펼친 손=가로지르기·주먹=제자리",
+            "말로 전술을 정하지 않을 때 신호 사용",
+            "공격 시 네트 쪽, 중립 시 서비스 박스 가운데, 수비 시 서비스 라인 가까이",
+            "파트너가 밀려나면 가운데로, 가로지르는 척으로 상대가 무리하게 치게 함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-game--poaching-in-doubles.html",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus, 2019-12-06",
+            "상대가 어디서 치는지 보고 네트에서 공격할 때를 정함(본문 유일한 글 팁, 나머지는 영상)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "제14조 서브 순서(세트 단위 교대)",
+            "제15조 리시브 순서·리턴 뒤 어느 선수든 칠 수 있음",
+            "제24조(g) 네트·상대 코트 접촉 실점, (l) 복식 두 선수 모두 접촉 실점",
+            "제26조 고의 방해=포인트, 비고의·통제 밖(영구 시설물 제외)=렛"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:36:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json",
+        "contentHash": "ccfd0fc1d36f5c23d77b80595d2f698758e55dfcb08be30898235142bcf476cf"
       },
       "checks": [],
       "deployment": {
@@ -64930,7 +64973,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64943,9 +64986,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 102 author A (executor); Risky batch 102 fix authors (executor)",
+      "readerQuestion": "복식 포칭에서 자주 나오는 실수는 무엇이고 어떻게 고칠까?",
       "differentiation": null,
       "before": {
         "contentHash": "9c5d8f5a2866d23fb2d959a52ecb039b0d194d8726ac4a8ffbe2ea335d9523fc",
@@ -64955,18 +64998,61 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "644038fe822c3b865b9c9a0680c632e7e9fb509a83edf3c15e3ac7a51db81ce2",
-        "scores": {},
-        "score": null,
+        "contentHash": "2be3decbd8006d873750e7f388cdf4045291cac2331c7b2ae173ea6972461b78",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "네트 쪽 서버 파트너가 신호, 첫 신호 서브 방향, 둘째 신호 펼친 손=가로지르기·주먹=제자리",
+            "말로 전술을 정하지 않을 때 신호 사용",
+            "공격 시 네트 쪽, 중립 시 서비스 박스 가운데, 수비 시 서비스 라인 가까이",
+            "파트너가 밀려나면 가운데로, 가로지르는 척으로 상대가 무리하게 치게 함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-game--poaching-in-doubles.html",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus, 2019-12-06",
+            "상대가 어디서 치는지 보고 네트에서 공격할 때를 정함(본문 유일한 글 팁, 나머지는 영상)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "제14조 서브 순서(세트 단위 교대)",
+            "제15조 리시브 순서·리턴 뒤 어느 선수든 칠 수 있음",
+            "제24조(g) 네트·상대 코트 접촉 실점, (l) 복식 두 선수 모두 접촉 실점",
+            "제26조 고의 방해=포인트, 비고의·통제 밖(영구 시설물 제외)=렛"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:36:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json",
+        "contentHash": "2be3decbd8006d873750e7f388cdf4045291cac2331c7b2ae173ea6972461b78"
       },
       "checks": [],
       "deployment": {
@@ -64980,7 +65066,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -64993,9 +65079,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 102 author A (executor); Risky batch 102 fix authors (executor)",
+      "readerQuestion": "복식에서 포칭할 때와 제자리에 있을 때는 어떻게 다를까?",
       "differentiation": null,
       "before": {
         "contentHash": "7ea86e8df18891b59d69bd9e8df26ba23e0a1f4e345fb74fe49ac11468fbd448",
@@ -65005,18 +65091,61 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7153d59c7191398d79e8acbd96cc0ba7c966f1ea9d7e622bfd0bba83c520d5cd",
-        "scores": {},
-        "score": null,
+        "contentHash": "07d23e7a9e75448b00854ce465c0730cce243d65bd0ecc4df8badbe9bfa9f675",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "네트 쪽 서버 파트너가 신호, 첫 신호 서브 방향, 둘째 신호 펼친 손=가로지르기·주먹=제자리",
+            "말로 전술을 정하지 않을 때 신호 사용",
+            "공격 시 네트 쪽, 중립 시 서비스 박스 가운데, 수비 시 서비스 라인 가까이",
+            "파트너가 밀려나면 가운데로, 가로지르는 척으로 상대가 무리하게 치게 함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-game--poaching-in-doubles.html",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus, 2019-12-06",
+            "상대가 어디서 치는지 보고 네트에서 공격할 때를 정함(본문 유일한 글 팁, 나머지는 영상)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "제14조 서브 순서(세트 단위 교대)",
+            "제15조 리시브 순서·리턴 뒤 어느 선수든 칠 수 있음",
+            "제24조(g) 네트·상대 코트 접촉 실점, (l) 복식 두 선수 모두 접촉 실점",
+            "제26조 고의 방해=포인트, 비고의·통제 밖(영구 시설물 제외)=렛"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:36:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json",
+        "contentHash": "07d23e7a9e75448b00854ce465c0730cce243d65bd0ecc4df8badbe9bfa9f675"
       },
       "checks": [],
       "deployment": {
@@ -65030,7 +65159,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -65043,9 +65172,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 102 author A (executor); Risky batch 102 fix authors (executor)",
+      "readerQuestion": "복식 포칭 연습을 하려면 무엇을 준비하고 코트를 어떻게 꾸밀까?",
       "differentiation": null,
       "before": {
         "contentHash": "fac0293da4784fd1cf15e35f10b147c4829a9ecebf033cb4ee451a3f9f3b42f2",
@@ -65055,18 +65184,61 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "031733ab4ab83f141e99d1ac8811381306f6340cc709f910e61fa7cec51cc354",
-        "scores": {},
-        "score": null,
+        "contentHash": "fcaf7b7e1a5835e4a1bea03c5d471a83acaf1d87cb937c3b2e6adafe07ba41a6",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "네트 쪽 서버 파트너가 신호, 첫 신호 서브 방향, 둘째 신호 펼친 손=가로지르기·주먹=제자리",
+            "말로 전술을 정하지 않을 때 신호 사용",
+            "공격 시 네트 쪽, 중립 시 서비스 박스 가운데, 수비 시 서비스 라인 가까이",
+            "파트너가 밀려나면 가운데로, 가로지르는 척으로 상대가 무리하게 치게 함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "제14조 서브 순서(세트 단위 교대)",
+            "제15조 리시브 순서·리턴 뒤 어느 선수든 칠 수 있음",
+            "제24조(g) 네트·상대 코트 접촉 실점, (l) 복식 두 선수 모두 접촉 실점",
+            "제26조 고의 방해=포인트, 비고의·통제 밖(영구 시설물 제외)=렛"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-game--poaching-in-doubles.html",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus, 2019-12-06",
+            "상대가 어디서 치는지 보고 네트에서 공격할 때를 정함(본문 유일한 글 팁, 나머지는 영상)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:36:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json",
+        "contentHash": "fcaf7b7e1a5835e4a1bea03c5d471a83acaf1d87cb937c3b2e6adafe07ba41a6"
       },
       "checks": [],
       "deployment": {
@@ -65080,7 +65252,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -65093,9 +65265,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 102 author A (executor); Risky batch 102 fix authors (executor)",
+      "readerQuestion": "연습한 포칭을 실제 복식 경기에서는 어떻게 써야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "d589ee69c311da40e3eb872a4c2908fbf38a538b58cae05c4c3a5d4a5b491d33",
@@ -65105,18 +65277,61 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "80d15f6fb95054425ed77912359defa48edc0a7c62d68b503e2da03d1ec61521",
-        "scores": {},
-        "score": null,
+        "contentHash": "b3d74479b5c68852c40fe1b4d3b2fabae59b3c8021dae9ce9d8f5894f4cf47c7",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "네트 쪽 서버 파트너가 신호, 첫 신호 서브 방향, 둘째 신호 펼친 손=가로지르기·주먹=제자리",
+            "말로 전술을 정하지 않을 때 신호 사용",
+            "공격 시 네트 쪽, 중립 시 서비스 박스 가운데, 수비 시 서비스 라인 가까이",
+            "파트너가 밀려나면 가운데로, 가로지르는 척으로 상대가 무리하게 치게 함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-game--poaching-in-doubles.html",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus, 2019-12-06",
+            "상대가 어디서 치는지 보고 네트에서 공격할 때를 정함(본문 유일한 글 팁, 나머지는 영상)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "제14조 서브 순서(세트 단위 교대)",
+            "제15조 리시브 순서·리턴 뒤 어느 선수든 칠 수 있음",
+            "제24조(g) 네트·상대 코트 접촉 실점, (l) 복식 두 선수 모두 접촉 실점",
+            "제26조 고의 방해=포인트, 비고의·통제 밖(영구 시설물 제외)=렛"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:36:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-A-editorial-review.json",
+        "contentHash": "b3d74479b5c68852c40fe1b4d3b2fabae59b3c8021dae9ce9d8f5894f4cf47c7"
       },
       "checks": [],
       "deployment": {
@@ -65130,7 +65345,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -65143,9 +65358,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 102 author B (executor); Risky batch 102 fix authors (executor)",
+      "readerQuestion": "한 달 동안 모은 포칭 기록을 파트너와 어떻게 돌아보나요?",
       "differentiation": null,
       "before": {
         "contentHash": "90b7cf4791a16dc970fac80d2711d8f6bab495d2aa772f69e5e35837192918d7",
@@ -65155,18 +65370,62 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e889d1f89e671edaaf2e1bdef19c535882b56d041ef341a9c2186808bfd1ab5f",
-        "scores": {},
-        "score": null,
+        "contentHash": "46f0c736bef755ad71331434d527820b00d65c3a7ff2880111db2a3e97d3cd7b",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/how-to-improve-your-doubles-skills-your-questions-answered-by-expert-lta-coach-louis-cayer/",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "포칭 세 유형(반응·예측·약속), 프로는 약속 포칭",
+            "너무 일찍 움직여 다운더라인이면 서버가 커버",
+            "서브 게임에만 포칭할 필요 없음(리턴 게임 랠리)",
+            "와이드 서브 시 가운데, T 서브 시 두 발을 센터라인 바로 너머",
+            "소통·긍정 에너지, 3초 규칙(Andy Barnes 출처로 소개), 파트너 rescue"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-game--poaching-in-doubles.html",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus, 2019-12-06",
+            "상대가 어디서 치는지 보고 네트에서 공격할 때를 정함(본문 유일한 글 팁, 나머지는 영상)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "제14조 서브 순서(세트 단위 교대)",
+            "제15조 리시브 순서·리턴 뒤 어느 선수든 칠 수 있음",
+            "제24조(g) 네트·상대 코트 접촉 실점, (l) 복식 두 선수 모두 접촉 실점",
+            "제26조 고의 방해=포인트, 비고의·통제 밖(영구 시설물 제외)=렛"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:36:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json",
+        "contentHash": "46f0c736bef755ad71331434d527820b00d65c3a7ff2880111db2a3e97d3cd7b"
       },
       "checks": [],
       "deployment": {
@@ -65180,7 +65439,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -65193,9 +65452,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 102 author B (executor); Risky batch 102 fix authors (executor)",
+      "readerQuestion": "파트너와 포칭 신호와 커버를 어떻게 맞춰 연습하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "494c2206693891f0baf70ce3a0b220f3f9571082cc4fbc35af076b26c1c31ee2",
@@ -65205,18 +65464,64 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e93ec14062bd6450575ddaa1b10c97c95f2011842de79ba7876e60a748bca83e",
-        "scores": {},
-        "score": null,
+        "contentHash": "f33c2ec49e47132567feed65c7e0e596dc5805e486098ac0ca960a7c43508a61",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/how-to-improve-your-doubles-skills-your-questions-answered-by-expert-lta-coach-louis-cayer/",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "포칭 세 유형(반응·예측·약속), 프로는 약속 포칭",
+            "너무 일찍 움직여 다운더라인이면 서버가 커버",
+            "서브 게임에만 포칭할 필요 없음(리턴 게임 랠리)",
+            "와이드 서브 시 가운데, T 서브 시 두 발을 센터라인 바로 너머",
+            "소통·긍정 에너지, 3초 규칙(Andy Barnes 출처로 소개), 파트너 rescue"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "제14조 서브 순서(세트 단위 교대)",
+            "제15조 리시브 순서·리턴 뒤 어느 선수든 칠 수 있음",
+            "제24조(g) 네트·상대 코트 접촉 실점, (l) 복식 두 선수 모두 접촉 실점",
+            "제26조 고의 방해=포인트, 비고의·통제 밖(영구 시설물 제외)=렛"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "네트 쪽 서버 파트너가 신호, 첫 신호 서브 방향, 둘째 신호 펼친 손=가로지르기·주먹=제자리",
+            "말로 전술을 정하지 않을 때 신호 사용",
+            "공격 시 네트 쪽, 중립 시 서비스 박스 가운데, 수비 시 서비스 라인 가까이",
+            "파트너가 밀려나면 가운데로, 가로지르는 척으로 상대가 무리하게 치게 함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:36:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json",
+        "contentHash": "f33c2ec49e47132567feed65c7e0e596dc5805e486098ac0ca960a7c43508a61"
       },
       "checks": [],
       "deployment": {
@@ -65230,7 +65535,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -65243,9 +65548,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 102 author B (executor); Risky batch 102 fix authors (executor)",
+      "readerQuestion": "포칭 타이밍을 한 번 연습에 어떻게 넣어 연습하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d53471b1957fa47630e94643493b5c6cc7700eec540ae8a5cce5f9c463df6c12",
@@ -65255,18 +65560,62 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ae6d9236cf41c454c7c9f39aac7dd291e55f6d33591fc61b9105350ed5dca773",
-        "scores": {},
-        "score": null,
+        "contentHash": "71976003d3cf041c120f8170cc785e1bcfbde423868d70353baf3a0fa864955c",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-game--poaching-in-doubles.html",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus, 2019-12-06",
+            "상대가 어디서 치는지 보고 네트에서 공격할 때를 정함(본문 유일한 글 팁, 나머지는 영상)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/how-to-improve-your-doubles-skills-your-questions-answered-by-expert-lta-coach-louis-cayer/",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "포칭 세 유형(반응·예측·약속), 프로는 약속 포칭",
+            "너무 일찍 움직여 다운더라인이면 서버가 커버",
+            "서브 게임에만 포칭할 필요 없음(리턴 게임 랠리)",
+            "와이드 서브 시 가운데, T 서브 시 두 발을 센터라인 바로 너머",
+            "소통·긍정 에너지, 3초 규칙(Andy Barnes 출처로 소개), 파트너 rescue"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "제14조 서브 순서(세트 단위 교대)",
+            "제15조 리시브 순서·리턴 뒤 어느 선수든 칠 수 있음",
+            "제24조(g) 네트·상대 코트 접촉 실점, (l) 복식 두 선수 모두 접촉 실점",
+            "제26조 고의 방해=포인트, 비고의·통제 밖(영구 시설물 제외)=렛"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:36:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json",
+        "contentHash": "71976003d3cf041c120f8170cc785e1bcfbde423868d70353baf3a0fa864955c"
       },
       "checks": [],
       "deployment": {
@@ -65280,7 +65629,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -65293,9 +65642,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 102 author B (executor); Risky batch 102 fix authors (executor)",
+      "readerQuestion": "듀스나 타이브레이크 같은 접전에서 포칭을 어떻게 정해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "a2ab04fcc6d245b2b7a9650abf3a560289c01a385e3e9a3024a691bdfe89f588",
@@ -65305,18 +65654,52 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "0468ce69a17c98380c1b29d6a86ed136ff493d5acc03f8ba3b3599eadf3ba299",
-        "scores": {},
-        "score": null,
+        "contentHash": "b4dc44db00a68d1fce5f74d7bb42386fae63c9b453959269d54542aea6a75dbe",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/how-to-improve-your-doubles-skills-your-questions-answered-by-expert-lta-coach-louis-cayer/",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "포칭 세 유형(반응·예측·약속), 프로는 약속 포칭",
+            "너무 일찍 움직여 다운더라인이면 서버가 커버",
+            "서브 게임에만 포칭할 필요 없음(리턴 게임 랠리)",
+            "와이드 서브 시 가운데, T 서브 시 두 발을 센터라인 바로 너머",
+            "소통·긍정 에너지, 3초 규칙(Andy Barnes 출처로 소개), 파트너 rescue"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "제14조 서브 순서(세트 단위 교대)",
+            "제15조 리시브 순서·리턴 뒤 어느 선수든 칠 수 있음",
+            "제24조(g) 네트·상대 코트 접촉 실점, (l) 복식 두 선수 모두 접촉 실점",
+            "제26조 고의 방해=포인트, 비고의·통제 밖(영구 시설물 제외)=렛"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:36:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json",
+        "contentHash": "b4dc44db00a68d1fce5f74d7bb42386fae63c9b453959269d54542aea6a75dbe"
       },
       "checks": [],
       "deployment": {
@@ -65330,7 +65713,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -65343,9 +65726,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 102 author B (executor); Risky batch 102 fix authors (executor)",
+      "readerQuestion": "포칭이 늘고 있는지 몇 주 동안 무엇을 세면 확인할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "abde26dc453bdd75a16054a5d7b7b7c8078f3b818346a0ddd26ba9921b45e404",
@@ -65355,18 +65738,62 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "907c5a0bf0aebadf535c0523dbe82ff266d36c7ebb0995e5a32eec2342f45f60",
-        "scores": {},
-        "score": null,
+        "contentHash": "c6fcd89cfbb5d0ca36f140aca303f12e6944714e352d7ac10428ee8584c603b3",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "제14조 서브 순서(세트 단위 교대)",
+            "제15조 리시브 순서·리턴 뒤 어느 선수든 칠 수 있음",
+            "제24조(g) 네트·상대 코트 접촉 실점, (l) 복식 두 선수 모두 접촉 실점",
+            "제26조 고의 방해=포인트, 비고의·통제 밖(영구 시설물 제외)=렛"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/how-to-improve-your-doubles-skills-your-questions-answered-by-expert-lta-coach-louis-cayer/",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "포칭 세 유형(반응·예측·약속), 프로는 약속 포칭",
+            "너무 일찍 움직여 다운더라인이면 서버가 커버",
+            "서브 게임에만 포칭할 필요 없음(리턴 게임 랠리)",
+            "와이드 서브 시 가운데, T 서브 시 두 발을 센터라인 바로 너머",
+            "소통·긍정 에너지, 3초 규칙(Andy Barnes 출처로 소개), 파트너 rescue"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-game--poaching-in-doubles.html",
+          "checkedAt": "2026-12-30T18:36:18+09:00",
+          "claims": [
+            "Ben Zaiser, USTA National Campus, 2019-12-06",
+            "상대가 어디서 치는지 보고 네트에서 공격할 때를 정함(본문 유일한 글 팁, 나머지는 영상)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:36:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch102-B-editorial-review.json",
+        "contentHash": "c6fcd89cfbb5d0ca36f140aca303f12e6944714e352d7ac10428ee8584c603b3"
       },
       "checks": [],
       "deployment": {
@@ -65380,7 +65807,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -82001,9 +82428,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 103 author A (executor); Risky batch 103 fix authors (executor)",
+      "readerQuestion": "로브가 왔을 때 바로 스매시, 바운드 후 스매시, 넘기기 중 무엇을 고를까?",
       "differentiation": null,
       "before": {
         "contentHash": "aa56450650adb91e4813c49d6dd928a0d8c5d515ac5cd5653bd5a26ac79c9d47",
@@ -82013,18 +82440,45 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f1f9b7881f77550499c1aaf3a48cb582e664eec00c0eca63909be3869550b603",
-        "scores": {},
-        "score": null,
+        "contentHash": "78f538bf46ff5148c7beef28c141c0b84f7c4da7c67bf710fdccf1ea15fbd7f6",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "제24조 b·g·h항 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "스매시·로브·발리 정의 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:37:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-A-editorial-review.json",
+        "contentHash": "78f538bf46ff5148c7beef28c141c0b84f7c4da7c67bf710fdccf1ea15fbd7f6"
       },
       "checks": [],
       "deployment": {
@@ -82038,7 +82492,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -82101,9 +82555,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 103 author A (executor); Risky batch 103 fix authors (executor)",
+      "readerQuestion": "경기 중 로브가 왔을 때 스매시를 쓸지, 누가 칠지 어떻게 미리 정할까?",
       "differentiation": null,
       "before": {
         "contentHash": "13177c8024831e20e49ef857ec28610cf7f71512e3ffa9fe64a7c8f4c5288f04",
@@ -82113,18 +82567,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a3a69d9b84a694aede12754c42e11b8a67f0f68e8b7e24859b8e0470d7307909",
-        "scores": {},
-        "score": null,
+        "contentHash": "303e3038498333f49804844f32fad0938c37ca55cf09d8978afe61fda9fea8c6",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "제29조 a항 25초",
+            "제26조 의도적 방해 시 방해받은 선수 득점",
+            "제24조 b·g·h항"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "스매시·로브 정의 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:37:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-A-editorial-review.json",
+        "contentHash": "303e3038498333f49804844f32fad0938c37ca55cf09d8978afe61fda9fea8c6"
       },
       "checks": [],
       "deployment": {
@@ -82138,7 +82621,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -82151,9 +82634,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 103 author B (executor); Risky batch 103 fix authors (executor)",
+      "readerQuestion": "한 달 동안의 스매시 연습 기록을 어떻게 돌아보고 다음 달 계획을 세우나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d00d1486982b2dbbfa2cfa7a8978fc91e94019b281e45a60d88f1c3b960f065e",
@@ -82163,18 +82646,48 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ba690853b84116df5d541028ec838885736c5d09e267406a1a6b8ae415d3e627",
-        "scores": {},
-        "score": null,
+        "contentHash": "fb8d023bdefd3e84459749298a37b6204d275c648750834f45995181112bc2f3",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "공 뒤로 몸 위치(behind the ball)",
+            "비라켓 손으로 막기→손가락 위로 잡기",
+            "머리 앞에서 치기(in front of your head)",
+            "벤 자이저=USTA 내셔널 캠퍼스 헤드 프로, 날짜 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--two-tips-for-a-successful-overhead.html",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "2020-02-20, 'Balance and positioning are key to a successful overhead', 팁은 영상에만 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:37:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json",
+        "contentHash": "fb8d023bdefd3e84459749298a37b6204d275c648750834f45995181112bc2f3"
       },
       "checks": [],
       "deployment": {
@@ -82188,7 +82701,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -82201,9 +82714,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 103 author B (executor); Risky batch 103 fix authors (executor)",
+      "readerQuestion": "파트너와 둘이서 스매시 준비 동작을 어떻게 연습하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3af0649cc38e83f60ab6ca6db19aa51e77914d406b11417097ca5c05d8e57e68",
@@ -82213,18 +82726,57 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "26a95556ea6471319bd365bb76d3bedebd315065803768c7a45551a5eb3c6db8",
-        "scores": {},
-        "score": null,
+        "contentHash": "bc1ec5ed62e619e67ddfdde417937d154a8b82b37fc26b301503d3fcf8d34653",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "제24조 g항 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "공 뒤로 몸 위치(behind the ball)",
+            "비라켓 손으로 막기→손가락 위로 잡기",
+            "머리 앞에서 치기(in front of your head)",
+            "벤 자이저=USTA 내셔널 캠퍼스 헤드 프로, 날짜 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--two-tips-for-a-successful-overhead.html",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "2020-02-20, 'Balance and positioning are key to a successful overhead', 팁은 영상에만 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:37:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json",
+        "contentHash": "bc1ec5ed62e619e67ddfdde417937d154a8b82b37fc26b301503d3fcf8d34653"
       },
       "checks": [],
       "deployment": {
@@ -82238,7 +82790,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -82251,9 +82803,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 103 author B (executor); Risky batch 103 fix authors (executor)",
+      "readerQuestion": "혼자 또는 짧은 시간에 스매시 준비 동작을 연습하는 순서가 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "bc697b3891f1413c285fdf0189498e70fa03007c3c4ab084721ab84c10bb18a3",
@@ -82263,18 +82815,48 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "8bbc7c7c9e658d973bfbe7765ead343a1673f3371760d22711f20f3e9102c699",
-        "scores": {},
-        "score": null,
+        "contentHash": "7a0ffbc0dbed33a8b044ba7ce68c59f5ce253eb5b47926db4f73b023b63df767",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "공 뒤로 몸 위치(behind the ball)",
+            "비라켓 손으로 막기→손가락 위로 잡기",
+            "머리 앞에서 치기(in front of your head)",
+            "벤 자이저=USTA 내셔널 캠퍼스 헤드 프로, 날짜 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--two-tips-for-a-successful-overhead.html",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "2020-02-20, 'Balance and positioning are key to a successful overhead', 팁은 영상에만 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:37:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json",
+        "contentHash": "7a0ffbc0dbed33a8b044ba7ce68c59f5ce253eb5b47926db4f73b023b63df767"
       },
       "checks": [],
       "deployment": {
@@ -82288,7 +82870,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -82301,9 +82883,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 103 author B (executor); Risky batch 103 fix authors (executor)",
+      "readerQuestion": "중요한 점수에서 스매시 기회가 왔을 때 무엇을 미리 정해 두면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "e00fc79aabddb0e012790781bab9edba302d6cdd48eb770b67a5408ca71b0130",
@@ -82313,18 +82895,59 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "09d922d164f4b61a1627440a8e04e258a1a81ec785f8a41ff7a2970dbf0f3f5c",
-        "scores": {},
-        "score": null,
+        "contentHash": "05a871d6d467d9b8ba204b2cf95928f1830f638bce97e9dd16c0bf8fac624f83",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "제29조 a항 25초",
+            "제24조 g·h항",
+            "제25조 b항 조건 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "공 뒤로 몸 위치(behind the ball)",
+            "비라켓 손으로 막기→손가락 위로 잡기",
+            "머리 앞에서 치기(in front of your head)",
+            "벤 자이저=USTA 내셔널 캠퍼스 헤드 프로, 날짜 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--two-tips-for-a-successful-overhead.html",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "2020-02-20, 'Balance and positioning are key to a successful overhead', 팁은 영상에만 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:37:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json",
+        "contentHash": "05a871d6d467d9b8ba204b2cf95928f1830f638bce97e9dd16c0bf8fac624f83"
       },
       "checks": [],
       "deployment": {
@@ -82338,7 +82961,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -82351,9 +82974,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 103 author B (executor); Risky batch 103 fix authors (executor)",
+      "readerQuestion": "스매시 준비가 좋아지는지 몇 주 동안 무엇을 세면 확인할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "57b79b2d2e6fe9941fe326e139caa7001aed8ab2b089f2b61399a060557f8e77",
@@ -82363,18 +82986,57 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3120ba192966e3675b8398b6045bd5b1f91ff7deddd8320c764a05b13e5c5cbc",
-        "scores": {},
-        "score": null,
+        "contentHash": "41a9d184c8367d624a9d96669686a60b29c28cf39974d176d5189cec075fd96c",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "제12조 라인 판정 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "공 뒤로 몸 위치(behind the ball)",
+            "비라켓 손으로 막기→손가락 위로 잡기",
+            "머리 앞에서 치기(in front of your head)",
+            "벤 자이저=USTA 내셔널 캠퍼스 헤드 프로, 날짜 표기 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--two-tips-for-a-successful-overhead.html",
+          "checkedAt": "2026-12-30T18:36:00+09:00",
+          "claims": [
+            "2020-02-20, 'Balance and positioning are key to a successful overhead', 팁은 영상에만 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:37:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch103-B-editorial-review.json",
+        "contentHash": "41a9d184c8367d624a9d96669686a60b29c28cf39974d176d5189cec075fd96c"
       },
       "checks": [],
       "deployment": {
@@ -82388,7 +83050,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
