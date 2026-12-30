@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:10:44.864Z",
+  "updatedAt": "2026-12-30T09:22:47.390Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -59601,9 +59601,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 100 author A (executor); Risky batch 100 fix authors (executor)",
+      "readerQuestion": "백핸드 쪽으로 밀렸을 때 수비로 바꾸는 법을 처음 배우면 무엇부터 확인할까?",
       "differentiation": null,
       "before": {
         "contentHash": "8a9913fcdf5277cc8d34ef00fa8835a35256979939b2681c66a1be00904e316b",
@@ -59613,18 +59613,54 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "aa508b7998d72ba63499448fde4a7d9b86d0a219c159aea480a9ea86ff3ea96e",
-        "scores": {},
-        "score": null,
+        "contentHash": "375a5e99183ff26901447d2d8f10b26542cd19fa611b9bc60323ccb15d34c47c",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-tennis-backhand/",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "준비 자세·비주로 쪽 옆돌기·무릎~허리 타점·몸 앞·두 손 권장·한 손은 익히는 데 오래 걸림·팔로스루"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "high to low는 오해, high to level, 찍으면 네트, 네트 따라 미는 연습(2018-07-09)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "Ready, Rally and Recover: 매 샷 뒤 베이스라인 가운데 home base(2018-07-02, Rita Gladstone)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:20:06+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json",
+        "contentHash": "375a5e99183ff26901447d2d8f10b26542cd19fa611b9bc60323ccb15d34c47c"
       },
       "checks": [],
       "deployment": {
@@ -59638,7 +59674,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -59651,9 +59687,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 100 author A (executor); Risky batch 100 fix authors (executor)",
+      "readerQuestion": "백핸드로 수비할 때 자꾸 실패하는데 무엇이 잘못됐을까?",
       "differentiation": null,
       "before": {
         "contentHash": "a6db45fc3939c9fa0c15c1508555ec87c3faacc4d506685adf2bd33166ec3d4c",
@@ -59663,18 +59699,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "69fee69f06b127f69adf74324e3fb76cd4af31a0f4b474fcb98053cdeb43a1a5",
-        "scores": {},
-        "score": null,
+        "contentHash": "b67c6a0761f9a56225c02ad8ef0d595312250fa0698b811560fcb7d55d5b5ee4",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-tennis-backhand/",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "준비 자세·비주로 쪽 옆돌기·무릎~허리 타점·몸 앞·두 손 권장·한 손은 익히는 데 오래 걸림·팔로스루"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "high to low는 오해, high to level, 찍으면 네트, 네트 따라 미는 연습(2018-07-09)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "Ready, Rally and Recover: 매 샷 뒤 베이스라인 가운데 home base(2018-07-02, Rita Gladstone)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "제4조→부록 II, 73.7cm/31.7cm, 줄 패턴, 제12조 선에 닿은 공, 제29조 25초·90초·120초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:20:06+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json",
+        "contentHash": "b67c6a0761f9a56225c02ad8ef0d595312250fa0698b811560fcb7d55d5b5ee4"
       },
       "checks": [],
       "deployment": {
@@ -59688,7 +59769,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -59701,9 +59782,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 100 author A (executor); Risky batch 100 fix authors (executor)",
+      "readerQuestion": "백핸드로 수비할 때 슬라이스와 평소 백핸드 중 무엇을 써야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "674b893c970424b822eea025873da7ba4863861ea06de5b71efa7fa04be9a193",
@@ -59713,18 +59794,54 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "8a9c47295a61ca4d8b51aafd42ffe5672ad9ebf7ec82904c2d05fbe826922664",
-        "scores": {},
-        "score": null,
+        "contentHash": "f02fdfcb219356f5909815b56934f6baa3a9706215675a5d126260ee2fdfa9c2",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-tennis-backhand/",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "준비 자세·비주로 쪽 옆돌기·무릎~허리 타점·몸 앞·두 손 권장·한 손은 익히는 데 오래 걸림·팔로스루"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "high to low는 오해, high to level, 찍으면 네트, 네트 따라 미는 연습(2018-07-09)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "Ready, Rally and Recover: 매 샷 뒤 베이스라인 가운데 home base(2018-07-02, Rita Gladstone)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:20:06+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json",
+        "contentHash": "f02fdfcb219356f5909815b56934f6baa3a9706215675a5d126260ee2fdfa9c2"
       },
       "checks": [],
       "deployment": {
@@ -59738,7 +59855,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -59751,9 +59868,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 100 author A (executor); Risky batch 100 fix authors (executor)",
+      "readerQuestion": "백핸드 수비가 잘 안 될 때 장비를 바꿔야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "99ca02af6194714a02731db85b54c9307c1b5f7849b2858f8793e5af50ad8c92",
@@ -59763,18 +59880,54 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f3cb7e553bae0ac7326bc9c0b26053c7d120aa967db2882e49e69fbdf3afb74e",
-        "scores": {},
-        "score": null,
+        "contentHash": "53f7528b95aff31586bf59f10295355965f5fcf90ce0e9798ae4aef5ef856277",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "제4조→부록 II, 73.7cm/31.7cm, 줄 패턴, 제12조 선에 닿은 공, 제29조 25초·90초·120초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-tennis-backhand/",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "준비 자세·비주로 쪽 옆돌기·무릎~허리 타점·몸 앞·두 손 권장·한 손은 익히는 데 오래 걸림·팔로스루"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "high to low는 오해, high to level, 찍으면 네트, 네트 따라 미는 연습(2018-07-09)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:20:06+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json",
+        "contentHash": "53f7528b95aff31586bf59f10295355965f5fcf90ce0e9798ae4aef5ef856277"
       },
       "checks": [],
       "deployment": {
@@ -59788,7 +59941,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -59801,9 +59954,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 100 author A (executor); Risky batch 100 fix authors (executor)",
+      "readerQuestion": "경기 중 백핸드로 밀렸을 때 언제 수비로 바꿔야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "2271ba572a123806e145ee001dc489e55107c3646f4598d90301f51b040feedd",
@@ -59813,18 +59966,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6c0a9c2f2d7db35f8a16fcbdb777f9618c73cc16954859c5462dffbca644610f",
-        "scores": {},
-        "score": null,
+        "contentHash": "0fc5ac56454959249da730c0facd1c3ca2abd2e712ac7f259828ef3784bf5321",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-tennis-backhand/",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "준비 자세·비주로 쪽 옆돌기·무릎~허리 타점·몸 앞·두 손 권장·한 손은 익히는 데 오래 걸림·팔로스루"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "high to low는 오해, high to level, 찍으면 네트, 네트 따라 미는 연습(2018-07-09)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--court-positioning.html",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "Ready, Rally and Recover: 매 샷 뒤 베이스라인 가운데 home base(2018-07-02, Rita Gladstone)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "제4조→부록 II, 73.7cm/31.7cm, 줄 패턴, 제12조 선에 닿은 공, 제29조 25초·90초·120초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:20:06+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch100-A-editorial-review.json",
+        "contentHash": "0fc5ac56454959249da730c0facd1c3ca2abd2e712ac7f259828ef3784bf5321"
       },
       "checks": [],
       "deployment": {
@@ -59838,7 +60036,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -67451,9 +67649,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 101 author A (executor); Risky batch 101 fix authors (executor)",
+      "readerQuestion": "포핸드로 깊은 공을 치고 싶을 때 처음에 무엇부터 확인하면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "a7dadde10577be9f45804c964e0fc884d6bd058de91aa4d46f7c4408fdcfec6c",
@@ -67463,18 +67661,71 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7fc2ac2d13540e53d8744509b2bdcb32690eb13d954f815f3f1ccc504e7c34be",
-        "scores": {},
-        "score": null,
+        "contentHash": "c99a02a6eea029826ea6aa8c9082f9f771eb9415ed4126f324e0308d5f933f54",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-a-tennis-forehand/",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "준비 자세(발 앞쪽, 라켓 앞)",
+            "무릎~허리 높이 타점, 몸 앞",
+            "줄이 향하는 방향",
+            "악수 그립·그립 걱정 말기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "네트 넉넉히 넘기기→깊이에 도움",
+            "짧은 코트에서 시작해 뒤로"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "몸 조금 앞 타점",
+            "라켓면 조절 가능하면 어떤 그립이든",
+            "2017-01-01"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제1조 6.40m",
+            "제12조",
+            "제24조 c항"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:21:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json",
+        "contentHash": "c99a02a6eea029826ea6aa8c9082f9f771eb9415ed4126f324e0308d5f933f54"
       },
       "checks": [],
       "deployment": {
@@ -67488,7 +67739,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -67501,9 +67752,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 101 author A (executor); Risky batch 101 fix authors (executor)",
+      "readerQuestion": "포핸드가 자꾸 짧아질 때 무엇이 문제이고 어떤 순서로 고치면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "b11c95d59250f65db72daa43d487f77f67762e55b21c126a76ee58885b98b2e4",
@@ -67513,18 +67764,76 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c754a7c29ec93f1f0623729c22310b270b6d13e23582248b70408e972c566bb1",
-        "scores": {},
-        "score": null,
+        "contentHash": "69aaa8b4fde3a9e0d9d895fdf31ebf13d4612b7a82471526978fdb89d2843f5f",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "힘보다 배치",
+            "네트 위 몇 피트 목표",
+            "짧은 코트에서 시작"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-a-tennis-forehand/",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "몸 앞 무릎~허리 타점",
+            "팔로스루"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/tennis-drills-to-help-build-consistency-in-your-game/",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "둘 다 베이스라인에 있을 필요 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "몸 조금 앞 타점"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제12조",
+            "제24조 c항"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:21:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json",
+        "contentHash": "69aaa8b4fde3a9e0d9d895fdf31ebf13d4612b7a82471526978fdb89d2843f5f"
       },
       "checks": [],
       "deployment": {
@@ -67538,7 +67847,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -67551,9 +67860,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 101 author A (executor); Risky batch 101 fix authors (executor)",
+      "readerQuestion": "포핸드 깊이를 만들 때 네트 위로 높게 넘기는 것과 회전을 거는 것은 어떻게 다를까?",
       "differentiation": null,
       "before": {
         "contentHash": "c3d5452b23688f70c537329456b419bf9cd6566a1bd64cddf3cb2fc4af77e268",
@@ -67563,18 +67872,58 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "673672884eb61348f4df02c7b65e3737fffb8518bd985b0f29cdc20d83e02fe7",
-        "scores": {},
-        "score": null,
+        "contentHash": "c48454bc939179528e8c72a943bf3e61de3b70ce348b095f7adc21c707b21a7a",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "네트 두 배 높이 원칙, 깊이에 도움",
+            "네트 위 몇 피트 목표"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--a-quick-tip-for-creating-topspin.html",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "톱스핀=꾸준함·깊이의 핵심",
+            "greater margin of error",
+            "네트 코드와 라켓 사이 드릴, rotate forward"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "6시→12시",
+            "그립 무관"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:21:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json",
+        "contentHash": "c48454bc939179528e8c72a943bf3e61de3b70ce348b095f7adc21c707b21a7a"
       },
       "checks": [],
       "deployment": {
@@ -67588,7 +67937,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -67601,9 +67950,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 101 author A (executor); Risky batch 101 fix authors (executor)",
+      "readerQuestion": "포핸드가 짧을 때 장비를 바꾸기 전에 무엇을 점검하면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "587f96c5e782347ba0c0227d03c15ef791d9ac4f9f6106420f1eb655f9d1f766",
@@ -67613,18 +67962,73 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "4fa720bbba0767f4708f5f0ac1d627839db3c115e7fa5d32dcc86862142734bb",
-        "scores": {},
-        "score": null,
+        "contentHash": "f6acc5151a37bf91024936ca3f388719612b71010cbdc384422641f5dcd98cd8",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 8,
+          "intent": 8,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제1조 23.77m·6.40m",
+            "제12조"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "짧은 코트에서 시작"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/tennis-drills-to-help-build-consistency-in-your-game/",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "작은 코트가 공 방향에 집중하게 함"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "그립 무관"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-a-tennis-forehand/",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "악수 그립"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:21:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json",
+        "contentHash": "f6acc5151a37bf91024936ca3f388719612b71010cbdc384422641f5dcd98cd8"
       },
       "checks": [],
       "deployment": {
@@ -67638,7 +68042,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -67702,9 +68106,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 101 author A (executor); Risky batch 101 fix authors (executor)",
+      "readerQuestion": "경기 중에는 포핸드 깊이를 상황에 따라 어떻게 바꾸면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "1f815fdb3d55e92695bf17ccd0b372879b95ae5353b76f65233c646f012af91f",
@@ -67714,18 +68118,64 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d07371d9573903596c90c4e46e76d6f8a71cfff369366fc51cdcd737db2801bf",
-        "scores": {},
-        "score": null,
+        "contentHash": "4dfa496a4e8ed0e7bb9f9f26af9418fb763531c18f7d710dde31e37c05884588",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제12조",
+            "제24조 c항"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "넉넉한 네트 높이가 깊이에 도움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-a-tennis-forehand/",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "준비 자세·몸 앞 타점"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--a-quick-tip-for-creating-topspin.html",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "톱스핀 margin of error"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:21:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-A-editorial-review.json",
+        "contentHash": "4dfa496a4e8ed0e7bb9f9f26af9418fb763531c18f7d710dde31e37c05884588"
       },
       "checks": [],
       "deployment": {
@@ -67739,7 +68189,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -67752,9 +68202,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 101 author B (executor); Risky batch 101 fix authors (executor)",
+      "readerQuestion": "한 달 동안 포핸드 깊이를 연습한 뒤 기록을 어떻게 돌아보고 다음 달 목표를 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3821cc9516e8f94f06ef3cd6a2162fc92d0c14b4b5f8c6ebe6155550daa656e4",
@@ -67764,18 +68214,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "1ea3f8cf7f9930a08b02db827db449f909c85c4b922d0d506737e31a353c439a",
-        "scores": {},
-        "score": null,
+        "contentHash": "50e800e0dec389153bf4d3e8d4e6c069cf11dfcbb8d7c91fa08bbd0853258f3f",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 15,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "Reflect on what happened…",
+            "코치·부모·팀 동료와 이야기",
+            "Lauer 외 2015-06-04"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제12조"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:21:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-B-editorial-review.json",
+        "contentHash": "50e800e0dec389153bf4d3e8d4e6c069cf11dfcbb8d7c91fa08bbd0853258f3f"
       },
       "checks": [],
       "deployment": {
@@ -67789,7 +68268,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -67802,9 +68281,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 101 author B (executor); Risky batch 101 fix authors (executor)",
+      "readerQuestion": "파트너와 함께 포핸드 깊이를 연습할 때 역할과 판정을 어떻게 나누나요?",
       "differentiation": null,
       "before": {
         "contentHash": "179fa349944c4eb41937c0a923f2c31fb47487229326da50f924429d0e739524",
@@ -67814,18 +68293,48 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "da42255819b5df0a8d3e34ae64af75681aa096a1f29a2cb52f0343fb2c53e639",
-        "scores": {},
-        "score": null,
+        "contentHash": "0c0bcbbb10e0227ee455117612983bd5e8b64e99cddc1dd2093d5508af55d59a",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "Keep It Deep Build Up 목표",
+            "Control It! 1분 세기(YB2 Ch02)",
+            "Budge: Hitting past service line counts two"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제1조 6.40m",
+            "제12조"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:21:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-B-editorial-review.json",
+        "contentHash": "0c0bcbbb10e0227ee455117612983bd5e8b64e99cddc1dd2093d5508af55d59a"
       },
       "checks": [],
       "deployment": {
@@ -67839,7 +68348,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -67852,9 +68361,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 101 author B (executor); Risky batch 101 fix authors (executor)",
+      "readerQuestion": "포핸드 깊이를 연습할 때 30분을 어떤 순서로 쓰면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "145e5cfa37b0d8e6a58725f092f0b30bf3f8d7a66c96e9dd9efd44ad45b12b73",
@@ -67864,18 +68373,49 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2c849e0da47874090799677c8dc986dac3fe2de3e374fab6d85f0f8a87d7d097",
-        "scores": {},
-        "score": null,
+        "contentHash": "960be60b9db8ca2a7145d935aafc17e092138b603dafd9a5c55086be898e5be0",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "Increase size and length of swing…",
+            "Hit with height, spin and speed for consistent depth(YB1 Ch08)",
+            "Use a combination of spin, height and speed…(Budge)",
+            "Progression 2 Crosscourt with outside stroke"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제1조 6.40m",
+            "제12조"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:21:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-B-editorial-review.json",
+        "contentHash": "960be60b9db8ca2a7145d935aafc17e092138b603dafd9a5c55086be898e5be0"
       },
       "checks": [],
       "deployment": {
@@ -67889,7 +68429,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -67902,9 +68442,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 101 author B (executor); Risky batch 101 fix authors (executor)",
+      "readerQuestion": "듀스나 브레이크포인트처럼 점수가 걸린 포인트에서 포핸드 깊이 계획을 어떻게 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "4d1f06bd5537eb504e011bfaf7e84037d1b62cc69d885fd383b20087a42c23cf",
@@ -67914,18 +68454,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3e9a6b1bb93823d4791098159aac98e0bb5f455f10e028dff92ed5bf9fc2fff0",
-        "scores": {},
-        "score": null,
+        "contentHash": "55a3988d63ac77a3de20ca050d356138823386f00262d1fe8a45508ef3c1b2cc",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제29조 25초",
+            "제12조"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "높이·스핀·속도",
+            "Leave It: Back opponent up with \"heavy\" deep ball"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:21:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-B-editorial-review.json",
+        "contentHash": "55a3988d63ac77a3de20ca050d356138823386f00262d1fe8a45508ef3c1b2cc"
       },
       "checks": [],
       "deployment": {
@@ -67939,7 +68508,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -67952,9 +68521,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 101 author B (executor); Risky batch 101 fix authors (executor)",
+      "readerQuestion": "포핸드 깊이가 좋아지고 있는지 몇 주 동안 무엇을 어떻게 세면 확인할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d3933d4fe606acd87ee9124b29471922f6cf05f8621b31ef0f3648b4d297944d",
@@ -67964,18 +68533,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f15a3d40ae58998b970a3aca0fb0b142d3ac1820cc874b083f4b21bc8e261ed8",
-        "scores": {},
-        "score": null,
+        "contentHash": "89ec62568c837864c97296518a809f609877c75d72664a7d29a643c549999afc",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제1조 6.40m(21피트)",
+            "제12조"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "Control It! 1분 서비스 라인 너머 세기(YB2 Ch02)",
+            "Hit with height, spin and speed…(Depth Drill)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:21:08+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch101-B-editorial-review.json",
+        "contentHash": "89ec62568c837864c97296518a809f609877c75d72664a7d29a643c549999afc"
       },
       "checks": [],
       "deployment": {
@@ -67989,7 +68587,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

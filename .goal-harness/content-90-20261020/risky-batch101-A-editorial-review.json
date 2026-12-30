@@ -1,0 +1,496 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-30T18:21:08+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 읽음: ITF 2026 Rules PDF(저장본, 제1·12·24(c)·29조), LTA 포핸드 Matt Smith(저장본), LTA 랠리 Matt Smith(라이브), LTA 꾸준함 Angela Crossley(라이브), USTA Tennis 101 Forehand Pettit(라이브), USTA topspin Karl Davies(저장본), USTA Net Generation Yellow PDF(라이브, 100,997자 중 앞 100,000자), USTA PD post-match(playerdevelopment.usta.com 저장본; usta.com 경로는 client_error). 9분 제한으로 PDF 마지막 997자와 Depth Drill 세부 진행 묘사는 직접 확인 못함(해당 항목 감점 반영).",
+  "scope": "/blog/tennis-forehand-depth-control-beginner-checklist; /blog/tennis-forehand-depth-control-common-mistakes; /blog/tennis-forehand-depth-control-comparison-guide; /blog/tennis-forehand-depth-control-equipment-setup; /blog/tennis-forehand-depth-control-match-application",
+  "items": [
+    {
+      "route": "/blog/tennis-forehand-depth-control-beginner-checklist",
+      "contentHash": "c99a02a6eea029826ea6aa8c9082f9f771eb9415ed4126f324e0308d5f933f54",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "준비 자세·타점·그립·팔로스루 설명이 LTA Matt Smith 글과 USTA Pettit 글에 그대로 맞는다.",
+        "ITF 제1·12·24조 c항 인용이 원문과 일치하고 '깊은 공' 기준을 편집부 기준으로 정직하게 표시했다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "자주 묻는 질문: 깊게 치려면 세게 쳐야 하나요?",
+          "reason": "'place the ball'을 '위치를 잡는 것'으로 옮겨, 몸의 위치 잡기로 읽힐 수 있음. LTA 원문은 힘 대신 공을 원하는 곳에 보내라(배치)는 뜻",
+          "fix": "'힘보다 공을 원하는 곳에 보내는 것(배치)이 꾸준함에 도움'으로 고치기"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "시작 전에 확인할 다섯 가지 표",
+          "reason": "표의 네트 높이·타점·가까이서 시작 행이 흔한 실수 편 표와 거의 같음",
+          "fix": "입문 편은 준비 자세·그립 등 입문 고유 항목 위주로, 겹치는 행은 링크로 대체"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "연습 후 한 줄 기록",
+          "reason": "예/아니오 기록만 있고 항목별로 '됐다'를 판단하는 기준이 없음",
+          "fix": "항목마다 '됐다'로 볼 관찰 기준 한 줄 추가(편집부 표시)"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입부·FAQ",
+          "reason": "'이번에 확인한 자료/확인하지 못했습니다' 같은 작업 과정 문장이 독자 문장에 반복됨",
+          "fix": "독자에게 필요한 범위 안내('공식 수치 자료는 없습니다')로 짧게 줄이기"
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-forehand-smith",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-a-tennis-forehand/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "준비 자세(발 앞쪽, 라켓 앞)",
+            "무릎~허리 높이 타점, 몸 앞",
+            "줄이 향하는 방향",
+            "악수 그립·그립 걱정 말기"
+          ]
+        },
+        {
+          "id": "lta-rallies-smith",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "네트 넉넉히 넘기기→깊이에 도움",
+            "짧은 코트에서 시작해 뒤로"
+          ]
+        },
+        {
+          "id": "usta-forehand-pettit",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "몸 조금 앞 타점",
+            "라켓면 조절 가능하면 어떤 그립이든",
+            "2017-01-01"
+          ]
+        },
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제1조 6.40m",
+            "제12조",
+            "제24조 c항"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 3개(common-mistakes, match-application, guide) 모두 본문 있음, blog-unavailable.js에 없음."
+      ],
+      "reviewedAt": "2026-12-30T18:21:08+09:00"
+    },
+    {
+      "route": "/blog/tennis-forehand-depth-control-common-mistakes",
+      "contentHash": "69aaa8b4fde3a9e0d9d895fdf31ebf13d4612b7a82471526978fdb89d2843f5f",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "실수 목록을 통계가 아닌 편집부 관찰로 명확히 표시했다.",
+        "팔로스루 FAQ가 LTA 원문(처음엔 길 필요 없음, 익숙해지면 반대쪽 어깨 위)과 정확히 맞는다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "흔한 실수 표 1행",
+          "reason": "'place the ball'을 '위치를 잡는 것'으로 옮겨, 몸의 위치 잡기로 읽힐 수 있음. LTA 원문은 힘 대신 공을 원하는 곳에 보내라(배치)는 뜻",
+          "fix": "'힘보다 공을 원하는 곳에 보내는 것(배치)이 꾸준함에 도움'으로 고치기"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "흔한 실수 네 가지 표",
+          "reason": "입문 편 표와 같은 근거·같은 연습(네트/짧은 공 따로 세기, 한 걸음씩 뒤로)이 반복됨",
+          "fix": "실수별로 입문 편에 없는 진단 신호(공이 떨어진 위치 패턴 등)를 추가해 차별화"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "고치는 순서",
+          "reason": "실수 네 가지 중 '늦은 타점'만 다루고 길게 나가는 공은 규칙 설명에 그침",
+          "fix": "길게 나가는 공에 대한 편집부 점검 순서 한 단계 추가"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "FAQ",
+          "reason": "'이번에 확인한 자료/확인하지 못했습니다' 같은 작업 과정 문장이 독자 문장에 반복됨",
+          "fix": "독자에게 필요한 범위 안내('공식 수치 자료는 없습니다')로 짧게 줄이기"
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-rallies-smith",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "힘보다 배치",
+            "네트 위 몇 피트 목표",
+            "짧은 코트에서 시작"
+          ]
+        },
+        {
+          "id": "lta-forehand-smith",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-a-tennis-forehand/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "몸 앞 무릎~허리 타점",
+            "팔로스루"
+          ]
+        },
+        {
+          "id": "lta-consistency-crossley",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/tennis-drills-to-help-build-consistency-in-your-game/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "둘 다 베이스라인에 있을 필요 없음"
+          ]
+        },
+        {
+          "id": "usta-forehand-pettit",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "몸 조금 앞 타점"
+          ]
+        },
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제12조",
+            "제24조 c항"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 2개 모두 본문 있음."
+      ],
+      "reviewedAt": "2026-12-30T18:21:08+09:00"
+    },
+    {
+      "route": "/blog/tennis-forehand-depth-control-comparison-guide",
+      "contentHash": "c48454bc939179528e8c72a943bf3e61de3b70ce348b095f7adc21c707b21a7a",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 네트 높이 원칙과 USTA Davies의 '꾸준함과 깊이의 핵심, 실수 여유'를 원문 그대로 대비했다.",
+        "플랫과의 수치 비교 자료가 없음을 정직하게 밝혔다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "두 접근 나란히 보기 표 '어떻게 하나' 행",
+          "reason": "'6시→12시'는 Pettit 글에만 있는데 'USTA(Davies·Pettit)'로 묶어 표기",
+          "fix": "'낮은 곳→높은 곳(Davies), 6시→12시(Pettit)'로 나눠 표기"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "맞는 상황 행",
+          "reason": "판단 규칙 세 줄이 다른 편(match-application, common-mistakes)의 규칙과 같음",
+          "fix": "비교 편만의 실험 방법(같은 공 수로 두 접근을 번갈아 세기 등) 추가"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "전체",
+          "reason": "두 접근의 상호작용(높이+회전)에 대해 '자료 없음'에서 멈춤",
+          "fix": "자료 범위 안에서 Davies 드릴을 높이 목표와 묶는 편집부 연습 예시 추가"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입부",
+          "reason": "\"기존 글은 톱스핀 대 플랫을 비교했지만\" 같은 개정 과정 설명이 독자에게 불필요",
+          "fix": "개정 이력 문장 삭제"
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-rallies-smith",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "네트 두 배 높이 원칙, 깊이에 도움",
+            "네트 위 몇 피트 목표"
+          ]
+        },
+        {
+          "id": "usta-topspin-davies",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--a-quick-tip-for-creating-topspin.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "톱스핀=꾸준함·깊이의 핵심",
+            "greater margin of error",
+            "네트 코드와 라켓 사이 드릴, rotate forward"
+          ]
+        },
+        {
+          "id": "usta-forehand-pettit",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "6시→12시",
+            "그립 무관"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 2개 모두 본문 있음. Davies 글은 페이지에 날짜 표기가 없음(본문의 '날짜 표기 없음'과 일치)."
+      ],
+      "reviewedAt": "2026-12-30T18:21:08+09:00"
+    },
+    {
+      "route": "/blog/tennis-forehand-depth-control-equipment-setup",
+      "contentHash": "f6acc5151a37bf91024936ca3f388719612b71010cbdc384422641f5dcd98cd8",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 8,
+        "intent": 8,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "근거 없는 텐션·사양 수치를 쓰지 않은 점이 정확성 면에서 안전하다.",
+        "장비 변경 전후를 같은 조건으로 세라는 비교 기록표가 실용적이다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "전체",
+          "reason": "장비 편인데 장비에 대한 실제 안내가 없고 연습 조건 표는 다른 편과 중복",
+          "fix": "장비 공식 자료(ITF 라켓 규정 제4조·부록 등)를 열어 확인 가능한 항목 1~2개를 넣거나 경로를 연습 조건 편으로 바꾸기"
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "이 글이 다루지 않는 것",
+          "reason": "다루지 않는 항목 나열이 본문의 큰 비중",
+          "fix": "확인 가능한 장비 점검(그립 상태·스트링 끊김 등 사실 점검) 추가"
+        },
+        {
+          "dimension": "language",
+          "points": 2,
+          "location": "도입부·FAQ",
+          "reason": "'이번에 제조사 사양 페이지를 확인하지 않았기 때문입니다', '기존 글은' 등 작업 과정 문장이 반복",
+          "fix": "작업 과정 문장을 삭제하고 '이 글은 장비 수치를 다루지 않습니다' 한 번만 쓰기"
+        },
+        {
+          "dimension": "intent",
+          "points": 2,
+          "location": "제목·경로",
+          "reason": "경로(equipment-setup)를 연 독자는 장비 설정을 기대하지만 본문은 연습 조건",
+          "fix": "제목과 요약 첫 문장에서 장비 수치를 다루지 않는다는 점을 먼저 밝히거나 장비 근거를 보강"
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제1조 23.77m·6.40m",
+            "제12조"
+          ]
+        },
+        {
+          "id": "lta-rallies-smith",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "짧은 코트에서 시작"
+          ]
+        },
+        {
+          "id": "lta-consistency-crossley",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/tennis-drills-to-help-build-consistency-in-your-game/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "작은 코트가 공 방향에 집중하게 함"
+          ]
+        },
+        {
+          "id": "usta-forehand-pettit",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--forehand.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "그립 무관"
+          ]
+        },
+        {
+          "id": "lta-forehand-smith",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-a-tennis-forehand/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "악수 그립"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "사실 오류는 없으나 네 차원이 모두 하한선에 걸려 있음. 다음 개정 때 장비 근거 보강 권장."
+      ],
+      "reviewedAt": "2026-12-30T18:21:08+09:00"
+    },
+    {
+      "route": "/blog/tennis-forehand-depth-control-match-application",
+      "contentHash": "4dfa496a4e8ed0e7bb9f9f26af9418fb763531c18f7d710dde31e37c05884588",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 제12조·제24조 c항을 경기 실점과 정확히 연결했다.",
+        "상황별 표에서 근거 칸과 편집부 선택을 분리했다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "경기 뒤 한 줄 기록",
+          "reason": "'(직접 기록)' 칸만 있어 예시 행이 도움이 적음",
+          "fix": "예시 숫자를 '예시'로 표시해 채우기"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "상황별 기본 선택",
+          "reason": "서브 리턴·복식 네트 앞 상대 등 경기 고유 상황이 빠짐",
+          "fix": "복식에서 깊이를 고르는 상황 한 행 추가(편집부 표시)"
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "FAQ",
+          "reason": "'이번에 확인한 자료/확인하지 못했습니다' 같은 작업 과정 문장이 독자 문장에 반복됨",
+          "fix": "독자에게 필요한 범위 안내('공식 수치 자료는 없습니다')로 짧게 줄이기"
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "제12조",
+            "제24조 c항"
+          ]
+        },
+        {
+          "id": "lta-rallies-smith",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "넉넉한 네트 높이가 깊이에 도움"
+          ]
+        },
+        {
+          "id": "lta-forehand-smith",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-a-tennis-forehand/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "준비 자세·몸 앞 타점"
+          ]
+        },
+        {
+          "id": "usta-topspin-davies",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--a-quick-tip-for-creating-topspin.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:21:08+09:00",
+          "claims": [
+            "톱스핀 margin of error"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 3개 모두 본문 있음."
+      ],
+      "reviewedAt": "2026-12-30T18:21:08+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-30T18:21:08+09:00",
+  "postReviewEdits": []
+}
