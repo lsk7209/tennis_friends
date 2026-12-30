@@ -1,0 +1,353 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-31T07:10:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 확인: ITF 2026 Rules PDF(라이브; Rule 12 라인, Rule 13 고정물, Rule 29 25/90/120초·5분 워밍업·세트 첫 게임 뒤와 타이브레이크 중 휴식 없음), USTA 'Tactical Tennis: Beating a Runner-Pusher'(usta.com 라이브, 2017-05-09; 저자 표기 없음, Michalowski는 캡션; playtennis.usta.com 주소는 robots 오류로 못 엶), Tennis Australia 용어집(도구가 2026-12-30 05:12 UTC 저장본을 돌려줌; lob·volley·smash·topspin·change of ends 확인, moonball 항목 없음). USTA 영상 내용은 확인 못함. blog-posts.js 제목·발췌는 읽고 반영함. 내부 링크는 모두 본문 있는 시리즈 슬러그이며 src/data/blog-unavailable.js에 이 시리즈 슬러그 없음.",
+  "scope": "/blog/tennis-moonball-opponent-plan-beginner-checklist; /blog/tennis-moonball-opponent-plan-common-mistakes; /blog/tennis-moonball-opponent-plan-equipment-setup; /blog/tennis-moonball-opponent-plan-match-application",
+  "items": [
+    {
+      "route": "/blog/tennis-moonball-opponent-plan-beginner-checklist",
+      "contentHash": "16dba1a9f6c5fd2b915966d571fb5b781cee7a0077a09ab9f759d5df2d5cde81",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Tennis Australia 용어집에 '문볼' 항목이 없다는 점을 정확히 밝히고 동호회 용어로 구분했습니다.",
+        "표에서 근거가 있는 칸만 출처를 달아 편집부 제안과 공식 내용을 나눴습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "전략 방향 하나만 들고 들어가기",
+          "reason": "USTA 페이지에는 저자 표기가 없고 Chris Michalowski는 캡션(USTA National Campus 담당자)으로만 나옵니다. 'USTA 글(Chris Michalowski)'은 저자 귀속을 단정합니다.",
+          "fix": "'USTA 글(2017년 5월 9일, Chris Michalowski 출연)'처럼 캡션 표기에 맞게 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "첫 게임 전에 볼 다섯 가지 표",
+          "reason": "1·2번 점검 항목에 '보고 나서 무엇을 할지'가 없어 실행으로 이어지지 않습니다.",
+          "fix": "각 항목에 확인 뒤 할 일 한 줄(편집부 제안)을 붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "규칙으로 먼저 정리할 두 가지",
+          "reason": "제12조·제29조 문장이 시리즈 다른 글과 거의 같은 문장으로 반복됩니다.",
+          "fix": "입문자에게 필요한 차이(셀프 저지 콜 순서 등)로 이 글만의 설명을 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "규칙으로 먼저 정리할 두 가지",
+          "reason": "같은 링크 문장 'ITF 2026 테니스 규칙'이 한 문단에 두 번 연속 나와 읽기 번거롭습니다.",
+          "fix": "한 문단에 링크는 한 번만 두세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:00:00+09:00",
+          "claims": [
+            "제12조: 라인에 닿은 공은 그 라인이 둘러싼 코트에 닿은 것으로 봄",
+            "제29조(a): 포인트 사이 최대 25초, 코트 교대 최대 90초, 세트 사이 최대 120초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없이 교대"
+          ]
+        },
+        {
+          "id": "usta-runner-pusher",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tactical-tennis--playing-the-runner-pusher.html",
+          "official": true,
+          "checkedAt": "2026-12-31T07:01:00+09:00",
+          "claims": [
+            "2017-05-09 게시, runner-pusher 상대로 'hitting behind your opponent or drawing them into the net' 제안(라이브 확인). 저자 표기는 없고 Michalowski는 사진/영상 캡션으로만 표기됨. 문볼·로브·타법 언급 없음"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-31T07:01:00+09:00",
+          "claims": [
+            "로브·발리·스매시·탑스핀 정의 일치, 'moonball' 항목 없음(도구가 돌려준 2026-12-30 05:12 UTC 저장본)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "ITF 제12조·제29조(25초) 문장은 PDF 원문과 일치. 응급·건강 문장 없음. 내부 링크 2개 모두 본문 있는 슬러그, blog-unavailable.js에 없음."
+      ],
+      "reviewedAt": "2026-12-31T07:10:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-moonball-opponent-plan-common-mistakes",
+      "contentHash": "f962e0090b24bf452c61fd02abc790dd85db27e3039ab29e1b8c3d8a8abb9aaa",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 글이 타법을 다루지 않는다는 한계를 본문에서 분명히 밝혔습니다.",
+        "장면을 점검 질문으로 바꿔 경기 뒤 돌아보기에 쓰기 쉽습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "근거 자료가 말하는 것과 말하지 않는 것",
+          "reason": "USTA 페이지에는 저자 표기가 없고 Chris Michalowski는 캡션(USTA National Campus 담당자)으로만 나옵니다. 'USTA 글(Chris Michalowski)'은 저자 귀속을 단정합니다.",
+          "fix": "'USTA 글(2017년 5월 9일, Chris Michalowski 출연)'처럼 캡션 표기에 맞게 고치세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "summary",
+          "reason": "요약은 네 실수를 '같은 쪽으로만 치기, 라인 콜 서두르기, 서두른 재시작, 무리한 강타'로 적지만 본문 표의 네 장면은 '상대가 베이스라인 뒤에만 있음'을 넣고 '무리한 강타'는 없습니다.",
+          "fix": "요약을 본문 표의 네 장면과 같게 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "점검을 연습으로 잇기",
+          "reason": "네 장면 중 '같은 쪽으로만 보냄' 외 세 장면은 다음 행동이 없습니다.",
+          "fix": "나머지 세 장면에도 다음 경기 목표 한 줄씩을 붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "네 가지 장면과 점검 질문",
+          "reason": "장면 넷이 USTA 두 방향·ITF 두 조항을 재배치한 수준이라 실수 분석의 깊이가 얕습니다.",
+          "fix": "각 장면이 왜 생기는지(편집부 관찰로 표시)를 한두 문장 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "근거 자료가 말하는 것과 말하지 않는 것",
+          "reason": "ITF 문단이 시리즈 다른 글과 거의 같은 문장입니다.",
+          "fix": "이 글 맥락(성급한 콜)에 맞게 다시 쓰세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "summary",
+          "reason": "요약이 본문과 달라 검색으로 들어온 독자가 기대한 '무리한 강타' 내용을 찾지 못합니다.",
+          "fix": "요약과 본문을 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:00:00+09:00",
+          "claims": [
+            "제12조: 라인에 닿은 공은 그 라인이 둘러싼 코트에 닿은 것으로 봄",
+            "제29조(a): 포인트 사이 최대 25초, 코트 교대 최대 90초, 세트 사이 최대 120초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없이 교대"
+          ]
+        },
+        {
+          "id": "usta-runner-pusher",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tactical-tennis--playing-the-runner-pusher.html",
+          "official": true,
+          "checkedAt": "2026-12-31T07:01:00+09:00",
+          "claims": [
+            "2017-05-09 게시, runner-pusher 상대로 'hitting behind your opponent or drawing them into the net' 제안(라이브 확인). 저자 표기는 없고 Michalowski는 사진/영상 캡션으로만 표기됨. 문볼·로브·타법 언급 없음"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-31T07:01:00+09:00",
+          "claims": [
+            "로브·발리·스매시·탑스핀 정의 일치, 'moonball' 항목 없음(도구가 돌려준 2026-12-30 05:12 UTC 저장본)"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T07:10:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-moonball-opponent-plan-equipment-setup",
+      "contentHash": "f714026f1b1febfa3f6c80cefa361ad80ae61db00d61d7ec66f48e67f095129d",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "확인하지 못한 장비 사양·장력 숫자를 지어내지 않고 없다고 밝혔습니다.",
+        "셀프 저지 콜 약속을 제12조와 연결했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "자주 묻는 질문 - 물 마시기",
+          "reason": "'길게 쉬는 것은 체인지오버 때로' 안내가 ITF 제29조의 '각 세트 첫 게임 뒤에는 휴식 없이 교대' 조건을 빠뜨립니다(거부권 수준은 아님: 다른 문장에서 규칙 조건을 바꾸진 않음).",
+          "fix": "'홀수 게임 뒤 코트 교대(세트 첫 게임 뒤 제외) 때'로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "가방에 넣을 것",
+          "reason": "글의 핵심인 준비물 목록에 근거 자료가 없고 ITF·용어집은 주변 문장만 받칩니다.",
+          "fix": "준비물 근거가 없으면 지금처럼 편집부 제안으로 두되, 경기 운영 부분에 USTA 등 운영 자료를 더하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "가방에 넣을 것",
+          "reason": "목록이 문볼 상대에만 해당하는 내용이 적고 일반 경기 준비물과 거의 같습니다.",
+          "fix": "문볼 상대에서 특히 필요한 이유를 항목마다 더 구체적으로 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "장비 이야기를 할 때 주의할 점",
+          "reason": "탑스핀 정의를 가져왔지만 이후 판단이 '위치와 타이밍으로 맞춰 보라'는 한 줄뿐입니다.",
+          "fix": "관찰·메모 방법을 기록법 편과 연결해 구체화하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "표 '여분 라켓'",
+          "reason": "'같은 감각의 라켓인지'가 무엇을 확인하라는지 모호합니다.",
+          "fix": "예: '평소 라켓과 무게·그립 크기가 같은지'처럼 쓰세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목·도입",
+          "reason": "'장비 세팅'을 찾는 독자에게 장비 내용이 없다는 점을 첫 문장에서 밝혔지만 결과적으로 준비물 목록이라 기대와 어긋납니다.",
+          "fix": "제목·요약에 '준비물'을 앞세우세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:00:00+09:00",
+          "claims": [
+            "제12조: 라인에 닿은 공은 그 라인이 둘러싼 코트에 닿은 것으로 봄",
+            "제29조(a): 포인트 사이 최대 25초, 코트 교대 최대 90초, 세트 사이 최대 120초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없이 교대"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-31T07:01:00+09:00",
+          "claims": [
+            "로브·발리·스매시·탑스핀 정의 일치, 'moonball' 항목 없음(도구가 돌려준 2026-12-30 05:12 UTC 저장본)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "건강·수분 섭취 효과 주장 없음(물은 준비물로만 언급)."
+      ],
+      "reviewedAt": "2026-12-31T07:10:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-moonball-opponent-plan-match-application",
+      "contentHash": "640e24c1c0ea6875c7bd449ffe188ccfa4109e64307930bf3434ade907db5c4e",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "경기 흐름을 네 단계로 나누고 USTA 방향과 편집부 시점을 표 안에서 구분했습니다.",
+        "USTA 글이 바꿀 시점을 정하지 않는다고 밝혀 출처 범위를 넘지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "계획을 바꾸는 시점",
+          "reason": "USTA 페이지에는 저자 표기가 없고 Chris Michalowski는 캡션(USTA National Campus 담당자)으로만 나옵니다. 'USTA 글(Chris Michalowski)'은 저자 귀속을 단정합니다.",
+          "fix": "'USTA 글(2017년 5월 9일, Chris Michalowski 출연)'처럼 캡션 표기에 맞게 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "계획을 바꾸는 시점",
+          "reason": "'연속으로 실점하면'의 횟수가 없어 실제로 바꿀 시점을 정하기 어렵습니다.",
+          "fix": "편집부 제안으로 기준 횟수(예: 같은 장면 두 번)를 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "규칙으로 지킬 것",
+          "reason": "규칙 문단이 시리즈 다른 글과 같은 문장 반복입니다.",
+          "fix": "경기 단계와 연결된 설명으로 다시 쓰세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "규칙으로 지킬 것",
+          "reason": "같은 링크 문장이 한 문단에 두 번 나옵니다.",
+          "fix": "링크를 한 번만 두세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:00:00+09:00",
+          "claims": [
+            "제12조: 라인에 닿은 공은 그 라인이 둘러싼 코트에 닿은 것으로 봄",
+            "제29조(a): 포인트 사이 최대 25초, 코트 교대 최대 90초, 세트 사이 최대 120초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없이 교대"
+          ]
+        },
+        {
+          "id": "usta-runner-pusher",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tactical-tennis--playing-the-runner-pusher.html",
+          "official": true,
+          "checkedAt": "2026-12-31T07:01:00+09:00",
+          "claims": [
+            "2017-05-09 게시, runner-pusher 상대로 'hitting behind your opponent or drawing them into the net' 제안(라이브 확인). 저자 표기는 없고 Michalowski는 사진/영상 캡션으로만 표기됨. 문볼·로브·타법 언급 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T07:10:00+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-31T07:10:00+09:00",
+  "postReviewEdits": []
+}

@@ -1,0 +1,366 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-31T07:13:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch 2026-12-31 KST: ITF 2026 Rules PDF (live; Rules 18, 19, 20, 22, 24(a), 29(a) read), LTA guide-to-serve-spins (live; Matt Smith, no article date), USTA returning first and second serves (live; 2021-10-06, no author), USTA learning-the-basics serve (stored copy retrieved 2026-12-30 14:32 UTC; Elliott Pettit, USTA Player Development, 2017-01-01). Internal links: only sibling series slugs, all with bodies in part10-scheduled-300.ts; none in src/data/blog-unavailable.js. Not verified: rendered HTML/contrast (read source only).",
+  "scope": "/blog/tennis-second-serve-spin-record-metrics; /blog/tennis-second-serve-spin-monthly-review; /blog/tennis-second-serve-spin-partner-drill; /blog/tennis-second-serve-spin-practice-routine; /blog/tennis-second-serve-spin-pressure-situation",
+  "items": [
+    {
+      "route": "/blog/tennis-second-serve-spin-record-metrics",
+      "contentHash": "0f4575bf205bdf72bca5107f5f7994cb3028cca124baa6d84e9f9995c397ae57",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제19조 폴트 정의를 a~d 전부 옮겼고, 렛을 시도에서 빼는 이유를 제22조 '앞선 폴트를 지우지 않음'과 연결했습니다.",
+        "그립·토스가 결과를 바꾼다고 단정하지 않는다고 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'무엇을 셀지'·FAQ 1번",
+          "reason": "제22조를 '네트·스트랩·밴드에 닿고 나머지는 정상이면 렛'으로만 적어, 네트 접촉 뒤 리시버에 닿은 경우와 리시버 미준비(b항)를 뺐습니다.",
+          "fix": "제22조 a·b항 전부를 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "USTA 서브 글의 작성자 소속을 'USTA National Campus'로 적었지만 열어 본 페이지(저장본)는 'Elliott Pettit, USTA Player Development'로 표시합니다.",
+          "fix": "소속을 'USTA Player Development'로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'그립과 토스를 메모 칸에 두는 이유'",
+          "reason": "USTA 문단이 practice-routine·monthly-review와 같습니다.",
+          "fix": "자매 글과 겹치는 문단을 줄이고 이 글의 질문에만 답하는 내용(예시·판단 사례)을 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'기록을 읽는 순서'",
+          "reason": "기록 예시(빈 칸이 채워진 한 주 예)가 없습니다.",
+          "fix": "가상의 한 주 기록 예시를 편집부 예시로 넣으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:13:00+09:00",
+          "claims": [
+            "제19조, 제22조"
+          ]
+        },
+        {
+          "id": "usta-serve",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--serve.html",
+          "official": true,
+          "checkedAt": "2026-12-31T07:13:00+09:00",
+          "claims": [
+            "컨티넨탈 그립, 토스, 회전 실험"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T07:13:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-second-serve-spin-monthly-review",
+      "contentHash": "1ad0c3a44781a6778ec0c36d0fa987b91796486342f89b0b96052da13f4befbd",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제20조(예외 단서 포함)와 제29조 a항(시작·끝 시점)을 원문과 맞게 옮겼습니다.",
+        "'다음 달 하나만 바꾸기'로 기록 글과 다른 쓰임을 줍니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "USTA 서브 글의 작성자 소속을 'USTA National Campus'로 적었지만 열어 본 페이지(저장본)는 'Elliott Pettit, USTA Player Development'로 표시합니다.",
+          "fix": "소속을 'USTA Player Development'로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "'그립과 토스를 돌아볼 때'",
+          "reason": "USTA 문단이 practice-routine·record-metrics와 글자 그대로 같습니다.",
+          "fix": "자매 글과 겹치는 문단을 줄이고 이 글의 질문에만 답하는 내용(예시·판단 사례)을 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "FAQ 3번·'규칙으로 확인할 것'",
+          "reason": "같은 규칙 문단이 본문과 FAQ에 되풀이되고, 월간 비교 예시가 없습니다.",
+          "fix": "중복 FAQ를 빼고 한 달 기록 예시와 판단 예를 넣으세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:13:00+09:00",
+          "claims": [
+            "제20조, 제29조 a항"
+          ]
+        },
+        {
+          "id": "usta-serve",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--serve.html",
+          "official": true,
+          "checkedAt": "2026-12-31T07:13:00+09:00",
+          "claims": [
+            "컨티넨탈 그립, 토스, 회전 실험"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T07:13:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-second-serve-spin-partner-drill",
+      "contentHash": "07604c882d785b55023a85e0e0484dcf4468bfb68128bfd097a8a694c399f63a",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 리턴 글의 'Take a step in' 조언을 원문 인용과 날짜(2021-10-06), 작성자 미표시까지 정확히 옮겼습니다.",
+        "드릴 단계와 기록 칸이 다른 글과 구별되는 고유 내용입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'판정과 서브 순서'",
+          "reason": "제22조를 '네트·스트랩·밴드에 닿고 나머지는 정상이면 렛'으로만 적어, 네트 접촉 뒤 리시버에 닿은 경우와 리시버 미준비(b항)를 뺐습니다.",
+          "fix": "제22조 a·b항 전부를 적으세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'판정과 서브 순서' 마지막 문장",
+          "reason": "'제20조대로 같은 쪽 코트 뒤에서'라고 하며 '잘못된 쪽에서 넣은 경우는 예외' 단서를 뺐습니다.",
+          "fix": "단서를 덧붙이거나 '제20조에 따라' 표현을 빼세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'판정과 서브 순서'",
+          "reason": "제19·22조 문단이 record-metrics와 같은 문장입니다.",
+          "fix": "자매 글과 겹치는 문단을 줄이고 이 글의 질문에만 답하는 내용(예시·판단 사례)을 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3단계 표",
+          "reason": "2단계 '공격적으로 나왔나'의 판단 기준이 없습니다.",
+          "fix": "예/아니오를 가를 관찰 기준을 편집부 제안으로 적으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "highlight",
+          "reason": "'한 걸음 들어와 서야 드릴 결과가 경기와 비슷해집니다'를 편집부 의견 표시 없이 사실처럼 단정했습니다.",
+          "fix": "'편집부 제안'으로 표시하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:13:00+09:00",
+          "claims": [
+            "제19·20·22조"
+          ]
+        },
+        {
+          "id": "usta-return",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-strategy--returning-first-and-second-serves.html",
+          "official": true,
+          "checkedAt": "2026-12-31T07:13:00+09:00",
+          "claims": [
+            "세컨드 서브 리턴: Take a step in, aggressive, depth and spin; 2021-10-06; 작성자 미표시"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T07:13:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-second-serve-spin-practice-routine",
+      "contentHash": "fa8b0a3681b9bb0412e2e4f77141cafd0900016796db1c313e3ed21efc534d92",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 글이 세컨드 서브·킥·톱스핀을 다루지 않는다고 밝혀 출처 범위를 정확히 지켰습니다.",
+        "제20조(예외 단서 포함)와 제29조 a항(25초, 시작·끝 시점)이 원문과 맞습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료·'USTA 글이 짚은 세 가지'",
+          "reason": "USTA 서브 글의 작성자 소속을 'USTA National Campus'로 적었지만 열어 본 페이지(저장본)는 'Elliott Pettit, USTA Player Development'로 표시합니다.",
+          "fix": "소속을 'USTA Player Development'로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "'USTA 글이 짚은 세 가지'",
+          "reason": "같은 USTA 문단이 record-metrics·monthly-review에 글자 그대로 반복됩니다.",
+          "fix": "자매 글과 겹치는 문단을 줄이고 이 글의 질문에만 답하는 내용(예시·판단 사례)을 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "30분 표",
+          "reason": "구간별 성공·실패 신호가 없습니다.",
+          "fix": "구간마다 다음 구간으로 넘어갈 기준을 편집부 제안으로 더하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:13:00+09:00",
+          "claims": [
+            "제20조, 제29조 a항"
+          ]
+        },
+        {
+          "id": "usta-serve",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--serve.html",
+          "official": true,
+          "checkedAt": "2026-12-31T07:13:00+09:00",
+          "claims": [
+            "컨티넨탈 그립이 회전에 가장 좋음, 토스 익숙해지기, 회전 실험, 작성자·2017-01-01"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "USTA 서브 글은 WebFetch 저장본(2026-12-30 14:32 UTC)으로 확인했습니다."
+      ],
+      "reviewedAt": "2026-12-31T07:13:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-second-serve-spin-pressure-situation",
+      "contentHash": "b6d11c341af669ac33a3c08384e0016cd30a132b4a2a89afde27fbc4e591009a",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "세컨드 서브 렛 뒤에도 다시 세컨드 서브라는 점을 제22조 원문과 맞게 설명했습니다.",
+        "마음가짐 대신 미리 정할 순서만 다룬다고 범위를 밝혔고 성공을 약속하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'규칙이 정한 시간과 순서'",
+          "reason": "제22조를 '네트·스트랩·밴드에 닿고 나머지는 정상이면 렛'으로만 적어, 네트 접촉 뒤 리시버에 닿은 경우와 리시버 미준비(b항)를 뺐습니다.",
+          "fix": "제22조 a·b항 전부를 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'상대는 어떻게 준비하나'",
+          "reason": "USTA 리턴 문단이 partner-drill과 같습니다.",
+          "fix": "자매 글과 겹치는 문단을 줄이고 이 글의 질문에만 답하는 내용(예시·판단 사례)을 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "순서표",
+          "reason": "듀스와 타이브레이크의 차이(제29조 a항: 타이브레이크 중 엔드 체인지 휴식 없음)를 다루지 않습니다.",
+          "fix": "타이브레이크 중 연속 플레이 규정을 덧붙이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "요약·excerpt",
+          "reason": "'듀스·타이브레이크'를 내세우지만 두 상황별 내용이 없습니다.",
+          "fix": "상황별 한 줄씩을 더하거나 '접전 포인트'로 표현을 넓히세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:13:00+09:00",
+          "claims": [
+            "제20·22·29(a)조"
+          ]
+        },
+        {
+          "id": "usta-return",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-strategy--returning-first-and-second-serves.html",
+          "official": true,
+          "checkedAt": "2026-12-31T07:13:00+09:00",
+          "claims": [
+            "세컨드 서브 리턴 한 걸음 들어오기"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T07:13:00+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-31T07:13:00+09:00",
+  "postReviewEdits": []
+}
