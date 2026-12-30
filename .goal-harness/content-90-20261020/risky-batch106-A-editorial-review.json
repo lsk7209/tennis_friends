@@ -1,0 +1,164 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-31T07:33:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch 2026-12-31 KST: ITF 2026 Rules PDF (stored copy retrieved 2026-12-30 21:13 UTC; Rule 12, Rule 29(a) incl. no-rest changeover and ITF-approval extension, Appendix VII points 1-9 read), LTA 'Playing on clay' (live, fetched twice; no author/date shown; Heather Watson three tips, Jay Clarke tips (spelled 'Jay Carke' on page), herringbone shoes, 'from the back of the court', 'stay in the points', 'more unnatural movement... practicing on court' read). Internal links: all point to sibling series slugs with bodies in part10-scheduled-300.ts; none listed in src/data/blog-unavailable.js. Not verified (7-minute limit): rendered HTML/contrast, metadata titles/excerpts beyond pressure-situation, LTA wording for 'players slide after hitting' (partner-drill). No health or price claims on these pages.",
+  "scope": "/blog/tennis-clay-court-adjustment-beginner-checklist; /blog/tennis-clay-court-adjustment-match-application",
+  "items": [
+    {
+      "route": "/blog/tennis-clay-court-adjustment-beginner-checklist",
+      "contentHash": "de782c81da9b626d16d51d1d0d4a32207198508e9c6ab6822f5596eb8e933eee",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 설명(느림·높은 바운드·멈추기 어려움·헤링본 신발)을 원문과 맞게 옮기고 근거 칸과 편집부 제안 칸을 나눴습니다.",
+        "부록 VII의 1·8·9항(클레이에서만 확인, 지우면 콜 인정, 네트 넘기 금지)을 정확히 옮겼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "표 '바운드 높이'",
+          "reason": "LTA 원문 'grip more'(표면이 공을 더 잡아 튀어 오름)를 '바운드가 더 잡힘'으로 옮겨 뜻이 흐립니다.",
+          "fix": "'거친 표면이 공을 더 붙잡아 높이 튀어 오름'처럼 옮기세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'첫날 30분'",
+          "reason": "10분씩 시간 배분은 근거 없는 편집부 제안이라 표시는 했지만 비교 편과 내용이 겹칩니다.",
+          "fix": "첫 방문에만 필요한 항목(예약·신발 규정 문의)을 앞에 두세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "LTA가 다루는 슬라이드 요령(헤더 왓슨)을 입문 편에서 한 줄도 다루지 않아 '멈추기' 항목이 얕습니다.",
+          "fix": "왓슨의 세 요령을 원문대로 한 줄 덧붙이세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "전체 페이지",
+          "reason": "렌더링된 HTML과 대비를 열어 보지 못하고 소스만 읽었습니다(7분 제한).",
+          "fix": "렌더링 화면에서 표 캡션·대비 4.5:1을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-clay",
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "official": true,
+          "checkedAt": "2026-12-31T07:33:00+09:00",
+          "claims": [
+            "느리게 플레이",
+            "높은 바운드",
+            "멈추고 방향 바꾸기 어려움",
+            "헤링본 클레이 신발"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:33:00+09:00",
+          "claims": [
+            "제12조",
+            "부록 VII 1·8·9항"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T07:33:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-clay-court-adjustment-match-application",
+      "contentHash": "681585513b69c763450171dada51d6ebfed1a1ccc764f32edd97a76b63698b88",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제29조 휴식 없는 교대 단서와 부록 VII 2~5항(요청 조건·직접 확인·원래 콜 유지·최종 판정)을 정확히 옮겼습니다.",
+        "Jay Clarke의 서브·회전 팁을 원문 뜻대로 상황별로 나눴습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ 3·'경기 전에 정할 것'",
+          "reason": "제29조(a)의 'ITF 승인 시 90초·120초 연장 가능' 단서는 빠졌습니다(클럽 규정 우선 문구로 일부 보완).",
+          "fix": "'대회가 ITF 승인으로 늘릴 수 있음'을 한 줄 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'경기 전에 정할 것'",
+          "reason": "항목이 둘뿐이라 경기 전 준비가 얇습니다.",
+          "fix": "신발 규정·리턴 위치 시험 등 시리즈 항목을 연결하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "표 '리턴'",
+          "reason": "리턴 위치 근거가 비교·입문 편과 같은 문장 반복입니다.",
+          "fix": "실전에서만 쓰는 판단(점수 상황별)을 더하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "전체 페이지",
+          "reason": "렌더링된 HTML과 대비를 열어 보지 못하고 소스만 읽었습니다(7분 제한).",
+          "fix": "렌더링 화면에서 표 캡션·대비 4.5:1을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-clay",
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "official": true,
+          "checkedAt": "2026-12-31T07:33:00+09:00",
+          "claims": [
+            "Jay Clarke 서브·회전 팁",
+            "베이스라인 뒤에 서는 경향",
+            "긴 랠리·확률 높은 테니스"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:33:00+09:00",
+          "claims": [
+            "제29조(a)",
+            "부록 VII 2·3·4·5·8·9항"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T07:33:00+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-31T07:33:00+09:00",
+  "postReviewEdits": []
+}

@@ -3059,11 +3059,11 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-clay-court-adjustment-beginner-checklist",
-    title: "클레이 코트 처음 밟기 전 확인할 체크리스트",
-    excerpt:
-      "클레이 코트를 처음 경험하는 사람이 라인콜 방식, 신발, 바운스 차이까지 미리 확인해두면 좋은 항목을 정리했다.",
+    title: "클레이 코트 처음 갈 때 확인할 다섯 가지",
+    excerpt: "클레이 코트에 처음 갈 때 공의 속도, 바운드, 멈추기, 신발, 라인 판정 다섯 가지를 LTA 안내와 ITF 2026 규칙에 맞춰 정리했습니다.",
     category: "상황별 팁",
-    tags: ["클레이코트", "풋워크", "코트 적응", "전술", "코트", "초보가"],
+    tags: ["클레이코트", "코트 적응", "입문", "체크리스트", "볼 마크"],
+    updatedAt: "2026-12-31T07:27:18+09:00",
   },
   {
     id: "tennis-clay-court-adjustment-common-mistakes",
@@ -3075,19 +3075,19 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-clay-court-adjustment-practice-routine",
-    title: "클레이 코트 연습, 슬라이드 스텝부터 순서대로",
-    excerpt:
-      "클레이 코트 적응을 위한 연습 세션을 슬라이드 스텝, 긴 랠리, 드롭샷 순서로 나눠 시간 배분을 정리했다.",
+    title: "클레이 코트 연습 순서: 미끄러지기부터 서브 뒤 준비까지",
+    excerpt: "LTA 글이 권하는 미끄러지기, 베이스라인 뒤 위치, 회전 랠리, 속도를 줄인 서브를 한 세션 순서로 정리했습니다.",
     category: "상황별 팁",
-    tags: ["클레이코트", "풋워크", "코트 적응", "전술", "코트", "20분"],
+    tags: ["클레이코트", "연습 루틴", "풋워크", "코트 적응", "LTA"],
+    updatedAt: "2026-12-31T07:27:09+09:00",
   },
   {
     id: "tennis-clay-court-adjustment-match-application",
-    title: "클레이 코트 실전에서 랠리를 길게 가져가는 전략",
-    excerpt:
-      "실제 클레이 코트 경기에서 랠리를 길게 이어가고 드롭샷으로 상대 체력을 소모시키는 실전 전략을 정리했다.",
+    title: "클레이 코트 경기에서 바로 쓰는 다섯 가지 적용법",
+    excerpt: "클레이 경기의 서브, 긴 랠리, 리턴, 라인 근처 공, 코트 교대에 LTA 안내의 선수 팁과 ITF 2026 규칙을 어떻게 적용할지 정리했습니다.",
     category: "상황별 팁",
-    tags: ["클레이코트", "풋워크", "코트 적응", "전술", "코트", "실제"],
+    tags: ["클레이코트", "실전", "경기 운영", "볼 마크", "코트 적응"],
+    updatedAt: "2026-12-31T07:27:18+09:00",
   },
   {
     id: "tennis-clay-court-adjustment-comparison-guide",
@@ -3099,19 +3099,19 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-clay-court-adjustment-record-metrics",
-    title: "클레이 시즌 기록으로 확인하는 풋워크 변화",
-    excerpt:
-      "클레이 코트 적응 과정을 감이 아니라 랠리 길이와 슬라이드 안정감 기록으로 몇 주에 걸쳐 확인하는 방법을 정리했다.",
+    title: "클레이 코트 기록법: 랠리 길이·선 위치·슬라이드 체크",
+    excerpt: "클레이에서 랠리 길이, 베이스라인 뒤 선 위치, 슬라이드 요령 세 가지를 같은 기준으로 적는 기록표입니다. 근거는 LTA 글입니다.",
     category: "상황별 팁",
-    tags: ["클레이코트", "풋워크", "코트 적응", "전술", "코트", "기록으로"],
+    tags: ["클레이코트", "기록법", "풋워크", "코트 적응", "LTA"],
+    updatedAt: "2026-12-31T07:27:09+09:00",
   },
   {
     id: "tennis-clay-court-adjustment-partner-drill",
-    title: "파트너와 함께 하는 클레이 코트 풋워크 드릴",
-    excerpt:
-      "혼자 익히기 어려운 클레이 코트 슬라이드 스텝과 균형 감각을 파트너와 함께 확인하고 교정하는 드릴을 정리했다.",
+    title: "클레이 코트 파트너 드릴: 슬라이드 세 가지를 서로 봐 주기",
+    excerpt: "LTA 글에 실린 헤더 왓슨의 슬라이드 요령 세 가지를 관찰 항목으로 삼아, 둘이 역할을 나눠 확인하는 4단계 드릴입니다.",
     category: "상황별 팁",
-    tags: ["클레이코트", "풋워크", "코트 적응", "전술", "코트", "파트너와"],
+    tags: ["클레이코트", "파트너 훈련", "슬라이드", "풋워크", "LTA"],
+    updatedAt: "2026-12-31T07:27:09+09:00",
   },
   {
     id: "tennis-clay-court-adjustment-equipment-setup",
@@ -3131,11 +3131,11 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-clay-court-adjustment-monthly-review",
-    title: "클레이 시즌 한 달 점검, 다음 시즌 목표 잡기",
-    excerpt:
-      "클레이 코트 시즌 한 달을 돌아보고 체력과 풋워크 변화를 점검한 뒤 다음 시즌 전환을 준비하는 방법을 정리했다.",
+    title: "클레이 코트 한 달 점검표: 다음 달 연습 주제 하나 고르기",
+    excerpt: "LTA 글이 권하는 클레이 조정 네 가지를 주별로 예/아니오로 묶어 보고, 다음 달 연습 주제 하나를 고르는 점검표입니다.",
     category: "상황별 팁",
-    tags: ["클레이코트", "풋워크", "코트 적응", "전술", "코트", "한"],
+    tags: ["클레이코트", "월간 점검", "풋워크", "코트 적응", "LTA"],
+    updatedAt: "2026-12-31T07:27:09+09:00",
   },
   {
     id: "tennis-hardcourt-recovery-plan-beginner-checklist",
