@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:37:57.977Z",
+  "updatedAt": "2026-12-30T09:10:44.864Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -84047,9 +84047,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 99 author A (executor); Risky batch 99 fix authors (executor)",
+      "readerQuestion": "서브 리턴을 처음 배울 때 무엇부터 확인하면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "695637245ed80befbbae1e05aa060ba157a08bd8efd1f97c51e3c044e662346b",
@@ -84059,18 +84059,61 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "b9e9e829b03379ec8d1dddd3efabaa21ef75de96001c921dd10af1e40760f03a",
-        "scores": {},
-        "score": null,
+        "contentHash": "71c7f6ada2919a9dde83209b28d363769c1905f704e545241d99f6c8362dbd4a",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/simple-steps-to-improve-your-return-of-serve/",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "준비 자세",
+            "빠른/느린 서브 위치",
+            "몸 모양·타점 관찰",
+            "1서브 막기",
+            "2서브 긴 스윙"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-strategy--returning-first-and-second-serves.html",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "2서브 한 걸음 들어서기",
+            "2021-10-06 날짜"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "제8조 사례 1",
+            "제21조",
+            "제22조"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:10:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json",
+        "contentHash": "71c7f6ada2919a9dde83209b28d363769c1905f704e545241d99f6c8362dbd4a"
       },
       "checks": [],
       "deployment": {
@@ -84084,7 +84127,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -84097,9 +84140,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 99 author A (executor); Risky batch 99 fix authors (executor)",
+      "readerQuestion": "서브 리턴에서 자주 하는 실수는 무엇이고 어떤 순서로 고치면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "e7b677836463d952d917631d3ee1a63ab26f3db99b074b12f7a7e6a8514691ea",
@@ -84109,18 +84152,59 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "562ef4c2bbd44cb25aa9d87c31acfea63d0f7c2f56c6876c4a9381886544bb4b",
-        "scores": {},
-        "score": null,
+        "contentHash": "d4e295ba72ef25a85cce82e28cb28f7ab7eb7563f3bf93246a7a7ae20916b542",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/simple-steps-to-improve-your-return-of-serve/",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "위치",
+            "1서브 막기",
+            "바운드 전 라켓 준비·몸 앞 타점",
+            "넓은 서브 크로스"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-strategy--returning-first-and-second-serves.html",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "넓은 서브 크로스가 확률 높음",
+            "2서브 한 걸음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "제21조",
+            "제22조 a·b, 그 서브만 다시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:10:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json",
+        "contentHash": "d4e295ba72ef25a85cce82e28cb28f7ab7eb7563f3bf93246a7a7ae20916b542"
       },
       "checks": [],
       "deployment": {
@@ -84134,7 +84218,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -84147,9 +84231,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 99 author A (executor); Risky batch 99 fix authors (executor)",
+      "readerQuestion": "1서브와 2서브, 서브 방향에 따라 리턴을 어떻게 다르게 해야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "69884ea392823032e31246fcb1812fb81edbbe1011ac38df3efe36559da795e5",
@@ -84159,18 +84243,50 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "9f3d370fb3cff277da56f8c235e9186e08ddbd4b70003fe86d058ccacc3f4f27",
-        "scores": {},
-        "score": null,
+        "contentHash": "ca02cba78920adc3673577cc384061b717bc8452973437ee38b46184034748ee",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/simple-steps-to-improve-your-return-of-serve/",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "T: 가운데 또는 확률 조금 낮은 다운더라인",
+            "몸: 가운데·발 쪽",
+            "와이드: 네트 가운데 위 크로스",
+            "1서브 막기·2서브 긴 스윙"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-strategy--returning-first-and-second-serves.html",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "와이드 크로스",
+            "몸·T 가운데",
+            "2서브 한 걸음·깊이와 회전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:10:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json",
+        "contentHash": "ca02cba78920adc3673577cc384061b717bc8452973437ee38b46184034748ee"
       },
       "checks": [],
       "deployment": {
@@ -84184,7 +84300,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -84197,9 +84313,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 99 author A (executor); Risky batch 99 fix authors (executor)",
+      "readerQuestion": "서브 리턴 연습을 하려면 공, 코트, 신발을 어떻게 준비하면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "9fb39694cb40451f7c4427c43df50d9f5813fc3779522316f5b327cc7b6cfab3",
@@ -84209,18 +84325,67 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e9827bf698b8dcac10df58e870d8e319bfb506cd00048818f9be090c71f84b93",
-        "scores": {},
-        "score": null,
+        "contentHash": "edc2c34ee15afe09701712027a2612ad858cea69dbbb84d4f0b6e6bafc31e7d1",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "Serve and Return 활동",
+            "폼·레드/오렌지/그린 볼",
+            "60피트·78피트 베이스라인",
+            "trap on strings, 네 번 뒤 교대",
+            "athletic ready position"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/athletic-shoes",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "solid tread, stability in all directions",
+            "하루 끝·운동 뒤 착용",
+            "1/2인치",
+            "평소 양말",
+            "뒤꿈치 고정",
+            "끈 조이기",
+            "쿠션은 사용하지 않아도 시간이 지나면 덜 효과적",
+            "테니스 전문점"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/symptoms/foot-pain/ankle-pain/",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "See a GP 5항목",
+            "Contact NHS 111 5항목",
+            "검토일 2025-11-20"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:10:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json",
+        "contentHash": "edc2c34ee15afe09701712027a2612ad858cea69dbbb84d4f0b6e6bafc31e7d1"
       },
       "checks": [],
       "deployment": {
@@ -84234,7 +84399,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -84247,9 +84412,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 99 author A (executor); Risky batch 99 fix authors (executor)",
+      "readerQuestion": "연습한 서브 리턴을 실제 경기에서 어떻게 적용할까?",
       "differentiation": null,
       "before": {
         "contentHash": "3eb5a6454f6e90dc7832d11e8317de59dcf65ec07d622a10110e52c17b706971",
@@ -84259,18 +84424,70 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "017c84ed7347e38335f89169a27795c41dc96e70ac083305ca94eab3a2ce2119",
-        "scores": {},
-        "score": null,
+        "contentHash": "37b930a7aa3350a6a7aa738659947df5192a9db74ab5c62ad34fdb4d66bbd2aa",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/simple-steps-to-improve-your-return-of-serve/",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "몸 모양·타점 관찰",
+            "위치",
+            "1서브 막기",
+            "2서브 긴 스윙·약한 쪽"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-strategy--returning-first-and-second-serves.html",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "확률 높은 샷",
+            "2서브 한 걸음·깊이·회전"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "Class 4 Activity 5: Returning team comes to the net on the second serve return"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "제8조 사례 1",
+            "제21조",
+            "제22조",
+            "제29조 a항 25초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:10:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-A-editorial-review.json",
+        "contentHash": "37b930a7aa3350a6a7aa738659947df5192a9db74ab5c62ad34fdb4d66bbd2aa"
       },
       "checks": [],
       "deployment": {
@@ -84284,7 +84501,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -84297,9 +84514,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 99 author B (executor); Risky batch 99 fix authors (executor)",
+      "readerQuestion": "한 달 동안 리턴을 연습한 뒤 무엇을 어떻게 돌아보고 다음 달 목표를 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "2df3adff95f9617db60560fdb9da8d5e48727f8da3bc3800eba55efa6beb93ce",
@@ -84309,18 +84526,59 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7ac96f5177e43b862b5c6756a10c27026617a819caa37699f1a9a688209fe2a7",
-        "scores": {},
-        "score": null,
+        "contentHash": "1a61ed302aec5c37c707ee13ae565e3d16b35e644feb0dcdc3b47608cfbe4596",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "Reflect on what happened and understand why it happened",
+            "코치와 하루·내일 계획 이야기",
+            "코치·부모·동료와 이야기",
+            "날짜·저자"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "First Four goal: return and split-step with proper recovery",
+            "Return and Come In: all second serves",
+            "© 2019"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "split step 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:10:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json",
+        "contentHash": "1a61ed302aec5c37c707ee13ae565e3d16b35e644feb0dcdc3b47608cfbe4596"
       },
       "checks": [],
       "deployment": {
@@ -84334,7 +84592,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -84347,9 +84605,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 99 author B (executor); Risky batch 99 fix authors (executor)",
+      "readerQuestion": "파트너와 함께 서브 리턴을 연습하려면 어떤 연습을 어떤 순서로 하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "7327bcaa716a39fcfd573eab06693fa8d23005d0224f6bcffe2ca63427d11406",
@@ -84359,18 +84617,49 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "29d1b1884caf3527222abfad0c0075f98e0943ff4d1c50efa5adaea7db244234",
-        "scores": {},
-        "score": null,
+        "contentHash": "fef8d4fd35d1ea9084141ea25fd54118d12607ea8c11139762ded68a783467f5",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "Serve Plus One mission",
+            "First Four mission·goal",
+            "Return the Cannon scoring·setup(두 팀)",
+            "Step Up setup·coaching tip"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "제21조",
+            "제26조 Hindrance"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:10:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json",
+        "contentHash": "fef8d4fd35d1ea9084141ea25fd54118d12607ea8c11139762ded68a783467f5"
       },
       "checks": [],
       "deployment": {
@@ -84384,7 +84673,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -84397,9 +84686,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 99 author B (executor); Risky batch 99 fix authors (executor)",
+      "readerQuestion": "짧은 코트 시간 안에 서브 리턴을 집중해서 연습하려면 어떤 순서로 하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "57ff9ceefa6a2f9d854e7bfa7f299d755096927c6530812a1a72ec64bedf7825",
@@ -84409,18 +84698,58 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "b0772094ec996d840d132b2207e9801f24b9abe83952d760f525adac95fd222b",
-        "scores": {},
-        "score": null,
+        "contentHash": "23586f8e57ecb819673a844282c5784f3f92f59c4084235f659bd62a5b06e5c9",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "Five-Minute Warmup mission",
+            "Serve Plus One",
+            "First Four goal",
+            "Return and Come In"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "split step 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "제21조",
+            "제29조 a항 25초와 측정 구간"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:10:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json",
+        "contentHash": "23586f8e57ecb819673a844282c5784f3f92f59c4084235f659bd62a5b06e5c9"
       },
       "checks": [],
       "deployment": {
@@ -84434,7 +84763,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -84447,9 +84776,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 99 author B (executor); Risky batch 99 fix authors (executor)",
+      "readerQuestion": "브레이크포인트에서 리턴할 때 무엇을 미리 정해 두면 그 자리에서 덜 망설이나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3782b015954b559de89d779619698aa19e873302fe5dc140531f6b1d8626fdb0",
@@ -84459,18 +84788,56 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5087e464aa4e05f15e7917781c27121789282b2b114f709f0a35cae2f0d578aa",
-        "scores": {},
-        "score": null,
+        "contentHash": "51119155bd110b90a1f9412ab0828f220b13c97dd7defdad2905788bca13dafe",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "break point 정의와 점수 목록"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "제21조",
+            "제29조 a항 25초·90초"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "Return the Cannon",
+            "Return and Come In"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:10:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json",
+        "contentHash": "51119155bd110b90a1f9412ab0828f220b13c97dd7defdad2905788bca13dafe"
       },
       "checks": [],
       "deployment": {
@@ -84484,7 +84851,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -84497,9 +84864,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 99 author B (executor); Risky batch 99 fix authors (executor)",
+      "readerQuestion": "서브 리턴이 나아지고 있는지 몇 주 동안 무엇을 어떻게 기록하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "6dc5af77d34886c7752342fd7eeb7542a95a9ca50082d98e8306a2a755dd9d94",
@@ -84509,18 +84876,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3e4a496e443cb8b25745e90300e96936fb1eee458a012bbff6d22fc9877da06b",
-        "scores": {},
-        "score": null,
+        "contentHash": "c6ef65094fd9bb415e6ab890ccafa2f855f718e6828e1a9438a46c6a362d3ce5",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 98,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "receiver",
+            "fault",
+            "ace 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "First Four goal 문구"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:10:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch99-B-editorial-review.json",
+        "contentHash": "c6ef65094fd9bb415e6ab890ccafa2f855f718e6828e1a9438a46c6a362d3ce5"
       },
       "checks": [],
       "deployment": {
@@ -84534,7 +84930,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -95739,9 +96135,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 98 author A (executor); Risky batch 98 fix authors (executor)",
+      "readerQuestion": "발리를 처음 배울 때 첫 발과 준비 자세에서 무엇부터 확인하면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "079278cc134983ca328cd9f5dd52a3512fc42d2ec6f0cd13f459eda67eea1071",
@@ -95751,18 +96147,48 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "09381fea65c0bd8d62a7af9417cf44aa72f4f4317c50d38952907037069bba53",
-        "scores": {},
-        "score": null,
+        "contentHash": "c2ab74d96a9cbb35f1fc05765ed3fe2a54846e295610168b5c61071eeaa339de",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "네트 약 4피트·서비스 박스 앞쪽 언더핸드 토스",
+            "Keep racquet up above the wrist",
+            "Split step as partner hits the ball",
+            "Recover to ready position은 다른 활동(Class 2·4)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/foot-pain/ankle-pain/",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "GP 5개 항목·NHS 111 긴급 5개 항목(뚝·갈리는·펑 소리 포함) 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:08:30+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json",
+        "contentHash": "c2ab74d96a9cbb35f1fc05765ed3fe2a54846e295610168b5c61071eeaa339de"
       },
       "checks": [],
       "deployment": {
@@ -95776,7 +96202,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -95789,9 +96215,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 98 author A (executor); Risky batch 98 fix authors (executor)",
+      "readerQuestion": "발리 첫 발이 늦을 때 어떤 실수부터 확인해야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "f3174b9d76cfa6b9fc71869788f7376a5d593e6c5e0ab795fb97117bb3a668a9",
@@ -95801,18 +96227,57 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "fe873ffea91330bd3f016746c6c9aa764824091a88fbb593ff2544d685c7a839",
-        "scores": {},
-        "score": null,
+        "contentHash": "eae704fc1b972b65a31effe7926d42f4c3d971f74e5042b9b422a796c3fa06c3",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "Split step as partner hits the ball",
+            "Keep racquet up above the wrist",
+            "Charge! Doubles: Follow your shot in (Class 5)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "24조 (g) 네트·포스트·코드·스트랩/밴드·상대 코트 접촉 실점",
+            "24조 (h) 공이 네트를 넘기 전 타구 실점"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/foot-pain/ankle-pain/",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "GP 5개 항목·NHS 111 긴급 5개 항목(뚝·갈리는·펑 소리 포함) 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:08:30+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json",
+        "contentHash": "eae704fc1b972b65a31effe7926d42f4c3d971f74e5042b9b422a796c3fa06c3"
       },
       "checks": [],
       "deployment": {
@@ -95826,7 +96291,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -95839,9 +96304,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 98 author A (executor); Risky batch 98 fix authors (executor)",
+      "readerQuestion": "발리 첫 발 연습에서 초보와 중급자는 무엇을 다르게 해야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "dcd4c38435245eff82c44b81b32333266ea666413e4c7fa268292b9b1654bce6",
@@ -95851,18 +96316,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "134c4f8597a62c87de47ca4231a1380f47295baee053c4d60928cb8f2c401a92",
-        "scores": {},
-        "score": null,
+        "contentHash": "4232b5aa0166dad1cb615230fd99c6f31b98ee1689ed5d99d72216955ea2ade2",
+        "scores": {
+          "facts": 23,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "Intro to Volley 단계(토스·드롭 히트, 백핸드 쪽, 번갈아)",
+            "Up-and-Back Volley: Player 1 drop-hit 후 네트로 와서 split step, Player 2 서비스 라인",
+            "Split step as partner hits the ball"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/foot-pain/ankle-pain/",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "GP 5개 항목·NHS 111 긴급 5개 항목(뚝·갈리는·펑 소리 포함) 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:08:30+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json",
+        "contentHash": "4232b5aa0166dad1cb615230fd99c6f31b98ee1689ed5d99d72216955ea2ade2"
       },
       "checks": [],
       "deployment": {
@@ -95876,7 +96370,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -95889,9 +96383,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 98 author A (executor); Risky batch 98 fix authors (executor)",
+      "readerQuestion": "발리 첫 발이 불안할 때 신발·코트·소지품에서 무엇을 점검해야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "179f263af0dbc2f32be58b4b20071f6b42d01a22176f521a8a391bb5be5cac3f",
@@ -95901,18 +96395,46 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "8fdb95ba2292bc4f66f9963bf4863aa4646a414158811663c8d473f0551e67ba",
-        "scores": {},
-        "score": null,
+        "contentHash": "5ebfdd439d0d46e94bc84dc2b32cee5ae2836a0bf7f06ee8f8d6efb5bf4e1050",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "24조 (g) 라켓(손에 들었든 아니든)·입거나 든 것의 네트·포스트/싱글 스틱·코드·케이블·스트랩/밴드·상대 코트 접촉",
+            "24조 (i) 라켓 외 몸·소지품에 공 접촉 실점"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/foot-pain/ankle-pain/",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "GP 5개 항목·NHS 111 긴급 5개 항목(뚝·갈리는·펑 소리 포함) 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:08:30+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json",
+        "contentHash": "5ebfdd439d0d46e94bc84dc2b32cee5ae2836a0bf7f06ee8f8d6efb5bf4e1050"
       },
       "checks": [],
       "deployment": {
@@ -95926,7 +96448,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -95939,9 +96461,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 98 author A (executor); Risky batch 98 fix authors (executor)",
+      "readerQuestion": "경기에서 발리 첫 발을 장면별로 어떻게 적용하면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "63ef9bf2dc0e44385d87036c0ac6ea3a30e77a7918c8ef60fa49b85e292a38eb",
@@ -95951,18 +96473,56 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a3773c462dad1a7d36bf9cb6a9887c31de73f46af7ac214d8d9d83bdf86fe56f",
-        "scores": {},
-        "score": null,
+        "contentHash": "53349edaff2167bc71c7eeffbc98f2ffc6cdb990980afa6c58574a49130fcadd",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "Charge! Doubles: 듀스 쪽 베이스라인 서버 drop-hit 후 네트로, Follow your shot in",
+            "All-Positions Doubles: Track the ball and move with your partner, Level 2 Net players can't let ball bounce, Class 4 Level 3 두 번째 서브 리턴 후 네트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "24조 (g)(h)",
+            "26조 고의적 방해 시 방해받은 선수 득점"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.nhs.uk/conditions/foot-pain/ankle-pain/",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "GP 5개 항목·NHS 111 긴급 5개 항목(뚝·갈리는·펑 소리 포함) 일치"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:08:30+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-A-editorial-review.json",
+        "contentHash": "53349edaff2167bc71c7eeffbc98f2ffc6cdb990980afa6c58574a49130fcadd"
       },
       "checks": [],
       "deployment": {
@@ -95976,7 +96536,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -95989,9 +96549,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 98 author B (executor); Risky batch 98 fix authors (executor)",
+      "readerQuestion": "한 달 동안 발리 첫 발을 연습한 뒤 무엇을 기준으로 돌아보고 다음 달 목표를 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "7b52e72145a13ca3df0e85be198001662f6eb96d5f8039d614361879c9720ca8",
@@ -96001,18 +96561,57 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "31bf0e83f1b00643d419101ce4abd8523475e04221af7bbcef32b77f5a2d529c",
-        "scores": {},
-        "score": null,
+        "contentHash": "ecbc0426febf5ffb996dfbee4fb5bdb7d34ede9c75b1319c329bada34f814122",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "Up and Back Volley Mission: Approach, split and volley",
+            "Charge! Doubles: Return serve and split-step inside service line",
+            "Hi-Lo: Split-step and move forward to volley",
+            "2019 표기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "발리·스플릿 스텝 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "24조 (h)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:08:30+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json",
+        "contentHash": "ecbc0426febf5ffb996dfbee4fb5bdb7d34ede9c75b1319c329bada34f814122"
       },
       "checks": [],
       "deployment": {
@@ -96026,7 +96625,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -96039,9 +96638,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 98 author B (executor); Risky batch 98 fix authors (executor)",
+      "readerQuestion": "둘이서 발리 첫 발을 연습하고 서로 확인하려면 어떤 드릴을 하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "cd84a697fd3c94d41d30765ad37c38564909c2acdb2601ead34ff78c218f9b6e",
@@ -96051,18 +96650,56 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a1fed44dbd05b684e45eb79d8ebc1230425bc913cfa083f7e212dd43dd28b327",
-        "scores": {},
-        "score": null,
+        "contentHash": "cff4d5f4319f8df4f0a17c8e5b4cfa40903b34a5d16c06480e3d74762bd8c0bd",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "Up and Back Volley: drop-feed short ball, approach, split-step, volley, retreat behind service line; 목표 approach footwork·grips·ready position",
+            "Accordion Volley: 서비스 라인→서비스 박스 가운데→네트, Keep rally going",
+            "Hi-Lo: 네트 선수 그라운드스트로크는 발리, 로브는 오버헤드"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "발리·스플릿 스텝 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "24조 (h)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:08:30+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json",
+        "contentHash": "cff4d5f4319f8df4f0a17c8e5b4cfa40903b34a5d16c06480e3d74762bd8c0bd"
       },
       "checks": [],
       "deployment": {
@@ -96076,7 +96713,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -96089,9 +96726,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 98 author B (executor); Risky batch 98 fix authors (executor)",
+      "readerQuestion": "발리 첫 발을 주간 연습에 어떻게 넣어야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "73b66a46ef97c943870592205ed46844c994a26a51a8df9aa19d9b423933b641",
@@ -96101,18 +96738,50 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "cc3ce2f9cfbb1a5c83fc938ec224d84b69f324e81717139025df8dfc5a286e99",
-        "scores": {},
-        "score": null,
+        "contentHash": "28d40b6751a3841c490164f0b9ceb07aa56c2f0a6b45d17befe5f8ea410c6371",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "Up and Back Volley Mission: Approach, split and volley",
+            "Charge! Doubles split-step inside service line",
+            "Return and come to net on all second serves",
+            "Serve and volley on all first serves",
+            "Step Up: Stand right behind service line to return second serves",
+            "Mini-Tennis: one player at net, other on service line"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "발리·스플릿 스텝 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:08:30+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json",
+        "contentHash": "28d40b6751a3841c490164f0b9ceb07aa56c2f0a6b45d17befe5f8ea410c6371"
       },
       "checks": [],
       "deployment": {
@@ -96126,7 +96795,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -96139,9 +96808,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 98 author B (executor); Risky batch 98 fix authors (executor)",
+      "readerQuestion": "점수가 중요한 순간에도 발리 첫 발을 평소처럼 가져가려면 포인트 사이에 무엇을 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "53c1646883a1ee612ccfbcbb6a784e173de3692479a2bf7fc87655fae2f8d946",
@@ -96151,18 +96820,59 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "42845cffb4dcba6d37f8c5b6c26ef080d1401e0d2eb587bf6428190d08c52e1b",
-        "scores": {},
-        "score": null,
+        "contentHash": "9ad0ed31812f92c0374617a249f67c3b77ba659eb733b78b0008eb8050d3c2a3",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "29조 포인트 사이 최대 25초, 엔드 교대 최대 90초",
+            "26조 고의적 방해 시 득점",
+            "24조 (h)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "Charge! Doubles·Gladiator Dubz split-step inside service line",
+            "Serve and volley on all first serves",
+            "Return and come to net on all second serves",
+            "Up and Back Volley"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "발리·스플릿 스텝 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:08:30+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json",
+        "contentHash": "9ad0ed31812f92c0374617a249f67c3b77ba659eb733b78b0008eb8050d3c2a3"
       },
       "checks": [],
       "deployment": {
@@ -96176,7 +96886,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -96189,9 +96899,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 98 author B (executor); Risky batch 98 fix authors (executor)",
+      "readerQuestion": "발리 첫 발이 달라지고 있는지 감이 아니라 기록으로 확인하려면 무엇을 세야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "fafa35133f870c64dc0f9de3994e80baa46556bb9d599e7508ed04ff364837fd",
@@ -96201,18 +96911,57 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "fa736d16c94b1cb6fb3bdaca25ffed69191e95b2e7bc1f15e30042f06e3686eb",
-        "scores": {},
-        "score": null,
+        "contentHash": "2d0f47126bd1da021dffd6ca5809bd44299564657cfaa80ab26c8d1e8970445f",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 20,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 97,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "Up and Back Volley Mission",
+            "Charge! Doubles·Gladiator Dubz split-step inside service line",
+            "Accordion Volley 서비스 라인→네트",
+            "Hi-Lo split-step and move forward to volley"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "발리·스플릿 스텝 정의"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "24조 (h)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-30T18:08:30+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch98-B-editorial-review.json",
+        "contentHash": "2d0f47126bd1da021dffd6ca5809bd44299564657cfaa80ab26c8d1e8970445f"
       },
       "checks": [],
       "deployment": {
@@ -96226,7 +96975,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

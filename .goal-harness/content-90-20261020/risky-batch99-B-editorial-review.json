@@ -1,0 +1,398 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-30T18:10:01+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 다시 읽음: ITF 2026 Rules PDF(stored copy 2026-12-29 18:36 UTC; 제8조 사례1, 21, 22, 23 사례1, 26, 29a·b·c), LTA Simple steps(stored copy 2026-12-29), USTA Returning first and second serves(live, 2021-10-06), USTA Tennis 101 for Adults PDF(stored copy 2026-10-15), USTA Net Generation Yellow Ball PDF(live; 100,000/100,997자 읽음, 마지막 997자 미확인), USTA post-match tips(stored copy, 날짜 미상), Tennis Australia glossary(stored copy 2026-12-30), AAOS athletic shoes(stored copy 2026-12-29), NHS ankle pain(stored copy 2026-12-29; 두 목록 단어 단위 대조). 10분 제한으로 텍스트 대비(색 대비)는 렌더링해 확인하지 못함(article-summary 기존 스타일 가정). 내부 링크 대상은 blog-unavailable.js에 없음을 확인.",
+  "scope": "/blog/tennis-return-serve-reading-monthly-review; /blog/tennis-return-serve-reading-partner-drill; /blog/tennis-return-serve-reading-practice-routine; /blog/tennis-return-serve-reading-pressure-situation; /blog/tennis-return-serve-reading-record-metrics",
+  "items": [
+    {
+      "route": "/blog/tennis-return-serve-reading-monthly-review",
+      "contentHash": "1a61ed302aec5c37c707ee13ae565e3d16b35e644feb0dcdc3b47608cfbe4596",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 경기 후 안내(2015-06-04, Larry Lauer 외)의 '무슨 일이 있었고 왜 그랬는지', 코치·부모·동료와 이야기하기를 정확히 옮겼습니다.",
+        "Net Generation 'First Four' 목표 문구와 Tennis Australia의 스플릿 스텝 정의가 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ: 첫 서브와 세컨드 서브 리턴을 꼭 나눠서 봐야 하나요?",
+          "reason": "'Return and Come In'의 '모든 세컨드 서브에서 리턴 뒤 네트로'는 미션(Mission)이 아니라 설정(Setup) 문구입니다.",
+          "fix": "'세컨드 서브에서 리턴 뒤 네트로 나오는 연습(Return and Come In)이 따로 있을 만큼'으로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "자료 확인 기준일 문단",
+          "reason": "본문에 규칙 내용이 없는데 'ITF 2026 테니스 규칙 기준'이라는 문장과 링크가 붙어 있어 출처 목록과 맞지 않습니다.",
+          "fix": "규칙 문장을 빼거나, 규칙을 실제로 쓰는 문단이 있을 때만 남기세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "30분 점검 순서",
+          "reason": "시간 배분(10·10·5·5분)이 근거 없는 예시인데 예시라는 표시가 제목에만 있습니다.",
+          "fix": "각 단계 시간은 예시이며 조정해도 된다는 한 줄을 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "리턴 월간 점검표",
+          "reason": "기록 지표 편의 칸과 거의 같아 월간 점검만의 판단(추세 읽기 등)이 짧습니다.",
+          "fix": "두 달 숫자를 비교할 때 무엇을 '반복된 패턴'으로 볼지 기준을 한 줄 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-post-match-2015",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "official": true,
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "Reflect on what happened and understand why it happened",
+            "코치와 하루·내일 계획 이야기",
+            "코치·부모·동료와 이야기",
+            "날짜·저자"
+          ]
+        },
+        {
+          "id": "usta-netgen-yellow-2019",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "First Four goal: return and split-step with proper recovery",
+            "Return and Come In: all second serves",
+            "© 2019"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "split step 정의"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:10:01+09:00"
+    },
+    {
+      "route": "/blog/tennis-return-serve-reading-partner-drill",
+      "contentHash": "fef8d4fd35d1ea9084141ea25fd54118d12607ea8c11139762ded68a783467f5",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Serve Plus One·First Four 미션, Return the Cannon의 '크로스 리턴이면 리터너 득점', Step Up 코칭 팁(스플릿 스텝·파트너 뒤 커버)이 USTA 원문과 일치합니다.",
+        "ITF 제21조와 제26조(고의 방해는 포인트, 비의도·통제 밖은 다시, 영구 시설물 제외)를 정확히 옮겼습니다.",
+        "청소년용 계획임을 밝히고 성인 효과를 주장하지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입 문단: 혼자 하는 순서는 연습 루틴 편",
+          "reason": "연결한 연습 루틴 편은 '서브를 넣어 줄 파트너가 있을 때 쓰는' 루틴이라고 스스로 밝히고 있어, '혼자 하는 순서'라는 소개가 사실과 다릅니다.",
+          "fix": "'20분 루틴은 연습 루틴 편'처럼 정확히 소개하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "파트너 연습 네 가지 표: Return the Cannon",
+          "reason": "USTA 원문의 Return the Cannon은 '양쪽에 3~4명씩 두 팀'이 하는 팀 게임인데, '파트너 한 명과 할 수 있는 것만 골랐다'고 소개해 원래 구성을 잘못 전합니다.",
+          "fix": "'원래는 팀 게임이며 편집부가 2인용으로 바꿨다'고 표시하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "진행 방법",
+          "reason": "서브 10개 묶음 외에 점수 방식이 없어 FAQ의 '점수 방식은 편집부 제안'과 맞지 않습니다.",
+          "fix": "묶음별 점수 방식 예시를 한 줄 추가하거나 FAQ 문구를 '공 개수'로 줄이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "파트너 연습 네 가지 표",
+          "reason": "연습 루틴 편과 Serve Plus One·First Four가 겹칩니다.",
+          "fix": "두 글의 쓰임(20분 순서 vs 연습별 상세)을 도입에서 구분하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-netgen-yellow-2019",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "Serve Plus One mission",
+            "First Four mission·goal",
+            "Return the Cannon scoring·setup(두 팀)",
+            "Step Up setup·coaching tip"
+          ]
+        },
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "제21조",
+            "제26조 Hindrance"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:10:01+09:00"
+    },
+    {
+      "route": "/blog/tennis-return-serve-reading-practice-routine",
+      "contentHash": "23586f8e57ecb819673a844282c5784f3f92f59c4084235f659bd62a5b06e5c9",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Five-Minute Warmup, Serve Plus One, First Four 목표, Return and Come In 문구가 Net Generation 2019 원문과 일치합니다.",
+        "ITF 제29조 25초와 측정 시작·끝, 제21조 설명이 정확합니다.",
+        "20분이 효과가 확인된 시간이 아님을 FAQ에서 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "20분 루틴 표",
+          "reason": "구간별 공 개수가 없어 '시간과 공 개수는 편집부가 정했다'는 도입과 맞지 않습니다.",
+          "fix": "구간별 공 개수 예시를 넣거나 도입에서 '공 개수'를 빼세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "구간별로 볼 것",
+          "reason": "파트너 연습 편과 같은 연습(Serve Plus One·First Four)을 다시 설명합니다.",
+          "fix": "겹치는 설명은 링크로 넘기고 구간 전환 요령을 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "FAQ: 파트너 없이도 할 수 있나요?",
+          "reason": "'공을 던져 올려 받는 대신' 문장이 무엇을 대신하는지 모호합니다.",
+          "fix": "'혼자라면 서브 대신 몸 풀기와 스플릿 스텝·회복 동작만 반복하세요'처럼 단순하게 쓰세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-netgen-yellow-2019",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "Five-Minute Warmup mission",
+            "Serve Plus One",
+            "First Four goal",
+            "Return and Come In"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "split step 정의"
+          ]
+        },
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "제21조",
+            "제29조 a항 25초와 측정 구간"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:10:01+09:00"
+    },
+    {
+      "route": "/blog/tennis-return-serve-reading-pressure-situation",
+      "contentHash": "51119155bd110b90a1f9412ab0828f220b13c97dd7defdad2905788bca13dafe",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Tennis Australia의 브레이크포인트 정의와 0-40·15-40·30-40·40-Ad 목록을 정확히 옮겼습니다.",
+        "Return the Cannon(크로스 리턴 득점)과 Return and Come In(모든 세컨드 서브 뒤 네트) 문구가 원문과 일치합니다.",
+        "ITF 제21조와 제29조 25초를 근거로 준비 시간을 늘릴 수 없음을 정확히 설명합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "규칙이 정한 시간 안에서 준비하기",
+          "reason": "제29조 a항의 '게임이 끝나 코트를 바꿀 때 최대 90초'에서 '각 세트 첫 게임 뒤와 타이브레이크 중에는 쉬지 않고 코트를 바꾼다'는 예외를 빼 일반화했습니다.",
+          "fix": "예외 문장을 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "점수별 기본 선택표",
+          "reason": "0-40·15-40·30-40 행의 예시가 거의 같아 점수별로 나눈 의미가 약합니다.",
+          "fix": "점수마다 다른 판단(예: 0-40은 확률, 30-40은 미리 정한 공격)을 예시로 보여 주세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "연습에서 미리 만들어 두기",
+          "reason": "압박 상황의 실제 리턴 판단은 기록 지표·월간 점검 편으로 넘겨 이 글 고유 내용이 짧습니다.",
+          "fix": "브레이크포인트 리턴만 따로 세는 칸 예시를 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "FAQ: 무조건 크로스로 보내야 하나요?",
+          "reason": "FAQ는 '크로스 리턴은 편집부 예시 기본값'이라고 하지만 표의 예시는 '가장 자주 들어가는 방향'이라 서로 맞지 않습니다.",
+          "fix": "FAQ 문장을 표 예시와 같은 표현으로 맞추세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "break point 정의와 점수 목록"
+          ]
+        },
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "제21조",
+            "제29조 a항 25초·90초"
+          ]
+        },
+        {
+          "id": "usta-netgen-yellow-2019",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "Return the Cannon",
+            "Return and Come In"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:10:01+09:00"
+    },
+    {
+      "route": "/blog/tennis-return-serve-reading-record-metrics",
+      "contentHash": "c6ef65094fd9bb415e6ab890ccafa2f855f718e6828e1a9438a46c6a362d3ce5",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Tennis Australia의 리시버·폴트·에이스 정의를 원문 그대로 옮겨 '받은 서브'를 정의했습니다.",
+        "받은 수가 적은 주에는 비율보다 두 숫자를 보라는 등 세는 규칙이 일관됩니다.",
+        "공식 기준 성공률이 없음을 밝히고 퍼센트를 만들지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "4주 기록표 예시",
+          "reason": "빈칸 양식만 있고 채운 예시가 없어 처음 쓰는 독자가 두 숫자 적는 법을 바로 알기 어렵습니다.",
+          "fix": "1주 행에 예시 숫자(편집부 예시)를 한 줄 채워 보여 주세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "기록 칸 정의",
+          "reason": "'리턴 뒤 회복' 칸이 월간 점검 편과 같은 설명을 반복합니다.",
+          "fix": "중복 문장은 링크로 넘기고 칸별 흔한 기록 실수를 한 줄 추가하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "receiver",
+            "fault",
+            "ace 정의"
+          ]
+        },
+        {
+          "id": "usta-netgen-yellow-2019",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:10:01+09:00",
+          "claims": [
+            "First Four goal 문구"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:10:01+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-30T18:10:01+09:00",
+  "postReviewEdits": []
+}

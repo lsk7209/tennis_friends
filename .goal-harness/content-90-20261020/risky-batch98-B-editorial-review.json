@@ -1,0 +1,384 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-30T18:08:30+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 재확인: ITF 2026 Rules PDF(저장본, 2026-12-29 수집; 24조 g/h/i, 26조, 29조), USTA Tennis 101 for Adults PDF(저장본, 2026-10-15 수집; 2회 조회), USTA Net Generation Yellow Ball PDF(라이브, 2회 조회, 마지막 997자 미독), Tennis Australia glossary(저장본, 2026-12-30 수집), NHS ankle pain(라이브, 2회 조회; GP 5항목·111 5항목 단어 비교, 999/A&E 없음 확인, 검토일은 미확인). 10분 제한으로 ITF 29조 항 번호와 NHS 검토일은 확인하지 못해 감점 처리.",
+  "scope": "/blog/tennis-volley-first-step-monthly-review; /blog/tennis-volley-first-step-partner-drill; /blog/tennis-volley-first-step-practice-routine; /blog/tennis-volley-first-step-pressure-situation; /blog/tennis-volley-first-step-record-metrics",
+  "items": [
+    {
+      "route": "/blog/tennis-volley-first-step-monthly-review",
+      "contentHash": "ecbc0426febf5ffb996dfbee4fb5bdb7d34ede9c75b1319c329bada34f814122",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Net Generation 활동 목표를 원문과 맞게 인용하고 숫자 기준이 없다고 밝힘.",
+        "바꿀 것을 하나만 고르게 해 기록 해석 오류를 줄임."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 단락",
+          "reason": "Tennis Australia 정의 단락과 마무리 고지 단락이 B 시리즈 다섯 편에 글자 그대로 반복되어 페이지 고유 분량이 줄어듦.",
+          "fix": "정의 단락은 한 편에만 두고 나머지는 링크로 대체, 각 편 고유 내용 보강."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "월간 점검표",
+          "reason": "‘착지해 있던 횟수’ 등 세는 기준을 누가 어떻게 판정하는지 이 편 안에서 설명하지 않고 다른 편에 기댐.",
+          "fix": "판정 방법(관찰자·영상) 한 줄 추가."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-netgen-yellow",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "Up and Back Volley Mission: Approach, split and volley",
+            "Charge! Doubles: Return serve and split-step inside service line",
+            "Hi-Lo: Split-step and move forward to volley",
+            "2019 표기"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "발리·스플릿 스텝 정의"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "24조 (h)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 2개 정상. 건강 문구 없음."
+      ],
+      "reviewedAt": "2026-12-30T18:08:30+09:00"
+    },
+    {
+      "route": "/blog/tennis-volley-first-step-partner-drill",
+      "contentHash": "cff4d5f4319f8df4f0a17c8e5b4cfa40903b34a5d16c06480e3d74762bd8c0bd",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "세 드릴의 구성과 목표가 USTA 원문과 일치.",
+        "관찰자가 하나만 보고 예/아니오로 적게 해 실행이 쉬움."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 단락",
+          "reason": "Tennis Australia 정의 단락과 마무리 고지 단락이 B 시리즈 다섯 편에 글자 그대로 반복되어 페이지 고유 분량이 줄어듦.",
+          "fix": "정의 단락은 한 편에만 두고 나머지는 링크로 대체, 각 편 고유 내용 보강."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "FAQ ‘네트를 건드리면요?’",
+          "reason": "질문은 네트 접촉인데 답은 24조 h항(네트 너머 타구)만 예로 들어 g항을 빠뜨림.",
+          "fix": "24조 (g) 네트 접촉 실점을 함께 적기."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-netgen-yellow",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "Up and Back Volley: drop-feed short ball, approach, split-step, volley, retreat behind service line; 목표 approach footwork·grips·ready position",
+            "Accordion Volley: 서비스 라인→서비스 박스 가운데→네트, Keep rally going",
+            "Hi-Lo: 네트 선수 그라운드스트로크는 발리, 로브는 오버헤드"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "발리·스플릿 스텝 정의"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "24조 (h)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 1개 정상."
+      ],
+      "reviewedAt": "2026-12-30T18:08:30+09:00"
+    },
+    {
+      "route": "/blog/tennis-volley-first-step-practice-routine",
+      "contentHash": "28d40b6751a3841c490164f0b9ceb07aa56c2f0a6b45d17befe5f8ea410c6371",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "4주 표가 장면 하나씩 집중하게 짜여 기록과 연결됨.",
+        "빈도를 공식 기준처럼 쓰지 않고 편집부 예시로 밝힘."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "장면 세 가지 / FAQ",
+          "reason": "Return and Come In·Serve and Volley는 원문에서 ‘Play on Your Own’ 항목의 Setup 문구인데 ‘미션’으로 표기(미션은 Up and Back Volley 등에만 붙음).",
+          "fix": "‘혼자 해 볼 것(Play on Your Own) 항목’으로 표기 통일."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 단락",
+          "reason": "Tennis Australia 정의 단락과 마무리 고지 단락이 B 시리즈 다섯 편에 글자 그대로 반복되어 페이지 고유 분량이 줄어듦.",
+          "fix": "정의 단락은 한 편에만 두고 나머지는 링크로 대체, 각 편 고유 내용 보강."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "60분 순서",
+          "reason": "60분이라고 하면서 단계별 시간 배분이 없어 표제와 맞지 않음.",
+          "fix": "단계별 분 배분 예시(편집부)를 넣거나 ‘60분’ 표기 삭제."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-netgen-yellow",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "Up and Back Volley Mission: Approach, split and volley",
+            "Charge! Doubles split-step inside service line",
+            "Return and come to net on all second serves",
+            "Serve and volley on all first serves",
+            "Step Up: Stand right behind service line to return second serves",
+            "Mini-Tennis: one player at net, other on service line"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "발리·스플릿 스텝 정의"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 2개 정상."
+      ],
+      "reviewedAt": "2026-12-30T18:08:30+09:00"
+    },
+    {
+      "route": "/blog/tennis-volley-first-step-pressure-situation",
+      "contentHash": "9ad0ed31812f92c0374617a249f67c3b77ba659eb733b78b0008eb8050d3c2a3",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "심리 조언 대신 규칙 시간과 미리 정할 선택만 다뤄 근거 없는 주장을 피함.",
+        "‘이기는 방법이 아니다’를 명시함."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "규칙이 정한 시간",
+          "reason": "25초·90초 내용은 ITF 29조와 일치하나 ‘a항’ 세부 항 표기는 이번 재확인에서 항 번호까지 확인하지 못함.",
+          "fix": "항 번호를 PDF에서 확인하거나 ‘제29조’로만 표기."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 단락",
+          "reason": "Tennis Australia 정의 단락과 마무리 고지 단락이 B 시리즈 다섯 편에 글자 그대로 반복되어 페이지 고유 분량이 줄어듦.",
+          "fix": "정의 단락은 한 편에만 두고 나머지는 링크로 대체, 각 편 고유 내용 보강."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "중요한 포인트 판단표",
+          "reason": "판단표의 ‘평소 연습한 경우에만’ 조건이 무엇을 기준으로 연습했다고 볼지 정하지 않아 실전에서 적용 기준이 모호함.",
+          "fix": "예: ‘최근 연습 기록에서 해당 장면을 세어 본 적이 있으면’처럼 기록 편과 연결된 기준 한 줄 추가."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "29조 포인트 사이 최대 25초, 엔드 교대 최대 90초",
+            "26조 고의적 방해 시 득점",
+            "24조 (h)"
+          ]
+        },
+        {
+          "id": "usta-netgen-yellow",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "Charge! Doubles·Gladiator Dubz split-step inside service line",
+            "Serve and volley on all first serves",
+            "Return and come to net on all second serves",
+            "Up and Back Volley"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "발리·스플릿 스텝 정의"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 2개(practice-routine, tennis-tiebreak-risk-control-pressure-situation) 정상, unavailable 아님. 링크 문구 ‘세트포인트 압박 상황 글’은 대상 제목과 부합."
+      ],
+      "reviewedAt": "2026-12-30T18:08:30+09:00"
+    },
+    {
+      "route": "/blog/tennis-volley-first-step-record-metrics",
+      "contentHash": "2d0f47126bd1da021dffd6ca5809bd44299564657cfaa80ab26c8d1e8970445f",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "시간 측정 없이 분수로 세는 지표를 제시해 공식 기준 부재를 정직하게 다룸.",
+        "촬영 동의를 언급함."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "도입 단락",
+          "reason": "Tennis Australia 정의 단락과 마무리 고지 단락이 B 시리즈 다섯 편에 글자 그대로 반복되어 페이지 고유 분량이 줄어듦.",
+          "fix": "정의 단락은 한 편에만 두고 나머지는 링크로 대체, 각 편 고유 내용 보강."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "기록 규칙",
+          "reason": "‘24조 h항상 실점’처럼 조사 결합이 어색함.",
+          "fix": "‘24조 h항에 따라 실점’으로 고치기."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-netgen-yellow",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/Net-Generation-Practice-Plan-Yellow.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "Up and Back Volley Mission",
+            "Charge! Doubles·Gladiator Dubz split-step inside service line",
+            "Accordion Volley 서비스 라인→네트",
+            "Hi-Lo split-step and move forward to volley"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "발리·스플릿 스텝 정의"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "24조 (h)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 2개 정상."
+      ],
+      "reviewedAt": "2026-12-30T18:08:30+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-30T18:08:30+09:00",
+  "postReviewEdits": []
+}
