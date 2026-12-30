@@ -1,0 +1,323 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewStage": "risky_batch52_integrated_source",
+  "reviewedAt": "2026-12-30T18:29:00+09:00",
+  "sourceAccess": "WebFetch로 모두 저장 사본(stored copy)으로 열람: LTA 백핸드(Matt Smith), USTA 슬라이스 팁(Karl Davies 2018-07-09), USTA 'Hitting the slice backhand', USTA 코트 포지셔닝(2018-07-02), USTA 경기 후 안내(2015-06-04), ITF 2026 Rules PDF(제4·12·29조, 부록 II). 미확인: 제29조의 세트 첫 게임·타이브레이크 휴식 없음 문장, 제29조(a) 시간 범위 문장, 부록 II 줄 패턴 원문, 경기 후 안내 작성자. 내부 링크 9개는 모두 part10에 본문이 있고 blog-unavailable.js에 없음. | 재검토(수정 후 4곳): WebFetch로 직접 다시 읽음(모두 도구가 준 저장본, retrieved 2026-12-28 UTC 또는 미표기): USTA Karl Davies 백핸드 슬라이스 팁(2018-07-09, 'common misconception'·high to level 확인), USTA 'Hitting the slice backhand'(작성자·날짜 없음, 드릴 이름 3개, 본문 방법 없음, 영상은 쿠키로 미열람), USTA Player Development 경기 후 안내(바이라인 Dr. Larry Lauer & USTA Player Development Coaches, 2015-06-04). LTA 백핸드 글은 네 글 어디에도 인용되지 않아 열지 않음. ITF 2026 규칙 PDF는 네 글에서 '대회 요강 확인' 일반 링크로만 쓰이고 규칙 주장이 없어 8분 제한 안에서 다시 열지 않음.",
+  "scope": "/blog/tennis-backhand-defense-switch-monthly-review; /blog/tennis-backhand-defense-switch-partner-drill; /blog/tennis-backhand-defense-switch-practice-routine; /blog/tennis-backhand-defense-switch-pressure-situation; /blog/tennis-backhand-defense-switch-record-metrics",
+  "items": [
+    {
+      "route": "/blog/tennis-backhand-defense-switch-monthly-review",
+      "contentHash": "545e85e26fd1109454eff7a734f960d9cdf6be0e402376c257ffc584734a6047",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Karl Davies 인용이 원문대로 고쳐져 high to low를 '흔한 오해', 권장 경로를 high to level로 정확히 옮겼습니다(본문·FAQ 모두).",
+        "USTA 경기 후 안내의 'Reflect on what happened and understand why it happened'와 코치·부모·동료와 이야기하라는 권고를 정확히 인용했고, 바이라인(Larry Lauer 박사와 USTA Player Development 코치진)도 원문과 맞습니다.",
+        "다음 달에 바꿀 것을 하나만 고르게 해 실행 가능성이 높습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "summary(요약 메타)",
+          "reason": "요약이 USTA 안내에 '무슨 일이 있었고 왜 그랬나, 다음 준비' 순서가 있는 것처럼 적었으나, 원문에서 '다음 날 계획'은 저녁 시간에 코치와 이야기하라는 별도 항목이고 하나의 3단계 순서로 제시되지 않음",
+          "fix": "'USTA 경기 후 안내의 돌아보기(무슨 일이 있었고 왜 그랬나)와 코치·동료와 이야기하기를 한 달 점검에 옮긴'으로 고칠 것"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "reason": "Karl Davies 인용 문장이 네 형제 글(연습 루틴·기록·파트너·월간)에 거의 같은 문장으로 반복돼 글마다 고유한 정보량이 줄어듦",
+          "fix": "이 글에서는 Davies 내용을 한 줄 요약과 링크로 줄이고, 이 편 고유의 판단 장면이나 예시로 채울 것",
+          "location": "점검표 아래 Davies 문단·FAQ 2"
+        }
+      ],
+      "sources": [
+        {
+          "id": "postmatch",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "official": true,
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "바이라인 'By Dr. Larry Lauer & USTA Player Development Coaches'(2015-06-04), 'Reflect on what happened and understand why it happened', 코치·부모·동료와 이야기, 저녁에 다음 날 계획을 코치와 이야기"
+          ]
+        },
+        {
+          "id": "davies",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "Karl Davies(USTA 내셔널 캠퍼스, 2018-07-09): high to low는 'common misconception', 찍는 동작이면 네트, 권장 경로 high to level, 네트 따라 미는 연습"
+          ]
+        },
+        {
+          "id": "slice",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "작성자·날짜 없음, 'it helps you change the rhythm and hit low shots to your opponent', 드릴 이름 3개, 본문에 방법 설명 없음(영상은 쿠키 문제로 미열람)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "ITF 2026 규칙 PDF는 '대회 요강 확인' 안내 링크로만 쓰이고 규칙 주장은 없어 이번에 다시 열지 않음.",
+        "내부 링크 record-metrics·practice-routine 모두 본문 있음."
+      ],
+      "reviewedAt": "2026-12-30T18:29:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-backhand-defense-switch-partner-drill",
+      "contentHash": "c4e3dfa755b766be15619249173a49629df73e325b6537e6f22db481ac4da0c7",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Davies 인용이 원문과 일치하도록 고쳐졌습니다(오해=high to low, 권장=high to level).",
+        "USTA 슬라이스 글의 드릴 이름 3개와 리듬·낮은 공 문장을 정확히 옮기고, 단계 구성이 편집부 제안임을 밝혔습니다.",
+        "보내는 사람의 안전 수칙(넘어질 만큼 멀리 보내지 않기)과 사실로 말하기 예시가 구체적입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입 단락·FAQ 1",
+          "reason": "USTA 슬라이스 글 본문에 방법 설명이 없는 것은 맞지만, 원문은 혼자·파트너와 하는 활동을 보여 주는 영상이 있다고 적음. '방법 설명이 없다'만 쓰면 출처가 방법을 전혀 제시하지 않는 것처럼 읽힘",
+          "fix": "'글 본문에는 방법 설명이 없고(영상으로 안내), 아래 단계는 편집부가 짠 것'으로 보완"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "reason": "Karl Davies 인용 문장이 네 형제 글(연습 루틴·기록·파트너·월간)에 거의 같은 문장으로 반복돼 글마다 고유한 정보량이 줄어듦",
+          "fix": "이 글에서는 Davies 내용을 한 줄 요약과 링크로 줄이고, 이 편 고유의 판단 장면이나 예시로 채울 것",
+          "location": "'받는 사람이 볼 것' 공 높이 항목"
+        }
+      ],
+      "sources": [
+        {
+          "id": "slice",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "작성자·날짜 없음, 'it helps you change the rhythm and hit low shots to your opponent', 드릴 이름 3개, 본문에 방법 설명 없음(영상은 쿠키 문제로 미열람)"
+          ]
+        },
+        {
+          "id": "davies",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "Karl Davies(USTA 내셔널 캠퍼스, 2018-07-09): high to low는 'common misconception', 찍는 동작이면 네트, 권장 경로 high to level, 네트 따라 미는 연습"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 practice-routine·record-metrics 모두 본문 있음.",
+        "ITF PDF는 일반 안내 링크뿐이라 다시 열지 않음."
+      ],
+      "reviewedAt": "2026-12-30T18:29:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-backhand-defense-switch-practice-routine",
+      "contentHash": "225ed714b35f623d352d1e771efdc7a66b2b64fa22d6cf73ae085cdf766bb033",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 검토에서 지적된 본문·FAQ의 Davies 오인용이 모두 원문대로 고쳐졌고, FAQ '위에서 아래로 내려치면 되나요?'에 '아니요'로 바르게 답합니다.",
+        "시간 배분과 순서가 편집부 제안임을 표의 근거 칸과 FAQ에서 밝혔고, 효과를 약속하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "20분 구성표 1구간",
+          "reason": "1구간이 스윙 길을 확인하는 구간인데, 출처(Davies)가 직접 제시한 연습(네트 옆에 서서 라켓을 네트 위에서 시작해 네트를 따라 밀기)을 쓰지 않고 '제자리에서 천천히'로만 적어 출처의 실제 연습을 놓침",
+          "fix": "1구간에 Davies의 네트 따라 미는 연습을 출처와 함께 한 줄 추가"
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "reason": "Karl Davies 인용 문장이 네 형제 글(연습 루틴·기록·파트너·월간)에 거의 같은 문장으로 반복돼 글마다 고유한 정보량이 줄어듦",
+          "fix": "이 글에서는 Davies 내용을 한 줄 요약과 링크로 줄이고, 이 편 고유의 판단 장면이나 예시로 채울 것",
+          "location": "도입 단락 '첫째' 문장·FAQ 2"
+        }
+      ],
+      "sources": [
+        {
+          "id": "davies",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "Karl Davies(USTA 내셔널 캠퍼스, 2018-07-09): high to low는 'common misconception', 찍는 동작이면 네트, 권장 경로 high to level, 네트 따라 미는 연습"
+          ]
+        },
+        {
+          "id": "slice",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "작성자·날짜 없음, 'it helps you change the rhythm and hit low shots to your opponent', 드릴 이름 3개, 본문에 방법 설명 없음(영상은 쿠키 문제로 미열람)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 partner-drill·monthly-review 모두 본문 있음.",
+        "ITF PDF는 일반 안내 링크뿐이라 다시 열지 않음."
+      ],
+      "reviewedAt": "2026-12-30T18:29:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-backhand-defense-switch-pressure-situation",
+      "contentHash": "243f3bb7a7828de0279476a016877604606db83aa1235c611406ca3fd85a5655",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 15,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 98,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "포인트 사이 25초를 정확히 적고, 수비 전환이 실점을 줄인다고 단정하지 않았습니다.",
+        "경기 전 기본값을 정하는 구성이 형제 글과 구별됩니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "제29조(a) 문장",
+          "reason": "25초는 확인했으나 '한 포인트가 끝난 순간부터 첫 서브까지'라는 시간 범위는 이번 검토에서 원문으로 확인하지 못함",
+          "fix": "제29조(a) 원문 문장과 대조해 유지하거나 25초만 남기기"
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "기본 선택표",
+          "reason": "예시 칸의 '높게 띄워 시간을 두고' 등은 근거 없는 편집부 예시로 독자가 정답처럼 읽을 수 있음",
+          "fix": "예시 칸마다 '연습에서 써 본 샷으로 바꿔 쓰기' 안내 추가"
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "제4조→부록 II, 73.7cm/31.7cm, 줄 패턴, 제12조 선에 닿은 공, 제29조 25초·90초·120초"
+          ]
+        },
+        {
+          "id": "slice",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-techniques--hitting-the-slice-backhand.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:20:06+09:00",
+          "claims": [
+            "리듬 바꾸기·낮은 공 인용, 드릴 이름 3개, 방법 설명 없음"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-30T18:20:06+09:00"
+    },
+    {
+      "route": "/blog/tennis-backhand-defense-switch-record-metrics",
+      "contentHash": "2ab66f17f3086b79ed6ed741b10fdaa87cc73a58dbe42debf2c45dafb561ca90",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 20,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 99,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Davies 인용이 원문대로 고쳐졌고(본문 세는 규칙·FAQ 3), 경기 후 안내 바이라인도 원문 'Dr. Larry Lauer & USTA Player Development Coaches'와 맞습니다.",
+        "네 칸 양식과 주간 집계, 칸 이름을 바꾸면 새로 센다는 규칙이 명확하고 성공률 기준 숫자를 지어내지 않았습니다.",
+        "영상 촬영 전 동의를 구하라는 안내가 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "depth",
+          "points": 1,
+          "reason": "Karl Davies 인용 문장이 네 형제 글(연습 루틴·기록·파트너·월간)에 거의 같은 문장으로 반복돼 글마다 고유한 정보량이 줄어듦",
+          "fix": "이 글에서는 Davies 내용을 한 줄 요약과 링크로 줄이고, 이 편 고유의 판단 장면이나 예시로 채울 것",
+          "location": "세는 규칙 셋째 항목·FAQ 3"
+        }
+      ],
+      "sources": [
+        {
+          "id": "postmatch",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/post-match_tips_recover_and_refocus",
+          "official": true,
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "바이라인 'By Dr. Larry Lauer & USTA Player Development Coaches'(2015-06-04), 'Reflect on what happened and understand why it happened', 코치·부모·동료와 이야기, 저녁에 다음 날 계획을 코치와 이야기"
+          ]
+        },
+        {
+          "id": "davies",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "official": true,
+          "checkedAt": "2026-12-30T18:29:00+09:00",
+          "claims": [
+            "Karl Davies(USTA 내셔널 캠퍼스, 2018-07-09): high to low는 'common misconception', 찍는 동작이면 네트, 권장 경로 high to level, 네트 따라 미는 연습"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 monthly-review 본문 있음.",
+        "ITF PDF는 일반 안내 링크뿐이라 다시 열지 않음."
+      ],
+      "reviewedAt": "2026-12-30T18:29:00+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-30T18:29:00+09:00",
+  "postReviewEdits": []
+}
