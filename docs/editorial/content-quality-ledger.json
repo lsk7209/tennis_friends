@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:32:11.990Z",
+  "updatedAt": "2026-12-30T22:39:33.547Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -61380,9 +61380,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 106 fix author (executor); Risky batch 106 fix authors (executor)",
+      "readerQuestion": "하드코트 습관 중 클레이에서 무엇을 바꿔야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "33c5bacf6f5f600ededa020f73b3f851064d6d6a75cb8c4a2560154ca87cc71c",
@@ -61392,18 +61392,51 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f7fdb5afd8a5ca22aeadf27b3d6fce0fdd89755b974626f08e15e83afe1dd8db",
-        "scores": {},
-        "score": null,
+        "contentHash": "9f48c27117ea38a18f7685de90a01b325675f243384efe30c11f38bf7629896b",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "checkedAt": "2026-12-31T07:40:00+09:00",
+          "claims": [
+            "클레이가 느리고 높게 튀며 긴 랠리",
+            "높은 바운드로 베이스라인 뒤에 서는 경향",
+            "확률 높은 테니스로 포인트에 남기",
+            "Heather Watson 슬라이드 3요령(원문 대조)",
+            "Jay Clarke 서브 힘 빼기",
+            "느슨한 표면에서 멈추기·방향 바꾸기 어려움"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch106-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T07:40:00+09:00",
+          "claims": [
+            "제29조(a) 25초·90초·120초·무휴식 교대·ITF 승인 연장",
+            "부록 VII 8항 마크 지우기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch106-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T07:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch106-C-editorial-review.json",
+        "contentHash": "9f48c27117ea38a18f7685de90a01b325675f243384efe30c11f38bf7629896b"
       },
       "checks": [],
       "deployment": {
@@ -61417,7 +61450,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -61430,9 +61463,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 106 fix author (executor); Risky batch 106 fix authors (executor)",
+      "readerQuestion": "클레이 코트는 하드코트와 무엇이 같고 무엇이 다를까?",
       "differentiation": null,
       "before": {
         "contentHash": "f9c1ffebeff4ee1dc6b750ad0463feb6a22a9dc65731aa1bd3bedd1eccceceff",
@@ -61442,18 +61475,50 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d871e581394a2cc2d8d257bdfb5086b15bfbba6f914b96d98ca55cc37b1ab164",
-        "scores": {},
-        "score": null,
+        "contentHash": "795effa73025e2fa1e0ac6fe1cdb8b83b99640b717bfb6ded6abf232fd85005b",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "checkedAt": "2026-12-31T07:40:00+09:00",
+          "claims": [
+            "대체로 느림",
+            "높은 바운드·grip",
+            "멈추기 어려움",
+            "공격적 선수에게 유리한 경향"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch106-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T07:40:00+09:00",
+          "claims": [
+            "제12조 원문",
+            "부록 VII 1항 클레이에서만",
+            "제29조(a) 단서 포함 대조"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch106-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T07:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch106-C-editorial-review.json",
+        "contentHash": "795effa73025e2fa1e0ac6fe1cdb8b83b99640b717bfb6ded6abf232fd85005b"
       },
       "checks": [],
       "deployment": {
@@ -61467,7 +61532,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -61480,9 +61545,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 106 fix author (executor); Risky batch 106 fix authors (executor)",
+      "readerQuestion": "클레이 코트에 갈 때 장비는 무엇을 준비하고 확인할까?",
       "differentiation": null,
       "before": {
         "contentHash": "eac756771f78732085c07b55fb6d16effe28fdf2d0d06b874aebbce243bbab4d",
@@ -61492,18 +61557,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "560f7c30039369e8aeaf88bb2de8f7f27ec587d3c0f310fb037703403cd5f4c6",
-        "scores": {},
-        "score": null,
+        "contentHash": "8e7afccc28c087feb82916d9c57e2363987fd7ebaf879bab66f0f856d4f52e9b",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "checkedAt": "2026-12-31T07:40:00+09:00",
+          "claims": [
+            "헤링본 무늬 클레이 신발 접지력",
+            "멈추기·방향 바꾸기 어려움",
+            "줄·라켓·공은 LTA가 다루지 않음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch106-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T07:40:00+09:00",
+          "claims": [
+            "제29조(a) 단서 포함 대조"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch106-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T07:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch106-C-editorial-review.json",
+        "contentHash": "8e7afccc28c087feb82916d9c57e2363987fd7ebaf879bab66f0f856d4f52e9b"
       },
       "checks": [],
       "deployment": {
@@ -61517,7 +61611,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -61822,9 +61916,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 106 fix author (executor); Risky batch 106 fix authors (executor)",
+      "readerQuestion": "클레이 코트 접전 포인트에서 무엇을 확인하고 어떻게 풀어가야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "fef3f264a55b4f134390b5a750f525856da3243c12e33ff4086cca0f646d5118",
@@ -61834,18 +61928,49 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "840ba6f149192b15082a9eae9b7becf9f43a91c88639e00d6cf6e3f39550f23b",
-        "scores": {},
-        "score": null,
+        "contentHash": "f22f59bdf1322db01f9b6f793330b339f875f8ab2643e8741d1128266cd0ceea",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/playing-on-clay-what-you-need-to-know-to-improve-your-game/",
+          "checkedAt": "2026-12-31T07:40:00+09:00",
+          "claims": [
+            "느림·긴 랠리·직접 위너 적음",
+            "확률 높은 테니스",
+            "베이스라인 뒤로·회전 추가"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch106-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T07:40:00+09:00",
+          "claims": [
+            "제12조",
+            "부록 VII 1·2·6항(조건 포함)",
+            "제29조(a) 단서 포함 대조"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch106-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T07:40:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch106-C-editorial-review.json",
+        "contentHash": "f22f59bdf1322db01f9b6f793330b339f875f8ab2643e8741d1128266cd0ceea"
       },
       "checks": [],
       "deployment": {
@@ -61859,7 +61984,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

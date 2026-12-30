@@ -3067,11 +3067,11 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-clay-court-adjustment-common-mistakes",
-    title: "하드코트 습관 그대로 클레이에서 하면 안 되는 실수",
-    excerpt:
-      "하드코트에서 굳어진 습관을 클레이 코트에 그대로 가져오면 자주 나오는 실수를 짚고 바로잡는 법을 정리했다.",
+    title: "하드코트 습관 그대로 클레이에서 나오는 실수 다섯 가지",
+    excerpt: "하드코트 습관을 클레이로 가져오면 생기는 실수 다섯 가지를 LTA 안내의 선수 팁과 ITF 2026 규칙에 맞춰 정리했습니다.",
     category: "상황별 팁",
-    tags: ["클레이코트", "풋워크", "코트 적응", "전술", "코트", "자주"],
+    tags: ["클레이코트", "코트 적응", "자주 하는 실수", "슬라이딩", "볼 마크"],
+    updatedAt: "2026-12-31T07:36:24+09:00",
   },
   {
     id: "tennis-clay-court-adjustment-practice-routine",
@@ -3091,11 +3091,11 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-clay-court-adjustment-comparison-guide",
-    title: "클레이·하드·잔디 코트별 대응 기준 비교",
-    excerpt:
-      "클레이, 하드, 잔디 코트가 바운스와 속도, 필요한 풋워크에서 어떻게 다른지 나란히 비교해 정리했다.",
+    title: "클레이 코트와 하드코트, 같은 점과 다른 점",
+    excerpt: "클레이와 하드코트의 공 속도, 바운드, 발, 라인 판정, 포인트 사이 시간을 LTA 안내와 ITF 2026 규칙으로 비교했습니다.",
     category: "상황별 팁",
-    tags: ["클레이코트", "풋워크", "코트 적응", "전술", "코트", "초보와"],
+    tags: ["클레이코트", "하드코트", "코트 비교", "코트 적응", "규칙"],
+    updatedAt: "2026-12-31T07:36:24+09:00",
   },
   {
     id: "tennis-clay-court-adjustment-record-metrics",
@@ -3115,19 +3115,19 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-clay-court-adjustment-equipment-setup",
-    title: "클레이 코트 전용 신발과 장비 세팅 기준",
-    excerpt:
-      "클레이 코트에 맞는 신발 밑창 패턴부터 볼 관리, 스트링 선택까지 장비 세팅 기준을 정리했다.",
+    title: "클레이 코트 장비 준비, 신발부터 확인할 것",
+    excerpt: "클레이 코트에 갈 때 신발 바닥과 규정, 정비 시간을 LTA 안내와 ITF 2026 규칙으로 정리하고, 근거 없는 줄·라켓 추천은 뺐습니다.",
     category: "상황별 팁",
-    tags: ["클레이코트", "풋워크", "코트 적응", "전술", "코트", "장비"],
+    tags: ["클레이코트", "장비", "테니스화", "코트 적응", "준비물"],
+    updatedAt: "2026-12-31T07:36:24+09:00",
   },
   {
     id: "tennis-clay-court-adjustment-pressure-situation",
-    title: "클레이 코트 타이브레이크에서 인내심을 지키는 기준",
-    excerpt:
-      "클레이 코트 특유의 긴 랠리 속에서 압박 상황에 몰렸을 때 서두르지 않고 인내심을 유지하는 판단 기준을 정리했다.",
+    title: "클레이 코트 접전 포인트: 공 자국·시간 규칙과 플레이 선택",
+    excerpt: "클레이 접전에서 확인할 ITF 2026 규칙(공 자국 확인, 제12조 선, 제29조 시간)과 LTA 글의 확률 높은 플레이 기준을 정리했습니다.",
     category: "상황별 팁",
-    tags: ["클레이코트", "풋워크", "코트 적응", "전술", "코트", "긴장되는"],
+    tags: ["클레이코트", "타이브레이크", "ITF 규칙", "전술", "LTA"],
+    updatedAt: "2026-12-31T07:36:24+09:00",
   },
   {
     id: "tennis-clay-court-adjustment-monthly-review",
