@@ -1,0 +1,401 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-30T18:08:30+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 재확인: ITF 2026 Rules PDF(저장본, 2026-12-29 수집; 24조 g/h/i, 26조, 29조), USTA Tennis 101 for Adults PDF(저장본, 2026-10-15 수집; 2회 조회), USTA Net Generation Yellow Ball PDF(라이브, 2회 조회, 마지막 997자 미독), Tennis Australia glossary(저장본, 2026-12-30 수집), NHS ankle pain(라이브, 2회 조회; GP 5항목·111 5항목 단어 비교, 999/A&E 없음 확인, 검토일은 미확인). 10분 제한으로 ITF 29조 항 번호와 NHS 검토일은 확인하지 못해 감점 처리.",
+  "scope": "/blog/tennis-volley-first-step-beginner-checklist; /blog/tennis-volley-first-step-common-mistakes; /blog/tennis-volley-first-step-comparison-guide; /blog/tennis-volley-first-step-equipment-setup; /blog/tennis-volley-first-step-match-application",
+  "items": [
+    {
+      "route": "/blog/tennis-volley-first-step-beginner-checklist",
+      "contentHash": "c2ab74d96a9cbb35f1fc05765ed3fe2a54846e295610168b5c61071eeaa339de",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 코칭 포인트를 원문 그대로 인용하고 편집부 제안을 분명히 구분함.",
+        "효과·부상 예방을 약속하지 않고 그립 등 미확인 항목은 넣지 않음."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "멈춰야 할 때 / 참고 자료",
+          "reason": "NHS 페이지의 ‘2025년 11월 20일 검토’ 날짜를 이번 재확인에서 페이지 본문으로 확인하지 못함(목록 내용은 일치).",
+          "fix": "검토 날짜를 다시 확인해 맞으면 유지, 확인 불가하면 ‘확인일’만 표기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "멈춰야 할 때",
+          "reason": "NHS는 긴급 목록에 ‘NHS 111에 연락’을 두는데 한국 경로는 ‘동네 의원이나 정형외과’ 하나로만 안내해 긴급도 구분이 흐려짐.",
+          "fix": "긴급 목록에 해당하면 당일 진료(필요 시 응급실)를 찾으라는 식으로 GP 목록과 긴급 목록의 한국 경로를 나눠 쓰기."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "멈춰야 할 때·마무리 단락",
+          "reason": "NHS 블록과 마무리 고지 단락이 시리즈 다섯 편에 그대로 반복됨.",
+          "fix": "페이지 주제에 맞춘 도입 한 줄만 다르게 하고 반복 문단은 줄이기."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "다음 단계로 넘어가는 기준",
+          "reason": "USTA 발리 입문 활동은 기본 단계에 던지기와 드롭 히트가 함께 있는데 ‘처음에는 던져 주는 공’만으로 단순화해 표현이 약간 부정확.",
+          "fix": "‘던져 주는 공과 드롭 히트 → 백핸드 쪽 → 포·백 번갈아’로 고치기."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-101",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "네트 약 4피트·서비스 박스 앞쪽 언더핸드 토스",
+            "Keep racquet up above the wrist",
+            "Split step as partner hits the ball",
+            "Recover to ready position은 다른 활동(Class 2·4)"
+          ]
+        },
+        {
+          "id": "nhs-ankle",
+          "url": "https://www.nhs.uk/conditions/foot-pain/ankle-pain/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "GP 5개 항목·NHS 111 긴급 5개 항목(뚝·갈리는·펑 소리 포함) 일치"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 3개(common-mistakes, comparison-guide, tennis-split-step-reaction-beginner-checklist) 모두 본문 존재, blog-unavailable.js에 없음. NHS 목록 단어 단위 일치(축소·확대 없음, 999/A&E 언급 없음과도 일치)."
+      ],
+      "reviewedAt": "2026-12-30T18:08:30+09:00"
+    },
+    {
+      "route": "/blog/tennis-volley-first-step-common-mistakes",
+      "contentHash": "eae704fc1b972b65a31effe7926d42f4c3d971f74e5042b9b422a796c3fa06c3",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "실수 네 가지를 각각 공식 기준 한 줄과 확인 방법으로 연결해 실용적임.",
+        "ITF 24조 (g)(h) 문구를 정확히 옮김."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "멈춰야 할 때 / 참고 자료",
+          "reason": "NHS 페이지의 ‘2025년 11월 20일 검토’ 날짜를 이번 재확인에서 페이지 본문으로 확인하지 못함(목록 내용은 일치).",
+          "fix": "검토 날짜를 다시 확인해 맞으면 유지, 확인 불가하면 ‘확인일’만 표기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "멈춰야 할 때",
+          "reason": "NHS는 긴급 목록에 ‘NHS 111에 연락’을 두는데 한국 경로는 ‘동네 의원이나 정형외과’ 하나로만 안내해 긴급도 구분이 흐려짐.",
+          "fix": "긴급 목록에 해당하면 당일 진료(필요 시 응급실)를 찾으라는 식으로 GP 목록과 긴급 목록의 한국 경로를 나눠 쓰기."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "멈춰야 할 때·마무리 단락",
+          "reason": "NHS 블록과 마무리 고지 단락이 시리즈 다섯 편에 그대로 반복됨.",
+          "fix": "페이지 주제에 맞춘 도입 한 줄만 다르게 하고 반복 문단은 줄이기."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-101",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "Split step as partner hits the ball",
+            "Keep racquet up above the wrist",
+            "Charge! Doubles: Follow your shot in (Class 5)"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "24조 (g) 네트·포스트·코드·스트랩/밴드·상대 코트 접촉 실점",
+            "24조 (h) 공이 네트를 넘기 전 타구 실점"
+          ]
+        },
+        {
+          "id": "nhs-ankle",
+          "url": "https://www.nhs.uk/conditions/foot-pain/ankle-pain/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "GP 5개 항목·NHS 111 긴급 5개 항목(뚝·갈리는·펑 소리 포함) 일치"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 2개 정상. ‘Follow your shot in’은 USTA Tennis 101 Class 5 Charge! Doubles 코칭 포인트로 확인."
+      ],
+      "reviewedAt": "2026-12-30T18:08:30+09:00"
+    },
+    {
+      "route": "/blog/tennis-volley-first-step-comparison-guide",
+      "contentHash": "4232b5aa0166dad1cb615230fd99c6f31b98ee1689ed5d99d72216955ea2ade2",
+      "scores": {
+        "facts": 23,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "단계 이름이 공식 등급이 아님을 여러 번 밝히고 NTRP와 무관하다고 명시함.",
+        "Up-and-Back Volley 구성 설명이 USTA 원문과 일치."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "멈춰야 할 때 / 참고 자료",
+          "reason": "NHS 페이지의 ‘2025년 11월 20일 검토’ 날짜를 이번 재확인에서 페이지 본문으로 확인하지 못함(목록 내용은 일치).",
+          "fix": "검토 날짜를 다시 확인해 맞으면 유지, 확인 불가하면 ‘확인일’만 표기."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "단계별 비교 표 ‘중급’ 행",
+          "reason": "‘포핸드·백핸드 번갈아’(Intro to Volley 3단계)와 Up-and-Back Volley(서비스 라인에서 들어오며 스플릿 스텝)를 한 칸에 묶어 모두 Up-and-Back Volley 설명처럼 읽힘.",
+          "fix": "두 활동을 출처별로 나눠 쓰거나 괄호에 각 활동명을 따로 표기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "멈춰야 할 때",
+          "reason": "NHS는 긴급 목록에 ‘NHS 111에 연락’을 두는데 한국 경로는 ‘동네 의원이나 정형외과’ 하나로만 안내해 긴급도 구분이 흐려짐.",
+          "fix": "긴급 목록에 해당하면 당일 진료(필요 시 응급실)를 찾으라는 식으로 GP 목록과 긴급 목록의 한국 경로를 나눠 쓰기."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "멈춰야 할 때·마무리 단락",
+          "reason": "NHS 블록과 마무리 고지 단락이 시리즈 다섯 편에 그대로 반복됨.",
+          "fix": "페이지 주제에 맞춘 도입 한 줄만 다르게 하고 반복 문단은 줄이기."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입",
+          "reason": "‘거의 같습니다’와 ‘반복’ 표현이 입문 활동의 코칭 포인트(라켓 위치)가 다르다는 점을 흐림.",
+          "fix": "입문 활동은 라켓 위치, 이후 활동은 스플릿 스텝 시점이 코칭 포인트라고 명확히 쓰기."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-101",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "Intro to Volley 단계(토스·드롭 히트, 백핸드 쪽, 번갈아)",
+            "Up-and-Back Volley: Player 1 drop-hit 후 네트로 와서 split step, Player 2 서비스 라인",
+            "Split step as partner hits the ball"
+          ]
+        },
+        {
+          "id": "nhs-ankle",
+          "url": "https://www.nhs.uk/conditions/foot-pain/ankle-pain/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "GP 5개 항목·NHS 111 긴급 5개 항목(뚝·갈리는·펑 소리 포함) 일치"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 2개 정상."
+      ],
+      "reviewedAt": "2026-12-30T18:08:30+09:00"
+    },
+    {
+      "route": "/blog/tennis-volley-first-step-equipment-setup",
+      "contentHash": "5ebfdd439d0d46e94bc84dc2b32cee5ae2836a0bf7f06ee8f8d6efb5bf4e1050",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제품 사양을 확인하지 않아 신발을 권하지 않는 등 제조사 처방 위험을 피함.",
+        "규칙 24조 (g)(i)를 소지품 점검표로 실용적으로 옮김."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "멈춰야 할 때 / 참고 자료",
+          "reason": "NHS 페이지의 ‘2025년 11월 20일 검토’ 날짜를 이번 재확인에서 페이지 본문으로 확인하지 못함(목록 내용은 일치).",
+          "fix": "검토 날짜를 다시 확인해 맞으면 유지, 확인 불가하면 ‘확인일’만 표기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "멈춰야 할 때",
+          "reason": "NHS는 긴급 목록에 ‘NHS 111에 연락’을 두는데 한국 경로는 ‘동네 의원이나 정형외과’ 하나로만 안내해 긴급도 구분이 흐려짐.",
+          "fix": "긴급 목록에 해당하면 당일 진료(필요 시 응급실)를 찾으라는 식으로 GP 목록과 긴급 목록의 한국 경로를 나눠 쓰기."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "멈춰야 할 때·마무리 단락",
+          "reason": "NHS 블록과 마무리 고지 단락이 시리즈 다섯 편에 그대로 반복됨.",
+          "fix": "페이지 주제에 맞춘 도입 한 줄만 다르게 하고 반복 문단은 줄이기."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "24조 (g) 라켓(손에 들었든 아니든)·입거나 든 것의 네트·포스트/싱글 스틱·코드·케이블·스트랩/밴드·상대 코트 접촉",
+            "24조 (i) 라켓 외 몸·소지품에 공 접촉 실점"
+          ]
+        },
+        {
+          "id": "nhs-ankle",
+          "url": "https://www.nhs.uk/conditions/foot-pain/ankle-pain/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "GP 5개 항목·NHS 111 긴급 5개 항목(뚝·갈리는·펑 소리 포함) 일치"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 1개 정상. 신발·코트 항목은 편집부 제안으로 표기됨."
+      ],
+      "reviewedAt": "2026-12-30T18:08:30+09:00"
+    },
+    {
+      "route": "/blog/tennis-volley-first-step-match-application",
+      "contentHash": "53349edaff2167bc71c7eeffbc98f2ffc6cdb990980afa6c58574a49130fcadd",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 97,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "연습 규칙(네트 플레이어 바운드 금지)을 경기 규칙과 구분해 오해를 막음.",
+        "26조 판정은 심판·대회 규정에 따른다고 한정함."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "멈춰야 할 때 / 참고 자료",
+          "reason": "NHS 페이지의 ‘2025년 11월 20일 검토’ 날짜를 이번 재확인에서 페이지 본문으로 확인하지 못함(목록 내용은 일치).",
+          "fix": "검토 날짜를 다시 확인해 맞으면 유지, 확인 불가하면 ‘확인일’만 표기."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "멈춰야 할 때",
+          "reason": "NHS는 긴급 목록에 ‘NHS 111에 연락’을 두는데 한국 경로는 ‘동네 의원이나 정형외과’ 하나로만 안내해 긴급도 구분이 흐려짐.",
+          "fix": "긴급 목록에 해당하면 당일 진료(필요 시 응급실)를 찾으라는 식으로 GP 목록과 긴급 목록의 한국 경로를 나눠 쓰기."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "멈춰야 할 때·마무리 단락",
+          "reason": "NHS 블록과 마무리 고지 단락이 시리즈 다섯 편에 그대로 반복됨.",
+          "fix": "페이지 주제에 맞춘 도입 한 줄만 다르게 하고 반복 문단은 줄이기."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-101",
+          "url": "https://www.usta.com/content/dam/usta/content-fragments/tennis-service-center/assets/pdfs/USTA-Tennis-101-for-Adults.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "Charge! Doubles: 듀스 쪽 베이스라인 서버 drop-hit 후 네트로, Follow your shot in",
+            "All-Positions Doubles: Track the ball and move with your partner, Level 2 Net players can't let ball bounce, Class 4 Level 3 두 번째 서브 리턴 후 네트"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "24조 (g)(h)",
+            "26조 고의적 방해 시 방해받은 선수 득점"
+          ]
+        },
+        {
+          "id": "nhs-ankle",
+          "url": "https://www.nhs.uk/conditions/foot-pain/ankle-pain/",
+          "official": true,
+          "checkedAt": "2026-12-30T18:08:30+09:00",
+          "claims": [
+            "GP 5개 항목·NHS 111 긴급 5개 항목(뚝·갈리는·펑 소리 포함) 일치"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 1개 정상. ‘쳐 넣고’는 원문 drop-hit의 의역으로 허용 범위."
+      ],
+      "reviewedAt": "2026-12-30T18:08:30+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-30T18:08:30+09:00",
+  "postReviewEdits": []
+}
