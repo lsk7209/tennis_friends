@@ -1,0 +1,193 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-31T07:18:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 확인(2026-12-31 KST): USTA 'Tactical Tennis: Beating a Runner-Pusher'(라이브; 2017-05-09, 저자 표기 없음, Michalowski 캡션, 문볼·로브 언급 없음), LTA 'guide to serve spins'(라이브; Matt Smith, 날짜 없음). ITF 2026 Rules PDF(도구가 저장본을 돌려줌, 2026-12-30 21:13 UTC; 제12·18 a~d와 단서·19·20 잘못된 쪽 예외·22·24·29조 확인), Tennis Australia 용어집(저장본, 2026-12-30 05:12 UTC; lob·topspin·groundstroke·volley·smash 확인, moonball 없음). 저장본 두 곳은 라이브 재확인을 못 해 각 항목 sources에서 1점 감점. 렌더된 HTML·대비는 확인하지 않고 소스만 읽음. 내부 링크는 모두 본문 있는 시리즈 슬러그이며 blog-unavailable.js에 없음.",
+  "scope": "/blog/tennis-second-serve-spin-beginner-checklist; /blog/tennis-second-serve-spin-common-mistakes",
+  "items": [
+    {
+      "route": "/blog/tennis-second-serve-spin-beginner-checklist",
+      "contentHash": "5cef8befbd3a80da719ca42f784befdf896660619dd6c5cf2e2721a5db03168c",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 제18조 a~d와 '발의 약간의 움직임은 허용' 단서, 제20조 '잘못된 쪽' 예외, 제24조 a항을 원문 뜻대로 옮겨 첫 리뷰의 거부 사유를 해소했습니다.",
+        "LTA의 컨티넨탈 그립, 킥 토스(머리 위 뒤쪽)·슬라이스 토스(약간 옆), 3시 방향 접촉, 'bounces out to the side', 네트 위 높은 여유, 세컨드 서브 적합성을 원문대로 옮겼습니다.",
+        "첫 연습 순서와 빈 기록표로 입문자가 바로 써 볼 수 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "요약 박스·표 5행·FAQ 3번",
+          "reason": "제20조 예외를 '잘못된 쪽에서 넣은 경우는 예외'라고만 써, 그때 어디서 다시 서브하는지(올바른 쪽)가 빠져 독자가 예외의 뜻을 짐작해야 합니다.",
+          "fix": "'(첫 서브를 잘못된 쪽에서 넣었다면 올바른 쪽에서 다시 넣음)'처럼 예외의 결과를 한 구절 더하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "ITF 규칙 PDF와 Tennis Australia 용어집은 도구가 저장본(2026-12-30 UTC)으로 돌려줘 라이브 페이지로 다시 확인하지 못했습니다.",
+          "fix": "배포 전 라이브 페이지로 한 번 더 대조하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "처음 확인할 다섯 가지 표 1~3행",
+          "reason": "그립·토스·맞히는 자리 칸이 common-mistakes 편 표와 글자까지 같습니다.",
+          "fix": "입문 편은 '처음 정하는 법', 실수 편은 '틀렸을 때 보이는 신호'로 표현을 나누세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "슬라이스와 킥, 무엇이 다른가",
+          "reason": "하나를 고르라고 하면서 입문자가 둘 중 무엇을 고를지 판단할 단서(LTA가 킥을 클럽 수준 백핸드 쪽에 효과적이라 한 점 등)를 쓰지 않았습니다.",
+          "fix": "LTA의 'particularly hitting into the backhand at club level'을 근거로 한 줄 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "요약 박스",
+          "reason": "'ITF 2026 테니스 규칙</a>를 따랐고' — 받침 뒤 조사는 '을'이어야 합니다.",
+          "fix": "'규칙을 따랐고'로 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-serve-spins",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/guide-to-serve-spins/",
+          "official": true,
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "컨티넨탈 그립(모든 서브)",
+            "킥 토스 머리 위 뒤쪽·슬라이스 약간 옆",
+            "3시 방향 접촉·뒤를 쓸어 올림",
+            "higher clearance over the net",
+            "comes down slower, more time in the air, bounces out to the side",
+            "slice great option on second serve; kick first or second serve(라이브, Matt Smith, 날짜 없음)"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "제18조 a~d·단서",
+            "제19조(a) 제18조 위반은 폴트",
+            "제20조 잘못된 쪽 예외",
+            "제24조 a항(저장본)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 없음. 하이라이트의 '플랫 서브 포함'은 LTA의 'For all of these serves'(세 서브: 플랫·슬라이스·킥) 범위 안입니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-31T07:18:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-second-serve-spin-common-mistakes",
+      "contentHash": "423771e6bf8f86ff7e41c05962f0b91821d8ed665f7cf1e5ffad9bd95871acfa",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제18조 a~d와 단서, 제22조 'a service let does not cancel a previous fault'를 정확히 옮겨 세컨드 서브 렛 뒤에도 세컨드 서브라는 결론까지 맞게 냈습니다.",
+        "LTA에 실수 목록이 없다는 점과 실수 목록이 편집부 정리라는 점을 밝혀 출처 귀속이 정직합니다.",
+        "실수별 관찰 기록·다음 연습 표가 추가돼 점검 질문이 실제 연습으로 이어집니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "규칙에서 생기는 실수",
+          "reason": "제19조(a)는 제16·17·18조 위반을 모두 폴트로 정하는데 '제18조 풋폴트'만 적고 (d)항(서브한 공이 서버·파트너에 닿음)도 빠졌습니다. '등'이 있어 거부 사유는 아니지만 범위가 좁게 읽힙니다.",
+          "fix": "'제16~18조 위반(풋폴트 포함)'으로 쓰고 (d)항을 한 구절 더하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "ITF 규칙 PDF와 Tennis Australia 용어집은 도구가 저장본(2026-12-30 UTC)으로 돌려줘 라이브 페이지로 다시 확인하지 못했습니다.",
+          "fix": "배포 전 라이브 페이지로 한 번 더 대조하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "점검할 실수 다섯 가지 표 1~3행·회전 동작의 실수",
+          "reason": "LTA 기준 칸이 beginner-checklist 편과 글자까지 같습니다.",
+          "fix": "실수 편은 각 실수에서 공이 어떻게 나가는지(관찰 신호)를 기준 칸 옆에 두어 차별화하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "실수별로 남길 기록 표",
+          "reason": "'맞히는 자리' 행의 기록이 결과(들어감·네트 등)뿐이라 접촉 위치와의 연결이 독자 몫으로 남습니다.",
+          "fix": "편집부 제안임을 밝히고 결과별로 먼저 볼 항목을 한 줄씩 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "표 4행·FAQ 2번",
+          "reason": "제18조 a~d 문장이 표와 FAQ에 거의 그대로 두 번 나옵니다.",
+          "fix": "FAQ에서는 b항 해당 여부만 답하고 전체 조문은 표를 가리키세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-serve-spins",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/guide-to-serve-spins/",
+          "official": true,
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "컨티넨탈 그립",
+            "킥 토스 머리 위 뒤쪽·슬라이스 약간 옆",
+            "3시 방향·뒤를 쓸어 올림",
+            "실수 목록 없음(라이브)"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "제18조 a~d·단서",
+            "제19조 폴트 항목",
+            "제20조 예외",
+            "제22조 렛과 앞선 폴트",
+            "제24조 a항",
+            "제29조(a) 25초(저장본)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 없음. 첫 리뷰의 제18조 c·d항 누락 거부 사유와 제22조 단서 누락은 해소됐습니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-31T07:18:00+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-31T07:18:00+09:00",
+  "postReviewEdits": []
+}

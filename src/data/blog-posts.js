@@ -1138,19 +1138,19 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-second-serve-spin-beginner-checklist",
-    title: "세컨드 서브 회전, 처음 배울 때 확인할 것들",
-    excerpt:
-      "세컨드 서브에 회전을 처음 넣어보는 단계라면 파워보다 안전한 궤적을 먼저 만드는 것이 중요합니다. 시작 전에 확인할 기본 항목을 정리했습니다.",
+    title: "세컨드 서브 회전 처음 배울 때 확인할 다섯 가지",
+    excerpt: "세컨드 서브에 회전을 처음 넣을 때 확인할 그립, 토스, 맞히는 자리, 네트 위 여유, 규칙 다섯 가지를 LTA 코치 글과 ITF 2026 규칙에 맞춰 정리했습니다.",
     category: "전술 가이드",
-    tags: ["세컨드 서브", "회전", "서브", "경기 운영", "초보가"],
+    tags: ["세컨드 서브", "회전", "입문", "체크리스트", "서브 규칙"],
+    updatedAt: "2026-12-31T07:11:20+09:00",
   },
   {
     id: "tennis-second-serve-spin-common-mistakes",
-    title: "세컨드 서브 회전이 안 걸리는 사람들의 흔한 실수",
-    excerpt:
-      "회전을 넣어보려 해도 매번 밋밋하게 들어가거나 손목에 무리가 간다면 몇 가지 반복되는 습관 때문일 수 있습니다. 자주 나오는 실수를 정리했습니다.",
+    title: "세컨드 서브 회전에서 자주 나오는 실수 다섯 가지와 점검법",
+    excerpt: "세컨드 서브 회전이 안 될 때 그립, 토스, 맞히는 자리, 풋폴트, 서두름 다섯 가지를 LTA 코치 설명과 ITF 2026 규칙에 비춰 점검하는 방법을 정리했습니다.",
     category: "전술 가이드",
-    tags: ["세컨드 서브", "회전", "서브", "경기 운영", "자주"],
+    tags: ["세컨드 서브", "회전", "실수", "점검", "풋폴트"],
+    updatedAt: "2026-12-31T07:11:20+09:00",
   },
   {
     id: "tennis-second-serve-spin-practice-routine",
@@ -2915,11 +2915,11 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-moonball-opponent-plan-practice-routine",
-    title: "문볼 대응력 키우는 20분 연습 루틴 구성법",
-    excerpt:
-      "문볼 대응은 실전에서만 부딪히면 쉽게 늘지 않습니다. 20분 연습 시간에 하이볼 스텝, 피드 랠리, 짧은 볼 마무리를 배치하는 루틴을 시간대별로 정리했습니다.",
+    title: "문볼 상대 대비 연습 루틴: 한 세션을 네 부분으로 나누기",
+    excerpt: "높은 공 받기, 선택 바꾸기, 랠리, 연습 경기로 한 세션을 나누는 루틴입니다. 순서·공 개수·기준은 편집부 제안이며 시간 규칙은 ITF 2026 기준입니다.",
     category: "전술 가이드",
-    tags: ["문볼", "상대 분석", "랠리", "전술", "20분"],
+    tags: ["문볼", "연습 루틴", "높은 공", "랠리", "ITF 규칙"],
+    updatedAt: "2026-12-31T07:12:00+09:00",
   },
   {
     id: "tennis-moonball-opponent-plan-match-application",
@@ -2931,11 +2931,11 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-moonball-opponent-plan-comparison-guide",
-    title: "문볼 대응, 초보와 중급자는 우선순위가 다르다",
-    excerpt:
-      "같은 문볼 상대를 만나도 초보와 중급자가 우선해야 할 목표는 다릅니다. 실력 단계별로 어디에 집중해야 하는지 비교해서 정리했습니다.",
+    title: "문볼 상대 두 방향 비교: 상대 뒤쪽으로 치기와 네트로 끌어내기",
+    excerpt: "USTA가 runner-pusher 상대로 제안한 두 방향, 상대 뒤쪽으로 치기와 네트로 끌어내기를 문볼 상대에 적용해 비교했습니다. 적용과 고르는 기준은 편집부 판단입니다.",
     category: "전술 가이드",
-    tags: ["문볼", "상대 분석", "랠리", "전술", "초보와"],
+    tags: ["문볼", "비교", "전술", "랠리", "네트"],
+    updatedAt: "2026-12-31T07:12:00+09:00",
   },
   {
     id: "tennis-moonball-opponent-plan-record-metrics",
@@ -2947,11 +2947,11 @@ const scheduledPostSeedsPart3 = [
   },
   {
     id: "tennis-moonball-opponent-plan-partner-drill",
-    title: "파트너에게 일부러 문볼을 부탁하는 연습법 3가지",
-    excerpt:
-      "문볼 대응은 실전에서 우연히 만나는 것만으로는 늘기 어렵습니다. 파트너나 코치에게 일부러 높은 공을 부탁해 반복하는 연습법 세 가지를 소개합니다.",
+    title: "문볼 대응 파트너 연습: 보내는 사람과 받는 사람 3단계",
+    excerpt: "파트너가 높은 공을 보내고 받는 사람이 세 가지 선택 중 하나로 받는 3단계 연습입니다. 단계·공 개수·기준은 편집부 제안이며 판정은 ITF 2026 규칙 기준입니다.",
     category: "전술 가이드",
-    tags: ["문볼", "상대 분석", "랠리", "전술", "파트너와"],
+    tags: ["문볼", "파트너 드릴", "높은 공", "연습", "ITF 규칙"],
+    updatedAt: "2026-12-31T07:19:51+09:00",
   },
   {
     id: "tennis-moonball-opponent-plan-equipment-setup",
