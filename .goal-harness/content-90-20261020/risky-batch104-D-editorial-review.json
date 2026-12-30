@@ -1,0 +1,109 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-31T07:23:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 확인(2026-12-31 KST): USTA 'Tactical Tennis: Beating a Runner-Pusher'(라이브; 2017-05-09, 'By' 표기 없음, Chris Michalowski 캡션, 팁 'hitting behind your opponent or drawing them into the net', 문볼·로브·파트너 드릴 언급 없음). ITF 2026 Rules PDF(도구가 저장본 반환, retrieved 2026-12-30 21:13 UTC; 제12조·제29조(a) 원문 확인), Tennis Australia 용어집(저장본, 2026-12-30 05:12 UTC; lob·topspin·groundstroke·volley 확인, moonball 항목 없음). 저장본 두 곳은 라이브 재확인 못 함. 렌더된 HTML·색 대비는 시간 제한으로 확인하지 못함. 저장소는 읽기만 함(branch content/risky-batch-104b 작업 트리).",
+  "scope": "/blog/tennis-moonball-opponent-plan-partner-drill",
+  "items": [
+    {
+      "route": "/blog/tennis-moonball-opponent-plan-partner-drill",
+      "contentHash": "1313d76c1672483f9b09e15e52bbf643251294da80a42b403b7033d155055a8a",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "지난 리뷰에서 거부된 문단(USTA 'hitting behind your opponent'를 '상대를 뒤로 미는 것'으로 풀이)이 완전히 삭제됐고, 본문 어디에도 USTA 전술을 이 연습에 귀속하는 문장이 남아 있지 않습니다. 맺음말은 'USTA 글은 runner-pusher 상대 전략을 다루고, 문볼 연습을 직접 다룬 자료는 확인하지 못했다'고 정확히 밝힙니다.",
+        "Tennis Australia의 lob·topspin·groundstroke·volley 정의를 원문 뜻대로 옮겼고, moonball 항목이 없다는 점과 베이스라인 근처 공중 처리는 용어집 정의 밖이라 편집부 표현이라는 점을 구분했습니다.",
+        "ITF 2026 규칙 제12조('If a ball touches a line, it is regarded as touching the court bounded by that line')를 본문과 FAQ에서 조건 누락 없이 옮겼습니다.",
+        "3단계 반복 방법(보내는 사람이 공 순서를 바꿔 같은 방식으로 반복)과 FAQ의 '안(in)' 표현이 고쳐져 지난 지적이 반영됐고, 연습 루틴 편과의 글자 중복도 참고 자료·맺음말 상용구만 남았습니다.",
+        "표에 caption과 scope가 있고, 단계·공 개수·기준·역할 교대가 모두 편집부 제안으로 표시되며 실력 향상·승률 약속이 없습니다. 건강 조언은 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "ITF 규칙 PDF와 Tennis Australia 용어집은 도구가 저장본(2026-12-30 UTC)으로 돌려줘 라이브 페이지로 다시 대조하지 못했습니다.",
+          "fix": "배포 전 라이브 페이지로 한 번 더 대조하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "3단계 진행 표·연습 전에 정할 것",
+          "reason": "1단계에서 네트 앞에서 손으로 '높이 던져' 베이스라인 안쪽 깊은 목표에 떨어뜨리는 것이 실제로 어느 정도 높이인지, 3단계에서 받는 사람이 어떤 공에 어떤 선택을 고를지 판단할 단서가 없어 바로 따라 하기에는 빈칸이 있습니다.",
+          "fix": "1단계 던지는 높이의 대략적 예(예: 머리 위 몇 배 높이, 편집부 제안)와 3단계 선택을 고르는 관찰 포인트(바운드 지점·높이) 한두 줄을 편집부 제안으로 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "이 글에서 말하는 세 가지 ‘선택’",
+          "reason": "세 선택이 정의만 있고 각각을 언제 쓰는지, 실패했을 때 무엇을 바꿀지(받는 쪽 조정)가 없습니다. 보내는 쪽 조정은 있지만 받는 쪽 조정은 없습니다.",
+          "fix": "받는 사람이 7개 기준에 못 미칠 때 바꿀 것(시작 위치 한 걸음 등)을 편집부 제안으로 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "세 가지 ‘선택’ 목록",
+          "reason": "'물러나 바운드 뒤', '앞으로 나가 일찍' 같은 꼬리표가 압축돼 있고, 3단계에서 '선택 이름을 소리 내 말함'의 이름이 무엇인지(예: '뒤', '앞', '공중') 바로 연결되지 않습니다.",
+          "fix": "각 선택에 짧은 호칭(예: '뒤'·'앞'·'공중')을 붙이고 3단계에서 그 호칭을 쓰게 하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "전체(렌더 결과)",
+          "reason": "시간 제한으로 렌더된 페이지의 표 가로 스크롤·색 대비를 확인하지 못했습니다(소스 구조는 caption·scope·details 사용으로 양호).",
+          "fix": "배포 전 모바일 폭에서 4열 표가 읽히는지와 article-summary 상자 대비(4.5:1)를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-31T07:21:00+09:00",
+          "claims": [
+            "lob·topspin·groundstroke·volley 정의(원문 뜻과 일치)",
+            "moonball 항목 없음",
+            "저장본 2026-12-30 05:12 UTC"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:21:00+09:00",
+          "claims": [
+            "제12조 라인에 닿은 공은 그 라인이 둘러싼 코트에 닿은 것으로 봄(본문·FAQ 2번)",
+            "저장본 2026-12-30 21:13 UTC"
+          ]
+        },
+        {
+          "id": "usta-runner-pusher",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tactical-tennis--playing-the-runner-pusher.html",
+          "official": true,
+          "checkedAt": "2026-12-31T07:21:00+09:00",
+          "claims": [
+            "게시일 2017-05-09, 'By' 표기 없음(참고 자료 표기와 일치)",
+            "runner-pusher 상대 전략을 다룸, 문볼·로브·파트너 드릴 언급 없음(맺음말과 일치, 라이브)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "지난 리뷰(review-R.json)의 거부 사유였던 USTA 오독 문단은 삭제 확인(본문에 'behind'·전술 귀속 문장 없음). USTA는 이제 참고 자료와 맺음말에서만 '다루는 범위'를 밝히는 용도로 쓰여 본문 주장을 직접 뒷받침하지 않습니다. 오해 소지는 없으나, 시리즈 다른 편으로 넘기고 이 글의 참고 자료에서 빼도 됩니다. 내부 링크는 /blog/tennis-moonball-opponent-plan-record-metrics 하나이며 part10-scheduled-300.ts에 본문이 있고 blog-posts.js에 항목이 있으며 blog-unavailable.js에 없습니다. 메타데이터(blog-posts.js) 제목·발췌·태그는 본문과 일치하고 발췌가 편집부 제안·ITF 기준을 밝힙니다. 연습 루틴 편과 글자 단위 중복은 참고 자료 목록·맺음말 상용구뿐입니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-31T07:23:00+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-31T07:23:00+09:00",
+  "postReviewEdits": []
+}

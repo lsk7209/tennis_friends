@@ -1,0 +1,198 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-31T07:18:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 확인(2026-12-31 KST): USTA 'Tactical Tennis: Beating a Runner-Pusher'(라이브; 2017-05-09, 저자 표기 없음, Michalowski 캡션, 문볼·로브 언급 없음), LTA 'guide to serve spins'(라이브; Matt Smith, 날짜 없음). ITF 2026 Rules PDF(도구가 저장본을 돌려줌, 2026-12-30 21:13 UTC; 제12·18 a~d와 단서·19·20 잘못된 쪽 예외·22·24·29조 확인), Tennis Australia 용어집(저장본, 2026-12-30 05:12 UTC; lob·topspin·groundstroke·volley·smash 확인, moonball 없음). 저장본 두 곳은 라이브 재확인을 못 해 각 항목 sources에서 1점 감점. 렌더된 HTML·대비는 확인하지 않고 소스만 읽음. 내부 링크는 모두 본문 있는 시리즈 슬러그이며 blog-unavailable.js에 없음.",
+  "scope": "/blog/tennis-moonball-opponent-plan-comparison-guide; /blog/tennis-moonball-opponent-plan-practice-routine",
+  "items": [
+    {
+      "route": "/blog/tennis-moonball-opponent-plan-comparison-guide",
+      "contentHash": "bcb483063aee7e0bf3c762fb6447169533246dc9392cc9f3bf772360c1080e09",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 글의 저자 표기 없음·Chris Michalowski 캡션, 2017-05-09 게시일, 단 하나의 팁('hitting behind your opponent or drawing them into the net')을 원문대로 옮겼습니다.",
+        "USTA 글이 문볼·로브를 언급하지 않는다는 점과 문볼 적용이 편집부 판단임을 요약·본문·FAQ·발췌에서 일관되게 밝혔습니다.",
+        "Tennis Australia의 발리·스매시 정의와 ITF 제12조·제29조(a) 25초가 원문과 뜻이 같습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "ITF 규칙 PDF와 Tennis Australia 용어집은 도구가 저장본(2026-12-30 UTC)으로 돌려줘 라이브 페이지로 다시 확인하지 못했습니다.",
+          "fix": "배포 전 라이브 페이지로 한 번 더 대조하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "두 방향 비교 표",
+          "reason": "'주로 쓰는 장면'·'내가 감수할 것' 칸이 모두 편집부 추정이고, 끌어내기를 실제로 어떻게 하는지(짧은 공의 높이·위치)가 없어 바로 따라 하기 어렵습니다.",
+          "fix": "끌어내기용 짧은 공의 예시(어디로, 어떤 높이로)를 편집부 제안으로 한두 줄 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "고르는 기준",
+          "reason": "USTA 근거가 한 문장뿐이라 비교가 표 다섯 줄과 기준 세 줄에 그칩니다. 두 방향을 섞을 때의 전환 기준이 없습니다.",
+          "fix": "게임 단위로 방향을 바꾸는 기준(예: 같은 장면 연속 실점)을 match-application 편과 맞춰 한 줄 연결하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "고르는 기준 첫 항목",
+          "reason": "'끌어내기를 한 게임 시험해 봅니다. 그 결과를 본 뒤에 뒤쪽으로 치는 비중을 정합니다'의 순서 논리가 앞 문장의 조건과 바로 이어지지 않습니다.",
+          "fix": "'긴 랠리에서 먼저 실수했다면 → 끌어내기 한 게임 → 결과가 나쁘면 뒤쪽으로 치기 중심'처럼 한 흐름으로 쓰세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "title(blog-posts.js)",
+          "reason": "제목 '문볼 상대 두 방향 비교'만 보면 USTA가 문볼 상대용으로 제안한 것처럼 읽힐 수 있습니다(발췌·본문은 정확).",
+          "fix": "제목에 '(USTA runner-pusher 전략 적용)' 같은 단서를 넣는 것을 검토하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-runner-pusher",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tactical-tennis--playing-the-runner-pusher.html",
+          "official": true,
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "게시일 2017-05-09, 저자 표기 없음·Michalowski 캡션",
+            "'hitting behind your opponent or drawing them into the net' 두 방향",
+            "문볼·로브·긴 랠리 언급 없음(라이브)"
+          ]
+        },
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "volley·smash 정의(저장본)"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "제12조 라인 접촉",
+            "제29조(a) 포인트 사이 최대 25초(저장본)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "첫 리뷰의 저자 귀속·요약 귀속·내부 링크 지적은 모두 고쳐졌습니다. 내부 링크 /blog/tennis-moonball-opponent-plan-record-metrics는 본문이 있고 blog-unavailable.js에 없습니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-31T07:18:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-moonball-opponent-plan-practice-routine",
+      "contentHash": "e93670b31b884c9aa57533702a77e1c0ed6154980ddfa0202f388fa0ee652251",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Tennis Australia의 lob·topspin·groundstroke·volley 정의를 원문 뜻대로 옮기고 moonball 항목이 없음을 밝혔습니다.",
+        "ITF 제29조(a)의 25초·90초·120초와 세트 첫 게임 뒤·타이브레이크 중 휴식 없음을 조건까지 정확히 옮겼습니다.",
+        "'선택'을 이 글 안에서 정의하고, 단계마다 공 개수·넘어갈 기준·기록 항목을 표로 줬습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "ITF 규칙 PDF와 Tennis Australia 용어집은 도구가 저장본(2026-12-30 UTC)으로 돌려줘 라이브 페이지로 다시 확인하지 못했습니다.",
+          "fix": "배포 전 라이브 페이지로 한 번 더 대조하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "이 글에서 말하는 세 가지 ‘선택’",
+          "reason": "문볼 정의 문단과 '세 가지 선택' 블록이 파트너 연습 편과 글자까지 같고, 1~2단계(공 10개·7개 기준)도 파트너 연습 편과 거의 같아 시리즈 안 차별성이 약합니다.",
+          "fix": "이 글은 세션 시간 배분과 단계 간 전환에 집중하고, 선택 정의는 짧게 줄이거나 표현을 달리하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "한 세션 구성",
+          "reason": "높은 공을 보내는 쪽의 방법(높이·목표 지점)과 각 단계에 쓰는 대략적 시간이 없어 '세션' 구성으로는 얕습니다.",
+          "fix": "보내는 방법은 파트너 연습 편에 링크로 넘기고, 단계별 대략 비중(편집부 제안)을 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "표 3행 넘어갈 기준",
+          "reason": "'높은 공이 섞인 랠리를 세 번 연속 네 번 이상 주고받으면'이 숫자가 겹쳐 읽기 어렵습니다.",
+          "fix": "'네 번 이상 이어진 랠리를 세 번 연속 만들면'처럼 고치세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "전체",
+          "reason": "'연습 루틴'을 찾는 독자 기대와 파트너 드릴 편의 내용이 많이 겹칩니다.",
+          "fix": "두 글의 역할 차이를 도입 문단에 한 줄 더 분명히 하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta-glossary",
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "official": true,
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "lob·topspin·groundstroke·volley 정의, moonball 항목 없음(저장본)"
+          ]
+        },
+        {
+          "id": "usta-runner-pusher",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tactical-tennis--playing-the-runner-pusher.html",
+          "official": true,
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "runner-pusher 상대 두 방향(라이브)"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "제29조(a) 25·90·120초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없음(저장본)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "'위 표' 표현으로 고쳐졌고, 내부 링크(partner-drill, record-metrics, monthly-review)는 모두 본문이 있으며 blog-unavailable.js에 없습니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-31T07:18:00+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-31T07:18:00+09:00",
+  "postReviewEdits": []
+}

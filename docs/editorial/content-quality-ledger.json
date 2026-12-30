@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:12:57.888Z",
+  "updatedAt": "2026-12-30T22:22:07.027Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -80062,9 +80062,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 104 fix author (executor); Risky batch 104 fix authors (executor)",
+      "readerQuestion": "문볼 상대에게는 상대 뒤쪽으로 치는 게 나을까, 네트로 끌어내는 게 나을까?",
       "differentiation": null,
       "before": {
         "contentHash": "ff26db38b2a86533100d044efe4f9514e282507a8e850a8449b2465a044446f1",
@@ -80074,18 +80074,57 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7a11f4875d314062ba86a0ae6f0885a7bc16070528ea8c15faae3c2f5ad98ae4",
-        "scores": {},
-        "score": null,
+        "contentHash": "bcb483063aee7e0bf3c762fb6447169533246dc9392cc9f3bf772360c1080e09",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tactical-tennis--playing-the-runner-pusher.html",
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "게시일 2017-05-09, 저자 표기 없음·Michalowski 캡션",
+            "'hitting behind your opponent or drawing them into the net' 두 방향",
+            "문볼·로브·긴 랠리 언급 없음(라이브)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch104-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "volley·smash 정의(저장본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch104-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "제12조 라인 접촉",
+            "제29조(a) 포인트 사이 최대 25초(저장본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch104-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T07:18:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch104-C-editorial-review.json",
+        "contentHash": "bcb483063aee7e0bf3c762fb6447169533246dc9392cc9f3bf772360c1080e09"
       },
       "checks": [],
       "deployment": {
@@ -80099,7 +80138,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -80337,9 +80376,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 104 fix author 2 (executor); Risky batch 104 fix authors (executor)",
+      "readerQuestion": "파트너에게 높은 공을 부탁해 문볼 대응을 연습하려면 어떻게 나누면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "58b14f1b5c8c5fbef64d3a9abf84208f5fbba19b11a5f21ad9200c8f8dffdec7",
@@ -80349,18 +80388,58 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ec249ad5f521fa6f369562ab61ba2e779728d453849bda41d64428eba4aff672",
-        "scores": {},
-        "score": null,
+        "contentHash": "1313d76c1672483f9b09e15e52bbf643251294da80a42b403b7033d155055a8a",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-31T07:21:00+09:00",
+          "claims": [
+            "lob·topspin·groundstroke·volley 정의(원문 뜻과 일치)",
+            "moonball 항목 없음",
+            "저장본 2026-12-30 05:12 UTC"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch104-D-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T07:21:00+09:00",
+          "claims": [
+            "제12조 라인에 닿은 공은 그 라인이 둘러싼 코트에 닿은 것으로 봄(본문·FAQ 2번)",
+            "저장본 2026-12-30 21:13 UTC"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch104-D-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tactical-tennis--playing-the-runner-pusher.html",
+          "checkedAt": "2026-12-31T07:21:00+09:00",
+          "claims": [
+            "게시일 2017-05-09, 'By' 표기 없음(참고 자료 표기와 일치)",
+            "runner-pusher 상대 전략을 다룸, 문볼·로브·파트너 드릴 언급 없음(맺음말과 일치, 라이브)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch104-D-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T07:23:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch104-D-editorial-review.json",
+        "contentHash": "1313d76c1672483f9b09e15e52bbf643251294da80a42b403b7033d155055a8a"
       },
       "checks": [],
       "deployment": {
@@ -80374,7 +80453,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -80387,9 +80466,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 104 fix author (executor); Risky batch 104 fix authors (executor)",
+      "readerQuestion": "문볼 상대를 대비해 한 번의 연습 시간을 어떻게 짜면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "ed32a01b27ae1168729cbdbc46dc0fcaf710c432b8aeeb5ecb7ea2af66b7ca5c",
@@ -80399,18 +80478,54 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "9ea55e94dee6a0b971076393be85a3e2109617c00550eba59aa7e6611b561cc8",
-        "scores": {},
-        "score": null,
+        "contentHash": "e93670b31b884c9aa57533702a77e1c0ed6154980ddfa0202f388fa0ee652251",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/play/discover-tennis/tennis-glossary",
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "lob·topspin·groundstroke·volley 정의, moonball 항목 없음(저장본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch104-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tactical-tennis--playing-the-runner-pusher.html",
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "runner-pusher 상대 두 방향(라이브)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch104-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "제29조(a) 25·90·120초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없음(저장본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch104-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T07:18:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch104-C-editorial-review.json",
+        "contentHash": "e93670b31b884c9aa57533702a77e1c0ed6154980ddfa0202f388fa0ee652251"
       },
       "checks": [],
       "deployment": {
@@ -80424,7 +80539,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86774,9 +86889,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 105 fix author (executor); Risky batch 105 fix authors (executor)",
+      "readerQuestion": "세컨드 서브에 회전을 처음 넣어 볼 때 무엇부터 확인하면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "9b765395ea98f1b4e34bf8f2a78674c700fe805ed01f9d7715be2638e1d9259a",
@@ -86786,18 +86901,53 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5efb49eec4c85c07f94dbbc14f68d49fc575a09670604454ae955767ef25e11f",
-        "scores": {},
-        "score": null,
+        "contentHash": "5cef8befbd3a80da719ca42f784befdf896660619dd6c5cf2e2721a5db03168c",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/guide-to-serve-spins/",
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "컨티넨탈 그립(모든 서브)",
+            "킥 토스 머리 위 뒤쪽·슬라이스 약간 옆",
+            "3시 방향 접촉·뒤를 쓸어 올림",
+            "higher clearance over the net",
+            "comes down slower, more time in the air, bounces out to the side",
+            "slice great option on second serve; kick first or second serve(라이브, Matt Smith, 날짜 없음)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch105-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "제18조 a~d·단서",
+            "제19조(a) 제18조 위반은 폴트",
+            "제20조 잘못된 쪽 예외",
+            "제24조 a항(저장본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch105-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T07:18:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch105-C-editorial-review.json",
+        "contentHash": "5cef8befbd3a80da719ca42f784befdf896660619dd6c5cf2e2721a5db03168c"
       },
       "checks": [],
       "deployment": {
@@ -86811,7 +86961,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -86824,9 +86974,9 @@
         "src/data/blog-content/part10-scheduled-300.ts",
         "src/data/blog-posts.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 105 fix author (executor); Risky batch 105 fix authors (executor)",
+      "readerQuestion": "세컨드 서브에 회전이 안 걸리거나 더블폴트가 날 때 무엇을 점검하면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "0338e4df44881ac3bb230464868be7f7842a1521655251401e6663250cc63bad",
@@ -86836,18 +86986,53 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "0a83ce06ce8835fde623f7d3cf289ad21c7969c0ff74cb76f6fb04cac88fd7b1",
-        "scores": {},
-        "score": null,
+        "contentHash": "423771e6bf8f86ff7e41c05962f0b91821d8ed665f7cf1e5ffad9bd95871acfa",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/guide-to-serve-spins/",
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "컨티넨탈 그립",
+            "킥 토스 머리 위 뒤쪽·슬라이스 약간 옆",
+            "3시 방향·뒤를 쓸어 올림",
+            "실수 목록 없음(라이브)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch105-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T07:18:00+09:00",
+          "claims": [
+            "제18조 a~d·단서",
+            "제19조 폴트 항목",
+            "제20조 예외",
+            "제22조 렛과 앞선 폴트",
+            "제24조 a항",
+            "제29조(a) 25초(저장본)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch105-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T07:18:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch105-C-editorial-review.json",
+        "contentHash": "423771e6bf8f86ff7e41c05962f0b91821d8ed665f7cf1e5ffad9bd95871acfa"
       },
       "checks": [],
       "deployment": {
@@ -86861,7 +87046,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
