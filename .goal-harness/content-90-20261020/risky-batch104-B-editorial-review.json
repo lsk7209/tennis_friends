@@ -1,0 +1,220 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-31T07:10:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 확인: ITF 2026 Rules PDF(라이브; Rule 12 라인, Rule 13 고정물, Rule 29 25/90/120초·5분 워밍업·세트 첫 게임 뒤와 타이브레이크 중 휴식 없음), USTA 'Tactical Tennis: Beating a Runner-Pusher'(usta.com 라이브, 2017-05-09; 저자 표기 없음, Michalowski는 캡션; playtennis.usta.com 주소는 robots 오류로 못 엶), Tennis Australia 용어집(도구가 2026-12-30 05:12 UTC 저장본을 돌려줌; lob·volley·smash·topspin·change of ends 확인, moonball 항목 없음). USTA 영상 내용은 확인 못함. blog-posts.js 제목·발췌는 읽고 반영함. 내부 링크는 모두 본문 있는 시리즈 슬러그이며 src/data/blog-unavailable.js에 이 시리즈 슬러그 없음.",
+  "scope": "/blog/tennis-moonball-opponent-plan-record-metrics; /blog/tennis-moonball-opponent-plan-pressure-situation; /blog/tennis-moonball-opponent-plan-monthly-review",
+  "items": [
+    {
+      "route": "/blog/tennis-moonball-opponent-plan-record-metrics",
+      "contentHash": "700bf508a04b1501eab6fdeaae0b34d6b65d6a8863a85f5d31a56ca82eb8e8f3",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "높은 공에 대한 세 가지 선택을 정의해 시리즈의 다른 글이 기댈 기준을 만들었습니다.",
+        "라인 공 기록 방법을 제12조와 정확히 연결했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료·맺음말",
+          "reason": "출처가 ITF 규칙 하나뿐이며, 시리즈의 USTA 글을 쓰지 않으면서 '협회·코치 공식 자료는 확인하지 못했다'고 적어 시리즈 안에서 어긋납니다. 다만 핵심 내용이 자기 기록·규칙이라 규칙 출처로 대체로 충분합니다.",
+          "fix": "맺음말을 시리즈의 다른 글과 맞게 고치고, 가능하면 USTA 글을 방향 근거로 한 줄 연결하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "주 단위로 비교하는 법",
+          "reason": "'최소 몇 주 단위'가 FAQ에서 숫자 없이 끝나 실행 기준이 흐립니다.",
+          "fix": "편집부 제안으로 예시 기간을 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "한 경기 기록 칸",
+          "reason": "세 칸의 예시 기록(한 경기 샘플)이 없어 적는 법이 추상적입니다.",
+          "fix": "예시 한 줄을 편집부 예시로 표시해 넣으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "세기 전에 판정 기준 맞추기",
+          "reason": "Rule 12 문단이 파트너 연습·월간 점검 편과 글자까지 같습니다.",
+          "fix": "글마다 맥락에 맞게 다시 쓰세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:00:00+09:00",
+          "claims": [
+            "제12조: 라인에 닿은 공은 그 라인이 둘러싼 코트에 닿은 것으로 봄",
+            "제29조(a): 포인트 사이 최대 25초, 코트 교대 최대 90초, 세트 사이 최대 120초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없이 교대"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "자기 기록 방법이 핵심이라 ITF 규칙 출처로 대체로 충분하다고 판단."
+      ],
+      "reviewedAt": "2026-12-31T07:10:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-moonball-opponent-plan-pressure-situation",
+      "contentHash": "3a1a3aaa83150f1f56c5b1739c82f2ea674b2d1ac6c76002a7acaa54367a6993",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "'점수와 관계없이 25초'와 타이브레이크 중 휴식 없는 교대가 ITF 제29조와 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료·맺음말",
+          "reason": "출처가 ITF 규칙 하나뿐이며, 시리즈의 USTA 글을 쓰지 않으면서 '협회·코치 공식 자료는 확인하지 못했다'고 적어 시리즈 안에서 어긋납니다. 다만 핵심 내용이 자기 기록·규칙이라 규칙 출처로 대체로 충분합니다.",
+          "fix": "맺음말을 시리즈의 다른 글과 맞게 고치고, 가능하면 USTA 글을 방향 근거로 한 줄 연결하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "점수 상황별 미리 정할 것",
+          "reason": "'선택'이 이 글에서 정의되지 않고 '포인트 두 개 단위로 같은 선택 유지'의 이유가 없습니다.",
+          "fix": "세 선택을 적고 이유(편집부 제안)를 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "점수 상황별 미리 정할 것",
+          "reason": "세 줄 표 외에 압박 상황 설명이 얕습니다.",
+          "fix": "듀스·서브 게임 등 상황을 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "포인트 사이 시간은 규칙으로 확인하기",
+          "reason": "제29조 문단이 연습 루틴 편과 글자까지 같습니다.",
+          "fix": "이 글 맥락으로 다시 쓰세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "점수 상황별 미리 정할 것",
+          "reason": "표 내용이 문볼 상대에 특화되지 않아 어떤 상대에게나 같은 말입니다.",
+          "fix": "높은 공 장면과 연결해 쓰세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:00:00+09:00",
+          "claims": [
+            "제12조: 라인에 닿은 공은 그 라인이 둘러싼 코트에 닿은 것으로 봄",
+            "제29조(a): 포인트 사이 최대 25초, 코트 교대 최대 90초, 세트 사이 최대 120초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없이 교대"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "핵심 사실 문장이 시간 규칙이라 ITF 출처로 대체로 충분하다고 판단."
+      ],
+      "reviewedAt": "2026-12-31T07:10:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-moonball-opponent-plan-monthly-review",
+      "contentHash": "83b296f0fbc68c0b0090c60409fc1865f558c8ce677f1018dc0d10881500d45d",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "다음 달 주제를 하나로 줄이라는 원칙이 분명합니다.",
+        "판정이 엇갈린 공을 집계에서 빼자는 제안을 편집부 제안으로 표시했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료·맺음말",
+          "reason": "출처가 ITF 규칙 하나뿐이며, 시리즈의 USTA 글을 쓰지 않으면서 '협회·코치 공식 자료는 확인하지 못했다'고 적어 시리즈 안에서 어긋납니다. 다만 핵심 내용이 자기 기록·규칙이라 규칙 출처로 대체로 충분합니다.",
+          "fix": "맺음말을 시리즈의 다른 글과 맞게 고치고, 가능하면 USTA 글을 방향 근거로 한 줄 연결하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "점검 순서",
+          "reason": "'적게 해 본 선택'과 '실책이 몰린 곳' 중 무엇을 다음 달 주제로 고를지 기준이 겹칩니다.",
+          "fix": "둘 중 우선순위를 정하세요(편집부 제안)."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "전체",
+          "reason": "기록법 편과 칸·순서가 거의 같아 별도 글로서 더하는 내용이 적습니다.",
+          "fix": "한 달 예시 집계표 등 이 글만의 내용을 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "판정이 헷갈린 공 다루기",
+          "reason": "'기록 전에 둘이 확인해 두세요'는 한 달 뒤 혼자 하는 점검 맥락과 맞지 않습니다(복사 문장).",
+          "fix": "'집계할 때 라인에 닿은 공은 안으로 셉니다'로 고치세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "판정이 헷갈린 공 다루기",
+          "reason": "복사 문장 때문에 월간 점검 의도가 흐려집니다.",
+          "fix": "위와 같이 고치세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:00:00+09:00",
+          "claims": [
+            "제12조: 라인에 닿은 공은 그 라인이 둘러싼 코트에 닿은 것으로 봄",
+            "제29조(a): 포인트 사이 최대 25초, 코트 교대 최대 90초, 세트 사이 최대 120초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없이 교대"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T07:10:00+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-31T07:10:00+09:00",
+  "postReviewEdits": []
+}

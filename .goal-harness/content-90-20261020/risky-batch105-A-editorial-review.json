@@ -1,0 +1,213 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-31T07:13:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch 2026-12-31 KST: ITF 2026 Rules PDF (live; Rules 18, 19, 20, 22, 24(a), 29(a) read), LTA guide-to-serve-spins (live; Matt Smith, no article date), USTA returning first and second serves (live; 2021-10-06, no author), USTA learning-the-basics serve (stored copy retrieved 2026-12-30 14:32 UTC; Elliott Pettit, USTA Player Development, 2017-01-01). Internal links: only sibling series slugs, all with bodies in part10-scheduled-300.ts; none in src/data/blog-unavailable.js. Not verified: rendered HTML/contrast (read source only).",
+  "scope": "/blog/tennis-second-serve-spin-comparison-guide; /blog/tennis-second-serve-spin-equipment-setup; /blog/tennis-second-serve-spin-match-application",
+  "items": [
+    {
+      "route": "/blog/tennis-second-serve-spin-comparison-guide",
+      "contentHash": "6420f7b31091421b6751c00a243bf1e633552d7571b1f6703a3ae4692450bdf2",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 원문의 쓰임(세컨드 서브로 좋은 선택, 잔디·인조잔디, 클럽 수준 백핸드)을 조건 그대로 옮겼습니다.",
+        "'더 좋은 쪽은 자료에 없다'고 밝히고 고르는 기준을 편집부 제안으로 분리했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "비교표 '공의 움직임'",
+          "reason": "LTA의 'bounces out to the side'를 '바운드 뒤 옆으로 휨'으로 옮겼습니다.",
+          "fix": "'바운드 뒤 옆으로 튀어 나감'으로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "비교표",
+          "reason": "토스·맞히는 자리 행이 beginner-checklist 표와 거의 같습니다.",
+          "fix": "자매 글과 겹치는 문단을 줄이고 이 글의 질문에만 답하는 내용(예시·판단 사례)을 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'내게 맞는 쪽 고르기'",
+          "reason": "선택 기준이 LTA 문장 하나씩을 되풀이해 실제 판단 예시가 얕습니다.",
+          "fix": "두 서브를 번갈아 쳐 보고 비교하는 기록 예시를 더하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:13:00+09:00",
+          "claims": [
+            "제19조, 제24조 a항"
+          ]
+        },
+        {
+          "id": "lta-spins",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/guide-to-serve-spins/",
+          "official": true,
+          "checkedAt": "2026-12-31T07:13:00+09:00",
+          "claims": [
+            "슬라이스·킥 토스, 맞히는 자리, 공의 움직임, 쓰임, 잔디·인조잔디, 클럽 수준 백핸드"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T07:13:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-second-serve-spin-equipment-setup",
+      "contentHash": "2291b848b3dc6830866c515e4378e63b4bd32775e59cfec217ee59e8ffa4701a",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 8,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "줄·라켓 기준이 확인한 자료에 없다고 밝히고 만들어 내지 않았습니다.",
+        "제19조 d항(서버·파트너·착용물 접촉 폴트)을 정확히 옮겼습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "요약 박스·첫 문단",
+          "reason": "'이번에 확인한 공식 자료 어디에도 줄·장력·라켓 기준이 없다'는 판단이 LTA 한 글과 ITF 규칙만 본 결과인데, 범위를 넓게 말합니다.",
+          "fix": "'이 글이 확인한 LTA 가이드와 ITF 규칙에는'으로 범위를 좁히세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "장비 준비 글인데 실제 장비 정보는 그립 하나이고 나머지는 beginner-checklist 표와 겹칩니다.",
+          "fix": "공·바구니·촬영 각도 등 연습 준비를 편집부 제안으로 구체화하거나 다른 글과 합치는 것을 검토하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "'연습 준비 점검표'",
+          "reason": "네 행 중 세 행이 다른 글의 LTA 문장을 반복합니다.",
+          "fix": "준비물별 이유와 확인법을 이 글 고유 내용으로 더하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 2,
+          "location": "제목·태그 '장비'",
+          "reason": "제목이 '장비 준비'를 약속하지만 장비 정보가 거의 없습니다.",
+          "fix": "제목을 '그립과 연습 준비물'에 맞게 좁히거나 내용을 보강하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:13:00+09:00",
+          "claims": [
+            "제19조 d항"
+          ]
+        },
+        {
+          "id": "lta-spins",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/guide-to-serve-spins/",
+          "official": true,
+          "checkedAt": "2026-12-31T07:13:00+09:00",
+          "claims": [
+            "세 서브 모두 컨티넨탈(chopper) 그립, 토스 위치, 킥 네트 위 높이"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T07:13:00+09:00"
+    },
+    {
+      "route": "/blog/tennis-second-serve-spin-match-application",
+      "contentHash": "c9c5ee30666d6f0cbed932d2fe27429df97f14933d2b16d22ee579e42e0deafa",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제22조를 a항(네트 접촉)과 b항(리시버 미준비)까지 옮겼고, 제20조·제29조 a항 시간 규칙이 정확합니다.",
+        "'다른 코트 효과는 자료에 없다'고 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'경기 중 규칙 확인'",
+          "reason": "제22조 a항 뒷부분(네트 접촉 뒤 리시버·파트너에 닿은 경우)과 '렛은 앞선 폴트를 지우지 않음'을 뺐습니다.",
+          "fix": "두 내용을 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "표 1·2행",
+          "reason": "LTA 쓰임 문장이 comparison-guide와 같습니다.",
+          "fix": "자매 글과 겹치는 문단을 줄이고 이 글의 질문에만 답하는 내용(예시·판단 사례)을 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'코트에 따라 바꿔 보기'",
+          "reason": "경기 중 판단 예시가 하나뿐입니다.",
+          "fix": "첫 게임 뒤 기록을 보고 바꾸는 예시를 더하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T07:13:00+09:00",
+          "claims": [
+            "제20·22·24(a)·29(a)조"
+          ]
+        },
+        {
+          "id": "lta-spins",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/guide-to-serve-spins/",
+          "official": true,
+          "checkedAt": "2026-12-31T07:13:00+09:00",
+          "claims": [
+            "슬라이스 세컨드 서브 쓰임, 킥 클럽 수준 백핸드, 잔디·인조잔디"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T07:13:00+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-31T07:13:00+09:00",
+  "postReviewEdits": []
+}
