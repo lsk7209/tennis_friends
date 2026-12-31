@@ -612,41 +612,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-doubles-019",
     "slug": "tf-title100-doubles-019",
-    "tags": [
-      "처음 만난",
-      "복식",
-      "전위",
-      "후위",
-      "파트너",
-      "포칭",
-      "파트너와",
-      "경기"
-    ],
-    "title": "처음 만난 파트너와 경기 전 정해야 할 세 가지 약속",
-    "subtitle": "처음 만난 실수를 반복하는 동호인을 위한 전위·후위 판단법",
-    "mainKeyword": "처음 만난",
-    "relatedKeywords": [
-      "복식",
-      "전위",
-      "후위",
-      "파트너",
-      "포칭",
-      "파트너와",
-      "경기",
-      "정해야"
-    ],
+    "tags": ["복식", "파트너 소통", "손 신호", "동호회 테니스"],
+    "title": "새 복식 파트너와 경기 전 정할 세 가지 약속",
+    "subtitle": "강점·포인트 사이 대화·손 신호를 미리 맞추기",
+    "mainKeyword": "새 복식 파트너",
+    "relatedKeywords": ["복식 파트너", "복식 소통", "손 신호"],
     "accentColors": [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "처음 만난 기준으로 전위, 후위, 파트너를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "새 복식 파트너와 경기 전에 강점, 포인트 사이 대화, 손 신호를 정하는 방법을 USTA Texas 코치 인터뷰와 LTA 페이지 인용으로 정리합니다.",
     "badge": "예약 복식",
     "category": "복식 전술",
     "date": "2026-07-30",
     "scheduledAt": "2026-07-30T03:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-violet-100 text-violet-800 dark:bg-violet-900 dark:text-violet-300"
+    "categoryColor": "bg-violet-100 text-violet-800 dark:bg-violet-900 dark:text-violet-300",
+    "updatedAt": "2027-01-01T00:35:41+09:00"
   },
   {
     "id": "tf-title100-doubles-020",
@@ -1751,119 +1734,68 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-practice-planning-051",
     "slug": "tf-title100-practice-planning-051",
-    "tags": [
-      "실수가 나온",
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "바로",
-      "같은"
-    ],
+    "tags": ["연습 방법", "실수 대처", "동호회 테니스", "편집부 제안"],
     "title": "실수가 나온 뒤 바로 같은 샷을 반복해도 되는 상황",
-    "subtitle": "실수가 나온 검색자가 놓치기 쉬운 레슨 복습 신호와 훈련 루틴 적용 순서",
-    "mainKeyword": "실수가 나온",
-    "relatedKeywords": [
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "바로",
-      "같은",
-      "샷을"
-    ],
+    "subtitle": "원인을 짐작할 수 있을 때와 없을 때를 나누는 편집부 제안",
+    "mainKeyword": "실수 후 연습",
+    "relatedKeywords": ["테니스 연습", "실수 대처", "연습 기록"],
     "accentColors": [
       "#7c3aed",
       "#f5f3ff"
     ],
-    "excerpt": "실수가 나온 기준으로 레슨 복습, 훈련 루틴, 연습일지를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "연습 중 실수 직후 같은 샷을 다시 칠지, 멈추고 물을지 고르는 편집부 제안 판단표와 LTA·USTA 자료 인용입니다.",
     "badge": "예약 훈련",
     "category": "훈련 가이드",
     "date": "2026-08-05",
     "scheduledAt": "2026-08-05T19:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300"
+    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    "updatedAt": "2027-01-01T00:35:41+09:00"
   },
   {
     "id": "tf-title100-practice-planning-052",
     "slug": "tf-title100-practice-planning-052",
-    "tags": [
-      "연습 파트너",
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "실력",
-      "차이가"
-    ],
-    "title": "연습 파트너 실력 차이가 클 때 둘 다 얻는 드릴 구성",
-    "subtitle": "연습 파트너 문제를 레슨 복습 기록과 훈련 루틴 루틴으로 바꾸는 실전 해설",
-    "mainKeyword": "연습 파트너",
-    "relatedKeywords": [
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "실력",
-      "차이가",
-      "얻는"
-    ],
+    "tags": ["연습 방법", "파트너 연습", "동호회 테니스", "편집부 제안"],
+    "title": "실력 차이가 클 때 둘 다 얻는 연습 배분",
+    "subtitle": "같은 랠리 안에서 각자 다른 과제를 두는 편집부 제안",
+    "mainKeyword": "실력 차이 연습",
+    "relatedKeywords": ["파트너 연습", "협력 랠리", "테니스 게임"],
     "accentColors": [
       "#ea580c",
       "#fff7ed"
     ],
-    "excerpt": "연습 파트너 기준으로 레슨 복습, 훈련 루틴, 연습일지를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "실력 차이가 큰 두 사람이 협력 랠리와 목표 단계 게임에서 각자 다른 과제를 갖는 편집부 제안 배분표와 LTA 인용입니다.",
     "badge": "예약 훈련",
     "category": "훈련 가이드",
     "date": "2026-08-06",
     "scheduledAt": "2026-08-06T00:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300"
+    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    "updatedAt": "2027-01-01T00:35:41+09:00"
   },
   {
     "id": "tf-title100-practice-planning-053",
     "slug": "tf-title100-practice-planning-053",
-    "tags": [
-      "레슨 코치에게",
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "질문할",
-      "영상보다"
-    ],
-    "title": "레슨 코치에게 질문할 때 영상보다 상황을 설명해야 하는 이유",
-    "subtitle": "레슨 코치에게에서 흔들리는 장면을 레슨 복습와 훈련 루틴 기준으로 나누기",
-    "mainKeyword": "레슨 코치에게",
-    "relatedKeywords": [
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "질문할",
-      "영상보다",
-      "상황을"
-    ],
+    "tags": ["레슨 질문", "코치 소통", "동호회 테니스", "편집부 제안"],
+    "title": "코치에게 물을 때 영상보다 먼저 적을 상황 설명",
+    "subtitle": "언제·어떤 공·내가 한 것·결과·질문 다섯 칸 편집부 양식",
+    "mainKeyword": "코치 질문",
+    "relatedKeywords": ["코치 소통", "레슨 복습", "테니스 질문"],
     "accentColors": [
       "#be123c",
       "#fff1f2"
     ],
-    "excerpt": "레슨 코치에게 기준으로 레슨 복습, 훈련 루틴, 연습일지를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "코치에게 질문할 때 영상보다 먼저 적을 다섯 칸 상황 설명 양식(편집부 제안)과 USTA 자료 인용입니다.",
     "badge": "예약 훈련",
     "category": "훈련 가이드",
     "date": "2026-08-06",
     "scheduledAt": "2026-08-06T05:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300"
+    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    "updatedAt": "2027-01-01T00:35:41+09:00"
   },
   {
     "id": "tf-title100-match-strategy-054",
