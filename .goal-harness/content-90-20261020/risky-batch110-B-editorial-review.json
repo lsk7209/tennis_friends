@@ -1,0 +1,273 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T01:00:45+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch 2027-01-01 KST (live pages, not stored copies): LTA 'Essential doubles tactics & hand signals' (Matt Smith) — all 9 quoted phrases confirmed present with surrounding sentences; USTA Texas 'Ask a coach: Competing with a new doubles partner' (Kat Kaliski, 2024-11-24; Brandi Bratek) — all 7 quoted phrases confirmed with context. Checked via targeted queries (the fetch tool summarises, so verbatim match relies on its yes/no report). No internal links in the four bodies; no rule or health statements, so ITF PDF not opened. Not verified (7-minute limit): rendered HTML, colour contrast.",
+  "scope": "/blog/tf-title100-doubles-018; /blog/tf-title100-doubles-020; /blog/tf-title100-doubles-021",
+  "items": [
+    {
+      "route": "/blog/tf-title100-doubles-018",
+      "contentHash": "26b446391915f3aed7874e14bdd25562f12d01f361b1aa264b27873eb65e90dc",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 인용 두 문장('there should be a goal', 손 신호 문장)과 Bratek 인용('The simplest is to communicate…', 'words of encouragement, fist bumps, smiles…')이 원문과 일치하고 맥락도 맞습니다.",
+        "'말이 많으면 실점한다'는 통념에 근거가 없다고 먼저 밝히고, 표의 근거 열에서 출처와 편집부 제안을 줄마다 나눴습니다. 승리·실점 감소 약속이 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "정리표",
+          "reason": "리시브 게임(내가 리턴, 파트너가 리턴) 상황 줄이 없어 서브 게임 위주입니다.",
+          "fix": "리턴 게임에서 할 한마디 한 줄을 USTA Texas의 포·백핸드 계획 말하기와 연결해 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "'한마디로 줄이는 방법(편집부 제안)'",
+          "reason": "실수 분석을 체인지오버로 미루자는 제안의 이유가 설명되지 않고, USTA 글의 '탓하지 않기(Everyone misses)' 같은 관련 근거를 쓰지 않았습니다.",
+          "fix": "체인지오버로 미루는 이유를 편집부 관점으로 한 문장 설명하거나 관련 원문 내용을 덧붙이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "LTA 인용",
+          "reason": "'When doubles players aren't talking about tactics, they will use hand signals' 뒤의 '– usually by the service partner at the net'가 생략돼 문장이 끝난 것처럼 보입니다.",
+          "fix": "생략 표시(…)를 넣거나 '주로 서버의 네트 파트너가'를 한국어 설명에 덧붙이세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "전체",
+          "reason": "렌더링 화면의 색 대비를 직접 확인하지 못했습니다(7분 제한).",
+          "fix": "렌더링 후 표·요약 상자 대비 4.5:1을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-doubles",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2027-01-01T01:00:45+09:00",
+          "claims": [
+            "포인트·서브 사이 대화에는 목표가 있어야 한다",
+            "전술을 말하지 않을 때 손 신호를 쓴다",
+            "저자 Matt Smith"
+          ]
+        },
+        {
+          "id": "usta-tx-bratek",
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "official": true,
+          "checkedAt": "2027-01-01T01:00:45+09:00",
+          "claims": [
+            "Kat Kaliski 글(2024-11-24), Brandi Bratek 인터뷰",
+            "포인트 시작 때 하려는 것을 전하기",
+            "매 포인트 뒤 격려·주먹 인사·미소·다음 포인트 계획으로 연결",
+            "서브 방향·포칭 계획 알리기"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 없음, 외부 링크 2곳 모두 열림. 건강·규칙 문장 없음."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2027-01-01T01:00:45+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-doubles-020",
+      "contentHash": "99ace7991479b5b26df09a5cadf8fed4fe751d7046daa338cee4a6eefc670e49",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 손 신호(편 손바닥=가로질러 리턴 끊기, 주먹=머물기)와 'You don't want to get caught out watching at the net' 인용이 원문과 일치합니다.",
+        "시선 순서가 공식 자료에 없다는 점을 요약·본문·FAQ·발췌문 모두에서 밝혀 과장이 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'시선의 출발점(편집부 제안)'",
+          "reason": "제목의 절반인 시선 출발점이 출처 없는 편집부 제안입니다. LTA 글은 시선 위치를 다루지 않습니다(직접 확인).",
+          "fix": "시선을 다룬 공식 코칭 자료를 찾아 덧붙이거나, 제목에서 시선 부분 비중을 줄이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "정리표",
+          "reason": "신호를 정했는데도 늦을 때의 대처, 신호와 다르게 움직였을 때의 약속 등 실전 예외가 없습니다.",
+          "fix": "신호와 다른 리턴이 왔을 때 할 약속(편집부 제안)을 한 줄 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "'코치 글에 있는 내용'",
+          "reason": "LTA 글의 '공격 시 네트로 더 붙기' 등 같은 글의 위치 조언을 쓰지 않아, 포칭이 늦는 이유 분석이 얕습니다.",
+          "fix": "LTA 글의 네트 위치 문장을 인용해 준비 위치를 한 단락 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "FAQ '늦게 움직이는 게…'",
+          "reason": "'망설임이 줄 수 있다는 것은 편집부 관찰'은 근거가 없는데 '관찰'이라 적어 관측 사실처럼 읽힙니다.",
+          "fix": "'편집부 생각' 또는 '편집부 제안'으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목·본문",
+          "reason": "제목은 시선의 출발점을 묻지만 근거 있는 답은 신호뿐이고 시선 답은 시험해 보라는 제안에 그칩니다.",
+          "fix": "제목을 신호 중심으로 다듬거나 시선 제안의 한계를 첫 문단에 더 분명히 두세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "전체",
+          "reason": "렌더링 화면 대비를 확인하지 못했습니다.",
+          "fix": "렌더링 후 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-doubles",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2027-01-01T01:00:45+09:00",
+          "claims": [
+            "편 손바닥·주먹 신호의 뜻",
+            "서버 파트너와 리터너 파트너는 네트에서 공을 받을 준비",
+            "네트에서 구경하다 당하지 말 것",
+            "시선 위치 지침 없음(확인)"
+          ]
+        },
+        {
+          "id": "usta-tx-bratek",
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "official": true,
+          "checkedAt": "2027-01-01T01:00:45+09:00",
+          "claims": [
+            "파트너가 서브할 때 포칭 계획을 알리기"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "LTA 원문은 'poaching'이라는 단어를 쓰지 않지만 '가로질러 리턴을 끊는' 설명으로 옮겨 왜곡은 없습니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2027-01-01T01:00:45+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-doubles-021",
+      "contentHash": "7a04bcef667a08b05ce0cdad808c63efdf0fa6978510583f94f91471a0248dc9",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Bratek 인용 두 개('If you are returning, tell your partner what you plan on doing… forehand vs. your backhand', 'ask them to move back for the return')가 원문의 리턴 상황 맥락과 맞습니다.",
+        "목표 두 곳이 편집부 예시이며 효과를 보장하지 않는다고 명시했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "'목표 줄이기(편집부 제안)'",
+          "reason": "핵심 조언(목표 두 곳: 크로스 깊게/상대 전위 발밑)에 출처가 없습니다.",
+          "fix": "리턴 목표를 다룬 공식 자료를 찾아 덧붙이거나 편집부 제안임을 제목·발췌에 유지하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "정리표",
+          "reason": "'움직이는 전위'의 어떤 움직임(포칭 시도·페이크)에 어떤 목표를 고를지 연결이 없습니다.",
+          "fix": "상대 전위가 가운데로 움직일 때/머물 때 고를 목표를 편집부 예시로 구분하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "LTA 인용",
+          "reason": "'four roles in doubles' 인용은 본문 주장과 관계가 약해 깊이를 더하지 못합니다.",
+          "fix": "LTA 글의 'All four players need to be active' 등 상대 전위 움직임과 관련된 문장으로 바꾸세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "첫 문단",
+          "reason": "'리턴 전에 파트너와 계획을 말하고'는 원문이 '공이 포·백핸드로 오면 무엇을 할지'라고 한 것을 넓게 요약했습니다.",
+          "fix": "원문 조건(포핸드·백핸드별)을 첫 문단에도 넣으세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "'움직이는 상대 전위 앞에서'라는 조건에 직접 답하는 근거 내용이 없습니다.",
+          "fix": "상대 전위 움직임과 리턴 목표의 관계를 편집부 제안으로라도 한 단락 다루세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "전체",
+          "reason": "렌더링 화면 대비를 확인하지 못했습니다.",
+          "fix": "렌더링 후 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-tx-bratek",
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "official": true,
+          "checkedAt": "2027-01-01T01:00:45+09:00",
+          "claims": [
+            "리턴할 때 포·백핸드별 계획을 파트너에게 말하기",
+            "리턴이 불안하면 말하고 뒤로 물러나 달라고 부탁하기"
+          ]
+        },
+        {
+          "id": "lta-doubles",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2027-01-01T01:00:45+09:00",
+          "claims": [
+            "복식의 네 역할(서버, 서버 파트너, 리터너, 리터너 파트너)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "064와 같은 Bratek 인용('ask them to move back for the return')을 재사용합니다. 시리즈 내 중복은 크지 않지만 출처 폭이 좁습니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2027-01-01T01:00:45+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T01:00:45+09:00",
+  "postReviewEdits": []
+}
