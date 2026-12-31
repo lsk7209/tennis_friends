@@ -2000,80 +2000,46 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-match-strategy-060",
     "slug": "tf-title100-match-strategy-060",
-    "tags": [
-      "상대의 서브를",
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "받을",
-      "베이스라인"
-    ],
-    "title": "키 큰 상대의 서브를 받을 때 베이스라인 뒤로 물러나는 기준",
-    "subtitle": "상대의 서브를 개선을 위한 브레이크 포인트 기준, 타이브레이크까지 무리 없이 적용",
-    "mainKeyword": "상대의 서브를",
-    "relatedKeywords": [
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "받을",
-      "베이스라인",
-      "뒤로"
-    ],
+    "tags": ["서브 리턴", "리턴 위치", "경기 운영", "동호회 테니스", "편집부 제안"],
+    "title": "키 큰 상대의 서브 리턴, 물러설지 기록으로 정하기",
+    "subtitle": "USTA 서브 리턴 원칙과 편집부 제안 위치 비교표",
+    "mainKeyword": "서브 리턴",
+    "relatedKeywords": ["리턴 위치", "첫 서브", "세컨드 서브", "키 큰 상대", "경기 기록"],
     "accentColors": [
       "#4d7c0f",
       "#f7fee7"
     ],
-    "excerpt": "상대의 서브를 기준으로 브레이크 포인트, 타이브레이크, 상대 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "첫 서브는 확률 높은 리턴, 몸쪽·T 서브는 코트 가운데, 세컨드 서브는 한 걸음 안으로라는 USTA 리턴 원칙을 옮기고, 리턴 위치를 게임별로 비교하는 기록표를 편집부 제안으로 정리했습니다.",
     "badge": "예약 경기",
     "category": "경기 운영",
     "date": "2026-08-07",
     "scheduledAt": "2026-08-07T16:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300"
+    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
+    "updatedAt": "2026-12-31T20:56:56+09:00"
   },
   {
     "id": "tf-title100-match-strategy-061",
     "slug": "tf-title100-match-strategy-061",
-    "tags": [
-      "빠른 상대에게",
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "드롭샷을",
-      "쓰기"
-    ],
-    "title": "발 빠른 상대에게 드롭샷을 쓰기 전에 만들어야 할 조건",
-    "subtitle": "빠른 상대에게를 브레이크 포인트 상황에서 판단하고 타이브레이크 실수까지 줄이는 법",
-    "mainKeyword": "빠른 상대에게",
-    "relatedKeywords": [
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "드롭샷을",
-      "쓰기",
-      "전에"
-    ],
+    "tags": ["드롭 발리", "어프로치샷", "경기 운영", "동호회 테니스", "편집부 제안"],
+    "title": "발 빠른 상대에게 드롭 발리를 쓰기 전 확인할 조건",
+    "subtitle": "USTA 드롭 발리 코칭 조언과 편집부 제안 기록표",
+    "mainKeyword": "드롭 발리",
+    "relatedKeywords": ["어프로치샷", "스플릿 스텝", "네트 플레이", "발 빠른 상대", "경기 기록"],
     "accentColors": [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "빠른 상대에게 기준으로 브레이크 포인트, 타이브레이크, 상대 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "높고 깊은 어프로치로 상대를 밀어내고, 네트로 다가가며 스플릿 스텝을 하라는 USTA 드롭 발리 조언을 원문 그대로 옮기고, 경기 중 기록표를 편집부 제안으로 정리했습니다.",
     "badge": "예약 경기",
     "category": "경기 운영",
     "date": "2026-08-07",
     "scheduledAt": "2026-08-07T21:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300"
+    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
+    "updatedAt": "2026-12-31T20:56:56+09:00"
   },
   {
     "id": "tf-title100-match-strategy-062",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:52:59.434Z",
+  "updatedAt": "2026-12-31T12:00:13.614Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -104980,9 +104980,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 108 fix author (executor); Risky batch 108 fix authors (executor)",
+      "readerQuestion": "키 큰 상대의 강한 서브를 받을 때 리턴 위치와 방향을 어떻게 정할까?",
       "differentiation": null,
       "before": {
         "contentHash": "38b9c9c15ae9f59fa9795e3b5ce9b9a4c9f8ad4e4a0eaa3adecac703b03a9e17",
@@ -104992,18 +104992,40 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e03ea0d0e56d96449b302d5265df27ef3cf44c40566973d9dac58b188302018e",
-        "scores": {},
-        "score": null,
+        "contentHash": "f2f031d717aba79cac96701fa7d913b6ec9bc1acf0494dbb1047c750c62ad9bc",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 4
+        },
+        "score": 90,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-strategy--returning-first-and-second-serves.html",
+          "checkedAt": "2026-12-31T20:58:10+09:00",
+          "claims": [
+            "첫 서브는 확률 높은 리턴",
+            "몸쪽·T 서브는 코트 가운데로",
+            "세컨드 서브는 Take a step in",
+            "첫 서브 때 물러서라는 문장 없음, 키 큰 서버 언급 없음",
+            "작성자 표기 없음, 2021-10-06 게시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:58:10+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-C-editorial-review.json",
+        "contentHash": "f2f031d717aba79cac96701fa7d913b6ec9bc1acf0494dbb1047c750c62ad9bc"
       },
       "checks": [],
       "deployment": {
@@ -105017,7 +105039,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -105030,9 +105052,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 108 fix author (executor); Risky batch 108 fix authors (executor)",
+      "readerQuestion": "발 빠른 상대에게 드롭 발리를 쓰기 전에 어떤 상황을 만들어야 할까?",
       "differentiation": null,
       "before": {
         "contentHash": "eb53dd27997abbe8d3e086e781eca48fb335cb549d585a21f9c775564eb61572",
@@ -105042,18 +105064,40 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "b640a0bb34dcb574420ff7e66acc858ff65ad1a067a24365e733b912bb933553",
-        "scores": {},
-        "score": null,
+        "contentHash": "8163e453775255ad31dc3ddcd308d1bcdb80a57c35f9406951c0111a5e96ea73",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 4
+        },
+        "score": 90,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-a-successful-drop-volley.html",
+          "checkedAt": "2026-12-31T20:58:10+09:00",
+          "claims": [
+            "높고 깊은 어프로치로 상대를 베이스라인 뒤로",
+            "네트로 다가가는 중 스플릿 스텝",
+            "나-네트 거리 줄이고 상대-네트 거리 늘리기",
+            "친 뒤 동작과 발 빠른 상대는 다루지 않음",
+            "작성자 Lizanne Jinkerts(USTA National Campus 테니스 프로)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:58:10+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-C-editorial-review.json",
+        "contentHash": "8163e453775255ad31dc3ddcd308d1bcdb80a57c35f9406951c0111a5e96ea73"
       },
       "checks": [],
       "deployment": {
@@ -105067,7 +105111,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
