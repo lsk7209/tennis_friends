@@ -1407,197 +1407,112 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-practice-planning-040",
     "slug": "tf-title100-practice-planning-040",
-    "tags": [
-      "1회 레슨만",
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "받는",
-      "사람이"
-    ],
+    "tags": ["레슨 복습", "테니스 연습", "연습 기록", "벽 연습", "동호회 테니스"],
     "title": "주 1회 레슨만 받는 사람이 복습을 남기는 방식",
-    "subtitle": "1회 레슨만 문제를 레슨 복습 기록과 훈련 루틴 루틴으로 바꾸는 실전 해설",
-    "mainKeyword": "1회 레슨만",
-    "relatedKeywords": [
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "받는",
-      "사람이",
-      "복습을"
-    ],
+    "subtitle": "레슨 뒤 세 줄 기록표와 레슨 사이 개인 연습 정리",
+    "mainKeyword": "레슨 복습 기록",
+    "relatedKeywords": ["레슨 복습", "연습 기록", "벽 연습", "개인 연습", "테니스 레슨"],
     "accentColors": [
       "#ea580c",
       "#fff7ed"
     ],
-    "excerpt": "1회 레슨만 기준으로 레슨 복습, 훈련 루틴, 연습일지를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "주 1회 레슨 뒤 강조점·확인 장면·다음 질문 세 줄만 남기는 기록표를 소개합니다. 형식은 편집부 제안입니다.",
     "badge": "예약 훈련",
     "category": "훈련 가이드",
     "date": "2026-08-03",
     "scheduledAt": "2026-08-03T12:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300"
+    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    "updatedAt": "2026-12-31T20:49:34+09:00"
   },
   {
     "id": "tf-title100-practice-planning-041",
     "slug": "tf-title100-practice-planning-041",
-    "tags": [
-      "혼자 벽치기할",
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "랠리",
-      "숫자보다"
-    ],
-    "title": "혼자 벽치기할 때 랠리 숫자보다 봐야 할 타점 변화",
-    "subtitle": "혼자 벽치기할에서 흔들리는 장면을 레슨 복습와 훈련 루틴 기준으로 나누기",
-    "mainKeyword": "혼자 벽치기할",
-    "relatedKeywords": [
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "랠리",
-      "숫자보다",
-      "봐야"
-    ],
+    "tags": ["벽 연습", "혼자 연습", "테니스 연습", "연습 기록", "동호회 테니스"],
+    "title": "벽 연습에서 랠리 횟수보다 먼저 볼 것",
+    "subtitle": "LTA 벽 연습 안내와 주제 중심 관찰표",
+    "mainKeyword": "벽 연습 관찰",
+    "relatedKeywords": ["벽 연습", "혼자 연습", "랠리 연습", "연습 기록", "LTA"],
     "accentColors": [
       "#be123c",
       "#fff1f2"
     ],
-    "excerpt": "혼자 벽치기할 기준으로 레슨 복습, 훈련 루틴, 연습일지를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "LTA는 벽 연습으로 무엇을 연습할지 스스로 정할 수 있다고 말합니다. 횟수와 함께 볼 관찰 항목을 표로 정리했습니다.",
     "badge": "예약 훈련",
     "category": "훈련 가이드",
     "date": "2026-08-03",
     "scheduledAt": "2026-08-03T17:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300"
+    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    "updatedAt": "2026-12-31T20:49:34+09:00"
   },
   {
     "id": "tf-title100-practice-planning-042",
     "slug": "tf-title100-practice-planning-042",
-    "tags": [
-      "볼머신 연습이",
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "경기력으로",
-      "이어지지"
-    ],
-    "title": "볼머신 연습이 경기력으로 이어지지 않는 이유",
-    "subtitle": "볼머신 연습이를 고칠 때 레슨 복습 선택과 훈련 루틴 회복을 함께 보는 글",
-    "mainKeyword": "볼머신 연습이",
-    "relatedKeywords": [
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "경기력으로",
-      "이어지지",
-      "않는"
-    ],
+    "tags": ["볼머신", "혼자 연습", "테니스 연습", "경기 연결", "동호회 테니스"],
+    "title": "볼머신 연습이 경기에서 잘 안 나올 때 점검할 차이",
+    "subtitle": "볼머신 연습과 경기 장면을 나란히 놓고 보는 점검표",
+    "mainKeyword": "볼머신 연습 경기",
+    "relatedKeywords": ["볼머신", "혼자 연습", "경기 연결", "연습 점검", "랠리"],
     "accentColors": [
       "#4d7c0f",
       "#f7fee7"
     ],
-    "excerpt": "볼머신 연습이 기준으로 레슨 복습, 훈련 루틴, 연습일지를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "볼머신 연습과 경기의 차이를 공이 오는 시점, 코스 선택, 친 뒤 동작으로 나눠 비교했습니다. 해결을 약속하지 않는 점검표입니다.",
     "badge": "예약 훈련",
     "category": "훈련 가이드",
     "date": "2026-08-03",
     "scheduledAt": "2026-08-03T22:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300"
+    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    "updatedAt": "2026-12-31T20:49:34+09:00"
   },
   {
     "id": "tf-title100-practice-planning-043",
     "slug": "tf-title100-practice-planning-043",
-    "tags": [
-      "영상으로 스윙을",
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "폼보다",
-      "먼저"
-    ],
-    "title": "영상으로 스윙을 볼 때 폼보다 먼저 확인할 장면",
-    "subtitle": "영상으로 스윙을 실수를 반복하는 동호인을 위한 레슨 복습·훈련 루틴 판단법",
-    "mainKeyword": "영상으로 스윙을",
-    "relatedKeywords": [
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "폼보다",
-      "먼저",
-      "확인할"
-    ],
+    "tags": ["스윙 촬영", "영상 점검", "테니스 연습", "레슨 복습", "동호회 테니스"],
+    "title": "스윙을 촬영할 때 처음 확인할 한 가지",
+    "subtitle": "촬영 전 동의 확인과 첫 점검표",
+    "mainKeyword": "테니스 스윙 촬영",
+    "relatedKeywords": ["스윙 촬영", "영상 점검", "타점", "레슨 복습", "연습 기록"],
     "accentColors": [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "영상으로 스윙을 기준으로 레슨 복습, 훈련 루틴, 연습일지를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "스윙 영상을 처음 찍을 때 각도와 볼 장면을 하나씩만 정하는 점검표입니다. 다른 사람이 찍히면 먼저 동의를 구하세요.",
     "badge": "예약 훈련",
     "category": "훈련 가이드",
     "date": "2026-08-04",
     "scheduledAt": "2026-08-04T03:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300"
+    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    "updatedAt": "2026-12-31T20:49:34+09:00"
   },
   {
     "id": "tf-title100-practice-planning-044",
     "slug": "tf-title100-practice-planning-044",
-    "tags": [
-      "연습일지를 써도",
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "실력이",
-      "느는"
-    ],
-    "title": "연습일지를 써도 실력이 안 느는 사람의 기록 방식",
-    "subtitle": "연습일지를 써도을 경기 운영으로 연결하는 레슨 복습 관찰과 훈련 루틴 체크",
-    "mainKeyword": "연습일지를 써도",
-    "relatedKeywords": [
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "실력이",
-      "느는",
-      "사람의"
-    ],
+    "tags": ["연습일지", "연습 기록", "테니스 연습", "레슨 복습", "동호회 테니스"],
+    "title": "다음 연습으로 이어지지 않는 연습일지 기록 방식",
+    "subtitle": "총평·목록형 일지와 세 줄 일지 비교",
+    "mainKeyword": "테니스 연습일지",
+    "relatedKeywords": ["연습일지", "연습 기록", "레슨 복습", "혼자 연습", "연습 계획"],
     "accentColors": [
       "#2563eb",
       "#eff6ff"
     ],
-    "excerpt": "연습일지를 써도 기준으로 레슨 복습, 훈련 루틴, 연습일지를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "총평만 적거나 한 일 목록만 적는 일지가 다음 연습으로 이어지기 어려운 이유를 편집부 관찰로 정리했습니다. 향상을 약속하지 않습니다.",
     "badge": "예약 훈련",
     "category": "훈련 가이드",
     "date": "2026-08-04",
     "scheduledAt": "2026-08-04T08:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300"
+    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    "updatedAt": "2026-12-31T20:49:34+09:00"
   },
   {
     "id": "tf-title100-practice-planning-045",
@@ -2063,41 +1978,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-match-strategy-059",
     "slug": "tf-title100-match-strategy-059",
-    "tags": [
-      "상대가 왼손잡이일",
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "서브",
-      "코스보다"
-    ],
-    "title": "상대가 왼손잡이일 때 서브 코스보다 리턴 위치가 중요하다",
-    "subtitle": "상대가 왼손잡이일을 오늘 코트에서 확인하는 법, 브레이크 포인트와 타이브레이크 중심",
-    "mainKeyword": "상대가 왼손잡이일",
-    "relatedKeywords": [
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "서브",
-      "코스보다",
-      "리턴"
-    ],
+    "tags": ["왼손잡이 상대", "리턴 위치", "경기 운영", "동호회 테니스", "편집부 제안"],
+    "title": "왼손잡이 상대의 서브를 받을 때 리턴 위치 정하기",
+    "subtitle": "USTA 코칭 조언과 경기 중 위치를 기록하는 편집부 제안",
+    "mainKeyword": "왼손잡이 상대",
+    "relatedKeywords": ["왼손잡이 서브", "슬라이스 서브", "리턴 위치", "다운더라인 리턴", "경기 기록"],
     "accentColors": [
       "#be123c",
       "#fff1f2"
     ],
-    "excerpt": "상대가 왼손잡이일 기준으로 브레이크 포인트, 타이브레이크, 상대 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "왼손잡이의 슬라이스 서브가 리시버 왼쪽으로 휜다는 USTA 코칭 조언을 바탕으로, 리턴 위치를 반 걸음씩 바꿔 기록하는 방법을 편집부 제안으로 정리했습니다.",
     "badge": "예약 경기",
     "category": "경기 운영",
     "date": "2026-08-07",
     "scheduledAt": "2026-08-07T11:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300"
+    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
+    "updatedAt": "2026-12-31T20:49:51+09:00"
   },
   {
     "id": "tf-title100-match-strategy-060",
@@ -2180,41 +2078,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-match-strategy-062",
     "slug": "tf-title100-match-strategy-062",
-    "tags": [
-      "강타형 상대를",
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "흔들",
-      "속도"
-    ],
-    "title": "강타형 상대를 흔들 때 속도 변화만으로는 부족한 이유",
-    "subtitle": "강타형 상대를 기준을 세우기 전에 브레이크 포인트와 타이브레이크를 먼저 보는 이유",
-    "mainKeyword": "강타형 상대를",
-    "relatedKeywords": [
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "흔들",
-      "속도",
-      "변화만으로는"
-    ],
+    "tags": ["강타형 상대", "경기 운영", "전술", "동호회 테니스", "편집부 제안"],
+    "title": "강타형 상대에게 속도 변화 말고 시도할 선택지",
+    "subtitle": "USTA 전술 조언과 경기 기록으로 확인하는 편집부 제안",
+    "mainKeyword": "강타형 상대",
+    "relatedKeywords": ["공격적인 베이스라이너", "몸 쪽 서브", "네트 진입", "긴 랠리", "경기 기록"],
     "accentColors": [
       "#2563eb",
       "#eff6ff"
     ],
-    "excerpt": "강타형 상대를 기준으로 브레이크 포인트, 타이브레이크, 상대 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "공격적인 베이스라이너와 긴 랠리를 피하고 몸 쪽 서브나 넓게 끌어내 네트로 나가라는 USTA 전술 조언을 바탕으로, 경기에서 확인하는 기록표를 편집부 제안으로 정리했습니다.",
     "badge": "예약 경기",
     "category": "경기 운영",
     "date": "2026-08-08",
     "scheduledAt": "2026-08-08T02:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300"
+    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
+    "updatedAt": "2026-12-31T20:49:51+09:00"
   },
   {
     "id": "tf-title100-match-strategy-063",

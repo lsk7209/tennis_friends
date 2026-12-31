@@ -1,0 +1,416 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-31T20:55:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch 2026-12-31 KST, live page: LTA 'How to practice tennis alone and improve fast' (heading 'How to train and practice tennis skills by yourself') — wall section quotes checked word for word ('All you need is a racket, a tennis ball and a wall', 'dictate exactly what you want to work on', 'set yourself specific drills as well', 'patterns of play … groundstrokes to volleys'); page has no ball machine, filming/video or practice-journal content and no body claim about speed of improvement. No other sources are cited by the pages, so none else opened. No internal links in the five bodies (grep). Not verified (6-minute limit): rendered HTML and colour contrast, metadata fields beyond title/subtitle/excerpt.",
+  "scope": "/blog/tf-title100-practice-planning-040; /blog/tf-title100-practice-planning-041; /blog/tf-title100-practice-planning-042; /blog/tf-title100-practice-planning-043; /blog/tf-title100-practice-planning-044",
+  "items": [
+    {
+      "route": "/blog/tf-title100-practice-planning-040",
+      "contentHash": "0ded033678d44050de3d9c406afc0f0e8c20151a7d46abbe53330b93d1371617",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제목의 질문(주 1회 레슨 뒤 무엇을 남기나)에 세 줄 기록표로 바로 답하고, 형식이 편집부 제안임을 분명히 밝혔습니다.",
+        "LTA 인용 두 문장과 '라켓, 공, 벽만 있으면'이 원문(\"All you need is a racket, a tennis ball and a wall\")과 맞고, 향상 질문에는 약속하지 않는다고 답했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "본문 전체(표·점검 순서)",
+          "reason": "핵심 조언(기록표·점검 순서)은 모두 편집부 제안이고, 유일한 출처인 LTA 페이지는 벽 연습 문장만 뒷받침합니다.",
+          "fix": "레슨 복습·연습 기록을 다룬 공식 코칭 자료(USTA, LTA 코칭, Tennis Australia 등)를 열어 확인한 근거를 하나 이상 더하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "레슨 복습 기록표 예시",
+          "reason": "예시가 '준비를 일찍' 한 가지뿐이라 다른 레슨 주제(서브·발리)에 적용하는 모습이 보이지 않습니다.",
+          "fix": "주제가 다른 기록 예를 한두 줄 더 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "'LTA 안내는 “Hitting against a wall…”' 단락",
+          "reason": "같은 LTA 두 문장 인용 단락이 다섯 형제 글에 거의 그대로 반복되어 이 글만의 내용이 얇습니다.",
+          "fix": "이 글 주제에 맞는 고유 예시(실제 기록 예 2~3개, 상황별 변형)로 바꾸고 반복 인용은 한 문장으로 줄이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "LTA 인용 단락",
+          "reason": "두 번째 영어 인용 “You can set yourself specific drills as well.”에 우리말 풀이가 없습니다.",
+          "fix": "괄호로 '스스로 특정 드릴을 정할 수도 있다'를 덧붙이세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "렌더링된 표·요약 상자",
+          "reason": "시간 제한으로 렌더링 결과와 색 대비(4.5:1)를 확인하지 못했습니다.",
+          "fix": "렌더링 화면에서 표 캡션·요약 상자의 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-alone",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "official": true,
+          "checkedAt": "2026-12-31T20:55:00+09:00",
+          "claims": [
+            "벽 연습은 무엇을 연습할지 스스로 정할 수 있다(원문 인용 일치)",
+            "스스로 드릴을 정할 수 있다(원문 인용 일치)",
+            "라켓·공·벽만 있으면 연습 가능"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 없음. 건강 문장 없음. 참고 자료 라벨의 'improve fast'는 LTA 페이지 제목 그대로이며 본문이 향상을 약속하지 않음을 따로 밝혀 거부권 사유로 보지 않았습니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-31T20:55:00+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-practice-planning-041",
+      "contentHash": "215dd34870cfcbc4a3155d7dc12b1ac3286eb0a573416757c20428a7ee6c62c4",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 벽 연습 세 문장(dictate…, specific drills, patterns of play / groundstrokes to volleys)을 원문 그대로 인용했고 뜻도 뒤집지 않았습니다.",
+        "'랠리 횟수보다 먼저 볼 것'이라는 제목에 '주제를 지킨 랠리' 관찰표로 정확히 답합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ '벽 연습만 하면 경기 실력이 오르나요?'",
+          "reason": "'벽 공은 상대 공과 다르게 돌아온다'는 출처 없이 사실처럼 쓰였습니다(LTA 페이지에 없음).",
+          "fix": "'편집부 관찰'로 표시하거나 문장을 빼세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "본문 전체(표·점검 순서)",
+          "reason": "핵심 조언(기록표·점검 순서)은 모두 편집부 제안이고, 유일한 출처인 LTA 페이지는 벽 연습 문장만 뒷받침합니다.",
+          "fix": "레슨 복습·연습 기록을 다룬 공식 코칭 자료(USTA, LTA 코칭, Tennis Australia 등)를 열어 확인한 근거를 하나 이상 더하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "벽 연습 관찰표 '끊긴 이유'",
+          "reason": "끊긴 이유 선택지가 세 가지뿐이고, 어떤 이유일 때 다음에 무엇을 바꿀지 연결이 없습니다.",
+          "fix": "이유별 '다음에 바꿀 것' 예를 한 줄씩 짝지어 주세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "'LTA 안내는 “Hitting against a wall…”' 단락",
+          "reason": "같은 LTA 두 문장 인용 단락이 다섯 형제 글에 거의 그대로 반복되어 이 글만의 내용이 얇습니다.",
+          "fix": "이 글 주제에 맞는 고유 예시(실제 기록 예 2~3개, 상황별 변형)로 바꾸고 반복 인용은 한 문장으로 줄이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "LTA 인용 단락",
+          "reason": "두 번째 영어 인용 “You can set yourself specific drills as well.”에 우리말 풀이가 없습니다.",
+          "fix": "괄호로 '스스로 특정 드릴을 정할 수도 있다'를 덧붙이세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "렌더링된 표·요약 상자",
+          "reason": "시간 제한으로 렌더링 결과와 색 대비(4.5:1)를 확인하지 못했습니다.",
+          "fix": "렌더링 화면에서 표 캡션·요약 상자의 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-alone",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "official": true,
+          "checkedAt": "2026-12-31T20:55:00+09:00",
+          "claims": [
+            "벽 연습 주제 자율 선택(인용)",
+            "드릴 설정(인용)",
+            "플레이 패턴·그라운드스트로크에서 발리로 넘어가기 예(인용)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 없음. 건강 문장 없음."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-31T20:55:00+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-practice-planning-042",
+      "contentHash": "847848e39901307f9f7d824ca88abf0006633176de49bfa31610fc0c2ec9db37",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "열어 본 LTA 페이지에 볼머신 내용이 없다는 사실을 정직하게 밝히고, 비교표 전체를 편집부 관찰로 표시했습니다(LTA 원문 확인 결과와 일치).",
+        "FAQ에서 '의미 없다'는 단정을 피하고 효과를 보장하지 않는다고 적었으며, 설정·안전은 제조사 설명서로 돌렸습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "요약 상자 첫 문장",
+          "reason": "'볼머신 공은 같은 곳으로 같은 리듬으로 온다'를 단정했는데, 무작위·좌우 변화 기능이 있는 기계도 있어 일반화이며 출처가 없습니다.",
+          "fix": "'설정에 따라 같은 곳·같은 리듬으로 오는 경우가 많다'처럼 조건을 달고 편집부 관찰로 표시하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "본문 전체(표·점검 순서)",
+          "reason": "핵심 조언(기록표·점검 순서)은 모두 편집부 제안이고, 유일한 출처인 LTA 페이지는 벽 연습 문장만 뒷받침합니다.",
+          "fix": "레슨 복습·연습 기록을 다룬 공식 코칭 자료(USTA, LTA 코칭, Tennis Australia 등)를 열어 확인한 근거를 하나 이상 더하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "'차이를 줄이는 점검' 목록",
+          "reason": "제목의 핵심 주제(볼머신)에 대해 확인한 근거가 하나도 없고, 점검 세 가지가 모두 근거 없는 제안이라 실용 가치가 제한됩니다.",
+          "fix": "볼머신 활용을 다룬 공식 코칭 자료를 찾아 근거를 붙이거나, 제안임을 유지하되 구체적 설정 예(간격·코스 변화)를 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "'LTA 안내는 “Hitting against a wall…”' 단락",
+          "reason": "같은 LTA 두 문장 인용 단락이 다섯 형제 글에 거의 그대로 반복되어 이 글만의 내용이 얇습니다.",
+          "fix": "이 글 주제에 맞는 고유 예시(실제 기록 예 2~3개, 상황별 변형)로 바꾸고 반복 인용은 한 문장으로 줄이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "LTA 인용 단락",
+          "reason": "두 번째 영어 인용 “You can set yourself specific drills as well.”에 우리말 풀이가 없습니다.",
+          "fix": "괄호로 '스스로 특정 드릴을 정할 수도 있다'를 덧붙이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "'벽 연습과 함께 쓰기' 섹션",
+          "reason": "볼머신 질문과 관계가 약한 벽 연습 인용 단락이 들어가 주제가 흐려집니다.",
+          "fix": "섹션을 빼거나 한 문장으로 줄이세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "렌더링된 표·요약 상자",
+          "reason": "시간 제한으로 렌더링 결과와 색 대비(4.5:1)를 확인하지 못했습니다.",
+          "fix": "렌더링 화면에서 표 캡션·요약 상자의 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-alone",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "official": true,
+          "checkedAt": "2026-12-31T20:55:00+09:00",
+          "claims": [
+            "벽 연습 인용 두 문장(원문 일치)",
+            "LTA 페이지에 볼머신 내용 없음(확인)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 없음. 건강 문장 없음. 출처 점수는 브리프대로 하한(14)에 두었으나, 제목 주제(볼머신)를 뒷받침하는 출처는 0개입니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-31T20:55:00+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-practice-planning-043",
+      "contentHash": "7996d6decc36645424b59d9a0c3ca06d62e1264dfc9d9bbe6d0a0971e2ff2198",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 8,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "촬영 동의 문장이 요약·본문·FAQ·발췌 모두에 있고, 거부 시 각도를 바꾸거나 촬영하지 않는다는 행동까지 적었습니다.",
+        "'법률 설명이 아닙니다'라고 밝혀 법률 주장을 하지 않았고, 영상만으로 자세를 고치지 말고 코치와 정하라고 해 과잉 약속이 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "본문 전체(표·점검 순서)",
+          "reason": "핵심 조언(기록표·점검 순서)은 모두 편집부 제안이고, 유일한 출처인 LTA 페이지는 벽 연습 문장만 뒷받침합니다.",
+          "fix": "레슨 복습·연습 기록을 다룬 공식 코칭 자료(USTA, LTA 코칭, Tennis Australia 등)를 열어 확인한 근거를 하나 이상 더하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "스윙 촬영 첫 점검표",
+          "reason": "촬영 실무(카메라 높이·거리·화면에 몸 전체와 공이 들어오게 하기 등)가 없어 처음 찍는 사람이 바로 쓰기 어렵고, LTA 벽 연습 언급은 촬영 주제와 무관합니다.",
+          "fix": "촬영 위치·프레임 설정 예를 편집부 제안으로 더하고, 관련 출처가 있으면 붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "'LTA 안내는 “Hitting against a wall…”' 단락",
+          "reason": "같은 LTA 두 문장 인용 단락이 다섯 형제 글에 거의 그대로 반복되어 이 글만의 내용이 얇습니다.",
+          "fix": "이 글 주제에 맞는 고유 예시(실제 기록 예 2~3개, 상황별 변형)로 바꾸고 반복 인용은 한 문장으로 줄이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "LTA 인용 단락",
+          "reason": "두 번째 영어 인용 “You can set yourself specific drills as well.”에 우리말 풀이가 없습니다.",
+          "fix": "괄호로 '스스로 특정 드릴을 정할 수도 있다'를 덧붙이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 2,
+          "location": "제목 '처음 확인할 한 가지' / 점검표",
+          "reason": "제목은 '처음 확인할 한 가지'를 약속하지만 본문은 세 항목 표를 주고 '한 줄만 고르라'고만 하며, 무엇이 첫 번째인지는 FAQ 예시로만 나옵니다.",
+          "fix": "본문에서 첫 촬영 때 볼 한 가지(예: 타점 거리)를 분명히 정하고 이유를 쓰거나, 제목을 '처음 고를 점검 항목'으로 바꾸세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "렌더링된 표·요약 상자",
+          "reason": "시간 제한으로 렌더링 결과와 색 대비(4.5:1)를 확인하지 못했습니다.",
+          "fix": "렌더링 화면에서 표 캡션·요약 상자의 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-alone",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "official": true,
+          "checkedAt": "2026-12-31T20:55:00+09:00",
+          "claims": [
+            "혼자 연습 시 벽에서 한 주제 반복(LTA 벽 연습 문장 기반)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "거부권 확인: 법률 주장 없음, 다른 사람 촬영 동의 문장 있음. 내부 링크 없음. 건강 문장 없음."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-31T20:55:00+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-practice-planning-044",
+      "contentHash": "0dbd52bc36dd0a9967275e1fe48cd674ea4cec6ca73898c62148b3c8e8a76a11",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제목(이어지지 않는 일지 방식)에 총평형·목록형·세 줄형 비교표로 직접 답합니다.",
+        "빈도·향상 질문에 '확인한 자료에 없다'고 정직하게 답하고 향상을 약속하지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'이어지지 않는 일지의 모습' 첫 문단",
+          "reason": "'편집부가 동호회 연습을 보며 정리한 관찰'은 관찰 근거(언제·몇 명)를 밝히지 않아 검증할 수 없는 경험 주장입니다.",
+          "fix": "'편집부 예시'로 표현을 낮추거나 관찰 근거를 밝히세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "본문 전체(표·점검 순서)",
+          "reason": "핵심 조언(기록표·점검 순서)은 모두 편집부 제안이고, 유일한 출처인 LTA 페이지는 벽 연습 문장만 뒷받침합니다.",
+          "fix": "레슨 복습·연습 기록을 다룬 공식 코칭 자료(USTA, LTA 코칭, Tennis Australia 등)를 열어 확인한 근거를 하나 이상 더하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "세 줄 일지",
+          "reason": "040의 레슨 기록표와 거의 같은 세 줄 형식이라 이 글을 따로 읽을 이유가 약합니다.",
+          "fix": "레슨이 없는 날 일지, 경기 뒤 일지 등 040과 다른 쓰임 예를 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "'LTA 안내는 “Hitting against a wall…”' 단락",
+          "reason": "같은 LTA 두 문장 인용 단락이 다섯 형제 글에 거의 그대로 반복되어 이 글만의 내용이 얇습니다.",
+          "fix": "이 글 주제에 맞는 고유 예시(실제 기록 예 2~3개, 상황별 변형)로 바꾸고 반복 인용은 한 문장으로 줄이세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "LTA 인용 단락",
+          "reason": "두 번째 영어 인용 “You can set yourself specific drills as well.”에 우리말 풀이가 없습니다.",
+          "fix": "괄호로 '스스로 특정 드릴을 정할 수도 있다'를 덧붙이세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "렌더링된 표·요약 상자",
+          "reason": "시간 제한으로 렌더링 결과와 색 대비(4.5:1)를 확인하지 못했습니다.",
+          "fix": "렌더링 화면에서 표 캡션·요약 상자의 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-alone",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "official": true,
+          "checkedAt": "2026-12-31T20:55:00+09:00",
+          "claims": [
+            "벽 연습 인용 두 문장(원문 일치)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 없음. 건강 문장 없음. 040과 형식이 겹치므로 시리즈 내 차별화 보강을 권합니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-31T20:55:00+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-31T20:55:00+09:00",
+  "postReviewEdits": []
+}

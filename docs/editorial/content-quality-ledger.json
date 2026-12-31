@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:44:48.241Z",
+  "updatedAt": "2026-12-31T11:52:59.434Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -104909,9 +104909,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 108 author A (executor); Risky batch 108 fix authors (executor)",
+      "readerQuestion": "왼손잡이 상대의 서브를 받을 때 리턴 위치를 어떻게 정하고 확인할까?",
       "differentiation": null,
       "before": {
         "contentHash": "ae2bf7fb2b51cb29462989f29ea5e49f01e1e5aa05df44197b7625e246bc01d0",
@@ -104921,18 +104921,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e529624c99b88d88e7db8bc3fba46379097e53a3ddfc4e575370f12e5f75d052",
-        "scores": {},
-        "score": null,
+        "contentHash": "da095c98cfca616d65564165aa68f00ac8bde5a67a63b6523bc8d788e61edacb",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--returning-a-lefty-serve.html",
+          "checkedAt": "2026-12-31T20:52:20+09:00",
+          "claims": [
+            "슬라이스 서브가 리시버 왼쪽으로 휨",
+            "서비스 박스 왼쪽에 서기",
+            "다운더라인 리턴 뒤 포핸드 위치",
+            "왼손잡이 서브를 받을 기회가 적음, 왼손 연습 상대"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:52:20+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-A-editorial-review.json",
+        "contentHash": "da095c98cfca616d65564165aa68f00ac8bde5a67a63b6523bc8d788e61edacb"
       },
       "checks": [],
       "deployment": {
@@ -104946,7 +104967,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -105059,9 +105080,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 108 author A (executor); Risky batch 108 fix authors (executor)",
+      "readerQuestion": "강타형 상대를 상대할 때 속도 변화 말고 무엇을 시도해 볼 수 있을까?",
       "differentiation": null,
       "before": {
         "contentHash": "183680261765f54ab14eb5a7072d14e7f62234b5c0bbc6f103e35f1417037b88",
@@ -105071,18 +105092,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "dfa5d58a71e95043b94475278f4be78d7c5cfc908e6a3f0b725fd15577af9929",
-        "scores": {},
-        "score": null,
+        "contentHash": "bf28c630eb0ddaea9074819d13c8ae2a4c2c24f5d2cebae41ad07fb10a19ec1a",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tactical-tennis--playing-the-aggressive-baseliner.html",
+          "checkedAt": "2026-12-31T20:52:20+09:00",
+          "claims": [
+            "공격적인 베이스라이너와 긴 랠리 피하기",
+            "몸 쪽 서브 또는 넓게 끌어내 빈 코트로 쉬운 발리"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:52:20+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-A-editorial-review.json",
+        "contentHash": "bf28c630eb0ddaea9074819d13c8ae2a4c2c24f5d2cebae41ad07fb10a19ec1a"
       },
       "checks": [],
       "deployment": {
@@ -105096,7 +105136,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106159,9 +106199,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 108 author B (executor); Risky batch 108 fix authors (executor)",
+      "readerQuestion": "주 1회 레슨만 받는 사람은 레슨 뒤 무엇을 어떻게 기록해 두면 다음 레슨까지 이어갈 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c42ef50811243a112faede9e1c8adada4b3eee46a230a49914dfe8852954e6ca",
@@ -106171,18 +106211,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "fb51eb6687219911ae34f81d2081f546cf6bcdbe985090fd81da12b6beee9b89",
-        "scores": {},
-        "score": null,
+        "contentHash": "0ded033678d44050de3d9c406afc0f0e8c20151a7d46abbe53330b93d1371617",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "checkedAt": "2026-12-31T20:55:00+09:00",
+          "claims": [
+            "벽 연습은 무엇을 연습할지 스스로 정할 수 있다(원문 인용 일치)",
+            "스스로 드릴을 정할 수 있다(원문 인용 일치)",
+            "라켓·공·벽만 있으면 연습 가능"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:55:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-B-editorial-review.json",
+        "contentHash": "0ded033678d44050de3d9c406afc0f0e8c20151a7d46abbe53330b93d1371617"
       },
       "checks": [],
       "deployment": {
@@ -106196,7 +106256,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106209,9 +106269,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 108 author B (executor); Risky batch 108 fix authors (executor)",
+      "readerQuestion": "벽 연습에서 랠리 횟수 말고 무엇을 보고 기록해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "a73b98559ffaf43a6f9affe40db31e0b0c995d0833747759f1845d42385f9265",
@@ -106221,18 +106281,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "66b80cf4cc56194a0c0fbf07c9ca61f72d37254a684bddb178a11261a05dcd90",
-        "scores": {},
-        "score": null,
+        "contentHash": "215dd34870cfcbc4a3155d7dc12b1ac3286eb0a573416757c20428a7ee6c62c4",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "checkedAt": "2026-12-31T20:55:00+09:00",
+          "claims": [
+            "벽 연습 주제 자율 선택(인용)",
+            "드릴 설정(인용)",
+            "플레이 패턴·그라운드스트로크에서 발리로 넘어가기 예(인용)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:55:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-B-editorial-review.json",
+        "contentHash": "215dd34870cfcbc4a3155d7dc12b1ac3286eb0a573416757c20428a7ee6c62c4"
       },
       "checks": [],
       "deployment": {
@@ -106246,7 +106326,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106259,9 +106339,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 108 author B (executor); Risky batch 108 fix authors (executor)",
+      "readerQuestion": "볼머신으로 연습한 것이 경기에서 잘 안 나오는 이유는 무엇이고, 무엇을 점검할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "6a28d6beb70d62807f84e5bd170c63feb87f0314cc4d30cd30dfe3873fd55bb6",
@@ -106271,18 +106351,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "e49c68928364b1cbf6d565d9f91e0d47095b9a2ccb29dbae94af187f8ecd2238",
-        "scores": {},
-        "score": null,
+        "contentHash": "847848e39901307f9f7d824ca88abf0006633176de49bfa31610fc0c2ec9db37",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "checkedAt": "2026-12-31T20:55:00+09:00",
+          "claims": [
+            "벽 연습 인용 두 문장(원문 일치)",
+            "LTA 페이지에 볼머신 내용 없음(확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:55:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-B-editorial-review.json",
+        "contentHash": "847848e39901307f9f7d824ca88abf0006633176de49bfa31610fc0c2ec9db37"
       },
       "checks": [],
       "deployment": {
@@ -106296,7 +106395,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106309,9 +106408,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 108 author B (executor); Risky batch 108 fix authors (executor)",
+      "readerQuestion": "스윙을 처음 촬영할 때 무엇부터 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "21615a2e36ffe6c19bef55b5d491d74e74389820cf1322e47fc7812ba922fd9e",
@@ -106321,18 +106420,36 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "3be310cffa5d6781b33b0e251fc15e81b0da3e979d3e68241fb8d6b1250307c7",
-        "scores": {},
-        "score": null,
+        "contentHash": "7996d6decc36645424b59d9a0c3ca06d62e1264dfc9d9bbe6d0a0971e2ff2198",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "checkedAt": "2026-12-31T20:55:00+09:00",
+          "claims": [
+            "혼자 연습 시 벽에서 한 주제 반복(LTA 벽 연습 문장 기반)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:55:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-B-editorial-review.json",
+        "contentHash": "7996d6decc36645424b59d9a0c3ca06d62e1264dfc9d9bbe6d0a0971e2ff2198"
       },
       "checks": [],
       "deployment": {
@@ -106346,7 +106463,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106359,9 +106476,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 108 author B (executor); Risky batch 108 fix authors (executor)",
+      "readerQuestion": "연습일지를 써도 다음 연습에 도움이 안 되는 기록 방식은 어떤 것이고, 무엇을 바꿀 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "e72dc54ab4a862ac2d1c37f7478bf3443e53a1dd4b97f27f7f45d00ee3d49f70",
@@ -106371,18 +106488,36 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "4343242af97a922822e9fd64711bbcbda80aad1b0f64ce70a1e27dfdd99c063e",
-        "scores": {},
-        "score": null,
+        "contentHash": "0dbd52bc36dd0a9967275e1fe48cd674ea4cec6ca73898c62148b3c8e8a76a11",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "checkedAt": "2026-12-31T20:55:00+09:00",
+          "claims": [
+            "벽 연습 인용 두 문장(원문 일치)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:55:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch108-B-editorial-review.json",
+        "contentHash": "0dbd52bc36dd0a9967275e1fe48cd674ea4cec6ca73898c62148b3c8e8a76a11"
       },
       "checks": [],
       "deployment": {
@@ -106396,7 +106531,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
