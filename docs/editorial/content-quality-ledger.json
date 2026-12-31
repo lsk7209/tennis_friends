@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:48:15.923Z",
+  "updatedAt": "2026-12-31T15:52:41.166Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -106944,9 +106944,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 109 fix author (executor); Risky batch 109 fix authors (executor)",
+      "readerQuestion": "시합 전날 연습에서 어떤 패턴을 피하고, 대신 무엇을 연습해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "27faefa74e4a5f3253ee757d8836ed2deb8ff8e70200f109a527d1b0c21396c3",
@@ -106956,18 +106956,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "cc15c8b4799d979ad4c2a3925b5173a2ba88c82929ab97195616edaa5f95ebfa",
-        "scores": {},
-        "score": null,
+        "contentHash": "f13dab709fecee1330a563ad130097ca4bb2a8160013951f4465db1bb9b25e71",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/pre-match_tips_preparing_like_a_champion",
+          "checkedAt": "2027-01-01T00:52:00+09:00",
+          "claims": [
+            "By Dr. Larry Lauer & USTA Player Development Coaches",
+            "“Practice the way you want to play. This includes practicing between-points routines.”(원문 일치)",
+            "Choose three “how to play the game” goals to focus on before and during the match(원문 일치)",
+            "시합 전날을 따로 다루지 않음, 새 기술 금지 문장 없음(확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-D-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T00:53:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-D-editorial-review.json",
+        "contentHash": "f13dab709fecee1330a563ad130097ca4bb2a8160013951f4465db1bb9b25e71"
       },
       "checks": [],
       "deployment": {
@@ -106981,7 +107002,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

@@ -1588,41 +1588,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-practice-planning-049",
     "slug": "tf-title100-practice-planning-049",
-    "tags": [
-      "시합 전날",
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "컨디션을",
-      "올리려다"
-    ],
-    "title": "시합 전날 컨디션을 올리려다 망치는 연습 패턴",
-    "subtitle": "시합 전날를 레슨 복습 상황에서 판단하고 훈련 루틴 실수까지 줄이는 법",
-    "mainKeyword": "시합 전날",
-    "relatedKeywords": [
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "컨디션을",
-      "올리려다",
-      "망치는"
-    ],
+    "tags": ["시합 준비", "경기 루틴", "훈련 계획", "연습일지", "동호회 테니스"],
+    "title": "시합 전날 연습 고르기, 편집부가 제안하는 피할 패턴",
+    "subtitle": "내일 경기와 연결되는 연습만 고르는 전날 체크 표",
+    "mainKeyword": "시합 전날 연습",
+    "relatedKeywords": ["포인트 사이 루틴", "경기 목표 세 가지", "전날 연습 경기", "피할 연습", "연습 메모"],
     "accentColors": [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "시합 전날 기준으로 레슨 복습, 훈련 루틴, 연습일지를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "시합 전날 연습 가운데 내일 경기와 연결되지 않는 패턴과 대신 할 연습을 편집부 제안으로 정리했습니다. 공식 자료는 전날 연습을 따로 다루지 않으며, 연습 방식 문장만 USTA Player Development 페이지에서 가져왔습니다. 컨디션 관리는 다루지 않습니다.",
     "badge": "예약 훈련",
     "category": "훈련 가이드",
     "date": "2026-08-05",
     "scheduledAt": "2026-08-05T09:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300"
+    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    "updatedAt": "2027-01-01T00:50:23+09:00"
   },
   {
     "id": "tf-title100-practice-planning-050",
