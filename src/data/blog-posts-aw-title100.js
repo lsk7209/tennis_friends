@@ -120,41 +120,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-doubles-004",
     "slug": "tf-title100-doubles-004",
-    "tags": [
-      "복식에서 전위가",
-      "복식",
-      "전위",
-      "후위",
-      "파트너",
-      "포칭",
-      "움직이지",
-      "않아야"
-    ],
-    "title": "복식에서 전위가 움직이지 않아야 하는 포인트",
-    "subtitle": "복식에서 전위가 문제를 전위 기록과 후위 루틴으로 바꾸는 실전 해설",
-    "mainKeyword": "복식에서 전위가",
-    "relatedKeywords": [
-      "복식",
-      "전위",
-      "후위",
-      "파트너",
-      "포칭",
-      "움직이지",
-      "않아야",
-      "하는"
-    ],
+    "tags": ["복식 전술", "전위", "손 사인", "포칭", "동호회 테니스"],
+    "title": "복식 전위가 움직이지 않기로 정하는 포인트와 사인",
+    "subtitle": "복식에서 전위가 그대로 서 있기로 정하는 기준: 손 사인과 상황별 위치",
+    "mainKeyword": "복식 전위 위치",
+    "relatedKeywords": ["복식 손 사인", "포칭", "전위 위치", "복식 파트너 약속"],
     "accentColors": [
       "#ea580c",
       "#fff7ed"
     ],
-    "excerpt": "복식에서 전위가 기준으로 전위, 후위, 파트너를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "복식에서 전위가 포칭하지 않고 그대로 있을 포인트를 파트너와 미리 정하는 방법입니다. 손 사인과 위치는 LTA 코칭 기사, 상황 기록표는 편집부 제안입니다.",
     "badge": "예약 복식",
     "category": "복식 전술",
     "date": "2026-07-27",
     "scheduledAt": "2026-07-27T00:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-violet-100 text-violet-800 dark:bg-violet-900 dark:text-violet-300"
+    "categoryColor": "bg-violet-100 text-violet-800 dark:bg-violet-900 dark:text-violet-300",
+    "updatedAt": "2027-01-01T00:58:25+09:00"
   },
   {
     "id": "tf-title100-stroke-tactics-005",
@@ -495,119 +478,68 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-doubles-016",
     "slug": "tf-title100-doubles-016",
-    "tags": [
-      "파트너 서브가",
-      "복식",
-      "전위",
-      "후위",
-      "파트너",
-      "포칭",
-      "약한",
-      "전위가"
-    ],
-    "title": "파트너 서브가 약한 날 전위가 도와줄 수 있는 움직임",
-    "subtitle": "파트너 서브가 문제를 전위 기록과 후위 루틴으로 바꾸는 실전 해설",
-    "mainKeyword": "파트너 서브가",
-    "relatedKeywords": [
-      "복식",
-      "전위",
-      "후위",
-      "파트너",
-      "포칭",
-      "약한",
-      "전위가",
-      "도와줄"
-    ],
+    "tags": ["복식 전술", "전위", "서브", "파트너 소통", "동호회 테니스"],
+    "title": "파트너 서브가 약한 날 전위가 서버와 나눌 약속",
+    "subtitle": "USTA 코치 조언과 LTA 손 사인, 편집부 선택지 표",
+    "mainKeyword": "복식 파트너 서브 전위",
+    "relatedKeywords": ["포칭 약속", "복식 손 사인", "세컨드 서브", "파트너 소통"],
     "accentColors": [
       "#ea580c",
       "#fff7ed"
     ],
-    "excerpt": "파트너 서브가 기준으로 전위, 후위, 파트너를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "파트너 서브가 약한 날 전위가 서버와 미리 나눌 계획과 선택지입니다. 조언은 USTA Texas 인터뷰와 LTA 기사, 선택지 표는 편집부 제안입니다.",
     "badge": "예약 복식",
     "category": "복식 전술",
     "date": "2026-07-29",
     "scheduledAt": "2026-07-29T12:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-violet-100 text-violet-800 dark:bg-violet-900 dark:text-violet-300"
+    "categoryColor": "bg-violet-100 text-violet-800 dark:bg-violet-900 dark:text-violet-300",
+    "updatedAt": "2027-01-01T00:58:25+09:00"
   },
   {
     "id": "tf-title100-doubles-017",
     "slug": "tf-title100-doubles-017",
-    "tags": [
-      "혼합복식에서 차이보다",
-      "복식",
-      "전위",
-      "후위",
-      "파트너",
-      "포칭",
-      "중요한",
-      "코스"
-    ],
-    "title": "혼합복식에서 힘 차이보다 중요한 코스 약속",
-    "subtitle": "혼합복식에서 차이보다에서 흔들리는 장면을 전위와 후위 기준으로 나누기",
-    "mainKeyword": "혼합복식에서 차이보다",
-    "relatedKeywords": [
-      "복식",
-      "전위",
-      "후위",
-      "파트너",
-      "포칭",
-      "중요한",
-      "코스",
-      "약속"
-    ],
+    "tags": ["혼합복식", "복식 전술", "파트너 소통", "코스 선택", "동호회 테니스"],
+    "title": "혼합복식에서 경기 전에 나눌 코스 약속",
+    "subtitle": "USTA 코치 조언과 LTA 기사, 편집부 약속표",
+    "mainKeyword": "혼합복식 코스 약속",
+    "relatedKeywords": ["혼합복식 전술", "파트너 소통", "복식 코스", "경기 전 계획"],
     "accentColors": [
       "#be123c",
       "#fff1f2"
     ],
-    "excerpt": "혼합복식에서 차이보다 기준으로 전위, 후위, 파트너를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "혼합복식에서 두 사람이 강점과 계획을 경기 전에 나누고 코스를 약속하는 방법입니다. 조언은 USTA Texas 인터뷰와 LTA 기사, 약속표는 편집부 제안입니다.",
     "badge": "예약 복식",
     "category": "복식 전술",
     "date": "2026-07-29",
     "scheduledAt": "2026-07-29T17:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-violet-100 text-violet-800 dark:bg-violet-900 dark:text-violet-300"
+    "categoryColor": "bg-violet-100 text-violet-800 dark:bg-violet-900 dark:text-violet-300",
+    "updatedAt": "2027-01-01T00:58:25+09:00"
   },
   {
     "id": "tf-title100-doubles-018",
     "slug": "tf-title100-doubles-018",
-    "tags": [
-      "동호회 복식에서",
-      "복식",
-      "전위",
-      "후위",
-      "파트너",
-      "포칭",
-      "말이",
-      "많아질수록"
-    ],
-    "title": "동호회 복식에서 말이 많아질수록 실점이 늘어나는 이유",
-    "subtitle": "동호회 복식에서를 고칠 때 전위 선택과 후위 회복을 함께 보는 글",
-    "mainKeyword": "동호회 복식에서",
-    "relatedKeywords": [
-      "복식",
-      "전위",
-      "후위",
-      "파트너",
-      "포칭",
-      "말이",
-      "많아질수록",
-      "실점이"
-    ],
+    "tags": ["복식 대화", "동호회 복식", "손 신호", "파트너", "포인트 사이"],
+    "title": "동호회 복식, 포인트 사이 말은 목표 있는 한마디로",
+    "subtitle": "LTA·USTA 코치 글로 정리한 복식 대화법",
+    "mainKeyword": "복식 대화",
+    "relatedKeywords": ["동호회 복식", "손 신호", "파트너", "포인트 사이"],
     "accentColors": [
       "#4d7c0f",
       "#f7fee7"
     ],
-    "excerpt": "동호회 복식에서 기준으로 전위, 후위, 파트너를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "말이 많으면 실점한다는 근거는 찾지 못했습니다. 코치 글이 권하는 목표 있는 대화와 손 신호, 포인트 사이 한마디 예시를 정리했습니다.",
     "badge": "예약 복식",
     "category": "복식 전술",
     "date": "2026-07-29",
     "scheduledAt": "2026-07-29T22:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-violet-100 text-violet-800 dark:bg-violet-900 dark:text-violet-300"
+    "categoryColor": "bg-violet-100 text-violet-800 dark:bg-violet-900 dark:text-violet-300",
+    "updatedAt": "2027-01-01T00:57:13+09:00"
   },
   {
     "id": "tf-title100-doubles-019",
@@ -634,80 +566,46 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-doubles-020",
     "slug": "tf-title100-doubles-020",
-    "tags": [
-      "전위 포칭이",
-      "복식",
-      "전위",
-      "후위",
-      "파트너",
-      "포칭",
-      "늦는",
-      "사람을"
-    ],
-    "title": "전위 포칭이 늦는 사람을 위한 시선 출발점",
-    "subtitle": "전위 포칭이을 경기 운영으로 연결하는 전위 관찰과 후위 체크",
-    "mainKeyword": "전위 포칭이",
-    "relatedKeywords": [
-      "복식",
-      "전위",
-      "후위",
-      "파트너",
-      "포칭",
-      "늦는",
-      "사람을",
-      "위한"
-    ],
+    "tags": ["포칭", "전위", "복식 손 신호", "동호회 복식", "시선"],
+    "title": "포칭이 늦는 전위, 시선의 출발점과 미리 정할 신호",
+    "subtitle": "LTA 손 신호와 편집부 시선 순서 제안",
+    "mainKeyword": "포칭",
+    "relatedKeywords": ["전위", "복식 손 신호", "동호회 복식", "시선"],
     "accentColors": [
       "#2563eb",
       "#eff6ff"
     ],
-    "excerpt": "전위 포칭이 기준으로 전위, 후위, 파트너를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "포칭을 미리 약속하는 LTA 손 신호와, 편집부가 제안하는 시선 순서를 정리했습니다. 시선 순서는 공식 자료에 없는 편집부 제안입니다.",
     "badge": "예약 복식",
     "category": "복식 전술",
     "date": "2026-07-30",
     "scheduledAt": "2026-07-30T08:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-violet-100 text-violet-800 dark:bg-violet-900 dark:text-violet-300"
+    "categoryColor": "bg-violet-100 text-violet-800 dark:bg-violet-900 dark:text-violet-300",
+    "updatedAt": "2027-01-01T00:57:13+09:00"
   },
   {
     "id": "tf-title100-doubles-021",
     "slug": "tf-title100-doubles-021",
-    "tags": [
-      "상대 전위가",
-      "복식",
-      "전위",
-      "후위",
-      "파트너",
-      "포칭",
-      "계속",
-      "흔들"
-    ],
-    "title": "상대 전위가 계속 흔들 때 리턴 코스를 단순화하는 법",
-    "subtitle": "상대 전위가 감각이 흔들릴 때 전위부터 후위까지 좁히는 방법",
-    "mainKeyword": "상대 전위가",
-    "relatedKeywords": [
-      "복식",
-      "전위",
-      "후위",
-      "파트너",
-      "포칭",
-      "계속",
-      "흔들",
-      "리턴"
-    ],
+    "tags": ["리턴", "상대 전위", "동호회 복식", "파트너 약속", "복식 전술"],
+    "title": "움직이는 상대 전위 앞에서 리턴 목표를 미리 정하는 법",
+    "subtitle": "USTA Texas 코치 글과 편집부 약속표",
+    "mainKeyword": "리턴",
+    "relatedKeywords": ["상대 전위", "동호회 복식", "파트너 약속", "복식 전술"],
     "accentColors": [
       "#7c3aed",
       "#f5f3ff"
     ],
-    "excerpt": "상대 전위가 기준으로 전위, 후위, 파트너를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "상대 전위가 자주 움직일 때 리턴 목표를 두 곳으로 줄여 미리 정하는 편집부 제안과, 파트너와 계획을 말하라는 USTA Texas 코치 글을 정리했습니다.",
     "badge": "예약 복식",
     "category": "복식 전술",
     "date": "2026-07-30",
     "scheduledAt": "2026-07-30T13:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-violet-100 text-violet-800 dark:bg-violet-900 dark:text-violet-300"
+    "categoryColor": "bg-violet-100 text-violet-800 dark:bg-violet-900 dark:text-violet-300",
+    "updatedAt": "2027-01-01T00:57:13+09:00"
   },
   {
     "id": "tf-title100-stroke-tactics-022",

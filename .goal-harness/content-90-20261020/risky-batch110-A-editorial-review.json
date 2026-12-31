@@ -1,0 +1,287 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T01:04:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch 2027-01-01 KST, all live: LTA 'Essential doubles tactics & hand signals' (Matt Smith, no date shown); LTA 'Four easy fixes to help you win more doubles matches' (Sophie Cockell, no date shown; section context re-checked: 'staggered' sentence is in '4 – Get to the net' about both partners at the net; down-the-line/cross-court lines are in '2 – Return to the baseline' about the service return; 'othrwise' is the original spelling); USTA Texas 'Ask a coach: Competing with a new doubles partner' (Kat Kaliski, 2024-11-24, Brandi Bratek CMPC). All quotes match verbatim. No internal links, rule or health statements in the five bodies. Not verified (7-minute limit): rendered HTML, colour contrast, table scrolling.",
+  "scope": "/blog/tf-title100-doubles-004; /blog/tf-title100-doubles-016; /blog/tf-title100-doubles-017",
+  "items": [
+    {
+      "route": "/blog/tf-title100-doubles-004",
+      "contentHash": "de3f4d3df58419c1f0b2d285692d490ab5fbf292bb32454a0692c5b873b62a63",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 기사(Matt Smith)의 손 사인 두 문장과 공격·중립·수비 위치 세 문장, ‘move with your partner’ 문장이 원문과 글자 그대로 일치합니다.",
+        "점수별 정답이 공식 자료에 없다고 밝히고 기록표를 편집부 제안으로 분명히 구분했으며, 승리를 약속하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ ‘어느 점수에서 움직이지 말아야…’",
+          "reason": "답변이 ‘이 글의 점수·상황별 기준표’라고 하지만 본문 표에는 점수 행이 없고 상황 행만 있습니다.",
+          "fix": "‘상황별 기록표’로 고치거나 점수 행을 실제로 넣으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "상황 기록표",
+          "reason": "제목의 핵심(어느 포인트에서 그대로 있을지)은 출처가 없는 편집부 제안입니다(본문은 이를 밝힘).",
+          "fix": "포인트 선택을 다룬 공식 코칭 자료를 찾으면 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "상황 기록표",
+          "reason": "네 행이 일반적이고, 그대로 있을 때 리턴이 옆으로 올 때 무엇을 할지 등 실전 판단 예가 없습니다.",
+          "fix": "행마다 ‘그 포인트에서 할 일’ 한 줄을 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "‘그대로 있을 때 설 위치’",
+          "reason": "공격·중립·수비를 동호회 경기에서 어떻게 구분할지 설명이 없습니다.",
+          "fix": "세 상황을 구분하는 편집부 예시를 한 문단 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 인용",
+          "reason": "영어 원문 인용이 길고 연달아 나와 읽기 흐름이 끊깁니다.",
+          "fix": "인용을 줄이고 한국어 설명을 앞세우세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "제목이 ‘정하는 포인트’를 약속하지만 답은 편집부 예시뿐입니다(공식 기준 없음을 밝혀 감점은 작음).",
+          "fix": "부제나 요약에 ‘포인트 예시는 편집부 제안’임을 더 앞에 두세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "본문 표·색상",
+          "reason": "7분 제한으로 렌더링된 표의 모바일 가로 스크롤과 배경 대비(4.5:1)를 직접 확인하지 못했습니다.",
+          "fix": "렌더링 페이지에서 표 스크롤과 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-hand-signals",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2027-01-01T01:04:00+09:00",
+          "claims": [
+            "손 사인(펼친 손·주먹)",
+            "공격·중립·수비별 전위 위치",
+            "파트너와 함께 움직이기"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "LTA 손 사인 기사 원문(라이브)에서 인용 6개 모두 일치. 내부 링크 없음. 규칙·건강 문장 없음."
+      ],
+      "reviewedAt": "2027-01-01T01:04:00+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-doubles-016",
+      "contentHash": "264f1833f26e85659b7c1f4b65766f11819b855177a1d88cebd3355b6b6cdb9e",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA Texas 인터뷰(Kat Kaliski, 2024-11-24)의 Brandi Bratek 인용 세 문장과 LTA 손 사인 설명이 원문과 일치합니다.",
+        "서브가 약한 날의 정해진 움직임은 공식 자료에 없다고 밝히고 선택지를 편집부 제안으로 구분했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "선택지 표",
+          "reason": "‘서브가 약한 날’에 특화된 조언은 출처에 없고, 출처는 일반적인 소통 조언입니다(본문이 밝힘).",
+          "fix": "약한 서브 상황을 다룬 공식 자료가 있으면 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "선택지 표",
+          "reason": "세 선택지 중 언제 어느 것을 고를지 예가 없습니다.",
+          "fix": "상황별 선택 예시 한 줄씩을 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "세컨드 서브 방향을 미리 말하는 것이 전위 위치에 어떤 의미인지 설명이 짧습니다.",
+          "fix": "편집부 설명 한 문단을 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘코트 교대 때 나눌 한 줄’",
+          "reason": "‘○○ 쪽’ 같은 자리표시가 그대로 남아 있습니다.",
+          "fix": "‘몸 쪽’ 등 예시 단어로 채우세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "‘약한 날’이라는 조건에 맞춘 내용이 표 한 줄 정도입니다.",
+          "fix": "약한 날의 약속 예를 하나 더하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "본문 표·색상",
+          "reason": "7분 제한으로 렌더링된 표의 모바일 가로 스크롤과 배경 대비(4.5:1)를 직접 확인하지 못했습니다.",
+          "fix": "렌더링 페이지에서 표 스크롤과 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-texas-bratek",
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "official": true,
+          "checkedAt": "2027-01-01T01:04:00+09:00",
+          "claims": [
+            "서브 방향을 전위에게 말하기",
+            "포칭 계획 말하기",
+            "불안하면 말하기"
+          ]
+        },
+        {
+          "id": "lta-hand-signals",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2027-01-01T01:04:00+09:00",
+          "claims": [
+            "손 사인 의미"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "USTA Texas 페이지 라이브 확인: 바이라인 Kat Kaliski, 2024-11-24, Bratek은 CMPC. 내부 링크 없음."
+      ],
+      "reviewedAt": "2027-01-01T01:04:00+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-doubles-017",
+      "contentHash": "444f6a1f27b5b991bc17527acf251d2ede45d6d5cacc7eba690e2463a4aff3ed",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "남녀 능력에 대한 일반론을 쓰지 않고, 성별로 공 방향을 정하지 말라고 명시했습니다.",
+        "Bratek 인용 세 문장과 Matt Smith 인용 두 문장(원문 철자 inbetween 포함)이 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "코스 약속표",
+          "reason": "‘첫 서브는 가운데, 세컨드는 몸 쪽’, ‘가운데 공은 포핸드 쪽 사람’ 같은 전술 예가 출처 없이 들어 있습니다(예시라고 표시함).",
+          "fix": "표 제목 옆에 ‘전술 예시는 편집부 제안이며 공식 근거 없음’을 한 번 더 밝히세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "코스 약속표",
+          "reason": "제목의 핵심(코스 약속)은 출처가 없고 출처는 강점·계획 대화만 다룹니다.",
+          "fix": "코스 선택을 다룬 공식 자료가 있으면 덧붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "약속표",
+          "reason": "각자 말한 강점을 코스로 옮기는 구체 예가 없습니다.",
+          "fix": "강점 한 가지를 코스로 바꾸는 예를 하나 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "혼합복식만의 고려(예: 상대 조합에 따른 리턴 방향)를 다루지 않습니다.",
+          "fix": "능력 일반론 없이 관찰 기반 예를 한 문단 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 인용",
+          "reason": "영어 인용이 연달아 나옵니다.",
+          "fix": "인용을 줄이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "‘코스 약속’ 근거가 편집부 표뿐입니다.",
+          "fix": "부제에 이를 더 분명히 하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "본문 표·색상",
+          "reason": "7분 제한으로 렌더링된 표의 모바일 가로 스크롤과 배경 대비(4.5:1)를 직접 확인하지 못했습니다.",
+          "fix": "렌더링 페이지에서 표 스크롤과 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-texas-bratek",
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "official": true,
+          "checkedAt": "2027-01-01T01:04:00+09:00",
+          "claims": [
+            "강점을 이야기하기",
+            "대화는 경기 전에",
+            "포인트 시작 때 할 일을 말하기"
+          ]
+        },
+        {
+          "id": "lta-hand-signals",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "official": true,
+          "checkedAt": "2027-01-01T01:04:00+09:00",
+          "claims": [
+            "포인트 계획",
+            "포인트·서브 사이 대화에 목표"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "성별·능력 관련 문장은 회피·부정 문장뿐이며 veto 사유 없음."
+      ],
+      "reviewedAt": "2027-01-01T01:04:00+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T01:04:00+09:00",
+  "postReviewEdits": []
+}

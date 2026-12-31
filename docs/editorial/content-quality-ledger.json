@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:52:41.166Z",
+  "updatedAt": "2026-12-31T16:02:12.252Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -102510,9 +102510,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 110 author A (executor); Risky batch 110 fix authors (executor)",
+      "readerQuestion": "복식에서 전위가 포칭하지 않고 그대로 있어야 할 포인트를 어떻게 정하고 파트너에게 알리나요?",
       "differentiation": null,
       "before": {
         "contentHash": "16a979456e29cdc7038eb9cab082cbd5172bbb9d48125199cd2b69b9a3c591f1",
@@ -102522,18 +102522,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c5428cfdfc3b42d618ff53af843dc884a460e02223b10a7087c4304f0b133f30",
-        "scores": {},
-        "score": null,
+        "contentHash": "de3f4d3df58419c1f0b2d285692d490ab5fbf292bb32454a0692c5b873b62a63",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "checkedAt": "2027-01-01T01:04:00+09:00",
+          "claims": [
+            "손 사인(펼친 손·주먹)",
+            "공격·중립·수비별 전위 위치",
+            "파트너와 함께 움직이기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T01:04:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-A-editorial-review.json",
+        "contentHash": "de3f4d3df58419c1f0b2d285692d490ab5fbf292bb32454a0692c5b873b62a63"
       },
       "checks": [],
       "deployment": {
@@ -102547,7 +102567,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -102660,9 +102680,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 110 author A (executor); Risky batch 110 fix authors (executor)",
+      "readerQuestion": "파트너 서브가 약한 날 복식 전위는 무엇을 미리 약속하고 어떻게 움직이면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "2ae1e443313bd25291b0356d5c432b3daa38f15e91eda5a74bb0874da77ac821",
@@ -102672,18 +102692,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "010c7fd01cac260b15759f6527a9a089f4d992eb32898a2de54fd39db1bc13ec",
-        "scores": {},
-        "score": null,
+        "contentHash": "264f1833f26e85659b7c1f4b65766f11819b855177a1d88cebd3355b6b6cdb9e",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "checkedAt": "2027-01-01T01:04:00+09:00",
+          "claims": [
+            "서브 방향을 전위에게 말하기",
+            "포칭 계획 말하기",
+            "불안하면 말하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "checkedAt": "2027-01-01T01:04:00+09:00",
+          "claims": [
+            "손 사인 의미"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T01:04:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-A-editorial-review.json",
+        "contentHash": "264f1833f26e85659b7c1f4b65766f11819b855177a1d88cebd3355b6b6cdb9e"
       },
       "checks": [],
       "deployment": {
@@ -102697,7 +102746,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -102710,9 +102759,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 110 author A (executor); Risky batch 110 fix authors (executor)",
+      "readerQuestion": "혼합복식에서 파트너와 경기 전에 어떤 코스 약속을 나누면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "328228817160e00ebea22b74925c70135409f5773f784cf95fee5db9cf1f445b",
@@ -102722,18 +102771,48 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "77982f8c4a853db811cfedff7ed43084526ca01331de9168eec8948d874cd02d",
-        "scores": {},
-        "score": null,
+        "contentHash": "444f6a1f27b5b991bc17527acf251d2ede45d6d5cacc7eba690e2463a4aff3ed",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "checkedAt": "2027-01-01T01:04:00+09:00",
+          "claims": [
+            "강점을 이야기하기",
+            "대화는 경기 전에",
+            "포인트 시작 때 할 일을 말하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "checkedAt": "2027-01-01T01:04:00+09:00",
+          "claims": [
+            "포인트 계획",
+            "포인트·서브 사이 대화에 목표"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T01:04:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-A-editorial-review.json",
+        "contentHash": "444f6a1f27b5b991bc17527acf251d2ede45d6d5cacc7eba690e2463a4aff3ed"
       },
       "checks": [],
       "deployment": {
@@ -102747,7 +102826,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -102760,9 +102839,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 110 author B (executor); Risky batch 110 fix authors (executor)",
+      "readerQuestion": "동호회 복식에서 파트너와 말을 어떻게 해야 포인트에 도움이 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "65107f9da5d0751682aff852cd207be7b44bd283c98df779f5f7b8ddc9a7e80f",
@@ -102772,18 +102851,50 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a4190b4a0a6a8cba2f074fa7210463721b4cb9d21d083e954d38acf622212696",
-        "scores": {},
-        "score": null,
+        "contentHash": "26b446391915f3aed7874e14bdd25562f12d01f361b1aa264b27873eb65e90dc",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "checkedAt": "2027-01-01T01:00:45+09:00",
+          "claims": [
+            "포인트·서브 사이 대화에는 목표가 있어야 한다",
+            "전술을 말하지 않을 때 손 신호를 쓴다",
+            "저자 Matt Smith"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "checkedAt": "2027-01-01T01:00:45+09:00",
+          "claims": [
+            "Kat Kaliski 글(2024-11-24), Brandi Bratek 인터뷰",
+            "포인트 시작 때 하려는 것을 전하기",
+            "매 포인트 뒤 격려·주먹 인사·미소·다음 포인트 계획으로 연결",
+            "서브 방향·포칭 계획 알리기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T01:00:45+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-B-editorial-review.json",
+        "contentHash": "26b446391915f3aed7874e14bdd25562f12d01f361b1aa264b27873eb65e90dc"
       },
       "checks": [],
       "deployment": {
@@ -102797,7 +102908,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -102894,9 +103005,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 110 author B (executor); Risky batch 110 fix authors (executor)",
+      "readerQuestion": "포칭이 늦는 전위는 어디부터 보고, 무엇을 미리 정해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "fa54d84f6f3da00de60c8878aab67a1b79d04b8841c54bc4f1f05289f2afc4fd",
@@ -102906,18 +103017,48 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "0e24ca46f0aeb50a4bb597c0f6586aa22f384b55462e78342ca67a536dd665fb",
-        "scores": {},
-        "score": null,
+        "contentHash": "99ace7991479b5b26df09a5cadf8fed4fe751d7046daa338cee4a6eefc670e49",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "checkedAt": "2027-01-01T01:00:45+09:00",
+          "claims": [
+            "편 손바닥·주먹 신호의 뜻",
+            "서버 파트너와 리터너 파트너는 네트에서 공을 받을 준비",
+            "네트에서 구경하다 당하지 말 것",
+            "시선 위치 지침 없음(확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "checkedAt": "2027-01-01T01:00:45+09:00",
+          "claims": [
+            "파트너가 서브할 때 포칭 계획을 알리기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T01:00:45+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-B-editorial-review.json",
+        "contentHash": "99ace7991479b5b26df09a5cadf8fed4fe751d7046daa338cee4a6eefc670e49"
       },
       "checks": [],
       "deployment": {
@@ -102931,7 +103072,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -102944,9 +103085,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 110 author B (executor); Risky batch 110 fix authors (executor)",
+      "readerQuestion": "상대 전위가 자꾸 움직일 때 리턴 목표를 어떻게 단순하게 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "335ba14a88ce9c45450e267013689b99c4c2145946cb44497e5ac05e353f3b38",
@@ -102956,18 +103097,46 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "0b0e68ae0824e3be606c5dfabe9e6ecb808ec4245ba28e022c9c6bf06147ad4b",
-        "scores": {},
-        "score": null,
+        "contentHash": "7a04bcef667a08b05ce0cdad808c63efdf0fa6978510583f94f91471a0248dc9",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "checkedAt": "2027-01-01T01:00:45+09:00",
+          "claims": [
+            "리턴할 때 포·백핸드별 계획을 파트너에게 말하기",
+            "리턴이 불안하면 말하고 뒤로 물러나 달라고 부탁하기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+          "checkedAt": "2027-01-01T01:00:45+09:00",
+          "claims": [
+            "복식의 네 역할(서버, 서버 파트너, 리터너, 리터너 파트너)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T01:00:45+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch110-B-editorial-review.json",
+        "contentHash": "7a04bcef667a08b05ce0cdad808c63efdf0fa6978510583f94f91471a0248dc9"
       },
       "checks": [],
       "deployment": {
@@ -102981,7 +103150,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
