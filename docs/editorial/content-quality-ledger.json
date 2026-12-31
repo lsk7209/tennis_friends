@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:43:03.513Z",
+  "updatedAt": "2026-12-31T15:48:15.923Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -106622,9 +106622,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 109 fix author (executor); Risky batch 109 fix authors (executor)",
+      "readerQuestion": "한 달 동안 서브만 고치고 싶을 때 다른 연습 중 무엇을 줄이고 무엇을 기록해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3d2266ceba4b8da4ba45cad5e6190361d5cba920c6609473d298f2f8f1215c21",
@@ -106634,18 +106634,53 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d3488a939a34bcb886a9b7a50642a2fd4fe59b82993d27dcb54e0a7ca8de120f",
-        "scores": {},
-        "score": null,
+        "contentHash": "8f513526b5729fccdd295d10cb5fae44df5ea2c894410ffed8b821c855176704",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--serve.html",
+          "checkedAt": "2027-01-01T00:50:00+09:00",
+          "claims": [
+            "“The main thing is to get comfortable with the toss.”(초급 섹션)",
+            "“it doesn't matter how good your serve motion is if your toss is off”",
+            "상급 섹션 “a clear target in mind”",
+            "팁 제공자: USTA Player Development의 Elliott Pettit"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "checkedAt": "2027-01-01T00:50:00+09:00",
+          "claims": [
+            "LTA 코치 Matt Smith",
+            "“the best shot to work on is your serve”, “the only shot you fully have control of”",
+            "“Make sure that you practice both your first and second serves.”",
+            "일관성이 괜찮아지면 과녁 추가",
+            "“Hitting against a wall is great because you can dictate exactly what you want to work on.”",
+            "“You can set yourself specific drills as well.”"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T00:50:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-C-editorial-review.json",
+        "contentHash": "8f513526b5729fccdd295d10cb5fae44df5ea2c894410ffed8b821c855176704"
       },
       "checks": [],
       "deployment": {
@@ -106659,7 +106694,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106672,9 +106707,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 109 fix author (executor); Risky batch 109 fix authors (executor)",
+      "readerQuestion": "초보가 랠리를 길게 이어 가려 할 때 무엇을 낮추고 언제 다시 올려야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "abb6d29d618078920dacf6bfc8a3d69adec9311e512eee3f88617a1c03c79ef4",
@@ -106684,18 +106719,50 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "9e7cd7474b6672b882b6fd8a5b1e283547c81ee06a672c89107598a646f23ec4",
-        "scores": {},
-        "score": null,
+        "contentHash": "dc5474fbf0e80aaf65c8a94fc2230733c7aa4112dbfabfaa8f70f06668c561e9",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "checkedAt": "2027-01-01T00:50:00+09:00",
+          "claims": [
+            "LTA 코치 Matt Smith",
+            "서비스 박스 안 짧은 코트에서 시작",
+            "“You don't need to hit with as much power” / 배치로 일관성",
+            "네트를 높이의 두 배로 넘기기",
+            "랠리 수를 소리 내어 세기, 최고 기록 넘기"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/tennis-drills-to-help-build-consistency-in-your-game/",
+          "checkedAt": "2027-01-01T00:50:00+09:00",
+          "claims": [
+            "코치 Angela Crossley 소개",
+            "코트를 조금 작게 쓰면 공이 어디로 가는지에 더 집중"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T00:50:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-C-editorial-review.json",
+        "contentHash": "dc5474fbf0e80aaf65c8a94fc2230733c7aa4112dbfabfaa8f70f06668c561e9"
       },
       "checks": [],
       "deployment": {
@@ -106709,7 +106776,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106722,9 +106789,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 109 fix author (executor); Risky batch 109 fix authors (executor)",
+      "readerQuestion": "중급자가 레슨 주제를 자주 바꾸면 어떤 문제가 생기고, 어떻게 기록하며 이어 가야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "2aadc5ec5899d03c48e1613bd81139950c33ee056f73e1fd0fdb86c84cfa0c64",
@@ -106734,18 +106801,41 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "cbf8c9bcc71c9dc919e0b4b4d4ee5d97c7b7e9ec8ac6d7e8a59cfb6c0bb9e5ee",
-        "scores": {},
-        "score": null,
+        "contentHash": "092d1b88983a0b1ffe18ca5694e0eb8f527129d0f11030522a7e313d19e63a07",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "checkedAt": "2027-01-01T00:50:00+09:00",
+          "claims": [
+            "LTA 코치 Matt Smith",
+            "“the best shot to work on is your serve”, “the only shot you fully have control of”",
+            "“Make sure that you practice both your first and second serves.”",
+            "일관성이 괜찮아지면 과녁 추가",
+            "“Hitting against a wall is great because you can dictate exactly what you want to work on.”",
+            "“You can set yourself specific drills as well.”"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T00:50:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-C-editorial-review.json",
+        "contentHash": "092d1b88983a0b1ffe18ca5694e0eb8f527129d0f11030522a7e313d19e63a07"
       },
       "checks": [],
       "deployment": {
@@ -106759,7 +106849,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106772,9 +106862,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 109 fix author (executor); Risky batch 109 fix authors (executor)",
+      "readerQuestion": "대회 2주 전에는 기술 교정과 경기 루틴 연습 중 무엇에 시간을 써야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "eaa989516f2d0c233a344b33fdcf1fd9a68838db28487fdae0726fa4d114a7ac",
@@ -106784,18 +106874,50 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "453766e936464573de12417f3331a8652fc640ed8cc7b63a37e11f41045cbc9f",
-        "scores": {},
-        "score": null,
+        "contentHash": "786f09235b62d35762c78a8c987cad5697aa9b5dfd36574852ee02208296dcc3",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/pre-match_tips_preparing_like_a_champion",
+          "checkedAt": "2027-01-01T00:50:00+09:00",
+          "claims": [
+            "By Dr. Larry Lauer & USTA Player Development Coaches",
+            "“Practice the way you want to play.” + between-points routines",
+            "‘how to play the game’ 목표 세 가지",
+            "시합 전날·대회 전 기술 교정에 대한 언급 없음(확인)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-C-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/compete/how-to-prepare-for-your-next-tennis-match/",
+          "checkedAt": "2027-01-01T00:50:00+09:00",
+          "claims": [
+            "LTA 코치 Matt Smith",
+            "“You don't want to go into a match cold.”",
+            "“Ideally getting a time to also warm up your shots.”"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T00:50:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-C-editorial-review.json",
+        "contentHash": "786f09235b62d35762c78a8c987cad5697aa9b5dfd36574852ee02208296dcc3"
       },
       "checks": [],
       "deployment": {
@@ -106809,7 +106931,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

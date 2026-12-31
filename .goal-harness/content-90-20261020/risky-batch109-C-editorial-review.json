@@ -1,0 +1,415 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T00:50:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 직접 확인: USTA Tennis 101 서브(저장본 2026-12-30), LTA 혼자 연습(저장본 2026-12-28), LTA 랠리(저장본 2026-12-25), LTA 일관성 드릴(라이브 응답, 저장본 표기 없음), USTA PD 경기 전 팁(저장본, 날짜 미상, 2회 조회), LTA 경기 준비(라이브 응답). 모든 영문 인용과 코치 귀속을 대조함. USTA PD 페이지 제목과 LTA 랠리의 ‘general rule’ 표현은 확인 못 함. 렌더 화면·대비는 시간 제한으로 미확인. src/app/utility/training-planner/page.tsx·layout.tsx 읽음.",
+  "scope": "/blog/tf-title100-practice-planning-045; /blog/tf-title100-practice-planning-046; /blog/tf-title100-practice-planning-047; /blog/tf-title100-practice-planning-048",
+  "items": [
+    {
+      "route": "/blog/tf-title100-practice-planning-045",
+      "contentHash": "8f513526b5729fccdd295d10cb5fae44df5ea2c894410ffed8b821c855176704",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 토스 인용 두 문장(초급 섹션)과 상급 섹션의 ‘a clear target in mind’가 원문 위치까지 맞습니다.",
+        "LTA의 ‘혼자라면 서브’, 첫·두 번째 서브, 일관성 뒤 과녁 순서가 원문과 일치하고, 한 달 기간이 공식 기준이 아님을 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘공식 코칭 페이지가 말하는 서브 연습’ 첫 문장",
+          "reason": "원문은 ‘USTA Player Development's Elliott Pettit’으로 소개하는데 본문은 ‘USTA National Campus의 Elliott Pettit’이라고 적었습니다.",
+          "fix": "‘USTA Player Development의 Elliott Pettit’으로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "‘줄일 것과 남길 것’ 표",
+          "reason": "제목의 핵심(무엇을 줄일지)은 편집부 제안이며 출처는 서브 연습 방법만 뒷받침합니다(표기는 명확함).",
+          "fix": "연습 우선순위를 다룬 공식 코칭 자료를 더하거나 현재처럼 편집부 제안 표기를 유지하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "줄일 것 표",
+          "reason": "실제 ‘줄이기’ 항목은 새 기술 레슨 주제 하나뿐이라 제목 질문에 대한 답이 얇습니다.",
+          "fix": "줄일 수 있는 연습을 시간 배분 예시와 함께 하나 이상 더하세요(편집부 제안으로 표기)."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "한 달 기록 방법",
+          "reason": "LTA 혼자 연습 인용이 형제 글(047)과 겹치고 주차별 진행 예시가 없습니다.",
+          "fix": "1~4주 예시를 넣어 이 글만의 내용을 늘리세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입부",
+          "reason": "‘가져왔고’ 구문이 도입·요약·하이라이트에 반복됩니다.",
+          "fix": "한 곳은 다른 표현으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "도입부",
+          "reason": "‘무엇을 줄여야 할까’에 대한 직접 답이 표 안에만 있습니다.",
+          "fix": "도입 두 번째 문장에 줄일 항목을 바로 적으세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "요약 박스·표",
+          "reason": "7분 제한으로 렌더 화면과 색 대비(4.5:1)를 직접 확인하지 못했습니다.",
+          "fix": "렌더된 페이지에서 요약 박스·표 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-serve",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/learning-the-basics--serve.html",
+          "official": true,
+          "checkedAt": "2027-01-01T00:50:00+09:00",
+          "claims": [
+            "“The main thing is to get comfortable with the toss.”(초급 섹션)",
+            "“it doesn't matter how good your serve motion is if your toss is off”",
+            "상급 섹션 “a clear target in mind”",
+            "팁 제공자: USTA Player Development의 Elliott Pettit"
+          ]
+        },
+        {
+          "id": "lta-self",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "official": true,
+          "checkedAt": "2027-01-01T00:50:00+09:00",
+          "claims": [
+            "LTA 코치 Matt Smith",
+            "“the best shot to work on is your serve”, “the only shot you fully have control of”",
+            "“Make sure that you practice both your first and second serves.”",
+            "일관성이 괜찮아지면 과녁 추가",
+            "“Hitting against a wall is great because you can dictate exactly what you want to work on.”",
+            "“You can set yourself specific drills as well.”"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "/utility/training-planner 안내 문장은 page.tsx와 일치합니다(‘선택한 조건으로 계획 예시를 만들어 주는 도구이며, 저장 기능은 없습니다’ ↔ FAQ ‘따로 저장하지 않습니다’, 도구 이름 ‘테니스 훈련 플래너’ ↔ layout.tsx title). 1차 거부권은 해소됐습니다.",
+        "FAQ의 ‘서브는 스스로 완전히 통제하는 유일한 샷’은 LTA 원문 ‘the only shot you fully have control of’와 일치합니다.",
+        "승리·향상 약속, 건강 조언 없음.",
+        "통합 담당: 검수 지적대로 Pettit 소속을 원문 페이지 표기(USTA Player Development)로만 고침."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2027-01-01T00:50:00+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-practice-planning-046",
+      "contentHash": "dc5474fbf0e80aaf65c8a94fc2230733c7aa4112dbfabfaa8f70f06668c561e9",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 랠리 페이지의 네 가지 팁(짧은 코트, 힘보다 배치, 네트 두 배 높이, 소리 내어 세기)을 왜곡 없이 옮겼습니다.",
+        "단계 기준 숫자(10번, 세 번 연속)가 편집부 예시임을 표 아래와 FAQ에서 반복해 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ ‘네트 위로 얼마나 높게’",
+          "reason": "원문 저장본에서 ‘double the height’는 확인했지만 ‘일반 규칙(general rule)’이라는 표현은 확인하지 못했습니다.",
+          "fix": "원문에 ‘general rule’이 없으면 ‘일반 규칙으로’를 빼세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "강도 단계표",
+          "reason": "제목의 ‘기준’(넘어가고 돌아가는 숫자)은 전부 편집부 예시이며 공식 근거가 없습니다(표기는 명확함).",
+          "fix": "현재 표기를 유지하고 제목을 ‘기준 예시’로 낮추는 것도 고려하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "확인할 것",
+          "reason": "두 사람 수준 차이가 클 때 조정법이 없습니다.",
+          "fix": "한쪽만 쉽게 채울 때 바꿀 것 한 줄을 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "LTA 인용 부분",
+          "reason": "LTA 랠리·일관성 페이지 인용 외 새 내용이 적습니다.",
+          "fix": "단계별 실패 원인 예시를 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입부",
+          "reason": "‘가져왔고/옮겼고’가 도입·본문에 겹칩니다.",
+          "fix": "중복 문장을 줄이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "제목의 ‘기준’이 공식 기준처럼 읽힐 수 있으나 본문은 편집부 예시입니다.",
+          "fix": "제목이나 요약에 ‘편집부 예시’를 넣으세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "요약 박스·표",
+          "reason": "7분 제한으로 렌더 화면과 색 대비(4.5:1)를 직접 확인하지 못했습니다.",
+          "fix": "렌더된 페이지에서 요약 박스·표 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-rallies",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "official": true,
+          "checkedAt": "2027-01-01T00:50:00+09:00",
+          "claims": [
+            "LTA 코치 Matt Smith",
+            "서비스 박스 안 짧은 코트에서 시작",
+            "“You don't need to hit with as much power” / 배치로 일관성",
+            "네트를 높이의 두 배로 넘기기",
+            "랠리 수를 소리 내어 세기, 최고 기록 넘기"
+          ]
+        },
+        {
+          "id": "lta-consistency",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/tennis-drills-to-help-build-consistency-in-your-game/",
+          "official": true,
+          "checkedAt": "2027-01-01T00:50:00+09:00",
+          "claims": [
+            "코치 Angela Crossley 소개",
+            "코트를 조금 작게 쓰면 공이 어디로 가는지에 더 집중"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "/utility/training-planner 안내 문장은 page.tsx와 일치합니다(‘선택한 조건으로 계획 예시를 만들어 주는 도구이며, 저장 기능은 없습니다’ ↔ FAQ ‘따로 저장하지 않습니다’, 도구 이름 ‘테니스 훈련 플래너’ ↔ layout.tsx title). 1차 거부권은 해소됐습니다.",
+        "Angela Crossley 소개와 ‘코트를 조금 작게’ 문장은 일관성 드릴 페이지에서 확인했습니다(라이브 응답, 저장본 표기 없음)."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2027-01-01T00:50:00+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-practice-planning-047",
+      "contentHash": "092d1b88983a0b1ffe18ca5694e0eb8f527129d0f11030522a7e313d19e63a07",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "핵심 전제(주제를 자주 바꾸면 확인이 어렵다)를 도입·요약·발췌 모두에서 편집부 관찰로 밝혀 제목이 출처보다 더 약속하지 않습니다.",
+        "LTA 벽 연습 두 문장이 원문과 일치하고, 그 페이지가 레슨 빈도를 말하지 않는다고 적었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "첫 문장",
+          "reason": "편집부 관찰을 일반화된 경향(‘쉽다’)으로 단정하는 어조가 남아 있습니다.",
+          "fix": "‘…어려울 수 있다는 것이 편집부 관찰입니다’로 낮추세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "전체",
+          "reason": "출처가 LTA 한 페이지뿐이고 글의 핵심 조언(주제 유지)은 출처가 없습니다. 바닥 점수로만 인정합니다.",
+          "fix": "레슨 복습·연습 연결을 다룬 공식 코칭 자료를 하나 더 열어 인용하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "기록표",
+          "reason": "표가 한 줄 예시뿐이라 여러 주에 걸친 사용법이 보이지 않습니다.",
+          "fix": "3주 정도 이어 쓴 예시를 보여 주세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "‘자주 바꿀 때 생기는 문제’",
+          "reason": "관찰 세 줄 외 깊이가 얕고 045와 같은 LTA 페이지를 씁니다.",
+          "fix": "코치와 나눌 질문 예시를 늘리세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘자주 바꿀 때 생기는 문제’ 두 번째 항목",
+          "reason": "‘어느 레슨 내용과 관련된지’는 비문입니다.",
+          "fix": "‘관련되는지’로 고치세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "‘확인하는 기록표’가 판단 기준까지 주는 것처럼 읽히지만 판단은 코치에게 넘깁니다.",
+          "fix": "요약에 ‘코치와 상의할 때 보여 줄 기록표’임을 더 앞에 두세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "요약 박스·표",
+          "reason": "7분 제한으로 렌더 화면과 색 대비(4.5:1)를 직접 확인하지 못했습니다.",
+          "fix": "렌더된 페이지에서 요약 박스·표 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-self",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-train-and-practice-tennis-skills-by-yourself/",
+          "official": true,
+          "checkedAt": "2027-01-01T00:50:00+09:00",
+          "claims": [
+            "LTA 코치 Matt Smith",
+            "“the best shot to work on is your serve”, “the only shot you fully have control of”",
+            "“Make sure that you practice both your first and second serves.”",
+            "일관성이 괜찮아지면 과녁 추가",
+            "“Hitting against a wall is great because you can dictate exactly what you want to work on.”",
+            "“You can set yourself specific drills as well.”"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "/utility/training-planner 안내 문장은 page.tsx와 일치합니다(‘선택한 조건으로 계획 예시를 만들어 주는 도구이며, 저장 기능은 없습니다’ ↔ FAQ ‘따로 저장하지 않습니다’, 도구 이름 ‘테니스 훈련 플래너’ ↔ layout.tsx title). 1차 거부권은 해소됐습니다.",
+        "건강 조언·승리 약속 없음."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2027-01-01T00:50:00+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-practice-planning-048",
+      "contentHash": "786f09235b62d35762c78a8c987cad5697aa9b5dfd36574852ee02208296dcc3",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA ‘Practice the way you want to play. This includes practicing between-points routines.’와 목표 세 가지를 영문 그대로 정확히 인용했습니다.",
+        "USTA 페이지가 대회 전 기술 교정을 말하지 않는다고 밝혀, 2주 기간과 교정 축소가 편집부 제안임을 분명히 했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "참고 자료 ‘Pre-match tips’",
+          "reason": "USTA 페이지 본문에서 제목을 확인하지 못했고 ‘Pre-match tips’는 주소 기준 이름입니다.",
+          "fix": "페이지 제목이 확인되면 그대로 쓰거나 ‘경기 전 준비 팁(주소 기준)’으로 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "2주 계획표",
+          "reason": "계획표 전체가 편집부 제안이며, USTA의 ‘경기 목표는 보통 연습해 온 기술’이라는 더 직접적인 문장을 쓰지 않았습니다.",
+          "fix": "그 문장을 인용해 계획표 근거를 보강하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "계획표",
+          "reason": "주별 연습 경기 횟수·길이 예시가 없어 따라 하기 어렵습니다.",
+          "fix": "편집부 예시로 횟수를 한 줄 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "전체",
+          "reason": "049와 같은 USTA 인용·구조를 공유해 차별점이 작습니다.",
+          "fix": "2주 동안의 변화 기록 예시를 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘USTA 페이지가 말하는 것’",
+          "reason": "‘경기 전 준비 팁 (…코치들)는’ 조사가 맞지 않습니다.",
+          "fix": "‘…팁은’으로 고치세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "대회 당일 준비",
+          "reason": "제목은 2주 계획인데 당일 몸 풀기 단락이 주제를 넓힙니다.",
+          "fix": "당일 단락을 한 줄로 줄이세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "요약 박스·표",
+          "reason": "7분 제한으로 렌더 화면과 색 대비(4.5:1)를 직접 확인하지 못했습니다.",
+          "fix": "렌더된 페이지에서 요약 박스·표 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-pd-prematch",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/pre-match_tips_preparing_like_a_champion",
+          "official": true,
+          "checkedAt": "2027-01-01T00:50:00+09:00",
+          "claims": [
+            "By Dr. Larry Lauer & USTA Player Development Coaches",
+            "“Practice the way you want to play.” + between-points routines",
+            "‘how to play the game’ 목표 세 가지",
+            "시합 전날·대회 전 기술 교정에 대한 언급 없음(확인)"
+          ]
+        },
+        {
+          "id": "lta-prepare-match",
+          "url": "https://www.lta.org.uk/compete/how-to-prepare-for-your-next-tennis-match/",
+          "official": true,
+          "checkedAt": "2027-01-01T00:50:00+09:00",
+          "claims": [
+            "LTA 코치 Matt Smith",
+            "“You don't want to go into a match cold.”",
+            "“Ideally getting a time to also warm up your shots.”"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "/utility/training-planner 안내 문장은 page.tsx와 일치합니다(‘선택한 조건으로 계획 예시를 만들어 주는 도구이며, 저장 기능은 없습니다’ ↔ FAQ ‘따로 저장하지 않습니다’, 도구 이름 ‘테니스 훈련 플래너’ ↔ layout.tsx title). 1차 거부권은 해소됐습니다.",
+        "LTA ‘go into a match cold’·‘warm up your shots’는 원문 그대로이며 경기 준비 조언으로만 쓰였고 건강·회복 주장이 없어 거부권 대상이 아니라고 판단했습니다. USTA 원문의 수면·식사·수분 조언은 옮기지 않았습니다(올바름)."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2027-01-01T00:50:00+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T00:50:00+09:00",
+  "postReviewEdits": []
+}

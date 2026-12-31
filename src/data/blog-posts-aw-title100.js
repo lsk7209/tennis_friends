@@ -1500,158 +1500,90 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-practice-planning-045",
     "slug": "tf-title100-practice-planning-045",
-    "tags": [
-      "동안 서브만",
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "고치려면",
-      "무엇을"
-    ],
+    "tags": ["서브 연습", "훈련 계획", "혼자 연습", "연습일지", "동호회 테니스"],
     "title": "한 달 동안 서브만 고치려면 무엇을 줄여야 할까",
-    "subtitle": "동안 서브만 감각이 흔들릴 때 레슨 복습부터 훈련 루틴까지 좁히는 방법",
-    "mainKeyword": "동안 서브만",
-    "relatedKeywords": [
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "고치려면",
-      "무엇을",
-      "줄여야"
-    ],
+    "subtitle": "서브 집중 한 달, 줄일 연습과 남길 연습을 표로 정리",
+    "mainKeyword": "서브만 연습하는 한 달",
+    "relatedKeywords": ["서브 토스", "첫 서브 두 번째 서브", "서브 과녁 연습", "연습 줄이기", "연습 기록표"],
     "accentColors": [
       "#7c3aed",
       "#f5f3ff"
     ],
-    "excerpt": "동안 서브만 기준으로 레슨 복습, 훈련 루틴, 연습일지를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "한 달 동안 서브에 집중할 때 줄일 연습과 남길 연습, 주별 기록 방법을 정리했습니다. 토스와 혼자 하는 서브 연습 조언은 USTA·LTA 코칭 페이지 기준입니다.",
     "badge": "예약 훈련",
     "category": "훈련 가이드",
     "date": "2026-08-04",
     "scheduledAt": "2026-08-04T13:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300"
+    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    "updatedAt": "2027-01-01T00:40:31+09:00"
   },
   {
     "id": "tf-title100-practice-planning-046",
     "slug": "tf-title100-practice-planning-046",
-    "tags": [
-      "초보가 랠리",
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "길이를",
-      "늘릴"
-    ],
+    "tags": ["랠리 연습", "초보 테니스", "훈련 계획", "연습일지", "동호회 테니스"],
     "title": "초보가 랠리 길이를 늘릴 때 강도를 낮추는 기준",
-    "subtitle": "초보가 랠리 상위 노출을 노린 검색 의도형 정리: 레슨 복습와 훈련 루틴",
-    "mainKeyword": "초보가 랠리",
-    "relatedKeywords": [
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "길이를",
-      "늘릴",
-      "강도를"
-    ],
+    "subtitle": "짧은 코트, 넘기는 높이, 랠리 수 세기로 단계를 나누는 법",
+    "mainKeyword": "초보 랠리 늘리기",
+    "relatedKeywords": ["짧은 코트 랠리", "네트 여유 높이", "랠리 수 세기", "일관성 드릴", "강도 낮추기"],
     "accentColors": [
       "#ea580c",
       "#fff7ed"
     ],
-    "excerpt": "초보가 랠리 기준으로 레슨 복습, 훈련 루틴, 연습일지를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "초보가 랠리를 늘릴 때 힘 대신 코트 크기와 네트 위 높이를 조절하는 단계표입니다. 짧은 코트와 네트 여유 높이 조언은 LTA 코칭 페이지 기준입니다.",
     "badge": "예약 훈련",
     "category": "훈련 가이드",
     "date": "2026-08-04",
     "scheduledAt": "2026-08-04T18:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300"
+    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    "updatedAt": "2027-01-01T00:40:31+09:00"
   },
   {
     "id": "tf-title100-practice-planning-047",
     "slug": "tf-title100-practice-planning-047",
-    "tags": [
-      "중급자가 레슨",
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "주제를",
-      "자주"
-    ],
-    "title": "중급자가 레슨 주제를 자주 바꾸면 생기는 문제",
-    "subtitle": "중급자가 레슨을 오늘 코트에서 확인하는 법, 레슨 복습와 훈련 루틴 중심",
-    "mainKeyword": "중급자가 레슨",
-    "relatedKeywords": [
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "주제를",
-      "자주",
-      "바꾸면"
-    ],
+    "tags": ["레슨 복습", "중급 테니스", "혼자 연습", "연습일지", "동호회 테니스"],
+    "title": "중급자 레슨 주제, 이어 갈지 바꿀지 확인하는 기록표",
+    "subtitle": "한 주제를 이어 가며 적는 편집부 기록표와 코치에게 묻는 법",
+    "mainKeyword": "레슨 주제 자주 바꾸기",
+    "relatedKeywords": ["레슨 기록표", "벽 연습", "레슨 사이 연습", "코치에게 질문", "주제 유지"],
     "accentColors": [
       "#be123c",
       "#fff1f2"
     ],
-    "excerpt": "중급자가 레슨 기준으로 레슨 복습, 훈련 루틴, 연습일지를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "레슨 주제를 이어 갈지 바꿀지 코치와 정할 때 쓰는 편집부 기록표입니다. 주제를 자주 바꾸면 무엇이 나아졌는지 확인하기 어려워지기 쉽다는 것은 편집부 관찰이고, 레슨 사이 혼자 연습 조언은 LTA 코칭 페이지 기준입니다.",
     "badge": "예약 훈련",
     "category": "훈련 가이드",
     "date": "2026-08-04",
     "scheduledAt": "2026-08-04T23:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300"
+    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    "updatedAt": "2027-01-01T00:40:31+09:00"
   },
   {
     "id": "tf-title100-practice-planning-048",
     "slug": "tf-title100-practice-planning-048",
-    "tags": [
-      "대회 2주",
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "전에는",
-      "기술"
-    ],
-    "title": "대회 2주 전에는 기술 교정보다 경기 루틴을 고정해야 한다",
-    "subtitle": "대회 2주 개선을 위한 레슨 복습 기준, 훈련 루틴까지 무리 없이 적용",
-    "mainKeyword": "대회 2주",
-    "relatedKeywords": [
-      "테니스 연습",
-      "레슨 복습",
-      "훈련 루틴",
-      "연습일지",
-      "경기 복기",
-      "전에는",
-      "기술",
-      "교정보다"
-    ],
+    "tags": ["대회 준비", "경기 루틴", "훈련 계획", "연습일지", "동호회 테니스"],
+    "title": "대회 2주 전 경기 루틴 연습 계획 예시",
+    "subtitle": "경기 목표 세 가지와 포인트 사이 루틴을 2주 동안 연습하는 계획표",
+    "mainKeyword": "대회 2주 전 준비",
+    "relatedKeywords": ["포인트 사이 루틴", "경기 목표 세 가지", "연습 경기", "대회 당일 준비", "루틴 기록"],
     "accentColors": [
       "#4d7c0f",
       "#f7fee7"
     ],
-    "excerpt": "대회 2주 기준으로 레슨 복습, 훈련 루틴, 연습일지를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "대회 2주 전에 경기 목표와 포인트 사이 루틴을 연습해 보는 편집부 계획 예시입니다. 포인트 사이 루틴 연습 조언은 USTA Player Development 페이지에서 가져왔고, 2주 기간과 기술 교정을 줄이자는 판단은 편집부 제안입니다.",
     "badge": "예약 훈련",
     "category": "훈련 가이드",
     "date": "2026-08-05",
     "scheduledAt": "2026-08-05T04:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300"
+    "categoryColor": "bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-300",
+    "updatedAt": "2027-01-01T00:40:31+09:00"
   },
   {
     "id": "tf-title100-practice-planning-049",
