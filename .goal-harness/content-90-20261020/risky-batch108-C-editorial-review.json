@@ -1,0 +1,196 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-31T20:58:10+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch 2026-12-31 KST: USTA 'Tennis strategy: Returning first and second serves' (no stored-copy note, treated as live; no byline, 2021-10-06); USTA 'Improve your game: The drop volley' (stored copy retrieved 2026-12-27 04:48 UTC; Lizanne Jinkerts). Tool returned summaries and short quotes, not full verbatim text. No internal links in either body. Not verified (5-minute limit): rendered HTML and contrast.",
+  "scope": "/blog/tf-title100-match-strategy-060; /blog/tf-title100-match-strategy-061",
+  "items": [
+    {
+      "route": "/blog/tf-title100-match-strategy-060",
+      "contentHash": "f2f031d717aba79cac96701fa7d913b6ec9bc1acf0494dbb1047c750c62ad9bc",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 8,
+        "accessibility": 4
+      },
+      "total": 90,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 인용 세 문장(첫 서브 확률 높은 리턴, 몸쪽·T는 코트 가운데, 세컨드 서브 'Take a step in')이 원문과 글자 그대로 일치하고, 작성자 표기 없음·2021년 10월 6일 게시도 원문과 맞습니다.",
+        "'첫 서브 때 물러서라는 문장이 없다'는 설명이 원문과 맞고, 키 큰 상대를 다루지 않는다는 한계를 본문·FAQ에서 밝혔습니다.",
+        "확인 순서·기록표·예시를 편집부 제안으로 표시하고 승리·실력 향상을 보장하지 않는다고 적었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "USTA 페이지가 말하는 리턴 원칙",
+          "reason": "조회 도구가 요약과 짧은 인용만 돌려줘 원문 전체를 글자 단위로 대조하지 못했습니다(저장본 표시 없음, 실시간 조회로 간주).",
+          "fix": "원문 전문을 다시 열어 인용 세 문장 주변 맥락을 한 번 더 대조하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "제목의 핵심 질문(키 큰 상대 서브에 물러설지)을 직접 다루는 공식 자료는 없고, 그 부분은 편집부 제안으로만 남아 있습니다(한계는 솔직히 밝힘).",
+          "fix": "리턴 위치(뒤로 물러서기)를 직접 다루는 USTA·LTA 공식 코칭 페이지가 있으면 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "USTA 페이지가 말하는 리턴 원칙·경기 중 확인 순서",
+          "reason": "원문의 '바깥(wide) 서브는 크로스코트로'와 세컨드 서브 때 '깊이와 회전으로 공격적으로'는 옮기지 않아, 기록표의 '바깥' 칸에 대응하는 리턴 기준이 비어 있습니다.",
+          "fix": "원문 문장 'High percentage shots are hit crosscourt on your return when a serve comes in wide.'를 인용하고 확인 순서에 바깥 서브 항목을 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "키 큰 상대라는 제목 요소에 대한 내용이 '공식 자료가 다루지 않는다'에 그쳐 주제 고유의 깊이가 얕습니다.",
+          "fix": "키 큰 상대 서브에서 기록할 항목(바운드 높이 등)을 편집부 관찰로 표시해 한두 줄 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "요약·결론 문단",
+          "reason": "'편집부 제안', '확인한 USTA 페이지'가 반복돼 읽기가 다소 딱딱합니다.",
+          "fix": "반복 표현을 줄이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 2,
+          "location": "제목·FAQ '뒤로 물러서야 하나요?'",
+          "reason": "제목은 물러설지를 묻지만 답은 '공식 조언 없음, 기록으로 비교'뿐이라 판단 기준은 제시하지 않습니다.",
+          "fix": "비교 결과를 어떻게 읽을지(몇 게임 기준, 어떤 결과면 유지) 편집부 제안으로 한 줄 덧붙이세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "기록표·요약 박스",
+          "reason": "렌더링 화면과 색 대비(4.5:1)를 시간 제한으로 확인하지 못했습니다.",
+          "fix": "렌더링 페이지에서 표와 요약 박스 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-returning-serves",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-strategy--returning-first-and-second-serves.html",
+          "official": true,
+          "checkedAt": "2026-12-31T20:58:10+09:00",
+          "claims": [
+            "첫 서브는 확률 높은 리턴",
+            "몸쪽·T 서브는 코트 가운데로",
+            "세컨드 서브는 Take a step in",
+            "첫 서브 때 물러서라는 문장 없음, 키 큰 서버 언급 없음",
+            "작성자 표기 없음, 2021-10-06 게시"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "1차 리뷰의 출처 없음 문제는 해결됨. 내부 링크 없음. 건강 문장 없음. 승리·향상 약속 없음(보장하지 않는다고 명시). 총점 90으로 경계선 통과이며, 사용성·깊이·출처가 하한에 걸려 있음."
+      ],
+      "reviewedAt": "2026-12-31T20:58:10+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-match-strategy-061",
+      "contentHash": "8163e453775255ad31dc3ddcd308d1bcdb80a57c35f9406951c0111a5e96ea73",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 8,
+        "accessibility": 4
+      },
+      "total": 90,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "두 인용 블록이 USTA 원문(높고 깊은 어프로치, 'split-step as you approach the net', 네트와의 거리)과 일치합니다.",
+        "1차 리뷰의 시점 오류(드롭 뒤 스플릿 스텝)를 고쳐, 스플릿 스텝은 다가가는 중의 동작이고 친 뒤 동작은 페이지에 없다고 정확히 적었습니다.",
+        "제목을 드롭 발리로 맞추고 베이스라인 드롭샷은 범위 밖이라고 밝혀 용어 혼동이 사라졌습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "USTA 페이지가 말하는 조건",
+          "reason": "원문은 저장본(2026-12-27 04:48 UTC)으로만 열렸고, 원문의 'tennis professional at the USTA National Campus'를 '코치'로 옮겼습니다.",
+          "fix": "직함을 'USTA National Campus 테니스 프로'로 바꾸고 실시간 페이지로 재확인하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "제목의 '발 빠른 상대' 요소를 뒷받침하는 공식 자료가 없습니다(한계는 FAQ에서 밝힘). 출처도 저장본으로만 확인됐습니다.",
+          "fix": "발 빠른 상대를 상대로 한 네트 플레이를 다루는 공식 코칭 자료가 있으면 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "경기 중 확인 순서 4단계",
+          "reason": "조건이 갖춰지지 않았을 때 '다른 선택'이 무엇인지 예시가 없어 실전 적용이 막연합니다.",
+          "fix": "편집부 제안으로 대안 예시(깊은 발리 등)를 한 줄 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "기록을 읽을 때 주의할 점",
+          "reason": "발 빠른 상대에 대한 내용이 두 문장뿐입니다.",
+          "fix": "발 빠른 상대일 때 따로 적을 항목을 편집부 제안으로 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "요약·FAQ",
+          "reason": "같은 USTA 조건 설명이 요약·본문·FAQ 1·2번에 거의 같은 문장으로 반복됩니다.",
+          "fix": "FAQ 1번을 줄이고 반복을 정리하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 2,
+          "location": "제목·FAQ 3번",
+          "reason": "제목은 '발 빠른 상대에게' 쓰기 전 조건을 약속하지만, 그 상대에 특화된 조건은 출처가 없어 일반 드롭 발리 조건으로 답합니다.",
+          "fix": "제목에서 '발 빠른 상대'를 빼거나 해당 내용을 보강하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "기록표·인용 블록",
+          "reason": "렌더링 화면과 색 대비(4.5:1)를 시간 제한으로 확인하지 못했습니다.",
+          "fix": "렌더링 페이지에서 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-drop-volley",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-a-successful-drop-volley.html",
+          "official": true,
+          "checkedAt": "2026-12-31T20:58:10+09:00",
+          "claims": [
+            "높고 깊은 어프로치로 상대를 베이스라인 뒤로",
+            "네트로 다가가는 중 스플릿 스텝",
+            "나-네트 거리 줄이고 상대-네트 거리 늘리기",
+            "친 뒤 동작과 발 빠른 상대는 다루지 않음",
+            "작성자 Lizanne Jinkerts(USTA National Campus 테니스 프로)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "1차 리뷰 비토(스플릿 스텝 시점 뒤바뀜) 해소 확인. 내부 링크 없음. 건강 문장 없음. 승리·향상 약속 없음. 출처는 저장본(2026-12-27 04:48 UTC)으로만 열림. 총점 90 경계선 통과.",
+        "통합 담당: 검수 지적대로 Jinkerts 직함을 원문(tennis professional at the USTA National Campus)에 맞춰 '코치'에서 '테니스 프로'로만 고침."
+      ],
+      "reviewedAt": "2026-12-31T20:58:10+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-31T20:58:10+09:00",
+  "postReviewEdits": []
+}
