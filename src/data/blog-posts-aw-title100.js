@@ -329,41 +329,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-match-strategy-010",
     "slug": "tf-title100-match-strategy-010",
-    "tags": [
-      "브레이크 포인트에서",
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "안전하게",
-      "치는"
-    ],
-    "title": "브레이크 포인트에서 안전하게 치는 코스는 따로 있다",
-    "subtitle": "브레이크 포인트에서 상위 노출을 노린 검색 의도형 정리: 브레이크 포인트와 타이브레이크",
-    "mainKeyword": "브레이크 포인트에서",
-    "relatedKeywords": [
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "안전하게",
-      "치는",
-      "코스는"
-    ],
+    "tags": ["브레이크 포인트", "경기 운영", "코스 선택", "점수 규칙", "편집부 제안"],
+    "title": "브레이크 포인트에서 코스를 고르는 기준 정리",
+    "subtitle": "안전한 코스는 정해진 답이 아니라 미리 정해 둔 자기 기준이라는 편집부 제안",
+    "mainKeyword": "브레이크 포인트",
+    "relatedKeywords": ["리시브 게임", "듀스", "어드밴티지", "노애드", "경기 기록"],
     "accentColors": [
       "#ea580c",
       "#fff7ed"
     ],
-    "excerpt": "브레이크 포인트에서 기준으로 브레이크 포인트, 타이브레이크, 상대 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "브레이크 포인트가 규칙상 어떤 점수인지(ITF 2026 규칙)와, 그 순간 쓸 코스를 미리 정해 두는 방법을 편집부 제안으로 정리했습니다.",
     "badge": "예약 경기",
     "category": "경기 운영",
     "date": "2026-07-28",
     "scheduledAt": "2026-07-28T06:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300"
+    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
+    "updatedAt": "2026-12-31T20:42:09+09:00"
   },
   {
     "id": "tf-title100-match-strategy-011",

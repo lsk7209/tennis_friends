@@ -1,0 +1,98 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-31T20:43:41+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch 2026-12-31 KST on the ITF 2026 Rules of Tennis PDF - stored copy (retrieved 2026-12-30 21:13 UTC), not live: Rule 5(a) standard game scoring (deuce, advantage, two consecutive points after deuce), Rule 29(a) 25/90/120 s with no rest after the first game of each set and during a tie-break and ITF-approval extension of the 90 s and 120 s, Appendix VI No-Ad (deuce -> deciding point, receiver(s) choose right/left half, doubles receiving team cannot switch positions, mixed doubles same gender as server receives) - the fetch reported Appendix VI on page 26. Not verified (5-minute limit): live PDF, printed vs PDF page numbering of '27쪽', rendered HTML and colour contrast.",
+  "scope": "/blog/tf-title100-match-strategy-010",
+  "items": [
+    {
+      "route": "/blog/tf-title100-match-strategy-010",
+      "contentHash": "3473f0cb425fa3d585b7d0f4bfae563eeb55d4e0129148a07bfbf48e2cef487a",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 거부 사유였던 FAQ 3이 '양쪽이 세 포인트씩 딴 40-40(듀스)에서 결정 포인트'로 고쳐져 부록 VI과 맞습니다.",
+        "표 노애드 행에 리시버 선택, 복식 자리 교대 금지, 혼합복식 같은 성별 리시브 조건이 모두 들어갔습니다.",
+        "제29조(a)를 25·90·120초와 함께 세트 첫 게임 뒤·타이브레이크 중 휴식 없음, ITF 승인 연장 조건까지 빠짐없이 적었습니다.",
+        "제5조(a) 듀스·어드밴티지·듀스 뒤 두 포인트 연속 조건이 규칙 본문과 일치합니다.",
+        "브레이크 포인트가 규칙 용어가 아님을 밝히고, 모두에게 맞는 안전 코스 근거가 없다고 적으며 승률·실력 향상을 약속하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "페이지 전체 규칙 서술",
+          "reason": "규칙 서술은 모두 맞지만 이번 검토는 ITF PDF 저장본(2026-12-30 21:13 UTC)으로만 확인했고 실시간 원문은 열지 못했습니다.",
+          "fix": "게시 전 실시간 ITF 2026 PDF에서 제5조(a)·제29조(a)·부록 VI 문구를 한 번 더 대조하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료 '부록 VI 노애드(27쪽)'",
+          "reason": "저장본 확인 결과 부록 VI 노애드가 26쪽으로 나왔습니다. 인쇄 쪽 번호와 PDF 쪽 번호 차이일 수 있으나 확인하지 못해 쪽 번호가 맞는지 불확실합니다.",
+          "fix": "PDF에서 노애드 문단이 실린 인쇄 쪽 번호를 확인해 고치거나, 쪽 번호를 빼고 조항 이름만 남기세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "나만의 안전 코스를 찾는 기록",
+          "reason": "기록 항목(코스·결과·실수 여부)은 있지만 기록을 어떻게 읽어 코스를 고르는지 예시가 여전히 없습니다.",
+          "fix": "기록 예시 한 줄(예: 크로스 5번 중 실수 1번)과 그 기록으로 코스를 고르는 방법을 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "리시브할 때와 서브할 때",
+          "reason": "리시버·서버를 나눠 기록하라고만 하고 두 경우에 고를 수 있는 샷의 차이는 설명하지 않습니다. 같은 문단의 제29조 시간 규정은 이 소제목과 직접 관련이 적습니다.",
+          "fix": "리시버일 때와 서버일 때 고를 수 있는 선택을 한 문장씩 적고, 제29조 문단은 별도 소제목(포인트 사이 시간)으로 옮기세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목 대비 본문, 한눈에 보는 기준 표",
+          "reason": "제목은 '코스를 고르는 기준'인데 표의 기준이 '실수가 가장 적은 코스' 하나로 반복되고 리시버·서버 구분이 없습니다.",
+          "fix": "표에 서버가 막아야 할 브레이크 포인트 행을 추가하거나 리시버·서버별 기준을 나눠 넣으세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "페이지 전체(렌더링)",
+          "reason": "표에 caption과 scope가 있으나 5분 제한으로 렌더링된 화면의 색 대비(4.5:1)를 직접 확인하지 못했습니다.",
+          "fix": "렌더링 화면에서 요약 상자·표 머리글의 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T20:43:41+09:00",
+          "claims": [
+            "제5조(a) 일반 게임 점수·듀스·어드밴티지·듀스 뒤 두 포인트 연속",
+            "제29조(a) 25/90/120초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없음, ITF 승인 연장",
+            "부록 VI 노애드 40-40 결정 포인트, 리시버 쪽 선택, 복식 자리 교대 금지, 혼합복식 같은 성별 리시브"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "본문의 '013편 참고'는 링크가 아닌 글자라서 내부 링크 오류는 없습니다. 013편 본문은 같은 파일에 있습니다.",
+        "저장본 기준 확인이며 live PDF는 열지 않았습니다.",
+        "통합 담당: 검수 뒤 확인되지 않은 부록 VI 쪽수 표기 '(27쪽)'만 삭제함(내용 변경 없음)."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2026-12-31T20:43:41+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-31T20:43:41+09:00",
+  "postReviewEdits": []
+}

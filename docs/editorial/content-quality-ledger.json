@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:39:06.422Z",
+  "updatedAt": "2026-12-31T11:44:48.241Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -104262,9 +104262,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 107 fix author 2 (executor); Risky batch 107 fix authors (executor)",
+      "readerQuestion": "브레이크 포인트에서는 어떤 기준으로 코스를 고르면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "eaabf22caa54c856209c5186a7a8e2c31fd6b31a615e179d2a249ff65c9342f5",
@@ -104274,18 +104274,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "703abef903629080f119af9fc11ef1fcdcce88555dd0d134844a436d6ade746a",
-        "scores": {},
-        "score": null,
+        "contentHash": "3473f0cb425fa3d585b7d0f4bfae563eeb55d4e0129148a07bfbf48e2cef487a",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T20:43:41+09:00",
+          "claims": [
+            "제5조(a) 일반 게임 점수·듀스·어드밴티지·듀스 뒤 두 포인트 연속",
+            "제29조(a) 25/90/120초, 세트 첫 게임 뒤·타이브레이크 중 휴식 없음, ITF 승인 연장",
+            "부록 VI 노애드 40-40 결정 포인트, 리시버 쪽 선택, 복식 자리 교대 금지, 혼합복식 같은 성별 리시브"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-D-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:43:41+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-D-editorial-review.json",
+        "contentHash": "3473f0cb425fa3d585b7d0f4bfae563eeb55d4e0129148a07bfbf48e2cef487a"
       },
       "checks": [],
       "deployment": {
@@ -104299,7 +104319,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
