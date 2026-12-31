@@ -1,0 +1,368 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T00:39:01+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch 2026-12-31 KST: USTA 'Four tips to turn losses into lessons' (stored copy, retrieved 2026-10-30; Haley Fuller, 2024-05-03); USTA Player Development 'Habits for Tennis Success' by Dr. Larry Lauer (stored copy, date unknown); LTA 'Fun tennis games that aren't just matches' (live, Matt Smith); USTA Texas 'Ask a coach: Competing with a new doubles partner' (live; Kat Kaliski, 2024-11-24, Brandi Bratek); LTA 'Essential doubles tactics & hand signals' (stored copy, retrieved 2026-12-27; Matt Smith). Every quote checked verbatim by targeted query; three quotes end with an inserted full stop where the original sentence continues (deducted). No internal links in the five bodies. No rule/health statements found, so ITF PDF not needed. Not verified (7-minute limit): rendered HTML, colour contrast, metadata fields beyond title/subtitle/excerpt.",
+  "scope": "/blog/tf-title100-practice-planning-051; /blog/tf-title100-practice-planning-052; /blog/tf-title100-practice-planning-053; /blog/tf-title100-doubles-019",
+  "items": [
+    {
+      "route": "/blog/tf-title100-practice-planning-051",
+      "contentHash": "187a351011a5c97b38b139ee6100d5199bb4eb5e8b21f270b12ffbebcd22c919",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "실수 직후 반복할지 멈출지를 '원인을 한 가지로 짐작할 수 있는가'라는 한 기준과 네 줄 판단표로 정리해 바로 쓸 수 있습니다.",
+        "LTA 'keep trying' 문장이 특정 게임(Level up) 설명임을 본문·FAQ에서 두 번 밝혀 원문을 일반 규칙으로 부풀리지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "LTA 인용 'If you make a mistake or don't achieve a level, just keep trying until you do.'",
+          "reason": "원문은 '... until you do – there's no need to go back to the start!'로 이어지는데 마침표로 끊어 인용 부호 안에 넣었습니다. 뜻은 유지되나 정확한 인용이 아닙니다.",
+          "fix": "'… until you do'로 끝을 줄임표 처리하거나 뒷부분까지 인용하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "실수 직후 판단표 전체",
+          "reason": "핵심 기준(원인 짐작 시 한 가지만 바꿔 반복, 모르면 멈추고 묻기)을 뒷받침하는 출처가 없습니다. LTA 문장은 게임 규칙, Lauer 글은 실수를 직접 다루지 않습니다.",
+          "fix": "실수 뒤 연습 조정을 다룬 공식 코칭 자료를 근거로 더하거나, 표가 출처 없는 편집부 기준임을 표 위에서 한 번 더 밝히세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "판단표 '같은 실수가 이어짐'",
+          "reason": "'이어짐'의 기준(몇 번)이 없어 실제 적용이 모호합니다.",
+          "fix": "예: '같은 실수 세 번 연속' 같은 편집부 예시 기준을 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "'자책 대신 장면 적기'",
+          "reason": "Lauer 자책 인용이 050과 같은 문장이고, 원인 짐작 예가 '준비가 늦었다' 하나뿐입니다.",
+          "fix": "원인 예를 두세 가지(타점·발 위치·공 배급) 더하고 050과 다른 근거를 쓰세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "요약 '바로 다시 칩니다'",
+          "reason": "단정형 문장이 편집부 제안이라는 표시보다 먼저 나옵니다.",
+          "fix": "'…다시 쳐 보기를 제안합니다'처럼 제안형으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목 '반복해도 되는 상황'",
+          "reason": "제목은 '상황'을 묻지만 본문 판단 기준은 원인 짐작 여부 하나뿐이라 상황 목록으로는 얇습니다.",
+          "fix": "표의 상황 행을 제목 문장과 맞게 소제목으로 짧게 풀어 주세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "본문 표·인용문",
+          "reason": "렌더된 HTML과 색 대비를 시간 제한(7분) 안에 직접 확인하지 못했습니다(표에 caption·scope는 있음).",
+          "fix": "렌더 화면에서 표 대비(4.5:1)와 모바일 가로 스크롤을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-games",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/fun-tennis-games-that-arent-just-matches/",
+          "official": true,
+          "checkedAt": "2027-01-01T00:39:01+09:00",
+          "claims": [
+            "'The best thing about this game is that you set the goal'",
+            "'If you make a mistake or don’t achieve a level, just keep trying until you do – there’s no need to go back to the start!'",
+            "LTA expert coach Matt Smith"
+          ]
+        },
+        {
+          "id": "usta-lauer",
+          "url": "https://www.playerdevelopment.usta.com/About-USTA/Player-Development/habits_for_tennis_success_enhance_self-awareness_and_learning_/ (stored copy)",
+          "official": true,
+          "checkedAt": "2027-01-01T00:39:01+09:00",
+          "claims": [
+            "'Hiding from the truth ... are not productive.'"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "건강 문장·규칙 진술·향상 약속 없음. 경기 중 샷 선택은 다루지 않는다고 밝힘. 내부 링크 없음. 원문은 곡선 아포스트로피 사용(표기 차이는 감점 안 함)."
+      ],
+      "reviewedAt": "2027-01-01T00:39:01+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-practice-planning-052",
+      "contentHash": "5f72140fdd5f966ef5580691cf54f191c4f3ccce1873386fdcec636de666fac4",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "입문 쪽·숙련 쪽 과제를 같은 연습 안에서 나눈 표가 제목 질문(둘 다 얻는 배분)에 직접 답합니다.",
+        "LTA 인용 세 문장('you set the goal – so you can decide…', 'Both rallies are cooperative and continue until there is a mistake', 'Suitable for intermediate to advanced players.')이 원문과 일치하고, 일부 게임이 중급 이상용임을 숨기지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "연습 배분표 전체",
+          "reason": "실력 차이별 과제 배분이라는 핵심 조언에 출처가 없습니다(본문도 인정). LTA는 목표 설정·협력 랠리만 뒷받침합니다.",
+          "fix": "레벨이 다른 선수끼리 연습을 다룬 공식 자료(LTA·USTA 코칭 페이지)를 찾아 근거를 더하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "배분표 '마무리 점수 게임' 행",
+          "reason": "'핸디캡 조건을 스스로 정함'이 구체적 예가 없어 무엇을 하라는지 모호하고, '정한 랠리 뒤부터 점수'가 LTA 'Five and live'에서 온 것인지 밝히지 않았습니다.",
+          "fix": "핸디캡 예(예: 숙련 쪽은 정한 구역만 사용)와 Five and live 출처 연결을 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "LTA 인용 단락",
+          "reason": "'Both rallies are cooperative'는 중급용 Dingles 설명인데 어느 게임인지 밝히지 않아, 입문자 혼합 연습에 맞는지 판단할 근거가 얇습니다.",
+          "fix": "게임 이름(Level up·Dingles)과 LTA가 붙인 수준 표시를 함께 적으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "'함께 정하는 목표부터' 첫 문단",
+          "reason": "'한쪽은 지루하고 다른 쪽은 공을 거의 못 친다'는 단정이 관찰치고 강합니다.",
+          "fix": "'그렇게 되기 쉽다' 정도로 완화하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목 '둘 다 얻는'",
+          "reason": "제목이 양쪽 이득을 약속하나 숙련 쪽이 무엇을 얻는지 FAQ 한 줄 외 설명이 적습니다.",
+          "fix": "숙련 쪽 과제가 어떤 연습이 되는지 한 문단 더하세요(향상 약속 없이)."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "본문 표·인용문",
+          "reason": "렌더된 HTML과 색 대비를 시간 제한(7분) 안에 직접 확인하지 못했습니다(표에 caption·scope는 있음).",
+          "fix": "렌더 화면에서 표 대비(4.5:1)와 모바일 가로 스크롤을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-games",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/fun-tennis-games-that-arent-just-matches/",
+          "official": true,
+          "checkedAt": "2027-01-01T00:39:01+09:00",
+          "claims": [
+            "'you set the goal – so you can decide what is needed to complete each level'",
+            "'Both rallies are cooperative and continue until there is a mistake or one of the rallies breaks down'",
+            "'Suitable for intermediate to advanced players.'",
+            "LTA expert coach Matt Smith"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "건강 문장·규칙 진술·향상 약속 없음. 내부 링크 없음."
+      ],
+      "reviewedAt": "2027-01-01T00:39:01+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-practice-planning-053",
+      "contentHash": "e7f3c3a738f18eb0430964a77e3c872a3b63cff7b58bebd6b2af652b21a8716e",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "다섯 칸 양식과 구체 예시(듀스 리턴·백핸드 쪽 높은 세컨드 서브)가 있어 바로 따라 적을 수 있습니다.",
+        "영상과 글을 비교한 공식 조언이 없다고 정직하게 밝혔고, Lauer 'respectfully asks the coach to clarify', McHale 'write down a few things her coach told her to focus on' 인용이 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "상황 설명 양식 전체",
+          "reason": "양식과 '영상보다 먼저'라는 핵심 주장에 출처가 없습니다(본문 인정). McHale 인용은 경기 전 메모라 코치에게 질문하는 상황과는 다릅니다.",
+          "fix": "질문 전 상황 기록을 다룬 공식 코칭 자료를 더하거나, McHale 인용이 '경기 전 메모'임을 더 분명히 하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'보내기 전 확인'",
+          "reason": "영상과 함께 보낼 때 양식과 영상 시점을 어떻게 연결할지(몇 분 몇 초) 안내가 없습니다.",
+          "fix": "영상이 있을 때 시점 칸을 더하는 예를 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "'왜 상황을 먼저 적나요'",
+          "reason": "근거가 편집부 관찰 한 문장뿐이고, 다른 형제 글과 같은 Lauer·McHale 자료를 반복합니다.",
+          "fix": "코치 입장에서 무엇이 빠지면 답하기 어려운지 예를 한두 개 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "요약 '적어 보냅니다'",
+          "reason": "단정형이 제안 표시보다 앞섭니다.",
+          "fix": "제안형으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목 '영상보다 먼저'",
+          "reason": "제목은 순서를 권하지만 FAQ는 '영상 사용을 막지 않는다'고 해, 제목이 근거 이상으로 단정적입니다.",
+          "fix": "부제나 첫 문단에 '영상이 있든 없든'을 앞세우세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "본문 표·인용문",
+          "reason": "렌더된 HTML과 색 대비를 시간 제한(7분) 안에 직접 확인하지 못했습니다(표에 caption·scope는 있음).",
+          "fix": "렌더 화면에서 표 대비(4.5:1)와 모바일 가로 스크롤을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-lauer",
+          "url": "https://www.playerdevelopment.usta.com/About-USTA/Player-Development/habits_for_tennis_success_enhance_self-awareness_and_learning_/ (stored copy)",
+          "official": true,
+          "checkedAt": "2027-01-01T00:39:01+09:00",
+          "claims": [
+            "'If he or she does not understand what the coach is saying, he or she respectfully asks the coach to clarify.'",
+            "영상 언급 없음 확인"
+          ]
+        },
+        {
+          "id": "usta-mchale",
+          "url": "https://www.usta.com/en/home/stay-current/national/four-tips-to-turn-losses-into-lessons-from-christina-mchale-and-.html (stored copy, retrieved 2026-10-30)",
+          "official": true,
+          "checkedAt": "2027-01-01T00:39:01+09:00",
+          "claims": [
+            "'write down a few things her coach told her to focus on'",
+            "영상 언급 없음 확인"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "건강 문장·규칙 진술·향상 약속 없음. 내부 링크 없음."
+      ],
+      "reviewedAt": "2027-01-01T00:39:01+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-doubles-019",
+      "contentHash": "46253c357f5acdc1aaf77713db9c238222a20985047f910c2023701535cc9dcb",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "세 약속(강점·포인트 사이 대화·손 신호) 모두가 USTA Texas Bratek 인터뷰와 LTA 페이지 문장에 근거해 제목 질문에 정확히 답합니다.",
+        "LTA 손 신호 뜻(펼친 손=가로채기, 쥔 주먹=제자리)과 Matt Smith 표기가 원문과 맞고, 손 신호가 의무가 아니라고 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'경기 전에 말해 두는 이유' 인용 'These exchanges should occur before the match.'",
+          "reason": "원문은 '…before the match, but partners should also remind each other of these things as these situations arise in the match.'로 이어지는데 마침표로 끊어, 경기 중에도 상기하라는 뒷부분이 빠졌습니다. FAQ의 '…on the doubles court.'도 원문 '(i.e., …'를 마침표로 끊었습니다.",
+          "fix": "인용 끝을 줄임표로 처리하고 '경기 중에도 서로 상기하라'는 뒷부분을 번역에 더하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "약속 표 3행",
+          "reason": "LTA의 첫 신호(서브 방향 손가락 신호)는 빠지고 파트너 움직임 신호만 있어 표만으로 신호를 맞추기엔 부족합니다.",
+          "fix": "LTA가 설명한 '서브 전 보통 두 신호(서브 방향, 파트너 움직임)'를 한 줄로 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "'포인트 시작 때 한 문장'",
+          "reason": "Bratek의 리턴 계획(포핸드·백핸드별)·위치 조정(베이스라인으로 물러서기) 조언 등 원문에 있는 구체 내용을 쓰지 않아 깊이가 얇습니다.",
+          "fix": "Bratek의 위치 조정·실수 뒤 'It's okay' 같은 문장을 근거와 함께 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "표 2행 '눈 맞춤'",
+          "reason": "원문은 'words of encouragement, fist bumps, smiles, or creating a plan'이고 눈 맞춤은 없습니다(근거 칸이 USTA로 표시됨).",
+          "fix": "'격려 한마디·주먹 맞대기·미소'로 원문 예를 쓰거나 눈 맞춤은 편집부 예시로 표시하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "본문 표·인용문",
+          "reason": "렌더된 HTML과 색 대비를 시간 제한(7분) 안에 직접 확인하지 못했습니다(표에 caption·scope는 있음).",
+          "fix": "렌더 화면에서 표 대비(4.5:1)와 모바일 가로 스크롤을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-texas-bratek",
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "official": true,
+          "checkedAt": "2027-01-01T00:39:01+09:00",
+          "claims": [
+            "Kat Kaliski, 2024-11-24, Brandi Bratek",
+            "'If you feel nervous about returning or having to serve, tell your partner!'",
+            "'The simplest is to communicate what you are trying to do at the start of the point.'",
+            "'the biggest one is to connect in some way, shape, or form after every point.'",
+            "강점 대화는 경기 전(원문은 경기 중 상기도 포함)"
+          ]
+        },
+        {
+          "id": "lta-doubles",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/ (stored copy, retrieved 2026-12-27)",
+          "official": true,
+          "checkedAt": "2027-01-01T00:39:01+09:00",
+          "claims": [
+            "LTA expert tennis coach Matt Smith",
+            "'When you talk between points and even inbetween serves, there should be a goal.'",
+            "'It's good to have premeditated ideas of how you want the point to go.'",
+            "펼친 손=intercept, clenched fist=stay"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "건강 문장·규칙 진술·승리 약속 없음. 내부 링크 없음."
+      ],
+      "reviewedAt": "2027-01-01T00:39:01+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T00:39:01+09:00",
+  "postReviewEdits": []
+}

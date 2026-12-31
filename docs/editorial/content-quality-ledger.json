@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:00:13.614Z",
+  "updatedAt": "2026-12-31T15:43:03.513Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -102810,9 +102810,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 109 author B (executor); Risky batch 109 fix authors (executor)",
+      "readerQuestion": "처음 함께 치는 복식 파트너와 경기 전에 어떤 약속을 정해 두면 좋나요?",
       "differentiation": null,
       "before": {
         "contentHash": "199773c2142df030aea521871878f2908e155832a36c40c8880f50fc9d46c352",
@@ -102822,18 +102822,52 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "99e4eb34903929fd268ab23fc721990f2c1f3c446b14458d77ba47a5d1170082",
-        "scores": {},
-        "score": null,
+        "contentHash": "46253c357f5acdc1aaf77713db9c238222a20985047f910c2023701535cc9dcb",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/texas/ask-a-coach-brandi-bratek.html",
+          "checkedAt": "2027-01-01T00:39:01+09:00",
+          "claims": [
+            "Kat Kaliski, 2024-11-24, Brandi Bratek",
+            "'If you feel nervous about returning or having to serve, tell your partner!'",
+            "'The simplest is to communicate what you are trying to do at the start of the point.'",
+            "'the biggest one is to connect in some way, shape, or form after every point.'",
+            "강점 대화는 경기 전(원문은 경기 중 상기도 포함)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/ (stored copy, retrieved 2026-12-27)",
+          "checkedAt": "2027-01-01T00:39:01+09:00",
+          "claims": [
+            "LTA expert tennis coach Matt Smith",
+            "'When you talk between points and even inbetween serves, there should be a goal.'",
+            "'It's good to have premeditated ideas of how you want the point to go.'",
+            "펼친 손=intercept, clenched fist=stay"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T00:39:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-B-editorial-review.json",
+        "contentHash": "46253c357f5acdc1aaf77713db9c238222a20985047f910c2023701535cc9dcb"
       },
       "checks": [],
       "deployment": {
@@ -102847,7 +102881,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106889,9 +106923,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 109 author B (executor); Risky batch 109 fix authors (executor)",
+      "readerQuestion": "연습 중 실수가 나온 뒤 같은 샷을 바로 반복해도 되는 때는 언제인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "2f23716a3b46c5378002cabc3ede329f74bbc9051e484cf7c9262c369df7eab9",
@@ -106901,18 +106935,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a46262d93bd4afed998fe917b7ccac35bf703cd3942c34724cffee51d62331cd",
-        "scores": {},
-        "score": null,
+        "contentHash": "187a351011a5c97b38b139ee6100d5199bb4eb5e8b21f270b12ffbebcd22c919",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/fun-tennis-games-that-arent-just-matches/",
+          "checkedAt": "2027-01-01T00:39:01+09:00",
+          "claims": [
+            "'The best thing about this game is that you set the goal'",
+            "'If you make a mistake or don’t achieve a level, just keep trying until you do – there’s no need to go back to the start!'",
+            "LTA expert coach Matt Smith"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/About-USTA/Player-Development/habits_for_tennis_success_enhance_self-awareness_and_learning_/ (stored copy)",
+          "checkedAt": "2027-01-01T00:39:01+09:00",
+          "claims": [
+            "'Hiding from the truth ... are not productive.'"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T00:39:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-B-editorial-review.json",
+        "contentHash": "187a351011a5c97b38b139ee6100d5199bb4eb5e8b21f270b12ffbebcd22c919"
       },
       "checks": [],
       "deployment": {
@@ -106926,7 +106989,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106939,9 +107002,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 109 author B (executor); Risky batch 109 fix authors (executor)",
+      "readerQuestion": "실력 차이가 많이 나는 두 사람이 함께 연습할 때 둘 다 얻는 방법은 무엇인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "5f011ee1a3259922dbd320151efce180460470229ca2d92097b6116c4dd1496e",
@@ -106951,18 +107014,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "4c52e4e1a6c585b959e4fa387df6d8a72f66f6197ae35b7a58ca001b41fed3f6",
-        "scores": {},
-        "score": null,
+        "contentHash": "5f72140fdd5f966ef5580691cf54f191c4f3ccce1873386fdcec636de666fac4",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/fun-tennis-games-that-arent-just-matches/",
+          "checkedAt": "2027-01-01T00:39:01+09:00",
+          "claims": [
+            "'you set the goal – so you can decide what is needed to complete each level'",
+            "'Both rallies are cooperative and continue until there is a mistake or one of the rallies breaks down'",
+            "'Suitable for intermediate to advanced players.'",
+            "LTA expert coach Matt Smith"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T00:39:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-B-editorial-review.json",
+        "contentHash": "5f72140fdd5f966ef5580691cf54f191c4f3ccce1873386fdcec636de666fac4"
       },
       "checks": [],
       "deployment": {
@@ -106976,7 +107060,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106989,9 +107073,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 109 author B (executor); Risky batch 109 fix authors (executor)",
+      "readerQuestion": "코치에게 질문할 때 영상 대신 상황을 어떻게 설명하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f5cf3adec4c5c53ae4999c9ce80a65aad9f5814abf8cb7b9f332721e0f9f7239",
@@ -107001,18 +107085,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "936e361495de062459c06409c6a758adacffe3cc8cef03f873b3acfd6e202f9a",
-        "scores": {},
-        "score": null,
+        "contentHash": "e7f3c3a738f18eb0430964a77e3c872a3b63cff7b58bebd6b2af652b21a8716e",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.playerdevelopment.usta.com/About-USTA/Player-Development/habits_for_tennis_success_enhance_self-awareness_and_learning_/ (stored copy)",
+          "checkedAt": "2027-01-01T00:39:01+09:00",
+          "claims": [
+            "'If he or she does not understand what the coach is saying, he or she respectfully asks the coach to clarify.'",
+            "영상 언급 없음 확인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/national/four-tips-to-turn-losses-into-lessons-from-christina-mchale-and-.html (stored copy, retrieved 2026-10-30)",
+          "checkedAt": "2027-01-01T00:39:01+09:00",
+          "claims": [
+            "'write down a few things her coach told her to focus on'",
+            "영상 언급 없음 확인"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T00:39:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch109-B-editorial-review.json",
+        "contentHash": "e7f3c3a738f18eb0430964a77e3c872a3b63cff7b58bebd6b2af652b21a8716e"
       },
       "checks": [],
       "deployment": {
@@ -107026,7 +107139,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
