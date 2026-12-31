@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:39:33.547Z",
+  "updatedAt": "2026-12-31T11:33:46.319Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -104443,9 +104443,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 107 author B (executor); Risky batch 107 fix authors (executor)",
+      "readerQuestion": "동호회 경기에서 처음 만난 상대의 수준을 첫 두 게임 동안 어떻게 살펴볼 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "88a1fd9afaa4603d05620c160e17f011485659b506200c8d821e06018ea68a68",
@@ -104455,18 +104455,46 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5766c09bb4609b329227336461713ff77d307ef197130bff03f32fbbf834c82a",
-        "scores": {},
-        "score": null,
+        "contentHash": "1eb7982869b41ffb1dc2fe107d9bd96a4120d8f7fa84ad08651d76a7da5e0934",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 95,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/pdfs/10013_experience_player_ntrp_characteristics1%20(2).pdf",
+          "checkedAt": "2026-12-31T20:36:00+09:00",
+          "claims": [
+            "3.0·3.5·4.0 특성 문구, 한 명 앞·한 명 뒤 포메이션, 4.0 서브로 가끔 실수 유도",
+            "특성표에 판정 방법·면책 안내 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T20:36:00+09:00",
+          "claims": [
+            "29조(e) 몸풀기 최대 5분, 주최 측이 달리 정할 수 있음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:36:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-B-editorial-review.json",
+        "contentHash": "1eb7982869b41ffb1dc2fe107d9bd96a4120d8f7fa84ad08651d76a7da5e0934"
       },
       "checks": [],
       "deployment": {
@@ -104480,7 +104508,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -104493,9 +104521,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 107 author B (executor); Risky batch 107 fix authors (executor)",
+      "readerQuestion": "처음 나간 테니스 대회에서 경기 전 대기 시간에 무엇을 확인하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c1efd9ab9cb57832c33cae89f5f6282214197f2333d0ce1b7ec3a94090bb2975",
@@ -104505,18 +104533,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7f3bea1df69673d19efe57e05f8b86915ff9f45fc4df5a3e0891b84da14912c0",
-        "scores": {},
-        "score": null,
+        "contentHash": "ba2f8a9b4eeb90e87f2c94966f67c5e0a37f5cdedd11275aa4efa2165e8816e9",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T20:36:00+09:00",
+          "claims": [
+            "29조(a) 25초·90초·120초, 첫 게임 뒤·타이브레이크 중 휴식 없음, ITF 승인 연장",
+            "29조(e) 몸풀기 최대 5분, 주최 측 결정"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:36:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-B-editorial-review.json",
+        "contentHash": "ba2f8a9b4eeb90e87f2c94966f67c5e0a37f5cdedd11275aa4efa2165e8816e9"
       },
       "checks": [],
       "deployment": {
@@ -104530,7 +104577,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -104543,9 +104590,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 107 author B (executor); Risky batch 107 fix authors (executor)",
+      "readerQuestion": "한 단계 위 수준으로 올라가려면 경기에서 어떤 데이터를 기록해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "672be55e833452fe3b8b7575dfb9a8a7caf7615974de970e45debe1409a58465",
@@ -104555,18 +104602,41 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "489b679b6a43616edd54f549f7a3b1f7e0b201f3c2113f25108f7323048c5537",
-        "scores": {},
-        "score": null,
+        "contentHash": "93a2cfc9018b29c8b85fc4231e5cec0156b0efc82dca63cac85bddd5226d5ac6",
+        "scores": {
+          "facts": 24,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/play/adult-tennis/programs/national/usta-ntrp-ratings-faqs.html",
+          "checkedAt": "2026-12-31T20:36:00+09:00",
+          "claims": [
+            "성인 부문 경기로 레이팅 생성",
+            "점수·파트너 레이팅 영향(G5)",
+            "예상 결과 대비 상·하 조정, 다이내믹 레이팅 비공개(D4)",
+            "천천히 변동",
+            "지고도 오를 수 있음(DR21)",
+            "연말 레이팅: 리그 챔피언십 연도 말, 최소 3 유효 경기(YER1)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:36:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-B-editorial-review.json",
+        "contentHash": "93a2cfc9018b29c8b85fc4231e5cec0156b0efc82dca63cac85bddd5226d5ac6"
       },
       "checks": [],
       "deployment": {
@@ -104580,7 +104650,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -104593,9 +104663,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 107 author B (executor); Risky batch 107 fix authors (executor)",
+      "readerQuestion": "NTRP 레이팅을 올리려고 하기 전에 지금 안정적인 구간을 어떻게 확인하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "e3dd5850c0a32174f24a6431646fb66d8f03bad3f5d6020aa31139df613a2684",
@@ -104605,18 +104675,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "03c924e8ea7d72de3fdcf96b4b8e63545d57bea10211883179aa5fc16a7a95d1",
-        "scores": {},
-        "score": null,
+        "contentHash": "14720f08fb150f560eb7f302eb8ec0a4813307aabbd559a3f7d19ee6bd9abb96",
+        "scores": {
+          "facts": 25,
+          "sources": 15,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/content/dam/usta/pdfs/10013_experience_player_ntrp_characteristics1%20(2).pdf",
+          "checkedAt": "2026-12-31T20:36:00+09:00",
+          "claims": [
+            "3.5·4.0 특성 문구, 세컨드 서브 강점, 조급함 실점"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/play/adult-tennis/programs/national/usta-ntrp-ratings-faqs.html",
+          "checkedAt": "2026-12-31T20:36:00+09:00",
+          "claims": [
+            "성인 부문 경기로 생성",
+            "천천히 변동",
+            "언제 오르는지 확정된 답 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:36:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-B-editorial-review.json",
+        "contentHash": "14720f08fb150f560eb7f302eb8ec0a4813307aabbd559a3f7d19ee6bd9abb96"
       },
       "checks": [],
       "deployment": {
@@ -104630,7 +104729,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

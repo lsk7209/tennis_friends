@@ -1,0 +1,305 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2026-12-31T20:36:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch 2026-12-31 KST: ITF 2026 Rules PDF (stored copy retrieved 2026-12-30 21:13 UTC; Rule 29(a) 25/90/120 s, no-rest after first game and in tie-break, ITF-approval extension; 29(e) warm-up max 5 min unless organisers decide; Rule 10 read). USTA NTRP Ratings FAQs (stored copy 2026-12-30 14:34 UTC; G1, G5, D4, D8, DR21, SR9, YER1, adult divisions, expected outcome, slow change, no definitive answer, win/loss not direct). USTA NTRP General Characteristics PDF (fetched; 2.5-4.5 descriptions, specific phrases checked one by one). No internal links in the five bodies. Not verified (7-minute limit): rendered HTML/contrast, metadata fields other than title/excerpt, whether ITF Rule 30 or event regulations restrict reading notes.",
+  "scope": "/blog/tf-title100-match-strategy-054; /blog/tf-title100-match-strategy-055; /blog/tf-title100-match-strategy-056; /blog/tf-title100-match-strategy-057",
+  "items": [
+    {
+      "route": "/blog/tf-title100-match-strategy-054",
+      "contentHash": "1eb7982869b41ffb1dc2fe107d9bd96a4120d8f7fa84ad08651d76a7da5e0934",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 95,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "관찰표 다섯 항목의 USTA 문구(3.0 한 명 앞·한 명 뒤 포메이션, 네트에서 불편할 수 있음, 4.0 서브로 가끔 실수를 끌어냄, 로브·스매시·어프로치·발리 성공적 사용)가 특성표 원문과 맞습니다.",
+        "몸풀기 최대 5분을 '주최 측이 달리 정할 수 있음' 조건과 함께 적었고, 등급 판정·승리 보장을 하지 않는다고 분명히 했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'USTA 특성표에서 빌려 온 관찰 항목' 3.0 인용문",
+          "reason": "따옴표 안 '방향·깊이·속도를 조절하려 할 때 정확도가 떨어진다'는 원문 'lacks execution when trying for directional control, depth, or power'의 의역이라 직접 인용처럼 보입니다(power는 속도보다 '힘'에 가깝습니다).",
+          "fix": "따옴표를 빼고 '~라고 설명합니다' 형태의 요약으로 바꾸거나 '방향·깊이·힘'으로 옮기세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "FAQ '몸풀기 시간에도 관찰할 수 있나요?'",
+          "reason": "본문은 몸풀기에 1·2번(스트로크), 경기에 네트·서브를 보라고 하는데 FAQ는 몸풀기에 '네트 플레이'를 보라고 해 서로 어긋납니다.",
+          "fix": "FAQ를 본문과 같게 '스트로크 일관성과 방향 조절'로 고치세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "관찰표",
+          "reason": "단식·복식 구분 없이 다섯 항목을 나열해 단식 경기에서는 4번(복식 포메이션)을 어떻게 볼지 안내가 없습니다.",
+          "fix": "4번에 '복식일 때만' 표시를 하고 단식 대체 관찰 항목을 한 줄 적으세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "'몸풀기와 첫 두 게임을 나눠 보기'",
+          "reason": "'첫 두 게임에서 3·4번(네트·서브)'이라고 했지만 표에서 4번은 복식 포메이션, 서브는 5번입니다.",
+          "fix": "'3~5번(네트·포메이션·서브)'으로 고치세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "페이지 전체(렌더링)",
+          "reason": "7분 제한으로 렌더링된 화면, 표 머리글 낭독 순서, 글자 대비를 직접 확인하지 못했습니다.",
+          "fix": "배포 전 렌더링 화면에서 표 caption·scope와 대비(4.5:1)를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-ntrp-characteristics",
+          "url": "https://www.usta.com/content/dam/usta/pdfs/10013_experience_player_ntrp_characteristics1%20(2).pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T20:36:00+09:00",
+          "claims": [
+            "3.0·3.5·4.0 특성 문구, 한 명 앞·한 명 뒤 포메이션, 4.0 서브로 가끔 실수 유도",
+            "특성표에 판정 방법·면책 안내 없음"
+          ]
+        },
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T20:36:00+09:00",
+          "claims": [
+            "29조(e) 몸풀기 최대 5분, 주최 측이 달리 정할 수 있음"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "내부 링크 없음. 메타데이터 제목·발췌는 본문 범위를 넘지 않음."
+      ],
+      "reviewedAt": "2026-12-31T20:36:00+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-match-strategy-055",
+      "contentHash": "ba2f8a9b4eeb90e87f2c94966f67c5e0a37f5cdedd11275aa4efa2165e8816e9",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "29조 표가 25초·90초·120초·몸풀기 5분과 그 조건(각 세트 첫 게임 뒤·타이브레이크 중 휴식 없음, ITF 승인 연장, 주최 측 결정)을 빠짐없이 적었습니다.",
+        "불안·긴장에 관한 문장 없이 일정·규칙 확인에만 집중해 제목 질문에 답합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'대기 시간 체크리스트'",
+          "reason": "준비물·호출 방식 항목은 일반적이라 '처음 출전'에 특화된 확인점(예: 기권·지각 규정을 요강에서 찾기)이 없습니다.",
+          "fix": "요강에서 지각·불참 처리 규정을 확인하는 항목을 하나 더하세요(출처 없으면 편집부 제안 표시)."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'코트에 들어간 뒤의 시간 흐름'",
+          "reason": "90초 휴식이 언제 생기는지(10조: 1·3·홀수 게임 뒤 코트 교대)를 적지 않아 물 마실 시점 계획이 불완전합니다.",
+          "fix": "ITF 10조 코트 교대 시점(홀수 게임 뒤, 타이브레이크는 6포인트마다)을 한 줄 덧붙이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "제목의 '몸풀기 5분'은 조건 없는 고정 시간처럼 읽힙니다(규칙은 최대 5분, 주최 측이 달리 정할 수 있음).",
+          "fix": "제목을 '몸풀기 최대 5분과 시간 규칙'처럼 고치세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "페이지 전체(렌더링)",
+          "reason": "7분 제한으로 렌더링된 화면, 표 머리글 낭독 순서, 글자 대비를 직접 확인하지 못했습니다.",
+          "fix": "배포 전 렌더링 화면에서 표 caption·scope와 대비(4.5:1)를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026-rules",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T20:36:00+09:00",
+          "claims": [
+            "29조(a) 25초·90초·120초, 첫 게임 뒤·타이브레이크 중 휴식 없음, ITF 승인 연장",
+            "29조(e) 몸풀기 최대 5분, 주최 측 결정"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [
+        "055 불안·스트레스 문장 거부권 해당 없음: '대기 시간이 길게 느껴집니다'만 있고 감정·긴장 완화 주장 없음."
+      ],
+      "reviewedAt": "2026-12-31T20:36:00+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-match-strategy-056",
+      "contentHash": "93a2cfc9018b29c8b85fc4231e5cec0156b0efc82dca63cac85bddd5226d5ac6",
+      "scores": {
+        "facts": 24,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA FAQ의 설명(성인 부문 경기로 생성, 점수 반영, 예상 결과 대비 다이내믹 레이팅 조정·비공개, 천천히 변동, 지고도 오를 수 있음, 연말 레이팅 최소 3경기)이 원문과 맞습니다.",
+        "한국 동호회 승급 기준과 USTA 제도를 분리하고 등급 상승을 약속하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "'기록을 읽는 방법' 2번",
+          "reason": "'USTA FAQ가 말하듯 승패만으로 실력 변화를 판단하기 어렵다'는 FAQ 문장이 아닙니다. FAQ는 '승패 기록이 연말 계산에 직접 영향을 주지 않는다'고 레이팅 계산을 말할 뿐 실력 판단을 말하지 않습니다.",
+          "fix": "'USTA FAQ는 승패 기록이 연말 레이팅 계산에 직접 영향을 주지 않는다고 적습니다'로 고치세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "경기 데이터 기록표",
+          "reason": "FAQ는 복식에서 파트너의 다이내믹 레이팅도 영향을 준다고 하는데 표에 파트너 칸이 없습니다.",
+          "fix": "'복식 파트너(알려진 등급)' 칸을 추가하고 FAQ 근거를 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "'USTA가 설명하는 레이팅의 움직임'",
+          "reason": "'유효 경기(Valid Match)'가 무엇인지, 셀프 레이팅과 컴퓨터 레이팅의 차이를 설명하지 않아 제도 이해가 얕습니다.",
+          "fix": "FAQ의 셀프 레이팅(유효 2년 또는 컴퓨터 레이팅 생성까지) 설명을 한 줄 덧붙이세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "페이지 전체(렌더링)",
+          "reason": "7분 제한으로 렌더링된 화면, 표 머리글 낭독 순서, 글자 대비를 직접 확인하지 못했습니다.",
+          "fix": "배포 전 렌더링 화면에서 표 caption·scope와 대비(4.5:1)를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-ntrp-faq",
+          "url": "https://www.usta.com/en/home/play/adult-tennis/programs/national/usta-ntrp-ratings-faqs.html",
+          "official": true,
+          "checkedAt": "2026-12-31T20:36:00+09:00",
+          "claims": [
+            "성인 부문 경기로 레이팅 생성",
+            "점수·파트너 레이팅 영향(G5)",
+            "예상 결과 대비 상·하 조정, 다이내믹 레이팅 비공개(D4)",
+            "천천히 변동",
+            "지고도 오를 수 있음(DR21)",
+            "연말 레이팅: 리그 챔피언십 연도 말, 최소 3 유효 경기(YER1)"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T20:36:00+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-match-strategy-057",
+      "contentHash": "14720f08fb150f560eb7f302eb8ec0a4813307aabbd559a3f7d19ee6bd9abb96",
+      "scores": {
+        "facts": 25,
+        "sources": 15,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 96,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "3.5(깊이·다양성·거리 조절 부족, 로브·스매시·어프로치·발리 효과 제한)와 4.0(양쪽 방향·깊이, 성공적 사용, 믿을 만한 세컨드 서브, 조급함으로 실점) 문구가 특성표와 일치합니다.",
+        "FAQ의 '확정된 답이 없다', '천천히 오르내린다'를 근거로 레이팅 상승을 약속하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "'확인 순서'",
+          "reason": "'몇 주', '비슷하게 나오는 줄'의 기준이 없어 같은 독자가 같은 판단을 내리기 어렵습니다(근거 없음은 밝혔음).",
+          "fix": "편집부 예시 기준(예: 3주 연속 기록)을 '근거 없는 예시'로 표시해 제시하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "3.5→4.0 확인표",
+          "reason": "특성표가 4.0 차이로 드는 복식 팀워크, 4.0 약점인 조급함을 확인 행동으로 옮기지 않았습니다.",
+          "fix": "복식 팀워크·랠리 인내 관련 행동을 한 줄 추가하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "'레이팅을 올리기 전'이라는 제목이 확인표가 레이팅 상승 경로인 것처럼 읽히는데 본문은 직접 연결되지 않는다고 합니다.",
+          "fix": "'3.5와 4.0 차이로 보는 안정 구간 확인표'처럼 고치세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "페이지 전체(렌더링)",
+          "reason": "7분 제한으로 렌더링된 화면, 표 머리글 낭독 순서, 글자 대비를 직접 확인하지 못했습니다.",
+          "fix": "배포 전 렌더링 화면에서 표 caption·scope와 대비(4.5:1)를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-ntrp-characteristics",
+          "url": "https://www.usta.com/content/dam/usta/pdfs/10013_experience_player_ntrp_characteristics1%20(2).pdf",
+          "official": true,
+          "checkedAt": "2026-12-31T20:36:00+09:00",
+          "claims": [
+            "3.5·4.0 특성 문구, 세컨드 서브 강점, 조급함 실점"
+          ]
+        },
+        {
+          "id": "usta-ntrp-faq",
+          "url": "https://www.usta.com/en/home/play/adult-tennis/programs/national/usta-ntrp-ratings-faqs.html",
+          "official": true,
+          "checkedAt": "2026-12-31T20:36:00+09:00",
+          "claims": [
+            "성인 부문 경기로 생성",
+            "천천히 변동",
+            "언제 오르는지 확정된 답 없음"
+          ]
+        }
+      ],
+      "requiredFixes": [],
+      "reviewNotes": [],
+      "reviewedAt": "2026-12-31T20:36:00+09:00"
+    }
+  ],
+  "checkedAt": "2026-12-31T20:36:00+09:00",
+  "postReviewEdits": []
+}

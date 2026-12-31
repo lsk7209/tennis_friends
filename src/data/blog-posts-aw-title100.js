@@ -2038,158 +2038,90 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-match-strategy-054",
     "slug": "tf-title100-match-strategy-054",
-    "tags": [
-      "동호회 게임에서",
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "상대",
-      "수준을"
-    ],
-    "title": "동호회 게임에서 상대 수준을 빠르게 읽는 첫 두 게임",
-    "subtitle": "동호회 게임에서를 고칠 때 브레이크 포인트 선택과 타이브레이크 회복을 함께 보는 글",
-    "mainKeyword": "동호회 게임에서",
-    "relatedKeywords": [
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "상대",
-      "수준을",
-      "빠르게"
-    ],
+    "tags": ["경기 운영", "상대 관찰", "NTRP", "동호회 테니스", "몸풀기"],
+    "title": "동호회 게임에서 상대 수준을 살펴보는 첫 두 게임 관찰표",
+    "subtitle": "USTA NTRP 특성표 문구로 만든 몸풀기·첫 두 게임 관찰 항목",
+    "mainKeyword": "동호회 게임 상대 관찰",
+    "relatedKeywords": ["경기 운영", "상대 관찰", "NTRP 특성", "몸풀기 5분", "복식 포메이션"],
     "accentColors": [
       "#4d7c0f",
       "#f7fee7"
     ],
-    "excerpt": "동호회 게임에서 기준으로 브레이크 포인트, 타이브레이크, 상대 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "USTA NTRP 일반 특성표의 표현을 관찰 항목으로 옮겨, 몸풀기와 첫 두 게임에 볼 점을 표로 정리했습니다. 상대 등급 판정 도구는 아닙니다.",
     "badge": "예약 경기",
     "category": "경기 운영",
     "date": "2026-08-06",
     "scheduledAt": "2026-08-06T10:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300"
+    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
+    "updatedAt": "2026-12-31T20:28:20+09:00"
   },
   {
     "id": "tf-title100-match-strategy-055",
     "slug": "tf-title100-match-strategy-055",
-    "tags": [
-      "처음 출전한",
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "대회에서",
-      "긴장을"
-    ],
-    "title": "처음 출전한 대회에서 긴장을 줄이는 대기 시간 사용법",
-    "subtitle": "처음 출전한 실수를 반복하는 동호인을 위한 브레이크 포인트·타이브레이크 판단법",
-    "mainKeyword": "처음 출전한",
-    "relatedKeywords": [
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "대회에서",
-      "긴장을",
-      "줄이는"
-    ],
+    "tags": ["대회 준비", "첫 대회", "ITF 규칙", "몸풀기", "동호회 테니스"],
+    "title": "처음 출전한 대회의 대기 시간에 확인할 것: 몸풀기 5분과 시간 규칙",
+    "subtitle": "ITF 규칙 29조 시간 규정과 대회 당일 확인 체크리스트",
+    "mainKeyword": "첫 대회 대기 시간",
+    "relatedKeywords": ["대회 요강", "몸풀기 5분", "규칙 29조", "코트 교대 90초", "세트 브레이크"],
     "accentColors": [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "처음 출전한 기준으로 브레이크 포인트, 타이브레이크, 상대 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "처음 나간 대회의 대기 시간에 대진표·요강·몸풀기 시간을 확인하는 순서를 정리했습니다. 시간 규정은 ITF 2026 규칙 29조 기준입니다.",
     "badge": "예약 경기",
     "category": "경기 운영",
     "date": "2026-08-06",
     "scheduledAt": "2026-08-06T15:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300"
+    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
+    "updatedAt": "2026-12-31T20:28:20+09:00"
   },
   {
     "id": "tf-title100-match-strategy-056",
     "slug": "tf-title100-match-strategy-056",
-    "tags": [
-      "승급을 목표로",
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "종류보다",
-      "필요한"
-    ],
-    "title": "승급을 목표로 할 때 샷 종류보다 필요한 경기 데이터",
-    "subtitle": "승급을 목표로을 경기 운영으로 연결하는 브레이크 포인트 관찰과 타이브레이크 체크",
-    "mainKeyword": "승급을 목표로",
-    "relatedKeywords": [
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "종류보다",
-      "필요한",
-      "경기"
-    ],
+    "tags": ["NTRP", "경기 기록", "레벨업", "동호회 테니스", "경기 운영"],
+    "title": "한 단계 위로 가고 싶을 때 남길 경기 데이터: USTA NTRP 설명에서 출발하기",
+    "subtitle": "승패보다 점수와 상대를 함께 적는 기록표",
+    "mainKeyword": "레벨업 경기 데이터",
+    "relatedKeywords": ["NTRP 레이팅", "다이내믹 레이팅", "연말 레이팅", "경기 기록표", "게임 점수"],
     "accentColors": [
       "#2563eb",
       "#eff6ff"
     ],
-    "excerpt": "승급을 목표로 기준으로 브레이크 포인트, 타이브레이크, 상대 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "USTA NTRP FAQ가 설명하는 레이팅의 움직임(점수 반영, 지고도 오를 수 있음, 연말 레이팅 최소 3경기)을 바탕으로 경기 기록표를 정리했습니다.",
     "badge": "예약 경기",
     "category": "경기 운영",
     "date": "2026-08-06",
     "scheduledAt": "2026-08-06T20:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300"
+    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
+    "updatedAt": "2026-12-31T20:28:20+09:00"
   },
   {
     "id": "tf-title100-match-strategy-057",
     "slug": "tf-title100-match-strategy-057",
-    "tags": [
-      "NTRP를 올리고",
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "싶다면",
-      "기술보다"
-    ],
-    "title": "NTRP를 올리고 싶다면 기술보다 안정 구간을 먼저 확인하기",
-    "subtitle": "NTRP를 올리고 감각이 흔들릴 때 브레이크 포인트부터 타이브레이크까지 좁히는 방법",
-    "mainKeyword": "NTRP를 올리고",
-    "relatedKeywords": [
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "싶다면",
-      "기술보다",
-      "안정"
-    ],
+    "tags": ["NTRP", "레이팅", "안정 구간", "동호회 테니스", "연습 기록"],
+    "title": "NTRP 레이팅을 올리기 전 안정 구간 확인표: 3.5와 4.0의 차이",
+    "subtitle": "USTA 특성표 문구로 만든 연습 확인 항목",
+    "mainKeyword": "NTRP 안정 구간",
+    "relatedKeywords": ["NTRP 3.5", "NTRP 4.0", "USTA 특성표", "세컨드 서브", "깊이 조절"],
     "accentColors": [
       "#7c3aed",
       "#f5f3ff"
     ],
-    "excerpt": "NTRP를 올리고 기준으로 브레이크 포인트, 타이브레이크, 상대 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "USTA NTRP 일반 특성표가 설명하는 3.5와 4.0의 차이를 연습에서 확인할 행동 다섯 가지로 바꿔 정리했습니다. 레이팅 상승을 약속하지 않습니다.",
     "badge": "예약 경기",
     "category": "경기 운영",
     "date": "2026-08-07",
     "scheduledAt": "2026-08-07T01:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300"
+    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
+    "updatedAt": "2026-12-31T20:28:20+09:00"
   },
   {
     "id": "tf-title100-match-strategy-058",
