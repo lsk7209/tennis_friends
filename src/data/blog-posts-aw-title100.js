@@ -307,41 +307,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-match-strategy-009",
     "slug": "tf-title100-match-strategy-009",
-    "tags": [
-      "서브 게임",
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "포인트를",
-      "잃었을"
-    ],
-    "title": "서브 게임 첫 포인트를 잃었을 때 운영을 되돌리는 순서",
-    "subtitle": "서브 게임 감각이 흔들릴 때 브레이크 포인트부터 타이브레이크까지 좁히는 방법",
+    "tags": ["서브 게임", "경기 운영", "점수 규칙", "포인트 사이 시간", "편집부 제안"],
+    "title": "서브 게임 첫 포인트를 잃었을 때 정리할 순서",
+    "subtitle": "점수 규칙을 먼저 확인하고 다음 서브 한 가지만 정하는 편집부 제안",
     "mainKeyword": "서브 게임",
-    "relatedKeywords": [
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "포인트를",
-      "잃었을",
-      "운영을"
-    ],
+    "relatedKeywords": ["0-15", "듀스", "포인트 사이 25초", "서브 선택", "경기 기록"],
     "accentColors": [
       "#7c3aed",
       "#f5f3ff"
     ],
-    "excerpt": "서브 게임 기준으로 브레이크 포인트, 타이브레이크, 상대 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "서브 게임 첫 포인트를 잃은 뒤 0-15 점수가 실제로 뜻하는 것(ITF 2026 규칙)과 포인트 사이 25초 안에 다음 서브를 정하는 순서를 편집부 제안으로 정리했습니다.",
     "badge": "예약 경기",
     "category": "경기 운영",
     "date": "2026-07-28",
     "scheduledAt": "2026-07-28T01:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300"
+    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
+    "updatedAt": "2026-12-31T20:33:24+09:00"
   },
   {
     "id": "tf-title100-match-strategy-010",
@@ -385,119 +368,68 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-match-strategy-011",
     "slug": "tf-title100-match-strategy-011",
-    "tags": [
-      "타이브레이크 초반에",
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "무리한",
-      "공격을"
-    ],
-    "title": "타이브레이크 초반에 무리한 공격을 줄이는 선택 기준",
-    "subtitle": "타이브레이크 초반에을 오늘 코트에서 확인하는 법, 브레이크 포인트와 타이브레이크 중심",
-    "mainKeyword": "타이브레이크 초반에",
-    "relatedKeywords": [
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "무리한",
-      "공격을",
-      "줄이는"
-    ],
+    "tags": ["타이브레이크", "경기 운영", "서브 순서", "엔드 교대", "편집부 제안"],
+    "title": "타이브레이크 초반에 공격을 고르는 기준",
+    "subtitle": "타이브레이크 규칙(ITF 2026)을 먼저 확인하고 초반 포인트 선택을 정해 두는 편집부 제안",
+    "mainKeyword": "타이브레이크",
+    "relatedKeywords": ["7포인트", "2포인트 차", "서브 순서", "6포인트 엔드 교대", "매치 타이브레이크"],
     "accentColors": [
       "#be123c",
       "#fff1f2"
     ],
-    "excerpt": "타이브레이크 초반에 기준으로 브레이크 포인트, 타이브레이크, 상대 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "타이브레이크가 7포인트·2포인트 차로 끝나고 서브가 어떻게 돌아가는지(ITF 2026 규칙)를 확인하고, 초반 공격 선택 기준을 편집부 제안으로 정리했습니다.",
     "badge": "예약 경기",
     "category": "경기 운영",
     "date": "2026-07-28",
     "scheduledAt": "2026-07-28T11:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300"
+    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
+    "updatedAt": "2026-12-31T20:33:24+09:00"
   },
   {
     "id": "tf-title100-match-strategy-012",
     "slug": "tf-title100-match-strategy-012",
-    "tags": [
-      "듀스가 길어질",
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "체력보다",
-      "판단이"
-    ],
-    "title": "듀스가 길어질 때 체력보다 판단이 먼저 무너지는 이유",
-    "subtitle": "듀스가 길어질 개선을 위한 브레이크 포인트 기준, 타이브레이크까지 무리 없이 적용",
-    "mainKeyword": "듀스가 길어질",
-    "relatedKeywords": [
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "체력보다",
-      "판단이",
-      "먼저"
-    ],
+    "tags": ["듀스", "경기 운영", "어드밴티지", "포인트 사이 시간", "편집부 제안"],
+    "title": "듀스가 길어질 때 판단을 지키는 방법",
+    "subtitle": "듀스 규칙(ITF 2026)과 포인트 사이 25초 안에 할 일을 정해 두는 편집부 제안",
+    "mainKeyword": "듀스",
+    "relatedKeywords": ["어드밴티지", "노애드", "포인트 사이 25초", "경기 기록", "판단 기준"],
     "accentColors": [
       "#4d7c0f",
       "#f7fee7"
     ],
-    "excerpt": "듀스가 길어질 기준으로 브레이크 포인트, 타이브레이크, 상대 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "듀스가 왜 길어질 수 있는지(ITF 2026 규칙)와, 긴 듀스 게임에서 포인트마다 같은 기준을 쓰는 방법을 편집부 제안으로 정리했습니다.",
     "badge": "예약 경기",
     "category": "경기 운영",
     "date": "2026-07-28",
     "scheduledAt": "2026-07-28T16:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300"
+    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
+    "updatedAt": "2026-12-31T20:33:24+09:00"
   },
   {
     "id": "tf-title100-match-strategy-013",
     "slug": "tf-title100-match-strategy-013",
-    "tags": [
-      "노애드 경기에서",
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "리시버",
-      "선택을"
-    ],
-    "title": "노애드 경기에서 리시버 선택을 어떻게 정할까",
-    "subtitle": "노애드 경기에서를 브레이크 포인트 상황에서 판단하고 타이브레이크 실수까지 줄이는 법",
-    "mainKeyword": "노애드 경기에서",
-    "relatedKeywords": [
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "리시버",
-      "선택을",
-      "어떻게"
-    ],
+    "tags": ["노애드", "결정 포인트", "리시브", "복식", "편집부 제안"],
+    "title": "노애드 결정 포인트에서 받을 쪽 정하기",
+    "subtitle": "ITF 2026 규칙 부록 VI의 노애드 조건과 리시버 선택을 미리 정하는 편집부 제안",
+    "mainKeyword": "노애드",
+    "relatedKeywords": ["결정 포인트", "리시버 선택", "혼합 복식", "복식 리시브", "대체 점수 방식"],
     "accentColors": [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "노애드 경기에서 기준으로 브레이크 포인트, 타이브레이크, 상대 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "노애드 결정 포인트에서 누가 어느 쪽에서 받는지(ITF 2026 규칙 부록 VI, 복식·혼합 복식 조건 포함)와 선택 기준을 미리 정하는 방법을 편집부 제안으로 정리했습니다.",
     "badge": "예약 경기",
     "category": "경기 운영",
     "date": "2026-07-28",
     "scheduledAt": "2026-07-28T21:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300"
+    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
+    "updatedAt": "2026-12-31T20:33:24+09:00"
   },
   {
     "id": "tf-title100-doubles-014",
@@ -2126,41 +2058,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-match-strategy-058",
     "slug": "tf-title100-match-strategy-058",
-    "tags": [
-      "랭킹전에서 자주",
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "지는",
-      "상대를"
-    ],
-    "title": "랭킹전에서 자주 지는 상대를 만났을 때 바꿀 수 있는 것",
-    "subtitle": "랭킹전에서 자주 상위 노출을 노린 검색 의도형 정리: 브레이크 포인트와 타이브레이크",
-    "mainKeyword": "랭킹전에서 자주",
-    "relatedKeywords": [
-      "경기 운영",
-      "브레이크 포인트",
-      "타이브레이크",
-      "상대 분석",
-      "안전 코스",
-      "지는",
-      "상대를",
-      "만났을"
-    ],
+    "tags": ["경기 운영", "랭킹전", "경기 복기", "동호회 테니스", "상대 분석"],
+    "title": "랭킹전에서 자주 지는 상대, 다음 경기에 바꿀 한 가지 고르기",
+    "subtitle": "지난 경기 복기표와 코트 교대 시간 활용",
+    "mainKeyword": "랭킹전 자주 지는 상대",
+    "relatedKeywords": ["경기 복기표", "코트 교대 90초", "세트 브레이크", "상대 관찰", "한 가지 바꾸기"],
     "accentColors": [
       "#ea580c",
       "#fff7ed"
     ],
-    "excerpt": "랭킹전에서 자주 기준으로 브레이크 포인트, 타이브레이크, 상대 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "자주 지는 상대와의 지난 경기를 같은 칸으로 다시 적고, 다음 경기에 바꿀 한 가지를 고르는 순서를 정리했습니다. 코트 교대 시간은 ITF 2026 규칙 29조 기준입니다.",
     "badge": "예약 경기",
     "category": "경기 운영",
     "date": "2026-08-07",
     "scheduledAt": "2026-08-07T06:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300"
+    "categoryColor": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-300",
+    "updatedAt": "2026-12-31T20:33:24+09:00"
   },
   {
     "id": "tf-title100-match-strategy-059",
