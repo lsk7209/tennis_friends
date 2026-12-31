@@ -1,0 +1,100 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T00:53:00+09:00",
+  "reviewStage": "risky_batch52_integrated_source",
+  "sourceAccess": "WebFetch로 USTA Player Development 경기 전 팁 페이지를 2회 직접 조회함(도구 표기: 저장본, 수집 날짜 미상 — 라이브 응답 아님). 인용 ‘Practice the way you want to play. This includes practicing between-points routines.’와 ‘Choose three \"how to play the game\" goals to focus on before and during the match.’, 바이라인 ‘By Dr. Larry Lauer & USTA Player Development Coaches’를 원문과 대조함. 페이지 제목은 응답에 없어 확인 못 함. src/app/utility/training-planner/page.tsx·layout.tsx·result/page.tsx 읽음(저장 코드 없음 확인). 렌더 화면·색 대비는 5분 제한으로 미확인.",
+  "scope": "/blog/tf-title100-practice-planning-049",
+  "items": [
+    {
+      "route": "/blog/tf-title100-practice-planning-049",
+      "contentHash": "f13dab709fecee1330a563ad130097ca4bb2a8160013951f4465db1bb9b25e71",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 거부 사유였던 오역이 고쳐졌습니다. 본문·summary·FAQ 모두 ‘경기에서 하려는 방식대로 연습하라’로 옮겨 USTA 원문 ‘Practice the way you want to play’의 뜻과 맞습니다(원문 대조 확인).",
+        "영문 인용 두 문장(연습 방식·포인트 사이 루틴)과 ‘how to play the game’ 목표 세 가지, 경기 전과 경기 중에 집중한다는 범위가 원문과 정확히 일치합니다.",
+        "USTA 페이지가 ‘시합 전날’을 따로 말하지 않는다는 문장, 새 기술을 넣지 말자는 것이 편집부 제안이라는 표기가 원문과 맞습니다(원문에 새 기술 금지 문장 없음 확인).",
+        "원문에 있는 수면·식사·수분 조언을 옮기지 않고 ‘다루지 않는다’고만 밝혀 건강 조언 거부권 대상이 아닙니다.",
+        "훈련 플래너 안내(‘선택한 조건으로 계획 예시를 만들어 주는 도구, 저장 기능 없음’)가 page.tsx FAQ ‘따로 저장하지 않습니다’, 결과 페이지에 저장 코드가 없는 것과 일치합니다.",
+        "실력 향상·경기 결과를 보장하지 않는다고 밝혀 승리·향상 약속이 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "참고 자료 링크 문구 ‘Pre-match tips’",
+          "reason": "조회한 응답에 페이지 제목이 없어 링크 이름이 원문 제목과 같은지 확인하지 못했습니다.",
+          "fix": "라이브 페이지에서 제목(예: ‘Pre-match tips: Preparing like a champion’)을 확인해 링크 문구를 맞추세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "전체",
+          "reason": "출처가 USTA 한 페이지뿐이고, 도구가 수집 날짜 미상의 저장본으로 응답해 현재 라이브 문구인지 확인하지 못했습니다.",
+          "fix": "라이브 페이지를 다시 확인하고, 가능하면 경기 준비 관련 공식 코칭 자료(LTA 등)를 한 곳 더 인용하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "패턴 표 ‘잘 안 되는 샷만 계속 치기’ 행",
+          "reason": "대안이 메모뿐이라 전날 연습을 실제로 어떤 순서로 짤지 보이지 않습니다.",
+          "fix": "편집부 제안으로 전날 연습 순서 예시(예: 랠리 → 목표 세 가지를 쓰는 포인트 연습 → 메모)를 한 줄 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "전체",
+          "reason": "048과 같은 USTA 인용·구조를 공유하고, 전날에만 해당하는 내용은 표 4행과 메모 3단계로 짧습니다.",
+          "fix": "전날에만 해당하는 확인 항목(내일 경기 형식·상대 유형에 맞춘 포인트 상황 등)을 편집부 제안으로 늘리세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "패턴 표 3·4행 ‘왜 피하자고 하나’",
+          "reason": "1·2행 이유에는 ‘편집부 판단/관찰’이 붙었지만 3·4행 이유는 표기 없이 단정됩니다(표 제목에는 표기).",
+          "fix": "3·4행 이유 칸에도 ‘편집부 판단’을 붙이세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "요약 박스·표",
+          "reason": "5분 제한으로 렌더 화면과 색 대비(4.5:1)를 직접 확인하지 못했습니다.",
+          "fix": "렌더된 페이지에서 요약 박스·표 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-pd-prematch",
+          "url": "https://playerdevelopment.usta.com/About-USTA/Player-Development/pre-match_tips_preparing_like_a_champion",
+          "official": true,
+          "checkedAt": "2027-01-01T00:52:00+09:00",
+          "claims": [
+            "By Dr. Larry Lauer & USTA Player Development Coaches",
+            "“Practice the way you want to play. This includes practicing between-points routines.”(원문 일치)",
+            "Choose three “how to play the game” goals to focus on before and during the match(원문 일치)",
+            "시합 전날을 따로 다루지 않음, 새 기술 금지 문장 없음(확인)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "1차 검수(review-R.json)의 언어 지적(‘팁 (…코치들)는’)은 ‘팁(…코치들)은’으로 고쳐졌고, 표 1행 이유의 편집부 표기도 더해졌습니다.",
+        "USTA 원문은 경기 당일 30~45분 코트 기술 워밍업에 상대와의 패턴 연습을 넣으라고 합니다. 이 글의 ‘새 기술 넣지 않기’는 편집부 제안으로 표기돼 있어 원문과 충돌하지 않지만, 편집부가 이 대비를 덧붙일지 판단하세요(경기 당일 내용이라 전날 글에 꼭 필요하지는 않음).",
+        "제목·subtitle·excerpt·highlight가 본문 범위(편집부 제안 표, USTA 인용 한 문장, 건강 내용 없음)보다 더 약속하지 않습니다."
+      ],
+      "requiredFixes": [],
+      "reviewedAt": "2027-01-01T00:53:00+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T00:53:00+09:00",
+  "postReviewEdits": []
+}
