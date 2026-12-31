@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:33:46.319Z",
+  "updatedAt": "2026-12-31T11:39:06.422Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -104193,9 +104193,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 107 fix author (executor); Risky batch 107 fix authors (executor)",
+      "readerQuestion": "서브 게임 첫 포인트를 잃은 뒤 무엇부터 정리하면 될까?",
       "differentiation": null,
       "before": {
         "contentHash": "ad2bbced316c12d0ae88ac1579051eda683d72aa23f23a115951435c45504992",
@@ -104205,18 +104205,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "945f2bd26415bd60f75a7c2d690e7ebbc2609f5460ce78749e843ec92b9c211b",
-        "scores": {},
-        "score": null,
+        "contentHash": "743686815b58ccfa1b9c41a5f8bb453e238641f5b1b8fd89c50ed247b17f5fdb",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T20:38:00+09:00",
+          "claims": [
+            "제5조(a) 점수·듀스·어드밴티지",
+            "제29조(a) 25/90/120초, 휴식 없는 교대 조건, ITF 승인 연장"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:38:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-C-editorial-review.json",
+        "contentHash": "743686815b58ccfa1b9c41a5f8bb453e238641f5b1b8fd89c50ed247b17f5fdb"
       },
       "checks": [],
       "deployment": {
@@ -104230,7 +104249,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -104293,9 +104312,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 107 fix author (executor); Risky batch 107 fix authors (executor)",
+      "readerQuestion": "타이브레이크 초반에 무리한 공격을 줄이려면 무엇을 기준으로 삼을까?",
       "differentiation": null,
       "before": {
         "contentHash": "3a7a3d430f2258d104b1222c185dc45f1d3c8be7d268b082cc68afab0b931723",
@@ -104305,18 +104324,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a654b243dee52251bca29c91e547dc9a6920beec6ac6d2f2d63336ced256f5bf",
-        "scores": {},
-        "score": null,
+        "contentHash": "ff00675ea1fa72301c85fbc782253d78e0620611330621743997b4dc08ec16b5",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T20:38:00+09:00",
+          "claims": [
+            "제5조(b) 타이브레이크 점수·서브 순서",
+            "제10조 6포인트 엔드 교대",
+            "제29조(a) 타이브레이크 중 휴식 없음",
+            "부록 VI 7·10포인트 매치 타이브레이크와 적용 조건"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:38:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-C-editorial-review.json",
+        "contentHash": "ff00675ea1fa72301c85fbc782253d78e0620611330621743997b4dc08ec16b5"
       },
       "checks": [],
       "deployment": {
@@ -104330,7 +104370,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -104343,9 +104383,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 107 fix author (executor); Risky batch 107 fix authors (executor)",
+      "readerQuestion": "듀스가 길어질 때 판단을 유지하려면 무엇을 해 볼 수 있을까?",
       "differentiation": null,
       "before": {
         "contentHash": "5773d4a7f670097871388ce59c78be3b4231a02cf36e9015f67fb0f3693cf06b",
@@ -104355,18 +104395,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ac39ca17d94dac84ce078e6d16869129c030b365c0f3f324be31b81f8426f905",
-        "scores": {},
-        "score": null,
+        "contentHash": "6d9b18f0ffecaad8fe707774564bb70d5c804df01f29f37e85463ebc9889c1e9",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T20:38:00+09:00",
+          "claims": [
+            "제5조(a) 듀스·어드밴티지",
+            "제29조(a)",
+            "부록 VI 노애드 결정 포인트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:38:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-C-editorial-review.json",
+        "contentHash": "6d9b18f0ffecaad8fe707774564bb70d5c804df01f29f37e85463ebc9889c1e9"
       },
       "checks": [],
       "deployment": {
@@ -104380,7 +104440,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -104393,9 +104453,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 107 fix author (executor); Risky batch 107 fix authors (executor)",
+      "readerQuestion": "노애드 결정 포인트에서 리시버는 받을 쪽을 어떻게 정할까?",
       "differentiation": null,
       "before": {
         "contentHash": "a763d7896ae5b330e29c0f359de7d1ca1ae7e63ca832ef46710a006b963358bb",
@@ -104405,18 +104465,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "eea95cf7f24e740c9ea3a9a98e1c39854f0ce85839b8f83cddfe4e502ae90cee",
-        "scores": {},
-        "score": null,
+        "contentHash": "fd91e6334e6e0fc75b4d4ea238c3e1ec73f4b456b93fc3327b941adfc7496f5f",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 96,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T20:38:00+09:00",
+          "claims": [
+            "부록 VI 노애드(단식·복식·혼합 복식)",
+            "제29조(a)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:38:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-C-editorial-review.json",
+        "contentHash": "fd91e6334e6e0fc75b4d4ea238c3e1ec73f4b456b93fc3327b941adfc7496f5f"
       },
       "checks": [],
       "deployment": {
@@ -104430,7 +104509,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -104742,9 +104821,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 107 fix author (executor); Risky batch 107 fix authors (executor)",
+      "readerQuestion": "랭킹전에서 자주 지는 상대를 만날 때 무엇을 바꿔 볼 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d3847b2bdd0331b51426a925b09b841978f1b811f3852be1a5ff00b7987727aa",
@@ -104754,18 +104833,36 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "15556e5c227106a4b61129d0d36e845d5a2197c73d1a6173226178fccabf7882",
-        "scores": {},
-        "score": null,
+        "contentHash": "767318f1e104cff23c982af3bf02438315933469d52370838042a80374dd2061",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2026-12-31T20:38:00+09:00",
+          "claims": [
+            "제29조(a) 90/120초, 휴식 없는 교대 조건, ITF 승인 연장"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-C-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2026-12-31T20:38:00+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch107-C-editorial-review.json",
+        "contentHash": "767318f1e104cff23c982af3bf02438315933469d52370838042a80374dd2061"
       },
       "checks": [],
       "deployment": {
@@ -104779,7 +104876,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
