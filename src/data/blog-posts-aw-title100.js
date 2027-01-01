@@ -855,158 +855,90 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-court-conditions-033",
     "slug": "tf-title100-court-conditions-033",
-    "tags": [
-      "바람 부는",
-      "코트 환경",
-      "바람",
-      "야간 경기",
-      "실내 코트",
-      "컨디션",
-      "서브보다",
-      "리턴"
-    ],
-    "title": "바람 부는 날 서브보다 리턴 실수가 더 늘어나는 이유",
-    "subtitle": "바람 부는 감각이 흔들릴 때 바람부터 야간 경기까지 좁히는 방법",
-    "mainKeyword": "바람 부는",
-    "relatedKeywords": [
-      "코트 환경",
-      "바람",
-      "야간 경기",
-      "실내 코트",
-      "컨디션",
-      "서브보다",
-      "리턴",
-      "실수가"
-    ],
+    "tags": ["바람", "리턴", "코트 환경", "동호회 테니스", "LTA"],
+    "title": "바람 부는 날 리턴이 흔들릴 때 먼저 점검할 것",
+    "subtitle": "바람 방향별 조정과 리턴 기본을 공식 코칭 자료로 정리",
+    "mainKeyword": "바람 부는 날 리턴",
+    "relatedKeywords": ["바람 테니스", "리턴 준비 자세", "코트 환경"],
     "accentColors": [
       "#7c3aed",
       "#f5f3ff"
     ],
-    "excerpt": "바람 부는 기준으로 바람, 야간 경기, 실내 코트를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "바람 부는 날 리턴 실수가 늘었다고 느낄 때, 바람 방향을 먼저 정하고 Tennis Ireland의 방향별 조정과 LTA의 리턴 기본을 적용해 보는 방법입니다. 기록표는 편집부 제안입니다.",
     "badge": "예약 환경",
     "category": "코트·환경",
     "date": "2026-08-02",
     "scheduledAt": "2026-08-02T01:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-lime-100 text-lime-800 dark:bg-lime-900 dark:text-lime-300"
+    "categoryColor": "bg-lime-100 text-lime-800 dark:bg-lime-900 dark:text-lime-300",
+    "updatedAt": "2027-01-01T18:33:22+09:00"
   },
   {
     "id": "tf-title100-court-conditions-034",
     "slug": "tf-title100-court-conditions-034",
-    "tags": [
-      "야간 경기에서",
-      "코트 환경",
-      "바람",
-      "야간 경기",
-      "실내 코트",
-      "컨디션",
-      "공이",
-      "늦게"
-    ],
-    "title": "야간 경기에서 공이 늦게 보일 때 준비 위치 조정법",
-    "subtitle": "야간 경기에서 상위 노출을 노린 검색 의도형 정리: 바람와 야간 경기",
-    "mainKeyword": "야간 경기에서",
-    "relatedKeywords": [
-      "코트 환경",
-      "바람",
-      "야간 경기",
-      "실내 코트",
-      "컨디션",
-      "공이",
-      "늦게",
-      "보일"
-    ],
+    "tags": ["야간 경기", "준비 자세", "리턴", "코트 환경", "LTA"],
+    "title": "야간 경기에서 공이 늦게 보일 때 준비 자세 점검하기",
+    "subtitle": "LTA 리턴 코칭으로 준비 자세와 서는 위치를 정리",
+    "mainKeyword": "야간 경기 준비 자세",
+    "relatedKeywords": ["준비 자세", "리턴 위치", "야간 테니스"],
     "accentColors": [
       "#ea580c",
       "#fff7ed"
     ],
-    "excerpt": "야간 경기에서 기준으로 바람, 야간 경기, 실내 코트를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "밤 코트에서 공이 늦게 보인다고 느낄 때, LTA가 설명하는 준비 자세와 서는 위치·스윙 길이로 시간을 버는 방법을 정리했습니다. 야간 경기 적용과 점검표는 편집부 제안입니다.",
     "badge": "예약 환경",
     "category": "코트·환경",
     "date": "2026-08-02",
     "scheduledAt": "2026-08-02T06:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-lime-100 text-lime-800 dark:bg-lime-900 dark:text-lime-300"
+    "categoryColor": "bg-lime-100 text-lime-800 dark:bg-lime-900 dark:text-lime-300",
+    "updatedAt": "2027-01-01T18:33:22+09:00"
   },
   {
     "id": "tf-title100-court-conditions-035",
     "slug": "tf-title100-court-conditions-035",
-    "tags": [
-      "실내 코트에서",
-      "코트 환경",
-      "바람",
-      "야간 경기",
-      "실내 코트",
-      "컨디션",
-      "공이",
-      "빨라"
-    ],
-    "title": "실내 코트에서 공이 빨라 보일 때 스윙을 줄이는 기준",
-    "subtitle": "실내 코트에서을 오늘 코트에서 확인하는 법, 바람와 야간 경기 중심",
-    "mainKeyword": "실내 코트에서",
-    "relatedKeywords": [
-      "코트 환경",
-      "바람",
-      "야간 경기",
-      "실내 코트",
-      "컨디션",
-      "공이",
-      "빨라",
-      "보일"
-    ],
+    "tags": ["실내 코트", "스윙", "리턴", "코트 빠르기", "ITF"],
+    "title": "실내 코트에서 공이 빠르게 느껴질 때 스윙을 줄이는 기준",
+    "subtitle": "ITF 코트 빠르기 분류와 LTA 리턴 코칭으로 정리",
+    "mainKeyword": "실내 코트 스윙",
+    "relatedKeywords": ["코트 빠르기", "Court Pace Rating", "짧은 스윙"],
     "accentColors": [
       "#be123c",
       "#fff1f2"
     ],
-    "excerpt": "실내 코트에서 기준으로 바람, 야간 경기, 실내 코트를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "실내 코트에서 공이 빨리 온다고 느낄 때, LTA가 설명하는 스윙을 줄이는 때와 길게 가져가는 때를 기준으로 판단하는 방법입니다. ITF 분류상 코트 빠르기는 표면마다 다르며, 판단표는 편집부 제안입니다.",
     "badge": "예약 환경",
     "category": "코트·환경",
     "date": "2026-08-02",
     "scheduledAt": "2026-08-02T11:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-lime-100 text-lime-800 dark:bg-lime-900 dark:text-lime-300"
+    "categoryColor": "bg-lime-100 text-lime-800 dark:bg-lime-900 dark:text-lime-300",
+    "updatedAt": "2027-01-01T18:33:22+09:00"
   },
   {
     "id": "tf-title100-court-conditions-036",
     "slug": "tf-title100-court-conditions-036",
-    "tags": [
-      "클레이가 아닌",
-      "코트 환경",
-      "바람",
-      "야간 경기",
-      "실내 코트",
-      "컨디션",
-      "인조잔디에서도",
-      "미끄러짐을"
-    ],
+    "tags": ["인조잔디 코트", "코트 표면", "미끄러짐", "코트 점검", "동호회 테니스"],
     "title": "클레이가 아닌 인조잔디에서도 미끄러짐을 관리하는 법",
-    "subtitle": "클레이가 아닌 개선을 위한 바람 기준, 야간 경기까지 무리 없이 적용",
-    "mainKeyword": "클레이가 아닌",
-    "relatedKeywords": [
-      "코트 환경",
-      "바람",
-      "야간 경기",
-      "실내 코트",
-      "컨디션",
-      "인조잔디에서도",
-      "미끄러짐을",
-      "관리하는"
-    ],
+    "subtitle": "Tennis Australia 표면 설명으로 본 경기 전 코트 점검표",
+    "mainKeyword": "인조잔디 미끄러짐",
+    "relatedKeywords": ["인조잔디 코트", "모래 인조잔디", "코트 점검", "발 디딤", "코트 관리"],
     "accentColors": [
       "#4d7c0f",
       "#f7fee7"
     ],
-    "excerpt": "클레이가 아닌 기준으로 바람, 야간 경기, 실내 코트를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "모래를 채운 인조잔디는 대체로 단단하지만 부분적으로 미끄러질 수 있다는 Tennis Australia 설명을 바탕으로, 경기 전에 확인할 모래 분포·발 디딤·보수 부분 점검표를 정리했습니다.",
     "badge": "예약 환경",
     "category": "코트·환경",
     "date": "2026-08-02",
     "scheduledAt": "2026-08-02T16:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-lime-100 text-lime-800 dark:bg-lime-900 dark:text-lime-300"
+    "categoryColor": "bg-lime-100 text-lime-800 dark:bg-lime-900 dark:text-lime-300",
+    "updatedAt": "2027-01-01T18:33:27+09:00"
   },
   {
     "id": "tf-title100-court-conditions-037",
@@ -1042,80 +974,46 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-court-conditions-038",
     "slug": "tf-title100-court-conditions-038",
-    "tags": [
-      "여름 저녁",
-      "코트 환경",
-      "바람",
-      "야간 경기",
-      "실내 코트",
-      "컨디션",
-      "경기에서",
-      "땀보다"
-    ],
-    "title": "여름 저녁 경기에서 땀보다 그립 미끄럼을 먼저 관리하기",
-    "subtitle": "여름 저녁 기준을 세우기 전에 바람와 야간 경기를 먼저 보는 이유",
-    "mainKeyword": "여름 저녁",
-    "relatedKeywords": [
-      "코트 환경",
-      "바람",
-      "야간 경기",
-      "실내 코트",
-      "컨디션",
-      "경기에서",
-      "땀보다",
-      "그립"
-    ],
+    "tags": ["오버그립", "그립 미끄러짐", "여름 테니스", "장비 관리", "동호회 테니스"],
+    "title": "여름 저녁 경기에서 땀보다 먼저 그립 미끄러짐 관리하기",
+    "subtitle": "Wilson 오버그립 안내로 본 경기 전 그립 점검표",
+    "mainKeyword": "그립 미끄러짐",
+    "relatedKeywords": ["오버그립 교체", "땀 그립", "여름 테니스", "그립 점검", "장비 관리"],
     "accentColors": [
       "#2563eb",
       "#eff6ff"
     ],
-    "excerpt": "여름 저녁 기준으로 바람, 야간 경기, 실내 코트를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "오버그립은 땀을 흡수하고 약간 끈적한 표면을 준다는 Wilson 설명과 교체 기준(경험칙)을 바탕으로, 여름 저녁 경기 전에 확인할 그립 점검표를 정리했습니다.",
     "badge": "예약 환경",
     "category": "코트·환경",
     "date": "2026-08-03",
     "scheduledAt": "2026-08-03T02:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-lime-100 text-lime-800 dark:bg-lime-900 dark:text-lime-300"
+    "categoryColor": "bg-lime-100 text-lime-800 dark:bg-lime-900 dark:text-lime-300",
+    "updatedAt": "2027-01-01T18:33:27+09:00"
   },
   {
     "id": "tf-title100-court-conditions-039",
     "slug": "tf-title100-court-conditions-039",
-    "tags": [
-      "겨울 새벽",
-      "코트 환경",
-      "바람",
-      "야간 경기",
-      "실내 코트",
-      "컨디션",
-      "레슨",
-      "몸이"
-    ],
-    "title": "겨울 새벽 레슨 전 몸이 덜 풀렸을 때 피해야 할 연습",
-    "subtitle": "겨울 새벽 검색자가 놓치기 쉬운 바람 신호와 야간 경기 적용 순서",
-    "mainKeyword": "겨울 새벽",
-    "relatedKeywords": [
-      "코트 환경",
-      "바람",
-      "야간 경기",
-      "실내 코트",
-      "컨디션",
-      "레슨",
-      "몸이",
-      "풀렸을"
-    ],
+    "tags": ["워밍업", "겨울 테니스", "아침 레슨", "동적 워밍업", "동호회 테니스"],
+    "title": "겨울 이른 아침 레슨, 몸이 덜 풀렸을 때 처음에 미룰 연습",
+    "subtitle": "USTA 워밍업 원칙으로 정리한 레슨 초반 순서표",
+    "mainKeyword": "겨울 아침 테니스 워밍업",
+    "relatedKeywords": ["동적 워밍업", "정적 스트레칭", "아침 레슨", "겨울 테니스", "연습 순서"],
     "accentColors": [
       "#7c3aed",
       "#f5f3ff"
     ],
-    "excerpt": "겨울 새벽 기준으로 바람, 야간 경기, 실내 코트를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "워밍업은 체온을 올리고 정적 스트레칭은 플레이 후에 하라는 USTA 설명을 바탕으로, 겨울 아침 레슨 초반에 미룰 연습과 먼저 할 동적 워밍업을 정리했습니다.",
     "badge": "예약 환경",
     "category": "코트·환경",
     "date": "2026-08-03",
     "scheduledAt": "2026-08-03T07:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-lime-100 text-lime-800 dark:bg-lime-900 dark:text-lime-300"
+    "categoryColor": "bg-lime-100 text-lime-800 dark:bg-lime-900 dark:text-lime-300",
+    "updatedAt": "2027-01-01T18:33:27+09:00"
   },
   {
     "id": "tf-title100-practice-planning-040",

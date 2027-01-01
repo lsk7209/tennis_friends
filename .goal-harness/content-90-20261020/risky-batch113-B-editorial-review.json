@@ -1,0 +1,296 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T18:36:01+09:00",
+  "reviewStage": "risky_batch113_B",
+  "sourceAccess": "WebFetch 2027-01-01 KST: Tennis Australia 'Artificial Grass' (stored copy, retrieval time unknown) — 2mm, sand purpose, playing-characteristics sentences verbatim; page has no footing statement (body correctly attributes footing to the sheet). Tennis Australia 'Sand Filled Artificial Grass Surface' Information Sheet (live, © 2003) — 'Generally firm footing, but can have partial slide', brushing, 'All courts ... require maintenance', patching 'possible trip risk' confirmed. Wilson 'How to Change Your Tennis Overgrip' (stored copy, retrieval time unknown) — sweaty-palm, moisture/slightly sticky, 'no rule of thumb ... look and feel', 'probably a good rule to change your overgrip as many times a month as you play in a week', example 'at least twice a month' confirmed; article promotes Wilson Pro Overgrip (not repeated in page). USTA Player Development 'Dynamic Warm-up and Flexibility Training for Tennis' (stored copy retrieved 2026-12-31 12:04 UTC; dated 2017-10-06) — body temperature, dynamic warm-up systems, static stretching force/power >1 hour, after play, exercise list, abs engaged confirmed; no cold-weather or injury-prevention text in body. No internal links, rules or health lines in the three bodies. Not verified (time limit): rendered HTML, table scrolling, colour contrast.",
+  "scope": "/blog/tf-title100-court-conditions-036; /blog/tf-title100-court-conditions-038; /blog/tf-title100-court-conditions-039",
+  "items": [
+    {
+      "route": "/blog/tf-title100-court-conditions-036",
+      "contentHash": "e2ad53bfa4cedded119948bb7f12a302bec949e09b9172140c88deeda35eb150",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Tennis Australia 페이지의 '파일 끝에서 약 2mm 아래까지', '모래의 목적은 카펫 고정', '플레이 특성은 제품 종류·연수·상태에 따라 다르다' 문장이 원문과 일치합니다.",
+        "안내서의 'Generally firm footing, but can have partial slide', 브러싱(다짐 완화·모래 재분배), '모든 코트는 관리가 필요' 문장을 원문 그대로 옮겼습니다.",
+        "신발·밑창 권고가 출처에 없다고 밝히고 제품을 추천하지 않으며, 부상 예방·결과 보장을 하지 않습니다. 건강·규칙 문장이 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입 문단",
+          "reason": "'국내 동호회 코트 가운데에는 모래를 채운 인조잔디가 많습니다'는 출처 없는 국내 현황 단정입니다.",
+          "fix": "'모래를 채운 인조잔디 코트도 있습니다'처럼 현황 단정을 빼거나 국내 공식 자료를 붙이세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "Sand Filled Artificial Grass Surface 안내서는 'Copyright © 2003 Tennis Australia' 표기의 2003년 정보지인데, 본문은 확인일만 적고 작성 연도를 밝히지 않습니다.",
+          "fix": "참고 자료에 '2003년 작성 정보지'를 표기하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "경기 중에 할 수 있는 조정",
+          "reason": "조정 3가지(중앙 복귀 늘리기, 파트너와 공유, 관리자에게 알리기)가 일반적이고, 제목이 말하는 '미끄러짐 관리'의 움직임 쪽 실천 내용이 얇습니다.",
+          "fix": "밀리는 구역을 지날 때의 구체적 선택(예: 그 구역 위치를 기록해 다음 경기 코트 선택에 쓰기)을 편집부 제안으로 보강하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "공식 설명 4줄과 점검표 한 개로 구성되어, 모래 몰림이 생기는 위치·원인 등 깊이 있는 설명이 부족합니다.",
+          "fix": "안내서의 관리 관련 내용(브러싱 소홀 시 장기적 문제 등)을 인용해 왜 코트마다 다른지 한 단락 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "'편집부 제안' 표기가 제목·표·FAQ마다 반복되어 읽는 흐름이 끊깁니다.",
+          "fix": "섹션 제목에 한 번만 표기하고 문장 안 반복은 줄이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목 vs 본문",
+          "reason": "제목은 '미끄러짐을 관리하는 법'이지만 본문 대부분은 코트 점검이며 발의 움직임 관리는 짧습니다.",
+          "fix": "부제처럼 '코트 점검' 중심임을 제목에 반영하거나 움직임 조정 부분을 늘리세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "점검 기록표",
+          "reason": "4열 표가 모바일에서 가로 스크롤되는지 렌더링을 확인하지 못했습니다.",
+          "fix": "표에 가로 스크롤 래퍼를 적용했는지 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ta-artificial-grass",
+          "url": "https://tennis.com.au/learn/courts-and-surfaces/surfaces/artificial-grass",
+          "official": true,
+          "checkedAt": "2027-01-01T18:36:01+09:00",
+          "claims": [
+            "모래 약 2mm",
+            "모래는 카펫 고정 목적",
+            "플레이 특성은 제품·연수·상태에 따라 다름"
+          ]
+        },
+        {
+          "id": "ta-sand-filled-sheet",
+          "url": "https://tennis.com.au/doc/sand-filled-artificial-grass-surface-guide",
+          "official": true,
+          "checkedAt": "2027-01-01T18:36:01+09:00",
+          "claims": [
+            "Generally firm footing, but can have partial slide",
+            "브러싱은 다짐 완화·모래 재분배",
+            "모든 코트는 관리 필요",
+            "임시 보수는 걸려 넘어질 위험(possible trip risk)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "안내서의 trip risk 문장은 소유주가 문제 부위를 임시로 때우는(patching) 경우에 관한 것입니다. 본문 '보수한 부분은 걸려 넘어질 위험이 생길 수 있다'는 의미상 대체로 맞지만, '임시로 때운 부분'으로 좁히면 더 정확합니다.",
+        "내부 링크 없음. Tennis Australia 페이지는 WebFetch 저장본(검색 시각 미상), 안내서는 라이브 응답으로 읽었습니다."
+      ],
+      "reviewedAt": "2027-01-01T18:36:01+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-court-conditions-038",
+      "contentHash": "7cafeb8d9fff375339ea76365f839b0d4be78a6af5014f7638a4d431f718b1c3",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Wilson 문장 세 개(땀에 젖은 손바닥에서 라켓이 미끄러짐, 수분 흡수와 약간 끈적한 표면, 교체에 정해진 규칙이 없고 보기와 느낌으로 안다)가 원문과 의미상 일치합니다.",
+        "'일주일에 치는 횟수만큼 한 달에 교체'를 Wilson의 대략적 기준('probably a good rule')으로 정확히 표시하고 공식 규정이 아니라고 밝혔습니다.",
+        "Wilson 원문은 자사 Pro Overgrip을 홍보하지만 본문은 제품을 추천하지 않고, 더위 관련 건강 문제를 다루지 않는다고 명시합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "교체 기준 예시 문단",
+          "reason": "Wilson 예시는 '일주일에 두 번 치면 한 달에 최소 두 번(at least twice)'인데 본문은 '한 달에 두 번 교체하는 셈'으로 '최소'를 뺐습니다.",
+          "fix": "'한 달에 최소 두 번'으로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "유일한 출처가 제품 판매 페이지로 연결되는 제조사 블로그(작성일 표시 없음)입니다.",
+          "fix": "참고 자료에 '제조사 블로그, 작성일 미표시'를 밝히고, 가능하면 협회 자료를 하나 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "미끄러지기 시작했을 때",
+          "reason": "대응 3단계(수건, 기록, 규정 확인)가 일반적이고 '포인트 사이 정해진 시간'이 무엇인지 설명이 없어 실천 정보가 얇습니다.",
+          "fix": "'정해진 시간'이 대회 규정에 따른다는 점을 규칙 수치 없이 분명히 하거나 문구를 '포인트 사이'로 단순화하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "출처 3줄과 점검표 한 개 수준으로, 오버그립 교체 방법(원문 제목의 핵심)을 다루지 않습니다.",
+          "fix": "Wilson 글의 교체 절차 요지를 인용해 한 단락 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "제목",
+          "reason": "'땀보다 먼저 그립 미끄러짐 관리하기'는 의미가 모호합니다(땀을 관리하기 전에? 땀이 나기 전에?).",
+          "fix": "'땀이 나기 전에 그립 미끄러짐 대비하기'처럼 고치세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목 vs 본문",
+          "reason": "'여름 저녁'이라는 상황 설정에 맞춘 내용은 도입 문단 정도이고 출처는 계절을 다루지 않습니다.",
+          "fix": "출처가 계절을 다루지 않는다는 점을 한 줄 밝히세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "점검 기록표",
+          "reason": "4열 표의 모바일 렌더링을 확인하지 못했습니다.",
+          "fix": "가로 스크롤 래퍼를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wilson-overgrip",
+          "url": "https://www.wilson.com/en-gb/blog/tennis/how-change-your-tennis-overgrip",
+          "official": true,
+          "checkedAt": "2027-01-01T18:36:01+09:00",
+          "claims": [
+            "땀에 젖은 손바닥에서 라켓이 미끄러짐",
+            "좋은 오버그립은 수분 흡수·약간 끈적한 표면",
+            "정해진 규칙 없음, 보기와 느낌으로 판단",
+            "주당 경기 횟수만큼 월 교체(probably a good rule)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "Wilson은 제조사로 제품 관련 1차 자료입니다(official=true로 표기, 협회 자료는 아님).",
+        "건강 문장 없음, 내부 링크 없음. Wilson 페이지는 WebFetch 저장본(검색 시각 미상)으로 읽었습니다."
+      ],
+      "reviewedAt": "2027-01-01T18:36:01+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-court-conditions-039",
+      "contentHash": "a677378ae1412227df5b3077f9403906e2e79150370a0ee1b1f059c72453809b",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 문장('체온을 올려 근육이 더 효율적으로 일하게', 정적 스트레칭이 힘과 파워를 줄이고 한 시간 넘게 갈 수 있음, 플레이 후에 하라)과 예시 동작·'복부에 힘을 준 채 조절' 지시가 원문과 일치합니다.",
+        "USTA 글이 추운 날씨를 다루지 않는다고 본문·FAQ·참고 자료에서 세 번 밝히고, 겨울 순서는 편집부 판단으로 분리했습니다.",
+        "부상 예방·실력 향상을 약속하지 않고 건강 판단을 다루지 않는다고 명시합니다. 게시일(2017-10-06)이 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "순서표 '먼저' 행 이유 칸",
+          "reason": "'동적 워밍업이 몸 전체를 준비시킴'은 USTA의 '심장·폐·근육·움직임 패턴·신경계'를 '몸 전체'로 넓힌 요약입니다.",
+          "fix": "'심폐·근육·움직임 패턴·신경계를 준비시킴'으로 원문 범위를 지키세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "단일 출처이며 2017년 글로 오래되었습니다.",
+          "fix": "최신 협회 워밍업 자료를 하나 더 확인해 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "순서표",
+          "reason": "미룰 연습 3개 중 2개가 편집부 판단이고, 동적 워밍업 시간·횟수(USTA의 레그 스윙 10회 등)를 옮기지 않아 바로 따라 하기 어렵습니다.",
+          "fix": "USTA 예시 동작의 횟수 표기(예: 레그 스윙 앞뒤·옆 10회씩)를 인용해 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "USTA 원칙 요약과 표 하나로 구성되어 깊이가 얇습니다.",
+          "fix": "USTA가 든 동작별 요령(하이 니: 무릎·발끝 올리기 등)을 인용해 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "'편집부 제안' 반복 표기가 많습니다.",
+          "fix": "섹션 단위로 한 번만 표기하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목·부제",
+          "reason": "제목의 '겨울' 상황은 출처가 다루지 않아 핵심 답(미룰 연습)이 대부분 편집부 판단입니다(밝힘은 있음).",
+          "fix": "부제에 '추위 관련 내용은 편집부 판단'을 짧게 밝히세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "순서표",
+          "reason": "표의 모바일 렌더링을 확인하지 못했습니다.",
+          "fix": "가로 스크롤 래퍼를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-dynamic-warmup",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/dynamic-warm-up-and-flexibility-training.html",
+          "official": true,
+          "checkedAt": "2027-01-01T18:36:01+09:00",
+          "claims": [
+            "워밍업은 체온을 올려 근육이 더 효율적으로 일하게 함",
+            "동적 워밍업은 심폐·근육·움직임 패턴·신경계 준비",
+            "정적 스트레칭은 힘·파워 감소, 한 시간 넘게 지속 가능, 플레이 후에",
+            "예시 동작과 복부에 힘을 준 채 조절",
+            "2017-10-06 게시, 추운 날씨 언급 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "USTA 본문에는 부상 예방 문장이 없고(메타 키워드에만 있음), 본문도 부상 예방을 주장하지 않습니다.",
+        "건강 문장 없음, 내부 링크 없음. USTA 페이지는 WebFetch 저장본(2026-12-31 12:04 UTC 검색)으로 읽었습니다."
+      ],
+      "reviewedAt": "2027-01-01T18:36:01+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T18:36:01+09:00",
+  "postReviewEdits": []
+}

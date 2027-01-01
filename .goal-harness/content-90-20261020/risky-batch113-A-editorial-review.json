@@ -1,0 +1,309 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T18:35:55+09:00",
+  "reviewStage": "risky_batch113_A",
+  "sourceAccess": "WebFetch 2027-01-01 KST: Tennis Ireland 'Tennis Unlocked: Playing in the Wind' (stored copy retrieved 2027-01-01 03:51 UTC; author metadata Laura Daly, coach Peter Farrell, 2025-10-17) — wind behind/against/crosswind tips, frustration and 'whoever adapts best' lines confirmed; no return-of-serve advice. LTA 'Simple steps to improve your return of serve' (Matt Smith, no date shown; stored copy retrieved 2026-12-31 20:35 UTC) — ready position, read elements, stand further back, first/second serve swing, racket back before bounce confirmed; no mention of wind, lights, night or indoor. ITF 'Tennis Surfaces Classification' (live) — five CPR categories, 'purely on the basis of its Court Pace Rating', no endorsement confirmed; no indoor mention. Not verified (time limit): rendered HTML, colour contrast, table scrolling; proposal-A.json not cross-read in detail.",
+  "scope": "/blog/tf-title100-court-conditions-033; /blog/tf-title100-court-conditions-034; /blog/tf-title100-court-conditions-035",
+  "items": [
+    {
+      "route": "/blog/tf-title100-court-conditions-033",
+      "contentHash": "7c2038161c87e35e46f6bf2a0263266c1eef7ba0f5177631eeb428257401ab57",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Tennis Ireland 기사(2025-10-17, 코치 Peter Farrell)의 등바람·맞바람·옆바람 조정 세 가지가 원문(Aim lower/more topspin/less power 등)과 뜻이 그대로 일치합니다.",
+        "‘대부분의 선수가 바람 속 경기를 답답해한다’, ‘더 잘 적응하는 쪽이 이길 가능성이 크다’ 인용도 원문과 일치하며, 기사에 리턴 전용 조언이 없다는 점을 본문에서 밝힙니다.",
+        "LTA 리턴 설명(ready, read, react, 준비 자세, 첫 서브 스윙 줄이기, 두 번째 서브 긴 스윙)이 원문과 일치하고, 바람 적용은 편집부 제안이라고 명시합니다.",
+        "리턴·서브 실수 비교 통계가 없다고 솔직히 밝혀 수치를 지어내지 않았고, 승리·향상 약속이 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘바람 방향별로 공식 자료가 말하는 조정’ 옆바람 항목",
+          "reason": "원문은 ‘크로스코트나 다운더라인 샷을 칠 때’ 바람이 공을 트램라인 쪽으로 밀 수 있는 쪽에 여유를 두라고 하는데, 본문은 샷 종류 조건을 빼고 요약했습니다.",
+          "fix": "‘크로스코트나 다운더라인으로 칠 때’라는 조건을 넣으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "제목의 핵심(바람 부는 날 리턴)",
+          "reason": "두 출처 모두 ‘바람 속 리턴’을 직접 다루지 않아, 핵심 조언은 두 자료를 잇는 편집부 추론입니다(표시는 있음).",
+          "fix": "바람 속 리턴을 직접 다룬 공식 코칭 자료가 있으면 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "‘편집부 제안: 리턴 전 10초 점검’",
+          "reason": "Tennis Ireland 조정(힘 덜/힘 더)과 LTA의 첫 서브 ‘막아 넘기기’가 어떻게 함께 적용되는지 설명이 없어 실제 리턴 동작 선택이 모호합니다.",
+          "fix": "두 조언이 겹칠 때 무엇을 우선할지 편집부 제안으로 한 줄 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "형제 글(034·035)과 LTA 설명 단락이 거의 같아 이 글만의 내용은 바람 조정 부분에 한정됩니다.",
+          "fix": "LTA 단락을 줄이고 바람 방향별 리턴 기록 해석을 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "Tennis Ireland·LTA 인용 단락",
+          "reason": "한국어 번역문을 큰따옴표로 묶어 원문 직접 인용처럼 보입니다.",
+          "fix": "번역 요약임을 밝히거나 핵심 원문 구절을 병기하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목·부제",
+          "reason": "부제 ‘공식 코칭 자료로 정리’는 리턴 조정이 공식 자료에 있는 것처럼 읽힐 수 있습니다.",
+          "fix": "부제에 ‘편집부 적용’을 덧붙이세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "기록표/판단표 전체",
+          "reason": "렌더링된 HTML, 표 가로 스크롤, 색 대비(4.5:1)를 시간 제한으로 직접 확인하지 못했습니다.",
+          "fix": "모바일 화면에서 표가 스크롤되고 본문 대비가 4.5:1 이상인지 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "tennis-ireland-wind",
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-playing-in-the-wind",
+          "official": true,
+          "checkedAt": "2027-01-01T18:35:12+09:00",
+          "claims": [
+            "등바람: 더 낮게, 톱스핀 더, 힘 덜",
+            "맞바람: 더 높게, 톱스핀 덜, 힘 더",
+            "옆바람: 트램라인 쪽 여유",
+            "답답함·적응 문장",
+            "리턴 전용 조언 없음"
+          ]
+        },
+        {
+          "id": "lta-return",
+          "url": "https://www.lta.org.uk/advantage-home/content/simple-steps-to-improving-your-return-of-serve",
+          "official": true,
+          "checkedAt": "2027-01-01T18:35:12+09:00",
+          "claims": [
+            "ready, read, react",
+            "준비 자세",
+            "첫 서브 막아 넘기기·스윙 줄이기",
+            "두 번째 서브 긴 스윙"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "Tennis Ireland 페이지 메타데이터상 작성자는 Laura Daly이고 조언 주체는 코치 Peter Farrell입니다. 본문 표기(코치 Peter Farrell의 시리즈)는 오류는 아닙니다.",
+        "본문에 내부 링크·규칙·건강 문장 없음."
+      ],
+      "reviewedAt": "2027-01-01T18:35:55+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-court-conditions-034",
+      "contentHash": "00da9b1ceede4b3476d85b72d8832c1e2b83d798c4a3d5fd2d78dff3863f7a04",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 준비 자세(racket out in-front, legs nice and wide, knees bent, chest up, balls of your feet ready to pounce)와 읽기 요소(높이·깊이·방향·회전·속도)가 원문과 일치합니다.",
+        "빠른 서브에 더 뒤에 서서 시간을 번다, 시간이 부족하면 스윙을 줄인다, 바운드 전 라켓을 뒤로 가져간다는 설명이 원문과 일치합니다.",
+        "LTA가 야간 경기를 다루지 않는다는 점과 조명 원인을 단정하지 않는다는 점을 본문·FAQ에서 분명히 밝힙니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘편집부 제안: 야간 경기 첫 게임 점검 순서’ 1번",
+          "reason": "‘한 걸음 뒤’라는 거리는 출처에 없는 구체값입니다(편집부 제안 안에 있긴 함).",
+          "fix": "‘조금 뒤에서’처럼 출처 표현(further back)에 맞추거나 편집부 가정임을 그 줄에 밝히세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "제목의 핵심(야간 경기)",
+          "reason": "핵심 상황(야간·공이 늦게 보임)을 다룬 출처가 없고 LTA 한 곳만 인용합니다(편집부 적용 표시는 있음).",
+          "fix": "야간·조명 환경을 다룬 공식 자료가 있으면 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "야간 경기 고유의 점검(조명 위치, 공이 잘 보이는 자리 등)은 없고 일반 리턴 준비 내용이 대부분입니다.",
+          "fix": "출처 없이 단정하지 않는 선에서 야간 경기에서 기록할 관찰 항목을 편집부 제안으로 보강하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "LTA 인용 단락",
+          "reason": "033·035와 LTA 단락이 거의 겹쳐 형제 글과의 차별성이 약합니다.",
+          "fix": "읽기 단계(높이·깊이·방향·회전·속도)를 야간 관찰과 연결하는 편집부 제안을 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "LTA 인용 단락",
+          "reason": "한국어 번역문을 큰따옴표로 묶어 원문 직접 인용처럼 보입니다.",
+          "fix": "번역 요약임을 밝히거나 원문 구절을 병기하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목·요약",
+          "reason": "제목은 ‘공이 늦게 보일 때’를 다루지만 본문은 리턴 장면에만 한정되어 랠리 중 늦게 보이는 경우는 답하지 않습니다.",
+          "fix": "리턴 장면에 한정한다는 점을 도입부나 부제에 밝히세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "기록표/판단표 전체",
+          "reason": "렌더링된 HTML, 표 가로 스크롤, 색 대비(4.5:1)를 시간 제한으로 직접 확인하지 못했습니다.",
+          "fix": "모바일 화면에서 표가 스크롤되고 본문 대비가 4.5:1 이상인지 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-return",
+          "url": "https://www.lta.org.uk/advantage-home/content/simple-steps-to-improving-your-return-of-serve",
+          "official": true,
+          "checkedAt": "2027-01-01T18:35:12+09:00",
+          "claims": [
+            "ready, read, react",
+            "준비 자세",
+            "읽기 요소",
+            "빠른 서브엔 더 뒤에",
+            "시간 부족 시 스윙 줄이기",
+            "바운드 전 라켓 뒤로",
+            "야간·조명 언급 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "본문에 내부 링크·규칙·건강 문장 없음."
+      ],
+      "reviewedAt": "2027-01-01T18:35:55+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-court-conditions-035",
+      "contentHash": "2f5b5faaeae3beb481f088922d03f06daa6d3de0da2689c1567fffb26da15eec",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ITF 분류 설명(Court Pace Rating에 따른 다섯 범주 1 Slow~5 Fast, CPR만으로 분류, 승인·보증 아님)이 원문과 일치하고, 페이지가 실내 코트를 언급하지 않는다는 점도 정확히 밝힙니다.",
+        "‘실내 코트는 모두 빠르다’고 단정하지 않고, 스윙을 줄일 길이 수치가 출처에 없다고 밝혀 수치를 지어내지 않았습니다.",
+        "LTA의 첫 서브(막아 넘기기·스윙 줄이기)와 두 번째 서브(긴 스윙) 설명이 원문과 일치하며, 랠리 적용 행은 ‘출처 없음·편집부 제안’으로 표시했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘편집부 제안: 실내 코트 첫 세트 적용 순서’ 3번",
+          "reason": "LTA의 두 번째 서브 설명을 ‘느린 공’ 전반으로 넓혔습니다(섹션 제목에 편집부 제안 표시는 있음).",
+          "fix": "‘느린 공’은 편집부 확장임을 그 줄에 밝히거나 두 번째 서브로 한정하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "제목의 핵심(실내 코트 스윙)",
+          "reason": "LTA 설명은 리턴에 관한 것이고 ITF 페이지는 실내를 다루지 않아, 실내 코트 스윙 기준은 편집부 적용입니다(표시는 있음).",
+          "fix": "실내 코트 적응을 다룬 공식 코칭 자료가 있으면 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "‘코트 빠르기는 표면마다 다릅니다’",
+          "reason": "ITF 범주 설명은 사실이지만 동호인이 실제로 코트 범주를 확인할 방법(ITF 분류 제품 목록 등)을 안내하지 않아 활용도가 낮습니다.",
+          "fix": "ITF 분류 표면 목록을 찾는 방법을 한 줄 안내하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "LTA 인용 단락",
+          "reason": "033·034와 LTA 단락이 거의 겹칩니다.",
+          "fix": "실내 코트 고유의 관찰 항목을 편집부 제안으로 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "LTA·ITF 인용 단락",
+          "reason": "한국어 번역문을 큰따옴표로 묶어 원문 직접 인용처럼 보입니다.",
+          "fix": "번역 요약임을 밝히거나 원문 구절을 병기하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "‘스윙을 줄이는 기준’은 본문상 리턴(첫 서브) 기준만 출처가 있어, 랠리 중 기준은 답이 약합니다.",
+          "fix": "제목·요약에 리턴 중심임을 밝히세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "기록표/판단표 전체",
+          "reason": "렌더링된 HTML, 표 가로 스크롤, 색 대비(4.5:1)를 시간 제한으로 직접 확인하지 못했습니다.",
+          "fix": "모바일 화면에서 표가 스크롤되고 본문 대비가 4.5:1 이상인지 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-classified-surfaces",
+          "url": "https://www.world.tennis/en/about-us/tennis-tech/classified-surfaces/",
+          "official": true,
+          "checkedAt": "2027-01-01T18:35:12+09:00",
+          "claims": [
+            "Court Pace Rating 다섯 범주",
+            "CPR만으로 분류",
+            "승인·보증 아님",
+            "실내 언급 없음"
+          ]
+        },
+        {
+          "id": "lta-return",
+          "url": "https://www.lta.org.uk/advantage-home/content/simple-steps-to-improving-your-return-of-serve",
+          "official": true,
+          "checkedAt": "2027-01-01T18:35:12+09:00",
+          "claims": [
+            "첫 서브: 공을 코트 안으로, 막아 넘기기, 스윙 줄이기",
+            "두 번째 서브: 긴 스윙으로 스스로 속도"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "본문에 내부 링크·규칙·건강 문장 없음."
+      ],
+      "reviewedAt": "2027-01-01T18:35:55+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T18:35:55+09:00",
+  "postReviewEdits": []
+}
