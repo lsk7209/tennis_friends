@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:49:58.322Z",
+  "updatedAt": "2027-01-01T13:05:39.553Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -14992,9 +14992,9 @@
         "src/data/blog-posts-aw-300.js",
         "src/data/blog-posts-part16-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 116 author (executor); Risky batch 116 fix authors (executor)",
+      "readerQuestion": "비가 그친 뒤 코트를 써도 되는지 어떻게 판단하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "bfc5e3865dd4a8dc5708b6b62d019094f6587fc83ae87531d7e905fc384b2647",
@@ -15004,18 +15004,63 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "118c6c331b28213430ed1b6b951f1f0e6bc72dfacd6b9b063b1b9b29b4550a6d",
-        "scores": {},
-        "score": null,
+        "contentHash": "5045f53b11150834978ed1729e8a7be2b7875c5a473d2eb13b5b3baa53fc6c26",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 14,
+          "language": 10,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennis.com.au/tennisgeelonginc/files/2019/06/Unplayable-Courts-Finals.pdf",
+          "checkedAt": "2027-01-01T22:04:49+09:00",
+          "claims": [
+            "부상 가능성이 합리적이면 사용 불가",
+            "비·이끼·곰팡이·조류",
+            "보이는 물기 제거, 스퀴지/롤러",
+            "그늘 예시, 긁었을 때 접지 약함",
+            "인조잔디 물빛 막·물 고임",
+            "상식과 선수 안전 우선",
+            "양 팀 동의 시 시작"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch116-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://lta.org.uk/news/top-five-tips-for-playing-tennis-in-winter",
+          "checkedAt": "2027-01-01T22:04:49+09:00",
+          "claims": [
+            "세션 전·중 코트 상태 점검",
+            "비·미끄러짐·사용 불가 시 즉시 중단",
+            "장비가 젖어 경기 어려움",
+            "게시일 2025-11-11"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch116-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2027-01-01T22:04:49+09:00",
+          "claims": [
+            "부록 VII 레프리의 경기 중단(어둠·날씨·나쁜 코트 상태)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch116-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T22:04:49+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch116-A-editorial-review.json",
+        "contentHash": "5045f53b11150834978ed1729e8a7be2b7875c5a473d2eb13b5b3baa53fc6c26"
       },
       "checks": [],
       "deployment": {
@@ -15029,7 +15074,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -15472,9 +15517,9 @@
         "src/data/blog-posts-aw-300.js",
         "src/data/blog-posts-part16-overrides.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 116 author (executor); Risky batch 116 fix authors (executor)",
+      "readerQuestion": "테니스 완전 초보가 출근 전 시간에 시작하려면 무엇을 준비해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "41e526b5ca7e25b21340f25d6debb76a5ace1a9cb55b74ae3b7c271d8074f859",
@@ -15484,18 +15529,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "24b3c861ad1084b4f42138e42ff743b8b56eb707bed3cf8c2e2b877292a493ce",
-        "scores": {},
-        "score": null,
+        "contentHash": "53efba34bbdd9b9ecd272e58fb5a1063d12431121d19c6bb40542cd9e3183a81",
+        "scores": {
+          "facts": 23,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 10,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://lta.org.uk/news/top-five-tips-for-playing-tennis-in-winter",
+          "checkedAt": "2027-01-01T22:04:49+09:00",
+          "claims": [
+            "신발 문장",
+            "준비운동 문장",
+            "세션 전·중 점검, 비·미끄러짐·사용 불가 시 즉시 중단"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch116-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/stay-current/missourivalley/oklahoma/a-guide-to-what-to-include-in-your-tennis-bag.html",
+          "checkedAt": "2027-01-01T22:04:49+09:00",
+          "claims": [
+            "물·스포츠음료, 간식, 수건, 모자·바이저, 선크림, 갈아입을 옷, 구급함·밴드, 노트"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch116-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T22:04:49+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch116-A-editorial-review.json",
+        "contentHash": "53efba34bbdd9b9ecd272e58fb5a1063d12431121d19c6bb40542cd9e3183a81"
       },
       "checks": [],
       "deployment": {
@@ -15509,7 +15583,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
