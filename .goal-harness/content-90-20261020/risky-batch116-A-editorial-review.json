@@ -1,0 +1,219 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T22:04:49+09:00",
+  "reviewStage": "risky_batch116_A",
+  "sourceAccess": "WebFetch 2027-01-01 KST: ITF Rules of Tennis 2026 PDF (stored copy retrieved 2026-12-31 16:23 UTC) — Rule 4 Case 4, Rule 29(a)(b)(c), Appendix VII (referee 'may also stop or suspend play in the case of darkness, weather or adverse court conditions'; chair umpire may stop at any time) confirmed; LTA 'Top five tips for playing tennis in winter' (11 Nov 2025) — court monitoring, stop-immediately line, wet equipment, footwear, warm-up confirmed; Tennis Geelong 'Section 5 Unplayable Courts' PDF on tennis.com.au (stored copy, retrieval date unknown; tool returned a condensed reading, not the full verbatim text) — regional competition document; USTA Missouri Valley 'A Guide to What to Include in Your Tennis Bag' (Aaron Marchitti, 28 Jun 2021) — 14 items confirmed, article addresses students heading into summer tournament play, not league matches. Not verified: rendered HTML, colour contrast; the 'cold weather' drying line in the Geelong PDF was not found in the condensed reading.",
+  "scope": "/blog/aw-101-court; /blog/aw-110-beginner",
+  "items": [
+    {
+      "route": "/blog/aw-101-court",
+      "contentHash": "5045f53b11150834978ed1729e8a7be2b7875c5a473d2eb13b5b3baa53fc6c26",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 14,
+        "language": 10,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "Tennis Geelong 문서의 핵심 문장('부상 가능성이 합리적으로 있으면 사용할 수 없는 코트', 비·이끼·곰팡이·조류, 선수들이 보이는 물기를 걷어 낼 것, 하드코트 스퀴지·인조잔디 롤러, 상식과 선수 안전 우선, 양 팀이 동의하면 시작)이 원문과 뜻이 일치합니다.",
+        "LTA 인용('세션 전과 중에 코트 상태를 자주 살피라', '비가 오거나 누군가 미끄러지거나 코트를 쓸 수 없게 되면 즉시 멈추라', 장비가 젖어 경기가 어려워짐)이 2025-11-11 원문과 일치합니다.",
+        "ITF 2026 부록 VII의 '레프리는 어둠, 날씨, 나쁜 코트 상태 때문에 경기를 멈추거나 중단할 수도 있다'를 정확히 옮겼고, 기다릴 시간 숫자가 자료에 없다고 밝혀 숫자를 지어내지 않았습니다.",
+        "점검표 각 행에 출처를 달고 순서는 편집부 제안이라고 구분했으며, 제목(물기·접지·이끼 점검표)에 본문이 그대로 답합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘공식 자료가 주는 판단 기준’ 둘째 문단, 점검표 ‘마르는 조건’ 행",
+          "reason": "Tennis Geelong 문서는 나무 그늘로 젖어 있는 예와 인조잔디가 마를 시간·조건이 부족한 경우를 들 뿐, ‘추운 날씨’를 마르지 않는 이유로 든 문장은 이번 확인에서 찾지 못했습니다.",
+          "fix": "‘추운 날씨’를 빼거나 ‘마를 시간이나 조건이 충분하지 않으면’으로 원문에 맞추세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ ‘대회 중이면 누가 판단하나요?’ 및 ‘대회나 클럽 경기라면’ 단락",
+          "reason": "부록 VII은 레프리 외에 체어 엄파이어도 필요하다고 판단하면 언제든 경기를 멈추거나 중단할 수 있다고 적는데, ‘누가 판단하나’ 답에서 체어 엄파이어가 빠졌습니다.",
+          "fix": "‘체어 엄파이어도 필요하거나 적절하다고 판단하면 언제든 경기를 멈출 수 있다’를 함께 적으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "요약 상자와 참고 자료의 Tennis Geelong 표기",
+          "reason": "Tennis Geelong 문서는 지역 협회(Geelong) 대회용 규정인데 ‘Tennis Australia 사이트 게시 문서’로만 소개해 전국·공식 기준처럼 읽힐 수 있습니다.",
+          "fix": "‘호주 지역 협회 Tennis Geelong의 대회 규정(지역 문서)’이라고 분명히 밝히세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "점검표 ‘이끼·조류’ 행",
+          "reason": "‘초록·검은 얼룩’이라는 관찰 기준은 원문에 없는 편집부 표현인데 출처 칸에 Tennis Geelong만 적혀 있습니다.",
+          "fix": "해당 칸에 ‘관찰 기준: 편집부 제안’을 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "점검표 전체",
+          "reason": "원문은 하드코트(Plexipave)와 인조잔디 신호를 따로 제시하는데(인조잔디: 물빛 막·철벅 소리), 점검표는 표면 구분 없이 섞었습니다.",
+          "fix": "표면별(하드/인조잔디) 열이나 주석을 추가하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "점검표(4열 표)",
+          "reason": "모바일에서 4열 표가 가로 스크롤 없이 읽히는지 확인되지 않았고 표에 caption 외 요약 설명이 없습니다.",
+          "fix": "표 위에 한 줄 요약을 두거나 모바일 스크롤 처리를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "tennis-geelong-s5",
+          "url": "https://www.tennis.com.au/tennisgeelonginc/files/2019/06/Unplayable-Courts-Finals.pdf",
+          "official": true,
+          "checkedAt": "2027-01-01T22:04:49+09:00",
+          "claims": [
+            "부상 가능성이 합리적이면 사용 불가",
+            "비·이끼·곰팡이·조류",
+            "보이는 물기 제거, 스퀴지/롤러",
+            "그늘 예시, 긁었을 때 접지 약함",
+            "인조잔디 물빛 막·물 고임",
+            "상식과 선수 안전 우선",
+            "양 팀 동의 시 시작"
+          ]
+        },
+        {
+          "id": "lta-winter-2025",
+          "url": "https://lta.org.uk/news/top-five-tips-for-playing-tennis-in-winter",
+          "official": true,
+          "checkedAt": "2027-01-01T22:04:49+09:00",
+          "claims": [
+            "세션 전·중 코트 상태 점검",
+            "비·미끄러짐·사용 불가 시 즉시 중단",
+            "장비가 젖어 경기 어려움",
+            "게시일 2025-11-11"
+          ]
+        },
+        {
+          "id": "itf-rules-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2027-01-01T22:04:49+09:00",
+          "claims": [
+            "부록 VII 레프리의 경기 중단(어둠·날씨·나쁜 코트 상태)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 /blog/aw-104-match 본문 존재 확인.",
+        "건강·응급 문장 없음. 승리·부상 예방 약속 없음."
+      ],
+      "reviewedAt": "2027-01-01T22:04:49+09:00"
+    },
+    {
+      "route": "/blog/aw-110-beginner",
+      "contentHash": "53efba34bbdd9b9ecd272e58fb5a1063d12431121d19c6bb40542cd9e3183a81",
+      "scores": {
+        "facts": 23,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 10,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 인용(‘어떤 날씨에서든, 특히 젖거나 미끄러운 조건에서 좋은 신발이 꼭 필요’, ‘준비운동은 일 년 내내 중요하지만 겨울에는 더 중요’, 세션 전·중 점검과 즉시 중단)이 원문과 일치합니다.",
+        "USTA 준비물 항목이 원문과 일치하고, 제품 추천을 하지 않는다고 밝혔습니다.",
+        "준비운동 시간·횟수 숫자가 자료에 없다고 밝혀 숫자를 지어내지 않았고, 부상 예방이나 실력 향상 약속이 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입 ‘아침 코트는 젖어 있거나 쌀쌀할 때가 많습니다’",
+          "reason": "출처 없는 일반화입니다.",
+          "fix": "‘젖어 있거나 쌀쌀할 수 있습니다’처럼 낮추거나 편집부 관찰로 표시하세요."
+        },
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘처음 시작할 때 정해 둘 것’ 첫 문장",
+          "reason": "‘완전 초보는 레슨이나 입문반으로 시작하는 경우가 많다’는 출처 없는 일반 서술입니다.",
+          "fix": "편집부 제안 문장으로 바꾸거나 출처를 다세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "요약 상자·FAQ ‘이슬이나 비로 젖어 있으면요?’",
+          "reason": "LTA 글은 겨울 테니스 팁인데 출근 전(이른 아침) 상황에 적용한다는 점을 밝히지 않았고, 이슬은 원문에 없습니다.",
+          "fix": "‘LTA 겨울 팁을 아침 상황에 적용한 것’이라고 밝히고, 이슬은 ‘미끄러우면 멈춘다’ 기준의 편집부 적용이라고 표시하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "완전 초보의 첫 준비(라켓 대여, 공, 코트 예약·레슨 등록 시 물어볼 것)가 한 단락뿐이고 나머지는 가방 목록 반복입니다.",
+          "fix": "첫 레슨 등록 전 확인 항목을 표로 정리하세요(편집부 제안 표시)."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "/blog/aw-104-match·aw-101-court 내용을 요약 반복하는 비중이 커 이 글만의 깊이가 얕습니다.",
+          "fix": "출근 전 시간 제약에 맞춘 고유 내용을 늘리세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목 ‘완전 초보 … 준비할 것’",
+          "reason": "초보가 준비할 기본 장비(라켓·공)와 첫 수업 준비가 거의 다뤄지지 않습니다.",
+          "fix": "기본 장비 준비를 제품 추천 없이 추가하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "준비표(3열 표)",
+          "reason": "모바일 가독성 미확인, 표 요약 문장 없음.",
+          "fix": "표 앞에 한 줄 요약을 두세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-winter-2025",
+          "url": "https://lta.org.uk/news/top-five-tips-for-playing-tennis-in-winter",
+          "official": true,
+          "checkedAt": "2027-01-01T22:04:49+09:00",
+          "claims": [
+            "신발 문장",
+            "준비운동 문장",
+            "세션 전·중 점검, 비·미끄러짐·사용 불가 시 즉시 중단"
+          ]
+        },
+        {
+          "id": "usta-mv-bag-2021",
+          "url": "https://www.usta.com/en/home/stay-current/missourivalley/oklahoma/a-guide-to-what-to-include-in-your-tennis-bag.html",
+          "official": true,
+          "checkedAt": "2027-01-01T22:04:49+09:00",
+          "claims": [
+            "물·스포츠음료, 간식, 수건, 모자·바이저, 선크림, 갈아입을 옷, 구급함·밴드, 노트"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "FAQ ‘준비운동을 줄여도 되나요?’의 ‘일정 안에 넣어 두는 편을 권합니다(편집부 제안)’는 LTA 인용에 기댄 일정 제안으로 보았고 건강 효과·부상 예방 주장은 없어 거부 사유로 보지 않았습니다. 다만 건강 조언 기준을 더 엄격히 적용한다면 이 문장을 LTA 인용만 남기고 지우는 편이 안전합니다.",
+        "내부 링크 /blog/aw-101-court, /blog/aw-104-match 본문 존재 확인."
+      ],
+      "reviewedAt": "2027-01-01T22:04:49+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T22:04:49+09:00",
+  "postReviewEdits": []
+}

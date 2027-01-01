@@ -371,10 +371,10 @@ export const articleWriterPart16PostOverrides = [
   },
   {
     "slug": "aw-101-court",
-    "title": "비 온 뒤 코트 판단 기준",
-    "excerpt": "비 온 뒤 코트 사용 여부를 미끄러짐, 바운드, 안전 기준으로 봅니다.",
+    "title": "비 온 뒤 코트 판단 기준: 물기·접지·이끼 점검표",
+    "excerpt": "비가 그친 뒤 코트를 쓸지, Tennis Geelong과 LTA 자료의 신호(물기, 접지, 이끼, 다시 오는 비)로 점검하는 순서를 정리했습니다.",
     "category": "코트 환경",
-    "tags": ["비 온 뒤","코트","안전"],
+    "tags": ["비 온 뒤", "코트 상태", "미끄러움 점검"],
     "readTime": "9분",
   },
   {
@@ -445,9 +445,9 @@ export const articleWriterPart16PostOverrides = [
   {
     "slug": "aw-110-beginner",
     "title": "테니스 완전 초보, 출근 전 시작할 때 준비할 것",
-    "excerpt": "테니스를 처음 배우는 초보자가 출근 전 시간에 시작하려면 장비, 스트레칭, 첫 3회 세션 구성을 다르게 잡아야 합니다.",
+    "excerpt": "출근 전 테니스를 시작하는 초보자를 위해 신발, 준비운동, 젖은 코트 중단 기준(LTA)과 가방 준비물(USTA 지역 기사)을 전날 밤·아침 준비표로 정리했습니다.",
     "category": "훈련 가이드",
-    "tags": ["출근 전","테니스 훈련","초보"],
+    "tags": ["출근 전 테니스", "테니스 초보", "준비물"],
     "readTime": "9분",
   },
   {
