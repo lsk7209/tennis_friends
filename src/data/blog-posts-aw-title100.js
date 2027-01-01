@@ -2298,119 +2298,68 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-player-analysis-092",
     "slug": "tf-title100-player-analysis-092",
-    "tags": [
-      "티아포의 리듬",
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "변화가",
-      "상대"
-    ],
-    "title": "티아포의 리듬 변화가 상대 타이밍을 흔드는 과정",
-    "subtitle": "티아포의 리듬을 경기 운영으로 연결하는 ATP 관찰과 WTA 체크",
-    "mainKeyword": "티아포의 리듬",
-    "relatedKeywords": [
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "변화가",
-      "상대",
-      "타이밍을"
-    ],
+    "tags": ["티아포", "리턴", "리턴 그립", "프로 선수 분석", "동호인 적용"],
+    "title": "티아포의 리턴 그립 조정, 2024 US오픈 기사로 보는 동호인 적용점",
+    "subtitle": "거의 컨티넨털 그립에서 포핸드 그립으로 시작하는 리턴으로",
+    "mainKeyword": "티아포 리턴",
+    "relatedKeywords": ["리턴 그립", "프로 선수 분석", "동호인 전술"],
     "accentColors": [
       "#2563eb",
       "#eff6ff"
     ],
-    "excerpt": "티아포의 리듬 기준으로 ATP, WTA, 전술 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "2024년 US오픈 ATP Tour 기사가 전한 티아포의 리턴 그립 조정과 코치 발언을 정리하고, 동호인이 리턴 준비를 점검할 기록표를 편집부 제안으로 덧붙였습니다.",
     "badge": "예약 분석",
     "category": "선수 분석",
     "date": "2026-08-14",
     "scheduledAt": "2026-08-14T08:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300"
+    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
+    "updatedAt": "2027-01-01T21:46:50+09:00"
   },
   {
     "id": "tf-title100-player-analysis-093",
     "slug": "tf-title100-player-analysis-093",
-    "tags": [
-      "셸턴의 왼손",
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "서브에서",
-      "배울"
-    ],
-    "title": "셸턴의 왼손 서브에서 배울 수 있는 몸통 회전 순서",
-    "subtitle": "셸턴의 왼손 감각이 흔들릴 때 ATP부터 WTA까지 좁히는 방법",
-    "mainKeyword": "셸턴의 왼손",
-    "relatedKeywords": [
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "서브에서",
-      "배울",
-      "있는"
-    ],
+    "tags": ["셸턴", "왼손 서브", "서브 코스", "프로 선수 분석", "동호인 적용"],
+    "title": "셸턴의 왼손 서브, ATP 기사가 적은 사실과 동호인이 가져갈 점",
+    "subtitle": "2025 인디언웰스 150마일 서브 포인트를 기사대로 따라가기",
+    "mainKeyword": "셸턴 왼손 서브",
+    "relatedKeywords": ["서브 코스", "프로 선수 분석", "동호인 전술"],
     "accentColors": [
       "#7c3aed",
       "#f5f3ff"
     ],
-    "excerpt": "셸턴의 왼손 기준으로 ATP, WTA, 전술 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "2025년 인디언웰스 ATP Tour 기사가 적은 셸턴의 왼손 서브 사실(시속 150마일 서브 등)만 정리하고, 동호인이 서브 코스를 기록할 표를 편집부 제안으로 덧붙였습니다.",
     "badge": "예약 분석",
     "category": "선수 분석",
     "date": "2026-08-14",
     "scheduledAt": "2026-08-14T13:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300"
+    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
+    "updatedAt": "2027-01-01T21:46:50+09:00"
   },
   {
     "id": "tf-title100-player-analysis-094",
     "slug": "tf-title100-player-analysis-094",
-    "tags": [
-      "루네가 흐름을",
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "잃을",
-      "나타나는"
-    ],
-    "title": "루네가 흐름을 잃을 때 나타나는 포인트 선택 패턴",
-    "subtitle": "루네가 흐름을 상위 노출을 노린 검색 의도형 정리: ATP와 WTA",
-    "mainKeyword": "루네가 흐름을",
-    "relatedKeywords": [
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "잃을",
-      "나타나는",
-      "포인트"
-    ],
+    "tags": ["루네", "샷 선택", "위험 조절", "프로 선수 분석", "동호인 적용"],
+    "title": "루네가 말한 위험 조절과 기술, 동호인 샷 선택에 옮기기",
+    "subtitle": "2025년 ATP Tour 인터뷰에서 본인이 한 말과 편집부 기록표",
+    "mainKeyword": "루네 위험 조절",
+    "relatedKeywords": ["샷 선택", "프로 선수 분석", "동호인 전술"],
     "accentColors": [
       "#ea580c",
       "#fff7ed"
     ],
-    "excerpt": "루네가 흐름을 기준으로 ATP, WTA, 전술 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "2025년 3월 ATP Tour 인터뷰에서 루네가 기술이 지금만큼 좋지 않았을 때 위험을 덜 감수했다고 말한 내용을 정리하고, 동호인이 샷별 위험 선택을 기록할 표를 편집부 제안으로 덧붙였습니다.",
     "badge": "예약 분석",
     "category": "선수 분석",
     "date": "2026-08-14",
     "scheduledAt": "2026-08-14T18:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300"
+    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
+    "updatedAt": "2027-01-01T21:46:50+09:00"
   },
   {
     "id": "tf-title100-player-analysis-095",
@@ -2476,41 +2425,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-player-analysis-097",
     "slug": "tf-title100-player-analysis-097",
-    "tags": [
-      "가우프의 더블폴트",
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "이슈를",
-      "서브"
-    ],
-    "title": "가우프의 더블폴트 이슈를 서브 루틴 관점에서 읽기",
-    "subtitle": "가우프의 더블폴트를 ATP 상황에서 판단하고 WTA 실수까지 줄이는 법",
-    "mainKeyword": "가우프의 더블폴트",
-    "relatedKeywords": [
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "이슈를",
-      "서브",
-      "루틴"
-    ],
+    "tags": ["선수 분석", "코코 고프", "서브", "더블폴트", "WTA"],
+    "title": "2024년 고프의 더블폴트 기사로 보는 세컨드 서브 루틴 기록",
+    "subtitle": "WTA 기사 속 수치·발언과 동호인용 루틴 기록표(편집부 제안)",
+    "mainKeyword": "고프 더블폴트",
+    "relatedKeywords": ["코코 고프", "세컨드 서브", "서브 루틴", "WTA 기사"],
     "accentColors": [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "가우프의 더블폴트 기준으로 ATP, WTA, 전술 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "WTA 기사 두 편(2024년 5·6월)에 나온 고프의 더블폴트 수치와 본인의 말을 정리하고, 세컨드 서브 루틴 기록법을 편집부 제안으로 덧붙였습니다.",
     "badge": "예약 분석",
     "category": "선수 분석",
     "date": "2026-08-15",
     "scheduledAt": "2026-08-15T09:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300"
+    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
+    "updatedAt": "2027-01-01T21:46:50+09:00"
   },
   {
     "id": "tf-title100-player-analysis-098",

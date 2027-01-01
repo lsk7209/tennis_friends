@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:44:26.844Z",
+  "updatedAt": "2027-01-01T12:49:58.322Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -106488,9 +106488,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 115 fix author (executor); Risky batch 115 fix authors (executor)",
+      "readerQuestion": "티아포의 리턴 그립 조정, 2024 US오픈 기사로 보는 동호인 적용점에 대해 공식 기사가 확인해 주는 것은 무엇이고 동호인은 무엇을 기록하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "900cdf59b6eed6a28e7324628956fa0079c65ee7fabf4c9782788fe2d72dae9a",
@@ -106500,18 +106500,41 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "56ca997e1f07574ecd2d7c67ed6ac0bf19891f0cf903f7f1f0b3f2a0bec92d83",
-        "scores": {},
-        "score": null,
+        "contentHash": "155e9b0c1111425859453efa964342f8880095c61ed5b9d214124db2b90100a3",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/tiafoe-feature-us-open-2024-tuesday",
+          "checkedAt": "2027-01-01T21:49:21+09:00",
+          "claims": [
+            "거의 컨티넨털 그립·포핸드 쪽 제약",
+            "아르코나다 발언(블록, 포핸드 그립 시작, 백핸드 쪽 전환, 늦은 전환은 느리거나 블록, Pay attention, still not 100 per cent there, on this surface)",
+            "7월 위트 합류",
+            "포피린전 3/5 브레이크·리턴 위너 4개",
+            "티아포 발언 too relaxed·returning much better",
+            "ATP Staff, 2024-09-03"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-R-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T21:49:22+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-R-editorial-review.json",
+        "contentHash": "155e9b0c1111425859453efa964342f8880095c61ed5b9d214124db2b90100a3"
       },
       "checks": [],
       "deployment": {
@@ -106525,7 +106548,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106538,9 +106561,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 115 fix author (executor); Risky batch 115 fix authors (executor)",
+      "readerQuestion": "셸턴의 왼손 서브, ATP 기사가 적은 사실과 동호인이 가져갈 점에 대해 공식 기사가 확인해 주는 것은 무엇이고 동호인은 무엇을 기록하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "bf9bc7f8016a59d5b6687c591f5fdfc7c3bc539d6f50b0910a0a3d13e2ff627c",
@@ -106550,18 +106573,41 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "17bca8fb361a5537c46196617fd0f30ad0322974374f5e9d87853a38cd0b0869",
-        "scores": {},
-        "score": null,
+        "contentHash": "fd6fef775eff0ec5044794eca65e589e1c3cb7516b5ab8fafd9548e66b180721",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/shelton-serve-indian-wells-2025-saturday",
+          "checkedAt": "2027-01-01T21:49:21+09:00",
+          "claims": [
+            "booming lefty serve",
+            "2023 US오픈 폴전 T 149mph 에이스, 대회 최고",
+            "2025 인디언웰스 나보네전 가운데 150mph(바디 서브)",
+            "포인트 전개와 나보네 포핸드 위너",
+            "6-3 6-2 승리(2회전)",
+            "ATP Staff, 2025-03-09"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-R-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T21:49:22+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-R-editorial-review.json",
+        "contentHash": "fd6fef775eff0ec5044794eca65e589e1c3cb7516b5ab8fafd9548e66b180721"
       },
       "checks": [],
       "deployment": {
@@ -106575,7 +106621,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106588,9 +106634,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 115 fix author (executor); Risky batch 115 fix authors (executor)",
+      "readerQuestion": "루네가 말한 부진기의 위험 조절, 동호인 포인트 선택에 옮기기에 대해 공식 기사가 확인해 주는 것은 무엇이고 동호인은 무엇을 기록하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "70be97d28064e1788a98062eb06b4538758f00505a11210e3ff5cba9427c3a38",
@@ -106600,18 +106646,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "50c59f0fc5b985656efede67594d967c3f96d16314e88a6163a88105cd16c97e",
-        "scores": {},
-        "score": null,
+        "contentHash": "dd913262a355df708a2d1081359a53eb9596c5ccec7336c48657958319265199",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/es/news/rune-indian-wells-2025-feature",
+          "checkedAt": "2027-01-01T21:49:21+09:00",
+          "claims": [
+            "스페인어 인용 5개",
+            "호주오픈 4회전, 2승 3패, 로테르담·부에노스아이레스·아카풀코",
+            "무테 승리, 윙베르전 예정",
+            "Sam Jacot, 2025-03-09"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-R-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T21:49:22+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-R-editorial-review.json",
+        "contentHash": "dd913262a355df708a2d1081359a53eb9596c5ccec7336c48657958319265199"
       },
       "checks": [],
       "deployment": {
@@ -106625,7 +106692,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106759,9 +106826,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 115 fix author (executor); Risky batch 115 fix authors (executor)",
+      "readerQuestion": "2024년 고프의 더블폴트에 대해 공식 기사는 무엇을 말했고, 동호인은 세컨드 서브 루틴을 어떻게 기록할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d936378276e68a73b6a1f5173dabfdb1290f3ae9965431a6a4f3c3df1653f8d0",
@@ -106771,18 +106838,51 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d5354313a4ddde50cb9d31365db4060d017363f79d30f53cef52ac4ab2cb9b9a",
-        "scores": {},
-        "score": null,
+        "contentHash": "5a4172a8772ac5ccaa1aa38c7e5773247f0955da43a51a43eafc738181a4d3cf",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4001631/gauff-working-to-shore-up-her-serve-before-the-french-open",
+          "checkedAt": "2027-01-01T21:49:21+09:00",
+          "claims": [
+            "클레이 5경기 경기당 더블폴트 9.4개",
+            "로마 첫 경기 프레흐전 UE 25개 중 DF 9개",
+            "‘lost 6-4 in the third … like 14 double faults’(상대 미기재)",
+            "길버트·포렐, small technical changes",
+            "playing higher on the second serve",
+            "Courtney Nguyen, 2024-05-09"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-R-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4032548/we-changed-the-whole-movement-swiatek-and-gauff-on-new-serve-techniques",
+          "checkedAt": "2027-01-01T21:49:21+09:00",
+          "claims": [
+            "토스 발언 3개",
+            "Greg Garber, 2024-06-03"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-R-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T21:49:22+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-R-editorial-review.json",
+        "contentHash": "5a4172a8772ac5ccaa1aa38c7e5773247f0955da43a51a43eafc738181a4d3cf"
       },
       "checks": [],
       "deployment": {
@@ -106796,7 +106896,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

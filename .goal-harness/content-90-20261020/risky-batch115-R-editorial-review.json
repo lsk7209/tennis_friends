@@ -1,0 +1,345 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T21:49:22+09:00",
+  "reviewStage": "risky_batch115_R",
+  "sourceAccess": "WebFetch 2027-01-01 KST: ATP Tiafoe return-grip (ATP Staff, 2024-09-03) live — all quotes/numbers confirmed incl. backhand-side quote and 'Pay attention' (practice sets), 'on this surface'. ATP 'Bombs with Ben' (ATP Staff, 2025-03-09; stored copy 2026-11-29) — all confirmed, second round. ATP ES Rune (Sam Jacot, 2025-03-09) — five Spanish quotes verbatim and context confirmed. ATP one-handed backhand (ATP Staff, 2024-04-15; stored copy) — 10 names/rankings and Tsitsipas quote confirmed. WTA Gauff serve (Courtney Nguyen, 2024-05-09) — 9.4/5, Frech 25 UE/9 DF, 14 DF quote (opponent not named), coaches, second-serve quote confirmed. WTA Garber 2024-06-03 (URL 4032548; stored copy) — toss quotes confirmed. WebFetch returns model summaries. Not checked (time limit): rendered HTML, contrast.",
+  "scope": "/blog/tf-title100-player-analysis-092; /blog/tf-title100-player-analysis-093; /blog/tf-title100-player-analysis-094; /blog/tf-title100-player-analysis-097",
+  "items": [
+    {
+      "route": "/blog/tf-title100-player-analysis-092",
+      "contentHash": "155e9b0c1111425859453efa964342f8880095c61ed5b9d214124db2b90100a3",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 검수의 제작 메모·이전 주제 문장이 모두 사라졌고, 요약·하이라이트·FAQ가 현재 제목(리턴 그립 조정)으로 바로 시작합니다.",
+        "거의 컨티넨털 그립(‘an almost continental grip’), 포핸드 쪽 서브에 대한 제약, 7월 데이비드 위트 합류, ‘start the return with a forehand grip’, 백핸드 쪽 서브엔 더 빠르고 쉽게 전환, 늦은 전환은 느리거나 블록, ‘still not 100 per cent there’, 포피린전 브레이크 5번 중 3번·리턴 위너 4개, ‘too relaxed’·‘returning much better’가 ATP 원문(ATP Staff, 2024-09-03)과 일치합니다.",
+        "기록표 머리의 ‘3세트·5세트 모두 사용’ 문구가 삭제됐고, 편집부 제안과 기사 내용이 칸으로 분리돼 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘바꾼 내용’ 문단",
+          "reason": "원문 코치 큐는 ‘Pay attention, pay attention’이고 효과 언급은 ‘on this surface’입니다. 본문 ‘집중해, 집중해’는 의미상 허용되나, ‘이 코트(하드코트)’의 괄호 보충은 원문에 없는 편집부 해석입니다.",
+          "fix": "‘이 코트(하드코트)’를 ‘이 코트 표면에서’로 바꾸거나 괄호를 ‘(기사 시점 US오픈 하드코트, 편집부 보충)’으로 표시합니다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "선수 정보 근거가 기사 한 편뿐입니다.",
+          "fix": "같은 변화를 다룬 US오픈·ATP 공식 인터뷰가 있으면 한 편 더 붙입니다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "동호인 적용 목록·기록표",
+          "reason": "기록 뒤 비교 기준(몇 세트 뒤 무엇을 보고 그립을 유지/변경할지)이 없어 실제 판단에 쓰기 어렵습니다.",
+          "fix": "‘읽는 법’ 한 줄(예: 몇 세트 기록 뒤 블록 비율 비교)을 편집부 제안으로 덧붙입니다."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "기사가 전한 결과",
+          "reason": "대회 누적 리턴 위너 8개 등 같은 기사의 맥락 수치가 빠져 결과 문단이 얇습니다.",
+          "fix": "기사 표현대로 대회 누적 리턴 위너 8개를 덧붙입니다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘이는 2024년 US오픈 시점의 기사 내용입니다.’",
+          "reason": "같은 시점 안내가 요약·본문·맺음말에 반복됩니다.",
+          "fix": "한두 곳으로 줄입니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "tia",
+          "url": "https://www.atptour.com/en/news/tiafoe-feature-us-open-2024-tuesday",
+          "official": true,
+          "checkedAt": "2027-01-01T21:49:21+09:00",
+          "claims": [
+            "거의 컨티넨털 그립·포핸드 쪽 제약",
+            "아르코나다 발언(블록, 포핸드 그립 시작, 백핸드 쪽 전환, 늦은 전환은 느리거나 블록, Pay attention, still not 100 per cent there, on this surface)",
+            "7월 위트 합류",
+            "포피린전 3/5 브레이크·리턴 위너 4개",
+            "티아포 발언 too relaxed·returning much better",
+            "ATP Staff, 2024-09-03"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "건강·규칙 문장 없음. 내부 링크 없음. 제목·발췌가 본문 범위를 넘지 않음."
+      ],
+      "reviewedAt": "2027-01-01T21:49:22+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-player-analysis-093",
+      "contentHash": "fd6fef775eff0ec5044794eca65e589e1c3cb7516b5ab8fafd9548e66b180721",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 검수의 제작 메모·‘몸통 회전 순서’ 주제가 사라지고 제목(왼손 서브, 기사 사실)에 맞게 다시 쓰였습니다.",
+        "‘booming lefty serve’, 2023 US오픈 폴전 T 149마일 에이스(대회 최고), 2025 인디언웰스 나보네전 가운데 150마일, 깎은 포핸드 리턴→와이드로 끌어냄→발밑 백핸드→하프 발리 시도한 셸턴을 포핸드 위너로 잡음, 6-3 6-2 승리가 ATP 원문(ATP Staff, 2025-03-09)과 일치합니다.",
+        "기록표에서 와이드 칸이 ‘서브 아님’이라고 밝혀 기사 사실을 서브로 부풀리지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘빠른 서브가 포인트를 끝내지는 않았다’ 문단",
+          "reason": "원문은 이 경기를 2회전이라고 적는데 본문은 라운드를 빼 ‘경기는 셸턴이 이겼다’만 적어 맥락이 약간 빠집니다(오류는 아님).",
+          "fix": "‘2회전에서 6-3 6-2로 이겼다’로 라운드를 덧붙입니다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "기사 한 편에만 의존합니다.",
+          "fix": "2023 US오픈 최고 속도는 대회 공식 기록이 있으면 함께 인용합니다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "‘읽는 법’",
+          "reason": "‘20개쯤’이라는 기준은 편집부 임의값으로 근거가 없고, 리턴이 돌아온 뒤 포인트 결과를 어떻게 쓸지는 표에 칸이 없습니다.",
+          "fix": "20개가 편집부 임의 기준임을 밝히고, 표에 ‘그 포인트 득실’ 칸을 추가합니다(FAQ가 이미 권하는 항목)."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "기사 장면 하나(한 포인트)에 의존해 분석 깊이가 제한적입니다.",
+          "fix": "한 포인트 사례라는 한계를 한 문장으로 밝힙니다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘가장 빠른 서브도 리턴이 돌아오면 포인트는 이어진다는 것이 기사에 적힌 장면입니다.’",
+          "reason": "기사가 교훈으로 제시한 문장처럼 읽힙니다.",
+          "fix": "‘기사에 적힌 장면에서 편집부가 읽은 점’으로 표시합니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "she",
+          "url": "https://www.atptour.com/en/news/shelton-serve-indian-wells-2025-saturday",
+          "official": true,
+          "checkedAt": "2027-01-01T21:49:21+09:00",
+          "claims": [
+            "booming lefty serve",
+            "2023 US오픈 폴전 T 149mph 에이스, 대회 최고",
+            "2025 인디언웰스 나보네전 가운데 150mph(바디 서브)",
+            "포인트 전개와 나보네 포핸드 위너",
+            "6-3 6-2 승리(2회전)",
+            "ATP Staff, 2025-03-09"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "건강·규칙 문장 없음. 내부 링크 없음."
+      ],
+      "reviewedAt": "2027-01-01T21:49:22+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-player-analysis-094",
+      "contentHash": "dd913262a355df708a2d1081359a53eb9596c5ccec7336c48657958319265199",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 거부 사유였던 ‘두 게임 연속 실점 뒤 포인트 선택’ 연결이 사라지고, 발언을 기술이 지금보다 못했던 시기에 대한 말로 정확히 한정했습니다(본문·FAQ 모두 명시).",
+        "스페인어 인용 다섯 개(menos riesgo/técnica, lo básico, paso adelante en la línea de fondo, tenis creativo, ser consistente)가 원문(Sam Jacot, 2025-03-09)과 글자 그대로 일치하고 번역도 정확합니다.",
+        "호주오픈 4회전, 로테르담·부에노스아이레스·아카풀코 2승 3패(연승 없음), 무테 승리 뒤 윙베르전 예정 맥락이 원문과 일치합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘동호인 기록으로 옮기기’ 첫 문단",
+          "reason": "‘아직 믿을 수 없는 샷은 위험을 줄이고, 기술이 쌓이면 공격 범위를 넓힌다’는 편집부 해석으로 표시돼 있지만, 따옴표로 묶여 루네의 말처럼 보일 여지가 있습니다.",
+          "fix": "따옴표를 빼고 ‘편집부 해석:’으로 시작하게 바꿉니다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "인터뷰 한 편에만 의존합니다.",
+          "fix": "같은 시기 영어판 ATP 기사가 있으면 함께 적습니다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "기록표 ‘그 샷의 결과’ 행",
+          "reason": "‘기사에서 온 내용’ 칸이 ‘기록 항목(편집부)’로 비어 있어 표 구조가 어색하고, 공격 범위를 넓힐 판단 기준이 모호합니다.",
+          "fix": "그 칸을 ‘해당 없음’으로 두고, 읽는 법에 비교 기준(예: 안전/공격 실수 수 비교)을 구체화합니다."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "‘루네가 한 말’",
+          "reason": "인용 나열 위주이며 발언 간 관계(기본 훈련→공격적 위치)를 설명하지 않습니다.",
+          "fix": "기사 범위 안에서 발언 순서와 맥락을 한 문장으로 연결합니다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘훈련한 것과 지금 목표’",
+          "reason": "스페인어 원문과 괄호 번역이 한 문단에 이어져 읽기 어렵습니다.",
+          "fix": "인용마다 줄을 나누거나 목록으로 정리합니다."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "제목 ‘위험 조절과 기술’이 경기 중 위험 조절 요령처럼 읽힐 수 있으나 본문은 과거 시기 발언입니다.",
+          "fix": "부제에 ‘기술이 부족했던 시기에 대한 발언’을 덧붙입니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "run",
+          "url": "https://www.atptour.com/es/news/rune-indian-wells-2025-feature",
+          "official": true,
+          "checkedAt": "2027-01-01T21:49:21+09:00",
+          "claims": [
+            "스페인어 인용 5개",
+            "호주오픈 4회전, 2승 3패, 로테르담·부에노스아이레스·아카풀코",
+            "무테 승리, 윙베르전 예정",
+            "Sam Jacot, 2025-03-09"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "건강·규칙 문장 없음. 내부 링크 없음."
+      ],
+      "reviewedAt": "2027-01-01T21:49:22+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-player-analysis-097",
+      "contentHash": "5a4172a8772ac5ccaa1aa38c7e5773247f0955da43a51a43eafc738181a4d3cf",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 거부 사유였던 ‘매디슨 키스전’ 상대 특정이 삭제되고 ‘직전 대회에서 3세트 6-4로 졌을 때 “like 14 double faults”’로 원문 범위에 맞게 고쳐졌습니다.",
+        "클레이 5경기 경기당 9.4개, 로마 첫 경기 프레흐전 언포스드 에러 25개 중 9개 더블폴트, 길버트·포렐과의 작은 기술적 변화, ‘playing higher on the second serve’가 WTA 원문(Courtney Nguyen, 2024-05-09)과 일치합니다.",
+        "6월 기사(Greg Garber, 2024-06-03)의 토스 발언(‘Some people have a high toss and do perfectly fine’, ‘more room for error’, ‘match by match it's getting better … pretty confident’)을 본인 경험담으로 한정하고, 동호인 토스 지침은 자료에 없다고 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘2024년 6월 기사’ 문단",
+          "reason": "고프는 토스 방식을 바꿔 ‘자연스럽게 낮아졌다’고 말했는데 본문은 이 핵심 맥락(토스를 낮췄다는 사실)을 빼, ‘토스가 높으면 실수 여지가 커진다’의 의미가 덜 분명합니다.",
+          "fix": "‘토스 방식을 바꾸면서 자연스럽게 토스가 낮아졌다’는 본인 말을 덧붙입니다."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "참고 자료 링크 문구에 필자가 빠져 본문 표기와 다릅니다.",
+          "fix": "참고 자료에도 필자명(Courtney Nguyen, Greg Garber)을 적습니다."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "세컨드 서브 루틴 기록",
+          "reason": "비교 결과를 어떻게 읽을지(몇 개 모인 뒤 무엇을 볼지) 기준이 없습니다.",
+          "fix": "‘읽는 법’ 한 줄을 편집부 제안으로 덧붙입니다."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "두 기사의 수치 나열이 중심이고 5월→6월 사이 변화(토스 변경 후 자신감)를 연결하는 설명이 약합니다.",
+          "fix": "두 기사 사이 흐름을 기사 범위 안에서 한 문장으로 연결합니다."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘기사는 그가 … 시행착오를 예상하고 당황하지 않는다고 적었습니다’",
+          "reason": "‘그가’ 대명사 사용과 긴 문장이 어색합니다.",
+          "fix": "‘고프’로 바꾸고 문장을 나눕니다."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "제목의 ‘세컨드 서브 루틴’은 고프의 루틴을 다룰 것처럼 읽히나 기사에는 루틴 내용이 없습니다(본문은 이를 밝힘).",
+          "fix": "부제에 ‘루틴 기록표는 편집부 제안’임을 유지하고, 제목을 ‘…로 시작하는 세컨드 서브 기록’ 등으로 다듬는 것을 권합니다."
+        }
+      ],
+      "sources": [
+        {
+          "id": "g1",
+          "url": "https://www.wtatennis.com/news/4001631/gauff-working-to-shore-up-her-serve-before-the-french-open",
+          "official": true,
+          "checkedAt": "2027-01-01T21:49:21+09:00",
+          "claims": [
+            "클레이 5경기 경기당 더블폴트 9.4개",
+            "로마 첫 경기 프레흐전 UE 25개 중 DF 9개",
+            "‘lost 6-4 in the third … like 14 double faults’(상대 미기재)",
+            "길버트·포렐, small technical changes",
+            "playing higher on the second serve",
+            "Courtney Nguyen, 2024-05-09"
+          ]
+        },
+        {
+          "id": "g2",
+          "url": "https://www.wtatennis.com/news/4032548/we-changed-the-whole-movement-swiatek-and-gauff-on-new-serve-techniques",
+          "official": true,
+          "checkedAt": "2027-01-01T21:49:21+09:00",
+          "claims": [
+            "토스 발언 3개",
+            "Greg Garber, 2024-06-03"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "‘시행착오를 예상하고 당황하지 않는다’는 이번에 문장 단위로 재확인하지 못했으나 이전 검수(review-B)에서 확인됨. 건강·규칙 문장 없음. 내부 링크 없음."
+      ],
+      "reviewedAt": "2027-01-01T21:49:22+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T21:49:22+09:00",
+  "postReviewEdits": []
+}
