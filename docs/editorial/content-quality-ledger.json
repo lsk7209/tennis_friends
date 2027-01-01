@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:02:12.252Z",
+  "updatedAt": "2027-01-01T09:07:19.922Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -107665,9 +107665,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 111 author A (executor); Risky batch 111 fix authors (executor)",
+      "readerQuestion": "상대 백핸드 쪽을 공략할 때 깊이와 높이를 어떻게 나눠 선택하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "653215708beab33a5c411a7f8940faf593dd6c09f386b9716eb401627cc356c7",
@@ -107677,18 +107677,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2b0c9bfe62a63c7f5164a663aa9b870616a635364fd1f170ebbb21682a900387",
-        "scores": {},
-        "score": null,
+        "contentHash": "b2a820ed08c4a8f7ec2860884dfc3514ea4c2d7e6da71a8f058e2c3b0083e667",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-tennis-backhand",
+          "checkedAt": "2027-01-01T18:02:33+09:00",
+          "claims": [
+            "After the ball bounces… between knee and waist height(원문 일치)",
+            "Backhands often become difficult when you prepare too late…(원문 일치)",
+            "작성자 Matt Smith(LTA expert coach), 날짜 표시 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:02:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-A-editorial-review.json",
+        "contentHash": "b2a820ed08c4a8f7ec2860884dfc3514ea4c2d7e6da71a8f058e2c3b0083e667"
       },
       "checks": [],
       "deployment": {
@@ -107702,7 +107722,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -107836,9 +107856,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 111 author A (executor); Risky batch 111 fix authors (executor)",
+      "readerQuestion": "백핸드가 밀릴 때 라켓면보다 준비 발을 먼저 확인하려면 무엇을 보나요?",
       "differentiation": null,
       "before": {
         "contentHash": "7cb3150c378dc3c7f50027647bbd8b17a5ccbf7a2c1a1acff916a1809a59e760",
@@ -107848,18 +107868,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "68d10e3326fbf3dab7a2369b2957b91dfe0e3ca7b132a0a23006feabf4d36806",
-        "scores": {},
-        "score": null,
+        "contentHash": "48bedd5ce80ec951a67347e3a450b0bec3ea96f45ac46359f4ee5dedb16c9cf6",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-tennis-backhand",
+          "checkedAt": "2027-01-01T18:02:33+09:00",
+          "claims": [
+            "Turn sideways-on, on your non-dominant side, and get your feet into position before the ball passes over the net…(앞부분 일치)",
+            "Turn towards the ball early, adjust your feet to create space and aim to make contact in front of you.(일치)",
+            "After you’ve hit the shot, you want to recover back into a good position ready for the next ball. / This tends to be back to the middle of the baseline(일치)",
+            "With the racket in one hand or two (depending on your preference)…(일치)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:02:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-A-editorial-review.json",
+        "contentHash": "48bedd5ce80ec951a67347e3a450b0bec3ea96f45ac46359f4ee5dedb16c9cf6"
       },
       "checks": [],
       "deployment": {
@@ -107873,7 +107914,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -107981,9 +108022,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 111 author A (executor); Risky batch 111 fix authors (executor)",
+      "readerQuestion": "스매시를 세게 치기 전에 어디에 떨어뜨릴지 먼저 정하려면 무엇을 확인하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "24e99646a70e9a4736bc44124ac7afc66ee63b6ecc10d73e4755d88ef059a412",
@@ -107993,18 +108034,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "fc61067e5e65b4850a1f4efb43d0c4b4aa7e85ba7b28436043d050fc32ac5955",
-        "scores": {},
-        "score": null,
+        "contentHash": "7ce00fbedb1fbe2e8ff4b393323ddae80e5b56a752f4f9f52e0ed5339fa0e1a5",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 4
+        },
+        "score": 90,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--two-tips-for-a-successful-overhead.html",
+          "checkedAt": "2027-01-01T18:02:33+09:00",
+          "claims": [
+            "Balance and positioning are key… errors on this seemingly \"easy\" stroke can be common(일치)",
+            "If one of these elements is missing at a crucial moment of the match, an overhead might not be the right choice.(일치)",
+            "Avoid an error and build for the next shot, whether that's a volley, or another chance at a smash.(일치)",
+            "본문에 목표 지점 언급 없음, 팁은 영상"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:02:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-A-editorial-review.json",
+        "contentHash": "7ce00fbedb1fbe2e8ff4b393323ddae80e5b56a752f4f9f52e0ed5339fa0e1a5"
       },
       "checks": [],
       "deployment": {
@@ -108018,7 +108080,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -108081,9 +108143,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 111 fix author (executor); Risky batch 111 fix authors (executor)",
+      "readerQuestion": "어프로치 샷 뒤에 멈춰 서서 포인트를 잃는 경우, 무엇을 점검해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f5db294de62aaec0410ce2a14be722aa00cc812bd2bfece4f1f89e99e1c97f0a",
@@ -108093,18 +108155,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "db49a0ca3f0af509b38e2119dbfa31a7f1f69cf1d3bfa8817790c9928dd34478",
-        "scores": {},
-        "score": null,
+        "contentHash": "614a6bd9a0408b095c4b8564f89b9c78d6f725ee081b14d6f450368a1ae2d8fb",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 8,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 90,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-a-successful-drop-volley.html",
+          "checkedAt": "2027-01-01T18:40:00+09:00",
+          "claims": [
+            "작성자 Lizanne Jinkerts(USTA National Campus), 날짜 표시 없음",
+            "높고 깊은 어프로치로 상대를 베이스라인 뒤로 밀어냄(드롭 발리 준비)",
+            "네트로 가며 스플릿 스텝 — “put yourself in the best position to react to a ball to either your left or right”(원문 일치)",
+            "“By closing the gap between you and the net”(원문 일치)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-R-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:06:23+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-R-editorial-review.json",
+        "contentHash": "614a6bd9a0408b095c4b8564f89b9c78d6f725ee081b14d6f450368a1ae2d8fb"
       },
       "checks": [],
       "deployment": {
@@ -108118,7 +108201,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -108181,9 +108264,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 111 author B (executor); Risky batch 111 fix authors (executor)",
+      "readerQuestion": "짧은 공을 공격하다 실수가 잦을 때 어디를 목표로 정하면 좋을까요?",
       "differentiation": null,
       "before": {
         "contentHash": "9942c8a9589e48e3e0be8807de71bb35b9754f5857e9f34b36ccd061998b2637",
@@ -108193,18 +108276,46 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f424e1fe53c12735b14c98f501c9a81fe5b20a3b56c665119dcda3fc1f0cf55e",
-        "scores": {},
-        "score": null,
+        "contentHash": "b87ba88100b47f71e86ba21d07babc787d2513cbbab8d20f64ceee503b6abb79",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 8,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 90,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "checkedAt": "2027-01-01T18:03:00+09:00",
+          "claims": [
+            "tempting to hit hard 인용",
+            "place the ball 인용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://tennis.com.au/coaches/resources/tactics/the-short-ball",
+          "checkedAt": "2027-01-01T18:03:00+09:00",
+          "claims": [
+            "weaker side 인용(어프로치 맥락)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:02:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-B-editorial-review.json",
+        "contentHash": "b87ba88100b47f71e86ba21d07babc787d2513cbbab8d20f64ceee503b6abb79"
       },
       "checks": [],
       "deployment": {
@@ -108218,7 +108329,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -108281,9 +108392,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 111 author B (executor); Risky batch 111 fix authors (executor)",
+      "readerQuestion": "빠른 공이 올 때 세게 맞받아치지 않고 속도를 빼서 넘기려면 어떻게 생각하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "80d24b9e2a01776e83dfe520022f51a10283975560b59254c57236faf6712bb2",
@@ -108293,18 +108404,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "60d79434de0f583d85f7999341b828b2c56627a796cbfa3a9d02cc10db7a9406",
-        "scores": {},
-        "score": null,
+        "contentHash": "4a685941fda2c20c5d4f871471c5246fe8b533025743df8d106cc6daeab1a05b",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "checkedAt": "2027-01-01T18:03:00+09:00",
+          "claims": [
+            "tempting to hit hard 인용",
+            "place the ball 인용",
+            "net clearance 기준(본문 누락)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:02:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-B-editorial-review.json",
+        "contentHash": "4a685941fda2c20c5d4f871471c5246fe8b533025743df8d106cc6daeab1a05b"
       },
       "checks": [],
       "deployment": {
@@ -108318,7 +108449,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -108331,9 +108462,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 111 author B (executor); Risky batch 111 fix authors (executor)",
+      "readerQuestion": "느린 공에 타이밍을 빼앗길 때 흔한 장면과 맞출 방법은 무엇인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "54a5d77d4f96a8c8c09601d36b5bd24f1b6c1e600b7b3e825d053787c310331d",
@@ -108343,18 +108474,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "05249b7922c715dc6d5850d869395ecef9e0d24eb9318c43ac267e54286b03c3",
-        "scores": {},
-        "score": null,
+        "contentHash": "e884e8fc752bdb0c165a373fae58cf99e03aa229933bb0a76dad6ceac95ddb66",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "checkedAt": "2027-01-01T18:03:00+09:00",
+          "claims": [
+            "bounce and hit 문구 존재",
+            "time the ball better 인용",
+            "place the ball 인용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:02:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-B-editorial-review.json",
+        "contentHash": "e884e8fc752bdb0c165a373fae58cf99e03aa229933bb0a76dad6ceac95ddb66"
       },
       "checks": [],
       "deployment": {
@@ -108368,7 +108519,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -108499,9 +108650,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 111 author B (executor); Risky batch 111 fix authors (executor)",
+      "readerQuestion": "낮게 깔려 오는 공을 슬라이스로 들어 올리지 않고 넘기려면 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "727f40b56fff5646881507ab5353359a356a9e675595e949c903ce6f138d65f5",
@@ -108511,18 +108662,40 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "79d03ed5ce269ba564045a2f1f6e7cd69e67ead9460eb498ee58c8e3af69e14b",
-        "scores": {},
-        "score": null,
+        "contentHash": "307d0f7521d5cfcc220cd7cb592387c0cd8d8d0f249639966870d4d21901d90f",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "checkedAt": "2027-01-01T18:03:00+09:00",
+          "claims": [
+            "misconception high to low 인용",
+            "chopping 인용",
+            "high to level 인용",
+            "slide along the net 구절",
+            "저자·날짜"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:02:33+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-B-editorial-review.json",
+        "contentHash": "307d0f7521d5cfcc220cd7cb592387c0cd8d8d0f249639966870d4d21901d90f"
       },
       "checks": [],
       "deployment": {
@@ -108536,7 +108709,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

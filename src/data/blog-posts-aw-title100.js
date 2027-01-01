@@ -181,41 +181,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-stroke-tactics-006",
     "slug": "tf-title100-stroke-tactics-006",
-    "tags": [
-      "상대 백핸드를",
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "공략할",
-      "깊이와"
-    ],
-    "title": "상대 백핸드를 공략할 때 깊이와 높이를 나누는 법",
-    "subtitle": "상대 백핸드를를 고칠 때 백핸드 선택과 랠리 회복을 함께 보는 글",
-    "mainKeyword": "상대 백핸드를",
-    "relatedKeywords": [
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "공략할",
-      "깊이와",
-      "높이를"
-    ],
+    "tags": ["백핸드 공략", "코스 선택", "랠리 전술", "동호회 테니스", "LTA 코칭"],
+    "title": "상대 백핸드를 공략할 때 깊이와 높이를 나눠 고르는 법",
+    "subtitle": "LTA 백핸드 코칭이 말하는 타점 높이와 편집부 선택표",
+    "mainKeyword": "상대 백핸드 공략",
+    "relatedKeywords": ["깊이", "높이", "타점", "백핸드 준비", "랠리 기록"],
     "accentColors": [
       "#4d7c0f",
       "#f7fee7"
     ],
-    "excerpt": "상대 백핸드를 기준으로 백핸드, 랠리, 타점를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "LTA 코칭 페이지가 설명하는 백핸드 타점(무릎~허리 높이)과 늦은 준비의 어려움을 바탕으로, 상대 백핸드 쪽으로 보낼 공의 깊이와 높이를 고르는 편집부 기준표를 정리했습니다.",
     "badge": "예약 레슨",
     "category": "기술 교정",
     "date": "2026-07-27",
     "scheduledAt": "2026-07-27T10:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300"
+    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300",
+    "updatedAt": "2027-01-01T17:59:14+09:00"
   },
   {
     "id": "tf-title100-stroke-tactics-007",
@@ -251,41 +234,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-stroke-tactics-008",
     "slug": "tf-title100-stroke-tactics-008",
-    "tags": [
-      "백핸드가 밀릴",
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "라켓",
-      "면보다"
-    ],
-    "title": "백핸드가 밀릴 때 라켓 면보다 준비 발을 보는 이유",
-    "subtitle": "백핸드가 밀릴을 경기 운영으로 연결하는 백핸드 관찰과 랠리 체크",
-    "mainKeyword": "백핸드가 밀릴",
-    "relatedKeywords": [
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "라켓",
-      "면보다",
-      "준비"
-    ],
+    "tags": ["백핸드", "풋워크", "준비 동작", "동호회 테니스", "LTA 코칭"],
+    "title": "백핸드가 밀릴 때 라켓면보다 준비 발을 먼저 보는 법",
+    "subtitle": "LTA 코칭이 말하는 몸 돌리기·발 위치와 점검표",
+    "mainKeyword": "백핸드 준비 발",
+    "relatedKeywords": ["몸 돌리기", "발 위치", "타점 앞", "리커버리", "점검표"],
     "accentColors": [
       "#2563eb",
       "#eff6ff"
     ],
-    "excerpt": "백핸드가 밀릴 기준으로 백핸드, 랠리, 타점를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "백핸드가 밀릴 때 라켓면을 고치기 전에 확인할 준비 순서를 LTA 코칭 페이지 문장으로 정리하고, 연습 때 쓸 점검표(편집부 제안)를 붙였습니다.",
     "badge": "예약 레슨",
     "category": "기술 교정",
     "date": "2026-07-27",
     "scheduledAt": "2026-07-27T20:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300"
+    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300",
+    "updatedAt": "2027-01-01T17:59:14+09:00"
   },
   {
     "id": "tf-title100-match-strategy-009",
@@ -641,41 +607,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-stroke-tactics-023",
     "slug": "tf-title100-stroke-tactics-023",
-    "tags": [
-      "스매시를 강하게",
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "치기",
-      "전에"
-    ],
-    "title": "스매시를 강하게 치기 전에 낙하지점을 먼저 잡는 연습",
-    "subtitle": "스매시를 강하게을 오늘 코트에서 확인하는 법, 백핸드와 랠리 중심",
-    "mainKeyword": "스매시를 강하게",
-    "relatedKeywords": [
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "치기",
-      "전에",
-      "낙하지점을"
-    ],
+    "tags": ["스매시", "오버헤드", "샷 선택", "동호회 테니스", "USTA 코칭"],
+    "title": "스매시를 세게 치기 전에 떨어질 자리부터 정하는 법",
+    "subtitle": "USTA 코칭이 말하는 균형·위치와 스매시 선택표",
+    "mainKeyword": "스매시 낙하 지점",
+    "relatedKeywords": ["오버헤드", "균형", "위치", "샷 선택", "다음 공 준비"],
     "accentColors": [
       "#be123c",
       "#fff1f2"
     ],
-    "excerpt": "스매시를 강하게 기준으로 백핸드, 랠리, 타점를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "USTA 코칭 페이지는 스매시 성공에 균형과 위치가 중요하고, 그게 갖춰지지 않으면 스매시가 맞는 선택이 아닐 수 있다고 적습니다. 이를 바탕으로 낙하 지점을 먼저 정하는 편집부 선택표를 정리했습니다.",
     "badge": "예약 레슨",
     "category": "기술 교정",
     "date": "2026-07-30",
     "scheduledAt": "2026-07-30T23:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300"
+    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300",
+    "updatedAt": "2027-01-01T17:59:14+09:00"
   },
   {
     "id": "tf-title100-stroke-tactics-024",
@@ -719,41 +668,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-stroke-tactics-025",
     "slug": "tf-title100-stroke-tactics-025",
-    "tags": [
-      "어프로치샷 뒤에",
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "멈추는",
-      "습관이"
-    ],
-    "title": "어프로치샷 뒤에 멈추는 습관이 실점을 만드는 과정",
-    "subtitle": "어프로치샷 뒤에를 백핸드 상황에서 판단하고 랠리 실수까지 줄이는 법",
-    "mainKeyword": "어프로치샷 뒤에",
-    "relatedKeywords": [
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "멈추는",
-      "습관이",
-      "실점을"
-    ],
+    "tags": ["어프로치 샷", "네트 플레이", "스플릿 스텝", "동호회 테니스", "USTA 코칭"],
+    "title": "어프로치 뒤 멈춰 서서 포인트를 잃을 때 점검할 것",
+    "subtitle": "USTA 드롭 발리 코칭의 어프로치·스플릿 스텝 설명과 편집부 점검표",
+    "mainKeyword": "어프로치 뒤 멈춤",
+    "relatedKeywords": ["스플릿 스텝", "네트 접근", "어프로치 깊이", "발리 준비", "점검표"],
     "accentColors": [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "어프로치샷 뒤에 기준으로 백핸드, 랠리, 타점를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "USTA 코칭 페이지는 드롭 발리를 준비하는 과정으로 깊은 어프로치 뒤 네트로 가면서 스플릿 스텝을 하라고 설명합니다. 이를 참고해 어프로치 뒤 멈춤을 점검하는 편집부 표를 정리했습니다.",
     "badge": "예약 레슨",
     "category": "기술 교정",
     "date": "2026-07-31",
     "scheduledAt": "2026-07-31T09:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300"
+    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300",
+    "updatedAt": "2027-01-01T18:04:20+09:00"
   },
   {
     "id": "tf-title100-stroke-tactics-026",
@@ -797,18 +729,9 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-stroke-tactics-027",
     "slug": "tf-title100-stroke-tactics-027",
-    "tags": [
-      "짧은 공을",
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "공격하다가",
-      "범실이"
-    ],
-    "title": "짧은 공을 공격하다가 범실이 늘 때 선택할 안전 코스",
-    "subtitle": "짧은 공을 검색자가 놓치기 쉬운 백핸드 신호와 랠리 적용 순서",
+    "tags": ["짧은 공", "어프로치", "코스 선택", "동호회 테니스"],
+    "title": "짧은 공 공격에서 실수가 잦을 때 목표부터 정하는 법",
+    "subtitle": "LTA·Tennis Australia 코칭 문장과 편집부 기록표",
     "mainKeyword": "짧은 공을",
     "relatedKeywords": [
       "포핸드",
@@ -824,14 +747,15 @@ export const articleWriterTitle100Posts = [
       "#7c3aed",
       "#f5f3ff"
     ],
-    "excerpt": "짧은 공을 기준으로 백핸드, 랠리, 타점를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "LTA 코치의 ‘힘보다 배치’ 문장과 Tennis Australia의 ‘상대의 약한 쪽으로’ 문장을 옮기고, 짧은 공 공격 목표를 미리 정하는 편집부 기록표를 더했습니다.",
     "badge": "예약 레슨",
     "category": "기술 교정",
     "date": "2026-07-31",
     "scheduledAt": "2026-07-31T19:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300"
+    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300",
+    "updatedAt": "2027-01-01T17:59:35+09:00"
   },
   {
     "id": "tf-title100-stroke-tactics-028",
@@ -875,18 +799,9 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-stroke-tactics-029",
     "slug": "tf-title100-stroke-tactics-029",
-    "tags": [
-      "빠른 공을",
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "맞받아치지",
-      "않고"
-    ],
-    "title": "빠른 공을 맞받아치지 않고 속도를 죽이는 방법",
-    "subtitle": "빠른 공을에서 흔들리는 장면을 백핸드와 랠리 기준으로 나누기",
+    "tags": ["랠리", "빠른 공", "일관성", "동호회 테니스"],
+    "title": "빠른 공을 세게 맞받기보다 배치로 넘기는 선택",
+    "subtitle": "LTA 코치의 ‘힘보다 배치’ 문장과 편집부 기록표",
     "mainKeyword": "빠른 공을",
     "relatedKeywords": [
       "포핸드",
@@ -902,30 +817,22 @@ export const articleWriterTitle100Posts = [
       "#be123c",
       "#fff1f2"
     ],
-    "excerpt": "빠른 공을 기준으로 백핸드, 랠리, 타점를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "빠른 공에 같은 속도로 되받아치려다 실수가 나는 동호인을 위해 LTA 코치 기사의 ‘힘보다 배치’ 문장을 옮기고, 빠른 공에 적용하는 편집부 제안과 기록표를 정리했습니다.",
     "badge": "예약 레슨",
     "category": "기술 교정",
     "date": "2026-08-01",
     "scheduledAt": "2026-08-01T05:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300"
+    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300",
+    "updatedAt": "2027-01-01T17:59:35+09:00"
   },
   {
     "id": "tf-title100-stroke-tactics-030",
     "slug": "tf-title100-stroke-tactics-030",
-    "tags": [
-      "느린 공에",
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "타이밍을",
-      "빼앗기는"
-    ],
-    "title": "느린 공에 타이밍을 빼앗기는 동호인의 공통 패턴",
-    "subtitle": "느린 공에를 고칠 때 백핸드 선택과 랠리 회복을 함께 보는 글",
+    "tags": ["랠리", "느린 공", "타이밍", "동호회 테니스"],
+    "title": "느린 공에 타이밍을 빼앗길 때 볼 장면과 리듬 연습",
+    "subtitle": "LTA 코치의 ‘bounce and hit’ 연습과 편집부 관찰",
     "mainKeyword": "느린 공에",
     "relatedKeywords": [
       "포핸드",
@@ -941,14 +848,15 @@ export const articleWriterTitle100Posts = [
       "#4d7c0f",
       "#f7fee7"
     ],
-    "excerpt": "느린 공에 기준으로 백핸드, 랠리, 타점를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "느린 공에서 타이밍이 흔들리는 동호인을 위해 흔한 장면을 편집부 관찰로 정리하고, LTA 코치 기사의 ‘bounce and hit’ 리듬 연습과 기록표를 담았습니다.",
     "badge": "예약 레슨",
     "category": "기술 교정",
     "date": "2026-08-01",
     "scheduledAt": "2026-08-01T10:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300"
+    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300",
+    "updatedAt": "2027-01-01T17:59:35+09:00"
   },
   {
     "id": "tf-title100-stroke-tactics-031",
@@ -984,18 +892,9 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-stroke-tactics-032",
     "slug": "tf-title100-stroke-tactics-032",
-    "tags": [
-      "낮게 깔리는",
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "슬라이스를",
-      "올려"
-    ],
-    "title": "낮게 깔리는 슬라이스를 올려 치지 않고 넘기는 기준",
-    "subtitle": "낮게 깔리는을 경기 운영으로 연결하는 백핸드 관찰과 랠리 체크",
+    "tags": ["슬라이스", "백핸드", "낮은 공", "동호회 테니스"],
+    "title": "낮게 깔린 공을 슬라이스로 넘길 때 확인할 스윙 경로",
+    "subtitle": "USTA 기사의 ‘위에서 수평으로’ 문장과 편집부 기록표",
     "mainKeyword": "낮게 깔리는",
     "relatedKeywords": [
       "포핸드",
@@ -1011,14 +910,15 @@ export const articleWriterTitle100Posts = [
       "#2563eb",
       "#eff6ff"
     ],
-    "excerpt": "낮게 깔리는 기준으로 백핸드, 랠리, 타점를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "USTA 기사(Karl Davies)가 흔한 오해로 꼽은 ‘위에서 아래로’ 슬라이스 대신 ‘위에서 수평으로’ 경로를 확인하고, 낮은 공에 적용하는 편집부 제안과 기록표를 정리했습니다.",
     "badge": "예약 레슨",
     "category": "기술 교정",
     "date": "2026-08-01",
     "scheduledAt": "2026-08-01T20:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300"
+    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300",
+    "updatedAt": "2027-01-01T17:59:35+09:00"
   },
   {
     "id": "tf-title100-court-conditions-033",

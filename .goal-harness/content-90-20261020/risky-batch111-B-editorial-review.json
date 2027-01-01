@@ -1,0 +1,368 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T18:02:33+09:00",
+  "reviewStage": "risky_batch111_B",
+  "sourceAccess": "WebFetch 2027-01-01, all returned as stored copies: LTA 'How to improve your tennis volleys' (Matt Smith credited, no date; retrieved 2027-01-01 04:34 UTC); LTA 'How to play better tennis rallies' (Matt Smith, no date; retrieved 2026-12-31 20:26 UTC; 'bounce and hit' confirmed in 'Count your rallies'); Tennis Australia 'The short ball' (no author/date, retrieved_at unknown); USTA 'Tips for your backhand slice' (Karl Davies, 2018-07-09; retrieved 2026-12-30 10:50 UTC). Quotes checked in short segments (tool limits long quotes); full-section wording not read verbatim. Not verified (7-minute limit): USTA drill set-up beyond 'slide your racquet along the net', rendered HTML, contrast, mobile tables. No internal links, rule or health statements in the five bodies.",
+  "scope": "/blog/tf-title100-stroke-tactics-027; /blog/tf-title100-stroke-tactics-029; /blog/tf-title100-stroke-tactics-030; /blog/tf-title100-stroke-tactics-032",
+  "items": [
+    {
+      "route": "/blog/tf-title100-stroke-tactics-027",
+      "contentHash": "b87ba88100b47f71e86ba21d07babc787d2513cbbab8d20f64ceee503b6abb79",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 8,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 90,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 랠리 기사의 두 문장과 Tennis Australia “come in towards their opponent’s weaker side” 인용이 원문과 일치합니다.",
+        "LTA 기사가 랠리 상황이며 짧은 공 공격을 직접 다루지 않는다고 본문과 FAQ에서 밝히고, 적용은 편집부 제안으로 구분했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘공식 자료가 말하는 것’ Tennis Australia 문장",
+          "reason": "같은 자료의 바로 앞 문장 “Always look to approach up the line…”과 weaker side의 정의(‘longer and higher’로 치는 쪽)를 빼 맥락이 좁아졌습니다.",
+          "fix": "약한 쪽의 정의와 up the line 문장을 함께 옮기세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "‘안전한 목표를 정하는 순서’",
+          "reason": "짧은 공에서 힘보다 방향이라는 핵심은 랠리 기사에서 옮긴 편집부 적용입니다(본문은 이를 밝힘).",
+          "fix": "짧은 공 공격의 힘·배치를 직접 다룬 공식 자료가 있으면 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "FAQ ‘네트를 낮게 넘기는 게 좋은가요?’",
+          "reason": "원문에 있는 기준(“clear the net by double the height”)을 빼고 ‘유혹’이라는 말만 옮겨 답이 반쪽입니다.",
+          "fix": "원문의 네트 높이 두 배 기준 문장을 인용해 답을 완성하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "같은 배치(029)와 LTA 문장·구조가 거의 같아 이 글만의 내용이 얇습니다.",
+          "fix": "짧은 공 장면에 맞는 TA 자료 내용(up the line, 전진하며 치기)을 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 2,
+          "location": "면책 문장",
+          "reason": "‘목표 정하기 순서과 기록표’ 조사 오류(‘순서와’).",
+          "fix": "‘순서와’로 고치세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목·부제",
+          "reason": "029와 주제·인용이 겹쳐 형제 글과의 구분이 약합니다.",
+          "fix": "짧은 공 고유 판단(언제 들어갈지)을 한 단락 더하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "기록표",
+          "reason": "표에 caption·scope는 있으나 빈 칸만 있는 행이 많고, 렌더링된 모바일 가로 스크롤·대비는 7분 제한으로 확인하지 못했습니다.",
+          "fix": "렌더링 화면에서 표 스크롤과 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-rallies",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "official": true,
+          "checkedAt": "2027-01-01T18:03:00+09:00",
+          "claims": [
+            "tempting to hit hard 인용",
+            "place the ball 인용"
+          ]
+        },
+        {
+          "id": "ta-short-ball",
+          "url": "https://tennis.com.au/coaches/resources/tactics/the-short-ball",
+          "official": true,
+          "checkedAt": "2027-01-01T18:03:00+09:00",
+          "claims": [
+            "weaker side 인용(어프로치 맥락)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "Tennis Australia 페이지는 저자·날짜 표기가 없습니다(stored copy, retrieved_at unknown).",
+        "Integrator post-review edit: fixed the reviewer-flagged typo '순서과' -> '순서와' in the closing note; no other change."
+      ],
+      "reviewedAt": "2027-01-01T18:02:33+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-stroke-tactics-029",
+      "contentHash": "4a685941fda2c20c5d4f871471c5246fe8b533025743df8d106cc6daeab1a05b",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA 랠리 기사 두 문장이 원문과 일치하고, 기사가 빠른 공을 따로 다루지 않는다고 본문·FAQ에서 밝혔습니다.",
+        "‘속도를 줄이면 공격당하지 않나’에 자료에 답이 없다고 솔직히 밝히고 승리·향상을 약속하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "FAQ ‘네트를 얼마나 높게 넘겨야 하나요?’",
+          "reason": "원문에 ‘네트 높이의 두 배’라는 일반 기준이 있는데 ‘본인의 기록으로 정해 보세요’라고만 해 출처 내용을 빠뜨렸습니다.",
+          "fix": "원문의 “clear the net by double the height” 기준을 인용하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "‘빠른 공에서 속도를 빼는 연습’",
+          "reason": "핵심 조언은 일반 랠리 문장의 편집부 적용입니다(본문은 이를 밝힘).",
+          "fix": "빠른 공 대응을 다룬 공식 자료를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "기록표 ‘빠른 서브 리턴’ 행",
+          "reason": "랠리 기사 조언을 서브 리턴 장면에도 넣었는데, 리턴은 기사가 다루지 않는 장면임을 표에서 밝히지 않았습니다.",
+          "fix": "리턴 행을 빼거나 ‘기사 범위 밖, 편집부 제안’이라고 표시하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "027과 같은 인용·구조라 빠른 공 고유 내용(준비·스윙 크기)이 얕습니다.",
+          "fix": "‘Get in position’ 절 등 원문 내용을 정확히 인용해 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입",
+          "reason": "‘하지만 그 선택이 늘 필요한 것은 아닙니다’ 등 근거 없는 단정투가 있습니다.",
+          "fix": "‘편집부는 ~라고 봅니다’로 표시하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "전체",
+          "reason": "027과 주제가 겹쳐 형제 글과 구분이 약합니다.",
+          "fix": "빠른 공 장면만의 판단 기준을 더하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "기록표",
+          "reason": "표에 caption·scope는 있으나 빈 칸만 있는 행이 많고, 렌더링된 모바일 가로 스크롤·대비는 7분 제한으로 확인하지 못했습니다.",
+          "fix": "렌더링 화면에서 표 스크롤과 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-rallies",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "official": true,
+          "checkedAt": "2027-01-01T18:03:00+09:00",
+          "claims": [
+            "tempting to hit hard 인용",
+            "place the ball 인용",
+            "net clearance 기준(본문 누락)"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2027-01-01T18:02:33+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-stroke-tactics-030",
+      "contentHash": "e884e8fc752bdb0c165a373fae58cf99e03aa229933bb0a76dad6ceac95ddb66",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "‘bounce and hit’ 문구가 LTA 랠리 기사 ‘Count your rallies’ 절에 실제로 있고, 바로 뒤 “This will help you time the ball better…” 문장까지 원문과 일치합니다.",
+        "흔한 장면 목록을 통계가 아닌 편집부 관찰이라고 밝히고, 원인은 자료에 없다고 적었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘LTA 기사의 타이밍 연습’",
+          "reason": "원문은 랠리 숫자 세기의 대안으로 소개한 일반 랠리 연습인데, 느린 공 전용이 아니라는 점을 본문에서 밝히지 않았습니다.",
+          "fix": "‘기사는 느린 공만 따로 다루지 않는다’는 한 줄을 넣으세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "‘동호인에게 흔한 장면’",
+          "reason": "제목의 ‘볼 장면’ 절반은 출처 없는 편집부 관찰입니다(본문은 이를 밝힘).",
+          "fix": "느린 공 타이밍을 다룬 공식 자료가 있으면 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "본문",
+          "reason": "높이 튄 느린 공을 어느 높이에서 칠지 등 장면별 대응이 없습니다.",
+          "fix": "장면마다 해 볼 행동 한 줄을 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문",
+          "reason": "원문의 숫자 세며 내쉬기 등 같은 절 내용을 다루지 않아 얕습니다.",
+          "fix": "같은 절의 관련 문장을 정확히 인용하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "부제",
+          "reason": "‘LTA 코치의 bounce and hit 연습’—원문은 기사 안 제안이라 ‘LTA 기사의’가 정확합니다.",
+          "fix": "부제를 ‘LTA 기사의’로 고치세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "FAQ 3",
+          "reason": "배치 문장을 다시 넣어 029와 겹칩니다.",
+          "fix": "느린 공 고유 질문으로 바꾸세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "기록표",
+          "reason": "표에 caption·scope는 있으나 빈 칸만 있는 행이 많고, 렌더링된 모바일 가로 스크롤·대비는 7분 제한으로 확인하지 못했습니다.",
+          "fix": "렌더링 화면에서 표 스크롤과 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-rallies",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+          "official": true,
+          "checkedAt": "2027-01-01T18:03:00+09:00",
+          "claims": [
+            "bounce and hit 문구 존재",
+            "time the ball better 인용",
+            "place the ball 인용"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2027-01-01T18:02:33+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-stroke-tactics-032",
+      "contentHash": "307d0f7521d5cfcc220cd7cb592387c0cd8d8d0f249639966870d4d21901d90f",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 기사(Karl Davies, 2018-07-09)의 ‘high to low’를 원문대로 ‘흔한 오해’로 제시하고, chopping·high to level 문장이 글자 그대로 일치합니다.",
+        "USTA 기사가 낮은 공을 다루지 않는다고 밝히고 낮은 공 적용은 편집부 제안으로 구분했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘USTA 기사가 말하는 것’ 연습 설명",
+          "reason": "‘네트 옆에 서서 라켓을 네트 위에서 시작’ 부분은 확인하지 못했고, 확인된 건 “slide your racquet along the net” 구절뿐입니다.",
+          "fix": "연습 설명을 원문 문장으로 인용하거나 확인된 부분만 남기세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "‘낮은 공에 적용하기’",
+          "reason": "제목의 핵심(낮은 공)은 출처가 없는 편집부 적용입니다(본문은 이를 밝힘).",
+          "fix": "낮은 공 슬라이스를 다룬 공식 자료가 있으면 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "기록표",
+          "reason": "빈 양식 위주로 판단 예가 없습니다.",
+          "fix": "행별 예시 한 줄을 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문",
+          "reason": "그립·마무리 위치 등 원문 다른 내용을 다루지 않아 얕습니다.",
+          "fix": "원문의 마무리 위치 문장 등을 정확히 인용하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입",
+          "reason": "‘USTA 기사 는’ 등 링크 앞뒤 띄어쓰기가 어색합니다.",
+          "fix": "렌더링 띄어쓰기를 확인하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "‘낮게 깔린 공’이 제목 핵심인데 낮은 공 고유 내용은 편집부 제안 세 줄뿐입니다.",
+          "fix": "낮은 공 장면 설명을 보강하거나 제목을 좁히세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "기록표",
+          "reason": "표에 caption·scope는 있으나 빈 칸만 있는 행이 많고, 렌더링된 모바일 가로 스크롤·대비는 7분 제한으로 확인하지 못했습니다.",
+          "fix": "렌더링 화면에서 표 스크롤과 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-slice",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-improving-your-backhand-slice.html",
+          "official": true,
+          "checkedAt": "2027-01-01T18:03:00+09:00",
+          "claims": [
+            "misconception high to low 인용",
+            "chopping 인용",
+            "high to level 인용",
+            "slide along the net 구절",
+            "저자·날짜"
+          ]
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2027-01-01T18:02:33+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T18:02:33+09:00",
+  "postReviewEdits": []
+}

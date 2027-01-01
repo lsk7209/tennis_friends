@@ -1,0 +1,279 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T18:02:33+09:00",
+  "reviewStage": "risky_batch111_A",
+  "sourceAccess": "WebFetch 2027-01-01 KST: LTA 'How to hit a tennis backhand for beginners' (Matt Smith, live, no date shown) — all quoted sentences matched; the tail of the 'Turn sideways-on…' sentence was truncated in the fetch and not fully compared. USTA 'Improve Your Game: Two Tips for the Overhead' (Ben Zaiser, 2020-02-20; WebFetch stored copy retrieved 2026-12-31 11:57 UTC) — three quoted phrases confirmed verbatim; tips only in video; no target area in text. USTA 'Improve your game: The drop volley' (Lizanne Jinkerts, live, no date shown) — quoted phrases confirmed; page covers only setup before the drop volley (high, deep approach, split-step, closing the gap). No rules, health lines or internal links in the five bodies. Not verified (time limit): rendered HTML, colour contrast, table scrolling.",
+  "scope": "/blog/tf-title100-stroke-tactics-006; /blog/tf-title100-stroke-tactics-008; /blog/tf-title100-stroke-tactics-023",
+  "items": [
+    {
+      "route": "/blog/tf-title100-stroke-tactics-006",
+      "contentHash": "b2a820ed08c4a8f7ec2860884dfc3514ea4c2d7e6da71a8f058e2c3b0083e667",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "LTA(Matt Smith) 문장 두 개(무릎~허리 높이 타점, 늦은 준비·몸에 붙은 공·무리한 세기)가 원문과 글자 그대로 일치합니다.",
+        "LTA 페이지가 치는 사람을 위한 설명이고 공략 쪽으로 옮긴 부분은 편집부 추론이라고 본문·FAQ에서 분명히 밝혀, 출처가 다른 상황에 쓰였다는 점을 숨기지 않습니다.",
+        "점수 보장이나 실력 향상을 약속하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘깊이와 높이를 나눠 생각하기(편집부 추론)’",
+          "reason": "‘깊이는 상대를 뒤로 물러나게 해 준비 시간을 줄이려는 선택’이라는 전술 효과 설명은 어떤 출처에도 없습니다(추론 표시는 있음).",
+          "fix": "‘~하려는 의도로 쓰는 편집부 가설’처럼 효과 단정을 더 약하게 쓰세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "제목의 핵심(깊이·높이 선택)",
+          "reason": "제목이 약속하는 핵심 조언(깊이·높이 선택)은 출처가 없고, 인용 출처는 치는 쪽 기술 설명입니다.",
+          "fix": "백핸드 쪽 공략·깊이/높이 선택을 직접 다룬 공식 코칭 자료를 찾으면 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "선택표",
+          "reason": "네 행이 일반적이고 ‘높게 튀는 공’을 어떻게 만드는지 등 실행 단서가 없습니다.",
+          "fix": "행마다 실제로 보낼 공의 예(예: 베이스라인 근처 깊이)를 편집부 제안으로 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "본문이 짧고 LTA 두 문장 이후 논의가 한 문단에 그칩니다.",
+          "fix": "상대가 높은 공을 잘 처리할 때의 판단 등 사례를 한두 개 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "표 머리글·결론 문구",
+          "reason": "‘1세트·3세트·5세트 공통’처럼 동호인 경기와 맞지 않는 표현과 반복되는 면책 문구가 읽기 흐름을 끊습니다.",
+          "fix": "머리글을 단순화하고 면책 문구는 끝에 한 번만 두세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목·발췌",
+          "reason": "‘고르는 법’이라는 제목에 비해 본문 답은 ‘한 번에 하나만 고르라’에 가깝습니다.",
+          "fix": "부제에 ‘편집부 기록 방법’임을 드러내세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "선택표/점검표 머리글",
+          "reason": "표 세 번째 열 머리글 ‘경기 뒤 기록(1세트·3세트·5세트 공통)’이 길고 뜻이 모호하며, 모바일 표 가로 스크롤과 렌더링 대비는 시간 제한으로 확인하지 못했습니다.",
+          "fix": "‘경기 뒤 기록’으로 줄이고 렌더링 화면에서 표 스크롤·대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-backhand",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-tennis-backhand",
+          "official": true,
+          "checkedAt": "2027-01-01T18:02:33+09:00",
+          "claims": [
+            "After the ball bounces… between knee and waist height(원문 일치)",
+            "Backhands often become difficult when you prepare too late…(원문 일치)",
+            "작성자 Matt Smith(LTA expert coach), 날짜 표시 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "LTA 페이지는 WebFetch로 라이브 확인(날짜 표시 없음). 외부 링크 1개 외 내부 링크 없음. 규칙·건강 문장 없음."
+      ],
+      "reviewedAt": "2027-01-01T18:02:33+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-stroke-tactics-008",
+      "contentHash": "48bedd5ce80ec951a67347e3a450b0bec3ea96f45ac46359f4ee5dedb16c9cf6",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "핵심 조언(옆으로 돌기·발 자리 잡기 시점, 몸 앞 타점, 친 뒤 베이스라인 가운데 복귀)이 모두 LTA 원문 문장에 근거합니다.",
+        "FAQ의 ‘한 손 또는 두 손(선호에 따라)’ 설명이 원문과 맞고, 원문이 준비 순서를 두 방식으로 나누지 않는다는 점도 정확합니다.",
+        "점검표 네 행이 인용 문장과 하나씩 대응해 바로 쓸 수 있습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘LTA가 말하는 준비 순서’ 첫 인용",
+          "reason": "‘Turn sideways-on…’ 문장의 뒷부분(or bounces on your side of the court)은 가져온 본문이 잘려 끝까지 글자 대조를 마치지 못했습니다.",
+          "fix": "발행 전 원문 문장 끝부분을 한 번 더 대조하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "제목 ‘라켓면보다 먼저’",
+          "reason": "라켓면보다 발을 먼저 보라는 순서 자체는 LTA에 없는 편집부 판단입니다(본문에 표시됨).",
+          "fix": "라켓면 조정과 준비 순서를 비교한 공식 자료가 있으면 보강하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "점검표",
+          "reason": "‘조절 가능한 세기로 낮추기’ 등 행동 기준이 추상적입니다.",
+          "fix": "세기 조절을 확인할 간단한 기준(예: 랠리 몇 구 유지)을 편집부 제안으로 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "인용 세 문단과 표 외 설명이 적습니다.",
+          "fix": "늦은 준비가 나타나는 장면 예를 한두 개 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "표 머리글·결론 문구",
+          "reason": "‘1세트·3세트·5세트 공통’처럼 동호인 경기와 맞지 않는 표현과 반복되는 면책 문구가 읽기 흐름을 끊습니다.",
+          "fix": "머리글을 단순화하고 면책 문구는 끝에 한 번만 두세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "발췌",
+          "reason": "발췌의 ‘연습 때 쓸 점검표’와 표 머리글의 ‘경기 뒤 기록’이 어긋납니다.",
+          "fix": "연습·경기 중 하나로 통일하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "선택표/점검표 머리글",
+          "reason": "표 세 번째 열 머리글 ‘경기 뒤 기록(1세트·3세트·5세트 공통)’이 길고 뜻이 모호하며, 모바일 표 가로 스크롤과 렌더링 대비는 시간 제한으로 확인하지 못했습니다.",
+          "fix": "‘경기 뒤 기록’으로 줄이고 렌더링 화면에서 표 스크롤·대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-backhand",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-tennis-backhand",
+          "official": true,
+          "checkedAt": "2027-01-01T18:02:33+09:00",
+          "claims": [
+            "Turn sideways-on, on your non-dominant side, and get your feet into position before the ball passes over the net…(앞부분 일치)",
+            "Turn towards the ball early, adjust your feet to create space and aim to make contact in front of you.(일치)",
+            "After you’ve hit the shot, you want to recover back into a good position ready for the next ball. / This tends to be back to the middle of the baseline(일치)",
+            "With the racket in one hand or two (depending on your preference)…(일치)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "LTA 라이브 확인. 규칙·건강 문장, 내부 링크 없음."
+      ],
+      "reviewedAt": "2027-01-01T18:02:33+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-stroke-tactics-023",
+      "contentHash": "7ce00fbedb1fbe2e8ff4b393323ddae80e5b56a752f4f9f52e0ed5339fa0e1a5",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 8,
+        "accessibility": 4
+      },
+      "total": 90,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 오버헤드 페이지(Ben Zaiser, 2020-02-20) 세 문장이 원문과 일치하고, 세부 팁이 영상으로만 제공된다는 점을 정확히 밝혔습니다.",
+        "목표 지점에 대한 공식 근거가 없다고 본문·FAQ에서 솔직하게 적었습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "선택표 ‘경기 중요한 포인트’ 행",
+          "reason": "USTA는 ‘중요한 순간에 균형·위치 중 하나가 빠지면’ 오버헤드가 맞는 선택이 아닐 수 있다고 적는데, 표는 조건(요소가 빠졌을 때)을 빼고 ‘중요한 포인트면 실수 피하기’로 줄였습니다.",
+          "fix": "‘중요한 포인트에서 균형이나 위치가 흔들릴 때’로 조건을 되살리세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "‘낙하 지점을 먼저 정하는 순서’",
+          "reason": "제목의 핵심(떨어질 자리 먼저 정하기)은 출처가 없습니다. USTA 본문은 목표 지점을 다루지 않습니다.",
+          "fix": "스매시 목표 지점을 다룬 공식 코칭 자료를 찾으면 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "낙하 지점 순서",
+          "reason": "‘상대가 없는 쪽 가운데 영역처럼 넓은 곳’ 외에 자리를 고르는 기준이 거의 없습니다.",
+          "fix": "복식·단식, 상대 위치별 넓은 목표 예를 편집부 제안으로 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "본문이 짧고 출처가 없는 부분이 핵심이라 깊이가 얕습니다.",
+          "fix": "칠지 말지 판단의 사례를 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "표 머리글·결론 문구",
+          "reason": "‘1세트·3세트·5세트 공통’처럼 동호인 경기와 맞지 않는 표현과 반복되는 면책 문구가 읽기 흐름을 끊습니다.",
+          "fix": "머리글을 단순화하고 면책 문구는 끝에 한 번만 두세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 2,
+          "location": "제목 ‘떨어질 자리부터 정하는 법’",
+          "reason": "제목은 낙하 지점 선택법을 약속하지만 본문의 답은 ‘넓은 곳’ 한 줄과 ‘칠지 말지’ 판단에 그칩니다.",
+          "fix": "제목을 ‘스매시 전에 칠지 말지와 목표를 정하는 순서’처럼 본문에 맞추세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "선택표/점검표 머리글",
+          "reason": "표 세 번째 열 머리글 ‘경기 뒤 기록(1세트·3세트·5세트 공통)’이 길고 뜻이 모호하며, 모바일 표 가로 스크롤과 렌더링 대비는 시간 제한으로 확인하지 못했습니다.",
+          "fix": "‘경기 뒤 기록’으로 줄이고 렌더링 화면에서 표 스크롤·대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-overhead",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--two-tips-for-a-successful-overhead.html",
+          "official": true,
+          "checkedAt": "2027-01-01T18:02:33+09:00",
+          "claims": [
+            "Balance and positioning are key… errors on this seemingly \"easy\" stroke can be common(일치)",
+            "If one of these elements is missing at a crucial moment of the match, an overhead might not be the right choice.(일치)",
+            "Avoid an error and build for the next shot, whether that's a volley, or another chance at a smash.(일치)",
+            "본문에 목표 지점 언급 없음, 팁은 영상"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "USTA 오버헤드 페이지는 WebFetch 저장본(2026-12-31 11:57 UTC) 기준. 규칙·건강 문장, 내부 링크 없음."
+      ],
+      "reviewedAt": "2027-01-01T18:02:33+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T18:02:33+09:00",
+  "postReviewEdits": []
+}
