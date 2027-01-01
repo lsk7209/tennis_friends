@@ -2178,80 +2178,46 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-player-analysis-085",
     "slug": "tf-title100-player-analysis-085",
-    "tags": [
-      "메드베데프의 깊은",
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "수비가",
-      "공격으로"
-    ],
-    "title": "메드베데프의 깊은 수비가 공격으로 바뀌는 순간",
-    "subtitle": "메드베데프의 깊은를 ATP 상황에서 판단하고 WTA 실수까지 줄이는 법",
-    "mainKeyword": "메드베데프의 깊은",
-    "relatedKeywords": [
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "수비가",
-      "공격으로",
-      "바뀌는"
-    ],
+    "tags": ["메드베데프", "리턴 위치", "수비와 공격", "프로 선수 분석", "동호인 적용"],
+    "title": "메드베데프가 뒤에서 리턴하는 이유와 공격 전환 기준",
+    "subtitle": "ATP Tour 기사 속 본인 설명, 그리고 편집부가 제안하는 리턴 위치 기록법",
+    "mainKeyword": "메드베데프 리턴 위치",
+    "relatedKeywords": ["깊은 리턴", "수비 전환", "리턴 기록표"],
     "accentColors": [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "메드베데프의 깊은 기준으로 ATP, WTA, 전술 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "2024년 1월 ATP Tour 기사에서 메드베데프가 직접 설명한 깊은 리턴 위치의 이유와 기록을 정리했습니다. 공격으로 바뀌는 순간에 대한 공식 분석은 없다는 점을 밝히고, 전환 기준은 편집부 제안으로 적었습니다.",
     "badge": "예약 분석",
     "category": "선수 분석",
     "date": "2026-08-12",
     "scheduledAt": "2026-08-12T21:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300"
+    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
+    "updatedAt": "2027-01-01T21:19:00+09:00"
   },
   {
     "id": "tf-title100-player-analysis-086",
     "slug": "tf-title100-player-analysis-086",
-    "tags": [
-      "즈베레프 백핸드가",
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "안정적인",
-      "이유를"
-    ],
-    "title": "즈베레프 백핸드가 안정적인 이유를 준비 동작에서 보기",
-    "subtitle": "즈베레프 백핸드가 기준을 세우기 전에 ATP와 WTA를 먼저 보는 이유",
-    "mainKeyword": "즈베레프 백핸드가",
-    "relatedKeywords": [
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "안정적인",
-      "이유를",
-      "준비"
-    ],
+    "tags": ["즈베레프", "백핸드", "준비 동작", "프로 선수 분석", "동호인 적용"],
+    "title": "즈베레프 백핸드, 준비 동작을 볼 때 알아 둘 것",
+    "subtitle": "ATP 기사로 확인한 것과 편집부 관찰을 나눠 읽기",
+    "mainKeyword": "즈베레프 백핸드",
+    "relatedKeywords": ["백핸드", "준비 동작", "프로 선수 분석", "동호인 적용"],
     "accentColors": [
       "#2563eb",
       "#eff6ff"
     ],
-    "excerpt": "즈베레프 백핸드가 기준으로 ATP, WTA, 전술 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "즈베레프 백핸드가 안정적이라는 말을 동호인이 준비 동작 연습에 어떻게 쓸 수 있나요? ATP Tour 공식 페이지에서 확인한 내용과 편집부 제안 기록표를 나눠 정리했습니다.",
     "badge": "예약 분석",
     "category": "선수 분석",
     "date": "2026-08-13",
     "scheduledAt": "2026-08-13T02:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300"
+    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
+    "updatedAt": "2027-01-01T21:18:19+09:00"
   },
   {
     "id": "tf-title100-player-analysis-087",
@@ -2334,80 +2300,46 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-player-analysis-089",
     "slug": "tf-title100-player-analysis-089",
-    "tags": [
-      "프리츠의 서브",
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "이후",
-      "샷이"
-    ],
-    "title": "프리츠의 서브 이후 첫 샷이 단순해 보이는 이유",
-    "subtitle": "프리츠의 서브에서 흔들리는 장면을 ATP와 WTA 기준으로 나누기",
-    "mainKeyword": "프리츠의 서브",
-    "relatedKeywords": [
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "이후",
-      "샷이",
-      "단순해"
-    ],
+    "tags": ["프리츠", "서브 플러스 원", "서브 게임", "프로 선수 분석", "동호인 적용"],
+    "title": "프리츠의 서브 다음 첫 샷, 코치 설명으로 읽기",
+    "subtitle": "ATP 코치 코너 인용과 동호인용 서브+1 기록표",
+    "mainKeyword": "프리츠 서브",
+    "relatedKeywords": ["서브 플러스 원", "서브 게임", "프로 선수 분석", "동호인 적용"],
     "accentColors": [
       "#be123c",
       "#fff1f2"
     ],
-    "excerpt": "프리츠의 서브 기준으로 ATP, WTA, 전술 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "프리츠의 서브 이후 첫 샷이 단순해 보이는 이유를 동호인 서브 게임에 어떻게 적용하나요? ATP Tour 공식 페이지에서 확인한 내용과 편집부 제안 기록표를 나눠 정리했습니다.",
     "badge": "예약 분석",
     "category": "선수 분석",
     "date": "2026-08-13",
     "scheduledAt": "2026-08-13T17:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300"
+    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
+    "updatedAt": "2027-01-01T21:18:19+09:00"
   },
   {
     "id": "tf-title100-player-analysis-090",
     "slug": "tf-title100-player-analysis-090",
-    "tags": [
-      "후르카치 서브를",
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "분석할",
-      "속도보다"
-    ],
-    "title": "후르카치 서브를 분석할 때 속도보다 코스 반복을 봐야 한다",
-    "subtitle": "후르카치 서브를를 고칠 때 ATP 선택과 WTA 회복을 함께 보는 글",
-    "mainKeyword": "후르카치 서브를",
-    "relatedKeywords": [
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "분석할",
-      "속도보다",
-      "코스"
-    ],
+    "tags": ["후르카치", "서브", "서브 코스", "프로 선수 분석", "동호인 적용"],
+    "title": "후르카치 서브, 속도 대신 서브마다의 의도 보기",
+    "subtitle": "ATP 기사 속 본인 말과 코스 반복 기록표",
+    "mainKeyword": "후르카치 서브",
+    "relatedKeywords": ["서브", "서브 코스", "프로 선수 분석", "동호인 적용"],
     "accentColors": [
       "#4d7c0f",
       "#f7fee7"
     ],
-    "excerpt": "후르카치 서브를 기준으로 ATP, WTA, 전술 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "후르카치 서브를 볼 때 속도보다 무엇을 보면 동호인 서브 연습에 도움이 되나요? ATP Tour 공식 페이지에서 확인한 내용과 편집부 제안 기록표를 나눠 정리했습니다.",
     "badge": "예약 분석",
     "category": "선수 분석",
     "date": "2026-08-13",
     "scheduledAt": "2026-08-13T22:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300"
+    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
+    "updatedAt": "2027-01-01T21:18:19+09:00"
   },
   {
     "id": "tf-title100-player-analysis-091",
