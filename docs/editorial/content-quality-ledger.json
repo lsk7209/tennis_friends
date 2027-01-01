@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:12:14.343Z",
+  "updatedAt": "2027-01-01T09:24:40.271Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -103263,9 +103263,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 112 author A (executor); Risky batch 112 fix authors (executor)",
+      "readerQuestion": "스트링이 죽었다는 느낌을 경기 기록으로 어떻게 확인할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "a7ecd8c1691992fb991fd90555aa65541d42d855dbacfd1f73f683fd5e0b2536",
@@ -103275,18 +103275,46 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "bccfcbd4878d2e7417b312ed3d5d0628afc4ef209fa88ff4d9d8e20c9a5b98c8",
-        "scores": {},
-        "score": null,
+        "contentHash": "b41f02a9956b1e4c0ba40f35ab1a9a4babcccaae76da0a8006e6a30c19154543",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String",
+          "checkedAt": "2027-01-01T18:22:00+09:00",
+          "claims": [
+            "석 달마다 재스트링 권장, big drop in tension",
+            "프로 선수의 대회·기온·계절별 텐션 변경"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2027-01-01T18:22:00+09:00",
+          "claims": [
+            "규칙 4조 사례 4: Yes, except where specifically prohibited by event organisers"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:22:03+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-A-editorial-review.json",
+        "contentHash": "b41f02a9956b1e4c0ba40f35ab1a9a4babcccaae76da0a8006e6a30c19154543"
       },
       "checks": [],
       "deployment": {
@@ -103300,7 +103328,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -103530,9 +103558,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 112 author A (executor); Risky batch 112 fix authors (executor)",
+      "readerQuestion": "테니스 가방에 예비 장비를 어떤 순서로 챙겨야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "37f84c0e062083882653f936dcc00b8916ec1b26f6d735e072dd9e3faceb1c46",
@@ -103542,18 +103570,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "d0114ea1aeb98708abbda28218f251ab0c9709603656b386c22facfd1005bf0d",
-        "scores": {},
-        "score": null,
+        "contentHash": "68c2fedc4d8357b363cee8ea696508d55ea4eb2d3f683ac1b9653049a30bef80",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2027-01-01T18:22:00+09:00",
+          "claims": [
+            "규칙 4조 사례 4·5",
+            "규칙 3조 깨진 공 재경기, 공 수·교체 방식 사전 공지",
+            "규칙 3조 사례 1",
+            "규칙 27조 (i) Balls should not be changed during a game"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:22:03+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-A-editorial-review.json",
+        "contentHash": "68c2fedc4d8357b363cee8ea696508d55ea4eb2d3f683ac1b9653049a30bef80"
       },
       "checks": [],
       "deployment": {
@@ -103567,7 +103616,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -103719,9 +103768,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 112 author B (executor); Risky batch 112 fix authors (executor)",
+      "readerQuestion": "스트링 패턴이 다른 라켓으로 바꾸면 공 높이가 왜 달라지고, 무엇을 기록해 확인하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "8e85516e41eb865a062c4251aca06300e00181ab4ce9e278032c3a79f152be82",
@@ -103731,18 +103780,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "804c9a3669f3485681d3a067c69fa193b877194bba37c364e6ad079759ec016d",
-        "scores": {},
-        "score": null,
+        "contentHash": "d33fa0bd667e92358f5142b3cc49d6d1cab25040b96058b6846ad3c01a826a25",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/what-affect-does-string-pattern-have-on-a-racquet.html",
+          "checkedAt": "2027-01-01T18:20:00+09:00",
+          "claims": [
+            "오픈 패턴 스핀·dwell time·높은 발사점·깊이·끊어짐",
+            "덴스 패턴 방향 조절·수명·스핀 어려움",
+            "16x19, 18x20 패턴 예시"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:20:53+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-B-editorial-review.json",
+        "contentHash": "d33fa0bd667e92358f5142b3cc49d6d1cab25040b96058b6846ad3c01a826a25"
       },
       "checks": [],
       "deployment": {
@@ -103756,7 +103825,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -107464,9 +107533,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 112 author B (executor); Risky batch 112 fix authors (executor)",
+      "readerQuestion": "첫 서브가 들어간 뒤 다음 공(서브 다음 한 구)을 어떻게 정하고 기록하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "af7388e3dd032e2640ef8815333e4000ec6823dd98384b403a8650cecbf26929",
@@ -107476,18 +107545,47 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "2a99d4b8443eb4bf0745db1492b4d40bf5fa1ff404056c0820dfd1ad07ce7990",
-        "scores": {},
-        "score": null,
+        "contentHash": "07cd8d634c9a285dda3a4aba2f99455534570616f21ae65548d7c833a3c36b89",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-strategy--returning-first-and-second-serves.html",
+          "checkedAt": "2027-01-01T18:20:00+09:00",
+          "claims": [
+            "첫 서브는 확률 높은 샷",
+            "와이드 서브는 크로스코트",
+            "몸 쪽·T 서브는 가운데"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/quick-tennis-tips--varying-your-serve.html",
+          "checkedAt": "2027-01-01T18:20:00+09:00",
+          "claims": [
+            "서브 속도·위치·스핀 변화"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:20:53+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-B-editorial-review.json",
+        "contentHash": "07cd8d634c9a285dda3a4aba2f99455534570616f21ae65548d7c833a3c36b89"
       },
       "checks": [],
       "deployment": {
@@ -107501,7 +107599,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -107514,9 +107612,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 112 author B (executor); Risky batch 112 fix authors (executor)",
+      "readerQuestion": "세컨드 서브가 짧거나 흔들릴 때 토스에서 무엇을 먼저 확인하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f8afac16d23aef56f7863e32d34f78618e576d8b27578ff0c6ed429f2136c075",
@@ -107526,18 +107624,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "7c95744e384bf16a9a02119c9d1adfb56bf6f923305c66113729abb2bc94c03c",
-        "scores": {},
-        "score": null,
+        "contentHash": "76eac41aaca7a369a3480bfb00bfbbea5ebaca944d969d85202397224656f59d",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-troubleshooting--serve.html",
+          "checkedAt": "2027-01-01T18:20:00+09:00",
+          "claims": [
+            "일정한 토스=일정한 서브(메타 설명)",
+            "일정한 놓는 지점",
+            "너무 일찍/늦게 놓으면 뒤/앞으로 뻗음",
+            "세컨드 서브 미언급"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:20:53+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-B-editorial-review.json",
+        "contentHash": "76eac41aaca7a369a3480bfb00bfbbea5ebaca944d969d85202397224656f59d"
       },
       "checks": [],
       "deployment": {
@@ -107551,7 +107670,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -107564,9 +107683,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 112 author B (executor); Risky batch 112 fix authors (executor)",
+      "readerQuestion": "어떤 상황에서 리턴을 가운데로 보내는 것이 포인트를 안정시키나요?",
       "differentiation": null,
       "before": {
         "contentHash": "39ccac31615c05bde1ca4dac9e88f6bacd8edf889ee512de3da5172c0d8506bc",
@@ -107576,18 +107695,40 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ea22318ac32869a8b4d693ac9faeb266dbed7f6d6916be91803c492595f87993",
-        "scores": {},
-        "score": null,
+        "contentHash": "ad984ccb119271078ddbf00d75bcc41b47809bdd4365dc50ec792149b7ae2eb2",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 10,
+          "accessibility": 4
+        },
+        "score": 94,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-strategy--returning-first-and-second-serves.html",
+          "checkedAt": "2027-01-01T18:20:00+09:00",
+          "claims": [
+            "첫 서브 확률 높은 샷",
+            "와이드→크로스",
+            "몸 쪽·T→가운데",
+            "세컨드 서브 한 발 들어서 공격적",
+            "단식·복식 구분 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:20:53+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-B-editorial-review.json",
+        "contentHash": "ad984ccb119271078ddbf00d75bcc41b47809bdd4365dc50ec792149b7ae2eb2"
       },
       "checks": [],
       "deployment": {
@@ -107601,7 +107742,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

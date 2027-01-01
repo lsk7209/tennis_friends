@@ -1,0 +1,366 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T18:20:53+09:00",
+  "reviewStage": "risky_batch112_B",
+  "sourceAccess": "WebFetch 2027-01-01 KST: USTA 'String Pattern: Which is the right one for me?' (TENNIS Magazine, 2017-01-01, live) — all cited points matched; USTA 'Tennis strategy: Returning first and second serves' (2021-10-06, no author, live) — all points matched, no singles/doubles mention; USTA 'Quick tennis tips: Varying your serve' (no date/author, live) — speed/placement/spin variation; USTA 'Tennis Troubleshooting: Harness Your Serve' (2017-04-27, Kathy Woods in caption, live) — release-point lines matched, 'A consistent toss equals a consistent serve' is the page meta description, no second/short serve content; Wilson AU 'Three steps to determine your tennis racket grip size' (stored copy, retrieved_at unknown) — quoted lines matched but page also says 'If you're not sure, go smaller', which 074 says the page does not cover. Not verified (time limit): rendered HTML, contrast, mobile table scroll. No internal links, rules or health lines in the five bodies.",
+  "scope": "/blog/tf-title100-equipment-073; /blog/tf-title100-serve-return-001; /blog/tf-title100-serve-return-002; /blog/tf-title100-serve-return-003",
+  "items": [
+    {
+      "route": "/blog/tf-title100-equipment-073",
+      "contentHash": "d33fa0bd667e92358f5142b3cc49d6d1cab25040b96058b6846ad3c01a826a25",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA(TENNIS Magazine, 2017-01-01) 문장—오픈 패턴의 스핀·dwell time·높은 발사점·쉬운 깊이·잦은 끊어짐, 덴스 패턴의 방향 조절·스트링 수명·어려운 스핀—이 원문과 의미 그대로 일치합니다.",
+        "덴스 패턴 발사 각도와 높이 변화 수치는 출처에 없다고 정직하게 밝혔습니다.",
+        "제품·텐션 수치 추천이 없고, USTA의 ‘arm-friendlier’ 같은 건강성 표현을 옮기지 않았습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입 문단",
+          "reason": "‘공이 더 뜨거나 낮게 깔린다고 느끼는 동호인이 많습니다’는 출처 없는 일반화입니다.",
+          "fix": "‘~라고 느끼는 경우가 있습니다’처럼 빈도 단정을 빼세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "USTA 인용 목록",
+          "reason": "USTA의 dwell time·부드러운 반응 설명은 ‘같은 크기 프레임, 같은 스트링·텐션’이라는 비교 조건을 전제로 하는데, 본문 인용에는 그 조건이 빠져 있습니다(4번 순서에서 간접 보완).",
+          "fix": "오픈 패턴 인용 앞에 ‘USTA는 크기·스트링·텐션이 같은 두 라켓을 비교할 때’라는 조건을 붙이세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "확인 순서·기록표",
+          "reason": "높이를 ‘낮음/보통/높음’ 감으로만 적게 해, 두 라켓 비교 결과를 어떻게 해석할지(예: 차이가 없을 때 다음 단계) 안내가 없습니다.",
+          "fix": "비교 결과가 같거나 다를 때 다음에 확인할 변수 한 줄을 추가하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "출처 한 곳 요약과 일반 기록표로 구성돼 깊이가 얕습니다.",
+          "fix": "패턴 수치 읽는 법(세로×가로) 설명 등 출처 안에서 더할 수 있는 내용을 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "제목",
+          "reason": "‘공 높이부터 달라질 수 있는 이유’의 ‘부터’가 높이가 가장 먼저 바뀐다는 뜻으로 읽혀 어색합니다.",
+          "fix": "‘스트링 패턴이 바뀌면 공 높이가 달라질 수 있는 이유’로 다듬으세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목 vs 본문",
+          "reason": "제목은 ‘이유’를 약속하지만 본문 이유 설명은 USTA의 dwell time 한 문장뿐이고 덴스 패턴 쪽 높이 변화는 출처가 없다고 밝힙니다.",
+          "fix": "제목을 ‘달라질 때 확인할 것’ 쪽으로 낮추거나 이유 설명 범위를 제목에 맞게 밝히세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "기록표",
+          "reason": "표에 caption·scope는 있으나 모바일 가로 스크롤과 색 대비는 렌더링 화면으로 확인하지 못했습니다(시간 제한).",
+          "fix": "렌더링 화면에서 표 스크롤과 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-string-pattern",
+          "url": "https://www.usta.com/en/home/improve/gear-up/national/what-affect-does-string-pattern-have-on-a-racquet.html",
+          "official": true,
+          "checkedAt": "2027-01-01T18:20:00+09:00",
+          "claims": [
+            "오픈 패턴 스핀·dwell time·높은 발사점·깊이·끊어짐",
+            "덴스 패턴 방향 조절·수명·스핀 어려움",
+            "16x19, 18x20 패턴 예시"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "WebFetch 라이브 확인. 본문에 내부 링크·규칙·건강 문장 없음."
+      ],
+      "reviewedAt": "2027-01-01T18:20:53+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-serve-return-001",
+      "contentHash": "07cd8d634c9a285dda3a4aba2f99455534570616f21ae65548d7c833a3c36b89",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 리턴 페이지(2021-10-06) 세 문장이 원문과 일치하며, 리시버 조언을 서버 준비에 쓰는 부분을 본문·요약·FAQ에서 ‘편집부 추론’이라고 반복해 분명히 표시했습니다(거부권 해당 없음).",
+        "‘상대가 실제로 그렇게 친다는 보장은 없다’고 밝혀 출처를 다른 상황에 쓰는 한계를 숨기지 않습니다.",
+        "승리·향상 약속이 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘USTA가 리시버에게 권하는 첫 서브 리턴’ 끝 문단",
+          "reason": "Varying your serve 페이지는 속도·위치·스핀을 ‘바꿔 상대를 긴장시키라’는 내용인데 본문은 ‘생각하라’로 옮겨 핵심(변화)이 약해졌습니다.",
+          "fix": "‘서브의 속도, 위치, 스핀을 바꿔 상대가 예측하지 못하게 하라고 말합니다’로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "제목 주제(서브 다음 공)를 직접 다룬 출처가 없고, 리턴 조언을 거꾸로 적용한 추론에 기댑니다(표시는 분명함).",
+          "fix": "서브 다음 공(serve+1)을 직접 다룬 공식 코칭 자료를 찾으면 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "‘서버 입장에서 준비해 보는 순서’",
+          "reason": "예상한 리턴에 대해 다음 공을 어디로 보낼지 기준은 없고 기록만 안내합니다.",
+          "fix": "기록 결과를 다음 경기 선택으로 옮기는 예시를 편집부 제안으로 한 줄 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "USTA 인용 목록",
+          "reason": "003과 같은 출처·같은 문장을 반복해 시리즈 안에서 차별성이 약합니다.",
+          "fix": "서버 관점 고유 내용(서브 위치별 기록 해석)을 늘리세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "기록표 예시",
+          "reason": "‘상대 백핸드 쪽, 랠리 지속’ 등 예시가 결과 기준을 분명히 하지 않습니다.",
+          "fix": "결과 칸을 ‘포인트 획득/실점/랠리 지속’처럼 고정 선택지로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "‘다음 공을 정하는’ 기록법이라 했지만 본문은 상대 리턴 예상·기록 중심입니다.",
+          "fix": "제목을 ‘첫 서브 뒤 상대 리턴을 예상하고 기록하는 법’ 쪽으로 맞추세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "기록표",
+          "reason": "표에 caption·scope는 있으나 모바일 가로 스크롤과 색 대비는 렌더링 화면으로 확인하지 못했습니다(시간 제한).",
+          "fix": "렌더링 화면에서 표 스크롤과 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-returning",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-strategy--returning-first-and-second-serves.html",
+          "official": true,
+          "checkedAt": "2027-01-01T18:20:00+09:00",
+          "claims": [
+            "첫 서브는 확률 높은 샷",
+            "와이드 서브는 크로스코트",
+            "몸 쪽·T 서브는 가운데"
+          ]
+        },
+        {
+          "id": "usta-varying-serve",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/quick-tennis-tips--varying-your-serve.html",
+          "official": true,
+          "checkedAt": "2027-01-01T18:20:00+09:00",
+          "claims": [
+            "서브 속도·위치·스핀 변화"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "두 페이지 모두 WebFetch 라이브. Varying your serve는 작성자·날짜 표기 없음(본문도 날짜를 적지 않음)."
+      ],
+      "reviewedAt": "2027-01-01T18:20:53+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-serve-return-002",
+      "contentHash": "76eac41aaca7a369a3480bfb00bfbbea5ebaca944d969d85202397224656f59d",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 페이지(2017-04-27)가 세컨드 서브·짧은 서브를 다루지 않는다고 본문과 FAQ에서 분명히 밝혔고, 실제 페이지도 다루지 않음을 확인했습니다.",
+        "일정한 놓는 지점, 너무 일찍/늦게 놓으면 너무 뒤/앞으로 뻗게 된다는 설명이 원문과 일치합니다.",
+        "Kathy Woods 직함(USTA National Campus 테니스 디렉터)이 원문과 일치합니다.",
+        "성공률 수치나 향상 약속이 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘세컨드 서브에 적용해 보는 순서’ 2번",
+          "reason": "USTA가 말하는 ‘release point’ 문제는 너무 일찍/늦게 놓는 타이밍인데, 본문은 ‘놓는 손의 높이’로 옮겨 관점이 살짝 바뀌었습니다(편집부 제안 표시는 있음).",
+          "fix": "‘토스를 놓는 순간(위치·타이밍)이 매번 같은지’로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "세컨드 서브를 다룬 출처가 없어 제목 주제 전체가 일반 서브 토스 조언의 적용입니다(출처가 다루지 않는다고 분명히 밝힘).",
+          "fix": "세컨드 서브를 직접 다룬 공식 코칭 자료를 찾으면 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "순서 1번",
+          "reason": "‘치지 않고 떨어뜨려 보기’ 방법이 구체적이지 않아 따라 하기 어렵습니다.",
+          "fix": "떨어진 위치를 어떻게 표시할지(예: 앞발 기준) 한 줄 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "출처 세 문장과 일반 기록표 중심이라 얕습니다.",
+          "fix": "출처 범위 안에서 early/late 놓기가 접촉 위치에 주는 영향을 표로 정리하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "인용 목록 첫 줄",
+          "reason": "“일정한 토스는 일정한 서브와 같다.”는 페이지 메타 설명 문장인데 본문 인용처럼 제시됐습니다.",
+          "fix": "‘페이지 요약문’임을 밝히세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "‘토스 놓는 지점부터’의 ‘부터’가 우선순위를 암시하나 근거는 편집부 판단입니다.",
+          "fix": "제목이나 도입에 ‘편집부가 제안하는 첫 확인 항목’임을 밝히세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "기록표",
+          "reason": "표에 caption·scope는 있으나 모바일 가로 스크롤과 색 대비는 렌더링 화면으로 확인하지 못했습니다(시간 제한).",
+          "fix": "렌더링 화면에서 표 스크롤과 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-harness-serve",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-troubleshooting--serve.html",
+          "official": true,
+          "checkedAt": "2027-01-01T18:20:00+09:00",
+          "claims": [
+            "일정한 토스=일정한 서브(메타 설명)",
+            "일정한 놓는 지점",
+            "너무 일찍/늦게 놓으면 뒤/앞으로 뻗음",
+            "세컨드 서브 미언급"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "WebFetch 라이브. 인용문 'A consistent toss equals a consistent serve.'는 페이지 메타 설명에 있음."
+      ],
+      "reviewedAt": "2027-01-01T18:20:53+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-serve-return-003",
+      "contentHash": "ad984ccb119271078ddbf00d75bcc41b47809bdd4365dc50ec792149b7ae2eb2",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 10,
+        "accessibility": 4
+      },
+      "total": 94,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "USTA 리턴 페이지 네 가지 조언(확률 높은 샷, 와이드→크로스, 몸 쪽·T→가운데, 세컨드 서브는 한 발 들어서 깊이·스핀으로 공격적)이 원문과 일치합니다.",
+        "‘항상 가운데’가 아니라 몸 쪽·T 첫 서브 상황이라고 출처 범위를 정확히 좁혀 제목 질문에 답합니다.",
+        "페이지가 단식·복식을 나누지 않는다는 점을 정확히 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "본문 전체",
+          "reason": "출처가 한 페이지뿐이며 짧은 코칭 요약이라 근거 폭이 좁습니다.",
+          "fix": "리턴 방향을 다룬 다른 공식 코칭 자료가 있으면 보강하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "기록표",
+          "reason": "결과 칸이 ‘들어감/아웃/네트’뿐이라 가운데 리턴이 포인트에 어떤 영향을 줬는지 읽기 어렵습니다.",
+          "fix": "결과에 ‘포인트 획득/실점’ 선택지를 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "USTA 인용 목록",
+          "reason": "001과 같은 출처 문장을 반복해 시리즈 안 차별성이 약합니다.",
+          "fix": "가운데 리턴을 고를 때 확인할 점(편집부 제안)을 더해 001과 구분하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘경기에서 적용해 보는 순서’ 2번",
+          "reason": "‘몸 쪽·T 서브는 가운데로’가 첫 서브 한정이라는 점이 1번에만 있고 2번에서는 생략돼 혼동 여지가 있습니다.",
+          "fix": "2번에 ‘첫 서브일 때’를 다시 적으세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "기록표",
+          "reason": "표에 caption·scope는 있으나 모바일 가로 스크롤과 색 대비는 렌더링 화면으로 확인하지 못했습니다(시간 제한).",
+          "fix": "렌더링 화면에서 표 스크롤과 대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-returning",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-strategy--returning-first-and-second-serves.html",
+          "official": true,
+          "checkedAt": "2027-01-01T18:20:00+09:00",
+          "claims": [
+            "첫 서브 확률 높은 샷",
+            "와이드→크로스",
+            "몸 쪽·T→가운데",
+            "세컨드 서브 한 발 들어서 공격적",
+            "단식·복식 구분 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "WebFetch 라이브."
+      ],
+      "reviewedAt": "2027-01-01T18:20:53+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T18:20:53+09:00",
+  "postReviewEdits": []
+}

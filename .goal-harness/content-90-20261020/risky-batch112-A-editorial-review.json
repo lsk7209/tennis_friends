@@ -1,0 +1,198 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T18:22:03+09:00",
+  "reviewStage": "risky_batch112_A",
+  "sourceAccess": "WebFetch 2027-01-01 KST: Babolat 'How to choose your Tennis String?' (live) — thinner/thicker gauge sentences, 'restringing once every three months to avoid a big drop in tension' (sentence begins 'To maintain a good level of performance'), pro players change tension by tournament/temperature/season all confirmed. ITF 2026 Rules of Tennis PDF (WebFetch stored copy retrieved 2026-12-31 16:23 UTC) — Rule 3 (broken ball replay; number of balls and ball change policy announced), Rule 3 Case 1, Rule 4 Cases 4 and 5, Rule 27(i), Appendix I (Type 2 rebound 135–147 cm; footnote 1 on Type 2: pressureless ≤7 kPa/1 psi), Appendix II b ('generally uniform… not less dense in the centre'), Appendix VIII stage-ball ages confirmed; Rule 29(b) found to mention footwear (contradicts 068). Quotes in WebFetch answers are capped at ~125 characters, so long passages were checked in parts. No internal links in the five bodies. Not verified (time limit): rendered HTML, colour contrast, mobile table scrolling.",
+  "scope": "/blog/tf-title100-equipment-066; /blog/tf-title100-equipment-070",
+  "items": [
+    {
+      "route": "/blog/tf-title100-equipment-066",
+      "contentHash": "b41f02a9956b1e4c0ba40f35ab1a9a4babcccaae76da0a8006e6a30c19154543",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "‘restringing once every three months’, ‘a big drop in tension’, 프로 선수의 대회·기온·계절별 텐션 변경 문장이 Babolat 원문과 일치합니다.",
+        "규칙 4조 사례 4의 ‘대회 주최 측이 따로 금지하지 않는 한’ 조건을 빠뜨리지 않았습니다.",
+        "공식 판정 기준이 없다는 점을 FAQ에서 정직하게 밝힙니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘기록을 보고 결정하는 순서’",
+          "reason": "2단계가 ‘넘지 않았다면 … 봅니다’인데 3단계는 ‘두 가지가 겹치면’이라 논리적으로 성립하지 않는 판단 규칙을 제시합니다.",
+          "fix": "2단계를 ‘넘었든 넘지 않았든 최근 기록에서 긴 공이 늘었는지 봅니다’로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "‘제조사가 말하는 재스트링 주기’",
+          "reason": "재스트링 주기 근거가 한 제조사 페이지 하나뿐이며, 그 문장의 목적(‘To maintain a good level of performance’)을 생략했습니다.",
+          "fix": "원문 목적 구절을 함께 옮기고, 가능하면 다른 공식 자료를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "기록표 ‘길게 나간 공’",
+          "reason": "상대·공·코트가 바뀌면 긴 공 수가 달라진다고 스스로 인정해, 표 결과로 무엇을 판단할지 기준이 약합니다.",
+          "fix": "같은 상대·같은 공 조건의 경기만 비교하라는 구체 안내를 표 아래에 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "텐션 저하가 느낌으로 나타나는 방식에 대한 출처 있는 설명이 없습니다.",
+          "fix": "출처 범위 안에서만 보강하거나, 모른다는 점을 명시하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "결정 순서 2~3단계",
+          "reason": "조건문이 서로 어긋나 읽기 혼란을 줍니다.",
+          "fix": "위 facts 수정과 같이 고치세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "제목은 ‘경기 기록으로 판단하는 법’인데 본문은 판정 기준이 아니라고 말해 제목이 약간 과합니다.",
+          "fix": "제목을 ‘…경기 기록으로 점검해 보는 법’으로 낮추세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "표 전체",
+          "reason": "렌더링된 HTML·모바일 표 가로 스크롤·대비는 시간 제한으로 확인하지 못했습니다.",
+          "fix": "렌더링 화면에서 표 caption·scope 읽기와 모바일 스크롤을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "babolat-string",
+          "url": "https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String",
+          "official": true,
+          "checkedAt": "2027-01-01T18:22:00+09:00",
+          "claims": [
+            "석 달마다 재스트링 권장, big drop in tension",
+            "프로 선수의 대회·기온·계절별 텐션 변경"
+          ]
+        },
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2027-01-01T18:22:00+09:00",
+          "claims": [
+            "규칙 4조 사례 4: Yes, except where specifically prohibited by event organisers"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 없음."
+      ],
+      "reviewedAt": "2027-01-01T18:22:03+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-equipment-070",
+      "contentHash": "68c2fedc4d8357b363cee8ea696508d55ea4eb2d3f683ac1b9653049a30bef80",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "규칙 4조 사례 4(주최 측 금지 예외 포함)·사례 5, 규칙 3조(깨진 공 재경기, 공 수·교체 방식 사전 공지), 사례 1(물렁한 공 재경기 없음)을 조건까지 정확히 옮겼습니다.",
+        "규칙 27조 (i)의 ‘Balls should not be changed during a game’을 찾아 연결했습니다.",
+        "규칙과 연결된 순위(1·2)와 편집부 판단(3·4)을 표에서 구분합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘규칙이 정한 것’ 27조 (i)",
+          "reason": "원문은 ‘should not be changed during a game’인데 ‘바꾸지 않는다고 적습니다’로 단정 표현을 씁니다.",
+          "fix": "‘게임 도중에는 공을 바꾸지 않아야 한다고 적습니다’로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "순위표 3·4순위",
+          "reason": "오버그립·양말·수건은 ‘해당 조항 없음’으로 적었지만, 규칙 29조 (b)가 옷·신발 등이 망가졌을 때의 추가 시간을 다룬다는 점을 확인하지 않았습니다.",
+          "fix": "3·4순위 ‘관련 규칙’ 칸을 ‘직접 조항 없음(29조 b는 망가진 옷·장비의 추가 시간만 규정)’처럼 정확히 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "순위표 2순위 ‘새 공 한 캔’",
+          "reason": "물렁한 공은 재경기 대상이 아니라고 하면서 ‘물렁해졌을 때 교체’를 이유로 들어, 클럽 경기에서 언제 새 공을 꺼낼지 판단이 모호합니다.",
+          "fix": "‘교체 여부는 그날 정한 공 교체 방식에 따름’을 표 이유 칸에 명확히 쓰세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "예비 라켓의 스트링·텐션을 주 라켓과 맞출지 같은 실제 준비 판단은 다루지 않습니다.",
+          "fix": "출처 범위 안에서 한 줄로 보강하거나 다루지 않는다고 밝히세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "FAQ 1번",
+          "reason": "‘끊어진 라켓으로 계속 치고 싶지 않다면’ 문장이 길고 중복됩니다.",
+          "fix": "두 문장으로 나누세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목 ‘항상 있어야 하는’",
+          "reason": "‘항상’은 규칙상 필수처럼 읽힐 수 있으나 규칙은 예비 장비를 요구하지 않습니다.",
+          "fix": "제목이나 도입에 ‘규칙상 의무는 아님’을 밝히세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "표 전체",
+          "reason": "렌더링된 HTML·모바일 표 가로 스크롤·대비는 시간 제한으로 확인하지 못했습니다.",
+          "fix": "렌더링 화면에서 표 caption·scope 읽기와 모바일 스크롤을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "itf-2026",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "official": true,
+          "checkedAt": "2027-01-01T18:22:00+09:00",
+          "claims": [
+            "규칙 4조 사례 4·5",
+            "규칙 3조 깨진 공 재경기, 공 수·교체 방식 사전 공지",
+            "규칙 3조 사례 1",
+            "규칙 27조 (i) Balls should not be changed during a game"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "내부 링크 없음. 제품·브랜드 추천 없음."
+      ],
+      "reviewedAt": "2027-01-01T18:22:03+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T18:22:03+09:00",
+  "postReviewEdits": []
+}
