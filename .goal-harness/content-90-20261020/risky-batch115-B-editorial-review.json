@@ -1,0 +1,265 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T21:40:17+09:00",
+  "reviewStage": "risky_batch115_B",
+  "sourceAccess": "WebFetch 2027-01-01 KST (stored copies): ATP 'Why Fonseca's ferocious forehand…' (Eichenholz, 2025-03-20) — all numbers, quotes and causal sentence confirmed, 8-match sample noted. WTA 'Gauff working to shore up her serve…' (Nguyen, 2024-05-09) — 9.4/5 matches, Frech 25 UE/9 DF, 'Rome opener' (second round), 14 DF quote, small technical changes confirmed; loss opponent NOT named (Keys only in bracketed later quote). WTA ''We changed the whole movement'' (Garber, 2024-06-03) — covers Swiatek, Gauff, Sabalenka; Swiatek and Gauff quotes confirmed. WTA Pegula by-the-numbers — first round, all numbers and quotes confirmed; headline and article date not shown in stored copy (embedded tweet 2024-07-02). Not checked: rendered HTML, contrast.",
+  "scope": "/blog/tf-title100-player-analysis-096; /blog/tf-title100-player-analysis-098; /blog/tf-title100-player-analysis-100",
+  "items": [
+    {
+      "route": "/blog/tf-title100-player-analysis-096",
+      "contentHash": "5c50fc4858573eaf90ba1a7a43629bd6c8a12a2ff3ad226db224e8b6e6725191",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "ATP Tour 기사(Andrew Eichenholz, 2025-03-20)의 평균 81mph(투어 76), 3,019rpm(투어 2,844), 탑스핀 84mph·3,034rpm, 사이드라인 1m 안 22%(투어 27%), ‘relatively low’, ‘can develop into a fearsome weapon’이 원문과 모두 일치합니다.",
+        "‘샷 품질이 평균인 이유가 일관성·정확도’라는 설명은 원문의 인과 문장(The reason Fonseca's shot quality on that wing is average is that his consistency and accuracy are relatively low)과 같습니다.",
+        "기사가 위치 회복을 다루지 않는다는 점을 밝히고, 회복 기록법을 편집부 제안으로 분리했으며 향상·승리를 약속하지 않습니다.",
+        "제목·발췌(속도·회전·정확도, 강타 뒤 준비 기록)가 본문 범위를 넘지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘속도와 정확도는 따로 본다’ 문단",
+          "reason": "원문은 샷 품질·정확도 수치가 2025년 8경기라는 작은 표본이라고 밝히는데, 본문은 표본 크기를 빠뜨려 수치를 더 일반적인 특징처럼 읽히게 합니다.",
+          "fix": "‘2025년 8경기 표본 기준’이라는 원문 단서를 덧붙이세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "선수 정보가 ATP 기사 한 편에만 의존합니다(기사 자체는 공식·정확).",
+          "fix": "가능하면 같은 주제의 공식 자료를 하나 더 보태거나 단일 출처임을 그대로 두세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "‘강타 뒤 위치 회복 기록하기’",
+          "reason": "기록 3단계가 짧아 ‘준비됐다’의 판단 기준이 모호합니다.",
+          "fix": "‘준비됨’을 어떻게 판단할지(예: 다음 공 바운드 전 스플릿 스텝 여부 등 편집부 기준) 한 줄 보태세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "기사 수치 나열 뒤 분석이 얕고, 공에 들어간 비율 81%(투어 83%) 같은 원문 근거도 쓰지 않았습니다.",
+          "fix": "원문의 코트 안 81%(투어 83%) 수치를 ‘코트 안에 들어갔는지’ 항목과 연결해 설명하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입·FAQ 2",
+          "reason": "‘이 글은 최신 수치를 확인하지 않았습니다’ 같은 제작 과정형 문장이 어색합니다.",
+          "fix": "‘수치는 2025년 3월 기사 시점 기준입니다’처럼 시점 표기로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "제목의 ‘위치 회복’은 선수 분석이 아닌 편집부 제안인데, 제목만 보면 폰세카의 회복 분석으로 읽힐 수 있습니다.",
+          "fix": "제목에 ‘동호인’ 또는 ‘편집부 기록법’ 표현을 넣어 범위를 분명히 하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "표·본문 속도 수치",
+          "reason": "마일(mph)만 적어 한국 독자가 크기를 가늠하기 어렵습니다.",
+          "fix": "km/h 환산(약 130km/h, 122km/h 등)을 괄호로 덧붙이세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-fonseca-2025",
+          "url": "https://www.atptour.com/en/news/fonseca-infosys-atp-beyond-the-numbers-march-2025",
+          "official": true,
+          "checkedAt": "2027-01-01T21:40:17+09:00",
+          "claims": [
+            "81mph/76mph, 3,019/2,844rpm, 84mph·3,034rpm",
+            "사이드라인 1m 안 22%/27%, relatively low, 샷 품질 평균의 이유",
+            "can develop into a fearsome weapon",
+            "위치 회복·전환은 기사에 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "본문에 내부 링크 없음. 건강 문장 없음."
+      ],
+      "reviewedAt": "2027-01-01T21:40:17+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-player-analysis-098",
+      "contentHash": "5e089110187e4e502b131114de81bc4198f4ca2159cac7c9b01c73871cb38c13",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "WTA 기사(Greg Garber, 2024-06-03)는 시비옹테크·고프·사발렌카를 다루는데, 이 글은 시비옹테크 발언만 정확히 인용했습니다(‘changed the whole movement before the shot’, ‘more smooth and shorter, so I don’t have time to stutter under pressure’, 로마에서 ‘serve faster’, ‘placement … more options’, ‘muscle memory’).",
+        "로마 발언과 파리 발언을 구분해 적었고, 기사가 랠리 전술을 다루지 않는다고 밝혀 주제를 서브 동작으로 좁혔습니다.",
+        "제목·발췌가 본문 범위와 맞고, 기록법은 편집부 제안이며 향상을 약속하지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "summary",
+          "reason": "원문은 ‘멈칫할 시간이 없도록 만들고 있다(making it … so I don’t have time to stutter)’는 진행형인데, 요약은 ‘멈칫하지 않게 했다’로 결과처럼 씁니다.",
+          "fix": "‘멈칫할 시간이 없도록 바꾸고 있다고 말했습니다’로 고치세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "단일 기사에 의존합니다.",
+          "fix": "가능하면 시비옹테크 서브에 대한 공식 자료를 하나 더 보태세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "‘압박 포인트 서브 기록하기’",
+          "reason": "‘멈칫’의 판단 기준이 없고 3단계가 짧습니다.",
+          "fix": "편집부 기준으로 멈칫의 예(토스 다시 올리기, 루틴 중단 등)를 적으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "발언 나열 뒤 해석이 얕고, ‘시즌 내내 일정한 수준 유지’라는 다음 목표 발언 등 맥락이 빠졌습니다.",
+          "fix": "원문의 ‘keep my serve at a consistent level throughout the whole season’을 보태세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입",
+          "reason": "‘이 글이 확인한 것은 … 한 편입니다’는 제작 과정형 문장입니다.",
+          "fix": "‘이 글은 WTA 기사 한 편의 본인 발언을 다룹니다’로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "도입·FAQ",
+          "reason": "‘압박 속 서브’를 검색한 독자에게 실제 압박 포인트 기록 외의 답이 적습니다.",
+          "fix": "중요 포인트의 정의를 한 문장 보태세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-serve-2024-06",
+          "url": "https://www.wtatennis.com/news/4032548/we-changed-the-whole-movement-swiatek-and-gauff-on-new-serve-techniques",
+          "official": true,
+          "checkedAt": "2027-01-01T21:40:17+09:00",
+          "claims": [
+            "시비옹테크 발언 전부(파리·로마 구분)",
+            "기사가 다루는 선수: 시비옹테크·고프·사발렌카"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "건강 문장·내부 링크 없음."
+      ],
+      "reviewedAt": "2027-01-01T21:40:17+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-player-analysis-100",
+      "contentHash": "9f41d8cdd943fa9deb19651af56ba7f92540ad27eb2cb5314f8675c82483ae6c",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 19,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 5
+      },
+      "total": 93,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "원문에 따르면 경기는 2024 윔블던 1회전이며(승리로 2회전 진출), 본문이 1회전이라고 바르게 적었습니다.",
+        "5번 시드, 6-2 6-0, 위너 17/언포스드 8, 크루거 7/29, 첫 서브 86%·세컨드 71%, 서브에서 7포인트 실점, ‘blunt Krueger's power and set up her own forehand’, ‘I wanted to take that away at the beginning of the match’가 원문과 일치합니다.",
+        "한 경기로 일반화하지 않는다고 밝히고, 슬라이스가 실수를 줄이는 원칙이 아니라고 FAQ에서 분명히 했습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입 출처 표기",
+          "reason": "기사 날짜 2024-07-02는 저장본 본문에 표시되지 않고 삽입된 트윗 날짜로만 확인됩니다(경기 일정과는 일치).",
+          "fix": "‘2024년 7월 2일 경기’처럼 경기일로 표기하거나 기사 날짜 근거를 확인하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "제목이 ‘By the numbers: Pegula excels’로 줄여져 있고, URL 슬러그(second-round-win)와 본문(1회전)이 어긋나 독자가 혼동할 수 있습니다.",
+          "fix": "슬러그는 2회전 진출 의미임을 한 줄 설명하거나 원제 전체를 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 1,
+          "location": "‘경기 계획 하나 정하기’",
+          "reason": "계획 준수 여부를 게임 단위로 어떻게 판단할지 기준이 없습니다.",
+          "fix": "편집부 기준을 한 줄 보태세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "크루거 서브 포인트 43% 등 원문 맥락과 ‘큰 순간을 위해 기억해 둔다’는 본인 말이 빠져 분석이 얕습니다.",
+          "fix": "원문의 ‘keep that in the back of your mind … for bigger moments’를 보태세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입",
+          "reason": "‘공식 자료로 확인할 수 있는 범위는 생각보다 좁습니다’ 등 제작 과정형 문장이 있습니다.",
+          "fix": "사실 진술로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "‘단순한 경기 계획’의 근거가 한 경기뿐이라 제목 기대보다 답이 좁습니다.",
+          "fix": "제목에 ‘한 경기로 보는’ 같은 범위를 두거나 본문에서 이유를 더 설명하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wta-pegula-2024",
+          "url": "https://www.wtatennis.com/news/4048751/by-the-numbers-pegula-excels-in-second-round-win",
+          "official": true,
+          "checkedAt": "2027-01-01T21:40:17+09:00",
+          "claims": [
+            "1회전, 5번 시드, 6-2 6-0",
+            "17/8, 7/29, 86%/71%, 7포인트 실점",
+            "슬라이스 플랜 문장, take that away 인용"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "건강 문장·내부 링크 없음."
+      ],
+      "reviewedAt": "2027-01-01T21:40:17+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T21:40:17+09:00",
+  "postReviewEdits": []
+}

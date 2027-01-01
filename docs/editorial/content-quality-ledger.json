@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:31:09.775Z",
+  "updatedAt": "2027-01-01T12:44:26.844Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -106417,9 +106417,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 115 author A (executor); Risky batch 115 fix authors (executor)",
+      "readerQuestion": "디미트로프의 슬라이스 백핸드, 2023 파리 결승 기사로 보는 동호인 적용점에 대해 공식 기사가 확인해 주는 것은 무엇이고 동호인은 무엇을 기록하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "472f8d58802803823e6277eff95cc249896597b71044a0a0d88cf4fb4a3ef3b2",
@@ -106429,18 +106429,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "760192daae7fe563e2926034058cdc414c30714c5b9eb0878e21763fc0c57de8",
-        "scores": {},
-        "score": null,
+        "contentHash": "6f0313269e5ca86565d9629a26b671e6af673366728563bef90f1ab75ab703b9",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/djokovic-dimitrov-paris-2023-final-brain-game",
+          "checkedAt": "2027-01-01T21:41:00+09:00",
+          "claims": [
+            "슬라이스 백핸드·런어라운드 포핸드로 조코비치 백핸드 공략",
+            "백핸드 크로스 60%·가운데 23%(·다운더라인 17%)",
+            "포핸드 101·백핸드 93, 52%",
+            "ATP Staff, 2023-11-05"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T21:40:51+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-A-editorial-review.json",
+        "contentHash": "6f0313269e5ca86565d9629a26b671e6af673366728563bef90f1ab75ab703b9"
       },
       "checks": [],
       "deployment": {
@@ -106454,7 +106475,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106667,9 +106688,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 115 author B (executor); Risky batch 115 fix authors (executor)",
+      "readerQuestion": "폰세카의 포핸드에 대해 공식 자료가 말하는 것은 무엇이고, 동호인은 강타 뒤 무엇을 기록하면 좋을까요?",
       "differentiation": null,
       "before": {
         "contentHash": "290b4b666bb33a18a7d8a92fb895d3281f22f23f3abbb211b6a9c963a29f5a5e",
@@ -106679,18 +106700,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "87ee72aba7953dfadd6377ede9ab2adb36fd51259849eb53b5dc74e87d626c44",
-        "scores": {},
-        "score": null,
+        "contentHash": "5c50fc4858573eaf90ba1a7a43629bd6c8a12a2ff3ad226db224e8b6e6725191",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/fonseca-infosys-atp-beyond-the-numbers-march-2025",
+          "checkedAt": "2027-01-01T21:40:17+09:00",
+          "claims": [
+            "81mph/76mph, 3,019/2,844rpm, 84mph·3,034rpm",
+            "사이드라인 1m 안 22%/27%, relatively low, 샷 품질 평균의 이유",
+            "can develop into a fearsome weapon",
+            "위치 회복·전환은 기사에 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T21:40:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-B-editorial-review.json",
+        "contentHash": "5c50fc4858573eaf90ba1a7a43629bd6c8a12a2ff3ad226db224e8b6e6725191"
       },
       "checks": [],
       "deployment": {
@@ -106704,7 +106746,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106767,9 +106809,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 115 author B (executor); Risky batch 115 fix authors (executor)",
+      "readerQuestion": "시비옹테크는 압박 속 서브 동작에 대해 무엇을 말했고, 동호인은 중요한 포인트의 서브를 어떻게 기록할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "3803a416c9ec7d056e637cd506e77e5d395b78c304aebef026a51eeeea2fc833",
@@ -106779,18 +106821,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "6770fb81d9e4522e0754f9878fe288bf024b4412d42fd63bbb2dd7f8e16bc4c5",
-        "scores": {},
-        "score": null,
+        "contentHash": "5e089110187e4e502b131114de81bc4198f4ca2159cac7c9b01c73871cb38c13",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4032548/we-changed-the-whole-movement-swiatek-and-gauff-on-new-serve-techniques",
+          "checkedAt": "2027-01-01T21:40:17+09:00",
+          "claims": [
+            "시비옹테크 발언 전부(파리·로마 구분)",
+            "기사가 다루는 선수: 시비옹테크·고프·사발렌카"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T21:40:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-B-editorial-review.json",
+        "contentHash": "5e089110187e4e502b131114de81bc4198f4ca2159cac7c9b01c73871cb38c13"
       },
       "checks": [],
       "deployment": {
@@ -106804,7 +106865,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106867,9 +106928,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 115 author B (executor); Risky batch 115 fix authors (executor)",
+      "readerQuestion": "페굴라의 한 경기에서 공식 기사가 보여 준 게임 플랜은 무엇이고, 동호인은 경기 계획을 어떻게 기록할 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "edebe0a3fc3b41296845e18b9cadb10ab4866a5842405093ee5f0f1568bc25f5",
@@ -106879,18 +106940,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "eb4288bfa183161b7f4059be639c177b3ec8b601764e03bb48ea5dceb55f773b",
-        "scores": {},
-        "score": null,
+        "contentHash": "9f41d8cdd943fa9deb19651af56ba7f92540ad27eb2cb5314f8675c82483ae6c",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 5
+        },
+        "score": 93,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wtatennis.com/news/4048751/by-the-numbers-pegula-excels-in-second-round-win",
+          "checkedAt": "2027-01-01T21:40:17+09:00",
+          "claims": [
+            "1회전, 5번 시드, 6-2 6-0",
+            "17/8, 7/29, 86%/71%, 7포인트 실점",
+            "슬라이스 플랜 문장, take that away 인용"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T21:40:17+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch115-B-editorial-review.json",
+        "contentHash": "9f41d8cdd943fa9deb19651af56ba7f92540ad27eb2cb5314f8675c82483ae6c"
       },
       "checks": [],
       "deployment": {
@@ -106904,7 +106985,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
