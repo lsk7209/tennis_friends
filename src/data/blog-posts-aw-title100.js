@@ -2276,41 +2276,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-player-analysis-091",
     "slug": "tf-title100-player-analysis-091",
-    "tags": [
-      "디미트로프 슬라이스가",
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "시간을",
-      "버는"
-    ],
-    "title": "디미트로프 슬라이스가 시간을 버는 방식과 동호인 적용점",
-    "subtitle": "디미트로프 슬라이스가 실수를 반복하는 동호인을 위한 ATP·WTA 판단법",
-    "mainKeyword": "디미트로프 슬라이스가",
-    "relatedKeywords": [
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "시간을",
-      "버는",
-      "방식과"
-    ],
+    "tags": ["디미트로프", "슬라이스 백핸드", "프로 선수 분석", "ATP", "동호인 적용"],
+    "title": "디미트로프의 슬라이스 백핸드, 2023 파리 결승 기사로 보는 동호인 적용점",
+    "subtitle": "ATP Tour 경기 분석 기사 한 편이 적은 범위와 편집부 기록표",
+    "mainKeyword": "디미트로프 슬라이스",
+    "relatedKeywords": ["슬라이스 백핸드", "프로 선수 분석", "동호인 전술"],
     "accentColors": [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "디미트로프 슬라이스가 기준으로 ATP, WTA, 전술 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "2023년 파리 마스터스 결승 ATP Tour 분석 기사가 적은 디미트로프의 슬라이스 백핸드 사용과 백핸드 방향 비율을 정리하고, 동호인 경기에서 기록해 볼 항목을 편집부 제안으로 덧붙였습니다.",
     "badge": "예약 분석",
     "category": "선수 분석",
     "date": "2026-08-14",
     "scheduledAt": "2026-08-14T03:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300"
+    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
+    "updatedAt": "2027-01-01T21:36:38+09:00"
   },
   {
     "id": "tf-title100-player-analysis-092",
@@ -2471,41 +2454,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-player-analysis-096",
     "slug": "tf-title100-player-analysis-096",
-    "tags": [
-      "폰세카의 공격",
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "전환을",
-      "강타보다"
-    ],
-    "title": "폰세카의 공격 전환을 볼 때 첫 강타보다 위치 회복을 보자",
-    "subtitle": "폰세카의 공격 개선을 위한 ATP 기준, WTA까지 무리 없이 적용",
-    "mainKeyword": "폰세카의 공격",
-    "relatedKeywords": [
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "전환을",
-      "강타보다",
-      "위치"
-    ],
+    "tags": ["선수 분석", "주앙 폰세카", "포핸드", "ATP", "동호인 연습"],
+    "title": "폰세카 포핸드의 속도와 정확도, 강타 뒤 위치 회복 기록법",
+    "subtitle": "ATP Tour 기사 수치로 본 폰세카 포핸드와 동호인용 회복 기록표(편집부 제안)",
+    "mainKeyword": "폰세카 포핸드",
+    "relatedKeywords": ["주앙 폰세카", "포핸드 속도", "ATP 데이터", "위치 회복"],
     "accentColors": [
       "#4d7c0f",
       "#f7fee7"
     ],
-    "excerpt": "폰세카의 공격 기준으로 ATP, WTA, 전술 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "ATP Tour 기사(2025년 3월)가 밝힌 폰세카 포핸드의 속도·회전·정확도를 정리하고, 강타 뒤 준비 상태를 기록하는 편집부 제안을 덧붙였습니다.",
     "badge": "예약 분석",
     "category": "선수 분석",
     "date": "2026-08-15",
     "scheduledAt": "2026-08-15T04:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300"
+    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
+    "updatedAt": "2027-01-01T21:36:58+09:00"
   },
   {
     "id": "tf-title100-player-analysis-097",
@@ -2549,41 +2515,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-player-analysis-098",
     "slug": "tf-title100-player-analysis-098",
-    "tags": [
-      "시비옹테크의 압박",
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "랠리를",
-      "동호인"
-    ],
-    "title": "시비옹테크의 압박 랠리를 동호인 연습으로 낮추는 법",
-    "subtitle": "시비옹테크의 압박 기준을 세우기 전에 ATP와 WTA를 먼저 보는 이유",
-    "mainKeyword": "시비옹테크의 압박",
-    "relatedKeywords": [
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "랠리를",
-      "동호인",
-      "연습으로"
-    ],
+    "tags": ["선수 분석", "이가 시비옹테크", "서브", "압박 상황", "WTA"],
+    "title": "시비옹테크가 말한 압박 속 서브 동작, 동호인 기록법",
+    "subtitle": "2024년 WTA 기사 속 본인 발언과 중요 포인트 서브 기록표(편집부 제안)",
+    "mainKeyword": "시비옹테크 서브",
+    "relatedKeywords": ["이가 시비옹테크", "서브 동작", "압박 포인트", "WTA 기사"],
     "accentColors": [
       "#2563eb",
       "#eff6ff"
     ],
-    "excerpt": "시비옹테크의 압박 기준으로 ATP, WTA, 전술 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "WTA 기사(2024년 6월)에서 시비옹테크가 말한 서브 동작 변화를 옮기고, 중요한 포인트의 서브 동작을 기록하는 편집부 제안을 덧붙였습니다.",
     "badge": "예약 분석",
     "category": "선수 분석",
     "date": "2026-08-15",
     "scheduledAt": "2026-08-15T14:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300"
+    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
+    "updatedAt": "2027-01-01T21:36:58+09:00"
   },
   {
     "id": "tf-title100-player-analysis-099",
@@ -2627,40 +2576,23 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-player-analysis-100",
     "slug": "tf-title100-player-analysis-100",
-    "tags": [
-      "페굴라의 간결한",
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "경기",
-      "운영이"
-    ],
-    "title": "페굴라의 간결한 경기 운영이 실수를 줄이는 방식",
-    "subtitle": "페굴라의 간결한 문제를 ATP 기록과 WTA 루틴으로 바꾸는 실전 해설",
-    "mainKeyword": "페굴라의 간결한",
-    "relatedKeywords": [
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "경기",
-      "운영이",
-      "실수를"
-    ],
+    "tags": ["선수 분석", "제시카 페굴라", "경기 운영", "윔블던", "WTA"],
+    "title": "페굴라의 2024 윔블던 1회전으로 보는 단순한 경기 계획",
+    "subtitle": "WTA 기사 속 경기 기록과 동호인용 경기 계획 기록표(편집부 제안)",
+    "mainKeyword": "페굴라 경기 운영",
+    "relatedKeywords": ["제시카 페굴라", "언포스드 에러", "슬라이스", "경기 계획"],
     "accentColors": [
       "#ea580c",
       "#fff7ed"
     ],
-    "excerpt": "페굴라의 간결한 기준으로 ATP, WTA, 전술 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "WTA 기사가 적은 페굴라의 2024년 윔블던 1회전(위너 17, 언포스드 에러 8, 슬라이스 중심 플랜)을 정리하고, 경기 계획 하나를 정해 기록하는 편집부 제안을 덧붙였습니다.",
     "badge": "예약 분석",
     "category": "선수 분석",
     "date": "2026-08-16",
     "scheduledAt": "2026-08-16T00:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300"
+    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
+    "updatedAt": "2027-01-01T21:36:58+09:00"
   }
 ];
