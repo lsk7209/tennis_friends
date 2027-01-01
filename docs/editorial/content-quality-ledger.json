@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:28:49.079Z",
+  "updatedAt": "2027-01-01T09:36:35.907Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -102121,9 +102121,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 113 author A (executor); Risky batch 113 fix authors (executor)",
+      "readerQuestion": "바람 부는 날 리턴이 흔들릴 때 무엇부터 점검하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "d93fd5daab8c8b6087def6fc5b3dca6970ce9c96b18ef549dcbf00ff1cb5d1d3",
@@ -102133,18 +102133,52 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "0ec7db1b58a880d6f3815ac500e0fc7f98343f56631a7edb653766560f9ee579",
-        "scores": {},
-        "score": null,
+        "contentHash": "7c2038161c87e35e46f6bf2a0263266c1eef7ba0f5177631eeb428257401ab57",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.tennisireland.ie/news/tennis-unlocked-playing-in-the-wind",
+          "checkedAt": "2027-01-01T18:35:12+09:00",
+          "claims": [
+            "등바람: 더 낮게, 톱스핀 더, 힘 덜",
+            "맞바람: 더 높게, 톱스핀 덜, 힘 더",
+            "옆바람: 트램라인 쪽 여유",
+            "답답함·적응 문장",
+            "리턴 전용 조언 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch113-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/simple-steps-to-improving-your-return-of-serve",
+          "checkedAt": "2027-01-01T18:35:12+09:00",
+          "claims": [
+            "ready, read, react",
+            "준비 자세",
+            "첫 서브 막아 넘기기·스윙 줄이기",
+            "두 번째 서브 긴 스윙"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch113-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:35:55+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch113-A-editorial-review.json",
+        "contentHash": "7c2038161c87e35e46f6bf2a0263266c1eef7ba0f5177631eeb428257401ab57"
       },
       "checks": [],
       "deployment": {
@@ -102158,7 +102192,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -102171,9 +102205,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 113 author A (executor); Risky batch 113 fix authors (executor)",
+      "readerQuestion": "야간 경기에서 공이 늦게 보일 때 준비 자세를 어떻게 점검하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "7bd3044d63352256358fd1eff07722da9ab0c08eaa67b504ca5a7f730f605d44",
@@ -102183,18 +102217,42 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a91174b7855b06cb79d73d40da23cdc30dd8f8cece3517c5c5b5515fb15d7de3",
-        "scores": {},
-        "score": null,
+        "contentHash": "00da9b1ceede4b3476d85b72d8832c1e2b83d798c4a3d5fd2d78dff3863f7a04",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/simple-steps-to-improving-your-return-of-serve",
+          "checkedAt": "2027-01-01T18:35:12+09:00",
+          "claims": [
+            "ready, read, react",
+            "준비 자세",
+            "읽기 요소",
+            "빠른 서브엔 더 뒤에",
+            "시간 부족 시 스윙 줄이기",
+            "바운드 전 라켓 뒤로",
+            "야간·조명 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch113-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:35:55+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch113-A-editorial-review.json",
+        "contentHash": "00da9b1ceede4b3476d85b72d8832c1e2b83d798c4a3d5fd2d78dff3863f7a04"
       },
       "checks": [],
       "deployment": {
@@ -102208,7 +102266,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -102221,9 +102279,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 113 author A (executor); Risky batch 113 fix authors (executor)",
+      "readerQuestion": "실내 코트에서 공이 빠르게 느껴질 때 언제 스윙을 줄여야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "75b0e3dd1a30ede52085737642f87e3f771c85eb26c14b2559cfbb318b4c552d",
@@ -102233,18 +102291,49 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "32dab513f480d7851cd45452ee3479857a9df2fe9b8b97f7e8c0013b008e4d41",
-        "scores": {},
-        "score": null,
+        "contentHash": "2f5b5faaeae3beb481f088922d03f06daa6d3de0da2689c1567fffb26da15eec",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/en/about-us/tennis-tech/classified-surfaces/",
+          "checkedAt": "2027-01-01T18:35:12+09:00",
+          "claims": [
+            "Court Pace Rating 다섯 범주",
+            "CPR만으로 분류",
+            "승인·보증 아님",
+            "실내 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch113-A-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/advantage-home/content/simple-steps-to-improving-your-return-of-serve",
+          "checkedAt": "2027-01-01T18:35:12+09:00",
+          "claims": [
+            "첫 서브: 공을 코트 안으로, 막아 넘기기, 스윙 줄이기",
+            "두 번째 서브: 긴 스윙으로 스스로 속도"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch113-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:35:55+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch113-A-editorial-review.json",
+        "contentHash": "2f5b5faaeae3beb481f088922d03f06daa6d3de0da2689c1567fffb26da15eec"
       },
       "checks": [],
       "deployment": {
@@ -102258,7 +102347,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -102271,9 +102360,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 113 author B (executor); Risky batch 113 fix authors (executor)",
+      "readerQuestion": "클레이가 아닌 인조잔디 코트에서 발이 미끄러질 때 무엇을 먼저 확인하고 어떻게 움직여야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c474408dcacd10894444820ffb1ee73ecfec35bcfdba87df129556ae3f7c08e7",
@@ -102283,18 +102372,50 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "09df4cf2b9217b310418ec14113a822fa637ca9e26796af5f1c7ec08d2bd0178",
-        "scores": {},
-        "score": null,
+        "contentHash": "e2ad53bfa4cedded119948bb7f12a302bec949e09b9172140c88deeda35eb150",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://tennis.com.au/learn/courts-and-surfaces/surfaces/artificial-grass",
+          "checkedAt": "2027-01-01T18:36:01+09:00",
+          "claims": [
+            "모래 약 2mm",
+            "모래는 카펫 고정 목적",
+            "플레이 특성은 제품·연수·상태에 따라 다름"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch113-B-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://tennis.com.au/doc/sand-filled-artificial-grass-surface-guide",
+          "checkedAt": "2027-01-01T18:36:01+09:00",
+          "claims": [
+            "Generally firm footing, but can have partial slide",
+            "브러싱은 다짐 완화·모래 재분배",
+            "모든 코트는 관리 필요",
+            "임시 보수는 걸려 넘어질 위험(possible trip risk)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch113-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:36:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch113-B-editorial-review.json",
+        "contentHash": "e2ad53bfa4cedded119948bb7f12a302bec949e09b9172140c88deeda35eb150"
       },
       "checks": [],
       "deployment": {
@@ -102308,7 +102429,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -102410,9 +102531,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 113 author B (executor); Risky batch 113 fix authors (executor)",
+      "readerQuestion": "여름 저녁 경기에서 땀 때문에 그립이 미끄러지기 전에 무엇을 준비하면 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "68846c414cad58444460e1b194efa3bf963857a18dae0773592bf23e8cd6fdad",
@@ -102422,18 +102543,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "467a1c36fba336329a91682d8bba35441c7fd8ead13748bd822012f9bed6dc85",
-        "scores": {},
-        "score": null,
+        "contentHash": "7cafeb8d9fff375339ea76365f839b0d4be78a6af5014f7638a4d431f718b1c3",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.wilson.com/en-gb/blog/tennis/how-change-your-tennis-overgrip",
+          "checkedAt": "2027-01-01T18:36:01+09:00",
+          "claims": [
+            "땀에 젖은 손바닥에서 라켓이 미끄러짐",
+            "좋은 오버그립은 수분 흡수·약간 끈적한 표면",
+            "정해진 규칙 없음, 보기와 느낌으로 판단",
+            "주당 경기 횟수만큼 월 교체(probably a good rule)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch113-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:36:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch113-B-editorial-review.json",
+        "contentHash": "7cafeb8d9fff375339ea76365f839b0d4be78a6af5014f7638a4d431f718b1c3"
       },
       "checks": [],
       "deployment": {
@@ -102447,7 +102589,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -102460,9 +102602,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 113 author B (executor); Risky batch 113 fix authors (executor)",
+      "readerQuestion": "겨울 이른 아침 레슨에서 몸이 덜 풀렸을 때 처음에 피해야 할 연습은 무엇인가요?",
       "differentiation": null,
       "before": {
         "contentHash": "1ff438640a2c6c3169b36f2184cc1c6570cb2ba4c4e60479d37feb7d71741301",
@@ -102472,18 +102614,40 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c33db407cc089a3c6a0a15358a5a839b9fe7a5b673a5a6683feda59dcf75a569",
-        "scores": {},
-        "score": null,
+        "contentHash": "a677378ae1412227df5b3077f9403906e2e79150370a0ee1b1f059c72453809b",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/dynamic-warm-up-and-flexibility-training.html",
+          "checkedAt": "2027-01-01T18:36:01+09:00",
+          "claims": [
+            "워밍업은 체온을 올려 근육이 더 효율적으로 일하게 함",
+            "동적 워밍업은 심폐·근육·움직임 패턴·신경계 준비",
+            "정적 스트레칭은 힘·파워 감소, 한 시간 넘게 지속 가능, 플레이 후에",
+            "예시 동작과 복부에 힘을 준 채 조절",
+            "2017-10-06 게시, 추운 날씨 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch113-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:36:01+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch113-B-editorial-review.json",
+        "contentHash": "a677378ae1412227df5b3077f9403906e2e79150370a0ee1b1f059c72453809b"
       },
       "checks": [],
       "deployment": {
@@ -102497,7 +102661,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
