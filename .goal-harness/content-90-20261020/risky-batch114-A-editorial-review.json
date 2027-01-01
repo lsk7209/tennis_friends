@@ -1,0 +1,97 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T21:22:30+09:00",
+  "reviewStage": "risky_batch114_A",
+  "sourceAccess": "WebFetch 2027-01-01 KST, all four returned stored copies (no live fetch): ATP 'What Shot Has Carlos Alcaraz Popularised?' (Golden Set Analytics for TDI, 2023-02-16; stored 2026-12-30 00:33 UTC) — all distances, speeds, per-match counts, win %, tour averages, 52.4→48.2 confirmed. ATP 'The hidden stat of Jannik Sinner's success' (Craig O'Shannessy, 2024-03-04; stored 2027-01-01 03:52 UTC) — quotes, 59%/66%, won/lost splits confirmed; no tempo data. ATP 'Why Djokovic's legendary return will be critical…' (Andrew Eichenholz, 2026-01-29; stored 2026-12-18 16:16 UTC) — 31.6% seventh-best, 2009-2021 30%+, 38.8% in 2011, 18/50 (36%), 2 of 8 in 61 games confirmed verbatim; no stance/first-step content. ATP ''Deep-court Daniil' reveals return strategy' (ATP Staff, 2024-01-22; stored 2026-12-31 00:19 UTC) — Tsonga/'Maybe I should do something different', 'normal topspin shot … good position', 113/137, 75/92, 40% (55/137) confirmed. 084 cites no source. Not verified (time limit): rendered HTML, colour contrast, table scrolling; proposal-A.json claims not cross-read beyond URLs.",
+  "scope": "/blog/tf-title100-player-analysis-085",
+  "items": [
+    {
+      "route": "/blog/tf-title100-player-analysis-085",
+      "contentHash": "5386bedfef8519d12c4dd693edddf94fe0902782c6ccf2fc2c28f2c637cdf336",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "메드베데프의 말(송가전 패배 뒤 ‘Maybe I should do something different’, ‘거기가 내 리턴이 가장 좋은 곳’, ‘가까이에서 하는 리턴은 좋지 않다’, ‘normal topspin shot … good position’)이 원문 인용과 일치합니다.",
+        "보르지스전 113/137, 75/92, 리턴 포인트 40%(55/137)가 원문(Infosys Stats)과 정확히 같습니다.",
+        "기사에 공격 전환 분석이 없다는 점을 밝히고 전환 기준을 편집부 제안으로 분리해 제목의 두 질문에 모두 답합니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "출처 한 편, 검토자는 저장본(2026-12-31 UTC)으로 확인했습니다.",
+          "fix": "라이브 페이지 확인 날짜를 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "‘동호인용 전환 기준’",
+          "reason": "‘편한 높이’의 기준이 정의되지 않아 기록표를 일관되게 쓰기 어렵습니다.",
+          "fix": "‘편한 높이’를 동호인이 판단할 기준(예: 허리 높이 전후)을 편집부 기준으로 명시하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "‘기사가 전하는 메드베데프의 설명’",
+          "reason": "송가가 220km/h로 서브했다는 맥락, 코트에서 위치를 직접 보여 준 장면 등 원문 맥락이 빠져 이유 설명이 짧습니다.",
+          "fix": "원문 범위 안에서 맥락을 한두 줄 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "FAQ 1번",
+          "reason": "본문의 ‘뭔가 다르게 해야 할지도 모른다(Maybe…)’가 FAQ에서 ‘뭔가 다르게 해야겠다’로 단정형으로 바뀌었습니다.",
+          "fix": "FAQ도 ‘해야 할지도 모른다’로 맞추세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목 ‘공격 전환 기준’",
+          "reason": "제목은 기준을 약속하지만 그 부분은 전부 편집부 제안입니다(발췌문은 정직함).",
+          "fix": "제목에 ‘(편집부 제안)’ 취지를 반영하거나 본문 첫 줄에서 더 분명히 하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "기록표",
+          "reason": "렌더링·모바일 표·대비 미확인.",
+          "fix": "렌더링 페이지에서 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-medvedev-return",
+          "url": "https://atptour.com/en/news/medvedev-australian-open-2024-return-position",
+          "official": true,
+          "checkedAt": "2027-01-01T21:22:30+09:00",
+          "claims": [
+            "ATP Staff, 2024-01-22",
+            "빅 서버 상대로 점점 뒤로 이동",
+            "송가전 패배 뒤 'Maybe I should do something different'",
+            "'that's where my return is the best, and I started playing better'",
+            "'my return from close, I don't think is that good'",
+            "'normal topspin shot ... good position'",
+            "보르지스전 113/137, 75/92, 리턴 포인트 40%(55/137)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "‘Deep-court Daniil’은 ATP 기사 제목 인용으로만 쓰였고 별명을 사실로 제시하지 않음. 내부 링크 없음."
+      ],
+      "reviewedAt": "2027-01-01T21:22:30+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T21:22:30+09:00",
+  "postReviewEdits": []
+}

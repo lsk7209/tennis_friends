@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:36:35.907Z",
+  "updatedAt": "2027-01-01T12:25:15.272Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -105951,9 +105951,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 114 author A (executor); Risky batch 114 fix authors (executor)",
+      "readerQuestion": "메드베데프의 깊은 위치 수비·리턴은 어떻게 공격으로 이어지고, 동호인은 무엇을 시험해 볼 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "29c4c899644063bb51e7e04a5d3149f5e074fce319bacfc9aceb7e6428a2e5ef",
@@ -105963,18 +105963,42 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "dc8b5279f2cfcdb19b998ee6eff8a1f4b57cb1bbda8d612b918eeb92d66de6f6",
-        "scores": {},
-        "score": null,
+        "contentHash": "5386bedfef8519d12c4dd693edddf94fe0902782c6ccf2fc2c28f2c637cdf336",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://atptour.com/en/news/medvedev-australian-open-2024-return-position",
+          "checkedAt": "2027-01-01T21:22:30+09:00",
+          "claims": [
+            "ATP Staff, 2024-01-22",
+            "빅 서버 상대로 점점 뒤로 이동",
+            "송가전 패배 뒤 'Maybe I should do something different'",
+            "'that's where my return is the best, and I started playing better'",
+            "'my return from close, I don't think is that good'",
+            "'normal topspin shot ... good position'",
+            "보르지스전 113/137, 75/92, 리턴 포인트 40%(55/137)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch114-A-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T21:22:30+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch114-A-editorial-review.json",
+        "contentHash": "5386bedfef8519d12c4dd693edddf94fe0902782c6ccf2fc2c28f2c637cdf336"
       },
       "checks": [],
       "deployment": {
@@ -105988,7 +106012,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106001,9 +106025,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 114 author B (executor); Risky batch 114 fix authors (executor)",
+      "readerQuestion": "즈베레프 백핸드가 안정적이라는 말을 동호인이 준비 동작 연습에 어떻게 쓸 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "f26436f206becddb23eeff89319b215a2ddff6c5fc02286c2a1f741a066e7ae0",
@@ -106013,18 +106037,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "a9ff89401378346b45fb3f93d4ba23306bccfd6a0d40e97ac29927db2c1d9b0a",
-        "scores": {},
-        "score": null,
+        "contentHash": "7ce66a92835cbb36f7a29a7e1a53660c2f88d08155248cc0db32aee361a0ffbb",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 4
+        },
+        "score": 90,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/zverev-us-open-2024-qf-reaction",
+          "checkedAt": "2027-01-01T21:22:35+09:00",
+          "claims": [
+            "점수 7-6(2), 3-6, 6-4, 7-6(3)·US 오픈 8강·ATP Staff·2024-09-03",
+            "백핸드 관련 세 인용(화자 즈베레프)",
+            "준비 동작 분석 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch114-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T21:22:35+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch114-B-editorial-review.json",
+        "contentHash": "7ce66a92835cbb36f7a29a7e1a53660c2f88d08155248cc0db32aee361a0ffbb"
       },
       "checks": [],
       "deployment": {
@@ -106038,7 +106082,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106151,9 +106195,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 114 author B (executor); Risky batch 114 fix authors (executor)",
+      "readerQuestion": "프리츠의 서브 이후 첫 샷이 단순해 보이는 이유를 동호인 서브 게임에 어떻게 적용하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "17c9e3d5c1bfb70d805e20919d678d397541ab201a6dd9f4242b5af0ba5da1f8",
@@ -106163,18 +106207,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "43f6c1bf0990808a9e9fe5861292ce87de95228bc0ddf0c172082c1ef7125084",
-        "scores": {},
-        "score": null,
+        "contentHash": "cac7ed1bd5357c3c434ad99eb421dda69d11b18782ce60f0be5b68395e536aca",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 4
+        },
+        "score": 90,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/russell-coaches-corner-australian-open-2024",
+          "checkedAt": "2027-01-01T21:22:35+09:00",
+          "claims": [
+            "러셀 인용·Andrew Eichenholz·2024-01-21",
+            "인용의 경기 중 상기 맥락"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch114-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T21:22:35+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch114-B-editorial-review.json",
+        "contentHash": "cac7ed1bd5357c3c434ad99eb421dda69d11b18782ce60f0be5b68395e536aca"
       },
       "checks": [],
       "deployment": {
@@ -106188,7 +106251,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106201,9 +106264,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 114 author B (executor); Risky batch 114 fix authors (executor)",
+      "readerQuestion": "후르카치 서브를 볼 때 속도보다 무엇을 보면 동호인 서브 연습에 도움이 되나요?",
       "differentiation": null,
       "before": {
         "contentHash": "23a3761b2cc36806076ab0f13e36450d3979c93fd97a9c849a565880b7de5947",
@@ -106213,18 +106276,37 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "cd6f2ae7f2bf1ed0b94ae0dc22fbf2c2844be455d868edfbac7d1c81b6fc9585",
-        "scores": {},
-        "score": null,
+        "contentHash": "fdd69e305ee899d992f76d736ce477b0810fa6904c0ec7ada66ca1a187b5bd37",
+        "scores": {
+          "facts": 25,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/hurkacz-australian-open-2024-feature",
+          "checkedAt": "2027-01-01T21:22:35+09:00",
+          "claims": [
+            "Infosys ATP Stats 문장·‘each serve’ 인용",
+            "Andrew Eichenholz·2024-01-20"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch114-B-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T21:22:35+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch114-B-editorial-review.json",
+        "contentHash": "fdd69e305ee899d992f76d736ce477b0810fa6904c0ec7ada66ca1a187b5bd37"
       },
       "checks": [],
       "deployment": {
@@ -106238,7 +106320,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

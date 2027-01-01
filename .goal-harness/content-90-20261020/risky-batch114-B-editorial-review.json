@@ -1,0 +1,267 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T21:22:35+09:00",
+  "reviewStage": "risky_batch114_B",
+  "sourceAccess": "WebFetch 2027-01-01 KST, all five ATP articles opened: Zverev 2024-09-03 (live; score, three quotes, speaker Zverev confirmed; no take-back analysis), Vicente/Rublev 2023-11-14 (live; two quotes confirmed; no forehand or direction mention; pre-match preview), De Minaur 2020-09-07 Andrew Eichenholz (stored copy retrieved 2026-10-08 19:37 UTC; footwork quote confirmed; coach/Thiem say he was always very fast; title reads 'De Minaur's Biggest Weapon'), Russell 2024-01-21 (live; quote confirmed, said as in-match reminder), Hurkacz 2024-01-20 (live; Infosys ATP Stats sentence and 'each serve' quote confirmed). Not verified (time limit): rendered HTML, colour contrast, proposal-B.json beyond the first item.",
+  "scope": "/blog/tf-title100-player-analysis-086; /blog/tf-title100-player-analysis-089; /blog/tf-title100-player-analysis-090",
+  "items": [
+    {
+      "route": "/blog/tf-title100-player-analysis-086",
+      "contentHash": "7ce66a92835cbb36f7a29a7e1a53660c2f88d08155248cc0db32aee361a0ffbb",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 8,
+        "accessibility": 4
+      },
+      "total": 90,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "2024 US 오픈 8강 프리츠전 점수 7-6(2), 3-6, 6-4, 7-6(3), 작성자 ATP Staff, 2024-09-03이 원문과 일치합니다.",
+        "“my most reliable shot, the shot that I'm most known for”, “absolutely not there today”, “I don't remember since being on Tour hitting my backhand this badly”는 원문에서 즈베레프가 말한 문장으로 확인됐습니다.",
+        "기사에 준비 동작 분석이 없다는 점을 본문과 FAQ에서 솔직히 밝히고, 기록표를 편집부 제안으로 표시했으며 승리·향상 약속이 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "기록표 ‘백핸드 실수 위치’ 행 근거 칸",
+          "reason": "‘기사 속 즈베레프도 네트 실수를 말함’의 원문(“missing shots ... in the bottom of the net”)은 백핸드에 한정된 말이 아니라 샷 전반에 대한 말입니다.",
+          "fix": "‘기사 속 즈베레프는 샷 실수가 네트에 걸렸다고 말함(백핸드 한정 아님)’처럼 범위를 맞추세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "선수 관련 근거가 ATP 기사 한 건뿐이라 경기 결과·맥락을 교차 확인할 공식 자료(대회 공식 사이트 등)가 없습니다.",
+          "fix": "대회 공식 결과 페이지 등 두 번째 공식 자료를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "동호인 적용 기록표",
+          "reason": "테이크백·타점 칸이 기사 내용과 연결되지 않고, 캡션의 ‘3세트·5세트 경기 모두’는 동호인 경기 형식과 맞지 않습니다.",
+          "fix": "캡션을 동호인 경기 형식(세트·게임 단위)에 맞추고 칸이 왜 필요한지 한 줄씩 설명하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "인용 세 개 외에 맥락(기사의 ‘3 a.m.’ 발언 등)이나 분석이 적어 형제 글 9편과 같은 틀의 얇은 글입니다.",
+          "fix": "원문의 다른 발언과 그날 경기 맥락을 한두 문단 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘이 자료가 말하지 않는 것’ 첫 문장",
+          "reason": "소제목과 달리 첫 문장(‘가장 믿는 샷도 안 되는 날이 있다는 점입니다’)은 자료가 말하는 내용이라 흐름이 어긋납니다.",
+          "fix": "첫 문장을 앞 섹션으로 옮기거나 소제목에 맞게 고치세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 2,
+          "location": "제목·요약",
+          "reason": "제목은 ‘준비 동작을 볼 때 알아 둘 것’을 약속하지만 출처에는 준비 동작 분석이 없고, 답의 대부분이 ‘자료에 없다’입니다.",
+          "fix": "제목을 ‘즈베레프가 말한 백핸드, 기사로 확인한 것’처럼 출처 범위에 맞추세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "전체(렌더링)",
+          "reason": "표에 caption·scope는 있으나 렌더링된 HTML·색 대비·모바일 표 스크롤은 시간 제한으로 확인하지 못했습니다.",
+          "fix": "렌더링 화면에서 대비 4.5:1과 표 가로 스크롤을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-zverev-2024",
+          "url": "https://www.atptour.com/en/news/zverev-us-open-2024-qf-reaction",
+          "official": true,
+          "checkedAt": "2027-01-01T21:22:35+09:00",
+          "claims": [
+            "점수 7-6(2), 3-6, 6-4, 7-6(3)·US 오픈 8강·ATP Staff·2024-09-03",
+            "백핸드 관련 세 인용(화자 즈베레프)",
+            "준비 동작 분석 없음"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "WebFetch 라이브 응답(보관본 표시 없음). 내부 링크 없음."
+      ],
+      "reviewedAt": "2027-01-01T21:22:35+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-player-analysis-089",
+      "contentHash": "cac7ed1bd5357c3c434ad99eb421dda69d11b18782ce60f0be5b68395e536aca",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 8,
+        "accessibility": 4
+      },
+      "total": 90,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "러셀 인용 “Taylor Fritz tennis is serving big and serve-plus one crushing forehands and ripping backhands”와 Andrew Eichenholz·2024-01-21이 원문과 일치합니다.",
+        "‘단순해 보인다’는 표현이 기사에 없는 편집부 읽기라고 밝혀 출처를 넘지 않습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘공식 자료에서 확인한 것’",
+          "reason": "원문에서 이 말은 경기 중 프리츠에게 반복해 상기시킨 내용이라는 맥락이 있는데 본문은 일반 설명처럼 전합니다.",
+          "fix": "‘경기 중 프리츠에게 되새기게 했다며’ 맥락을 덧붙이세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "선수 관련 근거가 ATP 기사 한 건뿐이라 경기 결과·맥락을 교차 확인할 공식 자료(대회 공식 사이트 등)가 없습니다.",
+          "fix": "대회 공식 결과 페이지 등 두 번째 공식 자료를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "동호인 적용 기록표",
+          "reason": "서브 방향 칸은 기사 근거가 없고 ‘3세트·5세트’ 캡션이 동호인 형식과 맞지 않습니다.",
+          "fix": "캡션을 고치고 칸의 근거를 명확히 하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "인용 하나에 기대어 내용이 얇습니다.",
+          "fix": "기사 속 러셀의 다른 관련 발언(자기 자리·리듬에 집중)을 출처 범위 안에서 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘이 자료가 말하지 않는 것’ 첫 문장",
+          "reason": "‘즉 코치가 말한 틀은…’은 자료가 말하는 내용이라 소제목과 어긋납니다.",
+          "fix": "문장을 앞 섹션으로 옮기세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 2,
+          "location": "요약(excerpt)",
+          "reason": "요약은 ‘첫 샷이 단순해 보이는 이유’를 묻지만 본문은 그 전제가 기사에 없다고만 해 답하지 않습니다.",
+          "fix": "요약을 ‘코치가 말한 서브+1 틀을 기록에 쓰는 법’처럼 바꾸세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "전체(렌더링)",
+          "reason": "표에 caption·scope는 있으나 렌더링된 HTML·색 대비·모바일 표 스크롤은 시간 제한으로 확인하지 못했습니다.",
+          "fix": "렌더링 화면에서 대비 4.5:1과 표 가로 스크롤을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-russell-2024",
+          "url": "https://www.atptour.com/en/news/russell-coaches-corner-australian-open-2024",
+          "official": true,
+          "checkedAt": "2027-01-01T21:22:35+09:00",
+          "claims": [
+            "러셀 인용·Andrew Eichenholz·2024-01-21",
+            "인용의 경기 중 상기 맥락"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "WebFetch 라이브 응답. 내부 링크 없음."
+      ],
+      "reviewedAt": "2027-01-01T21:22:35+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-player-analysis-090",
+      "contentHash": "fdd69e305ee899d992f76d736ce477b0810fa6904c0ec7ada66ca1a187b5bd37",
+      "scores": {
+        "facts": 25,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "‘According to Infosys ATP Stats, Hurkacz has evolved from an average server to consistently being one of the best in the world’와 후르카치의 “you really think about each serve, what you're trying to achieve”가 원문과 일치하고, Andrew Eichenholz·2024-01-20도 맞습니다.",
+        "제목의 ‘서브마다의 의도’가 선수 본인 발언에 근거하며, 코스 분포 수치가 없다는 한계를 밝혔습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "선수 관련 근거가 ATP 기사 한 건뿐이라 경기 결과·맥락을 교차 확인할 공식 자료(대회 공식 사이트 등)가 없습니다.",
+          "fix": "대회 공식 결과 페이지 등 두 번째 공식 자료를 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "기록표 ‘목표와 일치 여부’ 행",
+          "reason": "칸 이름(일치 여부)과 적는 방법(같은 코스 연속 횟수)이 서로 다릅니다.",
+          "fix": "적는 방법을 ‘정한 코스와 같았는지 O/X’로 맞추세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "기사에 있는 서비스 게임 유지율 변화(2018년 76%→최근 90.6%·88%)나 코치 보인턴 협업 같은 핵심 맥락이 빠져 있습니다.",
+          "fix": "원문 수치를 그대로 인용해 발전 과정을 보강하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘3세트·5세트’ 캡션",
+          "reason": "동호인 기록표 캡션으로 어색합니다.",
+          "fix": "동호인 경기 형식에 맞게 고치세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목 ‘속도 대신’",
+          "reason": "기사는 ‘booming serve’와 2023년 1,031 에이스도 강조하므로 ‘속도 대신’은 기사 대비 대비를 과장할 수 있습니다.",
+          "fix": "‘속도와 함께 서브마다의 의도도 보기’처럼 완화하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "전체(렌더링)",
+          "reason": "표에 caption·scope는 있으나 렌더링된 HTML·색 대비·모바일 표 스크롤은 시간 제한으로 확인하지 못했습니다.",
+          "fix": "렌더링 화면에서 대비 4.5:1과 표 가로 스크롤을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-hurkacz-2024",
+          "url": "https://www.atptour.com/en/news/hurkacz-australian-open-2024-feature",
+          "official": true,
+          "checkedAt": "2027-01-01T21:22:35+09:00",
+          "claims": [
+            "Infosys ATP Stats 문장·‘each serve’ 인용",
+            "Andrew Eichenholz·2024-01-20"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "WebFetch 라이브 응답. 내부 링크 없음."
+      ],
+      "reviewedAt": "2027-01-01T21:22:35+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T21:22:35+09:00",
+  "postReviewEdits": []
+}
