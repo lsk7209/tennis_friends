@@ -1,0 +1,101 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T18:06:23+09:00",
+  "reviewStage": "risky_batch111_R",
+  "sourceAccess": "WebFetch 2027-01-01 KST: USTA 'Improve your game: The drop volley' (Lizanne Jinkerts, no date shown) — both quoted phrases verbatim, high/deep approach and split-step confirmed as drop-volley set-up; LTA 'How to improve your tennis volleys' (Matt Smith, no byline/date; WebFetch stored copy retrieved 2027-01-01 04:34 UTC) — three quotes verbatim with section headings; 'Have space from the net' gives a distance method (racket out to almost touch net, step back). Not verified (6-minute limit): rendered HTML, colour contrast, table scrolling.",
+  "scope": "/blog/tf-title100-stroke-tactics-025",
+  "items": [
+    {
+      "route": "/blog/tf-title100-stroke-tactics-025",
+      "contentHash": "614a6bd9a0408b095c4b8564f89b9c78d6f725ee081b14d6f450368a1ae2d8fb",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 8,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 90,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "1차 리뷰 veto가 해결됐습니다: summary·excerpt·highlight·부제·소제목·본문·FAQ 1·2 모두 USTA 설명이 ‘드롭 발리를 준비하는 과정’임을 밝히고, 일반 어프로치 상황에 넓혀 쓰는 것은 편집부 제안이라고 구분합니다.",
+        "인용 두 구절(“put yourself in the best position to react to a ball to either your left or right”, “By closing the gap between you and the net”)과 작성자 Lizanne Jinkerts, 높고 깊은 어프로치·네트로 가며 스플릿 스텝 설명이 USTA 원문과 일치합니다.",
+        "USTA 페이지가 ‘멈추지 말라’·‘계속 달리라’고 쓰지 않았다고 정확히 밝히고, 승리·실력 향상을 약속하지 않으며 규칙·건강 문장이 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입 문단",
+          "reason": "‘서 버리면 발 앞이나 옆 공에 대응하기 어려워질 수 있다’는 편집부 관찰로 표시됐지만 근거가 없습니다.",
+          "fix": "가능성 표현을 유지하되 ‘편집부 가설’로 더 약하게 쓰거나 근거 자료를 추가하세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "제목의 핵심(어프로치 뒤 일반 움직임)",
+          "reason": "제목이 다루는 일반 어프로치 뒤 움직임을 직접 설명하는 공식 출처는 없고, 유일한 출처는 드롭 발리 준비 설명입니다(본문은 이를 밝힘).",
+          "fix": "일반 어프로치·네트 접근을 다룬 USTA/LTA 코칭 페이지를 찾으면 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "점검표",
+          "reason": "네 행의 ‘다음엔 더 깊게’·‘좌우 모두 반응할 자세’가 일반적이고 실행 단서가 적습니다.",
+          "fix": "행마다 구체적인 기록 예(예: 첫 발리를 친 위치)를 편집부 제안으로 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "출처 범위 한정 문구가 반복되어 실질 논의가 짧습니다.",
+          "fix": "멈춤과 스플릿 스텝을 구분해 기록한 예시 장면을 하나 더하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 2,
+          "location": "요약·본문·FAQ 전반, 표 머리글",
+          "reason": "‘드롭 발리 준비…편집부 제안’ 면책 문구가 summary·highlight·본문 세 곳·FAQ에 거의 같은 문장으로 반복되고, ‘경기 뒤 기록(1세트·3세트·5세트 공통)’은 동호인 경기와 맞지 않는 어색한 표현입니다.",
+          "fix": "맥락 한정은 요약과 인용 단락에 한 번씩만 두고, 표 머리글을 ‘경기 뒤 기록’으로 줄이세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목·본문",
+          "reason": "‘포인트를 잃을 때 점검할 것’에 비해 본문은 드롭 발리 출처 한정 설명 비중이 커서 점검 항목 자체는 표 하나에 그칩니다.",
+          "fix": "부제에 ‘편집부 점검표’임을 앞세우거나 점검 항목을 본문에서 조금 더 풀어 쓰세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "점검표",
+          "reason": "세 번째 열 머리글이 길고 모호하며, 모바일 표 스크롤·대비는 시간 제한으로 렌더링 확인하지 못했습니다.",
+          "fix": "머리글을 줄이고 렌더링 화면에서 표 스크롤·대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usta-drop-volley",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-a-successful-drop-volley.html",
+          "official": true,
+          "checkedAt": "2027-01-01T18:40:00+09:00",
+          "claims": [
+            "작성자 Lizanne Jinkerts(USTA National Campus), 날짜 표시 없음",
+            "높고 깊은 어프로치로 상대를 베이스라인 뒤로 밀어냄(드롭 발리 준비)",
+            "네트로 가며 스플릿 스텝 — “put yourself in the best position to react to a ball to either your left or right”(원문 일치)",
+            "“By closing the gap between you and the net”(원문 일치)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "1차 리뷰(review-A) veto와 requiredFixes 두 항목 모두 반영 확인. 내부 링크 없음, 규칙·건강 문장 없음. language는 하한(8)에 걸쳐 있어 반복 면책 문구 정리를 권장합니다."
+      ],
+      "reviewedAt": "2027-01-01T18:06:23+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T18:06:23+09:00",
+  "postReviewEdits": []
+}
