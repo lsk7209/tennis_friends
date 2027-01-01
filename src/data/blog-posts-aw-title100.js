@@ -1721,41 +1721,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-equipment-065",
     "slug": "tf-title100-equipment-065",
-    "tags": [
-      "라켓을 바꿨는데",
-      "테니스 라켓",
-      "스트링",
-      "오버그립",
-      "테니스화",
-      "장비 관리",
-      "공이",
-      "날릴"
-    ],
+    "tags": ["라켓 교체", "스트링 텐션", "스트링 게이지", "장비 점검", "Babolat 도움말"],
     "title": "라켓을 바꿨는데 공이 날릴 때 텐션보다 먼저 볼 항목",
-    "subtitle": "라켓을 바꿨는데에서 흔들리는 장면을 스트링와 오버그립 기준으로 나누기",
-    "mainKeyword": "라켓을 바꿨는데",
-    "relatedKeywords": [
-      "테니스 라켓",
-      "스트링",
-      "오버그립",
-      "테니스화",
-      "장비 관리",
-      "공이",
-      "날릴",
-      "텐션보다"
-    ],
+    "subtitle": "Babolat 스트링 도움말과 ITF 규칙으로 정리한 점검 순서",
+    "mainKeyword": "라켓 교체 후 공이 날릴 때",
+    "relatedKeywords": ["스트링 텐션", "스트링 게이지", "라켓 비교", "스트링 상태", "ITF 규칙"],
     "accentColors": [
       "#be123c",
       "#fff1f2"
     ],
-    "excerpt": "라켓을 바꿨는데 기준으로 스트링, 오버그립, 테니스화를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "Babolat 도움말이 설명하는 텐션·게이지 효과와 ITF 2026 규칙의 라켓 조항을 바탕으로, 라켓 교체 뒤 공이 날릴 때 텐션을 바꾸기 전에 확인할 항목을 편집부 점검표로 정리했습니다.",
     "badge": "예약 장비",
     "category": "장비 가이드",
     "date": "2026-08-08",
     "scheduledAt": "2026-08-08T17:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-300"
+    "categoryColor": "bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-300",
+    "updatedAt": "2027-01-01T18:26:17+09:00"
   },
   {
     "id": "tf-title100-equipment-066",
@@ -1913,41 +1896,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-equipment-071",
     "slug": "tf-title100-equipment-071",
-    "tags": [
-      "압력이 떨어진",
-      "테니스 라켓",
-      "스트링",
-      "오버그립",
-      "테니스화",
-      "장비 관리",
-      "연습에서",
-      "감각을"
-    ],
-    "title": "공 압력이 떨어진 연습에서 감각을 망치지 않는 방법",
-    "subtitle": "압력이 떨어진을 오늘 코트에서 확인하는 법, 스트링와 오버그립 중심",
-    "mainKeyword": "압력이 떨어진",
-    "relatedKeywords": [
-      "테니스 라켓",
-      "스트링",
-      "오버그립",
-      "테니스화",
-      "장비 관리",
-      "연습에서",
-      "감각을",
-      "망치지"
-    ],
+    "tags": ["연습 공", "테니스공 압력", "압력이 빠진 공", "ITF 규칙", "장비 관리"],
+    "title": "압력이 빠진 공으로 연습할 때 공 상태를 기록하고 나눠 쓰는 법",
+    "subtitle": "ITF 규칙의 공 기준과 편집부 연습 공 기록표",
+    "mainKeyword": "압력 빠진 테니스공 연습",
+    "relatedKeywords": ["무압구", "공 반발 높이", "연습 공 관리", "물렁한 공 규칙", "Stage 공"],
     "accentColors": [
       "#be123c",
       "#fff1f2"
     ],
-    "excerpt": "압력이 떨어진 기준으로 스트링, 오버그립, 테니스화를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "ITF 2026 규칙이 정한 공의 반발 높이, 무압구 내부 압력, 물렁한 공 조항을 바탕으로 압력이 빠진 연습 공을 기록하고 연습 목적에 맞게 나눠 쓰는 편집부 방법을 정리했습니다.",
     "badge": "예약 장비",
     "category": "장비 가이드",
     "date": "2026-08-09",
     "scheduledAt": "2026-08-09T23:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-300"
+    "categoryColor": "bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-300",
+    "updatedAt": "2027-01-01T18:26:17+09:00"
   },
   {
     "id": "tf-title100-equipment-072",
@@ -1995,41 +1961,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-equipment-074",
     "slug": "tf-title100-equipment-074",
-    "tags": [
-      "손이 작은",
-      "테니스 라켓",
-      "스트링",
-      "오버그립",
-      "테니스화",
-      "장비 관리",
-      "동호인이",
-      "그립을"
-    ],
-    "title": "손이 작은 동호인이 그립을 얇게 만들 때 생기는 장단점",
-    "subtitle": "손이 작은 기준을 세우기 전에 스트링와 오버그립를 먼저 보는 이유",
-    "mainKeyword": "손이 작은",
-    "relatedKeywords": [
-      "테니스 라켓",
-      "스트링",
-      "오버그립",
-      "테니스화",
-      "장비 관리",
-      "동호인이",
-      "그립을",
-      "얇게"
-    ],
+    "tags": ["그립 사이즈", "오버그립", "테니스 장비", "라켓 그립"],
+    "title": "손이 작은 동호인이 그립 굵기를 정할 때 확인할 것",
+    "subtitle": "Wilson 그립 사이즈 안내 내용과 오버그립으로 조절하는 순서",
+    "mainKeyword": "그립 사이즈 손이 작은",
+    "relatedKeywords": ["테니스 그립 굵기", "오버그립 두께", "그립 사이즈 측정"],
     "accentColors": [
       "#2563eb",
       "#eff6ff"
     ],
-    "excerpt": "손이 작은 기준으로 스트링, 오버그립, 테니스화를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "Wilson의 그립 사이즈 안내가 말하는 내용(흔한 사이즈, 작은 그립, 오버그립)을 그대로 옮기고, 그립 굵기를 바꿔 본 뒤 기록하는 편집부 표를 담았습니다.",
     "badge": "예약 장비",
     "category": "장비 가이드",
     "date": "2026-08-10",
     "scheduledAt": "2026-08-10T14:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-300"
+    "categoryColor": "bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-300",
+    "updatedAt": "2027-01-01T18:26:17+09:00"
   },
   {
     "id": "tf-title100-injury-recovery-075",
