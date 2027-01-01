@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:24:40.271Z",
+  "updatedAt": "2027-01-01T09:28:49.079Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -103213,9 +103213,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 112 fix author (executor); Risky batch 112 fix authors (executor)",
+      "readerQuestion": "라켓을 바꾼 뒤 공이 길게 나갈 때 텐션을 바꾸기 전에 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "26ade7c16cb8aaaa8babb62e90b86b6056f75bde1b998e71f8bf4d311acf745b",
@@ -103225,18 +103225,48 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "aa6c9e5fbf21f917cc8a069a58525584db16d2a0af14173dfbe85146624ab6cd",
-        "scores": {},
-        "score": null,
+        "contentHash": "58ec7e7a2db381c2511433771b987cb2662004935b92bf946b61ad7dd87d7afb",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 19,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://help.babolat.com/hc/en-us/articles/16467763347613-How-to-choose-your-Tennis-String",
+          "checkedAt": "2027-01-01T18:28:00+09:00",
+          "claims": [
+            "thinner gauge/lower tension → power",
+            "thicker gauge/higher tension → control, spin, durability",
+            "라켓 교체 시 텐션 변경량은 페이지에 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-R-editorial-review.json"
+        },
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2027-01-01T18:28:00+09:00",
+          "claims": [
+            "Rule 4 Case 5: more than one racket at any time during play → No",
+            "Appendix II(b): generally uniform, not less dense in the centre"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-R-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:28:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-R-editorial-review.json",
+        "contentHash": "58ec7e7a2db381c2511433771b987cb2662004935b92bf946b61ad7dd87d7afb"
       },
       "checks": [],
       "deployment": {
@@ -103250,7 +103280,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -103629,9 +103659,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 112 fix author (executor); Risky batch 112 fix authors (executor)",
+      "readerQuestion": "압력이 빠진 공으로 연습할 때 공 상태를 어떻게 확인하고 나눠 써야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "7340c7e5dc8afc08bbb37c676ae2e751545f4006c37436f23823a159a14781b7",
@@ -103641,18 +103671,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5cec047e99766b4b914fad2dd04bab1d4dfefa106b0fd08899055bdf8082f4e5",
-        "scores": {},
-        "score": null,
+        "contentHash": "b4baee2b43ad55cb5157802ee38aebff917917cce93447b43f11401c762255e0",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "checkedAt": "2027-01-01T18:28:00+09:00",
+          "claims": [
+            "Appendix I Type 2 rebound 135-147 cm (53-58 inches)",
+            "Footnote 1 on Type 2: pressurised or pressureless; ≤7 kPa (1 psi); high altitude above 1,219 m (4,000 feet); acclimatised 60 days or more",
+            "Rule 3 Case 1: soft, not broken → not replayed",
+            "Rule 3: broken ball replayed; lets in Rules 22, 23"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-R-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:28:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-R-editorial-review.json",
+        "contentHash": "b4baee2b43ad55cb5157802ee38aebff917917cce93447b43f11401c762255e0"
       },
       "checks": [],
       "deployment": {
@@ -103666,7 +103717,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -103838,9 +103889,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 112 fix author (executor); Risky batch 112 fix authors (executor)",
+      "readerQuestion": "손이 작은 동호인이 그립을 얇게 쓰거나 바꿀 때 무엇을 확인해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "29358e16a23460a85077314fb887f6d9aceefc88d4d93b500170f129542d3094",
@@ -103850,18 +103901,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "ff718ab91255026ba72fddb6cffa8524214abe9ab2b199eaed877b4970d9e2bf",
-        "scores": {},
-        "score": null,
+        "contentHash": "b6fcb82af85f044e743ff5ce068cd7f9c60a7b9ece6a9bc86901851d708e772c",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://au.wilson.com/blogs/news/three-steps-to-determine-your-tennis-racket-grip-size",
+          "checkedAt": "2027-01-01T18:28:00+09:00",
+          "claims": [
+            "4 1/4 (2) women, 4 3/8 (3) men; much smaller/larger hands may need different size",
+            "IF YOU'RE NOT SURE, GO SMALLER + overgrip sentence",
+            "USE A LOT OF TOPSPIN? TRY A SMALLER GRIP SIZE",
+            "Step 1 end cap 0-5, '3' = 4 3/8; Step 2 handshake; Step 3 space between fingertips and hand / larger grip size"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-R-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:28:18+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch112-R-editorial-review.json",
+        "contentHash": "b6fcb82af85f044e743ff5ce068cd7f9c60a7b9ece6a9bc86901851d708e772c"
       },
       "checks": [],
       "deployment": {
@@ -103875,7 +103947,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
