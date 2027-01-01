@@ -1,0 +1,104 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T18:11:46+09:00",
+  "reviewStage": "risky_batch111_R2",
+  "sourceAccess": "WebFetch 2027-01-01 KST (stored copy retrieved 2027-01-01 04:34 UTC): LTA 'How to improve your tennis volleys' (Matt Smith) — sections High-five the ball, Hold your racket up, Have space from the net re-read; all quoted sentences match. Not fully verified: leading words 'As a guide, while at the net,' (tool 125-char quote limit), rendered HTML, contrast.",
+  "scope": "/blog/tf-title100-stroke-tactics-026",
+  "items": [
+    {
+      "route": "/blog/tf-title100-stroke-tactics-026",
+      "contentHash": "fecb9f5e5f81434a320f87b26c712b44ea0ce09657b4e21978b941ebafbdacb9",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 두 veto가 모두 해결됐습니다: “hold the racket out in front of you…” 문장은 이제 FAQ 3(본문 details와 faq 배열)에서만, ‘Have space from the net’ 절의 네트와의 거리 기준으로 쓰이며, 준비 자세는 ‘Hold your racket up’ 절의 “keep your racket up high and in front of your chest” 문장으로 원문 맥락대로 인용합니다.",
+        "‘얼마나 떨어질지는 기사에 없다’는 오기가 삭제되고, 라켓을 뻗어 네트에 거의 닿는 곳에서 한 걸음 물러서며 기사가 그 자리를 발리 치기 좋은 위치라고 설명한다는 점이 원문과 일치합니다. ‘짧게(각도)’도 ‘짧게(네트 쪽 앞코트)’로 깊이만 뜻하도록 고쳐졌습니다.",
+        "“The strings of your racket should always be facing your target and the aim is to play the ball in front of you.”, “When you’re ready and waiting to hit your volley keep your racket up high and in front of your chest.”, “you don’t want to be too close” 인용과 Matt Smith 코치 귀속이 LTA 원문과 일치합니다.",
+        "깊이 먼저 정하기·기록표를 편집부 제안으로 분명히 구분하고, 자료가 깊이 선택을 다루지 않는다고 밝히며, 실력 향상·승리를 보장하지 않는다고 적었습니다. 규칙·건강 문장, 내부 링크는 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입 문단",
+          "reason": "네트 대시가 불안한 이유가 ‘어디로 보낼지 새로 고르기 때문일 수 있다’는 문장은 편집부 관찰로 표시됐으나 근거가 없습니다.",
+          "fix": "‘편집부 가설’로 더 약하게 쓰거나 근거 자료를 덧붙이세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "‘깊이를 먼저 정하는 이유(편집부 제안)’",
+          "reason": "제목의 핵심 방법(깊이 먼저 정하기)은 출처 없는 편집부 제안입니다(본문은 이를 밝힘). LTA 기사는 깊이 선택을 다루지 않습니다.",
+          "fix": "발리 목표·깊이 선택을 다룬 공식 코칭 자료가 있으면 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "기록표·단계 목록",
+          "reason": "어떤 장면에서 깊게/짧게를 고를지 판단 단서가 없어 실전 적용이 제한적입니다.",
+          "fix": "편집부 제안임을 밝히고 장면별 선택 예(예: 상대가 베이스라인 뒤에 있을 때)를 한 줄씩 더하세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "LTA 기사의 ‘Cut off the angles’ 등 네트 위치·방향 관련 내용을 다루지 않아 논의가 얕습니다.",
+          "fix": "원문의 관련 절을 정확히 인용해 보강하세요(방향은 다루지 않는다는 본문 범위와 충돌하지 않게)."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘기록표(편집부 제안)’ 안내 문장",
+          "reason": "‘3세트 경기든 5세트 경기든’은 동호인 경기와 맞지 않는 어색한 표현이고, ‘편집부 제안’ 표시가 여러 곳에 반복됩니다.",
+          "fix": "‘세트 수와 관계없이 장면 단위로 적습니다’로 줄이고 반복 표시를 정리하세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목·본문",
+          "reason": "제목은 ‘깊이를 먼저 정하는 방법’인데 방법은 ‘하나 정해 둔다’에 그치고 기준이 없어 제목 약속을 얇게 채웁니다.",
+          "fix": "깊이를 고르는 편집부 기준을 한 단락 더하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "기록표",
+          "reason": "caption·scope는 있으나 빈 칸이 많은 4열 표의 모바일 표시·대비는 5분 제한으로 렌더링 확인하지 못했습니다.",
+          "fix": "렌더링 화면에서 표 스크롤·대비를 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "lta-volleys",
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-improve-your-tennis-volleys/",
+          "official": true,
+          "checkedAt": "2027-01-01T18:11:46+09:00",
+          "claims": [
+            "LTA expert coach Matt Smith 조언(바이라인 날짜 없음)",
+            "‘High-five the ball’: strings facing your target / play the ball in front of you(원문 일치)",
+            "‘Hold your racket up’: keep your racket up high and in front of your chest(원문 일치)",
+            "‘Have space from the net’: you can't touch the net… you don't want to be too close(원문 일치); hold the racket out in front of you so you can almost touch it while stretching, take a step back, good position to hit volleys(거리 기준, 원문 맥락 일치)",
+            "기사는 깊게/짧게 깊이 선택을 다루지 않음(본문 설명과 일치)"
+          ]
+        }
+      ],
+      "reviewNotes": [
+        "WebFetch 인용 한도(125자) 때문에 ‘As a guide, while at the net,’로 시작하는 문장 앞부분은 글자 단위로 다시 확인하지 못했고, 확인한 부분(hold the racket out in front of you so you can almost touch it while stretching / take a step back / this is a good position to hit volleys)은 원문과 일치합니다. 이전 리뷰(review-R)도 같은 문장을 원문 일치로 기록했습니다.",
+        "메타데이터(title·subtitle·excerpt·relatedKeywords)가 본문과 맞고, 본문보다 더 많이 약속하지 않습니다. badge ‘예약 레슨’은 본문과 무관한 분류 표시로 보입니다(점수 영향 없음)."
+      ],
+      "reviewedAt": "2027-01-01T18:11:46+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T18:11:46+09:00",
+  "postReviewEdits": []
+}
