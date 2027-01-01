@@ -3,119 +3,68 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-serve-return-001",
     "slug": "tf-title100-serve-return-001",
-    "tags": [
-      "서브가 들어간",
-      "서브",
-      "리턴",
-      "세컨드 서브",
-      "첫 포인트",
-      "코스 선택",
-      "다음",
-      "공을"
-    ],
-    "title": "첫 서브가 들어간 뒤 다음 공을 어디로 보낼까",
-    "subtitle": "서브가 들어간를 리턴 상황에서 판단하고 세컨드 서브 실수까지 줄이는 법",
-    "mainKeyword": "서브가 들어간",
-    "relatedKeywords": [
-      "서브",
-      "리턴",
-      "세컨드 서브",
-      "첫 포인트",
-      "코스 선택",
-      "다음",
-      "공을",
-      "어디로"
-    ],
+    "tags": ["서브", "서브 다음 공", "리턴", "동호회 테니스"],
+    "title": "첫 서브가 들어간 뒤 다음 공을 정하는 기록법",
+    "subtitle": "USTA 리턴 코칭 내용으로 상대 리턴 방향을 예상해 보고 기록하는 순서",
+    "mainKeyword": "첫 서브 다음 공",
+    "relatedKeywords": ["서브 플러스 원", "서브 배치", "리턴 방향"],
     "accentColors": [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "서브가 들어간 기준으로 리턴, 세컨드 서브, 첫 포인트를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "USTA 코칭 페이지가 리시버에게 권하는 리턴 방향을 그대로 옮기고, 이를 서버 입장에서 다음 공을 준비하는 데 쓰는 편집부 기록 방법을 담았습니다.",
     "badge": "예약 전술",
     "category": "서브·리턴 전술",
     "date": "2026-07-26",
     "scheduledAt": "2026-07-26T09:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-teal-100 text-teal-800 dark:bg-teal-900 dark:text-teal-300"
+    "categoryColor": "bg-teal-100 text-teal-800 dark:bg-teal-900 dark:text-teal-300",
+    "updatedAt": "2027-01-01T18:22:00+09:00"
   },
   {
     "id": "tf-title100-serve-return-002",
     "slug": "tf-title100-serve-return-002",
-    "tags": [
-      "세컨드 서브가",
-      "서브",
-      "리턴",
-      "세컨드 서브",
-      "첫 포인트",
-      "코스 선택",
-      "짧아질",
-      "토스보다"
-    ],
-    "title": "세컨드 서브가 짧아질 때 토스보다 먼저 볼 기준",
-    "subtitle": "세컨드 서브가 기준을 세우기 전에 리턴와 세컨드 서브를 먼저 보는 이유",
-    "mainKeyword": "세컨드 서브가",
-    "relatedKeywords": [
-      "서브",
-      "리턴",
-      "세컨드 서브",
-      "첫 포인트",
-      "코스 선택",
-      "짧아질",
-      "토스보다",
-      "먼저"
-    ],
+    "tags": ["세컨드 서브", "토스", "서브", "동호회 테니스"],
+    "title": "세컨드 서브가 흔들릴 때 토스 놓는 지점부터 확인하기",
+    "subtitle": "USTA 서브 코칭의 일정한 토스 조언과 세컨드 서브 기록법",
+    "mainKeyword": "세컨드 서브 토스",
+    "relatedKeywords": ["서브 토스 일정하게", "세컨드 서브 짧음", "서브 타점"],
     "accentColors": [
       "#2563eb",
       "#eff6ff"
     ],
-    "excerpt": "세컨드 서브가 기준으로 리턴, 세컨드 서브, 첫 포인트를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "USTA 서브 코칭 페이지가 말하는 일정한 토스와 놓는 지점 내용을 그대로 옮기고, 세컨드 서브 결과를 기록해 비교하는 편집부 표를 담았습니다.",
     "badge": "예약 전술",
     "category": "서브·리턴 전술",
     "date": "2026-07-26",
     "scheduledAt": "2026-07-26T14:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-teal-100 text-teal-800 dark:bg-teal-900 dark:text-teal-300"
+    "categoryColor": "bg-teal-100 text-teal-800 dark:bg-teal-900 dark:text-teal-300",
+    "updatedAt": "2027-01-01T18:22:00+09:00"
   },
   {
     "id": "tf-title100-serve-return-003",
     "slug": "tf-title100-serve-return-003",
-    "tags": [
-      "리턴을 가운데로만",
-      "서브",
-      "리턴",
-      "세컨드 서브",
-      "첫 포인트",
-      "코스 선택",
-      "보내도",
-      "점수가"
-    ],
-    "title": "리턴을 가운데로만 보내도 점수가 안정되는 상황",
-    "subtitle": "리턴을 가운데로만 검색자가 놓치기 쉬운 리턴 신호와 세컨드 서브 적용 순서",
-    "mainKeyword": "리턴을 가운데로만",
-    "relatedKeywords": [
-      "서브",
-      "리턴",
-      "세컨드 서브",
-      "첫 포인트",
-      "코스 선택",
-      "보내도",
-      "점수가",
-      "안정되는"
-    ],
+    "tags": ["리턴", "리턴 방향", "첫 서브 리턴", "동호회 테니스"],
+    "title": "리턴을 가운데로 보내면 좋은 상황: USTA 코칭 기준",
+    "subtitle": "몸 쪽·T 서브는 가운데, 와이드 서브는 크로스라는 USTA 조언과 기록법",
+    "mainKeyword": "리턴 가운데로",
+    "relatedKeywords": ["첫 서브 리턴", "세컨드 서브 리턴", "확률 높은 리턴"],
     "accentColors": [
       "#7c3aed",
       "#f5f3ff"
     ],
-    "excerpt": "리턴을 가운데로만 기준으로 리턴, 세컨드 서브, 첫 포인트를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "USTA 코칭 페이지가 첫 서브 리턴을 가운데로 보내라고 하는 상황(몸 쪽·T 서브)을 그대로 옮기고, 리턴 방향을 기록하는 편집부 표를 담았습니다.",
     "badge": "예약 전술",
     "category": "서브·리턴 전술",
     "date": "2026-07-26",
     "scheduledAt": "2026-07-26T19:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-teal-100 text-teal-800 dark:bg-teal-900 dark:text-teal-300"
+    "categoryColor": "bg-teal-100 text-teal-800 dark:bg-teal-900 dark:text-teal-300",
+    "updatedAt": "2027-01-01T18:22:00+09:00"
   },
   {
     "id": "tf-title100-doubles-004",
@@ -1811,41 +1760,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-equipment-066",
     "slug": "tf-title100-equipment-066",
-    "tags": [
-      "스트링이 죽었다는",
-      "테니스 라켓",
-      "스트링",
-      "오버그립",
-      "테니스화",
-      "장비 관리",
-      "느낌을",
-      "경기"
-    ],
+    "tags": ["스트링 교체 시기", "재스트링", "장비 관리", "경기 기록", "Babolat 도움말"],
     "title": "스트링이 죽었다는 느낌을 경기 기록으로 판단하는 법",
-    "subtitle": "스트링이 죽었다는를 고칠 때 스트링 선택과 오버그립 회복을 함께 보는 글",
-    "mainKeyword": "스트링이 죽었다는",
-    "relatedKeywords": [
-      "테니스 라켓",
-      "스트링",
-      "오버그립",
-      "테니스화",
-      "장비 관리",
-      "느낌을",
-      "경기",
-      "기록으로"
-    ],
+    "subtitle": "Babolat 재스트링 권장과 편집부 기록표",
+    "mainKeyword": "스트링 교체 시기",
+    "relatedKeywords": ["재스트링 주기", "텐션 저하", "경기 기록", "스트링 상태", "끊어진 스트링 규칙"],
     "accentColors": [
       "#4d7c0f",
       "#f7fee7"
     ],
-    "excerpt": "스트링이 죽었다는 기준으로 스트링, 오버그립, 테니스화를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "Babolat 도움말이 권하는 석 달 주기와 ITF 2026 규칙의 끊어진 스트링 조항을 바탕으로, 스트링 상태를 경기 기록으로 남기는 편집부 기록표를 정리했습니다.",
     "badge": "예약 장비",
     "category": "장비 가이드",
     "date": "2026-08-08",
     "scheduledAt": "2026-08-08T22:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-300"
+    "categoryColor": "bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-300",
+    "updatedAt": "2027-01-01T18:17:45+09:00"
   },
   {
     "id": "tf-title100-equipment-067",
@@ -1959,41 +1891,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-equipment-070",
     "slug": "tf-title100-equipment-070",
-    "tags": [
-      "테니스 가방에",
-      "테니스 라켓",
-      "스트링",
-      "오버그립",
-      "테니스화",
-      "장비 관리",
-      "항상",
-      "있어야"
-    ],
+    "tags": ["테니스 가방", "예비 라켓", "예비 장비", "ITF 규칙", "장비 관리"],
     "title": "테니스 가방에 항상 있어야 하는 예비 장비의 우선순위",
-    "subtitle": "테니스 가방에 상위 노출을 노린 검색 의도형 정리: 스트링와 오버그립",
-    "mainKeyword": "테니스 가방에",
-    "relatedKeywords": [
-      "테니스 라켓",
-      "스트링",
-      "오버그립",
-      "테니스화",
-      "장비 관리",
-      "항상",
-      "있어야",
-      "하는"
-    ],
+    "subtitle": "ITF 규칙의 라켓·공 조항으로 정한 편집부 순위표",
+    "mainKeyword": "테니스 가방 예비 장비",
+    "relatedKeywords": ["예비 라켓", "끊어진 스트링", "깨진 공 규칙", "오버그립", "경기 전 점검"],
     "accentColors": [
       "#ea580c",
       "#fff7ed"
     ],
-    "excerpt": "테니스 가방에 기준으로 스트링, 오버그립, 테니스화를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "ITF 2026 규칙의 끊어진 스트링, 라켓 한 개 사용, 깨진 공 조항을 바탕으로 예비 라켓·공·오버그립·양말의 우선순위를 편집부 순위표로 정리했습니다.",
     "badge": "예약 장비",
     "category": "장비 가이드",
     "date": "2026-08-09",
     "scheduledAt": "2026-08-09T18:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-300"
+    "categoryColor": "bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-300",
+    "updatedAt": "2027-01-01T18:17:45+09:00"
   },
   {
     "id": "tf-title100-equipment-071",
@@ -2058,41 +1973,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-equipment-073",
     "slug": "tf-title100-equipment-073",
-    "tags": [
-      "스트링 패턴이",
-      "테니스 라켓",
-      "스트링",
-      "오버그립",
-      "테니스화",
-      "장비 관리",
-      "바뀌면",
-      "스핀보다"
-    ],
-    "title": "스트링 패턴이 바뀌면 스핀보다 먼저 변하는 타구 높이",
-    "subtitle": "스트링 패턴이를 스트링 상황에서 판단하고 오버그립 실수까지 줄이는 법",
-    "mainKeyword": "스트링 패턴이",
-    "relatedKeywords": [
-      "테니스 라켓",
-      "스트링",
-      "오버그립",
-      "테니스화",
-      "장비 관리",
-      "바뀌면",
-      "스핀보다",
-      "먼저"
-    ],
+    "tags": ["스트링 패턴", "라켓 교체", "타구 높이", "테니스 장비"],
+    "title": "스트링 패턴이 바뀌면 공 높이부터 달라질 수 있는 이유",
+    "subtitle": "USTA 장비 페이지의 오픈·덴스 패턴 설명과 바꾼 뒤 기록하는 법",
+    "mainKeyword": "스트링 패턴 공 높이",
+    "relatedKeywords": ["오픈 스트링 패턴", "덴스 스트링 패턴", "라켓 교체 적응"],
     "accentColors": [
       "#0f766e",
       "#ecfdf5"
     ],
-    "excerpt": "스트링 패턴이 기준으로 스트링, 오버그립, 테니스화를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "오픈 패턴과 덴스 패턴의 차이를 USTA 장비 페이지 설명 그대로 정리하고, 라켓을 바꾼 뒤 공 높이를 기록해 비교하는 편집부 기록표를 담았습니다.",
     "badge": "예약 장비",
     "category": "장비 가이드",
     "date": "2026-08-10",
     "scheduledAt": "2026-08-10T09:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-300"
+    "categoryColor": "bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-300",
+    "updatedAt": "2027-01-01T18:22:00+09:00"
   },
   {
     "id": "tf-title100-equipment-074",
