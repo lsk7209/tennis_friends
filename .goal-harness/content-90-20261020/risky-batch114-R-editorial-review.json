@@ -1,0 +1,367 @@
+{
+  "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+  "reviewedAt": "2027-01-01T21:30:31+09:00",
+  "reviewStage": "risky_batch114_R",
+  "sourceAccess": "WebFetch 2027-01-01 KST, all five ATP articles opened (two passes each for 081/082/083/088): Alcaraz drop shot 2023-02-16 (stored copy 2026-12-30 00:33 UTC; title tag 'What Shot Has Carlos Alcaraz Popularised?', headline 'Copy That!…'; 52.4→48.2 sentence refers to players broadly after Alcaraz emerged, not the five named players), Sinner 2024-03-04 (stored 2027-01-01 03:52 UTC), Djokovic 2026-01-29 (stored 2026-12-18 16:16 UTC), Vicente/Rublev 2023-11-14 (live; Match Preview), De Minaur 2020-09-07 (stored 2026-10-08 19:37 UTC). Not verified (time limit): rendered HTML, colour contrast, mobile table scroll; internal links (none in these bodies).",
+  "scope": "/blog/tf-title100-player-analysis-082; /blog/tf-title100-player-analysis-083; /blog/tf-title100-player-analysis-087; /blog/tf-title100-player-analysis-088",
+  "items": [
+    {
+      "route": "/blog/tf-title100-player-analysis-082",
+      "contentHash": "076d13181c891b9c865485204a8cff2ffe6ca2e3611ec5120b722094f8476ec3",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 9,
+        "accessibility": 4
+      },
+      "total": 92,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제목·발췌·본문이 모두 ‘first strike’(0~4구)로 맞춰져 이전 지적(템포 제목)과 제작 과정 문장이 해소됐습니다.",
+        "59% 대 대회 평균 66%, 467승 355패(57%), 180승 151패(54%), 123승 116패(51%), 조코비치·메드베데프 상대 57%·48%·49%가 원문과 일치합니다.",
+        "‘first strike’, ‘처음 두 번의 터치가 그 뒤 모든 것보다 중요’, ‘인내하며 기다리기보다 초반에 실수하게 만들려는 의지’가 Craig O’Shannessy의 문장으로 원문과 뜻이 같고, 기사에 템포 측정이 없다는 점도 사실입니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "도입 요약 ‘포인트의 처음 두 구’",
+          "reason": "원문은 ‘공을 처음 두 번 터치하는 것(the first two times you touch the ball)’, 즉 한 선수의 첫 두 타구를 말하는데 ‘포인트의 처음 두 구’는 양 선수 합계 두 구로 읽힐 수 있습니다.",
+          "fix": "‘내가 공을 처음 두 번 치는 것(서브 또는 리턴과 그다음 한 구)’으로 맞추세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "출처 한 편, 검토자는 저장본(2027-01-01 03:52 UTC)으로 확인했습니다.",
+          "fix": "라이브 페이지 재확인 날짜를 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "‘처음 두 구를 미리 정하는 순서’와 기록표",
+          "reason": "기록표(몇 구에서 끝났는지)를 보고 다음에 무엇을 바꿀지 읽는 법이 없습니다.",
+          "fix": "기록을 어떻게 읽을지(예: 0~4구 실점이 많으면 정한 두 번째 구를 점검) 편집부 제안으로 한두 줄 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "‘2024년 호주오픈 7경기 수치’",
+          "reason": "조코비치·메드베데프 상대 9구 이상 비중이 17%→18%로 거의 같았다는 기사 맥락이 빠졌습니다.",
+          "fix": "한 문장으로 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "참고 자료·요약",
+          "reason": "요약의 ‘Infosys “Beyond The Numbers”’와 참고 자료의 페이지 제목이 달라 같은 기사인지 헷갈릴 수 있습니다.",
+          "fix": "두 곳 표기를 맞추세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 1,
+          "location": "제목",
+          "reason": "제목 ‘포인트 초반 두 구 정하기’의 방법은 전부 편집부 제안이고 기사 수치와의 연결이 짧습니다.",
+          "fix": "본문에 편집부 제안임을 이미 밝혔으므로 발췌 수준을 유지하면 됩니다."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "랠리 길이 기록표",
+          "reason": "표에 caption은 있으나 렌더링된 HTML·색 대비·모바일 가로 스크롤은 시간 제한으로 확인하지 못했습니다.",
+          "fix": "렌더링 후 모바일 표 스크롤과 대비 4.5:1을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-sinner-btn",
+          "url": "https://www.atptour.com/en/news/infosys-btn-sinner-march-2024",
+          "official": true,
+          "checkedAt": "2027-01-01T21:28:00+09:00",
+          "claims": [
+            "Craig O’Shannessy, 2024-03-04, Infosys ATP Beyond The Numbers",
+            "first strike 문구, 두 번의 터치, 초반 실수 유도 문장",
+            "59%/66%, 467-355, 180-151, 123-116, 조코비치·메드베데프 57/48/49%",
+            "템포 측정 없음"
+          ],
+          "note": "stored copy retrieved 2027-01-01 03:52 UTC"
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2027-01-01T21:30:31+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-player-analysis-083",
+      "contentHash": "676246294ab90d3456ff35f0f3ddac4ae0d1acf2b0dc70558731011fb2374eeb",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 8,
+        "accessibility": 4
+      },
+      "total": 90,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "제목·발췌가 ‘리턴 기록(ATP)’과 ‘첫 발 기록표(편집부 제안)’를 나눠 본문 이상을 약속하지 않습니다.",
+        "‘현역 선수 중 리턴 게임 승률 최고’, 호주오픈 전(Entering) 31.6%·기록상 7위, 2009~2021 매 시즌 30% 이상·2011년 38.8%, 50게임 중 18번(36%), 시너 상대 61게임·8번 중 2번이 원문과 일치합니다.",
+        "기사에 스탠스·첫 발 내용이 없다는 점과 조코비치 기록이 첫 발 때문이라고 말하지 않는다는 점을 명시해 근거 없는 선수 진술이 없습니다. 이전 지적의 제작 과정 문장도 빠졌습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘ATP Tour 기사 속 리턴 기록’ 첫 항목",
+          "reason": "원문은 ‘won a higher percentage of return games than any active player’인데 따옴표 번역이 ‘리턴 게임 승률이 가장 높다’로 조금 줄었고 시점(호주오픈 진입 시점) 표시가 없습니다.",
+          "fix": "‘호주오픈 진입 시점 기준 현역 선수 중 가장 높은 비율’로 시점을 붙이세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "출처 한 편, 검토자는 저장본(2026-12-18 UTC)으로 확인했습니다.",
+          "fix": "라이브 페이지 재확인 날짜를 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "‘동호인을 위한 첫 발 점검’",
+          "reason": "기록표 결과를 어떻게 읽을지 안내가 없습니다.",
+          "fix": "결과 읽는 법을 편집부 제안으로 한두 줄 덧붙이세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "‘ATP Tour 기사 속 리턴 기록’",
+          "reason": "첫 서브 리턴 포인트에서 시너(32%)·알카라스(35%)·즈베레프(32%)보다 높았다는 기사 맥락이 빠져 분석이 얕습니다.",
+          "fix": "비교 문장을 기사 수치 그대로 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "‘공식 기사가 말하는 것과 말하지 않는 것’ 둘째 문단",
+          "reason": "‘두 부분을 한 글에 둔 이유는 이것뿐입니다’는 글 구성 설명에 가까워 독자에게 어색합니다.",
+          "fix": "독자 관점 문장(‘기록은 기사에서, 점검법은 편집부가 따로 제안합니다’)으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 2,
+          "location": "제목·본문 구성",
+          "reason": "첫 발 점검은 조코비치 기록과 연결 근거가 없어 선수 분석 글로서 독자 질문에 대한 답이 얇습니다.",
+          "fix": "리턴 게임 기록(성공 수/시도 수)을 기사 지표와 같은 단위로 적게 해 연결하세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "리턴 첫 발 기록표",
+          "reason": "표에 caption은 있으나 렌더링된 HTML·색 대비·모바일 가로 스크롤은 시간 제한으로 확인하지 못했습니다.",
+          "fix": "렌더링 후 모바일 표 스크롤과 대비 4.5:1을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-djokovic-return",
+          "url": "https://www.atptour.com/en/news/djokovic-infosys-atp-beyond-the-numbers-january-2026",
+          "official": true,
+          "checkedAt": "2027-01-01T21:28:00+09:00",
+          "claims": [
+            "Andrew Eichenholz, 2026-01-29",
+            "현역 최고, Entering AO 31.6%·7위",
+            "2009-2021 30%+, 2011 38.8%",
+            "AO 18/50(36%), 시너 상대 2/8, 61게임",
+            "스탠스·첫 발 내용 없음"
+          ],
+          "note": "stored copy retrieved 2026-12-18 16:16 UTC"
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2027-01-01T21:30:31+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-player-analysis-087",
+      "contentHash": "a526381f3ab5c984891dc878053a61d15e299d050644a967bcaa700cfc318569",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 13,
+        "language": 9,
+        "intent": 8,
+        "accessibility": 4
+      },
+      "total": 90,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 거부 사유(‘루블레프식 포핸드·코스’ 제목)가 고쳐져 제목·발췌·태그가 기사 범위(공격적 베이스라인 경기, 플랫 스타일)와 맞습니다.",
+        "비센테의 네 인용(“He will have to dominate from the baseline…”, “With his flat style…”, “The court is fast.”, “I think it really helps Andrey's game because the ball is quick.”)이 원문과 글자 그대로 일치하고, ATP Staff·2023-11-14·Match Preview라는 점을 정확히 밝힙니다.",
+        "기사에 포핸드·코스 선택 말이 없다는 점과 기록표 칸이 루블레프 방식이 아니라는 점을 명시하며 승리·향상 약속이 없습니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "기록표 ‘강하게 친 포핸드 결과’ 행",
+          "reason": "기사에 포핸드 언급이 없다는 점은 밝혔지만, 루블레프 글의 표에 포핸드 칸만 있어 여전히 포핸드가 그의 특징처럼 읽힐 여지가 있습니다.",
+          "fix": "‘강하게 친 샷 결과’로 바꾸거나 편집부 칸임을 칸 이름에 붙이세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "선수 관련 근거가 ATP 기사 한 건뿐이고 경기 결과 등 교차 확인 자료가 없습니다.",
+          "fix": "Nitto ATP Finals 공식 결과 페이지 등을 추가하세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "동호인 적용 기록표",
+          "reason": "기록표 칸이 기사 내용(베이스라인 주도·플랫 스타일·빠른 코트)과 직접 이어지지 않습니다.",
+          "fix": "‘베이스라인에서 주도한 포인트 수’처럼 기사 개념과 닿는 칸을 편집부 제안으로 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 2,
+          "location": "본문 전체",
+          "reason": "랠리를 좋아하고 클레이를 선호한다는 말, 경험이 결정적이지 않다는 코치 발언 등 기사 맥락이 빠져 얇습니다.",
+          "fix": "원문 인용 한두 개를 더 옮기세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입 첫 줄",
+          "reason": "본문 첫 줄이 제목을 그대로 반복해 어색합니다.",
+          "fix": "요약 문장으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 2,
+          "location": "제목 ‘…와 동호인 기록표’",
+          "reason": "기록표가 코치 전망과 연결되지 않아 제목이 약속하는 두 부분의 연결이 약합니다.",
+          "fix": "기록표 도입에 기사 내용과의 관계를 한 줄 쓰세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "한 경기 기록표",
+          "reason": "표에 caption은 있으나 렌더링된 HTML·색 대비·모바일 가로 스크롤은 시간 제한으로 확인하지 못했습니다.",
+          "fix": "렌더링 후 모바일 표 스크롤과 대비 4.5:1을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-vicente-rublev",
+          "url": "https://www.atptour.com/en/news/vicente-rublev-alcaraz-analysis-turin-2023",
+          "official": true,
+          "checkedAt": "2027-01-01T21:28:00+09:00",
+          "claims": [
+            "ATP Staff, 2023-11-14, Match Preview",
+            "네 인용 verbatim",
+            "포핸드·방향 언급 없음"
+          ],
+          "note": "live fetch 2027-01-01"
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2027-01-01T21:30:31+09:00"
+    },
+    {
+      "route": "/blog/tf-title100-player-analysis-088",
+      "contentHash": "0a049a02f757fda32c980dde6459838c0c47e1f97670d8cb54d28ecd1d56d590",
+      "scores": {
+        "facts": 24,
+        "sources": 14,
+        "usefulness": 18,
+        "depth": 14,
+        "language": 9,
+        "intent": 8,
+        "accessibility": 4
+      },
+      "total": 91,
+      "verdict": "PASS",
+      "vetoes": [],
+      "strengths": [
+        "이전 거부 사유(FAQ ‘원래 발이 빨랐나’가 출처와 반대로 읽힘)가 고쳐져, 코치 구티에레스 “he was very fast, always, since he was young”, 팀 “super fast back then already”, 본인 “I didn't have the best footwork, the best movement.”가 모두 원문 화자와 일치합니다.",
+        "“unrelenting defence and ability to track down aggressive shots”, “moving not only super fast, but also very accurately”, “clown shoes”, “technique of movement from a young age”, 11~12살에 11사이즈 발이 원문과 같습니다.",
+        "참고 자료 제목이 ‘From 'Clown Shoes' To Speed Demon: De Minaur's Biggest Weapon’으로 고쳐졌고, 발 위치 분석이 기사에 없다는 점을 밝힙니다."
+      ],
+      "deductions": [
+        {
+          "dimension": "facts",
+          "points": 1,
+          "location": "‘공식 자료에서 확인한 것’ 첫 문단",
+          "reason": "팀의 “super fast back then already”는 드미노어가 10대였을 때를 두고 한 말인데, 문맥 없이 코치 말과 나란히 놓여 ‘어릴 때부터’로 뭉뚱그려집니다.",
+          "fix": "‘팀은 10대 시절의 드미노어를 두고’라는 맥락을 붙이세요."
+        },
+        {
+          "dimension": "sources",
+          "points": 1,
+          "location": "참고 자료",
+          "reason": "검토자는 저장본(2026-10-08 UTC)으로만 확인했고 출처가 한 편입니다.",
+          "fix": "라이브 페이지 재확인 날짜를 적으세요."
+        },
+        {
+          "dimension": "usefulness",
+          "points": 2,
+          "location": "동호인 적용 기록표",
+          "reason": "기록표 칸이 기사 내용(빠르고 정확한 움직임, 움직임 기술 훈련)과 어떻게 이어지는지 설명이 없습니다.",
+          "fix": "도입에 연결 설명을 한 줄 넣으세요."
+        },
+        {
+          "dimension": "depth",
+          "points": 1,
+          "location": "본문",
+          "reason": "포스피실의 말과 짧은 공을 공격하러 베이스라인 안으로 빠르게 들어간다는 기사 서술이 빠졌습니다.",
+          "fix": "한 문장으로 추가하세요."
+        },
+        {
+          "dimension": "language",
+          "points": 1,
+          "location": "도입 첫 줄",
+          "reason": "첫 줄 ‘드미노어의 수비와 발 움직임’이 제목 ‘스피드와 움직임’과 다르게 반복됩니다.",
+          "fix": "제목과 맞추거나 요약 문장으로 바꾸세요."
+        },
+        {
+          "dimension": "intent",
+          "points": 2,
+          "location": "발췌(excerpt)·표",
+          "reason": "발췌가 ‘발 위치 기록표’를 약속하지만 표 칸은 자세·첫걸음·복귀이며 발 위치 점검과 이름이 어긋납니다.",
+          "fix": "표 이름과 발췌 표현을 맞추세요."
+        },
+        {
+          "dimension": "accessibility",
+          "points": 1,
+          "location": "한 경기 기록표",
+          "reason": "표에 caption은 있으나 렌더링된 HTML·색 대비·모바일 가로 스크롤은 시간 제한으로 확인하지 못했습니다.",
+          "fix": "렌더링 후 모바일 표 스크롤과 대비 4.5:1을 확인하세요."
+        }
+      ],
+      "sources": [
+        {
+          "id": "atp-deminaur-speed",
+          "url": "https://www.atptour.com/en/news/de-minaur-us-open-2020-speed-feature",
+          "official": true,
+          "checkedAt": "2027-01-01T21:28:00+09:00",
+          "claims": [
+            "Andrew Eichenholz, 2020-09-07, 제목",
+            "구티에레스·팀·본인 인용 화자 일치",
+            "unrelenting defence 문장",
+            "clown shoes, size 11 at 11-12"
+          ],
+          "note": "stored copy retrieved 2026-10-08 19:37 UTC"
+        }
+      ],
+      "reviewNotes": [],
+      "reviewedAt": "2027-01-01T21:30:31+09:00"
+    }
+  ],
+  "checkedAt": "2027-01-01T21:30:31+09:00",
+  "postReviewEdits": []
+}

@@ -2061,80 +2061,46 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-player-analysis-082",
     "slug": "tf-title100-player-analysis-082",
-    "tags": [
-      "시너의 빠른",
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "템포를",
-      "따라"
-    ],
-    "title": "시너의 빠른 템포를 따라 하기 전에 필요한 준비 시간",
-    "subtitle": "시너의 빠른 상위 노출을 노린 검색 의도형 정리: ATP와 WTA",
-    "mainKeyword": "시너의 빠른",
-    "relatedKeywords": [
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "템포를",
-      "따라",
-      "하기"
-    ],
+    "tags": ["시너", "first strike", "짧은 랠리", "프로 선수 분석", "동호인 적용"],
+    "title": "시너의 first strike 기록으로 본 포인트 초반 두 구 정하기",
+    "subtitle": "ATP Tour 분석 기사 속 시너의 짧은 랠리 기록과 편집부 기록표",
+    "mainKeyword": "시너 경기 운영",
+    "relatedKeywords": ["first strike", "랠리 길이", "서브 다음 한 구"],
     "accentColors": [
       "#ea580c",
       "#fff7ed"
     ],
-    "excerpt": "시너의 빠른 기준으로 ATP, WTA, 전술 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "ATP Tour 분석 기사(2024년 3월)가 다룬 시너의 ‘first strike’, 즉 0~4구 랠리 기록을 정리했습니다. 서브·리턴 다음 한 구를 미리 정하는 순서와 기록표는 편집부 제안입니다.",
     "badge": "예약 분석",
     "category": "선수 분석",
     "date": "2026-08-12",
     "scheduledAt": "2026-08-12T06:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300"
+    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
+    "updatedAt": "2027-01-01T21:27:33+09:00"
   },
   {
     "id": "tf-title100-player-analysis-083",
     "slug": "tf-title100-player-analysis-083",
-    "tags": [
-      "조코비치 리턴",
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "자세에서",
-      "배울"
-    ],
-    "title": "조코비치 리턴 자세에서 배울 수 있는 첫 발의 기준",
-    "subtitle": "조코비치 리턴을 오늘 코트에서 확인하는 법, ATP와 WTA 중심",
+    "tags": ["조코비치", "리턴", "첫 발", "프로 선수 분석", "동호인 적용"],
+    "title": "조코비치 리턴 기록(ATP)과 동호인 첫 발 기록표(편집부 제안)",
+    "subtitle": "공식 기사로 확인한 리턴 기록과, 기사와 별개인 편집부 기록표",
     "mainKeyword": "조코비치 리턴",
-    "relatedKeywords": [
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "자세에서",
-      "배울",
-      "있는"
-    ],
+    "relatedKeywords": ["리턴 게임 승률", "리턴 첫 발", "리턴 기록표"],
     "accentColors": [
       "#be123c",
       "#fff1f2"
     ],
-    "excerpt": "조코비치 리턴 기준으로 ATP, WTA, 전술 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "ATP Tour 기사(2026년 1월)로 조코비치의 리턴 게임 기록을 정리했습니다. 기사는 리턴 자세나 첫 발을 다루지 않으며, 동호인용 첫 발 기록표는 기사와 별개인 편집부 제안입니다.",
     "badge": "예약 분석",
     "category": "선수 분석",
     "date": "2026-08-12",
     "scheduledAt": "2026-08-12T11:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300"
+    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
+    "updatedAt": "2027-01-01T21:27:33+09:00"
   },
   {
     "id": "tf-title100-player-analysis-084",
@@ -2222,80 +2188,46 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-player-analysis-087",
     "slug": "tf-title100-player-analysis-087",
-    "tags": [
-      "루블레프 포핸드처럼",
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "세게",
-      "치기"
-    ],
-    "title": "루블레프 포핸드처럼 세게 치기 전에 확인할 코스 선택",
-    "subtitle": "루블레프 포핸드처럼 검색자가 놓치기 쉬운 ATP 신호와 WTA 적용 순서",
-    "mainKeyword": "루블레프 포핸드처럼",
-    "relatedKeywords": [
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "세게",
-      "치기",
-      "전에"
-    ],
+    "tags": ["루블레프", "베이스라인", "플랫 스타일", "프로 선수 분석", "동호인 적용"],
+    "title": "코치가 전망한 루블레프의 공격적 베이스라인 경기와 동호인 기록표",
+    "subtitle": "2023년 토리노 경기 전 코치 비센테의 전망과 편집부 점검표",
+    "mainKeyword": "루블레프 포핸드",
+    "relatedKeywords": ["포핸드", "코스 선택", "프로 선수 분석", "동호인 적용"],
     "accentColors": [
       "#7c3aed",
       "#f5f3ff"
     ],
-    "excerpt": "루블레프 포핸드처럼 기준으로 ATP, WTA, 전술 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "ATP Tour 경기 전 전망 기사(2023년 11월)에서 코치 비센테가 말한 루블레프의 공격적 베이스라인 경기와 플랫한 스타일을 옮기고, 동호인용 기록표는 편집부 제안으로 나눠 정리했습니다.",
     "badge": "예약 분석",
     "category": "선수 분석",
     "date": "2026-08-13",
     "scheduledAt": "2026-08-13T07:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300"
+    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
+    "updatedAt": "2027-01-01T21:27:33+09:00"
   },
   {
     "id": "tf-title100-player-analysis-088",
     "slug": "tf-title100-player-analysis-088",
-    "tags": [
-      "드미노어의 수비",
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "범위가",
-      "넓어"
-    ],
-    "title": "드미노어의 수비 범위가 넓어 보이는 발 위치 습관",
-    "subtitle": "드미노어의 수비 문제를 ATP 기록과 WTA 루틴으로 바꾸는 실전 해설",
-    "mainKeyword": "드미노어의 수비",
-    "relatedKeywords": [
-      "프로 선수 분석",
-      "ATP",
-      "WTA",
-      "전술 분석",
-      "동호인 적용",
-      "범위가",
-      "넓어",
-      "보이는"
-    ],
+    "tags": ["드미노어", "수비", "풋워크", "프로 선수 분석", "동호인 적용"],
+    "title": "드미노어의 스피드와 움직임, ATP 기사로 확인한 것",
+    "subtitle": "ATP 기사 속 코치·팀·본인 말과 편집부 발 위치 점검표",
+    "mainKeyword": "드미노어 수비",
+    "relatedKeywords": ["수비", "풋워크", "프로 선수 분석", "동호인 적용"],
     "accentColors": [
       "#ea580c",
       "#fff7ed"
     ],
-    "excerpt": "드미노어의 수비 기준으로 ATP, WTA, 전술 분석를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "2020년 ATP Tour 기사가 전한 드미노어의 스피드(코치·팀의 말)와 움직임 기술을 다듬어 온 본인 말을 정리했습니다. 수비 범위의 이유를 발 위치로 분석한 자료는 아니며, 발 위치 기록표는 편집부 제안입니다.",
     "badge": "예약 분석",
     "category": "선수 분석",
     "date": "2026-08-13",
     "scheduledAt": "2026-08-13T12:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300"
+    "categoryColor": "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300",
+    "updatedAt": "2027-01-01T21:27:33+09:00"
   },
   {
     "id": "tf-title100-player-analysis-089",

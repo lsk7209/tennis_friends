@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:25:15.272Z",
+  "updatedAt": "2027-01-01T12:31:09.775Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -105801,9 +105801,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 114 fix author (executor); Risky batch 114 fix authors (executor)",
+      "readerQuestion": "시너의 빠른 경기 운영을 따라 하기 전에 무엇을 먼저 준비해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "e5a01d52256cf0dd7c6e8445837742933da47c5bcd14545cdf42a8d37d525867",
@@ -105813,18 +105813,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "95295c34a3b9b4a736deb5a8daa01c5bf18c66e59d4e91c0ada0f8851fb51cb5",
-        "scores": {},
-        "score": null,
+        "contentHash": "076d13181c891b9c865485204a8cff2ffe6ca2e3611ec5120b722094f8476ec3",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 92,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/infosys-btn-sinner-march-2024",
+          "checkedAt": "2027-01-01T21:28:00+09:00",
+          "claims": [
+            "Craig O’Shannessy, 2024-03-04, Infosys ATP Beyond The Numbers",
+            "first strike 문구, 두 번의 터치, 초반 실수 유도 문장",
+            "59%/66%, 467-355, 180-151, 123-116, 조코비치·메드베데프 57/48/49%",
+            "템포 측정 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch114-R-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T21:30:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch114-R-editorial-review.json",
+        "contentHash": "076d13181c891b9c865485204a8cff2ffe6ca2e3611ec5120b722094f8476ec3"
       },
       "checks": [],
       "deployment": {
@@ -105838,7 +105859,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -105851,9 +105872,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 114 fix author (executor); Risky batch 114 fix authors (executor)",
+      "readerQuestion": "조코비치의 리턴에서 동호인이 첫 발에 대해 무엇을 배울 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c3be89fe3715b2043bdbcc021ec328a50457799bb071d40e5330cb5e25ecaae3",
@@ -105863,18 +105884,40 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "5574e1dac7e07f4a8b3bba0ebbfe443d0f26bbed0a45d8dc69ff4fd6091505a1",
-        "scores": {},
-        "score": null,
+        "contentHash": "676246294ab90d3456ff35f0f3ddac4ae0d1acf2b0dc70558731011fb2374eeb",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 4
+        },
+        "score": 90,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/djokovic-infosys-atp-beyond-the-numbers-january-2026",
+          "checkedAt": "2027-01-01T21:28:00+09:00",
+          "claims": [
+            "Andrew Eichenholz, 2026-01-29",
+            "현역 최고, Entering AO 31.6%·7위",
+            "2009-2021 30%+, 2011 38.8%",
+            "AO 18/50(36%), 시너 상대 2/8, 61게임",
+            "스탠스·첫 발 내용 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch114-R-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T21:30:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch114-R-editorial-review.json",
+        "contentHash": "676246294ab90d3456ff35f0f3ddac4ae0d1acf2b0dc70558731011fb2374eeb"
       },
       "checks": [],
       "deployment": {
@@ -105888,7 +105931,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106095,9 +106138,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 114 fix author (executor); Risky batch 114 fix authors (executor)",
+      "readerQuestion": "루블레프처럼 포핸드를 세게 치기 전에 어떤 코스를 먼저 정해야 하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "e66d4481b18800c2c7be033330b3e5bfd92e058cbfb2d066719ddfc0b91b1658",
@@ -106107,18 +106150,38 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "f0eef9bd886f28389834b19faf321861109a2ce1b7aa82b9b43bfe86d2a4e8b0",
-        "scores": {},
-        "score": null,
+        "contentHash": "a526381f3ab5c984891dc878053a61d15e299d050644a967bcaa700cfc318569",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 4
+        },
+        "score": 90,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/vicente-rublev-alcaraz-analysis-turin-2023",
+          "checkedAt": "2027-01-01T21:28:00+09:00",
+          "claims": [
+            "ATP Staff, 2023-11-14, Match Preview",
+            "네 인용 verbatim",
+            "포핸드·방향 언급 없음"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch114-R-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T21:30:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch114-R-editorial-review.json",
+        "contentHash": "a526381f3ab5c984891dc878053a61d15e299d050644a967bcaa700cfc318569"
       },
       "checks": [],
       "deployment": {
@@ -106132,7 +106195,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
@@ -106145,9 +106208,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 114 fix author (executor); Risky batch 114 fix authors (executor)",
+      "readerQuestion": "드미노어의 수비 범위가 넓어 보이는 이유를 동호인이 발 위치 점검에 어떻게 쓸 수 있나요?",
       "differentiation": null,
       "before": {
         "contentHash": "dd5502ceff6739193d57f1fbe7096223e4aba7ca6d60cecf6fe4e1f81e4ddbc3",
@@ -106157,18 +106220,39 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "4d42aba4fa26260ec76a6cf7fb809983bd8b3067e1aa7f0280527310cab34ba5",
-        "scores": {},
-        "score": null,
+        "contentHash": "0a049a02f757fda32c980dde6459838c0c47e1f97670d8cb54d28ecd1d56d590",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 14,
+          "language": 9,
+          "intent": 8,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.atptour.com/en/news/de-minaur-us-open-2020-speed-feature",
+          "checkedAt": "2027-01-01T21:28:00+09:00",
+          "claims": [
+            "Andrew Eichenholz, 2020-09-07, 제목",
+            "구티에레스·팀·본인 인용 화자 일치",
+            "unrelenting defence 문장",
+            "clown shoes, size 11 at 11-12"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch114-R-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T21:30:31+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch114-R-editorial-review.json",
+        "contentHash": "0a049a02f757fda32c980dde6459838c0c47e1f97670d8cb54d28ecd1d56d590"
       },
       "checks": [],
       "deployment": {
@@ -106182,7 +106266,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {
