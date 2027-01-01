@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:07:19.922Z",
+  "updatedAt": "2027-01-01T09:12:14.343Z",
   "policy": {
     "version": "20261020",
     "passingScore": 90,
@@ -108214,9 +108214,9 @@
         "src/data/blog-content/part14-title100.ts",
         "src/data/blog-posts-aw-title100.js"
       ],
-      "status": "pending",
-      "author": null,
-      "readerQuestion": null,
+      "status": "approved",
+      "author": "Risky batch 111 fix author (executor); Risky batch 111 fix authors (executor)",
+      "readerQuestion": "네트로 나갈 때 불안하면 발리를 어디로 보낼지 어떻게 미리 정하나요?",
       "differentiation": null,
       "before": {
         "contentHash": "c25dfc6d723d11772ddcd3881380916c578741d7381ebeb9b46f02c5ee5af2c4",
@@ -108226,18 +108226,40 @@
         "canonicalHashEvidencePath": ".goal-harness/content-90-20261020/newline-baseline-reconciliation.json"
       },
       "after": {
-        "contentHash": "c408932da75100dbd3fad823b8cef69e8be7ae2008f98e1b66f6a92c0476f099",
-        "scores": {},
-        "score": null,
+        "contentHash": "fecb9f5e5f81434a320f87b26c712b44ea0ce09657b4e21978b941ebafbdacb9",
+        "scores": {
+          "facts": 24,
+          "sources": 14,
+          "usefulness": 18,
+          "depth": 13,
+          "language": 9,
+          "intent": 9,
+          "accessibility": 4
+        },
+        "score": 91,
         "vetoes": []
       },
-      "sources": [],
+      "sources": [
+        {
+          "official": true,
+          "url": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-improve-your-tennis-volleys/",
+          "checkedAt": "2027-01-01T18:11:46+09:00",
+          "claims": [
+            "LTA expert coach Matt Smith 조언(바이라인 날짜 없음)",
+            "‘High-five the ball’: strings facing your target / play the ball in front of you(원문 일치)",
+            "‘Hold your racket up’: keep your racket up high and in front of your chest(원문 일치)",
+            "‘Have space from the net’: you can't touch the net… you don't want to be too close(원문 일치); hold the racket out in front of you so you can almost touch it while stretching, take a step back, good position to hit volleys(거리 기준, 원문 맥락 일치)",
+            "기사는 깊게/짧게 깊이 선택을 다루지 않음(본문 설명과 일치)"
+          ],
+          "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-R2-editorial-review.json"
+        }
+      ],
       "review": {
-        "reviewer": null,
-        "reviewedAt": null,
-        "verdict": "pending",
-        "contentHash": null,
-        "evidencePath": null
+        "reviewer": "Independent AI editorial reviewer (critic/verifier)",
+        "reviewedAt": "2027-01-01T18:11:46+09:00",
+        "verdict": "approved",
+        "evidencePath": ".goal-harness/content-90-20261020/risky-batch111-R2-editorial-review.json",
+        "contentHash": "fecb9f5e5f81434a320f87b26c712b44ea0ce09657b4e21978b941ebafbdacb9"
       },
       "checks": [],
       "deployment": {
@@ -108251,7 +108273,7 @@
         "contentMatch": null
       },
       "blockers": [
-        "Independent current-hash review and operational verification pending"
+        "OVH deployment and live-content reconciliation pending"
       ]
     },
     {

@@ -690,41 +690,24 @@ export const articleWriterTitle100Posts = [
   {
     "id": "tf-title100-stroke-tactics-026",
     "slug": "tf-title100-stroke-tactics-026",
-    "tags": [
-      "네트 대시가",
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "불안할",
-      "발리"
-    ],
-    "title": "네트 대시가 불안할 때 발리 깊이를 먼저 정해야 하는 이유",
-    "subtitle": "네트 대시가 기준을 세우기 전에 백핸드와 랠리를 먼저 보는 이유",
-    "mainKeyword": "네트 대시가",
-    "relatedKeywords": [
-      "포핸드",
-      "백핸드",
-      "랠리",
-      "타점",
-      "코스 선택",
-      "불안할",
-      "발리",
-      "깊이를"
-    ],
+    "tags": ["발리", "네트 플레이", "어프로치", "동호회 테니스"],
+    "title": "네트 대시가 불안할 때 발리 깊이를 먼저 정하는 방법",
+    "subtitle": "LTA 발리 기본 문장과 편집부의 깊이 기록표",
+    "mainKeyword": "발리 깊이",
+    "relatedKeywords": ["네트 대시", "발리", "네트 플레이", "어프로치", "발리 준비 자세", "네트와의 거리"],
     "accentColors": [
       "#2563eb",
       "#eff6ff"
     ],
-    "excerpt": "네트 대시가 기준으로 백핸드, 랠리, 타점를 함께 점검해 다음 경기에서 바로 쓸 판단 순서를 정리합니다.",
+    "excerpt": "LTA 코치 기사의 ‘줄은 목표를 향하고 공은 몸 앞에서’ 문장을 확인하고, 네트로 나가기 전 발리 깊이(깊게 또는 짧게)를 하나 정해 두는 편집부 제안과 기록표를 정리했습니다.",
     "badge": "예약 레슨",
     "category": "기술 교정",
     "date": "2026-07-31",
     "scheduledAt": "2026-07-31T14:10:00+09:00",
     "readTime": "9분",
     "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300",
-    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300"
+    "categoryColor": "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300",
+    "updatedAt": "2027-01-01T18:10:09+09:00"
   },
   {
     "id": "tf-title100-stroke-tactics-027",
